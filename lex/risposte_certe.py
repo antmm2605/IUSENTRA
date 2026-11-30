@@ -206,37 +206,33 @@ def _risposta_impugnazione(testo: str, date_: list[date]) -> RispostaCerta | Non
     return RispostaCerta("\n".join(righe), _FONTI_TERMINI, "termini_impugnazione")
 
 
-def _risposta_opposizione_di(testo: str, date_: list[date]) -> RispostaCerta | None:
-    from lex.harness.fattispecie.monitorio import opposizione_gia_introdotta, testo_giudizio_opposizione
+def risposta_termine_opposizione(testo: str) -> RispostaCerta | None:
+    from lex.harness.fattispecie.monitorio import (
+        area_residenza_opposizione, chiede_termine_opposizione, opposizione_gia_introdotta,
+        parametri_opposizione, testo_giudizio_opposizione,
+    )
 
+    if not chiede_termine_opposizione(testo):
+        return None
     if opposizione_gia_introdotta(testo):
         fonte = {"title": "Art. 645 c.p.c.", "url": collegamento_normattiva(
             "urn:nir:stato:regio.decreto:1940-10-28;1443", "645",
         )}
         return RispostaCerta(testo_giudizio_opposizione(testo), [fonte], "giudizio_opposizione_pendente")
-    if not re.search(r"(oppo\w*).{0,40}decreto ingiuntivo|decreto ingiuntivo.{0,40}(oppo\w*)", testo):
-        return None
-    if not re.search(r"termin|entro|quando|scad|giorni|quanto tempo", testo):
-        return None
-    from lex.harness.fattispecie.monitorio import area_residenza_opposizione, parametri_opposizione
-
     regole = parametri_opposizione()
     if regole is None:
         return RispostaCerta(
             "Il termine non è calcolabile perché l'art. 641 c.p.c. non è verificabile nell'archivio locale.",
             [], "termini_opposizione_di",
         )
-    area = area_residenza_opposizione(testo)
+    area = area_residenza_opposizione(_norm(testo))
     etichette = {"italia": "Italia", "ue": "altro Stato UE", "extra_ue": "Stato extra UE"}
     regimi = ", ".join(
         f"{regole[zona][0]} giorni ({etichette[zona]})" for zona in ([area] if area else regole)
     )
     base = (
         f"Termini ordinari dalla notificazione in base alla residenza dell'intimato (art. 641 c.p.c.): {regimi}. "
-        "Verifica il termine fissato nel decreto. "
-        "L'opposizione si propone davanti all'ufficio che ha emesso il decreto con l'atto introduttivo del rito applicabile: "
-        "citazione nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e delle locazioni "
-        "(art. 645 c.p.c., testo dopo il d.lgs. 164/2024)."
+        "Verifica il termine fissato nel decreto."
     )
     from lex.harness.comprensione import comprendi
     from lex.harness.fatti import leggi_fatti
@@ -250,8 +246,15 @@ def _risposta_opposizione_di(testo: str, date_: list[date]) -> RispostaCerta | N
         [punto.testo for punto in analisi.termini]
         or ["Per il calcolo servono: " + "; ".join(analisi.dati_mancanti) + "."]
     )
-    return RispostaCerta("\n\n".join([*dettaglio, base, _AVVERTENZA_TERMINI]),
-                         _FONTI_TERMINI, "termini_opposizione_di")
+    fonte = {"title": "Art. 641 c.p.c.", "url": collegamento_normattiva(
+        "urn:nir:stato:regio.decreto:1940-10-28;1443", "641",
+    )}
+    computo = (
+        "Il calcolo parte dalla notifica perfezionata per il destinatario. "
+        "La sospensione feriale si applica quando prevista per la causa."
+    )
+    return RispostaCerta("\n\n".join([*dettaglio, base, computo]),
+                         [fonte, *_FONTI_TERMINI], "termini_opposizione_di")
 
 
 _FONTE_CU_REDDITO = {
@@ -399,8 +402,11 @@ def risposta_certa(
     nuovo = nuovo_calcolo_richiesto(domanda)
     if nuovo and nuovo != "impugnazioni":
         return risposta_calcolatore(domanda, strumenti or _gestore_strumenti, nuovo=nuovo)
+    opposizione = risposta_termine_opposizione(domanda)
+    if opposizione is not None:
+        return opposizione
     date_ = date_nella_domanda(domanda)
-    for gestore in (_risposta_171_ter, _risposta_opposizione_di, _risposta_impugnazione):
+    for gestore in (_risposta_171_ter, _risposta_impugnazione):
         esito = gestore(testo, date_)
         if esito is not None:
             return esito

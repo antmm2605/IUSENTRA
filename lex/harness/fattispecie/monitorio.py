@@ -143,6 +143,25 @@ _OPPOSIZIONE_INTRODOTTA = re.compile(
     r"|(?:ho|abbiamo|ha|hanno) (?:gia )?(?:proposto|depositato|notificato|ricevuto) (?:l |un )?opposizione)\b"
 )
 
+_TERMINE_DI_OPPOSIZIONE = re.compile(
+    r"\b(?:termine|scadenza|entro quando|quanto tempo|quanti giorni|fino a quando|"
+    r"ultimo giorno|entro quanti giorni|entro che data|quanto (?:mi|gli) resta)\b"
+)
+_ATTO_CONCORRENTE = re.compile(
+    r"\b(?:precetto|esecuzione forzata|pignoramento|opposizione all esecuzione|"
+    r"opposizione agli atti esecutivi|ingiunzione europea|revocazione|appello)\b"
+)
+
+
+def chiede_termine_opposizione(testo: str) -> bool:
+    t = piano(testo)
+    return bool(
+        _DECRETO_INGIUNTIVO.search(t)
+        and _TERMINE_DI_OPPOSIZIONE.search(t)
+        and re.search(r"\b(?:opposizion\w*|oppors[ia])\b", t)
+        and not _ATTO_CONCORRENTE.search(t)
+    )
+
 
 def opposizione_gia_introdotta(testo: str) -> bool:
     t = piano(testo)
@@ -258,8 +277,8 @@ def parametri_opposizione() -> dict[str, tuple[int, int, int]] | None:
 
 _RESIDENZA_DICHIARATA = re.compile(
     r"\b(?:(?P<soggetto>intimat[oa]|debit[oa]re|ingiunt[oa]|credit[oa]re|ricorrente) )?"
-    r"(?P<verbo>risied[eo]|residente|residenza (?:e|stabilita)|vivo)\s+"
-    r"(?:in |a |nel |nello |negli )?"
+    r"(?P<verbo>(?:e )?residente|risied[eo]|(?:ha )?residenza(?: e| stabilita)?|vivo)\s+"
+    r"(?:in |a |nel |nello |negli |nel territorio di )?"
 )
 _RESIDENZA_INCERTA = re.compile(
     r"\b(?:all estero|extra ue|extraue|altro stato|fuori (?:dall ue|dall italia))\b|"
@@ -327,6 +346,7 @@ _NOTIFICA_OPPOSIZIONE = (
     r"|notificat[a-z]*[^.;!?0-9]{0,80}(?:decreto ingiuntivo|ingiunzione)"
     r"|notific(?:a|azione) (?:del decreto(?: ingiuntivo)?|dell ingiunzione)"
     r"(?: (?:si e |e stata )?perfezionat[a-z]*)?"
+    r"|notifica(?:zione)? (?:al destinatario|all intimato|al debitore) (?:si e |e )?(?:avvenuta|perfezionata)"
     r"|notificat[a-z]*(?= il " + _DATA_NOTIFICA_OPPOSIZIONE + r" (?:il|un) decreto ingiuntivo)"
 )
 

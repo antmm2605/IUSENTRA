@@ -47,6 +47,13 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
         if chiede_scadenze_memorie(domanda) and (testo_memorie := risposta_certa(domanda)):
             return _payload(domanda, testo_memorie, 0.9, "Calcolo dei termini di deposito delle memorie.",
                             [], "termini_171_ter")
+    if not fascicolo_id and c.tipo != "redazione":
+        from lex.risposte_certe import risposta_termine_opposizione
+
+        opposizione = risposta_termine_opposizione(domanda)
+        if opposizione:
+            return _payload(domanda, opposizione.testo, 0.9, "Termine tratto dall’archivio IUSENTRA.",
+                            opposizione.fonti, opposizione.tipo)
     if not fascicolo_id and c.tipo in {"termine", "calcolo", "parere"}:
         from lex.strumenti.calcolatori_mancanti import spiegazione_senza_termine
 

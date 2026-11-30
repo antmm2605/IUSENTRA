@@ -101,3 +101,18 @@ def test_calcolo_usa_residenza_dell_intimato(residenza, scadenza):
 def test_durata_concessa_nel_dispositivo():
     testo = "Il dispositivo concede all'intimato ventiquattro giorni per proporre opposizione."
     assert giorni_opposizione(testo) == (24, True)
+
+
+def test_termine_monitorio_diretto_con_residenza_e_data():
+    q = ("Quanti giorni ha per opporsi? Il decreto ingiuntivo risulta notificato il 10 novembre 2026. "
+         "Il debitore è residente in Germania.")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "30/12/2026" in p["answer"]
+    assert "21/12/2026" not in p["answer"]
+
+
+def test_termine_monitorio_non_prevale_su_precetto():
+    from lex.risposte_certe import risposta_termine_opposizione
+    q = "Dopo un decreto ingiuntivo ho ricevuto il precetto. Qual è il termine per l'opposizione al precetto?"
+    assert risposta_termine_opposizione(q) is None

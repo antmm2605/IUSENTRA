@@ -129,6 +129,13 @@ _SURROGA_MENSILE = re.compile(
 )
 
 
+_RIPARTO_MILLESIMI = re.compile(
+    r"^calcola il riparto delle spese condominiali di [\d.,]+ euro per millesimi:\s*"
+    r"(?P<quote>[a-z][\w -]*:\s*\d+(?:,\d+)?(?:\s*;\s*[a-z][\w -]*:\s*\d+(?:,\d+)?)+)"
+    r"(?:\. indica gli importi)?[.?!]?$", re.IGNORECASE
+)
+
+
 def nuovo_calcolo_richiesto(domanda: str) -> str:
     from lex.strumenti.scelta import scegli
     from lex.strumenti.scelta_calcoli import DATE_DEI_NUOVI_CALCOLI
@@ -179,6 +186,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
 
     if _SURROGA_MENSILE.fullmatch(testo.strip()):
         return "surroga"
+
+    if _RIPARTO_MILLESIMI.fullmatch(domanda.strip()):
+        return "riparto_spese"
 
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
     if len(scelte) != 1:
@@ -295,6 +305,12 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 "ctu_cpa_perc": "0",
                 "ctu_iva_perc": "0",
             }
+        elif tool == "riparto_spese":
+            from lex.risposte_certe import importo_nella_domanda
+
+            riparto = _RIPARTO_MILLESIMI.fullmatch(domanda.strip())
+            valori = {"rip_importo": importo_nella_domanda(domanda), "rip_criterio": "millesimi",
+                      "rip_quote": riparto["quote"]}
         elif tool == "surroga":
             from lex.risposte_certe import importo_nella_domanda
             from lex.strumenti.estrazione import normalizza

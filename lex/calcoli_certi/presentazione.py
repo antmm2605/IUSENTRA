@@ -62,7 +62,8 @@ def righe_sintetiche(risultato: dict[str, Any], limite: int = 12) -> list[str]:
             continue  # c'è già l'etichetta italiana dello stesso dato
         # prima i risultati in euro, poi i dati usati: il totale non resta mai fuori dal limite
         importo = isinstance(valore, (int, float)) and not isinstance(valore, bool) and bool(_EURO.search(chiave))
-        righe.append((0 if importo else 1, f"- {etichetta(chiave.removesuffix('_label'))}: **{valore_leggibile(chiave, valore)}**"))
+        chiave_valore = "somma_pesi" if chiave == "totale_quote" and "riparto" in risultato else chiave
+        righe.append((0 if importo else 1, f"- {etichetta(chiave.removesuffix('_label'))}: **{valore_leggibile(chiave_valore, valore)}**"))
     return [riga for _, riga in sorted(righe, key=lambda r: r[0])][:limite]
 
 
@@ -79,6 +80,9 @@ def _liste_di_voci(risultato: dict[str, Any]):
                     yield f"{chiave} {interna}", contenuto
 
 
+_RIPARTO_UNITA = {"quota": "peso", "incidenza": "incidenza_percentuale"}
+
+
 def tabella_dettaglio(risultato: dict[str, Any], massimo: int = 6, tabelle: int = 2) -> list[str]:
     righe: list[str] = []
     for numero, (chiave, voci) in enumerate(_liste_di_voci(risultato)):
@@ -88,7 +92,7 @@ def tabella_dettaglio(risultato: dict[str, Any], massimo: int = 6, tabelle: int 
             righe.append("")
         righe.append(f"{etichetta(chiave)}:")
         for voce in voci[:massimo]:
-            parti = [f"{etichetta(k)} {valore_leggibile(k, v)}" for k, v in voce.items()
+            parti = [f"{etichetta(k)} {valore_leggibile(_RIPARTO_UNITA.get(k, k) if chiave == 'riparto' else k, v)}" for k, v in voce.items()
                      if not isinstance(v, (dict, list)) and v not in (None, "")]
             righe.append("- " + ", ".join(parti[:6]))
         if len(voci) > massimo:

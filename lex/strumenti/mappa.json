@@ -1175,7 +1175,7 @@
     {
      "riferimento": "lex.testi_ufficiali:riconosci_articolo",
      "esiste": true,
-     "firma": "(domanda: 'str') -> 'RichiestaArticolo | None'",
+     "firma": "(domanda: 'str', *, solo_citazione: 'bool' = False) -> 'RichiestaArticolo | None'",
      "descrizione": "Riconosce la richiesta del testo di un articolo con atto identificato con certezza."
     },
     {

@@ -300,3 +300,13 @@ def test_simulazione_pignoramento_stipendio_dalla_chat():
     )
     assert esito.tipo == "calcolatore:pignoramento"
     assert "Quota massima: **€ 360,00**" in esito.testo
+
+
+def test_riparto_millesimale_dalla_chat_distingue_pesi_e_importi():
+    esito = risposta_certa(
+        "Calcola il riparto delle spese condominiali di 1000 euro per millesimi: "
+        "A: 120; B: 250; C: 630. Indica gli importi."
+    )
+    assert esito.tipo == "calcolatore:riparto_spese"
+    assert "Nome A, Quota 120, Incidenza 12%, Importo € 120,00" in esito.testo
+    assert "Nome C, Quota 630, Incidenza 63%, Importo € 630,00" in esito.testo

@@ -244,6 +244,11 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if chiede_un_calcolo(testo) and re.search(r"\bimpost[ae] (?:di |sulla )successione\b", testo):
         return "imposte_successione"
 
+    if re.match(r"^calcola (?:il )?danno (?:da )?premorienza\b", testo.strip()):
+        return "danno_premorienza"
+    if re.match(r"^calcola (?:il )?danno terminale\b", testo.strip()):
+        return "danno_terminale"
+
     if chiede_un_calcolo(testo) and re.search(r"\bdanno biologico\b", testo) and re.search(
         r"\b(?:rca|circolazione stradale|sinistro stradale)\b", testo,
     ):
@@ -373,6 +378,22 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                     "ris_coniuge": "1",
                     "ris_figli": numero_figli.get(caso["figli"], caso["figli"]),
                 }
+        elif tool in {"danno_premorienza", "danno_terminale"}:
+            valori = estrai(domanda, campi).valori
+            if tool == "danno_premorienza":
+                durata = re.search(r"\b([1-9]\d*) anni di sopravvivenza\b", testo_calcolo)
+                if durata:
+                    valori["pm_anni"] = durata[1]
+            if len(re.findall(r"\d+(?:,\d+)?\s*%", testo_calcolo)) > (1 if tool == "danno_premorienza" else 0):
+                return RispostaCerta(
+                    f"Indica la funzione di ciascuna percentuale nel calcolatore ({_collegamento(tool)}).",
+                    [], f"calcolatore_dati_mancanti:{tool}",
+                )
+            if "personalizzazione" in testo_calcolo:
+                return RispostaCerta(
+                    f"Per inserire e motivare una personalizzazione, usa il calcolatore ({_collegamento(tool)}).",
+                    [], f"calcolatore_dati_mancanti:{tool}",
+                )
         elif tool == "scorporo_iva":
             from lex.strumenti.estrazione import importi, percentuali
 
@@ -754,6 +775,13 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             anni = re.search(r"\bdall[ae] (?:media )?([12]\d{3}) all[ae] (?:media )?([12]\d{3})\b", testo_calcolo)
             if anni:
                 dati.valori["rivm_anno_base"], dati.valori["rivm_anno_target"] = anni.groups()
+
+    if tool == "lite_temeraria" and "danni" in testo_calcolo:
+        return RispostaCerta(
+            "Per valutare i danni dei commi 1 e 2 servono le singole voci, il relativo importo, "
+            f"la prova e il nesso con la condotta. Puoi inserirli nel calcolatore ({_collegamento(tool)}).",
+            [], "calcolatore_dati_mancanti:lite_temeraria",
+        )
 
     if tool == "ravvedimento_operoso":
         from lex.strumenti.estrazione import importi

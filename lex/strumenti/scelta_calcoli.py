@@ -411,7 +411,7 @@ DATE_DEI_NUOVI_CALCOLI = {
     },
     "garanzia_vizi_vendita": {
         "gv_data_consegna": r"consegnat\w*|consegna",
-        "gv_data_scoperta": r"scopert\w*|scopert[oa] il vizio",
+        "gv_data_scoperta": r"scopert[oa] il vizio|scopert\w*",
         "gv_data_contratto": r"contratto (?:concluso|stipulato)|acquistat\w*",
     },
     "indennita_occupazione": {

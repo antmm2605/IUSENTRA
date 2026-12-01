@@ -150,6 +150,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if _PIGNORAMENTO_STIPENDIO.fullmatch(testo.strip()):
         return "pignoramento"
 
+    if re.search(r"tra privati", testo) and re.search(r"calcola i termini di denuncia e prescrizione.*garanzia per vizi", testo):
+        return "garanzia_vizi_vendita"
+
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
     if len(scelte) != 1:
         return ""

@@ -270,3 +270,9 @@ def test_compenso_a_tempo_distingue_durata_dalla_soglia():
     assert esito.tipo == "calcolatore:compenso_a_tempo"
     assert "€ 750,00" in esito.testo
     assert "€ 862,50" in esito.testo
+
+
+def test_vacazioni_ctu_senza_accessori_dalla_chat():
+    esito = risposta_certa("Calcola il compenso del CTU per 3 vacazioni, senza spese, IVA o contributi.")
+    assert esito.tipo == "calcolatore:ctu"
+    assert "€ 44,04" in esito.testo

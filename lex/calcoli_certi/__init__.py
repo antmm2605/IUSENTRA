@@ -100,6 +100,13 @@ _COMPENSO_ORARIO = re.compile(
 )
 
 
+_VACAZIONI_CTU = re.compile(
+    r"^(?:calcola(?:mi)?|quanto (?:vale|e)) (?:l.onorario|il compenso) "
+    r"(?:del|di un) ctu per (?P<vacazioni>[1-9]\d*) vacazion[ei]\s*,? "
+    r"senza spese,? iva (?:o|e) contributi[.?!]?$"
+)
+
+
 def nuovo_calcolo_richiesto(domanda: str) -> str:
     from lex.strumenti.scelta import scegli
     from lex.strumenti.scelta_calcoli import DATE_DEI_NUOVI_CALCOLI
@@ -124,6 +131,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
 
     if _COMPENSO_ORARIO.fullmatch(testo.strip()):
         return "compenso_a_tempo"
+
+    if _VACAZIONI_CTU.fullmatch(testo.strip()):
+        return "ctu"
 
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
     if len(scelte) != 1:
@@ -228,6 +238,17 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 "cat_minuti": dati_orari["minuti"],
                 "cat_criterio": "ora_frazione_oltre_30",
                 "cat_spese_generali_percent": dati_orari["spese"].replace(",", "."),
+            }
+        elif tool == "ctu":
+            from lex.strumenti.estrazione import normalizza
+
+            vacazioni = _VACAZIONI_CTU.fullmatch(normalizza(domanda).strip())
+            valori = {
+                "ctu_modalita": "vacazioni",
+                "ctu_vacazioni": vacazioni["vacazioni"],
+                "ctu_spese": "0",
+                "ctu_cpa_perc": "0",
+                "ctu_iva_perc": "0",
             }
         else:
             valori = campi_espliciti(tool, domanda)

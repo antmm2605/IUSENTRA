@@ -212,6 +212,11 @@ class OperationalKnowledgeService:
                     results.append(self.tools.get_agenda_range(context, cliente_id=cliente_id, limit=20))
                 return results
             today = current_reference_date()
+            if re.search(r"\bpriorit[àa] di oggi\b", question.casefold()):
+                return [
+                    self.tools.get_agenda_range(context, start=today, end=today, limit=30),
+                    self._all_scadenze(context, due_on=today.isoformat()),
+                ]
             start, end = current_week_range() if "settimana" in question.lower() else (today, today + timedelta(days=14))
             return [
                 self.tools.get_agenda_range(context, start=start, end=end, limit=30),
@@ -509,7 +514,7 @@ class OperationalKnowledgeService:
                 return str((result.data or [{}])[0].get("id") or "")
         return ""
 
-    def _all_scadenze(self, context) -> OperationalToolResult:
+    def _all_scadenze(self, context, *, due_on: str = "") -> OperationalToolResult:
         source_id = "scadenziario"
         decision = self.tools._decision(source_id, context)
         if not decision.allowed:
@@ -518,7 +523,10 @@ class OperationalKnowledgeService:
         if manager is None:
             return self.tools._unavailable(source_id, "Scadenziario non disponibile.")
         try:
-            rows = list(manager.tutte(solo_aperte=True))[: self.settings.max_results]
+            rows = manager.tutte(solo_aperte=True)
+            if due_on:
+                rows = [row for row in rows if str(getattr(row, "data_scadenza", "") or "")[:10] == due_on]
+            rows = list(rows)[: self.settings.max_results]
         except Exception as exc:
             return self.tools._unavailable(source_id, f"Scadenziario non interrogabile: {exc}")
         return self.tools._rows_result(source_id, context, rows, serialize_generic, "scadenza", decision)

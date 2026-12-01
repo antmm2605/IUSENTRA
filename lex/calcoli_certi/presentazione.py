@@ -11,7 +11,8 @@ from typing import Any
 
 _NON_SINTETICHE = {"notes", "warnings", "sources", "scadenze_proposte", "scadenza_iso", "note", "avvertenze"}
 _ETICHETTE = {
-    "capital": "Capitale", "covered_days": "Giorni coperti", "days": "Giorni", "end_date": "Data finale",
+    "capital": "Capitale", "covered_days": "Giorni coperti", "days": "Giorni",
+    "days_inclusive": "Giorni contando entrambe le date", "end_date": "Data finale",
     "start_date": "Data iniziale", "label": "Descrizione", "mode": "Regime", "total_amount": "Totale dovuto",
     "total_interest": "Interessi totali", "segments": "Dettaglio per periodo", "from": "Dal", "to": "Al",
     "interest": "Interessi", "rate": "Tasso annuo", "reference_rate": "Tasso di riferimento",

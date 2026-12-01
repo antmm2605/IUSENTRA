@@ -73,6 +73,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if re.search(r"\bscorpor\w*.{0,16}\biva\b", testo) and re.search(r"\d", testo):
         return "scorporo_iva"
 
+    if re.match(r"^(?:conta|calcola) (?:il numero de[il] |i )?giorni (?:tra|fra) ", testo.strip()):
+        return "conta_giorni"
+
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
     if len(scelte) != 1:
         return ""
@@ -127,6 +130,14 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                     [], "calcolatore_dati_mancanti:scorporo_iva",
                 )
             valori = {"iva_verso": "scorporo", "iva_importo": somme[0], "iva_aliquota": aliquote[0]}
+        elif tool == "conta_giorni":
+            from lex.risposte_certe import analizza_date_domanda
+
+            date, errori = analizza_date_domanda(domanda)
+            if errori or len(date) != 2:
+                return RispostaCerta("Indica esattamente due date valide da confrontare.",
+                                    [], "calcolatore_dati_mancanti:conta_giorni")
+            valori = {"giorni_data_inizio": date[0].isoformat(), "giorni_data_fine": date[1].isoformat()}
         else:
             valori = campi_espliciti(tool, domanda)
         if tool == "garanzia_vizi_vendita" and "gv_regime" not in valori:

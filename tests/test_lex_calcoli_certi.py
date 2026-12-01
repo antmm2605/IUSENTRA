@@ -220,3 +220,15 @@ def test_scorporo_iva_dalla_domanda_della_chat():
 def test_scorporo_iva_chiede_aliquota_se_manca():
     esito = risposta_certa("Scorpora IVA da 1220 euro.")
     assert esito.tipo == "calcolatore_dati_mancanti:scorporo_iva"
+
+
+@pytest.mark.parametrize(("domanda", "tipo"), [
+    ("Conta i giorni tra il 01/01/2026 e il 01/02/2026.", "calcolatore:conta_giorni"),
+    ("Conta i giorni tra il 31/02/2026 e il 01/03/2026.", "calcolatore_dati_mancanti:conta_giorni"),
+])
+def test_conteggio_giorni_in_chat(domanda, tipo):
+    esito = risposta_certa(domanda)
+    assert esito.tipo == tipo
+    if tipo == "calcolatore:conta_giorni":
+        assert "Giorni: **31**" in esito.testo
+        assert "Giorni contando entrambe le date: **32**" in esito.testo

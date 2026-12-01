@@ -70,7 +70,7 @@ CONCILIAZIONE = Scheda(
 
 MOBBING = Scheda(
     regola="lav_mobbing_demansionamento", materia="lavoro", nome="mobbing, straining e demansionamento",
-    segnali=(r"mobbing|straining|vessa|demansion|mansioni (?:inferiori|dequalific)|dequalific|umilia|isolat\w*|"
+    segnali=(r"mobbing|straining|vessa|demansion|mansioni (?:inferiori|dequalific)|dequalific|umilia|isolat\w*|isol\w* dai colleghi|tolt\w* le mansioni|"
              r"persecut|svuotat\w* (?:di|delle) mansioni", LAV),
     esclusi=(r"licenzia|precett|pignor|provvediment\w* (?:d )?urgent|(?:\b(?:art\w*\.?|ex)\s*700\b|\b700\s*(?:c\.?\s?p\.?\s?c\b|c\.?\s?p\.?\s?p\b|c\.?\s?c\b|c\.?\s?p\b|cpc\b|cpp\b))|ricorso d urgenza",), punteggio=6, modello="LAV_005",
     capito="Lavoratore che lamenta condotte vessatorie (mobbing, straining) o l'assegnazione a mansioni inferiori.",

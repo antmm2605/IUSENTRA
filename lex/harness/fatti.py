@@ -88,7 +88,7 @@ class Fatti:
                 r"mi deve|gli devo|mi devono|chiedo|reclamo|domando)"
                 r"(?: (?:residuo|contestato|richiesto|insolut\w*|complessivo|non pagato))?"
                 r"(?: (?:di|da|per|e di|pari a|ammonta a))?\s*[:=]?\s*$", prima,
-            ) or re.match(r"\s+(?:chiest\w*|contestat\w*|non pagat\w*|di credito)\b", dopo)
+            ) or re.match(r"\s+(?:chiest\w*|contestat\w*|non pagat\w*|di credito|di (?:un |del )?prestito|prestat[io]\s+a)\b", dopo)
             if riferito:
                 valori.add(float((m.group(1) or m.group(2)).replace(".", "").replace(",", ".")))
         return next(iter(valori)) if len(valori) == 1 else None

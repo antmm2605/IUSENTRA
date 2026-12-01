@@ -2333,6 +2333,15 @@ class GestioneStrumentiLegali:
             "l'aggiornamento è quello pattuito nel contratto; in quelle a canone concordato (art. 2, c. 3) lo "
             "fissano gli accordi territoriali."
         )
+        pubblicato_base = self.norme.istat_index_pubblicato("foi", anno_base, mese_base) or {}
+        pubblicato_fine = self.norme.istat_index_pubblicato("foi", anno_fine, mese_fine) or {}
+        if pubblicato_base and pubblicato_fine and pubblicato_base.get("base") != pubblicato_fine.get("base"):
+            coefficiente = self.norme.istat_coefficiente_raccordo("foi")
+            notes.append(
+                f"Indici FOI pubblicati: {pubblicato_base['index']} (base {pubblicato_base['base']}=100) e "
+                f"{pubblicato_fine['index']} (base {pubblicato_fine['base']}=100). "
+                f"Il rapporto è calcolato dopo il raccordo con coefficiente ISTAT {coefficiente}."
+            )
         if perc_adeguamento > 75.0:
             warnings.append(
                 f"Applicato il {perc_adeguamento:.0f}% della variazione FOI: nelle locazioni a uso diverso "

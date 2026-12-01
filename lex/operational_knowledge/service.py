@@ -297,6 +297,9 @@ class OperationalKnowledgeService:
                 return [self.tools.get_attivita_by_fascicolo(fascicolo_id, context)]
             return [self.tools.get_attivita_by_cliente(entity_query, context)]
 
+        if route.intent == "latest_normative_updates":
+            return [self.tools.get_update_intelligence_items("", context, limit=6)]
+
         if route.intent in {"legal_update_overview", "official_sources_lookup"}:
             results = [
                 self.tools.get_legal_intelligence_items(entity_query or question, context, limit=6),

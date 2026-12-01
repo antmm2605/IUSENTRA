@@ -306,7 +306,7 @@ class OperationalResponseComposer:
             return self._calendar_lines(route, results, gaps)
         if route.intent in {"preventivo_summary", "conferimento_summary", "billing_summary", "tariffario_lookup", "unbilled_activity"}:
             return self._economic_lines(route, results, gaps)
-        if route.intent in {"legal_update_overview", "official_sources_lookup"}:
+        if route.intent in {"latest_normative_updates", "legal_update_overview", "official_sources_lookup"}:
             return self._legal_sources_lines(results, gaps, question=question)
         if route.intent == "draft_communication":
             return self._communication_draft_lines(results, gaps)

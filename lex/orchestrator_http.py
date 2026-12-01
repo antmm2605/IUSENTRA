@@ -60,6 +60,7 @@ def _structured_operational_http_payload(*, user, studio, data, question, attach
         'notification_query_page': ('notifiche', 'Notificazioni legali'),
         'deposit_query_page': ('pec', 'Ricevute di deposito'),
         'receipt_archive_query_page': ('pec', 'Ricevute archiviate'),
+        'latest_normative_updates': ('aggiornamenti_legali', 'Aggiornamenti normativi'),
         'tariffario_overview': ('tariffario', 'Tariffario forense'),
     }
     if route is not None and route.intent == 'calendar_query_page':

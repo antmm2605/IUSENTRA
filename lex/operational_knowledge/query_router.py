@@ -456,6 +456,9 @@ class OperationalQueryRouter:
         ):
             return OperationalRoute("unbilled_activity", "unbilled_activity", ("timesheet", "fatturazione", "fascicoli"), entity_query)
 
+        if re.fullmatch(r"(?:mostrami |mostra |elenca )?(?:gli )?(?:ultimi )?aggiornamenti normativi(?: disponibili)?(?: nel software)?[.?!]*", text):
+            return OperationalRoute("latest_normative_updates", "latest_normative_updates", ("update_intelligence",))
+
         if any(token in text for token in ("update normativ", "aggiornamenti normativ", "novita normative", "legal intelligence")):
             return OperationalRoute(
                 "legal_update_overview",

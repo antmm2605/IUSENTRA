@@ -1117,7 +1117,9 @@ class OperationalKnowledgeTools(ArchiviToolsMixin):
 
             pipeline = self.repositories.get("update_intelligence") or get_legal_update_pipeline()
             repo = getattr(pipeline, "repo", None) or getattr(pipeline, "repository", None)
-            if repo is not None and hasattr(repo, "search_lex_sources"):
+            if not query and repo is not None and hasattr(repo, "list_published_normative"):
+                rows = list(repo.list_published_normative(limit=limit))
+            elif repo is not None and hasattr(repo, "search_lex_sources"):
                 rows = list(repo.search_lex_sources(query, limit=limit))
                 rows = _filter_official_lookup_rows(query, rows)
             else:

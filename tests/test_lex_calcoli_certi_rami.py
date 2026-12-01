@@ -112,3 +112,15 @@ def test_interessi_con_acconto_non_ignora_il_versamento():
     assert "€ 2.000,00" in esito.testo
     incompleto = risposta_calcolatore(domanda + ", con acconto di 2.000 euro.", GestioneStrumentiLegali)
     assert incompleto is not None and incompleto.tipo == "calcolatore_dati_mancanti:interessi_acconti"
+
+
+@pytest.mark.parametrize(("domanda", "strumento", "importo"), [
+    ("Calcola la pensione di reversibilità per il solo coniuge con pensione lorda mensile del defunto di 1.500 euro e nessun reddito proprio.", "reversibilita", "11.700"),
+    ("Calcola le quote di riserva dei legittimari per coniuge e due figli su una massa di 300.000 euro.", "quote_riserva", "75.000"),
+])
+def test_calcolo_coniuge_in_chat(domanda, strumento, importo):
+    nuovo = calcoli.nuovo_calcolo_richiesto(domanda)
+    assert nuovo == strumento
+    esito = risposta_calcolatore(domanda, GestioneStrumentiLegali, nuovo=nuovo)
+    assert esito is not None and esito.tipo == f"calcolatore:{strumento}"
+    assert importo in esito.testo

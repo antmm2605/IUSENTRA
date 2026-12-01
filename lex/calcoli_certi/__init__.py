@@ -77,6 +77,18 @@ _SCONTO_PERCENTUALE = re.compile(
 )
 
 
+_REVERSIBILITA_SOLO_CONIUGE = re.compile(
+    r"^calcola (?:la )?pensione di reversibilita per il solo coniuge con pensione lorda "
+    r"(?P<periodo>mensile|annua) del defunto di (?P<importo>(?:\d{1,3}(?:\.\d{3})+|\d+)(?:,\d{1,2})?) euro "
+    r"e nessun reddito proprio[.?!]?$"
+)
+_RISERVA_CONIUGE_FIGLI = re.compile(
+    r"^calcola (?:le )?quote di (?:riserva|legittima)(?: dei legittimari)? per (?:il )?coniuge "
+    r"e (?P<figli>un|uno|due|tre|[1-9]\d*) figli[oa]? su una massa "
+    r"(?:netta )?di (?P<massa>(?:\d{1,3}(?:\.\d{3})+|\d+)(?:,\d{1,2})?) euro[.?!]?$"
+)
+
+
 _CATEGORIE_CATASTALI_GRUPPO = re.compile(r"\bcategorie catastali (?:del )?gruppo ([a-f])\b")
 _RATEAZIONE_IMPOSTE = re.compile(r"\brateazion\w* (?:delle )?impost\w*\b")
 _UFFICIO_PER_COMUNE = re.compile(
@@ -249,6 +261,11 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if chiede_un_calcolo(testo) and re.search(r"\bprescrizione penale\b", testo):
         return "prescrizione_penale"
 
+    if _REVERSIBILITA_SOLO_CONIUGE.fullmatch(testo.strip()):
+        return "reversibilita"
+    if _RISERVA_CONIUGE_FIGLI.fullmatch(testo.strip()):
+        return "quote_riserva"
+
     if _CATEGORIE_CATASTALI_GRUPPO.search(testo):
         return "categorie_catastali"
     if _RATEAZIONE_IMPOSTE.search(testo) and chiede_un_calcolo(testo):
@@ -298,6 +315,9 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
         opzioni = sorgenti_opzioni(gestore)
     except Exception:
         opzioni = {}
+    from lex.strumenti.estrazione import normalizza
+
+    testo_calcolo = normalizza(domanda).strip()
     campi = _campi(tool, opzioni)
     if nuovo and tool not in {"rivalutazione_istat", "irpef"}:
         from lex.strumenti.estrazione import date_it
@@ -309,7 +329,27 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 f"il termine del deposito dipende dall'ultima ({_collegamento(tool)}).",
                 [], f"calcolatore_dati_mancanti:{tool}",
             )
-        if tool == "scorporo_iva":
+        if tool == "reversibilita":
+            from decimal import Decimal
+
+            caso = _REVERSIBILITA_SOLO_CONIUGE.fullmatch(testo_calcolo)
+            if caso:
+                pensione = Decimal(caso["importo"].replace(".", "").replace(",", "."))
+                valori = {
+                    "rev_pensione_annua": str(pensione * (13 if caso["periodo"] == "mensile" else 1)),
+                    "rev_coniuge": "1",
+                    "rev_reddito_beneficiario": "0",
+                }
+        elif tool == "quote_riserva":
+            caso = _RISERVA_CONIUGE_FIGLI.fullmatch(testo_calcolo)
+            if caso:
+                numero_figli = {"un": "1", "uno": "1", "due": "2", "tre": "3"}
+                valori = {
+                    "ris_patrimonio": caso["massa"].replace(".", "").replace(",", "."),
+                    "ris_coniuge": "1",
+                    "ris_figli": numero_figli.get(caso["figli"], caso["figli"]),
+                }
+        elif tool == "scorporo_iva":
             from lex.strumenti.estrazione import importi, percentuali
 
             somme, aliquote = importi(domanda), percentuali(domanda)
@@ -651,6 +691,18 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             dati.ipotesi.append("Nessun rimborso o anticipazione indicato")
     else:
         dati = estrai(domanda, campi)
+    if tool == "reversibilita":
+        if not nuovo and ("mensile" in testo_calcolo or "rev_reddito_beneficiario" not in dati.valori):
+            return RispostaCerta(
+                "Per calcolare la reversibilità indica la pensione lorda annua del defunto, "
+                "quali superstiti hanno diritto e il reddito annuo del beneficiario. "
+                f"Puoi anche compilare il calcolatore ({_collegamento(tool)}).",
+                [], "calcolatore_dati_mancanti:reversibilita",
+            )
+        if nuovo and caso and caso["periodo"] == "mensile":
+            dati.ipotesi.append("Pensione mensile del defunto corrisposta per 13 mensilità")
+    if tool == "quote_riserva" and nuovo:
+        dati.ipotesi.append("La massa indicata include già il calcolo di debiti e donazioni")
     if tool == "prescrizione_penale" and not nuovo:
         return RispostaCerta(
             "Indica distintamente il massimo edittale, il tipo di reato, la data del fatto e gli eventi "

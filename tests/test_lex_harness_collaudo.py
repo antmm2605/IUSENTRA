@@ -224,3 +224,19 @@ def test_termine_opposizione_riconosce_formulazioni_equivalenti(domanda):
     assert risposta is not None
     assert "30/11/2026" in risposta["answer"]
     assert "21/12/2026" not in risposta["answer"]
+
+
+def test_citazione_articolo_21_cpc_nella_chat():
+    from lex.orchestrator_http import _harness_http_payload
+
+    payload = _harness_http_payload("art. 21 c.p.c.", attachments=[], data={})
+    assert payload is not None
+    assert "diritti reali" in payload["answer"].lower()
+    assert any("normattiva" in fonte["url"] for fonte in payload["sources"])
+
+
+def test_citazione_articolo_separata_da_una_domanda_applicativa():
+    from lex.testi_ufficiali import riconosci_articolo
+
+    assert riconosci_articolo("art. 21 c.p.c.", solo_citazione=True)
+    assert riconosci_articolo("art. 21 c.p.c. quale foro se vendo casa?", solo_citazione=True) is None

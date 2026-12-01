@@ -166,30 +166,32 @@ _RICHIESTA_TESTO = re.compile(
 )
 
 
-def riconosci_articolo(domanda: str) -> RichiestaArticolo | None:
+def riconosci_articolo(domanda: str, *, solo_citazione: bool = False) -> RichiestaArticolo | None:
     """Riconosce la richiesta del testo di un articolo con atto identificato con certezza."""
-    testo = _norm(domanda)
-    m = re.search(_ART, testo)
+    testo = _norm(domanda).strip()
+    m = (re.match if solo_citazione else re.search)(_ART, testo)
     if not m:
         return None
     if not _RICHIESTA_TESTO.search(testo) and not re.fullmatch(r"\s*" + _ART + r".{0,40}", testo.strip()):
         return None
     numero = m.group(1) + (f"-{m.group(2)}" if m.group(2) else "")
     chiave = m.group(1) + (m.group(2) or "")
-    coda = testo[m.end():m.end() + 80]
+    coda = testo[m.end():] if solo_citazione else testo[m.end():m.end() + 80]
+    riconosci_coda = re.fullmatch if solo_citazione else re.match
+    fine = r"[\s.?!]*" if solo_citazione else ""
     for codice in CODICI:
         for sinonimo in codice.sinonimi:
             s = re.escape(_norm(sinonimo))
-            if re.match(rf"\s*(?:,\s*)?(?:comma \d+\s*,?\s*)?(?:del(?:la|l')?\s+)?{s}(?![a-z])", coda):
+            if riconosci_coda(rf"\s*(?:,\s*)?(?:comma \d+\s*,?\s*)?(?:del(?:la|l')?\s+)?{s}(?![a-z]){fine}", coda):
                 return RichiestaArticolo(numero, chiave, codice.etichetta, codice.urn)
-    noto = _atto_noto_dopo_articolo(coda)
+    noto = _atto_noto_dopo_articolo(coda, solo_citazione=solo_citazione)
     if noto is not None:
         # Codici e testi unici chiamati con il nome dell'uso forense (codice della strada, TUSL, TUB...): stesso elenco
         # della ricerca unica (lex/ricerca_unica/nomi_atti.py), così Lex e la pagina riconoscono gli stessi atti.
         return RichiestaArticolo(numero, chiave, f"{noto.nome} ({noto.sigla})" if noto.sigla != noto.nome else noto.nome,
                                  noto.urn)
     for modello, parte_urn, sigla in TIPI_ATTO:
-        ml = re.match(rf"\s*(?:,\s*)?(?:comma \d+\s*,?\s*)?(?:del(?:la|l')?\s+|della\s+)?(?:{modello})\s*(?:n\.?\s*)?(\d{{1,5}})\s*(?:/|,?\s*del)\s*(\d{{4}}|\d{{2}})\b", coda)
+        ml = riconosci_coda(rf"\s*(?:,\s*)?(?:comma \d+\s*,?\s*)?(?:del(?:la|l')?\s+|della\s+)?(?:{modello})\s*(?:n\.?\s*)?(\d{{1,5}})\s*(?:/|,?\s*del)\s*(\d{{4}}|\d{{2}})\b{fine}", coda)
         if ml:
             anno = ml.group(2)
             if len(anno) == 2:
@@ -198,14 +200,17 @@ def riconosci_articolo(domanda: str) -> RichiestaArticolo | None:
     return None
 
 
-def _atto_noto_dopo_articolo(coda: str):
+def _atto_noto_dopo_articolo(coda: str, *, solo_citazione: bool = False):
     """L'atto noto nominato subito dopo il numero dell'articolo («art. 186 del codice della strada»)."""
     from lex.ricerca_unica.nomi_atti import normalizza, trova_nomi
 
     testo = normalizza(coda)
     testo = re.sub(r"^(?:comma \d+ )?(?:del |della |dello |dell |d )?", "", testo)
     nomi = trova_nomi(testo)
-    return nomi[0][0] if nomi and nomi[0][1][0] == 0 else None
+    if not nomi or nomi[0][1][0] != 0:
+        return None
+    atto, (_, fine) = nomi[0]
+    return None if solo_citazione and testo[fine:].strip() else atto
 
 
 def _connessione(percorso: str | Path) -> sqlite3.Connection | None:

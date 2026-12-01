@@ -150,6 +150,10 @@ def e_racconto_di_fatti(testo: str) -> bool:
 def comprendi(testo: str) -> Comprensione:
     from .normalizzazione import normalizza_richiesta
 
+    from lex.testi_ufficiali import riconosci_articolo
+
+    if riconosci_articolo(testo, solo_citazione=True) is not None:
+        return Comprensione("norma", "", False, True, ["citazione di un articolo"])
     testo = normalizza_richiesta(testo)
     t = piano(testo)
     if not t:

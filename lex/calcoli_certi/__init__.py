@@ -316,6 +316,17 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
         dati = DatiEstratti(valori=valori)
     else:
         dati = estrai(domanda, campi)
+    if tool == "rendimento_bot":
+        from lex.strumenti.estrazione import normalizza
+
+        testo = normalizza(domanda)
+        prezzo = re.search(r"\bprezzo (\d+(?:,\d+)?) per 100 (?:di )?nominale\b", testo)
+        nominale = re.search(r"\bnominale (\d[\d.,]*) euro\b", testo)
+        if prezzo and nominale:
+            dati.valori["bot_prezzo"] = prezzo[1].replace(",", ".")
+            dati.valori["bot_nominale"] = nominale[1].replace(".", "").replace(",", ".")
+            if re.search(r"\b(?:zero commissioni|senza commissioni)\b", testo):
+                dati.valori["bot_commissioni"] = "0"
     if tool == "piano_ammortamento":
         from lex.strumenti.estrazione import normalizza
 

@@ -66,6 +66,9 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
     if not fascicolo_id and c.tipo != "redazione":
         from lex.risposte_certe import confronto_contributo_civile, distinzione_rinvio_ue, riparto_coniuge_figli
 
+        pena = _confronto_pena_abbreviato(domanda)
+        if pena is not None:
+            return pena
         rinvio = distinzione_rinvio_ue(domanda)
         if rinvio is not None:
             return _payload(domanda, rinvio.testo, 0.9, "Art. 267 TFUE e pronunce della Corte di giustizia.",
@@ -159,6 +162,35 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
               + (f"; {len(esito.citazioni_non_verificate)} riferimenti da controllare" if esito.citazioni_non_verificate else "")
               + ".")
     return _payload(domanda, esito.testo, esito.affidabilita, motivo, esito.fonti, esito.regola, esito.to_dict())
+
+
+def _confronto_pena_abbreviato(domanda: str) -> dict[str, Any] | None:
+    testo = normalizza(domanda)
+    caso = re.match(
+        r"^calcola la pena in rito abbreviato per un delitto con pena base di (\d+|uno|due|tre|quattro|cinque) ann[oi]\.",
+        testo,
+    )
+    if not caso or "in caso di mancata impugnazione" not in testo:
+        return None
+    numeri = {"uno": 1, "due": 2, "tre": 3, "quattro": 4, "cinque": 5}
+    anni = int(caso[1]) if caso[1].isdigit() else numeri[caso[1]]
+    if not 1 <= anni <= 30:
+        return None
+    from pct.calcolatori.pena_riti_alternativi import calcola
+
+    dati = {"pena_anni": anni, "pena_tipo_reato": "delitto", "pena_rito": "abbreviato"}
+    ordinaria = calcola(dati)["pena_finale_testo"]
+    ridotta = calcola({**dati, "pena_mancata_impugnazione": "1"})["pena_finale_testo"]
+    return _payload(
+        domanda,
+        f"**Rito abbreviato per un delitto:** dopo la riduzione di un terzo, **{ordinaria}** "
+        "(art. 442, comma 2, c.p.p.).\n\n"
+        "Se né l’imputato né il difensore impugnano la condanna, il giudice dell’esecuzione "
+        f"applica un ulteriore sesto alla pena risultante: **{ridotta}** (art. 442, comma 2-bis, c.p.p.).",
+        0.9, "Confronto tramite il calcolatore della pena.",
+        [{"title": "Art. 442 c.p.p.", "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art442"}],
+        "calcolatore:pena_riti_alternativi",
+    )
 
 
 def _risposta_da_rubrica(domanda: str, c) -> dict[str, Any] | None:

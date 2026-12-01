@@ -951,6 +951,16 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             if anni:
                 dati.valori["rivm_anno_base"], dati.valori["rivm_anno_target"] = anni.groups()
 
+    if tool == "impugnazione_licenziamento" and re.fullmatch(
+        r"entro quando devo impugnare (?:un |il )?licenziamento comunicato per iscritto il "
+        r"\d{1,2}/\d{1,2}/\d{4}[.?!]?", testo_calcolo,
+    ):
+        from lex.risposte_certe import date_nella_domanda
+
+        giorni = date_nella_domanda(domanda)
+        if len(giorni) == 1:
+            dati.valori["lic_imp_data_comunicazione"] = giorni[0].isoformat()
+            dati.ipotesi.append("La data indicata coincide con la ricezione della comunicazione scritta")
     if tool == "indennita_licenziamento" and not nuovo:
         anzianita = re.search(r"\b(\d+) anni di (?:anzianita|servizio)\b", testo_calcolo)
         if anzianita:

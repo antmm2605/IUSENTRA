@@ -84,8 +84,8 @@ def analizza_ricorso_di(c: Comprensione, f: Fatti) -> Analisi:
         Punto("Il decreto va notificato entro sessanta giorni dalla pronuncia (novanta se all'estero), altrimenti diventa "
               "inefficace.", [Rif("cpc:644", "sessanta giorni")]),
         Punto("L'intimato può proporre opposizione entro il termine fissato nel decreto, che decorre "
-              "dalla notificazione. L'art. 641 c.p.c. distingue le durate in base alla sua residenza.",
-              [Rif("cpc:641", "nello stesso termine")]),
+              "dalla notificazione. Per l’intimato residente in Italia il termine ordinario è di quaranta giorni, salvo diversa durata fissata nei limiti dell’art. 641 c.p.c.",
+              [Rif("cpc:641", "quaranta giorni")]),
     ]
     alternativa = ""
     if valore and a.giudice and f.sede_assistita and f.sede_assistita.lower() not in a.giudice.lower():

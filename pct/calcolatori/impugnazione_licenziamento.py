@@ -98,6 +98,11 @@ def calcola(payload: Mapping[str, Any]) -> Dict[str, Any]:
         titolo_attuale = "Licenziamento: impugnazione stragiudiziale (60 giorni)"
         norma_attuale = f"{NORMA_604}, primo comma"
 
+        if impugnazione is None:
+            note.append(
+                "Dalla spedizione dell’impugnazione decorrono i successivi centottanta giorni per il deposito "
+                "del ricorso o la richiesta di conciliazione o arbitrato (art. 6, secondo comma, L. 604/1966)."
+            )
         if impugnazione is not None:
             if impugnazione < decorrenza:
                 raise ValueError("L'impugnazione non può precedere la comunicazione del licenziamento.")

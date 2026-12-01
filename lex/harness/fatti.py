@@ -84,7 +84,7 @@ class Fatti:
             dopo = testo[m.end():m.end() + 42]
             riferito = re.search(
                 r"\b(?:valore (?:della causa|della domanda|della controversia)|controversia(?: civile)?|causa(?: civile)?|"
-                r"credit\w*|debit\w*|fattur\w*|pagamento|restituzione|risarcimento|prestito|"
+                r"credit\w*|debit\w*|fattur\w*|pagamento|restituzione|risarcimento(?: (?:dei danni|del danno) da (?:incidente|sinistro) stradale)?|prestito|"
                 r"mi deve|gli devo|mi devono|chiedo|reclamo|domando)"
                 r"(?: (?:residuo|contestato|richiesto|insolut\w*|complessivo|non pagato))?"
                 r"(?: (?:di|da|per|e di|pari a|ammonta a))?\s*[:=]?\s*$", prima,

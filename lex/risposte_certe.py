@@ -222,12 +222,8 @@ def risposta_termine_opposizione(testo: str) -> RispostaCerta | None:
         )}] if articolo else []
         return RispostaCerta(risposta, fonti, "effetti_fase_monitoria")
     richiesta_termine = chiede_termine_opposizione(testo)
-    richiesta_prossimo_passo = re.search(
-        r"\b(?:come (?:devo |dobbiamo )?proced\w*|cosa (?:devo |dobbiamo )?far\w*|cosa succede|quali effetti)\b",
-        _norm(testo),
-    )
     costituzione = chiede_costituzione_monitoria(testo)
-    if (richiesta_termine or richiesta_prossimo_passo or costituzione) and opposizione_gia_introdotta(testo):
+    if opposizione_gia_introdotta(testo):
         fonte = {"title": "Art. 645 c.p.c.", "url": collegamento_normattiva(
             "urn:nir:stato:regio.decreto:1940-10-28;1443", "645",
         )}

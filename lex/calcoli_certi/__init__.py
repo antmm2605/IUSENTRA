@@ -107,6 +107,13 @@ _VACAZIONI_CTU = re.compile(
 )
 
 
+_PIGNORAMENTO_STIPENDIO = re.compile(
+    r"^(?:simula|calcola) il pignoramento ordinario presso il datore di lavoro "
+    r"di uno stipendio netto mensile di [\d.,]+ euro,? senza altri pignoramenti o cessioni"
+    r"(?:\. indica la quota mensile)?[.?!]?$"
+)
+
+
 def nuovo_calcolo_richiesto(domanda: str) -> str:
     from lex.strumenti.scelta import scegli
     from lex.strumenti.scelta_calcoli import DATE_DEI_NUOVI_CALCOLI
@@ -139,6 +146,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
         r"\b(?:canon\w*|locazion\w*|affitt\w*|crediti? di lavoro)\b", testo,
     ):
         return "rivalutazione_istat"
+
+    if _PIGNORAMENTO_STIPENDIO.fullmatch(testo.strip()):
+        return "pignoramento"
 
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
     if len(scelte) != 1:
@@ -255,6 +265,11 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 "ctu_cpa_perc": "0",
                 "ctu_iva_perc": "0",
             }
+        elif tool == "pignoramento":
+            from lex.risposte_certe import importo_nella_domanda
+
+            valori = {"pig_tipo_reddito": "stipendio", "pig_tipo_credito": "ordinario",
+                      "pig_importo_netto": importo_nella_domanda(domanda)}
         else:
             valori = campi_espliciti(tool, domanda)
         if tool == "garanzia_vizi_vendita" and "gv_regime" not in valori:

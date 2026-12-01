@@ -291,3 +291,12 @@ def test_rivalutazione_foi_non_devia_sulla_locazione():
     assert "Indice base: **119,3**" in esito.testo
     assert "Indice fine: **121,3**" in esito.testo
     assert "€ 10.170,00" in esito.testo
+
+
+def test_simulazione_pignoramento_stipendio_dalla_chat():
+    esito = risposta_certa(
+        "Simula il pignoramento ordinario presso il datore di lavoro di uno stipendio netto mensile "
+        "di 1800 euro, senza altri pignoramenti o cessioni. Indica la quota mensile."
+    )
+    assert esito.tipo == "calcolatore:pignoramento"
+    assert "Quota massima: **€ 360,00**" in esito.testo

@@ -77,6 +77,31 @@ _SCONTO_PERCENTUALE = re.compile(
 )
 
 
+_FASCE_DANNO = {
+    "consenso_informato": (r"(?:per omesso )?consenso informato", "ci", "lieve|media|grave"),
+    "diffamazione": (r"(?:per )?diffamazione a mezzo stampa", "df", "tenue|modesta|media|elevata"),
+}
+_IMPROCEDIBILITA_CASO_BASE = re.compile(
+    r"^calcola l.improcedibilita in (?P<grado>appello|cassazione): "
+    r"fatto del \d{1,2}/\d{1,2}/\d{4}, sentenza del \d{1,2}/\d{1,2}/\d{4} "
+    r"con motivazione contestuale, impugnazione del \d{1,2}/\d{1,2}/\d{4}, "
+    r"senza proroghe o sospensioni[.?!]?$"
+)
+_PREAVVISO = re.compile(
+    r"^calcola l.indennita di licenziamento per mancato preavviso di (?P<mese>\d+(?:,\d+)?) "
+    r"mensilita con retribuzione mensile di (?:\d{1,3}(?:\.\d{3})+|\d+)(?:,\d{1,2})? euro[.?!]?$"
+)
+
+
+def _fascia_danno(testo: str, tool: str) -> re.Match[str] | None:
+    tema, _, fasce = _FASCE_DANNO[tool]
+    return re.fullmatch(
+        rf"calcola (?:il danno )?{tema}: fascia (?P<fascia>{fasce}), "
+        r"posizione (?P<posizione>\d{1,3}(?:,\d+)?)%[.?!]?",
+        testo,
+    )
+
+
 _ADR_CONDOMINIO = re.compile(
     r"^(?:calcola|verifica) la condizione di procedibilita(?:[: ]+mediazione o negoziazione)? "
     r"per una controversia di condominio[.?!]?$"
@@ -306,6 +331,13 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if chiede_un_calcolo(testo) and re.search(r"\bprescrizione penale\b", testo):
         return "prescrizione_penale"
 
+    for tool in _FASCE_DANNO:
+        if _fascia_danno(testo.strip(), tool):
+            return tool
+    if _IMPROCEDIBILITA_CASO_BASE.fullmatch(testo.strip()):
+        return "improcedibilita_penale"
+    if _PREAVVISO.fullmatch(testo.strip()):
+        return "indennita_licenziamento"
     if _ADR_CONDOMINIO.fullmatch(testo.strip()):
         return "procedibilita_adr"
     if _CODICE_FISCALE_ANAGRAFICA.fullmatch(testo.strip()):
@@ -432,6 +464,26 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                     f"Per inserire e motivare una personalizzazione, usa il calcolatore ({_collegamento(tool)}).",
                     [], f"calcolatore_dati_mancanti:{tool}",
                 )
+        elif tool in _FASCE_DANNO:
+            fascia = _fascia_danno(testo_calcolo, tool)
+            _, prefisso, _ = _FASCE_DANNO[tool]
+            posizione = float(fascia["posizione"].replace(",", "."))
+            if not 0 <= posizione <= 100:
+                return RispostaCerta("Indica una posizione compresa tra 0 e 100%.", [],
+                                    f"calcolatore_dati_mancanti:{tool}")
+            valori = {f"{prefisso}_fascia": fascia["fascia"], f"{prefisso}_posizione": posizione}
+        elif tool == "improcedibilita_penale":
+            date = date_it(domanda)
+            caso = _IMPROCEDIBILITA_CASO_BASE.fullmatch(testo_calcolo)
+            if len(date) != 3:
+                return RispostaCerta("Indica tre date distinte: fatto, sentenza, impugnazione.", [],
+                                    "calcolatore_dati_mancanti:improcedibilita_penale")
+            valori = dict(zip(("imp_data_fatto", "imp_data_pronuncia", "imp_data_impugnazione"), date))
+            valori.update({"imp_grado": caso["grado"], "imp_giorni_motivazione": "0"})
+        elif tool == "indennita_licenziamento":
+            preavviso = _PREAVVISO.fullmatch(testo_calcolo)
+            valori = estrai(domanda, campi).valori
+            valori.update({"lic_regime": "preavviso", "lic_mensilita_preavviso": preavviso["mese"]})
         elif tool == "procedibilita_adr":
             valori = {"adr_materia": "condominio", "adr_procedimento": "ordinario"}
         elif tool == "codice_fiscale":
@@ -847,6 +899,16 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             if anni:
                 dati.valori["rivm_anno_base"], dati.valori["rivm_anno_target"] = anni.groups()
 
+    if tool == "indennita_licenziamento" and not nuovo:
+        anzianita = re.search(r"\b(\d+) anni di (?:anzianita|servizio)\b", testo_calcolo)
+        if anzianita:
+            dati.valori["lic_anni_servizio"] = anzianita[1]
+        if dati.valori.get("lic_regime") != "preavviso":
+            return RispostaCerta(
+                "Per stimare l'indennità occorre distinguere causa del licenziamento, tipo di tutela, "
+                f"dimensione del datore e data di assunzione. Dettagli nello strumento ({_collegamento(tool)}).",
+                [], "calcolatore_dati_mancanti:indennita_licenziamento",
+            )
     if tool == "nota_credito":
         for segmento in domanda.split(";")[1:]:
             etichetta, separatore, valore = segmento.partition(":")

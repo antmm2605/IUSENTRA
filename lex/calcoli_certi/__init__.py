@@ -63,6 +63,13 @@ def _collegamento(tool: str) -> str:
     return f"/strumenti-legali/?tool={quote(tool)}"
 
 
+_QUOTA_PERCENTUALE = re.compile(
+    r"^(?:calcola(?:mi)?|quanto (?:fa|e)) (?:il )?"
+    r"(?P<percento>\d+(?:,\d+)?)\s*(?:%|per cento)\s+di\s+(?:€\s*)?"
+    r"(?P<base>\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?)(?:\s*(?:euro|€))?[.?!]?$"
+)
+
+
 def nuovo_calcolo_richiesto(domanda: str) -> str:
     from lex.strumenti.scelta import scegli
     from lex.strumenti.scelta_calcoli import DATE_DEI_NUOVI_CALCOLI
@@ -75,6 +82,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
 
     if re.match(r"^(?:conta|calcola) (?:il numero de[il] |i )?giorni (?:tra|fra) ", testo.strip()):
         return "conta_giorni"
+
+    if _QUOTA_PERCENTUALE.fullmatch(testo.strip()):
+        return "percentuali"
 
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
     if len(scelte) != 1:
@@ -138,6 +148,16 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 return RispostaCerta("Indica esattamente due date valide da confrontare.",
                                     [], "calcolatore_dati_mancanti:conta_giorni")
             valori = {"giorni_data_inizio": date[0].isoformat(), "giorni_data_fine": date[1].isoformat()}
+        elif tool == "percentuali":
+            from lex.strumenti.estrazione import normalizza
+
+            quota = _QUOTA_PERCENTUALE.fullmatch(normalizza(domanda).strip())
+            if quota is None:
+                return None
+            valori = {
+                "perc_base": float(quota["base"].replace(".", "").replace(",", ".")),
+                "perc_percento": float(quota["percento"].replace(",", ".")),
+            }
         else:
             valori = campi_espliciti(tool, domanda)
         if tool == "garanzia_vizi_vendita" and "gv_regime" not in valori:

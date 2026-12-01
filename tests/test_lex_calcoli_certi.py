@@ -232,3 +232,13 @@ def test_conteggio_giorni_in_chat(domanda, tipo):
     if tipo == "calcolatore:conta_giorni":
         assert "Giorni: **31**" in esito.testo
         assert "Giorni contando entrambe le date: **32**" in esito.testo
+
+
+@pytest.mark.parametrize(("domanda", "quota"), [
+    ("Calcola il 15% di 200 euro.", "30,00"),
+    ("Quanto fa il 2,5 per cento di € 2.400?", "60,00"),
+])
+def test_percentuale_di_un_importo_in_chat(domanda, quota):
+    esito = risposta_certa(domanda)
+    assert esito.tipo == "calcolatore:percentuali"
+    assert f"Quota: **€ {quota}**" in esito.testo

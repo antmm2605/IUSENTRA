@@ -77,6 +77,24 @@ _SCONTO_PERCENTUALE = re.compile(
 )
 
 
+_NOTIFICA_PEC_STESSO_GIORNO = re.compile(
+    r"^calcola il perfezionamento della notifica per pec con ricevuta di accettazione il "
+    r"\d{1,2}/\d{1,2}/\d{4} ore (?P<invio>\d{1,2}:\d{2}) e consegna lo stesso giorno "
+    r"ore (?P<consegna>\d{1,2}:\d{2})[.?!]?$"
+)
+_CUSTODIA_INIZIALE = re.compile(
+    r"^calcola la durata massima della custodia cautelare per un delitto punito con massimo "
+    r"(?P<anni>[1-9]\d*) anni di reclusione, custodia iniziata il "
+    r"\d{1,2}/\d{1,2}/\d{4}, fase indagini preliminari[.?!]?$"
+)
+_APPELLO_PENALE_CONTESTUALE = re.compile(
+    r"^calcola il termine per (?:le impugnazioni e opposizioni penali: )?appello "
+    r"(?:penale )?(?:della |contro la )sentenza con motivazione contestuale, "
+    r"(?:pronunciata|letta in udienza) il \d{1,2}/\d{1,2}/\d{4}, "
+    r"con imputato presente[.?!]?$"
+)
+
+
 _TABELLA_TASSI_ANNO = re.compile(
     r"^(?:mostrami |mostra )?(?:la )?tabella (?:dei )?tassi di interesse "
     r"(?P<tipo>legale|moratorio|di mora commerciale) (?:per il|del) (?P<anno>[12]\d{3})[.?!]?$"
@@ -278,6 +296,12 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if chiede_un_calcolo(testo) and re.search(r"\bprescrizione penale\b", testo):
         return "prescrizione_penale"
 
+    if _NOTIFICA_PEC_STESSO_GIORNO.fullmatch(testo.strip()):
+        return "perfezionamento_notifica"
+    if _CUSTODIA_INIZIALE.fullmatch(testo.strip()):
+        return "custodia_durata"
+    if _APPELLO_PENALE_CONTESTUALE.fullmatch(testo.strip()):
+        return "termini_penali"
     if _TABELLA_TASSI_ANNO.fullmatch(testo.strip()):
         return "tabella_tassi"
     mese_foi = _TABELLA_ISTAT_MESE.fullmatch(testo.strip())
@@ -394,6 +418,25 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                     f"Per inserire e motivare una personalizzazione, usa il calcolatore ({_collegamento(tool)}).",
                     [], f"calcolatore_dati_mancanti:{tool}",
                 )
+        elif tool in {"perfezionamento_notifica", "custodia_durata", "termini_penali"}:
+            giorni = date_it(domanda)
+            if len(giorni) != 1:
+                return RispostaCerta("Indica una sola data valida.", [], f"calcolatore_dati_mancanti:{tool}")
+            giorno = giorni[0]
+            if tool == "perfezionamento_notifica":
+                orari = _NOTIFICA_PEC_STESSO_GIORNO.fullmatch(testo_calcolo)
+                valori = {
+                    "not_canale": "pec", "not_data_invio": giorno, "not_data_consegna": giorno,
+                    "not_ora_invio": orari["invio"], "not_ora_consegna": orari["consegna"],
+                }
+            elif tool == "custodia_durata":
+                pena = _CUSTODIA_INIZIALE.fullmatch(testo_calcolo)
+                valori = {
+                    "cus_fase": "indagini", "cus_data_inizio_fase": giorno,
+                    "cus_data_inizio_esecuzione": giorno, "cus_pena_massima_anni": pena["anni"],
+                }
+            else:
+                valori = {"tp_atto": "impugnazione_sentenza", "tp_data_evento": giorno, "tp_motivazione": "contestuale"}
         elif tool == "scorporo_iva":
             from lex.strumenti.estrazione import importi, percentuali
 

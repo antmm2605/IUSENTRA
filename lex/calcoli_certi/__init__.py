@@ -755,6 +755,26 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             if anni:
                 dati.valori["rivm_anno_base"], dati.valori["rivm_anno_target"] = anni.groups()
 
+    if tool == "ravvedimento_operoso":
+        from lex.strumenti.estrazione import importi
+
+        somme = importi(domanda)
+        if len(somme) == 1 and re.search(r"\bversamento\b", testo_calcolo):
+            dati.valori["rav_imposta"] = somme[0]
+    if tool == "capitalizzazione_rendita":
+        anni = re.findall(r"\b([1-9]\d?) anni di perdita\b", testo_calcolo)
+        eta = re.findall(r"\b(?:uomo|donna) di (\d{1,3}) anni\b", testo_calcolo)
+        if len(eta) == 1:
+            dati.valori["cr_eta"] = eta[0]
+        if len(anni) == 1:
+            dati.valori["cr_anni"] = anni[0]
+        if re.search(r"\btasso\b", testo_calcolo):
+            return RispostaCerta(
+                "Il calcolatore risarcitorio usa coefficienti attuariali, non un tasso scelto nella domanda. "
+                f"Per usarlo indica età, sesso, reddito annuo perso e durata ({_collegamento(tool)}).",
+                [], "calcolatore_dati_mancanti:capitalizzazione_rendita",
+            )
+
     if tool == "interessi_acconti":
         from lex.risposte_certe import date_nella_domanda
         from lex.strumenti.estrazione import normalizza

@@ -52,7 +52,7 @@ def valore_leggibile(chiave: str, valore: Any) -> str:
     if isinstance(valore, (int, float)):
         if _TASSO.search(chiave):
             return f"{float(valore):g}".replace(".", ",") + "%"
-        if _EURO.search(chiave) and chiave not in {"indice_base", "anno_base", "mese_base", "totalOfficial", "totalVisible", "termine_base_anni"} and not chiave.endswith(("days", "giorni", "minuti")):
+        if _EURO.search(chiave) and chiave not in {"indice_base", "media_anno_base", "anno_base", "mese_base", "totalOfficial", "totalVisible", "termine_base_anni"} and not chiave.endswith(("days", "giorni", "minuti")):
             return euro(float(valore))
         return f"{valore:g}".replace(".", ",") if isinstance(valore, float) else str(valore)
     testo = str(valore)

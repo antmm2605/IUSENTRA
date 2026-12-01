@@ -133,6 +133,15 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
 
     indicata = strumento_indicato(domanda)
     dal_classificatore, scelta = False, None
+    if not indicata and c.tipo == "parere":
+        import re
+
+        from .significato import piano
+
+        quesito = piano(domanda)
+        if re.search(r"\be (?:obbligatori[ao]|necessari[ao]) (?:la )?mediazione\b|"
+                     r"\bla mediazione e (?:obbligatoria|necessaria)\b", quesito):
+            indicata = "mediazione_obbligatoria"
     if indicata:
         regola = next((r for r in REGOLE if r[0] == indicata), None)
     else:

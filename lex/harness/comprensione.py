@@ -48,7 +48,7 @@ ATTI: tuple[tuple[str, str], ...] = (
 )
 _VERBI_REDAZIONE = (
     r"(?:^|[.!?;:]\s*)\s*(?:(?:per favore|gentilmente)[, ]+)?"
-    r"(?:(?:redigi|redigimi|scrivi|scrivimi|prepara|preparami|predisponi|stendi|"
+    r"(?:(?:redigi|redigimi|scrivi|scrivimi|mi scrivi|prepara|preparami|prepariamo|predisponi|stendi|"
     r"compila|compilami|imposta|elabora|fammi|mi (?:serve|occorre) (?:una |la |un )?(?:bozza|atto))"
     r"|(?:vorrei|voglio|vogliamo|puoi|potresti) (?:che tu )?"
     r"(?:redigere|redigessi|scrivere|scrivessi|preparare|preparassi|predisporre|stendere|compilare)"

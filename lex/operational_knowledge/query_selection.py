@@ -86,6 +86,9 @@ def is_plain_receipt_query(question: str) -> bool:
 
 def is_plain_calendar_query(question: str) -> bool:
     text = question.casefold().replace('’', "'")
+    text = re.sub(r"\b(?:dammi|mostrami|indica)\s+(?:soltanto |solo )?il numero totale\b", "", text)
+    text = re.sub(r"\b(?:quant[ie] (?:impegni|appuntamenti|scadenze|udienze) risultano)\b",
+                  lambda m: "quali " + m.group().split()[1].replace("impegni", "appuntamenti"), text)
     words = set(re.findall(r'[^\W\d_]+', text, flags=re.UNICODE))
     calendar = {'agenda', 'appuntamenti', 'udienze', 'calendario', 'scadenziario', 'scadenze'}
     if not words.intersection(calendar):

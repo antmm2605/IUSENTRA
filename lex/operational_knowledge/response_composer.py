@@ -229,6 +229,10 @@ class OperationalResponseComposer:
                 lines.append('Giorni richiesti: ' + (_format_italian_date(start) if start == end else
                              f'dal {_format_italian_date(start)} al {_format_italian_date(end)}') + '.')
             rows = list(result.data or [])
+            if re.search(r"\b(?:soltanto|solo) il numero totale\b", question.casefold()):
+                if any(page.get(key) for key in ("has_more", "unknown_date_count", "unreadable_count")):
+                    return [f"{len(rows)} voci verificabili nella pagina. Il totale non è determinabile dai risultati disponibili."]
+                return [str(len(rows))]
             if rows:
                 lines.append(f"{len(rows)} {'voce' if len(rows) == 1 else 'voci'} in questa pagina" + ('; sono presenti altri risultati.' if page.get('has_more') else '.'))
                 for row in rows:

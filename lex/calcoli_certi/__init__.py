@@ -203,6 +203,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     ) and re.search(r"\b(?:ritenuta|ricevuta|netto|bollo)\b", testo):
         return "prestazione_occasionale"
 
+    if chiede_un_calcolo(testo) and re.search(r"\bimu\b", testo) and re.search(r"\bseconda casa\b", testo):
+        return "imu"
+
     if _TAEG_SENZA_SPESE.fullmatch(testo.strip()):
         return "taeg"
 
@@ -365,6 +368,29 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                     [], "calcolatore_dati_mancanti:prestazione_occasionale",
                 )
             valori = {"occ_compenso": somme[0], "occ_sostituto": "0" if privato else "1"}
+        elif tool == "imu":
+            from lex.strumenti.estrazione import importi, normalizza
+
+            testo = normalizza(domanda)
+            categorie = re.findall(r"\ba/([1-9])\b", testo)
+            rendita = importi(domanda)
+            aliquote = re.findall(r"\baliquota(?: comunale)? (?:dell'|del )?(\d+(?:,\d+)?)\s*%", testo)
+            quote = re.findall(r"\b(?:proprieta|possesso|quota) (?:al |del |di )?(\d+(?:,\d+)?)\s*%", testo)
+            mesi = re.findall(r"\b(\d{1,2}) mesi\b", testo)
+            if not all(len(voci) == 1 for voci in (categorie, rendita, aliquote, quote, mesi)) or re.search(
+                r"\b(?:comodato|inagibil\w*|storico|canone concordato|agevolazion\w*|riduzion\w*)\b", testo,
+            ):
+                return RispostaCerta(
+                    "Per il calcolo ordinario della seconda casa indica una categoria abitativa, la rendita catastale "
+                    "in euro, l’aliquota comunale in percentuale, la quota di possesso e il numero di mesi. "
+                    f"Per verificare le altre fattispecie apri lo strumento IMU ({_collegamento(tool)}).",
+                    [], "calcolatore_dati_mancanti:imu",
+                )
+            valori = {
+                "imu_gruppo": "a_non_a10", "imu_rendita": rendita[0],
+                "imu_aliquota": aliquote[0].replace(",", "."), "imu_quota": quote[0].replace(",", "."),
+                "imu_mesi": mesi[0], "imu_abitazione_principale": "0",
+            }
         elif tool == "taeg":
             from lex.risposte_certe import importo_nella_domanda
             from lex.strumenti.estrazione import normalizza

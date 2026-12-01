@@ -405,7 +405,7 @@ DATE_DEI_NUOVI_CALCOLI = {
     },
     "deposito_ricorso_cassazione": {"cass_dep_notifica_1": r"notificat\w*|notifica(?:zione)?"},
     "controricorso_cassazione": {
-        "cass_contr_notifica": (r"(?:notificat\w*|notifica(?:zione)?)"
+        "cass_contr_notifica": (r"(?:notifica(?:zione)? del ricorso|notificat\w*|notifica(?:zione)?)"
                                r"(?: (?:al(?:la)? |a |all')(?:(?:mi[oa]|tu[oa]|su[oa]) )?"
                                r"(?:assistit\w*|intimat\w*|ricorrent\w*|resistent\w*|controparte))?"),
     },

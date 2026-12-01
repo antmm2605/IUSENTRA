@@ -100,3 +100,15 @@ def test_stima_motivata_presentata_come_tale_con_le_voci_da_completare(monkeypat
     assert esito is not None and esito.tipo == "calcolatore:lite_temeraria"
     assert "stima motivata del software" in esito.testo
     assert "Da completare prima di una proposta:" in esito.testo
+
+
+def test_interessi_con_acconto_non_ignora_il_versamento():
+    domanda = "Calcola gli interessi con acconti su 10.000 euro dal 01/01/2025 al 31/12/2025"
+    esito = risposta_calcolatore(
+        domanda + ", con acconto di 2.000 euro pagato il 30/06/2025.",
+        GestioneStrumentiLegali,
+    )
+    assert esito is not None and esito.tipo == "calcolatore:interessi_acconti"
+    assert "€ 2.000,00" in esito.testo
+    incompleto = risposta_calcolatore(domanda + ", con acconto di 2.000 euro.", GestioneStrumentiLegali)
+    assert incompleto is not None and incompleto.tipo == "calcolatore_dati_mancanti:interessi_acconti"

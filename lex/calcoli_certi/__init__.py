@@ -657,6 +657,32 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             f"che incidono sul termine, oppure completa il calcolatore ({_collegamento(tool)}).",
             [], "calcolatore_dati_mancanti:prescrizione_penale",
         )
+    if tool == "interessi_acconti":
+        from lex.risposte_certe import date_nella_domanda
+        from lex.strumenti.estrazione import normalizza
+
+        testo = normalizza(domanda)
+        # Each payment clause must supply its own amount and date.
+        pagamenti = re.split(r"\bacconto\b", testo)
+        righe = []
+        for pagamento in pagamenti[1:]:
+            importi = re.findall(r"(?<![\d.,])(\d[\d.,]*)\s*(?:euro|€)", pagamento)
+            date = date_nella_domanda(pagamento)
+            if len(importi) == len(date) == 1:
+                importo = importi[0].replace(".", "")
+                righe.append(f"{date[0].isoformat()} {importo}")
+        date_periodo = date_nella_domanda(pagamenti[0])
+        if righe and len(righe) == len(pagamenti) - 1 and len(date_periodo) == 2:
+            dati.valori["acc_data_inizio"], dati.valori["acc_data_fine"] = (
+                giorno.isoformat() for giorno in date_periodo
+            )
+            dati.valori["acc_acconti"] = "\n".join(righe)
+        elif len(pagamenti) > 1 or not re.search(r"\bsenza acconti\b", testo):
+            return RispostaCerta(
+                "Indica per ogni acconto l'importo in euro e la data di pagamento, "
+                "oppure specifica «senza acconti».",
+                [], "calcolatore_dati_mancanti:interessi_acconti",
+            )
     if tool == "rendimento_bot":
         from lex.strumenti.estrazione import normalizza
 

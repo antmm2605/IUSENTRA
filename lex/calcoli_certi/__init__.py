@@ -114,6 +114,13 @@ _PIGNORAMENTO_STIPENDIO = re.compile(
 )
 
 
+_TAEG_SENZA_SPESE = re.compile(
+    r"^calcola il taeg di un finanziamento da [\d.,]+ euro al tan del (?P<tan>\d+(?:,\d+)?)%, "
+    r"in (?P<anni>un|uno|\d+) ann[oi] con (?P<rate>\d+) rate mensili, "
+    r"senza spese iniziali, periodiche o per rata[.?!]?$"
+)
+
+
 def nuovo_calcolo_richiesto(domanda: str) -> str:
     from lex.strumenti.scelta import scegli
     from lex.strumenti.scelta_calcoli import DATE_DEI_NUOVI_CALCOLI
@@ -158,6 +165,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
 
     if re.match(r"^calcola il tfr teorico lordo maturato in un solo anno con retribuzione utile annua", testo.strip()) and "nessun montante pregresso" in testo:
         return "tfr"
+
+    if _TAEG_SENZA_SPESE.fullmatch(testo.strip()):
+        return "taeg"
 
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
     if len(scelte) != 1:
@@ -274,6 +284,18 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 "ctu_cpa_perc": "0",
                 "ctu_iva_perc": "0",
             }
+        elif tool == "taeg":
+            from lex.risposte_certe import importo_nella_domanda
+            from lex.strumenti.estrazione import normalizza
+
+            piano = _TAEG_SENZA_SPESE.fullmatch(normalizza(domanda).strip())
+            anni = 1 if piano["anni"] in {"un", "uno"} else int(piano["anni"])
+            if int(piano["rate"]) != anni * 12:
+                return RispostaCerta("Durata e numero di rate mensili non coincidono. Quale dato devo usare?",
+                                    [], "calcolatore_dati_mancanti:taeg")
+            valori = {"taeg_capitale": importo_nella_domanda(domanda), "taeg_tan": piano["tan"].replace(",", "."),
+                      "taeg_durata_anni": anni, "taeg_rate_anno": 12, "taeg_spese_iniziali": 0,
+                      "taeg_spese_rata": 0, "taeg_spese_annue": 0}
         elif tool == "tfr":
             from lex.risposte_certe import importo_nella_domanda
 

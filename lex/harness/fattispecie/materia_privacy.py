@@ -107,6 +107,12 @@ DATA_BREACH = Scheda(
     dati=["ruolo di chi ha ricevuto la notizia (titolare o responsabile)",
           "momento in cui il titolare ha avuto conoscenza della violazione",
           "rischio per gli interessati e misure effettivamente adottate"],
+    sinonimi=("violazione dei dati personali", "notifica di data breach"),
+    situazioni=(
+        "Il titolare scopre un accesso non autorizzato a dati personali e chiede se deve notificare la violazione.",
+        "Il responsabile scopre una perdita di dati personali e chiede quando avvisare il titolare.",
+        "Una violazione presenta un rischio elevato e il titolare chiede se deve informare gli interessati.",
+    ),
     extra=_ruolo_data_breach,
 )
 

@@ -73,6 +73,9 @@ def test_valori_in_formato_italiano():
     assert valore_leggibile("rate", 2.5) == "2,5%"
     assert valore_leggibile("start_date", "2024-01-31") == "31/01/2024"
     assert valore_leggibile("days", 366) == "366"
+    assert valore_leggibile("totale_minuti", 151) == "151"
+    assert valore_leggibile("spese_generali_percent", 15) == "15%"
+    assert valore_leggibile("tariffa_oraria", 250) == "€ 250,00"
 
 
 def test_date_eta_punti_e_giorni_nominati_vanno_al_campo_giusto():

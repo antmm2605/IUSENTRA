@@ -206,6 +206,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if chiede_un_calcolo(testo) and re.search(r"\bimu\b", testo) and re.search(r"\bseconda casa\b", testo):
         return "imu"
 
+    if chiede_un_calcolo(testo) and re.search(r"\bimpost[ae] (?:di |sulla )successione\b", testo):
+        return "imposte_successione"
+
     if _TAEG_SENZA_SPESE.fullmatch(testo.strip()):
         return "taeg"
 
@@ -391,6 +394,22 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 "imu_aliquota": aliquote[0].replace(",", "."), "imu_quota": quote[0].replace(",", "."),
                 "imu_mesi": mesi[0], "imu_abitazione_principale": "0",
             }
+        elif tool == "imposte_successione":
+            from lex.strumenti.estrazione import importi, normalizza
+
+            testo = normalizza(domanda)
+            somme = importi(domanda)
+            coniuge = re.search(r"\bconiuge (?:unic[oa] erede|beneficiari[oa])\b", testo)
+            quota = re.search(r"\b(?:quota (?:netta|devoluta)|patrimonio netto)\b", testo)
+            if (len(somme) != 1 or not coniuge or not quota or "senza immobili" not in testo
+                    or re.search(r"\b(?:disabilita|handicap|donazion\w*|rinunci\w*)\b", testo)):
+                return RispostaCerta(
+                    "Per il calcolo servono la quota netta del singolo beneficiario, il rapporto con il defunto "
+                    "e l’indicazione degli immobili o di eventuali franchigie speciali. "
+                    f"Puoi compilare tutti i dati nello strumento ({_collegamento(tool)}).",
+                    [], "calcolatore_dati_mancanti:imposte_successione",
+                )
+            valori = {"succ_quota": somme[0], "succ_rapporto": "coniuge_linea_retta", "succ_valore_immobili": "0"}
         elif tool == "taeg":
             from lex.risposte_certe import importo_nella_domanda
             from lex.strumenti.estrazione import normalizza
@@ -421,6 +440,8 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 [], f"calcolatore_dati_mancanti:{tool}",
             )
         dati = DatiEstratti(valori=valori)
+        if tool == "imposte_successione":
+            dati.ipotesi.append("Franchigia ordinaria per il coniuge")
         if tool == "prestazione_occasionale" and not senza_rimborsi:
             dati.ipotesi.append("Nessun rimborso o anticipazione indicato")
     else:

@@ -50,7 +50,7 @@ def is_plain_notification_query(question: str) -> bool:
     domain = {'notifiche', 'notificazioni'}
     if not domain.intersection(words):
         return False
-    translated = re.sub(r'\b(?:notifiche|notificazioni)\b', 'pec', text)
+    translated = re.sub(r'\b(?:notifiche|notificazioni)(?: legali)?\b', 'pec', text)
     translated = re.sub(r'\b(?:accettate|accettata|notificare|preparare)\b', '', translated)
     translated = re.sub(r'\bfare\b', '', translated)
     return is_plain_pec_query(translated)

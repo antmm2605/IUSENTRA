@@ -424,6 +424,12 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             if len(eta) == 1:
                 valori.setdefault("db_eta", eta[0])
             valori["db_ambito"] = "circolazione"
+            punti = re.findall(r"\b(\d{1,3}) punti di invalidita permanente\b", testo)
+            valori.pop("db_perc_ip", None)
+            if len(punti) == 1:
+                valori["db_perc_ip"] = punti[0]
+            if not re.search(r"\b(?:data (?:del )?sinistro|sinistro del)\s*[:=]?\s*\d", testo):
+                valori.pop("db_data_sinistro", None)
             parziale = re.search(r"\b(\d+) giorni di inabilita (?:temporanea )?parziale al (\d+)\s*%", testo)
             if parziale and parziale[2] in {"25", "50", "75"}:
                 valori["db_giorni_itp"], valori["db_perc_itp"] = parziale.groups()

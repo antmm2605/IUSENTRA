@@ -276,3 +276,18 @@ def test_vacazioni_ctu_senza_accessori_dalla_chat():
     esito = risposta_certa("Calcola il compenso del CTU per 3 vacazioni, senza spese, IVA o contributi.")
     assert esito.tipo == "calcolatore:ctu"
     assert "€ 44,04" in esito.testo
+
+
+def test_rivalutazione_foi_non_devia_sulla_locazione():
+    from lex.harness.http import payload_harness
+
+    domanda = (
+        "Calcola la rivalutazione ISTAT con indice FOI su 10000 euro da aprile 2024 ad aprile 2025. "
+        "Indica gli indici di partenza e arrivo."
+    )
+    esito = risposta_certa(domanda)
+    payload = payload_harness(domanda, risposta_certa=lambda q: risposta_certa(q).testo)
+    assert payload["lex_harness"]["rule"] == "motori_certi"
+    assert "Indice base: **119,3**" in esito.testo
+    assert "Indice fine: **121,3**" in esito.testo
+    assert "€ 10.170,00" in esito.testo

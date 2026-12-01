@@ -2222,7 +2222,9 @@ class GestioneStrumentiLegali:
         mesi = {1:"gennaio",2:"febbraio",3:"marzo",4:"aprile",5:"maggio",6:"giugno",
                 7:"luglio",8:"agosto",9:"settembre",10:"ottobre",11:"novembre",12:"dicembre"}
         notes.append(
-            f"Formula: {format_euro_it(importo)} × ({indice_fine} / {indice_base}) = {format_euro_it(importo_rivalutato)}."
+            f"Variazione FOI: (({indice_fine} / {indice_base}) − 1) × 100, arrotondata a un decimale: "
+            f"{variazione_perc:g}%. Importo rivalutato: {format_euro_it(importo)} × "
+            f"(1 + {variazione_perc:g} / 100) = {format_euro_it(importo_rivalutato)}."
         )
         pubblicato_base = self.norme.istat_index_pubblicato(tipo, anno_base, mese_base) or {}
         pubblicato_fine = self.norme.istat_index_pubblicato(tipo, anno_fine, mese_fine) or {}

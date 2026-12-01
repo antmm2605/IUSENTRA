@@ -18,10 +18,10 @@ _ETICHETTE = {
     "interest": "Interessi", "rate": "Tasso annuo", "reference_rate": "Tasso di riferimento",
     "eta": "Età", "perc_ip": "Invalidità permanente (punti)", "giorni_itt": "Giorni di inabilità totale",
     "giorni_itp": "Giorni di inabilità parziale", "perc_itp": "Percentuale dell'inabilità parziale",
-    "totale": "Totale", "subtotale": "Subtotale",
+    "totale": "Totale", "subtotale": "Subtotale", "variazione_perc": "Variazione",
 }
-_EURO = re.compile(r"(total|totale|importo|interest|interessi|amount|capital|valore|base|compens|quota|spese|contributo|imposta|anticipazione|netto|lordo|imponibile|tariffa_oraria|^iva$|residuo|canone|indennit|somma)")
-_TASSO = re.compile(r"(rate|tasso|aliquota|percent)")
+_EURO = re.compile(r"(total|totale|importo|interest|interessi|amount|capital|valore|base|compens|quota|spese|contributo|imposta|anticipazione|^differenza$|netto|lordo|imponibile|tariffa_oraria|^iva$|residuo|canone|indennit|somma)")
+_TASSO = re.compile(r"(rate|tasso|aliquota|percent|^variazione_perc$)")
 _DATA_ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _TECNICHE = re.compile(r"(^|_)(code|codice|id|url|mode|tipo|categoria|grado|valore_tipo)$")
 
@@ -44,7 +44,7 @@ def valore_leggibile(chiave: str, valore: Any) -> str:
     if isinstance(valore, (int, float)):
         if _TASSO.search(chiave):
             return f"{float(valore):g}".replace(".", ",") + "%"
-        if _EURO.search(chiave) and not chiave.endswith(("days", "giorni", "minuti")):
+        if _EURO.search(chiave) and chiave not in {"indice_base", "anno_base", "mese_base"} and not chiave.endswith(("days", "giorni", "minuti")):
             return euro(float(valore))
         return f"{valore:g}".replace(".", ",") if isinstance(valore, float) else str(valore)
     testo = str(valore)

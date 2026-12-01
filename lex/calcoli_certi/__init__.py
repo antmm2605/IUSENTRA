@@ -135,6 +135,11 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if _VACAZIONI_CTU.fullmatch(testo.strip()):
         return "ctu"
 
+    if re.match(r"^calcola (?:la )?rivalutazione (?:monetaria )?istat\b", testo.strip()) and not re.search(
+        r"\b(?:canon\w*|locazion\w*|affitt\w*|crediti? di lavoro)\b", testo,
+    ):
+        return "rivalutazione_istat"
+
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
     if len(scelte) != 1:
         return ""
@@ -169,7 +174,7 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
     except Exception:
         opzioni = {}
     campi = _campi(tool, opzioni)
-    if nuovo:
+    if nuovo and tool != "rivalutazione_istat":
         from lex.strumenti.estrazione import date_it
         from lex.strumenti.scelta_calcoli import campi as campi_espliciti
 

@@ -22,6 +22,10 @@ _ETICHETTE = {
     "totalVisible": "Uffici mostrati",
     "primaryCount": "Uffici principali",
     "offices": "Uffici competenti",
+    "name": "Nome", "address": "Indirizzo", "city": "Comune",
+    "termine_base_anni": "Termine base (anni)",
+    "data_prescrizione_base": "Data di prescrizione base",
+    "data_prescrizione_massima": "Data di prescrizione massima",
     "totale": "Totale", "subtotale": "Subtotale", "variazione_perc": "Variazione",
 }
 _EURO = re.compile(r"(total|totale|importo|interest|interessi|amount|capital|valore|base|compens|quota|spese|contributo|imposta|anticipazione|ritenuta_fiscale|^ritenuta_acconto$|^incremento_mensile$|^prima_rata$|^seconda_rata$|^rigo_differenza$|^bollo$|^detrazione$|^franchigia$|^rimborsi$|^rata_attuale$|^rata_nuova$|^risparmio_per_rata$|^rata$|^rata_iniziale$|^rata_finale$|^differenza$|netto|lordo|imponibile|^reddito$|^irpef_lorda$|tariffa_oraria|^iva$|residuo|canone|indennit|somma)")
@@ -48,7 +52,7 @@ def valore_leggibile(chiave: str, valore: Any) -> str:
     if isinstance(valore, (int, float)):
         if _TASSO.search(chiave):
             return f"{float(valore):g}".replace(".", ",") + "%"
-        if _EURO.search(chiave) and chiave not in {"indice_base", "anno_base", "mese_base", "totalOfficial", "totalVisible"} and not chiave.endswith(("days", "giorni", "minuti")):
+        if _EURO.search(chiave) and chiave not in {"indice_base", "anno_base", "mese_base", "totalOfficial", "totalVisible", "termine_base_anni"} and not chiave.endswith(("days", "giorni", "minuti")):
             return euro(float(valore))
         return f"{valore:g}".replace(".", ",") if isinstance(valore, float) else str(valore)
     testo = str(valore)
@@ -67,7 +71,8 @@ def righe_sintetiche(risultato: dict[str, Any], limite: int = 12) -> list[str]:
         # prima i risultati in euro, poi i dati usati: il totale non resta mai fuori dal limite
         importo = isinstance(valore, (int, float)) and not isinstance(valore, bool) and bool(_EURO.search(chiave))
         chiave_valore = "somma_pesi" if chiave == "totale_quote" and "riparto" in risultato else chiave
-        righe.append((0 if importo else 1, f"- {etichetta(chiave.removesuffix('_label'))}: **{valore_leggibile(chiave_valore, valore)}**"))
+        principale = chiave in {"data_prescrizione_base", "data_prescrizione_massima", "termine_base_anni"}
+        righe.append((0 if importo or principale else 1, f"- {etichetta(chiave.removesuffix('_label'))}: **{valore_leggibile(chiave_valore, valore)}**"))
     return [riga for _, riga in sorted(righe, key=lambda r: r[0])][:limite]
 
 

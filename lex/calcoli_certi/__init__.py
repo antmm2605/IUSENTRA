@@ -244,6 +244,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     ):
         return "onorari_forensi"
 
+    if chiede_un_calcolo(testo) and re.search(r"\bprescrizione penale\b", testo):
+        return "prescrizione_penale"
+
     if _TAEG_SENZA_SPESE.fullmatch(testo.strip()):
         return "taeg"
 
@@ -543,6 +546,25 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             valori = {"onorari_valore": somme[0], "onorari_materia": "CIVILE_COGN", "onorari_grado": "GIUDICE_DI_PACE",
                       "onorari_complessita": "media",
                       "onorari_includi_spese_generali": "0" if "senza spese generali" in testo else "1"}
+        elif tool == "prescrizione_penale":
+            from lex.risposte_certe import analizza_date_domanda
+            from lex.strumenti.estrazione import normalizza
+
+            testo = normalizza(domanda)
+            date, errori = analizza_date_domanda(domanda)
+            pena = re.search(r"\b(delitto|contravvenzione) con (?:pena massima|massimo edittale) di ([1-9]\d?) anni\b", testo)
+            if (not pena or errori or len(date) != 1
+                    or not re.search(r"\bsenza sospensioni (?:o|e) interruzioni\b", testo)
+                    or re.search(r"\b(?:raddoppi\w*|sentenz\w*|ergastolo|aggravat\w*|recidiv\w*)\b", testo)):
+                return RispostaCerta(
+                    "Per una simulazione con pena temporanea indica tipo di reato, massimo edittale, "
+                    "data di consumazione e se ci sono sospensioni o interruzioni. Per i regimi speciali "
+                    f"o le date delle sentenze usa i campi dedicati ({_collegamento(tool)}).",
+                    [], "calcolatore_dati_mancanti:prescrizione_penale",
+                )
+            valori = {"presc_data_fatto": date[0].isoformat(), "presc_massimo_edittale_anni": pena[2],
+                      "presc_ergastolo": "0", "presc_contravvenzione": "1" if pena[1] == "contravvenzione" else "0",
+                      "presc_raddoppio": "0", "presc_giorni_sospensione": "0", "presc_coeff_interruzione": "1"}
         elif tool == "taeg":
             from lex.risposte_certe import importo_nella_domanda
             from lex.strumenti.estrazione import normalizza
@@ -575,12 +597,20 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
         dati = DatiEstratti(valori=valori)
         if tool == "usufrutto" and not quote:
             dati.ipotesi.append("Intera proprietà")
+        if tool == "prescrizione_penale":
+            dati.ipotesi.append("Simulazione del termine base, senza raddoppio e senza sentenza di primo grado")
         if tool == "imposte_successione":
             dati.ipotesi.append("Franchigia ordinaria per il coniuge")
         if tool == "prestazione_occasionale" and not senza_rimborsi:
             dati.ipotesi.append("Nessun rimborso o anticipazione indicato")
     else:
         dati = estrai(domanda, campi)
+    if tool == "prescrizione_penale" and not nuovo:
+        return RispostaCerta(
+            "Indica distintamente il massimo edittale, il tipo di reato, la data del fatto e gli eventi "
+            f"che incidono sul termine, oppure completa il calcolatore ({_collegamento(tool)}).",
+            [], "calcolatore_dati_mancanti:prescrizione_penale",
+        )
     if tool == "rendimento_bot":
         from lex.strumenti.estrazione import normalizza
 
@@ -622,6 +652,13 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
         return None
     if not isinstance(risultato, dict):
         return None
+    if tool == "uffici_competenti":
+        dettagli = [
+            {k: ufficio[k] for k in ("name", "address", "city", "pec", "email") if ufficio.get(k)}
+            for ufficio in risultato.get("offices", [])
+        ]
+        fonte = risultato.get("source")
+        risultato = {**risultato, "offices": dettagli, "sources": [fonte] if isinstance(fonte, dict) else []}
     scheda = risultato.get("scheda_di_calcolo") if isinstance(risultato.get("scheda_di_calcolo"), dict) else None
     if scheda is not None:
         # Stima motivata: conti sui dati e sulle ipotesi, non un importo stabilito dalla legge.

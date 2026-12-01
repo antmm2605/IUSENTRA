@@ -181,6 +181,13 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if re.match(r"^calcola il tfr teorico lordo maturato in un solo anno con retribuzione utile annua", testo.strip()) and "nessun montante pregresso" in testo:
         return "tfr"
 
+    from lex.calcoli_certi.riconoscimento import chiede_un_calcolo
+
+    if chiede_un_calcolo(testo) and re.search(r"\birpef lorda\b", testo) and not re.search(
+        r"\b(?:accont[oi]|detrazion\w*|rateazion\w*|confront\w*)\b", testo,
+    ):
+        return "irpef"
+
     if _TAEG_SENZA_SPESE.fullmatch(testo.strip()):
         return "taeg"
 
@@ -224,7 +231,7 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
     except Exception:
         opzioni = {}
     campi = _campi(tool, opzioni)
-    if nuovo and tool != "rivalutazione_istat":
+    if nuovo and tool not in {"rivalutazione_istat", "irpef"}:
         from lex.strumenti.estrazione import date_it
         from lex.strumenti.scelta_calcoli import campi as campi_espliciti
 

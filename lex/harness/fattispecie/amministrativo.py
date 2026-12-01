@@ -80,7 +80,7 @@ def riconosci_accesso(c: Comprensione, f: Fatti) -> int:
     if re.search(r"accesso (?:agli |ai )?(?:atti|documenti)|istanza di accesso|diritto di accesso|accesso documentale", t) and not re.search(_GARA, t):
         return 5
     return 5 if re.search(r"\baccesso\b|copia (?:del fascicolo|degli atti|dei documenti)", t) and re.search(
-        r"comune|amministrazion|regione|ministero|prefettur|questur|\bpa\b|provincia|ufficio tecnico|pratica edilizia", t) else 0
+        r"comune|amministrazion|regione|ministero|prefettur|questur|\bpa\b|\basl\b|azienda sanitaria locale|provincia|ufficio tecnico|pratica edilizia", t) else 0
 
 
 def analizza_accesso(c: Comprensione, f: Fatti) -> Analisi:

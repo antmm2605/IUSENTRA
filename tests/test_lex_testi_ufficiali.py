@@ -220,6 +220,7 @@ def test_articolo_ue_attribuisce_la_fonte_a_eurlex(monkeypatch, tmp_path):
     articolo = {
         "estremi": "TFUE",
         "link_ufficiale": link,
+        "fonti": [{"nome": "Testi vigenti (Normattiva)"}],
         "dettagli": {
             "genere": "articolo",
             "numero": "267",

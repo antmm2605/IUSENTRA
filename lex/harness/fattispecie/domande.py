@@ -146,6 +146,28 @@ def riconosci_opposizione_atti(c: Comprensione, f: Fatti) -> int:
 
 
 def analizza_opposizione_atti(c: Comprensione, f: Fatti) -> Analisi:
+    t = _t(f)
+    pagamento = re.search(
+        r"\bdebitor\w* ha (?:gia )?pagato integralmente dopo (?:la formazione del titolo|il titolo)", t,
+    )
+    ipotesi_formale = re.search(r"\bse si contestasse (?:soltanto |solo )?un vizio formale\b", t)
+    if pagamento and ipotesi_formale and "precetto" in t:
+        a = Analisi("distinzione_opposizioni_esecutive", "esecuzione")
+        a.conclusione = [
+            Punto("Il pagamento integrale successivo al titolo, se provato, riguarda il diritto di procedere "
+                  "a esecuzione forzata. La contestazione rientra nell'art. 615 c.p.c. Se l'esecuzione deve ancora "
+                  "iniziare, si propone opposizione a precetto con citazione. Se è già iniziata, va verificata "
+                  "la fase per il ricorso al giudice dell'esecuzione e per i relativi limiti.",
+                  [Rif("cpc:615", "non e ancora iniziata")]),
+            Punto("Nel caso alternativo di un solo vizio formale del precetto, si applica l'art. 617 c.p.c. "
+                  "Per il precetto, se l'esecuzione deve ancora iniziare, il termine è di venti giorni dalla notificazione.",
+                  [Rif("cpc:617", "venti giorni")]),
+        ]
+        a.dati_mancanti = [
+            "Titolo, precetto e prova della notifica; verificare se e quando è iniziata l'esecuzione.",
+            "Quietanza o prova del pagamento, con data, importo e collegamento al credito portato dal titolo.",
+        ]
+        return a
     a = Analisi("opposizione_atti_esecutivi", "esecuzione")
     a.conclusione = [Punto("L'opposizione agli atti esecutivi si propone entro venti giorni dalla notificazione del titolo "
                            "o del precetto, oppure dal compimento dell'atto esecutivo contestato o dalla sua conoscenza.",

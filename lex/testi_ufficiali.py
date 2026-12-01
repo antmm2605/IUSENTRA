@@ -518,7 +518,7 @@ def _articolo_dalla_ricerca_unica(domanda: str, richiesta: RichiestaArticolo) ->
             "",
             f"Fonte ufficiale: {collegamento}",
         ]
-        if raccolte:
+        if raccolte and fonte != "EUR-Lex":
             righe.append(f"Fonti della biblioteca: {raccolte}.")
         if dettagli.get("aggiornato_con_note"):
             righe.append(f"Il testo riporta le parole vigenti indicate nelle note di aggiornamento di {fonte}.")

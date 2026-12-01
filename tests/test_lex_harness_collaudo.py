@@ -240,3 +240,16 @@ def test_citazione_articolo_separata_da_una_domanda_applicativa():
 
     assert riconosci_articolo("art. 21 c.p.c.", solo_citazione=True)
     assert riconosci_articolo("art. 21 c.p.c. quale foro se vendo casa?", solo_citazione=True) is None
+
+
+def test_pagamento_effettivo_distinto_dal_vizio_formale_ipotetico():
+    from lex.harness.http import payload_harness
+
+    payload = payload_harness(
+        "Il debitore ha pagato integralmente dopo la formazione del titolo, prima della notifica del precetto. "
+        "Il creditore notifica ugualmente il precetto. Quale opposizione è pertinente e che cosa cambierebbe "
+        "se si contestasse soltanto un vizio formale del precetto? Indica fatti da provare e norme."
+    )
+    assert payload["lex_harness"]["rule"] == "distinzione_opposizioni_esecutive"
+    assert "art. 615 c.p.c." in str(payload)
+    assert "art. 617 c.p.c." in str(payload)

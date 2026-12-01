@@ -14,6 +14,24 @@ from .modello import Analisi
 DA = "[da completare]"
 
 
+def istanza_congiunta_trattazione_scritta() -> str:
+    """Schema per l'istanza congiunta CIV_ORD_026, senza dati o scadenze presunti."""
+    return (
+        "**[Ufficio giudiziario] — [Sezione / Giudice]**\n\n"
+        "R.G. [numero/anno] · Udienza del [data]\n\n"
+        "**Istanza congiunta di sostituzione dell’udienza con deposito di note scritte**\n\n"
+        "I difensori di [parte 1] e [parte 2], per le rispettive parti costituite, preso atto che "
+        "l’udienza del [data] ha ad oggetto [oggetto dell’udienza] e che non è richiesta la presenza "
+        "di soggetti diversi da quelli ammessi dall’art. 127-ter c.p.c., chiedono congiuntamente "
+        "che il giudice sostituisca l’udienza con il deposito di note scritte contenenti le sole "
+        "istanze e conclusioni, assegnando il relativo termine con proprio provvedimento.\n\n"
+        "[Luogo], [data] — [Difensori e firme]\n\n"
+        "**Prima del deposito** — Verificare che aderiscano tutte le parti costituite e che l’udienza "
+        "rientri nell’art. 127-ter c.p.c. La domanda congiunta non sostituisce il provvedimento del giudice. "
+        "La data per il deposito delle note si legge nel provvedimento."
+    )
+
+
 def _fatto(testo: str, ruolo: str = "") -> str:
     """«Il 12/02/2026 Ferrandina ha versato…» → «In data 12/02/2026 Ferrandina ha versato…»; il resto come scritto."""
     # Il comando rivolto a Lex («Prepara il ricorso…:») non è un fatto della causa.

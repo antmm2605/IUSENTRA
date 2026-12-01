@@ -265,3 +265,21 @@ def test_rinvio_ue_distingue_validita_e_interpretazione():
     assert payload["lex_harness"]["rule"] == "rinvio_pregiudiziale_ue"
     assert "61985CJ0314" in str(payload)
     assert "62019CJ0561" in str(payload)
+
+
+def test_istanza_congiunta_di_trattazione_scritta_restituisce_una_bozza(monkeypatch):
+    from lex import testi_ufficiali
+    from lex.harness.http import payload_harness
+
+    monkeypatch.setattr(testi_ufficiali, "risposta_articolo", lambda *args, **kwargs: {
+        "tipo": "testo_articolo",
+        "testo": "Se lo richiedono tutte le parti costituite.",
+        "fonti": [],
+    })
+    payload = payload_harness(
+        "Stendi una bozza sintetica di istanza di trattazione scritta ex art. 127-ter c.p.c. "
+        "Le parti concordano e chiedono al giudice la sostituzione della prossima udienza."
+    )
+    assert payload["lex_harness"]["rule"] == "bozza_istanza_trattazione_scritta"
+    assert "[numero/anno]" in str(payload)
+    assert "provvedimento" in str(payload)

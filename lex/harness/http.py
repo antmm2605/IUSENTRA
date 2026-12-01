@@ -41,6 +41,22 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
     except Exception:
         _log.exception("harness: comprensione della domanda non riuscita")
         return None
+    if not fascicolo_id and c.tipo == "redazione":
+        t = normalizza(domanda)
+        if re.search(r"\bistanza.{0,45}trattazione scritta|\bistanza.{0,60}sostituzione dell.udienza", t) and re.search(
+            r"\bcongiunt\w*\b|\ble parti concordano\b|\btutte le parti.{0,30}chiedono\b", t,
+        ):
+            from .bozze import istanza_congiunta_trattazione_scritta
+            from lex.testi_ufficiali import risposta_articolo
+
+            articolo = risposta_articolo("art. 127-ter c.p.c.", "", runtime_catalog=True)
+            if articolo and articolo["tipo"] == "testo_articolo" and "parti costituite" in normalizza(articolo["testo"]):
+                return _payload(domanda, istanza_congiunta_trattazione_scritta(), 0.9,
+                                "Bozza CIV_ORD_026 verificata sul testo dell’art. 127-ter c.p.c.",
+                                articolo["fonti"], "bozza_istanza_trattazione_scritta")
+            return _payload(domanda, "La bozza richiede il testo dell’art. 127-ter c.p.c. La biblioteca non "
+                            "ha restituito un testo verificabile per questa richiesta.", 0.0,
+                            "Fonte normativa da verificare.", [], "bozza_fonte_non_verificata")
     if risposta_certa is not None and not fascicolo_id and c.tipo != "redazione":
         from lex.risposte_certe import chiede_scadenze_memorie
 

@@ -79,7 +79,7 @@ def is_plain_receipt_query(question: str) -> bool:
         return False
     if re.search(r'\bnei\s+fascicoli\b\s*[:#,]?\s*(?:n[.°]?\s*)?\d', text):
         return False
-    translated = re.sub(r'\b(?:accettazione|consegna|rac|rdac)\b', '', text)
+    translated = re.sub(r'\b(?:accettazione|(?:avvenuta )?consegna|rac|rdac|archiviate)\b', '', text)
     translated = re.sub(r'\b(?:anche\s+)?nei\s+fascicoli\b', '', translated)
     return is_plain_pec_query(translated + ' pec')
 

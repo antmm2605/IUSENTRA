@@ -77,6 +77,18 @@ _SCONTO_PERCENTUALE = re.compile(
 )
 
 
+_TABELLA_TASSI_ANNO = re.compile(
+    r"^(?:mostrami |mostra )?(?:la )?tabella (?:dei )?tassi di interesse "
+    r"(?P<tipo>legale|moratorio|di mora commerciale) (?:per il|del) (?P<anno>[12]\d{3})[.?!]?$"
+)
+_TABELLA_ISTAT_MESE = re.compile(
+    r"^(?:mostrami |mostra )?(?:la )?tabella (?:degli )?indici istat foi "
+    r"(?:di |per )?(?P<mese>[a-z]+) (?P<anno>[12]\d{3})[.?!]?$"
+)
+_MESI_ISTAT = ("gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno",
+               "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre")
+
+
 _REVERSIBILITA_SOLO_CONIUGE = re.compile(
     r"^calcola (?:la )?pensione di reversibilita per il solo coniuge con pensione lorda "
     r"(?P<periodo>mensile|annua) del defunto di (?P<importo>(?:\d{1,3}(?:\.\d{3})+|\d+)(?:,\d{1,2})?) euro "
@@ -261,6 +273,12 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if chiede_un_calcolo(testo) and re.search(r"\bprescrizione penale\b", testo):
         return "prescrizione_penale"
 
+    if _TABELLA_TASSI_ANNO.fullmatch(testo.strip()):
+        return "tabella_tassi"
+    mese_foi = _TABELLA_ISTAT_MESE.fullmatch(testo.strip())
+    if mese_foi and mese_foi["mese"] in _MESI_ISTAT:
+        return "tabella_istat"
+
     if _REVERSIBILITA_SOLO_CONIUGE.fullmatch(testo.strip()):
         return "reversibilita"
     if _RISERVA_CONIUGE_FIGLI.fullmatch(testo.strip()):
@@ -329,7 +347,13 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 f"il termine del deposito dipende dall'ultima ({_collegamento(tool)}).",
                 [], f"calcolatore_dati_mancanti:{tool}",
             )
-        if tool == "reversibilita":
+        if tool == "tabella_tassi":
+            richiesta_tabella = _TABELLA_TASSI_ANNO.fullmatch(testo_calcolo)
+            valori = {"tassi_vista": "legali" if richiesta_tabella["tipo"] == "legale" else "moratori"}
+        elif tool == "tabella_istat":
+            richiesta_tabella = _TABELLA_ISTAT_MESE.fullmatch(testo_calcolo)
+            valori = {"istat_tipo": "FOI", "istat_anni": "1", "istat_anno_fine": richiesta_tabella["anno"]}
+        elif tool == "reversibilita":
             from decimal import Decimal
 
             caso = _REVERSIBILITA_SOLO_CONIUGE.fullmatch(testo_calcolo)
@@ -762,6 +786,25 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             dati.ipotesi = [i for i in dati.ipotesi if not i.startswith("Rate per anno:")]
     try:
         risultato = getattr(gestore, TOOL_METHODS[tool])(dict(dati.valori))
+        if nuovo and tool == "tabella_tassi":
+            anno = richiesta_tabella["anno"]
+            righe = [
+                riga for chiave in ("tassi_legali", "tassi_moratori") for riga in risultato[chiave]
+                if riga["dal"][:4] <= anno <= riga["al"][:4]
+            ]
+            if not righe:
+                raise ValueError(f"Nessun tasso disponibile per il {anno}.")
+            risultato = {"righe": righe, "sources": [riga["fonte"] for riga in righe]}
+        if nuovo and tool == "tabella_istat":
+            mese = _MESI_ISTAT.index(richiesta_tabella["mese"]) + 1
+            anno = int(richiesta_tabella["anno"])
+            righe = [riga for riga in risultato["righe"] if riga["anno"] == anno and riga["mese"] == mese]
+            if not righe:
+                raise ValueError("Il mese richiesto non è disponibile nella tabella FOI.")
+            for riga in righe:
+                riga["base"] = f'{riga["base"]} = 100'
+                riga["variazione_annua_percent"] = riga.pop("variazione_annua")
+            risultato = {"tipo": "FOI", "righe": righe, "notes": risultato["notes"]}
         if nuovo and tool == "percentuali" and sconto and "quota" in risultato:
             risultato["importo_da_pagare"] = round(dati.valori["perc_base"] - risultato["quota"], 2)
     except ValueError as exc:

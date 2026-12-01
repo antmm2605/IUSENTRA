@@ -219,6 +219,11 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     ):
         return "canone_locazione"
 
+    if chiede_un_calcolo(testo) and re.search(r"\busufrutto vitalizio\b", testo) and re.search(
+        r"\b(?:nuda proprieta|valore dell.usufrutto)\b", testo,
+    ):
+        return "usufrutto"
+
     if _TAEG_SENZA_SPESE.fullmatch(testo.strip()):
         return "taeg"
 
@@ -465,6 +470,19 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                     [], "calcolatore_dati_mancanti:canone_locazione",
                 )
             valori.update(loc_canone=somme[0], loc_perc_adeguamento=aliquote[0])
+        elif tool == "usufrutto":
+            from lex.strumenti.estrazione import importi, normalizza, percentuali
+
+            testo = normalizza(domanda)
+            somme, quote = importi(domanda), percentuali(domanda)
+            eta = re.findall(r"\busufruttuari[oa] di (\d{1,3}) anni\b", testo)
+            if len(somme) != 1 or len(eta) != 1 or len(quote) > 1 or (quote and "quota" not in testo):
+                return RispostaCerta(
+                    "Indica il valore della piena proprietà, l’età dell’usufruttuario e, se riguarda solo "
+                    f"una parte dell’immobile, la quota percentuale ({_collegamento(tool)}).",
+                    [], "calcolatore_dati_mancanti:usufrutto",
+                )
+            valori = {"usu_valore_piena": somme[0], "usu_eta": eta[0], "usu_quota_perc": quote[0] if quote else 100}
         elif tool == "taeg":
             from lex.risposte_certe import importo_nella_domanda
             from lex.strumenti.estrazione import normalizza
@@ -495,6 +513,8 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 [], f"calcolatore_dati_mancanti:{tool}",
             )
         dati = DatiEstratti(valori=valori)
+        if tool == "usufrutto" and not quote:
+            dati.ipotesi.append("Intera proprietà")
         if tool == "imposte_successione":
             dati.ipotesi.append("Franchigia ordinaria per il coniuge")
         if tool == "prestazione_occasionale" and not senza_rimborsi:

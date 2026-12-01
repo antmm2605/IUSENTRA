@@ -888,6 +888,24 @@ class OperationalKnowledgeTools(ArchiviToolsMixin):
             return self._unavailable("template_atti", f"Template atti non interrogabili: {exc}")
         return self._filter_text_rows("template_atti", context, rows, query, limit, decision, "template_atto")
 
+    def search_compilable_templates(
+        self, query: str, context: OperationalQueryContext, *, limit: int = 12,
+    ) -> OperationalToolResult:
+        decision = self._decision("template_atti", context)
+        if not decision.allowed:
+            return self._blocked("template_atti", decision)
+        try:
+            from pct.template_atti_lex_service import search_template_models
+
+            rows = [
+                {"id": match.model_code, "title": match.name, "area": match.area}
+                for match in search_template_models(query, limit=limit)
+                if match.found and match.score >= 0.35
+            ]
+        except Exception as exc:
+            return self._unavailable("template_atti", f"Catalogo dei modelli non interrogabile: {exc}")
+        return self._rows_result("template_atti", context, rows, serialize_generic, "template_atto", decision)
+
     def search_template_atti_sources(self, query: str, context: OperationalQueryContext, *, limit: int = 12) -> OperationalToolResult:
         decision = self._decision("template_atti_fonti_ufficiali", context)
         if not decision.allowed:

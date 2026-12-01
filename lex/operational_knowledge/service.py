@@ -282,7 +282,7 @@ class OperationalKnowledgeService:
 
         if route.intent == "template_lookup":
             if route.source_ids == ("template_atti",):
-                return [self.tools.search_template_atti(entity_query, context, limit=self.settings.max_results)]
+                return [self.tools.search_compilable_templates(entity_query, context, limit=self.settings.max_results)]
             results = [
                 self.tools.search_template_atti(entity_query or question, context, limit=self.settings.max_results),
                 self.tools.search_template_atti_sources(entity_query or question, context, limit=self.settings.max_results),

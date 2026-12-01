@@ -244,6 +244,17 @@ def _is_official_source_lookup_text(text: str) -> bool:
     )
 
 
+def tema_catalogo_modelli(question: str) -> str:
+    """Oggetto di una richiesta esplicita di consultazione del catalogo."""
+    match = re.fullmatch(
+        r"(?:quali modelli di |mostrami i modelli (?:di |per ))(?P<tema>.+?)"
+        r"(?: sono disponibili(?: nello studio)?| disponibili nello studio| nel catalogo)[.?!]*",
+        clean_spaces(question),
+        flags=re.I,
+    )
+    return match["tema"] if match else ""
+
+
 class OperationalQueryRouter:
     def route(self, question: str, *, metadata: dict[str, Any] | None = None) -> OperationalRoute | None:
         text = clean_spaces(question).lower()
@@ -260,6 +271,10 @@ class OperationalQueryRouter:
                 blocks_legal_action=True,
                 reason="La richiesta sembra chiedere un'azione dispositiva, non una consultazione.",
             )
+
+        tema_modelli = tema_catalogo_modelli(question)
+        if tema_modelli:
+            return OperationalRoute("template_lookup", "template_lookup", ("template_atti",), tema_modelli)
 
         # Redazioni, pareri e termini giuridici (anche dentro un racconto di fatti con «oggi», «PEC», «parte»,
         # «termine») non sono ricerche sui dati dello studio: li tratta l'harness di Lex (lex/harness).

@@ -65,6 +65,8 @@ def _structured_operational_http_payload(*, user, studio, data, question, attach
     }
     if route is not None and route.intent == 'calendar_query_page':
         focus, label = ('scadenze', 'Scadenziario dello studio') if route.source_ids == ('scadenziario',) else ('agenda', 'Agenda dello studio')
+    elif route is not None and route.intent == "template_lookup" and route.source_ids == ("template_atti",):
+        focus, label = "template_atti", "Catalogo modelli di atto"
     elif route is not None and route.intent in labels:
         focus, label = labels[route.intent]
     else:
@@ -117,6 +119,10 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any]):
 
         if comprendi(question).tipo == "redazione":
             return None
+    from .operational_knowledge.query_router import tema_catalogo_modelli
+
+    if tema_catalogo_modelli(question):
+        return None
     payload = payload_harness(question, risposta_certa=_risposta_certa_http, fascicolo_id=fascicolo_id)
     dettaglio = (payload or {}).get("lex_harness") or {}
     if fascicolo_id and dettaglio.get("kind") == "redazione" and dettaglio.get("draft"):

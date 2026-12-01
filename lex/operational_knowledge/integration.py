@@ -158,7 +158,9 @@ def build_operational_http_payload(
             "request_profile": dict(studio_context.get("request_profile") or {}),
         }
     )
-    if metadata.get("focus_topic") != "aggiornamenti_legali" and _should_defer_to_public_legal_research(
+    from .query_router import tema_catalogo_modelli
+
+    if not tema_catalogo_modelli(current_user_message) and metadata.get("focus_topic") != "aggiornamenti_legali" and _should_defer_to_public_legal_research(
         resolved_effective_question,
         metadata=metadata,
         studio_context=studio_context,

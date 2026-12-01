@@ -257,3 +257,13 @@ def test_riesame_della_custodia_eseguita_in_carcere():
     )
     assert esito.tipo == "calcolatore:custodia_cautelare"
     assert "Riesame entra: **16/11/2026**" in esito.testo
+
+
+def test_compenso_a_tempo_distingue_durata_dalla_soglia():
+    esito = risposta_certa(
+        "Calcola il compenso a tempo a 250 euro all’ora per 2 ore e 31 minuti, "
+        "contando un’ora intera per la frazione oltre 30 minuti. Aggiungi il 15% di spese generali."
+    )
+    assert esito.tipo == "calcolatore:compenso_a_tempo"
+    assert "€ 750,00" in esito.testo
+    assert "€ 862,50" in esito.testo

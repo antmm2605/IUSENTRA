@@ -92,6 +92,14 @@ _RIESAME_CUSTODIA = re.compile(
 )
 
 
+_COMPENSO_ORARIO = re.compile(
+    r"^calcola (?:il )?compenso a tempo a (?P<tariffa>\d+(?:,\d+)?) euro all.ora "
+    r"per (?P<ore>\d+) ore e (?P<minuti>\d+) minuti,? "
+    r"contando un.ora intera per la frazione oltre 30 minuti\. "
+    r"aggiungi (?:il )?(?P<spese>\d+(?:,\d+)?)\s*% di spese generali[.!]?$"
+)
+
+
 def nuovo_calcolo_richiesto(domanda: str) -> str:
     from lex.strumenti.scelta import scegli
     from lex.strumenti.scelta_calcoli import DATE_DEI_NUOVI_CALCOLI
@@ -113,6 +121,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
 
     if _RIESAME_CUSTODIA.match(testo.strip()):
         return "custodia_cautelare"
+
+    if _COMPENSO_ORARIO.fullmatch(testo.strip()):
+        return "compenso_a_tempo"
 
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
     if len(scelte) != 1:
@@ -207,6 +218,17 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                     [], "calcolatore_dati_mancanti:custodia_cautelare",
                 )
             valori = {"custodia_tipo_misura": misura.lastgroup, "custodia_data_esecuzione": date[0].isoformat()}
+        elif tool == "compenso_a_tempo":
+            from lex.strumenti.estrazione import normalizza
+
+            dati_orari = _COMPENSO_ORARIO.fullmatch(normalizza(domanda).strip())
+            valori = {
+                "cat_tariffa_oraria": dati_orari["tariffa"].replace(",", "."),
+                "cat_ore": dati_orari["ore"],
+                "cat_minuti": dati_orari["minuti"],
+                "cat_criterio": "ora_frazione_oltre_30",
+                "cat_spese_generali_percent": dati_orari["spese"].replace(",", "."),
+            }
         else:
             valori = campi_espliciti(tool, domanda)
         if tool == "garanzia_vizi_vendita" and "gv_regime" not in valori:

@@ -162,7 +162,7 @@ def chiave_articolo(numero: str) -> str:
 
 _ART = rf"\bart(?:icolo|\.)?\s*(\d+)(?:\s*[-\s]\s*({_SUFFISSO_RE}))?\b"
 _RICHIESTA_TESTO = re.compile(
-    r"\b(testo|cosa (?:dice|prevede|stabilisce)|che cosa (?:dice|prevede)|riporta|leggi|trascrivi|dimmi|mostra|recita|contenuto)\b"
+    r"\b(testo|cosa (?:dice|prevede|stabilisce)|che cosa (?:dice|prevede)|riporta|leggi|trascrivi|dimmi|mostra(?:mi)?|recita|contenuto)\b"
 )
 
 

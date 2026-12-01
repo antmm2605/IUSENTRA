@@ -41,6 +41,17 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
     except Exception:
         _log.exception("harness: comprensione della domanda non riuscita")
         return None
+    if risposta_certa is not None and not fascicolo_id and c.tipo != "redazione":
+        from lex.testi_ufficiali import riconosci_articolo
+
+        t = normalizza(domanda).lstrip()
+        if re.match(r"^(?:mostra(?:mi)?|riporta(?:mi)?|trascrivi(?:mi)?|leggi(?:mi)?)\s+", t):
+            articolo = riconosci_articolo(domanda)
+            if articolo:
+                testo_articolo = risposta_certa(domanda)
+                if testo_articolo:
+                    return _payload(domanda, testo_articolo, 0.9,
+                                    "Testo dalla biblioteca normativa di IUSENTRA.", [], "motori_certi")
     if not fascicolo_id and c.tipo == "redazione":
         t = normalizza(domanda)
         if re.search(r"\bistanza.{0,45}trattazione scritta|\bistanza.{0,60}sostituzione dell.udienza", t) and re.search(

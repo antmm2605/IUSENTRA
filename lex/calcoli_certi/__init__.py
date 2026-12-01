@@ -733,6 +733,28 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             f"che incidono sul termine, oppure completa il calcolatore ({_collegamento(tool)}).",
             [], "calcolatore_dati_mancanti:prescrizione_penale",
         )
+    if tool in {"regime_forfettario", "fattura_agente", "rivalutazione_media"}:
+        from lex.strumenti.estrazione import importi
+
+        somme = importi(domanda)
+        if tool == "regime_forfettario":
+            ricavi = re.search(r"([\d.,]+) euro di (?:ricavi|compensi)", testo_calcolo)
+            contributi = re.search(r"([\d.,]+) euro di contributi previdenziali", testo_calcolo)
+            if ricavi and contributi and len(somme) == 2 and importi(ricavi[0]) and importi(contributi[0]):
+                dati.valori["forf_ricavi"] = importi(ricavi[0])[0]
+                dati.valori["forf_contributi"] = importi(contributi[0])[0]
+            elif len(somme) > 1 or ("contribut" in testo_calcolo and "senza contribut" not in testo_calcolo):
+                return RispostaCerta(
+                    "Indica separatamente i ricavi o compensi incassati e i contributi previdenziali versati, entrambi in euro.",
+                    [], "calcolatore_dati_mancanti:regime_forfettario",
+                )
+        elif tool == "fattura_agente" and len(somme) == 1 and "provvigioni" in testo_calcolo:
+            dati.valori["age_provvigioni"] = somme[0]
+        elif tool == "rivalutazione_media":
+            anni = re.search(r"\bdall[ae] (?:media )?([12]\d{3}) all[ae] (?:media )?([12]\d{3})\b", testo_calcolo)
+            if anni:
+                dati.valori["rivm_anno_base"], dati.valori["rivm_anno_target"] = anni.groups()
+
     if tool == "interessi_acconti":
         from lex.risposte_certe import date_nella_domanda
         from lex.strumenti.estrazione import normalizza

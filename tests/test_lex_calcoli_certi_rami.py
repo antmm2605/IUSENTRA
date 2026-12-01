@@ -124,3 +124,14 @@ def test_calcolo_coniuge_in_chat(domanda, strumento, importo):
     esito = risposta_calcolatore(domanda, GestioneStrumentiLegali, nuovo=nuovo)
     assert esito is not None and esito.tipo == f"calcolatore:{strumento}"
     assert importo in esito.testo
+
+
+@pytest.mark.parametrize(("domanda", "strumento", "atteso"), [
+    ("Calcola l’imposta nel regime forfettario per attività professionali e sanitarie, con 40.000 euro di compensi incassati e 5.000 euro di contributi previdenziali versati, aliquota ordinaria del 15%.", "regime_forfettario", "3.930,00"),
+    ("Calcola la fattura agente con Enasarco per 2.000 euro di provvigioni imponibili, avvalimento continuativo di collaboratori: no.", "fattura_agente", "2.040,00"),
+    ("Calcola la rivalutazione su media annua di 10.000 euro dalla media 2020 alla media 2024.", "rivalutazione_media", "11.700,00"),
+])
+def test_importi_e_periodi_fiscali_in_chat(domanda, strumento, atteso):
+    esito = risposta_calcolatore(domanda, GestioneStrumentiLegali)
+    assert esito is not None and esito.tipo == f"calcolatore:{strumento}"
+    assert atteso in esito.testo

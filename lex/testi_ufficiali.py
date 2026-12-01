@@ -594,7 +594,7 @@ def risposta_sentenza(domanda: str, sentenze: Callable[[], Iterable[dict[str, An
     if riga is None:
         fonte = {
             "cassazione": ("SentenzeWeb (Corte di cassazione)", SENTENZEWEB),
-            "costituzionale": ("Corte costituzionale", "https://www.cortecostituzionale.it/actionPronuncia.do"),
+            "costituzionale": ("Corte costituzionale", f"https://www.cortecostituzionale.it/scheda-pronuncia/{richiesta.anno}/{richiesta.numero}"),
             "consiglio di stato": ("Giustizia amministrativa", "https://www.giustizia-amministrativa.it/"),
             "cga": ("Giustizia amministrativa", "https://www.giustizia-amministrativa.it/"),
             "tar": ("Giustizia amministrativa", "https://www.giustizia-amministrativa.it/"),

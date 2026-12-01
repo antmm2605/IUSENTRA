@@ -78,9 +78,15 @@ def estrai(domanda: str, campi: list[dict[str, Any]]) -> DatiEstratti:
         if not _visibile(campo, esito.valori, campi):
             continue  # una scelta di un altro percorso non è un'ipotesi di questa risposta
         opzioni = campo["options"]
-        trovata = next((o for o in opzioni if _norm(o.get("label", "")) and _norm(o.get("label", "")) in testo), None)
-        if trovata is None:
-            trovata = next((o for o in opzioni if str(o.get("value", "")) and _norm(str(o["value"])).replace("_", " ") in testo), None)
+        if {(_norm(o.get("label", "")), str(o.get("value", ""))) for o in opzioni} == {("no", "0"), ("si", "1")}:
+            # Una sillaba nel testo o una cifra in una data non è la risposta a un campo sì/no.
+            etichetta = _norm(campo.get("label", "")).strip()
+            risposte = set(re.findall(rf"\b{re.escape(etichetta)}\s*[:=]\s*(si|no)\b", testo)) if etichetta else set()
+            trovata = next((o for o in opzioni if risposte == {_norm(o["label"])}), None)
+        else:
+            trovata = next((o for o in opzioni if _norm(o.get("label", "")) and _norm(o.get("label", "")) in testo), None)
+            if trovata is None:
+                trovata = next((o for o in opzioni if str(o.get("value", "")) and _norm(str(o["value"])).replace("_", " ") in testo), None)
         if trovata is not None:
             esito.valori[campo["name"]] = str(trovata["value"])
         else:

@@ -310,3 +310,13 @@ def test_riparto_millesimale_dalla_chat_distingue_pesi_e_importi():
     assert esito.tipo == "calcolatore:riparto_spese"
     assert "Nome A, Quota 120, Incidenza 12%, Importo € 120,00" in esito.testo
     assert "Nome C, Quota 630, Incidenza 63%, Importo € 630,00" in esito.testo
+
+def test_le_sillabe_e_le_date_non_scelgono_le_opzioni_si_no():
+    campi = [{"name": "ergastolo", "label": "Ergastolo", "type": "select",
+              "options": [{"value": "0", "label": "No"}, {"value": "1", "label": "Sì"}]}]
+    dati = estrai("Fatto del 01/06/2020, senza sospensioni.", campi)
+    assert dati.valori["ergastolo"] == "0"
+    assert dati.ipotesi == ["Ergastolo: No"]
+    esplicito = estrai("Ergastolo: sì.", campi)
+    assert esplicito.valori["ergastolo"] == "1"
+    assert esplicito.ipotesi == []

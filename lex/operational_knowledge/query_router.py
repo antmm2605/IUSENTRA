@@ -451,16 +451,9 @@ class OperationalQueryRouter:
         if "conferimento" in text or "incarico" in text:
             return OperationalRoute("conferimento_summary", "conferimento_summary", ("conferimenti", "preventivi", "fascicoli"), entity_query)
 
-        if any(token in text for token in ("fattur", "parcell", "incass", "pagament", "quadro economico")):
-            return OperationalRoute("billing_summary", "billing_summary", ("fatturazione", "preventivi", "conferimenti", "pagamenti", "timesheet"), entity_query)
-
-        if any(token in text for token in ("template", "modello atto", "modelli atto", "editor", "redazione", "bozza", "atto professionale")):
-            return OperationalRoute("template_lookup", "template_lookup", ("template_atti", "template_atti_fonti_ufficiali", "editor_ai", "fascicoli", "documenti_fascicolo"), entity_query)
-
-        if any(token in text for token in ("document", "atto", "atti", "mancano", "riassumi gli ultimi")):
-            return OperationalRoute("documenti_fascicolo", "documenti_fascicolo", ("fascicoli", "documenti_fascicolo", "template_atti"), entity_query)
-
-        if any(token in text for token in ("attivita", "timesheet", "lavoro svolto", "non fatturat")):
+        if any(token in text for token in ("non fatturat", "timesheet", "lavoro svolto")) or (
+            "attivit" in text and re.search(r"\bnon\b.{0,30}\bfatturat", text)
+        ):
             return OperationalRoute("unbilled_activity", "unbilled_activity", ("timesheet", "fatturazione", "fascicoli"), entity_query)
 
         if any(token in text for token in ("update normativ", "aggiornamenti normativ", "novita normative", "legal intelligence")):
@@ -470,6 +463,18 @@ class OperationalQueryRouter:
                 ("legal_intelligence", "update_intelligence", "fonti_ufficiali"),
                 entity_query,
             )
+
+        if any(token in text for token in ("fattur", "parcell", "incass", "pagament", "quadro economico")):
+            return OperationalRoute("billing_summary", "billing_summary", ("fatturazione", "preventivi", "conferimenti", "pagamenti", "timesheet"), entity_query)
+
+        if any(token in text for token in ("template", "modello atto", "modelli atto", "editor", "redazione", "bozza", "atto professionale")):
+            return OperationalRoute("template_lookup", "template_lookup", ("template_atti", "template_atti_fonti_ufficiali", "editor_ai", "fascicoli", "documenti_fascicolo"), entity_query)
+
+        if any(token in text for token in ("document", "atto", "atti", "mancano", "riassumi gli ultimi")):
+            return OperationalRoute("documenti_fascicolo", "documenti_fascicolo", ("fascicoli", "documenti_fascicolo", "template_atti"), entity_query)
+
+        if "attivita" in text or "attività" in text:
+            return OperationalRoute("unbilled_activity", "unbilled_activity", ("timesheet", "fatturazione", "fascicoli"), entity_query)
 
         if any(token in text for token in ("normativa", "giurisprudenza", "fonti ufficiali", "normattiva", "gazzetta")):
             return OperationalRoute("official_sources_lookup", "official_sources_lookup", ("fonti_ufficiali", "template_atti_fonti_ufficiali", "legal_intelligence", "update_intelligence"), entity_query)

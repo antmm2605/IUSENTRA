@@ -77,6 +77,8 @@ _SCONTO_PERCENTUALE = re.compile(
 )
 
 
+_CATEGORIE_CATASTALI_GRUPPO = re.compile(r"\bcategorie catastali (?:del )?gruppo ([a-f])\b")
+_RATEAZIONE_IMPOSTE = re.compile(r"\brateazion\w* (?:delle )?impost\w*\b")
 _UFFICIO_PER_COMUNE = re.compile(
     r"\buffici giudiziari (?:sono )?competenti per (?:il )?comune di (?P<comune>[a-z][a-z'’ -]*)(?=[.?!,;]|$)"
 )
@@ -246,6 +248,13 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
 
     if chiede_un_calcolo(testo) and re.search(r"\bprescrizione penale\b", testo):
         return "prescrizione_penale"
+
+    if _CATEGORIE_CATASTALI_GRUPPO.search(testo):
+        return "categorie_catastali"
+    if _RATEAZIONE_IMPOSTE.search(testo) and chiede_un_calcolo(testo):
+        return "rateazione_imposte"
+    if re.search(r"\bpatrocinio a spese dello stato\b", testo) and re.search(r"\b(?:calcola|verifica|limite)\b", testo):
+        return "patrocinio_spese_stato"
 
     if _TAEG_SENZA_SPESE.fullmatch(testo.strip()):
         return "taeg"
@@ -565,6 +574,43 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             valori = {"presc_data_fatto": date[0].isoformat(), "presc_massimo_edittale_anni": pena[2],
                       "presc_ergastolo": "0", "presc_contravvenzione": "1" if pena[1] == "contravvenzione" else "0",
                       "presc_raddoppio": "0", "presc_giorni_sospensione": "0", "presc_coeff_interruzione": "1"}
+        elif tool == "categorie_catastali":
+            from lex.strumenti.estrazione import normalizza
+
+            gruppo = _CATEGORIE_CATASTALI_GRUPPO.search(normalizza(domanda))[1].upper()
+            valori = {"catcat_gruppo": gruppo}
+        elif tool == "rateazione_imposte":
+            from lex.strumenti.estrazione import importi, normalizza
+
+            testo = normalizza(domanda)
+            somme = importi(domanda)
+            rate = re.search(r"\bin ([2-7]) rate\b", testo)
+            prima = re.search(r"\bprima rata (?:al|il) 30 giugno\b", testo)
+            if len(somme) != 1 or not rate or not prima:
+                return RispostaCerta(
+                    "Per il piano ordinario indica l’importo, da 2 a 7 rate e se la prima scade il "
+                    f"30 giugno. Per scadenze diverse verifica il calendario applicabile ({_collegamento(tool)}).",
+                    [], "calcolatore_dati_mancanti:rateazione_imposte",
+                )
+            valori = {"rate_importo": somme[0], "rate_numero": rate[1]}
+        elif tool == "patrocinio_spese_stato":
+            from lex.risposte_certe import analizza_date_domanda
+            from lex.strumenti.estrazione import importi, normalizza
+
+            testo = normalizza(domanda)
+            somme = importi(domanda)
+            date, errori = analizza_date_domanda(domanda)
+            processo = re.search(r"\b(?:processo|materia) (civile|penale)\b", testo)
+            if len(somme) != 1 or len(date) != 1 or errori or not processo or "senza familiari conviventi" not in testo:
+                return RispostaCerta(
+                    "Per simulare il requisito reddituale indica il reddito imponibile, la data di "
+                    "riferimento, il tipo di processo e se ci sono familiari conviventi. Se ci sono, "
+                    f"verifica i loro redditi e le eccezioni nel calcolatore ({_collegamento(tool)}).",
+                    [], "calcolatore_dati_mancanti:patrocinio_spese_stato",
+                )
+            valori = {"pat_processo": processo[1], "pat_reddito_richiedente": somme[0],
+                      "pat_redditi_conviventi": "0", "pat_familiari_conviventi": "0",
+                      "pat_data_riferimento": date[0].isoformat()}
         elif tool == "taeg":
             from lex.risposte_certe import importo_nella_domanda
             from lex.strumenti.estrazione import normalizza
@@ -652,6 +698,11 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
         return None
     if not isinstance(risultato, dict):
         return None
+    if tool == "categorie_catastali":
+        # Il gruppo può avere più di sei voci: conserva l’intero elenco del gruppo.
+        righe_dettaglio = 15
+    else:
+        righe_dettaglio = 6
     if tool == "uffici_competenti":
         dettagli = [
             {k: ufficio[k] for k in ("name", "address", "city", "pec", "email") if ufficio.get(k)}
@@ -667,7 +718,7 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
     else:
         righe = [f"**{titolo}** — calcolo del software con le tabelle normative vigenti:", ""]
     righe += presentazione.righe_sintetiche(risultato)
-    dettaglio = presentazione.tabella_dettaglio(risultato)
+    dettaglio = presentazione.tabella_dettaglio(risultato, massimo=righe_dettaglio)
     if dettaglio:
         righe += ["", *dettaglio]
     da_completare = [str(v) for v in (scheda or {}).get("da_completare") or []]

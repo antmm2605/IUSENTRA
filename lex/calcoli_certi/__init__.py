@@ -70,6 +70,21 @@ _QUOTA_PERCENTUALE = re.compile(
 )
 
 
+_PARENTELA_TIPICA = (
+    (r"(?:zi[oa] (?:e|a) nipote|nipote (?:e|a) zi[oa])", "zio_nipote"),
+    (r"(?:nonn[oa] (?:e|a) nipote|nipote (?:e|a) nonn[oa])", "nonno_nipote"),
+    (r"(?:genitore (?:e|a) figli[oa]|figli[oa] (?:e|a) genitore)", "genitore_figlio"),
+    (r"(?:due )?(?:fratelli|sorelle)", "fratelli"),
+)
+
+
+def _relazione_tipica(testo: str) -> str:
+    domanda = re.search(r"\bgrado di parentela (?:tra|fra) (.+?)\s*[.?!]?$", testo.strip())
+    if domanda is None:
+        return ""
+    return next((relazione for schema, relazione in _PARENTELA_TIPICA if re.fullmatch(schema, domanda[1])), "")
+
+
 def nuovo_calcolo_richiesto(domanda: str) -> str:
     from lex.strumenti.scelta import scegli
     from lex.strumenti.scelta_calcoli import DATE_DEI_NUOVI_CALCOLI
@@ -85,6 +100,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
 
     if _QUOTA_PERCENTUALE.fullmatch(testo.strip()):
         return "percentuali"
+
+    if _relazione_tipica(testo):
+        return "grado_parentela"
 
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
     if len(scelte) != 1:
@@ -158,6 +176,13 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 "perc_base": float(quota["base"].replace(".", "").replace(",", ".")),
                 "perc_percento": float(quota["percento"].replace(",", ".")),
             }
+        elif tool == "grado_parentela":
+            from lex.strumenti.estrazione import normalizza
+
+            relazione = _relazione_tipica(normalizza(domanda))
+            if not relazione:
+                return None
+            valori = {"par_relazione": relazione}
         else:
             valori = campi_espliciti(tool, domanda)
         if tool == "garanzia_vizi_vendita" and "gv_regime" not in valori:

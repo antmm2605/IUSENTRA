@@ -242,3 +242,10 @@ def test_percentuale_di_un_importo_in_chat(domanda, quota):
     esito = risposta_certa(domanda)
     assert esito.tipo == "calcolatore:percentuali"
     assert f"Quota: **€ {quota}**" in esito.testo
+
+
+@pytest.mark.parametrize(("relazione", "grado"), [("zio e nipote", 3), ("nonna e nipote", 2)])
+def test_parentela_tipica_non_chiede_il_computo_manuale(relazione, grado):
+    esito = risposta_certa(f"Calcola il grado di parentela tra {relazione}.")
+    assert esito.tipo == "calcolatore:grado_parentela"
+    assert f"Grado: **{grado}**" in esito.testo

@@ -249,3 +249,11 @@ def test_parentela_tipica_non_chiede_il_computo_manuale(relazione, grado):
     esito = risposta_certa(f"Calcola il grado di parentela tra {relazione}.")
     assert esito.tipo == "calcolatore:grado_parentela"
     assert f"Grado: **{grado}**" in esito.testo
+
+
+def test_riesame_della_custodia_eseguita_in_carcere():
+    esito = risposta_certa(
+        "Calcola il termine per proporre riesame della custodia cautelare in carcere eseguita il 05/11/2026."
+    )
+    assert esito.tipo == "calcolatore:custodia_cautelare"
+    assert "Riesame entra: **16/11/2026**" in esito.testo

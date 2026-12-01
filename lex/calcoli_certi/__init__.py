@@ -85,6 +85,13 @@ def _relazione_tipica(testo: str) -> str:
     return next((relazione for schema, relazione in _PARENTELA_TIPICA if re.fullmatch(schema, domanda[1])), "")
 
 
+_RIESAME_CUSTODIA = re.compile(
+    r"^calcola (?:il )?termine per (?:proporre (?:il )?)?riesame dell[ae] "
+    r"(?:custodia cautelare in (?P<carcere>carcere)|arresti (?P<domiciliari>domiciliari)) "
+    r"eseguit[ai] (?:il )?\d"
+)
+
+
 def nuovo_calcolo_richiesto(domanda: str) -> str:
     from lex.strumenti.scelta import scegli
     from lex.strumenti.scelta_calcoli import DATE_DEI_NUOVI_CALCOLI
@@ -103,6 +110,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
 
     if _relazione_tipica(testo):
         return "grado_parentela"
+
+    if _RIESAME_CUSTODIA.match(testo.strip()):
+        return "custodia_cautelare"
 
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
     if len(scelte) != 1:
@@ -183,6 +193,20 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             if not relazione:
                 return None
             valori = {"par_relazione": relazione}
+        elif tool == "custodia_cautelare":
+            from lex.risposte_certe import analizza_date_domanda
+            from lex.strumenti.estrazione import normalizza
+
+            testo = normalizza(domanda).strip()
+            misura = _RIESAME_CUSTODIA.match(testo)
+            date, errori = analizza_date_domanda(domanda)
+            if errori or len(date) != 1 or re.search(r"\bdifensor|notific|sospension", testo):
+                return RispostaCerta(
+                    "Per il termine dalla data di esecuzione indica una sola data valida. "
+                    "Se chiedi il termine per il difensore, occorre verificare la notificazione dell’avviso.",
+                    [], "calcolatore_dati_mancanti:custodia_cautelare",
+                )
+            valori = {"custodia_tipo_misura": misura.lastgroup, "custodia_data_esecuzione": date[0].isoformat()}
         else:
             valori = campi_espliciti(tool, domanda)
         if tool == "garanzia_vizi_vendita" and "gv_regime" not in valori:

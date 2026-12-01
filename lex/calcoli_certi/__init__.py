@@ -70,6 +70,13 @@ _QUOTA_PERCENTUALE = re.compile(
 )
 
 
+_SCONTO_PERCENTUALE = re.compile(
+    r"\bsconto (?:del |di )?(?P<percento>\d+(?:,\d+)?)\s*(?:%|per cento)"
+    r"\s+(?:su|di)\s+(?:€\s*)?(?P<base>\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?)"
+    r"(?:\s*(?:euro|€))?(?![\d.,])"
+)
+
+
 _PARENTELA_TIPICA = (
     (r"(?:zi[oa] (?:e|a) nipote|nipote (?:e|a) zi[oa])", "zio_nipote"),
     (r"(?:nonn[oa] (?:e|a) nipote|nipote (?:e|a) nonn[oa])", "nonno_nipote"),
@@ -150,6 +157,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
         return "conta_giorni"
 
     if _QUOTA_PERCENTUALE.fullmatch(testo.strip()):
+        return "percentuali"
+
+    if re.match(r"^(?:calcol\w*|quant\w*)\b", testo.strip()) and len(list(_SCONTO_PERCENTUALE.finditer(testo))) == 1:
         return "percentuali"
 
     if _relazione_tipica(testo):
@@ -267,9 +277,14 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
         elif tool == "percentuali":
             from lex.strumenti.estrazione import normalizza
 
-            quota = _QUOTA_PERCENTUALE.fullmatch(normalizza(domanda).strip())
+            testo = normalizza(domanda).strip()
+            sconto = _SCONTO_PERCENTUALE.search(testo)
+            quota = _QUOTA_PERCENTUALE.fullmatch(testo) or sconto
             if quota is None:
                 return None
+            if sconto and float(quota["percento"].replace(",", ".")) > 100:
+                return RispostaCerta("Per uno sconto indica una percentuale non superiore al 100%.",
+                                    [], "calcolatore_dati_mancanti:percentuali")
             valori = {
                 "perc_base": float(quota["base"].replace(".", "").replace(",", ".")),
                 "perc_percento": float(quota["percento"].replace(",", ".")),
@@ -411,6 +426,8 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             dati.ipotesi = [i for i in dati.ipotesi if not i.startswith("Rate per anno:")]
     try:
         risultato = getattr(gestore, TOOL_METHODS[tool])(dict(dati.valori))
+        if nuovo and tool == "percentuali" and sconto and "quota" in risultato:
+            risultato["importo_da_pagare"] = round(dati.valori["perc_base"] - risultato["quota"], 2)
     except ValueError as exc:
         etichette = ", ".join(str(c.get("label") or c["name"]) for c in campi if c["name"] not in dati.valori)
         return RispostaCerta(

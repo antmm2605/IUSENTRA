@@ -490,8 +490,8 @@ def risposta_articolo(domanda: str, percorso_db: str | Path, *, runtime_catalog:
 def _articolo_dalla_ricerca_unica(domanda: str, richiesta: RichiestaArticolo) -> dict[str, Any] | None:
     """Il testo vigente dalla biblioteca, con la stessa ricerca della pagina «Cerca norme, sentenze e prassi».
 
-    La ricerca unica (``lex.ricerca_unica``) legge i testi vigenti Normattiva della biblioteca con le note di
-    aggiornamento consolidate; se non trova l'articolo Lex prosegue con gli archivi di prima.
+    La ricerca unica legge i testi della biblioteca con le note di aggiornamento consolidate.
+    Se non trova l'articolo, Lex prosegue con gli altri archivi.
     """
     try:
         from lex.ricerca_unica import cerca
@@ -507,27 +507,30 @@ def _articolo_dalla_ricerca_unica(domanda: str, richiesta: RichiestaArticolo) ->
         collegamento = r.get("link_ufficiale") or richiesta.collegamento(str(dettagli.get("urn") or ""))
         citazione = f"art. {dettagli['numero']} {r.get('estremi') or richiesta.etichetta_atto}"
         verificato = dettagli.get("testo_verificato_al") or ""
+        fonte = "EUR-Lex" if ":unione.europea:" in str(dettagli.get("urn") or "") else "Normattiva"
+        raccolte = ", ".join(f["nome"] for f in r.get("fonti") or [])
         righe = [
             f"**{citazione[0].upper()}{citazione[1:]}**" + (f" — {dettagli['rubrica']}" if dettagli.get("rubrica") else "")
-            + " — testo dalla biblioteca normativa di IUSENTRA (testi vigenti Normattiva"
+            + f" — testo dalla biblioteca normativa di IUSENTRA ({fonte}"
             + (f", verificato al {verificato}" if verificato else "") + "):",
             "",
             _blocco_citato(testo),
             "",
             f"Fonte ufficiale: {collegamento}",
-            f"Fonti della biblioteca: {', '.join(f['nome'] for f in r.get('fonti') or [])}.",
         ]
+        if raccolte:
+            righe.append(f"Fonti della biblioteca: {raccolte}.")
         if dettagli.get("aggiornato_con_note"):
-            righe.append("Il testo riporta le parole vigenti indicate nelle note di aggiornamento di Normattiva.")
+            righe.append(f"Il testo riporta le parole vigenti indicate nelle note di aggiornamento di {fonte}.")
         righe.extend(f"**Attenzione:** {avviso}" for avviso in dettagli.get("avvisi_note") or [])
         note = " ".join(str(dettagli.get("note_aggiornamento") or "").split())
         if note:
             if not dettagli.get("aggiornato_con_note"):
-                righe.append("**Attenzione:** Normattiva riporta note di aggiornamento che possono modificare il testo "
+                righe.append(f"**Attenzione:** {fonte} riporta note di aggiornamento che possono modificare il testo "
                              "stampato (sostituzioni, abrogazioni, pronunce della Corte costituzionale): leggile prima di citarlo.")
-            righe.append("Note di aggiornamento di Normattiva: " + (note[:1500] + "…" if len(note) > 1500 else note))
+            righe.append(f"Note di aggiornamento di {fonte}: " + (note[:1500] + "…" if len(note) > 1500 else note))
         righe.append("Prima di citarlo in un atto verifica sulla fonte ufficiale le modifiche successive alla verifica.")
-        return {"testo": "\n".join(righe), "fonti": [{"title": f"Normattiva — {citazione}", "url": collegamento}],
+        return {"testo": "\n".join(righe), "fonti": [{"title": f"{fonte} — {citazione}", "url": collegamento}],
                 "tipo": "testo_articolo"}
     return None
 

@@ -101,7 +101,7 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
         t = normalizza(domanda)
         if re.search(r"\bappell", t) and not re.search(r"lavor|previdenz|penal|tar\b|tributar", t):
             testo += "\n\n" + _NOTA_LAVORO
-        return _payload(domanda, testo, 0.9, "Calcolo e testo dai motori certi di IUSENTRA (termini, archivio Normattiva).",
+        return _payload(domanda, testo, 0.9, "Risposta dai calcolatori o dalla biblioteca normativa di IUSENTRA.",
                         [], "motori_certi")
     # Non quando a chiedere è la modalità S (vicini, gemelli, disaccordo, lato, segnale forte mancante, domanda vaga):
     # lì la domanda di precisazione è voluta, e una rubrica trovata per somiglianza di parole non la sostituisce (una

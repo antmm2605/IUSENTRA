@@ -210,3 +210,29 @@ def test_sentenza_amministrativa_letta_subito_dal_sito_ufficiale():
         "ok": False, "messaggio": "Il testo di questa sentenza non è pubblicato sul sito della Giustizia amministrativa.", "url": ""})
     assert assente["tipo"] == "sentenza_assente" and "non è pubblicato" in assente["testo"]
     assert riconosci_sentenza("CGA n. 659/2026").organo == "cga"
+
+
+def test_articolo_ue_attribuisce_la_fonte_a_eurlex(monkeypatch, tmp_path):
+    from lex import ricerca_unica
+    from lex.testi_ufficiali import risposta_articolo
+
+    link = "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:12016E/TXT"
+    articolo = {
+        "estremi": "TFUE",
+        "link_ufficiale": link,
+        "dettagli": {
+            "genere": "articolo",
+            "numero": "267",
+            "urn": "urn:nir:unione.europea:trattato:2007-12-13;tfue",
+            "testo_vigente": "Testo di prova",
+        },
+    }
+    monkeypatch.setattr(ricerca_unica, "cerca", lambda *args, **kwargs: {
+        "gruppi": {"norme": {"risultati": [articolo]}},
+    })
+
+    risposta = risposta_articolo("art. 267 TFUE", tmp_path / "norme.db")
+
+    assert "(EUR-Lex)" in risposta["testo"]
+    assert "Normattiva" not in risposta["testo"]
+    assert risposta["fonti"] == [{"title": "EUR-Lex — art. 267 TFUE", "url": link}]

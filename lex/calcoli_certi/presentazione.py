@@ -18,10 +18,14 @@ _ETICHETTE = {
     "interest": "Interessi", "rate": "Tasso annuo", "reference_rate": "Tasso di riferimento",
     "eta": "Età", "perc_ip": "Invalidità permanente (punti)", "giorni_itt": "Giorni di inabilità totale",
     "giorni_itp": "Giorni di inabilità parziale", "perc_itp": "Percentuale dell'inabilità parziale",
+    "totalOfficial": "Uffici nell’elenco ministeriale",
+    "totalVisible": "Uffici mostrati",
+    "primaryCount": "Uffici principali",
+    "offices": "Uffici competenti",
     "totale": "Totale", "subtotale": "Subtotale", "variazione_perc": "Variazione",
 }
-_EURO = re.compile(r"(total|totale|importo|interest|interessi|amount|capital|valore|base|compens|quota|spese|contributo|imposta|anticipazione|ritenuta_fiscale|^ritenuta_acconto$|^incremento_mensile$|^bollo$|^detrazione$|^franchigia$|^rimborsi$|^rata_attuale$|^rata_nuova$|^risparmio_per_rata$|^rata$|^rata_iniziale$|^rata_finale$|^differenza$|netto|lordo|imponibile|^reddito$|^irpef_lorda$|tariffa_oraria|^iva$|residuo|canone|indennit|somma)")
-_TASSO = re.compile(r"(^rate$|^rendimento_.*_(annu[oa]|periodo)$|^taeg$|^taeg_preciso$|^tan$|tasso|aliquota|percent|^variazione_perc$|^quota_possesso$|^quota_perc$|^saggio_riferimento$|^variazione_foi$|^variazione_applicata$|^perc_adeguamento$)")
+_EURO = re.compile(r"(total|totale|importo|interest|interessi|amount|capital|valore|base|compens|quota|spese|contributo|imposta|anticipazione|ritenuta_fiscale|^ritenuta_acconto$|^incremento_mensile$|^prima_rata$|^seconda_rata$|^rigo_differenza$|^bollo$|^detrazione$|^franchigia$|^rimborsi$|^rata_attuale$|^rata_nuova$|^risparmio_per_rata$|^rata$|^rata_iniziale$|^rata_finale$|^differenza$|netto|lordo|imponibile|^reddito$|^irpef_lorda$|tariffa_oraria|^iva$|residuo|canone|indennit|somma)")
+_TASSO = re.compile(r"(^rate$|^rendimento_.*_(annu[oa]|periodo)$|^taeg$|^taeg_preciso$|^tan$|tasso|aliquota|percent|^variazione_perc$|^tegm$|^soglia$|^quota_possesso$|^quota_perc$|^saggio_riferimento$|^variazione_foi$|^variazione_applicata$|^perc_adeguamento$)")
 _DATA_ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _TECNICHE = re.compile(r"(^|_)(code|codice|id|url|mode|tipo|categoria|grado|valore_tipo)$")
 
@@ -44,7 +48,7 @@ def valore_leggibile(chiave: str, valore: Any) -> str:
     if isinstance(valore, (int, float)):
         if _TASSO.search(chiave):
             return f"{float(valore):g}".replace(".", ",") + "%"
-        if _EURO.search(chiave) and chiave not in {"indice_base", "anno_base", "mese_base"} and not chiave.endswith(("days", "giorni", "minuti")):
+        if _EURO.search(chiave) and chiave not in {"indice_base", "anno_base", "mese_base", "totalOfficial", "totalVisible"} and not chiave.endswith(("days", "giorni", "minuti")):
             return euro(float(valore))
         return f"{valore:g}".replace(".", ",") if isinstance(valore, float) else str(valore)
     testo = str(valore)

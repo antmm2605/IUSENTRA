@@ -572,6 +572,11 @@ DEFAULT_TEMPLATES: tuple[DeadlineTemplate, ...] = (
         cartabia_compliant=False,
         metadata={"manual": True},
     ),
+    DeadlineTemplate(
+        code="CIV_TERMINE_GIORNI",
+        name="Termine processuale civile in giorni",
+        reference_law="Art. 155 c.p.c. e L. 742/1969",
+    ),
 )
 
 

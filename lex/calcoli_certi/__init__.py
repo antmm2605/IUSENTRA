@@ -77,6 +77,15 @@ _SCONTO_PERCENTUALE = re.compile(
 )
 
 
+_UFFICIO_PER_COMUNE = re.compile(
+    r"\buffici giudiziari (?:sono )?competenti per (?:il )?comune di (?P<comune>[a-z][a-z'’ -]*)(?=[.?!,;]|$)"
+)
+_TERMINE_CIVILE_GIORNI = re.compile(
+    r"^calcola (?:il )?termine processuale civile di (?P<giorni>[1-9]\d{0,3}) giorni "
+    r"dal \d{1,2}/\d{1,2}/\d{4} con sospensione feriale[.?!]?$"
+)
+
+
 _PARENTELA_TIPICA = (
     (r"(?:zi[oa] (?:e|a) nipote|nipote (?:e|a) zi[oa])", "zio_nipote"),
     (r"(?:nonn[oa] (?:e|a) nipote|nipote (?:e|a) nonn[oa])", "nonno_nipote"),
@@ -223,6 +232,17 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
         r"\b(?:nuda proprieta|valore dell.usufrutto)\b", testo,
     ):
         return "usufrutto"
+
+    if _UFFICIO_PER_COMUNE.search(testo):
+        return "uffici_competenti"
+    if _TERMINE_CIVILE_GIORNI.fullmatch(testo.strip()):
+        return "termini_processuali"
+    if re.search(r"\bacconto irpef\b", testo) and chiede_un_calcolo(testo):
+        return "acconto_imposte"
+    if re.search(r"\bonorari forensi medi\b", testo) and chiede_un_calcolo(testo) and all(
+        parola in testo for parola in ("causa civile", "giudice di pace", "tutte le fasi")
+    ):
+        return "onorari_forensi"
 
     if _TAEG_SENZA_SPESE.fullmatch(testo.strip()):
         return "taeg"
@@ -483,6 +503,46 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                     [], "calcolatore_dati_mancanti:usufrutto",
                 )
             valori = {"usu_valore_piena": somme[0], "usu_eta": eta[0], "usu_quota_perc": quote[0] if quote else 100}
+        elif tool == "uffici_competenti":
+            from lex.strumenti.estrazione import normalizza
+
+            testo = normalizza(domanda)
+            comune = _UFFICIO_PER_COMUNE.search(testo)["comune"].strip()
+            valori = {"comune": comune, "includi_speciali": "0"}
+        elif tool == "termini_processuali":
+            from lex.risposte_certe import analizza_date_domanda
+            from lex.strumenti.estrazione import normalizza
+
+            termine = _TERMINE_CIVILE_GIORNI.fullmatch(normalizza(domanda).strip())
+            date, errori = analizza_date_domanda(domanda)
+            if errori or len(date) != 1:
+                return RispostaCerta("Indica una sola data iniziale valida.", [], "calcolatore_dati_mancanti:termini_processuali")
+            valori = {"term_modello": "CIV_TERMINE_GIORNI", "term_data_evento": date[0].isoformat(),
+                      "term_valore_personalizzato": termine["giorni"]}
+        elif tool == "acconto_imposte":
+            from lex.strumenti.estrazione import importi, normalizza
+
+            testo = normalizza(domanda)
+            somme = importi(domanda)
+            non_isa = re.search(r"\bnon (?:soggetto )?isa\b", testo)
+            isa = re.search(r"\b(?:soggetto isa|forfettari[oa])\b", testo)
+            if len(somme) != 1 or "rigo differenza" not in testo or not (non_isa or isa):
+                return RispostaCerta(
+                    "Per l’acconto IRPEF indica l’importo del rigo differenza e se il contribuente "
+                    f"rientra nel riparto ISA o forfettario ({_collegamento(tool)}).",
+                    [], "calcolatore_dati_mancanti:acconto_imposte",
+                )
+            valori = {"acc_rigo_differenza": somme[0], "acc_imposta": "irpef", "acc_isa": "0" if non_isa else "1"}
+        elif tool == "onorari_forensi":
+            from lex.strumenti.estrazione import importi, normalizza
+
+            somme = importi(domanda)
+            testo = normalizza(domanda)
+            if len(somme) != 1:
+                return RispostaCerta("Indica il valore della causa in euro.", [], "calcolatore_dati_mancanti:onorari_forensi")
+            valori = {"onorari_valore": somme[0], "onorari_materia": "CIVILE_COGN", "onorari_grado": "GIUDICE_DI_PACE",
+                      "onorari_complessita": "media",
+                      "onorari_includi_spese_generali": "0" if "senza spese generali" in testo else "1"}
         elif tool == "taeg":
             from lex.risposte_certe import importo_nella_domanda
             from lex.strumenti.estrazione import normalizza

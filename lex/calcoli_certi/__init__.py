@@ -77,6 +77,16 @@ _SCONTO_PERCENTUALE = re.compile(
 )
 
 
+_ADR_CONDOMINIO = re.compile(
+    r"^(?:calcola|verifica) la condizione di procedibilita(?:[: ]+mediazione o negoziazione)? "
+    r"per una controversia di condominio[.?!]?$"
+)
+_CODICE_FISCALE_ANAGRAFICA = re.compile(
+    r"^calcola il codice fiscale (?:fittizio )?di (?P<nome>[a-z'’-]+) (?P<cognome>[a-z'’-]+), "
+    r"sesso (?P<sesso>maschile|femminile), nat[oa] a (?P<comune>[a-z'’ -]+) (?:\((?P<provincia>[a-z]{2})\) )?"
+    r"il \d{1,2}/\d{1,2}/\d{4}[.?!]?$"
+)
+
 _NOTIFICA_PEC_STESSO_GIORNO = re.compile(
     r"^calcola il perfezionamento della notifica per pec con ricevuta di accettazione il "
     r"\d{1,2}/\d{1,2}/\d{4} ore (?P<invio>\d{1,2}:\d{2}) e consegna lo stesso giorno "
@@ -296,6 +306,10 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if chiede_un_calcolo(testo) and re.search(r"\bprescrizione penale\b", testo):
         return "prescrizione_penale"
 
+    if _ADR_CONDOMINIO.fullmatch(testo.strip()):
+        return "procedibilita_adr"
+    if _CODICE_FISCALE_ANAGRAFICA.fullmatch(testo.strip()):
+        return "codice_fiscale"
     if _NOTIFICA_PEC_STESSO_GIORNO.fullmatch(testo.strip()):
         return "perfezionamento_notifica"
     if _CUSTODIA_INIZIALE.fullmatch(testo.strip()):
@@ -418,6 +432,20 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                     f"Per inserire e motivare una personalizzazione, usa il calcolatore ({_collegamento(tool)}).",
                     [], f"calcolatore_dati_mancanti:{tool}",
                 )
+        elif tool == "procedibilita_adr":
+            valori = {"adr_materia": "condominio", "adr_procedimento": "ordinario"}
+        elif tool == "codice_fiscale":
+            anagrafica = _CODICE_FISCALE_ANAGRAFICA.fullmatch(testo_calcolo)
+            giorni = date_it(domanda)
+            if not anagrafica or len(giorni) != 1:
+                return RispostaCerta("Indica nome, cognome, sesso, Comune e data di nascita.", [],
+                                    "calcolatore_dati_mancanti:codice_fiscale")
+            valori = {
+                "cf_nome": anagrafica["nome"], "cf_cognome": anagrafica["cognome"],
+                "cf_sesso": "M" if anagrafica["sesso"] == "maschile" else "F",
+                "cf_luogo": anagrafica["comune"], "cf_data_nascita": "-".join(reversed(giorni[0].split("/"))),
+                "cf_provincia": (anagrafica["provincia"] or "").upper(),
+            }
         elif tool in {"perfezionamento_notifica", "custodia_durata", "termini_penali"}:
             giorni = date_it(domanda)
             if len(giorni) != 1:
@@ -819,6 +847,17 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             if anni:
                 dati.valori["rivm_anno_base"], dati.valori["rivm_anno_target"] = anni.groups()
 
+    if tool == "nota_credito":
+        for segmento in domanda.split(";")[1:]:
+            etichetta, separatore, valore = segmento.partition(":")
+            if not separatore or not valore.strip():
+                continue
+            campo = next((
+                c for c in campi
+                if c.get("type") == "text" and c.get("label", "").casefold() == etichetta.strip().casefold()
+            ), None)
+            if campo is not None:
+                dati.valori[campo["name"]] = valore.strip().rstrip(".")
     if tool == "lite_temeraria" and "danni" in testo_calcolo:
         return RispostaCerta(
             "Per valutare i danni dei commi 1 e 2 servono le singole voci, il relativo importo, "

@@ -318,6 +318,14 @@ class OperationalKnowledgeTools(ArchiviToolsMixin):
         decision = self._decision("tariffario", context)
         if not decision.allowed:
             return self._blocked("tariffario", decision)
+        if filters.get("overview"):
+            return OperationalToolResult(
+                True,
+                "tariffario",
+                data={"titolo": "Tariffario forense", "action_url": "/tariffario"},
+                sources=[self._source_ref("tariffario", context, object_type="tariffario", title="Tariffario forense", confidence=0.82)],
+                permission=decision,
+            )
         materia = clean_spaces(filters.get("materia"))
         grado = clean_spaces(filters.get("grado"))
         valore = filters.get("valore")

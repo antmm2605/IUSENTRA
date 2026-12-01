@@ -218,6 +218,8 @@ class OperationalResponseComposer:
                              'Nessuna ricevuta corrisponde ai filtri indicati.')
             lines.extend(_archived_evidence_lines(page))
             return lines
+        if route.intent == "tariffario_overview":
+            return ["[Apri il tariffario forense](/tariffario). Per calcolare un compenso indica materia, grado e valore della causa."]
         if route.intent == 'calendar_query_page':
             result = results[0]
             page = result.query_metadata

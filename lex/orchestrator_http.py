@@ -60,6 +60,7 @@ def _structured_operational_http_payload(*, user, studio, data, question, attach
         'notification_query_page': ('notifiche', 'Notificazioni legali'),
         'deposit_query_page': ('pec', 'Ricevute di deposito'),
         'receipt_archive_query_page': ('pec', 'Ricevute archiviate'),
+        'tariffario_overview': ('tariffario', 'Tariffario forense'),
     }
     if route is not None and route.intent == 'calendar_query_page':
         focus, label = ('scadenze', 'Scadenziario dello studio') if route.source_ids == ('scadenziario',) else ('agenda', 'Agenda dello studio')

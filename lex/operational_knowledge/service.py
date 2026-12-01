@@ -248,6 +248,9 @@ class OperationalKnowledgeService:
                 self.tools.search_preventivi(entity_query, context, limit=self.settings.max_results),
             ]
 
+        if route.intent == "tariffario_overview":
+            return [self.tools.get_tariffario_result(context, overview=True)]
+
         if route.intent == "tariffario_lookup":
             return [self.tools.get_tariffario_result(context)]
 

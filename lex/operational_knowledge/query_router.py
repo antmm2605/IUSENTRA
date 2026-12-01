@@ -436,6 +436,9 @@ class OperationalQueryRouter:
         if "notific" in text:
             return OperationalRoute("notifications_lookup", "notifications_lookup", ("notifiche",), entity_query)
 
+        if re.fullmatch(r"(?:mostra(?:mi)? |apri )?(?:il )?tariffario(?: dello studio| forense)?[.?!]*", text):
+            return OperationalRoute("tariffario_overview", "tariffario_overview", ("tariffario",))
+
         if any(token in text for token in ("tariffario", "compenso", "onorario", "scaglione")):
             return OperationalRoute("tariffario_lookup", "tariffario_lookup", ("tariffario",), entity_query)
 

@@ -102,11 +102,21 @@ def analizza_diffida_commerciale(c: Comprensione, f: Fatti) -> Analisi:
                     "la ricevuta di consegna della PEC."]
     a.dati_mancanti = ["data di ricevimento della diffida (ricevuta PEC)", "tasso di riferimento BCE dei semestri interessati"]
     if c.tipo == "redazione":
+        capitale_dichiarato = re.findall(r"\bchiedo ([\d.]+(?:,\d{1,2})?) euro di capitale\b", t)
+        capitale = euro(residuo) if fatture else "[capitale residuo da verificare]"
+        if not fatture:
+            a.dati_mancanti.append("estremi, importi e scadenze delle singole fatture")
+            if len(capitale_dichiarato) == 1 and not re.search(r"\baccont[oi]\b", t):
+                lordo = float(capitale_dichiarato[0].replace(".", "").replace(",", "."))
+                if lordo > 0:
+                    capitale = euro(lordo)
+                    a.dati_mancanti.append("riscontro del capitale dichiarato con le fatture")
+        oggetto = ", ".join(f"n. {n} del {data_it(d)} ({euro(v)})" for n, d, v in fatture)
         a.bozza = "\n".join([
             "PEC — DIFFIDA E COSTITUZIONE IN MORA", f"Spett.le {f.controparte.nome or '[debitore]'}, sede legale [da completare]",
-            "Oggetto: fatture " + ", ".join(f"n. {n} del {data_it(d)} ({euro(v)})" for n, d, v in fatture) + ".",
+            f"Oggetto: fatture {oggetto or '[estremi da completare]'}.",
             f"Per conto di {f.assistita.nome or '[creditore]'} vi intimo e diffido a pagare entro 15 giorni dal ricevimento "
-            f"della presente la somma di {euro(residuo)} a saldo delle fatture indicate, oltre agli interessi moratori nella "
+            f"della presente la somma di {capitale} a saldo delle fatture indicate, oltre agli interessi moratori nella "
             "misura degli interessi legali di mora dal giorno successivo alla scadenza di ciascuna fattura (artt. 4 e 5 d.lgs. "
             "231/2002) e all'importo forfettario di 40 euro per ciascuna fattura (art. 6 d.lgs. 231/2002).",
             "La presente vale come costituzione in mora (art. 1219 c.c.) e come atto interruttivo della prescrizione "

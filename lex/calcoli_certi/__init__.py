@@ -209,6 +209,11 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if chiede_un_calcolo(testo) and re.search(r"\bimpost[ae] (?:di |sulla )successione\b", testo):
         return "imposte_successione"
 
+    if chiede_un_calcolo(testo) and re.search(r"\bdanno biologico\b", testo) and re.search(
+        r"\b(?:rca|circolazione stradale|sinistro stradale)\b", testo,
+    ):
+        return "danno_biologico"
+
     if _TAEG_SENZA_SPESE.fullmatch(testo.strip()):
         return "taeg"
 
@@ -410,6 +415,30 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                     [], "calcolatore_dati_mancanti:imposte_successione",
                 )
             valori = {"succ_quota": somme[0], "succ_rapporto": "coniuge_linea_retta", "succ_valore_immobili": "0"}
+        elif tool == "danno_biologico":
+            from lex.strumenti.estrazione import normalizza
+
+            testo = normalizza(domanda)
+            valori = estrai(domanda, campi).valori
+            eta = re.findall(r"\b(?:persona di|eta di) (\d{1,3}) anni\b", testo)
+            if len(eta) == 1:
+                valori.setdefault("db_eta", eta[0])
+            valori["db_ambito"] = "circolazione"
+            parziale = re.search(r"\b(\d+) giorni di inabilita (?:temporanea )?parziale al (\d+)\s*%", testo)
+            if parziale and parziale[2] in {"25", "50", "75"}:
+                valori["db_giorni_itp"], valori["db_perc_itp"] = parziale.groups()
+            elif "parziale" in testo:
+                return RispostaCerta(
+                    "Per l’inabilità parziale indica giorni e percentuale (25%, 50% o 75%), "
+                    f"oppure usa il calcolatore ({_collegamento(tool)}).",
+                    [], "calcolatore_dati_mancanti:danno_biologico",
+                )
+            if not {"db_eta", "db_perc_ip", "db_data_sinistro"} <= valori.keys():
+                return RispostaCerta(
+                    "Per calcolare il danno biologico RCA indica la data del sinistro, l’età alla data del "
+                    f"sinistro e i punti di invalidità permanente ({_collegamento(tool)}).",
+                    [], "calcolatore_dati_mancanti:danno_biologico",
+                )
         elif tool == "taeg":
             from lex.risposte_certe import importo_nella_domanda
             from lex.strumenti.estrazione import normalizza

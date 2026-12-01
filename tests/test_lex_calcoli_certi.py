@@ -196,3 +196,15 @@ def test_confronto_contributo_civile_precede_il_rito_di_cassazione():
     assert payload["lex_harness"]["rule"] == "contributo_unificato"
     for importo in ("518,00", "777,00", "1.036,00"):
         assert importo in str(payload)
+
+
+def test_riparto_con_coniuge_e_figli_non_diventa_azione_di_riduzione():
+    from lex.harness.http import payload_harness
+
+    payload = payload_harness(
+        "Successione legittima: il defunto lascia coniuge e due figli, senza testamento. "
+        "Asse ereditario netto 180.000 euro. Indica per ciascuno quota e importo e distingui il diritto di abitazione."
+    )
+    assert payload["lex_harness"]["rule"] == "successione_legittima"
+    assert "60.000,00" in str(payload)
+    assert "Art. 540 c.c." in str(payload)

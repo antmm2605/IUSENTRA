@@ -341,6 +341,48 @@ def _contributo_lavoro(testo: str, strumenti: Callable[[], Any] | None) -> str:
     return ""
 
 
+def riparto_coniuge_figli(domanda: str, strumenti: Callable[[], Any] | None = None) -> RispostaCerta | None:
+    testo = _norm(domanda)
+    if not all(re.search(pattern, testo) for pattern in (
+        r"\bsuccessione legittima\b|\bsenza testamento\b", r"\bconiuge\b",
+        r"\b(?:ripart\w*|quot\w*)\b",
+    )) or re.search(r"rinunci|rappresentazion|disered|donazion|lesion|separazion|divorzi", testo):
+        return None
+
+    numero = re.search(r"\b(\d+|un|uno|due|tre|quattro|cinque|sei) figl[io]\b", testo)
+    if numero is None:
+        return None
+    numeri = {"un": 1, "uno": 1, "due": 2, "tre": 3, "quattro": 4, "cinque": 5, "sei": 6}
+    figli = int(numero[1]) if numero[1].isdigit() else numeri[numero[1]]
+    if not figli:
+        return None
+
+    from lex.testi_ufficiali import collegamento_normattiva
+
+    codice = "urn:nir:stato:regio.decreto:1942-03-16;262"
+    fonti = [{"title": f"Art. {articolo} c.c.", "url": collegamento_normattiva(codice, articolo)}
+             for articolo in ("581", "540")]
+    base = _importo_con_etichetta(testo, r"asse ereditario(?: netto)?")
+    if base is None or base <= 0 or len(list(_IMPORTO.finditer(testo))) != 1:
+        return RispostaCerta("Indica il valore netto dell'asse da ripartire, distinto da eventuali altri importi.",
+                            fonti, "successione_legittima")
+    esito = (strumenti or _gestore_strumenti)().calcola_successione_legittima({
+        "successione_asse": base, "successione_coniuge": True, "successione_figli": figli,
+    })
+    coniuge, discendenti = esito["rows"]
+    quota_coniuge, quota_figlio = ("1/2", "1/2") if figli == 1 else ("1/3", f"2/(3 × {figli})")
+    righe = [
+        f"**Riparto sul valore netto indicato di {_euro(base)}**, a condizione che sia la base effettiva da dividere:",
+        f"- Coniuge: {quota_coniuge}, pari a {_euro(coniuge['importo'])}.",
+        f"- Ciascun figlio: {quota_figlio}, pari a {_euro(discendenti['per_testa'])}.",
+        "Le quote derivano dall’art. 581 c.c. Il diritto di abitazione sulla casa familiare e quello d’uso sui mobili "
+        "vanno verificati separatamente ai sensi dell’art. 540, comma 2, c.c., anche in base alla titolarità della casa. "
+        "Il calcolo non attribuisce un valore a questi diritti. Se incidono sulla massa da dividere, occorre prima "
+        "quantificarli e ricalcolare il riparto.",
+    ]
+    return RispostaCerta("\n".join(righe), fonti, "successione_legittima")
+
+
 def confronto_contributo_civile(domanda: str, strumenti: Callable[[], Any] | None = None) -> RispostaCerta | None:
     testo = _norm(domanda)
     if not all(re.search(pattern, testo) for pattern in (
@@ -469,6 +511,9 @@ def risposta_certa(
     opposizione = risposta_termine_opposizione(domanda)
     if opposizione is not None:
         return opposizione
+    riparto = riparto_coniuge_figli(domanda, strumenti)
+    if riparto is not None:
+        return riparto
     confronto = confronto_contributo_civile(domanda, strumenti)
     if confronto is not None:
         return confronto

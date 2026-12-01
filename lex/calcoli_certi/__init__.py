@@ -701,6 +701,7 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
     if tool == "categorie_catastali":
         # Il gruppo può avere più di sei voci: conserva l’intero elenco del gruppo.
         righe_dettaglio = 15
+        risultato = {("numero_categorie" if k == "totale" else k): v for k, v in risultato.items()}
     else:
         righe_dettaglio = 6
     if tool == "uffici_competenti":

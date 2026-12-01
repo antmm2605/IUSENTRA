@@ -28,7 +28,7 @@ _ETICHETTE = {
     "data_prescrizione_massima": "Data di prescrizione massima",
     "totale": "Totale", "subtotale": "Subtotale", "variazione_perc": "Variazione",
 }
-_EURO = re.compile(r"(total|totale|importo|interest|interessi|amount|capital|valore|base|compens|quota|spese|contributo|imposta|anticipazione|ritenuta_fiscale|^ritenuta_acconto$|^incremento_mensile$|^prima_rata$|^seconda_rata$|^rigo_differenza$|^bollo$|^detrazione$|^franchigia$|^rimborsi$|^rata_attuale$|^rata_nuova$|^risparmio_per_rata$|^rata$|^rata_iniziale$|^rata_finale$|^differenza$|netto|lordo|imponibile|^reddito$|^irpef_lorda$|tariffa_oraria|^iva$|residuo|canone|indennit|somma)")
+_EURO = re.compile(r"(total|totale|importo|interest|interessi|amount|capital|valore|base|compens|quota|spese|contributo|imposta|anticipazione|ritenuta_fiscale|^ritenuta_acconto$|^incremento_mensile$|^prima_rata$|^seconda_rata$|^rigo_differenza$|^reddito_richiedente$|^redditi_conviventi$|^reddito_rilevante$|^limite_applicabile$|^bollo$|^detrazione$|^franchigia$|^rimborsi$|^rata_attuale$|^rata_nuova$|^risparmio_per_rata$|^rata$|^rata_iniziale$|^rata_finale$|^differenza$|netto|lordo|imponibile|^reddito$|^irpef_lorda$|tariffa_oraria|^iva$|residuo|canone|indennit|somma)")
 _TASSO = re.compile(r"(^rate$|^rendimento_.*_(annu[oa]|periodo)$|^taeg$|^taeg_preciso$|^tan$|tasso|aliquota|percent|^variazione_perc$|^tegm$|^soglia$|^quota_possesso$|^quota_perc$|^saggio_riferimento$|^variazione_foi$|^variazione_applicata$|^perc_adeguamento$)")
 _DATA_ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _TECNICHE = re.compile(r"(^|_)(code|codice|id|url|mode|tipo|categoria|grado|valore_tipo)$")
@@ -71,7 +71,7 @@ def righe_sintetiche(risultato: dict[str, Any], limite: int = 12) -> list[str]:
         # prima i risultati in euro, poi i dati usati: il totale non resta mai fuori dal limite
         importo = isinstance(valore, (int, float)) and not isinstance(valore, bool) and bool(_EURO.search(chiave))
         chiave_valore = "somma_pesi" if chiave == "totale_quote" and "riparto" in risultato else chiave
-        principale = chiave in {"data_prescrizione_base", "data_prescrizione_massima", "termine_base_anni"}
+        principale = chiave in {"data_prescrizione_base", "data_prescrizione_massima", "termine_base_anni", "esito"}
         righe.append((0 if importo or principale else 1, f"- {etichetta(chiave.removesuffix('_label'))}: **{valore_leggibile(chiave_valore, valore)}**"))
     return [riga for _, riga in sorted(righe, key=lambda r: r[0])][:limite]
 
@@ -101,7 +101,8 @@ def tabella_dettaglio(risultato: dict[str, Any], massimo: int = 6, tabelle: int 
             righe.append("")
         righe.append(f"{etichetta(chiave)}:")
         for voce in voci[:massimo]:
-            parti = [f"{etichetta(k)} {valore_leggibile(_RIPARTO_UNITA.get(k, k) if chiave == 'riparto' else k, v)}" for k, v in voce.items()
+            unita = _RIPARTO_UNITA if chiave == "riparto" else {"rata": "numero_rata"} if chiave == "piano" else {}
+            parti = [f"{etichetta(k)} {valore_leggibile(unita.get(k, k), v)}" for k, v in voce.items()
                      if not isinstance(v, (dict, list)) and v not in (None, "")]
             righe.append("- " + ", ".join(parti[:6]))
         if len(voci) > massimo:

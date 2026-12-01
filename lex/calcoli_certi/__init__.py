@@ -153,6 +153,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if re.search(r"tra privati", testo) and re.search(r"calcola i termini di denuncia e prescrizione.*garanzia per vizi", testo):
         return "garanzia_vizi_vendita"
 
+    if re.match(r"^calcola il termine di prescrizione per la revocatoria ordinaria\b", testo.strip()):
+        return "revocatoria_ordinaria"
+
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
     if len(scelte) != 1:
         return ""

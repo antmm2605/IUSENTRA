@@ -895,11 +895,13 @@ class OperationalKnowledgeTools(ArchiviToolsMixin):
         if not decision.allowed:
             return self._blocked("template_atti", decision)
         try:
-            from pct.template_atti_lex_service import search_template_models
+            from pct.template_atti_lex_service import normalize_text, search_template_models
 
+            matches = search_template_models(query, limit=limit)
+            exact = [match for match in matches if normalize_text(match.name) == normalize_text(query)]
             rows = [
-                {"id": match.model_code, "title": match.name, "area": match.area}
-                for match in search_template_models(query, limit=limit)
+                {"id": match.model_code, "title": f"{match.name} ({match.model_code})", "area": match.area}
+                for match in (exact or matches)
                 if match.found and match.score >= 0.35
             ]
         except Exception as exc:

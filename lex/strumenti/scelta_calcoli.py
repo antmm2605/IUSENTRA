@@ -393,9 +393,9 @@ def calcolo_per_evento(domanda: str) -> str:
 # Per questi calcoli una data appartiene all'evento dichiarato, non alla posizione nel modulo.
 DATE_DEI_NUOVI_CALCOLI = {
     "impugnazione_licenziamento": {
-        "lic_imp_data_comunicazione": r"(?:comunicat\w*|ricevut\w*|licenziat\w*)(?: al(?:la)? (?:lavorator\w*|lavoratrice|dipendent\w*))?",
+        "lic_imp_data_comunicazione": r"(?:ricevut\w* la comunicazione scritta|comunicat\w*|ricevut\w*|licenziat\w*)(?: al(?:la)? (?:lavorator\w*|lavoratrice|dipendent\w*))?",
         "lic_imp_data_motivi": r"motivi (?:ricevuti|comunicati)",
-        "lic_imp_data_impugnazione": r"impugnat\w*|impugnazione (?:stragiudiziale )?spedita",
+        "lic_imp_data_impugnazione": r"impugnat\w* per iscritto|impugnat\w*|impugnazione (?:stragiudiziale )?spedita",
         "lic_imp_data_rifiuto": r"rifiut\w*|mancato accordo",
     },
     "revoca_dimissioni": {

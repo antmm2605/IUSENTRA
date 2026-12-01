@@ -20,8 +20,8 @@ _ETICHETTE = {
     "giorni_itp": "Giorni di inabilità parziale", "perc_itp": "Percentuale dell'inabilità parziale",
     "totale": "Totale", "subtotale": "Subtotale", "variazione_perc": "Variazione",
 }
-_EURO = re.compile(r"(total|totale|importo|interest|interessi|amount|capital|valore|base|compens|quota|spese|contributo|imposta|anticipazione|^differenza$|netto|lordo|imponibile|tariffa_oraria|^iva$|residuo|canone|indennit|somma)")
-_TASSO = re.compile(r"(rate|tasso|aliquota|percent|^variazione_perc$)")
+_EURO = re.compile(r"(total|totale|importo|interest|interessi|amount|capital|valore|base|compens|quota|spese|contributo|imposta|anticipazione|^rata$|^rata_iniziale$|^rata_finale$|^differenza$|netto|lordo|imponibile|tariffa_oraria|^iva$|residuo|canone|indennit|somma)")
+_TASSO = re.compile(r"(rate$|tasso|aliquota|percent|^variazione_perc$)")
 _DATA_ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _TECNICHE = re.compile(r"(^|_)(code|codice|id|url|mode|tipo|categoria|grado|valore_tipo)$")
 

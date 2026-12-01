@@ -294,6 +294,20 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
         dati = DatiEstratti(valori=valori)
     else:
         dati = estrai(domanda, campi)
+    if tool == "piano_ammortamento":
+        from lex.strumenti.estrazione import normalizza
+
+        testo = normalizza(domanda)
+        durata = re.search(r"\b(?:in|per|durata di) (un|uno|\d+) ann[oi]\b", testo)
+        if durata is None:
+            return RispostaCerta(
+                "Indica la durata del piano in anni per calcolare le rate.",
+                [], "calcolatore_dati_mancanti:piano_ammortamento",
+            )
+        dati.valori["amm_durata_anni"] = "1" if durata[1] in {"un", "uno"} else durata[1]
+        if "rate mensili" in testo:
+            dati.valori["amm_rate_anno"] = "12"
+            dati.ipotesi = [i for i in dati.ipotesi if not i.startswith("Rate per anno:")]
     try:
         risultato = getattr(gestore, TOOL_METHODS[tool])(dict(dati.valori))
     except ValueError as exc:

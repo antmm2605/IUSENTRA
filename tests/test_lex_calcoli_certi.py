@@ -208,3 +208,15 @@ def test_riparto_con_coniuge_e_figli_non_diventa_azione_di_riduzione():
     assert payload["lex_harness"]["rule"] == "successione_legittima"
     assert "60.000,00" in str(payload)
     assert "Art. 540 c.c." in str(payload)
+
+
+def test_scorporo_iva_dalla_domanda_della_chat():
+    esito = risposta_certa("Scorpora IVA al 22% da un totale IVA inclusa di 1220 euro. Indica imponibile e IVA.")
+    assert esito.tipo == "calcolatore:scorporo_iva"
+    assert "1.000,00" in esito.testo
+    assert "220,00" in esito.testo
+
+
+def test_scorporo_iva_chiede_aliquota_se_manca():
+    esito = risposta_certa("Scorpora IVA da 1220 euro.")
+    assert esito.tipo == "calcolatore_dati_mancanti:scorporo_iva"

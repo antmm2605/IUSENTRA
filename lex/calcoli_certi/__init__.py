@@ -67,6 +67,12 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     from lex.strumenti.scelta import scegli
     from lex.strumenti.scelta_calcoli import DATE_DEI_NUOVI_CALCOLI
 
+    from lex.strumenti.estrazione import normalizza
+
+    testo = normalizza(domanda)
+    if re.search(r"\bscorpor\w*.{0,16}\biva\b", testo) and re.search(r"\d", testo):
+        return "scorporo_iva"
+
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
     if len(scelte) != 1:
         return ""
@@ -74,9 +80,6 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if strumento in DATE_DEI_NUOVI_CALCOLI:
         return strumento
     if strumento == "impugnazioni":
-        from lex.strumenti.estrazione import normalizza
-
-        testo = normalizza(domanda)
         if re.search(r"\bsentenza civile\b", testo) and re.search(r"\b(?:appello|ricorso per cassazione)\b", testo):
             return strumento
     return ""
@@ -114,7 +117,18 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 f"il termine del deposito dipende dall'ultima ({_collegamento(tool)}).",
                 [], f"calcolatore_dati_mancanti:{tool}",
             )
-        valori = campi_espliciti(tool, domanda)
+        if tool == "scorporo_iva":
+            from lex.strumenti.estrazione import importi, percentuali
+
+            somme, aliquote = importi(domanda), percentuali(domanda)
+            if len(somme) != 1 or len(aliquote) != 1:
+                return RispostaCerta(
+                    "Per scorporare l’IVA indica un solo importo lordo in euro e una sola aliquota percentuale.",
+                    [], "calcolatore_dati_mancanti:scorporo_iva",
+                )
+            valori = {"iva_verso": "scorporo", "iva_importo": somme[0], "iva_aliquota": aliquote[0]}
+        else:
+            valori = campi_espliciti(tool, domanda)
         if tool == "garanzia_vizi_vendita" and "gv_regime" not in valori:
             return RispostaCerta(
                 "La vendita è tra privati o imprese, oppure un consumatore ha acquistato da un professionista? "

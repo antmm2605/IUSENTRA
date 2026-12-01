@@ -269,3 +269,10 @@ def test_assistente_context_copre_l_area_economica_di_studio(tmp_path: Path, mon
     assert payload["ok"] is True
     assert payload["focus_topic"] == "economico"
     assert "Tariffario, preventivi, fatturazione e pagamenti" in payload["competence_labels"]
+
+
+def test_aggiornamenti_normativi_non_ereditano_argomento_precedente():
+    domanda = "Mostrami gli ultimi aggiornamenti normativi disponibili nel software."
+    risultato = resolve_followup_query(domanda, previous_user_text="Mostrami l'agenda dello studio.")
+    assert risultato.effective_query == domanda
+    assert not risultato.reused_previous_topic

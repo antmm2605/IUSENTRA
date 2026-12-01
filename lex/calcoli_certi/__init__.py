@@ -188,6 +188,11 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     ):
         return "irpef"
 
+    if chiede_un_calcolo(testo) and re.search(
+        r"\b(?:lavoro autonomo occasionale|prestazione occasionale)\b", testo,
+    ) and re.search(r"\b(?:ritenuta|ricevuta|netto|bollo)\b", testo):
+        return "prestazione_occasionale"
+
     if _TAEG_SENZA_SPESE.fullmatch(testo.strip()):
         return "taeg"
 
@@ -328,6 +333,23 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 "sur_tan_attuale": piano["attuale"].replace(",", "."), "sur_tan_nuovo": piano["nuovo"].replace(",", "."),
                 "sur_anni_nuovi": piano["anni"], "sur_rate_anno": "12",
             }
+        elif tool == "prestazione_occasionale":
+            from lex.strumenti.estrazione import importi, normalizza
+
+            testo = normalizza(domanda)
+            somme = importi(domanda)
+            privato = re.search(r"\b(?:committente privato|non (?:e )?sostituto d.imposta)\b", testo)
+            sostituto = re.search(r"\bcommittente (?:e )?sostituto d.imposta\b", testo)
+            senza_rimborsi = re.search(r"\b(?:senza rimborsi|nessun rimborso|zero rimborsi)\b", testo)
+            cita_rimborsi = re.search(r"\b(?:rimbors\w*|anticipazion\w*)\b", testo)
+            if len(somme) != 1 or (not privato and not sostituto) or (cita_rimborsi and not senza_rimborsi):
+                return RispostaCerta(
+                    "Per il calcolo di base indica il compenso lordo in euro e se il committente "
+                    "è sostituto d’imposta. Se sono previsti rimborsi, indica gli importi nel "
+                    f"calcolatore ({_collegamento(tool)}).",
+                    [], "calcolatore_dati_mancanti:prestazione_occasionale",
+                )
+            valori = {"occ_compenso": somme[0], "occ_sostituto": "0" if privato else "1"}
         elif tool == "taeg":
             from lex.risposte_certe import importo_nella_domanda
             from lex.strumenti.estrazione import normalizza
@@ -358,6 +380,8 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 [], f"calcolatore_dati_mancanti:{tool}",
             )
         dati = DatiEstratti(valori=valori)
+        if tool == "prestazione_occasionale" and not senza_rimborsi:
+            dati.ipotesi.append("Nessun rimborso o anticipazione indicato")
     else:
         dati = estrai(domanda, campi)
     if tool == "rendimento_bot":

@@ -156,6 +156,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if re.match(r"^calcola il termine di prescrizione per la revocatoria ordinaria\b", testo.strip()):
         return "revocatoria_ordinaria"
 
+    if re.match(r"^calcola il tfr teorico lordo maturato in un solo anno con retribuzione utile annua", testo.strip()) and "nessun montante pregresso" in testo:
+        return "tfr"
+
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
     if len(scelte) != 1:
         return ""
@@ -271,6 +274,10 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 "ctu_cpa_perc": "0",
                 "ctu_iva_perc": "0",
             }
+        elif tool == "tfr":
+            from lex.risposte_certe import importo_nella_domanda
+
+            valori = {"tfr_anni_servizio": 1, "tfr_retribuzione_annua": importo_nella_domanda(domanda)}
         elif tool == "pignoramento":
             from lex.risposte_certe import importo_nella_domanda
 

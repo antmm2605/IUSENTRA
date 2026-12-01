@@ -117,7 +117,7 @@ def calcola(payload: Mapping[str, Any], norme: Any = None) -> Dict[str, Any]:
         mesi_servizio %= 12
         if anni_servizio == 0 and mesi_servizio == 0:
             raise ValueError("Indica le date del rapporto oppure anni e mesi di servizio.")
-        if ipotesi is None:
+        if ipotesi is None and (montante > 0 or anni_servizio * 12 + mesi_servizio > 12):
             raise ValueError(
                 "Senza le date del rapporto non si possono usare gli indici ISTAT: indica le date "
                 "di assunzione e cessazione, oppure un'inflazione annua ipotetica."
@@ -195,7 +195,7 @@ def calcola(payload: Mapping[str, Any], norme: Any = None) -> Dict[str, Any]:
         "La retribuzione annua va intesa come quella utile ai fini del TFR (art. 2120, comma 2, c.c.) e si "
         "assume costante per tutto il periodo: con retribuzioni diverse anno per anno il calcolo va rifatto per anno."
     ]
-    if modalita == "ipotesi":
+    if modalita == "ipotesi" and ipotesi is not None:
         avvisi.append(
             f"Calcolo senza date: la rivalutazione usa l'inflazione ipotetica del {ipotesi:g}% annuo, non gli indici "
             "ISTAT. Per il conteggio ufficiale indica le date di assunzione e cessazione."
@@ -236,10 +236,12 @@ def calcola(payload: Mapping[str, Any], norme: Any = None) -> Dict[str, Any]:
         risultato["data_cessazione"] = cessazione.isoformat()
         risultato["periodo"] = f"dal {fmt_date_it(assunzione)} al {fmt_date_it(cessazione)}"
     else:
-        risultato["inflazione_perc"] = round(ipotesi or 0.0, 2)
+        if ipotesi is not None:
+            risultato["inflazione_perc"] = round(ipotesi, 2)
         risultato["anni_servizio"] = anni_servizio
         risultato["mesi_servizio"] = mesi_servizio
         risultato["anni_equivalenti"] = round(anni_servizio + mesi_servizio / 12.0, 4)
         # Coefficiente annuo con l'inflazione ipotetica (1,5% + 75% dell'inflazione).
-        risultato["coeff_rivalutazione"] = round(TASSO_FISSO + QUOTA_INDICE * max(0.0, ipotesi or 0.0), 6)
+        if ipotesi is not None:
+            risultato["coeff_rivalutazione"] = round(TASSO_FISSO + QUOTA_INDICE * max(0.0, ipotesi), 6)
     return risultato

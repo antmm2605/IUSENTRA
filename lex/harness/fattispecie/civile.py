@@ -287,8 +287,9 @@ def analizza_pagamento(c: Comprensione, f: Fatti) -> Analisi:
                                      [Rif("dl132:3", "circolazione di veicoli e natanti")]))
     else:
         a.procedibilita += P.negoziazione_pagamento(valore, consumatore=f.ha("consumatore") and f.ha("professionista_impresa"))
+    norme_competenza = [rif for punto in punti for rif in punto.rif if rif.chiave in {"cpc:7", "cpc:9"}]
     a.conclusione = [Punto(f"Giudice competente: {giudice or '[da verificare]'}" + (
-        f", per una domanda di {euro(valore)}." if giudice else "."), punti[0].rif if punti else [])]
+        f", per una domanda di {euro(valore)}." if giudice else "."), norme_competenza)]
     return a
 
 

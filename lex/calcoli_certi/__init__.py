@@ -214,6 +214,11 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     ):
         return "danno_biologico"
 
+    if chiede_un_calcolo(testo) and re.search(
+        r"\b(?:adeguament\w*|aggiornament\w*|rivalut\w*) del canone(?: di locazione)?\b", testo,
+    ):
+        return "canone_locazione"
+
     if _TAEG_SENZA_SPESE.fullmatch(testo.strip()):
         return "taeg"
 
@@ -445,6 +450,21 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                     f"sinistro e i punti di invalidità permanente ({_collegamento(tool)}).",
                     [], "calcolatore_dati_mancanti:danno_biologico",
                 )
+        elif tool == "canone_locazione":
+            from lex.strumenti.estrazione import importi, normalizza, percentuali
+
+            testo = normalizza(domanda)
+            somme, aliquote = importi(domanda), percentuali(domanda)
+            valori = estrai(domanda, campi).valori
+            if len(somme) != 1 or len(aliquote) != 1 or not {
+                "loc_anno_base", "loc_mese_base", "loc_anno_fine", "loc_mese_fine",
+            } <= valori.keys() or "mensile" not in testo:
+                return RispostaCerta(
+                    "Per l’adeguamento indica il canone mensile in euro, la percentuale pattuita della "
+                    f"variazione FOI e i due mesi con l’anno ({_collegamento(tool)}).",
+                    [], "calcolatore_dati_mancanti:canone_locazione",
+                )
+            valori.update(loc_canone=somme[0], loc_perc_adeguamento=aliquote[0])
         elif tool == "taeg":
             from lex.risposte_certe import importo_nella_domanda
             from lex.strumenti.estrazione import normalizza

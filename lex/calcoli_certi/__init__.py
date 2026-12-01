@@ -121,6 +121,14 @@ _TAEG_SENZA_SPESE = re.compile(
 )
 
 
+_SURROGA_MENSILE = re.compile(
+    r"^(?:simula|calcola) la surroga del mutuo con debito residuo di [\d.,]+ euro, "
+    r"(?P<residui>\d+) anni residui al tan attuale del (?P<attuale>\d+(?:,\d+)?)%, "
+    r"nuovo tan del (?P<nuovo>\d+(?:,\d+)?)% per (?P<anni>\d+) anni e rate mensili"
+    r"(?:\. confronta le rate)?[.?!]?$"
+)
+
+
 def nuovo_calcolo_richiesto(domanda: str) -> str:
     from lex.strumenti.scelta import scegli
     from lex.strumenti.scelta_calcoli import DATE_DEI_NUOVI_CALCOLI
@@ -168,6 +176,9 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
 
     if _TAEG_SENZA_SPESE.fullmatch(testo.strip()):
         return "taeg"
+
+    if _SURROGA_MENSILE.fullmatch(testo.strip()):
+        return "surroga"
 
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
     if len(scelte) != 1:
@@ -283,6 +294,16 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                 "ctu_spese": "0",
                 "ctu_cpa_perc": "0",
                 "ctu_iva_perc": "0",
+            }
+        elif tool == "surroga":
+            from lex.risposte_certe import importo_nella_domanda
+            from lex.strumenti.estrazione import normalizza
+
+            piano = _SURROGA_MENSILE.fullmatch(normalizza(domanda).strip())
+            valori = {
+                "sur_debito_residuo": importo_nella_domanda(domanda), "sur_anni_residui": piano["residui"],
+                "sur_tan_attuale": piano["attuale"].replace(",", "."), "sur_tan_nuovo": piano["nuovo"].replace(",", "."),
+                "sur_anni_nuovi": piano["anni"], "sur_rate_anno": "12",
             }
         elif tool == "taeg":
             from lex.risposte_certe import importo_nella_domanda

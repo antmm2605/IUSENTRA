@@ -54,7 +54,7 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
                                     "Testo dalla biblioteca normativa di IUSENTRA.", [], "motori_certi")
     if not fascicolo_id and c.tipo == "redazione":
         t = normalizza(domanda)
-        if re.search(r"\bistanza.{0,45}trattazione scritta|\bistanza.{0,60}sostituzione dell.udienza", t) and re.search(
+        if re.search(r"\bistanza.{0,45}trattazione scritta|\bistanza.{0,60}sostituzione dell\s?udienza", t) and re.search(
             r"\bcongiunt\w*\b|\ble parti concordano\b|\btutte le parti.{0,30}chiedono\b", t,
         ):
             from .bozze import istanza_congiunta_trattazione_scritta

@@ -62,6 +62,28 @@ def lunghezza_ingresso(dati: dict[str, Any]) -> int:
     return totale
 
 
+def limita_cronologia_chat(dati: dict[str, Any]) -> dict[str, Any]:
+    """Conserva i turni più recenti entro il limite senza tagliare la domanda."""
+    messaggi = dati.get("messages")
+    if not isinstance(messaggi, list) or lunghezza_ingresso(dati) <= TESTO_MASSIMO:
+        return dati
+    resto = TESTO_MASSIMO - len(str(dati.get("question") or ""))
+    inizio = len(messaggi)
+    for indice in range(len(messaggi) - 1, -1, -1):
+        m = messaggi[indice]
+        if not isinstance(m, dict):
+            continue
+        resto -= len(str(m.get("content") or ""))
+        if resto < 0:
+            break
+        if m.get("role") == "user":
+            inizio = indice
+    if inizio == len(messaggi) and any(isinstance(m, dict) and m.get("role") == "user" for m in messaggi):
+        # Mantiene il normale errore quando eccede la domanda corrente.
+        return dati
+    return {**dati, "messages": messaggi[inizio:]}
+
+
 def _prendi_utente(chiave: str) -> bool:
     with _BLOCCO_UTENTI:
         if _UTENTI.get(chiave, 0) >= _PER_UTENTE:

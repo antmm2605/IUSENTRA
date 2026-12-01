@@ -88,9 +88,10 @@ def register_routes(
     @guard
     def assistente_chat():
         try:
-            from .limite_tempo import con_limite
+            from .limite_tempo import con_limite, limita_cronologia_chat
 
             utente, studio, dati = g.get("utente_corrente"), g.get("studio_corrente"), request.get_json(silent=True) or {}
+            dati = limita_cronologia_chat(dati)
             chiave = str(getattr(utente, "id", "") or dati.get("session_id") or request.remote_addr or "")
             return con_limite(lambda: service.chat(user=utente, studio=studio, data=dati), chiave=chiave, dati=dati)
         except Exception as exc:

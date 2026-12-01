@@ -112,3 +112,17 @@ def test_risposta_in_streaming_si_consuma_nel_calcolo_senza_rompere_il_contesto(
         assert r.mimetype == "text/event-stream"
         assert r.headers.get("X-Accel-Buffering") == "no"
     assert len(chiusure) <= 3
+
+
+def test_la_cronologia_lunga_non_impedisce_una_domanda_breve(monkeypatch):
+    import lex.limite_tempo as limite
+
+    monkeypatch.setattr(limite, "TESTO_MASSIMO", 20)
+    vecchia = {"role": "user", "content": "Prima domanda"}
+    risposta = {"role": "assistant", "content": "Risposta " * 20}
+    nuova = {"role": "user", "content": "Nuova domanda"}
+    dati = {"messages": [vecchia, risposta, nuova]}
+    assert limite.limita_cronologia_chat(dati)["messages"] == [nuova]
+    assert len(dati["messages"]) == 3
+    eccessiva = {"messages": [{"role": "user", "content": "x" * 21}]}
+    assert limite.limita_cronologia_chat(eccessiva) is eccessiva

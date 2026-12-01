@@ -77,6 +77,24 @@ _SCONTO_PERCENTUALE = re.compile(
 )
 
 
+_PARENTALE_CON_DATI = re.compile(
+    r"^calcola il danno da perdita parentale: (?P<rapporto>genitore|figlio|coniuge|fratello|sorella|nonno|nipote), "
+    r"vittima di (?P<vittima>\d{1,3}) anni, superstite di (?P<superstite>\d{1,3}) anni, "
+    r"(?P<convivenza>conviventi|non conviventi), (?P<altri>\d{1,2}) altri superstiti, "
+    r"relazione (?P<qualita>massima|molto intensa|intensa|ordinaria|debole|assente)[.?!]?$"
+)
+_MANTENIMENTO_FIGLIO_CON_BILANCIO = re.compile(
+    r"^calcola il mantenimento dei figli: redditi mensili netti a (?P<a>[\d.,]+) euro, b (?P<b>[\d.,]+) euro; "
+    r"spese ordinarie mensili del figlio pagate da a (?P<spese_a>[\d.,]+) euro, "
+    r"da b (?P<spese_b>[\d.,]+) euro[.?!]?$"
+)
+_LITE_TEMERARIA_CON_PROVA = re.compile(
+    r"^calcola la lite temeraria: compenso difensivo ipotizzato (?P<compenso>[\d.,]+) euro; "
+    r"danno documentato (?P<danno>[\d.,]+) euro; voce: (?P<voce>[^;]+); "
+    r"prova: (?P<prova>[^;]+); nesso: (?P<nesso>[^;]+)$"
+)
+
+
 _FASCE_DANNO = {
     "consenso_informato": (r"(?:per omesso )?consenso informato", "ci", "lieve|media|grave"),
     "diffamazione": (r"(?:per )?diffamazione a mezzo stampa", "df", "tenue|modesta|media|elevata"),
@@ -331,6 +349,12 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     if chiede_un_calcolo(testo) and re.search(r"\bprescrizione penale\b", testo):
         return "prescrizione_penale"
 
+    if _PARENTALE_CON_DATI.fullmatch(testo.strip()):
+        return "danno_parentale"
+    if _MANTENIMENTO_FIGLIO_CON_BILANCIO.fullmatch(testo.strip()):
+        return "assegno_mantenimento"
+    if _LITE_TEMERARIA_CON_PROVA.fullmatch(testo.strip()):
+        return "lite_temeraria"
     for tool in _FASCE_DANNO:
         if _fascia_danno(testo.strip(), tool):
             return tool
@@ -464,6 +488,34 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
                     f"Per inserire e motivare una personalizzazione, usa il calcolatore ({_collegamento(tool)}).",
                     [], f"calcolatore_dati_mancanti:{tool}",
                 )
+        elif tool == "danno_parentale":
+            dati_parentela = _PARENTALE_CON_DATI.fullmatch(testo_calcolo)
+            valori = {
+                "dp_categoria": "nucleo_primario" if dati_parentela["rapporto"] in {"genitore", "figlio", "coniuge"} else "fratello_nipote",
+                "dp_eta_vittima": dati_parentela["vittima"], "dp_eta_congiunto": dati_parentela["superstite"],
+                "dp_convivenza": "convivenza" if dati_parentela["convivenza"] == "conviventi" else "nessuna",
+                "dp_superstiti": dati_parentela["altri"], "dp_qualita_relazione": dati_parentela["qualita"].replace(" ", "_"),
+            }
+        elif tool in {"assegno_mantenimento", "lite_temeraria"}:
+            from lex.strumenti.estrazione import importi
+
+            somme = importi(domanda)
+            if tool == "assegno_mantenimento" and len(somme) == 4:
+                reddito_a, reddito_b, spese_a, spese_b = somme
+                valori = {
+                    "man_percorso": "figli", "mf_reddito_a": reddito_a, "mf_reddito_b": reddito_b,
+                    "mf_voci": f"Spese sostenute da A; {spese_a}; ordinaria; A\nSpese sostenute da B; {spese_b}; ordinaria; B",
+                }
+            elif tool == "lite_temeraria" and len(somme) == 2:
+                danno = _LITE_TEMERARIA_CON_PROVA.fullmatch(testo_calcolo)
+                compenso, importo_danno = somme
+                valori = {
+                    "lt_compenso": compenso, "lt_compenso_origine": "ipotizzato",
+                    "lt_danni": f'{danno["voce"]}; {importo_danno}; importo dichiarato; {danno["prova"]}; {danno["nesso"]}; incluso',
+                }
+            else:
+                return RispostaCerta("Completa gli importi in euro per la simulazione.", [],
+                                    f"calcolatore_dati_mancanti:{tool}")
         elif tool in _FASCE_DANNO:
             fascia = _fascia_danno(testo_calcolo, tool)
             _, prefisso, _ = _FASCE_DANNO[tool]
@@ -920,7 +972,7 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             ), None)
             if campo is not None:
                 dati.valori[campo["name"]] = valore.strip().rstrip(".")
-    if tool == "lite_temeraria" and "danni" in testo_calcolo:
+    if tool == "lite_temeraria" and not nuovo and re.search(r"\bdann[oi]\b", testo_calcolo):
         return RispostaCerta(
             "Per valutare i danni dei commi 1 e 2 servono le singole voci, il relativo importo, "
             f"la prova e il nesso con la condotta. Puoi inserirli nel calcolatore ({_collegamento(tool)}).",

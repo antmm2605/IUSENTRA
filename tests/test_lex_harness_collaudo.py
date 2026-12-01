@@ -253,3 +253,15 @@ def test_pagamento_effettivo_distinto_dal_vizio_formale_ipotetico():
     assert payload["lex_harness"]["rule"] == "distinzione_opposizioni_esecutive"
     assert "art. 615 c.p.c." in str(payload)
     assert "art. 617 c.p.c." in str(payload)
+
+
+def test_rinvio_ue_distingue_validita_e_interpretazione():
+    from lex.harness.http import payload_harness
+
+    payload = payload_harness(
+        "Un giudice civile di ultimo grado ritiene rilevante un dubbio sulla validità di un regolamento UE. "
+        "Distingui validità e interpretazione e spiega quando deve rivolgersi alla CGUE."
+    )
+    assert payload["lex_harness"]["rule"] == "rinvio_pregiudiziale_ue"
+    assert "61985CJ0314" in str(payload)
+    assert "62019CJ0561" in str(payload)

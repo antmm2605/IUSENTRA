@@ -341,6 +341,36 @@ def _contributo_lavoro(testo: str, strumenti: Callable[[], Any] | None) -> str:
     return ""
 
 
+def distinzione_rinvio_ue(domanda: str) -> RispostaCerta | None:
+    testo = _norm(domanda)
+    if not all(re.search(pattern, testo) for pattern in (
+        r"\b(?:cg(u|c)e|tfue)\b|corte di giustizia (?:dell.unione|ue)",
+        r"\bvalidita\b|\binvalid\w+\b",
+        r"\binterpretazion\w*\b",
+        r"\b(?:rinvio pregiudiziale|giudice nazionale|giudice civile|ultimo grado|ultima istanza)\b",
+    )) or re.search(r"bozza|redigi|ricorso per annullamento|sospensione cautelare", testo):
+        return None
+
+    fonti = [
+        {"title": "EUR-Lex — art. 267 TFUE", "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:12016E267"},
+        {"title": "CGUE — Foto-Frost, 314/85, punti 14–20", "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:61985CJ0314"},
+        {"title": "CGUE — Consorzio Italian Management, C-561/19, punti 32–51",
+         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:62019CJ0561"},
+    ]
+    return RispostaCerta(
+        "**Validità dell’atto UE.** Il giudice nazionale può respingere le censure che ritiene infondate. "
+        "Se la questione è decisiva e ritiene fondati i dubbi sulla validità, deve sollevare il rinvio: "
+        "la dichiarazione di invalidità spetta alla giurisdizione dell’Unione (Foto-Frost, punti 14–20).\n\n"
+        "**Interpretazione.** Quando serve a decidere, il giudice può effettuare il rinvio. "
+        "Per il giudice di ultima istanza il rinvio è obbligatorio, salvo che la questione sia irrilevante, "
+        "la Corte l’abbia già chiarita oppure l’interpretazione corretta non lasci alcun ragionevole dubbio. "
+        "Se omette il rinvio, deve motivare quale condizione ricorre (Consorzio Italian Management, punti 32–51).\n\n"
+        "Per inquadrare il caso concreto servono la disposizione UE contestata, la ragione del dubbio "
+        "e il nesso con la decisione della causa.",
+        fonti, "rinvio_pregiudiziale_ue",
+    )
+
+
 def riparto_coniuge_figli(domanda: str, strumenti: Callable[[], Any] | None = None) -> RispostaCerta | None:
     testo = _norm(domanda)
     if not all(re.search(pattern, testo) for pattern in (

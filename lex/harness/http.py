@@ -48,8 +48,12 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
             return _payload(domanda, testo_memorie, 0.9, "Calcolo dei termini di deposito delle memorie.",
                             [], "termini_171_ter")
     if not fascicolo_id and c.tipo != "redazione":
-        from lex.risposte_certe import confronto_contributo_civile, riparto_coniuge_figli
+        from lex.risposte_certe import confronto_contributo_civile, distinzione_rinvio_ue, riparto_coniuge_figli
 
+        rinvio = distinzione_rinvio_ue(domanda)
+        if rinvio is not None:
+            return _payload(domanda, rinvio.testo, 0.9, "Art. 267 TFUE e pronunce della Corte di giustizia.",
+                            rinvio.fonti, rinvio.tipo)
         riparto = riparto_coniuge_figli(domanda)
         if riparto is not None:
             return _payload(domanda, riparto.testo, 0.9, "Riparto tramite il calcolatore della successione legittima.",

@@ -184,3 +184,15 @@ def test_lex_collega_date_a_eventi_espressi_in_linguaggio_naturale(domanda, stru
     assert risposta is not None
     assert risposta.tipo == "calcolatore:" + strumento
     assert scadenza in risposta.testo
+
+
+def test_confronto_contributo_civile_precede_il_rito_di_cassazione():
+    from lex.harness.http import payload_harness
+
+    payload = payload_harness(
+        "Per una controversia civile ordinaria di valore 42.350 euro, confronta il contributo "
+        "unificato per il primo grado, l’appello e il ricorso per cassazione."
+    )
+    assert payload["lex_harness"]["rule"] == "contributo_unificato"
+    for importo in ("518,00", "777,00", "1.036,00"):
+        assert importo in str(payload)

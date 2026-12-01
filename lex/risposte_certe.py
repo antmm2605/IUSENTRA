@@ -341,6 +341,38 @@ def _contributo_lavoro(testo: str, strumenti: Callable[[], Any] | None) -> str:
     return ""
 
 
+def confronto_contributo_civile(domanda: str, strumenti: Callable[[], Any] | None = None) -> RispostaCerta | None:
+    testo = _norm(domanda)
+    if not all(re.search(pattern, testo) for pattern in (
+        r"\bcontributo unificato\b", r"\bcivil\w* ordinari\w*", r"\bprim[oa] grad\w*",
+        r"\bappello\b", r"\bcassazione\b", r"\b(?:confront\w*|compar\w*|rispettivamente)\b",
+    )) or re.search(r"lavoro|previdenz|decreto ingiuntivo|monitorio|esenzion|opposizion", testo):
+        return None
+    fonte = {"title": "D.P.R. 115/2002, art. 13", "url": _FONTE_CU_REDDITO["url"]}
+    valore = _importo_con_etichetta(testo, _CU_VALORE)
+    if valore is None or len(list(_IMPORTO.finditer(testo))) != 1:
+        return RispostaCerta("Indica un unico valore della causa da usare per il confronto fra i tre gradi.",
+                            [fonte], "contributo_unificato")
+    gestore = (strumenti or _gestore_strumenti)()
+    righe = [f"**Contributo unificato per il processo civile ordinario, valore {_euro(valore)}**"]
+    for grado, etichetta in (
+        ("primo_grado", "Primo grado (importo dello scaglione)"),
+        ("appello", "Appello (aumento della metà)"),
+        ("cassazione", "Cassazione (importo doppio)"),
+    ):
+        try:
+            esito = gestore.calcola_contributo_unificato({
+                "cu_categoria": "civile_ordinario", "cu_grado": grado, "cu_valore": valore,
+            })
+            importo = _euro(float(esito["totale"]))
+        except (AttributeError, KeyError, TypeError, ValueError):
+            return RispostaCerta("Il calcolatore non ha restituito tutti gli importi per il confronto.",
+                                [fonte], "contributo_unificato")
+        righe.append(f"- {etichetta}: **{importo}**")
+    righe.append("Importi del solo contributo unificato. Scaglioni e aumenti: art. 13, commi 1 e 1-bis, D.P.R. 115/2002.")
+    return RispostaCerta("\n".join(righe), [fonte], "contributo_unificato")
+
+
 def _risposta_contributo(testo: str, _date: list[date], strumenti: Callable[[], Any] | None) -> RispostaCerta | None:
     if "contributo unificato" not in testo:
         return None
@@ -437,6 +469,9 @@ def risposta_certa(
     opposizione = risposta_termine_opposizione(domanda)
     if opposizione is not None:
         return opposizione
+    confronto = confronto_contributo_civile(domanda, strumenti)
+    if confronto is not None:
+        return confronto
     date_ = date_nella_domanda(domanda)
     for gestore in (_risposta_171_ter, _risposta_impugnazione):
         esito = gestore(testo, date_)

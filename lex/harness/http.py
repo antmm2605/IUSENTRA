@@ -48,6 +48,13 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
             return _payload(domanda, testo_memorie, 0.9, "Calcolo dei termini di deposito delle memorie.",
                             [], "termini_171_ter")
     if not fascicolo_id and c.tipo != "redazione":
+        from lex.risposte_certe import confronto_contributo_civile
+
+        confronto = confronto_contributo_civile(domanda)
+        if confronto is not None:
+            return _payload(domanda, confronto.testo, 0.9, "Confronto tramite il calcolatore del contributo unificato.",
+                            confronto.fonti, confronto.tipo)
+    if not fascicolo_id and c.tipo != "redazione":
         from lex.risposte_certe import risposta_termine_opposizione
 
         opposizione = risposta_termine_opposizione(domanda)

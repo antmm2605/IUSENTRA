@@ -216,9 +216,13 @@ def test_lex_modifica_contenuti_chiede_conferma_e_controlla_la_revisione(tmp_pat
     from types import SimpleNamespace
     from flask import Flask, g
     from lex.http_modifica_contenuti_sito import modifica_contenuti_sito_http_payload as modifica
+    from web.blueprints.studio_site_builder import studio_site_builder
+    from web.blueprints.studio_site_public import studio_site_public
     from web.services.studio_site_runtime import ensure_current_studio_site, studio_site_repository
 
     app = Flask(__name__)
+    app.register_blueprint(studio_site_builder)
+    app.register_blueprint(studio_site_public)
     app.config.update(
         SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"),
         FASCICOLI_DB=str(tmp_path / "fascicoli" / "fascicoli.json"),
@@ -263,6 +267,34 @@ def test_lex_modifica_contenuti_chiede_conferma_e_controlla_la_revisione(tmp_pat
         domanda = f"Elimina la pagina del sito dello studio id {principale['id']}"
         assert "La pagina principale non può essere eliminata" in json.dumps(modifica(domanda), ensure_ascii=False)
         assert repo.get_page(sito["id"], principale["id"]) is not None
+
+        def conferma_pagina(domanda):
+            blocco = modifica(domanda)["lex_unified_chat"]["renderer_blocks"][-1]
+            return blocco["items"][0]["prompt"]
+
+        titolo = "Pagina Lex di collaudo"
+        prima = {pagina["id"] for pagina in repo.list_pages(sito["id"])}
+        base = "Crea una pagina del sito dello studio"
+        assert "Indica il titolo" in modifica(base)["answer"]
+        comando = conferma_pagina(base + " " + json.dumps({"title": titolo, "showInMenu": False}))
+        assert {pagina["id"] for pagina in repo.list_pages(sito["id"])} == prima
+        confermata = modifica(comando)
+        assert "/sito-studio/builder?page_id=" in json.dumps(confermata), confermata["answer"]
+        [pagina] = [p for p in repo.list_pages(sito["id"]) if p["id"] not in prima]
+        assert pagina["title"] == titolo
+        riferimento = f"la pagina del sito dello studio id {pagina['id']}"
+        assert "lista di oggetti" in modifica("Salva " + riferimento + ' {"blocks":"invalido"}')["answer"]
+        blocchi = {"blocks": [{"type": "rich_text", "title": "Informazioni", "text": "Testo di prova Lex"}]}
+        salva = conferma_pagina("Salva " + riferimento + " " + json.dumps(blocchi))
+        assert not repo.get_page(sito["id"], pagina["id"])["body_json"]
+        assert "/sito-studio/builder?page_id=" in json.dumps(modifica(salva))
+        salvata = repo.get_page(sito["id"], pagina["id"])
+        assert salvata["status"] == "draft" and salvata["body_json"][0]["text"] == "Testo di prova Lex"
+        assert repo.get_page(sito["id"], pagina["id"]) is not None
+        elimina = conferma_pagina("Elimina " + riferimento)
+        assert repo.get_page(sito["id"], pagina["id"]) is not None
+        assert "/sito-studio/builder" in json.dumps(modifica(elimina))
+        assert repo.get_page(sito["id"], pagina["id"]) is None
 
 
 def test_lex_revisioni_sito_legge_la_fotografia_storica_e_rispetta_lo_studio(tmp_path):

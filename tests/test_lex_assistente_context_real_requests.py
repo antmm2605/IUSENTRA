@@ -5193,3 +5193,53 @@ def test_lex_registra_e_rettifica_un_esito_manuale_del_deposito(tmp_path):
         assert set(per_id) == {manuale.id, fonte.id}
         assert per_id[manuale.id].stato == "ERRORE" and per_id[manuale.id].note == "Aggiornamento Lex"
         assert per_id[fonte.id].stato == "IMPORTATO_DA_PORTALE"
+
+
+def test_lex_modifica_domicilio_e_stato_del_cliente_senza_confondere_conferme(tmp_path):
+    from pct.clienti import GestioneClienti, StatoCliente
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+
+    def anagrafiche():
+        return GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db)
+
+    cliente, = anagrafiche().tutti()
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def prepara(comando):
+            blocco, = lex(comando)["lex_unified_chat"]["renderer_blocks"]
+            return next(azione["prompt"] for azione in blocco["actions"] if azione.get("requires_confirmation"))
+
+        riferimento = f"cliente ID {cliente.id}"
+        assert "email valido" in lex(f'Imposta l’email del {riferimento} a "manca-chiocciola"')["answer"]
+        assert "telefono valido" in lex(f'Imposta il telefono del {riferimento} a "non numerico"')["answer"]
+        assert "civico" in lex(f'Modifica il domicilio del {riferimento} in "Via senza civico"')["answer"]
+        domicilio = f'Modifica il domicilio del {riferimento} in "Rue du Lac, 14, 1207, Genève, Svizzera"'
+        prima = prepara(domicilio)
+        falsa = prima.replace("indirizzo cliente", "stato cliente")
+        assert "non corrisponde alla proposta" in lex(falsa)["answer"]
+        assert "Indirizzo aggiornato" in lex(prima)["answer"]
+        salvata = anagrafiche().get(cliente.id)
+        assert salvata.indirizzo_domicilio.comune == "Genève"
+        assert salvata.indirizzo_domicilio.cap == "1207"
+        assert salvata.indirizzo_domicilio.nazione == "Svizzera"
+        assert salvata.indirizzo_residenza == cliente.indirizzo_residenza
+        assert "già registrato" in lex(domicilio)["answer"]
+
+        archivia = prepara(f"Archivia il {riferimento}")
+        assert anagrafiche().get(cliente.id).stato == StatoCliente.ATTIVO
+        assert "archiviata" in lex(archivia)["answer"].lower()
+        assert anagrafiche().get(cliente.id).stato == StatoCliente.ARCHIVIATO
+        assert "già archiviato" in lex(f"Archivia il {riferimento}")["answer"]
+        riattiva = prepara(f"Riattiva il {riferimento}")
+        assert "riattivata" in lex(riattiva)["answer"].lower()
+        assert anagrafiche().get(cliente.id).stato == StatoCliente.ATTIVO

@@ -449,6 +449,7 @@ const esempi: Readonly<Record<string, readonly Esempio[]>> = {
     { testo: 'Mostra i depositi PDP del fascicolo ID {id fascicolo}', permessi: fascicoli },
     { testo: 'Mostra la scheda del deposito PDP ID {id deposito} del fascicolo ID {id fascicolo}', permessi: fascicoli },
     { testo: 'Prepara una bozza di deposito PDP atto {atto} con il documento ID {id documento} nel fascicolo ID {id fascicolo}', permessi: [...fascicoli, 'fascicoli.scrivi'] },
+    { testo: 'Prepara il deposito PDP atto {atto} con il documento ID {id documento} del fascicolo ID {id fascicolo}; allegati ID {id allegato 1}, {id allegato 2}', permessi: [...fascicoli, 'fascicoli.scrivi'] },
   ],
   '/pat': [
     { testo: 'Apri l’acquisizione guidata PAT del fascicolo ID {id fascicolo}', permessi: [...fascicoli, 'telematico.leggi'] },

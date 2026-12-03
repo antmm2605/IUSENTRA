@@ -5243,3 +5243,71 @@ def test_lex_modifica_domicilio_e_stato_del_cliente_senza_confondere_conferme(tm
         riattiva = prepara(f"Riattiva il {riferimento}")
         assert "riattivata" in lex(riattiva)["answer"].lower()
         assert anagrafiche().get(cliente.id).stato == StatoCliente.ATTIVO
+
+
+def test_lex_scadenze_filtra_e_esporta_lo_stesso_insieme_nativo(tmp_path):
+    from pct.clienti import GestioneClienti, TipoCliente
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.scadenziario import GestioneScadenziario, TipoTermine
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    clienti = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db)
+    cliente, = clienti.tutti()
+    altro = clienti.nuovo(TipoCliente.PERSONA_FISICA, nome="Piero", cognome="Collaudo")
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+    pratica = fascicoli.nuovo("Pratica inclusa", TipoFascicolo.CIVILE, id_cliente=cliente.id)
+    esclusa = fascicoli.nuovo("Pratica esclusa", TipoFascicolo.CIVILE, id_cliente=altro.id)
+    scadenziario = GestioneScadenziario(db_path=paths["SCADENZIARIO_DB"], studio_db=db)
+    attesi = {f"Memoria inclusa {giorno:02d}" for giorno in range(10, 19)}
+    for giorno in range(10, 19):
+        scadenziario.nuova(f"Memoria inclusa {giorno:02d}", TipoTermine.DEPOSITO_MEMORIA, f"2027-01-{giorno:02d}",
+                           id_fascicolo=pratica.id, perentorio=True)
+    scadenziario.nuova("Memoria esclusa per fascicolo", TipoTermine.DEPOSITO_MEMORIA, "2027-01-15",
+                       id_fascicolo=esclusa.id, perentorio=True)
+    scadenziario.nuova("Memoria esclusa per periodo", TipoTermine.DEPOSITO_MEMORIA, "2027-02-15",
+                       id_fascicolo=pratica.id, perentorio=True)
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(question):
+            response = client.post("/api/assistente/context", json={"question": question})
+            assert response.status_code == 200
+            return response.get_json()
+
+        periodo = "dal 10/01/2027 al 18/01/2027"
+        filtri = f"del cliente ID {cliente.id} {periodo}; fascicolo ID {pratica.id}; tipo deposito memoria; solo perentorie"
+        domanda = f"Mostra tutte le scadenze {filtri}"
+        prima = lex(domanda)["lex_unified_chat"]["renderer_blocks"]
+        assert len(prima) == 9
+        prompt = next(azione["prompt"] for azione in prima[-1]["items"] if azione["label"] == "Pagina successiva")
+        seconda = lex(prompt)["lex_unified_chat"]["renderer_blocks"]
+        assert len(seconda) == 2
+        assert {voce["title"] for voce in prima[:-1] + seconda[:-1]} == attesi
+        assert "disponibili in 2 pagine" in lex(domanda + " pagina 3")["answer"]
+
+        for formato, mime in (("CSV", "text/csv"), ("iCal", "text/calendar")):
+            risposta = lex(f"Esporta le scadenze tutte {filtri} in {formato}")
+            href = risposta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+            risorsa = client.get(href)
+            assert risorsa.status_code == 200 and risorsa.mimetype == mime
+            contenuto = risorsa.get_data(as_text=True)
+            assert all(titolo in contenuto for titolo in attesi)
+            assert "Memoria esclusa" not in contenuto
+
+        assert "Rimuovi il numero di pagina" in lex(f"Esporta le scadenze tutte {filtri} pagina 2 in CSV")["answer"]
+        assert "non corrisponde a un valore" in lex("Mostra le scadenze; tipo inesistente")["answer"]
+        assert "una sola volta" in lex("Mostra le scadenze; cerca uno; cerca due")["answer"]
+        assert "Usa filtri" in lex("Mostra le scadenze; colore rosso")["answer"]
+        assert "data valida" in lex("Mostra le scadenze dal 32/01/2027 al 18/01/2027")["answer"]
+        assert "deve precedere" in lex("Mostra le scadenze dal 19/01/2027 al 18/01/2027")["answer"]
+        assert "Non ho trovato una scheda cliente" in lex("Mostra le scadenze del cliente Inesistente")["answer"]
+        assert "Indica il cliente o il periodo" in lex("Mostra le scadenze del prossimo triennio")["answer"]
+        assert "un solo fascicolo visibile" in lex("Mostra le scadenze; fascicolo ID inesistente")["answer"]
+        assert "Non risultano scadenze registrate visibili" in lex("Mostra le scadenze; cerca inesistente")["answer"]
+        assert "Non risultano scadenze registrate visibili" in lex("Esporta tutte le scadenze; cerca inesistente in CSV")["answer"]
+        singola = lex(f"Esporta tutte le scadenze {filtri}; cerca Memoria inclusa 10 in CSV")
+        assert "1 scadenza visibile" in singola["answer"]

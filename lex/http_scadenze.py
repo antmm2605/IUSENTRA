@@ -10,7 +10,8 @@ from .periodo_consultazione import PERIODO, leggi_periodo
 
 _RICHIESTA = re.compile(
     r"\s*(?:mostra(?:mi)?|elenca(?:mi)?|quali sono|quali (?:ho|abbiamo)|che)\s+"
-    r"(?:le\s+)?scadenze\b(?:\s+(aperte|scadute|imminenti|completate|tutte|critiche|alte|avanzate|operative|PEC|da presidiare|esiti udienza)\b)?",
+    r"(?:(?P<tutte>tutte)\s+)?(?:le\s+)?scadenze\b"
+    r"(?:\s+(?P<vista>aperte|scadute|imminenti|completate|tutte|critiche|alte|avanzate|operative|PEC|da presidiare|esiti udienza)\b)?",
     re.I,
 )
 _ESPORTA_SCADENZE = re.compile(
@@ -34,7 +35,7 @@ def _filtri_scadenze(question: str, oggi: date) -> tuple[dict[str, str], str, in
     if pagina:
         testo = testo[:pagina.start()].strip()
     testo, *clausole = (parte.strip() for parte in testo.split(";"))
-    filtri = {"vista": (richiesta[1] or "aperte").lower().replace(" ", "_")}
+    filtri = {"vista": (richiesta["vista"] or richiesta["tutte"] or "aperte").lower().replace(" ", "_")}
     facoltativi = {"solo perentorie": "perentorio", "solo calcolo avanzato": "avanzate", "solo operative": "operative"}
     from pct.scadenziario import PrioritaTermine, TipoTermine
 

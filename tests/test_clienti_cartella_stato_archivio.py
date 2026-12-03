@@ -2398,3 +2398,181 @@ def test_lex_panoramica_segnala_le_fonti_non_leggibili_senza_restituire_dati(mon
             risultato = panoramica_http_payload(domanda)
             assert messaggio in risultato["answer"]
             assert all(b["type"] == "actions" for b in risultato.get("lex_unified_chat", {}).get("renderer_blocks", []))
+
+
+def test_lex_preventivo_sql_dettaglio_documenti_e_proposte(tmp_path, monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask, g
+
+    from lex.http_preventivo import preventivo_http_payload
+    from pct.preventivi import GestionePreventivi, StatoPreventivo, VoceScadenza
+    from pct.storage import StudioDB
+
+    clienti = {
+        "rossi": SimpleNamespace(id="rossi", nome_completo="Ada Rossi"),
+        "verdi": SimpleNamespace(id="verdi", nome_completo="Ada Verdi"),
+    }
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {
+        "get_condivisioni": lambda: SimpleNamespace(ids_clienti_accessibili=lambda _: {"rossi"}),
+    }
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: SimpleNamespace(
+        get=clienti.get, tutti=lambda **_: list(clienti.values()),
+    ))
+    db = StudioDB(str(tmp_path / "studio.db"))
+
+    def manager():
+        return GestionePreventivi(str(tmp_path / "preventivi.json"), studio_db=db)
+
+    monkeypatch.setattr("web.helpers.get_preventivi_readonly", manager)
+    try:
+        gestore = manager()
+        voce = gestore.crea_preventivo(id_cliente="rossi", oggetto="Consulenza", voci=[])
+        riservato = gestore.crea_preventivo(id_cliente="verdi", oggetto="Oggetto riservato", voci=[])
+        gestore.aggiorna_piano_pagamenti(voce.id, [
+            VoceScadenza("Acconto", 125.5, "2026-02-01", True, "2026-02-04"),
+            VoceScadenza("Saldo", 240, "2026-03-01"),
+        ])
+        riferimento = f"preventivo id {voce.id}"
+        permessi = {"fatturazione.leggi", "fatturazione.scrivi"}
+
+        def blocchi(domanda):
+            return preventivo_http_payload(domanda)["lex_unified_chat"]["renderer_blocks"]
+
+        def azione(domanda):
+            return blocchi(domanda)[-1]["items"][0]["href"]
+
+        with app.test_request_context():
+            g.utente_corrente = SimpleNamespace(id="operatore", ha_permesso=permessi.__contains__)
+            archivio = blocchi("Elenca i preventivi")
+            assert [riga["title"] for riga in archivio[:-1]] == ["Consulenza"]
+            assert "Non ho trovato" in preventivo_http_payload(f"Leggi preventivo id {riservato.id}")["answer"]
+            assert "Nessuna registrazione" in preventivo_http_payload("Elenca i preventivi anno 1999")["answer"]
+            assert "1 pagine" in preventivo_http_payload("Elenca i preventivi pagina 2")["answer"]
+
+            dettaglio = blocchi("Leggi il preventivo oggetto “Consulenza” del cliente Ada Rossi")
+            assert [riga["title"] for riga in dettaglio[:-1]] == ["Consulenza", "Acconto", "Saldo"]
+            assert blocchi(f"Apri il PDF del {riferimento}")[0]["href"] == f"/preventivi/p/{voce.id}/pdf?viewer=mobile"
+            assert azione(f"Scarica il PDF del {riferimento}").endswith("/pdf?download=1")
+
+            acconto, saldo, _ = blocchi(f"Mostra le rate del {riferimento}")
+            assert {"label": "Stato", "value": "Pagata"} in acconto["fields"]
+            assert {"label": "Data pagamento", "value": "04/02/2026"} in acconto["fields"]
+            assert {"label": "Stato", "value": "Da pagare"} in saldo["fields"]
+            assert "disponibile in 1 pagine" in preventivo_http_payload(f"Mostra le rate del {riferimento} pagina 2")["answer"]
+
+            revisione = manager().get_preventivo(voce.id).revisione
+            rata = f'Aggiungi una rata "Spese" da 36,50 euro con scadenza {{}} al {riferimento}'
+            frammento = urlsplit(azione(rata.format("07/03/2026"))).fragment
+            pagina, parametri = frammento.split("?", 1)
+            assert pagina == "rata-preventivo-lex"
+            assert parse_qs(parametri) == {
+                "revision": [revisione], "descrizione": ["Spese"], "importo": ["36.50"], "scadenza": ["2026-03-07"],
+            }
+            assert "data di scadenza valida" in preventivo_http_payload(rata.format("31/02/2026"))["answer"]
+
+            assert azione(f"Prepara una nuova revisione del {riferimento}").endswith(f"revision={revisione}")
+            assert azione(f"Accetta il {riferimento}").endswith(f"#accettazione-studio-lex?revision={revisione}")
+            stato = azione(f"Imposta lo stato del {riferimento} a INVIATO")
+            assert parse_qs(urlsplit(stato).fragment.split("?", 1)[1]) == {"stato": ["INVIATO"], "revision": [revisione]}
+            assert parse_qs(urlsplit(azione(f"Prepara la proforma da {riferimento}")).query) == {
+                "id_preventivo": [voce.id], "documento_operativo": ["PROFORMA"],
+            }
+            assert manager().get_preventivo(voce.id).stato is StatoPreventivo.BOZZA
+            assert len(manager().get_preventivo(voce.id).piano_pagamenti) == 2
+
+            permessi.remove("fatturazione.scrivi")
+            assert "non consente" in preventivo_http_payload(rata.format("07/03/2026"))["answer"]
+            assert "non consente" in preventivo_http_payload(f"Imposta lo stato del {riferimento} a INVIATO")["answer"]
+
+            gestore = manager()
+            successivo = gestore.crea_revisione(voce.id)
+            versioni = blocchi(f"Mostra le versioni del {riferimento}")
+            assert [riga["actions"][0]["href"] for riga in versioni[:-1]] == [
+                f"/preventivi/p/{voce.id}", f"/preventivi/p/{successivo.id}",
+            ]
+
+            gestore.aggiorna_preventivo(voce.id, accettato_il="2026-03-08T11:00:00", accettato_via="studio")
+            incarico = gestore.crea_conferimento(
+                avvocato_referente="Avvocato di prova", id_cliente="rossi",
+                oggetto="Incarico collegato", id_preventivo=voce.id,
+            )
+            link_incarico = f"/preventivi/conferimento/{incarico.id}"
+            cronologia = blocchi(f"Mostra la cronologia del {riferimento}")[0]["items"]
+            assert any(riga["title"] == "Accettazione registrata" and "studio" in riga["source"] for riga in cronologia)
+            assert any(riga["title"] == "Conferimento creato" and riga["url"] == link_incarico for riga in cronologia)
+            dettaglio_incarico = blocchi(f"Leggi il conferimento id {incarico.id}")
+            assert dettaglio_incarico[0]["title"] == "Incarico collegato"
+            assert dettaglio_incarico[-1]["items"][-1]["href"] == f"/preventivi/p/{voce.id}"
+            permessi.add("fatturazione.scrivi")
+            assert azione(f"Converti il {riferimento}") == link_incarico
+            assert azione(f"Registra la firma del conferimento id {incarico.id}").startswith(
+                link_incarico + "#firma-studio-lex?revision="
+            )
+    finally:
+        db.chiudi()
+
+
+def test_lex_precompila_preventivo_e_conferimento_dal_cliente(monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask, g
+
+    from lex.http_preventivo import nuovo_preventivo_http_payload
+
+    cliente = SimpleNamespace(id="rossi", nome_completo="Ada Rossi")
+    fascicolo = SimpleNamespace(id="pratica1", id_cliente=cliente.id, titolo="Consulenza")
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: SimpleNamespace(
+        get={cliente.id: cliente}.get, tutti=lambda **_: [cliente],
+    ))
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get={fascicolo.id: fascicolo}.get, tutti=lambda **_: [fascicolo]))
+    permessi = {"clienti.leggi", "fascicoli.leggi", "fatturazione.leggi", "fatturazione.scrivi"}
+
+    def modulo(domanda, fascicolo_id=""):
+        payload = nuovo_preventivo_http_payload(domanda, fascicolo_id)
+        return urlsplit(payload["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["href"])
+
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=permessi.__contains__)
+        preventivo = modulo(
+            "Prepara un preventivo per il cliente Ada Rossi con oggetto “Consulenza” con voce “Colloquio” da 150 euro",
+            fascicolo.id,
+        )
+        assert preventivo.path == "/preventivi/nuovo"
+        assert parse_qs(preventivo.query) == {"id_cliente": [cliente.id], "id_fascicolo": [fascicolo.id]}
+        assert parse_qs(preventivo.fragment.split("?", 1)[1]) == {
+            "oggetto": ["Consulenza"], "descrizione1": ["Colloquio"], "tipo1": ["ONORARIO"], "importo1": ["150"],
+        }
+
+        conferimento = modulo("Prepara un conferimento per il fascicolo id pratica1 con compenso 250,50 euro")
+        assert conferimento.path == "/preventivi/conferimento/nuovo"
+        assert parse_qs(conferimento.query) == {"id_cliente": [cliente.id], "id_fascicolo": [fascicolo.id]}
+        assert parse_qs(conferimento.fragment.split("?", 1)[1]) == {"compenso": ["250.50"]}
+
+        assert nuovo_preventivo_http_payload("Apri l’agenda") is None
+        assert "un solo cliente" in nuovo_preventivo_http_payload("Crea un preventivo per il cliente Ada Verdi")["answer"]
+        assert "un solo fascicolo" in nuovo_preventivo_http_payload("Crea un preventivo nel fascicolo id ignoto")["answer"]
+        assert "Indica fino a cinque voci" in nuovo_preventivo_http_payload(
+            "Crea un preventivo per il cliente Ada Rossi con voce incompleta"
+        )["answer"]
+        assert "compenso per il conferimento" in nuovo_preventivo_http_payload(
+            "Crea un preventivo per il cliente Ada Rossi con compenso 100 euro"
+        )["answer"]
+
+        fascicolo.id_cliente = "cliente-diverso"
+        assert "appartengono a schede diverse" in nuovo_preventivo_http_payload(
+            "Crea un preventivo per il cliente Ada Rossi nel fascicolo id pratica1"
+        )["answer"]
+        assert "collegato a un cliente visibile" in nuovo_preventivo_http_payload(
+            "Crea un preventivo per il fascicolo id pratica1"
+        )["answer"]
+
+        permessi.remove("fascicoli.leggi")
+        assert "non consente di consultare il fascicolo" in nuovo_preventivo_http_payload(
+            "Crea un preventivo per il fascicolo id pratica1"
+        )["answer"]
+        permessi.remove("fatturazione.scrivi")
+        assert "non consente la preparazione" in nuovo_preventivo_http_payload(
+            "Crea un preventivo per il cliente Ada Rossi"
+        )["answer"]

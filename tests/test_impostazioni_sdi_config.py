@@ -386,3 +386,59 @@ def test_lex_fatturazione_condivide_valori_e_revisione_con_impostazioni_native(t
         singolo = lex("Mostra il regime fiscale")["lex_unified_chat"]["renderer_blocks"][0]
         assert {"label": "Regime fiscale", "value": "Forfettario (RF19)"} in singolo["fields"]
         assert dati_nativi()["percentuale_spese_generali"] == 12
+
+
+def test_lex_dati_studio_legge_sezioni_native_e_salva_solo_la_revisione_attesa(tmp_path):
+    from tests.test_lex_assistente_context_real_requests import _login, _seed_studio_con_moscato
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        endpoint = "/api/v1/ui/impostazioni"
+
+        def lex(question):
+            response = client.post("/api/assistente/context", json={"question": question})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def dati_nativi():
+            return client.get(endpoint).get_json()
+
+        def salva(campi):
+            esito = client.post(endpoint + "/studio", json=campi).get_json()
+            assert esito["ok"], esito
+
+        def prepara(comando):
+            scheda, = lex(comando)["lex_unified_chat"]["renderer_blocks"]
+            return scheda["actions"][0]["prompt"]
+
+        sezioni = dati_nativi()["sections"]
+        schede = lex("Mostra le impostazioni dello studio")["lex_unified_chat"]["renderer_blocks"]
+        assert [scheda["title"] for scheda in schede] == [voce["label"] for voce in sezioni]
+        incomplete = lex("Mostra le impostazioni dello studio da completare").get("lex_unified_chat", {})
+        assert [voce["title"] for voce in incomplete.get("renderer_blocks", [])] == [
+            voce["label"] for voce in sezioni if voce["status"] == "da completare"
+        ]
+
+        salva({"telefono": "0966111100", "iban": "IT60X0542811101000000123456", "patron_day": 9})
+        scheda = lex("Mostra i recapiti dello studio")["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Telefono", "value": "0966111100"} in scheda["fields"]
+        assert "IT60X0542811101000000123456" not in repr(scheda)
+        coordinate = lex("Mostra l’IBAN dello studio")["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "IBAN", "value": "IT60X0542811101000000123456"} in coordinate["fields"]
+        assert "presente in Dati Studio" in lex('Modifica il campo inesistente dello studio a "prova"')["answer"]
+        assert "da uno a 400" in lex('Modifica il telefono dello studio a "  "')["answer"]
+        assert "numero tra 0 e 31" in lex('Modifica il giorno patrono dello studio a "32"')["answer"]
+
+        superata = prepara('Modifica il telefono dello studio a "0966222200"')
+        salva({"telefono": "0966333300", "iban": "IT60X0542811101000000123456", "patron_day": 9})
+        lex(superata)
+        assert dati_nativi()["studio"]["telefono"] == "0966333300"
+        conferma = prepara('Modifica il giorno patrono dello studio a "14"')
+        assert dati_nativi()["studio"]["patron_day"] == 9
+        lex(conferma)
+        salvato = dati_nativi()["studio"]
+        assert salvato["patron_day"] == 14
+        assert salvato["telefono"] == "0966333300"
+        assert salvato["iban"] == "IT60X0542811101000000123456"
+        assert "non è più valida" in lex(conferma)["answer"]

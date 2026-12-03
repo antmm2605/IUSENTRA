@@ -753,6 +753,18 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
         quadro, _ = diretto["lex_unified_chat"]["renderer_blocks"]
         assert {"label": "SHA-256 del PDF archiviato", "value": sha256(originale_palmi).hexdigest()} in quadro["fields"]
         assert consultazioni == [*prima, palmi.id]
+        continuazione = chat([
+            {"role": "user", "content": comando + " con PolisWeb"},
+            {"role": "assistant", "content": incompleta["answer"]},
+            {"role": "user", "content": "Tribunale di Palmi"},
+        ])
+        assert continuazione["query_type"] == "verifica_polisweb"
+        assert consultazioni == [*prima, palmi.id, palmi.id]
+        azioni_ufficio = incompleta["lex_unified_chat"]["renderer_blocks"][0]["items"]
+        pulsante = next(azione["prompt"] for azione in azioni_ufficio if azione["label"] == "Tribunale di Palmi")
+        assert "Verifica la sentenza" in pulsante and pulsante.endswith("con PolisWeb")
+        assert verifica_file(pulsante)["query_type"] == "verifica_polisweb"
+        assert consultazioni == [*prima, palmi.id, palmi.id, palmi.id]
         assert {"label": "SHA-256 del PDF archiviato", "value": sha256(originale_reggio).hexdigest()} in stato["fields"]
 
         from web.bootstrap.fascicoli_document_helpers import percorso_documento_lettura

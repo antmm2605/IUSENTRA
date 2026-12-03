@@ -232,30 +232,46 @@ _VERIFICA_SENTENZA_IDENTIFICATA = re.compile(
 )
 
 
-def verifica_sentenza_corrente_http_payload(question: str, riferimento: object) -> dict | None:
+def verifica_sentenza_corrente_http_payload(question: str, riferimento: object, precedente: str = "") -> dict | None:
     testo = question.strip().rstrip(".?!")
     richiesta = _VERIFICA_SENTENZA_IDENTIFICATA.fullmatch(testo)
-    if not richiesta and not _VERIFICA_SENTENZA_CORRENTE.fullmatch(testo):
+    corrente = _VERIFICA_SENTENZA_CORRENTE.fullmatch(testo)
+    precedente_verifica = None if richiesta or corrente else _VERIFICA_SENTENZA_IDENTIFICATA.fullmatch(
+        precedente.strip().rstrip(".?!"),
+    )
+    if not (richiesta or corrente or precedente_verifica):
         return None
 
     from .http_sentenza_cliente import (
-        chiarisci_rg_sentenza, riferimento_sentenza_cliente, riferimento_sentenza_pec_selezionata,
+        _RISPOSTA_UFFICIO, chiarisci_rg_sentenza, riferimento_sentenza_cliente, riferimento_sentenza_pec_selezionata,
         riferimento_sentenza_selezionata, sentenza_cliente_http_payload,
     )
 
-    if richiesta:
-        domanda_sentenza = f"Mostra la sentenza {richiesta['riferimento']}"
+    scelta_ufficio = bool(precedente_verifica and _RISPOSTA_UFFICIO.fullmatch(question.strip()))
+    if precedente_verifica and not scelta_ufficio:
+        return None
+    if identificata := richiesta or precedente_verifica:
+        domanda_sentenza = f"Mostra la sentenza {identificata['riferimento']}"
         if chiarimento := chiarisci_rg_sentenza(domanda_sentenza):
             return direct_answer_payload(question, chiarimento["answer"], query_type="verifica_polisweb")
-        if identificazione := riferimento_sentenza_cliente(domanda_sentenza):
-            selezione = sentenza_cliente_http_payload(question, *identificazione)
-            if not (riferimento := selezione.get("riferimento_sentenza")):
-                return selezione
-        else:
+        identificazione = (riferimento_sentenza_cliente(question, domanda_sentenza) if scelta_ufficio
+                           else riferimento_sentenza_cliente(domanda_sentenza))
+        if not identificazione:
             return direct_answer_payload(
                 question, "Indica il cliente, il numero di R.G., l’anno e l’ufficio giudiziario della sentenza.",
                 query_type="verifica_polisweb",
             )
+        selezione = sentenza_cliente_http_payload(question, *identificazione)
+        if not (riferimento := selezione.get("riferimento_sentenza")):
+            for blocco in selezione.get("lex_unified_chat", {}).get("renderer_blocks", []):
+                if blocco.get("title") != "Uffici giudiziari registrati":
+                    continue
+                for azione in blocco["items"]:
+                    prefisso = "Mostra la sentenza "
+                    if azione["prompt"].startswith(prefisso):
+                        riferimento_ufficio = azione["prompt"][len(prefisso):]
+                        azione["prompt"] = f"Verifica la sentenza {riferimento_ufficio} con PolisWeb"
+            return selezione
 
     if isinstance(riferimento, str) and len(riferimento) <= 300:
         candidato = f"Mostra la {riferimento}"

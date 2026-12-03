@@ -664,7 +664,9 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
         verifica_sentenza_corrente_http_payload,
     )
 
-    if verifica_sentenza := verifica_sentenza_corrente_http_payload(question, data.get("riferimento_sentenza")):
+    if verifica_sentenza := verifica_sentenza_corrente_http_payload(
+        question, data.get("riferimento_sentenza"), precedente,
+    ):
         return verifica_sentenza
 
     if verifica_registro := verifica_registro_http_payload(question, clean_spaces(data.get("fascicolo_id"))):

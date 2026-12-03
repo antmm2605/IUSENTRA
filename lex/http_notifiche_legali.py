@@ -170,6 +170,8 @@ def notifiche_legali_http_payload(question: str, fascicolo_id: str = "") -> dict
                 esito = build_presidia_list_payload(repo, filtri, include_controls=False)
                 cursore = esito["pagination"]["next_cursor"]
                 if numero < pagina and not cursore:
+                    if numero == 1:
+                        return risposta("I presìdi del fascicolo sono disponibili in una sola pagina.")
                     return risposta(f"I presìdi del fascicolo sono disponibili in {numero} pagine.")
                 filtri["cursor"] = cursore
             risultati = esito["items"]

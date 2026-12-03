@@ -1111,6 +1111,21 @@ def test_lex_presa_in_carico_protegge_assegnazione_successiva(tmp_path, monkeypa
         monkeypatch.setattr("lex.http_notifiche_legali.fascicoli_per_riferimento", lambda *_args: [fascicolo])
         monkeypatch.setattr("web.services.notification_presidia_runtime.legal_notification_presidia_rollout",
                             lambda **_kwargs: {"enabled": True})
+        generale = "Mostra le notifiche legali del fascicolo ID FASC-001"
+        riepilogo = notifiche_legali_http_payload(generale)
+        scheda_presidio, = riepilogo["lex_unified_chat"]["renderer_blocks"]
+        assert scheda_presidio["subtitle"] == f"ID {pid}"
+        assert "Pagina 1" in riepilogo["answer"]
+        assert "disponibili in una sola pagina" in notifiche_legali_http_payload(generale + " pagina 2")["answer"]
+
+        comando = f"Mostra presidio ID {pid} del fascicolo ID FASC-001"
+        dettaglio = notifiche_legali_http_payload(comando)["lex_unified_chat"]["renderer_blocks"]
+        scheda, azioni = dettaglio
+        assert {"label": "Consegne PEC collegate", "value": "0 di 1 richieste"} in scheda["fields"]
+        assert any(campo["label"] == "Destinatario QA" for campo in scheda["fields"])
+        assert [a["label"] for a in azioni["items"]] == ["Mostra evidenze", "Mostra storico", "Mostra documenti"]
+        assert "una sola pagina" in notifiche_legali_http_payload(comando + " pagina 2")["answer"]
+
         elenco = notifiche_legali_http_payload(f"Mostra i documenti del presidio ID {pid} del fascicolo ID FASC-001")
         collegato = next(blocco for blocco in elenco["lex_unified_chat"]["renderer_blocks"] if blocco["subtitle"] == "ID D1")
         assert [azione["href"] for azione in collegato["actions"]] == [

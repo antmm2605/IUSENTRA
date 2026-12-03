@@ -156,3 +156,49 @@ def test_lex_esito_confermato_consegna_agenda_scadenza_e_attivita(http, monkeypa
     assert repo.get(item["id"]) is None
     assert db.conn.execute("SELECT count(*) FROM appuntamenti").fetchone()[0] == 2
     assert db.conn.execute("SELECT count(*) FROM scadenze WHERE id_fascicolo='F1'").fetchone()[0] == 1
+
+
+def test_lex_passi_aggiornano_la_preparazione_nativa_con_revisioni(http, monkeypatch):
+    from lex.http_passi_udienza import passi_udienza_http_payload
+    from web import helpers
+
+    client, _, repo, item, permissions, gestione = http
+    permissions.add("fascicoli.leggi")
+    get_cases = helpers.get_fascicoli
+
+    def cases():
+        manager = get_cases()
+        manager.tutti = lambda **kwargs: [manager.get("F1")]
+        return manager
+
+    monkeypatch.setattr(helpers, "get_fascicoli", cases)
+
+    def lex(domanda):
+        with client.application.test_request_context():
+            client.application.preprocess_request()
+            return passi_udienza_http_payload(domanda)
+
+    def proponi(comando):
+        proposta = lex(f"Aggiorna preparazione udienza ID {item['id']}; {comando}")
+        return proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
+
+    dettaglio = f"Mostra preparazione udienza ID {item['id']}"
+    assert "Passi della preparazione" in str(lex(dettaglio))
+    assert "non è visibile" in str(lex(f"{dettaglio} del fascicolo ID F2"))
+    nota = proponi("passo 1; nota quadro Nota di verifica")
+    documento = proponi("aggiungi documento Ricevuta da controllare")
+    assert repo.get(item["id"])["revision"] == 0
+    assert "Preparazione dell’udienza aggiornata" in str(lex(nota))
+    assert "Nota di verifica" in str(lex(dettaglio))
+    assert "è cambiato" in str(lex(documento))
+
+    documento = proponi("aggiungi documento Ricevuta da controllare")
+    assert "Preparazione dell’udienza aggiornata" in str(lex(documento))
+    elenco = gestione.carica(item["id"]).checklist_documenti
+    indice = next(i for i, d in enumerate(elenco, 1) if d["label"] == "Ricevuta da controllare")
+    assert "Preparazione dell’udienza aggiornata" in str(lex(proponi(f"documento {indice} pronto")))
+    assert "Ricevuta da controllare · Pronto" in str(lex(dettaglio))
+    assert "un solo documento" in str(lex(f"Aggiorna preparazione udienza ID {item['id']}; documento 999 pronto"))
+    permissions.remove("agenda.scrivi")
+    assert "non consente" in str(lex(f"Aggiorna preparazione udienza ID {item['id']}; passo 1; nota quadro Seconda"))
+    assert repo.get(item["id"])["revision"] == 3

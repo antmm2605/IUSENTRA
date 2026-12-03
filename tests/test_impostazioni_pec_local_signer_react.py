@@ -86,3 +86,74 @@ def test_api_react_pec_salva_username_smtp_separato(tmp_path: Path):
     saved = GestioneConfigStudio(str(tmp_path / "config" / "studio.json")).config
     assert saved.pec.indirizzo == "studio@pec.example.it"
     assert saved.pec.username == "login-provider-pec"
+
+
+def test_lex_parametri_posta_rispecchiano_configurazione_nativa_e_conferma(tmp_path, monkeypatch):
+    from tests.test_applicazioni import _crea_operatore, _login
+    from web.services import react_impostazioni_bridge
+
+    app = _app(tmp_path)
+    _crea_operatore(app)
+    with app.test_client() as client:
+        _login(client)
+        api = "/api/v1/ui/impostazioni/"
+        pec = {
+            "indirizzo": "studio@pec.example.test", "username": "profilo-pec", "password": "solo-collaudo-pec",
+            "smtp_host": "smtp.example.test", "smtp_port": 465, "imap_host": "imap.example.test", "imap_port": 993,
+        }
+        risposta = client.post(api + "pec", json=pec, headers={"X-API-Key": "react-test-key"})
+        assert risposta.get_json()["ok"] is True
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def scheda(payload):
+            return payload["lex_unified_chat"]["renderer_blocks"][0]
+
+        def conferma(domanda):
+            azione = scheda(lex(domanda))["actions"][0]
+            assert azione["requires_confirmation"]
+            return azione["prompt"]
+
+        lettura = lex("Mostra la configurazione della PEC")
+        assert "solo-collaudo-pec" not in repr(lettura)
+        assert {"label": "Password", "value": "Salvata"} in scheda(lettura)["fields"]
+        assert {"label": "Nome utente", "value": "profilo-pec"} in scheda(lettura)["fields"]
+        assert {"label": "Porta IMAP", "value": "993"} in scheda(lettura)["fields"]
+        assert scheda(lex("Apri le impostazioni PEC"))["actions"][0]["href"] == "/impostazioni?tab=pec"
+        assert "modulo riservato" in lex("Modifica la password della PEC a “solo-valore-di-prova”")["answer"]
+
+        prova = lex("Verifica invio PEC")
+        assert {"label": "Esito", "value": "Richiede Local Signer"} in scheda(prova)["fields"]
+        assert "ricezione IMAP" in lex("Verifica la connessione PEC")["answer"]
+        assert "invio SMTP oppure ricezione IMAP" in lex("Verifica invio PEC IMAP")["answer"]
+
+        chiamate = []
+
+        def test_connessione(operazione, parametri):
+            chiamate.append((operazione, parametri))
+            return {"ok": operazione == "smtp"}
+
+        monkeypatch.setattr(react_impostazioni_bridge, "run_react_impostazioni_test", test_connessione)
+        assert "ha verificato la connessione" in lex("Verifica SMTP")["answer"]
+        assert "non è riuscito" in lex("Verifica ricezione PEC")["answer"]
+        assert chiamate == [("smtp", {}), ("pec-imap", {})]
+
+        assert "porta intera" in lex("Modifica la porta invio della PEC a “0”")["answer"]
+        assert "indirizzo email valido" in lex("Modifica l’indirizzo della PEC a “senza indirizzo”")["answer"]
+        assert "nome del server" in lex("Aggiorna il server SMTP della PEC a “https://server.example.test/pagina”")["answer"]
+        assert "«sì» o «no»" in lex("Imposta SSL della PEC a “forse”")["answer"]
+
+        comando = "Modifica la porta invio della PEC a “587”"
+        superata = conferma(comando)
+        cambiata = client.post(api + "pec", json={"smtp_port": 25}, headers={"X-API-Key": "react-test-key"})
+        assert cambiata.get_json()["ok"] is True
+        assert "cambiati" in lex(superata)["answer"]
+        confermata = conferma(comando)
+        assert scheda(lex(confermata))["title"] == "Parametri salvati"
+        assert "non è più valida" in lex(confermata)["answer"]
+        assert {"label": "Porta SMTP", "value": "587"} in scheda(lex("Mostra la configurazione della PEC"))["fields"]
+        assert "solo-collaudo-pec" not in repr(lex("Mostra la configurazione della PEC"))
+        assert "Email ordinaria" in scheda(lex("Mostra la configurazione della posta elettronica ordinaria"))["title"]

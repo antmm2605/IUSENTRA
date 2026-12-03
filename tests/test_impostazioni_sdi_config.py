@@ -331,3 +331,58 @@ def test_lex_programma_promemoria_e_scheduler_usa_orario_e_canale_salvati(tmp_pa
     assert destinatario == numero and evento.titolo in messaggio and twilio
     [registrata] = json.loads(Path(paths["NOTIFICHE_LOG"]).read_text())
     assert registrata["id_appuntamento"] == evento.id and registrata["origine"] == "scheduler"
+
+
+def test_lex_fatturazione_condivide_valori_e_revisione_con_impostazioni_native(tmp_path):
+    from tests.test_lex_assistente_context_real_requests import _login, _seed_studio_con_moscato
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(question):
+            response = client.post("/api/assistente/context", json={"question": question})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def dati_nativi():
+            return client.get("/api/v1/ui/impostazioni").get_json()["fatturazione"]
+
+        def imposta(testo):
+            proposta = lex(testo)
+            return proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+        salvato = client.post("/api/v1/ui/impostazioni/fatturazione", json={
+            "regime_fiscale": "RF01", "giorni_scadenza": 45, "metodo_pagamento": "Bonifico",
+            "applica_iva": True, "aliquota_iva": 22,
+        })
+        assert salvato.get_json()["ok"], salvato.get_json()
+        campi = lex("Mostra i valori predefiniti di fatturazione")["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+        assert {"label": "Scadenza predefinita", "value": "45 giorni"} in campi
+        assert {"label": "Aliquota IVA", "value": "22%"} in campi
+        assert lex("Mostra le proforme aggiornabili")["lex_unified_chat"]["renderer_blocks"][0]["title"] == "Proforme esistenti"
+
+        conferma = imposta('Imposta il metodo di pagamento di fatturazione a "carta di credito"')
+        assert dati_nativi()["metodo_pagamento"] == "Bonifico"
+        lex(conferma)
+        assert dati_nativi()["metodo_pagamento"] == "Carta di credito"
+
+        obsoleta = imposta('Imposta la scadenza predefinita di fatturazione a "30"')
+        salvato = client.post("/api/v1/ui/impostazioni/fatturazione", json={"giorni_scadenza": 60})
+        assert salvato.get_json()["ok"], salvato.get_json()
+        lex(obsoleta)
+        assert dati_nativi()["giorni_scadenza"] == 60
+
+        lex(imposta('Imposta il regime fiscale di fatturazione a "forfettario"'))
+        assert dati_nativi()["regime_fiscale"] == "RF19"
+        risposta = lex('Imposta l’IVA di fatturazione a "sì"')
+        assert "disattiva l’IVA per il regime attuale" in repr(risposta)
+        assert dati_nativi()["applica_iva"] is False
+
+        assert "non è più valida" in lex(conferma)["answer"]
+        assert "Indica «sì» o «no»" in lex('Imposta il bollo di fatturazione a "forse"')["answer"]
+        assert "da uno a 60 caratteri" in lex('Imposta il bollo di fatturazione a "  "')["answer"]
+        lex(imposta('Imposta le spese generali di fatturazione a "12%"'))
+        singolo = lex("Mostra il regime fiscale")["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Regime fiscale", "value": "Forfettario (RF19)"} in singolo["fields"]
+        assert dati_nativi()["percentuale_spese_generali"] == 12

@@ -39,3 +39,36 @@ def test_collaboratori_del_fascicolo_non_finiscono_nel_dettaglio_react():
 
     assert _excluded("/fascicoli/F1/collaboratori") is True
     assert _excluded("/fascicoli/F1") is False
+
+
+def test_lex_esporta_il_cliente_esatto_tramite_il_download_nativo(tmp_path):
+    from tests.test_lex_assistente_context_real_requests import _login, _seed_studio_con_moscato
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(question):
+            response = client.post("/api/assistente/context", json={"question": question})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def download(question):
+            scheda = lex(question)["lex_unified_chat"]["renderer_blocks"][0]
+            risposta = client.get(scheda["actions"][0]["href"])
+            assert risposta.status_code == 200
+            return risposta
+
+        csv = download('Esporta i clienti CSV cliente "Moscato"')
+        assert "text/csv" in csv.content_type
+        assert "Moscato" in csv.get_data(as_text=True)
+        assert len(csv.get_data(as_text=True).strip().splitlines()) == 2
+
+        pdf = download('Scarica i clienti PDF cerca "Moscato"')
+        assert pdf.content_type == "application/pdf"
+        assert pdf.data.startswith(b"%PDF-")
+
+        assert "un solo cliente visibile" in lex('Esporta i clienti CSV cliente "Inesistente"')["answer"]
+        assert "un solo valore" in lex('Esporta i clienti CSV cerca "Moscato" cerca "Rossi"')["answer"]
+        assert "non è disponibile" in lex('Esporta i clienti PDF cliente "Moscato"')["answer"]
+        assert "usa le virgolette" in lex("Esporta i clienti CSV nome Moscato")["answer"].lower()

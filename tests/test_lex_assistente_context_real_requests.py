@@ -4675,3 +4675,51 @@ def test_lex_archivia_i_byte_originali_e_controlla_la_sostituzione(tmp_path):
         assert recente.id == documento.id and recente.hash_sha256 == sha256(aggiornato).hexdigest()
         [precedente] = recente.versioni
         assert precedente.hash_sha256 == sha256(originale).hexdigest()
+
+
+def test_lex_modifica_scheda_anagrafica_e_conserva_i_dati_non_selezionati(tmp_path):
+    from pct.clienti import GestioneClienti, TipoCliente
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    archivio = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"]))
+    cliente, = archivio.tutti()
+    archivio.nuovo(TipoCliente.PERSONA_GIURIDICA, ragione_sociale="Azienda Verifica", partita_iva="01234567890")
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def prepara(campi):
+            scheda, = lex(comando + campi)["lex_unified_chat"]["renderer_blocks"]
+            return scheda["actions"][0]["prompt"]
+
+        comando = f"Modifica la scheda del cliente ID {cliente.id}; "
+        assert "Indica la scheda e i campi" in lex(comando + "Campo inesistente ABC")["answer"]
+        assert "Indica una sola scheda" in lex("Modifica la scheda del cliente Inesistente; Note Test")["answer"]
+        assert "persone giuridiche" in lex(comando + "Ragione sociale Ditta Prova")["answer"]
+        assert "persone fisiche" in lex("Modifica la scheda del cliente Azienda Verifica; Nome Marco")["answer"]
+        assert "già registrati" in lex(comando + "Email marco.moscato@example.test")["answer"]
+        assert "tipo di documento" in lex(comando + "Tipo documento Sconosciuto")["answer"]
+
+        vecchia = prepara("Note Prima revisione")
+        archivio.aggiorna(cliente.id, note="Valore aggiornato dallo studio")
+        assert "scheda cliente è cambiata" in lex(vecchia)["answer"]
+        assert archivio.get(cliente.id).note == "Valore aggiornato dallo studio"
+
+        campi = "Email nuovo@example.test; Residenza Via Verdi, 5, 89029 Taurianova (RC); Numero documento COLLAUDO125"
+        conferma = prepara(campi)
+        assert archivio.get(cliente.id).recapiti.email == cliente.recapiti.email
+        assert "aggiornata" in lex(conferma)["answer"]
+        salvato = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"])).get(cliente.id)
+        assert salvato.recapiti.email == "nuovo@example.test"
+        assert salvato.recapiti.pec == cliente.recapiti.pec
+        assert salvato.indirizzo_residenza.via == "Via Verdi"
+        assert salvato.documento.numero == "COLLAUDO125"
+        assert salvato.note == "Valore aggiornato dallo studio"
+        assert "non è più valida" in lex(conferma)["answer"]

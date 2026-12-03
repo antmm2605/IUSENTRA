@@ -320,3 +320,30 @@ def test_le_sillabe_e_le_date_non_scelgono_le_opzioni_si_no():
     esplicito = estrai("Ergastolo: sì.", campi)
     assert esplicito.valori["ergastolo"] == "1"
     assert esplicito.ipotesi == []
+
+
+@pytest.mark.parametrize(("domanda", "strumento", "risultato"), [
+    ("Mostra la tabella dei tassi di interesse legale per il 2025", "tabella_tassi", "Interesse legale 2025"),
+    ("Mostra la tabella degli indici ISTAT FOI di gennaio 2025", "tabella_istat", "Mese 1, Indice 120,9"),
+    ("Calcola il danno da perdita parentale: genitore, vittima di 38 anni, superstite di 60 anni, "
+     "conviventi, 1 altri superstiti, relazione molto intensa", "danno_parentale", "Punti totali: **94**"),
+    ("Calcola il mantenimento dei figli: redditi mensili netti A 2.400 euro, B 1.600 euro; "
+     "spese ordinarie mensili del figlio pagate da A 200 euro, da B 300 euro", "assegno_mantenimento",
+     "Quota reddituale A percentuale: **60%**"),
+    ("Calcola la lite temeraria: compenso difensivo ipotizzato 4.000 euro; danno documentato 500 euro; "
+     "voce: spese di trasferimento; prova: ricevuta; nesso: udienza", "lite_temeraria",
+     "Importo danni inclusi documentati: **€ 500,00**"),
+    ("Calcola l’improcedibilità in appello: fatto del 12/03/2022, sentenza del 06/04/2025 con motivazione "
+     "contestuale, impugnazione del 12/04/2025, senza proroghe o sospensioni", "improcedibilita_penale", "24 mesi"),
+    ("Calcola l’indennità di licenziamento per mancato preavviso di 3 mensilità con retribuzione "
+     "mensile di 2.000 euro", "indennita_licenziamento", "Importo: **€ 6.000,00**"),
+    ("Calcola la durata massima della custodia cautelare per un delitto punito con massimo 5 anni di reclusione, "
+     "custodia iniziata il 02/04/2025, fase indagini preliminari", "custodia_durata", "Scadenza fase: **02/07/2025**"),
+    ("Calcola il termine per appello penale della sentenza con motivazione contestuale, "
+     "pronunciata il 05/05/2025, con imputato presente", "termini_penali", "Scadenza: **20/05/2025**"),
+])
+def test_lex_risponde_con_i_dati_dei_calcolatori_specialistici(domanda, strumento, risultato):
+    esito = risposta_certa(domanda)
+    assert esito is not None and esito.tipo == f"calcolatore:{strumento}"
+    assert f"/strumenti-legali/?tool={strumento}" in esito.testo
+    assert risultato in esito.testo

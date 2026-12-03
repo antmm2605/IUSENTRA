@@ -216,3 +216,44 @@ def test_lex_esplora_catalogo_e_campi_nativi(client_pagina):
     assert any(voce["label"] == "Interessi con acconti" for blocco in risultati for voce in blocco["items"])
     scheda_per_nome = chat(f"Mostra i campi del calcolatore {calcolatore['title']}")[0]
     assert scheda_per_nome == scheda
+
+
+def test_lex_scadenza_da_calcolatore_riusa_il_termine_e_non_lo_duplica(client_pagina, monkeypatch):
+    from datetime import date
+
+    from web.blueprints import api_v1_react
+
+    monkeypatch.setattr(api_v1_react, "_deadline_today_rome", lambda: date(2026, 11, 24))
+    monkeypatch.setattr("pct.ora_italiana.oggi_roma", lambda: date(2026, 11, 24))
+
+    def lex(domanda):
+        risposta = client_pagina.post("/api/assistente/context", json={"question": domanda})
+        assert risposta.status_code == 200
+        return risposta.get_json()
+
+    def azioni(payload):
+        return payload["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+
+    assert "non disponibile" in lex("Usa il calcolatore inesistente con dati {}")["answer"]
+    assert "oggetto JSON valido" in lex("Usa il calcolatore interessi con dati {a}")["answer"]
+    assert "Nome campo=valore" in lex("Usa il calcolatore interessi con campi Regime legali")["answer"]
+    assert "non riconosciuto o ambiguo" in lex("Usa il calcolatore interessi con campi Termine=sì")["answer"]
+    assert "una sola volta" in lex("Usa il calcolatore interessi con campi Capitale=100; Capitale=200")["answer"]
+    assert "non è più disponibile" in lex("Conferma scadenza da calcolatore " + "0" * 24)["answer"]
+
+    dati = json.dumps(PAYLOAD_STRUMENTI["revoca_dimissioni"], ensure_ascii=False)
+    calcolo = lex("Usa il calcolatore revoca_dimissioni con dati " + dati)
+    prepara = next(azione["prompt"] for azione in azioni(calcolo) if azione["label"].startswith("Prepara scadenza"))
+    assert "non propone" in lex(prepara.replace("scadenza 1", "scadenza 99", 1))["answer"]
+    bozza = lex(prepara)
+    assert "2026-11-30" in bozza["answer"]
+    [proposta] = azioni(bozza)
+    salva = lex(proposta["prompt"])
+    assert "30/11/2026 aggiunta" in salva["answer"]
+    [link] = azioni(salva)
+    assert link["href"].startswith("/scadenziario/")
+    assert "non è più disponibile" in lex(proposta["prompt"])["answer"]
+    nuovo_prompt = azioni(lex(prepara))[0]["prompt"]
+    esistente = lex(nuovo_prompt)
+    assert "già presente" in esistente["answer"]
+    assert azioni(esistente)[0]["href"] == link["href"]

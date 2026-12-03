@@ -26,7 +26,7 @@ def strumenti_legali_http_payload(question: str, fascicolo_id: str = "") -> dict
     if not (catalogo or campi or calcolo or calcolo_campi):
         return None
 
-    from flask import g
+    from flask import current_app, g
     from pct.strumenti_legali import GestioneStrumentiLegali
     from pct.template_atti_lex_service import normalize_text
     from web.blueprints.api_v1_react import strumenti_legali_calcola_react, strumenti_legali_react
@@ -105,7 +105,9 @@ def strumenti_legali_http_payload(question: str, fascicolo_id: str = "") -> dict
             dati = json.loads(calcolo[2])
         except ValueError:
             return risposta("I dati del calcolatore devono essere un oggetto JSON valido.")
-    esito = strumenti_legali_calcola_react(dati_operazione={"tool": codice, "dati": dati}).get_json()
+    esito = current_app.make_response(
+        strumenti_legali_calcola_react(dati_operazione={"tool": codice, "dati": dati}),
+    ).get_json()
     if not esito.get("ok"):
         return risposta(esito["errore"])
     risultato = esito["result"]
@@ -242,7 +244,7 @@ def scadenza_strumenti_legali_http_payload(question: str) -> dict | None:
     except ValueError:
         return risposta("Indica i dati del calcolatore come oggetto JSON valido.")
     richiesta = {"tool": tool.casefold(), "dati": valori, "indice": int(indice) - 1, "id_fascicolo": fid or ""}
-    calcolo = strumenti_legali_calcola_react(dati_operazione=richiesta).get_json()
+    calcolo = current_app.make_response(strumenti_legali_calcola_react(dati_operazione=richiesta)).get_json()
     if not calcolo.get("ok"):
         return risposta(calcolo["errore"])
     proposte = calcolo["result"].get("scadenze_proposte") or []

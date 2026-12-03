@@ -2,11 +2,15 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import re
+import secrets
 import sqlite3
+import time
 from textwrap import wrap
 from urllib.parse import quote, urlencode
 
+from .conferme_operazioni import TTL, crea_conferma, percorso_conferma
 from .fascicolo_accesso import fascicoli_per_riferimento
 from .formatting.ui_payloads import direct_answer_payload
 
@@ -54,21 +58,86 @@ _FASI_RICEVUTA = {
 }
 _PER_PAGINA = 6
 
+_AMBITO_ESITO = "esito_manuale_deposito"
+_CONFERMA_ESITO = re.compile(r"conferma esito manuale deposito ([a-f0-9]{24})", re.I)
+
+
+def _conferma_esito_deposito(nonce: str, utente, gestore, risposta) -> dict:
+    from flask import current_app, session
+    from pct.condivisione import RuoloCondivisione
+    from pct.fascicoli_sql_writer import FascicoloConcurrentUpdate
+    from web.services.correlazioni_ricevute_archivio import depositi_da_archivio
+    from web.services.deposito_route_helpers import deposito_modificabile_manualmente, manual_deposito_payload
+
+    from .http_completa_scadenza import _identita_fascicolo
+
+    percorso = percorso_conferma(_AMBITO_ESITO, nonce)
+    non_valida = "La conferma non è più valida. Riapri la proposta."
+    try:
+        proposta = json.loads(percorso.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return risposta(non_valida)
+    if proposta["contesto"] != [str(utente.id), session.get("tenant_slug")] or time.time() - proposta["creato"] > TTL:
+        return risposta(non_valida)
+    fid = proposta["fascicolo"]
+    fascicoli = fascicoli_per_riferimento(gestore, "", fid)
+    if len(fascicoli) != 1 or _identita_fascicolo(fascicoli[0]) != proposta["identita"]:
+        return risposta("Il fascicolo è cambiato o non è più accessibile. Riapri la proposta.")
+    fascicolo = fascicoli[0]
+    runtime = current_app.extensions["core_runtime"]
+    if fascicolo.id_cliente and not runtime["cliente_accessibile"](fascicolo.id_cliente, RuoloCondivisione.SCRITTURA):
+        return risposta("Il profilo attivo non consente di scrivere nella cartella del cliente.")
+
+    dati = proposta["dati"]
+    id_deposito = dati.get("deposito")
+    if id_deposito:
+        originale = next((voce for voce in fascicolo.depositi_pct if voce.id == id_deposito), None)
+        proiezione = next((voce for voce in depositi_da_archivio(fascicolo) if voce.id == id_deposito), None)
+        if not deposito_modificabile_manualmente(originale, proiezione) or originale.revisione != dati["revision"]:
+            return risposta("Il deposito è cambiato o ha fonti ufficiali collegate. Riapri la proposta.")
+        campi = manual_deposito_payload(originale.to_dict(), utente.username, actor_key="modificato_da")
+        campi.update(stato=dati["stato"], note=dati["note"])
+    else:
+        campi = manual_deposito_payload(dati, utente.username, actor_key="registrato_da")
+
+    try:
+        percorso.unlink()
+    except FileNotFoundError:
+        return risposta(non_valida)
+    try:
+        if id_deposito:
+            deposito = gestore.modifica_esito_deposito(id_fasc=fid, id_dep=id_deposito, **campi)
+        else:
+            deposito = gestore.aggiungi_esito_deposito(id_fasc=fid, **campi)
+    except FascicoloConcurrentUpdate:
+        return risposta("Il fascicolo è cambiato. Riapri la proposta.")
+    except (ValueError, KeyError):
+        return risposta("Esito deposito non registrato. Verifica i dati e riprova.")
+    runtime["audit"]("fascicoli.deposito.modifica" if id_deposito else "fascicoli.deposito.aggiungi", "fascicolo", fid)
+    runtime["sync_pubblica"]("modifica", "fascicoli", fid, utente=utente.username)
+    messaggio = "Esito manuale aggiornato nel fascicolo." if id_deposito else "Esito manuale registrato nel fascicolo."
+    return risposta(f"{messaggio} ID deposito {deposito.id}.", [{
+        "type": "actions", "title": "Registrazione manuale",
+        "items": [{"label": "Apri i depositi nel fascicolo", "href": f"/fascicoli/{quote(str(fid), safe='')}#sezione-deposito"}],
+    }])
+
 
 def depositi_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
     match = _RICHIESTA.fullmatch(question)
     ricevuta = _RICEVUTA.fullmatch(question)
     rettifica = _RETTIFICA_ESITO.fullmatch(question)
     esito_manuale = rettifica or _ESITO_MANUALE.fullmatch(question)
-    if not match and not ricevuta and not esito_manuale:
+    conferma_esito = _CONFERMA_ESITO.fullmatch(question.strip().rstrip(".!?"))
+    if not (match or ricevuta or esito_manuale or conferma_esito):
         return None
 
-    from flask import g
+    from flask import current_app, g, session
+    from pct.condivisione import RuoloCondivisione
     from web.helpers import get_fascicoli
     from web.services.react_fascicoli_bridge import _deposits
 
     def risposta(testo: str, blocchi: list[dict] | None = None) -> dict:
-        payload = direct_answer_payload(question, testo, query_type="deposito_esito_manuale" if esito_manuale else "ricevuta_deposito" if ricevuta else "depositi_registrati")
+        payload = direct_answer_payload(question, testo, query_type="deposito_esito_manuale" if (esito_manuale or conferma_esito) else "ricevuta_deposito" if ricevuta else "depositi_registrati")
         if blocchi:
             payload["lex_unified_chat"] = {"engine": "Depositi IUSENTRA", "renderer_blocks": blocchi}
         return payload
@@ -76,9 +145,11 @@ def depositi_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
     utente = g.get("utente_corrente")
     if not utente or not utente.ha_permesso("fascicoli.leggi"):
         return risposta("Il profilo attivo non consente di consultare i depositi del fascicolo.")
+    if (esito_manuale or conferma_esito) and not utente.ha_permesso("fascicoli.scrivi"):
+        return risposta("Il profilo attivo non consente di registrare esiti di deposito.")
+    if conferma_esito:
+        return _conferma_esito_deposito(conferma_esito[1].casefold(), utente, get_fascicoli(), risposta)
     if esito_manuale:
-        if not utente.ha_permesso("fascicoli.scrivi"):
-            return risposta("Il profilo attivo non consente di registrare esiti di deposito.")
         riferimento = esito_manuale[4]
     elif ricevuta:
         verbo, allegato, fase, id_deposito, riferimento, pagina_raw = ricevuta.groups()
@@ -104,6 +175,21 @@ def depositi_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
         from pct.template_atti_lex_service import normalize_text
         from web.services.correlazioni_ricevute_archivio import depositi_da_archivio
         from web.services.deposito_route_helpers import deposito_modificabile_manualmente
+        from .http_completa_scadenza import _identita_fascicolo
+
+        def aggiungi_conferma(dati: dict) -> None:
+            runtime = current_app.extensions["core_runtime"]
+            if fascicolo.id_cliente and not runtime["cliente_accessibile"](fascicolo.id_cliente, RuoloCondivisione.SCRITTURA):
+                return
+            nonce = secrets.token_hex(12)
+            crea_conferma(_AMBITO_ESITO, nonce, {
+                "contesto": [str(utente.id), session.get("tenant_slug")], "creato": time.time(),
+                "fascicolo": fascicolo.id, "identita": _identita_fascicolo(fascicolo), "dati": dati,
+            })
+            fonte["items"].append({
+                "label": "Conferma esito manuale", "kind": "mutation", "requires_confirmation": True,
+                "prompt": f"Conferma esito manuale deposito {nonce}",
+            })
 
         nota = (esito_manuale[3] or "").strip(' “„”«»"')
         if len(nota) > 500:
@@ -125,7 +211,9 @@ def depositi_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
             }
             href = fonte["items"][0]["href"] + "?" + urlencode(parametri)
             fonte["items"].insert(0, {"label": "Verifica la rettifica del deposito", "href": href})
-            return risposta(f"Rettifica predisposta per il deposito {originale.id} del fascicolo «{fascicolo.titolo}».", [fonte])
+            aggiungi_conferma(parametri)
+            return risposta(f"Rettifica predisposta per il deposito {originale.id} del fascicolo «{fascicolo.titolo}». "
+                            f"Stato registrato {originale.stato}. Nuovo stato {stato}.", [fonte])
         atti = {normalize_text(nome): codice for codice, label in TIPO_ATTO_LABEL.items() for nome in (codice, label)}
         codice_atto = atti.get(normalize_text(esito_manuale[1]))
         if not codice_atto:
@@ -133,7 +221,9 @@ def depositi_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
         parametri = {"esito_deposito": "1", "tipo_atto": codice_atto, "stato": stato, "note": nota}
         href = fonte["items"][0]["href"] + "?" + urlencode(parametri)
         fonte["items"].insert(0, {"label": "Verifica l’esito di deposito", "href": href})
-        return risposta(f"Esito manuale predisposto per «{fascicolo.titolo}». Controlla il fascicolo e i dati prima di registrarlo.", [fonte])
+        aggiungi_conferma(parametri)
+        return risposta(f"Esito manuale predisposto per «{fascicolo.titolo}». "
+                        f"Atto {TIPO_ATTO_LABEL[codice_atto]}. Stato {stato}. Controlla i dati prima di registrarlo.", [fonte])
     if ricevuta:
         return _ricevuta_deposito(fascicolo, id_deposito, fase, verbo, int(pagina_raw or 1), risposta, fonte, allegato=allegato or "")
     risultati = _deposits(fascicolo)

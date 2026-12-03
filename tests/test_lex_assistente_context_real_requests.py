@@ -5130,3 +5130,66 @@ def test_lex_aggiorna_dal_registro_solo_dopo_conferma_e_con_ufficio_coerente(tmp
         assert fascicoli().get(pratica.id).sync_status == "SINCRONIZZATO"
         assert consultazioni == [("Tribunale di Milano", "890", 2026)] * 2
         assert "non è più valida" in lex(conferma)["answer"]
+
+
+def test_lex_registra_e_rettifica_un_esito_manuale_del_deposito(tmp_path):
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+
+    def fascicoli():
+        return GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+
+    pratica = fascicoli().nuovo("Deposito da rettificare", TipoFascicolo.CIVILE)
+    fonte = fascicoli().aggiungi_esito_deposito(pratica.id, "MEMORIA", "", stato="IMPORTATO_DA_PORTALE")
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def prepara(comando):
+            blocco, = lex(comando)["lex_unified_chat"]["renderer_blocks"]
+            assert blocco["items"][0]["href"].startswith(f"/fascicoli/{pratica.id}#sezione-deposito?")
+            return next(azione["prompt"] for azione in blocco["items"] if azione.get("requires_confirmation"))
+
+        ambito = f"nel fascicolo ID {pratica.id}"
+        comando = f'Registra un esito di deposito per atto Memoria stato Consegnato con nota "Prova" {ambito}'
+        assert "stato indicato non è disponibile" in lex(comando.replace("Consegnato", "Sconosciuto"))["answer"]
+        assert "tipo di atto del registro" in lex(comando.replace("Memoria", "Atto sconosciuto"))["answer"]
+        assert "massimo 500 caratteri" in lex(comando.replace("Prova", "x" * 501))["answer"]
+        da_fonte = f"Rettifica lo stato del deposito ID {fonte.id} a Errore {ambito}"
+        assert "privo di fonti ufficiali" in lex(da_fonte)["answer"]
+
+        vecchia = prepara(comando)
+        fascicoli().aggiorna(pratica.id, titolo="Nuova descrizione del fascicolo")
+        assert "fascicolo è cambiato" in lex(vecchia)["answer"]
+        assert len(fascicoli().get(pratica.id).depositi_pct) == 1
+
+        conferma = prepara(comando)
+        assert len(fascicoli().get(pratica.id).depositi_pct) == 1
+        assert "Esito manuale registrato" in lex(conferma)["answer"]
+        assert "non è più valida" in lex(conferma)["answer"]
+        manuale, = [esito for esito in fascicoli().get(pratica.id).depositi_pct if esito.id != fonte.id]
+        assert manuale.stato == "CONSEGNATO" and manuale.note == "Prova"
+        assert manuale.registrato_da == admin.username
+
+        rettifica = f'Rettifica lo stato del deposito ID {manuale.id} a Errore con nota "Aggiornamento Lex" {ambito}'
+        superata = prepara(rettifica)
+        nativo = client.post(f"/fascicoli/{pratica.id}/depositi/{manuale.id}/modifica", data={
+            "risposta_json": "1", "revision": manuale.revisione, "stato": "CONSEGNATO", "note": "Revisione nativa",
+        })
+        assert nativo.status_code == 200 and nativo.get_json()["ok"]
+        assert "deposito è cambiato" in lex(superata)["answer"]
+
+        conferma_rettifica = prepara(rettifica)
+        assert "Esito manuale aggiornato" in lex(conferma_rettifica)["answer"]
+        per_id = {esito.id: esito for esito in fascicoli().get(pratica.id).depositi_pct}
+        assert set(per_id) == {manuale.id, fonte.id}
+        assert per_id[manuale.id].stato == "ERRORE" and per_id[manuale.id].note == "Aggiornamento Lex"
+        assert per_id[fonte.id].stato == "IMPORTATO_DA_PORTALE"

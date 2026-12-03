@@ -614,3 +614,43 @@ def test_lex_propone_e_legge_appuntamenti_nel_portale_cliente(tmp_path):
         assert "non è più valida" in lex(conferma["prompt"])["answer"]
         assert "Aula QA" in str(lex(elenco)["lex_unified_chat"]["renderer_blocks"])
         assert "pagina richiesta non è disponibile" in lex(elenco + " pagina 2")["answer"]
+
+
+def test_lex_crea_e_revoca_inviti_del_portale_senza_esporre_il_token(tmp_path):
+    app = _app(tmp_path)
+    _crea_operatore(app)
+    cliente, fascicolo = _seed_cliente_fascicolo(app)
+
+    with app.test_client() as client:
+        _login(client)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def proponi(domanda):
+            scheda, = lex(domanda)["lex_unified_chat"]["renderer_blocks"]
+            azione, = scheda["actions"]
+            assert azione["requires_confirmation"]
+            return azione["prompt"]
+
+        elenco = f"Mostra gli inviti del portale del cliente ID {cliente.id}"
+        assert "Nessun invito visibile" in lex(elenco)["answer"]
+        comando = f"Crea un invito al portale del cliente ID {cliente.id}; fascicolo ID {fascicolo.id}"
+        assert "1 a 90 giorni" in lex(comando + "; durata 91 giorni")["answer"]
+        assert "collegato al cliente" in lex(comando.replace(fascicolo.id, "inesistente"))["answer"]
+        conferma = proponi(comando + "; durata 15 giorni")
+        assert "Nessun invito visibile" in lex(elenco)["answer"]
+        esito = lex(conferma)
+        assert "Invito creato" in esito["answer"]
+        assert "/portale-cliente/invito/" not in json.dumps(esito)
+        scheda, = esito["lex_unified_chat"]["renderer_blocks"]
+        identificativo, = [c["value"] for c in scheda["fields"] if c["label"] == "ID invito"]
+        attivi = lex(elenco)
+        assert identificativo in json.dumps(attivi) and "/portale-cliente/invito/" not in json.dumps(attivi)
+        revoca = proponi(f"Revoca l’invito del portale ID {identificativo}")
+        assert "Invito revocato" in lex(revoca)["answer"]
+        [scheda_revocata] = lex(elenco)["lex_unified_chat"]["renderer_blocks"]
+        assert scheda_revocata["subtitle"] == "Revocato"
+        assert "non è più valida" in lex(revoca)["answer"]

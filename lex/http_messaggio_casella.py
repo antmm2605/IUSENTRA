@@ -13,7 +13,7 @@ _CARATTERI_PER_PARTE = 4500
 
 def riferimento_messaggio_casella(question: str) -> tuple[str, str, str, int] | None:
     match = re.fullmatch(
-        r"\s*(?:leggi(?:mi)?|mostra(?:mi)?|trascrivi(?:mi)?|apri)\s+(?:(?:il )?corpo\s+(?:della |del |di )?)?"
+        r"\s*(?:leggi(?:mi)?|mostra(?:mi)?|trascrivi(?:mi)?|apri)\s+(?:(?:il )?corpo\s+(?:della |del |di |dell['’])?)?"
         r"(?:(?:la |una |l['’])\s*)?(PEC|e-?mail\s+ordinaria|posta\s+ordinaria)\s+"
         r"(?:(con (?:oggetto|id)|oggetto|id)\s+)?(.+?)(?:\s+parte\s+([1-9]\d{0,4}))?\s*[?!]?\s*",
         question,
@@ -179,7 +179,7 @@ def messaggio_casella_http_payload(
     from pct.formatting import format_datetime_it
     from web.blueprints.api_v1_react import _tenant_runtime_label
     from web.services.react_email_bridge import build_react_email_detail_payload
-    from web.services.tenant_paths import tenant_data_path
+    from web.services.tenant_paths import _multi_tenant_enabled, tenant_data_path
 
     pec = canale == "pec"
     base = "/email" if pec else "/email-ordinaria"
@@ -189,7 +189,8 @@ def messaggio_casella_http_payload(
         path = tenant_data_path(chiave, default, require_tenant=True)
         tenant = _tenant_runtime_label()
         if tipo == "oggetto":
-            risultati = _messaggi_con_oggetto(path, tenant, valore)
+            tenant_casella = tenant if _multi_tenant_enabled() else "single-tenant"
+            risultati = _messaggi_con_oggetto(path, tenant_casella, valore)
             if not risultati:
                 return risposta("Non ho trovato un messaggio con quell’oggetto nella casella selezionata.")
             if len(risultati) > 1:

@@ -453,3 +453,63 @@ def test_lex_operazioni_multiple_posta_passano_dal_servizio_nativo(tmp_path):
         }
         originale = urlsplit(azioni[1]["href"])
         assert originale.path == "/email-ordinaria/" and parse_qs(originale.query)["id"] == ["A1"]
+
+
+def test_lex_legge_corpo_allegati_e_omonimi_dalla_casella_sql(tmp_path):
+    import fitz
+
+    from pct.email_client import CartellaEmail, EmailRicevuta
+
+    cfg = _cfg_web(tmp_path)
+    cfg["MULTI_TENANT"] = False
+    app = create_app(cfg)
+    pec_path = cfg["EMAIL_CASELLA_DB"]
+    ordinaria_path = cfg.get("EMAIL_ORDINARIA_DB") or str(Path(pec_path).with_name("ordinaria.json"))
+    casella = sql_mailbox(ordinaria_path)
+    sql_mailbox(pec_path).aggiungi(EmailRicevuta(
+        id="uguale", oggetto="Riscontro PEC", mittente="pec@example.test", corpo_testo="Testo dall’altra casella.",
+    ))
+    with fitz.open() as pdf:
+        pdf.new_page().insert_text((50, 50), "TRIBUNALE DI PROVA\nIl giudice accoglie la domanda di collaudo.")
+        documento = pdf.tobytes()
+    file = {"nome": "Decisione.pdf", "size": len(documento), "mime": "application/pdf",
+            **casella._salva_allegato("uguale", "Decisione.pdf", documento)}
+    casella.aggiungi(EmailRicevuta(
+        id="uguale", oggetto="Riscontro ordinario", mittente="Fonte <fonte@example.test>",
+        destinatari="studio@example.test", data="2026-03-08T10:00:00+01:00",
+        corpo_testo="Corpo controllato. " * 251 + "Ultima parte del corpo.", allegati=[file, file],
+    ))
+    casella.aggiungi(EmailRicevuta(id="seconda", oggetto="Riscontro ordinario", mittente="altro@example.test"))
+    casella.aggiungi(EmailRicevuta(id="cestino", oggetto="Messaggio cestinato", cartella=CartellaEmail.CESTINO))
+
+    with app.test_client() as client:
+        _autentica_admin_session(app, client, cfg)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def blocchi(payload):
+            return payload["lex_unified_chat"]["renderer_blocks"]
+
+        domanda = "Leggi il corpo dell’email ordinaria con id uguale"
+        assert "stesso oggetto" in lex("Leggi l’email ordinaria con oggetto “Riscontro ordinario”")["answer"]
+        assert "Non ho trovato un messaggio" in lex("Leggi l’email ordinaria con oggetto “Assente”")["answer"]
+        assert "Non ho trovato il messaggio" in lex("Leggi l’email ordinaria con id inesistente")["answer"]
+        prima = lex(domanda)
+        assert "parte 2" in prima["answer"]
+        assert blocchi(prima)[0]["title"] == "Riscontro ordinario"
+        assert "Ultima parte del corpo" in blocchi(lex(domanda + " parte 2"))[1]["text"]
+        assert "suddiviso in 2 parti" in lex(domanda + " parte 3")["answer"]
+        assert "Testo dall’altra casella" in blocchi(lex("Leggi il corpo della PEC con id uguale"))[1]["text"]
+        assert casella.get_readonly("uguale").stato == "NON_LETTA"
+
+        allegato = next(scheda for scheda in blocchi(prima) if scheda.get("title") == "Decisione.pdf")
+        leggi, sintetizza, scarica = allegato["actions"]
+        assert "accoglie" in str(blocchi(lex(leggi["prompt"])))
+        assert "accoglie" in str(blocchi(lex(sintetizza["prompt"])))
+        assert client.get(scarica["href"]).data == documento
+        assert "Più allegati" in lex("Leggi l’allegato “Decisione.pdf” dell’email ordinaria con id uguale")["answer"]
+        assert "Non ho trovato l’allegato" in lex("Leggi l’allegato indice 2 dell’email ordinaria con id uguale")["answer"]
+        assert "Ripristina il messaggio" in lex("Rispondi all’email ordinaria id cestino")["answer"]

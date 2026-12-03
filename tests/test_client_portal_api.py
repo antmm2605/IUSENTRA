@@ -800,3 +800,47 @@ def test_lex_legge_le_risposte_pubblicate_e_i_sondaggi_della_pratica(tmp_path):
         sondaggio, = lex(sondaggi)["lex_unified_chat"]["renderer_blocks"]
         assert {"label": "Valutazione", "value": "4 su 5"} in sondaggio["fields"]
         assert {"label": "Commento", "value": "Il quadro cronologico è chiaro."} in sondaggio["fields"]
+
+
+def test_lex_crea_una_richiesta_documentale_visibile_dal_portale_cliente(tmp_path):
+    app = _app(tmp_path)
+    _crea_operatore(app)
+    cliente, fascicolo = _seed_cliente_fascicolo(app)
+
+    with app.test_client() as client:
+        _login(client)
+        token, _ = _create_invite(client, cliente.id, fascicolo.id)
+        base = "/api/v1/ui/client-portal/public"
+        assert client.post(f"{base}/invites/{token}/accept", json={}).status_code == 200
+        headers = {"X-Client-Portal-Token": token}
+        ambito = f"nel portale del fascicolo ID {fascicolo.id}"
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def richieste():
+            return client.get(f"{base}/dashboard", headers=headers).get_json()["documentRequests"]
+
+        prima = {item["id"] for item in richieste()}
+        comando = f'Richiedi il documento "Contratto sottoscritto" {ambito}'
+        assert "Indica il titolo" in lex(comando.replace("Contratto sottoscritto", " "))["answer"]
+        assert "scadenza valida" in lex(comando + "; scadenza 2027-02-31")["answer"]
+        assert "un solo fascicolo visibile" in lex(comando.replace(fascicolo.id, "inesistente"))["answer"]
+        proposta = lex(comando + "; facoltativo; scadenza 2027-03-15; formati pdf,pdf; descrizione Copia firmata")
+        scheda, = proposta["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Obbligatorio", "value": "No"} in scheda["fields"]
+        assert {"label": "Formati", "value": "pdf"} in scheda["fields"]
+        assert {item["id"] for item in richieste()} == prima
+        conferma = scheda["actions"][0]["prompt"]
+        assert "Richiesta documento aggiunta" in lex(conferma)["answer"]
+        nuova, = [item for item in richieste() if item["id"] not in prima]
+        assert nuova["title"] == "Contratto sottoscritto"
+        assert nuova["description"] == "Copia firmata"
+        assert not nuova["required"]
+        blocchi = lex(f"Mostra le richieste di documenti {ambito}")["lex_unified_chat"]["renderer_blocks"]
+        richiesta = next(blocco for blocco in blocchi if blocco["title"] == nuova["title"])
+        assert {"label": "ID richiesta", "value": nuova["id"]} in richiesta["fields"]
+        assert {"label": "Scadenza", "value": "2027-03-15"} in richiesta["fields"]
+        assert "non è più valida" in lex(conferma)["answer"]

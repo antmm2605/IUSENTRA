@@ -191,6 +191,17 @@ _SEGNAZIONI = (
 )
 
 
+def chiarisci_rg_sentenza(question: str) -> dict | None:
+    if not re.search(r"\b(?:sentenza|sentenze allegate)\b", question, re.I) or not re.search(r"\bcliente\b", question, re.I):
+        return None
+    if len({(int(match[1]), int(match[2])) for match in _RG.finditer(question)}) < 2:
+        return None
+    return direct_answer_payload(
+        question, "Indica un solo numero di R.G. con l’anno e l’ufficio giudiziario della sentenza da aprire.",
+        query_type="sentenza_cliente",
+    )
+
+
 def riferimento_sentenza_cliente(question: str, precedente: str = "", anteprecedente: str = "") -> tuple[str, int, int, bool, str, str, str] | None:
     sintetizza = bool(_SINTESI.search(question))
     domanda = question
@@ -231,7 +242,10 @@ def riferimento_sentenza_cliente(question: str, precedente: str = "", antepreced
     if not cliente:
         return None
     if cliente.end() <= rg.start():
-        riferimento = re.sub(r"\s+(?:con|del|nel)\s*$", "", domanda[cliente.end():rg.start()], flags=re.I)
+        riferimento = re.sub(
+            r"\s+(?:(?:con|del|nel)\s+(?:il\s+)?numero(?:\s+di)?|numero(?:\s+di)?|con|del|nel)\s*$",
+            "", domanda[cliente.end():rg.start()], flags=re.I,
+        )
     else:
         riferimento = domanda[cliente.end():]
     nome = riferimento.strip(" ,.;!?").strip(' “„”«»"').strip()

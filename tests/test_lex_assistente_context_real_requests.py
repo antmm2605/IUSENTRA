@@ -626,6 +626,17 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
             f"Confronta i documenti ID {doc_palmi.id} e ID {doc_reggio.id} del fascicolo ID {palmi.id}"
         )["answer"]
 
+        due_rg = verifica_file(
+            "Mostra la sentenza del cliente Marco Moscato RG 23/2026 o RG 24/2026 presso il Tribunale di Palmi"
+        )
+        assert "Indica un solo numero di R.G." in due_rg["answer"]
+        assert not due_rg.get("lex_unified_chat")
+        selezionata = verifica_file(
+            "Visualizza la sentenza arrivata per il cliente Marco Moscato con numero RG 23 e anno 2026 presso il Tribunale di Palmi"
+        )
+        pdf_parlato = next(b for b in selezionata["lex_unified_chat"]["renderer_blocks"] if b["type"] == "sentenza_pdf")
+        assert client.get(pdf_parlato["href"]).data == originale_palmi
+
         storia = [{"role": "user", "content": "Mostra la sentenza del cliente Marco Moscato con RG 23/2026"}]
         scelta = chat(storia)
         assert "Indica anche l’ufficio giudiziario" in scelta["answer"]

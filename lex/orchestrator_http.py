@@ -1257,12 +1257,16 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
         return apertura
 
     from .http_sentenza_cliente import (
-        elenco_sentenze_fascicolo_http_payload, riferimento_elenco_sentenze_allegate, riferimento_sentenza_cliente, riferimento_sentenza_pec_selezionata,
+        chiarisci_rg_sentenza, elenco_sentenze_fascicolo_http_payload, riferimento_elenco_sentenze_allegate,
+        riferimento_sentenza_cliente, riferimento_sentenza_pec_selezionata,
         riferimento_sentenza_fascicolo_id, riferimento_sentenza_selezionata,
         richiesta_pagina_sentenza, richiesta_seguito_sentenza, richiesta_sezione_sentenza,
         richiesta_sentenza_del_fascicolo, richiesta_sentenze_allegate,
         sentenza_cliente_http_payload,
     )
+
+    if chiarimento_rg := chiarisci_rg_sentenza(question):
+        return chiarimento_rg
 
     if elenco_sentenza := elenco_sentenze_fascicolo_http_payload(question):
         return elenco_sentenza

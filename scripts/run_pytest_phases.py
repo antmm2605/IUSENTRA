@@ -176,6 +176,7 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         REPO_ROOT / "tests" / "test_tariffario.py",
     ),
     "coverage-critical": (
+        REPO_ROOT / "tests" / "test_clienti_cartella_stato_archivio.py",
         REPO_ROOT / "tests" / "test_migrazione_react_sito_studio.py",
         REPO_ROOT / "tests" / "test_telematico_dashboard.py",
         REPO_ROOT / "tests" / "test_collaboratori_fascicolo_api.py",

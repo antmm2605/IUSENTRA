@@ -470,7 +470,11 @@ def test_lex_legge_corpo_allegati_e_omonimi_dalla_casella_sql(tmp_path):
         id="uguale", oggetto="Riscontro PEC", mittente="pec@example.test", corpo_testo="Testo dall’altra casella.",
     ))
     with fitz.open() as pdf:
-        pdf.new_page().insert_text((50, 50), "TRIBUNALE DI PROVA\nIl giudice accoglie la domanda di collaudo.")
+        pdf.new_page().insert_text(
+            (50, 50),
+            "TRIBUNALE DI PROVA\nIl giudice accoglie la domanda di collaudo.\n"
+            "La decisione riguarda i documenti acquisiti e le richieste illustrate dalle parti.",
+        )
         documento = pdf.tobytes()
     file = {"nome": "Decisione.pdf", "size": len(documento), "mime": "application/pdf",
             **casella._salva_allegato("uguale", "Decisione.pdf", documento)}

@@ -940,7 +940,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip wheel setuptools
           pip install -c requirements/constraints.txt -r requirements.txt
-          pip install -c requirements/constraints.txt -r requirements-dev.txt
+          pip install -c requirements/constraints.txt -r requirements-dev.txt -r requirements/pades.txt
           pip install coverage==7.16.2
       - name: Seleziona baseline accettata e congela ambiente
         id: freeze

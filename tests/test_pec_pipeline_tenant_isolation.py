@@ -170,7 +170,11 @@ def test_lex_pec_archiviata_mostra_solo_originale_del_tenant_con_impronta_valida
     messaggio = BytesParser(policy=policy.default).parsebytes(raw_mime)
     messaggio.set_content("Testo della comunicazione. " * 390 + "Fine della comunicazione.")
     with fitz.open() as pdf:
-        pdf.new_page().insert_text((50, 50), "TRIBUNALE DI PROVA\nIl giudice accoglie la domanda di collaudo.")
+        pdf.new_page().insert_text(
+            (50, 50),
+            "TRIBUNALE DI PROVA\nIl giudice accoglie la domanda di collaudo.\n"
+            "La decisione riguarda i documenti acquisiti e le richieste illustrate dalle parti.",
+        )
         documento = pdf.tobytes()
     messaggio.add_attachment(documento, maintype="application", subtype="pdf", filename="Sentenza di prova.pdf")
     originale = messaggio.as_bytes(policy=policy.SMTP)

@@ -460,3 +460,38 @@ def test_lex_dettaglio_termini_quadro_distingue_bozze_e_scadenze_attive(monkeypa
         assert "Bozza da verificare" in str(payload) and "Termine passato" not in str(payload)
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "fascicoli.leggi")
         assert "non consente" in quadro_fascicolo_http_payload(domanda)["answer"]
+
+
+def test_lex_apre_acquisizione_dispositivo_soltanto_nel_fascicolo_visibile(monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask, g
+
+    from lex.http_acquisizione_dispositivo import acquisizione_dispositivo_http_payload
+
+    visibile = SimpleNamespace(id="F1", id_cliente="C1", titolo="Fascicolo ammesso")
+    riservato = SimpleNamespace(id="F2", id_cliente="C2", titolo="Fascicolo riservato")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(
+        get={"F1": visibile, "F2": riservato}.get,
+        tutti=lambda **_: [visibile, riservato],
+    ))
+    monkeypatch.setattr("web.services.clienti_visibilita.clienti_condivisi_con_utente", lambda: {"C1"})
+
+    with Flask(__name__).test_request_context():
+        assert acquisizione_dispositivo_http_payload("Mostra i documenti del fascicolo ID F1") is None
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda p: p == "fascicoli.leggi")
+        assert "non consente di acquisire" in acquisizione_dispositivo_http_payload(
+            "Scansiona un documento nel fascicolo ID F1"
+        )["answer"]
+        g.utente_corrente.ha_permesso = lambda p: p in {"fascicoli.leggi", "fascicoli.scrivi"}
+
+        negato = acquisizione_dispositivo_http_payload("Apri lo scanner nel fascicolo ID F2", "F1")
+        assert "un solo fascicolo visibile" in negato["answer"]
+        assert "lex_unified_chat" not in negato
+
+        per_id = acquisizione_dispositivo_http_payload("Apri lo scanner nel fascicolo ID F1")
+        per_contesto = acquisizione_dispositivo_http_payload("Acquisisci un documento con la webcam", "F1")
+        for risposta in (per_id, per_contesto):
+            scheda, = risposta["lex_unified_chat"]["renderer_blocks"]
+            assert scheda["fields"] == [{"label": "Fascicolo", "value": "Fascicolo ammesso"}]
+            assert scheda["actions"][0]["href"] == "/fascicoli/F1?acquisizione=1#documenti"

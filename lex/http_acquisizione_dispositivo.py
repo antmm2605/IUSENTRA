@@ -12,7 +12,7 @@ from .http_depositi_portale import _scheda
 
 _RICHIESTA = re.compile(
     r'(?:scansiona (?:un |il )?documento|acquisisci (?:un |il )?documento'
-    r'(?: (?:da|con) (?:scanner(?: Windows)?|webcam|fotocamera))?'
+    r'(?: (?:da|con) (?:(?:il|lo|la|un|uno|una) )?(?:scanner(?: Windows)?|webcam|fotocamera))?'
     r'|apri (?:lo scanner|la fotocamera|la webcam|l[’\']acquisizione da dispositivo))'
     r'(?: (?:nel|per il|del) fascicolo(?: (?P<fascicolo>.+?))?)?', re.I,
 )

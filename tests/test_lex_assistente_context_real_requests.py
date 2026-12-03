@@ -126,10 +126,14 @@ def test_assistente_context_risponde_con_dati_cliente_reali(tmp_path: Path):
     answer = payload.get("answer", "")
     assert response.status_code == 200
     assert payload["ok"] is True
-    assert "Moscato Marco" in answer
-    assert "marco.moscato@example.test" in answer
-    assert "marco.moscato@pec.example.test" in answer
-    assert "0966123456" in answer
+    assert payload["query_type"] == anagrafica["query_type"]
+    dati_cliente = payload["lex_unified_chat"]["renderer_blocks"]
+    assert dati_cliente == anagrafica["lex_unified_chat"]["renderer_blocks"]
+    assert dati_cliente[0]["title"] == "Moscato Marco"
+    recapiti = next(blocco["fields"] for blocco in dati_cliente if blocco["title"] == "Recapiti")
+    assert {"label": "Email", "value": "marco.moscato@example.test"} in recapiti
+    assert {"label": "PEC", "value": "marco.moscato@pec.example.test"} in recapiti
+    assert {"label": "Telefono", "value": "0966123456"} in recapiti
     assert "base documentale disponibile non e' ancora sufficiente" not in answer
     assert "Non ho trovato dati reali sufficienti" not in answer
 

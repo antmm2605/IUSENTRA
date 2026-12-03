@@ -260,10 +260,12 @@ def test_lex_operativo_e_control_tower_renderizzano(tmp_path: Path):
         telematico = client.get("/telematico", follow_redirects=True)
 
     assert page.status_code == 200
-    assert "Lex Fascicolo" in page.get_data(as_text=True)
-    assert "Regia telematica" in page.get_data(as_text=True)
-    assert api.get_json()["ok"] is True
-    assert "fascicolo" in api.get_json()
+    assert "iusentra-react-bootstrap" in page.get_data(as_text=True)
+    payload = api.get_json()
+    assert payload["ok"] is True
+    assert payload["fascicolo"]["label"] == "Lex Fascicolo"
+    assert payload["telematico"]["label"] == "Lex Telematico"
+    assert "control_tower" in payload
     assert telematico.status_code == 200
     assert "react-shell-document" in telematico.get_data(as_text=True)
 

@@ -5,6 +5,7 @@ import json
 import re
 import secrets
 import time
+from urllib.parse import quote
 
 from .conferme_operazioni import TTL, crea_conferma, percorso_conferma
 from .fascicolo_accesso import fascicolo_accessibile
@@ -79,9 +80,11 @@ def discordanze_studio_http_payload(question: str) -> dict | None:
             ("Valori letti negli atti", ", ".join(voce.get("valoriAtto") or [])), ("Nota", voce.get("nota")),
             ("Presa visione", "Registrata" if voce.get("giaLetta") else "Da registrare"),
         ]
+        id_fascicolo = re.escape(quote(str(voce["fascicoloId"]), safe=""))
+        percorso_documento = rf"/fascicoli/{id_fascicolo}/documenti/[^/\\]+/visualizza"
         fonti = [{"label": fonte.get("label") or "Apri il documento", "href": fonte["href"]}
                  for fonte in voce.get("fonti", ())
-                 if re.fullmatch(r"/fascicoli/[^/\\]+/documenti/[^/\\]+/visualizza", fonte.get("href", ""))]
+                 if re.fullmatch(percorso_documento, fonte.get("href", ""))]
         blocchi.append({
             "type": "client_card", "title": voce["titolo"],
             "fields": [{"label": label, "value": valore} for label, valore in campi if valore],

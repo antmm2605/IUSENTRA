@@ -5441,3 +5441,61 @@ def test_lex_salva_conferimento_nativo_esatto_e_riusa_il_risultato(tmp_path):
         assert "già un conferimento" in lex(seconda)["answer"]
         assert conferimento().id == registrazione.id
         assert "già un conferimento" in lex(comando)["answer"]
+
+
+def test_lex_presa_visione_discordanze_conserva_revisione_studio_e_fonte(tmp_path, monkeypatch):
+    from pct.discordanze_letture_repository import RegistroDiscordanze
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.registro_letture import RegistroLetture
+    from pct.tenant import GestioneTenant
+    from web.services import controllo_studio_letture, discordanze_letture_runtime
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    fascicoli = GestioneFascicoli(db_path=percorsi["FASCICOLI_DB"], documents_dir=percorsi["FASCICOLI_DOCS"],
+                                 studio_db=StudioDB.get(percorsi["STUDIO_DB"]))
+    pratica = fascicoli.nuovo("Pratica con discordanza", TipoFascicolo.CIVILE)
+    altra = fascicoli.nuovo("Pratica estranea alla discordanza", TipoFascicolo.CIVILE)
+    registro = RegistroLetture(tmp_path / "letture-collaudo.sqlite")
+    repo = RegistroDiscordanze(registro)
+    monkeypatch.setattr(controllo_studio_letture, "registro_corrente", lambda: registro)
+    monkeypatch.setattr(discordanze_letture_runtime, "registro_corrente", lambda: registro)
+    url = f"/fascicoli/{pratica.id}/documenti/originale/visualizza"
+    estraneo = f"/fascicoli/{altra.id}/documenti/originale/visualizza"
+    voce = {
+        "chiave": "giudice", "titolo": "Giudice da verificare", "valoreAnagrafica": "Giudice registrato",
+        "valoriAtto": ["Giudice nel provvedimento"],
+        "fonti": [{"href": url, "label": "Provvedimento"}, {"href": estraneo, "label": "Altra pratica"}],
+    }
+    repo.riconcilia(studio.slug, pratica.id, "giudice_da_fonte", [voce])
+    repo.riconcilia("studio-estraneo", pratica.id, "giudice_da_fonte", [{**voce, "titolo": "Altra organizzazione"}])
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def prepara():
+            risposta = lex("Mostra le discordanze dello studio")
+            scheda, azioni = risposta["lex_unified_chat"]["renderer_blocks"]
+            assert "Altra organizzazione" not in repr(risposta)
+            assert scheda["actions"] == [{"label": "Provvedimento", "href": url}]
+            assert {"label": "Presa visione", "value": "Da registrare"} in scheda["fields"]
+            return next(azione["prompt"] for azione in azioni["items"] if azione.get("requires_confirmation"))
+
+        vecchia = prepara()
+        repo.riconcilia(studio.slug, pratica.id, "giudice_da_fonte", [{**voce, "valoriAtto": ["Nuova fonte"]}])
+        assert "verifica è cambiata" in lex(vecchia)["answer"]
+        conferma = prepara()
+        assert "Presa visione salvata per 1" in lex(conferma)["answer"]
+        assert "non è più valida" in lex(conferma)["answer"]
+        nativo = client.get("/api/v1/ui/controllo-studio/discordanze").get_json()
+        [registrata] = nativo["voci"]
+        assert registrata["fascicoloId"] == pratica.id and registrata["giaLetta"]
+        assert registrata["valoriAtto"] == ["Nuova fonte"]
+        blocchi = lex("Mostra le discordanze dello studio")["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Presa visione", "value": "Registrata"} in blocchi[0]["fields"]
+        assert not any(azione.get("requires_confirmation") for azione in blocchi[-1]["items"])

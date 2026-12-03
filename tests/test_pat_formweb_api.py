@@ -586,3 +586,54 @@ def test_catalogo_acquisizione_pat_espone_alias_siga(tmp_path):
     assert response.status_code == 200
     [reggio] = [office for office in response.get_json()["offices"] if office["codice"] == "T170001"]
     assert reggio["codicePortale"] == "tar_rc"
+
+
+def test_lex_panoramiche_pat_e_ptt_distinguono_registri_e_pagine(tmp_path):
+    from types import SimpleNamespace
+    from flask import g, request
+
+    from lex.http_panoramica_pat_ptt import panoramica_pat_ptt_http_payload
+
+    app = _app(tmp_path)
+    permessi = {"fascicoli.leggi", "clienti.leggi"}
+
+    @app.post("/api/v1/ui/test-panoramiche-lex")
+    def panoramiche_lex():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda voce: voce in permessi)
+        return panoramica_pat_ptt_http_payload(request.get_json()["question"])
+
+    with app.app_context():
+        fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
+        titoli_pat = {f"Pratica PAT esclusiva {i}" for i in range(9)}
+        for titolo in sorted(titoli_pat):
+            fascicoli.nuovo(titolo, TipoFascicolo.AMMINISTRATIVO, tribunale="TAR Calabria - Reggio")
+        fiscale = fascicoli.nuovo("Pratica tributaria esclusiva", TipoFascicolo.TRIBUTARIO, tribunale="CGT Palermo")
+        fascicoli.nuovo("Pratica civile estranea", TipoFascicolo.CIVILE)
+
+    with app.test_client() as client:
+        def lex(domanda):
+            response = client.post("/api/v1/ui/test-panoramiche-lex", headers=H, json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        for area, percorso in (("PAT", "amministrativo"), ("PTT", "tributario")):
+            nativo = client.get(f"/api/v1/ui/{percorso}/panoramica", headers=H).get_json()
+            assert nativo["ok"], nativo
+            riepilogo = lex(f"Mostra la panoramica {area} dello studio")["lex_unified_chat"]["renderer_blocks"][0]
+            assert {"label": "Fascicoli visibili", "value": str(nativo["totali"]["fascicoli"])} in riepilogo["fields"]
+            assert {"label": "Da completare", "value": str(nativo["totali"]["daCompletare"])} in riepilogo["fields"]
+
+        pat_prima = lex("Mostra i fascicoli PAT dello studio da completare")
+        assert "Pagina 1 di 2" in pat_prima["answer"]
+        pat_seconda = lex("Mostra i fascicoli PAT dello studio da completare pagina 2")
+        assert "Pagina 2 di 2" in pat_seconda["answer"]
+        pagine = [pagina["lex_unified_chat"]["renderer_blocks"][1:] for pagina in (pat_prima, pat_seconda)]
+        assert {voce["title"] for pagina in pagine for voce in pagina if voce["type"] == "client_card"} == titoli_pat
+        assert "disponibile in 2 pagine" in lex("Mostra i fascicoli PAT dello studio pagina 3")["answer"]
+
+        ptt = lex("Mostra i fascicoli PTT dello studio cerca tributaria esclusiva")
+        assert fiscale.id in repr(ptt)
+        assert not any(titolo in repr(ptt) for titolo in titoli_pat)
+        assert "Nessun fascicolo PTT" in lex("Mostra i fascicoli PTT dello studio cerca inesistente")["answer"]
+        permessi.remove("fascicoli.leggi")
+        assert "non consente" in lex("Mostra la panoramica PAT dello studio")["answer"]

@@ -329,3 +329,112 @@ def test_lex_pianificazioni_rispetta_accesso_e_paginazione(tmp_path):
         notte_negata = chiedi(client, "Leggi la sequenza notturna")
         assert "amministratore di piattaforma" in notte_negata["answer"]
         assert not notte_negata.get("lex_unified_chat")
+
+
+def test_lex_pianificazioni_usa_il_registro_e_accoda_senza_eseguire(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import g, session
+
+    from lex.http_pianificazioni import (
+        crea_pianificazione_http_payload, esecuzione_pianificata_http_payload,
+        modifica_pianificazioni_http_payload, modelli_pianificazioni_http_payload,
+        pianificazioni_http_payload, stato_operativo_pianificazioni_http_payload,
+    )
+    from web.services.scheduler_admin_surface import leggi_pianificazioni
+
+    _write_studio_config(tmp_path / "config" / "studio.json")
+    app = create_app(_cfg_web(tmp_path))
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "letture.json")
+
+    def blocchi(payload):
+        return payload["lex_unified_chat"]["renderer_blocks"]
+
+    def campi(payload):
+        return {riga["label"]: riga["value"] for riga in blocchi(payload)[0]["fields"]}
+
+    def conferma(payload):
+        azione = blocchi(payload)[0]["actions"][0]
+        assert azione["requires_confirmation"]
+        return azione["prompt"]
+
+    with app.test_request_context():
+        utente = SimpleNamespace(id="avv", username="prova", is_superadmin=False)
+        g.utente_corrente = utente
+        session["tenant_slug"] = "studio-prova"
+        modello = "agent_clienti_soggetti"
+        crea = f'Crea una pianificazione dal modello id {modello} con nome "Controllo di collaudo" alle 22:45 attiva'
+        casi = [
+            (pianificazioni_http_payload, "Mostra le pianificazioni"),
+            (crea_pianificazione_http_payload, crea),
+            (modifica_pianificazioni_http_payload, "Sospendi la pianificazione id ignota"),
+            (esecuzione_pianificata_http_payload, "Avvia la pianificazione id ignota"),
+            (modelli_pianificazioni_http_payload, "Mostra i modelli di pianificazione"),
+            (stato_operativo_pianificazioni_http_payload, "Mostra la sequenza notturna"),
+        ]
+        for handler, domanda in casi:
+            assert handler("Apri l’agenda") is None
+            assert "amministratore di piattaforma" in handler(domanda)["answer"]
+
+        utente.is_superadmin = True
+        assert campi(modelli_pianificazioni_http_payload(f"Mostra il modello di pianificazione id {modello}"))["ID modello"] == modello
+        assert "Nessun modello" in modelli_pianificazioni_http_payload("Mostra il modello di pianificazione id ignoto")["answer"]
+        assert "Pagina successiva" in str(blocchi(pianificazioni_http_payload("Mostra le pianificazioni"))[-1])
+        assert "filtro per stato registrato" in pianificazioni_http_payload(
+            "Mostra le pianificazioni con stato registrato requested"
+        )["answer"]
+        assert "Per lo storico" in pianificazioni_http_payload("Mostra la cronologia delle pianificazioni attive")["answer"]
+        assert "orario valido" in crea_pianificazione_http_payload(crea.replace("22:45", "26:45"))["answer"]
+        assert "almeno un minuto" in crea_pianificazione_http_payload(crea.replace("alle 22:45", "ogni 0 minuti"))["answer"]
+        assert "modello richiesto" in crea_pianificazione_http_payload(crea.replace(modello, "inesistente"))["answer"]
+        assert "Non ho trovato" in pianificazioni_http_payload("Mostra la pianificazione id inesistente")["answer"]
+        assert "Non ho trovato" in modifica_pianificazioni_http_payload("Sospendi la pianificazione id inesistente")["answer"]
+        assert "Non ho trovato" in esecuzione_pianificata_http_payload("Avvia la pianificazione id inesistente")["answer"]
+        assert "Nessun risultato" in pianificazioni_http_payload("Mostra le pianificazioni pagina 9999")["answer"]
+
+
+        proposta = conferma(crea_pianificazione_http_payload(crea))
+        assert not any(job["name"] == "Controllo di collaudo" for job in leggi_pianificazioni())
+        g.utente_corrente.id = "altro-operatore"
+        assert "non è più valida" in crea_pianificazione_http_payload(proposta)["answer"]
+        g.utente_corrente.id = "avv"
+        creato = campi(crea_pianificazione_http_payload(proposta))
+        assert creato["ID modello"] == modello
+        assert "non è più valida" in crea_pianificazione_http_payload(proposta)["answer"]
+        job_id = creato["ID pianificazione"]
+        rif = f"pianificazione id {job_id}"
+        assert campi(pianificazioni_http_payload(f"Mostra la {rif}"))["Pianificazione"] == "Ogni giorno alle 22:45"
+        assert "orario valido" in modifica_pianificazioni_http_payload(f"Sposta la {rif} alle 25:45")["answer"]
+        assert "almeno un minuto" in modifica_pianificazioni_http_payload(f"Sposta la {rif} ogni 0 minuti")["answer"]
+
+        differita = conferma(modifica_pianificazioni_http_payload(f"Sposta la {rif} ogni 30 minuti"))
+        pausa = conferma(modifica_pianificazioni_http_payload(f"Sospendi la {rif}"))
+        assert "Pianificazione salvata" in modifica_pianificazioni_http_payload(pausa)["answer"]
+        assert "cambiata" in modifica_pianificazioni_http_payload(differita)["answer"]
+        assert "già in pausa" in modifica_pianificazioni_http_payload(f"Sospendi la {rif}")["answer"]
+        assert "disattivata" in esecuzione_pianificata_http_payload(f"Avvia la {rif}")["answer"]
+        attiva = conferma(modifica_pianificazioni_http_payload(f"Riattiva la {rif}"))
+        assert "Pianificazione salvata" in modifica_pianificazioni_http_payload(attiva)["answer"]
+
+        avvio = conferma(esecuzione_pianificata_http_payload(f"Avvia la {rif}"))
+        esito = campi(esecuzione_pianificata_http_payload(avvio))
+        run_id = esito["ID esecuzione"]
+        assert esito["ID pianificazione"] == job_id
+        ripeti = conferma(esecuzione_pianificata_http_payload(f"Avvia la {rif}"))
+        duplicato = esecuzione_pianificata_http_payload(ripeti)
+        assert "già una richiesta manuale aperta" in duplicato["answer"]
+        assert campi(duplicato)["ID esecuzione"] == run_id
+        assert campi(esecuzione_pianificata_http_payload(f"Mostra l’esecuzione id {run_id}"))["Stato"] == esito["Stato"]
+        cronologia = pianificazioni_http_payload(
+            f"Mostra la cronologia delle pianificazioni id {job_id} con stato registrato requested"
+        )
+        assert campi(cronologia)["ID esecuzione"] == run_id
+        assert "Non ho trovato" in esecuzione_pianificata_http_payload("Mostra l’esecuzione id ignota")["answer"]
+
+        for domanda, titolo in [
+            ("Mostra la sequenza notturna", "Sequenza notturna"),
+            ("Mostra il semaforo dei motori", "Semaforo dei motori"),
+            ("Mostra lo stato dei presidi delle pianificazioni", "Stato dei presidi delle pianificazioni"),
+            ("Mostra lo stato dell’archivio legale", "Archivio legale"),
+        ]:
+            assert blocchi(stato_operativo_pianificazioni_http_payload(domanda))[0]["title"] == titolo

@@ -5044,3 +5044,89 @@ def test_lex_procedimenti_distingue_annotazioni_fascicoli_e_uffici(tmp_path):
         assert [(voce.numero_rg, voce.tribunale) for voce in aggiornato.procedimenti] == [
             ("23", "Tribunale di Palmi"), ("23", "Tribunale di Milano"),
         ]
+
+
+def test_lex_aggiorna_dal_registro_solo_dopo_conferma_e_con_ufficio_coerente(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+    from web.services import polisweb_fascicolo_sync
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+
+    def fascicoli():
+        return GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+
+    pratica = fascicoli().nuovo("Allineamento registro", TipoFascicolo.CIVILE, numero_rg="890", anno_rg=2026,
+                                tribunale="Tribunale di Milano")
+    incompleto = fascicoli().nuovo("Fascicolo senza ruolo", TipoFascicolo.CIVILE)
+    registrato = SimpleNamespace(numero_rg="000890", anno_rg=2026, nome_ufficio="Tribunale di Milano",
+                                codice_ufficio="0151460099", sub_procedimento="")
+    risultati = [SimpleNamespace(numero_rg="890", anno_rg=2026, nome_ufficio="Tribunale di Roma",
+                                  codice_ufficio="0580910099", sub_procedimento="")]
+    consultazioni = []
+
+    class TrasportoControllato:
+        def ricerca_fascicoli(self, ufficio, **parametri):
+            consultazioni.append((ufficio, parametri["numero_rg"], parametri["anno_rg"]))
+            return risultati
+
+        def sincronizza_fascicolo_esistente(self, fonte, locale, gestore, _clienti, **_):
+            assert fonte is registrato and locale.id == pratica.id
+            gestore.aggiorna(locale.id, last_sync_at="2026-10-12T10:00:00", sync_status="SINCRONIZZATO")
+            return SimpleNamespace(successo=True, messaggio="Dati ricevuti", avvisi=[], depositi_importati=2,
+                                   documenti_importati=1)
+
+        def consulta_scadenze(self, *_args, **_kwargs):
+            return []
+
+        def consulta_comunicazioni(self, *_args, **_kwargs):
+            return []
+
+    monkeypatch.setattr(polisweb_fascicolo_sync, "crea_client", lambda **_: TrasportoControllato())
+    monkeypatch.delenv("PCT_FIRMA_P12", raising=False)
+    monkeypatch.delenv("PCT_FIRMA_CERT", raising=False)
+    monkeypatch.delenv("PCT_FIRMA_KEY", raising=False)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        comando = f"Aggiorna il fascicolo ID {pratica.id} dal registro di cancelleria"
+        assert "indica il suo ID" in lex("Aggiorna il fascicolo dal registro di cancelleria")["answer"]
+        assert "non è accessibile" in lex(comando.replace(pratica.id, "inesistente"))["answer"]
+        assert "servono ufficio giudiziario" in lex(comando.replace(pratica.id, incompleto.id))["answer"]
+        percorso_assistito = lex(comando)
+        assert "smart card nel percorso assistito" in percorso_assistito["answer"]
+        assert "/fascicoli/" + pratica.id in repr(percorso_assistito)
+        assert not consultazioni
+
+        monkeypatch.setenv("PCT_FIRMA_P12", str(tmp_path / "certificato-simulato.p12"))
+
+        def prepara():
+            scheda, _ = lex(comando)["lex_unified_chat"]["renderer_blocks"]
+            assert {"label": "R.G.", "value": "890/2026"} in scheda["fields"]
+            return scheda["actions"][0]["prompt"]
+
+        vecchia = prepara()
+        fascicoli().aggiorna(pratica.id, last_sync_at="2026-10-10T09:00:00")
+        assert "ultimo allineamento è cambiato" in lex(vecchia)["answer"]
+        assert not consultazioni
+        errata = lex(prepara())
+        assert "Aggiornamento dal registro completato" not in errata["answer"]
+        assert fascicoli().get(pratica.id).last_sync_at == "2026-10-10T09:00:00"
+
+        risultati.append(registrato)
+        conferma = prepara()
+        assert len(consultazioni) == 1
+        aggiornata = lex(conferma)
+        assert "Aggiornamento dal registro completato" in aggiornata["answer"]
+        assert fascicoli().get(pratica.id).last_sync_at == "2026-10-12T10:00:00"
+        assert fascicoli().get(pratica.id).sync_status == "SINCRONIZZATO"
+        assert consultazioni == [("Tribunale di Milano", "890", 2026)] * 2
+        assert "non è più valida" in lex(conferma)["answer"]

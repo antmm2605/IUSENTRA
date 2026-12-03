@@ -414,14 +414,25 @@ def test_lex_formweb_prepara_scheda_excel_e_pacchetto(tmp_path):
 
     fid, _, docs = _fascicolo(app)
     with app.test_client() as client:
-        def apri(sezione):
+        def apri(sezione, portale="Formweb"):
             esito = client.post("/api/v1/ui/test-lex-formweb", headers=H, json={
-                "question": f"Mostra {sezione} Formweb del fascicolo ID {fid}",
+                "question": f"Mostra {sezione} {portale} del fascicolo ID {fid}",
             }).get_json()
             return esito["lex_unified_chat"]["renderer_blocks"]
 
         scheda, *sezioni = apri("scheda")
         assert sezioni and {"label": "NRG", "value": "202600123"} in scheda["fields"]
+        quadro, *sezioni_quadro = apri("procedimento")
+        assert {"label": "NRG", "value": "202600123"} in quadro["fields"]
+        assert {voce.get("title") for voce in sezioni_quadro} >= {
+            "Atto impugnato", "Contributo unificato PAT", "Versamento del contributo PAT",
+        }
+        contributo, *_ = apri("contributo unificato")
+        assert contributo["title"] == "Contributo unificato PAT"
+        atto, *_ = apri("atto impugnato")
+        assert atto["title"] == "Atto impugnato"
+        documento, *_ = apri("documenti", "amministrativi")
+        assert any("/visualizza" in azione["href"] for azione in documento["actions"])
         parti, *righe_parti = apri("parti")
         assert len(righe_parti) == 3
         excel = next(a["href"] for a in parti["actions"] if "/excel-parti/resistente?" in a.get("href", ""))

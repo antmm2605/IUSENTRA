@@ -51,6 +51,34 @@ def test_flusso_completo_deposito_penale(tmp_path):
         scheda = client.get("/api/v1/ui/penale/atti/P02?ufficio=PM-U&ruoli=IND", headers=H).get_json()
         assert scheda["atto"]["principale"] and scheda["contestuali"]
 
+        def lex(domanda):
+            return client.post("/api/v1/ui/test-lex-pdp", headers=H, json={"question": domanda}).get_json()
+
+        catalogo = lex(f"Mostra gli atti iniziali PDP del fascicolo ID {fid}")
+        assert "Catalogo PDP" in catalogo["answer"]
+        schede_lex = catalogo["lex_unified_chat"]["renderer_blocks"]
+        codici_lex = [campo["value"] for voce in schede_lex for campo in voce.get("fields", [])
+                      if campo["label"] == "Codice"]
+        assert codici_lex and set(codici_lex) <= {a["codice"] for a in atti}
+        dettaglio = lex(f"Mostra la scheda dell’atto PDP P02 del fascicolo ID {fid}")
+        assert "Dati richiesti dal catalogo PDP" in dettaglio["answer"]
+        atto_lex = dettaglio["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Codice", "value": "P02"} in atto_lex["fields"]
+        assert "Atti contestuali ammessi" in {campo["label"] for campo in atto_lex["fields"]}
+        assert "nome esatto" in lex(f"Mostra la scheda dell’atto PDP X999 del fascicolo ID {fid}")["answer"]
+        assert "rientra nei filtri" in lex(
+            f"Mostra gli atti PDP cerca inesistente del fascicolo ID {fid}"
+        )["answer"]
+        assert "pagine" in lex(f"Mostra gli atti PDP del fascicolo ID {fid} pagina 999")["answer"]
+        sezioni = {
+            "quadro": "Procedimento PDP", "registri": "PM: N2023/1096",
+            "soggetti": "Mario Bianchi", "documenti": "nomina.pdf.p7m",
+        }
+        for sezione, valore in sezioni.items():
+            esito = lex(f"Mostra {sezione} PDP del fascicolo ID {fid}")
+            assert valore.casefold() in str(esito["lex_unified_chat"]["renderer_blocks"]).casefold()
+        assert "non contiene voci" in lex(f"Mostra depositi PDP del fascicolo ID {fid}")["answer"]
+
         richiesta = {"atto": "P02", "ufficio": "PM-U", "soggetti": [soggetto],
                      "file": [{"documentoId": nomina, "ruolo": "principale"}]}
         domanda = f"Prepara il deposito PDP atto P02 con il documento ID {nomina} del fascicolo ID {fid}"

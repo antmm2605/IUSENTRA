@@ -800,8 +800,11 @@ def depositi_portale_http_payload(question: str, fascicolo_id: str = "") -> dict
         from web.services.deposito_route_helpers import PacchettoDepositoAggiornato
         from web.services.pat_formweb_azioni import verifica_riepilogo_archiviato
 
-        chiave = verifica[1].strip(' “„”«»"').casefold()
-        candidati = [d for d in dati["documenti"] if chiave in (d["id"].casefold(), d["nome"].casefold())]
+        riferimento = verifica[1].strip()
+        id_esplicito = re.fullmatch(r"id\s+([a-z0-9_-]+)", riferimento, re.I)
+        chiave = (id_esplicito[1] if id_esplicito else riferimento.strip(' “„”«»"')).casefold()
+        candidati = [d for d in dati["documenti"] if chiave == d["id"].casefold()
+                     or (not id_esplicito and chiave == d["nome"].casefold())]
         if len(candidati) != 1:
             return risposta("Indica un solo riepilogo del fascicolo per nome esatto o ID documento.", [fonte])
         doc = candidati[0]

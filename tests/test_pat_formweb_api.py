@@ -119,6 +119,7 @@ def test_excel_parti_e_pacchetto_con_nomi_del_formweb(tmp_path):
 def test_riepilogo_verificato_salvato_e_deposito_registrato(tmp_path):
     from types import SimpleNamespace
     from flask import g, request
+    from lex.http_depositi_portale import depositi_portale_http_payload
     from lex.http_panoramica_pat_ptt import panoramica_pat_ptt_http_payload
 
     app = _app(tmp_path)
@@ -126,7 +127,8 @@ def test_riepilogo_verificato_salvato_e_deposito_registrato(tmp_path):
     @app.post("/api/v1/ui/test-lex-riepilogo")
     def lex_riepilogo():
         g.utente_corrente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda permesso: permesso in {"fascicoli.leggi", "fascicoli.scrivi", "clienti.leggi"})
-        return panoramica_pat_ptt_http_payload(request.get_json()["question"])
+        domanda = request.get_json()["question"]
+        return panoramica_pat_ptt_http_payload(domanda) or depositi_portale_http_payload(domanda)
 
     fid, _impresa, docs = _fascicolo(app)
     base = f"/api/v1/ui/amministrativo/fascicoli/{fid}"
@@ -170,6 +172,17 @@ def test_riepilogo_verificato_salvato_e_deposito_registrato(tmp_path):
 
         def lex(question):
             return client.post("/api/v1/ui/test-lex-riepilogo", headers=H, json={"question": question}).get_json()
+
+        comando_file = f'Controlla il riepilogo Formweb file "{salvato["nome"]}" del fascicolo ID {fid}'
+        risposta_file = lex(comando_file)
+        assert "Verifica del riepilogo archiviato" in risposta_file["answer"]
+        copertina, *impronte, _ = risposta_file["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Verifica ufficio", "value": "Ufficio corrispondente"} in copertina["fields"]
+        assert len(impronte) == 2
+        assert all({"label": "Nel riepilogo", "value": "Sì"} in riga["fields"] for riga in impronte)
+        assert "disponibile in 1 pagine" in lex(comando_file + " pagina 2")["answer"]
+        assert "disponibile in 1 pagine" in lex(domanda + " pagina 2")["answer"]
+        assert "per nome esatto" in lex(comando_file.replace(salvato["nome"], "inesistente.pdf"))["answer"]
 
         def proponi():
             return lex(richiesta)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]

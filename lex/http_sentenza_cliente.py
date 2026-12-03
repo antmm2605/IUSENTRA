@@ -246,6 +246,9 @@ def riferimento_sentenza_cliente(question: str, precedente: str = "", antepreced
             r"\s+(?:(?:con|del|nel)\s+(?:il\s+)?numero(?:\s+di)?|numero(?:\s+di)?|con|del|nel)\s*$",
             "", domanda[cliente.end():rg.start()], flags=re.I,
         )
+        if not ufficio and (indicazione := _UFFICIO.search(riferimento)):
+            ufficio = indicazione[1].strip(" ,.;!?“”«»\"")
+            riferimento = riferimento[:indicazione.start()]
     else:
         riferimento = domanda[cliente.end():]
     nome = riferimento.strip(" ,.;!?").strip(' “„”«»"').strip()

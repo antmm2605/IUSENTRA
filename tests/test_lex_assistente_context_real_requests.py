@@ -636,6 +636,11 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
         )
         pdf_parlato = next(b for b in selezionata["lex_unified_chat"]["renderer_blocks"] if b["type"] == "sentenza_pdf")
         assert client.get(pdf_parlato["href"]).data == originale_palmi
+        con_ufficio_prima = verifica_file(
+            "Apri la sentenza del cliente Marco Moscato presso il Tribunale di Palmi, con R.G. 23/2026"
+        )
+        pdf_ufficio = next(b for b in con_ufficio_prima["lex_unified_chat"]["renderer_blocks"] if b["type"] == "sentenza_pdf")
+        assert client.get(pdf_ufficio["href"]).data == originale_palmi
 
         storia = [{"role": "user", "content": "Mostra la sentenza del cliente Marco Moscato con RG 23/2026"}]
         scelta = chat(storia)

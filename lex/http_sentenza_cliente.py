@@ -76,12 +76,12 @@ def richiesta_pagina_sentenza(question: str) -> tuple[int, str] | None:
 
 _SINTESI = re.compile(r"\b(?:riassum\w*|sintesi|sintetizz\w*|riassunto)\b", re.I)
 _SINTESI_BREVE = re.compile(
-    r"(?:(?:ora|adesso)\s+)?(?:fammi|fai|mostrami|dammi|puoi farmi)\s+(?:una|la)\s+sintesi"
+    r"(?:(?:ora|adesso)\s+)?(?:fammi|fai|mostrami|dammi|mi fai|mi dai|puoi farmi|puoi darmi)\s+(?:una|la)\s+sintesi"
     r"(?:\s+della sentenza)?|riassumila|sintetizzala|riassumi la sentenza", re.I,
 )
 _SENTENZA_FASCICOLO = re.compile(
     r"(?:(?:mostra(?:mi)?|apri|leggi|visualizza|riassumi|sintetizza) (?:il PDF della |la )?sentenza"
-    r"|(?:fammi|fai|mostrami|dammi) (?:una|la) sintesi della sentenza"
+    r"|(?:fammi|fai|mostrami|dammi|mi fai|mi dai|puoi farmi|puoi darmi) (?:una|la) sintesi della sentenza"
     r"|(?:mostra(?:mi)?|leggi(?:mi)?|estrai) (?:(?:il|la|i) )?(?:fatti|motivazione|dispositivo) della sentenza)"
     r"(?P<fascicolo> (?:di|in) (?:questo|quel) fascicolo)?", re.I,
 )

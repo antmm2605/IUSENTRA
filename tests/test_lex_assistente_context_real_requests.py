@@ -666,7 +666,7 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
         assert stato_allineamento["Confronto con l’originale ministeriale"] == "Confronto dei byte da eseguire"
         storia.extend([
             {"role": "assistant", "content": sentenza["answer"]},
-            {"role": "user", "content": "Fammi una sintesi"},
+            {"role": "user", "content": "Mi fai una sintesi della sentenza?"},
         ])
         sintesi = chat(storia)
         testo = next(b["text"] for b in sintesi["lex_unified_chat"]["renderer_blocks"] if b["type"] == "document_text")

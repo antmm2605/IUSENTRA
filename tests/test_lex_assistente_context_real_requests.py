@@ -5370,3 +5370,74 @@ def test_lex_agenda_conserva_fascicolo_e_filtri_nel_cambio_pagina(tmp_path):
         assert "un solo fascicolo visibile" in lex(f"Mostra le udienze {periodo}; fascicolo ID inesistente")["answer"]
         assert "Non ho trovato una scheda cliente" in lex(f"Mostra le udienze del cliente Inesistente {periodo}")["answer"]
         assert "Indica una data o un intervallo" in lex("Mostra le udienze quando ho tempo")["answer"]
+
+
+def test_lex_salva_conferimento_nativo_esatto_e_riusa_il_risultato(tmp_path):
+    from pct.clienti import TipoCliente
+    from pct.preventivi import StatoPreventivo, TipoVoce, VocePreventivo
+    from tests.test_applicazioni import _cfg_web as cfg_applicazioni, _crea_operatore, _login as login_operatore
+    from tests.test_preventivi_conferimento_route import _completa_cliente_conferimento
+    from web.app import create_app
+    from web.helpers import get_clienti, get_preventivi
+
+    app = create_app(cfg_applicazioni(tmp_path))
+    _crea_operatore(app)
+
+    with app.app_context():
+        clienti = get_clienti()
+        cliente = clienti.nuovo(TipoCliente.PERSONA_FISICA, nome="Mario", cognome="Rossi", codice_fiscale="RSSMRA80A01H501U")
+        _completa_cliente_conferimento(clienti, cliente)
+        preventivi = get_preventivi()
+        bozza = preventivi.crea_preventivo(
+            id_cliente=cliente.id, oggetto="Preventivo ancora in bozza",
+            voci=[VocePreventivo(descrizione="Studio", importo=200.0, tipo=TipoVoce.ONORARIO)],
+        )
+        preventivo = preventivi.crea_preventivo(
+            id_cliente=cliente.id, oggetto="Primo oggetto del preventivo",
+            voci=[VocePreventivo(descrizione="Studio", importo=700.0, tipo=TipoVoce.ONORARIO)],
+        )
+        preventivi.cambia_stato_preventivo(preventivo.id, StatoPreventivo.INVIATO)
+
+    def conferimento():
+        with app.app_context():
+            return get_preventivi().get_conferimento_principale_preventivo(preventivo.id)
+
+    with app.test_client() as client:
+        login_operatore(client)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def prepara(comando):
+            esito = lex(comando)
+            scheda, azioni = esito["lex_unified_chat"]["renderer_blocks"]
+            assert {"label": "Cliente", "value": "Rossi Mario"} in scheda["fields"]
+            return azioni["items"][0]["prompt"]
+
+        comando = f"Salva il conferimento dal preventivo ID {preventivo.id} del 2027-01-15 con avvocato referente Avv. Collaudo"
+        assert "preventivo non è accessibile" in lex(comando.replace(preventivo.id, "inesistente"))["answer"]
+        assert "non è più disponibile" in lex("Conferma salvataggio conferimento " + "0" * 24)["answer"]
+        assert "stato del preventivo" in lex(comando.replace(preventivo.id, bozza.id))["answer"]
+        assert "Indica una data valida" in lex(comando.replace("2027-01-15", "2027-01-32"))["answer"]
+        vecchia = prepara(comando)
+        assert conferimento() is None
+        with app.app_context():
+            get_preventivi().aggiorna_preventivo(preventivo.id, oggetto="Oggetto verificato dello studio")
+        assert "dati sono cambiati" in lex(vecchia)["answer"]
+        assert conferimento() is None
+
+        proposta = prepara(comando)
+        seconda = prepara(comando)
+        salvata = lex(proposta)
+        assert "Conferimento salvato" in salvata["answer"]
+        registrazione = conferimento()
+        assert registrazione.id_cliente == cliente.id
+        assert registrazione.id_preventivo == preventivo.id
+        assert registrazione.oggetto == "Oggetto verificato dello studio"
+        assert not registrazione.firma_cliente_eseguita
+        assert client.get(salvata["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]).status_code == 200
+        assert "già un conferimento" in lex(seconda)["answer"]
+        assert conferimento().id == registrazione.id
+        assert "già un conferimento" in lex(comando)["answer"]

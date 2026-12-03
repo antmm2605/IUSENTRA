@@ -694,7 +694,9 @@ def test_lettura_scheda_usa_solo_clienti_visibili_e_i_campi_del_modulo(monkeypat
 
     from flask import Flask, g
 
-    from lex.http_anagrafica_cliente import anagrafica_cliente_http_payload, riferimento_anagrafica_cliente
+    from lex.http_anagrafica_cliente import (
+        anagrafica_cliente_http_payload, riferimento_anagrafica_cliente, riferimento_sezione_anagrafica,
+    )
     from pct.clienti import Cliente, Indirizzo, Recapiti, TipoCliente
     from web.services import clienti_visibilita
 
@@ -713,6 +715,10 @@ def test_lettura_scheda_usa_solo_clienti_visibili_e_i_campi_del_modulo(monkeypat
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
         payload = anagrafica_cliente_http_payload(domanda, riferimento_anagrafica_cliente(domanda))
         negato = anagrafica_cliente_http_payload("Leggi l’anagrafica del cliente Invisibile", "invisibile")
+        domanda_documento = "Mostra i dati del documento di identità del cliente Mario Rossi"
+        selezione = riferimento_sezione_anagrafica(domanda_documento)
+        assert selezione == ("mario rossi", "dati del documento di identita")
+        documento = anagrafica_cliente_http_payload(domanda_documento, *selezione)
     blocchi = payload["lex_unified_chat"]["renderer_blocks"]
     assert "Via Collaudo 42" in str(blocchi)
     assert "studio@example.test" in str(blocchi)
@@ -720,6 +726,11 @@ def test_lettura_scheda_usa_solo_clienti_visibili_e_i_campi_del_modulo(monkeypat
     assert "Nota non esposta" not in str(payload)
     assert "scheda cliente visibile" in negato["answer"]
     assert "lex_unified_chat" not in negato
+    campi_documento = documento["lex_unified_chat"]["renderer_blocks"]
+    assert campi_documento[1] == {
+        "type": "client_card", "title": "Documento d’identità", "items": ["Nessun dato registrato."],
+    }
+    assert "studio@example.test" not in str(campi_documento)
 
 
 def test_procura_identifica_il_fascicolo_per_rg_anno_e_ufficio():

@@ -97,6 +97,7 @@ def test_ancora_inventata_esclusa_dal_controllore(monkeypatch):
         a = Analisi("finta", "lavoro")
         a.conclusione = [Punto("Affermazione vera.", [Rif("dl669:14", "centoventi giorni")]),
                          Punto("Affermazione inventata.", [Rif("dl669:14", "parole che la norma non contiene affatto")])]
+        a.dubbi = ["Non affermato perché manca una fonte.", "Vigenza: verifica tecnica."]
         return a
 
     generatore._regole.cache_clear()
@@ -104,6 +105,7 @@ def test_ancora_inventata_esclusa_dal_controllore(monkeypatch):
     s = generatore.genera_scheda(Istituto("finto", "lavoro", "Istituto finto", ("finta",)))
     testi = [v["testo"] for v in s["sezioni"]["rimedi"]["voci"]]
     assert testi == ["Affermazione vera."]
+    assert not any("Vigenza: verifica tecnica" in x or "Non affermato perché manca una fonte" in x for x in s["lacune"])
     assert any("Affermazione esclusa dal controllore" in x and "parole che la norma" in x for x in s["lacune"])
     assert s["stato_verifica"] == "lacune"
 

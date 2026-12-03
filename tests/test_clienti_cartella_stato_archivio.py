@@ -2169,3 +2169,232 @@ def test_lex_confronta_file_dello_storico_e_verifica_impronte(tmp_path, monkeypa
         assert sha256(attuale).hexdigest() in str(confronto)
         (tmp_path / "precedente.txt").write_bytes(b"contenuto cambiato")
         assert "non coincide con l’impronta" in versioni_documento_http_payload(azione)["answer"]
+
+
+def test_lex_panoramica_rispetta_permessi_e_fonti_degradate_nelle_schede(monkeypatch):
+    from flask import Flask, g
+
+    from lex.http_panoramica import panoramica_http_payload
+
+    quadro = {
+        "status": "ok",
+        "incomplete_registry": {"percent": 75, "totalMissing": 6, "items": [
+            {"label": "Clienti", "count": 2}, {"label": "Soggetti", "count": 4},
+        ]},
+        "economic": [
+            {"label": "Fatturato mese", "value": "€ 120", "note": "Emissioni confermate"},
+            {"label": "Ore lavorate", "value": "5 h"},
+        ],
+        "deadline_distribution": [
+            {"label": "Urgenti", "count": 2, "percent": 25},
+            {"label": "Ordinarie", "count": 6, "percent": 75},
+        ],
+    }
+    chiamate = []
+
+    def carica(**opzioni):
+        chiamate.append(opzioni)
+        return quadro, {}
+
+    monkeypatch.setattr("web.blueprints.api_v1_react.dashboard_payload_for_request", carica)
+    anagrafiche = "Mostra le anagrafiche da completare in Panoramica"
+    economia = "Mostra il riepilogo economico della Panoramica"
+    scadenze = "Mostra la distribuzione delle scadenze in Panoramica"
+
+    def valori(scheda):
+        return {campo["label"]: campo["value"] for campo in scheda["fields"]}
+
+    with Flask(__name__).test_request_context():
+        permessi = {"agenda.leggi", "scadenziario.leggi", "fascicoli.leggi", "fatturazione.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=permessi.__contains__)
+        assert "non consente di consultare" in panoramica_http_payload(anagrafiche)["answer"]
+        assert "accesso ai dati dell’intero studio" in panoramica_http_payload(economia)["answer"]
+        assert "scadenze di tutto lo studio" in panoramica_http_payload(scadenze)["answer"]
+        assert chiamate == []
+
+        permessi.add("clienti.leggi")
+        scheda = panoramica_http_payload(anagrafiche)["lex_unified_chat"]["renderer_blocks"][0]
+        assert valori(scheda) == {"Completate": "75%", "Da completare": "6", "Clienti": "2", "Soggetti": "4"}
+        quadro["degraded_sources"] = ["Soggetti", "Timesheet", "Scadenziario"]
+        parziale = panoramica_http_payload(anagrafiche)
+        assert "riepilogo delle anagrafiche è parziale" in parziale["answer"]
+        assert valori(parziale["lex_unified_chat"]["renderer_blocks"][0]) == {
+            "Clienti": "2", "Soggetti": "Dato non disponibile",
+        }
+        schede = panoramica_http_payload(economia)["lex_unified_chat"]["renderer_blocks"]
+        assert [(b["title"], valori(b)) for b in schede] == [
+            ("Fatturato mese", {"Valore": "€ 120", "Dettaglio": "Emissioni confermate"}),
+            ("Ore lavorate", {"Valore": "Dato non disponibile"}),
+        ]
+        assert "temporaneamente indisponibile" in panoramica_http_payload(scadenze)["answer"]
+        quadro["degraded_sources"] = []
+        distribuzione = panoramica_http_payload(scadenze)
+        assert "Scadenze aperte in Panoramica: 8" in distribuzione["answer"]
+        assert valori(distribuzione["lex_unified_chat"]["renderer_blocks"][0]) == {"Urgenti": "25%", "Ordinarie": "75%"}
+        assert all(opzioni == {"refresh": True, "allow_stale": False} for opzioni in chiamate)
+
+
+def test_lex_panoramica_riscontra_le_voci_sui_registri_prima_di_mostrarle(monkeypatch):
+    from flask import Flask, g
+
+    from lex.http_panoramica import panoramica_http_payload
+
+    registri = {
+        "scadenza": SimpleNamespace(id_cliente="C1", id_fascicolo="F1"),
+        "riservata": SimpleNamespace(id_cliente="C2", id_fascicolo="F2"),
+    }
+    fascicoli = {"F1": SimpleNamespace(id_cliente="C1"), "F2": SimpleNamespace(id_cliente="C2")}
+    monkeypatch.setattr("web.helpers.get_scadenziario", lambda: registri)
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: fascicoli)
+    monkeypatch.setattr("web.services.clienti_visibilita.clienti_condivisi_con_utente", lambda: {"C1"})
+    monkeypatch.setattr("web.services.storico_messaggi.leggi_storico_messaggi_visibili",
+                        lambda: [SimpleNamespace(id="M1")])
+    quadro = {
+        "status": "ok",
+        "worklist": [
+            {"id": "in-lavorazione", "title": "Scadenza visibile", "href": "/scadenziario/scadenza"},
+            {"id": "riservata", "title": "Scadenza riservata", "href": "/scadenziario/riservata"},
+            {"id": "arretrata", "title": "Riga rimossa", "href": "/scadenziario/inesistente"},
+            {"id": "action-studio", "title": "Riepilogo scadenziario", "href": "/scadenziario"},
+            {"id": "sconosciuta", "title": "Riga non prevista", "href": "/registro/altro"},
+        ],
+        "client_messages": [
+            {"id": "m1", "title": "Messaggio visibile", "href": "/messaggi/M1"},
+            {"id": "m2", "title": "Messaggio riservato", "href": "/messaggi/M2"},
+        ],
+        "lex_suggestions": [
+            "Verifica le azioni urgenti prima di aggiornare agenda e fascicoli.",
+            "Completa le anagrafiche mancanti per evitare blocchi in preventivi, incarichi e atti.",
+            "Genera o firma i conferimenti incarico collegati ai preventivi pronti.",
+        ],
+        "degraded_sources": ["Agenda"],
+    }
+    monkeypatch.setattr("web.blueprints.api_v1_react.dashboard_payload_for_request", lambda **_: (quadro, {}))
+
+    with Flask(__name__).test_request_context():
+        permessi = {"fascicoli.leggi", "scadenziario.leggi", "scadenziario.scrivi", "messaggi.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=permessi.__contains__)
+        coda = "Mostra cosa lavorare adesso in Panoramica"
+        risultato = panoramica_http_payload(coda)
+        assert [b["title"] for b in risultato["lex_unified_chat"]["renderer_blocks"] if b["type"] == "client_card"] == [
+            "Scadenza visibile",
+        ]
+        assert "temporaneamente indisponibili" in risultato["answer"]
+        dettaglio = panoramica_http_payload("Mostra la voce della Panoramica ID in-lavorazione")
+        assert dettaglio["lex_unified_chat"]["renderer_blocks"][1]["items"] == [
+            {"label": "Completa la scadenza", "prompt": "Completa la scadenza id scadenza"},
+        ]
+        assert "Nessuna voce verificabile" in panoramica_http_payload("Mostra la voce della Panoramica ID riservata")["answer"]
+
+        messaggio = panoramica_http_payload("Mostra i messaggi dei clienti in Panoramica ID m1")
+        schede = messaggio["lex_unified_chat"]["renderer_blocks"]
+        assert schede[0]["url"] == "/messaggi/M1"
+        assert schede[1]["items"][0]["prompt"] == "Leggi il messaggio dello storico id M1"
+        assert "Nessuna voce verificabile" in panoramica_http_payload(
+            "Mostra i messaggi dei clienti in Panoramica ID m2"
+        )["answer"]
+
+        suggerimenti = "Mostra i suggerimenti Lex in Panoramica"
+        assert "richiedono accesso alle anagrafiche" in panoramica_http_payload(suggerimenti)["answer"]
+        permessi.add("clienti.leggi")
+        estesa = panoramica_http_payload(coda)
+        assert "Riepilogo scadenziario" in str(estesa["lex_unified_chat"]["renderer_blocks"])
+        elenco = panoramica_http_payload(suggerimenti)
+        assert [x["prompt"] for x in elenco["lex_unified_chat"]["renderer_blocks"][0]["items"]] == [
+            "Mostra le anagrafiche da completare in Panoramica",
+        ]
+        permessi.update({"agenda.leggi", "fatturazione.leggi"})
+        assert len(panoramica_http_payload(suggerimenti)["lex_unified_chat"]["renderer_blocks"][0]["items"]) == 3
+
+
+def test_lex_panoramica_collega_presidio_conferimento_e_incasso_alla_voce_corretta(monkeypatch):
+    from flask import Flask, g
+
+    from lex.http_panoramica import panoramica_http_payload
+    from pct.fatturazione import StatoParcella
+
+    quadro = {
+        "status": "ok",
+        "notification_presidia": [
+            {"id": "presidio-N1", "title": "Notifica visibile",
+             "href": "/notifiche-legali?section=presidi&coda=da-lavorare&presidio=N1"},
+            {"id": "presidio-N0", "title": "Presidio non più disponibile",
+             "href": "/notifiche-legali?section=presidi&coda=da-lavorare&presidio=N0"},
+        ],
+        "missing_engagements": [
+            {"id": "conferimento-V1", "title": "Preventivo da completare", "href": "/preventivi?preventivo=V1"},
+        ],
+        "billing_work": [
+            {"id": "parcella-P1", "title": "Parcella da riscuotere",
+             "href": "/incassi-pagamenti?id_parcella=P1#registra-incasso"},
+            {"id": "parcella-P2", "title": "Parcella già saldata",
+             "href": "/incassi-pagamenti?id_parcella=P2#registra-incasso"},
+        ],
+    }
+    fascicolo = SimpleNamespace(id="F1", id_cliente="C1")
+    preventivo = SimpleNamespace(id_fascicolo="F1", id_cliente="C1")
+    parcelle = {
+        "P1": SimpleNamespace(id_fascicolo="F1", id_cliente="C1", stato=StatoParcella.EMESSA),
+        "P2": SimpleNamespace(id_fascicolo="F1", id_cliente="C1", stato=StatoParcella.PAGATA),
+    }
+    monkeypatch.setattr("web.blueprints.api_v1_react.dashboard_payload_for_request", lambda **_: (quadro, {}))
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: {"F1": fascicolo})
+    monkeypatch.setattr("web.helpers.get_preventivi_readonly", lambda: SimpleNamespace(get_preventivo={"V1": preventivo}.get))
+    monkeypatch.setattr("web.helpers.get_fatturazione", lambda: parcelle)
+    abilitato = False
+    monkeypatch.setattr("web.services.notification_presidia_runtime.legal_notification_presidia_rollout",
+                        lambda **_: {"enabled": abilitato})
+    registro_notifiche = {"N1": {"fascicolo_id": "F1"}}
+    monkeypatch.setattr("web.services.notification_presidia_runtime.build_notification_presidio_repository",
+                        lambda **_: SimpleNamespace(get_presidio=registro_notifiche.__getitem__))
+
+    with Flask(__name__).test_request_context():
+        permessi = {"messaggi.leggi", "clienti.leggi", "fatturazione.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=permessi.__contains__)
+        presidi = "Mostra i presìdi di notifica in Panoramica"
+        assert "non consente di consultare i presìdi" in panoramica_http_payload(presidi)["answer"]
+        permessi.add("fascicoli.leggi")
+        assert "registro dei presìdi di notifica non è disponibile" in panoramica_http_payload(presidi)["answer"]
+        abilitato = True
+        notifica = panoramica_http_payload(presidi + " ID presidio-N1")
+        azione = notifica["lex_unified_chat"]["renderer_blocks"][1]["items"][0]
+        assert azione["prompt"].casefold() == "mostra il presidio id n1 del fascicolo id f1"
+        assert "Nessuna voce verificabile" in panoramica_http_payload(presidi + " ID presidio-N0")["answer"]
+
+        domanda = "Mostra i conferimenti mancanti in Panoramica ID conferimento-V1"
+        prima = panoramica_http_payload(domanda)
+        assert [a["label"] for a in prima["lex_unified_chat"]["renderer_blocks"][1]["items"]] == ["Leggi il preventivo"]
+        permessi.add("fatturazione.scrivi")
+        dopo = panoramica_http_payload(domanda)
+        assert dopo["lex_unified_chat"]["renderer_blocks"][1]["items"][1]["prompt"] == "Prepara il conferimento dal preventivo id V1"
+
+        incassi = panoramica_http_payload("Mostra gli incassi da seguire in Panoramica")
+        assert [r["title"] for r in incassi["lex_unified_chat"]["renderer_blocks"] if r["type"] == "client_card"] == [
+            "Parcella da riscuotere",
+        ]
+        dettaglio = panoramica_http_payload("Mostra gli incassi da seguire in Panoramica ID parcella-P1")
+        assert dettaglio["lex_unified_chat"]["renderer_blocks"][1]["items"][0]["prompt"] == "Mostra gli incassi della parcella id P1"
+
+
+def test_lex_panoramica_segnala_le_fonti_non_leggibili_senza_restituire_dati(monkeypatch):
+    from flask import Flask, g
+
+    from lex.http_panoramica import panoramica_http_payload
+
+    def indisponibile(**_):
+        raise LookupError("Archivio del collaudo non disponibile")
+
+    monkeypatch.setattr("web.blueprints.api_v1_react.dashboard_payload_for_request", indisponibile)
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
+        for domanda, messaggio in [
+            ("Mostra la panoramica", "non ha restituito i suoi indicatori"),
+            ("Mostra i suggerimenti in Panoramica", "temporaneamente indisponibili"),
+            ("Mostra le anagrafiche da completare in Panoramica", "temporaneamente indisponibile"),
+            ("Mostra il riepilogo economico in Panoramica", "temporaneamente indisponibile"),
+            ("Mostra la distribuzione delle scadenze in Panoramica", "temporaneamente indisponibile"),
+            ("Mostra cosa lavorare adesso in Panoramica", "temporaneamente indisponibile"),
+        ]:
+            risultato = panoramica_http_payload(domanda)
+            assert messaggio in risultato["answer"]
+            assert all(b["type"] == "actions" for b in risultato.get("lex_unified_chat", {}).get("renderer_blocks", []))

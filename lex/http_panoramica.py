@@ -55,7 +55,7 @@ _SCHEDE = {
     "fascicoli prioritari": ("high_priority_matters", "Fascicoli prioritari", "fascicoli.leggi"),
 }
 _SCHEDA = re.compile(
-    r"\s*(?:mostra(?:mi)?|elenca|leggi|consulta)\s+(?:la scheda\s+)?(?P<scheda>"
+    r"\s*(?:mostra(?:mi)?|elenca|leggi|consulta)\s+(?:(?:la scheda|il|i|gli|la|le)\s+)?(?P<scheda>"
     + "|".join(map(re.escape, _SCHEDE))
     + r")\s+(?:della|in)\s+panoramica(?:\s+id\s+(?P<id>[\w-]+))?\s*[.!?]?\s*$", re.I,
 )

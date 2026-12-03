@@ -4977,3 +4977,70 @@ def test_lex_conferma_solo_il_collegamento_di_pagamento_esatto_e_ancora_atteso(t
         contenuto = csv.get_data(as_text=True)
         assert primo.descrizione in contenuto and secondo.descrizione not in contenuto
         assert primo.token not in contenuto
+
+
+def test_lex_procedimenti_distingue_annotazioni_fascicoli_e_uffici(tmp_path):
+    from pct.clienti import GestioneClienti, TipoCliente
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    clienti = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db)
+    cliente, = clienti.tutti()
+    altro = clienti.nuovo(TipoCliente.PERSONA_FISICA, nome="Piero", cognome="Collaudo")
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        oggetto = f"cliente ID {cliente.id}"
+        elenco = f"Mostra i procedimenti del {oggetto}"
+        comando = f"Aggiungi un procedimento per il {oggetto}; RG 0023/2026"
+        assert "Nessun procedimento visibile" in lex(elenco)["answer"]
+        assert "Indica una sola scheda" in lex("Mostra i procedimenti del cliente Inesistente")["answer"]
+        assert "separati da un punto e virgola" in lex(f"Aggiungi un procedimento per il {oggetto}")["answer"]
+        assert "data di apertura valida" in lex(comando + " presso il Tribunale di Palmi; data apertura 2026-02-31")["answer"]
+        assert "denominazione completa" in lex(comando + " presso Palmi")["answer"]
+
+        studio_nativo = client.post(f"/clienti/{cliente.id}/procedimento", data={
+            "numero_rg": "23", "anno": "2026", "tribunale": "Tribunale di Palmi",
+            "data_apertura": "2026-02-21", "descrizione": "Annotazione da gestionale",
+        })
+        assert studio_nativo.status_code == 302
+        pratica = fascicoli.nuovo("Fascicolo collegato di Palmi", TipoFascicolo.CIVILE, id_cliente=cliente.id,
+                                  numero_rg="23", anno_rg=2026, tribunale="Tribunale di Palmi")
+        sfondo = fascicoli.nuovo("Fascicolo di altro cliente", TipoFascicolo.CIVILE, id_cliente=altro.id,
+                                 numero_rg="23", anno_rg=2026, tribunale="Tribunale di Palmi")
+
+        def prepara(ufficio):
+            proposta = lex(comando + f" presso il {ufficio}; data apertura 2026-05-30; descrizione Nuova annotazione")
+            scheda, = proposta["lex_unified_chat"]["renderer_blocks"]
+            return scheda["actions"][0]["prompt"]
+
+        assert "già annotato" in lex(comando + " presso il Tribunale di Palmi")["answer"]
+        vecchia = prepara("Tribunale di Milano")
+        cliente_corrente = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db)
+        cliente_corrente.aggiorna(cliente.id, note="Nuova revisione della scheda")
+        assert "scheda cliente è cambiata" in lex(vecchia)["answer"]
+
+        conferma = prepara("Tribunale di Milano")
+        assert "Tribunale di Milano" not in repr(lex(elenco))
+        assert "annotato nella scheda" in lex(conferma)["answer"]
+        assert "non è più valida" in lex(conferma)["answer"]
+        blocchi = lex(elenco)["lex_unified_chat"]["renderer_blocks"]
+        assert {voce["subtitle"] for voce in blocchi} == {"Annotazione nella scheda cliente", "Fascicolo collegato"}
+        assert pratica.id in repr(blocchi) and sfondo.id not in repr(blocchi)
+        assert {"value": "Tribunale di Milano", "label": "Ufficio giudiziario"} in [
+            campo for voce in blocchi if voce["subtitle"] == "Annotazione nella scheda cliente" for campo in voce["fields"]
+        ]
+        aggiornato = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).get(cliente.id)
+        assert [(voce.numero_rg, voce.tribunale) for voce in aggiornato.procedimenti] == [
+            ("23", "Tribunale di Palmi"), ("23", "Tribunale di Milano"),
+        ]

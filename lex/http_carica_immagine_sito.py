@@ -22,7 +22,8 @@ _RICHIESTA = re.compile(
     r"(?: con testo alternativo (?P<alt>" + _VIRGOLETTE + r"))?[.!?]?", re.I,
 )
 _CONFERMA = re.compile(r"conferma caricamento immagine sito ([a-f0-9]{24}) ([a-f0-9]{32})", re.I)
-_FORMATI = {".png": "PNG", ".jpg": "JPEG", ".webp": "WEBP", ".ico": "ICO"}
+_FORMATI = {".png": "PNG", ".jpg": "JPEG", ".jpeg": "JPEG", ".webp": "WEBP", ".ico": "ICO"}
+_FORMATI_PIL = tuple(dict.fromkeys(_FORMATI.values()))
 
 
 def carica_immagine_sito_http_payload(question: str, allegati: list, file_originale: object) -> dict | None:
@@ -72,7 +73,7 @@ def carica_immagine_sito_http_payload(question: str, allegati: list, file_origin
                 if not contenuto or len(contenuto) > limite or sha256(contenuto).hexdigest() != dati["impronta"]:
                     return risposta("L’originale non coincide con l’immagine proposta o supera il limite.")
                 try:
-                    with Image.open(io.BytesIO(contenuto), formats=tuple(_FORMATI.values())) as immagine:
+                    with Image.open(io.BytesIO(contenuto), formats=_FORMATI_PIL) as immagine:
                         if immagine.format != dati["formato"]:
                             return risposta("Il contenuto dell’immagine non corrisponde all’estensione del file.")
                         immagine.verify()
@@ -101,7 +102,7 @@ def carica_immagine_sito_http_payload(question: str, allegati: list, file_origin
             if estensione in _FORMATI and (not nome or nome == filename.casefold()):
                 candidati.append((voce, filename, estensione))
         if len(candidati) != 1:
-            return risposta("Allega un solo PNG, JPG, WebP o ICO, oppure indica tra virgolette il nome esatto dell’immagine.")
+            return risposta("Allega un solo PNG, JPEG, WebP o ICO, oppure indica tra virgolette il nome esatto dell’immagine.")
         voce, filename, estensione = candidati[0]
         allegato = str(voce.get("id") or "").casefold()
         impronta = str(voce.get("archive_sha256") or "").casefold()

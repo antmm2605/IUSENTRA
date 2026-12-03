@@ -594,3 +594,99 @@ def test_lex_genera_e_rilegge_lavorazione_redazionale_con_note_interne(tmp_path,
         assert {"label": "Note interne", "value": "Nota di collaudo privata"} in scheda["fields"]
         assert {"label": "Destinatari", "value": "Famiglie"} in scheda["fields"]
         assert "non è più disponibile" in chiedi(conferma)["answer"]
+
+
+def test_lex_carica_nella_libreria_sito_solo_l_immagine_originale_confermata(tmp_path):
+    import base64
+    import io
+    import json
+    from hashlib import sha256
+
+    from flask import g
+    from PIL import Image
+
+    from tests.test_lex_assistente_context_real_requests import _login, _seed_studio_con_moscato
+    from web.services.studio_site_runtime import ensure_current_studio_site
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    app.config.update(SITE_STUDIO_DB=str(tmp_path / "sito-collaudo.db"), SITE_STUDIO_ASSETS_DIR=str(tmp_path / "immagini-collaudo"))
+    with app.test_request_context():
+        g.tenant = studio
+        g.utente_corrente = admin
+        ensure_current_studio_site()
+
+    buffer = io.BytesIO()
+    Image.new("RGB", (24, 24), color=(60, 120, 180)).save(buffer, format="PNG")
+    originale = buffer.getvalue()
+    allegato = {"id": "a" * 32, "name": "collaudo.png", "archive_sha256": sha256(originale).hexdigest()}
+    comando = 'Carica l’immagine allegata "collaudo.png" nel sito dello studio'
+    allegati = [allegato]
+    alt = "Quadrato blu di collaudo"
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(testo, *, file=None, attachments=None):
+            risposta = client.post("/api/assistente/chat", json={
+                "messages": [{"role": "user", "content": testo}],
+                "archive_attachments": attachments if attachments is not None else allegati,
+                "archive_file": base64.b64encode(file).decode("ascii") if isinstance(file, bytes) else file,
+            })
+            assert risposta.status_code == 200
+            evento = next(riga for riga in risposta.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(evento[6:])["payload"]
+
+        def libreria():
+            return client.get("/sito-studio/api/assets").get_json()["assets"]
+
+        assert "testo alternativo" in chat(comando)["answer"]
+        comando += f' con testo alternativo "{alt}"'
+        assert "Allega un solo" in chat(comando, attachments=[])["answer"]
+        assert "originale non è disponibile" in chat(comando, attachments=[{**allegato, "archive_sha256": ""}])["answer"]
+        nome_non_valido = comando.replace('"collaudo.png"', '"../collaudo.png"')
+        assert "nome del file allegato non è valido" in chat(
+            nome_non_valido, attachments=[{**allegato, "name": "../collaudo.png"}],
+        )["answer"]
+        malformata = b"Contenuto che non e una immagine"
+        proposta_malformata = chat(comando, attachments=[{**allegato, "archive_sha256": sha256(malformata).hexdigest()}])
+        conferma_malformata = proposta_malformata["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert "non è un’immagine raster leggibile" in chat(conferma_malformata, file=malformata)["answer"]
+
+        proposta = chat(comando)
+        scheda, = proposta["lex_unified_chat"]["renderer_blocks"]
+        conferma = scheda["actions"][0]["prompt"]
+        assert not libreria()
+        assert "non è valida per la sessione" in chat(conferma.replace("a" * 32, "b" * 32), file=originale)["answer"]
+        assert "originale non è disponibile" in chat(conferma)["answer"]
+        assert "originale non è leggibile" in chat(conferma, file="@@@")["answer"]
+        assert "non coincide" in chat(conferma, file=originale + b"manomesso")["answer"]
+        assert not libreria()
+
+        caricata = chat(conferma, file=originale)
+        assert "Immagine caricata" in caricata["answer"]
+        asset, = libreria()
+        assert asset["alt_text"] == alt
+        azione, = caricata["lex_unified_chat"]["renderer_blocks"][0]["actions"]
+        download = client.get(azione["href"])
+        assert download.status_code == 200 and download.mimetype == "image/png"
+        assert download.data == originale
+        assert "non è più disponibile" in chat(conferma, file=originale)["answer"]
+        assert len(libreria()) == 1
+
+        jpeg = io.BytesIO()
+        Image.new("RGB", (18, 18), color=(150, 100, 50)).save(jpeg, format="JPEG")
+        dati_jpeg = jpeg.getvalue()
+        comando_jpeg = comando.replace("collaudo.png", "collaudo.jpeg")
+        come_jpeg = {**allegato, "name": "collaudo.jpeg"}
+        proposta_errata = chat(comando_jpeg, attachments=[come_jpeg])
+        conferma_errata = proposta_errata["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert "non corrisponde all’estensione" in chat(conferma_errata, file=originale)["answer"]
+
+        proposta_jpeg = chat(comando_jpeg, attachments=[{**come_jpeg, "archive_sha256": sha256(dati_jpeg).hexdigest()}])
+        conferma_jpeg = proposta_jpeg["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        caricata_jpeg = chat(conferma_jpeg, file=dati_jpeg)
+        azione_jpeg, = caricata_jpeg["lex_unified_chat"]["renderer_blocks"][0]["actions"]
+        download_jpeg = client.get(azione_jpeg["href"])
+        assert download_jpeg.status_code == 200 and download_jpeg.mimetype == "image/jpeg"
+        assert download_jpeg.data == dati_jpeg
+        assert len(libreria()) == 2

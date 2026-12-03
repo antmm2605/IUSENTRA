@@ -230,3 +230,134 @@ def test_lex_scadenziario_sql_conferme_tenant_revisione_e_operazioni(tmp_path, m
             assert gestore().get(collegata.id) is not None
     finally:
         db.chiudi()
+
+
+def test_lex_crea_e_calcola_scadenze_con_motore_nativo(tmp_path, monkeypatch):
+    from flask import session
+
+    from lex.http_crea_scadenza import calcola_scadenza_http_payload, crea_scadenza_http_payload
+    from pct.scadenziario import GestioneScadenziario
+    from pct.storage import StudioDB
+
+    app = Flask(__name__)
+    app.secret_key = "solo-collaudo"
+    audit, sync = Mock(), Mock()
+    fascicolo = SimpleNamespace(
+        id="origine", titolo="Origine", id_cliente="", rg_completo="11/2026",
+        tribunale="Tribunale di prova", codice_ufficio_portale="", materia="Civile",
+    )
+    responsabile = SimpleNamespace(id="ada", nome_completo="Ada Rossi", username="ada", attivo=True)
+    fascicoli = SimpleNamespace(get={fascicolo.id: fascicolo}.get, tutti=lambda **_: [fascicolo])
+    db = StudioDB(str(tmp_path / "studio.db"))
+
+    def gestore():
+        return GestioneScadenziario(str(tmp_path / "scadenze.json"), studio_db=db)
+
+    app.extensions["core_runtime"] = {"audit": audit, "sync_pubblica": sync, "judicial_offices": lambda: []}
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "registro.json")
+    monkeypatch.setattr("web.helpers.get_scadenziario", gestore)
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: fascicoli)
+    monkeypatch.setattr("web.helpers.get_utenti", lambda: {responsabile.id: responsabile})
+    register_scadenziario_routes(
+        app, get_agenda=Mock(), get_scadenziario=gestore,
+        get_fascicoli=lambda: fascicoli, get_utenti=Mock(), get_config_studio=Mock(),
+        _studio_patron_rule_from_config=lambda: None, _resolve_judicial_office_by_code=lambda _: {},
+        audit=audit, sync_pubblica=sync,
+    )
+
+    def crea(domanda):
+        return crea_scadenza_http_payload(domanda)
+
+    def campi(payload):
+        return {riga["label"]: riga["value"] for riga in payload["lex_unified_chat"]["renderer_blocks"][0]["fields"]}
+
+    def conferma(payload):
+        azione = payload["lex_unified_chat"]["renderer_blocks"][1]["items"][0]
+        assert azione["requires_confirmation"]
+        return azione["prompt"]
+
+    try:
+        with app.test_request_context():
+            permessi = {"scadenziario.leggi", "scadenziario.scrivi", "fascicoli.leggi"}
+            g.utente_corrente = SimpleNamespace(id="operatore", ha_permesso=permessi.__contains__)
+            session["tenant_slug"] = "studio-prova"
+            comando = (
+                "Crea una scadenza “Verifica documenti” per il 20/01/2027; fascicolo id origine; "
+                "responsabile id ada; descrizione Controllare allegati; nota Test"
+            )
+            bozza = crea(comando)
+            assert campi(bozza)["R.G."] == "11/2026"
+            assert campi(bozza)["Responsabile"] == "Ada Rossi"
+            assert gestore().tutte() == []
+            primo = conferma(bozza)
+            responsabile.attivo = False
+            assert "responsabile è cambiato" in crea(primo)["answer"]
+            responsabile.attivo = True
+
+            secondo = conferma(crea(comando))
+            fascicolo.rg_completo = "12/2026"
+            assert "fascicolo è cambiato" in crea(secondo)["answer"]
+            terzo = conferma(crea(comando))
+            session["tenant_slug"] = "studio-diverso"
+            assert "non è più valida" in crea(terzo)["answer"]
+            session["tenant_slug"] = "studio-prova"
+            assert "Scadenza creata" in crea(terzo)["answer"]
+            assert "non è più valida" in crea(terzo)["answer"]
+            [record] = gestore().tutte()
+            assert (record.data_scadenza, record.id_fascicolo, record.id_utente_responsabile, record.note) == (
+                "2027-01-20", fascicolo.id, responsabile.id, "Test",
+            )
+
+            for richiesta, messaggio in [
+                ("Crea una scadenza incompleta", "titolo tra virgolette"),
+                ("Crea una scadenza “X” il 2027-01-01", "titolo da 4"),
+                ("Crea una scadenza “Test data” il 31/02/2027", "data valida"),
+                ("Crea una scadenza “Test data” il 2027-02-01 10:30", "evento origine"),
+                ("Crea una scadenza “Test tipo” il 2027-02-01; tipo inesistente", "tipo indicato"),
+                ("Crea una scadenza “Test note” il 2027-02-01; nota Uno; nota Due", "una sola volta"),
+                ("Crea una scadenza “Test calcolo” dal 2027-02-01", "un solo preset o profilo"),
+                ("Crea una scadenza “Test calcolo” dal 2027-02-01; profilo ignoto", "codice esatto"),
+                ("Crea una scadenza “Test calcolo” dal 2027-02-01; profilo TERM_30_DAYS; anticipo operativo -1", "numero intero"),
+            ]:
+                assert messaggio in crea(richiesta)["answer"]
+
+            calcolo = "Calcola il termine dal 2027-01-20T10:00; profilo TERM_30_DAYS; anticipo operativo 2"
+            anteprima = campi(calcola_scadenza_http_payload(calcolo))
+            assert anteprima["Termine calcolato"].startswith("2027-02-19")
+            assert anteprima["Termine operativo"].startswith("2027-02-17")
+            assert "TERM_30_DAYS" in campi(calcola_scadenza_http_payload("Mostra i profili dei termini"))
+            semplice = calcola_scadenza_http_payload(
+                "Calcola il termine dal 2027-01-20; giorni 5; computo lavorativi; sospensione feriale no"
+            )
+            assert campi(semplice)["Termine calcolato"] == "2027-01-27"
+            assert crea("Apri l’agenda") is None
+            assert calcola_scadenza_http_payload("Apri l’agenda") is None
+            for richiesta, messaggio in [
+                ("Calcola il termine dal 2027-13-20", "data valida"),
+                ("Calcola il termine dal 2027-01-20; giorni 5; giorni 6", "una sola volta"),
+                ("Calcola il termine dal 2027-01-20; giorni 0", "durata positiva"),
+                ("Calcola il termine dal 2027-01-20; giorni 5; computo ignoto", "continui, lavorativi e liberi"),
+                ("Calcola il termine dal 2027-01-20; giorni 5; fascicolo id origine", "Per il calcolo semplice"),
+                ("Calcola il termine dal 2027-01-20; profilo TERM_30_DAYS; fascicolo id ignoto", "un solo fascicolo"),
+            ]:
+                assert messaggio in calcola_scadenza_http_payload(richiesta)["answer"]
+            assert campi(calcola_scadenza_http_payload(calcolo + "; fascicolo id origine"))["R.G."] == "12/2026"
+
+
+            bozza = crea(
+                "Crea una scadenza “Termine di prova” dal 2027-01-20T10:00; profilo TERM_30_DAYS; anticipo operativo 2"
+            )
+            assert campi(bozza)["Termine calcolato"] == anteprima["Termine calcolato"]
+            assert len(gestore().tutte()) == 1
+            assert "Scadenza creata" in crea(conferma(bozza))["answer"]
+            calcolata = next(voce for voce in gestore().tutte() if voce.titolo == "Termine di prova")
+            assert calcolata.legal_due_at == anteprima["Termine calcolato"]
+            assert calcolata.operational_due_at == anteprima["Termine operativo"]
+
+            permessi.remove("scadenziario.scrivi")
+            assert "non consente di creare" in crea(comando)["answer"]
+            permessi.remove("scadenziario.leggi")
+            assert "non consente di consultare" in calcola_scadenza_http_payload(calcolo)["answer"]
+        assert audit.call_count == sync.call_count == 2
+    finally:
+        db.chiudi()

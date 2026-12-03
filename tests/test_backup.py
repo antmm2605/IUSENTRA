@@ -325,3 +325,121 @@ def test_ricostruzione_incrementale_usa_base_compatibile_e_delta(tmp_path, dati)
     with pytest.raises(ValueError, match="Integrità"):
         gb.ripristina(delta.id, str(rifiutata), includi_base=True)
     assert not rifiutata.exists()
+
+
+def test_lex_backup_reale_conferme_verifica_e_ripristino_isolato(gb, tmp_path, monkeypatch):
+    from types import SimpleNamespace
+    from unittest.mock import Mock
+
+    from flask import Flask, g, session
+
+    from lex.http_backup import (
+        backup_http_payload, crea_backup_http_payload, elimina_backup_http_payload, ripristina_backup_http_payload,
+    )
+    from web.services.react_backup_bridge import cartella_ripristini
+
+    app = Flask(__name__)
+    app.secret_key = "solo-collaudo"
+    app.extensions["core_runtime"] = {"get_backup": lambda: gb}
+    audit = Mock()
+    monkeypatch.setattr("web.helpers.get_utenti", lambda: audit)
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "registro.json")
+    app.config["IUSENTRA_DISABLE_BACKUP_JOBS"] = "0"
+
+    def blocchi(payload):
+        return payload["lex_unified_chat"]["renderer_blocks"]
+
+    def conferma(payload):
+        azione = blocchi(payload)[0]["actions"][0]
+        assert azione["requires_confirmation"]
+        return azione["prompt"]
+
+    with app.test_request_context():
+        permessi = {"backup.leggi", "backup.esegui"}
+        g.utente_corrente = SimpleNamespace(id="operatore", username="prova", ha_permesso=permessi.__contains__)
+        session["tenant_slug"] = "studio-prova"
+        assert "Nessuna copia" in backup_http_payload("Elenca i backup")["answer"]
+        assert "Nessuna esecuzione pianificata" in backup_http_payload("Mostra l’ultimo backup automatico")["answer"]
+        assert blocchi(backup_http_payload("Mostra la programmazione dei backup"))[0]["title"] == "Programmazione backup"
+        assert blocchi(backup_http_payload("Mostra lo stato dei backup"))[0]["title"] == "Stato dell’archivio backup"
+        assert "componente disponibile" in crea_backup_http_payload("Crea un backup per inesistente")["answer"]
+        assert "senza markup" in crea_backup_http_payload('Crea un backup per agenda con nota "<rifiuta>"')["answer"]
+
+        crea = conferma(crea_backup_http_payload("Crea un backup completo per agenda e clienti con nota “Collaudo”"))
+        assert gb.tutti() == []
+        session["tenant_slug"] = "studio-diverso"
+        assert "non è più valida" in crea_backup_http_payload(crea)["answer"]
+        session["tenant_slug"] = "studio-prova"
+        assert blocchi(crea_backup_http_payload(crea))[0]["title"].endswith(".zip")
+        [base] = gb.tutti()
+        assert base.stato is StatoBackup.OK
+        assert set(base.componenti) == {"agenda", "clienti"}
+        assert base.nota == "Collaudo"
+        assert "non è più valida" in crea_backup_http_payload(crea)["answer"]
+
+        base_id = f"backup id {base.id}"
+        assert blocchi(backup_http_payload("Elenca i backup tipo completo stato completato"))[0]["title"] == Path(base.percorso_file).name
+        assert "contiene 1 pagine" in backup_http_payload("Elenca i backup pagina 2")["answer"]
+        assert "Nessuna copia" in backup_http_payload("Elenca i backup stato fallito")["answer"]
+        assert blocchi(backup_http_payload(f"Scarica il {base_id}"))[0]["actions"][0]["href"].endswith(f"/{base.id}/scarica")
+        assert "Nessuna copia" in backup_http_payload("Scarica il backup id ignoto")["answer"]
+
+        verifica = conferma(backup_http_payload(f"Verifica l’integrità del {base_id}"))
+        permessi.remove("backup.esegui")
+        assert "non consente di verificare" in backup_http_payload(verifica)["answer"]
+        permessi.add("backup.esegui")
+        assert "backup integro" in backup_http_payload(verifica)["answer"]
+        assert "non è più valida" in backup_http_payload(verifica)["answer"]
+
+        agenda = tmp_path / "agenda.json"
+        agenda.write_text('{"appuntamenti": [{"titolo": "Modifica di prova"}]}', encoding="utf-8")
+        incrementale = gb.esegui_backup(tipo=TipoBackup.INCREMENTALE, componenti=["agenda"])
+        assert incrementale.backup_base_id == base.id
+        assert "base di un backup incrementale" in elimina_backup_http_payload(f"Elimina il {base_id}")["answer"]
+        assert "componenti registrati" in ripristina_backup_http_payload(
+            f"Ripristina il backup id {incrementale.id} per documenti"
+        )["answer"]
+        comando = f"Ricostruisci il backup id {incrementale.id} per agenda nella cartella collaudo"
+        bozza = ripristina_backup_http_payload(comando)
+        assert {"label": "ID copia completa di base", "value": base.id} in blocchi(bozza)[0]["fields"]
+        cartella = cartella_ripristini(gb) / "collaudo"
+        ripristina = conferma(bozza)
+        assert not cartella.exists()
+        assert "ripristino" in ripristina_backup_http_payload(ripristina)["answer"].casefold()
+        [copia] = list(cartella.rglob("agenda.json"))
+        assert copia.read_bytes() == agenda.read_bytes()
+        assert "non è più valida" in ripristina_backup_http_payload(ripristina)["answer"]
+
+        elimina = conferma(elimina_backup_http_payload(f"Elimina il backup id {incrementale.id}"))
+        assert Path(incrementale.percorso_file).is_file()
+        assert "eliminat" in elimina_backup_http_payload(elimina)["answer"]
+        assert not Path(incrementale.percorso_file).exists()
+        assert Path(base.percorso_file).exists()
+        assert audit.registra_evento.call_count == 4
+
+        assert all(handler("Apri l’agenda") is None for handler in (
+            backup_http_payload, crea_backup_http_payload, elimina_backup_http_payload, ripristina_backup_http_payload,
+        ))
+        pianificato = gb.esegui_backup(componenti=["clienti"], giorno_pianificato="2026-03-08")
+        ultimo = blocchi(backup_http_payload("Mostra l’ultimo backup automatico"))[0]
+        assert ultimo["title"] == Path(pianificato.percorso_file).name
+        assert {"label": "Giorno pianificato", "value": "2026-03-08"} in ultimo["fields"]
+
+        percorso = Path(pianificato.percorso_file)
+        controllo = conferma(backup_http_payload(f"Verifica il backup id {pianificato.id}"))
+        percorso.write_bytes(percorso.read_bytes() + b"anomalia di prova")
+        assert "è cambiata" in backup_http_payload(controllo)["answer"]
+        controllo = conferma(backup_http_payload(f"Verifica il backup id {pianificato.id}"))
+        assert "anomalia" in backup_http_payload(controllo)["answer"]
+        assert gb.get(pianificato.id).stato is StatoBackup.CORROTTO
+        assert "non risulta integra" in ripristina_backup_http_payload(f"Ripristina il backup id {pianificato.id}")["answer"]
+        assert "Nessuna copia" in ripristina_backup_http_payload("Ripristina il backup id ignoto")["answer"]
+        assert "Nessuna copia" in elimina_backup_http_payload("Elimina il backup id ignoto")["answer"]
+
+        app.config["IUSENTRA_DISABLE_BACKUP_JOBS"] = "1"
+        assert "disattivata" in crea_backup_http_payload("Crea un backup")["answer"]
+        permessi.clear()
+        assert "non consente" in backup_http_payload("Elenca i backup")["answer"]
+        assert "non consente" in crea_backup_http_payload("Crea un backup")["answer"]
+        assert "non consente" in ripristina_backup_http_payload(f"Ripristina il {base_id}")["answer"]
+        assert "non consente" in elimina_backup_http_payload(f"Elimina il {base_id}")["answer"]

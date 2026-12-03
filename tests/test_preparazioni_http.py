@@ -234,3 +234,63 @@ def test_lex_elenca_preparazioni_per_fascicolo_e_stato(http, monkeypatch):
     assert "un solo fascicolo visibile" in str(lex("Elenca le preparazioni d’udienza del fascicolo ID F2"))
     permissions.remove("fascicoli.leggi")
     assert "non consente" in str(lex("Elenca le preparazioni d’udienza"))
+
+
+def test_lex_avvia_la_preparazione_nativa_solo_per_l_udienza_confermata(http, monkeypatch):
+    from lex.http_avvia_udienza import avvia_udienza_http_payload
+    from pct.agenda import TipoAppuntamento
+    from pct.agenda_sql_writer import COLUMNS, row_values
+    from web import helpers
+
+    client, db, repo, item, permissions, manager = http
+    permissions.add("fascicoli.leggi")
+    get_cases = helpers.get_fascicoli
+
+    def cases():
+        fascicoli = get_cases()
+        fascicoli.tutti = lambda **kwargs: [fascicoli.get("F1")]
+        return fascicoli
+
+    monkeypatch.setattr(helpers, "get_fascicoli", cases)
+
+    def lex(domanda):
+        with client.application.test_request_context():
+            client.application.preprocess_request()
+            return avvia_udienza_http_payload(domanda)
+
+    def aggiungi(evento_id, orario):
+        evento = Appuntamento(id=evento_id, titolo="Seconda udienza controllata", tipo=TipoAppuntamento.UDIENZA,
+                              id_fascicolo="F1", data_ora=orario, durata_minuti=60, luogo="Aula controllata")
+        colonne = ",".join(COLUMNS)
+        segnaposti = ",".join("?" for _ in COLUMNS)
+        db.conn.execute(f"INSERT INTO appuntamenti ({colonne}) VALUES ({segnaposti})", row_values(evento))
+        db.conn.commit()
+
+    aggiungi("A2", "2026-10-10T09:00:00")
+    aggiungi("A3", "2026-10-10T10:00:00")
+    assert lex("Apri l’agenda") is None
+    assert "data e un’ora valide" in lex("Prepara l’udienza del 2026-10-10 26:00 del fascicolo ID F1")["answer"]
+    assert "Indica il fascicolo" in lex("Prepara l’udienza ID A2")["answer"]
+    assert "un solo fascicolo visibile" in lex("Prepara l’udienza ID A2 del fascicolo ID F2")["answer"]
+    assert "una sola udienza" in lex("Prepara l’udienza del 2026-10-10 del fascicolo ID F1")["answer"]
+    comando = "Prepara l’udienza del 2026-10-10 09:00 del fascicolo ID F1"
+    proposta = lex(comando)
+    campi = proposta["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+    assert {"label": "ID appuntamento", "value": "A2"} in campi
+    assert [preparazione.id for preparazione in manager.lista()] == [item["id"]]
+    conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+    permissions.remove("agenda.scrivi")
+    assert "non consente" in lex(conferma)["answer"]
+    assert [preparazione.id for preparazione in manager.lista()] == [item["id"]]
+    permissions.add("agenda.scrivi")
+
+    creata = lex(conferma)
+    assert "Preparazione dell’udienza avviata" in creata["answer"]
+    record, = [preparazione for preparazione in manager.lista() if preparazione.id != item["id"]]
+    nativa = client.get(f"/api/v1/ui/preparazione-udienza/{record.id}")
+    assert nativa.status_code == 200 and nativa.get_json()["ok"]
+    assert repo.get(record.id)["record"]["id_appuntamento"] == "A2"
+    assert repo.get(record.id)["record"]["id_fascicolo"] == "F1"
+    assert "già disponibile" in lex(comando)["answer"]
+    assert "non è più valida" in lex(conferma)["answer"]
+    assert len(manager.lista()) == 2

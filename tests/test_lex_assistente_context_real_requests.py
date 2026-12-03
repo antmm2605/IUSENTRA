@@ -2462,12 +2462,44 @@ def test_assistente_registra_movimento_manual_prima_nota(tmp_path: Path):
         assert "conferma non è più valida" in chat(conferma)["answer"]
         assert len(client.get("/api/v1/ui/prima-nota").get_json()["movimenti"]) == 1
 
+        periodo = "dal 21/10/2026 al 21/10/2026"
+        nativo = client.get("/api/v1/ui/prima-nota?dal=2026-10-21&al=2026-10-21&categoria=onorari").get_json()
+        riepilogo = chat(f"Mostra il riepilogo della prima nota {periodo}; categoria onorari")
+        blocchi = riepilogo["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Incassi", "value": nativo["filteredSummary"]["incassiLabel"]} in blocchi[1]["fields"]
+        assert blocchi[2]["title"] == "Totali per categoria"
+        filtrato = chat(f"Mostra gli incassi in prima nota {periodo}; categoria onorari")
+        scheda = next(blocco for blocco in filtrato["lex_unified_chat"]["renderer_blocks"] if "Prova Lex" in blocco["title"])
+        assert {"label": "ID movimento", "value": movimento["id"]} in scheda["fields"]
+        esportazione = chat(f"Esporta gli incassi in prima nota {periodo}; categoria onorari")
+        collegamento = esportazione["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        csv = client.get(collegamento)
+        assert csv.status_code == 200 and csv.mimetype == "text/csv"
+        assert "Prova Lex" in csv.get_data(as_text=True)
+        assert "1 pagine" in chat(f"Mostra gli incassi in prima nota {periodo} pagina 2")["answer"]
+        assert "Non risultano movimenti" in chat(f"Mostra i pagamenti in prima nota {periodo}")["answer"]
+        assert "movimenti da riconciliare" in repr(chat("Mostra i movimenti da riconciliare in prima nota").get("lex_unified_chat"))
+        assert "una sola categoria" in chat("Mostra la prima nota; categoria onorari; categoria spese")["answer"]
+        assert "non corrisponde" in chat("Mostra la prima nota; metodo inesistente")["answer"]
+        assert "deve precedere" in chat("Mostra la prima nota dal 22/10/2026 al 21/10/2026")["answer"]
+        assert "Non ho trovato" in chat("Mostra il movimento di prima nota ID inesistente")["answer"]
+        assert "Non ho trovato" in chat("Mostra il movimento di prima nota per riga estratto conto ID inesistente")["answer"]
+        assert "Indica il periodo" in chat("Esporta la prima nota CSV a ottobre")["answer"]
+        assert "Indica date valide" in chat("Mostra la prima nota dal 31/02/2026 al 21/10/2026")["answer"]
+        banca = chat("Mostra la prima nota; metodo bonifico")["lex_unified_chat"]["renderer_blocks"]
+        assert banca[-1]["items"][-1]["href"] == "/prima-nota?metodo=banca"
+        assert any("Prova Lex" in blocco["title"] for blocco in banca)
+        assert "Non ho trovato" in chat('Storna il movimento di prima nota ID inesistente motivo "Verifica"')["answer"]
+        assert "massimo 250 caratteri" in chat(f'Storna il movimento di prima nota ID {movimento["id"]} motivo "' + "x" * 251 + '"')["answer"]
+        assert "data corrente" in chat(f'Storna il movimento di prima nota ID {movimento["id"]} in data 2026-10-22 motivo "Verifica"')["answer"]
+
         richiesta_storno = f'Storna il movimento di Prima nota id {movimento["id"]} motivo "Correzione di prova"'
         proposta = chat(richiesta_storno)
         azioni = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"]
         conferma = next(azione["prompt"] for azione in azioni if azione.get("requires_confirmation"))
         assert len(client.get("/api/v1/ui/prima-nota").get_json()["movimenti"]) == 1
         assert "Storno registrato" in chat(conferma)["answer"]
+        assert "già stornato" in chat(richiesta_storno)["answer"]
         movimenti = client.get("/api/v1/ui/prima-nota").get_json()["movimenti"]
         originali = {voce["id"]: voce for voce in movimenti}
         assert originali[movimento["id"]]["causale"] == "Prova Lex"
@@ -4822,3 +4854,54 @@ def test_lex_modifica_dati_fascicolo_con_etichette_e_conferma(tmp_path):
         assert aggiornato.note == "Ultima nota dello studio\nNominativo verificato."
         assert aggiornato.numero_rg == "95"
         assert aggiornato.tribunale == "Tribunale di Palmi"
+
+
+def test_lex_modifica_soggetto_preservando_identita_e_collegamenti(tmp_path):
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.soggetti import GestioneSoggetti, RuoloSoggetto, TipoSoggetto
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+    pratica = fascicoli.nuovo("Collaudo testimonianza", TipoFascicolo.CIVILE)
+    archivio = GestioneSoggetti(paths["SOGGETTI_DB"], paths["SOGGETTI_PARTI_DB"], studio_db=db)
+    soggetto = archivio.crea(TipoSoggetto.PERSONA_FISICA, nome="Piero", cognome="Collaudo", qualifica="Collaudatore")
+    archivio.aggiungi_parte(pratica.id, soggetto.id, RuoloSoggetto.TESTIMONE, note="Annotazione da conservare")
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def prepara(campi):
+            scheda, = lex(comando + campi)["lex_unified_chat"]["renderer_blocks"]
+            return scheda["actions"][0]["prompt"]
+
+        comando = f"Modifica la scheda del soggetto ID {soggetto.id}; "
+        assert "Indica la scheda" in lex(comando + "Campo inesistente ABC")["answer"]
+        assert "Indica una sola scheda" in lex("Modifica la scheda del soggetto Inesistente; Note Test")["answer"]
+        assert "già registrati" in lex(comando + "Qualifica Collaudatore")["answer"]
+        assert "non corrispondono al tipo" in lex(comando + "Ragione sociale Esempio")["answer"]
+        assert "già una scheda anagrafica" in lex(comando + "Nome Marco; Cognome Moscato")["answer"]
+
+        vecchia = prepara("Note Prima revisione")
+        archivio.aggiorna(soggetto.id, note="Valore aggiornato dallo studio")
+        assert "scheda soggetto è cambiata" in lex(vecchia)["answer"]
+
+        conferma = prepara("Qualifica Consulente tecnico; Tag revisione, collaudo")
+        assert "Consulente tecnico" not in client.get(f"/api/v1/ui/soggetti/{soggetto.id}/modifica").get_data(as_text=True)
+        assert "aggiornata" in lex(conferma)["answer"]
+        assert "Consulente tecnico" in client.get(f"/api/v1/ui/soggetti/{soggetto.id}/modifica").get_data(as_text=True)
+        nuovo_archivio = GestioneSoggetti(paths["SOGGETTI_DB"], paths["SOGGETTI_PARTI_DB"], studio_db=db)
+        legame, salvato = next(iter(nuovo_archivio.parti_fascicolo(pratica.id)))
+        assert legame.ruolo == RuoloSoggetto.TESTIMONE
+        assert legame.note == "Annotazione da conservare"
+        assert salvato.id == soggetto.id
+        assert salvato.note == "Valore aggiornato dallo studio"
+        assert salvato.tag == ["revisione", "collaudo"]
+        assert "non è più valida" in lex(conferma)["answer"]

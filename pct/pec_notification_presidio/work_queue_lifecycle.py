@@ -75,10 +75,28 @@ class NotificationPresidioWorkQueueLifecycleMixin:
             ).fetchone()
         return self._row(updated)
 
-    def recover_stale(self, *, stale_after_seconds: int = 900) -> int:
-        cutoff = (
+    def recover_stale_unmatched(self, *, stale_after_seconds: int = 900) -> int:
+        cutoff = self._stale_cutoff(stale_after_seconds)
+        with self.repository.connection() as conn:
+            rows = conn.execute(
+                """
+                UPDATE pec_legal_notification_unmatched_receipts
+                SET status='queued', worker_id='', locked_at=NULL, updated_at=?
+                WHERE tenant_id=? AND status='running' AND locked_at<?
+                RETURNING id
+                """,
+                (utc_now_iso(), self.tenant_id, cutoff),
+            ).fetchall()
+        return len(rows)
+
+    @staticmethod
+    def _stale_cutoff(stale_after_seconds: int) -> str:
+        return (
             datetime.now(timezone.utc) - timedelta(seconds=max(60, int(stale_after_seconds)))
         ).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+    def recover_stale(self, *, stale_after_seconds: int = 900) -> int:
+        cutoff = self._stale_cutoff(stale_after_seconds)
         now = utc_now_iso()
         recovered = 0
         with self.repository.connection() as conn:
@@ -94,7 +112,8 @@ class NotificationPresidioWorkQueueLifecycleMixin:
                 claimed = conn.execute(
                     """
                     UPDATE pec_legal_notification_jobs
-                    SET status='queued', worker_id='', locked_at=NULL, heartbeat_at=NULL,
+                    SET status=CASE WHEN attempts>=max_attempts THEN 'dead' ELSE 'queued' END,
+                        worker_id='', locked_at=NULL, heartbeat_at=NULL,
                         available_at=?, last_error='stale worker recovered', updated_at=?
                     WHERE tenant_id=? AND id=? AND status='running' AND heartbeat_at<?
                     RETURNING id
@@ -148,16 +167,36 @@ class NotificationPresidioWorkQueueLifecycleMixin:
         result = self._row(row)
         return result, str(result.get("id") or "") == item_id
 
-    def claim_unmatched(self, worker_id: str) -> dict[str, Any] | None:
+    def unmatched_candidates_for_presidio(self, presidio_id: str) -> list[str]:
+        with self.repository.connection() as conn:
+            rows = conn.execute(
+                """
+                SELECT item.id FROM pec_legal_notification_unmatched_receipts AS item
+                WHERE item.tenant_id=? AND item.status='queued'
+                  AND trim(item.original_message_id, '<> ') <> ''
+                  AND EXISTS (
+                      SELECT 1 FROM pec_legal_notification_recipients AS recipient
+                      WHERE recipient.tenant_id=item.tenant_id AND recipient.presidio_id=?
+                        AND trim(recipient.sent_message_id, '<> ') = trim(item.original_message_id, '<> ')
+                  )
+                ORDER BY item.created_at, item.id
+                """,
+                (self.tenant_id, presidio_id),
+            ).fetchall()
+        return [str(row["id"]) for row in rows]
+
+    def claim_unmatched(self, worker_id: str, *, item_id: str | None = None) -> dict[str, Any] | None:
         worker = required_text(worker_id, "worker_id")
         now = utc_now_iso()
+        item_filter = "AND id=?" if item_id is not None else ""
+        candidate_params = (self.tenant_id, item_id) if item_id is not None else (self.tenant_id,)
         with self.repository.connection() as conn:
             if self.repository.backend_kind == "postgresql":
                 row = conn.execute(
-                    """
+                    f"""
                     WITH candidate AS (
                         SELECT id FROM pec_legal_notification_unmatched_receipts
-                        WHERE tenant_id=? AND status='queued'
+                        WHERE tenant_id=? AND status='queued' {item_filter}
                         ORDER BY created_at, id FOR UPDATE SKIP LOCKED LIMIT 1
                     )
                     UPDATE pec_legal_notification_unmatched_receipts AS item
@@ -167,17 +206,17 @@ class NotificationPresidioWorkQueueLifecycleMixin:
                     WHERE item.tenant_id=? AND item.id=candidate.id AND item.status='queued'
                     RETURNING item.*
                     """,
-                    (self.tenant_id, worker, now, now, self.tenant_id),
+                    (*candidate_params, worker, now, now, self.tenant_id),
                 ).fetchone()
             else:
                 conn.execute("BEGIN IMMEDIATE")
                 candidate = conn.execute(
-                    """
+                    f"""
                     SELECT id FROM pec_legal_notification_unmatched_receipts
-                    WHERE tenant_id=? AND status='queued'
+                    WHERE tenant_id=? AND status='queued' {item_filter}
                     ORDER BY created_at, id LIMIT 1
                     """,
-                    (self.tenant_id,),
+                    candidate_params,
                 ).fetchone()
                 if candidate is None:
                     return None

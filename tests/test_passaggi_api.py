@@ -334,3 +334,171 @@ def test_note_espone_ora_del_provvedimento_e_stile_nativo(tmp_path):
     ])
     assert "15/01/2027 entro le ore 12:00" in altro
     assert "Difensore costituito" in mancanti
+
+
+def test_lex_consulta_regole_e_diario_dal_repository_nativo(app):
+    _crea_operatore(app)
+    with app.test_client() as client:
+        _login(client)
+        termine = _termine(client.get("/api/v1/ui/fascicoli/F1/passaggi").get_json()["passaggi"])
+        nativa = client.post("/api/v1/ui/fascicoli/F1/passaggi/correzioni", json={
+            "chiave": termine["chiave"], "azione": "modifica_valore", "campo": "ora", "valore": "12:00",
+            "ambito": "giudice", "motivo": "Correzione di collaudo",
+        }).get_json()
+        regola_id = nativa["regola"]["id"]
+
+        def chiedi(question):
+            return client.post("/api/assistente/context", json={"question": question}).get_json()
+
+        elenco = chiedi("Mostra le regole dello studio attive")
+        assert "1 regole" in elenco["answer"]
+        scheda = elenco["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "ID", "value": regola_id} in scheda["fields"]
+        assert {"label": "Motivo", "value": "Correzione di collaudo"} in scheda["fields"]
+        comando = scheda["actions"][0]["prompt"]
+        diario = chiedi(comando)["lex_unified_chat"]["renderer_blocks"]
+        eventi = client.get(f"/api/v1/ui/regole-studio/{regola_id}/diario").get_json()["eventi"]
+        assert [blocco["title"] for blocco in diario[1:-1]] == [evento["evento"] for evento in reversed(eventi)]
+        proposta = chiedi(f"Disattiva la regola studio ID {regola_id}")
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert client.get("/api/v1/ui/regole-studio").get_json()["regole"][0]["attiva"]
+        assert "aggiornata" in chiedi(conferma)["answer"]
+        assert not client.get("/api/v1/ui/regole-studio").get_json()["regole"][0]["attiva"]
+        assert "non è più valida" in chiedi(conferma)["answer"]
+
+        proposta = chiedi(f"Modifica la regola studio ID {regola_id}; valore = 11:00")
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        client.post(f"/api/v1/ui/regole-studio/{regola_id}", json={"motivo": "Aggiornamento dal pannello"})
+        assert "regola è cambiata" in chiedi(conferma)["answer"]
+        assert client.get("/api/v1/ui/regole-studio").get_json()["regole"][0]["valore"] == "12:00"
+
+        app.studio_di_prova["tenant"] = "studio-b"
+        assert "non trovata" in chiedi(comando)["answer"]
+
+
+def test_lex_mostra_passaggio_con_valore_originale_e_regola_applicata(app, monkeypatch):
+    from dataclasses import replace
+
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from web.services import passaggi_runtime
+
+    _crea_operatore(app)
+    fascicolo = GestioneFascicoli(db_path=app.config["FASCICOLI_DB"], documents_dir=app.config["FASCICOLI_DOCS"]).nuovo(
+        "Passaggi di collaudo", TipoFascicolo.CIVILE,
+    )
+
+    def dati(fid):
+        if fid != fascicolo.id:
+            return None
+        prova = _dati("F1")
+        prova["fascicolo"] = {**prova["fascicolo"], "id": fid}
+        return prova
+
+    monkeypatch.setattr(passaggi_runtime, "dati_del_fascicolo", dati)
+    with app.test_client() as client:
+        _login(client)
+        base = f"/api/v1/ui/fascicoli/{fascicolo.id}/passaggi"
+        termine = _termine(client.get(base).get_json()["passaggi"])
+        nativa = client.post(base + "/correzioni", json={
+            "chiave": termine["chiave"], "azione": "modifica_valore", "campo": "ora", "valore": "12:00",
+            "ambito": "giudice", "motivo": "Correzione leggibile da Lex",
+        }).get_json()
+        regola = nativa["regola"]["id"]
+        repository = passaggi_runtime.repository_corrente()
+        # Una correzione archivistica preesistente può incontrare un campo ora vincolato.
+        vincolata = repository.crea(replace(repository.leggi(regola), campo="data", valore="2027-01-13")).id
+        payload = client.post("/api/assistente/context", json={
+            "question": f"Mostra i passaggi del fascicolo ID {fascicolo.id}",
+        }).get_json()
+        passaggi = payload["lex_unified_chat"]["renderer_blocks"]
+        scheda = next((
+            blocco for blocco in passaggi if any(regola in azione.get("prompt", "") for azione in blocco.get("actions", []))
+        ), None)
+        assert scheda is not None, (payload["answer"], [blocco.get("title") for blocco in passaggi])
+        assert any(campo["value"] == "12:00" for campo in scheda["fields"])
+        assert any(campo["value"] == "09:30" and "prima della correzione" in campo["label"] for campo in scheda["fields"])
+        assert regola in scheda["actions"][0]["prompt"]
+        assert any(campo["label"] == "Regola non applicata" and "termine perentorio" in campo["value"]
+                   for campo in scheda["fields"])
+        assert any(vincolata in voce.get("prompt", "") for voce in scheda["actions"])
+        assert any(voce.get("href", "").startswith("https://www.normattiva.it/") for voce in scheda["actions"])
+
+
+        def chiedi(question):
+            return client.post("/api/assistente/context", json={"question": question}).get_json()
+
+        richiesta = f"Correggi il passaggio {termine['chiave']} del fascicolo ID {fascicolo.id}; ambito fascicolo; azione modifica valore"
+        for campo, valore, atteso in (
+            ("data", "2027-01-13", "termine perentorio"),
+            ("ora", "11:30", "Regola dello studio registrata"),
+        ):
+            proposta = chiedi(f"{richiesta}; campo = {campo}; valore = {valore}")
+            prompt = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+            assert atteso in chiedi(prompt)["answer"]
+            assert "conferma non è più valida" in chiedi(prompt)["answer"]
+        nuovo = _termine(client.get(base).get_json()["passaggi"])
+        assert nuovo["campi"]["ora"]["valore"] == "11:30"
+        assert nuovo["campi"]["data"]["valore"] == "2027-01-12"
+
+
+def test_lex_mostra_bozza_preparata_e_collega_editor_e_pdf(app, monkeypatch, tmp_path):
+    from pct.bozze_passi.archivio import ArchivioBozze, VoceBozza
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+
+    _crea_operatore(app)
+    fascicoli = GestioneFascicoli(db_path=app.config["FASCICOLI_DB"], documents_dir=app.config["FASCICOLI_DOCS"])
+    fascicolo = fascicoli.nuovo("Bozze preparate", TipoFascicolo.CIVILE)
+    documento = fascicoli.aggiungi_documento(fascicolo.id, "Note.pdf", TipoDocumento.ALTRO, b"%PDF-1.4 collaudo")
+    archivio = ArchivioBozze(tmp_path / "archivio_bozze_test.sqlite")
+    archivio.salva(VoceBozza(
+        fascicolo_id=fascicolo.id, chiave="note-collaudo", documento_id=documento.id, titolo="Note di collaudo",
+        tipo="nota", modello="COLLAUDO", modello_titolo="Note", da_completare=["conclusioni"], passi=[{"azione": "Rivedere", "entro": "09/02/2027"}],
+        impronta_contenuto=documento.hash_contenuto_sha256, formato="pdf",
+        testo_html="<h2>Note di prova</h2><p>Testo <b>modificabile</b> [da completare: conclusioni].</p>",
+    ))
+    monkeypatch.setattr("web.services.bozze_passi_runtime.archivio_corrente", lambda: archivio)
+    with app.test_client() as client:
+        _login(client)
+        nativo = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/bozze-passi").get_json()["bozze"][0]
+        risposta = client.post("/api/assistente/context", json={
+            "question": f"Mostra le bozze dei prossimi passi pronte del fascicolo ID {fascicolo.id}",
+        }).get_json()
+        scheda = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["title"] == nativo["titolo"]
+        assert {"label": "Stato", "value": nativo["statoEtichetta"]} in scheda["fields"]
+        assert "Da completare: conclusioni" in scheda["items"]
+        assert [azione["href"] for azione in scheda["actions"] if "href" in azione] == [nativo["pdf"], nativo["apri"]]
+        lettura = client.post("/api/assistente/context", json={"question": scheda["actions"][0]["prompt"]}).get_json()
+        testo = lettura["lex_unified_chat"]["renderer_blocks"][0]
+        assert "Testo modificabile [da completare: conclusioni]" in testo["text"]
+        assert "<b>" not in testo["text"]
+        assert "Da completare: conclusioni" in testo["items"]
+        assert len(archivio.del_fascicolo(fascicolo.id)) == 1
+
+        domanda = (
+            f"Sostituisci nella bozza dei prossimi passi ID {documento.id} del fascicolo ID {fascicolo.id} "
+            "il testo «[da completare: conclusioni]» con «Conclusioni del collaudo»"
+        )
+        proposta = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+        prompt = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert "[da completare: conclusioni]" in archivio.del_fascicolo(fascicolo.id)[0].testo_html
+        confermata = client.post("/api/assistente/context", json={"question": prompt}).get_json()
+        assert "PDF rigenerato" in confermata["answer"]
+        bozza = archivio.del_fascicolo(fascicolo.id)[0]
+        assert "Conclusioni del collaudo" in bozza.testo_html
+        assert "<b>modificabile</b>" in bozza.testo_html
+        assert not bozza.da_completare
+        assert client.get(nativo["pdf"]).data.startswith(b"%PDF")
+        assert "conferma non è più valida" in client.post("/api/assistente/context", json={"question": prompt}).get_json()["answer"]
+
+        obsoleta = domanda.replace("[da completare: conclusioni]", "Conclusioni del collaudo").replace(
+            "con «Conclusioni del collaudo»", "con «Nuove conclusioni Lex»",
+        )
+        proposta = client.post("/api/assistente/context", json={"question": obsoleta}).get_json()
+        prompt = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        editor = client.post(f"/api/v1/ui/fascicoli/{fascicolo.id}/bozze-passi/{documento.id}/testo",
+                             json={"html": "<p>Ultima versione salvata dall’editor.</p>"})
+        assert editor.get_json()["ok"]
+        esito = client.post("/api/assistente/context", json={"question": prompt}).get_json()
+        assert "testo della bozza è cambiato" in esito["answer"]
+        assert "Ultima versione salvata dall’editor" in archivio.del_fascicolo(fascicolo.id)[0].testo_html

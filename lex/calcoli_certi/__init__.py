@@ -24,7 +24,7 @@ from urllib.parse import quote
 
 from lex.calcoli_certi import presentazione
 from lex.calcoli_certi.estrazione import DatiEstratti, estrai
-from lex.calcoli_certi.riconoscimento import scegli_strumento
+from lex.calcoli_certi.riconoscimento import scegli_strumento, titolo_di_calcolo_richiesto
 from lex.risposte_certe import RispostaCerta
 
 _COLLAUDATI: dict[int, frozenset[str]] = {}
@@ -416,7 +416,8 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
     from pct.strumenti_legali import GestioneStrumentiLegali
 
     titoli = {voce["id"]: voce["title"] for voce in GestioneStrumentiLegali.catalogo_moduli() if voce["id"] in TOOL_METHODS}
-    tool = nuovo or scegli_strumento(domanda, titoli)
+    solo_titolo = titolo_di_calcolo_richiesto(domanda)
+    tool = nuovo or solo_titolo or scegli_strumento(domanda, titoli)
     if not tool:
         return None
     titolo = titoli[tool]
@@ -436,6 +437,14 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
 
     testo_calcolo = normalizza(domanda).strip()
     campi = _campi(tool, opzioni)
+    # Il solo titolo seleziona il modulo. I valori iniziali della pagina non sono dati della pratica.
+    if solo_titolo == tool and campi and tool not in {"categorie_catastali", "tabella_istat", "tabella_tassi"}:
+        etichette = ", ".join(str(c.get("label") or c["name"]) for c in campi)
+        return RispostaCerta(
+            f"Per «{titolo}» indicami i dati che vuoi usare. Il modulo accetta: {etichette}. "
+            f"Puoi scriverli qui o aprire Strumenti legali ({_collegamento(tool)}).",
+            [], f"calcolatore_dati_mancanti:{tool}",
+        )
     if nuovo and tool not in {"rivalutazione_istat", "irpef"}:
         from lex.strumenti.estrazione import date_it
         from lex.strumenti.scelta_calcoli import campi as campi_espliciti

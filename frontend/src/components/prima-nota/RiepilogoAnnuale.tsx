@@ -19,24 +19,30 @@ const ETICHETTE_STIMA: Record<string, string> = {
 /** Riepilogo per cassa dell'anno (art. 54 TUIR; L. 190/2014) e IVA a debito dalle fatture trasmesse. */
 export function RiepilogoAnnuale({ refreshVersion = 0 }: { refreshVersion?: number }) {
   const annoCorrente = Number(formatDateInputIt(new Date()).slice(0, 4))
-  const [anno, setAnno] = useState(annoCorrente)
-  const [startup, setStartup] = useState(false)
+  const [anno, setAnno] = useState(() => {
+    const valore = Number(new URLSearchParams(window.location.search).get('anno'))
+    return Number.isInteger(valore) && valore >= 2000 && valore <= 2100 ? valore : annoCorrente
+  })
+  const [startup, setStartup] = useState(() => new URLSearchParams(window.location.search).get('startup') === '1')
+  const [periodicita, setPeriodicita] = useState<'mensile' | 'trimestrale'>(() =>
+    new URLSearchParams(window.location.search).get('periodicita') === 'mensile' ? 'mensile' : 'trimestrale')
   const [dati, setDati] = useState<Riepilogo | null>(null)
   const [refreshing, setRefreshing] = useState(false)
 
   useEffect(() => {
     const controllo = new AbortController()
     setRefreshing(true)
-    getRiepilogoAnnuale(anno, startup, controllo.signal)
+    getRiepilogoAnnuale(anno, startup, controllo.signal, periodicita)
       .then((payload) => { if (!controllo.signal.aborted) setDati(payload) })
       .catch((error: unknown) => { if (!controllo.signal.aborted) setDati({ ok: false, message: error instanceof Error ? error.message : 'Riepilogo non disponibile.' }) })
       .finally(() => { if (!controllo.signal.aborted) setRefreshing(false) })
     return () => controllo.abort()
-  }, [anno, startup, refreshVersion])
+  }, [anno, startup, periodicita, refreshVersion])
 
   const anni = Array.from({ length: 6 }, (_, i) => annoCorrente - i)
+  if (!anni.includes(anno)) anni.push(anno)
   return (
-    <section className="iu-pn-annual" aria-label="Riepilogo dell'anno">
+    <section id="riepilogo-annuale" className="iu-pn-annual" aria-label="Riepilogo dell'anno">
       <header>
         <div>
           <strong><Calculator size={16}/> Riepilogo dell'anno per il commercialista</strong>
@@ -48,6 +54,14 @@ export function RiepilogoAnnuale({ refreshVersion = 0 }: { refreshVersion?: numb
               {anni.map((a) => <option key={a} value={a}>{a}</option>)}
             </select>
           </label>
+          {dati?.ok && dati.registro_iva ? (
+            <label><span>Periodicità IVA</span>
+              <select value={periodicita} onChange={(e) => setPeriodicita(e.target.value === 'mensile' ? 'mensile' : 'trimestrale')}>
+                <option value="trimestrale">Trimestrale</option>
+                <option value="mensile">Mensile</option>
+              </select>
+            </label>
+          ) : null}
           {dati?.ok && dati.regime === 'forfettario' ? (
             <label className="iu-pn-annual__check"><input type="checkbox" checked={startup} onChange={(e) => setStartup(e.target.checked)}/> Primi cinque anni (5%)</label>
           ) : null}
@@ -70,6 +84,12 @@ export function RiepilogoAnnuale({ refreshVersion = 0 }: { refreshVersion?: numb
               ))}
             </dl>
           ) : null}
+          {!refreshing ? (
+            <a href="#lex" data-lex-open="true" data-lex-context="prima-nota"
+              data-lex-prefill={`Mostra il riepilogo annuale della Prima nota ${anno}${startup ? ' primi cinque anni' : ''} ${periodicita}`}>
+              Leggi il riepilogo annuale in Lex
+            </a>
+          ) : null}
           {dati.registro_iva ? (
             <div className="iu-pn-annual__iva">
               <strong>IVA a debito ({dati.registro_iva.fatture} fatture trasmesse, {euro(dati.registro_iva.totale_imponibile)} di imponibile)</strong>
@@ -80,7 +100,15 @@ export function RiepilogoAnnuale({ refreshVersion = 0 }: { refreshVersion?: numb
                 {!dati.registro_iva.liquidazioni.length ? <li>Nessuna fattura trasmessa nell'anno.</li> : null}
               </ul>
               {dati.registro_iva.proforma_escluse ? <small>{dati.registro_iva.proforma_escluse} parcelle non trasmesse allo SdI escluse (avvisi di parcella).</small> : null}
-              <a href={`/prima-nota/registro-iva.csv?anno=${dati.anno}`}><FileDown size={15}/> Registro fatture emesse (CSV)</a>
+              {!refreshing ? (
+                <a href="#lex" data-lex-open="true" data-lex-context="prima-nota"
+                  data-lex-prefill={`Mostra il registro IVA ${anno} ${periodicita}`}>
+                  Leggi il registro IVA in Lex
+                </a>
+              ) : null}
+              <a href={'/prima-nota/registro-iva.csv?anno=' + dati.anno + (periodicita === 'mensile' ? '&periodicita=mensile' : '')} aria-disabled={refreshing} onClick={(event) => {
+                if (refreshing) event.preventDefault()
+              }}><FileDown size={15}/> Registro fatture emesse (CSV)</a>
             </div>
           ) : null}
           {(dati.avvisi || []).map((a) => <p key={a} className="iu-pn-annual__warn">{a}</p>)}

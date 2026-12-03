@@ -12,7 +12,7 @@ import json
 import os
 import tempfile
 import uuid
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from contextlib import contextmanager
 from datetime import datetime
 from pathlib import Path
@@ -29,6 +29,12 @@ MAX_STORICO = 30
 
 def _adesso() -> str:
     return datetime.now(ZoneInfo("Europe/Rome")).isoformat(timespec="seconds")
+
+
+def revisione_pratica(pratica: dict[str, Any]) -> str:
+    from hashlib import sha256
+
+    return sha256(json.dumps(pratica, sort_keys=True).encode("utf-8")).hexdigest()
 
 
 class ArchivioContratti:
@@ -88,12 +94,14 @@ class ArchivioContratti:
             tutto.setdefault("pratiche", {})[pratica["id"]] = pratica
         return pratica
 
-    def aggiorna(self, pid: str, dati: dict[str, Any], autore: str = "") -> dict[str, Any]:
+    def aggiorna(self, pid: str, dati: dict[str, Any], autore: str = "", *, revisione_attesa: str | None = None) -> dict[str, Any]:
         self._valida(dati)
         with self._blocco() as tutto:
             pratica = tutto.get("pratiche", {}).get(pid)
             if not pratica:
                 raise LookupError("Pratica contrattuale non trovata.")
+            if revisione_attesa is not None and revisione_pratica(pratica) != revisione_attesa:
+                raise ValueError("La pratica contrattuale è cambiata. Riapri la proposta.")
             if dati.get("stato") == "approvato" and not dati.get("forza_approvazione"):
                 self._verifica_approvabile(pratica, dati)
             precedente = {k: pratica.get(k) for k in CAMPI}
@@ -126,15 +134,26 @@ class ArchivioContratti:
         if bozza["da_completare"]:
             raise ValueError("Approvazione impossibile: completare gli elementi evidenziati nella bozza.")
 
-    def registra_documento(self, pid: str, voce: dict[str, Any]) -> dict[str, Any]:
+    def archivia_documento(
+        self, pid: str, crea_documento: Callable[[dict[str, Any]], dict[str, Any]], *,
+        revisione_attesa: str | None = None,
+    ) -> dict[str, Any]:
         with self._blocco() as tutto:
             pratica = tutto.get("pratiche", {}).get(pid)
             if not pratica:
                 raise LookupError("Pratica contrattuale non trovata.")
+            if revisione_attesa is not None and revisione_pratica(pratica) != revisione_attesa:
+                raise ValueError("La pratica contrattuale è cambiata. Riapri la proposta.")
+            voce = crea_documento(pratica)
             pratica.setdefault("documenti", []).insert(0, {**voce, "il": _adesso()})
-            return pratica
+            return voce
 
-    def elimina(self, pid: str) -> None:
+    def elimina(self, pid: str, *, revisione_attesa: str | None = None) -> None:
         with self._blocco() as tutto:
-            if not tutto.get("pratiche", {}).pop(pid, None):
+            pratiche = tutto.get("pratiche", {})
+            pratica = pratiche.get(pid)
+            if not pratica:
                 raise LookupError("Pratica contrattuale non trovata.")
+            if revisione_attesa is not None and revisione_pratica(pratica) != revisione_attesa:
+                raise ValueError("La pratica contrattuale è cambiata. Riapri la proposta.")
+            del pratiche[pid]

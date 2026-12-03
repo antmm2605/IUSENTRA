@@ -169,12 +169,18 @@ def letti(fascicolo: Any) -> dict[str, dict[str, Any]]:
     return pat_letture.dati_letti(fatti, nomi)
 
 
-def contesto(fid: str) -> dict[str, Any]:
+def contesto(fid: str, *, salvato: dict[str, Any] | None = None, includi_parti_escluse: bool = False) -> dict[str, Any]:
     fascicolo = fascicolo_amministrativo(fid)
-    salvato = archivio().fascicolo(fid)
+    if salvato is None:
+        salvato = archivio().fascicolo(fid)
     proc = {"sede": sede_da_ufficio(fascicolo.tribunale), "nrg": nrg(fascicolo), "posizione": "ricorrente",
             "oggetto": fascicolo.oggetto or fascicolo.titolo, **{k: v for k, v in salvato["procedimento"].items() if v not in (None, "")}}
-    proposte = {campo: voce for campo, voce in letti(fascicolo).items() if not proc.get(campo)}
+    rilevati = letti(fascicolo)
+    sede_letta = (rilevati.get("sede") or {}).get("valore")
+    sede_fascicolo = sede_da_ufficio(fascicolo.tribunale)
+    if sede_letta and any(s and s != sede_letta for s in (sede_fascicolo, proc.get("sede"))):
+        rilevati = {}
+    proposte = {campo: voce for campo, voce in rilevati.items() if not proc.get(campo)}
     if not proc.get("sede") and "sede" not in proposte:
         # Ufficio non impostato: la sede scritta nel titolo («Precetto … Tar Roma») è una proposta da confermare.
         dal_titolo = pat_letture.sede_da_testo(f"{fascicolo.titolo or ''} {fascicolo.oggetto or ''}")
@@ -183,7 +189,8 @@ def contesto(fid: str) -> dict[str, Any]:
     soggetti = [(getattr(p.ruolo, "value", str(p.ruolo)), _dati_soggetto(s))
                 for p, s in _runtime("get_soggetti").parti_fascicolo(fid)]
     elenco_parti = [{**p, "mancanti": parti.dati_mancanti(p)}
-                    for p in parti.parti_pat(_cliente(fascicolo), soggetti, proc.get("posizione") or "ricorrente", salvato["ruoli"])]
+                    for p in parti.parti_pat(_cliente(fascicolo), soggetti, proc.get("posizione") or "ricorrente", salvato["ruoli"],
+                                                includi_escluse=includi_parti_escluse)]
     appello = catalogo.ambito(proc.get("sede") or "") in {"CDS", "CGARS"}
     try:
         from web.services.react_preventivo_wizard_bridge import _strumenti_legali
@@ -207,10 +214,17 @@ def tipo_suggerito(ctx: dict[str, Any]) -> str:
     return "atto-successivo" if ha_nrg or gia_depositato else "ricorso"
 
 
+def revisione_letti(ctx: dict[str, Any]) -> str:
+    from web.services.deposito_route_helpers import revisione_pacchetto
+
+    return revisione_pacchetto([{"id": ctx["fascicolo"]["id"], "ufficio": ctx["fascicolo"]["ufficio"],
+                                "letti": ctx["letti"]}]) if ctx["letti"] else ""
+
+
 def quadro(fid: str, tipo: str = "ricorso") -> dict[str, Any]:
     ctx = contesto(fid)
     sede = ctx["procedimento"].get("sede") or ((ctx.get("letti") or {}).get("sede") or {}).get("valore") or ""
-    return {"ok": True, **ctx, "scheda": scheda.scheda(ctx, tipo), "tipoSuggerito": tipo_suggerito(ctx),
+    return {"ok": True, **ctx, "revisioneLetti": revisione_letti(ctx), "scheda": scheda.scheda(ctx, tipo), "tipoSuggerito": tipo_suggerito(ctx),
             "tipiRicorso": catalogo.tipi_ricorso(sede), "linkPortale": catalogo.PORTALE}
 
 

@@ -113,15 +113,19 @@ def list_aree():
 @_require_auth
 @_require_feature("lex.legalSkills.enabled")
 @_require_permission("legal_skills.leggi")
-def search_prompts():
+def search_prompts(
+    *, query: str | None = None, area: str = "", forma: str = "", limit: int | None = None, offset: int = 0,
+):
     library = get_prompt_library()
     risultati = library.search(
-        query=request.args.get("q", ""),
-        area=request.args.get("area", ""),
-        forma=request.args.get("forma", ""),
-        limit=_limit_param(),
+        query=request.args.get("q", "") if query is None else query,
+        area=request.args.get("area", "") if query is None else area,
+        forma=request.args.get("forma", "") if query is None else forma,
+        limit=_limit_param() if limit is None else min(limit, _MAX_RISULTATI),
+        offset=offset,
     )
     return jsonify({"ok": True, "totale": len(risultati), "prompts": risultati})
+
 
 
 def _risolvi_contesto(fascicolo_id: str):
@@ -141,8 +145,10 @@ def _risolvi_contesto(fascicolo_id: str):
 @_require_auth
 @_require_feature("lex.legalSkills.enabled")
 @_require_permission("legal_skills.leggi")
-def get_prompt(prompt_id: str):
-    contesto = _risolvi_contesto(str(request.args.get("fascicolo", "") or "").strip())
+def get_prompt(prompt_id: str, *, fascicolo_id: str | None = None):
+    if fascicolo_id is None:
+        fascicolo_id = str(request.args.get("fascicolo", "") or "").strip()
+    contesto = _risolvi_contesto(fascicolo_id)
     if isinstance(contesto, tuple):
         return contesto
     prompt = get_prompt_library().get_prompt(prompt_id, contesto=contesto)

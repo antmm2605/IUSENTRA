@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import base64
 import hashlib
+import json
 import mimetypes
 import re
 from datetime import date, datetime, timezone
@@ -35,7 +36,7 @@ _ALLOWED_DETAIL_FISCAL_FIELDS = {
     "regime_fiscale",
 }
 _ALLOWED_DETAIL_PAYMENT_FIELDS = {"metodo_pagamento"}
-_ALLOWED_SDI_OUTCOME_FIELDS = {"sdi_stato", "sdi_identificativo", "sdi_ricevuta", "sdi_note", "sdi_data_esito"}
+_ALLOWED_SDI_OUTCOME_FIELDS = {"expected_revision", "sdi_stato", "sdi_identificativo", "sdi_ricevuta", "sdi_note", "sdi_data_esito"}
 _ALLOWED_COMMERCIALISTA_CHANNELS = {"ordinaria", "pec"}
 _ALLOWED_COMMERCIALISTA_ATTACHMENTS = {"pdf", "pdf_xml_firmato"}
 _SDI_OUTCOME_STATUSES = {"CONSEGNATA", "MANCATA_CONSEGNA", "SCARTATA", "DECORRENZA_TERMINI", "INVIATA"}
@@ -533,22 +534,9 @@ def _local_pec_payload(
     }
 
 
-def build_react_fatturazione_detail_payload(
-    *,
-    get_fatturazione: Callable[[], Any],
-    get_clienti: Callable[[], Any],
-    get_fascicoli: Callable[[], Any],
-    id_documento: str,
-    sdi_cfg: Any | None = None,
-) -> tuple[dict[str, Any], int]:
-    try:
-        parcella = get_fatturazione().get(id_documento)
-    except Exception:
-        parcella = None
-    if not parcella:
-        return {"ok": False, "message": "Documento non trovato.", "errors": {"id_documento": "Identificativo non valido."}, "item": None}, 404
-    clienti = {_text(getattr(item, "id", "")): item for item in _safe_all(get_clienti, "tutti")}
-    fascicoli = {_text(getattr(item, "id", "")): item for item in _safe_all(get_fascicoli, "tutti")}
+def fatturazione_detail_item(
+    parcella: Any, clienti: dict[str, Any], fascicoli: dict[str, Any], *, sdi_cfg: Any | None = None,
+) -> dict[str, Any]:
     item = _record(parcella, clienti, fascicoli)
     item["voci"] = [
         {
@@ -585,6 +573,26 @@ def build_react_fatturazione_detail_payload(
         "metodo_pagamento": _text(getattr(parcella, "metodo_pagamento", "")) or _text(payment.get("modalita_pagamento_label")) or "Non indicato",
     }
     item["workflow"] = _workflow_payload(parcella, sdi_cfg=sdi_cfg)
+    return item
+
+
+def build_react_fatturazione_detail_payload(
+    *,
+    get_fatturazione: Callable[[], Any],
+    get_clienti: Callable[[], Any],
+    get_fascicoli: Callable[[], Any],
+    id_documento: str,
+    sdi_cfg: Any | None = None,
+) -> tuple[dict[str, Any], int]:
+    try:
+        parcella = get_fatturazione().get(id_documento)
+    except Exception:
+        parcella = None
+    if not parcella:
+        return {"ok": False, "message": "Documento non trovato.", "errors": {"id_documento": "Identificativo non valido."}, "item": None}, 404
+    clienti = {_text(getattr(item, "id", "")): item for item in _safe_all(get_clienti, "tutti")}
+    fascicoli = {_text(getattr(item, "id", "")): item for item in _safe_all(get_fascicoli, "tutti")}
+    item = fatturazione_detail_item(parcella, clienti, fascicoli, sdi_cfg=sdi_cfg)
     return {
         "ok": True,
         "source": "repository_reali",
@@ -618,6 +626,9 @@ def update_react_fatturazione_detail(
     sql_storage = getattr(manager, '_studio_db', None) is not None
     if sql_storage and not re.fullmatch(r'[a-f0-9]{64}', expected_revision):
         return {'ok': False, 'message': 'Salvataggio non eseguito.', 'errors': {'revision': 'Riapri il dettaglio aggiornato prima di salvare. La bozza locale è conservata.'}, 'item': None}, 428
+    if expected_revision and expected_revision != parcella_revision(parcella):
+        return {"ok": False, "message": "La bozza è cambiata. Riapri il dettaglio aggiornato.",
+                "errors": {"revision": "La revisione indicata non coincide con quella corrente."}, "item": None}, 409
     if _enum(getattr(parcella, "stato", "")) != "BOZZA":
         return {
             "ok": False,
@@ -772,6 +783,8 @@ def apply_react_fatturazione_defaults_to_proformas(
     studio_config: dict[str, Any],
     confirm: bool,
     ip_address: str = "",
+    anteprima: bool = False,
+    revisione_attesa: str | None = None,
 ) -> tuple[dict[str, Any], int]:
     """Riallinea solo le proforme operative, senza alterare fatture o invii SdI."""
 
@@ -781,7 +794,7 @@ def apply_react_fatturazione_defaults_to_proformas(
             "message": "Permessi insufficienti per aggiornare le proforme.",
             "errors": {"permission": "Sono richiesti i permessi di configurazione e fatturazione."},
         }, 403
-    if confirm is not True:
+    if confirm is not True and not anteprima:
         return {
             "ok": False,
             "message": "Conferma esplicitamente il riallineamento delle proforme.",
@@ -814,16 +827,32 @@ def apply_react_fatturazione_defaults_to_proformas(
             "errors": {"archive": "Impossibile leggere le proforme dello studio."},
         }, 500
 
-    updated_ids: list[str] = []
+    aggiornabili = []
     excluded = 0
-    failures: list[str] = []
     for record in records:
         if not _is_proforma(record):
             continue
         stato = _enum(getattr(record, "stato", "")).upper()
         if stato == "ANNULLATA" or _text(getattr(record, "sdi_data_invio", "")):
             excluded += 1
-            continue
+        else:
+            aggiornabili.append(record)
+
+    if anteprima or revisione_attesa is not None:
+        snapshot = [defaults, studio_config, excluded, sorted(
+            (str(record.id), parcella_revision(record)) for record in aggiornabili
+        )]
+        revisione = hashlib.sha256(json.dumps(snapshot, sort_keys=True, default=str).encode()).hexdigest()
+        if anteprima:
+            return {"ok": True, "revisione": revisione, "aggiornabili": len(aggiornabili), "escluse": excluded}, 200
+        if revisione != revisione_attesa:
+            return {"ok": False, "message": "Le proforme o le impostazioni sono cambiate. Riapri la proposta.",
+                    "errors": {"revision": "Anteprima superata."}}, 409
+
+    updated_ids: list[str] = []
+    failures: list[str] = []
+    sql_storage = getattr(manager, "_studio_db", None) is not None
+    for record in aggiornabili:
         personalized = getattr(record, "dati_personalizzati", {}) or {}
         if not isinstance(personalized, dict):
             personalized = {}
@@ -834,6 +863,7 @@ def apply_react_fatturazione_defaults_to_proformas(
         document.update({
             "regime_fiscale": regime,
             "regime_fiscale_label": _REGIME_LABELS[regime],
+            "aliquota_iva": _text(defaults.get("aliquota_iva") or "22"),
             "percentuale_spese_generali": _text(defaults.get("percentuale_spese_generali")),
         })
         payment.update({
@@ -858,6 +888,7 @@ def apply_react_fatturazione_defaults_to_proformas(
         try:
             manager.aggiorna(
                 record_id,
+                **({"expected_revision": parcella_revision(record)} if sql_storage else {}),
                 applica_iva=bool(defaults.get("applica_iva")) and regime not in {"RF02", "RF19"},
                 applica_cassa=bool(defaults.get("applica_cassa")),
                 applica_ritenuta=bool(defaults.get("applica_ritenuta")),
@@ -1118,14 +1149,31 @@ def record_react_fatturazione_sdi_outcome(
         parcella = manager.get(id_documento)
         if not parcella:
             raise KeyError(id_documento)
+        if _is_proforma(parcella):
+            return {"ok": False, "message": "Conferma la proforma prima di registrare un esito SdI.",
+                    "errors": {"sdi": "Esito disponibile per una fattura."}, "item": None}, 409
+        revisione = _text(payload.get("expected_revision"))
+        if revisione and revisione != parcella_revision(parcella):
+            raise ParcellaConcurrentUpdate("La fattura è cambiata. Riapri la scheda prima di registrare l’esito.")
+        esito = {
+            "status": status,
+            "identifier": _text(payload.get("sdi_identificativo"), limit=120) or _text(getattr(parcella, "sdi_identificativo", "")),
+            "recorded_at": _text(payload.get("sdi_data_esito"), limit=40) or _rome_now(),
+            "receipt": _text(payload.get("sdi_ricevuta"), limit=240) or _text(getattr(parcella, "sdi_ricevuta", "")),
+        }
+        workflow = {**_workflow_data(parcella), "sdi_manual_outcome": esito}
         updated = manager.aggiorna(
             id_documento,
             sdi_stato=status,
-            sdi_identificativo=_text(payload.get("sdi_identificativo"), limit=120) or _text(getattr(parcella, "sdi_identificativo", "")),
-            sdi_data_esito=_text(payload.get("sdi_data_esito"), limit=40) or _rome_now(),
-            sdi_ricevuta=_text(payload.get("sdi_ricevuta"), limit=240) or _text(getattr(parcella, "sdi_ricevuta", "")),
+            sdi_identificativo=esito["identifier"],
+            sdi_data_esito=esito["recorded_at"],
+            sdi_ricevuta=esito["receipt"],
             sdi_note=_text(payload.get("sdi_note"), limit=500),
+            dati_personalizzati=_set_workflow_data(parcella, workflow),
+            **({"expected_revision": revisione} if revisione and getattr(manager, "_studio_db", None) is not None else {}),
         )
+    except ParcellaConcurrentUpdate as exc:
+        return {"ok": False, "message": str(exc), "errors": {"revision": str(exc)}, "item": None}, 409
     except KeyError:
         return {"ok": False, "message": "Documento non trovato.", "errors": {"id_documento": "Identificativo non valido."}, "item": None}, 404
     _audit(get_utenti, current_user, "fatturazione.sdi_esito", id_documento, ip_address)
@@ -1359,9 +1407,10 @@ def update_react_fatturazione_status(
         if not current:
             raise KeyError(id_documento)
         sql_storage = getattr(manager, "_studio_db", None) is not None
-        expected_revision = (
-            _text(payload.get("expected_revision")) or parcella_revision(current)
-        ) if sql_storage else None
+        revisione_indicata = _text(payload.get("expected_revision"))
+        if revisione_indicata and revisione_indicata != parcella_revision(current):
+            raise ParcellaConcurrentUpdate("La revisione indicata non coincide con quella corrente.")
+        expected_revision = (revisione_indicata or parcella_revision(current)) if sql_storage else None
         confirms_proforma = payload.get("confermaProforma") is True or payload.get("conferma_proforma") is True
         if status == StatoParcella.EMESSA and _is_proforma(current) and not confirms_proforma:
             return {

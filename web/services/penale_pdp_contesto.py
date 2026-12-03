@@ -164,9 +164,11 @@ def documenti_fascicolo(fascicolo: Any) -> list[dict[str, Any]]:
     return sorted(elenco, key=lambda d: d["data"], reverse=True)
 
 
-def quadro(fid: str) -> dict[str, Any]:
+def quadro(fid: str, *, crea_caso: bool = True) -> dict[str, Any] | None:
     fascicolo = fascicolo_penale(fid)
-    caso_pdp = caso(fid)
+    caso_pdp = caso(fid, crea=crea_caso)
+    if caso_pdp is None:
+        return None
     arch = archivio()
     registri = arch.registri(caso_pdp["id"])
     soggetti = arch.soggetti(caso_pdp["id"])
@@ -198,13 +200,38 @@ def quadro(fid: str) -> dict[str, Any]:
     }
 
 
+def _stato_procedimento(caso_pdp: dict[str, Any]) -> dict[str, Any]:
+    return {k: caso_pdp[k] for k in ("practice_id", "office_name", "register_number", "register_year", "pdp_office_code",
+                                    "authorized", "authorized_source", "authorized_at", "avocato_pg", "archived")}
+
+
+def revisione_procedimento(fid: str, caso_pdp: dict[str, Any]) -> str:
+    from pct.deposito_documenti import revisione_deposito
+
+    return revisione_deposito(fid, {"id": caso_pdp["id"], **_stato_procedimento(caso_pdp)})
+
+
 def aggiorna_procedimento(fid: str, dati: dict[str, Any]) -> None:
-    caso_pdp = caso(fid)
+    guidato = "revisioneProcedimento" in dati
+    caso_pdp = caso(fid, crea=not guidato)
+    if caso_pdp is None:
+        raise LookupError("Procedimento PDP non presente.")
+    attesi = None
+    if guidato:
+        from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+
+        if dati["revisioneProcedimento"] != revisione_procedimento(fid, caso_pdp):
+            raise ClassificazioneDepositoAggiornata("Il procedimento PDP è cambiato. Riapri la proposta.")
+        campi = set(dati) - {"revisioneProcedimento"}
+        if len(campi) != 1 or not campi.issubset({"autorizzato", "avocatoPg"}) or not isinstance(dati[next(iter(campi))], bool):
+            raise ValueError("Conferma uno stato previsto del procedimento PDP.")
+        attesi = _stato_procedimento(caso_pdp)
     modifiche: dict[str, Any] = {}
     if "autorizzato" in dati:
         autorizzato = bool(dati.get("autorizzato"))
         modifiche.update({"authorized": int(autorizzato),
-                          "authorized_source": str(dati.get("fonte") or "Confermato dall'avvocato") if autorizzato else "",
+                          "authorized_source": ("Conferma manuale dallo stato mostrato nel PDP" if guidato else
+                                                str(dati.get("fonte") or "Confermato dall'avvocato")) if autorizzato else "",
                           "authorized_at": datetime.now().isoformat(timespec="seconds") if autorizzato else ""})
     if "avocatoPg" in dati:
         modifiche["avocato_pg"] = int(bool(dati.get("avocatoPg")))
@@ -214,7 +241,51 @@ def aggiorna_procedimento(fid: str, dati: dict[str, Any]) -> None:
             raise ValueError("Tipo ufficio non previsto dal PDP.")
         modifiche["pdp_office_code"] = codice
     if modifiche:
-        repository().update_case(caso_pdp["id"], **modifiche)
+        repository().update_case(caso_pdp["id"], attesi=attesi, **modifiche)
+
+
+def revisione_registri(fid: str, fascicolo: Any, caso_pdp: dict[str, Any], registri: list[dict[str, Any]]) -> str:
+    from pct.deposito_documenti import revisione_deposito
+
+    return revisione_deposito(fid, {
+        "caso": [caso_pdp["id"], caso_pdp["office_name"], caso_pdp["register_number"], caso_pdp["register_year"]],
+        "fascicolo": [fascicolo.tribunale, fascicolo.numero_rg, fascicolo.anno_rg],
+        "registri": registri,
+    })
+
+
+def salva_registro_da_proposta(fid: str, dati: dict[str, Any]) -> dict[str, Any]:
+    from pathlib import Path
+
+    from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+    from pct.sync import FileLock
+    from web.services.tenant_paths import tenant_data_path
+
+    percorso = Path(tenant_data_path("FASCICOLI_DB", require_tenant=True))
+    with FileLock(str(percorso.parent / f".pdp-registri-{fid}")):
+        fascicolo = fascicolo_penale(fid)
+        caso_pdp = caso(fid, crea=False)
+        if caso_pdp is None:
+            raise LookupError("Procedimento PDP non presente.")
+        registri = archivio().registri(caso_pdp["id"])
+        if dati.get("revisioneRegistri") != revisione_registri(fid, fascicolo, caso_pdp, registri):
+            raise ClassificazioneDepositoAggiornata("Il procedimento o i registri sono cambiati. Riapri la proposta.")
+        numero, anno = str(dati.get("numero") or ""), str(dati.get("anno") or "")
+        ufficio = str(dati.get("ufficio") or "")
+        if not re.fullmatch(r"[0-9]{1,8}", numero) or int(numero) == 0 or not re.fullmatch(r"[12][0-9]{3}", anno):
+            raise ValueError("Indica un numero e un anno di registro validi.")
+        denominazione = str(dati.get("ufficioNome") or "").strip()
+        if not denominazione:
+            raise ValueError("Indica la denominazione dell’ufficio giudiziario riportata nel PDP.")
+        ufficio_rilevato = ufficio_da_nome(denominazione)
+        if ufficio_rilevato and ufficio_rilevato != ufficio:
+            raise ValueError("La denominazione non corrisponde al tipo di ufficio selezionato.")
+        if dati.get("registro") not in {r["codice"] for r in catalogo.registri()}:
+            raise ValueError("Tipo di registro non previsto dal PDP.")
+        if any((r["office_code"], str(r["register_number"]).lstrip("0"), str(r["register_year"]))
+               == (ufficio, str(int(numero)), anno) for r in registri):
+            raise ClassificazioneDepositoAggiornata("Questo numero è già registrato per l’ufficio scelto.")
+        return salva_registro(fid, dati)
 
 
 def salva_registro(fid: str, dati: dict[str, Any]) -> dict[str, Any]:
@@ -232,6 +303,63 @@ def salva_registro(fid: str, dati: dict[str, Any]) -> dict[str, Any]:
         magistrate=str(dati.get("magistrato") or ""), corrente=bool(dati.get("corrente")),
     )
     return registro_json(registro)
+
+
+def anagrafiche_rappresentati(fascicolo: Any) -> list[dict[str, Any]]:
+    def voce(id_fonte: str, anagrafica: Any, fonte: str) -> dict[str, Any]:
+        tipo = str(getattr(anagrafica.tipo, "value", anagrafica.tipo)).casefold()
+        return {"id": id_fonte, "nome": anagrafica.nome_completo,
+                "alias": " ".join(filter(None, (anagrafica.nome, anagrafica.cognome))),
+                "codiceFiscale": str(anagrafica.codice_fiscale or "").strip().upper(),
+                "natura": "fisica" if "fisic" in tipo else "giuridica",
+                "nascita": str(getattr(anagrafica, "data_nascita", "") or ""), "fonte": fonte}
+
+    elenco = []
+    if fascicolo.id_cliente and (cliente := _runtime("get_clienti").get(fascicolo.id_cliente)):
+        elenco.append(voce("cliente", cliente, "Anagrafica cliente del fascicolo"))
+    for _parte, soggetto in _runtime("get_soggetti").parti_fascicolo(fascicolo.id):
+        elenco.append(voce(f"soggetto:{soggetto.id}", soggetto, "Soggetto collegato al fascicolo"))
+    return elenco
+
+
+def revisione_soggetto(fid: str, caso_pdp: dict[str, Any], anagrafica: dict[str, Any], ruolo: str) -> str:
+    from pct.deposito_documenti import revisione_deposito
+
+    return revisione_deposito(fid, {"caso": caso_pdp["id"], "ufficio": caso_pdp["office_name"],
+                                    "anagrafica": anagrafica, "ruolo": ruolo})
+
+
+def salva_soggetto_da_proposta(fid: str, dati: dict[str, Any]) -> dict[str, Any]:
+    from pathlib import Path
+
+    from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+    from pct.sync import FileLock
+    from web.services.tenant_paths import tenant_data_path
+
+    percorso = Path(tenant_data_path("FASCICOLI_DB", require_tenant=True))
+    with FileLock(str(percorso.parent / f".pdp-soggetti-{fid}")):
+        fascicolo = fascicolo_penale(fid)
+        caso_pdp = caso(fid, crea=False)
+        if caso_pdp is None:
+            raise LookupError("Procedimento PDP non presente.")
+        fonte = next((v for v in anagrafiche_rappresentati(fascicolo) if v["id"] == dati.get("soggettoFonte")), None)
+        ruolo = str(dati.get("ruolo") or "")
+        if fonte is None or revisione_soggetto(fid, caso_pdp, fonte, ruolo) != dati.get("revisioneSoggetto"):
+            raise ClassificazioneDepositoAggiornata("L’anagrafica o il procedimento è cambiato. Riapri la proposta.")
+        if ruolo not in {r["codice"] for r in catalogo.ruoli()}:
+            raise ValueError("Scegli il ruolo del soggetto fra quelli del PDP.")
+        esistenti = archivio().soggetti(caso_pdp["id"])
+        nome = " ".join(fonte["nome"].casefold().split())
+        codice = fonte["codiceFiscale"]
+        stesso = [s for s in esistenti if s["role_code"] == ruolo and
+                  (" ".join(s["full_name"].casefold().split()) == nome or (codice and s["tax_code"] == codice))]
+        if stesso:
+            raise ClassificazioneDepositoAggiornata("Un soggetto con questi dati e ruolo è già rappresentato nel PDP.")
+        soggetto = archivio().salva_soggetto(
+            caso_pdp["id"], full_name=fonte["nome"], role_code=ruolo, tax_code=codice,
+            subject_kind=fonte["natura"], birth_date=fonte["nascita"], source="fascicolo",
+        )
+        return soggetto_json(soggetto)
 
 
 def salva_soggetto(fid: str, dati: dict[str, Any]) -> dict[str, Any]:

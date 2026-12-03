@@ -23,14 +23,14 @@ QSP_ATTACHMENT_OCR_TEXT = (
 )
 
 
-def _seed_studio_con_moscato(tmp_path: Path):
+def _seed_studio_con_moscato(tmp_path: Path, *, multi_tenant: bool = False):
     from pct.agenda import Agenda, TipoAppuntamento
     from pct.clienti import GestioneClienti, Indirizzo, Recapiti, TipoCliente
     from pct.tenant import GestioneTenant
     from web.app import create_app
 
     _write_studio_config(tmp_path / "config" / "studio.json")
-    app = create_app(_cfg_web(tmp_path))
+    app = create_app({**_cfg_web(tmp_path), "MULTI_TENANT": multi_tenant})
     studio, admin = _seed_tenant_admin(
         app,
         studio_nome="Studio Lex Client Test",
@@ -51,6 +51,10 @@ def _seed_studio_con_moscato(tmp_path: Path):
     clienti.aggiorna(
         cliente.id,
         indirizzo_residenza=Indirizzo(via="Via Roma", civico="12", cap="89029", comune="Taurianova", provincia="RC"),
+        consenso_trattamento=True,
+        data_consenso="2026-03-15",
+        modalita_consenso="digitale",
+        tag=["Collaudo"],
         recapiti=Recapiti(
             telefono="0966123456",
             email="marco.moscato@example.test",
@@ -87,7 +91,15 @@ def _login(client, studio, admin) -> None:
 
 
 def test_assistente_context_risponde_con_dati_cliente_reali(tmp_path: Path):
+    from pct.clienti import GestioneClienti, TipoCliente
+    from pct.tenant import GestioneTenant
+
     app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    clienti = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"]))
+    clienti.nuovo(TipoCliente.PERSONA_GIURIDICA, ragione_sociale="Società Collaudo",
+                 codice_ateco="62.01", data_costituzione="2010-03-05")
+
 
     with app.test_client() as client:
         _login(client, studio, admin)
@@ -95,6 +107,20 @@ def test_assistente_context_risponde_con_dati_cliente_reali(tmp_path: Path):
             "/api/assistente/context",
             json={"question": "mi dati i dati del cliente marco moscato", "context_label": "Contesto clienti"},
         )
+
+        anagrafica = client.post("/api/assistente/context", json={
+            "question": "Mostra la scheda anagrafica del cliente Marco Moscato",
+        }).get_json()
+
+        mirata = client.post("/api/assistente/context", json={
+            "question": "Mostra il consenso del cliente Marco Moscato",
+        }).get_json()
+        mirata_societa = client.post("/api/assistente/context", json={
+            "question": "Mostra i dati societari del cliente Società Collaudo",
+        }).get_json()
+        societa = client.post("/api/assistente/context", json={
+            "question": "Mostra la scheda anagrafica del cliente Società Collaudo",
+        }).get_json()
 
     payload = response.get_json()
     answer = payload.get("answer", "")
@@ -108,6 +134,80 @@ def test_assistente_context_risponde_con_dati_cliente_reali(tmp_path: Path):
     assert "Non ho trovato dati reali sufficienti" not in answer
 
 
+    blocchi = anagrafica["lex_unified_chat"]["renderer_blocks"]
+    privacy = next(blocco for blocco in blocchi if blocco["title"] == "Consenso al trattamento")
+    assert privacy["fields"] == [
+        {"label": "Consenso registrato", "value": "Sì"},
+        {"label": "Data del consenso", "value": "2026-03-15"},
+        {"label": "Modalità del consenso", "value": "digitale"},
+    ]
+    studio = next(blocco for blocco in blocchi if blocco["title"] == "Dati dello studio")
+    assert {"label": "Tag", "value": "Collaudo"} in studio["fields"]
+    cliente, solo_consenso, _fonte = mirata["lex_unified_chat"]["renderer_blocks"]
+    assert cliente["title"] == "Moscato Marco"
+    assert solo_consenso == privacy
+    assert "marco.moscato@example.test" not in json.dumps(mirata)
+    _cliente, dati_societari, _fonte = mirata_societa["lex_unified_chat"]["renderer_blocks"]
+    assert {"label": "Codice ATECO", "value": "62.01"} in dati_societari["fields"]
+
+    scheda_societa = next(blocco for blocco in societa["lex_unified_chat"]["renderer_blocks"] if blocco["title"] == "Anagrafica")
+    assert {"label": "Codice ATECO", "value": "62.01"} in scheda_societa["fields"]
+    assert {"label": "Data di costituzione", "value": "2010-03-05"} in scheda_societa["fields"]
+
+def test_assistente_legge_campi_mirati_della_scheda_cliente(tmp_path: Path):
+    from pct.clienti import DocumentoIdentita, GestioneClienti, Indirizzo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    clienti = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"]))
+    cliente = clienti.tutti()[0]
+    clienti.aggiorna(
+        cliente.id,
+        indirizzo_domicilio=Indirizzo(via="Via Milano", civico="5"),
+        note="Richiamare al mattino.",
+        note_riservate="Nota interna assente dalla scheda nativa.",
+        provenienza="Passaparola",
+        documento=DocumentoIdentita(numero="COLLAUDO123", data_scadenza="2030-01-30"),
+    )
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        for domanda, indirizzi_attesi in (
+            ("Mostra la residenza", ["Residenza"]),
+            ("Mostra il domicilio", ["Domicilio"]),
+            ("Mostra gli indirizzi", ["Residenza", "Domicilio"]),
+        ):
+            payload = client.post("/api/assistente/context", json={
+                "question": f"{domanda} del cliente Marco Moscato",
+            }).get_json()
+            blocchi = payload["lex_unified_chat"]["renderer_blocks"]
+            assert [campo["label"] for campo in blocchi[1]["fields"]] == indirizzi_attesi
+            assert blocchi[2]["items"][0]["href"] == f"/clienti/{cliente.id}/cartella"
+
+        payload = client.post("/api/assistente/context", json={
+            "question": "Mostra i dati del documento d’identità del cliente Marco Moscato",
+        }).get_json()
+        documento = payload["lex_unified_chat"]["renderer_blocks"][1]
+        assert documento["title"] == "Documento d’identità"
+        assert {"label": "Numero", "value": "COLLAUDO123"} in documento["fields"]
+        assert {"label": "Data scadenza", "value": "2030-01-30"} in documento["fields"]
+
+
+        for richiesta, campi_attesi in (
+            ("Mostra le note", [{"label": "Note", "value": "Richiamare al mattino."}]),
+            ("Mostra i dati dello studio", [{"label": "Provenienza", "value": "Passaparola"}]),
+        ):
+            response = client.post("/api/assistente/context", json={
+                "question": f"{richiesta} del cliente Marco Moscato",
+            })
+            assert "Nota interna assente" not in response.get_data(as_text=True)
+            campi = response.get_json()["lex_unified_chat"]["renderer_blocks"][1]["fields"]
+            assert all(campo in campi for campo in campi_attesi)
+            if richiesta == "Mostra le note":
+                assert campi == campi_attesi
+
+
 def test_assistente_chat_stream_risponde_con_dati_cliente_reali(tmp_path: Path):
     app, studio, admin = _seed_studio_con_moscato(tmp_path)
 
@@ -117,6 +217,63 @@ def test_assistente_chat_stream_risponde_con_dati_cliente_reali(tmp_path: Path):
             "/api/assistente/chat",
             json={"message": "mi dati i dati del cliente marco moscato", "context_label": "Contesto clienti"},
         )
+
+        studio_nativo = client.get("/api/v1/ui/studio").get_json()
+        studio_lex = client.post("/api/assistente/chat", json={"messages": [
+            {"role": "user", "content": "Mostra il quadro organizzativo dello studio"},
+        ]})
+        raw = next(riga for riga in studio_lex.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+        quadro = json.loads(raw[6:])["payload"]
+        assert quadro["query_type"] == "organizzazione_studio"
+        nativo_clienti = next(voce for voce in studio_nativo["metrics"] if voce["id"] == "clienti")
+        scheda_clienti = next(scheda for scheda in quadro["lex_unified_chat"]["renderer_blocks"]
+                              if scheda.get("title") == nativo_clienti["label"])
+        assert {"label": "Valore", "value": str(nativo_clienti["value"])} in scheda_clienti["fields"]
+
+        nativo_archivio = next(voce for voce in studio_nativo["metricContexts"]["fascicoli"] if voce["id"] == "archiviati")
+        scheda_fascicoli = next(scheda for scheda in quadro["lex_unified_chat"]["renderer_blocks"]
+                                if scheda.get("title") == "Fascicoli")
+        dettaglio = client.post("/api/assistente/context", json={"question": scheda_fascicoli["actions"][0]["prompt"]}).get_json()
+        scheda_archivio = next(scheda for scheda in dettaglio["lex_unified_chat"]["renderer_blocks"]
+                               if scheda.get("title") == nativo_archivio["label"])
+        assert scheda_archivio["actions"][0]["href"] == nativo_archivio["href"]
+        assert {"label": "Valore", "value": str(nativo_archivio["value"])} in scheda_archivio["fields"]
+
+        elenco = client.post("/api/assistente/chat", json={"messages": [
+            {"role": "user", "content": "Mostra i clienti attivi cerca Moscato Marco"},
+        ]})
+        native = client.get("/api/v1/ui/clienti").get_json()["items"]
+        atteso = next(voce for voce in native if voce["name"] == "Moscato Marco")
+        raw = next(riga for riga in elenco.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+        payload = json.loads(raw[6:])["payload"]
+        scheda = payload["lex_unified_chat"]["renderer_blocks"][0]
+        assert payload["query_type"] == "elenco_clienti"
+        assert scheda["title"] == atteso["name"]
+        assert scheda["actions"][0]["href"] == atteso["href"]
+        export = client.post("/api/assistente/chat", json={"messages": [
+            {"role": "user", "content": f"Esporta i clienti ID {atteso['id']} in CSV"},
+        ]})
+        raw = next(riga for riga in export.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+        azione = json.loads(raw[6:])["payload"]["lex_unified_chat"]["renderer_blocks"][0]["items"][0]
+        csv = client.get(azione["href"])
+        assert csv.status_code == 200 and csv.mimetype == "text/csv"
+        assert len(csv.get_data(as_text=True).strip().splitlines()) == 2
+        assert atteso["id"] in csv.get_data(as_text=True)
+        azione_pagina = next(
+            voce for voce in payload["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+            if voce["label"] == "Esporta questa pagina in CSV"
+        )
+        assert client.get(azione_pagina["href"]).data == csv.data
+        pdf_evento = client.post("/api/assistente/chat", json={"messages": [
+            {"role": "user", "content": "Esporta i clienti attivi in PDF"},
+        ]})
+        raw = next(riga for riga in pdf_evento.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+        azione_pdf = json.loads(raw[6:])["payload"]["lex_unified_chat"]["renderer_blocks"][0]["items"][0]
+        pdf = client.get(azione_pdf["href"])
+        assert pdf.status_code == 200 and pdf.mimetype == "application/pdf"
+        assert pdf.data.startswith(b"%PDF-")
+
+
 
     stream = response.get_data(as_text=True)
     assert response.status_code == 200
@@ -270,8 +427,8 @@ def test_assistente_context_diffida_chiede_fascicolo_prima_di_compilare_senza_fo
     answer = payload.get("answer", "")
     assert response.status_code == 200
     assert payload["ok"] is True
-    # Il cliente e identificato, ma non autorizza a scegliere una pratica o
-    # a inventare una bozza: prima serve la selezione esplicita del fascicolo.
+    # L'anagrafica consente la precompilazione. La scelta del fascicolo e la
+    # creazione della bozza richiedono ancora l'intervento dell'operatore.
     assert "Moscato Marco" in answer
     assert "Quale fascicolo o procedimento vuoi collegare?" in answer
     assert "Nessuna bozza" in answer
@@ -281,3 +438,3875 @@ def test_assistente_context_diffida_chiede_fascicolo_prima_di_compilare_senza_fo
     assert "Fonti consultate" not in answer
     assert "Contesto fonte" not in answer
     assert "\ufffd" not in answer
+
+
+def test_chat_procura_legge_anagrafica_e_fascicolo_indicati(tmp_path: Path):
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    clienti = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db)
+    cliente = next(c for c in clienti.tutti() if c.codice_fiscale == "MSCMRC80A01H501Z")
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+    pratica = fascicoli.nuovo("Recupero credito Moscato", TipoFascicolo.CIVILE, id_cliente=cliente.id,
+                             nome_cliente=cliente.nome_completo, numero_rg="23", anno_rg=2026,
+                             tribunale="Tribunale di Palmi")
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(domanda):
+            response = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]})
+            assert response.status_code == 200
+            evento = next(riga for riga in response.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(evento[6:])["payload"]
+
+        risultato = chat("Genera una procura alle liti per Marco Moscato, RG 23/2026 presso il Tribunale di Palmi")
+        risposta = risultato["answer"]
+        assert "Anteprima della procura" in risposta
+        bozza = risposta.split("Anteprima della procura", 1)[1]
+        assert "MSCMRC80A01H501Z" in bozza
+        assert "Taurianova" in bozza and "Via Roma" in bozza
+        assert "Palmi" in bozza and "23/2026" in bozza
+        assert pratica.id.lower() in json.dumps(risultato, ensure_ascii=False).lower()
+        discordante = chat("Genera una procura alle liti per Marco Moscato, RG 23/2026 presso il Tribunale di Milano")
+        assert "Anteprima della procura" not in discordante["answer"]
+        assert "MSCMRC80A01H501Z" not in json.dumps(discordante, ensure_ascii=False)
+
+        from io import BytesIO
+        from zipfile import ZipFile
+
+        from pct.clienti import Indirizzo
+        from pct.document_crypto import decrypt_doc
+
+        comando_salva = f"Salva la bozza di procura nel fascicolo ID {pratica.id}"
+        proposta = chat(comando_salva)["lex_unified_chat"]["renderer_blocks"]
+        assert "Via Roma" in proposta[0]["text"]
+        prima_conferma = proposta[1]["actions"][0]["prompt"]
+        assert not fascicoli.get(pratica.id).documenti
+        clienti.aggiorna(cliente.id, indirizzo_residenza=Indirizzo(
+            via="Via Verdi", civico="5", cap="89029", comune="Taurianova", provincia="RC",
+        ))
+        assert "dati della bozza sono cambiati" in chat(prima_conferma)["answer"]
+        proposta = chat(comando_salva)["lex_unified_chat"]["renderer_blocks"]
+        assert "Via Verdi" in proposta[0]["text"]
+        conferma = proposta[1]["actions"][0]["prompt"]
+        salvata = chat(conferma)
+        assert "Procura salvata come bozza modificabile" in salvata["answer"]
+        blocco_salva = salvata["lex_unified_chat"]["renderer_blocks"][0]
+        elenco = chat(blocco_salva["items"][1]["prompt"])["lex_unified_chat"]["renderer_blocks"]
+        assert len(elenco) == 1
+        doc_id = next(campo["value"] for campo in elenco[0]["fields"] if campo["label"] == "ID documento")
+        assert doc_id in blocco_salva["items"][0]["href"]
+        archivio = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"],
+                                    studio_db=db, carica_tutto=False)
+        assert any(doc.id == doc_id for doc in archivio.get(pratica.id).documenti)
+        documento = decrypt_doc(archivio.percorso_documento(pratica.id, doc_id).read_bytes())
+        with ZipFile(BytesIO(documento)) as docx:
+            contenuto = docx.read("word/document.xml")
+        assert b"Via Verdi" in contenuto and b"MSCMRC80A01H501Z" in contenuto
+        assert db.conn.execute(
+            "SELECT name FROM sqlite_master WHERE type = 'table' AND name = 'practice_audit_events'"
+        ).fetchone() is None
+        download = client.get(f"/fascicoli/{pratica.id}/documenti/{doc_id}/scarica")
+        assert download.status_code == 200 and download.data == documento
+        audit = db.conn.execute(
+            "SELECT actor, payload_json FROM practice_audit_events WHERE fascicolo_id = ? AND event_type = ?",
+            (pratica.id, "DOC_DOWNLOADED"),
+        ).fetchone()
+        assert audit["actor"] == admin.username
+        assert json.loads(audit["payload_json"])["document_id"] == doc_id
+        traccia = chat(f"Mostra l’audit del documento id {doc_id} del fascicolo id {pratica.id}")
+        scaricato, _fonte = traccia["lex_unified_chat"]["renderer_blocks"]
+        assert scaricato["title"] == "Documento scaricato"
+        assert {"label": "Operatore", "value": admin.username} in scaricato["fields"]
+        assert doc_id in scaricato["actions"][0]["href"]
+        assert "non è più valida" in chat(conferma)["answer"]
+
+
+def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path: Path, monkeypatch):
+    from hashlib import sha256
+    import fitz
+
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    cliente = next(iter(GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).tutti()))
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+
+    def archivia_sentenza(ufficio, esito):
+        fascicolo = fascicoli.nuovo(f"Contenzioso Moscato - {ufficio}", TipoFascicolo.CIVILE,
+                                    id_cliente=cliente.id, nome_cliente=cliente.nome_completo,
+                                    numero_rg="23", anno_rg=2026, tribunale=f"Tribunale di {ufficio}")
+        with fitz.open() as pdf:
+            pagina = pdf.new_page()
+            pagina.insert_text((60, 60), f"TRIBUNALE DI {ufficio.upper()}\nRG 23/2026\nSENTENZA\n"
+                               "Tra Marco Moscato e la controparte.\nIn fatto: controversia contrattuale.\n"
+                               "In diritto: il giudice esamina i documenti prodotti.")
+            pdf.new_page().insert_text((60, 60), f"P.Q.M.\nIl Tribunale {esito}.")
+            originale = pdf.tobytes()
+        doc = fascicoli.aggiungi_documento(
+            fascicolo.id, f"Sentenza {ufficio}.pdf", TipoDocumento.SENTENZA, originale,
+            id_documento_portale="DOC-PALMI" if ufficio == "Palmi" else "",
+        )
+        return fascicolo, doc, originale
+
+    palmi, doc_palmi, originale_palmi = archivia_sentenza("Palmi", "accoglie la domanda")
+    palmi = fascicoli.aggiorna(palmi.id, codice_ufficio_portale="PALMI")
+    reggio, doc_reggio, originale_reggio = archivia_sentenza("Reggio Calabria", "rigetta la domanda")
+    altra_versione = fascicoli.aggiungi_documento(
+        palmi.id, "Copia diversa di prova.pdf", TipoDocumento.ALTRO, originale_reggio,
+    )
+
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(storia):
+            response = client.post("/api/assistente/chat", json={"messages": storia})
+            assert response.status_code == 200
+            evento = next(riga for riga in response.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(evento[6:])["payload"]
+
+        def verifica_file(domanda):
+            return chat([{"role": "user", "content": domanda}])
+
+        impronta = verifica_file(f"Calcola impronta SHA-256 del documento ID {doc_palmi.id} del fascicolo ID {palmi.id}")
+        assert impronta["query_type"] == "impronta_documenti"
+        assert sha256(originale_palmi).hexdigest() in json.dumps(impronta)
+        assert "coincidono byte per byte" in verifica_file(
+            f"Confronta i documenti ID {doc_palmi.id} e ID {doc_palmi.id} del fascicolo ID {palmi.id}"
+        )["answer"]
+        assert "contenuti binari diversi" in verifica_file(
+            f"Confronta i documenti ID {doc_palmi.id} e ID {altra_versione.id} del fascicolo ID {palmi.id}"
+        )["answer"]
+        confronto_testi = verifica_file(
+            f"Confronta il testo dei documenti ID {doc_palmi.id} e ID {altra_versione.id} del fascicolo ID {palmi.id}"
+        )
+        differenze = next(blocco["text"] for blocco in confronto_testi["lex_unified_chat"]["renderer_blocks"]
+                          if blocco["type"] == "document_text")
+        assert "Rimossa" in differenze and "accoglie la domanda" in differenze
+        assert "Aggiunta" in differenze and "rigetta la domanda" in differenze
+        assert "non è disponibile nel fascicolo indicato" in verifica_file(
+            f"Confronta i documenti ID {doc_palmi.id} e ID {doc_reggio.id} del fascicolo ID {palmi.id}"
+        )["answer"]
+
+        storia = [{"role": "user", "content": "Mostra la sentenza del cliente Marco Moscato con RG 23/2026"}]
+        scelta = chat(storia)
+        assert "Indica anche l’ufficio giudiziario" in scelta["answer"]
+        assert not any(b["type"] == "sentenza_pdf" for b in scelta["lex_unified_chat"]["renderer_blocks"])
+        storia.extend([
+            {"role": "assistant", "content": scelta["answer"]},
+            {"role": "user", "content": "Tribunale di Palmi"},
+        ])
+        sentenza = chat(storia)
+        blocchi = sentenza["lex_unified_chat"]["renderer_blocks"]
+        pdf = next(b for b in blocchi if b["type"] == "sentenza_pdf")
+        assert palmi.id in pdf["href"] and doc_palmi.id in pdf["href"]
+        assert reggio.id not in pdf["href"]
+        risposta_pdf = client.get(pdf["href"])
+        assert risposta_pdf.mimetype == "application/pdf"
+        assert risposta_pdf.data == originale_palmi
+        riscontro = next(b for b in blocchi if b.get("title") == "Riscontro sull’intestazione del PDF")
+        campi_riscontro = {riga["label"]: riga["value"] for riga in riscontro["fields"]}
+        assert campi_riscontro["Ufficio registrato"] == "Tribunale di Palmi"
+        assert campi_riscontro["Confronto ufficio"] == "Coincide"
+        assert campi_riscontro["Confronto RG"] == "Coincide"
+        assert campi_riscontro["SHA-256 del PDF archiviato"] == sha256(originale_palmi).hexdigest()
+        scheda_allineamento = next(b for b in blocchi if b.get("title") == "Allineamento del fascicolo con PolisWeb")
+        stato_allineamento = {riga["label"]: riga["value"] for riga in scheda_allineamento["fields"]}
+        assert stato_allineamento["Riscontro del documento"] == "Da verificare nel catalogo PolisWeb"
+        assert stato_allineamento["Consultazione del registro"] == "Eseguibile con «Verifica con PolisWeb»"
+        assert stato_allineamento["Confronto con l’originale ministeriale"] == "Confronto dei byte da eseguire"
+        storia.extend([
+            {"role": "assistant", "content": sentenza["answer"]},
+            {"role": "user", "content": "Fammi una sintesi"},
+        ])
+        sintesi = chat(storia)
+        testo = next(b["text"] for b in sintesi["lex_unified_chat"]["renderer_blocks"] if b["type"] == "document_text")
+        assert "accoglie la domanda" in testo
+        assert "rigetta la domanda" not in testo
+        azione_sintesi = next(
+            voce for blocco in blocchi for voce in blocco.get("items", [])
+            if isinstance(voce, dict) and voce.get("label") == "Sintetizza questo PDF"
+        )
+        sintesi_da_pulsante = verifica_file(azione_sintesi["prompt"])
+        blocchi_sintesi = sintesi_da_pulsante["lex_unified_chat"]["renderer_blocks"]
+        fonte = next(b for b in blocchi_sintesi if b["type"] == "actions")
+        pagina_pdf = next(item for item in fonte["items"] if item["label"] == "Apri il PDF a pagina 1")
+        assert pagina_pdf["href"] == pdf["href"] + "#page=1"
+        assert client.get(pagina_pdf["href"].split("#", 1)[0]).data == originale_palmi
+
+        from urllib.parse import parse_qs, urlsplit
+
+        from web.services import polisweb_fascicolo_sync
+
+        consultazioni = []
+
+        def verifica_per_rg(fascicolo, **_):
+            consultazioni.append(fascicolo.id)
+            return {"ok": False, "requires_local_signer": True, "message": "Riscontro con smart card."}
+
+        monkeypatch.setattr(polisweb_fascicolo_sync, "verifica_fascicolo_nel_registro", verifica_per_rg)
+        for domanda, risposta in (
+            ("Verifica il fascicolo RG 23/2026 con PolisWeb", "Indica anche l’ufficio giudiziario"),
+            ("Verifica il fascicolo RG 23/2026 presso Tribunale di Roma con PolisWeb", "non è accessibile"),
+        ):
+            assert risposta in chat([{"role": "user", "content": domanda}])["answer"]
+        assert not consultazioni
+        for ufficio in ("Tribunale di Palmi", "PALMI"):
+            esito = chat([{"role": "user", "content": f"Verifica il fascicolo RG 23/2026 presso {ufficio} con PolisWeb"}])
+            assert esito["query_type"] == "verifica_polisweb"
+        assert consultazioni == [palmi.id, palmi.id]
+        ambigua = chat([{"role": "user", "content": (
+            f"Verifica il fascicolo RG 23/2026 documento id {doc_palmi.id} "
+            f"con impronta {sha256(originale_palmi).hexdigest()} con PolisWeb"
+        )}])
+        opzioni = ambigua["lex_unified_chat"]["renderer_blocks"][0]["items"]
+        assert len(opzioni) == 2
+        scelta_palmi = next(opzione for opzione in opzioni if opzione["label"].startswith("Tribunale di Palmi"))
+        assert f"documento id {doc_palmi.id} con impronta {sha256(originale_palmi).hexdigest()}" in scelta_palmi["prompt"]
+        scelta_reggio = next(opzione for opzione in opzioni if opzione["label"].startswith("Tribunale di Reggio Calabria"))
+        errato = chat([{"role": "user", "content": scelta_reggio["prompt"]}])
+        assert "La sentenza indicata non è disponibile nel fascicolo" in errato["answer"]
+        impronta_errata = scelta_palmi["prompt"].replace(sha256(originale_palmi).hexdigest(), "0" * 64)
+        alterato = chat([{"role": "user", "content": impronta_errata}])
+        assert "Il PDF della sentenza è cambiato o non è leggibile" in alterato["answer"]
+        assert consultazioni == [palmi.id, palmi.id]
+        chat([{"role": "user", "content": scelta_palmi["prompt"]}])
+        assert consultazioni == [palmi.id, palmi.id, palmi.id]
+
+        senza_id = chat([{"role": "user", "content": (
+            "Mostra la sentenza del cliente Marco Moscato con RG 23/2026 presso Tribunale di Reggio Calabria"
+        )}])
+        azione_reggio = next(voce for blocco in senza_id["lex_unified_chat"]["renderer_blocks"]
+                             if blocco["type"] == "actions" for voce in blocco["items"]
+                             if voce["label"] == "Verifica i dati del fascicolo con PolisWeb")
+        assert f"documento id {doc_reggio.id} con impronta {sha256(originale_reggio).hexdigest()}" in azione_reggio["prompt"]
+        riscontro_reggio = chat([{"role": "user", "content": azione_reggio["prompt"]}])
+        stato, opzioni_reggio = riscontro_reggio["lex_unified_chat"]["renderer_blocks"]
+        assert any("Identificativo PolisWeb del PDF assente" in valore["value"] for valore in stato["fields"])
+        parametri_reggio = parse_qs(urlsplit(opzioni_reggio["items"][0]["href"]).query)
+        assert parametri_reggio["fascicolo_id"] == [reggio.id]
+        assert "id_documento" not in parametri_reggio
+        assert consultazioni[-1] == reggio.id
+        assert opzioni_reggio["items"][0]["label"] == "Verifica il fascicolo con smart card"
+        assert {"label": "SHA-256 del PDF archiviato", "value": sha256(originale_reggio).hexdigest()} in stato["fields"]
+
+        from web.bootstrap.fascicoli_document_helpers import percorso_documento_lettura
+
+        percorso_reggio = percorso_documento_lettura(fascicoli, reggio.id, doc_reggio.id)
+        bytes_archiviati = percorso_reggio.read_bytes()
+        richieste_prima = list(consultazioni)
+        try:
+            percorso_reggio.write_bytes(originale_palmi)
+            cambiato = chat([{"role": "user", "content": azione_reggio["prompt"]}])
+            assert "Il PDF della sentenza è cambiato" in cambiato["answer"]
+            assert consultazioni == richieste_prima
+        finally:
+            percorso_reggio.write_bytes(bytes_archiviati)
+
+
+        def fascicolo_remoto(fascicolo, *, auth_mode, documento_portale, cliente):
+            assert fascicolo.id == palmi.id
+            assert documento_portale == "DOC-PALMI"
+            return {
+                "ok": True, "occorrenze_documento": 1, "riscontro_documento": "metadati",
+                "consultato_il": "2026-03-10T10:00:00+01:00", "numero": 23, "anno": 2026,
+                "ufficio": "Tribunale di Palmi", "codice_ufficio": "PALMI", "registro": "SICID",
+                "id_fascicolo": "PRATICA-PALMI", "riscontro_cliente": "identificativo",
+            }
+
+        azione = next(voce for blocco in blocchi if blocco["type"] == "actions" for voce in blocco["items"]
+                      if voce["label"] == "Verifica con PolisWeb")
+        monkeypatch.setattr(polisweb_fascicolo_sync, "verifica_fascicolo_nel_registro", lambda *args, **kwargs: {
+            "ok": False, "requires_local_signer": True,
+            "message": "Il riscontro con il registro richiede la smart card.",
+        })
+        da_verificare = chat([{"role": "user", "content": azione["prompt"]}])
+        stato, opzioni = da_verificare["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Stato", "value": "Da completare con smart card"} in stato["fields"]
+        assert {"label": "Contenuto PDF", "value": "Confronto dei byte non eseguito"} in stato["fields"]
+        assert opzioni["items"][0]["label"] == "Verifica con smart card"
+        assistita = parse_qs(urlsplit(opzioni["items"][0]["href"]).query)
+        assert assistita["impronta_documento_archiviato"] == [sha256(originale_palmi).hexdigest()]
+        assert not any("originale ministeriale" in voce["label"] for voce in opzioni["items"])
+        monkeypatch.setattr(polisweb_fascicolo_sync, "verifica_fascicolo_nel_registro", fascicolo_remoto)
+        esito_pst = chat([{"role": "user", "content": azione["prompt"]}])
+        scheda_pst, azioni_pst = esito_pst["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Contenuto PDF", "value": "Confronto dei byte non eseguito"} in scheda_pst["fields"]
+        confronto = azioni_pst["items"][0]
+        assert confronto["label"] == "Confronta il PDF archiviato con l’originale ministeriale"
+        parametri = parse_qs(urlsplit(confronto["href"]).query)
+        assert parametri["id_documento"] == ["DOC-PALMI"]
+        assert parametri["id_documento_archiviato"] == [doc_palmi.id]
+        assert parametri["impronta_documento_archiviato"] == [sha256(originale_palmi).hexdigest()]
+
+        def deposito_remoto_discordante(*args, **kwargs):
+            return {
+                **fascicolo_remoto(*args, **kwargs),
+                "riscontro_documento": "deposito_discordante",
+                "sub_procedimento": "2",
+            }
+
+        monkeypatch.setattr(polisweb_fascicolo_sync, "verifica_fascicolo_nel_registro", deposito_remoto_discordante)
+        difforme = chat([{"role": "user", "content": azione["prompt"]}])
+        assert "Il documento presenta dati discordanti e il PDF non è stato confrontato." in difforme["answer"]
+        scheda_difforme, azioni_difformi = difforme["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Subprocedimento", "value": "2"} in scheda_difforme["fields"]
+        assert not any("originale ministeriale" in voce["label"] for voce in azioni_difformi["items"])
+        monkeypatch.setattr(polisweb_fascicolo_sync, "verifica_fascicolo_nel_registro", fascicolo_remoto)
+
+        richiesta_pst = {
+            "verifica_fascicolo_id": palmi.id, "verifica_documento_archiviato": doc_palmi.id,
+            "verifica_impronta_documento": sha256(originale_palmi).hexdigest(),
+            "target_document": {"idDocumento": "DOC-PALMI"},
+            "selection": {"payload": {
+                "numero": "23", "anno": "2026", "nome_ufficio": "Tribunale di Palmi",
+                "codice_ufficio": palmi.codice_ufficio_portale, "registro_portale": "SICID",
+            }},
+        }
+        voce_catalogo = {"id_documento": "DOC-PALMI", "numero_fascicolo": "23", "anno_fascicolo": "2026"}
+
+        def anteprima_pst(voci):
+            risposta = client.post("/api/portali/pst/acquisizione/preview", json={**richiesta_pst, "documenti": voci})
+            return risposta.get_json()["preview"]["riscontro_pst"]
+
+        duplicata = anteprima_pst([voce_catalogo, voce_catalogo])
+        assert len(duplicata["documenti"]) == 2 and "download_archivio" not in duplicata
+        discordante_pst = anteprima_pst([{**voce_catalogo, "sub_procedimento": "99"}])
+        assert discordante_pst["metadati_documento_discordanti"] and "download_archivio" not in discordante_pst
+        fascicoli.sincronizza_deposito_portale(
+            palmi.id, fonte="PolisWeb / PST", id_deposito_esterno="B-PALMI",
+            documenti_portale=[{**voce_catalogo, "nome": "Sentenza Palmi.pdf", "data_deposito": "2026-12-01"}],
+        )
+        deposito_discordante = anteprima_pst([{**voce_catalogo, "id_deposito": "B-ERRATA"}])
+        assert deposito_discordante["deposito_documento_discordante"]
+        assert "download_archivio" not in deposito_discordante and "confronta_p7m" not in deposito_discordante
+        verificata = anteprima_pst([voce_catalogo])
+        assert verificata["procedimento"] == {
+            "numero": "23", "anno": "2026", "ufficio": "Tribunale di Palmi",
+            "codice_ufficio": palmi.codice_ufficio_portale, "registro": "SICID", "sub_procedimento": "",
+        }
+        altro_ufficio = {**richiesta_pst["selection"]["payload"], "nome_ufficio": "Tribunale di Reggio Calabria"}
+        non_riscontrato = client.post("/api/portali/pst/acquisizione/preview", json={
+            **richiesta_pst, "selection": {"payload": altro_ufficio}, "documenti": [voce_catalogo],
+        }).get_json()["preview"]["riscontro_pst"]
+        assert non_riscontrato == {}
+        assert client.get(verificata["download_archivio"]).data == originale_palmi
+
+        from tests.buste_firma_fixtures import busta_p7m
+
+        assert "confronta_p7m" not in duplicata and "confronta_p7m" not in discordante_pst
+        url_p7m = verificata["confronta_p7m"]
+        stesso = client.post(url_p7m, data=busta_p7m(originale_palmi), content_type="application/pkcs7-mime")
+        assert stesso.get_json() == {"ok": True, "identici": True, "firma_busta": "assente"}
+        from tests.test_pec_allegati_firmati import _busta_cades
+
+        firmato = client.post(url_p7m, data=_busta_cades(originale_palmi), content_type="application/pkcs7-mime")
+        assert firmato.get_json() == {"ok": True, "identici": True, "firma_busta": "integrita_verificata"}
+        diverso = client.post(url_p7m, data=busta_p7m(originale_palmi + b"%altra versione"),
+                              content_type="application/pkcs7-mime")
+        assert diverso.get_json() == {"ok": True, "identici": False, "firma_busta": "assente"}
+        invalida = client.post(url_p7m, data=originale_palmi, content_type="application/pkcs7-mime")
+        assert invalida.status_code == 422
+
+        domanda_base = "Mostra la sentenza del cliente Marco Moscato con RG 23/2026 ufficio Tribunale di Palmi"
+        pagina = chat([
+            {"role": "user", "content": domanda_base},
+            {"role": "user", "content": "Fammi una sintesi"},
+            {"role": "user", "content": "Apri pagina 2 della sentenza"},
+        ])
+        [anteprima_pdf] = [riga for riga in pagina["lex_unified_chat"]["renderer_blocks"] if riga["type"] == "sentenza_pdf"]
+        assert anteprima_pdf["href"] == (
+            f"/fascicoli/{palmi.id}/documenti/{doc_palmi.id}/visualizza"
+            f"?impronta={sha256(originale_palmi).hexdigest()}#page=2"
+        )
+        pagina_precedente = chat([
+            {"role": "user", "content": domanda_base},
+            {"role": "user", "content": "Fammi una sintesi"},
+            {"role": "user", "content": "Apri pagina 2 della sentenza"},
+            {"role": "user", "content": "Apri pagina 1 della sentenza"},
+        ])
+        [anteprima_precedente] = [riga for riga in pagina_precedente["lex_unified_chat"]["renderer_blocks"]
+                                 if riga["type"] == "sentenza_pdf"]
+        assert anteprima_precedente["href"] == anteprima_pdf["href"].removesuffix("#page=2") + "#page=1"
+        fuori = chat([{"role": "user", "content": (
+            f"Apri pagina 99 della sentenza id {doc_palmi.id} del fascicolo id {palmi.id}"
+        )}])
+        assert "Indica una pagina da 1 a" in fuori["answer"]
+        assert all(riga["type"] != "sentenza_pdf" for riga in fuori["lex_unified_chat"]["renderer_blocks"])
+
+        memoria = pagina["riferimento_sentenza"]
+        domanda_riscontro = "Verificala con l’ufficio giudiziario"
+        risposta_riscontro = client.post("/api/assistente/context", json={
+            "question": domanda_riscontro, "riferimento_sentenza": memoria,
+        }).get_json()
+        assert risposta_riscontro["question"] == domanda_riscontro
+        assert risposta_riscontro["query_type"] == "verifica_polisweb"
+        azione_riscontro = risposta_riscontro["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]
+        assert azione_riscontro["href"] == confronto["href"]
+        senza_memoria = client.post("/api/assistente/context", json={"question": domanda_riscontro}).get_json()
+        assert "indicando cliente, R.G. e ufficio giudiziario" in senza_memoria["answer"]
+        for domanda, titolo in (("Fammi una sintesi", "Sintesi per estratti"),
+                                ("Mostra il dispositivo della sentenza", "Dispositivo")):
+            seguito = client.post("/api/assistente/context", json={
+                "question": domanda, "riferimento_sentenza": memoria,
+            }).get_json()
+            assert seguito["riferimento_sentenza"] == memoria
+            assert any(riga.get("title") == titolo for riga in seguito["lex_unified_chat"]["renderer_blocks"])
+        percorso_pdf = fascicoli.percorso_documento(palmi.id, doc_palmi.id)
+        percorso_pdf.write_bytes(originale_reggio)
+        for operazione in ("Mostra", "Sintetizza"):
+            conflitto = chat([{"role": "user", "content": (
+                f"{operazione} la sentenza del cliente Marco Moscato con RG 23/2026 ufficio Tribunale di Palmi"
+            )}])
+            assert "intestazione del PDF è in conflitto con il fascicolo" in conflitto["answer"]
+            assert "Ufficio giudiziario discordante" in conflitto["answer"]
+            blocchi_conflitto = conflitto.get("lex_unified_chat", {}).get("renderer_blocks", [])
+            assert not any(b["type"] in {"sentenza_pdf", "document_text", "actions"} for b in blocchi_conflitto)
+        percorso_pdf.write_bytes(originale_palmi + b"\n% nuova versione di prova\n")
+        assert client.get(verificata["download_archivio"]).status_code == 409
+        assert client.head(verificata["download_archivio"]).status_code == 409
+        riscontro_obsoleto = client.post("/api/assistente/context", json={
+            "question": domanda_riscontro, "riferimento_sentenza": memoria,
+        }).get_json()
+        assert "Il PDF della sentenza è cambiato" in riscontro_obsoleto["answer"]
+        assert not riscontro_obsoleto.get("lex_unified_chat")
+        for domanda in ("Apri pagina 2 della sentenza", "Fammi una sintesi", "Mostra il dispositivo della sentenza"):
+            obsoleta = client.post("/api/assistente/context", json={
+                "question": domanda, "riferimento_sentenza": memoria,
+            }).get_json()
+            assert "La sentenza è cambiata" in obsoleta["answer"]
+            assert not obsoleta.get("lex_unified_chat")
+
+
+
+def test_assistente_legge_le_viste_di_amministrazione(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    base = "/api/v1/ui/amministrazione"
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        views = (
+            ("Mostra il riepilogo di amministrazione", "", "Amministrazione"),
+            ("Mostra la prontezza del prodotto", "/prontezza-prodotto", "Prontezza prodotto"),
+            ("Verifica la consistenza dei dati dello studio", "/consistenza-dati", "Coerenza dati"),
+        )
+        for question, suffix, title in views:
+            native = client.get(base + suffix)
+            assert native.status_code == 200
+            assert native.get_json()["ok"], native.get_json()
+            response = client.post("/api/assistente/context", json={"question": question})
+            assert response.status_code == 200
+            chat = response.get_json()["lex_unified_chat"]
+            assert chat["engine"] == title
+            blocks = chat["renderer_blocks"]
+            assert blocks[0]["fields"]
+            if not suffix:
+                assert blocks[0]["fields"][0]["value"] == str(native.get_json()["metrics"][0]["value"])
+                sezioni = [s for s in native.get_json()["sections"] if s["kind"] in {"roles", "security"}]
+                assert blocks[1:-1] == [
+                    {"type": "client_card", "title": sezione["title"], "fields": [
+                        {"label": voce["label"], "value": str(voce["value"])} for voce in sezione["items"]
+                    ]}
+                    for sezione in sezioni
+                ]
+            elif suffix == "/prontezza-prodotto":
+                assert blocks[0]["fields"][0]["value"] == str(native.get_json()["summary"]["total"])
+            else:
+                assert blocks[0]["title"] == native.get_json()["domains"][0]["label"]
+                assert blocks[0]["fields"][0]["value"] == str(native.get_json()["domains"][0]["records"])
+
+        amministrazione = client.get(base).get_json()
+        risposta_moduli = client.post("/api/assistente/context", json={
+            "question": "Elenca i moduli di amministrazione protetti",
+        }).get_json()
+        scheda_moduli, azioni_moduli, _link = risposta_moduli["lex_unified_chat"]["renderer_blocks"]
+        assert scheda_moduli["title"] == "Aree protette"
+        assert azioni_moduli["items"] == [
+            {"label": modulo["label"], "href": modulo["href"]}
+            for modulo in amministrazione["legacy_routes"]
+        ]
+        categoria = next(sezione for sezione in amministrazione["sections"] if sezione["kind"] == "permissions")
+        risposta_permessi = client.post("/api/assistente/context", json={
+            "question": f'Mostra i permessi della categoria "{categoria["title"]}"',
+        }).get_json()
+        scheda_permessi = risposta_permessi["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda_permessi["title"] == categoria["title"]
+        assert scheda_permessi["fields"] == [
+            {"label": riga["label"], "value": f"{riga['id']} · {riga['value']} ruoli predefiniti"}
+            for riga in categoria["items"]
+        ]
+
+        consistenza = client.get(base + "/consistenza-dati").get_json()
+        area = next(riga for riga in consistenza["domains"] if riga["id"] == "identita")
+        risposta_area = client.post("/api/assistente/context", json={
+            "question": 'Controlla la coerenza dei dati per "Identità e audit"',
+        }).get_json()
+        scheda_area = risposta_area["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda_area["title"] == area["label"]
+        campi_area = {riga["label"]: riga["value"] for riga in scheda_area["fields"]}
+        assert campi_area["Origine"] == consistenza["sourceOfTruth"]
+        for tabella in area["tables"]:
+            assert campi_area[tabella["table"]] == str(tabella["count"])
+
+        registro = client.get(base + "/prontezza-prodotto").get_json()
+        funzione = registro["capabilities"][0]
+        dettaglio = client.post("/api/assistente/context", json={
+            "question": f'Mostra la prontezza della funzione "{funzione["id"]}"',
+        }).get_json()
+        scheda, *prove, _link = dettaglio["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == funzione["module"]
+        campi = {riga["label"]: riga["value"] for riga in scheda["fields"]}
+        assert campi["Stato"] == funzione["statusLabel"]
+        assert campi["Prossimo passo"] == funzione["nextAction"]
+        assert [prova["title"] for prova in prove] == [prova["label"] for prova in funzione["evidence"]]
+
+
+def test_assistente_filtra_e_pagina_eventi_di_coerenza_dati(tmp_path: Path):
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    timestamp = "2026-01-01T10:00:00Z"
+    with StudioDB.get(paths["STUDIO_DB"]).conn as conn:
+        for i in range(53):
+            evento = f"collaudo-{i:02d}"
+            stato = "FAILED" if i < 52 else "PENDING"
+            conn.execute(
+                "INSERT INTO transactional_outbox "
+                "(id, tenant_id, aggregate_type, aggregate_id, aggregate_version, event_type, "
+                "idempotency_key, actor_id, correlation_id, payload_json, status, available_at, created_at) "
+                "VALUES (?, ?, 'fascicolo', ?, 1, 'fascicolo.verifica', ?, ?, ?, ?, ?, ?, ?)",
+                (evento, studio.slug, evento, evento, "attore-riservato", evento,
+                 '{"segreto":"payload-riservato"}', stato, timestamp, timestamp),
+            )
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        native = client.get(
+            "/api/v1/ui/amministrazione/consistenza-dati",
+            query_string={"stato_eventi": "FAILED", "q_eventi": "collaudo-", "pagina_eventi": 2},
+        ).get_json()["events"]
+        assert native["total"] == 52
+        response = client.post("/api/assistente/context", json={
+            "question": 'Elenca gli eventi di coerenza dati falliti cerca "collaudo-" pagina 2',
+        })
+
+    assert response.status_code == 200
+    raw = response.get_data(as_text=True)
+    assert "payload-riservato" not in raw
+    assert "attore-riservato" not in raw
+    blocks = response.get_json()["lex_unified_chat"]["renderer_blocks"]
+    summary = {field["label"]: field["value"] for field in blocks[0]["fields"]}
+    assert summary == {"Eventi trovati": "52", "Pagina": "2", "Stato": "FAILED", "Ricerca": "collaudo-"}
+    assert [block["fields"][0]["value"] for block in blocks[1:-1]] == [row["id"] for row in native["records"]]
+
+
+def test_assistente_legge_programmazione_backup_dello_studio(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        native = client.get("/api/v1/ui/backup")
+        assert native.status_code == 200
+        assert native.get_json()["ok"]
+        stato = native.get_json()["status"]
+        response = client.post("/api/assistente/context", json={
+            "question": "Mostra la programmazione dei backup automatici",
+        })
+
+    assert response.status_code == 200
+    pianificazione, componenti, _link = response.get_json()["lex_unified_chat"]["renderer_blocks"]
+    campi = {riga["label"]: riga["value"] for riga in pianificazione["fields"]}
+    assert campi["Backup automatico"] == ("Attivo" if stato["automaticEnabled"] else "Disattivato")
+    assert campi["Massimo copie"] == str(stato["maxBackups"])
+    assert [riga["label"] for riga in componenti["fields"]] == [
+        voce["label"] for voce in stato["configuredComponents"]
+    ]
+
+
+def test_assistente_abilita_e_imposta_orario_backup_in_una_conferma(tmp_path: Path, monkeypatch, request):
+    from datetime import datetime
+    from threading import Event
+
+    from apscheduler.events import EVENT_JOB_ERROR, EVENT_JOB_EXECUTED
+    from pct.scheduler_worker import start_scheduler_worker
+    from pct.daily_plan.clock import ROME_TZ
+    from pct.scheduler_backup_studi import esegui_backup_studi
+    from tests.test_legal_updates_pipeline import _seed_platform_superadmin
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    altro_studio, altro_admin = _seed_tenant_admin(
+        app, studio_nome="Secondo studio collaudo", studio_slug="secondo-studio-collaudo",
+    )
+    username_piattaforma, password_piattaforma = _seed_platform_superadmin(app)
+    richiesta_cronologia = {"question": "Mostra la cronologia delle pianificazioni id backup_pianificato_studi"}
+    assert app.config["MULTI_TENANT"]
+    app.config.update(BACKUP_ORA="03:10", WA_REMINDER_ORA="20:05", IUSENTRA_DISABLE_BACKUP_JOBS="0")
+    monkeypatch.delenv("PCT_DISABLE_SCHEDULER", raising=False)
+    monkeypatch.delenv("PCT_SCHEDULER_RUNNING", raising=False)
+    monkeypatch.setenv("IUSENTRA_DISABLE_BACKUP_JOBS", "0")
+    monkeypatch.setattr(
+        "web.services.archivio_letture_runtime.riprendi_eventi_lettura",
+        lambda app: {"tenant": 1, "trovati": 0, "avviati": 0},
+    )
+    worker = start_scheduler_worker({
+        **_cfg_web(tmp_path), "MULTI_TENANT": True, "IUSENTRA_DISABLE_BACKUP_JOBS": "0",
+    })
+    scheduler = worker.config["PCT_SCHEDULER"]
+    request.addfinalizer(lambda: scheduler.shutdown(wait=True))
+    job = scheduler.get_job("backup_pianificato_studi")
+    assert str(job.trigger.timezone) == "Europe/Rome"
+    assert worker is not app
+
+    with app.test_client() as altro_client:
+        _login(altro_client, altro_studio, altro_admin)
+        iniziale_altro = altro_client.get("/api/v1/ui/impostazioni").get_json()["scheduler"]
+        scheduler_altro = {**iniziale_altro, "backup_abilitato": False, "backup_ora": "05:47"}
+        modifica = altro_client.post("/api/v1/ui/impostazioni/scheduler", json=scheduler_altro)
+        assert modifica.status_code == 200
+        assert altro_client.get("/api/v1/ui/backup").get_json()["backups"] == []
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        url = "/api/v1/ui/impostazioni"
+        iniziale = client.get(url).get_json()["scheduler"]
+        proposta = client.post("/api/assistente/context", json={
+            "question": "Abilita il backup automatico alle 05:47",
+        }).get_json()
+        scheda = proposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Nuovo valore", "value": "Attiva · 05:47"} in scheda["fields"]
+        assert client.get(url).get_json()["scheduler"] == iniziale
+        conferma = {"question": scheda["actions"][0]["prompt"]}
+        esito = client.post("/api/assistente/context", json=conferma).get_json()
+        assert "Preferenza salvata" in esito["answer"]
+        nuovo = client.get(url).get_json()["scheduler"]
+        assert nuovo == {**iniziale, "backup_abilitato": True, "backup_ora": "05:47"}
+        assert app.config["BACKUP_ORA"] == "03:10"
+        assert app.config["WA_REMINDER_ORA"] == "20:05"
+        ripetizione = client.post("/api/assistente/context", json=conferma).get_json()
+        assert "non è più valida" in ripetizione["answer"]
+
+        adesso = datetime(2026, 12, 3, 5, 47, tzinfo=ROME_TZ)
+        anticipato = esegui_backup_studi(worker, adesso=adesso.replace(minute=46))
+        assert anticipato["backups"] == {}
+        completato = Event()
+        risultati = []
+
+        def registra(evento):
+            if evento.job_id == job.id:
+                risultati.append(evento)
+                completato.set()
+
+        scheduler.add_listener(registra, EVENT_JOB_EXECUTED | EVENT_JOB_ERROR)
+        job.modify(kwargs={"adesso": adesso}, next_run_time=datetime.now(ROME_TZ))
+        assert completato.wait(15), "Il worker non ha completato il backup di collaudo"
+        assert risultati[0].exception is None
+        esecuzione = risultati[0].retval
+        assert esecuzione["ok"], esecuzione
+        assert set(esecuzione["backups"]) == {studio.slug}
+        from pct.scheduler_registry import scheduler_registry_repository
+
+        repo = scheduler_registry_repository(worker.config)
+        run, = repo.list_recent_runs(10, job_id=job.id)
+        assert run["status"] == "completed"
+        negato = client.post("/api/assistente/context", json=richiesta_cronologia).get_json()
+        assert "amministratore di piattaforma" in negato["answer"]
+        assert run["run_id"] not in str(negato)
+        assert esegui_backup_studi(worker, adesso=adesso)["backups"] == {}
+        copie = client.get("/api/v1/ui/backup").get_json()["backups"]
+        assert [copia["id"] for copia in copie] == [esecuzione["backups"][studio.slug]]
+        esito_lex = client.post("/api/assistente/context", json={
+            "question": "Mostra l’ultimo backup automatico dello studio",
+        }).get_json()
+        assert "Completato" in esito_lex["answer"]
+        scheda_esito = esito_lex["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Giorno pianificato", "value": "2026-12-03"} in scheda_esito["fields"]
+
+
+    with app.test_client() as altro_client:
+        _login(altro_client, altro_studio, altro_admin)
+        assert altro_client.get("/api/v1/ui/impostazioni").get_json()["scheduler"] == scheduler_altro
+        assert altro_client.get("/api/v1/ui/backup").get_json()["backups"] == []
+
+
+    with app.test_client() as piattaforma:
+        login = piattaforma.post("/login", data={
+            "username": username_piattaforma, "password": password_piattaforma,
+        })
+        assert login.status_code == 302
+        risposta = piattaforma.post("/api/assistente/context", json=richiesta_cronologia)
+        assert risposta.status_code == 200
+        scheda = risposta.get_json()["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["title"] == "Backup automatici degli studi"
+        assert {"label": "ID esecuzione", "value": run["run_id"]} in scheda["fields"]
+
+
+def test_assistente_legge_proposte_scadenze_pdf_del_fascicolo(tmp_path: Path):
+    import time
+
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+    from tests.test_pdf_deadline_import import _pdf_with_deadline_and_link
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    fascicoli = GestioneFascicoli(
+        db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=StudioDB.get(paths["STUDIO_DB"]),
+    )
+    fascicolo = fascicoli.nuovo("Prova scadenze Lex", TipoFascicolo.CIVILE)
+    originale = _pdf_with_deadline_and_link()
+    fascicoli.aggiungi_documento(fascicolo.id, "ordinanza.pdf", TipoDocumento.ORDINANZA, originale)
+    domanda = {"question": f"Mostra le scadenze dai PDF del fascicolo id {fascicolo.id}"}
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        prima = client.post("/api/assistente/context", json=domanda).get_json()
+        assert prima["lex_unified_chat"]["engine"] == "Scadenze dai PDF"
+        fine = time.monotonic() + 15
+        while True:
+            vista = client.get("/api/v1/ui/scadenziario/pdf-scadenze/anteprima",
+                               query_string={"fascicoloId": fascicolo.id}).get_json()
+            if not vista["summary"]["pending"] or time.monotonic() >= fine:
+                break
+            time.sleep(0.1)
+        assert not vista["summary"]["pending"]
+        assert {voce["due_date"] for voce in vista["candidates"]} == {"2026-06-10", "2026-06-20"}
+        lex = client.post("/api/assistente/context", json=domanda).get_json()
+        vista_studio = client.post("/api/assistente/context", json={
+            "question": "Mostra le scadenze dai PDF dello studio",
+        }).get_json()
+        riepilogo_studio, *proposte_studio = vista_studio["lex_unified_chat"]["renderer_blocks"]
+        assert riepilogo_studio["title"] == "Fascicoli visibili dello studio"
+        assert len(proposte_studio) == len(vista["candidates"])
+        scheda = lex["lex_unified_chat"]["renderer_blocks"][1]
+        fonte = next(azione["href"] for azione in scheda["actions"] if azione["label"] == "Apri PDF di origine")
+        nativa = vista["candidates"][0]
+        assert fonte == f"{nativa['document_href']}#page={nativa['page']}"
+        documento = client.get(fonte.partition("#")[0])
+        assert documento.status_code == 200
+        assert documento.mimetype == "application/pdf"
+        assert documento.data == originale
+        selezione = client.post("/api/assistente/context", json={"question": scheda["actions"][0]["prompt"]}).get_json()
+        conferma = {"question": selezione["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]}
+        prima_importazione = client.get("/api/v1/ui/scadenziario/pdf-scadenze/anteprima",
+                                       query_string={"fascicoloId": fascicolo.id}).get_json()
+        assert not any(voce["duplicate"] for voce in prima_importazione["candidates"])
+        salvata = client.post("/api/assistente/context", json=conferma).get_json()
+        assert {"label": "Create", "value": "1"} in salvata["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+        dopo = client.get("/api/v1/ui/scadenziario/pdf-scadenze/anteprima",
+                          query_string={"fascicoloId": fascicolo.id}).get_json()
+        assert sum(voce["duplicate"] for voce in dopo["candidates"]) == 1
+        ripetuta = client.post("/api/assistente/context", json=conferma).get_json()
+        assert "non è più valida" in ripetuta["answer"]
+
+        seleziona_pagina = lex["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        multipla = client.post("/api/assistente/context", json={"question": seleziona_pagina}).get_json()
+        schede_multiple = multipla["lex_unified_chat"]["renderer_blocks"]
+        assert len(schede_multiple) == 3
+        comando_multiplo = schede_multiple[-1]["items"][0]["prompt"]
+        salvata_multipla = client.post("/api/assistente/context", json={"question": comando_multiplo}).get_json()
+        assert {"label": "Create", "value": "1"} in salvata_multipla["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+        finale = client.get("/api/v1/ui/scadenziario/pdf-scadenze/anteprima",
+                           query_string={"fascicoloId": fascicolo.id}).get_json()
+        assert all(voce["duplicate"] for voce in finale["candidates"])
+
+    riepilogo, *schede = lex["lex_unified_chat"]["renderer_blocks"]
+    assert riepilogo["title"] == fascicolo.titolo
+    assert {campo["value"] for scheda in schede for campo in scheda["fields"] if campo["label"] == "ID proposta"} == {
+        voce["id"] for voce in vista["candidates"]
+    }
+
+
+def test_assistente_consulta_catalogo_modelli_termini(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        native = client.get("/api/v1/ui/scadenziario/termini/templates").get_json()["templates"]
+        assert native
+        lista = client.post("/api/assistente/context", json={"question": "Elenca i modelli dei termini processuali"})
+        assert lista.status_code == 200
+        riepilogo, prima, *_altre = lista.get_json()["lex_unified_chat"]["renderer_blocks"]
+        assert riepilogo["fields"][0]["value"] == str(len(native))
+        modello = native[0]
+        assert prima["title"] == (modello.get("displayName") or modello["name"])
+        risposta = client.post("/api/assistente/context", json={"question": prima["actions"][0]["prompt"]}).get_json()
+        dettaglio = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        campi = {riga["label"]: riga["value"] for riga in dettaglio["fields"]}
+        assert campi["Codice"] == modello["code"]
+        assert campi["Valore"] == str(modello["base_value"])
+        assert campi["Sospensione feriale"] == modello["ferial_suspension_policy"]
+
+
+def test_assistente_calcola_con_modello_nativo_termini(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        native = client.post("/api/v1/ui/scadenziario/termini/calculate", json={
+            "template_code": "CIV_APPELLO_BREVE", "input_date": "2026-07-31",
+        }).get_json()["result"]
+        risposta = client.post("/api/assistente/context", json={
+            "question": "Calcola il termine con il modello CIV_APPELLO_BREVE dal 31/07/2026",
+        }).get_json()
+        scheda = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        campi = {riga["label"]: riga["value"] for riga in scheda["fields"]}
+        assert campi["Termine calcolato"] == native["deadline"]
+        assert campi["Regole applicate"] == ", ".join(native["rulesApplied"])
+        assert campi["ID calcolo nello storico"] != native["audit"]["id"]
+        storico = client.post("/api/assistente/context", json={
+            "question": "Mostra lo storico dei calcoli dei termini processuali",
+        }).get_json()
+        ultime = storico["lex_unified_chat"]["renderer_blocks"]
+        assert [riga["fields"][0]["value"] for riga in ultime] == [
+            campi["ID calcolo nello storico"], native["audit"]["id"],
+        ]
+        dettaglio = client.post("/api/assistente/context", json={
+            "question": ultime[0]["actions"][0]["prompt"],
+        }).get_json()["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Termine registrato", "value": native["deadline"]} in dettaglio["fields"]
+        assert {"label": "Regole applicate", "value": campi["Regole applicate"]} in dettaglio["fields"]
+        id_lex = campi["ID calcolo nello storico"]
+        prompt = next(azione["prompt"] for azione in dettaglio["actions"] if azione["label"] == "Mostra i passaggi")
+        spiegazione = client.post("/api/assistente/context", json={"question": prompt}).get_json()
+        riepilogo, *passaggi = spiegazione["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "ID calcolo", "value": id_lex} in riepilogo["fields"]
+        assert [passo["title"] for passo in passaggi] == [passo["label"] for passo in native["steps"][:8]]
+        pagina_due = client.post("/api/assistente/context", json={
+            "question": riepilogo["actions"][0]["prompt"],
+        }).get_json()
+        assert [passo["title"] for passo in pagina_due["lex_unified_chat"]["renderer_blocks"][1:]] == [
+            passo["label"] for passo in native["steps"][8:16]
+        ]
+        invalida = client.post("/api/assistente/context", json={
+            "question": "Calcola il termine con il modello CIV_APPELLO_BREVE dal 30/02/2026",
+        }).get_json()
+        assert "data evento valida" in invalida["answer"]
+
+
+def test_assistente_calcola_con_materia_del_fascicolo(tmp_path: Path):
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    fascicoli = GestioneFascicoli(
+        db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=StudioDB.get(paths["STUDIO_DB"]),
+    )
+    lavoro = fascicoli.nuovo("Contenzioso lavoro", TipoFascicolo.LAVORO)
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        native = client.post("/api/v1/ui/scadenziario/termini/calculate", json={
+            "template_code": "CIV_APPELLO_BREVE", "input_date": "2026-07-30", "id_fascicolo": lavoro.id,
+        }).get_json()["result"]
+        risposta = client.post("/api/assistente/context", json={
+            "question": f"Calcola il termine con il modello CIV_APPELLO_BREVE dal 30/07/2026 nel fascicolo id {lavoro.id}",
+        }).get_json()
+        scheda = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        campi = {riga["label"]: riga["value"] for riga in scheda["fields"]}
+        assert campi["Fascicolo"] == lavoro.titolo
+        assert campi["Materia applicata"] == native["template"]["matter_type"] == "labor"
+        assert campi["Termine calcolato"] == native["deadline"]
+        assert campi["Regole applicate"] == ", ".join(native["rulesApplied"])
+
+
+def test_assistente_crea_scadenza_da_calcolo_registrato(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        calcolo = client.post("/api/v1/ui/scadenziario/termini/calculate", json={
+            "template_code": "CIV_APPELLO_BREVE", "input_date": "2030-07-30",
+        }).get_json()["result"]
+        id_calcolo = calcolo["audit"]["id"]
+        dettaglio = client.post("/api/assistente/context", json={
+            "question": f"Mostra il calcolo del termine processuale id {id_calcolo}",
+        }).get_json()["lex_unified_chat"]["renderer_blocks"][0]
+        proposta = client.post("/api/assistente/context", json={
+            "question": dettaglio["actions"][0]["prompt"],
+        }).get_json()
+        scheda = proposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Termine registrato", "value": calcolo["deadline"]} in scheda["fields"]
+        scadenziario = "/api/v1/ui/scadenziario?vista=tutte"
+        prima = client.get(scadenziario).get_data(as_text=True)
+        assert calcolo["deadline"] not in prima
+        conferma = {"question": scheda["actions"][0]["prompt"]}
+        esito = client.post("/api/assistente/context", json=conferma).get_json()
+        salvata = esito["lex_unified_chat"]["renderer_blocks"][0]
+        id_scadenza = salvata["fields"][0]["value"]
+        vista = client.get(scadenziario).get_data(as_text=True)
+        assert id_scadenza in vista and calcolo["deadline"] in vista
+        ripetizione = client.post("/api/assistente/context", json=conferma).get_json()
+        assert "non è più valida" in ripetizione["answer"]
+
+
+def test_assistente_registra_rettifica_motivata_del_calcolo(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        calcolo = client.post("/api/v1/ui/scadenziario/termini/calculate", json={
+            "template_code": "CIV_APPELLO_BREVE", "input_date": "2030-07-30",
+        }).get_json()["result"]
+        id_calcolo = calcolo["audit"]["id"]
+        url_storico = "/api/v1/ui/scadenziario/termini/audit"
+        domanda = f'Rettifica il calcolo id {id_calcolo} al 15/09/2030 motivo "Data verificata nel fascicolo"'
+        proposta = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+        scheda = proposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Nuovo termine", "value": "2030-09-15"} in scheda["fields"]
+        assert [riga["id"] for riga in client.get(url_storico).get_json()["items"]] == [id_calcolo]
+        conferma = {"question": scheda["actions"][0]["prompt"]}
+        esito = client.post("/api/assistente/context", json=conferma).get_json()
+        assert "Rettifica motivata registrata" in esito["answer"]
+        nuovo, precedente = client.get(url_storico).get_json()["items"]
+        assert precedente["id"] == id_calcolo
+        assert precedente["calculated_deadline"] == calcolo["deadline"]
+        assert nuovo["is_override"]
+        assert nuovo["calculated_deadline"] == "2030-09-15"
+        assert nuovo["override_reason"] == "Data verificata nel fascicolo"
+        ripetuta = client.post("/api/assistente/context", json=conferma).get_json()
+        assert "non è più valida" in ripetuta["answer"]
+
+
+def test_assistente_verifica_calcolo_con_gli_avvisi_nativi(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    base = "/api/v1/ui/scadenziario/termini"
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        dati = {
+            "template_code": "CIV_APPELLO_BREVE", "input_date": "2030-07-30",
+            "direction": "backward", "urgent": True,
+        }
+        calcolo = client.post(base + "/calculate", json=dati).get_json()["result"]
+        nativo = client.post(base + "/validate", json=dati).get_json()
+        assert nativo["warnings"]
+        id_calcolo = calcolo["audit"]["id"]
+        risposta = client.post("/api/assistente/context", json={
+            "question": f"Verifica il calcolo del termine processuale id {id_calcolo}",
+        }).get_json()
+        scheda = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert [riga["value"] for riga in scheda["fields"] if riga["label"] == "Avviso"] == nativo["warnings"]
+        assert {"label": "Verifica professionale richiesta", "value": "Sì"} in scheda["fields"]
+        assert [riga["id"] for riga in client.get(base + "/audit").get_json()["items"]] == [id_calcolo]
+
+
+def test_assistente_legge_stato_indice_ricerca_studio(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        native = client.post("/api/global-search/reindex").get_json()
+        assert native["ok"] and native["stats"]["total"] > 0
+        stato = client.get("/api/global-search/stats").get_json()["stats"]
+        risposta = client.post("/api/assistente/context", json={
+            "question": "Mostra lo stato dell'indice di ricerca dello studio",
+        }).get_json()
+        riepilogo, conteggi, _link = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Voci indicizzate", "value": str(stato["total"])} in riepilogo["fields"]
+        assert sum(int(voce["value"]) for voce in conteggi["fields"]) == stato["total"]
+        completa = client.post("/api/assistente/context", json={
+            "question": 'Cerca nello studio "Moscato" solo in clienti',
+        }).get_json()["lex_unified_chat"]["renderer_blocks"]
+        suggerimenti = client.post("/api/assistente/context", json={
+            "question": 'Mostra i suggerimenti di ricerca nello studio per "Moscato" solo in clienti',
+        }).get_json()["lex_unified_chat"]["renderer_blocks"][0]
+        assert suggerimenti["title"] == "Suggerimenti di ricerca"
+        assert suggerimenti["items"] == [
+            {"label": riga["title"], "href": riga["url"]} for riga in completa if riga["type"] == "client_card"
+        ]
+        assert any("Moscato" in voce["label"] for voce in suggerimenti["items"])
+        from urllib.parse import parse_qs, urlsplit
+
+        risultato = next(riga for riga in completa if riga["type"] == "client_card")
+        destinazione = urlsplit(risultato["actions"][0]["href"])
+        parametri = parse_qs(destinazione.query)
+        nativo = client.get("/api/global-search?q=Moscato&type=clienti").get_json()["results"][0]
+        assert destinazione.path == "/global-search"
+        assert parametri["q"] == ["Moscato"] and parametri["type"] == ["clienti"]
+        assert parametri["risultato"] == [f"cliente-{nativo['entity_id']}"]
+
+
+
+def test_assistente_reindicizza_la_singola_scheda_confermata(tmp_path: Path):
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    clienti = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"]))
+    cliente = next(iter(clienti.tutti()))
+    fascicoli = GestioneFascicoli(
+        db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=StudioDB.get(paths["STUDIO_DB"]),
+    )
+    fascicolo = fascicoli.nuovo("Contenzioso reindicizzazione", TipoFascicolo.CIVILE, id_cliente=cliente.id)
+    documento = fascicoli.aggiungi_documento(fascicolo.id, "Nota-indicizzata.txt", TipoDocumento.ALTRO, b"Documento di collaudo")
+
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        url = "/api/global-search/stats"
+        iniziale = client.get(url).get_json()["stats"]["total"]
+        proposta = client.post("/api/assistente/context", json={
+            "question": f"Reindicizza il cliente id {cliente.id}",
+        }).get_json()
+        assert cliente.nome_completo in proposta["answer"]
+        assert client.get(url).get_json()["stats"]["total"] == iniziale
+        conferma = {"question": proposta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["prompt"]}
+        esito = client.post("/api/assistente/context", json=conferma).get_json()
+        assert "Scheda aggiornata" in esito["answer"]
+        finale = client.get(url).get_json()["stats"]
+        assert finale["total"] == iniziale + 1
+        assert finale["per_type"]["cliente"] == 1
+        assert "non è più valida" in client.post("/api/assistente/context", json=conferma).get_json()["answer"]
+
+
+        proposta_fascicolo = client.post("/api/assistente/context", json={
+            "question": f"Reindicizza il fascicolo id {fascicolo.id}",
+        }).get_json()
+        assert fascicolo.titolo in proposta_fascicolo["answer"]
+        assert client.get(url).get_json()["stats"]["per_type"] == finale["per_type"]
+        conferma_fascicolo = {"question": proposta_fascicolo["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["prompt"]}
+        esito_fascicolo = client.post("/api/assistente/context", json=conferma_fascicolo).get_json()
+        assert "Scheda aggiornata" in esito_fascicolo["answer"]
+        assert client.get(url).get_json()["stats"]["per_type"] == {**finale["per_type"], "fascicolo": 1}
+        for testo, tipo, identificativo in (
+            ("Moscato", "cliente", cliente.id), ("reindicizzazione", "fascicolo", fascicolo.id),
+        ):
+            risultati = client.get("/api/global-search", query_string={"q": testo, "type": tipo}).get_json()["results"]
+            assert [voce["entity_id"] for voce in risultati] == [identificativo]
+
+
+        domanda_documento = f"Reindicizza il documento id {documento.id} del fascicolo id {fascicolo.id}"
+        proposta_documento = client.post("/api/assistente/context", json={"question": domanda_documento}).get_json()
+        assert documento.nome in proposta_documento["answer"]
+        comando_documento = proposta_documento["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["prompt"]
+        esito_documento = client.post("/api/assistente/context", json={"question": comando_documento}).get_json()
+        assert "Scheda aggiornata" in esito_documento["answer"]
+        ricerca_documento = client.get("/api/global-search", query_string={"q": "Nota-indicizzata", "type": "documento"})
+        assert [riga["entity_id"] for riga in ricerca_documento.get_json()["results"]] == [f"{fascicolo.id}:{documento.id}"]
+
+
+def test_assistente_legge_lavorazione_appuntamento(tmp_path: Path):
+    from pct.agenda import Agenda, TipoAppuntamento
+    from pct.scadenziario import GestioneScadenziario, StatoTermine, TipoTermine
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    agenda = Agenda(db_path=paths["AGENDA_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"]))
+    impegno = agenda.aggiungi(
+        "Riunione di collaudo", TipoAppuntamento.RIUNIONE, "2026-12-10T09:00:00",
+        note="Attività per l'avvocato: verificare gli allegati della pratica",
+    )
+    scadenziario = GestioneScadenziario(db_path=paths["SCADENZIARIO_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"]))
+    proposta = scadenziario.nuova("Proposta collegata", TipoTermine.ALTRO, "2030-12-10",
+                                  id_appuntamento=impegno.id, stato=StatoTermine.BOZZA)
+    da_scartare = scadenziario.nuova("Proposta da escludere", TipoTermine.ALTRO, "2030-12-11",
+                                     id_appuntamento=impegno.id, stato=StatoTermine.BOZZA)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        nativo = client.get("/api/v1/ui/agenda/lavorazione", query_string={"id": impegno.id}).get_json()
+        assert nativo["ok"] and nativo["prossimo"]
+        risposta = client.post("/api/assistente/context", json={
+            "question": f"Mostra la lavorazione dell’appuntamento id {impegno.id}",
+        }).get_json()
+        scheda = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["title"] == impegno.titolo
+        assert {"label": "Prossimo passo registrato", "value": nativo["prossimo"]} in scheda["fields"]
+
+
+        scheda_proposta = risposta["lex_unified_chat"]["renderer_blocks"][1]
+        assert scheda_proposta["title"] == proposta.titolo
+        nativa_scadenza = client.get("/api/v1/ui/agenda/lavorazione", query_string={"id": f"scadenza-{proposta.id}"}).get_json()
+        assert nativa_scadenza["propostaPropria"]
+        vista_scadenza = client.post("/api/assistente/context", json={
+            "question": f"Mostra la lavorazione della scadenza id {proposta.id}",
+        }).get_json()
+        riepilogo_scadenza, relativa, link = vista_scadenza["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "ID scadenza", "value": proposta.id} in riepilogo_scadenza["fields"]
+        assert relativa["title"] == nativa_scadenza["proposte"][0]["titolo"]
+        assert link["items"][0]["href"] == f"/scadenziario/{proposta.id}"
+        decisione = client.post("/api/assistente/context", json={
+            "question": scheda_proposta["actions"][0]["prompt"],
+        }).get_json()
+        conferma = decisione["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        prima = client.get("/api/v1/ui/agenda/lavorazione", query_string={"id": impegno.id}).get_json()
+        assert [riga["id"] for riga in prima["proposte"]] == [proposta.id, da_scartare.id]
+        esito = client.post("/api/assistente/context", json={"question": conferma}).get_json()
+        assert "Proposta confermata" in esito["answer"]
+        dopo = client.get("/api/v1/ui/agenda/lavorazione", query_string={"id": impegno.id}).get_json()
+        assert [riga["id"] for riga in dopo["proposte"]] == [da_scartare.id]
+        decisione_scarto = client.post("/api/assistente/context", json={
+            "question": f'Scarta la proposta di scadenza id {da_scartare.id} motivo "Proposta già sostituita"',
+        }).get_json()
+        conferma_scarto = decisione_scarto["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        esito_scarto = client.post("/api/assistente/context", json={"question": conferma_scarto}).get_json()
+        assert "Proposta scartata" in esito_scarto["answer"]
+        finale = client.get("/api/v1/ui/agenda/lavorazione", query_string={"id": impegno.id}).get_json()
+        assert finale["proposte"] == []
+
+
+def test_assistente_mostra_solo_collegamenti_verificati_in_lavorazione(tmp_path: Path):
+    from pct.agenda import Agenda, TipoAppuntamento
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    agenda = Agenda(db_path=paths["AGENDA_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"]))
+    url = "https://teams.microsoft.com/l/meetup-join/19%3ameeting_Collaudo%40thread.v2/0"
+    udienze = [
+        agenda.aggiungi(
+            f"Udienza remota di collaudo {ora}", TipoAppuntamento.UDIENZA, f"2026-12-10T{ora}:00:00",
+            remote_hearing_url=url, remote_hearing_platform="Teams", remote_hearing_verified=verificato,
+        )
+        for ora, verificato in [("09", True), ("11", False)]
+    ]
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        for udienza, verificato in zip(udienze, (True, False)):
+            response = client.post("/api/assistente/context", json={
+                "question": f"Mostra la lavorazione dell’appuntamento id {udienza.id}",
+            }).get_json()
+            blocchi = response["lex_unified_chat"]["renderer_blocks"]
+            scheda = next(blocco for blocco in blocchi if blocco["title"] == "Collegamento remoto")
+            assert {"label": "Stato", "value": "Verificato" if verificato else "Da verificare"} in scheda["fields"]
+            if verificato:
+                assert scheda["actions"] == [{"label": "Apri collegamento verificato", "href": url}]
+            else:
+                assert "actions" not in scheda
+                assert url not in json.dumps(response)
+
+
+def test_assistente_registra_revoca_del_consenso_cliente(tmp_path: Path):
+    from pct.clienti import GestioneClienti
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    clienti = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"]))
+    cliente = next(iter(clienti.tutti()))
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        url = f"/api/v1/ui/clienti/{cliente.id}/cartella"
+        proposta = client.post("/api/assistente/context", json={
+            "question": f"Registra il consenso revocato del cliente id {cliente.id} del 01/12/2026 via email",
+        }).get_json()
+        scheda = proposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Decisione del cliente", "value": "Consenso revocato"} in scheda["fields"]
+        assert client.get(url).get_json()["cliente"]["privacyOk"]
+        conferma = {"question": scheda["actions"][0]["prompt"]}
+        esito = client.post("/api/assistente/context", json=conferma).get_json()
+        assert "Consenso aggiornato" in esito["answer"]
+        assert not client.get(url).get_json()["cliente"]["privacyOk"]
+        aggiornata = client.post("/api/assistente/context", json={
+            "question": "Mostra la scheda anagrafica del cliente Marco Moscato",
+        }).get_json()
+        consenso = next(b for b in aggiornata["lex_unified_chat"]["renderer_blocks"] if b["title"] == "Consenso al trattamento")
+        assert {"label": "Data del consenso", "value": "2026-12-01"} in consenso["fields"]
+        assert {"label": "Modalità del consenso", "value": "email"} in consenso["fields"]
+        assert "non è più valida" in client.post("/api/assistente/context", json=conferma).get_json()["answer"]
+
+
+def test_assistente_scarica_informativa_privacy_del_cliente(tmp_path: Path):
+    import fitz
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        risposta = client.post("/api/assistente/context", json={
+            "question": "Scarica l’informativa privacy del cliente Marco Moscato",
+        }).get_json()
+        scheda = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["title"] == "Moscato Marco"
+        href = scheda["actions"][0]["href"]
+        pdf = client.get(href)
+        assert pdf.status_code == 200 and pdf.mimetype == "application/pdf"
+        with fitz.open(stream=pdf.data, filetype="pdf") as documento:
+            testo = " ".join(pagina.get_text() for pagina in documento)
+        assert "Moscato Marco" in testo
+        assert "Studio Refactor" in testo
+
+
+def test_assistente_esporta_dati_cliente_json(tmp_path: Path):
+    from pct.auth import GestioneUtenti, RuoloUtente
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    cliente = next(iter(GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).tutti()))
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+    fascicolo = fascicoli.nuovo("Fascicolo riservato ai profili abilitati", TipoFascicolo.CIVILE, id_cliente=cliente.id)
+    kwargs = {
+        "db_path": paths["AUTH_DB"], "audit_path": paths["AUDIT_DB"], "secret_key": app.secret_key,
+        "crea_admin_se_vuoto": False,
+    }
+    utenti = GestioneUtenti(**kwargs, studio_db=db)
+    utenti_json = GestioneUtenti(**kwargs)
+    limitati = []
+    for username, permesso in (("solo-anagrafica", "fascicoli.leggi"), ("senza-anagrafica", "clienti.leggi")):
+        profilo = utenti.crea(
+            username=username, password="PasswordSicura!123", ruolo=RuoloUtente.AMMINISTRATORE,
+            tenant_slug=studio.slug, must_change_password=False, permessi_negati=[permesso],
+        )
+        utenti_json.importa_utente_esistente(profilo, tenant_slug=studio.slug, preserve_id=True)
+        limitati.append(profilo)
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        risposta = client.post("/api/assistente/context", json={
+            "question": "Esporta i dati personali del cliente Marco Moscato in JSON",
+        }).get_json()
+        scheda = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["title"] == "Moscato Marco"
+        assert "MSCMRC80A01H501Z" not in json.dumps(risposta)
+        href = scheda["actions"][0]["href"]
+        esportazione = client.get(href)
+        assert esportazione.status_code == 200 and esportazione.mimetype == "application/json"
+        assert "attachment" in esportazione.headers["Content-Disposition"]
+        dati = esportazione.get_json()
+        assert dati["anagrafica"]["codice_fiscale"] == "MSCMRC80A01H501Z"
+        assert dati["metadati"]["estratto_da"] == admin.username
+        assert "Via Roma" in dati["indirizzi"]["residenza"]
+
+
+        assert [riga["titolo"] for riga in dati["fascicoli"]] == [fascicolo.titolo]
+
+    with app.test_client() as solo_anagrafica:
+        _login(solo_anagrafica, studio, limitati[0])
+        esportazione = solo_anagrafica.get(href)
+        assert esportazione.status_code == 200
+        assert esportazione.get_json()["anagrafica"]["codice_fiscale"] == cliente.codice_fiscale
+        assert esportazione.get_json()["fascicoli"] == []
+        assert fascicolo.titolo not in esportazione.get_data(as_text=True)
+
+    with app.test_client() as senza_anagrafica:
+        _login(senza_anagrafica, studio, limitati[1])
+        assert senza_anagrafica.get(href).status_code == 403
+
+
+def test_assistente_filtra_fascicoli_del_soggetto_per_ruolo(tmp_path: Path):
+    from pct.auth import GestioneUtenti, RuoloUtente
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.soggetti import GestioneSoggetti, RuoloSoggetto, TipoSoggetto
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+    primo = fascicoli.nuovo("Pratica testimonianza", TipoFascicolo.CIVILE)
+    secondo = fascicoli.nuovo("Pratica controparte", TipoFascicolo.CIVILE)
+    archivio = GestioneSoggetti(paths["SOGGETTI_DB"], paths["SOGGETTI_PARTI_DB"], studio_db=db)
+    soggetto = archivio.crea(TipoSoggetto.PERSONA_FISICA, nome="Piero", cognome="Collaudo")
+    archivio.aggiungi_parte(primo.id, soggetto.id, RuoloSoggetto.TESTIMONE, note="Annotazione testimonianza")
+    archivio.aggiungi_parte(secondo.id, soggetto.id, RuoloSoggetto.CONTROPARTE, note="Annotazione controparte")
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        risposta = client.post("/api/assistente/context", json={
+            "question": f"Mostra i fascicoli del soggetto id {soggetto.id} solo come testimone",
+        }).get_json()
+        assert "lex_unified_chat" in risposta, risposta.get("answer")
+        scheda, _fonte = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == primo.titolo
+        assert primo.id in scheda["url"]
+        assert any(campo["value"] == "Annotazione testimonianza" for campo in scheda["fields"])
+        assert secondo.titolo not in json.dumps(risposta)
+        assert "Annotazione controparte" not in json.dumps(risposta)
+
+        risposta = client.post("/api/assistente/context", json={
+            "question": f"Elenca soggetti fascicolo id {primo.id}; ruolo testimone",
+        }).get_json()
+        scheda, _fonte = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == soggetto.nome_completo
+        assert {"label": "Ruolo nel fascicolo", "value": "Testimone"} in scheda["fields"]
+
+        azione = next(voce["prompt"] for voce in scheda["actions"] if voce["label"] == "Mostra i fascicoli collegati")
+        collegati = client.post("/api/assistente/context", json={"question": azione}).get_json()
+        assert primo.titolo in json.dumps(collegati)
+        assert secondo.titolo not in json.dumps(collegati)
+        assert "solo come Testimone" in azione
+
+        esclusa = client.post("/api/assistente/context", json={
+            "question": f"Elenca soggetti fascicolo id {secondo.id}; ruolo testimone",
+        }).get_json()
+        assert "Nessun soggetto visibile" in esclusa["answer"]
+
+        generale = client.post("/api/assistente/context", json={
+            "question": "Elenca soggetti ruolo testimone",
+        }).get_json()
+        scheda, _fonte = generale["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == soggetto.nome_completo
+        assert {"label": "Ruolo nei fascicoli visibili", "value": "Testimone"} in scheda["fields"]
+
+        def chat(domanda):
+            stream = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]})
+            assert stream.status_code == 200
+            evento = next(riga for riga in stream.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(evento[6:])["payload"]
+
+        proposta = chat(f"Crea un nuovo soggetto Nome Giulia; Cognome Collaudo; Ruolo testimone; Fascicolo ID {primo.id}; Nota collegamento Presente al sopralluogo")
+        scheda = proposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert primo.titolo in json.dumps(scheda)
+        assert "Giulia Collaudo" not in client.get("/api/v1/ui/soggetti").get_data(as_text=True)
+        conferma = scheda["actions"][0]["prompt"]
+        creato = chat(conferma)
+        assert "creato e collegato come Testimone" in creato["answer"]
+        nuovo_id = creato["lex_unified_chat"]["renderer_blocks"][0]["fields"][0]["value"]
+        assert "non è più valida" in chat(conferma)["answer"]
+        aggiornato = GestioneSoggetti(paths["SOGGETTI_DB"], paths["SOGGETTI_PARTI_DB"], studio_db=db)
+        legame = next(legame for legame, parte in aggiornato.parti_fascicolo(primo.id) if parte.id == nuovo_id)
+        assert legame.ruolo == RuoloSoggetto.TESTIMONE
+        assert legame.note == "Presente al sopralluogo"
+
+    auth_config = {
+        "db_path": paths["AUTH_DB"], "audit_path": paths["AUDIT_DB"], "secret_key": app.secret_key,
+        "crea_admin_se_vuoto": False,
+    }
+    profilo = GestioneUtenti(**auth_config, studio_db=db).crea(
+        username="soggetti-senza-fascicoli", password="PasswordSicura!123", ruolo=RuoloUtente.AMMINISTRATORE,
+        tenant_slug=studio.slug, must_change_password=False, permessi_negati=["fascicoli.leggi"],
+    )
+    with app.test_client() as client:
+        _login(client, studio, profilo)
+        scheda_anagrafica = client.post("/api/assistente/context", json={
+            "question": f"Mostra il soggetto id {soggetto.id}",
+        }).get_json()
+        assert scheda_anagrafica["lex_unified_chat"]["renderer_blocks"][0]["title"] == soggetto.nome_completo
+        for domanda in (
+            "Elenca soggetti ruolo testimone",
+            f"Elenca soggetti fascicolo id {primo.id}; ruolo testimone",
+            f"Mostra i fascicoli del soggetto id {soggetto.id} solo come testimone",
+        ):
+            risposta = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+            assert "non consente" in risposta["answer"]
+            contenuto = json.dumps(risposta)
+            assert primo.titolo not in contenuto
+            assert soggetto.nome_completo not in contenuto
+            assert "Annotazione testimonianza" not in contenuto
+
+
+def test_assistente_registra_ore_con_tariffa_note_e_contesto(tmp_path: Path):
+    from pct.clienti import GestioneClienti
+    from pct.tenant import GestioneTenant
+    from pct.timesheet import GestioneTimesheet, StatoTimesheet
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    cliente = next(iter(GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).tutti()))
+    timesheet = GestioneTimesheet(paths["TIMESHEET_DB"], studio_db=db)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        base = 'Registra 75 minuti per "Revisione fascicolo" il 03/12/2026'
+        errata = client.post("/api/assistente/context", json={"question": base + "; tariffa oraria -5"}).get_json()
+        assert "tariffa oraria non negativa" in errata["answer"]
+        assert not timesheet.tutte()
+        assente = client.post("/api/assistente/context", json={"question": base + "; cliente Nessuno Collaudo"}).get_json()
+        assert "un solo cliente visibile" in assente["answer"]
+        risposta = client.post("/api/assistente/context", json={
+            "question": base + "; tariffa oraria 125,50 euro; note Prima revisione; contesto Preparazione udienza; cliente Marco Moscato",
+        }).get_json()
+        assert "Ho registrato" in risposta["answer"]
+        scheda = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert any(campo["label"] == "Tariffa oraria" for campo in scheda["fields"])
+    voce, = GestioneTimesheet(paths["TIMESHEET_DB"], studio_db=db).tutte()
+    assert voce.id_cliente == cliente.id
+    assert not voce.id_fascicolo
+    assert voce.minuti == 75
+    assert voce.data_attivita == "2026-12-03"
+    assert voce.valore_unitario == 125.50
+    assert voce.note == "Prima revisione"
+    assert voce.dati_json["contesto"] == "Preparazione udienza"
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        lettura = client.post("/api/assistente/context", json={
+            "question": f"Mostra la voce timesheet id {voce.id}",
+        }).get_json()
+        _, scheda, fonte = lettura["lex_unified_chat"]["renderer_blocks"]
+        campi = {campo["label"]: campo["value"] for campo in scheda["fields"]}
+        assert campi["Contesto"] == "Preparazione udienza"
+        assert "125,50" in campi["Tariffa oraria"]
+        assert "156,88" in campi["Valore totale"]
+        assert fonte["items"][0]["href"] == f"/timesheet?id_voce={voce.id}#voce-timesheet"
+
+
+
+        domanda_parcella = f"Prepara la parcella dal timesheet della voce id {voce.id}"
+        aperta = client.post("/api/assistente/context", json={"question": domanda_parcella}).get_json()
+        assert "Non ci sono voci validate" in aperta["answer"]
+        def prepara_validazione():
+            validazione = client.post("/api/assistente/context", json={
+                "question": f"Valida la voce del timesheet id {voce.id}",
+            }).get_json()
+            azioni = validazione["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+            return next(azione["prompt"] for azione in azioni if azione.get("requires_confirmation"))
+
+        conferma_obsoleta = prepara_validazione()
+        archivio = GestioneTimesheet(paths["TIMESHEET_DB"], studio_db=db)
+        archivio.aggiorna(voce.id, note="Prima revisione aggiornata")
+        rifiutata = client.post("/api/assistente/context", json={"question": conferma_obsoleta}).get_json()
+        assert "La voce è cambiata" in rifiutata["answer"]
+        assert GestioneTimesheet(paths["TIMESHEET_DB"], studio_db=db).get(voce.id).stato == StatoTimesheet.APERTO
+        conferma = prepara_validazione()
+        validata = client.post("/api/assistente/context", json={"question": conferma}).get_json()
+        assert "Stato registrato" in validata["answer"]
+        ripetizione = client.post("/api/assistente/context", json={"question": conferma}).get_json()
+        assert "conferma non è più valida" in ripetizione["answer"]
+        riepilogo = client.post("/api/assistente/context", json={
+            "question": "Mostra le ore lavorate del cliente Marco Moscato; cerca Revisione fascicolo",
+        }).get_json()
+        opzioni = riepilogo["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        prepara = next(azione["href"] for azione in opzioni if azione["label"] == "Verifica le voci per la parcella")
+        vista = client.get("/api/v1/ui" + prepara.split("#")[0]).get_json()
+        assert vista["billing"]["entryIds"] == [voce.id]
+        assert vista["filters"]["q"] == "Revisione fascicolo"
+        assert vista["billing"]["revision"] in prepara
+        parcella = client.post("/api/assistente/context", json={"question": domanda_parcella}).get_json()
+        scheda, azioni = parcella["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == voce.descrizione
+        url = azioni["items"][0]["href"]
+        pannello = client.get("/api/v1/ui" + url.split("#")[0]).get_json()
+        assert pannello["billing"]["entryIds"] == [voce.id]
+        assert pannello["billing"]["ready"]
+        archivio = GestioneTimesheet(paths["TIMESHEET_DB"], studio_db=db)
+        seconda = archivio.crea(descrizione="Seconda revisione", minuti=30, id_cliente=cliente.id)
+        altra = archivio.crea(descrizione="Terza revisione", minuti=15, id_cliente=cliente.id)
+        archivio.cambia_stato(altra.id, StatoTimesheet.VALIDATO)
+        domanda_multipla = f"Prepara la parcella dal timesheet delle voci id {voce.id}, {seconda.id}"
+        mista = client.post("/api/assistente/context", json={"question": domanda_multipla}).get_json()
+        assert "non validate" in mista["answer"]
+        archivio.cambia_stato(seconda.id, StatoTimesheet.VALIDATO)
+        multipla = client.post("/api/assistente/context", json={"question": domanda_multipla}).get_json()
+        url_multipla = multipla["lex_unified_chat"]["renderer_blocks"][1]["items"][0]["href"]
+        pannello_multiplo = client.get("/api/v1/ui" + url_multipla.split("#")[0]).get_json()
+        assert set(pannello_multiplo["billing"]["entryIds"]) == {voce.id, seconda.id}
+        azione = pannello["billing"]["action"]
+        revisione = pannello["entries"][0]["revision"]
+        dati = {"entry_ids": voce.id, "entry_revisions": json.dumps({voce.id: revisione})}
+        intestazioni = {"Accept": "application/json"}
+        obsoleta = client.post(azione, data={**dati, "entry_revisions": json.dumps({voce.id: "vecchia"})},
+                               headers=intestazioni)
+        assert obsoleta.status_code == 409
+        generata = client.post(azione, data=dati, headers=intestazioni)
+        assert generata.status_code == 200, generata.get_json()
+        assert generata.get_json()["ok"]
+        assert generata.get_json()["id"] in generata.get_json()["redirect"]
+        riletta = GestioneTimesheet(paths["TIMESHEET_DB"], studio_db=db).get(voce.id)
+        assert riletta.stato == StatoTimesheet.FATTURATO
+        ripetuta = client.post(azione, data=dati, headers=intestazioni)
+        assert ripetuta.status_code == 409
+
+
+def test_assistente_filtra_ore_lavorate_per_fascicolo(tmp_path: Path):
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+    from pct.timesheet import GestioneTimesheet, StatoTimesheet
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+    cliente = next(iter(GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).tutti()))
+    primo = fascicoli.nuovo("Pratica uno", TipoFascicolo.CIVILE, id_cliente=cliente.id)
+    secondo = fascicoli.nuovo("Pratica due", TipoFascicolo.CIVILE)
+    ore = GestioneTimesheet(paths["TIMESHEET_DB"], studio_db=db)
+    ore.crea(descrizione="Ricerca documenti", minuti=60, username=admin.username, note="Estratto archivio", id_cliente=cliente.id, id_fascicolo=primo.id, data_attivita="2026-12-03")
+    ore.crea(descrizione="Attività esterna", minuti=90, id_fascicolo=secondo.id, data_attivita="2026-12-03")
+    ore.crea(descrizione="Attività fuori periodo", minuti=120, id_fascicolo=primo.id, data_attivita="2026-11-30")
+    validata = ore.crea(descrizione="Voce validata", minuti=30, valore_unitario=100, id_fascicolo=primo.id, data_attivita="2026-12-03")
+    ore.cambia_stato(validata.id, StatoTimesheet.VALIDATO)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        risposta = client.post("/api/assistente/context", json={
+            "question": f"Mostra le ore lavorate del fascicolo id {primo.id} dal 01/12/2026 al 03/12/2026 stato aperto",
+        }).get_json()
+        assert "lex_unified_chat" in risposta, risposta.get("answer")
+        totali, voce, fonte = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Voci conteggiate", "value": "1"} in totali["fields"]
+        assert voce["title"] == "Ricerca documenti"
+        assert f"id_fascicolo={primo.id}" in fonte["items"][0]["href"]
+        assert "stato=APERTO" in fonte["items"][0]["href"]
+        azioni = {azione["label"]: azione["prompt"] for azione in voce["actions"]}
+        assert set(azioni) == {"Valida", "Annulla"}
+        proposta = client.post("/api/assistente/context", json={"question": azioni["Valida"]}).get_json()
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][1]["items"][0]
+        id_voce = azioni["Valida"].split()[-1]
+        assert ore.get(id_voce).stato == StatoTimesheet.APERTO
+        assert conferma["requires_confirmation"]
+        assert conferma["prompt"].startswith("Conferma stato voce timesheet ")
+
+        ricerca = client.post("/api/assistente/context", json={
+            "question": f"Mostra le ore lavorate; operatore {admin.username}; cerca Estratto archivio; fatturabile sì",
+        }).get_json()
+        _, voce, fonte = ricerca["lex_unified_chat"]["renderer_blocks"]
+        assert voce["title"] == "Ricerca documenti"
+        assert "fatturabile=1" in fonte["items"][0]["href"]
+        assert f"utente={admin.username}" in fonte["items"][0]["href"]
+        esclusa = client.post("/api/assistente/context", json={
+            "question": "Mostra le ore lavorate; cerca Estratto archivio; fatturabile no",
+        }).get_json()
+        assert "Non risultano voci" in esclusa["answer"]
+
+        ordinata = client.post("/api/assistente/context", json={
+            "question": "Mostra le ore lavorate; ordina per tempo",
+        }).get_json()
+        totali, *voci, fonte = ordinata["lex_unified_chat"]["renderer_blocks"]
+        vista_nativa = client.get("/api/v1/ui/timesheet").get_json()
+        nativo = vista_nativa["summary"]
+        campi = {campo["label"]: campo["value"] for campo in totali["fields"]}
+        for etichetta, chiave in (
+            ("Voci aperte", "open"), ("Voci validate", "validated"), ("Voci fatturate", "invoiced"),
+            ("Voci fatturabili", "billable"), ("Voci interne", "notBillable"),
+        ):
+            assert campi[etichetta] == str(nativo[chiave])
+        assert [voce["title"] for voce in voci] == [
+            "Attività fuori periodo", "Attività esterna", "Ricerca documenti", "Voce validata",
+        ]
+        parcella = vista_nativa["billing"]
+        assert parcella["entryIds"] == [validata.id]
+        assert campi["Voci validate e fatturabili"] == str(parcella["count"]) == "1"
+        assert "50,00" in campi["Valore delle voci validate e fatturabili"]
+        assert campi["Parcella"] == parcella["nextAction"]
+        assert fonte["items"][0]["href"] == "/timesheet?ordina=tempo"
+        voce_api = client.get("/api/v1/ui" + voci[0]["url"].split("#")[0]).get_json()
+        assert [voce["description"] for voce in voce_api["entries"]] == ["Attività fuori periodo"]
+
+        for minuti in range(1, 10):
+            ore.crea(descrizione=f"Revisione serie {minuti}", minuti=minuti, id_fascicolo=primo.id)
+        richiesta = f"Mostra le ore lavorate del fascicolo id {primo.id}; cerca Revisione serie; ordina per tempo"
+        prima = client.post("/api/assistente/context", json={"question": richiesta}).get_json()
+        totali, *voci, fonte = prima["lex_unified_chat"]["renderer_blocks"]
+        assert [voce["title"] for voce in voci] == [f"Revisione serie {n}" for n in range(9, 1, -1)]
+        avanti = next(azione["prompt"] for azione in fonte["items"] if azione["label"] == "Pagina successiva")
+        seconda = client.post("/api/assistente/context", json={"question": avanti}).get_json()
+        totali_seconda, voce, fonte = seconda["lex_unified_chat"]["renderer_blocks"]
+        assert totali_seconda == totali
+        assert voce["title"] == "Revisione serie 1"
+        indietro = next(azione["prompt"] for azione in fonte["items"] if azione["label"] == "Pagina precedente")
+        assert indietro == richiesta + " pagina 1"
+
+        congiunta = client.post("/api/assistente/context", json={
+            "question": f"Mostra le ore lavorate del cliente Marco Moscato; fascicolo id {primo.id}",
+        }).get_json()
+        _, *voci_congiunte, fonte = congiunta["lex_unified_chat"]["renderer_blocks"]
+        voce = next(voce for voce in voci_congiunte if voce["title"] == "Ricerca documenti")
+        assert all(voce["title"] != "Attività esterna" for voce in voci_congiunte)
+        assert voce["title"] == "Ricerca documenti"
+        assert f"id_cliente={cliente.id}" in fonte["items"][0]["href"]
+        assert f"id_fascicolo={primo.id}" in fonte["items"][0]["href"]
+
+        comando = 'Registra 25 minuti per "Verifica congiunta" nel fascicolo id '
+        rifiutata = client.post("/api/assistente/context", json={
+            "question": comando + secondo.id + "; cliente Marco Moscato",
+        }).get_json()
+        assert "privo di un cliente associato" in rifiutata["answer"]
+        acquisita = client.post("/api/assistente/context", json={
+            "question": comando + primo.id + "; cliente Marco Moscato",
+        }).get_json()
+        assert "Ho registrato" in acquisita["answer"]
+        archivio = GestioneTimesheet(paths["TIMESHEET_DB"], studio_db=db)
+        voce, = [voce for voce in archivio.tutte() if voce.descrizione == "Verifica congiunta"]
+        assert (voce.id_cliente, voce.id_fascicolo) == (cliente.id, primo.id)
+
+
+def test_assistente_legge_verifica_notifiche_del_fascicolo(tmp_path: Path, monkeypatch):
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+    from web.services import verifica_notifiche_runtime
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    fascicoli = GestioneFascicoli(
+        db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=StudioDB.get(paths["STUDIO_DB"]),
+    )
+    fascicolo = fascicoli.nuovo("Verifica notifiche di prova", TipoFascicolo.CIVILE)
+    atto = fascicoli.aggiungi_documento(fascicolo.id, "Atto.txt", TipoDocumento.ALTRO, b"Atto di prova.")
+    prova = fascicoli.aggiungi_documento(fascicolo.id, "Prova.txt", TipoDocumento.ALTRO, b"Prova documentale.")
+    monkeypatch.setattr(verifica_notifiche_runtime, "valuta", lambda pratica: [{
+        "regola": "prova", "documentoId": atto.id, "documento": "Provvedimento di prova",
+        "stato": "da_verificare", "scadenza": "2027-01-05",
+        "dati_mancanti": [{"descrizione": "Indicare la data di conoscenza"}],
+        "calcoli": [{"formula": "Calcolo di prova", "explanation": "Data di base da verificare"}],
+        "prove_documenti": [prova.id, "altro-fascicolo"],
+        "destinatari": [{"nome": "Parte di prova", "presso": "presso il difensore", "fonte": "Fonte di prova"}],
+    }] if pratica.id == fascicolo.id else [])
+    registrate = []
+    monkeypatch.setattr(verifica_notifiche_runtime, "salva", lambda fid, _voci: registrate.append(fid))
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        domanda = f"Mostra la verifica documentale delle notifiche del fascicolo id {fascicolo.id}"
+        esito = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+        scheda, fonte = esito["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["url"] == f"/fascicoli/{fascicolo.id}/documenti/{atto.id}/visualizza"
+        campi = {riga["label"]: riga["value"] for riga in scheda["fields"]}
+        assert campi["Termine proposto"] == "2027-01-05"
+        assert "Parte di prova" in campi["Destinatari"]
+        assert campi["Dati da verificare"] == "Indicare la data di conoscenza"
+        assert "Data di base da verificare" in campi["Computo"]
+        assert [azione["href"] for azione in scheda["actions"]] == [
+            f"/fascicoli/{fascicolo.id}/documenti/{prova.id}/visualizza",
+        ]
+        assert fonte["title"] == fascicolo.titolo
+        assert registrate == [fascicolo.id]
+        filtrata = client.post("/api/assistente/context", json={"question": domanda + f"; atto id {atto.id}"}).get_json()
+        assert filtrata["lex_unified_chat"]["renderer_blocks"][0]["url"] == scheda["url"]
+        assente = client.post("/api/assistente/context", json={"question": domanda + f"; atto id {prova.id}"}).get_json()
+        assert "per l’atto indicato" in assente["answer"]
+        assert len(assente["lex_unified_chat"]["renderer_blocks"]) == 1
+        inesistente = client.post("/api/assistente/context", json={"question": domanda + "; atto id assente"}).get_json()
+        assert "non è disponibile nel fascicolo" in inesistente["answer"]
+        assert registrate == [fascicolo.id] * 3
+
+
+def test_assistente_cerca_nel_catalogo_notifiche_nativo(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        nativo = client.get("/api/v1/ui/controllo-studio/conoscenza-notifiche", query_string={"q": "controricorso"}).get_json()
+        risposta = client.post("/api/assistente/context", json={
+            "question": "Consulta il catalogo delle notifiche cerca controricorso",
+        }).get_json()
+        blocchi = risposta["lex_unified_chat"]["renderer_blocks"]
+        schede = [blocco for blocco in blocchi if blocco["type"] == "document_text"]
+        assert schede
+        assert [scheda["text"] for scheda in schede] == [scheda["research_text"] for scheda in nativo["schede"]]
+        assert nativo["avvertenza"] in risposta["answer"]
+        fonti = [azione["href"] for blocco in blocchi for azione in blocco.get("actions", [])]
+        assert any(href.endswith("/cpc_370") for href in fonti)
+
+
+def test_assistente_salva_dati_verificati_notifiche_con_revisione(tmp_path: Path):
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.notifiche_verifica_repository import VerificaNotificheRepository
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    fascicoli = GestioneFascicoli(
+        db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db,
+    )
+    pratica = fascicoli.nuovo("Verifica con fonte", TipoFascicolo.CIVILE)
+    atto = fascicoli.aggiungi_documento(pratica.id, "Atto.txt", TipoDocumento.ALTRO, b"Atto per il test.")
+    fonte = fascicoli.aggiungi_documento(pratica.id, "Fonte.txt", TipoDocumento.ALTRO, b"Fonte per il test.")
+    archivio = VerificaNotificheRepository(db, studio.slug)
+    domanda = (
+        f"Registra i dati verificati delle notifiche del fascicolo id {pratica.id} atto id {atto.id} fonte id {fonte.id}"
+        "; notifica estero=no; sospensione feriale=sì; atto studio=no; regime corrente=sì; pubblicazione=2026-12-01"
+    )
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(testo):
+            return client.post("/api/assistente/context", json={"question": testo}).get_json()
+
+        def prepara():
+            esito = chat(domanda)
+            assert "lex_unified_chat" in esito, esito.get("answer")
+            scheda, azioni = esito["lex_unified_chat"]["renderer_blocks"]
+            assert fonte.id in scheda["url"]
+            return azioni["items"][0]["prompt"]
+
+        conferma = prepara()
+        obsoleta = prepara()
+        assert not archivio.elenco(pratica.id)
+        salvata = chat(conferma)
+        assert "salvati nel fascicolo" in salvata["answer"]
+        prompt = salvata["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["prompt"]
+        letta = chat(prompt)["lex_unified_chat"]["renderer_blocks"][0]
+        campi = {campo["label"]: campo["value"] for campo in letta["fields"]}
+        assert campi["Revisione"] == "1"
+        assert campi["Pubblicazione"] == "2026-12-01"
+        assert campi["Riscontro con i documenti correnti"] == "Impronte coincidenti"
+        assert fonte.id in letta["url"]
+        dati = archivio.elenco(pratica.id)[atto.id]
+        assert dati["fonte_sha256"] == fonte.hash_sha256
+        assert dati["atto_sha256"] == atto.hash_sha256
+        assert dati["pubblicazione"] == "2026-12-01"
+        assert dati["sospensione_feriale"] is True
+        assert "altro operatore" in chat(obsoleta)["answer"]
+        assert archivio.elenco(pratica.id)[atto.id]["revisione"] == 1
+
+
+def test_assistente_legge_recupero_crediti_in_serie(tmp_path: Path):
+    from pct.recupero_crediti.archivio import ArchivioRecupero
+    from pct.recupero_crediti.modello import DocumentoCredito, Posizione
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    posizione = Posizione(debitore="Debitore di prova", creditore="Creditore di prova", lotto="Lotto uno", acconti=25,
+                          documenti=[DocumentoCredito(numero="F-001", importo=200)])
+    ArchivioRecupero.accanto_a(paths["CONFIG_STUDIO_DB"]).salva([posizione, Posizione(debitore="Posizione chiusa", lotto="Lotto uno", stato="chiusa_pagata")])
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        nativo = client.get("/api/v1/ui/recupero-crediti").get_json()
+        assert nativo["riepilogo"]["capitale"] == 175
+        lista = client.post("/api/assistente/context", json={"question": "Mostra il recupero crediti in serie lotto Lotto uno stato da diffidare"}).get_json()
+        riepilogo, scheda, _fonte = lista["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == posizione.debitore
+        assert "175,00" in riepilogo["fields"][1]["value"]
+        dettaglio = client.post("/api/assistente/context", json={"question": scheda["actions"][0]["prompt"]}).get_json()
+        voce = dettaglio["lex_unified_chat"]["renderer_blocks"][0]
+        assert any(campo["label"] == "Documento del credito" and "F-001" in campo["value"] for campo in voce["fields"])
+
+        nativo = client.get(f"/api/v1/ui/recupero-crediti/{posizione.id}/conteggio").get_json()
+        calcolo = client.post("/api/assistente/context", json={"question": voce["actions"][0]["prompt"]}).get_json()
+        scheda = calcolo["lex_unified_chat"]["renderer_blocks"][0]
+        campi = {campo["label"]: campo["value"] for campo in scheda["fields"]}
+        from pct.formatting import format_euro_it
+
+        assert campi["Data di conteggio"] == nativo["al"]
+        assert campi["Totale"] == format_euro_it(nativo["totale"])
+        assert campi["Indennizzo forfettario"] == format_euro_it(nativo["indennizzo_forfettario"])
+
+        archivio = ArchivioRecupero.accanto_a(paths["CONFIG_STUDIO_DB"])
+        apertura = next(azione["prompt"] for azione in voce["actions"] if azione["label"] == "Prepara apertura fascicolo")
+        proposta = client.post("/api/assistente/context", json={"question": apertura}).get_json()
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
+        assert not archivio.get(posizione.id).fascicolo_id
+        aperto = client.post("/api/assistente/context", json={"question": conferma}).get_json()
+        assert "Fascicoli aperti: 1" in aperto["answer"]
+        fid = archivio.get(posizione.id).fascicolo_id
+        assert fid
+        ripetuta = client.post("/api/assistente/context", json={"question": conferma}).get_json()
+        assert "conferma non è più valida" in ripetuta["answer"]
+        assert archivio.get(posizione.id).fascicolo_id == fid
+
+        preparazione = f"Prepara le bozze di diffida per la posizione di recupero crediti id {posizione.id}"
+        bozza = client.post("/api/assistente/context", json={"question": preparazione}).get_json()
+        conferma = bozza["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
+        assert not archivio.get(posizione.id).eventi
+        esito = client.post("/api/assistente/context", json={"question": conferma}).get_json()
+        assert "Bozze create nei fascicoli: 1." in esito["answer"]
+        evento, = archivio.get(posizione.id).eventi
+        assert evento.nota.startswith("Bozza diffida creata (")
+        assert evento.nota != "Bozza diffida creata ()"
+        azioni = esito["lex_unified_chat"]["renderer_blocks"][0]["items"]
+        editor = next(azione["href"] for azione in azioni if azione["label"].startswith("Apri la bozza"))
+        assert fid in editor
+        assert evento.nota.removesuffix(")").rsplit("(", 1)[-1] in editor
+        assert client.get(editor).status_code == 200
+        ripetuta = client.post("/api/assistente/context", json={"question": conferma}).get_json()
+        assert "conferma non è più valida" in ripetuta["answer"]
+
+        registrata = archivio.get(posizione.id)
+        registrata.stato = "ricorso_depositato"
+        archivio.salva([registrata])
+        avanzamento = f"Avanza la posizione di recupero crediti id {posizione.id} a stato decreto_emesso il 2026-09-10"
+        anteprima = client.post("/api/assistente/context", json={"question": avanzamento}).get_json()
+        scheda, azioni = anteprima["lex_unified_chat"]["renderer_blocks"]
+        assert any("Notifica del decreto" in campo["label"] for campo in scheda["fields"])
+        assert archivio.get(posizione.id).stato == "ricorso_depositato"
+        conferma = azioni["items"][-1]["prompt"]
+        aggiornata = client.post("/api/assistente/context", json={"question": conferma}).get_json()
+        assert "Posizioni aggiornate: 1. Scadenze registrate: 1." in aggiornata["answer"]
+        assert archivio.get(posizione.id).stato == "decreto_emesso"
+        from pct.scadenziario import GestioneScadenziario
+
+        scadenziario = GestioneScadenziario(paths["SCADENZIARIO_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"]))
+        scadenza, = [voce for voce in scadenziario.tutte(solo_aperte=False) if voce.id_fascicolo == fid]
+        assert scadenza.note.startswith(f"RECUPERO:{posizione.id}:")
+
+
+def test_assistente_importa_csv_recupero_crediti_archiviato(tmp_path: Path):
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.recupero_crediti.archivio import ArchivioRecupero
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    creditore = next(iter(GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).tutti()))
+    fascicoli = GestioneFascicoli(
+        db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db,
+    )
+    pratica = fascicoli.nuovo("Importazione CSV", TipoFascicolo.CIVILE, id_cliente=creditore.id)
+    file = fascicoli.aggiungi_documento(
+        pratica.id, "Debitori.csv", TipoDocumento.ALTRO,
+        b"Debitore;Importo;Data fattura\nDebitore prova;120;2020-01-03\nIncompleto;;2020-01-03\n",
+    )
+    archivio = ArchivioRecupero.accanto_a(paths["CONFIG_STUDIO_DB"])
+    domanda = (
+        f"Importa il CSV di recupero crediti documento id {file.id} del fascicolo id {pratica.id} "
+        f"per il creditore id {creditore.id}; lotto Prova CSV"
+    )
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(testo):
+            return client.post("/api/assistente/context", json={"question": testo}).get_json()
+
+        proposta = chat(domanda)
+        scheda, azioni = proposta["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Righe da correggere", "value": "1"} in scheda["fields"]
+        assert not archivio.tutte()
+        conferma = azioni["items"][0]["prompt"]
+        percorso = fascicoli.percorso_documento(pratica.id, file.id)
+        originale = percorso.read_bytes()
+        percorso.write_bytes(originale + b"\n")
+        assert "documento o l’anagrafica del creditore è cambiata" in chat(conferma)["answer"]
+        assert not archivio.tutte()
+        percorso.write_bytes(originale)
+        conferma = chat(domanda)["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        importata = chat(conferma)
+        assert "Posizioni importate: 1." in importata["answer"]
+        lotto = chat(importata["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["prompt"])
+        assert lotto["lex_unified_chat"]["renderer_blocks"][1]["title"] == "Debitore prova"
+        posizione, = archivio.tutte()
+        assert posizione.lotto == "Prova CSV"
+        assert posizione.capitale == 120
+        assert posizione.creditore_id == creditore.id
+        assert "conferma non è più valida" in chat(conferma)["answer"]
+
+
+def test_assistente_calcola_compensi_per_procedimento_e_fase(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    parametri = {
+        "area": "Civile di cognizione", "procedimento": "civile_cognizione_primo_grado",
+        "fasi": ["Fase di studio"], "valore_controversia": "30000", "complessita": "media",
+    }
+    domanda = (
+        "Calcola i compensi forensi; area=Civile di cognizione; procedimento=civile_cognizione_primo_grado"
+        "; fasi=Fase di studio; valore=30000; complessità=media"
+    )
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        nativo = client.post("/api/v1/ui/compensi-forensi/calcola", json=parametri).get_json()
+        esito = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+        assert "lex_unified_chat" in esito, esito.get("answer")
+        scheda = esito["lex_unified_chat"]["renderer_blocks"][0]
+        campi = {riga["label"]: riga["value"] for riga in scheda["fields"]}
+        assert campi["Tabella"].startswith("A2 ")
+        assert campi["Scaglione"] == "Da € 26.000 a € 52.000"
+        for riga in nativo["result"]["economic"]["rows"]:
+            assert campi[riga["label"]] == riga["value"]
+        dettaglio = esito["lex_unified_chat"]["renderer_blocks"][1]
+        assert dettaglio["title"] == "Dettaglio per fase e livello"
+        righe = {riga["label"]: riga["value"] for riga in dettaglio["fields"]}
+        for riga in nativo["result"]["table"]["rows"]:
+            assert all(importo in righe[riga["label"]] for importo in riga["values"].values())
+
+        catalogo = client.get("/api/v1/ui/compensi-forensi").get_json()["parameters"]
+        consulta = client.post("/api/assistente/context", json={
+            "question": "Mostra il catalogo dei compensi forensi",
+        }).get_json()
+        aree = consulta["lex_unified_chat"]["renderer_blocks"][0]["items"]
+        assert [area["label"] for area in aree] == [area["label"] for area in catalogo["areas"]]
+        civile = next(area["prompt"] for area in aree if area["label"] == "Civile di cognizione")
+        dettaglio = client.post("/api/assistente/context", json={"question": civile}).get_json()
+        campi = {riga["label"]: riga["value"] for riga in dettaglio["lex_unified_chat"]["renderer_blocks"][0]["fields"]}
+        for procedimento in catalogo["proceedings"]:
+            if procedimento["area"] == "Civile di cognizione":
+                assert campi[procedimento["label"]] == procedimento["value"]
+        assert "studio" in campi["Fasi"].lower()
+
+        nome_procedimento = next(voce["label"] for voce in catalogo["proceedings"]
+                                  if voce["value"] == parametri["procedimento"])
+        per_etichetta = domanda.replace(parametri["procedimento"], nome_procedimento)
+        per_etichetta = per_etichetta.replace("Civile di cognizione", "civile di cognizione").replace("=media", "=Media")
+        risultato = client.post("/api/assistente/context", json={"question": per_etichetta}).get_json()
+        assert risultato["lex_unified_chat"]["renderer_blocks"] == esito["lex_unified_chat"]["renderer_blocks"]
+
+
+def test_assistente_analizza_estratto_conto_archiviato(tmp_path: Path):
+    from io import BytesIO
+
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    fascicoli = GestioneFascicoli(
+        db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=StudioDB.get(paths["STUDIO_DB"]),
+    )
+    pratica = fascicoli.nuovo("Riconciliazione di prova", TipoFascicolo.CIVILE)
+    csv = b"Data;Descrizione;Importo\n01/08/2026;Bonifico di prova;1220,50\n03/08/2026;Addebito di prova;-237,00\n"
+    fonte = fascicoli.aggiungi_documento(pratica.id, "Estratto.csv", TipoDocumento.ALTRO, csv)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        nativo = client.post("/prima-nota/riconciliazione/analizza",
+                            data={"estratto": (BytesIO(csv), "Estratto.csv")}).get_json()
+        domanda = f"Analizza l’estratto conto documento id {fonte.id} del fascicolo id {pratica.id}"
+        risposta = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+        assert "lex_unified_chat" in risposta, risposta.get("answer")
+        *voci, azioni = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert [voce["title"] for voce in voci] == [proposta["riga"]["descrizione"] for proposta in nativo["proposte"]]
+        for voce, proposta in zip(voci, nativo["proposte"]):
+            assert {"label": "ID riga", "value": proposta["riga"]["id"]} in voce["fields"]
+            assert {"label": "Esito", "value": "Nuovo movimento"} in voce["fields"]
+        assert azioni["items"][0]["href"] == "/prima-nota#riconciliazione-bancaria"
+
+        protocollo = client.get("/api/v1/ui/prima-nota").get_json()["writeProtocol"]
+        dati = {"data": "2026-08-01", "tipo": "INCASSO", "importo": 1220.50,
+                "categoria": "onorari", "metodo": "banca", "causale": "Bonifico di prova"}
+        if protocollo["persistentCommands"]:
+            dati.update(expectedRevision=protocollo["revision"], commandKey="prova-estratto-conto")
+        creata = client.post("/prima-nota/registra", json=dati).get_json()
+        assert creata["ok"], creata
+        analisi = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+        scheda = analisi["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Esito", "value": "Abbinamento proposto"} in scheda["fields"]
+        conferma = scheda["actions"][0]["prompt"]
+        esito = client.post("/api/assistente/context", json={"question": conferma}).get_json()
+        assert "Movimento riconciliato" in esito["answer"]
+        ripetuta = client.post("/api/assistente/context", json={"question": conferma}).get_json()
+        assert "conferma non è più valida" in ripetuta["answer"]
+
+        pagamento = analisi["lex_unified_chat"]["renderer_blocks"][1]
+        assert {"label": "Categoria proposta", "value": "Altri pagamenti"} in pagamento["fields"]
+        nuova = pagamento["actions"][0]["prompt"]
+        salvata = client.post("/api/assistente/context", json={"question": nuova}).get_json()
+        assert "Movimento bancario registrato e riconciliato" in salvata["answer"]
+        ripetuta = client.post("/api/assistente/context", json={"question": nuova}).get_json()
+        assert "conferma non è più valida" in ripetuta["answer"]
+        riletta = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+        for voce in riletta["lex_unified_chat"]["renderer_blocks"][:2]:
+            assert {"label": "Esito", "value": "Già riconciliato"} in voce["fields"]
+            assert not voce["actions"]
+
+
+def test_assistente_registra_movimento_manual_prima_nota(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(testo):
+            return client.post("/api/assistente/context", json={"question": testo}).get_json()
+
+        domanda = 'Registra un incasso in Prima nota di 45,50 euro il 2026-10-21 categoria "onorari" causale "Prova Lex"'
+        proposta = chat(domanda)
+        assert not client.get("/api/v1/ui/prima-nota").get_json()["movimenti"]
+        azioni = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        conferma = next(azione["prompt"] for azione in azioni if azione.get("requires_confirmation"))
+        esito = chat(conferma)
+        assert "Movimento registrato in Prima nota." in esito["answer"]
+        movimento, = client.get("/api/v1/ui/prima-nota").get_json()["movimenti"]
+        assert movimento["causale"] == "Prova Lex"
+        assert "conferma non è più valida" in chat(conferma)["answer"]
+        assert len(client.get("/api/v1/ui/prima-nota").get_json()["movimenti"]) == 1
+
+        richiesta_storno = f'Storna il movimento di Prima nota id {movimento["id"]} motivo "Correzione di prova"'
+        proposta = chat(richiesta_storno)
+        azioni = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        conferma = next(azione["prompt"] for azione in azioni if azione.get("requires_confirmation"))
+        assert len(client.get("/api/v1/ui/prima-nota").get_json()["movimenti"]) == 1
+        assert "Storno registrato" in chat(conferma)["answer"]
+        movimenti = client.get("/api/v1/ui/prima-nota").get_json()["movimenti"]
+        originali = {voce["id"]: voce for voce in movimenti}
+        assert originali[movimento["id"]]["causale"] == "Prova Lex"
+        storno, = [voce for voce in movimenti if voce["stornoDi"] == movimento["id"]]
+        assert "Correzione di prova" in storno["note"]
+        dettaglio = chat(f"Leggi il movimento di Prima nota id {storno['id']}")
+        scheda = dettaglio["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Storno di", "value": movimento["id"]} in scheda["fields"]
+        originale = next(azione["prompt"] for azione in scheda["actions"] if azione["label"] == "Leggi il movimento originale")
+        assert "Prova Lex" in chat(originale)["lex_unified_chat"]["renderer_blocks"][0]["title"]
+        assert "conferma non è più valida" in chat(conferma)["answer"]
+
+
+def test_lex_elimina_selezione_clienti_solo_dopo_conferma(tmp_path: Path):
+    from pct.clienti import GestioneClienti, TipoCliente
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    clienti = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db)
+    primo = clienti.nuovo(TipoCliente.PERSONA_FISICA, nome="Primo", cognome="Collaudo")
+    secondo = clienti.nuovo(TipoCliente.PERSONA_FISICA, nome="Secondo", cognome="Collaudo")
+    protetto = next(voce for voce in clienti.tutti() if voce.nome_completo == "Moscato Marco")
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+    fascicoli.nuovo("Pratica collegata", TipoFascicolo.CIVILE, id_cliente=protetto.id)
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(testo):
+            risposta = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": testo}]})
+            assert risposta.status_code == 200
+            evento = next(riga for riga in risposta.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(evento[6:])["payload"]
+
+        def ids_correnti():
+            return {voce["id"] for voce in client.get("/api/v1/ui/clienti").get_json()["items"]}
+
+        assert "ha fascicoli collegati" in chat(f"Elimina i clienti ID {primo.id}, ID {protetto.id}")["answer"]
+        selezione = {primo.id, secondo.id}
+        proposta = chat(f"Elimina i clienti ID {primo.id}, ID {secondo.id}")
+        assert selezione <= ids_correnti()
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        assert "2 schede cliente eliminate" in chat(conferma)["answer"]
+        assert ids_correnti() == {protetto.id}
+        assert "non è più valida" in chat(conferma)["answer"]
+
+
+def test_lex_crea_cliente_e_rilegge_anagrafica(tmp_path: Path):
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(testo):
+            risposta = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": testo}]})
+            assert risposta.status_code == 200
+            evento = next(riga for riga in risposta.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(evento[6:])["payload"]
+
+        def elenco():
+            return client.get("/api/v1/ui/clienti").get_json()["items"]
+
+        domanda = (
+            "Crea un nuovo cliente Nome Alba; Cognome Verifica; Email alba@example.test; PEC alba@pec.example.test; "
+            "Codice fiscale VRFLBA80A41H501R; Residenza Via Verifica, 14, 00100 Roma (RM); "
+            "Tipo documento Passaporto; Numero documento P-COLLAUDO"
+        )
+        proposta = chat(domanda)
+        assert not any(voce["name"] == "Verifica Alba" for voce in elenco())
+        comando = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        confermata = chat(comando)
+        assert "aggiunto all’anagrafica" in confermata["answer"]
+        scheda = confermata["lex_unified_chat"]["renderer_blocks"][0]
+        id_cliente = scheda["fields"][0]["value"]
+        voce = next(voce for voce in elenco() if voce["id"] == id_cliente)
+        assert voce["email"] == "alba@example.test" and voce["pec"] == "alba@pec.example.test"
+        lettura = chat(scheda["actions"][0]["prompt"])
+        assert "P-COLLAUDO" in json.dumps(lettura)
+        paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+        db = StudioDB.get(paths["STUDIO_DB"])
+        fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+        fascicoli.nuovo(
+            "Pratica Verifica", TipoFascicolo.CIVILE, id_cliente=id_cliente, nome_cliente=voce["name"],
+            numero_rg="68", anno_rg=2026, tribunale="Tribunale di Roma",
+        )
+        azione_procura = next(voce["prompt"] for voce in scheda["actions"] if voce["label"] == "Prepara una procura alle liti")
+        procura = chat(azione_procura + ", RG 68/2026 presso il Tribunale di Roma")["answer"]
+        assert "Anteprima della procura" in procura
+        assert "VRFLBA80A41H501R" in procura and "Via Verifica" in procura
+
+        assert "corrisponde già" in chat(domanda)["answer"]
+
+
+def test_lex_procura_societaria_usa_anagrafica_e_rappresentante(tmp_path: Path):
+    from io import BytesIO
+    from zipfile import ZipFile
+
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(testo):
+            risposta = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": testo}]})
+            assert risposta.status_code == 200
+            evento = next(riga for riga in risposta.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(evento[6:])["payload"]
+
+        proposta = chat(
+            "Crea un nuovo cliente Ragione sociale Società Verifica Lex; Partita IVA 00001234566; "
+            "Rappresentante legale Alba Verifica; Codice fiscale rappresentante VRFLBA80A41H501R; "
+            "Sede legale Via Verifica, 14, 00100 Roma (RM)"
+        )
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        creata = chat(conferma)
+        assert "aggiunto all’anagrafica" in creata["answer"]
+        id_cliente = creata["lex_unified_chat"]["renderer_blocks"][0]["fields"][0]["value"]
+        paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+        db = StudioDB.get(paths["STUDIO_DB"])
+        fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+        fascicolo = fascicoli.nuovo(
+            "Pratica societaria Lex", TipoFascicolo.CIVILE, id_cliente=id_cliente, nome_cliente="Società Verifica Lex",
+            numero_rg="68", anno_rg=2026, tribunale="Tribunale di Roma",
+        )
+        anteprima = chat(
+            "Genera una procura alle liti per la cliente Società Verifica Lex con partita IVA 00001234566, "
+            "RG 68/2026 presso il Tribunale di Roma"
+        )["answer"]
+        assert "Anteprima della procura" in anteprima
+        for dato in ("Società Verifica Lex", "Alba Verifica", "00001234566", "Via Verifica", "68/2026"):
+            assert dato in anteprima
+        discordante = chat(
+            "Genera una procura alle liti per la cliente Società Verifica Lex con partita IVA 00001234567, "
+            "RG 68/2026 presso il Tribunale di Roma"
+        )["answer"]
+        assert "Anteprima della procura" not in discordante
+        assert "Alba Verifica" not in discordante
+        assert not fascicoli.get(fascicolo.id).documenti
+        preparazione = chat(f"Salva la bozza di procura nel fascicolo ID {fascicolo.id}")
+        blocchi = preparazione["lex_unified_chat"]["renderer_blocks"]
+        assert "Alba Verifica" in blocchi[0]["text"]
+        conferma = blocchi[1]["actions"][0]["prompt"]
+        salvata = chat(conferma)
+        assert "Procura salvata come bozza modificabile" in salvata["answer"]
+        elenco_prompt = salvata["lex_unified_chat"]["renderer_blocks"][0]["items"][1]["prompt"]
+        [scheda] = chat(elenco_prompt)["lex_unified_chat"]["renderer_blocks"]
+        id_documento = next(campo["value"] for campo in scheda["fields"] if campo["label"] == "ID documento")
+        scaricato = client.get(f"/fascicoli/{fascicolo.id}/documenti/{id_documento}/scarica")
+        assert scaricato.status_code == 200
+        with ZipFile(BytesIO(scaricato.data)) as docx:
+            testo = docx.read("word/document.xml").decode("utf-8")
+        for dato in ("Società Verifica Lex", "Alba Verifica", "00001234566", "Via Verifica", "68/2026"):
+            assert dato in testo
+
+
+def test_lex_elenco_fatture_pagina_e_apre_documenti_filtrati(tmp_path: Path):
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.fatturazione import GestioneFatturazione, VoceParcella
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    cliente = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).tutti()[0]
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+    primo = fascicoli.nuovo("Pratica inclusa", TipoFascicolo.CIVILE, id_cliente=cliente.id)
+    secondo = fascicoli.nuovo("Pratica esclusa", TipoFascicolo.CIVILE, id_cliente=cliente.id)
+    fatture = GestioneFatturazione(db_path=paths["FATTURAZIONE_DB"], studio_db=db)
+    ids = {fatture.crea(
+        id_cliente=cliente.id, id_fascicolo=primo.id, data_emissione="2026-12-01",
+        voci=[VoceParcella(descrizione=f"Compenso {i}", prezzo_unitario=100, quantita=1)],
+    ).id for i in range(9)}
+    fatture.crea(id_cliente=cliente.id, id_fascicolo=secondo.id,
+                 voci=[VoceParcella(descrizione="Escluso", prezzo_unitario=100, quantita=1)])
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(testo, **contesto):
+            risposta = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": testo}], **contesto})
+            assert risposta.status_code == 200
+            evento = next(riga for riga in risposta.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(evento[6:])["payload"]
+
+        elenco = chat("Mostra i documenti di fatturazione in bozza", fascicolo_id=primo.id)
+        assert "9. Pagina 1 di 2" in elenco["answer"]
+        azioni = elenco["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        pagina = next(voce["prompt"] for voce in azioni if voce["label"] == "Pagina successiva")
+        seconda = chat(pagina)
+        assert "9. Pagina 2 di 2" in seconda["answer"]
+        scheda = seconda["lex_unified_chat"]["renderer_blocks"][0]
+        dettaglio = scheda["actions"][0]["prompt"]
+        assert dettaglio.split()[-1] in ids
+        assert "Fattura" in str(chat(dettaglio))
+        href = next(voce["href"] for voce in azioni if voce["label"] == "Esporta tutti i risultati in CSV")
+        csv = client.get(href)
+        assert csv.status_code == 200 and csv.mimetype == "text/csv"
+        assert len(csv.get_data(as_text=True).strip().splitlines()) == 10
+
+
+def test_lex_inventario_documenti_filtra_e_pagina_nel_fascicolo_richiesto(tmp_path: Path):
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    fascicoli = GestioneFascicoli(
+        db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"],
+        studio_db=StudioDB.get(paths["STUDIO_DB"]),
+    )
+    richiesto = fascicoli.nuovo("Pratica richiesta", TipoFascicolo.CIVILE)
+    altro = fascicoli.nuovo("Pratica diversa", TipoFascicolo.CIVILE)
+    nomi = {f"Allegato {numero:02}.txt" for numero in range(9)}
+    for nome in sorted(nomi | {"Relazione.txt"}):
+        fascicoli.aggiungi_documento(richiesto.id, nome, TipoDocumento.ALTRO, nome.encode())
+    estraneo = fascicoli.aggiungi_documento(altro.id, "Allegato 00.txt", TipoDocumento.ALTRO, b"Altro fascicolo")
+
+    fascicoli.aggiungi_documento(
+        richiesto.id, "Bozza modifica.docx", TipoDocumento.ATTO_GIUDIZIARIO, b"Bozza di collaudo",
+        tags=["bozza-editor"], fonte_documento="TEMPLATE_ATTI_COMPILATORE",
+    )
+    fascicoli.aggiungi_documento(
+        richiesto.id, "Bozza solo nel nome.txt", TipoDocumento.ALTRO, b"Documento ordinario",
+        tags=["bozza-editor"],
+    )
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(domanda):
+            risposta = client.post("/api/assistente/context", json={"question": domanda, "fascicolo_id": altro.id})
+            assert risposta.status_code == 200
+            payload = risposta.get_json()
+            assert payload["query_type"] == "inventario_documenti"
+            return payload["lex_unified_chat"]["renderer_blocks"]
+
+        comando = f'Elenca i documenti archiviati del fascicolo ID {richiesto.id} con nome contenente “ALLEGATO”'
+        prima = chat(comando)
+        successiva = next(a["prompt"] for b in prima for a in b.get("items", []) if a.get("label") == "Pagina successiva")
+        seconda = chat(successiva)
+        precedente = next(a["prompt"] for b in seconda for a in b.get("items", []) if a.get("label") == "Pagina precedente")
+
+        schede = [b for b in prima + seconda if b["type"] == "client_card"]
+        assert len(schede) == 9
+        assert {b["title"] for b in schede} == nomi
+        assert all(richiesto.id in a["href"] and estraneo.id not in a["href"]
+                   for b in schede for a in b["actions"] if a.get("href"))
+        assert [b["title"] for b in chat(precedente) if b["type"] == "client_card"] == [
+            b["title"] for b in prima if b["type"] == "client_card"
+        ]
+
+        bozze = chat(f"Elenca i documenti in bozza del fascicolo ID {richiesto.id}")
+        schede_bozze = [blocco for blocco in bozze if blocco["type"] == "client_card"]
+        assert [scheda["title"] for scheda in schede_bozze] == ["Bozza modifica.docx"]
+        scheda = schede_bozze[0]
+        assert {"label": "Stato redazionale", "value": "Bozza"} in scheda["fields"]
+        assert any(azione["label"] == "Apri la bozza nell’editor" for azione in scheda["actions"])
+
+
+def test_lex_cerca_modello_per_codice_e_collega_la_scheda_del_catalogo(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    from urllib.parse import unquote
+    codice = "CIV_ORD_001"
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        risposta = client.post("/api/assistente/context", json={
+            "question": f"Cerca nel catalogo atti il modello “{codice.lower()}”",
+        })
+        assert risposta.status_code == 200
+        testo = risposta.get_json()["answer"]
+        assert "Template atti compatibili: 1." in testo
+        assert f"({codice})](/template-atti/catalogo?scheda={codice})" in unquote(testo)
+
+        inesistente = client.post("/api/assistente/context", json={
+            "question": "Cerca nel catalogo atti il modello “CIV_ORD_001_99999”",
+        }).get_json()
+        assert "Nessun modello corrispondente" in inesistente["answer"]
+        assert "/template-atti/catalogo?scheda=" not in inesistente["answer"]
+
+
+def test_lex_mostra_i_campi_della_scheda_compilazione_nativa(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        guida = client.get("/api/v1/ui/template-atti/catalogo/CIV_ORD_001/scheda-compilazione").get_json()["compilazione"]
+        ricerca = client.post("/api/assistente/context", json={
+            "question": "Cerca nel catalogo atti il modello “civ_ord_001”",
+        }).get_json()
+        azioni = [
+            voce for blocco in ricerca["lex_unified_chat"]["renderer_blocks"]
+            if blocco["type"] == "actions"
+            for voce in blocco.get("items", [])
+            if voce.get("label") == "Mostra scheda di compilazione · CIV_ORD_001"
+        ]
+        azione, = azioni
+        risposta = client.post("/api/assistente/context", json={"question": azione["prompt"]}).get_json()
+        assert risposta["query_type"] == "scheda_compilazione_modello"
+        blocchi = risposta["lex_unified_chat"]["renderer_blocks"]
+        schede = [blocco for blocco in blocchi if blocco["type"] == "client_card"]
+        assert [scheda["title"] for scheda in schede] == [campo["etichetta"] for campo in guida["campi"]]
+        assert [scheda["fields"][0]["value"] for scheda in schede] == [
+            "Sì" if campo["obbligatorio"] else "No" for campo in guida["campi"]
+        ]
+        assert blocchi[-1]["items"][0]["href"] == "/template-atti/catalogo?scheda=CIV_ORD_001"
+
+
+def test_lex_consulta_revisioni_guidate_dal_catalogo_nativo(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    app.config["FEATURE_FLAGS"] = {"lex.legalSkills.enabled": True}
+    domanda = "Mostra le aree di revisione guidata"
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        aree = client.get("/api/v1/legal-skills/packs").get_json()["packs"]
+        esito = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+        schede = esito["lex_unified_chat"]["renderer_blocks"][:-1]
+        assert [scheda["title"] for scheda in schede] == [area["name"] for area in aree]
+        id_area = aree[0]["pack_id"]
+        native = client.get(f"/api/v1/legal-skills/packs/{id_area}/skills").get_json()["skills"]
+        comando = schede[0]["actions"][0]["prompt"]
+        dettaglio = client.post("/api/assistente/context", json={"question": comando}).get_json()
+        assert [scheda["title"] for scheda in dettaglio["lex_unified_chat"]["renderer_blocks"][:-1]] == [
+            voce["name"] for voce in native
+        ]
+        app.config["FEATURE_FLAGS"] = {"lex.legalSkills.enabled": False}
+        negato = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+        assert negato["query_type"] == "revisioni_guidate"
+        assert not negato.get("lex_unified_chat")
+
+
+def test_lex_legge_il_percorso_guidato_e_l_avanzamento_del_fascicolo(tmp_path: Path):
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    app.config["FEATURE_FLAGS"] = {"lex.legalSkills.enabled": True}
+    base = "/api/v1/legal-skills/prompt-library/percorsi"
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    fascicolo = GestioneFascicoli(
+        db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"],
+        studio_db=StudioDB.get(paths["STUDIO_DB"]),
+    ).nuovo("Pratica monitoria di prova", TipoFascicolo.CIVILE)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(domanda):
+            return client.post("/api/assistente/context", json={"question": domanda}).get_json()
+
+        nativi = client.get(base).get_json()["percorsi"]
+        elenco = chat("Mostra i percorsi guidati per procedimento")
+        schede = elenco["lex_unified_chat"]["renderer_blocks"][:-1]
+        assert [scheda["title"] for scheda in schede] == [percorso["nome"] for percorso in nativi]
+        indice = next(i for i, percorso in enumerate(nativi) if percorso["percorso_id"] == "recupero_credito_monitorio")
+        comando = schede[indice]["actions"][0]["prompt"]
+        codice = nativi[indice]["percorso_id"]
+        risorsa = f"{base}/{codice}?fascicolo={fascicolo.id}"
+        assert client.get(risorsa).get_json()["percorso"]["passi"][0]["completato"] is False
+        prima = chat(f"{comando} del fascicolo ID {fascicolo.id}")
+        pulsante = next(voce for voce in prima["lex_unified_chat"]["renderer_blocks"][0]["actions"]
+                        if voce["label"] == "Segna come completato")
+        proposta = chat(pulsante["prompt"])
+        azione = proposta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]
+        assert azione["requires_confirmation"]
+        assert client.get(risorsa).get_json()["percorso"]["passi"][0]["completato"] is False
+        esito = chat(azione["prompt"])
+        assert esito["answer"] == "Passo completato."
+        assert "non è più valida" in chat(azione["prompt"])["answer"]
+        passi_nativi = client.get(risorsa).get_json()["percorso"]["passi"]
+        assert passi_nativi[0]["completato"] is True
+
+        aggiorna = esito["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["prompt"]
+        dettaglio = chat(aggiorna)
+        passi = dettaglio["lex_unified_chat"]["renderer_blocks"][:-1]
+        assert [passo["title"] for passo in passi] == [passo["nome"] for passo in passi_nativi]
+        assert {"label": "Stato", "value": "Completato"} in passi[0]["fields"]
+        assert {"label": "Stato", "value": "Da completare"} in passi[1]["fields"]
+        assert passi_nativi[1]["nome"] in dettaglio["answer"]
+        riapri = next(voce for voce in passi[0]["actions"] if voce["label"] == "Riapri il passo")
+        riapertura = chat(riapri["prompt"])
+        conferma = riapertura["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["prompt"]
+        assert chat(conferma)["answer"] == "Passo riaperto."
+        assert client.get(risorsa).get_json()["percorso"]["passi"][0]["completato"] is False
+        assert "Fascicolo non trovato" in chat(f"{comando} del fascicolo ID non-disponibile")["answer"]
+
+
+def test_lex_cerca_e_mostra_una_richiesta_della_libreria_nativa(tmp_path: Path):
+    from urllib.parse import quote
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    app.config["FEATURE_FLAGS"] = {"lex.legalSkills.enabled": True}
+    base = "/api/v1/legal-skills/prompt-library/prompts"
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        attese = client.get(base, query_string={"q": "diffida", "limit": 12}).get_json()["prompts"]
+        risultato = client.post("/api/assistente/context", json={
+            "question": "Cerca nella libreria delle richieste “diffida”",
+        }).get_json()
+        schede = [b for b in risultato["lex_unified_chat"]["renderer_blocks"] if b["type"] == "client_card"]
+        assert [scheda["title"] for scheda in schede] == [voce["titolo"] for voce in attese]
+        comando = schede[0]["actions"][0]["prompt"]
+        id_voce = quote(attese[0]["prompt_id"], safe="")
+        nativa = client.get(f"{base}/{id_voce}").get_json()["prompt"]
+        dettaglio = client.post("/api/assistente/context", json={"question": comando}).get_json()
+        blocco = dettaglio["lex_unified_chat"]["renderer_blocks"][0]
+        assert blocco["text"] == nativa["testo"]
+
+        primo = client.get(base, query_string={"limit": 1}).get_json()["prompts"][0]
+        filtri = {"area": primo["area_id"], "limit": 24}
+        attese_filtrate = client.get(base, query_string=filtri).get_json()["prompts"]
+        assert len(attese_filtrate) > 12
+        elenco = f"Elenca le richieste della libreria area ID {filtri['area']}"
+        prima = client.post("/api/assistente/context", json={"question": elenco}).get_json()
+        blocchi_prima = prima["lex_unified_chat"]["renderer_blocks"]
+        prossimo = next(voce["prompt"] for blocco in blocchi_prima if blocco.get("title") == "Pagine della libreria"
+                        for voce in blocco["items"] if voce["label"] == "Pagina successiva")
+        assert prossimo == elenco + " pagina 2"
+        seconda = client.post("/api/assistente/context", json={"question": prossimo}).get_json()
+        blocchi_seconda = seconda["lex_unified_chat"]["renderer_blocks"]
+        assert [b["title"] for b in blocchi_prima + blocchi_seconda if b["type"] == "client_card"] == [
+            voce["titolo"] for voce in attese_filtrate
+        ]
+
+        solo_forma = client.post("/api/assistente/context", json={
+            "question": elenco + f" forma ID {primo['forma']}",
+        }).get_json()
+        attese_forma = client.get(base, query_string={**filtri, "forma": primo["forma"]}).get_json()["prompts"]
+        assert [b["title"] for b in solo_forma["lex_unified_chat"]["renderer_blocks"] if b["type"] == "client_card"] == [
+            voce["titolo"] for voce in attese_forma
+        ]
+
+        filtri_nativi = client.get("/api/v1/legal-skills/prompt-library/aree").get_json()
+        for chiave, nome, filtro, codice in (
+            ("aree", "nome", "area", "area_id"),
+            ("forme", "label", "forma", "forma_id"),
+        ):
+            esito = client.post("/api/assistente/context", json={
+                "question": f"Mostra le {chiave} della libreria delle richieste",
+            }).get_json()
+            schede = esito["lex_unified_chat"]["renderer_blocks"][:-1]
+            assert [scheda["title"] for scheda in schede] == [voce[nome] for voce in filtri_nativi[chiave]]
+            id_voce = filtri_nativi[chiave][0][codice]
+            secondo = client.post("/api/assistente/context", json={"question": schede[0]["actions"][0]["prompt"]}).get_json()
+            native = client.get(base, query_string={filtro: id_voce, "limit": 12}).get_json()["prompts"]
+            assert [b["title"] for b in secondo["lex_unified_chat"]["renderer_blocks"] if b["type"] == "client_card"] == [
+                voce["titolo"] for voce in native
+            ]
+
+
+def test_lex_consulta_i_lavori_automatici_e_le_esecuzioni_native(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    app.config["FEATURE_FLAGS"] = {"lex.workflowAgents.enabled": True, "routes.appV2.workflowAgents.home": True}
+    base = "/api/v1/ui/workflow-agents"
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        esito = client.post(base + "/preview", json={"workflow_code": "triage_giornaliero"})
+        assert esito.status_code == 200
+        run_id = esito.get_json()["run"]["id"]
+        nativo = client.get(base).get_json()
+
+        def chat(domanda):
+            risposta = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+            assert risposta["query_type"] == "lavori_automatici"
+            return risposta["lex_unified_chat"]["renderer_blocks"]
+
+        catalogo = chat("Mostra i lavori automatici di Lex")
+        assert [b["title"] for b in catalogo if b["type"] == "client_card"] == [
+            voce["title"] for voce in nativo["workflows"]
+        ]
+        ultime = chat("Mostra le ultime esecuzioni di Lex")
+        assert run_id in ultime[0]["url"]
+        blocchi = chat(ultime[0]["actions"][0]["prompt"])
+        dettaglio = blocchi[0]
+        esecuzione = client.get(base + f"/runs/{run_id}").get_json()["run"]
+        assert {"label": "Stato", "value": esecuzione["status"]} in dettaglio["fields"]
+        assert {"label": "Proposte", "value": str(len(esecuzione["proposals"]))} in dettaglio["fields"]
+
+        passi = [b for b in blocchi if b.get("subtitle") == "Piano e letture"]
+        proposte = [b for b in blocchi if b.get("subtitle") == "Proposta da revisione"]
+        assert passi and len(passi) == len(esecuzione["plan"]["steps"])
+        assert [b["title"] for b in passi] == [voce["title"] for voce in esecuzione["plan"]["steps"]]
+        assert [b["title"] for b in proposte] == [voce["title"] for voce in esecuzione["proposals"]]
+        for scheda, proposta in zip(proposte, esecuzione["proposals"], strict=True):
+            assert {"label": "Stato", "value": proposta["status"]} in scheda["fields"]
+
+        coda_nativa = client.get(base + "/approvals").get_json()["approvals"]
+        assert coda_nativa
+        coda = chat("Mostra la coda di approvazione dei lavori automatici di Lex")
+        assert [b["title"] for b in coda if b["type"] == "client_card"] == [p["title"] for p in coda_nativa]
+        assert coda[-1]["items"][0]["href"] == "/workflow-agents/approvals"
+
+        metriche_native = client.get(base + "/metrics").get_json()["metrics"]
+        metriche = chat("Mostra le statistiche dei lavori automatici di Lex")
+        assert {"label": "Esecuzioni", "value": str(metriche_native["run_count"])} in metriche[0]["fields"]
+        assert {"label": "Minuti risparmiati", "value": str(metriche_native["saved_minutes"])} in metriche[0]["fields"]
+
+        rifiuta = next(voce for voce in coda[0]["actions"] if voce["label"] == "Rifiuta la proposta")
+        proposta = client.post("/api/assistente/context", json={"question": rifiuta["prompt"]}).get_json()
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]
+        assert conferma["requires_confirmation"]
+        assert client.get(base + "/approvals").get_json()["approvals"] == coda_nativa
+        esito = client.post("/api/assistente/context", json={"question": conferma["prompt"]}).get_json()
+        assert esito["answer"] == "Proposta rifiutata."
+        residue = client.get(base + "/approvals").get_json()["approvals"]
+        assert {voce["id"] for voce in residue} == {voce["id"] for voce in coda_nativa[1:]}
+        replay = client.post("/api/assistente/context", json={"question": conferma["prompt"]}).get_json()
+        assert "non è più valida" in replay["answer"]
+
+
+def test_lex_approva_solo_la_proposta_automatica_confermata(tmp_path: Path):
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    app.config["FEATURE_FLAGS"] = {"lex.workflowAgents.enabled": True, "lex.workflowAgents.writeActions": True}
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    fascicolo = GestioneFascicoli(
+        db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"],
+        studio_db=StudioDB.get(paths["STUDIO_DB"]),
+    ).nuovo("Verifica approvazione Lex", TipoFascicolo.CIVILE)
+    base = "/api/v1/ui/workflow-agents"
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(domanda):
+            return client.post("/api/assistente/context", json={"question": domanda}).get_json()
+
+        comando = "Prepara l’anteprima del lavoro automatico di Lex ID triage_giornaliero nel fascicolo ID "
+        assert "non è disponibile" in chat(comando + "inesistente")["answer"]
+        assert client.get(base).get_json()["latest_runs"] == []
+        preparata = chat(comando + fascicolo.id)
+        assert preparata["query_type"] == "anteprima_lavoro_automatico"
+        azioni = preparata["lex_unified_chat"]["renderer_blocks"][0]["items"]
+        href = next(voce["href"] for voce in azioni if "href" in voce)
+        risorsa = base + "/runs/" + href.rsplit("/", 1)[-1]
+        anteprima = client.get(risorsa).get_json()["run"]
+        assert anteprima["fascicolo_id"] == fascicolo.id
+        assert all(voce["status"] == "pending" for voce in anteprima["proposals"])
+        assert [voce["id"] for voce in client.get(base).get_json()["latest_runs"]] == [anteprima["id"]]
+        proposta = next(voce for voce in anteprima["proposals"] if voce["tool_name"] == "create_deadline")
+        richiesta = chat(f"Approva la proposta automatica di Lex ID {proposta['id']}")
+        conferma = richiesta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]
+        assert conferma["requires_confirmation"]
+        risorsa = base + f"/runs/{anteprima['id']}"
+        assert client.get(risorsa).get_json()["run"]["proposals"] == anteprima["proposals"]
+        assert chat(conferma["prompt"])["answer"] == "Proposta approvata ed eseguita."
+        esito = client.get(risorsa).get_json()["run"]
+        assert {voce["id"]: voce["status"] for voce in esito["proposals"]} == {
+            voce["id"]: "executed" if voce["id"] == proposta["id"] else "pending" for voce in anteprima["proposals"]
+        }
+        assert "non è più valida" in chat(conferma["prompt"])["answer"]
+
+
+def test_lex_consulta_stato_proposte_e_fonti_dell_apprendimento(tmp_path: Path, monkeypatch):
+    from tests.test_react_lex_learning_bridge import _prepara_memoria
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    _prepara_memoria(tmp_path, monkeypatch)
+    app.config["FEATURE_FLAGS"] = {"lex.autonomousLearning": True}
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        nativo = client.get("/api/v1/ui/lex-learning").get_json()
+        assert nativo["proposte"] and nativo["letture"]
+
+        def chat(domanda):
+            return client.post("/api/assistente/context", json={"question": domanda}).get_json()
+
+        stato = chat("Cosa sta imparando Lex?")
+        assert stato["query_type"] == "apprendimento_lex"
+        azioni = stato["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        assert not any(voce.get("href") == "/admin/pianificazioni" for voce in azioni)
+        for label, chiave in (("Proposte di apprendimento", "proposte"), ("Fonti lette", "letture")):
+            azione = next(voce for voce in azioni if voce["label"] == label)
+            blocchi = chat(azione["prompt"])["lex_unified_chat"]["renderer_blocks"]
+            assert [b["title"] for b in blocchi if b["type"] == "client_card"] == [v["titolo"] for v in nativo[chiave]]
+
+        app.config["FEATURE_FLAGS"] = {"lex.autonomousLearning": False}
+        assert not chat("Cosa sta imparando Lex?").get("lex_unified_chat")
+
+
+def test_lex_apre_il_foglio_bianco_sul_fascicolo_indicato(tmp_path: Path):
+    from urllib.parse import parse_qs, urlsplit
+
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    fascicolo = GestioneFascicoli(
+        db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"],
+        studio_db=StudioDB.get(paths["STUDIO_DB"]),
+    ).nuovo("Bozza di collaudo", TipoFascicolo.CIVILE)
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(domanda):
+            return client.post("/api/assistente/context", json={"question": domanda}).get_json()
+
+        esito = chat(f"Apri un foglio bianco nel fascicolo ID {fascicolo.id}")
+        assert esito["query_type"] == "editor_libero"
+        href = esito["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        url = urlsplit(href)
+        assert url.path == "/template-atti/editor"
+        assert parse_qs(url.query) == {"id_fascicolo": [fascicolo.id]}
+        nativo = client.get("/api/v1/ui/template-atti/compila/STR_COM_001?" + url.query + "&editor_libero=1")
+        assert nativo.status_code == 200
+        assert nativo.get_json()["selectors"]["selectedFascicoloId"] == fascicolo.id
+        assert "non è disponibile" in chat("Apri un foglio bianco nel fascicolo ID inesistente")["answer"]
+
+
+def test_lex_legge_anteprima_ics_e_importa_solo_eventi_confermati(tmp_path: Path):
+    import base64
+    from hashlib import sha256
+
+    from pct.agenda import Agenda
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    def appuntamenti():
+        return Agenda(db_path=paths["AGENDA_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"])).tutti()
+
+    prima_id = {evento.id for evento in appuntamenti()}
+    raw = ("BEGIN:VCALENDAR\r\nVERSION:2.0\r\n" + "".join(
+        f"BEGIN:VEVENT\r\nUID:{n}@esempio.test\r\nSUMMARY:Evento di prova {n:02}\r\n"
+        f"DTSTART:202701{n:02}T100000\r\nDTEND:202701{n:02}T110000\r\nEND:VEVENT\r\n"
+        for n in range(1, 10)
+    ) + "END:VCALENDAR\r\n").encode()
+    identificativo = "a" * 32
+    allegato = {"id": identificativo, "name": "agenda.ics", "archive_sha256": sha256(raw).hexdigest()}
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(testo, file_ics=raw):
+            risposta = client.post("/api/assistente/chat", json={
+                "messages": [{"role": "user", "content": testo}],
+                "archive_attachments": [allegato], "archive_file": base64.b64encode(file_ics).decode(),
+            })
+            assert risposta.status_code == 200
+            evento = next(riga for riga in risposta.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(evento[6:])["payload"]
+
+        proposta = chat("Importa il calendario ICS")
+        scheda = proposta["lex_unified_chat"]["renderer_blocks"][0]
+        comando = next(a["prompt"] for a in scheda["actions"] if a["label"] == "Mostra gli eventi in Lex")
+        assert "non coincide" in chat(comando, raw + b"\n")["answer"]
+        prima = chat(comando)
+        assert prima["query_type"] == "anteprima_eventi_ics"
+        blocchi = prima["lex_unified_chat"]["renderer_blocks"]
+        assert [b["title"] for b in blocchi if b["type"] == "client_card"] == [f"Evento di prova {n:02}" for n in range(1, 9)]
+        successiva = next(a["prompt"] for a in blocchi[-1]["items"] if a["label"] == "Pagina successiva")
+        seconda = chat(successiva)["lex_unified_chat"]["renderer_blocks"]
+        assert [b["title"] for b in seconda if b["type"] == "client_card"] == ["Evento di prova 09"]
+        assert {evento.id for evento in appuntamenti()} == prima_id
+
+        richiesta = f"Importa gli eventi 2, 9 del file ICS ID {identificativo}"
+        proposta_importazione = chat(richiesta)
+        assert proposta_importazione["query_type"] == "importazione_eventi_ics"
+        schede = proposta_importazione["lex_unified_chat"]["renderer_blocks"]
+        assert [b["title"] for b in schede[:-1]] == ["Evento di prova 02", "Evento di prova 09"]
+        conferma = schede[-1]["items"][0]
+        assert conferma["requires_confirmation"]
+        assert {evento.id for evento in appuntamenti()} == prima_id
+        esito = chat(conferma["prompt"], b"")
+        campo = esito["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+        assert {"label": "Creati", "value": "2"} in campo
+        assert {evento.titolo for evento in appuntamenti() if evento.id not in prima_id} == {
+            "Evento di prova 02", "Evento di prova 09",
+        }
+        assert "non è più valida" in chat(conferma["prompt"], b"")["answer"]
+        ripetuta = chat(richiesta)["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        contatori = chat(ripetuta, b"")["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+        assert {"label": "Già allineati", "value": "2"} in contatori
+
+        from pct.agenda import TipoAppuntamento
+
+        gestione = Agenda(db_path=paths["AGENDA_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"]))
+        gestione.aggiungi("Impegno sovrapposto", TipoAppuntamento.ALTRO, "2027-01-01T10:15:00", durata_minuti=30)
+        prepara = chat(f"Importa gli eventi 1, 3 del file ICS ID {identificativo}")
+        conferma_conflitto = prepara["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        riepilogo, bloccato, creato = chat(conferma_conflitto, b"")["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Conflitti", "value": "1"} in riepilogo["fields"]
+        assert bloccato["title"] == "Evento di prova 01"
+        assert {"label": "Dettaglio", "value": "Impegno sovrapposto"} in bloccato["fields"]
+        assert creato["title"] == "Evento di prova 03"
+        assert client.get(creato["url"]).status_code == 200
+        assert {voce.titolo for voce in appuntamenti()} >= {"Impegno sovrapposto", "Evento di prova 03"}
+        assert "Evento di prova 01" not in {voce.titolo for voce in appuntamenti()}
+
+
+def test_lex_apre_agenda_da_stampare_con_vista_data_e_ricerca(tmp_path: Path):
+    from urllib.parse import parse_qs, urlsplit
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        esito = client.post("/api/assistente/context", json={
+            "question": "Stampa l’agenda giornaliera del 2026-04-10 con ricerca “Moscato”",
+        }).get_json()
+        assert esito["query_type"] == "stampa_agenda"
+        url = urlsplit(esito["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"])
+        assert url.path == "/agenda"
+        assert parse_qs(url.query) == {"vista": ["day"], "data": ["2026-04-10"], "q": ["Moscato"], "stampa": ["1"]}
+        assert client.get(url.geturl()).status_code == 200
+        invalida = client.post("/api/assistente/context", json={
+            "question": "Stampa l’agenda del 2026-02-30",
+        }).get_json()
+        assert "data valida" in invalida["answer"]
+
+
+def test_assistente_visualizza_documento_identita_archiviato(tmp_path: Path, monkeypatch):
+    from types import SimpleNamespace
+
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    cliente = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).tutti()[0]
+    fascicoli = GestioneFascicoli(
+        db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db,
+    )
+    fascicolo = fascicoli.nuovo("Pratica con allegato", TipoFascicolo.CIVILE, id_cliente=cliente.id)
+    originale = b"Documento di riconoscimento di collaudo"
+    documento = fascicoli.aggiungi_documento(fascicolo.id, "identita.txt", TipoDocumento.ALTRO, originale)
+    catalogazione = SimpleNamespace(
+        status="confirmed", document_nature="documento_identita", document_id=documento.id,
+        document_sha256=documento.hash_contenuto_sha256, document_label="Documento di riconoscimento",
+        metadata={"identity_client_id": cliente.id, "identity_holder": cliente.nome_completo},
+    )
+    monkeypatch.setattr(
+        "web.services.react_fascicoli_bridge._sql_document_catalog_by_id",
+        lambda pratica: {documento.id: catalogazione} if pratica.id == fascicolo.id else {},
+    )
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        payload = client.post("/api/assistente/context", json={
+            "question": "Mostra i documenti d’identità del cliente Marco Moscato",
+        }).get_json()
+        blocchi = payload["lex_unified_chat"]["renderer_blocks"]
+        scheda = next(blocco for blocco in blocchi if blocco.get("title") == catalogazione.document_label)
+        assert cliente.nome_completo in scheda["subtitle"]
+        assert {"label": "Occorrenze nei fascicoli", "value": "1"} in scheda["fields"]
+        azione = next(
+            voce for blocco in blocchi for voce in blocco.get("items", [])
+            if voce["label"] == "Visualizza documento originale"
+        )
+        assert azione["href"] == f"/fascicoli/{fascicolo.id}/documenti/{documento.id}/visualizza?viewer=mobile"
+        assert client.get(azione["href"]).status_code == 200
+
+
+def test_assistente_consulta_verifica_antiriciclaggio_e_pdf_nativo(tmp_path: Path):
+    from pct.antiriciclaggio import PRESTAZIONI_IN_AMBITO
+    from pct.clienti import GestioneClienti
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    cliente = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"])).tutti()[0]
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        base = f"/clienti/{cliente.id}/antiriciclaggio"
+        creazione = client.post(base + "/avvia", json={
+            "prestazione": next(iter(PRESTAZIONI_IN_AMBITO)),
+            "scopoNatura": "Scopo verificato nel collaudo",
+            "documentoNumero": "TEST-127",
+            "note": "Annotazione della verifica",
+        })
+        assert creazione.status_code == 200, creazione.get_json()
+        verifica = creazione.get_json()["verificaId"]
+        nativa = client.get("/api/v1/ui" + base).get_json()["schede"][0]
+        payload = client.post("/api/assistente/context", json={
+            "question": "Mostra l’adeguata verifica del cliente Marco Moscato",
+        }).get_json()
+        blocchi = payload["lex_unified_chat"]["renderer_blocks"]
+        assert blocchi[0]["title"] == f"Verifica {verifica}"
+        assert {"label": "Scopo e natura", "value": nativa["scopo_natura"]} in blocchi[0]["fields"]
+        dettagli, download = blocchi[-1]["items"]
+        risposta = client.post("/api/assistente/context", json={"question": dettagli["prompt"]}).get_json()
+        scheda = risposta["lex_unified_chat"]["renderer_blocks"][1]
+        assert {"label": "Numero documento", "value": "TEST-127"} in scheda["fields"]
+        assert {"label": "Note", "value": "Annotazione della verifica"} in scheda["fields"]
+        estranea = client.post("/api/assistente/context", json={
+            "question": "Mostra l’adeguata verifica id 000000000000 del cliente Marco Moscato",
+        }).get_json()
+        assert "Nessuna verifica disponibile" in estranea["answer"]
+        pdf = client.get(download["href"])
+        assert pdf.status_code == 200
+        assert pdf.data.startswith(b"%PDF")
+
+
+def test_assistente_apre_adeguata_verifica_solo_dopo_conferma(tmp_path: Path):
+    from pct.antiriciclaggio import PRESTAZIONI_IN_AMBITO
+    from pct.clienti import GestioneClienti
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    cliente = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"])).tutti()[0]
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        url = f"/api/v1/ui/clienti/{cliente.id}/antiriciclaggio"
+        domanda = (
+            "Avvia una adeguata verifica per il cliente Marco Moscato; "
+            f"prestazione {next(iter(PRESTAZIONI_IN_AMBITO.values()))}; scopo Rapporto di collaudo"
+        )
+        def chiedi(question):
+            return client.post("/api/assistente/context", json={"question": question}).get_json()
+
+        proposta = chiedi(domanda)
+        assert not client.get(url).get_json()["schede"]
+        assert "lex_unified_chat" in proposta, proposta.get("answer")
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        salvata = chiedi(conferma)
+        assert "aperta" in salvata["answer"]
+        chiedi(conferma)
+        schede = client.get(url).get_json()["schede"]
+        assert len(schede) == 1
+        assert schede[0]["scopo_natura"] == "Rapporto di collaudo"
+        comando = salvata["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["prompt"]
+        assert chiedi(comando)["lex_unified_chat"]["renderer_blocks"][0]["title"] == f"Verifica {schede[0]['id']}"
+        verifica_id = schede[0]["id"]
+        domanda_modifica = (
+            f"Modifica la verifica antiriciclaggio id {verifica_id} del cliente Marco Moscato; "
+            "scopo = Scopo rettificato; note = Modifica di collaudo; "
+            "nome titolare = Ada Prova; criterio titolare = Controllo; "
+            "tipo documento = passaporto; data rilascio documento = 2024-02-13; "
+            "cliente pep = sì; valutazione sos = In valutazione; indice 1 punteggio = 4"
+        )
+        def prompt_modifica():
+            return chiedi(domanda_modifica)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+        modifica = prompt_modifica()
+        assert client.get(url).get_json()["schede"][0]["scopo_natura"] == "Rapporto di collaudo"
+        assert client.post(f"/clienti/{cliente.id}/antiriciclaggio/{verifica_id}/aggiorna",
+                           json={"note": "Modifica dal pannello"}).status_code == 200
+        assert "verifica è cambiata" in chiedi(modifica)["answer"]
+        assert "aggiornata" in chiedi(prompt_modifica())["answer"]
+        scheda = client.get(url).get_json()["schede"][0]
+        assert scheda["scopo_natura"] == "Scopo rettificato"
+        assert scheda["note"] == "Modifica di collaudo"
+        assert scheda["titolare_effettivo"]["nome"] == "Ada Prova"
+        assert scheda["titolare_effettivo"]["criterio"] == "Controllo"
+        assert scheda["documento_tipo"] == "passaporto"
+        assert scheda["documento_data_rilascio"] == "2024-02-13"
+        assert scheda["cliente_pep"] is True
+        assert scheda["sos_valutazione"] == "in_valutazione"
+        assert scheda["indici"][0]["punteggio"] == 4
+        dettaglio = chiedi(comando)["lex_unified_chat"]["renderer_blocks"]
+        for numero, indice in enumerate(scheda["indici"], 1):
+            evidenza_indice = next(
+                blocco for blocco in dettaglio if blocco.get("title") == f"Indicatore {numero} · {indice['descrizione']}"
+            )
+            assert {"label": "Punteggio", "value": str(indice["punteggio"])} in evidenza_indice["fields"]
+        errore_punteggio = chiedi(
+            f"Modifica la verifica antiriciclaggio id {verifica_id} del cliente id {cliente.id}; indice 1 punteggio = 6"
+        )
+        assert "punteggio di ogni indice va da 1 a 5" in errore_punteggio["answer"]
+        assert client.get(url).get_json()["schede"][0]["indici"][0]["punteggio"] == 4
+
+        proposta_finale = chiedi(
+            f"Completa la verifica antiriciclaggio id {verifica_id} del cliente Marco Moscato; livello rafforzata"
+        )
+        conferma_finale = proposta_finale["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert not client.get(url).get_json()["schede"][0]["scadenza_controllo"]
+        assert "rinnovo del controllo costante programmato" in chiedi(conferma_finale)["answer"]
+        finale = client.get(url).get_json()["schede"][0]
+        assert finale["livello_scelto"] == "RAFFORZATA"
+        assert finale["scadenza_controllo"]
+
+
+
+
+def test_assistente_screening_ue_registra_evidenza_una_sola_volta(tmp_path: Path, monkeypatch):
+    from pct.antiriciclaggio import PRESTAZIONI_IN_AMBITO
+    from pct.clienti import GestioneClienti
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    cliente = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"])).tutti()[0]
+    chiamate = []
+
+    def screening(nome, *, cache_dir):
+        chiamate.append(nome)
+        return {
+            "provider_key": "eu-consolidated-financial-sanctions", "source_url": "https://example.test/ue",
+            "source_version": "collaudo", "snapshot_hash": "a" * 64, "subject_label": nome,
+            "outcome": "POTENZIALE_RISCONTRO", "note": "Possibile corrispondenza di collaudo",
+            "matches": [{
+                "entity_id": "UE-COLLAUDO-42", "matched_name": nome, "aliases": ["Nome alternativo"],
+                "match_type": "nome_normalizzato_esatto", "manual_review_required": True,
+            }],
+        }
+
+    monkeypatch.setattr("pct.aml_screening.screen_eu_financial_sanctions", screening)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        base = f"/clienti/{cliente.id}/antiriciclaggio"
+        esito = client.post(base + "/avvia", json={
+            "prestazione": next(iter(PRESTAZIONI_IN_AMBITO)), "scopoNatura": "Collaudo screening",
+        }).get_json()
+        verifica = esito["verificaId"]
+
+        def chiedi(question):
+            return client.post("/api/assistente/context", json={"question": question}).get_json()
+
+        dettaglio = chiedi(f"Mostra l’adeguata verifica id {verifica} del cliente Marco Moscato")
+        azione = next(
+            voce for blocco in dettaglio["lex_unified_chat"]["renderer_blocks"] for voce in blocco.get("items", [])
+            if isinstance(voce, dict) and voce.get("label") == "Prepara lo screening UE"
+        )
+        proposta = chiedi(azione["prompt"])
+        comando = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert not chiamate
+        assert "Possibile riscontro" in chiedi(comando)["answer"]
+        chiedi(comando)
+        assert chiamate == [cliente.nome_completo]
+        nativa = client.get("/api/v1/ui" + base).get_json()["schede"][0]["evidenze"]
+        assert len(nativa) == 1
+        assert nativa[0]["outcome"] == "POTENZIALE_RISCONTRO"
+        dettaglio = chiedi(f"Mostra l’adeguata verifica id {verifica} del cliente id {cliente.id}")
+        blocchi = dettaglio["lex_unified_chat"]["renderer_blocks"]
+        prova = next(blocco for blocco in blocchi if blocco.get("title") == "Evidenza di screening registrata")
+        assert {"label": "Fonte consultata", "value": nativa[0]["source_url"]} in prova["fields"]
+        assert {"label": "Impronta della lista", "value": nativa[0]["snapshot_hash"]} in prova["fields"]
+        riscontro = next(blocco for blocco in blocchi if blocco.get("title") == "Possibile riscontro 1")
+        assert {"label": "ID nella lista", "value": "UE-COLLAUDO-42"} in riscontro["fields"]
+        assert {"label": "Nomi alternativi", "value": "Nome alternativo"} in riscontro["fields"]
+        assert {"label": "Valutazione manuale", "value": "Richiesta"} in riscontro["fields"]
+        for _ in range(5):
+            assert client.post(f"{base}/{verifica}/screening-ue").status_code == 200
+        assert len(client.get("/api/v1/ui" + base).get_json()["schede"][0]["evidenze"]) == 5
+        azione_storico = next(
+            voce for blocco in blocchi for voce in blocco.get("items", [])
+            if isinstance(voce, dict) and voce.get("label") == "Mostra lo storico dello screening UE"
+        )
+        storico = chiedi(azione_storico["prompt"])
+        assert "6 evidenze" in storico["answer"]
+        pagine = storico["lex_unified_chat"]["renderer_blocks"][-1]
+        seconda = chiedi(pagine["items"][0]["prompt"])
+        assert "Pagina 2" in seconda["answer"]
+        blocchi_seconda = seconda["lex_unified_chat"]["renderer_blocks"]
+        assert sum(blocco.get("title") == "Evidenza di screening registrata" for blocco in blocchi_seconda) == 1
+        assert blocchi_seconda[-1]["items"][0]["label"] == "Pagina precedente"
+
+
+
+
+def test_assistente_antiriciclaggio_distingue_clienti_omonimi(tmp_path: Path):
+    from pct.antiriciclaggio import PRESTAZIONI_IN_AMBITO
+    from pct.clienti import GestioneClienti, TipoCliente
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    clienti = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"]))
+    primo = clienti.tutti()[0]
+    secondo = clienti.nuovo(TipoCliente.PERSONA_FISICA, nome=primo.nome, cognome=primo.cognome,
+                            codice_fiscale="MSCMRC81A01H501A")
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        def chiedi(question):
+            return client.post("/api/assistente/context", json={"question": question}).get_json()
+
+        creata = client.post(f"/clienti/{primo.id}/antiriciclaggio/avvia", json={
+            "prestazione": next(iter(PRESTAZIONI_IN_AMBITO)), "scopoNatura": "Contenuto del primo omonimo",
+        }).get_json()
+        verifica = creata["verificaId"]
+        assert "Più schede" in chiedi("Mostra l’antiriciclaggio del cliente Marco Moscato")["answer"]
+        richiesta = f"Mostra l’adeguata verifica id {verifica} del cliente codice fiscale "
+        assert chiedi(richiesta + primo.codice_fiscale)["lex_unified_chat"]["renderer_blocks"][0]["title"] == f"Verifica {verifica}"
+        assert "Nessuna verifica disponibile" in chiedi(richiesta + secondo.codice_fiscale)["answer"]
+        assert "scheda cliente" in chiedi(richiesta.replace("codice fiscale", "partita IVA") + primo.codice_fiscale)["answer"]
+        modifica = f"Modifica la verifica antiriciclaggio id {verifica} del cliente codice fiscale "
+        negata = chiedi(modifica + secondo.codice_fiscale + "; note = Non applicare")
+        assert "non trovata per questo cliente" in negata["answer"]
+        proposta = chiedi(modifica + primo.codice_fiscale + "; note = Da verificare")
+        assert proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["requires_confirmation"]
+
+
+def test_assistente_legge_stato_sdi_dalle_impostazioni_native(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        nativo = client.get("/api/v1/ui/impostazioni").get_json()
+        dati = nativo["sdi"]
+        risposta = client.post("/api/assistente/context", json={"question": "Mostra lo stato dello SdI"}).get_json()
+        blocchi = risposta["lex_unified_chat"]["renderer_blocks"]
+        campi = {campo["label"]: campo["value"] for campo in blocchi[0]["fields"]}
+        assert campi["Modalità"].casefold().startswith(dati["modalita"].replace("_", " "))
+        assert campi["Canale configurato"] == ("Sì" if dati["canale_configurato"] else "No")
+        assert dati["presidio"] in risposta["answer"]
+        assert blocchi[0]["actions"][0]["href"] == "/impostazioni/sdi"
+        fonti = client.post("/api/assistente/context", json={"question": "Mostra le fonti SdI"}).get_json()
+        collegamenti = fonti["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        assert [voce["href"] for voce in collegamenti[1:]] == [fonte["url"] for fonte in dati["fonti"]]
+
+        proposta = client.post("/api/assistente/context", json={
+            "question": "Imposta il nome intermediario SdI a Intermediario di collaudo",
+        }).get_json()
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert client.get("/api/v1/ui/impostazioni").get_json()["sdi"]["nome_intermediario"] == dati["nome_intermediario"]
+        client.post("/api/assistente/context", json={"question": conferma})
+        salvata = client.get("/api/v1/ui/impostazioni").get_json()["sdi"]
+        assert salvata["nome_intermediario"] == "Intermediario di collaudo"
+        assert salvata["modalita"] == dati["modalita"]
+        assert salvata["password"] == dati["password"]
+
+
+def test_assistente_pagina_ricevute_sdi_della_fattura_esatta(tmp_path: Path):
+    from pct.clienti import GestioneClienti
+    from pct.fatturazione import GestioneFatturazione, VoceParcella
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    cliente = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).tutti()[0]
+    fatture = GestioneFatturazione(db_path=paths["FATTURAZIONE_DB"], studio_db=db)
+    fattura = fatture.crea(id_cliente=cliente.id, voci=[VoceParcella(descrizione="Collaudo", prezzo_unitario=100, quantita=1)])
+    ricevute = [{"status": "CONSEGNATA", "sdi_id": str(i), "filename": f"ricevuta-{i}.xml"} for i in range(1, 10)]
+    fatture.aggiorna(fattura.id, dati_personalizzati={"fatturapa_workflow": {"sdi_receipts": ricevute}})
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chiedi(question):
+            return client.post("/api/assistente/context", json={"question": question}).get_json()
+
+        prima = chiedi(f"Mostra le ricevute SdI della fattura ID {fattura.id}")
+        assert "Pagina 1 di 2" in prima["answer"]
+        azioni = prima["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        pagina = next(voce["prompt"] for voce in azioni if voce["label"] == "Pagina successiva")
+        assert fattura.id in pagina
+        seconda = chiedi(pagina)
+        assert "Pagina 2 di 2" in seconda["answer"]
+        blocchi = seconda["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "File trasmesso", "value": "ricevuta-9.xml"} in blocchi[1]["fields"]
+        assert blocchi[-1]["items"][-1]["label"] == "Pagina precedente"
+
+
+def test_assistente_legge_solo_ricevute_sdi_non_abbinate_del_tenant(tmp_path: Path, monkeypatch):
+    import hashlib
+    from contextlib import nullcontext
+    from types import SimpleNamespace
+
+    from pct.fatturazione import GestioneFatturazione, VoceParcella
+    from pct.clienti import GestioneClienti
+    from pct.fatturazione_sdi_receipts import ingest_sdi_receipt
+    from pct.tenant import GestioneTenant
+    from tests.test_fatturazione_sdi_receipts import XML
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    fatture = GestioneFatturazione(db_path=paths["FATTURAZIONE_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"]))
+    fonte = {"message_id": "pec-collaudo", "attachment_id": "1", "received_at": "2026-10-08T09:00:00+02:00",
+             "href": "/api/v1/ui/email/source/pec-collaudo?name=ricevuta.xml"}
+    for i in range(9):
+        esito = ingest_sdi_receipt(fatture, XML.replace(b"12345</", str(10000 + i).encode() + b"</"),
+                                   tenant_id=str(studio.id), source=fonte)
+        assert esito["persisted"]
+    estranea = ingest_sdi_receipt(fatture, XML.replace(b"12345</", b"88888</"), tenant_id="altro-studio", source=fonte)
+    cliente = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=StudioDB.get(paths["STUDIO_DB"])).tutti()[0]
+    fattura = fatture.crea(id_cliente=cliente.id, voci=[VoceParcella(descrizione="Collaudo", prezzo_unitario=100, quantita=1)])
+    fatture.aggiorna(fattura.id, dati_personalizzati={
+        "fatturapa_workflow": {"signed_xml": {"fileName": "IT12345678901_00001.xml.p7m"}},
+    })
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chiedi(question):
+            return client.post("/api/assistente/context", json={"question": question}).get_json()
+
+        prima = chiedi("Mostra le ricevute SdI da abbinare")
+        assert "Pagina 1" in prima["answer"]
+        blocchi = prima["lex_unified_chat"]["renderer_blocks"]
+        assert len(blocchi) == 9
+        assert {"label": "Fatture candidate all’acquisizione", "value": "0"} in blocchi[0]["fields"]
+        pagina = blocchi[-1]["items"][-1]
+        assert pagina["label"] == "Pagina successiva"
+        seconda = chiedi(pagina["prompt"])
+        assert "Pagina 2" in seconda["answer"]
+        assert len(seconda["lex_unified_chat"]["renderer_blocks"]) == 2
+        assert "88888" not in repr((prima, seconda))
+        dettaglio = chiedi(blocchi[0]["actions"][0]["prompt"])
+        scheda = dettaglio["lex_unified_chat"]["renderer_blocks"][0]
+        assert "Nome file non valido" in scheda["items"]
+        azioni = dettaglio["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        assert any(voce.get("href") == f"/fatturazione?id_documento={fattura.id}&tab=xml" for voce in azioni)
+        assert fatture.get(fattura.id).sdi_identificativo == ""
+
+        assert any(campo["label"] == "Impronta SHA-256" for campo in scheda["fields"])
+        negata = chiedi(f"Mostra la ricevuta SdI da abbinare ID {estranea['receipt_id']}")
+        assert "Nessuna ricevuta" in negata["answer"]
+        assert not negata.get("lex_unified_chat")
+        identificativo = next(campo["value"] for campo in scheda["fields"] if campo["label"] == "Identificativo SdI")
+        allegato = SimpleNamespace(
+            index=1, filename="ricevuta.xml", data=XML.replace(b"12345</", identificativo.encode() + b"</"),
+        )
+        repo_pec = SimpleNamespace(
+            connect=lambda: nullcontext(None),
+            _attachment_payloads_for_message=lambda *_: (
+                {"row": {"tenant_id": studio.slug, "received_at": fonte["received_at"], "original_mime": b"PEC test"}},
+                [allegato],
+            ),
+        )
+        monkeypatch.setattr("web.services.pec_pipeline_runtime.repository_from_paths", lambda *_, **__: repo_pec)
+        monkeypatch.setattr("pct.sdi_pec_provenance.verify_sdi_pec_provenance", lambda *_, **__: {
+            "verified": True, "code": "verified", "message": "Collaudo PEC", "retryable": False,
+            "method": "agid_ca1_native_root_smime_crl_v1", "envelope_sha256": "a" * 64,
+            "receipt_hashes": [hashlib.sha256(allegato.data).hexdigest()],
+        })
+        comando = next(voce["prompt"] for voce in azioni if voce.get("requires_confirmation"))
+        originale = allegato.data
+        allegato.data = originale + b" "
+        assert "impronta registrata" in chiedi(comando)["answer"]
+        assert fatture.get(fattura.id).sdi_identificativo == ""
+        allegato.data = originale
+
+        def nuova_conferma():
+            dettaglio = chiedi(blocchi[0]["actions"][0]["prompt"])
+            azioni = dettaglio["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+            return next(voce["prompt"] for voce in azioni if voce.get("requires_confirmation"))
+
+        comando = nuova_conferma()
+        concorrente = fatture.crea(
+            id_cliente=cliente.id, voci=[VoceParcella(descrizione="Altra fattura", prezzo_unitario=20, quantita=1)],
+        )
+        fatture.aggiorna(concorrente.id, sdi_identificativo=identificativo)
+        assert "non è più univoco" in chiedi(comando)["answer"]
+        assert fatture.get(fattura.id).sdi_identificativo == ""
+        fatture.aggiorna(concorrente.id, sdi_identificativo="")
+        comando = nuova_conferma()
+        assert "verificata e abbinata" in chiedi(comando)["answer"]
+        assert "conferma non è più valida" in chiedi(comando)["answer"]
+        associata = chiedi(f"Mostra le ricevute SdI della fattura ID {fattura.id}")
+        assert "Ricevute associate 1" in associata["answer"]
+
+
+
+def test_assistente_sentenza_stesso_rg_e_ufficio_sceglie_registro(tmp_path: Path, monkeypatch):
+    import fitz
+
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    cliente = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).tutti()[0]
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+    documenti = {}
+    for registro in ("CONTENZIOSO_CIVILE", "LAVORO"):
+        fascicolo = fascicoli.nuovo(
+            f"Pratica {registro}", TipoFascicolo.LAVORO if registro == "LAVORO" else TipoFascicolo.CIVILE,
+            id_cliente=cliente.id, nome_cliente=cliente.nome_completo,
+            numero_rg="91", anno_rg=2026,
+            tribunale="Tribunale di Palmi", registro_portale=registro,
+            sub_procedimento="2" if registro == "LAVORO" else "",
+        )
+        with fitz.open() as pdf:
+            pdf.new_page().insert_text((60, 60), f"TRIBUNALE DI PALMI\nRG 91/2026\nSENTENZA\nMarco Moscato\nP.Q.M.\n{registro}")
+            originale = pdf.tobytes()
+        documento = fascicoli.aggiungi_documento(fascicolo.id, f"Sentenza {registro}.pdf", TipoDocumento.SENTENZA, originale)
+        documenti[registro] = documento.id, originale, fascicolo.id
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chiedi(question):
+            return client.post("/api/assistente/context", json={"question": question}).get_json()
+
+        risposta = chiedi("Mostra la sentenza del cliente Marco Moscato con RG 91/2026 presso Tribunale di Palmi")
+        blocchi = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert all(blocco["type"] != "sentenza_pdf" for blocco in blocchi)
+        assert any(blocco.get("title") == "Pratica LAVORO" for blocco in blocchi), (risposta["answer"], blocchi)
+        lavoro = next(blocco for blocco in blocchi if blocco["title"] == "Pratica LAVORO")
+        assert any(campo["label"] == "Registro" and "lavoro" in campo["value"].casefold() for campo in lavoro["fields"]), lavoro
+        risultato = chiedi(lavoro["actions"][0]["prompt"])
+        pdf = next(blocco for blocco in risultato["lex_unified_chat"]["renderer_blocks"] if blocco["type"] == "sentenza_pdf")
+        assert documenti["LAVORO"][0] in pdf["href"]
+        assert client.get(pdf["href"]).data == documenti["LAVORO"][1]
+
+        diretto = chiedi(
+            "Mostra la sentenza del cliente Marco Moscato con RG 91/2026 presso Tribunale di Palmi; "
+            "registro Lavoro; subprocedimento 2"
+        )
+        pdf_diretto = next(
+            blocco for blocco in diretto["lex_unified_chat"]["renderer_blocks"] if blocco["type"] == "sentenza_pdf"
+        )
+        assert documenti["LAVORO"][0] in pdf_diretto["href"]
+        errato = chiedi(
+            "Mostra la sentenza del cliente Marco Moscato con RG 91/2026 presso Tribunale di Palmi; "
+            "registro Lavoro; subprocedimento 9"
+        )
+        assert "Nessun fascicolo visibile" in errato["answer"]
+        assert not errato.get("lex_unified_chat")
+
+        consultazioni = []
+
+        def verifica_locale(fascicolo, **_):
+            consultazioni.append(fascicolo.id)
+            return {"ok": False, "requires_local_signer": True, "message": "Riscontro con smart card."}
+
+        monkeypatch.setattr("web.services.polisweb_fascicolo_sync.verifica_fascicolo_nel_registro", verifica_locale)
+        richiesta = "Verifica il fascicolo RG 91/2026 presso Tribunale di Palmi"
+        ambigua = chiedi(richiesta + " con PolisWeb")
+        opzioni = ambigua["lex_unified_chat"]["renderer_blocks"][0]["items"]
+        assert any("Subprocedimento 2" in voce["label"] for voce in opzioni)
+        assert not consultazioni
+        errata = chiedi(richiesta + "; registro Lavoro; subprocedimento 9 con PolisWeb")
+        assert "Nessun fascicolo visibile" in errata["answer"]
+        assert not consultazioni
+        precisa = chiedi(richiesta + "; registro Lavoro; subprocedimento 2 con PolisWeb")
+        assert precisa["query_type"] == "verifica_polisweb"
+        assert consultazioni == [documenti["LAVORO"][2]]
+
+
+def test_assistente_buste_polisweb_mostra_metadati_e_documenti_per_busta(tmp_path: Path):
+    from hashlib import sha256
+    from urllib.parse import parse_qs, urlsplit
+
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    cliente = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).tutti()[0]
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+    fascicolo = fascicoli.nuovo(
+        "Catalogo buste", TipoFascicolo.CIVILE, id_cliente=cliente.id,
+        numero_rg="91", anno_rg=2026, tribunale="Tribunale di Palmi", codice_ufficio_portale="0580010",
+        registro_portale="LAV", sub_procedimento="2",
+    )
+    for fonte, busta in (("PolisWeb / PST", "PST-1"), ("PolisWeb / PST", "PST-2"), ("PDP", "PDP-1")):
+        deposito = fascicoli.sincronizza_deposito_portale(
+            fascicolo.id, fonte=fonte, id_deposito_esterno=busta, tipo_atto="Atto",
+            documenti_portale=[{"id_documento": f"{busta}-{i}", "nome": f"{busta}-{i}.pdf", "id_cat": f"CAT-{busta}-{i}"} for i in range(7)],
+        )
+        if busta == "PST-1":
+            origine = b"%PDF-1.4 originale di prova"
+            documento = fascicoli.aggiungi_documento(
+                fascicolo.id, "PST-1-6.pdf", TipoDocumento.ALTRO, origine,
+                id_deposito_pct=deposito.id, id_documento_portale="PST-1-6",
+                fonte_documento="PolisWeb / PST",
+            )
+            fascicoli.aggiungi_documento(
+                fascicolo.id, "Copia con metadati incompatibili.pdf", TipoDocumento.ALTRO, b"%PDF-1.4 copia",
+                id_deposito_pct=deposito.id, id_documento_portale="ALTRO-ID", id_cat_portale="CAT-PST-1-5",
+                fonte_documento="PolisWeb / PST",
+            )
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chiedi(question):
+            return client.post("/api/assistente/context", json={"question": question}).get_json()
+
+        elenco = chiedi(f"Mostra le buste PolisWeb del fascicolo ID {fascicolo.id}")
+        assert "2 buste" in elenco["answer"]
+        blocchi = elenco["lex_unified_chat"]["renderer_blocks"]
+        busta = next(blocco for blocco in blocchi if blocco.get("title") == "PST-1")
+        assert not any(blocco.get("title") == "PDP-1" for blocco in blocchi)
+        documenti = chiedi(busta["actions"][0]["prompt"])
+        assert "7 documenti" in documenti["answer"]
+        azioni = documenti["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        pagina = next(voce["prompt"] for voce in azioni if voce["label"] == "Pagina successiva")
+        seconda = chiedi(pagina)
+        scheda = seconda["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["title"].startswith("PST-1-")
+        assert {"label": "File originale", "value": "Da acquisire"} in scheda["fields"]
+        href = scheda["actions"][0]["href"]
+        url = urlsplit(href)
+        assert url.path == "/portali/pst/acquisizione"
+        query = parse_qs(url.query)
+        attesi = {
+            "single_document": "1", "non_duplicare_documenti": "1", "id_deposito": "PST-1",
+            "id_documento": "PST-1-0", "id_fasc": fascicolo.id, "numero": "91", "anno": "2026",
+            "ufficio_codice": "0580010", "registro_portale": "LAV", "sub_procedimento": "2",
+        }
+        assert all(query.get(chiave) == [valore] for chiave, valore in attesi.items()), query
+        assert client.get(href.split("#", 1)[0], follow_redirects=True).status_code == 200
+        prima_pagina = documenti["lex_unified_chat"]["renderer_blocks"]
+        discordante = next(b for b in prima_pagina if b.get("title") == "PST-1-5.pdf")
+        assert {"label": "File originale", "value": "Corrispondenza da verificare"} in discordante["fields"]
+        assert not discordante.get("actions")
+        acquisito = next(b for b in prima_pagina if b.get("title") == "PST-1-6.pdf")
+        link_originale = acquisito["actions"][0]["href"]
+        assert documento.id in link_originale
+        assert client.get(link_originale).data == origine
+        verifica = next(azione["href"] for azione in acquisito["actions"] if azione["label"] == "Verifica con PolisWeb")
+        parametri = parse_qs(urlsplit(verifica).query)
+        assert parametri["verifica_pst"] == ["1"]
+        assert parametri["id_documento"] == ["PST-1-6"]
+        assert parametri["id_documento_archiviato"] == [documento.id]
+        assert parametri["impronta_documento_archiviato"] == [sha256(origine).hexdigest()]
+        assert parametri["sub_procedimento"] == ["2"]
+
+        diretto = chiedi(f"Cerca il documento PolisWeb ID ministeriale PST-1-6 del fascicolo ID {fascicolo.id}")
+        schede = diretto["lex_unified_chat"]["renderer_blocks"]
+        assert schede[0]["title"] == "PST-1-6.pdf"
+        assert schede[0]["actions"][0]["href"] == link_originale
+        catalogo = chiedi(f"Mostra il documento PolisWeb ID catalogo CAT-PST-1-0 del fascicolo ID {fascicolo.id}")
+        assert catalogo["lex_unified_chat"]["renderer_blocks"][0]["title"] == "PST-1-0.pdf"
+        inesistente = chiedi(f"Cerca il documento PolisWeb ID ministeriale PST-1 del fascicolo ID {fascicolo.id}")
+        assert "Nessun documento PolisWeb" in inesistente["answer"]
+
+
+
+def test_assistente_comandi_lettura_dei_sottomenu_gestione(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        for domanda, tipo, destinazione in (
+            ("Mostra i pacchetti di importazione pratiche", "importa_pratiche", "/importa-pratiche"),
+            ("Mostra lo stato del database tecnico", "database_studio", "/admin/database"),
+            ("Mostra le impostazioni dei pagamenti", "canali_studio", "/impostazioni?tab=pagamenti"),
+        ):
+            payload = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+            assert payload["query_type"] == tipo, payload["answer"]
+            blocchi = payload["lex_unified_chat"]["renderer_blocks"]
+            azioni = [voce for blocco in blocchi for voce in [*blocco.get("actions", []), *blocco.get("items", [])]]
+            assert any(isinstance(voce, dict) and voce.get("href") == destinazione for voce in azioni)
+
+
+def test_assistente_disabilita_e_riattiva_utente_con_conferma(tmp_path: Path):
+    from pct.auth import GestioneUtenti, RuoloUtente
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    kwargs = {"db_path": paths["AUTH_DB"], "audit_path": paths["AUDIT_DB"], "secret_key": app.secret_key,
+              "crea_admin_se_vuoto": False}
+    utenti = GestioneUtenti(**kwargs, studio_db=StudioDB.get(paths["STUDIO_DB"]))
+    account = utenti.crea(username="segreteria-collaudo", password="PasswordSicura!123",
+                          ruolo=RuoloUtente.SEGRETERIA, tenant_slug=studio.slug)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chiedi(question):
+            return client.post("/api/assistente/context", json={"question": question}).get_json()
+
+        def stato():
+            dati = client.get("/api/v1/ui/utenti").get_json()
+            return next(voce["active"] for voce in dati["users"] if voce["id"] == account.id)
+
+        assert "sessione corrente" in chiedi(f"Disabilita l’utente {admin.username}")["answer"]
+        for verbo, atteso in (("Disabilita", False), ("Riattiva", True)):
+            proposta = chiedi(f"{verbo} l’utente {account.username}")
+            comando = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+            assert stato() is not atteso
+            assert "Stato account aggiornato" in chiedi(comando)["answer"]
+            assert stato() is atteso
+            assert "conferma non è più valida" in chiedi(comando)["answer"]
+
+        vietata = chiedi(f"Cambia il ruolo dell’utente {account.username} a Superadmin")
+        assert "ruolo di studio disponibile" in vietata["answer"]
+        proposta = chiedi(f"Cambia il ruolo dell’utente {account.username} a Avvocato")
+        blocco = proposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Ruolo attuale", "value": RuoloUtente.SEGRETERIA.value} in blocco["fields"]
+        assert {"label": "Ruolo proposto", "value": RuoloUtente.AVVOCATO.value} in blocco["fields"]
+        assert "Ruolo utente aggiornato" in chiedi(blocco["actions"][0]["prompt"])["answer"]
+        dati = client.get("/api/v1/ui/utenti").get_json()
+        assert next(voce["role"] for voce in dati["users"] if voce["id"] == account.id) == RuoloUtente.AVVOCATO.value
+        ultimo = chiedi(f"Cambia il ruolo dell’utente {admin.username} a Avvocato")
+        assert "Ultimo amministratore attivo" in chiedi(
+            ultimo["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        )["answer"]
+
+        richiesta = f"Modifica il profilo dell’utente {account.username}; nome completo = Anna Riva"
+        proposta = chiedi(richiesta)
+        comando = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert client.post(f"/api/v1/ui/utenti/{account.id}/profilo", json={
+            "name": "Anna", "email": "anna@example.test",
+        }).status_code == 200
+        assert "L’account è cambiato" in chiedi(comando)["answer"]
+        proposta = chiedi(richiesta)
+        comando = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert "Profilo utente aggiornato" in chiedi(comando)["answer"]
+        dati = client.get("/api/v1/ui/utenti").get_json()
+        profilo = next(voce for voce in dati["users"] if voce["id"] == account.id)
+        assert profilo["name"] == "Anna Riva"
+        assert profilo["email"] == "anna@example.test"
+        reimposta = chiedi(f"Apri la reimpostazione password dell’utente ID {account.id}")
+        href = reimposta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        assert href == f"/utenti/{account.id}/modifica#reimpostazione-credenziale"
+        assert client.get(href.split("#", 1)[0], follow_redirects=True).status_code == 200
+        assert client.get("/api/v1/ui/utenti").get_json()["users"] == dati["users"]
+        riepilogo = chiedi("Mostra il riepilogo degli utenti dello studio")
+        campi = riepilogo["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+        assert all({"label": m["label"], "value": str(m["value"])} in campi for m in dati["metrics"])
+        secondo_fattore = chiedi("Mostra gli utenti con secondo fattore dello studio")
+        assert "Nessuna voce" in secondo_fattore["answer"]
+        fonte = secondo_fattore["lex_unified_chat"]["renderer_blocks"][-1]
+        assert fonte["items"][0]["href"] == "/utenti?stato=secondo-fattore"
+
+
+
+
+def test_assistente_prepara_utente_nel_modulo_senza_creare_account(tmp_path: Path):
+    from urllib.parse import parse_qs, urlsplit
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        prima = client.get("/api/v1/ui/utenti").get_json()["users"]
+        richiesta = "Prepara un nuovo utente anna-riva; ruolo Avvocato; nome completo = Anna Riva; email = anna@example.test"
+        payload = client.post("/api/assistente/context", json={"question": richiesta}).get_json()
+        assert payload["query_type"] == "prepara_nuovo_utente"
+        href = payload["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        url = urlsplit(href)
+        assert url.path == "/utenti/nuovo" and not url.query
+        assert parse_qs(url.fragment.split("?", 1)[1]) == {
+            "username": ["anna-riva"], "ruolo": ["AVVOCATO"],
+            "nome_completo": ["Anna Riva"], "email": ["anna@example.test"],
+        }
+        assert client.get(url.path, follow_redirects=True).status_code == 200
+        assert client.get("/api/v1/ui/utenti").get_json()["users"] == prima
+
+
+def test_assistente_riepilogo_impostazioni_e_sezioni_da_completare(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        native = client.get("/api/v1/ui/impostazioni").get_json()["sections"]
+        for domanda, filtro in (
+            ("Mostra il riepilogo delle impostazioni dello studio", False),
+            ("Mostra le impostazioni dello studio da completare", True),
+        ):
+            payload = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+            blocchi = payload["lex_unified_chat"]["renderer_blocks"]
+            attese = [voce for voce in native if not filtro or voce["status"] == "da completare"]
+            assert [blocco["title"] for blocco in blocchi] == [voce["label"] for voce in attese]
+            for blocco, voce in zip(blocchi, attese):
+                assert {"label": "Stato configurazione", "value": voce["status"]} in blocco["fields"]
+            if not filtro:
+                sdi = next(blocco for blocco in blocchi if blocco["title"] == "Canali SdI")
+                assert sdi["actions"][0]["href"] == "/impostazioni?tab=sdi"
+
+
+def test_lex_pagina_il_registro_whatsapp_dello_studio(tmp_path: Path):
+    import json
+
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug)
+    registro = Path(percorsi["NOTIFICHE_LOG"])
+    registro.parent.mkdir(parents=True, exist_ok=True)
+    registro.write_text(json.dumps([
+        {"tipo": f"Promemoria {i}", "cliente": f"Cliente {i}", "ts": "2026-12-01T10:00:00",
+         "numero": f"390000000{i:02}", "esito": {"ok": True}}
+        for i in range(32)
+    ]), encoding="utf-8")
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chiedi(domanda):
+            return client.post("/api/assistente/context", json={"question": domanda}).get_json()
+
+        prima = chiedi("Mostra il registro delle notifiche WhatsApp")
+        assert "32. Pagina 1 di 2" in prima["answer"]
+        blocchi = prima["lex_unified_chat"]["renderer_blocks"]
+        assert [riga["title"] for riga in blocchi[:-1]] == [f"Promemoria {i}" for i in range(30)]
+        azione = next(item for item in blocchi[-1]["items"] if item["label"] == "Pagina successiva")
+        seconda = chiedi(azione["prompt"])
+        assert "32. Pagina 2 di 2" in seconda["answer"]
+        blocchi = seconda["lex_unified_chat"]["renderer_blocks"]
+        assert [riga["title"] for riga in blocchi[:-1]] == ["Promemoria 30", "Promemoria 31"]
+        assert {"label": "Numero", "value": "39000000031"} in blocchi[1]["fields"]
+        assert not any(item["label"] == "Pagina successiva" for item in blocchi[-1]["items"])
+
+        filtrata = chiedi('Cerca nel registro delle notifiche WhatsApp per cliente “CLIENTE”')
+        assert "Notifiche trovate: 32." in filtrata["answer"]
+        avanti = filtrata["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
+        assert 'per cliente “CLIENTE” pagina 2' in avanti
+        assert "Notifiche trovate: 32. Pagina 2 di 2." in chiedi(avanti)["answer"]
+
+        for filtro in ('cliente “Cliente 3”', 'numero +39 (000) 000 003'):
+            esito = chiedi(f"Cerca nel registro delle notifiche WhatsApp per {filtro}")
+            assert "Notifiche trovate: 1." in esito["answer"]
+            [riga, _] = esito["lex_unified_chat"]["renderer_blocks"]
+            assert riga["title"] == "Promemoria 3"
+        nessuna = chiedi("Cerca nel registro delle notifiche WhatsApp per numero 390000")
+        assert "Notifiche trovate: 0." in nessuna["answer"]
+
+
+def test_registro_whatsapp_conserva_scritture_concorrenti(tmp_path: Path, monkeypatch):
+    from concurrent.futures import ThreadPoolExecutor
+    import json
+
+    import pytest
+    from web.services import react_impostazioni_notifications as notifiche
+
+    path = tmp_path / "notifiche" / "log.json"
+    monkeypatch.setattr(notifiche, "_log_path", lambda: path)
+
+    def registra(indice):
+        notifiche._scrivi_log({"tipo": f"Promemoria {indice}", "esito": {"ok": True}})
+        assert notifiche.pagina_registro_notifiche()["totale"] > 0
+
+    with ThreadPoolExecutor(max_workers=8) as esecutore:
+        list(esecutore.map(registra, range(64)))
+    righe = [riga for pagina in range(1, 4) for riga in notifiche.pagina_registro_notifiche(pagina)["righe"]]
+    assert len(righe) == 64
+    assert {riga["tipo"] for riga in righe} == {f"Promemoria {indice}" for indice in range(64)}
+
+    originale = path.read_bytes()
+    with pytest.raises(TypeError):
+        notifiche._scrivi_log({"esito": object()})
+    assert path.read_bytes() == originale
+    assert len(list(path.parent.glob(".log.json-*"))) == 0
+
+    path.write_text("{", encoding="utf-8")
+    with pytest.raises(json.JSONDecodeError):
+        notifiche._scrivi_log({"tipo": "Nuova notifica"})
+    assert path.read_text(encoding="utf-8") == "{"
+
+
+def test_lex_salva_insieme_le_preferenze_delle_automazioni(tmp_path: Path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        url = "/api/v1/ui/impostazioni"
+
+        def chiedi(domanda):
+            return client.post("/api/assistente/context", json={"question": domanda}).get_json()
+
+        richiesta = (
+            "Imposta le automazioni dello studio; backup automatico attivo alle 22:30; "
+            "promemoria WhatsApp disattivi alle 09:00"
+        )
+        iniziale = client.get(url).get_json()["scheduler"]
+        assert "orari validi" in chiedi(richiesta.replace("22:30", "26:30"))["answer"]
+
+        def proponi():
+            scheda = chiedi(richiesta)["lex_unified_chat"]["renderer_blocks"][0]
+            assert {"label": "Promemoria WhatsApp dopo la conferma", "value": "Disattiva · 09:00"} in scheda["fields"]
+            return scheda["actions"][0]["prompt"]
+
+        precedente = proponi()
+        assert client.get(url).get_json()["scheduler"] == iniziale
+        intermedia = {**iniziale, "backup_ora": "03:59"}
+        assert client.post(f"{url}/scheduler", json=intermedia).get_json()["ok"]
+        assert "sono cambiate" in chiedi(precedente)["answer"]
+        assert client.get(url).get_json()["scheduler"] == intermedia
+
+        conferma = proponi()
+        assert "Preferenza salvata" in chiedi(conferma)["answer"]
+        assert client.get(url).get_json()["scheduler"] == {
+            **intermedia, "backup_abilitato": True, "backup_ora": "22:30",
+            "wa_reminder_abilitato": False, "wa_reminder_ora": "09:00",
+        }
+        assert "non è più valida" in chiedi(conferma)["answer"]
+
+
+def test_lex_prepara_un_solo_promemoria_whatsapp(tmp_path: Path, monkeypatch):
+    from datetime import date, timedelta
+    from pct.agenda import Agenda, StatoAppuntamento, TipoAppuntamento
+    from pct.clienti import GestioneClienti, Recapiti, TipoCliente
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    agenda = Agenda(paths["AGENDA_DB"], studio_db=db)
+    clienti = GestioneClienti(paths["CLIENTI_DB"], studio_db=db)
+    domani = (date.today() + timedelta(days=1)).isoformat()
+
+    for indice, nome in ((1, "Uno"), (2, "Due")):
+        cliente = clienti.nuovo(TipoCliente.PERSONA_FISICA, nome=nome, cognome="Collaudo",
+                                recapiti=Recapiti(cellulare=f"+39000000000{indice}"))
+        agenda.aggiungi(f"Appuntamento {nome}", TipoAppuntamento.CONSULTAZIONE,
+                        f"{domani}T{10+indice}:00:00", id_cliente=cliente.id)
+
+    inviati = []
+    monkeypatch.setattr("pct.notifiche_wa.invia_messaggio",
+                        lambda numero, *_: inviati.append(numero) or {"ok": True})
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chiedi(domanda):
+            return client.post("/api/assistente/context", json={"question": domanda}).get_json()
+
+        def prepara(voce):
+            elenco = chiedi("Mostra i promemoria WhatsApp di domani")
+            riga = next(r for r in elenco["lex_unified_chat"]["renderer_blocks"] if r.get("title") == f"Appuntamento {voce}")
+            comando = riga["actions"][0]["prompt"]
+            proposta = chiedi(comando)["lex_unified_chat"]["renderer_blocks"]
+            assert len(proposta) == 2
+            assert voce in proposta[0]["title"]
+            assert not inviati
+            return comando, proposta[-1]["actions"][0]["prompt"]
+
+        comando, scaduta = prepara("Uno")
+        agenda.cambia_stato(comando.rsplit(" ", 1)[-1], StatoAppuntamento.ANNULLATO)
+        assert "sono cambiati" in chiedi(scaduta)["answer"]
+        assert not inviati
+        _, conferma = prepara("Due")
+        assert "Promemoria inviati: 1." in chiedi(conferma)["answer"]
+        assert inviati == ["+390000000002"]
+        assert "non è più valida" in chiedi(conferma)["answer"]
+
+
+def test_lex_procura_omonimi_sceglie_cf_e_fascicolo_senza_scambiare_anagrafica(tmp_path: Path):
+    from pct.clienti import GestioneClienti, Indirizzo, TipoCliente
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    clienti = GestioneClienti(paths["CLIENTI_DB"], studio_db=db)
+    primo = next(c for c in clienti.tutti() if c.codice_fiscale == "MSCMRC80A01H501Z")
+    secondo = clienti.nuovo(TipoCliente.PERSONA_FISICA, nome="Marco", cognome="Moscato",
+                             codice_fiscale="MSCMRC81A01H501C")
+    clienti.aggiorna(secondo.id, indirizzo_residenza=Indirizzo(
+        via="Via Collaudo Milano", civico="2", comune="Milano", provincia="MI", cap="20100",
+    ))
+    fascicoli = GestioneFascicoli(
+        paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db,
+    )
+    for cliente, sede in ((primo, "Palmi"), (secondo, "Milano")):
+        fascicoli.nuovo(
+            f"Collaudo procura {sede}", TipoFascicolo.CIVILE, id_cliente=cliente.id,
+            nome_cliente=cliente.nome_completo, numero_rg="345", anno_rg=2026, tribunale=f"Tribunale di {sede}",
+        )
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(domanda):
+            response = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]})
+            evento = next(riga for riga in response.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(evento[6:])["payload"]
+
+        base = "Genera una procura alle liti per Marco Moscato"
+        riferimento = ", RG 345/2026 presso il Tribunale di Palmi"
+        ambigua = chat(base + riferimento)
+        assert "Anteprima della procura" not in ambigua["answer"]
+        opzioni = next(blocco["items"] for blocco in ambigua["lex_unified_chat"]["renderer_blocks"]
+                       if blocco.get("title") == "Scegli il cliente")
+        scelta = next(voce["prompt"] for voce in opzioni if primo.id.lower() in voce["prompt"].lower())
+        assert len(opzioni) == 2
+        scheda = chat(f"Leggi l’anagrafica del cliente ID {primo.id}")
+        prepara_procura = next(
+            voce["prompt"] for blocco in scheda["lex_unified_chat"]["renderer_blocks"]
+            for voce in blocco.get("items", []) if voce.get("label") == "Prepara una procura alle liti"
+        )
+        assert prepara_procura == f"Genera l’atto modello CIV_PROC_001 per il cliente ID {primo.id}"
+        assert secondo.id not in prepara_procura
+        for domanda in (scelta, prepara_procura + riferimento,
+                        base + f" con codice fiscale {primo.codice_fiscale}" + riferimento):
+            risposta = chat(domanda)["answer"]
+            assert "Anteprima della procura" in risposta, (domanda, risposta)
+            bozza = risposta.split("Anteprima della procura", 1)[1]
+            assert primo.codice_fiscale in bozza and "Via Roma" in bozza
+            assert secondo.codice_fiscale not in bozza and "Via Collaudo Milano" not in bozza
+        incompatibile = chat(base + f" con codice fiscale {secondo.codice_fiscale}" + riferimento)["answer"]
+        assert "Anteprima della procura" not in incompatibile
+        assert primo.codice_fiscale not in incompatibile and "Via Roma" not in incompatibile
+        modello_inesistente = chat(scelta.replace("CIV_PROC_001", "CIV_PROC_99999"))["answer"]
+        assert "Il codice indicato non è presente nel catalogo atti" in modello_inesistente
+        assert "Anteprima della procura" not in modello_inesistente
+
+
+def test_lex_apre_acquisizione_pst_e_accesso_atti_pdp_del_fascicolo(tmp_path: Path):
+    from urllib.parse import parse_qs, urlsplit
+
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug)
+    archivio = GestioneFascicoli(
+        paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=StudioDB.get(paths["STUDIO_DB"]),
+    )
+    civile = archivio.nuovo(
+        "Collaudo PST", TipoFascicolo.CIVILE, numero_rg="345", anno_rg=2026, tribunale="Tribunale di Palmi",
+    )
+    penale = archivio.nuovo(
+        "Collaudo PDP", TipoFascicolo.PENALE, numero_rg="345", anno_rg=2026, tribunale="Tribunale di Roma",
+    )
+    archivio.aggiorna(civile.id, registro_portale="CC", id_dfa="DFA-COLLAUDO")
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def apri(portale, fascicolo_id):
+            domanda = f"Apri l’acquisizione guidata {portale} del fascicolo ID {fascicolo_id}"
+            return client.post("/api/assistente/context", json={"question": domanda}).get_json()
+
+        pst = apri("PST", civile.id)["lex_unified_chat"]["renderer_blocks"][0]
+        destinazione = urlsplit(pst["actions"][0]["href"])
+        parametri = parse_qs(destinazione.query)
+        assert destinazione.path == "/portali/pst/acquisizione"
+        assert parametri["fascicolo_id"] == [civile.id]
+        assert parametri["ufficio"] == ["Tribunale di Palmi"]
+        assert parametri["numero"] == ["345"]
+        assert parametri["anno"] == ["2026"]
+        assert parametri["registro_portale"] == ["CC"]
+        assert parametri["id_dfa"] == ["DFA-COLLAUDO"]
+
+        pdp = apri("PDP", penale.id)["lex_unified_chat"]["renderer_blocks"][0]
+        assert pdp["actions"][0]["href"] == f"/fascicoli/{penale.id}?pdp=accesso#penale-pdp"
+        assert {"label": "Ufficio giudiziario", "value": "Tribunale di Roma"} in pdp["fields"]
+        assert {"label": "Registro", "value": "345/2026"} in pdp["fields"]
+        assert "non è compatibile" in apri("PDP", civile.id)["answer"]
+        assert "non è compatibile" in apri("PST", penale.id)["answer"]
+
+
+def test_lex_inventario_documenti_portale_non_nasconde_atti_omonimi(tmp_path: Path):
+    from urllib.parse import parse_qs, urlsplit
+
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug)
+    archivio = GestioneFascicoli(
+        paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=StudioDB.get(paths["STUDIO_DB"]),
+    )
+    fascicolo = archivio.nuovo(
+        "Collaudo atti con lo stesso nome", TipoFascicolo.CIVILE,
+        numero_rg="345", anno_rg=2026, tribunale="Tribunale di Palmi",
+    )
+    depositi = {}
+    for identificativo in ("DOC-1", "DOC-2"):
+        depositi[identificativo] = archivio.sincronizza_deposito_portale(
+            fascicolo.id, fonte="PolisWeb / PST", id_deposito_esterno=f"BUSTA-{identificativo}",
+            documenti_portale=[{
+                "id_documento": identificativo, "nome": "atto.pdf", "tipo_atto": "Memoria",
+                "data_deposito": "2026-03-29", "disponibile": True,
+            }],
+        )
+    archivio.aggiungi_documento(
+        fascicolo.id, "atto.pdf", TipoDocumento.MEMORIA, b"Contenuto acquisito",
+        fonte_documento="PST", nome_portale="atto.pdf", id_documento_portale="DOC-1",
+        id_deposito_pct=depositi["DOC-1"].id,
+    )
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        risposta = client.post("/api/assistente/context", json={
+            "question": f"Elenca i documenti del portale del fascicolo ID {fascicolo.id}",
+        }).get_json()
+        blocchi = risposta["lex_unified_chat"]["renderer_blocks"]
+        schede = {
+            campi["ID sul portale"]: (campi, blocco)
+            for blocco in blocchi if blocco["type"] == "client_card"
+            for campi in [{campo["label"]: campo["value"] for campo in blocco["fields"]}]
+        }
+        assert set(schede) == {"DOC-1", "DOC-2"}
+        assert schede["DOC-1"][0]["Disponibilità"] == "In archivio"
+        azioni_archivio = {azione["label"]: azione for azione in schede["DOC-1"][1]["actions"]}
+        download = client.get(azioni_archivio["Scarica documento"]["href"])
+        assert download.status_code == 200 and download.data == b"Contenuto acquisito"
+        dettagli = client.post("/api/assistente/context", json={
+            "question": azioni_archivio["Metadati del documento"]["prompt"],
+        }).get_json()
+        scheda_dettagli = dettagli["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "ID documento nel portale", "value": "DOC-1"} in scheda_dettagli["fields"]
+        domanda = f"Apri il documento ID ministeriale DOC-1 nel fascicolo ID {fascicolo.id}"
+        apertura = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+        originale = apertura["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        assert originale == azioni_archivio["Scarica documento"]["href"].removesuffix("/scarica") + "/visualizza"
+        assente = client.post("/api/assistente/context", json={
+            "question": domanda.replace("DOC-1", "DOC-2"),
+        }).get_json()
+        assert "ancora da acquisire" in assente["answer"]
+        azioni_mancante = assente["lex_unified_chat"]["renderer_blocks"][0]["items"]
+        assert len(azioni_mancante) == 1
+        dettagli_portale = client.post("/api/assistente/context", json={
+            "question": f"Mostra i metadati del documento ID ministeriale DOC-2 nel fascicolo ID {fascicolo.id}",
+        }).get_json()
+        scheda_portale = dettagli_portale["lex_unified_chat"]["renderer_blocks"][0]
+        campi_portale = {campo["label"]: campo["value"] for campo in scheda_portale["fields"]}
+        assert campi_portale["Disponibilità"] == "Da acquisire"
+        assert campi_portale["ID sul portale"] == "DOC-2"
+        assert campi_portale["ID deposito sul portale"] == "BUSTA-DOC-2"
+        assert campi_portale["Data deposito"] == "29/03/2026"
+        inesistente = client.post("/api/assistente/context", json={
+            "question": domanda.replace("DOC-1", "DOC-999"),
+        }).get_json()
+        assert "Non ho trovato il documento richiesto" in inesistente["answer"]
+        assert schede["DOC-2"][0]["Disponibilità"] == "Da acquisire"
+        assert schede["DOC-2"][0]["ID deposito sul portale"] == "BUSTA-DOC-2"
+        assert not schede["DOC-2"][1].get("actions")
+        azione = next(
+            voce for blocco in blocchi for voce in blocco.get("items", [])
+            if voce["label"].startswith("Vai all’acquisizione")
+        )
+        assert azioni_mancante[0]["href"] == azione["href"]
+        destinazione = parse_qs(urlsplit(azione["href"]).query)
+        assert destinazione["fascicolo_id"] == [fascicolo.id]
+        assert destinazione["id_documento"] == ["DOC-2"]
+        assert destinazione["id_deposito"] == ["BUSTA-DOC-2"]
+        assert destinazione["ufficio"] == ["Tribunale di Palmi"]
+        assert destinazione["numero"] == ["345"]
+        assert destinazione["anno"] == ["2026"]
+        assert destinazione["single_document"] == ["1"]
+
+        def inventario_filtrato(criterio):
+            return client.post("/api/assistente/context", json={
+                "question": f"Elenca i documenti del portale del fascicolo ID {fascicolo.id} {criterio}",
+            }).get_json()
+
+        for criterio in ("con ID documento doc-2", "con ID deposito sul portale «BUSTA-DOC-2»"):
+            filtrato = inventario_filtrato(criterio)
+            schede_filtrate = [
+                blocco for blocco in filtrato["lex_unified_chat"]["renderer_blocks"] if blocco["type"] == "client_card"
+            ]
+            assert len(schede_filtrate) == 1
+            assert {"label": "ID sul portale", "value": "DOC-2"} in schede_filtrate[0]["fields"]
+        assert "non contiene documenti" in inventario_filtrato("con ID documento DOC")["answer"]
+        archiviato_per_busta = inventario_filtrato("con ID deposito BUSTA-DOC-1")
+        scheda_archiviata = archiviato_per_busta["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "ID sul portale", "value": "DOC-1"} in scheda_archiviata["fields"]
+        assert {"label": "Disponibilità", "value": "In archivio"} in scheda_archiviata["fields"]
+
+
+def test_lex_distingue_sentenze_omonime_censite_nel_catalogo_pst(tmp_path: Path, monkeypatch):
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.pst_servizi_catalogo import SERVIZIO_PST_DOCUMENTI_FASCICOLO
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    cliente = next(iter(GestioneClienti(paths["CLIENTI_DB"], studio_db=db).tutti()))
+    archivio = GestioneFascicoli(paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+    fascicolo = archivio.nuovo(
+        "Collaudo sentenze", TipoFascicolo.CIVILE, id_cliente=cliente.id, nome_cliente=cliente.nome_completo,
+        numero_rg="345", anno_rg=2026, tribunale="Tribunale di Palmi",
+    )
+    archivio.aggiorna(fascicolo.id, codice_ufficio_portale="0800570099", registro_portale="CC")
+    for riferimento, giorno in (("S-1", "29"), ("S-2", "30")):
+        archivio.sincronizza_deposito_portale(
+            fascicolo.id, fonte="PolisWeb / PST", id_deposito_esterno=f"B-{riferimento}",
+            servizio_portale=SERVIZIO_PST_DOCUMENTI_FASCICOLO, documenti_portale=[{
+                "id_documento": riferimento, "nome": "sentenza.pdf", "tipo_atto": "Sentenza",
+                "data_deposito": f"2026-03-{giorno}", "numero_fascicolo": "345", "anno_fascicolo": "2026",
+                "codice_ufficio_portale": "0800570099", "registro_portale": "CC",
+            }],
+        )
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        risposta = client.post("/api/assistente/context", json={
+            "question": f"Sintetizza la sentenza del cliente {cliente.nome_completo} con RG 345/2026 ufficio Tribunale di Palmi",
+        }).get_json()
+        assert "Acquisisci il PDF" in risposta["answer"]
+        schede = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert {scheda["actions"][0]["label"] for scheda in schede} == {"Acquisisci · S-1", "Acquisisci · S-2"}
+        campi = [{campo["label"]: campo["value"] for campo in scheda["fields"]} for scheda in schede]
+        assert {voce["ID deposito sul portale"] for voce in campi} == {"B-S-1", "B-S-2"}
+        assert {voce["Data deposito"] for voce in campi} == {"29/03/2026", "30/03/2026"}
+        from urllib.parse import parse_qs, urlsplit
+
+        for scheda in schede:
+            acquisizione, verifica = scheda["actions"]
+            id_documento = acquisizione["label"].split(" · ")[1]
+            assert verifica["label"] == f"Verifica con PolisWeb · {id_documento}"
+            parametri = parse_qs(urlsplit(verifica["href"]).query)
+            assert parametri["verifica_pst"] == ["1"]
+            assert parametri["id_documento"] == [id_documento]
+            assert parametri["ufficio_codice"] == ["0800570099"]
+            assert "id_documento_archiviato" not in parametri
+
+        chiamate = []
+
+        def verifica_registro(fascicolo_richiesto, *, auth_mode, documento_portale, cliente):
+            chiamate.append((fascicolo_richiesto.id, auth_mode, documento_portale, cliente.id))
+            return {
+                "ok": True, "numero": "345", "anno": "2026", "ufficio": "Tribunale di Palmi",
+                "codice_ufficio": "0800570099", "registro": "CC", "id_fascicolo": "PST-COLLAUDO",
+                "consultato_il": "2026-03-30T12:00:00+02:00", "occorrenze_documento": 1,
+                "riscontro_documento": "metadati", "riscontro_cliente": "identificativo",
+            }
+
+        monkeypatch.setitem(app.extensions, "polisweb_aggiornamento_registro", {"canale": lambda: "reale"})
+        monkeypatch.setattr("web.services.polisweb_fascicolo_sync.verifica_fascicolo_nel_registro", verifica_registro)
+        richiesta = f"Sintetizza la sentenza del cliente {cliente.nome_completo} con RG 345/2026 ufficio Tribunale di Palmi"
+        server = client.post("/api/assistente/context", json={"question": richiesta}).get_json()
+        scelta = next(scheda["actions"][1] for scheda in server["lex_unified_chat"]["renderer_blocks"]
+                      if scheda["actions"][1]["label"].endswith("S-2"))
+        riscontro = client.post("/api/assistente/context", json={"question": scelta["prompt"]}).get_json()
+        assert "PolisWeb ha restituito un fascicolo corrispondente" in riscontro["answer"]
+        assert chiamate == [(fascicolo.id, "reale", "S-2", cliente.id)]
+        respinto = client.post("/api/assistente/context", json={"question": scelta["prompt"].replace("S-2", "S-999")}).get_json()
+        assert "non risulta nel catalogo acquisito" in respinto["answer"]
+        assert len(chiamate) == 1

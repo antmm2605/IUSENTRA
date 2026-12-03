@@ -27,11 +27,6 @@ def register_controllo_studio_routes(app: Flask, core: dict[str, Any]) -> None:
         except Exception:
             return False
 
-    def _presidi() -> list[dict]:
-        from web.services.controllo_studio_presidi import righe_presidi
-
-        return righe_presidi()
-
     @app.route("/api/v1/ui/controllo-studio/discordanze/lette", methods=["POST"])
     def controllo_discordanze_lette():
         if not (_puo("fascicoli.leggi") and _puo("clienti.leggi")):
@@ -156,16 +151,12 @@ def register_controllo_studio_routes(app: Flask, core: dict[str, Any]) -> None:
 
     @app.route("/api/v1/ui/controllo-studio")
     def controllo_studio_payload():
-        from web import helpers
-        from web.services.controllo_studio_runtime import costruisci
+        from web.services.controllo_studio_runtime import costruisci_per_richiesta
 
         if not g.get("utente_corrente"):
             return jsonify({"ok": False, "message": "Accesso richiesto."}), 403
-        fonti = {"fascicoli": helpers.get_fascicoli, "scadenziario": helpers.get_scadenziario, "agenda": helpers.get_agenda,
-                 "wizard_pro": helpers.get_wizard_pro, "email_pec": helpers.get_email_pec, "messaggi": helpers.get_messaggi,
-                 "fatturazione": helpers.get_fatturazione, "clienti": helpers.get_clienti}
         try:
-            payload = costruisci(fonti, presidi_notifiche=_presidi, puo=_puo)
+            payload = costruisci_per_richiesta(puo=_puo)
             payload["puo_completare_scadenze"] = _puo("scadenziario.scrivi")
             return jsonify(payload)
         except Exception:
@@ -200,12 +191,16 @@ def register_controllo_studio_routes(app: Flask, core: dict[str, Any]) -> None:
 
     @app.route("/api/v1/ui/controllo-studio/scadenze/<sid>/completa", methods=["POST"])
     def controllo_studio_completa_scadenza(sid: str):
+        from pct.scadenze_stato import esito_udienza_da_registrare
         from web.helpers import get_scadenziario
 
         if not _puo("scadenziario.scrivi"):
             return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
         try:
-            scadenza = get_scadenziario().completa(sid, note="Segnata adempiuta dal Controllo Studio")
+            gestore = get_scadenziario()
+            if esito_udienza_da_registrare(gestore.get(sid)):
+                return jsonify({"ok": False, "message": "Registra l’esito dell’udienza dalla sua preparazione."}), 409
+            scadenza = gestore.completa(sid, note="Segnata adempiuta dal Controllo Studio")
         except (KeyError, ValueError):
             return jsonify({"ok": False, "message": "Termine non trovato."}), 404
         audit("scadenza.completata", "scadenza", sid, dettagli=str(getattr(scadenza, "titolo", "") or ""))
@@ -214,14 +209,14 @@ def register_controllo_studio_routes(app: Flask, core: dict[str, Any]) -> None:
     @app.route("/api/v1/ui/controllo-studio/pec/<eid>/letta", methods=["POST"])
     def controllo_studio_pec_letta(eid: str):
         from web.helpers import get_email_pec
+        from web.services.controllo_studio_azioni import marca_pec_letta
 
         if not _puo("messaggi.leggi"):
             return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
-        gestore = get_email_pec()
-        if not any(str(e.id) == eid for e in gestore.tutte(cartella="INBOX")):
+        try:
+            marca_pec_letta(eid, get_email_pec(), audit=audit)
+        except KeyError:
             return jsonify({"ok": False, "message": "PEC non trovata."}), 404
-        gestore.marca_letta(eid)
-        audit("pec.letta", "email", eid, dettagli="dal Controllo Studio")
         return jsonify({"ok": True, "message": "PEC segnata come letta."})
 
 

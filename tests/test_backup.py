@@ -278,3 +278,50 @@ def test_statistiche(gb):
     assert stats["falliti"] == 0
     assert stats["dimensione_totale_bytes"] > 0
     assert stats["ultimo"] is not None
+
+
+def test_rotazione_conserva_la_base_di_un_incrementale(gb):
+    gb.config.max_backup = 1
+    base = gb.esegui_backup(tipo=TipoBackup.COMPLETO)
+    anteprima = gb.copie_da_ruotare(TipoBackup.INCREMENTALE)
+    incremento = gb.esegui_backup(tipo=TipoBackup.INCREMENTALE)
+
+    assert anteprima == []
+    assert incremento.backup_base_id == base.id
+    assert {record.id for record in gb.tutti()} == {base.id, incremento.id}
+    with pytest.raises(ValueError, match="base di un backup incrementale"):
+        gb.elimina(base.id)
+    assert Path(base.percorso_file).is_file()
+    gb.elimina(incremento.id)
+    gb.elimina(base.id)
+    assert gb.tutti() == []
+
+
+def test_ricostruzione_incrementale_usa_base_compatibile_e_delta(tmp_path, dati):
+    import os
+
+    gb = GestioneBackup(directory_backup=str(tmp_path / "archivio"), percorsi_dati=dati)
+    nome_dati = next(iter(dati))
+    percorso = Path(dati[nome_dati])
+    percorso.write_text("Versione base", encoding="utf-8")
+    base = gb.esegui_backup(tipo=TipoBackup.COMPLETO)
+    altro = next(chiave for chiave in dati if chiave != nome_dati)
+    gb.esegui_backup(tipo=TipoBackup.COMPLETO, componenti=[altro])
+    percorso.write_text("Versione incrementale", encoding="utf-8")
+    futuro = percorso.stat().st_mtime + 60
+    os.utime(percorso, (futuro, futuro))
+
+    delta = gb.esegui_backup(tipo=TipoBackup.INCREMENTALE)
+    assert delta.backup_base_id == base.id
+    root = tmp_path / "ricostruzione"
+    risultato = gb.ripristina(delta.id, str(root), includi_base=True)
+    assert not risultato["errori"]
+    assert (root / nome_dati / percorso.name).read_text(encoding="utf-8") == "Versione incrementale"
+    assert (root / altro).is_dir()
+
+    with Path(base.percorso_file).open("ab") as copia:
+        copia.write(b"alterazione sintetica")
+    rifiutata = tmp_path / "non-estratto"
+    with pytest.raises(ValueError, match="Integrità"):
+        gb.ripristina(delta.id, str(rifiutata), includi_base=True)
+    assert not rifiutata.exists()

@@ -16,6 +16,9 @@ corretto.
 
 from __future__ import annotations
 
+import json
+from datetime import datetime
+
 import pytest
 
 from tests.dati_strumenti_legali import PAYLOAD_STRUMENTI
@@ -147,6 +150,20 @@ def test_lo_strumento_calcola_dall_endpoint_della_pagina(client_pagina, tool):
     assert payload["tool"] == tool
     risultato = payload["result"]
     assert isinstance(risultato, dict) and risultato, f"{tool}: risultato vuoto"
+    domanda = f"Usa il calcolatore {tool} con dati " + json.dumps(PAYLOAD_STRUMENTI[tool], ensure_ascii=False)
+    chat = client_pagina.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]})
+    assert chat.status_code == 200
+    evento = next(riga for riga in chat.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+    risposta_lex = json.loads(evento[6:])["payload"]
+    assert risposta_lex["query_type"] == "strumenti_legali"
+    blocchi = risposta_lex["lex_unified_chat"]["renderer_blocks"]
+    documento = next(blocco for blocco in blocchi if blocco["type"] == "document_text")
+    if tool == "interessi":
+        assert blocchi[0]["type"] == "client_card" and blocchi[0]["fields"]
+    risultato_lex = json.loads(documento["text"])
+    if tool == "uffici_competenti":
+        assert datetime.fromisoformat(risultato_lex.pop("generatedAt")) >= datetime.fromisoformat(risultato.pop("generatedAt"))
+    assert risultato_lex == risultato
     # Ogni strumento deve dire su cosa si fonda: fonti, note o riferimento.
     assert any(
         chiave in risultato for chiave in ("sources", "notes", "warnings", "riferimento_normativo", "fonti")
@@ -170,3 +187,32 @@ def test_i_dati_mancanti_producono_un_messaggio_in_italiano(tmp_path):
     ).get_json()
     assert payload["ok"] is False
     assert "importo" in payload["errore"].lower()
+
+
+def test_lex_esplora_catalogo_e_campi_nativi(client_pagina):
+    def chat(domanda):
+        risposta = client_pagina.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]})
+        assert risposta.status_code == 200
+        evento = next(riga for riga in risposta.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+        return json.loads(evento[6:])["payload"]["lex_unified_chat"]["renderer_blocks"]
+
+    nativo = client_pagina.get("/api/v1/ui/strumenti-legali").get_json()["strumenti"]
+    voci = [voce for categoria in chat("Mostra i calcolatori legali") for voce in categoria["items"]]
+    assert len(voci) == len(nativo)
+    calcolatore = next(voce for voce in nativo if voce["campi"])
+    azione = next(voce["prompt"] for voce in voci if voce["label"] == calcolatore["title"])
+    scheda = chat(azione)[0]
+    assert scheda["title"] == calcolatore["title"]
+    assert {campo["label"] for campo in scheda["fields"]} == {campo["label"] for campo in calcolatore["campi"]}
+    form = chat("Usa il calcolatore interessi con campi Regime=legali; Capitale=10000; Dal=2026-09-14; Al=2026-09-14")
+    risultato = next(blocco for blocco in form if blocco["type"] == "document_text")
+    nativo_interessi = client_pagina.post("/api/v1/ui/strumenti-legali/calcola", json={
+        "tool": "interessi", "dati": PAYLOAD_STRUMENTI["interessi"],
+    }).get_json()
+    assert json.loads(risultato["text"]) == nativo_interessi["result"]
+    credito = chat("Mostra i calcolatori legali categoria Credito")
+    assert [blocco["title"] for blocco in credito] == ["Credito"]
+    risultati = chat("Cerca calcolatori per interessi acconti")
+    assert any(voce["label"] == "Interessi con acconti" for blocco in risultati for voce in blocco["items"])
+    scheda_per_nome = chat(f"Mostra i campi del calcolatore {calcolatore['title']}")[0]
+    assert scheda_per_nome == scheda

@@ -9,6 +9,7 @@ from typing import Any
 from urllib.parse import parse_qsl, urlparse
 
 from flask import Flask, flash, g, redirect, request, session, url_for
+from werkzeug.datastructures import MultiDict
 
 from web.blueprints.react_shell import render_react_shell_response
 
@@ -184,25 +185,42 @@ def register_telematico_portali_routes(
         # Pagina React (TelematicoSurfacePage/TelematicoPage): la vista Jinja è stata tolta.
         return render_react_shell_response("pat")
 
+    def _acquisizione_assistita(portale: str, parametri: MultiDict[str, str]):
+        if portale == "pat":
+            ufficio = parametri.get("codice_ufficio") or parametri.get("ufficio")
+            numero = parametri.get("numero_ricorso")
+            anno = parametri.get("anno")
+        else:
+            ufficio = parametri.get("codice_commissione") or parametri.get("commissione")
+            numero = parametri.get("numero_rgt")
+            anno = parametri.get("anno_rgt")
+        riferimenti = {
+            "id_fasc": parametri.get("id_fasc"),
+            "ufficio": ufficio,
+            "ufficio_codice": ufficio,
+            "numero": numero,
+            "anno": anno,
+        }
+        query = {chiave: valore.strip() for chiave, valore in riferimenti.items() if valore and valore.strip()}
+        return redirect(url_for("portale_acquisizione_wizard", portale=portale, **query))
+
     @app.route("/pat/ricerca", methods=["POST"])
     def pat_ricerca():
-        id_fasc = request.form.get("id_fasc", "").strip()
         flash(
             "Nel PAT la consultazione del fascicolo passa dal Portale dell'Avvocato ufficiale: "
             "usa Acquisizione guidata e importa nel fascicolo interno file, ricevute ed esiti.",
             "info",
         )
-        return redirect(url_for("portale_acquisizione_wizard", portale="pat", id_fasc=id_fasc or None))
+        return _acquisizione_assistita("pat", request.form)
 
     @app.route("/pat/documenti")
     def pat_documenti():
-        id_fasc = str(request.args.get("id_fasc") or "").strip()
         flash(
             "Nel PAT la consultazione dei documenti si completa sul Portale dell'Avvocato ufficiale. "
             "In IUSENTRA trovi il fascicolo PAT interno e importi i file gia scaricati dal portale.",
             "info",
         )
-        return redirect(url_for("portale_acquisizione_wizard", portale="pat", id_fasc=id_fasc or None))
+        return _acquisizione_assistita("pat", request.args)
 
     @app.route("/pat/importa", methods=["POST"])
     def pat_importa():
@@ -284,21 +302,13 @@ def register_telematico_portali_routes(
 
     @app.route("/sigit/ricerca", methods=["POST"])
     def sigit_ricerca():
-        id_fasc = request.form.get("id_fasc", "").strip()
         flash(portale_browser_guided_message("ptt"), "info")
-        kwargs: dict[str, Any] = {"portale": "ptt"}
-        if id_fasc:
-            kwargs["id_fasc"] = id_fasc
-        return redirect(url_for("portale_acquisizione_wizard", **kwargs))
+        return _acquisizione_assistita("ptt", request.form)
 
     @app.route("/sigit/documenti")
     def sigit_documenti():
-        id_fasc = request.args.get("id_fasc", "").strip()
         flash(portale_browser_guided_message("ptt"), "info")
-        kwargs: dict[str, Any] = {"portale": "ptt"}
-        if id_fasc:
-            kwargs["id_fasc"] = id_fasc
-        return redirect(url_for("portale_acquisizione_wizard", **kwargs))
+        return _acquisizione_assistita("ptt", request.args)
 
     @app.route("/sigit/importa", methods=["POST"])
     def sigit_importa():

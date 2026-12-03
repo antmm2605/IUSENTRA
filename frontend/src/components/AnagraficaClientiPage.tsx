@@ -83,10 +83,6 @@ function StatCard({
   )
 }
 
-function normaliseText(value: string): string {
-  return value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-}
-
 function hasNoContacts(item: ClienteRow): boolean {
   return !item.email && !item.phone && !item.pec
 }
@@ -95,10 +91,14 @@ function hasQualityIssue(item: ClienteRow): boolean {
   return item.missingFields.length > 0 || !item.privacyOk || item.documentExpired || hasNoContacts(item)
 }
 
+function normaliseSearch(value: string): string {
+  return value.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim()
+}
+
 function isInsideQuery(item: ClienteRow, query: string): boolean {
-  const needle = normaliseText(query.trim())
+  const needle = normaliseSearch(query)
   if (!needle) return true
-  return normaliseText([
+  const searchable = normaliseSearch([
     item.name,
     item.subtitle,
     item.fiscalId,
@@ -109,7 +109,8 @@ function isInsideQuery(item: ClienteRow, query: string): boolean {
     item.tags.join(' '),
     formatClienteType(item.type),
     formatClienteStatus(item.status),
-  ].join(' ')).includes(needle)
+  ].join(' '))
+  return needle.split(' ').every((token) => searchable.includes(token))
 }
 
 function qualityTone(item: ClienteRow): ClienteRow['tone'] {
@@ -602,15 +603,28 @@ function InsightPanel({ data, visible }:{data: ClientiPageData; visible: Cliente
 export function AnagraficaClientiPage() {
   const [data, setData] = useState<ClientiPageData>(emptyClientiPage)
   const [loading, setLoading] = useState(true)
-  const [query, setQuery] = useState('')
-  const [type, setType] = useState<ClienteTipo>('tutti')
-  const [status, setStatus] = useState<ClienteStato>('tutti')
-  const [metric, setMetric] = useState('')
-  const [sort, setSort] = useState<SortKey>('nome')
-  const [attorney, setAttorney] = useState('')
-  const [onlyIncomplete, setOnlyIncomplete] = useState(false)
-  const [withoutContacts, setWithoutContacts] = useState(false)
-  const [advancedOpen, setAdvancedOpen] = useState(false)
+  const [initialFilters] = useState(() => new URLSearchParams(window.location.search))
+  const [query, setQuery] = useState(() => initialFilters.get('q') || '')
+  const [type, setType] = useState<ClienteTipo>(() => {
+    const value = initialFilters.get('tipo')
+    return value === 'pf' || value === 'pg' ? value : 'tutti'
+  })
+  const [status, setStatus] = useState<ClienteStato>(() => {
+    const value = initialFilters.get('stato')?.toLowerCase()
+    return value === 'attivo' || value === 'inattivo' || value === 'potenziale' || value === 'archiviato' ? value : 'tutti'
+  })
+  const [metric, setMetric] = useState(() => {
+    const value = initialFilters.get('metrica') || ''
+    return ['procedimenti', 'incompleti', 'privacy', 'documenti'].includes(value) ? value : ''
+  })
+  const [sort, setSort] = useState<SortKey>(() => {
+    const value = initialFilters.get('ordine')
+    return value === 'recenti' || value === 'pratiche' || value === 'completezza' ? value : 'nome'
+  })
+  const [attorney, setAttorney] = useState(() => initialFilters.get('referente') || '')
+  const [onlyIncomplete, setOnlyIncomplete] = useState(() => initialFilters.get('verifica') === '1')
+  const [withoutContacts, setWithoutContacts] = useState(() => initialFilters.get('senza_recapiti') === '1')
+  const [advancedOpen, setAdvancedOpen] = useState(() => Boolean(attorney || onlyIncomplete || withoutContacts || sort !== 'nome'))
   const [selected, setSelected] = useState<Set<string>>(new Set())
   const [deletingIds, setDeletingIds] = useState<Set<string>>(new Set())
   const [bulkDeleting, setBulkDeleting] = useState(false)
@@ -637,7 +651,7 @@ export function AnagraficaClientiPage() {
   useOperationalRefresh(['clienti'], () => refresh(true))
 
   const visible = useMemo(() => {
-    const attorneyNeedle = normaliseText(attorney)
+    const attorneyNeedle = normaliseSearch(attorney)
     return sortRows(data.items.filter((item) => {
       if (!isInsideQuery(item, query)) return false
       if (type !== 'tutti' && item.type !== type) return false
@@ -648,7 +662,7 @@ export function AnagraficaClientiPage() {
       if (metric === 'privacy' && item.privacyOk) return false
       if (metric === 'documenti' && !item.documentExpired) return false
       if (metric === 'incompleti' && !item.missingFields.length) return false
-      if (attorneyNeedle && !normaliseText(item.attorney).includes(attorneyNeedle)) return false
+      if (attorneyNeedle && !normaliseSearch(item.attorney).includes(attorneyNeedle)) return false
       return true
     }), sort)
   }, [metric, attorney, data.items, onlyIncomplete, query, sort, status, type, withoutContacts])
@@ -803,7 +817,8 @@ export function AnagraficaClientiPage() {
             <div className="iu-cli-bulkbar">
               <strong>{selectedVisible} clienti selezionati</strong>
               <a href={`/clienti/export.csv?ids=${encodeURIComponent([...selected].join(','))}`}><Download size={14}/> Esporta selezione</a>
-              <a href="#lex" data-lex-open data-lex-context="clienti"><Sparkles size={14}/> Chiedi controllo a Lex</a>
+              <a href="#lex" data-lex-open data-lex-context="clienti"
+                data-lex-prefill={`Controlla le anagrafiche dei clienti ID ${selectedIds.join(', ')}`}><Sparkles size={14}/> Chiedi controllo a Lex</a>
               <button type="button" onClick={handleBulkDelete} disabled={bulkDeleting}>
                 <Trash2 size={14}/> {bulkDeleting ? 'Eliminazione...' : 'Elimina selezione'}
               </button>

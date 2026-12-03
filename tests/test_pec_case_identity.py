@@ -43,3 +43,22 @@ def test_registry_role_colon_is_not_replaced_by_registration_date(date):
     assert proof['complete_match']
     assert not document_case_identity_evidence(text.replace('493/2024', '493/2025'), case)['complete_match']
     assert not document_case_identity_evidence(text + '\nRG 987/2024', case)['complete_match']
+
+
+def test_archived_judgment_party_cross_check_rejects_same_court_and_rg_for_other_client():
+    from lex.sentenza_riscontro import riscontro_parte_sentenza
+
+    case = SimpleNamespace(nome_cliente="Mario Rossi")
+    client = SimpleNamespace(nome_completo="Mario Rossi", codice_fiscale="RSSMRA80A01H501U", partita_iva="")
+    header = "TRIBUNALE DI MILANO\nSENTENZA\nRG 345/2026\n"
+    fonti = {
+        "Causa promossa da Carlo Bianchi\ncontro Anna Verdi": "discordante",
+        "Causa promossa da Mario Rossi (codice fiscale: RSSMRA80A01H501U)\ncontro Anna Verdi": "identificativo",
+        "Causa promossa da Mario Rossi (codice fiscale: RSSMRA80A01H501Z)\ncontro Anna Verdi": "discordante",
+        "Causa promossa da Mario Rossi\ncontro Anna Verdi": "nominativo",
+        "Sentenza pubblicata": "non_evidenziato",
+    }
+    for testo, atteso in fonti.items():
+        prova = riscontro_parte_sentenza(header + testo + "\nP.Q.M.\n", case, client)
+        assert prova["stato"] == atteso
+        assert bool(prova["conflitto"]) == (atteso == "discordante")

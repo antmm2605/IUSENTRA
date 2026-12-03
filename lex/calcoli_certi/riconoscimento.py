@@ -42,6 +42,22 @@ def _norm(testo: str) -> str:
     return "".join(c for c in base if not unicodedata.combining(c))
 
 
+def titolo_di_calcolo_richiesto(domanda: str) -> str:
+    """Riconosce una richiesta composta dal solo nome completo del modulo."""
+    from lex.strumenti.estrazione import normalizza
+
+    richiesta = re.fullmatch(r"calcola(?:mi)?\s+(.+?)\s*[.!?]*", normalizza(domanda).strip())
+    if not richiesta:
+        return ""
+    from lex.strumenti.mappa import mappa
+
+    corrispondenze = [
+        ident for ident, voce in mappa()["calcolatori"].items()
+        if normalizza(voce["titolo"]).strip().rstrip(".!?") == richiesta[1]
+    ]
+    return corrispondenze[0] if len(corrispondenze) == 1 else ""
+
+
 def chiede_un_calcolo(testo_normalizzato: str) -> bool:
     return bool(_RICHIESTA_DI_CALCOLO.search(testo_normalizzato))
 

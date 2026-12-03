@@ -31,11 +31,9 @@ def register_editor_new_document_routes(app, *, get_fascicoli, audit, encrypt_do
             app.logger.exception("Catalogo fascicoli nuovo documento non disponibile")
             return jsonify(ok=False, errore="Fascicoli non caricati. Riprova."), 503
 
-    @app.post("/api/editor/<id_fasc>/nuovo")
-    def editor_new_document_create(id_fasc):
+    def crea_documento_editor(id_fasc, body):
         if not allowed("fascicoli.scrivi") or not allowed("fascicoli.leggi"):
             return jsonify(ok=False, errore="Operazione non autorizzata."), 403
-        body = request.get_json(silent=True)
         if not isinstance(body, dict) or set(body) not in ({"titolo", "command_id", "html"}, {"titolo", "command_id", "html", "preparazione_id"}, {"titolo", "command_id", "html", "termine_note"}):
             return jsonify(ok=False, errore="Richiesta non valida."), 400
         preparation_id = body.get("preparazione_id")
@@ -123,3 +121,9 @@ def register_editor_new_document_routes(app, *, get_fascicoli, audit, encrypt_do
         except Exception:
             app.logger.exception("Creazione documento editor non confermata")
             return jsonify(ok=False, errore="Creazione non confermata. Riprova la stessa richiesta."), 503
+
+    app.extensions["crea_documento_editor"] = crea_documento_editor
+
+    @app.post("/api/editor/<id_fasc>/nuovo")
+    def editor_new_document_create(id_fasc):
+        return crea_documento_editor(id_fasc, request.get_json(silent=True))

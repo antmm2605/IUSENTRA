@@ -225,3 +225,44 @@ def test_presidio_api_non_riapre_decisione_se_esiste_prova_di_invio(tmp_path: Pa
     assert response.status_code == 400
     assert "prove di invio" in response.get_json()["message"]
     assert repo.get_presidio(presidio_id)["status"] == "NOTIFICATION_CONFIRMED"
+
+
+def test_lex_evidenze_e_storico_solo_del_presidio_nel_fascicolo(monkeypatch):
+    from lex import http_notifiche_legali as lex
+    from web.services import notification_presidia_payloads, notification_presidia_runtime
+
+    app = Flask(__name__)
+    fascicolo = SimpleNamespace(id="F1", titolo="Fascicolo prova")
+    repo = SimpleNamespace(get_presidio=lambda pid: {"fascicolo_id": "F1" if pid == "P1" else "F2"})
+    letture = []
+    monkeypatch.setattr(lex, "fascicoli_per_riferimento", lambda _gestore, rif, _fid: [fascicolo])
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: None)
+    monkeypatch.setattr(notification_presidia_runtime, "build_notification_presidio_repository", lambda *, read_only: repo)
+    monkeypatch.setattr(notification_presidia_runtime, "legal_notification_presidia_rollout", lambda **_kw: {"enabled": True})
+
+    def prove(_repo, pid):
+        letture.append(pid)
+        return {"items": [{
+            "id": "E1", "type_label": "Consegna PEC", "source_label": "Ricevuta", "created_at": "2026-12-01",
+            "locator_label": "PEC-1", "can_view_content": True,
+            "content_url": "/api/v1/ui/notifiche-legali/presidi/P1/evidence/E1/content",
+        }]}
+
+    monkeypatch.setattr(notification_presidia_payloads, "build_evidence_payload", prove)
+    monkeypatch.setattr(notification_presidia_payloads, "build_transitions_payload", lambda _repo, _pid: {"items": [{
+        "id": "T1", "previous_status": "BOZZA", "next_status": "PRONTO", "actor_label": "Operatore",
+        "reason": "Consegna registrata", "occurred_at": "2026-12-01",
+    }]})
+
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _p: True)
+        negato = lex.notifiche_legali_http_payload("Mostra evidenze del presidio ID P2 del fascicolo ID F1")
+        assert "Non ho trovato" in negato["answer"]
+        assert letture == []
+        prove_lex = lex.notifiche_legali_http_payload("Mostra evidenze del presidio ID P1 del fascicolo ID F1")
+        assert letture == ["P1"]
+        scheda, = prove_lex["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["actions"][0]["href"].endswith("/P1/evidence/E1/content")
+        eventi = lex.notifiche_legali_http_payload("Mostra storico del presidio ID P1 del fascicolo ID F1")
+        scheda, = eventi["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Motivo", "value": "Consegna registrata"} in scheda["fields"]

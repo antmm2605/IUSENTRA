@@ -22,7 +22,7 @@ def fatturazione_pdf_preview_response(pdf_bytes: bytes, filename: str) -> Any | 
             page_urls = [url_for(request.endpoint, **(request.view_args or {}), viewer="mobile", page=index, v=request.args.get("v", "")) for index in range(1, pages + 1)]
             response = make_response(pdf_mobile_preview_html(nome_documento=filename, page_urls=page_urls, scarica_url=download_url, pdf_payload=pdf_bytes))
     except (ValueError, RuntimeError):
-        response = make_response("<!doctype html><html lang='it'><meta charset='utf-8'><title>Anteprima documento</title><p>Anteprima non disponibile. Controlla i dati della fattura e riprova.</p></html>", 422)
+        response = make_response("<!doctype html><html lang='it'><meta charset='utf-8'><title>Anteprima documento</title><p>Anteprima non disponibile. Controlla i dati del documento e riprova.</p></html>", 422)
     response.headers["Cache-Control"] = "private, no-store"
     response.headers["X-Frame-Options"] = "SAMEORIGIN"
     return response

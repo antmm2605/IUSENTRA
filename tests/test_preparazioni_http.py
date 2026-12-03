@@ -111,3 +111,48 @@ def test_esito_requires_fascicolo_write_permission(http):
     permissions.remove("fascicoli.scrivi")
     response = client.post(f'/api/v1/ui/preparazione-udienza/{item["id"]}/esito', json={"commandKey": str(uuid4()), "expectedRevision": 0})
     assert response.status_code == 403 and repo.get(item["id"])["revision"] == 0
+
+
+def test_lex_esito_confermato_consegna_agenda_scadenza_e_attivita(http, monkeypatch, tmp_path):
+    from lex.http_esito_udienza import esito_udienza_http_payload
+    from lex.http_passi_udienza import passi_udienza_http_payload
+    from web import helpers
+    from web.services import registro_letture_runtime
+
+    client, db, repo, item, permissions, _ = http
+    permissions.add("fascicoli.leggi")
+    get_cases = helpers.get_fascicoli
+
+    def cases():
+        manager = get_cases()
+        manager.tutti = lambda **kwargs: [manager.get("F1")]
+        return manager
+
+    monkeypatch.setattr(helpers, "get_fascicoli", cases)
+    monkeypatch.setattr(registro_letture_runtime, "percorso_registro", lambda: tmp_path / "letture.json")
+
+    def lex(domanda):
+        with client.application.test_request_context():
+            client.application.preprocess_request()
+            return esito_udienza_http_payload(domanda) or passi_udienza_http_payload(domanda)
+
+    richiesta = (f"Registra esito udienza ID {item['id']} del fascicolo ID F1; esito rinvio; "
+                 "rinvio 2099-12-16 15:00; note Testo del verbale; termine «Note assegnate» al 2099-12-10 perentorio")
+    anteprima = lex(richiesta)
+    conferma = anteprima["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
+    assert repo.get(item["id"])["revision"] == 0
+    assert "Esito dell’udienza registrato" in str(lex(conferma))
+    assert repo.get(item["id"])["revision"] == 1
+    assert db.conn.execute("SELECT stato FROM appuntamenti WHERE id='A1'").fetchone()[0] == "COMPLETATO"
+    assert db.conn.execute("SELECT count(*) FROM appuntamenti").fetchone()[0] == 2
+    assert db.conn.execute("SELECT count(*) FROM scadenze WHERE id_fascicolo='F1'").fetchone()[0] == 1
+    assert "Testo del verbale" in str(lex(f"Mostra esito udienza ID {item['id']}"))
+    assert "conferma non è più valida" in str(lex(conferma))
+    assert repo.get(item["id"])["revision"] == 1
+    for comando, esito in (("Archivia", "archiviata"), ("Elimina", "eliminata")):
+        proposta = lex(f"{comando} preparazione udienza ID {item['id']}")
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
+        assert f"Preparazione dell’udienza {esito}" in str(lex(conferma))
+    assert repo.get(item["id"]) is None
+    assert db.conn.execute("SELECT count(*) FROM appuntamenti").fetchone()[0] == 2
+    assert db.conn.execute("SELECT count(*) FROM scadenze WHERE id_fascicolo='F1'").fetchone()[0] == 1

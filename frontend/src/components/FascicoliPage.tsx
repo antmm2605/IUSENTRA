@@ -115,6 +115,7 @@ import {
   getFascicoliArchive,
   getFascicoliExport,
   getFascicoliPage,
+  hrefExportFascicoli,
   getFascicoliFilterPreferences,
   normalizeJudicialOffices,
   getFascicoloDetail,
@@ -386,6 +387,11 @@ function initialGroupMode(): FascicoliGroupMode {
   return ['nessuno', 'gruppo', 'stato', 'tipo', 'ufficio', 'anno', 'responsabile'].includes(value) ? value as FascicoliGroupMode : 'nessuno'
 }
 
+function initialListNumber(value: string, fallback: number, maximum: number): number {
+  const number = Number(value)
+  return /^[1-9][0-9]*$/.test(value) && number <= maximum ? number : fallback
+}
+
 function initialFieldFilters(): FascicoliFieldFilters {
   const params = new URLSearchParams(window.location.search)
   return Object.fromEntries(
@@ -403,6 +409,8 @@ function syncListViewInUrl(view: ListView) {
 }
 
 type ListContextTarget = {
+  page?: number
+  pageSize?: number
   view?: ListView
   status?: FascicoloStato
   sort?: SortKey
@@ -420,6 +428,12 @@ type ListContextTarget = {
 function listContextHref(target: ListContextTarget, common: Pick<FascicoliPageParams, 'q' | 'type' | 'court' | 'fieldFilters'>) {
   const url = new URL(window.location.href)
   for (const name of ['vista', 'status', 'sort', 'communications_only', 'alerts_only', 'alertsOnly', 'payments_only', 'paymentsOnly', 'missing_rg_only', 'missingRgOnly', 'duplicates_only', 'duplicatesOnly', 'cu', 'liquidazione', 'parcella', 'page']) url.searchParams.delete(name)
+  if (target.page && target.page > 1) url.searchParams.set('page', String(target.page))
+  if (target.pageSize) {
+    url.searchParams.delete('pageSize')
+    if (target.pageSize === 25) url.searchParams.delete('page_size')
+    else url.searchParams.set('page_size', String(target.pageSize))
+  }
   if (target.view === 'economica') url.searchParams.set('vista', 'economica')
   if (target.status && target.status !== 'tutti') url.searchParams.set('status', target.status)
   if (target.sort && target.sort !== 'rg') url.searchParams.set('sort', target.sort)
@@ -482,6 +496,7 @@ function hasExplicitListPreferenceParams(): boolean {
     'liquidazione',
     'liquidazione_giudice',
     'parcella',
+    'page',
     'page_size',
     'pageSize',
   ].some((name) => params.has(name)) || Array.from(params.keys()).some((name) => name.startsWith('f_'))
@@ -3260,6 +3275,7 @@ function FascicoliTable({ items, selected, onToggle, onToggleAll, archive = fals
     <label className="iu-fas-page-size">
       <span>Per pagina</span>
       <select value={pageSize || pagination?.pageSize || 5} onChange={(event) => onPageSizeChange(Number(event.target.value))}>
+        {pageSize && ![5, 10, 25, 50].includes(pageSize) ? <option value={pageSize}>{pageSize}</option> : null}
         <option value={5}>5</option>
         <option value={10}>10</option>
         <option value={25}>25</option>
@@ -3599,6 +3615,9 @@ function FascicoliListPage() {
     return value in sortLabels ? value as SortKey : ''
   })
   const [court, setCourt] = useState(() => initialUrlParam('court'))
+  const [identity, setIdentity] = useState(() => ({
+    client: initialUrlParam('client'), rg: initialUrlParam('rg'),
+  }))
   const [debouncedCourt, setDebouncedCourt] = useState(() => initialUrlParam('court'))
   const [fieldFilters, setFieldFilters] = useState<FascicoliFieldFilters>(initialFieldFilters)
   const [debouncedFieldFilters, setDebouncedFieldFilters] = useState<FascicoliFieldFilters>(initialFieldFilters)
@@ -3617,12 +3636,14 @@ function FascicoliListPage() {
   const [cuFilter, setCuFilter] = useState<FascicoloPaymentFilter>(() => initialPaymentFilter('cu'))
   const [liquidazioneFilter, setLiquidazioneFilter] = useState<FascicoloPaymentFilter>(() => initialPaymentFilter('liquidazione'))
   const [parcellaFilter, setParcellaFilter] = useState<FascicoloPaymentFilter>(() => initialPaymentFilter('parcella'))
-  const [advancedOpen, setAdvancedOpen] = useState(false)
+  const [advancedOpen, setAdvancedOpen] = useState(() => Boolean(identity.client || identity.rg || communicationsOnly || alertsOnly || paymentsOnly || missingRgOnly || duplicatesOnly || cuFilter !== 'tutti' || liquidazioneFilter !== 'tutti' || parcellaFilter !== 'tutti'))
   const [selected, setSelected] = useState<Set<string>>(new Set())
   const [toast, setToast] = useState<{ tone: 'success' | 'warning' | 'danger'; message: string } | null>(null)
   const [bulkConfirmMessage, setBulkConfirmMessage] = useState('')
-  const [page, setPage] = useState(1)
-  const [pageSize, setPageSize] = useState(25)
+  const [page, setPage] = useState(() => initialListNumber(initialUrlParam('page'), 1, 100000))
+  const [pageSize, setPageSize] = useState(() => initialListNumber(
+    initialUrlParam('page_size', initialUrlParam('pageSize')), 25, 100,
+  ))
   const [pendingPage, setPendingPage] = useState<number | null>(null)
   const pageCacheRef = useRef<Map<string, FascicoliPageData>>(new Map())
   const pageCacheGenerationRef = useRef(0)
@@ -3639,6 +3660,7 @@ function FascicoliListPage() {
     page,
     pageSize,
     q: debouncedQuery,
+    ...identity,
     type,
     status,
     court: debouncedCourt,
@@ -3807,20 +3829,21 @@ function FascicoliListPage() {
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
-      setPage(1)
-      setDebouncedQuery(query.trim())
-      setDebouncedCourt(court.trim())
+      const nextQuery = query.trim()
+      const nextCourt = court.trim()
       const normalized = Object.fromEntries(
         Object.entries(fieldFilters).map(([key, value]) => [key, value.trim()]).filter(([, value]) => value),
       ) as FascicoliFieldFilters
-      setDebouncedFieldFilters(current =>
-        Object.keys(current).length === Object.keys(normalized).length
-        && Object.entries(current).every(([key, value]) => normalized[key as FascicoliFieldFilterKey] === value)
-          ? current : normalized,
-      )
+      const sameFields = Object.keys(debouncedFieldFilters).length === Object.keys(normalized).length
+        && Object.entries(debouncedFieldFilters).every(([key, value]) => normalized[key as FascicoliFieldFilterKey] === value)
+      if (nextQuery === debouncedQuery && nextCourt === debouncedCourt && sameFields) return
+      setPage(1)
+      setDebouncedQuery(nextQuery)
+      setDebouncedCourt(nextCourt)
+      if (!sameFields) setDebouncedFieldFilters(normalized)
     }, 350)
     return () => window.clearTimeout(timer)
-  }, [court, fieldFilters, query])
+  }, [court, fieldFilters, query, debouncedCourt, debouncedFieldFilters, debouncedQuery])
 
   useEffect(() => {
     if (!preferencesReady) return
@@ -3850,7 +3873,7 @@ function FascicoliListPage() {
     return () => { active = false }
     // listParams legge solo gli stati elencati sotto: la dipendenza esplicita evita refetch spurii.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [alertsOnly, communicationsOnly, cuFilter, debouncedCourt, debouncedFieldFilters, debouncedQuery, duplicatesOnly, groupBy, liquidazioneFilter, missingRgOnly, page, pageSize, parcellaFilter, paymentsOnly, preferencesReady, secondarySort, sort, status, type, view])
+  }, [alertsOnly, communicationsOnly, cuFilter, debouncedCourt, debouncedFieldFilters, debouncedQuery, duplicatesOnly, groupBy, identity, liquidazioneFilter, missingRgOnly, page, pageSize, parcellaFilter, paymentsOnly, preferencesReady, secondarySort, sort, status, type, view])
 
   useEffect(() => {
     if (!preferencesReady) return
@@ -3891,12 +3914,12 @@ function FascicoliListPage() {
 
   useEffect(() => {
     if (!preferencesReady) return
-    syncListContextInUrl({ view, status, sort, alertsOnly, communicationsOnly, paymentsOnly, missingRgOnly, duplicatesOnly, cu: cuFilter, liquidazione: liquidazioneFilter, parcella: parcellaFilter, hash: window.location.hash }, { q: query, type, court, fieldFilters })
-  }, [preferencesReady, view, status, sort, alertsOnly, communicationsOnly, paymentsOnly, missingRgOnly, duplicatesOnly, cuFilter, liquidazioneFilter, parcellaFilter, query, type, court, fieldFilters])
+    syncListContextInUrl({ page, pageSize, view, status, sort, alertsOnly, communicationsOnly, paymentsOnly, missingRgOnly, duplicatesOnly, cu: cuFilter, liquidazione: liquidazioneFilter, parcella: parcellaFilter, hash: window.location.hash }, { q: query, type, court, fieldFilters })
+  }, [preferencesReady, page, pageSize, view, status, sort, alertsOnly, communicationsOnly, paymentsOnly, missingRgOnly, duplicatesOnly, cuFilter, liquidazioneFilter, parcellaFilter, query, type, court, fieldFilters])
 
   const visible = data.items
   const economicFiltersActive = cuFilter !== 'tutti' || liquidazioneFilter !== 'tutti' || parcellaFilter !== 'tutti'
-  const filtersActive = Boolean(query.trim() || type !== 'tutti' || status !== 'tutti' || court.trim() || Object.values(fieldFilters).some((value) => value.trim()) || alertsOnly || communicationsOnly || paymentsOnly || missingRgOnly || duplicatesOnly || economicFiltersActive)
+  const filtersActive = Boolean(query.trim() || identity.client || identity.rg || type !== 'tutti' || status !== 'tutti' || court.trim() || Object.values(fieldFilters).some((value) => value.trim()) || alertsOnly || communicationsOnly || paymentsOnly || missingRgOnly || duplicatesOnly || economicFiltersActive)
   const updateType = (value: FascicoloTipo) => { setPage(1); setType(value) }
   const updateStatus = (value: FascicoloStato) => { setPage(1); setStatus(value) }
   const updateSort = (value: SortKey) => { setPage(1); setSort(value) }
@@ -3904,7 +3927,16 @@ function FascicoliListPage() {
     setPage(1)
     setFieldFilters((current) => ({ ...current, [key]: value }))
   }
-  const resetPracticeFieldFilters = () => { setPage(1); setFieldFilters(emptyPracticeFieldFilters); setCourt('') }
+  const resetPracticeFieldFilters = () => {
+    setPage(1)
+    setFieldFilters(emptyPracticeFieldFilters)
+    setCourt('')
+    setIdentity({ client: '', rg: '' })
+    const url = new URL(window.location.href)
+    url.searchParams.delete('client')
+    url.searchParams.delete('rg')
+    window.history.replaceState(window.history.state, '', url.href)
+  }
   const updateAlertsOnly = (value: boolean) => { setPage(1); setAlertsOnly(value) }
   const updatePaymentsOnly = (value: boolean) => { setPage(1); setPaymentsOnly(value) }
   const updateCuFilter = (value: FascicoloPaymentFilter) => { setPage(1); setCuFilter(value) }
@@ -3960,7 +3992,7 @@ function FascicoliListPage() {
   const applyStatContext = (target: ListContextTarget) => (event: MouseEvent<HTMLAnchorElement>) => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return
     event.preventDefault()
-    const next: Required<Omit<ListContextTarget, 'hash'>> & { hash?: string } = {
+    const next: Required<Omit<ListContextTarget, 'hash' | 'page' | 'pageSize'>> & { hash?: string } = {
       view: target.view || 'operativa',
       status: target.status || 'tutti',
       sort: target.sort || 'rg',
@@ -3995,6 +4027,8 @@ function FascicoliListPage() {
 
   const selectedVisible = visible.filter((item) => selected.has(item.id)).length
   const selectedItems = visible.filter((item) => selected.has(item.id))
+  const exportFilters = listParams({ q: query.trim(), court: court.trim(), fieldFilters })
+  const exportDisabled = loading || Boolean(listLoadError)
   const toggle = (id: string) => setSelected((current) => { const next = new Set(current); next.has(id) ? next.delete(id) : next.add(id); return next })
   const toggleAll = () => setSelected((current) => {
     const allSelected = visible.length > 0 && visible.every((item) => current.has(item.id))
@@ -4112,7 +4146,9 @@ function FascicoliListPage() {
             <p>Fascicoli dello studio: scadenze, documenti, clienti e prossime azioni.</p>
           </div>
           <div className="iu-fas-hero__actions">
-            <Button href="/fascicoli/esporta"><Download size={15}/> Esporta</Button>
+            <Button href={hrefExportFascicoli('csv', exportFilters)} disabled={exportDisabled}><Download size={15}/> Esporta CSV</Button>
+            <Button href={hrefExportFascicoli('pdf', exportFilters)} disabled={exportDisabled}><Download size={15}/> Esporta PDF</Button>
+            <Button href="/fascicoli/esporta">Opzioni di esportazione</Button>
             <Button href="/fascicoli/archivio"><Archive size={15}/> Archivio</Button>
             <Button variant="primary" href="/fascicoli/nuovo"><FolderPlus size={16}/> Nuovo fascicolo</Button>
           </div>
@@ -4189,6 +4225,9 @@ function FascicoliListPage() {
           <label className="iu-fas-check"><input type="checkbox" checked={communicationsOnly} onChange={(event) => { setPage(1); setCommunicationsOnly(event.target.checked) }}/><span>Solo fascicoli con comunicazioni non lette</span></label>
           <label className="iu-fas-check"><input type="checkbox" checked={alertsOnly} onChange={(event) => updateAlertsOnly(event.target.checked)}/><span>Solo fascicoli con alert o comunicazioni</span></label>
           <label className="iu-fas-check"><input type="checkbox" checked={paymentsOnly} onChange={(event) => updatePaymentsOnly(event.target.checked)}/><span>Solo controllo economico da completare</span></label>
+          {(identity.client || identity.rg) && <span aria-label="Filtri cliente e RG">
+            {[identity.client, identity.rg && `RG ${identity.rg}`].filter(Boolean).join(' · ')}
+          </span>}
           <button type="button" className="iu-fas-reset-filters" onClick={resetPracticeFieldFilters}><RotateCcw size={15}/> Azzera ricerca dettagliata</button>
         </div>
         <div className="iu-fas-economic-filters" role="group" aria-label="Filtri per voce economica">
@@ -4213,7 +4252,7 @@ function FascicoliListPage() {
           {selectedVisible ? (
             <div className="iu-fas-bulkbar">
               <strong>{selectedVisible} fascicoli selezionati</strong>
-              <a href="/fascicoli/esporta"><Download size={14}/> Esporta selezione</a>
+              <Button href={hrefExportFascicoli('csv', exportFilters, selectedItems.map(item => item.id))} disabled={exportDisabled || !selectedItems.length}><Download size={14}/> Esporta selezione</Button>
               <button className="is-danger" type="button" onClick={requestBulkDelete}><Trash2 size={14}/> Elimina selezionati</button>
               <button type="button" onClick={() => setSelected(new Set())}>Annulla</button>
             </div>
@@ -4270,37 +4309,53 @@ function ArchivePage() {
   const [loading, setLoading] = useState(true)
   const [foregroundLoading, setForegroundLoading] = useState(true)
   useBusyActivity(foregroundLoading, 'Caricamento dell’archivio fascicoli…')
-  const [query, setQuery] = useState('')
-  const [filter, setFilter] = useState<'tutti' | 'zip' | 'esiti'>('tutti')
+  const [query, setQuery] = useState(() => initialUrlParam('q'))
+  const [identity, setIdentity] = useState(() => ({
+    client: initialUrlParam('client'), court: initialUrlParam('court'), rg: initialUrlParam('rg'),
+  }))
+  const archiveParams = useMemo(() => new URLSearchParams(Object.entries({ q: query.trim(), ...identity })
+    .filter(([, value]) => value)), [query, identity])
+  const [filter, setFilter] = useState<'tutti' | 'zip' | 'esiti'>(() => {
+    const value = initialUrlParam('filtro_archivio')
+    return value === 'zip' || value === 'esiti' ? value : 'tutti'
+  })
+  const exportParams = new URLSearchParams(archiveParams)
+  exportParams.set('stato', 'ARCHIVIATO')
+  exportParams.set('archivio_filtrato', '1')
+  if (filter !== 'tutti') exportParams.set('filtro_archivio', filter)
   const [error, setError] = useState('')
-  const refreshFlight = useRef<Promise<boolean> | null>(null)
+  const requestId = useRef(0)
   const mounted = useRef(false)
   const [selected, setSelected] = useState<Set<string>>(new Set())
   const [toast, setToast] = useState<{ tone: 'success' | 'danger'; message: string } | null>(null)
   const refreshArchive = useCallback((silent = false) => {
-    if (refreshFlight.current) return refreshFlight.current
+    const request = ++requestId.current
     setForegroundLoading(!silent)
     setLoading(true)
     setError('')
-    const flight = getFascicoliArchive().then((payload) => {
-      if (!mounted.current) return false
+    return getFascicoliArchive(archiveParams).then((payload) => {
+      if (!mounted.current || request !== requestId.current) return false
       setData(payload)
       const available = new Set(payload.items.map(item => item.id))
       setSelected(current => new Set([...current].filter(id => available.has(id))))
       return true
     }).catch((reason: unknown) => {
-      if (mounted.current) setError(reason instanceof Error ? reason.message : 'Impossibile caricare l’archivio. Riprova.')
+      if (mounted.current && request === requestId.current) setError(reason instanceof Error ? reason.message : 'Impossibile caricare l’archivio. Riprova.')
       return false
     }).finally(() => {
-      refreshFlight.current = null
-      if (mounted.current) { setLoading(false); setForegroundLoading(false) }
+      if (mounted.current && request === requestId.current) { setLoading(false); setForegroundLoading(false) }
     })
-    refreshFlight.current = flight
-    return flight
+  }, [archiveParams])
+  useEffect(() => {
+    mounted.current = true
+    return () => { mounted.current = false; requestId.current += 1 }
   }, [])
-  useEffect(() => { mounted.current = true; void refreshArchive(); return () => { mounted.current = false } }, [refreshArchive])
+  useEffect(() => {
+    const timer = window.setTimeout(() => { void refreshArchive() }, 200)
+    return () => { window.clearTimeout(timer); requestId.current += 1 }
+  }, [refreshArchive])
   useOperationalRefresh(['fascicoli'], () => refreshArchive(true))
-  const visible = useMemo(() => data.items.filter(item => isInsideQuery(item, query) && (filter === 'tutti' || (filter === 'zip' ? item.archive?.zipAvailable : item.archive?.outcome))), [data.items, query, filter])
+  const visible = useMemo(() => data.items.filter(item => filter === 'tutti' || (filter === 'zip' ? item.archive?.zipAvailable : item.archive?.outcome)), [data.items, filter])
   const toggle = (id: string) => setSelected((current) => { const next = new Set(current); next.has(id) ? next.delete(id) : next.add(id); return next })
   const toggleAll = () => setSelected(current => {
     const next = new Set(current)
@@ -4318,7 +4373,7 @@ function ArchivePage() {
     <main className="iu-content iu-fascicoli-page">
       <section className="iu-fas-hero iu-fas-hero--archive">
         <div><span className="iu-fas-eyebrow"><Archive size={16}/> Archivio</span><h1>Archivio Fascicoli</h1><p>Procedimenti definiti, archiviati, ZIP e possibilità di ripristino.</p></div>
-        <div className="iu-fas-hero__actions"><Button href="/fascicoli"><FolderOpen size={15}/> Fascicoli attivi</Button><Button href="/fascicoli/esporta"><Download size={15}/> Esporta</Button></div>
+        <div className="iu-fas-hero__actions"><Button href="/fascicoli"><FolderOpen size={15}/> Fascicoli attivi</Button><Button href={`/fascicoli/export.csv?${exportParams}`} disabled={loading || Boolean(error)}><Download size={15}/> Esporta CSV</Button><Button href={`/fascicoli/export.pdf?${exportParams}`} disabled={loading || Boolean(error)}><Download size={15}/> Esporta PDF</Button><Button href="/fascicoli/esporta">Opzioni di esportazione</Button></div>
       </section>
       <section className="iu-fas-stats" aria-label="Filtri archivio">
         {([
@@ -4327,7 +4382,10 @@ function ArchivePage() {
           { key: 'esiti', label: 'Esiti', value: data.items.filter(item => item.archive?.outcome).length, note: 'Con esito finale', icon: <BadgeCheck size={19}/> },
         ] as const).map(card => <button type="button" key={card.key} className={`iu-fas-stat iu-fas-stat--primary${filter === card.key ? ' is-active' : ''}`} aria-pressed={filter === card.key} onClick={() => setFilter(card.key)}><div>{card.icon}</div><span>{card.label}</span><strong>{card.value}</strong><small>{card.note}</small></button>)}
       </section>
-      <section className="iu-fas-toolbar iu-fas-archive-toolbar"><label className="iu-fas-search"><Search size={17}/><input aria-label="Cerca nell’archivio" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Cerca per numero, titolo, cliente..."/></label><button type="button" className="iu-button iu-button--secondary" onClick={() => { setQuery(''); setFilter('tutti') }}>Azzera filtri</button><button type="button" className="iu-button iu-button--secondary" disabled={loading} onClick={() => { void refreshArchive() }}><RefreshCw size={15}/>{loading ? 'Aggiornamento…' : 'Aggiorna'}</button></section>
+      <section className="iu-fas-toolbar iu-fas-archive-toolbar"><label className="iu-fas-search"><Search size={17}/><input aria-label="Cerca nell’archivio" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Cerca per numero, titolo, cliente..."/></label><button type="button" className="iu-button iu-button--secondary" onClick={() => { setQuery(''); setFilter('tutti'); setIdentity({ client: '', court: '', rg: '' }); window.history.replaceState(window.history.state, '', window.location.pathname) }}>Azzera filtri</button><button type="button" className="iu-button iu-button--secondary" disabled={loading} onClick={() => { void refreshArchive() }}><RefreshCw size={15}/>{loading ? 'Aggiornamento…' : 'Aggiorna'}</button></section>
+      {(identity.client || identity.court || identity.rg) && <p aria-label="Filtri archivio attivi">
+        {[identity.client, identity.court, identity.rg && `RG ${identity.rg}`].filter(Boolean).join(' · ')}
+      </p>}
       <section className="iu-fas-status-line" aria-live="polite"><span className={!loading && !error ? 'is-ok' : ''}>{loading ? 'Caricamento archivio…' : error ? 'Archivio non aggiornato' : `${visible.length} di ${data.items.length} fascicoli · ${selected.size} ${selected.size === 1 ? 'selezionato' : 'selezionati'}`}</span><small><RotateCcw size={14}/> Le operazioni sull’archivio sono registrate nel registro attività.</small>{selected.size ? <button type="button" className="iu-button iu-button--secondary" onClick={() => setSelected(new Set())}>Annulla selezione</button> : null}</section>
       {error ? <section className="iu-fas-toast iu-fas-toast--danger" role="alert"><span>{error}</span><button type="button" className="iu-button iu-button--secondary" disabled={loading} onClick={() => { void refreshArchive() }}>Riprova</button></section> : null}
       {toast ? <section className={`iu-fas-toast iu-fas-toast--${toast.tone}`}><span>{toast.message}</span><button type="button" onClick={() => setToast(null)}>Chiudi</button></section> : null}
@@ -5006,6 +5064,15 @@ function FascicoloFormPage({ mode, id }:{mode:'new'|'edit'; id?:string}) {
   useBusyActivity(loading, 'Caricamento del fascicolo…')
   const [fascicoloVeloce, setFascicoloVeloce] = useState(false)
   const [tipoScelto, setTipoScelto] = useState(() => (mode === 'new' && typeof window !== 'undefined' ? (new URLSearchParams(window.location.search).get('tipo') || '').toUpperCase() : ''))
+  const [bozzaNoteLex] = useState(() => {
+    const hash = window.location.hash
+    return new URLSearchParams(hash.startsWith('#lex-note?') ? hash.slice('#lex-note?'.length) : '')
+  })
+  useEffect(() => {
+    if (window.location.hash.startsWith('#lex-note?')) {
+      window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search)
+    }
+  }, [])
   const [refreshKey, setRefreshKey] = useState(0)
   useEffect(() => {
     let active = true
@@ -5015,6 +5082,16 @@ function FascicoloFormPage({ mode, id }:{mode:'new'|'edit'; id?:string}) {
       .finally(() => { if (active) setLoading(false) })
     return () => { active = false }
   }, [id, mode, refreshKey])
+  const testoNoteLex = bozzaNoteLex.get('note')
+  const bozzaNoteCorrisponde = mode === 'edit' && id && getValue(data, 'id') === id && bozzaNoteLex.get('id') === id
+  const bozzaNoteValida = bozzaNoteCorrisponde && bozzaNoteLex.get('revisione') === getValue(data, 'editRevision')
+  const noteRegistrate = getValue(data, 'notes')
+  let noteIniziali = noteRegistrate
+  if (bozzaNoteValida && testoNoteLex && Array.from(testoNoteLex).length <= 500) {
+    noteIniziali = bozzaNoteLex.get('operazione') === 'aggiungi' && noteRegistrate
+      ? noteRegistrate + (noteRegistrate.endsWith('\n') ? '' : '\n') + testoNoteLex
+      : testoNoteLex
+  }
   const labels = NUOVO_FASCICOLO_LABELS
   // Nel penale la «controparte» non c'è: il procedimento si identifica con ufficio e registro del PDP.
   const tipoPenale = (tipoScelto || getValue(data, 'typeRaw') || getValue(data, 'type')).toUpperCase() === 'PENALE'
@@ -5145,7 +5222,8 @@ function FascicoloFormPage({ mode, id }:{mode:'new'|'edit'; id?:string}) {
               <Field label="Collegamento cartella esterna" name="link_cartella_esterna" defaultValue={getValue(data, 'externalFolderLink')} placeholder="Percorso o collegamento"/>
               <Field label="Campo personalizzato 1" name="testo_personalizzabile_1" defaultValue={getValue(data, 'customText1')}/>
               <Field label="Campo personalizzato 2" name="testo_personalizzabile_2" defaultValue={getValue(data, 'customText2')}/>
-              <TextAreaField label={labels.fields.annotazioni} name="note" defaultValue={getValue(data, 'notes')} rows={4}/>
+              {bozzaNoteCorrisponde && !bozzaNoteValida ? <p role="status">Il fascicolo è cambiato dopo la proposta di Lex. Verifica le note attuali.</p> : null}
+              <TextAreaField label={labels.fields.annotazioni} name="note" defaultValue={noteIniziali} rows={4}/>
             </div>
           </CollapsibleFormPanel>
           {mode === 'new' ? <FascicoloVeloceUploadSections enabled={fascicoloVeloce}/> : null}
@@ -5693,7 +5771,15 @@ function initialDetailIncludesFromHash(): FascicoloDetailSection[] {
 
 function currentDetailHashSectionId(): string {
   if (typeof window === 'undefined') return ''
-  return decodeURIComponent(window.location.hash.replace(/^#/, ''))
+  const hash = window.location.hash
+  if (hash.startsWith('#attivita?')) return 'attivita'
+  if (hash.startsWith('#gestione?')) return 'gestione'
+  if (hash.startsWith('#soggetti?')) return 'soggetti'
+  if (hash.startsWith('#ctu?')) return 'ctu'
+  if (hash.startsWith('#mediazione?')) return 'mediazione'
+  if (hash.startsWith('#penale-pdp?')) return 'penale-pdp'
+  if (hash.startsWith('#sezione-deposito?')) return 'sezione-deposito'
+  return decodeURIComponent(hash.replace(/^#/, ''))
 }
 
 function lazySectionForDetailHash(sectionId: string): FascicoloDetailSection | undefined {
@@ -8308,10 +8394,14 @@ function DepositStateSummary({ dep }:{dep:FascicoloDeposit}) {
 
 function DocumentUploadWorkspace({
   data,
+  documentoOcr,
+  acquisizioneAperta,
   onDone,
   onError,
 }: {
   data: FascicoloDetailData
+  documentoOcr?: string
+  acquisizioneAperta?: boolean
   onDone: (message?: string) => void
   onError: (message: string) => void
 }) {
@@ -8351,8 +8441,8 @@ function DocumentUploadWorkspace({
   return (
     <section className="iu-fas-doc-workspace" aria-label="Documenti e atti del fascicolo">
       <Suspense fallback={null}>
-        <DocumentCapture key={data.fascicolo.id} fascicoloId={data.fascicolo.id} reference={data.fascicolo.ref} onSaved={onDone}/>
-        <FascicoloOcr key={`ocr-${data.fascicolo.id}`} fascicoloId={data.fascicolo.id} reference={data.fascicolo.ref} onSaved={onDone} onError={onError}/>
+        <DocumentCapture key={data.fascicolo.id} fascicoloId={data.fascicolo.id} reference={data.fascicolo.ref} apertoIniziale={acquisizioneAperta} onSaved={onDone}/>
+        <FascicoloOcr key={`ocr-${data.fascicolo.id}-${documentoOcr || ''}`} fascicoloId={data.fascicolo.id} reference={data.fascicolo.ref} documentoIniziale={documentoOcr} onSaved={onDone} onError={onError}/>
       </Suspense>
       <form className={`iu-fas-doc-upload${dragging ? ' is-dragging' : ''}`} onSubmit={submit} encType="multipart/form-data" {...dropHandlers}>
         <input type="hidden" name="classificazione_modalita" value={mode}/>
@@ -8516,7 +8606,7 @@ function DocumentRow({ doc, onPreview, onDone, onError, hideCatalogSummary = fal
         {doc.actions.download ? <DocumentDownloadAction downloadUrl={doc.actions.download} name={doc.name} onDone={onDone} onError={onError}/> : null}
         {doc.actions.edit ? <a className="iu-fas-doc-action" href={doc.actions.edit} title="Apri l’editor del documento" aria-label={`Modifica documento ${doc.name}`}><PencilLine size={15}/><span>Modifica</span></a> : null}
         {doc.actions.sign ? <a className="iu-fas-doc-action" href={doc.actions.sign} title="Apri la firma digitale del documento"><ShieldCheck size={15}/><span>Firma</span></a> : null}
-        {doc.actions.attest ? <AttestazioneConformitaAzione action={doc.actions.attest} documento={doc.name} onDone={onDone} onError={onError}/> : null}
+        {doc.actions.attest ? <AttestazioneConformitaAzione action={doc.actions.attest} documento={doc.name} documentoId={doc.id} onDone={onDone} onError={onError}/> : null}
         {doc.actions.pdfa ? <PostAction action={doc.actions.pdfa} tone="secondary" confirm="Convertire il documento in PDF/A-2B?" confirmTitle="Conversione PDF/A" onDone={onDone} onError={onError} title="Converti in PDF/A-2B"><FileCheck2 size={14}/><span>PDF/A</span></PostAction> : null}
         {/* Deposito e notifica di questo solo documento: si apre direttamente la pagina, con il documento già scelto. */}
         {documentoUtilizzabile && depositoHref ? <a className="iu-fas-doc-action" href={documentoSingoloHref(depositoHref, doc.id, true)} title="Prepara il deposito telematico con questo documento come atto principale" aria-label={`Deposita ${doc.name}`}><Send size={15}/><span>Deposito</span></a> : null}
@@ -9173,7 +9263,9 @@ function SignaturePage({ id, documentId }:{id:string; documentId:string}) {
 
   const encodedId = encodeURIComponent(id)
   const encodedDocId = encodeURIComponent(documentId)
-  const firmaUrl = `/fascicoli/${encodedId}/documenti/${encodedDocId}/firma`
+  const improntaAttesa = new URLSearchParams(window.location.search).get('impronta')
+  const parametriFirma = improntaAttesa ? `?impronta=${encodeURIComponent(improntaAttesa)}` : ''
+  const firmaUrl = `/fascicoli/${encodedId}/documenti/${encodedDocId}/firma${parametriFirma}`
   const infoUrl = `/api/fascicoli/${encodedId}/documenti/${encodedDocId}/info-firma`
   const detailUrl = `/fascicoli/${encodedId}#documenti`
   const doc = data.documents.find((item) => item.id === documentId)
@@ -9213,6 +9305,12 @@ function SignaturePage({ id, documentId }:{id:string; documentId:string}) {
       : localSigner?.messaggio || localSigner?.error || 'Usa Riallinea automaticamente per avviare il Local Signer dal PC in uso.'
   const signatureCount = info?.firme?.length || 0
   const alreadySigned = Boolean(doc?.signed || signatureCount > 0)
+  useEffect(() => {
+    if (doc && window.location.hash === '#firma-esterna') {
+      document.getElementById('firma-esterna')?.scrollIntoView()
+    }
+  }, [doc])
+
   const setVisibleSignatureChoice = (mode: VisibleSignatureMode) => {
     const normalized = normalizeVisibleSignatureMode(mode)
     setVisibleSignatureMode(normalized)
@@ -9545,6 +9643,7 @@ function SignaturePage({ id, documentId }:{id:string; documentId:string}) {
           </Panel>
         ) : null}
 
+        <div id="firma-esterna">
         <Panel title="Firma esterna" subtitle="ArubaSign, Dike o altro software di firma" icon={<UploadCloud size={17}/>}>
           <JsonPostForm className="iu-fas-signature-form" action={firmaUrl} encType="multipart/form-data">
             <p>Scarica il documento, firmalo con il software di firma e carica qui il file firmato.</p>
@@ -9569,6 +9668,8 @@ function SignaturePage({ id, documentId }:{id:string; documentId:string}) {
             <button className="iu-fas-submit" type="submit" disabled={alreadySigned && !confirmResign}><UploadCloud size={16}/> Carica file firmato</button>
           </JsonPostForm>
         </Panel>
+
+        </div>
 
         <Panel title="Verifica firma" subtitle="Esito letto dal documento salvato" icon={<FileCheck2 size={17}/>} count={info?.firme?.length || 0}>
           <div className="iu-fas-signature-box">
@@ -9960,7 +10061,88 @@ function AuditTrailSection({ audit, bundleHref, onOpen, onOpenDocuments, onPrevi
   )
 }
 
+function EsitoDepositoLex({ fascicoloId, onSaved }: { fascicoloId: string; onSaved: () => void }) {
+  const [bozza] = useState(() => {
+    const marker = '#sezione-deposito?'
+    const hash = window.location.hash
+    return new URLSearchParams(hash.startsWith(marker) ? hash.slice(marker.length) : '')
+  })
+  const [salvato, setSalvato] = useState(false)
+  if (bozza.get('esito_deposito') !== '1') return null
+  const deposito = bozza.get('deposito')
+  const base = '/fascicoli/' + encodeURIComponent(fascicoloId) + '/depositi/'
+  const action = base + (deposito ? encodeURIComponent(deposito) + '/modifica' : 'aggiungi')
+  return (
+    <DetailSection id="esito-deposito-manuale" title={deposito ? 'Rettifica esito di deposito' : 'Registra esito di deposito'} icon={<FileCheck2 size={17}/>} defaultOpen>
+      {salvato ? <p role="status">{deposito ? 'Esito deposito aggiornato.' : 'Esito deposito registrato nel fascicolo.'}</p> : (
+        <JsonPostForm className="iu-fas-side-form" action={action}
+          onDone={() => {
+            setSalvato(true)
+            window.history.replaceState(window.history.state, '', '#sezione-deposito')
+            onSaved()
+          }}>
+          <input type="hidden" name="risposta_json" value="1"/>
+          {deposito ? <>
+            <input type="hidden" name="revision" value={bozza.get('revision') || ''}/>
+            <p>Deposito {deposito} · {bozza.get('tipo_atto')} · Stato registrato {bozza.get('stato_precedente')}</p>
+          </> : <Field label="Tipo di atto" name="tipo_atto" defaultValue={bozza.get('tipo_atto') || ''} required/>}
+          <Field label="Stato del deposito" name="stato" defaultValue={bozza.get('stato') || ''} required/>
+          {deposito ? null : <Field label="PEC destinatario" name="pec_destinatario" type="email"/>}
+          <label><span>Note</span><textarea name="note" maxLength={500} defaultValue={bozza.get('note') || ''}/></label>
+          <button type="submit"><CheckCircle2 size={15}/> {deposito ? 'Conferma rettifica' : 'Registra esito'}</button>
+        </JsonPostForm>
+      )}
+    </DetailSection>
+  )
+}
+
 function DetailPage({ id }:{id:string}) {
+  const [bozzaAttivita] = useState(() => {
+    const hash = window.location.hash
+    return new URLSearchParams(hash.startsWith('#attivita?') ? hash.slice('#attivita?'.length) : '')
+  })
+  useEffect(() => {
+    if (window.location.hash.startsWith('#attivita?')) {
+      window.history.replaceState(window.history.state, '', '#attivita')
+    }
+  }, [])
+  const [bozzaGestione] = useState(() => {
+    const hash = window.location.hash
+    return new URLSearchParams(hash.startsWith('#gestione?') ? hash.slice('#gestione?'.length) : '')
+  })
+  useEffect(() => {
+    if (window.location.hash.startsWith('#gestione?')) {
+      window.history.replaceState(window.history.state, '', '#gestione')
+    }
+  }, [])
+  const [bozzaParte] = useState(() => {
+    const hash = window.location.hash
+    return new URLSearchParams(hash.startsWith('#soggetti?') ? hash.slice('#soggetti?'.length) : '')
+  })
+  useEffect(() => {
+    if (window.location.hash.startsWith('#soggetti?')) {
+      window.history.replaceState(window.history.state, '', '#soggetti')
+    }
+  }, [])
+  const [bozzaCtu] = useState(() => {
+    const hash = window.location.hash
+    return hash.startsWith('#ctu?') ? hash.slice('#ctu?'.length) : ''
+  })
+  useEffect(() => {
+    if (bozzaCtu && window.location.hash.startsWith('#ctu?')) {
+      window.history.replaceState(window.history.state, '', '#ctu')
+    }
+  }, [bozzaCtu])
+  const [mediazioneLex] = useState(() => {
+    const hash = window.location.hash
+    const dati = new URLSearchParams(hash.startsWith('#mediazione?') ? hash.slice('#mediazione?'.length) : '')
+    return dati.get('fascicolo') === id ? dati : null
+  })
+  useEffect(() => {
+    if (mediazioneLex && window.location.hash.startsWith('#mediazione?')) {
+      window.history.replaceState(window.history.state, '', '#mediazione')
+    }
+  }, [mediazioneLex])
   const [data, setData] = useState<FascicoloDetailData>(emptyFascicoloDetail)
   const [loading, setLoading] = useState(true)
   useBusyActivity(loading && Boolean(data.fascicolo.id), 'Caricamento del fascicolo…')
@@ -9982,9 +10164,18 @@ function DetailPage({ id }:{id:string}) {
   const [officeDocumentsOpenRequest, setOfficeDocumentsOpenRequest] = useState<OfficeDocumentsOpenRequest | null>(null)
   const [lazyStatus, setLazyStatus] = useState<Record<FascicoloDetailSection, LazySectionStatus>>(emptyLazySections)
   const [activeHashSection, setActiveHashSection] = useState(() => currentDetailHashSectionId())
+  const queryDocumenti = new URLSearchParams(window.location.search)
+  const documentoOcr = queryDocumenti.get('ocr_documento') || ''
+  const acquisizioneAperta = queryDocumenti.get('acquisizione') === '1'
   const [mediazioneVisited, setMediazioneVisited] = useState(() => currentDetailHashSectionId() === 'mediazione')
+  const [propostaAccessoPdp] = useState(() => {
+    const prefisso = '#penale-pdp?'
+    const hash = window.location.hash
+    return hash.startsWith(prefisso) ? hash.slice(prefisso.length) : ''
+  })
   const [penaleVisited, setPenaleVisited] = useState(() => currentDetailHashSectionId() === 'penale-pdp')
   const [patVisited, setPatVisited] = useState(() => currentDetailHashSectionId() === 'pat-formweb')
+  const [schedaPttIniziale] = useState(() => new URLSearchParams(window.location.search).get('scheda_ptt'))
   const [pttVisited, setPttVisited] = useState(() => currentDetailHashSectionId() === 'ptt-sigit')
   const [letturaOpen, setLetturaOpen] = useState(() => currentDetailHashSectionId() === 'lettura-fascicolo')
   const [collaboratoriOpen, setCollaboratoriOpen] = useState(() => currentDetailHashSectionId() === 'collaboratori-fascicolo')
@@ -10368,6 +10559,21 @@ function DetailPage({ id }:{id:string}) {
     })
     setToast({ tone: 'success', message: message || 'Controllo economico aggiornato.' })
   }, [id])
+  const parteDaRimuovere = bozzaParte.get('parte')
+  const propostaParte = bozzaParte.get('fascicolo') === f.id && bozzaParte.get('soggetto') && bozzaParte.get('ruolo')
+  const statoAttuale = statoSelezionabile(f.status)
+  const statoRichiesto = bozzaGestione.get('stato')
+  const bozzaGestioneValida = bozzaGestione.get('id') === f.id && bozzaGestione.get('stato_attuale') === statoAttuale
+  const propostaStato = bozzaGestioneValida && (
+    (statoRichiesto === 'SOSPESO' && ['APERTO', 'IN_CORSO'].includes(statoAttuale))
+    || (statoRichiesto === 'IN_CORSO' && statoAttuale === 'SOSPESO')
+  ) ? statoRichiesto : null
+  const esitoProposto = bozzaGestioneValida && statoAttuale !== 'ARCHIVIATO' ? bozzaGestione.get('esito_finale') : null
+  const propostaDefinizione = esitoProposto && esitoProposto.length <= 500 ? {
+    esito: esitoProposto,
+    motivo: (bozzaGestione.get('motivo') || '').slice(0, 500),
+    note: (bozzaGestione.get('note') || '').slice(0, 500),
+  } : null
   const mostraCtu = ctuMediazioneRichieste || presenzaCtuMediazione.ctu || activeHashSection === 'ctu'
   const mostraMediazione = ctuMediazioneRichieste || presenzaCtuMediazione.mediazione || activeHashSection === 'mediazione'
   const regiaLetta = lazyStatus.regia === 'loaded' && data.regia.page_state !== 'lazy_non_caricata'
@@ -10438,7 +10644,19 @@ function DetailPage({ id }:{id:string}) {
         <SezioneFascicolo id="sezione-pratica">
           <DetailSection id="profilo" title="Profilo fascicolo" icon={<BadgeCheck size={17}/>}><KvGrid items={data.profile}/><a className="iu-fas-inline-link" href={f.editHref}><Edit3 size={14}/> Modifica dati fascicolo</a><SourceSnapshotPanel fascicolo={f}/>{f.notes ? <div className="iu-fas-note"><strong>Note</strong><p>{f.notes}</p></div> : null}</DetailSection>
           <DetailSection id="cliente" title="Cliente" icon={<UserRound size={17}/>} count={data.client ? 1 : 0}>{data.client ? <><KvGrid items={[{ label: 'Nome', value: data.client.name, href: data.client.href }, { label: 'Codice fiscale', value: data.client.taxCode, mono: true }, { label: 'P. IVA', value: data.client.vat, mono: true }, { label: 'Email', value: data.client.email }, { label: 'PEC', value: data.client.pec }, { label: 'Telefono', value: data.client.phone }, { label: 'Indirizzo', value: data.client.address }]}/><a className="iu-fas-inline-link" href={data.client.href}><Edit3 size={14}/> Apri e modifica anagrafica cliente</a></> : <><p className="iu-empty">Cliente non collegato.</p><a className="iu-fas-inline-link" href={f.editHref}><Edit3 size={14}/> Collega un cliente al fascicolo</a></>}</DetailSection>
-          <DetailSection id="soggetti" title="Soggetti e parti" icon={<UsersRound size={17}/>} count={data.parties.length} defaultOpen={activeHashSection === 'soggetti'}><div className="iu-fas-party-list">{data.parties.map((party) => <a href={party.href} key={party.id}><strong>{party.name}</strong><span>{party.role || 'Soggetto'} · {party.taxCode || 'C.F. n.d.'}</span><small>{party.email || party.pec || party.phone}</small></a>)}{!data.parties.length && !partiLetteDaRegistrare(f.sourceSnapshot, data.parties).length ? <p className="iu-empty">Nessun soggetto collegato.</p> : null}</div><PartiLetteDalPortale nomi={partiLetteDaRegistrare(f.sourceSnapshot, data.parties)}/><a className="iu-fas-inline-link" href={`/soggetti/nuovo?id_fascicolo=${encodeURIComponent(f.id)}`}><Plus size={14}/> Nuovo soggetto</a></DetailSection>
+          <DetailSection id="soggetti" title="Soggetti e parti" icon={<UsersRound size={17}/>} count={data.parties.length} defaultOpen={activeHashSection === 'soggetti'}>
+            {propostaParte ? <JsonPostForm
+              action={`/fascicoli/${encodeURIComponent(f.id)}/parti/${parteDaRimuovere ? encodeURIComponent(parteDaRimuovere) + '/rimuovi' : 'aggiungi'}`}
+              redirectTo={`/fascicoli/${encodeURIComponent(f.id)}#soggetti`}
+            >
+              <p>{bozzaParte.get('nome')} · {bozzaParte.get('etichetta')}</p>
+              <input type="hidden" name="id_soggetto" value={bozzaParte.get('soggetto') || ''}/>
+              <input type="hidden" name="ruolo" value={bozzaParte.get('ruolo') || ''}/>
+              <input type="hidden" name="next_url" value={`/fascicoli/${encodeURIComponent(f.id)}#soggetti`}/>
+              {parteDaRimuovere ? <input type="hidden" name="expected_revision" value={bozzaParte.get('revisione') || ''}/> : null}
+              <button type="submit">{parteDaRimuovere ? 'Scollega soggetto' : 'Collega soggetto'}</button>
+            </JsonPostForm> : null}
+            <div className="iu-fas-party-list">{data.parties.map((party) => <a href={party.href} key={party.id}><strong>{party.name}</strong><span>{party.role || 'Soggetto'} · {party.taxCode || 'C.F. n.d.'}</span><small>{party.email || party.pec || party.phone}</small></a>)}{!data.parties.length && !partiLetteDaRegistrare(f.sourceSnapshot, data.parties).length ? <p className="iu-empty">Nessun soggetto collegato.</p> : null}</div><PartiLetteDalPortale nomi={partiLetteDaRegistrare(f.sourceSnapshot, data.parties)}/><a className="iu-fas-inline-link" href={`/soggetti/nuovo?id_fascicolo=${encodeURIComponent(f.id)}`}><Plus size={14}/> Nuovo soggetto</a></DetailSection>
           <DetailSection id="uffici-competenti" title="Uffici giudiziari per Comune" icon={<MapPin size={17}/>} defaultOpen={activeHashSection === 'uffici-competenti'}>
             <FascicoloUfficiCompetentiPanel fascicolo={f}/>
           </DetailSection>
@@ -10450,7 +10668,7 @@ function DetailPage({ id }:{id:string}) {
           </DetailSection>
           <DetailSection id="attivita" title="Cronologia della pratica" icon={<ListChecks size={17}/>} count={(data.quickCounts.attivita || 0) + data.history.length} defaultOpen={activeHashSection === 'attivita' || activeHashSection === 'avanzamento'} onOpen={() => loadLazySection('attivita')}>
             <p className="iu-fas-section-intro">Attività processuali e avanzamento della pratica in un solo elenco: prima le attività, poi i cambi di stato registrati.</p>
-            <JsonPostForm className="iu-fas-add-activity" action={data.actions.addActivity}><select name="tipo" defaultValue="ALTRO">{data.options.activityTypes.map((option) => <option value={option.value} key={option.value}>{option.label}</option>)}</select><CampoData name="data" required/><input name="titolo" placeholder="Titolo attività" required/><input name="luogo" placeholder="Luogo"/><select name="esito" defaultValue="IN_ATTESA">{data.options.activityResults.map((option) => <option value={option.value} key={option.value}>{option.label}</option>)}</select><input name="avvocato" placeholder="Avvocato"/><textarea name="descrizione" placeholder="Descrizione"/><button type="submit"><Plus size={15}/> Aggiungi</button></JsonPostForm>
+            <JsonPostForm className="iu-fas-add-activity" action={data.actions.addActivity}><select name="tipo" defaultValue={data.options.activityTypes.some((option) => option.value === bozzaAttivita.get('tipo')) ? bozzaAttivita.get('tipo') || 'ALTRO' : 'ALTRO'}>{data.options.activityTypes.map((option) => <option value={option.value} key={option.value}>{option.label}</option>)}</select><CampoData name="data" defaultValue={bozzaAttivita.get('data') || undefined} required/><input name="titolo" placeholder="Titolo attività" defaultValue={bozzaAttivita.get('titolo') || undefined} required/><input name="luogo" placeholder="Luogo"/><select name="esito" defaultValue="IN_ATTESA">{data.options.activityResults.map((option) => <option value={option.value} key={option.value}>{option.label}</option>)}</select><input name="avvocato" placeholder="Avvocato"/><textarea name="descrizione" placeholder="Descrizione" defaultValue={bozzaAttivita.get('descrizione') || undefined}/><button type="submit"><Plus size={15}/> Aggiungi</button></JsonPostForm>
             <div className="iu-fas-activity-list">{lazyStatus.attivita === 'loading' ? <p className="iu-empty">Caricamento attività...</p> : null}{data.activities.map((activity) => <ActivityRow activity={activity} key={activity.id} onPreview={setPreviewDoc}/>)}{lazyStatus.attivita === 'loaded' && !data.activities.length ? <p className="iu-empty">Nessuna attività processuale registrata.</p> : null}{lazyStatus.attivita === 'idle' ? <p className="iu-empty">Apri la sezione per caricare la timeline processuale.</p> : null}</div>
             <section className="iu-fas-cronologia-stati" aria-labelledby="cronologia-stati-titolo">
               <span id="avanzamento" className="iu-fas-anchor-alias" aria-hidden="true"/>
@@ -10460,11 +10678,18 @@ function DetailPage({ id }:{id:string}) {
           </DetailSection>
           {mostraMediazione ? (
             <DetailSection id="mediazione" title="Mediazione" icon={<Gavel size={17}/>} defaultOpen={activeHashSection === 'mediazione'} onOpen={() => setMediazioneVisited(true)}>
-              {mediazioneVisited ? <Suspense fallback={<LoadingState title="Caricamento mediazione" message="Preparazione della sezione richiesta in corso."/>}><MediazioneFascicolo key={f.id || id} id={f.id || id} preview={setPreviewDoc} onDocuments={refreshDocuments}/></Suspense> : null}
+              {mediazioneVisited ? <Suspense fallback={<LoadingState title="Caricamento mediazione" message="Preparazione della sezione richiesta in corso."/>}><MediazioneFascicolo key={f.id || id} id={f.id || id} preview={setPreviewDoc} onDocuments={refreshDocuments} procedimentoLex={mediazioneLex?.get('procedimento') || ''} nuovaLex={mediazioneLex?.get('nuova') === '1' ? mediazioneLex : null}
+                incontroLex={mediazioneLex?.get('data_ora') ? mediazioneLex : null}
+                documentoLex={mediazioneLex?.get('documento') ? mediazioneLex : null}
+                parteLex={mediazioneLex?.get('parte') === '1' ? mediazioneLex : null}
+                prorogaLex={mediazioneLex?.get('proroga') === '1' ? mediazioneLex : null}
+                esitoLex={mediazioneLex?.get('esito') === '1' ? mediazioneLex : null}
+                depositoLex={mediazioneLex?.get('deposito') === '1' ? mediazioneLex : null}
+                apriStorico={mediazioneLex?.get('storico') === '1'}/></Suspense> : null}
             </DetailSection>
           ) : null}
           {mostraCtu ? (
-            <DetailSection id="ctu" title="CTU e perizie" icon={<Gavel size={17}/>} defaultOpen={activeHashSection === 'ctu'} onToggle={setCtuVisible}><Suspense fallback={<LoadingState title="Caricamento incarichi CTU" message="Preparazione della sezione richiesta in corso."/>}><CtuSection key={f.id} fascicoloId={f.id} active={ctuVisible}/></Suspense></DetailSection>
+            <DetailSection id="ctu" title="CTU e perizie" icon={<Gavel size={17}/>} defaultOpen={activeHashSection === 'ctu'} onToggle={setCtuVisible}><Suspense fallback={<LoadingState title="Caricamento incarichi CTU" message="Preparazione della sezione richiesta in corso."/>}><CtuSection key={f.id} fascicoloId={f.id} active={ctuVisible} propostaLex={bozzaCtu}/></Suspense></DetailSection>
           ) : null}
           {!mostraCtu || !mostraMediazione ? (
             <div className="iu-fas-sezione__azioni">
@@ -10502,9 +10727,9 @@ function DetailPage({ id }:{id:string}) {
               onError={failDetail}
             />
             {/* Prima l'elenco dei documenti; caricamento, scanner e riconoscimento del testo si aprono su richiesta. */}
-            <details className="iu-fas-aggiungi-documenti" open={!data.quickCounts.documenti}>
+            <details className="iu-fas-aggiungi-documenti" open={acquisizioneAperta || Boolean(documentoOcr) || !data.quickCounts.documenti}>
               <summary><UploadCloud size={15}/> Aggiungi documenti, scanner e riconoscimento del testo</summary>
-              <DocumentUploadWorkspace data={data} onDone={refreshDocuments} onError={failDetail}/>
+              <DocumentUploadWorkspace data={data} documentoOcr={documentoOcr} acquisizioneAperta={acquisizioneAperta} onDone={refreshDocuments} onError={failDetail}/>
             </details>
             <nav className="iu-fas-toolbar iu-fas-azioni" aria-label="Cestino documenti del fascicolo">
               <Button href={`/documenti?scope=cestino&fascicolo=${encodeURIComponent(f.id || id)}`}><Trash2 size={15}/> Cestino del fascicolo</Button>
@@ -10602,6 +10827,7 @@ function DetailPage({ id }:{id:string}) {
           />
         </SezioneFascicolo>
         <SezioneFascicolo id="sezione-deposito" onOpen={() => loadLazySection('regia')} apriQuando={depositoSezione.apri} evidenza={depositoSezione.evidenza} avviso={depositoSezione.avviso}>
+          <EsitoDepositoLex key={f.id || id} fascicoloId={f.id || id} onSaved={refreshDetail}/>
           <RegiaOperativaSection
             data={data}
             onDone={refreshDetail}
@@ -10626,7 +10852,7 @@ function DetailPage({ id }:{id:string}) {
           ) : null}
           {f.type === 'penale' ? (
             <DetailSection id="penale-pdp" title="Deposito penale (PDP)" icon={<Send size={17}/>} defaultOpen={activeHashSection === 'penale-pdp'} onOpen={() => setPenaleVisited(true)}>
-              {penaleVisited ? <Suspense fallback={<LoadingState title="Caricamento deposito penale" message="Preparazione della sezione richiesta in corso."/>}><PenalePdpSezione key={f.id || id} fascicoloId={f.id || id} onDocumenti={() => refreshDocuments()}/></Suspense> : null}
+              {penaleVisited ? <Suspense fallback={<LoadingState title="Caricamento deposito penale" message="Preparazione della sezione richiesta in corso."/>}><PenalePdpSezione propostaAccesso={propostaAccessoPdp} key={f.id || id} fascicoloId={f.id || id} onDocumenti={() => refreshDocuments()}/></Suspense> : null}
             </DetailSection>
           ) : null}
           {f.type === 'amministrativo' ? (
@@ -10636,7 +10862,7 @@ function DetailPage({ id }:{id:string}) {
           ) : null}
           {f.type === 'tributario' ? (
             <DetailSection id="ptt-sigit" title="Deposito tributario (PTT)" icon={<Send size={17}/>} defaultOpen={activeHashSection === 'ptt-sigit'} onOpen={() => setPttVisited(true)}>
-              {pttVisited ? <Suspense fallback={<LoadingState title="Caricamento deposito tributario" message="Preparazione della sezione richiesta in corso."/>}><PttSezione key={f.id || id} fascicoloId={f.id || id} onDocumenti={() => refreshDocuments()}/></Suspense> : null}
+              {pttVisited ? <Suspense fallback={<LoadingState title="Caricamento deposito tributario" message="Preparazione della sezione richiesta in corso."/>}><PttSezione key={f.id || id} fascicoloId={f.id || id} schedaIniziale={schedaPttIniziale} onDocumenti={() => refreshDocuments()}/></Suspense> : null}
             </DetailSection>
           ) : null}
           <DetailSection id="telematico" title="Servizi telematici" icon={<Send size={17}/>} count={data.telematic.length}><RegistroSyncButton fascicoloId={f.id} lastSyncAt={f.lastSyncAt}/><RegistroCancelleriaPanel fascicoloId={f.id}/><RegistroRgSearch fascicoloId={f.id}/><div className="iu-fas-side-cards">{data.telematic.map((item) => <a href={item.href} key={item.label}><Badge tone={item.tone}>{item.label}</Badge><strong>{item.value}</strong><span>{item.note}</span></a>)}</div></DetailSection>
@@ -10650,8 +10876,8 @@ function DetailPage({ id }:{id:string}) {
           </DetailSection>
           <DetailSection id="conservazione" title="Conservazione a norma" icon={<Archive size={17}/>} defaultOpen={activeHashSection === 'conservazione'}><Suspense fallback={<p className="iu-empty">Caricamento…</p>}><ConservazionePanel fascicoloId={f.id}/></Suspense></DetailSection>
           <DetailSection id="gestione" title="Gestione fascicolo" icon={<Gauge size={17}/>} defaultOpen={activeHashSection === 'gestione'}>
-            <JsonPostForm className="iu-fas-side-form" action={data.actions.changeState}><label><span>Cambia stato</span><select name="stato" defaultValue={statoSelezionabile(f.status)}>{data.options.states.map((option) => <option value={option.value} key={option.value}>{option.label}</option>)}</select></label><input name="avvocato" placeholder="Avvocato"/><textarea name="note" placeholder="Note cambio stato"/><button type="submit"><RefreshCw size={15}/> Aggiorna stato</button></JsonPostForm>
-            <div className="iu-fas-action-stack"><JsonPostForm action={data.actions.define}><input name="esito_finale" placeholder="Esito finale"/><input name="motivo" placeholder="Motivo"/><input name="avvocato" placeholder="Avvocato"/><textarea name="note" placeholder="Note definizione"/><button type="submit"><CheckCircle2 size={15}/> Definisci</button></JsonPostForm><PostAction action={data.actions.archive} tone="primary" confirm="Archiviare il fascicolo?" confirmTitle="Archivia fascicolo"><Archive size={15}/> Archivia con ZIP</PostAction><PostAction action={data.actions.restore} tone="secondary" confirm="Ripristinare il fascicolo?" confirmTitle="Ripristina fascicolo"><RotateCcw size={15}/> Ripristina</PostAction>{exportPdfHref ? <a className="iu-fas-side-link" href={exportPdfHref}><FileDown size={15}/> PDF fascicolo</a> : <button className="iu-fas-side-link is-disabled" type="button" disabled title="PDF fascicolo non disponibile"><FileDown size={15}/> PDF fascicolo</button>}<PagoPaActionButton variant="side" onClick={openPagoPaModal}/>{data.actions.archiveZip ? <a className="iu-fas-side-link" href={data.actions.archiveZip}><FileArchive size={15}/> Scarica ZIP</a> : null}<PostAction action={data.actions.delete} tone="danger" confirm="Eliminare definitivamente il fascicolo?" confirmTitle="Elimina fascicolo" redirectTo="/fascicoli"><Trash2 size={15}/> Elimina</PostAction></div>
+            <JsonPostForm className="iu-fas-side-form" action={data.actions.changeState}><label><span>Cambia stato</span><select name="stato" key={f.id + (propostaStato || statoAttuale)} defaultValue={propostaStato || statoAttuale}>{data.options.states.map((option) => <option value={option.value} key={option.value}>{option.label}</option>)}</select></label><input name="avvocato" placeholder="Avvocato"/><textarea name="note" placeholder="Note cambio stato"/><button type="submit"><RefreshCw size={15}/> Aggiorna stato</button></JsonPostForm>
+            <div className="iu-fas-action-stack"><JsonPostForm action={data.actions.define} key={f.id + (propostaDefinizione?.esito || '')}><input name="esito_finale" placeholder="Esito finale" defaultValue={propostaDefinizione?.esito}/><input name="motivo" placeholder="Motivo" defaultValue={propostaDefinizione?.motivo}/><input name="avvocato" placeholder="Avvocato"/><textarea name="note" placeholder="Note definizione" defaultValue={propostaDefinizione?.note}/><button type="submit"><CheckCircle2 size={15}/> Definisci</button></JsonPostForm><PostAction action={data.actions.archive} tone="primary" confirm="Archiviare il fascicolo?" confirmTitle="Archivia fascicolo"><Archive size={15}/> Archivia con ZIP</PostAction><PostAction action={data.actions.restore} tone="secondary" confirm="Ripristinare il fascicolo?" confirmTitle="Ripristina fascicolo"><RotateCcw size={15}/> Ripristina</PostAction>{exportPdfHref ? <a className="iu-fas-side-link" href={exportPdfHref}><FileDown size={15}/> PDF fascicolo</a> : <button className="iu-fas-side-link is-disabled" type="button" disabled title="PDF fascicolo non disponibile"><FileDown size={15}/> PDF fascicolo</button>}<PagoPaActionButton variant="side" onClick={openPagoPaModal}/>{data.actions.archiveZip ? <a className="iu-fas-side-link" href={data.actions.archiveZip}><FileArchive size={15}/> Scarica ZIP</a> : null}<PostAction action={data.actions.delete} tone="danger" confirm="Eliminare definitivamente il fascicolo?" confirmTitle="Elimina fascicolo" redirectTo="/fascicoli"><Trash2 size={15}/> Elimina</PostAction></div>
           </DetailSection>
         </SezioneFascicolo>
         </div>

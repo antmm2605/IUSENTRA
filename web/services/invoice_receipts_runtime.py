@@ -7,6 +7,9 @@ import json
 from flask import current_app, g
 
 
+RECEIPT_METHOD_LABELS = {'banca': 'Conto corrente', 'cassa': 'Contanti', 'pos': 'POS', 'altro': 'Altro'}
+
+
 def current_invoice_receipts(*, readonly=False):
     from web.helpers import _cfg
     from web.services.prima_nota_runtime import open_prima_nota_repository, get_existing_prima_nota_database

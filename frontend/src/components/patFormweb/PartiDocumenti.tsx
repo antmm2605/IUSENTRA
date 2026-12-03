@@ -11,10 +11,43 @@ const RUOLI_DOC = [['atto', 'Atto (ricorso/atto)'], ['procura', 'Procura alle li
 const nomeParte = (p: ParteFormweb) => p.denominazione || [p.cognome, p.nome].filter(Boolean).join(' ') || 'Parte senza nome'
 
 /** Le parti con il ruolo del Formweb e il foglio Excel ufficiale per «Carica Excel». */
-export function PartiPat({ fascicoloId, parti, onRuolo }: { fascicoloId: string; parti: ParteFormweb[]; onRuolo: (id: string, ruolo: string) => Promise<void> }) {
+export function PartiPat({ fascicoloId, parti, onRuolo }: { fascicoloId: string; parti: ParteFormweb[]; onRuolo: (id: string, ruolo: string, revision?: string) => Promise<void> }) {
+  const [proposta] = useState(() => new URLSearchParams(window.location.search))
+  const [invio, setInvio] = useState(false)
+  const [salvato, setSalvato] = useState(false)
+  const [esito, setEsito] = useState('')
+  const id = proposta.get('lex_parte')
+  const ruolo = proposta.get('lex_ruolo') || ''
+  const revision = proposta.get('lex_revisione') || ''
+  const etichetta = RUOLI_PARTE.find(([valore]) => valore === ruolo)?.[1]
+  const parte = parti.find(voce => voce.id === id)
+
+  async function conferma(soggetto: string) {
+    setInvio(true)
+    setEsito('')
+    try {
+      await onRuolo(soggetto, ruolo, revision)
+      setSalvato(true)
+      setEsito('Ruolo Formweb registrato.')
+    } catch (errore) {
+      setEsito(errore instanceof Error ? errore.message : 'Ruolo Formweb non registrato.')
+    } finally {
+      setInvio(false)
+    }
+  }
+
   const conta = (r: string) => parti.filter((p) => p.ruolo === r).length
   return (
     <div className="iu-pat-parti">
+      {id && etichetta && /^[a-f0-9]{64}$/.test(revision) ? (
+        <section className="iu-pat-esito" aria-label="Ruolo Formweb proposto">
+          {parte ? <>
+            <p><strong>{nomeParte(parte)}</strong> · Ruolo attuale {parte.ruolo} · Ruolo proposto {etichetta}</p>
+            {!salvato ? <button className="iu-pat-primario" type="button" disabled={invio} onClick={() => void conferma(parte.id)}>Conferma ruolo Formweb</button> : null}
+            {esito ? <p role="status">{esito}</p> : null}
+          </> : <p role="status">La parte della proposta non è più presente nel fascicolo.</p>}
+        </section>
+      ) : null}
       <div className="iu-pat-barra">
         {['ricorrente', 'resistente', 'controinteressato'].map((r) => conta(r) ? (
           <a key={r} href={patApi.excel(fascicoloId, r)} download><Download size={14}/> Excel {r === 'controinteressato' ? 'controinteressati' : `${r.slice(0, -1)}i`} ({conta(r)})</a>

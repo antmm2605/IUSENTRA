@@ -96,8 +96,8 @@ export default function AttestazioneConformitaFinestra({ action, documento, onCh
     setStato('')
     try {
       const risposta = await fetch(action, { credentials: 'same-origin', headers: { Accept: 'application/json' } })
-      const dati = await risposta.json() as Opzioni
-      if (!risposta.ok || !dati.ok) throw new Error('Dati per l’attestazione non disponibili.')
+      const dati = await risposta.json() as Opzioni & { messaggio?: string }
+      if (!risposta.ok || !dati.ok) throw new Error(dati.messaggio || 'Dati per l’attestazione non disponibili.')
       const base = Object.fromEntries(Object.entries(dati.predefiniti).map(([k, v]) => [k, String(v ?? '')]))
       const iniziali: Valori = { ...base, ...leggiPreferenze(), avvocato: base.avvocato, luogo: base.luogo, data: base.data, tipo: base.tipo }
       if (!iniziali.firma) iniziali.firma = base.firma

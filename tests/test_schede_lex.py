@@ -195,3 +195,99 @@ def test_nome_atto_senza_richiesta_di_redazione_non_compila_un_modello():
     assert not _is_template_act_request("Quando posso proporre opposizione a decreto ingiuntivo?", {}, {})
     assert not _is_template_act_request("Mi hanno notificato un atto di citazione. È valido?", {}, {})
     assert _is_template_act_request("Compila una comparsa di costituzione", {}, {})
+
+
+def test_procura_del_fascicolo_passa_al_compilatore_con_l_anagrafica_collegata(monkeypatch):
+    from types import SimpleNamespace
+    from lex.http_template_bridge import template_http_payload
+    from pct.template_atti_lex_service import procura_del_fascicolo, riferimenti_anagrafici_atto
+
+    question = "Genera una procura alle liti di questo fascicolo"
+    assert procura_del_fascicolo(question, solo_esplicita=True)
+    assert riferimenti_anagrafici_atto(question) == ("", "")
+    assert not procura_del_fascicolo("Che cos’è la procura alle liti?")
+    assert not procura_del_fascicolo("Genera una procura alle liti per Mario Rossi")
+
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: object())
+    monkeypatch.setattr(
+        "lex.fascicolo_accesso.fascicoli_per_riferimento",
+        lambda _gestore, _riferimento, fid: [SimpleNamespace(id_cliente="CL1")] if fid == "F1" else [],
+    )
+    monkeypatch.setattr("lex.http_bounded_bridge.build_bounded_http_payload", lambda **kwargs: kwargs["studio_context"])
+    user = SimpleNamespace(ha_permesso=lambda _permesso: True)
+    contesto = template_http_payload(
+        user=user, studio=None, question=question, attachments=[],
+        data={"fascicolo_id": "F1", "active_context": {"client_id": "ALTRO", "model_code": "CIV_PROCBASE_001"}},
+    )
+    assert contesto["active_context"] == {"case_id": "F1", "client_id": "CL1", "model_code": "CIV_PROC_001"}
+
+
+def test_elenco_procure_usa_solo_bozze_non_firmate_del_compilatore(monkeypatch):
+    from types import SimpleNamespace
+    from flask import Flask, g
+    from lex.http_salva_procura import bozze_atti_http_payload
+
+    def documento(id_documento, **diversi):
+        return SimpleNamespace(**({
+            "id": id_documento, "nome": f"Procura {id_documento}.docx", "eliminato_il": "",
+            "firmato_digitalmente": False, "fonte_documento": "TEMPLATE_ATTI_COMPILATORE",
+            "tags": ["bozza-editor", "civ_proc_001"], "data_caricamento": "2026-12-01T10:00:00",
+        } | diversi))
+
+    fascicolo = SimpleNamespace(id="F1", titolo="Fascicolo prova", documenti=[
+        documento("OK"), documento("FIRMATO", firmato_digitalmente=True),
+        documento("CESTINO", eliminato_il="2026-12-01"),
+        documento("CARICATO", fonte_documento="CARICAMENTO_STUDIO"),
+        documento("ALTRO", tags=["bozza-editor", "civ_mem_001"]),
+    ])
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: object())
+    monkeypatch.setattr("lex.http_salva_procura.fascicoli_per_riferimento", lambda _repo, _ref, fid: [
+        fascicolo,
+    ] if fid == "F1" else [])
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "fascicoli.leggi")
+        risultato = bozze_atti_http_payload("Elenca le bozze di procura nel fascicolo id F1")
+        schede = risultato["lex_unified_chat"]["renderer_blocks"]
+        assert [scheda["title"] for scheda in schede] == ["Procura OK.docx"]
+        assert schede[0]["actions"] == [
+            {"label": "Apri documento", "href": "/fascicoli/F1/documenti/OK/visualizza"},
+            {"label": "Scarica il DOCX salvato", "kind": "download", "href": "/fascicoli/F1/documenti/OK/scarica"},
+            {"label": "Versioni della bozza", "prompt": "Elenca le versioni del documento id OK nel fascicolo F1"},
+        ]
+        assert "non è disponibile" in bozze_atti_http_payload(
+            "Apri la bozza di procura nel fascicolo id F1 documento id ALTRO",
+        )["answer"]
+        risultato = bozze_atti_http_payload("Elenca le bozze del compilatore nel fascicolo id F1")
+        assert {scheda["title"] for scheda in risultato["lex_unified_chat"]["renderer_blocks"]} == {
+            "Procura OK.docx", "Procura ALTRO.docx",
+        }
+        risultato = bozze_atti_http_payload("Elenca le bozze del modello CIV_MEM_001 nel fascicolo id F1")
+        assert [scheda["title"] for scheda in risultato["lex_unified_chat"]["renderer_blocks"]] == ["Procura ALTRO.docx"]
+        fascicolo.documenti.extend(documento(f"PROCURA{i}") for i in range(8))
+        risultato = bozze_atti_http_payload("Elenca le bozze di procura nel fascicolo id F1")
+        azione = risultato["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]
+        assert "CIV_PROC_001" in azione["prompt"]
+        altra_pagina = bozze_atti_http_payload(azione["prompt"])
+        assert len(altra_pagina["lex_unified_chat"]["renderer_blocks"]) == 1
+
+
+def test_redazione_di_questo_fascicolo_conserva_il_cliente_nominato():
+    from pct.template_atti_lex_service import redazione_del_fascicolo, riferimenti_anagrafici_atto
+
+    domanda = "Redigi un atto di citazione per il cliente Mario Rossi di questo fascicolo"
+    assert redazione_del_fascicolo(domanda) == "redigi un atto di citazione per il cliente mario rossi"
+    assert riferimenti_anagrafici_atto(domanda) == ("mario rossi", "")
+    assert not redazione_del_fascicolo("Mostra i documenti di questo fascicolo")
+    assert not redazione_del_fascicolo("Prepara un atto di citazione nel fascicolo RG 123/2026")
+
+
+def test_riferimento_cliente_verifica_insieme_denominazione_e_partita_iva():
+    from pct.template_atti_lex_service import clienti_per_riferimento, riferimenti_anagrafici_atto
+
+    prima = {"id": "C1", "ragione_sociale": "Alfa Collaudo", "partita_iva": "00123450011", "codice_fiscale": "00987650015"}
+    seconda = {"id": "C2", "ragione_sociale": "Alfa Collaudo", "partita_iva": "00987650015"}
+    domanda = "Genera una procura alle liti del cliente Alfa Collaudo con partita IVA 00987650015"
+    riferimento, _ = riferimenti_anagrafici_atto(domanda)
+    assert clienti_per_riferimento([prima, seconda], riferimento) == [seconda]
+    assert clienti_per_riferimento([prima, seconda], riferimento.replace("alfa", "beta")) == []
+    assert clienti_per_riferimento([prima, seconda], riferimento.replace("partita iva", "codice fiscale")) == [prima]

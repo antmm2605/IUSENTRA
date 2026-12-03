@@ -644,6 +644,7 @@ def _merge_practice_audit(
                 "message": _operational_audit_text(getattr(row, "message", "")),
                 "reason": _operational_audit_text(getattr(row, "reason", "")),
                 "operational": True,
+                "actor": _text(getattr(row, "actor", "")),
                 "sourceDocumentId": document_id,
                 "sourceDocumentLabel": document_name,
                 "sourceDocumentHref": source_href,
@@ -678,6 +679,19 @@ def _merge_practice_audit(
         "summary": _audit_summary(events),
         "actions": {"bundle": ""},
     }
+
+
+def audit_del_fascicolo(fascicolo_id: str, *, get_practice_engine=None) -> dict[str, Any]:
+    rows = []
+    audit_operativo_disponibile = bool(get_practice_engine)
+    if get_practice_engine:
+        try:
+            rows = list(get_practice_engine().list_audit(fascicolo_id) or [])
+        except Exception:
+            audit_operativo_disponibile = False
+            current_app.logger.exception("Audit operativo del fascicolo non leggibile per %s", fascicolo_id)
+    risultato = _merge_practice_audit(fascicolo_id, _audit_trail(fascicolo_id), rows)
+    return {**risultato, "operationalAuditAvailable": audit_operativo_disponibile}
 
 
 def _audit_trail_placeholder() -> dict[str, Any]:
@@ -7286,14 +7300,53 @@ def build_react_fascicoli_payload(
     }
 
 
-def build_react_archivio_payload(*, get_fascicoli: Callable[[], Any], get_scadenziario: Callable[[], Any], query: str = "") -> dict[str, Any]:
-    gf = get_fascicoli()
+def filtro_archivio_fascicoli(filtri, visibili):
+    from pct.pec_case_identity import case_identity_evidence
+
+    rg = filtri.get("rg", "").strip()
+    rg_completo = re.fullmatch(r"[0-9]+/[0-9]{4}", rg)
+    ufficio = filtri.get("court", "").strip().casefold()
+    cliente = filtri.get("client", "").strip().casefold()
+
+    def corrisponde(fascicolo):
+        if visibili is not None and fascicolo.id_cliente and fascicolo.id_cliente not in visibili:
+            return False
+        archivio = getattr(fascicolo, "archivio", None)
+        if filtri.get("filtro_archivio") == "zip" and not _text(getattr(archivio, "percorso_zip", "")):
+            return False
+        if filtri.get("filtro_archivio") == "esiti" and not _text(getattr(archivio, "esito_finale", "")):
+            return False
+        if cliente not in _fascicolo_client_label(fascicolo).casefold():
+            return False
+        sede = (fascicolo.tribunale or "").casefold()
+        codice = (fascicolo.codice_ufficio_portale or "").strip().casefold()
+        if ufficio not in sede and ufficio != codice:
+            return False
+        if rg_completo:
+            return case_identity_evidence({"numero_rg": rg}, fascicolo)["rg_match"]
+        return rg.casefold() in (fascicolo.rg_completo or "").casefold()
+
+    return corrisponde
+
+
+def righe_archivio_fascicoli(
+    gf: Any, *, query: str = "", filtro: Callable[[Any], bool] | None = None,
+    get_scadenziario: Callable[[], Any] | None = None,
+) -> list[dict[str, Any]]:
     if query:
-        fascicoli = _safe("archivio", lambda: gf.cerca(testo=query, stato=StatoFascicolo.ARCHIVIATO, archiviati=True), [])
+        fascicoli = gf.cerca(testo=query, stato=StatoFascicolo.ARCHIVIATO, archiviati=True)
     else:
-        fascicoli = _safe("archivio", lambda: gf.tutti(stato=StatoFascicolo.ARCHIVIATO, archiviati=True), [])
-    scadenze_by_fasc = _all_scadenze_by_fasc(get_scadenziario, fascicoli)
-    items = _sort_list_items([_item(fascicolo, scadenze_by_fasc=scadenze_by_fasc, archived=True) for fascicolo in fascicoli], "rg")
+        fascicoli = gf.tutti(stato=StatoFascicolo.ARCHIVIATO, archiviati=True)
+    if filtro is not None:
+        fascicoli = [fascicolo for fascicolo in fascicoli if filtro(fascicolo)]
+    scadenze_by_fasc = _all_scadenze_by_fasc(get_scadenziario, fascicoli) if get_scadenziario else None
+    return _sort_list_items([_item(fascicolo, scadenze_by_fasc=scadenze_by_fasc, archived=True) for fascicolo in fascicoli], "rg")
+
+
+def build_react_archivio_payload(*, get_fascicoli: Callable[[], Any], get_scadenziario: Callable[[], Any], query: str = "", filtro: Callable[[Any], bool] | None = None) -> dict[str, Any]:
+    items = _safe("archivio", lambda: righe_archivio_fascicoli(
+        get_fascicoli(), query=query, filtro=filtro, get_scadenziario=get_scadenziario,
+    ), [])
     return {
         "source": "repository_reali",
         "generatedAt": _now(),
@@ -7663,8 +7716,8 @@ def _query_prefill(query: dict[str, str]) -> dict[str, Any]:
     """Nuovo fascicolo aperto da una comunicazione di cancelleria (agenda): titolo, RG, anno e giudice già letti dalla PEC."""
     valori = {"title": _text(query.get("titolo")), "numeroRg": _text(query.get("numero_rg")),
               "annoRg": _text(query.get("anno_rg")), "judge": _text(query.get("giudice"))}
-    if valori["title"]:
-        valori["object"] = valori["title"]
+    if oggetto := _text(query.get("oggetto")) or valori["title"]:
+        valori["object"] = oggetto
     return {chiave: valore for chiave, valore in valori.items() if valore}
 
 
@@ -7773,7 +7826,7 @@ def _form_fascicolo_payload(
             "firstHearing": _date_label(getattr(fascicolo, "data_prima_udienza", "")),
             "citationNotification": _date_label(getattr(fascicolo, "data_notifica_citazione", "")),
             "nextHearing": _date_label(getattr(fascicolo, "data_prossima_udienza", "")),
-            "notes": _italian_dates_in_text(getattr(fascicolo, "note", "")),
+            "notes": str(getattr(fascicolo, "note", "") or ""),
             "reservedNotes": _italian_dates_in_text(getattr(fascicolo, "note_riservate", "")),
             "source": _text(getattr(fascicolo, "source", "")),
             "sourceExternalId": _text(getattr(fascicolo, "source_external_id", "")),
@@ -8585,10 +8638,14 @@ def _document_catalog_from_saved_type(doc: Any) -> DocumentCatalogClassification
 def _documents(fascicolo: Any, *, gestore_fascicoli: Any | None = None, solo_inventario: bool = False) -> list[dict[str, Any]]:
     fid = _text(getattr(fascicolo, "id", ""))
     out = []
-    local_doc_ids = set()
     local_portal_refs: set[tuple[str, str]] = set()
     local_document_hashes: set[str] = set()
     local_document_name_keys: set[str] = set()
+    depositi = getattr(fascicolo, "depositi_pct", []) or []
+    id_depositi_portale = {
+        _text(getattr(deposito, "id", "")): _text(getattr(deposito, "id_deposito_esterno", ""))
+        for deposito in depositi if _text(getattr(deposito, "id", ""))
+    }
 
     def _empty_actions() -> dict[str, str]:
         return {
@@ -8613,15 +8670,38 @@ def _documents(fascicolo: Any, *, gestore_fascicoli: Any | None = None, solo_inv
             base = "/portali/ptt/acquisizione"
         else:
             base = "/portali/pst/acquisizione"
+        id_documento = _text(row.get("id_documento") or row.get("id_documento_portale"))
         params = [
             ("id_fasc", fid),
             ("fascicolo_id", fid),
             ("mode", "update_existing"),
             ("id_deposito_pct", _text(getattr(dep, "id", ""))),
             ("id_deposito", _text(row.get("id_deposito") or getattr(dep, "id_deposito_esterno", ""))),
-            ("id_documento", _text(row.get("id_documento") or row.get("id_cat") or row.get("id_repeatto") or row.get("msg_id"))),
+            ("id_documento", id_documento or _text(row.get("id_cat") or row.get("id_repeatto") or row.get("msg_id"))),
             ("documento_portale", _text(row.get("nome"))),
         ]
+        if base == "/portali/pst/acquisizione":
+            from pct.pec_case_identity import _case_role
+            from pct.polisWeb import chiave_registro_polisweb
+
+            numero, anno = _case_role(fascicolo) or ("", "")
+            ufficio = _text(getattr(fascicolo, "tribunale", ""))
+            codice_ufficio = _text(getattr(fascicolo, "codice_ufficio_portale", ""))
+            params.extend([
+                ("numero", numero if numero != "0" else ""),
+                ("anno", anno if numero != "0" else ""),
+                ("ufficio", ufficio),
+                ("ufficio_codice", codice_ufficio),
+                ("registro_portale", chiave_registro_polisweb(
+                    getattr(fascicolo, "registro_portale", "") or getattr(fascicolo, "tipo_registro", ""),
+                )),
+                ("id_fascicolo_portale", _text(getattr(fascicolo, "id_fascicolo_portale", ""))),
+                ("id_dfa", _text(getattr(fascicolo, "id_dfa", ""))),
+                ("sub_procedimento", _text(getattr(fascicolo, "sub_procedimento", ""))),
+                ("servizio_pst", _text(getattr(fascicolo, "servizio_pst", ""))),
+            ])
+            if id_documento and numero and numero != "0" and (ufficio or codice_ufficio):
+                params.extend([("single_document", "1"), ("non_duplicare_documenti", "1")])
         query = "&".join(f"{quote(key)}={quote(value)}" for key, value in params if value)
         return f"{base}?{query}#acquisizione-portale" if query else f"{base}#acquisizione-portale"
 
@@ -8789,8 +8869,6 @@ def _documents(fascicolo: Any, *, gestore_fascicoli: Any | None = None, solo_inv
             _text(tag).casefold() for tag in (getattr(doc, "tags", []) or [])
         }:
             display_type = "Comunicazione / ricevuta"
-        if did:
-            local_doc_ids.add(did)
         for value in (
             getattr(doc, "nome", ""),
             getattr(doc, "nome_originale", ""),
@@ -8809,7 +8887,6 @@ def _documents(fascicolo: Any, *, gestore_fascicoli: Any | None = None, solo_inv
             _portal_ref("id_cat", getattr(doc, "id_cat_portale", "")),
             _portal_ref("id_repeatto", getattr(doc, "id_repeatto_portale", "")),
             _portal_ref("msg_id", getattr(doc, "msg_id_portale", "")),
-            _portal_ref("nome", getattr(doc, "nome_portale", "") or getattr(doc, "nome_originale", "")),
         ):
             if ref:
                 local_portal_refs.add(ref)
@@ -8854,7 +8931,8 @@ def _documents(fascicolo: Any, *, gestore_fascicoli: Any | None = None, solo_inv
                 "portalIdCat": _text(getattr(doc, "id_cat_portale", "")),
                 "portalIdRepeatto": _text(getattr(doc, "id_repeatto_portale", "")),
                 "portalMessageId": _text(getattr(doc, "msg_id_portale", "")),
-                "portalDepositId": _text(getattr(doc, "id_deposito_esterno", "")),
+                "portalDepositId": _text(getattr(doc, "id_deposito_esterno", ""))
+                or id_depositi_portale.get(_text(getattr(doc, "id_deposito_pct", "")), ""),
                 "portalParentId": _text(getattr(doc, "id_documento_padre_portale", "")),
                 "catalogRole": catalog_role,
                 "catalogLabel": catalog_label,
@@ -8885,18 +8963,16 @@ def _documents(fascicolo: Any, *, gestore_fascicoli: Any | None = None, solo_inv
         )
 
     seen_portal_docs: set[tuple[str, str, str]] = set()
-    for dep in getattr(fascicolo, "depositi_pct", []) or []:
+    for dep in depositi:
         dep_id = _text(getattr(dep, "id", ""))
-        imported_doc_ids = {_text(value) for value in (getattr(dep, "documenti_ids", []) or []) if _text(value)}
         for index, row in enumerate(getattr(dep, "documenti_portale", []) or []):
             if not isinstance(row, dict):
                 continue
             ref_candidates = [
-                _portal_ref("id_documento", row.get("id_documento")),
+                _portal_ref("id_documento", row.get("id_documento") or row.get("id_documento_portale")),
                 _portal_ref("id_cat", row.get("id_cat")),
                 _portal_ref("id_repeatto", row.get("id_repeatto")),
                 _portal_ref("msg_id", row.get("msg_id")),
-                _portal_ref("nome", row.get("nome")),
             ]
             refs = {ref for ref in ref_candidates if ref}
             if refs & local_portal_refs:
@@ -8905,9 +8981,9 @@ def _documents(fascicolo: Any, *, gestore_fascicoli: Any | None = None, solo_inv
             row_hash = _text(row.get("sha256") or row.get("hash_sha256") or row.get("hash")).lower()
             if row_hash and row_hash in local_document_hashes:
                 continue
-            if row_name_key and row_name_key in local_document_name_keys:
-                continue
-            if imported_doc_ids and imported_doc_ids.issubset(local_doc_ids) and len(imported_doc_ids) >= 1:
+            # Il nome è un ripiego per i cataloghi storici senza identificativi.
+            # Un atto identificato può avere lo stesso nome di un altro già acquisito.
+            if not refs and row_name_key and row_name_key in local_document_name_keys:
                 continue
             name = _text(row.get("nome"), "Documento ufficiale")
             portal_identifier = _text(row.get("id_documento") or row.get("id_cat") or row.get("id_repeatto") or row.get("msg_id"))
@@ -10121,20 +10197,7 @@ def build_react_fascicolo_detail_payload(
         "istanze": len(visible_requests),
         "relata_notifica": relata_count,
     }
-    practice_audit: list[Any] = []
-    if load_audit and get_practice_engine:
-        try:
-            practice_audit = list(get_practice_engine().list_audit(fid) or [])
-        except Exception:
-            current_app.logger.exception(
-                "Audit operativo del fascicolo non leggibile per %s",
-                fid,
-            )
-    audit_trail = _merge_practice_audit(
-        fid,
-        _audit_trail(fid) if load_audit else _audit_trail_placeholder(),
-        practice_audit,
-    )
+    audit_trail = audit_del_fascicolo(fid, get_practice_engine=get_practice_engine) if load_audit else _audit_trail_placeholder()
     audit_bundle_action = _text((audit_trail.get("actions") or {}).get("bundle"))
     quick_counts["audit"] = int((audit_trail.get("summary") or {}).get("total") or 0)
     lex_indexing = _safe(

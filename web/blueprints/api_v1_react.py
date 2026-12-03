@@ -36,7 +36,7 @@ from zoneinfo import ZoneInfo
 
 import certifi
 import requests
-from flask import Blueprint, Response, current_app, g, jsonify, request, send_file, session, url_for
+from flask import Blueprint, Response, current_app, g, jsonify, redirect, request, send_file, session, url_for
 from web.services.email_storage_runtime import create_email_mailbox
 from web.services.email_storage_errors import register_mailbox_errors
 from werkzeug.exceptions import HTTPException
@@ -2758,11 +2758,11 @@ def feature_flags():
 
 @api_v1_react.get("/workflow-agents")
 @_richiedi_auth
-def workflow_agents_home():
+def workflow_agents_home(*, chiudi_proposte: bool = True):
     if not _workflow_agent_can_any("ai.usa", "legal_skills.leggi", "legal_skills.esegui"):
         return _workflow_agent_forbidden()
     try:
-        return jsonify(build_workflow_agents_payload())
+        return jsonify(build_workflow_agents_payload(chiudi_proposte=chiudi_proposte))
     except Exception as exc:
         payload, status = workflow_agent_error_payload(exc)
         return jsonify(payload), status
@@ -2770,14 +2770,15 @@ def workflow_agents_home():
 
 @api_v1_react.post("/workflow-agents/preview")
 @_richiedi_auth
-def workflow_agents_preview():
+def workflow_agents_preview(*, payload: dict | None = None):
     if not is_feature_enabled("lex.workflowAgents.enabled", current_app.config):
         return feature_disabled_response("lex.workflowAgents.enabled")
     if not _workflow_agent_can_any("ai.usa", "legal_skills.esegui"):
         return _workflow_agent_forbidden()
-    payload, error = _request_json_object()
-    if error:
-        return error
+    if payload is None:
+        payload, error = _request_json_object()
+        if error:
+            return error
     try:
         return jsonify(
             preview_workflow_agent(
@@ -2821,16 +2822,17 @@ def workflow_agents_approvals():
 
 @api_v1_react.post("/workflow-agents/runs/<run_id>/approve")
 @_richiedi_auth
-def workflow_agents_approve(run_id: str):
+def workflow_agents_approve(run_id: str, *, payload: dict | None = None):
     if not is_feature_enabled("lex.workflowAgents.enabled", current_app.config):
         return feature_disabled_response("lex.workflowAgents.enabled")
     if not is_feature_enabled("lex.workflowAgents.writeActions", current_app.config):
         return feature_disabled_response("lex.workflowAgents.writeActions")
     if not _workflow_agent_can_any("legal_skills.approva"):
         return _workflow_agent_forbidden()
-    payload, error = _request_json_object()
-    if error:
-        return error
+    if payload is None:
+        payload, error = _request_json_object()
+        if error:
+            return error
     try:
         return jsonify(
             approve_workflow_agent_run(
@@ -2847,14 +2849,15 @@ def workflow_agents_approve(run_id: str):
 
 @api_v1_react.post("/workflow-agents/runs/<run_id>/reject")
 @_richiedi_auth
-def workflow_agents_reject(run_id: str):
+def workflow_agents_reject(run_id: str, *, payload: dict | None = None):
     if not is_feature_enabled("lex.workflowAgents.enabled", current_app.config):
         return feature_disabled_response("lex.workflowAgents.enabled")
     if not _workflow_agent_can_any("legal_skills.approva"):
         return _workflow_agent_forbidden()
-    payload, error = _request_json_object()
-    if error:
-        return error
+    if payload is None:
+        payload, error = _request_json_object()
+        if error:
+            return error
     try:
         return jsonify(reject_workflow_agent_run(payload or {}, run_id=run_id, actor=_actor_label()))
     except Exception as exc:
@@ -3170,11 +3173,33 @@ def cliente_modifica_react(id_cliente: str):
 @api_v1_react.get("/soggetti")
 @_richiedi_auth
 def soggetti_react_list():
+    opzioni = {}
+    loader_fascicoli = _fascicolo_singolo_loader() if _session_user_can("fascicoli.leggi") else None
+    if codice_ruolo := request.args.get("ruolo_processuale", "").strip():
+        if not loader_fascicoli or not _session_user_can("clienti.leggi"):
+            return jsonify({"errore": "Accesso ai ruoli processuali non consentito."}), 403
+        try:
+            ruolo = RuoloSoggetto(codice_ruolo)
+        except ValueError:
+            return jsonify({"errore": "Ruolo processuale non valido."}), 400
+        gestore = loader_fascicoli()
+
+        def fascicolo_visibile(fid):
+            fascicolo = gestore.get(fid)
+            return bool(fascicolo and (not fascicolo.id_cliente or cliente_visibile(fascicolo.id_cliente)))
+
+        loader_fascicoli = lambda: gestore
+        opzioni = {
+            "ruolo": ruolo, "fascicolo_id": request.args.get("fascicolo", "").strip(),
+            "cliente_visibile": cliente_visibile, "fascicolo_visibile": fascicolo_visibile,
+        }
     return jsonify(build_react_soggetti_payload(
         get_soggetti=get_soggetti,
         get_clienti=get_clienti,
-        get_fascicoli=_fascicolo_singolo_loader() if _session_user_can("fascicoli.leggi") else None,
+        get_fascicoli=loader_fascicoli,
+        **opzioni,
     ))
+
 
 
 _PUBLIC_REGISTER_LABELS = {
@@ -3411,6 +3436,8 @@ def email_react_list():
         include_telematic=True,
         folder=request.args.get("cartella", "INBOX"),
         query=request.args.get("q", "").strip(),
+        oggetto=request.args.get("oggetto", "").strip(),
+        mittente=request.args.get("mittente", "").strip(),
         stato=request.args.get("stato", "").strip().upper(),
         solo_pst=request.args.get("pst") == "1",
         con_allegati=request.args.get("con_allegati") == "1",
@@ -3427,6 +3454,7 @@ def email_react_list():
     ))
     if fascicolo is not None:
         from pct.pec_fascicolo_cliente import fascicolo_payload
+        from web.services.react_email_bridge import fascicolo_email_archiviate
 
         case_reference = fascicolo_payload(fascicolo)
         payload = response.get_json()
@@ -3439,15 +3467,7 @@ def email_react_list():
                 f"RG {case_reference['rg']}" if case_reference['rg'] else "",
                 case_reference['ufficio'],
             ) if value),
-            "archivedMessages": [
-                {"id": doc.id, "name": doc.nome,
-                 "href": f"/fascicoli/{quote(fascicolo_id, safe='')}/documenti/{quote(doc.id, safe='')}/visualizza"}
-                for doc in getattr(fascicolo, "documenti", [])
-                if not getattr(doc, "eliminato_il", "") and any(
-                    str(getattr(doc, field, "") or "").lower().endswith(".eml")
-                    for field in ("percorso", "nome_originale", "nome")
-                )
-            ],
+            "archivedMessages": fascicolo_email_archiviate(fascicolo),
         }
         response = jsonify(payload)
     response.headers["Cache-Control"] = "no-store, max-age=0"
@@ -3478,10 +3498,14 @@ def _email_bulk_action(
     db_key: str,
     default_db_path: str,
     resource_prefix: str,
+    dati_operazione: dict[str, Any] | None = None,
 ) -> Any:
-    payload, error = _request_json_object()
-    if error:
-        return error
+    if dati_operazione is None:
+        payload, error = _request_json_object()
+        if error:
+            return error
+    else:
+        payload = dati_operazione
     raw_ids = payload.get("ids")
     if (not isinstance(raw_ids, list) or len(raw_ids) > 5000
             or any(not isinstance(item, str) or not item.strip() or len(item) > 200 for item in raw_ids)):
@@ -3521,7 +3545,15 @@ def _email_bulk_action(
     if action == "trash":
         result = gestore.sposta_cestino_multipla(ids)
     else:
-        result = gestore.elimina_definitivamente_multipla(ids)
+        from pct.email_client import CartellaEmail
+
+        try:
+            result = (
+                gestore.elimina_definitivamente_multipla(ids, cartella_attesa=CartellaEmail.CESTINO)
+                if dati_operazione is not None else gestore.elimina_definitivamente_multipla(ids)
+            )
+        except ValueError as exc:
+            return jsonify({"ok": False, "message": str(exc)}), 409
 
     updated = list(result.get("updated") or [])
     missing = list(result.get("missing") or [])
@@ -3636,6 +3668,8 @@ def email_ordinaria_react_list():
         include_telematic=False,
         folder=request.args.get("cartella", "INBOX"),
         query=request.args.get("q", "").strip(),
+        oggetto=request.args.get("oggetto", "").strip(),
+        mittente=request.args.get("mittente", "").strip(),
         stato=request.args.get("stato", "").strip().upper(),
         solo_pst=False,
         con_allegati=request.args.get("con_allegati") == "1",
@@ -5942,8 +5976,10 @@ def notifiche_legali_area_web_pst():
 @api_v1_react.get("/messaggi")
 @_richiedi_auth
 def messaggi_react_list():
+    from web.services.storico_messaggi import leggi_storico_messaggi_visibili
+
     return jsonify(build_react_messaggi_payload(
-        get_messaggi=_messaggi_manager,
+        load_messages=leggi_storico_messaggi_visibili,
         get_clienti=get_clienti,
         query=request.args,
         config=current_app.config,
@@ -5964,15 +6000,37 @@ def messaggi_react_nuovo():
 @_richiedi_auth
 def scadenziario_react_list():
     email_db_path = Path(_tenant_cfg_value("EMAIL_CASELLA_DB", "./email/casella.json"))
+    from web.services.scadenza_proposta_accesso import proposta_scadenza_visibile
+
+    scadenziario = get_scadenziario()
+    fascicoli = get_fascicoli()
+    scadenze_cliente = None
+    visibilita_proposta = proposta_scadenza_visibile
+    if id_cliente := request.args.get("id_cliente", "").strip():
+        from web.services.scadenziario_export_filtri import scadenze_visibili_filtrate
+
+        scadenze_cliente, _ = scadenze_visibili_filtrate(
+            scadenziario, lambda: fascicoli, g.get("utente_corrente"),
+            {"vista": "tutte", "id_cliente": id_cliente},
+        )
+        def visibilita_proposta(proposta):
+            if not _session_user_can("fascicoli.leggi") or not cliente_visibile(id_cliente):
+                return False
+            fid = proposta.id_fascicolo
+            fascicolo = fascicoli.get(fid) if fid else None
+            return bool(fascicolo and fascicolo.id_cliente == id_cliente and proposta_scadenza_visibile(proposta))
+
     return jsonify(build_react_scadenziario_payload(
-        gestione_scadenziario=get_scadenziario(),
-        gestione_fascicoli=get_fascicoli(),
+        gestione_scadenziario=scadenziario,
+        gestione_fascicoli=fascicoli,
         gestione_utenti=get_utenti(carica_audit=False),
         gestione_agenda=get_agenda(),
         query_args=request.args,
         calculator_templates_loader=lambda: _termini_processuali_repository().list_templates(),
         pec_audit_db=str(email_db_path.parent / "pec_audit.sqlite"),
         tenant_id=_tenant_runtime_label(),
+        proposta_visibile=visibilita_proposta,
+        scadenze_visibili=scadenze_cliente,
     ))
 
 
@@ -6046,10 +6104,10 @@ def scadenziario_pdf_scadenze_anteprima():
 
 @api_v1_react.post("/scadenziario/pdf-scadenze/importa")
 @_richiedi_auth
-def scadenziario_pdf_scadenze_importa():
+def scadenziario_pdf_scadenze_importa(*, import_payload=None):
     if not _scadenziario_can_write():
         return jsonify({"ok": False, "errore": "Permesso insufficiente.", "message": "Permesso insufficiente."}), 403
-    payload = _json_body()
+    payload = _json_body() if import_payload is None else import_payload
     selected_ids = payload.get("selectedIds") or payload.get("ids") or []
     if not isinstance(selected_ids, list):
         selected_ids = []
@@ -6123,9 +6181,10 @@ def _input_termine_processuale(payload: dict[str, Any]) -> tuple[dict[str, Any],
 
 @api_v1_react.post("/scadenziario/termini/calculate")
 @_richiedi_auth
-def scadenziario_termini_calculate():
+def scadenziario_termini_calculate(*, calculation_payload=None):
     try:
-        payload, errore = _input_termine_processuale(_json_body())
+        dati = _json_body() if calculation_payload is None else calculation_payload
+        payload, errore = _input_termine_processuale(dati)
         if errore is not None:
             return errore
         result = calculate_and_audit(
@@ -6147,8 +6206,8 @@ def scadenziario_termini_explain():
 
 @api_v1_react.post("/scadenziario/termini/validate")
 @_richiedi_auth
-def scadenziario_termini_validate():
-    payload = _json_body()
+def scadenziario_termini_validate(*, validation_payload=None):
+    payload = _json_body() if validation_payload is None else validation_payload
     warnings: list[str] = []
     if not str(payload.get("input_date") or payload.get("inputDate") or "").strip():
         warnings.append("Inserire la data evento generatore.")
@@ -6281,10 +6340,10 @@ def _validate_current_tenant_fascicolo_id(id_fascicolo: str) -> tuple[bool, dict
 
 @api_v1_react.post("/scadenziario/termini/override")
 @_richiedi_auth
-def scadenziario_termini_override():
+def scadenziario_termini_override(*, override_payload=None):
     if not _scadenziario_can_write():
         return jsonify({"ok": False, "errore": "Permesso insufficiente."}), 403
-    payload = _json_body()
+    payload = _json_body() if override_payload is None else override_payload
     reason = str(payload.get("override_reason") or payload.get("overrideReason") or "").strip()
     if not reason:
         return jsonify({"ok": False, "errore": "Motivazione override obbligatoria."}), 400
@@ -6307,10 +6366,10 @@ def scadenziario_termini_override():
 
 @api_v1_react.post("/scadenziario/termini/crea-scadenza")
 @_richiedi_auth
-def scadenziario_termini_crea_scadenza():
+def scadenziario_termini_crea_scadenza(*, creation_payload=None, expected_deadline=None):
     if not _scadenziario_can_write():
         return jsonify({"ok": False, "errore": "Permesso insufficiente."}), 403
-    payload = _json_body()
+    payload = _json_body() if creation_payload is None else creation_payload
     try:
         id_fascicolo = str(payload.get("id_fascicolo") or payload.get("fascicoloId") or "").strip()
         payload, errore = _input_termine_processuale(payload)
@@ -6333,6 +6392,13 @@ def scadenziario_termini_crea_scadenza():
             }), 409
         title = str(payload.get("title") or payload.get("titolo") or template["name"]).strip()
         due_date = str(result["deadline"])
+        if expected_deadline is not None and due_date != expected_deadline:
+            return jsonify({
+                "ok": False,
+                "messaggio": "Il ricalcolo ha prodotto una data diversa. Verifica il nuovo calcolo prima di creare la scadenza.",
+                "deadline": due_date,
+                "audit": result["audit"],
+            }), 409
         parsed_due_date = _parse_italian_deadline_date(due_date)
         if parsed_due_date and parsed_due_date < _deadline_today_rome():
             return jsonify({
@@ -6534,6 +6600,19 @@ def _telematico_dashboard_cache_key() -> tuple | None:
     return revision_cache_key("telematico", domains={"fascicoli"}, files=[telematico_db, config_studio], include_vertical=False)
 
 
+def _leggi_centro_telematico(*, allinea: bool = False, filtro_fascicoli=None) -> dict[str, Any]:
+    return build_react_telematico_payload(
+        get_telematico=_telematico_loader(),
+        get_fascicoli=get_fascicoli,
+        build_access_status_payload=_telematico_runtime_func("build_access_status_payload"),
+        get_legal_intelligence=get_legal_intelligence,
+        prepare_dashboard=_telematico_runtime_func("backfill_telematico_from_existing_fascicoli") if allinea else None,
+        dashboard_warning_message=_telematico_runtime_func("telematico_dashboard_warning_message"),
+        logger=current_app.logger,
+        filtro_fascicoli=filtro_fascicoli,
+    )
+
+
 @api_v1_react.get("/telematico")
 @_richiedi_auth
 def telematico_react_dashboard():
@@ -6545,15 +6624,7 @@ def telematico_react_dashboard():
             response.headers["X-IUSENTRA-Cache"] = "HIT"
             return response
     g._react_telematico_failures = []
-    payload = build_react_telematico_payload(
-        get_telematico=_telematico_loader(),
-        get_fascicoli=get_fascicoli,
-        build_access_status_payload=_telematico_runtime_func("build_access_status_payload"),
-        get_legal_intelligence=get_legal_intelligence,
-        prepare_dashboard=_telematico_runtime_func("backfill_telematico_from_existing_fascicoli"),
-        dashboard_warning_message=_telematico_runtime_func("telematico_dashboard_warning_message"),
-        logger=current_app.logger,
-    )
+    payload = _leggi_centro_telematico(allinea=True)
     response = jsonify(payload)
     response.headers["X-IUSENTRA-Cache"] = "MISS"
     # Solo le costruzioni riuscite: nessun avviso di allineamento e nessun ripiego.
@@ -6565,13 +6636,39 @@ def telematico_react_dashboard():
     return response
 
 
+def _fascicoli_catalogo_telematico(*, api_key: bool = False) -> list:
+    from web.services.clienti_visibilita import accesso_globale_clienti, clienti_condivisi_con_utente
+
+    fascicoli = get_fascicoli().tutti()
+    if api_key or accesso_globale_clienti():
+        return fascicoli
+    condivisi = clienti_condivisi_con_utente()
+    return [f for f in fascicoli if not f.id_cliente or str(f.id_cliente) in condivisi]
+
+
+def _prepara_export_catalogo_telematico(payload: dict, *, api_key: bool = False) -> dict:
+    from web.services.telematico_case_catalog import export_telematico_case_catalog
+    from web.services.document_tools_cache import store_result, TTL
+
+    content, filename, count = export_telematico_case_catalog(
+        repository=_telematico_loader()(), fascicoli=_fascicoli_catalogo_telematico(api_key=api_key), payload=payload,
+    )
+    token = store_result(content, filename, "text/csv;charset=utf-8")
+    _audit_event("telematico.riepilogo_esportato", "catalogo_telematico", "", f"Preparati {count} elementi selezionati.")
+    return {"ok": True, "count": count, "filename": filename, "expiresIn": TTL,
+            "downloadUrl": url_for("api_v1_document_tools.document_tool_result_download", token=token)}
+
+
 @api_v1_react.get("/telematico/pratiche")
 @_richiedi_auth
 def telematico_case_catalog_react():
     from web.services.telematico_case_catalog import build_telematico_case_catalog
+    api_key = _api_key_valida()
+    if not (api_key or _session_user_can("fascicoli.leggi")):
+        return jsonify(ok=False, message="Operazione non autorizzata."), 403
     try:
         return jsonify(build_telematico_case_catalog(
-            repository=_telematico_loader()(), fascicoli=get_fascicoli().tutti(),
+            repository=_telematico_loader()(), fascicoli=_fascicoli_catalogo_telematico(api_key=api_key),
             portal=request.args.get("portale", ""), query=request.args.get("query", ""),
             page=int(request.args.get("pagina", "1")), page_size=int(request.args.get("per_pagina", "25")),
             presidi=request.args.get("ambito", "") == "presidi",
@@ -6585,20 +6682,15 @@ def telematico_case_catalog_react():
 @api_v1_react.post("/telematico/pratiche/esporta")
 @_richiedi_auth
 def telematico_case_catalog_export_react():
-    from web.services.telematico_case_catalog import export_telematico_case_catalog
-    from web.services.document_tools_cache import store_result, TTL
     from web.services.document_tools import DocumentToolError
+    api_key = _api_key_valida()
+    if not (api_key or _session_user_can("fascicoli.leggi")):
+        return jsonify(ok=False, message="Operazione non autorizzata."), 403
     payload, error = _json_payload_or_error()
     if error is not None:
         return error
     try:
-        content, filename, count = export_telematico_case_catalog(
-            repository=_telematico_loader()(), fascicoli=get_fascicoli().tutti(), payload=payload,
-        )
-        token = store_result(content, filename, "text/csv;charset=utf-8")
-        _audit_event("telematico.riepilogo_esportato", "catalogo_telematico", "", f"Preparati {count} elementi selezionati.")
-        return jsonify({"ok": True, "count": count, "filename": filename, "expiresIn": TTL,
-            "downloadUrl": url_for("api_v1_document_tools.document_tool_result_download", token=token)})
+        return jsonify(_prepara_export_catalogo_telematico(payload, api_key=api_key))
     except (ValueError, DocumentToolError) as exc:
         return jsonify({"ok": False, "message": str(exc)}), 400
     except Exception:
@@ -7275,7 +7367,7 @@ def _pat_prefill_item_from_fascicolo(fascicolo: Any) -> dict[str, Any]:
     fields = {
         "sede": _pat_module_prefill_text(getattr(fascicolo, "tribunale", "")),
         "parte_depositante": cliente_label,
-        "codice_fiscale": _pat_cliente_identificativo(cliente) or _pat_module_prefill_text(getattr(fascicolo, "cf_controparte", "")),
+        "codice_fiscale": _pat_cliente_identificativo(cliente),
         "oggetto": oggetto,
         "nrg": numero_rg,
         "anno_rg": anno_rg,
@@ -7351,7 +7443,13 @@ def _pat_pdf_text(value: Any, fallback: str = "") -> str:
 @api_v1_react.post("/pat/moduli/compila")
 @_richiedi_auth
 def pat_moduli_compila_pdf():
-    payload = request.get_json(silent=True) or {}
+    return compila_modulo_pat(
+        request.get_json(silent=True) or {},
+        preview_requested=request.headers.get("X-IUSENTRA-PAT-Preview") == "1",
+    )
+
+
+def compila_modulo_pat(payload: Any, *, preview_requested: bool = False):
     if not isinstance(payload, dict):
         return jsonify({"ok": False, "errore": "Payload modulo non valido."}), 400
 
@@ -7426,7 +7524,7 @@ def pat_moduli_compila_pdf():
         current_app.logger.exception("PAT compila: modulo ufficiale %s non generato: %s", module.id, exc)
         return jsonify({"ok": False, "errore": "Modulo ufficiale PAT non generato. Verifica template ministeriale e dati compilati."}), 500
     pdf_bytes = pdf.getvalue()
-    if request.headers.get("X-IUSENTRA-PAT-Preview") == "1" or payload.get("previewSession") is True:
+    if preview_requested or payload.get("previewSession") is True:
         preview = _pat_store_preview_pdf(pdf_bytes, download_name)
         try:
             from pct.pat_anteprima import anteprima as _pat_anteprima
@@ -8179,7 +8277,7 @@ def studio_telematico_import_react_payload():
 
 @api_v1_react.post("/import/quickorganizer/preparazione")
 @_richiedi_auth
-def studio_telematico_auto_prepare_start():
+def studio_telematico_auto_prepare_start(*, avvio_lex: bool = False):
     if not _puo_importare_studio_telematico():
         return jsonify({"ok": False, "errore": "Profilo non autorizzato all'importazione pratiche.", "codice": 403}), 403
     try:
@@ -8189,11 +8287,16 @@ def studio_telematico_auto_prepare_start():
         )
         token = str(session_payload.pop("token"))
         session_id = str(session_payload.get("sessionId") or "")
+        parametri_download = {"token": token}
+        if avvio_lex:
+            from lex.http_importa_pratiche import registra_avviatore_preparazione
+
+            parametri_download = {"lex": registra_avviatore_preparazione(session_id, token)}
         session_payload["downloadUrl"] = url_for(
             "api_v1_react.studio_telematico_auto_prepare_launcher",
             session_id=session_id,
-            token=token,
-            _external=True,
+            _external=not avvio_lex,
+            **parametri_download,
         )
         session_payload["statusUrl"] = url_for(
             "api_v1_react.studio_telematico_auto_prepare_status",
@@ -8229,6 +8332,11 @@ def studio_telematico_auto_prepare_launcher(session_id: str):
     if not _puo_importare_studio_telematico():
         return jsonify({"ok": False, "errore": "Profilo non autorizzato all'importazione pratiche.", "codice": 403}), 403
     token = _studio_telematico_public_token()
+    if not token and request.args.get("lex"):
+        from lex.http_importa_pratiche import token_avviatore_preparazione
+
+        token = token_avviatore_preparazione(session_id, request.args["lex"])
+
     try:
         update_auto_prepare_status(
             _studio_telematico_prepare_root(),
@@ -8271,6 +8379,7 @@ def studio_telematico_auto_prepare_launcher(session_id: str):
     )
     response = current_app.response_class(script, mimetype="text/plain; charset=utf-8")
     response.headers["Content-Disposition"] = 'attachment; filename="AvviaImportPratiche.cmd"'
+    response.headers["Cache-Control"] = "private, no-store"
     return response
 
 
@@ -8454,11 +8563,11 @@ def studio_telematico_import_upload_complete(upload_id: str):
 
 @api_v1_react.post("/import/quickorganizer/anteprima")
 @_richiedi_auth
-def studio_telematico_import_preview():
+def studio_telematico_import_preview(*, staged_upload=None):
     if not _puo_importare_studio_telematico():
         return jsonify({"ok": False, "errore": "Profilo non autorizzato all'importazione pratiche.", "codice": 403}), 403
 
-    uploaded = request.files.get("pacchetto") or request.files.get("package")
+    uploaded = staged_upload if staged_upload is not None else (request.files.get("pacchetto") or request.files.get("package"))
     body = _request_payload() if not uploaded else {}
     source_path = str(body.get("sourcePath") or body.get("source_path") or "").strip()
     if (not uploaded or not str(getattr(uploaded, "filename", "") or "").strip()) and not source_path:
@@ -8588,11 +8697,11 @@ def studio_telematico_import_progress(import_id):
 
 @api_v1_react.post("/import/quickorganizer/esegui")
 @_richiedi_auth
-def studio_telematico_import_run():
+def studio_telematico_import_run(*, import_payload: dict | None = None):
     if not _puo_importare_studio_telematico():
         return jsonify({"ok": False, "errore": "Profilo non autorizzato all'importazione pratiche.", "codice": 403}), 403
 
-    body = _request_payload()
+    body = _request_payload() if import_payload is None else import_payload
     import_id = str(body.get("importId") or body.get("import_id") or "").strip()
     allow_partial = body.get("allowPartial", body.get("importaParziale", body.get("allow_partial", False)))
     if type(allow_partial) is not bool:
@@ -9262,10 +9371,17 @@ def fascicoli_react_presidio_economico_proforme():
 @api_v1_react.get("/fascicoli/archivio")
 @_richiedi_auth
 def fascicoli_react_archivio():
+    from web.services.clienti_visibilita import accesso_globale_clienti, clienti_condivisi_con_utente
+    from web.services.react_fascicoli_bridge import filtro_archivio_fascicoli
+
+    if not _api_key_valida() and not _session_user_can("fascicoli.leggi"):
+        return jsonify({"errore": "Accesso all’archivio fascicoli non consentito."}), 403
+    visibili = None if _api_key_valida() or accesso_globale_clienti() else clienti_condivisi_con_utente()
     return jsonify(build_react_archivio_payload(
         get_fascicoli=_fascicoli_loader(),
         get_scadenziario=get_scadenziario,
-        query=request.args.get("q", ""),
+        query=request.args.get("q", "").strip(),
+        filtro=filtro_archivio_fascicoli(request.args, visibili),
     ))
 
 
@@ -9350,26 +9466,19 @@ def fascicolo_react_conto_economico(id_fasc: str):
     """Conto economico del fascicolo: voci con la fonte e percorso proforma → pagamento → fattura (sola lettura)."""
     if not (_api_key_valida() or _session_user_can("fatturazione.leggi") or _session_user_can("fascicoli.leggi")):
         return jsonify({"ok": False, "message": "Operazione non autorizzata."}), 403
-    from web.services.fascicolo_conto_economico_runtime import conto_economico_fascicolo
-    from web.services.pannelli_pronti_runtime import AMBIENTE_RICALCOLO, _in_preparazione, calcolo_in_corso
-    from web.services.riscontri_processuali_runtime import (
-        chiarisci_spese_da_sentenza, lettura_materializzata, proietta_riscontri,
-    )
+    from web.services.fascicolo_conto_economico_runtime import conto_economico_con_riscontri
+    from web.services.pannelli_pronti_runtime import AMBIENTE_RICALCOLO, _in_preparazione
+    from web.services.riscontri_processuali_runtime import lettura_materializzata
 
     puo_leggere_fascicolo = _api_key_valida() or _session_user_can("fascicoli.leggi")
     try:
         lettura = lettura_materializzata(id_fasc) if puo_leggere_fascicolo else None
         if puo_leggere_fascicolo and lettura is None and request.environ.get(AMBIENTE_RICALCOLO):
             return _in_preparazione()
-        result = conto_economico_fascicolo(id_fasc, lettura=lettura or {})
+        result = conto_economico_con_riscontri(id_fasc, lettura=lettura, puo_leggere_fascicolo=puo_leggere_fascicolo)
     except Exception as exc:  # la pagina mostra il messaggio, non un errore del server
         current_app.logger.exception("Conto economico del fascicolo %s non disponibile: %s", id_fasc, exc)
         return jsonify({"ok": False, "message": "Conto economico non disponibile in questo momento."}), 200
-    chiarisci_spese_da_sentenza(result, lettura)
-    if result.get("ok") and puo_leggere_fascicolo:
-        result["riscontriProcessuali"] = proietta_riscontri(lettura, "economia")
-        if lettura is None and calcolo_in_corso():
-            result["aggiornamentoPendente"] = True
     response = redacted_json_response(result, 200 if result.get("ok") else 404)
     response.headers["Cache-Control"] = "no-store"
     return response
@@ -10197,10 +10306,50 @@ def fascicolo_regia_operativa(id_fasc: str):
 @api_v1_react.post("/fascicoli/<id_fasc>/regia/applica-profilo")
 @_richiedi_auth
 def fascicolo_regia_applica_profilo(id_fasc: str):
-    ctx = _regia_context(id_fasc)
-    if "error" in ctx:
-        return ctx["error"], ctx["status"]
-    payload = _request_payload()
+    return _applica_profilo_regia(id_fasc, _request_payload())
+
+
+def _revisione_profilo_regia(repo, fascicolo) -> str:
+    from web.services.deposito_route_helpers import revisione_pacchetto
+
+    return revisione_pacchetto([{
+        "profilo": repo.get_profile_snapshot(fascicolo.id),
+        "procedura": getattr(fascicolo, "procedura_operativa_codice", ""),
+        "titolo": fascicolo.titolo, "oggetto": fascicolo.oggetto,
+        "ufficio": fascicolo.tribunale, "rg": fascicolo.rg_completo,
+        "tipo": str(fascicolo.tipo), "cliente": fascicolo.id_cliente,
+    }])
+
+
+def _scrivi_regia_fascicolo(id_fasc: str, operazione, *argomenti):
+    from pathlib import Path
+    from pct.sync import FileLock
+    from web.services.registro_letture_runtime import percorso_registro
+
+    api_key = _api_key_valida()
+    if not (api_key or _session_user_can("fascicoli.scrivi")):
+        return jsonify(ok=False, errore="Operazione non autorizzata."), 403
+    fascicolo = _fascicolo_singolo_loader()().get(id_fasc)
+    if not fascicolo or (fascicolo.id_cliente and not cliente_visibile(fascicolo.id_cliente, api_key=api_key)):
+        return jsonify(ok=False, errore="Fascicolo non trovato."), 404
+    with FileLock(str(Path(percorso_registro()).resolve().parent / "regia_profilo")):
+        ctx = _regia_context(id_fasc)
+        if "error" in ctx:
+            return ctx["error"], ctx["status"]
+        cliente_id = ctx["fascicolo"].id_cliente
+        if cliente_id and not cliente_visibile(cliente_id, api_key=api_key):
+            return jsonify(ok=False, errore="Fascicolo non trovato."), 404
+        return operazione(id_fasc, ctx, *argomenti)
+
+
+def _applica_profilo_regia(id_fasc: str, payload: dict):
+    return _scrivi_regia_fascicolo(id_fasc, _applica_profilo_regia_serializzato, payload)
+
+
+def _applica_profilo_regia_serializzato(id_fasc: str, ctx: dict, payload: dict):
+    revisione = payload.get("revisione_profilo")
+    if revisione is not None and revisione != _revisione_profilo_regia(ctx["repo"], ctx["fascicolo"]):
+        return jsonify(ok=False, errore="Il profilo o il fascicolo è cambiato. Riapri la proposta."), 409
     code = str(payload.get("profile_code") or payload.get("code") or payload.get("procedura_operativa_codice") or "").strip()
     profile = get_profile(code)
     if not profile:
@@ -10352,19 +10501,43 @@ def fascicolo_regia_document_slots(id_fasc: str):
 @api_v1_react.post("/fascicoli/<id_fasc>/document-slots/<slot_key>/link")
 @_richiedi_auth
 def fascicolo_regia_link_slot(id_fasc: str, slot_key: str):
-    ctx = _regia_context(id_fasc)
-    if "error" in ctx:
-        return ctx["error"], ctx["status"]
+    return _collega_documento_regia(id_fasc, slot_key, _request_payload())
+
+
+def _revisione_documento_regia(repo, fascicolo, slot, documento) -> str:
+    from web.services.deposito_route_helpers import revisione_pacchetto
+
+    return revisione_pacchetto([{
+        "profilo": _revisione_profilo_regia(repo, fascicolo),
+        "requisito": slot.id, "chiave": slot.slot_key, "collegato": slot.document_id,
+        "documento": documento.id, "nome": documento.nome, "sha256": documento.hash_sha256,
+    }])
+
+
+def _collega_documento_regia(id_fasc: str, slot_key: str, payload: dict):
+    return _scrivi_regia_fascicolo(id_fasc, _collega_documento_regia_serializzato, slot_key, payload)
+
+
+def _collega_documento_regia_serializzato(id_fasc: str, ctx: dict, slot_key: str, payload: dict):
     if not ctx["profile"]:
-        return jsonify({"errore": "Profilo pratica da confermare prima di collegare documenti ai requisiti.", "mock_fallback": False}), 409
-    payload = _request_payload()
+        return jsonify(errore="Profilo pratica da confermare prima di collegare documenti ai requisiti.", mock_fallback=False), 409
     document_id = str(payload.get("document_id") or payload.get("documentId") or "").strip()
     if not document_id:
-        return jsonify({"errore": "Documento non indicato.", "mock_fallback": False}), 400
-    if not any(getattr(doc, "id", "") == document_id for doc in getattr(ctx["fascicolo"], "documenti", []) or []):
-        return jsonify({"errore": "Documento reale non trovato nel fascicolo.", "mock_fallback": False}), 404
-    slot = ctx["repo"].link_slot(id_fasc, slot_key, document_id, actor=_actor_label())
-    return _jsonify_public_payload({"ok": True, "mock_fallback": False, "slot": slot.__dict__, "message": "Documento collegato allo slot."})
+        return jsonify(errore="Documento non indicato.", mock_fallback=False), 400
+    fascicolo = ctx["fascicolo"]
+    documento = next((doc for doc in fascicolo.documenti if doc.id == document_id), None)
+    if documento is None:
+        return jsonify(errore="Documento reale non trovato nel fascicolo.", mock_fallback=False), 404
+    repo = ctx["repo"]
+    slot = repo.get_slot(id_fasc, slot_key)
+    if not slot:
+        return jsonify(errore="Requisito documentale non trovato.", mock_fallback=False), 404
+    revisione = payload.get("revisione_requisito")
+    if revisione is not None and revisione != _revisione_documento_regia(repo, fascicolo, slot, documento):
+        return jsonify(errore="Il requisito o il documento è cambiato. Riapri la proposta.", mock_fallback=False), 409
+    with repo.salvataggio_unico(id_fasc):
+        collegato = repo.link_slot(id_fasc, slot_key, document_id, actor=_actor_label())
+    return _jsonify_public_payload({"ok": True, "mock_fallback": False, "slot": collegato.__dict__, "message": "Documento collegato allo slot."})
 
 
 @api_v1_react.post("/fascicoli/<id_fasc>/deposito/classifica-documenti")
@@ -10554,9 +10727,10 @@ def fascicolo_deposito_classifica_documenti(id_fasc: str):
 @api_v1_react.post("/fascicoli/<id_fasc>/document-slots/<slot_key>/validate")
 @_richiedi_auth
 def fascicolo_regia_validate_slot(id_fasc: str, slot_key: str):
-    ctx = _regia_context(id_fasc)
-    if "error" in ctx:
-        return ctx["error"], ctx["status"]
+    return _scrivi_regia_fascicolo(id_fasc, _valida_documento_regia, slot_key)
+
+
+def _valida_documento_regia(id_fasc: str, ctx: dict, slot_key: str):
     if not ctx["profile"]:
         return jsonify({"errore": "Profilo pratica da confermare prima di validare un requisito documentale.", "mock_fallback": False}), 409
     slot = ctx["repo"].get_slot(id_fasc, slot_key)
@@ -10574,8 +10748,9 @@ def fascicolo_regia_validate_slot(id_fasc: str, slot_key: str):
         audit_events=ctx["repo"].list_audit(id_fasc),
     )
     updated, results = validate_slot(slot, validation_ctx)
-    ctx["repo"].upsert_slot(updated)
-    ctx["repo"].save_validation_results(id_fasc, results, scope="slot", slot_key=slot_key)
+    with ctx["repo"].salvataggio_unico(id_fasc):
+        ctx["repo"].upsert_slot(updated)
+        ctx["repo"].save_validation_results(id_fasc, results, scope="slot", slot_key=slot.slot_key)
     return _jsonify_public_payload({"ok": True, "mock_fallback": False, "slot": updated.__dict__, "results": [item.__dict__ for item in results]})
 
 
@@ -10612,22 +10787,51 @@ def fascicolo_regia_predeposito(id_fasc: str):
 @api_v1_react.post("/fascicoli/<id_fasc>/depositi/prepara")
 @_richiedi_auth
 def fascicolo_regia_deposito_prepara(id_fasc: str):
-    ctx = _regia_context(id_fasc)
-    if "error" in ctx:
-        return ctx["error"], ctx["status"]
+    return _prepara_sessione_regia(id_fasc, _request_payload())
+
+
+def _revisione_preparazione_regia(repo, fascicolo) -> str:
+    from web.services.deposito_route_helpers import revisione_pacchetto
+
+    sessioni = repo.list_deposit_sessions(fascicolo.id)
+    ultima = sessioni[0] if sessioni else None
+    return revisione_pacchetto([{
+        "profilo": _revisione_profilo_regia(repo, fascicolo),
+        "stato": str(fascicolo.stato),
+        "aggiornamento": str(getattr(fascicolo, "modificato_il", "")),
+        "sessione": [ultima.id, ultima.status, ultima.updated_at] if ultima else [],
+        "requisiti": [(slot.id, slot.slot_key, slot.document_id) for slot in repo.list_slots(fascicolo.id)],
+        "documenti": sorted((doc.id, doc.nome, doc.hash_sha256, str(doc.tipo)) for doc in fascicolo.documenti),
+    }])
+
+
+def _prepara_sessione_regia(id_fasc: str, payload: dict):
+    return _scrivi_regia_fascicolo(id_fasc, _prepara_sessione_regia_serializzata, payload)
+
+
+def _prepara_sessione_regia_serializzata(id_fasc: str, ctx: dict, payload: dict):
     if not ctx["profile"]:
         return jsonify({"errore": "Profilo pratica da confermare prima del deposito.", "mock_fallback": False}), 409
-    result = prepare_deposit(
-        ctx["repo"],
-        fascicolo=ctx["fascicolo"],
-        profile=ctx["profile"],
-        cliente=ctx["cliente"],
-        preventivo=ctx["preventivi"][0] if ctx["preventivi"] else None,
-        conferimento=ctx["conferimenti"][0] if ctx["conferimenti"] else None,
-        parcelle=ctx["parcelle"],
-        fascicoli_manager=ctx["gf"],
-    )
-    return jsonify({"ok": True, "mock_fallback": False, "session": result["session"].__dict__, "ready": result["readiness"]["ready"]})
+    revisione = payload.get("revisione_preparazione")
+    if revisione is not None and revisione != _revisione_preparazione_regia(ctx["repo"], ctx["fascicolo"]):
+        return jsonify(errore="Il fascicolo o la sessione è cambiata. Riapri la preparazione.", mock_fallback=False), 409
+    with ctx["repo"].salvataggio_unico(id_fasc):
+        result = prepare_deposit(
+            ctx["repo"],
+            fascicolo=ctx["fascicolo"],
+            profile=ctx["profile"],
+            cliente=ctx["cliente"],
+            preventivo=ctx["preventivi"][0] if ctx["preventivi"] else None,
+            conferimento=ctx["conferimenti"][0] if ctx["conferimenti"] else None,
+            parcelle=ctx["parcelle"],
+            fascicoli_manager=ctx["gf"],
+        )
+    readiness = result["readiness"]
+    return _jsonify_public_payload({
+        "ok": True, "mock_fallback": False, "session": result["session"].__dict__, "ready": readiness["ready"],
+        "status": readiness["status"], "blockers": [item.__dict__ for item in readiness["blockers"]],
+        "warnings": [item.__dict__ for item in readiness["warnings"]],
+    })
 
 
 @api_v1_react.post("/fascicoli/<id_fasc>/depositi/invia")
@@ -10662,22 +10866,58 @@ def fascicolo_regia_deposito_invia(id_fasc: str):
     return jsonify({"ok": result["sent"], "mock_fallback": False, "session": result["session"].__dict__, "message": result["message"]}), status
 
 
+def _leggi_sessione_deposito_regia(id_fasc: str, deposito_id: str):
+    api_key = _api_key_valida()
+    if not (api_key or _session_user_can("fascicoli.leggi")):
+        return None, None, None
+    fascicolo = _fascicolo_singolo_loader()().get(id_fasc)
+    if not fascicolo or (fascicolo.id_cliente and not cliente_visibile(fascicolo.id_cliente, api_key=api_key)):
+        return None, None, None
+    repo = get_practice_engine()
+    deposito = repo.get_deposit_session(deposito_id)
+    if deposito is None or deposito.fascicolo_id != id_fasc:
+        return None, None, None
+    return repo, fascicolo, deposito
+
+
+def _scarica_prova_regia(percorso: str, cartella: Path, impronta: str, nome: str, mimetype: str):
+    file = Path(percorso).resolve()
+    if not file.is_relative_to(cartella.resolve()) or not file.is_file():
+        return jsonify(errore="File originale non disponibile."), 404
+    handle = file.open("rb")
+    try:
+        if hashlib.file_digest(handle, "sha256").hexdigest().casefold() != str(impronta).casefold():
+            handle.close()
+            return jsonify(errore="L’impronta del file non coincide con quella registrata."), 409
+        handle.seek(0)
+        risposta = send_file(handle, as_attachment=True, download_name=nome, mimetype=mimetype)
+        risposta.cache_control.no_store = True
+        return risposta
+    except Exception:
+        handle.close()
+        raise
+
+
 @api_v1_react.get("/fascicoli/<id_fasc>/depositi/<deposito_id>/timeline")
 @_richiedi_auth
 def fascicolo_regia_deposito_timeline(id_fasc: str, deposito_id: str):
-    ctx = _regia_context(id_fasc)
-    if "error" in ctx:
-        return ctx["error"], ctx["status"]
-    events = ctx["repo"].list_timeline(deposito_id)
+    repo, fascicolo, deposito = _leggi_sessione_deposito_regia(id_fasc, deposito_id)
+    if deposito is None:
+        return jsonify(errore="Sessione di deposito non trovata."), 404
+    events = [evento for evento in repo.list_timeline(deposito.id) if evento.fascicolo_id == id_fasc]
     return jsonify({"source": "repository reale", "mock_fallback": False, "timeline": [event.__dict__ for event in events]})
 
 
 @api_v1_react.post("/fascicoli/<id_fasc>/depositi/<deposito_id>/importa-ricevuta")
 @_richiedi_auth
 def fascicolo_regia_importa_ricevuta(id_fasc: str, deposito_id: str):
-    ctx = _regia_context(id_fasc)
-    if "error" in ctx:
-        return ctx["error"], ctx["status"]
+    return _scrivi_regia_fascicolo(id_fasc, _importa_ricevuta_regia, deposito_id)
+
+
+def _importa_ricevuta_regia(id_fasc: str, ctx: dict, deposito_id: str):
+    deposito = ctx["repo"].get_deposit_session(deposito_id)
+    if deposito is None or deposito.fascicolo_id != id_fasc:
+        return jsonify(errore="Sessione di deposito non trovata."), 404
     if not ctx["profile"]:
         return jsonify({"errore": "Profilo pratica da confermare prima di registrare ricevute di deposito.", "mock_fallback": False}), 409
     payload = _request_payload()
@@ -10687,32 +10927,192 @@ def fascicolo_regia_importa_ricevuta(id_fasc: str, deposito_id: str):
         uploaded = next(iter(request.files.values()))
         original_name = uploaded.filename or "ricevuta.bin"
         original_bytes = uploaded.read()
-    result = import_receipt(
-        ctx["repo"],
-        deposito_id=deposito_id,
-        fascicolo_id=id_fasc,
-        channel=getattr(ctx["profile"], "channel", ""),
-        payload=payload,
-        original_bytes=original_bytes,
-        original_name=original_name,
-        source="import_guidato_api",
+    return _salva_ricevuta_regia(ctx["repo"], deposito, payload, original_bytes, original_name, "import_guidato_api")
+
+
+def _revisione_ricevuta_regia(deposito, documento) -> str:
+    from web.services.deposito_route_helpers import revisione_pacchetto
+
+    return revisione_pacchetto([{"sessione": deposito.__dict__, "documento": documento.id,
+                                 "nome": documento.nome, "sha256": documento.hash_sha256}])
+
+
+def _importa_ricevuta_regia_da_archivio(id_fasc: str, deposito_id: str, proposta: dict):
+    return _scrivi_regia_fascicolo(id_fasc, _importa_ricevuta_regia_da_archivio_serializzata, deposito_id, proposta)
+
+
+def _importa_ricevuta_regia_da_archivio_serializzata(id_fasc: str, ctx: dict, deposito_id: str, proposta: dict):
+    from web.services.archivio_letture_runtime import _bytes_documento
+
+    repo = ctx["repo"]
+    deposito = repo.get_deposit_session(deposito_id)
+    if deposito is None or deposito.fascicolo_id != id_fasc:
+        return jsonify(errore="Sessione di deposito non trovata."), 404
+    if not ctx["profile"]:
+        return jsonify(errore="Conferma prima il profilo procedurale del fascicolo."), 409
+    documento = next((doc for doc in ctx["fascicolo"].documenti if doc.id == proposta["documento"]), None)
+    if documento is None or proposta["revisione"] != _revisione_ricevuta_regia(deposito, documento):
+        return jsonify(errore="La sessione o il documento è cambiato. Riapri la proposta."), 409
+    tipo = proposta["tipo"]
+    if tipo not in _tipi_ricevuta_regia(deposito.channel):
+        return jsonify(errore="Il tipo di ricevuta non è previsto per il canale della sessione."), 400
+    nome = documento.nome_originale or documento.nome
+    contenuto = _bytes_documento(id_fasc, documento)
+    impronta = hashlib.sha256(contenuto).hexdigest()
+    if not contenuto or impronta.casefold() != str(documento.hash_sha256).casefold():
+        return jsonify(errore="L’impronta dell’originale non coincide con quella dell’archivio."), 409
+    return _salva_originale_ricevuta_regia(repo, deposito, {
+        "receipt_type": tipo, "positive": proposta["positivo"],
+        "documento_archiviato_id": documento.id,
+    }, contenuto, nome, "import_guidato_lex_archivio")
+
+
+def _tipi_ricevuta_regia(canale: str) -> set[str]:
+    from pct.practice_engine.models import ReceiptType
+    from pct.practice_engine.state_machine import tipi_esito_finale
+
+    tipi = tipi_esito_finale(canale) | {ReceiptType.ALTRO.value}
+    if canale in {"PCT_CIVILE", "PCT_LAVORO", "PST_GDP", "SIGP_GDP", "PEC", "PEC_ONLY"}:
+        tipi |= {ReceiptType.ACCETTAZIONE_PEC.value, ReceiptType.CONSEGNA_PEC.value,
+                 ReceiptType.CONTROLLI_AUTOMATICI.value}
+    return tipi
+
+
+def _salva_originale_ricevuta_regia(repo, deposito, payload: dict, contenuto: bytes, nome: str, fonte: str):
+    impronta = hashlib.sha256(contenuto).hexdigest()
+    precedente = next((r for r in repo.list_receipts(deposito.id)
+                       if r.fascicolo_id == deposito.fascicolo_id and r.original_hash_sha256.casefold() == impronta), None)
+    if precedente:
+        if precedente.receipt_type != payload["receipt_type"] or precedente.positive != payload["positive"]:
+            return jsonify(errore="Il file è già registrato con un tipo o un esito diverso."), 409
+        return _jsonify_public_payload({"ok": True, "giaRegistrata": True, "receipt": precedente.__dict__,
+                                       "session": deposito.__dict__})
+    return _salva_ricevuta_regia(repo, deposito, payload, contenuto, nome, fonte)
+
+
+def _dati_conferma_caricamento_regia(repo, deposito) -> dict:
+    from web.services.deposito_route_helpers import revisione_pacchetto
+
+    ricevute = repo.list_receipts(deposito.id)
+    return {
+        "fascicolo": deposito.fascicolo_id, "deposito": deposito.id,
+        "utente": str(g.utente_corrente.id), "studio": session.get("tenant_slug"),
+        "revisione": revisione_pacchetto([deposito.__dict__, {"ricevute": [r.id for r in ricevute]}]),
+    }
+
+
+@api_v1_react.route("/fascicoli/<id_fasc>/depositi/<deposito_id>/ricevute/carica", methods=["GET", "POST"])
+@_richiedi_auth
+def fascicolo_regia_carica_ricevuta(id_fasc: str, deposito_id: str):
+    from flask import render_template
+    from itsdangerous import URLSafeTimedSerializer
+
+    if not (_session_user_can("fascicoli.leggi") and _session_user_can("fascicoli.scrivi")):
+        return jsonify(errore="Operazione non autorizzata."), 403
+    repo, fascicolo, deposito = _leggi_sessione_deposito_regia(id_fasc, deposito_id)
+    if deposito is None:
+        return jsonify(errore="Sessione di deposito non trovata."), 404
+    firmatario = URLSafeTimedSerializer(current_app.secret_key, salt="ricevuta-regia-caricamento")
+    dati = {}
+    status = 200
+    if request.method == "POST":
+        esito = current_app.make_response(_scrivi_regia_fascicolo(
+            id_fasc, _carica_ricevuta_regia_serializzata, deposito_id, firmatario,
+        ))
+        dati = esito.get_json() or {}
+        status = esito.status_code
+        repo, fascicolo, deposito = _leggi_sessione_deposito_regia(id_fasc, deposito_id)
+        if deposito is None:
+            return jsonify(errore="Sessione di deposito non trovata."), 404
+    risposta = current_app.make_response((render_template(
+        "ricevuta_regia_caricamento.html", fascicolo=fascicolo, deposito=deposito, dati=dati,
+        tipi=sorted(_tipi_ricevuta_regia(deposito.channel)),
+        conferma=firmatario.dumps(_dati_conferma_caricamento_regia(repo, deposito)),
+    ), status))
+    risposta.cache_control.no_store = True
+    return risposta
+
+
+def _carica_ricevuta_regia_serializzata(id_fasc: str, ctx: dict, deposito_id: str, firmatario):
+    from itsdangerous import BadData
+    from web.services.archivio_letture_runtime import BYTE_MASSIMI_EMAIL
+
+    repo = ctx["repo"]
+    deposito = repo.get_deposit_session(deposito_id)
+    if deposito is None or deposito.fascicolo_id != id_fasc:
+        return jsonify(errore="Sessione di deposito non trovata."), 404
+    if not ctx["profile"]:
+        return jsonify(errore="Conferma prima il profilo procedurale del fascicolo."), 409
+    try:
+        attestazione = firmatario.loads(request.form.get("conferma", ""), max_age=900)
+    except BadData:
+        return jsonify(errore="La conferma è scaduta o non valida. Seleziona nuovamente il file."), 409
+    if attestazione != _dati_conferma_caricamento_regia(repo, deposito):
+        return jsonify(errore="La sessione è cambiata. Controlla i dati e seleziona nuovamente il file."), 409
+
+    tipo = request.form.get("tipo", "")
+    esito = request.form.get("esito", "")
+    if tipo not in _tipi_ricevuta_regia(deposito.channel) or esito not in {"positivo", "negativo"}:
+        return jsonify(errore="Seleziona il tipo di ricevuta e l’esito riportato nell’originale."), 400
+    caricato = request.files.get("originale")
+    nome = Path(str(caricato.filename or "").replace(chr(92), "/")).name if caricato else ""
+    if not nome:
+        return jsonify(errore="Seleziona il file originale della ricevuta."), 400
+    contenuto = caricato.stream.read(BYTE_MASSIMI_EMAIL + 1)
+    if not contenuto or len(contenuto) > BYTE_MASSIMI_EMAIL:
+        return jsonify(errore="Il file è vuoto o supera la dimensione consentita."), 400
+    return _salva_originale_ricevuta_regia(
+        repo, deposito, {"receipt_type": tipo, "positive": esito == "positivo"},
+        contenuto, nome, "import_guidato_lex_caricamento",
     )
-    return jsonify({"ok": True, "mock_fallback": False, "receipt": result["receipt"].__dict__, "session": result["session"].__dict__ if result["session"] else None})
+
+
+def _salva_ricevuta_regia(repo, deposito, payload: dict, original_bytes: bytes | None, original_name: str, source: str):
+    with repo.salvataggio_unico(deposito.fascicolo_id):
+        result = import_receipt(
+            repo,
+            deposito_id=deposito.id,
+            fascicolo_id=deposito.fascicolo_id,
+            channel=deposito.channel,
+            payload=payload,
+            original_bytes=original_bytes,
+            original_name=original_name,
+            source=source,
+        )
+    return _jsonify_public_payload({"ok": True, "mock_fallback": False, "receipt": result["receipt"].__dict__,
+                                   "session": result["session"].__dict__})
 
 
 @api_v1_react.get("/fascicoli/<id_fasc>/depositi/<deposito_id>/evidence-pack")
 @_richiedi_auth
 def fascicolo_regia_evidence_pack(id_fasc: str, deposito_id: str):
-    ctx = _regia_context(id_fasc)
-    if "error" in ctx:
-        return ctx["error"], ctx["status"]
-    existing = ctx["repo"].get_evidence_pack(deposito_id)
-    if not existing:
-        existing = ensure_evidence_pack(ctx["repo"], fascicolo=ctx["fascicolo"], profile=ctx["profile"], deposito_id=deposito_id)
-    path = Path(existing.path)
-    if not path.exists():
-        return jsonify({"errore": "Evidence pack non disponibile.", "mock_fallback": False}), 404
-    return send_file(path, as_attachment=True, download_name=path.name, mimetype="application/zip")
+    repo, fascicolo, deposito = _leggi_sessione_deposito_regia(id_fasc, deposito_id)
+    if deposito is None:
+        return jsonify(errore="Sessione di deposito non trovata."), 404
+    existing = repo.get_evidence_pack(deposito.id)
+    if not existing or existing.fascicolo_id != id_fasc or existing.created_at < deposito.updated_at:
+        profile = get_profile(deposito.profile_id)
+        existing = ensure_evidence_pack(repo, fascicolo=fascicolo, profile=profile, deposito_id=deposito.id)
+    return _scarica_prova_regia(
+        existing.path, repo.evidence_dir / id_fasc / deposito.id,
+        existing.hash_sha256, f"{existing.id}.zip", "application/zip",
+    )
+
+
+@api_v1_react.get("/fascicoli/<id_fasc>/depositi/<deposito_id>/ricevute/<ricevuta_id>/originale")
+@_richiedi_auth
+def fascicolo_regia_originale_ricevuta(id_fasc: str, deposito_id: str, ricevuta_id: str):
+    repo, _, deposito = _leggi_sessione_deposito_regia(id_fasc, deposito_id)
+    if deposito is None:
+        return jsonify(errore="Sessione di deposito non trovata."), 404
+    ricevuta = next((r for r in repo.list_receipts(deposito.id)
+                    if r.id == ricevuta_id and r.fascicolo_id == id_fasc), None)
+    if ricevuta is None:
+        return jsonify(errore="Ricevuta non trovata."), 404
+    return _scarica_prova_regia(
+        ricevuta.original_path, repo.receipts_dir / id_fasc / deposito.id,
+        ricevuta.original_hash_sha256, ricevuta.original_name, "application/octet-stream",
+    )
 
 
 @api_v1_react.post("/preventivi/<preventivo_id>/apri-fascicolo")
@@ -11661,14 +12061,14 @@ def strumenti_legali_react():
 
 @api_v1_react.post("/strumenti-legali/calcola")
 @_richiedi_auth
-def strumenti_legali_calcola_react():
+def strumenti_legali_calcola_react(*, dati_operazione: dict[str, Any] | None = None):
     """Esegue un calcolo della suite riusando i metodi già in produzione."""
 
     from pct.calcolatori.schema import schema_calcolatore
     from pct.strumenti_legali import GestioneStrumentiLegali
     from web.blueprints.strumenti_legali import TOOL_METHODS
 
-    payload = request.get_json(silent=True) or {}
+    payload = dati_operazione if dati_operazione is not None else (request.get_json(silent=True) or {})
     tool = str(payload.get("tool") or "").strip()
     if not schema_calcolatore(tool) or tool not in TOOL_METHODS:
         return jsonify({"ok": False, "errore": "Strumento non disponibile in questa vista."}), 200
@@ -11691,7 +12091,7 @@ def strumenti_legali_calcola_react():
 
 @api_v1_react.post("/strumenti-legali/scadenza")
 @_richiedi_auth
-def strumenti_legali_scadenza_react():
+def strumenti_legali_scadenza_react(*, dati_operazione: dict[str, Any] | None = None, proposta_attesa: dict | None = None):
     """Porta nello scadenziario una scadenza proposta da un calcolatore, ricalcolata sul server."""
 
     from pct.calcolatori.schema import schema_calcolatore
@@ -11701,7 +12101,7 @@ def strumenti_legali_scadenza_react():
 
     if not _scadenziario_can_write():
         return jsonify({"ok": False, "errore": "Serve il permesso di scrittura sullo scadenziario."}), 403
-    payload = request.get_json(silent=True) or {}
+    payload = dati_operazione if dati_operazione is not None else (request.get_json(silent=True) or {})
     tool = str(payload.get("tool") or "").strip()
     if not schema_calcolatore(tool) or tool not in TOOL_METHODS:
         return jsonify({"ok": False, "errore": "Strumento non disponibile."}), 400
@@ -11721,7 +12121,7 @@ def strumenti_legali_scadenza_react():
             tool=tool, dati=dati, indice=indice, id_fascicolo=id_fascicolo,
             calcola=lambda nome, valori: getattr(gestore, TOOL_METHODS[nome])(valori),
             scadenziario=get_scadenziario(), oggi=_deadline_today_rome(), id_utente=_current_user_id(),
-            collega_agenda=_sync_calculated_deadline_to_agenda,
+            collega_agenda=_sync_calculated_deadline_to_agenda, proposta_attesa=proposta_attesa,
         )
     except ValueError as exc:
         corpo, stato = {"ok": False, "errore": str(exc)}, 400
@@ -11729,6 +12129,26 @@ def strumenti_legali_scadenza_react():
         current_app.logger.exception("Scadenza da strumento non creata: %s", exc)
         corpo, stato = {"ok": False, "errore": "Scadenza non creata."}, 500
     return jsonify(corpo), stato
+
+
+def dashboard_payload_for_request(*, refresh: bool = False, allow_stale: bool = True) -> tuple[dict[str, Any], dict[str, Any]]:
+    payload, meta = get_dashboard_payload_swr(
+        _dashboard_cache_key(),
+        _dashboard_stable_key(),
+        _build_dashboard_payload,
+        day=oggi_rome().isoformat(),
+        refresh=refresh,
+        allow_stale=allow_stale,
+    )
+    payload = dict(payload)
+    payload["cache"] = {
+        "hit": bool(meta.get("hit")),
+        "stale": bool(meta.get("stale")),
+        "shared": bool(meta.get("shared")),
+        "age_seconds": int(meta.get("age_seconds") or 0),
+        "ttl_seconds": int(DASHBOARD_CACHE_TTL_SECONDS),
+    }
+    return payload, meta
 
 
 @api_v1_react.get("/dashboard")
@@ -11739,22 +12159,7 @@ def dashboard():
         # `stale=0`: il client sta riallineando un quadro mostrato in attesa e
         # vuole il dato aggiornato (senza forzare il ricalcolo se è già fresco).
         allow_stale = str(request.args.get("stale", "1") or "1").lower() not in {"0", "false", "no"}
-        payload, meta = get_dashboard_payload_swr(
-            _dashboard_cache_key(),
-            _dashboard_stable_key(),
-            _build_dashboard_payload,
-            day=oggi_rome().isoformat(),
-            refresh=refresh,
-            allow_stale=allow_stale,
-        )
-        payload = dict(payload)
-        payload["cache"] = {
-            "hit": bool(meta.get("hit")),
-            "stale": bool(meta.get("stale")),
-            "shared": bool(meta.get("shared")),
-            "age_seconds": int(meta.get("age_seconds") or 0),
-            "ttl_seconds": int(DASHBOARD_CACHE_TTL_SECONDS),
-        }
+        payload, meta = dashboard_payload_for_request(refresh=refresh, allow_stale=allow_stale)
         response = jsonify(payload)
         response.headers["X-IUSENTRA-Cache"] = "STALE" if meta.get("stale") else ("HIT" if meta.get("hit") else "MISS")
         response.headers["Cache-Control"] = "no-store, max-age=0"
@@ -12964,6 +13369,21 @@ def calendari_demo_connect():
     return jsonify(result), 200 if result.get("ok") else 400
 
 
+@api_v1_react.get("/calendari/<provider>/avvia-collegamento")
+@_richiedi_auth
+def calendari_avvio_collegamento(provider: str):
+    if provider not in {"google", "microsoft"}:
+        return jsonify({"ok": False, "message": "Fornitore calendario non supportato."}), 404
+    if not _puo_configurare_impostazioni() or not g.get("utente_corrente"):
+        return jsonify({"ok": False, "message": "Permesso impostazioni richiesto."}), 403
+    result = calendar_oauth_connect(provider, avvio_lex=True)
+    if not result.get("ok"):
+        return jsonify(result), 400
+    risposta = redirect(result["auth_url"])
+    risposta.cache_control.no_store = True
+    return risposta
+
+
 @api_v1_react.post("/calendari/google/connect")
 @_richiedi_auth
 def calendari_google_connect():
@@ -12979,6 +13399,8 @@ def calendari_google_callback():
     if not _puo_configurare_impostazioni():
         return jsonify({"ok": False, "message": "Permesso impostazioni richiesto.", "errors": {"permission": "Permesso insufficiente."}}), 403
     result = calendar_oauth_callback("google", request.args)
+    if result.get("ok") and result.pop("avvio_lex", False):
+        return redirect(url_for("impostazioni_calendario"))
     return jsonify(result), 200 if result.get("ok") else 400
 
 
@@ -12997,6 +13419,8 @@ def calendari_microsoft_callback():
     if not _puo_configurare_impostazioni():
         return jsonify({"ok": False, "message": "Permesso impostazioni richiesto.", "errors": {"permission": "Permesso insufficiente."}}), 403
     result = calendar_oauth_callback("microsoft", request.args)
+    if result.get("ok") and result.pop("avvio_lex", False):
+        return redirect(url_for("impostazioni_calendario"))
     return jsonify(result), 200 if result.get("ok") else 400
 
 
@@ -13119,7 +13543,7 @@ def amministrazione_product_readiness():
 
 @api_v1_react.get("/amministrazione/consistenza-dati")
 @_richiedi_auth
-def amministrazione_data_consistency():
+def amministrazione_data_consistency(*, event_filters=None):
     """Centro read-only: legge esclusivamente il backend SQL del tenant."""
 
     utente = g.get("utente_corrente")
@@ -13135,13 +13559,16 @@ def amministrazione_data_consistency():
         if backend is None:
             raise RuntimeError("Backend SQL del tenant non disponibile.")
         tenant = getattr(g, "tenant", None)
+        filters = event_filters if event_filters is not None else {
+            "event_status": request.args.get("stato_eventi", ""),
+            "event_query": request.args.get("q_eventi", ""),
+            "event_page": max(1, min(request.args.get("pagina_eventi", 1, type=int) or 1, 1000000)),
+        }
         return jsonify(
             build_data_consistency_payload(
                 studio_db=backend,
                 tenant_slug=str(getattr(tenant, "slug", "") or ""),
-                event_status=request.args.get("stato_eventi", ""),
-                event_query=request.args.get("q_eventi", ""),
-                event_page=max(1, min(request.args.get("pagina_eventi", 1, type=int) or 1, 1000000)),
+                **filters,
             )
         )
     except Exception as exc:
@@ -13192,6 +13619,12 @@ def fatturazione_nuova_page():
         return jsonify(build_react_fatturazione_error_payload("Sessione utente richiesta.", route="/fatturazione/nuova")), 403
     if not _puo_leggere_fatturazione():
         return jsonify(build_react_fatturazione_error_payload("Permesso fatturazione.leggi richiesto.", route="/fatturazione/nuova")), 403
+    id_preventivo = str(request.args.get("id_preventivo") or "").strip()
+    if id_preventivo:
+        preventivo = get_preventivi_readonly().get_preventivo(id_preventivo)
+        if not preventivo or not _preventivo_visibile(preventivo):
+            return jsonify(build_react_fatturazione_error_payload("Preventivo non disponibile.", route="/fatturazione/nuova")), 404
+
     try:
         return jsonify(
             build_react_fatturazione_payload(
@@ -13237,6 +13670,12 @@ def fatturazione_nuova_crea():
     payload, error_response = _request_json_object()
     if error_response is not None:
         return error_response
+
+    id_preventivo = str(payload.get("id_preventivo") or "").strip()
+    if id_preventivo:
+        preventivo = get_preventivi_readonly().get_preventivo(id_preventivo)
+        if not preventivo or not _preventivo_visibile(preventivo):
+            return jsonify({"ok": False, "message": "Preventivo non disponibile.", "errors": {"id_preventivo": "Preventivo non disponibile."}, "item": None}), 404
 
     try:
         result, status = create_react_fattura(
@@ -13615,23 +14054,40 @@ def incassi_pagamenti_page():
         ), 200
 
 
-@api_v1_react.post("/incassi-pagamenti/esporta")
+@api_v1_react.route("/incassi-pagamenti/esporta", methods=["GET", "POST"])
 @_richiedi_auth
 def incassi_pagamenti_esporta():
     utente = g.get("utente_corrente")
     if not utente or not _puo_leggere_fatturazione():
         return jsonify({"ok": False, "message": "Permesso fatturazione.leggi richiesto."}), 403
-    from web.services.react_incassi_pagamenti_bridge import export_incassi_selection_csv
+    from web.services.clienti_visibilita import loader_clienti_visibili
+    from web.services.react_incassi_pagamenti_bridge import export_incassi_selection_csv, export_incassi_visibili
     import json
     try:
-        selection = json.loads(request.form.get("selezione", "[]"))
+        clienti_ammessi = loader_clienti_visibili(get_clienti)
+        clienti = {cliente.id: cliente for cliente in clienti_ammessi().tutti(stato=None)}
+        fatturazione = get_fatturazione()
+        pagamenti = get_pagamenti()
         payload = build_react_incassi_pagamenti_payload(
-            get_fatturazione=get_fatturazione, get_pagamenti=get_pagamenti,
-            get_clienti=get_clienti, current_user=utente,
+            get_fatturazione=lambda: fatturazione, get_pagamenti=lambda: pagamenti,
+            get_clienti=clienti_ammessi, current_user=utente,
         )
         if payload.get("warnings"):
             return jsonify({"ok": False, "message": "Archivi non verificabili. Attendi il ripristino prima di esportare."}), 503
-        content = export_incassi_selection_csv(payload["cardRecords"], selection)
+        query = request.args if request.method == "GET" else {}
+        righe = export_incassi_visibili(
+            payload["cardRecords"], fatturazione=fatturazione, pagamenti=pagamenti, clienti=clienti,
+            carica_fascicolo=get_fascicoli().get if utente.ha_permesso("fascicoli.leggi") else None,
+            riepilogo=query.get("riepilogo", ""), id_cliente=query.get("id_cliente", ""),
+            id_pagamento=query.get("id_pagamento", ""),
+        )
+        if request.method == "GET":
+            if not query.get("riepilogo") and not query.get("id_pagamento"):
+                return jsonify({"ok": False, "message": "Indica un riepilogo o un collegamento da esportare."}), 400
+            selection = [riga["id"] for riga in righe]
+        else:
+            selection = json.loads(request.form.get("selezione", "[]"))
+        content = export_incassi_selection_csv(righe, selection)
         get_utenti().registra_evento(
             "pagamenti.esporta_selezione", id_utente=str(getattr(utente, "id", "")),
             username=str(getattr(utente, "username", "")), risorsa_tipo="pagamento",
@@ -14914,26 +15370,15 @@ def template_atti_compila_page(model_code: str):
             _contesto_compilatore,
             _get_gp,
             _resolve_compiler_context,
+            _selezione_compilatore,
         )
 
         requested_model_code = str(model_code or "").strip()
         guide_code = str(request.args.get("guida_pratica") or request.args.get("codice_guida") or "").strip()
         origin = str(request.args.get("origine") or request.args.get("source") or "").strip().lower()
         free_editor = str(request.args.get("editor_libero") or "").strip().lower() in {"1", "true", "si", "yes"}
-        selected_fascicolo = None
-        selected_fascicolo_id = str(
-            request.args.get("id_fascicolo")
-            or request.args.get("case_id")
-            or request.form.get("id_fascicolo")
-            or request.form.get("case_id")
-            or ""
-        ).strip()
-        if selected_fascicolo_id:
-            try:
-                selected_fascicolo = get_fascicoli().get(selected_fascicolo_id)
-            except Exception:
-                selected_fascicolo = None
         if guide_code or origin == "guida_pratica":
+            _, _, _, selected_fascicolo = _selezione_compilatore(model_code)
             guide_target = _guide_template_target_code(
                 model_code=model_code,
                 guide_code=guide_code,
@@ -15130,6 +15575,8 @@ def template_atti_compila_page(model_code: str):
                 ),
             }
         )
+    except HTTPException as exc:
+        return jsonify({"ok": False, "message": str(exc.description), "baseFields": [], "extraFields": []}), exc.code
     except Exception as exc:
         current_app.logger.exception("Errore compilatore Template Atti React bridge: %s", exc)
         return jsonify(
@@ -16273,7 +16720,30 @@ def preventivi_conferimento_detail_page(id_conferimento: str):
         get_fascicoli=get_fascicoli,
         id_conferimento=id_conferimento,
     )
+    if status == 200 and result.get("item"):
+        result["item"]["canWrite"] = _puo_scrivere_preventivi()
     return jsonify(result), status
+
+
+@api_v1_react.post("/preventivi/conferimento/<id_conferimento>/workflow/firma-studio")
+@_richiedi_auth
+def preventivi_conferimento_firma_studio(id_conferimento: str):
+    if not g.get("utente_corrente") or not _puo_scrivere_preventivi():
+        return jsonify({"ok": False, "message": "Permesso fatturazione.scrivi richiesto."}), 403
+    from pct.preventivi_sql_writer import PreventiviConflict
+    from web.blueprints.preventivi import esegui_firma_conferimento_studio
+
+    payload, error_response = _request_json_object()
+    if error_response is not None:
+        return error_response
+    try:
+        esito = esegui_firma_conferimento_studio(id_conferimento, revisione_attesa=str(payload.get("revision") or ""))
+    except PreventiviConflict as exc:
+        return jsonify({"ok": False, "message": str(exc)}), 409
+    if esito is None:
+        return jsonify({"ok": False, "message": "Conferimento non disponibile."}), 404
+    messaggi, destinazione = esito
+    return jsonify({"ok": True, "message": " ".join(testo for testo, _ in messaggi), "redirect_href": destinazione})
 
 
 @api_v1_react.post("/preventivi/<id_preventivo>/workflow/<azione>")
@@ -16287,13 +16757,31 @@ def preventivi_workflow(id_preventivo: str, azione: str):
     azioni = {
         "invia": preventivi_bp.esegui_invio_cliente,
         "accetta-studio": preventivi_bp.esegui_accettazione_studio,
+        "aggiungi-rata": preventivi_bp.esegui_aggiunta_rata_preventivo,
+        "revisione": preventivi_bp.esegui_revisione_preventivo,
         "elimina": preventivi_bp.esegui_eliminazione_preventivo,
     }
     esegui = azioni.get(azione)
     if esegui is None:
         return jsonify({"ok": False, "message": "Azione non prevista.", "errors": {"azione": azione}}), 404
+    from pct.preventivi_sql_writer import PreventiviConflict
+
+    preventivo = get_preventivi_readonly().get_preventivo(id_preventivo)
+    if not preventivo or not _preventivo_visibile(preventivo):
+        return jsonify({"ok": False, "message": "Preventivo non disponibile.", "errors": {}}), 404
+    raw_payload = request.get_json(silent=True)
+    payload = raw_payload if isinstance(raw_payload, dict) else {}
     try:
-        esito = esegui(id_preventivo)
+        if azione == "aggiungi-rata":
+            esito = esegui(id_preventivo, payload=payload)
+        elif azione == "revisione" or (azione == "accetta-studio" and "revision" in payload):
+            esito = esegui(id_preventivo, revisione_attesa=str(payload.get("revision") or ""))
+        else:
+            esito = esegui(id_preventivo)
+    except PreventiviConflict as exc:
+        return jsonify({"ok": False, "message": str(exc), "errors": {"revision": str(exc)}}), 409
+    except ValueError:
+        return jsonify({"ok": False, "message": "Controlla i dati inseriti.", "errors": {}}), 400
     except Exception:
         current_app.logger.exception("Azione %s sul preventivo %s non riuscita", azione, id_preventivo)
         return jsonify({"ok": False, "message": "Operazione non riuscita: riprova fra poco.", "errors": {}}), 500
@@ -16308,6 +16796,17 @@ def preventivi_workflow(id_preventivo: str, azione: str):
         "redirect_href": destinazione,
         "errors": {},
     }), 200
+
+
+def _preventivo_visibile(voce) -> bool:
+    if voce.id_cliente and not cliente_visibile(voce.id_cliente):
+        return False
+    if not voce.id_fascicolo:
+        return True
+    if not g.utente_corrente.ha_permesso("fascicoli.leggi"):
+        return False
+    fascicolo = get_fascicoli().get(voce.id_fascicolo)
+    return bool(fascicolo and (not fascicolo.id_cliente or fascicolo.id_cliente == voce.id_cliente))
 
 
 @api_v1_react.post("/preventivi/<id_preventivo>/stato")
@@ -16328,6 +16827,7 @@ def preventivi_aggiorna_stato(id_preventivo: str):
         get_preventivi=get_preventivi,
         get_utenti=get_utenti,
         current_user=utente,
+        record_visible=_preventivo_visibile,
         id_preventivo=id_preventivo,
         payload=payload,
         ip_address=request.remote_addr or "",
@@ -16353,6 +16853,7 @@ def preventivi_conferimento_aggiorna_stato(id_conferimento: str):
         get_preventivi=get_preventivi,
         get_utenti=get_utenti,
         current_user=utente,
+        record_visible=_preventivo_visibile,
         id_conferimento=id_conferimento,
         payload=payload,
         ip_address=request.remote_addr or "",
@@ -16840,20 +17341,20 @@ def agenda():
 
 @api_v1_react.get("/agenda/lavorazione")
 @_richiedi_auth
-def agenda_lavorazione():
+def agenda_lavorazione(*, event_id=None):
     """Ciò che il software ha preparato per un impegno: proposte da confermare, prove, collegamento, prossimo passo."""
     from web.services.react_agenda_lavorazione_bridge import build_agenda_lavorazione_payload
 
     try:
         email_db_path = Path(_tenant_cfg_value("EMAIL_CASELLA_DB", "./email/casella.json"))
         payload = build_agenda_lavorazione_payload(
-            request.args.get("id", ""),
+            request.args.get("id", "") if event_id is None else event_id,
             agenda_loader=get_agenda,
             scadenziario_loader=get_scadenziario,
             pec_audit_db=str(email_db_path.parent / "pec_audit.sqlite"),
             tenant_id=_tenant_runtime_label(),
             fascicoli_loader=get_fascicoli,
-            fascicolo_suggerito=request.args.get("fascicolo", ""),
+            fascicolo_suggerito=request.args.get("fascicolo", "") if event_id is None else "",
         )
         return jsonify(payload), 200 if payload.get("ok") else 404
     except Exception as exc:

@@ -295,18 +295,30 @@ def elimina(id_parcella: str):
 
 # ================================================================ PDF
 
+def _documento_fatturazione_leggibile(id_parcella: str):
+    from web.services.clienti_visibilita import cliente_visibile
+
+    user = g.get("utente_corrente")
+    if not user or not user.ha_permesso("fatturazione.leggi"):
+        abort(403)
+    documento = _get_gf().get(id_parcella)
+    if not documento or (documento.id_cliente and not cliente_visibile(documento.id_cliente)):
+        abort(404)
+    fascicolo = None
+    if documento.id_fascicolo:
+        if not user.ha_permesso("fascicoli.leggi"):
+            abort(404)
+        fascicolo = get_fascicoli().get(documento.id_fascicolo)
+        if not fascicolo or (fascicolo.id_cliente and fascicolo.id_cliente != documento.id_cliente):
+            abort(404)
+    return documento, fascicolo
+
+
 @fatturazione.route("/<id_parcella>/pdf", methods=["GET"])
 @_richiedi_login
 def pdf(id_parcella: str):
-    user = g.get("utente_corrente")
-    if not user or not getattr(user, "ha_permesso", lambda _permission: False)("fatturazione.leggi"):
-        abort(403)
-    gf = _get_gf()
-    p = gf.get(id_parcella)
-    if not p:
-        abort(404)
+    p, fascicolo = _documento_fatturazione_leggibile(id_parcella)
     cliente = get_clienti().get(p.id_cliente)
-    fascicolo = get_fascicoli().get(p.id_fascicolo) if p.id_fascicolo else None
     tenant_config = _tenant_fatturazione_config()
     buf = _genera_pdf(p, cliente, fascicolo, tenant_config)
     personalized = p.dati_personalizzati if isinstance(getattr(p, "dati_personalizzati", None), dict) else {}
@@ -333,10 +345,7 @@ def xml_fattura_pa(id_parcella: str):
     from flask import jsonify
     from pct.fattura_pa import FatturaPAValidationError
     from web.services.react_fatturazione_archive_actions import _is_proforma, _xml_bytes
-    gf = _get_gf()
-    p = gf.get(id_parcella)
-    if not p:
-        abort(404)
+    p, _ = _documento_fatturazione_leggibile(id_parcella)
     if _is_proforma(p):
         return jsonify(ok=False, message="La proforma non è una fattura elettronica: conferma il documento prima di preparare l’XML."), 409
     cliente = get_clienti().get(p.id_cliente)

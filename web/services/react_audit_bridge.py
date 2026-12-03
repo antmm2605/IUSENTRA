@@ -68,10 +68,15 @@ def _filters_from_query(query: Any) -> dict[str, str]:
     getter = getattr(query, "get", None)
     if not callable(getter):
         return {"id_utente": "", "azione": ""}
-    return {
-        "id_utente": _text(getter("id_utente", "")),
-        "azione": _text(getter("azione", "")),
-    }
+    filtri = {"id_utente": _text(getter("id_utente", "")), "azione": _text(getter("azione", ""))}
+    for chiave in ("da", "a"):
+        valore = _text(getter(chiave, ""))
+        if valore:
+            try:
+                filtri[chiave] = datetime.strptime(valore, "%Y-%m-%d").date().isoformat()
+            except ValueError:
+                continue
+    return filtri
 
 
 def _safe_string(value: Any) -> str:
@@ -189,7 +194,11 @@ def _base_actions(route: str) -> dict[str, Any]:
 
 
 def _events_for_view(manager: Any, filters: dict[str, str], limit: int = 200) -> list[Any]:
+    limiti = {chiave: filters[chiave] for chiave in ("da", "a") if filters.get(chiave)}
+    if "a" in limiti:
+        limiti["a"] += "T23:59:59.999999"
     return manager.audit_log(
+        **limiti,
         id_utente=filters["id_utente"],
         azione=filters["azione"],
         limit=limit,

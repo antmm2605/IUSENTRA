@@ -35,14 +35,14 @@ export const penaleApi = {
   scheda: (codice: string, ufficio: string, ruoli: string[]) =>
     ensureJson<{ atto: SchedaAtto; contestuali: Array<{ codice: string; nome: string }> }>(
       `${radice}/atti/${encodeURIComponent(codice)}?${new URLSearchParams({ ufficio, ruoli: ruoli.join(',') })}`),
-  prepara: (fid: string, dati: { atto: string; ufficio: string; soggetti: string[]; file: FileScelto[]; dati: Record<string, unknown>; procuraSpeciale: boolean }, id = '') =>
+  prepara: (fid: string, dati: { atto: string; ufficio: string; soggetti: string[]; file: FileScelto[]; dati: Record<string, unknown>; procuraSpeciale: boolean; revisionePreparazione?: string }, id = '') =>
     invia<{ deposito: Deposito; scheda: SchedaPortale }>(`${base(fid)}/depositi${id ? `/${id}` : ''}`, dati),
   dettaglio: (fid: string, id: string) => ensureJson<{ deposito: Deposito; scheda: SchedaPortale }>(`${base(fid)}/depositi/${id}`),
   elimina: (fid: string, id: string) => invia<object>(`${base(fid)}/depositi/${id}`, {}, 'DELETE'),
   stato: (fid: string, id: string, dati: Record<string, string>) => invia<{ deposito: Deposito }>(`${base(fid)}/depositi/${id}/stato`, dati),
   ricevuta: (fid: string, id: string, dati: FormData) => carica<{ deposito: Deposito }>(`${base(fid)}/depositi/${id}/ricevuta`, dati),
   importa: (fid: string, dati: FormData) =>
-    carica<{ tipo: string; totale: number; pertinenti: number; ignorate: number; importati: number; aggiornati: number; inAgenda: number }>(`${base(fid)}/import`, dati),
+    carica<{ tipo: string; totale: number; pertinenti: number; ignorate: number; importati: number; aggiornati: number; inAgenda: number; revisione?: string; ufficioDiscordante: number; ufficioNonVerificato: number; confermaStorico: boolean }>(`${base(fid)}/import`, dati),
   casella: (forza = false) =>
     ensureJson<{ configurata: boolean; supportata: boolean; percentuale?: number; livello?: string; messaggio?: string; avvisiPst: string }>(
       `${radice}/casella-pec${forza ? '?forza=1' : ''}`),

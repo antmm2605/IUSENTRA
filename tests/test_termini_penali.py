@@ -117,20 +117,37 @@ def test_prescrizione_regimi_dopo_la_sentenza():
 
 
 def test_scadenza_dallo_strumento_allo_scadenziario(tmp_path):
+    import json
     from tests.test_revisione_2410_sicurezza import _app
     from tests.test_topbar_operational_api import _login
-    from web.helpers import get_scadenziario
+    from pct.fascicoli import TipoFascicolo
+    from web.helpers import get_fascicoli, get_scadenziario
 
     app = _app(tmp_path)
+    with app.test_request_context("/"):
+        fascicolo = get_fascicoli().nuovo("Fascicolo termine di prova", TipoFascicolo.PENALE)
     corpo = {"tool": "termini_penali", "dati": {"tp_atto": "impugnazione_sentenza", "tp_motivazione": "camera_consiglio",
-                                                 "tp_data_evento": "2099-03-02"}, "indice": 0}
+                                                 "tp_data_evento": "2099-03-02"}, "indice": 0, "id_fascicolo": fascicolo.id}
     intestazioni = {"Accept": "application/json", "X-Requested-With": "XMLHttpRequest"}
     with app.test_client() as client:
         _login(client)
         calcolo = client.post("/api/v1/ui/strumenti-legali/calcola", json=corpo, headers=intestazioni).get_json()
         assert calcolo["ok"] and calcolo["result"]["scadenza"] == "17/03/2099"
-        creata = client.post("/api/v1/ui/strumenti-legali/scadenza", json=corpo, headers=intestazioni).get_json()
-        assert creata["ok"], creata
+        def chat(domanda):
+            stream = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}], "fascicolo_id": fascicolo.id}, headers=intestazioni)
+            evento = next(riga for riga in stream.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(evento[6:])["payload"]
+
+        lex = chat("Usa il calcolatore termini_penali con dati " + json.dumps(corpo["dati"]))
+        prepara = next(voce["prompt"] for voce in lex["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+                       if voce["label"].startswith("Prepara scadenza"))
+        assert f"nel fascicolo ID {fascicolo.id}" in prepara
+        proposta = chat(prepara)
+        assert fascicolo.titolo in proposta["answer"]
+        assert "2099-03-17" in proposta["answer"]
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["prompt"]
+        assert "aggiunta allo scadenziario" in chat(conferma)["answer"]
+        assert "non è più disponibile" in chat(conferma)["answer"]
         ancora = client.post("/api/v1/ui/strumenti-legali/scadenza", json=corpo, headers=intestazioni).get_json()
         assert ancora["giaPresente"]
         fuori = client.post("/api/v1/ui/strumenti-legali/scadenza", json={**corpo, "indice": 3}, headers=intestazioni)
@@ -141,3 +158,4 @@ def test_scadenza_dallo_strumento_allo_scadenziario(tmp_path):
     with app.test_request_context("/"):
         scadenze = [s for s in get_scadenziario().tutte(solo_aperte=False) if "TERMINE_STRUMENTO" in (s.note or "")]
     assert len(scadenze) == 1 and scadenze[0].data_scadenza.startswith("2099-03-17")
+    assert scadenze[0].id_fascicolo == fascicolo.id

@@ -108,25 +108,32 @@ def register_fascicoli_editor_routes(
         return render_react_shell_response(f"fascicoli/{id_fasc}/documenti/{id_doc}/editor")
 
     @app.route("/fascicoli/<id_fasc>/documenti/<id_doc>/converti-pdfa", methods=["POST"])
-    def converti_documento_pdfa(id_fasc, id_doc):
+    def converti_documento_pdfa(id_fasc, id_doc, *, impronta_attesa: str = "", da_lex: bool = False):
+        from pct.document_signature_state import document_bytes_have_real_digital_signature
         from pct.validazione import converti_pdfa
+        from web.services.clienti_visibilita import cliente_visibile
+
+        risposta_json = da_lex or _wants_json_response()
+        utente = g.get("utente_corrente")
+        if not utente or not utente.ha_permesso("fascicoli.scrivi"):
+            return jsonify(ok=False, messaggio="Accesso non consentito."), 403
 
         gestore_fascicoli = get_fascicoli()
         try:
             fascicolo = gestore_fascicoli.get(id_fasc)
-            if not fascicolo:
-                if _wants_json_response():
+            if not fascicolo or (fascicolo.id_cliente and not cliente_visibile(fascicolo.id_cliente)):
+                if risposta_json:
                     return jsonify({"ok": False, "messaggio": "Fascicolo non trovato."}), 404
                 flash("Fascicolo non trovato.", "warning")
                 return redirect(url_for("lista_fascicoli"))
             documento = next((doc for doc in fascicolo.documenti if doc.id == id_doc), None)
             if not documento:
-                if _wants_json_response():
+                if risposta_json:
                     return jsonify({"ok": False, "messaggio": "Documento non trovato."}), 404
                 flash("Documento non trovato.", "warning")
                 return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc))
             if not documento.nome.lower().endswith(".pdf"):
-                if _wants_json_response():
+                if risposta_json:
                     return jsonify(
                         {
                             "ok": False,
@@ -140,18 +147,27 @@ def register_fascicoli_editor_routes(
                 return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc))
             if str(getattr(documento, "fonte_documento", "") or "").strip().upper() == "PORTALE_TELEMATICO":
                 msg = "Il documento acquisito dal portale viene conservato nella forma ricevuta e non può essere riconvertito."
-                if _wants_json_response():
+                if risposta_json:
                     return jsonify({"ok": False, "messaggio": msg}), 400
                 flash(msg, "warning")
                 return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc))
             if bool(getattr(documento, "firmato_digitalmente", False)):
                 msg = "Il documento è già firmato e non può essere riconvertito."
-                if _wants_json_response():
+                if risposta_json:
                     return jsonify({"ok": False, "messaggio": msg}), 400
                 flash(msg, "warning")
                 return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc))
             percorso = gestore_fascicoli.percorso_documento_lettura(id_fasc, id_doc)
             contenuto_originale = decrypt_doc(percorso.read_bytes())
+            impronta = hashlib.sha256(contenuto_originale).hexdigest()
+            if impronta_attesa and impronta != impronta_attesa.casefold():
+                return jsonify(ok=False, messaggio="Il PDF è cambiato. Riapri la conversione dal fascicolo."), 409
+            if document_bytes_have_real_digital_signature(contenuto_originale, documento.nome):
+                msg = "Il documento è già firmato e non può essere riconvertito."
+                if risposta_json:
+                    return jsonify(ok=False, messaggio=msg), 400
+                flash(msg, "warning")
+                return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc))
             with tempfile.TemporaryDirectory(prefix="iusentra-pdfa-") as tmp_dir:
                 temp_path = Path(tmp_dir) / Path(documento.nome).name
                 temp_path.write_bytes(contenuto_originale)
@@ -166,11 +182,17 @@ def register_fascicoli_editor_routes(
                     controllo = verifica_pdfa(str(controllo_path))
                 if not controllo.get("conforme"):
                     msg = "La conversione non ha prodotto un PDF/A riconoscibile: il documento non è stato modificato."
-                    if _wants_json_response():
+                    if risposta_json:
                         return jsonify({"ok": False, "messaggio": msg}), 422
                     flash(msg, "warning")
                     return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc))
-                utente = getattr(g, "utente_corrente", None)
+                corrente = gestore_fascicoli.percorso_documento_lettura(id_fasc, id_doc)
+                if hashlib.sha256(decrypt_doc(corrente.read_bytes())).hexdigest() != impronta:
+                    msg = "Il PDF è cambiato. Riapri la conversione dal fascicolo."
+                    if risposta_json:
+                        return jsonify(ok=False, messaggio=msg), 409
+                    flash(msg, "warning")
+                    return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc))
                 gestore_fascicoli.sostituisci_documento(
                     id_fasc,
                     id_doc,
@@ -189,23 +211,24 @@ def register_fascicoli_editor_routes(
                 from web.services.react_fascicoli_cache import clear_react_fascicoli_list_cache
 
                 clear_react_fascicoli_list_cache()
-                flash(msg, "success")
                 audit(
                     "documento.converti_pdfa",
                     "fascicolo",
                     id_fasc,
                     dettagli=f"doc {id_doc} - {documento.nome}",
                 )
-                if _wants_json_response():
-                    return jsonify({"ok": True, "messaggio": msg})
+                if risposta_json:
+                    return jsonify({"ok": True, "messaggio": msg, "versione": versione,
+                                    "sha256": hashlib.sha256(contenuto_convertito).hexdigest()})
+                flash(msg, "success")
             else:
                 msg = str(esito.get("messaggio") or "Conversione PDF/A non riuscita.")
-                if _wants_json_response():
+                if risposta_json:
                     return jsonify({"ok": False, "messaggio": msg}), 400
                 flash(msg, "danger")
         except Exception as exc:
             app.logger.exception("Errore converti_documento_pdfa: %s", exc)
-            if _wants_json_response():
+            if risposta_json:
                 return jsonify({"ok": False, "messaggio": "Conversione PDF/A non completata."}), 500
             flash("Errore durante la conversione.", "danger")
         return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc))

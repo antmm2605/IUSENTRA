@@ -199,16 +199,17 @@ def register_fascicoli_pdp_routes(
             return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc) + "#penale-pdp")
 
     @app.route("/fascicoli/<id_fasc>/penale/pdp/case/<case_id>/document-link", methods=["POST"])
-    def pdp_penale_link_local_document(id_fasc: str, case_id: str):
+    def pdp_penale_link_local_document(id_fasc: str, case_id: str, *, dati_documento=None):
         try:
             fascicolo = require_pdp_penale_fascicolo(id_fasc)
             repo = get_pdp_penale()
             require_pdp_penale_case(repo, case_id, fascicolo.id)
             gestore_fascicoli = get_fascicoli()
-            local_doc_id = str(request.form.get("local_doc_id") or "").strip()
-            document_role = str(request.form.get("document_role") or "other").strip()
+            form = request.form if dati_documento is None else dati_documento
+            local_doc_id = str(form.get("local_doc_id") or "").strip()
+            document_role = str(form.get("document_role") or "other").strip()
             local_doc = next(
-                (documento for documento in fascicolo.documenti if documento.id == local_doc_id),
+                (documento for documento in fascicolo.documenti if documento.id == local_doc_id and not documento.eliminato_il),
                 None,
             )
             if not local_doc:
@@ -229,7 +230,7 @@ def register_fascicoli_pdp_routes(
             module_doc = repo.add_document(
                 case_id,
                 document_role=document_role,
-                title=str(request.form.get("title") or local_doc.nome).strip() or local_doc.nome,
+                title=str(form.get("title") or local_doc.nome).strip() or local_doc.nome,
                 original_filename=local_doc.nome,
                 stored_filename=local_doc.nome,
                 file_path=file_path,
@@ -239,7 +240,7 @@ def register_fascicoli_pdp_routes(
                 signed=int(bool(getattr(local_doc, "firmato_digitalmente", False))),
                 minister_document_date=str(getattr(local_doc, "data_documento", "") or "").strip()
                 or None,
-                notes=str(request.form.get("notes") or getattr(local_doc, "note", "") or "").strip()
+                notes=str(form.get("notes") or getattr(local_doc, "note", "") or "").strip()
                 or None,
             )
             repo.add_event(
@@ -273,12 +274,12 @@ def register_fascicoli_pdp_routes(
             return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc) + "#penale-pdp")
 
     @app.route("/fascicoli/<id_fasc>/penale/pdp/case/<case_id>/access-request", methods=["POST"])
-    def pdp_penale_create_access_request(id_fasc: str, case_id: str):
+    def pdp_penale_create_access_request(id_fasc: str, case_id: str, *, dati_richiesta=None):
         try:
             fascicolo = require_pdp_penale_fascicolo(id_fasc)
             repo = get_pdp_penale()
             require_pdp_penale_case(repo, case_id, fascicolo.id)
-            form = request.form
+            form = request.form if dati_richiesta is None else dati_richiesta
             request_status = str(form.get("request_status") or "prepared").strip()
             ministry_status_canonical = normalize_pdp_ministry_status(form.get("ministry_status") or "")
             ministry_status = legacy_pdp_ministry_status(ministry_status_canonical) or None
@@ -354,7 +355,7 @@ def register_fascicoli_pdp_routes(
             return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc) + "#penale-pdp")
 
     @app.route("/fascicoli/<id_fasc>/penale/pdp/case/<case_id>/generate-request", methods=["POST"])
-    def pdp_penale_generate_access_request(id_fasc: str, case_id: str):
+    def pdp_penale_generate_access_request(id_fasc: str, case_id: str, *, restituisci_documento: bool = False):
         try:
             fascicolo = require_pdp_penale_fascicolo(id_fasc)
             repo = get_pdp_penale()
@@ -465,6 +466,8 @@ def register_fascicoli_pdp_routes(
             )
             sync_pubblica("modifica", "fascicoli", id_fasc)
             flash("Richiesta di accesso atti generata e salvata nel fascicolo.", "success")
+            if restituisci_documento:
+                return {"documentoId": documento.id, "nome": documento.nome, "riferimento": request_reference}
             return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc) + "#penale-pdp")
         except Exception as exc:
             app.logger.exception(
@@ -539,7 +542,7 @@ def register_fascicoli_pdp_routes(
                 )
             staging_items: list[dict[str, Any]] = []
             staging_dir = pst_import_dir_for_fascicolo(fascicolo)
-            usa_staging = not uploaded_items
+            usa_staging = not uploaded_items and "revisioneImportazione" not in request.form
             if usa_staging:
                 staging_items, staging_dir = leggi_staging_documenti_portale(fascicolo)
             items = uploaded_items or staging_items
@@ -662,12 +665,12 @@ def register_fascicoli_pdp_routes(
             return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc) + "#penale-pdp")
 
     @app.route("/fascicoli/<id_fasc>/penale/pdp/case/<case_id>/task", methods=["POST"])
-    def pdp_penale_create_task(id_fasc: str, case_id: str):
+    def pdp_penale_create_task(id_fasc: str, case_id: str, *, dati_attivita=None):
         try:
             fascicolo = require_pdp_penale_fascicolo(id_fasc)
             repo = get_pdp_penale()
             require_pdp_penale_case(repo, case_id, fascicolo.id)
-            form = request.form
+            form = request.form if dati_attivita is None else dati_attivita
             task = repo.create_task(
                 case_id,
                 task_type=str(form.get("task_type") or "other").strip(),
@@ -702,7 +705,9 @@ def register_fascicoli_pdp_routes(
             return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc) + "#penale-pdp")
 
     @app.route("/fascicoli/<id_fasc>/penale/pdp/task/<task_id>/complete", methods=["POST"])
-    def pdp_penale_complete_task(id_fasc: str, task_id: str):
+    def pdp_penale_complete_task(id_fasc: str, task_id: str, *, revisione_attesa: str | None = None):
+        from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+
         try:
             fascicolo = require_pdp_penale_fascicolo(id_fasc)
             repo = get_pdp_penale()
@@ -713,7 +718,10 @@ def register_fascicoli_pdp_routes(
                 fascicolo.id,
             )
             completion_note = str(request.form.get("completion_note") or "").strip()
-            closed = repo.close_task(task_id, completion_note=completion_note or None)
+            revisione = revisione_attesa
+            if revisione is None and request.path.startswith("/api/"):
+                revisione = request.form.get("revisioneAttivita")
+            closed = repo.close_task(task_id, completion_note=completion_note or None, revisione=revisione)
             repo.add_event(
                 str(case["id"]),
                 event_type="task_completed",
@@ -731,6 +739,11 @@ def register_fascicoli_pdp_routes(
             )
             sync_pubblica("modifica", "fascicoli", id_fasc)
             flash("Task operativo segnato come completato.", "success")
+            return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc) + "#penale-pdp")
+        except ClassificazioneDepositoAggiornata as exc:
+            if request.path.startswith("/api/"):
+                raise
+            flash(str(exc), "warning")
             return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc) + "#penale-pdp")
         except Exception as exc:
             app.logger.exception("Errore pdp_penale_complete_task(%s, %s): %s", id_fasc, task_id, exc)

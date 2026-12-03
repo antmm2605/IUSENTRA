@@ -330,6 +330,29 @@ def operational_answer_to_http_payload(
         sources=sources,
         operational_links=operational_links,
     )
+    from .query_router import tema_catalogo_modelli
+
+    if tema_catalogo_modelli(current_user_message):
+        from pct.schede_compilazione import scheda_per_template
+
+        voci = []
+        codici = set()
+        for source in sources:
+            if source.get("source_id") != "template_atti" or source.get("object_type") != "template_atto":
+                continue
+            codice = clean_spaces(source.get("object_id"))
+            if codice in codici or not scheda_per_template(codice):
+                continue
+            codici.add(codice)
+            voci.append({
+                "label": f"Mostra scheda di compilazione · {codice}",
+                "prompt": f"Mostra la scheda di compilazione del modello {codice}",
+            })
+        if voci:
+            lex_unified_chat.setdefault("renderer_blocks", []).append({
+                "type": "actions", "title": "Schede di compilazione", "items": voci,
+            })
+
     payload = direct_answer_payload(
         current_user_message,
         answer.answer,

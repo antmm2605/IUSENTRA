@@ -151,15 +151,22 @@ def fascicolo_bozza_passo_testo(id_fasc: str, id_doc: str):
 @_richiedi(PERMESSO_SCRITTURA)
 def fascicolo_bozza_passo_salva(id_fasc: str, id_doc: str):
     """Salva il testo della bozza e rigenera il PDF del fascicolo. Nulla si invia, deposita o notifica."""
-    from web.services.bozze_passi_runtime import salva_dall_editor
+    return salva_testo_bozza_passo(id_fasc, id_doc, _corpo())
 
-    corpo = _corpo()
+
+def salva_testo_bozza_passo(id_fasc: str, id_doc: str, corpo: dict, *, revisione_attesa: str | None = None):
+    from web.services.bozze_passi_runtime import TestoBozzaCambiato, salva_dall_editor
+
     utente = g.get("utente_corrente")
     try:
-        if _bozza_accessibile(id_fasc, id_doc, scrittura=True) is None:
+        voce = _bozza_accessibile(id_fasc, id_doc, scrittura=True)
+        if voce is None:
             return jsonify(_BOZZA_NON_TROVATA), 404
         risultato = salva_dall_editor(id_fasc, id_doc, str(corpo.get("html") or ""),
-                                      autore=str(getattr(utente, "username", "") or "editor"))
+                                      autore=str(getattr(utente, "username", "") or "editor"),
+                                      revisione_attesa=revisione_attesa)
+    except TestoBozzaCambiato as exc:
+        return jsonify({"ok": False, "errore": str(exc)}), 409
     except LookupError:
         return jsonify(_BOZZA_NON_TROVATA), 404
     except Exception:
@@ -194,15 +201,18 @@ def fascicolo_apri_bozza_note(id_fasc: str):
 @_richiedi(PERMESSO_SCRITTURA)
 def fascicolo_passaggi_correzione(id_fasc: str):
     """L'avvocato corregge un passaggio: nasce una regola dello studio, salvo vincoli di legge."""
+    return salva_correzione_passaggio(id_fasc, _corpo())
+
+
+def salva_correzione_passaggio(id_fasc: str, corpo: dict, *, revisione_attesa: str | None = None):
     try:
         from pct.passaggi import CorrezioneRifiutata
         from pct.passaggi.repository import RegoleStudioError
         from web.services.passaggi_runtime import correggi_passaggio
 
-        corpo = _corpo()
         chiave = str(corpo.get("chiave") or "").strip()
         try:
-            regola = correggi_passaggio(id_fasc, chiave, corpo)
+            regola = correggi_passaggio(id_fasc, chiave, corpo, revisione_attesa=revisione_attesa)
         except LookupError:
             return jsonify({"ok": False, "notFound": True, "errore": "Fascicolo non trovato."}), 404
         except CorrezioneRifiutata as rifiuto:
@@ -249,13 +259,17 @@ def regole_studio_diario(regola_id: str):
 @_richiedi(PERMESSO_SCRITTURA)
 def regole_studio_aggiorna(regola_id: str):
     """Modifica valore o motivo, disattiva o riattiva una regola dello studio."""
+    corpo = {chiave: valore for chiave, valore in _corpo().items() if chiave in {"valore", "motivo", "attiva"}}
+    return salva_regola_studio(regola_id, corpo)
+
+
+def salva_regola_studio(regola_id: str, corpo: dict, *, revisione_attesa: str | None = None):
     try:
         from pct.passaggi.repository import RegoleStudioError
         from web.services.passaggi_runtime import aggiorna_regola
 
-        corpo = {chiave: corpo for chiave, corpo in _corpo().items() if chiave in {"valore", "motivo", "attiva"}}
         try:
-            regola = aggiorna_regola(regola_id, corpo)
+            regola = aggiorna_regola(regola_id, corpo, revisione_attesa=revisione_attesa)
         except RegoleStudioError as errore:
             return jsonify({"ok": False, "errore": str(errore)}), 200
         _audit("passaggi.regola_studio.aggiornata", "regola_studio", regola_id, ", ".join(f"{k}={v}" for k, v in corpo.items()))

@@ -9,7 +9,7 @@ from dataclasses import asdict
 import json
 from pathlib import Path
 from typing import Any
-from .inserimento import inserisci_audit, inserisci_righe
+from .inserimento import assicura_schema_practice_engine, inserisci_audit, inserisci_righe
 from .models import (
     AuditEvent, ChecklistItem, DepositReceipt, DepositSession, DocumentSlot, EvidencePack, PracticeProfile,
     PracticeState, SlotStatus, TimelineEvent, ValidationResult, dataclass_from_dict, new_id, utc_now,
@@ -33,7 +33,7 @@ class PracticeEngineRepository:
         self._suspend_persist = False
         self._salvataggio_rinviato = False
         self.last_mirror_error = ""
-        self._ensure_sql_schema()
+        assicura_schema_practice_engine(self.studio_db)
         self._bootstrap_sql_from_legacy_mirror()
         self._data = self._load()
     @classmethod
@@ -89,18 +89,6 @@ class PracticeEngineRepository:
         except (KeyError, IndexError, TypeError):
             return default
         return default if value is None else value
-    def _ensure_sql_schema(self) -> None:
-        sql_dir = Path(__file__).resolve().parents[1] / "sql"
-        is_postgres = self.source_of_truth == "postgresql"
-        migration = sql_dir / ("20260504_practice_engine_postgres.sql" if is_postgres else "20260504_practice_engine.sql")
-        script = migration.read_text(encoding="utf-8")
-        if is_postgres:
-            with self.studio_db.raw_conn.cursor() as cursor:
-                cursor.execute(script)
-            self.studio_db.raw_conn.commit()
-            return
-        self.studio_db.conn.executescript(script)
-        self.studio_db.conn.commit()
     def _sql_has_records(self) -> bool:
         tables = (
             "practice_profiles", "practice_requirements", "practice_document_slots",
@@ -552,7 +540,11 @@ class PracticeEngineRepository:
             if row.get("fascicolo_id") == fascicolo_id:
                 return str(row.get("state") or "")
         return PracticeState.PRE_FASCICOLO.value
-    def create_deposit_session(self, fascicolo_id: str, profile_id: str, channel: str, *, status: str, transport_mode: str = "non_configurato", messages: list[str] | None = None) -> DepositSession:
+    def create_deposit_session(
+        self, fascicolo_id: str, profile_id: str, channel: str, *, status: str,
+        transport_mode: str = "non_configurato", messages: list[str] | None = None,
+        predeposit_status: str = "NON_ESEGUITO",
+    ) -> DepositSession:
         session = DepositSession(
             id=new_id("dep"),
             fascicolo_id=fascicolo_id,
@@ -560,6 +552,7 @@ class PracticeEngineRepository:
             channel=channel,
             status=status,
             transport_mode=transport_mode,
+            predeposit_status=predeposit_status,
             messages=list(messages or []),
         )
         self._data["deposit_sessions"].append(asdict(session))

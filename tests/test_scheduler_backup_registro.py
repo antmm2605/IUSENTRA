@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 
 from pct.backup import GestioneBackup
+from pct.config_studio import GestioneConfigStudio
 from pct.scheduler_worker import start_scheduler_worker
 from tests.test_web_bootstrap import _cfg_web, _write_studio_config
 
@@ -17,7 +18,13 @@ def test_backup_giornaliero_scrive_nel_registro_dei_backup(monkeypatch, tmp_path
         "web.services.archivio_letture_runtime.riprendi_eventi_lettura",
         lambda app: {"tenant": 1, "trovati": 0, "avviati": 0},
     )
-    _write_studio_config(tmp_path / "config" / "studio.json")
+    config_path = tmp_path / "config" / "studio.json"
+    _write_studio_config(config_path)
+    manager = GestioneConfigStudio(config_path=str(config_path))
+    config = manager.config
+    config.scheduler.backup_abilitato = True
+    config.scheduler.backup_ora = "05:47"
+    manager.aggiorna(config)
     cfg = _cfg_web(tmp_path)
     cfg["BACKUP_DIR"] = str(tmp_path / "backup")
     cfg["IUSENTRA_DISABLE_BACKUP_JOBS"] = "0"
@@ -30,7 +37,11 @@ def test_backup_giornaliero_scrive_nel_registro_dei_backup(monkeypatch, tmp_path
     app = start_scheduler_worker(cfg)
     scheduler = app.config.get("PCT_SCHEDULER")
     try:
-        esito = scheduler.get_job("backup_giornaliero").func()
+        job = scheduler.get_job("backup_giornaliero")
+        fields = {field.name: str(field) for field in job.trigger.fields}
+        assert (fields["hour"], fields["minute"]) == ("5", "47")
+        assert str(job.trigger.timezone) == "Europe/Rome"
+        esito = job.func()
     finally:
         scheduler.shutdown(wait=False)
     assert esito["ok"] is True, esito

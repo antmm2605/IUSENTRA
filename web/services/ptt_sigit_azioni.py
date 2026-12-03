@@ -16,8 +16,11 @@ from typing import Any
 
 from flask import current_app
 
+from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+
 from pct.ptt_sigit import catalogo, regole
 from pct.ptt_sigit.archivio import POSIZIONI
+from web.services.deposito_route_helpers import PacchettoDepositoAggiornato, revisione_pacchetto, verifica_file_pacchetto
 from web.services import ptt_sigit_contesto as contesto
 
 _CAMPI_ATTO = ("tipo", "numero", "ufficio", "dataNotifica", "periodo", "tributo", "sanzioni", "indeterminabile", "materia",
@@ -64,8 +67,12 @@ def _atto(voce: dict[str, Any]) -> dict[str, Any]:
     return atto
 
 
-def salva_procedimento(fid: str, dati: dict[str, Any]) -> dict[str, Any]:
+def salva_procedimento(fid: str, dati: dict[str, Any], *, campi_attesi: dict[str, Any] | None = None) -> dict[str, Any]:
     contesto.fascicolo_tributario(fid)
+    return contesto.archivio().aggiorna_procedimento(fid, prepara_procedimento(dati), campi_attesi=campi_attesi)
+
+
+def prepara_procedimento(dati: dict[str, Any]) -> dict[str, Any]:
     pulito: dict[str, Any] = {}
     if "corte" in dati:
         corte = catalogo.sede(str(dati["corte"] or "")) if dati["corte"] else None
@@ -99,16 +106,25 @@ def salva_procedimento(fid: str, dati: dict[str, Any]) -> dict[str, Any]:
     if "sentenza" in dati:
         voce = dati["sentenza"] or {}
         pulito["sentenza"] = {k: str(voce.get(k) or "").strip()[:120] for k in ("corte", "numero", "sezione", "anno", "data")}
-    return contesto.archivio().aggiorna_procedimento(fid, pulito)
+    return pulito
 
 
-def ruolo_documento(fid: str, documento: str, ruolo: str, tipologia: str = "", descrizione: str = "") -> None:
+def ruolo_documento(fid: str, documento: str, ruolo: str, tipologia: str = "", descrizione: str = "", *,
+                    revisione_attesa: str | None = None) -> None:
     fascicolo = contesto.fascicolo_tributario(fid)
-    if not any(d.id == documento for d in fascicolo.documenti or []):
+    if not any(d.id == documento and not d.eliminato_il for d in fascicolo.documenti or []):
         raise LookupError("Documento non trovato nel fascicolo.")
     if ruolo == "allegato" and tipologia and tipologia not in catalogo.ALLEGATI:
         raise ValueError("Tipologia non presente nell'Appendice B delle istruzioni PTT.")
-    contesto.archivio().imposta_documento(fid, documento, ruolo, tipologia, descrizione)
+    archivio = contesto.archivio()
+    scelta_attesa = None
+    if revisione_attesa is not None:
+        scelte = archivio.fascicolo(fid)["documenti"]
+        corrente = next((doc for doc in contesto.documenti(fascicolo, scelte) if doc["id"] == documento), None)
+        if not corrente or revisione_pacchetto([corrente]) != revisione_attesa:
+            raise ClassificazioneDepositoAggiornata("Il documento o la classificazione è cambiato. Riapri la proposta.")
+        scelta_attesa = scelte.get(documento) or {}
+    archivio.imposta_documento(fid, documento, ruolo, tipologia, descrizione, scelta_attesa=scelta_attesa)
 
 
 def _contenuto(fid: str, documento: str) -> bytes:
@@ -118,31 +134,38 @@ def _contenuto(fid: str, documento: str) -> bytes:
     return decrypt_doc(percorso.read_bytes())
 
 
-def controlla_file(fid: str) -> dict[str, Any]:
+def controlla_documento(fid: str, doc: dict[str, Any]) -> dict[str, Any]:
+    esiti = list(doc["esiti"])
+    if regole.formato(doc["nome"]) == "pdf" and doc["firma"] != "cades":
+        try:
+            esiti += [e.to_dict() for e in regole.controlla_contenuto(_contenuto(fid, doc["id"]))]
+        except Exception:
+            current_app.logger.warning("Controllo PTT non eseguito su %s/%s", fid, doc["id"], exc_info=True)
+            esiti.append({"codice": "LETTURA", "livello": "avviso", "messaggio": "File non leggibile per il controllo: verificalo nel SIGIT."})
+    return {"id": doc["id"], "nome": doc["nome"], "ruolo": doc["ruolo"], "dimensione": doc["dimensione"], "esiti": esiti,
+            "bloccante": any(e["livello"] == "errore" for e in esiti)}
+
+
+def controlla_file(fid: str, *, ctx: dict[str, Any] | None = None) -> dict[str, Any]:
     """Controlli che il SIGIT fa dopo la trasmissione (PDF/A, elementi attivi, collegamenti), eseguiti prima dell'invio."""
-    ctx = contesto.contesto(fid)
-    file = []
-    for doc in ctx["documenti"]:
-        if doc["ruolo"] == "escludi":
-            continue
-        esiti = list(doc["esiti"])
-        if regole.formato(doc["nome"]) == "pdf" and doc["firma"] != "cades":
-            try:
-                esiti += [e.to_dict() for e in regole.controlla_contenuto(_contenuto(fid, doc["id"]))]
-            except Exception:
-                current_app.logger.warning("Controllo PTT non eseguito su %s/%s", fid, doc["id"], exc_info=True)
-                esiti.append({"codice": "LETTURA", "livello": "avviso", "messaggio": "File non leggibile per il controllo: verificalo nel SIGIT."})
-        file.append({"id": doc["id"], "nome": doc["nome"], "ruolo": doc["ruolo"], "dimensione": doc["dimensione"], "esiti": esiti,
-                     "bloccante": any(e["livello"] == "errore" for e in esiti)})
+    if ctx is None:
+        ctx = contesto.contesto(fid)
+    file = [controlla_documento(fid, doc) for doc in ctx["documenti"] if doc["ruolo"] != "escludi"]
     deposito = [e.to_dict() for e in regole.controlla_deposito(file)]
     return {"file": file, "deposito": deposito, "conforme": not deposito and not any(f["bloccante"] for f in file),
             "controllatoIl": date.today().isoformat()}
 
 
-def pacchetto(fid: str) -> tuple[bytes, str]:
+def documenti_pacchetto(ctx: dict[str, Any]) -> list[dict[str, Any]]:
+    return [d for d in ctx["documenti"] if d["ruolo"] == "atto"] + [d for d in ctx["documenti"] if d["ruolo"] == "allegato"]
+
+
+def pacchetto(fid: str, *, revisione_attesa: str | None = None) -> tuple[bytes, str]:
     """Zip con i file da caricare nel SIGIT, nell'ordine (prima l'atto) e con l'indice delle impronte."""
     ctx = contesto.contesto(fid)
-    ordinati = [d for d in ctx["documenti"] if d["ruolo"] == "atto"] + [d for d in ctx["documenti"] if d["ruolo"] == "allegato"]
+    ordinati = documenti_pacchetto(ctx)
+    if revisione_attesa is not None and revisione_attesa != revisione_pacchetto(ordinati):
+        raise PacchettoDepositoAggiornato("La selezione dei documenti è cambiata. Riapri la preparazione del deposito.")
     if not ordinati:
         raise ValueError("Nessun file da depositare: indica l'atto principale nella scheda Documenti.")
     buffer, indice = io.BytesIO(), io.StringIO()
@@ -151,29 +174,53 @@ def pacchetto(fid: str) -> tuple[bytes, str]:
     with zipfile.ZipFile(buffer, "w", zipfile.ZIP_DEFLATED) as archivio_zip:
         for numero, doc in enumerate(ordinati, start=1):
             nome = f"{numero:02d} {doc['nome']}"[: regole.LIMITE_NOME]
-            archivio_zip.writestr(nome, _contenuto(fid, doc["id"]))
+            dati = _contenuto(fid, doc["id"])
+            if revisione_attesa is not None:
+                verifica_file_pacchetto(dati, doc)
+            archivio_zip.writestr(nome, dati)
             righe.writerow([numero, nome, doc["ruolo"], doc["tipologia"], doc["firma"], doc["sha256"],
                             "; ".join(e["messaggio"] for e in doc["esiti"]) or "ok"])
         archivio_zip.writestr("Indice deposito PTT.csv", "﻿" + indice.getvalue())
     return buffer.getvalue(), f"Deposito PTT {ctx['fascicolo']['titolo'][:60]}.zip".replace("/", "-")
 
 
-def registra_termine(fid: str, termine_id: str) -> dict[str, Any]:
+class TerminePttAggiornato(ValueError):
+    """I dati usati per il termine sono cambiati dopo la proposta."""
+
+
+def revisione_termine_ptt(termine: dict[str, Any]) -> str:
+    return revisione_pacchetto([{chiave: termine[chiave] for chiave in (
+        "id", "titolo", "scadenza", "norma", "perentorio",
+    )}])
+
+
+def registra_termine(fid: str, termine_id: str, *, revisione_attesa: str | None = None) -> dict[str, Any]:
     """Porta nello scadenziario un termine calcolato (costituzione, controdeduzioni, ricorso), senza doppioni."""
     from pct.scadenziario import TipoTermine
+    from pct.sync import FileLock
 
-    ctx = contesto.contesto(fid)
-    voce = next((t for t in ctx["termini"] if t["id"] == termine_id), None)
-    if voce is None:
-        raise LookupError("Termine non calcolabile: indica le date nel procedimento.")
-    scadenziario = contesto._runtime("get_scadenziario")
-    titolo = f"PTT - {voce['titolo']}"
-    esistente = next((s for s in scadenziario.tutte(id_fascicolo=fid, solo_aperte=False) if s.titolo == titolo), None)
-    if esistente is not None:
-        return {"ok": True, "gia": True, "scadenza": voce["scadenza"]}
-    scadenziario.nuova(titolo, TipoTermine.DEPOSITO_ATTO, voce["scadenza"], id_fascicolo=fid,
-                       descrizione=voce["norma"], perentorio=bool(voce.get("perentorio")))
-    return {"ok": True, "gia": False, "scadenza": voce["scadenza"]}
+    archivio = contesto.archivio()
+    archivio.percorso.parent.mkdir(parents=True, exist_ok=True)
+    with FileLock(str(archivio.percorso.with_suffix(".scadenze"))):
+        ctx = contesto.contesto(fid)
+        voce = next((t for t in ctx["termini"] if t["id"] == termine_id), None)
+        if voce is None:
+            if revisione_attesa is not None:
+                raise TerminePttAggiornato("Il termine non è più calcolabile. Riapri la scheda PTT.")
+            raise LookupError("Termine non calcolabile: indica le date nel procedimento.")
+        if revisione_attesa is not None and revisione_attesa != revisione_termine_ptt(voce):
+            raise TerminePttAggiornato("Il termine è cambiato. Riapri la scheda PTT.")
+        scadenziario = contesto._runtime("get_scadenziario")
+        titolo = f"PTT - {voce['titolo']}"
+        esistente = next((s for s in scadenziario.tutte(id_fascicolo=fid, solo_aperte=False) if s.titolo == titolo), None)
+        if esistente is not None:
+            if revisione_attesa is not None and esistente.data_scadenza != voce["scadenza"]:
+                raise TerminePttAggiornato("Lo scadenziario contiene già il termine con un’altra data. Verifica la voce registrata.")
+            return {"ok": True, "gia": True, "scadenza": esistente.data_scadenza, "id": esistente.id}
+        nuova = scadenziario.nuova(titolo, TipoTermine.DEPOSITO_ATTO, voce["scadenza"], id_fascicolo=fid,
+                                    descrizione=voce["norma"], perentorio=bool(voce.get("perentorio")))
+        return {"ok": True, "gia": False, "scadenza": voce["scadenza"], "id": nuova.id}
+
 
 
 def aggiorna_deposito(fid: str, dati: dict[str, Any]) -> dict[str, Any]:
@@ -181,7 +228,8 @@ def aggiorna_deposito(fid: str, dati: dict[str, Any]) -> dict[str, Any]:
     if not dati.get("id"):
         catalogo.deposito(str(dati.get("tipo") or ""))
     voce = {k: str(dati[k] or "").strip()[:300] for k in ("id", "tipo", "stato", "ricevuta", "rg", "note") if k in dati}
-    return contesto.archivio().registra_deposito(fid, voce)
+    revisione = str(dati.get("revisione") or "") if "revisione" in dati else None
+    return contesto.archivio().registra_deposito(fid, voce, revisione=revisione)
 
 
 def _leggi(url: str, limite: int) -> tuple[int, bytes]:

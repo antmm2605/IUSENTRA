@@ -143,6 +143,21 @@ export function NotificationsSettingsPanel({
     if (response.ok && action !== 'link') onReload()
   }
 
+  useEffect(() => {
+    const mostraControlloPush = () => {
+      const id = window.location.hash.slice(1)
+      if (!/^(attiva|disattiva|prova)-push-dispositivo$/.test(id)) return
+      const controllo = document.getElementById(id)
+      if (!(controllo instanceof HTMLButtonElement)) return
+      controllo.scrollIntoView({ block: 'center' })
+      const destinazione = controllo.disabled ? document.getElementById('push-dispositivo') : controllo
+      destinazione?.focus({ preventScroll: true })
+    }
+    mostraControlloPush()
+    window.addEventListener('hashchange', mostraControlloPush)
+    return () => window.removeEventListener('hashchange', mostraControlloPush)
+  }, [pushStatus.active, pushStatus.configured, pushStatus.supported])
+
   async function runPush(action: 'activate' | 'deactivate' | 'test') {
     setPushBusy(action)
     setPushResult(null)
@@ -180,7 +195,7 @@ export function NotificationsSettingsPanel({
         <span><strong>{text(raw.avvisi_operativi_non_letti || 0)}</strong> avvisi operativi da leggere</span>
       </div>
 
-      <section className="iu-notify-compose iu-notify-device">
+      <section className="iu-notify-compose iu-notify-device" id="push-dispositivo" tabIndex={-1}>
         <header>
           <Smartphone aria-hidden="true" />
           <div>
@@ -209,6 +224,7 @@ export function NotificationsSettingsPanel({
         ) : null}
         <div className="iu-notify-actions">
           <Button
+            id="attiva-push-dispositivo"
             type="button"
             disabled={!pushStatus.supported || !pushStatus.configured || pushStatus.active || pushBusy === 'activate'}
             onClick={() => void runPush('activate')}
@@ -217,6 +233,7 @@ export function NotificationsSettingsPanel({
             {pushStatus.active ? 'Notifiche attive su questo dispositivo' : pushBusy === 'activate' ? 'Attivazione...' : 'Attiva notifiche su questo dispositivo'}
           </Button>
           <Button
+            id="disattiva-push-dispositivo"
             type="button"
             variant="outline"
             disabled={!pushStatus.active || pushBusy === 'deactivate'}
@@ -226,6 +243,7 @@ export function NotificationsSettingsPanel({
             {pushBusy === 'deactivate' ? 'Disattivazione...' : 'Disattiva notifiche su questo dispositivo'}
           </Button>
           <Button
+            id="prova-push-dispositivo"
             type="button"
             variant="outline"
             disabled={!pushStatus.active || pushBusy === 'test'}

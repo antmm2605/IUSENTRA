@@ -51,10 +51,10 @@ export async function mountReactApp({
       <Component />
     </React.StrictMode>,
   )
-  if (Component === App) await mountLexWidget()
+  if (Component === App || shouldMountPiattaforma) await mountLexWidget()
 }
 
-/** Widget Lex delle pagine dello studio: radice propria, montato una volta e mai ridisegnato. */
+/** Widget Lex delle pagine abilitate: radice propria, montato una volta e mai ridisegnato. */
 async function mountLexWidget() {
   const lexRoot = document.getElementById('lex-widget-root')
   if (!lexRoot || lexRoot.dataset.montato === '1') return

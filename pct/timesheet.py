@@ -189,7 +189,7 @@ class GestioneTimesheet:
             self._sql_transaction = None
             self._external_transaction_active = False
 
-    def _salva(self) -> None:
+    def _salva(self, voce=None, precedente=None) -> None:
         if self._studio_db is not None:
             from pct.timesheet_sql_writer import save_changes
             try:
@@ -208,8 +208,17 @@ class GestioneTimesheet:
             return
 
         from pct import cache as _cache
+        from pct.sync import FileLock
+        from pct.timesheet_sql_writer import TimesheetConflict
 
-        _cache.save(self.db_path, {key: value.to_dict() for key, value in self._entries.items()})
+        with FileLock(str(self.db_path.resolve())):
+            self._carica()
+            if self._entries.get(voce.id) != precedente:
+                raise TimesheetConflict("Voce Timesheet aggiornata da un’altra operazione.")
+            dati = {key: value.to_dict() for key, value in self._entries.items()}
+            dati[voce.id] = voce.to_dict()
+            _cache.save(self.db_path, dati)
+            self._entries[voce.id] = voce
 
     def crea(
         self,
@@ -227,6 +236,7 @@ class GestioneTimesheet:
         origine: str = "",
         note: str = "",
         dati_json: Optional[Dict[str, Any]] = None,
+        id_voce: str = "",
     ) -> VoceTimesheet:
         if not str(descrizione or "").strip():
             raise ValueError("La descrizione del tempo lavorato e' obbligatoria.")
@@ -234,7 +244,7 @@ class GestioneTimesheet:
             raise ValueError("I minuti devono essere maggiori di zero.")
 
         voce = VoceTimesheet(
-            id=uuid.uuid4().hex,
+            id=id_voce or uuid.uuid4().hex,
             id_fascicolo=str(id_fascicolo or "").strip(),
             id_cliente=str(id_cliente or "").strip(),
             id_utente=str(id_utente or "").strip(),
@@ -250,7 +260,7 @@ class GestioneTimesheet:
             dati_json=dict(dati_json or {}),
         )
         self._entries[voce.id] = voce
-        self._salva()
+        self._salva(voce)
         return voce
 
     def get(self, id_entry: str) -> Optional[VoceTimesheet]:
@@ -286,6 +296,7 @@ class GestioneTimesheet:
             raise KeyError(id_entry)
         if "id" in kwargs and kwargs["id"] != voce.id:
             raise ValueError("L’identificativo della voce Timesheet non può essere modificato.")
+        precedente = deepcopy(voce) if self._studio_db is None else None
         for key, value in kwargs.items():
             if not hasattr(voce, key):
                 continue
@@ -297,7 +308,7 @@ class GestioneTimesheet:
                 value = float(value or 0.0)
             setattr(voce, key, value)
         voce.modificato_il = _adesso_roma()
-        self._salva()
+        self._salva(voce, precedente)
         return voce
 
     def cambia_stato(self, id_entry: str, stato: StatoTimesheet) -> VoceTimesheet:

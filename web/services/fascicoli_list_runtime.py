@@ -75,7 +75,7 @@ def enrich_economic_page(database, tenant, anchor, items):
     return items
 
 
-def build_fascicoli_list_request(**params):
+def build_fascicoli_list_request(*, pagina_lex=False, elenco_export=False, **params):
     anchor = tenant_data_path('FASCICOLI_DB', current_app.config.get('FASCICOLI_DB', ''), require_tenant=True)
     tenant = document_ai_tenant_id()
     with request_studio_reader(anchor) as database:
@@ -86,8 +86,18 @@ def build_fascicoli_list_request(**params):
         with catalog_snapshot(database):
             if not catalog_exists(database.conn, 'fascicoli_list_owner', postgres=postgres):
                 raise FascicoliListNotReady('Catalogo fascicoli non preparato: recupero governato necessario.')
-            payload = build_sql_list_payload(repository,
-                enrich_economic=lambda items: enrich_economic_page(database, tenant, anchor, items), **params)
+            if elenco_export:
+                prima = repository.list_page(page=1, page_size=100, **params)
+                ids = [voce["id"] for voce in prima["items"]]
+                for pagina in range(2, prima["pagination"]["pages"] + 1):
+                    elenco = repository.list_page(page=pagina, page_size=100, **params)
+                    ids.extend(voce["id"] for voce in elenco["items"])
+                return ids
+            if pagina_lex:
+                payload = repository.list_page(**params)
+            else:
+                payload = build_sql_list_payload(repository,
+                    enrich_economic=lambda items: enrich_economic_page(database, tenant, anchor, items), **params)
         repository._ready()
         in_aggiornamento |= repository.in_aggiornamento
         in_aggiornamento |= set(registry_ready(tenant, in_corso_ammessi=True))

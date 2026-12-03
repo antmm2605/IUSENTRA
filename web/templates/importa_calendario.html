@@ -176,6 +176,7 @@
     </div>
     <div class="card-body py-4">
       <form method="post" enctype="multipart/form-data" id="form-upload">
+        <input type="hidden" name="_csrf_token" value="{{ csrf_token }}">
         <input type="hidden" name="fase" value="upload">
         <input type="hidden" name="modalita_import" value="file">
         <input type="hidden" name="sorgente" id="input-sorgente-file" value="generico">
@@ -239,6 +240,7 @@
     </div>
     <div class="card-body py-4">
       <form method="post" id="form-url-sync">
+        <input type="hidden" name="_csrf_token" value="{{ csrf_token }}">
         <input type="hidden" name="fase" value="upload">
         <input type="hidden" name="modalita_import" value="url">
         <input type="hidden" name="sorgente" id="input-sorgente-url" value="generico">
@@ -300,6 +302,7 @@
 {% elif fase == "preview" %}
 
 <form method="post" id="form-importa">
+  <input type="hidden" name="_csrf_token" value="{{ csrf_token }}">
   <input type="hidden" name="fase" value="importa">
   <input type="hidden" name="sorgente" value="{{ sorgente }}">
   <input type="hidden" name="eventi_json" value="{{ eventi_json }}">

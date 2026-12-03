@@ -384,13 +384,17 @@ def register_admin_database_routes(
         )
 
     @app.route("/admin/database/verifica-ripara", methods=["POST"])
-    def admin_database_verifica_ripara():
+    def admin_database_verifica_ripara(*, anteprima: bool = False, impronta_attesa: str | None = None):
         """Verifica e ripara automaticamente i problemi risolvibili."""
         utente = g.utente_corrente
         if not utente or not utente.ha_permesso("admin.configura"):
             return jsonify({"errore": "Non autorizzato"}), 403
         database = get_database()
-        report = database.ripara_integrita()
+        if anteprima:
+            return jsonify(database.ripara_integrita(anteprima=True))
+        report = database.ripara_integrita(impronta_attesa=impronta_attesa)
+        if report.get("piano_cambiato"):
+            return jsonify({"ok": False, "piano_cambiato": True}), 409
         problemi = database.verifica_integrita()
         audit(
             "database.verifica_ripara_integrita",

@@ -386,8 +386,14 @@ def _contesto_compilatore(model_code: str, *, payload: dict, selected_cliente=No
     )
     schema = wizard_schema_modello(model_code)
     model = schema["model"]
-    clienti = get_clienti().tutti()
-    fascicoli = get_fascicoli().tutti()
+    from web.services.clienti_visibilita import cliente_visibile, loader_clienti_visibili
+
+    clienti = loader_clienti_visibili(get_clienti)().tutti()
+    utente = g.get("utente_corrente")
+    fascicoli = [
+        fascicolo for fascicolo in get_fascicoli().tutti()
+        if not fascicolo.id_cliente or cliente_visibile(fascicolo.id_cliente)
+    ] if utente and utente.ha_permesso("fascicoli.leggi") else []
     utenti = get_utenti().tutti(solo_attivi=True)
     base_fields = schema["base_fields"]
     extra_fields = schema["extra_fields"]
@@ -438,40 +444,49 @@ def _contesto_compilatore(model_code: str, *, payload: dict, selected_cliente=No
     }
 
 
+def _selezione_compilatore(model_code: str):
+    from web.services.clienti_visibilita import cliente_visibile
+
+    fonti = (request.form, request.args) if request.method == "POST" else (request.args, request.form)
+    ids_clienti = [valore for fonte in fonti if (valore := fonte.get("id_cliente", "").strip())]
+    ids_fascicoli = [
+        valore for fonte in fonti for chiave in ("id_fascicolo", "case_id")
+        if (valore := fonte.get(chiave, "").strip())
+    ]
+    if model_code == "CIV_PROC_001" and (len(set(ids_clienti)) > 1 or len(set(ids_fascicoli)) > 1):
+        abort(400, description="La procura contiene riferimenti discordanti al cliente o al fascicolo.")
+    id_cliente = ids_clienti[0] if ids_clienti else ""
+    id_fascicolo = ids_fascicoli[0] if ids_fascicoli else ""
+
+    selected_fascicolo = None
+    if id_fascicolo:
+        utente = g.get("utente_corrente")
+        if not utente or not utente.ha_permesso("fascicoli.leggi"):
+            abort(403, description="Il fascicolo richiesto non è accessibile.")
+        selected_fascicolo = get_fascicoli().get(id_fascicolo)
+        if selected_fascicolo is None:
+            abort(404, description="Fascicolo non disponibile.")
+        collegato = str(selected_fascicolo.id_cliente or "").strip()
+        if collegato and not cliente_visibile(collegato):
+            abort(403, description="Il fascicolo richiesto non è accessibile.")
+        if model_code == "CIV_PROC_001" and collegato and id_cliente and id_cliente != collegato:
+            abort(400, description="La procura deve usare il cliente collegato al fascicolo.")
+        id_cliente = id_cliente or collegato
+
+    selected_cliente = None
+    if id_cliente:
+        if not cliente_visibile(id_cliente):
+            abort(403, description="L’anagrafica richiesta non è accessibile.")
+        selected_cliente = get_clienti().get(id_cliente)
+        if selected_cliente is None:
+            abort(404, description="Anagrafica non disponibile.")
+    return id_cliente, id_fascicolo, selected_cliente, selected_fascicolo
+
+
 def _resolve_compiler_context(model_code: str):
-    from pct.compilatore_atti import (
-        merge_payload_with_form,
-        prefill_payload,
-    )
+    from pct.compilatore_atti import merge_payload_with_form, prefill_payload
 
-    if request.method == "POST":
-        id_cliente = (
-            request.form.get("id_cliente", "").strip()
-            or request.args.get("id_cliente", "").strip()
-        )
-        id_fascicolo = (
-            request.form.get("id_fascicolo", "").strip()
-            or request.form.get("case_id", "").strip()
-            or request.args.get("id_fascicolo", "").strip()
-        )
-    else:
-        id_cliente = (
-            request.args.get("id_cliente", "").strip()
-            or request.form.get("id_cliente", "").strip()
-        )
-        id_fascicolo = (
-            request.args.get("id_fascicolo", "").strip()
-            or request.form.get("id_fascicolo", "").strip()
-            or request.form.get("case_id", "").strip()
-        )
-
-    clienti_repo = get_clienti()
-    fascicoli_repo = get_fascicoli()
-    selected_cliente = clienti_repo.get(id_cliente) if id_cliente else None
-    selected_fascicolo = fascicoli_repo.get(id_fascicolo) if id_fascicolo else None
-    if selected_fascicolo and not selected_cliente and getattr(selected_fascicolo, "id_cliente", ""):
-        selected_cliente = clienti_repo.get(selected_fascicolo.id_cliente)
-        id_cliente = getattr(selected_cliente, "id", "") if selected_cliente else id_cliente
+    id_cliente, id_fascicolo, selected_cliente, selected_fascicolo = _selezione_compilatore(model_code)
     _, parti_prefill = _build_parti_template_context(id_fascicolo)
 
     initial_payload = prefill_payload(
@@ -1738,7 +1753,9 @@ def compila_pdf(model_code: str):
     if not model:
         abort(404)
     testo, html = _request_editor_content()
-    if not testo:
+    if testo:
+        _selezione_compilatore(model_code)
+    else:
         resolved = _resolve_compiler_context(model_code)
         testo = render_compiled_act(model_code, resolved["payload"], include_timbro=False)
     titolo = request.form.get("title", "") or model["name"]
@@ -1758,7 +1775,9 @@ def compila_word(model_code: str):
     if not model:
         abort(404)
     testo, html = _request_editor_content()
-    if not testo:
+    if testo:
+        _selezione_compilatore(model_code)
+    else:
         resolved = _resolve_compiler_context(model_code)
         testo = render_compiled_act(model_code, resolved["payload"], include_timbro=False)
     titolo = request.form.get("title", "") or model["name"]
@@ -1809,17 +1828,44 @@ def compila_rtf(model_code: str):
     if not model:
         abort(404)
     testo, html = _request_editor_content()
-    if not testo:
+    if testo:
+        _selezione_compilatore(model_code)
+    else:
         resolved = _resolve_compiler_context(model_code)
         testo = render_compiled_act(model_code, resolved["payload"], include_timbro=False)
     titolo = request.form.get("title", "") or model["name"]
     layout = _parse_editor_layout(request.form.get("testo_generato__editor_layout")) or {}
+    return _risposta_rtf_compilatore(testo, titolo, layout=layout, html=html)
+
+
+def _risposta_rtf_compilatore(testo: str, titolo: str, *, layout: dict | None = None, html: str = ""):
     content = _rtf_content_from_text(testo, layout, timbro=_get_studio_timbro(), html_content=html)
     download_name = _safe_word_download_name(titolo).rsplit(".", 1)[0] + ".rtf"
     response = current_app.response_class(content.encode("utf-8"), mimetype="application/rtf; charset=utf-8")
     response.headers["Content-Disposition"] = f'attachment; filename="{download_name}"'
+    response.headers["Cache-Control"] = "private, no-store"
     return response
 
+
+@template_atti.get("/compila/<model_code>/bozza-rtf")
+@_richiedi_login
+def scarica_bozza_compilatore_rtf(model_code: str):
+    from pct.compilatore_atti import get_modello, render_compiled_act
+
+    utente = g.get("utente_corrente")
+    if not utente or not all(utente.ha_permesso(p) for p in ("clienti.leggi", "fascicoli.leggi")):
+        abort(403, description="La bozza richiede l’accesso ad anagrafiche e fascicoli.")
+    modello = get_modello(model_code)
+    if not modello or modello["code"] != model_code:
+        abort(404, description="Modello non disponibile.")
+    resolved = _resolve_compiler_context(model_code)
+    cliente, fascicolo = resolved["selected_cliente"], resolved["selected_fascicolo"]
+    if not cliente:
+        abort(400, description="Indica il cliente o il fascicolo con l’anagrafica collegata.")
+    if fascicolo and fascicolo.id_cliente and fascicolo.id_cliente != cliente.id:
+        abort(400, description="La bozza deve usare il cliente collegato al fascicolo.")
+    testo = render_compiled_act(model_code, resolved["payload"], include_timbro=False)
+    return _risposta_rtf_compilatore(testo, f"Bozza {modello['name']}")
 
 @template_atti.route("/api/compilazione-multipla-rtf", methods=["POST"])
 @_richiedi_login

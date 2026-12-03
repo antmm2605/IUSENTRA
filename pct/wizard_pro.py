@@ -328,6 +328,20 @@ class GestioneWizardPro:
             self._assert_legacy_active()
             self._salva_sessione(sessione)
 
+    def salva_avvio(self, sessione: SessioneWizardPro) -> SessioneWizardPro:
+        from pct.prima_nota_transition import prima_nota_source_lock
+        self._path.parent.mkdir(parents=True, exist_ok=True)
+        with prima_nota_source_lock(self._path):
+            if sessione.id_appuntamento:
+                esistenti = [s for s in self.lista() if s.id_appuntamento == sessione.id_appuntamento
+                             and s.stato != "archiviato"]
+                if len(esistenti) > 1 or any(s.id_fascicolo != sessione.id_fascicolo for s in esistenti):
+                    raise ValueError("Preparazione già associata a un fascicolo da verificare.")
+                if esistenti:
+                    return esistenti[0]
+            self._salva_sessione(sessione)
+        return sessione
+
     def _salva_sessione(self, sessione: SessioneWizardPro) -> None:
         sessione.modificato_il = datetime.now().isoformat()
         tutti = self._carica_tutto()

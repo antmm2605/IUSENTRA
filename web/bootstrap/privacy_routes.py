@@ -117,7 +117,7 @@ def register_privacy_routes(
         return redirect(url_for("registro_trattamenti"))
 
     @app.route("/clienti/<id_cliente>/consenso", methods=["POST"])
-    def aggiorna_consenso(id_cliente):
+    def aggiorna_consenso(id_cliente, *, dati_consenso=None):
         """Registra o aggiorna il consenso al trattamento dati del cliente."""
         utente = g.utente_corrente
         if not utente or not utente.ha_permesso("clienti.scrivi"):
@@ -126,7 +126,12 @@ def register_privacy_routes(
         cliente = clienti.get(id_cliente)
         if not cliente:
             abort(404)
-        form = request.form
+        from pct.condivisione import RuoloCondivisione
+
+        accesso = (app.extensions.get("core_runtime") or {}).get("cliente_accessibile")
+        if not callable(accesso) or not accesso(id_cliente, RuoloCondivisione.SCRITTURA):
+            abort(403)
+        form = request.form if dati_consenso is None else dati_consenso
         consenso = form.get("consenso_trattamento") == "1"
         clienti.aggiorna(
             id_cliente,
@@ -140,6 +145,8 @@ def register_privacy_routes(
             id_cliente,
             dettagli=f"{'concesso' if consenso else 'revocato'} via {form.get('modalita_consenso', '')}",
         )
+        if dati_consenso is not None or _richiede_json():
+            return jsonify({"ok": True, "message": "Consenso aggiornato.", "id": id_cliente})
         flash("Consenso aggiornato.", "success")
         return redirect(url_for("dettaglio_cliente", id_cliente=id_cliente))
 
@@ -148,6 +155,13 @@ def register_privacy_routes(
         """Genera il PDF dell'informativa privacy per il cliente."""
         utente = g.utente_corrente
         if not utente or not utente.ha_permesso("clienti.leggi"):
+            abort(403)
+        from xml.sax.saxutils import escape
+
+        from web.blueprints.impostazioni import _get_gestore
+        from web.services.clienti_visibilita import cliente_visibile
+
+        if not cliente_visibile(id_cliente):
             abort(403)
         cliente = get_clienti().get(id_cliente)
         if not cliente:
@@ -171,14 +185,14 @@ def register_privacy_routes(
         title_style = ParagraphStyle("title", parent=styles["Title"], fontSize=14, spaceAfter=6)
         heading_style = ParagraphStyle("h2", parent=styles["Heading2"], fontSize=11, spaceAfter=4)
         body_style = ParagraphStyle("body", parent=styles["Normal"], fontSize=9, spaceAfter=6, leading=14)
-        studio = os.getenv("PCT_STUDIO_NOME", "Studio Legale")
+        studio = _get_gestore().config.studio.nome or os.getenv("PCT_STUDIO_NOME", "Studio Legale")
         elements = [
             Paragraph("INFORMATIVA SUL TRATTAMENTO DEI DATI PERSONALI", title_style),
             Paragraph("ai sensi degli artt. 13-14 del Regolamento UE 2016/679 (GDPR)", body_style),
             HRFlowable(width="100%", thickness=1, color=colors.HexColor("#1a3a5c")),
             Spacer(1, 0.4 * cm),
             Paragraph("1. Titolare del trattamento", heading_style),
-            Paragraph(f"{studio} - i recapiti sono disponibili presso lo studio.", body_style),
+            Paragraph(f"{escape(studio)} - i recapiti sono disponibili presso lo studio.", body_style),
             Paragraph("2. Finalita e base giuridica del trattamento", heading_style),
             Paragraph(
                 "I Suoi dati personali sono trattati per l'erogazione di servizi legali, "
@@ -229,7 +243,7 @@ def register_privacy_routes(
             Spacer(1, 0.3 * cm),
             Paragraph(
                 f"Informativa generata il {date.today().strftime('%d/%m/%Y')} per: "
-                f"<b>{cliente.nome_completo}</b>",
+                f"<b>{escape(cliente.nome_completo)}</b>",
                 body_style,
             ),
         ]
@@ -250,10 +264,16 @@ def register_privacy_routes(
         utente = g.utente_corrente
         if not utente or not utente.ha_permesso("clienti.leggi"):
             abort(403)
+        from web.services.clienti_visibilita import cliente_visibile
+
+        if not cliente_visibile(id_cliente):
+            abort(403)
         cliente = get_clienti().get(id_cliente)
         if not cliente:
             abort(404)
-        fascicoli_cliente = [fascicolo for fascicolo in get_fascicoli().tutti() if fascicolo.id_cliente == id_cliente]
+        fascicoli_cliente = []
+        if utente.ha_permesso("fascicoli.leggi"):
+            fascicoli_cliente = [fascicolo for fascicolo in get_fascicoli().tutti() if fascicolo.id_cliente == id_cliente]
         payload = {
             "metadati": {
                 "standard": "GDPR Art. 20 - Portabilita dei dati personali",
@@ -322,12 +342,12 @@ def register_privacy_routes(
         }
         audit("gdpr.portabilita", "cliente", id_cliente, dettagli=f"Export Art.20 - {cliente.nome_completo}")
         nome = f"dati_{cliente.nome_completo.replace(' ', '_').lower()}_{date.today().isoformat()}.json"
-        response = Response(
-            json.dumps(payload, ensure_ascii=False, indent=2),
+        return send_file(
+            io.BytesIO(json.dumps(payload, ensure_ascii=False, indent=2).encode("utf-8")),
+            as_attachment=True,
+            download_name=nome,
             mimetype="application/json",
         )
-        response.headers["Content-Disposition"] = f'attachment; filename="{nome}"'
-        return response
 
     @app.route("/audit/esporta.csv")
     def esporta_audit_csv():

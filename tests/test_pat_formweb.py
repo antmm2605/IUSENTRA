@@ -16,12 +16,17 @@ from tests.test_penale_pdp import p7m, pdf_testo
 
 def pdf_pades(contenuto: bytes) -> bytes:
     """PDF firmato PAdES con certificato di prova (pyHanko)."""
+    from asn1crypto import cms
     from cryptography import x509
     from cryptography.hazmat.primitives import hashes, serialization
     from cryptography.hazmat.primitives.asymmetric import rsa
     from cryptography.x509.oid import NameOID
     from pyhanko.pdf_utils.incremental_writer import IncrementalPdfFileWriter
     from pyhanko.sign import signers
+
+    # La lettura di un CAdES può aver inizializzato la mappa inversa prima di pyHanko.
+    cms.CMSAttributeType("content_type")
+    cms.CMSAttributeType._reverse_map["signing_certificate_v2"] = "1.2.840.113549.1.9.16.2.47"
 
     chiave = rsa.generate_private_key(public_exponent=65537, key_size=2048)
     nome = x509.Name([x509.NameAttribute(NameOID.COMMON_NAME, "Avvocato di prova")])

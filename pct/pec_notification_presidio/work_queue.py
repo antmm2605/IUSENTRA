@@ -20,6 +20,14 @@ class NotificationPresidioWorkQueue(NotificationPresidioWorkQueueLifecycleMixin)
             result["payload"] = json_load(result.pop("payload_json"), default={})
         return result
 
+    def get(self, job_id: str) -> dict[str, Any] | None:
+        with self.repository.connection() as conn:
+            row = conn.execute(
+                "SELECT * FROM pec_legal_notification_jobs WHERE tenant_id=? AND id=?",
+                (self.tenant_id, job_id),
+            ).fetchone()
+        return self._row(row) if row is not None else None
+
     def enqueue(
         self,
         job_type: str,

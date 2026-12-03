@@ -1,7 +1,7 @@
 import { beginActivity } from '../ui/activity'
 import { useBusyActivity } from '../ui/useBusyActivity'
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
-import { ExternalLink, Link2, ReceiptText, RefreshCw, WalletCards } from 'lucide-react'
+import { ExternalLink, Link2, ReceiptText, RefreshCw, Sparkles, WalletCards } from 'lucide-react'
 import {
   createOrGetPaymentLink,
   emptyIncassiPagamentiPage,
@@ -80,6 +80,13 @@ function PaymentRow({
         <Badge tone={record.stateTone}>{record.stateLabel}</Badge>
       </div>
       <div className="iu-pay-record__actions">
+        {record.invoiceId && (
+          <ButtonLink href="#lex" tone="neutral" data-lex-open data-lex-context="incassi-pagamenti"
+            data-lex-prefill={`Mostra gli incassi della parcella ID ${record.invoiceId}`}>
+            <Sparkles size={15} />
+            Leggi incassi in Lex
+          </ButtonLink>
+        )}
         {canUpdateStatus && record.id && record.state !== 'PAGATO' ? (
           <Button type="button" tone="success" onClick={() => onMarkPaid(record)}>
             <ReceiptText size={15} />
@@ -131,19 +138,31 @@ export function IncassiPagamentiPage() {
   const [invoiceId, setInvoiceId] = useState('')
   const [metricFilter, setMetricFilter] = useState(() => {
     const requested = new URLSearchParams(window.location.search).get('riepilogo') || ''
-    return ['incassato', 'da_incassare', 'scaduto', 'crediti', 'link_totali', 'link_pagati', 'link_attesi', 'link_falliti'].includes(requested) ? requested : ''
+    return ['incassato', 'da_incassare', 'scaduto', 'crediti', 'link_totali', 'link_pagati', 'link_attesi', 'link_falliti', 'link_scaduti', 'link_annullati'].includes(requested) ? requested : ''
   })
   const [refreshing, setRefreshing] = useState(false)
   const refreshFlight = useRef<Promise<boolean> | null>(null)
   const [refreshError, setRefreshError] = useState('')
   const [filteredRecordIds, setFilteredRecordIds] = useState<string[] | null>(null)
   const [recordsPage, setRecordsPage] = useState(1)
+  const requestedPaymentId = new URLSearchParams(window.location.search).get('id_pagamento') || ''
+  const [propostaFallito, setPropostaFallito] = useState(() => {
+    const params = new URLSearchParams(window.location.search)
+    return params.get('lex_esito') === 'FALLITO' && params.get('stato_atteso') === 'ATTESO' ? 'ATTESO' : ''
+  })
+  const pagamentoProposto = propostaFallito ? data.records.find(record => record.id === requestedPaymentId) : undefined
+  const propostaScaduta = Boolean(propostaFallito && pagamentoProposto?.state !== propostaFallito)
   const recordIds = filteredRecordIds === null ? null : new Set(filteredRecordIds)
-  const filteredRecords = data.records.filter((record) => recordIds === null || recordIds.has(record.id ? `pagamento:${record.id}` : `parcella:${record.invoiceId}`))
+  const filteredRecords = data.records.filter((record) => (!requestedPaymentId || record.id === requestedPaymentId) && (recordIds === null || recordIds.has(record.id ? `pagamento:${record.id}` : `parcella:${record.invoiceId}`)))
   const recordsPages = Math.max(1, Math.ceil(filteredRecords.length / 30))
   const currentRecordsPage = Math.min(recordsPage, recordsPages)
   useEffect(() => { setRecordsPage(1) }, [filteredRecordIds])
   const requestedInvoiceId = selectedInvoiceFromLocation()
+  useEffect(() => {
+    if (requestedPaymentId && !loading && window.location.hash === '#pagamento-selezionato') {
+      document.getElementById('pagamento-selezionato')?.scrollIntoView()
+    }
+  }, [requestedPaymentId, loading])
 
   function load(silent = false) {
     if (refreshFlight.current) return refreshFlight.current
@@ -182,14 +201,22 @@ export function IncassiPagamentiPage() {
 
   async function mark(record: IncassoPagamentoRecord, stato: string) {
     if (stato === 'PAGATO') { selectManualReceipt(record); return }
+    if (saving || (propostaFallito && record.id === requestedPaymentId && propostaScaduta)) return
     setSaving(true)
     setSuccess('')
     setError('')
-    const response = await updatePagamentoStatus(record.id, { stato, expected_revision: record.invoiceRevision })
+    const response = await updatePagamentoStatus(record.id, { stato, expected_revision: record.invoiceRevision, expected_state: record.state })
     setSaving(false)
     if (!response.ok) {
       setError(response.message)
       return
+    }
+    if (propostaFallito && record.id === requestedPaymentId) {
+      const url = new URL(window.location.href)
+      url.searchParams.delete('lex_esito')
+      url.searchParams.delete('stato_atteso')
+      setPropostaFallito('')
+      window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash)
     }
     setSuccess(response.message)
     load()
@@ -258,7 +285,7 @@ export function IncassiPagamentiPage() {
             ))}
           </section>
           {refreshing ? <p className="iu-pay-refresh" role="status">Aggiornamento degli incassi in corso…</p> : null}
-          <IncassiCardCatalog rows={data.cardRecords} metric={metricFilter} title={data.metrics.find((metric) => metric.id === metricFilter)?.label || ({crediti:'Crediti aperti, scaduti compresi',link_totali:'Tutti i collegamenti di pagamento',link_pagati:'Collegamenti pagati',link_falliti:'Collegamenti falliti'} as Record<string,string>)[metricFilter] || 'Ricerca parcelle e pagamenti'} onClear={() => setMetricFilter('')} unavailable={data.warnings.some((warning) => /non_disponibil/.test(warning.code))} onFilterChange={setFilteredRecordIds}/>
+          <IncassiCardCatalog rows={data.cardRecords} metric={metricFilter} title={data.metrics.find((metric) => metric.id === metricFilter)?.label || ({crediti:'Crediti aperti, scaduti compresi',link_totali:'Tutti i collegamenti di pagamento',link_pagati:'Collegamenti pagati',link_falliti:'Collegamenti falliti',link_scaduti:'Collegamenti scaduti',link_annullati:'Collegamenti annullati'} as Record<string,string>)[metricFilter] || 'Ricerca parcelle e pagamenti'} onClear={() => setMetricFilter('')} unavailable={data.warnings.some((warning) => /non_disponibil/.test(warning.code))} onFilterChange={setFilteredRecordIds}/>
           <section className="iu-pay-grid" aria-label="Sezioni incassi">
             {data.sections.map((section) => (
               <Panel title={section.title} key={section.id}>
@@ -304,27 +331,32 @@ export function IncassiPagamentiPage() {
               <EmptyState title="Permesso non disponibile" message="Questa sessione non consente registrazioni incasso." />
             )}
           </Panel>
-          <Panel title="Operazioni sui risultati filtrati" subtitle={`${filteredRecords.length} ${filteredRecords.length === 1 ? 'voce operativa disponibile' : 'voci operative disponibili'} con i filtri correnti`}>
-            {filteredRecords.length ? (
-              <div className="iu-pay-records">
-                {filteredRecords.slice((currentRecordsPage - 1) * 30, currentRecordsPage * 30).map((record) => (
-                  <PaymentRow
-                    record={record}
-                    canUpdateStatus={data.actions.canUpdateStatus}
-                    canGeneratePaymentLink={data.actions.canGeneratePaymentLink}
-                    onMarkPaid={(item) => mark(item, 'PAGATO')}
-                    onMarkFailed={(item) => mark(item, 'FALLITO')}
-                    onPaymentLink={paymentLink}
-                    onRegisterReceipt={selectManualReceipt}
-                    key={record.id || record.invoiceId}
-                  />
-                ))}
-              </div>
-            ) : (
-              <EmptyState title="Nessuna operazione disponibile per i filtri correnti" />
-            )}
-            {recordsPages > 1 ? <nav className="iu-pay-pagination" aria-label="Pagine operazioni incassi"><span>Pagina {currentRecordsPage} di {recordsPages}</span><Button tone="neutral" disabled={currentRecordsPage <= 1} onClick={() => setRecordsPage(currentRecordsPage - 1)}>Operazioni precedenti</Button><Button tone="neutral" disabled={currentRecordsPage >= recordsPages} onClick={() => setRecordsPage(currentRecordsPage + 1)}>Operazioni successive</Button></nav> : null}
-          </Panel>
+          <div id={requestedPaymentId ? 'pagamento-selezionato' : undefined}>
+            <Panel title="Operazioni sui risultati filtrati" subtitle={`${filteredRecords.length} ${filteredRecords.length === 1 ? 'voce operativa disponibile' : 'voci operative disponibili'} con i filtri correnti`}>
+              {propostaFallito && !loading ? <p role="status">{propostaScaduta
+                ? 'La proposta di Lex è scaduta. Verifica lo stato aggiornato del collegamento.'
+                : 'Lex propone di segnare questo collegamento come fallito. Controlla la riga prima di confermare.'}</p> : null}
+              {filteredRecords.length ? (
+                <div className="iu-pay-records">
+                  {filteredRecords.slice((currentRecordsPage - 1) * 30, currentRecordsPage * 30).map((record) => (
+                    <PaymentRow
+                      record={record}
+                      canUpdateStatus={data.actions.canUpdateStatus && !(propostaScaduta && record.id === requestedPaymentId)}
+                      canGeneratePaymentLink={data.actions.canGeneratePaymentLink}
+                      onMarkPaid={(item) => mark(item, 'PAGATO')}
+                      onMarkFailed={(item) => mark(item, 'FALLITO')}
+                      onPaymentLink={paymentLink}
+                      onRegisterReceipt={selectManualReceipt}
+                      key={record.id || record.invoiceId}
+                    />
+                  ))}
+                </div>
+              ) : (
+                <EmptyState title="Nessuna operazione disponibile per i filtri correnti" />
+              )}
+              {recordsPages > 1 ? <nav className="iu-pay-pagination" aria-label="Pagine operazioni incassi"><span>Pagina {currentRecordsPage} di {recordsPages}</span><Button tone="neutral" disabled={currentRecordsPage <= 1} onClick={() => setRecordsPage(currentRecordsPage - 1)}>Operazioni precedenti</Button><Button tone="neutral" disabled={currentRecordsPage >= recordsPages} onClick={() => setRecordsPage(currentRecordsPage + 1)}>Operazioni successive</Button></nav> : null}
+            </Panel>
+          </div>
           <Panel title="Collegamenti rapidi">
             <div className="iu-pay-actions">
               {data.actions.links.map((action) => (

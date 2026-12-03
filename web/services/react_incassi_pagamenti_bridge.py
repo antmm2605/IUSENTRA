@@ -238,7 +238,10 @@ def _card_records(parcelle: list[Any], payment_rows: list[Any], clienti: dict[st
             "kind": "Collegamento", "state": state, "stateLabel": _label(state), "stateTone": _tone(state),
             "amountDisplay": _money(getattr(payment, "importo", 0)), "dateLabel": _date_label(getattr(payment, "creato_il", "")),
             "href": f"/fatturazione/{invoice_id}" if invoice_id else "",
-            "metricIds": ["link_totali"] + ({"ATTESO": ["link_attesi"], "PAGATO": ["link_pagati"], "FALLITO": ["link_falliti"]}.get(state, [])),
+            "metricIds": ["link_totali"] + ({
+                "ATTESO": ["link_attesi"], "PAGATO": ["link_pagati"], "FALLITO": ["link_falliti"],
+                "SCADUTO": ["link_scaduti"], "ANNULLATO": ["link_annullati"],
+            }.get(state, [])),
         })
     return records
 
@@ -253,6 +256,35 @@ def _contracts() -> dict[str, Any]:
         "webhooks": "legacy_backend",
         "legacy_contract": "artifacts/react-migration/legacy-contracts/incassi-pagamenti.json",
     }
+
+
+def export_incassi_visibili(rows, *, fatturazione, pagamenti, clienti, carica_fascicolo,
+                            riepilogo="", id_cliente="", id_pagamento=""):
+    from web.services.react_fatturazione_bridge import documenti_archivio_visibili
+
+    metriche = {"incassato", "da_incassare", "scaduto", "crediti", "link_totali", "link_attesi",
+                "link_pagati", "link_falliti", "link_scaduti", "link_annullati"}
+    if riepilogo and riepilogo not in metriche:
+        raise ValueError("Riepilogo non valido.")
+    if id_cliente and id_cliente not in clienti:
+        return []
+    documenti, _ = documenti_archivio_visibili(
+        fatturazione.tutte(), {"id_cliente": id_cliente}, clienti=clienti, carica_fascicolo=carica_fascicolo,
+    )
+    fatture = {documento.id: documento for documento in documenti}
+    ammessi = {f"parcella:{pid}" for pid in fatture} if not id_pagamento else set()
+    for link in pagamenti.tutti_link():
+        if not link.id_cliente or link.id_cliente not in clienti or (id_cliente and link.id_cliente != id_cliente):
+            continue
+        if id_pagamento and link.id != id_pagamento:
+            continue
+        fattura = fatture.get(link.id_parcella)
+        if link.id_parcella and (not fattura or fattura.id_cliente != link.id_cliente):
+            continue
+        ammessi.add(f"pagamento:{link.id}")
+    indici = {"da_incassare", "scaduto"} if riepilogo == "crediti" else {riepilogo}
+    return [riga for riga in rows if riga["id"] in ammessi
+            and (not riepilogo or indici.intersection(riga["metricIds"]))]
 
 
 def export_incassi_selection_csv(rows: list[dict[str, Any]], selection: Any) -> str:
@@ -506,7 +538,7 @@ def update_react_pagamento_status(
     ip_address: str,
     get_fascicoli: Callable[[], Any] | None = None,
 ) -> tuple[dict[str, Any], int]:
-    allowed = {"stato", "metodo_pagamento", "note", "expected_revision"}
+    allowed = {"stato", "metodo_pagamento", "note", "expected_revision", "expected_state"}
     unknown = sorted(set(payload) - allowed)
     if unknown:
         return _json_error("Campi non ammessi nella richiesta.", {key: "Campo non previsto." for key in unknown})
@@ -532,7 +564,15 @@ def update_react_pagamento_status(
                 return result, status
         manager.segna_pagato(payment_id, method)
     else:
-        manager.segna_fallito(payment_id, method)
+        from pct.payment_links_sql import PaymentLinkConflict
+
+        atteso = _text(payload.get("expected_state")).upper() or "ATTESO"
+        if atteso != "ATTESO" or _enum(getattr(row, "stato", "")) != atteso:
+            return _json_error("Il collegamento è cambiato. Verifica lo stato aggiornato.", {"stato": "Il link deve risultare atteso."}, status=409)
+        try:
+            manager.segna_fallito(payment_id, method, expected_state=atteso)
+        except PaymentLinkConflict as exc:
+            return _json_error(str(exc), {"stato": str(exc)}, status=409)
     _audit(get_utenti, current_user, "pagamenti.stato", payment_id, f"stato={state}", ip_address)
     return {
         "ok": True,

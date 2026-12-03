@@ -1,5 +1,5 @@
 import { useBusyActivity } from '../../../ui/useBusyActivity'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import {
   AlertTriangle,
   CalendarCheck2,
@@ -98,9 +98,29 @@ export function CalendarSettingsPanel({ data, onReload }: { data: SettingsPayloa
   useBusyActivity(Boolean(busy), 'Aggiornamento del calendario…')
   const [message, setMessage] = useState('')
 
+  useEffect(() => {
+    const mostraControlloCalendario = () => {
+      const id = window.location.hash.slice(1)
+      const collegamento = /^collega-calendario-(google|microsoft|apple|webcal|demo)$/
+      const sottoscrizione = /^link-calendario-(completo|agenda|scadenze|google)$/
+      if (!collegamento.test(id) && !sottoscrizione.test(id)) return
+      const controllo = document.getElementById(id)
+      if (!controllo) return
+      controllo.scrollIntoView({ block: 'center' })
+      controllo.focus({ preventScroll: true })
+    }
+    mostraControlloCalendario()
+    window.addEventListener('hashchange', mostraControlloCalendario)
+    return () => window.removeEventListener('hashchange', mostraControlloCalendario)
+  }, [])
+
   async function copy(value: string) {
-    await navigator.clipboard?.writeText(value)
-    setMessage('Link copiato.')
+    try {
+      await navigator.clipboard.writeText(value)
+      setMessage('Link copiato.')
+    } catch {
+      setMessage('Copia non riuscita. Puoi selezionare e copiare il link dal pannello.')
+    }
   }
 
   async function run(action: () => Promise<CalendarResult>, marker: string) {
@@ -139,15 +159,15 @@ export function CalendarSettingsPanel({ data, onReload }: { data: SettingsPayloa
         <header><Cloud aria-hidden="true" /><strong>Sincronizzazione diretta</strong><IusStatusBadge tone={canUpdate ? 'success' : 'warning'}>{canUpdate ? 'lettura e scrittura' : 'permesso richiesto'}</IusStatusBadge></header>
         <p className="iu-calendar-settings__hint">Google Calendar e Outlook collegati leggono e scrivono appuntamenti e scadenze direttamente. I link riservati restano una copia in sola lettura.</p>
         <div className="iu-calendar-settings__connectors">
-          <Button type="button" disabled={!canUpdate || busy === 'google'} onClick={() => void run(connectGoogleCalendar, 'google')}><Globe2 data-icon="inline-start" />Collega Google Calendar</Button>
-          <Button type="button" variant="outline" disabled={!canUpdate || busy === 'microsoft'} onClick={() => void run(connectMicrosoftCalendar, 'microsoft')}><Cloud data-icon="inline-start" />Outlook / Microsoft 365</Button>
-          <Button type="button" variant="outline" disabled={!canUpdate || busy === 'proof'} onClick={() => void run(connectCalendarProof, 'proof')}><PlayCircle data-icon="inline-start" />Ambiente prova locale</Button>
+          <Button id="collega-calendario-google" type="button" disabled={!canUpdate || busy === 'google'} onClick={() => void run(connectGoogleCalendar, 'google')}><Globe2 data-icon="inline-start" />Collega Google Calendar</Button>
+          <Button id="collega-calendario-microsoft" type="button" variant="outline" disabled={!canUpdate || busy === 'microsoft'} onClick={() => void run(connectMicrosoftCalendar, 'microsoft')}><Cloud data-icon="inline-start" />Outlook / Microsoft 365</Button>
+          <Button id="collega-calendario-demo" type="button" variant="outline" disabled={!canUpdate || busy === 'proof'} onClick={() => void run(connectCalendarProof, 'proof')}><PlayCircle data-icon="inline-start" />Ambiente prova locale</Button>
         </div>
         <div className="iu-calendar-settings__split">
           <div className="iu-calendar-settings__mini-form">
             <h4><CalendarPlus aria-hidden="true" />Aggiungi calendario in sola lettura</h4>
             <label><span>Nome</span><Input value={webcalForm.nome} disabled={!canUpdate} placeholder="Calendario udienze" onChange={(event) => updateWebcal('nome', event.currentTarget.value)} /></label>
-            <label><span>Link calendario</span><Input value={webcalForm.source_url} disabled={!canUpdate} placeholder="https://... oppure webcal://..." onChange={(event) => updateWebcal('source_url', event.currentTarget.value)} /></label>
+            <label><span>Link calendario</span><Input id="collega-calendario-webcal" value={webcalForm.source_url} disabled={!canUpdate} placeholder="https://... oppure webcal://..." onChange={(event) => updateWebcal('source_url', event.currentTarget.value)} /></label>
             <div className="iu-calendar-settings__compact-grid">
               <label><span>Tipo predefinito</span><Select value={webcalForm.default_tipo} disabled={!canUpdate} onValueChange={(value) => updateWebcal('default_tipo', value)}><SelectTrigger><SelectValue /></SelectTrigger><SelectContent><SelectGroup><SelectItem value="ALTRO">Altro</SelectItem><SelectItem value="UDIENZA">Udienza</SelectItem><SelectItem value="CONSULTAZIONE">Consultazione</SelectItem><SelectItem value="RIUNIONE">Riunione</SelectItem><SelectItem value="SCADENZA">Scadenza</SelectItem><SelectItem value="DEPOSITO">Deposito</SelectItem></SelectGroup></SelectContent></Select></label>
               <label><span>Minuti prima</span><Input value={webcalForm.default_reminder_minuti} disabled={!canUpdate} type="number" min={0} onChange={(event) => updateWebcal('default_reminder_minuti', event.currentTarget.value)} /></label>
@@ -157,7 +177,7 @@ export function CalendarSettingsPanel({ data, onReload }: { data: SettingsPayloa
           <div className="iu-calendar-settings__mini-form">
             <h4><KeyRound aria-hidden="true" />Collega Apple iCloud</h4>
             <label><span>Nome account</span><Input value={appleForm.display_name} disabled={!canUpdate} onChange={(event) => updateApple('display_name', event.currentTarget.value)} /></label>
-            <label><span>Indirizzo CalDAV</span><Input value={appleForm.server_url} disabled={!canUpdate} placeholder="https://caldav.icloud.com" onChange={(event) => updateApple('server_url', event.currentTarget.value)} /></label>
+            <label><span>Indirizzo CalDAV</span><Input id="collega-calendario-apple" value={appleForm.server_url} disabled={!canUpdate} placeholder="https://caldav.icloud.com" onChange={(event) => updateApple('server_url', event.currentTarget.value)} /></label>
             <div className="iu-calendar-settings__compact-grid">
               <label><span>Utente iCloud</span><Input value={appleForm.username} disabled={!canUpdate} autoComplete="username" onChange={(event) => updateApple('username', event.currentTarget.value)} /></label>
               <label><span>Password per app</span><Input value={appleForm.password} disabled={!canUpdate} type="password" autoComplete="new-password" onChange={(event) => updateApple('password', event.currentTarget.value)} /></label>
@@ -222,12 +242,12 @@ export function CalendarSettingsPanel({ data, onReload }: { data: SettingsPayloa
           {feedItems(raw).map((item) => (
             <article key={item.id}>
               <div><b>{item.label}</b><span>{item.value}</span></div>
-              <Button type="button" variant="outline" onClick={() => void copy(item.value)}><Copy data-icon="inline-start" />Copia</Button>
+              <Button id={`link-calendario-${item.id}`} type="button" variant="outline" onClick={() => void copy(item.value)}><Copy data-icon="inline-start" />Copia</Button>
             </article>
           ))}
         </div>
         <div className="iu-calendar-settings__actions">
-          {text(raw.google_url) ? <a href={text(raw.google_url)} target="_blank" rel="noreferrer">Apri link di sola lettura in Google Calendar</a> : null}
+          {text(raw.google_url) ? <a id="link-calendario-google" href={text(raw.google_url)} target="_blank" rel="noreferrer">Apri link di sola lettura in Google Calendar</a> : null}
           <Button type="button" variant="outline" disabled={!canUpdate || busy === 'links'} onClick={() => void run(regenerateCalendarLinks, 'links')}><RefreshCw data-icon="inline-start" />Rigenera link</Button>
         </div>
       </section>

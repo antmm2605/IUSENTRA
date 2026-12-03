@@ -36,6 +36,26 @@ def _etichetta(valore: float) -> str:
 
 def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None = None, fascicolo_id: str = "",
                     causa: Callable[[str], Any] | None = None) -> dict[str, Any] | None:
+    from .strumenti_documentali import strumento_richiesto
+
+    strumento = strumento_richiesto(domanda)
+    if strumento:
+        titolo, indirizzo, istruzioni = strumento
+        payload = _payload(domanda, istruzioni, 0.9, "Strumento documentale di IUSENTRA.", [], "strumento_documentale")
+        payload.update(
+            disable_exports=True,
+            lex_unified_chat={"engine": "Strumenti legali", "renderer_blocks": [{
+                "type": "actions",
+                "title": "Strumento documentale",
+                "items": [{"kind": "document_tool", "label": titolo, "href": indirizzo}],
+            }]},
+        )
+        return payload
+    if risposta_certa is not None and not fascicolo_id:
+        from lex.calcoli_certi.riconoscimento import titolo_di_calcolo_richiesto
+
+        if titolo_di_calcolo_richiesto(domanda) and (risposta := risposta_certa(domanda)):
+            return _payload(domanda, risposta, 0.9, "Richiesta a Strumenti legali di IUSENTRA.", [], "motori_certi")
     try:
         c = comprendi(domanda)
     except Exception:

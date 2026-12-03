@@ -308,6 +308,56 @@ def test_presidio_mixed_rdac_and_failure_stays_partial_with_p0(tmp_path: Path) -
     assert rows[0]["failure_attribution"] == "attributable_to_recipient"
 
 
+@pytest.mark.parametrize("job_type", ["reconcile_unmatched", "retry"])
+def test_scoped_reconciliation_preserves_other_presidia(tmp_path: Path, job_type: str) -> None:
+    from web.services.pec_pipeline_runtime import run_workers_for_paths
+
+    repo = _repo(tmp_path)
+    reconciler = PecNotificationReconciler(repo)
+    recipient = {"name": "Mario Rossi", "fiscal_id": "RSSMRA80A01H501U", "pec_address": "mario.rossi@pec.test", "role": "controparte"}
+    presidio_id = _candidate(NotificationPresidioService(repo), recipients=[recipient])
+    receipt = NotificationReceiptEnvelope(
+        kind=ReceiptKind.RDAC, message_id="rdac-mario", original_message_id="<sent-mario>",
+        recipient_address=recipient["pec_address"], occurred_at="2026-07-20T10:40:00+02:00",
+    )
+
+    unrelated = NotificationReceiptEnvelope(
+        kind=ReceiptKind.RDAC, message_id="rdac-anna", original_message_id="sent-anna",
+        recipient_address="anna.bianchi@pec.test",
+    )
+    unmatched = reconciler.process(unrelated)["unmatchedId"]
+    receipt_id = reconciler.process(receipt)["unmatchedId"]
+    _sent(reconciler, presidio_id=presidio_id, message_id="sent-mario", recipient=recipient)
+
+    assert reconciler.process(receipt, expected_presidio_id="altro") == {"matched": False}
+    assert repo.get_presidio(presidio_id)["status"] == PresidioStatus.SENT_WAITING_RAC.value
+    job, _ = reconciler.queue.enqueue(job_type, {"presidio_id": presidio_id}, idempotency_key="test-receipts")
+    interrupted = job_type == "retry"
+    if interrupted:
+        assert reconciler.queue.claim_next_job("interrotto")["id"] == job["id"]
+        assert reconciler.queue.claim_unmatched("interrotto", item_id=receipt_id)["id"] == receipt_id
+        with repo.connection() as conn:
+            conn.execute(
+                "UPDATE pec_legal_notification_jobs SET heartbeat_at=? WHERE id=?",
+                ("2020-01-01T00:00:00Z", job["id"]),
+            )
+            conn.execute(
+                "UPDATE pec_legal_notification_unmatched_receipts SET locked_at=? WHERE id=?",
+                ("2020-01-01T00:00:00Z", receipt_id),
+            )
+    report = run_workers_for_paths({"PEC_AUDIT_DB": str(repo.db_path)}, tenant_label=repo.tenant_id, limit=1)
+    assert report["notification_presidio_jobs"] == {
+        "completed": 1, "failed": 0, "matched_receipts": 1,
+        "recovered": int(interrupted), "recovered_receipts": int(interrupted),
+    }
+    assert reconciler.queue.get(job["id"])["status"] == "completed"
+    assert reconciler.reconcile_unmatched_for_presidio(presidio_id, "worker-test") == 0
+    untouched = reconciler.queue.claim_unmatched("test-verifica")
+    assert untouched["id"] == unmatched
+    assert untouched["attempts"] == 1
+    assert repo.get_presidio(presidio_id)["status"] == PresidioStatus.DELIVERY_COMPLETE.value
+
+
 def test_uncertain_failure_requires_review_and_late_rdac_does_not_close(tmp_path: Path) -> None:
     repo = _repo(tmp_path)
     service = NotificationPresidioService(repo)
@@ -987,3 +1037,192 @@ def test_rettifica_del_presidio_solo_con_pec_e_duplicato_coerenti(tmp_path, prov
     assert repo.get_presidio(erroneo)["status"] == "CANCELLED"
     assert repo.get_presidio(corretto)["status"] == "DETECTED"
     assert repo.verify_transition_chain(erroneo)["ok"]
+
+
+def test_lex_presa_in_carico_protegge_assegnazione_successiva(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask, g
+
+    from lex.http_notifiche_legali import notifiche_legali_http_payload
+
+    repo = _repo(tmp_path)
+    pid = _candidate(NotificationPresidioService(repo), recipients=[{"name": "Destinatario QA", "role": "controparte"}])
+    monkeypatch.setattr("lex.fascicolo_accesso.fascicolo_accessibile", lambda fid: fid)
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: str(tmp_path / "letture.json"))
+    monkeypatch.setattr("web.services.notification_presidia_runtime.assert_notification_presidia_enabled", lambda: None)
+    monkeypatch.setattr("web.services.notification_presidia_runtime.build_notification_presidio_repository", lambda **_kw: repo)
+    monkeypatch.setattr("web.services.notification_presidia_payloads.build_presidio_detail_payload",
+                        lambda repo, pid: {"presidio": repo.get_presidio(pid)})
+    app = Flask(__name__)
+    app.secret_key = "qa"
+
+    def prepara():
+        risposta = notifiche_legali_http_payload(f"Prendi in carico il presidio ID {pid} del fascicolo ID FASC-001")
+        return risposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(id="lex-qa", username="avvocato.qa", ha_permesso=lambda _p: True)
+        conferma = prepara()
+        assert not repo.get_presidio(pid)["assigned_user_id"]
+        repo.assign_presidio(pid, "altro-operatore", actor="studio")
+        assert "è cambiata" in notifiche_legali_http_payload(conferma)["answer"]
+        assert repo.get_presidio(pid)["assigned_user_id"] == "altro-operatore"
+        valida = prepara()
+        assert "Presidio preso in carico." in notifiche_legali_http_payload(valida)["answer"]
+        assert repo.get_presidio(pid)["assigned_user_id"] == "avvocato.qa"
+        assert "non è più disponibile" in notifiche_legali_http_payload(valida)["answer"]
+
+        collega = SimpleNamespace(username="collega.qa", ha_permesso=lambda _p: True)
+        attivi = [collega]
+        monkeypatch.setattr("web.helpers.get_utenti", lambda: SimpleNamespace(tutti=lambda **_kw: attivi))
+        domanda = f"Assegna il presidio ID {pid} del fascicolo ID FASC-001 all’utente collega.qa."
+        scheda, = notifiche_legali_http_payload(domanda)["lex_unified_chat"]["renderer_blocks"]
+        proposta, = scheda["actions"]
+        assert repo.get_presidio(pid)["assigned_user_id"] == "avvocato.qa"
+        attivi.clear()
+        assert "non è disponibile" in notifiche_legali_http_payload(proposta["prompt"])["answer"]
+        assert repo.get_presidio(pid)["assigned_user_id"] == "avvocato.qa"
+        attivi.append(collega)
+        assert "Presidio assegnato a collega.qa." in notifiche_legali_http_payload(proposta["prompt"])["answer"]
+        assert repo.get_presidio(pid)["assigned_user_id"] == "collega.qa"
+
+        documento = SimpleNamespace(id="D1", nome="Prova collegabile.pdf", hash_sha256="b" * 64)
+        fascicolo = SimpleNamespace(id="FASC-001", titolo="Fascicolo QA", documenti=[documento])
+        monkeypatch.setattr("web.helpers.get_fascicoli", lambda: None)
+        monkeypatch.setattr("lex.http_notifiche_legali.fascicoli_per_riferimento", lambda _g, _r: [fascicolo])
+        domanda = f"Collega il documento ID D1 al presidio ID {pid} del fascicolo ID FASC-001"
+
+        def proposta_collegamento():
+            risposta = notifiche_legali_http_payload(domanda)
+            return risposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+        assert "non è presente" in notifiche_legali_http_payload(domanda.replace("ID D1", "ID D2"))["answer"]
+        collegamento = proposta_collegamento()
+        documento.hash_sha256 = "c" * 64
+        assert "Il documento è cambiato" in notifiche_legali_http_payload(collegamento)["answer"]
+        assert "Documento collegato" in notifiche_legali_http_payload(proposta_collegamento())["answer"]
+        with repo.connection() as conn:
+            righe = conn.execute(
+                "SELECT document_role, content_sha256 FROM pec_legal_notification_documents "
+                "WHERE presidio_id=? AND fascicolo_document_id=?", (pid, "D1"),
+            ).fetchall()
+        assert [tuple(riga) for riga in righe] == [("notified_act", "c" * 64)]
+        monkeypatch.setattr("lex.http_notifiche_legali.fascicoli_per_riferimento", lambda *_args: [fascicolo])
+        monkeypatch.setattr("web.services.notification_presidia_runtime.legal_notification_presidia_rollout",
+                            lambda **_kwargs: {"enabled": True})
+        elenco = notifiche_legali_http_payload(f"Mostra i documenti del presidio ID {pid} del fascicolo ID FASC-001")
+        collegato = next(blocco for blocco in elenco["lex_unified_chat"]["renderer_blocks"] if blocco["subtitle"] == "ID D1")
+        assert [azione["href"] for azione in collegato["actions"]] == [
+            "/fascicoli/FASC-001/documenti/D1/visualizza", "/fascicoli/FASC-001/documenti/D1/scarica",
+        ]
+
+        richiesta = (
+            f"Segna la notifica non necessaria per il presidio ID {pid} del fascicolo ID FASC-001; "
+            "motivazione: Decisione sintetica verificata dall’operatore"
+        )
+
+        def prepara_decisione():
+            return notifiche_legali_http_payload(richiesta)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+        decisione = prepara_decisione()
+        repo.transition(pid, "NEEDS_REVIEW", actor="studio", reason="Verifica successiva", evidence={}, idempotency_key="test-revisione")
+        assert "Stato atteso" in notifiche_legali_http_payload(decisione)["answer"]
+        assert repo.get_presidio(pid)["status"] == "NEEDS_REVIEW"
+        assert "Notifica registrata come non necessaria." in notifiche_legali_http_payload(prepara_decisione())["answer"]
+        assert repo.get_presidio(pid)["status"] == "NOT_REQUIRED"
+        assert repo.verify_transition_chain(pid)["ok"]
+
+
+@pytest.mark.parametrize("prova_presente", [False, True])
+def test_lex_conferma_notifica_rispetta_riconciliazione(tmp_path, monkeypatch, prova_presente):
+    from types import SimpleNamespace
+    from flask import Flask, g
+    from lex.http_notifiche_legali import notifiche_legali_http_payload
+
+    repo = _repo(tmp_path)
+    pid = _candidate(NotificationPresidioService(repo), recipients=[{"name": "Destinatario QA", "role": "controparte"}])
+    monkeypatch.setattr("lex.fascicolo_accesso.fascicolo_accessibile", lambda fid: fid)
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: str(tmp_path / "letture.json"))
+    monkeypatch.setattr("web.services.notification_presidia_runtime.assert_notification_presidia_enabled", lambda: None)
+    monkeypatch.setattr("web.services.notification_presidia_runtime.build_notification_presidio_repository", lambda **_kw: repo)
+    stato_iniziale = repo.get_presidio(pid)["status"]
+    monkeypatch.setattr(
+        "web.services.notification_presidia_fascicolo_reconciliation.reconcile_presidio_with_fascicolo_notification_proof",
+        lambda *_args, **_kw: {"status": "PROOF_DEPOSITED" if prova_presente else stato_iniziale},
+    )
+    monkeypatch.setattr(
+        "web.services.notification_presidia_payloads.build_presidio_detail_payload",
+        lambda repo, pid: {"presidio": {"status": "PROOF_DEPOSITED"} if prova_presente else repo.get_presidio(pid)},
+    )
+    app = Flask(__name__)
+    app.secret_key = "qa"
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(id="lex-qa", username="avvocato.qa", ha_permesso=lambda _p: True)
+        for azione, tipo in (("Riprova l’elaborazione", "retry"), ("Riconcilia le ricevute", "reconcile_unmatched")):
+            proposta_coda = notifiche_legali_http_payload(f"{azione} del presidio ID {pid} del fascicolo ID FASC-001")
+            comando_coda = proposta_coda["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+            esito_coda = notifiche_legali_http_payload(comando_coda)
+            if prova_presente and tipo == "reconcile_unmatched":
+                assert "prova di notifica già depositata" in esito_coda["answer"]
+            else:
+                scheda, = esito_coda["lex_unified_chat"]["renderer_blocks"]
+                job = next(campo["value"] for campo in scheda["fields"] if campo["label"] == "ID elaborazione")
+                with repo.connection() as conn:
+                    riga = conn.execute("SELECT job_type, status FROM pec_legal_notification_jobs WHERE id=?", (job,)).fetchone()
+                assert tuple(riga) == (tipo, "queued")
+                if tipo == "retry":
+                    from pct.pec_notification_presidio import NotificationPresidioWorkQueue
+                    from lex import http_notifiche_legali as lex
+
+                    monkeypatch.setattr(lex, "fascicoli_per_riferimento",
+                                        lambda *_args: [SimpleNamespace(id="FASC-001", titolo="QA")])
+                    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: None)
+                    monkeypatch.setattr("web.services.notification_presidia_runtime.legal_notification_presidia_rollout",
+                                        lambda **_kw: {"enabled": True})
+                    prompt_stato = scheda["actions"][0]["prompt"]
+                    def stato():
+                        blocchi = notifiche_legali_http_payload(prompt_stato)["lex_unified_chat"]["renderer_blocks"]
+                        return next(campo["value"] for campo in blocchi[0]["fields"] if campo["label"] == "Stato")
+
+                    assert stato() == "In coda"
+                    coda = NotificationPresidioWorkQueue(repo)
+                    assert coda.claim_next_job("test-worker", job_types=["retry"])["id"] == job
+                    assert stato() == "In corso"
+                    assert coda.complete(job, worker_id="test-worker")
+                    assert stato() == "Completata"
+
+            assert "non è più disponibile" in notifiche_legali_http_payload(comando_coda)["answer"]
+
+        proposta = notifiche_legali_http_payload(
+            f"Segna la notifica necessaria per il presidio ID {pid} del fascicolo ID FASC-001; "
+            "motivazione: Decisione sintetica dell’operatore",
+        )
+        comando = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert repo.get_presidio(pid)["status"] == stato_iniziale
+        esito = notifiche_legali_http_payload(comando)["answer"]
+        if prova_presente:
+            assert "prova di notifica già depositata" in esito
+            assert repo.get_presidio(pid)["status"] != "NOTIFICATION_CONFIRMED"
+        else:
+            assert "Notifica registrata come necessaria." in esito
+            assert repo.get_presidio(pid)["status"] == "NOTIFICATION_CONFIRMED"
+            rettifica = (
+                f"Rettifica la decisione del presidio ID {pid} del fascicolo ID FASC-001 a NEEDS_REVIEW; "
+                "motivazione: Decisione da rivalutare dopo verifica"
+            )
+            bozza = notifiche_legali_http_payload(rettifica)
+            token = bozza["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+            assert repo.get_presidio(pid)["status"] == "NOTIFICATION_CONFIRMED"
+            assert "Decisione del presidio rettificata." in notifiche_legali_http_payload(token)["answer"]
+            assert repo.get_presidio(pid)["status"] == "NEEDS_REVIEW"
+
+            repo.transition(pid, "NOTIFICATION_CONFIRMED", actor="studio", reason="Verifica successiva",
+                            evidence={}, idempotency_key="test-nuova-conferma")
+            bozza = notifiche_legali_http_payload(rettifica)
+            token = bozza["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+            repo.upsert_document(pid, {
+                "document_role": "sent_pec", "content_sha256": "b" * 64, "original_filename": "invio.eml",
+            })
+            assert "sono già presenti prove" in notifiche_legali_http_payload(token)["answer"]
+            assert repo.get_presidio(pid)["status"] == "NOTIFICATION_CONFIRMED"

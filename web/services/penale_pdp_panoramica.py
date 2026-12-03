@@ -31,13 +31,16 @@ def _protocollo(registro: dict[str, Any] | None) -> str:
     return f"{sigla}: {registro['register_type']}{registro['register_year']}/{registro['register_number']}"
 
 
-def _fascicoli_penali() -> list[Any]:
+def _fascicoli_penali(*, api_key: bool = False) -> list[Any]:
+    from web.services.clienti_visibilita import cliente_visibile
+
     try:
         tutti = current_app.extensions["core_runtime"]["get_fascicoli"]().tutti()
     except Exception:
         current_app.logger.warning("Fascicoli non leggibili per la pagina PDP", exc_info=True)
         return []
-    return [f for f in tutti if getattr(f, "tipo", None) == TipoFascicolo.PENALE and getattr(f, "stato", None) != StatoFascicolo.ARCHIVIATO]
+    return [f for f in tutti if f.tipo == TipoFascicolo.PENALE and f.stato != StatoFascicolo.ARCHIVIATO
+            and (not f.id_cliente or cliente_visibile(f.id_cliente, api_key=api_key))]
 
 
 def _riepilogo_casi(oggi: str) -> dict[str, dict[str, Any]]:
@@ -46,6 +49,10 @@ def _riepilogo_casi(oggi: str) -> dict[str, dict[str, Any]]:
     except Exception:
         current_app.logger.warning("Riepilogo depositi penali non disponibile", exc_info=True)
         return {}
+
+
+def accesso_atti_href(fascicolo_id: str) -> str:
+    return f"/fascicoli/{fascicolo_id}?pdp=accesso#penale-pdp"
 
 
 def _riga(fascicolo: Any, voce: dict[str, Any] | None, oggi: date) -> dict[str, Any]:
@@ -61,7 +68,7 @@ def _riga(fascicolo: Any, voce: dict[str, Any] | None, oggi: date) -> dict[str, 
         "cliente": getattr(fascicolo, "nome_cliente", "") or "",
         "tribunale": getattr(fascicolo, "tribunale", "") or "",
         "href": f"/fascicoli/{fascicolo.id}#penale-pdp",
-        "accessoAttiHref": f"/fascicoli/{fascicolo.id}?pdp=accesso#penale-pdp",
+        "accessoAttiHref": accesso_atti_href(fascicolo.id),
         "protocollo": _protocollo(voce.get("registro")),
         "ufficio": ufficio,
         "ufficioEtichetta": catalogo.etichetta_ufficio(ufficio) if ufficio else "",
@@ -88,11 +95,11 @@ def _calendario(oggi: date) -> list[dict[str, Any]]:
     return [{"dal": dal.isoformat(), "uffici": uffici, "inVigore": oggi >= dal} for dal, uffici in sorted(per_data.items())]
 
 
-def panoramica() -> dict[str, Any]:
+def panoramica(*, api_key: bool = False) -> dict[str, Any]:
     adesso = datetime.now(ROMA)
     oggi = adesso.date()
     casi = _riepilogo_casi(adesso.strftime("%Y-%m-%dT%H:%M"))
-    righe = [_riga(f, casi.get(f.id), oggi) for f in _fascicoli_penali()]
+    righe = [_riga(f, casi.get(f.id), oggi) for f in _fascicoli_penali(api_key=api_key)]
     righe.sort(key=lambda r: (AZIONI[r["azione"]["codice"]][2], r["prossimaUdienza"] or "9999", r["titolo"].casefold()))
 
     def somma(insieme: frozenset[str]) -> int:

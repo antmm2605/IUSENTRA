@@ -39,7 +39,7 @@ ALLOWED_TRANSITIONS: dict[str, set[str]] = {
 }
 
 
-def has_final_positive_receipt(channel: str, receipts: list[DepositReceipt]) -> bool:
+def tipi_esito_finale(channel: str) -> set[str]:
     channel = str(channel or "").upper()
     expected = {
         "PCT_CIVILE": {"ESITO_CANCELLERIA"},
@@ -52,7 +52,11 @@ def has_final_positive_receipt(channel: str, receipts: list[DepositReceipt]) -> 
         "PEC_ONLY": {"ESITO_PORTALE", "ALTRO"},
         "PEC": {"ESITO_PORTALE", "ALTRO"},
     }
-    valid_types = expected.get(channel, {"ESITO_PORTALE"})
+    return expected.get(channel, {"ESITO_PORTALE"})
+
+
+def has_final_positive_receipt(channel: str, receipts: list[DepositReceipt]) -> bool:
+    valid_types = tipi_esito_finale(channel)
     return any(receipt.positive and receipt.receipt_type in valid_types for receipt in receipts)
 
 

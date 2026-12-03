@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Carica ricevuta di deposito{% endblock %}
+{% block page_title %}Carica ricevuta di deposito{% endblock %}
+{% block content %}
+<div class="card mx-auto my-4" style="max-width: 46rem">
+  <div class="card-body">
+    <dl class="row mb-3">
+      <dt class="col-sm-4">Fascicolo</dt><dd class="col-sm-8">{{ fascicolo.titolo }} · {{ fascicolo.numero }}</dd>
+      {% if fascicolo.tribunale %}<dt class="col-sm-4">Ufficio giudiziario</dt><dd class="col-sm-8">{{ fascicolo.tribunale }}</dd>{% endif %}
+      {% if fascicolo.rg_completo %}<dt class="col-sm-4">Numero di ruolo</dt><dd class="col-sm-8">{{ fascicolo.rg_completo }}</dd>{% endif %}
+      <dt class="col-sm-4">Sessione</dt><dd class="col-sm-8">{{ deposito.id }}</dd>
+      <dt class="col-sm-4">Canale</dt><dd class="col-sm-8">{{ deposito.channel }}</dd>
+      <dt class="col-sm-4">Stato sessione</dt><dd class="col-sm-8">{{ deposito.status }}</dd>
+    </dl>
+    {% if dati.errore %}<p role="alert" class="alert alert-danger">{{ dati.errore }}</p>{% endif %}
+    {% if dati.ok %}
+      <p role="status" class="alert alert-success">
+        {% if dati.giaRegistrata %}La ricevuta era già registrata.{% else %}Ricevuta registrata nella sessione.{% endif %}
+      </p>
+      <a class="btn btn-primary" href="{{ url_for('api_v1_react.fascicolo_regia_originale_ricevuta', id_fasc=fascicolo.id, deposito_id=deposito.id, ricevuta_id=dati.receipt.id) }}">Scarica l’originale</a>
+      <a class="btn btn-outline-secondary" href="{{ url_for('api_v1_react.fascicolo_regia_carica_ricevuta', id_fasc=fascicolo.id, deposito_id=deposito.id) }}">Carica un’altra ricevuta</a>
+    {% else %}
+      <p>Seleziona il file originale e indica il tipo e l’esito che riporta.</p>
+      <form method="post" enctype="multipart/form-data">
+        <input type="hidden" name="_csrf_token" value="{{ csrf_token }}">
+        <input type="hidden" name="conferma" value="{{ conferma }}">
+        <div class="mb-3">
+          <label for="ricevuta-originale" class="form-label">File originale</label>
+          <input id="ricevuta-originale" name="originale" type="file" class="form-control" required>
+        </div>
+        <div class="mb-3">
+          <label for="ricevuta-tipo" class="form-label">Tipo di ricevuta</label>
+          <select id="ricevuta-tipo" name="tipo" class="form-select" required>
+            <option value="">Seleziona il tipo</option>
+            {% for tipo in tipi %}<option value="{{ tipo }}">{{ tipo|replace('_', ' ')|capitalize }}</option>{% endfor %}
+          </select>
+        </div>
+        <div class="mb-3">
+          <label for="ricevuta-esito" class="form-label">Esito riportato</label>
+          <select id="ricevuta-esito" name="esito" class="form-select" required>
+            <option value="">Seleziona l’esito</option>
+            <option value="positivo">Positivo</option>
+            <option value="negativo">Negativo</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Registra la ricevuta</button>
+      </form>
+    {% endif %}
+    <a class="d-inline-block mt-3" href="{{ url_for('dettaglio_fascicolo', id_fasc=fascicolo.id) }}#presidio-fascicolo">Torna al presidio del fascicolo</a>
+  </div>
+</div>
+{% endblock %}

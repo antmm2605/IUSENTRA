@@ -1347,6 +1347,7 @@ def build_fascicoli_runtime(
         pdfa_profile: str = "2b",
         aggiorna_contenuto_portale: bool = False,
         preserva_contenuto_originale: bool = False,
+        deduplica_per_nome: bool = True,
     ) -> Documento:
         contenuto_chiaro = raw
         versione_pdfa = ""
@@ -1429,6 +1430,7 @@ def build_fascicoli_runtime(
             hash_contenuto_sha256=raw_hash,
             aggiorna_contenuto_portale=aggiorna_contenuto_portale,
             firma_portale=firma_portale,
+            deduplica_per_nome=deduplica_per_nome,
         )
         percorso_doc = str(gf.percorso_documento(id_fasc, doc.id))
         _accoda_ocr(

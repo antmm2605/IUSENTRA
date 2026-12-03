@@ -844,7 +844,7 @@ function normaliseRun(raw: unknown): TariffarioRunResponse {
 export async function getTariffarioPage(): Promise<TariffarioPageData> {
   const pageQuery = new URLSearchParams(window.location.search)
   const context = new URLSearchParams()
-  for (const key of ['materia', 'grado', 'regola_tariffaria']) {
+  for (const key of ['materia', 'grado', 'regola_tariffaria', 'valore']) {
     const value = pageQuery.get(key)
     if (value) context.set(key, value)
   }

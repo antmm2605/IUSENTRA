@@ -85,7 +85,7 @@ def register_condivisioni_routes(
             return jsonify({"errore": "Condivisioni cliente non disponibili."}), 503
 
     @app.route("/api/v1/clienti/<id_cliente>/condivisioni", methods=["POST"])
-    def api_aggiungi_collaboratore(id_cliente: str):
+    def api_aggiungi_collaboratore(id_cliente: str, *, dati_operazione: dict[str, Any] | None = None):
         utente, errore_auth = _utente_api_corrente()
         if errore_auth:
             return errore_auth
@@ -107,7 +107,7 @@ def register_condivisioni_routes(
         if not puo_gestire:
             return jsonify({"errore": "Non hai il permesso di gestire questi collaboratori."}), 403
 
-        data = request.get_json(silent=True) or {}
+        data = dati_operazione if dati_operazione is not None else (request.get_json(silent=True) or {})
         id_utente = str(data.get("id_utente") or "").strip()
         if not id_utente:
             return jsonify({"errore": "Seleziona un collaboratore."}), 400
@@ -275,7 +275,7 @@ def register_condivisioni_routes(
             return jsonify({"errore": "Statistiche condivisioni non disponibili."}), 200
 
     @app.route("/api/v1/condivisioni/pulizia-scaduti", methods=["POST"])
-    def api_pulizia_scaduti():
+    def api_pulizia_scaduti(*, piano_atteso: dict[str, list] | None = None):
         utente, errore_auth = _utente_api_corrente()
         if errore_auth:
             return errore_auth
@@ -283,6 +283,8 @@ def register_condivisioni_routes(
             return jsonify({"errore": "Permesso insufficiente"}), 403
         try:
             gcd = get_condivisioni()
+            if piano_atteso is not None and gcd.piano_pulizia_scaduti() != piano_atteso:
+                return jsonify({"errore": "Le condivisioni scadute sono cambiate. Riapri la proposta."}), 409
             n_scaduti = gcd.revoca_scaduti()
             n_link = gcd.pulisci_link_scaduti()
             audit(

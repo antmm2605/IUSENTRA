@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import os
 from datetime import datetime, date
+from html import escape
 from typing import Any
 
 from reportlab.lib import colors, pagesizes, units
@@ -926,7 +927,7 @@ class GeneratoreReport:
             story.append(Spacer(1, 0.4 * cm))
 
         # ---------- Note interne (solo se presenti)
-        note_testo = {k: v for k, v in note.items() if v and v.strip()}
+        note_testo = {k: v for k, v in note.items() if isinstance(v, str) and v.strip()}
         if note_testo:
             story.append(_sezione_header("Note Interne Faldone", styles, page_w))
             story.append(Spacer(1, 0.1 * cm))
@@ -936,8 +937,8 @@ class GeneratoreReport:
             ))
             story.append(Spacer(1, 0.15 * cm))
             for sez, testo in note_testo.items():
-                story.append(Paragraph(f"<b>{sez}:</b>", styles["campo_label"]))
-                story.append(Paragraph(testo.replace("\n", "<br/>"), styles["note_testo"]))
+                story.append(Paragraph(f"<b>{escape(sez)}:</b>", styles["campo_label"]))
+                story.append(Paragraph(escape(testo).replace("\n", "<br/>"), styles["note_testo"]))
                 story.append(Spacer(1, 0.2 * cm))
 
         # ---------- Footer

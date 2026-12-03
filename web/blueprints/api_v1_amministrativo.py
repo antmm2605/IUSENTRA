@@ -14,6 +14,8 @@ from typing import Any, Callable
 
 from flask import Blueprint, Response, current_app, jsonify, request
 
+from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+
 from pct.pat_formweb import catalogo
 from web.blueprints.api_v1_react import _api_key_valida, _audit_event, _richiedi_auth, _session_user_can
 from web.services import pat_formweb_azioni as azioni
@@ -31,6 +33,8 @@ def _risposta(func: Callable[..., Any]) -> Callable[..., Any]:
             return func(*args, **kwargs)
         except LookupError as exc:
             return jsonify(ok=False, message=str(exc).strip("'")), 404
+        except ClassificazioneDepositoAggiornata as exc:
+            return jsonify(ok=False, message=str(exc)), 409
         except ValueError as exc:
             return jsonify(ok=False, message=str(exc)), 400
         except Exception:
@@ -83,7 +87,10 @@ def catalogo_formweb():
 def panoramica():
     from web.services.pat_formweb_panoramica import panoramica as costruisci
 
-    return jsonify(costruisci())
+    api_key = _api_key_valida()
+    if not (api_key or _session_user_can("fascicoli.leggi")):
+        return jsonify(ok=False, message="Operazione non autorizzata."), 403
+    return jsonify(costruisci(api_key=api_key))
 
 
 @api_v1_amministrativo.get("/catalogo-apertura")
@@ -106,6 +113,8 @@ def connessione():
 @_richiedi_auth
 @_risposta
 def quadro(fid: str):
+    if not (_api_key_valida() or _session_user_can("fascicoli.leggi")):
+        return jsonify(ok=False, message="Operazione non autorizzata."), 403
     return jsonify(contesto.quadro(fid, request.args.get("tipo", "ricorso")))
 
 
@@ -114,9 +123,17 @@ def quadro(fid: str):
 @_scrittura
 @_risposta
 def procedimento(fid: str):
-    azioni.salva_procedimento(fid, _json())
-    _audit_event("pat_formweb_procedimento", "fascicolo", fid, str(sorted(_json())))
+    dati = _json()
+    aggiorna_procedimento_con_audit(fid, dati)
     return jsonify(contesto.quadro(fid, request.args.get("tipo", "ricorso")))
+
+
+def aggiorna_procedimento_con_audit(fid: str, dati: dict[str, Any], *, campi_attesi: dict[str, Any] | None = None) -> None:
+    if "revisioneLetti" in dati:
+        azioni.conferma_dati_letti(fid, str(dati["revisioneLetti"] or ""))
+    else:
+        azioni.salva_procedimento(fid, dati, campi_attesi=campi_attesi)
+    _audit_event("pat_formweb_procedimento", "fascicolo", fid, str(sorted(dati)))
 
 
 @api_v1_amministrativo.post("/fascicoli/<fid>/parti/<soggetto>")
@@ -124,7 +141,9 @@ def procedimento(fid: str):
 @_scrittura
 @_risposta
 def parte(fid: str, soggetto: str):
-    azioni.ruolo_parte(fid, soggetto, str(_json().get("ruolo") or ""))
+    dati = _json()
+    azioni.ruolo_parte(fid, soggetto, str(dati.get("ruolo") or ""),
+                       revisione_attesa=str(dati.get("revision") or "") if "revision" in dati else None)
     return jsonify(contesto.quadro(fid, request.args.get("tipo", "ricorso")))
 
 
@@ -134,7 +153,8 @@ def parte(fid: str, soggetto: str):
 @_risposta
 def documento(fid: str, documento: str):
     dati = _json()
-    azioni.ruolo_documento(fid, documento, str(dati.get("ruolo") or ""), str(dati.get("descrizione") or ""))
+    azioni.ruolo_documento(fid, documento, str(dati.get("ruolo") or ""), str(dati.get("descrizione") or ""),
+                           revisione_attesa=str(dati.get("revision") or "") if "revision" in dati else None)
     return jsonify(contesto.quadro(fid, request.args.get("tipo", "ricorso")))
 
 
@@ -142,7 +162,14 @@ def documento(fid: str, documento: str):
 @_richiedi_auth
 @_risposta
 def excel_parti(fid: str, ruolo: str):
-    dati, nome = azioni.excel(fid, ruolo)
+    from web.services.deposito_route_helpers import PacchettoDepositoAggiornato
+
+    if not (_api_key_valida() or _session_user_can("fascicoli.leggi")):
+        return jsonify(ok=False, message="Operazione non autorizzata."), 403
+    try:
+        dati, nome = azioni.excel(fid, ruolo, revisione_attesa=request.args.get("revisione"))
+    except PacchettoDepositoAggiornato as exc:
+        return jsonify(ok=False, message=str(exc)), 409
     return _scarica(dati, nome, _XLSX)
 
 
@@ -150,7 +177,14 @@ def excel_parti(fid: str, ruolo: str):
 @_richiedi_auth
 @_risposta
 def pacchetto(fid: str):
-    dati, nome = azioni.pacchetto(fid)
+    from web.services.deposito_route_helpers import PacchettoDepositoAggiornato
+
+    if not (_api_key_valida() or _session_user_can("fascicoli.leggi")):
+        return jsonify(ok=False, message="Operazione non autorizzata."), 403
+    try:
+        dati, nome = azioni.pacchetto(fid, revisione_attesa=request.args.get("revisione"))
+    except PacchettoDepositoAggiornato as exc:
+        return jsonify(ok=False, message=str(exc)), 409
     _audit_event("pat_formweb_pacchetto", "fascicolo", fid, nome)
     return _scarica(dati, nome, "application/zip")
 
@@ -172,6 +206,10 @@ def riepilogo(fid: str):
 @_scrittura
 @_risposta
 def deposito(fid: str):
-    voce = azioni.aggiorna_deposito(fid, _json())
+    return jsonify({"ok": True, "deposito": aggiorna_deposito_con_audit(fid, _json())})
+
+
+def aggiorna_deposito_con_audit(fid: str, dati: dict[str, Any]) -> dict[str, Any]:
+    voce = azioni.aggiorna_deposito(fid, dati)
     _audit_event("pat_formweb_deposito", "fascicolo", fid, str(voce.get("stato")))
-    return jsonify({"ok": True, "deposito": voce})
+    return voce

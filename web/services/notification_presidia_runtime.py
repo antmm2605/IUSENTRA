@@ -263,13 +263,18 @@ def _revise_notification_decision(
     )
 
 
-def mutate_presidio(repo: Any, presidio_id: str, mutation: str, body: Mapping[str, Any], *, idempotency_key: str) -> dict[str, Any]:
+def mutate_presidio(
+    repo: Any, presidio_id: str, mutation: str, body: Mapping[str, Any], *, idempotency_key: str,
+    expected_assigned_user_id: str | None = None, expected_status: str | None = None,
+) -> dict[str, Any]:
     permissions = presidio_permissions()
     if not permissions["can_write"]:
         raise PermissionError("Permesso messaggi.scrivi richiesto.")
     actor = current_actor_id()
     if mutation == "confirm":
         presidio = repo.get_presidio(presidio_id)
+        if expected_status is not None and presidio["status"] != expected_status:
+            raise ValueError(f"Stato atteso {expected_status}, trovato {presidio['status']}")
         if str(presidio.get("resolution_code") or "") == "SOURCE_CONTENT_REVIEW":
             raise ValueError(
                 "Prima della conferma occorre acquisire e verificare l’originale "
@@ -289,7 +294,11 @@ def mutate_presidio(repo: Any, presidio_id: str, mutation: str, body: Mapping[st
             from web.services.notification_presidia_payloads import build_presidio_detail_payload
 
             return build_presidio_detail_payload(repo, presidio_id)
-        repo.transition(presidio_id, "NOTIFICATION_CONFIRMED", actor=actor, reason=str(body.get("reason") or "Notifica necessaria confermata dall'operatore."), evidence={"source": "ui_presidio"}, idempotency_key=idempotency_key)
+        repo.transition(
+            presidio_id, "NOTIFICATION_CONFIRMED", actor=actor,
+            reason=str(body.get("reason") or "Notifica necessaria confermata dall'operatore."),
+            evidence={"source": "ui_presidio"}, idempotency_key=idempotency_key, expected_status=expected_status,
+        )
     elif mutation == "revise-decision":
         _revise_notification_decision(
             repo,
@@ -302,9 +311,16 @@ def mutate_presidio(repo: Any, presidio_id: str, mutation: str, body: Mapping[st
         reason = str(body.get("reason") or "").strip()
         if len(reason) < 8:
             raise ValueError("Inserisci una motivazione chiara per segnare la notifica come non necessaria.")
-        repo.transition(presidio_id, "NOT_REQUIRED", actor=actor, reason=reason, evidence={"source": "ui_presidio"}, idempotency_key=idempotency_key)
+        repo.transition(
+            presidio_id, "NOT_REQUIRED", actor=actor, reason=reason, evidence={"source": "ui_presidio"},
+            idempotency_key=idempotency_key, expected_status=expected_status,
+        )
     elif mutation == "assign":
-        repo.assign_presidio(presidio_id, str(body.get("assigned_user_id") or body.get("assigned_user") or ""), actor=actor, reason=str(body.get("reason") or ""), idempotency_key=idempotency_key)
+        repo.assign_presidio(
+            presidio_id, str(body.get("assigned_user_id") or body.get("assigned_user") or ""), actor=actor,
+            reason=str(body.get("reason") or ""), idempotency_key=idempotency_key,
+            expected_assigned_user_id=expected_assigned_user_id,
+        )
     elif mutation == "link-document":
         if not permissions["can_link_document"]:
             raise PermissionError("Permesso fascicoli.scrivi richiesto per collegare documenti.")
@@ -332,8 +348,11 @@ def mutate_presidio(repo: Any, presidio_id: str, mutation: str, body: Mapping[st
         from pct.pec_notification_presidio import NotificationPresidioWorkQueue
 
         queue = NotificationPresidioWorkQueue(repo)
-        job_type = "reconcile_presidio" if mutation == "reconcile" else "retry_presidio"
-        queue.enqueue(job_type, {"presidio_id": presidio_id}, idempotency_key=idempotency_key, priority=1)
+        job_type = "reconcile_unmatched" if mutation == "reconcile" else "retry"
+        job, _ = queue.enqueue(job_type, {"presidio_id": presidio_id}, idempotency_key=idempotency_key, priority=1)
+        from web.services.notification_presidia_payloads import build_presidio_detail_payload
+
+        return {**build_presidio_detail_payload(repo, presidio_id), "queued_job_id": job["id"]}
     else:
         raise ValueError("Operazione non supportata.")
     from web.services.notification_presidia_payloads import build_presidio_detail_payload

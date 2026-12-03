@@ -362,11 +362,13 @@ def register_fascicoli_management_routes(
         return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc))
 
     @app.route("/fascicoli/<id_fasc>/conformita/controlli", methods=["POST"])
-    def toggle_controlli_conformita_fascicolo(id_fasc: str):
+    def toggle_controlli_conformita_fascicolo(id_fasc: str, *, enabled_override: bool | None = None):
         if (negato := _negato("fascicoli.scrivi", id_fasc)) is not None:
             return negato
         gf = get_fascicoli()
-        enabled = str(request.form.get("enabled", "1") or "").strip().lower() in {"1", "true", "on", "yes"}
+        enabled = enabled_override
+        if enabled is None:
+            enabled = str(request.form.get("enabled", "1") or "").strip().lower() in {"1", "true", "on", "yes"}
         try:
             gf.aggiorna(id_fasc, compliance_controls_enabled=enabled)
             audit(
@@ -377,12 +379,16 @@ def register_fascicoli_management_routes(
             )
             sync_pubblica("modifica", "fascicoli", id_fasc)
             _clear_react_fascicoli_list_cache()
+            if enabled_override is not None:
+                return jsonify({"ok": True, "enabled": enabled})
             flash(
                 "Controlli automatici attivati." if enabled else "Controlli automatici disattivati.",
                 "success",
             )
         except (ValueError, KeyError) as exc:
             app.logger.info("Controlli conformita fascicolo %s non aggiornati: %s", id_fasc, exc)
+            if enabled_override is not None:
+                return jsonify({"ok": False, "messaggio": "Controlli automatici non aggiornati."}), 409
             flash("Controlli automatici non aggiornati.", "danger")
         base_url = url_for("dettaglio_fascicolo", id_fasc=id_fasc)
         return redirect(f"{base_url}#sezione-responsabile-conformita")
@@ -442,7 +448,7 @@ def register_fascicoli_management_routes(
             return redirect(url_for("lista_archivio"))
 
     @app.route("/fascicoli/<id_fasc>/elimina", methods=["POST"])
-    def elimina_fascicolo(id_fasc: str):
+    def elimina_fascicolo(id_fasc: str, *, risposta_json: bool = False):
         if (negato := _negato("fascicoli.elimina", id_fasc)) is not None:
             return negato
         try:
@@ -475,10 +481,10 @@ def register_fascicoli_management_routes(
             flash(msg, "success")
             sync_pubblica("elimina", "fascicoli", id_fasc)
             _clear_react_fascicoli_list_cache()
-            if _wants_json_response():
+            if risposta_json or _wants_json_response():
                 return jsonify({"ok": True, "messaggio": msg, "redirect_url": url_for("lista_fascicoli")})
         except KeyError as exc:
-            if _wants_json_response():
+            if risposta_json or _wants_json_response():
                 return jsonify({"ok": False, "messaggio": "Fascicolo non trovato."}), 404
             app.logger.info("Eliminazione fascicolo %s non completata: %s", id_fasc, exc)
             flash("Fascicolo non trovato.", "danger")

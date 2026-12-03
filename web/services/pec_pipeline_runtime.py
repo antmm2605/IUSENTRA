@@ -90,6 +90,33 @@ def run_workers_for_paths(
     except Exception as exc:
         maintenance = {"ok": False, "queued": 0, "unresolved": 1, "error": str(exc)[:180]}
     report = repo.run_pending_jobs(limit=limit, actor="scheduler")
+    touched_fascicoli: set[str] = set()
+    touched_messages: set[str] = set()
+    try:
+        from pct.pec_notification_presidio import NotificationPresidioRepository, PecNotificationReconciler
+
+        presidi = NotificationPresidioRepository(repo.db_path, tenant_id=repo.tenant_id)
+        try:
+            def archive_receipt(message_id: str, presidio_id: str) -> None:
+                result = repo.reconcile_legal_notification_receipt(
+                    message_id, actor="scheduler", expected_presidio_id=presidio_id,
+                )
+                fascicolo = result.get("fascicolo") or {}
+                if not result.get("matched") or not fascicolo.get("ok"):
+                    raise RuntimeError("Ricevuta PEC non archiviata nel fascicolo.")
+                touched_messages.add(message_id)
+                touched_fascicoli.add(str(fascicolo["fascicolo_id"]))
+
+            receipt_jobs = PecNotificationReconciler(presidi).run_pending_receipt_jobs(
+                limit=min(max(0, limit), 20), archive_receipt=archive_receipt,
+            )
+        finally:
+            presidi.close()
+        if any(receipt_jobs.values()):
+            report["notification_presidio_jobs"] = receipt_jobs
+    except Exception:
+        logger.exception("Elaborazione della coda del presidio notifiche non riuscita")
+        report["notification_presidio_jobs"] = {"failed": 1}
     if has_app_context():
         from web.services.sdi_receipt_job_runtime import refresh_sdi_receipts_for_paths
         report["sdi_receipts"] = refresh_sdi_receipts_for_paths(
@@ -145,8 +172,6 @@ def run_workers_for_paths(
         # Best-effort: il controllo economico è un'anteprima aggiuntiva; un suo
         # errore non deve fermare il presidio PEC (parse/classify/link restano validi).
         pass
-    touched_fascicoli: set[str] = set()
-    touched_messages: set[str] = set()
     for job in report.get("jobs") or []:
         message_id = str(job.get("message_id") or "").strip()
         if message_id:

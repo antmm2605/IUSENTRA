@@ -17,17 +17,39 @@ from typing import Any
 
 from flask import current_app
 
+from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+
 from pct.fascicoli import TipoDocumento
 from pct.pat_formweb import catalogo, excel_parti, regole, riepilogo
 from pct.pat_formweb.archivio import POSIZIONI
+from web.services.deposito_route_helpers import PacchettoDepositoAggiornato, revisione_pacchetto, verifica_file_pacchetto
 from web.services import pat_formweb_contesto as contesto
 
 _CONNESSIONE: dict[str, Any] = {}
 _RUOLI_DEPOSITO = {"atto", "procura", "allegato", "notifica", "contributo"}
 
 
-def salva_procedimento(fid: str, dati: dict[str, Any]) -> dict[str, Any]:
+def conferma_dati_letti(fid: str, revisione: str) -> dict[str, Any]:
+    salvato = contesto.archivio().fascicolo(fid)
+    ctx = contesto.contesto(fid, salvato=salvato)
+    if not revisione or contesto.revisione_letti(ctx) != revisione:
+        raise ClassificazioneDepositoAggiornata("I dati rilevati sono cambiati. Riapri la proposta.")
+    dati = {campo: voce["valore"] for campo, voce in ctx["letti"].items() if campo in {"sede", "nrg"}}
+    attesi = {campo: salvato["procedimento"].get(campo) for campo in dati}
+    return salva_procedimento(fid, dati, campi_attesi=attesi)
+
+
+def salva_procedimento(fid: str, dati: dict[str, Any], *,
+                       campi_attesi: dict[str, Any] | None = None) -> dict[str, Any]:
     contesto.fascicolo_amministrativo(fid)
+    pulito = prepara_procedimento(fid, dati)
+    salvato = contesto.archivio().aggiorna_procedimento(fid, pulito, campi_attesi=campi_attesi)
+    _allinea_fascicolo(fid, pulito)
+    return salvato
+
+
+
+def prepara_procedimento(fid: str, dati: dict[str, Any]) -> dict[str, Any]:
     pulito: dict[str, Any] = {}
     if "sede" in dati:
         if dati["sede"] and dati["sede"] not in {c for c, _ in catalogo.SEDI.values()}:
@@ -68,10 +90,7 @@ def salva_procedimento(fid: str, dati: dict[str, Any]) -> dict[str, Any]:
             pulito["valore"] = float(str(dati["valore"] or 0).replace(".", "").replace(",", ".")) or None
         except ValueError as exc:
             raise ValueError("Valore della controversia non valido.") from exc
-    salvato = contesto.archivio().aggiorna_procedimento(fid, pulito)
-    _allinea_fascicolo(fid, pulito)
-    return salvato
-
+    return pulito
 
 def _atto_impugnato(voce: dict[str, Any]) -> dict[str, Any]:
     """Estremi dell'atto impugnato con i limiti del modulo (Istruzioni v9.6.2, «Atti impugnati»).
@@ -153,24 +172,49 @@ def _allinea_fascicolo(fid: str, pulito: dict[str, Any]) -> None:
         current_app.logger.warning("Allineamento del fascicolo %s dal PAT non riuscito", fid, exc_info=True)
 
 
-def ruolo_parte(fid: str, soggetto: str, ruolo: str) -> None:
+def ruolo_parte(fid: str, soggetto: str, ruolo: str, *, revisione_attesa: str | None = None) -> None:
     contesto.fascicolo_amministrativo(fid)
-    contesto.archivio().imposta_ruolo(fid, soggetto, ruolo)
+    archivio = contesto.archivio()
+    scelta_attesa = None
+    if revisione_attesa is not None:
+        salvato = archivio.fascicolo(fid)
+        quadro = contesto.contesto(fid, salvato=salvato, includi_parti_escluse=True)
+        parte = next((p for p in quadro["parti"] if p["id"] == soggetto), None)
+        if not parte or revisione_pacchetto([parte]) != revisione_attesa:
+            raise ClassificazioneDepositoAggiornata("La parte o il ruolo è cambiato. Riapri la proposta.")
+        scelta_attesa = (salvato["ruoli"].get(soggetto), salvato["procedimento"].get("posizione"))
+    archivio.imposta_ruolo(fid, soggetto, ruolo, scelta_attesa=scelta_attesa)
 
 
-def ruolo_documento(fid: str, documento: str, ruolo: str, descrizione: str = "") -> None:
+def ruolo_documento(fid: str, documento: str, ruolo: str, descrizione: str = "", *,
+                    revisione_attesa: str | None = None) -> None:
     fascicolo = contesto.fascicolo_amministrativo(fid)
-    if not any(d.id == documento for d in fascicolo.documenti):
+    if not any(d.id == documento and not d.eliminato_il for d in fascicolo.documenti):
         raise LookupError("Documento non presente nel fascicolo.")
-    contesto.archivio().imposta_documento(fid, documento, ruolo, descrizione)
+    archivio = contesto.archivio()
+    scelta_attesa = None
+    if revisione_attesa is not None:
+        scelte = archivio.fascicolo(fid)["documenti"]
+        corrente = next((doc for doc in contesto.documenti(fascicolo, scelte) if doc["id"] == documento), None)
+        if not corrente or revisione_pacchetto([corrente]) != revisione_attesa:
+            raise ClassificazioneDepositoAggiornata("Il documento o la classificazione è cambiato. Riapri la proposta.")
+        scelta_attesa = scelte.get(documento) or {}
+    archivio.imposta_documento(fid, documento, ruolo, descrizione, scelta_attesa=scelta_attesa)
 
 
-def excel(fid: str, ruolo: str) -> tuple[bytes, str]:
+def parti_excel(quadro: dict[str, Any], ruolo: str) -> list[dict[str, Any]]:
     if ruolo not in {"ricorrente", "resistente", "controinteressato"}:
         raise ValueError("Ruolo non previsto dal Formweb.")
-    parti = [p for p in contesto.contesto(fid)["parti"] if p["ruolo"] == ruolo]
+    return [p for p in quadro["parti"] if p["ruolo"] == ruolo]
+
+
+def excel(fid: str, ruolo: str, *, revisione_attesa: str | None = None) -> tuple[bytes, str]:
+    parti = parti_excel(contesto.contesto(fid), ruolo)
+    if revisione_attesa is not None and revisione_attesa != revisione_pacchetto(parti):
+        raise PacchettoDepositoAggiornato("Le parti del fascicolo sono cambiate. Riapri la preparazione del foglio Excel.")
     plurale = {"ricorrente": "ricorrenti", "resistente": "resistenti", "controinteressato": "controinteressati"}[ruolo]
     return excel_parti.genera(parti), f"Excel_Parti_{plurale}.xlsx"
+
 
 
 def _contenuto(fid: str, documento: str) -> bytes:
@@ -180,10 +224,16 @@ def _contenuto(fid: str, documento: str) -> bytes:
     return decrypt_doc(percorso.read_bytes())
 
 
-def pacchetto(fid: str) -> tuple[bytes, str]:
+def documenti_pacchetto(ctx: dict[str, Any]) -> list[dict[str, Any]]:
+    return [d for d in ctx["documenti"] if d["ruolo"] in _RUOLI_DEPOSITO]
+
+
+def pacchetto(fid: str, *, revisione_attesa: str | None = None) -> tuple[bytes, str]:
     """Zip dei file da caricare con i nomi accettati dal Formweb e un indice con ruolo e impronta SHA-256."""
     ctx = contesto.contesto(fid)
-    scelti = [d for d in ctx["documenti"] if d["ruolo"] in _RUOLI_DEPOSITO]
+    scelti = documenti_pacchetto(ctx)
+    if revisione_attesa is not None and revisione_attesa != revisione_pacchetto(scelti):
+        raise PacchettoDepositoAggiornato("La selezione dei documenti è cambiata. Riapri la preparazione del deposito.")
     if not scelti:
         raise ValueError("Nessun documento scelto per il deposito.")
     righe = ["Ruolo;Nome per il Formweb;Descrizione;SHA-256;Esito controlli"]
@@ -191,6 +241,8 @@ def pacchetto(fid: str) -> tuple[bytes, str]:
     with zipfile.ZipFile(uscita, "w", zipfile.ZIP_DEFLATED) as archivio:
         for doc in scelti:
             dati = _contenuto(fid, doc["id"])
+            if revisione_attesa is not None:
+                verifica_file_pacchetto(dati, doc)
             controllo = regole.controlla_file(doc["nomeProposto"], dati, doc["ruolo"])
             archivio.writestr(doc["nomeProposto"], dati)
             esiti = "; ".join(e.messaggio for e in controllo.esiti) or "conforme"
@@ -199,14 +251,26 @@ def pacchetto(fid: str) -> tuple[bytes, str]:
     return uscita.getvalue(), f"Deposito PAT {regole.nome_formweb(ctx['fascicolo']['titolo'] or fid)[:60]}.zip"
 
 
+def confronta_riepilogo(ctx: dict[str, Any], nome: str, dati: bytes, *, escludi_id: str = "") -> dict[str, Any]:
+    attesi = [{"nome": d["nomeProposto"], "sha256": d["sha256"], "atteso": True}
+              for d in documenti_pacchetto(ctx) if d["id"] != escludi_id]
+    return riepilogo.verifica(dati, nome, attesi).to_dict()
+
+
+def verifica_riepilogo_archiviato(fid: str, ctx: dict[str, Any], doc: dict[str, Any]) -> dict[str, Any]:
+    if doc["dimensione"] > 30 * 1024 * 1024:
+        raise ValueError("Il riepilogo supera i 30 MB ammessi dalla verifica Formweb.")
+    contenuto = _contenuto(fid, doc["id"])
+    verifica_file_pacchetto(contenuto, doc)
+    return confronta_riepilogo(ctx, doc["nome"], contenuto, escludi_id=doc["id"])
+
+
 def verifica_riepilogo(fid: str, nome: str, dati: bytes, tipo: str, salva: bool = True) -> dict[str, Any]:
     if not dati:
         raise ValueError("Carica il riepilogo generato dal Formweb.")
     catalogo.deposito(tipo)
     ctx = contesto.contesto(fid)
-    attesi = [{"nome": d["nomeProposto"], "sha256": d["sha256"], "atteso": True}
-              for d in ctx["documenti"] if d["ruolo"] in _RUOLI_DEPOSITO and d["sha256"]]
-    esito = riepilogo.verifica(dati, nome, attesi).to_dict()
+    esito = confronta_riepilogo(ctx, nome, dati)
     if salva and esito["leggibile"]:
         gestore = contesto._runtime("get_fascicoli")
         documento = gestore.aggiungi_documento(fid, regole.nome_formweb(nome or "Riepilogo deposito.pdf"), TipoDocumento.ALTRO,
@@ -230,7 +294,8 @@ def aggiorna_deposito(fid: str, dati: dict[str, Any]) -> dict[str, Any]:
     if not dati.get("id"):
         catalogo.deposito(str(dati.get("tipo") or ""))
     voce = {k: str(dati[k] or "").strip()[:300] for k in ("id", "tipo", "stato", "identificativo", "note") if k in dati}
-    return contesto.archivio().registra_deposito(fid, voce)
+    revisione = str(dati.get("revisione") or "") if "revisione" in dati else None
+    return contesto.archivio().registra_deposito(fid, voce, revisione=revisione)
 
 
 def _leggi(url: str, limite: int) -> tuple[int, bytes]:

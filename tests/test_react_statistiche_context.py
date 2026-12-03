@@ -60,5 +60,70 @@ class StatisticsContext(unittest.TestCase):
         self.assertEqual(metric['note'], 'Oggi: 5 aperte, 1 scaduta')
 
 
+def test_lex_statistiche_limita_riepilogo_e_sezioni_ai_permessi(monkeypatch):
+    from flask import Flask, g, jsonify
+
+    from lex.http_statistiche_studio import statistiche_studio_http_payload
+    from web.blueprints import api_v1_react
+
+    app = Flask(__name__)
+    chiamate = []
+    permessi = {"admin.leggi", "fascicoli.leggi"}
+
+    def pagina_nativa():
+        chiamate.append(True)
+        return jsonify(source="repository_reali", metrics=[
+            {"id": "fascicoli", "label": "Fascicoli attivi", "value": 7, "note": "In corso"},
+            {"id": "incassi", "label": "Incassi", "value": 90, "note": "Da incassare"},
+        ], metricSections={"fascicoli": [{"title": "Fascicoli attivi per stato",
+                                        "items": [{"label": "Aperti", "value": 7}]}]}, records=[
+            {"id": "fascicoli_attivi", "label": "Fascicoli in corso", "value": 7},
+            {"id": "parcelle", "label": "Parcelle", "value": 90},
+        ], sections=[{
+            "id": "fatturato_mensile", "title": "Fatturato mensile", "items": [
+                {"label": "Gen", "value": 1234.56, "secondaryValue": 300},
+            ],
+        }])
+
+    monkeypatch.setattr(api_v1_react, "statistiche_page", pagina_nativa)
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=permessi.__contains__)
+        richiesta = "Mostra le statistiche dello studio"
+        indice = statistiche_studio_http_payload(richiesta)
+        assert "fatturato mensile" not in repr(indice["lex_unified_chat"])
+        negata = statistiche_studio_http_payload(f"{richiesta} fatturato mensile")
+        assert "non è disponibile per il profilo attivo" in negata["answer"]
+        assert chiamate == []
+        riepilogo = statistiche_studio_http_payload(f"{richiesta} riepilogo")
+        scheda, _fonte = riepilogo["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["fields"] == [{"label": "Fascicoli in corso", "value": "7"}]
+
+        ricerca = statistiche_studio_http_payload(f"{richiesta} cerca in corso")
+        scheda, _fonte = ricerca["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["fields"] == [{"label": "Fascicoli in corso", "value": "7"}]
+        riservata = statistiche_studio_http_payload(f"{richiesta} cerca fatturato")
+        assert "Nessun riepilogo" in riservata["answer"]
+
+        indicatori = statistiche_studio_http_payload(f"{richiesta} indicatori")
+        scheda = indicatori["lex_unified_chat"]["renderer_blocks"][0]
+        dettaglio = statistiche_studio_http_payload(scheda["actions"][0]["prompt"])
+        assert [blocco.get("title") for blocco in dettaglio["lex_unified_chat"]["renderer_blocks"][:-1]] == [
+            "Fascicoli attivi", "Fascicoli attivi per stato", "Dati dell’indicatore",
+        ]
+        negato = statistiche_studio_http_payload(f"{richiesta} indicatore incassi")
+        assert "non è disponibile per il profilo" in negato["answer"]
+
+        permessi.add("fatturazione.leggi")
+        mensile = statistiche_studio_http_payload(f"{richiesta} fatturato mensile")
+        scheda, _fonte = mensile["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["fields"] == [{
+            "label": "Gen", "value": "Fatturato € 1.234,56 · Incassato € 300,00",
+        }]
+
+        trovata = statistiche_studio_http_payload(f'{richiesta} cerca "fatturato"')
+        scheda, _fonte = trovata["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == "Fatturato mensile"
+
+
 if __name__ == '__main__':
     unittest.main()

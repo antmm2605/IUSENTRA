@@ -1705,3 +1705,80 @@ def test_migrazione_sqlite_usa_la_politica_journal_dello_studio(percorsi, tmp_pa
 
     atteso = "delete" if _requires_delete_journal_for_mount(target) else "wal"
     assert modalita == atteso
+
+
+def test_lex_riparazione_mostra_piano_e_blocca_i_dati_cambiati(client_admin):
+    scadenze_path = Path(client_admin.application.config["SCADENZIARIO_DB"])
+    fascicoli_path = Path(client_admin.application.config["FASCICOLI_DB"])
+    _scrivi_json(fascicoli_path, [])
+    scadenza = {"id": "s_lex_orfana", "titolo": "Termine memoria", "data_scadenza": "2026-05-10",
+                "id_fascicolo": "RIFERIMENTO-INESISTENTE"}
+    _scrivi_json(scadenze_path, [scadenza])
+
+    def lex(domanda):
+        response = client_admin.post("/api/assistente/context", json={"question": domanda})
+        assert response.status_code == 200
+        return response.get_json()
+
+    def proposta():
+        risultato = lex("Prepara la riparazione del database")
+        scheda = risultato["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Modifiche previste", "value": "1"} in scheda["fields"]
+        assert "s_lex_orfana" in scheda["items"][0]
+        return scheda["actions"][0]["prompt"]
+
+    prima_conferma = proposta()
+    assert json.loads(scadenze_path.read_text(encoding="utf-8"))[0]["id_fascicolo"] == "RIFERIMENTO-INESISTENTE"
+    assert not list(scadenze_path.parent.glob("*.pre-riparazione-*.bak"))
+    scadenza["titolo"] = "Termine aggiornato"
+    _scrivi_json(scadenze_path, [scadenza])
+    assert "sono cambiati" in lex(prima_conferma)["answer"]
+    assert not list(scadenze_path.parent.glob("*.pre-riparazione-*.bak"))
+
+    conferma = proposta()
+    esito = lex(conferma)
+    assert esito["answer"] == "Riparazione completata."
+    assert {"label": "Riparazioni applicate", "value": "1"} in esito["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+    riparata = json.loads(scadenze_path.read_text(encoding="utf-8"))[0]
+    assert riparata["id_fascicolo"] == "" and "RIFERIMENTO-INESISTENTE" in riparata["note"]
+    assert riparata["titolo"] == "Termine aggiornato"
+    assert list(scadenze_path.parent.glob("*.pre-riparazione-*.bak"))
+    assert "non è più valida" in lex(conferma)["answer"]
+
+
+@pytest.mark.parametrize("modalita", ["JSON", "SQLITE"])
+def test_lex_operazioni_sqlite_richiedono_conferma_e_usano_procedure_native(client_admin, modalita):
+    client_admin.application.config["STORAGE_MODE_DEFAULT"] = modalita
+    def lex(domanda):
+        response = client_admin.post("/api/assistente/context", json={"question": domanda})
+        assert response.status_code == 200
+        return response.get_json()
+
+    def proponi(domanda, titolo):
+        payload = lex(domanda)
+        scheda = payload["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["title"] == titolo
+        assert any(campo["label"] == "Esito della pre-verifica" for campo in scheda["fields"])
+        return scheda["actions"][0]["prompt"]
+
+    backup = Path(client_admin.application.config["BACKUP_DIR"])
+    conferma = proponi("Migra il database verso SQLite", "Migrazione SQLite")
+    esistenti = list(backup.glob("studio_legale_*.db"))
+    assert not esistenti
+    payload = lex(conferma)
+    risultato = payload["lex_unified_chat"]["renderer_blocks"][0]
+    assert "fields" in risultato, payload["answer"]
+    stato_migrazione = "Completata" if modalita == "JSON" else "SQL operativo"
+    assert next(campo["value"] for campo in risultato["fields"] if campo["label"] == "Stato").startswith(stato_migrazione)
+    assert len(list(backup.glob("studio_legale_*.db"))) == (1 if modalita == "JSON" else 0)
+    assert "non è più valida" in lex(conferma)["answer"]
+
+    riconcilia = proponi("Riconcilia SQLite", "Riconciliazione SQLite")
+    risposta = lex(riconcilia)["lex_unified_chat"]["renderer_blocks"][0]
+    stato_riconciliazione = next(campo["value"] for campo in risposta["fields"] if campo["label"] == "Stato")
+    assert stato_riconciliazione.startswith(("Eseguita riconciliazione", "Completata") if modalita == "JSON" else "SQL operativo")
+
+    attiva = proponi("Attiva SQLite", "Attivazione SQLite")
+    attivazione = lex(attiva)["lex_unified_chat"]["renderer_blocks"][0]
+    assert attivazione["title"] == "Attivazione SQLite"
+    assert next(campo["value"] for campo in attivazione["fields"] if campo["label"] == "Stato").startswith(stato_migrazione)

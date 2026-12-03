@@ -587,8 +587,12 @@ class GestioneFatturazione:
                 f, ensure_ascii=False, indent=2
             )
 
-    def _salva_parcella(self, parcella: Parcella, *, expected_revision: str | None = None) -> None:
+    def _salva_parcella(
+        self, parcella: Parcella, *, expected_revision: str | None = None, prima_del_commit=None,
+    ) -> None:
         if self._studio_db is None:
+            if prima_del_commit is not None:
+                raise RuntimeError("La scrittura coordinata richiede l’archivio SQL dello studio.")
             self._salva()
             return
 
@@ -596,7 +600,12 @@ class GestioneFatturazione:
             _write_parcella_row(conn, item, expected_revision=expected_revision,
                                 postgres=getattr(self._studio_db, 'backend_kind', '') == 'postgresql')
 
-        self._studio_db.salva_tabella("parcelle", [parcella], _insert, delete_all=False)
+        if prima_del_commit is None:
+            self._studio_db.salva_tabella("parcelle", [parcella], _insert, delete_all=False)
+        else:
+            self._studio_db.salva_tabella(
+                "parcelle", [parcella], _insert, delete_all=False, before_commit=prima_del_commit,
+            )
 
     # ---------------------------------------------------------------- Numerazione
 
@@ -686,7 +695,7 @@ class GestioneFatturazione:
         used_numbers = self._numeri_usati(anno, proforma=False)
         max_existing = max(used_numbers) if used_numbers else 0
         next_number = max(max_existing, configured_last) + 1
-        return {
+        numerazione = {
             "anno": int(anno),
             "ultimoNumeroConfigurato": configured_last,
             "ultimoNumeroEsistente": max_existing,
@@ -695,6 +704,10 @@ class GestioneFatturazione:
             "updatedAt": str(raw_year.get("updated_at") or "") if isinstance(raw_year, dict) else "",
             "updatedBy": str(raw_year.get("updated_by") or "") if isinstance(raw_year, dict) else "",
         }
+        numerazione["revision"] = hashlib.sha256(
+            json.dumps(numerazione, sort_keys=True, separators=(",", ":")).encode("utf-8")
+        ).hexdigest()
+        return numerazione
 
     def configura_numerazione(
         self,
@@ -702,6 +715,7 @@ class GestioneFatturazione:
         ultimo_numero_usato: int,
         *,
         updated_by: str = "",
+        expected_revision: str = "",
     ) -> Dict[str, Any]:
         year = int(anno or date.today().year)
         if year < 2000 or year > 2100:
@@ -709,6 +723,8 @@ class GestioneFatturazione:
         last_number = int(ultimo_numero_usato or 0)
         if last_number < 0:
             raise ValueError("Ultimo numero usato non valido.")
+        if expected_revision and self.carica_numerazione(year)["revision"] != expected_revision:
+            raise ParcellaConcurrentUpdate("La numerazione è cambiata. Verifica una nuova proposta.")
         payload = self._load_numbering_payload()
         by_year = payload.get("by_year") if isinstance(payload.get("by_year"), dict) else {}
         by_year[str(year)] = {
@@ -861,7 +877,9 @@ class GestioneFatturazione:
              sdi_ricevuta:    str = "",
              sdi_note:        str = "",
              metodo_pagamento: str = "",
-             dati_personalizzati: Optional[Dict[str, Any]] = None) -> Parcella:
+             dati_personalizzati: Optional[Dict[str, Any]] = None,
+             *,
+             prima_del_commit=None) -> Parcella:
         oggi = date.today().isoformat()
         data_emissione_effettiva = data_emissione or oggi
         operational_fields = build_operational_fields(
@@ -928,7 +946,11 @@ class GestioneFatturazione:
             dati_personalizzati=dati,
         )
         self._parcelle[p.id] = p
-        self._salva_parcella(p)
+        try:
+            self._salva_parcella(p, prima_del_commit=prima_del_commit)
+        except Exception:
+            self._parcelle.pop(p.id, None)
+            raise
         return p
 
     def get(self, id_parcella: str) -> Optional[Parcella]:

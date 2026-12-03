@@ -107,6 +107,7 @@ export type QuadroPat = {
   tipiRicorso: Voce[]
   linkPortale: string
   tipoSuggerito?: string
+  revisioneLetti?: string
   letti?: {
     nrg?: DatoLetto & { rg: string; altri?: string[] }
     sede?: DatoLetto

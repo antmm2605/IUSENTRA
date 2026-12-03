@@ -121,8 +121,8 @@ def elenco_pratiche():
 @_richiedi_auth
 @_scrittura
 @_risposta
-def nuova_pratica():
-    corpo = _json()
+def nuova_pratica(*, dati_lex=None):
+    corpo = dati_lex if dati_lex is not None else _json()
     pratica = runtime.archivio().crea(str(corpo.get("contratto_id", ""))[:80], corpo, runtime.autore())
     _audit_event("contratti.pratica_creata", "pratica_contrattuale", pratica["id"], pratica["contratto_id"])
     return jsonify({"ok": True, "pratica": pratica}), 201
@@ -142,10 +142,10 @@ def leggi_pratica(pid: str):
 @_richiedi_auth
 @_scrittura
 @_risposta
-def aggiorna_pratica(pid: str):
-    corpo = _json()
+def aggiorna_pratica(pid: str, *, dati_lex=None, revisione_attesa=None):
+    corpo = dict(dati_lex) if dati_lex is not None else _json()
     corpo.pop("forza_approvazione", None)
-    pratica = runtime.archivio().aggiorna(pid[:40], corpo, runtime.autore())
+    pratica = runtime.archivio().aggiorna(pid[:40], corpo, runtime.autore(), revisione_attesa=revisione_attesa)
     _audit_event("contratti.pratica_aggiornata", "pratica_contrattuale", pid, pratica["stato"])
     return jsonify({"ok": True, "pratica": pratica,
                     "valutazione": valuta(pratica["contratto_id"], pratica.get("fatti") or {}),
@@ -156,8 +156,8 @@ def aggiorna_pratica(pid: str):
 @_richiedi_auth
 @_scrittura
 @_risposta
-def elimina_pratica(pid: str):
-    runtime.archivio().elimina(pid[:40])
+def elimina_pratica(pid: str, *, revisione_attesa=None):
+    runtime.archivio().elimina(pid[:40], revisione_attesa=revisione_attesa)
     _audit_event("contratti.pratica_eliminata", "pratica_contrattuale", pid)
     return jsonify({"ok": True})
 
@@ -182,7 +182,7 @@ def scarica_nota(pid: str):
 @_richiedi_auth
 @_scrittura
 @_risposta
-def salva_nel_fascicolo(pid: str):
-    voce = runtime.salva_nel_fascicolo(pid[:40])
+def salva_nel_fascicolo(pid: str, *, revisione_attesa=None):
+    voce = runtime.salva_nel_fascicolo(pid[:40], revisione_attesa=revisione_attesa)
     _audit_event("contratti.bozza_nel_fascicolo", "pratica_contrattuale", pid, voce["fascicolo_id"])
     return jsonify({"ok": True, "documento": voce})

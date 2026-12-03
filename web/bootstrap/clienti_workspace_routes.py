@@ -3,9 +3,7 @@
 from __future__ import annotations
 
 import io
-import json
 import tempfile
-import zipfile as _zipfile
 from collections.abc import Callable
 from datetime import date
 from pathlib import Path
@@ -13,11 +11,13 @@ from typing import Any
 
 from flask import Flask, flash, g, jsonify, redirect, render_template, request, send_file, session, url_for
 
+from pct.condivisione import RuoloCondivisione
 from pct.fascicoli import StatoFascicolo
 from pct.reports import faldone_pdf
 from web.services.copertine_pdf import copertina_faldone_pdf, oggi_roma, risposta_pdf_copertina
 from web.blueprints.react_shell import render_react_shell_response
-from web.services.clienti_faldone_runtime import carica_note_faldone, salva_note_faldone
+from web.services.clienti_export_zip import esporta_cartella_cliente_zip
+from web.services.clienti_faldone_runtime import aggiorna_nota_faldone, carica_note_faldone, percorso_note_faldone
 
 
 def _get_portale_mgr(app: Flask):
@@ -85,18 +85,15 @@ def register_clienti_workspace_routes(
             gc = get_clienti()
             if not gc.get(id_cliente):
                 return jsonify({"ok": False, "errore": "Cliente non trovato"}), 404
-            if not cliente_accessibile(id_cliente):
+            if not cliente_accessibile(id_cliente, RuoloCondivisione.SCRITTURA):
                 return jsonify({"ok": False, "errore": "Non autorizzato"}), 403
 
             dati = request.get_json(silent=True) or {}
             sezione = dati.get("sezione", "generale")
             testo = dati.get("testo", "")
-            note = carica_note_faldone(app.config["NOTE_FALDONE_DB"], id_cliente)
-            note[sezione] = testo
-            note["_modificato_il"] = date.today().isoformat()
             utente = g.utente_corrente
-            note["_modificato_da"] = utente.username if utente else ""
-            salva_note_faldone(app.config["NOTE_FALDONE_DB"], id_cliente, note)
+            aggiorna_nota_faldone(percorso_note_faldone(), id_cliente, sezione, testo,
+                                  utente.username if utente else "")
             audit("faldone.note", "cliente", id_cliente, dettagli=f"sezione={sezione}")
             return jsonify({"ok": True})
         except Exception as exc:
@@ -178,7 +175,7 @@ def register_clienti_workspace_routes(
                 "n_att": sum(fascicolo.attivita_count for fascicolo in fascicoli_attivi),
                 "n_scad": len(scad_pdf),
             }
-            note = carica_note_faldone(app.config["NOTE_FALDONE_DB"], id_cliente)
+            note = carica_note_faldone(percorso_note_faldone(), id_cliente)
             cfg_studio = get_config_studio()
             studio_nome = cfg_studio.nome or app.config.get("PCT_STUDIO_NOME", "IUSENTRA")
 
@@ -316,47 +313,11 @@ def register_clienti_workspace_routes(
             flash("Cliente non trovato.", "warning")
             return redirect(url_for("lista_clienti"))
 
-        gf = get_fascicoli()
-        fascicoli_cliente = [fascicolo for fascicolo in gf.tutti() if fascicolo.id_cliente == id_cliente]
-
-        buf = io.BytesIO()
-        with _zipfile.ZipFile(buf, "w", _zipfile.ZIP_DEFLATED) as zf:
-            zf.writestr(
-                "anagrafica.json",
-                json.dumps(
-                    cliente.__dict__ if hasattr(cliente, "__dict__") else vars(cliente),
-                    default=str,
-                    ensure_ascii=False,
-                    indent=2,
-                ),
-            )
-            for fascicolo in fascicoli_cliente:
-                prefix = f"fascicoli/{fascicolo.numero or fascicolo.id}/"
-                fascicolo_dict = fascicolo.to_dict() if hasattr(fascicolo, "to_dict") else vars(fascicolo)
-                zf.writestr(
-                    prefix + "fascicolo.json",
-                    json.dumps(fascicolo_dict, default=str, ensure_ascii=False, indent=2),
-                )
-                for documento in fascicolo.documenti:
-                    try:
-                        percorso = gf.percorso_documento(fascicolo.id, documento.id)
-                        if percorso.exists():
-                            zf.write(percorso, prefix + "documenti/" + documento.nome)
-                    except (KeyError, OSError):
-                        continue
-
-            indice = {
-                "cliente": cliente.nome_completo,
-                "fascicoli": [
-                    {"id": fascicolo.id, "numero": fascicolo.numero, "titolo": fascicolo.titolo}
-                    for fascicolo in fascicoli_cliente
-                ],
-                "esportato_il": date.today().isoformat(),
-                "esportato_da": g.utente_corrente.username if g.utente_corrente else "—",
-            }
-            zf.writestr("indice.json", json.dumps(indice, ensure_ascii=False, indent=2))
-
-        buf.seek(0)
+        utente = g.utente_corrente
+        if not utente or not all(utente.ha_permesso(p) for p in ("clienti.leggi", "fascicoli.leggi")):
+            return jsonify({"ok": False, "errore": "Permessi insufficienti per esportare la cartella."}), 403
+        archiviati = request.args.get("archiviati", "") in {"1", "si"}
+        buf = esporta_cartella_cliente_zip(cliente, get_fascicoli(), utente.username, archiviati=archiviati)
         audit("condivisione.esporta", "cliente", id_cliente, dettagli=f"ZIP cartella {cliente.nome_completo}")
         nome_zip = f"cartella_{cliente.nome_completo.replace(' ', '_')}.zip"
         return send_file(buf, as_attachment=True, download_name=nome_zip, mimetype="application/zip")

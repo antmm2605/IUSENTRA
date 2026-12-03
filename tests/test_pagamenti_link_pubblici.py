@@ -12,7 +12,9 @@ def test_link_di_pagamento_e_webhook_senza_login(tmp_path):
             risposta = client.get(percorso)
             assert "/login" not in (risposta.headers.get("Location") or ""), percorso
             assert risposta.status_code in (404, 410), percorso
-        assert "/login" not in (client.post("/pagamenti/paga/token-inesistente/avvia").headers.get("Location") or "")
+        avvio = client.post("/api/v1/pubblico/pagamenti/token-inesistente/avvia")
+        assert avvio.status_code == 410
+        assert "/login" not in (avvio.headers.get("Location") or "")
         for gestore in ("stripe", "paypal", "satispay", "sumup"):
             risposta = client.post(f"/pagamenti/webhooks/{gestore}", data=b"{}", content_type="application/json")
             assert risposta.status_code != 302, gestore

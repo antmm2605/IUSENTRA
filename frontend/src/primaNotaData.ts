@@ -13,6 +13,8 @@ export type PrimaNotaMovimento = {
   fascicoloId: string
   parcellaId: string
   note: string
+  riconciliatoIl?: string
+  rigaEstrattoId?: string
   stornabile: boolean
   incassoCollegato?: boolean
   actions: { storna: string }
@@ -33,6 +35,7 @@ export type PrimaNotaData = {
     movimenti: number
     perCategoria: Array<{ categoria: string; label: string; importo: number; importoLabel: string }>
   }
+  filteredSummary?: Pick<PrimaNotaData['summary'], 'incassiLabel' | 'pagamentiLabel' | 'saldoLabel' | 'movimenti'>
   movimenti: PrimaNotaMovimento[]
   options: {
     categorieIncasso: Array<{ value: string; label: string }>
@@ -111,6 +114,7 @@ export async function getPrimaNotaPage(params?: Record<string, string>): Promise
     }
     const filters = isRecord(payload.filters) ? payload.filters : {}
     const summary = isRecord(payload.summary) ? payload.summary : {}
+    const filteredSummary = isRecord(payload.filteredSummary) ? payload.filteredSummary : undefined
     const options = isRecord(payload.options) ? payload.options : {}
     const actions = isRecord(payload.actions) ? payload.actions : {}
     return {
@@ -132,6 +136,12 @@ export async function getPrimaNotaPage(params?: Record<string, string>): Promise
               .filter((r): r is { categoria: string; label: string; importo: number; importoLabel: string } => Boolean(r))
           : [],
       },
+      filteredSummary: filteredSummary ? {
+        incassiLabel: text(filteredSummary.incassiLabel),
+        pagamentiLabel: text(filteredSummary.pagamentiLabel),
+        saldoLabel: text(filteredSummary.saldoLabel),
+        movimenti: Number(filteredSummary.movimenti) || 0,
+      } : undefined,
       movimenti: Array.isArray(payload.movimenti)
         ? payload.movimenti
             .map((m): PrimaNotaMovimento | null => isRecord(m) && text(m.id) ? {
@@ -149,6 +159,8 @@ export async function getPrimaNotaPage(params?: Record<string, string>): Promise
               fascicoloId: text(m.fascicoloId),
               parcellaId: text(m.parcellaId),
               note: text(m.note),
+              riconciliatoIl: text(m.riconciliatoIl),
+              rigaEstrattoId: text(m.rigaEstrattoId),
               stornabile: Boolean(m.stornabile),
               incassoCollegato: m.incassoCollegato === true,
               actions: { storna: text(isRecord(m.actions) ? m.actions.storna : '', `/prima-nota/${text(m.id)}/storna`) },

@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import json
+from dataclasses import asdict
+from hashlib import sha256
 from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -251,6 +254,10 @@ def _fatturazione_proforma_summary() -> dict[str, int]:
     return {"totali": totali, "aggiornabili": aggiornabili, "escluse": totali - aggiornabili}
 
 
+def leggi_impostazioni_fatturazione() -> tuple[dict[str, Any], dict[str, int]]:
+    return resolve_react_fatturazione_defaults(_gestore_config().config), _fatturazione_proforma_summary()
+
+
 def _local_signer_payload() -> dict[str, Any]:
     from web.blueprints.impostazioni import _local_signer_meta
 
@@ -383,8 +390,73 @@ def _sync_settings_config_snapshot(cfg: Any, extra_sections: dict[str, Any] | No
     return _salva_snapshot_sql_impostazioni(cfg, extra_sections=extra_sections)
 
 
-def _payload_from_config(cfg: Any, *, can_update: bool) -> dict[str, Any]:
-    firma = cfg.firma
+def _dati_studio_payload(cfg: Any) -> dict[str, Any]:
+    return {
+        "nome": cfg.studio.nome,
+        "avvocato": cfg.studio.avvocato,
+        "qualifica_professionale": getattr(cfg.studio, "qualifica_professionale", ""),
+        "deposito_telematico_role": getattr(cfg.studio, "deposito_telematico_role", ""),
+        "numero_iscrizione_albo": cfg.studio.numero_iscrizione_albo,
+        "ordine_avvocati": cfg.studio.ordine_avvocati,
+        "piva": cfg.studio.piva,
+        "cf": cfg.studio.cf,
+        "indirizzo": cfg.studio.indirizzo,
+        "cap": getattr(cfg.studio, "cap", ""),
+        "city": cfg.studio.city,
+        "province": cfg.studio.province,
+        "patron_name": cfg.studio.patron_name,
+        "patron_day": cfg.studio.patron_day,
+        "patron_month": cfg.studio.patron_month,
+        "telefono": cfg.studio.telefono,
+        "email": cfg.studio.email,
+        "sito_web": cfg.studio.sito_web,
+        "iban": cfg.studio.iban,
+        "banca": cfg.studio.banca,
+        "bic_swift": getattr(cfg.studio, "bic_swift", "") or getattr(cfg.fatturazione, "bic_swift", ""),
+        "codice_fiscale_avvocato": cfg.studio.codice_fiscale_avvocato,
+    }
+
+
+def leggi_dati_studio() -> dict[str, Any]:
+    """Legge solo i dati anagrafici e la PEC pubblicata nelle impostazioni."""
+    cfg = _gestore_config().config
+    return {**_dati_studio_payload(cfg), "pec": cfg.pec.indirizzo}
+
+
+def _pec_payload(cfg: Any) -> dict[str, Any]:
+    return {
+        "indirizzo": cfg.pec.indirizzo,
+        "username": getattr(cfg.pec, "username", ""),
+        "smtp_host": cfg.pec.smtp_host,
+        "smtp_port": cfg.pec.smtp_port,
+        "imap_host": cfg.pec.imap_host,
+        "imap_port": cfg.pec.imap_port,
+        "use_ssl": cfg.pec.use_ssl,
+        "password": _secret_state(cfg.pec.password),
+    }
+
+
+def _smtp_payload(cfg: Any) -> dict[str, Any]:
+    return {
+        "host": cfg.smtp.host,
+        "port": cfg.smtp.port,
+        "imap_host": cfg.smtp.imap_host,
+        "imap_port": cfg.smtp.imap_port,
+        "imap_use_ssl": cfg.smtp.imap_use_ssl,
+        "username": cfg.smtp.username,
+        "from_address": cfg.smtp.from_address,
+        "from_name": cfg.smtp.from_name,
+        "use_tls": cfg.smtp.use_tls,
+        "password": _secret_state(cfg.smtp.password),
+    }
+
+
+def leggi_configurazione_posta(canale: str) -> dict[str, Any]:
+    cfg = _gestore_config().config
+    return _pec_payload(cfg) if canale == "pec" else _smtp_payload(cfg)
+
+
+def _firma_studio_payload(firma: Any) -> dict[str, Any]:
     certificato_scadenza = _text(getattr(firma, "certificato_scadenza", ""))
     certificato_scadenza_it = _text(getattr(firma, "certificato_scadenza_it", "")) or _format_date_it(certificato_scadenza)
     certificato_giorni = _days_until(certificato_scadenza)
@@ -394,6 +466,44 @@ def _payload_from_config(cfg: Any, *, can_update: bool) -> dict[str, Any]:
         minimum=1,
         maximum=365,
     )
+    return {
+        "p12_path": firma.p12_path,
+        "p12_label": _file_label(firma.p12_path),
+        "cert_pem_path": firma.cert_pem_path,
+        "cert_pem_label": _file_label(firma.cert_pem_path),
+        "key_pem_path": firma.key_pem_path,
+        "key_pem_label": _file_label(firma.key_pem_path),
+        "pkcs11_library": firma.pkcs11_library,
+        "pkcs11_slot": firma.pkcs11_slot,
+        "pkcs11_label": firma.pkcs11_label,
+        "cf_avvocato": firma.cf_avvocato,
+        "backend_preferito": firma.backend_preferito_normalizzato,
+        "backend_operativo": firma.backend_firma_operativo_safe,
+        "pkcs11_canale_locale": firma.pkcs11_canale_locale,
+        "visible_signature_mode": firma.visible_signature_mode,
+        "certificato_thumbprint": _text(getattr(firma, "certificato_thumbprint", "")),
+        "certificato_soggetto": _text(getattr(firma, "certificato_soggetto", "")),
+        "certificato_codice_fiscale": _text(getattr(firma, "certificato_codice_fiscale", "")),
+        "certificato_emittente": _text(getattr(firma, "certificato_emittente", "")),
+        "certificato_scadenza": certificato_scadenza,
+        "certificato_scadenza_it": certificato_scadenza_it,
+        "certificato_ultimo_controllo": _text(getattr(firma, "certificato_ultimo_controllo", "")),
+        "certificato_giorni_preavviso": certificato_preavviso,
+        "certificato_giorni_scadenza": certificato_giorni if certificato_giorni is not None else "",
+        "certificato_avviso_login": bool(
+            certificato_giorni is not None and certificato_giorni <= certificato_preavviso
+        ),
+        "password": _secret_state(firma.password),
+        "key_pem_password": _secret_state(firma.key_pem_password),
+        **_firma_gestore_payload(firma),
+    }
+
+
+def leggi_configurazione_firma_studio() -> dict[str, Any]:
+    return _firma_studio_payload(_gestore_config().config.firma)
+
+
+def _payload_from_config(cfg: Any, *, can_update: bool) -> dict[str, Any]:
     pagamenti, notifiche, backup, calendari = _operational_settings_payloads(cfg)
     fatturazione = resolve_react_fatturazione_defaults(cfg)
     return {
@@ -412,97 +522,19 @@ def _payload_from_config(cfg: Any, *, can_update: bool) -> dict[str, Any]:
         },
         "sections": _section_status(cfg, pagamenti, notifiche, backup, calendari),
         "local_signer": _local_signer_payload(),
-        "studio": {
-            "nome": cfg.studio.nome,
-            "avvocato": cfg.studio.avvocato,
-            "qualifica_professionale": getattr(cfg.studio, "qualifica_professionale", ""),
-            "deposito_telematico_role": getattr(cfg.studio, "deposito_telematico_role", ""),
-            "numero_iscrizione_albo": cfg.studio.numero_iscrizione_albo,
-            "ordine_avvocati": cfg.studio.ordine_avvocati,
-            "piva": cfg.studio.piva,
-            "cf": cfg.studio.cf,
-            "indirizzo": cfg.studio.indirizzo,
-            "cap": getattr(cfg.studio, "cap", ""),
-            "city": cfg.studio.city,
-            "province": cfg.studio.province,
-            "patron_name": cfg.studio.patron_name,
-            "patron_day": cfg.studio.patron_day,
-            "patron_month": cfg.studio.patron_month,
-            "telefono": cfg.studio.telefono,
-            "email": cfg.studio.email,
-            "sito_web": cfg.studio.sito_web,
-            "iban": cfg.studio.iban,
-            "banca": cfg.studio.banca,
-            "bic_swift": getattr(cfg.studio, "bic_swift", "") or getattr(cfg.fatturazione, "bic_swift", ""),
-            "codice_fiscale_avvocato": cfg.studio.codice_fiscale_avvocato,
-        },
+        "studio": _dati_studio_payload(cfg),
         "fatturazione": fatturazione,
         "fatturazione_stats": _fatturazione_proforma_summary(),
-        "pec": {
-            "indirizzo": cfg.pec.indirizzo,
-            "username": getattr(cfg.pec, "username", ""),
-            "smtp_host": cfg.pec.smtp_host,
-            "smtp_port": cfg.pec.smtp_port,
-            "imap_host": cfg.pec.imap_host,
-            "imap_port": cfg.pec.imap_port,
-            "use_ssl": cfg.pec.use_ssl,
-            "password": _secret_state(cfg.pec.password),
-        },
-        "firma": {
-            "p12_path": firma.p12_path,
-            "p12_label": _file_label(firma.p12_path),
-            "cert_pem_path": firma.cert_pem_path,
-            "cert_pem_label": _file_label(firma.cert_pem_path),
-            "key_pem_path": firma.key_pem_path,
-            "key_pem_label": _file_label(firma.key_pem_path),
-            "pkcs11_library": firma.pkcs11_library,
-            "pkcs11_slot": firma.pkcs11_slot,
-            "pkcs11_label": firma.pkcs11_label,
-            "cf_avvocato": firma.cf_avvocato,
-            "backend_preferito": firma.backend_preferito_normalizzato,
-            "backend_operativo": firma.backend_firma_operativo_safe,
-            "pkcs11_canale_locale": firma.pkcs11_canale_locale,
-            "visible_signature_mode": firma.visible_signature_mode,
-            "certificato_thumbprint": _text(getattr(firma, "certificato_thumbprint", "")),
-            "certificato_soggetto": _text(getattr(firma, "certificato_soggetto", "")),
-            "certificato_codice_fiscale": _text(getattr(firma, "certificato_codice_fiscale", "")),
-            "certificato_emittente": _text(getattr(firma, "certificato_emittente", "")),
-            "certificato_scadenza": certificato_scadenza,
-            "certificato_scadenza_it": certificato_scadenza_it,
-            "certificato_ultimo_controllo": _text(getattr(firma, "certificato_ultimo_controllo", "")),
-            "certificato_giorni_preavviso": certificato_preavviso,
-            "certificato_giorni_scadenza": certificato_giorni if certificato_giorni is not None else "",
-            "certificato_avviso_login": bool(
-                certificato_giorni is not None and certificato_giorni <= certificato_preavviso
-            ),
-            "password": _secret_state(firma.password),
-            "key_pem_password": _secret_state(firma.key_pem_password),
-            **_firma_gestore_payload(firma),
-        },
-        "smtp": {
-            "host": cfg.smtp.host,
-            "port": cfg.smtp.port,
-            "imap_host": cfg.smtp.imap_host,
-            "imap_port": cfg.smtp.imap_port,
-            "imap_use_ssl": cfg.smtp.imap_use_ssl,
-            "username": cfg.smtp.username,
-            "from_address": cfg.smtp.from_address,
-            "from_name": cfg.smtp.from_name,
-            "use_tls": cfg.smtp.use_tls,
-            "password": _secret_state(cfg.smtp.password),
-        },
+        "pec": _pec_payload(cfg),
+        "firma": _firma_studio_payload(cfg.firma),
+        "smtp": _smtp_payload(cfg),
         "whatsapp": {
             "twilio_sid": cfg.whatsapp.twilio_sid,
             "twilio_numero": cfg.whatsapp.twilio_numero,
             "twilio_token": _secret_state(cfg.whatsapp.twilio_token),
             "callmebot_key": _secret_state(cfg.whatsapp.callmebot_key),
         },
-        "scheduler": {
-            "backup_ora": cfg.scheduler.backup_ora,
-            "wa_reminder_ora": cfg.scheduler.wa_reminder_ora,
-            "backup_abilitato": cfg.scheduler.backup_abilitato,
-            "wa_reminder_abilitato": cfg.scheduler.wa_reminder_abilitato,
-        },
+        "scheduler": asdict(cfg.scheduler),
         "ai": {
             "enabled": cfg.ai.enabled,
             "base_url": cfg.ai.base_url,
@@ -585,6 +617,14 @@ def _firma_gestore_payload(firma: Any) -> dict[str, Any]:
 
 
 def update_react_impostazioni_firma_certificato(payload: dict[str, Any]) -> dict[str, Any]:
+    from pct.prima_nota_transition import prima_nota_source_lock
+    from web.blueprints.impostazioni import _studio_config_path
+
+    with prima_nota_source_lock(_studio_config_path()):
+        return _update_react_impostazioni_firma_certificato(payload)
+
+
+def _update_react_impostazioni_firma_certificato(payload: dict[str, Any]) -> dict[str, Any]:
     if not _can("admin.configura"):
         return {"ok": False, "message": "Permesso admin.configura richiesto.", "errors": {"permission": "Permesso insufficiente."}}
 
@@ -683,7 +723,86 @@ def _upload_path(files: Any, name: str, prefix: str, allowed: set[str], current:
     return current
 
 
-def update_react_impostazioni_section(section: str, payload: dict[str, Any], *, files: Any = None) -> dict[str, Any]:
+def _revisione_impostazioni(dati: dict[str, Any]) -> str:
+    return sha256(json.dumps(dati, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def dati_studio_per_modifica() -> tuple[dict[str, Any], str]:
+    dati = asdict(_gestore_config().config.studio)
+    return dati, _revisione_impostazioni(dati)
+
+
+def fatturazione_per_modifica() -> tuple[dict[str, Any], str]:
+    dati = resolve_react_fatturazione_defaults(_gestore_config().config)
+    return dati, _revisione_impostazioni(dati)
+
+
+def posta_per_modifica(canale: str) -> tuple[dict[str, Any], str]:
+    cfg = _gestore_config().config
+    dati = asdict(cfg.pec if canale == "pec" else cfg.smtp)
+    revisione = _revisione_impostazioni(dati)
+    dati.pop("password", None)
+    return dati, revisione
+
+
+def firma_studio_per_modifica() -> tuple[dict[str, Any], str]:
+    firma = _gestore_config().config.firma
+    dati = asdict(firma)
+    campi = {nome: dati[nome] for nome in ("backend_preferito", "visible_signature_mode", "certificato_giorni_preavviso")}
+    return campi, _revisione_impostazioni(dati)
+
+
+def leggi_automazioni_studio() -> tuple[dict[str, Any], str, bool]:
+    from .react_backup_bridge import _backup_creation_disabled
+
+    dati = asdict(_gestore_config().config.scheduler)
+    return dati, _revisione_impostazioni(dati), _backup_creation_disabled()
+
+
+def _dati_canale_per_modifica(section: str, cfg: Any) -> dict[str, Any]:
+    if section == "sdi":
+        return asdict(cfg.sdi)
+    from web.helpers import get_pagamenti
+
+    configurazione = get_pagamenti().config.to_dict()
+    chiavi = {
+        "stripe": ("pk_test", "pk_live"), "paypal": ("client_id",), "satispay": ("key_id",),
+        "sumup": ("merchant_code",), "bonifico": ("iban", "intestazione", "banca"),
+    }
+    campi = {f"{canale}_{campo}": configurazione[canale][campo]
+             for canale, attributi in chiavi.items() for campo in attributi}
+    campi["bonifico_note"] = configurazione["bonifico"]["note_aggiuntive"]
+    return campi
+
+
+def revisione_canale_studio(section: str) -> str:
+    return _revisione_impostazioni(_configurazione_canale(section, _gestore_config().config))
+
+
+def _configurazione_canale(section: str, cfg: Any) -> dict[str, Any]:
+    if section == "sdi":
+        return asdict(cfg.sdi)
+    from web.helpers import get_pagamenti
+
+    return get_pagamenti().config.to_dict()
+
+
+def update_react_impostazioni_section(
+    section: str, payload: dict[str, Any], *, files: Any = None, revisione_attesa: str | None = None,
+) -> dict[str, Any]:
+    if _text(section).lower() not in {"studio", "fatturazione", "pec", "smtp", "firma", "scheduler", "sdi", "pagamenti"}:
+        return _update_react_impostazioni_section(section, payload, files=files)
+
+    from pct.prima_nota_transition import prima_nota_source_lock
+    from web.blueprints.impostazioni import _studio_config_path
+
+    with prima_nota_source_lock(_studio_config_path()):
+        return _update_react_impostazioni_section(section, payload, files=files, revisione_attesa=revisione_attesa)
+
+
+def _update_react_impostazioni_section(
+    section: str, payload: dict[str, Any], *, files: Any = None, revisione_attesa: str | None = None,
+) -> dict[str, Any]:
     section = _text(section).lower()
     if section not in ALLOWED_SECTIONS:
         return {"ok": False, "message": "Sezione impostazioni non valida.", "errors": {"section": "Sezione non supportata."}}
@@ -706,9 +825,28 @@ def update_react_impostazioni_section(section: str, payload: dict[str, Any], *, 
     manager = _gestore_config()
     cfg = manager.config
     data = payload or {}
+    if revisione_attesa is not None and section in {"sdi", "pagamenti"}:
+        configurazione = _configurazione_canale(section, cfg)
+        if _revisione_impostazioni(configurazione) != revisione_attesa:
+            return {"ok": False, "message": "Le impostazioni del canale sono cambiate. Riapri la proposta."}
+        data = {**_dati_canale_per_modifica(section, cfg), **data}
+
+    if revisione_attesa is not None and section in {"pec", "smtp"}:
+        attuali = asdict(cfg.pec if section == "pec" else cfg.smtp)
+        if _revisione_impostazioni(attuali) != revisione_attesa:
+            return {"ok": False, "message": "I parametri di posta sono cambiati. Riapri la proposta.",
+                    "errors": {section: "Dati aggiornati nel frattempo."}}
+        data = {**attuali, **data}
 
     if section == "studio":
         from pct.studio_address import normalize_bic_swift, normalize_studio_location
+
+        if revisione_attesa is not None:
+            attuali = asdict(cfg.studio)
+            if _revisione_impostazioni(attuali) != revisione_attesa:
+                return {"ok": False, "message": "I dati dello studio sono cambiati. Riapri la proposta.",
+                        "errors": {"studio": "Dati aggiornati nel frattempo."}}
+            data = {**attuali, **data}
 
         location = normalize_studio_location(
             indirizzo=data.get("indirizzo"),
@@ -718,7 +856,8 @@ def update_react_impostazioni_section(section: str, payload: dict[str, Any], *, 
         )
         bic_swift = normalize_bic_swift(data.get("bic_swift"))
         errors: dict[str, str] = {}
-        if _text(data.get("cap")) and len(location["cap"]) != 5:
+        cap_inserito = _text(data.get("cap"))
+        if cap_inserito and (len(cap_inserito) != 5 or not cap_inserito.isascii() or not cap_inserito.isdigit()):
             errors["cap"] = "Inserisci un CAP italiano di 5 cifre."
         if bic_swift and len(bic_swift) not in {8, 11}:
             errors["bic_swift"] = "Inserisci un BIC/SWIFT di 8 o 11 caratteri."
@@ -752,6 +891,12 @@ def update_react_impostazioni_section(section: str, payload: dict[str, Any], *, 
             codice_fiscale_avvocato=_text(data.get("codice_fiscale_avvocato")).upper(),
         )
     elif section == "fatturazione":
+        if revisione_attesa is not None:
+            attuali = resolve_react_fatturazione_defaults(cfg)
+            if _revisione_impostazioni(attuali) != revisione_attesa:
+                return {"ok": False, "message": "Le impostazioni di fatturazione sono cambiate. Riapri la proposta.",
+                        "errors": {"fatturazione": "Dati aggiornati nel frattempo."}}
+            data = {**attuali, **data}
         regime = _text(data.get("regime_fiscale"), "RF01").upper()
         metodo = _text(data.get("metodo_pagamento"), "Bonifico")
         errors: dict[str, str] = {}
@@ -795,6 +940,7 @@ def update_react_impostazioni_section(section: str, payload: dict[str, Any], *, 
             percentuale_spese_generali=percentuale,
             metodo_pagamento=metodo,
             giorni_scadenza=giorni_scadenza,
+            bic_swift=cfg.fatturazione.bic_swift,
         )
     elif section == "pec":
         password = _text(data.get("pec_password") or data.get("password"))
@@ -807,9 +953,17 @@ def update_react_impostazioni_section(section: str, payload: dict[str, Any], *, 
             imap_host=_text(data.get("imap_host"), cfg.pec.imap_host),
             imap_port=_int(data.get("imap_port"), cfg.pec.imap_port, minimum=1),
             use_ssl=_bool(data.get("use_ssl"), cfg.pec.use_ssl),
+            use_tls=cfg.pec.use_tls,
         )
     elif section == "firma":
         from web.services.impostazioni_firma import firma_da_richiesta
+
+        if revisione_attesa is not None:
+            attuali = asdict(cfg.firma)
+            if _revisione_impostazioni(attuali) != revisione_attesa:
+                return {"ok": False, "message": "Le impostazioni di firma sono cambiate. Riapri la proposta.",
+                        "errors": {"firma": "Dati aggiornati nel frattempo."}}
+            data = {**attuali, **data}
 
         nuova_firma, errori_firma = firma_da_richiesta(
             cfg.firma, data,
@@ -818,6 +972,10 @@ def update_react_impostazioni_section(section: str, payload: dict[str, Any], *, 
         )
         if errori_firma:
             return {"ok": False, "message": "Controlla le impostazioni della firma digitale.", "errors": errori_firma}
+        if "certificato_giorni_preavviso" in data:
+            nuova_firma.certificato_giorni_preavviso = _int(
+                data["certificato_giorni_preavviso"], cfg.firma.certificato_giorni_preavviso, minimum=1, maximum=365,
+            )
         cfg.firma = nuova_firma
     elif section == "smtp":
         password = _text(data.get("smtp_password") or data.get("password"))
@@ -843,6 +1001,12 @@ def update_react_impostazioni_section(section: str, payload: dict[str, Any], *, 
             callmebot_key=callmebot_key or cfg.whatsapp.callmebot_key,
         )
     elif section == "scheduler":
+        if revisione_attesa is not None:
+            attuali = asdict(cfg.scheduler)
+            if _revisione_impostazioni(attuali) != revisione_attesa:
+                return {"ok": False, "message": "Le preferenze delle automazioni sono cambiate. Riapri la proposta.",
+                        "errors": {"scheduler": "Dati aggiornati nel frattempo."}}
+            data = {**attuali, **data}
         cfg.scheduler = ConfigScheduler(
             backup_ora=_hhmm(data.get("backup_ora"), cfg.scheduler.backup_ora),
             wa_reminder_ora=_hhmm(data.get("wa_reminder_ora"), cfg.scheduler.wa_reminder_ora),
@@ -920,7 +1084,9 @@ def update_react_impostazioni_section(section: str, payload: dict[str, Any], *, 
     return response
 
 
-def apply_react_impostazioni_fatturazione_to_proformas(payload: dict[str, Any]) -> tuple[dict[str, Any], int]:
+def apply_react_impostazioni_fatturazione_to_proformas(
+    payload: dict[str, Any], *, anteprima: bool = False, revisione_attesa: str | None = None,
+) -> tuple[dict[str, Any], int]:
     from web.helpers import get_fatturazione as helper_get_fatturazione
     from web.helpers import get_pagamenti as helper_get_pagamenti
     from web.helpers import get_utenti
@@ -947,6 +1113,8 @@ def apply_react_impostazioni_fatturazione_to_proformas(payload: dict[str, Any]) 
         defaults=defaults,
         studio_config=studio_config,
         confirm=(payload or {}).get("confirm") is True,
+        anteprima=anteprima,
+        revisione_attesa=revisione_attesa,
         ip_address=request.remote_addr or "",
     )
 

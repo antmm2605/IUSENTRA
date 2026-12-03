@@ -131,9 +131,12 @@ class WorkflowAgentRuntime:
         reason = str(payload.get("reason") or "").strip()
         if not rejected_ids:
             rejected_ids = {proposal.step_id for proposal in run.proposals if proposal.status == "pending"}
-        for proposal in run.proposals:
-            if proposal.step_id in rejected_ids or proposal.id in rejected_ids:
-                mark_rejected(proposal, actor=actor, reason=reason)
+        selezionate = [proposal for proposal in run.proposals if proposal.status == "pending"
+                       and (proposal.step_id in rejected_ids or proposal.id in rejected_ids)]
+        if not selezionate:
+            return run
+        for proposal in selezionate:
+            mark_rejected(proposal, actor=actor, reason=reason)
         rejected = sum(1 for proposal in run.proposals if proposal.status == "rejected")
         accepted = sum(1 for proposal in run.proposals if proposal.status == "executed")
         run.metrics = calculate_run_metric(run, accepted_actions=accepted, rejected_actions=rejected)

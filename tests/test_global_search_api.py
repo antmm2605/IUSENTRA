@@ -115,3 +115,12 @@ def test_api_global_search_restituisce_json_e_pagina_renderizza(tmp_path, monkey
         classic_page = client.get("/global-search?q=Rossi&_legacy=1")
         assert classic_page.status_code == 200
         assert "Ricerca Studio" in classic_page.get_data(as_text=True)
+
+
+
+def test_tipi_ricerca_raggruppa_agenda_e_comunicazioni():
+    from web.blueprints.global_search import tipi_ricerca
+
+    assert tipi_ricerca("agenda") == ["appuntamento", "udienza"]
+    assert tipi_ricerca("comunicazioni") == ["comunicazione", "pec", "email"]
+    assert tipi_ricerca("scadenze") == ["scadenza"]

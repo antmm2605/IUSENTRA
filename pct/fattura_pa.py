@@ -367,6 +367,16 @@ def genera_xml_fattura_pa(
     if causale:
         _el(dgd, "Causale", causale[:200])
 
+    riferimento = document_snapshot.get("fattura_collegata")
+    if tipo_documento == "TD04" and isinstance(riferimento, dict):
+        numero_origine = _clean(riferimento.get("numero"))
+        data_origine = _clean(riferimento.get("data"))
+        if not 1 <= len(numero_origine) <= 20 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", data_origine):
+            raise FatturaPAValidationError("Riferimento della fattura collegata incompleto.")
+        collegamento = _el(dg, "DatiFattureCollegate")
+        _el(collegamento, "IdDocumento", numero_origine)
+        _el(collegamento, "Data", data_origine)
+
     dbs = _el(body, "DatiBeniServizi")
     aliquota = aliquota_iva_xml
     natura = "" if iva_applicabile else "N2.2"

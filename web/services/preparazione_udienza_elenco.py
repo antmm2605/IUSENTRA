@@ -118,6 +118,9 @@ def avvia(*, agenda: Any, fascicoli: Any, preparazioni: Any, id_appuntamento: st
                                                        nome_file=d.nome, firmato=bool(d.firmato_digitalmente)).to_dict()
                                     for d in fascicolo.documenti if not getattr(d, "eliminato_il", "")]
     sessione.modificato_il = datetime.now().isoformat()
+    salva_avvio = getattr(preparazioni, "salva_avvio", None)
+    if callable(salva_avvio):
+        return salva_avvio(sessione)
     preparazioni.salva(sessione)
     return sessione
 

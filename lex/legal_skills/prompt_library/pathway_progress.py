@@ -13,6 +13,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from pct.sync import FileLock
+
 from ..exceptions import StorageError
 
 _MAX_RIGHE = 2000
@@ -59,23 +61,24 @@ class PathwayProgressStore:
         self, percorso_id: str, fascicolo_id: str, passo_id: str, *, completato: bool, actor: str = ""
     ) -> dict[str, Any]:
         """Marca (o riapre) un passo e restituisce lo stato aggiornato."""
-        dati = self._load()
-        chiave = _chiave(percorso_id, fascicolo_id)
-        voce = dati.get(chiave)
-        if not isinstance(voce, dict):
-            voce = {"percorso_id": percorso_id, "fascicolo_id": fascicolo_id, "passi": {}}
-        passi = voce.get("passi")
-        if not isinstance(passi, dict):
-            passi = {}
-        if completato:
-            passi[passo_id] = {"completato_il": _utc_now(), "operatore": str(actor or "")[:120]}
-        else:
-            passi.pop(passo_id, None)
-        voce["passi"] = passi
-        voce["aggiornato_il"] = _utc_now()
-        dati[chiave] = voce
-        self._save(dati)
-        return passi
+        with FileLock(str(self._path.resolve())):
+            dati = self._load()
+            chiave = _chiave(percorso_id, fascicolo_id)
+            voce = dati.get(chiave)
+            if not isinstance(voce, dict):
+                voce = {"percorso_id": percorso_id, "fascicolo_id": fascicolo_id, "passi": {}}
+            passi = voce.get("passi")
+            if not isinstance(passi, dict):
+                passi = {}
+            if completato:
+                passi[passo_id] = {"completato_il": _utc_now(), "operatore": str(actor or "")[:120]}
+            else:
+                passi.pop(passo_id, None)
+            voce["passi"] = passi
+            voce["aggiornato_il"] = _utc_now()
+            dati[chiave] = voce
+            self._save(dati)
+            return passi
 
 
 __all__ = ["PathwayProgressStore"]

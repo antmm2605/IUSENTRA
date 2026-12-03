@@ -289,6 +289,22 @@ def conto_economico_fascicolo(fascicolo_id: str, *, lettura: dict[str, Any] | No
     return {"ok": True, "fascicoloId": fascicolo_id, **risultato}
 
 
+def conto_economico_con_riscontri(
+    fascicolo_id: str, *, lettura: dict[str, Any] | None, puo_leggere_fascicolo: bool,
+) -> dict[str, Any]:
+    """Proiezione condivisa dal pannello Conto economico e da Lex."""
+    from web.services.pannelli_pronti_runtime import calcolo_in_corso
+    from web.services.riscontri_processuali_runtime import chiarisci_spese_da_sentenza, proietta_riscontri
+
+    risultato = conto_economico_fascicolo(fascicolo_id, lettura=lettura or {})
+    chiarisci_spese_da_sentenza(risultato, lettura)
+    if risultato.get("ok") and puo_leggere_fascicolo:
+        risultato["riscontriProcessuali"] = proietta_riscontri(lettura, "economia")
+        if lettura is None and calcolo_in_corso():
+            risultato["aggiornamentoPendente"] = True
+    return risultato
+
+
 def _controparte_statale(lettura: dict[str, Any] | None) -> bool:
     """L'amministrazione condannata è dello Stato: difesa dall'Avvocatura dello Stato (art. 1 R.D. 1611/1933)."""
     from pct.bozze_passi.contesto import contesto_della_lettura

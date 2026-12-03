@@ -66,6 +66,7 @@ export type RegisterIncassoPayload = {
 }
 
 export type UpdatePagamentoStatusPayload = {
+  expected_state?: string
   expected_revision?: string
   stato: string
   metodo_pagamento?: string

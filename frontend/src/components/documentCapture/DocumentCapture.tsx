@@ -8,8 +8,13 @@ import { CaptureCamera } from './CaptureCamera'
 import { MAX_CAPTURE_BYTES, MAX_CAPTURE_FILES, prepareCaptureImage, type CapturePage } from './captureImages'
 import './documentCapture.css'
 
-export default function DocumentCapture({ fascicoloId, reference, onSaved }: { fascicoloId: string; reference: string; onSaved: (message?: string) => void }) {
-  const [open, setOpen] = useState(false)
+export default function DocumentCapture({ fascicoloId, reference, apertoIniziale = false, onSaved }: {
+  fascicoloId: string
+  reference: string
+  apertoIniziale?: boolean
+  onSaved: (message?: string) => void
+}) {
+  const [open, setOpen] = useState(apertoIniziale)
   const [camera, setCamera] = useState(false)
   const [pages, setPages] = useState<CapturePage[]>([])
   const [selected, setSelected] = useState('')

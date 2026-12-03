@@ -21,7 +21,7 @@ def _marcatore(tool: str, dati: Mapping[str, Any], voce: Mapping[str, Any], id_f
 
 
 def crea_scadenza(*, tool: str, dati: Mapping[str, Any], indice: int, id_fascicolo: str, calcola: Callable[[str, Mapping[str, Any]], dict],
-                  scadenziario: Any, oggi: date, id_utente: str, collega_agenda: Callable[..., dict]) -> tuple[dict[str, Any], int]:
+                  scadenziario: Any, oggi: date, id_utente: str, collega_agenda: Callable[..., dict], proposta_attesa: Mapping[str, Any] | None = None) -> tuple[dict[str, Any], int]:
     from pct.scadenziario import TipoTermine
 
     risultato = calcola(tool, dati)
@@ -29,6 +29,8 @@ def crea_scadenza(*, tool: str, dati: Mapping[str, Any], indice: int, id_fascico
     if not 0 <= indice < len(proposte):
         return {"ok": False, "errore": "Questo calcolo non propone la scadenza indicata."}, 400
     voce = proposte[indice]
+    if proposta_attesa is not None and voce != proposta_attesa:
+        return {"ok": False, "errore": "La scadenza ricalcolata è cambiata. Apri una nuova proposta."}, 409
     try:
         scade = date.fromisoformat(str(voce.get("data") or ""))
     except ValueError:

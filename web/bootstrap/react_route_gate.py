@@ -190,6 +190,7 @@ _EXCLUDED_SEGMENTS = {
     "esporta",
     "export",
     "informativa.pdf",
+    "porta-via",
     "pdf",
     "scarica",
     "static",
@@ -600,7 +601,8 @@ def register_react_route_gate(app: Flask) -> None:
 
     @app.before_request
     def _react_route_gate():
-        if request.method != "GET" or not _accepts_html():
+        if (request.method != "GET" or not _accepts_html()
+                or request.endpoint in {"template_atti.scarica_bozza_compilatore_rtf", "allegato_eml_fascicolo"}):
             return None
         raw_lower = (request.path or "/").lower()
         path = _normalise_path(request.path)

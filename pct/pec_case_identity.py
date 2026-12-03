@@ -31,8 +31,13 @@ def _tokens(value: Any) -> tuple[str, ...]:
     return tuple(sorted(re.findall(r'[a-z0-9]+', ''.join(c for c in text if not unicodedata.combining(c)))))
 
 
-def _office(value: Any) -> tuple[str, ...]:
+def chiave_ufficio_giudiziario(value: Any) -> tuple[str, ...]:
     return tuple(token for token in _tokens(value) if token not in {'di', 'del', 'della', 'd', 'ordinario', 'ordinaria'})
+
+
+def ufficio_giudiziario_corrisponde(indicato: Any, registrato: Any) -> bool:
+    termini = chiave_ufficio_giudiziario(indicato)
+    return len(termini) >= 2 and "giudiziario" not in termini and termini == chiave_ufficio_giudiziario(registrato)
 
 
 def _case_role(fascicolo: Any) -> tuple[str, str] | None:
@@ -49,11 +54,12 @@ def _case_role(fascicolo: Any) -> tuple[str, str] | None:
 
 
 def case_identity_evidence(profile: dict[str, Any], fascicolo: Any, client: dict[str, Any] | None = None) -> dict[str, Any]:
-    source_office = _office(profile.get('ufficio'))
-    case_office = _office(getattr(fascicolo, 'tribunale', ''))
+    source_office = chiave_ufficio_giudiziario(profile.get('ufficio'))
+    ufficio_fascicolo = getattr(fascicolo, 'tribunale', '')
+    case_office = chiave_ufficio_giudiziario(ufficio_fascicolo)
     # Generic classifications are not an identified judicial office.
     source_known = len(source_office) >= 2 and 'giudiziario' not in source_office
-    office_match = bool(source_known and case_office and source_office == case_office)
+    office_match = ufficio_giudiziario_corrisponde(profile.get('ufficio'), ufficio_fascicolo)
     source_name = _tokens(profile.get('cliente'))
     case_name = _tokens(getattr(fascicolo, 'nome_cliente', ''))
     names = [_tokens(value) for value in (profile.get('parti_processuali') or []) if isinstance(value, str)]

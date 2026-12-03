@@ -338,7 +338,7 @@ def _sort_key(item: dict[str, Any]) -> str:
 
 def build_react_messaggi_payload(
     *,
-    get_messaggi: Callable[[], Any],
+    load_messages: Callable[[], list[Any]],
     get_clienti: Callable[[], Any],
     query: Mapping[str, Any] | None = None,
     config: Mapping[str, Any] | None = None,
@@ -347,7 +347,7 @@ def build_react_messaggi_payload(
     config = config or {}
     clienti = _safe("clienti", lambda: get_clienti().tutti(), [])
     clienti_by_id = _client_lookup(clienti)
-    messages = _safe("messaggi", lambda: get_messaggi().tutti(), [])
+    messages = _safe("messaggi", load_messages, [])
     items = [_message_item(message, clienti_by_id) for message in messages]
     items.sort(key=_sort_key, reverse=True)
     summary = _summary(items)

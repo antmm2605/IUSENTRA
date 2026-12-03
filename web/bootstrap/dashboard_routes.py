@@ -121,6 +121,11 @@ def register_dashboard_routes(
         except Exception as exc:
             app.logger.warning("Scadenze non scollegate dall'appuntamento %s: %s", id_app, exc)
 
+    app.extensions["allinea_agenda_scadenze"] = {
+        "spostamento": _allinea_scadenze_spostamento,
+        "eliminazione": _allinea_scadenze_eliminazione,
+    }
+
     @app.route("/agenda/<id_app>/modifica", methods=["GET", "POST"])
     def modifica_appuntamento(id_app):
         _negato = _agenda_non_autorizzato("agenda.scrivi")
@@ -130,6 +135,13 @@ def register_dashboard_routes(
         app_item = agenda.get(id_app)
         if not app_item:
             flash("Appuntamento non trovato.", "warning")
+            return redirect(url_for("agenda_view"))
+        from web.services.agenda_accesso import appuntamento_visibile
+
+        if not appuntamento_visibile(app_item, get_fascicoli):
+            if richiede_json():
+                return jsonify({"ok": False, "message": "Appuntamento non disponibile."}), 404
+            flash("Appuntamento non disponibile.", "warning")
             return redirect(url_for("agenda_view"))
         if request.method == "GET":
             return render_react_shell_response(f"agenda/{id_app}/modifica")
@@ -174,17 +186,28 @@ def register_dashboard_routes(
         _negato = _agenda_non_autorizzato("agenda.scrivi")
         if _negato is not None:
             return _negato
+        from web.services.agenda_accesso import appuntamento_visibile
+
         agenda = get_agenda()
+        appuntamento = agenda.get(id_app)
+        if not appuntamento or not appuntamento_visibile(appuntamento, get_fascicoli):
+            return jsonify({"ok": False, "message": "Appuntamento non disponibile."}), 404
         nuovo = request.form.get("stato")
+        versione = request.form.get("expected_version")
         try:
-            aggiornato = agenda.cambia_stato(id_app, StatoAppuntamento(nuovo))
+            aggiornato = agenda.cambia_stato(
+                id_app, StatoAppuntamento(nuovo), expected_version=versione,
+            )
             if aggiornato.stato == StatoAppuntamento.ANNULLATO:
                 _allinea_scadenze_eliminazione(id_app, evento="annullato in agenda")
             sync_pubblica("modifica", "agenda", id_app)
             message = f"Stato aggiornato: {aggiornato.stato.value.lower()}."
             flash(message, "success")
             if richiede_json():
-                return jsonify({"ok": True, "id": id_app, "stato": aggiornato.stato.value, "message": message})
+                risultato = {"ok": True, "id": id_app, "stato": aggiornato.stato.value, "message": message}
+                if versione is not None:
+                    risultato["redirect"] = url_for("dettaglio_appuntamento", id_app=id_app)
+                return jsonify(risultato)
         except (KeyError, ValueError) as e:
             flash(str(e), "danger")
             if richiede_json():
@@ -211,11 +234,13 @@ def register_dashboard_routes(
         return redirect(url_for("agenda_view"))
     @app.route("/agenda/importa", methods=["GET", "POST"])
     def importa_calendario():
+        if (negato := _agenda_non_autorizzato("agenda.scrivi")) is not None:
+            return negato
         if request.method == "GET":
             return render_react_shell_response("agenda/importa")
         import json as _json
         from pct.agenda import TipoAppuntamento
-        from pct.ical_import import dict_to_evento, evento_to_dict, parse_ics
+        from pct.ical_import import dict_to_evento, evento_to_dict, parse_ics_bytes
         fase = request.form.get("fase", "")
         calendar_sync = get_calendar_sync()
         def _render_upload_form(**extra):
@@ -305,15 +330,7 @@ def register_dashboard_routes(
 
             raw = file.read()
             try:
-                testo = raw.decode("utf-8-sig")
-            except UnicodeDecodeError:
-                try:
-                    testo = raw.decode("utf-16")
-                except UnicodeDecodeError:
-                    testo = raw.decode("latin-1", errors="replace")
-
-            try:
-                eventi = parse_ics(testo)
+                eventi = parse_ics_bytes(raw)
             except Exception as e:
                 app.logger.exception("Errore parsing ICS: %s", e)
                 flash(f"Errore nell'analisi del file: {e}", "danger")

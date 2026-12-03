@@ -376,7 +376,8 @@ export async function getProfiliPage(options: ApiRequestOptions = {}): Promise<P
 }
 
 export async function saveProfiliPermissions(payload: SaveProfiliPayload): Promise<SaveProfiliResult> {
-  const response = await apiPostJson<SaveProfiliResult>('/api/v1/ui/profili', payload, emptySaveResult)
+  const { userId, ...override } = payload
+  const response = await apiPostJson<SaveProfiliResult>('/api/v1/ui/profili', { ...override, targetUserId: userId }, emptySaveResult)
   return normaliseSaveResult(response)
 }
 

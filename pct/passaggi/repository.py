@@ -160,8 +160,10 @@ class RegoleStudioRepository:
             self._evento(conn, "", "rifiutata", regola.autore_id,
                          {"regolaId": regola.regola_id, "descrizione": regola.descrizione(), "fascicoloId": regola.fascicolo_id, "motivo": motivo})
 
-    def aggiorna(self, regola_studio_id: str, *, autore_id: str, valore: str | None = None, motivo: str | None = None, attiva: bool | None = None) -> RegolaStudio:
+    def aggiorna(self, regola_studio_id: str, *, autore_id: str, valore: str | None = None, motivo: str | None = None, attiva: bool | None = None, revisione_attesa: str | None = None) -> RegolaStudio:
         regola = self.leggi(regola_studio_id)
+        if revisione_attesa is not None and regola.aggiornata_il != revisione_attesa:
+            raise RegoleStudioError("La regola è cambiata. Riapri la proposta.")
         modifiche: dict[str, Any] = {}
         if valore is not None and valore != regola.valore:
             if regola.azione != "modifica_valore" or not valore.strip():
@@ -173,14 +175,18 @@ class RegoleStudioRepository:
             modifiche["attiva"] = 1 if attiva else 0
         if not modifiche:
             return regola
-        modifiche["aggiornata_il"] = _adesso()
+        modifiche["aggiornata_il"] = datetime.now(timezone.utc).isoformat(timespec="microseconds")
         evento = "modificata"
         if "attiva" in modifiche and len(modifiche) == 2:
             evento = "riattivata" if modifiche["attiva"] else "disattivata"
         assegnazioni = ", ".join(f"{colonna} = ?" for colonna in modifiche)
         with self.connection() as conn:
-            conn.execute(f"UPDATE regole_studio SET {assegnazioni} WHERE tenant_id = ? AND id = ?",
-                         (*modifiche.values(), self.tenant_id, regola.id))
+            aggiornata = conn.execute(
+                f"UPDATE regole_studio SET {assegnazioni} WHERE tenant_id = ? AND id = ? AND aggiornata_il = ?",
+                (*modifiche.values(), self.tenant_id, regola.id, regola.aggiornata_il),
+            )
+            if aggiornata.rowcount != 1:
+                raise RegoleStudioError("La regola è cambiata. Riapri la proposta.")
             self._evento(conn, regola.id, evento, autore_id, {"prima": {k: getattr(regola, k) for k in ("valore", "motivo", "attiva")},
                                                                "dopo": {k: v for k, v in modifiche.items() if k != "aggiornata_il"}})
         return self.leggi(regola.id)

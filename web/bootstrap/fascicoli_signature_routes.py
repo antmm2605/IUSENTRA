@@ -489,12 +489,26 @@ def register_fascicoli_signature_routes(
             flash(messaggio, categoria)
             return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc))
 
+        from web.services.clienti_visibilita import cliente_visibile
+
+        if not utente or not utente.ha_permesso("fascicoli.scrivi"):
+            return _chiudi_risposta(False, "Accesso non consentito.", "danger", status=403)
         try:
             fascicolo_corrente = gestore_fascicoli.get(id_fasc)
+            if not fascicolo_corrente or (fascicolo_corrente.id_cliente and not cliente_visibile(fascicolo_corrente.id_cliente)):
+                return _chiudi_risposta(False, "Documento non trovato.", "danger", status=404)
             documento_corrente = next((doc for doc in getattr(fascicolo_corrente, "documenti", []) if doc.id == id_doc), None)
             if documento_corrente is None:
                 raise KeyError("Documento non trovato.")
             nome_corrente = str(getattr(documento_corrente, "nome", "") or "")
+            impronta = request.args.get("impronta", "").lower()
+            if "impronta" in request.args:
+                percorso = gestore_fascicoli.percorso_documento(id_fasc, id_doc)
+                sha256 = hashlib.sha256(decrypt_doc(Path(percorso).read_bytes())).hexdigest()
+                if impronta != sha256:
+                    return _chiudi_risposta(
+                        False, "Il documento è cambiato. Riapri la firma dal fascicolo.", "warning", status=409,
+                    )
             gia_firmato = document_has_real_digital_signature(documento_corrente, nome_corrente)
             conferma_rifirma = str(request.form.get("confirm_resign") or "").strip().lower() in {
                 "1",

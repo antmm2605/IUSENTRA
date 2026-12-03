@@ -140,7 +140,7 @@ def parse_attachment_payloads(payloads: list[dict[str, Any]] | None) -> tuple[li
     attachments: list[dict[str, Any]] = []
     errors: list[dict[str, str]] = []
 
-    for raw in list(payloads or [])[:MAX_ATTACHMENTS]:
+    for index, raw in enumerate(list(payloads or [])[:MAX_ATTACHMENTS]):
         name = str(raw.get("name") or "documento").strip() or "documento"
         mime_type = _guess_mime_type(name, str(raw.get("mime_type") or raw.get("type") or "").strip() or None)
         try:
@@ -156,6 +156,7 @@ def parse_attachment_payloads(payloads: list[dict[str, Any]] | None) -> tuple[li
             attachments.append(
                 {
                     "id": uuid.uuid4().hex,
+                    "upload_index": index,
                     "name": name,
                     "mime_type": mime_type,
                     "size_bytes": len(data),

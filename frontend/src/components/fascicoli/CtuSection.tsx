@@ -65,7 +65,23 @@ function CtuDeadlineCommand({ protocol, fascicoloId, incarico, disabled, onAggio
   </div>
 }
 
-export default function CtuSection({ fascicoloId, active = true }:{fascicoloId:string; active?:boolean}) {
+const incaricoVuoto = { ruoloStudio: 'PARTE', nomeCtu: '', dataNomina: '', termineBozza: '', termineOsservazioni: '', termineDeposito: '' }
+
+function incaricoLexDalFrammento(fascicoloId: string, proposta: string) {
+  const valori = new URLSearchParams(proposta)
+  const nomeCtu = valori.get('nomeCtu')?.trim()
+  if (valori.get('fascicolo') !== fascicoloId || !nomeCtu || Array.from(nomeCtu).length > 160) return null
+  const data = (campo: string) => {
+    const valore = valori.get(campo) || ''
+    return /^\d{4}-\d{2}-\d{2}$/.test(valore) ? valore : ''
+  }
+  return {
+    ...incaricoVuoto, nomeCtu, dataNomina: data('dataNomina'),
+    termineBozza: data('termineBozza'), termineOsservazioni: data('termineOsservazioni'), termineDeposito: data('termineDeposito'),
+  }
+}
+
+export default function CtuSection({ fascicoloId, active = true, propostaLex = '' }:{fascicoloId:string; active?:boolean; propostaLex?:string}) {
   const [incarichi, setIncarichi] = useState<CtuIncarico[]>([])
   const [loadError, setLoadError] = useState('')
   const [loading, setLoading] = useState(true)
@@ -74,17 +90,48 @@ export default function CtuSection({ fascicoloId, active = true }:{fascicoloId:s
   const readSequence = useRef(0)
   const readController = useRef<AbortController | null>(null)
   const [message, setMessage] = useState('')
-  const [formOpen, setFormOpen] = useState(false)
+  const destinazioneLex = new URLSearchParams(propostaLex)
+  const incaricoSelezionato = destinazioneLex.get('fascicolo') === fascicoloId ? destinazioneLex.get('incarico') : null
+  const propostaCtp = incaricoSelezionato && destinazioneLex.get('ctp') === '1' ? {
+    nome: (destinazioneLex.get('nome') || '').slice(0, 160),
+    parte: (destinazioneLex.get('parte') || '').slice(0, 160),
+    email: (destinazioneLex.get('email') || '').slice(0, 160),
+  } : undefined
+  const propostaOperazione = incaricoSelezionato && destinazioneLex.get('operazione') === '1' ? {
+    data: destinazioneLex.get('data') || '',
+    ora: destinazioneLex.get('ora') || '',
+    tipo: destinazioneLex.get('tipo') || 'sopralluogo',
+    luogo: (destinazioneLex.get('luogo') || '').slice(0, 160),
+    descrizione: (destinazioneLex.get('descrizione') || '').slice(0, 300),
+    ore: destinazioneLex.get('ore') || '',
+    minuti: destinazioneLex.get('minuti') || '',
+    presenza_giudice: destinazioneLex.get('presenza_giudice') === '1',
+  } : undefined
+  const importoProposto = destinazioneLex.get('importoLiquidato') || ''
+  const decretoProposto = destinazioneLex.get('dataComunicazioneDecreto') || ''
+  const propostaLiquidazione = incaricoSelezionato && /^\d{1,10},\d{2}$/.test(importoProposto) ? {
+    importoLiquidato: importoProposto,
+    ...(/^\d{4}-\d{2}-\d{2}$/.test(decretoProposto) ? { dataComunicazioneDecreto: decretoProposto } : {}),
+  } : undefined
+  const schedaLex = useRef<HTMLElement | null>(null)
+  useEffect(() => {
+    if (active && !loading && incaricoSelezionato) schedaLex.current?.scrollIntoView({ block: 'center' })
+  }, [active, loading, incaricoSelezionato])
+  const [bozzaLex] = useState(() => incaricoLexDalFrammento(fascicoloId, propostaLex))
+  const [formOpen, setFormOpen] = useState(Boolean(bozzaLex))
   const [busy, setBusy] = useState(false)
   const writeInFlight = useRef(false)
-  const [form, setForm] = useState({ ruoloStudio: 'PARTE', nomeCtu: '', dataNomina: '', termineBozza: '', termineOsservazioni: '', termineDeposito: '' })
+  const [form, setForm] = useState(bozzaLex || incaricoVuoto)
   const [ctuCalc, setCtuCalc] = useState({ decorrenza: '', giorniBozza: '', giorniOsservazioni: '', giorniDeposito: '' })
   const currentForm = useRef(form)
   const currentCalc = useRef(ctuCalc)
   currentForm.current = form
   currentCalc.current = ctuCalc
-  const [gestito, setGestito] = useState('')
-  const [openedDetails, setOpenedDetails] = useState<Set<string>>(() => new Set())
+  const apriGestioneLex = Boolean(incaricoSelezionato && (propostaCtp || destinazioneLex.get('gestione') === '1'))
+  const [gestito, setGestito] = useState(apriGestioneLex ? incaricoSelezionato || '' : '')
+  const [openedDetails, setOpenedDetails] = useState<Set<string>>(() =>
+    new Set(apriGestioneLex && incaricoSelezionato ? [incaricoSelezionato] : []),
+  )
   const [foregroundLoading, setForegroundLoading] = useState(true)
   const activeRef = useRef(active)
   activeRef.current = active
@@ -149,7 +196,7 @@ export default function CtuSection({ fascicoloId, active = true }:{fascicoloId:s
         // Un recupero può riguardare una bozza precedente: conserva il modulo corrente.
         if (creation && !recover && JSON.stringify(currentForm.current) === submittedForm && JSON.stringify(currentCalc.current) === submittedCalc) {
           setFormOpen(false)
-          setForm({ ruoloStudio: 'PARTE', nomeCtu: '', dataNomina: '', termineBozza: '', termineOsservazioni: '', termineDeposito: '' })
+          setForm(incaricoVuoto)
           setCtuCalc({ decorrenza: '', giorniBozza: '', giorniOsservazioni: '', giorniDeposito: '' })
         } else if (creation) setMessage('Registrazione confermata nell’elenco. Le modifiche successive della bozza sono conservate.')
         reload()
@@ -191,7 +238,7 @@ export default function CtuSection({ fascicoloId, active = true }:{fascicoloId:s
         <button type="button" disabled={busy || loading || Boolean(loadError)} onClick={() => void post('', {}, true, true)}>Recupera esito registrazione</button>
       </div> : null}
       {incarichi.map((incarico) => (
-        <article className="iu-fas-ctu__card" key={incarico.id}>
+        <article className="iu-fas-ctu__card" key={incarico.id} ref={incarico.id === incaricoSelezionato ? schedaLex : undefined}>
           <header>
             <strong>{incarico.nomeCtu || 'CTU da indicare'}</strong>
             <Badge tone="neutral">{incarico.statoLabel}</Badge>
@@ -207,6 +254,7 @@ export default function CtuSection({ fascicoloId, active = true }:{fascicoloId:s
             <p className="iu-fas-ctu__ctp">CTP: {incarico.consulentiParte.map((c) => `${c.nome} (${c.parte || 'parte'})`).join(', ')}</p>
           ) : null}
           <footer>
+            {incarico.id === incaricoSelezionato && !apriGestioneLex ? <p>Verifica i termini di questo incarico prima di proporre le scadenze.</p> : null}
             <CtuDeadlineCommand protocol={writeProtocol} fascicoloId={fascicoloId} incarico={incarico}
               disabled={busy || loading || Boolean(loadError)} onAggiornato={reload}/>
             <button type="button" aria-expanded={gestito === incarico.id} onClick={() => {
@@ -217,7 +265,10 @@ export default function CtuSection({ fascicoloId, active = true }:{fascicoloId:s
           {openedDetails.has(incarico.id) ? (
             <div hidden={gestito !== incarico.id}>
               <Suspense fallback={<p className="iu-fas-ctu__msg">Caricamento…</p>}>
-                <CtuIncaricoDettaglio incarico={incarico} fascicoloId={fascicoloId} writeProtocol={writeProtocol} onAggiornato={reload}/>
+                <CtuIncaricoDettaglio incarico={incarico} fascicoloId={fascicoloId} writeProtocol={writeProtocol} onAggiornato={reload} propostaCtp={incarico.id === incaricoSelezionato ? propostaCtp : undefined}
+                  propostaOperazione={incarico.id === incaricoSelezionato ? propostaOperazione : undefined}
+                  propostaLiquidazione={incarico.id === incaricoSelezionato ? propostaLiquidazione : undefined}
+                  apriCompenso={incarico.id === incaricoSelezionato && destinazioneLex.get('compenso') === '1'}/>
               </Suspense>
             </div>
           ) : null}

@@ -297,3 +297,107 @@ def test_dashboard_telematico_resta_disponibile_se_backfill_fallisce(tmp_path: P
     assert api_response.status_code == 200
     assert payload["contracts"]["route_owner"] == "react_shell"
     assert any(notice["title"] == "Allineamento parziale" for notice in payload["notices"])
+
+
+def test_lex_guida_firma_digitale_usa_i_passaggi_del_gestionale(monkeypatch):
+    from flask import Flask, g
+
+    from lex.http_configurazione_firma import configurazione_firma_http_payload
+    from web.services import react_telematico_bridge
+
+    monkeypatch.setattr(react_telematico_bridge, "_local_signer_release_payload",
+                        lambda: {"latestVersion": "1.2.3"})
+    with Flask(__name__).test_request_context():
+        domanda = "Mostra la guida alla firma digitale"
+        assert "Accedi allo studio" in configurazione_firma_http_payload(domanda)["answer"]
+        g.utente_corrente = object()
+        esito = configurazione_firma_http_payload(domanda)
+    guida, *passaggi = esito["lex_unified_chat"]["renderer_blocks"]
+    assert guida["title"] == "Guida firma digitale"
+    assert guida["fields"][0]["value"] == "1.2.3"
+    assert {blocco["title"] for blocco in passaggi} >= {"Certificato e token", "Verifica Local Signer"}
+    assert {
+        azione["href"] for blocco in passaggi for azione in blocco.get("actions", [])
+    } >= {f"/polisWeb/local-signer/setup/{sistema}" for sistema in ("windows", "macos", "linux")}
+
+
+def test_lex_checklist_seleziona_il_canale_dal_nome_del_rito():
+    from types import SimpleNamespace
+    from flask import Flask, g
+
+    from lex.http_checklist_deposito import checklist_deposito_http_payload
+
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "telematico.leggi")
+        generale = checklist_deposito_http_payload("Mostra i controlli prima del deposito")
+        azioni = generale["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        assert len(azioni) == 4
+        for istruzione in azioni:
+            assert checklist_deposito_http_payload(istruzione["prompt"])["answer"].endswith(
+                f" · {istruzione['prompt'].split()[-1]}."
+            )
+        amministrativo = checklist_deposito_http_payload("Mostrami i controlli prima del deposito per il TAR.")
+        titoli = [blocco["title"] for blocco in amministrativo["lex_unified_chat"]["renderer_blocks"]]
+        assert "Formweb e Portale Avvocato" in titoli
+        tributario = checklist_deposito_http_payload("Consulta la checklist di deposito per il tributario")
+        assert "Passaggi tributari" in [blocco["title"] for blocco in tributario["lex_unified_chat"]["renderer_blocks"]]
+
+
+def test_lex_moduli_pat_filtra_il_catalogo_nativo():
+    from types import SimpleNamespace
+    from flask import Flask, g
+
+    from lex.http_panoramica_pat_ptt import panoramica_pat_ptt_http_payload
+    from pct.pat_moduli import PAT_MODULES
+
+    modulo = PAT_MODULES[0]
+    with Flask(__name__).test_request_context():
+        richiesta = f"Mostra i moduli compilabili PAT cerca {modulo.id}"
+        assert "non consente" in panoramica_pat_ptt_http_payload(richiesta)["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "telematico.leggi")
+        risultato = panoramica_pat_ptt_http_payload(richiesta)["lex_unified_chat"]["renderer_blocks"]
+        scheda, collegamento = risultato
+        assert scheda["title"] == modulo.title
+        assert scheda["actions"][0]["href"] == modulo.url
+        assert collegamento["items"][0]["href"] == "/pat#moduli-pat"
+        assert "Nessun modulo" in panoramica_pat_ptt_http_payload("Mostra i moduli PAT cerca inesistente999")["answer"]
+
+
+def test_lex_catalogo_formweb_legge_sedi_codici_e_pagine():
+    from types import SimpleNamespace
+    from flask import Flask, g
+
+    from lex.http_panoramica_pat_ptt import panoramica_pat_ptt_http_payload
+    from pct.pat_formweb.catalogo import catalogo
+
+    with Flask(__name__).test_request_context():
+        richiesta = "Mostra il catalogo Formweb sedi cerca latina"
+        assert "non consente" in panoramica_pat_ptt_http_payload(richiesta)["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "telematico.leggi")
+        [sede] = panoramica_pat_ptt_http_payload(richiesta)["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Codice", "value": "tar_lt"} in sede["fields"]
+        prima = panoramica_pat_ptt_http_payload("Mostra il catalogo Formweb sedi")
+        *righe, azioni = prima["lex_unified_chat"]["renderer_blocks"]
+        seconda = panoramica_pat_ptt_http_payload(azioni["items"][0]["prompt"])
+        assert righe[0]["title"] == catalogo()["sedi"][0]["descrizione"]
+        assert seconda["lex_unified_chat"]["renderer_blocks"][0]["title"] == catalogo()["sedi"][8]["descrizione"]
+        tributi = panoramica_pat_ptt_http_payload("Mostra il catalogo Formweb codici tributo cerca GA01")
+        assert {"label": "Codice", "value": "GA01"} in tributi["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+
+
+def test_lex_catalogo_sigit_mostra_le_corti_e_le_voci_tributarie():
+    from types import SimpleNamespace
+    from flask import Flask, g
+
+    from lex.http_panoramica_pat_ptt import panoramica_pat_ptt_http_payload
+    from pct.ptt_sigit.catalogo import sede
+
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "telematico.leggi")
+        risultato = panoramica_pat_ptt_http_payload("Mostra il catalogo SIGIT corti cerca PBA")
+        corte, = risultato["lex_unified_chat"]["renderer_blocks"]
+        assert corte["title"] == sede("PBA")["nome"]
+        assert {"label": "Codice", "value": "PBA"} in corte["fields"]
+        assert corte["actions"][0]["href"] == sede("PBA")["fonte"]
+        allegati = panoramica_pat_ptt_http_payload("Mostra il catalogo PTT allegati cerca atto impugnato")
+        assert any(riga.get("title") == "ATTO IMPUGNATO" for riga in allegati["lex_unified_chat"]["renderer_blocks"])

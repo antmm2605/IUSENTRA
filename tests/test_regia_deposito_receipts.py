@@ -50,6 +50,15 @@ def test_ricevute_intermedie_non_acquisiscono_e_finale_si(tmp_path):
     assert final["session"].status == "ACQUISITO"
     assert repo.list_receipts(session.id)[0].original_hash_sha256
     assert repo.list_timeline(session.id)
+    tarda = import_receipt(
+        repo,
+        deposito_id=session.id,
+        fascicolo_id=fascicolo.id,
+        channel=profile.channel,
+        payload={"receipt_type": "CONSEGNA_PEC", "status": "ok"},
+    )
+    assert tarda["session"].status == "ACQUISITO"
+    assert tarda["session"].final_receipt_id == final["receipt"].id
 
 
 def test_esito_negativo_porta_da_correggere(tmp_path):
@@ -60,7 +69,7 @@ def test_esito_negativo_porta_da_correggere(tmp_path):
         deposito_id=session.id,
         fascicolo_id=fascicolo.id,
         channel=profile.channel,
-        payload={"receipt_type": "ESITO_CANCELLERIA", "status": "rifiutato", "positive": False},
+        payload={"receipt_type": "ESITO_CANCELLERIA", "status": "non accettato"},
     )
     assert result["session"].status == "RIFIUTATO_CANCELLERIA"
     assert repo.latest_state(fascicolo.id) == "DA_CORREGGERE"

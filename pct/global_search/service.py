@@ -35,6 +35,7 @@ class GlobalSearchService:
         entity_types: list[str] | None = None,
         limit: int = 20,
         user: Any = None,
+        fascicolo_id: str = "",
     ) -> dict[str, Any]:
         started = perf_counter()
         tenant_id = str(context.get("tenant_id") or "default")
@@ -43,7 +44,7 @@ class GlobalSearchService:
             query=query,
             entity_types=entity_types,
             limit=limit,
-            user=user,
+            user=user, fascicolo_id=fascicolo_id,
         )
         took_ms = (perf_counter() - started) * 1000
         return {

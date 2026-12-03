@@ -17,6 +17,7 @@ from pct.studio_site import clean_text
 from web.services.studio_site_runtime import (
     ALLOWED_SITE_IMAGE_EXTENSIONS,
     site_assets_dir,
+    studio_site_assets_root,
     studio_site_repository,
 )
 
@@ -133,15 +134,27 @@ def create_generated_svg_asset(
     )
 
 
+def builder_asset_file(site: dict[str, Any], asset: dict[str, Any]) -> Path | None:
+    filename = asset.get("filename") or ""
+    slug = site.get("public_slug") or ""
+    if not slug or Path(slug).name != slug or not filename or Path(filename).name != filename:
+        return None
+    root = studio_site_assets_root()
+    directory = (root / slug).resolve()
+    target = (directory / filename).resolve()
+    if directory != root / slug or target != directory / filename:
+        return None
+    return target
+
+
 def delete_builder_asset(site: dict[str, Any], asset_id: int) -> None:
     repo = studio_site_repository()
     asset = repo.get_asset(int(site["id"]), int(asset_id))
     if asset is None:
         raise ValueError("Immagine non trovata.")
-    filename = clean_text(asset.get("filename"))
-    if filename:
-        target_dir = site_assets_dir(str(site.get("public_slug") or ""))
-        target_path = (target_dir / Path(filename).name).resolve()
-        if target_dir in target_path.parents or target_path.parent == target_dir:
-            target_path.unlink(missing_ok=True)
+    if asset.get("filename"):
+        target = builder_asset_file(site, asset)
+        if target is None:
+            raise ValueError("Il percorso dell’immagine non è valido per questo sito.")
+        target.unlink(missing_ok=True)
     repo.delete_asset(int(site["id"]), int(asset_id))

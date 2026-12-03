@@ -1226,16 +1226,31 @@ class GestioneScadenziario:
         self._salva()
         return scadenza
 
+    @staticmethod
+    def _registra_completamento(scadenza: Scadenza, completata_il: str, note: str) -> None:
+        scadenza.stato = StatoTermine.COMPLETATO
+        scadenza.completata_il = completata_il
+        if note:
+            scadenza.note = (scadenza.note + "\n" + note).strip()
+
     def completa(self, id_sc: str, note: str = "") -> Scadenza:
         scadenza = self._get_or_raise(id_sc)
         if scadenza.stato == StatoTermine.ANNULLATO:
             raise ValueError("Una scadenza annullata resta nello storico e non può essere completata.")
-        scadenza.stato = StatoTermine.COMPLETATO
-        scadenza.completata_il = _adesso_roma().isoformat(timespec="seconds")
-        if note:
-            scadenza.note = (scadenza.note + "\n" + note).strip()
+        self._registra_completamento(scadenza, _adesso_roma().isoformat(timespec="seconds"), note)
         self._salva()
         return scadenza
+
+    def completa_selezionate(self, ids: list[str], note: str = "") -> None:
+        """Registra tutta la selezione con una sola scrittura del repository."""
+        selezione = [self._get_or_raise(id_sc) for id_sc in dict.fromkeys(ids)]
+        if any(s.stato not in {StatoTermine.APERTO, StatoTermine.SCADUTO} for s in selezione):
+            raise ValueError("La selezione contiene una scadenza già chiusa o da approvare.")
+        completata_il = _adesso_roma().isoformat(timespec="seconds")
+        for scadenza in selezione:
+            self._registra_completamento(scadenza, completata_il, note)
+        if selezione:
+            self._salva()
 
     def bozze(self) -> List["Scadenza"]:
         """Proposte in attesa di conferma professionale, dalla piu' vicina."""

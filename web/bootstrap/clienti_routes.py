@@ -12,6 +12,7 @@ from pct.clienti import RiferimentoProcedimento, StatoCliente, TipoCliente, Tipo
 from pct.condivisione import RuoloCondivisione
 from web.blueprints.react_shell import render_react_shell_response
 from web.services.app_v2_routing import is_safe_internal_path
+from web.services.clienti_anagrafica import crea_cliente_da_campi
 from web.services.clienti_eliminazione import (
     MESSAGGIO_CLIENTE_CON_FASCICOLI,
     MESSAGGIO_VERIFICA_NON_RIUSCITA,
@@ -154,47 +155,7 @@ def register_clienti_routes(
                 next_url = ""
             tipo = TipoCliente(form["tipo"])
             try:
-                cliente = gc.nuovo(
-                    tipo=tipo,
-                    verifica_controllo=True,
-                    nome=form.get("nome", ""),
-                    cognome=form.get("cognome", ""),
-                    ragione_sociale=form.get("ragione_sociale", ""),
-                    codice_fiscale=form.get("codice_fiscale", "").upper(),
-                    partita_iva=form.get("partita_iva", ""),
-                    forma_giuridica=form.get("forma_giuridica", ""),
-                    data_nascita=form.get("data_nascita", ""),
-                    luogo_nascita=form.get("luogo_nascita", ""),
-                    provincia_nascita=form.get("provincia_nascita", ""),
-                    sesso=form.get("sesso", ""),
-                    nazionalita=form.get("nazionalita", "Italiana"),
-                    rappresentante_legale=form.get("rappresentante_legale", ""),
-                    cf_rappresentante=form.get("cf_rappresentante", "").upper(),
-                    avvocato_referente=form.get("avvocato_referente", ""),
-                    provenienza=form.get("provenienza", ""),
-                    note=form.get("note", ""),
-                )
-                _salva_indirizzo(gc, cliente.id, "residenza", form)
-                _salva_indirizzo(gc, cliente.id, "domicilio", form, prefix="dom_")
-                _salva_indirizzo(gc, cliente.id, "sede_legale", form, prefix="sl_")
-                gc.aggiorna_recapiti(
-                    cliente.id,
-                    telefono=form.get("telefono", ""),
-                    cellulare=form.get("cellulare", ""),
-                    email=form.get("email", ""),
-                    pec=form.get("pec", ""),
-                    fax=form.get("fax", ""),
-                    sito_web=form.get("sito_web", ""),
-                )
-                if any(form.get(key, "") for key in ("doc_numero", "doc_rilasciato_da", "doc_data_rilascio", "doc_data_scadenza")):
-                    gc.aggiorna_documento(
-                        cliente.id,
-                        tipo=TipoDocumentoCliente(form.get("doc_tipo", TipoDocumentoCliente.CARTA_IDENTITA.value)),
-                        numero=form.get("doc_numero", ""),
-                        rilasciato_da=form.get("doc_rilasciato_da", ""),
-                        data_rilascio=form.get("doc_data_rilascio", ""),
-                        data_scadenza=form.get("doc_data_scadenza", ""),
-                    )
+                cliente = crea_cliente_da_campi(gc, tipo, form)
                 flash(f"Cliente '{cliente.nome_completo}' aggiunto.", "success")
                 sync_pubblica("crea", "clienti", cliente.id)
                 if next_url:

@@ -73,9 +73,12 @@ def build_telematico_control_tower(
     get_telematico,
     get_fascicoli,
     limit: int = 24,
+    fascicoli=None,
 ) -> dict[str, Any]:
     repo = get_telematico()
-    fascicoli_index = {fasc.id: fasc for fasc in get_fascicoli().tutti()}
+    if fascicoli is None:
+        fascicoli = get_fascicoli().tutti()
+    fascicoli_index = {fasc.id: fasc for fasc in fascicoli}
     practice_ids = {str(practice_id) for practice_id in fascicoli_index if str(practice_id)}
     stats = repo.case_stats(practice_ids=practice_ids)
     recent_cases = [

@@ -6,6 +6,7 @@ def select_mailbox_ids(db_path, query, *, ordinary=False, tenant_id='default'):
     return build_react_email_payload(
         db_path=db_path, include_telematic=not ordinary, tenant_id=tenant_id,
         folder=query.get('cartella', 'INBOX'), query=query.get('q', '').strip(),
+        oggetto=query.get('oggetto', '').strip(), mittente=query.get('mittente', '').strip(),
         stato=query.get('stato', '').strip().upper(),
         solo_pst=not ordinary and query.get('pst') == '1',
         con_allegati=query.get('con_allegati') == '1',

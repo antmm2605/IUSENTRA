@@ -13,6 +13,8 @@ import uuid
 from datetime import datetime
 from typing import Any, Iterable
 
+from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+
 from . import stati
 
 _MUTABILI_DEPOSITO = frozenset({
@@ -145,7 +147,8 @@ class ArchivioPenale:
         self.conn.commit()
         return self.deposito(caso_id, identificativo)
 
-    def aggiorna_deposito(self, caso_id: str, deposito_id: str, **campi: Any) -> dict[str, Any]:
+    def aggiorna_deposito(self, caso_id: str, deposito_id: str, *, attesi: dict[str, Any] | None = None,
+                          **campi: Any) -> dict[str, Any]:
         prima = self.deposito(caso_id, deposito_id)
         dati = {k: v for k, v in campi.items() if k in _MUTABILI_DEPOSITO}
         for chiave in _JSON:
@@ -155,8 +158,16 @@ class ArchivioPenale:
             return prima
         dati["updated_at"] = _adesso()
         assegnazioni = ", ".join(f"{k} = ?" for k in dati)
-        self.conn.execute(f"UPDATE criminal_deposits SET {assegnazioni} WHERE id = ? AND criminal_case_id = ?",
-                          (*dati.values(), deposito_id, caso_id))
+        condizioni = "id = ? AND criminal_case_id = ?"
+        parametri = [*dati.values(), deposito_id, caso_id]
+        if attesi is not None:
+            colonne = [k for k in attesi if k in _MUTABILI_DEPOSITO or k == "updated_at"]
+            condizioni += "".join(f" AND {k} IS ?" for k in colonne)
+            parametri.extend(attesi[k] for k in colonne)
+        modifica = self.conn.execute(f"UPDATE criminal_deposits SET {assegnazioni} WHERE {condizioni}", parametri)
+        if attesi is not None and modifica.rowcount != 1:
+            self.conn.rollback()
+            raise ClassificazioneDepositoAggiornata("Il deposito PDP è cambiato. Riapri la proposta.")
         nuovo = campi.get("status")
         if nuovo and nuovo != prima.get("status"):
             self._evento_stato(caso_id, prima, str(nuovo))

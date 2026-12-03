@@ -57,15 +57,18 @@ class TrackingPassivoSQL:
         rows = self.database.fetchall_readonly("SELECT * FROM time_tracking_proposals WHERE id=?", (key,))
         return decode(rows[0]) if rows else None
 
-    def bozze(self, *, utente_id="", limit=50):
+    def bozze(self, *, utente_id="", fascicolo_id="", limit=50, offset=0):
         size = max(1, min(int(limit), 500))
         sql = "SELECT * FROM time_tracking_proposals WHERE stato='BOZZA'"
         params = []
         if utente_id:
             sql += " AND utente_id=?"
             params.append(utente_id)
+        if fascicolo_id:
+            sql += " AND fascicolo_id=?"
+            params.append(fascicolo_id)
         return [decode(row) for row in self.database.fetchall_readonly(
-            sql + " ORDER BY inizio DESC,id LIMIT ?", (*params, size))]
+            sql + " ORDER BY inizio DESC,id LIMIT ? OFFSET ?", (*params, size, max(0, int(offset))))]
 
     def insert(self, proposals):
         added = {}

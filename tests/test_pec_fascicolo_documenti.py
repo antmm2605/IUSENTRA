@@ -199,7 +199,7 @@ def test_daticert_involucro_e_ricevute_di_deposito_restano_fuori_con_il_motivo()
     assert genere_messaggio("POSTA CERTIFICATA: Notificazione ai sensi della legge n. 53 del 1994", [], "") == NOTIFICA
 
 
-def _notifica_con_rdac(tmp_path: Path):
+def _notifica_con_rdac(tmp_path: Path, *, sent: bool = True):
     """Presidio notifiche dello studio con l'invio registrato e la RdAC completa (con postacert.eml) in arrivo."""
     from pct.pec_notification_presidio import NotificationPresidioRepository, NotificationPresidioService, NotificationReceiptEnvelope, PecNotificationReconciler, ReceiptKind
 
@@ -213,9 +213,10 @@ def _notifica_con_rdac(tmp_path: Path):
         "documents": [{"content_sha256": "b" * 64, "original_filename": "atto.pdf"}], "recipients": [destinatario],
     })["id"])
     inviato = "<notifica-inviata@example.test>"
-    PecNotificationReconciler(presidi).process(NotificationReceiptEnvelope(
-        kind=ReceiptKind.SENT, message_id=inviato, presidio_id=presidio_id, recipient_address=destinatario["pec_address"],
-        recipient_name=destinatario["name"], recipient_fiscal_id=destinatario["fiscal_id"], occurred_at="2026-10-30T10:30:00+01:00"))
+    if sent:
+        PecNotificationReconciler(presidi).process(NotificationReceiptEnvelope(
+            kind=ReceiptKind.SENT, message_id=inviato, presidio_id=presidio_id, recipient_address=destinatario["pec_address"],
+            recipient_name=destinatario["name"], recipient_fiscal_id=destinatario["fiscal_id"], occurred_at="2026-10-30T10:30:00+01:00"))
     originale = EmailMessage()
     originale["Subject"] = "Notificazione ai sensi della legge n. 53 del 1994 [Notifica_ID:ProvaRdac]"
     originale["Message-ID"] = inviato
@@ -233,6 +234,43 @@ def _notifica_con_rdac(tmp_path: Path):
                          "<destinatario>controparte@pec.example.test</destinatario></postacert>"), subtype="xml", filename="daticert.xml")
     rdac.add_attachment(originale.as_bytes(policy=policy.SMTP), maintype="message", subtype="rfc822", filename="postacert.eml")
     return repo, fascicolo, presidi, presidio_id, rdac.as_bytes(policy=policy.SMTP)
+
+
+def test_riesame_automatico_archivia_rdac_acquisita_prima_dell_invio(tmp_path, monkeypatch):
+    from pct.pec_notification_presidio import NotificationPresidioWorkQueue, NotificationReceiptEnvelope, PecNotificationReconciler, ReceiptKind
+    from web.services import daily_plan_runtime
+    from web.services.pec_pipeline_runtime import run_workers_for_paths
+
+    updated = {}
+    monkeypatch.setattr(daily_plan_runtime, "mark_dirty_for_paths",
+                        lambda *_args, **kwargs: updated.update({kwargs["entity_type"]: kwargs["entity_ids"]}))
+
+    repo, fascicolo, presidi, presidio_id, mime = _notifica_con_rdac(tmp_path, sent=False)
+    message_id = _ingesta(repo, mime, "INBOX:UID:32")
+    result = repo.reconcile_legal_notification_receipt(message_id)
+    assert result["ok"] and not result["matched"]
+    assert not _documenti(tmp_path, fascicolo.id)
+    PecNotificationReconciler(presidi).process(NotificationReceiptEnvelope(
+        kind=ReceiptKind.SENT, message_id="<notifica-inviata@example.test>", presidio_id=presidio_id,
+        recipient_address="controparte@pec.example.test", occurred_at="2026-10-30T10:30:00+01:00",
+    ))
+    queue = NotificationPresidioWorkQueue(presidi)
+    job, _ = queue.enqueue("reconcile_unmatched", {"presidio_id": presidio_id}, idempotency_key="riesame-rdac")
+    paths = {
+        "PEC_AUDIT_DB": str(repo.db_path), "FASCICOLI_DB": str(repo.fascicoli_db_path),
+        "FASCICOLI_DOCS": str(repo.fascicoli_docs_path),
+    }
+    run_workers_for_paths(paths, tenant_label=repo.tenant_id, limit=1)
+    assert queue.get(job["id"])["status"] == "completed"
+    assert updated == {"fascicolo": {fascicolo.id}, "pec_message": {message_id}}
+    [eml] = _documenti(tmp_path, fascicolo.id)
+    assert eml.nome.endswith(".eml") and eml.hash_contenuto_sha256
+    with presidi.connection() as conn:
+        linked = conn.execute(
+            "SELECT fascicolo_document_id FROM pec_legal_notification_documents WHERE presidio_id=? AND document_role='rdac'",
+            (presidio_id,),
+        ).fetchone()
+    assert linked["fascicolo_document_id"] == eml.id
 
 
 def test_rdac_completa_eml_nel_fascicolo_e_prova_visibile_al_presidio(tmp_path):
@@ -442,7 +480,7 @@ def test_recupero_con_errori_parziali_non_e_fallito_ma_tutti_in_errore_si(monkey
     assert report["ok"] is True and report["totals"]["errori"] == 4
     assert "73 PEC elaborate, 38 documenti e 52 .eml salvati, 4 errori" in report["message"]
     ora = datetime(2026, 11, 4, 3, 0)
-    monkeypatch.setattr(catena, "esegui_in_catena", lambda f, a, k: report)
+    monkeypatch.setattr(catena, "esegui_in_catena", lambda f, a, k, *, attesa_massima: report)
     stato, messaggio = catena._esegui_lavoro(SimpleNamespace(func=None, args=[], kwargs={}), catena.Passo("x"), ora, lambda: ora)
     assert stato == "rinviato" and "4 errori" in messaggio
 

@@ -2,12 +2,13 @@
 
 from __future__ import annotations
 
-import json
+import re
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any
 
 from flask import current_app, g
+from pct.registro_notifiche_whatsapp import aggiungi_al_registro_whatsapp, leggi_registro_whatsapp
 from web.services.tenant_api_auth import api_key_valid_for_request
 
 
@@ -32,27 +33,17 @@ def _studio_nome() -> str:
 
 
 def _log_path() -> Path:
-    raw = _text(current_app.config.get("NOTIFICHE_LOG"), "./notifiche/log.json")
-    return Path(raw)
+    from web.services.tenant_paths import tenant_data_path
+
+    return Path(tenant_data_path("NOTIFICHE_LOG", "./notifiche/log.json", require_tenant=True))
 
 
 def _leggi_log() -> list[dict[str, Any]]:
-    path = _log_path()
-    if not path.exists():
-        return []
-    try:
-        data = json.loads(path.read_text(encoding="utf-8"))
-        return data if isinstance(data, list) else []
-    except Exception:
-        return []
+    return leggi_registro_whatsapp(_log_path())
 
 
 def _scrivi_log(entry: dict[str, Any]) -> None:
-    path = _log_path()
-    path.parent.mkdir(parents=True, exist_ok=True)
-    rows = _leggi_log()
-    rows.insert(0, entry)
-    path.write_text(json.dumps(rows[:200], ensure_ascii=False, indent=2), encoding="utf-8")
+    aggiungi_al_registro_whatsapp(_log_path(), [entry])
 
 
 def _format_dt(value: Any) -> str:
@@ -101,6 +92,8 @@ def _cliente_payload(cliente: Any) -> dict[str, str]:
 
 
 def _domani_payload(clienti_by_id: dict[str, Any]) -> list[dict[str, Any]]:
+    from pct.notifiche_wa import appuntamento_da_ricordare
+
     domani = date.today() + timedelta(days=1)
     rows: list[dict[str, Any]] = []
     try:
@@ -109,12 +102,9 @@ def _domani_payload(clienti_by_id: dict[str, Any]) -> list[dict[str, Any]]:
         current_app.logger.warning("Agenda notifiche React non disponibile: %s", exc)
         return rows
     for item in appointments:
-        try:
-            data_ora = item.data_ora_dt
-        except Exception:
+        if not appuntamento_da_ricordare(item, domani):
             continue
-        if data_ora.date() != domani:
-            continue
+        data_ora = item.data_ora_dt
         cliente = clienti_by_id.get(_text(getattr(item, "id_cliente", "")))
         numero = _text(getattr(getattr(cliente, "recapiti", None), "cellulare", "")) if cliente else ""
         rows.append(
@@ -132,22 +122,46 @@ def _domani_payload(clienti_by_id: dict[str, Any]) -> list[dict[str, Any]]:
     return rows
 
 
-def _registro_payload() -> list[dict[str, Any]]:
+def _chiave_numero_registro(numero: Any) -> str:
+    cifre = re.sub(r"[+().\s-]", "", _text(numero))
+    if not re.fullmatch(r"[0-9]+", cifre):
+        return ""
+    return cifre.removeprefix("00")
+
+
+def pagina_registro_notifiche(pagina: int = 1, *, cliente: str = "", numero: str = "") -> dict[str, Any]:
+    voci = [(indice, riga) for indice, riga in enumerate(_leggi_log()) if isinstance(riga, dict)]
+    if cliente:
+        from pct.template_atti_lex_service import normalize_text
+
+        nome = normalize_text(cliente)
+        voci = [(indice, riga) for indice, riga in voci
+                if nome and f" {nome} " in f" {normalize_text(riga.get('cliente'))} "]
+    if numero:
+        telefono = _chiave_numero_registro(numero)
+        voci = [(indice, riga) for indice, riga in voci
+                if telefono and _chiave_numero_registro(riga.get("numero")) == telefono]
+    dimensione = 30
+    totale = len(voci)
+    pagine = max(1, (totale + dimensione - 1) // dimensione)
+    pagina = min(max(pagina, 1), pagine)
+    inizio = (pagina - 1) * dimensione
     rows = []
-    for index, row in enumerate(_leggi_log()[:30]):
+    for index, row in voci[inizio:inizio + dimensione]:
         esito = row.get("esito") if isinstance(row.get("esito"), dict) else {}
         ok = esito.get("ok") if isinstance(esito, dict) else None
         rows.append(
             {
                 "id": f"notifica-{index}",
                 "quando": _format_dt(row.get("ts")),
+                "origine": "Pianificazione automatica" if row.get("origine") == "scheduler" else "",
                 "tipo": _text(row.get("tipo")),
                 "cliente": _text(row.get("cliente")),
                 "numero": _text(row.get("numero")),
                 "stato": "inviata" if ok is True else "link pronto" if ok is None else "da verificare",
             }
         )
-    return rows
+    return {"righe": rows, "totale": totale, "pagina": pagina, "pagine": pagine}
 
 
 def _avvisi_operativi_payload() -> tuple[list[dict[str, Any]], dict[str, Any]]:
@@ -163,7 +177,7 @@ def _avvisi_operativi_payload() -> tuple[list[dict[str, Any]], dict[str, Any]]:
         if not user_id:
             return [], {"totale": 0, "non_letti": 0, "dispositivi_attivi": 0, "push_abilitato": False}
         service = build_notification_service()
-        records = service.repository.list_notifications(tenant_id, user_id, limit=30)
+        prima_pagina = service.repository.notification_page(tenant_id, user_id)
         subscriptions = service.repository.list_active_subscriptions(tenant_id, user_id)
         preferences = service.preferences(tenant_id, user_id)
         rows = [
@@ -177,11 +191,11 @@ def _avvisi_operativi_payload() -> tuple[list[dict[str, Any]], dict[str, Any]]:
                 "quando": _format_dt(record.created_at),
                 "letto": bool(record.read_at),
             }
-            for record in records
+            for record in prima_pagina["records"]
         ]
         return rows, {
-            "totale": len(rows),
-            "non_letti": sum(1 for row in rows if not row["letto"]),
+            "totale": prima_pagina["totalCount"],
+            "non_letti": prima_pagina["unreadCount"],
             "dispositivi_attivi": len(subscriptions),
             "push_abilitato": bool(preferences.push_enabled),
         }
@@ -206,7 +220,7 @@ def build_notifiche_payload(studio_cfg: Any | None = None) -> dict[str, Any]:
     clienti_con_numero = [_cliente_payload(cliente) for cliente in clienti if _cliente_payload(cliente)["numero"]]
     clienti_by_id = {_text(getattr(cliente, "id", "")): cliente for cliente in clienti}
     appuntamenti = _domani_payload(clienti_by_id)
-    registro = _registro_payload()
+    registro = pagina_registro_notifiche()
     avvisi_operativi, avvisi_summary = _avvisi_operativi_payload()
     automatico = bool(config.ha_twilio or config.ha_callmebot)
     return {
@@ -222,8 +236,8 @@ def build_notifiche_payload(studio_cfg: Any | None = None) -> dict[str, Any]:
         "clienti_con_numero": len(clienti_con_numero),
         "appuntamenti_domani": appuntamenti,
         "appuntamenti_inviabili": sum(1 for item in appuntamenti if item.get("inviabile")),
-        "registro": registro,
-        "registro_totale": len(_leggi_log()),
+        "registro": registro["righe"],
+        "registro_totale": registro["totale"],
         "avvisi_operativi": avvisi_operativi,
         "avvisi_operativi_totale": avvisi_summary.get("totale", 0),
         "avvisi_operativi_non_letti": avvisi_summary.get("non_letti", 0),
@@ -303,17 +317,17 @@ def send_notifica(payload: dict[str, Any]) -> dict[str, Any]:
     return {"ok": ok is not False, "message": message, "link": esito.get("wa_link", ""), "payload": build_notifiche_payload()}
 
 
-def send_promemoria_domani() -> dict[str, Any]:
+def send_promemoria_domani(*, piano: list[dict] | None = None, config=None) -> dict[str, Any]:
     if not (_can("messaggi.scrivi") or _can("admin.configura")):
         return {"ok": False, "message": "Permesso richiesto per inviare promemoria."}
-    from pct.notifiche_wa import promemoria_appuntamenti_di_domani
+    from pct.notifiche_wa import invia_promemoria_pianificati, promemoria_appuntamenti_di_domani
 
-    risultati = promemoria_appuntamenti_di_domani(
-        agenda=_agenda(),
-        get_cliente_fn=_clienti().get,
-        config=_config_wa(),
-        studio_nome=_studio_nome(),
-    )
+    if piano is None:
+        risultati = promemoria_appuntamenti_di_domani(
+            agenda=_agenda(), get_cliente_fn=_clienti().get, config=_config_wa(), studio_nome=_studio_nome(),
+        )
+    else:
+        risultati = invia_promemoria_pianificati(piano, config)
     for item in risultati:
         _scrivi_log(
             {

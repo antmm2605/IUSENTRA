@@ -207,30 +207,50 @@ def _filter_entries(entries: list[Any], filters: dict[str, str]) -> list[Any]:
     return filtered
 
 
-def _tracking_proposals_payload(
+def tracking_proposals_payload(
     timesheet: Any,
     fascicoli_by_id: dict[str, Any],
     fascicoli_manager: Any,
     current_user: Any = None,
+    *,
+    proposta_id: str = "",
+    filtro_fascicolo: str = "",
+    tutte: bool = False,
 ) -> list[dict[str, Any]]:
-    """Coda delle proposte del time tracking passivo (bozze da confermare)."""
+    """Coda delle proposte del time tracking passivo nel perimetro del profilo."""
 
     from pathlib import Path
     from pct.time_tracking_passivo import GestioneTrackingPassivo
+    from web.services.timesheet_accesso import proposta_tracking_visibile
 
     database = getattr(timesheet, "_studio_db", None)
     if database is None:
         raise RuntimeError("Repository SQL delle proposte Timesheet non disponibile.")
-    actor_id = str(getattr(current_user, "id", "") or "")
-    if database is not None and not actor_id:
+    if not getattr(current_user, "id", None):
         raise PermissionError("Utente delle proposte Timesheet non identificato.")
     base = Path(str(getattr(timesheet, "db_path", "./timesheet/entries.json")))
     tracking = GestioneTrackingPassivo(db_path=str(base.parent / "tracking_passivo.json"), studio_db=database)
-    # La coda dello studio conserva il perimetro finanziario gia autorizzato.
-    bozze = tracking.bozze(limit=50)
+    bozze = []
+    if proposta_id:
+        proposta = tracking.get(proposta_id)
+        if proposta and proposta["stato"] == "BOZZA":
+            bozze = [proposta]
+    else:
+        offset = 0
+        while True:
+            batch = tracking.bozze(fascicolo_id=filtro_fascicolo, limit=50, offset=offset)
+            bozze.extend(batch)
+            if len(batch) < 50 or not tutte:
+                break
+            offset += len(batch)
     rows: list[dict[str, Any]] = []
-    for proposta in bozze[:50]:
+    visibilita: dict[str, bool] = {}
+    for proposta in bozze:
         fascicolo_id = _safe_text(proposta.get("fascicolo_id"))
+        if fascicolo_id not in visibilita:
+            visibilita[fascicolo_id] = proposta_tracking_visibile(fascicolo_id, lambda: fascicoli_manager)
+        if not visibilita[fascicolo_id]:
+            continue
         fascicolo = fascicoli_by_id.get(fascicolo_id)
         if fascicolo is None and fascicolo_id:
             try:
@@ -258,6 +278,13 @@ def _tracking_proposals_payload(
     return rows
 
 
+def _ordina_voci(entries: list[Any], criterio: str) -> None:
+    if criterio == "tempo":
+        entries.sort(key=lambda entry: int(getattr(entry, "minuti", 0) or 0), reverse=True)
+    elif criterio == "valore":
+        entries.sort(key=lambda entry: float(getattr(entry, "valore_totale", 0) or 0), reverse=True)
+
+
 def build_react_timesheet_payload(
     *,
     get_timesheet: Callable[[], Any],
@@ -281,12 +308,19 @@ def build_react_timesheet_payload(
     timesheet = get_timesheet()
     clienti_manager = get_clienti()
     fascicoli_manager = get_fascicoli()
-    all_entries = list(timesheet.tutte())
+    id_voce = _safe_text(params.get("id_voce"))
+    id_voci = _safe_text(params.get("id_voci")) if params.get("lex_parcella") else ""
+    if id_voce or id_voci:
+        ids = [id_voce] if id_voce else list(dict.fromkeys(id_voci.split(",")))
+        all_entries = [voce for fid in ids[:100] if fid and (voce := timesheet.get(fid)) is not None]
+    else:
+        all_entries = list(timesheet.tutte())
+    if id_voce or id_voci or params.get("lex_parcella"):
+        from web.services.timesheet_accesso import voce_timesheet_visibile
+
+        all_entries = [voce for voce in all_entries if voce_timesheet_visibile(voce, get_fascicoli)]
     entries = _filter_entries(all_entries, filters)
-    if filters["ordina"] == "tempo":
-        entries.sort(key=lambda entry: int(getattr(entry, "minuti", 0) or 0), reverse=True)
-    elif filters["ordina"] == "valore":
-        entries.sort(key=lambda entry: float(getattr(entry, "valore_totale", 0) or 0), reverse=True)
+    _ordina_voci(entries, filters["ordina"])
 
     clienti_options = _options_clienti(clienti_manager)
     fascicoli_options = _options_fascicoli(fascicoli_manager)
@@ -300,6 +334,12 @@ def build_react_timesheet_payload(
         }
     )
     billing_summary = build_timesheet_billing_summary(entries)
+    revisione_parcella = ""
+    if params.get("lex_parcella"):
+        from web.services.timesheet_accesso import revisione_voci_parcella
+
+        eleggibili = set(billing_summary["entry_ids"])
+        revisione_parcella = revisione_voci_parcella([voce for voce in entries if voce.id in eleggibili])
     stats = timesheet.statistiche(entries)
     return {
         "source": "repository_reali",
@@ -324,7 +364,10 @@ def build_react_timesheet_payload(
             "notBillable": int(stats.get("non_fatturabili") or 0),
         },
         "entries": [_entry_payload(entry, clienti_by_id, fascicoli_by_id) for entry in entries],
-        "trackingProposals": _tracking_proposals_payload(timesheet, fascicoli_by_id, fascicoli_manager, current_user),
+        "trackingProposals": tracking_proposals_payload(
+            timesheet, fascicoli_by_id, fascicoli_manager, current_user,
+            proposta_id=_safe_text(params.get("id_proposta")),
+        ),
         "options": {
             "clients": clienti_options,
             "matters": fascicoli_options,
@@ -339,6 +382,7 @@ def build_react_timesheet_payload(
             "users": [{"value": user, "label": user} for user in users],
         },
         "billing": {
+            "revision": revisione_parcella,
             "ready": bool(billing_summary.get("ready")),
             "issues": list(billing_summary.get("issues") or []),
             "count": int(billing_summary.get("count") or 0),

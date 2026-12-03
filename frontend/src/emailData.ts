@@ -2,7 +2,7 @@ import { fetchMailboxDetailJson } from './emailDetailRequest'
 import { publishMutationRefresh } from './operationalRefresh'
 import type { Tone } from './data'
 
-export type EmailFolder = 'INBOX' | 'INVIATI' | 'CESTINO' | 'TUTTE'
+export type EmailFolder = 'INBOX' | 'INVIATI' | 'CESTINO' | 'BOZZE' | 'TUTTE'
 export type EmailStatus = 'tutti' | 'NON_LETTA' | 'LETTA' | 'CESTINO'
 
 export type PecAuditIssue = {
@@ -175,6 +175,10 @@ export type EmailPecParams = {
   fascicoloId?: string
   folder?: EmailFolder
   q?: string
+  oggetto?: string
+  mittente?: string
+  dataDa?: string
+  dataA?: string
   stato?: EmailStatus
   pst?: boolean
   conAllegati?: boolean
@@ -292,6 +296,7 @@ function bool(value: unknown): boolean {
 
 function normaliseFolder(value: unknown): EmailFolder {
   const raw = text(value).toUpperCase()
+  if (raw === 'BOZZE') return 'BOZZE'
   if (raw === 'INVIATI' || raw.includes('SENT')) return 'INVIATI'
   if (raw === 'CESTINO' || raw.includes('TRASH') || raw.includes('DELETED')) return 'CESTINO'
   return 'INBOX'
@@ -760,6 +765,7 @@ export function pctStatusLabel(value: string): string {
 export function folderLabel(value: EmailFolder): string {
   if (value === 'TUTTE') return 'Tutte le cartelle'
   if (value === 'INVIATI') return 'Inviati'
+  if (value === 'BOZZE') return 'Bozze'
   if (value === 'CESTINO') return 'Cestino'
   return 'In arrivo'
 }
@@ -773,6 +779,10 @@ function mailboxQuery(params: EmailPecParams): URLSearchParams {
   if (params.fascicoloId?.trim()) query.set('id_fascicolo', params.fascicoloId.trim())
   if (params.folder) query.set('cartella', folderParam(params.folder))
   if (params.q?.trim()) query.set('q', params.q.trim())
+  if (params.oggetto?.trim()) query.set('oggetto', params.oggetto.trim())
+  if (params.mittente?.trim()) query.set('mittente', params.mittente.trim())
+  if (params.dataDa) query.set('data_da', params.dataDa)
+  if (params.dataA) query.set('data_a', params.dataA)
   if (params.stato && params.stato !== 'tutti') query.set('stato', params.stato)
   if (params.pst) query.set('pst', '1')
   if (params.conAllegati) query.set('con_allegati', '1')

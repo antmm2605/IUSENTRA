@@ -13,6 +13,7 @@ import tempfile
 from datetime import date, timedelta
 from pathlib import Path
 from types import SimpleNamespace
+from urllib.parse import parse_qs, urlsplit
 
 import pytest
 
@@ -733,6 +734,10 @@ def test_importa_fascicolo_popola_cliente_parti_e_attivita(tmp_path):
     assert len(fascicolo.depositi_pct) >= 1
     assert fascicolo.depositi_pct[0].stato == "IMPORTATO_DA_PST"
     assert fascicolo.depositi_pct[0].documenti_portale
+    assert all(
+        row["codice_ufficio_portale"] == fascicolo_pw.codice_ufficio
+        for deposito in fascicolo.depositi_pct for row in deposito.documenti_portale
+    )
 
     cliente = gestione_clienti.get(fascicolo.id_cliente)
     assert cliente is not None
@@ -842,6 +847,10 @@ def test_importa_fascicolo_esistente_sincronizza_cliente_parti_e_attivita(tmp_pa
     assert len(fascicolo.depositi_pct) >= 1
     assert fascicolo.depositi_pct[0].stato == "IMPORTATO_DA_PST"
     assert fascicolo.depositi_pct[0].documenti_portale
+    assert all(
+        row["codice_ufficio_portale"] == fascicolo_pw.codice_ufficio
+        for deposito in fascicolo.depositi_pct for row in deposito.documenti_portale
+    )
 
     soggetti = gestione_soggetti.tutti()
     nomi_soggetti = {s.nome_completo for s in soggetti}
@@ -1623,14 +1632,21 @@ def test_route_documenti_pat_reindirizza_a_home_con_portale_ufficiale(tmp_path):
             "/pat/documenti?codice_ufficio=T0001&numero_ricorso=1876&anno=2026&demo_mode=1",
             follow_redirects=True,
         )
-        legacy_response = client.get("/portali/pat/acquisizione?_legacy=1", follow_redirects=True)
+        status_response = client.get("/api/portali/pat/acquisizione/status")
 
     _assert_react_shell(response)
-    legacy_body = legacy_response.data.decode("utf-8")
-    assert legacy_response.status_code == 200
-    assert "Portale dell'Avvocato ufficiale" in legacy_body
-    assert "fascicolo PAT interno" in legacy_body
-    assert "Acquisizione guidata" in legacy_body
+    destinazione = urlsplit(response.history[0].headers["Location"])
+    assert destinazione.path == "/portali/pat/acquisizione"
+    assert parse_qs(destinazione.query) == {
+        "ufficio": ["T0001"],
+        "ufficio_codice": ["T0001"],
+        "numero": ["1876"],
+        "anno": ["2026"],
+    }
+    status = status_response.get_json()["status"]
+    assert status["portale"] == "pat"
+    assert status["assistant_required"] is True
+    assert status["direct_allowed"] is False
 
 
 def test_dettaglio_fascicolo_mostra_cartella_import_portale(tmp_path):
@@ -3844,14 +3860,21 @@ def test_route_documenti_sigit_reindirizza_al_wizard_guidato(tmp_path):
             "/sigit/documenti?codice_commissione=CPT030000&numero_rgt=1234&anno_rgt=2026&demo_mode=1",
             follow_redirects=True,
         )
-        legacy_response = client.get("/portali/ptt/acquisizione?_legacy=1", follow_redirects=True)
+        status_response = client.get("/api/portali/ptt/acquisizione/status")
 
     _assert_react_shell(response)
-    legacy_body = legacy_response.data.decode("utf-8")
-    assert legacy_response.status_code == 200
-    assert "Acquisizione guidata" in legacy_body
-    assert "PTT / SIGIT" in legacy_body
-    assert "Telecontenzioso" in legacy_body
+    destinazione = urlsplit(response.history[0].headers["Location"])
+    assert destinazione.path == "/portali/ptt/acquisizione"
+    assert parse_qs(destinazione.query) == {
+        "ufficio": ["CPT030000"],
+        "ufficio_codice": ["CPT030000"],
+        "numero": ["1234"],
+        "anno": ["2026"],
+    }
+    status = status_response.get_json()["status"]
+    assert status["portale"] == "ptt"
+    assert status["assistant_required"] is True
+    assert status["direct_allowed"] is False
 
 
 def test_route_wizard_acquisizione_portali_renderizza_step_guida(tmp_path):
@@ -4595,13 +4618,21 @@ def test_route_pat_ricerca_reindirizza_al_wizard_guidato(tmp_path):
             data={"ufficio": "TARLZ", "numero_ricorso": "1876", "anno": "2026"},
             follow_redirects=True,
         )
-        legacy_response = client.get("/portali/pat/acquisizione?_legacy=1", follow_redirects=True)
+        status_response = client.get("/api/portali/pat/acquisizione/status")
 
     _assert_react_shell(response)
-    legacy_body = legacy_response.data.decode("utf-8")
-    assert legacy_response.status_code == 200
-    assert "Acquisizione guidata" in legacy_body
-    assert "Portale dell'Avvocato ufficiale" in legacy_body
+    destinazione = urlsplit(response.history[0].headers["Location"])
+    assert destinazione.path == "/portali/pat/acquisizione"
+    assert parse_qs(destinazione.query) == {
+        "ufficio": ["TARLZ"],
+        "ufficio_codice": ["TARLZ"],
+        "numero": ["1876"],
+        "anno": ["2026"],
+    }
+    status = status_response.get_json()["status"]
+    assert status["portale"] == "pat"
+    assert status["assistant_required"] is True
+    assert status["direct_allowed"] is False
 
 
 def test_route_ptt_ricerca_reindirizza_al_wizard_guidato(tmp_path):
@@ -4633,14 +4664,21 @@ def test_route_ptt_ricerca_reindirizza_al_wizard_guidato(tmp_path):
             data={"commissione": "CPT030000", "numero_rgt": "1234", "anno_rgt": "2026"},
             follow_redirects=True,
         )
-        legacy_response = client.get("/portali/ptt/acquisizione?_legacy=1", follow_redirects=True)
+        status_response = client.get("/api/portali/ptt/acquisizione/status")
 
     _assert_react_shell(response)
-    legacy_body = legacy_response.data.decode("utf-8")
-    assert legacy_response.status_code == 200
-    assert "Acquisizione guidata" in legacy_body
-    assert "PTT / SIGIT" in legacy_body
-    assert "Telecontenzioso" in legacy_body
+    destinazione = urlsplit(response.history[0].headers["Location"])
+    assert destinazione.path == "/portali/ptt/acquisizione"
+    assert parse_qs(destinazione.query) == {
+        "ufficio": ["CPT030000"],
+        "ufficio_codice": ["CPT030000"],
+        "numero": ["1234"],
+        "anno": ["2026"],
+    }
+    status = status_response.get_json()["status"]
+    assert status["portale"] == "ptt"
+    assert status["assistant_required"] is True
+    assert status["direct_allowed"] is False
 
 
 def test_api_acquisizione_search_pst_p12_usa_backend_server_e_portali_assistiti_no(tmp_path, monkeypatch):
@@ -6626,6 +6664,8 @@ def test_api_portale_acquisizione_import_pst_parziale_aggiorna_pratica_esistente
     assert len(fascicolo_reload.depositi_pct) == 1
     deposito = fascicolo_reload.depositi_pct[0]
     assert len(deposito.documenti_portale) == 2
+    assert {row["id_cat"] for row in deposito.documenti_portale} == {"35052610", "34341272"}
+    assert {row["codice_ufficio_portale"] for row in deposito.documenti_portale} == {"0580010"}
     assert len(deposito.documenti_ids) == 1
     assert any(row["id_cat"] == "34341272" for row in deposito.documenti_portale)
     assert fascicolo_reload.documenti[0].id_cat_portale == "35052610"
@@ -6855,14 +6895,17 @@ def test_api_portale_acquisizione_import_pst_arricchisce_file_locali_con_metadat
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        detail_response = detail_client.get(f"/fascicoli/{fascicolo.id}?_legacy=1", follow_redirects=True)
+        detail_response = detail_client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}?include=documenti")
 
-    detail_body = detail_response.data.decode("utf-8")
     assert detail_response.status_code == 200
-    assert "05/09/2024" in detail_body
-    assert "Classificazione: ATTO PRINCIPALE" in detail_body
-    assert "Copia di consultazione" in detail_body
-    assert "Portale telematico" in detail_body
+    documento_ui = next(row for row in detail_response.get_json()["documents"] if row["id"] == doc.id)
+    assert documento_ui["documentDate"] == "05/09/2024"
+    assert documento_ui["portalClass"] == "ATTO PRINCIPALE"
+    assert "Copia di consultazione" in documento_ui["tags"]
+    assert documento_ui["source"] == "Portale Servizi"
+    assert documento_ui["portalDocumentId"] == "DOC-CITAZIONE-1"
+    assert documento_ui["portalIdCat"] == "CAT-CIT-001"
+
 
 
 def test_api_portale_acquisizione_import_pst_salva_lotto_sette_documenti_nel_fascicolo(tmp_path):
@@ -8017,3 +8060,22 @@ def test_api_pec_poll_cancelleria_legge_la_config_pec_da_studio_config(tmp_path,
     assert osservato["incremental_only"] is True
     assert osservato["documents_dir"] == cfg["FASCICOLI_DOCS"]
     assert osservato["archive_dir"] == cfg["FASCICOLI_ARCH"]
+
+
+def test_catalogo_polisweb_vuoto_distinto_da_risposta_illeggibile(monkeypatch):
+    client = ClientPolisWeb.__new__(ClientPolisWeb)
+    monkeypatch.setattr(client, "_risolvi_base_pst", lambda *_args, **_kwargs: "https://pst.example.test")
+    monkeypatch.setattr(client, "_risolvi_codice_ufficio", lambda codice: codice)
+    monkeypatch.setattr("pct.polisWeb._pst_usa_qbuilder", lambda _url: True)
+    monkeypatch.setattr(client, "_soap_documenti_qbuilder", lambda **_kwargs: "<richiesta/>")
+
+    def consulta(xml, *, rigoroso=True):
+        monkeypatch.setattr(client, "_execute_qbuilder", lambda *_args: xml)
+        return client.consulta_documenti("0151460099", "1234", 2026, richiedi_catalogo=rigoroso)
+
+    assert consulta("<Envelope><Body><response><return/></response></Body></Envelope>") == []
+    with pytest.raises(ConnectionError, match="illeggibile"):
+        consulta("<Envelope>")
+    with pytest.raises(ConnectionError, match="priva del risultato"):
+        consulta("<Envelope><Body/></Envelope>")
+    assert consulta("<Envelope>", rigoroso=False) == []

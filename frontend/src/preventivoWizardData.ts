@@ -653,7 +653,8 @@ function normaliseCreate(raw: unknown): WizardCreateResponse {
 }
 
 export async function getPreventivoWizardPage(): Promise<PreventivoWizardPageData> {
-  const payload = await apiJson<unknown>('/api/v1/ui/preventivi/wizard', emptyPreventivoWizardPage)
+  const search = typeof window === 'undefined' ? '' : window.location.search
+  const payload = await apiJson<unknown>('/api/v1/ui/preventivi/wizard' + search, emptyPreventivoWizardPage)
   return normalisePage(payload)
 }
 

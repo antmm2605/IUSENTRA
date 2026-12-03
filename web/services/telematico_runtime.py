@@ -44,6 +44,40 @@ from web.services.telematico_resilience import (
 _BACKFILL_ESEGUITI: dict[str, str] = {}
 
 
+def _id_obiettivo_importazione_pst(portale: str, target: Any) -> str:
+    if portale != "pst" or not isinstance(target, dict):
+        return ""
+    if not (target.get("singleDocument") or target.get("single_document")):
+        return ""
+    return str(target.get("idDocumento") or target.get("id_documento") or "").strip()
+
+
+def _verifica_identita_importazione_pst(locale: dict[str, str], portale: dict[str, str]) -> None:
+    from pct.polisWeb import chiave_registro_polisweb
+
+    normalizza = {
+        "codice_ufficio_portale": str.casefold,
+        "registro_portale": chiave_registro_polisweb,
+    }
+    for campo, valore in locale.items():
+        normalizza_campo = normalizza.get(campo, str.strip)
+        if valore and normalizza_campo(valore) != normalizza_campo(portale.get(campo, "")):
+            raise ValueError("Il documento PST selezionato appartiene a un ufficio, registro o fascicolo diverso da quello locale.")
+
+
+def _id_documento_importazione_pst(documento: dict[str, Any]) -> str:
+    return str(documento.get("id_documento_portale") or documento.get("id_documento") or "").strip()
+
+
+def _file_obiettivo_importazione_pst(
+    documenti: list[dict[str, Any]], identificativo: str,
+) -> list[dict[str, Any]]:
+    corrispondenti = [documento for documento in documenti if _id_documento_importazione_pst(documento) == identificativo]
+    if len(corrispondenti) != 1:
+        raise ValueError("Il file ricevuto dal PST deve riportare un solo riscontro con l’identificativo ministeriale richiesto.")
+    return corrispondenti
+
+
 def _normalizza_data_portale(value: Any) -> str:
     text = str(value or "").strip()
     if not text:
@@ -1899,6 +1933,14 @@ def build_telematico_runtime(
             fasc_anno = int(getattr(fasc, "anno_rg", 0) or 0)
         except (TypeError, ValueError):
             fasc_anno = 0
+        if portale == "pst":
+            from pct.pec_case_identity import _case_role
+
+            if ruolo := _case_role(fasc):
+                fasc_numero, anno_normalizzato = ruolo
+                fasc_anno = int(anno_normalizzato)
+            if sel_numero.isdigit():
+                sel_numero = str(int(sel_numero))
         fasc_ufficio = _normalize_portale_match_text(getattr(fasc, "tribunale", ""))
         if strict:
             return bool(
@@ -3188,6 +3230,17 @@ def build_telematico_runtime(
         options = _coerce_import_options(dict(options or {}), portale=portale)
         scarica_originale_portale = _scarica_originale_portale_enabled(options, portale)
         selection_dc = _selection_to_fascicolo_dataclass(portale, selection)
+        id_obiettivo = _id_obiettivo_importazione_pst(portale, target_document)
+        if id_obiettivo:
+            anteprima = list(preview.get("documenti") or [])
+            if (
+                not options.get("importa_documenti")
+                or len(anteprima) != 1
+                or not isinstance(anteprima[0], dict)
+                or _id_documento_importazione_pst(anteprima[0]) != id_obiettivo
+                or not downloaded_files
+            ):
+                raise ValueError("L’importazione mirata richiede l’anteprima e il file del documento PST richiesto.")
         analysis = _analyze_portale_import(portale, selection, preview, options, mapping)
         if analysis["blockers"]:
             first_blocker = dict((analysis.get("blockers") or [{}])[0] or {})
@@ -3196,6 +3249,21 @@ def build_telematico_runtime(
             suffix = f" {blocker_label}: {blocker_detail}" if blocker_detail else f" {blocker_label}."
             raise ValueError(f"Sono presenti blocchi da risolvere prima dell'importazione.{suffix}")
         mode, resolved_target, auto_integrated = _resolve_portale_import_target(portale, selection, mapping)
+        if id_obiettivo and resolved_target is not None:
+            from pct.pec_case_identity import _case_role
+
+            campi = ("registro_portale", "sub_procedimento", "id_dfa", "id_fascicolo_portale", "codice_ufficio_portale")
+            locali = {campo: _fascicolo_portale_value(resolved_target, campo) for campo in campi}
+            locali["registro_portale"] = locali["registro_portale"] or _fascicolo_portale_value(resolved_target, "tipo_registro")
+            attesi = _selection_portale_discriminators(selection)
+            attesi["codice_ufficio_portale"] = _selection_value(selection, "ufficio_codice", "codice_ufficio")
+            if ruolo := _case_role(resolved_target):
+                locali["numero_rg"], locali["anno_rg"] = ruolo
+                rg_portale = _selection_rg_identity(selection)
+                numero = rg_portale["numero"]
+                attesi["numero_rg"] = str(int(numero)) if numero.isdigit() else ""
+                attesi["anno_rg"] = str(rg_portale["anno"]) if rg_portale["anno"] else ""
+            _verifica_identita_importazione_pst(locali, attesi)
         partial_pst_existing_update = False
 
         preview_for_files = _filter_portale_preview_by_options(preview, options)
@@ -3204,6 +3272,8 @@ def build_telematico_runtime(
         counts = preview_for_files.get("counts") or {}
         documenti_attesi = int(counts.get("documenti", 0) or 0)
         selected_preview_docs = list(preview_for_files.get("documenti") or [])
+        if id_obiettivo and (not importa_file_portale or documenti_attesi != 1):
+            raise ValueError("L’importazione mirata richiede un solo documento PST da archiviare.")
         documenti_attesi_importabili = sum(1 for row in selected_preview_docs if not _portale_item_is_informativo(row))
         decoded_items: list[dict[str, Any]] = []
         decoded_items_raw: list[dict[str, Any]] = []
@@ -3220,9 +3290,11 @@ def build_telematico_runtime(
                 importable_raw_items = [
                     item for item in decoded_items_raw if not _portale_item_is_informativo(item)
                 ]
+                if id_obiettivo:
+                    importable_raw_items = _file_obiettivo_importazione_pst(importable_raw_items, id_obiettivo)
                 decoded_items = _merge_preview_metadata_into_portale_items(importable_raw_items, selected_preview_docs)
                 filtered_items = _filter_portale_items_by_preview_selection(decoded_items, selected_preview_docs)
-                if not filtered_items:
+                if not filtered_items and not id_obiettivo:
                     positional_items = _merge_portale_items_by_position_when_safe(
                         importable_raw_items,
                         selected_preview_docs,
@@ -4791,21 +4863,26 @@ def build_telematico_runtime(
             assisted = _portal_assistant_collect(portale_norm, session_id, {})
             files_raw = [*files_raw, *assisted.get("downloaded_files", [])]
 
+        id_obiettivo = _id_obiettivo_importazione_pst(portale_norm, body.get("target_document"))
         normalized_files: list[dict[str, Any]] = []
         seen_files: set[tuple[str, str]] = set()
         for item in files_raw:
             normalized = _normalize_assisted_import_file(dict(item or {}))
-            if not normalized:
+            if not normalized or (id_obiettivo and _id_documento_importazione_pst(normalized) != id_obiettivo):
                 continue
             key = (str(normalized.get("sha256") or ""), str(normalized.get("nome") or "").lower())
             if key in seen_files:
                 continue
             seen_files.add(key)
             normalized_files.append(normalized)
-        if not normalized_files:
+        if not normalized_files and not id_obiettivo:
             raise ValueError("La sessione assistita non ha consegnato file importabili al fascicolo.")
 
         decoded_items = _decode_portale_downloaded_items(normalized_files)
+        if id_obiettivo:
+            decoded_items = _file_obiettivo_importazione_pst(
+                [item for item in decoded_items if not _portale_item_is_informativo(item)], id_obiettivo,
+            )
         if not decoded_items:
             raise ValueError("I file raccolti non contengono documenti leggibili da importare.")
         decoded_items = _apply_portale_download_mode_to_items(

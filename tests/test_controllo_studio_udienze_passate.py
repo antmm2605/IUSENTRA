@@ -28,6 +28,7 @@ def test_udienza_passata_e_esito_da_registrare_non_termine_scaduto():
     assert per_id["scadenza-t1"].fascia == "scaduto"
     assert per_id["scadenza-u1"].fascia == "esito_udienza"
     assert per_id["scadenza-u1"].etichetta == "Esito da registrare"
+    assert all(not azione.endpoint for azione in per_id["scadenza-u1"].azioni)
     assert per_id["scadenza-f1"].fascia == "settimana"
     assert sum(1 for v in voci if v.fascia == "scaduto") == 1
 

@@ -777,3 +777,73 @@ def test_pst_preview_mirata_da_pec_restringe_il_catalogo_per_tipo_documento(tmp_
     assert response.status_code == 200
     assert payload["ok"] is True
     assert [row["id_documento"] for row in payload["preview"]["documenti"]] == ["SENT-1"]
+
+
+def test_pst_preview_mirata_con_id_esclude_omonimi_e_non_ripiega(tmp_path: Path):
+    cfg = _cfg_web(tmp_path)
+    _seed_user(cfg)
+    app = create_app(cfg)
+    documenti = [
+        {"id_documento": "ID-44", "nome": "Sentenza rinominata.pdf"},
+        {"id_documento": "ID-45", "nome": "Sentenza.pdf"},
+    ]
+
+    with app.test_client() as client:
+        client.post("/login", data={"username": "admin-portali", "password": "Admin1234!"})
+        for identificativo, attesi in [("ID-44", ["ID-44"]), ("ID-assente", [])]:
+            response = client.post(
+                "/api/portali/pst/acquisizione/preview",
+                json={
+                    "selection": {"numero": "1428", "anno": "2026", "ufficio_nome": "Tribunale di Palmi"},
+                    "documenti": documenti,
+                    "target_document": {"singleDocument": True, "idDocumento": identificativo, "documento": "Sentenza.pdf"},
+                },
+            )
+            assert response.status_code == 200
+            assert [row["id_documento"] for row in response.get_json()["preview"]["documenti"]] == attesi
+
+
+@pytest.mark.parametrize("endpoint", ["import", "importa-file"])
+def test_import_pst_mirato_verifica_id_sul_file_prima_di_archiviarlo(tmp_path: Path, endpoint: str):
+    cfg = _cfg_web(tmp_path)
+    _seed_user(cfg)
+    gf = GestioneFascicoli(
+        db_path=cfg["FASCICOLI_DB"], documents_dir=cfg["FASCICOLI_DOCS"], archive_dir=cfg["FASCICOLI_ARCH"],
+    )
+    fascicolo = gf.nuovo(titolo="RG 1428/2026", tipo=TipoFascicolo.CIVILE,
+                        tribunale="Tribunale di Palmi", numero_rg="1428", anno_rg=2026)
+    app = create_app(cfg)
+    identity = {"numero": "1428", "anno": 2026, "ufficio_nome": "Tribunale di Palmi", "ufficio_codice": "0580010"}
+    atteso = {"id_documento": "ID-44", "nome": "Sentenza.txt", "tipo_atto": "SENTENZA"}
+    payload = {
+        "fascicolo_id": fascicolo.id,
+        "selection": identity,
+        "preview": {"identity": identity, "documenti": [atteso], "counts": {"documenti": 1}},
+        "options": {"importa_documenti": True, "scarica_originale_portale": True},
+        "mapping": {"mode": "update_existing", "target_fascicolo_id": fascicolo.id},
+        "target_document": {"singleDocument": True, "idDocumento": "ID-44", "documento": "Sentenza.txt"},
+    }
+
+    def file(identificativo, contenuto):
+        return {"nome": "Sentenza.txt", "id_documento_portale": identificativo,
+                "contenuto_b64": base64.b64encode(contenuto).decode("ascii")}
+
+    with app.test_client() as client:
+        client.post("/login", data={"username": "admin-portali", "password": "Admin1234!"})
+        url = f"/api/portali/pst/acquisizione/{endpoint}"
+        omonimo = file("ID-45", b"Documento di altro RG")
+        senza_id = file("", b"Documento senza identificativo")
+        for errato in (omonimo, senza_id):
+            resp = client.post(url, json={**payload, "downloaded_files": [errato]})
+            assert resp.get_json()["ok"] is False
+        duplicato = file("ID-44", b"Secondo file con lo stesso identificativo")
+        corretto = file("ID-44", b"Documento associato al fascicolo")
+        resp = client.post(url, json={**payload, "downloaded_files": [corretto, duplicato]})
+        assert resp.get_json()["ok"] is False
+        resp = client.post(url, json={**payload, "downloaded_files": [omonimo, corretto]})
+        assert resp.get_json()["ok"] is True, resp.get_json()
+
+    ricaricato = GestioneFascicoli(
+        db_path=cfg["FASCICOLI_DB"], documents_dir=cfg["FASCICOLI_DOCS"], archive_dir=cfg["FASCICOLI_ARCH"],
+    ).get(fascicolo.id)
+    assert [doc.id_documento_portale for doc in ricaricato.documenti] == ["ID-44"]

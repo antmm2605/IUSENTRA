@@ -23,11 +23,11 @@ function schedaIniziale(): Scheda {
 }
 
 /** Deposito penale telematico (PDP): prepara, controlla, registra; l'invio lo fa l'avvocato sul portale. */
-export default function PenalePdpSezione({ fascicoloId, onDocumenti }: { fascicoloId: string; onDocumenti?: () => void }) {
+export default function PenalePdpSezione({ fascicoloId, onDocumenti, propostaAccesso }: { fascicoloId: string; onDocumenti?: () => void; propostaAccesso?: string }) {
   const [quadro, setQuadro] = useState<Quadro | null>(null)
   const [errore, setErrore] = useState('')
   const [scheda, setScheda] = useState<Scheda>(schedaIniziale)
-  const [depositoAperto, setDepositoAperto] = useState('')
+  const [depositoAperto, setDepositoAperto] = useState(() => new URLSearchParams(window.location.search).get('pdp_deposito') || '')
 
   const ricarica = useCallback(async (signal?: AbortSignal) => {
     try {
@@ -91,10 +91,10 @@ export default function PenalePdpSezione({ fascicoloId, onDocumenti }: { fascico
         ))}
       </div>
       <div role="tabpanel">
-        {scheda === 'deposito' ? <NuovoDeposito fascicoloId={fascicoloId} quadro={quadro} onSalvato={salvato} onDocumenti={() => { void ricarica(); onDocumenti?.() }}/> : null}
+        {scheda === 'deposito' ? <NuovoDeposito propostaCatalogo={propostaAccesso} fascicoloId={fascicoloId} quadro={quadro} onSalvato={salvato} onDocumenti={() => { void ricarica(); onDocumenti?.() }}/> : null}
         {scheda === 'depositi' ? <DepositiElenco fascicoloId={fascicoloId} quadro={quadro} aperto={depositoAperto} onAggiorna={() => void ricarica()} onNuovo={() => setScheda('deposito')}/> : null}
-        {scheda === 'procedimento' ? <ProcedimentoPanel fascicoloId={fascicoloId} quadro={quadro} onAggiorna={() => void ricarica()}/> : null}
-        {scheda === 'accesso' ? <AccessoAtti fascicoloId={fascicoloId} onDocumenti={onDocumenti}/> : null}
+        {scheda === 'procedimento' ? <ProcedimentoPanel propostaSoggetto={propostaAccesso} fascicoloId={fascicoloId} quadro={quadro} onAggiorna={() => void ricarica()}/> : null}
+        {scheda === 'accesso' ? <AccessoAtti propostaAccesso={propostaAccesso} fascicoloId={fascicoloId} onDocumenti={onDocumenti}/> : null}
         {scheda === 'importa' ? <ImportaPdp fascicoloId={fascicoloId} onImportato={() => void ricarica()}/> : null}
       </div>
     </div>

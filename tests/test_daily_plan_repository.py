@@ -392,3 +392,21 @@ def test_storage_stats(repo):
     assert stats["backend_kind"] == "sqlite"
     assert stats["operational_signals"] == 1
     assert stats["daily_plan_items"] == 1
+
+
+def test_backlog_pagine_con_priorita_e_posizione_uguali(repo):
+    rows = [_item(f"parita-{i}", priority="P2", item_rank=1, in_backlog=True, assigned_user_id="u1")
+            for i in range(7)]
+    rows.append(_item("altro", priority="P2", item_rank=1, in_backlog=True, assigned_user_id="u2"))
+    repo.replace_items_for_date(DATE, rows, plan_version="v1")
+
+    raccolti = []
+    cursore = ""
+    for _ in range(3):
+        pagina = repo.list_backlog_page(DATE, assigned_user_id="u1", cursor=cursore, limit=3)
+        assert pagina["total_matching"] == 7
+        raccolti.extend(voce.dedupe_key for voce in pagina["items"])
+        cursore = pagina["next_cursor"]
+    assert len(raccolti) == 7
+    assert set(raccolti) == {f"parita-{i}" for i in range(7)}
+    assert cursore == ""

@@ -24,6 +24,7 @@ from pct.scadenziario import (
     è_giorno_lavorativo,
 )
 from web.services.request_mode import richiede_json
+from web.services.scadenza_calcolata import dati_scadenza_calcolata
 from web.services.scadenziario_shell_bootstrap import scadenza_detail_shell_texts, scadenziario_shell_texts
 from web.services.scadenziario_views import normalizza_vista_scadenziario, scadenza_detail_context, scadenze_per_vista
 
@@ -115,6 +116,8 @@ def register_scadenziario_routes(
             "preset_key": preset_key,
             "materia_lavoro": materia_lavoro,
         }
+    app.extensions["calcola_scadenza_form"] = _calcola_scadenza_form_payload
+
     @app.route("/scadenziario")
     def scadenziario():
         gs = get_scadenziario()
@@ -176,37 +179,11 @@ def register_scadenziario_routes(
                     sc = gs.nuova(
                         titolo=form["titolo"].strip(),
                         tipo=TipoTermine(form["tipo"]),
-                        data_scadenza=calc["result"].legal_due_at[:10],
                         id_fascicolo=form.get("id_fascicolo", ""),
-                        descrizione=" ".join(parte for parte in (form.get("descrizione", ""), calc["result"].nota_scadenza_di_legge()) if parte),
-                        data_decorrenza=calc["source_event_at"][:10],
                         perentorio=form.get("perentorio") == "1",
                         id_utente_responsabile=form.get("id_utente", ""),
                         note=form.get("note", ""),
-                        source_event_type=(
-                            PRESET_TERMINI.get(calc["preset_key"], {}).get("source_event_type", "")
-                            if calc["preset_key"]
-                            else "evento"
-                        ),
-                        source_event_at=calc["source_event_at"],
-                        deadline_profile_code=calc["profile"].code,
-                        judicial_office_id=calc["judicial_office_id"],
-                        judicial_office_name=calc["judicial_office_name"],
-                        judicial_office_type=calc["judicial_office_type"],
-                        judicial_office_city=calc["judicial_office_city"],
-                        judicial_office_patron_name=calc["judicial_office_patron_name"],
-                        judicial_office_patron_day=calc["judicial_office_patron_day"],
-                        judicial_office_patron_month=calc["judicial_office_patron_month"],
-                        judicial_office_operating_mode=calc["judicial_office_operating_mode"],
-                        judicial_office_source_url=calc["judicial_office_source_url"],
-                        judicial_office_verified_at=calc["judicial_office_verified_at"],
-                        raw_due_at=calc["result"].raw_due_at,
-                        legal_due_at=calc["result"].legal_due_at,
-                        operational_due_at=calc["result"].operational_due_at or "",
-                        office_mode_on_legal_due_date=calc["result"].office_mode_on_legal_due_date,
-                        trace_json=json.dumps(calc["result"].trace, ensure_ascii=False),
-                        operational_lead_business_days=calc["operational_lead_business_days"],
-                        october_observance_blocks=calc["october_observance_blocks"],
+                        **dati_scadenza_calcolata(calc, form.get("descrizione", "")),
                     )
                 else:
                     if not data_scadenza:
@@ -259,10 +236,37 @@ def register_scadenziario_routes(
         if not sc:
             flash("Scadenza non trovata.", "warning")
             return redirect(url_for("scadenziario"))
+        from lex.fascicolo_accesso import fascicolo_accessibile
+
+        utente = g.get("utente_corrente")
+        if not utente or not utente.ha_permesso("scadenziario.scrivi"):
+            return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
+        if sc.id_fascicolo and (
+            not utente.ha_permesso("fascicoli.leggi")
+            or not fascicolo_accessibile(sc.id_fascicolo, carica=lambda fid: get_fascicoli().get(fid))
+        ):
+            return jsonify({"ok": False, "message": "Scadenza non disponibile."}), 404
         if request.method == "GET":
             return render_react_shell_response(f"scadenziario/{id_sc}/modifica")
         if request.method == "POST":
             form = request.form
+            if "lex_revisione_data" in form:
+                from pct.scadenziario_sql_writer import ScadenziarioConflict
+                from web.services.scadenza_data_manuale import revisione_data_manuale
+
+                revisione = revisione_data_manuale(sc)
+                if not revisione or form.get("lex_revisione_data") != revisione:
+                    return jsonify({"ok": False, "message": "La scadenza è cambiata. Riapri la proposta da Lex."}), 409
+                try:
+                    nuova_data = date.fromisoformat(form.get("data_scadenza", "")).isoformat()
+                    gs.aggiorna(id_sc, data_scadenza=nuova_data)
+                except ScadenziarioConflict:
+                    return jsonify({"ok": False, "message": "La scadenza è cambiata. Riapri la proposta da Lex."}), 409
+                except ValueError:
+                    return jsonify({"ok": False, "message": "Indica una data valida."}), 400
+                audit("scadenziario.modifica", "scadenza", id_sc)
+                sync_pubblica("modifica", "scadenze", id_sc)
+                return jsonify({"ok": True, "message": "Data della scadenza aggiornata.", "redirect": url_for("dettaglio_scadenza", id_sc=id_sc)})
             try:
                 calc_payload = None
                 if form.get("deadline_profile_code") or form.get("source_event_at"):
@@ -350,7 +354,18 @@ def register_scadenziario_routes(
         return redirect(url_for("modifica_scadenza", id_sc=id_sc))
     @app.route("/scadenziario/<id_sc>/completa", methods=["POST"])
     def completa_scadenza(id_sc):
+        from lex.fascicolo_accesso import fascicolo_accessibile
+
+        utente = g.get("utente_corrente")
+        if not utente or not utente.ha_permesso("scadenziario.scrivi"):
+            return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
         gs = get_scadenziario()
+        scadenza = gs.get(id_sc)
+        if scadenza and scadenza.id_fascicolo and (
+            not utente.ha_permesso("fascicoli.leggi")
+            or not fascicolo_accessibile(scadenza.id_fascicolo, carica=lambda fid: get_fascicoli().get(fid))
+        ):
+            return jsonify({"ok": False, "message": "Scadenza non disponibile."}), 404
         note = request.form.get("note", "")
         try:
             gs.completa(id_sc, note=note)

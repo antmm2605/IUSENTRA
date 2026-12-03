@@ -1377,6 +1377,7 @@ class GestioneEmailRicevute:
             "cestino":    sum(1 for e in emails if e.cartella == CartellaEmail.CESTINO),
             "pst":        sum(1 for e in emails if e.e_pst),
             "inbox":      sum(1 for e in emails if e.cartella == CartellaEmail.INBOX),
+            "bozze":      sum(1 for e in emails if e.cartella == CartellaEmail.BOZZE),
         }
 
     # ---- Azioni ----
@@ -1447,11 +1448,16 @@ class GestioneEmailRicevute:
             self._salva()
             self._invalida()
 
-    def elimina_definitivamente_multipla(self, ids_email: List[str]) -> dict[str, list[str]]:
+    def elimina_definitivamente_multipla(self, ids_email: List[str], *, cartella_attesa: CartellaEmail | None = None) -> dict[str, list[str]]:
         db = self._carica()
         updated: list[str] = []
         missing: list[str] = []
         seen: set[str] = set()
+
+        if cartella_attesa is not None and any(
+            ident not in db or db[ident].cartella != cartella_attesa for ident in ids_email
+        ):
+            raise ValueError("La selezione è cambiata. Riapri la proposta.")
 
         for raw_id in ids_email:
             id_email = str(raw_id or "").strip()
@@ -1473,9 +1479,14 @@ class GestioneEmailRicevute:
             self._invalida()
         return {"updated": updated, "missing": missing, "skipped": []}
 
-    def svuota_cestino(self) -> int:
+    def ids_nel_cestino(self) -> list[str]:
+        return sorted(k for k, messaggio in self._carica().items() if messaggio.cartella == CartellaEmail.CESTINO)
+
+    def svuota_cestino(self, *, ids_attesi: list[str] | None = None) -> int:
         db = self._carica()
-        da_eliminare = [k for k, v in db.items() if v.cartella == CartellaEmail.CESTINO]
+        da_eliminare = self.ids_nel_cestino()
+        if ids_attesi is not None and da_eliminare != ids_attesi:
+            raise ValueError("Il cestino è cambiato. Controlla il nuovo conteggio e riapri la proposta.")
         for k in da_eliminare:
             del db[k]
         if da_eliminare:

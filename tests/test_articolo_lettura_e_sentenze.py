@@ -84,3 +84,31 @@ def test_sentenze_dall_indice_precalcolato(monkeypatch):
     esito = normativa_sentenze.sentenze_per_articolo({"number": "13", "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2002-05-30;115",
                                                       "data_atto": "2002-05-30", "numero": "115"})
     assert esito["citazione"] == "art. 13 d.P.R. 115/2002" and esito["pronunce"][0]["numero"] == "12714"
+
+
+def test_lex_mostra_le_stesse_pronunce_della_scheda_normativa(monkeypatch, tmp_path):
+    import lex.harness.giurisprudenza as giur
+    from lex.normativa import consultazione
+    from tests.test_revisione_2410_sicurezza import _app
+    from tests.test_topbar_operational_api import _login
+    from web.services import normativa_sentenze
+
+    monkeypatch.setattr(giur, "per_norme", lambda _: None)
+    corpus = _corpus(tmp_path)
+    monkeypatch.setattr(normativa_sentenze, "_archivi", lambda: [("Cassazione (SentenzeWeb)", corpus)])
+    monkeypatch.setattr(consultazione, "dettaglio", lambda *_a, **_kw: {
+        "id": 2043, "number": "2043", "urn": "urn:nir:stato:regio.decreto:1942-03-16;262",
+        "text": "Testo di collaudo", "act_title": "Codice civile",
+    })
+    app = _app(tmp_path)
+    with app.test_client() as client:
+        _login(client)
+        nativo = client.get("/api/v1/ui/ricerca-legale/normativa/articoli/2043/sentenze").get_json()
+        lettura = client.post("/api/assistente/context", json={"question": "Leggi l’articolo normativo ID 2043"}).get_json()
+        azioni = lettura["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        comando = next(voce["prompt"] for voce in azioni if voce["label"] == "Mostra le sentenze sull’articolo")
+        esito = client.post("/api/assistente/context", json={"question": comando}).get_json()
+        blocchi = esito["lex_unified_chat"]["renderer_blocks"]
+        assert [b["title"] for b in blocchi if b["type"] == "client_card"] == [p["estremi"] for p in nativo["pronunce"]]
+        assert len(nativo["pronunce"]) == 2
+        assert nativo["avvertenza"] in next(b["text"] for b in blocchi if b["type"] == "document_text")

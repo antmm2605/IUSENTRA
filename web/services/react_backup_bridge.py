@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import json
+from hashlib import sha256
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Callable
@@ -18,7 +20,7 @@ _COMPONENT_LABELS = {
 }
 _CREATE_KEYS = {"type", "components", "note", "confirm"}
 _VERIFY_KEYS = {"backupId", "confirm"}
-_RESTORE_KEYS = {"backupId", "folder", "components", "overwrite", "confirm"}
+_RESTORE_KEYS = {"backupId", "folder", "components", "overwrite", "confirm", "includeBase"}
 
 
 def _iso_now() -> str:
@@ -86,6 +88,7 @@ def _record(row: Any) -> dict[str, Any]:
     return {
         "id": record_id,
         "createdAt": _text(getattr(row, "timestamp", "")),
+        "scheduledDay": _text(getattr(row, "giorno_pianificato", "")),
         "type": _enum(getattr(row, "tipo", "")),
         "state": state,
         "stateLabel": _state_label(state),
@@ -281,6 +284,19 @@ def _audit(
         return
 
 
+def anteprima_creazione_backup(manager: Any, tipo: TipoBackup | None = None, componenti: list[str] | None = None) -> dict[str, Any]:
+    opzioni = _component_options(manager)
+    configurazione = manager.config
+    records = manager.tutti()
+    snapshot = [configurazione.to_dict(), getattr(manager, "_percorsi", {}), [record.to_dict() for record in records]]
+    return {
+        "opzioni": opzioni,
+        "max_backup": configurazione.max_backup,
+        "da_ruotare": len(manager.copie_da_ruotare(tipo, componenti)) if tipo is not None else 0,
+        "revisione": sha256(json.dumps(snapshot, ensure_ascii=False, sort_keys=True).encode()).hexdigest(),
+    }
+
+
 def create_react_backup(
     *,
     get_backup: Callable[[], Any],
@@ -288,6 +304,7 @@ def create_react_backup(
     current_user: Any,
     payload: dict[str, Any],
     ip: str = "",
+    revisione_attesa: str | None = None,
 ) -> dict[str, Any]:
     if _backup_creation_disabled():
         return _result(
@@ -329,7 +346,16 @@ def create_react_backup(
     if errors:
         return _result(ok=False, message="Controlla i campi evidenziati.", errors=errors)
 
-    record = manager.esegui_backup(tipo=backup_type, componenti=components, nota=note)
+    from pct.prima_nota_transition import prima_nota_source_lock
+
+    with prima_nota_source_lock(manager.dir / manager.REGISTRO):
+        manager = get_backup()
+        if revisione_attesa is not None and anteprima_creazione_backup(manager)["revisione"] != revisione_attesa:
+            return _result(
+                ok=False, message="L’archivio o la configurazione backup sono cambiati. Riapri la proposta.",
+                errors={"revision": "Anteprima superata."},
+            )
+        record = manager.esegui_backup(tipo=backup_type, componenti=components, nota=note)
     backup_payload = _record(record)
     _audit(
         get_utenti=get_utenti,
@@ -355,6 +381,38 @@ def create_react_backup(
     )
 
 
+def elimina_backup_registrato(
+    *, get_backup: Callable[[], Any], backup_id: str, revisione_attesa: str | None = None,
+) -> dict[str, Any]:
+    from pct.prima_nota_transition import prima_nota_source_lock
+
+    manager = get_backup()
+    with prima_nota_source_lock(manager.dir / manager.REGISTRO):
+        manager = get_backup()
+        record = manager.get(backup_id)
+        if record is None:
+            return _result(ok=False, message="Backup non trovato.")
+        if revisione_attesa is not None and revisione_backup(record) != revisione_attesa:
+            return _result(ok=False, message="La copia backup è cambiata. Riapri la proposta.")
+        try:
+            manager.elimina(backup_id)
+        except ValueError as exc:
+            return _result(ok=False, message=_text(exc))
+    return _result(ok=True, message="Backup eliminato.")
+
+
+def revisione_backup(record: Any) -> str:
+    """Lega la conferma al registro e alla versione del file senza leggere l’archivio."""
+    percorso = Path(record.percorso_file)
+    try:
+        info = percorso.stat()
+        file_revision = (info.st_dev, info.st_ino, info.st_size, info.st_mtime_ns, info.st_ctime_ns)
+    except FileNotFoundError:
+        file_revision = None
+    dati = [record.to_dict(), file_revision]
+    return sha256(json.dumps(dati, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
 def verify_react_backup_integrity(
     *,
     get_backup: Callable[[], Any],
@@ -362,6 +420,7 @@ def verify_react_backup_integrity(
     current_user: Any,
     payload: dict[str, Any],
     ip: str = "",
+    revisione_attesa: str | None = None,
 ) -> dict[str, Any]:
     errors = _forbidden_fields(payload, _VERIFY_KEYS)
     backup_id = _text(payload.get("backupId", ""))
@@ -379,6 +438,12 @@ def verify_react_backup_integrity(
             ok=False,
             message="Backup non trovato.",
             errors={"backupId": "La copia indicata non esiste nel registro backup."},
+        )
+
+    if revisione_attesa is not None and revisione_backup(record) != revisione_attesa:
+        return _result(
+            ok=False, message="La copia backup è cambiata. Riapri la proposta.",
+            errors={"backupId": "Copia cambiata dopo la proposta."},
         )
 
     try:
@@ -427,6 +492,30 @@ def _restore_root(manager: Any) -> Path:
 cartella_ripristini = _restore_root
 
 
+def _destinazione_ripristino(manager: Any, folder: str) -> Path:
+    radice = _restore_root(manager)
+    destinazione = radice / folder
+    if (
+        radice.is_symlink() or destinazione.is_symlink()
+        or destinazione.resolve().parent != radice.resolve()
+        or destinazione.exists() and not destinazione.is_dir()
+    ):
+        raise ValueError("La destinazione del ripristino non è una cartella dedicata valida.")
+    return destinazione
+
+
+def revisione_ripristino_backup(manager: Any, record: Any, folder: str, *, includi_base: bool = False) -> str:
+    destinazione = _destinazione_ripristino(manager, folder)
+    elementi = []
+    if destinazione.is_dir():
+        for voce in sorted(destinazione.rglob("*")):
+            dati = voce.lstat()
+            elementi.append((voce.relative_to(destinazione).as_posix(), dati.st_mode, dati.st_size, dati.st_ctime_ns))
+    fonte_base = revisione_backup(manager.base_per_ripristino(record)) if includi_base else ""
+    snapshot = [revisione_backup(record), fonte_base, destinazione.exists(), elementi]
+    return sha256(json.dumps(snapshot, ensure_ascii=False).encode()).hexdigest()
+
+
 def restore_react_backup(
     *,
     get_backup: Callable[[], Any],
@@ -434,6 +523,7 @@ def restore_react_backup(
     current_user: Any,
     payload: dict[str, Any],
     ip: str = "",
+    revisione_attesa: str | None = None,
 ) -> dict[str, Any]:
     """Ripristino di un backup in una cartella dedicata, per il controllo prima dell'uso.
 
@@ -468,19 +558,38 @@ def restore_react_backup(
         errors["components"] = "Invia una lista di componenti valida."
     if errors:
         return _result(ok=False, message="Controlla i campi evidenziati.", errors=errors)
-    record = manager.get(backup_id)
-    if record is None:
-        return _result(ok=False, message="Backup non trovato.", errors={"backupId": "La copia indicata non esiste nel registro backup."})
-    destinazione = _restore_root(manager) / folder
+    from pct.prima_nota_transition import prima_nota_source_lock
+
+    record = None
     try:
-        esito = manager.ripristina(
-            backup_id,
-            str(destinazione),
-            componenti=components,
-            sovrascrivi=payload.get("overwrite") is True,
-        )
+        with prima_nota_source_lock(manager.dir / manager.REGISTRO):
+            manager = get_backup()
+            record = manager.get(backup_id)
+            if record is None:
+                return _result(ok=False, message="Backup non trovato.", errors={"backupId": "La copia indicata non esiste nel registro backup."})
+            if components and set(components) - set(record.componenti):
+                return _result(
+                    ok=False, message="Alcune parti indicate non esistono nella copia.",
+                    errors={"components": "Seleziona componenti presenti nel backup."},
+                )
+            destinazione = _destinazione_ripristino(manager, folder)
+            includi_base = payload.get("includeBase") is True
+            if revisione_attesa is not None and revisione_ripristino_backup(
+                manager, record, folder, includi_base=includi_base,
+            ) != revisione_attesa:
+                return _result(
+                    ok=False, message="La copia o la cartella di ripristino è cambiata. Riapri la proposta.",
+                    errors={"revision": "Anteprima superata."},
+                )
+            esito = manager.ripristina(
+                backup_id,
+                str(destinazione),
+                componenti=components,
+                sovrascrivi=payload.get("overwrite") is True,
+                includi_base=includi_base,
+            )
     except (ValueError, FileNotFoundError) as exc:
-        return _result(ok=False, message="Ripristino non eseguito.", errors={"_form": _text(exc) or "Ripristino non riuscito."}, backup=_record(record))
+        return _result(ok=False, message="Ripristino non eseguito.", errors={"_form": _text(exc) or "Ripristino non riuscito."}, backup=_record(record) if record is not None else None)
     _audit(
         get_utenti=get_utenti,
         current_user=current_user,

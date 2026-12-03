@@ -16,6 +16,10 @@ import re
 import unicodedata
 from types import SimpleNamespace
 from typing import Any, Callable
+from urllib.parse import quote, urlencode
+
+
+_CODICE_MODELLO_SCONOSCIUTO = "Il codice indicato non è presente nel catalogo atti."
 
 
 def clean_spaces(value: Any) -> str:
@@ -138,6 +142,126 @@ def _matches_query(row: Any, query: str) -> bool:
     return False
 
 
+_FASCICOLO_NOMINATO = re.compile(r"\s+(?:(?:nel|del|per il) fascicolo\s+|(?=(?:r g|rg)\s+(?:n\s+)?\d))")
+_CLIENTE_NOMINATO = re.compile(r"\b(?:per (?:il |la )?|del |della |di )cliente\s+(.+)$")
+_CLIENTE_PROCURA = re.compile(r"\bprocura alle liti (?:per (?:il |la )?|del |della |di )(?:cliente )?(.+)$")
+
+_COMANDO_REDAZIONE = (
+    r"(?:(?:ciao|buongiorno|per favore|gentilmente) )*"
+    r"(?:(?:genera|crea|prepara|redigi|compila|predisponi|stendi|produci|fammi|preparami|compilami)"
+    r"|(?:vorrei|voglio|puoi|potresti) (?:generare|creare|preparare|redigere|compilare)"
+    r"|mi serve|mi occorre) "
+)
+_FASCICOLO_CORRENTE = (
+    r"(?: (?:di|per|in) (?:questo|quel) fascicolo"
+    r"| (?:del|nel|per il) fascicolo (?:aperto|attivo|corrente))"
+)
+_REDAZIONE_FASCICOLO = re.compile(r"(?P<comando>" + _COMANDO_REDAZIONE + r".+?)" + _FASCICOLO_CORRENTE)
+_PROCURA_FASCICOLO = re.compile(
+    _COMANDO_REDAZIONE + r"(?:una |la )?procura alle liti(?P<relativo>" + _FASCICOLO_CORRENTE + r")?"
+)
+
+
+def redazione_del_fascicolo(query: str) -> str:
+    richiesta = _REDAZIONE_FASCICOLO.fullmatch(normalize_text(query))
+    return richiesta["comando"] if richiesta else ""
+
+
+def procura_del_fascicolo(query: str, *, solo_esplicita: bool = False) -> bool:
+    richiesta = _PROCURA_FASCICOLO.fullmatch(normalize_text(query))
+    return bool(richiesta and (richiesta["relativo"] or not solo_esplicita))
+
+
+
+_PAGINA_OPZIONI_ATTO = re.compile(r"\s*;\s*pagina alternative ([1-9]\d{0,4})[.!?]?\s*$", re.I)
+_OPZIONI_ATTO_PER_PAGINA = 6
+
+
+def _separa_pagina_opzioni(query: str) -> tuple[str, int]:
+    pagina = _PAGINA_OPZIONI_ATTO.search(query)
+    return (query[:pagina.start()].rstrip(), int(pagina[1])) if pagina else (query, 1)
+
+
+def riferimenti_anagrafici_atto(query: str) -> tuple[str, str]:
+    """Legge il cliente nominato e l'eventuale fascicolo senza usare le altre parole della domanda."""
+    query, _ = _separa_pagina_opzioni(query)
+    testo = redazione_del_fascicolo(query) or normalize_text(query)
+    trovato = _CLIENTE_NOMINATO.search(testo) or _CLIENTE_PROCURA.search(testo)
+    if not trovato:
+        return "", ""
+    cliente, *fascicoli = _FASCICOLO_NOMINATO.split(trovato[1], maxsplit=1)
+    riferimento = re.split(r"\s+contro\s+", cliente, maxsplit=1)[0].strip()
+    if riferimento.startswith(("fascicolo ", "rg ", "r g ")):
+        return "", ""
+    cliente = re.sub(r"^(?:codice fiscale|c f|cf|partita iva|p iva)\s+", "", riferimento)
+    fascicolo = re.split(r"\s+contro\s+", fascicoli[0], maxsplit=1)[0].strip() if fascicoli else ""
+    return cliente, fascicolo
+
+
+def fascicolo_nominato_corrisponde(row: Any, riferimento: str) -> bool:
+    if riferimento.startswith("id "):
+        return riferimento[3:].strip() == normalize_text(_id(row))
+    if re.match(r"(?:r g|rg)\s+", riferimento):
+        rg = re.fullmatch(
+            r"(?:r g|rg)\s+(?:n\s+)?(\d{1,9})"
+            r"(?:\s+(?:(?:del |(?:ed? )?anno ))?(\d{4}))?"
+            r"(?:\s+(?:presso (?:il |la |l )?|(?:con )?ufficio(?: giudiziario)? |(?:del|della) (?=tribunale|corte|giudice|procura|tar))(.+))?",
+            riferimento,
+        )
+        if rg is None:
+            return False
+        numero, anno, ufficio = rg.groups()
+        estremi = normalize_text(_value(row, "rg_completo", "numero_rg")).split()
+        numeri = [v for v in estremi if v.isdigit()]
+        anno_registrato = clean_spaces(_value(row, "anno_rg", "anno"))
+        if not numeri or int(numeri[0]) != int(numero):
+            return False
+        if anno and (anno_registrato or (numeri[1] if len(numeri) > 1 else "")) != anno:
+            return False
+        if ufficio:
+            from pct.pec_case_identity import ufficio_giudiziario_corrisponde
+
+            codice = normalize_text(_value(row, "codice_ufficio_portale"))
+            return ufficio == codice or ufficio_giudiziario_corrisponde(ufficio, _value(row, "tribunale"))
+        return True
+    return riferimento in {
+        normalize_text(_id(row)), normalize_text(_label(row)), normalize_text(_value(row, "numero", "rg_completo")),
+    }
+
+
+_CLIENTE_CON_IDENTIFICATIVO_FISCALE = re.compile(
+    r"(?P<nome>.+?)\s+(?:con\s+)?(?P<tipo>codice fiscale|c f|cf|partita iva|p iva)\s+(?P<valore>[a-z0-9]+)",
+)
+
+
+def clienti_per_riferimento(clienti: list[Any], riferimento: str) -> list[Any]:
+    if riferimento.startswith("id "):
+        id_cliente = riferimento[3:].strip()
+        return [cliente for cliente in clienti if id_cliente == normalize_text(_id(cliente))]
+    esatti = []
+    per_cognome = []
+    fiscale = _CLIENTE_CON_IDENTIFICATIVO_FISCALE.fullmatch(riferimento)
+    for cliente in clienti:
+        nome = normalize_text(_value(cliente, "nome"))
+        cognome = normalize_text(_value(cliente, "cognome"))
+        nominativi = {normalize_text(_label(cliente)), normalize_text(_value(cliente, "ragione_sociale"))}
+        if nome and cognome:
+            nominativi.update((f"{nome} {cognome}", f"{cognome} {nome}"))
+        codice_fiscale = normalize_text(_value(cliente, "codice_fiscale", "cf"))
+        partita_iva = normalize_text(_value(cliente, "partita_iva"))
+        if fiscale:
+            campo = partita_iva if fiscale["tipo"] in {"partita iva", "p iva"} else codice_fiscale
+            if fiscale["nome"] in nominativi and fiscale["valore"] == campo:
+                esatti.append(cliente)
+            continue
+        identificativi = {*nominativi, normalize_text(_id(cliente)), codice_fiscale, partita_iva}
+        if riferimento in identificativi:
+            esatti.append(cliente)
+        elif riferimento == cognome:
+            per_cognome.append(cliente)
+    return esatti or per_cognome
+
+
 def _field_list(fields: list[dict[str, Any]]) -> list[dict[str, Any]]:
     result: list[dict[str, Any]] = []
     for field_item in fields:
@@ -239,10 +363,17 @@ class ActContext:
     documents: list[Any] = field(default_factory=list)
     client_options: list[dict[str, Any]] = field(default_factory=list)
     case_options: list[dict[str, Any]] = field(default_factory=list)
+    options_page: int = 1
     missing: list[str] = field(default_factory=list)
     forbidden: bool = False
     permissions_scope: list[str] = field(default_factory=list)
     sources: list[dict[str, Any]] = field(default_factory=list)
+
+    def pagina_opzioni(self, opzioni: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], int, int]:
+        pagine = max(1, (len(opzioni) + _OPZIONI_ATTO_PER_PAGINA - 1) // _OPZIONI_ATTO_PER_PAGINA)
+        pagina = min(self.options_page, pagine)
+        inizio = (pagina - 1) * _OPZIONI_ATTO_PER_PAGINA
+        return opzioni[inizio:inizio + _OPZIONI_ATTO_PER_PAGINA], pagina, pagine
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -261,8 +392,8 @@ class ActContext:
             ) if isinstance(self.config.get(key), (str, int, float, bool))},
             "parti": [_as_dict(item) for item in self.parti],
             "documents": [_as_dict(item) for item in self.documents],
-            "client_options": list(self.client_options),
-            "case_options": list(self.case_options),
+            "client_options": self.pagina_opzioni(self.client_options)[0],
+            "case_options": self.pagina_opzioni(self.case_options)[0],
             "missing": list(self.missing),
             "forbidden": bool(self.forbidden),
             "permissions_scope": list(self.permissions_scope),
@@ -530,6 +661,13 @@ def search_template_models(query: str, *, limit: int = 8, model_code: str = "") 
     return matches[: max(1, int(limit or 8))]
 
 
+def codice_modello_esplicito(query: str) -> str:
+    scelta_esplicita = re.search(
+        r"\bmodello\s+([a-z0-9]+(?:_[a-z0-9]+)+)\b", query, flags=re.IGNORECASE,
+    )
+    return scelta_esplicita.group(1).upper() if scelta_esplicita else ""
+
+
 def resolve_template_for_query(query: str, context: dict[str, Any] | None = None) -> TemplateMatch:
     context = dict(context or {})
     active = context.get("active_context") if isinstance(context.get("active_context"), dict) else {}
@@ -539,7 +677,13 @@ def resolve_template_for_query(query: str, context: dict[str, Any] | None = None
         or active.get("modelCode")
         or context.get("template_model_code")
     )
-    matches = search_template_models(query, limit=8, model_code=requested_code)
+    codice_scelto = codice_modello_esplicito(query)
+    matches = search_template_models(query, limit=8, model_code=codice_scelto or requested_code)
+    if codice_scelto:
+        return next(
+            (match for match in matches if match.model_code == codice_scelto),
+            TemplateMatch(found=False, reason=_CODICE_MODELLO_SCONOSCIUTO),
+        )
     if not matches:
         return TemplateMatch(found=False, reason="Nessun modello reale del catalogo atti corrisponde alla richiesta.")
     top = matches[0]
@@ -656,9 +800,28 @@ def _case_belongs_to_client(fascicolo: Any, cliente: Any) -> bool:
 
 
 def _option(row: Any, kind: str) -> dict[str, Any]:
+    label = _label(row) or _id(row)
+    if kind == "fascicolo":
+        rg = re.sub(r"^R\.?\s*G\.?\s+", "", clean_spaces(_value(row, "rg_completo")), flags=re.I)
+        if not rg:
+            rg = "/".join(filter(None, (clean_spaces(_value(row, "numero_rg")), clean_spaces(_value(row, "anno_rg")))))
+        ufficio = clean_spaces(_value(row, "tribunale") or _value(row, "codice_ufficio_portale"))
+        registro = clean_spaces(_value(row, "registro_portale"))
+        sub_procedimento = clean_spaces(_value(row, "sub_procedimento"))
+        label = " · ".join(filter(None, (
+            label, f"R.G. {rg}" if rg else "", ufficio, registro,
+            f"Subprocedimento {sub_procedimento}" if sub_procedimento else "",
+        )))
+    if kind == "cliente":
+        partita_iva = clean_spaces(_value(row, "partita_iva"))
+        codice_fiscale = clean_spaces(_value(row, "codice_fiscale", "cf"))
+        if partita_iva:
+            label += f" · P. IVA …{partita_iva[-4:]}"
+        elif codice_fiscale:
+            label += f" · C.F. …{codice_fiscale[-4:]}"
     return {
         "id": _id(row),
-        "label": _label(row) or _id(row),
+        "label": label,
         "kind": kind,
         "href": f"/clienti/{_id(row)}" if kind == "cliente" else f"/fascicoli/{_id(row)}",
     }
@@ -683,12 +846,14 @@ def resolve_act_context(
 ) -> ActContext:
     context = dict(context or {})
     scope = list(permissions_scope or [])
+    query, options_page = _separa_pagina_opzioni(query)
     result = ActContext(
         tenant_id=clean_spaces(tenant_id),
         user_id=clean_spaces(user_id),
         client_id=clean_spaces(client_id),
         fascicolo_id=clean_spaces(fascicolo_id),
         permissions_scope=scope,
+        options_page=options_page,
     )
     if not result.tenant_id or not result.user_id:
         result.forbidden = True
@@ -720,6 +885,19 @@ def resolve_act_context(
             if _id(cliente) and not _find_record_by_id(clients, _id(cliente)):
                 clients.insert(0, cliente)
 
+    riferimento_cliente, riferimento_fascicolo = riferimenti_anagrafici_atto(query)
+    if riferimento_cliente:
+        corrispondenze = clienti_per_riferimento(clients, riferimento_cliente)
+        if len(corrispondenze) != 1:
+            result.client_id = result.fascicolo_id = ""
+            result.client_options = [_option(row, "cliente") for row in corrispondenze]
+            result.missing.append("cliente")
+            return result
+        result.client_id = _id(corrispondenze[0])
+        fascicolo_attivo = _find_record_by_id(cases, result.fascicolo_id)
+        if not _case_belongs_to_client(fascicolo_attivo, corrispondenze[0]) or riferimento_fascicolo:
+            result.fascicolo_id = ""
+
     result.cliente = _find_record_by_id(clients, result.client_id)
     result.fascicolo = _find_record_by_id(cases, result.fascicolo_id)
     if result.fascicolo and not result.cliente:
@@ -728,11 +906,13 @@ def resolve_act_context(
         result.client_id = _id(result.cliente) or linked_client_id
     if result.cliente and not result.fascicolo:
         linked_cases = [row for row in cases if _case_belongs_to_client(row, result.cliente)]
+        if riferimento_fascicolo:
+            linked_cases = [row for row in linked_cases if fascicolo_nominato_corrisponde(row, riferimento_fascicolo)]
         if len(linked_cases) == 1:
             result.fascicolo = linked_cases[0]
             result.fascicolo_id = _id(result.fascicolo)
         elif len(linked_cases) > 1:
-            result.case_options = [_option(row, "fascicolo") for row in linked_cases[:6]]
+            result.case_options = [_option(row, "fascicolo") for row in linked_cases]
 
     if not result.cliente:
         client_matches = [row for row in clients if _matches_query(row, query)]
@@ -740,8 +920,8 @@ def resolve_act_context(
             result.cliente = client_matches[0]
             result.client_id = _id(result.cliente)
         elif len(client_matches) > 1:
-            result.client_options = [_option(row, "cliente") for row in client_matches[:6]]
-    if not result.fascicolo:
+            result.client_options = [_option(row, "cliente") for row in client_matches]
+    if not result.fascicolo and not riferimento_cliente:
         case_matches = [row for row in cases if _matches_query(row, query)]
         if result.cliente:
             case_matches = [row for row in case_matches if _case_belongs_to_client(row, result.cliente)]
@@ -749,7 +929,7 @@ def resolve_act_context(
             result.fascicolo = case_matches[0]
             result.fascicolo_id = _id(result.fascicolo)
         elif len(case_matches) > 1:
-            result.case_options = [_option(row, "fascicolo") for row in case_matches[:6]]
+            result.case_options = [_option(row, "fascicolo") for row in case_matches]
 
     if not result.cliente:
         result.missing.append("cliente")
@@ -828,6 +1008,8 @@ def build_prefill(
             missing.append({key: row[key] for key in ("name", "label")})
         else:
             filled.append(row)
+    if payload.get("_client_legal_entity") and not payload.get("_client_representative"):
+        missing.append({"name": "_client_representative", "label": "Nome del legale rappresentante"})
     return PrefillResult(
         model_code=clean_spaces(model_code),
         payload=payload,
@@ -1193,7 +1375,38 @@ def build_template_actions(
         _action("open_template_catalog", "Apri catalogo", "open", href=metadata.get("catalog_url") or f"/template-atti/catalogo?scheda={code}"),
         _action("open_template_compiler", "Apri compilatore", "open", href=(metadata.get("compile_url") or f"/template-atti/compila/{code}") + suffix),
     ]
+    if (re.fullmatch(r"[a-z0-9_]{1,60}", code, re.I) and prefill and act_context.cliente
+            and act_context.client_id and not act_context.forbidden):
+        parametri = {"id_cliente": act_context.client_id}
+        if act_context.fascicolo_id:
+            parametri["id_fascicolo"] = act_context.fascicolo_id
+        titolo_download = "Scarica bozza RTF della procura" if code == "CIV_PROC_001" else "Scarica bozza RTF"
+        actions.append(_action(
+            "download_bozza_rtf", titolo_download, "download",
+            href=f"/template-atti/compila/{code}/bozza-rtf?{urlencode(parametri)}",
+        ))
+        if act_context.fascicolo_id:
+            comando = (f"Salva la bozza di procura nel fascicolo id {act_context.fascicolo_id}"
+                       if code == "CIV_PROC_001"
+                       else f"Salva la bozza del modello {code} nel fascicolo id {act_context.fascicolo_id}")
+            actions.append({
+                "id": "save_template_in_case", "label": "Salva bozza nel fascicolo", "prompt": comando,
+            })
     if prefill and prefill.missing_fields:
+        if (act_context.client_id and act_context.cliente and not act_context.forbidden
+                and any(campo["name"] == "_client_representative" for campo in prefill.missing_fields)):
+            if _scope_allows(act_context.permissions_scope, "clienti.scrivi"):
+                actions.append(_action(
+                    "complete_company_representative", "Completa il rappresentante in anagrafica", "open",
+                    href=f"/clienti/{quote(act_context.client_id, safe='')}/modifica",
+                ))
+            riferimento = f"per il cliente id {act_context.client_id}"
+            if act_context.fascicolo_id:
+                riferimento += f" nel fascicolo id {act_context.fascicolo_id}"
+            actions.append({
+                "id": "refresh_draft_from_client", "label": "Aggiorna l’anteprima dall’anagrafica",
+                "prompt": f"Genera l’atto modello {code} {riferimento}",
+            })
         actions.append(
             _action(
                 "complete_missing_fields",
@@ -1239,9 +1452,17 @@ def build_template_actions(
     return actions
 
 
-def _azioni_varianti(template: TemplateMatch) -> list[dict[str, Any]]:
+def _azioni_varianti(template: TemplateMatch, act_context: ActContext | None = None) -> list[dict[str, Any]]:
     from pct.template_atti_compiler_bindings import compiler_alias_specs, catalog_core_compiler_alias_specs
     from pct.compilatore_atti import get_modello
+
+    parametri = {}
+    if act_context and not act_context.forbidden:
+        if act_context.cliente and act_context.client_id:
+            parametri["id_cliente"] = act_context.client_id
+        if act_context.fascicolo and act_context.fascicolo_id:
+            parametri["id_fascicolo"] = act_context.fascicolo_id
+    suffisso = "?" + urlencode(parametri) if parametri else ""
 
     bindings = compiler_alias_specs() + catalog_core_compiler_alias_specs()
     binding = next((b for b in bindings if b["compiler_code"] == template.model_code), None)
@@ -1259,7 +1480,7 @@ def _azioni_varianti(template: TemplateMatch) -> list[dict[str, Any]]:
                 if area:
                     title += " — " + area.capitalize()
             visti.add(code)
-            risultati.append(_action("choose_model_" + code, title, "open", href="/template-atti/compila/" + code))
+            risultati.append(_action("choose_model_" + code, title, "open", href="/template-atti/compila/" + code + suffisso))
     if template.ambiguous:
         return risultati[:6]
     base_model = get_modello(base) or {}
@@ -1285,7 +1506,7 @@ def _azioni_varianti(template: TemplateMatch) -> list[dict[str, Any]]:
         if code in visti:
             continue
         visti.add(code)
-        risultati.append(_action("choose_model_" + code, title, "open", href="/template-atti/compila/" + code))
+        risultati.append(_action("choose_model_" + code, title, "open", href="/template-atti/compila/" + code + suffisso))
         if len(risultati) >= 6:
             break
     return risultati[:6]
@@ -1398,7 +1619,8 @@ def run_template_act_workflow(request: Any, context: dict[str, Any], evidence: d
     template_items = [item for item in items if clean_spaces(getattr(item, "source_type", "")).lower() == "template_atto"]
     selected_item = next((item for item in template_items
                           if clean_spaces((getattr(item, "metadata", {}) or {}).get("model_code") or getattr(item, "source_id", "")) == template.model_code), None)
-    if selected_item is None and not template.found and template_items:
+    if (selected_item is None and not template.found and template_items
+            and template.reason != _CODICE_MODELLO_SCONOSCIUTO):
         selected_item = template_items[0]
     if selected_item is not None:
         item = selected_item
@@ -1414,7 +1636,8 @@ def run_template_act_workflow(request: Any, context: dict[str, Any], evidence: d
             options=template.options,
             metadata=item_meta,
         )
-    explicit_create = _is_explicit_editor_creation(query, metadata)
+    comando_originale, _ = _separa_pagina_opzioni(query)
+    explicit_create = query == comando_originale and _is_explicit_editor_creation(query, metadata)
     lookup_only = _is_lookup_only(query)
     case_id = clean_spaces(
         getattr(request, "fascicolo_id", "")
@@ -1445,7 +1668,11 @@ def run_template_act_workflow(request: Any, context: dict[str, Any], evidence: d
     validation: ValidationResult | None = None
     created: CreatedDocumentResult | None = None
     compliance: Any = None
-    if template.found and not lookup_only and not act_context.forbidden and not act_context.client_options and not act_context.case_options and act_context.cliente and act_context.fascicolo and not template.ambiguous:
+    riferimento_cliente, riferimento_fascicolo = riferimenti_anagrafici_atto(query)
+    prefill_da_anagrafica = bool(riferimento_cliente and not riferimento_fascicolo)
+    if (template.found and not lookup_only and not act_context.forbidden and not act_context.client_options
+            and not act_context.case_options and act_context.cliente
+            and (act_context.fascicolo or prefill_da_anagrafica) and not template.ambiguous):
         prefill = build_prefill(template.model_code, act_context.fascicolo, act_context.cliente, act_context.utente, act_context.config,
                                 act_context.parti_ruoli or act_context.parti)
         manual_payload = metadata.get("template_payload") if isinstance(metadata.get("template_payload"), dict) else {}
@@ -1496,7 +1723,7 @@ def run_template_act_workflow(request: Any, context: dict[str, Any], evidence: d
         explicit_create=explicit_create,
         compliance=compliance,
     ) if template.found else []
-    varianti = _azioni_varianti(template) if template.found and not act_context.forbidden else []
+    varianti = _azioni_varianti(template, act_context) if template.found and not act_context.forbidden else []
     source_rows = _source_rows(template, act_context)
     blocks = build_template_message_blocks(
         template=template,
@@ -1507,11 +1734,15 @@ def run_template_act_workflow(request: Any, context: dict[str, Any], evidence: d
         source_rows=source_rows,
     )
 
-    if len(varianti) > 1 or (varianti and varianti[0].get("href") != "/template-atti/compila/" + template.model_code):
+    if len(varianti) > 1 or (varianti and varianti[0]["href"].partition("?")[0] != "/template-atti/compila/" + template.model_code):
         blocks.insert(0, {"type":"actions", "title":"Scegli il modello da produrre", "items":varianti})
     if not template.found:
+        motivo = (
+            _CODICE_MODELLO_SCONOSCIUTO if template.reason == _CODICE_MODELLO_SCONOSCIUTO
+            else "Non ho trovato un modello reale del catalogo atti compatibile con la richiesta."
+        )
         answer = (
-            "Non ho trovato un modello reale del catalogo atti compatibile con la richiesta. "
+            f"{motivo} "
             "Non genero un atto libero: apri il catalogo o indica il modello da usare."
         )
         confidence = 0.34
@@ -1535,19 +1766,61 @@ def run_template_act_workflow(request: Any, context: dict[str, Any], evidence: d
         confidence = 0.5
         answer_mode = "needs_review"
     elif act_context.client_options or act_context.case_options:
-        choices = act_context.client_options or act_context.case_options
+        alternative = act_context.client_options or act_context.case_options
+        choices, pagina, pagine = act_context.pagina_opzioni(alternative)
         lines = ["Ho trovato più dati compatibili e non scelgo al posto tuo."]
-        for option in choices[:6]:
-            lines.append(f"- {option.get('label')}")
+        base = f"Genera l’atto modello {template.model_code} per il cliente id"
+        scelte = []
+        for option in choices:
+            identificativo = option["id"]
+            etichetta = option["label"]
+            lines.append(f"- {etichetta}")
+            if not identificativo:
+                continue
+            if act_context.client_options:
+                prompt = f"{base} {identificativo}"
+                if riferimento_fascicolo:
+                    prompt += f" nel fascicolo {riferimento_fascicolo}"
+            else:
+                prompt = f"{base} {act_context.client_id} nel fascicolo id {identificativo}"
+            if act_context.client_options or act_context.client_id:
+                scelte.append({"label": f"{etichetta} · ID {identificativo}", "prompt": prompt})
+        if pagine > 1:
+            lines.insert(1, f"Alternative {len(alternative)}. Pagina {pagina} di {pagine}.")
+            for etichetta, numero in (("Pagina precedente", pagina - 1), ("Pagina successiva", pagina + 1)):
+                if 1 <= numero <= pagine:
+                    scelte.append({"label": etichetta, "prompt": f"{comando_originale}; pagina alternative {numero}"})
+        if scelte:
+            blocco_scelte = {
+                "type": "actions",
+                "title": "Scegli il cliente" if act_context.client_options else "Scegli il fascicolo",
+                "items": scelte,
+            }
+            blocks.insert(1, blocco_scelte)
         lines.append("Scegli il cliente o il fascicolo corretto prima della precompilazione.")
         answer = "\n".join(lines)
         confidence = 0.58
+        answer_mode = "needs_review"
+    elif prefill is not None and prefill_da_anagrafica and not act_context.fascicolo:
+        missing_labels = _field_names(prefill.missing_fields, limit=8)
+        lines = [
+            f"Ho precompilato i campi anagrafici di {_label(act_context.cliente)} nel modello {template.name} ({template.model_code}).",
+            "Quale fascicolo o procedimento vuoi collegare? Puoi completare i dati della controversia nel compilatore.",
+            "Nessuna bozza è stata creata.",
+        ]
+        if missing_labels:
+            lines.append("Campi da completare: " + ", ".join(missing_labels) + ".")
+        answer = "\n".join(lines)
+        confidence = 0.7
         answer_mode = "needs_review"
     elif not act_context.cliente or not act_context.fascicolo:
         if not act_context.cliente:
             answer = (f"Posso aiutarti a preparare {template.name.lower()}. Per quale cliente la vuoi preparare? "
                       "Seleziona il cliente e il fascicolo nella redazione guidata: recupererò i dati già presenti "
                       "e ti chiederò soltanto quelli mancanti. Nessuna bozza è stata creata.")
+        elif riferimento_fascicolo:
+            answer = (f"Non ho trovato un fascicolo visibile di {_label(act_context.cliente)} che corrisponda "
+                      "ai riferimenti indicati. Controlla il numero, l’anno e l’ufficio giudiziario.")
         else:
             answer = (f"Posso preparare {template.name.lower()} per {_label(act_context.cliente)}. "
                       "Quale fascicolo o procedimento vuoi collegare? Dopo la selezione recupererò i dati "
@@ -1594,6 +1867,17 @@ def run_template_act_workflow(request: Any, context: dict[str, Any], evidence: d
         answer = "\n".join(lines)
         confidence = float(reliability or (0.78 if missing_labels else 0.88))
         answer_mode = "grounded" if not missing_labels else "needs_review"
+
+    if (prefill is not None and template.model_code == "CIV_PROC_001"
+            and (riferimento_cliente or (act_context.fascicolo and procura_del_fascicolo(query)))
+            and not (created and created.ok)):
+        dati_anteprima = dict(prefill.payload)
+        if not act_context.fascicolo and dati_anteprima.get("subject") == template.name:
+            dati_anteprima["subject"] = ""
+        anteprima = render_template_act(template.model_code, dati_anteprima)
+        if anteprima.ok and anteprima.text:
+            titolo = "Anteprima della procura da verificare" if validation and validation.ok else "Anteprima della procura da completare"
+            answer = f"{answer}\n\n**{titolo}**\n\n{anteprima.text}"
 
     deadline_result = {}
     if (prefill is not None and act_context.fascicolo and not lookup_only

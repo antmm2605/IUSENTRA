@@ -400,6 +400,34 @@ class EmailMailboxRepository:
                 records.update((str(row[0]), json.loads(row[1])) for row in rows)
         return _validate(records)
 
+    def load_by_subject(self, subject: str, *, limit: int = 9):
+        """Ricerca esatta nell'oggetto, limitata alla casella dello studio."""
+        self._assert_initialized()
+        field = (
+            "CAST(payload_json AS JSON)->>'oggetto'"
+            if getattr(self.db, "backend_kind", "") == "postgresql" or hasattr(self.db.conn, "_backend")
+            else "json_extract(payload_json, '$.oggetto')"
+        )
+        rows = self.db.conn.execute(
+            "SELECT message_key,payload_json FROM email_mailbox_records "
+            f"WHERE tenant_key=? AND mailbox_kind=? AND lower(trim({field}))=lower(trim(?)) "
+            "ORDER BY message_date DESC, message_key LIMIT ?",
+            (self.tenant, self.kind, subject, max(1, min(int(limit), 100))),
+        ).fetchall()
+        return _validate({str(row[0]): json.loads(row[1]) for row in rows})
+
+    def load_candidates_for_judgment(self, year: int):
+        """Preselezione circoscritta alla casella; il matching del PDF è a valle."""
+        self._assert_initialized()
+        rows = self.db.conn.execute(
+            "SELECT message_key,payload_json FROM email_mailbox_records "
+            "WHERE tenant_key=? AND mailbox_kind=? AND folder IN ('INBOX','ARCHIVIO') "
+            "AND payload_json LIKE ? AND lower(payload_json) LIKE ? "
+            "ORDER BY message_date DESC, message_key LIMIT 201",
+            (self.tenant, self.kind, f"%{int(year)}%", "%sentenz%"),
+        ).fetchall()
+        return _validate({str(row[0]): json.loads(row[1]) for row in rows})
+
     def save(self, records, *, actor_key='system', action='save', reload_records=True, required_folder=None):
         records = _validate(records)
         if self.original is None:

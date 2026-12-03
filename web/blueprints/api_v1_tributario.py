@@ -15,6 +15,8 @@ from typing import Any, Callable
 
 from flask import Blueprint, Response, current_app, jsonify, request
 
+from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+
 from pct.ptt_sigit import catalogo
 from web.blueprints.api_v1_react import _api_key_valida, _audit_event, _richiedi_auth, _session_user_can
 from web.services import ptt_sigit_azioni as azioni
@@ -30,6 +32,8 @@ def _risposta(func: Callable[..., Any]) -> Callable[..., Any]:
             return func(*args, **kwargs)
         except LookupError as exc:
             return jsonify(ok=False, message=str(exc).strip("'")), 404
+        except ClassificazioneDepositoAggiornata as exc:
+            return jsonify(ok=False, message=str(exc)), 409
         except ValueError as exc:
             return jsonify(ok=False, message=str(exc)), 400
         except Exception:
@@ -76,7 +80,10 @@ def catalogo_ptt():
 def panoramica():
     from web.services.ptt_sigit_panoramica import panoramica as costruisci
 
-    return jsonify(costruisci())
+    api_key = _api_key_valida()
+    if not (api_key or _session_user_can("fascicoli.leggi")):
+        return jsonify(ok=False, message="Operazione non autorizzata."), 403
+    return jsonify(costruisci(api_key=api_key))
 
 
 @api_v1_tributario.get("/catalogo-apertura")
@@ -99,6 +106,8 @@ def connessione():
 @_richiedi_auth
 @_risposta
 def quadro(fid: str):
+    if not (_api_key_valida() or _session_user_can("fascicoli.leggi")):
+        return jsonify(ok=False, message="Operazione non autorizzata."), 403
     return jsonify(contesto.quadro(fid, _tipo()))
 
 
@@ -107,9 +116,13 @@ def quadro(fid: str):
 @_scrittura
 @_risposta
 def procedimento(fid: str):
-    azioni.salva_procedimento(fid, _json())
-    _audit_event("ptt_sigit_procedimento", "fascicolo", fid, str(sorted(_json())))
+    salva_procedimento_con_audit(fid, _json())
     return jsonify(contesto.quadro(fid, _tipo()))
+
+
+def salva_procedimento_con_audit(fid: str, dati: dict[str, Any], *, campi_attesi: dict[str, Any] | None = None) -> None:
+    azioni.salva_procedimento(fid, dati, campi_attesi=campi_attesi)
+    _audit_event("ptt_sigit_procedimento", "fascicolo", fid, str(sorted(dati)))
 
 
 @api_v1_tributario.post("/fascicoli/<fid>/documenti/<documento>")
@@ -119,7 +132,8 @@ def procedimento(fid: str):
 def documento(fid: str, documento: str):
     dati = _json()
     azioni.ruolo_documento(fid, documento, str(dati.get("ruolo") or ""), str(dati.get("tipologia") or ""),
-                           str(dati.get("descrizione") or ""))
+                           str(dati.get("descrizione") or ""),
+                           revisione_attesa=str(dati.get("revision") or "") if "revision" in dati else None)
     return jsonify(contesto.quadro(fid, _tipo()))
 
 
@@ -137,7 +151,14 @@ def controllo(fid: str):
 @_richiedi_auth
 @_risposta
 def pacchetto(fid: str):
-    dati, nome = azioni.pacchetto(fid)
+    from web.services.deposito_route_helpers import PacchettoDepositoAggiornato
+
+    if not (_api_key_valida() or _session_user_can("fascicoli.leggi")):
+        return jsonify(ok=False, message="Operazione non autorizzata."), 403
+    try:
+        dati, nome = azioni.pacchetto(fid, revisione_attesa=request.args.get("revisione"))
+    except PacchettoDepositoAggiornato as exc:
+        return jsonify(ok=False, message=str(exc)), 409
     _audit_event("ptt_sigit_pacchetto", "fascicolo", fid, nome)
     return _scarica(dati, nome, "application/zip")
 
@@ -147,9 +168,19 @@ def pacchetto(fid: str):
 @_scrittura
 @_risposta
 def termine(fid: str, termine: str):
-    esito = azioni.registra_termine(fid, termine)
-    _audit_event("ptt_sigit_termine", "fascicolo", fid, termine)
-    return jsonify(esito)
+    dati = _json()
+    revisione = str(dati.get("revision") or "") if "revision" in dati else None
+    try:
+        return jsonify(registra_termine_con_audit(fid, termine, revisione_attesa=revisione))
+    except azioni.TerminePttAggiornato as exc:
+        return jsonify(ok=False, message=str(exc)), 409
+
+
+def registra_termine_con_audit(fid: str, termine: str, *, revisione_attesa: str | None = None) -> dict[str, Any]:
+    esito = azioni.registra_termine(fid, termine, revisione_attesa=revisione_attesa)
+    if not esito["gia"]:
+        _audit_event("ptt_sigit_termine", "fascicolo", fid, termine)
+    return esito
 
 
 @api_v1_tributario.post("/fascicoli/<fid>/depositi")
@@ -157,6 +188,10 @@ def termine(fid: str, termine: str):
 @_scrittura
 @_risposta
 def deposito(fid: str):
-    voce = azioni.aggiorna_deposito(fid, _json())
+    return jsonify({"ok": True, "deposito": aggiorna_deposito_con_audit(fid, _json())})
+
+
+def aggiorna_deposito_con_audit(fid: str, dati: dict[str, Any]) -> dict[str, Any]:
+    voce = azioni.aggiorna_deposito(fid, dati)
     _audit_event("ptt_sigit_deposito", "fascicolo", fid, str(voce.get("stato")))
-    return jsonify({"ok": True, "deposito": voce})
+    return voce

@@ -59,6 +59,10 @@ export function useInvoiceReceiptCommand(data: InvoiceReceiptsSummary | null, up
     catch { setStorageError('La bozza resta aperta ma non può essere conservata. Riprova il recupero prima di inviare.') }
   }
   function change(field: keyof ReceiptFields, value: string) { preserve({ ...form, [field]: value }) }
+  function startReceipt(fields: Pick<ReceiptFields, 'amount' | 'date' | 'method'>, expectedRevision: string) {
+    if (!data || !data.can_write || pending || busy || revision || storageError || expectedRevision !== data.revision) return
+    preserve({ ...empty(), ...fields }, expectedRevision)
+  }
   function startReversal(receipt: InvoiceReceipt) {
     if (!data || pending || busy) return
     if (receipt.provider_confirmed) { setMessage('Il pagamento è confermato dal gestore. Un rimborso richiede il relativo riscontro, non uno storno manuale.'); return }
@@ -105,7 +109,7 @@ export function useInvoiceReceiptCommand(data: InvoiceReceiptsSummary | null, up
       if (mounted.current) setMessage(error instanceof Error ? error.message : 'Esito non confermato: conserva la bozza e verifica il salvataggio.')
     } finally { submitting.current = false; if (mounted.current) setBusy(false) }
   }
-  return { form, change, cancel, startReversal, submit, pending, storageError, recoverStorage, message, busy, conflict,
+  return { form, change, cancel, startReceipt, startReversal, submit, pending, storageError, recoverStorage, message, busy, conflict,
     review: () => { if (data) preserve(form, data.revision) },
     ready: active.current === `${scope}:${invoiceId}`, hasDraft: Boolean(revision) }
 }

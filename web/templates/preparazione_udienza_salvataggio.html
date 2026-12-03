@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Salvataggio della preparazione d’udienza</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/preparazione_udienza_salvataggio.css') }}">
+</head>
+<body>
+  <main>
+    <h1>Salvataggio della preparazione d’udienza</h1>
+    <p role="alert">{{ errore }}</p>
+    {% if testo %}
+      <label for="dati-inviati">Dati inviati</label>
+      <textarea id="dati-inviati" rows="10" readonly>{{ testo }}</textarea>
+    {% endif %}
+    <nav aria-label="Azioni per il salvataggio">
+      {% if recuperabile %}
+        <form method="post">
+          {% for nome, valore in campi %}
+            <input type="hidden" name="{{ nome }}" value="{{ valore }}">
+          {% endfor %}
+          <button type="submit">Recupera lo stesso salvataggio</button>
+        </form>
+      {% endif %}
+      <a href="{{ ritorno }}">Torna alla preparazione</a>
+    </nav>
+  </main>
+</body>
+</html>

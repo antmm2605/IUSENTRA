@@ -23,6 +23,7 @@ _INSECURE_SECRET_MARKERS = (
 )
 
 _CSRF_PROTECTED_ENDPOINTS = {
+    "api_v1_react.fascicolo_regia_carica_ricevuta",
     "api_editor_rtf",
     "api_editor_lingua",
     "login",

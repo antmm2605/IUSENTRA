@@ -24,10 +24,10 @@ export const patApi = {
   connessione: (signal?: AbortSignal) => ensureJson<Connessione>(`${radice}/connessione`, { signal }),
   quadro: (fid: string, tipo: string, signal?: AbortSignal) => ensureJson<QuadroPat>(`${base(fid)}?tipo=${encodeURIComponent(tipo)}`, { signal }),
   procedimento: (fid: string, tipo: string, dati: Record<string, unknown>) => invia<QuadroPat>(`${base(fid)}/procedimento?tipo=${tipo}`, dati),
-  parte: (fid: string, tipo: string, soggetto: string, ruolo: string) =>
-    invia<QuadroPat>(`${base(fid)}/parti/${encodeURIComponent(soggetto)}?tipo=${tipo}`, { ruolo }),
-  documento: (fid: string, tipo: string, documento: string, ruolo: string, descrizione: string) =>
-    invia<QuadroPat>(`${base(fid)}/documenti/${encodeURIComponent(documento)}?tipo=${tipo}`, { ruolo, descrizione }),
+  parte: (fid: string, tipo: string, soggetto: string, ruolo: string, revision?: string) =>
+    invia<QuadroPat>(`${base(fid)}/parti/${encodeURIComponent(soggetto)}?tipo=${tipo}`, { ruolo, revision }),
+  documento: (fid: string, tipo: string, documento: string, ruolo: string, descrizione: string, revision?: string) =>
+    invia<QuadroPat>(`${base(fid)}/documenti/${encodeURIComponent(documento)}?tipo=${tipo}`, { ruolo, descrizione, revision }),
   excel: (fid: string, ruolo: string) => `${base(fid)}/excel-parti/${ruolo}`,
   pacchetto: (fid: string) => `${base(fid)}/pacchetto`,
   riepilogo: (fid: string, file: File, tipo: string) => {

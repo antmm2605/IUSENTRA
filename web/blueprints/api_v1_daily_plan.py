@@ -18,6 +18,7 @@ from flask import Blueprint, current_app, g, jsonify, request
 from pct.daily_plan.clock import system_clock
 from web.services.feature_flags import feature_disabled_response, is_feature_enabled
 from web.services.react_daily_plan_bridge import (
+    DAILY_PLAN_READ_PERMISSIONS as READ_PERMISSIONS,
     DOMAIN_ACTIONS,
     STATUS_ACTIONS,
     apply_daily_plan_status_action,
@@ -36,7 +37,6 @@ from web.services.tenant_api_auth import api_key_valid_for_request
 
 api_v1_daily_plan = Blueprint("api_v1_daily_plan", __name__, url_prefix="/api/v1/ui")
 
-READ_PERMISSIONS = ("agenda.leggi", "scadenziario.leggi")
 WRITE_PERMISSIONS = ("agenda.leggi", "scadenziario.leggi")
 ADMIN_PERMISSION = "admin.leggi"
 
@@ -339,15 +339,17 @@ def daily_plan_refresh():
         if target < today:
             raise ValueError("La data del piano non può essere precedente a oggi.")
         target_date = target.isoformat()
-        outcome = enqueue_daily_plan_refresh(
-            mode=mode,
-            actor=_actor_label(),
-            target_date=target_date,
-            idempotency_key=idempotency_key,
-        )
+        outcome = richiedi_aggiornamento_piano(mode=mode, target_date=target_date, idempotency_key=idempotency_key)
     except Exception as exc:
         payload, status = daily_plan_error_payload(exc)
         return jsonify(payload), status
+    return jsonify(outcome), 202
+
+
+def richiedi_aggiornamento_piano(*, mode: str, target_date: str, idempotency_key: str = "") -> dict[str, Any]:
+    outcome = enqueue_daily_plan_refresh(
+        mode=mode, actor=_actor_label(), target_date=target_date, idempotency_key=idempotency_key,
+    )
     outcome["avvio_immediato_richiesto"] = False
     outcome["run_id"] = ""
     outcome["stato_scheduler"] = "non_richiesto"
@@ -386,7 +388,7 @@ def daily_plan_refresh():
             else "Aggiornamento accodato: lo stato resterà visibile fino al completamento."
         )
     _audit("daily_plan.refresh_richiesto", outcome.get("job_id", ""), f"modalita={mode}")
-    return jsonify(outcome), 202
+    return outcome
 
 
 @api_v1_daily_plan.post("/daily-plan/items/<item_id>/action")

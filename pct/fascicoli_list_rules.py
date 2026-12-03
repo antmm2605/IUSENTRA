@@ -9,7 +9,7 @@ import uuid
 
 from pct.transactional_outbox import OutboxEvent, enqueue
 
-RULES_VERSION = 2
+RULES_VERSION = 3
 
 
 def install_rules_schema(conn):

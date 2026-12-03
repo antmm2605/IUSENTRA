@@ -21,8 +21,15 @@ const FILTRI: Array<{ id: Filtro; etichetta: string }> = [
 export default function PdpPenalePage() {
   const [dati, setDati] = useState<PanoramicaPdp | null>(null)
   const [errore, setErrore] = useState('')
-  const [filtro, setFiltro] = useState<Filtro>('tutti')
-  const [cerca, setCerca] = useState('')
+  const [filtro, setFiltro] = useState<Filtro>(() => {
+    const richiesto = new URLSearchParams(window.location.search).get('filtro')
+    return FILTRI.find(f => f.id === richiesto)?.id || 'tutti'
+  })
+  const [cerca, setCerca] = useState(() => {
+    const prefisso = '#pdp?'
+    const hash = window.location.hash
+    return hash.startsWith(prefisso) ? new URLSearchParams(hash.slice(prefisso.length)).get('cerca') || '' : ''
+  })
 
   const carica = useCallback(async (signal?: AbortSignal) => {
     try { setDati(await penaleApi.panoramica(signal)); setErrore('') } catch (e) {

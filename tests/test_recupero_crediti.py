@@ -124,3 +124,42 @@ def _config_path(app):
     from web.blueprints.impostazioni import _get_gestore
 
     return _get_gestore().percorso
+
+
+def test_importazione_e_apertura_concorrenti_non_duplicano(tmp_path):
+    from concurrent.futures import ThreadPoolExecutor
+    from threading import Barrier
+    from types import SimpleNamespace
+
+    from pct.recupero_crediti.modello import Posizione
+    from web.services.recupero_crediti_runtime import apri_fascicoli, importa
+
+    percorso = tmp_path / "recupero.json"
+    archivio = ArchivioRecupero(percorso)
+    sincronizza = Barrier(2)
+
+    def importazione():
+        posizione = Posizione(creditore_id="creditore", debitore="Debitore comune")
+        sincronizza.wait(timeout=5)
+        return importa(ArchivioRecupero(percorso), [posizione])["importate"]
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        esiti = [pool.submit(importazione) for _ in range(2)]
+        assert sorted(esito.result(timeout=10) for esito in esiti) == [0, 1]
+
+    posizione, = archivio.tutte()
+    creazioni = []
+
+    def crea(_posizione):
+        creazioni.append("fascicolo")
+        return SimpleNamespace(id="fascicolo")
+
+    def apertura():
+        sincronizza.wait(timeout=5)
+        return apri_fascicoli(ArchivioRecupero(percorso), [posizione.id], nuovo_fascicolo=crea)
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        esiti = [pool.submit(apertura) for _ in range(2)]
+        assert sorted(esito.result(timeout=10) for esito in esiti) == [0, 1]
+    assert creazioni == ["fascicolo"]
+    assert archivio.get(posizione.id).fascicolo_id == "fascicolo"

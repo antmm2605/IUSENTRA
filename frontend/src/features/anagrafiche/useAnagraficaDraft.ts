@@ -126,6 +126,7 @@ function fieldLabel(target: HTMLElement): string {
 
 export function useAnagraficaDraft<T extends DraftValues>({
   storageKey,
+  enabled = true,
   ready,
   autoRestore,
   values,
@@ -135,6 +136,7 @@ export function useAnagraficaDraft<T extends DraftValues>({
   excludedFields = [],
 }: {
   storageKey: string
+  enabled?: boolean
   ready: boolean
   autoRestore: boolean
   values: T
@@ -158,7 +160,7 @@ export function useAnagraficaDraft<T extends DraftValues>({
   onRestoreRef.current = onRestore
 
   useEffect(() => {
-    if (!ready || restoredKeyRef.current === storageKey) return
+    if (!enabled || !ready || restoredKeyRef.current === storageKey) return
     restoredKeyRef.current = storageKey
     pendingRestoreRef.current = false
     const stored = readAnagraficaDraft(storageKey)
@@ -173,12 +175,12 @@ export function useAnagraficaDraft<T extends DraftValues>({
       pendingRestoreRef.current = true
       setStatus({ tone: 'warning', message: `C'è una bozza non salvata di questa scheda (${formatSavedAt(stored.savedAt)}).`, savedAt: stored.savedAt, pendingRestore: true })
     }
-  }, [autoRestore, excluded, initialValues, ready, storageKey])
+  }, [autoRestore, enabled, excluded, initialValues, ready, storageKey])
 
   const saveNow = useCallback((label = '') => {
     // Focus/blur e pagehide non possono eliminare o sostituire la bozza
     // precedente mentre l'avvocato deve ancora scegliere se ripristinarla.
-    if (pendingRestoreRef.current) return
+    if (!enabled || pendingRestoreRef.current) return
     const snapshot = pickDraftValues(valuesRef.current, excluded)
     const manualFields = [...protectedFieldsRef.current].filter((key) => Object.hasOwn(snapshot, key)).sort()
     const serialized = JSON.stringify({ values: snapshot, protectedFields: manualFields })
@@ -200,7 +202,7 @@ export function useAnagraficaDraft<T extends DraftValues>({
       savedAt,
       pendingRestore: current.pendingRestore,
     }))
-  }, [excluded, initialValues, storageKey])
+  }, [enabled, excluded, initialValues, storageKey])
 
   const handleBlur = useCallback((event: FocusEvent<HTMLFormElement>) => {
     const target = event.target as HTMLElement
@@ -218,6 +220,7 @@ export function useAnagraficaDraft<T extends DraftValues>({
   }, [saveNow])
 
   const restore = useCallback(() => {
+    if (!enabled) return
     const stored = readAnagraficaDraft(storageKey)
     if (!stored) {
       pendingRestoreRef.current = false
@@ -229,17 +232,19 @@ export function useAnagraficaDraft<T extends DraftValues>({
     pendingRestoreRef.current = false
     lastSavedRef.current = JSON.stringify({ values: pickDraftValues(stored.values, excluded), protectedFields: restoredFields.sort() })
     setStatus({ tone: 'success', message: `Bozza ripristinata (${formatSavedAt(stored.savedAt)}): verifica i dati e salva.`, savedAt: stored.savedAt, pendingRestore: false })
-  }, [excluded, initialValues, storageKey])
+  }, [enabled, excluded, initialValues, storageKey])
 
   const discard = useCallback((resetValues = true) => {
+    if (!enabled) return
     pendingRestoreRef.current = false
     removeDraft(storageKey)
     lastSavedRef.current = JSON.stringify(pickDraftValues(resetValues ? initialValues : valuesRef.current, excluded))
     if (resetValues) onRestoreRef.current(pickDraftValues(initialValues, excluded) as Partial<T>, [])
     setStatus({ tone: 'neutral', message: resetValues ? 'Bozza scartata.' : '', savedAt: '', pendingRestore: false })
-  }, [excluded, initialValues, storageKey])
+  }, [enabled, excluded, initialValues, storageKey])
 
   const clearAfterSave = useCallback(() => {
+    if (!enabled) return
     pendingRestoreRef.current = false
     removeDraft(storageKey)
     // Blur e pagehide possono seguire la conferma: confrontare la stessa
@@ -248,7 +253,7 @@ export function useAnagraficaDraft<T extends DraftValues>({
     const manualFields = [...protectedFieldsRef.current].filter((key) => Object.hasOwn(snapshot, key)).sort()
     lastSavedRef.current = JSON.stringify({ values: snapshot, protectedFields: manualFields })
     setStatus({ tone: 'neutral', message: '', savedAt: '', pendingRestore: false })
-  }, [excluded, storageKey])
+  }, [enabled, excluded, storageKey])
 
   return { status, handleBlur, restore, discard, clearAfterSave }
 }

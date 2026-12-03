@@ -1276,6 +1276,9 @@ function EmailPreview({
     )
   }
   const person = rowPerson(item)
+  const auditId = item.auditOnly && item.id.startsWith('pec-audit:') ? item.id.slice('pec-audit:'.length) : ''
+  const lexMessageId = auditId || item.id
+  const lexMailbox = auditId ? 'la PEC da audit' : copy.includeTelematic ? 'la PEC' : 'l’email ordinaria'
   const hasTelematicBanner = copy.includeTelematic && (item.pctStatus || item.isPst)
   const visibleTime = formatDateTimeIt(item.timestamp, '', { includeTimezone: true }) || item.timeLabel || '-'
   return (
@@ -1314,6 +1317,13 @@ function EmailPreview({
       {copy.includeTelematic ? <PecAuditInlineNotice audit={detail?.pecAudit ?? item.pecAudit} onAction={onAction} /> : null}
       <footer>
         <Button variant="primary" href={item.detailHref}><Eye size={15} /> Apri</Button>
+        {/^[a-z0-9_-]{1,200}$/i.test(lexMessageId) && (
+          <a className="iu-button iu-button--secondary" href="#lex" data-lex-open data-lex-context={copy.lexContext}
+            data-lex-pec-id={copy.includeTelematic ? item.id : undefined}
+            data-lex-prefill={`Leggi ${lexMailbox} ID ${lexMessageId}`}>
+            <Sparkles size={15} /> Leggi in Lex
+          </a>
+        )}
         {item.folder !== 'CESTINO' ? <Button href={item.replyHref}><Reply size={15} /> Rispondi</Button> : null}
         {item.folder !== 'CESTINO'
           ? <button type="button" onClick={() => onAction(item.trashHref, 'Sposta nel cestino')}><Trash2 size={15} /> Cestino</button>
@@ -1593,20 +1603,27 @@ function EmailMailboxWorkspace({ mode }: { mode: MailboxMode }) {
   const fascicoloId = mode === 'pec' ? initialParams.get('id_fascicolo') || '' : ''
   const [archivedSource, setArchivedSource] = useState<SourceDocument | null>(null)
   const folderParam = (initialParams.get('cartella') || '').toUpperCase()
-  const initialFolder: EmailFolder = folderParam === 'INVIATI' || folderParam === 'CESTINO' || folderParam === 'TUTTE' ? folderParam : 'INBOX'
+  const initialFolder: EmailFolder = folderParam === 'INVIATI' || folderParam === 'CESTINO' || folderParam === 'BOZZE' || folderParam === 'TUTTE' ? folderParam : 'INBOX'
   const initialQuery = initialParams.get('q') || ''
   const [folder, setFolder] = useState<EmailFolder>(initialFolder)
   const [query, setQuery] = useState(initialQuery)
   const [deferredQuery, setDeferredQuery] = useState(initialQuery)
   const loading = fetching || commandWorking || query.trim() !== deferredQuery
-  const [status, setStatus] = useState<EmailStatus>('tutti')
+  const [status, setStatus] = useState<EmailStatus>(() => {
+    const value = initialParams.get('stato')
+    return value === 'LETTA' || value === 'NON_LETTA' || value === 'CESTINO' ? value : 'tutti'
+  })
+  const [subjectFilter, setSubjectFilter] = useState(() => initialParams.get('oggetto') || '')
+  const [senderFilter, setSenderFilter] = useState(() => initialParams.get('mittente') || '')
+  const [dateFrom, setDateFrom] = useState(() => initialParams.get('data_da') || '')
+  const [dateTo, setDateTo] = useState(() => initialParams.get('data_a') || '')
   const [sort, setSort] = useState<SortKey>('recenti')
-  const [onlyPst, setOnlyPst] = useState(false)
-  const [onlyAttachments, setOnlyAttachments] = useState(false)
-  const [onlyLinked, setOnlyLinked] = useState(false)
-  const [onlyWarnings, setOnlyWarnings] = useState(false)
-  const [pctStatus, setPctStatus] = useState('')
-  const [advancedOpen, setAdvancedOpen] = useState(false)
+  const [onlyPst, setOnlyPst] = useState(() => copy.includeTelematic && initialParams.get('pst') === '1')
+  const [onlyAttachments, setOnlyAttachments] = useState(() => initialParams.get('con_allegati') === '1')
+  const [onlyLinked, setOnlyLinked] = useState(() => copy.includeTelematic && initialParams.get('collegate') === '1')
+  const [onlyWarnings, setOnlyWarnings] = useState(() => copy.includeTelematic && initialParams.get('da_presidiare') === '1')
+  const [pctStatus, setPctStatus] = useState(() => copy.includeTelematic ? initialParams.get('stato_pct') || '' : '')
+  const [advancedOpen, setAdvancedOpen] = useState(() => Boolean(subjectFilter || senderFilter || dateFrom || dateTo || onlyAttachments || onlyPst || onlyLinked || onlyWarnings || pctStatus || status !== 'tutti'))
   const [selectedId, setSelectedId] = useState(currentEmailSelectionId(mode))
   const [selectedIds, setSelectedIds] = useState<Set<string>>(new Set())
   const [detail, setDetail] = useState<EmailDetailData | null>(null)
@@ -1629,13 +1646,17 @@ function EmailMailboxWorkspace({ mode }: { mode: MailboxMode }) {
   const auditSelectionHandledRef = useRef('')
 
   const fetchPage = mode === 'ordinaria' ? getEmailOrdinariaPage : getEmailPecPage
-  const pageKey = JSON.stringify([mode, fascicoloId, folder, deferredQuery, status, onlyPst, onlyAttachments, onlyLinked, pctStatus, onlyWarnings])
+  const pageKey = JSON.stringify([mode, fascicoloId, folder, deferredQuery, status, onlyPst, onlyAttachments, onlyLinked, pctStatus, onlyWarnings, subjectFilter, senderFilter, dateFrom, dateTo])
   const pageOffset = page.key === pageKey ? page.offset : 0
   useEffect(() => { setPage({ key: pageKey, offset: 0 }) }, [pageKey])
   const fetchParams = {
     fascicoloId,
     folder,
     q: deferredQuery,
+    oggetto: subjectFilter,
+    mittente: senderFilter,
+    dataDa: dateFrom,
+    dataA: dateTo,
     stato: status,
     pst: copy.includeTelematic ? onlyPst : false,
     conAllegati: onlyAttachments,
@@ -1708,7 +1729,7 @@ function EmailMailboxWorkspace({ mode }: { mode: MailboxMode }) {
       })
       .finally(() => { if (request === pageRequestRef.current) setLoading(false); finish() })
     return () => { pageRequestRef.current += 1; finish() }
-  }, [folder, status, onlyPst, onlyAttachments, onlyLinked, pctStatus, deferredQuery, pageOffset, onlyWarnings])
+  }, [folder, status, onlyPst, onlyAttachments, onlyLinked, pctStatus, deferredQuery, pageOffset, onlyWarnings, subjectFilter, senderFilter, dateFrom, dateTo])
 
   const visible = useMemo(
     () => pageError ? [] : sortRows(
@@ -2031,14 +2052,18 @@ function EmailMailboxWorkspace({ mode }: { mode: MailboxMode }) {
 
       {advancedOpen && !pageError ? (
         <section className="iu-mail-advanced" aria-label={`Filtri avanzati ${copy.title}`} data-iusentra-sequence-slot="context-filters">
-          <label><span>Stato lettura</span><select value={status} onChange={(event) => setStatus(event.target.value as EmailStatus)}>{data.facets.statuses.map((facet) => <option value={facet.value} key={facet.value}>{facet.label} ({facet.count})</option>)}</select></label>
-          {copy.includeTelematic ? <label><span>Esito PCT</span><select value={pctStatus} onChange={(event) => setPctStatus(event.target.value)}>{data.facets.pctStatuses.map((facet) => <option value={facet.value} key={facet.value || 'all'}>{facet.label} ({facet.count})</option>)}</select></label> : null}
+          <label><span>Oggetto</span><input value={subjectFilter} onChange={(event) => setSubjectFilter(event.target.value)} maxLength={240} /></label>
+          <label><span>Mittente</span><input value={senderFilter} onChange={(event) => setSenderFilter(event.target.value)} maxLength={240} /></label>
+          <label><span>Dal</span><input type="date" value={dateFrom} onChange={(event) => setDateFrom(event.target.value)} /></label>
+          <label><span>Al</span><input type="date" value={dateTo} onChange={(event) => setDateTo(event.target.value)} /></label>
+          <label><span>Stato lettura</span><select aria-label="Stato lettura" value={status} onChange={(event) => setStatus(event.target.value as EmailStatus)}>{data.facets.statuses.map((facet) => <option value={facet.value} key={facet.value}>{facet.label} ({facet.count})</option>)}</select></label>
+          {copy.includeTelematic ? <label><span>Esito PCT</span><select aria-label="Esito PCT" value={pctStatus} onChange={(event) => setPctStatus(event.target.value)}>{data.facets.pctStatuses.map((facet) => <option value={facet.value} key={facet.value || 'all'}>{facet.label} ({facet.count})</option>)}</select></label> : null}
           <label><span>Ordinamento</span><select value={sort} onChange={(event) => setSort(event.target.value as SortKey)}>{sortOptions.map((item) => <option value={item} key={item}>{sortLabels[item]}</option>)}</select></label>
           {copy.includeTelematic ? <label className="iu-mail-check"><input type="checkbox" checked={onlyPst} onChange={(event) => setOnlyPst(event.target.checked)} /><span>Solo PEC/PST</span></label> : null}
           <label className="iu-mail-check"><input type="checkbox" checked={onlyAttachments} onChange={(event) => setOnlyAttachments(event.target.checked)} /><span>Solo con allegati</span></label>
           {copy.includeTelematic ? <label className="iu-mail-check"><input type="checkbox" checked={onlyLinked} onChange={(event) => setOnlyLinked(event.target.checked)} /><span>Solo con auto-esiti registrati</span></label> : null}
           {copy.includeTelematic ? <label className="iu-mail-check"><input type="checkbox" checked={onlyWarnings} onChange={(event) => setOnlyWarnings(event.target.checked)} /><span>Solo da presidiare</span></label> : null}
-          <button type="button" onClick={() => { setStatus('tutti'); setOnlyPst(false); setOnlyAttachments(false); setOnlyLinked(false); setOnlyWarnings(false); setPctStatus(''); setQuery(''); setMobileReaderOpen(false) }}>Azzera filtri</button>
+          <button type="button" onClick={() => { setStatus('tutti'); setOnlyPst(false); setOnlyAttachments(false); setOnlyLinked(false); setOnlyWarnings(false); setPctStatus(''); setQuery(''); setSubjectFilter(''); setSenderFilter(''); setDateFrom(''); setDateTo(''); setMobileReaderOpen(false) }}>Azzera filtri</button>
         </section>
       ) : null}
 
@@ -2383,18 +2408,31 @@ function OfficePecLookupPanel({ onInsert }: { onInsert: (pec: string) => void })
 export function EmailComposePage({ mode }: { mode: MailboxMode }) {
   const copy = mailboxCopy[mode]
   const params = new URLSearchParams(window.location.search)
+  const [bozzaLex] = useState(() => {
+    const hash = window.location.hash
+    const prefisso = '#lex-bozza?'
+    return new URLSearchParams(hash.startsWith(prefisso) ? hash.slice(prefisso.length) : '')
+  })
+  useEffect(() => {
+    if (window.location.hash.startsWith('#lex-bozza?')) {
+      window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search)
+    }
+  }, [])
   const isOrdinary = mode === 'ordinaria'
   const action = isOrdinary ? '/email-ordinaria/scrivi' : '/email/scrivi'
   const backHref = isOrdinary ? '/email-ordinaria/?cartella=INBOX' : '/email/?cartella=INBOX'
   const settingsHref = isOrdinary ? '/impostazioni?tab=smtp' : '/impostazioni?tab=pec'
-  const [recipient, setRecipient] = useState(params.get('a') || '')
-  const [subject, setSubject] = useState(params.get('oggetto') || '')
-  const [body, setBody] = useState('')
+  const [recipient, setRecipient] = useState(bozzaLex.get('a') || params.get('a') || '')
+  const [subject, setSubject] = useState(bozzaLex.get('oggetto') || params.get('oggetto') || '')
+  const [body, setBody] = useState(bozzaLex.get('corpo') || '')
   const [clientQuery, setClientQuery] = useState('')
   const [clientMatches, setClientMatches] = useState<ComposeClient[]>([])
   const [clientLoading, setClientLoading] = useState(false)
   useBusyActivity(clientLoading, 'Ricerca dei clienti…')
-  const [selectedClientIds, setSelectedClientIds] = useState<string[]>([])
+  const [selectedClientIds, setSelectedClientIds] = useState<string[]>(() => {
+    const cliente = bozzaLex.get('id_cliente')
+    return cliente && bozzaLex.get('a') ? [cliente] : []
+  })
   const [attachmentNames, setAttachmentNames] = useState<string[]>([])
   const [uncertainLocalSend, setUncertainLocalSend] = useState(false)
   const [checkedUnsent, setCheckedUnsent] = useState(false)
@@ -2482,7 +2520,7 @@ export function EmailComposePage({ mode }: { mode: MailboxMode }) {
               type="text"
               name="a"
               value={recipient}
-              onChange={(event) => setRecipient(event.target.value)}
+              onChange={(event) => { setRecipient(event.target.value); setSelectedClientIds([]) }}
               placeholder={isOrdinary ? 'email cliente o destinatari separati da virgola' : 'PEC cliente o destinatari separati da virgola'}
               autoComplete="email"
               required

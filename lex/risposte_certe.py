@@ -531,6 +531,10 @@ def risposta_certa(
         return None
     from lex.calcoli_certi import nuovo_calcolo_richiesto, risposta_calcolatore
 
+    from lex.calcoli_certi.riconoscimento import titolo_di_calcolo_richiesto
+
+    if titolo_di_calcolo_richiesto(domanda):
+        return risposta_calcolatore(domanda, strumenti or _gestore_strumenti)
     nuovo = nuovo_calcolo_richiesto(domanda)
     if nuovo and nuovo != "impugnazioni":
         return risposta_calcolatore(domanda, strumenti or _gestore_strumenti, nuovo=nuovo)

@@ -318,15 +318,34 @@ def render_procura(model: dict[str, Any], payload: dict[str, Any]) -> str:
         procedimento += f", dinanzi al {ufficio}" if not ufficio.lower().startswith(("al ", "alla ", "dinanzi")) else f", {ufficio}"
     if rg:
         procedimento += f", {rg}"
+    societa_registrata = bool(payload.get("_client_legal_entity")) and mandante == _v(payload, "_client_registered_name")
+    rappresentante = ""
+    if societa_registrata:
+        rappresentante = _v(payload, "_client_representative")
+        cf_rappresentante = _v(payload, "_client_representative_cf")
+        fiscali = [f"{label} {valore}" for label, valore in (
+            ("C.F.", _v(payload, "_client_company_cf")), ("P.IVA", _v(payload, "_client_company_vat")),
+        ) if valore]
+        sede = _v(payload, "_client_address")
+        conferente = f"La sottoscritta {mandante}"
+        if fiscali:
+            conferente += f" ({', '.join(fiscali)})"
+        if sede:
+            conferente += f", con sede legale in {sede}"
+        conferente += f", in persona del legale rappresentante {rappresentante or da_indicare('nome del legale rappresentante')}"
+        if rappresentante and cf_rappresentante:
+            conferente += f" (C.F. {cf_rappresentante})"
+    else:
+        conferente = (
+            f"{'La sottoscritta società' if e_ente(mandante) else 'Il/La sottoscritto/a'} "
+            f"{blocco_parte(mandante, payload.get('_client_tax_id'), payload.get('_client_address')).rstrip('.')}"
+            f"{', in persona del legale rappresentante pro tempore' if e_ente(mandante) else ''}"
+        )
     righe: list[str] = [
         titolo,
         "(art. 83 c.p.c.)",
         "",
-        (
-            f"{'La sottoscritta società' if e_ente(mandante) else 'Il/La sottoscritto/a'} "
-            f"{blocco_parte(mandante, payload.get('_client_tax_id'), payload.get('_client_address')).rstrip('.')}"
-            f"{', in persona del legale rappresentante pro tempore' if e_ente(mandante) else ''},"
-        ),
+        f"{conferente},",
         "",
         (
             f"nomina e costituisce proprio difensore l'{avvocato}{cf_avvocato}, "
@@ -362,7 +381,7 @@ def render_procura(model: dict[str, Any], payload: dict[str, Any]) -> str:
         "",
         ca._render_footer_line(payload),
         "",
-        f"Firma: ______________________________ ({mandante or 'mandante'})",
+        f"Firma: ______________________________ ({rappresentante or mandante or 'mandante'})",
         "",
         f"È autentica. {avvocato}",
     ])

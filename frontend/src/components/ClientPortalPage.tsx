@@ -90,10 +90,6 @@ function numberValue(value: unknown): number {
   return Number.isFinite(parsed) ? parsed : 0
 }
 
-function initialStudioPortalClientId(): string {
-  return text(new URLSearchParams(window.location.search).get('id_cliente'))
-}
-
 function rowId(row: PortalRow | undefined): string {
   return text(row?.id)
 }
@@ -235,7 +231,7 @@ function ClientPortalStudio() {
   useBusyActivity(loading, 'Caricamento del portale cliente…')
   const [notice, setNotice] = useState<Notice | null>(null)
   const [generatedInvite, setGeneratedInvite] = useState<GeneratedInviteLink | null>(null)
-  const [selectedMatterId, setSelectedMatterId] = useState('')
+  const [selectedMatterId, setSelectedMatterId] = useState<string | null>('')
   const [clientSearch, setClientSearch] = useState('')
   const [inviteForm, setInviteForm] = useState({ clientId: '', matterId: '', preventivoId: '', message: '', expiresDays: 14 })
   const [linkRecuperati, setLinkRecuperati] = useState<Record<string, { url: string; message: string }>>({})
@@ -255,18 +251,26 @@ function ClientPortalStudio() {
   const load = async () => {
     setLoading(true)
     const data = await loadStudioClientPortal()
-    const requestedClientId = initialStudioPortalClientId()
+    const params = new URLSearchParams(window.location.search)
+    const requestedClientId = text(params.get('id_cliente'))
+    const requestedMatterId = text(params.get('id_pratica_portale'))
     const requestedClient = data.clientOptions.find((item) => text(item.id) === requestedClientId)
     const preferredClientId = text(requestedClient?.id) || text(data.clientOptions[0]?.id)
     const preferredMatterOption =
       data.matterOptions.find((item) => !preferredClientId || text(item.clientId) === preferredClientId) ||
       data.matterOptions[0]
-    const preferredMatter =
-      data.matters.find((matter) => !preferredClientId || text(matter.client_id) === preferredClientId) ||
-      data.matters[0]
+    const requestedMatter = requestedMatterId && data.matters.find((matter) =>
+      rowId(matter) === requestedMatterId && (!requestedClientId || text(matter.client_id) === requestedClientId),
+    )
+    const preferredMatter = data.matters.find((matter) =>
+      !preferredClientId || text(matter.client_id) === preferredClientId,
+    ) || data.matters[0]
+    const initialMatterId = requestedMatterId
+      ? (requestedMatter ? rowId(requestedMatter) : null)
+      : rowId(preferredMatter)
     setPayload(data)
     setSettingsDays(numberValue(data.settings?.inviteExpiresDays) || 14)
-    setSelectedMatterId((current) => current || rowId(preferredMatter) || rowId(data.matters[0]))
+    setSelectedMatterId((current) => current === '' ? initialMatterId : current)
     setInviteForm((current) => ({
       ...current,
       clientId: current.clientId || preferredClientId,
@@ -280,7 +284,7 @@ function ClientPortalStudio() {
   }, [])
 
   const selectedMatter = useMemo(
-    () => payload.matters.find((matter) => rowId(matter) === selectedMatterId) || payload.matters[0],
+    () => payload.matters.find((matter) => rowId(matter) === selectedMatterId),
     [payload.matters, selectedMatterId],
   )
   const messaggiDellaPratica = useMemo(
@@ -634,6 +638,9 @@ function ClientPortalStudio() {
             <h2>Pratiche cliente</h2>
             <span>{payload.matters.length} pratiche</span>
           </div>
+          {!loading && selectedMatterId !== '' && !selectedMatter ? (
+            <p role="status">La pratica richiesta non è disponibile. Puoi scegliere una pratica dall’elenco.</p>
+          ) : null}
           {payload.matters.length === 0 ? (
             <EmptyPanel icon={UsersRound} title="Nessun cliente attivato" body="Crea un invito da un cliente e un fascicolo esistenti per aprire il portale."/>
           ) : (

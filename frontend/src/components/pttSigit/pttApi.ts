@@ -16,10 +16,10 @@ export const pttApi = {
   connessione: (signal?: AbortSignal) => ensureJson<Connessione>(`${radice}/connessione`, { signal }),
   quadro: (fid: string, tipo: string, signal?: AbortSignal) => ensureJson<QuadroPtt>(`${base(fid)}?tipo=${encodeURIComponent(tipo)}`, { signal }),
   procedimento: (fid: string, tipo: string, dati: Record<string, unknown>) => invia<QuadroPtt>(`${base(fid)}/procedimento?tipo=${tipo}`, dati),
-  documento: (fid: string, tipo: string, documento: string, dati: { ruolo: string; tipologia: string; descrizione: string }) =>
+  documento: (fid: string, tipo: string, documento: string, dati: { ruolo: string; tipologia: string; descrizione: string; revision?: string }) =>
     invia<QuadroPtt>(`${base(fid)}/documenti/${encodeURIComponent(documento)}?tipo=${tipo}`, dati),
   controllo: (fid: string) => invia<Controllo>(`${base(fid)}/controllo`, {}),
   pacchetto: (fid: string) => `${base(fid)}/pacchetto`,
-  termine: (fid: string, termine: string) => invia<{ gia: boolean; scadenza: string }>(`${base(fid)}/termini/${encodeURIComponent(termine)}`, {}),
+  termine: (fid: string, termine: string, revision?: string) => invia<{ gia: boolean; scadenza: string }>(`${base(fid)}/termini/${encodeURIComponent(termine)}`, { revision }),
   deposito: (fid: string, dati: Record<string, unknown>) => invia<{ deposito: DepositoPtt }>(`${base(fid)}/depositi`, dati),
 }

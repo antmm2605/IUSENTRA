@@ -146,32 +146,12 @@ function routeDeadlineId(): string {
   return decodeURIComponent(parts[1])
 }
 
-function normaliseText(value: string): string {
-  return value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-}
-
 function sourceLabel(source: string): string {
   if (source === 'repository_reali') return 'dati dello studio'
   if (source === 'errore_controllato') return 'dati parziali'
   // Valori tecnici (es. «empty» del modello vuoto mentre i dati arrivano) non vanno in pagina.
   if (source === 'empty') return 'caricamento in corso'
   return 'dati aggiornati'
-}
-
-function isInsideQuery(item: ScadenziarioRow, query: string): boolean {
-  const needle = normaliseText(query.trim())
-  if (!needle) return true
-  return normaliseText([
-    item.title,
-    item.description,
-    item.typeLabel,
-    item.priorityLabel,
-    item.statusLabel,
-    item.fascicoloLabel,
-    item.clientLabel,
-    item.ownerLabel,
-    item.officeLabel,
-  ].join(' ')).includes(needle)
 }
 
 function sortRows(rows: ScadenziarioRow[], sort: SortKey): ScadenziarioRow[] {
@@ -312,7 +292,7 @@ function DraftProposalsPanel({ proposals, onConfirm, onDiscard, onOpenSource }:{
 }
 
 function ExpiredProposalsPanel({ group, onClose }:{group:{label:string; items:ScadenziarioExpiredProposal[]}; onClose:(item:ScadenziarioExpiredProposal)=>void}) {
-  const [expanded, setExpanded] = useState(false)
+  const [expanded, setExpanded] = useState(() => window.location.hash === '#proposte-decorse')
   if (!group.items.length) return null
   const count = group.items.length
   return (
@@ -1045,6 +1025,13 @@ function DeadlineFocusDetail({
         {row.sourceHref ? <button type="button" className="is-primary" onClick={() => onOpenSource(row)}><FileSearch size={15}/> Apri fonte</button> : row.sourceCandidates?.length ? <SourceEvidenceLink item={row} onOpen={onOpenSource}/> : null}
         {['APERTO', 'SCADUTO'].includes(row.status) ? <button type="button" onClick={() => onComplete(row)}><CheckCircle2 size={15}/> Completa</button> : null}
         <Button href={row.editHref}><Edit3 size={15}/> Modifica</Button>
+        {!embedded && (
+          <a className="iu-button iu-button--secondary" href="#lex" data-lex-open data-lex-context="scadenziario"
+            data-lex-case-id={row.fascicoloId || undefined}
+            data-lex-prefill={`Mostra i dettagli della scadenza ID ${row.id}`}>
+            <Sparkles size={15}/> Leggi in Lex
+          </a>
+        )}
         <button type="button" className="is-danger" onClick={() => onDelete(row)}><Trash2 size={15}/> Elimina</button>
         {!embedded ? <button type="button" className="iu-scad-focus-back" onClick={onClose}><ArrowLeft size={15}/> Torna allo scadenziario</button> : null}
       </div>
@@ -1173,6 +1160,7 @@ export function ScadenziarioPage() {
   const [query, setQuery] = useState(() => initialQuery())
   const [guidaPratica] = useState(() => initialGuidaPratica())
   const [fascicoloId] = useState(() => initialFascicoloId())
+  const [clienteId] = useState(() => new URLSearchParams(window.location.search).get('id_cliente') || '')
   const [type, setType] = useState(() => new URLSearchParams(window.location.search).get('tipo') || '')
   const [priority, setPriority] = useState(() => new URLSearchParams(window.location.search).get('priorita') || '')
   const [from, setFrom] = useState(() => new URLSearchParams(window.location.search).get('dal') || '')
@@ -1226,7 +1214,9 @@ export function ScadenziarioPage() {
     operative,
     guidaPratica,
     fascicoloId,
+    clienteId,
     focusId: compact ? routeDeadlineId() : undefined,
+    proposalId: new URLSearchParams(window.location.search).get('proposta_id') || undefined,
     compact,
     includeCalculator: false,
   })
@@ -1263,7 +1253,7 @@ export function ScadenziarioPage() {
     }
   }, [view, query, type, priority, from, to, peremptory, advanced, operative, guidaPratica, fascicoloId])
 
-  const visibleRows = useMemo(() => sortRows(data.items.filter((item) => isInsideQuery(item, query)), sort), [data.items, query, sort])
+  const visibleRows = useMemo(() => data.query.q === query.trim() ? sortRows(data.items, sort) : [], [data.items, data.query.q, query, sort])
   const selectedCompletableIds = data.items.filter((item) => selectedIds.includes(item.id) && ['APERTO', 'SCADUTO'].includes(item.status)).map((item) => item.id)
   const awaitingFirstResult = data.source === 'empty'
   const guardianUnavailable = Boolean(loadError) || (!awaitingFirstResult && !data.guardian.referenceDate)
@@ -1578,6 +1568,10 @@ export function ScadenziarioPage() {
       </section>
       <GuardianPanel guardian={data.guardian} loading={awaitingFirstResult && !loadError} unavailable={guardianUnavailable}/>
 
+      {new URLSearchParams(window.location.search).has('proposta_id') ? (
+        <a className="iu-button iu-button--secondary" href="/scadenziario#proposte">Tutte le proposte dello Scadenziario</a>
+      ) : null}
+      {clienteId && <p className="iu-scad-status">Filtro cliente attivo</p>}
       <DraftProposalsPanel proposals={data.draftProposals} onConfirm={runConfirmProposal} onDiscard={runDiscardProposal} onOpenSource={(row) => setSourcePreview({ ...row })}/>
       <ExpiredProposalsPanel group={data.expiredProposals} onClose={runCloseExpiredProposal}/>
 

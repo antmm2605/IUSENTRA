@@ -68,6 +68,42 @@ class MailboxChecks(unittest.TestCase):
         self.assertEqual(self.audit_count(), before)
         self.assertIsNone(self.first.original)
 
+    def test_exact_subject_lookup_is_scoped_and_keeps_unread_state(self):
+        pec = self.repo(tenant=self.tenant + "-subject")
+        ordinary = self.repo(tenant=self.tenant + "-subject", kind="ordinary")
+        other = self.repo(tenant=self.tenant + "-other")
+        for repository, id_email in [(pec, "pec"), (ordinary, "ordinary"), (other, "other")]:
+            repository.initialize({
+                id_email: {"id": id_email, "oggetto": "Invito (udienza)", "stato": "NON_LETTA"},
+            }, source_of_truth=self.backend)
+        assert list(pec.load_by_subject("  INVITO (udienza)  ")) == ["pec"]
+        assert list(ordinary.load_by_subject("Invito (udienza)")) == ["ordinary"]
+        assert not pec.load_by_subject("Invito")
+        assert pec.load_by_subject("Invito (udienza)")["pec"]["stato"] == "NON_LETTA"
+        assert pec.original is None
+
+    def test_judgment_candidates_are_scoped_and_keep_unread_state(self):
+        def message(key, folder="INBOX", subject="Deposito SENTENZA RG 345/2026"):
+            return {"id": key, "cartella": folder, "oggetto": subject, "stato": "NON_LETTA"}
+
+        pec = self.repo(tenant=self.tenant + "-judgment")
+        ordinary = self.repo(tenant=self.tenant + "-judgment", kind="ordinary")
+        other = self.repo(tenant=self.tenant + "-other")
+        pec.initialize({
+            "inbox": message("inbox"),
+            "archived": message("archived", "ARCHIVIO"),
+            "trash": message("trash", "CESTINO"),
+            "different-year": message("different-year", subject="Sentenza RG 345/2025"),
+            "other-subject": message("other-subject", subject="Verbale RG 345/2026"),
+        }, source_of_truth=self.backend)
+        ordinary.initialize({"ordinary": message("ordinary")}, source_of_truth=self.backend)
+        other.initialize({"other": message("other")}, source_of_truth=self.backend)
+
+        matches = pec.load_candidates_for_judgment(2026)
+        assert set(matches) == {"inbox", "archived"}
+        assert matches["inbox"]["stato"] == "NON_LETTA"
+        assert pec.original is None
+
     def test_count_missing_catalog_is_explicit_and_does_not_initialize(self):
         with self.assertRaises(MailboxNotInitialized):
             self.repo(tenant=self.tenant + '-missing').count()

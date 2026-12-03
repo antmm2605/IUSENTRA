@@ -19,13 +19,25 @@ from .snippets import make_snippet
 class GlobalSearchRepository:
     """Indice centrale: non interroga i domini durante la ricerca."""
 
-    def __init__(self, db_path: str | Path):
+    def __init__(self, db_path: str | Path, *, read_only: bool = False):
         self.db_path = Path(db_path)
-        self.db_path.parent.mkdir(parents=True, exist_ok=True)
-        self._conn = sqlite3.connect(str(self.db_path), check_same_thread=False)
+        if read_only:
+            self._conn = sqlite3.connect(f"{self.db_path.resolve().as_uri()}?mode=ro", uri=True, check_same_thread=False)
+        else:
+            self.db_path.parent.mkdir(parents=True, exist_ok=True)
+            self._conn = sqlite3.connect(str(self.db_path), check_same_thread=False)
         self._conn.row_factory = sqlite3.Row
         self.fts_enabled = False
-        self._ensure_schema()
+        if read_only:
+            self.fts_enabled = self._has_fts()
+        else:
+            self._ensure_schema()
+
+    def _has_fts(self) -> bool:
+        return bool(self._conn.execute(
+            "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = ? LIMIT 1",
+            ("global_search_index_fts",),
+        ).fetchone())
 
     def _ensure_schema(self) -> None:
         required_core_objects = {
@@ -51,11 +63,7 @@ class GlobalSearchRepository:
             with self._conn:
                 self._conn.executescript(SQLITE_SCHEMA)
 
-        fts_row = self._conn.execute(
-            "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = ? LIMIT 1",
-            ("global_search_index_fts",),
-        ).fetchone()
-        if fts_row:
+        if self._has_fts():
             self.fts_enabled = True
             return
 
@@ -209,14 +217,15 @@ class GlobalSearchRepository:
         entity_types: list[str] | None = None,
         limit: int = 20,
         user: Any = None,
+        fascicolo_id: str = "",
     ) -> list[GlobalSearchResult]:
         query = (query or "").strip()
         if not query:
             return []
         limit = max(1, min(int(limit or 20), 100))
-        rows = self._search_fts(tenant_id, query, entity_types, limit * 3)
+        rows = self._search_fts(tenant_id, query, entity_types, limit * 3, fascicolo_id)
         if not rows:
-            rows = self._search_like(tenant_id, query, entity_types, limit * 3)
+            rows = self._search_like(tenant_id, query, entity_types, limit * 3, fascicolo_id)
 
         results: list[GlobalSearchResult] = []
         for row in rows:
@@ -300,6 +309,7 @@ class GlobalSearchRepository:
         query: str,
         entity_types: list[str] | None,
         limit: int,
+        fascicolo_id: str = "",
     ) -> list[sqlite3.Row]:
         if not self.fts_enabled:
             return []
@@ -309,6 +319,9 @@ class GlobalSearchRepository:
         if entity_types:
             type_sql = "AND i.entity_type IN ({})".format(",".join("?" for _ in entity_types))
             params.extend(entity_types)
+        fascicolo_sql = "AND i.fascicolo_id = ?" if fascicolo_id else ""
+        if fascicolo_id:
+            params.append(fascicolo_id)
         params.append(limit)
         sql = f"""
             SELECT i.*, bm25(global_search_index_fts) AS _base_rank
@@ -317,6 +330,7 @@ class GlobalSearchRepository:
             WHERE global_search_index_fts MATCH ?
               AND i.tenant_id = ?
               {type_sql}
+              {fascicolo_sql}
             ORDER BY _base_rank
             LIMIT ?
         """
@@ -331,6 +345,7 @@ class GlobalSearchRepository:
         query: str,
         entity_types: list[str] | None,
         limit: int,
+        fascicolo_id: str = "",
     ) -> list[sqlite3.Row]:
         tokens = [t for t in normalize_search_text(query).split() if t]
         if not tokens:
@@ -344,6 +359,9 @@ class GlobalSearchRepository:
         if entity_types:
             where.append("entity_type IN ({})".format(",".join("?" for _ in entity_types)))
             params.extend(entity_types)
+        if fascicolo_id:
+            where.append("fascicolo_id = ?")
+            params.append(fascicolo_id)
         params.append(limit)
         sql = f"""
             SELECT *, 50.0 AS _base_rank

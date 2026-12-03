@@ -6,12 +6,12 @@ import { DocumentiDeposito } from './DocumentiDeposito'
 import { SceltaAtto } from './SceltaAtto'
 import type { AttoCatalogo, FileScelto, Quadro, SchedaAtto } from './types'
 
-type Props = { fascicoloId: string; quadro: Quadro; onSalvato: (depositoId: string) => void; onDocumenti: () => Promise<void> | void }
+type Props = { propostaCatalogo?: string; fascicoloId: string; quadro: Quadro; onSalvato: (depositoId: string) => void; onDocumenti: () => Promise<void> | void }
 
 const PROCURE = new Set(['PM-U', 'PM-G'])
 
 /** Preparazione del deposito in quattro passi, con i controlli del PDP prima di aprire il portale. */
-export function NuovoDeposito({ fascicoloId, quadro, onSalvato, onDocumenti }: Props) {
+export function NuovoDeposito({ propostaCatalogo, fascicoloId, quadro, onSalvato, onDocumenti }: Props) {
   const [ufficio, setUfficio] = useState(quadro.procedimento.ufficio)
   const [soggetti, setSoggetti] = useState<string[]>(quadro.soggetti.map((s) => s.id))
   const [atto, setAtto] = useState<AttoCatalogo | null>(null)
@@ -22,6 +22,36 @@ export function NuovoDeposito({ fascicoloId, quadro, onSalvato, onDocumenti }: P
   const [procura, setProcura] = useState(false)
   const [lavoro, setLavoro] = useState(false)
   const [errore, setErrore] = useState('')
+  const [proposta] = useState(() => new URLSearchParams(window.location.search))
+  const [collegaProposta, setCollegaProposta] = useState(false)
+  const codiceProposto = proposta.get('pdp_atto')
+  const idProposto = proposta.get('pdp_documento')
+  const ufficioProposto = proposta.get('pdp_ufficio')
+  const revisione = proposta.get('pdp_preparazione') || ''
+  const propostaValida = Boolean(codiceProposto && idProposto && ufficioProposto && /^[a-f0-9]{64}$/.test(revisione))
+  const [inCaricamento, setInCaricamento] = useState(propostaValida)
+  const documentoPresente = quadro.documenti.some(d => d.id === idProposto)
+
+  useEffect(() => {
+    if (!propostaValida || !idProposto || !ufficioProposto || !codiceProposto) return
+    if (!documentoPresente || ufficioProposto !== quadro.procedimento.ufficio) {
+      setErrore('Il documento o l’ufficio è cambiato. Riapri la proposta Lex.')
+      setInCaricamento(false)
+      return
+    }
+    let attivo = true
+    penaleApi.atti(fascicoloId, { ufficio: ufficioProposto }).then(r => {
+      if (!attivo) return
+      const voce = r.atti.find(a => a.codice === codiceProposto)
+      if (!voce) throw new Error('L’atto non è più disponibile per il procedimento.')
+      setAtto(voce)
+      setFile([{ documentoId: idProposto, ruolo: 'principale', oggetto: '', tipoAtto: '' }])
+      setCollegaProposta(true)
+    }).catch((e: unknown) => {
+      if (attivo) setErrore(e instanceof Error ? e.message : 'Proposta Lex non disponibile.')
+    }).finally(() => { if (attivo) setInCaricamento(false) })
+    return () => { attivo = false }
+  }, [propostaValida, fascicoloId, documentoPresente, idProposto, ufficioProposto, codiceProposto, quadro.procedimento.ufficio])
   const ruoli = useMemo(() => quadro.soggetti.filter((s) => soggetti.includes(s.id)).map((s) => s.ruolo), [quadro.soggetti, soggetti])
   const chiaveRuoli = ruoli.join(',')
 
@@ -41,7 +71,8 @@ export function NuovoDeposito({ fascicoloId, quadro, onSalvato, onDocumenti }: P
     if (!atto) return
     setLavoro(true); setErrore('')
     try {
-      const esito = await penaleApi.prepara(fascicoloId, { atto: atto.codice, ufficio, soggetti, file, dati, procuraSpeciale: procura })
+      const esito = await penaleApi.prepara(fascicoloId, { atto: atto.codice, ufficio, soggetti, file, dati, procuraSpeciale: procura,
+        ...(collegaProposta ? { revisionePreparazione: revisione } : {}) })
       onSalvato(esito.deposito.id)
     } catch (e) { setErrore(e instanceof Error ? e.message : 'Preparazione non riuscita.') } finally { setLavoro(false) }
   }
@@ -53,7 +84,7 @@ export function NuovoDeposito({ fascicoloId, quadro, onSalvato, onDocumenti }: P
         <h4><span>1</span> Ufficio e soggetti rappresentati</h4>
         <div className="iu-pdp-riga">
           <label>Ufficio di destinazione
-            <select value={ufficio} onChange={(e) => { setUfficio(e.target.value); setAtto(null) }}>
+            <select value={ufficio} disabled={inCaricamento} onChange={(e) => { setUfficio(e.target.value); setAtto(null); setCollegaProposta(false) }}>
               <option value="">Scegli</option>
               {quadro.uffici.map((u) => <option key={u.codice} value={u.codice}>{u.descrizione}</option>)}
             </select>
@@ -73,8 +104,10 @@ export function NuovoDeposito({ fascicoloId, quadro, onSalvato, onDocumenti }: P
       </section>
       <section className="iu-pdp-passo">
         <h4><span>2</span> Atto</h4>
-        <SceltaAtto fascicoloId={fascicoloId} quadro={quadro} ufficio={ufficio} soggetti={soggetti} scelto={atto?.codice || ''}
-          onScegli={(a) => { setAtto(a); setDati({}); setProcura(false) }}/>
+        {inCaricamento ? <p role="status">Caricamento della proposta Lex…</p> : null}
+        {collegaProposta && atto ? <p role="status">Atto proposto da Lex · {atto.nome}</p> : null}
+        {!inCaricamento ? <SceltaAtto propostaCatalogo={propostaCatalogo} fascicoloId={fascicoloId} quadro={quadro} ufficio={ufficio} soggetti={soggetti} scelto={atto?.codice || ''}
+          onScegli={(a) => { setAtto(a); setDati({}); setProcura(false); if (a.codice !== codiceProposto) setCollegaProposta(false) }}/> : null}
       </section>
       {atto && scheda ? (
         <>

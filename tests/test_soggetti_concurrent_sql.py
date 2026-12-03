@@ -226,7 +226,7 @@ def test_party_identifier_collision_does_not_update_an_existing_role(subjects, m
 
 
 def test_correction_unlinks_only_selected_revision_and_preserves_subjects(subjects):
-    from flask import Flask
+    from flask import Flask, g, request
     from web.bootstrap.soggetti_routes import register_soggetti_routes
     from web.services.deposito_participant_correction import participant_correction_sources
 
@@ -244,12 +244,21 @@ def test_correction_unlinks_only_selected_revision_and_preserves_subjects(subjec
     app = Flask(__name__)
     app.secret_key = 'solo-collaudo'
     events = []
+    app.add_url_rule("/fascicoli/<id_fasc>", "dettaglio_fascicolo", lambda id_fasc: id_fasc)
+
+    @app.before_request
+    def utente_di_collaudo():
+        autorizzato = request.headers.get("X-Collaudo-Scrittura") == "1"
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: autorizzato and permesso == "fascicoli.scrivi")
+
     register_soggetti_routes(app, get_soggetti=manager,
         get_clienti=lambda: SimpleNamespace(tutti=lambda: []),
-        get_fascicoli=lambda: SimpleNamespace(get=lambda fid: SimpleNamespace(id=fid) if fid in {'F1','F2'} else None),
+        get_fascicoli=lambda: SimpleNamespace(get=lambda fid: SimpleNamespace(id=fid, id_cliente="") if fid in {'F1','F2'} else None),
         audit=lambda *args, **kwargs: events.append(args))
     client = app.test_client()
     headers = {'Accept': 'application/json'}
+    assert client.post(row['unlinkAction'], data={}, headers=headers).status_code == 403
+    headers['X-Collaudo-Scrittura'] = '1'
     assert client.post(row['unlinkAction'], data={}, headers=headers).status_code == 409
     assert client.post(row['unlinkAction'].replace('/F1/', '/F2/'),
         data={'expected_revision': row['revision']}, headers=headers).status_code == 409

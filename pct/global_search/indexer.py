@@ -83,8 +83,10 @@ class GlobalSearchIndexer:
             doc for doc in documents
             if doc.entity_type == entity_type and str(doc.entity_id) == str(entity_id)
         ]
-        removed = self.repository.remove_entity(tenant_id, entity_type, str(entity_id))
-        indexed = self.repository.upsert_many(matched)
+        removed = 0
+        indexed = self.repository.upsert_many(matched) if matched else 0
+        if not matched and not errors:
+            removed = self.repository.remove_entity(tenant_id, entity_type, str(entity_id))
         payload = {"tenant_id": tenant_id, "entity_type": entity_type, "entity_id": entity_id, "removed": removed, "indexed": indexed, "errors": errors}
         self.repository.audit(tenant_id, "reindex_entity", payload)
         return payload

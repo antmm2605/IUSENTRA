@@ -14,9 +14,9 @@ export type Procedure = {
 }
 export type Data = {
   ok: boolean; message?: string; can_write: boolean; id_fascicolo: string
-  procedimenti: Procedure[]; documenti: Document[]; proposta: Partial<Procedure>
+  procedimento_salvato?: string; procedimenti: Procedure[]; documenti: Document[]; proposta: Partial<Procedure>
   fonti: { titolo: string; url: string }[]
-  audit: { id: string; timestamp: string; attore: string; versione: number; azione: string }[]
+  audit: { id: string; procedimento_id: string; timestamp: string; attore: string; versione: number; azione: string }[]
 }
 export type Organism = {
   numero: string; nome: string; sito: string

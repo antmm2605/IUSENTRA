@@ -44,6 +44,8 @@ def link_pagamento(id_parcella: str):
             current_user=g.get("utente_corrente"),
             id_parcella=id_parcella,
             giorni_validita=(payload or {}).get("giorni_validita"),
+            expected_revision=str((payload or {}).get("expected_revision") or ""),
+            expected_cents=(payload or {}).get("expected_cents"),
             host_url=request.host_url,
             ip_address=request.remote_addr or "",
         )

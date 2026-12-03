@@ -62,3 +62,22 @@ def test_ricerca_su_mille_record_sintetici(tmp_path):
         assert results[0].entity_id == "TARGET"
     finally:
         repo.close()
+
+
+def test_reindex_entity_conserva_la_voce_se_la_fonte_non_risponde(tmp_path):
+    class FonteIndisponibile:
+        def collect(self, context):
+            raise OSError("Fonte indisponibile nel collaudo")
+
+    repo = GlobalSearchRepository(tmp_path / "search.db")
+    try:
+        context = {
+            "tenant_id": "studio",
+            "clienti": FakeManager([{"id": "C1", "nome": "Mario", "cognome": "Rossi"}]),
+        }
+        GlobalSearchIndexer(repo, adapters=[ClientiSearchAdapter()]).reindex_all(context)
+        fallita = GlobalSearchIndexer(repo, adapters=[FonteIndisponibile()]).reindex_entity(context, "cliente", "C1")
+        assert fallita["errors"] and fallita["removed"] == 0
+        assert [riga.entity_id for riga in repo.search(tenant_id="studio", query="Rossi")] == ["C1"]
+    finally:
+        repo.close()

@@ -109,18 +109,284 @@ def test_collaboratori_fascicolo_api_richiede_permesso_di_gestione(tmp_path: Pat
         negato = [client.get(base), client.post(base, json={"id_utente": "collab-1"}), client.delete(f"{base}/collab-1")]
     assert [risposta.status_code for risposta in negato] == [403, 403, 403]
 
-    with app.app_context():
-        app.extensions["core_runtime"]["get_condivisioni"]().condividi_fascicolo(
-            id_fascicolo=fascicolo.id,
-            id_cliente=fascicolo.id_cliente,
-            id_utente=id_praticante,
-            username="praticante",
-            nome_completo="Profilo praticante",
-            ruolo=RuoloCondivisione.GESTORE,
-            condiviso_da="operatore",
-        )
+    def _condividi(ruolo):
+        with app.app_context():
+            app.extensions["core_runtime"]["get_condivisioni"]().condividi_fascicolo(
+                id_fascicolo=fascicolo.id,
+                id_cliente=fascicolo.id_cliente,
+                id_utente=id_praticante,
+                username="praticante",
+                nome_completo="Profilo praticante",
+                ruolo=ruolo,
+                condiviso_da="operatore",
+            )
+
+    def _azione_lex(client):
+        import json
+
+        risposta = client.post("/api/assistente/chat", json={"messages": [
+            {"role": "user", "content": "Mostra i fascicoli ricevuti"},
+        ]})
+        assert risposta.status_code == 200
+        evento = next(riga for riga in risposta.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+        blocchi = json.loads(evento[6:])["payload"]["lex_unified_chat"]["renderer_blocks"]
+        scheda = next(blocco for blocco in blocchi if blocco.get("subtitle") == "Fascicolo")
+        return scheda.get("actions", [])
+
+    _condividi(RuoloCondivisione.LETTURA)
+    with app.test_client() as client:
+        _accedi(client)
+        assert client.get(base).status_code == 403
+        assert not _azione_lex(client)
+
+    _condividi(RuoloCondivisione.GESTORE)
     with app.test_client() as client:
         _accedi(client)
         gestore = client.get(base)
+        assert _azione_lex(client) == [{
+            "label": "Mostra i collaboratori",
+            "prompt": f"Mostra i collaboratori del fascicolo id {fascicolo.id}",
+        }]
     assert gestore.status_code == 200
     assert id_praticante not in {voce["id"] for voce in gestore.get_json()["availableUsers"]}
+
+
+def test_lex_condivide_e_revoca_tramite_le_rotte_native(tmp_path: Path, monkeypatch):
+    import json
+    from pct.messaggi import GestioneMessaggi
+
+    notifiche = []
+    monkeypatch.setattr(GestioneMessaggi, "invia_email", lambda self, **dati: notifiche.append(dati))
+
+    app = _app(tmp_path)
+    _crea_operatore(app)
+    id_collega = _crea_utente(app, "collega-lex", RuoloUtente.AVVOCATO)
+    cliente, fascicolo = _seed_condivisioni(app)
+    base = f"/api/v1/fascicoli/{fascicolo.id}/collaboratori"
+
+    with app.app_context():
+        registro = app.extensions["core_runtime"]["get_condivisioni"]()
+        token, link_temporaneo = registro.crea_link_temporaneo(cliente.id, "operatore", descrizione="Link di prova")
+
+    with app.test_client() as client:
+        _login(client)
+
+        def chiedi(domanda):
+            response = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]})
+            assert response.status_code == 200
+            riga = next(riga for riga in response.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(riga[6:])["payload"]
+
+        def conferma(payload):
+            return payload["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+
+        def accessi():
+            return {riga["idUser"]: riga for riga in client.get(base).get_json()["collaborators"]}
+
+        elenco = chiedi(f"Mostra i collaboratori del fascicolo id {fascicolo.id}")
+        assert "collab-1" in json.dumps(elenco)
+        filtrate = chiedi("Mostra gli accessi condivisi per lettura")
+        schede = filtrate["lex_unified_chat"]["renderer_blocks"][:-1]
+        assert [scheda["subtitle"] for scheda in schede] == ["Fascicolo"]
+        assert {"label": "Ruolo", "value": "Lettura"} in schede[0]["fields"]
+        assert any(campo["label"] == "Data condivisione" for campo in schede[0]["fields"])
+        azione = schede[0]["actions"][0]["prompt"]
+        assert "collab-1" in json.dumps(chiedi(azione))
+        proposta = chiedi(f"Condividi il fascicolo id {fascicolo.id} con il collaboratore id {id_collega} con ruolo LETTURA")
+        autorizza = conferma(proposta)
+        assert id_collega not in accessi()
+        assert "Fascicolo condiviso" in json.dumps(chiedi(autorizza))
+        assert accessi()[id_collega]["role"] == "LETTURA"
+        proposta = chiedi(f"Revoca l’accesso al fascicolo id {fascicolo.id} al collaboratore id {id_collega}")
+        assert id_collega in accessi()
+        assert "Accesso al fascicolo revocato" in json.dumps(chiedi(conferma(proposta)))
+        assert id_collega not in accessi()
+        assert "non è più disponibile" in json.dumps(chiedi(autorizza), ensure_ascii=False)
+
+        cartella = f"/api/v1/clienti/{cliente.id}/condivisioni"
+        assert id_collega in json.dumps(chiedi(f"Mostra i collaboratori disponibili per la cartella cliente id {cliente.id}"))
+        proposta = chiedi(f"Condividi la cartella cliente id {cliente.id} con il collaboratore id {id_collega} con ruolo LETTURA")
+        assert "notifica" in json.dumps(proposta)
+        assert not notifiche
+        assert "aggiunto" in json.dumps(chiedi(conferma(proposta)))
+        assert any(voce["idUser"] == id_collega for voce in client.get(cartella).get_json()["collaborators"])
+        proposta = chiedi(f"Revoca l’accesso alla cartella cliente id {cliente.id} al collaboratore id {id_collega}")
+        assert "notifica" in json.dumps(proposta) and len(notifiche) == 1
+        assert "revocato" in json.dumps(chiedi(conferma(proposta)))
+        assert all(voce["idUser"] != id_collega for voce in client.get(cartella).get_json()["collaborators"])
+        assert [mail["destinatario"] for mail in notifiche] == ["collega-lex@example.it"] * 2
+
+        elenco = chiedi("Mostra i link temporanei attivi")
+        assert "Link di prova" in json.dumps(elenco) and token not in json.dumps(elenco)
+        proposta = chiedi(f"Revoca il link temporaneo id {link_temporaneo.id} della cartella cliente id {cliente.id}")
+        with app.app_context():
+            assert app.extensions["core_runtime"]["get_condivisioni"]().verifica_link_temporaneo(token) is not None
+        assert "Link temporaneo revocato" in json.dumps(chiedi(conferma(proposta)))
+        assert link_temporaneo.id not in json.dumps(chiedi("Mostra i link temporanei attivi"))
+        with app.app_context():
+            assert app.extensions["core_runtime"]["get_condivisioni"]().verifica_link_temporaneo(token) is None
+
+        with app.app_context():
+            registro = app.extensions["core_runtime"]["get_condivisioni"]()
+            registro.crea_link_temporaneo(cliente.id, "operatore", ore_validita=-1)
+        pulizia = chiedi("Pulisci le condivisioni scadute dello studio")
+        comando_pulizia = conferma(pulizia)
+        with app.app_context():
+            registro = app.extensions["core_runtime"]["get_condivisioni"]()
+            assert len(registro.piano_pulizia_scaduti()["link"]) == 1
+            registro.crea_link_temporaneo(cliente.id, "operatore", ore_validita=-1)
+        assert "sono cambiate" in json.dumps(chiedi(comando_pulizia))
+        pulizia = chiedi("Pulisci le condivisioni scadute dello studio")
+        assert "Link rimossi: 2" in json.dumps(chiedi(conferma(pulizia)))
+        with app.app_context():
+            assert not app.extensions["core_runtime"]["get_condivisioni"]().piano_pulizia_scaduti()["link"]
+
+    assert "condivisione.fascicolo.condividi" in _audit(app)
+    assert "condivisione.fascicolo.revoca" in _audit(app)
+    assert "condivisione.link.revoca" in _audit(app)
+    assert "condivisione.pulizia" in _audit(app)
+
+
+def test_lex_archivia_con_zip_e_ripristina_lo_stesso_fascicolo(tmp_path: Path):
+    import json
+    from zipfile import ZipFile
+
+    app = _app(tmp_path)
+    _crea_operatore(app)
+    _, fascicolo = _seed_condivisioni(app)
+
+    with app.test_client() as client:
+        _login(client)
+
+        def chiedi(domanda):
+            response = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]})
+            assert response.status_code == 200
+            riga = next(riga for riga in response.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(riga[6:])["payload"]
+
+        def azione(payload):
+            return payload["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+
+        def leggi():
+            with app.app_context():
+                return app.extensions["core_runtime"]["get_fascicoli"]().get(fascicolo.id)
+
+        nativo = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/quadro").get_json()
+        quadro = chiedi(f"Mostra il quadro del fascicolo id {fascicolo.id}")
+        schede_quadro = quadro["lex_unified_chat"]["renderer_blocks"]
+        assert any(campo["value"] == nativo["stato"]["etichetta"] for campo in schede_quadro[0]["fields"])
+        for riga in nativo["righe"]:
+            if riga["tema"] in {"economia", "documenti"}:
+                assert any(
+                    campo["value"] == riga["testo"]
+                    for scheda in schede_quadro for campo in scheda.get("fields", [])
+                )
+
+        proposta = chiedi(azione(chiedi(f"Archivia il fascicolo id {fascicolo.id}")))
+        assert leggi().stato.value != "ARCHIVIATO"
+        confermato = chiedi(azione(proposta))
+        assert "archiviato con ZIP" in confermato["answer"]
+        azioni = confermato["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        href = next(voce["href"] for voce in azioni if voce["label"] == "Scarica ZIP fascicolo")
+        indice = next(voce["prompt"] for voce in azioni if voce["label"] == "Mostra indice ZIP")
+        assert "indice_documenti.json" in json.dumps(chiedi(indice))
+        scaricato = client.get(href)
+        assert scaricato.status_code == 200 and scaricato.headers["Content-Disposition"].startswith("attachment")
+        archiviato = leggi()
+        assert archiviato.stato.value == "ARCHIVIATO"
+        assert scaricato.data == Path(archiviato.archivio.percorso_zip).read_bytes()
+        with ZipFile(archiviato.archivio.percorso_zip) as zip_fascicolo:
+            assert json.loads(zip_fascicolo.read("fascicolo.json"))["id"] == fascicolo.id
+        domanda_archivio = "Mostra i fascicoli archiviati"
+        elenco = chiedi(domanda_archivio)
+        scheda = next(
+            blocco for blocco in elenco["lex_unified_chat"]["renderer_blocks"]
+            if blocco.get("title") == fascicolo.titolo
+        )
+        catalogo = next(
+            blocco for blocco in elenco["lex_unified_chat"]["renderer_blocks"]
+            if blocco.get("title") == "Azioni del catalogo"
+        )
+        href_csv = next(voce["href"] for voce in catalogo["items"] if voce["label"].endswith("CSV"))
+        export = client.get(href_csv)
+        assert export.status_code == 200 and export.mimetype == "text/csv"
+        assert fascicolo.titolo in export.get_data(as_text=True)
+        assert len(export.get_data(as_text=True).strip().splitlines()) == 2
+        pdf_lex = chiedi(f'Esporta i fascicoli archiviati cerca “{fascicolo.titolo}” in PDF')
+        azione_pdf = pdf_lex["lex_unified_chat"]["renderer_blocks"][0]["items"][0]
+        pdf = client.get(azione_pdf["href"])
+        assert pdf.status_code == 200 and pdf.mimetype == "application/pdf"
+        assert pdf.data.startswith(b"%PDF-")
+        ripristino = next(voce["prompt"] for voce in scheda["actions"] if voce["label"] == "Prepara il ripristino")
+        proposta = chiedi(ripristino)
+        assert leggi().stato.value == "ARCHIVIATO"
+        assert "ripristinato nello stato Aperto" in chiedi(azione(proposta))["answer"]
+        assert leggi().stato.value == "APERTO"
+        assert fascicolo.titolo not in json.dumps(chiedi(domanda_archivio), ensure_ascii=False)
+
+        proposta = chiedi(azione(chiedi(f"Sospendi il fascicolo id {fascicolo.id}")))
+        assert leggi().stato.value == "APERTO"
+        assert "Fascicolo sospeso" in chiedi(azione(proposta))["answer"]
+        assert leggi().stato.value == "SOSPESO"
+        proposta = chiedi(f"Riprendi in chat il fascicolo id {fascicolo.id}")
+        assert "stato In corso" in chiedi(azione(proposta))["answer"]
+        assert leggi().stato.value == "IN_CORSO"
+        proposta = chiedi(azione(chiedi(f'Definisci il fascicolo id {fascicolo.id} con esito "Accordo di prova"')))
+        assert leggi().stato.value == "IN_CORSO"
+        assert "Fascicolo definito con ZIP" in chiedi(azione(proposta))["answer"]
+        definito = leggi()
+        assert definito.stato.value == "DEFINITO"
+        assert definito.archivio.esito_finale == "Accordo di prova"
+        assert Path(definito.archivio.percorso_zip).is_file()
+
+        proposta = chiedi(f"Disattiva i controlli automatici di conformità del fascicolo id {fascicolo.id}")
+        assert leggi().compliance_controls_enabled
+        assert "Controlli automatici disattivati" in chiedi(azione(proposta))["answer"]
+        assert not leggi().compliance_controls_enabled
+        stato = chiedi(f"Mostra i controlli automatici di conformità del fascicolo id {fascicolo.id}")
+        assert "Disattivati" in json.dumps(stato)
+        proposta = chiedi(f"Attiva i controlli automatici di conformità del fascicolo id {fascicolo.id}")
+        assert "Controlli automatici attivati" in chiedi(azione(proposta))["answer"]
+        assert leggi().compliance_controls_enabled
+
+        prima = leggi()
+        base_modifica = f"Modifica i dati del fascicolo id {fascicolo.id} "
+        proposta = chiedi(base_modifica + '{"titolo":"Titolo aggiornato in Lex","note":"Nota operativa di prova"}')
+        assert leggi().titolo == prima.titolo
+        assert "Dati del fascicolo aggiornati" in chiedi(azione(proposta))["answer"]
+        dopo = leggi()
+        assert dopo.titolo == "Titolo aggiornato in Lex" and dopo.note == "Nota operativa di prova"
+        assert dopo.id_cliente == prima.id_cliente and dopo.numero_rg == prima.numero_rg and dopo.tribunale == prima.tribunale
+        assert "campo modificabile" in chiedi(base_modifica + '{"id_cliente":"altro"}')["answer"]
+        proposta = chiedi(base_modifica + '{"note":"Proposta superata"}')
+        with app.app_context():
+            app.extensions["core_runtime"]["get_fascicoli"]().aggiorna(fascicolo.id, note="Modifica concorrente")
+        assert "Il fascicolo è cambiato" in chiedi(azione(proposta))["answer"]
+        assert leggi().note == "Modifica concorrente"
+
+        proposta = chiedi(f'Aggiungi in chat la nota "Promemoria di prova" al fascicolo id {fascicolo.id}')
+        assert leggi().note == "Modifica concorrente"
+        assert "Dati del fascicolo aggiornati" in chiedi(azione(proposta))["answer"]
+        assert leggi().note == "Modifica concorrente\nPromemoria di prova"
+        richiesta = chiedi(f'Modifica le note operative del fascicolo id {fascicolo.id} con "Nota sostitutiva"')
+        proposta = chiedi(azione(richiesta))
+        assert "Dati del fascicolo aggiornati" in chiedi(azione(proposta))["answer"]
+        assert leggi().note == "Nota sostitutiva"
+
+        from pct.fascicoli import GestioneFascicoli, TipoDocumento
+
+        with app.app_context():
+            gestore = app.extensions["core_runtime"]["get_fascicoli"]()
+            documento = gestore.aggiungi_documento(fascicolo.id, "prova.txt", TipoDocumento.ALTRO, b"Documento di collaudo")
+        cartella_doc = Path(app.config["FASCICOLI_DOCS"])
+        originale = (cartella_doc / documento.percorso).read_bytes()
+        proposta = chiedi(f"Elimina il fascicolo id {fascicolo.id}")
+        assert "recupero manuale" in proposta["answer"]
+        assert leggi() is not None
+        comando = azione(proposta)
+        assert "Fascicolo rimosso" in chiedi(comando)["answer"]
+        assert leggi() is None
+        assert "non è più disponibile" in chiedi(comando)["answer"]
+        conservato, = (cartella_doc / GestioneFascicoli.CESTINO_FASCICOLI).glob(f"{fascicolo.id}-*")
+        assert json.loads((conservato / "fascicolo.json").read_text(encoding="utf-8"))["id"] == fascicolo.id
+        assert (conservato / Path(documento.percorso).name).read_bytes() == originale

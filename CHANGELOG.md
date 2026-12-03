@@ -1,3 +1,9 @@
+## 2.490.30 — 03/12/2026
+
+- Lex integra consultazione e operazioni contestuali di Agenda, Fascicoli, Anagrafiche, CRM, comunicazioni, scadenze, contabilità e servizi telematici.
+- La procura si può preparare dall’anagrafica selezionata e mantiene il collegamento al cliente e al fascicolo. Lex apre e sintetizza le sentenze per cliente, R.G. e ufficio giudiziario.
+- Gli elenchi delle sentenze distinguono documenti archiviati, allegati e PDF da acquisire. Il confronto con la copia ministeriale è disponibile per i documenti collegati a PolisWeb.
+
 ## 2.490.29 — 30/11/2026
 
 - Ricerca legale per istituto, fonti dell’Unione europea e collegamenti ufficiali EUR-Lex.

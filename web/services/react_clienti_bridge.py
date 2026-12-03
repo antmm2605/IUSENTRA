@@ -418,7 +418,7 @@ def _invoice_card(item: Any) -> dict[str, Any]:
     }
 
 
-def _timeline_from_fascicoli(fascicoli: list[Any], limit: int = 12) -> list[dict[str, Any]]:
+def _timeline_from_fascicoli(fascicoli: list[Any], limit: int | None = 12) -> list[dict[str, Any]]:
     from lex.context.fascicolo_lettura_context import raccogli_dati_lettura
     from pct.fascicolo_lettura import costruisci_lettura, lettura_come_payload
     rows = []
@@ -442,6 +442,7 @@ def build_react_cliente_cartella_payload(
     get_fatturazione: Callable[[], Any],
     id_cliente: str,
     include_catalogs: bool = False,
+    read_sections: frozenset[str] | None = None,
 ) -> dict[str, Any]:
     from time import perf_counter
     from flask import current_app, has_app_context
@@ -459,7 +460,12 @@ def build_react_cliente_cartella_payload(
     if not cliente:
         raise KeyError(id_cliente)
 
-    def read_repository(label, load, default):
+    def reads(section: str) -> bool:
+        return read_sections is None or section in read_sections
+
+    def read_repository(label, load, default, *, section: str):
+        if not reads(section):
+            return default
         return load() if include_catalogs else _safe(label, load, default)
 
     # The owner's matter list is mandatory. A failed SQL read must not become
@@ -467,7 +473,7 @@ def build_react_cliente_cartella_payload(
     fascicoli = get_fascicoli().cerca(id_cliente=id_cliente, archiviati=True)
     from web.services.identita_cliente_runtime import documenti_identita_cliente
     measure_phase("clienti_fascicoli")
-    identity_documents = documenti_identita_cliente(id_cliente, fascicoli)
+    identity_documents = documenti_identita_cliente(id_cliente, fascicoli) if reads('documenti_identita') else []
     measure_phase("identita")
     fascicoli_attivi = [item for item in fascicoli if not _fascicolo_archiviato(item)]
     fascicoli_archiviati = [item for item in fascicoli if _fascicolo_archiviato(item)]
@@ -478,6 +484,7 @@ def build_react_cliente_cartella_payload(
         "scadenze cliente",
         lambda: [item for item in get_scadenziario().tutte(solo_aperte=False) if _text(getattr(item, "id_fascicolo", "")) in fascicolo_ids],
         [],
+        section='scadenze',
     )
     measure_phase("scadenze")
     scadenze_aperte = [item for item in scadenze if getattr(item, "stato", None) == StatoTermine.APERTO]
@@ -486,27 +493,30 @@ def build_react_cliente_cartella_payload(
     from web.services.react_cliente_comunicazioni import pec_collegate_cartella
     from pct.formatting import format_date_it, format_time_it
     from urllib.parse import quote
-    agenda_snapshot = get_agenda()
-    appuntamenti_by_id = {item.id: item for item in appuntamenti_cartella(agenda_snapshot, fascicoli, id_cliente)}
+    appuntamenti = []
+    if reads("appuntamenti"):
+        agenda_snapshot = get_agenda()
+        appuntamenti_by_id = {item.id: item for item in appuntamenti_cartella(agenda_snapshot, fascicoli, id_cliente)}
+        appuntamenti = [item for item in appuntamenti_by_id.values() if _enum_value(getattr(item, "stato", "")).upper() not in {"ANNULLATO", "CANCELLATO"}]
+        appuntamenti.sort(key=lambda item: _text(getattr(item, "data_ora", "")), reverse=True)
     pec_by_id = {}
-    for messaggio in pec_collegate_cartella([str(fascicolo.id) for fascicolo in fascicoli]):
-        pec_by_id[messaggio["id"]] = messaggio
+    if reads("comunicazioni"):
+        for messaggio in pec_collegate_cartella([str(fascicolo.id) for fascicolo in fascicoli]):
+            pec_by_id[messaggio["id"]] = messaggio
     measure_phase("agenda_pec")
-    appuntamenti = [item for item in appuntamenti_by_id.values() if _enum_value(getattr(item, "stato", "")).upper() not in {"ANNULLATO", "CANCELLATO"}]
-    appuntamenti.sort(key=lambda item: _text(getattr(item, "data_ora", "")), reverse=True)
-    messaggi = get_messaggi().per_cliente(id_cliente)
+    messaggi = get_messaggi().per_cliente(id_cliente) if reads("comunicazioni") else []
     comunicazioni = [_message_card(item) for item in messaggi]
     comunicazioni.extend({"id": item["id"], "title": item["subject"], "subtitle": item["from"], "date": format_date_it(item["received_at"]), "time": format_time_it(item["received_at"]), "status": "PEC collegata", "channel": "PEC", "href": f"/email/?audit_id={quote(item['id'], safe='')}", "tone": "neutral"} for item in pec_by_id.values())
     measure_phase("messaggi")
-    preventivi = read_repository("preventivi cliente", lambda: get_preventivi().preventivi_per_cliente(id_cliente), [])
+    preventivi = read_repository("preventivi cliente", lambda: get_preventivi().preventivi_per_cliente(id_cliente), [], section='preventivi')
     measure_phase("preventivi")
-    conferimenti = read_repository("conferimenti cliente", lambda: get_preventivi().conferimenti_per_cliente(id_cliente), [])
+    conferimenti = read_repository("conferimenti cliente", lambda: get_preventivi().conferimenti_per_cliente(id_cliente), [], section='incarichi')
     measure_phase("conferimenti")
-    parcelle = read_repository("parcelle cliente", lambda: get_fatturazione().per_cliente(id_cliente), [])
+    parcelle = read_repository("parcelle cliente", lambda: get_fatturazione().per_cliente(id_cliente), [], section='parcelle')
     measure_phase("parcelle")
     phone, email, pec = _recapiti(cliente)
     documenti_catalogo = []
-    if include_catalogs:
+    if include_catalogs and reads('documenti'):
         from urllib.parse import quote
         for fascicolo in fascicoli:
             for documento in getattr(fascicolo, "documenti", []) or []:
@@ -526,7 +536,7 @@ def build_react_cliente_cartella_payload(
                 })
 
     measure_phase("catalogo_documenti")
-    timeline = _timeline_from_fascicoli(fascicoli)
+    timeline = _timeline_from_fascicoli(fascicoli, None if read_sections is not None else 12) if reads('cronologia') else []
     measure_phase("cronologia")
     return {
         "source": "repository_reali",
@@ -573,11 +583,11 @@ def build_react_cliente_cartella_payload(
             "active": [_matter_card(item) for item in fascicoli_attivi],
             "archived": [_matter_card(item) for item in (fascicoli_archiviati if include_catalogs else fascicoli_archiviati[:12])],
         },
-        "deadlines": [_deadline_card(item, fascicoli_by_id.get(_text(getattr(item, "id_fascicolo", "")))) for item in (scadenze_aperte if include_catalogs else scadenze_aperte[:12])],
-        "appointments": [_appointment_card(item) for item in appuntamenti[:8]],
+        "deadlines": [_deadline_card(item, fascicoli_by_id.get(_text(getattr(item, "id_fascicolo", "")))) for item in (scadenze if read_sections is not None else scadenze_aperte if include_catalogs else scadenze_aperte[:12])],
+        "appointments": [_appointment_card(item) for item in (appuntamenti if read_sections is not None else appuntamenti[:8])],
         "messages": comunicazioni if include_catalogs else comunicazioni[:12],
-        "quotes": [_quote_card(item) for item in preventivi[:8]],
-        "engagements": [_engagement_card(item) for item in conferimenti[:8]],
+        "quotes": [_quote_card(item) for item in (preventivi if read_sections is not None else preventivi[:8])],
+        "engagements": [_engagement_card(item) for item in (conferimenti if read_sections is not None else conferimenti[:8])],
         "invoices": [_invoice_card(item) for item in (parcelle if include_catalogs else parcelle[:8])],
         "timeline": timeline,
         "actions": {

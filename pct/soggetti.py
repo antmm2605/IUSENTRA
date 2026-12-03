@@ -314,7 +314,7 @@ class GestioneSoggetti:
             result.append(payload)
         return result
 
-    def _save_sql_changes(self, table, current, inserter):
+    def _save_sql_changes(self, table, current, inserter, *, before_commit=None):
         """Scrittura puntuale: preserva altre righe e rifiuta revisioni obsolete."""
         previous = self._sql_models[table]
         originals = self._sql_originals[table]
@@ -341,7 +341,7 @@ class GestioneSoggetti:
                 inserter(conn, payload)
                 persisted[key] = payload
 
-        self._studio_db.salva_tabella(table, changed, write, delete_all=False)
+        self._studio_db.salva_tabella(table, changed, write, delete_all=False, before_commit=before_commit)
         for key in changed:
             if key in persisted:
                 originals[key] = persisted[key]
@@ -411,7 +411,7 @@ class GestioneSoggetti:
                 self._soggetti = []
         return self._soggetti
 
-    def _salva(self) -> None:
+    def _salva(self, *, before_commit=None) -> None:
         if self._studio_db is not None:
             def _insert(conn, d) -> None:
                 s = Soggetto.from_dict(d)
@@ -449,7 +449,8 @@ class GestioneSoggetti:
                     ),
                 )
 
-            self._save_sql_changes('soggetti', {s.id: s.to_dict() for s in self._soggetti or []}, _insert)
+            self._save_sql_changes('soggetti', {s.id: s.to_dict() for s in self._soggetti or []}, _insert,
+                                   before_commit=before_commit)
             return
         os.makedirs(os.path.dirname(os.path.abspath(self.soggetti_path)), exist_ok=True)
         with open(self.soggetti_path, "w", encoding="utf-8") as f:
@@ -478,16 +479,46 @@ class GestioneSoggetti:
     def get(self, id_soggetto: str) -> Optional[Soggetto]:
         return next((s for s in self._carica() if s.id == id_soggetto), None)
 
-    def crea(self, tipo: TipoSoggetto, **kwargs) -> Soggetto:
+    def crea(
+        self, tipo: TipoSoggetto, *, collegamento: tuple[str, RuoloSoggetto, str] | None = None, **kwargs,
+    ) -> Soggetto:
         soggetti = self._carica()
         s = Soggetto(
             id=str(uuid.uuid4())[:12],
             tipo=tipo,
             **{k: v for k, v in kwargs.items() if k in Soggetto.__dataclass_fields__ and k not in ("id", "tipo")},
         )
-        soggetti.append(s)
-        self._soggetti = soggetti
-        self._salva()
+        self._soggetti = [*soggetti, s]
+        try:
+            if collegamento and self._studio_db is not None:
+                id_fascicolo, ruolo, note = collegamento
+                parte = ParteProcessuale(id_soggetto=s.id, ruolo=ruolo, note=note)
+                parte_payload = self._parte_sql_payload(id_fascicolo, parte)
+
+                def salva_collegamento(conn):
+                    lock = ' FOR UPDATE' if hasattr(self._studio_db, 'raw_conn') else ''
+                    if not conn.execute(f'SELECT id FROM fascicoli WHERE id=?{lock}', (id_fascicolo,)).fetchone():
+                        raise KeyError('Fascicolo non trovato: collegamento non salvato.')
+                    self._insert_sql_party(conn, parte_payload, update_existing=False)
+
+                self._salva(before_commit=salva_collegamento)
+                self._parti = None
+            else:
+                self._salva()
+                if collegamento:
+                    id_fascicolo, ruolo, note = collegamento
+                    parti_precedenti = self._carica_parti()
+                    self._parti = {fid: list(parti) for fid, parti in parti_precedenti.items()}
+                    try:
+                        self.aggiungi_parte(id_fascicolo, s.id, ruolo, note)
+                    except Exception:
+                        self._parti = parti_precedenti
+                        self._soggetti = soggetti
+                        self._salva()
+                        raise
+        except Exception:
+            self._soggetti = soggetti
+            raise
         return s
 
     def aggiorna(self, id_soggetto: str, *, expected_revision: str | None = None, **kwargs) -> Soggetto:
@@ -511,8 +542,19 @@ class GestioneSoggetti:
         return s
 
     def elimina(self, id_soggetto: str) -> None:
+        self.elimina_schede([id_soggetto])
+
+    def elimina_schede(self, ids: list[str], *, revisioni: dict[str, str] | None = None) -> None:
+        """Rimuove la selezione con una sola scrittura e verifica le revisioni richieste."""
         soggetti = self._carica()
-        self._soggetti = [s for s in soggetti if s.id != id_soggetto]
+        selezione = set(ids)
+        if revisioni is not None:
+            correnti = {s.id: soggetto_revision(s) for s in soggetti if s.id in selezione}
+            if correnti != revisioni:
+                raise SoggettoConcurrentUpdate('Una scheda è cambiata. Riapri la proposta.')
+        if self._studio_db is None and any(self.fascicoli_con_soggetto(sid) for sid in selezione):
+            raise ValueError('Un soggetto è collegato a un fascicolo. Rimuovi prima i collegamenti.')
+        self._soggetti = [s for s in soggetti if s.id not in selezione]
         try:
             self._salva()
         except Exception:

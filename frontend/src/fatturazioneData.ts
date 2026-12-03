@@ -217,6 +217,8 @@ export type FatturazioneNumbering = {
   ultimoNumeroConfigurato: number
   ultimoNumeroEsistente: number
   prossimoNumero: string
+  prossimoNumeroProforma?: string
+  revision?: string
   updatedAt: string
   updatedBy: string
 }
@@ -925,6 +927,8 @@ function normaliseNumbering(raw: unknown): FatturazioneNumbering {
     ultimoNumeroConfigurato: numberValue(item.ultimoNumeroConfigurato),
     ultimoNumeroEsistente: numberValue(item.ultimoNumeroEsistente),
     prossimoNumero: text(item.prossimoNumero),
+    prossimoNumeroProforma: text(item.prossimoNumeroProforma),
+    revision: text(item.revision),
     updatedAt: text(item.updatedAt),
     updatedBy: display(item.updatedBy),
   }
@@ -1169,8 +1173,13 @@ function normaliseFiltroFascicolo(raw: unknown): FatturazioneFiltroFascicolo | n
 
 function fatturazioneListPath(): string {
   if (typeof window === 'undefined') return '/api/v1/ui/fatturazione'
-  const fascicolo = new URLSearchParams(window.location.search).get('id_fascicolo') || ''
-  return fascicolo ? `/api/v1/ui/fatturazione?id_fascicolo=${encodeURIComponent(fascicolo)}` : '/api/v1/ui/fatturazione'
+  const pagina = new URLSearchParams(window.location.search)
+  const filtri = new URLSearchParams()
+  for (const nome of ['id_fascicolo', 'id_cliente', 'anno', 'anno_documenti', 'data_da', 'data_a', 'stato', 'tipo_documento']) {
+    const valore = pagina.get(nome)
+    if (valore) filtri.set(nome, valore)
+  }
+  return '/api/v1/ui/fatturazione' + (filtri.size ? '?' + filtri.toString() : '')
 }
 
 function normaliseCreateResult(raw: unknown): CreateFatturaResult {
@@ -1306,8 +1315,14 @@ async function sheetAction(path: string, body: Record<string, unknown>): Promise
   }
 }
 
-export function createFatturazionePaymentLink(idDocumento: string, giorniValidita: number): Promise<SheetActionResult> {
-  return sheetAction(`/api/v1/ui/fatturazione/${encodeURIComponent(idDocumento)}/link-pagamento`, { giorni_validita: giorniValidita })
+export function createFatturazionePaymentLink(idDocumento: string, giorniValidita: number, verifica?: {
+  revisione: string
+  centesimi: number
+}): Promise<SheetActionResult> {
+  return sheetAction(`/api/v1/ui/fatturazione/${encodeURIComponent(idDocumento)}/link-pagamento`, {
+    giorni_validita: giorniValidita,
+    ...(verifica ? { expected_revision: verifica.revisione, expected_cents: verifica.centesimi } : {}),
+  })
 }
 
 export function deleteFatturazioneDraft(idDocumento: string, expectedRevision: string): Promise<SheetActionResult> {
@@ -1360,9 +1375,38 @@ export async function getFatturazioneDetail(idDocumento: string, options: ApiReq
   }
 }
 
+export function voceBozzaLex(raw: unknown, consentiZero = false): FatturazioneVoiceDefault | null {
+  const voce = normaliseVoice(raw)
+  const decimale = /^\d{1,8}(?:\.\d{1,2})?$/
+  if (!voce.descrizione || voce.descrizione.length > 160 || !decimale.test(voce.quantita) || Number(voce.quantita) <= 0
+    || !decimale.test(voce.prezzo_unitario) || (!consentiZero && Number(voce.prezzo_unitario) <= 0)
+    || !['ONORARIO', 'SPESE', 'ANTICIPO', 'ALTRO'].includes(voce.tipo)) return null
+  return voce
+}
+
+function vociDellaBozzaLex(): FatturazioneVoiceDefault[] {
+  const marker = '#voci-lex?'
+  if (typeof window === 'undefined' || !window.location.hash.startsWith(marker)) return []
+  const encoded = new URLSearchParams(window.location.hash.slice(marker.length)).get('voci')
+  if (!encoded || encoded.length > 2000) return []
+  try {
+    const raw: unknown = JSON.parse(encoded)
+    if (!Array.isArray(raw) || !raw.length || raw.length > 5) return []
+    const voci = raw.map(riga => voceBozzaLex(riga))
+    return voci.every(voce => voce !== null) ? voci : []
+  } catch {
+    return []
+  }
+}
+
 export async function getNuovaFatturaPage(): Promise<FatturazionePageData> {
   const payload = await apiJson<unknown>(withCurrentSearch('/api/v1/ui/fatturazione/nuova'), emptyFatturazionePage)
-  return normalisePage(payload)
+  const pagina = normalisePage(payload)
+  const voci = vociDellaBozzaLex()
+  if (pagina.ok && pagina.form.enabled && voci.length) {
+    pagina.form.defaults.voci = voci
+  }
+  return pagina
 }
 
 export async function createFattura(payload: CreateFatturaPayload): Promise<CreateFatturaResult> {
@@ -1438,7 +1482,7 @@ export async function markFatturazionePaid(idDocumento: string, payload: Omit<Up
   return normaliseMutationResult(result)
 }
 
-export async function saveFatturazioneNumbering(payload: { anno: number; ultimoNumeroUsato: number }): Promise<FatturazioneNumberingResult> {
+export async function saveFatturazioneNumbering(payload: { anno: number; ultimoNumeroUsato: number; expected_revision?: string }): Promise<FatturazioneNumberingResult> {
   const result = await apiPostJson<FatturazioneNumberingResult>('/api/v1/ui/fatturazione/numerazione', payload, numberingFallback)
   return normaliseNumberingResult(result)
 }

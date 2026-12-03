@@ -17,6 +17,8 @@ Routes:
 from __future__ import annotations
 
 import os
+import re
+from hashlib import sha256
 from io import BytesIO
 from functools import wraps
 from pathlib import Path
@@ -158,6 +160,7 @@ def _serve_attachment_pdf_reader(
                 indice_allegato=indice_allegato,
                 viewer="mobile",
                 page=page,
+                impronta=request.args.get("impronta"),
             )
             for page in range(1, total_pages + 1)
         ]
@@ -291,6 +294,19 @@ def allegato(id_email: str, indice_allegato: int):
                     mimetype="text/plain; charset=utf-8",
                 )
             abort(404)
+    impronta = request.args.get("impronta")
+    if impronta is not None:
+        from web.services.document_ocr_documento import MAX_DOCUMENTO_BYTES
+
+        if not re.fullmatch(r"[a-f0-9]{64}", impronta):
+            abort(400)
+        if percorso:
+            with Path(percorso).open("rb") as allegato_file:
+                contenuto_archivio = allegato_file.read(MAX_DOCUMENTO_BYTES + 1)
+        if contenuto_archivio is None or len(contenuto_archivio) > MAX_DOCUMENTO_BYTES:
+            abort(413)
+        if sha256(contenuto_archivio).hexdigest() != impronta:
+            return Response("L’allegato è cambiato. Riapri la sentenza in Lex.", status=409, mimetype="text/plain")
     info = (em.allegati or [])[indice_allegato]
     nome_download = info.get("nome") or info.get("nome_file") or (percorso.name if percorso else "allegato")
     download_requested = request.args.get("download") == "1"
@@ -308,6 +324,7 @@ def allegato(id_email: str, indice_allegato: int):
             id_email=id_email,
             indice_allegato=indice_allegato,
             download=1,
+            impronta=impronta,
         )
         if preview.unavailable_reason:
             return preview_unavailable_html(nome_download, scarica_url, elenco_file=preview.archive_entries)
@@ -395,21 +412,21 @@ def segna_non_letta(id_email: str):
 
 @email_client.route("/scrivi", methods=["GET", "POST"])
 @_login_required
-def scrivi():
+def scrivi(*, dati_operazione: dict | None = None):
     """Componi nuova email."""
     if request.method == "GET":
         # Pre-compila se passato in querystring (es. risposta)
         return render_react_shell_response("email/scrivi")
 
     # POST — invio
-    f = request.form
+    f = request.form if dati_operazione is None else dati_operazione
     destinatario = f.get("a", "").strip()
     oggetto      = f.get("oggetto", "").strip()
     corpo_testo  = f.get("corpo", "").strip()
     id_cliente   = f.get("id_cliente", "").strip()
 
     if not destinatario or not oggetto:
-        if _wants_json_response():
+        if dati_operazione is not None or _wants_json_response():
             return jsonify({"ok": False, "message": "Compila destinatario e oggetto."}), 400
         flash("Compilare almeno destinatario e oggetto.", "danger")
         return redirect(url_for("email_client.scrivi"))
@@ -418,7 +435,7 @@ def scrivi():
             "Per notifiche ex L. 53/1994 usa il percorso guidato Notifica ex L. 53/1994: "
             "servono relata separata, firma digitale, PEC da pubblico elenco e ricevuta completa."
         )
-        if _wants_json_response():
+        if dati_operazione is not None or _wants_json_response():
             return jsonify({"ok": False, "message": message, "redirect": "/notifiche-legali"}), 400
         flash(message, "warning")
         return redirect("/notifiche-legali")
@@ -431,7 +448,7 @@ def scrivi():
             config=_messaggi_config_da_pec(),
             db_path=db_path,
         )
-        allegati = _save_compose_attachments()
+        allegati = _save_compose_attachments() if dati_operazione is None else []
         msg = gm.invia_email(
             destinatario=destinatario,
             oggetto=oggetto,
@@ -448,11 +465,11 @@ def scrivi():
         _sync_inviati(ge)
         flash("Email inviata con successo.", "success")
         _audit("email.inviata", f"A: {destinatario} | Ogg: {oggetto[:60]}")
-        if _wants_json_response():
+        if dati_operazione is not None or _wants_json_response():
             return jsonify({"ok": True, "message": "PEC inviata dal server dello studio.", "redirect": url_for("email_client.casella", cartella="INVIATI")})
         return redirect(url_for("email_client.casella", cartella="INVIATI"))
     except Exception:
-        if _wants_json_response():
+        if dati_operazione is not None or _wants_json_response():
             return jsonify({"ok": False, "message": "Invio PEC non riuscito. Verifica destinatario, allegati e configurazione."}), 400
         flash("Invio PEC non riuscito. Verifica destinatario, allegati e configurazione.", "danger")
         return redirect(url_for("email_client.scrivi",
@@ -598,7 +615,7 @@ def auto_esiti():
         comm_report = aggiorna_comunicazioni_cancelleria_da_email(ge, gf)
     except Exception:
         current_app.logger.exception("Errore comunicazioni cancelleria durante auto-esiti.")
-        log.append("Comunicazioni di cancelleria non elaborate completamente.")
+        comm_report["errori"] = 1
     comm_report = {
         "trovati": int(comm_report.get("trovati") or 0),
         "associati": int(comm_report.get("associati") or 0),

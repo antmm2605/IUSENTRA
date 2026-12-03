@@ -440,7 +440,8 @@ def _control_tower_payload(control_tower: dict[str, Any], fascicoli_index: dict[
             for index, item in enumerate(list(control_tower.get("blocked_cases") or []))
         ],
         "predeposito": [
-            _control_item(item, index, "predeposito", "primary", fascicoli_index)
+            _control_item({**(item.get("case") or {}), "subtitle": " · ".join(item.get("checks") or [])},
+                          index, "predeposito", "primary", fascicoli_index)
             for index, item in enumerate(list(control_tower.get("predeposito") or []))
         ],
     }
@@ -851,6 +852,38 @@ def _surface_links(surface_id: str, portal: str = "") -> list[dict[str, Any]]:
     return links
 
 
+def firma_operation_cards() -> list[dict[str, Any]]:
+    return [
+        _surface_card(
+            "windows",
+            "Pacchetto Windows",
+            "Scarica l'installer EXE versionato per avviare Local Signer sul PC dell'avvocato.",
+            tone="primary",
+            icon="download",
+            actions=[_surface_action("windows", "Scarica installer Windows", "/polisWeb/local-signer/setup/windows", tone="primary")],
+        ),
+        _surface_card(
+            "monitor",
+            "Verifica Local Signer",
+            "Il browser controlla il servizio locale sul PC in uso, senza interrogare il token dal cloud.",
+            tone="success",
+            icon="shield",
+            actions=[_surface_action("settings", "Impostazioni firma", "/impostazioni?tab=firma", tone="success")],
+        ),
+        _surface_card(
+            "pacchetti",
+            "Pacchetti macOS e Linux",
+            "Restano disponibili per postazioni non Windows, con installatori eseguibili dedicati.",
+            tone="neutral",
+            icon="download",
+            actions=[
+                _surface_action("macos", "macOS", "/polisWeb/local-signer/setup/macos", tone="neutral"),
+                _surface_action("linux", "Linux", "/polisWeb/local-signer/setup/linux", tone="neutral"),
+            ],
+        ),
+    ]
+
+
 def build_react_telematico_surface_payload(
     *,
     surface: str,
@@ -921,35 +954,7 @@ def build_react_telematico_surface_payload(
             ]
         )
     if surface_id == "firma":
-        operation_cards = [
-            _surface_card(
-                "windows",
-                "Pacchetto Windows",
-                "Scarica l'installer EXE versionato per avviare Local Signer sul PC dell'avvocato.",
-                tone="primary",
-                icon="download",
-                actions=[_surface_action("windows", "Scarica installer Windows", "/polisWeb/local-signer/setup/windows", tone="primary")],
-            ),
-            _surface_card(
-                "monitor",
-                "Verifica Local Signer",
-                "Il browser controlla il servizio locale sul PC in uso, senza interrogare il token dal cloud.",
-                tone="success",
-                icon="shield",
-                actions=[_surface_action("settings", "Impostazioni firma", "/impostazioni?tab=firma", tone="success")],
-            ),
-            _surface_card(
-                "pacchetti",
-                "Pacchetti macOS e Linux",
-                "Restano disponibili per postazioni non Windows, con installatori eseguibili dedicati.",
-                tone="neutral",
-                icon="download",
-                actions=[
-                    _surface_action("macos", "macOS", "/polisWeb/local-signer/setup/macos", tone="neutral"),
-                    _surface_action("linux", "Linux", "/polisWeb/local-signer/setup/linux", tone="neutral"),
-                ],
-            ),
-        ]
+        operation_cards = firma_operation_cards()
     summary = {
         "total": int(channel.get("cases") or 0) if channel else int((base.get("summary") or {}).get("total") or 0),
         "imports": int(channel.get("importCompleted") or 0) if channel else int((base.get("summary") or {}).get("incompleteImports") or 0),
@@ -1147,6 +1152,20 @@ def _portal_office_rows(portal: str) -> tuple[list[dict[str, Any]], dict[str, An
     from pct.uffici_giudiziari import get_gestore
 
     portal = (portal or "").strip().lower()
+    if portal == "ptt":
+        from pct.ptt_sigit.catalogo import sedi
+
+        corti = sedi()
+        uffici = [
+            _office_row_payload(
+                {**corte, "tipo": "CGT", "comune": corte["citta"]},
+                index,
+                include_certificate=False,
+            )
+            for index, corte in enumerate(corti)
+        ]
+        return uffici, {"source": "Catalogo PTT / SIGIT", "perType": {"CGT": len(uffici)}}
+
     gestore = get_gestore()
     uffici = list(gestore.carica())
     stato = gestore.stato()
@@ -1154,7 +1173,6 @@ def _portal_office_rows(portal: str) -> tuple[list[dict[str, Any]], dict[str, An
         "pst": {"TRIBUNALE", "CORTE_APPELLO", "CORTE_CASSAZIONE", "TM", "GDP"},
         "pdp": {"PROCURA", "PROCURA_GENERALE", "TRIBUNALE", "SORVEGLIANZA", "CORTE_ASSISE"},
         "pat": {"TAR", "CDS", "CGARS"},
-        "ptt": {"CGT", "CPT"},
     }
     ammessi = tipi_per_portale.get(portal, set())
 
@@ -1177,6 +1195,14 @@ def _portal_office_rows(portal: str) -> tuple[list[dict[str, Any]], dict[str, An
         _office_row_payload(row, index, include_certificate=False)
         for index, row in enumerate(filtrati)
     ]
+    if portal == "pat":
+        from pct.pat_formweb.catalogo import SEDI
+
+        for office in offices:
+            sede = SEDI.get(office["codice"]) or SEDI.get(office["codiceMinistero"])
+            if sede:
+                office["codicePortale"] = sede[0]
+
     offices.sort(key=lambda item: (item.get("nome", "").lower(), item.get("distretto", "").lower()))
     return offices, {
         "source": stato.get("sorgente", "bundle"),
@@ -1327,6 +1353,7 @@ def build_react_telematico_payload(
     prepare_dashboard: Callable[[], dict[str, int]] | None = None,
     dashboard_warning_message: Callable[[Exception], str] | None = None,
     logger: Any | None = None,
+    filtro_fascicoli: Callable[[list[Any]], list[Any]] | None = None,
 ) -> dict[str, Any]:
     """Costruisce il payload reale per ``/api/v1/ui/telematico``."""
 
@@ -1361,6 +1388,8 @@ def build_react_telematico_payload(
             )
     repo = _safe("telematico_repo", get_telematico, None, logger)
     fascicoli = _safe("fascicoli", lambda: get_fascicoli().tutti(), [], logger)
+    if filtro_fascicoli is not None:
+        fascicoli = filtro_fascicoli(fascicoli)
     fascicoli_index = {str(getattr(fascicolo, "id", "")): fascicolo for fascicolo in fascicoli}
     practice_ids = {practice_id for practice_id in fascicoli_index if practice_id}
     try:
@@ -1394,7 +1423,9 @@ def build_react_telematico_payload(
     )
     control_tower = _safe(
         "control_tower",
-        lambda: build_telematico_control_tower(get_telematico=get_telematico, get_fascicoli=get_fascicoli),
+        lambda: build_telematico_control_tower(
+            get_telematico=get_telematico, get_fascicoli=get_fascicoli, fascicoli=fascicoli,
+        ),
         {
             "summary": {"pending_outcomes": 0, "imports_incomplete": 0, "warnings": 0, "blocked": 0},
             "pending_outcomes": [],

@@ -18,6 +18,8 @@ from web.services import penale_pdp_contesto as contesto
 from web.services import penale_pdp_depositi as depositi
 from web.services.penale_pdp_import import importa
 
+from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+
 api_v1_penale = Blueprint("api_v1_penale", __name__)
 LIMITE_UPLOAD = 20 * 1024 * 1024
 
@@ -30,6 +32,8 @@ def _risposta(func: Callable[..., Any]) -> Callable[..., Any]:
             return func(*args, **kwargs)
         except LookupError as exc:
             return jsonify(ok=False, message=str(exc).strip("'")), 404
+        except ClassificazioneDepositoAggiornata as exc:
+            return jsonify(ok=False, message=str(exc)), 409
         except ValueError as exc:
             return jsonify(ok=False, message=str(exc)), 400
         except Exception:
@@ -66,6 +70,8 @@ def _file(nome: str) -> tuple[str, bytes]:
 @_richiedi_auth
 @_risposta
 def quadro(fid: str):
+    if not (_api_key_valida() or _session_user_can("fascicoli.leggi")):
+        return jsonify(ok=False, message="Operazione non autorizzata."), 403
     return jsonify(contesto.quadro(fid))
 
 
@@ -74,9 +80,13 @@ def quadro(fid: str):
 @_scrittura
 @_risposta
 def procedimento(fid: str):
-    contesto.aggiorna_procedimento(fid, _json())
-    _audit_event("penale_pdp_procedimento", "fascicolo", fid, str(sorted(_json())))
+    aggiorna_procedimento_con_audit(fid, _json())
     return jsonify(contesto.quadro(fid))
+
+
+def aggiorna_procedimento_con_audit(fid: str, dati: dict[str, Any]) -> None:
+    contesto.aggiorna_procedimento(fid, dati)
+    _audit_event("penale_pdp_procedimento", "fascicolo", fid, str(sorted(dati)))
 
 
 @api_v1_penale.post("/fascicoli/<fid>/registri")
@@ -84,7 +94,10 @@ def procedimento(fid: str):
 @_scrittura
 @_risposta
 def registro_nuovo(fid: str):
-    return jsonify(ok=True, registro=contesto.salva_registro(fid, _json()))
+    dati = _json()
+    if "revisioneRegistri" in dati:
+        return jsonify(ok=True, registro=contesto.salva_registro_da_proposta(fid, dati))
+    return jsonify(ok=True, registro=contesto.salva_registro(fid, dati))
 
 
 @api_v1_penale.delete("/fascicoli/<fid>/registri/<rid>")
@@ -101,7 +114,10 @@ def registro_elimina(fid: str, rid: str):
 @_scrittura
 @_risposta
 def soggetto_nuovo(fid: str):
-    return jsonify(ok=True, soggetto=contesto.salva_soggetto(fid, _json()))
+    dati = _json()
+    if "revisioneSoggetto" in dati:
+        return jsonify(ok=True, soggetto=contesto.salva_soggetto_da_proposta(fid, dati))
+    return jsonify(ok=True, soggetto=contesto.salva_soggetto(fid, dati))
 
 
 @api_v1_penale.delete("/fascicoli/<fid>/soggetti/<sid>")
@@ -137,7 +153,10 @@ def atti(fid: str):
 def panoramica():
     from web.services.penale_pdp_panoramica import panoramica as costruisci
 
-    return jsonify(**costruisci())
+    api_key = _api_key_valida()
+    if not (api_key or _session_user_can("fascicoli.leggi")):
+        return jsonify(ok=False, message="Operazione non autorizzata."), 403
+    return jsonify(**costruisci(api_key=api_key))
 
 
 @api_v1_penale.get("/atti/<codice>")
@@ -155,9 +174,15 @@ def scheda_atto(codice: str):
 @_scrittura
 @_risposta
 def deposito_nuovo(fid: str):
-    esito = depositi.prepara(fid, _json())
+    return jsonify(ok=True, **prepara_deposito_con_audit(fid, _json()))
+
+
+def prepara_deposito_con_audit(
+    fid: str, dati: dict[str, Any], *, impronte_attese: dict[str, str] | None = None,
+) -> dict[str, Any]:
+    esito = depositi.prepara(fid, dati, impronte_attese=impronte_attese)
     _audit_event("penale_pdp_deposito_preparato", "fascicolo", fid, esito["deposito"]["atto"])
-    return jsonify(ok=True, **esito)
+    return esito
 
 
 @api_v1_penale.get("/fascicoli/<fid>/depositi/<did>")
@@ -191,9 +216,21 @@ def deposito_elimina(fid: str, did: str):
 def deposito_ricevuta(fid: str, did: str):
     nome, contenuto = _file("ricevuta")
     manuale = {k: request.form.get(k, "") for k in ("identificativo", "dataInvio", "stato", "motivazione")}
-    esito = depositi.registra_ricevuta(fid, did, contenuto=contenuto, nome=nome, manuale=manuale)
+    if "revisioneRicevuta" in request.form:
+        esito = depositi.registra_ricevuta_da_proposta(
+            fid, did, contenuto=contenuto, nome=nome, revisione=request.form.get("revisioneRicevuta", ""),
+            tipo=request.form.get("tipoRicevuta", ""),
+        )
+    else:
+        esito = depositi.registra_ricevuta(fid, did, contenuto=contenuto, nome=nome, manuale=manuale)
     _audit_event("penale_pdp_ricevuta", "fascicolo", fid, esito["deposito"]["identificativo"])
     return jsonify(ok=True, **esito)
+
+
+def associa_ricevuta_archiviata_con_audit(fid: str, did: str, **dati: str) -> dict[str, Any]:
+    esito = depositi.registra_ricevuta_archiviata(fid, did, **dati)
+    _audit_event("penale_pdp_ricevuta", "fascicolo", fid, esito["deposito"]["identificativo"])
+    return esito
 
 
 @api_v1_penale.post("/fascicoli/<fid>/depositi/<did>/stato")
@@ -201,9 +238,13 @@ def deposito_ricevuta(fid: str, did: str):
 @_scrittura
 @_risposta
 def deposito_stato(fid: str, did: str):
-    esito = depositi.aggiorna_stato(fid, did, _json())
+    return jsonify(ok=True, **aggiorna_stato_con_audit(fid, did, _json()))
+
+
+def aggiorna_stato_con_audit(fid: str, did: str, dati: dict[str, Any]) -> dict[str, Any]:
+    esito = depositi.aggiorna_stato(fid, did, dati)
     _audit_event("penale_pdp_stato", "fascicolo", fid, esito["deposito"]["stato"])
-    return jsonify(ok=True, **esito)
+    return esito
 
 
 @api_v1_penale.post("/fascicoli/<fid>/import")
@@ -215,10 +256,35 @@ def importa_export(fid: str):
     if not contenuto:
         raise ValueError("Scegli il file esportato dal PDP (.xlsx o .csv).")
     anteprima = request.form.get("anteprima", "1") != "0"
-    esito = importa(fid, contenuto, anteprima=anteprima)
+    atteso = request.form.get("contestoExport")
+    argomenti = {"anteprima": anteprima, "contesto_atteso": atteso,
+                 "revisione_attesa": request.form.get("revisioneExport"), "tipo_atteso": request.form.get("tipoExport", ""),
+                 "storico_confermato": request.form.get("storicoConfermato") == "1"}
+    return jsonify(ok=True, **importa_export_con_audit(fid, contenuto, **argomenti))
+
+
+def importa_export_con_audit(
+    fid: str, contenuto: bytes, *, anteprima: bool, contesto_atteso: str | None,
+    revisione_attesa: str | None = None, tipo_atteso: str = "", storico_confermato: bool = False,
+) -> dict[str, Any]:
+    argomenti = {
+        "anteprima": anteprima, "contesto_atteso": contesto_atteso, "revisione_attesa": revisione_attesa,
+        "tipo_atteso": tipo_atteso, "storico_confermato": storico_confermato,
+    }
+    if contesto_atteso is not None and not anteprima:
+        from pathlib import Path
+
+        from pct.sync import FileLock
+        from web.services.tenant_paths import tenant_data_path
+
+        percorso = Path(tenant_data_path("FASCICOLI_DB", require_tenant=True))
+        with FileLock(str(percorso.parent / f".pdp-export-{fid}")):
+            esito = importa(fid, contenuto, **argomenti)
+    else:
+        esito = importa(fid, contenuto, **argomenti)
     if not anteprima:
         _audit_event("penale_pdp_import", "fascicolo", fid, f"{esito['tipo']}: {esito['importati']}")
-    return jsonify(ok=True, **esito)
+    return esito
 
 
 @api_v1_penale.get("/catalogo-apertura")
@@ -244,8 +310,22 @@ def accesso_atti(fid: str):
 @_scrittura
 @_risposta
 def accesso_atti_azione(fid: str, azione: str):
-    from web.services.penale_accesso_atti import esegui
+    from web.services.penale_accesso_atti import (
+        collega_da_proposta, crea_attivita_da_proposta, esegui, genera_da_proposta, importa_da_proposta,
+        registra_richiesta_da_proposta,
+    )
 
+    if azione == "importa-scaricato" and "revisioneImportazione" in request.form:
+        return jsonify(importa_da_proposta(fid, request.form.get("revisioneImportazione", "")))
+    if azione == "richiesta" and "revisioneRichiesta" in request.form:
+        return jsonify(registra_richiesta_da_proposta(fid, request.form.get("revisioneRichiesta", "")))
+    if azione == "collega-documento" and "revisioneCollegamento" in request.form:
+        return jsonify(collega_da_proposta(fid, request.form.get("local_doc_id", ""), request.form.get("document_role", ""),
+                                           request.form.get("revisioneCollegamento", "")))
+    if azione == "nuova-attivita" and "revisioneNuovaAttivita" in request.form:
+        return jsonify(crea_attivita_da_proposta(fid, request.form.get("revisioneNuovaAttivita", "")))
+    if azione == "genera-richiesta" and "revisioneGenerazione" in request.form:
+        return jsonify(genera_da_proposta(fid, request.form.get("revisioneGenerazione", "")))
     return jsonify(esegui(fid, azione, str(request.form.get("task_id") or "")))
 
 

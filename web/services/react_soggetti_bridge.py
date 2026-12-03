@@ -10,7 +10,7 @@ from collections import Counter
 from datetime import datetime, timezone
 from typing import Any, Callable
 
-from pct.soggetti import TipoSoggetto, soggetto_coincide_con_cliente
+from pct.soggetti import RuoloSoggetto, TipoSoggetto, soggetto_coincide_con_cliente
 
 
 _NOTIFICHE_MANUAL_RECIPIENT_TAG = "notifiche-legali-manuale"
@@ -71,7 +71,11 @@ def _client_index(clienti: list[Any]) -> dict[str, str]:
     }
 
 
-def _subject_items(soggetti_repo: Any, soggetti: list[Any], clienti: list[Any], get_fascicoli: Callable[[], Any] | None = None) -> list[dict[str, Any]]:
+def _subject_items(
+    soggetti_repo: Any, soggetti: list[Any], clienti: list[Any],
+    get_fascicoli: Callable[[], Any] | None = None,
+    fascicolo_visibile: Callable[[str], bool] | None = None,
+) -> list[dict[str, Any]]:
     clienti_by_id = _client_index(clienti)
     rows: list[dict[str, Any]] = []
     matter_repository = None
@@ -83,6 +87,8 @@ def _subject_items(soggetti_repo: Any, soggetti: list[Any], clienti: list[Any], 
         recapiti = getattr(soggetto, "recapiti", None)
         indirizzo = getattr(soggetto, "indirizzo", None)
         fascicoli = _safe(lambda: soggetti_repo.fascicoli_con_soggetto(item_id), [])
+        if fascicolo_visibile and isinstance(fascicoli, list):
+            fascicoli = [fid for fid in fascicoli if fascicolo_visibile(fid)]
         matter_refs = list(fascicoli) if isinstance(fascicoli, list) else []
         if matter_refs and get_fascicoli:
             if matter_repository is None:
@@ -160,16 +166,40 @@ def _facets(items: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]:
     }
 
 
+def soggetti_con_ruolo_processuale(repo, righe, ruolo: RuoloSoggetto, fascicolo_id: str = ""):
+    fascicoli = {
+        fid for riga in righe for fid in riga["matterIds"] if not fascicolo_id or fid == fascicolo_id
+    }
+    ids = {
+        soggetto.id
+        for fid in fascicoli
+        for legame, soggetto in repo.parti_fascicolo(fid)
+        if legame.ruolo == ruolo
+    }
+    return [
+        riga for riga in righe
+        if riga["id"] in ids and (not fascicolo_id or fascicolo_id in riga["matterIds"])
+    ]
+
+
 def build_react_soggetti_payload(
     *,
     get_soggetti: Callable[[], Any],
     get_clienti: Callable[[], Any],
     get_fascicoli: Callable[[], Any] | None = None,
+    fascicolo_visibile: Callable[[str], bool] | None = None,
+    cliente_visibile: Callable[[str], bool] | None = None,
+    ruolo: RuoloSoggetto | None = None,
+    fascicolo_id: str = "",
 ) -> dict[str, Any]:
     soggetti_repo = get_soggetti()
     soggetti = _safe(lambda: soggetti_repo.tutti(), [])
     clienti = _safe(lambda: get_clienti().tutti(), [])
-    items = _subject_items(soggetti_repo, soggetti, clienti, get_fascicoli)
+    if cliente_visibile:
+        soggetti = [soggetto for soggetto in soggetti if not soggetto.id_cliente or cliente_visibile(soggetto.id_cliente)]
+    items = _subject_items(soggetti_repo, soggetti, clienti, get_fascicoli, fascicolo_visibile)
+    if ruolo is not None:
+        items = soggetti_con_ruolo_processuale(soggetti_repo, items, ruolo, fascicolo_id)
     clienti_esclusi = sum(
         1
         for soggetto in soggetti

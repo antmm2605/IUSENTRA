@@ -188,3 +188,472 @@ def test_api_save_read_permissions_and_cross_case_id(procedure):
     permissions.clear()
     assert client.get(url).status_code == 403
     assert len(repo.lista(case.id)) == 1
+
+
+def test_lex_mediazione_legge_incontri_e_apre_il_procedimento_corretto(procedure, monkeypatch):
+    from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
+
+    gestore, pratica, repo = procedure
+    identificativo = repo.salva(pratica.id, "", 0, normalizza({
+        "titolo": "Mediazione accessi", "protocollo": "MED-21",
+        "incontri": [{"data_ora": "2026-12-10T09:30", "luogo": "Sede di Milano", "note": "Primo incontro"}],
+    }, set()), "avvocato")
+    repo.salva(pratica.id, "", 0, normalizza({"titolo": "Mediazione altra", "protocollo": "MED-22"}, set()), "avvocato")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = "Mostrami la mediazione «MED-21» del fascicolo"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in mediazione_fascicolo_http_payload(domanda, pratica.id)["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso={"fascicoli.leggi"}.__contains__)
+        risultato = mediazione_fascicolo_http_payload(domanda, pratica.id)
+        scheda = risultato["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["title"] == "Mediazione accessi"
+        assert {"label": "Incontro del 10/12/2026 09:30", "value": "Sede di Milano · Primo incontro"} in scheda["fields"]
+        assert scheda["actions"][0]["href"] == f"/fascicoli/{pratica.id}#mediazione?fascicolo={pratica.id}&procedimento={identificativo}"
+        assert "MED-22" not in str(risultato)
+
+
+def test_lex_prepara_nuova_mediazione_senza_creare_il_procedimento(procedure, monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
+
+    gestore, pratica, repo = procedure
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = "Prepara una nuova mediazione «Mediazione Lex» con oggetto «Accessi comuni» nel fascicolo"
+    with Flask(__name__).test_request_context():
+        abilitazioni = {"fascicoli.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "non consente" in mediazione_fascicolo_http_payload(domanda, pratica.id)["answer"]
+        abilitazioni.add("fascicoli.scrivi")
+        risultato = mediazione_fascicolo_http_payload(domanda, pratica.id)
+        scheda = risultato["lex_unified_chat"]["renderer_blocks"][0]
+        link = urlsplit(scheda["actions"][0]["href"])
+        assert link.path == f"/fascicoli/{pratica.id}"
+        assert parse_qs(link.fragment.split("?", 1)[1]) == {
+            "fascicolo": [pratica.id], "nuova": ["1"], "titolo": ["Mediazione Lex"], "oggetto": ["Accessi comuni"],
+        }
+        assert not repo.lista(pratica.id)
+
+
+def test_lex_incontro_mediazione_vincola_la_bozza_a_procedimento_e_versione(procedure, monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
+
+    gestore, pratica, repo = procedure
+    identificativo = repo.salva(pratica.id, "", 0, normalizza({
+        "titolo": "Mediazione accessi", "protocollo": "MED-21",
+        "incontri": [{"data_ora": "2026-12-10T09:30", "luogo": "Prima sede"}],
+    }, set()), "avvocato")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = (
+        "Aggiungi un incontro il 18/12/2026 alle 14:15 luogo «Sede nuova» "
+        "nella mediazione «MED-21» del fascicolo"
+    )
+    with Flask(__name__).test_request_context():
+        abilitazioni = {"fascicoli.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "non consente" in mediazione_fascicolo_http_payload(domanda, pratica.id)["answer"]
+        abilitazioni.add("fascicoli.scrivi")
+        esito = mediazione_fascicolo_http_payload(domanda, pratica.id)
+        link = esito["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        dati = parse_qs(urlsplit(link).fragment.split("?", 1)[1])
+        assert dati["procedimento"] == [identificativo] and dati["versione"] == ["1"]
+        assert dati["data_ora"] == ["2026-12-18T14:15"] and dati["luogo"] == ["Sede nuova"]
+        assert len(repo.lista(pratica.id)[0]["incontri"]) == 1
+        assert "data e un orario validi" in mediazione_fascicolo_http_payload(
+            domanda.replace("14:15", "26:15"), pratica.id,
+        )["answer"]
+
+
+def test_lex_bozza_mediazione_distingue_preparazione_e_download_salvato(procedure, monkeypatch):
+    from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
+
+    gestore, pratica, repo = procedure
+    payload = normalizza({"titolo": "Mediazione accessi", "protocollo": "MED-21"}, set())
+    identificativo = repo.salva(pratica.id, "", 0, payload, "avvocato")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = "Prepara la bozza PDF della mediazione «MED-21» del fascicolo"
+    with Flask(__name__).test_request_context():
+        abilitazioni = {"fascicoli.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "non consente" in mediazione_fascicolo_http_payload(domanda, pratica.id)["answer"]
+        abilitazioni.add("fascicoli.scrivi")
+        esito = mediazione_fascicolo_http_payload(domanda, pratica.id)
+        scheda = esito["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["actions"][0]["href"] == f"/fascicoli/{pratica.id}#mediazione?fascicolo={pratica.id}&procedimento={identificativo}"
+        assert not repo.lista(pratica.id)[0]["bozza_documento"]
+        apri = domanda.replace("Prepara", "Scarica")
+        assert "Non risulta una bozza" in mediazione_fascicolo_http_payload(apri, pratica.id)["answer"]
+        pratica.documenti.append(SimpleNamespace(id="DOC1"))
+        repo.salva(pratica.id, identificativo, 1, dict(payload, bozza_documento="DOC1"), "avvocato")
+        abilitazioni.remove("fascicoli.scrivi")
+        esito = mediazione_fascicolo_http_payload(apri, pratica.id)
+        scheda = esito["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["actions"][-1]["href"] == f"/fascicoli/{pratica.id}/documenti/DOC1/scarica"
+
+
+def test_lex_documenti_mediazione_filtra_verbali_e_rispetta_appartenenza(procedure, monkeypatch):
+    from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
+
+    gestore, pratica, repo = procedure
+    ids = {"VERBALE", "RICEVUTA", "ALTRO", "NON_PRESENTE"}
+    pratica.documenti.extend(SimpleNamespace(id=did, nome=f"{did}.pdf") for did in ids if did != "NON_PRESENTE")
+    repo.salva(pratica.id, "", 0, normalizza({
+        "titolo": "Mediazione accessi", "protocollo": "MED-21", "ricevuta_documento": "RICEVUTA",
+        "allegati_documenti": ["VERBALE", "NON_PRESENTE"],
+        "incontri": [{"data_ora": "2026-12-10T09:30", "verbale_documento": "VERBALE"}],
+    }, ids), "avvocato")
+    repo.salva(pratica.id, "", 0, normalizza({
+        "titolo": "Altra mediazione", "protocollo": "MED-22", "allegati_documenti": ["ALTRO"],
+    }, ids), "avvocato")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = "Mostrami i documenti collegati della mediazione «MED-21» del fascicolo"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso={"fascicoli.leggi"}.__contains__)
+        risultato = mediazione_fascicolo_http_payload(domanda, pratica.id)
+        schede = risultato["lex_unified_chat"]["renderer_blocks"][:-1]
+        assert [scheda["title"] for scheda in schede] == ["RICEVUTA.pdf", "VERBALE.pdf"]
+        assert schede[1]["subtitle"] == "Verbale incontro 1 · Allegato"
+        assert schede[1]["actions"][0]["href"] == f"/fascicoli/{pratica.id}/documenti/VERBALE/visualizza"
+        solo_verbali = mediazione_fascicolo_http_payload(domanda.replace("documenti collegati", "verbali"), pratica.id)
+        assert [scheda["title"] for scheda in solo_verbali["lex_unified_chat"]["renderer_blocks"][:-1]] == ["VERBALE.pdf"]
+
+
+def test_lex_collega_documento_mediazione_dal_fascicolo_senza_sovrascrivere(procedure, monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
+
+    gestore, pratica, repo = procedure
+    pratica.documenti.extend([
+        SimpleNamespace(id="DOC1", nome="Ricevuta.pdf"),
+        SimpleNamespace(id="DOC2", nome="Allegato.pdf"),
+    ])
+    identificativo = repo.salva(pratica.id, "", 0, normalizza({
+        "titolo": "Mediazione accessi", "protocollo": "MED-21", "ricevuta_documento": "DOC1",
+    }, {"DOC1", "DOC2"}), "avvocato")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = "Collega il documento «Allegato.pdf» come allegato alla mediazione «MED-21» del fascicolo"
+    with Flask(__name__).test_request_context():
+        abilitazioni = {"fascicoli.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "non consente" in mediazione_fascicolo_http_payload(domanda, pratica.id)["answer"]
+        abilitazioni.add("fascicoli.scrivi")
+        esito = mediazione_fascicolo_http_payload(domanda, pratica.id)
+        link = esito["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        dati = parse_qs(urlsplit(link).fragment.split("?", 1)[1])
+        assert dati["procedimento"] == [identificativo] and dati["versione"] == ["1"]
+        assert dati["documento"] == ["DOC2"] and dati["campo"] == ["allegati_documenti"]
+        assert not repo.lista(pratica.id)[0]["allegati_documenti"]
+        assert "già un documento collegato" in mediazione_fascicolo_http_payload(
+            domanda.replace("come allegato", "come ricevuta"), pratica.id,
+        )["answer"]
+        assert "un solo documento del fascicolo" in mediazione_fascicolo_http_payload(
+            domanda.replace("Allegato.pdf", "Esterno.pdf"), pratica.id,
+        )["answer"]
+        scollega = "Scollega il documento «Ricevuta.pdf» come ricevuta dalla mediazione «MED-21» del fascicolo"
+        proposta_scollega = mediazione_fascicolo_http_payload(scollega, pratica.id)
+        link = proposta_scollega["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        dati = parse_qs(urlsplit(link).fragment.split("?", 1)[1])
+        assert dati["azione_doc"] == ["scollega"] and dati["campo"] == ["ricevuta_documento"]
+        assert dati["documento"] == ["DOC1"] and dati["versione"] == ["1"]
+        assert repo.lista(pratica.id)[0]["ricevuta_documento"] == "DOC1"
+        assert "non risulta collegato" in mediazione_fascicolo_http_payload(
+            scollega.replace("Ricevuta.pdf", "Allegato.pdf"), pratica.id,
+        )["answer"]
+
+
+def test_lex_storico_mediazione_filtra_prima_del_limite_del_registro(procedure, monkeypatch):
+    from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
+
+    gestore, pratica, repo = procedure
+    richiesta = normalizza({"titolo": "Mediazione accessi", "protocollo": "MED-21"}, set())
+    scelta = repo.salva(pratica.id, "", 0, richiesta, "utente-procedimento")
+    repo.salva(pratica.id, scelta, 1, richiesta, "utente-procedimento")
+    altra = normalizza({"titolo": "Mediazione altra", "protocollo": "MED-22"}, set())
+    altro_id = repo.salva(pratica.id, "", 0, altra, "utente-altro")
+    for versione in range(1, 101):
+        repo.salva(pratica.id, altro_id, versione, altra, "utente-altro")
+    assert all(riga["procedimento_id"] == altro_id for riga in repo.audit(pratica.id))
+    assert not repo.audit("ALTRO-FASCICOLO", procedimento_id=scelta)
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = "Mostrami lo storico delle modifiche della mediazione «MED-21» del fascicolo"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso={"fascicoli.leggi"}.__contains__)
+        risultato = mediazione_fascicolo_http_payload(domanda, pratica.id)
+        scheda, fonte = risultato["lex_unified_chat"]["renderer_blocks"]
+        assert [riga["label"].split(" · ")[0] for riga in scheda["fields"]] == ["Versione 2", "Versione 1"]
+        assert all(riga["value"] == "Salvataggio · Utente utente-procedimento" for riga in scheda["fields"])
+        assert "utente-altro" not in str(risultato)
+        assert f"procedimento={scelta}&storico=1" in fonte["items"][0]["href"]
+
+
+def test_lex_parti_mediazione_filtrate_per_ruolo_e_difensore(procedure, monkeypatch):
+    from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
+
+    gestore, pratica, repo = procedure
+    repo.salva(pratica.id, "", 0, normalizza({
+        "titolo": "Mediazione accessi", "protocollo": "MED-21",
+        "parti": [
+            {"nome": "Alba Bianchi", "ruolo": "istante", "difensore": "Avv. Verdi", "pec": "alba@example.test"},
+            {"nome": "Paolo Neri", "ruolo": "invitata"},
+        ],
+    }, set()), "avvocato")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = "Mostrami le parti della mediazione «MED-21» del fascicolo"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso={"fascicoli.leggi"}.__contains__)
+        risultato = mediazione_fascicolo_http_payload(domanda, pratica.id)
+        prima, seconda, fonte = risultato["lex_unified_chat"]["renderer_blocks"]
+        assert (prima["title"], prima["subtitle"]) == ("Alba Bianchi", "Istante")
+        assert {"label": "PEC", "value": "alba@example.test"} in prima["fields"]
+        assert (seconda["title"], seconda["subtitle"]) == ("Paolo Neri", "Invitata")
+        assert "procedimento=" in fonte["items"][0]["href"]
+        con_difensore = mediazione_fascicolo_http_payload(domanda.replace("le parti", "i difensori"), pratica.id)
+        scheda = con_difensore["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["fields"] == [{"label": "Difensore", "value": "Avv. Verdi"}]
+        assert "Paolo Neri" not in str(con_difensore)
+        solo_invitati = mediazione_fascicolo_http_payload(domanda.replace("le parti", "gli invitati"), pratica.id)
+        assert "Alba Bianchi" not in str(solo_invitati) and "Paolo Neri" in str(solo_invitati)
+
+
+def test_lex_parte_mediazione_precompila_cliente_visibile_e_rispetta_la_versione(procedure, monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
+    from pct.clienti import Cliente, Indirizzo, Recapiti, TipoCliente
+
+    gestore, pratica, repo = procedure
+    identificativo = repo.salva(pratica.id, "", 0, normalizza({
+        "titolo": "Mediazione accessi", "protocollo": "MED-21",
+        "parti": [{"nome": "Parte istante", "ruolo": "istante"}],
+    }, set()), "avvocato")
+    cliente = Cliente(
+        id="C1", tipo=TipoCliente.PERSONA_FISICA, nome="Alba", cognome="Bianchi",
+        indirizzo_residenza=Indirizzo(via="Via Collaudo", civico="42"),
+        recapiti=Recapiti(pec="alba@pec.example.test"),
+    )
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: SimpleNamespace(tutti=lambda **_: [cliente]))
+    domanda = "Aggiungi il cliente «C1» come aderente con difensore «Avv. Blu» alla mediazione «MED-21» del fascicolo"
+    with Flask(__name__).test_request_context():
+        abilitazioni = {"fascicoli.leggi", "fascicoli.scrivi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "anagrafica visibile" in mediazione_fascicolo_http_payload(domanda, pratica.id)["answer"]
+        abilitazioni.add("clienti.leggi")
+        risultato = mediazione_fascicolo_http_payload(domanda, pratica.id)
+        scheda = risultato["lex_unified_chat"]["renderer_blocks"][0]
+        link = scheda["actions"][0]["href"]
+        dati = parse_qs(urlsplit(link).fragment.split("?", 1)[1])
+        assert dati["procedimento"] == [identificativo] and dati["versione"] == ["1"]
+        assert dati["indirizzo"] == ["Via Collaudo 42"] and dati["pec"] == ["alba@pec.example.test"]
+        assert dati["ruolo"] == ["aderente"] and dati["difensore"] == ["Avv. Blu"]
+        assert len(repo.lista(pratica.id)[0]["parti"]) == 1
+
+
+def test_lex_rimuovi_parte_mediazione_seleziona_riga_e_ruolo_senza_mutare(procedure, monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
+
+    gestore, pratica, repo = procedure
+    identificativo = repo.salva(pratica.id, "", 0, normalizza({
+        "titolo": "Mediazione accessi", "protocollo": "MED-21",
+        "parti": [
+            {"nome": "Alba Bianchi", "ruolo": "istante"},
+            {"nome": "Alba Bianchi", "ruolo": "aderente"},
+            {"nome": "Paolo Neri", "ruolo": "invitata"},
+        ],
+    }, set()), "avvocato")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = "Rimuovi la parte «Alba Bianchi» dalla mediazione «MED-21» del fascicolo"
+    with Flask(__name__).test_request_context():
+        abilitazioni = {"fascicoli.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "non consente" in mediazione_fascicolo_http_payload(domanda, pratica.id)["answer"]
+        abilitazioni.add("fascicoli.scrivi")
+        assert "Più parti" in mediazione_fascicolo_http_payload(domanda, pratica.id)["answer"]
+        rimuovi_aderente = domanda.replace("dalla", "come aderente dalla")
+        scheda = mediazione_fascicolo_http_payload(rimuovi_aderente, pratica.id)["lex_unified_chat"]["renderer_blocks"][0]
+        link = scheda["actions"][0]["href"]
+        dati = parse_qs(urlsplit(link).fragment.split("?", 1)[1])
+        assert dati["procedimento"] == [identificativo] and dati["versione"] == ["1"]
+        assert dati["rimuovi_indice"] == ["1"] and dati["ruolo"] == ["aderente"]
+        assert len(repo.lista(pratica.id)[0]["parti"]) == 3
+        assert "almeno una parte istante" in mediazione_fascicolo_http_payload(
+            domanda.replace("dalla", "come istante dalla"), pratica.id,
+        )["answer"]
+
+
+def test_lex_calendario_mediazione_riusa_date_native_e_documento_della_proroga(procedure, monkeypatch):
+    from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
+    from pct.mediazione_procedimenti import calendario
+
+    gestore, pratica, repo = procedure
+    pratica.documenti.append(SimpleNamespace(id="DOC1", nome="Accordo.pdf"))
+    dati = normalizza({
+        "titolo": "Mediazione accessi", "protocollo": "MED-21", "data_deposito": "2026-12-01",
+        "proroghe": [{"data_accordo": "2027-05-01", "scadenza": "2027-07-01", "documento": "DOC1"}],
+    }, {"DOC1"})
+    repo.salva(pratica.id, "", 0, dati, "avvocato")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = "Mostrami il calendario della mediazione «MED-21» del fascicolo"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso={"fascicoli.leggi"}.__contains__)
+        risposta = mediazione_fascicolo_http_payload(domanda, pratica.id)
+        scheda, fonte = risposta["lex_unified_chat"]["renderer_blocks"]
+        campi = {riga["label"]: riga["value"] for riga in scheda["fields"]}
+        data_nativa = calendario(dati)["scadenza"]
+        assert campi["Scadenza nel gestionale"] == "/".join(reversed(data_nativa.split("-")))
+        assert campi["Proroga 1"] == "Accordo del 01/05/2027 · nuova scadenza 01/07/2027"
+        assert fonte["items"][-1]["href"] == f"/fascicoli/{pratica.id}/documenti/DOC1/visualizza"
+        solo = mediazione_fascicolo_http_payload(domanda.replace("il calendario", "le proroghe"), pratica.id)
+        assert [riga["label"] for riga in solo["lex_unified_chat"]["renderer_blocks"][0]["fields"]] == ["Proroga 1"]
+
+
+def test_lex_propone_proroga_mediazione_con_controlli_nativi_e_accordo_del_fascicolo(procedure, monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
+
+    gestore, pratica, repo = procedure
+    pratica.documenti.append(SimpleNamespace(id="DOC1", nome="Accordo.pdf"))
+    identificativo = repo.salva(pratica.id, "", 0, normalizza({
+        "titolo": "Mediazione accessi", "protocollo": "MED-21", "data_deposito": "2026-12-01",
+    }, {"DOC1"}), "avvocato")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = (
+        "Aggiungi una proroga con accordo del 01/05/2027 e nuova scadenza al 01/07/2027 documento «Accordo.pdf» "
+        "nella mediazione «MED-21» del fascicolo"
+    )
+    with Flask(__name__).test_request_context():
+        abilitazioni = {"fascicoli.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "non consente" in mediazione_fascicolo_http_payload(domanda, pratica.id)["answer"]
+        abilitazioni.add("fascicoli.scrivi")
+        risultato = mediazione_fascicolo_http_payload(domanda, pratica.id)
+        scheda = risultato["lex_unified_chat"]["renderer_blocks"][0]
+        link = scheda["actions"][0]["href"]
+        dati = parse_qs(urlsplit(link).fragment.split("?", 1)[1])
+        assert dati["procedimento"] == [identificativo] and dati["versione"] == ["1"]
+        assert dati["documento"] == ["DOC1"] and dati["scadenza"] == ["2027-07-01"]
+        assert not repo.lista(pratica.id)[0]["proroghe"]
+        assert "Il gestionale segnala" in mediazione_fascicolo_http_payload(
+            domanda.replace("01/07/2027", "01/12/2027"), pratica.id,
+        )["answer"]
+        assert "un solo documento del fascicolo" in mediazione_fascicolo_http_payload(
+            domanda.replace("Accordo.pdf", "Esterno.pdf"), pratica.id,
+        )["answer"]
+
+
+def test_lex_esito_mediazione_riusa_controlli_e_documenti_del_fascicolo(procedure, monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
+
+    gestore, pratica, repo = procedure
+    ids = {"VERBALE", "ACCORDO", "ISTANZA", "RICEVUTA"}
+    pratica.documenti.extend(SimpleNamespace(id=did, nome=f"{did}.pdf") for did in ids)
+    dati = normalizza({
+        "titolo": "Mediazione accessi", "protocollo": "MED-21", "stato": "depositata",
+        "organismo_numero": "123", "sede_id": "collaudo", "data_deposito": "2026-12-01",
+        "oggetto": "Accessi", "ragioni": "Ragioni di prova", "competenza": "Verifica", "valore": "1000",
+        "istanza_documento": "ISTANZA", "ricevuta_documento": "RICEVUTA",
+        "parti": [{"nome": "Parte istante", "ruolo": "istante"}, {"nome": "Parte invitata", "ruolo": "invitata"}],
+        "competenza_verificata": True, "informativa_avvocato": True, "riservatezza_verificata": True, "modulo_verificato": True,
+    }, ids)
+    identificativo = repo.salva(pratica.id, "", 0, dati, "avvocato")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = (
+        "Registra la conclusione con accordo il 15/12/2026 verbale «VERBALE.pdf» accordo «ACCORDO.pdf» "
+        "nella mediazione «MED-21» del fascicolo"
+    )
+    with Flask(__name__).test_request_context():
+        abilitazioni = {"fascicoli.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "non consente" in mediazione_fascicolo_http_payload(domanda, pratica.id)["answer"]
+        abilitazioni.add("fascicoli.scrivi")
+        risposta = mediazione_fascicolo_http_payload(domanda, pratica.id)
+        scheda = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        link = scheda["actions"][0]["href"]
+        dati_link = parse_qs(urlsplit(link).fragment.split("?", 1)[1])
+        assert dati_link["procedimento"] == [identificativo] and dati_link["versione"] == ["1"]
+        assert dati_link["stato"] == ["accordo"] and dati_link["data_chiusura"] == ["2026-12-15"]
+        assert dati_link["verbale_documento"] == ["VERBALE"] and dati_link["accordo_documento"] == ["ACCORDO"]
+        assert repo.lista(pratica.id)[0]["stato"] == "depositata"
+        assert "accordo sottoscritto" in mediazione_fascicolo_http_payload(
+            domanda.replace(' accordo «ACCORDO.pdf»', ''), pratica.id,
+        )["answer"]
+        assert "Il gestionale segnala" in mediazione_fascicolo_http_payload(
+            domanda.replace("15/12/2026", "15/11/2026"), pratica.id,
+        )["answer"]
+
+
+def test_lex_propone_registrazione_deposito_mediazione_dai_documenti_salvati(procedure, monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
+
+    gestore, pratica, repo = procedure
+    ids = {"ISTANZA", "RICEVUTA"}
+    pratica.documenti.extend(SimpleNamespace(id=did, nome=f"{did}.pdf") for did in ids)
+    dati = normalizza({
+        "titolo": "Mediazione accessi", "protocollo": "MED-21",
+        "organismo_numero": "123", "sede_id": "collaudo",
+        "oggetto": "Accessi", "ragioni": "Ragioni di prova", "competenza": "Verifica", "valore": "1000",
+        "parti": [{"nome": "Parte istante", "ruolo": "istante"}, {"nome": "Parte invitata", "ruolo": "invitata"}],
+        "competenza_verificata": True, "informativa_avvocato": True, "riservatezza_verificata": True, "modulo_verificato": True,
+    }, ids)
+    identificativo = repo.salva(pratica.id, "", 0, dati, "avvocato")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = (
+        "Registra il deposito effettivo del 15/12/2026 istanza «ISTANZA.pdf» ricevuta «RICEVUTA.pdf» "
+        "protocollo «DEP-9» nella mediazione «MED-21» del fascicolo"
+    )
+    with Flask(__name__).test_request_context():
+        abilitazioni = {"fascicoli.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "non consente" in mediazione_fascicolo_http_payload(domanda, pratica.id)["answer"]
+        abilitazioni.add("fascicoli.scrivi")
+        risposta = mediazione_fascicolo_http_payload(domanda, pratica.id)
+        scheda = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        link = scheda["actions"][0]["href"]
+        dati_link = parse_qs(urlsplit(link).fragment.split("?", 1)[1])
+        assert dati_link["procedimento"] == [identificativo] and dati_link["versione"] == ["1"]
+        assert dati_link["stato"] == ["depositata"] and dati_link["data_deposito"] == ["2026-12-15"]
+        assert dati_link["istanza_documento"] == ["ISTANZA"] and dati_link["ricevuta_documento"] == ["RICEVUTA"]
+        assert dati_link["protocollo"] == ["DEP-9"]
+        assert repo.lista(pratica.id)[0]["stato"] == "bozza"
+        assert "per la ricevuta" in mediazione_fascicolo_http_payload(
+            domanda.replace("RICEVUTA.pdf", "Esterno.pdf"), pratica.id,
+        )["answer"]
+
+
+def test_lex_verifiche_mediazione_coincidono_con_checklist_nativa(procedure, monkeypatch):
+    from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
+    from pct.mediazione_procedimenti import verifica
+
+    gestore, pratica, repo = procedure
+    dati = normalizza({
+        "titolo": "Mediazione accessi", "protocollo": "MED-21", "regime": "demandata",
+        "oggetto": "Accessi comuni", "ragioni": "Ragioni della pretesa", "informativa_avvocato": True,
+    }, set())
+    repo.salva(pratica.id, "", 0, dati, "avvocato")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = "Cosa manca per la mediazione «MED-21» del fascicolo?"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso={"fascicoli.leggi"}.__contains__)
+        risultato = mediazione_fascicolo_http_payload(domanda, pratica.id)
+        scheda = risultato["lex_unified_chat"]["renderer_blocks"][0]
+        assert [campo["value"] for campo in scheda["fields"]] == [
+            controllo["messaggio"] for controllo in verifica(dati) if not controllo["ok"]
+        ]
+        assert any(campo["label"] == "Ordinanza" for campo in scheda["fields"])
+        tutte = mediazione_fascicolo_http_payload(
+            "Mostrami le verifiche della mediazione «MED-21» del fascicolo", pratica.id,
+        )
+        campi = tutte["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+        assert {"label": "Informativa dell’avvocato", "value": "Completata"} in campi
+        assert {"label": "Oggetto e ragioni", "value": "Completata"} in campi

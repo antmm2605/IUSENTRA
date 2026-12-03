@@ -3,12 +3,20 @@ import { CheckCircle2, Eye, EyeOff, Link2 } from 'lucide-react'
 import { Badge } from '../dashboard'
 import { dataOra, type AccessoAtti } from './types'
 
-type Props = { dati: AccessoAtti; lavoro: boolean; invia: (azione: string) => (e: FormEvent<HTMLFormElement>) => void; completa: (id: string) => void }
+type Props = { fascicoloId: string; dati: AccessoAtti; lavoro: boolean; invia: (azione: string) => (e: FormEvent<HTMLFormElement>) => void; completa: (id: string, revisione?: string) => void }
 
 /** Richieste, PEC con password, documenti collegati, attività e cronologia dell'accesso agli atti. */
-export function AccessoAttiElenchi({ dati, lavoro, invia, completa }: Props) {
+export function AccessoAttiElenchi({ fascicoloId, dati, lavoro, invia, completa }: Props) {
   const [visibili, setVisibili] = useState<Record<string, boolean>>({})
   const aperte = dati.attivita.filter((a) => a.aperta)
+  const [proposta] = useState(() => new URLSearchParams(window.location.search))
+  const revisione = proposta.get('pdp_attivita_rev') || ''
+  const idProposto = /^[a-f0-9]{64}$/.test(revisione) ? proposta.get('pdp_attivita') : null
+  const revisioneDoc = proposta.get('pdp_revisione_doc') || ''
+  const idDocumento = /^[a-f0-9]{64}$/.test(revisioneDoc) ? proposta.get('pdp_collega') : null
+  const documentoProposto = dati.documentiFascicolo.find(d => d.id === idDocumento)
+  const ruoloProposto = dati.opzioni.ruoliDocumento.find(r => r.valore === proposta.get('pdp_ruolo_doc'))
+  const giaCollegato = dati.documentiCollegati.some(d => d.documentoId === idDocumento)
   return (
     <div className="iu-pdp-accesso__elenchi">
       <section><h6>Richieste di accesso ({dati.richieste.length})</h6>
@@ -27,16 +35,30 @@ export function AccessoAttiElenchi({ dati, lavoro, invia, completa }: Props) {
         ))}</ul> : <p className="iu-pdp-nota">Nessuna PEC collegata: usa «Cerca link e password nella PEC».</p>}
       </section>
       <section><h6>Attività aperte ({aperte.length})</h6>
+        {idProposto && !aperte.some(a => a.id === idProposto) ? <p role="status">L’attività della proposta non è più aperta.</p> : null}
         {aperte.length ? <ul className="iu-pdp-lista">{aperte.map((a) => (
           <li key={a.id}><strong>{a.titolo}</strong><Badge tone={a.priorita === 'urgent' || a.priorita === 'high' ? 'warning' : 'neutral'}>{a.prioritaEtichetta}</Badge>
             {a.scadenza ? <span>entro {dataOra(a.scadenza)}</span> : null}
-            <button type="button" disabled={lavoro} onClick={() => completa(a.id)}><CheckCircle2 size={14}/> Fatta</button></li>
+            <button type="button" disabled={lavoro} onClick={() => completa(a.id, a.id === idProposto ? revisione : undefined)}><CheckCircle2 size={14}/> {a.id === idProposto ? 'Conferma completamento' : 'Fatta'}</button></li>
         ))}</ul> : <p className="iu-pdp-nota">Nessuna attività aperta.</p>}
       </section>
       <section><h6>Documenti del procedimento ({dati.documentiCollegati.length})</h6>
         {dati.documentiCollegati.length ? <ul className="iu-pdp-lista">{dati.documentiCollegati.map((d) => (
-          <li key={d.id}><strong>{d.titolo}</strong><em>{d.ruolo}</em>{d.firmato ? <Badge tone="success">Firmato</Badge> : null}<span>{dataOra(d.quando)}</span></li>
+          <li key={d.id}><strong>{d.titolo}</strong><em>{d.ruolo}</em>{d.firmato ? <Badge tone="success">Firmato</Badge> : null}<span>{dataOra(d.quando)}</span>
+            {d.documentoId && dati.documentiFascicolo.some(voce => voce.id === d.documentoId) ? (
+              <a href={`/fascicoli/${encodeURIComponent(fascicoloId)}/documenti/${encodeURIComponent(d.documentoId)}/visualizza`} target="_blank" rel="noreferrer">Apri documento</a>
+            ) : null}
+          </li>
         ))}</ul> : null}
+        {idDocumento && !giaCollegato && documentoProposto && ruoloProposto ? (
+          <form className="iu-pdp-form" onSubmit={invia('collega-documento')} aria-label="Collegamento proposto da Lex">
+            <p>{documentoProposto.nome} · {ruoloProposto.etichetta}</p>
+            <input type="hidden" name="local_doc_id" value={documentoProposto.id}/>
+            <input type="hidden" name="document_role" value={ruoloProposto.valore}/>
+            <input type="hidden" name="revisioneCollegamento" value={revisioneDoc}/>
+            <button type="submit" disabled={lavoro}><Link2 size={14}/> Conferma collegamento PDP</button>
+          </form>
+        ) : idDocumento && !giaCollegato ? <p role="status">Il documento della proposta non è disponibile.</p> : null}
         {dati.documentiFascicolo.length ? (
           <form className="iu-pdp-form" onSubmit={invia('collega-documento')}>
             <label>Documento del fascicolo<select name="local_doc_id" required>{dati.documentiFascicolo.map((d) => <option key={d.id} value={d.id}>{d.nome}</option>)}</select></label>

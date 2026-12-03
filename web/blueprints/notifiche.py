@@ -8,14 +8,13 @@ URL base: /notifiche/
 """
 from __future__ import annotations
 
-import json
-import os
 from datetime import datetime
 
 from flask import (Blueprint, flash, g, jsonify, redirect,
                    request, url_for, current_app)
 
 from web.helpers import get_clienti, get_agenda
+from web.services.react_impostazioni_notifications import _scrivi_log
 
 notifiche = Blueprint("notifiche", __name__, url_prefix="/notifiche")
 
@@ -40,39 +39,6 @@ def _config_wa():
         callmebot_key=cfg.get("CALLMEBOT_KEY", ""),
     )
 
-
-def _log_path():
-    return current_app.config.get("NOTIFICHE_LOG", "./notifiche/log.json")
-
-
-def _scrivi_log(entry: dict):
-    path = _log_path()
-    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
-    log = []
-    if os.path.exists(path):
-        try:
-            with open(path, encoding="utf-8") as f:
-                log = json.load(f)
-        except Exception:
-            log = []
-    log.insert(0, entry)
-    log = log[:200]  # ultimi 200 eventi
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(log, f, ensure_ascii=False, indent=2)
-
-
-def _leggi_log() -> list:
-    path = _log_path()
-    if not os.path.exists(path):
-        return []
-    try:
-        with open(path, encoding="utf-8") as f:
-            return json.load(f)
-    except Exception:
-        return []
-
-
-# ================================================================ PANNELLO
 
 @notifiche.route("/", methods=["GET"])
 @_richiedi_login

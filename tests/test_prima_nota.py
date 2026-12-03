@@ -289,3 +289,40 @@ def test_persistenza_round_trip(tmp_path):
     primo.registra(tipo="INCASSO", importo=10, categoria="onorari")
     secondo = GestionePrimaNota(db_path=percorso)
     assert len(secondo.registro()) == 1
+
+
+def test_lex_conferma_riconciliazione_solo_su_anteprima_corrente(registro, tmp_path, monkeypatch):
+    from flask import Flask, g, session
+
+    from lex import http_riconcilia_parcelle
+    from lex.http_riconcilia_parcelle import riconcilia_parcelle_http_payload
+    from web.services import clienti_visibilita, registro_letture_runtime
+
+    app = Flask(__name__)
+    app.secret_key = "solo test"
+    parcelle = [_parcella(totale=260)]
+    app.extensions["core_runtime"] = {
+        "get_prima_nota": lambda: registro,
+        "get_fatturazione": lambda: _FakeFatturazione(parcelle),
+    }
+    monkeypatch.setattr(clienti_visibilita, "cliente_visibile", lambda _: True)
+    monkeypatch.setattr(http_riconcilia_parcelle, "fascicolo_accessibile", lambda fid: fid == "F1")
+    monkeypatch.setattr(registro_letture_runtime, "percorso_registro", lambda: tmp_path / "letture.json")
+    with app.test_request_context():
+        session["tenant_slug"] = "studio"
+        g.utente_corrente = SimpleNamespace(id="op", username="op", ha_permesso=lambda _: True)
+
+        def prepara():
+            esito = riconcilia_parcelle_http_payload("Riconcilia le parcelle pagate in Prima nota")
+            azioni = esito["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+            return next(azione["prompt"] for azione in azioni if azione.get("requires_confirmation"))
+
+        obsoleta = prepara()
+        parcelle[:] = [_parcella(totale=275)]
+        assert "Il lotto è cambiato" in riconcilia_parcelle_http_payload(obsoleta)["answer"]
+        assert not registro.registro()
+        conferma = prepara()
+        assert "Incassi importati dalle parcelle pagate: 1." in riconcilia_parcelle_http_payload(conferma)["answer"]
+        movimento, = registro.registro()
+        assert movimento.importo == 275
+        assert "conferma non è più valida" in riconcilia_parcelle_http_payload(conferma)["answer"]

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import io
 from datetime import date, timedelta
+from zipfile import ZipFile
 
 from pct.fascicoli import TipoDocumento, TipoFascicolo
 from tests.test_penale_pdp import _pdf_ricevuta, _xlsx, p7m, pdf_testo
@@ -24,7 +25,18 @@ def _fascicolo(app):
 
 
 def test_flusso_completo_deposito_penale(tmp_path):
+    from types import SimpleNamespace
+    from flask import g, request
+
+    from lex.http_depositi_portale import depositi_portale_http_payload
+
     app = _app(tmp_path)
+
+    @app.post("/api/v1/ui/test-lex-pdp")
+    def lex_pdp():
+        g.utente_corrente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda _: True)
+        return depositi_portale_http_payload(request.get_json()["question"])
+
     fid, nomina, verbale = _fascicolo(app)
     base = f"/api/v1/ui/penale/fascicoli/{fid}"
     with app.test_client() as client:
@@ -41,7 +53,14 @@ def test_flusso_completo_deposito_penale(tmp_path):
 
         richiesta = {"atto": "P02", "ufficio": "PM-U", "soggetti": [soggetto],
                      "file": [{"documentoId": nomina, "ruolo": "principale"}]}
-        bozza = client.post(f"{base}/depositi", json=richiesta, headers=H).get_json()
+        domanda = f"Prepara il deposito PDP atto P02 con il documento ID {nomina} del fascicolo ID {fid}"
+        proposta = client.post("/api/v1/ui/test-lex-pdp", headers=H, json={"question": domanda}).get_json()
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert not client.get(base, headers=H).get_json()["depositi"]
+        esito_lex = client.post("/api/v1/ui/test-lex-pdp", headers=H, json={"question": conferma}).get_json()
+        assert "salvata in IUSENTRA" in esito_lex["answer"]
+        [deposito_lex] = client.get(base, headers=H).get_json()["depositi"]
+        bozza = client.get(f"{base}/depositi/{deposito_lex['id']}", headers=H).get_json()
         assert bozza["deposito"]["stato"] == "BOZZA"
         assert "ABILITANTE" in [e["codice"] for e in bozza["deposito"]["controlli"]["esiti"]]
         did = bozza["deposito"]["id"]
@@ -51,6 +70,15 @@ def test_flusso_completo_deposito_penale(tmp_path):
         assert pronto["deposito"]["stato"] == "PRONTO", pronto["deposito"]["controlli"]
         titoli = [s["titolo"] for s in pronto["scheda"]["sezioni"]]
         assert titoli[:3] == ["Dove", "Ufficio destinazione", "Identificazione procedimento"]
+        altro_registro = client.post(f"{base}/registri", headers=H, json={
+            "ufficio": "PM-U", "ufficioNome": "Procura di Palmi", "registro": "N",
+            "numero": "999", "anno": "2026", "corrente": True,
+        })
+        assert altro_registro.status_code == 200
+        scheda = client.get(f"{base}/depositi/{did}", headers=H).get_json()["scheda"]
+        identificazione = next(s for s in scheda["sezioni"] if s["titolo"] == "Identificazione procedimento")
+        assert next(v["valore"] for v in identificazione["voci"] if v["etichetta"] == "Numero") == "1096"
+
 
         righe = [
             ["MINISTERO della GIUSTIZIA"], ["IDENTIFICA", "TIV", "O 2026/0012345 POR", "T", "ALE DEPOSITO atti PENALI"],
@@ -59,10 +87,16 @@ def test_flusso_completo_deposito_penale(tmp_path):
             ["fiducia, nell'interesse dei seguenti soggetti rappresentati, in qualità di IND./IMP./RESP.AMM.: BIANCHI MARIO 01/01/1980"],
             ["con nr. 0 allegati"], ["Roma, 24/09/2026 18:10"],
         ]
-        ricevuta = client.post(f"{base}/depositi/{did}/ricevuta", headers=H, content_type="multipart/form-data",
-                               data={"ricevuta": (io.BytesIO(_pdf_ricevuta(righe)), "ricevuta.pdf")}).get_json()
-        assert ricevuta["ok"], ricevuta
-        dep = ricevuta["deposito"]
+        with app.app_context():
+            gestore = app.extensions["core_runtime"]["get_fascicoli"]()
+            documento = gestore.aggiungi_documento(fid, "Ricevuta PDP archiviata.pdf", TipoDocumento.ALLEGATO, _pdf_ricevuta(righe))
+        domanda_ricevuta = f"Registra la ricevuta del deposito PDP ID {did} del fascicolo ID {fid}; documento ID {documento.id}"
+        proposta_ricevuta = client.post("/api/v1/ui/test-lex-pdp", headers=H, json={"question": domanda_ricevuta}).get_json()
+        conferma_ricevuta = proposta_ricevuta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        ricevuta = client.post("/api/v1/ui/test-lex-pdp", headers=H, json={"question": conferma_ricevuta}).get_json()
+        assert "Documento associato" in ricevuta["answer"], ricevuta
+        dep = client.get(f"{base}/depositi/{did}", headers=H).get_json()["deposito"]
+        assert dep["ricevutaId"] == documento.id
         assert dep["identificativo"] == "2026/0012345" and dep["stato"] == "INVIATO" and dep["dataInvio"] == "2026-09-24T18:10:00"
         verifica = dep["verificaRicevuta"]
         assert verifica["totale"] >= 5 and verifica["corrispondenti"] == verifica["totale"], verifica
@@ -74,28 +108,138 @@ def test_flusso_completo_deposito_penale(tmp_path):
                                 data={"ricevuta": (io.BytesIO(_pdf_ricevuta(altro)), "esito.pdf")})
         assert sbagliata.status_code == 400 and "2026/0099999" in sbagliata.get_json()["message"]
 
-        esito = client.post(f"{base}/depositi/{did}/stato", json={"stato": "Accettato"}, headers=H).get_json()
-        assert esito["deposito"]["stato"] == "ACCOLTO"
+        def lex(question):
+            return client.post("/api/v1/ui/test-lex-pdp", headers=H, json={"question": question}).get_json()
+
+        def proponi():
+            domanda = f"Aggiorna il deposito PDP ID {did} come Accolto del fascicolo ID {fid}"
+            return lex(domanda)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+        conferma = proponi()
+        intermedio = client.post(f"{base}/depositi/{did}/stato", json={"stato": "In transito"}, headers=H).get_json()
+        assert intermedio["deposito"]["stato"] == "IN_TRANSITO"
+        assert "è cambiato" in lex(conferma)["answer"]
+        conferma = proponi()
+        assert "Stato «Accolto» registrato" in lex(conferma)["answer"]
+        assert "non è più disponibile" in lex(conferma)["answer"]
         assert client.get(base, headers=H).get_json()["procedimento"]["autorizzato"] is True
+
+        domanda_esito = f"Registra l’esito del deposito PDP ID {did} del fascicolo ID {fid}; documento ID "
+
+        def proponi_esito(doc):
+            return lex(domanda_esito + doc.id)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+        corretto = [[riga.replace("2026/0099999", "2026/0012345") for riga in gruppo] for gruppo in altro]
+        sede_errata = [[riga.replace("PALMI", "ROMA") for riga in gruppo] for gruppo in corretto]
+        with app.app_context():
+            gestore = app.extensions["core_runtime"]["get_fascicoli"]()
+            esito_errato = gestore.aggiungi_documento(fid, "Esito errato.pdf", TipoDocumento.ALLEGATO, _pdf_ricevuta(altro))
+            esito_sede = gestore.aggiungi_documento(fid, "Esito sede errata.pdf", TipoDocumento.ALLEGATO, _pdf_ricevuta(sede_errata))
+            esito_corretto = gestore.aggiungi_documento(fid, "Esito corretto.pdf", TipoDocumento.ALLEGATO, _pdf_ricevuta(corretto))
+        assert "stesso identificativo" in lex(proponi_esito(esito_errato))["answer"]
+        assert "ufficio giudiziario" in lex(proponi_esito(esito_sede))["answer"]
+        assert not client.get(f"{base}/depositi/{did}", headers=H).get_json()["deposito"]["esitoId"]
+        risposta = lex(proponi_esito(esito_corretto))
+        assert "Documento associato" in risposta["answer"]
+        [scheda_esito] = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert any(campo["label"] == "Data dell’esito" and "25/09/2026" in campo["value"] for campo in scheda_esito["fields"])
+        assert client.get(f"{base}/depositi/{did}", headers=H).get_json()["deposito"]["esitoId"] == esito_corretto.id
+
+        def proponi_procedimento(stato):
+            domanda = f"Registra il procedimento PDP come {stato} del fascicolo ID {fid}"
+            return lex(domanda)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+        conferma = proponi_procedimento("non autorizzato")
+        prima = client.get(base, headers=H).get_json()["procedimento"]
+        assert prima["autorizzato"] is True
+        assert client.post(f"{base}/procedimento", headers=H, json={"avocatoPg": True}).status_code == 200
+        assert "è cambiato" in lex(conferma)["answer"]
+        assert "registrato in IUSENTRA" in lex(proponi_procedimento("non autorizzato"))["answer"]
+        aggiornato = client.get(base, headers=H).get_json()["procedimento"]
+        assert not aggiornato["autorizzato"] and aggiornato["avocatoPg"]
+        assert "registrato in IUSENTRA" in lex(proponi_procedimento("non avocato"))["answer"]
+        assert "registrato in IUSENTRA" in lex(proponi_procedimento("autorizzato"))["answer"]
 
         export = _xlsx([["Ident. Invio", "Data Invio", "Data Arrivo", "Num. Registro", "Ufficio", "Magistrato", "Soggetti Rappr.", "Tipo Atto", "Stato"],
                         ["2026/0012345", "24/09/2026 18:10", "24/09/2026 18:12", "PM: N2023/1096", "PROCURA DI PALMI", "", "M. B.",
                          "Nomina difensore di fiducia (artt. 96, 100, 101 cpp)", "Rifiutato"],
+                        ["2026/0099955", "24/09/2026 18:10", "", "PM: N2023/1096", "PROCURA DI ROMA", "", "M. B.",
+                         "Memorie difensive (artt. 121, 367 cpp)", "Accolto"],
                         ["2025/0000001", "01/02/2025 10:00", "", "PM: N2024/9", "PROCURA DI PALMI", "", "X. Y.", "Memorie difensive (artt. 121, 367 cpp)", "Accolto"]])
         anteprima = client.post(f"{base}/import", headers=H, content_type="multipart/form-data",
                                 data={"export": (io.BytesIO(export), "depositi.xlsx"), "anteprima": "1"}).get_json()
-        assert anteprima["tipo"] == "depositi" and anteprima["pertinenti"] == 1 and anteprima["ignorate"] == 1
-        fatto = client.post(f"{base}/import", headers=H, content_type="multipart/form-data",
-                            data={"export": (io.BytesIO(export), "depositi.xlsx"), "anteprima": "0"}).get_json()
-        assert fatto["aggiornati"] == 1
+        assert anteprima["tipo"] == "depositi" and anteprima["pertinenti"] == 1 and anteprima["ignorate"] == 2
+        assert anteprima["ufficioDiscordante"] == 1
+        with app.app_context():
+            gestore = app.extensions["core_runtime"]["get_fascicoli"]()
+            documento_export = gestore.aggiungi_documento(fid, "Depositi da PDP.xlsx", TipoDocumento.ALLEGATO, export)
+        domanda_export = f"Importa l’export PDP depositi del fascicolo ID {fid}; documento ID {documento_export.id}"
+        proposta_export = lex(domanda_export)
+        assert "Controlla l’anteprima" in proposta_export["answer"], proposta_export["answer"]
+        scheda_export, *_ = proposta_export["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Righe pertinenti", "value": "1"} in scheda_export["fields"]
+        assert {"label": "Righe ignorate", "value": "2"} in scheda_export["fields"]
+        assert client.get(base, headers=H).get_json()["depositi"][0]["stato"] == "ACCOLTO"
+        conferma_export = scheda_export["actions"][0]["prompt"]
+        assert "aggiornate 1" in lex(conferma_export)["answer"]
+        assert "non è più disponibile" in lex(conferma_export)["answer"]
         depositi = client.get(base, headers=H).get_json()["depositi"]
         assert depositi[0]["stato"] == "RIGETTATO"
 
         giorno = (date.today() + timedelta(days=30)).strftime("%d/%m/%Y")
         udienze = f"Data e ora;Tipo ufficio;Aula;Luogo;Causale\n{giorno} 09:30;DIB;2;Palmi;Prima udienza\n01/01/2020 09:00;GIP;1;Palmi;Udienza preliminare\n"
-        importate = client.post(f"{base}/import", headers=H, content_type="multipart/form-data",
-                                data={"export": (io.BytesIO(udienze.encode()), "udienze.csv"), "anteprima": "0"}).get_json()
-        assert importate["tipo"] == "udienze" and importate["importati"] == 2 and importate["inAgenda"] == 1
+        with app.app_context():
+            gestore = app.extensions["core_runtime"]["get_fascicoli"]()
+            documento_udienze = gestore.aggiungi_documento(fid, "Storico udienze.csv", TipoDocumento.ALLEGATO, udienze.encode())
+        domanda_udienze = f"Importa l’export PDP udienze del fascicolo ID {fid}; documento ID {documento_udienze.id}"
+
+        def proponi_udienze():
+            esito = lex(domanda_udienze)
+            assert "senza ufficio indicato" in esito["answer"]
+            principale, *righe = esito["lex_unified_chat"]["renderer_blocks"]
+            assert principale["actions"][0]["label"] == "Conferma che lo storico appartiene al fascicolo e importa"
+            assert any(riga.get("title") == "Prima udienza" for riga in righe)
+            return principale["actions"][0]["prompt"]
+
+        conferma_udienze = proponi_udienze()
+        assert not client.get(base, headers=H).get_json()["udienze"]
+        esito_udienze = lex(conferma_udienze)["answer"]
+        assert "importate 2" in esito_udienze and "aggiunte in agenda 1" in esito_udienze
+        assert len(client.get(base, headers=H).get_json()["udienze"]) == 2
+        duplicato = lex(proponi_udienze())["answer"]
+        assert "importate 0" in duplicato and "aggiunte in agenda 0" in duplicato
+
+        domanda_registro = f"Registra il registro PDP tipo N 777/2026 ufficio PM del fascicolo ID {fid}; sede: Procura della Repubblica di Palmi"
+
+        def proponi_registro():
+            proposta = lex(domanda_registro)
+            return proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+        prima, seconda = proponi_registro(), proponi_registro()
+        assert "salvato in IUSENTRA" in lex(prima)["answer"]
+        assert "sono cambiati" in lex(seconda)["answer"]
+        assert "già registrato" in lex(domanda_registro)["answer"]
+        registri = client.get(base, headers=H).get_json()["registri"]
+        assert sum(voce["protocollo"] == "PM: N2026/777" for voce in registri) == 1
+
+        from pct.soggetti import RuoloSoggetto, TipoSoggetto
+
+        with app.app_context():
+            anagrafiche = app.extensions["core_runtime"]["get_soggetti"]()
+            persona = anagrafiche.crea(TipoSoggetto.PERSONA_FISICA, nome="Laura", cognome="Verdi")
+            anagrafiche.aggiungi_parte(fid, persona.id, RuoloSoggetto.ASSISTITO)
+
+        domanda_soggetto = f"Associa il soggetto PDP soggetto:{persona.id} come IND del fascicolo ID {fid}"
+
+        def proponi_soggetto():
+            proposta = lex(domanda_soggetto)
+            return proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+        prima, seconda = proponi_soggetto(), proponi_soggetto()
+        assert "associato al procedimento PDP" in lex(prima)["answer"]
+        assert "già rappresentato" in lex(seconda)["answer"]
+        associati = client.get(base, headers=H).get_json()["soggetti"]
+        assert sum("Laura" in voce["nome"] and voce["ruolo"] == "IND" for voce in associati) == 1
 
 
 def test_non_penale_e_permessi(tmp_path):
@@ -137,7 +281,18 @@ def test_pagina_pdp_e_centro_telematico_con_la_nuova_logica(tmp_path):
 
 
 def test_accesso_agli_atti_in_react_usa_le_rotte_collaudate(tmp_path):
+    from types import SimpleNamespace
+    from flask import g, request
+
+    from lex.http_pdp_accesso import accesso_pdp_http_payload
+
     app = _app(tmp_path)
+
+    @app.post("/api/v1/ui/test-lex-pdp-attivita")
+    def lex_pdp():
+        g.utente_corrente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda _: True)
+        return accesso_pdp_http_payload(request.get_json()["question"])
+
     fid, nomina, _verbale = _fascicolo(app)
     base = f"/api/v1/ui/penale/fascicoli/{fid}/accesso-atti"
     with app.test_client() as client:
@@ -145,11 +300,37 @@ def test_accesso_agli_atti_in_react_usa_le_rotte_collaudate(tmp_path):
         assert vuoto["ok"] and vuoto["casoId"] and vuoto["checklist"] and vuoto["richieste"] == []
         assert "percorso" not in str(vuoto["documentiFascicolo"])
 
-        collega = client.post(f"{base}/collega-documento", headers=H,
-                              data={"local_doc_id": nomina, "document_role": "nomination", "title": "Nomina"})
-        assert collega.status_code == 200 and collega.get_json()["ok"], collega.get_json()
-        genera = client.post(f"{base}/genera-richiesta", headers=H)
-        assert genera.get_json()["ok"], genera.get_json()
+        domanda_collega = f"Collega il documento ID {nomina} come Nomina all’accesso agli atti PDP del fascicolo ID {fid}"
+
+        def proponi_collegamento():
+            risposta = client.post("/api/v1/ui/test-lex-pdp-attivita", headers=H, json={"question": domanda_collega}).get_json()
+            return risposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+        prima, seconda = proponi_collegamento(), proponi_collegamento()
+        assert "Documento collegato" in client.post(
+            "/api/v1/ui/test-lex-pdp-attivita", headers=H, json={"question": prima},
+        ).get_json()["answer"]
+        assert "sono cambiati" in client.post(
+            "/api/v1/ui/test-lex-pdp-attivita", headers=H, json={"question": seconda},
+        ).get_json()["answer"]
+        domanda_pdf = f"Genera la richiesta PDF di accesso agli atti PDP del fascicolo ID {fid}"
+
+        def lex_pdf(question):
+            return client.post("/api/v1/ui/test-lex-pdp-attivita", headers=H, json={"question": question}).get_json()
+
+        prima = lex_pdf(domanda_pdf)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        seconda = lex_pdf(domanda_pdf)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        esito_pdf = lex_pdf(prima)
+        assert "generata e salvata" in esito_pdf["answer"]
+        scheda_pdf, = esito_pdf["lex_unified_chat"]["renderer_blocks"]
+        documento_id = scheda_pdf["actions"][1]["href"].split("/")[-2]
+        with app.app_context():
+            from web.services.document_crypto import decrypt_doc
+
+            gestore = app.extensions["core_runtime"]["get_fascicoli"]()
+            percorso = gestore.percorso_documento_lettura(fid, documento_id)
+            assert decrypt_doc(percorso.read_bytes()).startswith(b"%PDF")
+        assert "sono cambiati" in lex_pdf(seconda)["answer"]
         cerca = client.post(f"{base}/cerca-pec", headers=H)
         assert cerca.status_code in {200, 400} and "message" in cerca.get_json() or cerca.get_json()["ok"]
         richiesta = client.post(f"{base}/richiesta", headers=H, data={
@@ -173,6 +354,35 @@ def test_accesso_agli_atti_in_react_usa_le_rotte_collaudate(tmp_path):
         fatto = client.post(f"{base}/completa-attivita", headers=H, data={"task_id": aperta["id"], "completion_note": "ok"})
         assert fatto.get_json()["ok"], fatto.get_json()
         assert not next(a for a in client.get(base, headers=H).get_json()["attivita"] if a["id"] == aperta["id"])["aperta"]
+
+        def lex(question):
+            return client.post("/api/v1/ui/test-lex-pdp-attivita", headers=H, json={"question": question}).get_json()
+
+        def prepara(question):
+            return lex(question)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+        domanda = f"Crea una nuova attività Verifica allegati priorità alta di accesso agli atti PDP del fascicolo ID {fid}"
+        prima, seconda = prepara(domanda), prepara(domanda)
+        assert "creata in IUSENTRA" in lex(prima)["answer"]
+        assert "sono cambiati" in lex(seconda)["answer"]
+        task = next(a for a in client.get(base, headers=H).get_json()["attivita"] if a["titolo"] == "Verifica allegati")
+        completa = f"Completa l’attività ID {task['id']} di accesso agli atti PDP del fascicolo ID {fid}"
+        prima, seconda = prepara(completa), prepara(completa)
+        assert "Attività PDP completata" in lex(prima)["answer"]
+        assert "è cambiata" in lex(seconda)["answer"]
+        assert not next(a for a in client.get(base, headers=H).get_json()["attivita"] if a["id"] == task["id"])["aperta"]
+
+        domanda_richiesta = (
+            f"Registra la richiesta di accesso agli atti PDP tipo Copia di atti stato Depositata"
+            f" riferimento RIF-QA-2 del fascicolo ID {fid}; note: Copia acquisita"
+        )
+        prima, seconda = prepara(domanda_richiesta), prepara(domanda_richiesta)
+        assert not any(r["riferimento"] == "RIF-QA-2" for r in client.get(base, headers=H).get_json()["richieste"])
+        assert "registrata in IUSENTRA" in lex(prima)["answer"]
+        assert "è cambiato" in lex(seconda)["answer"]
+        assert "già registrato" in lex(domanda_richiesta)["answer"]
+        [nuova] = [r for r in client.get(base, headers=H).get_json()["richieste"] if r["riferimento"] == "RIF-QA-2"]
+        assert nuova["statoEtichetta"] == "Depositata" and nuova["note"] == "Copia acquisita"
 
         errata = client.post(f"{base}/sconosciuta", headers=H)
         assert errata.status_code == 400
@@ -215,3 +425,65 @@ def test_apertura_fascicolo_penale_imposta_il_procedimento_pdp(tmp_path):
             "id_cliente": cliente.id, "titolo": "Civile", "tipo": TipoFascicolo.CIVILE.value, "oggetto": "x",
             "tribunale": "Tribunale di Milano", "pdp_ufficio": "PM-U"}, follow_redirects=False)
         assert civile.status_code in {302, 303} and "#penale-pdp" not in civile.headers["Location"]
+
+def test_import_pdp_conserva_documenti_omonimi_e_non_duplica_il_pacchetto(tmp_path):
+    app = _app(tmp_path)
+    fid, _nomina, _verbale = _fascicolo(app)
+    base = f"/api/v1/ui/penale/fascicoli/{fid}/accesso-atti"
+    pacchetto = io.BytesIO()
+    with ZipFile(pacchetto, "w") as archivio:
+        archivio.writestr("primo/Verbale.pdf", pdf_testo("Primo verbale"))
+        archivio.writestr("secondo/Verbale.pdf", pdf_testo("Secondo verbale"))
+    with app.test_client() as client:
+        for _ in range(2):
+            risposta = client.post(f"{base}/importa-scaricato", headers=H,
+                                  data={"files": (io.BytesIO(pacchetto.getvalue()), "pacchetto.zip")})
+            assert risposta.status_code == 200 and risposta.get_json()["ok"], risposta.get_json()
+            documenti = client.get(base, headers=H).get_json()["documentiCollegati"]
+            assert len(documenti) == 2
+            assert len({d["documentoId"] for d in documenti if d["documentoId"]}) == 2
+
+
+def test_lex_prepara_deposito_pdp_con_abilitante(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+    from flask import g, request
+
+    from lex.http_depositi_portale import depositi_portale_http_payload
+    from web.services import penale_pdp_depositi
+
+    app = _app(tmp_path)
+
+    @app.post("/api/v1/ui/test-lex-pdp-abilitante")
+    def lex_pdp():
+        g.utente_corrente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda _: True)
+        return depositi_portale_http_payload(request.get_json()["question"])
+
+    fid, nomina, verbale = _fascicolo(app)
+    base = f"/api/v1/ui/penale/fascicoli/{fid}"
+    richiesta = f"Prepara il deposito PDP atto P02 con il documento ID {nomina} del fascicolo ID {fid}; abilitante ID {verbale}"
+    with app.test_client() as client:
+        assert client.get(base, headers=H).get_json()["soggetti"]
+        def lex(question):
+            return client.post("/api/v1/ui/test-lex-pdp-abilitante", headers=H, json={"question": question}).get_json()
+
+        assert "documento abilitante distinto" in lex(richiesta.replace(verbale, nomina))["answer"]
+
+        def proponi():
+            scheda = lex(richiesta)["lex_unified_chat"]["renderer_blocks"][0]
+            assert any(campo["label"] == "Documento abilitante" for campo in scheda["fields"])
+            return scheda["actions"][0]["prompt"]
+
+        conferma = proponi()
+        leggi = penale_pdp_depositi._leggi
+
+        def alterato(fid, documento):
+            nome, contenuto = leggi(fid, documento)
+            return nome, contenuto + b"\n% cambia\n" if documento == verbale else contenuto
+
+        with monkeypatch.context() as modificato:
+            modificato.setattr(penale_pdp_depositi, "_leggi", alterato)
+            assert "Un documento del deposito è cambiato" in lex(conferma)["answer"]
+        assert not client.get(base, headers=H).get_json()["depositi"]
+        assert "salvata in IUSENTRA" in lex(proponi())["answer"]
+        [pronto] = client.get(base, headers=H).get_json()["depositi"]
+        assert pronto["stato"] == "PRONTO"

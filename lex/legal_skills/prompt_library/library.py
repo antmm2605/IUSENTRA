@@ -116,7 +116,7 @@ class LegalPromptLibrary:
             "tags": list(voce.tags),
         }
 
-    def search(self, query: str = "", area: str = "", forma: str = "", limit: int = 0) -> list[dict[str, Any]]:
+    def search(self, query: str = "", area: str = "", forma: str = "", limit: int = 0, *, offset: int = 0) -> list[dict[str, Any]]:
         """Ricerca su tutto il catalogo; query vuota restituisce tutti i prompt."""
         testo = " ".join(str(query or "").lower().split())
         filtro_area = str(area or "").lower().strip()
@@ -133,6 +133,9 @@ class LegalPromptLibrary:
                     continue
                 for forma_id in voce.forme:
                     if filtro_forma and filtro_forma != forma_id:
+                        continue
+                    if offset > 0:
+                        offset -= 1
                         continue
                     risultati.append(self._entry(area_obj, voce, forma_id))
                     if limit and len(risultati) >= limit:

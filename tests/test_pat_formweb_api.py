@@ -117,7 +117,17 @@ def test_excel_parti_e_pacchetto_con_nomi_del_formweb(tmp_path):
 
 
 def test_riepilogo_verificato_salvato_e_deposito_registrato(tmp_path):
+    from types import SimpleNamespace
+    from flask import g, request
+    from lex.http_panoramica_pat_ptt import panoramica_pat_ptt_http_payload
+
     app = _app(tmp_path)
+
+    @app.post("/api/v1/ui/test-lex-riepilogo")
+    def lex_riepilogo():
+        g.utente_corrente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda permesso: permesso in {"fascicoli.leggi", "fascicoli.scrivi", "clienti.leggi"})
+        return panoramica_pat_ptt_http_payload(request.get_json()["question"])
+
     fid, _impresa, docs = _fascicolo(app)
     base = f"/api/v1/ui/amministrativo/fascicoli/{fid}"
     with app.test_client() as client:
@@ -140,6 +150,48 @@ def test_riepilogo_verificato_salvato_e_deposito_registrato(tmp_path):
         assert quadro["depositi"][0]["stato"] == "inviato"
         salvato = next(d for d in quadro["documenti"] if d["nome"].startswith("RiepilogoGenerato"))
         assert salvato["ruolo"] == "escludi"  # la prova del deposito non rientra nei file da depositare
+        domanda = f"Verifica il riepilogo Formweb documento ID {salvato['id']} del fascicolo ID {fid}"
+        risposta = client.post("/api/v1/ui/test-lex-riepilogo", headers=H, json={"question": domanda}).get_json()
+        assert "corrispondono al riepilogo" in risposta["answer"]
+        scheda, *comparati = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert len(comparati) == 2
+        assert all({"label": "Impronta presente nel riepilogo", "value": "Sì"} in riga["fields"] for riga in comparati)
+        assert client.get(base, headers=H).get_json()["depositi"] == quadro["depositi"]
+        storico = client.post("/api/v1/ui/test-lex-riepilogo", headers=H, json={
+            "question": f"Mostra lo storico dei depositi Formweb del fascicolo ID {fid}",
+        }).get_json()
+        _, scheda_deposito = storico["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "ID deposito", "value": did} in scheda_deposito["fields"]
+        assert {"label": "Identificativo del portale", "value": "2026TAR0001"} in scheda_deposito["fields"]
+        assert {"label": "Stato registrato", "value": "inviato"} in scheda_deposito["fields"]
+        assert {"label": "Esito riepilogo", "value": "Conforme"} in scheda_deposito["fields"]
+
+        richiesta = f"Registra lo stato del deposito Formweb ID {did} del fascicolo ID {fid} come depositato"
+
+        def lex(question):
+            return client.post("/api/v1/ui/test-lex-riepilogo", headers=H, json={"question": question}).get_json()
+
+        def proponi():
+            return lex(richiesta)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+        conferma = proponi()
+        assert client.get(base, headers=H).get_json()["depositi"][0]["stato"] == "inviato"
+        client.post(f"{base}/depositi", headers=H, json={"id": did, "stato": "inviato", "note": "verifica successiva"})
+        assert "è cambiato" in lex(conferma)["answer"]
+        conferma = proponi()
+        assert "Stato del deposito registrato" in lex(conferma)["answer"]
+        assert "non è più disponibile" in lex(conferma)["answer"]
+        assert client.get(base, headers=H).get_json()["depositi"][0]["stato"] == "depositato"
+
+        nuovo = f"Registra un nuovo deposito Formweb tipo atto-successivo del fascicolo ID {fid} come inviato; identificativo: PAT-NUOVO"
+        prima = lex(nuovo)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        seconda = lex(nuovo)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert "Deposito aggiunto" in lex(prima)["answer"]
+        assert "è cambiato" in lex(seconda)["answer"]
+        assert "già presente" in lex(nuovo)["answer"]
+        aggiunti = [d for d in client.get(base, headers=H).get_json()["depositi"] if d.get("identificativo") == "PAT-NUOVO"]
+        assert len(aggiunti) == 1 and aggiunti[0]["tipo"] == "atto-successivo"
+
         di_nuovo = client.post(f"{base}/riepilogo", headers=H, data={
             "file": (io.BytesIO(firmato), "RiepilogoGenerato_3100_24_09_2026.pdf"), "tipo": "ricorso", "salva": "0"},
             content_type="multipart/form-data").get_json()
@@ -213,10 +265,20 @@ def test_apertura_fascicolo_amministrativo_imposta_il_procedimento(tmp_path):
 
 def test_ricorso_gia_depositato_dati_letti_e_deposito_registrato(tmp_path, monkeypatch):
     """Fascicolo senza ufficio né NRG: sede e NRG arrivano dall'archivio delle letture, nessun documento riletto."""
+    from types import SimpleNamespace
+    from flask import g, request
+
+    from lex.http_panoramica_pat_ptt import panoramica_pat_ptt_http_payload
     from pct.registro_letture.fatti_repository import Fatto
     from web.services import archivio_letture_runtime
 
     app = _app(tmp_path)
+
+    @app.post("/api/v1/ui/test-lex-dati-rilevati")
+    def lex_dati_rilevati():
+        g.utente_corrente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda _: True)
+        return panoramica_pat_ptt_http_payload(request.get_json()["question"])
+
     with app.app_context():
         gf = app.extensions["core_runtime"]["get_fascicoli"]()
         f = gf.nuovo("Precetto Tar Roma", TipoFascicolo.AMMINISTRATIVO, nome_cliente="Verdi Anna")
@@ -251,7 +313,23 @@ def test_ricorso_gia_depositato_dati_letti_e_deposito_registrato(tmp_path, monke
         assert documenti[precetto.id]["nomeProposto"] == "Atto di precetto Avv Verdi.pdf"
         assert not [e for e in documenti[precetto.id]["esiti"] if e["codice"] == "FORMATO"]
 
-        confermato = client.post(f"{base}/procedimento?tipo=atto-successivo", headers=H, json={"sede": "tar_rm", "nrg": "202510549"}).get_json()
+        revisione = quadro["revisioneLetti"]
+        assert revisione
+        url = f"{base}/procedimento?tipo=atto-successivo"
+        assert client.post(url, headers=H, json={"revisioneLetti": "superata"}).status_code == 409
+        def lex(question):
+            return client.post("/api/v1/ui/test-lex-dati-rilevati", headers=H, json={"question": question}).get_json()
+
+        lettura = lex(f"Mostra i dati rilevati Formweb del fascicolo ID {fid}")
+        scheda, *valori = lettura["lex_unified_chat"]["renderer_blocks"]
+        assert any({"label": "Documenti", "value": "Sentenza.PDF"} in voce["fields"] for voce in valori)
+        proposta = lex(next(a["prompt"] for a in scheda["actions"] if a["label"] == "Prepara la conferma"))
+        comando = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert client.get(base, headers=H).get_json()["procedimento"]["nrg"] == ""
+        assert "salvati in IUSENTRA" in lex(comando)["answer"]
+        confermato = client.get(base, headers=H).get_json()
+        assert "non è più disponibile" in lex(comando)["answer"]
+        assert client.post(url, headers=H, json={"revisioneLetti": revisione}).status_code == 409
         assert confermato["procedimento"]["nrg"] == "202510549" and "nrg" not in confermato["letti"]
         registrato = client.post(f"{base}/depositi", headers=H, json={"tipo": "ricorso", "stato": "depositato", "note": "depositato prima di IUSENTRA"})
         assert registrato.status_code == 200
@@ -261,3 +339,226 @@ def test_ricorso_gia_depositato_dati_letti_e_deposito_registrato(tmp_path, monke
         pagina = client.get(f"/api/v1/ui/fascicoli/{fid}", headers=H).get_json()
         assert pagina["telematic"][0]["href"].endswith("#pat-formweb")
         assert not any("PolisWeb" in voce["label"] for voce in pagina["telematic"])
+
+
+def test_lex_compila_modulo_pat_dal_fascicolo_e_scarica_pdf(tmp_path):
+    from types import SimpleNamespace
+    from flask import g, request
+
+    from lex.http_panoramica_pat_ptt import panoramica_pat_ptt_http_payload
+
+    app = _app(tmp_path)
+
+    @app.post("/api/v1/ui/test-lex-pat")
+    def lex_pat():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso in {"fascicoli.leggi", "clienti.leggi"})
+        return panoramica_pat_ptt_http_payload(request.get_json()["question"])
+
+    fid, _, documenti = _fascicolo(app)
+    richiesta = f"Compila il modulo PAT ID deposito_atto del fascicolo ID {fid}"
+    with app.test_client() as client:
+        mancante = client.post("/api/v1/ui/test-lex-pat", headers=H, json={"question": richiesta})
+        assert "Tipologia atto" in mancante.get_json()["answer"]
+        campi = ' con dati {"tipologia_atto":"Memoria"}'
+        estraneo = client.post("/api/v1/ui/test-lex-pat", headers=H, json={
+            "question": richiesta + campi + "; allegati ID estraneo",
+        }).get_json()
+        assert "Selezione documenti non valida" in estraneo["answer"]
+        esito = client.post("/api/v1/ui/test-lex-pat", headers=H, json={
+            "question": richiesta + campi + f"; allegati ID {documenti['ricorso'].id}, {documenti['procura'].id}",
+        }).get_json()
+        assert "Modulo PAT compilato" in esito["answer"]
+        scheda, *sezioni = esito["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Allegati selezionati", "value": "2"} in scheda["fields"]
+        pdf = client.get(scheda["actions"][0]["href"], headers=H)
+        assert pdf.status_code == 200 and pdf.data.startswith(b"%PDF")
+        assert b"/XFA" in pdf.data
+        assert {"label": "Modello ministeriale preservato", "value": "Sì"} in scheda["fields"]
+        assert {"label": "Impronta SHA-256 del PDF", "value": hashlib.sha256(pdf.data).hexdigest().upper()} in scheda["fields"]
+        assert any("123" in campo["value"] for sezione in sezioni for campo in sezione["fields"])
+
+        firmato = pdf_pades(pdf.data)
+        with app.app_context():
+            gestore = app.extensions["core_runtime"]["get_fascicoli"]()
+            documento = gestore.aggiungi_documento(fid, "Modulo PAT firmato.pdf", TipoDocumento.ALLEGATO, firmato)
+            alterato = gestore.aggiungi_documento(
+                fid, "Modulo PAT alterato.pdf", TipoDocumento.ALLEGATO, firmato + b"\n% aggiunta dopo la firma\n",
+            )
+        def controllo(doc_id):
+            domanda = f"Verifica il modulo PAT firmato documento ID {doc_id} del fascicolo ID {fid} per PEC"
+            return client.post("/api/v1/ui/test-lex-pat", headers=H, json={"question": domanda}).get_json()
+
+        assert "ha superato" in controllo(documento.id)["answer"]
+        assert "presenta errori" in controllo(alterato.id)["answer"]
+        assert "non è presente" in controllo("estraneo")["answer"]
+
+
+def test_lex_formweb_prepara_scheda_excel_e_pacchetto(tmp_path):
+    from types import SimpleNamespace
+    from flask import g, request
+
+    from lex.http_depositi_portale import depositi_portale_http_payload
+    from lex.http_panoramica_pat_ptt import panoramica_pat_ptt_http_payload
+    from pct.pat_formweb.catalogo import link_deposito
+
+    app = _app(tmp_path)
+
+    @app.post("/api/v1/ui/test-lex-formweb")
+    def lex_formweb():
+        permessi = {"fascicoli.leggi", "fascicoli.scrivi"}
+        if request.headers.get("X-Test-Limited-Visibility") != "1":
+            permessi.add("clienti.leggi")
+        g.utente_corrente = SimpleNamespace(id="qa", username="qa", ha_permesso=permessi.__contains__)
+        domanda = request.get_json()["question"]
+        return panoramica_pat_ptt_http_payload(domanda) or depositi_portale_http_payload(domanda)
+
+    fid, _, docs = _fascicolo(app)
+    with app.test_client() as client:
+        def apri(sezione):
+            esito = client.post("/api/v1/ui/test-lex-formweb", headers=H, json={
+                "question": f"Mostra {sezione} Formweb del fascicolo ID {fid}",
+            }).get_json()
+            return esito["lex_unified_chat"]["renderer_blocks"]
+
+        scheda, *sezioni = apri("scheda")
+        assert sezioni and {"label": "NRG", "value": "202600123"} in scheda["fields"]
+        parti, *righe_parti = apri("parti")
+        assert len(righe_parti) == 3
+        excel = next(a["href"] for a in parti["actions"] if "/excel-parti/resistente?" in a.get("href", ""))
+        risultato = client.get(excel, headers=H)
+        assert risultato.status_code == 200 and excel_parti.leggi(risultato.data)[1][-1] == "Comune di Palmi"
+        pacchetto, *documenti = apri("pacchetto")
+        azione = next(a["href"] for a in pacchetto["actions"] if "/pacchetto?" in a.get("href", ""))
+        risultato = client.get(azione, headers=H)
+        assert risultato.status_code == 200 and len(documenti) == 3
+        with zipfile.ZipFile(io.BytesIO(risultato.data)) as contenuto:
+            assert "Indice deposito.csv" in contenuto.namelist()
+
+        doc_id = docs["delibera"].id
+        domanda = f"Classifica il documento ID {doc_id} del fascicolo ID {fid} per Formweb come escludi"
+
+        def lex(question):
+            return client.post("/api/v1/ui/test-lex-formweb", headers=H, json={"question": question}).get_json()
+
+        def proponi():
+            return lex(domanda)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+        prima = proponi()
+        base = f"/api/v1/ui/amministrativo/fascicoli/{fid}"
+        client.post(f"{base}/documenti/{doc_id}", headers=H, json={"ruolo": "allegato", "descrizione": "nuova descrizione"})
+        assert "è cambiato" in lex(prima)["answer"]
+        conferma = proponi()
+        assert "Classificazione del documento salvata" in lex(conferma)["answer"]
+        assert "non è più disponibile" in lex(conferma)["answer"]
+        assert client.get(azione, headers=H).status_code == 409
+        _, *aggiornati = apri("pacchetto")
+        assert len(aggiornati) == 2
+
+        resistente = next(riga for riga in righe_parti if riga["title"] == "Comune di Palmi")
+        parte_id = next(campo["value"] for campo in resistente["fields"] if campo["label"] == "ID parte")
+        base_parte = f"Classifica la parte ID {parte_id} del fascicolo ID {fid} per Formweb come"
+
+        def conferma_ruolo(ruolo):
+            proposta = lex(f"{base_parte} {ruolo}")
+            comando = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+            return lex(comando)
+
+        assert "Classificazione della parte salvata" in conferma_ruolo("escludi")["answer"]
+        assert client.get(excel, headers=H).status_code == 409
+        assert len(apri("parti")) == 3  # riepilogo e due parti
+        assert "Classificazione della parte salvata" in conferma_ruolo("resistente")["answer"]
+        parti_aggiornate, *_ = apri("parti")
+        url = next(a["href"] for a in parti_aggiornate["actions"] if "/excel-parti/resistente?" in a.get("href", ""))
+        assert excel_parti.leggi(client.get(url, headers=H).data)[1][-1] == "Comune di Palmi"
+
+        procedimento = f"Aggiorna il procedimento Formweb del fascicolo ID {fid} con dati "
+        assert "NRG di 9 cifre" in lex(procedimento + '{"nrg":"12"}')["answer"]
+        dati = '{"tipoRicorso":"1","oggetto":"Annullamento della delibera contestata"}'
+
+        def proposta_procedimento():
+            risposta = lex(procedimento + dati)
+            return risposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+        conferma = proposta_procedimento()
+        assert client.get(base, headers=H).get_json()["procedimento"]["oggetto"] != "Annullamento della delibera contestata"
+        assert client.post(f"{base}/procedimento", headers=H, json={"materia": "Appalti"}).status_code == 200
+        assert "sono cambiati" in lex(conferma)["answer"]
+        assert "salvati in IUSENTRA" in lex(proposta_procedimento())["answer"]
+        registrato = client.get(base, headers=H).get_json()["procedimento"]
+        assert registrato["tipoRicorso"] == "1"
+        assert registrato["oggetto"] == "Annullamento della delibera contestata"
+        assert registrato["materia"] == "Appalti"
+
+        destinazione = lex(f"Apri il deposito Formweb tipo documento successivo del fascicolo ID {fid}")
+        scheda_portale = destinazione["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda_portale["title"] == "Documento successivo"
+        assert scheda_portale["actions"][1]["href"] == link_deposito("documento-successivo")
+        automatico = lex(f"Apri il deposito Formweb del fascicolo ID {fid}")
+        assert automatico["lex_unified_chat"]["renderer_blocks"][0]["actions"][1]["href"] == link_deposito("atto-successivo")
+
+        conferma = proposta_procedimento()
+        accesso_limitato = {**H, "X-Test-Limited-Visibility": "1"}
+        for domanda in (f"Mostra i depositi Formweb del fascicolo ID {fid}", conferma):
+            negato = client.post("/api/v1/ui/test-lex-formweb", headers=accesso_limitato,
+                                 json={"question": domanda}).get_json()
+            assert "fascicolo amministrativo visibile" in negato["answer"]
+            assert "lex_unified_chat" not in negato
+        assert "salvati in IUSENTRA" in lex(conferma)["answer"]
+
+
+def test_lex_apre_acquisizione_assistita_pat_e_ptt(tmp_path):
+    from types import SimpleNamespace
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import g
+
+    from lex.orchestrator_http import _harness_http_payload
+
+    app = _app(tmp_path)
+    pat, _, _ = _fascicolo(app)
+    with app.app_context():
+        archivio = app.extensions["core_runtime"]["get_fascicoli"]()
+        ptt = archivio.nuovo(
+            "Fascicolo tributario di collaudo", TipoFascicolo.TRIBUTARIO,
+            tribunale="Corte di giustizia tributaria di primo grado di Bari",
+        ).id
+    with app.test_client() as client:
+        assert client.post(f"/api/v1/ui/tributario/fascicoli/{ptt}/procedimento",
+                           headers=H, json={"rg": "456/2025"}).status_code == 200
+    with app.test_request_context():
+        permessi = {"fascicoli.leggi", "clienti.leggi", "telematico.leggi"}
+        g.utente_corrente = SimpleNamespace(id="qa", username="qa", ha_permesso=permessi.__contains__)
+
+        def domanda(canale, fid):
+            testo = f"Apri l’acquisizione guidata {canale} del fascicolo ID {fid}"
+            return _harness_http_payload(testo, attachments=[], data={})
+
+        for canale, fid, sede, numero, anno in (
+            ("PAT", pat, "tar_rc", "123", "2026"),
+            ("SIGIT", ptt, "PBA", "456", "2025"),
+        ):
+            payload = domanda(canale, fid)
+            [scheda] = payload["lex_unified_chat"]["renderer_blocks"]
+            [azione] = scheda["actions"]
+            destinazione = urlsplit(azione["href"])
+            portale = "pat" if canale == "PAT" else "ptt"
+            assert destinazione.path == f"/portali/{portale}/acquisizione"
+            assert destinazione.fragment == "wizard-acquisizione"
+            assert parse_qs(destinazione.query) == {
+                "fascicolo_id": [fid], "mode": ["update_existing"], "ufficio": [sede],
+                "ufficio_codice": [sede], "numero": [numero], "anno": [anno],
+            }
+
+        assert "tributario" in domanda("PTT", pat)["answer"]
+        permessi.remove("telematico.leggi")
+        assert "non consente" in domanda("PAT", pat)["answer"]
+
+
+def test_catalogo_acquisizione_pat_espone_alias_siga(tmp_path):
+    app = _app(tmp_path)
+    with app.test_client() as client:
+        response = client.get("/api/v1/ui/telematico/surface/pat", headers=H)
+
+    assert response.status_code == 200
+    [reggio] = [office for office in response.get_json()["offices"] if office["codice"] == "T170001"]
+    assert reggio["codicePortale"] == "tar_rc"

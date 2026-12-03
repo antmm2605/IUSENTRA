@@ -122,7 +122,7 @@ class _FakeClient:
         self._eventi = eventi
 
     def ricerca_fascicoli(self, ufficio, **kwargs):
-        return [SimpleNamespace(numero_rg="100", anno_rg=2026)]
+        return [SimpleNamespace(numero_rg="100", anno_rg=2026, codice_ufficio=ufficio, nome_ufficio="MILANO")]
 
     def sincronizza_fascicolo_esistente(self, pw, locale, gestione_fascicoli, clienti, **kwargs):
         return SimpleNamespace(successo=True, messaggio="Sincronizzato.", avvisi=[], depositi_importati=0, documenti_importati=0)

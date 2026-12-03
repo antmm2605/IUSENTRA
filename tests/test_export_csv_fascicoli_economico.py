@@ -46,3 +46,34 @@ def test_csv_economico_usa_il_riepilogo_consolidato(monkeypatch):
     assert chiamate == ["F1"]
     assert "Contributo unificato - stato" in testo.splitlines()[0]
     assert "Da registrare" in testo
+
+
+def test_csv_clienti_usa_residenza_e_sede_legale(monkeypatch):
+    from csv import DictReader
+    from io import StringIO
+
+    from pct.clienti import Cliente, Indirizzo, TipoCliente
+
+    persone = [
+        Cliente(id="C1", tipo=TipoCliente.PERSONA_FISICA, nome="Alba", cognome="Collaudo",
+                indirizzo_residenza=Indirizzo(via="Via Residenza", civico="5", comune="Roma"),
+                indirizzo_domicilio=Indirizzo(via="Via Domicilio", comune="Roma")),
+        Cliente(id="C2", tipo=TipoCliente.PERSONA_GIURIDICA, ragione_sociale="Società Collaudo",
+                indirizzo_sede_legale=Indirizzo(via="Via Sede", civico="18", comune="Milano")),
+        Cliente(id="C3", tipo=TipoCliente.PERSONA_FISICA, nome="Senza", cognome="Indirizzo"),
+    ]
+    monkeypatch.setattr(modulo, "get_clienti", lambda: SimpleNamespace(tutti=lambda: persone))
+    app = Flask(__name__)
+    app.register_blueprint(modulo.export_csv)
+
+    @app.before_request
+    def _utente():
+        g.utente_corrente = SimpleNamespace(username="avvocato")
+
+    risposta = app.test_client().get("/export/clienti.csv")
+    assert risposta.status_code == 200
+    assert risposta.headers["Content-Disposition"].startswith("attachment;")
+    righe = {riga["ID"]: riga for riga in DictReader(StringIO(risposta.data.decode("utf-8-sig")))}
+    assert righe["C1"]["Indirizzo"] == "Via Residenza 5, Roma"
+    assert righe["C2"]["Indirizzo"] == "Via Sede 18, Milano"
+    assert righe["C3"]["Indirizzo"] == ""

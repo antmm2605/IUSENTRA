@@ -232,7 +232,25 @@ def _toccata(documento: Any, voce: VoceBozza) -> bool:
     return _testo(getattr(documento, "hash_contenuto_sha256", "")) != voce.impronta_contenuto
 
 
-def prepara_bozze_fascicolo(fascicolo_id: str, *, lettura: dict[str, Any] | None, conto: dict[str, Any] | None = None,
+def _lock_bozze_fascicolo(archivio: ArchivioBozze, fascicolo_id: str):
+    from pct.sync import FileLock
+
+    impronta = hashlib.sha256(fascicolo_id.encode()).hexdigest()
+    return FileLock(f"{archivio.percorso.resolve()}.{impronta}")
+
+
+def prepara_bozze_fascicolo(
+    fascicolo_id: str, *, lettura: dict[str, Any] | None, conto: dict[str, Any] | None = None,
+    archivio: ArchivioBozze | None = None, oggi: date | None = None,
+) -> dict[str, int]:
+    archivio = archivio if archivio is not None else archivio_corrente()
+    if archivio is None:
+        raise LookupError("Registro delle bozze dei passi non disponibile.")
+    with _lock_bozze_fascicolo(archivio, fascicolo_id):
+        return _prepara_bozze_fascicolo(fascicolo_id, lettura=lettura, conto=conto, archivio=archivio, oggi=oggi)
+
+
+def _prepara_bozze_fascicolo(fascicolo_id: str, *, lettura: dict[str, Any] | None, conto: dict[str, Any] | None = None,
                             archivio: ArchivioBozze, oggi: date | None = None) -> dict[str, int]:
     """Crea, aggiorna o segnala le bozze del fascicolo (contesto dello studio già impostato)."""
     from pct.bozze_passi.catalogo import bozze_del_fascicolo
@@ -446,18 +464,36 @@ def bozza_del_documento(fascicolo_id: str, documento_id: str) -> VoceBozza | Non
     return voce if voce is not None and voce.formato == FORMATO_PDF and voce.testo_html else None
 
 
-def salva_dall_editor(fascicolo_id: str, documento_id: str, testo_html: str, *, autore: str) -> dict[str, Any]:
-    """Il salvataggio dell'avvocato: il testo resta nel registro, il PDF del fascicolo si rigenera.
+class TestoBozzaCambiato(ValueError):
+    """Il testo corrente è diverso da quello sul quale si basava la proposta."""
 
-    La bozza diventa «modificata dall'avvocato»: il giro in sfondo non la riscrive più (segnala solo i dati
-    cambiati). Nulla si invia, si deposita o si notifica."""
+
+def salva_dall_editor(
+    fascicolo_id: str, documento_id: str, testo_html: str, *, autore: str,
+    revisione_attesa: str | None = None,
+) -> dict[str, Any]:
+    """Salva il testo e rigenera il PDF usando il registro del fascicolo."""
+    archivio = archivio_corrente()
+    if archivio is None:
+        raise LookupError("La bozza non risulta nel registro delle bozze dei passi.")
+    with _lock_bozze_fascicolo(archivio, fascicolo_id):
+        return _salva_dall_editor(
+            fascicolo_id, documento_id, testo_html, autore=autore, archivio=archivio, revisione_attesa=revisione_attesa,
+        )
+
+
+def _salva_dall_editor(
+    fascicolo_id: str, documento_id: str, testo_html: str, *, autore: str,
+    archivio: ArchivioBozze, revisione_attesa: str | None,
+) -> dict[str, Any]:
     from pct.bozze_passi.sanifica import sanifica_testo_bozza
     from web.helpers import get_fascicoli
 
-    archivio = archivio_corrente()
     voce = bozza_del_documento(fascicolo_id, documento_id)
-    if archivio is None or voce is None:
+    if voce is None:
         raise LookupError("La bozza non risulta nel registro delle bozze dei passi.")
+    if revisione_attesa is not None and hashlib.sha256(voce.testo_html.encode()).hexdigest() != revisione_attesa:
+        raise TestoBozzaCambiato("Il testo della bozza è cambiato. Riapri la proposta.")
     repository = get_fascicoli()
     fascicolo = repository.get(fascicolo_id)
     documento = _documento(fascicolo, documento_id) if fascicolo is not None else None

@@ -4,6 +4,7 @@ import json
 import io
 import sqlite3
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 from pct.clienti import GestioneClienti, TipoCliente
 from pct.fascicoli import GestioneFascicoli, TipoFascicolo
@@ -424,6 +425,16 @@ def test_client_portal_conversazione_tiene_viva_la_chat_senza_perdere_messaggi(t
         nuovi = [row["body"] for row in dopo["messages"] if row["id"] not in visti]
         assert nuovi == ["Grazie, ci sarò.", "Le mando il promemoria."]
         assert dopo["messages"][0]["sender_type"] in {"studio", "cliente"}
+
+        lex = client.post("/api/assistente/context", json={
+            "question": f"Mostra la conversazione del Portale Clienti del fascicolo ID {fascicolo.id}",
+        }).get_json()
+        blocchi = lex["lex_unified_chat"]["renderer_blocks"]
+        testi_lex = [blocco["text"] for blocco in blocchi if blocco["type"] == "document_text"]
+        assert sorted(testi_lex) == sorted(row["body"] for row in dopo["messages"])
+        link = next(azione["href"] for azione in blocchi[-1]["items"] if azione["label"] == "Apri Portale Clienti")
+        assert urlsplit(link).path == "/app/portale-clienti"
+        assert parse_qs(urlsplit(link).query) == {"id_cliente": [cliente.id], "id_pratica_portale": [matter_id]}
 
         # Il cliente, dal suo lato, vede la conversazione della propria pratica.
         lato_cliente = client.get(

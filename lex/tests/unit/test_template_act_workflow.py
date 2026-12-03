@@ -563,6 +563,17 @@ def test_ricerca_include_varianti_compilabili_del_catalogo_esteso():
     assert resolve_template_for_query("prepara replica a diffida").model_code == "STR_RISDIFF_001"
 
 
+def test_varianti_conservano_cliente_e_fascicolo_risolti():
+    from urllib.parse import parse_qs, urlsplit
+
+    payload = run_template_act_workflow(
+        _request("Genera una procura alle liti per Mario Rossi"), _base_context(), {"items": []},
+    )
+    blocco = next(row for row in payload["message_blocks"] if row.get("title") == "Scegli il modello da produrre")
+    alternativa = next(row for row in blocco["items"] if row["label"] == "Procura generale alle liti")
+    assert parse_qs(urlsplit(alternativa["href"]).query) == {"id_cliente": ["cli-rossi"], "id_fascicolo": ["fas-rossi"]}
+
+
 def test_istanza_specifica_non_propone_varianti_di_altre_istanze():
     payload = run_template_act_workflow(_request("prepara istanza di ricerca telematica dei beni"), {}, {"items": []})
     block = next(row for row in payload["message_blocks"] if row.get("title") == "Scegli il modello da produrre")
@@ -572,3 +583,203 @@ def test_istanza_specifica_non_propone_varianti_di_altre_istanze():
     assert "anticipazione" not in str(block).lower()
     assert payload["created_document"] == {}
     assert payload["explicit_create"] is False
+
+
+def test_procura_per_cliente_nominato_prevale_sulla_scheda_attiva():
+    context = _base_context()
+    context["clienti"].append({"id": "cli-paolo", "nome_completo": "Paolo Rossi", "cognome": "Rossi"})
+    context["fascicoli"].append({"id": "fas-paolo", "titolo": "Pratica Paolo", "id_cliente": "cli-paolo"})
+    payload = run_template_act_workflow(
+        _request("Genera una procura alle liti per il cliente Mario Rossi", metadata={
+            "active_context": {"client_id": "cli-paolo", "case_id": "fas-paolo"},
+        }), context, {"items": []},
+    )
+    assert payload["act_context"]["client_id"] == "cli-rossi"
+    assert payload["act_context"]["fascicolo_id"] == "fas-rossi"
+    assert payload["prefill"]["payload"]["_client_tax_id"] == "RSSMRA80A01H501U"
+    assert "Paolo Rossi" not in payload["answer"]
+
+
+def test_procura_avvia_il_compilatore_con_i_dati_anche_prima_del_fascicolo():
+    context = _base_context()
+    context["fascicoli"] = []
+    payload = run_template_act_workflow(
+        _request("Genera una procura alle liti di Mario Rossi"), context, {"items": []},
+    )
+    assert payload["act_context"]["client_id"] == "cli-rossi"
+    assert payload["prefill"]["payload"]["_client_tax_id"] == "RSSMRA80A01H501U"
+    assert payload["created_document"] == {}
+    assert any(action["href"].endswith("CIV_PROC_001?id_cliente=cli-rossi") for action in payload["lex_actions"])
+    assert "procedimento" in payload["answer"]
+    assert "Anteprima della procura da completare" in payload["answer"]
+    assert "RSSMRA80A01H501U" in payload["answer"]
+
+
+def test_procura_distingue_omonimi_e_non_usa_un_cliente_attivo_come_ripiego():
+    context = _base_context()
+    context["clienti"].append({"id": "cli-omonimo", "nome_completo": "Mario Rossi"})
+    active = {"active_context": {"client_id": "cli-rossi", "case_id": "fas-rossi"}}
+    payload = run_template_act_workflow(
+        _request("Genera una procura alle liti per Mario Rossi", metadata=active), context, {"items": []},
+    )
+    assert not payload["act_context"]["client_id"]
+    assert {row["id"] for row in payload["act_context"]["client_options"]} == {"cli-rossi", "cli-omonimo"}
+    assert not payload["prefill"]
+    payload = run_template_act_workflow(
+        _request("Genera una procura alle liti per Luigi Sconosciuto", metadata=active), context, {"items": []},
+    )
+    assert not payload["act_context"]["client_id"]
+    assert not payload["prefill"]
+
+
+def test_procura_con_cli_nominato_verifica_i_permessi_del_profilo_autenticato(monkeypatch):
+    from types import SimpleNamespace
+    from lex import http_bounded_bridge
+    from lex.http_template_bridge import template_http_payload
+
+    def vietato(**kwargs):
+        raise AssertionError("Il profilo senza permesso non deve leggere l'anagrafica")
+
+    monkeypatch.setattr(http_bounded_bridge, "build_bounded_http_payload", vietato)
+    payload = template_http_payload(
+        user=SimpleNamespace(ha_permesso=lambda permesso: permesso == "fascicoli.leggi"),
+        studio=object(), data={"active_context": {"permissions_scope": ["*"]}},
+        question="Genera una procura alle liti per Mario Rossi", attachments=[],
+    )
+    assert "profilo non consente" in payload["answer"]
+    assert not payload.get("sources")
+
+
+def test_procura_rispetta_il_fascicolo_nominato_anche_se_quello_attivo_ha_lo_stesso_cliente():
+    context = _base_context()
+    context["fascicoli"].append({"id": "fas-altra", "titolo": "Seconda pratica", "id_cliente": "cli-rossi"})
+    active = {"active_context": {"client_id": "cli-rossi", "case_id": "fas-rossi"}}
+    payload = run_template_act_workflow(
+        _request("Genera una procura alle liti per Mario Rossi nel fascicolo Seconda pratica", metadata=active),
+        context, {"items": []},
+    )
+    assert payload["act_context"]["fascicolo_id"] == "fas-altra"
+    payload = run_template_act_workflow(
+        _request("Genera una procura alle liti per Mario Rossi nel fascicolo Inesistente", metadata=active),
+        context, {"items": []},
+    )
+    assert not payload["act_context"]["fascicolo_id"]
+    assert not payload["prefill"]
+
+
+def test_diffida_nominata_precompila_i_dati_dell_anagrafica_senza_manipolare_la_pratica():
+    context = _base_context()
+    context["clienti"].append({"id": "cli-paolo", "nome_completo": "Paolo Rossi", "cognome": "Rossi"})
+    context["fascicoli"].append({"id": "fas-paolo", "titolo": "Pratica Paolo", "id_cliente": "cli-paolo"})
+    payload = run_template_act_workflow(
+        _request("Prepara una diffida e messa in mora per il cliente Mario Rossi", metadata={
+            "active_context": {"client_id": "cli-paolo", "case_id": "fas-paolo"},
+        }), context, {"items": []},
+    )
+    assert payload["template"]["model_code"] == "STR_DIFF_001"
+    assert payload["act_context"]["client_id"] == "cli-rossi"
+    assert payload["act_context"]["fascicolo_id"] == "fas-rossi"
+    assert payload["prefill"]["payload"]["_client_tax_id"] == "RSSMRA80A01H501U"
+    assert "Paolo Rossi" not in payload["answer"]
+    context["fascicoli"] = []
+    senza_fascicolo = run_template_act_workflow(
+        _request("Prepara una diffida e messa in mora per il cliente Mario Rossi"), context, {"items": []},
+    )
+    assert senza_fascicolo["prefill"]["payload"]["_client_tax_id"] == "RSSMRA80A01H501U"
+    assert senza_fascicolo["created_document"] == {}
+
+
+def test_lettura_scheda_usa_solo_clienti_visibili_e_i_campi_del_modulo(monkeypatch):
+    from types import SimpleNamespace
+    from lex.http_anagrafica_cliente import anagrafica_cliente_http_payload, riferimento_anagrafica_cliente
+    from pct.clienti import Cliente, Indirizzo, Recapiti, TipoCliente
+    from web.services import clienti_visibilita
+
+    visibile = Cliente(
+        id="ammesso", tipo=TipoCliente.PERSONA_FISICA, nome="Mario", cognome="Rossi",
+        indirizzo_residenza=Indirizzo(via="Via Collaudo", civico="42"),
+        recapiti=Recapiti(pec="studio@example.test"),
+        note_riservate="Nota non esposta dal modulo",
+    )
+    monkeypatch.setattr(
+        clienti_visibilita, "loader_clienti_visibili",
+        lambda _: lambda: SimpleNamespace(tutti=lambda: [visibile]),
+    )
+    domanda = "Mostrami tutti i dati anagrafici del cliente Mario Rossi"
+    payload = anagrafica_cliente_http_payload(domanda, riferimento_anagrafica_cliente(domanda))
+    blocchi = payload["lex_unified_chat"]["renderer_blocks"]
+    assert "Via Collaudo 42" in str(blocchi)
+    assert "studio@example.test" in str(blocchi)
+    assert "/clienti/ammesso/cartella" in str(blocchi)
+    assert "Nota non esposta" not in str(payload)
+    negato = anagrafica_cliente_http_payload("Leggi l’anagrafica del cliente Invisibile", "invisibile")
+    assert "scheda cliente visibile" in negato["answer"]
+    assert "lex_unified_chat" not in negato
+
+
+def test_procura_identifica_il_fascicolo_per_rg_anno_e_ufficio():
+    context = _base_context()
+    roma = context["fascicoli"][0]
+    roma.update(numero_rg="345", anno_rg=2026, oggetto="Procedimento di Roma")
+    context["fascicoli"].extend([
+        {**roma, "id": "fas-milano", "titolo": "Pratica Milano", "tribunale": "Tribunale di Milano",
+         "codice_ufficio_portale": "0151460099", "numero_rg": "00345", "oggetto": "Procedimento di Milano"},
+        {**roma, "id": "fas-interno", "numero": "345/2026", "numero_rg": "", "anno_rg": None},
+        {**roma, "id": "fas-altro-cliente", "id_cliente": "cli-paolo", "tribunale": "Tribunale di Torino"},
+    ])
+    base = "Genera una procura alle liti per Mario Rossi nel fascicolo R.G. n. 00345"
+    per_ufficio = run_template_act_workflow(
+        _request(base + " ed anno 2026 presso il Tribunale ordinario di Milano"), context, {"items": []},
+    )
+    assert per_ufficio["act_context"]["fascicolo_id"] == "fas-milano"
+    assert per_ufficio["prefill"]["payload"]["subject"] == "Procedimento di Milano"
+    assert any("id_fascicolo=fas-milano" in azione.get("href", "") for azione in per_ufficio["lex_actions"])
+    per_codice = run_template_act_workflow(
+        _request(base + "/2026 ufficio giudiziario 0151460099"), context, {"items": []},
+    )
+    assert per_codice["act_context"]["fascicolo_id"] == "fas-milano"
+    ambiguo = run_template_act_workflow(_request(base + "/2026"), context, {"items": []})
+    assert {voce["id"] for voce in ambiguo["act_context"]["case_options"]} == {"fas-rossi", "fas-milano"}
+    assert all("Tribunale" in voce["label"] for voce in ambiguo["act_context"]["case_options"])
+    scelte = next(blocco["items"] for blocco in ambiguo["message_blocks"]
+                  if blocco.get("title") == "Scegli il fascicolo")
+    scelta_milano = next(voce for voce in scelte if "Tribunale di Milano" in voce["label"])
+    scelto = run_template_act_workflow(_request(scelta_milano["prompt"]), context, {"items": []})
+    assert scelto["act_context"]["fascicolo_id"] == "fas-milano"
+    assert scelto["prefill"]["payload"]["subject"] == "Procedimento di Milano"
+    errato = run_template_act_workflow(
+        _request(base + "/2026 del Tribunale di Torino"), context, {"items": []},
+    )
+    assert not errato["prefill"]
+    assert not errato["act_context"]["fascicolo_id"]
+    assert "Controlla il numero, l’anno e l’ufficio giudiziario" in errato["answer"]
+
+
+def test_procura_societaria_usa_sede_identificativi_e_firmatario_anagrafici():
+    context = _base_context()
+    cliente = context["clienti"][0]
+    cliente.update(
+        tipo="PERSONA_GIURIDICA", nome_completo="Officine Aurora", ragione_sociale="Officine Aurora",
+        codice_fiscale="01234567895", partita_iva="01234567897",
+        rappresentante_legale="Anna Verdi", cf_rappresentante="VRDNNA80A01H501A",
+        indirizzo_sede_legale={"via": "Via Sede", "civico": "21", "comune": "Roma"},
+        indirizzo_domicilio={"via": "Via Recapito", "civico": "9"},
+    )
+    richiesta = _request("Genera una procura alle liti per Officine Aurora")
+    risposta = run_template_act_workflow(richiesta, context, {"items": []})
+    assert "La sottoscritta Officine Aurora" in risposta["answer"]
+    assert "C.F. 01234567895, P.IVA 01234567897" in risposta["answer"]
+    assert "con sede legale in Via Sede 21, Roma" in risposta["answer"]
+    assert "legale rappresentante Anna Verdi (C.F. VRDNNA80A01H501A)" in risposta["answer"]
+    assert "Firma: ______________________________ (Anna Verdi)" in risposta["answer"]
+    assert "Via Recapito" not in risposta["answer"]
+
+    cliente["rappresentante_legale"] = ""
+    risposta = run_template_act_workflow(richiesta, context, {"items": []})
+    assert "Nome del legale rappresentante" in risposta["missing_fields"]
+    assert "_client_representative" in risposta["validation"]["errors"]
+    azioni = {azione["id"]: azione for azione in risposta["lex_actions"]}
+    assert azioni["complete_company_representative"]["href"] == "/clienti/cli-rossi/modifica"
+    cliente["rappresentante_legale"] = "Giulia Bianchi"
+    anteprima = run_template_act_workflow(_request(azioni["refresh_draft_from_client"]["prompt"]), context, {"items": []})
+    assert "legale rappresentante Giulia Bianchi" in anteprima["answer"]

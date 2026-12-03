@@ -127,7 +127,12 @@ def genera_parcella_da_timesheet(
     entry_ids: Iterable[str] | None = None,
     data_scadenza: str | None = None,
 ) -> dict[str, Any]:
-    selection = select_billable_timesheet_entries(timesheet.tutte(), entry_ids=entry_ids)
+    ids = _normalize_entry_ids(entry_ids)
+    selection = select_billable_timesheet_entries(timesheet.tutte(), entry_ids=ids)
+    if ids and {voce.id for voce in selection.entries} != ids:
+        from pct.timesheet_sql_writer import TimesheetConflict
+
+        raise TimesheetConflict("Le voci selezionate sono cambiate. Aggiorna il Timesheet prima di riprovare.")
     if not selection.ready:
         raise ValueError(selection.issues[0] if selection.issues else "Nessuna voce timesheet pronta per la parcella.")
 
@@ -142,7 +147,7 @@ def genera_parcella_da_timesheet(
         + (f" ({periodo})" if periodo else "")
         + "."
     )
-    parcella = fatturazione.crea(
+    impostazioni = dict(
         id_cliente=selection.id_cliente,
         id_fascicolo=selection.id_fascicolo or None,
         creato_da=creato_da,
@@ -150,10 +155,27 @@ def genera_parcella_da_timesheet(
         data_scadenza=data_scadenza or "",
         note=note,
         origine="timesheet",
+        dati_personalizzati={"timesheet_entry_ids": [entry.id for entry in selection.entries]},
     )
 
-    for entry in selection.entries:
-        timesheet.cambia_stato(entry.id, StatoTimesheet.FATTURATO)
+    def aggiorna_voci():
+        for entry in selection.entries:
+            timesheet.cambia_stato(entry.id, StatoTimesheet.FATTURATO)
+
+    archivio = getattr(timesheet, "_studio_db", None)
+    archivio_parcelle = getattr(fatturazione, "_studio_db", None)
+    if archivio is None and archivio_parcelle is None:
+        parcella = fatturazione.crea(**impostazioni)
+        aggiorna_voci()
+    elif archivio is not archivio_parcelle:
+        raise ValueError("Timesheet e parcelle devono usare lo stesso archivio SQL per generare il documento.")
+    else:
+        with timesheet.transazione_condivisa() as associa_connessione:
+            def registra_voci(connessione):
+                associa_connessione(archivio, connessione)
+                aggiorna_voci()
+
+            parcella = fatturazione.crea(**impostazioni, prima_del_commit=registra_voci)
 
     return {
         "parcella": parcella,

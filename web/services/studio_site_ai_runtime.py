@@ -188,15 +188,38 @@ def generate_ai_article_job(form_payload: dict[str, Any]) -> dict[str, Any]:
     return job
 
 
-def create_article_draft_from_job(job_id: int) -> dict[str, Any]:
-    site = get_site_for_current_tenant()
+def create_article_draft_from_job(job_id: int, *, expected_job: dict[str, Any] | None = None) -> dict[str, Any]:
+    from pathlib import Path
+    from pct.sync import FileLock
+    from web.services.registro_letture_runtime import percorso_registro
+    from web.services.studio_site_runtime import find_site_for_current_tenant
+
+    site = get_site_for_current_tenant() if expected_job is None else find_site_for_current_tenant()
+    if not site:
+        raise ValueError("Sito Studio non disponibile.")
+    site_id = int(site["id"])
     repo = studio_site_repository()
-    job = repo.get_ai_article_job(int(site["id"]), int(job_id))
-    if job is None:
-        raise ValueError("Lavoro AI non trovato.")
+    lock = Path(percorso_registro()).resolve().parent / "redazione_sito" / f"{site_id}-{job_id}"
+    with FileLock(str(lock)):
+        job = repo.get_ai_article_job(site_id, int(job_id))
+        if job is None:
+            raise ValueError("Lavorazione redazionale non trovata.")
+        if expected_job is not None and job != expected_job:
+            raise ValueError("La lavorazione è cambiata. Riapri la proposta.")
+        articolo_id = int(job.get("article_id") or 0)
+        if articolo_id:
+            articolo = repo.get_article(site_id, articolo_id)
+            if articolo is None:
+                raise ValueError("L’articolo collegato alla lavorazione non è più disponibile.")
+            return articolo
+        return _create_article_draft_from_job(site, repo, job)
+
+
+def _create_article_draft_from_job(site, repo, job) -> dict[str, Any]:
     result = job.get("result_json") or {}
-    article = repo.save_article(
+    article = repo.save_article_for_job(
         int(site["id"]),
+        job,
         {
             "title": result.get("title"),
             "slug": result.get("slug"),
@@ -211,11 +234,6 @@ def create_article_draft_from_job(job_id: int) -> dict[str, Any]:
             "seo_title": result.get("seo_title"),
             "seo_description": result.get("seo_description"),
         },
-    )
-    repo.update_ai_article_job(
-        int(site["id"]),
-        int(job_id),
-        {"status": "draft_created", "article_id": int(article["id"]), "result_json": result},
     )
     audit_studio_site_action(
         "sito_studio.redazione_ai_crea_bozza",

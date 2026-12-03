@@ -309,7 +309,9 @@ export type ScadenziarioQuery = {
   operative?: boolean
   guidaPratica?: string
   fascicoloId?: string
+  clienteId?: string
   focusId?: string
+  proposalId?: string
   compact?: boolean
   includeCalculator?: boolean
 }
@@ -857,7 +859,9 @@ function queryParams(query: ScadenziarioQuery): string {
   if (query.operative) params.set('operative', '1')
   if (query.guidaPratica) params.set('guida_pratica', query.guidaPratica)
   if (query.fascicoloId) params.set('id_fascicolo', query.fascicoloId)
+  if (query.clienteId) params.set('id_cliente', query.clienteId)
   if (query.focusId) params.set('focus_id', query.focusId)
+  if (query.proposalId) params.set('proposta_id', query.proposalId)
   if (query.compact) params.set('compatto', '1')
   if (query.includeCalculator === false) params.set('calcolatore', '0')
   return params.toString()

@@ -22,6 +22,7 @@ import {
 } from 'lucide-react'
 import type { Tone } from '../data'
 import { romeInstant, romeTimeRange } from '../agendaTime'
+import { bozzeAgendaLex } from '../agendaLex'
 import { useOperationalRefresh } from '../hooks/useOperationalRefresh'
 import { mergeRegistryRefresh } from '../features/anagrafiche/mergeRegistryRefresh'
 import { redirectAfterSuccess, submitFormJson } from '../formSubmit'
@@ -205,6 +206,14 @@ const appointmentTypes: AppointmentTypeMeta[] = [
   },
 ]
 
+const statiAppuntamento: Record<string, string> = {
+  PROGRAMMATO: 'Programmato',
+  CONFERMATO: 'Confermato',
+  COMPLETATO: 'Completato',
+  ANNULLATO: 'Annullato',
+  RINVIATO: 'Rinviato',
+}
+
 const officeKinds = [
   'Tribunale',
   'Procura',
@@ -220,17 +229,17 @@ const officeKinds = [
   'CPT',
 ]
 
-function initialForm(): AppointmentForm {
+function initialForm(bozza: ReturnType<typeof bozzeAgendaLex.leggi> = null): AppointmentForm {
   const params = new URLSearchParams(window.location.search)
-  const oraParam = params.get('ora') ?? '09:00'
-  const requestedType = String(params.get('tipo') || '').toUpperCase()
+  const oraParam = bozza?.ora ?? params.get('ora') ?? '09:00'
+  const requestedType = String(bozza?.tipo ?? params.get('tipo') ?? '').toUpperCase()
   const typeMeta = appointmentTypes.find((item) => item.value === requestedType) ?? appointmentTypes[0]
   return {
-    titolo: params.get('titolo') ?? '',
+    titolo: bozza?.titolo ?? params.get('titolo') ?? '',
     tipo: typeMeta.value,
-    data: params.get('data') ?? '',
+    data: bozza?.data ?? params.get('data') ?? '',
     ora: /^\d{2}:\d{2}$/.test(oraParam) ? oraParam : '09:00',
-    durata: typeMeta.duration,
+    durata: bozza?.durata ?? typeMeta.duration,
     reminder: typeMeta.reminder,
     luogo: '',
     cliente: '',
@@ -445,7 +454,26 @@ function Field({
 
 export function NuovoAppuntamentoPage() {
   const editId = editAppointmentId()
-  const [form, setForm] = useState<AppointmentForm>(() => initialForm())
+  const idBozzaLex = editId ? '' : new URLSearchParams(window.location.search).get('bozza_lex') || ''
+  const [propostaSpostamento] = useState(() => {
+    const params = new URLSearchParams(window.location.search)
+    const data = params.get('lex_data') || ''
+    const ora = params.get('lex_ora') || ''
+    const versione = params.get('lex_versione') || ''
+    return editId && /^\d{4}-\d{2}-\d{2}$/.test(data) && /^\d{2}:\d{2}$/.test(ora) && /^[a-f0-9]{64}$/.test(versione)
+      ? { data, ora, versione } : null
+  })
+  const [propostaStato] = useState(() => {
+    const params = new URLSearchParams(window.location.search)
+    const stato = params.get('lex_stato') || ''
+    const versione = params.get('lex_versione') || ''
+    return editId && Object.hasOwn(statiAppuntamento, stato) && /^[a-f0-9]{64}$/.test(versione)
+      ? { stato, versione } : null
+  })
+  const [statoRegistrato, setStatoRegistrato] = useState('')
+  const [statoProposta, setStatoProposta] = useState<'applicata' | 'superata' | ''>('')
+  const [bozzaLex] = useState(() => bozzeAgendaLex.leggi(idBozzaLex))
+  const [form, setForm] = useState<AppointmentForm>(() => initialForm(bozzaLex))
   const [clientMatches, setClientMatches] = useState<ClientSuggestion[]>([])
   const [clientDropdownOpen, setClientDropdownOpen] = useState(false)
   const [clientLoading, setClientLoading] = useState(false)
@@ -567,10 +595,20 @@ export function NuovoAppuntamentoPage() {
       }
       const incoming = formFromAgendaRecord(record, initialForm())
       const merged = mergeRegistryRefresh(currentForm.current, persistedForm.current ?? initialForm(), incoming)
+      let valori = merged.values
+      if (!persistedForm.current && propostaSpostamento) {
+        if (record.expected_version === propostaSpostamento.versione) {
+          valori = { ...valori, data: propostaSpostamento.data, ora: propostaSpostamento.ora }
+          setStatoProposta('applicata')
+        } else {
+          setStatoProposta('superata')
+        }
+      }
       persistedForm.current = incoming
-      currentForm.current = merged.values
-      setForm(merged.values)
+      currentForm.current = valori
+      setForm(valori)
       setExpectedVersion(String(record.expected_version))
+      setStatoRegistrato(asText(record.stato))
       setConcurrentFields((previous) => [...new Set([...previous, ...merged.conflicts])]
         .filter((key) => merged.values[key as keyof AppointmentForm] !== incoming[key as keyof AppointmentForm]))
       setRecordError('')
@@ -579,7 +617,7 @@ export function NuovoAppuntamentoPage() {
       setRecordError(error instanceof Error ? error.message : 'Caricamento non riuscito. La bozza è conservata.')
       throw error
     } finally { if (sequence === requestSequence.current) setRecordLoading(false) }
-  }, [editId])
+  }, [editId, propostaSpostamento])
   useEffect(() => {
     if (!editId) return
     void refreshAppointment().catch(() => undefined)
@@ -766,6 +804,25 @@ export function NuovoAppuntamentoPage() {
     update('titolo', suggestedTitle)
   }
 
+  const salvaStatoProposto = async () => {
+    if (!propostaStato || expectedVersion !== propostaStato.versione || savingRef.current || recordError) return
+    savingRef.current = true
+    requestSequence.current += 1
+    setSubmitState({ saving: true, tone: 'neutral', message: 'Salvataggio in corso...' })
+    const body = new FormData()
+    body.set('stato', propostaStato.stato)
+    body.set('expected_version', propostaStato.versione)
+    try {
+      const result = await submitFormJson(`/agenda/${encodeURIComponent(editId)}/stato`, body)
+      setSubmitState({ saving: false, tone: 'success', message: result.message || 'Stato aggiornato.' })
+      redirectAfterSuccess(result, cancelHref)
+    } catch (error) {
+      setSubmitState({ saving: false, tone: 'danger', message: error instanceof Error ? error.message : 'Stato non aggiornato.' })
+      savingRef.current = false
+      await refreshAppointment().catch(() => undefined)
+    } finally { savingRef.current = false }
+  }
+
   const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
     if (savingRef.current) return
@@ -780,6 +837,7 @@ export function NuovoAppuntamentoPage() {
     const submittedForm = { ...currentForm.current }
     try {
       const result = await submitFormJson(formAction, new FormData(event.currentTarget))
+      if (idBozzaLex) bozzeAgendaLex.rimuovi(idBozzaLex)
       setSubmitState({ saving: false, tone: 'success', message: result.message || 'Appuntamento salvato.' })
       const embedded = new URLSearchParams(window.location.search).get('embed') === 'source' && window.parent !== window
       if (embedded && isEditMode) {
@@ -823,6 +881,24 @@ export function NuovoAppuntamentoPage() {
         </div>
       </section>
 
+      {idBozzaLex && !bozzaLex ? (
+        <p className="iu-appt-validation" role="status">La bozza di Lex è scaduta o non è disponibile in questa sessione. Puoi compilare il modulo qui.</p>
+      ) : null}
+      {statoProposta ? (
+        <p className="iu-appt-validation" role="status">{statoProposta === 'applicata'
+          ? 'Data e orario proposti da Lex. Verifica la disponibilità e salva l’appuntamento.'
+          : 'L’appuntamento è cambiato dopo la proposta. Riapri la richiesta da Lex per aggiornarla.'}</p>
+      ) : null}
+      {propostaStato && !recordLoading && !recordError ? (
+        <section className="iu-appt-card" aria-label="Stato proposto da Lex">
+          {expectedVersion === propostaStato.versione ? (
+            <>
+              <p>Stato registrato {statiAppuntamento[statoRegistrato] || statoRegistrato}. Stato proposto {statiAppuntamento[propostaStato.stato]}.</p>
+              <button type="button" className="iu-appt-outline" disabled={submitState.saving} onClick={() => void salvaStatoProposto()}>Conferma nuovo stato</button>
+            </>
+          ) : <p role="status">L’appuntamento è cambiato dopo la proposta. Riapri la richiesta da Lex per aggiornarla.</p>}
+        </section>
+      ) : null}
       <div className="iu-appt-layout">
         <form className="iu-appt-form" onSubmit={handleSubmit}>
           {isEditMode ? <input type="hidden" name="expected_version" value={expectedVersion} /> : null}

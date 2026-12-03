@@ -214,3 +214,44 @@ def test_pdf_note_richiede_i_dati_mancanti_e_usa_la_data_italiana(environment, m
     assert completo.json['nome'].startswith('note_22-12-2026 - finale ')
     assert completo.json['nome'].endswith('.pdf')
     assert len(chiamate) == 1 and len(repo().get(matter).documenti) == 2
+
+
+def test_lex_crea_e_riapre_lo_stesso_docx_del_verbale(environment, monkeypatch, tmp_path):
+    from lex.http_verbale_udienza import verbale_udienza_http_payload
+    from web import helpers
+    from web.services import registro_letture_runtime
+
+    client, repo, matter, permissions, _ = environment
+    permissions.update({"agenda.leggi", "agenda.scrivi"})
+    scheda = SimpleNamespace(id=str(uuid4()), id_fascicolo=matter, id_appuntamento="",
+                             verbale_preparazione="Prima riga <sintetica>.\n\nSeconda riga.")
+    manager = SimpleNamespace(write_protocol={"persistentCommands": True}, carica=lambda sid: scheda if sid == scheda.id else None)
+    monkeypatch.setattr(helpers, "get_wizard_pro", lambda: manager)
+    monkeypatch.setattr(helpers, "get_fascicoli", repo)
+    monkeypatch.setattr(registro_letture_runtime, "percorso_registro", lambda: tmp_path / "letture.json")
+
+    def lex(domanda):
+        with client.application.test_request_context():
+            client.application.preprocess_request()
+            g.utente_corrente.id = "operatore"
+            return verbale_udienza_http_payload(domanda)
+
+    richiesta = f"Crea verbale preparazione udienza ID {scheda.id} del fascicolo ID {matter}"
+    proposta = lex(richiesta)
+    conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
+    assert not repo().get(matter).documenti
+    scheda.verbale_preparazione = "Testo aggiornato <sintetico>.\n\nSeconda riga."
+    assert "bozza del verbale o il fascicolo è cambiato" in str(lex(conferma))
+    assert not repo().get(matter).documenti
+    proposta = lex(richiesta)
+    conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
+    assert "Bozza del verbale creata" in str(lex(conferma))
+    doc, = repo().get(matter).documenti
+    assert "preparazione-verbale:" + scheda.id in doc.tags
+    archivio = repo()
+    archivio.get(matter)
+    word = Document(BytesIO(archivio.percorso_documento(matter, doc.id).read_bytes()))
+    assert "Testo aggiornato <sintetico>." in [p.text for p in word.paragraphs]
+    assert f"/documenti/{doc.id}/editor" in str(lex(f"Mostra verbale preparazione udienza ID {scheda.id}"))
+    assert "già disponibile" in str(lex(richiesta))
+    assert len(repo().get(matter).documenti) == 1

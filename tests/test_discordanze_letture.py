@@ -203,3 +203,47 @@ def test_coassistiti_nello_stesso_originale_non_sono_nomi_alternativi(tmp_path, 
     fatti[0].sha256 = "b" * 64
     runtime.verifica_discordanze_fascicolo(caso)
     assert repo.aperte("studio-a")["totale"] == 1
+
+
+def test_lex_presa_visione_limitata_alle_verifiche_visibili(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+    from flask import Flask, g, session
+
+    from lex import http_discordanze_studio
+    from pct.controllo_studio.letture import LettureControllo
+    from web.services import controllo_studio_letture, discordanze_letture_runtime, registro_letture_runtime
+
+    registro = RegistroLetture(tmp_path / "registro.db")
+    repo = RegistroDiscordanze(registro)
+    letture = LettureControllo(registro, "studio-a")
+    for fid, titolo in (("visibile", "Discordanza visibile"), ("riservato", "Discordanza riservata")):
+        repo.riconcilia("studio-a", fid, "confronto", [{
+            "chiave": "cliente", "titolo": titolo, "valoreAnagrafica": "Valore anagrafico", "valoriAtto": ["Valore letto"],
+        }])
+    monkeypatch.setattr(discordanze_letture_runtime, "repository", lambda: (repo, "studio-a"))
+    monkeypatch.setattr(controllo_studio_letture, "repository", lambda: letture)
+    monkeypatch.setattr(registro_letture_runtime, "utente_corrente_id", lambda: "utente-a")
+    monkeypatch.setattr(registro_letture_runtime, "percorso_registro", lambda: str(tmp_path / "letture.json"))
+    monkeypatch.setattr(http_discordanze_studio, "fascicolo_accessibile", lambda fid: fid == "visibile")
+    app = Flask(__name__)
+    app.secret_key = "solo test"
+    with app.test_request_context():
+        session["tenant_slug"] = "studio-a"
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
+        leggi = http_discordanze_studio.discordanze_studio_http_payload
+        scheda, azioni = leggi("Mostra le discordanze dello studio")["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == "Discordanza visibile"
+        assert not letture.viste("utente-a")
+        conferma = next(azione["prompt"] for azione in azioni["items"] if azione.get("requires_confirmation"))
+        repo.riconcilia("studio-a", "visibile", "confronto", [{
+            "chiave": "cliente", "titolo": "Discordanza aggiornata", "valoriAtto": ["Valore aggiornato"],
+        }])
+        assert "La verifica è cambiata" in leggi(conferma)["answer"]
+        assert not letture.viste("utente-a")
+        scheda, azioni = leggi("Mostra le discordanze dello studio")["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == "Discordanza aggiornata"
+        conferma = next(azione["prompt"] for azione in azioni["items"] if azione.get("requires_confirmation"))
+        assert "salvata per 1" in leggi(conferma)["answer"]
+        assert set(letture.viste("utente-a")) == {("visibile", "confronto", "cliente")}
+        assert not letture.viste("utente-b")
+        assert "non è più valida" in leggi(conferma)["answer"]

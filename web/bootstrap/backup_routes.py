@@ -11,7 +11,7 @@ from flask import Flask, flash, g, jsonify, redirect, request, send_file, url_fo
 
 from pct.backup import StatoBackup, TipoBackup, backup_operations_disabled
 from web.services.permessi_route import permesso_negato
-from web.services.react_backup_bridge import cartella_ripristini
+from web.services.react_backup_bridge import cartella_ripristini, elimina_backup_registrato
 from web.blueprints.react_shell import render_react_shell_response
 
 # Le copie contengono tutti i dati dello studio (anagrafiche, fascicoli, documenti):
@@ -100,11 +100,11 @@ def register_backup_routes(
         negato = _negato("backup.esegui")
         if negato is not None:
             return negato
-        gb = get_backup()
         try:
-            gb.elimina(id_bk)
-            _audit("backup.elimina", id_bk)
-            flash("Backup eliminato.", "success")
+            esito = elimina_backup_registrato(get_backup=get_backup, backup_id=id_bk)
+            if esito["ok"]:
+                _audit("backup.elimina", id_bk)
+            flash(esito["message"], "success" if esito["ok"] else "danger")
         except Exception as e:
             flash(str(e), "danger")
         return redirect(url_for("lista_backup"))

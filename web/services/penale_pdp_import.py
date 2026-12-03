@@ -8,13 +8,16 @@ si contano e si ignorano. Le udienze future entrano in agenda.
 
 from __future__ import annotations
 
+import hashlib
 from datetime import datetime
 from typing import Any
 from zoneinfo import ZoneInfo
 
 from flask import current_app
 
+from pct.deposito_documenti import ClassificazioneDepositoAggiornata, revisione_deposito
 from pct.penale_pdp import catalogo, stati
+from pct.penale_pdp.sede import sede_pdp
 from pct.penale_pdp.export_pdp import leggi_export
 from web.services import penale_pdp_contesto as contesto
 from web.services.penale_pdp_depositi import dopo_cambio_stato
@@ -22,15 +25,38 @@ from web.services.penale_pdp_depositi import dopo_cambio_stato
 ROMA = ZoneInfo("Europe/Rome")
 
 
-def _chiavi_fascicolo(fascicolo: Any, registri: list[dict[str, Any]]) -> set[tuple[str, str]]:
-    chiavi = {(str(r["register_number"]).lstrip("0"), str(r["register_year"])) for r in registri}
+def _registri_associazione(fascicolo: Any, registri: list[dict[str, Any]]) -> dict[tuple[str, str], list[tuple[str, str]]]:
+    attesi: dict[tuple[str, str], list[tuple[str, str]]] = {}
+    for r in registri:
+        chiave = (str(r["register_number"]).lstrip("0"), str(r["register_year"]))
+        attesi.setdefault(chiave, []).append((r["office_code"], r["office_name"]))
     if fascicolo.numero_rg and fascicolo.anno_rg:
-        chiavi.add((str(fascicolo.numero_rg).lstrip("0"), str(fascicolo.anno_rg)))
-    return chiavi
+        chiave = (str(fascicolo.numero_rg).lstrip("0"), str(fascicolo.anno_rg))
+        attesi.setdefault(chiave, [(contesto.ufficio_da_nome(fascicolo.tribunale), fascicolo.tribunale)])
+    return attesi
 
 
-def _della_pratica(riga: dict[str, Any], chiavi: set[tuple[str, str]]) -> bool:
-    return any((p["numero"].lstrip("0"), p["anno"]) in chiavi for p in riga.get("protocolli") or [])
+def _uffici_registro(riga: dict[str, Any], attesi: dict[tuple[str, str], list[tuple[str, str]]]) -> list[str]:
+    return [nome for p in (riga.get("protocolli") or [])
+            for codice, nome in attesi.get((p["numero"].lstrip("0"), p["anno"]), [])
+            if not p["ufficio"] or not codice or p["ufficio"] == codice]
+
+
+def _ufficio_compatibile(ufficio: str, nomi: list[str], uffici: list[dict[str, Any]]) -> bool:
+    if not ufficio:
+        return False
+    if ufficio.strip().casefold() in {nome.strip().casefold() for nome in nomi if nome}:
+        return True
+    circondario = sede_pdp(ufficio, uffici)["circondario"]
+    attesi = {sede_pdp(nome, uffici)["circondario"] for nome in nomi if nome} - {""}
+    return bool(circondario and circondario in attesi)
+
+
+def revisione_contesto_export(fid: str, fascicolo: Any, caso: dict[str, Any]) -> str:
+    return revisione_deposito(fid, {
+        "caso": [caso["id"], caso["office_name"], caso["register_number"], caso["register_year"]],
+        "fascicolo": [fascicolo.tribunale, fascicolo.numero_rg, fascicolo.anno_rg],
+    })
 
 
 def _udienza_in_agenda(fascicolo: Any, udienza: dict[str, Any]) -> str:
@@ -64,20 +90,59 @@ def _udienza_in_agenda(fascicolo: Any, udienza: dict[str, Any]) -> str:
     return str(getattr(appuntamento, "id", "") or "")
 
 
-def importa(fid: str, contenuto: bytes, *, anteprima: bool = True) -> dict[str, Any]:
+def importa(fid: str, contenuto: bytes, *, anteprima: bool = True, contesto_atteso: str | None = None,
+            revisione_attesa: str | None = None, tipo_atteso: str = "", storico_confermato: bool = False) -> dict[str, Any]:
     fascicolo = contesto.fascicolo_penale(fid)
-    caso = contesto.caso(fid)
+    guidato = contesto_atteso is not None
+    caso = contesto.caso(fid, crea=not guidato)
+    if caso is None:
+        raise LookupError("Procedimento PDP non presente.")
+    revisione_contesto = revisione_contesto_export(fid, fascicolo, caso)
+    if guidato and revisione_contesto != contesto_atteso:
+        raise ClassificazioneDepositoAggiornata("Il procedimento PDP è cambiato. Riapri la proposta.")
     arch = contesto.archivio()
     letto = leggi_export(contenuto)
     tipo, righe = letto["tipo"], letto["righe"]
-    chiavi = _chiavi_fascicolo(fascicolo, arch.registri(caso["id"]))
-    if tipo == "udienze":
-        pertinenti, ignorate = righe, 0  # lo storico udienze si esporta dal singolo procedimento
-    else:
-        pertinenti = [r for r in righe if _della_pratica(r, chiavi)]
-        ignorate = len(righe) - len(pertinenti)
-    esito: dict[str, Any] = {"tipo": tipo, "totale": len(righe), "pertinenti": len(pertinenti), "ignorate": ignorate,
+    if tipo_atteso and tipo != tipo_atteso:
+        raise ValueError("Il file caricato contiene un tipo di export diverso da quello richiesto.")
+    registri = arch.registri(caso["id"])
+    depositi = arch.depositi(caso["id"]) if guidato else []
+    attesi = _registri_associazione(fascicolo, registri)
+    nomi_uffici = [fascicolo.tribunale, caso["office_name"], *(r["office_name"] for r in registri)]
+    from pct.uffici_giudiziari import get_gestore
+
+    uffici = get_gestore().carica()
+    invii_noti = {d["sending_id"] for d in depositi if d["sending_id"]}
+    pertinenti = []
+    per_ufficio = 0
+    senza_ufficio = 0
+    for riga in righe:
+        sedi_registro = _uffici_registro(riga, attesi)
+        if tipo != "udienze" and not sedi_registro:
+            continue
+        if riga.get("ufficio"):
+            if not _ufficio_compatibile(riga["ufficio"], sedi_registro or nomi_uffici, uffici):
+                per_ufficio += 1
+                continue
+        elif guidato and tipo != "udienze" and riga.get("identificativo") not in invii_noti:
+            senza_ufficio += 1
+            continue
+        pertinenti.append(riga)
+    esito: dict[str, Any] = {"tipo": tipo, "totale": len(righe), "pertinenti": len(pertinenti), "ignorate": len(righe) - len(pertinenti),
+                             "ufficioDiscordante": per_ufficio, "ufficioNonVerificato": senza_ufficio,
+                             "confermaStorico": guidato and tipo == "udienze" and any(not r.get("ufficio") for r in pertinenti),
                              "anteprima": pertinenti[:20], "importati": 0, "aggiornati": 0, "inAgenda": 0}
+    if guidato:
+        revisione = revisione_deposito(fid, {
+            "contesto": revisione_contesto, "file": hashlib.sha256(contenuto).hexdigest(),
+            "registri": registri, "depositi": depositi, "udienze": arch.udienze(caso["id"]) if tipo == "udienze" else [],
+            "righe": pertinenti,
+        })
+        if not anteprima and revisione_attesa != revisione:
+            raise ClassificazioneDepositoAggiornata("Il file o il procedimento è cambiato. Ricalcola l’anteprima.")
+        if not anteprima and esito["confermaStorico"] and not storico_confermato:
+            raise ValueError("Conferma che lo storico udienze appartiene al procedimento.")
+        esito["revisione"] = revisione
     if anteprima or not pertinenti:
         return esito
     if tipo == "procedimenti":

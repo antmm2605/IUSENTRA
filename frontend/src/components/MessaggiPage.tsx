@@ -337,12 +337,18 @@ function initialCompose(data: NuovoMessaggioData): ComposeState {
   const channel = data.query.channel || 'EMAIL'
   const client = data.clientOptions.find((item) => item.id === data.query.idCliente)
   const destination = channel === 'EMAIL' ? text(client?.email) : text(client?.phone)
+  const hash = window.location.hash
+  const bozza = hash.startsWith('#lex-bozza?') ? new URLSearchParams(hash.slice('#lex-bozza?'.length)) : null
+  const testoLex = bozza?.get('testo') || ''
+  const bozzaValida = (channel === 'SMS' || channel === 'WHATSAPP') && client && destination
+    && bozza?.get('canale') === channel && bozza.get('id_cliente') === client.id
+    && bozza.get('telefono') === destination && testoLex.length <= 3000
   return {
     canale: channel,
     id_cliente: data.query.idCliente,
     destinatario: destination,
     oggetto: '',
-    testo: '',
+    testo: bozzaValida ? testoLex : '',
   }
 }
 

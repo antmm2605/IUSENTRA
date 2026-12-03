@@ -9,7 +9,9 @@ from flask import Flask, abort, flash, jsonify, redirect, request, url_for
 
 from pct.soggetti import RuoloSoggetto, TipoSoggetto, SoggettoConcurrentUpdate, soggetto_coincide_con_cliente
 from web.blueprints.react_shell import render_react_shell_response
-from web.services.permessi_route import permesso_negato
+from web.services.clienti_visibilita import cliente_visibile
+from web.services.permessi_route import permesso_fascicolo_negato, permesso_negato
+from web.services.soggetti_anagrafica import crea_soggetto_da_campi
 from web.services.territorio_forms import address_fields_from_form
 
 
@@ -92,40 +94,7 @@ def register_soggetti_routes(
             rejected = _reject_soggetto_cliente_if_needed(clienti)
             if rejected is not None:
                 return rejected
-            from pct.clienti import Indirizzo, Recapiti
-
-            indirizzo = Indirizzo(**address_fields_from_form(request.form))
-            recapiti = Recapiti(
-                telefono=request.form.get("telefono", ""),
-                cellulare=request.form.get("cellulare", ""),
-                email=request.form.get("email", ""),
-                pec=request.form.get("pec", ""),
-                fax=request.form.get("fax", ""),
-                sito_web=request.form.get("sito_web", ""),
-            )
-            tag = [item.strip() for item in request.form.get("tag", "").split(",") if item.strip()]
-            soggetto = soggetti.crea(
-                tipo=tipo,
-                nome=request.form.get("nome", ""),
-                cognome=request.form.get("cognome", ""),
-                codice_fiscale=request.form.get("codice_fiscale", ""),
-                data_nascita=request.form.get("data_nascita", ""),
-                luogo_nascita=request.form.get("luogo_nascita", ""),
-                provincia_nascita=request.form.get("provincia_nascita", ""),
-                sesso=request.form.get("sesso", ""),
-                ragione_sociale=request.form.get("ragione_sociale", ""),
-                partita_iva=request.form.get("partita_iva", ""),
-                forma_giuridica=request.form.get("forma_giuridica", ""),
-                rappresentante_legale=request.form.get("rappresentante_legale", ""),
-                qualifica=request.form.get("qualifica", ""),
-                ordine=request.form.get("ordine", ""),
-                numero_iscrizione=request.form.get("numero_iscrizione", ""),
-                indirizzo=indirizzo,
-                recapiti=recapiti,
-                id_cliente="",
-                note=request.form.get("note", ""),
-                tag=tag,
-            )
+            soggetto = crea_soggetto_da_campi(soggetti, tipo, request.form)
             audit("soggetti.crea", "soggetto", soggetto.id, dettagli=soggetto.nome_completo)
             message = f"Soggetto '{soggetto.nome_completo}' creato."
             target = url_for("dettaglio_soggetto", id_soggetto=soggetto.id)
@@ -283,6 +252,12 @@ def register_soggetti_routes(
             if _richiede_json():
                 return jsonify({"ok": False, "message": "Fascicolo non trovato."}), 404
             abort(404)
+        if (negato := permesso_fascicolo_negato("fascicoli.scrivi", id_fasc)) is not None:
+            return negato
+        if fascicolo.id_cliente and not cliente_visibile(fascicolo.id_cliente):
+            if _richiede_json():
+                return jsonify({"ok": False, "message": "Fascicolo non trovato."}), 404
+            abort(404)
         id_soggetto = request.form.get("id_soggetto", "")
         ruolo_val = request.form.get("ruolo", "ALTRO")
         note = request.form.get("note", "")
@@ -298,7 +273,7 @@ def register_soggetti_routes(
         except ValueError:
             ruolo = RuoloSoggetto.ALTRO
         soggetto = get_soggetti().get(id_soggetto)
-        if not soggetto:
+        if not soggetto or (soggetto.id_cliente and not cliente_visibile(soggetto.id_cliente)):
             if _richiede_json():
                 return jsonify({"ok": False, "message": "Soggetto non trovato."}), 404
             flash("Soggetto non trovato.", "danger")
@@ -315,11 +290,14 @@ def register_soggetti_routes(
     def rimuovi_parte_fascicolo(id_fasc, id_parte):
         from web.services.deposito_participant_correction import party_link_revision
 
-        if not get_fascicoli().get(id_fasc):
+        fascicolo = get_fascicoli().get(id_fasc)
+        if not fascicolo or (fascicolo.id_cliente and not cliente_visibile(fascicolo.id_cliente)):
             abort(404)
+        if (negato := permesso_fascicolo_negato("fascicoli.scrivi", id_fasc)) is not None:
+            return negato
         manager = get_soggetti()
         linked = next(((parte, soggetto) for parte, soggetto in manager.parti_fascicolo(id_fasc)
-                       if str(parte.id) == id_parte), None)
+                       if str(parte.id) == id_parte and (not soggetto.id_cliente or cliente_visibile(soggetto.id_cliente))), None)
         if linked is None:
             if _richiede_json():
                 return jsonify({"ok": False, "message": "Collegamento non presente. Aggiorna i partecipanti."}), 409

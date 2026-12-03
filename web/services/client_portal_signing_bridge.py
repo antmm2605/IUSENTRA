@@ -1364,7 +1364,9 @@ def client_upload_identity_document(file: Any) -> dict[str, Any]:
         return _invalid_invite_payload()
 
 
-def studio_review_document(document_id: str, payload: dict[str, Any]) -> dict[str, Any]:
+def studio_review_document(
+    document_id: str, payload: dict[str, Any], *, atteso: tuple[str, str, str, str] | None = None,
+) -> dict[str, Any]:
     """Revisione studio di un documento del portale (identità o firmato manuale)."""
 
     from flask import g
@@ -1389,6 +1391,7 @@ def studio_review_document(document_id: str, payload: dict[str, Any]) -> dict[st
             reviewed_at=utc_now(),
             review_note=_text(payload.get("note")),
             actor_id=_actor_id(),
+            atteso=atteso,
         )
     except ClientPortalError as exc:
         return _validation_error(str(exc))

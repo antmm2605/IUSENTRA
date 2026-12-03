@@ -15,6 +15,7 @@ from __future__ import annotations
 
 
 import json
+from hashlib import sha256
 import shutil
 import sqlite3
 import time
@@ -2255,7 +2256,7 @@ class GestioneDatabase:
         problemi.sort(key=lambda p: ordine.get(p.severita, 9))
         return problemi
 
-    def ripara_integrita(self) -> Dict[str, Any]:
+    def ripara_integrita(self, *, anteprima: bool = False, impronta_attesa: str | None = None) -> Dict[str, Any]:
         """
         Ripara automaticamente anomalie referenziali risolvibili senza inventare dati.
 
@@ -2272,6 +2273,12 @@ class GestioneDatabase:
         ts_file = datetime.now().strftime("%Y%m%d_%H%M%S")
         ts_label = datetime.now().isoformat(timespec="seconds")
 
+        controlla_piano = anteprima or impronta_attesa is not None
+        impronte_sorgenti: Dict[str, str] = {}
+
+        def impronta(valore: Any) -> str:
+            return sha256(json.dumps(valore, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
+
         raw_by_key: Dict[str, Any] = {}
         records_by_key: Dict[str, List[dict]] = {}
         for chiave in ("clienti", "fascicoli", "appuntamenti", "scadenze", "messaggi"):
@@ -2279,6 +2286,8 @@ class GestioneDatabase:
             if err:
                 errori.append(f"{chiave}: {err}")
                 continue
+            if controlla_piano:
+                impronte_sorgenti[chiave] = impronta(raw)
             raw_by_key[chiave] = raw
             records_by_key[chiave] = self._records_from_raw(raw)
 
@@ -2307,9 +2316,9 @@ class GestioneDatabase:
             return _norm(record.get("nome_completo") or nome_cognome or record.get("ragione_sociale"))
 
         def _mark_touched(chiave: str) -> str:
-            if chiave not in backup_files:
-                backup_files[chiave] = self._backup_json_prima_riparazione(chiave, ts_file)
             touched.add(chiave)
+            if not controlla_piano and chiave not in backup_files:
+                backup_files[chiave] = self._backup_json_prima_riparazione(chiave, ts_file)
             return backup_files.get(chiave, "")
 
         def _repair_metadata(record: dict, details: str) -> None:
@@ -2540,6 +2549,24 @@ class GestioneDatabase:
                         old=old_fascicolo,
                         backup_file=backup,
                     )
+
+        if controlla_piano:
+            piano = [riparazione.to_dict() for riparazione in riparazioni]
+            impronta_piano = impronta([impronte_sorgenti, piano, errori])
+            if anteprima:
+                return {"ok": not errori, "impronta": impronta_piano, "riparazioni": piano,
+                        "n_riparazioni": len(piano), "errori": errori}
+            for chiave, attesa in impronte_sorgenti.items():
+                corrente, errore = self._leggi_json_grezzo(chiave)
+                if errore or impronta(corrente) != attesa:
+                    impronta_piano = ""
+                    break
+            if impronta_piano != impronta_attesa or errori:
+                return {"ok": False, "piano_cambiato": True}
+            for chiave in sorted(touched):
+                backup_files[chiave] = self._backup_json_prima_riparazione(chiave, ts_file)
+            for riparazione in riparazioni:
+                riparazione.backup_file = backup_files.get(riparazione.modulo, "")
 
         for chiave in sorted(touched):
             try:

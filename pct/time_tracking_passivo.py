@@ -245,16 +245,19 @@ class GestioneTrackingPassivo:
         return nuove
 
     # ------------------------------------------------------------------ coda
-    def bozze(self, *, utente_id: str = "", limit: int = 50) -> list[dict[str, Any]]:
+    def bozze(
+        self, *, utente_id: str = "", fascicolo_id: str = "", limit: int = 50, offset: int = 0,
+    ) -> list[dict[str, Any]]:
         if self._sql is not None:
-            return self._sql.bozze(utente_id=utente_id, limit=limit)
+            return self._sql.bozze(utente_id=utente_id, fascicolo_id=fascicolo_id, limit=limit, offset=offset)
         rows = [
             dict(p) for p in self._proposte.values()
             if p.get("stato") == StatoProposta.BOZZA
             and (not utente_id or p.get("utente_id") == utente_id)
+            and (not fascicolo_id or p.get("fascicolo_id") == fascicolo_id)
         ]
         rows.sort(key=lambda p: str(p.get("inizio") or ""), reverse=True)
-        return rows
+        return rows[max(0, offset):]
 
     def get(self, proposta_id: str) -> dict[str, Any] | None:
         if self._sql is not None:

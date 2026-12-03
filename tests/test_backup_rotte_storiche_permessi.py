@@ -69,3 +69,45 @@ def test_ripristino_ignora_voci_dello_zip_che_escono_dalla_cartella(tmp_path):
     esito = manager.ripristina(record.id, str(tmp_path / "ripristini" / "prova"))
     assert not (tmp_path / "ripristini" / "evaso.txt").exists()
     assert any("fuori dalla cartella" in e["errore"] for e in esito["errori"])
+
+
+def test_lex_filtra_e_verifica_backup_dal_registro(tmp_path):
+    import json
+
+    app, id_bk = _app(tmp_path)
+    app.config["IUSENTRA_DISABLE_BACKUP_JOBS"] = "0"
+
+    def chat(client, domanda):
+        stream = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]}, headers=JSON)
+        assert stream.status_code == 200
+        evento = next(riga for riga in stream.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+        return json.loads(evento[6:])["payload"]
+
+    with app.test_client() as client:
+        _login(client, "admin2", "Admin12345!")
+        assert "Nessuna copia" in chat(client, "Mostra i backup tipo incrementale")["answer"]
+        elenco = chat(client, "Mostra i backup tipo completo stato completato")
+        scheda = elenco["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "ID backup", "value": id_bk} in scheda["fields"]
+        azione = next(voce["prompt"] for voce in scheda["actions"] if voce["label"] == "Verifica integrità")
+        proposta = chat(client, azione)
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        esito = chat(client, conferma)
+        assert esito["lex_unified_chat"]["renderer_blocks"][0]["title"] == "Verifica integrità backup"
+        destinazione = tmp_path / "ripristini" / "verifica-lex"
+        sorgente = Path(app.config["AGENDA_DB"])
+        prima = sorgente.read_bytes()
+        proposta = chat(client, f"Ripristina il backup ID {id_bk} nella cartella verifica-lex")
+        scheda = proposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Cartella", "value": "ripristini/verifica-lex"} in scheda["fields"]
+        assert not destinazione.exists()
+        conferma = scheda["actions"][0]["prompt"]
+        esito = chat(client, conferma)
+        assert esito["lex_unified_chat"]["renderer_blocks"][0]["title"] == "Ripristino backup"
+        assert destinazione.is_dir()
+        assert any(file.read_bytes() == prima for file in destinazione.rglob("*") if file.is_file())
+        assert sorgente.read_bytes() == prima
+        assert "non è più valida" in chat(client, conferma)["answer"]
+    with app.test_client() as client:
+        _login(client, "segreteria", "Segreteria123!")
+        assert "non consente" in chat(client, "Mostra i backup tipo completo")["answer"]

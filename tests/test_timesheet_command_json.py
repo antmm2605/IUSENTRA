@@ -29,11 +29,15 @@ class TimesheetCommandJsonTests(unittest.TestCase):
             g.utente_corrente = SimpleNamespace(id=getattr(self, "actor_id", "operatore"), username="operatore",
                 ha_permesso=lambda permission: getattr(self, "can_write", True))
 
+        def carica_fascicolo(key):
+            row = self.db.conn.execute("SELECT id FROM fascicoli WHERE id = ?", (key,)).fetchone()
+            return SimpleNamespace(id=key, id_cliente="") if row else None
+
         register_timesheet_routes(
             self.app,
             get_timesheet=lambda: self.repo,
             get_clienti=lambda: None,
-            get_fascicoli=lambda: SimpleNamespace(get=lambda key: None),
+            get_fascicoli=lambda: SimpleNamespace(get=carica_fascicolo),
             get_fatturazione=lambda: None,
             audit=lambda *args, **kwargs: self.audit_events.append((args, kwargs)),
         )

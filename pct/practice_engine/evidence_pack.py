@@ -28,10 +28,12 @@ def generate_evidence_pack(
     deposito_id: str,
 ) -> EvidencePack:
     session = repository.get_deposit_session(deposito_id)
-    if not session:
+    fascicolo_id = str(getattr(fascicolo, "id", ""))
+    if not session or session.fascicolo_id != fascicolo_id:
         raise KeyError(f"Deposito '{deposito_id}' non trovato.")
-    receipts = repository.list_receipts(deposito_id)
-    timeline = repository.list_timeline(deposito_id)
+    receipts = [row for row in repository.list_receipts(deposito_id) if row.fascicolo_id == fascicolo_id]
+    timeline = [row for row in repository.list_timeline(deposito_id) if row.fascicolo_id == fascicolo_id]
+    cartella_ricevute = (repository.receipts_dir / fascicolo_id / deposito_id).resolve()
     audit = repository.list_audit(str(getattr(fascicolo, "id", "")))
     target_dir = repository.evidence_dir / str(getattr(fascicolo, "id", "")) / deposito_id
     target_dir.mkdir(parents=True, exist_ok=True)
@@ -54,8 +56,9 @@ def generate_evidence_pack(
         zf.writestr("profile.json", json.dumps(summary["profilo_pratica"], ensure_ascii=False, indent=2))
         zf.writestr("timeline_eventi.json", json.dumps([event.__dict__ for event in timeline], ensure_ascii=False, indent=2))
         for receipt in receipts:
-            path = Path(receipt.original_path)
-            if path.exists():
+            path = Path(receipt.original_path).resolve()
+            if (path.is_relative_to(cartella_ricevute) and path.is_file()
+                    and _sha256_file(path).casefold() == receipt.original_hash_sha256.casefold()):
                 archive_name = f"ricevute_originali/{receipt.id}_{receipt.original_name}"
                 zf.write(path, archive_name)
                 hashes.append(f"{receipt.original_hash_sha256}  {archive_name}")

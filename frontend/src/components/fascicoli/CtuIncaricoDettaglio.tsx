@@ -21,7 +21,7 @@ export type CtuDettaglio = {
   vacazioniRegistro: { vacazioni: number; escluse_per_tetto: number }
   compensoInput: Record<string, unknown>
   stati: Array<{ value: string; label: string }>
-  actions: { aggiorna: string; operazioni: string; compenso: string; istanza: string; deposito: string }
+  actions: { aggiorna: string; operazioni: string; compenso: string; istanza: string; deposito: string; aggiungiCtp: string }
 }
 type Voce = { codice: string; valore: string; quantita: string }
 type Calcolo = {
@@ -37,14 +37,26 @@ const euro = (v: number | undefined) => {
 const testo = (v: unknown, predefinito = '') => (v === undefined || v === null ? predefinito : String(v))
 
 /** Gestione dell'incarico CTU: stato e date, operazioni peritali, compenso (D.P.R. 115/2002) e istanza di liquidazione. */
-export default function CtuIncaricoDettaglio({ incarico, fascicoloId, writeProtocol, onAggiornato }:{ incarico: CtuDettaglio; fascicoloId: string; writeProtocol: CtuWriteProtocol | null; onAggiornato: () => void }) {
+const operazioneVuota = { data: '', ora: '', tipo: 'sopralluogo', luogo: '', descrizione: '', ore: '', minuti: '', presenza_giudice: false }
+
+type BozzaCtp = { nome: string; parte: string; email: string }
+
+export default function CtuIncaricoDettaglio({ incarico, fascicoloId, writeProtocol, onAggiornato, propostaCtp, propostaOperazione, propostaLiquidazione, apriCompenso = false }:{
+  incarico: CtuDettaglio; fascicoloId: string; writeProtocol: CtuWriteProtocol | null; onAggiornato: () => void; propostaCtp?: BozzaCtp; propostaOperazione?: typeof operazioneVuota
+  propostaLiquidazione?: { importoLiquidato: string; dataComunicazioneDecreto?: string }; apriCompenso?: boolean
+}) {
+  const sezioneCompenso = useRef<HTMLElement | null>(null)
+  useEffect(() => {
+    if (apriCompenso) sezioneCompenso.current?.scrollIntoView({ block: 'center' })
+  }, [apriCompenso])
   const command = useCtuCommand(writeProtocol, fascicoloId, incarico.id)
+  const [ctp, setCtp] = useState<BozzaCtp>(propostaCtp || { nome: '', parte: '', email: '' })
   const [messaggio, setMessaggio] = useState('')
   const [occupato, setOccupato] = useState(false)
   useBusyActivity(occupato, 'Aggiornamento dell’incarico CTU…')
   const writeInFlight = useRef(false)
-  const [date, setDate] = useState({ stato: incarico.stato, dataDepositoRelazione: incarico.dataDepositoRelazione, dataComunicazioneDecreto: incarico.dataComunicazioneDecreto, importoLiquidato: incarico.importoLiquidato })
-  const [op, setOp] = useState({ data: '', ora: '', tipo: 'sopralluogo', luogo: '', descrizione: '', ore: '', minuti: '', presenza_giudice: false })
+  const [date, setDate] = useState({ stato: incarico.stato, dataDepositoRelazione: incarico.dataDepositoRelazione, dataComunicazioneDecreto: incarico.dataComunicazioneDecreto, importoLiquidato: incarico.importoLiquidato, ...propostaLiquidazione })
+  const [op, setOp] = useState(propostaOperazione || operazioneVuota)
   const currentOperation = useRef(op)
   currentOperation.current = op
   const salvato = incarico.compensoInput || {}
@@ -164,6 +176,25 @@ export default function CtuIncaricoDettaglio({ incarico, fascicoloId, writeProto
         <button type="button" disabled={occupato} onClick={() => { applyDraft(persistedDraft.current.values); setConcurrentFields([]); setCalcolo(null); setMessaggio('Dati aggiornati caricati nel modulo.'); }}>Usa dati aggiornati</button>
       </div> : null}
 
+      <form aria-label="Aggiungi consulente di parte" onSubmit={(event) => {
+        event.preventDefault()
+        if (!ctp.nome.trim() || occupato || command.blocked || concurrentFields.length) return
+        const inviato = ctp
+        void esegui(incarico.actions.aggiungiCtp, inviato).then((esito) => {
+          if (!esito.ok) return
+          setCtp((corrente) => corrente === inviato ? { nome: '', parte: '', email: '' } : corrente)
+          onAggiornato()
+        })
+      }}>
+        <h4>Aggiungi consulente di parte</h4>
+        <div className="iu-ctu-det__campi">
+          <label><span>Nome consulente</span><input required value={ctp.nome} onChange={(e) => setCtp({ ...ctp, nome: e.target.value })}/></label>
+          <label><span>Parte rappresentata</span><input value={ctp.parte} onChange={(e) => setCtp({ ...ctp, parte: e.target.value })}/></label>
+          <label><span>Email consulente</span><input type="email" value={ctp.email} onChange={(e) => setCtp({ ...ctp, email: e.target.value })}/></label>
+        </div>
+        <button type="submit" disabled={!ctp.nome.trim() || occupato || command.blocked || concurrentFields.length > 0}><Plus size={14}/> Registra consulente</button>
+      </form>
+
       <section aria-label="Stato e liquidazione">
         <h4>Stato e liquidazione</h4>
         <div className="iu-ctu-det__campi">
@@ -205,7 +236,7 @@ export default function CtuIncaricoDettaglio({ incarico, fascicoloId, writeProto
         <button type="button" disabled={occupato || command.blocked || concurrentFields.length > 0 || !op.data} onClick={() => void aggiungiOperazione()}><Plus size={14}/> Registra operazione</button>
       </section>
 
-      <section aria-label="Compenso dell'ausiliario">
+      <section aria-label="Compenso dell'ausiliario" ref={sezioneCompenso}>
         <h4><Calculator size={15}/> Compenso (D.P.R. 115/2002, D.M. 30/05/2002)</h4>
         {tabellaLoading ? <p role="status" className="iu-ctu-det__nota">Caricamento tabella del compenso…</p> : null}
         {tabellaError ? <div role="alert"><p className="iu-ctu-det__nota">{tabellaError}</p><button type="button" disabled={tabellaLoading} onClick={() => setTabellaAttempt((value) => value + 1)}>Riprova caricamento tabella</button></div> : null}

@@ -7,13 +7,17 @@ import io
 import os
 from collections.abc import Callable
 from datetime import date
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
-from flask import Flask, Response, flash, redirect, request, send_file, url_for
+from flask import Flask, Response, abort, flash, g, redirect, request, send_file, url_for
+from werkzeug.exceptions import HTTPException
 
 from pct.clienti import StatoCliente, TipoCliente
 from pct.fascicoli import StatoFascicolo, TipoFascicolo
 from pct.reports import fascicolo_pdf, lista_clienti_pdf, lista_fascicoli_pdf, scadenze_pdf
 from pct.scadenziario import PrioritaTermine, TipoTermine
+from web.services.clienti_visibilita import cliente_visibile, loader_clienti_visibili
 
 
 def _enum_export(enum_cls, valore: str):
@@ -44,6 +48,20 @@ def register_export_routes(
 ) -> None:
     """Register CSV and PDF export routes."""
 
+    def _richiedi_lettura(permesso: str) -> None:
+        utente = g.get("utente_corrente")
+        if not utente or not utente.ha_permesso(permesso):
+            abort(403)
+
+    def _pdf_response(genera, dati, nome_file: str, **opzioni) -> Response:
+        with TemporaryDirectory(prefix="iusentra-export-pdf-") as directory:
+            out = Path(directory) / "export.pdf"
+            genera(dati, str(out), **opzioni)
+            payload = io.BytesIO(out.read_bytes())
+        response = send_file(payload, as_attachment=True, download_name=nome_file, mimetype="application/pdf")
+        response.headers["Cache-Control"] = "no-store"
+        return response
+
     def _csv_response(righe: list[dict], nome_file: str) -> Response:
         if not righe:
             output = io.StringIO()
@@ -63,12 +81,13 @@ def register_export_routes(
         return Response(
             csv_data,
             mimetype="text/csv; charset=utf-8",
-            headers={"Content-Disposition": f'attachment; filename="{nome_file}"'},
+            headers={"Content-Disposition": f'attachment; filename="{nome_file}"', "Cache-Control": "no-store"},
         )
 
     @app.route("/clienti/export.csv")
     def export_clienti_csv():
-        gc = get_clienti()
+        _richiedi_lettura("clienti.leggi")
+        gc = loader_clienti_visibili(get_clienti)()
         testo = request.args.get("q", "").strip()
         tipo_f = request.args.get("tipo")
         stato_f = request.args.get("stato", "")
@@ -103,17 +122,77 @@ def register_export_routes(
 
     def _fascicoli_da_esportare() -> list:
         """Fascicoli filtrati come nell'elenco: «da archiviare» è un DEFINITO pronto per l'archivio."""
+        if request.args.get("catalogo") == "1":
+            from flask import current_app
+            from pct.fascicoli_list_query import FascicoliListNotReady
+            from web.blueprints.api_v1_react import _fascicoli_request_field_filters
+            from web.services.clienti_visibilita import accesso_globale_clienti, clienti_condivisi_con_utente
+
+            runtime = current_app.extensions.get("core_runtime") or {}
+            provider = runtime.get("build_fascicoli_list_payload")
+            if not callable(provider):
+                abort(503, description="Catalogo fascicoli non disponibile.")
+            criteri = {
+                "query": request.args.get("q", "").strip(),
+                "client": request.args.get("client", "").strip(),
+                "court": request.args.get("court", "").strip(),
+                "rg": request.args.get("rg", "").strip(),
+                "type_filter": request.args.get("type", "").strip(),
+                "status": request.args.get("status", "").strip(),
+                "client_keys": None if accesso_globale_clienti() else clienti_condivisi_con_utente(),
+                "sort": request.args.get("sort", "rg"),
+                "secondary_sort": request.args.get("secondary_sort", ""),
+                "group_by": request.args.get("group_by", ""),
+                "field_filters": _fascicoli_request_field_filters(),
+                "payment_filters": {
+                    "contributo_unificato": request.args.get("cu", ""),
+                    "fondo_spese": request.args.get("fondo_spese", ""),
+                    "liquidazione_giudice": request.args.get("liquidazione", ""),
+                    "parcella": request.args.get("parcella", ""),
+                },
+            }
+            criteri.update({nome: request.args.get(nome) == "1" for nome in (
+                "alerts_only", "communications_only", "payments_only", "missing_rg_only", "duplicates_only",
+            )})
+            try:
+                ids = provider(elenco_export=True, **criteri)
+            except FascicoliListNotReady:
+                abort(503, description="Catalogo fascicoli in aggiornamento.")
+            if "ids" in request.args:
+                selezionati = {valore.strip() for valore in request.args["ids"].split(",") if valore.strip()}
+                ids = [fid for fid in ids if fid in selezionati]
+            gestore = (runtime.get("get_fascicoli_elenco") or get_fascicoli)()
+            return [
+                fascicolo for fid in ids
+                if (fascicolo := gestore.get(fid)) is not None
+                and fascicolo.stato != StatoFascicolo.ARCHIVIATO
+                and (not fascicolo.id_cliente or cliente_visibile(fascicolo.id_cliente))
+            ]
+
         gf = get_fascicoli()
         testo = request.args.get("q", "").strip()
         stato, solo_pronti = _stato_export(request.args.get("stato", ""))
         tipo = _enum_export(TipoFascicolo, request.args.get("tipo", ""))
-        fascicoli = gf.cerca(testo=testo, stato=stato, tipo=tipo) if testo else gf.tutti(stato=stato, tipo=tipo)
+        archiviati = stato == StatoFascicolo.ARCHIVIATO or request.args.get("archiviati") == "1"
+        criteri = {"stato": stato, "tipo": tipo}
+        if archiviati:
+            criteri["archiviati"] = True
+        fascicoli = gf.cerca(testo=testo, **criteri) if testo else gf.tutti(**criteri)
+        if stato == StatoFascicolo.ARCHIVIATO and request.args.get("archivio_filtrato") == "1":
+            from web.services.react_fascicoli_bridge import filtro_archivio_fascicoli
+
+            corrisponde = filtro_archivio_fascicoli(request.args, None)
+            fascicoli = [fascicolo for fascicolo in fascicoli if corrisponde(fascicolo)]
         if solo_pronti:
             fascicoli = [f for f in fascicoli if bool(getattr(f, "archivio_pronto", False))]
-        return list(fascicoli)
+        if "ids" in request.args:
+            ids = {valore.strip() for valore in request.args["ids"].split(",") if valore.strip()}
+            fascicoli = [f for f in fascicoli if str(f.id) in ids]
+        return [f for f in fascicoli if not getattr(f, "id_cliente", "") or cliente_visibile(f.id_cliente)]
 
     @app.route("/fascicoli/export.csv")
     def export_fascicoli_csv():
+        _richiedi_lettura("fascicoli.leggi")
         fascicoli = _fascicoli_da_esportare()
         righe = []
         for f in fascicoli:
@@ -139,6 +218,7 @@ def register_export_routes(
 
     @app.route("/fascicoli/export.pdf")
     def export_fascicoli_pdf():
+        _richiedi_lettura("fascicoli.leggi")
         try:
             fascicoli = _fascicoli_da_esportare()
             studio_nome = os.getenv("PCT_STUDIO_NOME", "Studio Legale")
@@ -159,14 +239,12 @@ def register_export_routes(
             oggi = date.today()
             mese_label = f"{mesi_it[oggi.month - 1]} {oggi.year}"
             titolo = f"Elenco Fascicoli — {mese_label}"
-            import tempfile
-
-            with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as tmp:
-                out = tmp.name
-            lista_fascicoli_pdf([f.to_dict() for f in fascicoli], out, titolo=titolo, studio_nome=studio_nome)
-            audit("fascicoli.export_pdf")
             nome_file = f"fascicoli_{date.today().isoformat()}.pdf"
-            return send_file(out, as_attachment=True, download_name=nome_file, mimetype="application/pdf")
+            response = _pdf_response(lista_fascicoli_pdf, [f.to_dict() for f in fascicoli], nome_file, titolo=titolo, studio_nome=studio_nome)
+            audit("fascicoli.export_pdf")
+            return response
+        except HTTPException:
+            raise
         except Exception as e:
             app.logger.exception("Errore export_fascicoli_pdf: %s", e)
             flash(f"Impossibile generare il PDF: {e}", "danger")
@@ -174,7 +252,8 @@ def register_export_routes(
 
     @app.route("/clienti/export.pdf")
     def export_clienti_pdf():
-        gc = get_clienti()
+        _richiedi_lettura("clienti.leggi")
+        gc = loader_clienti_visibili(get_clienti)()
         testo = request.args.get("q", "").strip()
         tipo_f = request.args.get("tipo")
         stato_f = request.args.get("stato", "ATTIVO")
@@ -200,32 +279,42 @@ def register_export_routes(
             oggi = date.today()
             mese_label = f"{mesi_it[oggi.month - 1]} {oggi.year}"
             titolo = f"Elenco Clienti — {mese_label}"
-            import tempfile
-
-            with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as tmp:
-                out = tmp.name
-            lista_clienti_pdf([c.to_dict() for c in clienti], out, titolo=titolo, studio_nome=studio_nome)
-            audit("clienti.export_pdf")
             nome_file = f"clienti_{date.today().isoformat()}.pdf"
-            return send_file(out, as_attachment=True, download_name=nome_file, mimetype="application/pdf")
+            response = _pdf_response(lista_clienti_pdf, [c.to_dict() for c in clienti], nome_file, titolo=titolo, studio_nome=studio_nome)
+            audit("clienti.export_pdf")
+            return response
         except Exception as e:
             app.logger.exception("Errore export_clienti_pdf: %s", e)
             flash(f"Impossibile generare il PDF: {e}", "danger")
             return redirect(url_for("lista_clienti"))
 
+    def _scadenze_da_esportare() -> list:
+        if "vista" in request.args:
+            from web.services.scadenziario_export_filtri import scadenze_visibili_filtrate
+
+            risultati, _ = scadenze_visibili_filtrate(get_scadenziario(), get_fascicoli, g.get("utente_corrente"), request.args)
+            return risultati
+        gs = get_scadenziario()
+        gf = get_fascicoli()
+        id_fascicolo = request.args.get("id_fascicolo", "").strip()
+        scadenze = gs.tutte(
+            tipo=_enum_export(TipoTermine, request.args.get("tipo", "")),
+            priorita=_enum_export(PrioritaTermine, request.args.get("priorita", "")),
+            id_fascicolo=id_fascicolo,
+            solo_aperte=request.args.get("stato", "aperte") != "tutte",
+        )
+        fascicoli_visibili = {"": True}
+        for fid in {scadenza.id_fascicolo for scadenza in scadenze if scadenza.id_fascicolo}:
+            fascicolo = gf.get(fid)
+            fascicoli_visibili[fid] = bool(
+                fascicolo and (not fascicolo.id_cliente or cliente_visibile(fascicolo.id_cliente))
+            )
+        return [scadenza for scadenza in scadenze if fascicoli_visibili.get(scadenza.id_fascicolo or "")]
+
     @app.route("/scadenziario/export.csv")
     def export_scadenziario_csv():
-        gs = get_scadenziario()
-        filtro_tipo = request.args.get("tipo", "")
-        filtro_priorita = request.args.get("priorita", "")
-        id_fascicolo = request.args.get("id_fascicolo", "")
-        solo_aperte = request.args.get("stato", "aperte") != "tutte"
-        scadenze = gs.tutte(
-            tipo=TipoTermine(filtro_tipo) if filtro_tipo else None,
-            priorita=PrioritaTermine(filtro_priorita) if filtro_priorita else None,
-            id_fascicolo=id_fascicolo,
-            solo_aperte=solo_aperte,
-        )
+        _richiedi_lettura("scadenziario.leggi")
+        scadenze = _scadenze_da_esportare()
         righe = []
         for s in scadenze:
             d = s.to_dict() if hasattr(s, "to_dict") else vars(s)
@@ -248,27 +337,23 @@ def register_export_routes(
 
     @app.route("/fascicoli/<id_fasc>/pdf")
     def fascicolo_pdf_export(id_fasc):
-        gf = get_fascicoli()
-        fasc = gf.get(id_fasc)
+        _richiedi_lettura("fascicoli.leggi")
+        fasc = get_fascicoli().get(id_fasc)
         if not fasc:
             flash("Fascicolo non trovato.", "warning")
             return redirect(url_for("lista_fascicoli"))
+        if fasc.id_cliente and not cliente_visibile(fasc.id_cliente):
+            abort(404)
         studio_nome = os.getenv("PCT_STUDIO_NOME", "Studio Legale")
-        import tempfile
-
-        with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as tmp:
-            out = tmp.name
-        fascicolo_pdf(fasc.to_dict(), out, studio_nome=studio_nome)
         nome_file = f"fascicolo_{fasc.numero or id_fasc}.pdf".replace("/", "-").replace(" ", "_")
+        response = _pdf_response(fascicolo_pdf, fasc.to_dict(), nome_file, studio_nome=studio_nome)
         audit("fascicoli.esporta_pdf", risorsa_tipo="fascicolo", risorsa_id=id_fasc)
-        return send_file(out, as_attachment=True, download_name=nome_file, mimetype="application/pdf")
+        return response
 
     @app.route("/scadenziario/pdf")
     def scadenziario_pdf_export():
-        gs = get_scadenziario()
-        stato_raw = request.args.get("stato", "")
-        solo_aperte = stato_raw != "tutte"
-        lista = gs.tutte(solo_aperte=solo_aperte)
+        _richiedi_lettura("scadenziario.leggi")
+        lista = _scadenze_da_esportare()
         studio_nome = os.getenv("PCT_STUDIO_NOME", "Studio Legale")
         mese_label = date.today().strftime("%B %Y").capitalize()
         titolo_pdf = f"Scadenziario — {mese_label}"
@@ -283,11 +368,7 @@ def register_export_routes(
             }
             for s in lista
         ]
-        import tempfile
-
-        with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as tmp:
-            out = tmp.name
-        scadenze_pdf(dati, out, titolo=titolo_pdf, studio_nome=studio_nome)
         nome_file = f"scadenziario_{date.today().isoformat()}.pdf"
+        response = _pdf_response(scadenze_pdf, dati, nome_file, titolo=titolo_pdf, studio_nome=studio_nome)
         audit("scadenziario.esporta_pdf")
-        return send_file(out, as_attachment=True, download_name=nome_file, mimetype="application/pdf")
+        return response

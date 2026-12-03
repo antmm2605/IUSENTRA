@@ -32,13 +32,21 @@ def prepare_deposit(
         fascicoli_manager=fascicoli_manager,
     )
     status = DepositStatus.PRONTO.value if readiness["ready"] else DepositStatus.IN_PREPARAZIONE.value
-    messages = [item.message for item in readiness["blockers"][:3]] or ["Predeposito completato: sessione pronta alla verifica finale."]
+    messages = [item.message for item in readiness["blockers"][:3]]
+    if not messages:
+        if readiness["ready"]:
+            messages = ["Predeposito completato: sessione pronta alla verifica finale."]
+        elif readiness["status"] == "NON_IN_DEPOSITO":
+            messages = [getattr(readiness.get("fase"), "motivo", "") or "Il fascicolo è fuori dalla fase di deposito."]
+        else:
+            messages = ["La sessione resta in preparazione. Completa i controlli indicati."]
     session = repository.create_deposit_session(
         str(getattr(fascicolo, "id", "")),
         profile.code,
         profile.channel,
         status=status,
         transport_mode="predeposito",
+        predeposit_status=readiness["status"],
         messages=messages,
     )
     repository.audit(str(getattr(fascicolo, "id", "")), "DEPOSIT_PREPARED", message="Sessione di predeposito preparata.", payload={"deposito_id": session.id, "ready": readiness["ready"]})

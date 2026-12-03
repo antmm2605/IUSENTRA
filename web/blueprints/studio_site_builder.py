@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from functools import wraps
 
-from flask import Blueprint, jsonify, redirect, request, url_for, flash
+from flask import Blueprint, abort, flash, jsonify, redirect, request, send_file, url_for
 
 from pct.studio_site_blocks import normalize_blocks
 from web.services.studio_site_ai_runtime import (
@@ -13,7 +13,7 @@ from web.services.studio_site_ai_runtime import (
     generate_article_cover,
     publish_ai_article,
 )
-from web.services.studio_site_assets import delete_builder_asset, save_builder_asset
+from web.services.studio_site_assets import builder_asset_file, delete_builder_asset, save_builder_asset
 from web.services.studio_site_builder_runtime import (
     apply_theme_template,
     build_builder_payload,
@@ -24,7 +24,10 @@ from web.services.studio_site_builder_runtime import (
     save_page_blocks,
     validate_site_builder,
 )
-from web.services.studio_site_runtime import get_site_for_current_tenant, site_admin_identity_or_403, studio_site_repository
+from web.services.studio_site_runtime import (
+    find_site_for_current_tenant, get_site_for_current_tenant, site_admin_identity_or_403,
+    studio_site_repository,
+)
 from web.blueprints.react_shell import render_react_shell_response
 
 
@@ -159,6 +162,30 @@ def restore_revision_api(revision_id: int):
 def list_assets_api():
     site = get_site_for_current_tenant()
     return jsonify({"ok": True, "assets": studio_site_repository().list_assets(int(site["id"]), limit=200)})
+
+
+@studio_site_builder.get("/api/assets/<int:asset_id>/file")
+@site_admin_required
+def get_asset_file(asset_id: int):
+    site = find_site_for_current_tenant()
+    record = studio_site_repository().get_asset(int(site["id"]), asset_id) if site else None
+    if not record:
+        abort(404)
+    target = builder_asset_file(site, record)
+    if target is None or not target.is_file():
+        abort(404)
+    inline_types = {
+        ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
+        ".webp": "image/webp", ".ico": "image/x-icon",
+    }
+    inline = target.suffix.lower() in inline_types and request.args.get("download") != "1"
+    response = send_file(
+        target, mimetype=inline_types.get(target.suffix.lower(), "application/octet-stream"),
+        as_attachment=not inline, download_name=target.name, max_age=0,
+    )
+    response.headers["Cache-Control"] = "private, no-store"
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    return response
 
 
 @studio_site_builder.post("/api/assets/upload")

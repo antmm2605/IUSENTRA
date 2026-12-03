@@ -421,8 +421,12 @@ class GestionePagamenti:
                     setattr(lp, key, value)
                 raise
 
-    def segna_fallito(self, id_link: str, provider: str = ""):
+    def segna_fallito(self, id_link: str, provider: str = "", *, expected_state: str = ""):
         lp = self.get_by_id(id_link)
+        if expected_state and (lp is None or lp.stato != expected_state):
+            from pct.payment_links_sql import PaymentLinkConflict
+
+            raise PaymentLinkConflict("Il collegamento è cambiato. Verifica lo stato aggiornato.")
         if lp:
             previous = lp.to_dict()
             lp.stato          = StatoPagamento.FALLITO

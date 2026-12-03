@@ -147,3 +147,65 @@ def test_ricerca_uffici_competenti_seleziona_comune_esatto_da_lista_ministeriale
 def test_ricerca_uffici_competenti_valida_comune(comune: str):
     with pytest.raises(ValueError):
         ricerca_uffici_competenti(comune, fetcher=lambda _comune, _timeout: GIUSTIZIA_MAP_HTML)
+
+
+def test_lex_distingue_codice_e_pec_esatti_dalla_ricerca_testuale():
+    from lex.http_uffici_giudiziari import _CAMPI_RICERCA, _ufficio_corrisponde
+
+    ufficio = dict.fromkeys(_CAMPI_RICERCA, "")
+    ufficio.update({
+        "nome": "Tribunale di esempio",
+        "tipo": "TRIBUNALE",
+        "codice": "U1234",
+        "codiceMinistero": "M1234",
+        "pec": "esempio@pec.test",
+        "indirizziTelematici": [{"pec": "protocollo@pec.test"}],
+        "certificatoCifratura": {"codiceUfficio": "", "stato": "", "nomeCertificatoCifra": ""},
+    })
+    assert _ufficio_corrisponde(ufficio, "codice u1234", "TRIBUNALE")
+    assert _ufficio_corrisponde(ufficio, "codice ministeriale m1234", "")
+    assert _ufficio_corrisponde(ufficio, "pec esempio@pec.test", "")
+    assert _ufficio_corrisponde(ufficio, "pec protocollo@pec.test", "")
+    assert _ufficio_corrisponde(ufficio, "u123", "")
+    assert not _ufficio_corrisponde(ufficio, "codice u123", "")
+    assert not _ufficio_corrisponde(ufficio, "codice ministeriale u1234", "")
+    assert not _ufficio_corrisponde(ufficio, "pec esempio@pec", "")
+    assert not _ufficio_corrisponde(ufficio, "codice u1234", "PROCURA")
+
+
+def test_lex_pagina_uffici_con_e_senza_filtro():
+    from lex.http_uffici_giudiziari import _RICERCA
+
+    assert _RICERCA.fullmatch("Cerca uffici giudiziari pagina 2").groupdict() == {
+        "query": None, "tipo": None, "pagina": "2",
+    }
+    assert _RICERCA.fullmatch("Cerca uffici giudiziari tipo TRIBUNALE Roma pagina 3").groupdict() == {
+        "query": "Roma", "tipo": "TRIBUNALE", "pagina": "3",
+    }
+
+
+def test_lex_pagina_report_variazioni_uffici_dall_azione():
+    from types import SimpleNamespace
+
+    from flask import Flask, g, jsonify
+
+    from lex.http_uffici_giudiziari import uffici_giudiziari_http_payload
+
+    app = Flask(__name__)
+    app.view_functions["api_uffici_variazioni"] = lambda: jsonify(
+        verificato_il="2026-12-01",
+        aggiunti=[{"nome": f"Ufficio {indice}"} for indice in range(10)],
+    )
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "utenti.leggi")
+        prima = uffici_giudiziari_http_payload("Mostra il report variazioni degli uffici giudiziari")
+        blocchi = prima["lex_unified_chat"]["renderer_blocks"]
+        assert [blocco["title"] for blocco in blocchi[1:-1]] == [f"Ufficio {i}" for i in range(8)]
+        avanti, = blocchi[-1]["items"]
+        assert avanti["label"] == "Pagina successiva"
+        seconda = uffici_giudiziari_http_payload(avanti["prompt"])
+        blocchi = seconda["lex_unified_chat"]["renderer_blocks"]
+        assert [blocco["title"] for blocco in blocchi[1:-1]] == ["Ufficio 8", "Ufficio 9"]
+        indietro, = blocchi[-1]["items"]
+        assert indietro["label"] == "Pagina precedente"
+        assert indietro["prompt"].endswith("pagina 1")

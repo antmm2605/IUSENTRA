@@ -13,11 +13,18 @@ type Row = { id: string; title: string; subtitle: string; portal: string; portal
 function caseRow(value: TelematicoCase): Row {
   return { id: value.id, title: value.title, subtitle: value.subtitle, portal: value.portal, portalLabel: value.portalLabel, status: value.statusText, href: value.href, detail: `${value.controlCategory ? value.controlCategory + ' · ' : ''}${value.documentsCount} ${value.documentsCount === 1 ? 'documento' : 'documenti'} · ${value.openTasks} ${value.openTasks === 1 ? 'attività aperta' : 'attività aperte'}`, date: value.syncedAt }
 }
-export function TelematicoCardsPanel({ scope, refreshToken, onClose }: { scope: TelematicoCardScope; refreshToken: number; onClose: () => void }) {
-  const [portal, setPortal] = useState<string>(scope === 'presidi' ? '' : scope)
-  const [query, setQuery] = useState('')
-  const [needle, setNeedle] = useState('')
-  const [page, setPage] = useState(1)
+export function TelematicoCardsPanel({ scope, initialParams, refreshToken, onClose }: { scope: TelematicoCardScope; initialParams: URLSearchParams; refreshToken: number; onClose: () => void }) {
+  const [portal, setPortal] = useState(() => {
+    const initialPortal = initialParams.get('portale') || ''
+    return initialPortal && Object.hasOwn(titles, initialPortal) && initialPortal !== 'presidi'
+      ? initialPortal : scope === 'presidi' ? '' : scope
+  })
+  const [query, setQuery] = useState(() => (initialParams.get('query') || '').slice(0, 160))
+  const [needle, setNeedle] = useState(query)
+  const [page, setPage] = useState(() => {
+    const initialPage = initialParams.get('pagina') || ''
+    return /^[1-9]\d{0,6}$/.test(initialPage) ? Number(initialPage) : 1
+  })
   const [rows, setRows] = useState<Row[]>([])
   const [total, setTotal] = useState(0)
   const [pages, setPages] = useState(1)
@@ -37,10 +44,11 @@ export function TelematicoCardsPanel({ scope, refreshToken, onClose }: { scope: 
   const title = scope === 'presidi' ? titles.presidi : titles[portal]
   const clearSelection = () => { setAll(false); setSelected(new Set()); setExcluded(new Set()); setFeedback(''); setDownload(null) }
   useEffect(() => {
+    if (query === needle) return
     const timer = setTimeout(() => { setNeedle(query); setPage(1); clearSelection() }, 180)
     return () => clearTimeout(timer)
-  }, [query])
-  useEffect(() => { setPage(1); clearSelection() }, [portal, refreshToken])
+  }, [query, needle])
+  useEffect(() => { clearSelection() }, [portal, refreshToken])
   useEffect(() => () => exportController.current?.abort(), [])
   useEffect(() => {
     const controller = new AbortController()
@@ -78,7 +86,7 @@ export function TelematicoCardsPanel({ scope, refreshToken, onClose }: { scope: 
   return <OperationalModal open draggable ariaLabel={title} title={title} eyebrow={scope === 'presidi' ? <><AlertTriangle size={14}/> Attività da presidiare</> : <><FolderOpen size={14}/> Archivio dello studio</>} subtitle={scope === 'presidi' ? 'Consulta ogni controllo e apri il fascicolo collegato.' : 'Ricerca nell’intero archivio telematico dello studio.'} onClose={onClose} boxClassName="iu-tel-card-panel" bodyClassName="iu-tel-card-panel__body">
     <div className="iu-tel-card-panel__filters">
       <label>Cerca pratiche<div><Search size={16}/><input aria-label="Cerca nel riepilogo telematico" placeholder="Titolo, RG, ufficio o stato…" value={query} disabled={exporting} onChange={event => { setQuery(event.target.value); clearSelection() }}/></div></label>
-      <label>Canale<select aria-label="Filtra il riepilogo per canale" value={portal} disabled={exporting} onChange={event => { setPortal(event.target.value); clearSelection() }}><option value="">Tutti i canali</option><option value="pst-pdp">PST e PDP</option><option value="pst">PST / PolisWeb</option><option value="pdp">PDP Penale</option><option value="pat">PAT / SIGA</option><option value="ptt">PTT / SIGIT</option><option value="altro">Altri canali</option></select></label>
+      <label>Canale<select aria-label="Filtra il riepilogo per canale" value={portal} disabled={exporting} onChange={event => { setPortal(event.target.value); setPage(1); clearSelection() }}><option value="">Tutti i canali</option><option value="pst-pdp">PST e PDP</option><option value="pst">PST / PolisWeb</option><option value="pdp">PDP Penale</option><option value="pat">PAT / SIGA</option><option value="ptt">PTT / SIGIT</option><option value="altro">Altri canali</option></select></label>
     </div>
     <div className="iu-tel-card-panel__selection">
       <label><input type="checkbox" aria-label="Seleziona tutti i risultati telematici" checked={all && excluded.size === 0 && total > 0} disabled={busy || exporting || !!error || !total} onChange={event => { setAll(event.target.checked); setSelected(new Set()); setExcluded(new Set()); setFeedback(''); setDownload(null) }}/>Seleziona tutti{!busy ? ` (${total})` : ''}</label>

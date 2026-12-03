@@ -3953,6 +3953,10 @@ def test_pst_acquisizione_ricerca_non_parte_senza_certificato_preesistente():
     assert "checkLocalSigner(true)" in run_search_block
     assert "let checkedSigner = localSigner.ok ? localSigner : await checkLocalSigner(true)" not in run_search_block
     assert "Ricerca PST non avviata" in source
+    controllo_cert = source[source.index("const requirePstCertificateBeforeSearch"):source.index("const pstAttorneyFiscalCode")]
+    assert "la verifica di Local Signer non è riuscita" in controllo_cert
+    assert "Local Signer risponde, ma su questo PC non risulta un certificato CNS/CIE valido" in controllo_cert
+    assert controllo_cert.index("la verifica di Local Signer non è riuscita") < controllo_cert.index("coercePstCertificate(signerStatus)")
     assert "Nessun passaggio avviato" in page_source
     assert "progress.active ? <progress" in page_source
     assert "documenti elaborati" in page_source

@@ -217,3 +217,18 @@ def test_scrittore_composto_non_committa_se_la_consegna_successiva_fallisce(mana
         raw.rollback()
     assert db.conn.execute("SELECT note FROM scadenze WHERE id=?", (first,)).fetchone()[0] == ""
     assert path.read_bytes() == before_mirror
+
+
+def test_completamento_selezionato_con_snapshot_superato_non_chiude_nessuna_voce(managers):
+    _, _, open_manager, first, second = managers
+    precedente, corrente = open_manager(), open_manager()
+    corrente.aggiorna(second, note="Modifica concorrente")
+
+    with pytest.raises(ScadenziarioConflict):
+        precedente.completa_selezionate([first, second], note="Completamento multiplo")
+
+    verifica = open_manager()
+    assert verifica.get(first).stato.value == "APERTO"
+    assert verifica.get(second).stato.value == "APERTO"
+    assert verifica.get(first).note == ""
+    assert verifica.get(second).note == "Modifica concorrente"

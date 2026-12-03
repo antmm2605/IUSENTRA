@@ -723,14 +723,14 @@ function NewConferimentoForm({ data }: { data: PreventiviPageData }) {
   )
 }
 
-function PostAction({ action, label, tone, confirmMessage }: { action: string; label: string; tone: 'primary' | 'neutral' | 'success' | 'warning' | 'danger'; confirmMessage?: string }) {
+function PostAction({ action, label, tone, confirmMessage, revision, dati }: { action: string; label: string; tone: 'primary' | 'neutral' | 'success' | 'warning' | 'danger'; confirmMessage?: string; revision?: string; dati?: Record<string, string> }) {
   const [busy, setBusy] = useState(false)
   useBusyActivity(busy, 'Aggiornamento del preventivo…')
   const [message, setMessage] = useState('')
   async function run() {
     if (confirmMessage && !window.confirm(confirmMessage)) return
     setBusy(true)
-    const result = await runPreventivoAction(action)
+    const result = await runPreventivoAction(action, revision, dati)
     setBusy(false)
     setMessage(result.message)
     if (result.ok && result.redirectHref) window.location.assign(result.redirectHref)
@@ -740,6 +740,87 @@ function PostAction({ action, label, tone, confirmMessage }: { action: string; l
       <Button tone={tone} type="button" disabled={busy} onClick={() => void run()}>{busy ? 'Attendere…' : label}</Button>
       {message ? <small role="status">{message}</small> : null}
     </span>
+  )
+}
+
+function ConfermaStatoLex({ record, statuses, saving, onConfirm }: {
+  record: PreventivoRow
+  statuses: Array<{ value: string; label: string }>
+  saving: boolean
+  onConfirm: (stato: string) => void
+}) {
+  const marker = '#stato-preventivi-lex?'
+  if (!window.location.hash.startsWith(marker)) return null
+  const proposta = new URLSearchParams(window.location.hash.slice(marker.length))
+  const destinazione = statuses.find(stato => stato.value === proposta.get('stato'))
+  if (!destinazione || destinazione.value === record.state) return null
+  if (!record.revision || record.revision !== proposta.get('revision')) {
+    return <p role="status">La scheda è cambiata. Ripeti la richiesta a Lex prima di confermare.</p>
+  }
+  return (
+    <Panel title="Conferma cambio di stato">
+      <p>{record.number} · {record.customerName} · {record.stateLabel} → {destinazione.label}</p>
+      <Button type="button" tone="primary" disabled={saving} onClick={() => onConfirm(destinazione.value)}>
+        Conferma cambio di stato
+      </Button>
+    </Panel>
+  )
+}
+
+function AccettazioneStudioLex({ detail }: { detail: PreventivoDetail }) {
+  const marker = '#accettazione-studio-lex?'
+  if (!detail.canWrite || !window.location.hash.startsWith(marker)) return null
+  const proposta = new URLSearchParams(window.location.hash.slice(marker.length))
+  if (!detail.revision || proposta.get('revision') !== detail.revision || ['ACCETTATO', 'CONVERTITO'].includes(detail.state)) {
+    return <p role="status">Il preventivo è cambiato o è già stato accettato. Ricarica la scheda.</p>
+  }
+  return (
+    <Panel title="Accettazione in studio">
+      <p>{detail.number} · {detail.customerName} · {detail.stateLabel}</p>
+      <PostAction action={'/api/v1/ui/preventivi/' + encodeURIComponent(detail.id) + '/workflow/accetta-studio'}
+        label="Registra l’accettazione in studio" tone="success" revision={detail.revision}
+        confirmMessage="Confermi che il cliente ha accettato il preventivo in studio?" />
+    </Panel>
+  )
+}
+
+function RevisionePreventivoLex({ detail }: { detail: PreventivoDetail }) {
+  const marker = '#revisione-preventivo-lex?'
+  if (!detail.canWrite || !window.location.hash.startsWith(marker)) return null
+  const proposta = new URLSearchParams(window.location.hash.slice(marker.length))
+  if (!detail.revision || proposta.get('revision') !== detail.revision || detail.state === 'REVISIONATO') {
+    return <p role="status">Il preventivo è cambiato o è già stato revisionato. Ricarica la scheda.</p>
+  }
+  return (
+    <Panel title="Nuova revisione del preventivo">
+      <p>{detail.number} · {detail.customerName} · {detail.stateLabel}</p>
+      <PostAction action={'/api/v1/ui/preventivi/' + encodeURIComponent(detail.id) + '/workflow/revisione'}
+        label="Crea revisione in bozza" tone="primary" revision={detail.revision}
+        confirmMessage="Confermi la creazione di una nuova bozza e l’aggiornamento della versione precedente?" />
+    </Panel>
+  )
+}
+
+function RataPreventivoLex({ detail }: { detail: PreventivoDetail }) {
+  const marker = '#rata-preventivo-lex?'
+  if (!detail.canWrite || !window.location.hash.startsWith(marker)) return null
+  const proposta = new URLSearchParams(window.location.hash.slice(marker.length))
+  if (!detail.revision || proposta.get('revision') !== detail.revision) {
+    return <p role="status">Il piano è cambiato. Ricarica la scheda prima di aggiungere la rata.</p>
+  }
+  const descrizione = proposta.get('descrizione') || ''
+  const importo = proposta.get('importo') || ''
+  const scadenza = proposta.get('scadenza') || ''
+  if (!descrizione.trim() || descrizione.length > 160 || !/^\d{1,8}(?:\.\d{1,2})?$/.test(importo)
+    || Number(importo) <= 0 || !/^\d{4}-\d{2}-\d{2}$/.test(scadenza)) return null
+  return (
+    <Panel title="Nuova rata del preventivo">
+      <p>{detail.number} · {detail.customerName}</p>
+      <p>{descrizione} · {Number(importo).toLocaleString('it-IT', { style: 'currency', currency: 'EUR' })} · {formatDateLabelIt(scadenza)}</p>
+      <PostAction action={'/api/v1/ui/preventivi/' + encodeURIComponent(detail.id) + '/workflow/aggiungi-rata'}
+        label="Aggiungi rata al piano" tone="primary" revision={detail.revision} dati={{ descrizione, importo, scadenza }}
+        confirmMessage="Confermi l’aggiunta di questa rata al piano del preventivo?" />
+    </Panel>
   )
 }
 
@@ -764,6 +845,9 @@ function DetailPanel({
         </>
       }
     >
+      <AccettazioneStudioLex detail={detail} />
+      <RevisionePreventivoLex detail={detail} />
+      <RataPreventivoLex detail={detail} />
       {detail.nextStep.title ? (
         <div className="iu-prev-next" data-step={detail.nextStep.kind}>
           <div>
@@ -828,6 +912,23 @@ function DetailFact({ label, value }: { label: string; value: string }) {
   )
 }
 
+function FirmaStudioLex({ detail }: { detail: ConferimentoDetail }) {
+  const marker = '#firma-studio-lex?'
+  if (!detail.canWrite || !window.location.hash.startsWith(marker)) return null
+  const proposta = new URLSearchParams(window.location.hash.slice(marker.length))
+  if (!detail.revision || proposta.get('revision') !== detail.revision || detail.signed) {
+    return <p role="status">Il conferimento è cambiato o la firma è già registrata. Ricarica la scheda.</p>
+  }
+  return (
+    <Panel title="Firma del cliente in studio">
+      <p>{detail.number} · {detail.customerName}</p>
+      <PostAction action={'/api/v1/ui/preventivi/conferimento/' + encodeURIComponent(detail.id) + '/workflow/firma-studio'}
+        label="Registra la firma del cliente" tone="success" revision={detail.revision}
+        confirmMessage="Confermi che il cliente ha già firmato il conferimento?" />
+    </Panel>
+  )
+}
+
 function ConferimentoDetailView({
   detail,
   statuses,
@@ -859,6 +960,8 @@ function ConferimentoDetailView({
         </div>
         <Badge tone={detail.stateTone}>{detail.stateLabel}</Badge>
       </section>
+
+      <FirmaStudioLex detail={detail} />
 
       {status === 'permission' || status === 'validation' || status === 'error' ? (
         <StatusMessage status={status} result={null} errors={errors} />
@@ -1087,6 +1190,7 @@ function RecordsPanel({ data, onReload, metricFilter }: { data: PreventiviPageDa
       const refreshed = await getPreventiviPage()
       onReload(refreshed)
       setMutationStatus('success')
+      if (detail?.id === record.id) await loadDetail(record)
     } else if (response.status === 403 || response.errors?.permission) {
       setMutationStatus('permission')
       setMutationErrors(response.errors || {})
@@ -1150,6 +1254,10 @@ function RecordsPanel({ data, onReload, metricFilter }: { data: PreventiviPageDa
           )}
         </div>
       </Panel>
+      {detail && detail.canWrite ? (
+        <ConfermaStatoLex record={detail} statuses={data.statuses} saving={savingId === detail.id}
+          onConfirm={(stato) => mutateStatus(detail, stato)} />
+      ) : null}
       <DetailPanel detail={detail} status={detailStatus} />
     </section>
   )
@@ -1319,14 +1427,18 @@ export function PreventiviPage() {
         ) : mode === 'new-conferimento' ? (
           <NewConferimentoForm data={data} />
         ) : mode === 'detail-conferimento' && conferimentoDetail ? (
-          <ConferimentoDetailView
-            detail={conferimentoDetail}
-            statuses={conferimentoStatuses}
-            warnings={conferimentoWarnings}
-            status={detailStatus}
-            errors={detailErrors}
-            onStatusUpdate={handleConferimentoStatus}
-          />
+          <>
+            <ConfermaStatoLex record={conferimentoDetail} statuses={conferimentoStatuses}
+              saving={detailStatus === 'saving'} onConfirm={handleConferimentoStatus} />
+            <ConferimentoDetailView
+              detail={conferimentoDetail}
+              statuses={conferimentoStatuses}
+              warnings={conferimentoWarnings}
+              status={detailStatus}
+              errors={detailErrors}
+              onStatusUpdate={handleConferimentoStatus}
+            />
+          </>
         ) : (
           <ArchiveView data={data} onReload={setData} />
         )

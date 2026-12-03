@@ -66,7 +66,8 @@ def dati_mancanti(parte: dict[str, Any]) -> list[str]:
 
 
 def parti_pat(cliente: dict[str, Any] | None, soggetti: Iterable[tuple[str, dict[str, Any]]],
-              posizione: str = "ricorrente", scelte: dict[str, str] | None = None) -> list[dict[str, Any]]:
+              posizione: str = "ricorrente", scelte: dict[str, str] | None = None,
+              *, includi_escluse: bool = False) -> list[dict[str, Any]]:
     """``soggetti``: coppie (ruolo IUSENTRA, dati del soggetto con ``id``); ``scelte``: {id: ruolo PAT o «escludi»}."""
     scelte = scelte or {}
     posizione = posizione or "ricorrente"
@@ -89,7 +90,7 @@ def parti_pat(cliente: dict[str, Any] | None, soggetti: Iterable[tuple[str, dict
     esito = []
     for parte in elenco:
         scelto = scelte.get(parte["id"])
-        if scelto == "escludi":
+        if scelto == "escludi" and not includi_escluse:
             continue
         if scelto:
             parte = {**parte, "ruolo": scelto, "sceltaAvvocato": True}

@@ -1093,7 +1093,8 @@ def analyze_quickorganizer_package(package: QuickOrganizerPackage) -> dict[str, 
             and not missing_core_tables
             and not missing_fields
             and bool(tavola)
-            and file_coverage["unassigned"] == 0
+            # La selezione nativa valida le assegnazioni esplicite prima dell’anteprima.
+            and file_coverage["unassigned"] == len(package.file_assignments)
         ),
     }
 

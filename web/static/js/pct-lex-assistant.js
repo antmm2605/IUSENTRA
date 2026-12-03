@@ -52,6 +52,7 @@
   var voiceBadge;
   var uploadInput;
   var attachmentsShelf;
+  var attachmentOriginals = new Map();
   var presetsShelf;
   var exportButton;
   var fullscreenButton;
@@ -154,9 +155,10 @@
   function linkHtml(label, url) {
     var documentUrl = String(url || '').replace(/%5f/gi, '_');
     var nativeDocument = /^\/fascicoli\/[a-zA-Z0-9_-]+\/documenti\/[a-zA-Z0-9_-]+\/visualizza$/.test(documentUrl);
+    var formDraft = /^\/(?:agenda\/nuovo|scadenziario\/nuova|clienti\/nuovo|soggetti\/nuovo)\?bozza_lex=[a-f0-9-]{36}$/.test(url);
     var safeUrl = escapeHtml(nativeDocument ? documentUrl : url);
     // La shell intercetta il collegamento nella finestra Lex e riusa il lettore del fascicolo.
-    return '<a href="' + safeUrl + '"' + (nativeDocument ? '' : ' target="_blank"') + ' rel="noopener noreferrer">' + escapeHtml(label || url) + '</a>';
+    return '<a href="' + safeUrl + '"' + (nativeDocument || formDraft ? '' : ' target="_blank"') + ' rel="noopener noreferrer">' + escapeHtml(label || url) + '</a>';
   }
 
   function renderInlineMarkdown(value) {
@@ -773,7 +775,40 @@
     var requiresConfirmation = !!(action && action.requires_confirmation);
     var prompt = String(action && action.prompt || '').trim();
     var confirmationLabel = requiresConfirmation ? '<small>Conferma richiesta</small>' : '';
-    var inner = '<i class="bi bi-' + escapeHtml(icon) + '"></i><span>' + escapeHtml(label) + '</span>' + confirmationLabel;
+    var inner = '<i aria-hidden="true" class="bi bi-' + escapeHtml(icon) + '"></i><span>' + escapeHtml(label) + '</span>' + confirmationLabel;
+    if (kind === 'fascicolo_form' && /^\/fascicoli\/nuovo\?[^#]+$/.test(url)) {
+      return '<button type="button" class="pct-ai-card-action" data-lex-fascicolo-form="' + escapeHtml(url) + '">' + inner + '</button>';
+    }
+    if (kind === 'riga_estratto_attivo' && /^#riga-bancaria-[a-f0-9]{16}$/.test(url)) {
+      return '<a class="pct-ai-card-action" href="' + escapeHtml(url) + '">' + inner + '</a>';
+    }
+    if (kind === 'agenda_import_file') {
+      var attachmentId = String(action.attachment_id || '');
+      if (!/^[a-f0-9]{32}$/.test(attachmentId)) return '';
+      return '<button type="button" class="pct-ai-card-action" data-lex-import-calendario="' + escapeHtml(attachmentId) + '">' + inner + '</button>';
+    }
+    if (kind === 'download') {
+      var bozzaRtf = /^\/template-atti\/compila\/[A-Za-z0-9_]{1,60}\/bozza-rtf\?/.test(url);
+      var documentoArchiviato = /^\/fascicoli\/[A-Za-z0-9_-]+\/documenti\/[A-Za-z0-9_-]+\/scarica(?:\?impronta=[a-f0-9]{64})?$/.test(url);
+      var versioneArchiviata = /^\/fascicoli\/[A-Za-z0-9_-]+\/documenti\/[A-Za-z0-9_-]+\/versioni\/(?:attuale|[1-9]\d{0,7})\/scarica\?impronta=[a-f0-9]{64}$/.test(url);
+      var allegatoCasella = /^\/email(?:-ordinaria)?\/messaggio\/[A-Za-z0-9_-]+\/allegato\/\d+\?(?:impronta=[a-f0-9]{64}&)?download=1$/.test(url);
+      var allegatoEml = /^\/fascicoli\/[A-Za-z0-9_-]+\/documenti\/[A-Za-z0-9_-]+\/allegati-eml\/\d+\?impronta=[a-f0-9]{64}&download=1$/.test(url);
+      var allegatoAuditPec = /^\/api\/pec\/messages\/[A-Za-z0-9_-]+\/attachments\/\d+\?impronta=[a-f0-9]{64}$/.test(url);
+      var archivioDeposito = /^\/api\/v1\/ui\/(?:amministrativo|tributario)\/fascicoli\/[A-Za-z0-9_-]+\/pacchetto\?revisione=[a-f0-9]{64}$/.test(url);
+      var elencoPartiPat = /^\/api\/v1\/ui\/amministrativo\/fascicoli\/[A-Za-z0-9_-]+\/excel-parti\/(?:ricorrente|resistente|controinteressato)\?revisione=[a-f0-9]{64}$/.test(url);
+      var moduloPat = /^\/api\/v1\/ui\/pat\/moduli\/preview\/[A-Za-z0-9_-]{24}\?download=1$/.test(url);
+      var esportazioneDatabase = url === '/admin/database/export';
+      var pacchettoPratiche = /^\/api\/v1\/ui\/import\/quickorganizer\/[a-f0-9]{32}\/(?:pacchetto|originale\/[0-9]+)$/.test(url);
+      var avviatorePratiche = /^\/api\/v1\/ui\/import\/quickorganizer\/preparazione\/[a-f0-9]{32}\/avviatore\.cmd\?lex=[a-f0-9]{24}$/.test(url);
+      if (!bozzaRtf && !documentoArchiviato && !versioneArchiviata && !allegatoCasella && !allegatoEml &&
+          !allegatoAuditPec && !archivioDeposito && !elencoPartiPat && !moduloPat &&
+          !esportazioneDatabase && !pacchettoPratiche && !avviatorePratiche) return '';
+      return '<a class="pct-ai-card-action" download href="' + escapeHtml(url) + '">' + inner + '</a>';
+    }
+    if (kind === 'document_tool') {
+      if (!documentToolUrl(url)) return '';
+      return '<a class="pct-ai-card-action" href="' + escapeHtml(url) + '">' + inner + '</a>';
+    }
     if (url) {
       return '<a class="pct-ai-card-action" href="' + escapeHtml(url) + '" target="_blank" rel="noopener noreferrer">' + inner + '</a>';
     }
@@ -920,6 +955,23 @@
           }
           if (type === 'timeline') {
             return renderTimelineBlock(block);
+          }
+          if (type === 'sentenza_pdf' || type === 'fatturazione_pdf' || type === 'preventivi_pdf') {
+            var pdf = String(block.href || '');
+            var percorsiPdf = {
+              fatturazione_pdf: /^\/fatturazione\/[a-zA-Z0-9_-]+\/pdf\?viewer=mobile$/,
+              preventivi_pdf: /^\/preventivi\/(?:p|conferimento)\/[a-zA-Z0-9_-]+\/pdf\?viewer=mobile$/,
+              sentenza_pdf: /^(?:\/fascicoli\/[^/?#%]+\/documenti\/[^/?#%]+\/(?:visualizza(?:\?impronta=[a-f0-9]{64})?|allegati-eml\/\d+\?impronta=[a-f0-9]{64})|\/email\/messaggio\/[a-zA-Z0-9_%.-]+\/allegato\/\d+(?:\?impronta=[a-f0-9]{64})?)(?:#page=[1-9][0-9]{0,5})?$/
+            };
+            var ammesso = percorsiPdf[type].test(pdf);
+            if (!ammesso) return '';
+            return '<iframe class="pct-ai-card" width="100%" height="400" loading="lazy" src="' +
+              escapeHtml(pdf) + '" title="' + escapeHtml(block.title || 'Anteprima PDF') + '"></iframe>';
+          }
+          if (type === 'document_text') {
+            return '<article class="pct-ai-card"><h4>' + escapeHtml(block.title || 'Documento') + '</h4>' +
+              '<p>' + escapeHtml(block.subtitle || '') + '</p><pre>' + escapeHtml(block.text || '') + '</pre>' +
+              renderBlockItems(block.items) + '</article>';
           }
           if (type === 'actions') {
             return renderActionsBlock(block);
@@ -2213,7 +2265,7 @@
           pageContext: state.pageContext || null,
           activeContext: state.activeContext || null,
           history: state.history.slice(-HISTORY_LIMIT),
-          attachments: state.attachments.slice(0, 4),
+          attachments: state.attachments.filter(function (item) { return !item.archive_only; }).slice(0, 4),
           savedAt: new Date().toISOString(),
         })
       );
@@ -2295,9 +2347,25 @@
     return choices;
   }
 
+  function documentToolUrl(href) {
+    return /^\/strumenti-legali\/\?tool=(?:impronta_documenti|confronta_testi|ocr_documento_word)$/.test(href);
+  }
+
+  function documentToolMemory(payload) {
+    var unified = unifiedChatPayload(payload);
+    var blocks = unified && Array.isArray(unified.renderer_blocks) ? unified.renderer_blocks : [];
+    var block = blocks.find(function (item) { return item && item.type === 'actions' && item.title === 'Strumento documentale'; });
+    var action = block && Array.isArray(block.items) && block.items.find(function (item) {
+      return item && item.kind === 'document_tool' && typeof item.href === 'string' && documentToolUrl(item.href)
+        && typeof item.label === 'string' && item.label.trim();
+    });
+    return action ? { kind: 'document_tool', href: action.href, label: action.label.trim().slice(0, 200) } : null;
+  }
+
   function answerStateMemory(payload) {
     var memory = {
       model_choices: modelChoicesMemory(payload),
+      document_tool: documentToolMemory(payload),
       confidence: payload.confidence,
       confidence_label: String(payload.confidenceLabel || payload.confidence_label || ''),
       confidence_reason: String(payload.confidenceReason || payload.confidence_reason || ''),
@@ -2306,6 +2374,9 @@
       warnings: Array.isArray(payload.warnings) ? payload.warnings.slice(0, 16) : [],
       disable_exports: Boolean(payload.disable_exports || payload.disableExports),
     };
+    if (typeof payload.riferimento_sentenza === 'string') {
+      memory.riferimento_sentenza = payload.riferimento_sentenza.slice(0, 300);
+    }
     var queryPage = payload.metadata && payload.metadata.query_page;
     if (queryPage && queryPage.has_more && typeof queryPage.continuation === 'string') {
       memory.query_continuation = queryPage.continuation.slice(0, 8192);
@@ -2325,6 +2396,12 @@
     if (choices.length) {
       payload.lex_unified_chat = { engine: 'Lex Template Atti', renderer_blocks: [{
         type: 'actions', title: 'Scegli il modello da produrre', items: choices,
+      }] };
+    }
+    var documentTool = payload.document_tool;
+    if (documentTool && documentTool.kind === 'document_tool' && documentToolUrl(documentTool.href)) {
+      payload.lex_unified_chat = { engine: 'Strumenti legali', renderer_blocks: [{
+        type: 'actions', title: 'Strumento documentale', items: [documentTool],
       }] };
     }
     if (payload.query_continuation) {
@@ -2377,6 +2454,7 @@
     state.currentBubble = null;
     state.pendingFocus = null;
     state.attachments = [];
+    attachmentOriginals.clear();
     state.contextWarmStarted = false;
     state.contextPrimed = false;
     renderConversation();
@@ -2394,6 +2472,7 @@
   }
 
   function removeAttachment(attachmentId) {
+    attachmentOriginals.delete(String(attachmentId || ''));
     state.attachments = state.attachments.filter(function (item) {
       return String(item.id || '') !== String(attachmentId || '');
     });
@@ -2402,54 +2481,161 @@
     setStatus(state.attachments.length ? 'Documento rimosso dal contesto di Lex.' : 'Nessun documento caricato al momento.');
   }
 
-  function handleAttachmentParseResult(payload) {
-    var parsed = Array.isArray(payload && payload.attachments) ? payload.attachments : [];
-    var errors = Array.isArray(payload && payload.errors) ? payload.errors : [];
-    state.attachments = state.attachments.concat(parsed).slice(0, 4);
-    renderAttachments();
-    saveConversationMemory();
-    if (errors.length && parsed.length) {
-      setStatus(parsed.length + ' documenti pronti, con ' + errors.length + ' file da verificare.');
-    } else if (errors.length) {
-      setStatus('Lex non ha potuto leggere ' + errors.length + ' documento/i.');
-    } else {
-      setStatus(parsed.length + ' documento/i pronti nel contesto di Lex.');
-    }
-  }
-
-  function handleUpload(event) {
-    var docs = documentsHelper();
-    var bridge = browserBridge();
-    if (!docs || !bridge || !bridgeConfig) {
-      setStatus('Parser documentale non disponibile in questo momento.');
+  function apriAnteprimaCalendario(attachmentId) {
+    var originale = attachmentOriginals.get(attachmentId);
+    if (!originale || !/\.ics$/i.test(originale.file.name)) {
+      setStatus('Il file ICS non è più disponibile. Allegalo di nuovo.');
       return;
     }
+    var form = document.createElement('form');
+    form.method = 'POST';
+    form.action = '/agenda/importa';
+    form.enctype = 'multipart/form-data';
+    form.hidden = true;
+    var file = document.createElement('input');
+    file.type = 'file';
+    file.name = 'file_ics';
+    var transfer = new DataTransfer();
+    transfer.items.add(originale.file);
+    file.files = transfer.files;
+    form.append(file);
+    var token = document.querySelector('meta[name="csrf-token"]');
+    var tokenCampo = document.querySelector('input[name="_csrf_token"]');
+    [
+      ['fase', 'upload'], ['modalita_import', 'file'], ['sorgente', 'generico'],
+      ['_csrf_token', token ? token.content : (tokenCampo ? tokenCampo.value : '')]
+    ].forEach(function (campo) {
+      var input = document.createElement('input');
+      input.type = 'hidden';
+      input.name = campo[0];
+      input.value = campo[1];
+      form.append(input);
+    });
+    document.body.append(form);
+    form.submit();
+  }
 
+  var limiteAllegatoLex = 12 * 1024 * 1024;
+
+  function pacchettoGrandeLex(file) {
+    return file.size > limiteAllegatoLex && /\.(?:zip|json|mdb)$/i.test(file.name);
+  }
+
+  async function caricaPacchettoLexABlocchi(file, onProgress) {
+    var base = '/api/v1/ui/import/quickorganizer/upload-session';
+    var token = document.querySelector('meta[name="csrf-token"]');
+    async function invia(url, body, json) {
+      var headers = { Accept: 'application/json' };
+      if (token && token.content) headers['X-CSRF-Token'] = token.content;
+      if (json) headers['Content-Type'] = 'application/json';
+      var response = await fetch(url, {
+        method: 'POST', credentials: 'same-origin', headers: headers, body: json ? JSON.stringify(body) : body,
+      });
+      var result = await response.json();
+      if (!response.ok || !result.ok) throw new Error(result.errore || 'Caricamento del pacchetto interrotto.');
+      return result;
+    }
+    var sessione = await invia(base, { filename: file.name, totalSize: file.size }, true);
+    var dimensione = sessione.chunkSizeBytes;
+    var totale = sessione.totalChunks;
+    if (!/^[a-f0-9]{32}$/.test(sessione.uploadId || '') || !Number.isSafeInteger(dimensione) || dimensione < 1 ||
+        totale !== Math.ceil(file.size / dimensione)) throw new Error('Sessione di caricamento non valida.');
+    var sessionUrl = base + '/' + sessione.uploadId;
+    for (var index = 0; index < totale; index += 1) {
+      var body = new FormData();
+      body.append('chunk', file.slice(index * dimensione, (index + 1) * dimensione), file.name);
+      body.append('index', String(index));
+      body.append('totalChunks', String(totale));
+      await invia(sessionUrl + '/chunk', body, false);
+      onProgress('Caricati ' + (index + 1) + ' blocchi su ' + totale + '.');
+    }
+    onProgress('IUSENTRA sta ricomponendo e verificando il pacchetto.');
+    var esito = await invia(sessionUrl + '/completa', { totalChunks: totale }, true);
+    if (!/^[a-f0-9]{32}$/.test(esito.importId || '')) throw new Error('Anteprima del pacchetto non disponibile.');
+    return esito.importId;
+  }
+
+  async function handleUpload(event) {
+    var sessionId = state.sessionId;
+    var docs = documentsHelper();
+    var bridge = browserBridge();
+    var selected = Array.prototype.slice.call((event && event.target && event.target.files) || []);
     var slots = Math.max(0, 4 - state.attachments.length);
-    var files = Array.prototype.slice.call((event && event.target && event.target.files) || []).slice(0, slots);
+    var boundedFiles = selected.slice(0, slots);
+    var files = boundedFiles.filter(function (file) { return file.size > 0 && (file.size <= limiteAllegatoLex || pacchettoGrandeLex(file)); });
+    if (uploadInput) uploadInput.value = '';
     if (!files.length) {
-      if (slots <= 0) {
-        setStatus('Puoi tenere al massimo 4 documenti contemporaneamente nel contesto di Lex.');
+      if (selected.length) {
+        setStatus(slots ? 'Scegli documenti fino a 12 MB oppure un pacchetto ZIP, JSON o MDB.' : 'Puoi tenere al massimo 4 documenti nella chat.');
       }
       return;
     }
 
     setStatus('Lex sta leggendo i documenti caricati...');
-    docs.parseAttachments({
-      files: files,
-      remoteHosted: Boolean(bridgeConfig && bridgeConfig.remoteHosted),
-      bridge: bridge,
-      config: bridgeConfig,
-    })
-      .then(handleAttachmentParseResult)
-      .catch(function (error) {
-        setStatus('Caricamento documenti non riuscito: ' + String((error && error.message) || 'errore sconosciuto'));
-      })
-      .finally(function () {
-        if (uploadInput) {
-          uploadInput.value = '';
-        }
+    var parsed = [];
+    var documenti = files.filter(function (file) { return !pacchettoGrandeLex(file); });
+    if (documenti.length && docs && bridge && bridgeConfig) {
+      try {
+        var result = await docs.parseAttachments({
+          files: documenti,
+          remoteHosted: Boolean(bridgeConfig.remoteHosted),
+          bridge: bridge,
+          config: bridgeConfig,
+        });
+        parsed = Array.isArray(result && result.attachments) ? result.attachments : [];
+      } catch {
+        // Il caricamento nel fascicolo rimane disponibile durante un errore del lettore.
+      }
+    }
+
+    var originals = await Promise.all(files.map(async function (file) {
+      if (pacchettoGrandeLex(file)) {
+        if (!window.crypto) return null;
+        var idPacchetto = Array.from(window.crypto.getRandomValues(new Uint8Array(16)), function (byte) {
+          return byte.toString(16).padStart(2, '0');
+        }).join('');
+        return { item: { id: idPacchetto, name: file.name, size_bytes: file.size, archive_only: true }, file: file };
+      }
+      var index = documenti.indexOf(file);
+      var sameFiles = files.filter(function (candidate) {
+        return candidate.name === file.name && candidate.size === file.size;
       });
+      var item = parsed.find(function (candidate) {
+        return candidate && candidate.id && candidate.name === file.name && candidate.size_bytes === file.size &&
+          (Number.isInteger(candidate.upload_index) ? candidate.upload_index === index : sameFiles.length === 1);
+      });
+      if (!window.crypto || !window.crypto.subtle) return item ? { item: item } : null;
+      try {
+        var digest = await window.crypto.subtle.digest('SHA-256', await file.arrayBuffer());
+        var hex = Array.from(new Uint8Array(digest), function (byte) {
+          return byte.toString(16).padStart(2, '0');
+        }).join('');
+        if (!item) {
+          var id = Array.from(window.crypto.getRandomValues(new Uint8Array(16)), function (byte) {
+            return byte.toString(16).padStart(2, '0');
+          }).join('');
+          item = { id: id, name: file.name, size_bytes: file.size, mime_type: file.type, archive_only: true };
+        }
+        return { item: item, file: file, sha256: hex };
+      } catch {
+        return item ? { item: item } : null;
+      }
+    }));
+
+    if (sessionId !== state.sessionId) return;
+    var disponibili = originals.filter(Boolean).slice(0, Math.max(0, 4 - state.attachments.length));
+    disponibili.forEach(function (record) {
+      state.attachments.push(record.item);
+      if (record.file) attachmentOriginals.set(String(record.item.id), record);
+    });
+    renderAttachments();
+    saveConversationMemory();
+    var soloArchivio = disponibili.filter(function (record) { return record.item.archive_only; }).length;
+    var saltati = selected.length - disponibili.length;
+    var esito = disponibili.length ? 'File aggiunti alla chat: ' + disponibili.length + '.' : 'Nessun file aggiunto.';
+    if (soloArchivio) esito += ' Disponibili per l’archiviazione senza testo estratto: ' + soloArchivio + '.';
+    if (saltati) esito += ' File esclusi: ' + saltati + '.';
+    setStatus(esito);
   }
 
   function autoResize() {
@@ -2600,6 +2786,11 @@
     }
     var explicitMode = String(state.pageContext && state.pageContext.mode || '').trim();
     var mode = explicitMode || chatModeFromPageContext(payload.page_context);
+    var fontiDocumento = state.attachments.filter(function (item) { return !item.archive_only; });
+    var allegatiArchivio = state.attachments.flatMap(function (item) {
+      var original = attachmentOriginals.get(String(item.id || ''));
+      return original ? [{ id: item.id, name: item.name, size_bytes: item.size_bytes, archive_sha256: original.sha256 }] : [];
+    });
     var requestPayload = {
       session_id: payload.session_id,
       messages: messagesPayload,
@@ -2608,22 +2799,29 @@
       page_context: payload.page_context,
       page_path: payload.page_path,
       active_context: payload.active_context,
-      attachments: state.attachments.slice(),
+      attachments: fontiDocumento,
+      archive_attachments: allegatiArchivio,
       mode: mode,
       page_section: payload.page_context || mode,
     };
+    var turnoPrecedente = state.history[state.history.length - 2];
+    var rispostaPrecedente = turnoPrecedente && turnoPrecedente.role === 'assistant'
+      && turnoPrecedente.meta && turnoPrecedente.meta.answerState;
+    if (rispostaPrecedente && rispostaPrecedente.riferimento_sentenza) {
+      requestPayload.riferimento_sentenza = rispostaPrecedente.riferimento_sentenza;
+    }
     // Il pulsante trasporta il cursore opaco; il backend verifica domanda,
     // filtri, studio e permessi, senza duplicare qui i nomi dei domini.
     if (state.queryContinuation) {
       requestPayload.query_continuation = state.queryContinuation;
     }
     state.queryContinuation = null;
-    if (state.attachments.length) {
+    if (fontiDocumento.length) {
       var docs = documentsHelper();
       requestPayload.attachment_question = currentText;
       requestPayload.attachment_request_mode = 'document_question';
       if (docs && docs.buildPromptBlock) {
-        requestPayload.attachment_prompt_block = docs.buildPromptBlock(state.attachments);
+        requestPayload.attachment_prompt_block = docs.buildPromptBlock(fontiDocumento);
       }
     }
     if (state.freeWebEnabled && !requestPayload.query_continuation) {
@@ -2737,13 +2935,13 @@
     return state.runtimeStatusPromise;
   }
 
-  function sendLocal(text) {
+  async function sendLocal(text) {
     var publicProtocol = Boolean(state.freeWebEnabled);
     var payload = buildChatRequestPayload(text);
     var referenceLabel = state.pendingFocus && state.pendingFocus.focusLabel ? String(state.pendingFocus.focusLabel) : '';
     var finished = false;
 
-    function finish(finalPayload, ok) {
+    function finish(finalPayload, ok, transient) {
       if (finished) {
         return;
       }
@@ -2751,19 +2949,124 @@
       if (ok === false) finalPayload.disableExports = true;
       var scrollState = captureConversationScroll();
       setAnswerPayload(state.currentBubble, finalPayload);
-      var historyMeta = { topic: state.pendingFocus && state.pendingFocus.topic || '',
-        referenceLabel: Object.prototype.hasOwnProperty.call(finalPayload, 'referenceLabel') ? finalPayload.referenceLabel : referenceLabel };
-      if (ok === false) historyMeta.requestFailed = true;
-      var publicMemory = publicAnswerMemory(finalPayload);
-      if (publicMemory) historyMeta.publicAnswer = publicMemory;
-      else historyMeta.answerState = answerStateMemory(finalPayload);
-      state.history.push({ role: 'assistant', content: finalPayload.answer, meta: historyMeta });
-      saveConversationMemory();
+      if (!transient) {
+        var historyMeta = { topic: state.pendingFocus && state.pendingFocus.topic || '',
+          referenceLabel: Object.prototype.hasOwnProperty.call(finalPayload, 'referenceLabel') ? finalPayload.referenceLabel : referenceLabel };
+        if (ok === false) historyMeta.requestFailed = true;
+        var publicMemory = publicAnswerMemory(finalPayload);
+        if (publicMemory) historyMeta.publicAnswer = publicMemory;
+        else historyMeta.answerState = answerStateMemory(finalPayload);
+        state.history.push({ role: 'assistant', content: finalPayload.answer, meta: historyMeta });
+        saveConversationMemory();
+      }
       speakAnswer(finalPayload.answer);
       finalizeThinkingFeedback(ok !== false);
       finalizeRequest(ok === false
         ? 'Richiesta non completata: consulta l’esito della richiesta.'
         : undefined, scrollState);
+    }
+
+    var aBlocchi = /^conferma caricamento a blocchi del pacchetto pratiche ([a-f0-9]{32})$/i.exec(text);
+    var pacchettoLocale = aBlocchi && attachmentOriginals.get(aBlocchi[1].toLowerCase());
+    if (pacchettoLocale && pacchettoGrandeLex(pacchettoLocale.file)) {
+      try {
+        var importId = await caricaPacchettoLexABlocchi(pacchettoLocale.file, setStatus);
+        attachmentOriginals.delete(aBlocchi[1].toLowerCase());
+        finish({ answer: 'Pacchetto conservato. Apri l’anteprima prima di importare.',
+          lex_unified_chat: { engine: 'Importa pratiche', renderer_blocks: [{ type: 'actions',
+            title: 'Pacchetto controllato', items: [{ label: 'Apri anteprima e stato',
+              prompt: 'Mostra l’anteprima del pacchetto pratiche ID ' + importId }] }] } }, true);
+      } catch (error) {
+        finish({ answer: error.message || 'Il caricamento del pacchetto non è riuscito.' }, false, true);
+      }
+      return;
+    }
+
+    var archivio = /^conferma (?:archiviazione allegato|caricamento immagine sito|caricamento pacchetto pratiche) [a-f0-9]{24} ([a-f0-9]{32})$/i.exec(text);
+    var letturaIcs = /^mostra gli eventi del file ICS ID ([a-f0-9]{32})(?: pagina [1-9]\d{0,3})?[.!?]?$/i.exec(text);
+    var importaIcs = /^importa gli eventi [1-9]\d{0,3}(?: *, *[1-9]\d{0,3}){0,49} del file ICS ID ([a-f0-9]{32})[.!?]?$/i.exec(text);
+    var fileRichiesto = archivio || letturaIcs || importaIcs;
+    var originale = fileRichiesto && attachmentOriginals.get(fileRichiesto[1].toLowerCase());
+    if (originale && documentsHelper()) {
+      try {
+        var filePayload = await documentsHelper().fileToPayload(originale.file);
+        payload.archive_file = filePayload.content_base64.split(',', 2)[1] || '';
+      } catch {
+        finish({ answer: 'Il file originale non è leggibile. Allegalo di nuovo.' }, false, true);
+        return;
+      }
+    }
+
+    if (!publicProtocol && !payload.attachments?.length && typeof window.iusentraLexRiconciliazione === 'function') {
+      var rispostaBancaria = window.iusentraLexRiconciliazione(text);
+      if (rispostaBancaria) {
+        rispostaBancaria.disableExports = true;
+        rispostaBancaria.referenceLabel = '';
+        finish(rispostaBancaria, true, true);
+        return;
+      }
+    }
+
+    var mutazioneAnagrafica = /^(?:(?:crea|registra|aggiungi) (?:un )?(?:nuovo )?(?:cliente|soggetto)(?:\s|$)|(?:elimina|cancella) (?:la scheda del |il )?(?:soggetto|cliente)\s|(?:elimina|cancella) (?:i )?(?:soggetti|clienti)\s|(?:modifica|aggiorna) (?:la scheda del |l['’]anagrafica del )(?:soggetto|cliente)(?:\s|$)|conferma (?:creazione (?:soggetto|cliente)|eliminazione soggetto|modifica (?:scheda soggetto|anagrafica cliente)|eliminazione multipla soggetti|eliminazione anagrafica client[ei]) )/i.test(text);
+    var elencoSoggetti = /^(?:elenca(?:mi)?|mostra(?:mi)?|cerca(?:mi)?) (?:i )?soggetti(?:\s|[.!?]?$)/i.test(text);
+    var procedimentiCliente = /^(?:(?:aggiungi|registra|annota) (?:un |il )?procedimento (?:per il|del|al) cliente|(?:elenca(?:mi)?|mostra(?:mi)?|leggi(?:mi)?) (?:i )?procedimenti del cliente|conferma aggiunta procedimento cliente)\b/i.test(text);
+    var noteFaldone = /^(?:(?:elenca(?:mi)?|mostra(?:mi)?|leggi(?:mi)?) (?:le )?note del faldone del cliente|(?:aggiorna|imposta|sostituisci) (?:la )?nota (?:della sezione .+? )?del faldone del cliente|conferma aggiornamento nota faldone)\b/i.test(text);
+    var zipCartellaCliente = /^(?:scarica|esporta|genera) (?:lo |il |la )?(?:zip (?:della |del )?(?:cartella|faldone)|(?:cartella|faldone) in zip) del cliente\b/i.test(text);
+    var invitiPortale = /^(?:(?:mostra(?:mi)?|elenca(?:mi)?|leggi(?:mi)?) (?:gli )?inviti (?:del|al) portale del cliente|(?:crea|predisponi|genera) (?:un |l['’])?invito al portale (?:del|per il) cliente|revoca (?:l['’])?invito (?:del|al) portale|conferma (?:creazione|revoca) invito portale)\b/i.test(text);
+    var documentiPortale = /^(?:(?:elenca(?:mi)?|mostra(?:mi)?|leggi(?:mi)?) (?:le )?richieste di documenti (?:del|nel) portale del fascicolo|(?:richiedi|chiedi) (?:il documento )?[«“"].+?[»”"] (?:nel|dal) portale del fascicolo|conferma richiesta documento portale)\b/i.test(text);
+    var archivioPortale = /^(?:(?:elenca(?:mi)?|mostra(?:mi)?|leggi(?:mi)?) (?:i )?documenti (?:(?:del|nel) portale clienti|ricevuti (?:del|nel) portale(?: clienti)?) del fascicolo|(?:mostra(?:mi)?|apri|scarica|leggi(?:mi)?|sintetizza) (?:il )?documento .+? (?:del|nel) portale(?: clienti)? del fascicolo)\b/i.test(text);
+    var revisionePortale = /^(?:(?:approva|respingi|rifiuta) (?:il )?documento .+? (?:nel|del) portale clienti del fascicolo|conferma revisione documento portale)\b/i.test(text);
+    var conversazionePortale = /^(?:(?:mostra(?:mi)?|leggi(?:mi)?|elenca(?:mi)?) (?:la conversazione|i messaggi)|(?:esporta|scarica) (?:la conversazione|lo storico dei messaggi)) (?:del|nel) portale clienti del fascicolo\b/i.test(text);
+    var invioPortale = /^(?:(?:invia|pubblica) (?:un |il )?messaggio [«“"][\s\S]+[»”"] (?:nel|sul) portale clienti del fascicolo|conferma invio messaggio portale)\b/i.test(text);
+    var appuntamentiPortale = /^(?:(?:elenca(?:mi)?|mostra(?:mi)?|leggi(?:mi)?) (?:gli )?appuntamenti (?:del|nel) portale clienti del fascicolo|(?:proponi|crea|fissa) (?:un |l['’])?appuntamento [«“"].+?[»”"] (?:nel|sul) portale clienti del fascicolo|conferma appuntamento portale cliente)\b/i.test(text);
+    var impostazioniPortale = /^(?:(?:mostra(?:mi)?|leggi(?:mi)?|elenca(?:mi)?|modifica|aggiorna|imposta) (?:le )?impostazioni del portale clienti|conferma impostazioni portale clienti)\b/i.test(text);
+    var riepilogoPortale = /^(?:(?:elenca(?:mi)?|mostra(?:mi)?|leggi(?:mi)?) (?:i )?(?:riepiloghi finali|pacchetti finali) (?:del|nel) portale clienti del fascicolo|(?:prepara|crea|genera) (?:il )?(?:riepilogo finale|pacchetto finale) (?:del|nel) portale clienti del fascicolo|conferma riepilogo finale portale cliente)\b/i.test(text);
+    var firmePortale = /^(?:(?:elenca(?:mi)?|mostra(?:mi)?|leggi(?:mi)?) (?:le )?richieste (?:di )?firma (?:del|nel) portale clienti del fascicolo|richiedi (?:la )?firma (?:del|per il) (?:documento|pdf archiviato) id|conferma richiesta firma portale cliente)\b/i.test(text);
+    var privacyPortale = /^(?:elenca(?:mi)?|mostra(?:mi)?|leggi(?:mi)?) (?:(?:i )?consensi (?:privacy )?(?:del|nel)|(?:l['’])?informativa (?:privacy )?(?:corrente (?:del|nel)|registrata del consenso id [a-z0-9_-]+ nel)) portale clienti del fascicolo\b/i.test(text);
+    var questionariPortale = /^(?:elenca(?:mi)?|mostra(?:mi)?|leggi(?:mi)?) (?:(?:i |le )?(?:questionari|sondaggi|valutazioni)|(?:il )?questionario id [a-z0-9_-]+) (?:del|nel) portale clienti del fascicolo\b/i.test(text);
+    var mutazioneScadenza = /^(?:(?:completa|chiudi|(?:segna|marca) come (?:completata|adempiuta)) (?:la )?scadenza|(?:sposta|aggiorna|cambia) (?:la )?(?:data (?:della )?)?scadenza|(?:elimina|cancella|modifica) (?:la )?scadenza|(?:crea|aggiungi|registra) (?:una )?scadenza|conferma (?:completamento|nuova data|creazione|eliminazione|modifica) scadenza)\b/i.test(text);
+    var calcoloScadenza = /^(?:calcola (?:un |il )?termine(?: (?:dello scadenziario|processuale))? dal |(?:elenca|mostra) (?:i )?(?:preset|profili) (?:dei termini|dello scadenziario)\b)/i.test(text);
+    var dettaglioScadenza = /^(?:mostra(?:mi)?|leggi|apri) (?:(?:il dettaglio|i dettagli) della |la fonte della |la )?scadenza\s+/i.test(text);
+    var esportaScadenze = /^(?:esporta|scarica) (?:tutte )?(?:le )?scadenze\b.*\b(?:csv|pdf|ics|ical)[.!?]?$/i.test(text);
+    var completaScadenze = /^(?:(?:completa|chiudi) (?:le )?scadenze|conferma completamento scadenze)\b/i.test(text);
+    var esitoUdienza = /^(?:(?:registra|mostra(?:mi)?|leggi) (?:l['’])?esito (?:dell['’])?udienza|conferma esito udienza)\b/i.test(text);
+    var avviaUdienza = /^(?:(?:avvia (?:la )?preparazione (?:dell['’])?udienza|prepara (?:l['’])?udienza) (?:id |del )|conferma preparazione udienza\b)/i.test(text);
+    var passiUdienza = /^(?:(?:mostra|leggi|aggiorna|modifica|archivia|elimina) (?:la )?preparazione (?:dell['’])?udienza id |(?:elenca|mostra) (?:le )?preparazioni (?:d['’])?udienza\b|conferma aggiornamento preparazione udienza\b)/i.test(text);
+    var verbaleUdienza = /^(?:(?:crea|mostra|apri) (?:il )?(?:documento del )?verbale (?:della )?preparazione (?:dell['’])?udienza id |conferma documento verbale udienza\b)/i.test(text);
+    var dettaglioAppuntamento = /^(?:mostra(?:mi)?|leggi|apri) (?:(?:il dettaglio|i dettagli) (?:dell['’]|del )|l['’]|il )?(?:appuntamento|udienza)\s+/i.test(text);
+    var mutazioneAppuntamento = /^(?:(?:sposta|rinvia|riprogramma|conferma|annulla|completa|riapri|modifica|aggiorna|elimina|cancella|segna come rinviato) (?:il |l['’])?appuntamento|conferma (?:spostamento|stato|modifica|eliminazione) appuntamento)\b/i.test(text);
+    var creaAppuntamento = /^(?:(?:crea|fissa|prenota|registra) (?:un |una |un['’])?(?:appuntamento|udienza|promemoria)|conferma creazione appuntamento)\b/i.test(text);
+    var registraOreLavorate = /^(?:registra|aggiungi)\s+\d{1,6}\s+(?:minuti|ore)\s+(?:di lavoro\s+)?per\s+["«“]/i.test(text);
+    var statoVoceTimesheet = /^(?:(?:valida|annulla|riapri) (?:la )?voce (?:del )?timesheet|conferma stato voce timesheet)\b/i.test(text);
+    var propostaTimesheet = /^(?:(?:esamina|conferma|scarta|esegui decisione) (?:la )?proposta (?:del )?timesheet)\b/i.test(text);
+    var timerTimesheet = /^(?:(?:avvia|modifica|mostra|leggi|pausa|sospendi|riprendi|ferma|scarta) (?:il )?timer|conferma scarto timer)\b/i.test(text);
+    var prioritaStudio = /^(?:(?:mostra(?:mi)?|apri|leggi|segna (?:come )?letta) (?:la )?priorit[àa] id |(?:mostra(?:mi)?|elenca(?:mi)?|quali sono) (?:le )?priorit[àa] dello studio)/i.test(text);
+    var ricercaStudio = /^(?:cerca(?:mi)?|trova(?:mi)?|ricerca) (?:(?:nel|nello) studio|negli archivi dello studio)\s/i.test(text);
+    var aggiornaRicerca = /^(?:(?:aggiorna|ricostruisci) (?:l['’]indice )?.*ricerca|conferma aggiornamento indice ricerca)\b/i.test(text);
+    var azioneOggi = /^(?:(?:accetta|avvia|completa|rifiuta|rinvia|delega) (?:l['’])?attività (?:di oggi|del piano del giorno)|conferma stato attività oggi)\b/i.test(text);
+    var propostaOggi = /^proponi (?:un[ao]? )?(?:compito|scadenza|appuntamento|bozza PEC) (?:per|da) (?:l['’])?attività (?:di oggi|del piano del giorno)\b/i.test(text);
+    var dettaglioOggi = /^(?:mostra(?:mi)?|leggi|apri) (?:il dettaglio dell['’]attività|(?:le )?fonti dell['’]attività) (?:di oggi|del piano del giorno)\b/i.test(text);
+    var aggiornamentoOggi = /^(?:(?:aggiorna|ricostruisci) (?:il )?piano (?:del giorno|di oggi)|(?:mostra(?:mi)?|controlla|leggi) (?:lo )?stato dell['’]aggiornamento (?:di oggi|del piano del giorno))\b/i.test(text);
+    var coperturaOggi = /^(?:mostra(?:mi)?|controlla|leggi) (?:la )?(?:copertura|stato) delle fonti (?:di oggi|del piano del giorno)\b/i.test(text);
+    var anteprimaOggi = /^(?:mostra(?:mi)?|calcola|consulta) (?:l['’])?anteprima del piano\b/i.test(text);
+    var arretratoOggi = /^(?:mostra(?:mi)?|elenca(?:mi)?|leggi|consulta) (?:le )?(?:attività arretrate|l['’]arretrato|arretrato) (?:di oggi|del piano del giorno)\b/i.test(text);
+    var codaPanoramica = /^(?:mostra(?:mi)?|elenca|leggi|consulta) (?:cosa lavorare adesso in panoramica|la coda della panoramica|la voce della panoramica id)\b/i.test(text);
+    var schedaPanoramica = /^(?:mostra(?:mi)?|elenca|leggi|consulta) (?:la scheda )?(?:azioni urgenti di oggi|operazioni di oggi|agenda|pec|email ordinarie|messaggi dei clienti|pres[iì]di di notifica|incassi da seguire|parcelle da incassare|conferimenti mancanti|fascicoli prioritari) (?:della|in) panoramica\b/i.test(text);
+    var distribuzionePanoramica = /^(?:mostra(?:mi)?|leggi|consulta) (?:la )?(?:scheda )?(?:distribuzione delle scadenze|scadenze per priorità) (?:della|in) panoramica\b/i.test(text);
+    var economicoPanoramica = /^(?:mostra(?:mi)?|leggi|consulta) (?:il )?(?:riepilogo|quadro) economico (?:della|in) panoramica\b/i.test(text);
+    var registraIncasso = /^(?:registra (?:un |l['’])?incasso |conferma (?:registrazione|storno) incasso |storna (?:il )?movimento id |(?:elenca|mostra(?:mi)?|leggi) (?:gli )?incassi della parcella id )/i.test(text);
+    var anagrafichePanoramica = /^(?:mostra(?:mi)?|leggi|consulta) (?:le |la scheda )?anagrafiche (?:ancora )?da completare (?:della|in) panoramica\b/i.test(text);
+    var suggerimentiPanoramica = /^(?:mostra(?:mi)?|leggi|consulta) (?:i )?suggerimenti(?: (?:di )?lex)? (?:della|in) panoramica\b/i.test(text);
+    var salvaConferimento = /^(?:salva (?:il )?conferimento dal preventivo id |conferma salvataggio conferimento |(?:registra|annota)(?: in chat)? la firma gi[àa] apposta (?:sul|del) conferimento id |conferma firma già apposta |(?:registra|annota)(?: in chat)? l['’]accettazione(?: in studio)? del preventivo id |conferma accettazione in studio )/i.test(text);
+    var registroAudit = /^(?:(?:mostra(?:mi)?|elenca(?:mi)?|leggi|esporta) (?:il )?registro (?:delle )?attivit[àa] degli utenti|(?:mostra(?:mi)?|leggi|apri) (?:il )?evento (?:audit|del registro attività) id )/i.test(text);
+    var registroTrattamenti = /^(?:(?:crea|registra) (?:un )?(?:nuovo )?trattamento privacy|conferma (?:nuovo|eliminazione|modifica) trattamento|(?:elimina|modifica) (?:il )?trattamento (?:privacy )?id)\b|^(?:mostra(?:mi)?|leggi|consulta|elenca|apri) (?:il )?(?:(?:riepilogo del )?registro (?:dei )?trattamenti|trattamento (?:privacy )?id)\b/i.test(text);
+    var modificaPermessi = /^(?:(?:concedi|nega|ripristina) (?:il )?permesso |conferma modifica permesso )/i.test(text);
+    if (!modificaPermessi && !registroTrattamenti && !registroAudit && !salvaConferimento && !suggerimentiPanoramica && !anagrafichePanoramica && !registraIncasso && !economicoPanoramica && !distribuzionePanoramica && !schedaPanoramica && !codaPanoramica && !arretratoOggi && !anteprimaOggi && !coperturaOggi && !aggiornamentoOggi && !dettaglioOggi && !propostaOggi && !azioneOggi && !aggiornaRicerca && !ricercaStudio && !prioritaStudio && !timerTimesheet && !propostaTimesheet && !statoVoceTimesheet && !registraOreLavorate && !creaAppuntamento && !mutazioneAppuntamento && !dettaglioAppuntamento && !verbaleUdienza && !passiUdienza && !avviaUdienza && !esitoUdienza && !completaScadenze && !esportaScadenze && !dettaglioScadenza && !calcoloScadenza && !mutazioneScadenza && !questionariPortale && !privacyPortale && !firmePortale && !riepilogoPortale && !impostazioniPortale && !appuntamentiPortale && !invioPortale && !conversazionePortale && !revisionePortale && !archivioPortale && !documentiPortale && !invitiPortale && !mutazioneAnagrafica && !elencoSoggetti && !procedimentiCliente && !noteFaldone && !zipCartellaCliente && !publicProtocol && !payload.attachments?.length && typeof window.iusentraLexMenu === 'function') {
+      var rispostaMenu = window.iusentraLexMenu(text);
+      if (rispostaMenu) {
+        finish({ answer: rispostaMenu, disable_exports: true, referenceLabel: '' }, true);
+        return;
+      }
     }
 
     return fetch(widget.dataset.chatUrl || '/api/assistente/chat', {
@@ -2916,7 +3219,7 @@
         context_label: currentPageContextPayload().context_label,
         page_context: currentPageContextPayload().page_context,
         page_path: currentPageContextPayload().page_path,
-        attachments: state.attachments.slice(),
+        attachments: state.attachments.filter(function (item) { return !item.archive_only; }),
       })
       .then(function (prepared) {
         if (prepared && Object.prototype.hasOwnProperty.call(prepared, 'focus_label')) {
@@ -3779,6 +4082,11 @@
     }
     event.preventDefault();
     applyLexPageContext(detail, { open: true });
+    var prefill = isExplicitTrigger && String(trigger.dataset.lexPrefill || '').trim();
+    if (prefill && input && !input.value.trim()) {
+      input.value = prefill.slice(0, 500);
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+    }
   }
 
   function bindEvents() {
@@ -3835,6 +4143,17 @@
     }
     if (messages) {
       messages.addEventListener('click', function (event) {
+        var importCalendario = event.target.closest('[data-lex-import-calendario]');
+        if (importCalendario) {
+          apriAnteprimaCalendario(importCalendario.getAttribute('data-lex-import-calendario') || '');
+          return;
+        }
+        var formButton = event.target.closest('[data-lex-fascicolo-form]');
+        if (formButton) {
+          var formHref = formButton.getAttribute('data-lex-fascicolo-form') || '';
+          if (/^\/fascicoli\/nuovo\?[^#]+$/.test(formHref)) window.location.assign(formHref);
+          return;
+        }
         var actionButton = event.target.closest('[data-lex-action]');
         if (actionButton && input) {
           if (state.streaming) {

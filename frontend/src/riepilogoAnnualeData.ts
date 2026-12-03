@@ -44,8 +44,11 @@ export function validateRiepilogoAnnuale(payload: unknown, anno: number): Riepil
   return payload as RiepilogoAnnualeData
 }
 
-export async function getRiepilogoAnnuale(anno: number, startup: boolean, signal: AbortSignal): Promise<RiepilogoAnnualeData> {
-  const response = await fetch(`/api/v1/ui/prima-nota/riepilogo?anno=${anno}${startup ? '&startup=1' : ''}`, { credentials: 'same-origin', signal, headers: { Accept: 'application/json' } })
+export async function getRiepilogoAnnuale(anno: number, startup: boolean, signal: AbortSignal, periodicita: 'mensile' | 'trimestrale' = 'trimestrale'): Promise<RiepilogoAnnualeData> {
+  const query = new URLSearchParams({ anno: String(anno) })
+  if (startup) query.set('startup', '1')
+  if (periodicita === 'mensile') query.set('periodicita', periodicita)
+  const response = await fetch('/api/v1/ui/prima-nota/riepilogo?' + query.toString(), { credentials: 'same-origin', signal, headers: { Accept: 'application/json' } })
   if (!response.ok) throw new Error('Riepilogo non disponibile. Riprova il caricamento.')
   return validateRiepilogoAnnuale(await response.json(), anno)
 }

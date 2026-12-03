@@ -143,4 +143,16 @@ def _frase(voci: list, incassi: dict[str, Any]) -> str:
     return frase[0].upper() + frase[1:]
 
 
-__all__ = ["costruisci", "oggi_roma"]
+def costruisci_per_richiesta(*, puo: Callable[[str], bool]) -> dict[str, Any]:
+    from web import helpers
+    from web.services.controllo_studio_presidi import righe_presidi
+
+    fonti = {
+        "fascicoli": helpers.get_fascicoli, "scadenziario": helpers.get_scadenziario, "agenda": helpers.get_agenda,
+        "wizard_pro": helpers.get_wizard_pro, "email_pec": helpers.get_email_pec, "messaggi": helpers.get_messaggi,
+        "fatturazione": helpers.get_fatturazione, "clienti": helpers.get_clienti,
+    }
+    return costruisci(fonti, presidi_notifiche=righe_presidi, puo=puo)
+
+
+__all__ = ["costruisci", "costruisci_per_richiesta", "oggi_roma"]

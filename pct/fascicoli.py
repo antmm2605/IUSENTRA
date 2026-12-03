@@ -104,6 +104,41 @@ _DOCUMENTO_SEMANTIC_DEDUPE_TIPI = {
 }
 
 
+
+class MetadatiDocumentoObsoleti(ValueError):
+    """Il documento o i suoi metadati sono cambiati dopo la proposta."""
+
+
+def revisione_metadati_documento(documento) -> tuple:
+    return (*revisione_rinomina_documento(documento), documento.eliminato_il, documento.note,
+            documento.data_documento, tuple(documento.tags or ()))
+
+
+
+class StatoCestinoDocumentoObsoleto(ValueError):
+    """Il documento selezionato ha cambiato stato dopo la proposta."""
+
+
+def revisione_cestino_documento(documento) -> tuple[str, str, str, str]:
+    return (*revisione_rinomina_documento(documento), documento.eliminato_il)
+
+
+
+def verifica_sostituzione_allegato(documento, originale: bytes, nuovo_nome: str) -> None:
+    from pct.document_signature_state import document_bytes_have_real_digital_signature
+
+    estensione = _estensione_documento(documento.nome).lower()
+    if (str(documento.fonte_documento or "").upper() in {"PORTALE_TELEMATICO", "PST", "POLISWEB", "PEC_CANCELLERIA"}
+            or documento.id_documento_portale or documento.nome_portale or documento.id_cat_portale
+            or documento.id_repeatto_portale or documento.msg_id_portale):
+        raise ValueError("Il documento proviene da un portale o dalla cancelleria. Puoi archiviare l’allegato come documento distinto.")
+    if (documento.firmato_digitalmente or estensione.endswith((".p7m", ".enc"))
+            or document_bytes_have_real_digital_signature(originale, documento.nome)):
+        raise ValueError("Il documento è firmato o imbustato. Puoi archiviare l’allegato come documento distinto.")
+    if _estensione_documento(nuovo_nome).lower() != estensione:
+        raise ValueError("Per sostituire questo documento scegli un allegato con la stessa estensione.")
+
+
 def _normalizza_nome_documento_dedupe(nome: str) -> str:
     value = Path(str(nome or "")).name.strip().casefold()
     value = re.sub(r"\s+", " ", value)
@@ -194,6 +229,14 @@ def _estensione_documento(nome_file: str) -> str:
         inner = Path(nome[:-4]).suffix
         return f"{inner}.p7m" if inner else ".p7m"
     return Path(nome).suffix
+
+
+class DocumentoRinominatoNelFrattempo(ValueError):
+    """La versione scelta per la rinomina non è più quella attuale."""
+
+
+def revisione_rinomina_documento(documento) -> tuple[str, str, str]:
+    return documento.nome, documento.percorso, documento.hash_sha256
 
 
 def _normalizza_nome_documento(nuovo_nome: str, nome_corrente: str) -> str:
@@ -680,6 +723,11 @@ class EsitoDepositoPCT:
     fonte_portale: str = ""                                   # PolisWeb / PDP / PAT
     servizio_portale: str = ""                                # servizio ufficiale sorgente (es. DocumentiFascicolo)
     busta_path: str = ""                                      # percorso busta .enc locale
+
+    @property
+    def revisione(self) -> str:
+        snapshot = json.dumps(self.to_dict(), sort_keys=True, ensure_ascii=False, separators=(",", ":"))
+        return hashlib.sha256(snapshot.encode("utf-8")).hexdigest()
 
     def to_dict(self) -> dict:
         return {
@@ -2407,6 +2455,7 @@ class GestioneFascicoli:
         aggiorna_contenuto_portale: bool = False,
         firma_portale: Optional[dict] = None,
         salvataggio_mirato: bool = False,
+        deduplica_per_nome: bool = True,
     ) -> Documento:
         """
         Aggiunge un documento al fascicolo salvandolo su disco.
@@ -2454,7 +2503,7 @@ class GestioneFascicoli:
         # Per il PST il riferimento ministeriale identifica il documento. Due
         # PDF con lo stesso nome e tipo, ma con riferimenti ufficiali diversi,
         # devono rimanere due documenti distinti nel fascicolo.
-        incoming_semantic_key = "" if incoming_portal_identity else _documento_semantic_identity_key(incoming_probe)
+        incoming_semantic_key = "" if incoming_portal_identity or not deduplica_per_nome else _documento_semantic_identity_key(incoming_probe)
         incoming_name_key = _documento_identity_name_key(incoming_probe)
         if incoming_portal_identity:
             existing_doc = next(
@@ -2467,12 +2516,14 @@ class GestioneFascicoli:
                     doc
                     for doc in f.documenti
                     if (
-                        incoming_name_key
+                        (deduplica_per_nome or not doc.eliminato_il)
+                        and incoming_name_key
                         and incoming_name_key == _documento_identity_name_key(doc)
                         and str(getattr(doc, "hash_sha256", "") or "").strip().casefold() == sha256.casefold()
                     )
                     or (
-                        incoming_name_key
+                        (deduplica_per_nome or not doc.eliminato_il)
+                        and incoming_name_key
                         and incoming_name_key == _documento_identity_name_key(doc)
                         and raw_sha256
                         and str(getattr(doc, "hash_contenuto_sha256", "") or "").strip().casefold()
@@ -2723,6 +2774,7 @@ class GestioneFascicoli:
         hash_contenuto_sha256: str = "",
         nome_originale: str | None = None,
         salvataggio_mirato: bool = False,
+        revisione_attesa: tuple[str, str, str, str] | None = None,
     ) -> "Documento":
         """
         Sostituisce il file di un documento esistente mantenendo lo storico
@@ -2731,10 +2783,36 @@ class GestioneFascicoli:
         ``nome_originale``: il nome mostrato all'avvocato quando cambia anche il formato (bozza HTML diventata PDF);
         ``salvataggio_mirato``: salva il solo fascicolo (archivio caricato in parte, lavori in sfondo).
         """
+        if revisione_attesa is not None and self._studio_db is not None:
+            corrente = self._carica_singolo(id_fasc)
+            if corrente is None:
+                raise KeyError(f"Fascicolo '{id_fasc}' non trovato.")
+            self._fascicoli[id_fasc] = corrente
         f = self._get_o_errore(id_fasc)
         doc = next((d for d in f.documenti if d.id == id_doc), None)
         if not doc:
             raise KeyError(f"Documento '{id_doc}' non trovato nel fascicolo.")
+
+        if revisione_attesa is not None:
+            from pct.document_crypto import decrypt_doc
+            from pct.document_signature_state import document_bytes_have_real_digital_signature
+
+            percorso_attuale = self.documents_dir / doc.percorso
+            if (not percorso_attuale.resolve().is_relative_to(self.documents_dir.resolve())
+                    or not percorso_attuale.is_file()):
+                raise ValueError("Il file corrente del documento non è disponibile.")
+            if revisione_rinomina_documento(doc) != revisione_attesa[:3]:
+                raise ValueError("Il documento è cambiato. Riapri la proposta di sostituzione.")
+            originale = decrypt_doc(percorso_attuale.read_bytes())
+            impronta = hashlib.sha256(originale).hexdigest()
+            if impronta != revisione_attesa[3]:
+                raise ValueError("Il documento è cambiato. Riapri la proposta di sostituzione.")
+            verifica_sostituzione_allegato(doc, originale, nome_file)
+            nuovo = decrypt_doc(contenuto)
+            if hashlib.sha256(nuovo).hexdigest() == impronta:
+                raise ValueError("L’allegato coincide con il file corrente.")
+            if document_bytes_have_real_digital_signature(nuovo, nome_file):
+                raise ValueError("L’allegato è firmato. Puoi archiviarlo come documento distinto.")
 
         original_doc = copy.deepcopy(doc.__dict__)
         original_pagamenti = copy.deepcopy(f.pagamenti)
@@ -2766,6 +2844,8 @@ class GestioneFascicoli:
                     dimensione_bytes=doc.dimensione_bytes,
                     sostituito_il=datetime.now().isoformat(),
                     sostituito_da=caricato_da,
+                    metadati={"nome": doc.nome, "nome_originale": doc.nome_originale,
+                              "hash_contenuto_sha256": doc.hash_contenuto_sha256},
                 ))
 
             dest.write_bytes(contenuto)
@@ -3111,6 +3191,7 @@ class GestioneFascicoli:
             "depositi_toccati": len(depositi_toccati),
         }
 
+    @serialized_documents
     @documenti_cambiati("rimosso")
     def rimuovi_documento(
         self,
@@ -3120,16 +3201,24 @@ class GestioneFascicoli:
         eliminato_da: str = "",
         motivo: str = "",
         salvataggio_mirato: bool = False,
+        revisione_attesa: tuple[str, str, str, str] | None = None,
     ) -> None:
         """Sposta il documento nel cestino senza cancellare il file originale.
 
         ``motivo``: perché il documento va nel cestino, scritto nella sua nota (resta leggibile nel cestino);
         ``salvataggio_mirato``: salva il solo fascicolo (archivio caricato in parte, lavori in sfondo)."""
 
+        if revisione_attesa is not None and self._studio_db is not None:
+            corrente = self._carica_singolo(id_fasc)
+            if corrente is None:
+                raise KeyError(f"Fascicolo '{id_fasc}' non trovato.")
+            self._fascicoli[id_fasc] = corrente
         f = self._get_o_errore(id_fasc)
         doc = next((d for d in f.documenti if d.id == id_doc), None)
         if not doc:
             raise KeyError(f"Documento '{id_doc}' non trovato nel fascicolo.")
+        if revisione_attesa is not None and revisione_cestino_documento(doc) != revisione_attesa:
+            raise StatoCestinoDocumentoObsoleto("Il documento è cambiato. Riapri la proposta.")
         original_docs = list(f.documenti)
         original_trash = list(f.documenti_cestino)
         original_modificato = f.modificato_il
@@ -3166,14 +3255,24 @@ class GestioneFascicoli:
             doc.note = original_note
             raise
 
+    @serialized_documents
     @documenti_cambiati("ripristinato")
-    def ripristina_documento(self, id_fasc: str, id_doc: str) -> Documento:
+    def ripristina_documento(
+        self, id_fasc: str, id_doc: str, *, revisione_attesa: tuple[str, str, str, str] | None = None,
+    ) -> Documento:
         """Ripristina nel fascicolo un documento presente nel cestino."""
 
+        if revisione_attesa is not None and self._studio_db is not None:
+            corrente = self._carica_singolo(id_fasc)
+            if corrente is None:
+                raise KeyError(f"Fascicolo '{id_fasc}' non trovato.")
+            self._fascicoli[id_fasc] = corrente
         f = self._get_o_errore(id_fasc)
         doc = next((d for d in f.documenti_cestino if d.id == id_doc), None)
         if not doc:
             raise KeyError(f"Documento '{id_doc}' non trovato nel cestino.")
+        if revisione_attesa is not None and revisione_cestino_documento(doc) != revisione_attesa:
+            raise StatoCestinoDocumentoObsoleto("Il documento è cambiato. Riapri la proposta.")
         if any(active.id == id_doc for active in f.documenti):
             raise ValueError("Nel fascicolo è già presente un documento con lo stesso identificativo.")
 
@@ -3194,7 +3293,10 @@ class GestioneFascicoli:
         )
         f.modificato_il = datetime.now().isoformat()
         try:
-            self._salva()
+            if revisione_attesa is not None:
+                self._salva_fascicoli_parziale([f])
+            else:
+                self._salva()
         except Exception:
             f.documenti = original_docs
             f.documenti_cestino = original_trash
@@ -3207,13 +3309,22 @@ class GestioneFascicoli:
 
     @serialized_documents
     @documenti_cambiati("eliminato")
-    def elimina_documento_definitivamente(self, id_fasc: str, id_doc: str) -> None:
+    def elimina_documento_definitivamente(
+        self, id_fasc: str, id_doc: str, *, revisione_attesa: tuple[str, str, str, str] | None = None,
+    ) -> None:
         """Cancella definitivamente un documento già spostato nel cestino."""
 
+        if revisione_attesa is not None and self._studio_db is not None:
+            corrente = self._carica_singolo(id_fasc)
+            if corrente is None:
+                raise KeyError(f"Fascicolo '{id_fasc}' non trovato.")
+            self._fascicoli[id_fasc] = corrente
         f = self._get_o_errore(id_fasc)
         doc = next((d for d in f.documenti_cestino if d.id == id_doc), None)
         if not doc:
             raise KeyError(f"Documento '{id_doc}' non trovato nel cestino.")
+        if revisione_attesa is not None and revisione_cestino_documento(doc) != revisione_attesa:
+            raise StatoCestinoDocumentoObsoleto("Il documento è cambiato. Riapri la proposta.")
         rel = Path(str(doc.percorso or "").replace("\\", "/"))
         root = self.documents_dir.resolve()
         if not str(doc.percorso or "").strip() or rel.is_absolute() or ".." in rel.parts:
@@ -3226,8 +3337,15 @@ class GestioneFascicoli:
         original_modificato = f.modificato_il
         f.documenti_cestino = [d for d in f.documenti_cestino if d.id != id_doc]
         f.modificato_il = datetime.now().isoformat()
+
+        def salva() -> None:
+            if revisione_attesa is not None:
+                self._salva_fascicoli_parziale([f])
+            else:
+                self._salva()
+
         try:
-            self._salva()
+            salva()
         except Exception:
             f.documenti_cestino = original_trash
             f.modificato_il = original_modificato
@@ -3238,9 +3356,10 @@ class GestioneFascicoli:
         except OSError:
             f.documenti_cestino = original_trash
             f.modificato_il = original_modificato
-            self._salva()
+            salva()
             raise
 
+    @serialized_documents
     def aggiorna_documento_metadati(
         self,
         id_fasc: str,
@@ -3251,11 +3370,19 @@ class GestioneFascicoli:
         tags: Optional[List[str]] = None,
         nome_originale: str | None = None,
         salvataggio_mirato: bool = False,
+        revisione_attesa: tuple | None = None,
     ) -> Documento:
+        if revisione_attesa is not None and self._studio_db is not None:
+            corrente = self._carica_singolo(id_fasc)
+            if corrente is None:
+                raise MetadatiDocumentoObsoleti("Documento o dati cambiati nel frattempo. Riapri la proposta.")
+            self._fascicoli[id_fasc] = corrente
         f = self._get_o_errore(id_fasc)
         doc = next((d for d in f.documenti if d.id == id_doc), None)
         if not doc:
             raise KeyError(f"Documento '{id_doc}' non trovato nel fascicolo.")
+        if revisione_attesa is not None and revisione_metadati_documento(doc) != revisione_attesa:
+            raise MetadatiDocumentoObsoleti("Documento o dati cambiati nel frattempo. Riapri la proposta.")
         if nome_originale is not None:
             doc.nome_originale = str(nome_originale or "").strip()
         if note is not None:
@@ -3367,7 +3494,9 @@ class GestioneFascicoli:
         return f
 
     @serialized_documents
-    def rinomina_documento(self, id_fasc: str, id_doc: str, nome_file: str) -> Documento:
+    def rinomina_documento(
+        self, id_fasc: str, id_doc: str, nome_file: str, *, revisione_attesa: tuple[str, str, str] | None = None,
+    ) -> Documento:
         if id_fasc not in self._fascicoli and self._studio_db is not None:
             # Un comando su un file non richiede l'archivio degli altri fascicoli.
             rows = self._studio_db.fetchall_readonly("SELECT * FROM fascicoli WHERE id=?", (id_fasc,))
@@ -3381,6 +3510,8 @@ class GestioneFascicoli:
         if not doc:
             raise KeyError(f"Documento '{id_doc}' non trovato nel fascicolo.")
 
+        if revisione_attesa is not None and revisione_rinomina_documento(doc) != revisione_attesa:
+            raise DocumentoRinominatoNelFrattempo("Il documento è cambiato. Riapri la proposta di rinomina.")
         nuovo_nome = _normalizza_nome_documento(nome_file, doc.nome)
         if nuovo_nome == doc.nome:
             return doc
@@ -3713,6 +3844,14 @@ class GestioneFascicoli:
                 "disponibile": _bool_portale(row.get("disponibile", True)),
                 "id_deposito": str(row.get("id_deposito") or chiave_portale).strip(),
                 "tipo_atto": str(row.get("tipo_atto") or tipo_atto or "").strip(),
+                "codice_ufficio_portale": (
+                    str(row.get("codice_ufficio_portale") or "").strip()
+                    or str(getattr(f, "codice_ufficio_portale", "") or "").strip()
+                ),
+                "numero_fascicolo": str(row.get("numero_fascicolo") or "").strip(),
+                "anno_fascicolo": str(row.get("anno_fascicolo") or "").strip(),
+                "registro_portale": str(row.get("registro_portale") or "").strip(),
+                "sub_procedimento": str(row.get("sub_procedimento") or "").strip(),
                 "id_documento_padre": str(row.get("id_documento_padre") or row.get("parent_id_documento") or "").strip(),
                 "parent_nome": str(row.get("parent_nome") or "").strip(),
                 "is_allegato": _bool_portale(row.get("is_allegato")),
@@ -3720,21 +3859,23 @@ class GestioneFascicoli:
 
         def _merge_documenti_portale(*liste: List[dict]) -> List[dict]:
             merged: List[dict] = []
-            visti: set[tuple[str, str, str]] = set()
-            by_key: dict[tuple[str, str, str], dict] = {}
+            visti: set[tuple[str, str, str, str]] = set()
+            by_key: dict[tuple[str, str, str, str], dict] = {}
 
-            def _identity_keys(row: dict) -> List[tuple[str, str, str]]:
-                keys: List[tuple[str, str, str]] = []
+            def _identity_keys(row: dict) -> List[tuple[str, str, str, str]]:
+                ufficio = row.get("codice_ufficio_portale") or ""
+                keys: List[tuple[str, str, str, str]] = []
                 for field_name in ("id_documento", "id_cat", "id_repeatto", "id_reperto", "msg_id"):
                     value = str(row.get(field_name) or "").strip()
                     if value:
-                        keys.append((field_name, value, ""))
+                        keys.append((field_name, value, "", ufficio))
                 if not keys:
                     keys.append(
                         (
                             "nome",
                             (row.get("nome") or "").upper(),
                             (row.get("tipo") or row.get("tipo_atto") or "").upper(),
+                            ufficio,
                         )
                     )
                 return keys

@@ -365,7 +365,15 @@ export function TelematicoPage() {
   const [foregroundLoading, setForegroundLoading] = useState(true)
   useBusyActivity(foregroundLoading, 'Caricamento dei servizi telematici…')
   const [error, setError] = useState('')
-  const [cardScope, setCardScope] = useState<TelematicoCardScope | null>(null)
+  const [catalogParams, setCatalogParams] = useState(() => new URLSearchParams(window.location.search))
+  const [cardScope, updateCardScope] = useState<TelematicoCardScope | null>(() => {
+    const catalog = catalogParams.get('catalogo')
+    return catalog === 'presidi' ? 'presidi' : catalog === 'pratiche' ? '' : null
+  })
+  const setCardScope = (scope: TelematicoCardScope | null) => {
+    setCatalogParams(new URLSearchParams())
+    updateCardScope(scope)
+  }
   const [revision, setRevision] = useState(0)
   const [presidiCount, setPresidiCount] = useState(0)
   const mounted = useRef(false)
@@ -576,7 +584,7 @@ export function TelematicoPage() {
         </Panel>
       </section>
 
-      {cardScope !== null ? <TelematicoCardsPanel key={cardScope} scope={cardScope} refreshToken={revision} onClose={() => setCardScope(null)}/> : null}
+      {cardScope !== null ? <TelematicoCardsPanel key={cardScope} scope={cardScope} initialParams={catalogParams} refreshToken={revision} onClose={() => setCardScope(null)}/> : null}
       <FloatingLex
         context="telematico"
         title="Lex AI Telematico"

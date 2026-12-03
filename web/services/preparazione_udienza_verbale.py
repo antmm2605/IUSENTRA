@@ -32,7 +32,7 @@ def linked_document(session_id, fascicolo_id, documents):
     return {"documentId": doc.id, "href": f"/fascicoli/{quote(fascicolo_id)}/documenti/{quote(doc.id)}/editor", "message": ""}
 
 
-def validate_content(session, matter, title, html):
+def contenuto_verbale(session, matter):
     from pct.controllo_studio.fonti import rif_fascicolo
     from web.helpers import get_agenda
     def escape(text):
@@ -48,5 +48,9 @@ def validate_content(session, matter, title, html):
     expected = '<h1>Preparazione del verbale di udienza</h1>'
     expected += f'<p>{escape(rif_fascicolo(matter).get("etichetta", ""))}</p><p>{escape(court)}</p>'
     expected += ''.join(f'<p>{escape(line) or "<br>"}</p>' for line in text.replace('\r\n', '\n').split('\n'))
-    if title != f'Preparazione verbale udienza {session.id}'[:100] or html != expected:
+    return f"Preparazione verbale udienza {session.id}"[:100], expected
+
+
+def validate_content(session, matter, title, html):
+    if (title, html) != contenuto_verbale(session, matter):
         raise ValueError("La bozza salvata è cambiata. Riapri la preparazione prima di creare il documento.")

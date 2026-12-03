@@ -17,6 +17,7 @@ from web.services.react_fatturazione_bridge import (
     update_react_fatturazione_numbering,
 )
 from web.services.react_fatturazione_archive_actions import (
+    apply_react_fatturazione_defaults_to_proformas,
     build_react_fatturazione_detail_payload,
     confirm_react_fatturazione_sdi_sent,
     confirm_react_fatturazione_xml_signed,
@@ -970,3 +971,35 @@ def test_config_fatturazione_priorita_iban_e_banca_dati_studio():
     config = build_fatturazione_runtime_config(studio, pagamenti)
     assert config["STUDIO_IBAN"] == studio.studio.iban
     assert config["STUDIO_BANCA"] == studio.studio.banca
+
+
+def test_riallineamento_proforme_rileva_modifiche_e_applica_aliquota(tmp_path):
+    manager = GestioneFatturazione(db_path=str(tmp_path / "parcelle.json"))
+    record = manager.crea(
+        id_cliente="cliente", data_scadenza="2027-01-21",
+        voci=[VoceParcella(descrizione="Compenso", prezzo_unitario=100.0)],
+        dati_personalizzati={"document": {"documento_operativo": "PROFORMA", "aliquota_iva": "22"}},
+    )
+    audit = _AuditUsers()
+    user = SimpleNamespace(id="admin", username="admin", ha_permesso=lambda permission: True)
+
+    def allinea(*, anteprima=False, revisione_attesa=None):
+        return apply_react_fatturazione_defaults_to_proformas(
+            get_fatturazione=lambda: manager, get_utenti=lambda: audit, current_user=user,
+            defaults={"regime_fiscale": "RF01", "metodo_pagamento": "Assegno", "applica_iva": True, "aliquota_iva": 10},
+            studio_config={}, confirm=not anteprima, anteprima=anteprima, revisione_attesa=revisione_attesa,
+        )
+
+    prima, status = allinea(anteprima=True)
+    assert status == 200 and prima["aggiornabili"] == 1
+    manager.aggiorna(record.id, note="Modifica concorrente")
+    _, status = allinea(revisione_attesa=prima["revisione"])
+    assert status == 409 and manager.get(record.id).aliquota_iva == 22
+    assert not audit.events
+
+    seconda, _ = allinea(anteprima=True)
+    esito, status = allinea(revisione_attesa=seconda["revisione"])
+    assert status == 200 and esito["result"]["aggiornate"] == 1
+    aggiornato = manager.get(record.id)
+    assert aggiornato.aliquota_iva == 10 and aggiornato.iva == 10
+    assert aggiornato.data_scadenza == "2027-01-21" and aggiornato.note == "Modifica concorrente"

@@ -296,8 +296,68 @@ def test_api_casella_unica_e_indice_degli_articoli(tmp_path, monkeypatch):
         assert indice["ok"] and indice["totale"] == 4 and [a["numero"] for a in indice["articoli"]] == ["196"]
         tutti = client.get(f"/api/v1/ui/ricerca-legale/normativa/atti/{atto['dettagli']['act_id']}/indice").get_json()
         assert sorted(a["numero"] for a in tutti["articoli"]) == ["125", "192", "196", "51"]
+        codice = atto["dettagli"]["act_id"]
+        ricerca_lex = client.post("/api/assistente/context", json={
+            "question": "Cerca un atto in Codici e leggi “c.p.c.”",
+        }).get_json()
+        assert ricerca_lex["query_type"] == "cerca_atto_normativo"
+        scheda_atto = next(b for b in ricerca_lex["lex_unified_chat"]["renderer_blocks"]
+                          if b["title"] == atto["titolo"] and b["url"].endswith(f"act={codice}"))
+        esito_lex = client.post("/api/assistente/context", json={
+            "question": scheda_atto["actions"][0]["prompt"],
+        }).get_json()
+        assert esito_lex["query_type"] == "indice_normativa"
+        schede = esito_lex["lex_unified_chat"]["renderer_blocks"][:-1]
+        assert [scheda["title"] for scheda in schede] == [f"Art. {voce['numero']}" for voce in tutti["articoli"]]
+        filtrato = client.post("/api/assistente/context", json={
+            "question": f"Mostra gli articoli dell’atto ID {codice} con filtro “196”",
+        }).get_json()
+        scheda = filtrato["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["url"] == f"/ricerca-legale/codici?act={codice}&article=196"
+        articolo_id = indice["articoli"][0]["id"]
+        dettaglio_nativo = client.get(f"/api/v1/ui/ricerca-legale/normativa/articoli/{articolo_id}").get_json()["item"]
+        lettura = client.post("/api/assistente/context", json={"question": scheda["actions"][0]["prompt"]}).get_json()
+        assert lettura["query_type"] == "articolo_archivio_normativo"
+        testo_lex, provenienza = lettura["lex_unified_chat"]["renderer_blocks"]
+        assert testo_lex["text"] == (dettaglio_nativo.get("text_lettura") or dettaglio_nativo["text"])
+        assert provenienza["items"][0]["href"].endswith(f"/visualizza?id={articolo_id}")
         vuota = client.get("/api/v1/ui/ricerca-legale/cerca?q=").get_json()
         assert vuota["ok"] and vuota["gruppi"] == {}
         tutte = client.get("/api/v1/ui/ricerca-legale/cerca?q=c.p.c.").get_json()
         assert set(tutte["gruppi"]) == {"norme", "sentenze", "prassi", "gazzetta", "schede", "modelli"}
         assert all(g["stato"] in {"ok", "tempo_scaduto", "non_disponibile", "in_preparazione"} for g in tutte["gruppi"].values())
+
+
+def test_lex_ricerca_prassi_con_i_filtri_della_casella_unica(tmp_path, monkeypatch):
+    from lex.retrieval import archivi_pubblici
+    from tests.test_revisione_2410_sicurezza import _app
+    from tests.test_topbar_operational_api import _login
+
+    righe = [
+        {"id": "inps-2024", "ente": "INPS", "tipo": "circolare", "numero": "10", "data": "2024-01-15",
+         "oggetto": "Congedo parentale — INPS 2024", "brano": "Estratto di collaudo", "url": "https://www.inps.it/"},
+        {"id": "inps-2023", "ente": "INPS", "tipo": "circolare", "numero": "8", "data": "2023-01-15",
+         "oggetto": "Congedo parentale — INPS 2023"},
+    ]
+
+    def leggi(testo, *, ente, limite):
+        assert ente == "inps"
+        return righe[:limite]
+
+    monkeypatch.setattr(archivi_pubblici, "cerca_prassi", leggi)
+    app = _app(tmp_path)
+    with app.test_client() as client:
+        _login(client)
+        nativo = client.get("/api/v1/ui/ricerca-legale/cerca", query_string={
+            "q": "congedo parentale", "tipi": "prassi", "ente": "INPS", "anno": "2024",
+        }).get_json()
+        attese = nativo["gruppi"]["prassi"]["risultati"]
+        assert len(attese) == 1
+        esito = client.post("/api/assistente/context", json={
+            "question": "Cerca nella prassi “congedo parentale” ente INPS anno 2024",
+        }).get_json()
+        assert esito["query_type"] == "ricerca_prassi"
+        scheda, fonte = esito["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == attese[0]["titolo"]
+        assert scheda["url"] == attese[0]["link_ufficiale"]
+        assert fonte["items"][0]["href"].endswith("scheda=prassi&ente=INPS&anno=2024")

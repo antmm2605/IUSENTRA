@@ -14,6 +14,7 @@ from flask import Flask, g, jsonify, request
 
 from pct.note_127_ter.udienza_cartolare import segna_udienza_cartolare
 from pct.scadenziario import GestioneScadenziario, TipoTermine
+from web.services.scadenza_proposta_accesso import proposta_scadenza_visibile
 from web.services.scadenza_proposta_agenda import crea_agenda_da_udienza_confermata
 
 
@@ -40,6 +41,9 @@ def register_scadenziario_proposte_routes(
         if utente is None:
             return jsonify({"ok": False, "message": "Permesso insufficiente.", "errore": "Permesso insufficiente."}), 403
         gs = get_scadenziario()
+        proposta = gs.get(id_sc)
+        if proposta is not None and not proposta_scadenza_visibile(proposta, get_fascicoli):
+            return jsonify({"ok": False, "message": "Proposta non disponibile."}), 404
         try:
             scadenza = gs.conferma_bozza(id_sc, attore=getattr(utente, "username", "") or "")
             audit("scadenziario.conferma_proposta", "scadenza", id_sc)
@@ -79,12 +83,17 @@ def register_scadenziario_proposte_routes(
         return jsonify({"ok": True, "message": message, "messaggio": message, "id": scadenza.id, "agenda_creata": agenda_creata})
 
     @app.route("/scadenziario/<id_sc>/scarta-proposta", methods=["POST"])
-    def scarta_proposta_scadenza(id_sc):
+    def scarta_proposta_scadenza(id_sc, *, motivo_lex=None):
         utente = _utente_autorizzato()
         if utente is None:
             return jsonify({"ok": False, "message": "Permesso insufficiente.", "errore": "Permesso insufficiente."}), 403
         gs = get_scadenziario()
-        motivo = (request.form.get("motivo") or (request.get_json(silent=True) or {}).get("motivo") or "").strip()
+        proposta = gs.get(id_sc)
+        if proposta is not None and not proposta_scadenza_visibile(proposta, get_fascicoli):
+            return jsonify({"ok": False, "message": "Proposta non disponibile."}), 404
+        motivo = motivo_lex if motivo_lex is not None else (
+            request.form.get("motivo") or (request.get_json(silent=True) or {}).get("motivo") or ""
+        ).strip()
         try:
             gs.scarta_bozza(id_sc, motivo=motivo, attore=getattr(utente, "username", "") or "")
             audit("scadenziario.scarta_proposta", "scadenza", id_sc, dettagli=motivo[:200])

@@ -474,7 +474,17 @@ def apri_bozza_note(fascicolo_id: str, chiave: str, documento_id: str) -> dict[s
         return {"documentId": doc["document_id"], "openUrl": doc["open_url"]}
 
 
-def correggi_passaggio(fascicolo_id: str, chiave: str, richiesta: Mapping[str, Any]) -> dict[str, Any]:
+def revisione_passaggio(passaggio: Passaggio) -> str:
+    import hashlib
+    import json
+
+    dati = json.dumps(passaggio.come_dizionario(), sort_keys=True, ensure_ascii=False)
+    return hashlib.sha256(dati.encode()).hexdigest()
+
+
+def correggi_passaggio(
+    fascicolo_id: str, chiave: str, richiesta: Mapping[str, Any], *, revisione_attesa: str | None = None,
+) -> dict[str, Any]:
     """La correzione dell'avvocato diventa regola dello studio; il passaggio lo ricalcola il server."""
     dati = dati_del_fascicolo(fascicolo_id)
     if dati is None:
@@ -482,6 +492,8 @@ def correggi_passaggio(fascicolo_id: str, chiave: str, richiesta: Mapping[str, A
     passaggio = next((voce for voce in passaggi_software(dati) if voce.chiave == chiave), None)
     if passaggio is None:
         raise RegoleStudioError("Il passaggio non è più attuale: aggiorna la vista e riprova.")
+    if revisione_attesa is not None and revisione_passaggio(passaggio) != revisione_attesa:
+        raise RegoleStudioError("Il passaggio è cambiato. Riapri la proposta.")
     autore_id, autore_nome = utente_corrente()
     repository = repository_corrente()
     try:
@@ -504,14 +516,16 @@ def elenco_regole() -> list[dict[str, Any]]:
     return [{**regola.come_dizionario(), "applicazioni": len(repository.applicazioni(regola.id))} for regola in repository.elenco()]
 
 
-def aggiorna_regola(regola_studio_id: str, richiesta: Mapping[str, Any]) -> dict[str, Any]:
+def aggiorna_regola(
+    regola_studio_id: str, richiesta: Mapping[str, Any], *, revisione_attesa: str | None = None,
+) -> dict[str, Any]:
     autore_id, _nome = utente_corrente()
     attiva = richiesta.get("attiva")
     return repository_corrente().aggiorna(
         regola_studio_id, autore_id=autore_id,
         valore=str(richiesta["valore"]) if "valore" in richiesta else None,
         motivo=str(richiesta["motivo"]) if "motivo" in richiesta else None,
-        attiva=bool(attiva) if isinstance(attiva, bool) else None,
+        attiva=bool(attiva) if isinstance(attiva, bool) else None, revisione_attesa=revisione_attesa,
     ).come_dizionario()
 
 

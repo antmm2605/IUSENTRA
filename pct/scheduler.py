@@ -345,6 +345,14 @@ def start_scheduler(app):
                 logger.error(f"[scheduler] Backup fallito: {e}")
                 return {"ok": False, "error": str(e)[:300]}
 
+    if app.config.get("MULTI_TENANT"):
+        from pct.scheduler_backup_studi import esegui_backup_studi
+
+        scheduler.add_job(
+            esegui_backup_studi, CronTrigger(timezone="Europe/Rome", minute="*"),
+            id="backup_pianificato_studi", args=[app],
+        )
+
     # ---- Aggiornamento scadenze scadute (ogni notte alle 00:05) ----
     @scheduler.scheduled_job(CronTrigger(timezone="Europe/Rome", hour=0, minute=5), id="aggiorna_scadute")
     def _aggiorna_scadute():
@@ -372,39 +380,41 @@ def start_scheduler(app):
             logger.info(f"[scheduler] {sintesi}")
             return {"ok": True, "message": sintesi, "studi": len(targets), **conteggi}
 
-    # ---- Promemoria WhatsApp appuntamenti domani (ogni giorno alle 18:00) ----
-    wa_ora = app.config.get("WA_REMINDER_ORA", os.getenv("PCT_WA_REMINDER_ORA", "18:00"))
-    wh, wm = _parse_hhmm(wa_ora, "18:00")
-
-    @scheduler.scheduled_job(CronTrigger(timezone="Europe/Rome", hour=wh, minute=wm), id="wa_reminder")
+    # ---- Promemoria WhatsApp agli orari dei singoli studi ----
+    @scheduler.scheduled_job(CronTrigger(timezone="Europe/Rome", minute="*"), id="wa_reminder")
     def _wa_reminder():
+        from pct.scheduler_promemoria_wa import esegui_promemoria_studio
+
         with app.app_context():
-            try:
-                from pct.agenda import Agenda
-                from pct.clienti import GestioneClienti
-                from pct.notifiche_wa import ConfigWA, promemoria_appuntamenti_di_domani
-                cfg = ConfigWA(
-                    twilio_sid=app.config.get("TWILIO_SID", ""),
-                    twilio_token=app.config.get("TWILIO_TOKEN", ""),
-                    twilio_numero=app.config.get("TWILIO_NUMERO", ""),
-                    callmebot_key=app.config.get("CALLMEBOT_KEY", ""),
-                )
-                # Solo se c'e' un canale configurato
-                if not cfg.ha_twilio and not cfg.ha_callmebot:
-                    return
-                ag = Agenda(db_path=app.config["AGENDA_DB"])
-                gc = GestioneClienti(db_path=app.config["CLIENTI_DB"])
-                studio_nome = app.config.get("STUDIO_NOME", "IUSENTRA")
-                risultati = promemoria_appuntamenti_di_domani(
-                    agenda=ag,
-                    get_cliente_fn=gc.get,
-                    config=cfg,
-                    studio_nome=studio_nome,
-                )
-                if risultati:
-                    logger.info(f"[scheduler] Promemoria WA inviati: {len(risultati)}")
-            except Exception as e:
-                logger.error(f"[scheduler] WA reminder fallito: {e}")
+            ora = _scheduler_rome_now(app)
+            targets, motivo = _mailbox_sync_plan(posta=True)
+            if not targets:
+                return _presidio_senza_target("wa_reminder", motivo)
+            job = registry_repo.get_job("wa_reminder") if registry_repo is not None else None
+            if job and not job["enabled"]:
+                return {"ok": True, "skipped": True, "reason": "pianificazione_whatsapp_disattivata"}
+            orario_di_studio = not job or (
+                job["trigger_kind"] == "cron" and job["hour"] in {"", "*"}
+                and job["minute"] in {"*", "*/1"} and not job.get("day_of_week")
+            )
+            riepilogo = {"studi": 0, "inviati": 0, "errori": 0}
+            for etichetta, paths in targets:
+                try:
+                    esito = esegui_promemoria_studio(
+                        paths, ora, backend=lambda: _backend_scheduler(paths), mirror=_mirror_scheduler,
+                        usa_orario_studio=orario_di_studio,
+                    )
+                    if esito is None:
+                        continue
+                    riepilogo["studi"] += 1
+                    riepilogo["inviati"] += esito["inviati"]
+                    riepilogo["errori"] += esito["errori"]
+                except Exception:
+                    logger.exception("[scheduler] Promemoria WhatsApp non completati per %s", etichetta)
+                    riepilogo["errori"] += 1
+            if not riepilogo["studi"] and not riepilogo["errori"]:
+                return {"ok": True, "skipped": True, "reason": "nessun_promemoria_previsto"}
+            return {"ok": not riepilogo["errori"], **riepilogo}
 
     # ---- Aggiorna parcelle scadute (ogni giorno alle 01:00) ----
     @scheduler.scheduled_job(CronTrigger(timezone="Europe/Rome", hour=1, minute=0), id="aggiorna_parcelle_scadute")
@@ -1593,6 +1603,7 @@ def start_scheduler(app):
             "FASCICOLI_ARCH": app.config.get("FASCICOLI_ARCH", "./fascicoli/archivio"),
             "AUTH_DB": app.config.get("AUTH_DB", "./auth/utenti.json"),
             "AUDIT_DB": app.config.get("AUDIT_DB", "./audit/audit.json"),
+            "NOTIFICHE_LOG": app.config.get("NOTIFICHE_LOG", "./notifiche/log.json"),
             "MESSAGGI_DB": app.config.get("MESSAGGI_DB", "./messaggi/messaggi.json"),
             "AGENDA_DB": app.config.get("AGENDA_DB", "./agenda/appuntamenti.json"),
             "SCADENZIARIO_DB": app.config.get("SCADENZIARIO_DB", "./scadenziario/scadenze.json"),
@@ -1904,6 +1915,7 @@ def start_scheduler(app):
                     "studio_errors": 0,
                     "document_errors": 0,
                     "notification_errors": 0,
+                    "notification_presidio_errors": 0,
                     "errors": 0,
                 }
                 scan_modes: set[str] = set()
@@ -1980,6 +1992,8 @@ def start_scheduler(app):
                         notification_created = _as_int(notifications.get("created"))
                         notification_failed = _as_int(notifications.get("errors"))
                         totals["notification_errors"] += _as_int(notifications.get("errors"))
+                        receipt_jobs = report.get("notification_presidio_jobs") or {}
+                        totals["notification_presidio_errors"] += _as_int(receipt_jobs.get("failed"))
                         tenant_reports.append(
                             {
                                 "tenant": label,
@@ -1990,6 +2004,7 @@ def start_scheduler(app):
                                     "stale_jobs": stale_jobs,
                                     "document_presidio": document_presidio,
                                     "auto_deadline_notifications": notifications,
+                                    "notification_presidio_jobs": receipt_jobs,
                                 },
                             }
                         )
@@ -2016,6 +2031,7 @@ def start_scheduler(app):
                     + int(totals["failed_jobs"])
                     + int(totals["document_errors"])
                     + int(totals["notification_errors"])
+                    + int(totals["notification_presidio_errors"])
                     + int(totals["interrupted_jobs"])
                     + int(totals["studio_errors"])
                 )
@@ -3432,6 +3448,12 @@ def start_scheduler(app):
                     scheduled_times = list(getattr(event, "scheduled_run_times", None) or [])
                     scheduled_at = str(scheduled_times[-1] if scheduled_times else "")
                 event_code = getattr(event, "code", None)
+                if job_id == "backup_pianificato_studi":
+                    result = getattr(event, "retval", None) or {}
+                    if event_code not in {EVENT_JOB_EXECUTED, EVENT_JOB_ERROR}:
+                        return
+                    if event_code == EVENT_JOB_EXECUTED and not (result.get("backups") or result.get("errori")):
+                        return
                 if event_code in {EVENT_JOB_MISSED, EVENT_JOB_MAX_INSTANCES}:
                     from pct.scheduler_notturno.guardia import motivo_per_saltare
 
@@ -3540,5 +3562,5 @@ def start_scheduler(app):
                 "[scheduler] Recupero automatico piano del giorno non pianificato: %s",
                 exc,
             )
-    logger.info(f"[scheduler] Avviato - backup alle {ora_backup}, WA reminder alle {wa_ora}.")
+    logger.info("[scheduler] Avviato - backup alle %s, promemoria WhatsApp agli orari degli studi.", ora_backup)
     return scheduler

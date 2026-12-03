@@ -7,8 +7,9 @@ import re
 from datetime import date, datetime, timedelta, timezone
 from functools import lru_cache
 from typing import Any, Callable
+from urllib.parse import urlencode
 
-from pct.fatturazione import VoceParcella, parcella_revision
+from pct.fatturazione import ParcellaConcurrentUpdate, VoceParcella, parcella_revision
 from pct.formatting import format_euro_it
 from web.services.react_fatturazione_archive_actions import (
     build_react_fatturazione_detail_payload,
@@ -19,6 +20,8 @@ from web.services.react_fatturazione_archive_actions import (
 
 
 _TOP_LEVEL_FIELDS = {
+    "id_fattura_collegata",
+    "revisione_fattura_collegata",
     "id_cliente",
     "id_fascicolo",
     "data_emissione",
@@ -331,6 +334,19 @@ def _document_payload(parcella: Any) -> dict[str, Any]:
 
 def _is_proforma(parcella: Any) -> bool:
     return _text(_document_payload(parcella).get("documento_operativo")).upper() == "PROFORMA"
+
+
+def fattura_collegabile(parcella: Any) -> bool:
+    if parcella is None or _is_proforma(parcella):
+        return False
+    documento = _document_payload(parcella)
+    return (
+        _enum(getattr(parcella, "stato", "")) in {"EMESSA", "PAGATA", "SCADUTA"}
+        and _text(documento.get("documento_operativo")).upper() != "NOTA_CREDITO"
+        and _text(documento.get("tipo_documento")).upper() != "TD04"
+        and 1 <= len(_text(getattr(parcella, "numero", ""))) <= 20
+        and re.fullmatch(r"\d{4}-\d{2}-\d{2}", _text(getattr(parcella, "data_emissione", ""))) is not None
+    )
 
 
 def _document_kind_label(parcella: Any) -> str:
@@ -719,6 +735,56 @@ def _default_personalized_data(
     }
 
 
+FILTRI_ARCHIVIO_FATTURAZIONE = ("id_cliente", "id_fascicolo", "anno_documenti", "data_da", "data_a", "stato", "tipo_documento")
+
+
+def href_export_fatturazione(filtri: dict[str, Any]) -> str:
+    query = urlencode({chiave: filtri[chiave] for chiave in FILTRI_ARCHIVIO_FATTURAZIONE if filtri.get(chiave)})
+    return "/export/fatturazione.csv" + ("?" + query if query else "")
+
+
+def filtra_documenti_archivio(parcelle: list[Any], filtri: dict[str, Any]) -> list[Any]:
+    cliente = _text(filtri.get("id_cliente"))
+    fascicolo = _text(filtri.get("id_fascicolo") or filtri.get("fascicolo"))
+    anno = _text(filtri.get("anno_documenti"))
+    stato = _text(filtri.get("stato")).upper()
+    tipo = _text(filtri.get("tipo_documento")).lower()
+    dal = _text(filtri.get("data_da"))
+    al = _text(filtri.get("data_a"))
+    return [
+        item for item in parcelle
+        if (not cliente or _text(getattr(item, "id_cliente", "")) == cliente)
+        and (not fascicolo or _text(getattr(item, "id_fascicolo", "")) == fascicolo)
+        and (not anno or _text(getattr(item, "data_emissione", ""))[:4] == anno)
+        and (not dal or _text(getattr(item, "data_emissione", ""))[:10] >= dal)
+        and (not al or _text(getattr(item, "data_emissione", ""))[:10] <= al)
+        and (not stato or _enum(getattr(item, "stato", "")) == stato)
+        and (not tipo or tipo in {"fattura", "proforma"} and _is_proforma(item) == (tipo == "proforma"))
+    ]
+
+
+def documenti_archivio_visibili(parcelle, filtri, *, clienti, carica_fascicolo):
+    richiesto = _text(filtri.get("id_fascicolo"))
+    fascicoli = {}
+    documenti = []
+    for documento in filtra_documenti_archivio(parcelle, filtri):
+        if documento.id_cliente and documento.id_cliente not in clienti:
+            continue
+        fid = documento.id_fascicolo
+        if richiesto and fid != richiesto:
+            continue
+        if fid:
+            if carica_fascicolo is None:
+                continue
+            if fid not in fascicoli:
+                fascicoli[fid] = carica_fascicolo(fid)
+            fascicolo = fascicoli[fid]
+            if not fascicolo or (fascicolo.id_cliente and fascicolo.id_cliente != documento.id_cliente):
+                continue
+        documenti.append(documento)
+    return documenti, fascicoli
+
+
 def _invoice_record(parcella: Any, clienti: dict[str, Any], fascicoli: dict[str, Any]) -> dict[str, Any]:
     pid = _text(getattr(parcella, "id", ""))
     status = _enum(getattr(parcella, "stato", ""))
@@ -810,6 +876,8 @@ def _contracts(route: str) -> dict[str, Any]:
 def _hidden_defaults(query: dict[str, Any] | None, preventivo: Any | None) -> dict[str, str]:
     args = query or {}
     hidden = {
+        "id_fattura_collegata": _text(args.get("id_fattura_collegata")),
+        "revisione_fattura_collegata": _text(args.get("revisione_fattura_collegata")),
         "from_cliente": _text(args.get("from_cliente")),
         "origine": _text(args.get("origine")) or ("preventivo" if preventivo else ""),
         "id_preventivo": _text(args.get("id_preventivo") or getattr(preventivo, "id", "")),
@@ -879,6 +947,16 @@ def _get_preventivo(get_preventivi: Callable[[], Any] | None, query: dict[str, A
     return None
 
 
+def _voci_da_preventivo(preventivo: Any) -> list[dict[str, str]]:
+    from pct.preventivi import TipoVoce
+
+    return [
+        {"descrizione": voce.descrizione, "quantita": "1",
+         "prezzo_unitario": f"{voce.importo:.2f}", "tipo": "ONORARIO" if voce.tipo == TipoVoce.ONORARIO else "SPESE"}
+        for voce in preventivo.voci
+    ]
+
+
 def _new_form_payload(
     *,
     clienti: list[Any],
@@ -897,8 +975,8 @@ def _new_form_payload(
     except (TypeError, ValueError):
         due_days = 30
     due = today + timedelta(days=due_days)
-    id_cliente = _text(args.get("id_cliente") or args.get("from_cliente") or getattr(preventivo, "id_cliente", ""))
-    id_fascicolo = _text(args.get("id_fascicolo") or getattr(preventivo, "id_fascicolo", ""))
+    id_cliente = _text(getattr(preventivo, "id_cliente", "") if preventivo else args.get("id_cliente") or args.get("from_cliente"))
+    id_fascicolo = _text(getattr(preventivo, "id_fascicolo", "") if preventivo else args.get("id_fascicolo"))
     clienti_map = {_text(getattr(cliente, "id", "")): cliente for cliente in clienti}
     fascicoli_map = {_text(getattr(fascicolo, "id", "")): fascicolo for fascicolo in fascicoli}
     defaults = {
@@ -907,7 +985,7 @@ def _new_form_payload(
         "data_emissione": today.isoformat(),
         "data_scadenza": due.isoformat(),
         "note": _text(args.get("note") or getattr(preventivo, "note", ""), limit=2000),
-        "voci": _initial_voices(query),
+        "voci": (_voci_da_preventivo(preventivo) if preventivo else []) or _initial_voices(query),
         "opzioni_fiscali": {
             "applica_iva": _bool_from_query(args, "applica_iva", getattr(preventivo, "applica_iva", billing_defaults.get("applica_iva", True))),
             "applica_cassa": _bool_from_query(args, "applica_cassa", getattr(preventivo, "applica_cassa", billing_defaults.get("applica_cassa", True))),
@@ -972,7 +1050,7 @@ def _fiscal_options(defaults: dict[str, Any]) -> list[dict[str, Any]]:
     ]
 
 
-def _actions_for(route: str, current_user: Any) -> list[dict[str, Any]]:
+def _actions_for(route: str, current_user: Any, query: dict[str, Any] | None = None) -> list[dict[str, Any]]:
     if route == "/fatturazione/nuova":
         return [
             {"id": "save", "label": "Crea documento", "href": "/api/v1/ui/fatturazione/nuova", "method": "POST", "tone": "primary", "enabled": _can(current_user, "fatturazione.scrivi")},
@@ -980,7 +1058,7 @@ def _actions_for(route: str, current_user: Any) -> list[dict[str, Any]]:
         ]
     return [
         _action("nuova", "Nuova proforma", "/fatturazione/nuova?documento_operativo=PROFORMA", "primary"),
-        _action("export", "Esporta CSV", "/export/fatturazione.csv", "neutral"),
+        _action("export", "Esporta CSV", href_export_fatturazione(query or {}), "neutral"),
     ]
 
 
@@ -1088,7 +1166,8 @@ def build_react_fatturazione_payload(
             ),
         })
     records = []
-    for item in parcelle:
+    archivio = filtra_documenti_archivio(parcelle, raw_query) if route == "/fatturazione" else parcelle
+    for item in archivio:
         record = _invoice_record(item, clienti, fascicoli)
         status = record["state"]
         same_year = _text(getattr(item, "data_emissione", "")).startswith(str(anno))
@@ -1106,16 +1185,27 @@ def build_react_fatturazione_payload(
         records.append(record)
     filtro_fascicolo = _filtro_fascicolo(raw_query, fascicoli) if route == "/fatturazione" else None
     if filtro_fascicolo:
-        # Dal fascicolo si aprono solo le sue parcelle e proforma; i totali in alto restano quelli dello studio.
-        records = [record for record in records if record.get("caseId") == filtro_fascicolo["id"]]
         warnings.append({"code": "filtro_fascicolo", "message": (
             f"Sono mostrati solo i documenti economici del fascicolo {filtro_fascicolo['etichetta']}: "
             "i totali in alto restano quelli dello studio.")})
+    if route == "/fatturazione" and (raw_query.get("id_fascicolo") or raw_query.get("fascicolo")) and not filtro_fascicolo:
+        warnings.append({"code": "filtro_documenti", "message": "Il riferimento al fascicolo non è presente nell’elenco corrente."})
+    if route == "/fatturazione" and any(raw_query.get(chiave) for chiave in FILTRI_ARCHIVIO_FATTURAZIONE if chiave != "id_fascicolo"):
+        warnings.append({"code": "filtro_documenti", "message": "Elenco filtrato dalla richiesta. I totali in alto restano quelli dello studio."})
     state_items: list[dict[str, Any]] = []
     for code in ("BOZZA", "EMESSA", "PAGATA", "SCADUTA", "ANNULLATA"):
         count = len([record for record in records if record["state"] == code])
         state_items.append(_item(code.lower(), _status_label(code), count, "Conteggio archivio corrente", _status_tone(code)))
 
+    if route == "/fatturazione/nuova" and raw_query.get("id_fattura_collegata"):
+        origine_id = _text(raw_query["id_fattura_collegata"])
+        origine = next((p for p in parcelle if _text(getattr(p, "id", "")) == origine_id), None)
+        if fattura_collegabile(origine) and _text(raw_query.get("revisione_fattura_collegata")) == parcella_revision(origine):
+            query = {
+                **raw_query, "documento_operativo": "NOTA_CREDITO", "id_cliente": origine.id_cliente,
+                "id_fascicolo": origine.id_fascicolo or "",
+                "note": f"Riferimento fattura {origine.numero} del {_date_label(origine.data_emissione)}",
+            }
     form = _new_form_payload(
         clienti=clienti_list,
         fascicoli=fascicoli_list,
@@ -1152,7 +1242,7 @@ def build_react_fatturazione_payload(
         "numbering": numbering,
         "defaults": defaults,
         "fiscal_options": _fiscal_options(defaults),
-        "actions": _actions_for(route, current_user),
+        "actions": _actions_for(route, current_user, raw_query),
         "warnings": warnings,
         "metrics": [
             _metric("fatturato", "Fatturato anno", _money(stats.get("fatturato_lordo", 0)) if financial_available else "Da riscontrare", f"Anno {stats.get('anno', anno)}", "primary"),
@@ -1288,11 +1378,15 @@ def update_react_fatturazione_numbering(
         configurator = getattr(manager, "configura_numerazione", None)
         if not callable(configurator):
             raise RuntimeError("Configurazione numerazione non disponibile.")
+        revisione = _text(payload.get("expected_revision"))
         numbering = configurator(
             anno,
             ultimo,
             updated_by=_text(getattr(current_user, "username", "") or getattr(current_user, "id", "")),
+            **({"expected_revision": revisione} if revisione else {}),
         )
+    except ParcellaConcurrentUpdate as exc:
+        return {"ok": False, "message": str(exc), "errors": {"revision": str(exc)}, "numbering": None}, 409
     except ValueError as exc:
         return {"ok": False, "message": _text(exc) or "Numerazione non valida.", "errors": {"payload": _text(exc)}, "numbering": None}, 400
     except Exception as exc:
@@ -1583,18 +1677,6 @@ def _validate_payload(
     return validated, errors
 
 
-def _preventivo_log(get_preventivi: Callable[[], Any] | None, preventivo_id: str | None) -> str | None:
-    if not get_preventivi or not preventivo_id:
-        return None
-    try:
-        manager = get_preventivi()
-        getter = getattr(manager, "get_preventivo", None)
-        preventivo = getter(preventivo_id) if callable(getter) else None
-    except Exception:
-        preventivo = None
-    return _text(getattr(preventivo, "log_calcolo", "")) or None
-
-
 def _audit_create(get_utenti: Callable[[], Any], current_user: Any, parcella: Any, ip_address: str) -> None:
     try:
         manager = get_utenti()
@@ -1658,9 +1740,30 @@ def create_react_fattura(
             "item": None,
         }, 400
 
-    log_calcolo = validated["log_calcolo"] or _preventivo_log(get_preventivi, validated["id_preventivo"])
+    preventivo = _get_preventivo(get_preventivi, validated)
+    if validated["id_preventivo"] and (
+        preventivo is None or preventivo.id_cliente != validated["id_cliente"]
+        or (preventivo.id_fascicolo or None) != validated["id_fascicolo"]
+    ):
+        return {"ok": False, "message": "Verifica il preventivo di origine.",
+                "errors": {"id_preventivo": "Il preventivo non corrisponde a cliente e fascicolo."}, "item": None}, 400
+    log_calcolo = validated["log_calcolo"] or _text(getattr(preventivo, "log_calcolo", "")) or None
     try:
         manager = get_fatturazione()
+        origine_id = _text(payload.get("id_fattura_collegata"))
+        revisione_origine = _text(payload.get("revisione_fattura_collegata"))
+        if origine_id or revisione_origine:
+            origine = manager.get(origine_id) if origine_id else None
+            documento = validated["dati_personalizzati"]["document"]
+            if (documento.get("documento_operativo") != "NOTA_CREDITO" or not fattura_collegabile(origine)
+                    or origine.id_cliente != validated["id_cliente"]
+                    or (origine.id_fascicolo or None) != validated["id_fascicolo"]
+                    or revisione_origine != parcella_revision(origine)):
+                return {"ok": False, "message": "Verifica la fattura originaria e riapri la bozza.",
+                        "errors": {"id_fattura_collegata": "Fattura non corrispondente o modificata."}, "item": None}, 409
+            documento["fattura_collegata"] = {
+                "id": origine.id, "numero": origine.numero, "data": origine.data_emissione[:10],
+            }
         parcella = manager.crea(
             id_cliente=validated["id_cliente"],
             voci=validated["voci"],

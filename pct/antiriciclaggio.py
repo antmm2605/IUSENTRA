@@ -233,6 +233,12 @@ class AdeguataVerifica:
         return (oggi or date.today()) > scadenza
 
     # ------------------------------------------------------------- serializzazione
+    @property
+    def revisione(self) -> str:
+        from hashlib import sha256
+
+        return sha256(json.dumps(self.to_dict(), sort_keys=True).encode("utf-8")).hexdigest()
+
     def to_dict(self) -> dict[str, Any]:
         dati = asdict(self)
         dati["in_ambito"] = self.in_ambito

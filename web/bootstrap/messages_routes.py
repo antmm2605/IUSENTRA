@@ -91,9 +91,9 @@ def register_messages_routes(
 
     @app.route("/messaggi/<id_msg>")
     def dettaglio_messaggio(id_msg):
-        gm = get_messaggi()
-        msg = gm.get(id_msg)
-        if not msg:
+        from web.services.storico_messaggi import leggi_storico_messaggi_visibili
+
+        if not any(msg.id == id_msg for msg in leggi_storico_messaggi_visibili(get_messaggi)):
             flash("Messaggio non trovato.", "warning")
             return redirect(url_for("lista_messaggi"))
         return render_react_shell_response(f"messaggi/{id_msg}")

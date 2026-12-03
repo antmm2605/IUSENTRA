@@ -83,17 +83,15 @@ def _context() -> dict[str, Any]:
     )
 
 
-def _types_from_request() -> list[str] | None:
-    raw = request.args.get("type") or request.args.get("tipo") or ""
+def tipi_ricerca(raw: str) -> list[str] | None:
     values = [item.strip() for item in raw.replace(",", " ").split() if item.strip()]
-    if not values or "tutto" in values:
+    if not values or "tutto" in values or "all" in values:
         return None
     mapping = {
         "fascicoli": "fascicolo",
         "clienti": "cliente",
         "scadenze": "scadenza",
         "documenti": "documento",
-        "comunicazioni": "comunicazione",
         "economia": "fattura",
         "telematico": "deposito",
     }
@@ -103,6 +101,10 @@ def _types_from_request() -> list[str] | None:
             expanded.extend(["preventivo", "conferimento", "fattura", "pagamento"])
         elif value == "telematico":
             expanded.extend(["deposito", "documento"])
+        elif value == "agenda":
+            expanded.extend(["appuntamento", "udienza"])
+        elif value == "comunicazioni":
+            expanded.extend(["comunicazione", "pec", "email"])
         else:
             expanded.append(mapping.get(value, value))
     return expanded
@@ -119,6 +121,13 @@ def index():
 def api_search():
     q = request.args.get("q", "").strip()
     limit = min(max(int(request.args.get("limit", 20)), 1), 100)
+    fascicolo_id = request.args.get("fascicolo", "").strip()
+    if fascicolo_id:
+        from lex.fascicolo_accesso import fascicolo_accessibile
+
+        utente = g.get("utente_corrente")
+        if not utente.ha_permesso("fascicoli.leggi") or not fascicolo_accessibile(fascicolo_id):
+            return jsonify({"ok": False, "error": "Fascicolo non disponibile.", "results": []}), 404
     service = _service()
     try:
         ctx = {"tenant_id": _tenant_id()}
@@ -137,7 +146,8 @@ def api_search():
         payload = service.search(
             ctx,
             q,
-            entity_types=_types_from_request(),
+            entity_types=tipi_ricerca(request.args.get("type") or request.args.get("tipo") or ""),
+            fascicolo_id=fascicolo_id,
             limit=limit,
             user=g.get("utente_corrente"),
         )
@@ -184,27 +194,34 @@ def _reindex_da_rimandare(tenant_id: str) -> int:
     return max(0, int(_REINDEX_ATTESA_SECONDI - (time.monotonic() - ultimo)))
 
 
+def aggiorna_indice_studio() -> tuple[dict[str, Any], int]:
+    """Ricostruzione condivisa da pagina e chat per lo studio corrente."""
+    tenant_id = _tenant_id()
+    if not _reindex_lock.acquire(blocking=False):
+        return {"ok": False, "message": "Aggiornamento dell’indice in corso. Riprova tra poco.", "retry_after": 30}, 429
+    try:
+        attesa = _reindex_da_rimandare(tenant_id)
+        if attesa:
+            return {"ok": False, "message": "L’indice è stato appena aggiornato: riprova tra qualche istante.", "retry_after": attesa}, 429
+        service = _service()
+        try:
+            payload = service.reindex(_context())
+        finally:
+            service.repository.close()
+        _reindex_ultimo[tenant_id] = time.monotonic()
+        risposta = dict(payload)
+        risposta.setdefault("ok", True)
+        risposta.setdefault("stats", payload)
+        return risposta, 200
+    finally:
+        _reindex_lock.release()
+
+
 @global_search.post("/api/global-search/reindex")
 @_richiedi_login
 def api_reindex():
-    # Ricostruire l'indice legge tutto l'archivio dello studio: una sola ricostruzione
-    # alla volta e non più di una ogni due minuti, per non rallentare gli altri utenti.
-    tenant_id = _tenant_id()
-    attesa = _reindex_da_rimandare(tenant_id)
-    if attesa or not _reindex_lock.acquire(blocking=False):
-        messaggio = "L'indice è stato appena aggiornato: riprova tra qualche istante."
-        return jsonify({"ok": False, "message": messaggio, "retry_after": attesa or 30}), 429
-    service = _service()
-    try:
-        payload = service.reindex(_context())
-        _reindex_ultimo[tenant_id] = time.monotonic()
-        response_payload = dict(payload or {})
-        response_payload["ok"] = True
-        response_payload["stats"] = payload
-        return jsonify(response_payload)
-    finally:
-        service.repository.close()
-        _reindex_lock.release()
+    payload, status = aggiorna_indice_studio()
+    return jsonify(payload), status
 
 
 @global_search.post("/api/global-search/reindex/entity")
@@ -215,8 +232,18 @@ def api_reindex_entity():
     entity_id = str(data.get("entity_id") or "").strip()
     if not entity_type or not entity_id:
         return jsonify({"ok": False, "error": "entity_type e entity_id sono obbligatori"}), 400
-    service = _service()
+    payload, status = aggiorna_voce_indice_studio(entity_type, entity_id)
+    return jsonify(payload), status
+
+
+def aggiorna_voce_indice_studio(entity_type: str, entity_id: str) -> tuple[dict[str, Any], int]:
+    if not _reindex_lock.acquire(blocking=False):
+        return {"ok": False, "message": "Aggiornamento dell’indice in corso. Riprova tra poco."}, 429
     try:
-        return jsonify(service.reindex_entity(_context(), entity_type, entity_id))
+        service = _service()
+        try:
+            return service.reindex_entity(_context(), entity_type, entity_id), 200
+        finally:
+            service.repository.close()
     finally:
-        service.repository.close()
+        _reindex_lock.release()

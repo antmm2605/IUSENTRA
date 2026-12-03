@@ -43,46 +43,66 @@ def register_calendar_routes(
             base = "https://" + base[len("http://") :]
         return base
 
+    from web.helpers import get_fascicoli
+    from web.services.calendario_export import filtra_export_calendario, richiedi_export_calendario
+
+    def _appuntamenti_da_esportare():
+        return filtra_export_calendario(get_agenda().tutti(), lambda voce: voce.data_ora_dt.date(), get_fascicoli)
+
+    def _scadenze_da_esportare():
+        if "vista" in request.args:
+            from flask import g
+            from web.services.scadenziario_export_filtri import scadenze_visibili_filtrate
+
+            risultati, _ = scadenze_visibili_filtrate(get_scadenziario(), get_fascicoli, g.get("utente_corrente"), request.args)
+            return risultati
+        return filtra_export_calendario(
+            get_scadenziario().tutte(), lambda voce: voce.data_scadenza_obj, get_fascicoli,
+        )
+
     @app.route("/agenda/export.ics")
     def agenda_ical():
+        richiedi_export_calendario("agenda.leggi")
         from pct.ical import agenda_to_ical
 
         studio_nome = app.config.get("STUDIO_NOME", "IUSENTRA")
         base_url = request.host_url.rstrip("/").replace("http://", "https://", 1)
-        ical_str = agenda_to_ical(get_agenda().tutti(), studio_nome=studio_nome, base_url=base_url)
+        ical_str = agenda_to_ical(_appuntamenti_da_esportare(), studio_nome=studio_nome, base_url=base_url)
         return Response(
             ical_str,
             mimetype="text/calendar; charset=utf-8",
-            headers={"Content-Disposition": "attachment; filename=agenda.ics"},
+            headers={"Content-Disposition": "attachment; filename=agenda.ics", "Cache-Control": "no-store"},
         )
 
     @app.route("/scadenziario/export.ics")
     def scadenziario_ical():
+        richiedi_export_calendario("scadenziario.leggi")
         from pct.ical import scadenze_to_ical
 
         studio_nome = app.config.get("STUDIO_NOME", "IUSENTRA")
-        ical_str = scadenze_to_ical(get_scadenziario().tutte(), studio_nome=studio_nome)
+        ical_str = scadenze_to_ical(_scadenze_da_esportare(), studio_nome=studio_nome)
         return Response(
             ical_str,
             mimetype="text/calendar; charset=utf-8",
-            headers={"Content-Disposition": "attachment; filename=scadenze.ics"},
+            headers={"Content-Disposition": "attachment; filename=scadenze.ics", "Cache-Control": "no-store"},
         )
 
     @app.route("/calendario/completo/export.ics")
     def calendario_completo_ical():
+        richiedi_export_calendario("agenda.leggi", "scadenziario.leggi")
         from pct.ical import agenda_scadenze_to_ical
 
         studio_nome = app.config.get("STUDIO_NOME", "IUSENTRA")
         ical_str = agenda_scadenze_to_ical(
-            get_agenda().tutti(),
-            get_scadenziario().tutte(),
+            _appuntamenti_da_esportare(),
+            _scadenze_da_esportare(),
             studio_nome=studio_nome,
             base_url=_get_base_url(),
         )
         return Response(
             ical_str,
             mimetype="text/calendar; charset=utf-8",
-            headers={"Content-Disposition": "attachment; filename=calendario-completo.ics"},
+            headers={"Content-Disposition": "attachment; filename=calendario-completo.ics", "Cache-Control": "no-store"},
         )
 
     @app.route("/cal/<token>/agenda.ics")
@@ -205,17 +225,16 @@ def register_calendar_routes(
 
     @app.route("/impostazioni/calendario/profili/<profile_id>/toggle", methods=["POST"])
     def toggle_profilo_calendario(profile_id):
-        calendar_sync = get_calendar_sync()
+        from web.services.react_impostazioni_calendar import _can, toggle_calendar_profile
+
+        if not _can("admin.configura"):
+            return Response("Permesso impostazioni richiesto.", status=403)
         try:
-            profilo = calendar_sync.get_profile(profile_id)
-            if not profilo:
-                flash("Profilo calendario non trovato.", "warning")
-                return redirect(url_for("impostazioni_calendario"))
-            calendar_sync.update_profile(profile_id, enabled=not bool(profilo.get("enabled", True)))
-            flash("Profilo calendario aggiornato.", "success")
+            result = toggle_calendar_profile(profile_id=profile_id, get_calendar_sync=get_calendar_sync)
+            flash(result["message"], "success" if result.get("ok") else "warning")
         except Exception as exc:
             app.logger.exception("Errore toggle profilo calendario %s: %s", profile_id, exc)
-            flash(f"Impossibile aggiornare il profilo: {exc}", "danger")
+            flash("Impossibile aggiornare il profilo calendario.", "danger")
         return redirect(url_for("impostazioni_calendario"))
 
     @app.route("/impostazioni/calendario/profili/<profile_id>/elimina", methods=["POST"])

@@ -148,7 +148,7 @@
         '<div class="pct-ai-attachment">' +
           '<div class="pct-ai-attachment__meta">' +
             '<div class="pct-ai-attachment__title"><i class="bi bi-file-earmark-text"></i><span>' + escapeHtml(item.name) + '</span></div>' +
-            '<div class="pct-ai-attachment__detail">' + escapeHtml(item.mime_type || 'documento') + ' - ' + escapeHtml(bytesLabel(item.size_bytes)) + '</div>' +
+            '<div class="pct-ai-attachment__detail">' + escapeHtml(item.mime_type || 'documento') + ' - ' + escapeHtml(bytesLabel(item.size_bytes)) + (item.archive_only ? ' · Disponibile per l’archiviazione' : '') + '</div>' +
           '</div>' +
           '<button class="pct-ai-attachment__remove" type="button" data-attachment-id="' + escapeHtml(item.id) + '" title="Rimuovi documento" aria-label="Rimuovi documento">' +
             '<i class="bi bi-x-lg"></i>' +
@@ -385,6 +385,7 @@
     bindShelfRemoval: bindShelfRemoval,
     buildGeneratedDocumentActions: buildGeneratedDocumentActions,
     buildPromptBlock: buildPromptBlock,
+    fileToPayload: fileToPayload,
     downloadGeneratedDocx: downloadGeneratedDocx,
     downloadGeneratedMarkdown: downloadGeneratedMarkdown,
     openGeneratedInEditor: openGeneratedInEditor,

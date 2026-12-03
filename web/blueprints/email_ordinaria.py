@@ -275,19 +275,19 @@ def casella():
 
 @email_ordinaria.route("/scrivi", methods=["GET", "POST"])
 @_login_required
-def scrivi():
+def scrivi(*, dati_operazione: dict | None = None):
     """Composizione email ordinaria separata dalla casella PEC."""
     if request.method == "GET":
         return render_react_shell_response("email-ordinaria/scrivi")
 
-    form = request.form
+    form = request.form if dati_operazione is None else dati_operazione
     destinatario = form.get("a", "").strip()
     oggetto = form.get("oggetto", "").strip()
     corpo_testo = form.get("corpo", "").strip()
     id_cliente = form.get("id_cliente", "").strip()
 
     if not destinatario or not oggetto:
-        if _wants_json_response():
+        if dati_operazione is not None or _wants_json_response():
             return jsonify({"ok": False, "message": "Compila destinatario e oggetto."}), 400
         flash("Compilare almeno destinatario e oggetto.", "danger")
         return redirect(url_for("email_ordinaria.scrivi", a=destinatario, oggetto=oggetto))
@@ -296,7 +296,7 @@ def scrivi():
             "Questo e' un oggetto riservato alla notifica ex L. 53/1994. "
             "Per il cliente usa Comunicazione al cliente, senza relata e senza oggetto di notifica."
         )
-        if _wants_json_response():
+        if dati_operazione is not None or _wants_json_response():
             return jsonify({"ok": False, "message": message, "redirect": "/notifiche-legali"}), 400
         flash(message, "warning")
         return redirect("/notifiche-legali")
@@ -307,6 +307,8 @@ def scrivi():
 
         smtp_config = _messaggi_config_da_smtp()
         if ordinary_smtp_uses_local_signer(smtp_config.email.smtp_host):
+            if dati_operazione is not None:
+                return jsonify({"ok": False, "local_signer_required": True}), 409
             from pct.ordinary_local_smtp import LocalSmtpCommands, LocalSmtpConflict
             from itsdangerous import URLSafeTimedSerializer
             from hashlib import sha256
@@ -337,7 +339,7 @@ def scrivi():
             config=_messaggi_config_da_smtp(),
             db_path=_cfg_path("MESSAGGI_DB", "./messaggi/storico.json"),
         )
-        allegati = _save_compose_attachments()
+        allegati = _save_compose_attachments() if dati_operazione is None else []
         msg = messaggi.invia_email(
             destinatario=destinatario,
             oggetto=oggetto,
@@ -351,11 +353,11 @@ def scrivi():
         _sync_inviati(gestore)
         flash("Email ordinaria inviata con successo.", "success")
         _audit("email_ordinaria.inviata", f"A: {destinatario} | Ogg: {oggetto[:60]}")
-        if _wants_json_response():
+        if dati_operazione is not None or _wants_json_response():
             return jsonify({"ok": True, "message": "Email ordinaria inviata con successo.", "redirect": url_for("email_ordinaria.casella", cartella="INVIATI")})
         return redirect(url_for("email_ordinaria.casella", cartella="INVIATI"))
     except Exception:
-        if _wants_json_response():
+        if dati_operazione is not None or _wants_json_response():
             return jsonify({"ok": False, "message": "Invio email ordinaria non riuscito. Verifica destinatario, allegati e configurazione."}), 400
         flash("Invio email ordinaria non riuscito. Verifica destinatario, allegati e configurazione.", "danger")
         return redirect(url_for("email_ordinaria.scrivi", a=destinatario, oggetto=oggetto))

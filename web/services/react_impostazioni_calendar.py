@@ -2,20 +2,26 @@
 
 from __future__ import annotations
 
+import json
 import os
 import secrets
+import re
+import time
+from hashlib import sha256
+from pathlib import Path
 from datetime import datetime, timezone
 from typing import Any
 from urllib.parse import quote, urlencode, urlparse
 
 import requests
-from flask import current_app, g, request
+from flask import current_app, g, request, session
 
 from pct.agenda import TipoAppuntamento
 from pct.calendar_bindings import now_iso
 from pct.calendar_credentials import CalendarCredentialError
-from pct.calendar_sync_engine import CalendarSyncEngine, PRIVACY_BUSY, PRIVACY_COMPLETE, PRIVACY_REDUCED
+from pct.calendar_sync_engine import CalendarSyncEngine, PRIVACY_BUSY, PRIVACY_COMPLETE, PRIVACY_REDUCED, local_event_hash
 from pct.pec_operational_cleanup import is_legacy_pec_deadline
+from pct.prima_nota_transition import prima_nota_source_lock
 from pct.scadenze_stato import aperta
 from web.services.tenant_api_auth import api_key_valid_for_request
 
@@ -233,7 +239,7 @@ def _account_payload(account: dict[str, Any], calendars: list[dict[str, Any]]) -
     }
 
 
-def _jobs_payload(items: list[dict[str, Any]], *, limit: int = 8) -> list[dict[str, Any]]:
+def _jobs_payload(items: list[dict[str, Any]], *, limit: int | None = 8) -> list[dict[str, Any]]:
     rows = sorted(items, key=lambda item: _text(item.get("updated_at")), reverse=True)[:limit]
     return [
         {
@@ -253,6 +259,14 @@ def _jobs_payload(items: list[dict[str, Any]], *, limit: int = 8) -> list[dict[s
         }
         for item in rows
     ]
+
+
+def cronologia_sincronizzazioni_calendario() -> tuple[list[dict[str, Any]], dict[str, str]]:
+    repo = _engine().repository
+    tenant = _tenant_id()
+    account = {voce["id"]: _text(voce.get("display_name"), "Account calendario")
+               for voce in repo.list_accounts(tenant, include_disconnected=True)}
+    return _jobs_payload(repo.list_jobs(tenant), limit=None), account
 
 
 def _summary_from_snapshot(snapshot: Any, *, remote: bool = False) -> dict[str, Any]:
@@ -291,6 +305,17 @@ def _conflict_payload(item: dict[str, Any]) -> dict[str, Any]:
         "created_at": _date_it(item.get("created_at")),
         "resolved_at": _date_it(item.get("resolved_at")),
     }
+
+
+def cronologia_conflitti_calendario(*, stato: str = "open", riferimento: str = "") -> list[dict[str, Any]]:
+    archivio = _engine().conflicts
+    tenant = _tenant_id()
+    if riferimento:
+        conflitto = archivio.get(riferimento, tenant)
+        voci = [conflitto] if conflitto and (not stato or stato == conflitto.get("status")) else []
+    else:
+        voci = archivio.list_conflicts(tenant, status=stato)
+    return [{**_conflict_payload(voce), "resolution": _text(voce.get("resolution"))} for voce in voci]
 
 
 def _engine_payload() -> dict[str, Any]:
@@ -421,50 +446,105 @@ def create_calendar_profile(*, payload: dict[str, Any], get_calendar_sync: Any) 
     return {"ok": True, "message": "Calendario aggiunto.", "errors": {}, "profile": _profile(profile)}
 
 
-def sync_calendar_profile(*, profile_id: str, get_calendar_sync: Any, get_agenda: Any) -> dict[str, Any]:
-    manager = get_calendar_sync()
-    try:
-        report = manager.sync_profile(profile_id, agenda=get_agenda())
-        _audit("calendario.profilo.sincronizza", profile_id, "sincronizzazione manuale")
-        return {
-            "ok": True,
-            "message": "Calendario sincronizzato.",
-            "errors": {},
-            "report": report,
-            "profile": _profile(report.get("profile") or {}),
-        }
-    except Exception as exc:
+def sync_calendar_profile(
+    *, profile_id: str, get_calendar_sync: Any, get_agenda: Any, revisione_attesa: str | None = None,
+) -> dict[str, Any]:
+    with prima_nota_source_lock(Path(_cal_token_dir()) / ".calendar-profile-state"):
+        manager = get_calendar_sync()
+        if revisione_attesa is not None:
+            profile = manager.get_profile(profile_id)
+            if not profile or _revisione_stato_calendario(profile) != revisione_attesa:
+                return _stato_calendario_obsoleto()
         try:
-            manager.mark_sync_error(profile_id, type(exc).__name__)
-        except Exception:
-            pass
-        return {
-            "ok": False,
-            "message": "Sincronizzazione non riuscita.",
-            "errors": {"profile": "Verifica il calendario collegato e riprova."},
-        }
+            report = manager.sync_profile(profile_id, agenda=get_agenda())
+        except Exception as exc:
+            try:
+                manager.mark_sync_error(profile_id, type(exc).__name__)
+            except Exception:
+                pass
+            return {
+                "ok": False,
+                "message": "Sincronizzazione non riuscita.",
+                "errors": {"profile": "Verifica il calendario collegato e riprova."},
+            }
+    _audit("calendario.profilo.sincronizza", profile_id, "sincronizzazione manuale")
+    return {
+        "ok": True,
+        "message": "Calendario sincronizzato.",
+        "errors": {},
+        "report": report,
+        "profile": _profile(report.get("profile") or {}),
+    }
 
 
-def toggle_calendar_profile(*, profile_id: str, get_calendar_sync: Any) -> dict[str, Any]:
-    manager = get_calendar_sync()
-    profile = manager.get_profile(profile_id)
-    if not profile:
-        return {"ok": False, "message": "Calendario non trovato.", "errors": {"profile": "Non trovato."}}
-    updated = manager.update_profile(profile_id, enabled=not bool(profile.get("enabled", True)))
+def _revisione_stato_calendario(voce: dict[str, Any]) -> str:
+    campi = (
+        "id", "nome", "name", "provider", "source_url", "account_id", "provider_calendar_id",
+        "role", "direction", "privacy_level", "default_tipo", "default_reminder_minuti",
+        "enabled", "created_at", "updated_at",
+    )
+    dati = json.dumps([voce.get(campo) for campo in campi], ensure_ascii=False)
+    return sha256(dati.encode()).hexdigest()
+
+
+def stati_calendari_configurati(get_calendar_sync: Any) -> list[dict[str, Any]]:
+    profili = get_calendar_sync().list_profiles()
+    calendari = _engine().repository.list_calendars(_tenant_id())
+    return [
+        {"id": _text(voce.get("id")), "nome": _text(voce.get(chiave), "Calendario"),
+         "tipo": tipo, "enabled": bool(voce.get("enabled", True)), "revisione": _revisione_stato_calendario(voce)}
+        for tipo, chiave, archivio in (("ics", "nome", profili), ("account", "name", calendari))
+        for voce in archivio
+    ]
+
+
+def _stato_calendario_obsoleto() -> dict[str, Any]:
+    return {"ok": False, "message": "Il calendario è cambiato. Riapri la proposta.",
+            "errors": {"calendar": "Stato cambiato."}}
+
+
+def toggle_calendar_profile(
+    *, profile_id: str, get_calendar_sync: Any, revisione_attesa: str | None = None, attivo: bool | None = None,
+) -> dict[str, Any]:
+    with prima_nota_source_lock(Path(_cal_token_dir()) / ".calendar-profile-state"):
+        manager = get_calendar_sync()
+        profile = manager.get_profile(profile_id)
+        if not profile:
+            return {"ok": False, "message": "Calendario non trovato.", "errors": {"profile": "Non trovato."}}
+        if revisione_attesa is not None and _revisione_stato_calendario(profile) != revisione_attesa:
+            return _stato_calendario_obsoleto()
+        enabled = not bool(profile.get("enabled", True)) if attivo is None else attivo
+        updated = manager.update_profile(profile_id, enabled=enabled)
     _audit("calendario.profilo.aggiorna", profile_id, "stato aggiornato")
     return {"ok": True, "message": "Calendario aggiornato.", "errors": {}, "profile": _profile(updated)}
 
 
-def delete_calendar_profile(*, profile_id: str, get_calendar_sync: Any) -> dict[str, Any]:
-    get_calendar_sync().delete_profile(profile_id)
+def delete_calendar_profile(
+    *, profile_id: str, get_calendar_sync: Any, revisione_attesa: str | None = None,
+) -> dict[str, Any]:
+    with prima_nota_source_lock(Path(_cal_token_dir()) / ".calendar-profile-state"):
+        manager = get_calendar_sync()
+        if revisione_attesa is not None:
+            profilo = manager.get_profile(profile_id)
+            if not profilo or _revisione_stato_calendario(profilo) != revisione_attesa:
+                return _stato_calendario_obsoleto()
+        manager.delete_profile(profile_id)
     _audit("calendario.profilo.elimina", profile_id, "profilo eliminato")
     return {"ok": True, "message": "Calendario eliminato.", "errors": {}}
 
 
-def regenerate_calendar_token() -> dict[str, Any]:
+def revisione_link_calendario() -> str:
+    from pct.cal_token import revisione_token
+
+    return revisione_token(_cal_token_dir())
+
+
+def regenerate_calendar_token(*, revisione_attesa: str | None = None) -> dict[str, Any]:
     from pct.cal_token import rigenera_token
 
-    rigenera_token(_cal_token_dir())
+    if rigenera_token(_cal_token_dir(), revisione_attesa=revisione_attesa) is None:
+        return {"ok": False, "message": "I link sono cambiati. Riapri la proposta.",
+                "errors": {"calendar": "Link cambiati."}}
     _audit("calendario.token.rigenera", "feed", "link calendario rigenerati")
     return {"ok": True, "message": "Link calendario aggiornati.", "errors": {}}
 
@@ -647,7 +727,51 @@ def _oauth_redirect(provider: str) -> str:
     return f"{_base_url()}/api/v1/ui/calendari/{provider}/callback"
 
 
-def calendar_oauth_connect(provider: str) -> dict[str, Any]:
+def _identita_oauth_calendario() -> dict[str, str] | None:
+    from web.blueprints.api_v1_react import _tenant_runtime_label
+
+    utente = g.get("utente_corrente")
+    if utente is None or not getattr(utente, "id", None):
+        return None
+    vincolo = session.get("oauth_calendario_vincolo")
+    if not vincolo:
+        vincolo = secrets.token_hex(16)
+        session["oauth_calendario_vincolo"] = vincolo
+    return {"utente": str(utente.id), "studio": _tenant_runtime_label(), "sessione": vincolo}
+
+
+def _nuovo_stato_oauth_calendario(provider: str, identita: dict, avvio_lex: bool) -> str:
+    from lex.conferme_operazioni import crea_conferma
+
+    stato = secrets.token_hex(12)
+    crea_conferma("oauth_calendario", stato, {
+        **identita, "provider": provider, "creato": time.time(), "avvio_lex": avvio_lex,
+    })
+    return stato
+
+
+def _consuma_stato_oauth_calendario(provider: str, stato: str) -> dict | None:
+    from lex.conferme_operazioni import TTL, percorso_conferma
+
+    identita = _identita_oauth_calendario()
+    if not identita or not re.fullmatch(r"[a-f0-9]{24}", stato):
+        return None
+    percorso = percorso_conferma("oauth_calendario", stato)
+    try:
+        apertura = json.loads(percorso.read_text(encoding="utf-8"))
+        if (apertura["provider"] != provider or time.time() - apertura["creato"] > TTL
+                or any(apertura.get(k) != valore for k, valore in identita.items())):
+            return None
+        percorso.unlink()
+    except (OSError, ValueError, KeyError):
+        return None
+    return apertura
+
+
+def calendar_oauth_connect(provider: str, *, avvio_lex: bool = False) -> dict[str, Any]:
+    identita = _identita_oauth_calendario()
+    if not identita:
+        return {"ok": False, "message": "Accedi allo studio prima di autorizzare il calendario."}
     key = "google" if provider == "google" else "microsoft"
     if key == "google":
         client_id = os.getenv("GOOGLE_CALENDAR_CLIENT_ID", "").strip()
@@ -660,7 +784,7 @@ def calendar_oauth_connect(provider: str) -> dict[str, Any]:
             "scope": "https://www.googleapis.com/auth/calendar.events https://www.googleapis.com/auth/calendar.readonly",
             "access_type": "offline",
             "prompt": "consent",
-            "state": secrets.token_urlsafe(18),
+            "state": _nuovo_stato_oauth_calendario(key, identita, avvio_lex),
         }
         return {"ok": True, "message": "Collegamento pronto.", "auth_url": "https://accounts.google.com/o/oauth2/v2/auth?" + urlencode(params)}
     client_id = os.getenv("MICROSOFT_CALENDAR_CLIENT_ID", "").strip()
@@ -673,7 +797,7 @@ def calendar_oauth_connect(provider: str) -> dict[str, Any]:
         "response_type": "code",
         "scope": "offline_access User.Read Calendars.ReadWrite",
         "response_mode": "query",
-        "state": secrets.token_urlsafe(18),
+        "state": _nuovo_stato_oauth_calendario(key, identita, avvio_lex),
     }
     return {
         "ok": True,
@@ -683,6 +807,9 @@ def calendar_oauth_connect(provider: str) -> dict[str, Any]:
 
 
 def calendar_oauth_callback(provider: str, args: Any) -> dict[str, Any]:
+    apertura = _consuma_stato_oauth_calendario(provider, _text(args.get("state")))
+    if apertura is None:
+        return {"ok": False, "message": "Autorizzazione scaduta o riferita a un’altra sessione. Riapri il collegamento."}
     code = _text(args.get("code"))
     if not code:
         return {"ok": False, "message": "Autorizzazione non completata.", "errors": {"account": "Codice mancante."}}
@@ -752,37 +879,114 @@ def calendar_oauth_callback(provider: str, args: Any) -> dict[str, Any]:
             provider_calendar_id="primary",
         )
     _audit("calendario.account.crea", _text(account.get("id")), _provider_label(provider))
-    return {"ok": True, "message": "Account calendario collegato.", "errors": {}, "account": _account_payload(account, [calendar]), **_engine_payload()}
+    return {"ok": True, "avvio_lex": apertura["avvio_lex"], "message": "Account calendario collegato.", "errors": {}, "account": _account_payload(account, [calendar]), **_engine_payload()}
 
 
-def sync_calendar_account(account_id: str) -> dict[str, Any]:
+def _revisione_sync_account(account: dict[str, Any], calendari: list[dict[str, Any]]) -> str:
+    campi = ("id", "display_name", "provider", "auth_type", "status", "encrypted_credentials", "scopes")
+    valori = [account.get(campo) for campo in campi]
+    valori.append(sorted(_revisione_stato_calendario(calendario) for calendario in calendari))
+    return sha256(json.dumps(valori, ensure_ascii=False).encode()).hexdigest()
+
+
+def destinazioni_sincronizzazione_calendario(get_calendar_sync: Any) -> list[dict[str, Any]]:
+    profili = get_calendar_sync().list_profiles()
+    destinazioni = [{
+        "id": voce["id"], "nome": voce["nome"], "tipo": "ics",
+        "attivo": bool(voce.get("enabled", True)), "revisione": _revisione_stato_calendario(voce),
+        "direzioni": ["Solo verso IUSENTRA"],
+    } for voce in profili]
     engine = _engine()
+    repo, tenant = engine.repository, _tenant_id()
+    for account in repo.list_accounts(tenant):
+        account_id = account["id"]
+        calendari = repo.list_calendars(tenant, account_id=account_id)
+        attivi = [voce for voce in calendari if voce.get("enabled", True)]
+        comune = {"account_id": account_id, "fornitore": _provider_label(account.get("provider"))}
+        destinazioni.append({
+            **comune, "id": account_id, "nome": account.get("display_name") or "Account calendario", "tipo": "account",
+            "attivo": bool(attivi), "revisione": _revisione_sync_account(account, calendari),
+            "direzioni": [f"{voce['name']} · {_direction_label(voce.get('direction'))}" for voce in attivi],
+        })
+        destinazioni.extend({
+            **comune, "id": voce["id"], "nome": voce["name"], "tipo": "collegato",
+            "attivo": bool(voce.get("enabled", True)), "revisione": _revisione_sync_account(account, [voce]),
+            "direzioni": [_direction_label(voce.get("direction"))],
+        } for voce in calendari)
+    return destinazioni
+
+
+def sync_calendar_account(
+    account_id: str, *, calendar_id: str | None = None, revisione_attesa: str | None = None,
+) -> dict[str, Any]:
     try:
-        report = engine.sync_account(account_id)
-        _audit("calendario.account.sincronizza", account_id, "allineamento manuale")
-        return {"ok": True, "message": "Calendario allineato.", "errors": {}, "report": report, **_engine_payload()}
+        with prima_nota_source_lock(Path(_cal_token_dir()) / ".calendar-linked-state"):
+            engine = _engine()
+            if revisione_attesa is not None:
+                repo, tenant = engine.repository, _tenant_id()
+                account = repo.get_account(account_id, tenant)
+                calendari = repo.list_calendars(tenant, account_id=account_id)
+                if calendar_id is not None:
+                    calendari = [voce for voce in calendari if voce["id"] == calendar_id]
+                if (not account or account.get("status") == "disconnected" or not calendari
+                        or _revisione_sync_account(account, calendari) != revisione_attesa):
+                    return _stato_calendario_obsoleto()
+            report = engine.sync_account(account_id, calendar_id=calendar_id)
+        _audit("calendario.account.sincronizza", account_id,
+               f"allineamento manuale calendario {calendar_id}" if calendar_id else "allineamento manuale")
+        ok = bool(report.get("ok"))
+        messaggio = "Calendario allineato." if ok else "Allineamento completato con errori."
+        return {"ok": ok, "message": messaggio, "errors": {}, "report": report, **_engine_payload()}
     except Exception as exc:
         current_app.logger.exception("Errore sync account calendario React: %s", exc)
         return {"ok": False, "message": "Allineamento non riuscito.", "errors": {"account": "Verifica il collegamento e riprova."}}
 
 
-def disconnect_calendar_account(account_id: str) -> dict[str, Any]:
-    engine = _engine()
+def accounts_disconnessione_calendario() -> list[dict[str, Any]]:
+    repo = _engine().repository
+    tenant = _tenant_id()
+    risultati = []
+    for account in repo.list_accounts(tenant):
+        if account.get("status") == "disconnected":
+            continue
+        calendari = repo.list_calendars(tenant, account_id=account["id"])
+        risultati.append({
+            **_account_payload(account, calendari),
+            "revisione": _revisione_sync_account(account, calendari),
+        })
+    return risultati
+
+
+def disconnect_calendar_account(account_id: str, *, revisione_attesa: str | None = None) -> dict[str, Any]:
     try:
-        account = engine.repository.disconnect_account(account_id, _tenant_id())
+        with prima_nota_source_lock(Path(_cal_token_dir()) / ".calendar-linked-state"):
+            repo = _engine().repository
+            tenant = _tenant_id()
+            if revisione_attesa is not None:
+                account = repo.get_account(account_id, tenant)
+                calendari = repo.list_calendars(tenant, account_id=account_id)
+                if (not account or account.get("status") == "disconnected"
+                        or _revisione_sync_account(account, calendari) != revisione_attesa):
+                    return _stato_calendario_obsoleto()
+            account = repo.disconnect_account(account_id, tenant)
         _audit("calendario.account.scollega", account_id, "account scollegato")
         return {"ok": True, "message": "Account calendario scollegato.", "errors": {}, "account": _account_payload(account, []), **_engine_payload()}
     except Exception:
         return {"ok": False, "message": "Account calendario non trovato.", "errors": {"account": "Non trovato."}}
 
 
-def toggle_linked_calendar(calendar_id: str) -> dict[str, Any]:
-    engine = _engine()
-    calendar = engine.repository.get_calendar(calendar_id, _tenant_id())
-    if not calendar:
-        return {"ok": False, "message": "Calendario non trovato.", "errors": {"calendar": "Non trovato."}}
-    calendar["enabled"] = not bool(calendar.get("enabled", True))
-    updated = engine.repository.upsert_calendar(calendar)
+def toggle_linked_calendar(
+    calendar_id: str, *, revisione_attesa: str | None = None, attivo: bool | None = None,
+) -> dict[str, Any]:
+    with prima_nota_source_lock(Path(_cal_token_dir()) / ".calendar-linked-state"):
+        engine = _engine()
+        calendar = engine.repository.get_calendar(calendar_id, _tenant_id())
+        if not calendar:
+            return {"ok": False, "message": "Calendario non trovato.", "errors": {"calendar": "Non trovato."}}
+        if revisione_attesa is not None and _revisione_stato_calendario(calendar) != revisione_attesa:
+            return _stato_calendario_obsoleto()
+        calendar["enabled"] = not bool(calendar.get("enabled", True)) if attivo is None else attivo
+        updated = engine.repository.upsert_calendar(calendar)
     _audit("calendario.collegato.stato", calendar_id, "stato aggiornato")
     return {"ok": True, "message": "Calendario aggiornato.", "errors": {}, "calendar": _calendar_payload(updated), **_engine_payload()}
 
@@ -791,10 +995,54 @@ def list_calendar_conflicts_payload() -> dict[str, Any]:
     return {"ok": True, "conflicts": _engine_payload().get("conflicts", [])}
 
 
-def resolve_calendar_conflict(conflict_id: str, strategy: str) -> dict[str, Any]:
+def _revisione_conflitto_calendario(engine: CalendarSyncEngine, conflitto: dict[str, Any], strategy: str) -> str:
+    tipo, identificativo = conflitto["local_type"], conflitto["local_id"]
+    valori: list[Any] = [conflitto]
+    if strategy in {"use_remote", "use_local"}:
+        valori.append(local_event_hash(tipo, engine._local_item(tipo, identificativo)))
+    if strategy == "use_local":
+        repo = engine.repository
+        associazioni = repo.list_bindings(engine.tenant_id, local_type=tipo, local_id=identificativo)
+        destinazioni = []
+        for voce in associazioni:
+            account = repo.get_account(voce["account_id"], engine.tenant_id)
+            calendario = repo.get_calendar(voce["calendar_id"], engine.tenant_id)
+            revisione = _revisione_sync_account(account, [calendario]) if account and calendario else ""
+            destinazioni.append((voce["id"], voce.get("external_event_id", ""), revisione))
+        valori.append(sorted(destinazioni))
+    dati = json.dumps(valori, ensure_ascii=False, sort_keys=True)
+    return sha256(dati.encode()).hexdigest()
+
+
+def proposta_conflitto_calendario(conflict_id: str, strategy: str) -> dict[str, Any] | None:
     engine = _engine()
+    conflitto = engine.conflicts.get(conflict_id, engine.tenant_id)
+    if not conflitto or conflitto.get("status") != "open":
+        return None
+    scheda = _conflict_payload(conflitto)
+    remoto = conflitto.get("remote_snapshot") or {}
+    scheda["remoto_applicabile"] = bool(remoto.get("start") and not remoto.get("deleted")
+                                      and remoto.get("status") != "cancelled")
+    if strategy in {"use_local", "use_remote"}:
+        locale = engine._local_item(conflitto["local_type"], conflitto["local_id"])
+        scheda["locale_disponibile"] = locale is not None
+        if locale is not None:
+            scheda["local_summary"] = _summary_from_snapshot(locale.to_dict())
+    scheda["revisione"] = _revisione_conflitto_calendario(engine, conflitto, strategy)
+    return scheda
+
+
+def resolve_calendar_conflict(conflict_id: str, strategy: str, *, revisione_attesa: str | None = None) -> dict[str, Any]:
     try:
-        result = engine.resolve_conflict(conflict_id, strategy)
+        with prima_nota_source_lock(Path(_cal_token_dir()) / ".calendar-linked-state"):
+            engine = _engine()
+            if revisione_attesa is not None:
+                conflitto = engine.conflicts.get(conflict_id, engine.tenant_id)
+                if (not conflitto or conflitto.get("status") != "open"
+                        or _revisione_conflitto_calendario(engine, conflitto, strategy) != revisione_attesa):
+                    return {"ok": False, "message": "Il conflitto è cambiato o è stato chiuso. Riapri la proposta.",
+                            "errors": {"conflict": "Stato cambiato."}}
+            result = engine.resolve_conflict(conflict_id, strategy)
         _audit("calendario.conflitto.risolvi", conflict_id, f"strategia={strategy}")
         return {"ok": True, "message": "Conflitto aggiornato.", "errors": {}, "result": result, **_engine_payload()}
     except Exception:

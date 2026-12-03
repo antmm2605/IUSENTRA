@@ -306,9 +306,12 @@ def _applica_ad_app(cfg):
     app.config["TWILIO_TOKEN"]  = cfg.whatsapp.twilio_token
     app.config["TWILIO_NUMERO"] = cfg.whatsapp.twilio_numero
     app.config["CALLMEBOT_KEY"] = cfg.whatsapp.callmebot_key
-    # Scheduler
-    app.config["BACKUP_ORA"]      = cfg.scheduler.backup_ora
-    app.config["WA_REMINDER_ORA"] = cfg.scheduler.wa_reminder_ora
+    # Gli orari dello studio sono persistiti dal chiamante. Il cron
+    # backup_giornaliero usa i percorsi globali e ha una propria programmazione.
+    impostazioni_globali = not (app.config.get("MULTI_TENANT") and g.get("tenant") is not None)
+    if impostazioni_globali:
+        app.config["BACKUP_ORA"] = cfg.scheduler.backup_ora
+        app.config["WA_REMINDER_ORA"] = cfg.scheduler.wa_reminder_ora
     # AI locale / compat legacy assistente Ollama
     app.config["LOCAL_AI_ENABLED"] = cfg.ai.enabled
     app.config["LOCAL_AI_BASE_URL"] = cfg.ai.base_url
@@ -338,7 +341,8 @@ def _applica_ad_app(cfg):
     app.config["FATTURAPA_SDI_AUTO_INVIO"] = sdi_auto
     clear_ollama_runtime_resolution_cache()
     # Reschedule job se lo scheduler è attivo
-    _reschedule_jobs(app, cfg)
+    if impostazioni_globali:
+        _reschedule_jobs(app, cfg)
 
 
 def _reschedule_jobs(app, cfg):
@@ -350,11 +354,7 @@ def _reschedule_jobs(app, cfg):
             return
         h, m = map(int, cfg.scheduler.backup_ora.split(":"))
         scheduler.reschedule_job(
-            "backup_giornaliero", trigger=CronTrigger(hour=h, minute=m)
-        )
-        wh, wm = map(int, cfg.scheduler.wa_reminder_ora.split(":"))
-        scheduler.reschedule_job(
-            "wa_reminder", trigger=CronTrigger(hour=wh, minute=wm)
+            "backup_giornaliero", trigger=CronTrigger(timezone="Europe/Rome", hour=h, minute=m)
         )
     except Exception:
         pass  # Lo scheduler potrebbe non essere avviato in certi ambienti

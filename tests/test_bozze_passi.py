@@ -548,7 +548,7 @@ def _app_passaggi(monkeypatch, *, fascicolo, voce, visibile=True, scrittura=True
     monkeypatch.setattr("web.services.bozze_passi_runtime.bozza_del_documento", lambda fid, did: voce)
     monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda _id: visibile)
     monkeypatch.setattr("web.services.bozze_passi_runtime.salva_dall_editor",
-                        lambda fid, did, html, autore: salvati.append(html) or {"ok": True, "nome": "b.pdf", "formato": "pdf"})
+                        lambda fid, did, html, autore, revisione_attesa=None: salvati.append(html) or {"ok": True, "nome": "b.pdf", "formato": "pdf"})
 
     @app.before_request
     def utente():

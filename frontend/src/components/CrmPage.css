@@ -29,6 +29,7 @@
 .iu-crm-column header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:2px 4px;font-size:12.5px;font-weight:900;color:#334155}
 .iu-crm-column__empty{display:flex;align-items:center;gap:5px;margin:0;padding:8px 6px;font-size:11.5px;font-weight:700;color:#94a3b8}
 .iu-crm-card{display:grid;gap:6px;padding:11px 12px;background:white;border:1px solid var(--iu-border,#e2e8f0);border-radius:12px}
+.iu-crm-card[aria-current="true"]{outline:2px solid #2563eb;outline-offset:-2px}
 .iu-crm-card header{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
 .iu-crm-card header strong{font-size:13.5px;font-weight:900;color:#111827}
 .iu-crm-card__meta{display:grid;gap:2px;font-size:11.5px;font-weight:700;color:#64748b}

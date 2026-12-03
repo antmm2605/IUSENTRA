@@ -61,6 +61,10 @@ class TipoDocumento(str, Enum):
     ALTRO = "ALTRO"
 
 
+class ClienteConFascicoli(ValueError):
+    """La scheda cliente è ancora referenziata da almeno un fascicolo."""
+
+
 class StatoCliente(str, Enum):
     ATTIVO = "ATTIVO"
     INATTIVO = "INATTIVO"
@@ -373,7 +377,7 @@ class GestioneClienti:
                 continue
             self._clienti[cliente.id] = cliente
 
-    def _salva(self) -> None:
+    def _salva(self, *, verifica_fascicoli: bool = False) -> None:
         if self._studio_db is not None:
             current = {key: value.to_dict() for key, value in self._clienti.items()}
             changes = [key for key in sorted(set(current) | set(self._persisted_clienti)) if current.get(key) != self._persisted_clienti.get(key)]
@@ -393,6 +397,10 @@ class GestioneClienti:
                 if saved != self._persisted_sql_clienti.get(key):
                     raise ValueError("L'anagrafica è stata aggiornata da un altro utente. Le modifiche non sono state sovrascritte: ricarica e confronta la scheda.")
                 if key not in current:
+                    if verifica_fascicoli and conn.execute(
+                        "SELECT id FROM fascicoli WHERE id_cliente = ? LIMIT 1", (key,),
+                    ).fetchone():
+                        raise ClienteConFascicoli()
                     conn.execute("DELETE FROM clienti WHERE id = ?", (key,))
                     return
                 c = self._clienti[key]
@@ -578,6 +586,19 @@ class GestioneClienti:
         self._get_o_errore(id_cliente)
         del self._clienti[id_cliente]
         self._salva()
+
+    def elimina_schede(self, ids: list[str], *, verifica_fascicoli: bool = False) -> None:
+        """Elimina la selezione con una sola scrittura e ripristina lo snapshot su errore."""
+        for id_cliente in ids:
+            self._get_o_errore(id_cliente)
+        precedenti = self._clienti
+        selezione = set(ids)
+        self._clienti = {key: value for key, value in precedenti.items() if key not in selezione}
+        try:
+            self._salva(verifica_fascicoli=verifica_fascicoli)
+        except Exception:
+            self._clienti = precedenti
+            raise
 
     def archivia(self, id_cliente: str) -> Cliente:
         return self.aggiorna(id_cliente, stato=StatoCliente.ARCHIVIATO)

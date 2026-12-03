@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 from datetime import datetime
+from hashlib import sha256
+import json
 from pathlib import Path
 from typing import Any
 
@@ -24,6 +26,7 @@ from pct.studio_site import (
 )
 from pct.studio_site_theme import theme_snapshot
 from pct.studio_site_repository import StudioSiteRepository
+from pct.sync import FileLock
 from pct.tenant import GestioneTenant
 from web.helpers import get_agenda
 from web.services.legal_update_surface import build_legal_update_pipeline_runtime
@@ -122,7 +125,7 @@ def superadmin_identity_or_403() -> Any:
     abort(403, description="Area riservata al SUPERADMIN di piattaforma.")
 
 
-def _tenant_context_from_request() -> dict[str, Any]:
+def _tenant_context_from_request(*, require_tenant: bool = False) -> dict[str, Any]:
     tenant = getattr(g, "tenant", None)
     if tenant is not None:
         config_path = str((getattr(g, "data_paths", {}) or {}).get("CONFIG_STUDIO_DB") or current_app.config.get("STUDIO_CONFIG") or "")
@@ -144,6 +147,9 @@ def _tenant_context_from_request() -> dict[str, Any]:
                     "studio_nome": str(getattr(studio, "nome", "") or "").strip(),
                     "config_path": str(paths.get("CONFIG_STUDIO_DB") or current_app.config.get("STUDIO_CONFIG") or ""),
                 }
+
+    if require_tenant and current_app.config.get("MULTI_TENANT"):
+        abort(403, description="Seleziona uno studio valido.")
 
     return {
         "tenant_slug": "studio-locale",
@@ -182,6 +188,14 @@ def ensure_current_studio_site() -> dict[str, Any]:
 def get_site_for_current_tenant() -> dict[str, Any]:
     site_admin_identity_or_403()
     return ensure_current_studio_site()
+
+
+def find_site_for_current_tenant() -> dict[str, Any] | None:
+    site_admin_identity_or_403()
+    context = _tenant_context_from_request(require_tenant=True)
+    if not context["tenant_slug"]:
+        abort(403, description="Seleziona uno studio valido.")
+    return studio_site_repository().get_site_by_tenant_slug(context["tenant_slug"])
 
 
 def site_assets_dir(public_slug: str) -> Path:
@@ -418,12 +432,40 @@ def validate_public_booking_payload(site: dict[str, Any], payload: dict[str, Any
     }
 
 
-def approve_booking_request_for_current_site(booking_request_id: int) -> dict[str, Any]:
-    site = get_site_for_current_tenant()
+def booking_request_revision(booking: dict[str, Any]) -> str:
+    return sha256(json.dumps(booking, sort_keys=True, default=str).encode("utf-8")).hexdigest()
+
+
+def review_booking_request_for_current_site(
+    booking_request_id: int, *, approved: bool, expected_revision: str | None = None,
+) -> dict[str, Any]:
+    from web.services.registro_letture_runtime import percorso_registro
+
+    site = get_site_for_current_tenant() if expected_revision is None else find_site_for_current_tenant()
+    if site is None:
+        raise ValueError("Sito Studio non disponibile.")
+    site_id = int(site["id"])
     repo = studio_site_repository()
-    booking = repo.get_booking_request(int(site["id"]), booking_request_id)
-    if booking is None:
-        raise ValueError("Richiesta appuntamento non trovata.")
+    lock = Path(percorso_registro()).resolve().parent / "prenotazioni_sito" / f"{site_id}-{booking_request_id}"
+    with FileLock(str(lock)):
+        booking = repo.get_booking_request(site_id, booking_request_id)
+        if booking is None:
+            raise ValueError("Richiesta appuntamento non trovata.")
+        if expected_revision is not None and (
+            booking.get("status") != "pending" or booking_request_revision(booking) != expected_revision
+        ):
+            raise ValueError("La prenotazione è cambiata. Consulta lo stato e riapri la proposta.")
+        if approved:
+            return _approve_booking_request(site, repo, booking)
+        return _reject_booking_request(site_id, repo, booking_request_id)
+
+
+def approve_booking_request_for_current_site(booking_request_id: int) -> dict[str, Any]:
+    return review_booking_request_for_current_site(booking_request_id, approved=True)
+
+
+def _approve_booking_request(site, repo, booking) -> dict[str, Any]:
+    booking_request_id = int(booking["id"])
     office = repo.get_office(int(site["id"]), int(booking.get("office_id") or 0))
     if office is None:
         raise ValueError("La sede collegata alla richiesta non e' piu' disponibile.")
@@ -528,9 +570,12 @@ def create_lead_cliente_from_submission(submission: dict[str, Any]) -> str:
 
 
 def reject_booking_request_for_current_site(booking_request_id: int) -> dict[str, Any]:
-    site = get_site_for_current_tenant()
-    booking = studio_site_repository().update_booking_request(
-        int(site["id"]),
+    return review_booking_request_for_current_site(booking_request_id, approved=False)
+
+
+def _reject_booking_request(site_id: int, repo, booking_request_id: int) -> dict[str, Any]:
+    booking = repo.update_booking_request(
+        site_id,
         booking_request_id,
         status="rejected",
         reviewed_by=_current_user_name(),

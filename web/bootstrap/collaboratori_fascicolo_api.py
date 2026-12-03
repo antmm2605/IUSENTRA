@@ -20,6 +20,12 @@ from web.services.react_condivisioni_bridge import build_matter_collaborators_pa
 ROME_TZ = ZoneInfo("Europe/Rome")
 
 
+def puo_gestire_collaboratori_fascicolo(utente, id_fasc: str, get_condivisioni: Callable[[], Any]) -> bool:
+    return utente.ha_permesso("fascicoli.scrivi") or get_condivisioni().ha_accesso_fascicolo(
+        utente.id, id_fasc, RuoloCondivisione.GESTORE
+    )
+
+
 def register_collaboratori_fascicolo_api(
     app: Flask,
     *,
@@ -36,10 +42,7 @@ def register_collaboratori_fascicolo_api(
         fascicolo = get_fascicoli().get(id_fasc)
         if not fascicolo:
             return utente, None, (jsonify({"errore": "Fascicolo non trovato."}), 404)
-        puo_gestire = utente.ha_permesso("fascicoli.scrivi") or get_condivisioni().ha_accesso_fascicolo(
-            utente.id, id_fasc, RuoloCondivisione.GESTORE
-        )
-        if not puo_gestire:
+        if not puo_gestire_collaboratori_fascicolo(utente, id_fasc, get_condivisioni):
             return utente, fascicolo, (
                 jsonify({"errore": "Non hai il permesso di gestire i collaboratori di questo fascicolo.", "code": "forbidden"}),
                 403,
@@ -61,11 +64,11 @@ def register_collaboratori_fascicolo_api(
         )
 
     @app.route("/api/v1/fascicoli/<id_fasc>/collaboratori", methods=["POST"])
-    def api_condividi_fascicolo(id_fasc: str):
+    def api_condividi_fascicolo(id_fasc: str, *, dati_operazione: dict[str, Any] | None = None):
         utente, fascicolo, errore = _contesto(id_fasc)
         if errore:
             return errore
-        data = request.get_json(silent=True) or {}
+        data = dati_operazione if dati_operazione is not None else (request.get_json(silent=True) or {})
         id_dest = str(data.get("id_utente") or "").strip()
         if not id_dest:
             return jsonify({"errore": "Seleziona un collaboratore."}), 400

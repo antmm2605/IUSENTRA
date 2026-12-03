@@ -283,3 +283,99 @@ def test_due_connessioni_indipendenti_conservano_dati_e_conflitti(managers, tmp_
     finally:
         if hasattr(peer, "chiudi"):
             peer.chiudi()
+
+
+@pytest.fixture
+def archivi_parcelle_timesheet(tmp_path):
+    from pct.clienti import GestioneClienti, TipoCliente
+    from pct.fatturazione import GestioneFatturazione
+
+    if dsn := os.environ.get("TIMESHEET_BILLING_TEST_PG_DSN"):
+        import uuid
+        import psycopg2
+        from psycopg2 import sql
+        from psycopg2.extensions import make_dsn
+        from pct.storage_postgres import PostgresStudioDB
+
+        schema = "test_timesheet_billing_" + uuid.uuid4().hex
+        admin = psycopg2.connect(dsn)
+        admin.autocommit = True
+        with admin.cursor() as cursor:
+            cursor.execute(sql.SQL("CREATE SCHEMA {}").format(sql.Identifier(schema)))
+        db = PostgresStudioDB(make_dsn(dsn, options=f"-c search_path={schema}"))
+    else:
+        db = StudioDB(str(tmp_path / "studio.db"))
+    cliente = GestioneClienti(str(tmp_path / "clienti.json"), studio_db=db).nuovo(
+        TipoCliente.PERSONA_FISICA, nome="Mario", cognome="Rossi",
+    )
+
+    def apri():
+        return (
+            GestioneTimesheet(str(tmp_path / "timesheet.json"), studio_db=db),
+            GestioneFatturazione(str(tmp_path / "parcelle.json"), studio_db=db),
+        )
+
+    try:
+        yield cliente.id, apri
+    finally:
+        db.chiudi()
+        if dsn:
+            with admin.cursor() as cursor:
+                cursor.execute(sql.SQL("DROP SCHEMA {} CASCADE").format(sql.Identifier(schema)))
+            admin.close()
+
+
+def test_generazione_parcella_concorrente_sulle_stesse_ore(archivi_parcelle_timesheet):
+    from concurrent.futures import ThreadPoolExecutor
+    from threading import Barrier
+
+    from pct.economic_pipeline import genera_parcella_da_timesheet
+    from pct.timesheet import StatoTimesheet
+    from pct.timesheet_sql_writer import TimesheetConflict
+
+    id_cliente, apri = archivi_parcelle_timesheet
+    timesheet, _ = apri()
+    voce = timesheet.crea(descrizione="Studio degli atti", minuti=60, id_cliente=id_cliente,
+                          valore_unitario=100, stato=StatoTimesheet.VALIDATO)
+    allineamento = Barrier(2)
+
+    def richiesta():
+        locale, parcelle = apri()
+        assert locale.get(voce.id).stato == StatoTimesheet.VALIDATO
+        allineamento.wait(timeout=10)
+        try:
+            return genera_parcella_da_timesheet(timesheet=locale, fatturazione=parcelle, entry_ids=[voce.id])["parcella"].id
+        except TimesheetConflict:
+            assert len(parcelle.tutte()) == 0
+            return ""
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        risultati = [pool.submit(richiesta) for _ in range(2)]
+        creati = [identificativo for result in risultati if (identificativo := result.result(timeout=20))]
+    persistito, parcelle = apri()
+    assert len(creati) == 1
+    assert [documento.id for documento in parcelle.tutte()] == creati
+    assert persistito.get(voce.id).stato == StatoTimesheet.FATTURATO
+
+
+def test_generazione_parcella_rollback_se_una_voce_concorre(archivi_parcelle_timesheet):
+    from pct.economic_pipeline import genera_parcella_da_timesheet
+    from pct.timesheet import StatoTimesheet
+    from pct.timesheet_sql_writer import TimesheetConflict
+
+    id_cliente, apri = archivi_parcelle_timesheet
+    timesheet, parcelle = apri()
+    voci = [timesheet.crea(descrizione=f"Attività {i}", minuti=30, id_cliente=id_cliente,
+                           data_attivita=f"2026-12-0{i}", stato=StatoTimesheet.VALIDATO)
+            for i in (1, 2)]
+    altro, _ = apri()
+    altro.aggiorna(voci[1].id, note="Modifica concorrente")
+
+    with pytest.raises(TimesheetConflict):
+        genera_parcella_da_timesheet(timesheet=timesheet, fatturazione=parcelle,
+                                     entry_ids=[voce.id for voce in voci])
+
+    persistito, documenti = apri()
+    assert documenti.tutte() == parcelle.tutte() == []
+    assert [persistito.get(voce.id).stato for voce in voci] == [StatoTimesheet.VALIDATO] * 2
+    assert persistito.get(voci[1].id).note == "Modifica concorrente"

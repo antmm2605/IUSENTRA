@@ -3259,6 +3259,17 @@ function buildFascicoliQuery(params: FascicoliPageParams = {}): string {
   return suffix ? `?${suffix}` : ''
 }
 
+export function hrefExportFascicoli(formato: 'csv' | 'pdf', filtri: FascicoliPageParams, ids?: string[]): string {
+  const params = new URLSearchParams(buildFascicoliQuery(filtri))
+  params.delete('page')
+  params.delete('page_size')
+  params.delete('compact')
+  params.delete('view')
+  params.set('catalogo', '1')
+  if (ids) params.set('ids', ids.join(','))
+  return `/fascicoli/export.${formato}?${params}`
+}
+
 export function getFascicoliPage(params: FascicoliPageParams = {}): Promise<FascicoliPageData> {
   return strictFetch(`/api/v1/ui/fascicoli${buildFascicoliQuery(params)}`, (payload) => {
     if (!isRecord(payload) || payload.source !== 'repository_reali' || !Array.isArray(payload.items) || !isRecord(payload.pagination) || !text(payload.generatedAt)) {
@@ -3357,8 +3368,9 @@ export async function runFascicoliEconomicPresidio(limit = 500, fascicoloIds?: s
   }
 }
 
-export function getFascicoliArchive(): Promise<FascicoliPageData> {
-  return strictFetch('/api/v1/ui/fascicoli/archivio', normalizePagePayload)
+export function getFascicoliArchive(filters?: URLSearchParams): Promise<FascicoliPageData> {
+  const query = filters?.toString()
+  return strictFetch(query ? `/api/v1/ui/fascicoli/archivio?${query}` : '/api/v1/ui/fascicoli/archivio', normalizePagePayload)
 }
 
 export function getFascicoloDetail(id: string, options: { include?: 'all' | Array<FascicoloDetailSection | 'catalogo_depositi'>; confirmRevision?: boolean } = {}): Promise<FascicoloDetailData> {

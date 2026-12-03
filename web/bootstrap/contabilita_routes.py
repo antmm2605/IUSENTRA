@@ -21,9 +21,7 @@ def _anno(valore: Any) -> int:
 
 
 def register_contabilita_routes(app: Flask, core: dict[str, Any]) -> None:
-    get_prima_nota = core["get_prima_nota"]
     get_fatturazione = core["get_fatturazione"]
-    get_config_studio = core["get_config_studio"]
     audit = core["audit"]
 
     def _puo_leggere() -> bool:
@@ -33,31 +31,17 @@ def register_contabilita_routes(app: Flask, core: dict[str, Any]) -> None:
         except Exception:
             return False
 
-    def _regime() -> str:
-        # Un errore della fonte fiscale non autorizza un calcolo in regime ordinario.
-        regime = get_config_studio().config.fatturazione.regime_fiscale
-        if regime not in {"RF01", "RF02", "RF19"}:
-            raise RuntimeError("Configurazione del regime fiscale non disponibile.")
-        return regime
-
     @app.route("/api/v1/ui/prima-nota/riepilogo")
     def contabilita_riepilogo():
-        from pct.contabilita.registro_iva import registro_fatture_emesse
-        from pct.contabilita.riepilogo import riepilogo_annuale
+        from web.services.contabilita_studio import riepilogo_studio
 
         if not _puo_leggere():
             return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
         anno = _anno(request.args.get("anno"))
         try:
-            regime = _regime()
-            esito = riepilogo_annuale(get_prima_nota(), anno, regime=regime,
-                                      startup=str(request.args.get("startup") or "") == "1")
-            if regime != "RF19":
-                registro = registro_fatture_emesse(get_fatturazione(), anno,
-                                                   periodicita=str(request.args.get("periodicita") or "trimestrale"))
-                esito["registro_iva"] = {k: registro[k] for k in ("liquidazioni", "proforma_escluse", "totale_imponibile",
-                                                                  "totale_iva", "note")}
-                esito["registro_iva"]["fatture"] = len(registro["fatture"])
+            esito = riepilogo_studio(core, anno,
+                                     startup=str(request.args.get("startup") or "") == "1",
+                                     periodicita=str(request.args.get("periodicita") or "trimestrale"))
             return jsonify({"ok": True, **esito})
         except ValueError as exc:
             return jsonify({"ok": False, "message": str(exc)}), 400

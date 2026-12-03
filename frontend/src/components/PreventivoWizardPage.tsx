@@ -913,6 +913,7 @@ export function PreventivoWizardPage() {
           }
           setBonusTelematico(Boolean(payload.prefill.bonusTelematico))
           setGeneralExpenses(Boolean(payload.prefill.speseGenerali ?? payload.defaults.speseGenerali))
+          setGeneralExpensesPct(String(payload.prefill.percSpeseGenerali || payload.defaults.percSpeseGenerali))
           setApplyCpa(Boolean(payload.prefill.applicaCpa ?? payload.defaults.applicaCpa))
           setApplyIva(Boolean(payload.prefill.applicaIva ?? payload.defaults.applicaIva))
           setAnticipations(String(payload.prefill.anticipazioni || '0'))

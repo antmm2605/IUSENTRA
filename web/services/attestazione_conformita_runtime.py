@@ -117,11 +117,19 @@ def risposta_rotta(gestore: Any, id_fasc: str, id_doc: str, *, decrypt_doc: Any,
     Nel POST arrivano anche i riquadri disegnati dall'avvocato nel lettore («riquadroAttestazione»,
     «riquadroFirma»: pagina e frazioni della pagina); senza riquadro l'attestazione va nello spazio libero.
     """
+    from web.services.clienti_visibilita import cliente_visibile
+
+    utente = g.get("utente_corrente")
+    permesso = "fascicoli.scrivi" if request.method == "POST" else "fascicoli.leggi"
+    if not utente or not utente.ha_permesso(permesso):
+        return jsonify({"ok": False, "messaggio": "Accesso non consentito."}), 403
     fascicolo = gestore.get(id_fasc)
+    if fascicolo and fascicolo.id_cliente and not cliente_visibile(fascicolo.id_cliente):
+        fascicolo = None
     documento = next((doc for doc in getattr(fascicolo, "documenti", []) or [] if doc.id == id_doc), None)
     if fascicolo is None or documento is None:
         return jsonify({"ok": False, "messaggio": "Documento non trovato."}), 404
-    if request.method == "GET":
+    if request.method == "GET" and "impronta" not in request.args:
         return jsonify(opzioni(documento, id_fasc))
     if not documento.nome.lower().endswith(".pdf"):
         return jsonify({"ok": False, "messaggio": "L'attestazione si scrive su un PDF: converti prima il documento."}), 400
@@ -130,7 +138,14 @@ def risposta_rotta(gestore: Any, id_fasc: str, id_doc: str, *, decrypt_doc: Any,
                         "altrimenti la firma non sarebbe più valida. Riparti dalla copia non firmata."}), 409
     dati = request.get_json(silent=True) or request.form.to_dict()
     try:
-        esito = prepara(decrypt_doc(gestore.percorso_documento_lettura(id_fasc, id_doc).read_bytes()), dati)
+        originale = decrypt_doc(gestore.percorso_documento_lettura(id_fasc, id_doc).read_bytes())
+        impronta = hashlib.sha256(originale).hexdigest()
+        attesa = request.args.get("impronta")
+        if attesa is not None and impronta != attesa.casefold():
+            return jsonify(ok=False, messaggio="Il PDF è cambiato. Riapri l’attestazione dal fascicolo."), 409
+        if request.method == "GET":
+            return jsonify(opzioni(documento, id_fasc))
+        esito = prepara(originale, dati)
     except ValueError as exc:
         return jsonify({"ok": False, "messaggio": str(exc)}), 400
     except Exception as exc:
@@ -138,12 +153,18 @@ def risposta_rotta(gestore: Any, id_fasc: str, id_doc: str, *, decrypt_doc: Any,
         return jsonify({"ok": False, "messaggio": "Attestazione non generata: il PDF non è leggibile."}), 422
     if str(dati.get("anteprima") or "").lower() in {"1", "true"}:
         return jsonify({"ok": True, "esito": esito.descrizione(), "pagine": anteprima_pagine(esito)})
+    corrente = decrypt_doc(gestore.percorso_documento_lettura(id_fasc, id_doc).read_bytes())
+    if hashlib.sha256(corrente).hexdigest() != impronta:
+        return jsonify(ok=False, messaggio="Il PDF è cambiato. Riapri l’attestazione dal fascicolo."), 409
     applica(gestore, id_fasc, documento, esito, encrypt_doc)
     audit("fascicoli.documento.attestazione", "fascicolo", id_fasc,
           dettagli=f"doc {id_doc} — {documento.nome} (pagina {esito.pagina}{', aggiunta' if esito.pagina_aggiunta else ''})")
     luogo = str(dati.get("luogo") or dati_studio()["luogo"] or "").strip()
+    firma_url = url_firma(id_fasc, id_doc, luogo)
+    if attesa is not None:
+        firma_url += "&" + urlencode({"impronta": hashlib.sha256(esito.pdf).hexdigest()})
     return jsonify({"ok": True, "documento": {"id": documento.id, "nome": documento.nome},
-                    "firmaUrl": url_firma(id_fasc, id_doc, luogo),
+                    "firmaUrl": firma_url,
                     "messaggio": f"{esito.descrizione()} Ora firma digitalmente «{documento.nome}» per sottoscrivere l'attestazione."})
 
 

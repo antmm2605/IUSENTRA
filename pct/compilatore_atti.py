@@ -1968,6 +1968,16 @@ def prefill_payload(
         "_case_value": getattr(fascicolo, "valore_causa", "") if fascicolo else "",
         "_object_code": _first_non_empty(getattr(fascicolo, "codice_oggetto_pst", "")) if fascicolo else "",
     }
+    if model["name"].casefold().startswith("procura") and _first_non_empty(getattr(cliente, "tipo", None)) == "PERSONA_GIURIDICA":
+        payload.update(
+            _client_legal_entity=True,
+            _client_registered_name=payload["client_or_sender"],
+            _client_address=_resolve_cliente_address(cliente, sede_legale=True),
+            _client_company_cf=_first_non_empty(getattr(cliente, "codice_fiscale", "")),
+            _client_company_vat=_first_non_empty(getattr(cliente, "partita_iva", "")),
+            _client_representative=_first_non_empty(getattr(cliente, "rappresentante_legale", "")),
+            _client_representative_cf=_first_non_empty(getattr(cliente, "cf_rappresentante", "")),
+        )
     for field_name in model["required_extra_fields"]:
         payload[field_name] = _prefill_extra_field(field_name, fascicolo=fascicolo, cliente=cliente, utente=utente, config=config, allegati=allegati)
     try:
@@ -2073,6 +2083,8 @@ def validate_payload(model_code: str, payload: dict[str, Any]) -> dict[str, str]
                 date.fromisoformat(str(value))
             except ValueError:
                 errors[name] = f"{field['label']} deve essere una data valida."
+    if payload.get("_client_legal_entity") and not _first_non_empty(payload.get("_client_representative")):
+        errors["_client_representative"] = "Nome del legale rappresentante obbligatorio per la procura della società."
     return errors
 
 
@@ -3266,11 +3278,20 @@ def _resolve_cliente_tax_id(cliente: Any) -> str:
     )
 
 
-def _resolve_cliente_address(cliente: Any) -> str:
+def _resolve_cliente_address(cliente: Any, *, sede_legale: bool = False) -> str:
     if not cliente:
         return ""
-    for attr in ("indirizzo_domicilio", "indirizzo_residenza", "indirizzo_sede_legale", "indirizzo"):
+    from pct.clienti import Indirizzo
+
+    attributi = ("indirizzo_sede_legale",) if sede_legale else (
+        "indirizzo_domicilio", "indirizzo_residenza", "indirizzo_sede_legale", "indirizzo",
+    )
+    for attr in attributi:
         value = getattr(cliente, attr, None)
+        if value is not None and not isinstance(value, (str, Indirizzo)) and hasattr(value, "via"):
+            value = Indirizzo(**{chiave: getattr(value, chiave) for chiave in (
+                "via", "civico", "cap", "comune", "provincia", "nazione",
+            ) if hasattr(value, chiave)})
         text = _first_non_empty(value)
         if text:
             return text

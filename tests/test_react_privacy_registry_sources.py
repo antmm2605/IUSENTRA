@@ -2,7 +2,10 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from pct.privacy import GestioneTrattamenti
+import pytest
+
+from pct.privacy import GestioneTrattamenti, TrattamentoModificato
+from pct.storage import StudioDB
 from web.services.react_privacy_bridge import build_react_privacy_registro_payload
 
 
@@ -39,3 +42,21 @@ def test_registro_gdpr_art30_usa_fonti_garante_e_presidi_extra_ue(tmp_path: Path
     assert "garanzie_extra_ue_mancanti" in flag_codes
     assert "registro_responsabile_mancante" in flag_codes
     assert payload["summary"]["missingTransferSafeguards"] >= 1
+
+@pytest.mark.parametrize("usa_sqlite", [False, True], ids=["json", "sqlite"])
+def test_modifica_trattamento_rifiuta_una_revisione_superata(tmp_path: Path, usa_sqlite: bool) -> None:
+    db = StudioDB.get(str(tmp_path / "studio.db")) if usa_sqlite else None
+    percorso = str(tmp_path / "registro.json")
+    nativo = GestioneTrattamenti(percorso, studio_db=db)
+    voce = nativo.nuovo(nome="Richieste", finalita="Contatti", base_giuridica="Contratto")
+    lex = GestioneTrattamenti(percorso, studio_db=db)
+    revisione = lex.get(voce.id).revisione
+
+    aggiornata = nativo.aggiorna(voce.id, base_giuridica="Obbligo di legge")
+    with pytest.raises(TrattamentoModificato, match="Il trattamento è cambiato"):
+        lex.aggiorna(voce.id, revisione_attesa=revisione, finalita="Verifica documentale")
+
+    assert GestioneTrattamenti(percorso, studio_db=db).get(voce.id).to_dict() == aggiornata.to_dict()
+    confermata = lex.aggiorna(voce.id, revisione_attesa=aggiornata.revisione, finalita="Verifica documentale")
+    assert confermata.finalita == "Verifica documentale"
+    assert confermata.base_giuridica == "Obbligo di legge"

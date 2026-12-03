@@ -1,3 +1,4 @@
+import { confrontaOriginalePst } from '../services/riscontroPdfPst'
 import { useBusyActivity } from '../ui/useBusyActivity'
 import { VerificaModuloFirmato } from './patFormweb/VerificaModuloFirmato'
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type MouseEvent, type ReactNode } from 'react'
@@ -139,6 +140,9 @@ type AcquisitionQuery = {
   schema: string
   tabellaMinisteriale: string
   servizioPstPreferito: string
+  subProcedimento?: string
+  idDfa?: string
+  idFascicoloPortale?: string
   registroPortale: string
   ruoloPolisweb: string
 }
@@ -737,6 +741,11 @@ function acquisitionRetryHref(portal: string, query: AcquisitionQuery, mapping: 
     add('assistito', query.assistito)
     add('controparte', query.controparte)
     add('cf', query.cf)
+    add('registro_portale', query.registroPortale)
+    add('servizio_pst_preferito', query.servizioPstPreferito)
+    add('sub_procedimento', query.subProcedimento || '')
+    add('id_dfa', query.idDfa || '')
+    add('id_fascicolo_portale', query.idFascicoloPortale || '')
   } else {
     add('oggetto', query.oggetto)
     add('materia', query.materia)
@@ -1190,6 +1199,9 @@ function acquisitionInitialQuery(): AcquisitionQuery {
     tabellaMinisteriale: asText(params.get('tabella_ministeriale') || profile.tabella_ministeriale),
     servizioPstPreferito: asText(params.get('servizio_pst_preferito') || params.get('servizio_pst') || profile.servizio_pst_preferito),
     registroPortale: asText(params.get('registro_portale') || profile.registro_portale),
+    subProcedimento: asText(params.get('sub_procedimento')),
+    idDfa: asText(params.get('id_dfa')),
+    idFascicoloPortale: asText(params.get('id_fascicolo_portale')),
     ruoloPolisweb: asText(params.get('ruolo_polisweb') || params.get('ruolo'), 'AVV').toUpperCase(),
   }
 }
@@ -1262,6 +1274,8 @@ function ministerialHintsFromQuery(query: AcquisitionQuery): JsonRecord {
     tabella_ministeriale: asText(query.tabellaMinisteriale || profile.tabella_ministeriale),
     servizio_pst_preferito: asText(query.servizioPstPreferito || profile.servizio_pst_preferito),
     registro_portale: asText(query.registroPortale || profile.registro_portale),
+    ...(query.subProcedimento ? { sub_procedimento: query.subProcedimento } : {}),
+    ...(query.idDfa ? { id_dfa: query.idDfa } : {}),
     ruolo_polisweb: asText(query.ruoloPolisweb, 'AVV').toUpperCase(),
   }
 }
@@ -1760,10 +1774,12 @@ const TIPO_UFFICIO_ETICHETTE: Record<string, string> = {
 }
 
 function OfficeDirectory({ data }:{ data:TelematicoSurfaceData }) {
-  const [query, setQuery] = useState('')
-  const [typeFilter, setTypeFilter] = useState('tutti')
+  const [params] = useState(() => new URLSearchParams(window.location.search))
+  const [query, setQuery] = useState(() => (params.get('q') || '').slice(0, 160))
+  const [requestedType, setTypeFilter] = useState(() => params.get('tipo') || 'tutti')
   const [copied, setCopied] = useState('')
   const types = useMemo(() => ['tutti', ...Object.keys(data.officeSummary.perType || {}).sort()], [data.officeSummary.perType])
+  const typeFilter = types.includes(requestedType) ? requestedType : 'tutti'
   const certificateSummary = data.officeSummary.certificates
   const offices = useMemo(() => {
     const needle = normaliseSearch(query)
@@ -4090,12 +4106,18 @@ function AcquisitionWizard({
   const portal = portalFromSurface(surfaceId, data)
   const visible = isAcquisitionPath(portal)
   const portalUsesOfficialAssistant = isOfficialAssistantPortal(portal)
-  const [step, setStep] = useState(() => (portalUsesOfficialAssistant ? 1 : 2))
+  const accessoRichiesto = new URLSearchParams(window.location.search).get('passo') === 'accesso'
+  const passoIniziale = portalUsesOfficialAssistant || accessoRichiesto ? 1 : 2
+  const [step, setStep] = useState(passoIniziale)
   const [busy, setBusy] = useState('')
   useBusyActivity(Boolean(busy), 'Operazione sul portale in corso…')
   const [message, setMessage] = useState('')
   const [status, setStatus] = useState<JsonRecord>({})
   const targetDocument = useMemo(() => acquisitionTargetDocument(), [])
+  const verificaPst = portal === 'pst' && new URLSearchParams(window.location.search).get('verifica_pst') === '1'
+  const identitaVerificaPst = useMemo(() => acquisitionInitialQuery(), [])
+  const documentoArchiviatoPst = useMemo(() => new URLSearchParams(window.location.search).get('id_documento_archiviato') || '', [])
+  const [confrontoPdfPst, setConfrontoPdfPst] = useState('')
   const targetDocumentPayload = useMemo(() => acquisitionTargetPayload(targetDocument), [targetDocument])
   const [query, setQuery] = useState<AcquisitionQuery>(() => acquisitionInitialQuery())
   const [pstSchemaHint, setPstSchemaHint] = useState<JsonRecord>({})
@@ -4217,9 +4239,8 @@ function AcquisitionWizard({
         asText(doc.descrizione || doc.oggetto),
         previewDocumentTitle(doc, index),
       ].filter(Boolean).join(' '))
-      const matches = Boolean(
+      const matches = idKey ? identifiers.includes(idKey) : Boolean(
         (nameKey && title === nameKey)
-        || (idKey && identifiers.includes(idKey))
         || (hashKey && documentHash === hashKey)
         || (typeKey && searchableType.includes(typeKey))
       )
@@ -4351,8 +4372,8 @@ function AcquisitionWizard({
 
   useEffect(() => {
     if (!visible || !portal) return
-    setStep(portalUsesOfficialAssistant ? 1 : 2)
-  }, [portal, portalUsesOfficialAssistant, visible])
+    setStep(passoIniziale)
+  }, [portal, passoIniziale, visible])
 
   useEffect(() => {
     if (!visible || !portal) return
@@ -4713,20 +4734,22 @@ function AcquisitionWizard({
       setPstCert(null)
       storePstCertificate(null)
     }
+    let signerStatus: JsonRecord
     try {
-      const signerStatus = await localSignerJson(`/ping${signerCertPreferenceQuery(certificateStatus)}`, undefined, LOCAL_SIGNER_PST_CERT_PREFLIGHT_TIMEOUT_MS)
-      const autoCert = coercePstCertificate(signerStatus)
-      if (certificateMatchesPstPreferences(autoCert, prefs, certificateStatus)) {
-        setPstCert(autoCert)
-        storePstCertificate(autoCert)
-        return autoCert
-      }
-    } catch {
-      // La ricerca non deve proseguire: senza certificato non si apre il PST.
+      signerStatus = await localSignerJson(`/ping${signerCertPreferenceQuery(certificateStatus)}`, undefined, LOCAL_SIGNER_PST_CERT_PREFLIGHT_TIMEOUT_MS)
+    } catch (error: unknown) {
+      const motivo = localSignerErrorText(error)
+      throw new Error(`Ricerca PST non avviata: la verifica di Local Signer non è riuscita. ${motivo}`.trim())
+    }
+    const autoCert = coercePstCertificate(signerStatus)
+    if (certificateMatchesPstPreferences(autoCert, prefs, certificateStatus)) {
+      setPstCert(autoCert)
+      storePstCertificate(autoCert)
+      return autoCert
     }
     throw new Error(
-      'Ricerca PST non avviata: su questo PC non risulta un certificato CNS/CIE valido per l’accesso al PST. ' +
-      'Installa o collega il certificato, poi usa Verifica Local Signer prima di cercare il fascicolo.',
+      'Ricerca PST non avviata: Local Signer risponde, ma su questo PC non risulta un certificato CNS/CIE valido per l’accesso al PST. ' +
+      'Collega il dispositivo o seleziona un certificato abilitato, poi ripeti la verifica.',
     )
   }
 
@@ -4890,6 +4913,7 @@ function AcquisitionWizard({
         office.descrizione,
         office.codice,
         office.codiceMinistero,
+        office.codicePortale,
         office.distretto,
         office.comune,
         office.provincia,
@@ -4906,6 +4930,7 @@ function AcquisitionWizard({
     return Boolean(needle) && (
       normaliseSearch(office.codice) === needle
       || normaliseSearch(office.codiceMinistero) === needle
+      || normaliseSearch(office.codicePortale || '') === needle
     )
   }
 
@@ -4942,6 +4967,7 @@ function AcquisitionWizard({
       return normaliseSearch(office.nome) === typed
         || normaliseSearch(office.codice) === typed
         || normaliseSearch(office.codiceMinistero) === typed
+        || normaliseSearch(office.codicePortale || '') === typed
     })
     return exact?.codice || exact?.codiceMinistero || query.ufficio
   }
@@ -5177,6 +5203,10 @@ function AcquisitionWizard({
       return
     }
     if (portal === 'pst') {
+      if ((query.ufficio || query.ufficioCodice) && !data.offices.length) {
+        setMessage('Il catalogo uffici non è disponibile. Attendi il caricamento e ripeti la ricerca.')
+        return
+      }
       if (pstSchemaHintPending) {
         setStep(2)
         setMessage('Attendo la selezione automatica della tabella ministeriale dal fascicolo locale.')
@@ -5236,11 +5266,6 @@ function AcquisitionWizard({
         }
       }
       setStep(2)
-    }
-    if (portal === 'pst' && (query.ufficio || query.ufficioCodice) && !data.offices.length) {
-      setStep(1)
-      setMessage('Il catalogo uffici non è ancora pronto. Attendo il caricamento per inviare al PST il codice ufficiale corretto.')
-      return
     }
     setBusy('search')
     setMessage(portal === 'pst'
@@ -5427,7 +5452,44 @@ function AcquisitionWizard({
         if (payload.ok === false) throw new Error(asText(payload.errore, 'Ricerca non completata.'))
         rows = asList(payload.results || payload.fascicoli).map(normaliseAcquisitionResult)
       }
-      if (portal === 'pst' && rows.length) {
+      if (portal === 'pst' && (targetDocument.singleDocument || verificaPst)) {
+        rows = rows.filter(({raw}) =>
+          (!query.idFascicoloPortale || asText(raw.id_fascicolo) === query.idFascicoloPortale)
+          && (!query.idDfa || asText(raw.id_dfa) === query.idDfa)
+          && (!query.subProcedimento || asText(raw.sub_procedimento) === query.subProcedimento)
+        )
+      }
+      if (verificaPst) {
+        const numeroRg = (valore: unknown) => asText(valore).replace(/^0+(?=\d)/, '')
+        const registro = (valore: unknown) => {
+          const codice = asText(valore).toUpperCase().replace(/^SIECIC_(ESIM|ESM|FALL)$/, '$1')
+          return codice === 'GDP' ? 'GP' : codice
+        }
+        const atteso = identitaVerificaPst
+        rows = rows.filter(({raw}) => {
+          const ricevuto = asRecord(raw.payload)
+          const codice = asText(ricevuto.codice_ufficio || ricevuto.ufficio_codice)
+          const registroRicevuto = registro(ricevuto.registro_risposta || ricevuto.registro_portale || ricevuto.tipo_registro)
+          const nomeUfficio = (valore: unknown) => normaliseSearch(asText(valore))
+            .split(/[^a-z0-9]+/).filter((termine) => termine
+              && !['di', 'del', 'della', 'd', 'ordinario', 'ordinaria'].includes(termine)).sort().join(' ')
+          const ufficioRicevuto = nomeUfficio(ricevuto.nome_ufficio || ricevuto.ufficio_nome)
+          const nomeAtteso = nomeUfficio(atteso.ufficioNome)
+          const denominazioneCompleta = (nome: string) => /\b(tribunale|corte|giudice|procura|tar)\b/.test(nome)
+          const denominazioniDiscordanti = denominazioneCompleta(nomeAtteso) && denominazioneCompleta(ufficioRicevuto)
+            && nomeAtteso !== ufficioRicevuto
+          const ufficioAtteso = atteso.ufficioCodice ? codice === atteso.ufficioCodice && !denominazioniDiscordanti
+            : !!nomeAtteso && ufficioRicevuto === nomeAtteso
+          return numeroRg(raw.numero) === numeroRg(atteso.numero) && asNumber(raw.anno) === asNumber(atteso.anno)
+            && ufficioAtteso
+            && (!atteso.registroPortale || registroRicevuto === registro(atteso.registroPortale))
+            && (!atteso.idFascicoloPortale || asText(raw.id_fascicolo) === atteso.idFascicoloPortale)
+            && (!atteso.idDfa || asText(raw.id_dfa) === atteso.idDfa)
+            && (!atteso.subProcedimento || asText(raw.sub_procedimento) === atteso.subProcedimento)
+        })
+        if (rows.length > 1) throw new Error('PolisWeb ha restituito più fascicoli corrispondenti. La verifica richiede un risultato univoco.')
+      }
+      if (portal === 'pst' && rows.length && !verificaPst) {
         const localMatchesPayload = await portalJson('pst', 'local-matches', {
           results: rows.map((result) => pstLocalMatchIdentity(result.raw)),
         })
@@ -5455,7 +5517,9 @@ function AcquisitionWizard({
       setSelection(firstResult)
       applyAutomaticDestination(firstResult)
       setStep(2)
-      setMessage(rows.length
+      setMessage(verificaPst && rows.length === 1
+        ? 'PolisWeb ha restituito un fascicolo corrispondente. Carica l’anteprima per consultare i dati.'
+        : rows.length
         ? `${rows.length} risultati trovati.${pstSearchFailures.length ? ` ${pstSearchFailures.length} ricerca${pstSearchFailures.length === 1 ? '' : 'he'} non ha prodotto risultati: controlla gli avvisi.` : ''}`
         : 'Nessun fascicolo trovato con questi filtri.')
       setImportProgress((current) => ({
@@ -5565,6 +5629,7 @@ function AcquisitionWizard({
     }
     setSelection(activeSelection)
     setPreview({})
+    setConfrontoPdfPst('')
     setFiles([])
     setSelectedDocumentKeys([])
     setDocumentDownloadModes({})
@@ -5688,7 +5753,12 @@ function AcquisitionWizard({
           documenti,
           pst_view_session: pstSessionPayload,
           pst_session: pstSessionPayload,
-          target_document: targetDocumentPayload,
+          ...(verificaPst && initialTargetFascicoloId ? {
+            verifica_fascicolo_id: initialTargetFascicoloId,
+            verifica_documento_archiviato: documentoArchiviatoPst,
+            verifica_impronta_documento: new URLSearchParams(window.location.search).get('impronta_documento_archiviato') || '',
+          } : {}),
+          target_document: verificaPst ? { idDocumento: targetDocument.idDocumento } : targetDocumentPayload,
         })
       } else {
         payload = await portalJson(portal, 'preview', { selection: activeSelection.raw, target_document: targetDocumentPayload })
@@ -5894,13 +5964,14 @@ function AcquisitionWizard({
     documentsToDownload: JsonRecord[],
     activeSelection: JsonRecord = selection?.raw || {},
     operationId = '',
+    confrontoOriginale = false,
   ): Promise<PstDownloadResult> => {
     const documenti = documentsToDownload
       .map((item) => {
         const previewIndex = previewDocuments.findIndex((candidate) => pstDocumentsMatch(candidate, item))
         const documentKey = previewIndex >= 0 ? pstDocumentSelectionKey(previewDocuments[previewIndex], previewIndex) : ''
         const mode = resolvedPstDocumentMode(documentDownloadModes, documentKey, options.scarica_originale_portale)
-        return pstDownloadDocumentPayload(item, mode === 'originale')
+        return pstDownloadDocumentPayload(item, confrontoOriginale || mode === 'originale')
       })
       .filter((item) => pstDocumentIdentifierValues(item).length)
     if (!documenti.length) {
@@ -5927,7 +5998,7 @@ function AcquisitionWizard({
       purpose: REACT_PST_SESSION_PURPOSE,
       pst_session_id: session?.sessionId || '',
       preflight_auth: false,
-      original: options.scarica_originale_portale,
+      original: confrontoOriginale || options.scarica_originale_portale,
       servizio_pst: asText(activeSelection.servizio_pst || asRecord(asRecord(activeSelection.snapshot).fascicolo).servizio_pst),
       registro_portale: asText(activeSelection.registro_portale || asRecord(asRecord(activeSelection.snapshot).fascicolo).registro_portale),
       tabella_ministeriale: asText(activeSelection.tabella_ministeriale || asRecord(asRecord(activeSelection.snapshot).fascicolo).tabella_ministeriale),
@@ -5937,7 +6008,7 @@ function AcquisitionWizard({
     const nextSession = rememberPstSession(signerPayload, tribunale, cert) || session
     if (!nextSession) throw new Error('Sessione PST non inizializzata dal Local Signer.')
     const signerRows = asList(signerPayload.files).map(asRecord)
-    const signerFiles = signerFilesToAcquisitionFiles(signerRows, options.scarica_originale_portale)
+    const signerFiles = signerFilesToAcquisitionFiles(signerRows, confrontoOriginale || options.scarica_originale_portale)
     const failures = asList(signerPayload.failures).map(asRecord)
     const failureMessages = failures.map(formatDownloadFailure)
     const failedDocuments = failures.reduce<JsonRecord[]>((items, failure) => {
@@ -5971,6 +6042,7 @@ function AcquisitionWizard({
   const downloadPstDocumentsFromSigner = async (
     documentsToDownload: JsonRecord[],
     activeSelection: JsonRecord = selection?.raw || {},
+    confrontoOriginale = false,
   ): Promise<PstDownloadResult> => {
     if (pstDownloadOperationRef.current) {
       throw new Error('Uno scaricamento PST è già in corso. Attendi il completamento senza aprire una seconda richiesta PIN.')
@@ -5978,7 +6050,8 @@ function AcquisitionWizard({
     const operation = executeDownloadPstDocumentsFromSigner(
       documentsToDownload,
       activeSelection,
-      createLocalSignerOperationId('pst-import'),
+      createLocalSignerOperationId(confrontoOriginale ? 'pst-view' : 'pst-import'),
+      confrontoOriginale,
     )
     pstDownloadOperationRef.current = operation
     try {
@@ -6493,13 +6566,60 @@ function AcquisitionWizard({
     { id: 6, label: 'Verifica', help: 'Conflitti e semafori' },
     { id: 7, label: 'Registra', help: 'Import nel fascicolo' },
   ]
-  const currentStep = steps.find((item) => item.id === step) || steps[1]
+  const visibleSteps = verificaPst ? steps.slice(0, 3) : steps
+  const currentStep = visibleSteps.find((item) => item.id === step) || visibleSteps[1]
+  const riscontroPst = asRecord(preview.riscontro_pst)
+  const procedimentoPst = asRecord(riscontroPst.procedimento)
+  const rgRiscontratoPst = [asText(procedimentoPst.numero), asText(procedimentoPst.anno)].filter(Boolean).join('/')
+  const riscontriPst = asList(riscontroPst.documenti).map(asRecord)
+  const riscontroClientePst = asText(riscontroPst.cliente)
+  const testoClientePst = riscontroClientePst === 'discordante' ? 'Identificativo fiscale della parte discordante'
+    : riscontroClientePst === 'identificativo' ? 'Identificativo fiscale della parte coincidente'
+      : riscontroClientePst === 'nominativo' ? 'Nominativo della parte coincidente'
+        : 'Riscontro anagrafico non disponibile'
+  const documentoPst = riscontriPst.length === 1 ? riscontriPst[0] : null
+  const numeroDocumentoPst = asText(documentoPst?.numero_fascicolo || documentoPst?.numeroFascicolo).replace(/^0+(?=\d)/, '')
+  const annoDocumentoPst = asText(documentoPst?.anno_fascicolo || documentoPst?.annoFascicolo)
+  const metadatiPstDiscordanti = Boolean(
+    riscontroPst.metadati_documento_discordanti === true
+    || (numeroDocumentoPst && numeroDocumentoPst !== asText(identitaVerificaPst.numero).replace(/^0+(?=\d)/, ''))
+    || (annoDocumentoPst && annoDocumentoPst !== asText(identitaVerificaPst.anno)),
+  )
+  const downloadArchivio = asText(riscontroPst.download_archivio)
+  const confrontaPdfPst = async () => {
+    if (!documentoPst || !selection || !downloadArchivio || metadatiPstDiscordanti || riscontroClientePst === 'discordante') return
+    setBusy('confronto-pdf')
+    setConfrontoPdfPst('Confronto dei PDF in corso…')
+    try {
+      const risultato = await confrontaOriginalePst(
+        downloadArchivio,
+        targetDocument.idDocumento,
+        () => downloadPstDocumentsFromSigner([documentoPst], selection.raw, true),
+        asText(riscontroPst.confronta_p7m),
+      )
+      const originale = risultato.p7m ? 'il PDF contenuto nella busta ministeriale P7M' : 'il PDF ministeriale'
+      const esito = risultato.identici ? 'coincidono byte per byte' : 'hanno contenuti binari diversi'
+      const firma = risultato.p7m ? {
+        assente: ' La busta P7M esterna non contiene firmatari.',
+        integrita_verificata: ' Integrità crittografica della firma della busta esterna verificata. Catena di fiducia non verificata.',
+        non_confermata: ' Integrità della firma della busta esterna non confermata.',
+      }[risultato.firmaBusta] : ''
+      setConfrontoPdfPst(`Il PDF archiviato e ${originale} ${esito}.${firma}`)
+    } catch (error: unknown) {
+      setConfrontoPdfPst(asText(error instanceof Error ? error.message : error, 'Confronto dei PDF non completato.'))
+    } finally {
+      setImportProgress((current) => ({ ...current, active: false }))
+      setBusy('')
+    }
+  }
   const retryEvents = localEvents.filter((item) => item.portal === portal).slice(0, 3)
   const previewRecovered = Boolean(Object.keys(preview).length || previewCount(preview, 'documenti') || previewCount(preview, 'eventi'))
   const visibleRetryEvents = previewRecovered || files.length || Object.keys(importResult).length ? [] : retryEvents
   const acquisitionEyebrow = isPatAcquisition ? 'PAT / SIGA · consegna ufficiale assistita' : `${portalLabel(portal)} · Acquisizione guidata`
-  const acquisitionTitle = isPatAcquisition ? 'Consegna finale PAT / SIGA e rientro ricevute' : `Importa pratica da ${portalLabel(portal)}`
-  const acquisitionLead = isPatAcquisition
+  const acquisitionTitle = verificaPst ? 'Verifica PolisWeb in sola lettura' : isPatAcquisition ? 'Consegna finale PAT / SIGA e rientro ricevute' : `Importa pratica da ${portalLabel(portal)}`
+  const acquisitionLead = verificaPst
+    ? 'Consulta il fascicolo tramite Local Signer e controlla i riferimenti restituiti da PolisWeb.'
+    : isPatAcquisition
     ? 'IUSENTRA prepara fascicolo, modulo, PDF dati, allegati e controlli nella pagina PAT. Qui si apre la sessione ufficiale SIGA solo per consegnare il deposito e riportare nel fascicolo ricevute, riepiloghi e comunicazioni.'
     : 'Ricerca, verifica e acquisizione guidata del fascicolo telematico. Credenziali, token e sessione restano sul portale ufficiale o sul Local Signer del PC.'
   const assistantOpenLabel = isPatAcquisition ? 'Apri SIGA per consegna finale' : 'Sessione IUSENTRA'
@@ -6543,7 +6663,7 @@ function AcquisitionWizard({
       </header>
 
       <div className="iu-tel-acquisition__steps" aria-label="Passaggi acquisizione">
-        {steps.map((item) => (
+        {visibleSteps.map((item) => (
           <button
             type="button"
             className={step === item.id ? 'is-active' : step > item.id ? 'is-done' : ''}
@@ -6565,9 +6685,9 @@ function AcquisitionWizard({
         <div className="iu-tel-acquisition__target">
           <FileText size={18}/>
           <div>
-            <strong>Acquisizione mirata da PEC dell'ufficio</strong>
+            <strong>{targetDocument.pecId ? "Acquisizione mirata da PEC dell’ufficio" : "Acquisizione mirata del documento"}</strong>
             <span>
-              La PEC ha indicato il provvedimento
+              {targetDocument.pecId ? "La PEC ha indicato il provvedimento" : "Documento selezionato"}
               {targetDocument.documento ? <b> {targetDocument.documento}</b> : ' da notificare'}.
               Il portale è già compilato con ufficio, R.G. e fascicolo: procedi con l'avvocato allo scaricamento del solo documento e collegalo ai Documenti e atti.
             </span>
@@ -6848,6 +6968,46 @@ function AcquisitionWizard({
             <Panel title="Step 3 - Anteprima" subtitle="Verifica i dati trovati prima della selezione" icon={<FileCheck2 size={17}/>}>
               {Object.keys(preview).length ? (
                 <>
+                  {verificaPst ? (
+                    rgRiscontratoPst ? (
+                      <div className="iu-tel-acq-note">
+                        <p>{[
+                          `R.G. ${rgRiscontratoPst}`,
+                          asText(procedimentoPst.ufficio),
+                          asText(procedimentoPst.codice_ufficio),
+                          asText(procedimentoPst.registro),
+                          asText(procedimentoPst.sub_procedimento) ? `Subprocedimento ${asText(procedimentoPst.sub_procedimento)}` : '',
+                        ].filter(Boolean).join(' · ')}</p>
+                        <p role="status">{testoClientePst}</p>
+                      </div>
+                    ) : <p className="iu-tel-acq-note" role="status">Identità del procedimento da riscontrare. Seleziona un risultato con ufficio e R.G. corrispondenti.</p>
+                  ) : null}
+                  {verificaPst && targetDocument.idDocumento ? (
+                    <div className="iu-tel-acq-note">
+                      <p>
+                        {!riscontroClientePst ? 'Riscontro del catalogo non disponibile'
+                          : riscontroClientePst === 'discordante' ? 'Riscontro della sentenza sospeso per discordanza anagrafica'
+                            : riscontroPst.deposito_documento_discordante === true ? 'Identificativo trovato con dati di deposito discordanti'
+                            : metadatiPstDiscordanti ? 'Identificativo trovato con riferimenti del procedimento discordanti'
+                          : numeroDocumentoPst && annoDocumentoPst ? 'Identificativo, numero e anno R.G. coincidono nel catalogo'
+                            : documentoPst ? 'Identificativo trovato nel catalogo PolisWeb'
+                              : riscontriPst.length > 1 ? 'Identificativo presente in più voci'
+                                : 'Identificativo assente nel catalogo restituito'} · {targetDocument.idDocumento}
+                      </p>
+                      {documentoPst && riscontroClientePst !== 'discordante' ? <p>{[
+                        rawPreviewDocumentTitle(documentoPst),
+                        asText(documentoPst.tipo_atto || documentoPst.tipo),
+                        asText(documentoPst.data_deposito || documentoPst.dataDeposito),
+                      ].filter(Boolean).join(' · ')}</p> : null}
+                      <p role="status">{confrontoPdfPst || 'Confronto dei byte del PDF non eseguito.'}</p>
+                      {downloadArchivio && documentoPst && !metadatiPstDiscordanti && riscontroClientePst !== 'discordante' ? (
+                        <button type="button" disabled={Boolean(busy)} onClick={() => void confrontaPdfPst()}>
+                          Confronta con il PDF ministeriale
+                        </button>
+                      ) : null}
+                    </div>
+                  ) : null}
+                  {!verificaPst ? <>
                   <div className="iu-tel-acq-preview">
                     <article><span>Procedimento</span><strong>{asText(identity.numero_rg || identity.rg || identity.numero || selection?.title, 'n.d.')}</strong><small>{asText(identity.ufficio_nome || identity.ufficio || identity.tribunale || identity.court, 'Ufficio non indicato')}</small></article>
                     <article><span>Parti</span><strong>{previewPartyMetric(preview, previewParties)}</strong><small>{previewPartyCountLabel(preview, previewParties)}</small></article>
@@ -6925,15 +7085,18 @@ function AcquisitionWizard({
                       </div>
                     </section>
                   </div>
+                  </> : null}
                 </>
               ) : <p className="iu-empty">Carica l'anteprima dopo aver selezionato il fascicolo.</p>}
-              <div className="iu-tel-acq-actions">
-                <button type="button" disabled={!Object.keys(preview).length} onClick={() => setStep(4)}><ArrowRight size={15}/> Scegli cosa scaricare</button>
-              </div>
+              {!verificaPst ? (
+                <div className="iu-tel-acq-actions">
+                  <button type="button" disabled={!Object.keys(preview).length} onClick={() => setStep(4)}><ArrowRight size={15}/> Scegli cosa scaricare</button>
+                </div>
+              ) : null}
             </Panel>
           ) : null}
 
-          {step === 4 ? (
+          {!verificaPst && step === 4 ? (
             <Panel
               title={isPatAcquisition ? 'Step 4 - File ufficiali da registrare' : 'Step 4 - Cosa scaricare'}
               subtitle={isPatAcquisition ? 'Ricevute, riepilogo, modulo PDF e allegati raccolti dalla sessione SIGA' : 'Prepara i contenuti PST prima della destinazione'}
@@ -6969,7 +7132,7 @@ function AcquisitionWizard({
                   <span>{isPatAcquisition ? 'Imposta come archiviare ricevute, riepilogo e file ufficiali SIGA.' : 'Imposta come conservare i file scaricati dal portale.'}</span>
                 </header>
                 <div className="iu-tel-acq-switches iu-tel-acq-switches--compact">
-                  <label><input type="checkbox" disabled={targetDocument.singleDocument} checked={options.scarica_originale_portale} onChange={(event) => updateOption('scarica_originale_portale', event.currentTarget.checked)}/><span><strong>{isPatAcquisition ? 'File ufficiale SIGA' : 'Duplicato informatico'}</strong><small>{targetDocument.singleDocument ? 'Obbligatorio per la relata: viene acquisito il duplicato ministeriale nativo.' : isPatAcquisition ? 'Conserva il file prodotto dal portale quando rappresenta prova del deposito.' : 'Usalo soltanto quando serve il duplicato ministeriale originale.'}</small></span></label>
+                  <label><input type="checkbox" disabled={targetDocument.singleDocument} checked={options.scarica_originale_portale} onChange={(event) => updateOption('scarica_originale_portale', event.currentTarget.checked)}/><span><strong>{isPatAcquisition ? 'File ufficiale SIGA' : 'Duplicato informatico'}</strong><small>{targetDocument.singleDocument ? 'Viene acquisito il duplicato ministeriale nativo.' : isPatAcquisition ? 'Conserva il file prodotto dal portale quando rappresenta prova del deposito.' : 'Usalo soltanto quando serve il duplicato ministeriale originale.'}</small></span></label>
                   <label><input type="checkbox" disabled={targetDocument.singleDocument} checked={options.mantieni_albero_originale} onChange={(event) => updateOption('mantieni_albero_originale', event.currentTarget.checked)}/><span><strong>{isPatAcquisition ? 'Cartella PAT ordinata' : 'Struttura originale'}</strong><small>{targetDocument.singleDocument ? 'Esclusa: viene registrato soltanto il file ministeriale originale.' : isPatAcquisition ? 'Mantieni ricevute, moduli, allegati e comunicazioni in una struttura riconoscibile.' : 'Mantieni cartelle e gruppi del PST per buste, allegati e ricevute.'}</small></span></label>
                 </div>
               </section>
@@ -7107,6 +7270,7 @@ function AcquisitionWizard({
                             <input
                               type="checkbox"
                               checked={selected}
+                              disabled={targetDocument.singleDocument && !!targetDocument.idDocumento && (targetedPreviewDocumentKeys.length !== 1 || !targetedPreviewDocumentKeys.includes(documentKey))}
                               onChange={(event) => togglePreviewDocument(doc, index, event.currentTarget.checked)}
                               aria-label={`Seleziona ${previewDocumentTitle(doc, index)}`}
                             />
@@ -7158,7 +7322,7 @@ function AcquisitionWizard({
             </Panel>
           ) : null}
 
-          {step === 5 ? (
+          {!verificaPst && step === 5 ? (
             <Panel
               title={isPatAcquisition ? 'Step 5 - Fascicolo IUSENTRA' : 'Step 5 - Destinazione'}
               subtitle={isPatAcquisition ? 'Collega l’esito SIGA al fascicolo già preparato o crea il fascicolo solo se manca' : 'Crea una nuova pratica o usa un fascicolo locale'}
@@ -7202,7 +7366,7 @@ function AcquisitionWizard({
             </Panel>
           ) : null}
 
-          {step === 6 ? (
+          {!verificaPst && step === 6 ? (
             <Panel
               title={isPatAcquisition ? 'Step 6 - Verifica ricevute e allegati' : 'Step 6 - Verifica'}
               subtitle={isPatAcquisition ? 'Controlla esito deposito, file obbligatori e coerenza col fascicolo' : "Blocchi, avvisi e semafori prima dell'import"}
@@ -7241,7 +7405,7 @@ function AcquisitionWizard({
             </Panel>
           ) : null}
 
-          {step === 7 ? (
+          {!verificaPst && step === 7 ? (
             <Panel
               title={isPatAcquisition ? 'Step 7 - Registra esito PAT nel fascicolo' : 'Step 7 - Importa nel fascicolo'}
               subtitle={isPatAcquisition ? 'Registrazione controllata di deposito, ricevute e documenti ufficiali' : 'Registrazione controllata nella pratica interna'}
@@ -7446,7 +7610,7 @@ export function TelematicoSurfacePage() {
     window.requestAnimationFrame(() => scrollToSurfaceTarget('operazione-attiva'))
   }
 
-  if (data.surface.id === 'pat') {
+  if (data.surface.id === 'pat' && !acquisitionVisible) {
     return (
       <main className="iu-content iu-tel-surface-page iu-tel-surface-page--pat iu-tel-surface-page--pat-operativa">
         <PatPagina residuale={<PatProcedureWorkspace data={data}/>}/>

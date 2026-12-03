@@ -265,6 +265,17 @@ def _iter_vevents(text: str) -> Iterator[Dict[str, Tuple[Dict[str, str], str]]]:
                 current[name] = (params, value)
 
 
+def parse_ics_bytes(raw: bytes) -> list[EventoImportato]:
+    """Legge un file calendario usando le codifiche supportate da Agenda."""
+    for codifica in ("utf-8-sig", "utf-16"):
+        try:
+            testo = raw.decode(codifica)
+        except UnicodeDecodeError:
+            continue
+        return parse_ics(testo)
+    return parse_ics(raw.decode("latin-1"))
+
+
 def parse_ics(testo: str) -> List[EventoImportato]:
     """
     Analizza un file .ics (stringa testo) e restituisce la lista degli eventi.

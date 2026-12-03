@@ -1,9 +1,10 @@
 import { useBusyActivity } from '../ui/useBusyActivity'
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Copy, Link2, Trash2 } from 'lucide-react'
 import { createFatturazionePaymentLink, deleteFatturazioneDraft } from '../fatturazioneData'
 import type { FatturazioneDetail } from '../fatturazioneData'
 import { Button, ButtonLink } from '../ui/Button'
+import { formatEuroIt } from '../formatting'
 import './FatturazioneSheetActions.css'
 
 // Azioni della scheda parcella che vivevano nella vista storica /fatturazione/<id>:
@@ -27,13 +28,38 @@ export function FatturazioneSheetActions({
   const subject = `Link pagamento parcella ${detail.number || ''}`.trim()
   const body = href ? `Gentile ${detail.customerName || 'cliente'},\n\npuò pagare la parcella ${detail.number || ''} di ${detail.amountDisplay || ''} da questo link:\n${href}` : ''
 
+  const sezione = useRef<HTMLElement>(null)
+  const [proposta, setProposta] = useState<{ revisione: string; centesimi: number }>()
+  const propostaScaduta = Boolean(proposta && proposta.revisione !== detail.revision)
+  useEffect(() => {
+    const applica = () => {
+      const prefix = '#link-pagamento?'
+      if (!window.location.hash.startsWith(prefix)) return
+      const params = new URLSearchParams(window.location.hash.slice(prefix.length))
+      const revisione = params.get('revisione') || ''
+      const centesimi = Number(params.get('centesimi'))
+      const giorni = Number(params.get('giorni'))
+      if (params.get('id') !== detail.id || !/^[a-f0-9]{64}$/.test(revisione)
+        || !Number.isSafeInteger(centesimi) || centesimi <= 0 || !Number.isInteger(giorni) || giorni < 1 || giorni > 90) return
+      setProposta({ revisione, centesimi })
+      if (revisione === detail.revision) setDays(giorni)
+      window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search)
+      sezione.current?.scrollIntoView()
+    }
+    applica()
+    window.addEventListener('hashchange', applica)
+    return () => window.removeEventListener('hashchange', applica)
+  }, [detail.id, detail.revision])
+
   async function createLink() {
+    if (busy || propostaScaduta) return
     setBusy('link')
     setMessage(null)
-    const result = await createFatturazionePaymentLink(detail.id, days)
+    const result = await createFatturazionePaymentLink(detail.id, days, proposta)
     setBusy('')
     setMessage({ ok: result.ok, text: result.message })
     if (result.ok) {
+      setProposta(undefined)
       setFreshHref(result.paymentHref)
       await onReloadDetail()
     }
@@ -58,10 +84,14 @@ export function FatturazioneSheetActions({
     if (result.ok) await onDeleted()
   }
 
-  if (!actions.paymentLink.canCreate && !href && !actions.canDelete) return null
+  if (!actions.paymentLink.canCreate && !href && !actions.canDelete && !proposta) return null
 
   return (
-    <section className="iu-fatt-sheet-actions" aria-label="Pagamento online e bozza">
+    <section ref={sezione} className="iu-fatt-sheet-actions" aria-label="Pagamento online e bozza">
+      {proposta ? <p role="status">{propostaScaduta
+        ? 'La proposta di link di Lex è scaduta. Verifica una nuova richiesta.'
+        : 'Importo residuo proposto da Lex ' + formatEuroIt(proposta.centesimi / 100) + '.'}</p> : null}
+      {propostaScaduta ? <Button type="button" tone="neutral" onClick={() => setProposta(undefined)}>Chiudi proposta Lex</Button> : null}
       {actions.paymentLink.canCreate || href ? (
         <div className="iu-fatt-sheet-actions__block">
           <h3><Link2 size={16} aria-hidden="true" /> Pagamento online</h3>
@@ -84,7 +114,7 @@ export function FatturazioneSheetActions({
                 Validità (giorni)
                 <input type="number" min={1} max={90} value={days} onChange={(event) => { const value = Number(event.currentTarget.value) || 30; setDays(value) }} />
               </label>
-              <Button type="button" tone="primary" disabled={busy === 'link'} onClick={() => void createLink()}>
+              <Button type="button" tone="primary" disabled={busy === 'link' || propostaScaduta} onClick={() => void createLink()}>
                 {busy === 'link' ? 'Creazione…' : href ? 'Rinnova link' : 'Crea link di pagamento'}
               </Button>
             </div>

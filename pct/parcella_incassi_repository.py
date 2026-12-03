@@ -272,6 +272,7 @@ class ParcellaIncassiRepository:
         custom.pop('incassi_sql', None)
         # Emissione/invio e incasso sono fatti distinti: la conferma fiscale
         # aggiorna queste sole etichette, non cliente, voci o parametri economici.
+        custom.pop('fatturapa_workflow', None)
         for key in ('sdi_identificativo', 'sdi_stato', 'sdi_canale', 'sdi_data_invio', 'sdi_data_esito', 'sdi_ricevuta', 'sdi_note'):
             payload.pop(key, None)
         document = dict(custom.get('document') or {})

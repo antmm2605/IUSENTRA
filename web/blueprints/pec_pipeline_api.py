@@ -5,6 +5,7 @@ from __future__ import annotations
 import sqlite3
 import time
 from functools import wraps
+from hashlib import sha256
 from pathlib import Path
 from typing import Any, Callable
 
@@ -244,6 +245,9 @@ def pec_message_source(message_id: str):
 @pec_pipeline_api.get("/messages/<message_id>/mime")
 @_richiedi_auth
 def pec_message_mime(message_id: str):
+    utente = g.get("utente_corrente")
+    if utente and not utente.ha_permesso("messaggi.leggi") and not api_key_valid_for_request():
+        return _json_error(403)
     try:
         raw, row = _repo().original_mime(message_id)
     except KeyError:
@@ -253,6 +257,44 @@ def pec_message_mime(message_id: str):
     response.headers["Content-Disposition"] = f'inline; filename="{safe_name}"'
     response.headers["X-IUSENTRA-MIME-SHA256"] = str(row.get("mime_sha256") or "")
     response.headers["Cache-Control"] = "no-store, max-age=0"
+    return response
+
+
+@pec_pipeline_api.get("/messages/<message_id>/attachments/<int:indice>")
+@_richiedi_auth
+def pec_message_attachment(message_id: str, indice: int):
+    import io
+    import re
+    from hashlib import sha256
+    from flask import send_file
+    from pct.email_client import GestioneEmailRicevute
+
+    utente = g.get("utente_corrente")
+    if utente and not utente.ha_permesso("messaggi.leggi") and not api_key_valid_for_request():
+        return _json_error(403)
+    impronta = request.args.get("impronta", "")
+    if not re.fullmatch(r"[a-f0-9]{64}", impronta):
+        return _json_error(404)
+    try:
+        raw, row = _repo().original_mime(message_id)
+    except KeyError:
+        return _json_error(404)
+    if row.get("mime_sha256") != impronta or sha256(raw).hexdigest() != impronta:
+        return _json_error(404)
+    allegati = GestioneEmailRicevute._iter_allegati_da_eml(raw)
+    if indice >= len(allegati):
+        return _json_error(404)
+    allegato = allegati[indice]
+    nome = re.split(r"[/\\]", allegato["nome"])[-1]
+    nome = re.sub(r"[\x00-\x1f\x7f]", "", nome).strip() or f"allegato-{indice + 1}.bin"
+    anteprima_pdf = request.args.get("anteprima") == "1" and allegato["data"].startswith(b"%PDF-")
+    response = send_file(
+        io.BytesIO(allegato["data"]), download_name=nome,
+        mimetype="application/pdf" if anteprima_pdf else "application/octet-stream",
+        as_attachment=not anteprima_pdf,
+    )
+    response.headers["Cache-Control"] = "no-store"
+    response.headers["X-Content-Type-Options"] = "nosniff"
     return response
 
 
@@ -284,18 +326,27 @@ def pec_fetch():
         return _json_error(403)
 
 
+def _local_email_for_acquisition(email_id: str):
+    email_db = _runtime_path("EMAIL_CASELLA_DB", "./email/casella.json")
+    gestore = create_email_mailbox(email_db)
+    email_obj = gestore.get(email_id)
+    if not email_obj:
+        return None, None, ""
+    raw_mime, mime_source = _read_or_reconstruct_local_mime(gestore, email_obj)
+    return email_obj, raw_mime, mime_source
+
+
 @pec_pipeline_api.post("/email/<email_id>/acquisisci")
 @_richiedi_auth
-def pec_acquire_legacy_email(email_id: str):
+def pec_acquire_legacy_email(email_id: str, *, expected_mime_sha256: str | None = None):
     """Acquisisce nel presidio PEC il MIME originale già salvato nella casella storica."""
 
     try:
-        email_db = _runtime_path("EMAIL_CASELLA_DB", "./email/casella.json")
-        gestore = create_email_mailbox(email_db)
-        email_obj = gestore.get(email_id)
+        email_obj, raw_mime, mime_source = _local_email_for_acquisition(email_id)
         if not email_obj:
             return _json_error(404)
-        raw_mime, mime_source = _read_or_reconstruct_local_mime(gestore, email_obj)
+        if expected_mime_sha256 is not None and (not raw_mime or sha256(raw_mime).hexdigest() != expected_mime_sha256):
+            return _json_success({"ok": False, "message": "Il MIME locale è cambiato. Riapri la proposta."}, 409)
         if not raw_mime:
             return _json_success(
                 {

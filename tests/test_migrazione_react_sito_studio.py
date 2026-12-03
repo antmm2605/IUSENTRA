@@ -99,3 +99,466 @@ def test_impostazioni_del_sito_e_cookie(tmp_path):
         assert salvate["ok"] is True and salvate["values"]["primary_color"] == "#123456"
         bozza = client.post(f"{BASE}/articoli/bozza", json={"title": "Le novità del processo civile"}).get_json()
         assert bozza["ok"] is True and bozza["redirect_href"].endswith("/modifica")
+
+
+def test_lex_legge_richieste_sito_senza_bootstrap_e_solo_dello_studio_attivo(tmp_path):
+    import json
+    from types import SimpleNamespace
+    from flask import Flask, g
+    from lex.http_richieste_sito_studio import richieste_sito_studio_http_payload
+    from web.services.studio_site_runtime import ensure_current_studio_site, studio_site_repository
+
+    app = Flask(__name__)
+    app.config.update(SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"))
+    domanda = "Mostra le richieste di contatto del sito dello studio"
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "admin.configura")
+        assert "non consente" in json.dumps(richieste_sito_studio_http_payload(domanda))
+        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        assert "non ha ancora" in json.dumps(richieste_sito_studio_http_payload(domanda))
+        repo = studio_site_repository()
+        assert repo.get_site_by_tenant_slug("studio-a") is None
+        sito_a = ensure_current_studio_site()
+        g.tenant = SimpleNamespace(slug="studio-b", nome="Studio B")
+        sito_b = ensure_current_studio_site()
+        esterna = repo.create_contact_submission(sito_b["id"], {"full_name": "ESTERNA-RISERVATA"})
+        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        messaggio = "a" * 800 + " TESTO-INTEGRALE"
+        locale = repo.create_contact_submission(sito_a["id"], {"full_name": "Contatto A", "message": messaggio})
+        for i in range(20):
+            repo.create_contact_submission(sito_a["id"], {"full_name": f"Contatto {i}"})
+        elenco = json.dumps(richieste_sito_studio_http_payload(domanda))
+        assert "Pagina successiva" in elenco and "ESTERNA-RISERVATA" not in elenco
+        assert "Contatto A" in json.dumps(richieste_sito_studio_http_payload(domanda + " pagina 2"))
+        dettaglio = json.dumps(richieste_sito_studio_http_payload(domanda + f" id {locale['id']}"))
+        assert messaggio in dettaglio
+        assert "Nessun record" in json.dumps(richieste_sito_studio_http_payload(domanda + f" id {esterna['id']}"))
+        assert "Non risultano prenotazioni" in json.dumps(
+            richieste_sito_studio_http_payload("Mostra le prenotazioni del sito dello studio")
+        )
+        prenotazione = repo.create_booking_request(sito_a["id"], {
+            "customer_name": "Richiedente A", "notes": "NOTE-PRENOTAZIONE", "status": "approved",
+        })
+        dettaglio = json.dumps(richieste_sito_studio_http_payload(
+            f"Mostra la prenotazione del sito dello studio id {prenotazione['id']}"
+        ))
+        assert "NOTE-PRENOTAZIONE" in dettaglio and "Approvata" in dettaglio
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        negato = json.dumps(richieste_sito_studio_http_payload(domanda))
+        assert "non consente" in negato and "Contatto" not in negato
+
+
+def test_lex_prenotazione_rifiuta_conferma_di_altro_utente_o_su_dati_cambiati(tmp_path):
+    import json
+    from types import SimpleNamespace
+    from flask import Flask, g
+
+    from lex.http_gestione_prenotazioni_sito import gestione_prenotazioni_sito_http_payload as gestione
+    from web.services.studio_site_runtime import ensure_current_studio_site, studio_site_repository
+
+    app = Flask(__name__)
+    app.config.update(
+        SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"),
+        FASCICOLI_DB=str(tmp_path / "fascicoli" / "fascicoli.json"),
+    )
+    with app.test_request_context():
+        utente = SimpleNamespace(id="admin-1", ha_permesso=lambda permesso: permesso == "admin.configura")
+        g.utente_corrente = utente
+        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        sito = ensure_current_studio_site()
+        repo = studio_site_repository()
+        prenotazione = repo.create_booking_request(sito["id"], {"customer_name": "Richiedente A"})
+        ident = prenotazione["id"]
+        payload = gestione(f"Rifiuta la prenotazione del sito dello studio id {ident}")
+        comando = payload["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        assert repo.get_booking_request(sito["id"], ident)["status"] == "pending"
+        g.utente_corrente = SimpleNamespace(id="admin-2", ha_permesso=utente.ha_permesso)
+        assert "non è valida" in json.dumps(gestione(comando), ensure_ascii=False)
+        g.utente_corrente = utente
+        repo.update_booking_request(sito["id"], ident, notes="Richiesta modificata")
+        assert "è cambiata" in json.dumps(gestione(comando), ensure_ascii=False)
+        assert repo.get_booking_request(sito["id"], ident)["status"] == "pending"
+
+
+def test_lex_contenuti_sito_include_bozze_e_non_legge_altri_studi(tmp_path):
+    import json
+    from types import SimpleNamespace
+    from flask import Flask, g
+    from lex.http_contenuti_sito_studio import contenuti_sito_studio_http_payload as consulta
+    from web.services.studio_site_runtime import ensure_current_studio_site, studio_site_repository
+
+    app = Flask(__name__)
+    app.config.update(SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"))
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "admin.configura")
+        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        sito = ensure_current_studio_site()
+        repo = studio_site_repository()
+        pagina = repo.save_page(sito["id"], {
+            "title": "Bozza locale", "status": "draft", "body_json": [{"text": "Testo riservato della bozza"}],
+        })
+        domanda = "Mostra la pagina del sito dello studio id "
+        dettaglio = json.dumps(consulta(domanda + str(pagina["id"])))
+        assert "Bozza locale" in dettaglio and "Testo riservato della bozza" in dettaglio
+
+        g.tenant = SimpleNamespace(slug="studio-b", nome="Studio B")
+        ensure_current_studio_site()
+        dettaglio = json.dumps(consulta(domanda + str(pagina["id"])))
+        assert "assente" in dettaglio and "Testo riservato della bozza" not in dettaglio
+        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        dettaglio = json.dumps(consulta(domanda + str(pagina["id"])))
+        assert "non consente" in dettaglio and "Testo riservato della bozza" not in dettaglio
+
+
+def test_lex_modifica_contenuti_chiede_conferma_e_controlla_la_revisione(tmp_path):
+    import json
+    from types import SimpleNamespace
+    from flask import Flask, g
+    from lex.http_modifica_contenuti_sito import modifica_contenuti_sito_http_payload as modifica
+    from web.services.studio_site_runtime import ensure_current_studio_site, studio_site_repository
+
+    app = Flask(__name__)
+    app.config.update(
+        SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"),
+        FASCICOLI_DB=str(tmp_path / "fascicoli" / "fascicoli.json"),
+    )
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(id="admin", ha_permesso=lambda permesso: permesso == "admin.configura")
+        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        sito = ensure_current_studio_site()
+        repo = studio_site_repository()
+        voce = repo.save_service(sito["id"], {"title": "Originale", "long_description": "Testo da mantenere"})
+        base = f"Modifica il servizio del sito dello studio id {voce['id']} "
+        proposta = modifica(base + '{"title": "Titolo da Lex"}')
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        assert repo.get_service(sito["id"], voce["id"])["title"] == "Originale"
+        repo.save_service(sito["id"], {"title": "Titolo dal gestionale"}, service_id=voce["id"])
+        assert "I dati sono cambiati" in json.dumps(modifica(conferma))
+        assert repo.get_service(sito["id"], voce["id"])["title"] == "Titolo dal gestionale"
+        assert "Campi non previsti" in json.dumps(modifica(base + '{"id": "altra-voce"}'))
+        domanda = f"Elimina il servizio del sito dello studio id {voce['id']}"
+        proposta = modifica(domanda)
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        assert repo.get_service(sito["id"], voce["id"]) is not None
+        assert "Servizio eliminato" in json.dumps(modifica(conferma))
+        assert repo.get_service(sito["id"], voce["id"]) is None
+        assert "non è più disponibile" in json.dumps(modifica(conferma), ensure_ascii=False)
+
+        articolo = repo.save_article(sito["id"], {
+            "title": "Bozza", "status": "draft", "seo_title": "Titolo SEO",
+        })
+        domanda = f"Modifica l’articolo del sito dello studio id {articolo['id']} "
+        assert "Stato articolo non ammesso" in json.dumps(modifica(domanda + '{"status":"ignoto"}'))
+        proposta = modifica(domanda + '{"status":"published","body_json":[{"type":"text","text":"Contenuto"}]}')
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        assert repo.get_article(sito["id"], articolo["id"])["status"] == "draft"
+        assert "Articolo aggiornato" in json.dumps(modifica(conferma))
+        pubblicato = repo.get_article(sito["id"], articolo["id"])
+        assert pubblicato["status"] == "published"
+        assert pubblicato["body_json"][0]["text"] == "Contenuto"
+        assert pubblicato["seo_title"] == "Titolo SEO"
+
+        principale = next(pagina for pagina in repo.list_pages(sito["id"]) if pagina["is_home"])
+        domanda = f"Elimina la pagina del sito dello studio id {principale['id']}"
+        assert "La pagina principale non può essere eliminata" in json.dumps(modifica(domanda), ensure_ascii=False)
+        assert repo.get_page(sito["id"], principale["id"]) is not None
+
+
+def test_lex_revisioni_sito_legge_la_fotografia_storica_e_rispetta_lo_studio(tmp_path):
+    import json
+    from types import SimpleNamespace
+    from flask import Flask, g
+
+    from lex.http_revisioni_sito_studio import revisioni_sito_studio_http_payload as leggi
+    from web.services.studio_site_runtime import ensure_current_studio_site, studio_site_repository
+
+    app = Flask(__name__)
+    app.config.update(SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"))
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "admin.configura")
+        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        site_id = ensure_current_studio_site()["id"]
+        repo = studio_site_repository()
+        pagina = repo.save_page(site_id, {"title": "Pagina storica", "body_json": [{"text": "Testo storico"}]})
+        revisione = repo.save_design_revision(site_id, label="Prima modifica", snapshot=repo.snapshot_site_design(site_id))
+        repo.save_page(site_id, {"body_json": [{"text": "Testo attuale"}]}, page_id=pagina["id"])
+        for i in range(12):
+            repo.save_design_revision(site_id, label=f"Successiva {i}", snapshot={})
+        assert "Pagina successiva" in json.dumps(leggi("Mostra le revisioni del sito dello studio"))
+        assert "Prima modifica" in json.dumps(leggi("Mostra le revisioni del sito dello studio pagina 2"))
+        domanda = f"Mostra la revisione del sito dello studio id {revisione['id']} pagina id {pagina['id']}"
+        dettaglio = json.dumps(leggi(domanda))
+        assert "Testo storico" in dettaglio and "Testo attuale" not in dettaglio
+        g.tenant = SimpleNamespace(slug="studio-b", nome="Studio B")
+        ensure_current_studio_site()
+        dettaglio = json.dumps(leggi(domanda))
+        assert "non è disponibile" in json.dumps(leggi(domanda), ensure_ascii=False)
+        assert "Testo storico" not in dettaglio
+
+        from lex.http_ripristina_revisione_sito import ripristina_revisione_sito_http_payload as ripristina
+        g.utente_corrente.id = "admin-a"
+        comando = f"Ripristina la revisione del sito dello studio id {revisione['id']}"
+        assert "non è disponibile" in json.dumps(ripristina(comando), ensure_ascii=False)
+        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        g.data_paths = {"FASCICOLI_DB": str(tmp_path / "fascicoli" / "fascicoli.json")}
+        proposta = ripristina(comando)
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        assert repo.get_page(site_id, pagina["id"])["body_json"][0]["text"] == "Testo attuale"
+        repo.save_page(site_id, {"body_json": [{"text": "Modifica successiva"}]}, page_id=pagina["id"])
+        assert "stato del sito è cambiato" in json.dumps(ripristina(conferma), ensure_ascii=False)
+        assert repo.get_page(site_id, pagina["id"])["body_json"][0]["text"] == "Modifica successiva"
+
+
+def test_lex_controlli_sito_mostra_gli_errori_nativi_e_rispetta_i_permessi(tmp_path):
+    import json
+    from types import SimpleNamespace
+    from flask import Flask, g
+
+    from lex.http_controlli_sito_studio import controlli_sito_studio_http_payload as controlla
+    from web.services.studio_site_runtime import ensure_current_studio_site, studio_site_repository
+
+    app = Flask(__name__)
+    app.config.update(SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"))
+    with app.test_request_context():
+        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "admin.configura")
+        sito = ensure_current_studio_site()
+        repo = studio_site_repository()
+        repo.save_site(sito["id"], {"analytics_enabled": True, "cookie_banner_enabled": False})
+        repo.save_page(sito["id"], {"title": "Pagina di prova", "body_json": [{"type": "hero", "image_url": "/foto.png"}]})
+        assert "immagine senza testo alternativo" in json.dumps(controlla("Controlla il sito dello studio"))
+        domanda = "Mostra i controlli privacy del sito dello studio"
+        risultato = json.dumps(controlla(domanda))
+        assert "Analytics attivo senza banner cookie/consenso" in risultato
+        assert "immagine senza testo alternativo" not in risultato
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        negato = json.dumps(controlla(domanda))
+        assert "non consente" in negato and "Analytics" not in negato
+
+
+def test_lex_tema_sito_rifiuta_codici_inesistenti_e_proposte_superate(tmp_path):
+    import json
+    from types import SimpleNamespace
+    from flask import Flask, g
+    from lex.http_tema_sito_studio import tema_sito_studio_http_payload as tema
+    from pct.studio_site_theme import list_theme_templates
+    from web.services.studio_site_runtime import ensure_current_studio_site, studio_site_repository
+
+    app = Flask(__name__)
+    app.config.update(
+        SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"),
+        FASCICOLI_DB=str(tmp_path / "fascicoli" / "fascicoli.json"),
+    )
+    with app.test_request_context():
+        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        g.utente_corrente = SimpleNamespace(id="admin", ha_permesso=lambda permesso: permesso == "admin.configura")
+        sito = ensure_current_studio_site()
+        repo = studio_site_repository()
+        base = "Applica il tema del sito dello studio codice "
+        assert "non corrisponde" in json.dumps(tema(base + "codice-inesistente"))
+        modello = next(modello for modello in list_theme_templates() if modello["code"] != sito["theme_template"])
+        proposta = tema(base + modello["code"])
+        comando = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        repo.save_site(sito["id"], {"hero_claim": "Modifica successiva"})
+        assert "cambiato" in json.dumps(tema(comando))
+        assert repo.get_site_by_id(sito["id"])["theme_template"] == sito["theme_template"]
+
+        assert "formato #rrggbb" in json.dumps(tema('Modifica il design del sito dello studio {"primary":"rosso"}'))
+        assert "parametro grafico previsto" in json.dumps(tema(
+            'Modifica il design del sito dello studio {"analytics_enabled":"sì"}'
+        ))
+        proposta = tema('Modifica il design del sito dello studio {"font_size_base":"19px"}')
+        comando = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        assert repo.get_site_by_id(sito["id"])["typography_json"].get("font_size_base") != "19px"
+        assert "Parametri grafici salvati" in json.dumps(tema(comando))
+        assert repo.get_site_by_id(sito["id"])["typography_json"]["font_size_base"] == "19px"
+
+        proposta = tema("Genera il sito dello studio in stile istituzionale")
+        comando = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        repo.save_page(sito["id"], {"title": "Pagina aggiunta dopo la proposta", "status": "draft"})
+        assert "Le pagine o il design sono cambiati" in json.dumps(tema(comando))
+
+
+def test_lex_redazione_sito_legge_solo_le_lavorazioni_dello_studio_attivo(tmp_path):
+    import json
+    from types import SimpleNamespace
+    from flask import Flask, g
+    from lex.http_redazione_sito_studio import redazione_sito_studio_http_payload as leggi
+    from web.services.studio_site_runtime import ensure_current_studio_site, studio_site_repository
+
+    app = Flask(__name__)
+    app.config.update(SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"))
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "admin.configura")
+        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        sito = ensure_current_studio_site()
+        repo = studio_site_repository()
+        lavoro = repo.create_ai_article_job(sito["id"], {
+            "topic": "Argomento storico", "result_json": {"body_json": [{"text": "Testo riservato"}]},
+            "risk_checklist_json": [{"severity": "warning", "message": "Fonte da verificare"}],
+        })
+        domanda = f"Mostra la lavorazione redazionale del sito dello studio id {lavoro['id']}"
+        dettaglio = json.dumps(leggi(domanda))
+        assert "Testo riservato" in dettaglio and "Fonte da verificare" in dettaglio
+        for i in range(12):
+            repo.create_ai_article_job(sito["id"], {"topic": f"Successiva {i}"})
+        elenco = "Mostra le lavorazioni redazionali del sito dello studio"
+        assert "Pagina successiva" in json.dumps(leggi(elenco))
+        assert "Argomento storico" in json.dumps(leggi(elenco + " pagina 2"))
+        g.tenant = SimpleNamespace(slug="studio-b", nome="Studio B")
+        ensure_current_studio_site()
+        assert "non è disponibile" in json.dumps(leggi(domanda), ensure_ascii=False)
+        assert "Testo riservato" not in json.dumps(leggi(domanda))
+
+        from web.services.studio_site_ai_runtime import create_article_draft_from_job
+
+        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        g.utente_corrente.id = "admin-a"
+        g.data_paths = {"FASCICOLI_DB": str(tmp_path / "fascicoli" / "fascicoli.json")}
+        lavoro = repo.update_ai_article_job(sito["id"], lavoro["id"], {
+            "result_json": {"title": "Articolo", "body_json": [{"text": "Testo riservato"}]},
+        })
+        domanda = f"Crea una bozza dalla lavorazione redazionale del sito dello studio id {lavoro['id']}"
+        proposta = leggi(domanda)
+        comando = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        articolo = create_article_draft_from_job(lavoro["id"])
+        assert "La lavorazione" in json.dumps(leggi(comando))
+        assert create_article_draft_from_job(lavoro["id"])["id"] == articolo["id"]
+        assert sum(voce["title"] == "Articolo" for voce in repo.list_articles(sito["id"])) == 1
+
+
+def test_lex_esegue_gli_esempi_del_menu_sito_studio(tmp_path):
+    from types import SimpleNamespace
+
+    from flask import Flask, g
+
+    from lex.orchestrator_http import _harness_http_payload
+    from web.services.studio_site_runtime import ensure_current_studio_site
+
+    app = Flask(__name__)
+    app.config.update(SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"))
+    domande = {
+        "Mostra i contenuti del sito dello studio": "contenuti_sito_studio",
+        "Mostra gli articoli del sito dello studio": "contenuti_sito_studio",
+        "Mostra le impostazioni del sito dello studio": "contenuti_sito_studio",
+        "Mostra le pagine del sito dello studio": "contenuti_sito_studio",
+        "Mostra i controlli accessibilità del sito dello studio": "controlli_sito_studio",
+        "Mostra le revisioni del sito dello studio": "revisioni_sito_studio",
+        "Mostra i modelli grafici del sito dello studio": "tema_sito_studio",
+        "Mostra le lavorazioni redazionali del sito dello studio": "redazione_sito_studio",
+        "Mostra le richieste arrivate dal sito dello studio": "richieste_sito_studio",
+        "Mostra la richiesta di contatto dal sito dello studio ID 1": "richieste_sito_studio",
+        "Mostra le prenotazioni del sito dello studio": "richieste_sito_studio",
+    }
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "admin.configura")
+        g.tenant = SimpleNamespace(slug="studio-menu", nome="Studio Menu")
+        ensure_current_studio_site()
+        for domanda, tipo in domande.items():
+            esito = _harness_http_payload(domanda, attachments=[], data={})
+            assert esito["query_type"] == tipo, domanda
+            assert "non consente" not in esito["answer"], domanda
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        for domanda in domande:
+            esito = _harness_http_payload(domanda, attachments=[], data={})
+            assert "non consente" in esito["answer"], domanda
+
+
+def test_lex_crea_e_collega_la_bozza_redazionale_in_una_transazione(tmp_path):
+    import sqlite3
+    from types import SimpleNamespace
+
+    from flask import Flask, g
+
+    from lex.orchestrator_http import _harness_http_payload
+    from web.services.studio_site_runtime import ensure_current_studio_site, studio_site_repository
+
+    db = tmp_path / "sito.db"
+    app = Flask(__name__)
+    app.config.update(SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(db))
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(id="admin", ha_permesso=lambda permesso: permesso == "admin.configura")
+        g.tenant = SimpleNamespace(slug="studio-menu", nome="Studio Menu")
+        g.data_paths = {"FASCICOLI_DB": str(tmp_path / "fascicoli.json")}
+        sito = ensure_current_studio_site()
+        repo = studio_site_repository()
+        articoli_precedenti = {riga["id"] for riga in repo.list_articles(sito["id"])}
+        lavoro = repo.create_ai_article_job(sito["id"], {
+            "topic": "Bozza di collaudo", "result_json": {
+                "title": "Bozza di collaudo", "body_json": [{"text": "Testo della lavorazione"}],
+            },
+        })
+
+        def chiedi(domanda):
+            return _harness_http_payload(domanda, attachments=[], data={})
+
+        proposta = chiedi(f"Crea una bozza articolo dalla lavorazione redazionale del sito dello studio ID {lavoro['id']}")
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        assert {riga["id"] for riga in repo.list_articles(sito["id"])} == articoli_precedenti
+        with sqlite3.connect(db) as conn:
+            conn.execute(
+                """CREATE TRIGGER collaudo_collegamento BEFORE UPDATE OF article_id ON site_ai_article_job
+                   BEGIN SELECT RAISE(ABORT, 'errore simulato'); END"""
+            )
+
+        assert "Articolo creato in bozza" not in chiedi(conferma)["answer"]
+        assert {riga["id"] for riga in repo.list_articles(sito["id"])} == articoli_precedenti
+        assert not repo.get_ai_article_job(sito["id"], lavoro["id"])["article_id"]
+        with sqlite3.connect(db) as conn:
+            conn.execute("DROP TRIGGER collaudo_collegamento")
+
+        esito = chiedi(conferma)
+        assert "Articolo creato in bozza" in esito["answer"]
+        [articolo] = [riga for riga in repo.list_articles(sito["id"]) if riga["id"] not in articoli_precedenti]
+        assert articolo["status"] == "draft" and articolo["title"] == "Bozza di collaudo"
+        assert repo.get_ai_article_job(sito["id"], lavoro["id"])["article_id"] == articolo["id"]
+        assert esito["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["href"] == (
+            f"/sito-studio/articoli/{articolo['id']}/modifica"
+        )
+        assert "non è più disponibile" in chiedi(conferma)["answer"]
+
+
+def test_lex_genera_e_rilegge_lavorazione_redazionale_con_note_interne(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask, g
+
+    from lex.orchestrator_http import _harness_http_payload
+    from web.services.studio_site_runtime import studio_site_repository
+
+    monkeypatch.setenv("IUSENTRA_AI_ARTICLE_ENABLED", "1")
+    app = Flask(__name__)
+    app.config.update(SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"))
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(id="admin", ha_permesso=lambda permesso: permesso == "admin.configura")
+        g.tenant = SimpleNamespace(slug="studio-redazione", nome="Studio Redazione")
+        g.data_paths = {"FASCICOLI_DB": str(tmp_path / "fascicoli.json")}
+        repo = studio_site_repository()
+
+        def chiedi(domanda):
+            return _harness_http_payload(domanda, attachments=[], data={})
+
+        proposta = chiedi(
+            'Avvia una lavorazione redazionale del sito dello studio su “Come preparare il primo incontro” '
+            '{"pubblico_destinatario":"Famiglie","tono":"istituzionale","note_interne":"Nota di collaudo privata"}'
+        )
+        blocchi = proposta["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Note interne", "value": "Nota di collaudo privata"} in blocchi[0]["fields"]
+        conferma = blocchi[-1]["items"][0]["prompt"]
+        assert repo.get_site_by_tenant_slug("studio-redazione") is None
+        g.tenant = SimpleNamespace(slug="altro-studio", nome="Altro Studio")
+        assert "non è valida" in chiedi(conferma)["answer"]
+        assert repo.get_site_by_tenant_slug("altro-studio") is None
+        g.tenant = SimpleNamespace(slug="studio-redazione", nome="Studio Redazione")
+        esito = chiedi(conferma)
+        sito = repo.get_site_by_tenant_slug("studio-redazione")
+        [lavorazione] = repo.list_ai_article_jobs(sito["id"])
+        assert lavorazione["payload_json"]["pubblico_destinatario"] == "Famiglie"
+        assert lavorazione["payload_json"]["note_interne"] == "Nota di collaudo privata"
+        assert "Nota di collaudo privata" not in str(lavorazione["result_json"])
+        dettaglio = esito["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        scheda = chiedi(dettaglio)["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Note interne", "value": "Nota di collaudo privata"} in scheda["fields"]
+        assert {"label": "Destinatari", "value": "Famiglie"} in scheda["fields"]
+        assert "non è più disponibile" in chiedi(conferma)["answer"]

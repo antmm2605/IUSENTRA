@@ -44,11 +44,11 @@ def _senza_cache(payload: dict[str, Any]):
 
 @api_v1_gazzetta.get("/gazzetta-ufficiale")
 @_richiedi_auth
-def gazzetta_ufficiale_elenco():
+def gazzetta_ufficiale_elenco(*, argomenti: dict | None = None):
     from web.services import gazzetta_runtime as vista
 
     try:
-        filtri = vista.filtri_richiesti(request.args)
+        filtri = vista.filtri_richiesti(request.args if argomenti is None else argomenti)
         return _senza_cache(vista.costruisci_vista(vista.archivio_in_lettura(current_app.config), filtri))
     except Exception as exc:
         current_app.logger.exception("Gazzetta Ufficiale non disponibile: %s", exc)

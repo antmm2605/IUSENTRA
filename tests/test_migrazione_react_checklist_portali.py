@@ -110,3 +110,69 @@ def test_percorso_guidato_carica_salta_e_indice(tmp_path):
         indice = client.post(f"{base}/indice", json={}).get_json()
         assert indice["ok"] is True and indice["fileName"] == f"00_Indice_{modello.id}.txt"
         assert "[non allegato]" in indice["text"] and obbligatorio.descrizione in indice["text"]
+
+
+def test_lex_pagina_esiti_predeposito_senza_rieseguire(monkeypatch):
+    from types import SimpleNamespace
+    from flask import Flask, g, jsonify
+    from lex import http_checklist_deposito as lex
+    from web.blueprints import api_v1_react
+
+    app = Flask(__name__)
+    fascicolo = SimpleNamespace(
+        id="fascicolo-esempio", titolo="Titolo", numero="1", tribunale="Tribunale", rg_completo="1/2026",
+        documenti=[SimpleNamespace(id="doc 1", nome="Atto principale.pdf")],
+    )
+    risultati = [{"label": f"Controllo {indice}"} for indice in range(10)]
+    risultati[8]["documentId"] = "doc 1"
+    risultati[9]["documentId"] = "documento-altro-fascicolo"
+    esecuzioni = []
+    consultazioni = []
+
+    def esegui(fid):
+        esecuzioni.append(fid)
+        return jsonify(results=risultati)
+
+    def consulta(fid):
+        consultazioni.append(fid)
+        return jsonify(validation={"results": risultati, "blockers": risultati[:1], "warnings": risultati[1:2]})
+
+    monkeypatch.setattr(lex, "fascicoli_per_riferimento", lambda _gestore, riferimento, _attivo: [fascicolo])
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: None)
+    monkeypatch.setattr(api_v1_react, "fascicolo_regia_predeposito", esegui)
+    monkeypatch.setattr(api_v1_react, "fascicolo_regia_operativa", consulta)
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _permesso: True)
+        prima = lex.checklist_deposito_http_payload(f"Esegui il check predeposito del fascicolo {fascicolo.id}")
+        avanti, = prima["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        seconda = lex.checklist_deposito_http_payload(avanti["prompt"])
+        blocchi = seconda["lex_unified_chat"]["renderer_blocks"]
+        assert [blocco["title"] for blocco in blocchi[1:-1]] == ["Controllo 8", "Controllo 9"]
+        assert blocchi[1]["actions"][0]["href"] == "/fascicoli/fascicolo-esempio/documenti/doc%201/visualizza"
+        assert {"label": "Documento collegato", "value": "Atto principale.pdf"} in blocchi[1]["fields"]
+        assert "actions" not in blocchi[2]
+        assert esecuzioni == [fascicolo.id]
+        assert consultazioni == [fascicolo.id]
+        for sezione, atteso in [("blocchi", "Controllo 0"), ("avvisi", "Controllo 1")]:
+            risposta = lex.checklist_deposito_http_payload(f"Mostra {sezione} predeposito del fascicolo {fascicolo.id}")
+            _testata, voce = risposta["lex_unified_chat"]["renderer_blocks"]
+            assert voce["title"] == atteso
+        assert esecuzioni == [fascicolo.id]
+
+
+def test_lex_dai_documenti_richiesti_apre_la_validazione_del_requisito():
+    from lex.http_checklist_deposito import _scheda_voce
+    from lex.http_documenti_regia import _VALIDA
+
+    voce = {"label": "Atto principale", "slotKey": "atto_principale", "documentId": "doc-1"}
+    documenti = {"doc-1": "Atto.pdf"}
+    lettura = _scheda_voce(voce, "fascicolo-1", documenti)
+    assert {"label": "Codice requisito", "value": "atto_principale"} in lettura["fields"]
+    assert [azione["label"] for azione in lettura["actions"]] == ["Apri il documento collegato"]
+    scrittura = _scheda_voce(voce, "fascicolo-1", documenti, puo_validare=True)
+    comando = scrittura["actions"][-1]
+    assert comando["label"] == "Valida il requisito"
+    assert _VALIDA.fullmatch(comando["prompt"]).groupdict() == {
+        "requisito": "atto_principale", "fascicolo": "fascicolo-1",
+    }
+    assert "actions" not in _scheda_voce(voce, "fascicolo-1", {}, puo_validare=True)

@@ -50,6 +50,17 @@ class FatturazioneDeliveryRepository:
             with self.conn:
                 yield self.conn
 
+    def ricevute_da_abbinare(self, *, limit: int, offset: int, ricezione_id: str | None = None) -> list:
+        filtro = "AND id = ? " if ricezione_id else ""
+        parametri = (self.tenant_id, ricezione_id, limit, offset) if ricezione_id else (self.tenant_id, limit, offset)
+        return self.conn.execute(
+            "SELECT id, receipt_hash, status, receipt_json, source_json, received_at "
+            "FROM fatturazione_sdi_receipts "
+            "WHERE tenant_id = ? AND invoice_id = '' AND verification_state = 'correlation_required' "
+            + filtro + "ORDER BY received_at DESC, id DESC LIMIT ? OFFSET ?",
+            parametri,
+        ).fetchall()
+
     def claim(self, invoice_id: str, channel: str, request_hash: str) -> dict[str, Any]:
         attempt_id = str(uuid.uuid5(uuid.NAMESPACE_URL, ":".join((self.tenant_id, invoice_id, channel, request_hash))))
         nonce = str(uuid.uuid4())

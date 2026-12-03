@@ -16,8 +16,10 @@ from datetime import date
 from flask import (Blueprint, abort, flash, g, redirect,
                    render_template, request, send_file, url_for, current_app)
 from web.services.tenant_paths import tenant_data_path
+from web.services.clienti_visibilita import cliente_visibile
+from web.services.react_fatturazione_pdf_preview import fatturazione_pdf_preview_response
 
-from web.helpers import get_clienti, get_fascicoli, get_scadenziario, get_preventivi as _shared_get_preventivi
+from web.helpers import get_clienti, get_fascicoli, get_scadenziario, get_preventivi_readonly, get_preventivi as _shared_get_preventivi
 from pct.economico_context import (
     costruisci_contesto_economico,
     dump_log_calcolo,
@@ -836,13 +838,17 @@ def esegui_invio_cliente(id_preventivo: str) -> tuple[list[tuple[str, str]], str
     return [(messaggio, "success")], url_for("preventivi.dettaglio_preventivo", id_preventivo=id_preventivo)
 
 
-def esegui_accettazione_studio(id_preventivo: str) -> tuple[list[tuple[str, str]], str] | None:
+def esegui_accettazione_studio(id_preventivo: str, *, revisione_attesa: str | None = None) -> tuple[list[tuple[str, str]], str] | None:
     """Accettazione registrata in studio, con conferimento automatico se i dati bastano."""
     from pct.preventivi import StatoPreventivo
     gp = _get_gp()
     p = gp.get_preventivo(id_preventivo)
     if not p:
         return None
+    if revisione_attesa is not None and (
+        revisione_attesa != p.revisione or p.stato in {StatoPreventivo.ACCETTATO, StatoPreventivo.CONVERTITO}
+    ):
+        raise PreventiviConflict("Il preventivo è cambiato o è già stato accettato. Ricarica la scheda.")
     cliente = get_clienti().get(p.id_cliente)
     conferimento_esistente = gp.get_conferimento_principale_preventivo(id_preventivo)
     if conferimento_esistente:
@@ -862,7 +868,10 @@ def esegui_accettazione_studio(id_preventivo: str) -> tuple[list[tuple[str, str]
             _url_nuovo_conferimento_preventivo(id_preventivo, p.id_cliente),
         )
     if _cliente_da_completare(cliente):
-        gp.cambia_stato_preventivo(id_preventivo, StatoPreventivo.ACCETTATO)
+        gp.registra_accettazione_preventivo(
+            id_preventivo, workflow_channel="STUDIO", via="STUDIO", ip=request.remote_addr or "",
+            user_agent=request.headers.get("User-Agent", ""), auto_crea_conferimento=False,
+        )
         missing = ", ".join(_campi_cliente_mancanti(cliente)) or "dati anagrafici obbligatori"
         return (
             [(
@@ -898,6 +907,8 @@ def esegui_accettazione_studio(id_preventivo: str) -> tuple[list[tuple[str, str]
             numero_iscrizione_albo=studio_forense.get("numero_iscrizione_albo", ""),
             ordine_avvocati=studio_forense.get("ordine_avvocati", ""),
         )
+    except PreventiviConflict:
+        raise
     except Exception as exc:
         current_app.logger.exception("Errore accettazione preventivo %s: %s", id_preventivo, exc)
         try:
@@ -925,6 +936,47 @@ def esegui_eliminazione_preventivo(id_preventivo: str) -> tuple[list[tuple[str, 
         return None
     gp.elimina_preventivo(id_preventivo)
     return [("Preventivo eliminato.", "success")], url_for("preventivi.lista")
+
+
+def esegui_revisione_preventivo(id_preventivo: str, *, revisione_attesa: str):
+    gp = _get_gp()
+    preventivo = gp.get_preventivo(id_preventivo)
+    if not preventivo:
+        return None
+    if not revisione_attesa or revisione_attesa != preventivo.revisione or preventivo.stato.value == "REVISIONATO":
+        raise PreventiviConflict("Il preventivo è cambiato o è già stato revisionato. Ricarica la scheda.")
+    if any(p.id_preventivo_precedente == id_preventivo for p in gp.tutti_preventivi()):
+        raise PreventiviConflict("Esiste già una revisione di questo preventivo.")
+    nuovo = gp.crea_revisione(id_preventivo)
+    return [(
+        f"Revisione {nuovo.numero} creata in bozza.",
+        "success",
+    )], url_for("preventivi.dettaglio_preventivo", id_preventivo=nuovo.id)
+
+
+def esegui_aggiunta_rata_preventivo(id_preventivo: str, *, payload: dict):
+    import re
+    from pct.preventivi import VoceScadenza
+
+    gp = _get_gp()
+    preventivo = gp.get_preventivo(id_preventivo)
+    if not preventivo:
+        return None
+    if not payload.get("revision") or payload["revision"] != preventivo.revisione:
+        raise PreventiviConflict("Il piano è cambiato. Ricarica la scheda prima di aggiungere la rata.")
+    descrizione = str(payload.get("descrizione") or "").strip()
+    importo = str(payload.get("importo") or "")
+    testo_scadenza = str(payload.get("scadenza") or "")
+    if (not descrizione or len(descrizione) > 160
+            or not re.fullmatch(r"[0-9]{1,8}(?:\.[0-9]{1,2})?", importo) or float(importo) <= 0
+            or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", testo_scadenza)):
+        raise ValueError("Indica descrizione, importo positivo e scadenza della rata.")
+    scadenza = date.fromisoformat(testo_scadenza)
+    rata = VoceScadenza(descrizione=descrizione, importo=float(importo), scadenza=scadenza.isoformat())
+    gp.aggiorna_piano_pagamenti(id_preventivo, [*preventivo.piano_pagamenti, rata])
+    return [("Rata registrata nel piano di pagamento.", "success")], url_for(
+        "preventivi.dettaglio_preventivo", id_preventivo=id_preventivo,
+    )
 
 
 def _esito_legacy(esito: tuple[list[tuple[str, str]], str] | None):
@@ -958,20 +1010,42 @@ def elimina_preventivo(id_preventivo: str):
 
 # ================================================================ PDF PREVENTIVO
 
+def _fascicolo_preventivi_visibile(voce):
+    if voce.id_cliente and not cliente_visibile(voce.id_cliente):
+        abort(404)
+    if not voce.id_fascicolo:
+        return None
+    if not g.utente_corrente.ha_permesso("fascicoli.leggi"):
+        abort(404)
+    fascicolo = get_fascicoli().get(voce.id_fascicolo)
+    if not fascicolo or (fascicolo.id_cliente and fascicolo.id_cliente != voce.id_cliente):
+        abort(404)
+    return fascicolo
+
+
+def _risposta_pdf_preventivi(buf, nome_file):
+    download = (request.args.get("download") or "").strip().lower() in {"1", "true", "yes", "download"}
+    if not download:
+        preview = fatturazione_pdf_preview_response(buf.getvalue(), nome_file)
+        if preview is not None:
+            return preview
+    return send_file(buf, mimetype="application/pdf", as_attachment=download, download_name=nome_file)
+
+
 @preventivi.route("/p/<id_preventivo>/pdf", methods=["GET"])
 @_richiedi_login
 def pdf_preventivo(id_preventivo: str):
-    gp = _get_gp()
+    if not g.utente_corrente.ha_permesso("fatturazione.leggi"):
+        abort(403)
+    gp = get_preventivi_readonly()
     p = gp.get_preventivo(id_preventivo)
     if not p:
         abort(404)
+    fascicolo = _fascicolo_preventivi_visibile(p)
     cliente = get_clienti().get(p.id_cliente)
-    fascicolo = get_fascicoli().get(p.id_fascicolo) if p.id_fascicolo else None
     buf = _genera_pdf_preventivo(p, cliente, fascicolo, current_app.config)
     nome_file = f"preventivo_{p.numero.replace('/', '-')}.pdf"
-    download = (request.args.get("download") or "").strip().lower() in {"1", "true", "yes", "download"}
-    return send_file(buf, mimetype="application/pdf",
-                     as_attachment=download, download_name=nome_file)
+    return _risposta_pdf_preventivi(buf, nome_file)
 
 
 # ================================================================ NUOVO CONFERIMENTO
@@ -1136,13 +1210,29 @@ def cambia_stato_conferimento(id_conferimento: str):
 @preventivi.route("/conferimento/<id_conferimento>/workflow/firma-studio", methods=["POST"])
 @_richiedi_login
 def workflow_firma_conferimento_studio(id_conferimento: str):
+    return _esito_legacy(esegui_firma_conferimento_studio(id_conferimento))
+
+
+def esegui_firma_conferimento_studio(id_conferimento: str, *, revisione_attesa: str | None = None):
+    utente = g.utente_corrente
+    if not utente.ha_permesso("fatturazione.scrivi"):
+        abort(403)
     gp = _get_gp()
     c = gp.get_conferimento(id_conferimento)
     if not c:
-        abort(404)
+        return None
+    fascicolo = _fascicolo_preventivi_visibile(c)
+    destinazione = url_for("preventivi.dettaglio_conferimento", id_conferimento=id_conferimento)
+    if revisione_attesa is not None and (revisione_attesa != c.revisione or c.firma_cliente_eseguita):
+        raise PreventiviConflict("Il conferimento è cambiato o la firma è già registrata. Ricarica la scheda.")
+    if c.firma_cliente_eseguita:
+        return [("Firma cliente già registrata.", "success")], destinazione
     cliente = get_clienti().get(c.id_cliente)
     preventivo = gp.get_preventivo(c.id_preventivo) if c.id_preventivo else None
-    fascicolo = get_fascicoli().get(c.id_fascicolo) if c.id_fascicolo else None
+    if preventivo and preventivo.id_cliente != c.id_cliente:
+        preventivo = None
+    if preventivo:
+        _fascicolo_preventivi_visibile(preventivo)
     gp.registra_firma_conferimento(
         id_conferimento,
         via="STUDIO",
@@ -1150,23 +1240,29 @@ def workflow_firma_conferimento_studio(id_conferimento: str):
         ip=request.remote_addr or "",
         user_agent=request.headers.get("User-Agent", ""),
     )
+    audit = current_app.extensions.get("core_runtime", {}).get("audit")
+    if callable(audit):
+        audit("preventivi.conferimento.firma-studio", "conferimento", id_conferimento, "Firma registrata in studio.")
     if fascicolo:
-        flash("Firma cliente registrata. Il fascicolo era già attivo.", "success")
-        return redirect(url_for("dettaglio_fascicolo", id_fasc=fascicolo.id))
-    if cliente and _cliente_da_completare(cliente):
-        flash(
-            "Firma cliente registrata. Completa l'anagrafica per aprire il fascicolo automaticamente.",
-            "warning",
-        )
-        return redirect(url_for("preventivi.dettaglio_conferimento", id_conferimento=id_conferimento))
+        return [("Firma cliente registrata. Il fascicolo era già attivo.", "success")], url_for("dettaglio_fascicolo", id_fasc=fascicolo.id)
+    if not cliente or _cliente_da_completare(cliente):
+        return [("Firma cliente registrata. Completa l’anagrafica prima di aprire il fascicolo.", "warning")], destinazione
+    if not utente.ha_permesso("fascicoli.scrivi"):
+        return [("Firma cliente registrata. Per aprire il fascicolo serve un profilo abilitato.", "warning")], destinazione
 
-    result = _apri_fascicolo_da_workflow(cliente, preventivo=preventivo, conferimento=gp.get_conferimento(id_conferimento))
-    fasc = result["fascicolo"]
-    flash(
-        f"Firma cliente registrata. Fascicolo {fasc.numero} aperto automaticamente con {result['attivita_create']} attività iniziali e {result['scadenze_create']} scadenze.",
+    try:
+        result = _apri_fascicolo_da_workflow(cliente, preventivo=preventivo, conferimento=gp.get_conferimento(id_conferimento))
+    except Exception:
+        current_app.logger.exception("Apertura fascicolo dopo la firma del conferimento %s non riuscita", id_conferimento)
+        return [("Firma cliente registrata. Verifica l’apertura del fascicolo dalla scheda.", "warning")], destinazione
+    fascicolo = result["fascicolo"]
+    destinazione = url_for("dettaglio_fascicolo", id_fasc=fascicolo.id)
+    if not result["created"]:
+        return [("Firma cliente registrata. Il fascicolo era già attivo.", "success")], destinazione
+    return [(
+        f"Firma cliente registrata. Fascicolo {fascicolo.numero} aperto con {result['attivita_create']} attività iniziali e {result['scadenze_create']} scadenze.",
         "success",
-    )
-    return redirect(url_for("dettaglio_fascicolo", id_fasc=fasc.id))
+    )], destinazione
 
 
 # ================================================================ ELIMINA CONFERIMENTO
@@ -1188,18 +1284,23 @@ def elimina_conferimento(id_conferimento: str):
 @preventivi.route("/conferimento/<id_conferimento>/pdf", methods=["GET"])
 @_richiedi_login
 def pdf_conferimento(id_conferimento: str):
-    gp = _get_gp()
+    if not g.utente_corrente.ha_permesso("fatturazione.leggi"):
+        abort(403)
+    gp = get_preventivi_readonly()
     c = gp.get_conferimento(id_conferimento)
     if not c:
         abort(404)
+    fascicolo = _fascicolo_preventivi_visibile(c)
     cliente = get_clienti().get(c.id_cliente)
-    fascicolo = get_fascicoli().get(c.id_fascicolo) if c.id_fascicolo else None
     preventivo = gp.get_preventivo(c.id_preventivo) if c.id_preventivo else None
+    if preventivo:
+        if not c.id_cliente or preventivo.id_cliente != c.id_cliente:
+            preventivo = None
+        else:
+            _fascicolo_preventivi_visibile(preventivo)
     buf = _genera_pdf_conferimento(c, cliente, fascicolo, preventivo, current_app.config)
     nome_file = f"conferimento_incarico_{c.numero.replace('/', '-')}.pdf"
-    download = (request.args.get("download") or "").strip().lower() in {"1", "true", "yes", "download"}
-    return send_file(buf, mimetype="application/pdf",
-                     as_attachment=download, download_name=nome_file)
+    return _risposta_pdf_preventivi(buf, nome_file)
 
 
 # ================================================================ AJAX fascicoli per cliente

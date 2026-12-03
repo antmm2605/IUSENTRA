@@ -78,6 +78,18 @@ def test_doppioni_fascicolo_ignora_controparte_nel_nome_cliente() -> None:
     assert groups[0]["count"] == 2
 
 
+def test_chiave_doppioni_distingue_registri_e_subprocedimenti():
+    base = {"nome_cliente": "Eugenio Grosso", "numero_rg": "795", "anno_rg": "2026",
+            "tribunale": "Tribunale di Palmi"}
+    lavoro = {**base, "registro_portale": "LAV", "sub_procedimento": "1"}
+    precedente = {**base, "registro_portale": "", "tipo_registro": "LAVORO", "sub_procedimento": "1"}
+    civile = {**base, "registro_portale": "CC", "sub_procedimento": "1"}
+    secondo = {**lavoro, "sub_procedimento": "2"}
+    assert normalise_practice_duplicate_key(lavoro) == normalise_practice_duplicate_key(precedente)
+    assert len({normalise_practice_duplicate_key(voce) for voce in (lavoro, civile, secondo)}) == 3
+
+
+
 def test_percorso_documento_lettura_normalizza_separatori_windows(gf, fascicolo_base):
     fasc_dir = gf.documents_dir / fascicolo_base.id
     fasc_dir.mkdir(parents=True, exist_ok=True)
@@ -1061,6 +1073,8 @@ def test_sincronizza_deposito_portale_riusa_lotto_generico_e_compila_metadati(gf
         documenti_portale=[
             {
                 "id_documento": "DOC-001",
+                "registro_portale": "ESIM",
+                "sub_procedimento": "2",
                 "nome": "SentenzaDefinitiva_33581101.pdf",
                 "tipo": "SentenzaDefinitiva",
                 "data_deposito": "2026-01-08",
@@ -1092,6 +1106,8 @@ def test_sincronizza_deposito_portale_riusa_lotto_generico_e_compila_metadati(gf
     assert esito.id == lotto.id
     assert fascicolo.depositi_pct[0].id_deposito_esterno == "DEP-PORTALE-001"
     assert len(fascicolo.depositi_pct[0].documenti_portale) == 2
+    riga_sentenza = next(r for r in fascicolo.depositi_pct[0].documenti_portale if r["id_documento"] == "DOC-001")
+    assert (riga_sentenza["registro_portale"], riga_sentenza["sub_procedimento"]) == ("ESIM", "2")
 
     doc1_reload = next(item for item in fascicolo.documenti if item.id == doc1.id)
     doc2_reload = next(item for item in fascicolo.documenti if item.id == doc2.id)
@@ -1880,3 +1896,14 @@ def test_eliminazione_definitiva_non_esce_dall_archivio(gf, fascicolo_base, tmp_
         gf.elimina_documento_definitivamente(fascicolo_base.id, doc.id)
     assert fuori.read_bytes() == b"preservare"
     assert any(item.id == doc.id for item in gf.get(fascicolo_base.id).documenti_cestino)
+
+
+def test_stesso_cliente_e_rg_in_uffici_diversi_restano_due_fascicoli(gf):
+    dati = dict(tipo=TipoFascicolo.CIVILE, nome_cliente="Rossi Mario", numero_rg="345", anno_rg=2026)
+    roma = gf.nuovo(titolo="Pratica Roma", tribunale="Tribunale di Roma", **dati)
+    milano = gf.nuovo(titolo="Pratica Milano", tribunale="Tribunale di Milano", **dati)
+    variante = gf.nuovo(titolo="Stessa pratica di Milano", tribunale="Tribunale ordinario di Milano", **dati)
+
+    assert roma.id != milano.id
+    assert variante.id == milano.id
+    assert not duplicate_practice_groups([roma, milano])

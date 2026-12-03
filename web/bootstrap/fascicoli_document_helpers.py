@@ -458,7 +458,7 @@ def mobile_pdf_preview_response(
 ) -> Any | None:
     if request.args.get("viewer") != "mobile":
         return None
-    scarica_url = url_for("scarica_documento", id_fasc=id_fasc, id_doc=id_doc)
+    scarica_url = url_for("scarica_documento", id_fasc=id_fasc, id_doc=id_doc, impronta=request.args.get("impronta"))
     raw_page = str(request.args.get("page") or "").strip()
     if raw_page:
         try:
@@ -493,7 +493,8 @@ def mobile_pdf_preview_response(
         dimensions = dimensioni_pagine(preview_payload)
         total_pages = len(dimensions)
         page_urls = [
-            url_for("visualizza_documento", id_fasc=id_fasc, id_doc=id_doc, viewer="mobile", page=page)
+            url_for("visualizza_documento", id_fasc=id_fasc, id_doc=id_doc, viewer="mobile", page=page,
+                    impronta=request.args.get("impronta"))
             for page in range(1, total_pages + 1)
         ]
     except Exception as exc:
@@ -545,7 +546,7 @@ def mobile_rich_preview_response(
         mime_salvato=mime_salvato,
     )
     if rich_preview.unavailable_reason:
-        scarica_url = url_for("scarica_documento", id_fasc=id_fasc, id_doc=id_doc)
+        scarica_url = url_for("scarica_documento", id_fasc=id_fasc, id_doc=id_doc, impronta=request.args.get("impronta"))
         return (
             preview_unavailable_html(
                 rich_preview.download_name or preview_name,

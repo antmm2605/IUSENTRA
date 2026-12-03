@@ -622,17 +622,19 @@ def create_invite_from_payload(payload: dict[str, Any]) -> dict[str, Any]:
     return {"ok": True, "message": "Invito creato.", "invite": _public_row(created["invite"], include_private=True), "inviteUrl": invite_url, "dashboard": build_studio_dashboard_payload()}
 
 
-def revoke_invite(invite_id: str) -> dict[str, Any]:
+def revoke_invite(invite_id: str, *, stato_atteso: str | None = None) -> dict[str, Any]:
     if not _can("clienti.scrivi"):
         return {"ok": False, "code": "forbidden", "message": "Permesso clienti.scrivi richiesto."}
     repo = repository_for_current_request()
     tenant_id = _current_tenant_id()
-    row = repo.revoke_invite(tenant_id, invite_id, actor_id=_actor_id())
+    row = repo.revoke_invite(tenant_id, invite_id, actor_id=_actor_id(), stato_atteso=stato_atteso)
     _audit("client_portal.invite.revoke", "portale_cliente", invite_id, f"{_actor_label()} ha revocato un invito cliente.")
     return {"ok": True, "message": "Invito revocato.", "invite": _public_row(row, include_private=True), "dashboard": build_studio_dashboard_payload()}
 
 
-def update_settings_from_payload(payload: dict[str, Any]) -> dict[str, Any]:
+def update_settings_from_payload(
+    payload: dict[str, Any], *, attese: dict[str, Any] | None = None,
+) -> dict[str, Any]:
     if not _can("admin.configura"):
         return {"ok": False, "code": "forbidden", "message": "Permesso admin.configura richiesto."}
     allowed: dict[str, Any] = {}
@@ -643,7 +645,10 @@ def update_settings_from_payload(payload: dict[str, Any]) -> dict[str, Any]:
         if isinstance(payload.get(key), dict):
             allowed[key] = dict(payload[key])
     repo = repository_for_current_request()
-    settings = repo.update_settings(_current_tenant_id(), allowed, actor_id=_actor_id())
+    try:
+        settings = repo.update_settings(_current_tenant_id(), allowed, actor_id=_actor_id(), attese=attese)
+    except ClientPortalError as exc:
+        return {"ok": False, "code": "validation_error", "message": str(exc)}
     _audit("client_portal.settings.update", "portale_cliente", _current_tenant_id(), "Impostazioni Portale Cliente aggiornate.")
     return {"ok": True, "message": "Impostazioni aggiornate.", "settings": settings}
 
@@ -733,12 +738,17 @@ def studio_add_signature_request(payload: dict[str, Any]) -> dict[str, Any]:
     matter = repo.get_matter(tenant_id, matter_id)
     if not matter:
         return {"ok": False, "code": "validation_error", "message": "Pratica portale non trovata."}
+    document_id = _text(payload.get("documentId"))
+    if document_id:
+        documento = repo.get_document(tenant_id, document_id)
+        if not documento or documento["matter_id"] != matter_id or documento["client_id"] != matter["client_id"]:
+            return {"ok": False, "code": "validation_error", "message": "Il documento non appartiene alla pratica."}
     item = repo.add_signature_request(
         tenant_id,
         matter_id=matter_id,
         title=_text(payload.get("title")) or "Documento da firmare",
         description=_text(payload.get("description")),
-        document_id=_text(payload.get("documentId")),
+        document_id=document_id,
         due_at=_text(payload.get("dueAt")),
     )
     repo.add_notification(tenant_id, client_id=_text(matter.get("client_id")), matter_id=matter_id, title="Firma richiesta", body=_text(item.get("title")), kind="firma", href="/portale-cliente?tab=firme")
@@ -844,16 +854,24 @@ def _document_download_tuple(repo: ClientPortalRepository, row: dict[str, Any]) 
     return path, _text(row.get("filename"), "documento.pdf"), _text(row.get("content_type"), "application/octet-stream")
 
 
-def studio_document_download(document_id: str) -> tuple[Path, str, str] | dict[str, Any]:
+def studio_document_download(document_id: str, *, sha_atteso: str = "") -> tuple[Path, str, str] | dict[str, Any]:
     if not _can("clienti.leggi"):
         return {"ok": False, "code": "forbidden", "message": "Permesso clienti.leggi richiesto."}
     repo = repository_for_current_request()
     row = _document_row_for_download(repo, _current_tenant_id(), _text(document_id))
     if not row:
         return {"ok": False, "code": "not_found", "message": "Documento non trovato."}
+    if sha_atteso:
+        if not re.fullmatch(r"[a-f0-9]{64}", sha_atteso) or sha_atteso != _text(row.get("sha256")):
+            return {"ok": False, "code": "validation_error", "message": "Il documento del portale è cambiato."}
     try:
-        return _document_download_tuple(repo, row)
-    except ClientPortalError:
+        path, nome, mime = _document_download_tuple(repo, row)
+        if sha_atteso:
+            with path.open("rb") as file:
+                if hashlib.file_digest(file, "sha256").hexdigest() != sha_atteso:
+                    return {"ok": False, "code": "validation_error", "message": "L'impronta del file non corrisponde."}
+        return path, nome, mime
+    except (ClientPortalError, OSError):
         return {"ok": False, "code": "not_found", "message": "Documento non disponibile."}
 
 
@@ -902,7 +920,10 @@ def studio_create_evidence_pack(payload: dict[str, Any]) -> dict[str, Any]:
     if not _can("clienti.scrivi"):
         return {"ok": False, "code": "forbidden", "message": "Permesso clienti.scrivi richiesto."}
     repo = repository_for_current_request()
-    item = repo.create_evidence_pack(_current_tenant_id(), matter_id=_text(payload.get("matterId")), actor_id=_actor_id())
+    try:
+        item = repo.create_evidence_pack(_current_tenant_id(), matter_id=_text(payload.get("matterId")), actor_id=_actor_id())
+    except ClientPortalError as exc:
+        return {"ok": False, "code": "validation_error", "message": str(exc)}
     return {"ok": True, "message": "Pacchetto finale preparato.", "item": _public_row(item, include_private=True), "dashboard": build_studio_dashboard_payload()}
 
 
@@ -923,9 +944,20 @@ def export_conversation(matter_id: str, *, token: str = "") -> dict[str, Any]:
             return {"ok": False, "code": "forbidden", "message": "Permesso clienti.leggi richiesto."}
         repo = repository_for_current_request()
         tenant_id = _current_tenant_id()
-    snapshot = repo.matter_snapshot(tenant_id, matter_id)
-    messages = _public_rows(snapshot.get("messages", []), include_private=True)
-    return {"ok": True, "matter": _public_row(snapshot.get("matter", {}), include_private=True), "messages": messages, "generatedAt": _iso_to_rome_label(utc_now())}
+    matter = repo.get_matter(tenant_id, matter_id)
+    if not matter:
+        return {"ok": False, "code": "validation_error", "message": "Conversazione non disponibile."}
+    if not token:
+        from pct.condivisione import RuoloCondivisione
+
+        accessibile = _core_runtime_func("cliente_accessibile")
+        if not callable(accessibile) or not accessibile(_text(matter.get("client_id")), RuoloCondivisione.LETTURA):
+            return {"ok": False, "code": "forbidden", "message": "Conversazione non disponibile."}
+    messages = _public_rows(repo.messaggi_conversazione(tenant_id, matter_id), include_private=True)
+    return {
+        "ok": True, "matter": _public_row(matter, include_private=True),
+        "messages": messages, "generatedAt": _iso_to_rome_label(utc_now()),
+    }
 
 
 def _parse_datetime(value: str) -> datetime | None:
@@ -1626,6 +1658,7 @@ def client_update_appointment(appointment_id: str, payload: dict[str, Any]) -> d
             status=status,
             actor_id=_text(invite.get("client_id")),
             actor_type="cliente",
+            matter_id=_text(invite.get("matter_id")),
         )
         return {"ok": True, "message": "Appuntamento aggiornato.", "item": _public_row(item), "dashboard": client_dashboard_payload(token=token)}
     except ClientPortalError:

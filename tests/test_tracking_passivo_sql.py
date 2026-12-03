@@ -230,3 +230,14 @@ def test_conferma_autorizzata_per_operatore_conserva_autore_e_confermatore(propo
     entry = open_manager().get(result['voce_timesheet_id'])
     assert entry.id_utente == 'user'
     assert repo.get(row['id'])['definito_da'] == 'responsabile'
+
+
+def test_paginazione_bozze_filtra_fascicolo_prima_del_limite(proposal):
+    repo, _, row = proposal
+    repo.insert([
+        dict(row, id="case-2", chiave="case-2", inizio="2026-10-17T12:00:00"),
+        dict(row, id="altra", chiave="altra", fascicolo_id="altra-pratica", inizio="2026-10-17T13:00:00"),
+    ])
+    prima = repo.bozze(fascicolo_id="case", limit=1)
+    seconda = repo.bozze(fascicolo_id="case", limit=1, offset=1)
+    assert [voce["id"] for voce in prima + seconda] == ["case-2", "proposal"]

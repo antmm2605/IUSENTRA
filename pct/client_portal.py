@@ -75,6 +75,7 @@ CLIENT_PORTAL_WHERE_SQL = {
     "id = ?": '"id" = ?',
     "id = ? AND tenant_id = ?": '"id" = ? AND "tenant_id" = ?',
     "tenant_id = ? AND id = ?": '"tenant_id" = ? AND "id" = ?',
+    "tenant_id = ? AND id = ? AND matter_id = ?": '"tenant_id" = ? AND "id" = ? AND "matter_id" = ?',
     "tenant_id = ? AND client_id = ?": '"tenant_id" = ? AND "client_id" = ?',
     "matter_id = ?": '"matter_id" = ?',
     "client_id = ?": '"client_id" = ?',
@@ -301,8 +302,8 @@ class ClientPortalRepository:
         rows = self._fetchall("SELECT name FROM sqlite_master WHERE type='table' AND name LIKE 'client_portal_%'")
         return {str(row.get("name") or "") for row in rows}
 
-    def get_settings(self, tenant_id: str) -> dict[str, Any]:
-        row = self._fetchone("SELECT settings_json FROM client_portal_settings WHERE tenant_id = ?", (tenant_id,))
+    @staticmethod
+    def _settings_from_row(row: dict[str, Any]) -> dict[str, Any]:
         settings = dict(DEFAULT_CLIENT_PORTAL_SETTINGS)
         saved = json_loads(row.get("settings_json"), {})
         if isinstance(saved, dict):
@@ -313,25 +314,48 @@ class ClientPortalRepository:
                 settings[key] = nested
         return settings
 
-    def update_settings(self, tenant_id: str, settings: dict[str, Any], *, actor_id: str = "") -> dict[str, Any]:
+    def get_settings(self, tenant_id: str) -> dict[str, Any]:
+        row = self._fetchone("SELECT settings_json FROM client_portal_settings WHERE tenant_id = ?", (tenant_id,))
+        return self._settings_from_row(row)
+
+    def update_settings(
+        self, tenant_id: str, settings: dict[str, Any], *, actor_id: str = "", attese: dict[str, Any] | None = None,
+    ) -> dict[str, Any]:
         now = utc_now()
-        merged = self.get_settings(tenant_id)
-        merged.update(settings)
+        row = self._fetchone("SELECT settings_json FROM client_portal_settings WHERE tenant_id = ?", (tenant_id,))
+        correnti = self._settings_from_row(row)
+        if attese is not None and correnti != attese:
+            raise ClientPortalError("Le impostazioni del portale sono cambiate. Riapri la proposta.")
+        merged = {**correnti, **settings}
         for key in ("notifications", "videoCalls", "signatures"):
             if isinstance(settings.get(key), dict):
-                nested = dict(self.get_settings(tenant_id).get(key, {}))
-                nested.update(settings[key])
-                merged[key] = nested
-        row = self._fetchone("SELECT tenant_id FROM client_portal_settings WHERE tenant_id = ?", (tenant_id,))
-        values = {
-            "settings_json": json_dumps(merged),
-            "updated_at": now,
-            "updated_by": actor_id,
-        }
-        if row:
-            self._update("client_portal_settings", values, "tenant_id = ?", (tenant_id,))
+                merged[key] = {**correnti[key], **settings[key]}
+        values = {"settings_json": json_dumps(merged), "updated_at": now, "updated_by": actor_id}
+        if attese is None:
+            if row:
+                self._update("client_portal_settings", values, "tenant_id = ?", (tenant_id,))
+            else:
+                self._insert("client_portal_settings", {"tenant_id": tenant_id, **values})
         else:
-            self._insert("client_portal_settings", {"tenant_id": tenant_id, **values})
+            with self.connection() as conn:
+                if row:
+                    risultato = conn.execute(
+                        """
+                        UPDATE client_portal_settings SET settings_json = ?, updated_at = ?, updated_by = ?
+                        WHERE tenant_id = ? AND settings_json = ?
+                        """,
+                        (values["settings_json"], now, actor_id, tenant_id, row["settings_json"]),
+                    )
+                else:
+                    risultato = conn.execute(
+                        """
+                        INSERT INTO client_portal_settings (tenant_id, settings_json, updated_at, updated_by)
+                        VALUES (?, ?, ?, ?) ON CONFLICT(tenant_id) DO NOTHING
+                        """,
+                        (tenant_id, values["settings_json"], now, actor_id),
+                    )
+                if risultato.rowcount != 1:
+                    raise ClientPortalError("Le impostazioni del portale sono cambiate. Riapri la proposta.")
         self.record_audit(tenant_id, "studio", actor_id, "client_portal.settings.update", "settings", tenant_id, merged)
         return merged
 
@@ -418,6 +442,22 @@ class ClientPortalRepository:
             (tenant_id, matter_id),
         )
         return row or None
+
+    def documenti_della_pratica(self, tenant_id: str, matter_id: str, cliente_id: str) -> list[dict[str, Any]]:
+        return self._fetchall(
+            """
+            SELECT id, filename, content_type, size_bytes, sha256, status, request_id, uploaded_at, reviewed_at, review_note
+            FROM client_portal_documents WHERE tenant_id = ? AND matter_id = ? AND client_id = ?
+            ORDER BY uploaded_at DESC, id
+            """,
+            (tenant_id, matter_id, cliente_id),
+        )
+
+    def pratica_del_fascicolo(self, tenant_id: str, fascicolo_id: str) -> dict[str, Any] | None:
+        return self._fetchone(
+            "SELECT * FROM client_portal_matters WHERE tenant_id = ? AND fascicolo_id = ?",
+            (tenant_id, fascicolo_id),
+        ) or None
 
     def ensure_starter_records(self, tenant_id: str, matter_id: str, client_id: str) -> None:
         now = utc_now()
@@ -539,6 +579,23 @@ class ClientPortalRepository:
             return ""
         return decifra_token(str(metadata.get("token_cifrato") or ""))
 
+    def inviti_studio(self, tenant_id: str, *, cliente_id: str = "", invito_id: str = "") -> list[dict[str, Any]]:
+        """Elenca gli inviti senza includere i dati di accesso del cliente."""
+        base = """
+            SELECT i.id, i.client_id, i.matter_id, i.status, i.expires_at, i.accepted_at,
+                   i.revoked_at, i.created_at, m.fascicolo_id, m.title
+            FROM client_portal_invites i JOIN client_portal_matters m
+                ON m.id = i.matter_id AND m.tenant_id = i.tenant_id
+            WHERE i.tenant_id = ?
+        """
+        return self._fetchall(
+            base + (
+                " AND i.id = ? ORDER BY i.created_at DESC, i.id" if invito_id else
+                " AND i.client_id = ? ORDER BY i.created_at DESC, i.id"
+            ),
+            (tenant_id, invito_id or cliente_id),
+        )
+
     def find_invite_by_token(self, token: str) -> dict[str, Any] | None:
         digest = token_hash(token)
         if not digest:
@@ -555,12 +612,23 @@ class ClientPortalRepository:
         self.record_audit(row["tenant_id"], "cliente", row["client_id"], "client_portal.invite.accept", "invite", invite_id, {"ip": actor_ip})
         return self._fetchone("SELECT * FROM client_portal_invites WHERE id = ?", (invite_id,))
 
-    def revoke_invite(self, tenant_id: str, invite_id: str, *, actor_id: str = "") -> dict[str, Any]:
+    def revoke_invite(
+        self, tenant_id: str, invite_id: str, *, actor_id: str = "", stato_atteso: str | None = None,
+    ) -> dict[str, Any]:
         now = utc_now()
         row = self._fetchone("SELECT * FROM client_portal_invites WHERE tenant_id = ? AND id = ?", (tenant_id, invite_id))
         if not row:
             raise ClientPortalError("Invito non trovato.")
-        self._update("client_portal_invites", {"status": "revocato", "revoked_at": now}, "id = ?", (invite_id,))
+        if stato_atteso is None:
+            self._update("client_portal_invites", {"status": "revocato", "revoked_at": now}, "id = ?", (invite_id,))
+        else:
+            with self.connection() as conn:
+                modificato = conn.execute(
+                    "UPDATE client_portal_invites SET status = ?, revoked_at = ? WHERE tenant_id = ? AND id = ? AND status = ?",
+                    ("revocato", now, tenant_id, invite_id, stato_atteso),
+                )
+                if modificato.rowcount != 1:
+                    raise ClientPortalError("L’invito è cambiato. Riapri la proposta.")
         self.record_audit(tenant_id, "studio", actor_id, "client_portal.invite.revoke", "invite", invite_id, {})
         return self._fetchone("SELECT * FROM client_portal_invites WHERE id = ?", (invite_id,))
 
@@ -620,7 +688,8 @@ class ClientPortalRepository:
             (tenant_id, matter_id, request_id),
         )
 
-    def update_document_status(self, tenant_id: str, document_id: str, *, status: str, reviewed_at: str = "", review_note: str = "", actor_id: str = "", actor_type: str = "studio") -> dict[str, Any]:
+    def update_document_status(self, tenant_id: str, document_id: str, *, status: str, reviewed_at: str = "", review_note: str = "", actor_id: str = "", actor_type: str = "studio",
+                               atteso: tuple[str, str, str, str] | None = None) -> dict[str, Any]:
         new_status = str(status or "")
         if new_status not in CLIENT_PORTAL_DOCUMENT_STATUSES:
             raise ClientPortalError("Stato documento non valido.")
@@ -634,9 +703,36 @@ class ClientPortalRepository:
             values["reviewed_at"] = reviewed_at
         if review_note:
             values["review_note"] = str(review_note)[:1000]
-        self._update("client_portal_documents", values, "id = ? AND tenant_id = ?", (document_id, tenant_id))
+        if atteso is None:
+            self._update("client_portal_documents", values, "id = ? AND tenant_id = ?", (document_id, tenant_id))
+        else:
+            with self.connection() as conn:
+                modificato = conn.execute(
+                    """
+                    UPDATE client_portal_documents
+                    SET status = ?, reviewed_at = ?, review_note = ?
+                    WHERE id = ? AND tenant_id = ? AND status = ? AND reviewed_at = ? AND sha256 = ? AND review_note = ?
+                    """,
+                    (new_status, values.get("reviewed_at", row["reviewed_at"]),
+                     values.get("review_note", row["review_note"]), document_id, tenant_id, *atteso),
+                )
+                if modificato.rowcount != 1:
+                    raise ClientPortalError("Il documento è cambiato. Riapri la proposta.")
         self.record_audit(tenant_id, actor_type, actor_id, "client_portal.document.status", "document", document_id, {"status": new_status})
         return self.get_document(tenant_id, document_id) or {**row, **values}
+
+    def firme_della_pratica(self, tenant_id: str, matter_id: str) -> list[dict[str, Any]]:
+        return self._fetchall(
+            """
+            SELECT s.id, s.title, s.description, s.document_id, s.status, s.due_at,
+                   s.created_at, s.completed_at, d.filename
+            FROM client_portal_signature_requests s
+            LEFT JOIN client_portal_documents d
+              ON d.tenant_id = s.tenant_id AND d.matter_id = s.matter_id AND d.id = s.document_id
+            WHERE s.tenant_id = ? AND s.matter_id = ? ORDER BY s.created_at DESC, s.id
+            """,
+            (tenant_id, matter_id),
+        )
 
     def add_signature_request(self, tenant_id: str, *, matter_id: str, title: str, description: str = "", document_id: str = "", due_at: str = "") -> dict[str, Any]:
         record = {
@@ -672,6 +768,16 @@ class ClientPortalRepository:
         self._update_progress_from_activity(tenant_id, row["matter_id"])
         self.record_audit(tenant_id, "cliente", client_id, "client_portal.signature.complete", "signature", signature_id, {"matterId": row["matter_id"]})
         return self._fetchone("SELECT * FROM client_portal_signature_requests WHERE id = ?", (signature_id,))
+
+    def consensi_della_pratica(self, tenant_id: str, matter_id: str, cliente_id: str) -> list[dict[str, Any]]:
+        return self._fetchall(
+            """
+            SELECT id, consent_key, version, accepted, accepted_at, payload_json
+            FROM client_portal_consents WHERE tenant_id = ? AND matter_id = ? AND client_id = ?
+            ORDER BY consent_key ASC, version DESC, id
+            """,
+            (tenant_id, matter_id, cliente_id),
+        )
 
     def set_consent(self, tenant_id: str, *, client_id: str, matter_id: str, consent_key: str, version: str = "1", accepted: bool, payload: dict[str, Any] | None = None, actor_type: str = "cliente") -> dict[str, Any]:
         existing = self._fetchone(
@@ -722,6 +828,16 @@ class ClientPortalRepository:
         self.record_audit(tenant_id, sender_type, sender_id, "client_portal.message.create", "message", record["id"], {"matterId": matter_id})
         return record
 
+    def appuntamenti_della_pratica(self, tenant_id: str, matter_id: str) -> list[dict[str, Any]]:
+        return self._fetchall(
+            """
+            SELECT id, title, starts_at, ends_at, status, location, video_url
+            FROM client_portal_appointments
+            WHERE tenant_id = ? AND matter_id = ? ORDER BY starts_at ASC, id ASC
+            """,
+            (tenant_id, matter_id),
+        )
+
     def add_appointment(self, tenant_id: str, *, matter_id: str, title: str, starts_at: str, ends_at: str = "", location: str = "", video_url: str = "") -> dict[str, Any]:
         record = {
             "id": new_id("cpa"),
@@ -738,13 +854,19 @@ class ClientPortalRepository:
         }
         return self._insert("client_portal_appointments", record)
 
-    def update_appointment_status(self, tenant_id: str, appointment_id: str, *, status: str, actor_id: str = "", actor_type: str = "studio") -> dict[str, Any]:
-        row = self._fetchone("SELECT * FROM client_portal_appointments WHERE tenant_id = ? AND id = ?", (tenant_id, appointment_id))
+    def update_appointment_status(
+        self, tenant_id: str, appointment_id: str, *, status: str, actor_id: str = "", actor_type: str = "studio",
+        matter_id: str | None = None,
+    ) -> dict[str, Any]:
+        where = "tenant_id = ? AND id = ?" if matter_id is None else "tenant_id = ? AND id = ? AND matter_id = ?"
+        params = (tenant_id, appointment_id) if matter_id is None else (tenant_id, appointment_id, matter_id)
+        query = "SELECT * FROM client_portal_appointments WHERE " + _sql_where_clause(where)
+        row = self._fetchone(query, params)
         if not row:
             raise ClientPortalError("Appuntamento non trovato.")
-        self._update("client_portal_appointments", {"status": status, "updated_at": utc_now()}, "tenant_id = ? AND id = ?", (tenant_id, appointment_id))
+        self._update("client_portal_appointments", {"status": status, "updated_at": utc_now()}, where, params)
         self.record_audit(tenant_id, actor_type, actor_id, "client_portal.appointment.update", "appointment", appointment_id, {"status": status})
-        return self._fetchone("SELECT * FROM client_portal_appointments WHERE tenant_id = ? AND id = ?", (tenant_id, appointment_id))
+        return self._fetchone(query, params)
 
     def add_notification(self, tenant_id: str, *, client_id: str, matter_id: str, title: str, body: str = "", kind: str = "info", priority: str = "normale", href: str = "", payload: dict[str, Any] | None = None) -> dict[str, Any]:
         record = {
@@ -806,6 +928,25 @@ class ClientPortalRepository:
         self.record_audit(tenant_id, "cliente", client_id, "client_portal.profile.update", "profile", profile["id"], {"fields": sorted(values)})
         return profile
 
+    def questionari_della_pratica(self, tenant_id: str, matter_id: str) -> list[dict[str, Any]]:
+        return self._fetchall(
+            """
+            SELECT id, title, status, questions_json, responses_json, created_at, submitted_at
+            FROM client_portal_questionnaires
+            WHERE tenant_id = ? AND matter_id = ? ORDER BY created_at ASC, id
+            """,
+            (tenant_id, matter_id),
+        )
+
+    def sondaggi_della_pratica(self, tenant_id: str, matter_id: str) -> list[dict[str, Any]]:
+        return self._fetchall(
+            """
+            SELECT id, rating, comment, submitted_at FROM client_portal_surveys
+            WHERE tenant_id = ? AND matter_id = ? ORDER BY submitted_at DESC, id
+            """,
+            (tenant_id, matter_id),
+        )
+
     def submit_questionnaire(self, tenant_id: str, questionnaire_id: str, *, matter_id: str, responses: dict[str, Any], client_id: str) -> dict[str, Any]:
         row = self._fetchone(
             "SELECT * FROM client_portal_questionnaires WHERE tenant_id = ? AND id = ? AND matter_id = ?",
@@ -836,17 +977,32 @@ class ClientPortalRepository:
         self.record_audit(tenant_id, "cliente", client_id, "client_portal.survey.submit", "survey", record["id"], {"matterId": matter_id})
         return record
 
+    def riepiloghi_finali_della_pratica(self, tenant_id: str, matter_id: str) -> list[dict[str, Any]]:
+        return self._fetchall(
+            """
+            SELECT id, status, summary_json, created_at FROM client_portal_evidence_packs
+            WHERE tenant_id = ? AND matter_id = ? ORDER BY created_at DESC, id
+            """,
+            (tenant_id, matter_id),
+        )
+
     def create_evidence_pack(self, tenant_id: str, *, matter_id: str, actor_id: str = "") -> dict[str, Any]:
-        summary = self.matter_snapshot(tenant_id, matter_id)
-        minimized = {
-            "matter": summary.get("matter"),
-            "documents": len(summary.get("documents") or []),
-            "signatures": len(summary.get("signatures") or []),
-            "messages": len(summary.get("messages") or []),
-            "consents": len(summary.get("consents") or []),
-            "appointments": len(summary.get("appointments") or []),
-            "createdAt": utc_now(),
-        }
+        matter = self.get_matter(tenant_id, matter_id)
+        if not matter:
+            raise ClientPortalError("Pratica portale non trovata.")
+        conteggi = self._fetchone(
+            """
+            WITH pratica(tenant_id, matter_id) AS (VALUES (?, ?))
+            SELECT
+              (SELECT COUNT(*) FROM client_portal_documents JOIN pratica USING (tenant_id, matter_id)) AS documents,
+              (SELECT COUNT(*) FROM client_portal_signature_requests JOIN pratica USING (tenant_id, matter_id)) AS signatures,
+              (SELECT COUNT(*) FROM client_portal_messages JOIN pratica USING (tenant_id, matter_id)) AS messages,
+              (SELECT COUNT(*) FROM client_portal_consents JOIN pratica USING (tenant_id, matter_id)) AS consents,
+              (SELECT COUNT(*) FROM client_portal_appointments JOIN pratica USING (tenant_id, matter_id)) AS appointments
+            """,
+            (tenant_id, matter_id),
+        )
+        minimized = {"matter": matter, **conteggi, "createdAt": utc_now()}
         record = {
             "id": new_id("cpep"),
             "tenant_id": tenant_id,
@@ -885,6 +1041,22 @@ class ClientPortalRepository:
             f"SELECT * FROM {safe_table} WHERE {clause} ORDER BY {safe_order} LIMIT ?",
             (tenant_id, *tuple(params), int(limit)),
         )
+
+    def messaggi_conversazione(
+        self, tenant_id: str, matter_id: str, *, limite: int | None = None, offset: int = 0,
+    ) -> list[dict[str, Any]]:
+        query = """
+            SELECT * FROM client_portal_messages
+            WHERE tenant_id = ? AND matter_id = ? ORDER BY created_at ASC, id ASC
+        """
+        parametri: tuple[Any, ...] = (tenant_id, matter_id)
+        if limite is not None:
+            query += " LIMIT ? OFFSET ?"
+            parametri += (limite, offset)
+        return self._fetchall(query, parametri)
+
+    def numero_messaggi_conversazione(self, tenant_id: str, matter_id: str) -> int:
+        return self._count("client_portal_messages", tenant_id, "matter_id = ?", (matter_id,))
 
     def messages_after(self, tenant_id: str, *, matter_id: str, after: str = "", limit: int = 100) -> list[dict[str, Any]]:
         """I messaggi della pratica dal segnalibro in poi, dal piu' vecchio.

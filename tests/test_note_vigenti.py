@@ -232,3 +232,29 @@ def test_date_di_deposito_in_formato_italiano():
         "Corte di Cassazione, sez. 2, n. 40861/2026 (dep. 23/11/2026)"
     assert _estremi({"organo": "Corte costituzionale", "sezione": "", "numero": "46", "anno": "2024",
                      "data": "2024-03-22"}) == "Corte costituzionale, n. 46/2024 (dep. 22/03/2024)"
+
+
+def test_lex_distingue_il_testo_di_lettura_dalle_note_e_dallo_stampato(tmp_path, monkeypatch):
+    from lex.normativa import consultazione
+    from tests.test_revisione_2410_sicurezza import _app
+    from tests.test_topbar_operational_api import _login
+
+    fonte = ARTICOLI["cp:646"]
+    monkeypatch.setattr(consultazione, "dettaglio", lambda *_a, **_kw: {
+        "id": 646, "number": fonte["numero"], "urn": fonte["urn"], "text": fonte["testo"], "act_title": "Codice penale",
+    })
+    app = _app(tmp_path)
+    with app.test_client() as client:
+        _login(client)
+        nativo = client.get("/api/v1/ui/ricerca-legale/normativa/articoli/646").get_json()["item"]
+
+        def chat(domanda):
+            return client.post("/api/assistente/context", json={"question": domanda}).get_json()["lex_unified_chat"]["renderer_blocks"]
+
+        lettura, azioni = chat("Leggi l’articolo normativo ID 646")
+        assert lettura["text"] == nativo["text_lettura"]
+        comandi = {voce["label"]: voce["prompt"] for voce in azioni["items"] if "prompt" in voce}
+        assert chat(comandi["Mostra il testo stampato"])[0]["text"] == nativo["text_lettura_stampato"]
+        note_lex = chat(comandi["Mostra le note di aggiornamento"])[0]["text"]
+        assert all(voce["testo"] in note_lex for voce in nativo["note_elenco"])
+        assert "Nota 294" in note_lex

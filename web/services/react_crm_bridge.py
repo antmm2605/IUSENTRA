@@ -120,6 +120,7 @@ def _aml_payload(lead: Any, get_antiriciclaggio: Callable[[], Any] | None) -> di
     status = _text(getattr(verifica, "stato", ""), "BOZZA")
     base.update({
         "id": _text(getattr(verifica, "id", "")),
+        "revision": _text(getattr(verifica, "revisione", "")),
         "status": status,
         "label": {
             "BOZZA": "Scheda da completare",
@@ -164,6 +165,8 @@ def _lead_payload(
     *,
     operatore: str,
 ) -> dict[str, Any]:
+    from pct.crm_intake import revisione_conflitto
+
     esito = dict(getattr(lead, "conflitto_esito", {}) or {})
     livello = _text(esito.get("livello"))
     verificato = bool(getattr(lead, "conflitto_verificato", False))
@@ -195,6 +198,7 @@ def _lead_payload(
         "creatoIl": _text(getattr(lead, "creato_il", ""))[:10],
         "conflitto": {
             "verificato": verificato,
+            "revision": revisione_conflitto(lead, clearance),
             "livello": livello,
             "label": _CONFLITTO_LABEL.get(livello, "Verifica da eseguire") if verificato else "Verifica da eseguire",
             "tone": _CONFLITTO_TONE.get(livello, "neutral") if verificato else "neutral",

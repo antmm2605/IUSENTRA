@@ -957,7 +957,7 @@ def test_pec_imap(cfg: ConfigPEC) -> Dict[str, Any]:
         username = cfg.username or cfg.indirizzo
         ctx = _crea_contesto_tls_sicuro()
         with imaplib.IMAP4_SSL(cfg.imap_host, cfg.imap_port,
-                                ssl_context=ctx) as m:
+                                ssl_context=ctx, timeout=15) as m:
             m.login(username, cfg.password)
         return {"ok": True, "messaggio": "Connessione IMAP PEC riuscita."}
     except Exception as e:
@@ -1017,9 +1017,9 @@ def test_smtp_imap(cfg: ConfigSMTP) -> Dict[str, Any]:
     try:
         ctx = _crea_contesto_tls_sicuro()
         if cfg.imap_use_ssl:
-            mail = imaplib.IMAP4_SSL(cfg.imap_host, cfg.imap_port, ssl_context=ctx)
+            mail = imaplib.IMAP4_SSL(cfg.imap_host, cfg.imap_port, ssl_context=ctx, timeout=15)
         else:
-            mail = imaplib.IMAP4(cfg.imap_host, cfg.imap_port)
+            mail = imaplib.IMAP4(cfg.imap_host, cfg.imap_port, timeout=15)
             if hasattr(mail, "starttls"):
                 mail.starttls(ssl_context=ctx)
         mail.login(cfg.username, cfg.password)

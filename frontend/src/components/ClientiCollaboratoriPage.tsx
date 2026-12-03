@@ -1,5 +1,5 @@
 import { useBusyActivity } from '../ui/useBusyActivity'
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   ArrowLeft,
   CalendarDays,
@@ -23,6 +23,7 @@ import {
 import './ClientiCollaboratoriPage.css'
 import './ClientiCollaboratoriControls.css'
 import { CampoData } from '../ui/CampoData'
+import { leggiPropostaCollaboratore } from '../lexCollaboratoreDraft'
 
 function clientIdFromLocation(): string {
   const parts = window.location.pathname.split('/').filter(Boolean)
@@ -90,6 +91,19 @@ export function ClientiCollaboratoriPage() {
   useEffect(() => {
     void load()
   }, [load])
+
+  const propostaApplicata = useRef('')
+  useEffect(() => {
+    if (!data || propostaApplicata.current === clientId) return
+    propostaApplicata.current = clientId
+    const proposta = leggiPropostaCollaboratore(clientId, data)
+    if (proposta?.tipo === 'revoca') setRevokeTarget(proposta.utente)
+    if (proposta?.tipo === 'condivisione') {
+      setSelectedUser(proposta.utente)
+      setSelectedRole(proposta.ruolo)
+      setDeadline(proposta.scadenza)
+    }
+  }, [clientId, data])
 
   const selectedRoleDescription = useMemo(
     () => data?.roleOptions.find((role) => role.value === selectedRole)?.description || '',

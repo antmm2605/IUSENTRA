@@ -10109,6 +10109,7 @@ class PecAuditRepository:
         message_id: str,
         *,
         actor: str = "pec-notification-receipt",
+        expected_presidio_id: str | None = None,
     ) -> dict[str, Any]:
         try:
             with self.connect() as conn:
@@ -10144,7 +10145,7 @@ class PecAuditRepository:
                         "event_type": profile.get("event_type") or "",
                     },
                 )
-                reconciliation = reconciler.process(envelope, actor=actor)
+                reconciliation = reconciler.process(envelope, actor=actor, expected_presidio_id=expected_presidio_id)
                 if not reconciliation.get("matched"):
                     return {"ok": True, "matched": False, "reconciliation": reconciliation, "profile": profile}
                 presidio = repo.get_presidio(str(reconciliation.get("presidioId") or ""))
@@ -14484,7 +14485,10 @@ class PecAuditRepository:
             "candidates": candidates,
         }
 
-    def save_to_fascicolo(self, message_id: str, *, fascicolo_id: str = "", actor: str = "pec-api") -> dict[str, Any]:
+    def save_to_fascicolo(
+        self, message_id: str, *, fascicolo_id: str = "", actor: str = "pec-api",
+        expected_mime_sha256: str | None = None,
+    ) -> dict[str, Any]:
         detail = self.get_message_detail(message_id)
         target_id = fascicolo_id or str((detail.get("message") or {}).get("linked_fascicolo_id") or "")
         if not target_id:
@@ -14492,6 +14496,8 @@ class PecAuditRepository:
         if not self.fascicoli_db_path:
             return {"ok": False, "message": "Archivio fascicoli non configurato per questa azione."}
         raw, row = self.original_mime(message_id)
+        if expected_mime_sha256 is not None and hashlib.sha256(raw).hexdigest() != expected_mime_sha256:
+            return {"ok": False, "message": "Il MIME originale è cambiato dopo la proposta."}
         try:
             from pct.fascicoli import GestioneFascicoli, TipoDocumento
 

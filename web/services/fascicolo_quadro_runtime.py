@@ -247,8 +247,7 @@ def riga_notifiche_da_lettura(sintesi: dict[str, Any] | None, lettura: dict[str,
     return riga_notifiche(stati_obblighi_da_lettura(obblighi, lettura or {}), oggi=oggi)
 
 
-def riga_termini_da_lettura(agenda: list[dict[str, str]] | None, lettura: dict[str, Any] | None, oggi: date) -> dict[str, str]:
-    from pct.fascicolo_quadro import riga_termini
+def dettaglio_termini_da_lettura(agenda, lettura, oggi: date):
     from web.services.riscontri_processuali_runtime import proietta_riscontri
 
     from pct.fascicolo_lettura.termini_certi import bozze_certe, bozze_della_controparte
@@ -288,7 +287,14 @@ def riga_termini_da_lettura(agenda: list[dict[str, str]] | None, lettura: dict[s
         if (voce.get("data"), codice) not in chiavi:
             chiavi.add((voce.get("data"), codice))
             unici.append(voce)
-    termini = unici
+    return unici, bozze_future, riscontri, conclusioni
+
+
+def riga_termini_da_lettura(agenda: list[dict[str, str]] | None, lettura: dict[str, Any] | None, oggi: date) -> dict[str, str]:
+    from pct.fascicolo_quadro import riga_termini
+
+    termini, bozze_future, riscontri, conclusioni = dettaglio_termini_da_lettura(agenda, lettura, oggi)
+    lettura_precedente = bool((lettura or {}).get("aggiornamento_pendente"))
     riga_termine = riga_termini(termini, oggi=oggi)
     if agenda is not None and riga_termine["livello"] == "ok" and riscontri.get("stato") != "pronto":
         riga_termine["testo"] = "Nessuna scadenza o udienza futura registrata in agenda. I termini dagli atti sono da verificare."

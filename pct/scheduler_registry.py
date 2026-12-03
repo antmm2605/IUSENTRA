@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -33,7 +34,7 @@ EXCLUSIVE_MANUAL_MAINTENANCE_JOB_IDS = frozenset(
         "operational_backup_nightly",
     }
 )
-BACKUP_JOB_IDS = ("backup_giornaliero", "operational_backup_nightly")
+BACKUP_JOB_IDS = ("backup_giornaliero", "operational_backup_nightly", "backup_pianificato_studi")
 
 
 def _utcnow() -> datetime:
@@ -451,7 +452,6 @@ def default_scheduler_templates(config: dict[str, Any] | None = None) -> tuple[S
     cfg = config or {}
     backups_enabled = not backup_operations_disabled(cfg)
     backup_h, backup_m = _hhmm(cfg.get("BACKUP_ORA") or os.getenv("PCT_BACKUP_ORA"), "02:00")
-    wa_h, wa_m = _hhmm(cfg.get("WA_REMINDER_ORA") or os.getenv("PCT_WA_REMINDER_ORA"), "18:00")
     uffici_h, uffici_m = _hhmm(cfg.get("UFFICI_SYNC_ORA") or os.getenv("PCT_UFFICI_SYNC_ORA"), "03:30")
     pst_cert_h, pst_cert_m = _hhmm(
         cfg.get("PST_CERTIFICATI_CIFRATURA_SYNC_ORA")
@@ -478,7 +478,7 @@ def default_scheduler_templates(config: dict[str, Any] | None = None) -> tuple[S
             built_in=True,
         ),
         SchedulerTemplate("aggiorna_scadute", "Scadenze scadute", "Agenda e scadenze", "Ricalcola le priorità e conta le scadenze passate ancora aperte (lo stato resta all'avvocato).", "cron", "0", "5", built_in=True),
-        SchedulerTemplate("wa_reminder", "Promemoria WhatsApp", "Comunicazioni", "Invia promemoria appuntamenti del giorno successivo.", "cron", wa_h, wa_m, built_in=True),
+        SchedulerTemplate("wa_reminder", "Promemoria WhatsApp", "Comunicazioni", "Controlla gli orari dei singoli studi e invia i promemoria del giorno successivo.", "cron", "", "*", built_in=True),
         SchedulerTemplate("aggiorna_parcelle_scadute", "Parcelle scadute", "Economia", "Aggiorna stati delle parcelle scadute.", "cron", "1", "0", built_in=True),
         SchedulerTemplate("sync_uffici", "Uffici giudiziari", "Fonti e tabelle", "Sincronizza uffici giudiziari da fonti ufficiali.", "cron", uffici_h, uffici_m, built_in=True),
         SchedulerTemplate("pst_certificati_cifratura_weekly", "Certificati PST cifratura", "Depositi telematici", "Controlla e aggiorna ogni settimana i certificati .cer degli uffici giudiziari per Atto.enc.", "cron", pst_cert_h, pst_cert_m, 0, pst_cert_day, built_in=True),
@@ -717,6 +717,12 @@ def default_scheduler_templates(config: dict[str, Any] | None = None) -> tuple[S
         SchedulerTemplate("time_tracking_passivo", "Time tracking passivo", "Studio", "Propone voci timesheet in bozza dalle attivita' registrate in audit (conferma dell'avvocato).", "cron", "20", "30", built_in=True),
         SchedulerTemplate("scheduler_registry_reload", "Console pianificazioni", "Manutenzione", "Applica modifiche pianificazioni e richieste manuali.", "cron", "", "*/1", built_in=True, editable=False),
     )
+    if cfg.get("MULTI_TENANT"):
+        builtins += (SchedulerTemplate(
+            "backup_pianificato_studi", "Backup automatici degli studi", "Manutenzione",
+            "Legge le preferenze di ogni studio e registra le esecuzioni effettive.",
+            "cron", "", "*", enabled=backups_enabled, built_in=True, editable=False,
+        ),)
     return builtins
 
 
@@ -929,6 +935,11 @@ class SchedulerRegistryRepository:
                         """,
                         (now, job_id),
                     )
+            conn.execute(
+                """UPDATE scheduled_jobs SET hour='', minute='*', last_applied_signature=''
+                   WHERE job_id='wa_reminder' AND built_in=1 AND updated_by='system' AND trigger_kind='cron'
+                     AND (hour<>'' OR minute<>'*')"""
+            )
             for job_id in self._DEFAULT_ON_PROMOTIONS:
                 conn.execute(
                     """
@@ -1047,24 +1058,30 @@ class SchedulerRegistryRepository:
             row = conn.execute("SELECT * FROM scheduled_jobs WHERE job_id=?", (job_id,)).fetchone()
         return self._normalize_job(dict(row)) if row else None
 
-    def save_job(self, job_id: str, updates: dict[str, Any], *, updated_by: str = "") -> dict[str, Any]:
-        current = self.get_job(job_id)
-        if not current:
-            raise ValueError("Pianificazione non trovata.")
-        if not current.get("editable"):
-            raise ValueError("Questa pianificazione e' protetta.")
-        trigger_kind = str(updates.get("trigger_kind") or current["trigger_kind"]).strip().lower()
-        if trigger_kind not in {"cron", "interval", "manual"}:
-            raise ValueError("Tipo pianificazione non valido.")
-        hour = _safe_hour(updates.get("hour"), str(current.get("hour") or ""))
-        minute = _safe_minute(updates.get("minute"), str(current.get("minute") or "0"))
-        interval_minutes = max(0, _coerce_int(updates.get("interval_minutes"), int(current.get("interval_minutes") or 0)))
-        if trigger_kind == "interval" and interval_minutes < 1:
-            interval_minutes = 60
-        enabled = 1 if _coerce_bool(updates.get("enabled"), bool(current.get("enabled"))) else 0
-        name = " ".join(str(updates.get("name") or current["name"]).split()).strip() or current["name"]
-        description = " ".join(str(updates.get("description") or current["description"]).split()).strip()
+    def save_job(
+        self, job_id: str, updates: dict[str, Any], *, updated_by: str = "", revisione_attesa: str | None = None,
+    ) -> dict[str, Any]:
         with self.connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            row = conn.execute("SELECT * FROM scheduled_jobs WHERE job_id = ?", (job_id,)).fetchone()
+            current = self._normalize_job(dict(row)) if row else None
+            if not current:
+                raise ValueError("Pianificazione non trovata.")
+            if revisione_attesa is not None and revisione_pianificazione(current) != revisione_attesa:
+                raise ValueError("La pianificazione è cambiata. Riapri la proposta.")
+            if not current.get("editable"):
+                raise ValueError("Questa pianificazione e' protetta.")
+            trigger_kind = str(updates.get("trigger_kind") or current["trigger_kind"]).strip().lower()
+            if trigger_kind not in {"cron", "interval", "manual"}:
+                raise ValueError("Tipo pianificazione non valido.")
+            hour = _safe_hour(updates.get("hour"), str(current.get("hour") or ""))
+            minute = _safe_minute(updates.get("minute"), str(current.get("minute") or "0"))
+            interval_minutes = max(0, _coerce_int(updates.get("interval_minutes"), int(current.get("interval_minutes") or 0)))
+            if trigger_kind == "interval" and interval_minutes < 1:
+                interval_minutes = 60
+            enabled = 1 if _coerce_bool(updates.get("enabled"), bool(current.get("enabled"))) else 0
+            name = " ".join(str(updates.get("name") or current["name"]).split()).strip() or current["name"]
+            description = " ".join(str(updates.get("description") or current["description"]).split()).strip()
             conn.execute(
                 """
                 UPDATE scheduled_jobs
@@ -1087,10 +1104,8 @@ class SchedulerRegistryRepository:
                     job_id,
                 ),
             )
-        updated = self.get_job(job_id)
-        if updated is None:  # pragma: no cover
-            raise ValueError("Pianificazione non trovata dopo il salvataggio.")
-        return updated
+            updated = conn.execute("SELECT * FROM scheduled_jobs WHERE job_id = ?", (job_id,)).fetchone()
+        return self._normalize_job(dict(updated))
 
     def create_job_from_template(
         self,
@@ -1166,15 +1181,20 @@ class SchedulerRegistryRepository:
         *,
         requested_by: str = "",
         dedupe_open: bool = False,
+        revisione_attesa: str | None = None,
     ) -> dict[str, Any]:
-        job = self.get_job(job_id)
-        if not job:
-            raise ValueError("Pianificazione non trovata.")
-        run_id = uuid4().hex
-        now = _iso()
-        if not job.get("enabled"):
-            message = "Pianificazione disattivata: esecuzione non avviata."
-            with self.connect() as conn:
+        with self.connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            row = conn.execute("SELECT * FROM scheduled_jobs WHERE job_id = ?", (job_id,)).fetchone()
+            job = self._normalize_job(dict(row)) if row else None
+            if not job:
+                raise ValueError("Pianificazione non trovata.")
+            if revisione_attesa is not None and revisione_pianificazione(job) != revisione_attesa:
+                raise ValueError("La pianificazione è cambiata. Riapri la proposta.")
+            run_id = uuid4().hex
+            now = _iso()
+            if not job.get("enabled"):
+                message = "Pianificazione disattivata: esecuzione non avviata."
                 conn.execute(
                     """
                     INSERT INTO scheduled_job_runs (
@@ -1204,9 +1224,8 @@ class SchedulerRegistryRepository:
                         now,
                     ),
                 )
-            return {"run_id": run_id, "job_id": job_id, "status": "completed", "message": message}
-        if dedupe_open:
-            with self.connect() as conn:
+                return {"run_id": run_id, "job_id": job_id, "status": "completed", "message": message}
+            if dedupe_open:
                 open_row = conn.execute(
                     """
                     SELECT run_id, status
@@ -1219,15 +1238,14 @@ class SchedulerRegistryRepository:
                     """,
                     (job_id,),
                 ).fetchone()
-            if open_row:
-                return {
-                    "run_id": str(open_row["run_id"] or ""),
-                    "job_id": job_id,
-                    "status": str(open_row["status"] or "requested"),
-                    "replayed": True,
-                }
-        if job_id == "operational_backup_nightly":
-            with self.connect() as conn:
+                if open_row:
+                    return {
+                        "run_id": str(open_row["run_id"] or ""),
+                        "job_id": job_id,
+                        "status": str(open_row["status"] or "requested"),
+                        "replayed": True,
+                    }
+            if job_id == "operational_backup_nightly":
                 open_row = conn.execute(
                     """
                     SELECT job_id, status
@@ -1284,8 +1302,7 @@ class SchedulerRegistryRepository:
                         ),
                     )
                     return {"run_id": run_id, "job_id": job_id, "status": "completed", "message": message}
-        if job_id in EXCLUSIVE_MANUAL_MAINTENANCE_JOB_IDS:
-            with self.connect() as conn:
+            if job_id in EXCLUSIVE_MANUAL_MAINTENANCE_JOB_IDS:
                 open_row = conn.execute(
                     """
                     SELECT job_id, status
@@ -1342,10 +1359,9 @@ class SchedulerRegistryRepository:
                         ),
                     )
                     return {"run_id": run_id, "job_id": job_id, "status": "cancelled", "message": message}
-        if job_id in EXCLUSIVE_MANUAL_MAINTENANCE_JOB_IDS:
-            placeholders = ",".join("?" for _ in EXCLUSIVE_MANUAL_MAINTENANCE_JOB_IDS)
-            params = tuple(sorted(EXCLUSIVE_MANUAL_MAINTENANCE_JOB_IDS))
-            with self.connect() as conn:
+            if job_id in EXCLUSIVE_MANUAL_MAINTENANCE_JOB_IDS:
+                placeholders = ",".join("?" for _ in EXCLUSIVE_MANUAL_MAINTENANCE_JOB_IDS)
+                params = tuple(sorted(EXCLUSIVE_MANUAL_MAINTENANCE_JOB_IDS))
                 open_row = conn.execute(
                     f"""
                     SELECT job_id, status
@@ -1401,7 +1417,6 @@ class SchedulerRegistryRepository:
                         ),
                     )
                     return {"run_id": run_id, "job_id": job_id, "status": "cancelled", "message": message}
-        with self.connect() as conn:
             conn.execute(
                 """
                 INSERT INTO scheduled_job_runs (
@@ -1420,7 +1435,7 @@ class SchedulerRegistryRepository:
                     "Esecuzione manuale richiesta dalla console.",
                 ),
             )
-        return {"run_id": run_id, "job_id": job_id, "status": "requested"}
+            return {"run_id": run_id, "job_id": job_id, "status": "requested"}
 
     def list_requested_runs(self, limit: int = 20) -> list[dict[str, Any]]:
         with self.connect() as conn:
@@ -1768,17 +1783,29 @@ class SchedulerRegistryRepository:
                 ),
             )
 
-    def list_recent_runs(self, limit: int = 50) -> list[dict[str, Any]]:
+    def leggi_esecuzione(self, run_id: str) -> dict[str, Any] | None:
+        with self.connect() as conn:
+            row = conn.execute(
+                """SELECT runs.*, jobs.name AS job_name
+                   FROM scheduled_job_runs AS runs
+                   LEFT JOIN scheduled_jobs AS jobs ON jobs.job_id = runs.job_id
+                   WHERE runs.run_id = ? ORDER BY runs.id DESC LIMIT 1""",
+                (run_id,),
+            ).fetchone()
+        return self._normalize_run(dict(row)) if row else None
+
+    def list_recent_runs(self, limit: int = 50, *, job_id: str = "", offset: int = 0, status: str = "") -> list[dict[str, Any]]:
         with self.connect() as conn:
             rows = conn.execute(
                 """
                 SELECT runs.*, jobs.name AS job_name, jobs.family AS job_family
                 FROM scheduled_job_runs AS runs
                 LEFT JOIN scheduled_jobs AS jobs ON jobs.job_id = runs.job_id
+                WHERE (? = '' OR runs.job_id = ?) AND (? = '' OR runs.status = ?)
                 ORDER BY runs.id DESC
-                LIMIT ?
+                LIMIT ? OFFSET ?
                 """,
-                (max(1, int(limit or 50)),),
+                (job_id, job_id, status, status, max(1, int(limit or 50)), max(0, int(offset))),
             ).fetchall()
         return [self._normalize_run(dict(row)) for row in rows]
 
@@ -1892,6 +1919,12 @@ def job_signature(job: dict[str, Any]) -> str:
             "template_key": job.get("template_key"),
         }
     )
+
+
+def revisione_pianificazione(job: dict[str, Any]) -> str:
+    snapshot = [job_signature(job), job.get("name"), job.get("description"),
+                job.get("args"), job.get("editable"), job.get("updated_at"), job.get("updated_by")]
+    return hashlib.sha256(_json_dumps(snapshot).encode()).hexdigest()
 
 
 def _run_was_skipped_disabled(result: Any) -> bool:
@@ -2309,7 +2342,7 @@ def apply_scheduler_registry(scheduler, app, repository: SchedulerRegistryReposi
         if job.get("built_in"):
             if not existing:
                 continue
-            if not job.get("enabled"):
+            if not job.get("enabled") or trigger is None:
                 try:
                     scheduler.pause_job(job_id)
                 except Exception:

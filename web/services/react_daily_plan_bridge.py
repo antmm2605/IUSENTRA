@@ -24,6 +24,8 @@ from web.services.daily_plan_runtime import (
     service_for_current_request,
 )
 
+DAILY_PLAN_READ_PERMISSIONS = ("agenda.leggi", "scadenziario.leggi")
+
 # azione UI → nuovo stato dell'attività (transizioni dirette, senza scritture
 # nei dati di dominio)
 STATUS_ACTIONS = {
@@ -243,6 +245,7 @@ def apply_daily_plan_status_action(
     params: dict[str, Any],
     actor: str,
     idempotency_key: str = "",
+    revisione_attesa: list[str] | None = None,
 ) -> dict[str, Any]:
     """Transizione diretta di stato (accetta/completa/delega/rinvia/rifiuta).
 
@@ -269,6 +272,8 @@ def apply_daily_plan_status_action(
             raise ValueError("indicare l'utente a cui delegare")
         kwargs["assigned_user_id"] = delegato
 
+    if revisione_attesa is not None:
+        kwargs["revisione_attesa"] = revisione_attesa
     item = repo.update_item_status(item_id, new_status, actor=actor, **kwargs)
     result = {"ok": True, "attivita": item_summary_payload(item)}
     repo.record_action(

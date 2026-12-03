@@ -134,6 +134,19 @@ def test_outbox_transaction_owns_cash_invoice_and_delivery_together(invoice_rece
     assert (observed[0] if observed else None) == ('PROCESSED' if commit else None)
 
 
+def test_sdi_workflow_preserves_verified_receipt_balance(invoice_receipts):
+    repo, cash, manager, invoice_id = invoice_receipts
+    _receive(repo, manager, invoice_id, 40000)
+    manager = GestioneFatturazione(manager.db_path, studio_db=manager._studio_db)
+    invoice = manager.get(invoice_id)
+    workflow = {"sdi_manual_outcome": {"identifier": "54321", "status": "SCARTATA"}}
+    manager.aggiorna(invoice_id, expected_revision=parcella_revision(invoice), sdi_stato="SCARTATA",
+                    dati_personalizzati={**invoice.dati_personalizzati, "fatturapa_workflow": workflow})
+    saldo = repo.summary(invoice_id)
+    assert (saldo["status"], saldo["paid_cents"], saldo["residual_cents"]) == ("PARTIAL", 40000, 60000)
+    assert len(cash.load()) == 1
+
+
 def test_changed_financial_source_stays_explicit_without_new_cash(invoice_receipts):
     repo, cash, manager, invoice_id = invoice_receipts
     _receive(repo, manager, invoice_id, 40000)
@@ -535,3 +548,23 @@ def test_bank_filter_uses_active_native_bank_receipts_not_planned_method(invoice
         reason='Storno controllato del bonifico', command_key=str(uuid4()),
         expected_revision=parcella_revision(_invoice(manager, invoice_id)))
     assert not record()['bankTransferReceived']
+
+
+def test_lex_parcella_mostra_solo_incasso_e_residuo_riscontrati(invoice_receipts, monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask, g
+    from lex.http_parcella import parcella_http_payload
+
+    repo, _, manager, invoice_id = invoice_receipts
+    _receive(repo, manager, invoice_id, 10000)
+    attuale = GestioneFatturazione(manager.db_path, studio_db=manager._studio_db)
+    monkeypatch.setattr("web.helpers.get_fatturazione", lambda: attuale)
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: {"cliente-1": SimpleNamespace(nome_completo="Cliente collaudo")})
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
+        risposta = parcella_http_payload(f"Leggi la parcella id {invoice_id}")
+    blocco = risposta["lex_unified_chat"]["renderer_blocks"][0]
+    campi = {riga["label"]: riga["value"] for riga in blocco["fields"]}
+    assert "100,00" in campi["Incassi registrati"]
+    assert "900,00" in campi["Residuo"]

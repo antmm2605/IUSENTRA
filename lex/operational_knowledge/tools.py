@@ -897,16 +897,31 @@ class OperationalKnowledgeTools(ArchiviToolsMixin):
         try:
             from pct.template_atti_lex_service import normalize_text, search_template_models
 
-            matches = search_template_models(query, limit=limit)
-            exact = [match for match in matches if normalize_text(match.name) == normalize_text(query)]
+            codice = query.strip().upper()
+            ricerca_per_codice = bool(re.fullmatch(r"[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)*_\d+", codice))
+            matches = search_template_models(query, limit=limit, model_code=codice if ricerca_per_codice else "")
+            if ricerca_per_codice:
+                matches = [match for match in matches if match.model_code == codice]
+            else:
+                exact = [match for match in matches if normalize_text(match.name) == normalize_text(query)]
+                matches = exact or matches
             rows = [
-                {"id": match.model_code, "title": f"{match.name} ({match.model_code})", "area": match.area}
-                for match in (exact or matches)
+                {
+                    "id": match.model_code,
+                    "title": f"{match.name} ({match.model_code})",
+                    "area": match.area,
+                    "action_url": match.metadata.get("catalog_url", ""),
+                }
+                for match in matches
                 if match.found and match.score >= 0.35
             ]
         except Exception as exc:
             return self._unavailable("template_atti", f"Catalogo dei modelli non interrogabile: {exc}")
-        return self._rows_result("template_atti", context, rows, serialize_generic, "template_atto", decision)
+        result = self._rows_result("template_atti", context, rows, serialize_generic, "template_atto", decision)
+        if not rows:
+            result.ok = True
+            result.coverage_gaps.clear()
+        return result
 
     def search_template_atti_sources(self, query: str, context: OperationalQueryContext, *, limit: int = 12) -> OperationalToolResult:
         decision = self._decision("template_atti_fonti_ufficiali", context)

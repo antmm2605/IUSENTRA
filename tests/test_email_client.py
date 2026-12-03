@@ -3885,3 +3885,54 @@ def test_pulizia_dei_circuiti_imap_comprende_quelli_delle_caselle():
     clear_runtime_circuit_breakers("pec_imap")
     assert not [k for k in runtime_circuit_breaker_snapshots() if k.startswith("pec_imap:")]
     assert get_imap_circuit_breaker(account=account).snapshot()["open"] is False
+
+
+def test_lex_ricerca_pec_per_testo_cartella_allegati_e_periodo(tmp_path):
+    import json
+    from web.app import create_app
+
+    cfg = _cfg_web(tmp_path)
+    pec = sql_mailbox(cfg["EMAIL_CASELLA_DB"])
+    allegati = [{"nome": "atto.pdf", "size": 20, "mime": "application/pdf"}]
+    for ident, titolo, cartella, data, files in (
+        ("OK", "Atto corrispondente", CartellaEmail.INBOX, "2026-12-03T09:00:00", allegati),
+        ("FUORI", "Atto fuori periodo", CartellaEmail.INBOX, "2026-11-03T09:00:00", allegati),
+        ("INVIATI", "Atto in altra cartella", CartellaEmail.INVIATI, "2026-12-03T09:00:00", allegati),
+        ("NESSUNO", "Atto senza allegati", CartellaEmail.INBOX, "2026-12-03T09:00:00", []),
+    ):
+        pec.aggiungi(EmailRicevuta(
+            id=ident, oggetto=titolo, cartella=cartella, data=data,
+            allegati=files, corpo_testo="Documento depositato", stato=StatoEmail.NON_LETTA,
+        ))
+
+    pec.aggiungi(EmailRicevuta(
+        id="LETTA", oggetto="Atto già letto", cartella=CartellaEmail.INBOX, data="2026-12-03T10:00:00",
+        allegati=allegati, corpo_testo="Documento depositato", stato=StatoEmail.LETTA,
+    ))
+    app = create_app(cfg)
+    with app.test_client() as client:
+        _autentica_admin_session(app, client, cfg)
+        risposta = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": (
+            'Cerca PEC per testo “Documento depositato” non lette cartella ricevute con allegati dal 2026-12-01 al 2026-12-03'
+        )}]})
+        assert risposta.status_code == 200
+        evento = next(riga for riga in risposta.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+        payload = json.loads(evento[6:])["payload"]
+        assert payload["query_type"] == "ricerca_email"
+        assert "Messaggi trovati nella casella PEC 1" in payload["answer"]
+        schede = payload["lex_unified_chat"]["renderer_blocks"]
+        assert [scheda["title"] for scheda in schede if scheda["type"] == "client_card"] == ["Atto corrispondente"]
+        assert pec.get("OK").stato == StatoEmail.NON_LETTA
+        proposta = client.post("/api/assistente/chat", json={"messages": [
+            {"role": "user", "content": schede[0]["actions"][0]["prompt"]},
+        ]})
+        evento = next(riga for riga in proposta.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+        conferma = json.loads(evento[6:])["payload"]["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        assert pec.get("OK").stato == StatoEmail.NON_LETTA
+        esito = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": conferma}]})
+        assert esito.status_code == 200
+        evento = next(riga for riga in esito.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+        assert json.loads(evento[6:])["payload"]["query_type"] == "operazioni_multiple_posta"
+        pec = sql_mailbox(cfg["EMAIL_CASELLA_DB"])
+        assert pec.get("OK").stato == StatoEmail.LETTA
+        assert pec.get("NESSUNO").stato == StatoEmail.NON_LETTA

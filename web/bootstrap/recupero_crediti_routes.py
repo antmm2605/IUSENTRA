@@ -39,11 +39,10 @@ def register_recupero_crediti_routes(app: Flask, core: dict[str, Any]) -> None:
         return ArchivioRecupero.accanto_a(get_config_studio().percorso)
 
     def _conta(posizione):
-        from pct.recupero_crediti.conteggi import conteggio
-        from pct.strumenti_legali import GestioneStrumentiLegali
+        from web.services.recupero_crediti_runtime import conteggio_posizione
 
-        gestore = GestioneStrumentiLegali(normative_db_path=app.config.get("NORMATIVE_TABLES_DB", "./intelligence/tabelle_normative.json"))
-        return conteggio(posizione, _oggi(), gestore.calcola_interessi)
+        return conteggio_posizione(posizione, _oggi(),
+                                   app.config.get("NORMATIVE_TABLES_DB", "./intelligence/tabelle_normative.json"))
 
     def _ids() -> list[str]:
         dati = request.get_json(silent=True) or {}
@@ -110,46 +109,29 @@ def register_recupero_crediti_routes(app: Flask, core: dict[str, Any]) -> None:
 
     @app.route("/recupero-crediti/fascicoli", methods=["POST"])
     def recupero_crediti_fascicoli():
-        from pct.fascicoli import TipoFascicolo
-        from web.services.recupero_crediti_runtime import apri_fascicoli
+        from web.services.recupero_crediti_runtime import apri_fascicoli, nuovo_fascicolo_recupero
 
         if not _puo("fascicoli.scrivi"):
             return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
 
-        def nuovo(posizione):
-            return get_fascicoli().nuovo(f"{posizione.creditore} c. {posizione.debitore} — recupero crediti", TipoFascicolo.CIVILE,
-                                         id_cliente=posizione.creditore_id, nome_cliente=posizione.creditore,
-                                         oggetto="Recupero del credito (artt. 633 ss. c.p.c.)")
-
-        aperti = apri_fascicoli(_archivio(), _ids(), nuovo_fascicolo=nuovo)
+        aperti = apri_fascicoli(_archivio(), _ids(), nuovo_fascicolo=lambda posizione: nuovo_fascicolo_recupero(
+            get_fascicoli(), posizione,
+        ))
         audit("recupero_crediti.fascicoli", "recupero_crediti", "lotto", dettagli=f"aperti={aperti}")
         return jsonify({"ok": True, "message": f"{aperti} fascicoli aperti." if aperti else "Nessun fascicolo da aprire.", "aperti": aperti})
 
     @app.route("/recupero-crediti/atti", methods=["POST"])
     def recupero_crediti_atti():
-        from pct.compilatore_atti import get_modello, prefill_payload, render_compiled_act
-        from web.blueprints.template_atti import _importa_compilazione_editor_professionale
-        from web.services.recupero_crediti_runtime import genera_atti
+        from web.services.recupero_crediti_runtime import prepara_bozze_recupero
 
         if not _puo("fascicoli.scrivi"):
             return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
         tipo = str((request.get_json(silent=True) or {}).get("tipo") or "")
 
-        def base(posizione):
-            fascicolo = get_fascicoli().get(posizione.fascicolo_id)
-            cliente = get_clienti().get(posizione.creditore_id)
-            codice = {"diffida": "STR_MM_001", "ricorso": "CIV_RDI_001", "precetto": "CIV_PREC_001"}[tipo]
-            return prefill_payload(codice, fascicolo=fascicolo, cliente=cliente, utente=g.get("utente_corrente"))
-
-        def crea_bozza(codice, payload, posizione):
-            testo = render_compiled_act(codice, payload)
-            creato = _importa_compilazione_editor_professionale(model_code=codice, model=get_modello(codice) or {}, payload=payload,
-                                                                testo_generato=testo, selected_fascicolo=get_fascicoli().get(posizione.fascicolo_id),
-                                                                requested_draft="working_draft", confirmed_warning=True)
-            return str((creato or {}).get("document_id") or "")
-
         try:
-            esito = genera_atti(_archivio(), _ids(), tipo, oggi=_oggi(), conta=_conta, crea_bozza=crea_bozza, base_payload=base)
+            esito = prepara_bozze_recupero(_archivio(), _ids(), tipo, oggi=_oggi(), conta=_conta,
+                                          get_fascicoli=get_fascicoli, get_clienti=get_clienti,
+                                          utente=g.get("utente_corrente"))
         except ValueError as exc:
             return jsonify({"ok": False, "message": str(exc)}), 400
         audit("recupero_crediti.atti", "recupero_crediti", tipo, dettagli=f"create={esito['create']}")
@@ -159,8 +141,7 @@ def register_recupero_crediti_routes(app: Flask, core: dict[str, Any]) -> None:
 
     @app.route("/recupero-crediti/avanza", methods=["POST"])
     def recupero_crediti_avanza():
-        from pct.scadenziario import TipoTermine
-        from web.services.recupero_crediti_runtime import avanza
+        from web.services.recupero_crediti_runtime import avanza, crea_scadenza_recupero
 
         if not _puo("fascicoli.scrivi"):
             return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
@@ -173,19 +154,11 @@ def register_recupero_crediti_routes(app: Flask, core: dict[str, Any]) -> None:
             return jsonify({"ok": False, "message": "La data dell'evento non può essere futura."}), 400
         utente = g.get("utente_corrente")
 
-        def crea_scadenza(posizione, termine):
-            marcatore = f"RECUPERO:{posizione.id}:{termine['codice']}:{data_evento.isoformat()}"
-            scadenziario = get_scadenziario()
-            if any(marcatore in str(getattr(s, "note", "") or "") for s in scadenziario.tutte(solo_aperte=False)):
-                return
-            scadenziario.nuova(titolo=f"{termine['titolo']} — {posizione.debitore}", tipo=TipoTermine.TERMINE_PERENTORIO,
-                               data_scadenza=termine["data"], id_fascicolo=posizione.fascicolo_id, data_decorrenza=data_evento.isoformat(),
-                               perentorio=True, id_utente_responsabile=str(getattr(utente, "id", "") or ""),
-                               descrizione=f"Recupero crediti: {termine['norma']}", note=marcatore, giorni_preavviso=[15, 7, 3, 1, 0])
-
         try:
             esito = avanza(_archivio(), _ids(), str(dati.get("stato") or ""), data_evento, nota=str(dati.get("nota") or "")[:300],
-                           utente=str(getattr(utente, "username", "") or ""), crea_scadenza=crea_scadenza)
+                           utente=str(getattr(utente, "username", "") or ""), crea_scadenza=lambda posizione, termine: crea_scadenza_recupero(
+                               get_scadenziario(), posizione, termine, data_evento, str(getattr(utente, "id", "") or ""),
+                           ))
         except ValueError as exc:
             return jsonify({"ok": False, "message": str(exc)}), 400
         audit("recupero_crediti.avanzamento", "recupero_crediti", str(dati.get("stato") or ""), dettagli=f"aggiornate={esito['aggiornate']}")

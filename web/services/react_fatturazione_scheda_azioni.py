@@ -97,6 +97,8 @@ def crea_link_pagamento(
     giorni_validita: Any,
     host_url: str,
     ip_address: str = "",
+    expected_revision: str = "",
+    expected_cents: Any = None,
 ) -> tuple[dict[str, Any], int]:
     fatturazione = get_fatturazione()
     parcella = fatturazione.get(id_parcella)
@@ -104,27 +106,37 @@ def crea_link_pagamento(
         return _esito(False, "Parcella non trovata.", 404)
     if _stato(parcella) in STATI_SENZA_LINK:
         return _esito(False, "La parcella è pagata o annullata: non serve un link di pagamento.", 409)
+    from decimal import Decimal
+    from pct.fatturazione import ParcellaConcurrentUpdate, parcella_revision
+
+    revisione = parcella_revision(parcella)
+    if expected_revision and expected_revision != revisione:
+        return _esito(False, "La fattura è cambiata. Verifica il residuo aggiornato.", 409)
     from web.services.payment_confirmations_runtime import payment_link_amount
     pagamenti = get_pagamenti()
     try:
         totale = payment_link_amount(pagamenti, parcella)
     except ValueError as exc:
         return _esito(False, str(exc), 409)
+    if expected_cents is not None and (type(expected_cents) is not int or expected_cents != int(Decimal(str(totale)) * 100)):
+        return _esito(False, "Il residuo è cambiato. Verifica l’importo aggiornato.", 409)
     if totale <= 0:
         return _esito(False, "La parcella non ha un importo da pagare.", 409)
     try:
         giorni = max(1, min(int(giorni_validita or 30), 90))
     except (TypeError, ValueError):
         giorni = 30
-    from pct.fatturazione import parcella_revision
-    link = pagamenti.crea_link(
-        id_parcella=id_parcella,
-        id_cliente=_text(getattr(parcella, "id_cliente", "")),
-        importo=totale,
-        descrizione=f"Parcella {_text(getattr(parcella, 'numero', '')) or id_parcella}",
-        giorni_validita=giorni,
-        replace_pending=True, expected_invoice_revision=parcella_revision(parcella),
-    )
+    try:
+        link = pagamenti.crea_link(
+            id_parcella=id_parcella,
+            id_cliente=_text(getattr(parcella, "id_cliente", "")),
+            importo=totale,
+            descrizione=f"Parcella {_text(getattr(parcella, 'numero', '')) or id_parcella}",
+            giorni_validita=giorni,
+            replace_pending=True, expected_invoice_revision=revisione,
+        )
+    except ParcellaConcurrentUpdate as exc:
+        return _esito(False, str(exc), 409)
     _audit(get_utenti, current_user, "parcella.link_pagamento", id_parcella, ip_address)
     return _esito(
         True,

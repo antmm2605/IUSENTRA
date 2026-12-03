@@ -172,6 +172,7 @@ class NotificationPresidioMutationMixin:
         actor: str,
         reason: str = "",
         idempotency_key: str = "",
+        expected_assigned_user_id: str | None = None,
     ) -> dict[str, Any]:
         assigned = str(assigned_user_id or "").strip()
         actor_value = required_text(actor, "actor")
@@ -193,6 +194,8 @@ class NotificationPresidioMutationMixin:
             ).fetchone()
             if existing is not None:
                 return self._presidio_row(conn, presidio_id)
+            if expected_assigned_user_id is not None and str(presidio.get("assigned_user_id") or "") != expected_assigned_user_id:
+                raise ValueError("L’assegnazione del presidio è cambiata. Riapri la proposta.")
             previous = PresidioStatus(str(presidio["status"]))
             conn.execute(
                 """

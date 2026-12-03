@@ -6,17 +6,18 @@ import json
 import os
 import tempfile
 import threading
+from contextlib import contextmanager
 from pathlib import Path
 from typing import Iterable
 
 from pct.recupero_crediti.modello import Posizione
 
-_BLOCCO = threading.Lock()
 
 
 class ArchivioRecupero:
     def __init__(self, percorso: str | Path):
         self.percorso = Path(percorso)
+        self._contesto = threading.local()
 
     @classmethod
     def accanto_a(cls, percorso_config: str | Path) -> "ArchivioRecupero":
@@ -47,8 +48,22 @@ class ArchivioRecupero:
         dati = self._leggi().get(str(pid))
         return Posizione.from_dict(dati) if dati else None
 
+    @contextmanager
+    def operazione(self):
+        from pct.sync import FileLock
+
+        if getattr(self._contesto, "bloccato", False):
+            yield
+            return
+        with FileLock(str(self.percorso.resolve())):
+            self._contesto.bloccato = True
+            try:
+                yield
+            finally:
+                self._contesto.bloccato = False
+
     def salva(self, posizioni: Iterable[Posizione]) -> None:
-        with _BLOCCO:
+        with self.operazione():
             tutte = self._leggi()
             for p in posizioni:
                 tutte[p.id] = {k: v for k, v in p.to_dict().items() if k not in {"capitale", "stato_etichetta"}}

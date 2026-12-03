@@ -6,6 +6,7 @@ export type SearchType =
   | 'fascicoli'
   | 'clienti'
   | 'scadenze'
+  | 'agenda'
   | 'documenti'
   | 'comunicazioni'
   | 'economia'
@@ -24,6 +25,7 @@ export type StudioSearchResult = {
   tags: string[]
   description: string
   href: string
+  fascicoloId?: string
   fascicoloHref?: string
 }
 
@@ -72,8 +74,9 @@ const typeMap: Record<string, Exclude<SearchType, 'all'>> = {
   cliente: 'clienti',
   soggetto: 'clienti',
   parte: 'clienti',
-  appuntamento: 'scadenze',
-  agenda: 'scadenze',
+  appuntamento: 'agenda',
+  udienza: 'agenda',
+  agenda: 'agenda',
   scadenza: 'scadenze',
   termine: 'scadenze',
   documento: 'documenti',
@@ -172,6 +175,7 @@ function mapResult(item: unknown): StudioSearchResult {
     tags: resultTags(entityType, metadata),
     description: visibleSearchText(snippet || subtitle || 'Elemento indicizzato nella Ricerca Studio.'),
     href,
+    fascicoloId: asString(row.fascicolo_id) || undefined,
     fascicoloHref: asString(row.fascicolo_id) ? `/fascicoli/${asString(row.fascicolo_id)}` : href,
   }
 }
@@ -202,9 +206,10 @@ export function mapStudioSearchPayload(value: unknown): StudioSearchPayload {
   }
 }
 
-export async function searchStudio(query: string, type: SearchType, limit = 40): Promise<StudioSearchPayload> {
+export async function searchStudio(query: string, type: string, limit = 40, fascicoloId = ""): Promise<StudioSearchPayload> {
   const params = new URLSearchParams({ q: query, limit: String(limit) })
   if (type !== 'all') params.set('type', type)
+  if (fascicoloId) params.set('fascicolo', fascicoloId)
   const response = await fetch(`/api/global-search?${params.toString()}`, {
     credentials: 'same-origin',
     headers: { Accept: 'application/json' },

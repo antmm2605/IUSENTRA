@@ -123,11 +123,32 @@ export default function ControlloStudioPage() {
   const [dati, setDati] = useState<Dati | null>(null)
   const [selezionata, setSelezionata] = useState<Voce | null>(null)
   const [azioneSelezionata, setAzioneSelezionata] = useState<Azione | undefined>()
-  const [filtri, setFiltri] = useState(FILTRI_VUOTI)
+  const [filtri, setFiltri] = useState(() => {
+    const parametri = new URLSearchParams(window.location.search)
+    const priorita = parametri.get('priorita') || ''
+    const ordine = parametri.get('ordine') || ''
+    return {
+      ...FILTRI_VUOTI,
+      priorita: ['critica', 'alta', 'normale'].includes(priorita) ? priorita : '',
+      stato: (parametri.get('stato') || '').slice(0, 240),
+      fascicolo: parametri.get('fascicolo') === 'non_collegato' ? 'non_collegato' : '',
+      da: parametri.get('da') || '',
+      a: parametri.get('a') || '',
+      dataFonte: parametri.get('data') === 'fonte',
+      ordine: ['recenti', 'vecchie', 'titolo'].includes(ordine) ? ordine : 'urgenza',
+    }
+  })
   const [selezione, setSelezione] = useState<Set<string>>(new Set())
-  const [area, setArea] = useState('')
-  const [periodo, setPeriodo] = useState('')
-  const [ricerca, setRicerca] = useState('')
+  const [area, setArea] = useState(() => {
+    const valore = new URLSearchParams(window.location.search).get('area') || ''
+    return Object.prototype.hasOwnProperty.call(ICONE, valore) ? valore : ''
+  })
+  const [periodo, setPeriodo] = useState(() => new URLSearchParams(window.location.search).get('periodo') || '')
+  const [ricerca, setRicerca] = useState(() => (new URLSearchParams(window.location.search).get('q') || '').slice(0, 240))
+  const [fascicoloId, setFascicoloId] = useState(() => {
+    const id = new URLSearchParams(window.location.search).get('fascicolo') || ''
+    return id === 'non_collegato' ? '' : id
+  })
   const [resetCoda, setResetCoda] = useState(0)
   const [avviso, setAvviso] = useState('')
   const [erroreAzione, setErroreAzione] = useState(false)
@@ -169,8 +190,8 @@ export default function ControlloStudioPage() {
   const voci = useMemo(() => {
     const parole = testoRicerca(ricerca).split(/\s+/).filter(Boolean)
     return indice.filter(({ voce, testo }) => (!area || voce.area === area)
-      && (!periodo || voce.fascia === periodo) && parole.every((p) => testo.includes(p))).map(({ voce }) => voce)
-  }, [indice, area, periodo, ricerca])
+      && (!periodo || voce.fascia === periodo) && (!fascicoloId || voce.fascicolo?.id === fascicoloId) && parole.every((p) => testo.includes(p))).map(({ voce }) => voce)
+  }, [indice, area, periodo, ricerca, fascicoloId])
   const vociFiltrate = useMemo(() => {
     const rows = voci.filter(v => filtraVoce(v, filtri))
     const giorno = (v: Voce) => filtri.dataFonte ? v.data_riferimento || v.data : v.data
@@ -193,10 +214,10 @@ export default function ControlloStudioPage() {
   }
   const gruppi = useMemo(() => (dati?.fasce || []).map((f) => ({ ...f, voci: vociFiltrate.filter((v) => v.fascia === f.fascia) })).filter((g) => g.voci.length), [dati, vociFiltrate])
   const scadute = (dati?.voci || []).filter((v) => v.area === 'scadenze' && v.fascia === 'scaduto').length
-  const filtriAttivi = Boolean(area || periodo || ricerca.trim() || JSON.stringify(filtri) !== JSON.stringify(FILTRI_VUOTI))
+  const filtriAttivi = Boolean(area || periodo || fascicoloId || ricerca.trim() || JSON.stringify(filtri) !== JSON.stringify(FILTRI_VUOTI))
   const tutteScadute = () => {
     setConfermaCollettiva(null)
-    setArea('scadenze'); setPeriodo('scaduto'); setRicerca(''); setAperte(new Set(['scaduto'])); setResetCoda((n) => n + 1)
+    setArea('scadenze'); setPeriodo('scaduto'); setFascicoloId(''); setRicerca(''); setAperte(new Set(['scaduto'])); setResetCoda((n) => n + 1)
   }
 
   const preparaCompletamento = () => {
@@ -281,7 +302,7 @@ export default function ControlloStudioPage() {
           <CalendarClock size={18}/> Tutte le scadute <strong>{scadute}</strong>
         </button>
       </section>
-      <details className="iu-cs-advanced"><summary>Ricerca avanzata e filtri{Object.keys(FILTRI_VUOTI).some(key => filtri[key as keyof typeof filtri] !== FILTRI_VUOTI[key as keyof typeof filtri]) ? ' · attivi' : ''}</summary>
+      <details className="iu-cs-advanced" open={Object.keys(FILTRI_VUOTI).some(key => filtri[key as keyof typeof filtri] !== FILTRI_VUOTI[key as keyof typeof filtri]) || undefined}><summary>Ricerca avanzata e filtri{Object.keys(FILTRI_VUOTI).some(key => filtri[key as keyof typeof filtri] !== FILTRI_VUOTI[key as keyof typeof filtri]) ? ' · attivi' : ''}</summary>
       <ControlloStudioFiltri voci={(dati.voci || []).filter(v => !area || v.area === area)} filtri={filtri} onChange={f => { setFiltri(f); setSelezione(new Set()); setAperte(new Set((dati.fasce || []).map(s => s.fascia))) }}/>
       </details>
       {area === 'notifiche' ? <p className="iu-cs-nota">La data della fonte o di creazione resta visibile. Il termine di notifica compare soltanto se determinato: la data del documento non diventa una scadenza.</p> : null}
@@ -295,7 +316,7 @@ export default function ControlloStudioPage() {
         <span role="status">{vociFiltrate.length} {vociFiltrate.length === 1 ? 'risultato' : 'risultati'}{area === 'scadenze' && periodo === 'scaduto' ? ' nelle scadenze scadute' : ''}{ricerca.trim() ? ` per «${ricerca.trim()}»` : ''}</span>
         {area === 'scadenze' && periodo === 'scaduto' && dati.puo_completare_scadenze && vociFiltrate.length > 0 ? <button type="button" className="iu-cs-completa-tutte" disabled={completamento || caricamento}
           onClick={preparaCompletamento}><CheckCircle2 size={17}/>{completamento ? 'Salvataggio delle scadenze…' : `Segna tutte come fatte (${vociFiltrate.length})`}</button> : null}
-        {filtriAttivi ? <button type="button" onClick={() => { setArea(''); setPeriodo(''); setRicerca(''); setFiltri(FILTRI_VUOTI); setSelezione(new Set()); setAperte(new Set(FASCE_APERTE)) }}>Azzera filtri</button>
+        {filtriAttivi ? <button type="button" onClick={() => { setArea(''); setPeriodo(''); setFascicoloId(''); setRicerca(''); setFiltri(FILTRI_VUOTI); setSelezione(new Set()); setAperte(new Set(FASCE_APERTE)) }}>Azzera filtri</button>
           : <span>Ricerca immediata su tutte le voci. Date: giorno/mese/anno.</span>}
       </div>
 

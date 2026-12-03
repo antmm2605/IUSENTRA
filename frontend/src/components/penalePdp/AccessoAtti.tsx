@@ -17,11 +17,14 @@ const STATO_DOWNLOAD: Record<string, { etichetta: string; tono: 'neutral' | 'inf
  * Accesso agli atti (art. 116 c.p.p.): richiesta, link valido 3 giorni e password via PEC ReGIndE.
  * Le azioni usano le stesse funzioni collaudate della procedura esistente.
  */
-export function AccessoAtti({ fascicoloId, onDocumenti }: { fascicoloId: string; onDocumenti?: () => void }) {
+export function AccessoAtti({ fascicoloId, onDocumenti, propostaAccesso }: { fascicoloId: string; onDocumenti?: () => void; propostaAccesso?: string }) {
   const [dati, setDati] = useState<Dati | null>(null)
   const [errore, setErrore] = useState('')
   const [messaggio, setMessaggio] = useState('')
   const [lavoro, setLavoro] = useState('')
+  const [revisione] = useState(() => new URLSearchParams(window.location.search).get('pdp_genera_accesso') || '')
+  const [generata, setGenerata] = useState(false)
+  const propostaValida = /^[a-f0-9]{64}$/.test(revisione)
 
   const ricarica = useCallback(async (signal?: AbortSignal) => {
     try { setDati(await penaleApi.accesso(fascicoloId, signal)); setErrore('') } catch (e) {
@@ -34,8 +37,10 @@ export function AccessoAtti({ fascicoloId, onDocumenti }: { fascicoloId: string;
     setLavoro(azione); setErrore(''); setMessaggio('')
     try {
       const corpo = form instanceof FormData ? form : form ? new FormData(form) : new FormData()
+      if (azione === 'genera-richiesta' && propostaValida && !generata) corpo.set('revisioneGenerazione', revisione)
       const esito = await penaleApi.azioneAccesso(fascicoloId, azione, corpo)
       setMessaggio(esito.messaggi.map((m) => m.testo).join(' ') || 'Operazione registrata.')
+      if (azione === 'genera-richiesta' && propostaValida) setGenerata(true)
       if (form instanceof HTMLFormElement) form.reset()
       await ricarica()
       if (['genera-richiesta', 'importa-scaricato'].includes(azione)) onDocumenti?.()
@@ -56,7 +61,7 @@ export function AccessoAtti({ fascicoloId, onDocumenti }: { fascicoloId: string;
       <p className="iu-pdp-nota">La richiesta si deposita sul PDP (atto «Accesso, copia e visione atti», art. 116 c.p.p.). Se accolta arriva un link valido 3 giorni
         e la password via PEC all'indirizzo ReGIndE: IUSENTRA la cerca nella casella dello studio e importa nel fascicolo il pacchetto scaricato.</p>
       <div className="iu-pdp-azioni">
-        <button type="button" className="iu-pdp-primario" disabled={Boolean(lavoro)} onClick={() => void esegui('genera-richiesta')}><FileSignature size={15}/> Genera la richiesta (PDF)</button>
+        <button type="button" className="iu-pdp-primario" disabled={Boolean(lavoro) || generata} onClick={() => void esegui('genera-richiesta')}><FileSignature size={15}/> {propostaValida ? 'Conferma e genera la richiesta (PDF)' : 'Genera la richiesta (PDF)'}</button>
         <button type="button" disabled={Boolean(lavoro)} onClick={() => void esegui('cerca-pec')}><MailSearch size={15}/> Cerca link e password nella PEC</button>
         <button type="button" disabled={Boolean(lavoro)} onClick={() => void ricarica()}><RefreshCw size={14}/> Aggiorna</button>
       </div>
@@ -66,8 +71,13 @@ export function AccessoAtti({ fascicoloId, onDocumenti }: { fascicoloId: string;
       <ol className="iu-pdp-percorso">
         {dati.checklist.map((c) => <li key={c.titolo} className={c.fatto ? 'is-fatto' : ''}><strong>{c.titolo}</strong>{c.dettaglio ? <span>{c.dettaglio}</span> : null}</li>)}
       </ol>
-      <AccessoAttiAzioni dati={dati} lavoro={Boolean(lavoro)} invia={invia}/>
-      <AccessoAttiElenchi dati={dati} lavoro={Boolean(lavoro)} invia={invia} completa={(id) => { const f = new FormData(); f.append('task_id', id); void esegui('completa-attivita', f) }}/>
+      <AccessoAttiAzioni propostaAccesso={propostaAccesso} dati={dati} lavoro={Boolean(lavoro)} invia={invia}/>
+      <AccessoAttiElenchi fascicoloId={fascicoloId} dati={dati} lavoro={Boolean(lavoro)} invia={invia} completa={(id, revisioneAttivita) => {
+        const f = new FormData()
+        f.set('task_id', id)
+        if (revisioneAttivita) f.set('revisioneAttivita', revisioneAttivita)
+        void esegui('completa-attivita', f)
+      }}/>
     </div>
   )
 }

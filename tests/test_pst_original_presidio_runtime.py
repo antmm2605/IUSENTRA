@@ -556,3 +556,17 @@ def test_la_riconciliazione_mirata_confronta_l_identita_intera_del_presidio() ->
     assert deadline_matches("IUSENTRA_LEGAL_NOTIFICATION:legal-notification-presidio:P-1", ambito)
     assert deadline_matches("IUSENTRA_LEGAL_NOTIFICATION:legal-notification-presidio:P-1:da_acquisire", ambito)
     assert not deadline_matches("IUSENTRA_LEGAL_NOTIFICATION:legal-notification-presidio:P-12", ambito)
+
+def test_importazione_pst_mirata_rifiuta_una_identita_diversa_o_incompleta():
+    import pytest
+    from web.services.telematico_runtime import _verifica_identita_importazione_pst
+
+    locale = {
+        "codice_ufficio_portale": "0151460099", "registro_portale": "ESIM",
+        "sub_procedimento": "2", "id_dfa": "DFA1", "id_fascicolo_portale": "PST1",
+    }
+    _verifica_identita_importazione_pst(locale, {**locale, "registro_portale": "SIECIC_ESIM"})
+    for campo in locale:
+        for valore in ("", "altro"):
+            with pytest.raises(ValueError, match="documento PST selezionato"):
+                _verifica_identita_importazione_pst(locale, {**locale, campo: valore})

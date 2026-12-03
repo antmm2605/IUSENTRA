@@ -57,22 +57,41 @@ def payload_atto(tipo: str, posizione: Posizione, conteggio: dict[str, Any], bas
 
 
 def importa(archivio: Any, posizioni: list[Posizione]) -> dict[str, Any]:
-    esistenti = {(p.creditore_id, (p.debitore_codice or p.debitore.casefold())) for p in archivio.tutte() if not p.chiusa}
-    nuove = [p for p in posizioni if (p.creditore_id, (p.debitore_codice or p.debitore.casefold())) not in esistenti]
-    archivio.salva(nuove)
+    with archivio.operazione():
+        esistenti = {(p.creditore_id, p.debitore_codice or p.debitore.casefold()) for p in archivio.tutte() if not p.chiusa}
+        nuove = []
+        for posizione in posizioni:
+            chiave = (posizione.creditore_id, posizione.debitore_codice or posizione.debitore.casefold())
+            if chiave not in esistenti:
+                nuove.append(posizione)
+                esistenti.add(chiave)
+        if nuove:
+            archivio.salva(nuove)
     return {"importate": len(nuove), "gia_presenti": len(posizioni) - len(nuove), "ids": [p.id for p in nuove]}
 
 
+def nuovo_fascicolo_recupero(gestore, posizione: Posizione):
+    from pct.fascicoli import TipoFascicolo
+
+    return gestore.nuovo(
+        f"{posizione.creditore} c. {posizione.debitore} — recupero crediti", TipoFascicolo.CIVILE,
+        id_cliente=posizione.creditore_id, nome_cliente=posizione.creditore,
+        oggetto="Recupero del credito (artt. 633 ss. c.p.c.)",
+    )
+
+
 def apri_fascicoli(archivio: Any, ids: list[str], *, nuovo_fascicolo: Callable[[Posizione], Any]) -> int:
-    aperte = []
-    for pid in ids:
-        posizione = archivio.get(pid)
-        if posizione is None or posizione.fascicolo_id:
-            continue
-        posizione.fascicolo_id = str(getattr(nuovo_fascicolo(posizione), "id", "") or "")
-        aperte.append(posizione)
-    archivio.salva(aperte)
-    return len(aperte)
+    aperte = 0
+    with archivio.operazione():
+        for pid in dict.fromkeys(ids):
+            posizione = archivio.get(pid)
+            if posizione is None or posizione.fascicolo_id:
+                continue
+            posizione.fascicolo_id = str(getattr(nuovo_fascicolo(posizione), "id", "") or "")
+            if posizione.fascicolo_id:
+                archivio.salva([posizione])
+                aperte += 1
+    return aperte
 
 
 def genera_atti(archivio: Any, ids: list[str], tipo: str, *, oggi: date, conta: Callable[[Posizione], dict],
@@ -80,22 +99,60 @@ def genera_atti(archivio: Any, ids: list[str], tipo: str, *, oggi: date, conta: 
     if tipo not in MODELLI_ATTO:
         raise ValueError("Atto non riconosciuto.")
     codice, _ = MODELLI_ATTO[tipo]
-    create, saltate = [], []
-    for pid in ids:
-        posizione = archivio.get(pid)
-        if posizione is None:
-            continue
-        if not posizione.fascicolo_id:
-            saltate.append(f"{posizione.debitore}: apri prima il fascicolo")
-            continue
-        if posizione.stato not in STATI_PER_ATTO[tipo]:
-            saltate.append(f"{posizione.debitore}: stato «{STATI.get(posizione.stato)}» non adatto")
-            continue
-        documento = crea_bozza(codice, payload_atto(tipo, posizione, conta(posizione), base_payload(posizione)), posizione)
-        posizione.eventi.append(Evento(stato=posizione.stato, data=oggi.isoformat(), nota=f"Bozza {tipo} creata ({documento})"))
-        create.append(posizione)
-    archivio.salva(create)
-    return {"create": len(create), "saltate": saltate}
+    create, saltate, bozze = [], [], []
+    with archivio.operazione():
+        for pid in dict.fromkeys(ids):
+            posizione = archivio.get(pid)
+            if posizione is None:
+                continue
+            if not posizione.fascicolo_id:
+                saltate.append(f"{posizione.debitore}: apri prima il fascicolo")
+                continue
+            if posizione.stato not in STATI_PER_ATTO[tipo]:
+                saltate.append(f"{posizione.debitore}: stato «{STATI.get(posizione.stato)}» non adatto")
+                continue
+            documento = crea_bozza(codice, payload_atto(tipo, posizione, conta(posizione), base_payload(posizione)), posizione)
+            if not documento:
+                saltate.append(f"{posizione.debitore}: l’editor non ha restituito la bozza")
+                continue
+            bozze.append({"fascicolo_id": posizione.fascicolo_id, "documento_id": documento, "debitore": posizione.debitore})
+            posizione.eventi.append(Evento(stato=posizione.stato, data=oggi.isoformat(), nota=f"Bozza {tipo} creata ({documento})"))
+            archivio.salva([posizione])
+            create.append(posizione)
+    return {"create": len(create), "saltate": saltate, "bozze": bozze}
+
+
+def prepara_bozze_recupero(archivio, ids, tipo, *, oggi, conta, get_fascicoli, get_clienti, utente):
+    from pct.compilatore_atti import get_modello, prefill_payload, render_compiled_act
+    from web.blueprints.template_atti import _importa_compilazione_editor_professionale
+
+    def base(posizione):
+        fascicolo = get_fascicoli().get(posizione.fascicolo_id)
+        cliente = get_clienti().get(posizione.creditore_id)
+        codice = MODELLI_ATTO[tipo][0]
+        return prefill_payload(codice, fascicolo=fascicolo, cliente=cliente, utente=utente)
+
+    def crea_bozza(codice, payload, posizione):
+        testo = render_compiled_act(codice, payload)
+        creato = _importa_compilazione_editor_professionale(model_code=codice, model=get_modello(codice) or {}, payload=payload,
+                                                            testo_generato=testo, selected_fascicolo=get_fascicoli().get(posizione.fascicolo_id),
+                                                            requested_draft="working_draft", confirmed_warning=True)
+        return str((creato or {}).get("document_id") or "")
+
+
+    return genera_atti(archivio, ids, tipo, oggi=oggi, conta=conta, crea_bozza=crea_bozza, base_payload=base)
+
+
+def crea_scadenza_recupero(scadenziario, posizione: Posizione, termine: dict, data_evento: date, utente_id: str):
+    from pct.scadenziario import TipoTermine
+
+    marcatore = f"RECUPERO:{posizione.id}:{termine['codice']}:{data_evento.isoformat()}"
+    if any(marcatore in str(getattr(s, "note", "") or "") for s in scadenziario.tutte(solo_aperte=False)):
+        return
+    scadenziario.nuova(titolo=f"{termine['titolo']} — {posizione.debitore}", tipo=TipoTermine.TERMINE_PERENTORIO,
+                       data_scadenza=termine["data"], id_fascicolo=posizione.fascicolo_id, data_decorrenza=data_evento.isoformat(),
+                       perentorio=True, id_utente_responsabile=utente_id,
+                       descrizione=f"Recupero crediti: {termine['norma']}", note=marcatore, giorni_preavviso=[15, 7, 3, 1, 0])
 
 
 def avanza(archivio: Any, ids: list[str], nuovo_stato: str, data_evento: date, *, nota: str, utente: str,
@@ -103,22 +160,31 @@ def avanza(archivio: Any, ids: list[str], nuovo_stato: str, data_evento: date, *
     if nuovo_stato not in STATI:
         raise ValueError("Stato non riconosciuto.")
     aggiornate, rifiutate, scadenze = [], [], 0
-    for pid in ids:
-        posizione = archivio.get(pid)
-        if posizione is None:
-            continue
-        if not ammesso(posizione.stato, nuovo_stato):
-            rifiutate.append(f"{posizione.debitore}: da «{STATI[posizione.stato]}» non si passa a «{STATI[nuovo_stato]}»")
-            continue
-        posizione.stato = nuovo_stato
-        posizione.eventi.append(Evento(stato=nuovo_stato, data=data_evento.isoformat(), nota=nota, utente=utente))
-        if posizione.fascicolo_id:
-            for termine in termini_da_evento(nuovo_stato, data_evento):
-                crea_scadenza(posizione, termine)
-                scadenze += 1
-        aggiornate.append(posizione)
-    archivio.salva(aggiornate)
+    with archivio.operazione():
+        for pid in dict.fromkeys(ids):
+            posizione = archivio.get(pid)
+            if posizione is None:
+                continue
+            if not ammesso(posizione.stato, nuovo_stato):
+                rifiutate.append(f"{posizione.debitore}: da «{STATI[posizione.stato]}» non si passa a «{STATI[nuovo_stato]}»")
+                continue
+            posizione.stato = nuovo_stato
+            posizione.eventi.append(Evento(stato=nuovo_stato, data=data_evento.isoformat(), nota=nota, utente=utente))
+            if posizione.fascicolo_id:
+                for termine in termini_da_evento(nuovo_stato, data_evento):
+                    crea_scadenza(posizione, termine)
+                    scadenze += 1
+            archivio.salva([posizione])
+            aggiornate.append(posizione)
     return {"aggiornate": len(aggiornate), "rifiutate": rifiutate, "scadenze": scadenze}
+
+
+def conteggio_posizione(posizione: Posizione, al: date, normative_db_path: str) -> dict[str, Any]:
+    from pct.recupero_crediti.conteggi import conteggio
+    from pct.strumenti_legali import GestioneStrumentiLegali
+
+    gestore = GestioneStrumentiLegali(normative_db_path=normative_db_path)
+    return conteggio(posizione, al, gestore.calcola_interessi)
 
 
 def riepilogo(posizioni: list[Posizione]) -> dict[str, Any]:

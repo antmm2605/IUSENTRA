@@ -66,6 +66,33 @@ def test_calcolatori_con_metodo_reale():
     assert all(v["metodo_esiste"] for v in calc.values()), [k for k, v in calc.items() if not v["metodo_esiste"]]
 
 
+@pytest.mark.parametrize("ident", mappa()["calcolatori"])
+def test_scelta_di_ogni_calcolatore_per_titolo_di_catalogo(ident):
+    from lex.strumenti.scelta import scegli
+
+    titolo = mappa()["calcolatori"][ident]["titolo"]
+    chiamate = scegli(f"Calcola {titolo}")
+    assert [c.parametri["strumento"] for c in chiamate if c.nome == "calcolo"] == [ident]
+
+    from lex.harness.http import payload_harness
+    from lex.risposte_certe import risposta_certa
+
+    def testo_certo(domanda):
+        risposta = risposta_certa(domanda)
+        return risposta.testo if risposta else ""
+
+    domanda = f"Calcola {titolo}"
+    risposta = risposta_certa(domanda)
+    assert risposta is not None
+    payload = payload_harness(domanda, risposta_certa=testo_certo)
+    assert payload is not None
+    assert f"/strumenti-legali/?tool={ident}" in str(payload)
+    if ident in {"categorie_catastali", "tabella_istat", "tabella_tassi"}:
+        assert risposta.tipo == f"calcolatore:{ident}"
+    else:
+        assert risposta.tipo == f"calcolatore_dati_mancanti:{ident}"
+
+
 def test_scelta_sugli_esempi_certi():
     from lex.strumenti.scelta import scegli
 

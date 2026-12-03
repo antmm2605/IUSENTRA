@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState, type ReactNode } from 'react'
 import { ClipboardList, ExternalLink, FileText, Landmark, RefreshCw, ShieldCheck, UsersRound, Wifi, WifiOff } from 'lucide-react'
 import { Badge } from '../dashboard'
+import { PropostaClassificazioneDeposito } from '../PropostaClassificazioneDeposito'
 import { patApi } from './patApi'
 import { DocumentiPat, PartiPat, type AnteprimaDocumento } from './PartiDocumenti'
 import { ProcedimentoPat } from './ProcedimentoPat'
@@ -19,8 +20,14 @@ export default function PatFormwebSezione({ fascicoloId, onDocumenti, onPreview 
   const [errore, setErrore] = useState('')
   const [tipo, setTipo] = useState('ricorso')
   const [tipoScelto, setTipoScelto] = useState(false)
-  const [scheda, setScheda] = useState<Scheda>('scheda')
+  const [tipoRichiesto] = useState(() => new URLSearchParams(window.location.search).get('pat_tipo'))
+  const [scheda, setScheda] = useState<Scheda>(() => {
+    const richiesta = new URLSearchParams(window.location.search).get('pat')
+    return richiesta === 'riepilogo' || richiesta === 'documenti' || richiesta === 'procedimento' || richiesta === 'parti' ? richiesta : 'scheda'
+  })
   const [conferma, setConferma] = useState('')
+  const [invioLetti, setInvioLetti] = useState(false)
+  const [propostaLetti, setPropostaLetti] = useState(() => new URLSearchParams(window.location.search).get('lex_letti'))
   const [ancora, setAncora] = useState('')
 
   useEffect(() => {
@@ -54,8 +61,15 @@ export default function PatFormwebSezione({ fascicoloId, onDocumenti, onPreview 
 
   useEffect(() => {
     // Con l'NRG già noto (anche letto dai documenti) il ricorso è depositato: si parte dai depositi successivi.
-    if (!tipoScelto && quadro?.tipoSuggerito && quadro.tipoSuggerito !== tipo) setTipo(quadro.tipoSuggerito)
-  }, [quadro?.tipoSuggerito, tipo, tipoScelto])
+    if (tipoScelto || (tipoRichiesto && !catalogo)) return
+    const selezionato = catalogo?.depositi.find(voce => voce.id === tipoRichiesto)
+    if (selezionato) {
+      setTipo(selezionato.id)
+      setTipoScelto(true)
+    } else if (quadro?.tipoSuggerito && quadro.tipoSuggerito !== tipo) {
+      setTipo(quadro.tipoSuggerito)
+    }
+  }, [catalogo, quadro?.tipoSuggerito, tipo, tipoRichiesto, tipoScelto])
 
   useEffect(() => {
     const abort = new AbortController()
@@ -79,12 +93,18 @@ export default function PatFormwebSezione({ fascicoloId, onDocumenti, onPreview 
   const letti = quadro.letti || {}
   const sedeLetta = letti.sede ? catalogo?.sedi.find((s) => s.codice === letti.sede?.valore)?.descrizione || letti.sede.valore : ''
   const fonti = Array.from(new Set([...(letti.nrg?.documenti || []), ...(letti.sede?.documenti || [])]))
+  const propostaScaduta = propostaLetti !== null && propostaLetti !== quadro.revisioneLetti
   const confermaLetti = async () => {
+    if (!quadro.revisioneLetti || propostaScaduta) return
+    setInvioLetti(true)
     try {
-      aggiorna(await patApi.procedimento(fascicoloId, tipo, { ...(letti.sede ? { sede: letti.sede.valore } : {}), ...(letti.nrg ? { nrg: letti.nrg.valore } : {}) }))
+      aggiorna(await patApi.procedimento(fascicoloId, tipo, { revisioneLetti: quadro.revisioneLetti }))
+      setPropostaLetti(null)
       setConferma('Dati confermati nel procedimento.')
     } catch (e) {
       setConferma(e instanceof Error ? e.message : 'Conferma non riuscita.')
+    } finally {
+      setInvioLetti(false)
     }
   }
   const schede: Array<{ id: Scheda; etichetta: string; icona: ReactNode; conta?: number }> = [
@@ -107,6 +127,7 @@ export default function PatFormwebSezione({ fascicoloId, onDocumenti, onPreview 
         </div>
         <a className="iu-pat-link" href={quadro.linkPortale} target="_blank" rel="noreferrer"><ExternalLink size={14}/> Portale dell’Avvocato</a>
       </header>
+      {propostaScaduta ? <p className="iu-pat-errore" role="status">I dati rilevati sono cambiati. Riapri la proposta.</p> : null}
       {letti.nrg || letti.sede ? (
         <div className="iu-pat-avviso iu-pat-letti" role="status">
           <span>
@@ -114,7 +135,7 @@ export default function PatFormwebSezione({ fascicoloId, onDocumenti, onPreview 
             {[sedeLetta, letti.nrg ? `NRG ${letti.nrg.valore} (R.G. ${letti.nrg.rg})` : ''].filter(Boolean).join(' · ')}
             {fonti.length ? <small> — da {fonti.map((f) => `«${f}»`).join(', ')}</small> : null}
           </span>
-          <button type="button" className="iu-pat-primario" onClick={() => void confermaLetti()}>Conferma e usa</button>
+          <button type="button" className="iu-pat-primario" disabled={invioLetti || propostaScaduta} onClick={() => void confermaLetti()}>Conferma e usa</button>
         </div>
       ) : null}
       {conferma ? <p className="iu-pat-nota" role="status">{conferma}</p> : null}
@@ -127,9 +148,11 @@ export default function PatFormwebSezione({ fascicoloId, onDocumenti, onPreview 
         ))}
       </div>
       <div role="tabpanel">
+        {scheda === 'documenti' ? <PropostaClassificazioneDeposito documenti={quadro.documenti}
+          salva={async (id, dati) => aggiorna(await patApi.documento(fascicoloId, tipo, id, dati.ruolo, dati.descrizione, dati.revision))}/> : null}
         {scheda === 'scheda' ? <SchedaFormweb fascicoloId={fascicoloId} scheda={quadro.scheda} catalogo={catalogo} tipo={tipo} onTipo={scegliTipo} onRisolvi={risolvi}/> : null}
         {scheda === 'procedimento' ? <ProcedimentoPat quadro={quadro} catalogo={catalogo} onSalva={async (dati) => aggiorna(await patApi.procedimento(fascicoloId, tipo, dati))}/> : null}
-        {scheda === 'parti' ? <PartiPat fascicoloId={fascicoloId} parti={quadro.parti} onRuolo={async (id, ruolo) => aggiorna(await patApi.parte(fascicoloId, tipo, id, ruolo))}/> : null}
+        {scheda === 'parti' ? <PartiPat fascicoloId={fascicoloId} parti={quadro.parti} onRuolo={async (id, ruolo, revision) => aggiorna(await patApi.parte(fascicoloId, tipo, id, ruolo, revision))}/> : null}
         {scheda === 'documenti' ? <DocumentiPat fascicoloId={fascicoloId} documenti={quadro.documenti} onPreview={onPreview} onCambiati={async () => { await ricarica(); onDocumenti?.() }} onSalva={async (id, ruolo, descr) => aggiorna(await patApi.documento(fascicoloId, tipo, id, ruolo, descr))}/> : null}
         {scheda === 'riepilogo' ? <RiepilogoDepositi fascicoloId={fascicoloId} tipo={tipo} tipi={catalogo?.depositi || []} depositi={quadro.depositi} onAggiorna={() => { void ricarica(); onDocumenti?.() }}/> : null}
       </div>

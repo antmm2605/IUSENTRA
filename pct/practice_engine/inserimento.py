@@ -3,10 +3,32 @@
 from __future__ import annotations
 
 import json
+import sqlite3
+from pathlib import Path
 from dataclasses import asdict
 from typing import Any
 
 from .models import AuditEvent, SlotStatus, new_id, utc_now
+
+
+def assicura_schema_practice_engine(studio_db: Any) -> None:
+    sql_dir = Path(__file__).resolve().parents[1] / "sql"
+    is_postgres = getattr(studio_db, "backend_kind", "sqlite") == "postgresql"
+    migration = sql_dir / ("20260504_practice_engine_postgres.sql" if is_postgres else "20260504_practice_engine.sql")
+    script = migration.read_text(encoding="utf-8")
+    if is_postgres:
+        with studio_db.raw_conn.cursor() as cursor:
+            cursor.execute(script)
+        studio_db.raw_conn.commit()
+        return
+    studio_db.conn.executescript(script)
+    studio_db.conn.commit()
+
+
+def _manca_tabella_audit(errore: Exception) -> bool:
+    if isinstance(errore, sqlite3.OperationalError):
+        return "no such table: practice_audit_events" in str(errore)
+    return (getattr(errore, "sqlstate", None) or getattr(errore, "pgcode", None)) == "42P01"
 
 
 def _json_dump(value: Any) -> str:
@@ -60,8 +82,16 @@ def registra_consultazione_documento(
     event = AuditEvent(new_id("audit"), fascicolo_id, event_type, actor=actor, message=message, payload=payload)
     conn = studio_db.conn
     transazione = getattr(studio_db, "raw_conn", None) or conn
+    riga = asdict(event)
     try:
-        inserisci_audit(conn, asdict(event))
+        try:
+            inserisci_audit(conn, riga)
+        except Exception as errore:
+            if not _manca_tabella_audit(errore):
+                raise
+            transazione.rollback()
+            assicura_schema_practice_engine(studio_db)
+            inserisci_audit(conn, riga)
         transazione.commit()
     except Exception:
         transazione.rollback()

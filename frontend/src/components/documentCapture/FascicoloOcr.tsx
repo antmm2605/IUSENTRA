@@ -52,16 +52,17 @@ function etichettaDocumento(documento: DocumentoRiconoscibile): string {
  * nuovo: si legge quello, che è il testo esatto dell'autore, e il motore ottico
  * resta per le pagine che sono immagini.
  */
-export default function FascicoloOcr({ fascicoloId, reference, onSaved, onError }: {
+export default function FascicoloOcr({ fascicoloId, reference, documentoIniziale, onSaved, onError }: {
   fascicoloId: string
   reference: string
+  documentoIniziale?: string
   onSaved: (message?: string) => void
   onError: (message: string) => void
 }) {
-  const [aperto, setAperto] = useState(false)
+  const [aperto, setAperto] = useState(Boolean(documentoIniziale))
   const [scelta, setScelta] = useState<Scelta>('fascicolo')
   const [documenti, setDocumenti] = useState<DocumentoRiconoscibile[]>([])
-  const [documentoId, setDocumentoId] = useState('')
+  const [documentoId, setDocumentoId] = useState(documentoIniziale || '')
   const [file, setFile] = useState<File | null>(null)
   const [nome, setNome] = useState('')
   const [pagine, setPagine] = useState<PaginaRiconosciuta[]>([])
@@ -86,13 +87,19 @@ export default function FascicoloOcr({ fascicoloId, reference, onSaved, onError 
       const elenco = await elencaDocumentiRiconoscibili(fascicoloId)
       if (!vivo.current) return
       setDocumenti(elenco)
-      setDocumentoId((corrente) => (elenco.some((voce) => voce.id === corrente) ? corrente : elenco[0]?.id || ''))
+      const inizialeDisponibile = elenco.some((voce) => voce.id === documentoIniziale)
+      setDocumentoId((corrente) => {
+        if (elenco.some((voce) => voce.id === corrente)) return corrente
+        if (documentoIniziale) return inizialeDisponibile ? documentoIniziale : ''
+        return elenco[0]?.id || ''
+      })
+      if (documentoIniziale && !inizialeDisponibile) setErrore('Il documento indicato non è disponibile per il riconoscimento.')
     } catch (causa) {
       if (vivo.current) setErrore(messaggio(causa, 'Elenco dei documenti non disponibile.'))
     } finally {
       if (vivo.current) setOccupato('')
     }
-  }, [fascicoloId])
+  }, [documentoIniziale, fascicoloId])
 
   useEffect(() => { if (aperto) void caricaDocumenti() }, [aperto, caricaDocumenti])
 
@@ -306,7 +313,8 @@ export default function FascicoloOcr({ fascicoloId, reference, onSaved, onError 
           <label className="iu-fascicolo-ocr__campo">
             <span>Documento</span>
             <select value={documentoId} disabled={lavorando || !documenti.length} onChange={(evento) => { setDocumentoId(evento.target.value); azzera() }}>
-              {documenti.length ? null : <option value="">Nessun documento riconoscibile in questo fascicolo</option>}
+              {!documenti.length ? <option value="">Nessun documento riconoscibile in questo fascicolo</option>
+                : !documentoId ? <option value="">Scegli un documento</option> : null}
               {documenti.map((documento) => <option key={documento.id} value={documento.id}>{etichettaDocumento(documento)}</option>)}
             </select>
           </label>

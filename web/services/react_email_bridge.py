@@ -442,6 +442,7 @@ def _pec_audit_all_summaries(
     include_details: bool = True,
     fascicolo_id: str = "",
     numero_rg: str = "",
+    tutti: bool = False,
 ) -> list[dict[str, Any]]:
     if not include_telematic:
         return []
@@ -455,7 +456,7 @@ def _pec_audit_all_summaries(
         summaries: list[dict[str, Any]] = []
         # Il fascicolo usa il collegamento SQL governato, mai il solo testo RG.
         # Percorrere tutte le pagine della pratica senza troncare a 200 PEC.
-        if fascicolo_id or numero_rg:
+        if fascicolo_id or numero_rg or tutti:
             rows = []
             with repo.connect() as snapshot:
                 snapshot.execute("BEGIN")
@@ -494,7 +495,7 @@ def _pec_audit_all_summaries(
             )
         return summaries
     except Exception:
-        if fascicolo_id:
+        if fascicolo_id or tutti:
             raise
         return []
 
@@ -1057,8 +1058,8 @@ def _format_time(value: Any) -> str:
 
 def _normalise_folder(value: Any) -> str:
     raw = _enum_value(value).upper()
-    if raw == 'TUTTE':
-        return 'TUTTE'
+    if raw in {'TUTTE', 'BOZZE'}:
+        return raw
     if raw == CartellaEmail.INVIATI or raw in {"SENT", "SENT ITEMS", "POSTA INVIATA"}:
         return CartellaEmail.INVIATI
     if raw == CartellaEmail.CESTINO or raw in {"TRASH", "DELETED", "DELETED ITEMS", "POSTA ELIMINATA"}:
@@ -1268,8 +1269,9 @@ def build_react_email_detail_payload(
     settings_path: str = "/impostazioni?tab=pec",
     include_telematic: bool = True,
     tenant_id: str = "default",
+    allow_initialize: bool = True,
 ) -> dict[str, Any] | None:
-    gestore = create_email_mailbox(db_path=db_path, load_catalog=False)
+    gestore = create_email_mailbox(db_path=db_path, load_catalog=False, allow_initialize=allow_initialize)
     email_obj = gestore.get_readonly(id_email) if isinstance(gestore, GestioneEmailSQL) else gestore.get(id_email)
     if not email_obj:
         return None
@@ -1310,6 +1312,20 @@ def build_react_email_detail_payload(
     }
 
 
+def fascicolo_email_archiviate(fascicolo: Any) -> list[dict[str, str]]:
+    """Messaggi EML presenti tra i documenti correnti del fascicolo."""
+    fid = quote(str(fascicolo.id), safe="")
+    return [
+        {"id": doc.id, "name": doc.nome,
+         "href": f"/fascicoli/{fid}/documenti/{quote(doc.id, safe='')}/visualizza"}
+        for doc in getattr(fascicolo, "documenti", [])
+        if not getattr(doc, "eliminato_il", "") and any(
+            str(getattr(doc, field, "") or "").lower().endswith(".eml")
+            for field in ("percorso", "nome_originale", "nome")
+        )
+    ]
+
+
 def build_react_email_payload(
     *,
     db_path: str,
@@ -1338,13 +1354,17 @@ def build_react_email_payload(
     limit: int = DEFAULT_EMAIL_PAGE_LIMIT,
     offset: int = 0,
     fascicolo_id: str = "",
+    oggetto: str = "",
+    mittente: str = "",
+    sola_lettura: bool = False,
 ) -> dict[str, Any]:
     gestore = create_email_mailbox(
-        db_path=db_path, load_catalog=not (include_telematic or fascicolo_id), allow_initialize=not fascicolo_id,
+        db_path=db_path, load_catalog=not (include_telematic or fascicolo_id or sola_lettura),
+        allow_initialize=not (fascicolo_id or sola_lettura),
     )
     lettura_mirata = bool(fascicolo_id) and isinstance(gestore, GestioneEmailSQL)
     lettura_pec_sql = include_telematic and isinstance(gestore, GestioneEmailSQL)
-    if not (lettura_mirata or lettura_pec_sql):
+    if not (lettura_mirata or lettura_pec_sql or sola_lettura):
         _sync_inviati_da_messaggi(gestore, messaggi_db)
     base = "/" + str(base_path or "/email").strip("/")
     sync_href = sync_path or f"{base}/sincronizza"
@@ -1385,10 +1405,15 @@ def build_react_email_payload(
         emails = gestore.filtra_messaggi(all_emails, **filtri)
         stats = {}
         large_mailbox = True  # I profili persistiti del fascicolo sono già caricati.
-    elif lettura_pec_sql:
+    elif lettura_pec_sql or (sola_lettura and isinstance(gestore, GestioneEmailSQL)):
         # L’inviata si sincronizza nel worker. La pagina legge un solo catalogo SQL.
         records = gestore.repository.load(update_original=False)
         all_emails = [EmailRicevuta.from_dict(record) for record in records.values()]
+        emails = gestore.filtra_messaggi(all_emails, **filtri)
+        stats = gestore.statistiche_messaggi(all_emails)
+        large_mailbox = len(all_emails) > 80
+    elif sola_lettura:
+        all_emails = list(gestore._carica().values())
         emails = gestore.filtra_messaggi(all_emails, **filtri)
         stats = gestore.statistiche_messaggi(all_emails)
         large_mailbox = len(all_emails) > 80
@@ -1436,6 +1461,19 @@ def build_react_email_payload(
             "cestino": folder_counts[CartellaEmail.CESTINO],
             "non_lette": sum(getattr(item, "stato", "") == StatoEmail.NON_LETTA for item in all_emails),
         }
+    oggetto_norm = _normalise_search(oggetto)
+    mittente_norm = _normalise_search(mittente)
+    filtra_intestazioni = bool(oggetto_norm or mittente_norm)
+
+    def intestazioni_corrispondono(subject: Any, *senders: Any) -> bool:
+        return (not oggetto_norm or oggetto_norm in _normalise_search(subject)) and (
+            not mittente_norm or any(mittente_norm in _normalise_search(sender) for sender in senders)
+        )
+
+    if filtra_intestazioni:
+        emails = [email_obj for email_obj in emails if intestazioni_corrispondono(
+            email_obj.oggetto, email_obj.mittente, email_obj.mittente_nome,
+        )]
     if solo_pst and include_telematic:
         emails = [email_obj for email_obj in emails if (
             getattr(email_obj, 'e_pst', False)
@@ -1504,8 +1542,8 @@ def build_react_email_payload(
         db_path,
         tenant_id=tenant_id,
         include_telematic=include_telematic,
-        include_details=not large_mailbox,
-        fascicolo_id=fascicolo_id,
+        include_details=not (large_mailbox or filtra_intestazioni),
+        fascicolo_id=fascicolo_id, tutti=filtra_intestazioni,
     )
     known_audit_ids = {item["id"] for item in all_audit_summaries}
     audit_only_summaries = [
@@ -1513,6 +1551,12 @@ def build_react_email_payload(
         if str(item.get("message_id_header") or "").strip() not in email_headers
         and (not fascicolo_id or item.get("linked_fascicolo_id") == fascicolo_id)
     ]
+    if filtra_intestazioni:
+        audit_only_summaries = [
+            item for item in audit_only_summaries
+            if (headers := (item.get("metadata") or {}).get("headers") or {})
+            and intestazioni_corrispondono(headers.get("subject"), headers.get("from"))
+        ]
     audit_folder_counts = Counter(_normalise_folder(item.get("folder") or CartellaEmail.INBOX)
                                   for item in audit_only_summaries)
     audit_only_filtered_summaries = [
@@ -1616,6 +1660,7 @@ def build_react_email_payload(
                 _facet('TUTTE', 'Tutte', int(stats.get('totale', len(all_emails)) or 0) + len(audit_only_summaries)),
                 _facet(CartellaEmail.INBOX, "In arrivo", int(stats.get("inbox", 0)) + audit_folder_counts[CartellaEmail.INBOX]),
                 _facet(CartellaEmail.INVIATI, "Inviati", int(stats.get("inviati", 0)) + audit_folder_counts[CartellaEmail.INVIATI]),
+                _facet("BOZZE", "Bozze", int(stats.get("bozze", 0) or 0)),
                 _facet(CartellaEmail.CESTINO, "Cestino", int(stats.get("cestino", 0)) + audit_folder_counts[CartellaEmail.CESTINO]),
             ],
             "statuses": [

@@ -52,6 +52,7 @@ export type OfficeRow = {
   id: string
   codice: string
   codiceMinistero: string
+  codicePortale?: string
   nome: string
   descrizione: string
   tipo: string
@@ -468,6 +469,7 @@ function normaliseOffice(value: unknown, index: number): OfficeRow {
     id: text(item.id, `ufficio-${index}`),
     codice: text(item.codice),
     codiceMinistero: text(item.codiceMinistero ?? item.codice_ministero),
+    codicePortale: text(item.codicePortale),
     nome: display(item.nome, 'Ufficio giudiziario'),
     descrizione: display(item.descrizione ?? item.descrizioneMinistero ?? item.descrizione_ministero),
     tipo: display(item.tipo, 'ALTRO'),

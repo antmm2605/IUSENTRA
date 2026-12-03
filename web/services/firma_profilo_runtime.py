@@ -8,6 +8,9 @@ che non viene salvata.
 
 from __future__ import annotations
 
+from dataclasses import asdict
+from hashlib import sha256
+import json
 from typing import Any
 
 from flask import g
@@ -93,10 +96,35 @@ def payload_personale(gestore: Any = None) -> dict[str, Any]:
     }
 
 
-def salva_personale(dati: dict[str, Any], gestore: Any = None) -> tuple[dict[str, Any], int]:
+def _revisione_firma_personale(firma_studio: Any, profilo: dict | None) -> str:
+    snapshot = [asdict(firma_studio), profilo]
+    return sha256(json.dumps(snapshot, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def firma_personale_per_modifica() -> tuple[str, str]:
+    gestore = _gestore_config()
+    profilo = _archivio(gestore).leggi(str(_utente().id))
+    canale = (profilo or {}).get("backend_preferito", "studio")
+    return canale, _revisione_firma_personale(gestore.config.firma, profilo)
+
+
+def salva_personale(
+    dati: dict[str, Any], gestore: Any = None, *, revisione_attesa: str | None = None,
+) -> tuple[dict[str, Any], int]:
+    from pct.prima_nota_transition import prima_nota_source_lock
+    from web.blueprints.impostazioni import _studio_config_path
+
+    percorso = gestore.percorso if gestore is not None else _studio_config_path()
+    with prima_nota_source_lock(percorso):
+        gestore = gestore or _gestore_config()
+        return _salva_personale(dati, gestore, revisione_attesa=revisione_attesa)
+
+
+def _salva_personale(
+    dati: dict[str, Any], gestore: Any, *, revisione_attesa: str | None = None,
+) -> tuple[dict[str, Any], int]:
     from web.services.impostazioni_firma import valida_gestore
 
-    gestore = gestore or _gestore_config()
     utente = _utente()
     utente_id = str(getattr(utente, "id", "") or "")
     if not utente_id:
@@ -107,10 +135,14 @@ def salva_personale(dati: dict[str, Any], gestore: Any = None) -> tuple[dict[str
     if canale not in CANALI_PERSONALI:
         return {"ok": False, "message": "Canale di firma non valido.", "errors": {"canale": "Scegli dispositivo, firma remota o la firma dello studio."}}, 400
     archivio = _archivio(gestore)
+    firma_studio = gestore.config.firma
+    if revisione_attesa is not None:
+        profilo = archivio.leggi(utente_id)
+        if _revisione_firma_personale(firma_studio, profilo) != revisione_attesa:
+            return {"ok": False, "message": "La configurazione di firma è cambiata. Riapri la proposta."}, 409
     if canale == "studio":
         archivio.rimuovi(utente_id)
         return {"ok": True, "message": "Userai la firma impostata per lo studio.", "profilo": payload_personale(gestore)}, 200
-    firma_studio = gestore.config.firma
     campi, errori = valida_gestore(dati, firma_studio, canale)
     if errori:
         return {"ok": False, "message": "Controlla la tua firma.", "errors": errori}, 400

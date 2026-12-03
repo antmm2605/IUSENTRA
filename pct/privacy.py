@@ -14,6 +14,12 @@ from pathlib import Path
 from typing import Optional, List
 from dataclasses import dataclass, field, asdict
 
+from pct.sync import FileLock
+
+
+class TrattamentoModificato(ValueError):
+    """La voce del registro è cambiata dopo la proposta."""
+
 
 @dataclass
 class TrattamentoDati:
@@ -37,6 +43,12 @@ class TrattamentoDati:
     note: str = ""
     creato_il: str = field(default_factory=lambda: datetime.now().isoformat())
     modificato_il: str = field(default_factory=lambda: datetime.now().isoformat())
+
+    @property
+    def revisione(self) -> str:
+        from hashlib import sha256
+
+        return sha256(json.dumps(self.to_dict(), sort_keys=True).encode("utf-8")).hexdigest()
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -64,11 +76,12 @@ class GestioneTrattamenti:
         self.db_path.parent.mkdir(parents=True, exist_ok=True)
         self._studio_db = studio_db
         self._trattamenti: dict[str, TrattamentoDati] = {}
-        self._carica()
-        if not self._trattamenti:
-            self._crea_default()
+        with FileLock(str(self.db_path)):
+            self._carica()
+            if not self._trattamenti:
+                self._crea_default()
 
-    def _carica(self):
+    def _carica(self, *, rigoroso=False):
         if self._studio_db is not None:
             try:
                 rows = self._studio_db.conn.execute(
@@ -82,15 +95,20 @@ class GestioneTrattamenti:
                             t = TrattamentoDati.from_dict(json.loads(dati))
                             self._trattamenti[t.id] = t
                         except Exception:
-                            pass
+                            if rigoroso:
+                                raise
             except Exception:
+                if rigoroso:
+                    raise
                 self._trattamenti = {}
             return
         from pct import cache as _cache
         try:
-            raw = _cache.load(self.db_path)
+            raw = json.loads(self.db_path.read_text(encoding="utf-8")) if rigoroso else _cache.load(self.db_path)
             self._trattamenti = {k: TrattamentoDati.from_dict(v) for k, v in raw.items()}
         except Exception:
+            if rigoroso:
+                raise
             self._trattamenti = {}
 
     def _salva(self):
@@ -173,23 +191,36 @@ class GestioneTrattamenti:
     def nuovo(self, **campi) -> TrattamentoDati:
         t = TrattamentoDati(**{k: v for k, v in campi.items()
                                if k in TrattamentoDati.__dataclass_fields__})
-        self._trattamenti[t.id] = t
-        self._salva()
+        with FileLock(str(self.db_path)):
+            self._carica(rigoroso=True)
+            if t.id in self._trattamenti:
+                return self._trattamenti[t.id]
+            self._trattamenti[t.id] = t
+            self._salva()
         return t
 
-    def aggiorna(self, id_t: str, **campi) -> TrattamentoDati:
-        t = self._get_o_errore(id_t)
-        for k, v in campi.items():
-            if hasattr(t, k):
-                setattr(t, k, v)
-        t.modificato_il = datetime.now().isoformat()
-        self._salva()
+    def aggiorna(self, id_t: str, *, revisione_attesa: str = "", **campi) -> TrattamentoDati:
+        with FileLock(str(self.db_path)):
+            self._carica(rigoroso=True)
+            t = self._get_o_errore(id_t)
+            if revisione_attesa and t.revisione != revisione_attesa:
+                raise TrattamentoModificato("Il trattamento è cambiato. Riapri la proposta.")
+            for k, v in campi.items():
+                if hasattr(t, k):
+                    setattr(t, k, v)
+            t.modificato_il = datetime.now().isoformat()
+            self._salva()
         return t
 
-    def elimina(self, id_t: str) -> None:
-        self._get_o_errore(id_t)
-        del self._trattamenti[id_t]
-        self._salva()
+    def elimina(self, id_t: str, *, revisione_attesa: str = "") -> TrattamentoDati:
+        with FileLock(str(self.db_path)):
+            self._carica(rigoroso=True)
+            voce = self._get_o_errore(id_t)
+            if revisione_attesa and voce.revisione != revisione_attesa:
+                raise TrattamentoModificato("Il trattamento è cambiato. Riapri la proposta.")
+            del self._trattamenti[id_t]
+            self._salva()
+            return voce
 
     def get(self, id_t: str) -> Optional[TrattamentoDati]:
         return self._trattamenti.get(id_t)

@@ -448,6 +448,20 @@ class GestioneCondivisioni:
             return n
         return 0
 
+    def piano_pulizia_scaduti(self) -> dict[str, list]:
+        """Identità e scadenza delle voci che la pulizia nativa rimuoverebbe."""
+        return {
+            "cartelle": sorted(
+                [id_c, a.id_utente, a.data_scadenza] for id_c, c in self._cartelle.items()
+                for a in c.accessi if a.is_scaduto
+            ),
+            "fascicoli": sorted(
+                [id_f, a.id_utente, a.data_scadenza] for id_f, f in self._fascicoli.items()
+                for a in f.accessi if a.is_scaduto
+            ),
+            "link": sorted([ident, link.scade_il] for ident, link in self._link.items() if not link.is_valido),
+        }
+
     def revoca_scaduti(self) -> int:
         """
         Rimuove automaticamente tutti gli accessi scaduti (cartelle + fascicoli).

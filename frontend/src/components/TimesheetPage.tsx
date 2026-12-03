@@ -13,6 +13,7 @@ import { todayInRome } from '../pages/daily-plan/DailyPlanDateControls'
 import { useOperationalRefresh } from '../hooks/useOperationalRefresh'
 import { publishMutationRefresh } from '../operationalRefresh'
 import { CampoData } from '../ui/CampoData'
+import { bozzeTimesheetLex } from '../timesheetLex'
 
 function csrfToken(): string {
   return document.querySelector<HTMLMetaElement>('meta[name="csrf-token"]')?.content || ''
@@ -44,7 +45,7 @@ function TrackingProposalsSection({ proposals, onDone }:{proposals:TrackingPropo
     } finally { setBusyId('') }
   }
   return (
-    <section className="iu-timesheet-proposals" aria-label="Proposte dal tracking passivo">
+    <section className="iu-timesheet-proposals" id="proposta-timesheet" aria-label="Proposte dal tracking passivo">
       <header>
         <span><Clock3 size={17}/> Tempo rilevato automaticamente</span>
         <small>Sessioni di lavoro rilevate dalle attività registrate: conferma per creare la voce timesheet (art. 22-bis D.M. 55/2014) o scarta.</small>
@@ -138,7 +139,9 @@ function FilterBar({ data, onFilter }: { data: TimesheetData; onFilter: (filters
 }
 
 function NewEntryForm({ data, onDone }: { data: TimesheetData; onDone: () => Promise<void> }) {
-  const [billable, setBillable] = useState(true)
+  const [bozzaId] = useState(() => new URLSearchParams(window.location.search).get('bozza_lex') || '')
+  const [bozza, setBozza] = useState(() => bozzeTimesheetLex.leggi(bozzaId))
+  const [billable, setBillable] = useState(bozza?.fatturabile ?? true)
   return (
     <section className="iu-timesheet-panel">
       <div className="iu-timesheet-panel__head">
@@ -147,20 +150,26 @@ function NewEntryForm({ data, onDone }: { data: TimesheetData; onDone: () => Pro
           <h2>Registra tempo</h2>
         </div>
       </div>
-      <JsonPostForm className="iu-timesheet-form" action={data.actions.create} successMessage="Attività salvata." onSuccess={async (_result, form) => { await onDone(); form.reset(); setBillable(true) }}>
+      <JsonPostForm className="iu-timesheet-form" action={data.actions.create} successMessage="Attività salvata." onSuccess={async (_result, form) => {
+        bozzeTimesheetLex.rimuovi(bozzaId)
+        setBozza(null)
+        form.reset()
+        setBillable(true)
+        await onDone()
+      }}>
         <input type="hidden" name="_csrf_token" value={csrfToken()} />
         <input type="hidden" name="from_page" value="timesheet" />
         <label className="wide">
           <span>Descrizione</span>
-          <input name="descrizione" required maxLength={300} placeholder="Attività svolta" />
+          <input key={bozza ? "bozza" : "manuale"} name="descrizione" defaultValue={bozza?.descrizione || ""} required maxLength={300} placeholder="Attività svolta" />
         </label>
         <label>
           <span>Minuti</span>
-          <input name="minuti" type="number" min="1" step="1" required defaultValue="30" />
+          <input key={bozza ? "bozza" : "manuale"} name="minuti" type="number" min="1" step="1" required defaultValue={bozza?.minuti ?? 30} />
         </label>
         <label>
           <span>Data attività</span>
-          <CampoData name="data_attivita" defaultValue={todayInRome()} />
+          <CampoData key={bozza ? "bozza" : "manuale"} name="data_attivita" defaultValue={bozza?.data || todayInRome()} />
         </label>
         <label>
           <span>Cliente</span>
@@ -200,13 +209,21 @@ function NewEntryForm({ data, onDone }: { data: TimesheetData; onDone: () => Pro
 }
 
 function StatusForm({ entry, data, onDone }: { entry: TimesheetEntry; data: TimesheetData; onDone: () => Promise<void> }) {
+  const params = new URLSearchParams(window.location.search)
+  const statoLex = params.get('lex_stato') || ''
+  const proposta = params.get('id_voce') === entry.id && params.has('lex_revisione')
+  const valida = proposta && params.get('lex_revisione') === entry.revision
+    && data.options.statuses.some((status) => status.value === statoLex)
   return (
     <JsonPostForm className="iu-timesheet-status" action={entry.stateAction} successMessage="Stato salvato." onSuccess={onDone}>
       <input type="hidden" name="revision" value={entry.revision} />
       <input type="hidden" name="_csrf_token" value={csrfToken()} />
       <input type="hidden" name="id_cliente" value={data.filters.id_cliente || entry.idCliente} />
       <input type="hidden" name="id_fascicolo" value={data.filters.id_fascicolo || entry.idFascicolo} />
-      <select name="stato" defaultValue={entry.status} aria-label={`Stato ${entry.description}`}>
+      {proposta ? <small role="status">{valida
+        ? 'Stato proposto da Lex. Verifica e aggiorna la voce.'
+        : 'La voce è cambiata. Riapri la proposta da Lex per aggiornarla.'}</small> : null}
+      <select name="stato" defaultValue={valida ? statoLex : entry.status} aria-label={`Stato ${entry.description}`}>
         {data.options.statuses.map((status) => <option value={status.value} key={status.value}>{status.label}</option>)}
       </select>
       <button type="submit">Aggiorna</button>
@@ -224,7 +241,7 @@ function EntryList({ data, onDone }: { data: TimesheetData; onDone: () => Promis
   return (
     <section className="iu-timesheet-list" aria-label="Voci timesheet">
       {data.entries.map((entry) => (
-        <article className="iu-timesheet-entry" key={entry.id}>
+        <article className="iu-timesheet-entry" id={new URLSearchParams(window.location.search).get('id_voce') === entry.id ? 'voce-timesheet' : undefined} key={entry.id}>
           <div>
             <span className="iu-timesheet-entry__date"><CalendarDays size={14}/>{entry.dateLabel}</span>
             <h3 data-allow-technical-text="true">{entry.description}</h3>
@@ -245,7 +262,7 @@ function EntryList({ data, onDone }: { data: TimesheetData; onDone: () => Promis
             <Badge tone={entry.billable ? 'success' : 'neutral'}>{entry.billableLabel}</Badge>
             {entry.origin ? <small>Origine: {entry.origin}</small> : null}
             {entry.notes ? <small data-allow-technical-text="true">{entry.notes}</small> : null}
-            <StatusForm entry={entry} data={data} onDone={onDone} />
+            <StatusForm key={entry.revision} entry={entry} data={data} onDone={onDone} />
           </div>
         </article>
       ))}
@@ -255,11 +272,13 @@ function EntryList({ data, onDone }: { data: TimesheetData; onDone: () => Promis
 
 function BillingPanel({ data, onDone }: { data: TimesheetData; onDone: () => Promise<void> }) {
   const eligible = useMemo(() => data.entries.filter((entry) => entry.eligibleForInvoice), [data.entries])
-  const [selected, setSelected] = useState<string[]>(data.billing.entryIds)
+  const revisioneLex = new URLSearchParams(window.location.search).get('lex_parcella')
+  const propostaValida = revisioneLex === null || revisioneLex === data.billing.revision
+  const [selected, setSelected] = useState<string[]>(propostaValida ? data.billing.entryIds : [])
   useEffect(() => setSelected(current => current.filter(id => data.billing.entryIds.includes(id))), [data.billing.entryIds])
   const toggle = (id: string) => setSelected((current) => current.includes(id) ? current.filter((item) => item !== id) : [...current, id])
   return (
-    <section className="iu-timesheet-panel">
+    <section className="iu-timesheet-panel" id="parcella-timesheet">
       <div className="iu-timesheet-panel__head">
         <div>
           <span className="iu-timesheet-kicker"><Banknote size={15}/> Parcella</span>
@@ -267,6 +286,9 @@ function BillingPanel({ data, onDone }: { data: TimesheetData; onDone: () => Pro
         </div>
         <a href={data.actions.billing}>Apri fatturazione</a>
       </div>
+      {revisioneLex !== null && !propostaValida ? (
+        <p role="status">Le voci della proposta sono cambiate. Riapri la richiesta da Lex per aggiornarle.</p>
+      ) : null}
       {eligible.length ? (
         <JsonPostForm className="iu-timesheet-billing" action={data.billing.action} successMessage="Parcella creata." onSuccess={async result => {
           await onDone()
@@ -275,6 +297,9 @@ function BillingPanel({ data, onDone }: { data: TimesheetData; onDone: () => Pro
           <input type="hidden" name="_csrf_token" value={csrfToken()} />
           <input type="hidden" name="id_cliente" value={data.billing.idCliente} />
           <input type="hidden" name="id_fascicolo" value={data.billing.idFascicolo} />
+          {revisioneLex !== null ? <input type="hidden" name="entry_revisions" value={JSON.stringify(
+            Object.fromEntries(eligible.filter(entry => selected.includes(entry.id)).map(entry => [entry.id, entry.revision])),
+          )}/> : null}
           <p>{data.billing.count} voci eleggibili, {data.billing.hoursLabel}, valore {data.billing.valueLabel}.</p>
           <div className="iu-timesheet-billing__checks">
             {eligible.map((entry) => (
@@ -288,7 +313,7 @@ function BillingPanel({ data, onDone }: { data: TimesheetData; onDone: () => Pro
             <span>Data scadenza</span>
             <CampoData name="data_scadenza" />
           </label>
-          <button type="submit" disabled={!selected.length}>Genera parcella da voci validate</button>
+          <button type="submit" disabled={!selected.length || !propostaValida}>Genera parcella da voci validate</button>
         </JsonPostForm>
       ) : (
         <div className="iu-timesheet-empty small">
@@ -387,6 +412,9 @@ export function TimesheetPage() {
       {loadError ? <button type="button" onClick={() => { void refreshEntries().catch(() => undefined) }}>Riprova aggiornamento</button> : null}
       <FilterBar key={JSON.stringify(data.filters)} data={data} onFilter={filterEntries} />
 
+      {new URLSearchParams(window.location.search).has('id_proposta') ? (
+        <a className="iu-button" href="/timesheet#proposta-timesheet">Mostra tutte le proposte</a>
+      ) : null}
       <TrackingProposalsSection proposals={data.trackingProposals} onDone={refreshEntries} />
 
       <section className="iu-timesheet-layout">

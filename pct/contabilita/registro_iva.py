@@ -51,6 +51,7 @@ def registro_fatture_emesse(fatturazione: Any, anno: int, *, periodicita: str = 
         if not split:
             periodi[periodo] = round(periodi.get(periodo, 0.0) + iva, 2)
         righe.append({
+            "id": getattr(p, "id", ""), "fascicolo": getattr(p, "id_fascicolo", ""),
             "numero": p.numero, "data": p.data_emissione, "cliente": getattr(p, "id_cliente", ""),
             "imponibile": round(float(p.imponibile), 2), "cassa_forense": round(float(p.cassa_forense), 2),
             "aliquota_iva": float(p.aliquota_iva) if p.iva_applicabile else 0.0, "iva": iva,

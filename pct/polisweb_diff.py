@@ -209,9 +209,18 @@ class GestioneDiffRegistro:
         self._salva()
         return differenze
 
-    def storico(self, fascicolo_id: str, *, limite: int = 20) -> list[dict[str, Any]]:
+    def storico(self, fascicolo_id: str, *, limite: int | None = 20) -> list[dict[str, Any]]:
         rows = list(self._dati["differenze"].get(fascicolo_id) or [])
-        return list(reversed(rows))[: max(1, limite)]
+        ordinate = list(reversed(rows))
+        return ordinate if limite is None else ordinate[:max(1, limite)]
+
+    def eventi_ultima_lettura(self, fascicolo_id: str) -> list[dict[str, str]]:
+        snapshot = self._dati["snapshots"].get(fascicolo_id) or {}
+        eventi = [
+            {"messaggio": _etichetta(chiave), "dataCorrente": data}
+            for chiave, date in snapshot.items() for data in date
+        ]
+        return sorted(eventi, key=lambda evento: (evento["dataCorrente"], evento["messaggio"]))
 
     def ha_snapshot(self, fascicolo_id: str) -> bool:
         return fascicolo_id in self._dati["snapshots"]

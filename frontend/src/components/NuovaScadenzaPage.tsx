@@ -28,6 +28,7 @@ import {
 import type { Tone } from '../data'
 import { sanitizeDisplayText } from '../displayText'
 import { redirectAfterSuccess, submitFormJson } from '../formSubmit'
+import { bozzeScadenzaLex } from '../scadenzaLex'
 import { Badge } from './dashboard'
 import './NuovaScadenzaPage.css'
 import { CampoData } from '../ui/CampoData'
@@ -110,6 +111,7 @@ type OfficeModeOption = {
 type ContextPayload = {
   mode?: 'new' | 'edit'
   id_scadenza?: string
+  manual_date_revision?: string
   preset_list?: DeadlinePreset[]
   profili_termine?: DeadlineProfile[]
   tipi?: SelectOption[]
@@ -236,16 +238,16 @@ async function safeJson(response: Response): Promise<unknown> {
   }
 }
 
-function initialForm(): DeadlineForm {
+function initialForm(bozza: ReturnType<typeof bozzeScadenzaLex.leggi>): DeadlineForm {
   const params = new URLSearchParams(window.location.search)
-  const requestedType = (params.get('tipo') || '').toUpperCase()
+  const requestedType = (bozza ? 'ALTRO' : params.get('tipo') || '').toUpperCase()
   return {
-    titolo: params.get('titolo') ?? '',
+    titolo: bozza?.titolo ?? params.get('titolo') ?? '',
     tipo: fallbackTypes.some((item) => item.value === requestedType) ? requestedType as DeadlineType : 'UDIENZA',
     preset: params.get('preset') ?? '',
     deadline_profile_code: params.get('deadline_profile_code') ?? '',
     source_event_at: params.get('source_event_at') ?? '',
-    data_scadenza: params.get('data_scadenza') ?? '',
+    data_scadenza: bozza?.data ?? params.get('data_scadenza') ?? '',
     data_decorrenza: params.get('data_decorrenza') ?? '',
     perentorio: params.get('perentorio') === '1',
     id_fascicolo: params.get('id_fascicolo') ?? '',
@@ -376,7 +378,17 @@ function OperationalCard({
 
 export function NuovaScadenzaPage() {
   const editId = editDeadlineId()
-  const [form, setForm] = useState<DeadlineForm>(() => initialForm())
+  const idBozzaLex = editId ? '' : new URLSearchParams(window.location.search).get('bozza_lex') || ''
+  const [propostaData] = useState(() => {
+    const params = new URLSearchParams(window.location.search)
+    const data = params.get('lex_nuova_data') || ''
+    const revisione = params.get('lex_revisione') || ''
+    return editId && /^\d{4}-\d{2}-\d{2}$/.test(data) && /^[a-f0-9]{64}$/.test(revisione)
+      ? { data, revisione } : null
+  })
+  const [bozzaLex] = useState(() => bozzeScadenzaLex.leggi(idBozzaLex))
+  const [form, setForm] = useState<DeadlineForm>(() => initialForm(bozzaLex))
+  const savingRef = useRef(false)
   const [context, setContext] = useState<ContextPayload>({})
   const [contextLoading, setContextLoading] = useState(true)
   useBusyActivity(contextLoading, 'Caricamento dei dati della scadenza…')
@@ -424,7 +436,8 @@ export function NuovaScadenzaPage() {
         setForm((current) => ({
           ...current,
           ...Object.fromEntries(
-            Object.entries(next.defaults || {}).filter(([, value]) => value !== undefined && value !== ''),
+            Object.entries(next.defaults || {}).filter(([key, value]) => value !== undefined && value !== ''
+              && (!bozzaLex || !['titolo', 'tipo', 'data_scadenza'].includes(key))),
           ),
           office_patron_name: current.office_patron_name || asText(next.studio?.patron_name),
           office_patron_day: current.office_patron_day || asText(next.studio?.patron_day),
@@ -438,7 +451,7 @@ export function NuovaScadenzaPage() {
     return () => {
       alive = false
     }
-  }, [editId])
+  }, [editId, bozzaLex])
 
   const qualityChecks = useMemo<CheckItem[]>(() => [
     {
@@ -600,20 +613,46 @@ export function NuovaScadenzaPage() {
     }
   }
 
+  const propostaDataCorrente = Boolean(propostaData && context.mode === 'edit'
+    && context.id_scadenza === editId && context.manual_date_revision === propostaData.revisione)
+
+  const salvaDataProposta = async () => {
+    if (!propostaData || !propostaDataCorrente || savingRef.current) return
+    savingRef.current = true
+    setSubmitState({ saving: true, tone: 'neutral', message: 'Salvataggio in corso...' })
+    const body = new FormData()
+    body.set('data_scadenza', propostaData.data)
+    body.set('lex_revisione_data', propostaData.revisione)
+    try {
+      const result = await submitFormJson(writeEndpoint, body)
+      setSubmitState({ saving: false, tone: 'success', message: result.message || 'Data della scadenza aggiornata.' })
+      redirectAfterSuccess(result, cancelHref)
+    } catch (error) {
+      setSubmitState({ saving: false, tone: 'danger', message: error instanceof Error ? error.message : 'Salvataggio non riuscito.' })
+    } finally {
+      savingRef.current = false
+    }
+  }
+
   const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
+    if (savingRef.current) return
     if (!canSubmit) {
       setShowValidation(true)
       setSubmitState({ saving: false, tone: 'danger', message: 'Completa i dati necessari prima del salvataggio.' })
       return
     }
+    savingRef.current = true
     setSubmitState({ saving: true, tone: 'neutral', message: 'Salvataggio in corso...' })
     try {
       const result = await submitFormJson(writeEndpoint, new FormData(event.currentTarget))
+      if (idBozzaLex) bozzeScadenzaLex.rimuovi(idBozzaLex)
       setSubmitState({ saving: false, tone: 'success', message: result.message || 'Scadenza salvata.' })
       redirectAfterSuccess(result, cancelHref)
     } catch (error) {
       setSubmitState({ saving: false, tone: 'danger', message: error instanceof Error ? error.message : 'Salvataggio non riuscito.' })
+    } finally {
+      savingRef.current = false
     }
   }
 
@@ -631,6 +670,19 @@ export function NuovaScadenzaPage() {
         </div>
       </section>
 
+      {idBozzaLex && !bozzaLex ? (
+        <p className="iu-deadline-validation" role="status">La bozza di Lex è scaduta o non è disponibile in questa sessione. Puoi compilare il modulo qui.</p>
+      ) : null}
+      {propostaData && !contextLoading ? (
+        <section className="iu-deadline-card" aria-label="Nuova data proposta da Lex">
+          {propostaDataCorrente ? (
+            <>
+              <p>Data registrata {formatDateLabel(context.defaults?.data_scadenza || '')}. Nuova data proposta {formatDateLabel(propostaData.data)}.</p>
+              <button type="button" className="iu-deadline-ghost" disabled={submitState.saving} onClick={() => void salvaDataProposta()}>Salva nuova data</button>
+            </>
+          ) : <p role="status">La proposta non corrisponde più alla scadenza. Riaprila da Lex.</p>}
+        </section>
+      ) : null}
       <div className="iu-deadline-layout">
         <form className="iu-deadline-form" onSubmit={handleSubmit}>
           <input type="hidden" name="id_cliente" value={form.id_cliente} />

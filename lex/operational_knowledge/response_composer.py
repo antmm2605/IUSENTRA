@@ -842,7 +842,9 @@ class OperationalResponseComposer:
         lines: list[str] = []
         if templates:
             lines.append(f"Template atti compatibili: {len(templates)}.")
-            lines.extend(f"- {_label(row)}" for row in templates[:5])
+            lines.extend(f"- {_row_link(row) or _label(row)}" for row in templates[:5])
+        elif any(result.source_id == "template_atti" and result.ok for result in results):
+            lines.append("Nessun modello corrispondente nel catalogo compilabile.")
         if template_sources:
             lines.append(f"Fonti ufficiali dei modelli: {len(template_sources)} riferimenti documentati.")
             for row in template_sources[:6]:

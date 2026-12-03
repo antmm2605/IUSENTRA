@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import io
 import os
 import re
@@ -844,9 +845,11 @@ def build_pdp_penale_runtime(
             for doc in repo.list_case_documents(str(case_row.get("id") or ""))
         }
         existing_docs = {
-            _normalizza_nome_match_portale(getattr(doc, "nome", "")): doc
-            for doc in (fasc.documenti or [])
-            if getattr(doc, "nome", "")
+            (_normalizza_nome_match_portale(doc.nome), impronta.casefold()): doc
+            for doc in fasc.documenti
+            if doc.nome and not doc.eliminato_il
+            for impronta in (doc.hash_contenuto_sha256 or doc.hash_sha256,)
+            if impronta
         }
         created_local: list[Documento] = []
         linked_module = 0
@@ -860,8 +863,8 @@ def build_pdp_penale_runtime(
                 str(item.get("tipo_atto") or ""),
                 str(item.get("origine") or ""),
             )
-            nome_norm = _normalizza_nome_match_portale(nome)
-            doc_locale = existing_docs.get(nome_norm)
+            identita = (_normalizza_nome_match_portale(nome), hashlib.sha256(payload).hexdigest())
+            doc_locale = existing_docs.get(identita)
             if doc_locale is None:
                 doc_locale = _salva_documento_fascicolo(
                     gf=gf,
@@ -879,8 +882,10 @@ def build_pdp_penale_runtime(
                     data_documento=str(item.get("data_documento") or date.today().isoformat()),
                     firmato=nome.lower().endswith(".p7m"),
                     caricato_da=getattr(g.utente_corrente, "username", ""),
+                    preserva_contenuto_originale=True,
+                    deduplica_per_nome=False,
                 )
-                existing_docs[nome_norm] = doc_locale
+                existing_docs[identita] = doc_locale
                 created_local.append(doc_locale)
             file_path = ""
             try:
@@ -1045,11 +1050,12 @@ def build_pdp_penale_runtime(
             },
         ]
 
-    def _pdp_penale_build_workspace(fasc: Fascicolo, cliente: Optional[Cliente] = None) -> dict[str, Any]:
+    def _pdp_penale_build_workspace(fasc: Fascicolo, cliente: Optional[Cliente] = None, *,
+                                    case_id: str | None = None) -> dict[str, Any]:
         repo = get_pdp_penale()
         gf = get_fascicoli()
         cases = repo.list_cases_for_practice(fasc.id)
-        active_case_id = str(request.args.get("case_id") or "").strip()
+        active_case_id = str(case_id if case_id is not None else request.args.get("case_id") or "").strip()
         active_case = next((row for row in cases if str(row.get("id")) == active_case_id), None)
         if active_case is None and cases:
             active_case = cases[0]

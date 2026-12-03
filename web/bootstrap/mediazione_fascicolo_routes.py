@@ -24,7 +24,7 @@ def register_mediazione_fascicolo_routes(
             raise PermissionError("Fascicolo non accessibile.")
         return gf, fasc, MediazioneProcedimentiRepository(gf._studio_db), user
 
-    def result(repo, fasc, user):
+    def result(repo, fasc, user, *, procedimento_storico=None):
         rows = repo.lista(fasc.id)
         return {"ok": True, "id_fascicolo": fasc.id, "source_of_truth": repo.source_of_truth,
                 "can_write": bool(user.ha_permesso("fascicoli.scrivi")),
@@ -36,7 +36,7 @@ def register_mediazione_fascicolo_routes(
                                        for name, role, cf, lawyer in (
                                            (fasc.nome_cliente, "istante", "", fasc.avvocato_referente),
                                            (fasc.controparte, "invitata", fasc.cf_controparte, fasc.avvocato_controparte)) if name]},
-                "audit": repo.audit(fasc.id), "fonti": FONTI}
+                "audit": repo.audit(fasc.id, procedimento_id=procedimento_storico), "fonti": FONTI}
 
     def error(exc):
         if isinstance(exc, PermissionError):
@@ -63,8 +63,9 @@ def register_mediazione_fascicolo_routes(
                     raise ValueError("Versione del procedimento non valida.")
                 payload = normalizza(body, {d.id for d in fasc.documenti})
                 collega_organismo(payload, previous, app.config)
-                repo.salva(fasc.id, identifier, version, payload, str(user.id))
-            return jsonify(result(repo, fasc, user))
+                salvato = repo.salva(fasc.id, identifier, version, payload, str(user.id))
+                return jsonify({**result(repo, fasc, user), "procedimento_salvato": salvato})
+            return jsonify(result(repo, fasc, user, procedimento_storico=request.args.get("procedimento_storico")))
         except Exception as exc:
             return error(exc)
 

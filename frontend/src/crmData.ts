@@ -258,9 +258,10 @@ export const emptyCrmData: CrmData = {
   accesso: { operatore: '' },
 }
 
-export async function getCrmPage(): Promise<CrmData> {
+export async function getCrmPage(filters: { q?: string; stato?: string; cliente?: string } = {}): Promise<CrmData> {
   try {
-    const response = await fetch('/api/v1/ui/crm', {
+    const query = new URLSearchParams(Object.entries(filters).filter(([, value]) => value))
+    const response = await fetch('/api/v1/ui/crm' + (query.size ? '?' + query.toString() : ''), {
       credentials: 'same-origin',
       headers: { Accept: 'application/json' },
     })

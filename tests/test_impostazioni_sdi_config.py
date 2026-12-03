@@ -132,3 +132,186 @@ def test_schema_settings_config_presente_per_sqlite_postgresql_e_frontend():
     assert "| 'sdi'" in frontend_types
     assert '"sdi"' in bridge
     assert "ConfigSDI" in bridge
+
+
+def test_lex_consulta_stato_sdi_e_pagamenti_senza_credenziali(tmp_path):
+    from tests.test_lex_assistente_context_real_requests import _login, _seed_studio_con_moscato
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        sdi = client.post("/api/v1/ui/impostazioni/sdi", json={
+            "abilitato": True, "modalita": "canale_accreditato", "nome_intermediario": "Intermediario prova",
+            "password": "credenziale-test-da-non-mostrare", "endpoint_trasmissione": "https://sdi.example.test/api",
+            "auto_invio_abilitato": True, "codice_canale": "ABC1234", "username": "utente-prova",
+        })
+        assert sdi.get_json()["ok"], sdi.get_json()
+        pag = client.post("/api/v1/ui/impostazioni/pagamenti", json={
+            "stripe_abilitato": True, "stripe_modo": "test", "stripe_sk_test": "chiave-riservata-di-prova",
+            "bonifico_abilitato": True, "bonifico_iban": "IT60X0542811101000000123456",
+        })
+        assert pag.get_json()["ok"], pag.get_json()
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()["lex_unified_chat"]["renderer_blocks"]
+
+        blocchi_sdi = lex("Mostra lo stato del canale SdI")
+        assert {"label": "Canale configurato", "value": "Sì"} in blocchi_sdi[0]["fields"]
+        assert {"label": "Modalità", "value": "Canale accreditato"} in blocchi_sdi[0]["fields"]
+        assert "credenziale-test-da-non-mostrare" not in repr(blocchi_sdi)
+        blocchi_pagamenti = lex("Mostra i canali di pagamento dello studio")
+        stripe = next(b for b in blocchi_pagamenti if b["title"] == "Stripe")
+        assert {"label": "Stato", "value": "Configurato e attivo"} in stripe["fields"]
+        assert {"label": "Modalità", "value": "test"} in stripe["fields"]
+        assert "chiave-riservata-di-prova" not in repr(blocchi_pagamenti)
+
+        def domanda(testo):
+            response = client.post("/api/assistente/context", json={"question": testo})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def prepara(testo):
+            return domanda(testo)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+
+        conferma = prepara("Disabilita l’invio automatico SdI")
+        assert client.get("/api/v1/ui/impostazioni").get_json()["sdi"]["auto_invio_abilitato"]
+        assert "salvat" in domanda(conferma)["answer"].lower()
+        sdi_salvato = client.get("/api/v1/ui/impostazioni").get_json()["sdi"]
+        assert not sdi_salvato["auto_invio_abilitato"]
+        assert sdi_salvato["username"] == "utente-prova" and sdi_salvato["password"]["present"]
+        assert sdi_salvato["codice_canale"] == "ABC1234"
+
+        datato = prepara("Disabilita Stripe")
+        assert "salvat" in domanda(prepara("Disabilita il bonifico"))["answer"].lower()
+        assert "sono cambiate" in domanda(datato)["answer"]
+        nuovo = prepara("Disabilita Stripe")
+        assert "salvat" in domanda(nuovo)["answer"].lower()
+        configurazione = client.get("/api/v1/ui/impostazioni").get_json()["pagamenti"]
+        assert not configurazione["stripe_abilitato"] and configurazione["stripe_sk_test"]["present"]
+        assert configurazione["bonifico_iban"] == "IT60X0542811101000000123456"
+        assert "non è più valida" in domanda(nuovo)["answer"]
+
+
+def test_lex_notifiche_legge_promemoria_e_registro_senza_numeri(tmp_path, monkeypatch):
+    from datetime import date, timedelta
+
+    from pct.agenda import Agenda, TipoAppuntamento
+    from pct.clienti import GestioneClienti, Recapiti
+    from pct.tenant import GestioneTenant
+    from tests.test_lex_assistente_context_real_requests import _login, _seed_studio_con_moscato
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    clienti = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db)
+    moscato = next(iter(clienti.tutti()))
+    numero = "+393331234567"
+    clienti.aggiorna(moscato.id, recapiti=Recapiti(cellulare=numero))
+    domani = date.today() + timedelta(days=1)
+    Agenda(db_path=paths["AGENDA_DB"], studio_db=db).aggiungi(
+        "Incontro di prova domani", TipoAppuntamento.UDIENZA, f"{domani.isoformat()}T10:30:00",
+        id_cliente=moscato.id, cliente=moscato.nome_completo,
+    )
+    log = Path(paths["NOTIFICHE_LOG"])
+    log.parent.mkdir(parents=True, exist_ok=True)
+    log.write_text(json.dumps([{"cliente": "Moscato Marco", "numero": numero, "tipo": "promemoria", "esito": {"ok": True}}]))
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()["lex_unified_chat"]["renderer_blocks"]
+
+        stato = lex("Mostra le impostazioni delle notifiche")
+        azioni = {voce["label"]: voce["prompt"] for voce in stato[-1]["items"] if "prompt" in voce}
+        promemoria = lex(azioni["Mostra i promemoria di domani"])
+        assert promemoria[0]["title"] == "Incontro di prova domani"
+        assert {"label": "Promemoria", "value": "Numero disponibile"} in promemoria[0]["fields"]
+        registro = lex(azioni["Mostra registro WhatsApp"])
+        assert registro[0]["title"] == "promemoria"
+        assert {"label": "Esito", "value": "inviata"} in registro[0]["fields"]
+        assert numero not in repr(stato + promemoria + registro)
+
+        from pct import notifiche_wa
+
+        chiamate = []
+
+        def invia_simulato(destinatario, messaggio, config):
+            chiamate.append((destinatario, messaggio))
+            return {"ok": True}
+
+        monkeypatch.setattr(notifiche_wa, "invia_messaggio", invia_simulato)
+        azione = next(voce for voce in promemoria[-1]["items"] if voce["label"] == "Prepara i promemoria WhatsApp")
+        proposta = lex(azione["prompt"])
+        conferma = proposta[-1]["actions"][0]["prompt"]
+        assert chiamate == []
+        assert any(campo["label"] == "Messaggio" and "Incontro di prova domani" in campo["value"]
+                   for campo in proposta[0]["fields"])
+        clienti.aggiorna(moscato.id, recapiti=Recapiti(cellulare="+393332223334"))
+
+        def esegui(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()["answer"]
+
+        assert "sono cambiati" in esegui(conferma)
+        assert not chiamate
+        conferma = lex(azione["prompt"])[-1]["actions"][0]["prompt"]
+        assert esegui(conferma) == "Promemoria inviati: 1."
+        assert len(chiamate) == 1 and chiamate[0][0] == "+393332223334"
+        assert "non è più valida" in esegui(conferma)
+        assert len(chiamate) == 1
+
+
+def test_lex_programma_promemoria_e_scheduler_usa_orario_e_canale_salvati(tmp_path, monkeypatch):
+    from datetime import datetime
+
+    from pct import scheduler_promemoria_wa as scheduler
+    from pct.tenant import GestioneTenant
+    from tests.test_lex_assistente_context_real_requests import _login, _seed_studio_con_moscato
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    chiamate = []
+
+    def invio_simulato(agenda, get_cliente, config, nome, *, oggi):
+        chiamate.append((config.ha_twilio, oggi))
+        return [{"esito": {"ok": True}}]
+
+    monkeypatch.setattr(scheduler, "promemoria_appuntamenti_di_domani", invio_simulato)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        assert client.post("/api/v1/ui/impostazioni/whatsapp", json={
+            "twilio_sid": "SID-di-prova", "twilio_token": "TOKEN-di-prova", "twilio_numero": "+393331234567",
+        }).get_json()["ok"]
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        stato = lex("Mostra le impostazioni delle notifiche")["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Canale per l’invio programmato", "value": "Configurato"} in stato[0]["fields"]
+        comando = next(a["prompt"] for a in stato[-1]["items"] if a["label"] == "Abilita i promemoria automatici")
+        for richiesta in ("Imposta i promemoria WhatsApp alle 17:45", comando):
+            proposta = lex(richiesta)["lex_unified_chat"]["renderer_blocks"][0]
+            assert "Preferenza salvata" in lex(proposta["actions"][0]["prompt"])["answer"]
+        nativo = client.get("/api/v1/ui/impostazioni").get_json()
+        assert nativo["scheduler"]["wa_reminder_ora"] == "17:45"
+        assert nativo["scheduler"]["wa_reminder_abilitato"]
+
+    def esegui(ora):
+        return scheduler.esegui_promemoria_studio(
+            paths, ora, backend=lambda: StudioDB.get(paths["STUDIO_DB"]), mirror=lambda dati, chiave, _: dati[chiave],
+        )
+
+    giorno = datetime(2026, 12, 3, 17, 45)
+    assert esegui(giorno.replace(minute=44)) is None
+    assert chiamate == []
+    assert esegui(giorno) == {"inviati": 1, "errori": 0}
+    assert esegui(giorno) is None
+    assert chiamate == [(True, giorno.date())]

@@ -14,7 +14,7 @@ from collections.abc import Callable, Iterable
 from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any, Mapping
-from urllib.parse import quote
+from urllib.parse import quote, urlencode
 
 from pct.note_127_ter.proposta import TITOLO_NOTE_127_TER
 from pct.riconvalida_termine_lungo import CODICE_TERMINE_LUNGO, DALLA_DECISIONE, NON_CERTA
@@ -1881,11 +1881,15 @@ def build_react_scadenziario_payload(
     calculator_templates_loader: Callable[[], list[dict[str, Any]]] | None = None,
     pec_audit_db: str = "",
     tenant_id: str = "default",
+    proposta_visibile: Callable[[Any], bool] | None = None,
+    scadenze_visibili: Iterable[Any] | None = None,
 ) -> dict[str, Any]:
     args: Mapping[str, Any] = query_args or {}
     focus_id = _text_arg(args, "focus_id", "focusId")
     compact = bool(focus_id) and _bool_arg(args, "compatto")
-    if compact:
+    if scadenze_visibili is not None:
+        all_items = list(scadenze_visibili)
+    elif compact:
         try:
             focused_item = gestione_scadenziario.get(focus_id)
         except Exception:
@@ -1898,6 +1902,15 @@ def build_react_scadenziario_payload(
         all_items = [focused_item] if focused_item is not None and not is_legacy_pec_deadline(focused_item) else []
     else:
         all_items = _all_scadenze(gestione_scadenziario)
+    filtri_export = {
+        nome: args[nome]
+        for nome in ("vista", "q", "tipo", "priorita", "dal", "al", "perentorio",
+                     "avanzate", "operative", "id_fascicolo", "id_cliente")
+        if args.get(nome)
+    }
+    if filtri_export:
+        filtri_export.setdefault("vista", "aperte")
+    suffisso_export = "?" + urlencode(filtri_export) if filtri_export else ""
     summary = _summary(all_items)
     if compact:
         filtered = [item for item in all_items if str(getattr(item, "id", "") or "") == focus_id]
@@ -1927,7 +1940,13 @@ def build_react_scadenziario_payload(
         try:
             # Una proposta il cui termine è già decorso non si chiede più di confermare (artt. 152-155 c.p.c.):
             # le perentorie con decadenza vanno nel gruppo da verificare, le altre aspettano la chiusura.
-            bozze, bozze_decorse = dividi_proposte(gestione_scadenziario.bozze())
+            proposta_id = _text_arg(args, "proposta_id")
+            proposte = gestione_scadenziario.bozze()
+            bozze, bozze_decorse = dividi_proposte([
+                item for item in proposte
+                if (not proposta_id or item.id == proposta_id)
+                and (proposta_visibile is None or proposta_visibile(item))
+            ])
         except Exception:
             bozze, bozze_decorse = [], []
     # Le proposte restano escluse dalle viste operative, ma le loro fonti
@@ -1975,6 +1994,8 @@ def build_react_scadenziario_payload(
     ]
     if compact and rows and rows[0]["status"] != "STORICO":
         from web.services.riscontri_processuali_runtime import riscontro_note_scritte
+
+        focused_item = filtered[0]
 
         riscontro_note = riscontro_note_scritte(
             str(getattr(focused_item, "id_fascicolo", "") or ""), rows[0]["date"],
@@ -2108,9 +2129,9 @@ def build_react_scadenziario_payload(
         "facets": _facets(all_items, summary),
         "actions": {
             "new": "/scadenziario/nuova",
-            "exportCsv": "/scadenziario/export.csv",
-            "exportPdf": "/scadenziario/pdf",
-            "exportIcs": "/scadenziario/export.ics",
+            "exportCsv": f"/scadenziario/export.csv{suffisso_export}",
+            "exportPdf": f"/scadenziario/pdf{suffisso_export}",
+            "exportIcs": f"/scadenziario/export.ics{suffisso_export}",
             "agenda": "/agenda",
             "calendarSettings": "/impostazioni/calendario",
             "lex": "#lex",
@@ -2347,6 +2368,8 @@ def build_react_scadenziario_nuova_payload(
             scadenza = scadenziario_loader().get(id_scadenza)
         except Exception:
             scadenza = None
+    from web.services.scadenza_data_manuale import revisione_data_manuale
+
     mode = "edit" if scadenza is not None else "new"
     write_endpoint = f"/scadenziario/{id_scadenza}/modifica" if mode == "edit" else "/scadenziario/nuova"
 
@@ -2385,6 +2408,7 @@ def build_react_scadenziario_nuova_payload(
             "CPT",
         ],
         "studio": _studio_payload(config_loader),
+        "manual_date_revision": revisione_data_manuale(scadenza),
         "defaults": _scadenza_form_defaults(scadenza),
         "actions": {
             "write_endpoint": write_endpoint,

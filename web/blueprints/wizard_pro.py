@@ -26,6 +26,7 @@ from flask import (
     g,
     make_response,
     redirect,
+    render_template,
     request,
     url_for,
 )
@@ -39,6 +40,7 @@ from pct.wizard_pro import (
 from web.blueprints.react_shell import render_react_shell_response
 from web.helpers import get_fascicoli, get_wizard_pro
 from web.services.preparazione_udienza_http_commands import persistent, governed_write
+from web.services.request_mode import richiede_json
 
 wizard_pro_bp = Blueprint("wizard_pro", __name__, url_prefix="/wizard-pro")
 
@@ -65,8 +67,30 @@ def _governed_form(function):
     @wraps(function)
     def wrapped(*args, **kwargs):
         response = make_response(governed_write(current_app)(function)(*args, **kwargs))
-        # Le pagine Jinja della preparazione sono state tolte: l'esito d'errore resta la risposta JSON.
-        return response
+        if request.method != "POST" or response.status_code < 400 or not response.is_json or richiede_json():
+            return response
+        esito = response.get_json() or {}
+        errore = esito.get("message")
+        if not errore:
+            return response
+        campi = list(request.form.items(multi=True))
+        recuperabile = esito.get("code") == "outcome_not_confirmed" and bool(
+            request.form.get("commandKey") and request.form.get("expectedRevision", "").isdecimal(),
+        )
+        if kwargs.get("id_sessione") and kwargs.get("n"):
+            ritorno = url_for("wizard_pro.step", id_sessione=kwargs["id_sessione"], n=kwargs["n"])
+        else:
+            ritorno = url_for("wizard_pro.index")
+        testo = "\n".join(
+            valore for nome, valore in campi
+            if valore and nome not in {"_csrf_token", "commandKey", "expectedRevision"}
+        )
+        html = render_template("preparazione_udienza_salvataggio.html",
+                               errore=errore, testo=testo, campi=campi,
+                               recuperabile=recuperabile, ritorno=ritorno)
+        risposta = make_response(html, response.status_code)
+        risposta.headers["Cache-Control"] = "no-store"
+        return risposta
     return wrapped
 
 

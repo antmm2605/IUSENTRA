@@ -434,10 +434,18 @@ export function AgendaPage() {
   const [view, setView] = useState<AgendaView>(initialAgendaView)
   const [kind, setKind] = useState<AgendaKind>(initialAgendaKind)
   const [query, setQuery] = useState(initialAgendaQuery)
-  const [filters, setFilters] = useState<AgendaFilters>(emptyAgendaFilters)
+  const [filters, setFilters] = useState<AgendaFilters>(() => {
+    const parametri = new URLSearchParams(window.location.search)
+    return {
+      priority: parametri.get('priorita') || '',
+      status: parametri.get('stato') || '',
+      matter: parametri.get('fascicolo') || '',
+      owner: parametri.get('responsabile') || '',
+    }
+  })
   const [quickFilter, setQuickFilter] = useState('periodo')
   const [filtro, setFiltro] = useState<FiltroRapido>('tutti')
-  const [filtriAvanzati, setFiltriAvanzati] = useState(false)
+  const [filtriAvanzati, setFiltriAvanzati] = useState(() => Object.values(filters).some(Boolean))
   const [groupPreview, setGroupPreview] = useState<AgendaEvent[]>([])
   const [prepareEvent, setPrepareEvent] = useState<AgendaEvent | null>(null)
   const [loading, setLoading] = useState(true)
@@ -482,11 +490,20 @@ export function AgendaPage() {
     else params.set('tipo', kind)
     if (query.trim()) params.set('q', query.trim())
     else params.delete('q')
+    for (const [parameter, value] of Object.entries({
+      priorita: filters.priority,
+      stato: filters.status,
+      fascicolo: filters.matter,
+      responsabile: filters.owner,
+    })) {
+      if (value) params.set(parameter, value)
+      else params.delete(parameter)
+    }
     const search = params.toString()
     const nextHref = `${window.location.pathname}${search ? `?${search}` : ''}${window.location.hash}`
     const currentHref = `${window.location.pathname}${window.location.search}${window.location.hash}`
     if (nextHref !== currentHref) window.history.replaceState(window.history.state, '', nextHref)
-  }, [anchorDate, view, kind, query])
+  }, [anchorDate, view, kind, query, filters])
 
   const refresh = (silent = false) => {
     const request = ++loadingRequest.current
@@ -701,7 +718,7 @@ export function AgendaPage() {
         <div className="iu-ruolo-altro">
           <button className="iu-ruolo-icona" type="button" onClick={() => setFiltriAvanzati((v) => !v)} aria-pressed={filtriAvanzati} aria-label="Filtri avanzati" title="Filtri avanzati"><Filter size={16}/></button>
           <button className="iu-ruolo-icona" type="button" onClick={() => { void refresh() }} aria-label="Aggiorna agenda" title="Aggiorna agenda"><RefreshCw size={16}/></button>
-          <details className="iu-ruolo-menu">
+          <details className="iu-ruolo-menu" open={new URLSearchParams(window.location.search).get('stampa') === '1' || undefined}>
             <summary className="iu-ruolo-icona" aria-label="Altre funzioni dell'agenda">Altro</summary>
             <div className="iu-ruolo-menu__voci">
               <a href="/polisWeb"><Landmark size={15}/> Aggiorna dagli uffici giudiziari</a>

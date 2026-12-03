@@ -12,6 +12,7 @@ const context = {
   URL,
   TextDecoder,
   fetch: null,
+  addEventListener() {},
   location: {
     assign() {},
   },
@@ -265,6 +266,25 @@ assert.equal((publicSourceHtml.match(/Fonte pubblica controllata/g) || []).lengt
 const unsafeSourceHtml = hooks.buildAnswerHtml({ answer: 'Fonte', sources: [{ title: 'Titolo', url: 'javascript:alert(1)' }] })
 assert.doesNotMatch(unsafeSourceHtml, /href="javascript:/)
 
+const invoicePreview = (href) => hooks.buildAnswerHtml({
+  answer: 'PDF del documento',
+  lex_unified_chat: { renderer_blocks: [{ type: 'fatturazione_pdf', href, title: 'PDF fattura' }] },
+})
+assert.match(invoicePreview('/fatturazione/ABC-123/pdf?viewer=mobile'), /<iframe[^>]+title="PDF fattura"/)
+for (const href of ['//example.org/file', '/fatturazione/ABC/pdf?viewer=mobile&redirect=x', '/fatturazione/ABC/xml']) {
+  assert.doesNotMatch(invoicePreview(href), /<iframe/)
+}
+
+const preventiviPreview = (href) => hooks.buildAnswerHtml({
+  answer: 'PDF del documento',
+  lex_unified_chat: { renderer_blocks: [{ type: 'preventivi_pdf', href, title: 'PDF preventivi' }] },
+})
+assert.match(preventiviPreview('/preventivi/p/ABC-123/pdf?viewer=mobile'), /<iframe[^>]+title="PDF preventivi"/)
+assert.match(preventiviPreview('/preventivi/conferimento/DEF-123/pdf?viewer=mobile'), /<iframe[^>]+title="PDF preventivi"/)
+for (const href of ['//example.org/file', '/preventivi/p/ABC/pdf?download=1', '/preventivi/p/ABC%2FDEF/pdf?viewer=mobile']) {
+  assert.doesNotMatch(preventiviPreview(href), /<iframe/)
+}
+
 async function publicStreamCase({ incomplete = false, atBottom = false, publicMode = true, networkFailure = false,
   doneMarker = false, tokenOnly = false, serverError = false, question = 'Leggi la pagina pubblica',
   publicResult = publicMode, networkMessage = 'Errore di rete controllato', malformed = false,
@@ -428,3 +448,69 @@ assert.match(restoredModelChoiceHtml, /Scegli il modello da produrre/);
 assert.match(restoredModelChoiceHtml, /href="\/template-atti\/compila\/CIV_PROC_001"/);
 assert.match(restoredModelChoiceHtml, /Procura generale/);
 assert.doesNotMatch(restoredModelChoiceHtml, /javascript:|Non eseguire|Non esporre/);
+
+const procuraRtf = hooks.buildAnswerHtml({
+  answer: 'Bozza della procura',
+  lex_unified_chat: { renderer_blocks: [{ type: 'actions', items: [{
+    label: 'Scarica bozza RTF della procura',
+    kind: 'download',
+    href: '/template-atti/compila/CIV_PROC_001/bozza-rtf?id_cliente=CL1',
+  }] }] },
+})
+assert.match(procuraRtf, /download href="\/template-atti\/compila\/CIV_PROC_001\/bozza-rtf[?]id_cliente=CL1"/)
+
+const versionPath = '/fascicoli/F1/documenti/D1/versioni/1/scarica?impronta=' + 'a'.repeat(64)
+const renderVersionDownload = href => hooks.buildAnswerHtml({
+  answer: 'Storico del documento',
+  lex_unified_chat: { renderer_blocks: [{ type: 'actions', items: [{
+    label: 'Scarica la versione',
+    kind: 'download',
+    href,
+  }] }] },
+})
+assert.ok(renderVersionDownload(versionPath).includes('download href="' + versionPath + '"'))
+assert.doesNotMatch(renderVersionDownload(versionPath + '&altro=1'), /download href=/)
+assert.doesNotMatch(renderVersionDownload('https://example.com' + versionPath), /download href=/)
+
+const mailDownload = '/email-ordinaria/messaggio/posta-1/allegato/0?download=1'
+assert.ok(renderVersionDownload(mailDownload).includes('download href="' + mailDownload + '"'))
+assert.doesNotMatch(renderVersionDownload(mailDownload.replace('/posta-1/', '/%2e%2e/')), /download href=/)
+assert.doesNotMatch(renderVersionDownload(mailDownload + '&extra=1'), /download href=/)
+
+const documentAction = { kind: 'document_tool', href: '/strumenti-legali/?tool=confronta_testi', label: 'Confronta testi' }
+const documentToolPayload = {
+  answer: 'Scegli le due versioni.',
+  disable_exports: true,
+  lex_unified_chat: { renderer_blocks: [{ type: 'actions', title: 'Strumento documentale', items: [
+    { ...documentAction, href: 'https://example.invalid/' }, documentAction,
+  ] }] },
+}
+const documentToolHtml = hooks.buildAnswerHtml(documentToolPayload)
+assert.match(documentToolHtml, /href="\/strumenti-legali\/\?tool=confronta_testi">/)
+assert.doesNotMatch(documentToolHtml, /example\.invalid|Scarica Word/)
+const restoredDocumentTool = hooks.conversationEntryPayload({
+  content: documentToolPayload.answer,
+  meta: { answerState: hooks.answerStateMemory(documentToolPayload) },
+})
+assert.match(hooks.buildAnswerHtml(restoredDocumentTool), /href="\/strumenti-legali\/\?tool=confronta_testi">/)
+
+const trascrizione = hooks.buildAnswerHtml({
+  answer: 'Testo estratto dal documento archiviato.',
+  lex_unified_chat: { renderer_blocks: [
+    { type: 'document_text', title: 'Allegato.txt', subtitle: 'Pagina 1 di 1', text: 'Prima riga\n<script>Nuova riga</script>' },
+  ] },
+})
+assert.match(trascrizione, /<pre>Prima riga\n&lt;script&gt;Nuova riga&lt;\/script&gt;<\/pre>/)
+assert.doesNotMatch(trascrizione, /<script>/)
+
+for (const href of [
+  '/admin/database/export',
+  '/api/v1/ui/import/quickorganizer/' + 'a'.repeat(32) + '/pacchetto',
+  '/api/v1/ui/import/quickorganizer/' + 'a'.repeat(32) + '/originale/0',
+  '/api/v1/ui/import/quickorganizer/preparazione/' + 'a'.repeat(32) + '/avviatore.cmd?lex=' + 'b'.repeat(24),
+]) {
+  const html = hooks.buildAnswerHtml({ answer: 'Scaricabile', lex_unified_chat: {
+    renderer_blocks: [{ type: 'actions', items: [{ label: 'Scarica', kind: 'download', href }] }],
+  } })
+  assert.ok(html.includes('download href="' + href + '"'))
+}

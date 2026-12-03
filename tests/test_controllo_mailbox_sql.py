@@ -44,6 +44,37 @@ class ControlloMailboxChecks(unittest.TestCase):
         self.assertIn('1 comunicazione', message)
         self.assertEqual(self.repo().load()['one']['stato'], 'LETTA')
 
+    def test_lex_bulk_read_requires_all_priorities_and_updates_selected_only(self):
+        from flask import Flask, g
+        from lex.http_priorita_studio import priorita_studio_http_payload
+        from pct.controllo_studio.voce import Voce
+
+        repository = self.repo()
+        repository.load()
+        repository.save({key: {**self.records["one"], "id": key} for key in ("one", "two", "three")})
+        quadro = {"voci": [
+            Voce(f"pec-{key}", "comunicazioni", key, fascia="da_leggere" if key != "three" else "").to_dict()
+            for key in ("one", "two", "three")
+        ]}
+        app = Flask(__name__)
+        with (
+            app.test_request_context(),
+            patch('web.helpers.get_email_pec', return_value=self.manager()),
+            patch('web.services.controllo_studio_runtime.costruisci_per_richiesta', return_value=quadro),
+        ):
+            g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
+            mancante = priorita_studio_http_payload("Segna lette le priorità PEC id pec-one, pec-missing")
+            self.assertIn("non sono più visibili", mancante["answer"])
+            self.assertEqual(self.repo().load()["one"]["stato"], "NON_LETTA")
+            lista = priorita_studio_http_payload("Mostra le priorità dello studio per comunicazioni da leggere")
+            azioni = lista["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+            collettiva = next(azione["prompt"] for azione in azioni if "questa pagina" in azione["label"])
+            self.assertEqual(collettiva, "Segna lette le priorità PEC id pec-one, pec-two")
+            riuscita = priorita_studio_http_payload(collettiva)
+            self.assertIn("2 comunicazioni segnate come lette", riuscita["answer"])
+        self.assertEqual({key: r["stato"] for key, r in self.repo().load().items()},
+                         {"one": "LETTA", "two": "LETTA", "three": "NON_LETTA"})
+
     def test_bulk_read_rejects_missing_selection_without_partial_write(self):
         with patch('web.helpers.get_email_pec', return_value=self.manager()):
             with self.assertRaises(MailboxConflict):

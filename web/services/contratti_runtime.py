@@ -56,19 +56,21 @@ def nome_file(pratica: dict[str, Any], suffisso: str = "") -> str:
     return f"{base or 'contratto'}{suffisso}.docx"
 
 
-def salva_nel_fascicolo(pid: str) -> dict[str, Any]:
+def salva_nel_fascicolo(pid: str, *, revisione_attesa: str | None = None) -> dict[str, Any]:
     from pct.fascicoli import TipoDocumento
+    from web.services.clienti_visibilita import cliente_visibile
 
-    pratica = archivio().pratica(pid)
-    fascicolo = _fascicolo(pratica.get("fascicolo_id", ""))
-    contenuto = bozza_docx(bozza_pratica(pratica))
-    nome = nome_file(pratica, f"_{pratica['stato']}")
-    documento = _runtime("get_fascicoli").aggiungi_documento(
-        fascicolo.id, nome, TipoDocumento.CONTRATTO, contenuto,
-        note=f"Bozza dal catalogo contratti ({pratica['contratto_nome']}), stato: {pratica['stato']}.",
-        tags=["contratti", pratica["contratto_id"]], caricato_da=autore(),
-    )
-    voce = {"documento_id": getattr(documento, "id", ""), "nome": nome, "fascicolo_id": fascicolo.id,
-            "stato": pratica["stato"]}
-    archivio().registra_documento(pid, voce)
-    return voce
+    def crea_documento(pratica):
+        fascicolo = _fascicolo(pratica.get("fascicolo_id", ""))
+        if revisione_attesa is not None and fascicolo.id_cliente and not cliente_visibile(fascicolo.id_cliente):
+            raise LookupError("Fascicolo non trovato.")
+        contenuto = bozza_docx(bozza_pratica(pratica))
+        nome = nome_file(pratica, f"_{pratica['stato']}")
+        documento = _runtime("get_fascicoli").aggiungi_documento(
+            fascicolo.id, nome, TipoDocumento.CONTRATTO, contenuto,
+            note=f"Bozza dal catalogo contratti ({pratica['contratto_nome']}), stato: {pratica['stato']}.",
+            tags=["contratti", pratica["contratto_id"]], caricato_da=autore(),
+        )
+        return {"documento_id": documento.id, "nome": nome, "fascicolo_id": fascicolo.id, "stato": pratica["stato"]}
+
+    return archivio().archivia_documento(pid, crea_documento, revisione_attesa=revisione_attesa)

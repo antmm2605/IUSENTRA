@@ -11,7 +11,7 @@ import zipfile
 from .messages import DEPOSIT_ACQUIRED, DEPOSIT_SENT_NOT_ACQUIRED, problem_action
 from .models import DepositReceipt, DepositStatus, ReceiptType, new_id, utc_now
 from .repository import PracticeEngineRepository
-from .state_machine import has_final_positive_receipt
+from .state_machine import tipi_esito_finale
 
 
 def _sha256(data: bytes) -> str:
@@ -45,14 +45,14 @@ def _positive(payload: dict[str, Any]) -> bool:
     raw = str(payload.get("status") or payload.get("esito") or payload.get("result") or "").lower()
     if isinstance(payload.get("positive"), bool):
         return bool(payload["positive"])
-    return any(token in raw for token in ("ok", "positivo", "accettato", "acquisito", "success"))
+    return raw.strip() in {"ok", "positivo", "accettato", "acquisito", "success"}
 
 
 def _status_for_receipt(receipt_type: str, positive: bool) -> str:
     if receipt_type == ReceiptType.ACCETTAZIONE_PEC.value:
-        return DepositStatus.ACCETTATO_PEC.value
+        return DepositStatus.ACCETTATO_PEC.value if positive else DepositStatus.ERRORE.value
     if receipt_type == ReceiptType.CONSEGNA_PEC.value:
-        return DepositStatus.CONSEGNATO.value
+        return DepositStatus.CONSEGNATO.value if positive else DepositStatus.ERRORE.value
     if receipt_type == ReceiptType.CONTROLLI_AUTOMATICI.value:
         return DepositStatus.CONTROLLI_OK.value if positive else DepositStatus.CONTROLLI_ERRORE.value
     if receipt_type in {
@@ -78,6 +78,10 @@ def import_receipt(
     original_name: str = "ricevuta.json",
     source: str = "import_guidato",
 ) -> dict[str, Any]:
+    session = repository.get_deposit_session(deposito_id)
+    if not session or session.fascicolo_id != fascicolo_id:
+        raise LookupError("Sessione di deposito non trovata.")
+    channel = session.channel
     payload = dict(payload or {})
     if original_bytes is None:
         original_bytes = json.dumps(payload, ensure_ascii=False, sort_keys=True).encode("utf-8")
@@ -105,23 +109,25 @@ def import_receipt(
         message=str(payload.get("message") or payload.get("messaggio") or "Ricevuta importata."),
     )
     repository.add_receipt(receipt)
-    session = repository.get_deposit_session(deposito_id)
-    if session:
-        receipts = repository.list_receipts(deposito_id)
-        if has_final_positive_receipt(channel, receipts):
-            session.status = DepositStatus.ACQUISITO.value
-            session.acquired_at = utc_now()
-            session.final_receipt_id = receipt.id
-            session.messages = [DEPOSIT_ACQUIRED]
-            repository.record_state(fascicolo_id, "ACQUISITO", reason="Esito finale positivo importato.", payload={"receipt_id": receipt.id})
-        elif status == DepositStatus.RIFIUTATO_CANCELLERIA.value:
-            session.status = DepositStatus.RIFIUTATO_CANCELLERIA.value
-            session.messages = [problem_action("Deposito rifiutato dal canale ufficiale", "Analizza l'esito e prepara la correzione")]
-            repository.record_state(fascicolo_id, "DA_CORREGGERE", reason="Esito finale negativo importato.", payload={"receipt_id": receipt.id})
-        else:
-            session.status = status
-            session.messages = [DEPOSIT_SENT_NOT_ACQUIRED if status in {DepositStatus.ACCETTATO_PEC.value, DepositStatus.CONSEGNATO.value, DepositStatus.CONTROLLI_OK.value} else receipt.message]
-        repository.update_deposit_session(session)
+    esito_finale = receipt_type in tipi_esito_finale(channel) and (positive or receipt_type != ReceiptType.ALTRO.value)
+    if esito_finale and positive:
+        session.status = DepositStatus.ACQUISITO.value
+        session.acquired_at = utc_now()
+        session.final_receipt_id = receipt.id
+        session.messages = [DEPOSIT_ACQUIRED]
+        repository.record_state(fascicolo_id, "ACQUISITO", reason="Esito finale positivo importato.", payload={"receipt_id": receipt.id})
+    elif esito_finale:
+        session.status = DepositStatus.RIFIUTATO_CANCELLERIA.value
+        session.final_receipt_id = receipt.id
+        session.acquired_at = ""
+        session.messages = [problem_action("Deposito rifiutato dal canale ufficiale", "Analizza l'esito e prepara la correzione")]
+        repository.record_state(fascicolo_id, "DA_CORREGGERE", reason="Esito finale negativo importato.", payload={"receipt_id": receipt.id})
+    elif session.status not in {DepositStatus.ACQUISITO.value, DepositStatus.RIFIUTATO_CANCELLERIA.value} and status not in {
+        DepositStatus.ACQUISITO.value, DepositStatus.RIFIUTATO_CANCELLERIA.value,
+    }:
+        session.status = status
+        session.messages = [DEPOSIT_SENT_NOT_ACQUIRED if status in {DepositStatus.ACCETTATO_PEC.value, DepositStatus.CONSEGNATO.value, DepositStatus.CONTROLLI_OK.value} else receipt.message]
+    repository.update_deposit_session(session)
     repository.audit(fascicolo_id, "RECEIPT_IMPORTED", message=f"Ricevuta {receipt_type} importata.", payload={"receipt_id": receipt.id, "deposito_id": deposito_id})
     try:
         from audit.integrations import emit_deposit_outcome, emit_pec_receipt_acquired
@@ -142,7 +148,7 @@ def import_receipt(
                 idempotency_key=f"PEC_RECEIPT:{fascicolo_id}:{deposito_id}:{receipt.id}",
             )
         current_session = repository.get_deposit_session(deposito_id)
-        if current_session and current_session.status == DepositStatus.ACQUISITO.value:
+        if esito_finale and current_session and current_session.status == DepositStatus.ACQUISITO.value:
             emit_deposit_outcome(
                 fascicolo_id=fascicolo_id,
                 accepted=True,
@@ -153,7 +159,7 @@ def import_receipt(
                 response_hash=receipt.original_hash_sha256,
                 idempotency_key=f"DEPOSIT_ACCEPTED:{fascicolo_id}:{deposito_id}:{receipt.id}",
             )
-        elif current_session and current_session.status == DepositStatus.RIFIUTATO_CANCELLERIA.value:
+        elif esito_finale and current_session and current_session.status == DepositStatus.RIFIUTATO_CANCELLERIA.value:
             emit_deposit_outcome(
                 fascicolo_id=fascicolo_id,
                 accepted=False,

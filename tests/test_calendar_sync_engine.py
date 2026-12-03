@@ -297,3 +297,49 @@ def test_privacy_export_levels_hide_sensitive_content():
     assert reduced["title"] == "Udienza: impegno di studio"
     assert busy["title"] == "Occupato"
     assert busy["description"] == ""
+
+
+def test_sincronizzazione_singola_non_avanza_il_cursore_di_altri_calendari(tmp_path):
+    engine = _engine(tmp_path)
+    account, primo = _connect_demo(engine, direction="inbound", role="agenda")
+    secondo = engine.repository.upsert_calendar({
+        "tenant_id": engine.tenant_id, "account_id": account["id"],
+        "name": "Secondo calendario", "provider_calendar_id": "demo-secondary",
+        "role": "agenda", "direction": "inbound",
+    })
+    for giorno, calendario in enumerate((secondo, primo), 2):
+        engine.providers["demo"].create_remote_event(
+            account["id"], calendario["provider_calendar_id"], {
+                "title": calendario["name"], "start": f"2027-01-0{giorno}T09:00:00",
+                "end": f"2027-01-0{giorno}T10:00:00",
+            },
+        )
+
+    singolo = engine.sync_account(account["id"], calendar_id=primo["id"])
+    assert singolo["pulled"] == 1
+    assert {voce.titolo for voce in engine.agenda.tutti()} == {primo["name"]}
+
+    completo = engine.sync_account(account["id"])
+    assert completo["pulled"] == 1
+    assert {voce.titolo for voce in engine.agenda.tutti()} == {primo["name"], secondo["name"]}
+
+
+def test_conflitto_mantieni_locale_non_pubblica_verso_calendario_in_pausa(tmp_path):
+    engine = _engine(tmp_path)
+    account, calendar = _connect_demo(engine)
+    appointment = _sample_appointment(engine)
+    pubblicato = engine.push_local_event("agenda", appointment.id, account["id"], calendar["id"])
+    remoto_id = pubblicato["binding"]["external_event_id"]
+    prima = engine.providers["demo"].get_event(remoto_id)
+    engine.repository.upsert_calendar({**calendar, "enabled": False})
+    engine.agenda.modifica(appointment.id, durata_minuti=90)
+    conflitto = engine.conflicts.create_conflict(
+        tenant_id=engine.tenant_id, local_type="agenda", local_id=appointment.id, provider="demo",
+        conflict_type="modifica_concorrente", local_snapshot={}, remote_snapshot={},
+    )
+
+    esito = engine.resolve_conflict(conflitto["id"], "use_local")
+
+    assert esito["conflict"]["status"] == "resolved"
+    assert engine.agenda.get(appointment.id).durata_minuti == 90
+    assert engine.providers["demo"].get_event(remoto_id) == prima

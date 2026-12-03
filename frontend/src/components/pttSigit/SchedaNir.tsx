@@ -42,24 +42,37 @@ const dataIt = (iso: string) => iso ? new Date(`${iso}T12:00:00`).toLocaleDateSt
 /** I termini che decorrono dalle date del procedimento, da portare nello scadenziario con un clic. */
 export function TerminiPtt({ fascicoloId, termini }: { fascicoloId: string; termini: Termine[] }) {
   const [esito, setEsito] = useState<Record<string, string>>({})
+  const [proposta] = useState(() => new URLSearchParams(window.location.search))
+  const [inCorso, setInCorso] = useState('')
+  const proposto = proposta.get('lex_termine_ptt')
+  const revisione = proposta.get('lex_revisione') || ''
+  const corrente = termini.find(t => t.id === proposto)
+  const superato = proposto && (!corrente || proposta.get('lex_scadenza') !== corrente.scadenza || !/^[a-f0-9]{64}$/.test(revisione))
+  if (superato) return <p role="status">Il termine PTT è cambiato. Riapri la proposta prima di registrarlo.</p>
   if (!termini.length) return null
   const registra = async (t: Termine) => {
+    setInCorso(t.id)
     try {
-      const r = await pttApi.termine(fascicoloId, t.id)
+      const r = await pttApi.termine(fascicoloId, t.id, t.id === proposto ? revisione : undefined)
       setEsito((v) => ({ ...v, [t.id]: r.gia ? 'Già nello scadenziario' : 'Aggiunto allo scadenziario' }))
     } catch (e) {
       setEsito((v) => ({ ...v, [t.id]: e instanceof Error ? e.message : 'Non aggiunto' }))
+    } finally {
+      setInCorso('')
     }
   }
   return (
     <ul className="iu-pat-elenco iu-ptt-termini">
-      {termini.map((t) => (
+      {termini.filter(t => !proposto || t.id === proposto).map((t) => (
         <li key={t.id} className={t.giorni <= 7 ? 'iu-ptt-termine--vicino' : ''}>
           <div>
             <strong>{t.titolo}: {dataIt(t.scadenza)} ({giorni(t.giorni)})</strong>
             <span>{t.norma}{t.perentorio ? ' · termine perentorio' : ''}</span>
           </div>
-          <button type="button" onClick={() => void registra(t)}><CalendarPlus size={14}/> {esito[t.id] || 'Aggiungi allo scadenziario'}</button>
+          <button type="button" disabled={Boolean(inCorso)} onClick={() => void registra(t)}>
+            <CalendarPlus size={14}/> {t.id === proposto ? 'Conferma termine nello scadenziario' : 'Aggiungi allo scadenziario'}
+          </button>
+          {esito[t.id] ? <span role="status">{esito[t.id]}</span> : null}
         </li>
       ))}
     </ul>

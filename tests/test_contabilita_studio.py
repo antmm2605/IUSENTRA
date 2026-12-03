@@ -121,3 +121,36 @@ def test_registro_fatture_emesse_e_iva_a_debito():
     assert liquidazioni["2° trimestre"]["iva_a_debito"] == 110.0
     assert "4° trimestre" not in liquidazioni  # scissione dei pagamenti: IVA versata dall'ente
     assert "2026/5;2026-11-03" in csv_registro(registro)
+
+
+def test_lex_periodicita_iva_mensile_nel_riepilogo_e_nel_csv(tmp_path):
+    from lex.http_riepilogo_prima_nota import riepilogo_prima_nota_http_payload
+
+    registro = _registro(tmp_path)
+    fatture = SimpleNamespace(tutte=lambda: [_parcella("2026/1", "2026-01-15")])
+    core = {
+        "get_prima_nota": lambda: registro,
+        "get_config_studio": lambda: SimpleNamespace(config=SimpleNamespace(
+            fatturazione=SimpleNamespace(regime_fiscale="RF01"),
+        )),
+        "get_fatturazione": lambda: fatture,
+        "audit": lambda *args, **kwargs: None,
+    }
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = core
+    register_contabilita_routes(app, core)
+
+    @app.before_request
+    def utente():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
+
+    with app.test_request_context():
+        utente()
+        esito = riepilogo_prima_nota_http_payload("Mostra il riepilogo annuale della Prima nota 2026 IVA mensile")
+    blocchi = esito["lex_unified_chat"]["renderer_blocks"]
+    iva = next(scheda for scheda in blocchi if scheda["title"] == "Registro fatture emesse")
+    nativo = app.test_client().get("/api/v1/ui/prima-nota/riepilogo?anno=2026&periodicita=mensile").get_json()
+    periodo, = [voce["periodo"] for voce in nativo["registro_iva"]["liquidazioni"]]
+    assert any(campo["label"] == periodo for campo in iva["fields"])
+    assert all("periodicita=mensile" in azione["href"] for azione in blocchi[-1]["items"])
+    assert app.test_client().get(blocchi[-1]["items"][-1]["href"]).status_code == 200

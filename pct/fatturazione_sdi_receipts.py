@@ -52,7 +52,24 @@ def parse_sdi_receipt(xml_bytes: bytes) -> dict[str, Any] | None:
         "sha256": hashlib.sha256(xml_bytes).hexdigest(), "errors": descriptions}
 
 
-def ingest_sdi_receipt(manager: Any, xml_bytes: bytes, *, tenant_id: str, source: dict[str, Any]) -> dict[str, Any]:
+def sdi_invoice_candidates(invoices, receipt: dict[str, Any]) -> list:
+    """Fatture con identificativo SdI o nome esatto del file della ricevuta."""
+    candidates = []
+    for invoice in invoices:
+        data = getattr(invoice, "dati_personalizzati", {}) or {}
+        if str((data.get("document") or {}).get("documento_operativo") or "").upper() == "PROFORMA":
+            continue
+        workflow = data.get("fatturapa_workflow") or {}
+        signed, prepared = workflow.get("signed_xml") or {}, workflow.get("xml_prepared") or {}
+        filenames = {str(signed.get(key) or "") for key in ("fileName", "originalFileName")}
+        filenames.add(str(prepared.get("fileName") or ""))
+        current_id = str(getattr(invoice, "sdi_identificativo", "") or "")
+        if current_id == receipt["sdi_id"] or (receipt["filename"] in filenames and not current_id):
+            candidates.append(invoice)
+    return candidates
+
+
+def ingest_sdi_receipt(manager: Any, xml_bytes: bytes, *, tenant_id: str, source: dict[str, Any], expected_invoice_id: str = "") -> dict[str, Any]:
     """Chiamare solo dall'acquisizione PEC/email autenticata, dopo verifica del mittente SdI.
 
     source richiede prova prodotta dal verificatore PEC, message_id, attachment_id, received_at,
@@ -74,18 +91,9 @@ def ingest_sdi_receipt(manager: Any, xml_bytes: bytes, *, tenant_id: str, source
     verification_state = "verified" if receipt["provenance_verified"] else "retryable" if proof.get("retryable") else "review"
     next_attempt = (checked_at + timedelta(minutes=15)).isoformat() if verification_state == "retryable" else ""
     proof.setdefault("checked_at", checked_at.isoformat())
-    candidates = []
-    for invoice in manager.tutte():
-        data = getattr(invoice, "dati_personalizzati", {}) or {}
-        if str((data.get("document") or {}).get("documento_operativo") or "").upper() == "PROFORMA":
-            continue
-        workflow = data.get("fatturapa_workflow") or {}
-        signed, prepared = workflow.get("signed_xml") or {}, workflow.get("xml_prepared") or {}
-        filenames = {str(signed.get(key) or "") for key in ("fileName", "originalFileName")}
-        filenames.add(str(prepared.get("fileName") or ""))
-        current_id = str(getattr(invoice, "sdi_identificativo", "") or "")
-        if current_id == receipt["sdi_id"] or (receipt["filename"] in filenames and not current_id):
-            candidates.append(invoice)
+    candidates = sdi_invoice_candidates(manager.tutte(), receipt)
+    if expected_invoice_id and (len(candidates) != 1 or candidates[0].id != expected_invoice_id):
+        return {"ok": False, "applied": False, "code": "receipt_correlation_changed"}
     from pct.fatturazione_delivery_repository import FatturazioneDeliveryRepository
     repository = FatturazioneDeliveryRepository(getattr(manager, "_studio_db", None), tenant_id)
     evidence = {key: source[key] for key in ("message_id", "attachment_id", "received_at")}

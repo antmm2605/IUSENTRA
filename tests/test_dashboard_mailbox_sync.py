@@ -279,3 +279,177 @@ def test_mailbox_sync_multi_tenant_blocca_path_email_globali(tmp_path):
     with app.app_context(), pytest.raises(TenantDataPathError):
         ctx = runtime.mailbox_context_from_paths(paths, tenant_label="studio-a")
         runtime.run_pec_mailbox_sync(ctx)
+
+
+def test_lex_sincronizza_solo_la_casella_confermata(tmp_path, monkeypatch):
+    import json
+    import web.blueprints.email_client as email_client_routes
+    import web.blueprints.email_ordinaria as email_ordinaria_routes
+
+    cfg = _cfg_web(tmp_path)
+    cfg["MULTI_TENANT"] = False
+    app = create_app(cfg)
+    chiamate = []
+
+    def sincronizza(canale, esito):
+        chiamate.append(canale)
+        return esito
+
+    monkeypatch.setattr(email_client_routes, "run_pec_mailbox_sync", lambda: sincronizza(
+        "pec", {"ok": True, "nuove": 4, "totale": 25, "pst_trovate": 2, "esiti_aggiornati": 1},
+    ))
+    monkeypatch.setattr(email_ordinaria_routes, "run_ordinary_mailbox_sync", lambda: sincronizza(
+        "ordinaria", {"ok": True, "errore": "Errore IMAP riservato"},
+    ))
+
+    with app.test_client() as client:
+        _autentica_admin_session(app, client, cfg)
+
+        def chiedi(domanda):
+            response = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]})
+            riga = next(r for r in response.get_data(as_text=True).splitlines() if r.startswith("data: {"))
+            return json.loads(riga[6:])["payload"]
+
+        def conferma(payload):
+            return payload["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+
+        comando = conferma(chiedi("Sincronizza la casella PEC"))
+        assert not chiamate
+        esito = chiedi(comando)
+        assert esito["answer"] == "Sincronizzazione PEC completata."
+        campi = esito["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+        assert {"label": "Nuovi messaggi", "value": "4"} in campi
+        assert {"label": "Esiti aggiornati", "value": "1"} in campi
+        assert "non è più disponibile" in chiedi(comando)["answer"]
+        comando = conferma(chiedi("Sincronizza la posta ordinaria"))
+        esito = chiedi(comando)
+        assert "non completata" in esito["answer"] and "Errore IMAP riservato" not in str(esito)
+        assert chiamate == ["pec", "ordinaria"]
+        from types import SimpleNamespace
+        import pct.email_client as motore_esiti
+
+        monkeypatch.setattr(email_client_routes, "_get_gestore", lambda: SimpleNamespace())
+        monkeypatch.setattr(email_client_routes, "_auto_esiti", lambda _: chiamate.append("esiti") or [])
+        monkeypatch.setattr(email_client_routes, "_riassunto_auto_esiti_route", lambda *_: {
+            "aggiornati": 3, "non_abbinati": 2, "pst_in_attesa": 2, "errori": 0,
+        })
+        monkeypatch.setattr(email_client_routes, "_get_fascicoli", lambda: None)
+
+        def cancelleria_interrotta(*_):
+            raise RuntimeError("dettaglio tecnico riservato")
+
+        monkeypatch.setattr(motore_esiti, "aggiorna_comunicazioni_cancelleria_da_email", cancelleria_interrotta)
+        comando = conferma(chiedi("Aggiorna gli esiti dei depositi dalle PEC già ricevute"))
+        assert chiamate == ["pec", "ordinaria"]
+        esito = chiedi(comando)
+        assert "3 esiti deposito aggiornati" in esito["answer"]
+        assert "non sono state elaborate completamente" in esito["answer"]
+        assert "dettaglio tecnico riservato" not in str(esito)
+        assert chiamate == ["pec", "ordinaria", "esiti"]
+
+
+def test_lex_cestino_posta_conferma_selezione_e_isola_le_caselle(tmp_path):
+    import json
+    from pct.email_client import CartellaEmail, EmailRicevuta
+
+    cfg = _cfg_web(tmp_path)
+    cfg["MULTI_TENANT"] = False
+    app = create_app(cfg)
+    pec_path = cfg["EMAIL_CASELLA_DB"]
+    ordinaria_path = cfg.get("EMAIL_ORDINARIA_DB") or str(Path(pec_path).with_name("ordinaria.json"))
+    sql_mailbox(pec_path).aggiungi(EmailRicevuta(id="PEC-A", oggetto="Pec nel cestino", cartella=CartellaEmail.CESTINO))
+    sql_mailbox(pec_path).aggiungi(EmailRicevuta(id="PEC-INBOX", oggetto="Pec ricevuta", cartella=CartellaEmail.INBOX))
+    sql_mailbox(ordinaria_path).aggiungi(EmailRicevuta(id="ORD-A", oggetto="Ordinaria", cartella=CartellaEmail.CESTINO))
+
+    with app.test_client() as client:
+        _autentica_admin_session(app, client, cfg)
+
+        def chiedi(domanda):
+            response = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]})
+            riga = next(r for r in response.get_data(as_text=True).splitlines() if r.startswith("data: {"))
+            return json.loads(riga[6:])["payload"]
+
+        def conferma(payload):
+            return payload["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
+
+        domanda = "Svuota il cestino della PEC"
+        proposta = chiedi(domanda)
+        assert "eliminazione definitiva di 1 messaggio" in proposta["answer"]
+        assert sql_mailbox(pec_path).ids_nel_cestino() == ["PEC-A"]
+        sql_mailbox(pec_path).aggiungi(EmailRicevuta(id="PEC-B", oggetto="Aggiunta dopo l’anteprima", cartella=CartellaEmail.CESTINO))
+        assert "Il cestino è cambiato" in chiedi(conferma(proposta))["answer"]
+        assert sql_mailbox(pec_path).ids_nel_cestino() == ["PEC-A", "PEC-B"]
+        assert "Messaggi eliminati: 2" in chiedi(conferma(chiedi(domanda)))["answer"]
+        assert sql_mailbox(pec_path).ids_nel_cestino() == []
+        assert sql_mailbox(pec_path).get_readonly("PEC-INBOX") is not None
+        assert sql_mailbox(ordinaria_path).ids_nel_cestino() == ["ORD-A"]
+
+
+def test_lex_operazioni_multiple_posta_passano_dal_servizio_nativo(tmp_path):
+    import json
+    from pct.email_client import CartellaEmail, EmailRicevuta
+
+    cfg = _cfg_web(tmp_path)
+    cfg["MULTI_TENANT"] = False
+    app = create_app(cfg)
+    pec_path = cfg["EMAIL_CASELLA_DB"]
+    ordinaria_path = cfg.get("EMAIL_ORDINARIA_DB") or str(Path(pec_path).with_name("ordinaria.json"))
+    for ident in ("A1", "A2", "A3"):
+        sql_mailbox(pec_path).aggiungi(EmailRicevuta(id=ident, oggetto=f"PEC {ident}", cartella=CartellaEmail.INBOX))
+    sql_mailbox(ordinaria_path).aggiungi(EmailRicevuta(id="A1", oggetto="Email omonima", mittente="Persona di prova <fonte@example.test>", cartella=CartellaEmail.INBOX))
+
+    with app.test_client() as client:
+        _autentica_admin_session(app, client, cfg)
+
+        def chiedi(domanda):
+            response = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]})
+            riga = next(r for r in response.get_data(as_text=True).splitlines() if r.startswith("data: {"))
+            return json.loads(riga[6:])["payload"]
+
+        def azione(domanda):
+            proposta = chiedi(domanda)
+            return proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+
+        comando = azione("Segna come letti i messaggi PEC id A1, A2")
+        assert sql_mailbox(pec_path).get_readonly("A1").stato == "NON_LETTA"
+        esito = chiedi(comando)
+        assert sql_mailbox(pec_path).get_readonly("A1").stato == "LETTA", esito
+        assert sql_mailbox(pec_path).get_readonly("A2").stato == "LETTA"
+        assert sql_mailbox(pec_path).get_readonly("A3").stato == "NON_LETTA"
+        assert "fuori dalla cartella" in chiedi("Elimina definitivamente i messaggi PEC id A1, A2")["answer"]
+        comando = azione("Sposta nel cestino i messaggi PEC id A1, A2")
+        assert "spostati nel cestino" in chiedi(comando)["answer"]
+        assert sql_mailbox(pec_path).ids_nel_cestino() == ["A1", "A2"]
+        comando = azione("Elimina definitivamente i messaggi PEC id A1, A2")
+        sql_mailbox(pec_path).ripristina("A2")
+        assert "selezione è cambiata" in chiedi(comando)["answer"]
+        comando = azione("Elimina definitivamente il messaggio PEC id A1")
+        assert "eliminato definitivamente" in chiedi(comando)["answer"]
+        assert sql_mailbox(pec_path).get_readonly("A1") is None
+        assert sql_mailbox(pec_path).get_readonly("A2").cartella == CartellaEmail.INBOX
+        assert sql_mailbox(ordinaria_path).get_readonly("A1").cartella == CartellaEmail.INBOX
+
+        comando = azione("Segna come non letto il messaggio PEC id A2")
+        assert sql_mailbox(pec_path).get_readonly("A2").stato == "LETTA"
+        assert "segnato come non letto" in chiedi(comando)["answer"]
+        assert sql_mailbox(pec_path).get_readonly("A2").stato == "NON_LETTA"
+        sql_mailbox(ordinaria_path).sposta_cestino("A1")
+        comando = azione("Ripristina dal cestino il messaggio email ordinaria id A1")
+        assert sql_mailbox(ordinaria_path).ids_nel_cestino() == ["A1"]
+        assert "ripristinato dal cestino" in chiedi(comando)["answer"]
+        assert sql_mailbox(ordinaria_path).get_readonly("A1").cartella == CartellaEmail.INBOX
+        assert sql_mailbox(pec_path).get_readonly("A1") is None
+
+        from urllib.parse import parse_qs, urlsplit
+
+        risposta = chiedi('Rispondi all’email ordinaria id A1 con testo "Ho ricevuto il messaggio."')
+        assert "Risposta preparata per il mittente" in risposta["answer"]
+        azioni = risposta["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        bozza = urlsplit(azioni[0]["href"])
+        parametri = parse_qs(bozza.fragment.split("?", 1)[1])
+        assert bozza.path == "/email-ordinaria/scrivi"
+        assert parametri == {
+            "a": ["fonte@example.test"], "oggetto": ["Re: Email omonima"], "corpo": ["Ho ricevuto il messaggio."],
+        }
+        originale = urlsplit(azioni[1]["href"])
+        assert originale.path == "/email-ordinaria/" and parse_qs(originale.query)["id"] == ["A1"]

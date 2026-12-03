@@ -18,7 +18,7 @@ from __future__ import annotations
 import json
 from typing import Any
 
-from flask import current_app, get_flashed_messages, request
+from flask import current_app, request, session
 
 from web.services import penale_pdp_contesto as contesto
 
@@ -79,21 +79,19 @@ def _evento(riga: dict[str, Any]) -> dict[str, Any]:
             "descrizione": riga.get("description") or "", "fonte": riga.get("event_source") or "", "dati": dati}
 
 
-def quadro(fid: str) -> dict[str, Any]:
+def quadro(fid: str, *, crea_caso: bool = True) -> dict[str, Any] | None:
     """Lo stato dell'accesso agli atti del fascicolo, senza percorsi del server."""
     fascicolo = contesto.fascicolo_penale(fid)
-    caso = contesto.caso(fid)
+    caso = contesto.caso(fid, crea=crea_caso)
+    if caso is None:
+        return None
     cliente = None
     if getattr(fascicolo, "id_cliente", ""):
         try:
             cliente = current_app.extensions["core_runtime"]["get_clienti"]().get(fascicolo.id_cliente)
         except Exception:
             cliente = None
-    # Il workspace classico legge il caso attivo da ?case_id: la richiesta React lo passa uguale.
-    if request.args.get("case_id") != caso["id"]:
-        request.args = request.args.copy()
-        request.args["case_id"] = caso["id"]  # type: ignore[index]
-    ws = _runtime("pdp_penale_build_workspace")(fascicolo, cliente)
+    ws = _runtime("pdp_penale_build_workspace")(fascicolo, cliente, case_id=caso["id"])
     return {
         "ok": True,
         "casoId": caso["id"],
@@ -135,6 +133,170 @@ def quadro(fid: str) -> dict[str, Any]:
     }
 
 
+def contesto_generazione(fid: str) -> tuple[dict[str, Any], str]:
+    from pct.deposito_documenti import revisione_deposito
+
+    fascicolo = contesto.fascicolo_penale(fid)
+    caso = contesto.caso(fid, crea=False)
+    if caso is None:
+        raise LookupError("Procedimento PDP non presente.")
+    repo = contesto.repository()
+    richieste = repo.list_access_requests(caso["id"])
+    primaria = _runtime("pdp_penale_primary_access_request")(richieste)
+    if primaria and primaria.get("request_status") not in {"draft", "prepared"}:
+        raise ValueError("La richiesta principale ha già uno stato successivo alla preparazione.")
+    revisione = revisione_deposito(fid, {
+        "caso": {k: caso.get(k) for k in ("id", "office_name", "register_type", "register_number", "register_year",
+                    "assisted_party_name", "assisted_party_cf", "defense_counsel_name", "defense_counsel_cf")},
+        "fascicolo": [fascicolo.tribunale, fascicolo.numero_rg, fascicolo.anno_rg, fascicolo.id_cliente],
+        "richieste": richieste,
+        "documenti": [(d.id, d.nome, d.hash_sha256) for d in fascicolo.documenti if not d.eliminato_il],
+        "collegamenti": [d["id"] for d in repo.list_case_documents(caso["id"])],
+    })
+    return caso, revisione
+
+
+def genera_da_proposta(fid: str, revisione_attesa: str) -> dict[str, Any]:
+    from pathlib import Path
+
+    from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+    from pct.sync import FileLock
+    from web.services.tenant_paths import tenant_data_path
+
+    percorso = Path(tenant_data_path("FASCICOLI_DB", require_tenant=True))
+    with FileLock(str(percorso.parent / f".pdp-accesso-{fid}")):
+        try:
+            caso, corrente = contesto_generazione(fid)
+        except (ValueError, LookupError) as exc:
+            raise ClassificazioneDepositoAggiornata("Il procedimento o la richiesta è cambiata. Riapri la proposta.") from exc
+        if not revisione_attesa or corrente != revisione_attesa:
+            raise ClassificazioneDepositoAggiornata("I dati della richiesta sono cambiati. Riapri la proposta.")
+        return _esegui_rotta(fid, AZIONI["genera-richiesta"][0], "case_id", caso["id"], restituisci_documento=True)
+
+
+def revisione_importazione(fid: str, caso: dict[str, Any]) -> str:
+    from pct.deposito_documenti import revisione_deposito
+
+    fascicolo = contesto.fascicolo_penale(fid)
+    return revisione_deposito(fid, {
+        "caso": [caso["id"], caso["office_name"], caso["register_number"], caso["register_year"]],
+        "ufficio": fascicolo.tribunale,
+        "documenti": [(d.id, d.nome, d.hash_sha256) for d in fascicolo.documenti if not d.eliminato_il],
+        "collegamenti": [d["id"] for d in contesto.repository().list_case_documents(caso["id"])],
+    })
+
+
+def importa_da_proposta(fid: str, revisione: str) -> dict[str, Any]:
+    from pathlib import Path
+
+    from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+    from pct.sync import FileLock
+    from web.services.tenant_paths import tenant_data_path
+
+    if not any(file.filename for file in request.files.getlist("files")):
+        raise ValueError("Seleziona lo ZIP o i file scaricati dal PDP.")
+    percorso = Path(tenant_data_path("FASCICOLI_DB", require_tenant=True))
+    with FileLock(str(percorso.parent / f".pdp-importazione-{fid}")):
+        caso = contesto.caso(fid, crea=False)
+        if caso is None or not revisione or revisione_importazione(fid, caso) != revisione:
+            raise ClassificazioneDepositoAggiornata("Il procedimento o i documenti sono cambiati. Riapri la proposta.")
+        return _esegui_rotta(fid, AZIONI["importa-scaricato"][0], "case_id", caso["id"])
+
+
+def revisione_registrazione(fid: str, caso: dict[str, Any], richieste: list[dict[str, Any]]) -> str:
+    from pct.deposito_documenti import revisione_deposito
+
+    return revisione_deposito(fid, {
+        "caso": [caso["id"], caso["office_name"], caso["register_number"], caso["register_year"]],
+        "richieste": richieste,
+    })
+
+
+def registra_richiesta_da_proposta(fid: str, revisione: str, *, dati_richiesta: dict[str, Any] | None = None) -> dict[str, Any]:
+    from pathlib import Path
+
+    from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+    from pct.sync import FileLock
+    from web.services.tenant_paths import tenant_data_path
+
+    form = request.form if dati_richiesta is None else dati_richiesta
+    riferimento = form.get("request_reference", "").strip()
+    if not riferimento:
+        raise ValueError("Indica il riferimento della richiesta presentata al PDP.")
+    if form.get("request_type") not in dict(TIPI_RICHIESTA) or form.get("request_status") not in dict(STATI_RICHIESTA):
+        raise ValueError("Tipo o stato della richiesta non previsto.")
+    percorso = Path(tenant_data_path("FASCICOLI_DB", require_tenant=True))
+    with FileLock(str(percorso.parent / f".pdp-accesso-{fid}")):
+        caso = contesto.caso(fid, crea=False)
+        if caso is None:
+            raise LookupError("Procedimento PDP non presente.")
+        richieste = contesto.repository().list_access_requests(caso["id"])
+        if not revisione or revisione_registrazione(fid, caso, richieste) != revisione:
+            raise ClassificazioneDepositoAggiornata("Il registro delle richieste è cambiato. Riapri la proposta.")
+        if any(str(r.get("request_reference") or "").strip().casefold() == riferimento.casefold() for r in richieste):
+            raise ClassificazioneDepositoAggiornata("Il riferimento è già registrato nel procedimento.")
+        return _esegui_rotta(fid, AZIONI["richiesta"][0], "case_id", caso["id"], dati_richiesta=dati_richiesta)
+
+
+def revisione_nuova_attivita(fid: str, caso: dict[str, Any]) -> str:
+    from pct.deposito_documenti import revisione_deposito
+
+    return revisione_deposito(fid, {
+        "caso": [caso["id"], caso["office_name"], caso["register_number"], caso["register_year"]],
+        "attivita": contesto.repository().list_tasks(caso["id"]),
+    })
+
+
+def crea_attivita_da_proposta(fid: str, revisione: str, *, dati_attivita: dict[str, Any] | None = None) -> dict[str, Any]:
+    from pathlib import Path
+
+    from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+    from pct.sync import FileLock
+    from web.services.tenant_paths import tenant_data_path
+
+    percorso = Path(tenant_data_path("FASCICOLI_DB", require_tenant=True))
+    with FileLock(str(percorso.parent / f".pdp-attivita-{fid}")):
+        caso = contesto.caso(fid, crea=False)
+        if caso is None or not revisione or revisione_nuova_attivita(fid, caso) != revisione:
+            raise ClassificazioneDepositoAggiornata("I dati delle attività sono cambiati. Riapri la proposta.")
+        return _esegui_rotta(fid, AZIONI["nuova-attivita"][0], "case_id", caso["id"], dati_attivita=dati_attivita)
+
+
+def revisione_collegamento(fid: str, caso: dict[str, Any], doc_id: str, ruolo: str) -> str:
+    from pct.deposito_documenti import revisione_deposito
+
+    fascicolo = contesto.fascicolo_penale(fid)
+    doc = next((d for d in fascicolo.documenti if d.id == doc_id and not d.eliminato_il), None)
+    if doc is None or ruolo not in dict(RUOLI_DOCUMENTO):
+        raise LookupError("Documento o ruolo non disponibile nel fascicolo.")
+    return revisione_deposito(fid, {
+        "caso": [caso["id"], caso["office_name"], caso["register_number"], caso["register_year"]],
+        "documento": [doc.id, doc.nome, doc.hash_sha256, doc.dimensione_bytes],
+        "ruolo": ruolo, "ufficio": fascicolo.tribunale,
+        "collegamenti": [d["id"] for d in contesto.repository().list_case_documents(caso["id"])],
+    })
+
+
+def collega_da_proposta(fid: str, doc_id: str, ruolo: str, revisione: str, *, dalla_chat: bool = False) -> dict[str, Any]:
+    from pathlib import Path
+
+    from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+    from pct.sync import FileLock
+    from web.services.tenant_paths import tenant_data_path
+
+    percorso = Path(tenant_data_path("FASCICOLI_DB", require_tenant=True))
+    with FileLock(str(percorso.parent / f".pdp-collegamento-{fid}")):
+        try:
+            caso = contesto.caso(fid, crea=False)
+            corrente = revisione_collegamento(fid, caso, doc_id, ruolo) if caso else ""
+        except LookupError:
+            corrente = ""
+        if not corrente or corrente != revisione:
+            raise ClassificazioneDepositoAggiornata("Il documento o i suoi collegamenti sono cambiati. Riapri la proposta.")
+        dati_documento = {"local_doc_id": doc_id, "document_role": ruolo} if dalla_chat else None
+        return _esegui_rotta(fid, AZIONI["collega-documento"][0], "case_id", caso["id"], dati_documento=dati_documento)
+
+
 def esegui(fid: str, azione: str, identificativo: str = "") -> dict[str, Any]:
     """Esegue l'azione con la rotta classica collaudata e ne restituisce i messaggi."""
     if azione not in AZIONI:
@@ -144,13 +306,35 @@ def esegui(fid: str, azione: str, identificativo: str = "") -> dict[str, Any]:
     valore = identificativo if chiave == "task_id" else contesto.caso(fid)["id"]
     if not valore:
         raise ValueError("Indica l'attività da completare.")
-    get_flashed_messages()  # messaggi di altre pagine: non appartengono a questa azione
-    current_app.view_functions[endpoint](id_fasc=fid, **{chiave: valore})
-    messaggi = [{"tono": categoria, "testo": str(testo)} for categoria, testo in get_flashed_messages(with_categories=True)]
+    if azione == "completa-attivita" and "revisioneAttivita" in request.form:
+        caso = contesto.caso(fid, crea=False)
+        task = contesto.repository().get_task(valore)
+        if caso is None or task["criminal_case_id"] != caso["id"]:
+            raise LookupError("Attività non presente nel procedimento PDP del fascicolo.")
+    return _esegui_rotta(fid, endpoint, chiave, valore)
+
+
+def completa_attivita_da_proposta(fid: str, task_id: str, revisione: str) -> dict[str, Any]:
+    caso = contesto.caso(fid, crea=False)
+    task = contesto.repository().get_task(task_id)
+    if caso is None or task["criminal_case_id"] != caso["id"]:
+        raise LookupError("Attività non presente nel procedimento PDP del fascicolo.")
+    return _esegui_rotta(fid, AZIONI["completa-attivita"][0], "task_id", task_id, revisione_attesa=revisione)
+
+
+def _esegui_rotta(fid: str, endpoint: str, chiave: str, valore: str, **dati: Any) -> dict[str, Any]:
+    precedenti = session.pop("_flashes", [])
+    try:
+        risultato = current_app.view_functions[endpoint](id_fasc=fid, **{chiave: valore}, **dati)
+        esito = session.pop("_flashes", [])
+    finally:
+        if precedenti:
+            session["_flashes"] = precedenti
+    messaggi = [{"tono": categoria, "testo": str(testo)} for categoria, testo in esito]
     errore = next((m["testo"] for m in messaggi if m["tono"] in {"danger", "error"}), "")
     if errore:
         raise ValueError(errore)
-    return {"ok": True, "messaggi": messaggi}
+    return {"ok": True, "messaggi": messaggi, **(risultato if isinstance(risultato, dict) else {})}
 
 
 __all__ = ["AZIONI", "esegui", "quadro"]

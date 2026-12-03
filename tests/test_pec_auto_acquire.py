@@ -239,6 +239,9 @@ def test_worker_pec_delega_presidio_documentale_all_archivio(tmp_path: Path, mon
                         lambda *_args, **kwargs: dirty.update({kwargs["entity_type"]: kwargs["entity_ids"]}))
 
     class FakeRepository:
+        db_path = Path(paths["PEC_AUDIT_DB"])
+        tenant_id = "default"
+
         def enqueue_stale_attachment_repairs(self, *, limit: int, actor: str) -> dict[str, object]:
             return {"ok": True, "queued": 1, "unresolved": 0, "limit": limit, "actor": actor}
 

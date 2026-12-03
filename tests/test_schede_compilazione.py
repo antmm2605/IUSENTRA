@@ -212,3 +212,26 @@ def test_patch_non_cambia_proroga_degli_atti_giudiziali_lavoro():
             termine = next(c for c in scheda["campi"] if c["campo"] == field)["fonte"]["termine"]
             assert termine.get("sabato", True) is True
             assert calcola(termine, base)["scadenza"] == expected
+
+
+def test_lex_mostra_tutti_i_campi_su_ogni_variante_del_catalogo():
+    from flask import Flask, g
+    from lex.http_template_bridge import scheda_compilazione_http_payload
+    from pct.schede_compilazione import carica_schede, risolvi_scheda, scheda_per_template
+
+    codici = {codice for scheda in carica_schede().values() for codice in scheda["template"]}
+    assert codici
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = object()
+        for codice in sorted(codici):
+            guida = risolvi_scheda(scheda_per_template(codice), {})
+            risposta = scheda_compilazione_http_payload(f"Mostra la scheda di compilazione del modello {codice}")
+            blocchi = risposta["lex_unified_chat"]["renderer_blocks"]
+            campi = [{riga["label"]: riga["value"] for riga in blocco["fields"]}
+                     for blocco in blocchi if blocco["type"] == "client_card"]
+            assert [campo["Codice campo"] for campo in campi] == [campo["campo"] for campo in guida["campi"]], codice
+            for presentato, originale in zip(campi, guida["campi"], strict=True):
+                assert presentato["Obbligatorio"] == ("Sì" if originale["obbligatorio"] else "No")
+                assert presentato.get("Regola di calcolo") == originale.get("regola")
+                assert presentato.get("Compito redazionale") == originale.get("compito")
+            assert blocchi[-1]["items"][0]["href"] == f"/template-atti/catalogo?scheda={codice}"

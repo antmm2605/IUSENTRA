@@ -423,6 +423,13 @@ def build_core_runtime(app: Flask, cfg: dict[str, Any]) -> dict[str, Any]:
             _data_peer_path(app.config["CLIENTI_DB"], "intelligence/legal_skills", "profile.json"),
         ),
     )
+    app.config["LEGAL_SKILLS_PATHWAYS_DB"] = cfg.get(
+        "LEGAL_SKILLS_PATHWAYS_DB",
+        os.getenv(
+            "PCT_LEGAL_SKILLS_PATHWAYS_DB",
+            _data_peer_path(app.config["CLIENTI_DB"], "intelligence/legal_skills", "pathway_progress.json"),
+        ),
+    )
     app.config["LEGAL_SKILLS_RUNS_DB"] = cfg.get(
         "LEGAL_SKILLS_RUNS_DB",
         os.getenv(
@@ -1210,16 +1217,19 @@ def build_core_runtime(app: Flask, cfg: dict[str, Any]) -> dict[str, Any]:
             )
         return g._pagamenti
 
-    def _resolve_judicial_office_by_code(codice: str) -> dict:
-        if not codice:
-            return {}
+    def _judicial_offices() -> list[dict]:
         try:
             from pct.uffici_giudiziari import get_gestore as _get_uffici
 
             cache_path = app.config.get("UFFICI_GIUDIZIARI_DB") or os.getenv("PCT_UFFICI_DB", "/data/uffici/uffici_giudiziari.json")
-            return next((u for u in _get_uffici(cache_path).carica() if u.get("codice") == codice), {}) or {}
+            return _get_uffici(cache_path).carica()
         except Exception:
+            return []
+
+    def _resolve_judicial_office_by_code(codice: str) -> dict:
+        if not codice:
             return {}
+        return next((u for u in _judicial_offices() if u.get("codice") == codice), {})
 
     def _studio_patron_rule_from_config():
         cfg = get_config_studio().config.studio
@@ -1526,6 +1536,7 @@ def build_core_runtime(app: Flask, cfg: dict[str, Any]) -> dict[str, Any]:
         "get_preventivi": get_preventivi,
         "get_fatturazione": get_fatturazione,
         "get_pagamenti": get_pagamenti,
+        "judicial_offices": _judicial_offices,
         "resolve_judicial_office_by_code": _resolve_judicial_office_by_code,
         "studio_patron_rule_from_config": _studio_patron_rule_from_config,
         "get_soggetti": get_soggetti,

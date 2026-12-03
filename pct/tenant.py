@@ -1710,6 +1710,7 @@ class GestioneTenant:
             "NORMATIVE_TABLES_DB": f"{base}/intelligence/tabelle_normative.json",
             "GIURISPRUDENZA_DB": f"{base}/intelligence/giurisprudenza.json",
             "LEGAL_SKILLS_DIR": f"{base}/intelligence/legal_skills",
+            "LEGAL_SKILLS_PATHWAYS_DB": f"{base}/intelligence/legal_skills/pathway_progress.json",
             "LEGAL_SKILLS_PROFILE_DB": f"{base}/intelligence/legal_skills/profile.json",
             "LEGAL_SKILLS_RUNS_DB": f"{base}/intelligence/legal_skills/runs.json",
             "LEGAL_SKILLS_SCHEDULED_DB": f"{base}/intelligence/legal_skills/scheduled.json",

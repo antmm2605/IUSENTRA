@@ -696,7 +696,9 @@ class CalendarSyncEngine:
             self._job_noop(_retry_job, "solo_esportazione")
             return {"ok": True, "skipped": True, "reason": "solo_esportazione"}
         provider = self._provider(account)
-        cursor = str(calendar.get("sync_cursor") or account.get("sync_cursor") or "")
+        # Ogni calendario ha un proprio cursore. Quello di un calendario già
+        # letto non deve saltare gli eventi della prima lettura di un altro.
+        cursor = str(calendar.get("sync_cursor") or "")
         job = self._start_job(action="pull", account_id=account_id, calendar_id=calendar_id, retry_job=_retry_job)
         created = updated = deleted = conflicts = 0
         seen_external_ids: set[str] = set()
@@ -815,7 +817,7 @@ class CalendarSyncEngine:
             self.repository.upsert_calendar(calendar)
             raise
 
-    def sync_account(self, account_id: str) -> dict[str, Any]:
+    def sync_account(self, account_id: str, *, calendar_id: str | None = None) -> dict[str, Any]:
         """Allinea un account: un errore su un elemento non blocca gli altri.
 
         Ogni fallimento resta registrato sul job (con retry e backoff) e, se
@@ -825,6 +827,11 @@ class CalendarSyncEngine:
         account = self.repository.get_account(account_id, self.tenant_id)
         if not account:
             raise KeyError("Account calendario non trovato.")
+        calendari = self.repository.list_calendars(self.tenant_id, account_id=account_id)
+        if calendar_id is not None:
+            calendari = [calendario for calendario in calendari if calendario["id"] == calendar_id]
+            if not calendari:
+                raise KeyError("Calendario non presente nell’account.")
         reports = []
         pulled = 0
         pushed = 0
@@ -847,7 +854,7 @@ class CalendarSyncEngine:
                 pushed += 1
             reports.append({**base, **outcome})
 
-        for calendar in self.repository.list_calendars(self.tenant_id, account_id=account_id):
+        for calendar in calendari:
             if not calendar.get("enabled", True):
                 continue
             direction = str(calendar.get("direction") or "bidirectional")
@@ -962,8 +969,8 @@ class CalendarSyncEngine:
 
     def resolve_conflict(self, conflict_id: str, strategy: str) -> dict[str, Any]:
         conflict = self.conflicts.get(conflict_id, self.tenant_id)
-        if not conflict:
-            raise KeyError("Conflitto calendario non trovato.")
+        if not conflict or conflict.get("status") != "open":
+            raise KeyError("Conflitto calendario non trovato o già chiuso.")
         strategy = str(strategy or "").strip()
         if strategy == "ignore":
             return {"ok": True, "conflict": self.conflicts.resolve(conflict_id, status="ignored", resolution=strategy)}
@@ -971,12 +978,18 @@ class CalendarSyncEngine:
         local_id = str(conflict.get("local_id") or "")
         if strategy == "use_remote":
             remote = dict(conflict.get("remote_snapshot") or {})
+            if remote.get("deleted") or remote.get("status") == "cancelled" or not remote.get("start"):
+                raise ValueError("Il calendario esterno non contiene una voce con data da applicare.")
             self._update_local_from_remote(local_type, local_id, remote, force=True)
             return {"ok": True, "conflict": self.conflicts.resolve(conflict_id, resolution=strategy)}
         if strategy == "use_local":
             bindings = self.repository.list_bindings(self.tenant_id, local_type=local_type, local_id=local_id)
             for binding in bindings:
-                self.push_local_event(local_type, local_id, str(binding.get("account_id") or ""), str(binding.get("calendar_id") or ""))
+                account_id, calendar_id = binding["account_id"], binding["calendar_id"]
+                account = self.repository.get_account(account_id, self.tenant_id)
+                calendario = self.repository.get_calendar(calendar_id, self.tenant_id)
+                if account and account.get("status") != "disconnected" and calendario and calendario.get("enabled", True):
+                    self.push_local_event(local_type, local_id, account_id, calendar_id)
             return {"ok": True, "conflict": self.conflicts.resolve(conflict_id, resolution=strategy)}
         if strategy == "merge_manual":
             return {"ok": True, "conflict": self.conflicts.resolve(conflict_id, resolution=strategy)}

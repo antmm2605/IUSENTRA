@@ -14,6 +14,21 @@ const money = (cents: number | null) => cents === null ? 'Da riscontrare' : form
 export function InvoiceReceiptsPanel({ invoiceId, onConfirmed, reverseMovementId = '' }: {
   invoiceId: string; onConfirmed: (summary: InvoiceReceiptsSummary) => Promise<void>; reverseMovementId?: string;
 }) {
+  const [propostaLex] = useState(() => {
+    const params = new URLSearchParams(window.location.search)
+    if (params.get('id_documento') !== invoiceId) return null
+    const revision = params.get('lex_revisione_incasso') || ''
+    if (!/^[a-f0-9]{64}$/.test(revision)) return null
+    const movementId = params.get('lex_storno') || ''
+    if (/^[A-Za-z0-9_-]{1,100}$/.test(movementId)) return { tipo: 'storno' as const, movementId, revision }
+    const amount = Number(params.get('lex_incasso'))
+    const date = params.get('lex_data_incasso') || ''
+    const method = params.get('lex_metodo_incasso') || ''
+    return Number.isSafeInteger(amount) && amount > 0 && /^\d{4}-\d{2}-\d{2}$/.test(date)
+      ? { tipo: 'incasso' as const, amount, date, method, revision } : null
+  })
+  const [esitoProposta, setEsitoProposta] = useState('')
+  const elaborata = useRef(false)
   const [data, setData] = useState<InvoiceReceiptsSummary | null>(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
@@ -55,11 +70,45 @@ export function InvoiceReceiptsPanel({ invoiceId, onConfirmed, reverseMovementId
     && ['DRAFT', 'OPEN', 'PARTIAL'].includes(data.status) && data.residual_cents && data.residual_cents > 0)
   const locked = pending || command.busy || Boolean(command.storageError) || !command.ready || Boolean(error)
   const original = data?.receipts.find(row => row.movement_id === command.form.movementId)
+  useEffect(() => {
+    if (!propostaLex || elaborata.current || !data || !command.ready || locked || reverseMovementId) return
+    elaborata.current = true
+    if (command.hasDraft) {
+      setEsitoProposta('La scheda ha già una bozza aperta. Verificala prima di applicare la proposta di Lex.')
+      return
+    }
+    if (!data.can_write || propostaLex.revision !== data.revision) {
+      setEsitoProposta('Il documento è cambiato. Riapri la proposta da Lex.')
+      return
+    }
+    if (propostaLex.tipo === 'storno') {
+      const movimento = data.receipts.find(row => row.movement_id === propostaLex.movementId)
+      if (!movimento || movimento.direction !== 1 || movimento.reversed || movimento.provider_confirmed || data.status === 'REVIEW') {
+        setEsitoProposta('Il movimento non è disponibile per lo storno. Verifica la scheda Incassi.')
+        return
+      }
+      command.startReversal(movimento)
+      setEsitoProposta('Storno proposto da Lex. Verifica il movimento e indica il motivo.')
+      return
+    }
+    if (!canRegister || propostaLex.amount > (data.residual_cents ?? 0)
+      || !data.methods.some(method => method.value === propostaLex.method)) {
+      setEsitoProposta('Il documento è cambiato. Riapri la proposta da Lex.')
+      return
+    }
+    command.startReceipt({
+      amount: formatEuroIt(propostaLex.amount / 100),
+      date: formatDateIt(propostaLex.date),
+      method: propostaLex.method,
+    }, propostaLex.revision)
+    setEsitoProposta('Incasso proposto da Lex. Verifica i dati prima di registrarlo.')
+  }, [propostaLex, data, command.ready, command.hasDraft, command.startReceipt, command.startReversal, locked, canRegister, reverseMovementId])
   if (!data && loading) return <LoadingState title="Caricamento incassi" message="Lettura dei movimenti del documento." />
   return <section className="iu-invoice-receipts" aria-label="Incassi del documento">
     <header><h3>Incassi {data ? <small>{labels[data.status]}</small> : null}</h3>
       <Button type="button" tone="neutral" disabled={loading || command.busy} onClick={() => void load()}><RefreshCw size={14} /> {loading ? 'Aggiornamento…' : 'Aggiorna'}</Button>
     </header>
+    {esitoProposta ? <p role="status">{esitoProposta}</p> : null}
     {error ? <p role="alert">{error} La bozza è conservata.</p> : null}
     {data ? <>
       <dl className="iu-invoice-receipts__totals">

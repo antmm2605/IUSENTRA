@@ -169,9 +169,10 @@ function normalizePayload(payload: unknown): SoggettiPageData {
   }
 }
 
-export async function getSoggettiPage(strict = false): Promise<SoggettiPageData> {
+export async function getSoggettiPage(strict = false, filters?: URLSearchParams): Promise<SoggettiPageData> {
   try {
-    const response = await fetch('/api/v1/ui/soggetti', { credentials: 'same-origin', headers: { Accept: 'application/json' } })
+    const query = filters?.toString()
+    const response = await fetch(query ? `/api/v1/ui/soggetti?${query}` : '/api/v1/ui/soggetti', { credentials: 'same-origin', headers: { Accept: 'application/json' } })
     if (!response.ok) { if (strict) throw new Error('Dati anagrafici non disponibili. Riprova l’aggiornamento.'); return emptySoggettiPage }
     return normalizePayload(await response.json())
   } catch (error) {

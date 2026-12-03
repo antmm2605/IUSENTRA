@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState, type ReactNode } from 'react'
 import { CalendarClock, ClipboardList, ExternalLink, FileText, Landmark, RefreshCw, Send, Wifi, WifiOff } from 'lucide-react'
 import { Badge } from '../dashboard'
+import { PropostaClassificazioneDeposito } from '../PropostaClassificazioneDeposito'
 import { DepositiPtt } from './DepositiPtt'
 import { DocumentiPtt } from './DocumentiPtt'
 import { ProcedimentoPtt } from './ProcedimentoPtt'
@@ -13,19 +14,22 @@ import './pttSigit.css'
 type Scheda = 'scheda' | 'procedimento' | 'documenti' | 'depositi'
 
 /** Deposito tributario telematico: IUSENTRA prepara NIR, file, CUT e termini; l'avvocato valida e trasmette dal PTT. */
-export default function PttSezione({ fascicoloId, onDocumenti }: { fascicoloId: string; onDocumenti?: () => void }) {
+export default function PttSezione({ fascicoloId, schedaIniziale, onDocumenti }: { fascicoloId: string; schedaIniziale?: string | null; onDocumenti?: () => void }) {
   const [quadro, setQuadro] = useState<QuadroPtt | null>(null)
   const [catalogo, setCatalogo] = useState<CatalogoPtt | null>(null)
   const [connessione, setConnessione] = useState<Connessione | null>(null)
   const [errore, setErrore] = useState('')
   const [tipo, setTipo] = useState('')
-  const [scheda, setScheda] = useState<Scheda>('scheda')
+  const [tipoRichiesto] = useState(() => new URLSearchParams(window.location.search).get('ptt_tipo'))
+  const [scheda, setScheda] = useState<Scheda>(
+    schedaIniziale === 'depositi' || schedaIniziale === 'documenti' || schedaIniziale === 'procedimento' ? schedaIniziale : 'scheda',
+  )
 
   const ricarica = useCallback(async (signal?: AbortSignal) => {
     try {
       const nuovo = await pttApi.quadro(fascicoloId, tipo, signal)
       setQuadro(nuovo)
-      if (!tipo) setTipo(nuovo.tipoSuggerito)
+      if (!tipo) setTipo(corrente => corrente || nuovo.tipoSuggerito)
       setErrore('')
     } catch (e) {
       if (!signal?.aborted) setErrore(e instanceof Error ? e.message : 'Deposito tributario non disponibile.')
@@ -40,10 +44,14 @@ export default function PttSezione({ fascicoloId, onDocumenti }: { fascicoloId: 
 
   useEffect(() => {
     const abort = new AbortController()
-    pttApi.catalogo(abort.signal).then(setCatalogo).catch(() => undefined)
+    pttApi.catalogo(abort.signal).then((nuovo) => {
+      setCatalogo(nuovo)
+      const scelto = nuovo.depositi.find(voce => voce.id === tipoRichiesto)
+      if (scelto) setTipo(scelto.id)
+    }).catch(() => undefined)
     pttApi.connessione(abort.signal).then(setConnessione).catch(() => undefined)
     return () => abort.abort()
-  }, [])
+  }, [tipoRichiesto])
 
   if (errore) return <div className="iu-pat" role="alert"><p className="iu-pat-errore">{errore}</p><button type="button" onClick={() => void ricarica()}><RefreshCw size={14}/> Riprova</button></div>
   if (!quadro) return <div className="iu-pat" role="status">Caricamento del deposito tributario…</div>
@@ -83,6 +91,8 @@ export default function PttSezione({ fascicoloId, onDocumenti }: { fascicoloId: 
         ))}
       </div>
       <div role="tabpanel">
+        {scheda === 'documenti' ? <PropostaClassificazioneDeposito documenti={quadro.documenti}
+          salva={async (id, dati) => aggiorna(await pttApi.documento(fascicoloId, tipoAttivo, id, dati))}/> : null}
         {scheda === 'scheda' ? <SchedaNir fascicoloId={fascicoloId} scheda={quadro.scheda} catalogo={catalogo} tipo={tipoAttivo} onTipo={setTipo} termini={quadro.termini}/> : null}
         {scheda === 'procedimento' ? <ProcedimentoPtt quadro={quadro} catalogo={catalogo} tipo={tipoAttivo} onSalva={async (dati) => aggiorna(await pttApi.procedimento(fascicoloId, tipoAttivo, dati))}/> : null}
         {scheda === 'documenti' ? <DocumentiPtt fascicoloId={fascicoloId} documenti={quadro.documenti} catalogo={catalogo} onSalva={async (id, dati) => aggiorna(await pttApi.documento(fascicoloId, tipoAttivo, id, dati))}/> : null}

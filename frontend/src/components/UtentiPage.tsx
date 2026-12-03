@@ -243,12 +243,23 @@ function UserFilters({
 
 function NewUserView({ data, onCreated }: { data: UtentiPageData; onCreated: () => Promise<void> }) {
   const passwordRef = useRef<HTMLInputElement>(null)
-  const [form, setForm] = useState<NewUserFormState>({
-    username: '',
-    ruolo: firstRole(data.roles),
-    nome_completo: '',
-    email: '',
+  const [form, setForm] = useState<NewUserFormState>(() => {
+    const prefisso = '#precompila-utente?'
+    const hash = window.location.hash
+    const dati = new URLSearchParams(hash.startsWith(prefisso) ? hash.slice(prefisso.length) : '')
+    const ruolo = dati.get('ruolo') || ''
+    return {
+      username: (dati.get('username') || '').slice(0, 160),
+      ruolo: data.roles.some(option => option.value === ruolo) ? ruolo : firstRole(data.roles),
+      nome_completo: (dati.get('nome_completo') || '').slice(0, 250),
+      email: (dati.get('email') || '').slice(0, 250),
+    }
   })
+  useEffect(() => {
+    if (window.location.hash.startsWith('#precompila-utente?')) {
+      window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search)
+    }
+  }, [])
   const [saveStatus, setSaveStatus] = useState<SaveStatus>('idle')
   const [message, setMessage] = useState('')
   const [errors, setErrors] = useState<Record<string, string>>({})
@@ -750,7 +761,7 @@ function UserEditor({
           ) : null}
           {disableBlockedReason ? <p className="iu-users-help">{disableBlockedReason}</p> : null}
         </section>
-        <section className="iu-users-editor-section">
+        <section className="iu-users-editor-section" id="reimpostazione-credenziale">
           <h3>Reimpostazione credenziale</h3>
           <div className="iu-users-form-grid">
             <label className="iu-users-field iu-users-field--wide">
@@ -818,9 +829,14 @@ export function UtentiPage() {
   }, [])
 
   useEffect(() => {
-    if (loadStatus !== 'ready' || utenteDaPercorso().sezione !== 'permessi') return
-    document.getElementById('permessi-utente')?.scrollIntoView({ block: 'start' })
-  }, [loadStatus])
+    if (loadStatus !== 'ready') return
+    if (utenteDaPercorso().sezione === 'permessi') {
+      document.getElementById('permessi-utente')?.scrollIntoView({ block: 'start' })
+    } else if (window.location.hash === '#reimpostazione-credenziale'
+      && data.users.some(user => user.id === utenteDaPercorso().id)) {
+      document.getElementById('reimpostazione-credenziale')?.scrollIntoView({ block: 'start' })
+    }
+  }, [loadStatus, data.users])
 
   const filteredUsers = useMemo(
     () => data.users.filter((user) => {
@@ -834,7 +850,10 @@ export function UtentiPage() {
     }),
     [data.users, query, roleFilter, statusFilter],
   )
-  const selectedUser = filteredUsers.find((user) => user.id === selectedUserId) || filteredUsers[0] || null
+  const percorsoUtente = utenteDaPercorso()
+  const selectedUser = percorsoUtente.id
+    ? data.users.find((user) => user.id === selectedUserId) || null
+    : filteredUsers.find((user) => user.id === selectedUserId) || filteredUsers[0] || null
   const hasData = data.metrics.length > 0 || data.users.length > 0
 
   const handleMutationResult = (result: UtenteMutationResult) => {

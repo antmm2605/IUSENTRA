@@ -231,3 +231,64 @@ def test_tutti_permessi_struttura():
 def test_nessun_permesso_duplicato():
     chiavi = [p for _, p, _ in TUTTI_PERMESSI]
     assert len(chiavi) == len(set(chiavi)), "Ci sono permessi duplicati in TUTTI_PERMESSI"
+
+
+def test_conferma_profili_concorrente_rispetta_salvataggio_nativo(gu, monkeypatch):
+    from concurrent.futures import ThreadPoolExecutor
+    from threading import Event
+
+    from pct import sync
+    from web.services.react_profili_bridge import update_react_profili_payload
+
+    target = gu.crea("segreteria", "password123", RuoloUtente.SEGRETERIA)
+    actor = Utente(ruolo=RuoloUtente.AMMINISTRATORE)
+    nativa_prima_del_salvataggio = Event()
+    conferma_al_lock = Event()
+    lascia_salvare = Event()
+    salva = GestioneUtenti.aggiorna_permessi
+
+    class LockOsservato(sync.FileLock):
+        def __enter__(self):
+            if nativa_prima_del_salvataggio.is_set():
+                conferma_al_lock.set()
+            return super().__enter__()
+
+    def salva_con_attesa(gestore, id_utente, extra, negati):
+        if negati == ["agenda.scrivi"]:
+            nativa_prima_del_salvataggio.set()
+            assert lascia_salvare.wait(timeout=5)
+        return salva(gestore, id_utente, extra, negati)
+
+    def manager():
+        return GestioneUtenti(
+            db_path=gu.db_path, audit_path=gu.audit_path, secret_key="test-secret",
+        )
+
+    def aggiorna(extra, negati, verifica=None):
+        return update_react_profili_payload(
+            get_utenti=manager, current_user=actor,
+            payload={"targetUserId": target.id, "extraPermissions": extra, "deniedPermissions": negati},
+            verifica_target=verifica,
+        )
+
+    def verifica_snapshot(utente):
+        if utente.permessi_negati:
+            return "Configurazione aggiornata dal modulo nativo."
+        return None
+
+    monkeypatch.setattr(sync, "FileLock", LockOsservato)
+    monkeypatch.setattr(GestioneUtenti, "aggiorna_permessi", salva_con_attesa)
+    with ThreadPoolExecutor(max_workers=2) as executor:
+        nativa = executor.submit(aggiorna, [], ["agenda.scrivi"])
+        try:
+            assert nativa_prima_del_salvataggio.wait(timeout=5)
+            lex = executor.submit(aggiorna, ["fascicoli.scrivi"], [], verifica_snapshot)
+            assert conferma_al_lock.wait(timeout=5)
+        finally:
+            lascia_salvare.set()
+        assert nativa.result(timeout=5)["ok"]
+        assert lex.result(timeout=5)["errors"] == {"snapshot": "Configurazione aggiornata dal modulo nativo."}
+
+    salvato = manager().get(target.id)
+    assert salvato.permessi_negati == ["agenda.scrivi"]
+    assert salvato.permessi_extra == []

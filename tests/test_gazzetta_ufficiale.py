@@ -425,3 +425,44 @@ def test_a_parita_di_data_prima_la_serie_generale(tmp_path: Path):
               "intestazione": serie, "tipo": "altro", "posizione": 0}],
         )
     assert [a["serie"] for a in archivio.cerca(Filtri(tutti=True))["atti"]] == ["SG", "S2", "S5"]
+
+
+def test_lex_usa_la_ricerca_della_gazzetta_del_gestionale(tmp_path: Path, archivio: ArchivioGazzetta):
+    from tests.test_revisione_2410_sicurezza import _app
+    from tests.test_topbar_operational_api import _login
+
+    app = _app(tmp_path, GAZZETTA_UFFICIALE_DB=str(archivio.percorso))
+    with app.test_client() as client:
+        _login(client)
+        parametri = {
+            "q": "26A05934", "serie": "SG", "dal": "2026-11-01", "al": "2026-11-09", "tutti": "1",
+        }
+        nativa = client.get("/api/v1/ui/gazzetta-ufficiale", query_string=parametri).get_json()
+        assert len(nativa["items"]) == 1
+        esito = client.post("/api/assistente/context", json={
+            "question": 'Cerca nella Gazzetta Ufficiale “26A05934” serie SG dal 2026-11-01 al 2026-11-09 includi tutti gli atti',
+        }).get_json()
+        assert esito["query_type"] == "ricerca_gazzetta_ufficiale"
+        scheda, fonte = esito["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == nativa["items"][0]["title"]
+        assert scheda["url"] == nativa["items"][0]["officialUrl"]
+        assert all(f"{chiave}={valore}" in fonte["items"][0]["href"] for chiave, valore in parametri.items())
+
+        atto_id = nativa["items"][0]["id"]
+        archivio.salva_testo(
+            atto_id, testo="Art. 1\nTesto archiviato di collaudo.", intestazione="Decreto di prova",
+            sha256="0" * 64, url_testo="https://www.gazzettaufficiale.it/t",
+            articoli=1, letto_il="2026-11-26T10:00:00Z",
+        )
+        radice = f"/api/v1/ui/gazzetta-ufficiale/atti/{atto_id}"
+        originale = client.get(radice + "/testo").get_json()
+        dettaglio = client.post("/api/assistente/context", json={"question": scheda["actions"][0]["prompt"]}).get_json()
+        testo = dettaglio["lex_unified_chat"]["renderer_blocks"][0]
+        assert testo["text"] == originale["text"]
+        assert testo["subtitle"] == originale["source"]
+
+        sommario_nativo = client.get(radice + "/sommario").get_json()["items"]
+        sommario = client.post("/api/assistente/context", json={"question": scheda["actions"][1]["prompt"]}).get_json()
+        assert [b["title"] for b in sommario["lex_unified_chat"]["renderer_blocks"][:-1]] == [
+            v["title"] or v["heading"] for v in sommario_nativo
+        ]

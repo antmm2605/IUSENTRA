@@ -88,113 +88,53 @@ def register_timesheet_routes(
             return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fascicolo, focus=focus or "workflow"))
         return redirect(url_for("timesheet_lista", id_cliente=id_cliente, id_fascicolo=id_fascicolo))
 
-    def _tracking_passivo(gestore=None):
-        from pathlib import Path
-
-        from pct.time_tracking_passivo import GestioneTrackingPassivo
-
-        gestore = gestore if gestore is not None else get_timesheet()
-        if getattr(gestore, "_studio_db", None) is None:
-            raise RuntimeError("Repository SQL delle proposte Timesheet non disponibile.")
-        base = Path(str(getattr(gestore, "db_path", "./timesheet/entries.json")))
-        return GestioneTrackingPassivo(db_path=str(base.parent / "tracking_passivo.json"),
-                                       studio_db=getattr(gestore, "_studio_db", None))
-
-    def _proposta_autorizzata(tracking, key):
-        from flask import abort
-        user = g.get("utente_corrente")
-        if user is None or not user.ha_permesso("fatturazione.scrivi"):
-            abort(403)
-        proposal = tracking.get(key)
-        if proposal is None or not proposal.get("utente_id"):
-            abort(404)
-        return str(user.id), str(proposal["utente_id"])
-
     @app.route("/timesheet/proposte/<id_proposta>/conferma", methods=["POST"])
     def timesheet_proposta_conferma(id_proposta: str):
-        """Conferma una proposta del tracking passivo: crea la voce timesheet."""
-        from flask import jsonify
-
-        payload = request.get_json(silent=True) or request.form
-        gestore = get_timesheet()
-        utente = g.utente_corrente
-        try:
-            tracking = _tracking_passivo(gestore)
-            actor_id, owner_id = _proposta_autorizzata(tracking, id_proposta)
-        except Exception as exc:
-            from werkzeug.exceptions import HTTPException
-            if isinstance(exc, HTTPException):
-                raise
-            return _errore_json(exc)
-
-        def _crea_voce(dati: dict[str, Any]):
-            fascicolo = get_fascicoli().get(dati.get("id_fascicolo") or "")
-            return gestore.crea(
-                descrizione=dati.get("descrizione") or "",
-                minuti=int(dati.get("minuti") or 0),
-                id_fascicolo=dati.get("id_fascicolo") or "",
-                id_cliente=getattr(fascicolo, "id_cliente", "") or "",
-                id_utente=dati.get("id_utente") or getattr(utente, "id", ""),
-                username=dati.get("username") or getattr(utente, "username", ""),
-                data_attivita=dati.get("data_attivita") or "",
-                fatturabile=True,
-                origine=dati.get("origine") or "tracking_passivo",
-                note=dati.get("note") or "",
-            )
+        from werkzeug.exceptions import HTTPException
+        from web.services.timesheet_proposte import definisci_proposta_timesheet
 
         try:
-            minuti_raw = str(payload.get("minuti") or "").strip()
-            esito = tracking.conferma(
-                id_proposta,
-                crea_voce_timesheet=_crea_voce,
-                minuti=int(minuti_raw) if minuti_raw else None,
-                descrizione=str(payload.get("descrizione") or ""),
-                timesheet=gestore,
-                actor_id=actor_id,
-                owner_id=owner_id,
+            esito = definisci_proposta_timesheet(
+                id_proposta, "conferma", request.get_json(silent=True) or request.form,
+                get_timesheet(), get_fascicoli, audit=audit,
             )
+        except HTTPException:
+            raise
         except Exception as exc:
             return _errore_json(exc)
-        if not esito.get("gia_presente"):
-            audit(
-                "timesheet.proposta_confermata", "timesheet",
-                esito.get("voce_timesheet_id") or id_proposta,
-                dettagli=f"proposta={id_proposta} minuti={esito.get('minuti')}",
-            )
         message = "Voce timesheet già presente." if esito.get("gia_presente") else f"Voce timesheet creata: {esito.get('minuti')} minuti sul fascicolo."
         return jsonify({"ok": True, "message": message, "messaggio": message, "proposta": esito})
 
     @app.route("/timesheet/proposte/<id_proposta>/scarta", methods=["POST"])
     def timesheet_proposta_scarta(id_proposta: str):
-        from flask import jsonify
+        from werkzeug.exceptions import HTTPException
+        from web.services.timesheet_proposte import definisci_proposta_timesheet
 
-        payload = request.get_json(silent=True) or request.form
         try:
-            tracking = _tracking_passivo()
-            actor_id, owner_id = _proposta_autorizzata(tracking, id_proposta)
-        except Exception as exc:
-            from werkzeug.exceptions import HTTPException
-            if isinstance(exc, HTTPException):
-                raise
-            return _errore_json(exc)
-        try:
-            esito = tracking.scarta(id_proposta, motivo=str(payload.get("motivo") or ""), actor_id=actor_id, owner_id=owner_id)
+            definisci_proposta_timesheet(
+                id_proposta, "scarta", request.get_json(silent=True) or request.form,
+                get_timesheet(), get_fascicoli, audit=audit,
+            )
+        except HTTPException:
+            raise
         except Exception as exc:
             return _errore_json(exc)
-        if not esito.get("gia_presente"):
-            audit("timesheet.proposta_scartata", "timesheet", id_proposta, dettagli=esito.get("motivo_scarto") or "")
         message = "Proposta scartata: non verra' riproposta."
         return jsonify({"ok": True, "message": message, "messaggio": message})
 
     @app.route("/timesheet/<id_entry>/stato", methods=["POST"])
     def timesheet_cambia_stato(id_entry: str):
+        from web.services.timesheet_accesso import puo_modificare_stato_timesheet, voce_timesheet_visibile
+
+        if not puo_modificare_stato_timesheet(g.get("utente_corrente")):
+            return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
         gestore = get_timesheet()
         from_page = str(request.form.get("from_page", "") or "").strip()
         id_cliente = str(request.form.get("id_cliente", "") or "").strip()
         id_fascicolo = str(request.form.get("id_fascicolo", "") or "").strip()
         try:
             entry = gestore.get(id_entry)
-            if entry is None:
+            if entry is None or not voce_timesheet_visibile(entry, get_fascicoli):
                 raise KeyError(id_entry)
             if request.form.get("revision") != entry.revisione:
                 raise TimesheetConflict("Voce Timesheet modificata o versione non disponibile: ricarica l’elenco prima di confermare; nessuno stato è stato cambiato.")
@@ -217,16 +157,35 @@ def register_timesheet_routes(
 
     @app.route("/timesheet/genera-parcella", methods=["POST"])
     def timesheet_genera_parcella():
+        import json
+        from web.services.timesheet_accesso import voce_timesheet_visibile
+
+        utente = g.get("utente_corrente")
+        if not utente or not utente.ha_permesso("fatturazione.scrivi"):
+            return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
         gestore = get_timesheet()
         gestore_fatturazione = get_fatturazione()
         id_cliente = str(request.form.get("id_cliente", "") or "").strip()
         id_fascicolo = str(request.form.get("id_fascicolo", "") or "").strip()
         try:
+            ids = list(dict.fromkeys(request.form.getlist("entry_ids")))
+            if not ids or not all(ids):
+                raise ValueError("Seleziona almeno una voce timesheet.")
+            voci = [gestore.get(identificativo) for identificativo in ids]
+            if any(voce is None or not voce_timesheet_visibile(voce, get_fascicoli) for voce in voci):
+                raise KeyError("Una voce selezionata non è disponibile.")
+            if "entry_revisions" in request.form:
+                revisioni = json.loads(request.form["entry_revisions"])
+                if not isinstance(revisioni, dict) or set(revisioni) != set(ids) or any(
+                    voce.revisione != revisioni[voce.id] or voce.stato != StatoTimesheet.VALIDATO or not voce.fatturabile
+                    for voce in voci
+                ):
+                    raise TimesheetConflict("Le voci selezionate sono cambiate. Riapri la proposta da Lex.")
             payload = genera_parcella_da_timesheet(
                 timesheet=gestore,
                 fatturazione=gestore_fatturazione,
                 creato_da=getattr(g.get("utente_corrente"), "username", ""),
-                entry_ids=request.form.getlist("entry_ids"),
+                entry_ids=ids,
                 data_scadenza=str(request.form.get("data_scadenza", "") or "").strip() or None,
             )
             parcella = payload["parcella"]

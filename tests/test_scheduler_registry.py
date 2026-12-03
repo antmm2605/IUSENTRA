@@ -749,3 +749,56 @@ def test_agente_fonte_attende_semaforo_e_registra_il_rinvio(tmp_path, monkeypatc
     assert seen == ["legal_source_corte_conti"]
     assert run["status"] == "cancelled"
     assert run["message"] == "In attesa del semaforo"
+
+
+def test_pianificazione_integrata_solo_manuale_sospende_il_cron(tmp_path):
+    from types import SimpleNamespace
+
+    import pytest
+    from apscheduler.schedulers.background import BackgroundScheduler
+    from apscheduler.triggers.cron import CronTrigger
+
+    from pct.scheduler_registry import revisione_pianificazione
+
+    repo = SchedulerRegistryRepository(tmp_path / "scheduler.sqlite")
+    repo.upsert_default_jobs({})
+    job_id = "aggiorna_scadute"
+    prima = revisione_pianificazione(repo.get_job(job_id))
+    repo.save_job(job_id, {"hour": "4", "minute": "10"}, updated_by="console")
+    with pytest.raises(ValueError, match="Riapri la proposta"):
+        repo.save_job(job_id, {"enabled": False}, revisione_attesa=prima)
+    assert repo.get_job(job_id)["enabled"] is True
+
+    scheduler = BackgroundScheduler(timezone="Europe/Rome")
+    scheduler.add_job(lambda: None, CronTrigger(timezone="Europe/Rome", hour=4, minute=10), id=job_id)
+    scheduler.start(paused=True)
+    try:
+        job = repo.save_job(job_id, {"trigger_kind": "manual"}, updated_by="superadmin")
+        assert job["enabled"] is True
+        apply_scheduler_registry(scheduler, SimpleNamespace(config={}), repo)
+        assert scheduler.get_job(job_id).next_run_time is None
+
+        repo.save_job(job_id, {"trigger_kind": "cron"}, updated_by="superadmin")
+        apply_scheduler_registry(scheduler, SimpleNamespace(config={}), repo)
+        assert scheduler.get_job(job_id).next_run_time is not None
+    finally:
+        scheduler.shutdown(wait=False)
+
+
+def test_richieste_manuali_concorrenti_condividono_una_sola_esecuzione(tmp_path):
+    from concurrent.futures import ThreadPoolExecutor
+
+    repo = SchedulerRegistryRepository(tmp_path / "scheduler.sqlite")
+    repo.upsert_default_jobs({})
+    job_id = "aggiorna_scadute"
+
+    def richiedi(indice):
+        return repo.request_manual_run(job_id, requested_by=f"operatore-{indice}", dedupe_open=True)
+
+    with ThreadPoolExecutor(max_workers=4) as executor:
+        richieste = list(executor.map(richiedi, range(4)))
+
+    ids = {run["run_id"] for run in richieste}
+    assert len(ids) == 1
+    assert sum(not run.get("replayed") for run in richieste) == 1
+    assert repo.leggi_esecuzione(ids.pop())["status"] == "requested"

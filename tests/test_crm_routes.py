@@ -59,11 +59,26 @@ def _app(tmp_path):
     return app, crm, aml, db
 
 
-def test_route_aml_avvia_con_cliente_e_scrive_nel_db_canonico(tmp_path):
+def test_route_aml_avvia_con_cliente_e_scrive_nel_db_canonico(tmp_path, monkeypatch):
     app, crm, aml, db = _app(tmp_path)
     lead = crm.nuovo(denominazione="Cliente QA")
     crm.verifica_conflitti(lead.id)
     crm.converti_in_cliente(lead.id, crea_cliente=lambda dati: {"id": "CL-QA"})
+
+    from lex.http_incarichi_crm import incarichi_crm_http_payload
+
+    with app.test_request_context():
+        g.utente_corrente = _User()
+        domanda = f"Mostra incarico in arrivo ID {lead.id}"
+        monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda _id: True)
+        scheda = incarichi_crm_http_payload(domanda)["lex_unified_chat"]["renderer_blocks"][0]
+        assert any(azione.get("prompt") == "Leggi l’anagrafica del cliente ID CL-QA" for azione in scheda["actions"])
+        monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda _id: False)
+        scheda = incarichi_crm_http_payload(domanda)["lex_unified_chat"]["renderer_blocks"][0]
+        assert "CL-QA" not in str(scheda)
+        negato = incarichi_crm_http_payload("Mostra gli incarichi in arrivo del cliente ID CL-QA")
+        assert negato["answer"] == "Cliente non disponibile con il profilo attivo."
+        assert "lex_unified_chat" not in negato
 
     client = app.test_client()
     invalid = client.post(f"/crm/lead/{lead.id}/antiriciclaggio/avvia", json={})
@@ -139,6 +154,22 @@ def test_route_screening_salva_snapshot_ed_esito_nel_repository(tmp_path, monkey
     assert evidence["snapshot_hash"] == "sha256:qa"
     assert evidence["outcome"] == "NESSUN_RISCONTRO"
 
+    from lex.http_incarichi_crm import incarichi_crm_http_payload
+
+    with app.test_request_context():
+        g.utente_corrente = _User()
+        dettaglio = incarichi_crm_http_payload(f"Mostra l’adeguata verifica dell’incarico in arrivo ID {lead.id}")
+        testata = dettaglio["lex_unified_chat"]["renderer_blocks"][0]
+        azione, = testata["actions"]
+        assert azione["label"] == "Verifica lista UE"
+        risultato = incarichi_crm_http_payload(azione["prompt"])
+        scheda = risultato["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Versione della fonte", "value": "qa"} in scheda["fields"]
+        assert {"label": "Impronta della fonte", "value": "sha256:qa"} in scheda["fields"]
+        assert {"label": "Esito", "value": "NESSUN_RISCONTRO"} in scheda["fields"]
+    assert len(aml.evidenze_screening(verifica.id)) == 2
+
+
 
 def test_route_barriera_informativa_crea_accesso_riservato_e_payload(tmp_path):
     app, crm, _aml, db = _app(tmp_path)
@@ -161,3 +192,117 @@ def test_route_barriera_informativa_crea_accesso_riservato_e_payload(tmp_path):
     card = next(column for column in payload["columns"] if column["stato"] == "NUOVO")["leads"][0]
     assert card["barrieraRiservatezza"]["attiva"] is True
     assert card["actions"]["revocaBarrieraRiservatezza"].endswith("/revoca")
+
+
+def test_lex_crm_applica_barriera_a_lista_totali_dettaglio_e_modifica(tmp_path):
+    from lex.http_incarichi_crm import incarichi_crm_http_payload
+
+    app, crm, _aml, _db = _app(tmp_path)
+    riservato = crm.nuovo(denominazione="Contatto riservato per prova Lex")
+    pubblico = crm.nuovo(denominazione="Contatto visibile per prova Lex")
+    barriera = app.test_client().post(
+        f"/crm/lead/{riservato.id}/barriera-riservatezza",
+        json={"motivazione": "Trattativa riservata", "utentiAutorizzati": ["avv.qa"]},
+    )
+    assert barriera.status_code == 200 and barriera.get_json()["ok"]
+
+    def blocchi(richiesta):
+        return incarichi_crm_http_payload(richiesta)["lex_unified_chat"]["renderer_blocks"]
+
+    dettaglio = f"Mostra incarico in arrivo ID {riservato.id}"
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(id="estraneo", username="avv.estraneo", ha_permesso=lambda _p: True)
+        risposta = blocchi("Mostra incarichi in arrivo")
+        assert risposta[0]["title"] == pubblico.denominazione
+        assert riservato.id not in repr(risposta)
+        riepilogo = blocchi("Mostra il riepilogo degli incarichi in arrivo")
+        assert {"label": "Totale", "value": "1"} in riepilogo[0]["fields"]
+        assert "non è disponibile" in incarichi_crm_http_payload(dettaglio)["answer"]
+        modifica = f"Cambia lo stato dell’incarico in arrivo ID {riservato.id} a CONTATTATO"
+        assert "non è disponibile" in incarichi_crm_http_payload(modifica)["answer"]
+
+        richiesta_barriera = f"Mostra la barriera di riservatezza dell’incarico in arrivo ID {riservato.id}"
+        assert "non è disponibile" in incarichi_crm_http_payload(richiesta_barriera)["answer"]
+
+        g.utente_corrente = _User()
+        assert blocchi(dettaglio)[0]["title"] == riservato.denominazione
+        scheda = blocchi(richiesta_barriera)[0]
+        assert {"label": "Motivazione", "value": "Trattativa riservata"} in scheda["fields"]
+        assert {"label": "Utenti autorizzati", "value": "avv.qa"} in scheda["fields"]
+
+
+def test_lex_registra_astensione_solo_dopo_conferma(tmp_path, monkeypatch):
+    from lex.http_incarichi_crm import incarichi_crm_http_payload
+
+    app, crm, _aml, _db = _app(tmp_path)
+    lead = crm.nuovo(denominazione="Alfa conflitti", partita_iva="01234567890")
+    controparte = SimpleNamespace(
+        id="S1", ragione_sociale="Alfa conflitti", nome="", cognome="",
+        codice_fiscale="", partita_iva="01234567890", tipo="CONTROPARTE",
+    )
+    crm.verifica_conflitti(lead.id, get_soggetti=lambda: SimpleNamespace(tutti=lambda: [controparte]))
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: str(tmp_path / "letture.json"))
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(id="qa", username="avv.qa", ha_permesso=lambda _p: True)
+        g.utente_corrente.ha_permesso = lambda p: p == "clienti.leggi"
+        dettaglio = incarichi_crm_http_payload(f"Mostra incarico in arrivo ID {lead.id}")
+        azione = next(azione for azione in dettaglio["lex_unified_chat"]["renderer_blocks"][0]["actions"]
+                      if azione["label"] == "Leggi i riscontri dei conflitti")
+        riscontri = incarichi_crm_http_payload(azione["prompt"])
+        assert "Riscontri registrati 1." in riscontri["answer"]
+        scheda_riscontro = riscontri["lex_unified_chat"]["renderer_blocks"][1]
+        assert scheda_riscontro["title"] == "Alfa conflitti"
+        assert {"label": "Tipo", "value": "Controparte"} in scheda_riscontro["fields"]
+        assert {"label": "Corrispondenza", "value": "Certa"} in scheda_riscontro["fields"]
+        assert not crm.stato_clearance_conflitto(lead.id)["decisione"]
+
+        g.utente_corrente.ha_permesso = lambda _p: True
+        proposta = incarichi_crm_http_payload(
+            f"Registra astensione per l’incarico in arrivo ID {lead.id}; motivazione: Incarico sintetico incompatibile",
+        )
+        scheda, = proposta["lex_unified_chat"]["renderer_blocks"]
+        conferma, = scheda["actions"]
+        assert not crm.stato_clearance_conflitto(lead.id)["decisione"]
+        assert "Astensione registrata." in incarichi_crm_http_payload(conferma["prompt"])["answer"]
+        assert crm.stato_clearance_conflitto(lead.id)["decisione"] == "ASTENSIONE"
+        assert "non è più disponibile" in incarichi_crm_http_payload(conferma["prompt"])["answer"]
+
+
+def test_lex_gestisce_barriera_crm_con_conferme(tmp_path, monkeypatch):
+    from lex.http_incarichi_crm import incarichi_crm_http_payload
+
+    app, crm, _aml, _db = _app(tmp_path)
+    lead = crm.nuovo(denominazione="Contatto barriera Lex")
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: str(tmp_path / "letture.json"))
+    monkeypatch.setattr(_Users, "tutti", lambda _self, solo_attivi=False: [
+        SimpleNamespace(username=nome, nome_completo=nome, attivo=True) for nome in ("avv.qa", "avv.collega")
+    ])
+
+    def stato():
+        return crm.stato_barriera_riservatezza(lead.id, operatore="avv.qa")
+
+    def prepara(azione, campi):
+        risultato = incarichi_crm_http_payload(
+            f"{azione} la barriera di riservatezza dell’incarico in arrivo ID {lead.id}; {campi}",
+        )
+        scheda, = risultato["lex_unified_chat"]["renderer_blocks"]
+        conferma, = scheda["actions"]
+        return conferma["prompt"]
+
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(id="qa", username="avv.qa", ha_permesso=lambda _p: True)
+        istituzione = prepara("Istituisci", "motivazione: Pratica riservata; utenti: avv.qa")
+        assert not stato()["attiva"]
+        assert "istituita" in incarichi_crm_http_payload(istituzione)["answer"]
+        assert stato()["attiva"]
+        assert not crm.accesso_lead_consentito(lead.id, operatore="avv.collega")
+
+        modifica = prepara("Aggiorna", "motivazione: Collaborazione autorizzata; utenti: avv.qa, avv.collega")
+        assert "aggiornate" in incarichi_crm_http_payload(modifica)["answer"]
+        assert crm.accesso_lead_consentito(lead.id, operatore="avv.collega")
+
+        revoca = prepara("Revoca", "motivazione: Riservatezza speciale conclusa")
+        assert stato()["attiva"]
+        assert "revocata" in incarichi_crm_http_payload(revoca)["answer"]
+        assert not stato()["attiva"]
+        assert "non è più disponibile" in incarichi_crm_http_payload(revoca)["answer"]

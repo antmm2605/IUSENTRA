@@ -420,8 +420,17 @@ class FascicoliListQuery:
 
     def _selection(self, *, query='', client='', rg='', court='', type_filter='', status='',
                    field_filters=None, alerts_only=False, communications_only=False,
-                   payments_only=False, missing_rg_only=False, duplicates_only=False, payment_filters=None):
+                   payments_only=False, missing_rg_only=False, duplicates_only=False, payment_filters=None, client_keys=None):
         clauses, params = ['r.tenant_key=?', 'r.archived=0'], [self.tenant]
+        if client_keys is not None:
+            chiavi = ["", *sorted(set(client_keys) - {""})]
+            clauses.append(
+                "EXISTS (SELECT 1 FROM fascicoli_list_identity i WHERE i.tenant_key=r.tenant_key "
+                "AND i.record_key=r.record_key AND i.client_key IN (" + ",".join("?" for _ in chiavi) + ") "
+                "AND EXISTS (SELECT 1 FROM fascicoli f WHERE f.id=i.record_key "
+                "AND COALESCE(f.id_cliente, '')=i.client_key))"
+            )
+            params.extend(chiavi)
         for column, value in (('search_text', query), ('client_text', client), ('rg_text', rg), ('court_text', court)):
             if text(value):
                 clauses.append('r.' + column + " LIKE ? ESCAPE '!'")
@@ -468,7 +477,7 @@ class FascicoliListQuery:
     def list_page(self, *, page=1, page_size=25, sort='cliente', query='', client='', rg='', court='',
                   type_filter='', status='', field_filters=None, alerts_only=False,
                   communications_only=False, payments_only=False, missing_rg_only=False, duplicates_only=False,
-                  payment_filters=None, secondary_sort='', group_by=''):
+                  payment_filters=None, secondary_sort='', group_by='', client_keys=None):
         """COUNT e LIMIT SQL: soltanto i payload della pagina vengono deserializzati."""
         self._ready()
         if type(page) is not int or type(page_size) is not int or page < 1 or not 1 <= page_size <= 100:
@@ -476,7 +485,7 @@ class FascicoliListQuery:
         where, params = self._selection(query=query, client=client, rg=rg, court=court,
             type_filter=type_filter, status=status, field_filters=field_filters, alerts_only=alerts_only,
             communications_only=communications_only, payments_only=payments_only,
-            missing_rg_only=missing_rg_only, duplicates_only=duplicates_only, payment_filters=payment_filters)
+            missing_rg_only=missing_rg_only, duplicates_only=duplicates_only, payment_filters=payment_filters, client_keys=client_keys)
         conn = self.database.conn
         total = int(conn.execute('SELECT COUNT(*) FROM fascicoli_list_rows r' + where, tuple(params)).fetchone()[0])
         pages = (total + page_size - 1) // page_size

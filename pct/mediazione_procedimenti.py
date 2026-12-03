@@ -237,11 +237,17 @@ class MediazioneProcedimentiRepository:
             raise
         return identifier
 
-    def audit(self, fascicolo_id):
-        rows = self.db.conn.execute(
+    def audit(self, fascicolo_id, *, procedimento_id=None):
+        base = (
             "SELECT a.* FROM mediazione_procedimenti_audit a JOIN mediazione_procedimenti p "
-            "ON a.procedimento_id=p.id WHERE p.fascicolo_id=? ORDER BY a.timestamp DESC LIMIT 100",
-            (fascicolo_id,),
+            "ON a.procedimento_id=p.id WHERE p.fascicolo_id=?"
+        )
+        parametri = [fascicolo_id]
+        if procedimento_id is not None:
+            base += " AND p.id=?"
+            parametri.append(procedimento_id)
+        rows = self.db.conn.execute(
+            base + " ORDER BY a.timestamp DESC, a.versione DESC LIMIT 100", tuple(parametri),
         ).fetchall()
         return [dict(row) for row in rows]
 

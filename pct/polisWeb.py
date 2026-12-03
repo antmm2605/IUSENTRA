@@ -86,7 +86,7 @@ class PolisWebRegistroSpec:
 
 
 _POLISWEB_REGISTRI: tuple[PolisWebRegistroSpec, ...] = (
-    PolisWebRegistroSpec("CC", "Civile ordinario", "JPW_SICID", "RGN", "CC", ("SICID", "RGN", "RNG", "CIVILE", "CONTENZIOSO", "JPW_SICID")),
+    PolisWebRegistroSpec("CC", "Civile ordinario", "JPW_SICID", "RGN", "CC", ("SICID", "RGN", "RNG", "CIVILE", "CONTENZIOSO", "CONTENZIOSO_CIVILE", "JPW_SICID")),
     PolisWebRegistroSpec("LAV", "Lavoro", "JPW_SIL_DISTR", "LAV", "LAV", ("SIL", "SICID_LAVORO", "JPW_SIL", "JPW_SIL_DISTR", "JPW_SILP", "JPW_SILP_DISTR")),
     PolisWebRegistroSpec("VG", "Volontaria giurisdizione", "JPW_SIVG", "VG", "VG", ("SIVG", "VOLONTARIA", "JPW_SIVG")),
     PolisWebRegistroSpec("MIN", "Minorenni", "JPW_MIN", "MIN", "MIN", ("SIMIN", "MINORI", "MINORENNI", "JPW_MIN", "JPW_SIMIN")),
@@ -100,7 +100,7 @@ _POLISWEB_REGISTRI: tuple[PolisWebRegistroSpec, ...] = (
 )
 _POLISWEB_REGISTRI_BY_TOKEN: dict[str, PolisWebRegistroSpec] = {}
 for _spec in _POLISWEB_REGISTRI:
-    for _token in (_spec.registro, _spec.registro_portale, _spec.servizio_preferito, *_spec.aliases):
+    for _token in (_spec.registro, _spec.label, _spec.registro_portale, _spec.servizio_preferito, *_spec.aliases):
         cleaned = re.sub(r"[^A-Z0-9]+", "_", str(_token or "").strip().upper()).strip("_")
         if cleaned:
             _POLISWEB_REGISTRI_BY_TOKEN.setdefault(cleaned, _spec)
@@ -143,6 +143,13 @@ def _xml_value(value: Any) -> str:
 
 def _polisweb_token(value: Any) -> str:
     return re.sub(r"[^A-Z0-9]+", "_", str(value or "").strip().upper()).strip("_")
+
+
+def chiave_registro_polisweb(valore: Any) -> str:
+    """Normalizza gli alias noti preservando i registri sconosciuti."""
+    token = _polisweb_token(valore)
+    spec = _POLISWEB_REGISTRI_BY_TOKEN.get(token)
+    return spec.registro if spec else token
 
 
 def _polisweb_registro_spec(*values: Any, base_url: str = "") -> PolisWebRegistroSpec:
@@ -244,14 +251,19 @@ def _parse_qbuilder_row(row_el: ET.Element) -> Dict[str, Any]:
     return row
 
 
-def _parse_qbuilder_row_list(xml_text: str) -> List[Dict[str, Any]]:
+def _parse_qbuilder_row_list(xml_text: str, *, richiedi_risultato: bool = False) -> List[Dict[str, Any]]:
     try:
         root = _strip_namespaces(ET.fromstring(xml_text))
-    except ET.ParseError:
+    except ET.ParseError as exc:
+        if richiedi_risultato:
+            raise ConnectionError("Risposta del catalogo PolisWeb illeggibile.") from exc
         return []
 
     righe: List[Dict[str, Any]] = []
-    for ret in root.findall(".//return"):
+    risultati = root.findall(".//return")
+    if richiedi_risultato and not risultati:
+        raise ConnectionError("Risposta del catalogo PolisWeb priva del risultato.")
+    for ret in risultati:
         for child in list(ret):
             tag = child.tag.split("}")[-1]
             if tag == "subRows":
@@ -403,6 +415,7 @@ def _map_qbuilder_fascicolo(
         id_dfa=_qbuilder_row_value(row, "IDDFA", "ID_DFA"),
         id_fascicolo=_qbuilder_row_value(row, "IDFASCICOLO", "ID_FASCICOLO", "NRG"),
         registro_decode=_qbuilder_row_value(row, "REGISTODECODE", "REGISTRODECODE"),
+        registro_risposta=_qbuilder_row_value(row, "REGISTRO", "CODICEREGISTRO"),
         numero_estensione=_qbuilder_row_value(row, "NUMEROESTENSIONE"),
         codice_rito=_qbuilder_row_value(row, "CODRITO"),
         descrizione_rito=_qbuilder_row_value(row, "DESCRRITO", "RITO"),
@@ -652,6 +665,7 @@ class FascicoloPolisWeb:
     descrizione_rito: str = ""
     materia: str = ""
     data_ultima_modifica: str = ""
+    registro_risposta: str = ""  # codice presente nella risposta, distinto dal filtro richiesto
 
 
 @dataclass
@@ -829,6 +843,7 @@ def _sincronizza_depositi_documentali_polisweb(
     fascicolo_locale,
     gestione_fascicoli,
     documenti_pw: Optional[List[DocumentoPolisWeb]],
+    codice_ufficio: str,
     avvocato_referente: str = "",
     fonte: str = "PolisWeb / PST",
 ) -> tuple[Any, int, int]:
@@ -847,7 +862,10 @@ def _sincronizza_depositi_documentali_polisweb(
             tipo_atto=gruppo["tipo_atto"],
             data_deposito=gruppo["data_deposito"],
             mittente=gruppo["mittente"],
-            documenti_portale=gruppo["documenti_portale"],
+            documenti_portale=[
+                dict(riga, codice_ufficio_portale=codice_ufficio)
+                for riga in gruppo["documenti_portale"]
+            ],
             registrato_da=avvocato_referente,
             note=descrizione,
             nome_atto_principale=gruppo["nome_atto_principale"],
@@ -1793,6 +1811,7 @@ def _sincronizza_metadati_fascicolo_polisweb(
                 fascicolo_locale=fascicolo_locale,
                 gestione_fascicoli=gestione_fascicoli,
                 documenti_pw=documenti_pw,
+                codice_ufficio=fascicolo_pw.codice_ufficio,
                 avvocato_referente=avvocato_referente,
                 fonte="PolisWeb / PST",
             )
@@ -1991,6 +2010,8 @@ class ClientPolisWeb:
         id_dfa: str = "",
         servizio_pst_preferito: str = "",
         id_fascicolo: str = "",
+        *,
+        richiedi_catalogo: bool = False,
     ) -> List[DocumentoPolisWeb]:
         """
         Recupera l'elenco dei documenti depositati nel fascicolo telematico.
@@ -2022,12 +2043,14 @@ class ClientPolisWeb:
                 id_fascicolo=id_fascicolo,
             )
             if not soap_documenti:
+                if richiedi_catalogo:
+                    raise ConnectionError("Catalogo dei documenti non disponibile per il registro richiesto.")
                 return []
             xml = self._execute_qbuilder(
                 base_pst,
                 soap_documenti,
             )
-            return self._parse_documenti_qbuilder_xml(xml, spec=spec)
+            return self._parse_documenti_qbuilder_xml(xml, spec=spec, richiedi_catalogo=richiedi_catalogo)
 
         client = self._get_client(_wsdl_consultazione(base_pst))
         try:
@@ -2040,6 +2063,8 @@ class ClientPolisWeb:
         except Exception as e:
             raise ConnectionError(f"Errore consultazione PST: {e}") from e
 
+        if richiedi_catalogo and risposta is None:
+            raise ConnectionError("Catalogo dei documenti non restituito da PolisWeb.")
         return self._parse_documenti(risposta)
 
     def consulta_scadenze(
@@ -2384,6 +2409,7 @@ class ClientPolisWeb:
                         fascicolo_locale=fasc,
                         gestione_fascicoli=gestione_fascicoli,
                         documenti_pw=documenti_pw_effettivi,
+                        codice_ufficio=fascicolo_pw.codice_ufficio,
                         avvocato_referente=avvocato_referente,
                         fonte="PolisWeb / PST",
                     )
@@ -2964,6 +2990,7 @@ class ClientPolisWeb:
         xml_text: str,
         *,
         spec: Optional[PolisWebRegistroSpec] = None,
+        richiedi_catalogo: bool = False,
     ) -> List[DocumentoPolisWeb]:
         documenti: List[DocumentoPolisWeb] = []
 
@@ -2994,7 +3021,7 @@ class ClientPolisWeb:
                     if isinstance(child, dict):
                         visit(child, current_parent, level + 1)
 
-        for row in _parse_qbuilder_row_list(xml_text):
+        for row in _parse_qbuilder_row_list(xml_text, richiedi_risultato=richiedi_catalogo):
             visit(row)
         return documenti
 

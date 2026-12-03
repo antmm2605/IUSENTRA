@@ -402,3 +402,61 @@ def test_prossimo_passo_con_termine_che_estingue_non_e_mai_solo_da_sapere():
     assert livello_del_passo({"azione": "Preparare la proforma", "urgenza": 2, "entro": "21/11/2026"}, oggi=oggi) == "info"
     assert livello_del_passo({"azione": "Verificare gli interessi", "norma": "art. 1815 c.c.", "urgenza": 2}, oggi=oggi) == "info"
     assert livello_del_passo({"azione": "Verificare", "norma": "art. 181-bis disp. att.", "urgenza": 2}, oggi=oggi) == "info"
+
+
+def test_lex_quadro_riporta_il_brano_salvato_e_apre_solo_la_fonte_attiva(monkeypatch):
+    from types import SimpleNamespace
+    from flask import Flask, g
+    from lex.http_quadro_fascicolo import quadro_fascicolo_http_payload
+    from pct.fascicoli import TipoDocumento
+
+    documento = SimpleNamespace(id="SENT-1", tipo=TipoDocumento.SENTENZA)
+    fascicolo = SimpleNamespace(
+        id="F-QUADRO", titolo="Quadro sintetico", numero="1/2026", rg_completo="2/2026",
+        tribunale="Tribunale di Roma", id_cliente="", documenti=[documento],
+    )
+    dispositivo = {
+        "documento_id": "SENT-1", "sentenza": "Sentenza di prova", "esito": "Accoglimento",
+        "brano_dispositivo": "Accoglie la domanda di prova.",
+    }
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(tutti=lambda **_: [fascicolo]))
+    monkeypatch.setattr("web.services.fascicolo_quadro_runtime.quadro_fascicolo", lambda _: {
+        "ok": True, "righe": [], "esito_dispositivo": dispositivo,
+        "testata": {"valore": "Dato economico riservato", "fonte_valore": "Fonte riservata"},
+    })
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "fascicoli.leggi")
+        domanda = "Mostra il quadro del fascicolo id F-QUADRO"
+        payload = quadro_fascicolo_http_payload(domanda)
+        esito = payload["lex_unified_chat"]["renderer_blocks"][1]
+        assert {"label": "Brano del dispositivo", "value": "Accoglie la domanda di prova."} in esito["fields"]
+        assert esito["actions"][0]["href"] == "/fascicoli/F-QUADRO/documenti/SENT-1/visualizza"
+        assert esito["actions"][1]["prompt"] == "Sintetizza la sentenza id SENT-1 del fascicolo id F-QUADRO"
+        assert "Dato economico riservato" not in str(payload)
+        fascicolo.documenti.clear()
+        esito = quadro_fascicolo_http_payload(domanda)["lex_unified_chat"]["renderer_blocks"][1]
+        assert "Documento non presente" in str(esito) and "actions" not in esito
+
+
+def test_lex_dettaglio_termini_quadro_distingue_bozze_e_scadenze_attive(monkeypatch):
+    from types import SimpleNamespace
+    from flask import Flask, g
+    from lex.http_quadro_fascicolo import quadro_fascicolo_http_payload
+
+    fascicolo = SimpleNamespace(id="F-QUADRO", titolo="Quadro sintetico", id_cliente="")
+    voci = [
+        {"id": "T1", "data": "2030-01-01", "tipo": "scadenza", "titolo": "Termine registrato", "stato": "APERTO"},
+        {"id": "T2", "data": "2030-01-02", "tipo": "scadenza", "titolo": "Termine da verificare", "stato": "BOZZA"},
+        {"id": "T3", "data": "2020-01-01", "tipo": "scadenza", "titolo": "Termine passato", "stato": "APERTO"},
+    ]
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(tutti=lambda **_: [fascicolo]))
+    monkeypatch.setattr("web.services.fascicolo_quadro_runtime.termini_futuri", lambda _: voci)
+    monkeypatch.setattr("web.services.riscontri_processuali_runtime.lettura_consultiva", lambda _: None)
+    with Flask(__name__).test_request_context():
+        domanda = "Mostra i termini del quadro del fascicolo id F-QUADRO"
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
+        payload = quadro_fascicolo_http_payload(domanda)
+        assert "Termine registrato" in str(payload) and "/scadenziario/T1" in str(payload)
+        assert "Bozza da verificare" in str(payload) and "Termine passato" not in str(payload)
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "fascicoli.leggi")
+        assert "non consente" in quadro_fascicolo_http_payload(domanda)["answer"]

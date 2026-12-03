@@ -94,6 +94,15 @@ def voci_scadenze(scadenze: list[Any], fascicoli: dict[str, Any], oggi: date) ->
         fascicolo = fascicoli.get(str(_valore(scadenza, "id_fascicolo") or ""))
         tipo = ("Deposito note scritte (art. 127-ter c.p.c.)" if termine_note_in_sostituzione(scadenza)
                 else str(_valore(scadenza, "tipo") or "").replace("_", " ").capitalize())
+        azioni = [Azione("Apri l’udienza" if esito_udienza else "Apri il termine",
+                         href=f"/scadenziario/{quote(str(scadenza.id))}/modifica", principale=True)]
+        if esito_udienza:
+            if appuntamento := _valore(scadenza, "id_appuntamento"):
+                azioni.insert(0, Azione("Apri l’udienza in Agenda",
+                                       href=f"/agenda/{quote(str(appuntamento))}/modifica"))
+        else:
+            azioni.append(Azione("Segna fatto", endpoint=f"/api/v1/ui/controllo-studio/scadenze/{quote(str(scadenza.id))}/completa",
+                                 conferma="Segnare il termine come adempiuto?"))
         voci.append(Voce(
             id=f"scadenza-{scadenza.id}", area="scadenze", titolo=str(_valore(scadenza, "titolo") or "Termine"),
             dettaglio=" · ".join(p for p in (tipo, "termine perentorio" if perentorio else "") if p),
@@ -102,9 +111,7 @@ def voci_scadenze(scadenze: list[Any], fascicoli: dict[str, Any], oggi: date) ->
                        else f"Scaduto {quando_etichetta(giorno, oggi).lower()}" if scaduta else quando_etichetta(giorno, oggi)),
             fascia="esito_udienza" if esito_udienza else "",
             fascicolo=rif_fascicolo(fascicolo),
-            azioni=[Azione("Apri il termine", href=f"/scadenziario/{quote(str(scadenza.id))}/modifica", principale=True),
-                    Azione("Segna fatto", endpoint=f"/api/v1/ui/controllo-studio/scadenze/{quote(str(scadenza.id))}/completa",
-                           conferma="Segnare il termine come adempiuto?")],
+            azioni=azioni,
         ))
     return voci
 

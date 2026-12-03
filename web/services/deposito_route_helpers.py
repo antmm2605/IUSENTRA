@@ -9,6 +9,25 @@ from pct.pratiche_collegate_catalog import normalize_codice_oggetto_pst
 from web.services.deposito_semantic_helpers import correct_deposito_oggetto_for_context
 
 
+class PacchettoDepositoAggiornato(ValueError):
+    """I file o le scelte del fascicolo sono cambiati dopo la consultazione."""
+
+
+def revisione_pacchetto(documenti: list[dict[str, Any]]) -> str:
+    import hashlib
+    import json
+
+    return hashlib.sha256(json.dumps(documenti, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()
+
+
+def verifica_file_pacchetto(dati: bytes, documento: dict[str, Any]) -> None:
+    import hashlib
+
+    impronta = str(documento.get("sha256") or "").strip().casefold()
+    if impronta and hashlib.sha256(dati).hexdigest() != impronta:
+        raise PacchettoDepositoAggiornato("Un file del pacchetto è cambiato. Riapri la preparazione del deposito.")
+
+
 def _unique_clean_ids(values: list[str]) -> list[str]:
     seen: set[str] = set()
     cleaned: list[str] = []
@@ -58,6 +77,16 @@ def manual_deposito_payload(form: Any, actor: str, *, actor_key: str) -> dict[st
         "note": form.get("note", ""),
         actor_key: actor,
     }
+
+
+def deposito_modificabile_manualmente(deposito: Any, proiezione: Any) -> bool:
+    """Le rettifiche del registro riguardano esiti manuali privi di fonti ufficiali collegate."""
+    return bool(
+        deposito and proiezione and deposito.registrato_da
+        and not deposito.fonte_portale and not deposito.servizio_portale
+        and not deposito.id_deposito_esterno and not deposito.busta_path and not deposito.documenti_portale
+        and not getattr(proiezione, "fonti_ricevute", None)
+    )
 
 
 def ufficio_da_nome(nome_ufficio: str) -> dict[str, Any] | None:

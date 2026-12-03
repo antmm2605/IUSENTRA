@@ -361,6 +361,7 @@ def _runtime_paths_for_studio_root(root: Path) -> dict[str, str]:
         "TELEMATICO_WIZARD_SECTIONS_REPOSITORY_DB": str(root / "intelligence" / "telematico_wizard_sections_repository.json"),
         "TELEMATICO_WSDL_MODULES_REPOSITORY_DB": str(root / "intelligence" / "telematico_wsdl_modules_repository.json"),
         "TELEMATICO_XSD_CHANNELS_REPOSITORY_DB": str(root / "intelligence" / "telematico_xsd_channels_repository.json"),
+        "LEGAL_SKILLS_PATHWAYS_DB": str(root / "intelligence" / "legal_skills" / "pathway_progress.json"),
         "LEGAL_SKILLS_PROFILE_DB": str(root / "intelligence" / "legal_skills" / "profile.json"),
         "LEGAL_SKILLS_RUNS_DB": str(root / "intelligence" / "legal_skills" / "runs.json"),
         "LEGAL_SKILLS_SCHEDULED_DB": str(root / "intelligence" / "legal_skills" / "scheduled.json"),

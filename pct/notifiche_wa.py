@@ -256,15 +256,32 @@ def promemoria_appuntamenti_di_domani(
     get_cliente_fn,
     config: ConfigWA,
     studio_nome: str,
+    *, oggi: date | None = None,
 ) -> list[dict]:
     """
     Controlla gli appuntamenti di domani e invia promemoria ai clienti con cellulare.
     Restituisce lista di {id_appuntamento, numero, esito}.
     """
-    domani = date.today() + timedelta(days=1)
+    piano = pianifica_promemoria_domani(agenda, get_cliente_fn, studio_nome, oggi=oggi)
+    return invia_promemoria_pianificati(piano, config)
+
+
+def appuntamento_da_ricordare(appuntamento, giorno: date) -> bool:
+    from pct.agenda import StatoAppuntamento
+
+    if appuntamento.stato not in {StatoAppuntamento.PROGRAMMATO, StatoAppuntamento.CONFERMATO}:
+        return False
+    try:
+        return appuntamento.data_ora_dt.date() == giorno
+    except (TypeError, ValueError):
+        return False
+
+
+def pianifica_promemoria_domani(agenda, get_cliente_fn, studio_nome: str, *, oggi: date | None = None) -> list[dict]:
+    domani = (oggi or date.today()) + timedelta(days=1)
     risultati = []
     for app in agenda.tutti():
-        if app.data_ora_dt.date() != domani:
+        if not appuntamento_da_ricordare(app, domani):
             continue
         if not app.id_cliente:
             continue
@@ -277,15 +294,25 @@ def promemoria_appuntamenti_di_domani(
         msg = msg_promemoria_appuntamento(
             nome_cliente=cliente.nome_completo,
             titolo=app.titolo,
-            data_ora=app.data_ora,
+            data_ora=app.data_ora_dt,
             luogo=getattr(app, "luogo", "") or "",
             studio_nome=studio_nome,
         )
-        esito = invia_messaggio(numero, msg, config)
         risultati.append({
             "id_appuntamento": app.id,
             "cliente":         cliente.nome_completo,
             "numero":          numero,
-            "esito":           esito,
+            "messaggio":       msg,
         })
     return risultati
+
+
+
+def invia_promemoria_pianificati(piano: list[dict], config: ConfigWA) -> list[dict]:
+    return [
+        {
+            "id_appuntamento": item["id_appuntamento"], "cliente": item["cliente"], "numero": item["numero"],
+            "esito": invia_messaggio(item["numero"], item["messaggio"], config),
+        }
+        for item in piano
+    ]

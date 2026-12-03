@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 from functools import wraps
 from io import BytesIO
 from pathlib import Path
@@ -205,11 +206,20 @@ def studio_signature_request_upload():
 @api_v1_client_portal.get("/studio/documents/<document_id>/download")
 @_studio_auth_required
 def studio_document_file(document_id: str):
-    result = studio_document_download(document_id)
+    result = studio_document_download(document_id, sha_atteso=request.args.get("sha256", "").strip())
     if isinstance(result, dict):
         return _json(result)
     path, filename, content_type = result
-    return send_file(path, mimetype=content_type, as_attachment=True, download_name=filename)
+    inline = request.args.get("inline") == "1" and content_type == "application/pdf"
+    if inline:
+        try:
+            with path.open("rb") as file:
+                inline = file.read(5) == b"%PDF-"
+        except OSError:
+            return _json({"ok": False, "code": "not_found", "message": "Documento non disponibile."})
+    response = send_file(path, mimetype=content_type, as_attachment=not inline, download_name=filename)
+    response.headers["Cache-Control"] = "private, no-store"
+    return response
 
 
 @api_v1_client_portal.post("/studio/appointments")
@@ -227,7 +237,14 @@ def studio_evidence_pack_create():
 @api_v1_client_portal.get("/studio/conversation-export")
 @_studio_auth_required
 def studio_conversation_export():
-    return _json(export_conversation(str(request.args.get("matterId") or "")))
+    payload = export_conversation(str(request.args.get("matterId") or ""))
+    if not payload.get("ok") or request.args.get("scarica") != "1":
+        return _json(payload)
+    contenuto = BytesIO(json.dumps(payload, ensure_ascii=False, indent=2).encode("utf-8"))
+    response = send_file(contenuto, mimetype="application/json", as_attachment=True,
+                         download_name="conversazione-portale-cliente.json")
+    response.headers["Cache-Control"] = "private, no-store"
+    return response
 
 
 @api_v1_client_portal.get("/public/invites/<path:token>")

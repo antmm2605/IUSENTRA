@@ -136,9 +136,10 @@ def list_percorsi():
 @_require_auth
 @_require_feature("lex.legalSkills.enabled")
 @_require_permission("legal_skills.leggi")
-def get_percorso(percorso_id: str):
+def get_percorso(percorso_id: str, *, fascicolo_id: str | None = None):
     percorso = get_pathway_catalog().get(percorso_id)
-    fascicolo_id = str(request.args.get("fascicolo", "") or "").strip()
+    if fascicolo_id is None:
+        fascicolo_id = str(request.args.get("fascicolo", "") or "").strip()
     if fascicolo_id:
         esito = _verifica_fascicolo(fascicolo_id)
         if isinstance(esito, tuple):
@@ -150,11 +151,12 @@ def get_percorso(percorso_id: str):
 @_require_auth
 @_require_feature("lex.legalSkills.enabled")
 @_require_permission("legal_skills.esegui")
-def segna_passo(percorso_id: str, passo_id: str):
+def segna_passo(percorso_id: str, passo_id: str, *, payload: dict | None = None):
     percorso = get_pathway_catalog().get(percorso_id)
     if passo_id not in {passo.passo_id for passo in percorso.passi}:
         return jsonify({"ok": False, "code": "passo_not_found", "message": "Passo del percorso non trovato."}), 404
-    payload = _json_payload()
+    if payload is None:
+        payload = _json_payload()
     fascicolo_id = str(payload.get("fascicolo") or payload.get("fascicolo_id") or "").strip()
     if not fascicolo_id:
         return jsonify(

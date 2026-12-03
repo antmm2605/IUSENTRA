@@ -139,16 +139,19 @@ def register_portali_acquisizione_routes(
                     for key in ("tipo_atto", "tipo", "descrizione", "oggetto", "nome", "nome_documento")
                 )
             )
+            if id_key:
+                if id_key in row_ids:
+                    filtered.append(row)
+                continue
             if (
                 (name_key and name_key in row_names)
-                or (id_key and id_key in row_ids)
                 or (sha_key and sha_key == row_hash)
                 or (type_key and type_key in row_type)
             ):
                 filtered.append(row)
         # Un hint semantico non deve rendere vuota la consultazione se il PST usa
         # una descrizione diversa. La UI imporrà comunque un solo documento.
-        return filtered or documenti
+        return filtered if id_key else filtered or documenti
 
     def _coerce_targeted_import_options(data: dict[str, Any], *, portale: str) -> dict[str, bool]:
         options = _coerce_import_options(dict(data.get("options") or {}), portale=portale)
@@ -244,6 +247,122 @@ def register_portali_acquisizione_routes(
             app.logger.exception("Errore api_portale_acquisizione_local_matches(%s): %s", portale, e)
             return jsonify({"ok": False, "errore": _portale_public_error(portale, "search"), "results": []}), 200
 
+    def _riscontro_pst_assistito(data: dict, selection: dict, documenti: list) -> dict:
+        from types import SimpleNamespace
+        from flask import g
+        from lex.fascicolo_accesso import fascicoli_per_riferimento
+        from pct.pec_case_identity import _case_role, chiave_ufficio_giudiziario, ufficio_giudiziario_corrisponde
+        from pct.polisWeb import chiave_registro_polisweb
+        from web.helpers import get_clienti
+        from web.services.clienti_visibilita import loader_clienti_visibili
+        from web.services.polisweb_fascicolo_sync import (
+            _riscontro_cliente_registro, deposito_documento_pst_discordante, metadati_documento_pst_discordanti,
+        )
+
+        utente = g.get("utente_corrente")
+        if not utente or not utente.ha_permesso("fascicoli.leggi"):
+            return {}
+        fid = str(data.get("verifica_fascicolo_id") or "").strip()
+        fascicoli = fascicoli_per_riferimento(get_fascicoli(), "", fid)
+        if len(fascicoli) != 1:
+            return {}
+        fascicolo = fascicoli[0]
+        risposta = selection.get("payload")
+        if not isinstance(risposta, dict):
+            return {}
+        ruolo = _case_role(SimpleNamespace(
+            numero_rg=risposta.get("numero_rg") or risposta.get("numero"),
+            anno_rg=risposta.get("anno_rg") or risposta.get("anno"),
+        ))
+        codice = str(risposta.get("codice_ufficio") or risposta.get("ufficio_codice") or "").strip()
+        nome = risposta.get("nome_ufficio") or risposta.get("ufficio_nome")
+        codice_locale = str(fascicolo.codice_ufficio_portale or "").strip()
+        nome_locale = chiave_ufficio_giudiziario(fascicolo.tribunale)
+        nome_remoto = chiave_ufficio_giudiziario(nome)
+        tipi_ufficio = {"tribunale", "corte", "giudice", "procura", "tar"}
+        discordanza_ufficio = (
+            tipi_ufficio.intersection(nome_locale) and tipi_ufficio.intersection(nome_remoto)
+            and nome_locale != nome_remoto
+        )
+        stesso_ufficio = (
+            codice == codice_locale and not discordanza_ufficio if codice_locale
+            else ufficio_giudiziario_corrisponde(fascicolo.tribunale, nome)
+        )
+        registro = chiave_registro_polisweb(fascicolo.registro_portale or fascicolo.tipo_registro)
+        registro_risposta = chiave_registro_polisweb(
+            risposta.get("registro_risposta") or risposta.get("registro_portale") or risposta.get("tipo_registro")
+        )
+        identificativi = (
+            ("id_fascicolo", fascicolo.id_fascicolo_portale), ("id_dfa", fascicolo.id_dfa),
+            ("sub_procedimento", fascicolo.sub_procedimento),
+        )
+        if (not ruolo or ruolo != _case_role(fascicolo) or not stesso_ufficio
+                or (registro and registro != registro_risposta)
+                or any(valore and str(risposta.get(campo) or "").strip() != valore for campo, valore in identificativi)):
+            return {}
+        dettaglio = risposta.get("parti_dettaglio")
+        nomi = risposta.get("parti")
+        cliente = None
+        if fascicolo.id_cliente and utente.ha_permesso("clienti.leggi"):
+            cliente = loader_clienti_visibili(get_clienti)().get(fascicolo.id_cliente)
+        parte = _riscontro_cliente_registro(SimpleNamespace(
+            parti_dettaglio=[row for row in dettaglio if isinstance(row, dict)] if isinstance(dettaglio, list) else [],
+            parti=[row for row in nomi if isinstance(row, str)] if isinstance(nomi, list) else [],
+        ), fascicolo, cliente)
+        id_doc = _target_document_from_payload(data)["idDocumento"]
+        id_archivio = str(data.get("verifica_documento_archiviato") or "").strip()
+        impronta = str(data.get("verifica_impronta_documento") or "").strip().lower()
+        if impronta:
+            if not id_archivio or not re.fullmatch(r"[a-f0-9]{64}", impronta):
+                return {}
+        archivio = next((
+            doc for doc in fascicolo.documenti if id_archivio and str(doc.id) == id_archivio
+            and not doc.eliminato_il and id_doc and str(doc.id_documento_portale or "").strip() == id_doc
+        ), None)
+        campi = (
+            "id_documento_portale", "id_documento", "nome", "nome_documento", "filename",
+            "tipo_atto", "tipo", "data_deposito", "dataDeposito",
+            "numero_fascicolo", "numeroFascicolo", "anno_fascicolo", "annoFascicolo",
+            "id_cat", "id_repeatto", "id_reperto", "msg_id", "numero_documento",
+            "id_doc_mittente", "id_deposito_esterno", "id_deposito", "id_deposito_pct",
+            "id_documento_padre", "parent_id_documento", "parent_nome", "is_allegato",
+        )
+        # L’anteprima normale unisce le righe locali: qui contano solo
+        # quelle ricevute dal catalogo consultato con Local Signer.
+        righe = [
+            row for row in documenti if parte != "discordante" and isinstance(row, dict) and id_doc
+            and str(row.get("id_documento_portale") or row.get("id_documento") or "").strip() == id_doc
+        ]
+        deposito_discordante = len(righe) == 1 and deposito_documento_pst_discordante(fascicolo, id_doc, righe[0])
+        discordanza = deposito_discordante or (len(righe) == 1 and metadati_documento_pst_discordanti(
+            righe[0], numero=ruolo[0], anno=ruolo[1], registro=registro_risposta,
+            sub_procedimento=risposta.get("sub_procedimento"),
+        ))
+        return {
+            "procedimento": {
+                "numero": ruolo[0],
+                "anno": ruolo[1],
+                "ufficio": str(nome or "").strip(),
+                "codice_ufficio": codice,
+                "registro": str(risposta.get("registro_risposta") or risposta.get("registro_portale")
+                                or risposta.get("tipo_registro") or "").strip(),
+                "sub_procedimento": str(risposta.get("sub_procedimento") or "").strip(),
+            },
+            "cliente": parte,
+            "metadati_documento_discordanti": discordanza,
+            "deposito_documento_discordante": deposito_discordante,
+            **({"download_archivio": url_for(
+                "visualizza_documento", id_fasc=fascicolo.id, id_doc=archivio.id, download="1",
+                **({"impronta": impronta} if impronta else {}),
+            )} if archivio is not None and len(righe) == 1 and not discordanza else {}),
+            **({"confronta_p7m": url_for(
+                "confronta_documento_p7m", id_fasc=fascicolo.id, id_doc=archivio.id,
+                impronta=impronta, id_documento_portale=id_doc,
+            )} if archivio is not None and len(righe) == 1 and not discordanza and impronta else {}),
+            "documenti": [{campo: row[campo] for campo in campi if campo in row} for row in righe],
+        }
+
+
     @app.route("/api/portali/<portale>/acquisizione/preview", methods=["POST"])
     def api_portale_acquisizione_preview(portale: str):
         try:
@@ -259,8 +378,15 @@ def register_portali_acquisizione_routes(
             documenti = data.get("documenti")
             if not isinstance(documenti, list):
                 documenti = _preview_documenti_portale_server(portale, selection)
+            riscontro = (
+                _riscontro_pst_assistito(data, selection, documenti)
+                if portale == "pst" and data.get("verifica_fascicolo_id") and isinstance(data.get("documenti"), list)
+                else None
+            )
             documenti = _filter_target_document_rows(documenti, _target_document_from_payload(data))
             preview = _build_portale_preview(portale, selection, documenti)
+            if riscontro is not None:
+                preview["riscontro_pst"] = riscontro
             return jsonify({"ok": True, "preview": preview, "pst_session": data.get("pst_session") or {}})
         except Exception as e:
             app.logger.exception("Errore api_portale_acquisizione_preview(%s): %s", portale, e)

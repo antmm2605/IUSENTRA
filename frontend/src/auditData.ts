@@ -307,13 +307,24 @@ function normaliseMutation(raw: unknown): AuditMutationResult {
   }
 }
 
+function auditEndpointWithFilters(endpoint: string): string {
+  if (typeof window === 'undefined') return endpoint
+  const requested = new URLSearchParams(window.location.search)
+  const filters = new URLSearchParams()
+  for (const key of ['id_utente', 'azione', 'da', 'a']) {
+    const value = requested.get(key)
+    if (value) filters.set(key, value)
+  }
+  return filters.size ? `${endpoint}?${filters.toString()}` : endpoint
+}
+
 export async function getAuditPage(): Promise<AuditPageData> {
-  const payload = await apiJson<unknown>(AUDIT_ENDPOINT, emptyAuditPage)
+  const payload = await apiJson<unknown>(auditEndpointWithFilters(AUDIT_ENDPOINT), emptyAuditPage)
   return normalisePage(payload)
 }
 
 export async function getRegistroAttivitaPage(): Promise<AuditPageData> {
-  const payload = await apiJson<unknown>(REGISTRO_ATTIVITA_ENDPOINT, emptyAuditPage)
+  const payload = await apiJson<unknown>(auditEndpointWithFilters(REGISTRO_ATTIVITA_ENDPOINT), emptyAuditPage)
   return normalisePage(payload)
 }
 

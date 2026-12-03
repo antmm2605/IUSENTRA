@@ -231,7 +231,7 @@ def _job_status(job: dict[str, Any], latest_run: dict[str, Any] | None) -> dict[
     return {"label": "Attiva", "class": "success"}
 
 
-def _legal_archive_status() -> dict[str, Any]:
+def leggi_stato_archivio_legale() -> dict[str, Any]:
     try:
         from web.services.legal_update_surface import build_legal_update_pipeline_runtime
 
@@ -296,23 +296,28 @@ def _legal_archive_status() -> dict[str, Any]:
     }
 
 
-def build_scheduler_admin_surface() -> dict[str, Any]:
+def leggi_pianificazioni() -> list[dict[str, Any]]:
     repo = _repository()
     repo.upsert_default_jobs(current_app.config)
-    latest = {job_id: _surface_run(run) for job_id, run in repo.latest_runs_by_job().items()}
+    latest = repo.latest_runs_by_job()
     jobs = []
-    grouped: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for job in repo.list_jobs():
-        latest_run = latest.get(str(job.get("job_id") or ""))
-        payload = {
-            **job,
-            "latest_run": latest_run,
-            "status": _job_status(job, latest_run),
-        }
-        jobs.append(payload)
-        grouped[str(job.get("family") or "Altro")].append(payload)
-    recent_runs = [_surface_run(run) for run in repo.list_recent_runs(limit=40)]
-    templates = [
+        run = latest.get(job["job_id"])
+        ultimo = _surface_run(run) if run is not None else None
+        jobs.append({**job, "latest_run": ultimo, "status": _job_status(job, ultimo)})
+    return jobs
+
+
+def leggi_esecuzioni_pianificate(
+    *, job_id: str = "", limite: int, offset: int, stato_registrato: str = "",
+) -> list[dict[str, Any]]:
+    righe = _repository().list_recent_runs(limite, job_id=job_id, offset=offset, status=stato_registrato)
+    return [_surface_run(run) for run in righe]
+
+
+
+def leggi_modelli_pianificazioni() -> list[dict[str, Any]]:
+    return [
         {
             "key": tpl.key,
             "name": tpl.name,
@@ -322,22 +327,29 @@ def build_scheduler_admin_surface() -> dict[str, Any]:
         }
         for tpl in DELEGATED_AGENT_TEMPLATES
     ]
-    from pct.scheduler_health import presidio_heartbeat
 
+
+def build_scheduler_admin_surface() -> dict[str, Any]:
+    jobs = leggi_pianificazioni()
+    repo = _repository()
+    grouped: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for job in jobs:
+        grouped[str(job.get("family") or "Altro")].append(job)
+    recent_runs = leggi_esecuzioni_pianificate(limite=40, offset=0)
     return {
         "studi_esclusi_posta": _studi_esclusi_posta(),
         "totals": repo.totals(),
         # Battito dei presidi: dice in console quali stanno lavorando davvero e
         # da quale riga di registro proviene ciascuna riga mostrata.
-        "presidio_heartbeat": presidio_heartbeat(repo),
+        "presidio_heartbeat": leggi_stato_presidi(repo),
         "jobs": jobs,
         "families": [
             {"name": family, "jobs": sorted(items, key=lambda row: str(row.get("name") or ""))}
             for family, items in sorted(grouped.items(), key=lambda item: item[0])
         ],
         "recent_runs": recent_runs,
-        "legal_archive": _legal_archive_status(),
-        "agent_templates": templates,
+        "legal_archive": leggi_stato_archivio_legale(),
+        "agent_templates": leggi_modelli_pianificazioni(),
         "template_catalog": [
             {
                 "key": tpl.key,
@@ -349,8 +361,8 @@ def build_scheduler_admin_surface() -> dict[str, Any]:
             for tpl in template_catalog(current_app.config)
         ],
         "registry_db": str(repo.db_path),
-        "sequenza_notturna": _sequenza_notturna(repo.db_path),
-        "semaforo_motori": _semaforo_motori({str(j.get("job_id")): str(j.get("name") or "") for j in jobs}),
+        "sequenza_notturna": leggi_sequenza_notturna(repo.db_path),
+        "semaforo_motori": leggi_semaforo_motori({str(j.get("job_id")): str(j.get("name") or "") for j in jobs}),
     }
 
 
@@ -369,7 +381,16 @@ def _studi_esclusi_posta() -> list[dict[str, str]]:
         return []
 
 
-def _semaforo_motori(nomi: dict[str, str]) -> dict[str, Any]:
+def leggi_stato_presidi(repo: SchedulerRegistryRepository | None = None) -> dict[str, Any]:
+    from pct.scheduler_health import presidio_heartbeat
+
+    if repo is None:
+        repo = _repository()
+        repo.upsert_default_jobs(current_app.config)
+    return presidio_heartbeat(repo)
+
+
+def leggi_semaforo_motori(nomi: dict[str, str] | None = None) -> dict[str, Any]:
     """«In corso: X; in coda: Y, Z» con i nomi italiani delle pianificazioni."""
     try:
         from pct.semaforo_motori import semaforo_predefinito
@@ -377,6 +398,8 @@ def _semaforo_motori(nomi: dict[str, str]) -> dict[str, Any]:
         semaforo = semaforo_predefinito()
         if semaforo is None:
             return {"testo": "Semaforo dei motori non attivo in questo ambiente."}
+        if nomi is None:
+            nomi = {job["job_id"]: job["name"] for job in _repository().list_jobs()}
         stato = semaforo.stato()
         in_corso = nomi.get(stato["in_corso"], stato["in_corso"])
         in_coda = [nomi.get(m, m) for m in stato["in_coda"]]
@@ -390,17 +413,30 @@ def _semaforo_motori(nomi: dict[str, str]) -> dict[str, Any]:
         return {"testo": f"Semaforo dei motori non leggibile: {type(exc).__name__}"}
 
 
-def _sequenza_notturna(db_path: Any) -> dict[str, Any]:
+def leggi_sequenza_notturna(db_path: Any = None) -> dict[str, Any]:
     """Avanzamento della notte (fasi, passi, esiti in italiano); mai un errore per la console."""
     try:
         from pct.scheduler_notturno.console import stato_sequenza_notturna
 
-        return stato_sequenza_notturna(db_path)
+        return stato_sequenza_notturna(db_path or _repository().db_path)
     except Exception as exc:
         return {"errore": f"Sequenza notturna non leggibile: {type(exc).__name__}"}
 
 
-def save_scheduler_job_from_payload(job_id: str, payload: dict[str, Any], *, username: str = "") -> dict[str, Any]:
+def stato_passo_notturno(notte: dict[str, Any], semaforo: dict[str, Any]) -> str:
+    motore = notte.get("motore_prossimo")
+    if motore and motore in (semaforo.get("motori_in_coda") or []):
+        return "In attesa del semaforo"
+    if motore and motore == semaforo.get("motore_attivo"):
+        return "Turno del motore acquisito"
+    if notte.get("passo_avviato_alle"):
+        return "Passo avviato, esito ancora da registrare"
+    return "Da avviare" if notte.get("prossimo") else ""
+
+
+def save_scheduler_job_from_payload(
+    job_id: str, payload: dict[str, Any], *, username: str = "", revisione_attesa: str | None = None,
+) -> dict[str, Any]:
     job_key = str(job_id or "")
     wants_enabled = str(payload.get("enabled") or "").strip().lower() in {"1", "true", "on", "yes", "si"}
     if job_key.startswith("legal_source_") and wants_enabled:
@@ -431,6 +467,7 @@ def save_scheduler_job_from_payload(job_id: str, payload: dict[str, Any], *, use
             "enabled": payload.get("enabled"),
         },
         updated_by=username,
+        revisione_attesa=revisione_attesa,
     )
     _apply_now(repo)
     return updated
@@ -454,15 +491,20 @@ def create_scheduler_job_from_payload(payload: dict[str, Any], *, username: str 
 
 
 def request_scheduler_run(
-    job_id: str, *, username: str = "", dedupe_open: bool = False
+    job_id: str, *, username: str = "", dedupe_open: bool = False, revisione_attesa: str | None = None,
 ) -> dict[str, Any]:
     repo = _repository()
     repo.upsert_default_jobs(current_app.config)
     request = repo.request_manual_run(
-        job_id, requested_by=username, dedupe_open=dedupe_open
+        job_id, requested_by=username, dedupe_open=dedupe_open, revisione_attesa=revisione_attesa
     )
     _apply_now(repo)
     return request
+
+
+def leggi_esecuzione_pianificata(run_id: str) -> dict[str, Any] | None:
+    run = _repository().leggi_esecuzione(run_id)
+    return _surface_run(run) if run is not None else None
 
 
 def cancel_legal_source_runs(*, username: str = "") -> dict[str, int]:

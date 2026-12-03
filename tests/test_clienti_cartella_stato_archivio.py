@@ -31,3 +31,2140 @@ def test_cartella_distingue_preparazione_archivio_e_archiviazione_confermata(mon
     assert [case['id'] for case in result['matters']['archived']] == ['ARCHIVIATO']
     assert cases[0].stato == StatoFascicolo.DEFINITO
     assert cases[1].stato == StatoFascicolo.ARCHIVIATO
+
+
+def test_cartella_lex_non_interroga_i_repository_delle_sezioni_non_richieste(monkeypatch):
+    cliente = Cliente(id="C1", tipo=TipoCliente.PERSONA_FISICA, nome="Anna", cognome="Bianchi")
+    fascicolo = Fascicolo(id="F1", numero="2026/1", titolo="Pratica", tipo=TipoFascicolo.CIVILE, id_cliente="C1")
+
+    def vietato(*args, **kwargs):
+        raise AssertionError("Lettura di una sezione non richiesta")
+
+    monkeypatch.setattr("web.services.identita_cliente_runtime.documenti_identita_cliente", vietato)
+    monkeypatch.setattr("web.services.react_cliente_comunicazioni.pec_collegate_cartella", vietato)
+    risultato = build_react_cliente_cartella_payload(
+        get_clienti=lambda: SimpleNamespace(get=lambda _: cliente),
+        get_fascicoli=lambda: SimpleNamespace(cerca=lambda **_: [fascicolo]),
+        get_agenda=vietato, get_messaggi=vietato, get_scadenziario=vietato,
+        get_preventivi=vietato, get_fatturazione=vietato, id_cliente="C1",
+        include_catalogs=True, read_sections=frozenset({"fascicoli"}),
+    )
+    assert [riga["id"] for riga in risultato["matters"]["active"]] == ["F1"]
+    assert risultato["appointments"] == []
+    assert risultato["messages"] == []
+
+
+def test_cartella_lex_filtra_i_permessi_e_legge_le_pagine_successive(monkeypatch):
+    from flask import Flask, g
+    from lex import http_anagrafica_cliente as servizio
+
+    app = Flask(__name__)
+    cliente = Cliente(id="C1", tipo=TipoCliente.PERSONA_FISICA, nome="Anna", cognome="Bianchi")
+    righe = [{"title": f"Voce {i}", "href": f"/agenda/{i}"} for i in range(25)]
+    sezioni = []
+    def carica(_, richieste):
+        sezioni.append(richieste)
+        return {"appointments": righe}
+
+    monkeypatch.setattr(servizio, "_carica_cartella_cliente", carica)
+    monkeypatch.setattr("web.services.clienti_visibilita.loader_clienti_visibili",
+                        lambda _: lambda: SimpleNamespace(tutti=lambda: [cliente]))
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "agenda.leggi")
+        domanda = "Elenca gli appuntamenti del cliente Anna Bianchi pagina 2"
+        richiesta = servizio.riferimento_cartella_cliente(domanda)
+        assert richiesta == ("anna bianchi", "appuntamenti", 2)
+        risposta = servizio.cartella_cliente_http_payload(domanda, *richiesta)
+        blocchi = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert [b["title"] for b in blocchi if b.get("url")] == [f"Voce {i}" for i in range(20, 25)]
+        assert sezioni == [frozenset({"appuntamenti"})]
+        negata = servizio.cartella_cliente_http_payload("Mostra le parcelle", "anna bianchi", "parcelle", 1)
+        assert "non consente" in negata["answer"]
+        assert sezioni == [frozenset({"appuntamenti"})]
+
+
+def test_lettore_cliente_seleziona_titolo_esatto_e_ignora_documenti_eliminati():
+    from lex.http_documento_cliente import _seleziona_documenti, riferimento_documento_cliente
+
+    domanda = "Leggi il documento “Atto.pdf” del cliente Mario Rossi pagina 2 parte 3"
+    assert riferimento_documento_cliente(domanda) == ("Atto.pdf", "Mario Rossi", 2, 3)
+    sepolto = SimpleNamespace(id="X", nome="Atto.pdf", eliminato_il="2026-01-01")
+    documento = SimpleNamespace(id="A", nome="Atto.pdf")
+    simile = SimpleNamespace(id="B", nome="Atto aggiornato.pdf")
+    fascicolo = SimpleNamespace(documenti=[sepolto, documento, simile])
+    assert _seleziona_documenti([fascicolo], "Atto.pdf") == [(fascicolo, documento)]
+    assert _seleziona_documenti([fascicolo], "Atto") == [(fascicolo, documento)]
+
+
+def test_lettore_cliente_legge_la_pagina_pdf_scelta_e_attesta_la_fine():
+    import fitz
+    from lex.http_documento_cliente import _testo_documento
+
+    with fitz.open() as pdf:
+        pdf.new_page().insert_text((50, 60), "Prima pagina: " + "Testo sintetico per verificare il contenuto originale. " * 3)
+        pdf.new_page().insert_text((50, 60), "Seconda pagina: " + "Contenuto nativo completamente separato. " * 3)
+        data = pdf.tobytes()
+    testo, totale, metodo, _ = _testo_documento(data, "atto.pdf", 2)
+    assert "Seconda pagina" in testo
+    assert "Prima pagina" not in testo
+    assert totale == 2 and metodo == "testo"
+    assert _testo_documento(data, "atto.pdf", 3) == ("", 2, "", [])
+
+
+def test_lettore_cliente_usa_il_testo_visibile_della_mail_archiviata():
+    from lex.http_documento_cliente import _testo_documento
+
+    mail = (
+        b"From: mittente@example.test\r\nTo: destinatario@example.test\r\nSubject: Messaggio sintetico\r\n"
+        b"MIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8\r\n\r\n"
+        b"Il corpo della comunicazione e' leggibile."
+    )
+    testo, numero_pagine, _, _ = _testo_documento(mail, "messaggio.eml", 1)
+    assert "Il corpo della comunicazione e' leggibile." in testo
+    assert numero_pagine == 1
+
+
+def test_lettura_pec_identifica_l_oggetto_e_non_apre_la_casella_senza_permesso(monkeypatch):
+    from flask import Flask, g
+    from lex import http_messaggio_casella as servizio
+
+    app = Flask(__name__)
+    domanda = "Leggi la PEC con oggetto “Invito (udienza)” parte 2"
+    assert servizio.riferimento_messaggio_casella(domanda) == ("pec", "oggetto", "Invito (udienza)", 2)
+    assert servizio.riferimento_messaggio_casella("Leggi l’email ordinaria con id abc") == ("ordinaria", "id", "abc", 1)
+    assert servizio.riferimento_messaggio_casella("Mostrami tutte le PEC di ieri") is None
+    assert servizio.riferimento_messaggio_casella("Mostra la PEC di ieri") is None
+
+    allegato = "Leggi l’allegato “Allegato pagina 7.pdf” della PEC con oggetto “Invito parte 2” pagina 3 parte 4"
+    indice = "Leggi l’allegato indice 0 dell’email ordinaria con id abc"
+    assert servizio.riferimento_allegato_casella(allegato) == (
+        "pec", "oggetto", "Invito parte 2", 4, "Allegato pagina 7.pdf", 3,
+    )
+    assert servizio.riferimento_allegato_casella(indice) == ("ordinaria", "id", "abc", 1, 0, 1)
+    sintesi = "Sintetizza l’allegato indice 2 della PEC con id pec-1 da pagina 2 a pagina 3"
+    assert servizio.riferimento_allegato_casella(sintesi) == ("pec", "id", "pec-1", 1, 2, 2, True, 3)
+    assert servizio.riferimento_allegato_casella(sintesi.replace("Sintetizza", "Leggi")) is None
+
+    def vietato(*args, **kwargs):
+        raise AssertionError("lettura non autorizzata")
+
+    monkeypatch.setattr("web.services.tenant_paths.tenant_data_path", vietato)
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        risposta = servizio.messaggio_casella_http_payload(domanda, *servizio.riferimento_messaggio_casella(domanda))
+        assert risposta["query_type"] == "messaggio_casella"
+        assert "non consente" in risposta["answer"]
+        risposta = servizio.messaggio_casella_http_payload(allegato, *servizio.riferimento_allegato_casella(allegato))
+        assert "non consente" in risposta["answer"]
+        risposta = servizio.messaggio_casella_http_payload(sintesi, *servizio.riferimento_allegato_casella(sintesi))
+        assert "non consente" in risposta["answer"]
+
+
+def test_rappresentante_per_denominazione_verifica_permessi_prima_della_proposta(monkeypatch):
+    from flask import Flask, g
+    from lex import http_rappresentante_cliente as servizio
+    from pct.clienti import TipoCliente
+
+    cliente = SimpleNamespace(id="C1", ragione_sociale="Alfa Collaudo", partita_iva="00123450011",
+                              tipo=TipoCliente.PERSONA_GIURIDICA)
+    gestore = SimpleNamespace(tutti=lambda **_: [cliente])
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: gestore)
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {"cliente_accessibile": lambda *_: False}
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "clienti.leggi")
+        risposta = servizio.rappresentante_cliente_http_payload(
+            "Imposta il legale rappresentante del cliente Alfa Collaudo con partita IVA 00123450011 a «Mario Rossi»"
+        )
+        assert "non è accessibile in scrittura" in risposta["answer"]
+        assert "lex_unified_chat" not in risposta
+
+
+def test_dispositivo_riporta_le_pagine_senza_aggiungere_la_firma():
+    from lex.http_sentenza_cliente import _testo_sezione
+
+    pagine = [
+        (1, "Motivi della decisione"),
+        (2, "P.Q.M.\nAccoglie la domanda."),
+        (3, "Compensa le spese.\nCosì deciso il 1 marzo.\nIl Giudice"),
+    ]
+    assert _testo_sezione(pagine, "Dispositivo") == ("Accoglie la domanda.\n\nCompensa le spese.", 2, 3)
+
+
+def test_testo_sezione_motivazione_si_ferma_al_dispositivo():
+    from lex.http_sentenza_cliente import _testo_sezione
+
+    pagine = [
+        (1, "Svolgimento del processo\nLa parte ha proposto ricorso."),
+        (2, "Motivi della decisione\nLa prova documentale è sufficiente."),
+        (3, "Va riconosciuto il diritto.\nP.Q.M.\nAccoglie la domanda."),
+    ]
+    assert _testo_sezione(pagine, "Fatti") == ("La parte ha proposto ricorso.", 1, 1)
+    assert _testo_sezione(pagine, "Motivazione") == ("La prova documentale è sufficiente.\n\nVa riconosciuto il diritto.", 2, 3)
+
+
+def test_sentenza_riusa_ufficio_rg_e_cliente_nella_sintesi():
+    from lex.http_sentenza_cliente import riferimento_sentenza_cliente
+
+    domanda = "Mostrami la sentenza del cliente “Mario Rossi” con RG n. 00123 ed anno 2026 del Tribunale di Milano"
+    assert riferimento_sentenza_cliente(domanda) == ("Mario Rossi", 123, 2026, False, "Tribunale di Milano")
+    assert riferimento_sentenza_cliente("Fammi una sintesi", domanda) == ("Mario Rossi", 123, 2026, True, "Tribunale di Milano")
+    assert riferimento_sentenza_cliente("Fammi una sintesi") is None
+
+
+def test_sentenza_conserva_la_sede_scelta_nel_riepilogo_successivo():
+    from lex.http_sentenza_cliente import riferimento_sentenza_cliente
+
+    domanda = "Mostra la sentenza del cliente Mario Rossi RG 123/2026"
+    scelta = "Tribunale di Milano"
+    assert riferimento_sentenza_cliente(scelta, domanda) == ("Mario Rossi", 123, 2026, False, scelta)
+    assert riferimento_sentenza_cliente("Fammi una sintesi", scelta, domanda) == ("Mario Rossi", 123, 2026, True, scelta)
+    assert riferimento_sentenza_cliente("Ufficio: MIL01", domanda) == ("Mario Rossi", 123, 2026, False, "MIL01")
+    assert riferimento_sentenza_cliente("Fammi una sintesi", scelta, "Qual è la prossima scadenza?") is None
+
+
+def test_sentenza_breve_del_fascicolo_richiede_contesto_esplicito_o_precedente():
+    from lex.http_sentenza_cliente import richiesta_sentenza_del_fascicolo
+
+    precedente = "Mostrami la sentenza di questo fascicolo"
+    assert richiesta_sentenza_del_fascicolo(precedente, solo_esplicita=True)
+    assert richiesta_sentenza_del_fascicolo("Fammi una sintesi", precedente)
+    assert richiesta_sentenza_del_fascicolo("Riassumi la sentenza")
+    assert not richiesta_sentenza_del_fascicolo("Fammi una sintesi", "Mostra la cronologia")
+    assert not richiesta_sentenza_del_fascicolo("Mostra la sentenza del cliente Mario Rossi RG 123/2026")
+
+
+def test_sentenza_selezionata_mantiene_entrambi_gli_identificativi_nella_sintesi():
+    from lex.http_sentenza_cliente import riferimento_sentenza_selezionata
+
+    prompt = "Mostra la sentenza id DOC01 del fascicolo id FASC02"
+    assert riferimento_sentenza_selezionata(prompt) == ("FASC02", "DOC01", False, "")
+    assert riferimento_sentenza_selezionata("Fammi una sintesi", prompt) == ("FASC02", "DOC01", True, "")
+    assert riferimento_sentenza_selezionata(prompt.replace("Mostra", "Sintetizza")) == ("FASC02", "DOC01", True, "")
+    assert riferimento_sentenza_selezionata("Mostra la sentenza id DOC01") is None
+    impronta = "b" * 64
+    legata = prompt.replace("Mostra", "Sintetizza") + " con impronta " + impronta
+    assert riferimento_sentenza_selezionata(legata) == ("FASC02", "DOC01", True, impronta)
+
+
+def test_sentenza_non_confonde_stesso_rg_in_uffici_diversi():
+    from lex.http_sentenza_cliente import _fascicoli_per_rg
+
+    milano = SimpleNamespace(tribunale="Tribunale Ordinario di Milano", numero_rg="00123/2026", anno_rg=2026, codice_ufficio_portale="MIL01")
+    roma = SimpleNamespace(tribunale="Tribunale di Roma", numero_rg="123", anno_rg=2026)
+    altro_anno = SimpleNamespace(tribunale="Tribunale di Milano", numero_rg="123", anno_rg=2025)
+    assert _fascicoli_per_rg([milano, roma, altro_anno], 123, 2026, "Tribunale di Milano") == ([milano, roma], [milano])
+    assert _fascicoli_per_rg([milano, roma], 123, 2026, "mil01") == ([milano, roma], [milano])
+    assert _fascicoli_per_rg([milano, roma], 123, 2026, "Milano") == ([milano, roma], [])
+
+
+def test_nuovo_fascicolo_collega_solo_la_scheda_cliente_visibile(monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask, g
+    from lex.http_nuovo_fascicolo import nuovo_fascicolo_http_payload
+    from web.services.react_fascicoli_bridge import _query_prefill
+
+    cliente = SimpleNamespace(id="CL-27", nome="Mario", cognome="Rossi")
+    app = Flask(__name__)
+    domanda = "Prepara un fascicolo civile per il cliente Mario Rossi titolo “Restituzione & consegna” oggetto “Bene trattenuto” RG 43/2026 presso Tribunale di Milano."
+    monkeypatch.setattr("web.services.clienti_visibilita.loader_clienti_visibili", lambda _: (
+        lambda: SimpleNamespace(tutti=lambda **_: [cliente])
+    ))
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in nuovo_fascicolo_http_payload(domanda)["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "fascicoli.scrivi")
+        assert nuovo_fascicolo_http_payload("Apri il fascicolo Rossi") is None
+        assert "non ho trovato" in nuovo_fascicolo_http_payload(domanda.replace("Mario Rossi", "Carlo Bianchi"))["answer"].lower()
+        risposta = nuovo_fascicolo_http_payload(domanda)
+    href = risposta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+    valori = {nome: voci[0] for nome, voci in parse_qs(urlsplit(href).query).items()}
+    assert valori["id_cliente"] == "CL-27"
+    assert valori["tipo"] == "CIVILE"
+    assert valori["ufficio_competente"] == "Tribunale di Milano"
+    assert _query_prefill(valori) == {
+        "title": "Restituzione & consegna", "object": "Bene trattenuto", "numeroRg": "43", "annoRg": "2026",
+    }
+
+
+def test_ore_lavorate_applica_periodo_e_permesso(monkeypatch):
+    from datetime import date
+
+    from flask import Flask, g
+    from lex.http_ore_lavorate import _filtri_domanda, ore_lavorate_http_payload
+
+    oggi = date(2026, 12, 1)
+    domanda = "Mostrami le ore lavorate per il cliente Mario Rossi dal 01/11/2026 al 30/11/2026"
+    opzioni = dict.fromkeys(("utente", "q", "fatturabile", "stato", "ordina", "cliente", "fascicolo"), "")
+    assert _filtri_domanda(domanda + " pagina 2", oggi) == (
+        "cliente", "Mario Rossi", "2026-11-01", "2026-11-30", opzioni, 2,
+    )
+    assert _filtri_domanda("Quante ore ho lavorato ieri?", oggi) == (
+        "", "", "2026-11-30", "2026-11-30", opzioni, 1,
+    )
+    assert "date valide" in _filtri_domanda("Mostrami le ore lavorate dal 31/11/2026 al 30/11/2026", oggi)
+
+    def vietato():
+        raise AssertionError("Il timesheet non va aperto senza permesso.")
+
+    monkeypatch.setattr("web.helpers.get_timesheet", vietato)
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in ore_lavorate_http_payload(domanda)["answer"]
+
+
+def test_appuntamenti_agenda_filtra_domenica_e_nome_del_cliente(monkeypatch):
+    from datetime import date
+
+    from flask import Flask, g
+    from lex.http_appuntamenti import _appuntamenti_domanda, appuntamenti_http_payload
+
+    domenica = date(2026, 12, 6)
+    domanda = "Mostrami le udienze del cliente Mario Rossi la prossima settimana"
+    assert _appuntamenti_domanda(domanda, domenica) == ("udienze", "Mario Rossi", date(2026, 12, 7), date(2026, 12, 13), 1, {})
+    assert _appuntamenti_domanda("Che appuntamenti ho domani?", domenica) == ("appuntamenti", "", date(2026, 12, 7), date(2026, 12, 7), 1, {})
+    assert "data valida" in _appuntamenti_domanda("Mostrami gli appuntamenti del 31/11/2026", domenica)
+
+    def vietato():
+        raise AssertionError("L'Agenda non va aperta senza permesso.")
+
+    monkeypatch.setattr("web.helpers.get_agenda", vietato)
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in appuntamenti_http_payload(domanda)["answer"]
+
+
+def test_scadenze_registrate_riusa_vista_periodo_e_permesso(monkeypatch):
+    from datetime import date
+
+    from flask import Flask, g
+    from lex.http_scadenze import _filtri_scadenze, scadenze_http_payload
+
+    oggi = date(2026, 12, 1)
+    domanda = "Mostrami le scadenze scadute del cliente Mario Rossi dal 01/11/2026 al 30/11/2026"
+    assert _filtri_scadenze(domanda + " pagina 2", oggi) == (
+        {"vista": "scadute", "dal": "2026-11-01", "al": "2026-11-30"}, "Mario Rossi", 2,
+    )
+    assert _filtri_scadenze("Che scadenze ho domani?", oggi) == (
+        {"vista": "aperte", "dal": "2026-12-02", "al": "2026-12-02"}, "", 1,
+    )
+
+    assert _filtri_scadenze(
+        "Mostra le scadenze avanzate domani; tipo deposito memoria; priorità alta; solo perentorie; "
+        "solo operative; fascicolo ID F1 pagina 2", oggi,
+    ) == (
+        {"vista": "avanzate", "dal": "2026-12-02", "al": "2026-12-02", "tipo": "DEPOSITO_MEMORIA",
+         "priorita": "ALTA", "perentorio": "1", "operative": "1", "fascicolo": "ID F1"}, "", 2,
+    )
+
+    def vietato():
+        raise AssertionError("Lo Scadenziario non va aperto senza permesso.")
+
+    monkeypatch.setattr("web.helpers.get_scadenziario", vietato)
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in scadenze_http_payload(domanda)["answer"]
+
+
+def test_scadenziario_lex_conserva_i_filtri_nei_collegamenti(monkeypatch):
+    from flask import Flask, g
+    from lex.http_scadenze import scadenze_http_payload
+
+    def seleziona(_scadenziario, _fascicoli, _utente, filtri):
+        assert filtri == {"vista": "aperte", "tipo": "ALTRO", "q": "Termine", "perentorio": "1"}
+        return list(range(9)), {}
+
+    monkeypatch.setattr("web.helpers.get_scadenziario", lambda: object())
+    monkeypatch.setattr("web.services.scadenziario_export_filtri.scadenze_visibili_filtrate", seleziona)
+    monkeypatch.setattr("web.services.react_scadenziario_bridge._row", lambda numero, **_: {
+        "id": f"S{numero}", "title": f"Termine {numero}", "dateLabel": "Oggi",
+    })
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
+        prima = scadenze_http_payload("Mostra le scadenze aperte; tipo altro; cerca “Termine”; solo perentorie")
+        azioni = prima["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        seconda = scadenze_http_payload(azioni[-1]["prompt"])
+        scheda, fonte = seconda["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == "Termine 8"
+        assert scheda["actions"][0]["href"].split("?")[1] == fonte["items"][0]["href"].split("?")[1]
+        assert fonte["items"][-1]["label"] == "Pagina precedente"
+
+
+def test_soggetti_parti_distinguono_scheda_e_fascicolo_e_richiedono_permesso(monkeypatch):
+    from flask import Flask, g
+    from lex.http_soggetti_parti import _riferimento, soggetti_parti_http_payload
+
+    domanda = "Mostrami tutte le parti del fascicolo “Pratica Rossi”"
+    assert _riferimento(domanda) == ("parti", "Pratica Rossi")
+    assert _riferimento("Leggi la scheda del soggetto Carlo Verdi?") == ("soggetto", "Carlo Verdi")
+
+    def vietato():
+        raise AssertionError("Il fascicolo non va aperto senza permesso.")
+
+    monkeypatch.setattr("web.helpers.get_fascicoli", vietato)
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "clienti.leggi")
+        assert "non consente di consultare i fascicoli" in soggetti_parti_http_payload(domanda)["answer"]
+
+
+def test_dettaglio_preventivo_riconosce_riferimenti_e_richiede_permesso(monkeypatch):
+    from flask import Flask, g
+    from lex.http_preventivo import _riferimento_preventivo, preventivo_http_payload
+
+    domanda = "Mostrami il dettaglio del preventivo “Esame contratto” del cliente Mario Rossi pagina 2"
+    assert _riferimento_preventivo(domanda) == ("Esame contratto", "Mario Rossi", 2)
+    assert _riferimento_preventivo("Leggi il preventivo numero 2026/001") == ("2026/001", "", 1)
+
+    def vietato():
+        raise AssertionError("Il repository non va aperto senza permesso.")
+
+    monkeypatch.setattr("web.helpers.get_preventivi_readonly", vietato)
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in preventivo_http_payload(domanda)["answer"]
+
+
+def test_dettaglio_conferimento_riconosce_incarico_e_richiede_permesso(monkeypatch):
+    from flask import Flask, g
+    from lex.http_preventivo import preventivo_http_payload
+
+    def vietato():
+        raise AssertionError("Il repository non va aperto senza permesso.")
+
+    monkeypatch.setattr("web.helpers.get_preventivi_readonly", vietato)
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        payload = preventivo_http_payload("Leggi il conferimento d’incarico “Consulenza” del cliente Mario Rossi")
+        assert payload["query_type"] == "conferimento_registrato"
+        assert "non consente" in payload["answer"]
+        archivio = preventivo_http_payload("Mostrami i conferimenti del cliente Mario Rossi")
+        assert archivio["query_type"] == "conferimento_archivio"
+        assert "non consente" in archivio["answer"]
+
+
+def test_parcella_riconosce_documento_e_richiede_permesso(monkeypatch):
+    from flask import Flask, g
+    from lex.http_parcella import _RICHIESTA, parcella_http_payload
+
+    domanda = "Mostrami il dettaglio della proforma numero PF-2026/001 del cliente Mario Rossi pagina 2"
+    assert _RICHIESTA.fullmatch(domanda).groups() == ("proforma", "PF-2026/001", "Mario Rossi", "2")
+
+    def vietato():
+        raise AssertionError("La fatturazione non va aperta senza permesso.")
+
+    monkeypatch.setattr("web.helpers.get_fatturazione", vietato)
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in parcella_http_payload(domanda)["answer"]
+
+
+def test_depositi_leggono_fascicolo_soltanto_con_permesso(monkeypatch):
+    from flask import Flask, g
+    from lex.http_depositi import _RICHIESTA, depositi_http_payload
+
+    domanda = "Mostrami le ricevute del deposito PCT id D27 del fascicolo “Pratica Rossi” pagina 2"
+    assert _RICHIESTA.fullmatch(domanda).groups() == ("ricevute", "PCT", "D27", "“Pratica Rossi”", "2")
+
+    def vietato():
+        raise AssertionError("Il fascicolo non va aperto senza permesso.")
+
+    monkeypatch.setattr("web.helpers.get_fascicoli", vietato)
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in depositi_http_payload(domanda)["answer"]
+
+
+def test_notifiche_legali_richiedono_permesso_su_messaggi_e_fascicoli(monkeypatch):
+    from flask import Flask, g
+    from lex.http_notifiche_legali import _RICHIESTA, notifiche_legali_http_payload
+
+    domanda = "Mostrami lo stato delle notifiche legali del fascicolo “Pratica Rossi” pagina 2"
+    assert _RICHIESTA.fullmatch(domanda).groups() == (None, "“Pratica Rossi”", "2")
+    assert _RICHIESTA.fullmatch("Mostrami il presidio di notifica id P27 del fascicolo Rossi").groups() == (
+        "P27", "Rossi", None,
+    )
+
+    def vietato():
+        raise AssertionError("Il fascicolo non va aperto senza entrambi i permessi.")
+
+    monkeypatch.setattr("web.helpers.get_fascicoli", vietato)
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "messaggi.leggi")
+        assert "non consente" in notifiche_legali_http_payload(domanda)["answer"]
+
+
+def test_priorita_studio_non_consulta_fonti_senza_permesso(monkeypatch):
+    from flask import Flask, g
+    from lex.http_priorita_studio import _RICHIESTA, _filtri_avanzati, priorita_studio_http_payload
+
+    domanda = "Mostrami le priorità dello studio per scadenze oggi pagina 2"
+    assert _RICHIESTA.fullmatch(domanda).groups() == ("scadenze", "oggi", None, None, "", "2")
+    ricerca = "Mostra le priorità dello studio per scadenze oggi del fascicolo ID F1 cerca «attività Rossi» pagina 2"
+    assert _RICHIESTA.fullmatch(ricerca).groups() == ("scadenze", "oggi", "ID F1", "«attività Rossi»", "", "2")
+    con_filtri = _RICHIESTA.fullmatch(
+        "Mostra le priorità dello studio per scadenze; priorità alta; dal 2026-12-01; data fonte; ordina recenti pagina 2",
+    )
+    assert con_filtri.groups()[-1] == "2"
+    assert _filtri_avanzati(con_filtri["avanzati"]) == {
+        "priorita": "alta", "da": "2026-12-01", "data": "fonte", "ordine": "recenti",
+    }
+
+    def vietato(**_):
+        raise AssertionError("Il quadro non va aperto senza permesso.")
+
+    monkeypatch.setattr("web.services.controllo_studio_runtime.costruisci_per_richiesta", vietato)
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in priorita_studio_http_payload(domanda)["answer"]
+
+
+def test_piano_giorno_non_consulta_snapshot_senza_i_permessi_nativi(monkeypatch):
+    from flask import Flask, g
+    from lex.http_piano_giorno import _RICHIESTA, piano_giorno_http_payload
+
+    domanda = "Mostrami il piano del giorno per il 02/12/2026 pagina 3"
+    assert _RICHIESTA.fullmatch(domanda).groups() == (None, "02/12/2026", "3")
+
+    def vietato(**_):
+        raise AssertionError("Il piano non va aperto senza i permessi nativi.")
+
+    monkeypatch.setattr("web.services.react_daily_plan_bridge.build_react_daily_plan_payload", vietato)
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(id="u1", ha_permesso=lambda p: p == "agenda.leggi")
+        assert "non consente" in piano_giorno_http_payload(domanda)["answer"]
+
+
+def test_panoramica_mostra_solo_indicatori_con_permesso_e_non_confonde_guasti_con_zero(monkeypatch):
+    from flask import Flask, g
+    from lex.http_panoramica import panoramica_http_payload
+
+    monkeypatch.setattr("web.blueprints.api_v1_react.dashboard_payload_for_request", lambda: ({
+        "stats": {"pecUnread": 0, "clientMessages": 3, "unpaidAmount": "€ 57"},
+        "degraded_sources": ["Casella PEC"],
+        "cache": {"stale": True},
+    }, {}))
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda p: p == "messaggi.leggi")
+        risposta = panoramica_http_payload("Mostrami la panoramica dello studio")
+
+    blocchi = risposta["lex_unified_chat"]["renderer_blocks"]
+    indicatori = {riga["title"]: riga["fields"][0]["value"] for riga in blocchi if riga["type"] == "client_card"}
+    assert indicatori == {"PEC da esaminare": "Dato non disponibile", "Messaggi dei clienti": "3"}
+    assert "in attesa di aggiornamento" in risposta["answer"]
+
+
+def test_sentenza_catalogo_pst_richiede_identificativo_e_rg_esatti():
+    from types import SimpleNamespace
+    from lex.http_sentenza_cliente import _fonti_catalogo_pst
+    from pct.pst_servizi_catalogo import SERVIZIO_PST_DOCUMENTI_FASCICOLO
+
+    riga = {"id_documento": "ID-44", "numero_fascicolo": "00345", "anno_fascicolo": "2026"}
+    deposito = SimpleNamespace(
+        stato="IMPORTATO_DA_PST", fonte_portale="PolisWeb / PST",
+        servizio_portale=SERVIZIO_PST_DOCUMENTI_FASCICOLO, documenti_portale=[riga],
+    )
+    fascicolo = SimpleNamespace(codice_ufficio_portale="0151460099", depositi_pct=[deposito])
+    documento = SimpleNamespace(id_documento_portale="ID-44")
+    assert not _fonti_catalogo_pst(fascicolo, documento, 345, 2026)
+    riga["codice_ufficio_portale"] = "0580910099"
+    assert not _fonti_catalogo_pst(fascicolo, documento, 345, 2026)
+    riga["codice_ufficio_portale"] = "0151460099"
+    assert _fonti_catalogo_pst(fascicolo, documento, 345, 2026)
+    assert not _fonti_catalogo_pst(fascicolo, documento, 346, 2026)
+    assert not _fonti_catalogo_pst(fascicolo, documento, 345, 2025)
+    documento.id_documento_portale = "ID-45"
+    assert not _fonti_catalogo_pst(fascicolo, documento, 345, 2026)
+    documento.id_documento_portale = "ID-44"
+    fascicolo.codice_ufficio_portale = ""
+    assert not _fonti_catalogo_pst(fascicolo, documento, 345, 2026)
+    fascicolo.codice_ufficio_portale = "0151460099"
+    deposito.stato = "IMPORTATO_DA_PORTALE"
+    assert not _fonti_catalogo_pst(fascicolo, documento, 345, 2026)
+
+    deposito.stato = "IMPORTATO_DA_PST"
+    fascicolo.registro_portale = "ESIM"
+    fascicolo.sub_procedimento = "2"
+    assert not _fonti_catalogo_pst(fascicolo, documento, 345, 2026)
+    riga.update(registro_portale="ESM", sub_procedimento="2")
+    assert not _fonti_catalogo_pst(fascicolo, documento, 345, 2026)
+    riga["registro_portale"] = "SIECIC_ESIM"
+    assert _fonti_catalogo_pst(fascicolo, documento, 345, 2026)
+    riga["sub_procedimento"] = "3"
+    assert not _fonti_catalogo_pst(fascicolo, documento, 345, 2026)
+
+    from lex.http_sentenza_cliente import _schede_riscontro_pst
+
+    riga["sub_procedimento"] = "2"
+    fascicolo.last_sync_at = "2026-12-01T10:00:00+00:00"
+    fascicolo.sync_status = "SINCRONIZZATO"
+    deposito.registrato_il = "2026-11-29T10:00:00+00:00"
+    deposito.id_deposito_esterno = "PST-BUSTA"
+    riepilogo, voce = _schede_riscontro_pst(fascicolo, _fonti_catalogo_pst(fascicolo, documento, 345, 2026))
+    campi = {f["label"]: f["value"] for f in riepilogo["fields"]}
+    dettagli = {f["label"]: f["value"] for f in voce["fields"]}
+    assert campi["Ultimo allineamento registrato"] == "01/12/2026 11:00"
+    assert dettagli["Busta registrata in IUSENTRA"] == "29/11/2026 11:00"
+    assert dettagli["ID deposito sul portale"] == "PST-BUSTA"
+
+
+
+def test_inventario_documenti_lex_distingue_archivio_e_catalogo_portale(monkeypatch):
+    from flask import Flask, g
+    from lex.http_inventario_documenti import _RICHIESTA, inventario_documenti_http_payload
+    from pct.fascicoli import Documento, EsitoDepositoPCT, TipoDocumento
+
+    fascicolo = Fascicolo(
+        id="F1", numero="2026/1", titolo="Pratica Rossi", tipo=TipoFascicolo.CIVILE,
+        documenti=[Documento(id="D1", nome="Contratto.pdf", tipo=TipoDocumento.ALTRO, percorso="Contratto.pdf")],
+        depositi_pct=[EsitoDepositoPCT(
+            id="P1", stato="IMPORTATO_DA_PST", fonte_portale="PolisWeb / PST",
+            timestamp="2026-12-01", tipo_atto="SENTENZA", pec_destinatario="",
+            documenti_portale=[{"nome": "Sentenza.pdf", "id_documento": "PST-44"}],
+        )],
+    )
+    gestore = SimpleNamespace(get=lambda id_fasc: fascicolo if id_fasc == "F1" else None)
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = "Elencami i documenti del fascicolo"
+    assert _RICHIESTA.fullmatch(domanda + " pagina 2").groups() == (None, None, None, "2")
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in inventario_documenti_http_payload(domanda, "F1")["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        payload = inventario_documenti_http_payload(domanda, "F1")
+        blocchi = payload["lex_unified_chat"]["renderer_blocks"]
+        stati = {blocco["fields"][0]["value"] for blocco in blocchi if blocco["type"] == "client_card"}
+        assert stati == {"In archivio", "Da acquisire"}
+        hrefs = {voce["href"] for blocco in blocchi if blocco["type"] == "actions" for voce in blocco["items"]}
+        assert "/fascicoli/F1/documenti/D1/visualizza" in hrefs
+        assert any(url.startswith("/portali/pst/acquisizione?") and "PST-44" in url for url in hrefs)
+        solo_portale = inventario_documenti_http_payload("Mostrami i documenti da acquisire del fascicolo", "F1")
+        assert "Documenti trovati 1" in solo_portale["answer"]
+        fascicolo.id_cliente = "C1"
+        monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda _: False)
+        assert "fascicolo visibile" in inventario_documenti_http_payload(domanda, "F1")["answer"]
+
+
+def test_sentenza_da_acquisire_richiede_voce_pst_dello_stesso_rg(monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask
+    from lex.http_sentenza_cliente import _sentenze_da_acquisire
+    from pct.fascicoli import EsitoDepositoPCT
+    from pct.pst_servizi_catalogo import SERVIZIO_PST_DOCUMENTI_FASCICOLO
+
+    deposito = EsitoDepositoPCT(
+        id="P1", stato="IMPORTATO_DA_PST", fonte_portale="PolisWeb / PST",
+        timestamp="2026-12-01", tipo_atto="SENTENZA", pec_destinatario="",
+        servizio_portale=SERVIZIO_PST_DOCUMENTI_FASCICOLO,
+        documenti_portale=[
+            {"nome": "Sentenza corretta.pdf", "id_documento": "ID-44", "numero_fascicolo": "00345", "anno_fascicolo": "2026", "codice_ufficio_portale": "0151460099", "registro_portale": "ESIM", "sub_procedimento": "2"},
+            {"nome": "Sentenza altro RG.pdf", "id_documento": "ID-45", "numero_fascicolo": "346", "anno_fascicolo": "2026"},
+            {"nome": "Verbale.pdf", "tipo_atto": "VERBALE", "id_documento": "ID-46", "numero_fascicolo": "345", "anno_fascicolo": "2026"},
+        ],
+    )
+    fascicolo = Fascicolo(
+        id="F1", numero="2026/1", titolo="Pratica Rossi", tipo=TipoFascicolo.CIVILE,
+        codice_ufficio_portale="0151460099", depositi_pct=[deposito], numero_rg="345", anno_rg=2026,
+        registro_portale="ESIM", sub_procedimento="2", id_dfa="DFA1", id_fascicolo_portale="PST1",
+    )
+    app = Flask(__name__)
+    app.add_url_rule("/portali/<portale>/acquisizione", "portale_acquisizione_wizard", lambda portale: "")
+    with app.test_request_context():
+        schede = _sentenze_da_acquisire(fascicolo, SimpleNamespace(), 345, 2026)
+        assert [scheda["title"] for scheda in schede] == ["Sentenza corretta.pdf"]
+        assert {"label": "ID sul portale", "value": "ID-44"} in schede[0]["fields"]
+        azione = schede[0]["actions"][0]
+        assert azione["label"] == "Acquisisci · ID-44"
+        assert "/portali/pst/acquisizione?" in azione["href"]
+        query = parse_qs(urlsplit(azione["href"]).query)
+        assert query["id_documento"] == ["ID-44"]
+        assert query["registro_portale"] == ["ESIM"]
+        assert query["sub_procedimento"] == ["2"]
+        assert query["id_dfa"] == ["DFA1"]
+        assert query["id_fascicolo_portale"] == ["PST1"]
+        assert _sentenze_da_acquisire(fascicolo, SimpleNamespace(), 345, 2025) == []
+        fascicolo.codice_ufficio_portale = ""
+        assert _sentenze_da_acquisire(fascicolo, SimpleNamespace(), 345, 2026) == []
+
+
+def test_cronologia_lex_usa_attivita_storico_e_eventi_nativi(monkeypatch):
+    from flask import Flask, g
+    from lex.http_cronologia_fascicolo import _RICHIESTA, cronologia_fascicolo_http_payload
+    from pct.fascicoli import AttivitaProcessuale, AvanzamentoPratica, TipoAttivita
+
+    fascicolo = Fascicolo(
+        id="F1", numero="2026/1", titolo="Pratica Rossi", tipo=TipoFascicolo.CIVILE,
+        attivita=[
+            AttivitaProcessuale("A1", TipoAttivita.ALTRO, "2026-11-20", "Incontro studio", id_documento="D1"),
+            AttivitaProcessuale("T1", TipoAttivita.CONSULTAZIONE, "2026-11-23", "Acquisizione file ufficiali"),
+        ],
+        avanzamento=[AvanzamentoPratica("2026-11-25", "Decisione registrata", "APERTO", "DEFINITO")],
+    )
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda _: fascicolo))
+
+    def vietato():
+        raise AssertionError("Agenda consultata senza permesso.")
+
+    monkeypatch.setattr("web.helpers.get_agenda", vietato)
+    domanda = "Mostrami la cronologia del fascicolo"
+    assert _RICHIESTA.fullmatch(domanda + " pagina 2").groups() == ("cronologia", None, "2")
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in cronologia_fascicolo_http_payload(domanda, "F1")["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        payload = cronologia_fascicolo_http_payload(domanda, "F1")
+        blocchi = payload["lex_unified_chat"]["renderer_blocks"]
+        assert [blocco["subtitle"] for blocco in blocchi if blocco["type"] == "client_card"] == [
+            "Attività processuale", "Cambio di stato",
+        ]
+        href = blocchi[-2]["items"][0]["href"]
+        assert href == "/fascicoli/F1/documenti/D1/visualizza"
+        tecnici = cronologia_fascicolo_http_payload("Mostrami gli eventi tecnici della pratica", "F1")
+        voci = tecnici["lex_unified_chat"]["renderer_blocks"]
+        assert voci[0]["title"] == "Acquisizione file ufficiali"
+        assert voci[-1]["items"][0]["href"] == "/fascicoli/F1#eventi-tecnici"
+        fascicolo.id_cliente = "C1"
+        monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda _: False)
+        assert "fascicolo visibile" in cronologia_fascicolo_http_payload(domanda, "F1")["answer"]
+
+
+def test_registro_cancelleria_lex_legge_lo_stesso_storico_del_pannello(tmp_path, monkeypatch):
+    from flask import Flask, g
+    from lex.http_registro_cancelleria import registro_cancelleria_http_payload
+    from pct.polisweb_eventi import EventoRegistro
+    from web.services.polisweb_fascicolo_sync import _diff_repository, stato_registro_cancelleria
+
+    fascicolo = Fascicolo(id="F1", numero="2026/1", titolo="Pratica Rossi", tipo=TipoFascicolo.CIVILE,
+                         tribunale="Tribunale di Milano", numero_rg="345", anno_rg=2026)
+    gestore = SimpleNamespace(db_path=tmp_path / "fascicoli.json", get=lambda _: fascicolo, tutti=lambda **_: [fascicolo])
+    repository = _diff_repository(gestore)
+    repository.registra_lettura("F1", [EventoRegistro("udienza", "Prima udienza", "2026-11-27", "test")])
+    repository.registra_lettura("F1", [EventoRegistro("udienza", "Prima udienza", "2026-12-10", "test")])
+    for giorno in range(11, 31):
+        repository.registra_lettura("F1", [EventoRegistro("udienza", "Prima udienza", f"2026-12-{giorno}", "test")])
+    prima = repository.db_path.read_bytes()
+    native = stato_registro_cancelleria(gestore, fascicolo)
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = "Mostrami le variazioni dal registro di cancelleria del fascicolo"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in registro_cancelleria_http_payload(domanda, "F1")["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        risposta = registro_cancelleria_http_payload(domanda, "F1")
+        blocchi = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert blocchi[1]["title"] == native["differenze"][0]["messaggio"]
+        assert blocchi[-1]["items"][0]["href"] == "/fascicoli/F1#telematico"
+        verifica, eventi, successiva = blocchi[-1]["items"][1:]
+        assert verifica == {"label": "Verifica con PolisWeb", "prompt": "Verifica il fascicolo id F1 con PolisWeb"}
+        ultima = registro_cancelleria_http_payload(eventi["prompt"])
+        assert "Eventi dell’ultima lettura 1" in ultima["answer"]
+        evento = ultima["lex_unified_chat"]["renderer_blocks"][1]
+        assert evento["fields"] == [{"label": "Data evento", "value": "2026-12-30"}]
+        seconda = registro_cancelleria_http_payload(successiva["prompt"])
+        assert len(native["differenze"]) == 20
+        assert "Variazioni registrate 21. Pagina 2 di 3" in seconda["answer"]
+        seconda_azioni = seconda["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        assert seconda_azioni[-2]["label"] == "Pagina precedente"
+        terza = registro_cancelleria_http_payload(seconda_azioni[-1]["prompt"])
+        assert "Pagina 3 di 3" in terza["answer"]
+        assert terza["lex_unified_chat"]["renderer_blocks"][-2]["fields"][-1]["value"] == "2026-12-10"
+        fascicolo.id_cliente = "C1"
+        monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda _: False)
+        assert "fascicolo visibile" in registro_cancelleria_http_payload(domanda, "F1")["answer"]
+    assert repository.db_path.read_bytes() == prima
+
+
+def test_nuova_attivita_lex_precompila_solo_fascicolo_visibile(monkeypatch):
+    from flask import Flask, g
+    from urllib.parse import parse_qs, urlsplit
+    from lex.http_nuova_attivita import nuova_attivita_http_payload
+
+    gcase = Fascicolo(id="F1", numero="2026/1", titolo="Pratica Rossi", tipo=TipoFascicolo.CIVILE)
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda _: gcase))
+    richiesta = "Registra un’attività il 25/11/2026 titolo “Incontro” tipo consultazione descrizione “Nota sintetica”"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        assert "non consente" in nuova_attivita_http_payload(richiesta, "F1")["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
+        risposta = nuova_attivita_http_payload(richiesta, "F1")
+        url = urlsplit(risposta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"])
+        assert url.path == "/fascicoli/F1"
+        assert not url.query
+        assert parse_qs(url.fragment.split("?", 1)[1]) == {
+            "data": ["2026-11-25"], "titolo": ["Incontro"], "tipo": ["CONSULTAZIONE"], "descrizione": ["Nota sintetica"],
+        }
+        assert not gcase.attivita
+        assert "Controlla la data" in nuova_attivita_http_payload(richiesta.replace("25/11", "31/11"), "F1")["answer"]
+        gcase.id_cliente = "C1"
+        monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda _: False)
+        assert "fascicolo visibile" in nuova_attivita_http_payload(richiesta, "F1")["answer"]
+
+
+def test_profilo_fascicolo_lex_mostra_stato_e_dati_visibili(monkeypatch):
+    from flask import Flask, g
+    from lex.http_profilo_fascicolo import profilo_fascicolo_http_payload
+
+    fascicolo = Fascicolo(
+        id="F1", numero="2026/1", titolo="Pratica Rossi", tipo=TipoFascicolo.CIVILE,
+        tribunale="Tribunale di Milano", numero_rg="345", anno_rg=2026, giudice="Giudice Verdi",
+        stato=StatoFascicolo.IN_CORSO, note="Nota ordinaria", note_riservate="Nota riservata",
+        compenso_pattuito=1200,
+    )
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda _: fascicolo))
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        payload = profilo_fascicolo_http_payload("Mostrami la scheda del fascicolo", "F1")
+        blocchi = payload["lex_unified_chat"]["renderer_blocks"]
+        campi = {riga["label"]: riga["value"] for riga in blocchi[0]["fields"]}
+        assert campi["Stato della pratica"] == "In corso"
+        assert campi["N. registro"] == "RG 345/2026"
+        assert campi["Giudice"] == "Giudice Verdi"
+        assert campi["Note"] == "Nota ordinaria"
+        assert "Compenso pattuito" not in campi
+        assert "Nota riservata" not in str(payload)
+        assert blocchi[1]["items"][0]["href"] == "/fascicoli/F1#profilo"
+        stato = profilo_fascicolo_http_payload("Qual è lo stato del fascicolo", "F1")
+        assert "In corso" in stato["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in profilo_fascicolo_http_payload("Mostrami la scheda del fascicolo", "F1")["answer"]
+
+
+def test_udienze_scadenze_del_fascicolo_rispettano_permessi_e_stato(monkeypatch):
+    from flask import Flask, g
+    from lex.http_udienze_scadenze import udienze_scadenze_http_payload
+    from pct.agenda import Appuntamento, TipoAppuntamento
+    from pct.scadenziario import Scadenza, StatoTermine
+
+    fascicolo = Fascicolo(id="F1", numero="2026/1", titolo="Pratica Rossi", tipo=TipoFascicolo.CIVILE)
+    appuntamenti = [
+        Appuntamento("A1", "Udienza visibile", TipoAppuntamento.UDIENZA, "2027-01-21T11:00:00", 30, "", id_fascicolo="F1"),
+        Appuntamento("A2", "Altro fascicolo", TipoAppuntamento.UDIENZA, "2027-01-21T14:00:00", 30, "", id_fascicolo="F2"),
+        Appuntamento("A3", "Cliente non condiviso", TipoAppuntamento.UDIENZA, "2027-01-21T15:00:00", 30, "", id_fascicolo="F1", id_cliente="C2"),
+    ]
+    termini = [
+        Scadenza(id="S1", id_fascicolo="F1", titolo="Termine registrato", data_scadenza="2027-01-22"),
+        Scadenza(id="S2", id_fascicolo="F1", titolo="Termine già concluso", data_scadenza="2027-01-22", stato=StatoTermine.COMPLETATO),
+        Scadenza(id="S3", id_fascicolo="F1", titolo="Udienza visibile", data_scadenza="2027-01-21"),
+    ]
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda _: fascicolo))
+    monkeypatch.setattr("lex.fascicolo_accesso._cliente_visibile", lambda _: False)
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {
+        "get_agenda_candidati_fascicolo": lambda _: appuntamenti,
+        "get_scadenze_del_fascicolo": lambda _: termini,
+    }
+    domanda = "Mostrami le udienze e scadenze del fascicolo"
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope in {"fascicoli.leggi", "scadenziario.leggi"})
+        parziale = udienze_scadenze_http_payload(domanda, "F1")
+        assert "Agenda non disponibile" in parziale["answer"]
+        assert "/agenda/A1" not in str(parziale)
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
+        payload = udienze_scadenze_http_payload(domanda, "F1")
+        blocchi = payload["lex_unified_chat"]["renderer_blocks"]
+        assert [blocco["title"] for blocco in blocchi if blocco["type"] == "client_card"] == ["Udienza visibile", "Termine registrato"]
+        assert blocchi[-1]["items"][0]["href"] == "/fascicoli/F1#udienze"
+
+
+def test_audit_fascicolo_lex_separa_operazioni_e_prova_e_richiede_permesso(monkeypatch):
+    from flask import Flask, g
+    from lex.http_audit_fascicolo import audit_fascicolo_http_payload
+
+    fascicolo = Fascicolo(id="F1", numero="2026/1", titolo="Pratica Rossi", tipo=TipoFascicolo.CIVILE)
+    registrazioni = [SimpleNamespace(
+        id="A1", event_type="document_attached", created_at="2026-11-25T10:00:00Z",
+        message="Documento collegato", reason="", payload={"document_id": "D1"},
+    )]
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda _: fascicolo))
+    monkeypatch.setattr("web.helpers.get_practice_engine", lambda: SimpleNamespace(list_audit=lambda _: registrazioni))
+    domanda = "Mostrami l’audit del fascicolo"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        assert "non consente" in audit_fascicolo_http_payload(domanda, "F1")["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
+        payload = audit_fascicolo_http_payload(domanda, "F1")
+        blocchi = payload["lex_unified_chat"]["renderer_blocks"]
+        assert blocchi[0]["subtitle"] == "Registro operativo"
+        assert not any(campo["label"] == "Firma" for campo in blocchi[0]["fields"])
+        assert blocchi[0]["actions"][0]["href"].startswith("/fascicoli/F1/documenti/D1/visualizza")
+        assert blocchi[-1]["items"] == [{"label": "Apri Audit nel fascicolo", "href": "/fascicoli/F1#audit"}]
+        solo_prova = audit_fascicolo_http_payload("Mostrami l’audit probatorio del fascicolo", "F1")
+        assert "Nessun evento" in solo_prova["answer"]
+        fascicolo.id_cliente = "C1"
+        monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda _: False)
+        assert "fascicolo visibile" in audit_fascicolo_http_payload(domanda, "F1")["answer"]
+
+
+def test_registro_attivita_lex_usa_filtri_nativi_e_permesso(monkeypatch):
+    from flask import Flask, g
+    from lex.http_registro_attivita import registro_attivita_http_payload
+    from pct.auth import EventoAudit
+
+    operatore = SimpleNamespace(id="U1", username="mrossi", nome_completo="Mario Rossi", attivo=True)
+    evento = EventoAudit(id="A1", timestamp="2026-11-25T18:20:00", id_utente="U1", username="mrossi",
+                         azione="clienti.crea", dettagli="Registrazione di collaudo", esito="OK")
+    chiamate = []
+
+    def carica(**filtri):
+        chiamate.append(filtri)
+        return [evento]
+
+    gestore = SimpleNamespace(tutti=lambda: [operatore], audit_log=carica)
+    monkeypatch.setattr("web.helpers.get_utenti", lambda: gestore)
+    monkeypatch.setattr("web.services.react_audit_bridge.build_audit_view",
+                        lambda voci: {"eventi": [voce.to_dict() for voce in voci]})
+    domanda = "Mostrami il registro attività dello studio operatore “Mario Rossi” azione clienti.crea del 25/11/2026"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in registro_attivita_http_payload(domanda)["answer"]
+        assert not chiamate
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "audit.leggi")
+        payload = registro_attivita_http_payload(domanda)
+        assert chiamate == [{
+            "id_utente": "U1", "azione": "clienti.crea", "da": "2026-11-25", "a": "2026-11-25T23:59:59.999999", "limit": 200,
+        }]
+        blocchi = payload["lex_unified_chat"]["renderer_blocks"]
+        assert any(campo["value"] == "Registrazione di collaudo" for campo in blocchi[0]["fields"])
+        assert blocchi[1]["items"][0]["href"] == "/registro-attivita?da=2026-11-25&a=2026-11-25&id_utente=U1&azione=clienti.crea"
+
+
+def test_utenti_studio_lex_isola_studio_e_legge_permessi_effettivi(monkeypatch):
+    from flask import Flask, g
+    from lex.http_utenti_studio import utenti_studio_http_payload
+    from pct.auth import RuoloUtente, Utente
+
+    interno = Utente(id="U1", username="mrossi", nome_completo="Mario Rossi", ruolo=RuoloUtente.SEGRETERIA,
+                     tenant_slug="studio-a", permessi_extra=["audit.leggi"], permessi_negati=["clienti.leggi"],
+                     password_hash="valore-da-non-restutire", totp_secret="segreto-da-non-restituire")
+    esterno = Utente(id="U2", username="esterno", tenant_slug="studio-b")
+    gestore = SimpleNamespace(tutti=lambda: [interno, esterno], get=lambda _: interno,
+                             per_ruolo=lambda ruolo: [interno] if ruolo == interno.ruolo else [])
+    monkeypatch.setattr("web.helpers.get_utenti", lambda: gestore)
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in utenti_studio_http_payload("Mostrami gli utenti dello studio")["answer"]
+        g.utente_corrente = SimpleNamespace(tenant_slug="studio-a", ha_permesso=lambda scope: scope == "utenti.leggi")
+        lista = utenti_studio_http_payload("Mostrami gli utenti attivi dello studio con ruolo segreteria")
+        assert "Mario Rossi" in str(lista)
+        assert "esterno" not in str(lista)
+        permessi = utenti_studio_http_payload("Mostrami i permessi effettivi dell’utente mrossi")
+        scheda = permessi["lex_unified_chat"]["renderer_blocks"][0]
+        assert "audit.leggi" in scheda["items"]
+        assert "clienti.leggi" not in scheda["items"]
+        assert "segreto-da-non-restituire" not in str(permessi)
+        assert "valore-da-non-restutire" not in str(permessi)
+        profilo = utenti_studio_http_payload("Mostrami i permessi del ruolo segreteria")
+        assert "Segreteria" in profilo["answer"]
+        assert "Permessi di base" in profilo["answer"]
+
+
+def test_bozza_messaggio_lex_precompila_recapito_specifico_senza_invii(monkeypatch):
+    from flask import Flask, g
+    from urllib.parse import parse_qs, urlsplit
+    from lex.http_bozza_messaggio import bozza_messaggio_http_payload
+
+    cliente = Cliente(id="C1", tipo=TipoCliente.PERSONA_FISICA, nome="Mario", cognome="Rossi")
+    cliente.recapiti.pec = "rossi@pec.example.test"
+    cliente.recapiti.email = "rossi@example.test"
+    fascicolo = Fascicolo(id="F1", numero="2026/1", titolo="Pratica Rossi", tipo=TipoFascicolo.CIVILE, id_cliente="C1")
+    gestore = SimpleNamespace(tutti=lambda **_: [cliente], get=lambda _: cliente)
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: gestore)
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda _: fascicolo))
+    monkeypatch.setattr("web.services.clienti_visibilita.loader_clienti_visibili", lambda loader: loader)
+    monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda _: True)
+    domanda = "Prepara una PEC oggetto “Aggiornamento” testo “Ci sentiamo domani”"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in bozza_messaggio_http_payload(domanda, "F1")["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
+        bozza = bozza_messaggio_http_payload(domanda, "F1")
+        url = urlsplit(bozza["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"])
+        assert url.path == "/email/scrivi" and not url.query
+        assert parse_qs(url.fragment.split("?", 1)[1]) == {
+            "a": ["rossi@pec.example.test"], "oggetto": ["Aggiornamento"], "corpo": ["Ci sentiamo domani"], "id_cliente": ["C1"],
+        }
+        ordinaria = bozza_messaggio_http_payload("Prepara una email al cliente Mario Rossi oggetto “Aggiornamento”")
+        assert "rossi%40example.test" in str(ordinaria)
+        cliente.recapiti.pec = ""
+        assert "manca un indirizzo valido per PEC" in bozza_messaggio_http_payload(domanda, "F1")["answer"]
+
+
+def test_conto_economico_lex_usa_il_conto_nativo_e_non_cambia_lo_stato(monkeypatch):
+    from flask import Flask, g
+    from lex.http_conto_economico import conto_economico_http_payload
+
+    fascicolo = Fascicolo(id="F1", numero="2026/1", titolo="Pratica Rossi", tipo=TipoFascicolo.CIVILE)
+    conto = {
+        "ok": True, "aggiornamentoPendente": True,
+        "righe": [{"etichetta": "Spese ed esborsi", "importoLabel": "€ 42,50", "stato": "Documentate",
+                   "fonti": [{"label": "Ricevuta", "href": "/fascicoli/F1/documenti/D1/visualizza"}]}],
+        "percorso": {"passi": [{"etichetta": "Verifica esborsi", "fatto": True}], "prossimoPasso": "Procedi"},
+    }
+    chiamate = []
+
+    def carica(*args, **kwargs):
+        chiamate.append((args, kwargs))
+        return conto
+
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda _: fascicolo))
+    monkeypatch.setattr("web.services.fascicolo_conto_economico_runtime.conto_economico_con_riscontri", carica)
+    monkeypatch.setattr("web.services.riscontri_processuali_runtime.lettura_materializzata", lambda _: {"fonte": "salvata"})
+    richiesta = "Mostrami il conto economico del fascicolo"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in conto_economico_http_payload(richiesta, "F1")["answer"]
+        assert not chiamate
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        risposta = conto_economico_http_payload(richiesta, "F1")
+        blocchi = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert blocchi[0]["fields"][0]["value"] == "€ 42,50"
+        assert blocchi[0]["actions"][0]["href"] == "/fascicoli/F1/documenti/D1/visualizza"
+        assert "aggiornamento" in risposta["answer"]
+        assert "Procedi" not in risposta["answer"]
+        assert chiamate == [(("F1",), {"lettura": {"fonte": "salvata"}, "puo_leggere_fascicolo": True})]
+        fascicolo.id_cliente = "C1"
+        monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda _: False)
+        assert "fascicolo visibile" in conto_economico_http_payload(richiesta, "F1")["answer"]
+
+
+def test_elenco_fascicoli_lex_invoca_catalogo_con_filtri_e_scope(monkeypatch):
+    from flask import Flask, g
+    from lex.http_elenco_fascicoli import elenco_fascicoli_http_payload
+
+    chiamate = []
+
+    def carica(**params):
+        chiamate.append(params)
+        return {"items": [{"id": "F1", "title": "Pratica Rossi", "status": "in_corso", "rg": "345/2026"}],
+                "pagination": {"total": 9, "pages": 2}}
+
+    monkeypatch.setattr("web.services.clienti_visibilita.clienti_condivisi_con_utente", lambda: {"C1"})
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {"build_fascicoli_list_payload": carica}
+    domanda = "Elencami i fascicoli in corso del cliente “Mario Rossi” ufficio “Tribunale di Milano” RG 345 / 2026 pagina 2"
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in elenco_fascicoli_http_payload(domanda)["answer"]
+        assert not chiamate
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        payload = elenco_fascicoli_http_payload(domanda)
+        assert chiamate == [{
+            "pagina_lex": True, "client_keys": {"C1"}, "page": 2, "page_size": 8, "sort": "rg",
+            "status": "in_corso", "client": "Mario Rossi", "court": "Tribunale di Milano", "rg": "345/2026",
+        }]
+        blocchi = payload["lex_unified_chat"]["renderer_blocks"]
+        assert blocchi[0]["actions"][0]["href"] == "/fascicoli/F1"
+        assert blocchi[1]["items"][:1] == [{
+            "label": "Pagina precedente",
+            "prompt": domanda.removesuffix("2") + "1",
+        }]
+        elenco_fascicoli_http_payload(blocchi[1]["items"][0]["prompt"])
+        assert chiamate[1] == {**chiamate[0], "page": 1}
+
+        elenco_fascicoli_http_payload(
+            "Elencami i fascicoli attivi; tipo civile; senza RG; con alert; con comunicazioni non lette; "
+            "con pagamenti in sospeso; duplicati"
+        )
+        assert chiamate[-1] == {
+            "pagina_lex": True, "client_keys": {"C1"}, "page": 1, "page_size": 8, "sort": "rg",
+            "type_filter": "civile", "missing_rg_only": True, "alerts_only": True,
+            "communications_only": True, "payments_only": True, "duplicates_only": True,
+        }
+
+
+
+def test_export_fascicoli_lex_condivide_i_filtri_del_catalogo():
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask, g
+    from lex.http_elenco_fascicoli import esporta_fascicoli_http_payload
+
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        risposta = esporta_fascicoli_http_payload(
+            "Esporta i fascicoli attivi del cliente “Rossi; Studio” ufficio Milano; tipo civile; senza RG in PDF"
+        )
+        href = risposta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        assert parse_qs(urlsplit(href).query) == {
+            "catalogo": ["1"], "client": ["Rossi; Studio"], "court": ["Milano"],
+            "type": ["civile"], "missing_rg_only": ["1"],
+        }
+        fuori_pagina = esporta_fascicoli_http_payload("Esporta i fascicoli attivi pagina 2 in CSV")
+        assert "tutte le pagine" in fuori_pagina["answer"]
+
+        economico = esporta_fascicoli_http_payload(
+            "Esporta i fascicoli attivi; contributo unificato pagato; liquidazione parziale; parcella da emettere in CSV"
+        )
+        href = economico["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        assert parse_qs(urlsplit(href).query) == {
+            "catalogo": ["1"], "cu": ["pagato"], "liquidazione": ["parziale"],
+            "parcella": ["da_emettere"], "vista": ["economica"],
+        }
+
+
+
+def test_archivio_fascicoli_lex_filtra_prima_di_produrre_le_righe(monkeypatch):
+    from flask import Flask, g
+    from lex.http_elenco_fascicoli import elenco_fascicoli_http_payload
+    from pct.fascicoli import DatiArchivio
+
+    comune = dict(numero="2026/1", tipo=TipoFascicolo.CIVILE, stato=StatoFascicolo.ARCHIVIATO,
+                  tribunale="Tribunale di Milano", anno_rg=2026, codice_ufficio_portale="MILANO")
+    visibile = Fascicolo(id="F1", titolo="Ricorso archiviato", id_cliente="C1", numero_rg="345", **comune, archivio=DatiArchivio(
+        data_archiviazione="2026-11-25", motivo="Decisione", esito_finale="Favorevole",
+        percorso_zip="/archivio/interno/riservato.zip",
+    ))
+    escluso = Fascicolo(id="F2", titolo="Pratica non condivisa", id_cliente="C2", numero_rg="345", **comune)
+    simile = Fascicolo(id="F3", titolo="RG simile", id_cliente="C1", numero_rg="1345", **comune)
+    gestore = SimpleNamespace(tutti=lambda **filtri: [visibile, escluso, simile] if filtri["stato"] == StatoFascicolo.ARCHIVIATO else [])
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    monkeypatch.setattr("web.services.clienti_visibilita.clienti_condivisi_con_utente", lambda: {"C1"})
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        payload = elenco_fascicoli_http_payload("Mostrami i fascicoli archiviati ufficio MILANO RG 00345/2026")
+        blocchi = payload["lex_unified_chat"]["renderer_blocks"]
+        assert [blocco["title"] for blocco in blocchi if blocco["type"] == "client_card"] == ["Ricorso archiviato"]
+        campi = {riga["label"]: riga["value"] for riga in blocchi[0]["fields"]}
+        assert campi["Esito finale"] == "Favorevole"
+        assert campi["Motivo"] == "Decisione"
+        assert campi["Archiviato il"] == "2026-11-25"
+        assert blocchi[0]["actions"][-1]["href"] == "/fascicoli/F1/archivio/scarica"
+        assert "/archivio/interno/" not in str(payload)
+        assert not any("prompt" in azione for azione in blocchi[0]["actions"])
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope in {"fascicoli.leggi", "fascicoli.archivia"})
+        archivio = elenco_fascicoli_http_payload("Mostrami i fascicoli archiviati ufficio MILANO RG 00345/2026")
+        scheda = archivio["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["actions"][-1] == {
+            "label": "Prepara il ripristino",
+            "prompt": "Ripristina in chat il fascicolo ID F1",
+        }
+
+
+
+def test_documento_per_fascicolo_nominato_usa_solo_la_pratica_indicata(monkeypatch):
+    from flask import Flask, g
+    from lex.http_documento_cliente import documento_cliente_http_payload, riferimento_documento_fascicolo
+    from pct.fascicoli import Documento, TipoDocumento
+
+    documento = Documento(id="D1", nome="Atto.pdf", tipo=TipoDocumento.ALTRO, percorso="Atto.pdf")
+    attivo = Fascicolo(id="F1", numero="2026/1", titolo="Pratica attiva", tipo=TipoFascicolo.CIVILE, documenti=[documento])
+    richiesto = Fascicolo(id="F2", numero="2026/2", titolo="Pratica richiesta", tipo=TipoFascicolo.CIVILE, documenti=[documento])
+    gestore = SimpleNamespace(tutti=lambda **_: [attivo, richiesto])
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    domanda = "Visualizza il documento “Atto.pdf” del fascicolo “Pratica richiesta”"
+    assert riferimento_documento_fascicolo(domanda) == ("Atto.pdf", "Pratica richiesta", 1, 1, True)
+    assert riferimento_documento_fascicolo(
+        "Leggi il documento “Atto.pdf” del fascicolo “Pratica richiesta” pagina 2 parte 3"
+    ) == ("Atto.pdf", "Pratica richiesta", 2, 3, False)
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        payload = documento_cliente_http_payload(
+            domanda, "Atto.pdf", "", 1, 1, fascicolo_id="F1", riferimento_fascicolo="Pratica richiesta", anteprima=True,
+        )
+        blocchi = payload["lex_unified_chat"]["renderer_blocks"]
+        assert blocchi[0]["items"][0]["href"] == "/fascicoli/F2/documenti/D1/visualizza"
+        richiesto.id_cliente = "C2"
+        monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda _: False)
+        negato = documento_cliente_http_payload(
+            domanda, "Atto.pdf", "", 1, 1, fascicolo_id="F1", riferimento_fascicolo="Pratica richiesta", anteprima=True,
+        )
+        assert "fascicolo visibile" in negato["answer"]
+
+
+def test_elenco_documenti_usa_id_esatto_e_mantiene_fascicolo_tra_pagine(monkeypatch):
+    from flask import Flask, g
+    from lex.http_inventario_documenti import inventario_documenti_http_payload
+    from pct.fascicoli import Documento, TipoDocumento
+
+    documenti = [
+        Documento(id=f"D{i}", nome=f"Atto {i}.pdf", tipo=TipoDocumento.ALTRO, percorso=f"Atto {i}.pdf")
+        for i in range(9)
+    ]
+    documenti.append(Documento(id="ALTRO", nome="Relazione.pdf", tipo=TipoDocumento.ALTRO, percorso="relazione.pdf"))
+    documenti.append(
+        Documento(id="TRASH", nome="Nel cestino.pdf", tipo=TipoDocumento.ALTRO, percorso="trashed.pdf", eliminato_il="2026-01-01")
+    )
+    richiesto = Fascicolo(id="F1", numero="2026/1", titolo="Roma", tipo=TipoFascicolo.CIVILE, documenti=documenti)
+    omonimo = Fascicolo(id="F2", numero="2026/2", titolo="F1", tipo=TipoFascicolo.CIVILE)
+    gestore = SimpleNamespace(tutti=lambda **_: [omonimo, richiesto])
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        prima = inventario_documenti_http_payload("Elenca i documenti del fascicolo id F1", "F2")
+        blocchi = prima["lex_unified_chat"]["renderer_blocks"]
+        assert "Documenti trovati 10" in prima["answer"] and "Pagina 1 di 2" in prima["answer"]
+        assert sum(blocco["type"] == "client_card" for blocco in blocchi) == 8
+        assert "Nel cestino" not in str(blocchi)
+        seconda = inventario_documenti_http_payload(blocchi[-2]["items"][0]["prompt"], "F2")
+        assert "Documenti trovati 10" in seconda["answer"] and "Pagina 2 di 2" in seconda["answer"]
+        assert sum(b["type"] == "client_card" for b in seconda["lex_unified_chat"]["renderer_blocks"]) == 2
+
+        filtrata = inventario_documenti_http_payload(
+            "Elenca i documenti archiviati del fascicolo ID F1 con nome contenente “ATTO”", "F2",
+        )
+        assert "Documenti trovati 9" in filtrata["answer"]
+        prossimo = filtrata["lex_unified_chat"]["renderer_blocks"][-2]["items"][0]["prompt"]
+        assert prossimo == "Elenca i documenti archiviati nel fascicolo id F1 con nome contenente “ATTO” pagina 2"
+        ultima = inventario_documenti_http_payload(prossimo, "F2")
+        blocchi_ultima = ultima["lex_unified_chat"]["renderer_blocks"]
+        assert [b["title"] for b in blocchi_ultima if b["type"] == "client_card"] in [[f"Atto {i}.pdf"] for i in range(9)]
+        assert blocchi_ultima[-2]["items"][0]["prompt"].endswith("con nome contenente “ATTO” pagina 1")
+
+
+def test_navigazione_lettore_mantiene_documento_e_salta_pagina_senza_testo():
+    from lex.http_documento_cliente import formatta_testo_documento, riferimento_documento_fascicolo
+
+    comando = "Leggi il documento id D1 nel fascicolo id F1"
+    _, blocchi = formatta_testo_documento("", 3, "", [], "Atto.pdf", 2, 1, comando=comando)
+    assert [riferimento_documento_fascicolo(voce["prompt"]) for voce in blocchi[0]["items"]] == [
+        ("id D1", "id F1", 1, 1, False), ("id D1", "id F1", 3, 1, False),
+    ]
+
+
+def test_sintesi_documento_riferisce_intervallo_pagine_e_ocr(monkeypatch):
+    from lex.http_documento_cliente import _sintesi_documento, riferimento_sintesi_documento
+
+    domanda = "Fammi una sintesi del documento “Atto.pdf” del fascicolo “Pratica Rossi” da pagina 2 a pagina 3"
+    assert riferimento_sintesi_documento(domanda) == ("Atto.pdf", "Pratica Rossi", "", 2, 3)
+    assert riferimento_sintesi_documento("Riassumi il documento Atto.pdf del cliente Mario Rossi") == (
+        "Atto.pdf", "", "Mario Rossi", 1, None,
+    )
+    chiamate = []
+
+    def riconosci(_data, _nome, pagina):
+        chiamate.append(pagina)
+        if pagina == 2:
+            return SimpleNamespace(origine="ocr", paragraphs=["Il verbale attesta la consegna del bene."])
+        return SimpleNamespace(origine="pdf", paragraphs=[])
+
+    monkeypatch.setattr("web.services.document_ocr_documento.conta_pagine", lambda *_: 12)
+    monkeypatch.setattr("web.services.document_ocr_documento.riconosci_pagina", riconosci)
+    messaggio, blocchi = _sintesi_documento(b"%PDF-", "Atto.pdf", 2, 3)
+    assert chiamate == [2, 3]
+    assert "da pagina 2 a pagina 3 su 12" in messaggio
+    assert "Pagina 2 · Il verbale attesta la consegna del bene." in blocchi[0]["text"]
+    assert any("OCR" in avviso for avviso in blocchi[0]["items"])
+    assert "Pagine senza testo estratto. 3." in blocchi[0]["items"]
+    assert not _sintesi_documento(b"%PDF-", "Atto.pdf", 1, 10)[1]
+    assert chiamate == [2, 3]
+
+
+def test_collaboratori_lex_verifica_visibilita_e_gestione_del_fascicolo(monkeypatch):
+    from flask import Flask, g
+    from lex.http_collaboratori import collaboratori_http_payload
+    from pct.condivisione import RuoloCondivisione
+
+    cliente = Cliente(id="C1", tipo=TipoCliente.PERSONA_FISICA, nome="Mario", cognome="Rossi")
+    fascicolo = Fascicolo(id="F1", numero="2026/1", titolo="Pratica Rossi", tipo=TipoFascicolo.CIVILE, id_cliente=cliente.id)
+    accesso = SimpleNamespace(id_utente="U2", username="collab", nome_completo="Collaboratore sintetico",
+                             ruolo=RuoloCondivisione.LETTURA, is_scaduto=False)
+    permessi_gestore = set()
+    condivisioni = SimpleNamespace(
+        ha_accesso=lambda *_: False, collaboratori_di=lambda _: [accesso],
+        ha_accesso_fascicolo=lambda utente, id_fascicolo, _: (utente, id_fascicolo) in permessi_gestore,
+        collaboratori_fascicolo=lambda _: [accesso],
+    )
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: SimpleNamespace(tutti=lambda **_: [cliente]))
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(tutti=lambda **_: [fascicolo]))
+    monkeypatch.setattr("web.helpers.get_utenti", lambda: SimpleNamespace(tutti=lambda **_: []))
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {"get_condivisioni": lambda: condivisioni}
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(id="U1", ha_permesso=lambda scope: scope == "clienti.leggi")
+        cartella = collaboratori_http_payload("Mostrami i collaboratori del cliente Mario Rossi")
+        blocchi = cartella["lex_unified_chat"]["renderer_blocks"]
+        assert blocchi[0]["title"] == "Collaboratore sintetico"
+        assert {"label": "Accesso", "value": "Lettura"} in blocchi[0]["fields"]
+        assert blocchi[-1]["items"][0]["href"] == "/clienti/C1/collaboratori"
+        domanda = "Mostrami i collaboratori del fascicolo Pratica Rossi"
+        assert "puoi gestire" in collaboratori_http_payload(domanda)["answer"]
+        permessi_gestore.add(("U1", "F1"))
+        pratica = collaboratori_http_payload(domanda)
+        assert pratica["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["href"] == "/fascicoli/F1#collaboratori-fascicolo"
+
+
+def test_indirizzi_italiani_ed_esteri_distinguono_cap_provincia_e_nazione():
+    from lex.http_modifica_recapito import _prepara_indirizzo
+
+    londra = _prepara_indirizzo("Via di Prova, 7, SW1A 1AA, Londra, Regno Unito")
+    assert londra == {"via": "Via di Prova", "civico": "7", "cap": "SW1A 1AA",
+                      "comune": "Londra", "provincia": "", "nazione": "Regno Unito"}
+    assert _prepara_indirizzo("Via Prova, 7, , Dubai, Emirati Arabi Uniti")["cap"] == ""
+    assert _prepara_indirizzo("Via di Prova, 7, 00100 Roma (rm)")["provincia"] == "RM"
+    assert _prepara_indirizzo("Via di Prova, 7, 00100, Roma, Italia") is None
+
+
+def test_modifica_recapito_lex_verifica_permesso_e_prepara_solo_il_campo(monkeypatch):
+    from flask import Flask, g
+    from urllib.parse import parse_qs, urlsplit
+    from lex.http_modifica_recapito import modifica_recapito_http_payload
+    from pct.condivisione import RuoloCondivisione
+
+    cliente = Cliente(id="C1", tipo=TipoCliente.PERSONA_FISICA, nome="Mario", cognome="Rossi")
+    cliente.recapiti.pec = "precedente@pec.example.test"
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: SimpleNamespace(tutti=lambda **_: [cliente]))
+    permessi = set()
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {"cliente_accessibile": lambda id_cliente, ruolo: (id_cliente, ruolo) in permessi}
+    domanda = "Imposta la PEC del cliente “Mario Rossi” a “nuova@pec.example.test”"
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "clienti.leggi")
+        assert "non consente" in modifica_recapito_http_payload(domanda)["answer"]
+        permessi.add(("C1", RuoloCondivisione.SCRITTURA))
+        payload = modifica_recapito_http_payload(domanda)
+        link = payload["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        url = urlsplit(link)
+        assert url.path == "/clienti/C1/modifica" and not url.query
+        assert parse_qs(url.fragment.split("?", 1)[1]) == {
+            "id_cliente": ["C1"], "campo": ["pec"], "valore": ["nuova@pec.example.test"],
+        }
+        assert cliente.recapiti.pec == "precedente@pec.example.test"
+        assert "solo indirizzo" in modifica_recapito_http_payload(domanda.replace("nuova@pec.example.test", "recapito"))["answer"]
+
+
+def test_modifica_recapito_lex_soggetto_collegato_richiede_scrittura_sul_cliente(monkeypatch):
+    from flask import Flask, g
+    from lex.http_modifica_recapito import modifica_recapito_http_payload
+    from pct.condivisione import RuoloCondivisione
+    from pct.soggetti import Soggetto, TipoSoggetto
+
+    soggetto = Soggetto(id="S1", tipo=TipoSoggetto.PERSONA_FISICA, nome="Alba", cognome="Bianchi", id_cliente="C1")
+    monkeypatch.setattr("web.helpers.get_soggetti", lambda: SimpleNamespace(tutti=lambda: [soggetto]))
+    app = Flask(__name__)
+    accesso = {RuoloCondivisione.LETTURA}
+    app.extensions["core_runtime"] = {"cliente_accessibile": lambda id_cliente, ruolo: id_cliente == "C1" and ruolo in accesso}
+    domanda = "Imposta il cellulare del soggetto Alba Bianchi a 3331234567"
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "clienti.leggi")
+        assert "non consente" in modifica_recapito_http_payload(domanda)["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope in {"clienti.leggi", "clienti.scrivi"})
+        assert "non consente" in modifica_recapito_http_payload(domanda)["answer"]
+        accesso.add(RuoloCondivisione.SCRITTURA)
+        payload = modifica_recapito_http_payload(domanda)
+        link = payload["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        assert link == "/soggetti/S1/modifica#lex-recapito?id_soggetto=S1&campo=cellulare&valore=3331234567"
+        assert not soggetto.recapiti.cellulare
+
+
+def test_modifica_recapito_lex_parte_richiede_fascicolo_e_ruolo_univoci(monkeypatch):
+    from flask import Flask, g
+    from lex.http_modifica_recapito import modifica_recapito_http_payload
+    from pct.soggetti import RuoloSoggetto, Soggetto, TipoSoggetto
+
+    controparte = Soggetto(id="S1", tipo=TipoSoggetto.PERSONA_FISICA, nome="Alba", cognome="Bianchi")
+    testimone = Soggetto(id="S2", tipo=TipoSoggetto.PERSONA_FISICA, nome="Lucia", cognome="Verdi")
+    ruolo = SimpleNamespace(ruolo=RuoloSoggetto.CONTROPARTE)
+    collegamenti = [(ruolo, controparte), (SimpleNamespace(ruolo=RuoloSoggetto.TESTIMONE), testimone)]
+    pratica = SimpleNamespace(id="F1", titolo="Pratica Roma", numero="2026/01", rg_completo="10/2026", id_cliente="")
+    fascicoli = SimpleNamespace(tutti=lambda **_: [pratica], get=lambda fid: pratica if fid == "F1" else None)
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: fascicoli)
+    monkeypatch.setattr("web.helpers.get_soggetti", lambda: SimpleNamespace(
+        parti_fascicolo=lambda fid: collegamenti if fid == "F1" else [],
+    ))
+
+    app = Flask(__name__)
+    domanda = "Imposta la PEC della controparte del fascicolo Pratica Roma a nuova@pec.example.test"
+    with app.test_request_context():
+        abilitazioni = {"clienti.leggi", "clienti.scrivi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "non consente di consultare" in modifica_recapito_http_payload(domanda)["answer"]
+        abilitazioni.add("fascicoli.leggi")
+        payload = modifica_recapito_http_payload(domanda)
+        blocco = payload["lex_unified_chat"]["renderer_blocks"][0]
+        assert blocco["subtitle"] == "Controparte · Pratica Roma"
+        assert blocco["actions"][0]["href"].startswith("/soggetti/S1/modifica#")
+        assert "un solo fascicolo visibile" in modifica_recapito_http_payload(
+            domanda.replace("Pratica Roma", "Pratica Milano"), "F1",
+        )["answer"]
+        assert modifica_recapito_http_payload(domanda.replace(" Pratica Roma", ""), "F1")["lex_unified_chat"]
+        nominativa = domanda.replace("controparte", "controparte «Lucia Verdi»")
+        assert "Non ho trovato" in modifica_recapito_http_payload(nominativa)["answer"]
+        collegamenti.append((ruolo, testimone))
+        assert "Più soggetti" in modifica_recapito_http_payload(domanda)["answer"]
+        for domanda_precisa in (nominativa, domanda.replace("controparte", "controparte (S2)")):
+            payload = modifica_recapito_http_payload(domanda_precisa)
+            blocco = payload["lex_unified_chat"]["renderer_blocks"][0]
+            assert blocco["actions"][0]["href"].startswith("/soggetti/S2/modifica#")
+
+
+def test_lex_prepara_archiviazione_e_riattivazione_cliente_senza_salvare(monkeypatch):
+    from flask import Flask, g
+    from lex.http_modifica_recapito import modifica_recapito_http_payload
+    from pct.clienti import StatoCliente
+    from pct.condivisione import RuoloCondivisione
+
+    cliente = Cliente(id="C1", tipo=TipoCliente.PERSONA_FISICA, nome="Alba", cognome="Bianchi")
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: SimpleNamespace(tutti=lambda **_: [cliente]))
+    permessi = set()
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {
+        "cliente_accessibile": lambda id_cliente, ruolo: id_cliente == "C1" and ruolo in permessi,
+    }
+    domanda = "Archivia il cliente Alba Bianchi"
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "clienti.leggi")
+        assert "non consente" in modifica_recapito_http_payload(domanda)["answer"]
+        permessi.add(RuoloCondivisione.SCRITTURA)
+        for azione, attuale, richiesto in (
+            ("Archivia", StatoCliente.ATTIVO, StatoCliente.ARCHIVIATO),
+            ("Riattiva", StatoCliente.ARCHIVIATO, StatoCliente.ATTIVO),
+        ):
+            cliente.stato = attuale
+            domanda = f"{azione} il cliente Alba Bianchi"
+            payload = modifica_recapito_http_payload(domanda)
+            azione_modulo = payload["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]
+            assert azione_modulo["href"] == f"/clienti/C1/modifica#lex-recapito?id_cliente=C1&campo=stato&valore={richiesto.value}"
+            assert cliente.stato == attuale
+            cliente.stato = richiesto
+            assert "risulta già" in modifica_recapito_http_payload(domanda)["answer"]
+
+
+def test_lex_archivio_fascicolo_disambigua_rg_con_ufficio_e_verifica_permesso(monkeypatch):
+    from flask import Flask, g
+    from lex.http_archivio_fascicolo import archivio_fascicolo_http_payload
+    from pct.fascicoli import StatoFascicolo
+
+    pratiche = [
+        SimpleNamespace(
+            id=citta, titolo=f"Pratica {citta}", numero=f"INT-{citta}", rg_completo="00314/2026",
+            tribunale=f"Tribunale di {citta}", stato=StatoFascicolo.APERTO, id_cliente="",
+        )
+        for citta in ("Roma", "Milano")
+    ]
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(tutti=lambda **_: pratiche))
+    permessi = {"fascicoli.leggi"}
+    domanda = "Archivia il fascicolo RG 314/2026"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=permessi.__contains__)
+        assert "non consente" in archivio_fascicolo_http_payload(domanda)["answer"]
+        permessi.add("fascicoli.archivia")
+        assert "Più fascicoli" in archivio_fascicolo_http_payload(domanda)["answer"]
+        assert "tutti gli estremi" in archivio_fascicolo_http_payload(
+            domanda + " presso il Tribunale di Firenze",
+        )["answer"]
+        specifica = domanda + " presso il Tribunale di Milano"
+        payload = archivio_fascicolo_http_payload(specifica)
+        card = payload["lex_unified_chat"]["renderer_blocks"][0]
+        assert card["actions"] == [{"label": "Vai a Archivia con ZIP", "href": "/fascicoli/Milano#gestione"}]
+        assert pratiche[1].stato == StatoFascicolo.APERTO
+        pratiche[1].stato = StatoFascicolo.ARCHIVIATO
+        assert "già archiviato" in archivio_fascicolo_http_payload(specifica)["answer"]
+        ripristino = archivio_fascicolo_http_payload(specifica.replace("Archivia", "Ripristina"))
+        assert ripristino["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["label"] == "Vai a Ripristina"
+
+
+def test_lex_propone_sospensione_e_ripresa_solo_da_stati_compatibili(monkeypatch):
+    from flask import Flask, g
+    from lex.http_archivio_fascicolo import archivio_fascicolo_http_payload
+    from pct.fascicoli import StatoFascicolo
+
+    pratica = SimpleNamespace(
+        id="F1", titolo="Pratica Roma", numero="2026/01", rg_completo="10/2026",
+        tribunale="Tribunale di Roma", stato=StatoFascicolo.APERTO, id_cliente="",
+    )
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(tutti=lambda **_: [pratica]))
+    permessi = {"fascicoli.leggi", "fascicoli.archivia"}
+    sospendi = "Sospendi il fascicolo Pratica Roma"
+    riprendi = "Riprendi il fascicolo Pratica Roma"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=permessi.__contains__)
+        assert "non consente questa modifica" in archivio_fascicolo_http_payload(sospendi)["answer"]
+        permessi.add("fascicoli.scrivi")
+        for domanda, attuale, richiesto in (
+            (sospendi, StatoFascicolo.APERTO, StatoFascicolo.SOSPESO),
+            (riprendi, StatoFascicolo.SOSPESO, StatoFascicolo.IN_CORSO),
+        ):
+            pratica.stato = attuale
+            payload = archivio_fascicolo_http_payload(domanda)
+            azione = payload["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]
+            assert azione["href"] == f"/fascicoli/F1#gestione?id=F1&stato_attuale={attuale.value}&stato={richiesto.value}"
+            assert pratica.stato == attuale
+        pratica.stato = StatoFascicolo.ARCHIVIATO
+        assert "stato attuale" in archivio_fascicolo_http_payload(sospendi)["answer"]
+        assert "stato attuale" in archivio_fascicolo_http_payload(riprendi)["answer"]
+
+
+def test_lex_prepara_definizione_con_esito_e_motivo_nel_fascicolo_esatto(monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask, g
+    from lex.http_archivio_fascicolo import archivio_fascicolo_http_payload
+    from pct.fascicoli import StatoFascicolo
+
+    pratica = SimpleNamespace(
+        id="F1", titolo="Pratica Roma", numero="2026/01", rg_completo="10/2026",
+        tribunale="Tribunale di Roma", stato=StatoFascicolo.APERTO, id_cliente="",
+    )
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(tutti=lambda **_: [pratica]))
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso={"fascicoli.leggi", "fascicoli.scrivi"}.__contains__)
+        richiesta = "Definisci il fascicolo Pratica Roma"
+        assert "esito finale tra virgolette" in archivio_fascicolo_http_payload(richiesta)["answer"]
+        richiesta += ' con esito «Accordo raggiunto» motivo "Conciliazione" note “Verbale acquisito”'
+        risposta = archivio_fascicolo_http_payload(richiesta)
+        azione = risposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]
+        link = urlsplit(azione["href"])
+        assert link.path == "/fascicoli/F1"
+        assert parse_qs(link.fragment.split("?", 1)[1]) == {
+            "id": ["F1"], "stato_attuale": ["APERTO"], "esito_finale": ["Accordo raggiunto"],
+            "motivo": ["Conciliazione"], "note": ["Verbale acquisito"],
+        }
+        assert pratica.stato == StatoFascicolo.APERTO
+        pratica.stato = StatoFascicolo.ARCHIVIATO
+        assert "già archiviato" in archivio_fascicolo_http_payload(richiesta)["answer"]
+
+
+def test_lex_legge_definizione_e_inventario_senza_esporre_percorso_zip(monkeypatch):
+    from flask import Flask, g
+    from lex.http_profilo_fascicolo import profilo_fascicolo_http_payload
+    from pct.fascicoli import DatiArchivio
+
+    pratica = Fascicolo(
+        id="F1", titolo="Pratica Roma", tipo=TipoFascicolo.CIVILE, numero="2026/01",
+        numero_rg="10", anno_rg=2026, tribunale="Tribunale di Roma", stato=StatoFascicolo.DEFINITO,
+        archivio=DatiArchivio(
+            data_archiviazione="2026-12-01", esito_finale="Accordo", motivo="Conciliazione", note_archivio="Verbale acquisito",
+            percorso_zip="/archivio/studio/pratica.zip",
+        ),
+    )
+    file = [{"nome": "documenti/verbale.pdf", "dimensione": 250}]
+    letture = []
+    def contenuto(fid):
+        letture.append(fid)
+        return file
+
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(
+        get=lambda fid: pratica if fid == "F1" else None, tutti=lambda **_: [pratica], contenuto_archivio=contenuto,
+    ))
+    with Flask(__name__).test_request_context():
+        domanda = "Mostrami il contenuto dello ZIP del fascicolo"
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in profilo_fascicolo_http_payload(domanda, "F1")["answer"]
+        assert not letture
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        risposta = profilo_fascicolo_http_payload(domanda, "F1")
+        scheda, inventario, fonti = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Esito finale", "value": "Accordo"} in scheda["fields"]
+        assert inventario["fields"] == [{"label": "documenti/verbale.pdf", "value": "250 byte"}]
+        assert fonti["items"][-1]["href"] == "/fascicoli/F1/archivio/scarica"
+        assert "/archivio/studio/pratica.zip" not in str(risposta)
+        file.extend({"nome": f"documenti/voce-{n}.pdf", "dimensione": n} for n in range(1, 41))
+        risposta = profilo_fascicolo_http_payload(domanda, "F1")
+        fonti = risposta["lex_unified_chat"]["renderer_blocks"][-1]
+        comando = next(voce["prompt"] for voce in fonti["items"] if voce["label"] == "Pagina successiva")
+        assert "documenti/voce-40.pdf" not in str(risposta)
+        seconda = profilo_fascicolo_http_payload(comando)
+        assert "documenti/voce-40.pdf" in str(seconda)
+        assert "documenti/voce-39.pdf" not in str(seconda)
+        assert "2 di 2" in str(seconda)
+        file.clear()
+        risposta = profilo_fascicolo_http_payload(domanda, "F1")
+        assert "Scarica ZIP fascicolo" not in str(risposta)
+        assert "Non disponibile" in str(risposta)
+
+
+def test_lex_file_nello_zip_richiede_percorso_quando_il_nome_e_ambiguo(monkeypatch):
+    from flask import Flask, g
+    from lex.http_profilo_fascicolo import profilo_fascicolo_http_payload
+    from pct.fascicoli import DatiArchivio
+
+    pratica = Fascicolo(
+        id="F1", titolo="Pratica Roma", tipo=TipoFascicolo.CIVILE, numero="2026/01",
+        archivio=DatiArchivio(data_archiviazione="2026-12-01", percorso_zip="/archivio/studio/pratica.zip"),
+    )
+    voci = [
+        {"nome": nome, "dimensione": 250}
+        for nome in ("documenti/Verbale #1.pdf", "atti/Verbale #1.pdf", "../fuori.pdf")
+    ]
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(
+        get=lambda fid: pratica if fid == "F1" else None, contenuto_archivio=lambda _: voci,
+    ))
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        domanda = "Scarica il file «Verbale #1.pdf» dallo ZIP del fascicolo"
+        ambigua = profilo_fascicolo_http_payload(domanda, "F1")
+        assert "Più file corrispondono" in ambigua["answer"]
+        assert "/archivio/file/" not in str(ambigua)
+        precisa = profilo_fascicolo_http_payload(domanda.replace("«Verbale", "«atti/Verbale"), "F1")
+        azione = precisa["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]
+        assert azione["href"] == "/fascicoli/F1/archivio/file/atti/Verbale%20%231.pdf"
+        anomala = profilo_fascicolo_http_payload(domanda.replace("Verbale #1.pdf", "../fuori.pdf"), "F1")
+        assert "Non ho trovato" in anomala["answer"]
+
+
+def test_lex_note_operative_risolve_ufficio_e_usa_la_nota_del_profilo(monkeypatch):
+    from flask import Flask, g
+    from lex.http_profilo_fascicolo import profilo_fascicolo_http_payload
+
+    pratiche = [
+        Fascicolo(
+            id=citta, titolo=f"Pratica {citta}", numero=f"INT-{citta}", tipo=TipoFascicolo.CIVILE,
+            numero_rg="10", anno_rg=2026, tribunale=f"Tribunale di {citta}", note=note,
+            note_riservate="Nota di accesso riservato",
+        )
+        for citta, note in (("Milano", "Attesa ricevuta del 2026-12-01"), ("Roma", ""))
+    ]
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(tutti=lambda **_: pratiche))
+    domanda = "Leggimi le annotazioni operative del fascicolo RG 10/2026"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        assert "Più fascicoli" in profilo_fascicolo_http_payload(domanda)["answer"]
+        risposta = profilo_fascicolo_http_payload(domanda + " presso il Tribunale di Milano")
+        scheda, fonte = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Note operative", "value": "Attesa ricevuta del 01/12/2026"} in scheda["fields"]
+        assert fonte["items"][0]["href"] == "/fascicoli/Milano#profilo"
+        assert "Nota di accesso riservato" not in str(risposta)
+        assert "non contiene note operative" in profilo_fascicolo_http_payload(
+            domanda + " presso il Tribunale di Roma",
+        )["answer"]
+
+
+def test_lex_modifica_note_fascicolo_prepara_testo_e_revisione_del_record_visibile(monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask, g
+    from lex.http_modifica_note_fascicolo import modifica_note_fascicolo_http_payload
+
+    pratica = Fascicolo(
+        id="F1", titolo="Pratica Roma", tipo=TipoFascicolo.CIVILE, numero="2026/01",
+        numero_rg="10", anno_rg=2026, tribunale="Tribunale di Roma", note="Nota precedente",
+    )
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(tutti=lambda **_: [pratica]))
+    domanda = "Sostituisci le note operative del fascicolo RG 10/2026 presso il Tribunale di Roma con «Nuova nota»"
+    permessi = {"fascicoli.leggi"}
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=permessi.__contains__)
+        assert "non consente" in modifica_note_fascicolo_http_payload(domanda)["answer"]
+        permessi.add("fascicoli.scrivi")
+        risposta = modifica_note_fascicolo_http_payload(domanda)
+        azione = risposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]
+        link = urlsplit(azione["href"])
+        assert link.path == "/fascicoli/F1/modifica" and not link.query
+        parametri = parse_qs(link.fragment.split("?", 1)[1], keep_blank_values=True)
+        assert parametri == {"id": ["F1"], "note": ["Nuova nota"], "revisione": [pratica.revisione_modifica]}
+        assert pratica.note == "Nota precedente"
+        assert "un solo fascicolo" in modifica_note_fascicolo_http_payload(
+            domanda.replace("Tribunale di Roma", "Tribunale di Milano"),
+        )["answer"]
+        aggiungi = "Aggiungi «Nuova nota» alle note operative del fascicolo RG 10/2026 presso il Tribunale di Roma"
+        risposta = modifica_note_fascicolo_http_payload(aggiungi)
+        blocco = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert blocco["fields"][0] == {"label": "Testo da aggiungere", "value": "Nuova nota"}
+        frammento = urlsplit(blocco["actions"][0]["href"]).fragment.split("?", 1)[1]
+        assert parse_qs(frammento)["operazione"] == ["aggiungi"]
+        assert pratica.note == "Nota precedente"
+
+
+def test_lex_propone_scollegamento_del_solo_ruolo_indicato(monkeypatch, tmp_path):
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask, g
+    from lex.http_soggetti_parti import soggetti_parti_http_payload
+    from pct.soggetti import ParteProcessuale, RuoloSoggetto, Soggetto, TipoSoggetto
+    from web.services.deposito_participant_correction import party_link_revision
+
+    soggetto = Soggetto(id="S1", tipo=TipoSoggetto.PERSONA_FISICA, nome="Alba", cognome="Bianchi")
+    testimone = ParteProcessuale(id_soggetto="S1", ruolo=RuoloSoggetto.TESTIMONE)
+    altro = ParteProcessuale(id_soggetto="S1", ruolo=RuoloSoggetto.ALTRO)
+    pratica = SimpleNamespace(id="F1", titolo="Pratica Roma", numero="10", rg_completo="", id_cliente="")
+    collegamenti = [(testimone, soggetto), (altro, soggetto)]
+    monkeypatch.setattr("web.helpers.get_soggetti", lambda: SimpleNamespace(get=lambda _: soggetto, parti_fascicolo=lambda _: collegamenti))
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda _: pratica, tutti=lambda **_: [pratica]))
+    domanda = "Scollega il soggetto «Alba Bianchi» come testimone dal fascicolo Pratica Roma"
+    monkeypatch.setattr("lex.http_soggetti_parti.percorso_conferma", lambda _, nonce: tmp_path / nonce)
+    monkeypatch.setattr("lex.conferme_operazioni.percorso_conferma", lambda _, nonce: tmp_path / nonce)
+    with Flask(__name__).test_request_context():
+        permessi = {"clienti.leggi", "fascicoli.leggi"}
+        g.utente_corrente = SimpleNamespace(id="U1", ha_permesso=permessi.__contains__)
+        assert "non consente" in soggetti_parti_http_payload(domanda)["answer"]
+        permessi.add("fascicoli.scrivi")
+        risposta = soggetti_parti_http_payload(domanda)
+        link = risposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        fragment = parse_qs(urlsplit(link).fragment.split("?", 1)[1])
+        assert fragment["parte"] == [testimone.id]
+        assert fragment["revisione"] == [party_link_revision(testimone, soggetto)]
+        conferma = risposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][1]
+        assert conferma["requires_confirmation"]
+        testimone.note = "Modificato dopo la proposta"
+        assert "Il collegamento è cambiato" in soggetti_parti_http_payload(conferma["prompt"])["answer"]
+        assert len(collegamenti) == 2
+
+
+def test_lex_fascicoli_soggetto_legge_tutti_i_ruoli_solo_nelle_pratiche_visibili(monkeypatch):
+    from flask import Flask, g
+    from lex.http_soggetti_parti import soggetti_parti_http_payload
+    from pct.soggetti import ParteProcessuale, RuoloSoggetto, Soggetto, TipoSoggetto
+
+    soggetto = Soggetto(id="S1", tipo=TipoSoggetto.PERSONA_FISICA, nome="Alba", cognome="Bianchi")
+    visibile = Fascicolo(
+        id="F1", titolo="Pratica Roma", tipo=TipoFascicolo.CIVILE, numero="2026/01",
+        numero_rg="10", anno_rg=2026, tribunale="Tribunale di Roma", stato=StatoFascicolo.ARCHIVIATO,
+    )
+    nascosto = Fascicolo(id="F2", titolo="Pratica riservata", numero="2026/02", tipo=TipoFascicolo.CIVILE, id_cliente="C2")
+    ruoli = [(ParteProcessuale(id_soggetto="S1", ruolo=ruolo), soggetto) for ruolo in (
+        RuoloSoggetto.TESTIMONE, RuoloSoggetto.ALTRO,
+    )]
+    letture = []
+
+    def parti(fid):
+        letture.append(fid)
+        return ruoli
+
+    monkeypatch.setattr("web.helpers.get_soggetti", lambda: SimpleNamespace(
+        tutti=lambda: [soggetto], fascicoli_con_soggetto=lambda _: ["F1", "F2"], parti_fascicolo=parti,
+    ))
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get={"F1": visibile, "F2": nascosto}.get))
+    monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda cid: cid != "C2")
+    with Flask(__name__).test_request_context():
+        permessi = {"clienti.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=permessi.__contains__)
+        domanda = "In quali fascicoli compare il soggetto «Alba Bianchi»?"
+        assert "non consente" in soggetti_parti_http_payload(domanda)["answer"]
+        permessi.add("fascicoli.leggi")
+        risposta = soggetti_parti_http_payload(domanda)
+        scheda, fonte = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Ruoli", "value": "Testimone, Altro"} in scheda["fields"]
+        assert {"label": "Stato", "value": "Archiviato"} in scheda["fields"]
+        assert scheda["url"] == "/fascicoli/F1#soggetti"
+        assert fonte["items"][0]["href"] == "/soggetti/S1"
+        assert "Pratica riservata" not in str(risposta)
+        assert letture == ["F1"]
+
+
+def test_lex_parti_filtrate_per_ruolo_e_controparte_legacy(monkeypatch):
+    from flask import Flask, g
+    from lex.http_soggetti_parti import soggetti_parti_http_payload
+    from pct.soggetti import ParteProcessuale, RuoloSoggetto, Soggetto, TipoSoggetto
+
+    pratica = Fascicolo(
+        id="F1", titolo="Pratica Roma", tipo=TipoFascicolo.CIVILE, numero="2026/01",
+        controparte="Alfa S.p.A.",
+    )
+    testimone = Soggetto(id="S1", tipo=TipoSoggetto.PERSONA_FISICA, nome="Alba", cognome="Bianchi")
+    ctu = Soggetto(id="S2", tipo=TipoSoggetto.PERSONA_FISICA, nome="Paolo", cognome="Verdi", id_cliente="C2")
+    collegamenti = [
+        (ParteProcessuale(id_soggetto="S1", ruolo=RuoloSoggetto.TESTIMONE), testimone),
+        (ParteProcessuale(id_soggetto="S2", ruolo=RuoloSoggetto.PERITO_CTU), ctu),
+    ]
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda _: pratica))
+    monkeypatch.setattr("web.helpers.get_soggetti", lambda: SimpleNamespace(parti_fascicolo=lambda _: collegamenti))
+    monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda cid: cid != "C2")
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso={"clienti.leggi", "fascicoli.leggi"}.__contains__)
+        risposta = soggetti_parti_http_payload("Mostrami i testimoni del fascicolo", "F1")
+        scheda, fonte = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["url"] == "/soggetti/S1"
+        assert fonte["items"][0]["href"] == "/fascicoli/F1"
+        assert "Alfa" not in str(risposta) and ctu.nome_completo not in str(risposta)
+        risposta = soggetti_parti_http_payload("Chi è il CTU del fascicolo?", "F1")
+        assert "Nessun soggetto visibile" in risposta["answer"] and ctu.nome_completo not in str(risposta)
+        risposta = soggetti_parti_http_payload("Qual è la controparte del fascicolo?", "F1")
+        assert risposta["lex_unified_chat"]["renderer_blocks"][0]["title"] == "Alfa S.p.A."
+
+
+def test_lex_incarichi_distinguono_profilo_fascicolo_e_soggetto_collegato(monkeypatch):
+    from flask import Flask, g
+    from lex.http_soggetti_parti import soggetti_parti_http_payload
+    from pct.soggetti import ParteProcessuale, RuoloSoggetto, Soggetto, TipoSoggetto
+
+    pratica = Fascicolo(
+        id="F1", titolo="Pratica Roma", tipo=TipoFascicolo.CIVILE, numero="2026/01",
+        giudice="Giudice Verdi", cancelliere="Anna Riva", ctu="Altra indicazione CTU",
+    )
+    perito = Soggetto(id="S1", tipo=TipoSoggetto.PERSONA_FISICA, nome="Alba", cognome="Bianchi")
+    collegamento = ParteProcessuale(id_soggetto="S1", ruolo=RuoloSoggetto.PERITO_CTU)
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda _: pratica))
+    monkeypatch.setattr("web.helpers.get_soggetti", lambda: SimpleNamespace(
+        parti_fascicolo=lambda _: [(collegamento, perito)],
+    ))
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso={"clienti.leggi", "fascicoli.leggi"}.__contains__)
+        domanda = "Chi è il CTU del fascicolo?"
+        risultato = soggetti_parti_http_payload(domanda, "F1")
+        scheda, profilo, _ = risultato["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["url"] == "/soggetti/S1"
+        assert profilo["title"] == "Altra indicazione CTU"
+        assert profilo["url"] == "/fascicoli/F1#profilo"
+        pratica.ctu = perito.nome_completo
+        risultato = soggetti_parti_http_payload(domanda, "F1")
+        assert len(risultato["lex_unified_chat"]["renderer_blocks"]) == 2
+        for nome, atteso in (("giudice", "Giudice Verdi"), ("cancelliere", "Anna Riva")):
+            risultato = soggetti_parti_http_payload(f"Chi è il {nome} del fascicolo?", "F1")
+            assert risultato["lex_unified_chat"]["renderer_blocks"][0]["title"] == atteso
+
+
+def test_lex_incarichi_ctu_legge_registro_e_date_dopo_verifica_accesso(tmp_path, monkeypatch):
+    from flask import Flask, g
+    from lex.http_incarichi_ctu import incarichi_ctu_http_payload
+    from pct.ctu import GestioneCtu
+
+    pratica = Fascicolo(
+        id="F1", titolo="Pratica Roma", tipo=TipoFascicolo.CIVILE, numero="2026/01",
+        numero_rg="10", anno_rg=2026, tribunale="Tribunale di Roma",
+    )
+    registro = GestioneCtu(str(tmp_path / "ctu.json"))
+    incarico = registro.nuovo(fascicolo_id="F1", nome_ctu="Ing. Verdi", termine_deposito="2026-12-29")
+    registro.aggiungi_ctp(incarico.id, nome="Dott. Neri", parte="Parte attrice")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda fid: pratica if fid == "F1" else None))
+    letture = []
+
+    def carica():
+        letture.append(True)
+        return registro
+
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {"get_ctu": carica}
+    with app.test_request_context():
+        domanda = "Mostrami l'incarico CTU del fascicolo"
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert not letture
+        assert "non consente" in incarichi_ctu_http_payload(domanda.replace("l'incarico", "l’incarico"), "F1")["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        risposta = incarichi_ctu_http_payload(domanda, "F1")
+        scheda, fonte = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == "Ing. Verdi"
+        assert {"label": "Consulente di parte", "value": "Dott. Neri · Parte attrice"} in scheda["fields"]
+        assert any(campo["value"] == "29/12/2026" for campo in scheda["fields"])
+        assert fonte["items"][0]["href"] == "/fascicoli/F1#ctu"
+        assert letture == [True]
+
+
+def test_lex_nuovo_incarico_ctu_precompila_date_esplicite_senza_scrivere(monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask, g
+    from lex.http_incarichi_ctu import incarichi_ctu_http_payload
+
+    pratica = Fascicolo(
+        id="F1", titolo="Pratica Roma", tipo=TipoFascicolo.CIVILE, numero="2026/01",
+        numero_rg="10", anno_rg=2026, tribunale="Tribunale di Roma",
+    )
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(tutti=lambda **_: [pratica]))
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {"get_ctu": lambda: pytest.fail("La bozza non deve aprire o scrivere nel registro CTU")}
+    domanda = "Prepara un incarico CTU per «Ing. Verdi» nel fascicolo Pratica Roma con nomina 1/12/2026 deposito 2026-12-29"
+    with app.test_request_context():
+        abilitazioni = {"fascicoli.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "non consente" in incarichi_ctu_http_payload(domanda)["answer"]
+        abilitazioni.add("fascicoli.scrivi")
+        assert "una sola data valida" in incarichi_ctu_http_payload(domanda.replace("1/12/2026", "31/11/2026"))["answer"]
+        risultato = incarichi_ctu_http_payload(domanda)
+        link = urlsplit(risultato["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"])
+        assert link.path == "/fascicoli/F1"
+        assert parse_qs(link.fragment.split("?", 1)[1]) == {
+            "fascicolo": ["F1"], "nomeCtu": ["Ing. Verdi"],
+            "dataNomina": ["2026-12-01"], "termineDeposito": ["2026-12-29"],
+        }
+
+
+def test_lex_scadenze_ctu_richiedono_un_incarico_univoco_e_usano_proposte_native(tmp_path, monkeypatch):
+    from flask import Flask, g
+    from lex.http_incarichi_ctu import incarichi_ctu_http_payload
+    from pct.ctu import GestioneCtu
+
+    pratica = Fascicolo(
+        id="F1", titolo="Pratica Roma", tipo=TipoFascicolo.CIVILE, numero="2026/01",
+        numero_rg="10", anno_rg=2026, tribunale="Tribunale di Roma",
+    )
+    registro = GestioneCtu(str(tmp_path / "ctu.json"))
+    incarico = registro.nuovo(
+        fascicolo_id="F1", nome_ctu="Ing. Verdi", termine_osservazioni="2026-12-22",
+        termine_deposito="2026-12-29",
+    )
+    registro.nuovo(fascicolo_id="F1", nome_ctu="Ing. Bianchi")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda fid: pratica if fid == "F1" else None))
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {"get_ctu": lambda: registro}
+    domanda = "Proponi le scadenze in bozza del CTU del fascicolo"
+    with app.test_request_context():
+        abilitazioni = {"fascicoli.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "non consente" in incarichi_ctu_http_payload(domanda, "F1")["answer"]
+        abilitazioni.add("fascicoli.scrivi")
+        assert "Più incarichi" in incarichi_ctu_http_payload(domanda, "F1")["answer"]
+        risposta = incarichi_ctu_http_payload(domanda.replace("CTU del", "CTU «Ing. Verdi» del"), "F1")
+        scheda = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert [campo["value"] for campo in scheda["fields"]] == ["22/12/2026", "29/12/2026"]
+        assert scheda["actions"][0]["href"] == f"/fascicoli/F1#ctu?fascicolo=F1&incarico={incarico.id}"
+        assert "non risultano date" in incarichi_ctu_http_payload(domanda.replace("CTU del", "CTU «Ing. Bianchi» del"), "F1")["answer"]
+
+
+def test_lex_propone_ctp_solo_per_incarico_univoco_e_non_duplica_proposta(tmp_path, monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask, g
+    from lex.http_incarichi_ctu import incarichi_ctu_http_payload
+    from pct.ctu import GestioneCtu
+
+    pratica = Fascicolo(id="F1", titolo="Pratica Roma", tipo=TipoFascicolo.CIVILE, numero="2026/01")
+    registro = GestioneCtu(str(tmp_path / "ctu.json"))
+    incarico = registro.nuovo(fascicolo_id="F1", nome_ctu="Ing. Verdi")
+    registro.nuovo(fascicolo_id="F1", nome_ctu="Ing. Bianchi")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda fid: pratica if fid == "F1" else None))
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {"get_ctu": lambda: registro}
+    domanda = "Aggiungi il CTP «Dott. Rossi» per la parte «Convenuta» all’incarico CTU del fascicolo"
+    with app.test_request_context():
+        abilitazioni = {"fascicoli.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "non consente" in incarichi_ctu_http_payload(domanda, "F1")["answer"]
+        abilitazioni.add("fascicoli.scrivi")
+        assert "Più incarichi" in incarichi_ctu_http_payload(domanda, "F1")["answer"]
+        precisa = domanda.replace("CTU del", "CTU «Ing. Verdi» del")
+        esito = incarichi_ctu_http_payload(precisa, "F1")
+        link = esito["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        dati = parse_qs(urlsplit(link).fragment.split("?", 1)[1])
+        assert dati["incarico"] == [incarico.id] and dati["nome"] == ["Dott. Rossi"]
+        assert not registro.get(incarico.id).consulenti_parte
+        registro.aggiungi_ctp(incarico.id, nome="Dott. Rossi", parte="Convenuta")
+        assert "già registrato" in incarichi_ctu_http_payload(precisa, "F1")["answer"]
+
+
+def test_lex_operazioni_peritali_legge_solo_incarico_selezionato(tmp_path, monkeypatch):
+    from flask import Flask, g
+    from lex.http_incarichi_ctu import incarichi_ctu_http_payload
+    from pct.ctu import GestioneCtu
+
+    pratica = Fascicolo(id="F1", titolo="Pratica Roma", tipo=TipoFascicolo.CIVILE, numero="2026/01")
+    registro = GestioneCtu(str(tmp_path / "ctu.json"))
+    incarico = registro.nuovo(fascicolo_id="F1", nome_ctu="Ing. Verdi")
+    altro = registro.nuovo(fascicolo_id="F1", nome_ctu="Ing. Bianchi")
+    registro.aggiungi_operazione(incarico.id, {
+        "data": "2026-12-03", "ora": "10:30", "tipo": "sopralluogo",
+        "descrizione": "Verifica accessi", "minuti": 95, "presenza_giudice": True,
+    })
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda fid: pratica if fid == "F1" else None))
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {"get_ctu": lambda: registro}
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso={"fascicoli.leggi"}.__contains__)
+        domanda = "Mostrami le operazioni peritali del CTU «Ing. Verdi» del fascicolo"
+        risposta = incarichi_ctu_http_payload(domanda, "F1")
+        scheda = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["fields"] == [{
+            "label": "03/12/2026 10:30 · Sopralluogo",
+            "value": "Verifica accessi · 95 min · Alla presenza del giudice",
+        }]
+        assert scheda["actions"][0]["href"] == f"/fascicoli/F1#ctu?fascicolo=F1&incarico={incarico.id}&gestione=1"
+        assert altro.nome_ctu not in str(risposta)
+        tutte = incarichi_ctu_http_payload("Mostrami le operazioni peritali del fascicolo", "F1")
+        blocchi = {scheda["title"]: scheda for scheda in tutte["lex_unified_chat"]["renderer_blocks"]}
+        assert set(blocchi) == {incarico.nome_ctu, altro.nome_ctu}
+        assert {"label": "Operazioni", "value": "Nessuna registrata"} in blocchi[altro.nome_ctu]["fields"]
+
+
+def test_lex_prepara_operazione_peritale_con_dati_espliciti(tmp_path, monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask, g
+    from lex.http_incarichi_ctu import incarichi_ctu_http_payload
+    from pct.ctu import GestioneCtu
+
+    pratica = Fascicolo(id="F1", titolo="Pratica Roma", tipo=TipoFascicolo.CIVILE, numero="2026/01")
+    registro = GestioneCtu(str(tmp_path / "ctu.json"))
+    incarico = registro.nuovo(fascicolo_id="F1", nome_ctu="Ing. Verdi")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda fid: pratica if fid == "F1" else None))
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {"get_ctu": lambda: registro}
+    domanda = (
+        "Registra un sopralluogo il 5/12/2026 alle 9:15 durata 95 minuti luogo «Via nuova» "
+        "descrizione «Verifica guidata Lex» alla presenza del giudice nell’incarico CTU «Ing. Verdi» del fascicolo"
+    )
+    with app.test_request_context():
+        abilitazioni = {"fascicoli.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "non consente" in incarichi_ctu_http_payload(domanda, "F1")["answer"]
+        abilitazioni.add("fascicoli.scrivi")
+        esito = incarichi_ctu_http_payload(domanda, "F1")
+        link = esito["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        dati = parse_qs(urlsplit(link).fragment.split("?", 1)[1])
+        assert dati == {
+            "fascicolo": ["F1"], "incarico": [incarico.id], "gestione": ["1"], "operazione": ["1"],
+            "tipo": ["sopralluogo"], "luogo": ["Via nuova"], "descrizione": ["Verifica guidata Lex"],
+            "data": ["2026-12-05"], "ora": ["09:15"], "ore": ["1"], "minuti": ["35"], "presenza_giudice": ["1"],
+        }
+        assert not registro.get(incarico.id).operazioni
+        assert "data e" in incarichi_ctu_http_payload(domanda.replace("9:15", "25:15"), "F1")["answer"]
+
+
+def test_lex_liquidazione_ctu_riporta_i_valori_registrati_per_incarico(tmp_path, monkeypatch):
+    from flask import Flask, g
+    from lex.http_incarichi_ctu import incarichi_ctu_http_payload
+    from pct.ctu import GestioneCtu
+
+    pratica = Fascicolo(
+        id="F1", titolo="Pratica Roma", tipo=TipoFascicolo.CIVILE, numero="2026/01",
+        tribunale="Tribunale di Roma",
+    )
+    registro = GestioneCtu(str(tmp_path / "ctu.json"))
+    incarico = registro.nuovo(fascicolo_id="F1", nome_ctu="Ing. Verdi")
+    registro.aggiorna(
+        incarico.id, stato="LIQUIDAZIONE", importo_liquidato="1275,50",
+        data_comunicazione_decreto="2026-12-02", data_deposito_relazione="2026-12-01",
+    )
+    registro.nuovo(fascicolo_id="F1", nome_ctu="Ing. Bianchi")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda fid: pratica if fid == "F1" else None))
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {"get_ctu": lambda: registro}
+    domanda = "Mostrami la liquidazione del CTU «Ing. Verdi» del fascicolo"
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso={"fascicoli.leggi"}.__contains__)
+        risultato = incarichi_ctu_http_payload(domanda, "F1")
+        scheda = risultato["lex_unified_chat"]["renderer_blocks"][0]
+        campi = {riga["label"]: riga["value"] for riga in scheda["fields"]}
+        assert campi["Importo liquidato (€)"] == "1275,50"
+        assert campi["Comunicazione del decreto"] == "02/12/2026"
+        assert campi["Stato dell’incarico"] == "Liquidazione"
+        assert scheda["actions"][0]["href"] == f"/fascicoli/F1#ctu?fascicolo=F1&incarico={incarico.id}&gestione=1"
+        assert "Ing. Bianchi" not in str(risultato)
+        non_liquidato = incarichi_ctu_http_payload(domanda.replace("Verdi", "Bianchi"), "F1")
+        assert "Non registrato" in str(non_liquidato)
+
+
+def test_lex_modifica_liquidazione_ctu_prepara_importo_e_data_senza_scrivere(tmp_path, monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask, g
+    from lex.http_incarichi_ctu import incarichi_ctu_http_payload
+    from pct.ctu import GestioneCtu
+
+    pratica = Fascicolo(id="F1", titolo="Pratica Roma", tipo=TipoFascicolo.CIVILE, numero="2026/01")
+    registro = GestioneCtu(str(tmp_path / "ctu.json"))
+    incarico = registro.nuovo(fascicolo_id="F1", nome_ctu="Ing. Verdi", importo_liquidato="1275,50")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(tutti=lambda **_: [pratica]))
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {"get_ctu": lambda: registro}
+    domanda = (
+        "Aggiorna l’importo liquidato del CTU «Ing. Verdi» del fascicolo Pratica Roma "
+        "a 1.375,6 euro decreto comunicato il 3/12/2026"
+    )
+    with app.test_request_context():
+        abilitazioni = {"fascicoli.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "non consente" in incarichi_ctu_http_payload(domanda)["answer"]
+        abilitazioni.add("fascicoli.scrivi")
+        esito = incarichi_ctu_http_payload(domanda)
+        link = esito["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        assert parse_qs(urlsplit(link).fragment.split("?", 1)[1]) == {
+            "fascicolo": ["F1"], "incarico": [incarico.id], "gestione": ["1"],
+            "importoLiquidato": ["1375,60"], "dataComunicazioneDecreto": ["2026-12-03"],
+        }
+        assert registro.get(incarico.id).importo_liquidato == "1275,50"
+        assert "data valida" in incarichi_ctu_http_payload(domanda.replace("3/12/2026", "31/11/2026"))["answer"]
+
+
+def test_lex_istanza_ctu_apre_compenso_solo_per_incarico_ausiliario(tmp_path, monkeypatch):
+    from flask import Flask, g
+    from lex.http_incarichi_ctu import incarichi_ctu_http_payload
+    from pct.ctu import GestioneCtu
+
+    pratica = Fascicolo(id="F1", titolo="Pratica Roma", tipo=TipoFascicolo.CIVILE, numero="2026/01")
+    registro = GestioneCtu(str(tmp_path / "ctu.json"))
+    incarico = registro.nuovo(fascicolo_id="F1", nome_ctu="Ing. Verdi", ruolo_studio="AUSILIARIO")
+    registro.salva_compenso(incarico.id, {"modalita": "vacazioni", "vacazioni": "4"})
+    registro.nuovo(fascicolo_id="F1", nome_ctu="Ing. Bianchi", ruolo_studio="PARTE")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda fid: pratica if fid == "F1" else None))
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {"get_ctu": lambda: registro}
+    domanda = "Prepara la bozza dell’istanza di liquidazione del CTU «Ing. Verdi» del fascicolo"
+    with app.test_request_context():
+        abilitazioni = {"fascicoli.leggi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        assert "non consente" in incarichi_ctu_http_payload(domanda, "F1")["answer"]
+        abilitazioni.add("fascicoli.scrivi")
+        risposta = incarichi_ctu_http_payload(domanda, "F1")
+        scheda = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Criterio di compenso salvato", "value": "Vacazioni"} in scheda["fields"]
+        assert scheda["actions"][0]["href"] == f"/fascicoli/F1#ctu?fascicolo=F1&incarico={incarico.id}&gestione=1&compenso=1"
+        assert not pratica.documenti
+        assert "lo studio assiste il CTU" in incarichi_ctu_http_payload(domanda.replace("Verdi", "Bianchi"), "F1")["answer"]
+
+
+def test_elenco_clienti_lex_filtra_tipo_e_condivisione_prima_della_paginazione(monkeypatch):
+    from flask import Flask, g
+    from lex.http_anagrafica_cliente import elenco_clienti_http_payload
+    from pct.clienti import Cliente, TipoCliente
+
+    visibili = [
+        Cliente(id=f"PG{i}", tipo=TipoCliente.PERSONA_GIURIDICA, ragione_sociale=f"Studio {i:02d}")
+        for i in range(9)
+    ]
+    for i, cliente in enumerate(visibili):
+        cliente.modificato_il = f"2026-12-{i + 1:02d}"
+        cliente.avvocato_referente = "Avv. Elena Ferri"
+    fisica = Cliente(id="PF1", tipo=TipoCliente.PERSONA_FISICA, nome="Anagrafica", cognome="Fisica")
+    privata = Cliente(id="PG90", tipo=TipoCliente.PERSONA_GIURIDICA, ragione_sociale="Studio Riservato")
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: SimpleNamespace(tutti=lambda: [*visibili, fisica, privata]))
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(tutti=lambda **_: []))
+    monkeypatch.setattr(
+        "web.services.clienti_visibilita.clienti_condivisi_con_utente",
+        lambda: {cliente.id for cliente in [*visibili, fisica]},
+    )
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        payload = elenco_clienti_http_payload("Mostra i clienti attivi persone giuridiche cerca Studio ordina per aggiornamento")
+        assert "Clienti visibili trovati 9. Pagina 1 di 2" in payload["answer"]
+        azioni = payload["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        seconda = elenco_clienti_http_payload(azioni[-1]["prompt"])
+        assert [blocco["title"] for blocco in seconda["lex_unified_chat"]["renderer_blocks"][:-1]] == ["Studio 00"]
+        assert "Riservato" not in str(payload)
+        assert "ordina per aggiornamento" in azioni[-1]["prompt"]
+
+        from urllib.parse import parse_qs, urlsplit
+
+        filtri = elenco_clienti_http_payload(
+            "Mostra i clienti attivi persone giuridiche cerca Studio ordina per aggiornamento"
+            "; referente “Elena Ferri”; solo da verificare; solo senza recapiti"
+        )
+        azioni_filtri = filtri["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        assert parse_qs(urlsplit(azioni_filtri[0]["href"]).query) == {
+            "q": ["Studio"], "stato": ["ATTIVO"], "tipo": ["pg"], "ordine": ["recenti"],
+            "referente": ["Elena Ferri"], "verifica": ["1"], "senza_recapiti": ["1"],
+        }
+        assert "Pagina 2 di 2" in elenco_clienti_http_payload(azioni_filtri[-1]["prompt"])["answer"]
+
+        assert "non consente" in elenco_clienti_http_payload("Mostra i clienti ordina per procedimenti")["answer"]
+
+        controllo = elenco_clienti_http_payload("Controlla le anagrafiche dei clienti ID PG1, PG90, PF1")
+        schede = controllo["lex_unified_chat"]["renderer_blocks"][:-1]
+        assert [scheda["title"] for scheda in schede] == ["Fisica Anagrafica", "Studio 01"]
+        assert all(any(campo["label"] == "Controllo anagrafica" and "recapiti assenti" in campo["value"]
+                       for campo in scheda["fields"]) for scheda in schede)
+
+
+
+def test_lex_confronta_file_dello_storico_e_verifica_impronte(tmp_path, monkeypatch):
+    from hashlib import sha256
+
+    from flask import Flask, g
+    from lex.http_versioni_documento import versioni_documento_http_payload
+    from pct.fascicoli import Documento, DocumentoVersione, TipoDocumento
+
+    prima, attuale = b"prima versione", b"seconda versione"
+    (tmp_path / "precedente.txt").write_bytes(prima)
+    (tmp_path / "attuale.txt").write_bytes(attuale)
+    documento = Documento(
+        id="D1", nome="Attuale.txt", tipo=TipoDocumento.ALTRO, percorso="attuale.txt",
+        hash_sha256=sha256(attuale).hexdigest(),
+        versioni=[DocumentoVersione(
+            sha256(prima).hexdigest(), "precedente.txt", len(prima), "2026-12-03", "Operatore",
+        )],
+    )
+    fascicolo = Fascicolo(id="F1", numero="2026/1", titolo="Collaudo versioni", tipo=TipoFascicolo.CIVILE)
+    fascicolo.documenti.append(documento)
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(
+        documents_dir=tmp_path, get=lambda _: fascicolo, tutti=lambda **_: [fascicolo],
+    ))
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        storico = versioni_documento_http_payload("Mostra le versioni del documento ID D1 nel fascicolo ID F1")
+        scheda = storico["lex_unified_chat"]["renderer_blocks"][-1]
+        azione = next(voce["prompt"] for voce in scheda["actions"] if "byte per byte" in voce["label"])
+        confronto = versioni_documento_http_payload(azione)
+        assert "contenuti binari diversi" in confronto["answer"]
+        assert sha256(prima).hexdigest() in str(confronto)
+        assert sha256(attuale).hexdigest() in str(confronto)
+        (tmp_path / "precedente.txt").write_bytes(b"contenuto cambiato")
+        assert "non coincide con l’impronta" in versioni_documento_http_payload(azione)["answer"]

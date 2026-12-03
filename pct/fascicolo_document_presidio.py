@@ -297,7 +297,20 @@ def normalise_practice_duplicate_key(fascicolo: Any) -> str:
     client_key = _client_duplicate_key(client)
     if not client_key:
         return ""
-    return f"{client_key}|rg:{rg[0]}/{rg[1]}"
+    from pct.pec_case_identity import chiave_ufficio_giudiziario
+
+    ufficio = " ".join(chiave_ufficio_giudiziario(_value(fascicolo, "tribunale", "ufficio", "court")))
+    ufficio = ufficio or _text(_value(fascicolo, "codice_ufficio_portale"))
+    from pct.polisWeb import chiave_registro_polisweb
+
+    registro = chiave_registro_polisweb(_value(fascicolo, "registro_portale") or _value(fascicolo, "tipo_registro"))
+    subprocedimento = _text(_value(fascicolo, "sub_procedimento")).strip().casefold()
+    chiave = f"{client_key}|rg:{rg[0]}/{rg[1]}|ufficio:{ufficio}"
+    if registro:
+        chiave += f"|registro:{registro}"
+    if subprocedimento:
+        chiave += f"|subprocedimento:{subprocedimento}"
+    return chiave
 
 
 def duplicate_practice_groups(fascicoli: Iterable[Any]) -> list[dict[str, Any]]:

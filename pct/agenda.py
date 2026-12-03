@@ -338,9 +338,9 @@ class Agenda:
         del self._appuntamenti[id_app]
         self._salva()
 
-    def cambia_stato(self, id_app: str, stato: StatoAppuntamento) -> Appuntamento:
+    def cambia_stato(self, id_app: str, stato: StatoAppuntamento, *, expected_version: str | None = None) -> Appuntamento:
         """Aggiorna lo stato di un appuntamento."""
-        return self.modifica(id_app, stato=stato)
+        return self.modifica(id_app, expected_version=expected_version, stato=stato)
 
     # ------------------------------------------------------------------ Query
 

@@ -59,6 +59,13 @@ def _norm_nome(value: Any) -> str:
     return _norm(value).casefold()
 
 
+def revisione_conflitto(lead, clearance: dict) -> str:
+    from hashlib import sha256
+
+    dati = [lead.conflitto_verificato, lead.conflitto_esito, clearance]
+    return sha256(json.dumps(dati, sort_keys=True).encode("utf-8")).hexdigest()
+
+
 def _now() -> str:
     """Timestamp esplicito UTC per il dato; la UI lo rende Europe/Rome."""
 

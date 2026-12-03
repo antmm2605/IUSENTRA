@@ -144,7 +144,7 @@ class WorkflowAgentExecutor:
             if not step.mutates_state or step.id not in approved_ids:
                 continue
             proposal = proposal_by_step.get(step.id)
-            if proposal is None or proposal.status == "rejected":
+            if proposal is None or proposal.status != "pending":
                 raise WorkflowAgentPolicyError("proposal_not_available", "Proposta non disponibile per l'approvazione.")
             changes = approval.modifications.get(step.id) or approval.modifications.get(proposal.id) or {}
             if changes:

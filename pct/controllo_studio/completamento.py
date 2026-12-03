@@ -9,6 +9,7 @@ from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
 from pct import cache
+from pct.scadenze_stato import scaduta_da_chiudere
 from pct.scadenziario import StatoTermine
 
 
@@ -41,7 +42,7 @@ def completa_scadute(database, mirror_path, ids: list[str], *, oggi: date | None
             payload = json.loads(colonne.get("dati_json") or "{}")
             if not isinstance(payload, dict):
                 raise ValueError("Archivio scadenze da verificare: nessuna modifica eseguita.")
-            payload.update({k: colonne[k] for k in ("id", "stato", "data_scadenza", "note", "completata_il")})
+            payload.update({k: colonne[k] for k in ("id", "tipo", "stato", "data_scadenza", "note", "completata_il")})
             dati[str(colonne["id"])] = payload
         # Prima si controllano TUTTI gli ID; nessuna scrittura parziale.
         for sid in ids:
@@ -54,7 +55,7 @@ def completa_scadute(database, mirror_path, ids: list[str], *, oggi: date | None
                 scaduta = date.fromisoformat(str(riga["data_scadenza"])[:10]) < giorno
             except ValueError:
                 scaduta = False
-            if riga["stato"] not in {StatoTermine.APERTO.value, StatoTermine.SCADUTO.value} or not scaduta:
+            if not scaduta or not scaduta_da_chiudere(riga, giorno):
                 raise ValueError("Alcune scadenze non sono più aperte e scadute. Aggiorna il quadro e riprova.")
             modificati.append(sid)
         for sid in modificati:

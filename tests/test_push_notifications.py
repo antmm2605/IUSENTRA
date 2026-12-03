@@ -1394,3 +1394,100 @@ def test_script_configure_web_push_non_stampa_private_key_di_default():
     assert not re.search(r"echo .*IUSENTRA_VAPID_PRIVATE_KEY", script)
     assert "private key: present" in verify
     assert "IUSENTRA_VAPID_PRIVATE_KEY={private_key}" not in verify
+
+
+def test_lex_centro_notifiche_filtra_e_registra_lettura_solo_del_profilo(tmp_path):
+    from web.services.notifications_runtime import build_notification_service
+
+    app = create_app(_cfg_web(tmp_path))
+    _create_user(app, "operatore", "Operatore123!", ruolo=RuoloUtente.AMMINISTRATORE)
+    user_id = _stored_user_id(app)
+    with app.app_context():
+        repository = build_notification_service().repository
+        propria, _ = repository.upsert_notification(_notification(
+            tenant_id="default", user_id=user_id, title="Verifica Lex agenda",
+        ))
+        seconda, _ = repository.upsert_notification(_notification(
+            tenant_id="default", user_id=user_id, title="Verifica Lex seconda", dedupe_key="seconda-lex",
+        ))
+        altra, _ = repository.upsert_notification(_notification(
+            tenant_id="default", user_id="altro-operatore", title="Avviso riservato ad altri",
+        ))
+
+        for i in range(32):
+            repository.upsert_notification(_notification(
+                tenant_id="default", user_id=user_id, title=f"Avviso storico {i:02}", dedupe_key=f"storico-{i}",
+            ))
+
+    with app.test_client() as client:
+        _login(client)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        avvisi = lex('Mostra i miei avvisi operativi non lette con filtro "storico"')
+        assert "Avvisi operativi trovati: 32." in avvisi["answer"]
+        blocchi = avvisi["lex_unified_chat"]["renderer_blocks"]
+        assert len(blocchi[:-1]) == 30
+        pagina = next(voce["prompt"] for voce in blocchi[-1]["items"] if voce["label"] == "Pagina successiva")
+        assert pagina == 'Mostra i miei avvisi operativi non lette pagina 2 con filtro "storico"'
+        ultima = lex(pagina)["lex_unified_chat"]["renderer_blocks"]
+        assert len(ultima[:-1]) == 2 and "Avviso riservato ad altri" not in repr(ultima)
+        riepilogo = client.get("/api/v1/ui/impostazioni?tab=notifiche").get_json()["notifiche"]
+        assert riepilogo["avvisi_operativi_totale"] == 34
+        assert riepilogo["avvisi_operativi_non_letti"] == 34
+
+        trovate = lex('Mostra il centro notifiche non lette con filtro "agenda"')
+        blocchi = trovate["lex_unified_chat"]["renderer_blocks"]
+        assert blocchi[0]["title"] == "Verifica Lex agenda"
+        assert "Avviso riservato ad altri" not in repr(blocchi)
+        assert "non salvata" in lex(f"Segna come letta la notifica ID {altra.id}")["answer"].lower()
+        assert "segnata come letta" in lex(blocchi[0]["actions"][-1]["prompt"])["answer"]
+        nativo = client.get("/api/notifications?state=read").get_json()
+        assert any(voce["id"] == propria.id for voce in nativo["items"])
+        assert "sono state segnate come lette" in lex("Segna come lette tutte le mie notifiche")["answer"]
+        assert client.get("/api/notifications?state=unread").get_json()["filteredCount"] == 0
+        assert any(voce["id"] == seconda.id for voce in client.get("/api/notifications", query_string={"state": "read", "q": "Verifica Lex seconda"}).get_json()["items"])
+        assert not repository.notification_page("default", "altro-operatore", page=1, state="read", query="")["filteredCount"]
+        push = lex("Mostra le preferenze push")["lex_unified_chat"]["renderer_blocks"][0]
+        assert any(campo["label"] == "Canale configurato" for campo in push["fields"])
+
+
+def test_lex_mostra_solo_dispositivi_push_attivi_del_profilo(tmp_path):
+    from pct.notifications.models import PushSubscriptionRecord
+    from web.services.notifications_runtime import build_notification_service
+
+    app = create_app(_cfg_web(tmp_path))
+    _create_user(app, "operatore", "Operatore123!", ruolo=RuoloUtente.AMMINISTRATORE)
+    user_id = _stored_user_id(app)
+    with app.app_context():
+        repository = build_notification_service().repository
+        for i, (studio, utente, nome) in enumerate((
+            ("default", user_id, "Portatile di collaudo"),
+            ("default", user_id, "Dispositivo revocato"),
+            ("default", "altro-operatore", "Dispositivo altro utente"),
+            ("altro-studio", user_id, "Dispositivo altro studio"),
+        )):
+            dispositivo, _ = repository.upsert_subscription(PushSubscriptionRecord(
+                tenant_id=studio, user_id=utente, device_label=nome,
+                endpoint=f"https://example.test/endpoint-riservato/{i}", p256dh="chiave-riservata",
+                auth="token-riservato", last_seen_at="2026-12-01T10:00:00+00:00",
+            ))
+            if i == 0:
+                ultima_attivita = datetime.fromisoformat(dispositivo.last_seen_at).strftime("%d/%m/%Y %H:%M")
+            if i == 1:
+                repository.revoke_subscription(studio, utente, subscription_id=dispositivo.id)
+
+    with app.test_client() as client:
+        _login(client)
+        esito = client.post("/api/assistente/context", json={"question": "Mostra i miei dispositivi push attivi"}).get_json()
+
+    assert esito["answer"] == "Dispositivi push attivi del profilo: 1."
+    scheda, _ = esito["lex_unified_chat"]["renderer_blocks"]
+    assert scheda["title"] == "Portatile di collaudo"
+    assert {"label": "Ultima attività registrata", "value": ultima_attivita} in scheda["fields"]
+    for dato in ("Dispositivo revocato", "Dispositivo altro utente", "Dispositivo altro studio",
+                 "endpoint-riservato", "chiave-riservata", "token-riservato"):
+        assert dato not in repr(esito)

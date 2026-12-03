@@ -124,3 +124,41 @@ def test_changed_invalid_retry_cannot_discard_an_already_committed_command(recei
         assert response.status_code == 409
         assert response.json['code'] == 'command_conflict'
     assert len(cash.load()) == 1
+
+
+def test_lex_storna_incasso_collegato_dalla_prima_nota(invoice_receipts, tmp_path, monkeypatch):
+    from lex.http_prima_nota import prima_nota_http_payload
+    from lex.http_registra_incasso import registra_incasso_http_payload
+    from web import helpers
+    from web.services import (
+        clienti_visibilita, invoice_receipts_runtime, react_prima_nota_bridge, registro_letture_runtime,
+    )
+
+    repo, cash, manager, invoice_id = invoice_receipts
+    registrato = repo.register(
+        invoice_id=invoice_id, amount_cents=40000, paid_on="2026-10-19", method="banca",
+        note="Incasso controllato", command_key=str(uuid4()),
+        expected_revision=parcella_revision(manager.get(invoice_id)),
+    )
+    mid = registrato["movement_id"]
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {"get_prima_nota": lambda: None}
+    monkeypatch.setattr(helpers, "get_fatturazione", lambda: manager)
+    monkeypatch.setattr(clienti_visibilita, "cliente_visibile", lambda _: True)
+    monkeypatch.setattr(invoice_receipts_runtime, "current_invoice_receipts", lambda **_: repo)
+    monkeypatch.setattr(registro_letture_runtime, "percorso_registro", lambda: tmp_path / "letture.json")
+    monkeypatch.setattr(react_prima_nota_bridge, "build_react_prima_nota_payload", lambda **_: {
+        "summary": {}, "movimenti": [{"id": mid, "stornabile": True, "stornoDi": "", "note": "",
+                                     "incassoCollegato": True, "parcellaId": invoice_id}],
+    })
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
+        proposta = prima_nota_http_payload(
+            f'Storna il movimento di Prima nota id {mid} in data 2026-10-20 motivo "Rettifica di prova"'
+        )
+        azioni = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        conferma = next(azione["prompt"] for azione in azioni if azione.get("requires_confirmation"))
+        assert repo.summary(invoice_id)["paid_cents"] == 40000
+        assert "Storno registrato" in registra_incasso_http_payload(conferma)["answer"]
+    assert repo.summary(invoice_id)["paid_cents"] == 0
+    assert len(cash.load()) == 2

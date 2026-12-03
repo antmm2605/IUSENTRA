@@ -61,6 +61,7 @@ import {
   type FatturazioneNumberingResult,
   type FatturazioneVoiceDefault,
   type FatturazioneWorkflowResult,
+  voceBozzaLex,
 } from '../fatturazioneData'
 import { getSettings, saveSettingsSection } from '../features/impostazioni/api'
 import { Badge } from '../ui/Badge'
@@ -580,6 +581,12 @@ function InvoiceRow({
           <Search size={15} />
           Apri dettaglio
         </Button>
+        <ButtonLink href="#lex" tone="neutral" data-lex-open data-lex-context="fatturazione"
+          data-lex-case-id={record.caseId || undefined}
+          data-lex-prefill={`Mostra la ${record.isProforma ? 'proforma' : 'fattura'} ID ${record.id}`}>
+          <Sparkles size={15} />
+          Leggi in Lex
+        </ButtonLink>
         {data.permissions.canUpdateStatus ? (
           <div className="iu-fatt-status-action">
             <select value={nextStatus} onChange={(event) => setNextStatus(event.currentTarget.value)} aria-label="Nuovo stato documento">
@@ -633,6 +640,7 @@ function NumberingPanel({
 }) {
   const [anno, setAnno] = useState(String(data.numbering.anno || new Date().getFullYear()))
   const [ultimoNumero, setUltimoNumero] = useState(String(data.numbering.ultimoNumeroConfigurato || ''))
+  const [propostaLex, setPropostaLex] = useState<{ anno: number; revisione: string }>()
   const [saving, setSaving] = useState(false)
   useBusyActivity(saving, 'Salvataggio in corso…')
   const [result, setResult] = useState<FatturazioneNumberingResult | null>(null)
@@ -642,13 +650,47 @@ function NumberingPanel({
     setUltimoNumero(String(data.numbering.ultimoNumeroConfigurato || ''))
   }, [data.numbering.anno, data.numbering.ultimoNumeroConfigurato])
 
+  useEffect(() => {
+    const applica = () => {
+      const prefix = '#numerazione-lex?'
+      const hash = window.location.hash
+      if (hash === '#fatturazione-numerazione') {
+        document.getElementById('fatturazione-numerazione')?.scrollIntoView()
+        return
+      }
+      if (!hash.startsWith(prefix)) return
+      const params = new URLSearchParams(hash.slice(prefix.length))
+      const anno = Number(params.get('anno'))
+      const ultimo = params.get('ultimo') || ''
+      const revisione = params.get('revisione') || ''
+      if (anno !== data.numbering.anno || !/^\d{1,9}$/.test(ultimo) || !/^[a-f0-9]{64}$/.test(revisione)) return
+      setPropostaLex({ anno, revisione })
+      if (revisione === data.numbering.revision) {
+        setAnno(String(anno))
+        setUltimoNumero(ultimo)
+      }
+      window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search + '#fatturazione-numerazione')
+      document.getElementById('fatturazione-numerazione')?.scrollIntoView()
+    }
+    applica()
+    window.addEventListener('hashchange', applica)
+    return () => window.removeEventListener('hashchange', applica)
+  }, [data.numbering.anno, data.numbering.revision])
+
+  const propostaScaduta = Boolean(propostaLex && (
+    propostaLex.revisione !== data.numbering.revision || propostaLex.anno !== Number(anno)
+  ))
+
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    if (propostaScaduta || saving) return
     setSaving(true)
     const response = await saveFatturazioneNumbering({
       anno: Number(anno),
       ultimoNumeroUsato: Number(ultimoNumero || 0),
+      expected_revision: propostaLex?.revisione,
     })
+    if (response.ok) setPropostaLex(undefined)
     setResult(response)
     onSaved(response)
     setSaving(false)
@@ -657,6 +699,9 @@ function NumberingPanel({
   const errors = result?.errors || {}
   return (
     <Panel title="Numerazione fatture" subtitle={`Prossimo numero ${data.numbering.prossimoNumero || data.nextNumber || 'n.d.'}`}>
+      {propostaLex ? <p role="status">{propostaScaduta
+        ? 'La proposta di numerazione Lex è scaduta. Verifica una nuova richiesta.'
+        : 'Verifica l’ultimo numero proposto da Lex prima del salvataggio.'}</p> : null}
       <form className="iu-fatt-numbering" onSubmit={submit}>
         <label className="iu-fatt-field">
           <span>Anno</span>
@@ -681,7 +726,7 @@ function NumberingPanel({
           <span>Esistente {data.numbering.ultimoNumeroEsistente}</span>
           <strong>{data.numbering.prossimoNumero || data.nextNumber || 'n.d.'}</strong>
         </div>
-        <Button type="submit" tone="primary" disabled={!data.permissions.canConfigureNumbering || saving}>
+        <Button type="submit" tone="primary" disabled={!data.permissions.canConfigureNumbering || saving || propostaScaduta}>
           <Save size={15} />
           {saving ? 'Salvataggio' : 'Salva numerazione'}
         </Button>
@@ -1776,6 +1821,8 @@ function ArchiveDetailPanel({
   const [pecSecret, setPecSecret] = useState('')
   const [sdiDraft, setSdiDraft] = useState<FatturazioneDraft | null>(null)
   const [sdiLocalPec, setSdiLocalPec] = useState<FatturazioneWorkflowResult['localPec']>(undefined)
+  const [revisioneBozzaLex, setRevisioneBozzaLex] = useState('')
+  const [outcomeDraftRevision, setOutcomeDraftRevision] = useState('')
   const [outcomeState, setOutcomeState] = useState('CONSEGNATA')
   const [outcomeId, setOutcomeId] = useState('')
   const [outcomeReceipt, setOutcomeReceipt] = useState('')
@@ -1802,6 +1849,12 @@ function ArchiveDetailPanel({
     setDetailFiscal(detail?.fiscal || defaultDetailFiscal)
     setPaymentMethod(detail?.payment.metodo_pagamento || 'Non indicato')
     setNotice(null)
+    setOutcomeState('CONSEGNATA')
+    setOutcomeId(detail?.sdiIdentifier || '')
+    setOutcomeReceipt('')
+    setOutcomeNote('')
+    setOutcomeDraftRevision('')
+    setRevisioneBozzaLex('')
     setSdiDraft(null)
     setSdiLocalPec(undefined)
     setCommercialistaDraft(null)
@@ -1818,6 +1871,31 @@ function ArchiveDetailPanel({
       pec_commercialista: detail?.workflow.commercialistaPec || '',
     })
   }, [detail?.id, initialTab])
+  useEffect(() => {
+    const applicaEsitoProposto = () => {
+        const prefisso = '#esito-sdi?'
+        if (detail && !detail.isProforma && window.location.hash.startsWith(prefisso)) {
+          const params = new URLSearchParams(window.location.hash.slice(prefisso.length))
+          const revisione = params.get('revisione') || ''
+          const stato = params.get('esito') || ''
+          if (params.get('id') === detail.id && /^[a-f0-9]{64}$/.test(revisione)
+            && ['CONSEGNATA', 'MANCATA_CONSEGNA', 'SCARTATA', 'DECORRENZA_TERMINI', 'INVIATA'].includes(stato)) {
+            setActiveTab('xml')
+            setOutcomeDraftRevision(revisione)
+            if (revisione === detail.revision) {
+              setOutcomeState(stato)
+              setOutcomeId((params.get('identificativo') || '').slice(0, 120))
+              setOutcomeReceipt((params.get('protocollo') || '').slice(0, 240))
+            }
+            window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search)
+          }
+        }
+    }
+    applicaEsitoProposto()
+    window.addEventListener('hashchange', applicaEsitoProposto)
+    return () => window.removeEventListener('hashchange', applicaEsitoProposto)
+  }, [detail])
+
 
   function draftValues() {
     return {
@@ -1856,6 +1934,56 @@ function ArchiveDetailPanel({
     setConcurrentFields(current => [...new Set([...(previous ? current : []), ...merged.conflicts])].filter(key => merged.values[key] !== incoming[key]))
   }, [detail])
 
+  useEffect(() => {
+    const applicaBozzaLex = () => {
+      const prefix = '#modifica-bozza?'
+      if (!detail || detail.state !== 'BOZZA' || detail.sdiSentAt || !window.location.hash.startsWith(prefix)) return
+      const params = new URLSearchParams(window.location.hash.slice(prefix.length))
+      const revisione = params.get('revisione') || ''
+      const scadenza = params.get('scadenza')
+      const nota = params.get('nota')
+      const azione = params.get('azione')
+      const posizione = Number(params.get('posizione')) - 1
+      if (params.get('id') !== detail.id || !/^[a-f0-9]{64}$/.test(revisione)) return
+      if (nota === null && scadenza === null && azione === null) return
+      if (scadenza !== null && (!/^\d{4}-\d{2}-\d{2}$/.test(scadenza) || scadenza < detail.dataEmissione)) return
+      if (revisione !== detail.revision) {
+        setRevisioneBozzaLex(revisione)
+        setActiveTab('dettaglio')
+        window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search)
+        return
+      }
+      const canoniche = detail.voci.length ? editableVoices(detail) : []
+      let riga: EditableVoice | null = null
+      if (azione) {
+        if (!['aggiungi', 'sostituisci', 'rimuovi'].includes(azione)) return
+        if (azione !== 'aggiungi' && (!Number.isInteger(posizione) || posizione < 0 || posizione >= canoniche.length)) return
+        if (azione === 'rimuovi' && canoniche.length <= 1) return
+        if (azione !== 'rimuovi') {
+          try {
+            const voce = voceBozzaLex(JSON.parse(params.get('voce') || ''), true)
+            if (!voce) return
+            riga = { ...voce, rowId: 'lex-' + crypto.randomUUID(), prezzo_unitario: currencyInputValue(voce.prezzo_unitario) }
+          } catch { return }
+        }
+      }
+      setRevisioneBozzaLex(revisione)
+      setActiveTab('dettaglio')
+      if (nota !== null) setNote(nota.slice(0, 2000))
+      if (scadenza !== null) setDueAt(scadenza)
+      if (azione === 'aggiungi' && riga) setVoices([...canoniche, riga])
+      if (azione === 'sostituisci' && riga) {
+        canoniche[posizione] = riga
+        setVoices(canoniche)
+      }
+      if (azione === 'rimuovi') setVoices(canoniche.filter((_, indice) => indice !== posizione))
+      window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search)
+    }
+    applicaBozzaLex()
+    window.addEventListener('hashchange', applicaBozzaLex)
+    return () => window.removeEventListener('hashchange', applicaBozzaLex)
+  }, [detail])
+
   if (loading) {
     return (
       <div className="iu-fatt-overlay" role="dialog" aria-modal="true" aria-label="Dettaglio fatturazione">
@@ -1868,6 +1996,7 @@ function ArchiveDetailPanel({
   }
   if (!detail) return null
   const currentDetail = detail
+  const bozzaLexScaduta = Boolean(revisioneBozzaLex && revisioneBozzaLex !== currentDetail.revision)
 
   async function afterMutation(result: { ok: boolean; message: string; errors?: Record<string, string> }) {
     const specificError = result.ok ? '' : Object.values(result.errors || {}).find((message) => message.trim()) || ''
@@ -1884,10 +2013,10 @@ function ArchiveDetailPanel({
   }
 
   async function saveDetail(generateProforma = false) {
-    if (concurrentFields.length) return
+    if (concurrentFields.length || bozzaLexScaduta) return
     setBusy('detail')
     const payload: FatturazioneDetailUpdatePayload = {
-      expected_revision: currentDetail.revision,
+      expected_revision: revisioneBozzaLex || currentDetail.revision,
       note,
       data_emissione: issuedAt,
       data_scadenza: dueAt,
@@ -1901,6 +2030,7 @@ function ArchiveDetailPanel({
       })),
     }
     const result = await updateFatturazioneDetail(currentDetail.id, payload)
+    if (result.ok) setRevisioneBozzaLex('')
     await afterMutation(result)
     if (result.ok && generateProforma) {
       setPdfRevision(Date.now())
@@ -2002,13 +2132,16 @@ function ArchiveDetailPanel({
   }
 
   async function saveOutcome() {
+    if (outcomeDraftRevision && outcomeDraftRevision !== currentDetail.revision) return
     setBusy('outcome')
     const result = await recordFatturazioneSdiOutcome(currentDetail.id, {
+      expected_revision: outcomeDraftRevision || currentDetail.revision,
       sdi_stato: outcomeState,
       sdi_identificativo: outcomeId,
       sdi_ricevuta: outcomeReceipt,
       sdi_note: outcomeNote,
     })
+    if (result.ok) setOutcomeDraftRevision('')
     await afterMutation(result)
     setBusy('')
   }
@@ -2277,6 +2410,13 @@ function ArchiveDetailPanel({
           {concurrentFields.length ? <section className="iu-fatt-state iu-fatt-state--warning" role="alert"><div><strong>Modifica concorrente</strong><span>Un’altra finestra o un altro utente ha aggiornato dati che stai modificando. La tua bozza è conservata; il salvataggio è sospeso per evitare sovrascritture.</span></div><Button type="button" tone="neutral" onClick={() => { if (persistedDraft.current) applyDraftValues(persistedDraft.current.values); setConcurrentFields([]); setNotice(null) }}>Usa dati aggiornati</Button></section> : null}
           {activeTab === 'dettaglio' ? (
             <section className="iu-fatt-detail-editor">
+              {revisioneBozzaLex ? <p role="status">{bozzaLexScaduta
+                ? 'La proposta di modifica di Lex è scaduta. Verifica una nuova richiesta.'
+                : 'Verifica le modifiche proposte da Lex prima di salvare.'}</p> : null}
+              {bozzaLexScaduta ? <Button type="button" tone="neutral" onClick={() => {
+                if (persistedDraft.current) applyDraftValues(persistedDraft.current.values)
+                setRevisioneBozzaLex('')
+              }}>Usa i dati correnti</Button> : null}
               <div className="iu-fatt-detail-summary">
                 <span>Stato: {detail.stateLabel}</span>
                 <span>Importo: {detail.amountDisplay || 'non indicato'}</span>
@@ -2365,8 +2505,8 @@ function ArchiveDetailPanel({
                 ) : null}
               </section>
               <div className="iu-fatt-edit-lines">
-                {voices.map((voice) => (
-                  <div className="iu-fatt-edit-line" key={voice.rowId}>
+                {voices.map((voice, index) => (
+                  <div className="iu-fatt-edit-line" key={voice.rowId} role="group" aria-label={'Voce ' + (index + 1)}>
                     <label>
                       <span>Descrizione</span>
                       <input value={voice.descrizione} disabled={!editable} onChange={(event) => updateVoice(voice.rowId, { descrizione: event.currentTarget.value })} />
@@ -2405,11 +2545,11 @@ function ArchiveDetailPanel({
               {editable ? (
                 <div className="iu-fatt-action-row">
                   <Button type="button" tone="neutral" onClick={addVoice}><Plus size={15} /> Aggiungi voce</Button>
-                  <Button type="button" tone="neutral" disabled={busy === 'detail' || concurrentFields.length > 0} onClick={() => void saveDetail(false)}>
+                  <Button type="button" tone="neutral" disabled={busy === 'detail' || concurrentFields.length > 0 || bozzaLexScaduta} onClick={() => void saveDetail(false)}>
                     <Save size={15} /> {busy === 'detail' ? 'Salvataggio' : `Salva ${detail.documentKindLabel.toLowerCase()}`}
                   </Button>
                   {detail.isProforma ? (
-                    <Button type="button" tone="primary" disabled={busy === 'detail' || concurrentFields.length > 0} onClick={() => void saveDetail(true)}>
+                    <Button type="button" tone="primary" disabled={busy === 'detail' || concurrentFields.length > 0 || bozzaLexScaduta} onClick={() => void saveDetail(true)}>
                       <FileText size={15} /> {busy === 'detail' ? 'Generazione' : 'Genera proforma'}
                     </Button>
                   ) : null}
@@ -2540,6 +2680,9 @@ function ArchiveDetailPanel({
               ) : null}
               <div className="iu-fatt-outcome">
                 <h3>Registra esito SdI</h3>
+                {outcomeDraftRevision ? <p role="status">{outcomeDraftRevision === detail.revision
+                  ? 'Proposta di Lex da verificare prima della registrazione.'
+                  : 'La proposta SdI di Lex è scaduta. Verifica una nuova richiesta.'}</p> : null}
                 <label>
                   <span>Esito</span>
                   <select value={outcomeState} onChange={(event) => setOutcomeState(event.currentTarget.value)}>
@@ -2553,7 +2696,7 @@ function ArchiveDetailPanel({
                 <label><span>Identificativo SdI</span><input value={outcomeId} onChange={(event) => setOutcomeId(event.currentTarget.value)} /></label>
                 <label><span>Ricevuta o protocollo</span><input value={outcomeReceipt} onChange={(event) => setOutcomeReceipt(event.currentTarget.value)} /></label>
                 <label className="iu-fatt-draft__body"><span>Note esito</span><textarea value={outcomeNote} onChange={(event) => setOutcomeNote(event.currentTarget.value)} rows={3} /></label>
-                <Button type="button" tone="primary" disabled={busy === 'outcome'} onClick={saveOutcome}><RefreshCw size={15} /> Registra esito</Button>
+                <Button type="button" tone="primary" disabled={busy === 'outcome' || Boolean(outcomeDraftRevision && outcomeDraftRevision !== detail.revision)} onClick={saveOutcome}><RefreshCw size={15} /> Registra esito</Button>
               </div>
             </section>
           ) : null}
@@ -2691,6 +2834,7 @@ function ArchiveMutationState({ result, errors }: { result: FatturazioneMutation
 }
 
 function ArchiveView({ data, onReload }: { data: FatturazionePageData; onReload: (data: FatturazionePageData) => void }) {
+  const filteredArchive = data.warnings.some(warning => warning.code === 'filtro_documenti')
   const exportAction = data.actions.find((action) => action.id === 'export')
   const [query, setQuery] = useState('')
   const [stateFilter, setStateFilter] = useState(allStatesFilter)
@@ -2716,6 +2860,27 @@ function ArchiveView({ data, onReload }: { data: FatturazionePageData; onReload:
   const loweredClient = clientFilter.trim().toLowerCase()
   const loweredMatter = matterFilter.trim().toLowerCase()
   const requestedDetailId = requestedFatturazioneDetailId()
+  const [propostaStato, setPropostaStato] = useState(() => {
+    const params = new URLSearchParams(window.location.search)
+    const stato = params.get('lex_stato') || ''
+    const revisione = params.get('revisione') || ''
+    return /^[a-f0-9]{64}$/.test(revisione) && ['BOZZA', 'EMESSA', 'SCADUTA', 'ANNULLATA'].includes(stato)
+      ? { stato, revisione }
+      : null
+  })
+  const documentoProposto = propostaStato && data.records.find(record => record.id === requestedDetailId)
+  const statoPropostoValido = documentoProposto && propostaStato
+    && documentoProposto.revision === propostaStato.revisione
+    && documentoProposto.state !== propostaStato.stato
+    && data.permissions.canUpdateStatus
+  const chiudiPropostaStato = () => {
+    const url = new URL(window.location.href)
+    url.searchParams.delete('lex_stato')
+    url.searchParams.delete('revisione')
+    url.searchParams.delete('id_documento')
+    setPropostaStato(null)
+    window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash)
+  }
   const records = data.records.filter((record) => {
     if (metricFilter && !record.metricFilters?.includes(metricFilter)) return false
     if (stateFilter !== allStatesFilter && record.state !== stateFilter) return false
@@ -2807,6 +2972,13 @@ function ArchiveView({ data, onReload }: { data: FatturazionePageData; onReload:
     detailRequest.current += 1
     setDetailLoading(false)
     setDetail(null)
+    if (requestedFatturazioneDetailId()) {
+      const url = new URL(window.location.href)
+      url.searchParams.delete('id_documento')
+      url.searchParams.delete('id_parcella')
+      url.searchParams.delete('tab')
+      window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash)
+    }
   }
 
   function openDetailTab(record: FatturazioneRecord, tab: DetailTab) {
@@ -2842,28 +3014,32 @@ function ArchiveView({ data, onReload }: { data: FatturazionePageData; onReload:
   }
 
   useEffect(() => {
-    if (!requestedDetailId || autoOpenedId === requestedDetailId) return
+    if (!requestedDetailId || autoOpenedId === requestedDetailId || propostaStato) return
     const record = data.records.find((item) => item.id === requestedDetailId)
+    const requestedTab = new URLSearchParams(window.location.search).get('tab')
+    const tab = requestedTab === 'incassi' || requestedTab === 'xml' ? requestedTab : 'dettaglio'
     setAutoOpenedId(requestedDetailId)
     if (!record) {
       // La scheda si apre dall'indirizzo anche se il documento non è nella pagina corrente.
-      loadDetail({ id: requestedDetailId } as FatturazioneRecord)
+      loadDetail({ id: requestedDetailId } as FatturazioneRecord, tab)
       return
     }
-    setQuery(record.number || record.customerName || '')
-    loadDetail(record)
-  }, [autoOpenedId, data.records, requestedDetailId])
+    if (!filteredArchive && !data.filtroFascicolo) setQuery(record.number || record.customerName || '')
+    loadDetail(record, tab)
+  }, [autoOpenedId, data.records, data.filtroFascicolo, filteredArchive, requestedDetailId, propostaStato])
 
   async function updateStatus(record: FatturazioneRecord, stato: string) {
     if (stato === 'PAGATA') { openDetailTab(record, 'incassi'); return }
-    const confirmsProforma = record.isProforma && record.state === 'BOZZA' && stato === 'EMESSA'
+    const confirmsProforma = record.isProforma && stato === 'EMESSA'
     if (confirmsProforma && !window.confirm('Confermi la proforma e procedi con l’emissione della fattura?')) return
     setSavingId(record.id)
-    await reloadAfter(await updateFatturazioneStatus(record.id, {
+    const result = await updateFatturazioneStatus(record.id, {
       stato,
       confermaProforma: confirmsProforma,
       expected_revision: record.revision,
-    }))
+    })
+    if (result.ok && documentoProposto?.id === record.id) chiudiPropostaStato()
+    await reloadAfter(result)
     setSavingId('')
   }
 
@@ -2896,6 +3072,18 @@ function ArchiveView({ data, onReload }: { data: FatturazionePageData; onReload:
   return (
     <>
       <MetricGrid data={data} selected={metricFilter} onSelect={setMetricFilter} />
+      {filteredArchive ? <p role="status">Elenco filtrato dalla richiesta. I totali in alto riguardano lo studio. <a href="/fatturazione">Mostra tutto l’archivio</a></p> : null}
+      {propostaStato ? <section className="iu-fatt-state" aria-label="Conferma stato proposta da Lex">
+        <div>
+          {statoPropostoValido && documentoProposto ? <>
+            <strong>Documento {documentoProposto.number} · {documentoProposto.customerName}</strong>
+            <span>Stato attuale {documentoProposto.stateLabel}. Stato proposto {data.statuses.find(stato => stato.value === propostaStato.stato)?.label}.</span>
+            <Button type="button" tone="primary" disabled={savingId === documentoProposto.id || refreshing}
+              onClick={() => { void updateStatus(documentoProposto, propostaStato.stato) }}>Conferma aggiornamento</Button>
+          </> : <p role="alert">La proposta di Lex è scaduta o il documento non è disponibile. Verifica una nuova richiesta.</p>}
+          <Button type="button" tone="neutral" onClick={chiudiPropostaStato}>Chiudi proposta</Button>
+        </div>
+      </section> : null}
       {refreshing ? <p role="status">Aggiornamento automatico dei dati in corso…</p> : null}
       {refreshError ? <section className="iu-fatt-state iu-fatt-state--danger" role="alert"><span>{refreshError}</span><Button type="button" tone="neutral" onClick={() => { void refreshArchive() }}>Riprova aggiornamento</Button></section> : null}
       <CompactOperations

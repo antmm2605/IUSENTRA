@@ -265,6 +265,7 @@ def update_react_profili_payload(
     current_user: Any,
     payload: dict[str, Any],
     ip: str = "",
+    verifica_target: Callable[[Any], str | None] | None = None,
 ) -> dict[str, Any]:
     if not _can(current_user, "utenti.scrivi"):
         return {
@@ -274,7 +275,7 @@ def update_react_profili_payload(
             "updated": None,
         }
 
-    allowed_fields = {"action", "userId", "extraPermissions", "deniedPermissions"}
+    allowed_fields = {"action", "userId", "targetUserId", "extraPermissions", "deniedPermissions"}
     unknown_fields = sorted(set(payload) - allowed_fields)
     errors: dict[str, str] = {}
     if unknown_fields:
@@ -284,7 +285,9 @@ def update_react_profili_payload(
     if action not in {"update_user_override"}:
         errors["action"] = "Azione profili non supportata."
 
-    user_id = _text(payload.get("userId"))
+    if "userId" in payload and "targetUserId" in payload:
+        errors["userId"] = "Indica un solo utente da modificare."
+    user_id = _text(payload.get("targetUserId") if "targetUserId" in payload else payload.get("userId"))
     if not user_id:
         errors["userId"] = "Seleziona un utente."
 
@@ -298,32 +301,46 @@ def update_react_profili_payload(
         if not _can(current_user, permission):
             errors[f"extraPermissions.{permission}"] = "Non puoi assegnare un permesso che non possiedi."
 
+    from contextlib import nullcontext
+    from pathlib import Path
+
+    from pct.sync import FileLock
+
     manager = get_utenti()
-    target = manager.get(user_id) if user_id else None
-    if user_id and not target:
-        errors["userId"] = "Utente non trovato."
-    if target and getattr(target, "ruolo", None) == RuoloUtente.SUPERADMIN:
-        errors["userId"] = "L'account SUPERADMIN si gestisce solo dal pannello piattaforma."
+    db_path = getattr(manager, "db_path", None)
+    lock = FileLock(str(Path(db_path).resolve()) + ".profili") if db_path else nullcontext()
+    with lock:
+        manager = get_utenti() if db_path else manager
+        target = manager.get(user_id) if user_id else None
+        if user_id and not target:
+            errors["userId"] = "Utente non trovato."
+        if target and getattr(target, "ruolo", None) == RuoloUtente.SUPERADMIN:
+            errors["userId"] = "L'account SUPERADMIN si gestisce solo dal pannello piattaforma."
 
-    if errors:
-        return {
-            "ok": False,
-            "message": "Controlla i permessi selezionati.",
-            "errors": errors,
-            "updated": None,
-        }
+        if not errors and verifica_target:
+            conflitto = verifica_target(target)
+            if conflitto:
+                errors["snapshot"] = conflitto
 
-    updated = manager.aggiorna_permessi(user_id, extra, denied)
-    actor_id, actor_username = _actor_details(current_user)
-    manager.registra_evento(
-        "utenti.aggiorna_permessi",
-        id_utente=actor_id,
-        username=actor_username,
-        risorsa_tipo="utente",
-        risorsa_id=user_id,
-        dettagli=f"extra={extra} negati={denied}",
-        ip=ip,
-    )
+        if errors:
+            return {
+                "ok": False,
+                "message": "Controlla i permessi selezionati.",
+                "errors": errors,
+                "updated": None,
+            }
+
+        updated = manager.aggiorna_permessi(user_id, extra, denied)
+        actor_id, actor_username = _actor_details(current_user)
+        manager.registra_evento(
+            "utenti.aggiorna_permessi",
+            id_utente=actor_id,
+            username=actor_username,
+            risorsa_tipo="utente",
+            risorsa_id=user_id,
+            dettagli=f"extra={extra} negati={denied}",
+            ip=ip,
+        )
 
     return {
         "ok": True,

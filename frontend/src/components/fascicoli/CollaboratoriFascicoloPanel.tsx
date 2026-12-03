@@ -1,9 +1,10 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 import { CheckCircle2, ShieldCheck, Trash2, UserPlus, UsersRound } from 'lucide-react'
 import { Badge } from '../dashboard'
 import { CampoData } from '../../ui/CampoData'
 import { oggiRoma } from '../../ui/campoDataValore'
+import { leggiPropostaCollaboratore } from '../../lexCollaboratoreDraft'
 import {
   condividiFascicolo,
   ErroreCollaboratori,
@@ -45,6 +46,19 @@ export function CollaboratoriFascicoloPanel({ fascicoloId, active }: { fascicolo
   useEffect(() => {
     if (active && stato === 'attesa') void carica()
   }, [active, stato, carica])
+
+  const propostaApplicata = useRef('')
+  useEffect(() => {
+    if (!dati || propostaApplicata.current === fascicoloId) return
+    propostaApplicata.current = fascicoloId
+    const proposta = leggiPropostaCollaboratore(fascicoloId, dati)
+    if (proposta?.tipo === 'revoca') setDaRevocare(proposta.utente)
+    if (proposta?.tipo === 'condivisione') {
+      setUtente(proposta.utente)
+      setRuolo(proposta.ruolo)
+      setScadenza(proposta.scadenza)
+    }
+  }, [fascicoloId, dati])
 
   async function aggiungi(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()

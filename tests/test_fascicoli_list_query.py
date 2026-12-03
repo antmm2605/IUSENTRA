@@ -353,3 +353,23 @@ def test_evento_non_consegnato_non_blocca_l_elenco_in_consultazione(catalog):
     marcata = segna_in_aggiornamento({'items': pagina['items']}, consultazione.in_aggiornamento)
     assert marcata['refreshPending'] == {'count': 1, 'onPage': 1}
     assert [item['id'] for item in marcata['items'] if item.get('refreshPending')] == ['F003']
+
+
+def test_pagina_lex_filtra_clienti_prima_di_conteggio_e_paginazione(catalog):
+    db, repo = catalog
+    db.conn.execute("CREATE TABLE IF NOT EXISTS fascicoli (id TEXT PRIMARY KEY, id_cliente TEXT)")
+    for record, proiettato, corrente in [
+        ("F004", "C1", "C1"), ("F007", "", None), ("F029", "C2", "C2"),
+        ("F030", "C1", "C2"), ("F031", "", "C2"),
+    ]:
+        db.conn.execute("INSERT INTO fascicoli(id,id_cliente) VALUES (?,?)", (record, corrente))
+        repo.project_identity(
+            db.conn, key=record, client_key=proiettato, duplicate_key="", rg_key="",
+            parties=[], aliases=[], native={"id": record}, archived=False,
+        )
+
+    prima = repo.list_page(client_keys={"C1"}, page=1, page_size=1, sort="rg")
+    seconda = repo.list_page(client_keys={"C1"}, page=2, page_size=1, sort="rg")
+    assert prima["pagination"]["total"] == 2
+    assert {prima["items"][0]["id"], seconda["items"][0]["id"]} == {"F004", "F007"}
+    assert [voce["id"] for voce in repo.list_page(client_keys=set())["items"]] == ["F007"]

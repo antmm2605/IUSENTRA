@@ -2,6 +2,7 @@ import { useBusyActivity } from '../ui/useBusyActivity'
 import {
   BookOpen,
   BriefcaseBusiness,
+  CalendarDays,
   CheckCircle2,
   ClipboardCheck,
   Clock3,
@@ -45,6 +46,7 @@ const filters: StudioSearchFilter[] = [
   { key: 'fascicoli', label: 'Fascicoli', icon: <FolderOpen size={15} /> },
   { key: 'clienti', label: 'Clienti', icon: <UsersRound size={15} /> },
   { key: 'scadenze', label: 'Scadenze', icon: <Clock3 size={15} /> },
+  { key: 'agenda', label: 'Agenda', icon: <CalendarDays size={15} /> },
   { key: 'documenti', label: 'Documenti', icon: <FileText size={15} /> },
   { key: 'comunicazioni', label: 'Comunicazioni', icon: <Inbox size={15} /> },
   { key: 'economia', label: 'Economia', icon: <ClipboardCheck size={15} /> },
@@ -55,6 +57,7 @@ const typeLabels: Record<Exclude<SearchType, 'all'>, string> = {
   fascicoli: 'Fascicolo',
   clienti: 'Cliente',
   scadenze: 'Scadenza',
+  agenda: 'Agenda',
   documenti: 'Documento',
   comunicazioni: 'Comunicazione',
   economia: 'Economia',
@@ -65,6 +68,7 @@ const typeIcons: Record<Exclude<SearchType, 'all'>, ReactNode> = {
   fascicoli: <FolderOpen size={16} />,
   clienti: <UsersRound size={16} />,
   scadenze: <Clock3 size={16} />,
+  agenda: <CalendarDays size={16} />,
   documenti: <FileText size={16} />,
   comunicazioni: <Inbox size={16} />,
   economia: <ClipboardCheck size={16} />,
@@ -79,7 +83,15 @@ type RicercaStudioPageProps = {
 
 export function RicercaStudioPage({ initialQuery = '' }: RicercaStudioPageProps) {
   const [query, setQuery] = useState(initialQuery)
-  const [activeFilter, setActiveFilter] = useState<SearchType>('all')
+  const [initialFilters] = useState(() => new URLSearchParams(window.location.search))
+  const initialType = initialFilters.get('type') || 'all'
+  const risultatoIniziale = initialFilters.get('risultato') || ''
+  const limiteRichiesto = Number(initialFilters.get('limite'))
+  const limite = Number.isInteger(limiteRichiesto) && limiteRichiesto >= 40 && limiteRichiesto <= 100
+    ? limiteRichiesto : 40
+
+  const [activeFilter, setActiveFilter] = useState(initialType)
+  const [fascicoloId, setFascicoloId] = useState(initialFilters.get('fascicolo') || '')
   const [payload, setPayload] = useState<StudioSearchPayload>(emptyStudioSearchPayload)
   const [stats, setStats] = useState<StudioSearchStats>(emptyStudioSearchPayload.stats)
   const [selectedId, setSelectedId] = useState<string | null>(null)
@@ -119,12 +131,15 @@ export function RicercaStudioPage({ initialQuery = '' }: RicercaStudioPageProps)
     let alive = true
     const timer = window.setTimeout(() => {
       setLoading(true)
-      searchStudio(value, activeFilter)
+      searchStudio(value, activeFilter, limite, fascicoloId)
         .then((nextPayload) => {
           if (!alive) return
           setPayload(nextPayload)
           setStats(nextPayload.stats)
-          setSelectedId(nextPayload.results[0]?.id ?? null)
+          const selezionato = value === initialQuery.trim() && activeFilter === initialType
+            && fascicoloId === (initialFilters.get('fascicolo') || '')
+            ? nextPayload.results.find(item => item.id === risultatoIniziale) : undefined
+          setSelectedId(selezionato?.id ?? nextPayload.results[0]?.id ?? null)
           if (nextPayload.results.length) setRecenti(ricordaRicerca(value))
         })
         .finally(() => {
@@ -136,7 +151,7 @@ export function RicercaStudioPage({ initialQuery = '' }: RicercaStudioPageProps)
       alive = false
       window.clearTimeout(timer)
     }
-  }, [activeFilter, query])
+  }, [activeFilter, query, fascicoloId, initialFilters, initialQuery, initialType, limite, risultatoIniziale])
 
   useEffect(() => {
     const handleShortcut = (event: globalThis.KeyboardEvent) => {
@@ -175,7 +190,7 @@ export function RicercaStudioPage({ initialQuery = '' }: RicercaStudioPageProps)
       const nextStats = await reindexStudioSearch()
       setStats(nextStats)
       setReindexNotice('Ricerca aggiornata con gli ultimi dati dello studio.')
-      if (query.trim()) setPayload(await searchStudio(query.trim(), activeFilter))
+      if (query.trim()) setPayload(await searchStudio(query.trim(), activeFilter, 40, fascicoloId))
     } catch (error) {
       setReindexNotice(error instanceof Error ? error.message : 'Aggiornamento della ricerca non riuscito.')
     } finally {
@@ -206,6 +221,13 @@ export function RicercaStudioPage({ initialQuery = '' }: RicercaStudioPageProps)
           />
 
           <FilterBar active={activeFilter} onChange={setActiveFilter} />
+          {activeFilter !== 'all' && !Object.hasOwn(typeLabels, activeFilter) ? (
+            <p className="iu-search-notice">Tipo di risultato: {activeFilter}</p>
+          ) : null}
+          {fascicoloId ? <p className="iu-search-notice">
+            Ricerca nel fascicolo {fascicoloId}{' '}
+            <button type="button" className="iu-search-ghost" onClick={() => setFascicoloId('')}>Rimuovi filtro fascicolo</button>
+          </p> : null}
 
           <SearchMeta
             query={query}
@@ -302,7 +324,7 @@ function SearchBox({
   )
 }
 
-function FilterBar({ active, onChange }: { active: SearchType; onChange: (filter: SearchType) => void }) {
+function FilterBar({ active, onChange }: { active: string; onChange: (filter: SearchType) => void }) {
   return (
     <div className="iu-search-filterbar" role="tablist" aria-label="Filtra risultati">
       {filters.map((filter) => (
@@ -502,6 +524,50 @@ function ResultStatus({ status }: { status?: string }) {
   return <span className={`iu-search-result-status ${tone}`}>{status}</span>
 }
 
+const richiesteLexDaRicerca: Readonly<Record<string, string>> = {
+  soggetto: 'Mostra la scheda del soggetto ID',
+  scadenza: 'Mostra la scadenza ID',
+  appuntamento: 'Mostra i dettagli dell’appuntamento ID',
+  udienza: 'Mostra i dettagli dell’appuntamento ID',
+  preventivo: 'Mostra il preventivo ID',
+  conferimento: 'Mostra il dettaglio del conferimento ID',
+  fattura: 'Mostra il dettaglio della fattura ID',
+  pagamento: 'Mostra il link di pagamento ID',
+  comunicazione: 'Leggi il messaggio dello storico ID',
+  template_atto: 'Mostra la scheda di compilazione del modello',
+}
+
+function riferimentoLexRicerca(result: StudioSearchResult) {
+  const id = /^[a-z0-9_-]+$/i.test(result.entityId) ? result.entityId : ''
+  const composto = /^([a-z0-9_-]+):([a-z0-9_-]+)$/i.exec(result.entityId)
+  const fascicolo = result.entityType === 'fascicolo' ? id : result.fascicoloId
+  if (composto && composto[1] === fascicolo) {
+    if (result.entityType === 'documento') return {
+      fascicolo,
+      documento: composto[2],
+      prompt: `Mostra i metadati del documento ID ${composto[2]} nel fascicolo ID ${fascicolo}`,
+    }
+    if (result.entityType === 'deposito') return {
+      fascicolo,
+      prompt: `Mostra il deposito ID ${composto[2]} del fascicolo ID ${fascicolo}`,
+    }
+  }
+  if (!id) return { fascicolo }
+  if (result.entityType === 'fascicolo') return { fascicolo, prompt: `Mostra il profilo del fascicolo ID ${id}` }
+  if (result.entityType === 'cliente') return { cliente: id, prompt: `Mostra la scheda anagrafica del cliente ID ${id}` }
+  if (result.entityType === 'pec' && result.href.startsWith('/email/messaggio/')) {
+    return { fascicolo, pec: id, prompt: `Leggi la PEC ID ${id}` }
+  }
+  if (result.entityType === 'email' && result.href.startsWith('/email-ordinaria/messaggio/')) {
+    return { fascicolo, prompt: `Leggi l’email ordinaria ID ${id}` }
+  }
+  if (['pec', 'email'].includes(result.entityType) && result.href.startsWith('/messaggi?')) {
+    return { fascicolo, prompt: `Leggi il messaggio dello storico ID ${id}` }
+  }
+  const comando = Object.hasOwn(richiesteLexDaRicerca, result.entityType) ? richiesteLexDaRicerca[result.entityType] : ''
+  return { fascicolo, prompt: comando ? `${comando} ${id}` : undefined }
+}
+
 function PreviewPanel({
   result,
   hasQuery,
@@ -533,13 +599,14 @@ function PreviewPanel({
     )
   }
 
+  const riferimento = riferimentoLexRicerca(result)
   return (
     <aside className="iu-search-preview has-selection" aria-label="Anteprima risultato selezionato">
       <span className="iu-search-preview__label">Anteprima</span>
       <div className="iu-search-preview__title-row">
         <span className="iu-search-preview__type">{typeIcons[result.type]}</span>
         <div>
-          <p>{typeLabels[result.type]}</p>
+          <p>{result.entityType === 'pec' ? 'PEC' : result.entityType === 'email' ? 'Email ordinaria' : typeLabels[result.type]}</p>
           <h2>{result.title}</h2>
         </div>
       </div>
@@ -562,7 +629,9 @@ function PreviewPanel({
 
       <div className="iu-search-preview__actions">
         <a className="iu-search-primary" href={result.href}>Apri</a>
-        <a className="iu-search-outline" href="#lex" data-lex-open data-lex-context="ricerca-studio" data-lex-label={`Contesto ricerca: ${result.title}`}>
+        <a className="iu-search-outline" href="#lex" data-lex-open data-lex-context="ricerca-studio" data-lex-label={`Contesto ricerca: ${result.title}`}
+          data-lex-case-id={riferimento.fascicolo} data-lex-client-id={riferimento.cliente}
+          data-lex-document-id={riferimento.documento} data-lex-pec-id={riferimento.pec} data-lex-prefill={riferimento.prompt}>
           <Sparkles size={15} />
           Chiedi a Lex
         </a>

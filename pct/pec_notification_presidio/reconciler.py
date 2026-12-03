@@ -1,7 +1,9 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Any, Mapping
+from datetime import datetime, timedelta, timezone
+from uuid import uuid4
+from typing import Any, Callable, Mapping
 
 from .identity import normalize_pec, recipient_identity_key
 from .models import (
@@ -15,6 +17,9 @@ from .models import (
 )
 from .repository import NotificationPresidioRepository
 from .work_queue import NotificationPresidioWorkQueue
+
+
+ReceiptArchive = Callable[[str, str], None]
 
 
 @dataclass(frozen=True, slots=True)
@@ -171,11 +176,16 @@ class PecNotificationReconciler:
             return PresidioStatus.SENT_WAITING_RAC
         return None
 
-    def process(self, envelope: NotificationReceiptEnvelope, *, actor: str = "pec-reconciler") -> dict[str, Any]:
+    def process(
+        self,
+        envelope: NotificationReceiptEnvelope,
+        *,
+        actor: str = "pec-reconciler",
+        expected_presidio_id: str | None = None,
+    ) -> dict[str, Any]:
         envelope.validate()
         direct_proof = envelope.kind == ReceiptKind.PROOF_DEPOSIT and bool(envelope.presidio_id)
         if direct_proof:
-            self.repository.get_presidio(envelope.presidio_id)
             recipient = None
         elif envelope.kind == ReceiptKind.SENT:
             recipient = self._recipient_for_sent(envelope)
@@ -184,10 +194,16 @@ class PecNotificationReconciler:
                 original_message_id=envelope.original_message_id,
                 pec_address=envelope.recipient_address,
             )
+        presidio_id = envelope.presidio_id if direct_proof else ""
+        if recipient is not None:
+            presidio_id = str(recipient["presidio_id"])
+        if expected_presidio_id is not None and presidio_id != expected_presidio_id:
+            return {"matched": False}
         if recipient is None and not direct_proof:
             return self._unmatched(envelope, "Nessuna correlazione forte per Message-ID e destinatario.")
+        if direct_proof:
+            self.repository.get_presidio(presidio_id)
 
-        presidio_id = envelope.presidio_id if direct_proof else str(recipient["presidio_id"])
         recipient_id = "" if direct_proof else str(recipient["id"])
         self._append_receipt_evidence(presidio_id, recipient_id, envelope)
         if recipient_id:
@@ -249,8 +265,55 @@ class PecNotificationReconciler:
             "status": current_status,
         }
 
-    def reconcile_one_unmatched(self, worker_id: str) -> dict[str, Any] | None:
-        item = self.queue.claim_unmatched(worker_id)
+    def run_pending_receipt_jobs(self, *, limit: int, archive_receipt: ReceiptArchive | None = None) -> dict[str, int]:
+        worker_id = f"pec-presidio:{uuid4()}"
+        recovered_receipts = self.queue.recover_stale_unmatched()
+        result = {
+            "completed": 0, "failed": 0, "matched_receipts": 0,
+            "recovered": self.queue.recover_stale(), "recovered_receipts": recovered_receipts,
+        }
+        for _ in range(max(0, limit)):
+            job = self.queue.claim_next_job(worker_id, job_types=("reconcile_unmatched", "retry"))
+            if job is None:
+                break
+            job_id = str(job["id"])
+            try:
+                presidio_id = required_text(job["payload"].get("presidio_id"), "presidio_id")
+                matched = self.reconcile_unmatched_for_presidio(presidio_id, worker_id, archive_receipt=archive_receipt)
+            except Exception:
+                retry_at = (datetime.now(timezone.utc) + timedelta(minutes=5)).isoformat(
+                    timespec="seconds"
+                ).replace("+00:00", "Z")
+                self.queue.fail(job_id, worker_id=worker_id, error="Riesame delle ricevute PEC non riuscito.", retry_at=retry_at)
+                result["failed"] += 1
+            else:
+                if self.queue.complete(job_id, worker_id=worker_id):
+                    result["completed"] += 1
+                    result["matched_receipts"] += matched
+        return result
+
+    def reconcile_unmatched_for_presidio(
+        self, presidio_id: str, worker_id: str, *, archive_receipt: ReceiptArchive | None = None,
+    ) -> int:
+        self.repository.get_presidio(presidio_id)
+        matched = 0
+        for item_id in self.queue.unmatched_candidates_for_presidio(presidio_id):
+            result = self.reconcile_one_unmatched(
+                worker_id, item_id=item_id, expected_presidio_id=presidio_id, archive_receipt=archive_receipt,
+            )
+            if result and result["matched"]:
+                matched += 1
+        return matched
+
+    def reconcile_one_unmatched(
+        self,
+        worker_id: str,
+        *,
+        item_id: str | None = None,
+        expected_presidio_id: str | None = None,
+        archive_receipt: ReceiptArchive | None = None,
+    ) -> dict[str, Any] | None:
+        item = self.queue.claim_unmatched(worker_id, item_id=item_id)
         if item is None:
             return None
         payload = item.get("payload") or {}
@@ -275,10 +338,12 @@ class PecNotificationReconciler:
                 failure_classification=str(payload.get("failure_classification") or ""),
                 metadata=payload.get("metadata") or {},
             )
-            result = self.process(envelope)
+            result = self.process(envelope, expected_presidio_id=expected_presidio_id)
             if not result.get("matched"):
                 self.queue.release_unmatched(str(item["id"]), worker_id=worker_id)
                 return result
+            if archive_receipt and envelope.source_id and envelope.source_locator == f"PEC_AUDIT:{envelope.source_id}":
+                archive_receipt(envelope.source_id, str(result["presidioId"]))
             self.queue.resolve_unmatched(
                 str(item["id"]),
                 worker_id=worker_id,

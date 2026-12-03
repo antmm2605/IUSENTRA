@@ -68,15 +68,15 @@ def test_impostazioni_firma_pkcs11_non_mostra_falso_errore_server(tmp_path: Path
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        response = client.get("/impostazioni?tab=firma&_legacy=1", follow_redirects=True)
+        response = client.get("/api/v1/ui/impostazioni")
 
-    html = response.get_data(as_text=True)
     assert response.status_code == 200
-    assert "PKCS#11 selezionato ma libreria/token non disponibili." not in html
-    assert "Configurazione guidata" in html
-    assert "La verifica reale di libreria, token e certificato avviene tramite Local Signer sul PC locale" in html
-    assert 'name="firma_visible_signature_mode"' in html
-    assert "In basso a sinistra" in html
+    payload = response.get_json()
+    assert payload["ok"]
+    assert payload["firma"]["backend_preferito"] == "pkcs11"
+    assert payload["firma"]["backend_operativo"] == "pkcs11"
+    assert payload["firma"]["pkcs11_canale_locale"] is True
+    assert payload["local_signer"]["downloads"]["windows"]
 
 
 def test_impostazioni_firma_salva_posizione_firma_visibile(tmp_path: Path):

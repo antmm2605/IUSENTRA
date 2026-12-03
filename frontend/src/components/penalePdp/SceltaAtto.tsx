@@ -4,6 +4,7 @@ import { penaleApi } from './penaleApi'
 import type { AttoCatalogo, Quadro } from './types'
 
 type Props = {
+  propostaCatalogo?: string
   fascicoloId: string
   quadro: Quadro
   ufficio: string
@@ -13,10 +14,12 @@ type Props = {
 }
 
 /** Il catalogo del PDP filtrato come fa il portale: ufficio, ruolo dei soggetti, fase, testo. */
-export function SceltaAtto({ fascicoloId, quadro, ufficio, soggetti, scelto, onScegli }: Props) {
-  const [tipo, setTipo] = useState<'1' | '0'>(quadro.procedimento.autorizzato ? '0' : '1')
+export function SceltaAtto({ propostaCatalogo, fascicoloId, quadro, ufficio, soggetti, scelto, onScegli }: Props) {
+  const [proposta] = useState(() => new URLSearchParams(propostaCatalogo))
+  const menu = proposta.get('atto_menu')
+  const [tipo, setTipo] = useState<'1' | '0' | ''>(menu === '1' || menu === '0' ? menu : menu === 'tutti' ? '' : quadro.procedimento.autorizzato ? '0' : '1')
   const [fase, setFase] = useState('')
-  const [cerca, setCerca] = useState('')
+  const [cerca, setCerca] = useState(proposta.get('atto_cerca') || '')
   const [atti, setAtti] = useState<AttoCatalogo[]>([])
   const [errore, setErrore] = useState('')
   const chiaveSoggetti = soggetti.join(',')
@@ -35,6 +38,8 @@ export function SceltaAtto({ fascicoloId, quadro, ufficio, soggetti, scelto, onS
     <div className="iu-pdp-catalogo">
       <div className="iu-pdp-filtri">
         <div className="iu-pdp-segmenti" role="radiogroup" aria-label="Tipo di atto">
+          {menu === 'tutti' ? <button type="button" role="radio" aria-checked={tipo === ''} className={tipo === '' ? 'is-attiva' : ''}
+            onClick={() => { setTipo(''); setFase('') }}>Tutti gli atti</button> : null}
           <button type="button" role="radio" aria-checked={tipo === '1'} className={tipo === '1' ? 'is-attiva' : ''} onClick={() => setTipo('1')}>Menu «Depositi»</button>
           <button type="button" role="radio" aria-checked={tipo === '0'} className={tipo === '0' ? 'is-attiva' : ''} onClick={() => setTipo('0')}>Atti successivi</button>
         </div>

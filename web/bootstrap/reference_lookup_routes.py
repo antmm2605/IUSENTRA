@@ -39,6 +39,11 @@ def register_reference_lookup_routes(
     @app.route("/api/uffici/aggiorna", methods=["POST"])
     def api_uffici_aggiorna():
         """Forza l'aggiornamento della cache degli uffici giudiziari."""
+        dati = request.get_json(silent=True) if request.is_json else None
+        return aggiorna_repertorio(url_personalizzato=dati.get("url", "") if isinstance(dati, dict) else "")
+
+    def aggiorna_repertorio(*, url_personalizzato: str = ""):
+        """Aggiornamento condiviso con Lex, che usa le fonti configurate."""
         utente = g.utente_corrente
         if not utente or not utente.ha_permesso("utenti.leggi"):
             return jsonify({"ok": False, "messaggio": "Non autorizzato"}), 403
@@ -47,7 +52,6 @@ def register_reference_lookup_routes(
 
             cache_path = os.getenv("PCT_UFFICI_DB", "/data/uffici/uffici_giudiziari.json")
             gestore = get_gestore(cache_path)
-            url_personalizzato = request.json.get("url", "") if request.is_json else ""
             ok, messaggio = gestore.aggiorna(url=url_personalizzato)
             stato = gestore.stato()
             audit("uffici.aggiorna", "sistema", None, dettagli=messaggio)
@@ -55,6 +59,8 @@ def register_reference_lookup_routes(
         except Exception as exc:
             app.logger.exception("Errore api_uffici_aggiorna: %s", exc)
             return jsonify({"ok": False, "messaggio": "Aggiornamento uffici non completato."}), 200
+
+    app.extensions["uffici_aggiorna_repertorio"] = aggiorna_repertorio
 
     @app.route("/api/uffici/stato")
     def api_uffici_stato():
@@ -80,7 +86,9 @@ def register_reference_lookup_routes(
         try:
             from pct.uffici_giudiziari import get_gestore
 
-            cache_path = os.getenv("PCT_UFFICI_DB", "/data/uffici/uffici_giudiziari.json")
+            cache_path = app.config.get("UFFICI_GIUDIZIARI_DB") or os.getenv(
+                "PCT_UFFICI_DB", "/data/uffici/uffici_giudiziari.json"
+            )
             report = get_gestore(cache_path).carica_report_variazioni()
             if report is None:
                 return jsonify({"ok": False, "errore": "Nessun controllo eseguito ancora"})

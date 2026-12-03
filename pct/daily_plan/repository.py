@@ -595,7 +595,7 @@ class DailyPlanRepository:
         cursor: str = "",
         limit: int = 50,
     ) -> dict[str, Any]:
-        """Paginazione keyset del backlog su (priority, item_rank)."""
+        """Paginazione keyset del backlog su (priority, item_rank, id)."""
         limit = max(min(int(limit), 200), 1)
         query = (
             "SELECT * FROM daily_plan_items WHERE tenant_id = ? AND target_date = ? "
@@ -608,12 +608,18 @@ class DailyPlanRepository:
         count_query = query.replace("SELECT *", "SELECT COUNT(*)", 1)
         if cursor:
             try:
-                cur_priority, cur_rank = cursor.split(":", 1)
-                query += " AND (priority > ? OR (priority = ? AND item_rank > ?))"
-                params.extend([cur_priority, cur_priority, int(cur_rank)])
-            except Exception:
+                cur_priority, cur_rank, *resto = cursor.split(":", 2)
+                rank = int(cur_rank)
+                if resto:
+                    query += (" AND (priority > ? OR (priority = ? AND "
+                              "(item_rank > ? OR (item_rank = ? AND id > ?))))")
+                    params.extend([cur_priority, cur_priority, rank, rank, resto[0]])
+                else:
+                    query += " AND (priority > ? OR (priority = ? AND item_rank > ?))"
+                    params.extend([cur_priority, cur_priority, rank])
+            except ValueError:
                 pass
-        query += " ORDER BY priority, item_rank, dedupe_key LIMIT ?"
+        query += " ORDER BY priority, item_rank, id LIMIT ?"
         with self._connect() as conn:
             total = conn.execute(count_query, tuple(params[: 3 if assigned_user_id is not None else 2])).fetchone()
             rows = conn.execute(query, tuple(params) + (limit + 1,)).fetchall()
@@ -622,7 +628,7 @@ class DailyPlanRepository:
         next_cursor = ""
         if has_more and items:
             last = items[-1]
-            next_cursor = f"{last.priority}:{last.item_rank}"
+            next_cursor = f"{last.priority}:{last.item_rank}:{last.id}"
         total_matching = int((total or [0])[0] or 0)
         return {
             "items": items,
@@ -648,50 +654,34 @@ class DailyPlanRepository:
         note: str = "",
         snoozed_until: str = "",
         assigned_user_id: str | None = None,
+        revisione_attesa: list[str] | None = None,
     ) -> DailyWorkItem:
         item = self.get_item(item_id)
         if item is None:
             raise KeyError(f"attivita non trovata: {item_id}")
+        revisione = [item.status, item.status_updated_at, item.updated_at, item.assigned_user_id]
+        if revisione_attesa is not None and revisione_attesa != revisione:
+            raise InvalidStatusTransition("L’attività è cambiata. Riapri la proposta.")
         allowed = ITEM_STATUS_TRANSITIONS.get(item.status, ())
         if new_status not in allowed:
             raise InvalidStatusTransition(
                 f"transizione non ammessa: {item.status} -> {new_status}"
             )
         now = self._now_iso()
+        assegnazione = ", assigned_user_id = ?" if assigned_user_id is not None else ""
+        aggiornamento = (new_status, actor, redact_text(note), now, snoozed_until, now)
+        if assigned_user_id is not None:
+            aggiornamento += (assigned_user_id,)
         with self._connect() as conn:
-            if assigned_user_id is not None:
-                conn.execute(
-                    "UPDATE daily_plan_items SET status = ?, status_actor = ?, status_note = ?, "
-                    "status_updated_at = ?, snoozed_until = ?, assigned_user_id = ?, updated_at = ? "
-                    "WHERE tenant_id = ? AND id = ?",
-                    (
-                        new_status,
-                        actor,
-                        redact_text(note),
-                        now,
-                        snoozed_until,
-                        assigned_user_id,
-                        now,
-                        self.tenant_id,
-                        item_id,
-                    ),
-                )
-            else:
-                conn.execute(
-                    "UPDATE daily_plan_items SET status = ?, status_actor = ?, status_note = ?, "
-                    "status_updated_at = ?, snoozed_until = ?, updated_at = ? "
-                    "WHERE tenant_id = ? AND id = ?",
-                    (
-                        new_status,
-                        actor,
-                        redact_text(note),
-                        now,
-                        snoozed_until,
-                        now,
-                        self.tenant_id,
-                        item_id,
-                    ),
-                )
+            modifica = conn.execute(
+                "UPDATE daily_plan_items SET status = ?, status_actor = ?, status_note = ?, "
+                "status_updated_at = ?, snoozed_until = ?, updated_at = ?" + assegnazione
+                + " WHERE tenant_id = ? AND id = ? AND status = ? AND status_updated_at = ?"
+                " AND updated_at = ? AND assigned_user_id = ?",
+                aggiornamento + (self.tenant_id, item_id, *revisione),
+            )
+            if modifica.rowcount != 1:
+                raise InvalidStatusTransition("L’attività è cambiata. Riapri la proposta.")
             conn.commit()
         refreshed = self.get_item(item_id)
         assert refreshed is not None

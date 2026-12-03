@@ -83,7 +83,7 @@ def register_fascicolo_registro_routes(
     @app.route("/api/v1/ui/fascicoli/<id_fasc>/registro-cancelleria")
     def fascicolo_registro_cancelleria(id_fasc):
         """Pannello «Registro di cancelleria»: ultimo allineamento e storico differenze."""
-        from web.services.polisweb_fascicolo_sync import _diff_repository
+        from web.services.polisweb_fascicolo_sync import stato_registro_cancelleria
 
         utente = g.utente_corrente
         if not utente:
@@ -93,14 +93,7 @@ def register_fascicolo_registro_routes(
             fascicolo = gestore.get(id_fasc)
             if fascicolo is None:
                 return jsonify({"ok": False, "message": "Fascicolo non trovato."}), 404
-            diff_repo = _diff_repository(gestore)
-            return jsonify({
-                "ok": True,
-                "lastSyncAt": str(getattr(fascicolo, "last_sync_at", "") or ""),
-                "syncStatus": str(getattr(fascicolo, "sync_status", "") or ""),
-                "monitorato": diff_repo.ha_snapshot(id_fasc),
-                "differenze": diff_repo.storico(id_fasc, limite=20),
-            })
+            return jsonify(stato_registro_cancelleria(gestore, fascicolo))
         except Exception as exc:
             app.logger.exception("Errore pannello registro %s: %s", id_fasc, exc)
             return jsonify({"ok": False, "message": "Pannello registro non disponibile.", "differenze": []}), 200

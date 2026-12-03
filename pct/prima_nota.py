@@ -56,6 +56,10 @@ CATEGORIE = {
 METODI = ("banca", "cassa", "pos", "altro")
 
 
+class FiltroPrimaNotaNonValido(ValueError):
+    """Filtro non previsto dal registro della Prima nota."""
+
+
 def _norm(value: Any) -> str:
     return " ".join(str(value or "").split()).strip()
 
@@ -102,6 +106,34 @@ class MovimentoPrimaNota:
     @classmethod
     def from_dict(cls, dati: dict[str, Any]) -> "MovimentoPrimaNota":
         return cls(**{k: v for k, v in dict(dati or {}).items() if k in cls.__dataclass_fields__})
+
+
+def impronta_incassi_da_parcelle(movimenti: list[MovimentoPrimaNota]) -> str:
+    """Identifica i dati del lotto, a prescindere dall'ordine e dai nuovi ID."""
+    from hashlib import sha256
+
+    righe = []
+    for movimento in sorted(movimenti, key=lambda m: m.parcella_id):
+        dati = movimento.to_dict()
+        for chiave in ("id", "creato_il", "creato_da"):
+            dati.pop(chiave, None)
+        righe.append(dati)
+    return sha256(json.dumps(righe, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()
+
+
+def riepiloga_movimenti(rows: list[MovimentoPrimaNota]) -> dict[str, Any]:
+    incassi = round(sum(m.importo for m in rows if m.tipo == "INCASSO"), 2)
+    pagamenti = round(sum(m.importo for m in rows if m.tipo == "PAGAMENTO"), 2)
+    per_categoria: dict[str, float] = {}
+    for m in rows:
+        per_categoria[m.categoria] = round(per_categoria.get(m.categoria, 0.0) + m.importo, 2)
+    return {
+        "incassi": incassi,
+        "pagamenti": pagamenti,
+        "saldo": round(incassi - pagamenti, 2),
+        "per_categoria": per_categoria,
+        "movimenti": len(rows),
+    }
 
 
 class GestionePrimaNota:
@@ -347,7 +379,7 @@ class GestionePrimaNota:
         return storno
 
     # ------------------------------------------------------------------ letture
-    def registro(self, *, dal: str = "", al: str = "", tipo: str = "") -> list[MovimentoPrimaNota]:
+    def registro(self, *, dal: str = "", al: str = "", tipo: str = "", categoria: str = "", metodo: str = "", da_riconciliare: bool = False) -> list[MovimentoPrimaNota]:
         rows = list(self._movimenti.values())
         if dal:
             rows = [m for m in rows if m.data >= _iso_date(dal)]
@@ -355,26 +387,28 @@ class GestionePrimaNota:
             rows = [m for m in rows if m.data <= _iso_date(al)]
         if tipo:
             rows = [m for m in rows if m.tipo == tipo]
+        if categoria:
+            if not any(categoria in opzioni for opzioni in CATEGORIE.values()):
+                raise FiltroPrimaNotaNonValido("Categoria movimento non valida.")
+            rows = [m for m in rows if m.categoria == categoria]
+        if metodo:
+            if metodo not in METODI:
+                raise FiltroPrimaNotaNonValido("Metodo di pagamento non valido.")
+            rows = [m for m in rows if m.metodo == metodo]
+        if da_riconciliare:
+            rows = [
+                m for m in rows
+                if not m.riconciliato_il and m.metodo != "cassa" and not self._e_storno_o_stornato(m)
+            ]
         rows.sort(key=lambda m: (m.data, m.creato_il))
         return rows
 
     def saldi(self, *, dal: str = "", al: str = "") -> dict[str, Any]:
         rows = self.registro(dal=dal, al=al)
-        incassi = round(sum(m.importo for m in rows if m.tipo == "INCASSO"), 2)
-        pagamenti = round(sum(m.importo for m in rows if m.tipo == "PAGAMENTO"), 2)
-        per_categoria: dict[str, float] = {}
-        for m in rows:
-            per_categoria[m.categoria] = round(per_categoria.get(m.categoria, 0.0) + m.importo, 2)
-        return {
-            "incassi": incassi,
-            "pagamenti": pagamenti,
-            "saldo": round(incassi - pagamenti, 2),
-            "per_categoria": per_categoria,
-            "movimenti": len(rows),
-        }
+        return riepiloga_movimenti(rows)
 
     # ------------------------------------------------------------ riconciliazione
-    def incassi_da_parcelle(self, gestione_fatturazione: Any, *, attore: str = "") -> list[MovimentoPrimaNota]:
+    def incassi_da_parcelle(self, gestione_fatturazione: Any, *, attore: str = "", anteprima: str = "") -> list[MovimentoPrimaNota]:
         """Importa come incassi le parcelle pagate non ancora registrate.
 
         Idempotente per ``parcella_id``: una parcella pagata genera al massimo
@@ -382,6 +416,19 @@ class GestionePrimaNota:
         data e' la data di pagamento registrata in fatturazione.
         """
 
+        creati = self.proponi_incassi_da_parcelle(gestione_fatturazione, attore=attore)
+        if anteprima and anteprima != impronta_incassi_da_parcelle(creati):
+            raise ValueError("Le parcelle da riconciliare sono cambiate. Verifica una nuova anteprima.")
+        if creati:
+            for movimento in creati:
+                if movimento.id in self._movimenti:
+                    raise ValueError("Identificativo del movimento già presente nel registro.")
+            self._movimenti.update({movimento.id: movimento for movimento in creati})
+            self._salva()
+        return creati
+
+    def proponi_incassi_da_parcelle(self, gestione_fatturazione: Any, *, attore: str = "") -> list[MovimentoPrimaNota]:
+        """Costruisce e valida il lotto di incassi prima del salvataggio."""
         gia_registrate = {m.parcella_id for m in self._movimenti.values() if m.parcella_id}
         pending: dict[str, MovimentoPrimaNota] = {}
         creati: list[MovimentoPrimaNota] = []
@@ -432,12 +479,6 @@ class GestionePrimaNota:
                 continue
             pending[parcella_id] = movimento
             creati.append(movimento)
-        if creati:
-            for movimento in creati:
-                if movimento.id in self._movimenti:
-                    raise ValueError("Identificativo del movimento già presente nel registro.")
-            self._movimenti.update({movimento.id: movimento for movimento in creati})
-            self._salva()
         return creati
 
     # ------------------------------------------------------------ riconciliazione bancaria
@@ -500,13 +541,10 @@ class GestionePrimaNota:
     def non_riconciliati(self, *, dal: str = "", al: str = "") -> list[MovimentoPrimaNota]:
         """Movimenti bancari senza riscontro: esclusi contanti, storni e stornati."""
 
-        return [
-            m for m in self.registro(dal=dal, al=al)
-            if not m.riconciliato_il and m.metodo != "cassa" and not self._e_storno_o_stornato(m)
-        ]
+        return self.registro(dal=dal, al=al, da_riconciliare=True)
 
     # ------------------------------------------------------------------ export
-    def esporta_csv(self, *, dal: str = "", al: str = "") -> str:
+    def esporta_csv(self, *, dal: str = "", al: str = "", tipo: str = "", categoria: str = "", metodo: str = "", da_riconciliare: bool = False) -> str:
         """Registro cronologico in CSV per il commercialista (delimitatore ;)."""
 
         def _sicura(value: str) -> str:
@@ -520,7 +558,7 @@ class GestionePrimaNota:
         writer.writerow(
             ["Data", "Tipo", "Importo", "Categoria", "Controparte", "Causale", "Metodo", "Documento", "Fascicolo", "Note"]
         )
-        for m in self.registro(dal=dal, al=al):
+        for m in self.registro(dal=dal, al=al, tipo=tipo, categoria=categoria, metodo=metodo, da_riconciliare=da_riconciliare):
             writer.writerow(
                 [
                     format_date_it(m.data),

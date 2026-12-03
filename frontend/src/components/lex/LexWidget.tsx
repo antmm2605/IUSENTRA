@@ -107,7 +107,7 @@ export function LexWidget({ versione = '' }: { versione?: string }) {
                 <i className="bi bi-file-earmark-arrow-up"/>
                 <span>Carica documenti</span>
               </label>
-              <input id="pct-ai-upload" className="pct-ai-upload-input" type="file" multiple accept=".pdf,.docx,.txt,.md,.json,.html,.htm,.csv"/>
+              <input id="pct-ai-upload" className="pct-ai-upload-input" type="file" multiple accept=".pdf,.docx,.txt,.md,.json,.html,.htm,.csv,.png,.jpg,.webp,.ico"/>
               <button id="pct-ai-mic" className="pct-ai-tool-btn" type="button" title="Detta la richiesta a Lex" aria-label="Detta la richiesta a Lex">
                 <i className="bi bi-mic-fill"/>
                 <span>Microfono</span>

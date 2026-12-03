@@ -505,7 +505,9 @@ def normativa_visualizza():
 
 @api_v1_ricerca_legale.get("/cerca")
 @_richiedi_auth
-def ricerca_unica():
+def ricerca_unica(
+    *, query_norme: str | None = None, query_prassi: str | None = None, ente_prassi: str = "", anno_prassi: str = "",
+):
     """Casella unica «Cerca norme, sentenze e prassi»: lo stesso motore di Lex (``lex.ricerca_unica.cerca``).
 
     ``tipi`` (separati da virgola) limita i gruppi: la pagina chiede prima ``norme`` (risposta immediata) e poi gli
@@ -516,13 +518,18 @@ def ricerca_unica():
         return denied
     from lex.ricerca_unica import TIPI, cerca, prepara
 
-    domanda = str(request.args.get("q", "") or "")[:300].strip()
+    richiesta_lex = query_norme if query_norme is not None else query_prassi
+    domanda = (str(request.args.get("q", "") or "") if richiesta_lex is None else richiesta_lex)[:300].strip()
     prepara(dict(current_app.config))
     if not domanda:
         return jsonify(ok=True, domanda="", gruppi={}, interpretazione=None, tipi=[], tempi={})
     tipi = [t for t in str(request.args.get("tipi", "") or "").split(",") if t in TIPI] or None
     filtri = {nome: str(request.args.get(nome, "") or "")[:40] for nome in ("corte", "anno", "ente")}
-    if filtri["anno"] and not filtri["anno"].isdigit():
+    if query_norme is not None:
+        tipi, filtri = ["norme"], {}
+    elif query_prassi is not None:
+        tipi, filtri = ["prassi"], {"ente": ente_prassi, "anno": anno_prassi}
+    if filtri.get("anno") and not filtri["anno"].isdigit():
         filtri["anno"] = ""
     try:
         esito = cerca(domanda, tipi, filtri, config=dict(current_app.config))
@@ -535,7 +542,7 @@ def ricerca_unica():
 
 @api_v1_ricerca_legale.get("/normativa/atti/<int:act_id>/indice")
 @_richiedi_auth
-def normativa_indice_atto(act_id: int):
+def normativa_indice_atto(act_id: int, *, filtro: str | None = None):
     """Tutti gli articoli di un atto con la rubrica («Sfoglia gli articoli»), filtrabili per numero o parola."""
     denied = _permesso_normativa()
     if denied is not None:
@@ -543,6 +550,6 @@ def normativa_indice_atto(act_id: int):
     from lex.ricerca_unica import articoli_dell_atto
 
     try:
-        return jsonify(articoli_dell_atto(act_id, str(request.args.get("filtro", "") or "")[:120]))
+        return jsonify(articoli_dell_atto(act_id, (request.args.get("filtro", "") if filtro is None else filtro)[:120]))
     except (OSError, sqlite3.Error) as exc:
         return _archivio_non_disponibile(exc, "L'elenco degli articoli non è disponibile in questo momento.")

@@ -69,14 +69,15 @@ def _presidio_mattutino() -> dict[str, Any]:
                             "messaggio": str(giro.get("error") or "").strip()} if giro else {}}
 
 
-def build_workflow_agents_payload() -> dict[str, Any]:
+def build_workflow_agents_payload(*, chiudi_proposte: bool = True) -> dict[str, Any]:
     tenant_scope = current_tenant_scope()
     runtime = _runtime(tenant_scope)
-    try:
-        # Le anteprime vecchie e senza fascicolo non restano aperte per sempre nella coda (collaudo 21/11).
-        runtime.chiudi_proposte_superate()
-    except Exception:
-        current_app.logger.exception("Lavori automatici di Lex: chiusura delle proposte superate non riuscita")
+    if chiudi_proposte:
+        try:
+            # Le anteprime vecchie e senza fascicolo non restano aperte nella coda.
+            runtime.chiudi_proposte_superate()
+        except Exception:
+            current_app.logger.exception("Lavori automatici di Lex: chiusura delle proposte superate non riuscita")
     return {
         "ok": True,
         "feature_flags": workflow_agent_flags_payload(),

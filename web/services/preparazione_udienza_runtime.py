@@ -115,7 +115,8 @@ def registra_esito(sessione: Any, dati: dict[str, Any], *, agenda: Any, fascicol
 
     from pct.agenda import StatoAppuntamento, TipoAppuntamento
     from pct.fascicoli import EsitoAttivita, TipoAttivita
-    from pct.scadenziario import TipoTermine
+    from pct.scadenze_stato import termine_note_in_sostituzione
+    from pct.scadenziario import StatoTermine, TipoTermine
 
     esito = str(dati.get("esito") or "")
     if esito not in ESITI:
@@ -177,6 +178,14 @@ def registra_esito(sessione: Any, dati: dict[str, Any], *, agenda: Any, fascicol
             fascicoli.aggiorna(fascicolo.id, data_prossima_udienza=prossima)
     if app is not None and str(getattr(app.stato, "value", app.stato)) not in {"COMPLETATO", "ANNULLATO"}:
         agenda.cambia_stato(app.id, StatoAppuntamento.COMPLETATO)
+    if app is not None and app.stato != StatoAppuntamento.ANNULLATO:
+        data_udienza = str(app.data_ora or "")[:10]
+        udienze = scadenziario.tutte(tipo=TipoTermine.UDIENZA, id_fascicolo=sessione.id_fascicolo, solo_aperte=False)
+        for voce in udienze:
+            if (voce.id_appuntamento == app.id and voce.stato in {StatoTermine.APERTO, StatoTermine.SCADUTO}
+                    and str(voce.data_scadenza or "")[:10] == data_udienza and data_udienza <= oggi.isoformat()
+                    and not termine_note_in_sostituzione(voce)):
+                scadenziario.completa(voce.id, note=f"Esito registrato nella preparazione udienza {sessione.id}.")
     sessione.step5_confermato, sessione.stato = True, "completato"
     sessione.completato_il = datetime.now().isoformat(timespec="seconds")
     return creati

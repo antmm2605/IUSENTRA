@@ -69,6 +69,7 @@ export type TimesheetSummary = {
 
 export type TimesheetBilling = {
   ready: boolean
+  revision: string
   issues: string[]
   count: number
   hours: number
@@ -154,6 +155,7 @@ const emptyTimesheetData: TimesheetData = {
   options: { clients: [], matters: [], statuses: [], users: [] },
   billing: {
     ready: false,
+    revision: '',
     issues: [],
     count: 0,
     hours: 0,
@@ -292,6 +294,7 @@ function billingFrom(value: unknown): TimesheetBilling {
   if (!isRecord(value)) return emptyTimesheetData.billing
   return {
     ready: Boolean(value.ready),
+    revision: text(value.revision),
     issues: Array.isArray(value.issues) ? value.issues.map((item) => text(item)).filter(Boolean) : [],
     count: number(value.count),
     hours: number(value.hours),

@@ -17,6 +17,8 @@ import zipfile
 import hashlib
 import os
 import shutil
+from contextlib import ExitStack
+from io import BytesIO
 from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Optional, List, Dict, Any, Mapping
@@ -89,6 +91,7 @@ class RecordBackup:
     errore: str = ""
     # For incremental: reference to previous full backup
     backup_base_id: str = ""
+    giorno_pianificato: str = ""
 
     def to_dict(self) -> Dict:
         d = asdict(self)
@@ -278,6 +281,8 @@ class GestioneBackup:
         componenti: Optional[List[str]] = None,
         password: str = "",
         nota: str = "",
+        *,
+        giorno_pianificato: str = "",
     ) -> RecordBackup:
         """
         Esegue un backup.
@@ -288,10 +293,11 @@ class GestioneBackup:
                         None = tutti i percorsi registrati.
             password: cifra con AES-256 se fornita (sovrascrive config).
             nota: nota libera allegata al record.
+            giorno_pianificato: data ISO della pianificazione, se avviato dal worker.
         Returns:
             RecordBackup con i metadati del backup.
         """
-        record = RecordBackup(tipo=tipo, nota=nota)
+        record = RecordBackup(tipo=tipo, nota=nota, giorno_pianificato=giorno_pianificato)
         usa_password = password or self._config.password
 
         try:
@@ -300,7 +306,7 @@ class GestioneBackup:
 
             # Determina backup di riferimento per incrementale
             if tipo == TipoBackup.INCREMENTALE:
-                base = self._ultimo_backup_completo()
+                base = self._ultimo_backup_completo(record.componenti)
                 if base:
                     record.backup_base_id = base.id
 
@@ -390,6 +396,28 @@ class GestioneBackup:
 
     # ---- ripristino
 
+    def base_per_ripristino(self, record: RecordBackup) -> RecordBackup:
+        base = self.get(record.backup_base_id) if record.backup_base_id else None
+        if record.tipo != TipoBackup.INCREMENTALE or not base or base.tipo != TipoBackup.COMPLETO:
+            raise ValueError("Non è disponibile una copia completa di base per questo incrementale.")
+        if base.stato != StatoBackup.OK:
+            raise ValueError("La copia completa di base non risulta integra.")
+        return base
+
+    def _archivio_ripristino(self, record: RecordBackup, password: str) -> zipfile.ZipFile:
+        file_path = Path(record.percorso_file)
+        if not record.percorso_file or not file_path.is_file():
+            raise FileNotFoundError("File backup non trovato.")
+        if _sha256_file(file_path) != record.hash_file:
+            record.stato = StatoBackup.CORROTTO
+            self._salva_registro()
+            raise ValueError("Integrità del backup compromessa (hash mismatch)")
+        if not record.cifrato:
+            return zipfile.ZipFile(file_path, "r")
+        if not password:
+            raise ValueError("Il backup è cifrato: fornire la password")
+        return zipfile.ZipFile(BytesIO(_decrypt_zip(file_path, password)), "r")
+
     def ripristina(
         self,
         id_backup: str,
@@ -397,83 +425,57 @@ class GestioneBackup:
         componenti: Optional[List[str]] = None,
         password: str = "",
         sovrascrivi: bool = False,
+        *,
+        includi_base: bool = False,
     ) -> Dict[str, Any]:
-        """
-        Ripristina un backup.
-
-        Args:
-            id_backup: ID del RecordBackup da ripristinare.
-            destinazione: cartella di destinazione.
-            componenti: lista di componenti da ripristinare (None = tutti).
-            password: password per decifrare (se cifrato).
-            sovrascrivi: se True sovrascrive i file esistenti.
-        Returns:
-            Dict con "file_ripristinati", "file_saltati", "errori".
-        """
+        """Estrae una copia oppure applica l’incrementale alla sua base completa."""
         record = self.get(id_backup)
         if not record:
             raise ValueError(f"Backup {id_backup!r} non trovato")
         if record.stato == StatoBackup.FALLITO:
             raise ValueError("Impossibile ripristinare un backup fallito")
 
+        archivi = [record]
+        selezionati = set(componenti or ())
+        if includi_base:
+            base = self.base_per_ripristino(record)
+            selezionati = selezionati or set(record.componenti)
+            if not selezionati or selezionati - set(base.componenti):
+                raise ValueError("La copia di base non copre tutti i componenti richiesti.")
+            archivi.insert(0, base)
+
         dest = Path(destinazione)
-        dest.mkdir(parents=True, exist_ok=True)
-
+        risultato = {"file_ripristinati": 0, "file_saltati": 0, "errori": [], "destinazione": str(dest)}
         usa_password = password or self._config.password
-        file_path = Path(record.percorso_file)
-
-        if not file_path.exists():
-            raise FileNotFoundError(f"File backup non trovato: {file_path}")
-
-        # Verifica integrità
-        hash_attuale = _sha256_file(file_path)
-        if hash_attuale != record.hash_file:
-            record.stato = StatoBackup.CORROTTO
-            self._salva_registro()
-            raise ValueError("Integrità del backup compromessa (hash mismatch)")
-
-        # Leggi ZIP (decifrando se necessario)
-        if record.cifrato:
-            if not usa_password:
-                raise ValueError("Il backup è cifrato: fornire la password")
-            zip_bytes = _decrypt_zip(file_path, usa_password)
-            import io
-            zf_source = zipfile.ZipFile(io.BytesIO(zip_bytes), "r")
-        else:
-            zf_source = zipfile.ZipFile(file_path, "r")
-
-        ripristinati = []
-        saltati = []
-        errori = []
-
-        with zf_source as zf:
-            for nome in zf.namelist():
-                if nome.startswith("_"):
-                    continue  # salta manifest e meta
-                if componenti:
-                    comp = nome.split("/")[0]
-                    if comp not in componenti:
+        with ExitStack() as risorse:
+            indice = {}
+            for copia in archivi:
+                archivio = risorse.enter_context(self._archivio_ripristino(copia, usa_password))
+                for voce in archivio.infolist():
+                    nome = voce.filename
+                    if voce.is_dir() or nome.startswith("_"):
                         continue
+                    if selezionati and nome.split("/", 1)[0] not in selezionati:
+                        continue
+                    indice[nome] = (archivio, voce)
+
+            dest.mkdir(parents=True, exist_ok=True)
+            radice = dest.resolve()
+            for nome, (archivio, voce) in indice.items():
                 out = (dest / nome).resolve()
-                if not out.is_relative_to(dest.resolve()):
-                    errori.append({"file": nome, "errore": "Percorso fuori dalla cartella di ripristino: voce ignorata."})
+                if not out.is_relative_to(radice):
+                    risultato["errori"].append({"file": nome, "errore": "Percorso fuori dalla cartella di ripristino."})
                     continue
                 if out.exists() and not sovrascrivi:
-                    saltati.append(nome)
+                    risultato["file_saltati"] += 1
                     continue
                 try:
                     out.parent.mkdir(parents=True, exist_ok=True)
-                    out.write_bytes(zf.read(nome))
-                    ripristinati.append(nome)
-                except Exception as e:
-                    errori.append({"file": nome, "errore": str(e)})
-
-        return {
-            "file_ripristinati": len(ripristinati),
-            "file_saltati": len(saltati),
-            "errori": errori,
-            "destinazione": str(dest),
-        }
+                    out.write_bytes(archivio.read(voce))
+                    risultato["file_ripristinati"] += 1
+                except Exception as exc:
+                    risultato["errori"].append({"file": nome, "errore": str(exc)})
+        return risultato
 
     # ---- verifica integrità
 
@@ -503,30 +505,46 @@ class GestioneBackup:
 
     # ---- eliminazione e rotazione
 
+    def copie_dipendenti(self, id_backup: str) -> List[RecordBackup]:
+        """Restituisce le copie incrementali che usano il backup come base."""
+        return [r for r in self._registro if r.backup_base_id == id_backup and r.stato != StatoBackup.FALLITO]
+
+    def _rimuovi_file(self, record: RecordBackup):
+        if not record.percorso_file:
+            return
+        percorso = Path(record.percorso_file)
+        if percorso.parent.resolve() != self.dir.resolve() or percorso.is_symlink():
+            raise ValueError("Il file della copia non appartiene alla cartella protetta dei backup.")
+        percorso.unlink(missing_ok=True)
+
     def elimina(self, id_backup: str):
         """Elimina un backup dal registro e dal filesystem."""
         record = self.get(id_backup)
         if not record:
             raise ValueError(f"Backup {id_backup!r} non trovato")
-        p = Path(record.percorso_file)
-        if p.exists():
-            p.unlink()
+        if self.copie_dipendenti(id_backup):
+            raise ValueError("La copia è la base di un backup incrementale ancora registrato.")
+        self._rimuovi_file(record)
         self._registro = [r for r in self._registro if r.id != id_backup]
         self._salva_registro()
 
-    def _ruota(self):
-        """Conserva solo i max_backup più recenti."""
+    def copie_da_ruotare(self, nuovo_tipo: Optional[TipoBackup] = None, componenti: Optional[List[str]] = None) -> List[RecordBackup]:
+        """Calcola le copie da rimuovere insieme alle basi da conservare."""
         max_b = self._config.max_backup
         if max_b <= 0:
-            return
-        # Ordina per timestamp decrescente
+            return []
         completati = [r for r in self._registro if r.stato == StatoBackup.OK]
         completati.sort(key=lambda r: r.timestamp, reverse=True)
-        da_eliminare = completati[max_b:]
+        if nuovo_tipo is not None:
+            base = self._ultimo_backup_completo(list(self._risolvi_componenti(componenti))) if nuovo_tipo == TipoBackup.INCREMENTALE else None
+            completati.insert(0, RecordBackup(tipo=nuovo_tipo, backup_base_id=base.id if base else ""))
+        basi_protette = {r.backup_base_id for r in completati[:max_b] if r.backup_base_id}
+        return [r for r in completati[max_b:] if r.id not in basi_protette]
+
+    def _ruota(self):
+        da_eliminare = self.copie_da_ruotare()
         for r in da_eliminare:
-            p = Path(r.percorso_file)
-            if p.exists():
-                p.unlink()
+            self._rimuovi_file(r)
             self._registro = [rec for rec in self._registro if rec.id != r.id]
         if da_eliminare:
             self._salva_registro()
@@ -574,10 +592,11 @@ class GestioneBackup:
             return dict(self._percorsi)
         return {k: v for k, v in self._percorsi.items() if k in componenti}
 
-    def _ultimo_backup_completo(self) -> Optional[RecordBackup]:
+    def _ultimo_backup_completo(self, componenti: Optional[List[str]] = None) -> Optional[RecordBackup]:
         completi = [
             r for r in self._registro
             if r.tipo == TipoBackup.COMPLETO and r.stato == StatoBackup.OK
+            and set(componenti or ()) <= set(r.componenti)
         ]
         if not completi:
             return None

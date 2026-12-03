@@ -13,6 +13,12 @@ type Props = { fascicoloId: string; quadro: Quadro; deposito: Deposito; onAggior
 export function DepositoDettaglio({ fascicoloId, quadro, deposito: d, onAggiorna }: Props) {
   const [scheda, setScheda] = useState<SchedaPortale | null>(null)
   const [errore, setErrore] = useState('')
+  const [proposta] = useState(() => new URLSearchParams(window.location.search))
+  const [confermato, setConfermato] = useState(false)
+  const codice = proposta.get('pdp_stato') || ''
+  const revisione = proposta.get('pdp_revisione') || ''
+  const statoProposto = proposta.get('pdp_deposito') === d.id && /^[a-f0-9]{64}$/.test(revisione)
+    ? quadro.stati.find(s => s.codice === codice && !['BOZZA', 'PRONTO'].includes(codice)) : undefined
   const [lavoro, setLavoro] = useState(false)
   useEffect(() => {
     let attivo = true
@@ -43,7 +49,17 @@ export function DepositoDettaglio({ fascicoloId, quadro, deposito: d, onAggiorna
             <button type="button" disabled={lavoro} onClick={() => void esegui(() => penaleApi.elimina(fascicoloId, d.id))}><Trash2 size={14}/> Elimina bozza</button>
           </>
         ) : null}
-        {!inPreparazione ? (
+        {!inPreparazione && statoProposto && !confermato ? (
+          <section aria-label="Stato PDP proposto">
+            <p>Stato registrato {d.statoEtichetta} · Stato proposto {statoProposto.etichetta}</p>
+            <button type="button" className="iu-pdp-primario" disabled={lavoro} onClick={() => void esegui(async () => {
+              await penaleApi.stato(fascicoloId, d.id, { stato: statoProposto.codice, revisione })
+              setConfermato(true)
+            })}>Conferma stato PDP</button>
+          </section>
+        ) : null}
+        {confermato ? <p role="status">Stato PDP aggiornato nel fascicolo.</p> : null}
+        {!inPreparazione && (!statoProposto || confermato) ? (
           <label className="iu-pdp-stato">Stato sul PDP
             <select value={d.stato} disabled={lavoro} onChange={(e) => void esegui(() => penaleApi.stato(fascicoloId, d.id, { stato: e.target.value }))}>
               {quadro.stati.filter((s) => !['BOZZA', 'PRONTO'].includes(s.codice)).map((s) => <option key={s.codice} value={s.codice} title={s.descrizione}>{s.etichetta}</option>)}

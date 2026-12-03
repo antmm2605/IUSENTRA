@@ -107,3 +107,5 @@
 /* Riga vuota: su schermo stretto il messaggio resta nella parte visibile della tabella scorrevole. */
 .iu-pn-empty>span{position:sticky;left:12px;display:inline-block;max-width:calc(100vw - 72px);white-space:normal}
 @media (max-width:768px){.iu-pn-empty{text-align:left;padding-inline:0}}
+
+.iu-pn-page tr[aria-current="true"] > td { background: var(--iu-blue-50, #eff6ff); }

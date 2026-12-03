@@ -685,3 +685,2308 @@ Collaudi locali: tutte le venti materie, pratiche dello stesso cliente con RG di
 La CI completa della candidata 2.490.27 ha individuato una regressione dell’ottimizzazione delle scritture identiche: la copia in memoria usata dal comando nativo di esito udienza non inizializza il repository dell’Agenda persistente. La candidata 27 non è stata attivata né localmente né sul server. La condizione di ottimizzazione verifica ora esplicitamente la presenza del repository: le copie in memoria mantengono la consegna atomica già esistente tramite lo scrittore SQL, mentre l’Agenda persistente mantiene deduplicazione e controllo di concorrenza. Nessuna regola, formula o data è cambiata. Correzione riportata anche nella copia locale primaria. Primo collaudo 71 test tutti superati; ulteriori comandi, gate, build e verifica reale della versione 28 ancora da completare.
 
 - Collaudo finale sorgenti 2.490.28: 111 test superati, zero errori e zero esclusioni, compresi tutti i test dei comandi e della consegna degli esiti della preparazione udienza, Agenda SQL, modelli in memoria, concorrenza e instradamento delle fonti. Pre-push e contratti generati positivi. La CI della candidata 27 ha dimostrato il difetto prima dell’attivazione; nuova CI, build e prove reali 28 ancora da completare.
+
+### 01/12/2026 — catalogo e richieste di calcolo in Lex, collaudo locale
+
+Nel catalogo generato di Lex mancava il modello «Termine processuale civile in giorni», già disponibile nel motore. La rigenerazione lo riallinea. Le richieste composte dal solo titolo di un calcolatore chiedono ora i dati del caso. Le consultazioni di categorie catastali, indici ISTAT e tassi possono mostrare le rispettive tabelle anche senza filtri. Prima della correzione alcuni moduli restituivano importi iniziali pari a zero o un esito di regolarità in assenza dei dati del caso.
+
+Il test del catalogo verifica la selezione e la risposta deterministica per ciascuno degli 84 titoli. Confronto di impronte, confronto testuale e OCR usano tre componenti dedicati di Strumenti legali. La loro esecuzione tramite Lex e la verifica delle altre aree di IUSENTRA restano aperte. Modifiche nel checkout di collaudo, verifica sul prodotto installato da eseguire.
+
+### 01/12/2026 — accesso agli strumenti documentali dalla chat Lex
+
+Le richieste per confronto di impronte, confronto testuale e OCR aprono dalla chat i moduli originali di Strumenti legali. I due confronti elaborano gli input sul dispositivo. L’OCR usa il flusso di selezione, revisione ed esportazione già autorizzato dell’applicazione. Le domande normative e le operazioni negate non attivano i moduli. Il comando nella cronologia conserva esclusivamente il collegamento al modulo e il suo titolo.
+
+Collaudo locale con studio sintetico autenticato: tutte e tre le destinazioni aprono la shell incorporata e l’API seleziona il componente atteso. Passati 61 test tra instradamento e servizio OCR. La prova del renderer verifica l’azione nella cronologia e il rifiuto di indirizzi estranei. Restano da verificare l’interazione nei tre moduli sul prodotto installato e l’esecuzione diretta su allegati già acquisiti in Lex.
+
+### 01/12/2026 — menu e sottomenu IUSENTRA nella chat Lex
+
+Le richieste di navigazione della chat usano le stesse voci della ricerca laterale, comprese le sezioni chiuse e i raggruppamenti di Gestione e strumenti. L’elenco deriva dal profilo e dai moduli abilitati nella sessione. Le risposte riportano il percorso della voce e il collegamento. Le richieste giuridiche e quelle di calcolo mantengono il proprio instradamento.
+
+Browser Chromium con studio sintetico autenticato: 70 voci disponibili, collegamenti confrontati con quelli della ricerca laterale e risposta Lex per Nuovo Appuntamento verificata. Positivi controllo TypeScript, test di ricerca e rendering della chat, build del bundle e verifica della provenienza. Collaudo servito su porta separata. Il servizio installato sulla porta 8080 richiede ancora verifica della candidata. Il riconoscimento del menu copre le destinazioni, mentre la descrizione e l’esecuzione di ogni operazione interna richiedono prove per modulo.
+
+### 01/12/2026 — funzioni dei moduli consultabili nella chat Lex
+
+Le richieste «Cosa posso fare in Agenda?» e «Come funziona Preventivi e Incarichi?» ora descrivono le operazioni accessibili oltre alla posizione nel menu. Per i moduli censiti Lex riusa titoli, descrizioni e schede operative dell’applicazione. Le schede collegate vengono filtrate con le stesse verifiche di permesso e abilitazione della navigazione. Per Agenda sono state verificate le azioni visibili nella pagina e i dati richiesti per preparare un appuntamento.
+
+Nel browser con studio sintetico autenticato risultano disponibili il collegamento d’importazione del calendario e la descrizione del conferimento di incarico. Il quesito sul termine per il deposito mantiene il percorso giuridico. Passati test di navigazione e renderer, controllo TypeScript, build e controllo provenienza. La consultazione delle schede non attesta l’esecuzione di tutte le operazioni né copre le azioni senza scheda nei singoli moduli.
+
+### 01/12/2026 — preparazione e salvataggio di un appuntamento da Lex
+
+Per una richiesta esplicita con titolo tra virgolette, data e ora, Lex prepara il modulo Agenda per appuntamento, udienza o promemoria. L’eventuale durata rispetta gli incrementi del modulo. I dati della bozza restano nella sessione del browser e sono rileggibili dal profilo e dallo studio che l’hanno preparata. L’indirizzo contiene soltanto un identificativo temporaneo. Il salvataggio usa il modulo originale, con controllo disponibilità, gestione conflitti e autorizzazione del server. La bozza è rimossa al salvataggio confermato.
+
+Prova Chromium con studio sintetico: chat → modulo incorporato → dati precompilati → salvataggio → lettura dall’API Agenda. Verificato un singolo evento con data, ora e durata corrette e ripristino del modulo vuoto riaprendo la bozza consumata. Passati undici test JavaScript, verifica del renderer, controllo TypeScript, build, provenienza e due controlli di cache dello script Lex. La prova copre il salvataggio dell’appuntamento e la validazione della richiesta di udienza. Restano da verificare gli altri tipi e operazioni di Agenda e le azioni negli altri moduli. La candidata è stata provata su una porta di collaudo separata da 8080.
+
+### 01/12/2026 — scadenza manuale da Lex
+
+Per una richiesta esplicita con titolo e data, Lex apre il modulo Nuova Scadenza precompilato. Usa il tipo generico Altro e lascia al profilo la verifica di classificazione, fascicolo e responsabile. La data proviene dalla richiesta. La compilazione non imposta un termine processuale, un profilo di calcolo o il carattere perentorio. La richiesta di calcolare un termine continua a usare il percorso dei calcolatori. Il modulo salva con la route nativa dopo conferma dell’utente. Il contenuto della bozza è legato alla sessione, allo studio e al profilo con permesso di scrittura.
+
+Prova Chromium con studio sintetico: nessuna scadenza prima della conferma, salvataggio di una sola scadenza alla data indicata, verifica dal registro via API e rimozione della bozza. Riprovata la creazione di un appuntamento dopo la condivisione della gestione delle bozze. Passati 23 test JavaScript, verifica del renderer, due controlli di cache dello script, TypeScript, build e provenienza. La prova riguarda la creazione manuale e non certifica l’esecuzione di tutte le operazioni dello Scadenziario.
+
+### 01/12/2026 — anagrafiche e procura alle liti con cliente nominato in Lex
+
+Lex prepara schede distinte per cliente persona fisica, cliente persona giuridica e soggetto. Il ruolo del soggetto è indicato dall’utente. Il modulo nativo conserva i propri controlli e richiede all’utente di completare gli ulteriori dati obbligatori. Le bozze Lex usano la sessione del browser e restano separate dalle bozze automatiche del modulo. Prova Chromium con studio sintetico: salvataggio nativo e successiva rilettura dei tre tipi di scheda.
+
+Per «Genera una procura alle liti per [cliente]», la scheda nominata prevale sul contesto aperto. Il risolutore distingue omonimi, riconosce nome completo o identificativo e verifica che il fascicolo appartenga al cliente. Un fascicolo espressamente richiesto e assente non viene sostituito. Il modello ufficiale del catalogo interno mostra un’anteprima con i dati disponibili, segnala i campi da completare e apre il compilatore con la scheda selezionata. Con app sintetica autenticata è stato verificato il passaggio dall’anagrafica alla risposta di chat con codice fiscale e indirizzo, oltre al percorso del compilatore. L’anteprima del caso provato richiedeva dati ulteriori e non è stata firmata o salvata come atto definitivo.
+
+### 01/12/2026 — riuso dell’anagrafica negli altri atti e lettura diretta
+
+Per le richieste di compilazione che indicano esplicitamente «per il cliente …», Lex cerca il riferimento nell’anagrafica, verifica il profilo e riusa i campi nel modello individuato. Il cliente nominato prevale sul contesto aperto. Il fascicolo indicato deve appartenere al cliente e non è sostituito se assente. Se manca un fascicolo, si può aprire il compilatore con i dati già disponibili e completare la pratica prima di salvare. Prova autenticata su procura e diffida con verifica del collegamento alla scheda, del codice fiscale e dell’indirizzo.
+
+Per «Mostrami tutti i dati anagrafici del cliente …», Lex legge le schede ammesse dalla stessa regola di visibilità delle cartelle cliente. Mostra nelle schede della chat i campi compilati del modulo anagrafico raggruppati per identità, recapiti, indirizzi, documento e dati di studio. Il collegamento apre la fonte concreta. Il perimetro di questa prova è la scheda anagrafica, con dati sintetici verificati nel browser. Allegati, comunicazioni, procedimenti e altri contenuti della cartella richiedono prove distinte.
+
+### 01/12/2026 — consultazione della cartella cliente da Lex
+
+Richieste come «Mostrami la cartella completa del cliente Mario Rossi» o «Elenca i documenti del cliente Mario Rossi» riusano le letture della cartella IUSENTRA. Ogni sezione è letta con il permesso corrispondente e soltanto per una scheda cliente visibile e risolta. La risposta mostra il conteggio per sezione, le voci impaginate e i collegamenti alle fonti. È possibile chiedere una singola sezione e la pagina successiva. La funzione consulta il catalogo dei documenti, senza attestare la lettura del loro contenuto.
+
+Prova Chromium con studio sintetico autenticato: fascicolo, documento associato, appuntamento e scadenza mostrati nella chat, collegamento alla cartella corretto e fascicolo estraneo escluso. Test mirati su permessi, pagine successive e repository delle sezioni non richieste. Restano da verificare su dati di collaudo le altre sezioni e la consultazione integrale dei singoli documenti e messaggi.
+
+### 01/12/2026 — lettura del contenuto dei documenti da Lex
+
+Richieste come «Leggi il documento “Atto.pdf” del cliente Mario Rossi pagina 2» risolvono il documento per nome o ID all’interno dei fascicoli autorizzati del cliente, oppure nel fascicolo aperto. I nomi ambigui richiedono una scelta e i documenti eliminati sono esclusi. La trascrizione riusa il lettore nativo e l’estrazione documentale di IUSENTRA, mostra pagina, parti successive e fonte originale, e distingue il risultato OCR dal testo nativo. Il testo trascritto viene mostrato come testo semplice.
+
+Nel browser con studio sintetico sono stati verificati il contenuto di un file TXT, la seconda pagina di un PDF nativo e i collegamenti ai documenti originali. I test mirati coprono anche un messaggio EML in archivio, l’uscita oltre l’ultima pagina e l’esclusione di un duplicato eliminato. La prova non attesta la lettura delle caselle di posta né il riconoscimento OCR per ogni formato e dispositivo.
+
+### 01/12/2026 — lettura diretta di PEC e posta ordinaria da Lex
+
+La richiesta «Leggi la PEC con oggetto …» o «Leggi l’email ordinaria con id …» usa la casella del tenant attivo e il permesso di lettura dei messaggi. La ricerca per oggetto è esatta e gestisce gli omonimi indicando ID, mittente e data. Il dettaglio riusa il lettore nativo della casella, mostra corpo e allegati disponibili, distingue il MIME originale dal testo ricostruito e conserva lo stato di lettura. Il corpo esteso è consultabile in parti. La richiesta non sincronizza la posta né crea un catalogo mancante.
+
+Prova Chromium con studio sintetico: verificati una PEC e un’email ordinaria, con corpo, allegato, provenienza EML, collegamento alla casella e stato non letto invariato. Eseguiti 36 test del repository su SQLite e PostgreSQL isolato, oltre alle prove di autorizzazione, renderer e dettaglio nativo. Resta da verificare la lettura diretta di ogni tipo di allegato e gli altri flussi operativi della posta.
+
+### 01/12/2026 — lettura diretta degli allegati di casella da Lex
+
+La richiesta «Leggi l’allegato “Atto.pdf” della PEC con oggetto “Invito” pagina 2» risolve il messaggio nel tenant attivo e usa il recupero nativo degli allegati da file, archivio o EML. Il testo riusa il lettore documentale, con pagine, parti, fonte originale e indicazione OCR quando applicabile. Allegati omonimi si distinguono per indice della casella.
+
+Verifica Chromium autenticata su studio sintetico con lettura da EML di un allegato TXT via nome nella PEC e via indice nella posta ordinaria, collegamenti originali e stato non letto conservato. I test verificano anche la separazione fra oggetto, nome, pagina e parte, e il rifiuto prima di accedere alla casella senza permesso. La verifica browser riguarda il TXT.
+
+### 01/12/2026 — sentenza dal fascicolo per cliente, RG e ufficio
+
+Lex risolve il cliente visibile e il numero/anno di ruolo nei fascicoli a lui associati. Si può aggiungere «presso il Tribunale di Milano» oppure «ufficio giudiziario …» dopo il RG. Il nome o codice ufficio deve coincidere con il fascicolo. Più fascicoli dello stesso cliente con quel RG richiedono un’ulteriore scelta. L’apertura mostra il PDF nella chat e offre il collegamento al visualizzatore nativo.
+
+Per la sintesi o con l’ufficio indicato, Lex confronta anche l’intestazione del PDF con il fascicolo, rifiuta le discordanze rilevate e distingue il riscontro nel fascicolo dalla conferma nel documento. La sintesi legge le pagine del PDF selezionato e mostra estratti di fatti, motivazione e dispositivo con rimandi alla pagina e indicazione di eventuali estrazioni mancanti. Una richiesta immediatamente successiva come «Fammi una sintesi» conserva i riferimenti della richiesta precedente.
+
+La ricerca riguarda le sentenze archiviate nei fascicoli IUSENTRA. Le comunicazioni presenti esclusivamente in PEC richiedono l’acquisizione nel fascicolo o la lettura per messaggio e allegato.
+
+Verificati in Chromium il rifiuto di un ufficio diverso da quello registrato, la conferma dell’ufficio dall’intestazione del PDF, la restituzione dei byte originali, la sintesi contestuale su due pagine e l’esclusione di un altro cliente. Test mirati su selezione con RG uguale tra uffici, normalizzazione del numero e dell’ufficio, codice del portale e mantenimento dell’ufficio nella richiesta successiva.
+
+### 01/12/2026 — apertura fascicolo dal modulo nativo tramite Lex
+
+«Prepara un fascicolo civile per il cliente Mario Rossi titolo “Restituzione del bene” oggetto “Consegna del bene trattenuto”» verifica il permesso di scrittura, seleziona la scheda visibile del cliente e apre la normale pagina di creazione con tipo, titolo, oggetto e cliente. Il modulo salva con la normale richiesta di IUSENTRA dopo l’azione dell’utente. Il collegamento riusa i parametri di precompilazione della pagina nativa.
+
+Verifica Chromium autenticata su studio sintetico con comando dalla chat, precompilazione dei quattro dati e risposta positiva al salvataggio dal pulsante del modulo. Test per il permesso di scrittura, l’esclusione di un cliente estraneo e la distinzione tra accesso a un fascicolo esistente e creazione.
+
+### 01/12/2026 — consultazione delle ore lavorate tramite Lex
+
+Lex applica i filtri di cliente e periodo di Ore lavorate alle registrazioni visibili. Il riepilogo usa le statistiche native per tempo, valore fatturabile e voci annullate. Mostra le righe in pagine da otto e apre il timesheet con gli stessi filtri. La domanda «Quante ore ho lavorato…» restringe la lettura alle registrazioni del profilo attivo.
+
+Verifica Chromium autenticata con registrazioni sintetiche. Due righe di novembre per il cliente richiesto hanno totalizzato 105 minuti nella chat e nell’API nativa. Sono state escluse una voce di ottobre e una di un altro cliente. Test mirato sul parsing del periodo e sul permesso di lettura.
+
+### 01/12/2026 — registrazione del tempo tramite Lex
+
+«Registra 75 minuti per “Esame contratto” il 20/11/2026 non fatturabile» apre Ore lavorate con descrizione, durata, data e fatturabilità compilate. Il modulo lascia selezionabili cliente e fascicolo e usa il normale comando Salva attività. La bozza resta nella sessione del titolare e viene rimossa dopo la conferma del server.
+
+Verificati in Chromium i dati precompilati dalla chat, il salvataggio dalla finestra del timesheet, la lettura della voce dall’API nativa e il consumo della bozza. Passati i test del parser, il controllo TypeScript, la build e la verifica degli asset pubblicati.
+
+### 01/12/2026 — consultazione degli appuntamenti di Agenda tramite Lex
+
+Lex consulta gli appuntamenti operativi per giorno o intervallo, eventualmente per cliente visibile, oppure mostra solo le udienze. Riusa la normalizzazione degli appuntamenti dell’Agenda e mostra ora locale, durata, responsabile, luogo, procedimento, note e collegamento al record quando presenti. Le voci completate e annullate seguono il filtro dell’Agenda operativa. Questa verifica riguarda gli appuntamenti del repository Agenda.
+
+Prova Chromium autenticata su studio sintetico con consultazione e udienza nello stesso giorno, esclusione dei record di un’altra data o di un altro cliente, filtro udienze e verifica di orario e collegamento confrontati con l’API nativa.
+
+### 01/12/2026 — consultazione delle scadenze registrate tramite Lex
+
+Lex riusa le viste native dello Scadenziario per mostrare scadenze aperte, scadute, imminenti, completate o tutte. I filtri per periodo e cliente si applicano alle voci visibili. Nella chat compaiono data, stato, priorità, fascicolo e collegamento al record. I periodi relativi e assoluti condividono la stessa interpretazione con l’Agenda. La consultazione legge le scadenze già registrate.
+
+Prova Chromium autenticata con scadenze sintetiche. Confrontati data, stato e collegamento con l’API dello Scadenziario. Una scadenza fuori periodo e una collegata al fascicolo di un altro cliente sono risultate escluse. Test su filtro, periodo condiviso e permesso.
+
+### 01/12/2026 — consultazione di Soggetti e Parti tramite Lex
+
+«Mostrami tutti i dati anagrafici del soggetto Carlo Verdi» legge i campi della scheda nativa Soggetti e Parti. «Mostrami le parti del fascicolo …» legge il cliente collegato, i ruoli espliciti dei soggetti e la controparte inserita direttamente nel fascicolo. La consultazione distingue i ruoli del soggetto e rispetta la visibilità del fascicolo. I riferimenti ambigui richiedono un identificativo.
+
+Prova Chromium autenticata su studio sintetico. Verificati recapiti e indirizzo nella scheda nativa, due ruoli dello stesso soggetto, la nota del ruolo e il collegamento al fascicolo. Test del riconoscimento delle richieste e del permesso.
+
+### 01/12/2026 — dettaglio preventivo tramite Lex
+
+Lex apre in chat un preventivo archiviato individuato per numero, ID o oggetto esatto associato al cliente. Usa la stessa proiezione della scheda nativa per totale, stato, scadenza e importi delle singole voci. L’eventuale piano di pagamento salvato viene mostrato con rate, date e stato registrato. Numero e fonte accompagnano ogni pagina del dettaglio.
+
+Prova Chromium autenticata su studio sintetico con due preventivi di clienti diversi e oggetto uguale. Verificati importo totale, importo e descrizione della voce, collegamento al preventivo e rifiuto della combinazione con il cliente errato. La prova browser riguarda i preventivi con voci professionali.
+
+### 01/12/2026 — dettaglio conferimento d’incarico tramite Lex
+
+Lex consulta il conferimento salvato per numero, ID oppure per oggetto esatto e cliente. Riusa la proiezione della scheda nativa per compenso, data dell’incarico, referente, stato della firma e dati collegati. Il preventivo di origine è mostrato quando risulta associato allo stesso cliente. I collegamenti aprono il conferimento e il preventivo nello studio.
+
+Prova Chromium autenticata su studio sintetico con preventivo convertito in conferimento. Verificati compenso, data, referente e collegamenti contro l’API nativa. Superati i test mirati sul permesso e il riconoscimento del comando.
+
+### 01/12/2026 — dettaglio di parcelle, fatture e proforma tramite Lex
+
+Lex risolve il documento per numero oppure ID, con verifica facoltativa del cliente. Usa la proiezione della scheda di fatturazione per totale, stato, scadenze e voci. Gli importi di cassa e il residuo provengono dal riscontro degli incassi. Se il saldo non è riscontrato, Lex lo dichiara senza desumerlo dallo stato del documento.
+
+Prova Chromium autenticata su studio sintetico per totale, voci, collegamento e rifiuto del cliente errato. Il saldo dopo un acconto è stato verificato con il repository SQLite reale e il payload di Lex. La prova PostgreSQL del medesimo test era disattivata in questa esecuzione. La fixture Chromium non ha la preparazione SQL di Prima nota per registrare incassi.
+
+### 01/12/2026 — consultazione dei depositi e delle ricevute tramite Lex
+
+Lex riusa la proiezione dei depositi del fascicolo e permette di selezionare un deposito per ID. Mostra stato, canale e riscontri delle ricevute registrate. Le prove collegate sono apribili dalla chat con il permesso di lettura dei messaggi. I depositi di simulazione sono identificati come tali. Il risultato deriva dall’archivio IUSENTRA.
+
+Prova Chromium autenticata su studio sintetico con un esito accettato registrato e un esito di simulazione. Verificati stato, quattro indicatori delle ricevute, filtro per ID e collegamento alla sezione Deposito del fascicolo. La prova non include la sincronizzazione con un portale esterno.
+
+### 01/12/2026 — consultazione dei presìdi di notifica tramite Lex
+
+«Mostrami lo stato delle notifiche legali del fascicolo …» legge il registro dei presìdi attivo per lo studio. Il risultato mostra stato, canale, documento, destinatari e conteggio delle consegne PEC collegate. Si può individuare un singolo presidio per ID e aprirlo nel modulo nativo. Lex legge il repository in sola lettura e rispetta entrambi i permessi di messaggi e fascicoli.
+
+Prova Chromium autenticata su studio sintetico con registro attivo. Confrontati stato del presidio e del destinatario con l’API nativa. Verificati collegamento, consultazione per ID e rifiuto di un ID appartenente a un altro fascicolo.
+
+### 01/12/2026 — ricerca trasversale negli archivi tramite Lex
+
+«Cerca nello studio “…”» interroga l’indice di Ricerca Studio in sola lettura. Le categorie sono filtrate per permesso, le cartelle collegate per visibilità corrente. I documenti ancora presenti nel fascicolo rimandano direttamente all’originale. I risultati consultabili sono impaginati e il collegamento al modulo nativo conserva la ricerca.
+
+Prova Chromium autenticata su studio sintetico con fascicolo e documento indicizzati. Confrontati i risultati della chat con l’API di Ricerca Studio e verificato il collegamento diretto al documento. Test con cartella condivisa per l’esclusione di un fascicolo estraneo e la mancata modifica dello schema in lettura.
+
+### 01/12/2026 — consultazione di Priorità dello studio tramite Lex
+
+Lex riusa il quadro operativo di Priorità dello studio con il suo ordinamento, filtri per area e fascia, e i collegamenti alle voci. Verifica la visibilità delle cartelle collegate prima di mostrarle. Eventuali sorgenti non disponibili sono indicate nella risposta.
+
+Prova Chromium autenticata su studio sintetico con una scadenza per oggi e una per domani. La chat ha mostrato la scadenza di oggi con la stessa indicazione e lo stesso collegamento registrati nel quadro nativo. Verificato il filtro del giorno; le altre aree richiedono prove dedicate.
+
+### 01/12/2026 — consultazione del piano Oggi tramite Lex
+
+«Mostrami il piano di oggi» consulta lo snapshot personale dello stesso servizio della pagina Oggi. Le attività mostrano motivo, priorità, scadenza, fonte e collegamento quando presenti. Lex distingue un giorno senza piano e segnala quando la copertura delle fonti è incompleta. La consultazione non genera lo snapshot.
+
+Prova Chromium autenticata su studio sintetico. Verificate l’attività personale confrontata con l’API nativa, l’esclusione di un'attività di un altro operatore e la risposta per domani senza piano. Il blocco degli appuntamenti fissi richiede una prova browser separata.
+
+### 01/12/2026 — indicatori della Panoramica tramite Lex
+
+«Mostrami la panoramica dello studio» legge il quadro della schermata iniziale tramite lo stesso servizio e la stessa cache. Gli indicatori richiedono i permessi delle fonti corrispondenti. Una fonte degradata appare come dato non disponibile e un quadro in attesa di aggiornamento viene riconosciuto come tale.
+
+Prova Chromium autenticata su studio sintetico con corrispondenza del conteggio Agenda tra chat e API nativa, e verifica dei collegamenti. Test mirati su autorizzazione, fonte PEC assente, cache e percorso HTTP nativo. Gli altri indicatori non sono stati tutti collaudati nel browser.
+
+### 01/12/2026 — sentenza allegata a una PEC tramite Lex
+
+Se il fascicolo non contiene ancora la sentenza, Lex può cercare la PEC in arrivo o archiviata nello stesso studio, con il permesso di lettura. La ricerca considera le comunicazioni giudiziarie riconducibili al fascicolo con allegato identificabile come sentenza. Prima di mostrare l'originale verifica nel PDF cliente, numero e anno RG e ufficio giudiziario. Se il riscontro è incompleto o risultano più PDF distinti, Lex non seleziona un allegato per supposizione.
+
+Collaudo Chromium su studio sintetico. Verificati anteprima del PDF originale dalla PEC, collegamento alla comunicazione, sintesi successiva con riferimento alla seconda pagina e stato di lettura invariato. Un PDF intestato a un altro cliente con lo stesso RG e ufficio è stato escluso. Il collaudo non ha interrogato servizi giudiziari esterni.
+
+### 01/12/2026 — riscontro della sentenza sul catalogo PolisWeb
+
+Per una sentenza archiviata, Lex cerca un riscontro aggiuntivo nel catalogo PolisWeb già acquisito nello stesso fascicolo. Il riscontro richiede il codice dell'ufficio sul fascicolo, una voce del catalogo PolisWeb/PST, l'identificativo esatto del documento e la corrispondenza esplicita di numero e anno RG. Se disponibile, la risposta cita il catalogo e collega il fascicolo. Questo riscontro riguarda i metadati associati al documento e non verifica i byte presso il portale.
+
+Test mirato con riscontro positivo e rifiuto di RG, anno, identificativo e fonte discordanti o ufficio assente. Durante la verifica non è stato contattato il portale ministeriale.
+
+### 01/12/2026 — inventario dei documenti del fascicolo tramite Lex
+
+«Elencami i documenti del fascicolo» consulta l'inventario della schermata Documenti. Si può filtrare per documenti archiviati, del portale o da acquisire. Lex mostra lo stato e collega il file locale oppure il percorso nativo di acquisizione. Il fascicolo va identificato senza ambiguità e deve essere visibile al profilo.
+
+Collaudo Chromium con fascicolo sintetico. Verificati la risposta nella chat, l'apertura del PDF originale e il filtro senza risultati quando nessuna voce è da acquisire. Test Flask sull'inventario con entrambi gli stati, sul link di acquisizione PST per l'identificativo esatto, sui permessi e sull'esclusione del fascicolo di un cliente non visibile. L'acquisizione dal portale non è stata eseguita.
+
+### 01/12/2026 — sentenza disponibile per acquisizione da PolisWeb
+
+Quando Lex trova solo i metadati della sentenza nel catalogo acquisito e non ha un PDF verificabile in archivio o in PEC, indica il percorso nativo di acquisizione per l'identificativo esatto. La sincronizzazione conserva ora numero e anno RG per ciascuna voce. Una voce priva di questi dati richiede un nuovo allineamento per poter fornire il riscontro.
+
+Collaudo Chromium su studio sintetico con catalogo scritto dal servizio nativo. Verificati il link all'identificativo pertinente, l'esclusione di una sentenza di altro RG e la risposta alla richiesta di sintesi in assenza del PDF. Passati 11 test mirati. Il download dal portale ministeriale non è stato eseguito.
+
+### 01/12/2026 — collegamento Lex all'acquisizione mirata PST
+
+Il collegamento dalla sentenza individua il fascicolo locale e apre il wizard per un solo documento, con ufficio, numero e anno RG precompilati. Se è disponibile l'identificativo ministeriale, anteprima e selezione usano quell'identificativo e non ripiegano sul nome o su altri documenti quando manca una corrispondenza.
+
+Collaudo Chromium dallo studio sintetico fino al wizard con verifica del numero RG nel modulo. Quattro test mirati includono il caso con nome coincidente ma identificativo diverso e il caso con identificativo assente dall'anteprima. Typecheck e bundle pubblicato verificati. L'accesso al registro reale, il download e l'importazione effettiva restano da collaudare.
+
+### 01/12/2026 — controllo dell'identificativo durante l'importazione PST
+
+Nell'acquisizione mirata, l'importazione PST verifica che il file ricevuto riporti esattamente l'identificativo ministeriale richiesto, prima di completarne i metadati con quelli dell'anteprima. I percorsi di importazione ordinaria e assistita escludono file omonimi e privi dell'identificativo, e interrompono l'operazione se più file distinti riportano l'identificativo richiesto.
+
+Quindici test mirati passati. Le prove HTTP con fixture sintetiche hanno verificato entrambi i percorsi e riletto dal fascicolo il solo documento con l'identificativo corretto. La prova verifica i metadati consegnati dal percorso di importazione e non ha interrogato il registro ministeriale.
+
+### 01/12/2026 — cronologia del fascicolo tramite Lex
+
+«Mostrami la cronologia del fascicolo» consulta attività processuali e cambi di stato secondo le regole della schermata nativa. Sono consultabili anche le sole attività, i cambi di stato o gli eventi tecnici. Le voci riportano i collegamenti documentali quando registrati. La conferma delle udienze usa l'Agenda solo con il permesso di lettura.
+
+In Chromium, su studio sintetico, un'attività inserita dal servizio nativo è stata riletta in chat e ritrovata da lì nella Cronologia della pratica. Passati 26 test nella suite mirata, inclusi storico, eventi tecnici, collegamento documentale e visibilità. La conferma delle udienze in Agenda non è stata provata in Chromium.
+
+### 01/12/2026 — registro di cancelleria tramite Lex
+
+«Mostrami le variazioni dal registro di cancelleria del fascicolo» consulta gli stessi dati del pannello nativo, con verifica dei permessi e della visibilità del fascicolo. La risposta indica ufficio, RG, ultimo allineamento e ultime variazioni conservate. La consultazione non avvia una sincronizzazione.
+
+In Chromium una variazione sintetica della data di udienza è stata confrontata con il valore dell'API nativa. Passati 27 test nella suite mirata, inclusi visibilità e archivio delle variazioni invariato. Il registro remoto non è stato interrogato.
+
+### 01/12/2026 — registrazione di un'attività processuale da Lex
+
+Lex risolve il fascicolo visibile e compila data, titolo, tipo e descrizione nel modulo della Cronologia della pratica. Il modulo lascia verificare e modificare i dati prima del salvataggio con «Aggiungi». I dati precompilati viaggiano nel frammento del collegamento e sono rimossi dalla barra dopo l'apertura del modulo.
+
+In Chromium su studio sintetico verificati i quattro valori precompilati, il salvataggio attraverso il modulo nativo e la successiva lettura in chat. Passati 28 test della suite mirata, il typecheck e la verifica del bundle pubblicato.
+
+### 01/12/2026 — profilo e stato del fascicolo tramite Lex
+
+Lex consulta la scheda visibile del fascicolo usando le righe del profilo nativo. Sono disponibili stato registrato, dati di ruolo e scheda completa, con collegamenti al profilo e all'anagrafica associata. L'agenda contribuisce alle date solo quando consultabile dal profilo e il compenso pattuito richiede il permesso di lettura della fatturazione.
+
+In Chromium, su studio sintetico, numero RG e ufficio in chat sono stati confrontati con il profilo restituito dall'API nativa. Passati 29 test nella suite mirata, inclusi stato, autorizzazioni e omissione delle note riservate.
+
+### 01/12/2026 — udienze e scadenze del fascicolo tramite Lex
+
+Lex consulta udienze, appuntamenti e scadenze del fascicolo, con i permessi distinti delle due fonti. Usa i dati in formato nativo e le precedenze della vista Agenda del fascicolo, inclusa la riconciliazione di voci equivalenti e l'ordine tra eventi prossimi e passati.
+
+In Chromium su studio sintetico verificati udienza e termine rispetto all'API nativa e il collegamento alla sezione. Passati 30 test nella suite mirata, inclusi permessi, ordine, deduplicazione e isolamento degli altri fascicoli.
+
+### 01/12/2026 — esportazione della procura precompilata con l'anagrafica
+
+Provato in Chromium il percorso da «Genera una procura alle liti per Mario Rossi» all'esportazione RTF dal redattore nativo. Il file scaricato è un RTF e contiene il nominativo registrato, il codice fiscale e l'indirizzo della scheda sintetica selezionata da Lex. Passato anche il test HTTP di regressione sull'esportazione con cliente selezionato. Il caso senza fascicolo produce una bozza da completare con il procedimento prima dell'uso. Non è stata apposta una firma.
+
+### 01/12/2026 — procura con RG e ufficio giudiziario
+
+Lex distingue, entro i fascicoli visibili del cliente, numero e anno RG e ufficio giudiziario, anche tramite il codice dell'ufficio. La verifica dei duplicati di IUSENTRA include ora l'ufficio, evitando di accorpare pratiche dello stesso cliente con uguali estremi di ruolo in tribunali diversi.
+
+In Chromium, su studio sintetico, creati due fascicoli con stesso cliente, numero e anno presso Roma e Milano. Lex ha scelto Milano su richiesta. L'RTF esportato contiene l'oggetto del fascicolo di Milano e i dati anagrafici del cliente. I fascicoli già accorpati prima della modifica richiedono verifica sui dati originari. La proiezione SQL dell'elenco deve essere riallineata con `scripts/fascicoli_list_query_index.py` al passaggio alla nuova versione. Nessun riallineamento dei dati reali è stato eseguito.
+
+### 01/12/2026 — procura alle liti per persona giuridica
+
+Lex e il compilatore nativo leggono dall'anagrafica la natura giuridica, gli identificativi della società, la sede legale e il rappresentante con il suo codice fiscale, quando registrato. La bozza distingue la società conferente dal nominativo in firma. Se il rappresentante manca, Lex segnala il campo da completare e il controllo della bozza lo riporta come obbligatorio.
+
+Collaudo Chromium da richiesta Lex al download RTF su società sintetica. Verificate sede legale, partita IVA, generalità e codice fiscale del rappresentante, nominativo in firma ed esclusione dell'indirizzo di recapito. Verifiche automatiche anche sul rappresentante mancante e sui modelli esistenti.
+
+### 01/12/2026 — audit del fascicolo tramite Lex
+
+Lex consulta lo stesso servizio del pannello Audit, con i permessi di fascicolo e audit e il controllo di visibilità. Le voci operative mostrano dettagli e documenti collegati. Le voci probatorie riportano gli indicatori del registro e i collegamenti alle prove quando disponibili.
+
+In Chromium su studio sintetico verificato un evento registrato dal servizio operativo e confrontato con l'API nativa. Passati 34 test delle suite mirate, inclusi autorizzazione, fonte documentale e distinzione tra audit operativo e probatorio. Firma, conservazione immutabile e download del pacchetto probatorio non sono stati collaudati in browser.
+
+### 01/12/2026 — Registro attività dello studio tramite Lex
+
+Lex consulta il Registro attività con il permesso audit.leggi e usa il servizio nativo per filtrare per operatore, azione e periodo prima del limite di 200 eventi. Il collegamento riapre il Registro con gli stessi parametri. La risposta mostra i dettagli già elaborati dal servizio del registro.
+
+In Chromium su studio sintetico verificati l'evento selezionato, l'esclusione dell'altra azione e la conservazione dei filtri nell'API richiamata dal pannello nativo. Passati 38 test mirati, il controllo dei tipi e la verifica del bundle pubblicato.
+
+### 01/12/2026 — utenti, profili e permessi dello studio tramite Lex
+
+Lex consulta gli utenti dello studio con il filtro facoltativo per stato e ruolo. La scheda nominativa legge i valori autorizzati di Gestione utenti e può mostrare i permessi effettivi con gli override. La vista Profili riporta i permessi di base del ruolo. Il permesso utenti.leggi precede l'accesso a entrambe le fonti.
+
+In Chromium su studio sintetico verificati scheda, ruolo e consultazione dei permessi con confronto alle API native. Passati 58 test mirati, inclusi isolamento tra studi, override e assenza di credenziali nel payload. La funzionalità è di consultazione.
+
+### 01/12/2026 — compilazione PEC ed email ordinaria tramite Lex
+
+Lex risolve il destinatario dall'anagrafica visibile, direttamente o dal cliente del fascicolo. Usa l'indirizzo del canale richiesto e apre il compositore con destinatario, oggetto e testo. Il contenuto passa nel frammento del collegamento, che viene rimosso dopo l'apertura. La modifica manuale del destinatario rimuove l'associazione automatica all'anagrafica. La composizione non salva una bozza nel repository e non invia.
+
+In Chromium su studio sintetico verificati i valori PEC precompilati, l'associazione al cliente, la rimozione dell'associazione cambiando destinatario e l'assenza di richieste di invio. Passati 34 test della suite mirata, incluso il recapito del canale ordinario, oltre a typecheck e verifica del bundle. L'invio non è stato eseguito.
+
+### 01/12/2026 — Conto economico del fascicolo tramite Lex
+
+Lex usa la proiezione del pannello Conto economico per consultare le voci e il percorso contabile del fascicolo visibile. Mostra importo, stato e fonte, con collegamenti interni alle evidenze disponibili. Durante un aggiornamento segnala che usa l'ultimo conto e omette il prossimo passo. La richiesta non registra pagamenti né genera documenti economici.
+
+Collaudo Chromium su studio sintetico. La spesa di 42,50 euro e la sua fonte coincidono con l'API del pannello nativo. Sono passati 70 test nelle suite mirate, compresi visibilità del fascicolo, dati provenienti dalla sentenza e stato in aggiornamento.
+
+### 01/12/2026 — elenco dei fascicoli non archiviati tramite Lex
+
+Lex consulta il catalogo SQL nativo con filtri per cliente, stato, ufficio, RG e testo, e usa conteggio e paginazione SQL. Per profili senza visibilità globale l'ambito include solo fascicoli senza cliente o collegati a clienti condivisi. Il collegamento tra fascicolo e cliente viene verificato sulla fonte proprietaria prima del conteggio se la proiezione non è ancora aggiornata.
+
+In Chromium su studio sintetico verificato il confronto con l'API elenco per cliente, stato e tribunale. Nella suite SQLite verificati conteggio e paginazione per cliente condiviso, con esclusione di due proiezioni che riportavano un collegamento precedente. PostgreSQL non era configurato per queste prove. L'archivio dei fascicoli richiede un percorso di consultazione dedicato.
+
+### 01/12/2026 — archivio fascicoli tramite Lex
+
+«Mostrami i fascicoli archiviati» consulta le righe dell'Archivio IUSENTRA, con filtri per cliente, ufficio, RG o testo e visibilità applicata prima della paginazione. La risposta mostra esito, motivo e data quando registrati e collega lo ZIP disponibile attraverso il download nativo.
+
+In Chromium su studio sintetico verificati un fascicolo archiviato, l'esito confrontato con l'API nativa, l'esclusione della pratica aperta e la risposta ZIP dal collegamento prodotto da Lex. Passati 44 test mirati. La consultazione dell'archivio usa la proiezione nativa e pagina dopo la lettura delle righe, a differenza dell'elenco operativo paginato nel database.
+
+### 01/12/2026 — documento nominato nel fascicolo tramite Lex
+
+«Leggi il documento “Atto.pdf” del fascicolo “Pratica Rossi” pagina 2» risolve il fascicolo visibile prima della ricerca nel suo inventario. La trascrizione passa dal lettore nativo e può essere consultata per pagina e parte. «Visualizza il documento» porta all'originale nella vista del fascicolo. Se il fascicolo o il documento non sono univoci, Lex chiede un riferimento più preciso.
+
+Collaudo Chromium su studio sintetico con file omonimi in due fascicoli. Verificati collegamenti distinti, testo della seconda pagina e corrispondenza dei byte del PDF originale. Passati 44 test mirati, inclusa l'esclusione del fascicolo del cliente non visibile.
+
+### 01/12/2026 — sintesi per estratti di un documento tramite Lex
+
+«Fammi una sintesi del documento “Atto.pdf” del fascicolo “Pratica Rossi”» legge il file autorizzato con il lettore nativo e riporta estratti con il numero di pagina. Ogni richiesta può elaborare fino a otto pagine. La risposta indica l'intervallo effettivo, l'eventuale OCR, le pagine senza testo e il collegamento al documento originale.
+
+Collaudo Chromium con PDF sintetico di due pagine. Verificati i riferimenti a entrambe le pagine, il collegamento al fascicolo corretto in presenza di un file omonimo e l'esclusione della prima pagina quando l'intervallo richiesto comprende solo la seconda. Test mirato aggiuntivo su limite, OCR e pagina senza testo.
+
+### 01/12/2026 — collaboratori della cartella e del fascicolo tramite Lex
+
+Lex legge le condivisioni registrate dai servizi nativi. Per la cartella cliente si applica la visibilità dell'anagrafica. Per il fascicolo servono la delega di gestore oppure il permesso di scrittura insieme alla visibilità sul cliente. La risposta riporta collaboratore, ruolo, autore della condivisione e scadenza, con il collegamento al pannello nativo.
+
+In Chromium su studio sintetico verificato lo stesso collaboratore con accesso Lettura alla cartella cliente e Scrittura al singolo fascicolo, confrontando i due risultati con le rispettive API. Passati 48 test delle suite Lex e repository. Il percorso Lex è in sola lettura.
+
+### Lex — modifica guidata di un recapito cliente (2026-12-01)
+
+- Lex risolve l’anagrafica accessibile e verifica il permesso di scrittura prima di aprire il modulo nativo. Il modulo applica il valore proposto al solo campo richiesto. Il salvataggio richiede la conferma nel modulo.
+- Verifica Playwright con dati sintetici: la richiesta ha aggiornato la PEC dal modulo nativo. La rilettura della scheda ha confermato il valore salvato e la conservazione dell’email già registrata.
+- Typecheck e build Vite superati. Il controllo degli asset ha riscontrato 900 sorgenti e 328 asset coerenti con il bundle.
+
+### Lex — modifica guidata di un recapito soggetto (2026-12-01)
+
+- La richiesta per nome o identificativo apre la scheda soggetto con il solo recapito richiesto precompilato. Lex verifica i permessi anagrafici e, per i soggetti collegati, l’accesso in scrittura alla cartella cliente.
+- Verifica Playwright con dati sintetici per cliente e soggetto: il salvataggio dal modulo nativo ha aggiornato la PEC e conservato l’email registrata. Test Python della suite cartella cliente 42 passati, compresi i controlli del permesso sul soggetto collegato. Typecheck, build e controllo del bundle superati.
+
+### Lex — modifica guidata di un recapito della parte per ruolo (2026-12-01)
+
+- Lex risolve un solo fascicolo visibile, poi cerca il ruolo fra i soggetti collegati. La scheda mostra ruolo e fascicolo e precompila il recapito nella scheda nativa del soggetto. Il salvataggio aggiorna il recapito nell’anagrafica del soggetto.
+- Playwright con dati sintetici: il fascicolo conteneva una controparte e un testimone. Lex ha aperto la scheda della controparte e il salvataggio ha aggiornato la PEC conservando l’email. Dopo l’aggiunta di una seconda controparte, la richiesta ha chiesto il nominativo e la risposta non ha proposto un link di modifica.
+- Suite anagrafica: 43 test passati, compresi permesso sui fascicoli, riferimento esplicito, contesto del fascicolo corrente e ruolo ambiguo.
+
+- Risoluzione dell’ambiguità: la richiesta ora può aggiungere, dopo il ruolo, il nominativo completo o l’identificativo tra virgolette o parentesi. Lex verifica comunque il collegamento al ruolo nello stesso fascicolo. La prova Playwright ha selezionato la seconda di due controparti per nome e la rilettura di entrambe le schede ha confermato i due valori PEC distinti. La suite anagrafica ha verificato anche che il nominativo di un testimone non risolva una richiesta per la controparte.
+
+### Lex — archiviazione e riattivazione cliente (2026-12-01)
+
+- Lex risolve una sola anagrafica visibile, verifica il permesso di scrittura e apre Modifica cliente con il nuovo stato nel selettore nativo. Il salvataggio del modulo applica il cambiamento. Una richiesta per uno stato già corrente restituisce una conferma senza aprire il modulo.
+- In Playwright con dati sintetici, le due richieste hanno lasciato lo stato persistito invariato fino al salvataggio. La rilettura ha confermato prima ARCHIVIATO e poi ATTIVO, con la PEC conservata. Verificata anche la modifica PEC sul modulo aggiornato.
+- Suite anagrafica 44 test passati. Typecheck, build e verifica di coerenza del bundle passati.
+
+### Lex — archiviazione con ZIP e ripristino fascicolo (2026-12-01)
+
+- Lex richiede accesso al fascicolo e permesso di archiviazione. La risoluzione del riferimento RG riusa il confronto per anno e ufficio giudiziario già impiegato nella generazione degli atti. Il link apre la sezione Gestione del fascicolo. L'azione avviene mediante il pulsante nativo e relativa conferma.
+- Playwright con due fascicoli sintetici dello stesso cliente e con uguale RG e anno, presso Roma e Milano: la richiesta senza ufficio ha chiesto un riferimento più preciso. La richiesta specifica per Milano ha consentito l'archiviazione con disponibilità dello ZIP e il successivo ripristino. Il fascicolo di Roma è rimasto fuori dall'archivio in entrambe le letture.
+- Suite anagrafica e flussi atti passate, incluso il controllo che un ufficio errato impedisca di proporre l'azione.
+
+### Lex — sospensione e ripresa fascicolo (2026-12-01)
+
+- Lex risolve un solo fascicolo visibile e verifica il permesso di scrittura. Propone Sospeso da Aperto o In corso e propone In corso da Sospeso. Il modulo Gestione precompila il valore solo se identificativo e stato attuale coincidono con la proposta. Il salvataggio avviene dal comando Aggiorna stato.
+- Playwright con dati sintetici e stesso RG presso Roma e Milano: la rilettura ha confermato il passaggio a Sospeso e poi a In corso solo a Milano, dopo il salvataggio nativo. Il fascicolo di Roma ha conservato il proprio stato.
+- Suite anagrafica 46 test passati. Typecheck, build e verifica di coerenza del bundle passati.
+
+### Lex — definizione del fascicolo con esito (2026-12-01)
+
+- Lex risolve fascicolo e ufficio e verifica il permesso di scrittura. Il modulo Gestione apre i campi esito, motivo e note proposti se identificativo e stato coincidono. Il pulsante Definisci registra lo stato e prepara lo ZIP con il flusso nativo.
+- Playwright con fascicoli sintetici dello stesso RG presso Roma e Milano: la definizione e lo ZIP sono stati verificati a Milano, con lo stato di Roma conservato. L’archiviazione successiva ha permesso di rileggere esito, motivo e note dalla voce dell’archivio.
+- Suite anagrafica 47 test passati. Typecheck, build e verifica di coerenza del bundle passati.
+
+### Lex — lettura esito e inventario ZIP fascicolo (2026-12-01)
+
+- Lex risolve fascicolo e ufficio giudiziario, legge esito finale, motivo e note registrati e verifica la disponibilità dello ZIP tramite il lettore nativo. Per una richiesta di inventario mostra fino a 40 voci, il totale e il link di scaricamento completo.
+- Playwright con dati sintetici: Lex ha mostrato i dati e l'inventario relativi a Milano, il link ha restituito lo ZIP e la richiesta con lo stesso RG a Roma ha segnalato l'assenza di dati di definizione.
+- Suite anagrafica 48 test passati, compresi permesso di lettura e assenza di collegamento quando lo ZIP è indisponibile.
+
+### Lex — scaricamento di un singolo file dallo ZIP (2026-12-01)
+
+- Lex risolve fascicolo e ufficio e confronta il nome richiesto con l’inventario dello ZIP. Per nomi omonimi mostra i riferimenti interni da precisare. Per una corrispondenza univoca fornisce il link al download nativo.
+- Playwright con dati sintetici: il download ha restituito il file dei metadati con l’identificativo del fascicolo di Milano. Un nome inesistente non ha generato un secondo link. Suite anagrafica 49 test passati, compresa la risoluzione di due file omonimi tramite il percorso interno.
+
+### Lex — lettura diretta delle note operative del fascicolo (2026-12-01)
+
+- La richiesta di note o annotazioni operative mostra il campo Note del profilo fascicolo e il collegamento al profilo. La ricerca usa visibilità del fascicolo e disambiguazione per ufficio, e segnala l'assenza del campo compilato.
+- Playwright con dati sintetici e uguale RG a Roma e Milano: la richiesta senza ufficio ha chiesto una precisazione, Milano ha restituito la nota registrata e Roma ha segnalato di non avere note operative. Suite anagrafica 50 test passati.
+
+### Lex — modifica guidata delle note operative del fascicolo (2026-12-01)
+
+- Lex risolve fascicolo e ufficio giudiziario, verifica i permessi e apre il modulo nativo di modifica con la nota proposta. Il modulo applica il testo iniziale solo se ID e revisione corrispondono. Il salvataggio richiede il comando nativo Salva modifiche.
+- Playwright con dati sintetici e uguale RG a Roma e Milano: la nota è cambiata solo a Milano dopo il salvataggio. La riapertura dello stesso collegamento, ormai riferito a una revisione precedente, ha mostrato l'avviso del modulo. Suite anagrafica 51 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — aggiunta alle note operative del fascicolo (2026-12-01)
+
+- Il comando di aggiunta precompila il modulo nativo con la nota già registrata e il nuovo testo su una riga successiva. Il modulo di modifica riceve il testo originale dal server, così le date esistenti non vengono riformattate quando si salva. Identificativo e revisione devono corrispondere alla proposta.
+- Playwright con dati sintetici: il fascicolo di Milano ha conservato il testo e la data ISO esistenti nel modulo di modifica e ha acquisito la nuova riga dopo il salvataggio. Roma ha conservato la nota vuota. La riapertura del collegamento precedente ha mostrato l'avviso sulla revisione. Suite anagrafica 51 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — collegamento di un soggetto esistente a un fascicolo per ruolo (2026-12-01)
+
+- Lex risolve fascicolo e ufficio giudiziario, soggetto visibile e ruolo registrabile. Soggetti e parti mostra la proposta e il comando di conferma. La rotta nativa verifica scrittura sui fascicoli e visibilità dei clienti collegati.
+- Playwright con dati sintetici e uguale RG a Roma e Milano: la richiesta senza ufficio ha chiesto di precisarlo, poi il salvataggio ha collegato il soggetto come Testimone a Milano. La rilettura per ID ha confermato il collegamento e la ripetizione della richiesta ha segnalato il ruolo già presente.
+- Suite anagrafica 51 test e due test della rotta React passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — scollegamento di un ruolo del soggetto dal fascicolo (2026-12-01)
+
+- Lex risolve fascicolo, soggetto e ruolo, inoltra alla conferma il solo identificativo del collegamento e la sua revisione. La rotta nativa verifica scrittura sul fascicolo, visibilità dei clienti e revisione del collegamento.
+- Playwright con dati sintetici: il ruolo Testimone è stato rimosso dopo la conferma, il ruolo Altro è rimasto sul medesimo fascicolo e la scheda soggetto è rimasta disponibile. La ripetizione della richiesta ha segnalato l'assenza del ruolo rimosso. Suite anagrafica 52 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — fascicoli e ruoli di un soggetto (2026-12-01)
+
+- La ricerca inversa risolve un'anagrafica visibile, verifica il permesso di lettura sui fascicoli e mostra tutti i ruoli registrati per ciascun fascicolo visibile, anche archiviato. Ogni voce indica numero interno, RG, ufficio e stato.
+- Playwright con dati sintetici: Lex ha mostrato entrambi i fascicoli con lo stesso RG a Roma e Milano, distinguendo gli uffici e i ruoli; a Milano sono comparsi entrambi i ruoli dello stesso soggetto. La suite anagrafica (53 test) ha verificato anche che i ruoli del fascicolo non visibile non venissero letti.
+
+### Lex — parti di un fascicolo filtrate per ruolo (2026-12-01)
+
+- Lex riconosce i ruoli registrati e varianti come testimoni, CTU e difensore della controparte. La risposta mostra i soggetti visibili con quel ruolo e le eventuali note collegate. La controparte già registrata nel profilo fascicolo è disponibile anche per fascicoli privi di relativo soggetto strutturato.
+- Playwright con dati sintetici e uguale RG a Roma e Milano: la ricerca testimoni ha mostrato il testimone di Milano escludendo la controparte di Milano, e ha segnalato l'assenza di testimoni a Roma. Suite anagrafica 54 test passati, compresi visibilità del soggetto e controparte del profilo.
+
+### Lex — incarichi registrati nel profilo fascicolo (2026-12-01)
+
+- La ricerca per ruolo considera anche i campi del profilo fascicolo per giudice, cancelliere, CTU, CTP, istruttore/PM/GIP e controparte. In caso di valori diversi, Lex distingue le fonti e riporta sia il dato di profilo sia il soggetto collegato. Nominativi coincidenti compaiono una volta.
+- Playwright con dati sintetici e uguale RG a Roma e Milano: a Milano Lex ha mostrato giudice, cancelliere ed entrambe le indicazioni CTU con le relative fonti; a Roma ha segnalato l'assenza del CTU. Suite anagrafica 55 test passati.
+
+### Lex — lettura registro CTU e perizie (2026-12-01)
+
+- Lex risolve fascicolo e ufficio giudiziario e legge gli incarichi dal registro nativo. Mostra stato, ruolo dello studio, albo, PEC, quesiti, date registrate, consulenti di parte e avvisi sui termini, con accesso alla sezione CTU e perizie.
+- Playwright con dati sintetici: dopo la registrazione nativa dell'incarico e del CTP, Lex ha mostrato a Milano entrambe le persone, il quesito e i termini. Per il fascicolo omonimo a Roma ha segnalato l'assenza di incarichi. Suite anagrafica e integrità API CTU: 71 test passati.
+
+### Lex — preparazione di un nuovo incarico CTU (2026-12-01)
+
+- Lex risolve fascicolo e ufficio e verifica la scrittura. Il modulo CTU precompila nominativo e date esplicitamente indicate di nomina, bozza, osservazioni e deposito. Il pulsante Registra incarico usa il protocollo nativo.
+- Playwright con dati sintetici e uguale RG a Roma e Milano: il registro era vuoto prima della conferma. La rilettura ha confermato il nominativo e le quattro date nel fascicolo di Milano. Il fascicolo di Roma è rimasto privo di incarichi.
+- Suite anagrafica e integrità API CTU: 72 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — proposta delle scadenze CTU in bozza (2026-12-01)
+
+- Lex risolve fascicolo e singolo incarico, usa la stessa funzione del gestionale per anticipare le date proponibili e punta alla scheda dell'incarico. Il pulsante Proponi scadenze genera le bozze tramite il protocollo nativo.
+- Playwright con dati sintetici: a Milano, con due incarichi, la richiesta generica ha chiesto il nominativo. Il comando sul primo incarico ha generato due bozze dopo la conferma, verificate tramite la lettura delle scadenze. Nel fascicolo omonimo a Roma non sono comparse scadenze CTU.
+- Suite anagrafica e integrità API CTU: 73 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — aggiunta di un consulente di parte all'incarico CTU (2026-12-01)
+
+- Lex risolve fascicolo e singolo incarico, controlla il permesso di scrittura ed eventuale presenza del consulente per la stessa parte. La scheda dell'incarico si apre con nome, parte ed email precompilati. Il pulsante Registra consulente usa la rotta e il protocollo nativi CTU.
+- Playwright con dati sintetici e due incarichi: la rilettura ha confermato nome, parte ed email solo nell'incarico selezionato. Ripetendo la richiesta, Lex ha indicato che il consulente era già registrato.
+- Suite anagrafica e integrità API CTU: 74 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — consultazione del registro operazioni peritali (2026-12-01)
+
+- Lex legge le operazioni native CTU e consente di filtrare per nominativo o ID dell’incarico. Mostra data, ora, tipo, descrizione, luogo, durata ed eventuale presenza del giudice. Il link apre la gestione dello stesso incarico.
+- Playwright con dati sintetici e due incarichi: la richiesta ha restituito solo il sopralluogo dell'incarico scelto e il relativo link ha aperto il registro con la stessa operazione. Suite anagrafica e integrità API CTU: 75 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — preparazione e registrazione di un'operazione peritale (2026-12-01)
+
+- Lex risolve fascicolo e singolo incarico CTU, verifica scrittura e validità dei dati e precompila attività, data, ora, durata, luogo, descrizione ed eventuale presenza del giudice. Il pulsante Registra operazione usa il comando nativo.
+- Playwright con dati sintetici e due incarichi: il sopralluogo con durata di 95 minuti, luogo e presenza del giudice è stato riletto nell'incarico scelto dopo la conferma. L'altro incarico ha conservato il proprio registro.
+- Suite anagrafica e integrità API CTU: 76 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — consultazione della liquidazione CTU (2026-12-01)
+
+- Lex risolve fascicolo e incarico e legge stato, deposito della relazione, comunicazione del decreto e importo registrato. Il collegamento apre la gestione dello stesso incarico in Stato e liquidazione. Gli importi assenti sono indicati come non registrati.
+- Playwright con dati sintetici e due incarichi: Lex ha mostrato importo e data del decreto del solo incarico indicato. L'importo letto nella scheda nativa coincide con quello mostrato in chat. Suite anagrafica e integrità API CTU: 77 test passati.
+
+### Lex — registrazione dell’importo liquidato CTU (2026-12-01)
+
+- Lex risolve fascicolo e singolo incarico, controlla il permesso di scrittura e precompila l’importo liquidato e, quando indicata, la data di comunicazione del decreto. Il salvataggio passa dal comando nativo nella sezione Stato e liquidazione.
+- Playwright con dati sintetici e due incarichi: l’importo precedente è rimasto registrato fino al salvataggio. La rilettura ha confermato nuovo importo e nuova data del decreto, con conservazione dello stato e della data di deposito della relazione. L’altro incarico è rimasto senza importo.
+- Suite anagrafica e integrità API CTU: 78 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — preparazione della bozza di istanza di liquidazione CTU (2026-12-01)
+
+- Lex risolve fascicolo e incarico, controlla il permesso di scrittura e il ruolo Ausiliario, indica il criterio di compenso già salvato e apre la sezione Compenso sull’incarico scelto. Il comando nativo Bozza istanza di liquidazione registra il documento nel fascicolo e offre il link all’editor.
+- Playwright con dati sintetici: il percorso ha escluso l'incarico con ruolo Parte. Nell'incarico Ausiliario il modulo ha ripreso il criterio Vacazioni; dopo conferma è comparso il documento nell'inventario del fascicolo e l'editor della bozza era raggiungibile.
+- Suite anagrafica e integrità API CTU: 79 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — consultazione delle mediazioni collegate al fascicolo (2026-12-01)
+
+- Lex risolve fascicolo e ufficio e legge il registro SQL nativo. Mostra stato, organismo, protocollo, oggetto, mediatore, esito e incontri registrati. La ricerca accetta titolo, protocollo o ID del procedimento; il link apre la scheda corrispondente in Mediazione.
+- Playwright con dati sintetici e uguale RG presso Roma e Milano: la ricerca per protocollo ha aperto il procedimento giusto fra due registrati a Milano, con data e dettagli dell'incontro. A Roma ha segnalato l'assenza di procedimenti.
+- Suite anagrafica e procedimenti di mediazione: 74 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — preparazione e salvataggio di una nuova mediazione (2026-12-01)
+
+- Lex risolve fascicolo e ufficio e verifica la scrittura. Il modulo Nuova mediazione riprende la proposta nativa per le parti e i dati del fascicolo e precompila titolo e oggetto indicati. Il salvataggio registra una bozza e la risposta identifica il procedimento appena creato.
+- Playwright con dati sintetici e uguale RG a Roma e Milano: la rilettura ha confermato il nuovo procedimento in bozza con il titolo e l’oggetto proposti solo a Milano, dopo il comando Salva procedimento.
+- Suite Python anagrafica e mediazione: 75 test passati. Sette test JavaScript della mediazione passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — aggiunta guidata di un incontro di mediazione (2026-12-01)
+
+- Lex risolve fascicolo e singolo procedimento, verifica la scrittura e lega data, ora, luogo, presenze e note proposte alla versione letta. Il modulo aggiunge la nuova riga conservando quelle esistenti. Il salvataggio resta nel flusso nativo e un incontro identico già registrato viene segnalato.
+- Playwright con dati sintetici e due procedimenti nello stesso fascicolo: la rilettura ha confermato il secondo incontro nel solo procedimento selezionato e la conservazione del primo. La ripetizione della richiesta ha segnalato l’incontro già registrato.
+- Suite Python anagrafica e mediazione: 76 test passati. Sette test JavaScript della mediazione passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — preparazione e recupero della bozza PDF di mediazione (2026-12-01)
+
+- Lex risolve fascicolo e singolo procedimento, verifica la scrittura per la generazione e apre la scheda corrispondente. Il comando nativo Prepara bozza dai dati della mediazione genera e collega il PDF. Il modulo ne consente l’apertura e Lex offre lo scaricamento della bozza registrata.
+- Playwright con dati sintetici e due procedimenti nello stesso fascicolo: la bozza è stata creata solo sul procedimento selezionato. Lex ha restituito il link del documento collegato e la risposta di download conteneva il PDF.
+- Suite Python anagrafica e mediazione: 77 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — documenti collegati al procedimento di mediazione (2026-12-01)
+
+- Lex risolve fascicolo e singolo procedimento, mostra i documenti effettivamente collegati e offre apertura e scaricamento. Le richieste per verbale, ricevuta, allegati, accordo, ordinanza o delega filtrano i collegamenti. Un documento associato in più ruoli appare una volta con tutte le etichette pertinenti.
+- Playwright con dati sintetici e due procedimenti nello stesso fascicolo: sono stati verificati l’inventario senza duplicati, la ricevuta del solo procedimento richiesto e l’assenza di verbali. I test Python hanno verificato anche il verbale di un singolo incontro e l’esclusione di un ID privo di documento nel fascicolo.
+- Suite Python anagrafica e mediazione: 78 test passati.
+
+### Lex — collegamento di un documento alla mediazione (2026-12-01)
+
+- Lex risolve fascicolo, singolo procedimento, documento e ruolo. Il modulo applica la proposta se versione, permesso e appartenenza del documento restano validi. Il comando evita duplicati e preserva i ruoli singoli già occupati.
+- Playwright con dati sintetici e due procedimenti nello stesso fascicolo: un PDF esistente è stato collegato come allegato al solo procedimento indicato dopo il salvataggio. La ripetizione ha segnalato il collegamento già presente.
+- Suite Python anagrafica e mediazione: 79 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — scollegamento di un documento dalla mediazione (2026-12-01)
+
+- Lex risolve fascicolo, procedimento, documento e ruolo. Verifica che il collegamento esista e apre il modulo con la rimozione proposta per la stessa versione. Il salvataggio agisce sul collegamento e conserva il file nell’archivio documentale.
+- Playwright con dati sintetici e un PDF associato sia come allegato sia come ricevuta: la conferma ha rimosso solo l’allegato. La ricevuta è rimasta collegata e il PDF era ancora scaricabile. La ripetizione ha segnalato l’assenza del ruolo rimosso.
+- Suite Python anagrafica e mediazione: 79 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — consultazione dello storico delle modifiche alla mediazione (2026-12-01)
+
+- Lex risolve fascicolo e singolo procedimento e legge data, versione, azione e identificativo utente dal registro nativo. Il filtro del procedimento si applica prima del limite di 100 eventi. Il link apre lo storico del medesimo procedimento.
+- Playwright con dati sintetici e due procedimenti nello stesso fascicolo: Lex e la sezione nativa hanno mostrato solo le due versioni del procedimento richiesto. Un test Python ha verificato che oltre 100 eventi di un altro procedimento non nascondano quelli selezionati.
+- Suite Python anagrafica e mediazione: 80 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — parti e difensori del procedimento di mediazione (2026-12-01)
+
+- Lex risolve fascicolo e singolo procedimento e legge le parti registrate, con ruolo, difensore, delegato e recapiti presenti. È possibile filtrare per istanti, invitati, aderenti o difensori. La ricerca difensori mostra il legame con la parte rappresentata.
+- Playwright con dati sintetici: Lex ha mostrato le parti e i relativi difensori del procedimento richiesto. Con il filtro istanti ha mostrato soltanto la parte istante. La suite Python ha verificato anche il filtro invitati e difensori.
+- Suite Python anagrafica e mediazione: 81 test passati.
+
+### Lex — aggiunta di una parte alla mediazione da anagrafica (2026-12-01)
+
+- Lex risolve fascicolo e singolo procedimento, verifica la scrittura e può riprendere da un cliente o soggetto visibile nominativo, identificativo fiscale, indirizzo, PEC ed email. Il ruolo e l’eventuale difensore esplicito sono precompilati accanto alle parti già registrate. Il modulo verifica la versione e applica il collegamento al salvataggio.
+- Playwright con dati sintetici e due procedimenti nello stesso fascicolo: un soggetto censito è stato registrato come aderente, con recapiti e difensore indicato, solo nel procedimento selezionato. Il test Python ha verificato anche la lettura del cliente e il filtro di visibilità.
+- Suite Python anagrafica e mediazione: 82 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — rimozione guidata di una parte dalla mediazione (2026-12-01)
+
+- Lex risolve fascicolo e singolo procedimento, identifica la parte per nominativo o codice fiscale ed eventualmente ruolo e precompila la rimozione della sola riga. Il modulo applica la proposta solo sulla versione corrispondente e salva dal flusso nativo. Il controllo conserva almeno una parte istante quando restano altre parti.
+- Playwright con dati sintetici e stessa persona sia istante sia aderente: Lex ha chiesto il ruolo, poi la conferma ha rimosso solo la riga dell’aderente, conservando la riga dell’istante e la parte invitata.
+- Suite Python anagrafica e mediazione: 83 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — calendario e proroghe della mediazione (2026-12-01)
+
+- Lex risolve fascicolo e singolo procedimento e legge il calendario tramite la stessa funzione del gestionale, sui dati salvati. Mostra decorrenza, scadenza, intervallo del primo incontro e proroghe documentate. La richiesta di sole proroghe restituisce gli accordi e gli eventuali documenti collegati, filtrati per fascicolo.
+- Playwright con dati sintetici: scadenza e date del primo incontro coincidevano con la risposta nativa. La ricerca di sole proroghe ha mostrato le date dell’accordo e della nuova scadenza e il link del documento collegato.
+- Suite Python anagrafica e mediazione: 84 test passati.
+
+### Lex — registrazione guidata di una proroga di mediazione (2026-12-01)
+
+- Lex risolve fascicolo e singolo procedimento, verifica la scrittura, seleziona il documento dell’accordo nel fascicolo e riusa i controlli nativi sulle date prima di proporre la riga. Il modulo verifica versione e documenti e applica la proroga al salvataggio.
+- Playwright con dati sintetici e due procedimenti nello stesso fascicolo: la rilettura ha confermato il documento e la nuova scadenza del calendario nel solo procedimento scelto. Ripetendo la richiesta, Lex ha segnalato la proroga già registrata.
+- Suite Python anagrafica e mediazione: 85 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — registrazione guidata dell’esito di mediazione (2026-12-01)
+
+- Lex risolve fascicolo e singolo procedimento, verifica la scrittura, seleziona il verbale e l'eventuale accordo indicati nel fascicolo e riusa i controlli nativi prima di precompilare l’esito. Il modulo applica la proposta alla versione corrispondente e salva con il flusso nativo.
+- Playwright con dati sintetici e organismo simulato: il procedimento selezionato ha conservato lo stato Depositata fino al salvataggio, poi ha registrato mancato accordo, data, verbale e nota. L'altro procedimento è rimasto in bozza. La suite Python ha verificato anche la proposta con accordo e il rifiuto in caso di accordo mancante o di data anteriore al deposito.
+- Suite Python anagrafica e mediazione: 86 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — registrazione guidata di un deposito di mediazione già effettuato (2026-12-01)
+
+- Lex risolve fascicolo e singolo procedimento, verifica la scrittura, seleziona istanza e ricevuta nel fascicolo e propone i dati del deposito dopo i controlli nativi. Il modulo applica data, documenti ed eventuali protocollo e mediatore al salvataggio, con verifica della versione. La registrazione è interna al gestionale.
+- Playwright con dati sintetici e organismo simulato: il procedimento è rimasto in bozza fino al salvataggio. La rilettura ha confermato stato Depositata, data, istanza, ricevuta, protocollo e mediatore solo nel procedimento scelto.
+- Suite Python anagrafica e mediazione: 87 test passati. Typecheck, build e coerenza del bundle passati.
+
+### Lex — verifiche da completare per il procedimento di mediazione (2026-12-01)
+
+- Lex risolve fascicolo e singolo procedimento e riusa la checklist del gestionale sui dati salvati. Può mostrare tutte le verifiche o soltanto quelle da completare.
+- Playwright con dati sintetici: il conteggio e i messaggi delle verifiche mancanti coincidevano con la risposta nativa. La consultazione completa mostrava anche i controlli soddisfatti. La suite Python ha verificato il controllo dell’ordinanza quando previsto dal tipo di procedimento.
+- Suite Python anagrafica e mediazione: 88 test passati. Corretto un test delle operazioni CTU che dipendeva dall’ordine di creazione di due incarichi registrati nello stesso secondo.
+
+### 01/12/2026 — consultazione delle comunicazioni associate al fascicolo tramite Lex
+
+- Lex risolve il fascicolo visibile per titolo, numero interno, ID o RG con ufficio. «Mostrami le PEC del fascicolo …» usa la stessa casella della pagina nativa e il collegamento al fascicolo registrato nell'audit PEC. «Mostrami i messaggi archiviati del fascicolo …» elenca gli EML tra i documenti correnti mediante la stessa funzione della pagina nativa. «Mostrami le comunicazioni del fascicolo …» riunisce le due fonti e consente di sfogliare i risultati.
+- In Chromium sullo studio sintetico, chat e API nativa hanno mostrato la stessa PEC. Esclusi un ufficio errato e due PEC con lo stesso RG, una collegata altrove e una priva di collegamento. Il link all'originale PEC è stato controllato. Verifiche Python sulle rotte casella, presidio PEC, accesso ai fascicoli e selezione email.
+- La consultazione diretta del contenuto dei messaggi archiviati dalla chat e il perimetro delle email ordinarie nella casella dedicata restano da verificare.
+
+### 01/12/2026 — testo PEC ed email ordinaria dalla chat Lex
+
+- «Leggi la PEC id …», «Leggi l’email ordinaria id …» e «Leggi /email/messaggio/…» richiamano il lettore nativo della casella indicata. Lex espone il testo disponibile e la relativa indicazione di completezza, i metadati essenziali, gli allegati disponibili e il link al messaggio. Il testo lungo è sfogliabile. La consultazione usa il permesso messaggi.leggi e il percorso tenant-aware.
+- Prova Chromium con due messaggi sintetici. Il corpo in chat coincide con quello della API nativa, il link all’allegato PEC corrisponde alla rotta nativa, l’interrogazione della casella errata restituisce messaggio assente ed entrambi gli stati rimangono non letti. Rieseguito anche il collaudo delle PEC del fascicolo. Tre test dedicati verificano il riferimento esplicito, il permesso e il blocco del percorso globale in multi-studio.
+- Restano da verificare la ricerca delle email ordinarie per oggetto o mittente, la lettura in chat degli EML provenienti dal solo archivio documentale o dall’audit PEC e lo storico delle comunicazioni inviate.
+
+### 01/12/2026 — ricerca nella casella PEC o ordinaria per oggetto e mittente
+
+- Lex accetta «Cerca PEC per oggetto …», «Cerca email ordinarie da …» e richieste equivalenti. Cerca nel campo indicato e in tutte le cartelle con il permesso messaggi.leggi. Mostra il totale, il mittente, la cartella, la data e i link nativi. Riusa la lettura delle caselle con paginazione e senza avviare sincronizzazioni. Per PEC cerca anche nell'audit dello studio senza il limite di 200 record della lista generale.
+- In Chromium sullo studio sintetico verificati la ricerca per oggetto e mittente, il link alla casella ordinaria, l'esclusione del corpo dalla ricerca per oggetto, la separazione fra caselle, lo stato non letto invariato e una PEC presente soltanto nell'audit oltre 205 record più recenti. Superati i test mirati sulle rotte casella, selezione, filtri e autorizzazione della lettura Lex.
+- Secondo collaudo Chromium con 205 PEC corrispondenti. Lex ha indicato 26 pagine e restituito 16 messaggi distinti nelle prime due pagine da otto.
+
+### 01/12/2026 — storico delle comunicazioni in uscita tramite Lex
+
+- Lex consulta lo storico operativo e i messaggi registrati dal Local Signer nello stesso studio, con deduplicazione per ID e precedenza del record operativo. La pagina Messaggi e i collegamenti di dettaglio usano lo stesso lettore. In chat è possibile consultare lo storico generale, filtrare per cliente o fascicolo con ufficio e leggere il testo e l'esito disponibile di uno specifico invio tramite il collegamento o l'ID.
+- Collaudo Chromium su studio sintetico. La lista nativa ha letto tre messaggi, la chat ne ha mostrati due nel caso selezionato, uno SQL e uno del Local Signer. Verificati testi e collegamenti nativi, esclusione dell'invio estraneo, rifiuto dell'ufficio errato e filtro per cliente. Test dedicato alla visibilità del cliente dalla lista e tramite ID diretto, più le suite native dello storico, degli errori di invio e dell'accesso ai fascicoli.
+- La lista nativa e il dettaglio condividono la verifica di visibilità di cliente e fascicolo con Lex, anche per gli invii recuperati dalla seconda fonte. Dopo questo allineamento sono stati rieseguiti il collaudo Chromium e 27 test Python mirati.
+
+### 01/12/2026 — lettura Lex degli originali EML e MIME archiviati
+
+- I risultati della ricerca email e delle comunicazioni del fascicolo offrono «Leggi in chat» oltre al collegamento originario. Lex legge gli EML correnti dei fascicoli con il lettore documentale e risolve i MIME dell'audit PEC dallo studio attivo. Si può indicare il collegamento o il nome esatto dell'EML, insieme al fascicolo con RG e ufficio giudiziario. La lettura mostra intestazioni, corpo, nomi degli allegati e link all'originale. I messaggi di archivio richiedono messaggi.leggi e per il fascicolo si applicano anche fascicoli.leggi e visibilità.
+- Collaudo Chromium con un EML presente solo nel fascicolo e una PEC presente solo nell'audit. Verificati i comandi «Leggi in chat», il corpo e il nome di un allegato, l'apertura degli originali, la ricerca per nome esatto con controllo dell'ufficio e la conversione in testo leggibile del corpo HTML senza lo script. L'anteprima degli allegati contenuti nell'EML archivistico resta disponibile tramite l'originale.
+
+### 01/12/2026 — condivisione e revoca di accessi tramite Lex
+
+- Lex risolve un cliente o fascicolo visibile e un solo collaboratore, usando username o nome completo. Per una condivisione apre il pannello nativo già compilato con utente, ruolo ed eventuale scadenza ISO. Per una revoca apre la conferma relativa all’accesso selezionato. Il pannello confronta il contesto, le opzioni correnti e, per la revoca, il momento di condivisione prima di applicare la proposta. La scrittura avviene mediante le rotte native dopo il comando di conferma dell’utente.
+- Collaudo Chromium su studio sintetico. Verificate l'assenza di scritture all'apertura della proposta per cliente e fascicolo, una condivisione cliente con scadenza e ruolo Lettura, una condivisione fascicolo con ruolo Scrittura e le relative revoche. La revoca del fascicolo ha lasciato attivo l'accesso alla cartella cliente fino alla sua conferma separata. Il collaboratore sintetico era privo di indirizzo email.
+
+### 01/12/2026 — consultazione di Cartelle condivise tramite Lex
+
+- Lex legge il riepilogo, le cartelle gestite e ricevute, i fascicoli condivisi, gli accessi scaduti o in scadenza a sette giorni e i link temporanei attivi dalla stessa fonte della pagina nativa. La ricerca usa titoli, cliente, numero fascicolo, profili e descrizione e consente di sfogliare i risultati. Per i link temporanei mostra ruolo, scadenza e modalità d'uso dalle informazioni disponibili nel gestionale.
+- Collaudo Chromium su studio sintetico con un gestore e un collaboratore senza permesso globale di lettura di clienti e fascicoli. Verificati conteggio nativo, accesso scaduto, filtro per nome del cliente sul fascicolo in scadenza, link monouso e accessi ricevuti. Il collaboratore non ha visto gli accessi altrui o i link gestiti. Superati dieci test mirati sulle condivisioni React e sul repository SQL.
+
+### 01/12/2026 — completamento di scadenze registrate tramite Lex
+
+- Lex trova la scadenza per titolo esatto o ID e può risolvere il fascicolo mediante RG e ufficio giudiziario. In caso di omonimia chiede un riferimento univoco. Mostra stato, data e fascicolo e apre il dettaglio nativo. Il completamento avviene mediante il pulsante «Completa». La rotta puntuale verifica il permesso di scrittura e la visibilità dell'eventuale fascicolo collegato.
+- Nel collaudo Chromium su studio sintetico, due scadenze con lo stesso titolo e data erano registrate in fascicoli con uguale RG a Milano e Roma. Verificati il rifiuto della richiesta ambigua o con l'ufficio errato, l'assenza di aggiornamenti all'apertura del dettaglio, il completamento esplicito della sola scadenza di Milano e il riscontro successivo di stato completato.
+
+### 01/12/2026 — modifica della data manuale di una scadenza tramite Lex
+
+- Lex accetta «Sposta la scadenza … al …» con data italiana o ISO, risolve la scadenza visibile per titolo o ID e, quando indicato, il fascicolo mediante ufficio e RG. Il modulo nativo mostra data attuale e proposta. Con «Salva nuova data» registra solo la data, verifica la revisione del record e lascia i termini con calcolo associato al percorso per il ricalcolo.
+- Chromium su dati sintetici ha verificato la selezione fra fascicoli con lo stesso RG, titolo e scadenza, l'ufficio errato, la data invariata prima della conferma, il salvataggio per il solo fascicolo selezionato, tutti gli altri valori restituiti dal modulo invariati e il rifiuto della proposta obsoleta. Test mirati su permessi, revisione e termini con calcolo associato. Typecheck e controllo dei bundle React completati.
+
+### 01/12/2026 — consultazione e revisione delle proposte di scadenza tramite Lex
+
+- Lex consulta la coda nativa, distinguendo proposte confermabili e termini decorsi da verificare. Può filtrare per fascicolo con RG e ufficio e mostrare data, provenienza, documento ed eventuale estratto. Identifica una singola proposta per titolo o ID e apre il pannello filtrato. Conferma, scarto e chiusura restano azioni del pannello con controlli di scrittura e visibilità. La coda nativa e Lex applicano il medesimo controllo di accesso per le proposte collegate a un fascicolo.
+- Chromium su dati sintetici. Verificati conteggio nativo, estratto della fonte e omonimia fra Roma e Milano, conferma nativa della sola proposta di Milano, permanenza della proposta di Roma in coda e chiusura del termine decorso con motivazione. Typecheck e controllo dei bundle React completati.
+
+### 01/12/2026 — spostamento di appuntamenti tramite Lex
+
+- Lex accetta «Sposta l’appuntamento … al …» con orario facoltativo e ricerca per titolo esatto o ID. Se indicato, risolve il fascicolo mediante RG e ufficio e usa il collegamento esplicito dall’Agenda. Il modulo applica data e ora solo se corrisponde la revisione, mantenendo disponibilità, conflitti e salvataggio nel flusso nativo. Il salvataggio verifica i permessi e la visibilità dell'appuntamento e dell’eventuale fascicolo.
+- Chromium su dati sintetici con appuntamenti omonimi a Roma e Milano. Verificati ambiguità e rifiuto dell’ufficio errato, apertura senza salvataggio, orario mantenuto in assenza di un nuovo orario, conferma nativa per il solo record di Milano, conservazione di cliente, fascicolo, durata, luogo e note, allineamento della scadenza collegata, rifiuto della proposta obsoleta. Superati 39 test Python mirati, typecheck e controllo bundle React.
+
+### 01/12/2026 — aggiornamento dello stato degli appuntamenti tramite Lex
+
+- Lex risolve un solo appuntamento visibile per titolo o ID, con eventuale controllo di RG e ufficio giudiziario. Il pannello nativo confronta lo stato registrato con quello proposto. Sono disponibili conferma, completamento, riprogrammazione dello stato, rinvio come stato e annullamento. Il comando usa la rotta di stato dell'Agenda e la revisione del record. La visibilità di cliente e fascicolo viene controllata prima dell'aggiornamento.
+- Chromium su dati sintetici con appuntamenti omonimi a Roma e Milano. Verificati ambiguità, ufficio errato, conferma nativa della sola voce a Milano, rifiuto della revisione precedente, annullamento nativo con scollegamento della scadenza e conservazione della nota, stato dell'appuntamento di Roma invariato. Typecheck e verifica del bundle pubblicato completati.
+
+### 01/12/2026 — gestione dello stato delle voci Timesheet tramite Lex
+
+- Lex prepara validazione, annullamento o riapertura di una voce individuata per ID o descrizione esatta, con eventuale controllo di fascicolo, RG e ufficio giudiziario. Il pannello nativo carica la singola voce e preseleziona lo stato solo se corrisponde la revisione. Il salvataggio usa il comando «Aggiorna» e la rotta di stato con controllo di permessi, revisione e visibilità. Le voci già fatturate rimandano alla verifica della parcella.
+- Chromium su dati sintetici con voci omonime a Milano e Roma. Verificati ambiguità, ufficio errato, validazione e annullamento mediante conferma del solo record di Milano, stabilità dei minuti, delle note e dei collegamenti, stato del record di Roma invariato e rifiuto della revisione obsoleta. Typecheck e controllo bundle React completati.
+
+### 01/12/2026 — parcella da ore validate tramite Lex
+
+- Lex risolve un cliente o fascicolo visibile e, se presente, il periodo. Usa le regole del Timesheet per la selezione delle ore validate fatturabili, mostra il numero di voci, il tempo e il valore delle attività, quindi apre il pannello filtrato. Il comando di generazione richiede il permesso di scrittura in fatturazione e voci visibili esplicitamente selezionate. Per le proposte Lex il pannello verifica la revisione della selezione e invia le revisioni delle voci confermate.
+- Chromium su dati sintetici con fascicoli omonimi per RG. Verificati esclusione di ufficio errato e voce aperta, rifiuto della revisione obsoleta, generazione e apertura della parcella dal pannello nativo e aggiornamento della sola voce fatturata. La voce di Roma resta validata. Superati i test mirati, typecheck e controlli bundle React. Il collaudo non ha simulato scritture concorrenti sulla generazione contabile.
+
+### 01/12/2026 — concorrenza sulle stesse voci nella parcella da Timesheet
+
+- Nel backend SQL, la parcella e le modifiche dello stato Timesheet sono ora salvate nella stessa transazione del database proprietario. La scrittura di ciascuna voce usa lo snapshot del gestore Timesheet. Un conflitto annulla tutte le scritture, compresa la parcella. La selezione esplicita rifiuta le richieste da cui siano nel frattempo scomparse voci eleggibili. Il documento registra gli ID delle attività da cui è stato generato.
+- Due test di regressione eseguiti sia con SQLite sia con PostgreSQL 16 isolato. Con due richieste simultanee per la stessa attività, una sola parcella è registrata. Con una voce modificata da un altro processo, la parcella non è registrata, nessuna delle voci selezionate risulta fatturata e la modifica concorrente si conserva. Rieseguito anche il collaudo Chromium della generazione dal pannello nativo e la suite Timesheet/Fatturazione. Rimane il percorso di compatibilità con archivi JSON, senza la garanzia transazionale SQL.
+
+### 01/12/2026 — proposte da tracking passivo del Timesheet tramite Lex
+
+- Lex elenca le attività rilevate e in bozza, mostra data, orario, incaricato, descrizione e minuti stimati, e cerca per ID o descrizione con eventuale controllo di RG e ufficio giudiziario. Il filtro del fascicolo precede la paginazione SQL. Il collegamento riapre la singola proposta nel pannello nativo, che conserva i comandi «Conferma» e «Scarta». Agenda, fascicolo e cliente devono essere visibili e le azioni mantengono il permesso di scrittura in fatturazione.
+- Chromium su dati sintetici con due proposte omonime a Milano e Roma. Verificati ambiguità, ufficio errato, conferma nativa della voce di Milano con correzione a 27 minuti, conservazione del fascicolo, scarto nativo della proposta di Roma e assenza di una seconda voce. Typecheck e verifica del bundle pubblicato completati.
+
+### 01/12/2026 — consultazione degli incassi di una parcella tramite Lex
+
+- Lex accetta «Mostrami gli incassi della fattura …» o «Mostrami i pagamenti registrati della parcella …», con numero o ID e cliente facoltativo. Usa il lettore nativo di Prima nota in sola lettura e confronta la revisione con il documento visibile. Mostra netto, incassi, residuo, movimenti, metodo, data, note, storni ed eventuali riscontri da fare. Il collegamento apre direttamente la scheda Incassi.
+- Chromium su dati sintetici con adozione SQL e preparazione di Prima nota tramite procedura nativa. Verificati due incassi e uno storno, netto incassato 150 euro e residuo 850 euro coerenti con l'API, cliente errato escluso, pagamento storico senza movimenti indicato da riscontrare e saldo invariato dopo la consultazione. Typecheck e controllo bundle React completati.
+
+### 01/12/2026 — preparazione della registrazione di un incasso tramite Lex
+
+- Lex accetta «Prepara un incasso di … euro per la fattura … il … tramite bonifico» con data effettiva, importo e metodo, e con il cliente facoltativo. Controlla visibilità, permesso di scrittura, residuo e revisione. Apre Incassi con una bozza associata al documento. Una bozza esistente viene conservata e una proposta superata non viene applicata. «Registra incasso» continua a usare il comando nativo e la revisione del riepilogo.
+- Chromium su dati sintetici con Prima nota SQL. Verificati esclusione del cliente errato, rifiuto dell'importo oltre il residuo, importo e metodo precompilati, assenza di movimenti fino alla conferma, preservazione della bozza, nuova registrazione di 125,50 euro, residuo di 724,50 euro e proposta ormai superata respinta dopo il salvataggio. Typecheck, controllo bundle React e test sui comandi Incassi completati.
+
+### 01/12/2026 — preparazione dello storno di un incasso tramite Lex
+
+- Lex accetta «Prepara lo storno dell’incasso di … euro del … della fattura …» o «Storna l’incasso id … della fattura …». Risolve il documento visibile e il movimento originale, distingue gli incassi già stornati e i pagamenti confermati dal gestore. La scheda Incassi ricontrolla la revisione e lo stato del movimento, conserva eventuali bozze e richiede il motivo prima di confermare con il comando nativo. La consultazione Lex mostra anche l’ID movimento per distinguere voci della stessa data e importo.
+- Chromium su dati sintetici con Prima nota SQL. Verificati esclusione del cliente errato, rilevazione di un precedente storno, selezione del movimento da 150 euro, assenza di scritture prima della conferma, motivo obbligatorio, conservazione dell’originale e aggiunta dello storno collegato, residuo da 850 a 1.000 euro e revisione superata respinta. Typecheck, controllo bundle React e test sui comandi Incassi completati.
+
+### 2026-12-01 — Lex controlla l’ufficio giudiziario prima di mostrare la sentenza
+
+- La lettura della prima pagina confronta l’ufficio giudiziario in intestazione con il fascicolo anche quando la domanda indica soltanto cliente e RG. Un conflitto blocca anteprima e sintesi. La risposta indica se l’intestazione conferma l’ufficio. In presenza di più sentenze archiviate Lex apre il fascicolo per la verifica dei documenti.
+- Collaudo Playwright con dati sintetici: rifiuto dell’ufficio esplicitamente errato, PDF originale byte per byte e sintesi con riferimenti di pagina per Milano, rifiuto sia dell’anteprima sia della sintesi quando il PDF di Milano è caricato in un fascicolo di Roma con lo stesso RG e anno. Passati 12 test mirati. Collaudo eseguito sul checkout locale.
+
+### 2026-12-01 — Lex consulta la Prima nota
+
+- Lex legge il registro nativo con il permesso fatturazione.leggi. Mostra movimenti paginati, periodi, filtri per incasso o pagamento e riepilogo per categoria. I saldi riguardano il periodo e il conteggio dei movimenti segue il filtro. Il collegamento riapre Prima nota con gli stessi filtri.
+- Collaudo Playwright con tre movimenti SQL sintetici, inclusi due incassi e uno storno. Verificati ID e saldo contro la risposta nativa, periodo senza movimenti, apertura filtrata e integrità del registro dopo le letture. Suite Prima nota Python passate con cinque casi saltati. Passati 43 test JS, typecheck e controllo del bundle pubblicato. Collaudo sul checkout locale.
+
+### 2026-12-01 — Lex prepara il movimento manuale di Prima nota
+
+- Con i permessi di lettura e scrittura in fatturazione, Lex compila la bozza nativa di un incasso o pagamento con data, importo e gli eventuali dati di categoria, metodo, controparte, causale e documento. Usa le opzioni del registro. Il modulo conserva il recupero dei comandi pendenti. Il salvataggio usa il comando nativo Registra.
+- Collaudo Playwright con registro SQL sintetico. Una categoria riservata agli incassi è stata rifiutata per un pagamento. Verificati tutti i campi della bozza, registro invariato prima della conferma e un solo pagamento da 45,50 euro dopo la conferma. Passate le suite Python e JS della Prima nota, il typecheck e la verifica del bundle. Collaudo sul checkout locale.
+
+### 2026-12-01 — Lex prepara lo storno del movimento di Prima nota
+
+- Lex risolve l’ID del movimento nel registro dello studio, controlla il permesso di scrittura e apre lo storno nativo sulla riga corrispondente. Per i movimenti manuali compila il motivo se indicato. Gli incassi collegati aprono la sezione Incassi per la conferma con aggiornamento del saldo. Un movimento già stornato viene respinto.
+- Collaudo Playwright con registro SQL sintetico. Verificati motivo precompilato, registro invariato prima della conferma, un solo movimento contrario con originale conservato, rifiuto della seconda richiesta e apertura del pannello Incassi con registro invariato. Passati 7 test Python mirati, 43 test JS, typecheck e controllo bundle. Collaudo sul checkout locale.
+
+### 2026-12-01 — Lex esporta il CSV della Prima nota
+
+- Con il permesso di lettura in fatturazione, Lex fornisce il collegamento al download nativo per tutto il registro o un intervallo. Il filtro incassi o pagamenti si applica al CSV sia da Lex sia dalla pagina Prima nota. L'esportazione conserva il formato, le protezioni delle celle e l'audit nativo.
+- Collaudo Playwright con tre movimenti SQL sintetici. Verificati l'intervallo invertito respinto, il download con nome e codifica originali, le sole due righe di incasso per il filtro, e l'allineamento del collegamento al cambio di tipo nel registro. Passati il test Python CSV, 43 test JS, typecheck e verifica del bundle. Collaudo sul checkout locale.
+
+### 2026-12-01 — Lex consulta il riepilogo annuale e il registro delle fatture emesse
+
+- Lex e la pagina Prima nota usano lo stesso servizio annuale e la configurazione fiscale dello studio. Lex legge i totali per cassa, le stime del programma e il registro IVA quando presente. Apre il riepilogo con anno e opzione dei primi cinque anni già impostati e fornisce il collegamento al CSV nativo del registro fatture emesse.
+- Collaudo Playwright con dati SQL sintetici per ordinario e forfettario. Confrontati compensi per cassa e stime con l’endpoint nativo, verificati il 5% selezionato nel secondo scenario, apertura con gli stessi parametri e download CSV nel primo. Passati 8 test Python, 43 test JS, typecheck e verifica del bundle. Collaudo sul checkout locale.
+
+### 2026-12-01 — Lex prepara la riconciliazione delle parcelle pagate
+
+- Lex mostra numero, importo totale, data e importo delle singole parcelle pagate da importare, con paginazione. La conferma usa la rotta nativa di Prima nota e ripete la validazione sulla base dei dati mostrati. Una modifica del lotto invalida l’anteprima. La lettura richiede fatturazione.leggi e la conferma fatturazione.scrivi.
+- Collaudo Playwright con SQL sintetico. Il registro è rimasto invariato durante anteprima e apertura. La conferma ha importato una sola parcella storica, ha lasciato intatti i movimenti esistenti e la stessa anteprima è stata rifiutata alla seconda conferma. Passati 28 test Python mirati, typecheck e controllo bundle. Collaudo sul checkout locale.
+
+### 2026-12-01 — Lex consulta le proposte di riconciliazione bancaria
+
+- Lex apre il pannello nativo per caricare il CSV. Nella stessa scheda può leggere le proposte dell’estratto attivo, cercare per ID riga e aprire l’operazione sulla riga. I dati della consultazione restano nella memoria della scheda e Lex li presenta senza richiesta al suo endpoint di chat. Abbinamento e creazione usano le conferme e i controlli nativi.
+- Collaudo Playwright con registro SQL e CSV sintetici. Verificati un abbinamento e un pagamento da registrare, registro invariato prima delle conferme, navigazione alla riga nella stessa scheda, assenza della descrizione bancaria nella memoria persistente del browser e nuove scritture attraverso i comandi nativi. Passati 27 test bancari, 2 verifiche cache, suite renderer JS, typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-01 — Lex consulta le fatture emesse e le liquidazioni IVA
+
+- Lex mostra dal registro nativo le liquidazioni mensili e trimestrali, le fatture trasmesse, gli importi per riga e il collegamento al documento visibile. CSV e schermata Prima nota conservano anno e periodicità. Le proforma restano escluse e l’IVA in scissione dei pagamenti non concorre al debito.
+- Collaudo Playwright con due fatture trasmesse sintetiche, una con scissione dei pagamenti. Verificati dettaglio fattura e link nativo, CSV, importo mensile, apertura di Prima nota con periodicità impostata e ricalcolo trimestrale con gli interessi riportati dalla fonte. Passati 8 test Python, 43 test JS, typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-01 — Lex consulta l’archivio Parcelle e Fatture
+
+- La ricerca Lex filtra per cliente visibile, fascicolo risolto anche per RG e ufficio giudiziario, anno, stato e tipo documento. Presenta l’elenco paginato nello stesso formato di riepilogo dell’archivio e apre sia le singole schede sia la pagina filtrata. L’archivio segnala i filtri ricevuti e mantiene i totali di studio.
+- Collaudo Playwright con dati SQL sintetici. Verificati fattura pagata per nome e anno, assenza di risultati per l’altro cliente, selezione di una proforma in bozza ed equivalenza con l’endpoint nativo aperto dalla risposta. Passata l’intera suite del bridge fatturazione, il typecheck e la verifica bundle. Il filtro del fascicolo è collegato alla risoluzione Lex esistente. Collaudo locale.
+
+### 2026-12-01 — Lex prepara il modulo di fattura, parcella o proforma
+
+- Lex risolve una sola anagrafica cliente visibile e, quando richiesto, il fascicolo tramite ID, titolo o RG e ufficio giudiziario. Il modulo nativo precompila l’anagrafica del destinatario e riceve fino a cinque voci con importi unitari, quantità e tipo. Le voci passano nel frammento di navigazione e non nella richiesta di apertura al server. Il salvataggio usa la conferma nativa.
+- Collaudo Playwright con dati SQL sintetici. Verificati importo zero respinto, ufficio giudiziario discordante respinto, codice fiscale dall’anagrafica, due voci esatte nel modulo e nella richiesta di salvataggio e una sola proforma in stato BOZZA dopo la conferma. Passati 9 test del bridge fatturazione, typecheck e verifica del bundle. Collaudo locale.
+
+### 2026-12-01 — Lex prepara il cambio di stato di una fattura o proforma
+
+- Lex risolve il documento visibile per numero o ID e verifica il cliente indicato. L’archivio mostra stato corrente e stato proposto e confronta la revisione prima di consentire la conferma. La rotta nativa verifica la revisione ricevuta. Il comando «pagata» apre la scheda Incassi e lascia che lo stato segua il saldo registrato. L’emissione della proforma conserva la conferma specifica del modulo.
+- Collaudo Playwright con SQL sintetico. Verificati esclusione del cliente errato, nessuna scrittura prima della conferma, passaggio da Emessa a Scaduta, proposta scaduta respinta anche dalla rotta con 409 e apertura della scheda Incassi senza variazione dello stato. Passati 9 test mirati, typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-01 — Lex mostra il PDF e scarica PDF e XML di fatturazione
+
+- Lex verifica numero o ID e cliente indicato, apre l’anteprima PDF nativa in chat e fornisce il download del PDF o dell’XML FatturaPA. L’XML della proforma resta escluso fino alla conferma. Le rotte di anteprima e download verificano permesso fatturazione.leggi e accesso a cliente e fascicolo.
+- Collaudo Playwright con dati SQL sintetici. Verificati anteprima e pagina PDF, download nativo con tipo allegato e magic byte PDF, XML con codice fiscale atteso, 409 per XML della proforma, rifiuto del cliente errato, HTTP 403 senza permesso fatturazione e 404 senza visibilità del cliente. Documenti invariati. Passati 10 test Python mirati e suite renderer JS con verifica degli URL iframe. Collaudo locale.
+
+### 2026-12-01 — Lex consulta stato ed evidenze SdI della fattura
+
+- Lex risolve la fattura tramite numero o ID e verifica il cliente. Mostra stato registrato, canale, date, ricevute associate con verifica di provenienza, scarti e discordanza da riconciliare se presente. Chi può leggere la posta riceve il collegamento al documento PEC con il digest della ricevuta. La scheda fattura si apre sulla sezione XML e SdI.
+- Collaudo Playwright con dati SQL e PEC sintetici. Verificati esclusione del cliente errato, esito di scarto, due ricevute con provenienza distinta, parametri del collegamento PEC, apertura della scheda e revisione e stato contabile invariati. Passati 8 test mirati SdI, typecheck e controllo bundle. Collaudo locale con attestazioni simulate.
+
+### 2026-12-01 — Lex prepara la registrazione manuale dell’esito SdI
+
+- Lex apre il modulo XML e SdI della fattura esatta e precompila esito, identificativo e protocollo. Respinge un identificativo discordante. Il comando nativo Registra esito confronta la revisione e conserva l’origine manuale, che Lex mostra nella lettura successiva. I dati del flusso SdI restano distinti dai dati economici usati per il riscontro degli incassi.
+- Collaudo Playwright con dati SQL sintetici. Verificati identificativo discordante respinto, protocollo nel modulo, nessuna scrittura prima della conferma, salvataggio manuale, revisione superata respinta in pagina e con HTTP 409, saldo e stato contabile invariati. Passati 8 test SdI, regressioni contabili su SQLite, typecheck e controllo bundle. I due casi PostgreSQL della selezione sono stati saltati. Collaudo locale.
+
+### 2026-12-01 — Lex prepara la modifica di note e scadenza di una bozza
+
+- Lex verifica documento e cliente, accetta note o scadenza per bozze non trasmesse e apre il dettaglio con i nuovi valori. Le proposte usano un frammento di navigazione e la revisione del documento. Il salvataggio passa dal comando nativo. Una revisione superata non autorizza il salvataggio.
+- Collaudo Playwright con proforma SQL sintetica. Verificati data impossibile respinta, note e scadenza già compilate, nessuna scrittura prima della conferma, salvataggio con voci e stato di bozza conservati e revisione scaduta respinta da interfaccia e API. Passati 3 test mirati, typecheck e verifica del bundle. Collaudo locale.
+
+### 2026-12-01 — Lex prepara le modifiche alle voci delle bozze
+
+- Lex predispone l’aggiunta, la sostituzione per posizione o la rimozione di una voce in una bozza non trasmessa. Il dettaglio identifica la posizione, preserva le altre righe, verifica la revisione e usa il salvataggio nativo. Una bozza deve conservare almeno una voce.
+- Collaudo Playwright con proforma SQL sintetica. Verificati aggiunta con quantità e tipo, sostituzione e rimozione della seconda voce, rifiuto della rimozione dell’ultima voce e di una proposta ormai superata. Importi, scadenza, note e stato della bozza sono stati verificati nel dettaglio nativo. Passati 6 test del bridge, typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-01 — Lex prepara una nota di credito collegata alla fattura originaria
+
+- Lex risolve una fattura emessa, il cliente e la revisione e apre il modulo TD04 con anagrafica, causale e voci eventualmente indicate. La creazione nativa verifica nuovamente origine, cliente e fascicolo e salva numero e data della fattura collegata. L’XML TD04 include DatiFattureCollegate.
+- Collaudo Playwright con dati SQL sintetici. Verificati cliente errato respinto, precompilazione da anagrafica e voce Lex, una sola nota di credito in bozza dopo il comando nativo, numero e data dell’origine nell’XML, fattura originaria invariata e revisione errata respinta con HTTP 409. Passati 28 test FatturaPA e bridge. Collaudo locale.
+
+### 2026-12-01 — Lex esporta l’archivio fatturazione in CSV
+
+- Lex prepara il download nativo con filtri di cliente, fascicolo, anno, intervallo di emissione, stato e tipo. La pagina raggiunta con quei filtri mantiene il collegamento al CSV corrispondente. L’export verifica i permessi di fatturazione e visibilità dei documenti e protegge le celle di testo interpretate come formule.
+- Collaudo Playwright con dati SQL sintetici. Verificati conteggio e ID coerenti con l’archivio filtrato, download con BOM e nome nativo, cella protetta, permesso negato con HTTP 403 e registro invariato. Passati 21 test Python, typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-01 — Lex consulta e prepara la numerazione delle fatture
+
+- Lex legge per anno ultimo numero configurato ed esistente e i prossimi progressivi fiscale e proforma. Una richiesta di modifica apre il pannello nativo sull’anno e sul numero proposti. La conferma confronta la revisione della numerazione letta.
+- Collaudo Playwright con dati SQL sintetici. Verificati anno selezionato, nessuna modifica prima del salvataggio, prossimo numero fiscale aggiornato da 2027/001 a 2027/041, serie proforma e anno 2026 invariati e proposta superata respinta in pagina e con HTTP 409. Passati 5 test mirati, typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-01 — Lex consulta crediti aperti, insoluti e incassato annuale
+
+- Lex riprende i totali e le righe del cruscotto Incassi e pagamenti. Mostra le righe visibili, filtra per cliente e apre il riepilogo nativo o la scheda Incassi del documento. I totali di studio restano indicati come tali. Il residuo proviene dai movimenti verificati quando il documento è gestito dal registro SQL.
+- Collaudo Playwright con dati SQL sintetici. Verificati residuo di 850 euro dopo incassi parziali e uno storno, insoluto di 300 euro dell’anno precedente, esclusione delle righe dell’altro cliente, apertura del cruscotto filtrato e valori invariati. Passati 5 test mirati con un caso saltato. Collaudo locale.
+
+### 2026-12-01 — Lex consulta i collegamenti di pagamento registrati
+
+- Lex elenca i collegamenti per stato, cliente o ID. Verifica visibilità del cliente e corrispondenza della fattura collegata. Apre il riepilogo di stato o la singola riga operativa in Incassi e pagamenti. Il riepilogo espone anche scaduti e annullati.
+- Collaudo Playwright con dati SQL sintetici. Verificati collegamento atteso e fallito, cliente errato escluso, importo dal cruscotto, URL pubblico assente dalle risposte, apertura di una sola riga nativa e archivio invariato. Passati 6 test Python, typecheck e controllo bundle. Il test di accesso pubblico usa l’API di avvio corrente. Collaudo locale.
+
+### 2026-12-01 — Lex prepara il link di pagamento per il residuo
+
+- Lex verifica fattura e cliente, legge il residuo dal servizio nativo e imposta la validità scelta nel pannello Pagamento online. La generazione confronta revisione e residuo e usa il comando nativo. Il collegamento pubblico viene mostrato nella scheda dopo la conferma.
+- Collaudo Playwright con fattura e incassi SQL sintetici. Verificati cliente errato, validità di 12 giorni, residuo di 850 euro su fattura di 1.000, archivio vuoto prima della conferma, unico link atteso e importo discordante respinto con HTTP 409. Revisione contabile invariata. Passati 2 test mirati, typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-01 — Lex prepara il riscontro di un link di pagamento fallito
+
+- Lex verifica l’ID, il cliente e lo stato Atteso. Apre la riga esatta del cruscotto con la proposta e usa il comando nativo Fallito. La rotta e il repository ricontrollano lo stato del collegamento prima della scrittura.
+- Collaudo Playwright con dati SQL sintetici. Verificati cliente errato, riga esatta, archivio invariato fino alla conferma, unico link passato da Atteso a Fallito, fattura e altri link invariati e tentativo ripetuto rifiutato dall’interfaccia e dall’API. Passati 6 test Python, typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-01 — Lex esporta selezioni di Incassi e pagamenti
+
+- Lex fornisce il CSV nativo del riepilogo o del link richiesto, con eventuale filtro cliente. L’export per filtro e quello per selezione manuale condividono formato, audit e verifica di accesso per cliente, fattura e fascicolo.
+- Collaudo Playwright con dati SQL sintetici. Verificati CSV dei due crediti del cliente con residui, esclusione delle righe dell’altro cliente, CSV di un solo link atteso identico byte per byte alla selezione manuale, rifiuto del filtro sconosciuto e archivio invariato. Passati 6 test Python. Collaudo locale.
+
+### 2026-12-01 — Lex consulta lo storico di preventivi e incarichi
+
+- La chat legge il registro con i permessi di fatturazione e la visibilità di cliente e fascicolo, con filtri per cliente, fascicolo, stato e anno. La ricerca RG riusa il confronto dell’ufficio giudiziario. Le schede e i collegamenti riprendono i dati del registro nativo.
+- Playwright con dati SQL sintetici ha verificato il filtro cliente, stato e anno dei preventivi, il collegamento al preventivo esatto e l’esclusione dell’annata diversa. Passati 64 test Python nel modulo cartella cliente. Collaudo locale.
+
+### 2026-12-02 — Lex apre il modulo di preventivo o conferimento con il cliente selezionato
+
+- La chat verifica i permessi di fatturazione e identifica il cliente dalla sua anagrafica. Se richiesto verifica il fascicolo tramite identificativi o RG e ufficio giudiziario, oltre alla coerenza con il cliente. Apre il modulo nativo per il completamento e il salvataggio.
+- Playwright con dati SQL sintetici ha verificato entrambi i collegamenti della chat, il cliente selezionato nei moduli React e nelle inizializzazioni API, e il registro invariato all’apertura. Passati i due test Python mirati al dettaglio e ai permessi di preventivi e incarichi. Collaudo locale.
+
+### 2026-12-02 — Lex compila l’oggetto e gli importi dei moduli Preventivi
+
+- Il preventivo accetta l’oggetto e fino a cinque voci con importi. Il conferimento accetta l’oggetto e il compenso pattuito. I valori passano nel frammento locale del modulo e il salvataggio rimane nel flusso nativo.
+- Playwright ha verificato entrambi i moduli con cliente selezionato, oggetto, due voci e importi 150,50 e 2 nel preventivo, compenso 200,50 nel conferimento e registro invariato all’apertura. Passati typecheck, controllo del bundle pubblicato e due test Python mirati. Collaudo locale.
+
+### 2026-12-02 — Lex visualizza e scarica i PDF di preventivi e incarichi
+
+- La chat individua la registrazione per numero o ID e, quando indicato, verifica il cliente. L’anteprima usa il lettore documentale nativo e il download usa lo stesso PDF. Le rotte PDF applicano i permessi di lettura e ricontrollano i collegamenti con cliente e fascicolo.
+- Playwright con dati SQL sintetici ha verificato entrambe le anteprime in chat, la prima pagina PNG, i download PDF nativi e l’esclusione del cliente errato. Passati sei test Python mirati e i test JavaScript del renderer, incluso il controllo dei percorsi ammessi. Collaudo locale.
+
+### 2026-12-02 — Lex propone il cambio di stato di preventivo e conferimento
+
+- Lex verifica permessi, tipo di registrazione, riferimento, eventuale cliente e stato richiesto. La scheda nativa presenta lo stato corrente e quello proposto e ricontrolla la revisione prima della conferma. L’API applica anche la visibilità di cliente e fascicolo prima della scrittura.
+- Playwright con dati SQL sintetici ha verificato il passaggio da Bozza a Verificato e da Attivo a Definito, il registro invariato prima della conferma e la risposta 409 quando si ripresenta la revisione precedente. Passati due test Python mirati, typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-02 — Lex apre il conferimento precompilato dal preventivo
+
+- Lex verifica il preventivo esatto, l’eventuale cliente, l’associazione con il fascicolo e gli stati selezionabili nel registro nativo. Apre una scheda con preventivo d’origine, cliente, oggetto e compenso già popolati. Se esiste già un conferimento, Lex mostra il collegamento alla registrazione. Il salvataggio nativo rifiuta l’abbinamento a un cliente diverso.
+- Playwright con dati SQL sintetici ha verificato la precompilazione, l’archivio invariato prima del salvataggio, il rifiuto del cliente errato sia nella chat sia nell’API, la creazione nel modulo, il collegamento e lo stato Convertito. Una nuova richiesta in chat ha aperto il conferimento già registrato. Passati due test Python mirati. Collaudo locale.
+
+### 2026-12-02 — Lex prepara parcella, fattura o proforma da preventivo
+
+- Lex verifica il preventivo esatto e apre il modulo nativo del documento richiesto. Il modulo riprende anagrafica, fascicolo e singole voci dal preventivo, conservando il collegamento al documento di origine. Il salvataggio verifica la coerenza di origine, cliente e fascicolo.
+- Playwright con dati SQL sintetici ha verificato la trasformazione da preventivo a proforma in bozza con due voci, il fascicolo registrato, il codice fiscale ricavato dall’anagrafica, un ID assente e il rifiuto del salvataggio con associazione alterata. Passati 20 test del bridge fatturazione e due test Lex mirati. Collaudo locale.
+
+### 2026-12-02 — Lex guida la registrazione dell’accettazione in studio
+
+- Lex verifica preventivo, cliente, visibilità e revisione. Apre la scheda esatta per confermare che il cliente ha già accettato. Il comando usa il flusso nativo e rigetta una revisione superata. Una pratica con dati anagrafici completi può proseguire al conferimento da firmare.
+- Playwright con dati SQL sintetici ha verificato il rifiuto del cliente errato, l’annullamento senza modifiche, lo stato Accettato dopo conferma, il conferimento collegato non firmato e la risposta 409 al tentativo ripetuto. Passati typecheck, controllo del bundle pubblicato e due test Python mirati. Collaudo locale.
+
+### 2026-12-02 — Lex guida la registrazione della firma in studio sul conferimento
+
+- Lex verifica il conferimento e il cliente e apre la scheda nativa per registrare una firma già apposta. Il comando usa lo stesso flusso della vista storica, ricontrolla la revisione e applica i permessi di fatturazione e fascicoli. Se l’apertura del fascicolo non riesce dopo la registrazione, il messaggio distingue la firma registrata dall’apertura da completare.
+- Playwright con dati SQL sintetici ha verificato il rifiuto del cliente errato, l’annullamento senza modifiche, la firma registrata con modalità Studio, il fascicolo creato e collegato, e la risposta 409 al tentativo ripetuto. Passati typecheck, controllo bundle e due test Python mirati. Collaudo locale.
+
+### 2026-12-02 — Lex legge la cronologia commerciale di preventivo e conferimento
+
+- Lex mostra gli eventi datati presenti nei registri con i collegamenti autorizzati a preventivo, conferimento e fascicolo. Esclude le registrazioni collegate a un altro cliente o a un fascicolo non visibile. Lo stato Accettato o Convertito senza un evento datato è segnalato come tale.
+- Playwright con dati SQL sintetici ha verificato la cronologia ordinata da entrambe le schede, con creazione preventivo, accettazione, creazione incarico, firma e apertura fascicolo. Verificati anche i tre collegamenti nativi, il rifiuto del cliente errato e lo stato impostato manualmente senza data di accettazione. Passati due test Python mirati. Collaudo locale.
+
+### 2026-12-02 — Lex consulta e crea revisioni dei preventivi
+
+- Lex segue le relazioni registrate tra versioni visibili del medesimo cliente e mostra numero, stato, totale e collegamento nativo. La nuova revisione passa dalla conferma sulla scheda e usa il metodo nativo che conserva la precedente e crea una nuova bozza. Revisione attesa e presenza di un successore sono controllate in API.
+- Playwright con dati SQL sintetici ha verificato l’annullamento senza modifiche, la nuova bozza con voci e totale identici, l’origine nello stato Revisionato, il rifiuto della richiesta senza revisione o ripetuta, la ricostruzione delle due versioni e il rifiuto del cliente errato. Passati typecheck, controllo bundle e due test Python mirati. Collaudo locale.
+
+### 2026-12-02 — Lex legge il piano di pagamento e aggiunge una rata al preventivo
+
+- Lex mostra importo, scadenza, stato e data di pagamento quando registrata. Per aggiungere una rata, Lex presenta i dati sul preventivo esatto e apre la conferma nativa. Il salvataggio valida i dati, ricontrolla la revisione e aggiunge la nuova riga conservando quelle esistenti.
+- Playwright con dati SQL sintetici ha verificato il piano vuoto, il rifiuto della data invalida, l’annullamento senza modifiche, il salvataggio di 50,25 euro con scadenza 15 gennaio 2027, la conservazione della prima rata e il rifiuto con revisione superata. Passati typecheck, controllo bundle e due test Python mirati. Collaudo locale.
+
+### 2026-12-02 — Lex consulta le voci e usa il motore nativo del Tariffario
+
+- Lex consulta profili e regole per codice con i permessi di lettura. Il calcolo usa materia, grado e valore nel motore canonico del Tariffario. La chat mostra minimo, base e massimo, dettaglio delle fasi e avvisi del motore. Il collegamento riapre il Tariffario con gli stessi parametri.
+- Playwright ha verificato la voce di catalogo, il rifiuto di un grado incompatibile, la corrispondenza dei tre totali con l’API del motore e la riapertura con il valore di 5.201,50 euro. Passati i sette test della console tariffaria, typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-02 — Lex apre preventivo guidato e parcella dal Tariffario
+
+- Lex riusa i collegamenti prodotti dal calcolo nativo. Verifica il cliente nell’anagrafica e identifica il fascicolo tramite RG e ufficio giudiziario oppure ID. Con i permessi di scrittura espone il preventivo guidato con i parametri del calcolo e il modulo parcella con le voci calcolate. Il preventivo guidato React trasmette i parametri di apertura alla propria API.
+- Playwright con dati SQL sintetici ha verificato due fascicoli con lo stesso RG e anno in uffici diversi, il rifiuto dell’ufficio errato, l’apertura con il fascicolo di Milano, il cliente selezionato e la corrispondenza delle voci con il risultato nativo. Verificato il registro fatturazione invariato dopo l’apertura. Passati typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-02 — Lex legge la singola ricevuta PEC di deposito
+
+- Lex individua una fase del deposito per ID o numero di busta nel fascicolo verificato, con i permessi di fascicoli e messaggi. Apre corpo e nomi degli allegati dall’originale PEC con correlazione registrata e impronta SHA-256 corrispondente; offre il download EML. Segnala separatamente il testo storico e la simulazione.
+- Playwright con dati SQL sintetici ha verificato il rifiuto dell’ufficio errato con lo stesso RG e anno, la busta esatta, corpo e allegato dell’EML, uguaglianza dell’impronta dell’originale, testo storico e simulazione. Passati 14 test di correlazione e archivi delle ricevute e tre test mirati. Collaudo locale.
+
+### 2026-12-02 — Lex apre l’allegato esatto di una ricevuta PEC di deposito
+
+- Lex risolve fascicolo, busta, fase e nome dell’allegato nell’EML verificato. Mostra in chat il testo di XML e altri allegati testuali e offre il download di quello originale. La rotta ricontrolla permessi e impronta SHA-256 dell’EML prima di estrarre l’allegato.
+- Playwright con dati SQL sintetici ha verificato la lettura di EsitoAtto.xml, il download byte per byte, il rifiuto di ufficio, nome o impronta errati e l’assenza di originali per la simulazione. La lettura della ricevuta intera resta verificata. Passati 14 test Python sugli archivi e sulle correlazioni. Collaudo locale.
+
+### 2026-12-02 — Lex prepara la registrazione manuale di un esito di deposito
+
+- Lex verifica il fascicolo tramite identificativi o RG e ufficio giudiziario, normalizza tipo di atto e stato e apre il modulo con la nota precompilata. Il salvataggio passa dalla rotta del registro e ricontrolla il permesso di scrittura.
+- Playwright con dati SQL sintetici ha verificato due fascicoli con lo stesso RG e anno, il rifiuto di un ufficio estraneo, la precompilazione, l’assenza di modifiche all’apertura e la registrazione dello stato Consegnato solo nel fascicolo selezionato. Rifiutato lo stato invalido e verificata l’assenza di ricevute PEC attribuite al dato manuale. Passati typecheck, controllo bundle e tre test Python mirati. Collaudo locale.
+
+### 2026-12-02 — Lex rettifica lo stato di un esito manuale di deposito
+
+- Lex verifica fascicolo, ID esatto del deposito e revisione. Apre il modulo con stato registrato, stato proposto ed eventuale nota. La rettifica usa la rotta nativa, preserva i campi esistenti e blocca gli esiti con fonti ufficiali collegate.
+- Playwright con dati SQL sintetici ha verificato il rifiuto dell’ufficio errato con lo stesso RG e anno, lo stato invariato all’apertura, il salvataggio sulla stessa riga, la conservazione del testo storico di consegna e la risposta 409 con revisione superata. Passati typecheck, controllo bundle e tre test Python mirati. Collaudo locale.
+
+### 2026-12-02 — Lex consulta il quadro del deposito tributario PTT
+
+- Lex verifica il fascicolo tributario e usa il quadro nativo per mostrare depositi e identificativi registrati, documenti classificati, nota di iscrizione e termini calcolati. Apre la scheda pertinente o il documento locale. L’API del quadro richiede il permesso di lettura o la chiave API autorizzata.
+- Playwright con dati sintetici ha verificato due corti con stesso RG e anno, l’esclusione del deposito dell’altro ufficio, la ricevuta testuale registrata, la classificazione del documento, il collegamento alla nota e l’apertura diretta della scheda Depositi. Passati dieci test PTT, typecheck e controllo bundle. Collaudo locale con monitor di connessione simulato.
+
+### 2026-12-02 — Lex consulta i registri PAT e PDP dei fascicoli
+
+- Lex verifica fascicolo e tipo di procedimento, recupera depositi, stati, documenti e identificativi dalle stesse sorgenti del software e apre le schede native. Il quadro penale comprende registri e udienze. Una consultazione Lex di un fascicolo senza quadro PDP non lo inizializza.
+- Playwright con dati sintetici ha verificato il PAT per due uffici con stesso RG e anno, il deposito esatto con identificativo Formweb, la bozza e il registro PDP, le schede native e l’assenza di creazione nel fascicolo PDP vuoto. Passate le suite API PAT e PDP, il typecheck e il controllo bundle. Collaudo locale con monitor di connessione simulato.
+
+### 2026-12-02 — Lex prepara il pacchetto ZIP di deposito PAT e PTT
+
+- Lex verifica fascicolo, RG e ufficio giudiziario, legge la selezione nativa dei documenti e mostra i controlli disponibili. Il download usa la rotta nativa autorizzata, ricontrolla la revisione della selezione e confronta le impronte disponibili dei file.
+- Playwright con dati sintetici ha verificato il rifiuto del fascicolo senza documenti selezionati, la risposta 409 quando cambia la selezione e il download di entrambi gli ZIP. I documenti e gli indici coincidono byte per byte con quelli ottenuti dalle API native. Passate le suite API PAT e PTT. Collaudo locale.
+
+### 2026-12-02 — Lex propone la classificazione dei documenti PAT e PTT
+
+- Lex verifica fascicolo, nome o ID del documento e ruolo ammesso dal modulo. Apre la scheda Documenti con la proposta da confermare. Il salvataggio nativo ricontrolla la revisione e confronta la classificazione corrente sotto il blocco dell’archivio.
+- Playwright con dati sintetici ha verificato il rifiuto del documento assente nell’altro fascicolo, il file esatto in entrambi i moduli, il ruolo invariato all’apertura, il salvataggio dopo la conferma e la risposta 409 con revisione precedente. Passati 26 test PAT e PTT, typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-02 — Lex porta nello scadenzario un termine PTT calcolato
+
+- Lex verifica il fascicolo tributario e identifica il termine per titolo o ID. Mostra la scadenza del quadro nativo e apre la conferma sulla singola voce. Il salvataggio ricalcola il termine, verifica la revisione e usa il registro ordinario mantenendo la registrazione esistente in caso di ripetizione.
+- Playwright con dati sintetici ha verificato l’assenza del termine nell’altro fascicolo, una proposta superata respinta dopo il cambio della data di notifica, il salvataggio della data aggiornata sul fascicolo corretto e due ripetizioni concorrenti ricondotte alla stessa scadenza. Passati dieci test PTT, typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-02 — Lex legge le parti PAT e scarica il foglio Excel Formweb
+
+- Lex mostra le parti del fascicolo per ruolo con i dati registrati e apre la scheda Parti. Il foglio Excel usa la stessa selezione dell’interfaccia Formweb e il download ricontrolla la revisione del ruolo richiesto.
+- Playwright con dati sintetici ha verificato il ruolo senza parti, l’apertura della scheda, l’identità delle celle e dei valori con il foglio nativo e la risposta 409 quando cambia la parte selezionata. Typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex propone il ruolo di una parte nel Formweb
+
+- Lex verifica il fascicolo PAT e identifica una parte per nome esatto, codice fiscale o ID. La scheda Parti mostra la proposta e applica il ruolo tramite la conferma nativa con controllo della revisione.
+- Playwright con dati sintetici ha verificato il rifiuto della parte assente, il ruolo invariato all’apertura, il salvataggio dopo la conferma e la risposta 409 con revisione precedente. Typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex legge procedimento, atto impugnato e contributo PAT
+
+- Il quadro Lex legge la scheda nativa Formweb e mostra gli estremi del ricorso, l’atto impugnato, il contributo unificato proposto e i dati F24 registrati. I dati estratti da confermare e l’importo proposto sono indicati come tali nella risposta.
+- Playwright con dati sintetici ha verificato l’oggetto del ricorso, gli estremi dell’atto, l’importo di 300 euro restituito dal calcolatore nativo e il protocollo della quietanza F24. Collaudo locale.
+
+### 2026-12-02 — Lex porta alla conferma dei dati rilevati per il PAT
+
+- Lex mostra NRG, sede e fonti proposte per il fascicolo. La conferma usa il salvataggio nativo e rilegge i dati per verificare la revisione. Una sede suggerita discordante dall’ufficio registrato esclude la proposta.
+- Playwright con dati sintetici ha verificato la fonte in chat, la discordanza di sede, il salvataggio solo dopo conferma e il collegamento scaduto dopo il salvataggio. Le suite PAT verificano anche la risposta 409 e il salvataggio dei valori rilevati lato server. Typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex propone la registrazione e l’aggiornamento dei depositi PAT
+
+- Lex apre il modulo nativo con il tipo di deposito previsto o con lo stato proposto sulla riga individuata per ID nel fascicolo. La revisione del registro o della singola riga è verificata sotto il blocco dell’archivio.
+- Playwright con dati sintetici ha verificato la registrazione dopo conferma, il rifiuto della ripetizione con revisione superata, l’aggiornamento della sola riga richiesta con conservazione delle note e il rifiuto di un ID assente. Typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex verifica il riepilogo Formweb già archiviato
+
+- Lex apre il riepilogo esatto del fascicolo per nome archiviato o ID, applica il controllo nativo di firma e impronte e confronta la sede del riepilogo con quella registrata. Mostra le singole impronte con l’esito e il collegamento al documento originale.
+- Playwright con dati sintetici ha verificato il riepilogo di Bari, la sede discordante di Roma in un riepilogo con le stesse impronte, il rifiuto del documento cercato nell’altro fascicolo e l’assenza di modifiche al registro e ai documenti. Passate le suite PAT. Collaudo locale.
+
+### 2026-12-02 — Lex legge la scheda di compilazione Formweb
+
+- Per gli otto tipi di deposito Lex legge la stessa scheda del software, riporta valori, stato, indicazioni e collegamenti alle sezioni di correzione. Il collegamento alla compilazione conserva il tipo scelto.
+- Playwright con dati sintetici ha confrontato tutte le pagine e tutti i valori con le schede API native per gli otto tipi, verificato il rifiuto del tipo sconosciuto e aperto Ricorso nel browser quando il fascicolo suggeriva Atto successivo. Typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex propone la registrazione e l’aggiornamento dei depositi PTT
+
+- Lex apre il modulo Depositi con la tipologia richiesta o con lo stato NIR proposto per la singola riga individuata per ID o ricevuta. La conferma usa il salvataggio nativo e ricontrolla la revisione sotto il blocco del registro.
+- Playwright con dati sintetici ha verificato la registrazione dopo conferma, il rifiuto della ripetizione con revisione superata e la conservazione di ricevuta, RG e note nell’aggiornamento della sola riga richiesta. Typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex legge la scheda NIR per ogni tipologia PTT
+
+- Lex mostra valori, stato e istruzioni di ogni riga della scheda nativa, con il collegamento al tipo PTT richiesto nel fascicolo.
+- Playwright con dati sintetici ha confrontato tutte le pagine e tutti i valori delle cinque tipologie con l’API nativa. Ha inoltre verificato il rifiuto della tipologia inesistente e l’apertura del ricorso quando il fascicolo suggeriva altri atti. Passati i test PTT, typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-02 — Lex esegue il controllo tecnico dei file PTT
+
+- Il controllo usa il servizio nativo per il pacchetto o per un singolo documento selezionato. Lex riporta le anomalie bloccanti e gli avvisi, compreso il controllo PDF/A, con collegamento al documento.
+- Playwright con dati sintetici ha confrontato gli esiti con l’API nativa, verificato il documento esatto e respinto sia il documento dell’altro ufficio sia il documento escluso dal deposito. Collaudo locale.
+
+### 2026-12-02 — Lex legge il dettaglio di ricevute, esiti e controlli PDP
+
+- Lex individua il deposito nel fascicolo tramite ID o identificativo di invio. Mostra il confronto della ricevuta registrato in IUSENTRA, i controlli memorizzati e i collegamenti ai documenti effettivamente archiviati. Il collegamento alla scheda nativa espande il deposito richiesto.
+- Playwright con dati sintetici ha verificato il confronto registrato, i collegamenti esatti di ricevuta ed esito, l’apertura della singola riga e il rifiuto della richiesta nell’altro fascicolo senza inizializzare il suo quadro. Typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex propone lo stato di un deposito PDP già inviato
+
+- Lex identifica la riga per ID o identificativo di invio, propone uno stato ammesso e apre la conferma nel dettaglio nativo. Il salvataggio confronta la revisione e le colonne attese della riga, conservando i documenti collegati e la verifica della ricevuta.
+- Playwright con dati sintetici ha verificato il rifiuto della bozza, l’assenza di aggiornamento prima della conferma, il nuovo stato nel fascicolo, la conservazione della ricevuta e il rifiuto di una revisione superata. Typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex apre la preparazione di un nuovo deposito PDP
+
+- Lex cerca il tipo di atto nel catalogo ammesso per ufficio e soggetti e il documento principale nel fascicolo. Il modulo nativo precompila l’atto e il file e consente di completare i dati. Il salvataggio ricontrolla atto, ufficio e documento della proposta, comprese le impronte disponibili.
+- Playwright con dati sintetici ha verificato il rifiuto del documento assente, l’assenza di una bozza prima della conferma, il rifiuto di una revisione superata e la preparazione con atto, ufficio e documento richiesti. Typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex consulta l’accesso agli atti PDP
+
+- Lex legge il quadro nativo del procedimento per richieste, documenti, attività, cronologia e avvisi PEC. La ricerca di una richiesta per riferimento mostra i soli documenti collegati a quella richiesta; i collegamenti aprono i file del fascicolo effettivamente disponibili.
+- Playwright con dati sintetici ha verificato la richiesta esatta, l’esclusione del documento senza relazione dal dettaglio, la lettura delle attività, l’apertura della scheda e la consultazione senza creazione del procedimento. Collaudo locale.
+
+### 2026-12-02 — Lex porta alla generazione della richiesta PDF di accesso agli atti PDP
+
+- Lex mostra ufficio, registro, assistito e difensore e apre la conferma nel fascicolo. La generazione nativa ricontrolla la revisione e archivia il PDF collegato alla richiesta. L’API React restituisce il messaggio della rotta nativa e il documento si apre dalla scheda.
+- Playwright con dati sintetici ha verificato l’assenza di una scrittura prima della conferma, il PDF originale leggibile e il rifiuto della ripetizione con revisione superata. Typecheck e controllo bundle passati. La conversione PDF/A locale non era disponibile. Collaudo locale.
+
+### 2026-12-02 — Lex completa un’attività dell’accesso agli atti PDP
+
+- Lex individua un’attività aperta per ID o titolo esatto e apre la conferma sulla riga del fascicolo. Il salvataggio nativo verifica la revisione e le colonne attese e mantiene l’evento di cronologia.
+- Playwright con dati sintetici ha verificato il rifiuto di due attività omonime, la chiusura della sola attività indicata dopo la conferma e il rifiuto della ripetizione con un solo evento nativo registrato. Typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex apre la creazione di un’attività per l’accesso agli atti PDP
+
+- Lex precompila titolo e priorità nel modulo del fascicolo. Il titolo passa nel frammento del collegamento. La registrazione nativa verifica sotto blocco la revisione del procedimento e dell’elenco delle attività.
+- Playwright con dati sintetici ha verificato il titolo con caratteri speciali, la priorità selezionata, l’assenza di scritture prima di «Aggiungi» e il rifiuto della ripetizione. Passati i test API e del workflow PDP, typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-02 — Lex collega documenti all’accesso agli atti PDP
+
+- Lex individua un documento locale del fascicolo per nome esatto o ID e propone un ruolo previsto nella scheda. Il salvataggio nativo controlla la revisione del documento, del procedimento e dei collegamenti.
+- Playwright con dati sintetici ha verificato il rifiuto del documento assente, la registrazione solo dopo conferma, il documento originale con il ruolo scelto e il rifiuto della ripetizione. Passati i test API e del workflow PDP, typecheck e controllo bundle. Collaudo locale.
+
+### 2026-12-02 — Lex registra una richiesta già presentata per l’accesso agli atti PDP
+
+- Lex precompila tipo, stato e riferimento dalla richiesta dell’utente. Il modulo lascia completare date, diritti e note. La registrazione nativa verifica stato, tipo, revisione del registro e unicità del riferimento nel procedimento.
+- Playwright con dati sintetici ha verificato il riferimento mantenuto nel frammento, la precompilazione, l’assenza di modifiche prima della conferma, il salvataggio dei diritti e il rifiuto della ripetizione. Typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex apre l’importazione dei file scaricati dal PDP
+
+- Lex mostra fascicolo, ufficio e registro, poi apre il modulo per la selezione dei file. Il salvataggio verificato usa i file caricati e la revisione del fascicolo. L’importazione conserva i byte originali e distingue i documenti omonimi con impronte diverse.
+- Playwright con dati sintetici ha verificato il rifiuto della conferma senza file, la corrispondenza byte per byte dei due PDF omonimi archiviati e il rifiuto di una seconda conferma con revisione superata. Aggiunto un test di regressione per l’importazione nativa e il reinvio del medesimo archivio. Typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex registra le ricevute PDP sul deposito individuato
+
+- Lex apre il modulo sul deposito esatto. La registrazione guidata ricontrolla la revisione, il tipo di ricevuta, l’identificativo, la sede e il registro quando presente. Un esito richiede l’identificativo di invio già registrato.
+- Playwright con dati sintetici ha verificato il rifiuto della ricevuta di Roma per il deposito di Palmi con lo stesso RG e identificativo, il salvataggio del PDF corretto, il rifiuto della ripetizione e la registrazione separata dell’esito associato allo stesso invio. Test PDP, typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex apre l’importazione degli export PDP del fascicolo
+
+- Lex porta all’anteprima di procedimenti, depositi e udienze. L’import associa il registro e verifica l’ufficio riportato. La conferma guidata è legata al contenuto del file e allo stato del procedimento. Per uno storico udienze senza ufficio leggibile serve la conferma della provenienza.
+- Playwright con dati sintetici ha verificato l’anteprima senza scritture, l’esclusione della riga con stesso RG in un altro ufficio, il rifiuto di un file alterato dopo l’anteprima, l’import della sola riga pertinente e la registrazione in agenda dell’udienza dopo conferma della provenienza. Test PDP, typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex apre l’inserimento del registro PDP
+
+- Lex precompila ufficio da catalogo, tipo e numero di registro, anno e denominazione quando già presente. La conferma richiede la denominazione e ricontrolla la revisione del procedimento. Il registro corrente cambia solo se selezionato nel modulo.
+- Playwright con dati sintetici ha verificato il rifiuto della denominazione incompatibile con il tipo di ufficio, la scrittura dopo conferma, il mantenimento del registro corrente e il rifiuto della ripetizione. Test PDP, typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex riutilizza le anagrafiche per i soggetti rappresentati nel PDP
+
+- Lex mostra i soggetti già rappresentati e propone una persona prelevata dall’anagrafica cliente o dai soggetti collegati al fascicolo. La conferma rilegge l’anagrafica, lega il ruolo scelto e verifica i duplicati nel procedimento.
+- Playwright con dati sintetici ha verificato il riuso dell’anagrafica cliente e di una persona giuridica collegata al fascicolo, il codice fiscale e il ruolo, il rifiuto della modifica del ruolo sulla proposta, il rifiuto della ripetizione e la successiva lettura in chat. Test PDP, navigazione Lex, typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex registra autorizzazione e avocazione del procedimento PDP
+
+- Lex mostra lo stato registrato e apre la conferma di autorizzazione o avocazione. Il salvataggio verifica la revisione del procedimento e registra la fonte manuale dell’autorizzazione.
+- Playwright con dati sintetici ha verificato l’assenza di aggiornamenti prima della conferma, il salvataggio della fonte, il rifiuto della proposta superata e la conservazione dell’autorizzazione quando cambia l’avocazione. Typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex consulta il catalogo degli atti PDP per il fascicolo
+
+- Lex usa gli stessi filtri nativi su ufficio, soggetti, avocazione, menu e testo. Per un atto mostra la scheda, i dati richiesti e gli atti contestuali e apre il catalogo con il filtro scelto.
+- Playwright con dati sintetici ha confrontato i risultati con l’API del catalogo, verificato la scheda dell’atto per codice e il rifiuto del codice inesistente, e controllato gli stessi filtri e la stessa lista nella schermata nativa. Typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex legge la scheda di compilazione del deposito PDP
+
+- Lex apre il deposito preciso e riporta il percorso nel portale, l’ufficio, il registro, l’atto, i soggetti e i file preparati. Per i file disponibili in archivio verifica l’impronta registrata prima di proporre il collegamento.
+- Playwright con dati sintetici ha verificato la scheda in chat e nella schermata nativa dopo l’aggiunta di un nuovo registro corrente presso lo stesso ufficio. Entrambe mostrano il numero di ruolo salvato con il deposito e Lex apre il documento preparato. Collaudo locale.
+
+### 2026-12-02 — Lex consulta la panoramica PDP dello studio
+
+- Lex legge il riepilogo nativo dei fascicoli penali visibili e mostra stato, registro, ultima attività, prossima udienza e azione. I filtri da fare, in attesa di esito e non autorizzati sono conservati nel collegamento alla pagina PDP.
+- Playwright con dati sintetici ha confrontato il filtro e la prossima azione con l’API nativa, verificato ricerca e filtro all’apertura e controllato che la consultazione non inizializzi i procedimenti ancora privi di quadro. Typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex consulta le panoramiche PAT e PTT
+
+- Lex usa le stesse panoramiche native di Formweb e SIGIT per mostrare i fascicoli visibili, l'ufficio e il registro, i dati mancanti, lo stato dell'ultimo deposito e il termine PTT registrato. Consente la ricerca e il filtro dei fascicoli da completare.
+- Playwright con dati sintetici ha confrontato i risultati, gli uffici e i collegamenti con le API native, incluso il filtro di due fascicoli PAT con lo stesso NRG presso sedi diverse. Suite PAT e PTT passata. Collaudo locale.
+
+### 2026-12-02 — Lex consulta il Centro Servizi Telematici
+
+- Lex legge la cabina nativa per PST, PDP, PAT e PTT. Consente la consultazione delle pratiche visibili, degli esiti in attesa, degli import incompleti, delle anomalie e dei controlli prima del deposito. Il predeposito della cabina mostra il motivo del controllo e il fascicolo associato.
+- Playwright ha confrontato stato PAT, dettagli della pratica, collegamento e controllo per documenti mancanti tra API nativa e widget Lex con dati sintetici. Suite Centro, catalogo pratiche e workflow passata. Collaudo locale.
+
+### 2026-12-02 — Lex cerca ed esporta pratiche e presidi telematici
+
+- Lex consulta lo stesso catalogo SQL del Centro e mantiene canale, ricerca, ambito e pagina nel collegamento al gestionale. L'esportazione usa lo stesso CSV nativo per tutti i risultati filtrati o per la pagina richiesta. Lettura ed esportazione applicano la visibilità delle cartelle cliente.
+- Playwright con 26 pratiche PAT sintetiche ha verificato la pagina 2 in chat e nella finestra del gestionale, il CSV di quella sola pagina e l'esportazione completa dei presidi filtrati per Avviso. Suite catalogo e dashboard, typecheck e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex consulta il repertorio degli uffici giudiziari
+
+- Lex ricerca gli uffici per denominazione, distretto, codice, PEC e tipo usando il repertorio di Tribunali / PEC. Mostra l'uso e la fonte della PEC, lo stato del certificato di cifratura e l'aggiornamento dell'elenco. Il collegamento riapre il repertorio con ricerca e tipo.
+- Playwright ha confrontato sede, PEC, uso e certificato con l'API nativa e ha verificato l'apertura dei filtri. Un report sintetico ha verificato la lettura delle variazioni già registrate e la distinzione tra confronto su cache e fonte in tempo reale. Suite repertorio e controllo bundle passati. Collaudo locale.
+
+### 2026-12-02 — Lex avvia le operazioni native del repertorio giudiziario
+
+- Lex avvia aggiornamento, verifica delle variazioni e sincronizzazione multi-sorgente tramite le funzioni del gestionale, con le stesse autorizzazioni e registrazione di audit. La conferma è temporanea, abbinata a studio e utente e consumata prima di avviare l'operazione.
+- Playwright con sorgenti simulate ha verificato l'avvio di ciascuna operazione solo dopo conferma, il rifiuto del riuso e la lettura del report di sincronizzazione. Sono passati i 10 test del repertorio e dei comuni. Collaudo locale, nessuna sincronizzazione live eseguita.
+
+### 2026-12-02 — Lex consulta la checklist e avvia il check predeposito
+
+- Lex mostra le checklist del Centro, i controlli e i documenti richiesti nel presidio del fascicolo. Un comando esplicito, con permesso di scrittura, avvia la validazione nativa e riporta stato, blocchi, avvisi e risultati. La proposta di profilo da confermare resta visibile prima dei controlli specifici.
+- Playwright con dati sintetici ha confrontato la guida PCT, la checklist, i documenti e lo stato del predeposito con le API native, compreso il caso di profilo da confermare. Suite API regia, validatori e checklist dei portali passata. Collaudo locale.
+
+### 2026-12-02 — Lex consulta e applica il profilo procedurale
+
+- Lex mostra il profilo applicato o le proposte native della Regia Operativa. La scelta esplicita per codice, con conferma monouso, usa la funzione del gestionale e rigenera checklist e documenti richiesti. La conferma confronta la revisione del profilo e del fascicolo prima di applicare la scelta.
+- Playwright ha verificato proposta, conferma, salvataggio, rigenerazione, rifiuto del riuso e rifiuto dopo una modifica intermedia dalla API. Test mirati della Regia e verifica delle operazioni del repertorio uffici passati. Collaudo locale.
+
+### 2026-12-02 — Lex collega e valida i documenti richiesti della Regia
+
+- Lex propone il collegamento di un documento archiviato a un requisito preciso del fascicolo. La conferma monouso passa alla funzione nativa con la revisione del requisito, del profilo e del documento. Lex può eseguire i validatori nativi e riportarne gli esiti.
+- Playwright ha verificato il rifiuto della proposta dopo un collegamento effettuato da API, l'associazione esatta dopo una nuova conferma, il rifiuto del riuso e il confronto della validazione con l'API nativa. Cinque test mirati della Regia passati. Collaudo locale.
+
+### 2026-12-02 — Lex consulta sessioni, ricevute e prove del deposito nella Regia
+
+- Lex mostra le sessioni del fascicolo e, dopo la scelta della sessione, la cronologia, le ricevute e il collegamento al pacchetto prove. Il download controlla il fascicolo, la sessione e l'impronta registrata. Le API della regia rifiutano anche l'importazione di una ricevuta con una sessione estranea.
+- Playwright con due sessioni sintetiche ha verificato la scelta esplicita, la separazione delle ricevute, l'originale identico e il rifiuto delle richieste relative a un altro fascicolo. Verificati anche i contenuti del pacchetto ZIP e l'impronta della ricevuta. Cinque test mirati passati. Collaudo locale.
+
+### 2026-12-02 — Lex prepara una sessione di deposito della Regia
+
+- Lex avvia la preparazione nativa dopo conferma monouso. La proposta è riferita al profilo, ai documenti, ai collegamenti e alla sessione più recente del fascicolo. Il gestionale salva l'esito del predeposito sulla sessione e riporta blocchi, avvisi e messaggi coerenti con lo stato effettivo.
+- Playwright ha confrontato la preparazione da chat e la chiamata diretta al gestionale, verificando il rifiuto dopo una nuova sessione intermedia e dopo il riuso della conferma. La sessione sintetica è rimasta in preparazione senza invio. Verificati in isolamento anche lo stato pronto e i controlli da completare. Dieci test mirati passati. Collaudo locale.
+
+### 2026-12-02 — Lex registra nella Regia una ricevuta già archiviata
+
+- Il comando identifica il documento e la sessione dello stesso fascicolo. La conferma è monouso e vincola sessione, tipo dichiarato, esito dichiarato e documento. Il gestionale confronta l'impronta con l'originale e riusa la ricevuta se i medesimi byte sono già registrati con lo stesso tipo ed esito.
+- Playwright ha verificato una ricevuta XML sintetica prelevata dall'archivio, l'originale scaricato identico, l'acquisizione della sessione e l'assenza di doppia registrazione. I test verificano anche che «non accettato» resti negativo e che una ricevuta intermedia tardiva non sostituisca il riferimento finale. Dieci test mirati passati. Collaudo locale.
+
+### 2026-12-02 — Lex apre il caricamento guidato di un originale della Regia
+
+- Lex apre il modulo per la sessione selezionata. Il modulo mostra fascicolo, ufficio, numero di ruolo e canale. L'operatore sceglie il file originale, il tipo e l'esito dichiarato. Il gestionale verifica permessi, revisione della sessione e duplicati e conserva i byte originali.
+- Playwright ha verificato apertura dalla chat, rifiuto dopo una registrazione concorrente, caricamento multipart, download identico e assenza di doppia registrazione. Dieci test mirati passati. Collaudo locale con risorse esterne disattivate.
+
+### 2026-12-02 — Lex consulta la guida alla firma e apre il controllo Local Signer
+
+- Lex mostra la guida nativa, la versione pubblicata e i collegamenti agli installer per Windows, macOS e Linux. Gli utenti con permesso di lettura utenti possono vedere data, versione ed esito delle diagnosi registrate. Il collegamento di verifica apre il passo Accesso in cui il browser controlla il servizio sul PC.
+- Playwright ha confrontato guida e installer con il payload nativo, verificato la lettura di una diagnosi senza PIN e log, e aperto il controllo al passo corretto con risposta locale simulata. Test diagnostica, typecheck e controllo bundle passati. Nessun dispositivo fisico collaudato.
+
+### 2026-12-02 — Lex verifica la firma del documento archiviato
+
+- Lex seleziona un documento del fascicolo per nome esatto o ID e usa le funzioni native per leggere firmatari e certificati o avviare la verifica eIDAS. Verifica che il file letto corrisponda all'impronta archiviata quando disponibile. Le due API native verificano il permesso di lettura e la visibilità della cartella cliente.
+- Playwright ha confrontato CAdES e PDF senza firma con l'API nativa, verificato il rifiuto dopo la sostituzione del file e collaudato la visualizzazione dell'esito eIDAS con Trusted List simulate. Passati i test mirati firma, CAdES ed eIDAS. Collaudo locale.
+
+### 2026-12-02 — Lex apre la firma del documento esatto
+
+- Lex seleziona il documento nel fascicolo, mostra impronta e stato della firma e apre la scheda nativa. La scelta «firma esterna» porta al pannello di caricamento. Il caricamento guidato verifica di nuovo l'impronta del documento di partenza e rifiuta una scheda divenuta obsoleta. Permessi e visibilità sono verificati prima di salvare.
+- Playwright ha verificato l'avviso su un documento già firmato, il pannello del documento selezionato, il caricamento effettivo di un CAdES sintetico e il rifiuto della vecchia impronta. Test mirati firma, CAdES e rotte di firma remota, typecheck e controllo bundle passati. Collaudo locale senza firma da dispositivo o prestatore reale.
+
+### 2026-12-02 — Lex apre l'attestazione di conformità sul PDF esatto
+
+- Lex apre il modulo nativo sul PDF individuato per nome esatto o ID nel fascicolo. Il modulo applica i permessi del fascicolo e verifica l'impronta del PDF durante l'apertura guidata, l'anteprima e l'applicazione. La scheda di firma riceve l'impronta della versione con attestazione.
+- Playwright ha verificato l'apertura del PDF scelto, l'anteprima senza scritture, l'applicazione e il passaggio alla firma, oltre al rifiuto della vecchia impronta. Nove test dell'attestazione, typecheck e controllo bundle passati. Collaudo locale con PDF sintetico.
+
+### 2026-12-02 — Lex converte il PDF del fascicolo in PDF/A-2B
+
+- Lex seleziona il PDF esatto e avvia la conversione nativa dopo conferma monouso. Il gestionale verifica l'originale prima di salvare la nuova versione e conserva i byte precedenti nello storico. I documenti firmati e gli originali acquisiti dal portale restano protetti.
+- Playwright con Ghostscript estratto localmente ha verificato una conversione effettiva, la presenza dei marcatori PDF/A-2B nell'output, lo storico byte-identico, il blocco del provvedimento del portale e il rifiuto della conferma riutilizzata. Test nativo di conversione passato. Collaudo locale con il controllo PDF/A del gestionale.
+
+### 2026-12-02 — Lex consulta e scarica le versioni del documento
+
+- Lex mostra la versione corrente e lo storico numerato. Il download controlla il fascicolo, il documento e l'impronta della versione scelta. Le voci storiche prive del file sono segnalate come indisponibili. Le nuove sostituzioni conservano il nome e l'impronta del contenuto nella scheda della versione precedente.
+- Playwright ha verificato il download di tre versioni con byte diversi, la selezione per numero, il rifiuto di riferimenti a un altro fascicolo e il rifiuto dopo alterazione dei byte. Verificata anche la decifratura di una versione cifrata sintetica. Dieci test nativi di PDF/A e attestazione passati. Collaudo locale.
+
+### 2026-12-02 — Lex legge e sintetizza la versione indicata del documento
+
+- Lex trascrive la pagina richiesta o produce una sintesi per estratti della versione storica scelta. Il lettore riceve i byte verificati della versione, conserva i riferimenti di pagina e mostra il collegamento al file letto. Un testo illeggibile o una pagina inesistente sono segnalati esplicitamente.
+- Playwright con due versioni PDF sintetiche ha verificato che la trascrizione e la sintesi storica riportino le clausole storiche, che la versione corrente riporti le clausole aggiornate e che i due download siano distinti. Quindici test di lettura Lex passati. Collaudo locale.
+
+### 2026-12-02 — Lex rinomina il documento esatto del fascicolo
+
+- Lex mostra il nome attuale e quello proposto e chiama la rinomina nativa dopo conferma monouso. La transazione verifica nome, percorso e impronta correnti e applica i permessi del fascicolo. La nuova denominazione mantiene l'estensione e i byte del file.
+- Playwright ha verificato la rinomina, il rifiuto dopo una modifica intermedia, il rifiuto del riuso e quello del cambio di estensione. Tutti i 17 casi mirati sono passati, compresi quelli SQLite e PostgreSQL in un contenitore isolato. Collaudo locale.
+
+### Lex — Ufficio di provenienza del catalogo PolisWeb
+
+- L'importazione documentale PolisWeb conserva il codice ufficio della pratica restituita dal portale. Lex dichiara il riscontro del catalogo solo se coincidono codice ufficio, RG, anno e identificativo del documento. Le righe storiche prive del codice restano consultabili e richiedono un aggiornamento dal portale per confermare la provenienza. Collaudo locale con identificativo e RG identici e codice ufficio discordante. Consultazione in tempo reale da verificare.
+- Passati 69 test di cartella cliente e sincronizzazione del registro e 5 test di importazione PolisWeb. Il test server-side di «Espandi tutto» della suite estesa riceve la shell React e l'asserzione fallisce.
+
+### Lex — Rinvio alla verifica aggiornata sul registro
+
+- Il PDF e la sintesi offrono al profilo abilitato il collegamento al comando nativo «Aggiorna dal registro» quando manca il riscontro del catalogo. Il comando esige un solo risultato coerente per RG, anno, ufficio e registro (se disponibile); un mero primo risultato di ricerca non viene più utilizzato. Collaudo con portale simulato che restituisce prima un fascicolo di altra sede, con codice discordante e con risultati ambigui. Passati 70 test mirati. Resta la prova con certificato e registro reali.
+- Chromium su dati sintetici ha verificato che il collegamento Lex apre il comando del fascicolo corretto e che la sola apertura non invia la richiesta di sincronizzazione. Confermati PDF originale byte per byte, sintesi con rimandi a due pagine e rifiuto del PDF dell’ufficio errato.
+
+### Lex — Modifica dei metadati dei documenti
+
+- Lex propone la modifica di note, etichette o data sul documento identificato nel fascicolo. La conferma è monouso, vincolata a utente, studio e revisione. Il salvataggio passa dal comando nativo dei metadati con audit e nullo impatto sul file.
+- Chromium su dati sintetici ha verificato l’aggiornamento di tutti e tre i campi, la conservazione dei campi non richiesti, il rifiuto della data impossibile, della proposta obsoleta dopo salvataggio nativo e della conferma riutilizzata. Verificati anche i byte originali e 25 test mirati sul repository e riallineamento dei documenti.
+
+### Lex — Consultazione delle informazioni di un documento
+
+- Lex restituisce la scheda del documento individuato tramite fascicolo o cliente e nome o ID. La scheda mostra le note e le etichette visibili, la data, la provenienza e gli eventuali riferimenti del portale, con collegamento all'originale. La lettura non richiede apertura del file e usa le regole di visibilità del lettore del fascicolo.
+- Chromium su dati sintetici ha verificato la lettura dopo la modifica nativa, tutte e sette le etichette, la data e la provenienza, il collegamento al documento esatto e l'esclusione di un fascicolo inesistente. Passati 90 test delle suite cartella cliente e sentenze Lex.
+
+### Lex — Consultazione, spostamento e ripristino nel cestino del fascicolo
+
+- Lex mostra il cestino per fascicolo con data, autore, nota e ID del documento, paginazione e collegamento al cestino nativo. Spostamento e ripristino passano dai comandi nativi dopo una conferma monouso vincolata al documento, allo studio e alla revisione.
+- Chromium su dati sintetici ha verificato il cestino vuoto e popolato, lo spostamento, il rifiuto della proposta dopo ripristino e nuovo spostamento da interfaccia nativa, il ripristino dal documento selezionato, i byte originali e il rifiuto del riuso. Passati 143 test delle suite fascicoli e cartella cliente. L’eliminazione definitiva resta da collaudare da Lex.
+
+### Lex — Eliminazione definitiva della singola voce del cestino
+
+- Lex passa al comando nativo la revisione esatta della voce già nel cestino, con conferma esplicita monouso. La stessa rotta verifica il permesso di scrittura e la visibilità del fascicolo. Ripristino e nuovo spostamento rendono obsoleta la conferma precedente.
+- Chromium su dati sintetici ha verificato che il file permane prima della conferma, che il file e la voce selezionati spariscono dopo la conferma e che un altro file nello stesso cestino rimane disponibile. Il test copre anche il rifiuto della cancellazione di una voce attiva e dei riusi. Passati 143 test delle suite fascicoli e cartella cliente. La verifica su disco riguarda il file corrente della voce.
+
+### Lex — Salvataggio di una copia PDF ruotata
+
+- Il comando identifica il documento nel fascicolo, propone 90, 180 o 270 gradi in senso orario e attende la conferma monouso. La rotta nativa verifica l'impronta dei byte letti prima di salvare una nuova copia. Verifica inoltre la presenza di firma anche quando il solo metadato non la segnala.
+- Chromium su dati sintetici ha verificato la rotazione effettiva di 90, 180 e 270 gradi, il testo della pagina, lo scaricamento di un documento distinto, l'originale byte per byte e il rifiuto di CAdES, PDF sostituito dopo la proposta e riuso della conferma. Passati 79 test delle suite strumenti documento e cartella cliente.
+
+### Lex — Archiviazione di un allegato della chat nel fascicolo
+
+- Il browser trattiene il file originale in memoria per gli allegati letti da Lex. Il comando risolve il fascicolo, richiede una scelta esplicita se ci sono più allegati e vincola la conferma all'impronta SHA-256. I byte arrivano al comando nativo di caricamento solo dopo conferma e verifica. Il flusso mantiene la classificazione automatica e la normale elaborazione IUSENTRA all’ingresso.
+- Chromium su dati sintetici con due file ha verificato il rifiuto dell'ambiguità, la mancata archiviazione con byte alterati dopo la proposta, lo scaricamento byte per byte del file di testo corretto dal fascicolo richiesto e il rifiuto del riuso. Passati quattro test Python mirati e lo smoke test del widget. Resta la prova con file non leggibili dal parser della chat e con il companion remoto reale.
+- Ripetuto il collaudo nel browser simulando una risposta del parser priva dell'indice di caricamento. L'originale è stato associato al solo file con nome e dimensione corrispondenti.
+
+### Lex — Archiviazione di allegati senza testo estraibile
+
+- Il selettore accetta i file anche quando il lettore non estrae testo o non risponde. I file idonei restano nella chat per l'archiviazione, fuori dalle fonti testuali. I caricamenti confermati da Lex conservano i byte originali anche per i PDF, mediante l'opzione di conservazione della rotta nativa. Il limite della chat è di quattro file contemporanei da 12 MB ciascuno.
+- Chromium ha verificato PDF valido senza testo, PNG e indisponibilità simulata del lettore, oltre al normale file testuale. Confermati i byte originali, l'esclusione dalle fonti testuali, il rifiuto del file alterato e del riuso della conferma. Passati quattro test Python mirati e lo smoke test del widget. Collaudo locale con dati sintetici.
+
+### Lex — Nuova versione di un documento da allegato della chat
+
+- Lex chiede la conferma di documento, fascicolo e allegato, lega la proposta all'impronta di entrambi i file e usa la sostituzione del repository con storico. Conserva l'ID del documento corrente e rifiuta modifiche intermedie, estensioni diverse e la sostituzione diretta di documenti firmati o acquisiti dal portale o dalla cancelleria.
+- Chromium su dati sintetici ha verificato il nuovo file e il precedente nello storico byte per byte, l'ID invariato, il rifiuto della conferma superata dopo una rinomina nativa, il rifiuto del riuso e della sostituzione di un CAdES o di un provvedimento del portale. Verificata anche la normale archiviazione di un PDF senza testo. Passati 143 test delle suite fascicoli e cartella cliente.
+
+### Lex — Ripristino della versione storica di un documento
+
+- Lex verifica l'impronta della versione storica e di quella corrente, propone la versione esatta e usa la sostituzione del repository dopo una conferma monouso. La versione corrente precedente rimane nello storico e l'ID del documento resta invariato. Si applicano i controlli di formato e provenienza della sostituzione.
+- Chromium su dati sintetici, anche con allegato già presente nella chat, ha verificato il ripristino della versione 2, la conservazione byte per byte della versione precedente e il rifiuto di numero inesistente, versione già corrente, conferma superata o riutilizzata e file storico alterato dopo la proposta. Passati 143 test delle suite fascicoli e cartella cliente.
+
+### Lex — Apertura del riconoscimento del testo sul documento esatto
+
+- Lex verifica la visibilità del fascicolo e la presenza del documento nell’elenco OCR nativo. Il collegamento apre il pannello nel fascicolo con il documento preselezionato. Se il riferimento non è disponibile il pannello lascia vuota la scelta. Avvio, revisione, esportazione e salvataggio restano nel pannello nativo.
+- Chromium ha verificato la preselezione in presenza di più documenti, la lettura di un PDF con testo e il riconoscimento ottico effettivo di una scansione PNG sintetica. In entrambi i casi verificati il download TXT e l’originale byte per byte. Verificato anche il riferimento inesistente. Passati 110 test Python, 27 test JavaScript, typecheck e controllo del bundle pubblicato.
+
+### Lex — Acquisizione da scanner, webcam e fotocamera
+
+- Lex apre il pannello nativo nel fascicolo selezionato. Il comando richiede visibilità del fascicolo e permesso di scrittura. La scelta del dispositivo, l’ordinamento e la rotazione delle pagine, l’anteprima e il salvataggio sono quelli di IUSENTRA.
+- Chromium ha verificato apertura senza attivazione automatica della webcam, uno scatto da webcam virtuale e il percorso di scelta dell’immagine della fotocamera. Dopo riordino e rotazione, il salvataggio è rimasto bloccato fino alla conferma. Il PDF scaricato conteneva due pagine nell’ordine atteso, con rotazioni 90 e 0. La richiesta inviata a un altro fascicolo non ha servito il file. Passati 18 test Python, 11 JavaScript, typecheck e controllo bundle. Non eseguita la prova su scanner Windows o fotocamera fisici.
+
+### Lex — Copertine e PDF di fascicolo e faldone cliente
+
+- Lex risolve fascicolo o cliente e restituisce il collegamento al PDF nativo. Sono disponibili copertina e rapporto del fascicolo e copertina e indice del faldone cliente. Il rapporto del singolo fascicolo verifica permesso e visibilità anche all’apertura diretta e non lascia il PDF sul disco temporaneo.
+- Chromium su dati sintetici ha verificato apertura o download e contenuto dei quattro PDF, e ha distinto due fascicoli con identico RG e uffici diversi dopo aver rifiutato il riferimento ambiguo. Passati 147 test Python di fascicoli, cartella cliente, copertine ed esportazioni.
+
+### Lex — Esportazione di clienti, fascicoli e scadenziario
+
+- Lex genera i collegamenti nativi CSV e PDF per clienti, fascicoli e scadenze. Applica i filtri espliciti, verifica i riferimenti puntuali e rifiuta i filtri non supportati senza ampliare l’estrazione. Per lo scadenziario PDF e CSV condividono i filtri per fascicolo, tipo, priorità e stato. Le rotte di esportazione verificano il permesso di lettura e la visibilità dei record collegati.
+- Chromium su dati sintetici ha verificato sei esportazioni, con download, intestazioni senza cache, filtri applicati e righe incluse ed escluse per ogni elenco. Rifiutato il tipo fascicolo sconosciuto. Passati sei test Python di copertine ed esportazioni.
+
+### Lex — Download dell’agenda e del calendario
+
+- Lex apre gli export nativi Agenda CSV/ICS, Scadenze ICS e Calendario completo ICS. I download autenticati applicano gli stessi filtri per intervallo inclusivo e fascicolo, verificano i permessi di lettura e filtrano le voci collegate a fascicoli o clienti non visibili. Il calendario completo richiede accesso sia all’agenda sia allo scadenziario.
+- Chromium su dati sintetici ha verificato quattro download, le esclusioni per altro ufficio e fuori periodo, l'orario UTC dell'udienza e il rifiuto di un intervallo inverso o di data impossibile. Passati i test mirati di agenda, calendario e compatibilità delle rotte React, con una prova saltata dalla suite.
+
+### Lex — Importazione da un allegato ICS della chat
+
+- Lex apre l’importazione di Agenda e, quando è disponibile un ICS identificato nella chat, consegna il file originale alla rotta nativa di anteprima. L’importazione resta soggetta alla selezione e alla conferma nel modulo nativo, che verifica il permesso di scrittura in agenda e il token CSRF. Senza allegato, Lex collega la scelta di file o sorgente nella pagina di importazione.
+- Chromium su dati sintetici ha verificato l’anteprima di due appuntamenti senza scrittura, la conferma di un solo evento, l’esclusione di quello deselezionato e la conservazione dell’ora UTC. Durante il collaudo è stato chiuso il banner di Local Signer che copriva il pulsante. Passati 35 test di agenda e sincronizzazione, cinque test React mirati e lo smoke test del widget. Nessuna sorgente di calendario remota è stata consultata.
+
+### Lex — Profili e stato dei calendari dello studio
+
+- Lex mostra sorgenti ICS, calendari collegati, stato e ultimo allineamento, conflitti aperti e sincronizzazioni recenti usando le stesse sorgenti delle Impostazioni. La consultazione richiede la configurazione amministrativa. Il risultato non include URL di sottoscrizione, indirizzi degli account, credenziali, errori grezzi o note dei conflitti. Per profili omonimi Lex chiede l’ID.
+- Chromium su dati sintetici ha verificato una sorgente ICS e un calendario dimostrativo omonimi, la selezione puntuale per ID, gli esiti e contatori della sorgente, una sincronizzazione fallita e un conflitto fra due orari. Verificata anche l’assenza del valore di prova inserito in URL, messaggi di errore e note. Passati 15 test Python del calendario. La lettura non ha contattato fornitori esterni.
+
+### Lex — Pausa e riattivazione delle configurazioni calendario
+
+- Lex propone lo stato esplicito del calendario selezionato, da sorgente ICS o da account collegato. L’operazione nativa viene eseguita dopo conferma monouso. Le modifiche di stato sono serializzate e la conferma verifica la revisione della configurazione. Il flusso richiede il permesso di configurazione amministrativa.
+- Chromium su dati sintetici ha verificato pausa e riattivazione sui due tipi di profilo omonimi, selezione per ID, assenza di modifiche prima della conferma, rifiuto della conferma dopo una modifica dall’API nativa e del riuso. Lo stato dell’altro calendario è rimasto distinto. Passati 15 test Python del calendario. La prova non ha chiamato fornitori esterni.
+
+### Lex — Sincronizzazione manuale di profilo, calendario e account
+
+- Lex propone e conferma l’allineamento di una sorgente ICS, di un singolo calendario collegato o di tutti i calendari attivi dell’account indicato. Mostra la direzione e l’ambito prima di confermare. Il comando usa i servizi nativi, confronta la revisione della configurazione e mostra i contatori dell’esito senza riportare credenziali, indirizzi di sottoscrizione o errori grezzi. Ogni calendario usa il proprio cursore di lettura.
+- Chromium su dati sintetici ha verificato la sorgente ICS simulata, un singolo calendario dimostrativo senza importare il secondo, poi l’account completo che ha importato il secondo senza duplicare il primo. Verificati anche assenza di modifiche prima della conferma e rifiuto della proposta obsoleta e del riuso. Passati 16 test Python del calendario, incluso il caso di regressione dei cursori separati. La prova non ha chiamato fornitori esterni.
+
+### Lex — Risoluzione dei conflitti del calendario
+
+- Lex mostra il confronto e permette di mantenere IUSENTRA, applicare la voce esterna, ignorare il conflitto o chiuderlo dopo verifica manuale. La conferma è monouso e vincolata al conflitto, alla voce attuale e, per la pubblicazione, alle destinazioni registrate. Le voci esterne cancellate o senza data non sono applicabili. La scelta IUSENTRA non pubblica su calendari in pausa o account scollegati.
+- Chromium su dati sintetici ha verificato le quattro scelte, l’aggiornamento della voce locale, la pubblicazione su provider dimostrativo, l’assenza di modifiche alle voci per ignora e verifica manuale, e il rifiuto della proposta obsoleta, del riuso e della cancellazione esterna senza data. Passati 17 test Python, inclusa la regressione del calendario in pausa. Nessun fornitore esterno è stato contattato.
+
+### Lex — collegamento delle sorgenti di calendario
+
+- In collaudo Chromium con studio sintetico, Lex ha aperto e portato il focus sul controllo nativo richiesto per Google Calendar, Outlook, Apple iCloud, WebCal e ambiente prova locale. La richiesta generica ha mostrato cinque collegamenti.
+- L’apertura dei controlli ha prodotto zero richieste di collegamento. Il pulsante dimostrativo ha eseguito il collegamento effettivo con esito positivo. Le autorizzazioni OAuth e i collegamenti a sorgenti esterne reali restano da verificare.
+
+### Lex — disconnessione account calendario
+
+- Chromium ha verificato che la proposta precede la modifica, che un cambio concorrente invalida la conferma e che una conferma usata viene respinta. L’account selezionato ha perso credenziali locali e sincronizzazione. Un secondo account e il profilo ICS sono rimasti attivi.
+- 17 test Python dei calendari superati. Verifica eseguita sullo studio sintetico.
+
+### Lex — rimozione profili calendario WebCal e ICS
+
+- Chromium ha verificato la ricerca per nome e ID, la rimozione dopo conferma del profilo storico selezionato e il mantenimento del calendario collegato omonimo. Una variazione del profilo dopo la proposta e il riutilizzo della conferma sono stati respinti.
+- Superati il nuovo collaudo, la ripetizione del flusso di disconnessione account e 17 test Python dei calendari. Ambiente locale con studio sintetico.
+
+### Lex — rigenerazione dei link calendario
+
+- Chromium ha verificato che la proposta lascia validi i link esistenti, una variazione da IUSENTRA invalida la conferma in sospeso e una conferma valida revoca tutti e tre i link precedenti (HTTP 403). I nuovi link per Agenda, Scadenze e Calendario completo hanno restituito file ICS validi.
+- La chat ha rimandato alle impostazioni senza riportare il token e ha respinto il riutilizzo della conferma. 17 test Python dei calendari superati. Ambiente locale con studio sintetico.
+
+### Lex — sottoscrizioni calendario e modulo WebCal
+
+- Chromium ha seguito da Lex i tre collegamenti interni per Agenda, Scadenze e Calendario completo. I pulsanti nativi hanno copiato negli appunti il percorso del feed esatto. La chat non ha mostrato il percorso riservato. Il collegamento alla pagina Aggiungi da URL di Google Calendar è raggiungibile da IUSENTRA.
+- Dal modulo WebCal aperto da Lex, Chromium ha completato la configurazione di una sorgente simulata e verificato la creazione del profilo e del calendario collegato in sola ricezione. La rete del fornitore e la sottoscrizione in un account Google reale restano da verificare.
+- TypeScript, build Vite e corrispondenza del bundle passati.
+
+### Lex — cronologia delle sincronizzazioni dei calendari
+
+- Chromium ha consultato la seconda pagina di uno storico di dieci operazioni per un account disconnesso. Verificati la ricerca per nome e ID account, il filtro per esito e la ricerca per ID sincronizzazione.
+- La cronologia ha escluso una voce aggiunta per un altro studio e il testo grezzo dell’errore. Superati 17 test Python del calendario.
+
+### Lex — cronologia dei conflitti calendario
+
+- Chromium ha verificato la lettura dopo la risoluzione e dopo l’archiviazione come ignorato, il filtro per stato, la consultazione per ID e la vista predefinita dei conflitti aperti. La scheda ha mostrato decisione e data di chiusura del conflitto; le note degli snapshot non sono comparse in chat.
+- Superati 17 test Python e il collaudo delle quattro scelte di risoluzione con provider dimostrativo.
+
+### Lex — dati dello studio
+
+- Chromium ha confrontato nome, titolare, CAP, email, partita IVA, PEC e IBAN con il payload nativo delle impostazioni dopo il salvataggio in uno studio sintetico. Le richieste specifiche di IBAN e sede hanno mostrato i dati richiesti senza riportare password.
+- Passate le suite mirate per impostazioni SdI, AI locale e PEC.
+
+### Lex — modifica dei dati dello studio
+
+- Chromium ha aggiornato il telefono tramite conferma in Lex e verificato i valori persistiti dal servizio nativo. Il salvataggio ha mantenuto gli altri campi. Una modifica da IUSENTRA dopo la proposta ha invalidato la conferma precedente. Il riutilizzo della conferma è stato respinto.
+- La validazione nativa respinge un CAP esplicito malformato prima di usare i dati del comune. Il collaudo ha verificato la conservazione del CAP precedente. Passate le suite mirate per impostazioni SdI e PEC.
+
+### Lex — lettura delle impostazioni di fatturazione
+
+- Chromium ha confrontato i valori della risposta con le impostazioni native di uno studio sintetico. Verificati regime RF19, IVA effettiva non applicata, percentuale decimale, termine di zero giorni e metodo di pagamento.
+- Verificato il conteggio con una proforma aggiornabile e una già inviata, esclusa. Passate le suite Python sul regime fiscale e sul bridge di fatturazione.
+
+### Lex — modifica delle impostazioni di fatturazione
+
+- Chromium ha verificato il salvataggio dopo conferma delle spese generali, la conservazione di scadenza e metodo di pagamento, il rifiuto di una proposta superata da una modifica nativa e il rifiuto di una conferma riutilizzata.
+- Verificati il rifiuto di un’aliquota non ammessa, l’IVA disattivata dal regime RF19 e la sua attivazione esplicita dopo il cambio a RF01. Ripetuto il collaudo di modifica dei dati dello studio.
+
+### Lex — applicazione delle impostazioni di fatturazione alle proforme
+
+- Chromium ha verificato l’anteprima senza scritture, il rifiuto della conferma superata da una modifica della proforma e il rifiuto del riutilizzo. Dopo nuova conferma sono stati applicati regime, pagamento, spese generali e aliquota alla proforma idonea, preservando scadenza e note. La proforma inviata e la fattura sono rimaste invariate.
+- Il servizio nativo ora applica anche l’aliquota IVA configurata e usa la revisione del record nel salvataggio SQL. Superati i 26 test mirati e il nuovo test di regressione sull’anteprima superata e sull’aliquota.
+
+### Lex — configurazione PEC ed email ordinaria
+
+- Chromium ha confrontato i parametri PEC, SMTP e IMAP di Lex con quelli salvati nelle impostazioni di uno studio sintetico. La chat ha mostrato la presenza delle password, senza riportarne il valore.
+- Verificata l’apertura delle sezioni PEC ed Email, incluso l’accesso al controllo nativo di ricezione PEC. Per la richiesta di verifica dell’invio PEC Lex ha indicato il controllo IUSENTRA che usa Local Signer. In questa prova non sono state aperte connessioni ai fornitori di posta.
+- Passati sette test Python mirati per PEC, Local Signer e SdI.
+
+### Lex — verifica delle connessioni di posta
+
+- In Chromium Lex ha invocato i controlli nativi con i parametri salvati: riuscita IMAP PEC, errore IMAP ordinaria, riuscita SMTP Gmail. I trasporti simulati hanno verificato host, porta, autenticazione, STARTTLS dove previsto e timeout IMAP di 15 secondi. Messaggio grezzo e password sono rimasti fuori dalla chat.
+- Verificato che l’invio PEC e l’SMTP ordinario demandato a Local Signer richiedono il modulo sul PC e non avviano un trasporto dal server. Otto test Python mirati passati. La prova non ha usato server di posta reali.
+
+### Lex — modifica dei parametri di posta
+
+- Chromium ha verificato la modifica confermata di porta IMAP PEC e nome mittente SMTP, il mantenimento degli altri parametri, il funzionamento dell’autenticazione simulata dopo il salvataggio e il rifiuto della porta fuori intervallo.
+- Cambiare la password con il modulo nativo ha invalidato la proposta già aperta in Lex. Verificati anche il rifiuto di riutilizzare una conferma e il collegamento al modulo riservato per impostare la password. Nessuna credenziale mostrata in chat.
+
+### Lex — configurazione della firma e certificato
+
+- Chromium ha confrontato titolare, emittente, scadenza registrata e preavviso con le impostazioni dello studio. Verificati configurazione dello studio come ripiego, selezione del profilo personale, prestatore registrato e apertura del modulo «La mia firma». Identificativo del certificato e utente remoto di prova sono rimasti fuori dalla chat.
+- Con PKCS#11 impostato sullo studio, Lex ha indicato il dispositivo e il modulo nativo ha mostrato Local Signer. Il test Python della pagina dismessa è stato aggiornato per verificare il contratto JSON React, mentre Chromium ha verificato il pannello effettivo. Sette test mirati passati. Nessun dispositivo o prestatore reale usato nel collaudo.
+
+### Lex — modifica della firma dello studio
+
+- In Chromium è stato verificato il salvataggio, dopo conferma, del canale dispositivo, della posizione in basso a sinistra e del preavviso di 45 giorni. Prestatore, codice fiscale e scadenza del certificato sono stati mantenuti.
+- Un aggiornamento nativo del certificato ha invalidato la conferma in sospeso. Dopo il salvataggio, la conferma già usata e il valore fuori intervallo sono stati respinti. Studio di prova senza dispositivo o prestatore reale.
+
+### Lex — modifica del canale di firma personale
+
+- Chromium ha verificato il passaggio a dispositivo, il ritorno alle impostazioni dello studio e la scelta della firma remota con prestatore e parametri già configurati. La configurazione dello studio è rimasta invariata. Gli identificativi remoti non sono comparsi nella chat.
+- Una modifica del profilo in IUSENTRA ha invalidato la proposta in sospeso. Il riutilizzo della conferma è stato respinto. Sette test mirati passati, compresa la verifica dei profili di più utenti. Nessun dispositivo o prestatore reale è stato contattato.
+
+### Lex — orari e preferenze delle automazioni
+
+- Chromium ha verificato lettura e aggiornamento confermato delle preferenze, conservazione dell'orario dell'altra automazione, rifiuto di un orario non valido e rifiuto di conferme superate o riutilizzate. Il pannello Lex ha distinto la preferenza backup dal blocco effettivo della creazione in applicazione.
+- Uno scheduler simulato ha ricevuto i trigger con gli orari richiesti e il fuso Europe/Rome anche dopo la ripianificazione. Nessun backup o messaggio è stato avviato nel collaudo.
+- Il job WhatsApp attuale verifica la configurazione del canale senza leggere la preferenza registrata di attivazione. La verifica del comportamento operativo è distinta dal salvataggio della preferenza e resta aperta.
+
+### Lex — applicazione operativa della preferenza promemoria WhatsApp
+
+- Il worker ora rilegge configurazione, orario e preferenza dello studio. La pianificazione predefinita controlla gli orari locali Europe/Rome dei singoli studi e mantiene separati archivi e canali. Una pianificazione centrale modificata esplicitamente resta valida e la pausa centrale ferma il job.
+- Corretto il passaggio della data dell’appuntamento alla composizione del messaggio. La prenotazione locale della giornata precede il trasporto per prevenire invii duplicati anche quando un tentativo fallisce in parte. Una giornata prenotata non viene ritentata in automatico.
+- Verificati tre archivi sintetici con orari e preferenze diversi e il worker reale con backend SQLite e trasporto simulato. Il cambio della preferenza è stato letto senza riavvio. Passati 33 test di promemoria, registro scheduler e backup. Nessun messaggio inviato a un provider reale.
+
+### Lex — archivio, download e integrità backup
+
+- In Chromium Lex ha consultato i due record dello studio sintetico e aperto il download della copia selezionata. Il file scaricato è risultato identico alla copia registrata tramite SHA-256.
+- Verificati il controllo positivo, il rifiuto della conferma superata da una modifica del file, la segnalazione della copia alterata dopo una nuova conferma e il rifiuto del riutilizzo. Lo stato nativo ha registrato una copia corrotta. La chat non ha mostrato le impronte del registro.
+- Passati 32 test mirati sulle copie di sicurezza, sui permessi e sulle directory. Il collaudo ha usato archivi di prova. Restano da verificare da Lex creazione, ripristino ed eliminazione.
+
+### Lex — creazione copie di sicurezza
+
+- Chromium ha verificato il blocco quando l'applicazione disabilita la creazione, l'anteprima senza scritture, il rifiuto della conferma superata da una copia concorrente e il rifiuto del riutilizzo.
+- Dopo conferma sono state create una copia completa di Agenda con nota e una incrementale di Agenda e Clienti. Il limite impostato a una copia ha fatto rimuovere esattamente il numero di copie precedenti indicato nell'anteprima. Tutte le prove hanno usato archivi sintetici.
+- Passate le suite mirate su backup, permessi delle rotte e politica di resilienza operativa.
+
+### Lex — ripristino delle copie di sicurezza
+
+- Chromium ha verificato l’estrazione selettiva di Agenda e quella completa in cartella dedicata, confrontando gli hash dei file con quelli del backup. Verificati il mantenimento del file preesistente per impostazione predefinita e la sovrascrittura quando esplicitamente richiesta in conferma.
+- Una variazione della cartella e il riutilizzo della conferma hanno bloccato l’operazione. Anche una destinazione che era un collegamento simbolico è stata respinta. Passati 31 test mirati. Il ripristino segue il servizio nativo, che estrae il contenuto della singola copia, incluso il solo contenuto presente nelle copie incrementali.
+
+### Lex — eliminazione delle copie e protezione degli incrementali
+
+- Chromium ha verificato l'eliminazione dal disco e dal registro della copia selezionata dopo conferma. Una modifica del file ha invalidato la proposta e la conferma riutilizzata è stata respinta.
+- Una copia incrementale creata dopo la proposta ha bloccato l'eliminazione del backup di base. La rotazione conserva la base delle copie incrementali mantenute e l'anteprima di creazione usa lo stesso calcolo. Con un limite a una copia, il test di regressione ha verificato la conservazione congiunta di base e incrementale.
+- Passati 33 test mirati e ripetuto il collaudo Chromium della creazione. Tutte le eliminazioni sono state eseguite su dati sintetici.
+
+### Lex — ricostruzione da copia completa e incrementale
+
+- Chromium ha verificato la ricostruzione nella cartella di ripristino, confrontando gli hash dei file invariati della copia di base e dei file più recenti dell’incrementale. Modificare la base dopo l’anteprima ha invalidato la conferma senza creare la cartella.
+- La creazione di un incrementale sceglie una copia completa che copra i componenti richiesti. Il test di regressione ha verificato la ricerca di una base compatibile e il rifiuto di una base alterata prima dell’estrazione. Passati 33 test mirati.
+- La ricostruzione sovrappone i file dell’incrementale alla base. Il formato degli archivi non registra le eliminazioni effettuate dopo la copia di base.
+
+### Lex — console Pianificazioni
+
+- Chromium ha aperto il widget Lex direttamente nella console di piattaforma e ha verificato il dettaglio di una pianificazione e la cronologia filtrata. Il test HTTP ha verificato la seconda pagina per ID, il rispetto del ruolo superadmin e l'assenza del messaggio grezzo del worker dalla chat.
+- Superati TypeScript, build Vite e verifica di corrispondenza del bundle. In questo collaudo non sono state modificate né avviate pianificazioni.
+
+### Lex — modifica delle pianificazioni
+
+- Chromium ha verificato pausa, modifica dell’orario giornaliero, riattivazione, modalità solo manuale e intervallo di 45 minuti. Uno scheduler APS effettivo, avviato in pausa per il collaudo, ha recepito i trigger senza eseguire il job.
+- Una variazione da console e il riutilizzo della conferma hanno bloccato l’operazione. Le pianificazioni protette hanno respinto la modifica. Il passaggio di un job integrato al solo avvio manuale ora sospende il cron. Passati 38 test mirati e un test di regressione dedicato.
+
+### Lex — avvio manuale e stato delle pianificazioni
+
+In un'istanza isolata Chromium ha verificato la conferma prima dell'accodamento, il rifiuto di una proposta superata, il riuso della richiesta aperta, l'esecuzione di un job fittizio e la lettura del suo esito tramite ID. I 40 test delle suite della console e del registro pianificazioni sono passati, compreso il caso di quattro richieste concorrenti deduplicate. La prova non ha usato servizi o dati di produzione.
+
+### Lex — catalogo dei modelli di pianificazione
+
+La chat dell'amministratore di piattaforma legge lo stesso catalogo dei modelli delegati della console. Chromium ha verificato elenco, seconda pagina e lettura dei criteri del modello tramite ID. Il test HTTP ha verificato anche il rifiuto a un amministratore di studio.
+
+### Lex — nuova pianificazione da un modello
+
+Con un account di piattaforma in un'istanza isolata Chromium ha verificato che Lex riconosca il modello autorizzato, mostri la proposta, aspetti la conferma, salvi la pianificazione nel registro nativo e restituisca l'ID. Il caso provato crea una pianificazione manuale in pausa. Un modello interno non creatabile e il riuso della conferma sono stati respinti.
+
+### Lex — diagnostica della console Pianificazioni
+
+Lex legge gli stessi servizi della console per sequenza notturna, presidi, semaforo dei motori e stato dell'archivio legale. In un'istanza isolata Chromium ha aperto tutte e quattro le viste. Le 40 prove HTTP e di registro sono passate, comprese la lettura del dettaglio di un esito notturno sintetico nella prima pagina e la verifica che un amministratore di studio non possa accedere alla diagnostica di piattaforma.
+
+### Lex — scelta dell'ufficio per sentenze con lo stesso R.G.
+
+In Chromium sono stati creati due fascicoli dello stesso cliente sintetico con R.G. 123/2026, uno a Milano e uno a Roma. Lex ha chiesto la sede e ha mostrato entrambe le scelte prima di aprire un PDF. Rispondendo «Tribunale di Milano» ha aperto il PDF originale, confrontato byte per byte, e ha riusato l'ufficio nella sintesi successiva. Selezionando Roma ha bloccato il PDF con intestazione milanese. Sono passati anche i test delle suite archivio cliente e ricerca sentenze. La prova non ha interrogato il registro giudiziario in produzione.
+
+### Lex — sentenza dal fascicolo aperto
+
+Chromium ha verificato l'apertura della sentenza dal fascicolo attivo senza ripetere i dati del cliente, il confronto byte per byte del PDF originale, la sintesi contestuale e il cambio effettivo di documento passando a un secondo fascicolo senza R.G. in scheda. Un identificativo di fascicolo inesistente è stato respinto senza un collegamento al PDF. Le suite mirate di archivio cliente, sentenze, accesso e instradamento sono passate. Collaudo eseguito con fascicoli sintetici e senza interrogare il registro giudiziario.
+
+### Lex — scelta tra più sentenze archiviate
+
+In Chromium due sentenze sintetiche dello stesso fascicolo sono apparse con azioni individuali di apertura e sintesi. La scelta del secondo provvedimento ha restituito il PDF originale, confrontato byte per byte, e la successiva richiesta breve ha mantenuto la scelta. Il pulsante di sintesi del primo provvedimento ha prodotto l'estratto dell'altro dispositivo. Lex ha rifiutato un ID documento inesistente senza aprire un PDF. Passati i 116 test mirati. Il riscontro con il registro giudiziario in produzione non ha fatto parte della prova.
+
+### Lex — registro e subprocedimento nel riscontro PolisWeb
+
+Il riscontro considera il registro esplicitamente restituito quando disponibile, normalizza gli alias conosciuti e richiede gli identificativi di subprocedimento, DFA e fascicolo PST se registrati. I test su risposte simulate hanno distinto pratiche con lo stesso ufficio e R.G. Il salvataggio del catalogo conserva registro e subprocedimento. In Chromium, tra quattro voci di catalogo sintetiche Lex ha offerto solamente l'acquisizione relativa a R.G., registro e subprocedimento corretti. Il collaudo non ha interrogato il servizio giudiziario in produzione.
+
+### Lex — continuità del fascicolo nell'acquisizione mirata PST
+
+Il collegamento di Lex precompila l'acquisizione con documento, fascicolo locale, ufficio, R.G., registro, subprocedimento, DFA e identificativo PST quando disponibili. Il wizard inoltra i parametri di consultazione, filtra i risultati sui sotto-identificativi espliciti e l'importazione mirata ricontrolla i dati del fascicolo locale. Chromium ha verificato il collegamento effettivo e la precompilazione di numero e anno. Sono passati 82 test mirati, il controllo TypeScript e la verifica di corrispondenza del bundle. La prova in browser non ha effettuato lo scarico dal servizio giudiziario in produzione.
+
+### Lex — data e fonte del riscontro per la sentenza
+
+Le risposte con PDF o sintesi distinguono l'ultimo allineamento complessivo del fascicolo dal riscontro sul singolo documento nel catalogo acquisito. La voce documentale espone identificativi di documento e deposito, codice ufficio e data di registrazione della busta quando disponibili. Chromium ha verificato entrambe le schede con dati sintetici sia accanto al PDF sia dopo la richiesta di sintesi. Sono passati 93 test mirati. Il riscontro mostrato proviene dal catalogo salvato durante il collaudo.
+
+### Lex — aggiornamento del fascicolo dal registro
+
+Lex può proporre dalla chat lo stesso aggiornamento usato dal comando nativo. Verifica visibilità del fascicolo, permesso di scrittura, dati di ruolo e canale di accesso; richiede una conferma legata all'identità del fascicolo e riporta l'esito. In Chromium, un trasporto simulato ha verificato l'assenza di consultazioni prima della conferma, il rifiuto della proposta superata, la registrazione dell'allineamento e il rifiuto del riuso. Il percorso assistito resta disponibile ai profili con smart card. La prova non ha interrogato il registro in produzione.
+
+### Lex — verifica PolisWeb in sola lettura
+
+Dalla chat si può interrogare PolisWeb per l'identità di un fascicolo e, se il PDF archiviato ha un identificativo ministeriale, per la voce del documento nel catalogo. Il comando usa lo stesso confronto del registro adottato per l'allineamento e non importa dati né cambia l'ultimo allineamento. Chromium ha verificato l'azione a partire dal PDF e il risultato del fascicolo e del catalogo tramite trasporto simulato. Nell'istanza locale sono state osservate configurazioni PKCS#11 o automatiche senza P12/PEM configurati, quindi non è stato interrogato il registro giudiziario in produzione.
+
+### Lex — percorso di sola consultazione tramite smart card
+
+Quando serve Local Signer, Lex apre la consultazione assistita con fascicolo, R.G., ufficio, registro e identificativo del documento se presenti. La vista chiude il flusso all'anteprima, confronta i riferimenti dei risultati con quelli della richiesta iniziale e segnala le occorrenze del documento nel catalogo. Chromium ha verificato il passaggio dal PDF alla vista, la precompilazione di numero e anno e l'assenza degli step di scarico e importazione. Sono passati 79 test mirati, TypeScript e il controllo del bundle. La prova in browser non ha effettuato autenticazione con un token fisico o consultazione del portale in produzione.
+
+### Lex — procura alle liti dal fascicolo aperto
+
+Il compilatore nativo usa il fascicolo aperto e la sua anagrafica collegata per le richieste contestuali di procura. Chromium ha verificato l'anteprima e il collegamento al modello CIV_PROC_001 con codice fiscale e indirizzo, il rifiuto di un fascicolo inesistente e l'esclusione di un cliente e di un modello estranei passati dal contesto della chat. Le suite mirate di schede e instradamento sono passate. Nell'ulteriore suite del workspace quattro test attendono testo HTML del percorso precedente e ricevono il contenitore React.
+
+### Compilatore atti — collaudo del percorso React
+
+Le quattro prove precedentemente legate all'HTML legacy ora verificano i contratti effettivi della pagina React: modello personalizzato e collegamento al compilatore, catalogo e filtri, scheda con campi guidati e generazione nell'editor. Il test di generazione confronta tutti e sei i campi con l'anteprima, tenendo conto dell'intestazione in maiuscolo. Tutti i sette test del workspace sono passati, compresa l'esportazione RTF di una procura con anagrafica sintetica. Chromium ha verificato catalogo, scheda del precetto e generazione dell'atto di citazione nell'editor.
+
+### Lex — continuità del fascicolo nell'esportazione della procura
+
+Il compilatore verifica la visibilità dell'anagrafica e del fascicolo; per la procura respinge identificativi tra loro discordanti anche quando riceve testo già composto. I selettori espongono i fascicoli e i clienti accessibili. In Chromium la procura del fascicolo aperto ha mantenuto cliente, codice fiscale e indirizzo fino all'RTF; il tentativo con un secondo cliente sintetico è stato rifiutato. Le suite di workspace, schede Lex e instradamento sono passate.
+
+### Lex — scaricamento diretto della bozza di procura
+
+L'anteprima della procura in Lex offre lo scaricamento RTF nativo senza passare dall'editor. Il collegamento trasmette gli identificativi della pratica, risolve nuovamente l'anagrafica, applica i controlli di accesso e coerenza e consegna una bozza senza scrivere nel fascicolo. Chromium ha verificato il clic dalla chat e il contenuto del file, compresi codice fiscale, indirizzo e oggetto del fascicolo sintetico. Passati 44 test mirati e il test Javascript del renderer della chat.
+
+### Lex — salvataggio della procura nell'editor del fascicolo
+
+Dalla chat si può proporre il salvataggio della procura modificabile. Il comando usa il cliente collegato, controlla i permessi e la conformità, vincola la conferma all'impronta del testo e usa il salvataggio nativo del compilatore. Chromium ha verificato che il fascicolo resti senza documenti prima della conferma, che contenga la bozza dopo il salvataggio, che il collegamento apra l'editor e che il riuso della conferma non generi un duplicato. Il collaudo ha usato dati sintetici.
+
+### Lex — riapertura delle bozze di procura
+
+Lex individua le bozze modificabili di procura salvate dal compilatore nel fascicolo accessibile tramite i metadati del modello. L'elenco usa pagine da otto documenti ed esclude documenti firmati, cestinati e caricamenti ordinari. In Chromium una nuova chat ha ritrovato la bozza, riaperto l'editor con lo stesso identificativo e respinto un identificativo sconosciuto. Il conteggio dei documenti è rimasto invariato. Il test di accesso in sola lettura ha verificato l'assenza dell'azione di modifica.
+
+### Lex — redazione dei modelli dal fascicolo aperto
+
+Le richieste di redazione riferite esplicitamente al fascicolo aperto passano al compilatore nativo con il cliente collegato. Lex sceglie il modello dalla richiesta anche se il contesto della chat indica un modello precedente e respinge un cliente nominato che non coincide con quello della pratica. Chromium ha verificato precetto, citazione e procura su un fascicolo sintetico; una richiesta senza fascicolo ha chiesto di aprirlo e una con un altro cliente è stata respinta.
+
+### Lex — salvataggio degli atti del catalogo
+
+Il salvataggio confermato dalla chat usa il codice del modello richiesto e mostra l'anteprima precompilata con i dati del fascicolo. Il codice del modello, il fascicolo, il cliente e l'impronta del testo restano associati alla conferma. Chromium ha creato citazione e precetto come bozze separate nel fascicolo sintetico dopo le rispettive conferme e ha verificato il rifiuto del riuso di una conferma. I controlli del compilatore e il writer dell'editor sono quelli nativi.
+
+### Lex — elenco e riapertura delle bozze del compilatore
+
+Lex elenca le bozze modificabili del compilatore nel fascicolo accessibile, con filtri per modello e per ID documento. Il filtro del modello viene mantenuto tra le pagine. Chromium ha ritrovato due bozze sintetiche di citazione e precetto, verificato un filtro selettivo e riaperto la citazione per ID nell'editor senza creare nuovi documenti. Le suite di schede Lex, flusso atti e instradamento sono passate.
+
+### Lex — scaricamento RTF delle bozze dei modelli
+
+Lo scaricamento diretto dalla chat usa il codice del modello e l'esportatore RTF nativo. Il percorso verifica visibilità dell'anagrafica, corrispondenza con il fascicolo e validità del modello, e non registra il documento nel fascicolo. Chromium ha scaricato direttamente una citazione e un precetto dal fascicolo sintetico e ne ha verificato formato e riferimenti. Passati 46 test mirati e il test del renderer Javascript.
+
+### Lex — scaricamento DOCX delle bozze salvate
+
+La scheda di una bozza del compilatore permette di scaricare il file DOCX corrente tramite il servizio nativo del fascicolo. Chromium ha salvato una modifica mediante l'API dell'editor e ha verificato che il DOCX scaricato da Lex contiene la modifica, coincide byte per byte con l'archivio e mantiene lo stesso ID documento. Passati 81 test Python mirati e il test del renderer Javascript. L'archivio sintetico non disponeva della tabella di audit operativo dei documenti.
+
+### Lex — storico e scaricamento delle versioni delle bozze
+
+L'azione Versioni della bozza apre dalla scheda lo storico del documento e fascicolo selezionati. Le azioni di scaricamento invocano il servizio nativo con l'impronta della specifica versione. In Chromium, il file precedente coincideva byte per byte con l'originale e quello attuale con la copia modificata. Un'impronta errata è stata respinta con HTTP 409. Passati 81 test Python mirati e il test del renderer Javascript, che verifica anche il rifiuto di indirizzi esterni e parametri aggiuntivi.
+
+### Lex — confronto testuale tra versioni archiviate
+
+Dallo storico si confronta una versione precedente con quella attuale e, indicando i due numeri nella domanda, anche due versioni precedenti. Il confronto verifica le impronte delle copie archiviate e mostra le differenze del testo estratto per pagina o unità di lettura, con i link ai file. Chromium ha verificato il confronto fra la bozza originale e quella modificata, la presenza del testo nuovo e dei due link. Passati 81 test mirati e il test del renderer Javascript.
+
+### Lex — ripristino dalla scheda di una versione storica
+
+I profili con scrittura sui fascicoli possono proporre il ripristino dalla scheda della singola versione. Si riusa il flusso di conferma associato alla versione storica, al documento e allo stato corrente. In Chromium il DOCX corrente è rimasto invariato prima della conferma, il ripristino ha riportato il file originale byte per byte, il file sostituito è rimasto scaricabile come versione storica e il secondo invio della conferma è stato respinto. Passati 81 test Python mirati e il test del renderer Javascript.
+
+### Lex — scaricamento, lettura e sintesi dall’inventario del fascicolo
+
+L'inventario nativo permette di scaricare, leggere e sintetizzare i documenti archiviati tramite schede con riferimenti esatti a fascicolo e documento. Il comando accetta il fascicolo attivo e mantiene il filtro e l'ID del fascicolo al cambio pagina. I documenti cestinati sono esclusi. Le voci telematiche da acquisire conservano il percorso già disponibile. In Chromium, con due fascicoli sintetici dello stesso cliente, stesso RG e stesso nome file, l'ufficio giudiziario ha determinato il fascicolo corretto. Verificati il download byte per byte, l'estrazione del testo del PDF, la sintesi e l'accesso dal fascicolo attivo. Passati 106 test mirati, inclusa la paginazione con ID ambiguo rispetto al titolo di un altro fascicolo.
+
+### Lex — continuazione di lettura e sintesi dei documenti
+
+La lettura offre pagine e parti precedenti e successive. Le sintesi per estratti offrono l'intervallo successivo. I comandi conservano gli identificativi esatti di fascicolo, documento ed eventuale versione richiesta. In Chromium sono stati verificati passaggio alla seconda pagina, ritorno alla prima e continuazione della sintesi su un PDF sintetico di due pagine. Passati 106 test mirati e il test aggiuntivo per la navigazione da una pagina priva di testo.
+
+### Lex — lettura e sintesi degli allegati di PEC e posta ordinaria
+
+Dalla scheda di un allegato disponibile in casella si può leggere o sintetizzare il file. I comandi per continuare associano la richiesta alla casella, all'ID del messaggio e all'indice dell'allegato. Chromium ha verificato lettura e avanzamento della sintesi su PDF multipagina nelle due caselle sintetiche, con messaggi dallo stesso oggetto e allegati dallo stesso nome. Lo stato non letto è rimasto invariato. Passati 107 test mirati, inclusa la verifica che un profilo senza accesso non apra la casella.
+
+### Lex — scaricamento originale degli allegati in casella
+
+La scheda degli allegati disponibili e la fonte della lettura e della sintesi offrono il download nativo del file originale. L'interfaccia accetta i percorsi previsti per PEC e posta ordinaria. In Chromium i download dei due PDF erano identici byte per byte ai rispettivi originali MIME e i messaggi sono rimasti non letti. Passati 107 test Python mirati e il test del renderer Javascript.
+
+### Lex — allegati incorporati negli originali EML e nell’audit PEC
+
+Lex usa l'estrattore MIME della casella per consultare gli allegati incorporati. Lettura, navigazione e sintesi mantengono il riferimento all'originale, all'indice dell'allegato e alla sua impronta. In Chromium sono stati verificati lettura e sintesi di un PDF multipagina incorporato in un EML del fascicolo, lettura di un allegato dal MIME di audit PEC e rifiuto di un'impronta diversa. L'originale EML resta accessibile dalla fonte. Passati 107 test Python mirati.
+
+### Lex — apertura e download degli allegati EML del fascicolo
+
+La scheda degli allegati dell'EML del fascicolo apre il PDF originale e scarica il file selezionato. Il servizio applica i permessi di fascicolo e messaggi, verifica accesso al fascicolo, presenza nell'archivio corrente, indice e impronta. Chromium ha verificato la risposta PDF inline, il download con nome e byte originali e il rifiuto HTTP 409 di un'impronta errata. Passati 107 test Python mirati e il test del renderer Javascript.
+
+### Lex — apertura e download degli allegati dell’audit PEC
+
+La scheda degli allegati usa il servizio nativo dell'audit quando il MIME archiviato coincide con l'impronta registrata. In Chromium, anteprima PDF e download hanno restituito il file originale byte per byte. Un'impronta errata è stata respinta e l'allegato testuale è rimasto scaricabile come file anche richiedendo l'anteprima.
+Passati 282 test Python, inclusi i controlli dell’audit PEC e dell’isolamento tra studi, e il test del renderer Javascript.
+
+### Lex — ricerca di sentenze incorporate negli EML del fascicolo
+
+Quando manca la sentenza come documento autonomo, Lex verifica gli allegati PDF negli EML correnti del fascicolo, prima di consultare la casella PEC. Il PDF deve riportare nome del cliente, RG, anno e ufficio giudiziario compatibili nell'intestazione. Il contenitore EML non viene trattato come PDF, anche se il suo nome contiene «sentenza». In Chromium, tra tre allegati omonimi, Lex ha escluso quello con altro cliente e quello con altro ufficio, ha restituito il PDF originale byte per byte e ha sintetizzato il dispositivo della seconda pagina. Passati 107 test Python mirati e il test del renderer Javascript.
+
+### Lex — scelta fra sentenze allegate con la stessa identità di fascicolo
+
+Quando emergono più PDF verificati nelle comunicazioni, Lex offre schede con impronta e messaggio d'origine per aprire o sintetizzare fino a otto allegati. La scelta fissa l'impronta e l'ID del fascicolo. Chromium ha verificato che due sentenze omonime con dispositivi differenti producono due schede, che l'apertura restituisce i byte della seconda scelta, che la successiva richiesta breve di sintesi mantiene quella scelta e che un'impronta sconosciuta non ripiega su un altro documento. Passati 107 test Python mirati.
+
+### Lex — ricerca fra EML del fascicolo e casella PEC
+
+Dalla sentenza salvata come PDF autonomo si può cercare anche tra gli allegati delle comunicazioni. Lex consulta gli EML del fascicolo e la casella PEC, riunisce i PDF verificati e mostra una sola voce per impronta. Chromium ha verificato la ricerca avviata dal PDF autonomo, l'unione dei due archivi, la deduplicazione della copia identica e l'apertura e la sintesi di una sentenza differente reperibile nella sola casella PEC. Passati 107 test Python mirati.
+
+### Lex — ricerca diretta delle sentenze allegate per cliente, RG e ufficio
+
+La richiesta delle sentenze allegate è disponibile dalla chat generale per cliente, RG e anno, con verifica dell'ufficio giudiziario. La scelta dell'ufficio mantiene la ricerca negli allegati e la successiva scelta del PDF mantiene l'impronta. Chromium ha verificato due fascicoli con lo stesso cliente e RG in uffici diversi, la selezione di Milano e l'apertura e la sintesi del PDF esatto dalla PEC. Passati 107 test Python mirati.
+
+### Lex — scaricamento delle sentenze originali
+
+Le fonti della sentenza e le schede di selezione degli allegati consentono il download originale tramite i servizi nativi. Chromium ha confrontato byte per byte tre PDF scaricati dalla chat con le rispettive copie originali del fascicolo, dell'EML e della casella PEC. Passati 107 test Python mirati e il test del renderer Javascript.
+
+### Lex — impronta della sentenza nei link alla casella PEC
+
+I link di Lex alla sentenza della casella PEC conservano l'impronta SHA-256 dei byte verificati. Il servizio nativo controlla e serve gli stessi byte. Anche i riferimenti di pagina e il download generati dal lettore conservano l'impronta. In Chromium sono stati verificati anteprima e download corretti, rifiuto HTTP 409 di un'impronta diversa in tre percorsi e disponibilità del download ordinario della casella. Passati 107 test Python mirati e il test del renderer Javascript.
+
+### Lex — scaricamento vincolato alla sentenza del fascicolo
+
+Il download della sentenza da Lex trasmette l'impronta SHA-256 dei byte letti. Il servizio verifica l'accesso al fascicolo, lo stato del documento e la corrispondenza dell'impronta prima di servire il file. Chromium ha verificato il download iniziale e, dopo la sostituzione del PDF sotto lo stesso ID, il rifiuto HTTP 409 dal vecchio link. Il download corrente del gestionale ha restituito la nuova copia. Passati 107 test Python mirati e il test del renderer Javascript.
+
+### Lex — anteprima della sentenza del fascicolo vincolata all’impronta
+
+L'anteprima e il lettore della sentenza verificano l'impronta usata anche dal download. Il lettore la conserva nei link alle singole pagine. In Chromium, anteprima e prima pagina erano accessibili prima della sostituzione del PDF. Dopo la sostituzione sotto lo stesso ID, anteprima, pagina e download da Lex hanno restituito HTTP 409. La copia corrente restava raggiungibile nel gestionale. Passati 107 test Python mirati e il test del renderer Javascript.
+
+### Lex — sintesi del PDF esatto mostrato
+
+Il comando Sintetizza questo PDF conserva fascicolo, documento quando presente e impronta dei byte. Chromium ha verificato la sintesi in un PDF autonomo e in un allegato PEC con esiti diversi. Dopo la sostituzione del PDF autonomo sotto lo stesso ID, il comando già mostrato ha chiesto di riaprire la richiesta invece di sintetizzare la nuova copia. Passati 107 test Python mirati.
+
+### Lex — lettura del dispositivo con collegamento alla pagina
+
+Il comando Mostra il dispositivo apre il testo estratto dalla parte dispositiva e collega la pagina iniziale nel PDF verificato. Il comando conserva l'impronta usata dalla scheda della sentenza. Chromium ha verificato il testo e il riferimento alla seconda pagina per due sentenze con esiti diversi, una del fascicolo e una della PEC. Passati 108 test Python mirati, incluso il dispositivo su due pagine.
+
+### Lex — fatti e motivazione della sentenza con riferimenti al PDF
+
+Lex permette di leggere separatamente fatti, motivazione e dispositivo con la pagina iniziale nel PDF verificato. L'estrattore si ferma all'intestazione della sezione successiva. Chromium ha verificato fatti a pagina 1 e motivazione a pagina 2, oltre alla richiesta diretta con cliente, RG e ufficio giudiziario. Passati 109 test Python mirati, inclusa una motivazione che prosegue sulla pagina successiva e termina prima del dispositivo.
+
+### Lex — procura alle liti per società con denominazioni omonime
+
+La redazione può identificare il cliente con denominazione e partita IVA oppure codice fiscale. I due dati devono coincidere sulla stessa scheda e il campo fiscale viene verificato secondo la formula usata nella domanda. In Chromium, tra due società omonime, Lex ha chiesto di scegliere per il solo nome e ha precompilato sede legale, rappresentante e relativo codice fiscale dopo l'indicazione della partita IVA. Verificati salvataggio della bozza e apertura nell'editor. Passati 81 test del flusso atti e il test aggiuntivo sugli identificativi.
+
+### Lex — scelta di cliente e fascicolo nella redazione
+
+Quando il cliente o il fascicolo è ambiguo, Lex offre scelte dirette nella chat. Il comando usa gli ID selezionati e mantiene il modello. Per il cliente mostra le ultime cifre dell'identificativo fiscale disponibili. Chromium ha verificato la scelta fra due società omonime, l'anteprima con sede e rappresentante corretti e il salvataggio della bozza di procura. Passati 82 test Python mirati, inclusa la scelta del fascicolo di Milano con RG condiviso.
+
+### Lex — continuità del fascicolo nella scelta di una variante
+
+La scelta di un modello alternativo conserva gli ID del cliente e del fascicolo già identificati. Chromium ha aperto il compilatore incorporato dalla scheda della Procura generale alle liti dopo la scelta della società omonima e ha verificato entrambi i riferimenti nella risposta caricata dal compilatore. L'apertura della variante ha lasciato il fascicolo senza nuove bozze. Passati 83 test Python mirati.
+
+### Lex — completamento del rappresentante e aggiornamento della procura
+
+Se manca il rappresentante della società, Lex offre ai profili abilitati il collegamento alla modifica dell'anagrafica e un comando per ricaricare l'anteprima con gli stessi cliente, fascicolo e modello. Chromium ha verificato l'assenza del dato iniziale, l'aggiornamento tramite la rotta nativa, la nuova anteprima con codice fiscale e rappresentante e il salvataggio della bozza nel fascicolo. Passati 83 test Python mirati.
+
+### Lex — aggiornamento del legale rappresentante dalla chat
+
+Il comando sul cliente identificato per ID usa i controlli nativi di scrittura della cartella e il repository dell'anagrafica. La proposta è associata alla revisione, all'utente e allo studio e richiede una conferma monouso. Chromium ha verificato l'anagrafica invariata prima della conferma, il nuovo rappresentante dopo la conferma, il rifiuto del riuso e la successiva compilazione e conservazione della procura con il dato aggiornato. Passati 154 test Python mirati.
+
+### Lex — aggiornamento del rappresentante con denominazione e identificativo fiscale
+
+Il comando accetta denominazione e partita IVA o codice fiscale oltre all'ID cliente. Verifica una corrispondenza univoca e conserva l'ID effettivo nella conferma. Chromium ha verificato il rifiuto di un nome ambiguo e di una combinazione incoerente, poi l'aggiornamento della sola scheda identificata e la compilazione della procura con il dato aggiornato. Passati 154 test mirati e il test aggiuntivo sul profilo senza scrittura.
+
+### Lex — aggiornamento selettivo dei recapiti cliente
+
+La chat offre una conferma monouso per aggiornare PEC, email, telefono o cellulare sulla scheda cliente risolta. Si usa il servizio nativo dei recapiti, passando soltanto il campo richiesto. Chromium ha verificato la selezione mediante denominazione e partita IVA, il mantenimento della PEC iniziale fino alla conferma, il nuovo valore, la conservazione di telefono e sede e il rifiuto di una proposta ormai superata. Passati 155 test Python mirati.
+
+### Lex — aggiornamento selettivo dei recapiti dei soggetti
+
+La conferma dei recapiti si applica anche ai soggetti. Lex verifica al salvataggio permessi, revisione del soggetto ed eventuale ruolo nel fascicolo. Chromium ha aggiornato la PEC della controparte lasciando il telefono e la scheda del testimone invariati. Una proposta successiva è stata respinta dopo l'aggiunta di una seconda controparte al fascicolo. Passati 155 test Python mirati.
+
+### Lex — archiviazione e riattivazione della scheda cliente
+
+Le richieste di archiviazione e riattivazione consentono di confermare la modifica dello stato dalla chat. Lex verifica permesso di scrittura, revisione e corrispondenza della conferma. Chromium ha verificato entrambi i passaggi tra attivo e archiviato, lo stato invariato prima di ogni conferma, il rifiuto del riuso e la conservazione di sede e PEC. Passati 155 test Python mirati.
+
+### Lex — aggiornamento degli indirizzi italiani del cliente
+
+La chat offre una conferma dedicata per sede legale, domicilio o residenza nel formato «Via, civico, CAP Comune (Provincia)». Il salvataggio usa il servizio nativo e la revisione della scheda e mantiene gli altri dati. Chromium ha verificato il rifiuto di un indirizzo incompleto, il salvataggio confermato della sede legale, la conservazione della PEC e la nuova sede nell'anteprima della procura. Passati 155 test Python mirati.
+
+### Lex — indirizzi esteri nell’anagrafica cliente
+
+Gli indirizzi esteri accettano il formato «Via, civico, codice postale, città, paese», con il campo del codice postale vuoto dove non previsto. Il codice alfanumerico e il paese sono registrati nei rispettivi campi nativi. Chromium ha verificato il cambio confermato da sede italiana a sede di Londra e la presenza di codice postale, città e paese nella procura. Passati 156 test Python mirati.
+
+### Lex — indirizzi dei soggetti collegati al fascicolo
+
+Il comando indirizzo accetta un soggetto nominato oppure una parte risolta dal ruolo nel fascicolo. La conferma riapplica la verifica di permessi, revisione e ruolo e cambia soltanto l'indirizzo della scheda soggetto. Chromium ha verificato il salvataggio di un indirizzo estero della controparte, la conservazione della PEC e dei dati del testimone e il rifiuto della proposta dopo l'aggiunta di una seconda controparte. Passati 156 test Python mirati.
+
+### Lex — collegamento confermato di un soggetto al fascicolo
+
+La chat risolve il soggetto e il fascicolo tramite identificativi o riferimenti univoci e mostra il ruolo, il registro generale e l'ufficio giudiziario prima di chiedere conferma. Al salvataggio riapplica la verifica di permessi, studio e identità, registra il legame con il gestore nativo e annota l'operazione nel registro di audit. Chromium ha verificato l'aggiunta del ruolo di controparte alla persona già registrata come testimone, il mantenimento del ruolo preesistente, il rifiuto della conferma già usata e l'assenza di duplicati. Verifica condotta sullo studio di prova. I test mirati sulle schede Lex e sull'anagrafica clienti hanno superato 93 casi.
+
+### Lex — scollegamento confermato di un ruolo
+
+La chat offre una conferma monouso dedicata allo scollegamento e mantiene il collegamento alla scheda nativa. Controlla alla conferma l'ID e la revisione del singolo legame, l'identità di fascicolo e soggetto, i permessi e lo studio. Chromium ha verificato sullo studio di prova lo scollegamento del ruolo di controparte, il mantenimento del ruolo di testimone e la rilettura della scheda soggetto. Il nonce di scollegamento è respinto se presentato come autorizzazione al collegamento. I 93 test mirati includono il rifiuto dopo una modifica concorrente alla nota del legame.
+
+### Lex — creazione confermata di un soggetto
+
+La chat riceve i campi nominati della scheda e mostra i dati prima del salvataggio. Il modulo e Lex usano la stessa preparazione dei campi anagrafici e lo stesso gestore. La conferma è monouso e riesamina permessi, studio e omonimie. Chromium ha verificato nello studio di prova il rifiuto di un cliente già presente, la creazione di un nuovo soggetto con PEC e indirizzo, la rilettura della scheda nativa e il rifiuto del secondo inserimento e del riuso della conferma. Sono passati i test mirati sulle schede Lex, anagrafiche e modelli e il test del renderer del widget.
+
+### Lex — eliminazione confermata di un soggetto
+
+La chat offre una conferma monouso per eliminare una scheda soggetto priva di collegamenti. Verifica permessi, studio, revisione e assenza di collegamenti prima di chiamare il gestore nativo e registrare l'audit. Chromium ha verificato nello studio di prova il rifiuto per un soggetto collegato a un fascicolo, la presenza della scheda di prova fino alla conferma, il successivo 404 della scheda eliminata, l'integrità della scheda del testimone e il rifiuto del riuso della conferma. Sono passati 93 test mirati e il test del renderer del widget.
+
+### Lex — correzione confermata della scheda soggetto
+
+La chat può salvare in un'unica conferma più dati identificativi e professionali, oltre a note e tag. Il gestore nativo riceve i soli campi selezionati e la revisione verificata. Chromium ha controllato nello studio di prova il rifiuto della collisione anagrafica, la modifica di nome e qualifica, la permanenza della PEC e del ruolo di testimone con lo stesso ID e il rifiuto di una seconda proposta ormai obsoleta. Sono passati i 93 test mirati e il test di rendering del widget.
+
+### Lex — elenco filtrato di Soggetti e Parti
+
+La chat consulta le righe del modulo nativo, con ricerca, filtri per tipo, qualifica, fascicolo e completezza, ordinamento e paginazione. I collegamenti dei fascicoli sono filtrati secondo la visibilità dell'utente prima di calcolare conteggi e ricerca. Chromium ha verificato nello studio di prova 13 risultati su due pagine, il passaggio dalla prima alla seconda, la combinazione tra PEC, RG e ufficio giudiziario, il filtro per qualifica e tipo e il caso senza risultati. Sono passati i 93 test mirati e il test del renderer del widget.
+
+### Lex — eliminazione multipla confermata di schede soggetto
+
+La chat riceve gli ID espliciti, presenta le schede e lega la conferma monouso alla selezione e alle revisioni. Nel collaudo Chromium una scheda collegata ha bloccato l'intera selezione, una modifica successiva ha invalidato la proposta e la nuova conferma ha eliminato soltanto i due soggetti selezionati. Un test SQLite con errore forzato sulla seconda cancellazione ha verificato il ripristino della prima e la conservazione di entrambe le schede. Sono passati i test mirati sulle schede Lex, anagrafiche, database e renderer del widget.
+
+### Lex — nuova parte con scheda soggetto e ruolo
+
+La creazione dalla chat può comprendere un fascicolo, un ruolo processuale e la nota del collegamento in una sola conferma. La conferma riapplica i permessi e la verifica dell'identità del fascicolo. Chromium ha verificato il rifiuto dell'ufficio giudiziario errato e il salvataggio della scheda, della PEC, del ruolo di testimone e della relativa nota presso l'ufficio corretto. In SQLite l'assenza del fascicolo al salvataggio ha annullato sia l'inserimento della scheda sia quello della parte. Il collaudo ha usato dati fittizi e 110 test mirati sono passati.
+
+### Lex — nota nel collegamento di un soggetto esistente
+
+Durante l'aggiunta di un ruolo Lex mostra la nota nella scheda di conferma e la salva con il legame, senza inserirla nell'indirizzo del fascicolo. Chromium ha verificato la conservazione del testo e della punteggiatura, la rilettura dalla chat e dal gestore nativo e l'integrità del ruolo preesistente. Sono passati 110 test mirati sullo studio di prova e sui contratti coinvolti.
+
+### Lex — nuova anagrafica cliente e riuso nella procura
+
+La chat offre una conferma monouso per inserire una persona fisica o giuridica. La preparazione dei campi è condivisa con il modulo nativo e convalida i dati prima dell'inserimento. Chromium ha verificato nello studio di prova la creazione e rilettura di una società con sede, PEC, partita IVA e rappresentante, il rifiuto del riuso della conferma e del duplicato, e la generazione della procura usando il rappresentante della nuova scheda. Un test indipendente ha verificato che un tipo documento non valido non lascia una scheda parziale. Sono passati i test mirati sulle anagrafiche, i permessi, gli identificativi, i modelli e il widget.
+
+### Lex — rettifica confermata della scheda cliente
+
+La chat può rettificare più campi con la stessa conferma, mantenendo identificativo della scheda e campi non selezionati. Lex controlla il permesso di scrittura sulla cartella, la revisione e le collisioni fiscali. Chromium ha verificato nello studio di prova la scelta della società omonima esatta mediante partita IVA, il rifiuto della partita IVA già occupata, la rettifica di denominazione e PEC, la conservazione di sede e rappresentante e il riuso della scheda aggiornata nella procura. Una seconda proposta, basata sulla vecchia revisione, è stata respinta. Sono passati i test mirati sulle schede, sui permessi e sul renderer.
+
+### Lex — eliminazione confermata di schede cliente
+
+La chat offre l'eliminazione singola e multipla con conferma monouso. Ogni scheda richiede accesso in scrittura, revisione invariata e verifica dei fascicoli anche archiviati. In SQLite il controllo si ripete nella transazione di cancellazione. Chromium ha verificato l'eliminazione singola, il rifiuto della conferma già usata, l'eliminazione di due schede insieme e la conservazione del cliente con un fascicolo archiviato. Un controllo indipendente su SQLite ha verificato l'annullamento dell'intera selezione quando la seconda scheda ha un fascicolo. Sono passati i test mirati sulle schede, anagrafiche, permessi e renderer.
+
+### Lex — procedimenti nella scheda cliente
+
+La chat può registrare, dopo conferma monouso, numero RG, anno, ufficio giudiziario, data di apertura e descrizione nella scheda selezionata. Il comando di lettura restituisce le annotazioni e i fascicoli collegati che il profilo può consultare. Chromium ha verificato nello studio di prova il salvataggio, il rifiuto di un doppione con lo stesso ufficio, la distinzione di due uffici per RG e anno identici, il rifiuto della conferma riutilizzata e la lettura del fascicolo già collegato. Sono passati i test mirati sulle schede, le anagrafiche, i permessi e il renderer.
+
+### Lex — lettura e aggiornamento delle note del faldone
+
+La chat può leggere le note e sostituire il testo di una sezione dopo conferma. Lex, il salvataggio nativo e l'esportazione leggono il percorso dati dello studio. La scrittura verifica la revisione sotto lock, aggiorna soltanto la sezione specificata e mantiene l'archivio in caso di dati illeggibili. Chromium ha verificato nello studio di prova lo scambio di note con la rotta nativa, il rifiuto di una proposta obsoleta dopo un salvataggio nativo e la conservazione di un'altra sezione. Sono passati i test mirati sulle schede, le anagrafiche, i permessi e il renderer. Resta da controllare sullo studio effettivo se vi siano note storiche rimaste nel vecchio archivio globale, da attribuire allo studio prima del recupero.
+
+### Archivio storico delle note del faldone nell'installazione effettiva
+
+Controllo in sola lettura del servizio attivo sulla porta 8080. Riscontrate zero schede nell'archivio globale configurato e zero schede negli archivi dei due studi. Nessuna nota presente soltanto nell'archivio globale. Il controllo si è limitato a struttura, conteggi e corrispondenze tra chiavi.
+
+### Lex — note nel PDF nativo del faldone
+
+Il generatore tratta i titoli delle sezioni e il testo delle note come testo letterale, mantenendo i ritorni a capo. Chromium ha salvato una nota da Lex, individuato la scheda cliente e scaricato il PDF dall'azione proposta in chat. L'estrazione con pypdf ha verificato entrambe le sezioni, inclusi i caratteri speciali, e l'assenza del testo provvisorio respinto. Sono passati i 93 test mirati sulle schede Lex e sulle anagrafiche.
+
+### Lex — scaricamento ZIP della cartella cliente
+
+Il comando della chat seleziona il cliente per riferimento univoco e apre l'esportazione nativa, con opzione per includere i fascicoli archiviati. Lo ZIP contiene l'anagrafica strutturata, le schede dei fascicoli e i documenti disponibili; l'indice segnala i documenti non recuperabili. I nomi delle voci restano univoci e le letture restano entro i percorsi dello studio. Chromium ha scaricato entrambi gli ZIP nello studio di prova e il controllo del contenuto ha verificato l'anagrafica, la selezione dei fascicoli e i byte esatti, anche per il documento cifrato presente soltanto nello ZIP storico del fascicolo. Sono passati i test mirati sulle schede, le anagrafiche, i permessi e il renderer.
+
+### Lex — inviti del Portale Clienti
+
+La chat consulta gli inviti del cliente, prepara un invito per il fascicolo selezionato e revoca il singolo invito per ID dopo conferma. Usa il repository e il servizio operativi del Portale Clienti. Il link riservato resta nella funzione del pannello autenticato. Chromium ha verificato nello studio di prova il rifiuto dell'ufficio giudiziario errato, l'invito con durata selezionata, la rilettura nel pannello, la revoca e l'invalidazione del link pubblico. Un test SQLite ha verificato il rifiuto della revoca con stato obsoleto e che la lettura delle schede invito esclude le credenziali. Sono passati i test del portale, delle schede Lex e del widget. Sul servizio effettivo è stata controllata soltanto la presenza della configurazione di cifratura.
+
+### Lex — richieste documentali del Portale Clienti
+
+Lex consulta le richieste della pratica associata al fascicolo e, dopo conferma monouso, può usare il servizio nativo per creare una richiesta con titolo, descrizione, scadenza, formati e obbligatorietà. Chromium ha verificato nello studio di prova il rifiuto dell'ufficio giudiziario errato, l'assenza del record prima della conferma, il salvataggio sul fascicolo atteso, la facoltatività e la scadenza, la rilettura nel pannello e in chat e il rifiuto della conferma riutilizzata.
+
+### Lex — documenti ricevuti nel Portale Clienti
+
+Lex elenca i documenti del portale associati alla pratica del fascicolo e offre anteprima PDF, download, lettura paginata e sintesi. Il comando esplicito Portale Clienti convive con l'inventario già presente dei documenti telematici. Chromium ha caricato un PDF fittizio di due pagine da un invito del portale, verificato il documento associato al fascicolo, i byte dell'anteprima, il rifiuto dell'impronta errata, la lettura della seconda pagina e la sintesi dell'intervallo. Sono passati i test mirati del repository, dell'accesso al portale, delle schede Lex e del widget.
+
+### Lex — revisione dei documenti ricevuti nel Portale Clienti
+
+La chat può approvare o respingere un documento per ID e fascicolo, con nota e conferma monouso. La conferma riapplica permessi, funzionalità attiva, corrispondenza della pratica, stato e impronta. Il repository confronta anche la nota precedente durante il salvataggio. Chromium ha verificato nello studio di prova il rifiuto dell'ufficio giudiziario errato, l'invalidazione della proposta dopo una revisione nativa e il salvataggio di approvazione e rifiuto con nota. Un controllo SQLite ha confermato il blocco di una revisione obsoleta anche quando la nota precedente era cambiata nello stesso secondo.
+
+### Lex — storico ed esportazione delle conversazioni del Portale Clienti
+
+Lex legge la conversazione della pratica con paginazione cronologica e offre il download JSON dall'API nativa. L'esportazione usa l'intero storico della pratica, anche oltre il precedente limite di 200 elementi, con controllo della cartella e intestazione che disabilita la cache. Chromium ha verificato nello studio di prova l'accesso alla prima, seconda e ultima pagina, il file con tutti i 201 messaggi fittizi e l'ordine del primo e dell'ultimo record. Sono passati i test mirati sulle schede Lex, sul repository e sull'accesso al portale.
+
+### Lex — invio confermato nella conversazione del Portale Clienti
+
+Lex presenta destinatario, RG, ufficio giudiziario e testo prima di pubblicare il messaggio tramite il servizio nativo. La conferma è monouso e riapplica permessi di scrittura e associazione fra cliente e fascicolo. Chromium ha verificato nello studio di prova il rifiuto dell'ufficio errato, l'assenza del messaggio prima della conferma, il singolo record visibile dal lato cliente e dalla chat dello studio e il rifiuto del riuso della conferma. Sono passati i test mirati sulle schede Lex, sul repository, sull'accesso al portale e sul widget.
+
+### Lex — appuntamenti del Portale Clienti
+
+Lex consulta gli appuntamenti del fascicolo e può proporne uno con conferma esplicita, data, ora, durata e luogo. L'ora viene mostrata a Roma e salvata in UTC. Chromium ha verificato nello studio di prova il rifiuto dell'ufficio errato e di un orario inesistente nel passaggio all'ora legale, la creazione, il rifiuto del riuso della conferma e la rilettura in chat dell'esito confermato dal cliente. Un controllo SQLite ha verificato che la risposta del cliente si applica soltanto agli appuntamenti della pratica del suo invito. Sono passati i test mirati sulle schede Lex, sul repository, sull'accesso al portale e sul widget.
+
+### Lex — impostazioni del Portale Clienti
+
+Lex legge i valori correnti e consente a un amministratore di modificare durata degli inviti, limite di caricamento e preferenze supportate, con conferma monouso. Le preferenze memorizzate sono indicate accanto allo stato delle funzionalità configurate. Chromium ha verificato nello studio di prova il rifiuto di una proposta superata da un salvataggio nativo, l'aggiornamento dei valori scelti, la conservazione del fornitore e dei formati già presenti e la validità effettiva di 21 giorni applicata a un nuovo invito. Sono passati i test mirati sulle schede Lex, sul repository, sull'accesso al portale e sul widget.
+
+### Lex — riepiloghi finali del Portale Clienti
+
+Lex può preparare il riepilogo finale della pratica dopo conferma e consultare quelli già registrati. Il servizio nativo conta documenti, firme, messaggi, consensi e appuntamenti sull'intera pratica. Chromium ha verificato nello studio di prova il rifiuto dell'ufficio errato, l'assenza del riepilogo prima della conferma, il conteggio di tutti i 201 messaggi, la rilettura nel pannello e in chat e il rifiuto della conferma riutilizzata. Sono passati i test mirati sulle schede Lex, sul repository, sull'accesso al portale e sul widget.
+
+### Lex — richieste di firma del Portale Clienti
+
+Lex consulta lo stato delle richieste di firma e può predisporne una dopo conferma per un PDF del portale o un PDF archiviato nel fascicolo. Prima della conferma identifica cliente, fascicolo e documento, verifica l'impronta e valida la scadenza. Chromium ha verificato nello studio di prova entrambe le origini, l'associazione esatta del documento a ogni richiesta, la scadenza, i byte del PDF proveniente dal fascicolo e il rifiuto della conferma duplicata. Sono passati i test mirati sulle schede Lex, sul repository, sull'accesso al portale e sul widget.
+
+### Lex — registrazioni privacy del Portale Clienti
+
+Lex legge le registrazioni della pratica con stato, data e versione e recupera l'informativa e la dichiarazione associate a un ID consenso. È disponibile anche la lettura del testo corrente del portale. Chromium ha verificato nello studio di prova il testo storico e la dichiarazione salvati per una versione di collaudo, la lettura della versione corrente, il controllo dell'ufficio giudiziario e l'associazione al fascicolo selezionato. Sono passati i test mirati sulle schede Lex, sul repository, sulla privacy del portale e sul widget.
+
+### Lex — questionari, risposte e sondaggi del Portale Clienti
+
+Lex elenca i questionari e i sondaggi del fascicolo e mostra le risposte associate al singolo ID questionario. Chromium ha compilato un questionario e inviato un sondaggio dal lato cliente nello studio di prova. La chat ha riletto le due risposte, la valutazione di quattro su cinque e il commento, e ha respinto una ricerca presso l'ufficio giudiziario errato. Sono passati i test mirati sulle schede Lex, sul repository, sull'accesso al portale e sul widget.
+
+### Lex — nuova data e completamento di scadenze
+
+Lex può spostare una scadenza manuale e registrare il completamento con nota dopo conferma monouso. Le conferme verificano studio, utente, permessi, revisione e visibilità del fascicolo. Le scadenze con un calcolo associato aprono il modulo per la revisione del termine. Chromium ha verificato nello studio di prova il salvataggio della nuova data, il rifiuto della proposta di completamento ormai obsoleta, la conservazione della nota precedente e il completamento con una nuova nota. Sono passati i test mirati dello Scadenziario, delle schede Lex e del widget.
+
+### Parità Lex — creazione confermata di scadenze manuali (2026-12-02)
+
+- Dalla chat si può creare una scadenza manuale nello Scadenziario indicando titolo e data, con tipo, fascicolo, responsabile, descrizione e nota facoltativi. L'anteprima mostra il fascicolo, il R.G. e l'ufficio giudiziario prima del salvataggio. La conferma è monouso e ricontrolla permessi, studio, fascicolo e responsabile.
+- Chromium in studio sintetico: verificati data inesistente, ufficio errato, assenza di scritture prima della conferma, salvataggio dei campi, mancata duplicazione al riuso della conferma e creazione autonoma. Passati i test mirati dello Scadenziario, delle schede Lex, delle proiezioni calendario e del renderer.
+- Evidenza del checkout di collaudo. Il percorso per i termini calcolati richiede una verifica separata.
+
+### Parità Lex — creazione confermata di scadenze calcolate (2026-12-02)
+
+- La chat può creare una scadenza calcolata dalla data o data/ora dell'evento, dal preset o profilo dello Scadenziario e dal fascicolo esatto, con anticipo operativo facoltativo. Condivide il calcolatore e la preparazione dei campi persistenti con il modulo nativo. L'anteprima mostra il termine, la data operativa e il dettaglio del calcolo. La conferma ricalcola e confronta i dati prima di scrivere.
+- Chromium in studio sintetico: verificato il preset Appello (termine breve) con evento alle 13:30, fascicolo di Milano e anticipo operativo di tre giorni. Profilo, termine legale, termine operativo e traccia del record salvato coincidono con l'anteprima prodotta dal calcolatore nativo per gli stessi dati. Verificate anche le creazioni manuali già coperte.
+- La selezione delle regole locali dell'ufficio e delle relative fonti rimane da verificare separatamente.
+
+### Parità Lex — ufficio e regole locali del termine calcolato (2026-12-02)
+
+- La chat risolve nome e codice dell'ufficio dal repertorio IUSENTRA e li confronta con il fascicolo. La regola locale può includere patrono, giorno e mese, modalità operativa, fonte indicata, data di verifica indicata e impostazione dell'osservanza di ottobre. Identità e parametri sono mostrati in anteprima e ricalcolati alla conferma.
+- Chromium nello studio sintetico: al R.G. 345/2026 di Milano è stato rifiutato il Tribunale di Roma. La chiusura fittizia di un giorno ha modificato il termine come nel calcolatore nativo, con identici esito legale, anticipo operativo e persistenza del codice ufficio e del riferimento all'avviso di prova. Passati i test mirati dello Scadenziario, del repertorio uffici e del renderer.
+- Il collaudo ha usato il repertorio dell'applicazione e un avviso fittizio. La fonte e la data di verifica inserite sono dichiarate, e la conferma da fonte esterna resta una verifica distinta.
+
+### Parità Lex — eliminazione confermata di scadenze (2026-12-02)
+
+- «Elimina la scadenza ID … del fascicolo RG … presso …» individua una sola voce visibile e mostra titolo, stato, data, ID, fascicolo, R.G. e ufficio in anteprima. La conferma è monouso, verifica di nuovo permessi, revisione e dati del fascicolo e usa l'eliminazione, l'audit e la sincronizzazione nativi.
+- Chromium nello studio sintetico: verificati rifiuto del Tribunale di Roma con R.G. del fascicolo milanese, assenza di scritture prima della conferma, rifiuto dell'anteprima precedente dopo il completamento, eliminazione della sola voce completata selezionata e rifiuto del riuso della conferma. Passati i test mirati dello Scadenziario, delle proiezioni calendario e del renderer.
+
+### Parità Lex — modifica confermata dei dati di una scadenza (2026-12-02)
+
+- «Modifica la scadenza ID … del fascicolo RG … presso …; titolo …; descrizione …; note …; tipo …; perentoria sì» mostra valori prima e dopo e applica i soli campi indicati dopo verifica di permessi, revisione e dati del fascicolo. Il titolo manuale usa la provenienza nativa che lo protegge dalla riscrittura automatica.
+- Chromium nello studio sintetico: aggiornati cinque campi di una scadenza calcolata preservando evento, profilo, risultato e traccia del calcolo. Verificati anteprima senza scritture, ufficio errato e campi duplicati respinti, conferma monouso. Passati i test mirati dello Scadenziario, delle proiezioni calendario e del renderer.
+
+### Parità Lex — riassegnazione di scadenze (2026-12-02)
+
+- Si possono aggiornare o rimuovere dalla chat il responsabile e il fascicolo di una scadenza manuale. L'anteprima mostra il responsabile e il fascicolo prima e dopo, compresi R.G. e ufficio giudiziario. La conferma ricontrolla la visibilità e l'identità dei fascicoli, il responsabile attivo e la revisione della scadenza. La riassegnazione del fascicolo di un termine calcolato continua a richiedere la revisione del calcolo.
+- Chromium nello studio sintetico: verificati il rifiuto della destinazione ambigua con R.G. identico per Milano e Roma, il rifiuto del responsabile inesistente, l'assegnazione al fascicolo di Roma e al responsabile esatto, la successiva rimozione di entrambi e la protezione del termine calcolato. Passati i test mirati dello Scadenziario, delle proiezioni calendario e del renderer.
+
+### Parità Lex — ricalcolo al cambio di fascicolo (2026-12-02)
+
+- Una scadenza con evento origine e profilo nativo registrati può essere spostata da Lex con «fascicolo …; ricalcola sì». Il motore usa il fascicolo e l'ufficio di destinazione e mostra date prima e dopo, regola locale e traccia. Le impostazioni del vecchio ufficio non vengono riusate presso un altro ufficio. Alla conferma Lex verifica di nuovo identità, permessi, revisione ed esito del calcolo. Le fonti documentali e gli appuntamenti associati richiedono una verifica nel modulo.
+- Chromium nello studio sintetico: verificati cambio tra fascicoli con R.G. identico presso Milano e Roma, risultati legale e operativo coincidenti con il modulo nativo, rimozione della regola del vecchio ufficio, preservazione dell'evento originale e rifiuto del trasferimento di una scadenza con fonte PEC. Passati i test mirati dello Scadenziario, dei termini a ritroso, delle proiezioni calendario e del renderer.
+
+### Parità Lex — calcolo senza salvataggio e catalogo termini (2026-12-02)
+
+- «Elenca i preset dello Scadenziario» e «Mostra i profili dei termini» leggono i cataloghi nativi. «Calcola un termine dal …; giorni …; computo …» usa il calcolatore semplice. Con «preset …» o «profilo …» il calcolo usa anche il fascicolo, l'ufficio e le regole locali eventualmente indicati. La risposta riporta date e traccia senza avviare flussi di salvataggio.
+- Chromium nello studio sintetico: verificati catalogo, computo lavorativo semplice e termine a ritroso con fascicolo di Milano. Data legale e anticipo operativo coincidono con l'endpoint del modulo per gli stessi dati. Passati i test mirati dello Scadenziario, dei termini a ritroso e a mesi, e del renderer.
+
+### Parità Lex — lettura del dettaglio e della fonte delle scadenze (2026-12-02)
+
+- «Mostra la fonte della scadenza ID … del fascicolo RG … presso …» legge identificativi, stato, date, evento origine, nome del documento, passaggio registrato e traccia del calcolo da una singola scadenza visibile. Riusa il collegamento nativo alla fonte PEC o al documento del fascicolo, quando presente.
+- Chromium in studio sintetico: verificati il rifiuto dell'ufficio errato prima di mostrare alcun passaggio, la visualizzazione dell'estratto e della traccia, il collegamento alla PEC e l'identità byte per byte del PDF restituito con l'allegato originale nell'archivio PEC di prova. Passati i test mirati dello Scadenziario, delle schede Lex e del renderer.
+
+### Parità Lex — esportazione filtrata dello Scadenziario (2026-12-02)
+
+- «Esporta tutte le scadenze del cliente … dal … al … in CSV, PDF o iCal» applica la stessa selezione della consultazione Lex e usa il generatore nativo del formato richiesto. Il download ricalcola visibilità, cliente, periodo e vista al momento dell'apertura.
+- Chromium nello studio sintetico: selezione esatta del cliente omonimo tramite partita IVA e download nei tre formati. Verificato il contenuto dei tre file, incluso il testo estratto dal PDF. Tutti includono solo la scadenza richiesta, escludendo la scadenza fuori periodo e quella senza fascicolo. Passati i test mirati dello Scadenziario, delle API calendario, delle esportazioni e del renderer.
+
+### Parità Lex — completamento multiplo delle scadenze (2026-12-02)
+
+- «Completa le scadenze ID …, ID … del fascicolo RG … presso …; nota …» mostra ogni voce e registra l'intera selezione con una conferma monouso. Disponibilità, fascicolo e revisione sono ricontrollati per tutte le voci. Il repository usa una singola scrittura per il lotto e gli eventi di audit seguono il completamento.
+- Chromium nello studio sintetico: verificati ufficio errato, anteprima senza modifiche, rifiuto dell'intera selezione dopo uno spostamento, completamento di entrambe le voci con stessa data/ora, note conservate e riuso della conferma respinto. Test di concorrenza SQLite: un conflitto su una voce annulla anche la scrittura sull'altra. Passati i test mirati dello Scadenziario, delle proiezioni calendario e del renderer.
+
+### Parità Lex — lettura e registrazione dell'esito di udienza (2026-12-02)
+
+- «Registra esito udienza ID … del fascicolo RG … presso …; esito rinvio; rinvio …; termine “…” al … perentorio» mostra udienza, fascicolo, ufficio, esito e seguiti prima della conferma. «Mostra esito udienza ID …» rilegge l'esito, i termini, le note e il rinvio. La conferma ricontrolla preparazione, udienza e fascicolo, e usa il comando transazionale nativo negli studi con adozione SQL o il gestore nativo negli studi ancora sul flusso storico.
+- Chromium in studio sintetico sul flusso storico: verificati ufficio errato, anteprima senza modifiche, completamento dell'evento, data del rinvio, creazione del termine e rilettura della nota dalla chat. Test integrato SQL: verificati salvataggio con una revisione, effetti persistiti in Agenda, Scadenziario e fascicolo, e conferma monouso. Passati i test mirati di preparazione, consegna esito e avvio.
+
+### Parità Lex — avvio e riapertura di una preparazione udienza (2026-12-02)
+
+- «Prepara l’udienza del … del fascicolo RG … presso …» individua l'appuntamento per data e ora, oppure tramite ID. L'anteprima mostra il fascicolo, l'ufficio e l'evento. Alla conferma usa il comando nativo SQL ove adottato, altrimenti il gestore storico. Se già esiste una preparazione valida, Lex offre il collegamento al passo corrente. Nel percorso JSON la verifica e la scrittura finale dell'avvio condividono il lock nativo per evitare duplicati.
+- Chromium nello studio sintetico: verificati ufficio errato, omonimia di data, risoluzione tramite ora, assenza di scritture prima della conferma, associazione dell'appuntamento corretto, riapertura per ID e singola scheda persistita. Venti test mirati di avvio, runtime, collegamenti Agenda e API passati. La suite separata delle pagine classiche richiede aggiornamento del fixture e verifica del contratto HTML/JSON sugli errori.
+
+### Parità Lex — lettura e aggiornamento dei passi di preparazione udienza (2026-12-02)
+
+- «Mostra preparazione udienza ID …» legge stato dei passi, campi, checklist e verifiche. «Aggiorna preparazione udienza ID …; passo …» permette di aggiornare campi e stato di conferma. La stessa scheda consente di aggiungere un documento, cambiarne lo stato e registrare le verifiche. Il controllo dei dati riusa il comando nativo e la conferma verifica la revisione della preparazione.
+- Chromium nello studio sintetico: verificati ufficio errato, tipo cartolare, nota del quadro, verifica note scritte, nuovo documento impostato come pronto, strategia, controllo di partenza e collegamento al passo corrente. Passati i test mirati dei comandi, dei moduli, del runtime e delle API di preparazione.
+
+### Parità Lex — creazione e apertura del verbale della preparazione udienza (2026-12-02)
+
+- «Crea verbale preparazione udienza ID … del fascicolo RG … presso …» mostra il testo salvato e il fascicolo in anteprima. Dopo conferma rilegge la bozza, ricontrolla l'identità e usa la stessa scrittura dell'editor nativo in archivio SQL. «Mostra verbale preparazione udienza ID …» apre o scarica lo stesso DOCX associato.
+- Chromium in studio sintetico con scheda di preparazione simulata e documenti in SQL reale: verificati ufficio errato, nessun documento prima della conferma, unico DOCX collegato, download e riscontro delle righe nel DOCX. Test integrato dell'editor: rifiuto della bozza cambiata e riapertura dello stesso documento. Passati i test mirati dell'editor, delle API di preparazione, del runtime e del renderer.
+
+### Parità Lex — elenco, archiviazione ed eliminazione delle preparazioni d'udienza (2026-12-02)
+
+- «Elenca le preparazioni d’udienza [in corso|concluse|archiviate|tutte]» paginato può filtrare il fascicolo mediante ID oppure R.G. e ufficio giudiziario. Le azioni per archiviare ed eliminare chiedono conferma monouso e ricontrollano fascicolo e revisione. Nel flusso SQL usano i comandi nativi del repository.
+- Chromium nello studio sintetico: verificati filtro per fascicolo, rifiuto dell'ufficio errato, anteprima senza modifiche, passaggio da in corso ad archiviata e successiva eliminazione della preparazione. Test SQL integrato: archiviazione ed eliminazione della scheda di esito mantenendo i due eventi in Agenda e il termine generato nello Scadenziario. Passati i test mirati delle API, dell'avvio, del runtime, della consegna esito e del renderer.
+
+### Parità Lex — recupero della bozza dal collegamento alla preparazione (2026-12-02)
+
+- Una richiesta inviata tramite modulo classico che incontra conflitto o errore temporaneo mostra i dati inviati in una pagina di recupero. Quando il salvataggio non è confermato, la pagina consente di ripetere l'identico comando con la stessa revisione. Le richieste API continuano a ricevere il contratto JSON.
+- Chromium con studio SQLite sintetico e primo salvataggio forzato a errore temporaneo: testo e identificativo recuperati dalla pagina, secondo invio riuscito, una sola revisione persistita. Test mirati verificano anche escaping del testo in conflitto, assenza del pulsante di ripetizione per i rifiuti definitivi e preservazione delle risposte JSON.
+
+### Parità Lex — dettaglio appuntamento e udienza in Agenda (2026-12-02)
+
+- «Mostra i dettagli dell’udienza ID … del fascicolo RG … presso …» legge orario, stato, luogo, promemoria, note e collegamenti del singolo appuntamento visibile. Si può usare il titolo se univoco. Gli eventi chiusi restano consultabili nello storico e il collegamento operativo remoto usa il controllo nativo di Agenda.
+- Chromium nello studio sintetico: collaudati titolo ambiguo, ufficio errato, esattezza di orario, luogo, nota e URL verificato, e consultazione di un evento annullato senza apertura del link remoto non verificato. Passati i test mirati di Agenda, fonti, orari e collegamenti della preparazione.
+
+### Parità Lex — spostamento e cambio di stato in Agenda (2026-12-02)
+
+- «Sposta l’appuntamento ID … del fascicolo … al … alle …» e i comandi di stato possono essere confermati dalla chat. Lex ricontrolla fascicolo, permessi, revisione dell'appuntamento e sovrapposizioni al salvataggio, poi riusa gli allineamenti nativi tra Agenda e Scadenziario. Le anteprime mantengono il collegamento al modulo.
+- Chromium nello studio sintetico: verificati sovrapposizione respinta, proposta superata dopo cambio di stato, nuovo orario persistito, scadenza d'udienza spostata insieme all'evento e scollegata dopo annullamento. Passati i test mirati di Agenda, concorrenza, fuso orario, proiezioni calendario e schede Lex.
+
+### Parità Lex — creazione confermata di appuntamenti in Agenda (2026-12-02)
+
+- «Crea un appuntamento “…” il … alle … per … minuti» permette di salvare in Agenda con conferma dalla chat. Il fascicolo esatto porta con sé cliente, R.G. e ufficio giudiziario. Si possono indicare anche tipo, luogo, avvocato, promemoria e note. Prima della scrittura Lex ricontrolla identità, permessi, orario e sovrapposizioni.
+- Chromium nello studio sintetico: verificati ufficio errato, rifiuto del cliente omonimo con partita IVA diversa, anteprima senza modifiche, persistenza di tutti i campi forniti, conferma monouso e orario occupato respinto. Passati i test mirati di Agenda, collegamento fascicolo, orari e schede Lex.
+
+### Parità Lex — modifica dei campi ed eliminazione di appuntamenti (2026-12-02)
+
+- «Modifica l’appuntamento ID …; titolo …; luogo …; durata …; note …» consente la modifica di titolo, tipo, luogo, durata, avvocato, note e promemoria. Lex mostra prima e dopo e ricontrolla la revisione e le sovrapposizioni se cambia la durata. «Elimina l’appuntamento ID …» richiede il permesso nativo di eliminazione e una conferma monouso. Le scadenze collegate sono trattate come nel modulo Agenda.
+- Chromium nello studio sintetico: verificati ufficio errato, aggiornamento dei campi, svuotamento delle note, rifiuto della conferma superata, eliminazione della sola voce selezionata e conservazione della scadenza scollegata e dell'evento omonimo. Passati i test mirati di Agenda, revisioni, concorrenza, proiezioni calendario e schede Lex.
+
+### Parità Lex — riassegnazione dei collegamenti in Agenda (2026-12-02)
+
+- «Modifica l’appuntamento ID …; fascicolo RG … presso …» aggiorna insieme fascicolo, cliente, R.G. e ufficio giudiziario. Il cliente esplicito deve corrispondere al fascicolo. Prima della conferma Lex mostra la nuova associazione e rivalida le identità. Un collegamento a una scadenza o a una preparazione d'udienza richiede la revisione della dipendenza prima del cambio di fascicolo.
+- Chromium nello studio sintetico: verificati R.G. ambiguo senza ufficio, rifiuto del cliente omonimo con partita IVA diversa, cambio di fascicolo da Milano a Roma con identico R.G., cliente di destinazione e orario originario conservato. Verificato il rifiuto del trasferimento per l'evento con scadenza collegata. Passati i test mirati di Agenda, collegamenti udienza e schede Lex.
+
+### Parità Lex — controllo trasversale delle destinazioni e guida ai comandi (2026-12-02)
+
+- «Cosa posso fare in …?» mostra esempi di comandi diretti per i moduli censiti, filtrati per permessi, insieme alle operazioni e ai collegamenti del modulo. I flussi già collaudati includono Agenda, preparazione udienza, Scadenziario, ricerca della sentenza e generazione della procura.
+- Chromium nello studio sintetico: 70 destinazioni autorizzate, incluse tutte e cinque le voci iniziali e tutte le sezioni richieste. Ogni risultato della ricerca laterale ha trovato la destinazione corrispondente nell'indice Lex. Gli esempi erano visibili su otto destinazioni: due Agenda, due Fascicoli, una Clienti, tre Scadenze e Termini. Il conteggio degli esempi riguarda la guida e non determina la copertura operativa di un modulo.
+- Restano da censire e verificare sistematicamente le operazioni interne delle altre destinazioni e i flussi in produzione. Passati undici test di navigazione, TypeScript, build e confronto del bundle pubblicato con le sorgenti.
+
+### Parità Lex — riscontro anagrafico della sentenza archiviata (2026-12-02)
+
+- Accanto alla verifica dell'ufficio e del R.G., Lex confronta le parti riconosciute nell'epigrafe del PDF con il cliente del fascicolo. Se sono identificate entrambe le parti senza il cliente richiesto, oppure l'identificativo esplicito della parte con nome corrispondente è diverso dall'anagrafica, Lex blocca anteprima e sintesi. La risposta distingue il riscontro sul nominativo da quello sull'identificativo.
+- Chromium nello studio sintetico: tre sentenze archiviate con medesimi R.G., anno e ufficio giudiziario. Respinti il PDF di un altro cliente e quello con nominativo coincidente e codice fiscale discordante. Per la sentenza coerente verificati il riscontro anagrafico, il PDF originale byte per byte e la sintesi dai passaggi letti. Passati i test mirati di identità, fascicolo cliente e archivio letture. Prova svolta sui documenti locali.
+
+### Parità Lex — riscontro anagrafico delle sentenze ricevute via PEC (2026-12-02)
+
+- I PDF candidati nella casella PEC e negli EML del fascicolo passano entrambi dal confronto dell'epigrafe con l'anagrafica prima di apparire tra le scelte. La selezione per impronta riesegue il controllo, e la scheda indica quando l'identificativo fiscale letto coincide.
+- Chromium nello studio sintetico: quattro PDF con stesso cliente per nome, ufficio, R.G. e anno. Per ciascuno dei due archivi è stato escluso il PDF con codice fiscale discordante ed è stato aperto il PDF coerente, identico byte per byte all'originale. Passati i test mirati di identità, archivio, conservazione delle fonti firmate e renderer.
+
+### Parità Lex — evidenze della consultazione PolisWeb (2026-12-02)
+
+- Una consultazione univoca confronta anche le denominazioni complete dell’ufficio quando disponibili. Il test copre una denominazione incompatibile a parità di codice e un identificativo fiscale incompatibile a parità di nominativo. In entrambi i casi si interrompe prima del catalogo.
+- Il catalogo riporta l’identificativo ministeriale e l’eventuale coincidenza di numero e anno R.G. della riga, con nome, tipo e data di deposito se restituiti. La prova copre anche un anno discordante a parità di identificativo documento e l’assenza di aggiornamento dell’archivio.
+- Verificati 18 test mirati con risposte sintetiche. Il confronto dei byte con il PDF ministeriale e la consultazione autenticata del registro reale restano da collaudare.
+- In Chromium, la chat autenticata ha mostrato il riscontro fiscale, la coincidenza di ID documento e R.G., il nome restituito dal catalogo simulato e l’indicazione esplicita sul confronto dei byte. Indice Graphify aggiornato.
+
+### Parità Lex — anteprima della consultazione PolisWeb con smart card (2026-12-02)
+
+- La ricerca assistita esclude una denominazione completa incompatibile anche se coincide il codice ufficio. L’anteprima distingue il semplice riscontro dell’ID documento dalla coincidenza di numero e anno R.G. nei metadati della riga. Mostra nome, tipo e data se esposti e indica che il contenuto del PDF non è stato confrontato.
+- Typecheck e build Vite superati, provenienza del bundle verificata per 904 sorgenti e 330 asset. In Chromium, il comando con fascicolo e documento esatti apre il percorso in sola lettura con ufficio, R.G. e ID documento corretti, con profilo PKCS#11 simulato.
+- Rimangono da provare l’anteprima dopo la consultazione con Local Signer reale, il confronto anagrafico nel percorso assistito e l’identità del PDF ministeriale. Nessun aggiornamento all’installazione sulla porta 8080.
+
+### Parità Lex — cliente e fonte del catalogo con Local Signer (2026-12-02)
+
+- L’anteprima assistita controlla il fascicolo locale visibile e confronta cliente, ufficio, R.G., registro e identificativi disponibili. Confronta il codice fiscale o la partita IVA solo se l’anagrafica è leggibile dal profilo attivo. Un conflitto fiscale sospende il riscontro della sentenza.
+- Il riscontro documentale usa le righe della risposta assistita prima della fusione con il catalogo locale. Una voce presente soltanto nel catalogo aggregato non conferma la consultazione corrente.
+- Verificati 22 test mirati, typecheck, bundle e provenienza degli asset. Con sessione autenticata in Chromium e dati sintetici, l’API ha distinto cliente coincidente, omonimo con codice fiscale diverso, ufficio diverso e documento presente soltanto nel catalogo aggregato. Verificata anche l’apertura del wizard dalla chat.
+- Restano da verificare la scheda dopo la consultazione con Local Signer reale e il confronto con il PDF ministeriale. Installazione sulla porta 8080 non aggiornata.
+
+### Parità Lex — confronto binario con il PDF ministeriale (2026-12-02)
+
+- Dal comando Lex di verifica di una sentenza con ID ministeriale, il wizard in sola lettura trasmette l’ID documento anche senza modalità di importazione mirata. Verifica che il documento archiviato sia attivo, appartenga al fascicolo visibile e abbia lo stesso ID PolisWeb.
+- Con un solo esito di catalogo compatibile, il pulsante richiede l’originale al Local Signer e legge il file locale tramite la route di download protetta di IUSENTRA. Verifica identificativo, modalità originale e intestazione PDF prima di confrontare i byte. Rimangono distinti gli esiti di originali P7M. Il confronto non aggiunge o sostituisce documenti nel fascicolo.
+- Chromium con server di collaudo e Local Signer simulato ha percorso il comando nella chat, ricerca e anteprima, scarico e confronto. Verificati PDF identico, file con un byte cambiato e risposta con un altro ID. Passati 22 test mirati, typecheck, build e provenienza del bundle.
+- Restano da verificare la consultazione e lo scarico con smart card e PolisWeb reali. Installazione sulla porta 8080 non aggiornata.
+
+### Parità Lex — registrazione manuale in Ore lavorate (2026-12-02)
+
+- Lex registra minuti oppure ore intere con descrizione, data e opzione non fatturabile. Usa la data corrente in Italia quando omessa e l’utente autenticato. Per una voce collegata risolve un solo fascicolo visibile e riusa il cliente associato.
+- Chromium con dati sintetici ha registrato dalla chat 75 minuti non fatturabili in un fascicolo esplicito, ha aperto la voce in Ore lavorate e ha rifiutato una data impossibile. Il test JavaScript della chat è passato.
+- Passati 21 test timesheet. Tre test delle proposte restituivano 404 perché il caricatore fittizio dichiarava inesistente il fascicolo inserito nel database di collaudo. Il caricatore del test ora legge quel database. L’installazione sulla porta 8080 non è stata aggiornata.
+
+### Parità Lex — conferma stato delle voci Ore lavorate (2026-12-02)
+
+- Dalla chat si può validare, riaprire o annullare una voce identificata univocamente. La proposta è legata a utente, studio e revisione. Alla conferma Lex ricontrolla visibilità e revisione e usa la stessa scrittura del timesheet con audit. Le voci già fatturate sono protette.
+- Chromium con dati sintetici ha eseguito validazione, riapertura e annullamento, con stato finale visibile nella pagina nativa. Respinte una conferma riferita alla revisione precedente e la ripetizione di una conferma già usata.
+- Passati 40 test timesheet, inclusi quelli di concorrenza SQL, e i test JavaScript della chat. Installazione sulla porta 8080 non aggiornata.
+
+### Parità Lex — conferma e scarto delle proposte Ore lavorate (2026-12-02)
+
+- Lex risolve una proposta visibile per identificativo o descrizione univoca, mostra la decisione e chiede conferma. Il comando ammette correzioni a durata e descrizione e un motivo per lo scarto.
+- Chat e pagina usano lo stesso comando transazionale SQL, con verifica dei permessi sul fascicolo, titolarità attribuita all’operatore rilevato e audit. La prova in Chromium con dati sintetici ha verificato l’ambiguità fra due proposte omonime, la conferma da 12 a 20 minuti con descrizione modificata, la voce nella pagina nativa, il rifiuto del riuso e lo scarto con motivo.
+- Passati i 40 test timesheet, compresi i test SQL di concorrenza, e i test JavaScript della chat. Installazione sulla porta 8080 non aggiornata.
+
+### Parità Lex — timer operativo Ore lavorate (2026-12-02)
+
+- Lex consulta, avvia, modifica, mette in pausa, riprende o ferma il timer personale tramite i servizi della barra IUSENTRA. Verifica visibilità del fascicolo o del cliente prima di usare un collegamento. Lo scarto richiede una conferma legata all’utente, allo studio e al timer corrente.
+- Chromium con dati sintetici ha verificato l’avvio sul fascicolo esplicito, pausa, modifica di descrizione e tipo, ripresa, salvataggio in Ore lavorate e scarto dopo conferma. Stato letto anche dall’API della barra e voce finale visibile nella pagina nativa.
+- Passati i test della barra operativa e del timesheet e il test JavaScript della chat. Restano da collaudare gli arresti concorrenti e il recupero se il salvataggio si interrompe tra timer e voce Timesheet. Installazione sulla porta 8080 non aggiornata.
+
+### Parità Lex — arresto atomico del timer su SQL (2026-12-02)
+
+- Arresto, inserimento della voce e collegamento del timer vengono salvati nella stessa transazione dello studio. Arresti ripetuti restituiscono la voce già collegata. Lo scarto è persistito e un arresto successivo non può trasformarlo in una voce. Le altre modifiche SQL aggiornano il singolo timer e rifiutano uno snapshot superato.
+- Passati 29 test mirati. Le prove SQLite hanno verificato arresti concorrenti, rollback dopo la scrittura della voce, scarto persistente e recupero di una voce storica senza collegamento, senza duplicarla.
+- L’atomicità è verificata su SQLite. Il percorso storico JSON mantiene la persistenza precedente. L’installazione sulla porta 8080 non è stata aggiornata.
+- La copia di collaudo può risolvere due archivi SQLite distinti. In questo caso il timer conserva la registrazione in sospeso e la voce ha un identificativo deterministico. Un nuovo arresto recupera la voce dopo un collegamento interrotto. Un test dedicato ha simulato l’interruzione dopo l’inserimento e verificato il recupero con una sola voce.
+- Chromium ha inoltre verificato il ciclo della chat e due richieste HTTP di arresto concorrenti per il timer avviato da Lex. Entrambe hanno restituito la stessa voce, poi aperta nella pagina IUSENTRA.
+
+### Parità Lex — recupero del timer negli archivi JSON storici (2026-12-02)
+
+- Timer e voci JSON salvano solo il record modificato dopo rilettura sotto lock, mantenendo le altre voci. L’arresto riusa l’identificativo deterministico e rende recuperabile il collegamento se una delle scritture si interrompe.
+- Passati 30 test mirati, inclusi arresti JSON concorrenti, recupero dopo un collegamento interrotto e preservazione di una voce manuale scritta da uno snapshot precedente. Il percorso SQL di salvataggio a più voci mantiene la semantica transazionale.
+- Ripetuto il ciclo del timer in Chromium con archivi SQLite di collaudo, inclusi la registrazione e lo scarto dalla chat e due arresti HTTP concorrenti. Il JSON è verificato al livello dei repository. PostgreSQL e l’installazione sulla porta 8080 restano da collaudare.
+
+### Parità Lex — dettaglio e azioni di Priorità dello studio (2026-12-02)
+
+- Lex filtra la coda nativa per fascicolo visibile, area e fascia. Dal risultato apre una priorità esatta e mostra i collegamenti operativi, il fascicolo e i riferimenti disponibili.
+- Dalla priorità di scadenza si apre la proposta di completamento già protetta da conferma. La PEC può essere segnata come letta dalla sua scheda usando la stessa funzione della pagina nativa e il controllo della casella in arrivo.
+- Chromium con dati sintetici ha verificato il filtro che esclude il termine di domani, il dettaglio, la proposta che lascia aperta la scadenza fino alla conferma, il collegamento alla PEC e la rimozione dalla coda della sola PEC selezionata. Passati 14 test mirati e il test JavaScript della chat.
+- Installazione sulla porta 8080 non aggiornata.
+- Ripetuta la prova fino alla conferma del termine. Prima del clic la voce era ancora in coda, dopo la conferma la stessa voce scompariva dal quadro nativo.
+
+### Parità Lex — ricerca per tipo e fascicolo (2026-12-02)
+
+- «Cerca nello studio … solo in documenti nel fascicolo ID …» applica i filtri al motore dell’indice prima del limite, sia per la ricerca a testo pieno sia per il ripiego LIKE. La pagina nativa riusa i filtri quando viene aperta dalla chat e consente di rimuovere il fascicolo selezionato. L’API verifica l’accesso al fascicolo.
+- Passati cinque test dell’indice, il test JavaScript della chat, typecheck, build e provenienza degli asset. Chromium con due fascicoli sintetici ha verificato l’esclusione del documento estraneo, la riapertura con i filtri e la ricomparsa del documento dopo rimozione del filtro fascicolo.
+- Installazione sulla porta 8080 non aggiornata.
+
+### Parità Lex — ricostruzione dell’indice di Ricerca Studio (2026-12-02)
+
+- «Aggiorna l’indice di Ricerca Studio» chiede una conferma monouso legata a utente e studio. Lex e la pagina condividono ricostruzione, blocco e intervallo minimo tra le richieste. Se l’apertura dell’indice fallisce, il blocco viene rilasciato.
+- Chromium con dati sintetici ha verificato che il documento manca dall’indice prima della conferma, compare dopo e che l’API nativa rifiuta una ricostruzione immediata con HTTP 429. Verificato anche il rifiuto della ripetizione della conferma.
+- Installazione sulla porta 8080 non aggiornata.
+- Passati dieci test mirati, inclusa la riapertura del servizio dopo un errore in apertura dell’indice, e il test JavaScript della chat.
+
+### Parità Lex — aggiornamento delle attività di Oggi (2026-12-02)
+
+- Lex espone l’ID attività e consente di accettare, avviare, completare, rinviare, rifiutare o delegare dalla chat. Il rinvio richiede una data futura, il rifiuto può includere una motivazione e la delega richiede un operatore attivo. La conferma è legata a utente, studio e revisione della voce. La scrittura usa lo stesso servizio della pagina e verifica la revisione anche nell’aggiornamento SQL.
+- Chromium con dati sintetici ha verificato le sei transizioni nella fonte nativa, il rifiuto di una conferma superata e il rifiuto di agire dopo la delega. Passati 47 test di API, repository e permessi del piano e il test JavaScript della chat.
+- Le proposte applicative del piano restano da coprire dalla chat. Installazione sulla porta 8080 non aggiornata.
+
+### Parità Lex — proposte applicative dal piano di Oggi (2026-12-02)
+
+- Dall’ID di un’attività visibile Lex può proporre compito, scadenza, appuntamento o bozza PEC. Usa i controlli di abilitazione della pagina, la conferma legata alla revisione e lo stesso servizio di creazione delle proposte. La bozza resta nella coda di approvazione.
+- Chromium con funzioni abilitate nello studio sintetico ha verificato tutte e quattro le proposte. Prima della conferma la coda non cambia. Dopo la conferma compare la proposta con il titolo richiesto. Lo stato dell’attività originale resta invariato.
+- Installazione sulla porta 8080 non aggiornata.
+- Passati 47 test del piano giornaliero e il test JavaScript della chat.
+
+### Parità Lex — dettaglio e fonti di Oggi (2026-12-02)
+
+- «Dettaglio e fonti» apre l’attività esatta dalla chat, legge motivo, priorità e stato e usa il risolutore delle fonti della pagina Oggi. Le fonti documentali del fascicolo richiedono un documento attivo e visibile. Il PDF esatto apre il visualizzatore interno; per PEC e altre schede è disponibile il collegamento al lettore nativo.
+- Chromium con dati sintetici ha verificato l’anteprima PDF identica all’originale, il rifiuto dell’ID assegnato a un altro operatore e il messaggio per un’attività priva di fonti consultabili. Passati 20 test di fonti, serializzazione e autorizzazioni e il test JavaScript della chat.
+- Installazione sulla porta 8080 non aggiornata.
+
+### Parità Lex — richiesta e stato dell’aggiornamento di Oggi (2026-12-02)
+
+- «Aggiorna il piano del giorno» usa la stessa coda e lo stesso scheduler della pagina. La ricostruzione completa richiede un profilo amministrativo, come nella pagina. Ogni richiesta espone l’ID per leggere lo stato registrato nello studio.
+- Passati 15 test mirati su aggiornamenti e scheduler e il test JavaScript della chat. Il collaudo Chromium ha verificato l’accodamento, lo stesso ID nell’API e lo stato in coda. Il completamento da parte di un worker reale non è stato osservato in questa prova.
+- Installazione sulla porta 8080 non aggiornata.
+- Prova completa successiva in Chromium. Lex ha accodato il piano di domani e la pagina ha restituito lo stesso ID in stato `queued`. Eseguito il codice nativo del worker su uno studio SQLite isolato, senza attendere la pianificazione periodica. Il job è terminato in stato `done`, con data richiesta e orario di conclusione. La chat ha mostrato «il piano è pronto» e l’API ha restituito lo snapshot della data richiesta in stato `pronto`.
+
+### Parità Lex — copertura delle fonti di Oggi (2026-12-02)
+
+- «Controlla la copertura delle fonti» dalla chat legge lo snapshot del giorno e gli ultimi esiti registrati dalle fonti dello studio. Mostra due campi distinti e, se presente, la data dell’ultima lettura riuscita. Applica i permessi della fonte e omette errori tecnici e filigrane.
+- Chromium con dati sintetici ha verificato Agenda disponibile, PEC da aggiornare nello snapshot con ultima lettura in errore, data senza piano e omissione del dettaglio tecnico. Installazione sulla porta 8080 non aggiornata.
+- Passati 20 test di serializzazione, fonti e autorizzazioni e il test JavaScript della chat.
+
+### Parità Lex — anteprima del piano di Oggi (2026-12-02)
+
+- «Mostra anteprima» è disponibile quando manca lo snapshot e la data cade nella finestra del modulo Oggi. Lex usa il calcolo nativo in sola lettura, mostra fonti e impegni visibili e indica che l’anteprima non è salvata. Gli identificativi provvisori non offrono azioni destinate alle attività persistenti.
+- Chromium con dati sintetici ha verificato la riunione registrata nell’Agenda di domani, il piano ancora non generato dopo l’anteprima e il rifiuto di una data oltre sette giorni. Passati quattro test di anteprima e snapshot e il test JavaScript della chat.
+- Installazione sulla porta 8080 non aggiornata.
+
+### Parità Lex — arretrato del piano di Oggi (2026-12-02)
+
+- «Mostra le attività arretrate» apre nella chat la coda personale per la data richiesta, con paginazione nativa e collegamenti al dettaglio e alle fonti. La query verifica assegnazione e visibilità. Il cursore aggiunge l’ID per non perdere attività che condividono priorità e posizione.
+- Chromium con dieci attività sintetiche a parità di priorità e posizione ha verificato due pagine con le stesse voci dell’API, senza ripetizioni, e l’esclusione di un altro operatore. Passati tre test mirati, incluso il caso della posizione condivisa, e il test JavaScript della chat.
+- Installazione sulla porta 8080 non aggiornata.
+
+### Parità Lex — Coda della Panoramica (2026-12-02)
+
+Lex legge «Da lavorare adesso» dal quadro nativo, conserva l’ordine della coda e apre il dettaglio per ID. Verifica sui registri correnti le voci di Agenda, Scadenziario, PEC e preventivi. Le altre destinazioni restano da integrare. Per una scadenza verificata il dettaglio propone il comando nativo di completamento, soggetto a conferma.
+
+Verifica nel tenant sintetico su porta 18747 con Chromium, confrontando i link e l’ordine con l’API del cruscotto e aprendo un appuntamento per ID. Passati i cinque test di ordinamento della coda nativa, il test del renderer e git diff --check. Installazione su porta 8080 invariata.
+
+### Parità Lex — Schede della Panoramica (2026-12-02)
+
+Lex legge Agenda, PEC, Email ordinarie, Conferimenti mancanti e Fascicoli prioritari dal cruscotto nativo. Conserva l'ordine e i collegamenti originali e consente di selezionare un ID all'interno di una scheda, previa verifica del record e dei permessi.
+
+Verifica Chromium con coda, Agenda, PEC e ID inesistente su tenant sintetico. Superati 13 test Python di Panoramica e coda, il test del renderer e git diff --check. Verifica diretta delle altre tre schede ancora da eseguire.
+
+Completata la verifica diretta in Chromium delle tre schede sul tenant sintetico. Email ordinaria SQL OR33, preventivo accettato senza conferimento e fascicolo con termine prioritario e indice Workspace materializzato restituiscono via chat lo stesso ID e collegamento dell'API nativa. Ripetuti anche i casi Agenda, PEC, coda e ID inesistente. Nessun aggiornamento distribuito su porta 8080.
+
+### Parità Lex — Messaggi dei clienti in Panoramica (2026-12-02)
+
+La scheda usa le voci native e verifica la visibilità attraverso lo stesso storico della pagina Messaggi. Il dettaglio per ID apre il testo integrale in Lex. Verificati in Chromium elenco, collegamento, azione per il testo e omissione di un messaggio collegato a un fascicolo irreperibile. Rieseguite le verifiche delle altre schede integrate. Collaudo su porta 18747.
+
+### Parità Lex — Distribuzione scadenze in Panoramica (2026-12-02)
+
+Lex legge i conteggi e le percentuali delle quattro fasce dal cruscotto nativo, con i permessi di Scadenziario, Fascicoli e accesso globale ai clienti richiesti per consultare i totali dello studio. In Chromium verificata la corrispondenza di ciascuna fascia con il payload nativo, inclusi due valori al 50% e due a zero, su tenant sintetico. Passati i test del renderer e di Panoramica e coda.
+
+### Parità Lex — Riepilogo economico in Panoramica (2026-12-02)
+
+Lex legge Fatturato mese, Incassi mese, Da incassare e Ore lavorate dall'API nativa, applica i permessi dei moduli e segnala le fonti degradate. Chromium ha confrontato tutte le quattro schede con il cruscotto del tenant sintetico, incluso un tempo lavorato di 90 minuti. L'installazione su porta 8080 non è stata aggiornata.
+
+### Parità Lex — Incassi da seguire in Panoramica (2026-12-02)
+
+Lex legge la scheda usando l'ordine nativo e conferma dal registro lo stato aperto, la parcella e la visibilità di cliente e fascicolo. In Chromium verificati dettaglio per ID, descrizione con importo, collegamento alla registrazione incasso e stato invariato dopo l'apertura, su una parcella emessa in un tenant sintetico. La registrazione di un incasso via chat rimane da integrare.
+
+### Parità Lex — Registrazione di un incasso (2026-12-02)
+
+Lex prepara la registrazione per ID parcella, importo, data effettiva e metodo. Dopo la conferma esplicita usa il repository SQL nativo di Prima nota con revisione del saldo e chiave idempotente. Il contesto di conferma lega studio, operatore e documento.
+
+Verificati in Chromium su tenant sintetico con Prima nota adottata e registro incassi preparato: proposta senza scrittura, registrazione di € 40,25, aggiornamento del residuo e ripetizione della stessa conferma con un solo movimento. Installazione su porta 8080 non aggiornata.
+
+### Parità Lex — Movimenti e storno degli incassi (2026-12-02)
+
+Lex elenca i movimenti per ID parcella e prepara lo storno per ID movimento, data e motivo. Usa la stessa revisione e lo stesso comando atomico del registro nativo. Verificati in Chromium su tenant sintetico: consultazione dell'ID, preparazione senza scrittura, storno effettivo con collegamento all'originale, ripristino del residuo, ripetizione idempotente della conferma e rifiuto di un nuovo storno sullo stesso movimento. Installazione su porta 8080 non aggiornata.
+
+### Parità Lex — Saldo della parcella e paginazione incassi (2026-12-02)
+
+Dal dettaglio Incassi da seguire in Panoramica si apre in chat il riepilogo di netto, incassato, residuo e movimenti nativi. Collaudo Chromium con il comando dalla scheda e nove movimenti nel registro, navigando alla seconda pagina. Ripetuti anche registrazione, ripetizione idempotente e storno in Prima nota.
+
+### Parità Lex — Presìdi di notifica in Panoramica (2026-12-02)
+
+Lex usa la scheda nativa dei presìdi aperti, verifica permessi, attivazione del registro e visibilità del fascicolo. Dal dettaglio per ID apre la consultazione dei destinatari e delle prove registrate. In Chromium verificati il collegamento nativo, l'esclusione di un presidio con fascicolo irreperibile e il destinatario nel dettaglio chat. Collaudo su tenant sintetico.
+
+### Parità Lex — Anagrafiche da completare in Panoramica (2026-12-02)
+
+Lex legge la percentuale complessiva, il totale da completare e i conteggi Clienti e Soggetti dall'API nativa. Se una fonte è degradata mostra il dato disponibile e sospende i totali. Verificati in Chromium su tenant sintetico i quattro valori corrispondenti all'API con clienti incompleti e un soggetto incompleto creato dal percorso nativo.
+
+### Parità Lex — Azioni urgenti di oggi in Panoramica (2026-12-02)
+
+Lex legge la scheda nativa Azioni urgenti di oggi e apre le singole voci per ID. Le azioni aggregate richiedono i permessi dei moduli e accesso globale ai clienti. Verificati in Chromium, su tenant sintetico, titolo, testo, collegamento e dettaglio dell'azione aggregata Scadenziario. Le varianti con destinazione Agenda, Impostazioni calendario e Fascicoli restano da collaudare direttamente.
+
+Completata la verifica in Chromium delle azioni native Agenda, Impostazioni calendario, elenco Fascicoli attenzionati e filtro R.G. per pratiche doppie. Il collaudo usa due snapshot sintetici serializzati dal servizio nativo. Aggiunto il collegamento aggregato /fascicoli, che la serializzazione del cruscotto usa al posto del riferimento puntuale della pratica attenzionata.
+
+### Parità Lex — Suggerimenti in Panoramica (2026-12-02)
+
+Lex usa i suggerimenti emessi dal cruscotto e propone il comando di consultazione pertinente quando l'utente dispone dei permessi. Verificati in Chromium ordine e testo dei tre suggerimenti nativi e l'apertura della scheda Anagrafiche da completare a partire dal suggerimento. Collaudo su tenant sintetico.
+
+Dal dettaglio di Conferimenti mancanti Lex apre preventivo e proposta di conferimento per ID esatto. In Chromium verificati il modulo precompilato con l'ID del preventivo accettato e l'assenza di un conferimento registrato dopo la sola apertura della proposta.
+
+Verificato end-to-end in Chromium il salvataggio dal modulo aperto dalla chat. Il conferimento reale nel tenant sintetico conserva l'ID del preventivo esatto, resta senza firma e rimuove correttamente la voce dalla scheda Conferimenti mancanti. Il salvataggio è avvenuto nel modulo nativo.
+
+### Parità Lex — Salvataggio del conferimento in chat (2026-12-02)
+
+Lex propone il salvataggio per ID preventivo, data e avvocato referente. Rilegge la revisione e usa il servizio nativo alla conferma. In Chromium verificati proposta senza salvataggio, persistenza, associazione, assenza di firma e di attestazione dell'informativa, aggiornamento della scheda e recupero ripetendo la stessa conferma. La serializzazione copre le conferme Lex sullo stesso archivio; la concorrenza con salvataggi da altri percorsi non è stata collaudata.
+
+### Parità Lex — Registrazione della firma già apposta in studio (2026-12-02)
+
+Lex prepara la registrazione per ID conferimento e, su conferma esplicita, richiama la procedura nativa con controllo della revisione. In Chromium verificati lo stato prima della conferma, il metodo STUDIO dopo la conferma e la ripetizione senza alterare il conferimento. Collaudo su tenant sintetico con anagrafica incompleta; l'apertura automatica del fascicolo dopo questa conferma non è stata collaudata.
+
+Verificata anche l'apertura automatica con anagrafica sintetica completa. Dopo la conferma in chat, l'API del conferimento riporta il fascicolo del cliente corretto, Lex espone lo stesso collegamento e la pagina risponde correttamente. Ripetendo la conferma, il conferimento conserva lo stesso fascicolo.
+
+L'evento di audit della firma in studio è ora scritto dalla procedura comune a Lex, API e vista nativa. Verificato con Chromium e lo storico del tenant sintetico un unico evento con operatore e ID conferimento corretti dopo conferma e ripetizione.
+
+Dall'esito del salvataggio in Lex si può preparare la registrazione di una firma già apposta sullo stesso conferimento. Il comando usa l'ID del record salvato ed è disponibile anche quando si recupera una conferma ripetuta, finché manca la firma. Verificata in Chromium la transizione con il pulsante, la conferma separata e l'esito nativo.
+
+Verificata in Chromium la revisione della firma: una modifica allo stato del conferimento dal percorso nativo dopo la proposta fa rifiutare la vecchia conferma senza firmare. La nuova proposta registra la firma sulla revisione corrente e produce un solo evento di audit.
+
+### Parità Lex — Accettazione del preventivo in studio (2026-12-02)
+
+Lex usa la procedura nativa, previa verifica di permessi, revisione e conferma esplicita di un'accettazione già espressa. In Chromium verificati il preventivo inviato prima della conferma, il conferimento collegato e in attesa di firma dopo la conferma, e la ripetizione senza nuova registrazione. Il caso con anagrafica incompleta resta da collaudare dalla chat.
+
+Verificata in Chromium anche l'accettazione con anagrafica incompleta. Il preventivo passa ad ACCETTATO, il conferimento resta tra quelli da predisporre e la risposta espone i campi mancanti e il collegamento alla modifica del cliente esatto.
+
+La proposta di accettazione mostra anche totale e stato del preventivo. Quando il gestionale crea il conferimento, Lex verifica il collegamento al preventivo e al cliente e permette di aprire la proposta di registrazione della firma già apposta. Il collaudo Chromium verifica che tale apertura mantenga il nuovo conferimento non firmato fino alla conferma separata.
+
+Verificate in Chromium le formule «Registra l’accettazione in studio del preventivo ID …» e «Annota la firma già apposta del conferimento ID …». Entrambe aprono la proposta direttamente nella chat e richiedono la conferma separata.
+
+Il menu di aiuto di Lex include esempi operativi per Panoramica, Preventivi e Incassi e pagamenti. Gli esempi di scrittura richiedono i permessi di lettura e scrittura del modulo. Verificati il filtro dei permessi, gli URL con barra finale e gli 11 test di navigazione. Modifica nel sorgente frontend del collaudo.
+
+### Parità Lex — Identità delle voci del catalogo PolisWeb (2026-12-02)
+
+Per riscontrare o proporre l'acquisizione di una sentenza, Lex richiede il codice ufficio esplicito sulla voce del catalogo e la corrispondenza del subprocedimento. Verificati codice mancante e discordante, registro discordante e separazione tra procedimento principale e subprocedimento. Passati 15 test PolisWeb e ufficio giudiziario. Il riscontro reale autenticato e il rilascio su porta 8080 restano da verificare.
+
+Verificato anche il flusso Chromium sul catalogo sintetico. A parità di R.G., Lex propone solo l'ID del documento con ufficio, registro e subprocedimento corrispondenti. L'acquisizione conserva codice ufficio e subprocedimento nel collegamento. Se il PDF è ancora da acquisire, la richiesta di sintesi restituisce lo stesso percorso di acquisizione.
+
+Rieseguito in Chromium con PDF sintetici il percorso completo di anteprima e sintesi per cliente, R.G., anno e ufficio, da fascicolo e da PEC. Anteprima, lettore, download e richiesta di sintesi restano legati all'impronta del PDF scelto. Dopo una sostituzione del PDF, i riferimenti obsoleti sono rifiutati e la nuova versione è raggiungibile. Il download coincide byte per byte con l'originale di collaudo.
+
+Il comando PolisWeb dalla scheda della sentenza conserva l'impronta del PDF. In Chromium verificati il riscontro simulato con l'impronta giusta e il rifiuto di un'impronta discordante prima della consultazione. Il percorso assistito propaga l'impronta all'URL di download protetto; la nuova propagazione non è stata collaudata su smart card reale.
+
+Verificata in Chromium la propagazione dell'impronta con una build isolata del frontend e un Local Signer simulato. La stessa SHA-256 compare nel collegamento della chat, nella richiesta al server e nel download del PDF archiviato. Verificati confronto identico byte per byte, divergenza di un byte e risposta con ID documento errato.
+
+Verificata la disponibilità locale per il collaudo reale PolisWeb. Windows non ha riportato un lettore o una smart card presenti, il servizio Smart Card era arrestato e non risultava un listener Local Signer sulla porta 27272. Rieseguito indipendentemente in Chromium il collaudo sintetico della procura: generazione usando l'anagrafica, salvataggio dopo conferma nel fascicolo, riapertura nell'editor e assenza di duplicazione al riuso della conferma.
+
+Rieseguito in Chromium, sul checkout corrente, il collaudo della procura societaria. Due omonime sono distinte per partita IVA e la bozza usa solo sede, legale rappresentante e codice fiscale del soggetto selezionato. Verificati salvataggio confermato nel fascicolo, riapertura e mancata duplicazione al riuso.
+
+### Parità Lex — Dettaglio del Registro attività degli utenti (2026-12-02)
+
+Lex riconosce l'etichetta del menu, mostra gli ID dei record dell'audit nativo e apre i dettagli per ID con permesso audit.leggi. In Chromium verificati il recupero del record nativo di creazione del conferimento con l'operatore corretto, l'apertura dalla scheda e la risposta per un ID inesistente.
+
+Dal Registro attività Lex apre l'esportazione CSV nativa con filtri di operatore, azione e periodo. In Chromium verificati URL filtrato, inclusione dell'intera data finale e contenuto del CSV con l'evento di firma del conferimento corretto ed esclusione dell'evento di creazione.
+
+### Parità Lex — Consultazione del Registro dei trattamenti (2026-12-02)
+
+Lex legge la proiezione nativa del registro con permesso utenti.leggi, lista paginata e dettaglio per ID. In Chromium verificati apertura dall'elenco, corrispondenza di finalità, base giuridica, conservazione e misure di sicurezza, oltre alla gestione di un ID inesistente. La scrittura dalla chat resta da integrare.
+
+Lex ora propone e salva un trattamento con permessi utenti.leggi e admin.configura. Usa il repository nativo, registra l'audit e recupera la voce tramite lo stesso ID ripetendo la conferma. Verificati in Chromium proposta senza scrittura, creazione, conservazione, stato del trasferimento extra UE e ripetizione senza duplicati. Scritture simultanee da percorsi diversi ed eliminazione dalla chat restano da collaudare o integrare.
+
+Il repository dei trattamenti rilegge l'archivio sotto lock prima di creazione, modifica o eliminazione. Verificati due salvataggi su istanze già aperte del registro JSON e il collaudo Chromium con conferma da Lex e invio simultaneo del modulo nativo. Entrambe le voci sono presenti una sola volta. Il lock è condiviso dai processi che usano lo stesso percorso di registro.
+
+Lex elimina un trattamento per ID solo dopo conferma esplicita e controllo della revisione sotto lock. Verificati in Chromium persistenza prima della conferma, eliminazione della sola voce selezionata, ripetizione del comando e rifiuto della vecchia conferma di creazione dopo l'eliminazione via Lex. Verificato a livello repository il rifiuto di una revisione superata.
+
+La conferma Lex di creazione conserva l'esito anche dopo un'eliminazione dal modulo nativo. Verificato in Chromium che ripetere la conferma originale segnala la voce assente e non la ricrea.
+
+L'aiuto dei sottomenu Audit e Registro dei trattamenti espone i comandi collaudati per lettura, dettaglio, esportazione e scrittura. Verificati dal test di navigazione il filtraggio per ruolo, i collegamenti con query e quelli con barra finale. Modifica nel sorgente frontend.
+
+Lex espone il riepilogo nativo del Registro dei trattamenti e filtra l'elenco per stato, trasferimenti extra UE, segnalazioni o misure mancanti. Verificati in Chromium totale, conteggio extra UE, conteggio delle segnalazioni e apertura del filtro extra UE dal riepilogo.
+
+### Parità Lex — Permessi personalizzati (2026-12-02)
+
+Lex legge permessi aggiunti, negati ed effettivi dal servizio Profili. In Chromium verificato sul profilo sintetico che il permesso negato compare nella sezione corretta ed è assente dagli effettivi. La scrittura nativa POST profili ha rifiutato il parametro userId nel collaudo; la personalizzazione di prova è stata predisposta dal repository del tenant sintetico. La scrittura dalla chat resta da integrare.
+
+Corretto il contratto di trasporto Profili: il frontend invia targetUserId per il soggetto da modificare, l'operatore resta quello autenticato e il filtro dei parametri riservati resta attivo. Passati 25 test Profili e collaudo con API autenticata, modifica effettiva del profilo sintetico e rilettura dalla chat. Il clic sul modulo con la nuova build non è stato collaudato.
+
+Verificato in Chromium anche il clic su Salva permessi dal modulo Profili con build frontend isolata. La richiesta invia targetUserId, l'API risponde 200 e il permesso rimosso è assente dagli effettivi nella rilettura nativa del profilo sintetico.
+
+### Modifica puntuale dei permessi da Lex — collaudo isolato 2026-12-02
+
+Chromium ha verificato che la proposta lascia intatta la configurazione, la conferma nega `agenda.scrivi` mantenendo il diniego preesistente su `agenda.elimina` e la ripetizione della stessa conferma viene respinta dopo il cambiamento. La scheda nativa restituisce gli override e il permesso effettivo attesi. Passano i 25 test di `tests/test_profili.py` e il test di rendering JavaScript. Un secondo collaudo Chromium ha verificato la concessione di `fascicoli.scrivi` a un utente Segreteria e il ripristino del profilo base: dopo ogni conferma la scheda nativa mostra il valore effettivo atteso e conserva il diniego preesistente su `agenda.scrivi`. Chromium ha verificato anche che una scrittura completata dal modulo nativo dopo la proposta Lex invalida la conferma in sospeso e conserva integralmente i dati nativi. Resta da verificare la sovrapposizione di due scritture nello stesso intervallo tra lettura e salvataggio.
+
+Il servizio di scrittura Profili ora serializza le richieste della scheda e di Lex per archivio utenti. La conferma confronta la configurazione precedente dopo aver acquisito il lock e prima del salvataggio. I 25 test Profili e il flusso Chromium descritto sopra passano dopo la modifica. Il lock riguarda questo servizio e la prova Chromium esegue le scritture in ordine controllato.
+
+Il test di regressione in `tests/test_profili.py` accavalla due chiamate al servizio sullo stesso utente: il salvataggio nativo si ferma prima della persistenza mentre la conferma Lex raggiunge il lock. La conferma riparte dopo il salvataggio, rileva la configurazione aggiornata e viene respinta. Il diniego nativo persiste e il permesso extra richiesto da Lex non viene assegnato. Passano tutti i 26 test Profili. Il test copre due thread con archivio locale nello stesso processo.
+
+### Parità Lex — Matrice dei ruoli per permesso
+
+Il comando «Quali ruoli hanno il permesso fascicoli.scrivi?» legge la matrice del servizio Profili tramite il permesso utenti.leggi. Chromium ha confrontato il risultato per tutti e sei i ruoli con la risposta del modulo nativo e ha verificato il messaggio per un codice sconosciuto. La risposta indica le autorizzazioni di base del ruolo.
+
+### Parità Lex — Modifica dei trattamenti e aiuto del sottomenu
+
+In Chromium una voce creata dal modulo nativo è stata modificata da Lex per ID con conferma esplicita. Prima della conferma la voce rimaneva uguale. Dopo il salvataggio, l'API del Registro mostrava finalità e stato aggiornati e la base giuridica originale. La ripetizione della conferma è stata respinta grazie al controllo della revisione sotto lock. L'aiuto del sottomenu espone anche riepilogo, filtri per trasferimenti extra UE e voci da completare, e modifica riservata ai profili autorizzati. Passano i test di navigazione per lettura e scrittura.
+
+### Parità Lex — Identificativi del repertorio giudiziario
+
+La ricerca esatta accetta codice ufficio, codice ministeriale o PEC. I test coprono anche i valori parziali e il filtro per tipo. Chromium ha selezionato un codice univoco nella risposta nativa del repertorio, confrontato la scheda Lex e verificato l'esito senza risultati per un codice inesistente. La prova riguarda il repertorio di IUSENTRA e usa un'istanza isolata.
+
+### Parità Lex — Controlli prima del deposito
+
+In Chromium, sulla chat ordinaria di un'istanza isolata, le voci Kit base e PCT civile coincidono con la superficie Checklist nativa e il riepilogo dei blocchi e degli avvisi coincide con la Regia del fascicolo sintetico selezionato. Il test di regressione separato, con esiti controllati, verifica paginazione senza rilancio, filtri per blocchi e avvisi e link limitati ai documenti del fascicolo.
+
+### Parità Lex — Procura societaria dopo cambiamenti in anagrafica
+
+Chromium ha verificato, con dati sintetici e due società omonime, l'indicazione del rappresentante mancante e la rigenerazione dall'anagrafica selezionata. Dopo una proposta di salvataggio, una nuova modifica della sede dal modulo nativo invalida la conferma in sospeso e lascia vuoto il fascicolo. Una nuova proposta salva una sola bozza, apribile nell'editor del fascicolo corretto, e la conferma ripetuta non crea duplicati.
+
+### Parità Lex — Statistiche, CRM e Contratti
+
+Nell'istanza isolata Chromium ha confrontato conteggi, serie mensili, riepilogo, indicatori e quattro esportazioni di Statistiche con le superfici native. Il CSV clienti usa residenza o sede legale secondo il tipo di cliente. Per il CRM sono stati verificati con dati sintetici consultazione, creazione, modifica, cambio stato, controllo conflitti, conversione con recapiti e adeguata verifica. I test CRM coprono le barriere, le decisioni sul conflitto e il controllo della lista UE con fonte simulata.
+
+Nel modulo Contratti, Chromium ha esercitato il catalogo, la creazione, l'anteprima e i DOCX, compilazione, questionario, valutazione su un punto, passaggio di stato, collegamento del documento, eliminazione della sola pratica e consultazione dello storico. I percorsi Lex usano il compilatore e l'archivio nativi. Le prove sono su dati sintetici in istanza isolata.
+
+### Parità Lex — Acquisizione PST e accesso agli atti PDP
+
+- 3 dicembre 2026, copia locale 2.490.29. Il comando di acquisizione PST o PDP per un fascicolo specifico finiva nella risposta generica. Ora il percorso di Lex parte dal fascicolo visibile, verifica il tipo di pratica e apre il wizard PST con R.G., sede e riferimenti ministeriali salvati oppure la scheda Accesso agli atti del fascicolo penale.
+- Collegamenti verificati nei sorgenti: `lex/orchestrator_http.py` → `lex/http_acquisizione_assistita.py` → `lex/fascicolo_accesso.py` e archivio dello studio. La scheda PDP riusa la destinazione di `web/services/penale_pdp_panoramica.py`. Il wizard PST legge i parametri in `frontend/src/components/TelematicoSurfacePage.tsx`.
+- Prova Chromium con fascicoli di collaudo: PST 123/2026 e PDP 456/2025 aperti dalla rispettiva destinazione Lex, PAT Reggio Calabria 123/2026 e PTT Bari 456/2025 ancora precompilati. Test HTTP `test_lex_apre_acquisizione_pst_e_accesso_atti_pdp_del_fascicolo` con lo stesso R.G. su Palmi e Roma e incompatibilità dei due canali.
+- Suite storica PolisWeb: 130 passati e 25 fallimenti su HTML, script inline, modelli Jinja rimossi e nomi dei bundle attesi. Restano da verificare i comportamenti equivalenti sulle schermate React. Riscontro autenticato con il portale ministeriale ancora aperto.
+
+### Parità Lex — Atti PolisWeb con lo stesso nome
+
+- 3 dicembre 2026, copia locale 2.490.29. Il confronto per nome nell’elenco del fascicolo nascondeva un atto da acquisire se esisteva un file omonimo in archivio. Il confronto per nome rimane disponibile per le righe storiche prive di identificativi del portale. Lex mostra anche data e identificativo del deposito, quando disponibili.
+- Catena verificata: `GestioneFascicoli.sincronizza_deposito_portale` → `react_fascicoli_bridge._documents` → sezione React Documenti e atti e `lex/http_inventario_documenti.py`. Chromium ha mostrato entrambe le righe con nome identico nel fascicolo. La chat ha mostrato DOC-1 in archivio e DOC-2 da acquisire con deposito BUSTA-DOC-2. Test di regressione `test_lex_inventario_documenti_portale_non_nasconde_atti_omonimi`. Fascicolo e metadati di collaudo, consultazione ministeriale autenticata da completare.
+- Il collegamento PST di ogni riga porta anche i riferimenti del fascicolo al wizard. Con ufficio, R.G. e identificativo del documento disponibili, apre l’acquisizione mirata del singolo atto. Test HTTP sul collegamento e tre controlli del backend di importazione mirata passati. La verifica del portale autenticato resta aperta.
+- Chromium, copia locale 2.490.29: il collegamento al visualizzatore dell’atto acquisito mostra il suo identificativo ministeriale nell’etichetta. Il download restituisce i byte del file archiviato. Il comando Informazioni del documento apre la scheda di DOC-1 senza usare il nome in comune con DOC-2. Due test HTTP dell’inventario passati.
+- Il lettore Lex accetta «Apri il documento ID ministeriale DOC-1 nel fascicolo ID …». Il confronto usa l’identificativo ministeriale esatto tra i documenti archiviati e visibili. Il test copre l’apertura di DOC-1 e l’assenza di un collegamento locale per DOC-2, che è soltanto censito sul portale.
+- La ricerca per identificativo ministeriale usa anche le righe censite dal portale quando non trova una copia archiviata. Restituisce la stessa destinazione di acquisizione dell’inventario, con gli identificativi di atto e deposito. Il test distingue una copia archiviata, una voce da acquisire e un ID assente.
+- Per una voce da acquisire, il comando delle informazioni mostra ID ministeriale, deposito, data e disponibilità dalla stessa proiezione dell’inventario. I test HTTP verificano la scheda di DOC-2 e confermano che l’originale resta disponibile solo tramite il percorso di acquisizione.
+- L’inventario Lex filtra per ID esatto del documento o del deposito prima di applicare la paginazione. La proiezione condivisa recupera l’ID ministeriale della busta anche per le copie archiviate collegate al deposito tramite l’ID interno. Il test copre una busta archiviata, una da acquisire e un prefisso che non coincide con alcun ID.
+- La richiesta di una sentenza per cliente, RG e ufficio ora mostra una scheda per ciascuna sentenza censita e ancora da acquisire. Data, deposito e ID ministeriale distinguono gli atti omonimi. Due test passati, compreso il controllo che esclude righe riferite a un diverso RG o prive del riscontro con l’ufficio.
+- Dalle schede delle sentenze censite si può aprire il riscontro PolisWeb in sola lettura per l’ID selezionato. Chromium ha aperto il wizard per S-2 con l’identificativo ministeriale e senza riferimento a una copia archiviata. I due test mirati sono passati. L’esito ministeriale autenticato resta da acquisire.
+- Quando IUSENTRA dispone del canale PolisWeb server configurato, la scheda della sentenza censita avvia il riscontro in Lex. Il comando esige un ID ministeriale nel catalogo associato a ufficio, RG e registro del fascicolo. Il test con risposta simulata verifica che arrivi al servizio solo l’ID selezionato e che un ID assente non produca una chiamata. Il riscontro ministeriale effettivo resta aperto.
+- Il riscontro documentale PST confronta anche l’ID di deposito e la data disponibili in entrambe le fonti. I canali server e Local Signer condividono il controllo. Una discordanza sospende il confronto con il PDF archiviato. Tre test passati con dati simulati, compresa l’anteprima del wizard che sopprime i collegamenti al confronto. TypeScript verificato. Il riscontro ministeriale effettivo resta aperto.
+- Prova Chromium con Local Signer simulato e bundle compilato dalla copia locale. La busta discordante mostra il messaggio specifico e il pulsante di confronto è assente. Con la busta coerente il pulsante ricompare e il confronto raggiunge l’esito di uguaglianza byte per byte. Il test esegue un solo scaricamento simulato, nel caso coerente, e non prova l’accesso autenticato al portale.
+
+### Parità Lex — Operazioni di Ore lavorate
+
+- 3 dicembre 2026, copia locale 2.490.29. La guida del menu Ore lavorate espone filtri, registrazione, validazione, annullamento, riapertura, proposte e parcella secondo i permessi. Le schede delle voci permettono di avviare i cambi di stato ammessi e riusano il servizio di conferma con revisione.
+- Prova Chromium con studio isolato: registrati 25 minuti non fatturabili dalla chat, trovata la voce con il filtro, aperta la proposta di validazione, letto lo stato APERTO dall’API nativa prima della conferma e VALIDATO dopo. Due test HTTP passati. Il bundle temporaneo è stato rimosso dopo il collaudo.
+
+### Parità Lex — Ricerca di Priorità dello studio
+
+- 3 dicembre 2026, copia locale 2.490.29. La ricerca Lex combina parole, area, periodo e fascicolo prima della paginazione. Il collegamento alla pagina React conserva i filtri. Ricerca e pagina usano gli stessi campi della coda di lavoro e ignorano gli accenti.
+- Chromium con studio isolato: «ATTIVITA Rossi» ha restituito una sola scadenza, escludendo una scadenza odierna diversa e una del giorno successivo. La pagina nativa ha mantenuto ricerca, periodo, area e fascicolo mostrando lo stesso risultato. Test Python di accesso e parsing passato, TypeScript verificato e bundle di collaudo rimosso.
+- I filtri avanzati di Priorità dello studio sono disponibili in Lex e vengono conservati nel collegamento alla pagina React. Chromium ha verificato ricerca, fascicolo, urgenza, stato, intervallo di date e ordinamento su una coda di collaudo. Test di accesso e parsing passato, TypeScript verificato e bundle di collaudo rimosso.
+- Priorità dello studio consente a Lex di preparare il completamento collettivo di tutte le scadenze scadute della ricerca, anche oltre la pagina visibile. La conferma usa il servizio SQL nativo e la revisione delle voci selezionate. In Chromium, dalla seconda pagina, dieci scadenze di collaudo sono rimaste aperte prima della conferma e sono state completate dopo. Una scaduta fuori filtro e una futura sono rimaste aperte. Otto test passati.
+- Priorità dello studio presenta le udienze passate come esiti da registrare. La scheda Lex può aprire l’esito quando l’appuntamento è collegato a una sola preparazione del fascicolo. Il completamento singolo da Lex e la chiusura collettiva da Lex o dal gestionale respingono le udienze passate. Chromium ha confermato il percorso senza preparazione collegata, con l’udienza ancora aperta e il rifiuto della chiusura come adempimento. Quindici test mirati passati, compreso il rifiuto atomico di un insieme misto.
+- Prova Chromium dalla priorità alla preparazione collegata, con registrazione confermata di un rinvio e di un termine. Nella stessa operazione viene completata la voce dello Scadenziario che riporta lo stesso appuntamento, fascicolo e data. L’udienza collegata è uscita dalla coda degli esiti e una seconda udienza dello stesso giorno è rimasta in coda. Dodici test dell’esito e della preparazione passati.
+
+### Parità Lex — Apertura del risultato in Cerca nello studio
+
+- 3 dicembre 2026, copia locale 2.490.29. Le schede Lex aprono l’elenco nativo conservando testo, categoria e fascicolo, con l’anteprima già impostata sulla voce selezionata. Il collegamento identifica la voce tramite tipo e ID dell’indice.
+- Prova Chromium con due clienti che corrispondevano alla ricerca. Aprendo dalla seconda scheda Lex, il filtro Clienti è rimasto attivo e l’anteprima nativa ha mostrato l’ID e il collegamento del secondo risultato. Test HTTP di confronto con l’API nativa superato e bundle di collaudo rimosso.
+- Il pulsante Chiedi a Lex dell’anteprima passa gli identificativi della voce selezionata. Per cliente, fascicolo e documento precompila una richiesta di sola lettura quando il campo della chat è vuoto. Chromium ha verificato il secondo risultato Cliente, la richiesta con il suo ID e il ritorno della sua cartella. TypeScript e test JavaScript della chat passati.
+- Chiedi a Lex precompila le consultazioni per ID anche da scadenze, appuntamenti, soggetti, preventivi, conferimenti, fatture, pagamenti, comunicazioni, modelli e depositi. I messaggi di casella usano la rotta di origine per distinguere PEC, posta ordinaria e storico invii. Chromium ha verificato l’intero passaggio per una scadenza e un appuntamento selezionati nell’indice. TypeScript verificato e bundle di collaudo rimosso.
+- Il filtro Agenda della Ricerca Studio raggruppa appuntamenti e udienze nella pagina React e in Lex. Il filtro Comunicazioni usa lo stesso elenco di tipi sui due percorsi e comprende messaggi, PEC e posta ordinaria. In Chromium il filtro Agenda ha restituito un appuntamento e un’udienza, escludendo una scadenza con la stessa parola chiave. Due test API e TypeScript passati.
+- L’anteprima di Ricerca Studio distingue PEC e posta ordinaria. In Chromium, il filtro Comunicazioni ha restituito due messaggi di collaudo con oggetto identico. Il pulsante Chiedi a Lex ha predisposto una richiesta per la casella e l’ID corretti e la chat ha mostrato i due testi distinti. TypeScript verificato e bundle di prova rimosso.
+
+### Parità Lex — Filtri di Agenda
+
+- Lex accetta testo, stato, priorità, fascicolo e responsabile per consultare gli appuntamenti. Il collegamento ad Agenda riapre i filtri avanzati e conserva i criteri nella pagina React.
+- Chromium, su uno studio isolato con due appuntamenti nello stesso giorno che corrispondevano alla parola chiave, ha verificato la selezione del solo appuntamento associato al fascicolo richiesto. Aprendo Agenda dalla chat, testo, stato, priorità, fascicolo e giorno sono rimasti attivi e la pagina ha mostrato una sola attività. Test mirato degli appuntamenti, controllo TypeScript e controllo diff passati.
+
+### Parità Lex — Controllo delle anagrafiche selezionate
+
+- «Chiedi controllo a Lex» nell’elenco clienti precompila la consultazione con gli ID della selezione visibile. Lex usa gli stessi dati e permessi dell’elenco e mostra campi mancanti, recapiti assenti, consenso da verificare e documento di identità scaduto.
+- Chromium su uno studio isolato con due clienti ha verificato che selezionandone uno la chat riceve il suo ID e mostra soltanto la sua anagrafica con l’indicazione dei recapiti assenti. Il test Python ha verificato anche una selezione mista, con due clienti condivisi e uno riservato escluso. TypeScript verificato.
+
+### Parità Lex — Filtri dell’elenco anagrafico
+
+- La consultazione Lex combina ricerca, stato, tipo, referente, ordinamento e filtri di qualità. Distingue i campi mancanti dalle altre verifiche e include il filtro per clienti con procedimenti. I collegamenti da Lex applicano i filtri nella pagina React e il collegamento Archivio clienti inizializza lo stato Archiviato.
+- Chromium su uno studio isolato ha verificato che la chat e il collegamento alla pagina anagrafica restituiscono lo stesso cliente con ricerca, referente, stato attivo, persona fisica, ordinamento per completezza e filtri di verifica e recapiti assenti. Il test Python ha verificato che la paginazione di Lex conserva i criteri. TypeScript verificato.
+
+### Parità Lex — Filtri di Soggetti e Parti
+
+- I collegamenti da Lex applicano nell’elenco React ricerca, fascicolo, tipo, qualifica anagrafica, indicatore di qualità e ordinamento. La ricerca normalizza accenti e punteggiatura sui due percorsi.
+- Chromium su uno studio isolato con due soggetti dallo stesso cognome ha verificato che il filtro combinato per ricerca, persona fisica, qualifica, dati da completare e ordinamento restituisce lo stesso soggetto in chat e nella pagina. TypeScript verificato. Il ruolo processuale nei fascicoli è distinto dalla qualifica anagrafica e rimane da riportare nel collegamento.
+
+### Parità Lex — Ruolo processuale in Soggetti e Parti
+
+- Lex e l’API React applicano lo stesso filtro sul ruolo processuale dei fascicoli visibili. Il collegamento conserva ruolo e fascicolo, distinti dalla qualifica anagrafica. L’API verifica i permessi di lettura e risponde con 400 per un ruolo non valido.
+- Chromium su uno studio isolato con due soggetti della stessa qualifica, collegati come testimone e controparte allo stesso fascicolo, ha verificato che chat e pagina mostrano soltanto il testimone. TypeScript verificato. Il test di scollegamento è stato aggiornato per esercitare i permessi reali e le revisioni del collegamento. Suite SQLite 11 passati, 11 casi PostgreSQL saltati.
+- Chromium ha verificato che il ruolo rimane attivo ricaricando la pagina e che il pulsante di rimozione mantiene fascicolo e ricerca corrente. Dopo la rimozione tornano visibili entrambi i soggetti. Il filtro del menu è identificato come qualifica anagrafica, distinta dal ruolo nel fascicolo.
+
+### Parità Lex — Filtri di PEC e posta ordinaria
+
+- Lex apre la casella corretta con ricerca testuale, oggetto o mittente, stato di lettura, cartella, allegati e intervallo di date. La pagina espone i filtri di intestazione e data e li trasmette anche alla selezione multipagina. La cartella Bozze ora filtra effettivamente i messaggi in bozza.
+- Chromium su uno studio isolato ha verificato entrambe le caselle con messaggi contenenti la stessa parola nell’oggetto o nel corpo. Il collegamento di Lex ha conservato oggetto, cartella, stato e periodo e l’API ha restituito soltanto il messaggio previsto. La consultazione Bozze ha restituito separatamente la bozza di ciascuna casella. TypeScript verificato, 21 test Python e 2 sottotest passati.
+- Lex applica anche i filtri telematici PEC/PST, auto-esiti registrati, da presidiare ed esito PCT. Chromium su uno studio isolato con tre PEC ha verificato che, combinando i quattro filtri, la chat e la pagina mostrano soltanto il messaggio previsto. I controlli risultano attivi nella pagina. TypeScript e 17 test Python passati.
+- «Leggi in Lex» nell’anteprima di PEC e posta ordinaria precompila l’ID esatto e il canale. Chromium con due messaggi di uguale ID e oggetto ha verificato che ciascuna casella apre il proprio testo e che la lettura in chat conserva lo stato Non letta. I messaggi lunghi hanno pulsanti di pagina che conservano canale e ID. Quattro test Python passati, TypeScript verificato.
+- Lex legge anche le PEC conservate soltanto nel registro di audit dello studio, con un riferimento esplicito distinto dall’ID della posta in arrivo. La ricerca offre il comando di lettura e l’apertura nella casella. Chromium ha verificato il testo ricostruito, il collegamento al MIME e lo scarico esatto di un allegato da una PEC presente soltanto in audit. Gli allegati omonimi sono indicati nel MIME per evitare collegamenti ambigui. Otto test di lettura e isolamento tra studi passati, TypeScript verificato.
+- Lex distingue gli allegati PEC omonimi conservati in audit usando la posizione nel MIME originale e la sua impronta. Chromium ha scaricato separatamente due file con lo stesso nome e contenuti distinti. Una richiesta con impronta discordante ha restituito 404. Otto test di lettura e isolamento passati.
+
+### Parità Lex — Filtri dello Scadenziario
+
+- Lex combina vista, cliente, fascicolo, periodo, tipo, priorità, perentorietà, calcolo avanzato e data operativa. Il collegamento conserva i criteri nella pagina React. La pagina e Lex applicano il filtro del cliente tramite la stessa selezione per fascicoli visibili.
+- In Chromium due clienti con scadenze nello stesso giorno hanno permesso di verificare che la chat e la pagina restituiscono soltanto la scadenza perentoria del cliente richiesto. Test mirato del parsing e dei permessi e controllo TypeScript passati. Il controllo dei collegamenti di esportazione della pagina resta aperto.
+- I collegamenti CSV, PDF e iCal della pagina conservano i filtri. La ricerca testuale usa le righe proiettate dallo Scadenziario anche in Lex e nelle esportazioni. Chromium ha verificato il contenuto effettivo dei tre file, incluso il testo estratto dal PDF, e il CSV richiesto direttamente da Lex. Tutti contenevano soltanto la scadenza corrispondente a cliente, testo, tipo e perentorietà.
+- La scheda Lex apre il dettaglio esatto con i filtri di origine. Chromium ha verificato che «Torna allo scadenziario» chiude il dettaglio e riapre lo stesso elenco filtrato. Due test Python hanno verificato parsing, permessi, paginazione e conservazione dei filtri nei collegamenti.
+- «Leggi in Lex» nel dettaglio dello Scadenziario precompila l’ID della scadenza selezionata e il contesto del fascicolo. Chromium ha verificato la richiesta, la risposta con lo stesso ID e il ritorno all’elenco filtrato. TypeScript verificato.
+- Il dettaglio Lex della scadenza usa la stessa proiezione della pagina React per fonti e profili PEC, dopo la risoluzione dell’ID e dei permessi. Chromium con PEC di collaudo ha confrontato esattamente il collegamento alla fonte e l’ufficio «Tribunale di Palmi» restituiti dalla pagina e dalla chat. Quattro test mirati passati.
+- Quando la fonte PEC di una scadenza è ambigua, Lex mostra le stesse alternative dello Scadenziario, con data e tipo di ricevuta disponibili. Chromium con due PEC di collaudo ha confrontato i due collegamenti e verificato che nessuna fosse indicata come fonte confermata. Quattro test mirati passati.
+- Dal dettaglio di una scadenza, Lex può leggere direttamente il messaggio PEC della fonte confermata o di un’alternativa esplicitamente selezionata. Chromium ha selezionato la seconda fra due possibili fonti, mostrato il testo e verificato l’ID del MIME. La lettura non conferma il collegamento. Nove test di lettura e isolamento passati.
+
+### Parità Lex — Filtri dell’Archivio fascicoli
+
+- Lex apre l’Archivio fascicoli conservando ricerca, cliente, ufficio e RG. Archivio React e Lex usano gli stessi filtri e la stessa regola di visibilità delle anagrafiche collegate. La pagina mostra i criteri ricevuti e consente di azzerarli.
+- Chromium con tre fascicoli archiviati ha verificato che il collegamento mantiene testo, ufficio e RG con zeri iniziali. La pagina ha escluso un RG simile e un fascicolo con lo stesso RG di un altro ufficio. «Azzera filtri» ha ripristinato l’elenco. Due test Python e TypeScript passati.
+- Per i fascicoli attivi Lex combina tipo, assenza di RG, alert, comunicazioni non lette, pagamenti in sospeso e duplicati. Il collegamento trasmette gli stessi criteri e la pagina legge anche i filtri cliente e RG dal collegamento. Chromium ha verificato la combinazione cliente, tipo e RG assente, escludendo tre pratiche che fallivano ciascuna uno dei criteri. Due test Python e TypeScript passati. La riapertura di una pagina di risultati successiva alla prima resta da verificare.
+- Per i fascicoli attivi il collegamento Lex conserva anche numero di pagina e dimensione della pagina. Chromium, con dieci pratiche corrispondenti, ha verificato che il gestionale mostrava esattamente le due pratiche della seconda pagina di Lex, anche dopo aver ricaricato il browser. Due test Python e TypeScript passati.
+- Lex può esportare in CSV e PDF tutti i risultati dei fascicoli attivi filtrati. L’esportazione usa la stessa selezione del catalogo, in un’unica lettura coerente, e ricontrolla la visibilità delle pratiche all’apertura. Chromium dalla seconda pagina ha verificato che entrambi i file contengono tutti e soli i dieci fascicoli corrispondenti. Due test Python passati.
+- Il comando diretto «Esporta i fascicoli… in CSV/PDF» usa i medesimi filtri dell’elenco, inclusi cliente, ufficio, RG e filtri operativi. Chromium ha verificato entrambi i formati per una ricerca di dieci fascicoli per cliente, tipo e RG assente. Tre test Python passati, compresa la conservazione dei separatori nei valori tra virgolette.
+- Ricerca ed esportazione dell’Archivio fascicoli supportano anche i filtri «con ZIP» e «con esito finale». La pagina offre CSV e PDF con i filtri attivi. Chromium ha verificato il contenuto dei due file dalla pagina con ufficio, RG, testo e ZIP, e il CSV richiesto direttamente da Lex con ufficio e ZIP. Tre test Python e TypeScript passati.
+- La pagina dei fascicoli attivi esporta la ricerca in CSV e PDF con i filtri ricevuti da Lex o impostati nella pagina. «Esporta selezione» incrocia gli ID selezionati con gli stessi criteri e permessi. Chromium ha verificato entrambi i file con dieci fascicoli filtrati e il CSV con una sola riga selezionata. Sei test Python e TypeScript passati.
+- Lex può filtrare i fascicoli attivi per stato del contributo unificato, della liquidazione e della parcella. Il collegamento riapre la vista economica con i criteri corrispondenti. Chromium ha verificato che chat, pagina e CSV mostrano lo stesso fascicolo con contributo pagato, escludendo un contributo parziale e il pagamento di un altro cliente. Tre test Python e TypeScript passati.
+- Nella ricerca «parcella da emettere» Lex mostra lo stato del documento economico già collegato, compresa la dicitura «Bozza proforma da visionare». Chromium con una proforma di collaudo in bozza ha confrontato questa dicitura con la vista economica e verificato che il collegamento ai documenti punta allo stesso fascicolo. Tre test Python passati.
+- Dalla vista economica Lex offre l’apertura delle sole bozze di Fatturazione del fascicolo. Chromium ha verificato una bozza del fascicolo selezionato, escludendo un documento emesso dello stesso fascicolo e una bozza di un altro fascicolo dello stesso cliente. Un ID inesistente non allarga la ricerca. Tre test della fatturazione passati.
+- Lex riconosce le richieste dirette di bozze di fatturazione, proforma o fatture. Chromium con due fascicoli dello stesso RG presso uffici diversi ha verificato la richiesta di precisazione e, una volta indicato l’ufficio, la sola proforma in bozza del fascicolo corretto. Il collegamento alla Fatturazione conserva fascicolo, stato e tipo. Passato anche il test di regressione della consultazione paginata.
+- I collegamenti dei documenti di Fatturazione in Lex mantengono i criteri dell’archivio. Chromium ha aperto una delle due proforma in bozza del fascicolo corretto e ha verificato che, chiuso il dettaglio, entrambe restano visibili nel medesimo elenco filtrato. L’ID del dettaglio viene rimosso dall’indirizzo. TypeScript verificato.
+- Ogni scheda dell’elenco di Fatturazione può aprire «Leggi in Lex» per il documento selezionato. Chromium con due proforma nello stesso fascicolo ha verificato il comando precompilato e la restituzione dell’ID esatto. Test Python di riconoscimento e permessi e TypeScript passati.
+- I dettagli di Fatturazione e Incassi in Lex offrono «Pagina precedente» e «Pagina successiva» con lo stesso ID documento. Chromium con una proforma da dieci voci ha verificato l’ottava voce in prima pagina, le due successive in seconda e il ritorno alla prima pagina. Il test di riconoscimento e permessi è passato.
+- «Leggi incassi in Lex» in Incassi e pagamenti passa l’ID della parcella al registro Prima nota. La risposta indica ID del documento, note dei movimenti, navigazione e collegamento alla scheda Incassi di Fatturazione. Chromium ha verificato l’ID, i tre movimenti registrati e la nota di un pagamento POS. Il test SQLite sui saldi è passato, il caso PostgreSQL è stato saltato. TypeScript verificato.
+- Ogni movimento nel riepilogo degli incassi di Lex ora apre il dettaglio di Prima nota per ID. Chromium ha selezionato uno storno e, dal suo dettaglio, aperto il movimento originale con l’ID riportato nel registro. Il test SQLite sui saldi è passato, il caso PostgreSQL è stato saltato.
+- Lex apre il movimento esatto nel registro nativo di Prima nota. La pagina lo evidenzia accanto agli altri movimenti dello stesso giorno. Chromium con due registrazioni alla stessa data ha verificato l’unica riga selezionata e il passaggio inverso dal registro alla chat con lo stesso ID. TypeScript verificato.
+- Prima nota applica gli stessi filtri per periodo, tipo, categoria e metodo in Lex, nel registro e nel CSV. Chromium con due incassi dello stesso giorno ha verificato la singola corrispondenza POS, la riapertura del registro con i criteri selezionati e i CSV identici. I saldi restano riferiti all’intero periodo. 143 test Python passati e 5 saltati. TypeScript verificato.
+- In Prima nota Lex offre «Pagina successiva» e «Pagina precedente» senza perdere i filtri. Chromium ha navigato avanti e indietro tra dieci incassi POS su due pagine, escluso il movimento con metodo diverso e verificato che il collegamento al registro conserva gli stessi criteri. Passato anche il test di registrazione del movimento manuale da Lex.
+- Prima nota e Lex mostrano i totali dei soli movimenti filtrati accanto al saldo del periodo. Chromium ha verificato 240 euro per dieci incassi POS e 640 euro per tutti gli undici incassi dello stesso giorno. Anche il CSV e la navigazione fra le pagine conservano i filtri. TypeScript verificato.
+- Dal riepilogo annuale di Prima nota si possono leggere in Lex il riepilogo e, quando disponibile, il registro IVA, con l’anno e la periodicità selezionati. Chromium ha verificato il passaggio dalla pagina alla chat per il 2025 mensile, il ritorno alla pagina con gli stessi criteri e l’identico collegamento al CSV. Nove test contabili e TypeScript passati.
+- Lex elenca i movimenti da riconciliare in Prima nota e permette di aprire il registro con lo stesso filtro o scaricarne il CSV. Chromium con un incasso POS e un incasso bancario stornato ha verificato una sola riga utile e CSV identici fra Lex e pagina. Passati 71 test di Prima nota e riconciliazione. TypeScript verificato.
+- Il dettaglio di Prima nota in Lex mostra data di riconciliazione e ID della riga dell’estratto conto, riportati anche nel registro quando il movimento è selezionato. Chromium ha analizzato un CSV bancario di collaudo, confermato l’abbinamento POS tramite l’endpoint nativo e verificato lo stesso riferimento nelle due viste e il ritorno alla riga esatta. Passati 71 test e TypeScript.
+- Lex ritrova il movimento esatto di Prima nota per ID della riga dell’estratto conto. Dal pannello di riconciliazione, una riga già abbinata offre «Leggi l’abbinamento in Lex» con quel riferimento. Chromium ha verificato la ricerca diretta, il comando precompilato caricando nuovamente lo stesso CSV e la risposta esplicita per un riferimento inesistente. Passati 27 test di riconciliazione e TypeScript.
+- Nella lettura di una sentenza priva di identificativo PolisWeb, Lex indica «Verifica i dati del fascicolo con PolisWeb» e spiega che il confronto del PDF richiede la copia archiviata con identificativo ministeriale. Chromium ha verificato il testo, la sintesi e la riapertura dello stesso PDF da un fascicolo isolato. Su Windows il servizio smart card risulta fermo e non è presente un lettore rilevato. Il riscontro autenticato reale resta da eseguire.
+- Lex riporta il subprocedimento restituito da PolisWeb quando presente. Se il fascicolo coincide ma il documento ha dati discordanti o manca una corrispondenza univoca, l’esito lo indica anche nel messaggio principale. I test su dati simulati verificano che in caso di deposito discordante non sia disponibile il confronto con l’originale. Passati 3 test di integrazione mirati e 9 del servizio PolisWeb.
+- In Nuovi incarichi in arrivo ogni scheda apre Lex con il proprio ID, e il dettaglio in chat riporta alla stessa scheda evidenziata nella pipeline. Chromium con due incarichi omonimi ha verificato il passaggio in entrambe le direzioni e l’unica scheda selezionata. Passati 12 test CRM e TypeScript.
+- Nuovi incarichi in arrivo usa una ricerca comune per nome e stato, applicata dopo i controlli di visibilità. Lex apre la pipeline con entrambi i criteri selezionati. Chromium con tre incarichi ha verificato l’intersezione, l’esclusione di un omonimo in stato diverso e la modifica della ricerca nella pagina. Passati 12 test CRM e TypeScript.
+- Da una ricerca negli incarichi in arrivo Lex apre la scheda esatta nella pipeline, conservando nome e stato. «Deseleziona incarico» rimuove l’ID dall’indirizzo e mantiene i filtri. Chromium ha verificato il passaggio, la deselezione e il ricaricamento senza riaprire la scheda né allargare la ricerca. Passati 12 test CRM e TypeScript.
+- La scheda degli incarichi in Lex mostra la decisione sui conflitti e permette di consultare i riscontri già registrati, con tipo, ruolo e corrispondenza certa oppure omonimia. Chromium ha aperto il riscontro di un cliente registrato nel collaudo. I test CRM hanno verificato la lettura con soli permessi di consultazione e che la decisione non cambia. Passati 12 test.
+- Dall’incarico convertito Lex può leggere l’anagrafica o aprire la cartella usando l’ID cliente registrato nel CRM. Il collegamento è disponibile quando il cliente è visibile al profilo. Chromium ha convertito un incarico di collaudo, letto il recapito nella scheda cliente e verificato che il collegamento alla cartella usi lo stesso ID. Passati 12 test CRM, compresa l’assenza del riferimento per un profilo senza visibilità.
+- Dall’anagrafica letta in Lex si possono consultare gli incarichi CRM collegati all’ID cliente e aprire la relativa pipeline filtrata. Chromium con due incarichi omonimi ha visto soltanto quello collegato e li ha rivisti entrambi dopo la rimozione del filtro. Passati 12 test CRM, compresa la negazione per un cliente non visibile, e TypeScript.
+- Dall’anagrafica letta in Lex, «Prepara una procura alle liti» avvia il modello CIV_PROC_001 con l’ID del cliente selezionato. Chromium con due omonimi ha verificato l’anteprima con il codice fiscale, l’indirizzo e il fascicolo del cliente corretto. Passati 4 test mirati, compreso lo stesso RG presso due uffici e il rifiuto di un modello inesistente.
+- Nella scelta del fascicolo per una procura, Lex mostra R.G., ufficio e, quando registrati, registro e subprocedimento. Chromium con due fascicoli dallo stesso titolo e R.G. presso uffici diversi ha verificato che l’anteprima attende la scelta e che il comando trasmette l’ID del fascicolo corretto. Passati 4 test mirati sulla procura e sull’anagrafica.
+- La scelta di clienti o fascicoli nella compilazione di un atto mostra le alternative in pagine da sei. In Chromium, da una procura con otto fascicoli compatibili, sono stati verificati avanzamento, ritorno e apertura dell’anteprima scegliendo il fascicolo di Palmi dalla seconda pagina. Passati 4 test mirati sulla procura e sull’anagrafica.
+- Dalla sentenza Lex può leggere l’anagrafica o aprire la cartella del cliente collegato, quando il profilo ha accesso, usando l’ID riportato nella scheda di riscontro. Chromium ha controllato ID, collegamento alla cartella, lettura dalla fonte anagrafica e riapertura dello stesso PDF dopo la sintesi.
+- Quando una richiesta trova più sentenze archiviate nello stesso fascicolo, Lex elenca sei documenti per pagina, con ID archivio e identificativo ministeriale quando disponibile. Chromium con sette PDF ha verificato l’avanzamento alla seconda pagina e l’apertura del documento per ID, mantenendo il fascicolo selezionato.
+- Lex elenca anche le sentenze allegate nelle comunicazioni in pagine da sei, mostrando provenienza PEC o EML archiviato, numero di pagine e impronta. Chromium con sette PDF omonimi in EML ha aperto il PDF dalla seconda pagina usando l’impronta del documento scelto. Passati 3 test mirati sulla sentenza e PolisWeb.
+- Lex elenca in pagine da sei le sentenze censite nel catalogo PolisWeb locale i cui PDF attendono acquisizione. Il comando diretto per fascicolo permette di consultare tale elenco anche in presenza di PDF già in archivio. Chromium con sette voci omonime ha verificato che dalla seconda pagina i collegamenti di acquisizione e riscontro conservano lo stesso identificativo e l’ufficio. Collaudo eseguito con dati di catalogo simulati.
+- La guida di Lex mostra i comandi per le sentenze archiviate e allegate sotto Fascicoli e per le sentenze da acquisire sotto PolisWeb. Il comando sugli allegati compare con il permesso di lettura delle comunicazioni. Chromium ha verificato la guida in chat e la ricerca per funzione. Passati 25 test di navigazione e TypeScript.
+- La guida di Lex rende reperibili i comandi di Prima nota per filtri combinati, movimenti da riconciliare e ricerca per ID riga dell’estratto. Per il CRM mostra la ricerca per nome e stato, gli incarichi per ID cliente e la consultazione dei riscontri già registrati. Chromium ha verificato l’aiuto e la ricerca per funzione. Passati 25 test di navigazione e TypeScript.
+- Regressione trasversale Lex: 105 test JavaScript passati su navigazione, ricerca, lettura del fascicolo, acquisizione documenti, confronto PDF PST e Prima nota. La suite Python trasversale è stata avviata sul checkout di collaudo; il risultato finale è ancora da verificare.
+- Completata la regressione trasversale Python di Lex sul checkout di collaudo: 167 test passati su richieste contestuali, CRM, Prima nota, riconciliazione e servizio PolisWeb. Passata anche la suite separata di 24 test su instradamento e lavori automatici. Il riscontro con una sessione PST reale rimane da eseguire.

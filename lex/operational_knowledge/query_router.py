@@ -246,6 +246,13 @@ def _is_official_source_lookup_text(text: str) -> bool:
 
 def tema_catalogo_modelli(question: str) -> str:
     """Oggetto di una richiesta esplicita di consultazione del catalogo."""
+    ricerca = re.fullmatch(
+        r'(?:cerca|trova) nel catalogo (?:degli )?atti (?:il modello )?["“]([^"”]+)["”][.?!]*',
+        clean_spaces(question),
+        flags=re.I,
+    )
+    if ricerca:
+        return ricerca[1].strip()
     match = re.fullmatch(
         r"(?:quali modelli di |mostrami i modelli (?:di |per ))(?P<tema>.+?)"
         r"(?: sono disponibili(?: nello studio)?| disponibili nello studio| nel catalogo)[.?!]*",

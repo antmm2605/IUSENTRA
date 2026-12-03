@@ -7,6 +7,10 @@
   <meta name="csrf-token" content="{{ csrf_token if csrf_token is defined else '' }}">
   <title>{{ titolo }} - Piattaforma IUSENTRA</title>
   <link rel="icon" href="{{ url_for('static', filename='icons/icon-192.png') }}">
+  {% if pagina == "pianificazioni" and g.utente_corrente and g.utente_corrente.is_superadmin %}
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}?v={{ app_version }}">
+  {% endif %}
   {% for css_file in react_assets.css %}
   <link rel="stylesheet" href="{{ css_file }}">
   {% endfor %}
@@ -29,5 +33,18 @@
   {# Il parametro di versione avvia il modulo (main.tsx) e rinnova la cache a ogni rilascio. #}
   <script type="module" src="{{ js_file }}?v={{ app_version }}"></script>
   {% endfor %}
+  {% if pagina == "pianificazioni" and g.utente_corrente and g.utente_corrente.is_superadmin %}
+  <div id="lex-widget-root" data-versione="{{ app_version }}"></div>
+  <script src="/static/js/local-ai-browser-bridge.js?v={{ app_version }}" defer></script>
+  <script src="/static/js/pct-lex-assistant-documents.js?v={{ app_version }}&lex_docs=1ede766428875947" defer></script>
+  <script src="/static/js/lex-tts/quality-presets.js?v={{ app_version }}" defer></script>
+  <script src="/static/js/lex-tts/voice-profiles.js?v={{ app_version }}" defer></script>
+  <script src="/static/js/lex-tts/legal-speech-normalizer.js?v={{ app_version }}" defer></script>
+  <script src="/static/js/lex-tts/browser-speech-engine.js?v={{ app_version }}" defer></script>
+  <script src="/static/js/lex-tts/supertonic-engine.js?v={{ app_version }}" defer></script>
+  <script src="/static/js/lex-tts/tts-engine-registry.js?v={{ app_version }}" defer></script>
+  <script src="/static/js/pct-lex-assistant-voice.js?v={{ app_version }}" defer></script>
+  <script src="/static/js/pct-lex-assistant.js?v={{ app_version }}&lex_status=abaeb188fe261459" defer></script>
+  {% endif %}
 </body>
 </html>

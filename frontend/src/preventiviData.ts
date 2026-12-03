@@ -197,6 +197,7 @@ export type ConferimentoDetail = PreventivoRow & {
   newMatterHref: string
   completeCustomerHref: string
   pdfHref: string
+  canWrite: boolean
   signed: boolean
   signedAt: string
   signatureMethod: string
@@ -689,6 +690,7 @@ function normaliseConferimentoDetail(raw: unknown): ConferimentoDetail | null {
     newMatterHref: safeHref(item.newMatterHref),
     completeCustomerHref: safeHref(item.completeCustomerHref),
     pdfHref: safeHref(item.pdfHref),
+    canWrite: bool(item.canWrite),
     signed: bool(item.signed),
     signedAt: text(item.signedAt),
     signatureMethod: display(item.signatureMethod),
@@ -784,14 +786,47 @@ export async function getPreventiviPage(): Promise<PreventiviPageData> {
   return normalisePage(payload)
 }
 
+function applicaBozzaPreventiviLex(pagina: PreventiviPageData, conferimento: boolean): void {
+  const marker = '#bozza-preventivi-lex?'
+  if (!pagina.ok || !pagina.form.enabled || typeof window === 'undefined' || !window.location.hash.startsWith(marker)) return
+  const hash = window.location.hash.slice(marker.length)
+  if (hash.length > 8000) return
+  const dati = new URLSearchParams(hash)
+  const decimale = /^\d{1,8}(?:\.\d{1,2})?$/
+  const oggetto = dati.get('oggetto')?.trim()
+  const compenso = dati.get('compenso') || ''
+  const defaults = pagina.form.defaults
+  if (oggetto && oggetto.length <= 240) defaults.oggetto = oggetto
+  if (conferimento) {
+    if (decimale.test(compenso)) defaults.compenso_pattuito = compenso
+    return
+  }
+
+  const voci: PreventiviFormDefaults['voci'] = []
+  for (let numero = 1; numero <= 5; numero++) {
+    const descrizione = dati.get('descrizione' + numero)?.trim()
+    const tipo = dati.get('tipo' + numero)
+    const importo = dati.get('importo' + numero)
+    if (!descrizione && !tipo && !importo) break
+    if (!descrizione || descrizione.length > 160 || !tipo || !['ONORARIO', 'SPESE', 'ANTICIPAZIONE'].includes(tipo)
+      || !importo || !decimale.test(importo)) return
+    voci.push({ descrizione, tipo, importo })
+  }
+  if (voci.length) defaults.voci = voci
+}
+
 export async function getNuovoPreventivoPage(): Promise<NuovoPreventivoPageData> {
   const payload = await apiJson<unknown>(withCurrentSearch('/api/v1/ui/preventivi/nuovo'), emptyPreventiviPage)
-  return normalisePage(payload)
+  const pagina = normalisePage(payload)
+  applicaBozzaPreventiviLex(pagina, false)
+  return pagina
 }
 
 export async function getNuovoConferimentoPage(): Promise<NuovoConferimentoPageData> {
   const payload = await apiJson<unknown>(withCurrentSearch('/api/v1/ui/preventivi/conferimento/nuovo'), emptyPreventiviPage)
-  return normalisePage(payload)
+  const pagina = normalisePage(payload)
+  applicaBozzaPreventiviLex(pagina, true)
+  return pagina
 }
 
 export async function getPreventivoDetail(idPreventivo: string): Promise<{ ok: boolean; item: PreventivoDetail | null; message: string; errors: Record<string, string> }> {
@@ -893,7 +928,7 @@ export async function duplicatePreventivo(): Promise<PreventivoMutationResult> {
   return { ...mutationFallback, message: 'Duplicazione non disponibile da questa vista.' }
 }
 
-export async function runPreventivoAction(endpoint: string): Promise<{ ok: boolean; message: string; redirectHref: string }> {
-  const payload = asRecord(await apiPostJson<unknown>(endpoint, {}, { ok: false, message: 'Operazione non riuscita.' }))
+export async function runPreventivoAction(endpoint: string, revision?: string, dati?: Record<string, string>): Promise<{ ok: boolean; message: string; redirectHref: string }> {
+  const payload = asRecord(await apiPostJson<unknown>(endpoint, revision ? { ...dati, revision } : {}, { ok: false, message: 'Operazione non riuscita.' }))
   return { ok: payload.ok === true, message: text(payload.message), redirectHref: safeHref(payload.redirect_href) }
 }

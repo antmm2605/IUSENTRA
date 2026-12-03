@@ -24,7 +24,7 @@ def _configured_pec_address() -> str:
     return str(getattr(getattr(config, "pec", None), "indirizzo", "") or "")
 
 
-def collect_sdi_receipt_candidates(*, tenant_id: str, message_id: str, context: dict[str, Any], attachments: list[Any]) -> dict[str, Any]:
+def collect_sdi_receipt_candidates(*, tenant_id: str, message_id: str, context: dict[str, Any], attachments: list[Any], expected_invoice_id: str = "") -> dict[str, Any]:
     invoice_tenant, _paths = _tenant_context(tenant_id)
     from pct.fatturazione_sdi_receipts import ingest_sdi_receipt, parse_sdi_receipt
     candidates = [item for item in attachments if item.data.lstrip().startswith(b"<") and parse_sdi_receipt(item.data)]
@@ -43,7 +43,7 @@ def collect_sdi_receipt_candidates(*, tenant_id: str, message_id: str, context: 
             "provenance": provenance, "message_id": message_id, "attachment_id": str(item.index),
             "received_at": row["received_at"],
             "href": f"/api/v1/ui/email/source/{quote(message_id, safe='')}?name={quote(item.filename, safe='')}",
-        }))
+        }, expected_invoice_id=expected_invoice_id))
     return {"ok": True, "collected": len(results), "results": results,
             "provenance": {k: provenance[k] for k in ("verified", "code", "message", "retryable")},
             "official_status_updated": any(item.get("applied") for item in results)}
@@ -105,3 +105,51 @@ def refresh_pending_sdi_receipts_for_current_tenant(*, limit: int = 10) -> dict[
         reverify_sdi_receipts_for_invoice(manager, row["invoice_id"], retry_only=True)
         checked += 1
     return {"ok": True, "checked": checked}
+
+
+def reprocess_unmatched_sdi_receipt(*, receipt_id: str, expected_invoice_id: str) -> dict[str, Any]:
+    """Rilegge lo specifico allegato PEC originale e applica le regole ordinarie SdI."""
+    import hashlib
+    import json
+
+    from flask import g
+    from pct.fatturazione_delivery_repository import FatturazioneDeliveryRepository
+    from pct.fatturazione_sdi_receipts import parse_sdi_receipt, sdi_invoice_candidates
+    from web.helpers import get_fatturazione
+    from web.services.pec_pipeline_runtime import repository_from_paths
+
+    tenant = g.get("tenant")
+    slug = str(getattr(tenant, "slug", "") or ("default" if g.get("multi_tenant_enabled") is False else ""))
+    identifier, paths = _tenant_context(slug)
+    manager = get_fatturazione()
+    repository = FatturazioneDeliveryRepository(manager._studio_db, identifier)
+    righe = repository.ricevute_da_abbinare(limit=1, offset=0, ricezione_id=receipt_id)
+    if not righe:
+        return {"ok": False, "message": "La ricevuta non è più in attesa di abbinamento."}
+    riga = righe[0]
+    fonte = json.loads(riga["source_json"])
+    message_id = fonte["message_id"]
+    pec = repository_from_paths(paths, tenant_label=slug)
+    with pec.connect() as conn:
+        context, allegati = pec._attachment_payloads_for_message(conn, message_id)
+    originali = [
+        item for item in allegati if str(item.index) == str(fonte["attachment_id"])
+        and hashlib.sha256(item.data).hexdigest() == riga["receipt_hash"]
+    ]
+    if len(originali) != 1:
+        return {"ok": False, "message": "L’allegato PEC originale non è disponibile con l’impronta registrata."}
+    ricevuta = parse_sdi_receipt(originali[0].data)
+    candidati = sdi_invoice_candidates(manager.tutte(), ricevuta) if ricevuta else []
+    if len(candidati) != 1 or candidati[0].id != expected_invoice_id:
+        return {"ok": False, "message": "L’abbinamento non è più univoco. Riapri la ricevuta."}
+    resoconto = collect_sdi_receipt_candidates(
+        tenant_id=slug, message_id=message_id, context=context, attachments=originali,
+        expected_invoice_id=expected_invoice_id,
+    )
+    risultati = resoconto.get("results") or []
+    if len(risultati) == 1 and risultati[0].get("applied"):
+        return {"ok": True, "message": "Ricevuta verificata e abbinata alla fattura.", "invoice_id": expected_invoice_id}
+    if len(risultati) == 1 and risultati[0].get("code") == "receipt_provenance_review":
+        return {"ok": True, "message": "Ricevuta associata alla fattura. La provenienza PEC resta da verificare.",
+                "invoice_id": expected_invoice_id}
+    return {"ok": False, "message": "Il riesame non ha confermato l’abbinamento della ricevuta."}

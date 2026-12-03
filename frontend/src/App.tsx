@@ -1,4 +1,9 @@
-import { filterStudioNavigation, type StudioNavGroup } from './studioNavigation'
+import { esempiLexPerModulo } from './studioLexExamples'
+import { filterStudioNavigation, rispondiDalMenu, type StudioNavGroup } from './studioNavigation'
+import { preparaAppuntamentoLex } from './agendaLex'
+import { preparaScadenzaLex } from './scadenzaLex'
+import { preparaTimesheetLex } from './timesheetLex'
+import { preparaAnagraficaLex } from './anagraficaLex'
 import { StudioNavigation } from './components/StudioNavigation'
 import { OperationalRefreshBridge } from './components/OperationalRefreshBridge'
 import { OperationalLiveSync } from './components/OperationalLiveSync'
@@ -657,8 +662,10 @@ function requiredPermissionsForHref(href: string): string[] {
   if (route.startsWith('/documenti') || route.startsWith('/editor-professionale') || route.startsWith('/template-atti') || route.startsWith('/redazione-atti') || route.startsWith('/giurisprudenza') || route.startsWith('/legal-intelligence') || route.startsWith('/ricerca-legale')) return ['ai.usa', 'fascicoli.leggi']
   if (route.startsWith('/workflow-agents') || route.startsWith('/regia-agentica')) return ['ai.usa', 'legal_skills.leggi']
   if (route.startsWith('/legal-skills')) return ['legal_skills.leggi']
-  if (route.startsWith('/sito-studio') || route.startsWith('/studio') || route.startsWith('/statistiche') || route.startsWith('/strumenti-legali') || route.startsWith('/strumenti-operativi') || route.startsWith('/strumenti-documentali') || route.startsWith('/applicazioni')) return ['admin.leggi', 'fascicoli.leggi']
-  if (route.startsWith('/impostazioni') || route.startsWith('/notifiche') || route.startsWith('/backup') || route.startsWith('/sincronizzazione-calendari')) return ['admin.configura', 'backup.leggi']
+  if (route === '/sito-studio' || route.startsWith('/sito-studio/')) return ['admin.configura']
+  if (route.startsWith('/studio') || route.startsWith('/statistiche') || route.startsWith('/strumenti-legali') || route.startsWith('/strumenti-operativi') || route.startsWith('/strumenti-documentali') || route.startsWith('/applicazioni')) return ['admin.leggi', 'fascicoli.leggi']
+  if (route === '/impostazioni/calendario' || route.startsWith('/sincronizzazione-calendari')) return ['admin.configura']
+  if (route.startsWith('/impostazioni') || route.startsWith('/notifiche') || route.startsWith('/backup')) return ['admin.configura', 'backup.leggi']
   if (route.startsWith('/utenti/nuovo')) return ['utenti.scrivi']
   if (route.startsWith('/importa-pratiche') || route.startsWith('/import/quickorganizer')) return ['admin.configura', 'fascicoli.scrivi', 'clienti.scrivi']
   if (route.startsWith('/utenti') || route.startsWith('/profili') || route.startsWith('/admin/database') || route.startsWith('/database') || route.startsWith('/amministrazione') || route.startsWith('/privacy/registro') || route.startsWith('/registro-gdpr')) return ['utenti.leggi', 'admin.leggi']
@@ -666,7 +673,7 @@ function requiredPermissionsForHref(href: string): string[] {
   return []
 }
 
-function shouldShowNavItem(item: NavItem, bootstrap: ShellBootstrap, appV2Navigation: boolean): boolean {
+function shouldShowNavItem(item: Pick<NavItem, 'href' | 'requiresAnyPermission' | 'featureFlag'>, bootstrap: ShellBootstrap, appV2Navigation: boolean): boolean {
   // I permessi valgono su ogni indirizzo, non solo nella navigazione App V2:
   // un praticante non deve vedere «Nuovo fascicolo», «Utenti» o il database tecnico.
   // Finché il profilo non è caricato il menu resta intero (il server controlla comunque).
@@ -1069,10 +1076,54 @@ function SidebarUser({ bootstrap }: { bootstrap: ShellBootstrap }) {
 function Sidebar({ collapsed, mobileOpen, activePath, onToggle, onCloseMobile, bootstrap, appV2Navigation }:{collapsed:boolean; mobileOpen:boolean; activePath:string; onToggle:()=>void; onCloseMobile:()=>void; bootstrap:ShellBootstrap; appV2Navigation:boolean}) {
   const primaryItems = visibleNavItems(primaryNav, bootstrap, appV2Navigation)
   const sectionItems = visibleNavSections(navSections, bootstrap, appV2Navigation)
+  useEffect(() => {
+    if (!bootstrap.user) return
+    const target = window as Window & { iusentraLexMenu?: (domanda: string) => string | null }
+    const rispondi = (domanda: string) => preparaAppuntamentoLex(domanda) ?? preparaScadenzaLex(domanda) ?? preparaAnagraficaLex(domanda) ?? preparaTimesheetLex(domanda) ?? rispondiDalMenu(
+      domanda,
+      visibleNavItems(primaryNav, bootstrap, appV2Navigation),
+      visibleNavSections(navSections, bootstrap, appV2Navigation),
+      href => {
+        const chatExamples = esempiLexPerModulo(href, permesso => hasAnyPermission(bootstrap, [permesso]))
+        if (href === '/agenda') {
+          return {
+            description: 'Consulta impegni e udienze per periodo, cambia vista e cerca per cliente, fascicolo o numero RG.',
+            chatExamples,
+            operations: [
+              { label: 'Filtri avanzati', description: 'Restringi gli impegni che compaiono nel calendario.' },
+              { label: 'Altro', description: 'Stampa l’agenda o scarica il calendario in formato ICS.' },
+              { label: 'Importa un calendario', description: 'Apri l’importazione di un calendario nello studio.', href: '/agenda/importa', requiresAnyPermission: ['agenda.scrivi'] },
+              { label: 'Nuovo Appuntamento', description: 'Predisponi un evento e collegalo al cliente o al fascicolo.', href: '/agenda/nuovo' },
+              { label: 'Calendari collegati', description: 'Gestisci i collegamenti ai calendari esterni.', href: '/impostazioni/calendario' },
+            ].filter(operazione => !operazione.href || shouldShowNavItem({ href: operazione.href, requiresAnyPermission: operazione.requiresAnyPermission }, bootstrap, appV2Navigation)),
+          }
+        }
+        if (href === '/agenda/nuovo') {
+          return { chatExamples, description: 'Compila titolo, tipo, data e ora. Puoi indicare durata, promemoria, luogo, cliente, fascicolo e note. Prima del salvataggio il modulo controlla i conflitti di agenda.' }
+        }
+        const modulo = findStudioModule(href)
+        if (!modulo) return chatExamples.length ? { description: '', chatExamples } : undefined
+        return {
+          description: modulo.subtitle,
+          chatExamples,
+          operations: modulo.cards
+            .filter(scheda => shouldShowNavItem(scheda, bootstrap, appV2Navigation))
+            .map(scheda => ({ label: scheda.title, description: scheda.body, href: scheda.href })),
+        }
+      },
+    )
+    target.iusentraLexMenu = rispondi
+    return () => {
+      if (target.iusentraLexMenu === rispondi) delete target.iusentraLexMenu
+    }
+  }, [bootstrap, appV2Navigation])
   const [navigationQuery, setNavigationQuery] = useState('')
   const searchingNavigation = navigationQuery.trim().length > 0
-  const matchingPrimary = filterStudioNavigation(primaryItems, navigationQuery)
-  const matchingSections = sectionItems.map(section => ({ ...section, items: filterStudioNavigation(section.items, navigationQuery) })).filter(section => section.items.length > 0)
+  const esempiDisponibili = (href: string) => esempiLexPerModulo(href, permesso => hasAnyPermission(bootstrap, [permesso]))
+  const matchingPrimary = filterStudioNavigation(primaryItems, navigationQuery, esempiDisponibili)
+  const matchingSections = sectionItems
+    .map(section => ({ ...section, items: filterStudioNavigation(section.items, navigationQuery, esempiDisponibili) }))
+    .filter(section => section.items.length > 0)
   const matchCount = matchingPrimary.length + matchingSections.reduce((total, section) => total + section.items.length, 0)
   const activeSectionId = sectionItems.find(section => section.items.some(item => isActiveHref(item.href, activePath)))?.id || null
   const [openSectionId,setOpenSectionId]=useState<string | null>(activeSectionId)

@@ -223,3 +223,109 @@ def test_console_distingue_accodamento_dall_avvio_confermato():
         "label": "Avvio non confermato", "class": "warning",
     }
     assert _job_status({"enabled": True}, _surface_run({**run, "result": {}}))["label"] == "In corso"
+
+
+def test_lex_pianificazioni_rispetta_accesso_e_paginazione(tmp_path):
+    import json
+
+    from pct.scheduler_registry import scheduler_registry_repository
+    from tests.test_legal_updates_pipeline import _seed_tenant_admin_for_updates
+
+    _write_studio_config(tmp_path / "config" / "studio.json")
+    app = create_app(_cfg_web(tmp_path))
+    username, password = _seed_platform_superadmin(app)
+    slug, username_studio, password_studio = _seed_tenant_admin_for_updates(app)
+    repo = scheduler_registry_repository(app.config)
+    repo.upsert_default_jobs(app.config)
+    from pct.scheduler_notturno import finestra
+    from pct.scheduler_notturno.registro import RegistroNotte
+
+    ora = finestra.adesso()
+    sera = finestra.sera_della_notte(ora).isoformat()
+    registro = RegistroNotte(repo.db_path)
+    registro.apri_notte(sera, 0, "", ora.isoformat())
+    registro.scrivi_passo(
+        sera, 0, 1, "mailbox_sync_runtime", "completato", messaggio="Giro sintetico concluso.",
+        avvio=ora.isoformat(), fine=ora.isoformat(), avanza=True, conclusa=True,
+    )
+    job = "aggiorna_scadute"
+    for minuto in range(10):
+        repo.record_scheduler_event(
+            job, status="completed", scheduled_at=f"2026-12-01T10:{minuto:02d}:00Z",
+            message="DETTAGLIO_GREZZO_PRIVATO_TEST",
+        )
+    repo.record_scheduler_event("aggiorna_parcelle_scadute", status="failed", scheduled_at="2026-12-01T11:00:00Z")
+
+    def chiedi(client, domanda):
+        response = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]})
+        assert response.status_code == 200
+        data = response.get_data(as_text=True)
+        return next(json.loads(riga[6:])["payload"] for riga in data.splitlines() if riga.startswith("data: {"))
+
+    with app.test_client() as client:
+        client.post("/login", data={"username": username, "password": password})
+        singola = chiedi(client, f"Leggi la pianificazione id {job}")
+        richiesta = singola["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        iniziale = chiedi(client, richiesta)
+        navigazione = iniziale["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        avanti = next(voce["prompt"] for voce in navigazione if voce["label"] == "Pagina successiva")
+        assert avanti.endswith(f"ID {job} pagina 2")
+        payload = chiedi(client, avanti)
+        indietro = payload["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
+        assert indietro.endswith(f"ID {job} pagina 1")
+        cards = [b for b in payload["lex_unified_chat"]["renderer_blocks"] if b["type"] == "client_card"]
+        assert len(cards) == 2
+        campi = [{f["label"]: f["value"] for f in card["fields"]} for card in cards]
+        assert [f["Ora prevista"] for f in campi] == ["2026-12-01T10:01:00Z", "2026-12-01T10:00:00Z"]
+        assert all(f["ID pianificazione"] == job for f in campi)
+        assert "DETTAGLIO_GREZZO_PRIVATO_TEST" not in json.dumps(payload)
+        singola = chiedi(client, "Leggi la pianificazione id aggiorna_scadute")
+        assert singola["lex_unified_chat"]["renderer_blocks"][0]["title"] == "Scadenze scadute"
+
+        repo.record_scheduler_event(job, status="failed", scheduled_at="2026-12-01T10:12:00Z")
+        filtrata = chiedi(client, f"Mostra la cronologia delle pianificazioni ID {job} con stato registrato completed")
+        blocchi_filtrati = filtrata["lex_unified_chat"]["renderer_blocks"]
+        pagina_due = next(a["prompt"] for a in blocchi_filtrati[-1]["items"] if a["label"] == "Pagina successiva")
+        assert pagina_due.endswith("con stato registrato completed pagina 2")
+        esecuzioni = [b for b in blocchi_filtrati if b["type"] == "client_card"]
+        seconda = chiedi(client, pagina_due)
+        esecuzioni.extend(b for b in seconda["lex_unified_chat"]["renderer_blocks"] if b["type"] == "client_card")
+        orari = [next(f["value"] for f in b["fields"] if f["label"] == "Ora prevista") for b in esecuzioni]
+        assert orari == [f"2026-12-01T10:{n:02d}:00Z" for n in reversed(range(10))]
+        fallite = chiedi(client, f"Mostra la cronologia delle pianificazioni ID {job} con stato registrato failed")
+        assert sum(b["type"] == "client_card" for b in fallite["lex_unified_chat"]["renderer_blocks"]) == 1
+
+        modelli = chiedi(client, "Mostra i modelli di pianificazione pagina 2")
+        modelli_cards = [b for b in modelli["lex_unified_chat"]["renderer_blocks"] if b["type"] == "client_card"]
+        assert modelli_cards and len(modelli_cards) <= 8
+        singolo_modello = chiedi(client, "Leggi il modello di pianificazione id agent_clienti_soggetti")
+        scheda = singolo_modello["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["title"] == "Agente clienti e soggetti"
+        campi_modello = {f["label"]: f["value"] for f in scheda["fields"]}
+        assert campi_modello["ID modello"] == "agent_clienti_soggetti"
+        assert "Verifica presenza archivi clienti e soggetti." in campi_modello["Criteri"]
+
+        notte = chiedi(client, "Leggi la sequenza notturna")
+        notte_blocchi = notte["lex_unified_chat"]["renderer_blocks"]
+        assert notte_blocchi[0]["title"] == "Sequenza notturna"
+        assert notte["answer"] == "Conclusa"
+        assert "Giro sintetico concluso." in json.dumps(notte)
+        presidi = chiedi(client, "Mostra lo stato dei presidi delle pianificazioni")
+        assert "mailbox_sync_runtime" in json.dumps(presidi["lex_unified_chat"])
+        semaforo = chiedi(client, "Mostra il semaforo dei motori")
+        assert semaforo["lex_unified_chat"]["renderer_blocks"][0]["title"] == "Semaforo dei motori"
+        archivio = chiedi(client, "Leggi lo stato dell’archivio legale")
+        assert archivio["lex_unified_chat"]["renderer_blocks"][0]["title"] == "Archivio legale"
+
+    with app.test_client() as client:
+        client.post("/login", data={"username": username_studio, "password": password_studio, "studio_slug": slug})
+        negato = chiedi(client, "Mostra le pianificazioni")
+        assert "amministratore di piattaforma" in negato["answer"]
+        assert not negato.get("lex_unified_chat")
+
+        modelli_negati = chiedi(client, "Mostra i modelli di pianificazione")
+        assert "amministratore di piattaforma" in modelli_negati["answer"]
+        assert not modelli_negati.get("lex_unified_chat")
+        notte_negata = chiedi(client, "Leggi la sequenza notturna")
+        assert "amministratore di piattaforma" in notte_negata["answer"]
+        assert not notte_negata.get("lex_unified_chat")

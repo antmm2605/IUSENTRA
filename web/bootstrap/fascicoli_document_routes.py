@@ -16,7 +16,7 @@ from typing import Any
 from flask import Flask, flash, g, jsonify, redirect, request, url_for
 
 from pct.document_management import normalize_document_tags
-from pct.fascicoli import TipoDocumento
+from pct.fascicoli import MetadatiDocumentoObsoleti, TipoDocumento
 from pct.mediazione_documenti import contiene_modulo_pdf
 from web.bootstrap.fascicoli_document_helpers import (
     classifica_tipo_documento,
@@ -60,21 +60,29 @@ def register_fascicoli_document_routes(
 ) -> None:
     """Register fascicolo document upload, preview, import, and download routes."""
     @app.route("/fascicoli/<id_fasc>/documenti/carica", methods=["POST"])
-    def carica_documento(id_fasc):
+    def carica_documento(id_fasc, *, allegato=None):
+        from web.services.clienti_visibilita import cliente_visibile
+
+        utente = g.get("utente_corrente")
+        if not utente or not utente.ha_permesso("fascicoli.scrivi"):
+            return jsonify(ok=False, messaggio="Accesso non consentito."), 403
+        risposta_json = allegato is not None or wants_json_response()
         gestore_fascicoli = get_fascicoli()
-        files = [
+        fascicolo = gestore_fascicoli.get(id_fasc)
+        if not fascicolo or (fascicolo.id_cliente and not cliente_visibile(fascicolo.id_cliente)):
+            return jsonify(ok=False, messaggio="Fascicolo non trovato."), 404
+        files = [allegato] if allegato is not None else [
             storage
             for field_name in ("files", "file")
             for storage in request.files.getlist(field_name)
             if storage and storage.filename
         ]
         if not files:
-            if wants_json_response():
+            if risposta_json:
                 return jsonify({"ok": False, "messaggio": "Nessun file selezionato."}), 400
             flash("Nessun file selezionato.", "warning")
             return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc))
-        form = request.form
-        utente = g.utente_corrente
+        form = {} if allegato is not None else request.form
         modalita_raw = str(form.get("classificazione_modalita") or form.get("classificazione") or "").strip().lower()
         manuale = modalita_raw == "manuale" or (not modalita_raw and bool(form.get("tipo_doc")))
         documenti_creati = []
@@ -114,7 +122,8 @@ def register_fascicoli_document_routes(
                     # la conversione anticipata li appiattisce. Le procedure
                     # di firma e deposito non cambiano.
                     preserva_contenuto_originale=(
-                        storage.filename.lower().endswith(".pdf") and contiene_modulo_pdf(raw)
+                        allegato is not None
+                        or (storage.filename.lower().endswith(".pdf") and contiene_modulo_pdf(raw))
                     ),
                 )
                 documenti_creati.append(documento)
@@ -157,7 +166,7 @@ def register_fascicoli_document_routes(
             flash(msg, "success")
             audit("fascicoli.documento.carica", "fascicolo", id_fasc, dettagli=f"{count} file")
             clear_react_fascicoli_list_cache()
-            if wants_json_response():
+            if risposta_json:
                 return jsonify(
                     {
                         "ok": True,
@@ -171,26 +180,42 @@ def register_fascicoli_document_routes(
         except (ValueError, KeyError) as exc:
             app.logger.warning("Caricamento documento non valido id_fasc=%s: %s", id_fasc, exc)
             msg = "Documento non caricato. Verifica fascicolo, nome file e formato."
-            if wants_json_response():
+            if risposta_json:
                 return jsonify({"ok": False, "messaggio": msg}), 400
             flash(msg, "danger")
         except Exception as exc:
             app.logger.exception("Errore carica_documento id_fasc=%s: %s", id_fasc, exc)
             msg = "Archivio documenti momentaneamente occupato. Riprova tra pochi secondi."
-            if wants_json_response():
+            if risposta_json:
                 return jsonify({"ok": False, "messaggio": msg}), 503
             flash(msg, "danger")
         return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc))
     @app.route("/fascicoli/<id_fasc>/documenti/<id_doc>/metadati", methods=["POST"])
-    def aggiorna_metadati_documento(id_fasc, id_doc):
+    def aggiorna_metadati_documento(id_fasc, id_doc, *, proposta: dict | None = None):
+        from web.services.clienti_visibilita import cliente_visibile
+
+        utente = g.get("utente_corrente")
+        if not utente or not utente.ha_permesso("fascicoli.scrivi"):
+            return jsonify(ok=False, messaggio="Accesso non consentito."), 403
+        risposta_json = proposta is not None or wants_json_response()
         gestore_fascicoli = get_fascicoli()
+        fascicolo = gestore_fascicoli.get(id_fasc)
+        if not fascicolo or (fascicolo.id_cliente and not cliente_visibile(fascicolo.id_cliente)):
+            return jsonify(ok=False, messaggio="Documento non trovato."), 404
+        valori = proposta["valori"] if proposta is not None else request.form
+        vincoli = {}
+        if proposta is not None:
+            *revisione, tags_attesi = proposta["revisione"]
+            vincoli = {"revisione_attesa": (*revisione, tuple(tags_attesi)), "salvataggio_mirato": True}
+        tags = normalize_document_tags(valori.get("tags", "")) if proposta is None or "tags" in valori else None
         try:
             gestore_fascicoli.aggiorna_documento_metadati(
                 id_fasc,
                 id_doc,
-                note=request.form.get("note"),
-                data_documento=request.form.get("data_documento"),
-                tags=normalize_document_tags(request.form.get("tags", "")),
+                note=valori.get("note"),
+                data_documento=valori.get("data_documento"),
+                tags=tags,
+                **vincoli,
             )
             audit(
                 "fascicoli.documento.metadati",
@@ -198,8 +223,13 @@ def register_fascicoli_document_routes(
                 id_fasc,
                 dettagli=f"doc {id_doc}",
             )
-            flash("Metadati documento aggiornati.", "success")
             clear_react_fascicoli_list_cache()
+            if risposta_json:
+                return jsonify(ok=True, messaggio="Dati del documento aggiornati.",
+                               redirect_url=url_for("dettaglio_fascicolo", id_fasc=id_fasc) + "#documenti")
+            flash("Metadati documento aggiornati.", "success")
+        except MetadatiDocumentoObsoleti as exc:
+            return jsonify(ok=False, messaggio=str(exc)), 409
         except Exception as exc:
             app.logger.exception(
                 "Errore aggiorna_metadati_documento id_fasc=%s id_doc=%s: %s",
@@ -207,40 +237,55 @@ def register_fascicoli_document_routes(
                 id_doc,
                 exc,
             )
-            flash("Impossibile aggiornare i metadati del documento. Verifica i dati e riprova.", "danger")
+            messaggio = "Impossibile aggiornare i metadati del documento. Verifica i dati e riprova."
+            if risposta_json:
+                return jsonify(ok=False, messaggio=messaggio), 400
+            flash(messaggio, "danger")
         return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc, focus="documenti"))
     @app.route("/fascicoli/<id_fasc>/documenti/<id_doc>/rinomina", methods=["POST"])
-    def rinomina_documento(id_fasc, id_doc):
+    def rinomina_documento(id_fasc, id_doc, *, proposta: dict | None = None):
         response = rinomina_documento_response(
             app=app,
             get_fascicoli=get_fascicoli,
             audit=audit,
-            wants_json=wants_json_response,
+            wants_json=(lambda: True) if proposta is not None else wants_json_response,
             id_fasc=id_fasc,
             id_doc=id_doc,
+            proposta=proposta,
         )
         clear_react_fascicoli_list_cache()
         return response
 
     @app.route("/fascicoli/<id_fasc>/documenti/<id_doc>/ruota", methods=["POST"])
-    def salva_rotazione_documento(id_fasc, id_doc):
+    def salva_rotazione_documento(id_fasc, id_doc, *, proposta: dict | None = None):
+        from hashlib import sha256
+
+        from pct.document_signature_state import document_bytes_have_real_digital_signature
+        from web.services.clienti_visibilita import cliente_visibile
+
+        utente = g.get("utente_corrente")
+        if not utente or not utente.ha_permesso("fascicoli.scrivi"):
+            return jsonify(ok=False, messaggio="Accesso non consentito."), 403
         gestore_fascicoli = get_fascicoli()
         try:
             fascicolo = gestore_fascicoli.get(id_fasc)
-            if not fascicolo:
+            if not fascicolo or (fascicolo.id_cliente and not cliente_visibile(fascicolo.id_cliente)):
                 return jsonify({"ok": False, "messaggio": "Fascicolo non trovato."}), 404
             documento = next((doc for doc in fascicolo.documenti if doc.id == id_doc), None)
             if not documento:
                 return jsonify({"ok": False, "messaggio": "Documento non trovato."}), 404
-            payload = request.get_json(silent=True) or request.form or {}
+            payload = proposta if proposta is not None else (request.get_json(silent=True) or request.form or {})
             rotation = int(payload.get("rotation") or payload.get("angolo") or 0) % 360
             if rotation not in {90, 180, 270}:
                 return jsonify({"ok": False, "messaggio": "Scegli una rotazione di 90, 180 o 270 gradi."}), 400
             percorso = percorso_documento_lettura(gestore_fascicoli, id_fasc, id_doc)
             data = decrypt_doc(percorso.read_bytes())
+            if proposta is not None and sha256(data).hexdigest() != proposta["impronta"]:
+                return jsonify(ok=False, messaggio="Il PDF è cambiato. Riapri la proposta di rotazione."), 409
             operational_name = nome_documento_operativo(documento, percorso, data)
             lower_name = operational_name.casefold()
-            if lower_name.endswith((".p7m", ".enc")) or bool(getattr(documento, "firmato_digitalmente", False)):
+            if (lower_name.endswith((".p7m", ".enc")) or documento.firmato_digitalmente
+                    or document_bytes_have_real_digital_signature(data, operational_name)):
                 return jsonify(
                     {
                         "ok": False,
@@ -260,7 +305,6 @@ def register_fascicoli_document_routes(
             rotated_payload, pages = rotate_pdf_bytes(data, angle=rotation, name=operational_name)
             stem = Path(operational_name).stem or Path(str(getattr(documento, "nome", "") or "documento")).stem or "documento"
             rotated_name = f"{stem} - ruotato {rotation} gradi.pdf"
-            utente = getattr(g, "utente_corrente", None)
             tags = list(dict.fromkeys([*(getattr(documento, "tags", []) or []), "rotazione"]))
             rotated_doc = salva_documento_fascicolo(
                 gf=gestore_fascicoli,

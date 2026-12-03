@@ -40,6 +40,7 @@ import {
   type RegistryOption,
 } from '../clientiNuovoData'
 import { redirectAfterSuccess, submitFormJson } from '../formSubmit'
+import { bozzeAnagraficaLex, type BozzaAnagraficaLex } from '../anagraficaLex'
 import { workWindowUrl } from './workWindowRoutes'
 import { destinazioneDopoSalvataggio, destinazioneInterna, messaggioSalvataggio } from '../lib/salvataggioCliente'
 import { anagraficaDraftKey, useAnagraficaDraft, type AnagraficaDraftStatus } from '../features/anagrafiche/useAnagraficaDraft'
@@ -70,6 +71,7 @@ const publicRegistryChoices: Array<{ id: PublicRegistryKind; label: string; note
 
 const initialClient: ClientFormState = {
   tipo: 'PERSONA_FISICA',
+  stato: 'ATTIVO',
   nome: '',
   cognome: '',
   ragione_sociale: '',
@@ -952,8 +954,32 @@ function StatsStrip({ data }:{data: ClientiNuovoData}) {
   )
 }
 
-function ClientForm({ data, onCompleteness }:{data: ClientiNuovoData; onCompleteness: (items: RegistryCompletenessItem[]) => void}) {
-  const [values, setValues] = useState<ClientFormState>({...initialClient})
+const FRAMMENTO_RECAPITO_LEX = '#lex-recapito?'
+const CAMPI_RECAPITO_LEX = ['pec', 'email', 'telefono', 'cellulare'] as const
+
+function leggiRecapitoLex(tipo: 'cliente' | 'soggetto') {
+  const hash = window.location.hash
+  if (!hash.startsWith(FRAMMENTO_RECAPITO_LEX)) return null
+  const valori = new URLSearchParams(hash.slice(FRAMMENTO_RECAPITO_LEX.length))
+  const id = valori.get('id_' + tipo)
+  const valore = valori.get('valore')
+  const campo = tipo === 'cliente' && valori.get('campo') === 'stato' && (valore === 'ATTIVO' || valore === 'ARCHIVIATO')
+    ? 'stato'
+    : CAMPI_RECAPITO_LEX.find(voce => voce === valori.get('campo'))
+  return id && campo && valore && valore.length <= 254 ? {id, campo, valore} : null
+}
+
+function rimuoviFrammentoRecapitoLex() {
+  if (window.location.hash.startsWith(FRAMMENTO_RECAPITO_LEX)) {
+    window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search)
+  }
+}
+
+function ClientForm({ data, onCompleteness, bozzaLex, idBozzaLex }:{data: ClientiNuovoData; onCompleteness: (items: RegistryCompletenessItem[]) => void; bozzaLex: BozzaAnagraficaLex | null; idBozzaLex: string}) {
+  const [values, setValues] = useState<ClientFormState>(() => ({...initialClient, ...bozzaLex?.campi}))
+  const [recapitoLex] = useState(() => leggiRecapitoLex('cliente'))
+  const recapitoLexApplicato = useRef(false)
+  const savingRef = useRef(false)
   const [cfStatus, setCfStatus] = useState('')
   const [submitState, setSubmitState] = useState<SubmitState>(() => emptySubmitState())
   const [autofillState, setAutofillState] = useState<ClientDocumentAutofillState>(() => emptyDocumentAutofillState)
@@ -983,6 +1009,7 @@ function ClientForm({ data, onCompleteness }:{data: ClientiNuovoData; onComplete
   const draft = useAnagraficaDraft<ClientFormState>({
     storageKey: clientDraftKey,
     ready: data.source !== 'vuoto',
+    enabled: !idBozzaLex,
     autoRestore: data.mode !== 'edit',
     values,
     initialValues: clientDraftInitial,
@@ -1007,10 +1034,16 @@ function ClientForm({ data, onCompleteness }:{data: ClientiNuovoData; onComplete
     const incoming = {...initialClient, ...data.initialClient}
     const merged = mergeRegistryRefresh(valuesRef.current, persistedValues.current, incoming)
     persistedValues.current = incoming
+    if (recapitoLex && !recapitoLexApplicato.current && data.query.idCliente === recapitoLex.id) {
+      merged.values[recapitoLex.campo] = recapitoLex.valore
+      recapitoLexApplicato.current = true
+      setTouchedFields(current => new Set([...current, recapitoLex.campo]))
+      rimuoviFrammentoRecapitoLex()
+    }
     valuesRef.current = merged.values
     setValues(merged.values)
     setRefreshConflicts(current => [...new Set([...current, ...merged.conflicts])].filter(key => merged.values[key] !== incoming[key]))
-  }, [data])
+  }, [data, recapitoLex])
 
   useEffect(() => {
     if (nextUrl) setValues((current) => ({...current, next_url: nextUrl}))
@@ -1261,11 +1294,14 @@ function ClientForm({ data, onCompleteness }:{data: ClientiNuovoData; onComplete
 
   const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
+    if (savingRef.current) return
+    savingRef.current = true
     setSubmitState({ saving: true, tone: 'neutral', message: 'Salvataggio in corso...' })
     try {
       const formData = new FormData(event.currentTarget)
       const submittedValues = { ...valuesRef.current }
       const result = await submitFormJson(action, formData)
+      if (idBozzaLex) bozzeAnagraficaLex.rimuovi(idBozzaLex)
       persistedValues.current = submittedValues
       if (JSON.stringify(valuesRef.current) === JSON.stringify(submittedValues)) {
         draft.clearAfterSave()
@@ -1288,6 +1324,8 @@ function ClientForm({ data, onCompleteness }:{data: ClientiNuovoData; onComplete
       if (destinazione) redirectAfterSuccess({ ...result, redirect: destinazione }, destinazione)
     } catch (error) {
       setSubmitState({ saving: false, tone: 'danger', message: error instanceof Error ? error.message : 'Salvataggio non riuscito.' })
+    } finally {
+      savingRef.current = false
     }
   }
 
@@ -1298,6 +1336,7 @@ function ClientForm({ data, onCompleteness }:{data: ClientiNuovoData; onComplete
       <DraftAutosaveBar status={draft.status} onRestore={draft.restore} onDiscard={() => { draft.discard(true); touchedFieldsRef.current = new Set(); setTouchedFields(new Set()); setAutofillState(emptyDocumentAutofillState) }}/>
       <Card title="Tipo cliente" icon={<UserCheck size={18}/>} note={data.mode === 'edit' ? 'Aggiornamento anagrafica esistente' : 'Nuova anagrafica governata'}>
         <ChoiceGrid name="tipo" value={asInputValue(values.tipo)} options={data.options.clientTypes} onChange={change}/>
+        {data.mode === 'edit' ? <SelectField label="Stato cliente" name="stato" value={asInputValue(values.stato)} options={data.options.clientStatuses} onChange={change}/> : null}
       </Card>
 
       <Card title={isPhysical ? 'Dati persona fisica' : 'Dati persona giuridica'} icon={isPhysical ? <UserRound size={18}/> : <Building2 size={18}/>} note="Campi coerenti con l'anagrafica dello studio">
@@ -1414,8 +1453,11 @@ function ClientForm({ data, onCompleteness }:{data: ClientiNuovoData; onComplete
   )
 }
 
-function SubjectForm({ data, onCompleteness }:{data: ClientiNuovoData; onCompleteness: (items: RegistryCompletenessItem[]) => void}) {
-  const [values, setValues] = useState<SubjectFormState>({...initialSubject})
+function SubjectForm({ data, onCompleteness, bozzaLex, idBozzaLex }:{data: ClientiNuovoData; onCompleteness: (items: RegistryCompletenessItem[]) => void; bozzaLex: BozzaAnagraficaLex | null; idBozzaLex: string}) {
+  const [values, setValues] = useState<SubjectFormState>(() => ({...initialSubject, ...bozzaLex?.campi}))
+  const savingRef = useRef(false)
+  const [recapitoLex] = useState(() => leggiRecapitoLex('soggetto'))
+  const recapitoLexApplicato = useRef(false)
   const persistedSubject = useRef<SubjectFormState | undefined>(undefined)
   const [subjectConflicts, setSubjectConflicts] = useState<string[]>([])
   const [cfStatus, setCfStatus] = useState('')
@@ -1463,12 +1505,18 @@ function SubjectForm({ data, onCompleteness }:{data: ClientiNuovoData; onComplet
       const incoming = { ...initialSubject, ...data.initialSubject }
       const merged = mergeRegistryRefresh(valuesRef.current, persistedSubject.current, incoming)
       persistedSubject.current = incoming
+      if (data.mode === 'edit_subject' && recapitoLex && !recapitoLexApplicato.current && data.query.idSoggetto === recapitoLex.id) {
+        merged.values[recapitoLex.campo] = recapitoLex.valore
+        recapitoLexApplicato.current = true
+        setTouchedFields(current => new Set([...current, recapitoLex.campo]))
+        rimuoviFrammentoRecapitoLex()
+      }
       valuesRef.current = merged.values
       setValues(merged.values)
       setSubjectConflicts(current => [...new Set([...current.filter(key => merged.values[key] !== incoming[key]), ...merged.conflicts])])
       return
     }
-  }, [data.mode, data.initialSubject])
+  }, [data.mode, data.initialSubject, data.query.idSoggetto, recapitoLex])
 
   const subjectDraftInitial = useMemo<SubjectFormState>(() => ({ ...initialSubject, ...data.initialSubject }), [data.initialSubject])
   const subjectDraftKey = useMemo(
@@ -1482,6 +1530,7 @@ function SubjectForm({ data, onCompleteness }:{data: ClientiNuovoData; onComplet
   const draft = useAnagraficaDraft<SubjectFormState>({
     storageKey: subjectDraftKey,
     ready: data.source !== 'vuoto',
+    enabled: !idBozzaLex,
     autoRestore: data.mode !== 'edit_subject',
     values,
     initialValues: subjectDraftInitial,
@@ -1765,6 +1814,8 @@ function SubjectForm({ data, onCompleteness }:{data: ClientiNuovoData; onComplet
   const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
     if (subjectConflicts.length) return
+    if (savingRef.current) return
+    savingRef.current = true
     setSubmitState({ saving: true, tone: 'neutral', message: 'Salvataggio in corso...' })
     try {
       const formData = new FormData(event.currentTarget)
@@ -1773,6 +1824,7 @@ function SubjectForm({ data, onCompleteness }:{data: ClientiNuovoData; onComplet
         formData.set('expected_revision', persistedSubject.current._revision)
       }
       const result = await submitFormJson(action, formData)
+      if (idBozzaLex) bozzeAnagraficaLex.rimuovi(idBozzaLex)
       persistedSubject.current = submittedValues
       if (JSON.stringify(valuesRef.current) === JSON.stringify(submittedValues)) {
         draft.clearAfterSave()
@@ -1785,6 +1837,8 @@ function SubjectForm({ data, onCompleteness }:{data: ClientiNuovoData; onComplet
       redirectAfterSuccess({ ...result, redirect: subjectDestination(result.redirect || subjectCancelPath) }, subjectCancelHref)
     } catch (error) {
       setSubmitState({ saving: false, tone: 'danger', message: error instanceof Error ? error.message : 'Salvataggio non riuscito.' })
+    } finally {
+      savingRef.current = false
     }
   }
 
@@ -1972,6 +2026,12 @@ function QualityRail({ data, items }:{data: ClientiNuovoData; items: RegistryCom
 export function NuovoClientePage() {
   const [data, setData] = useState<ClientiNuovoData>(emptyClientiNuovoData)
   const [tab, setTab] = useState<Tab>(initialTab)
+  const idBozzaLex = /^\/(?:clienti|soggetti)\/nuovo\/?$/.test(window.location.pathname)
+    ? new URLSearchParams(window.location.search).get('bozza_lex') || '' : ''
+  const [bozzaLex] = useState(() => {
+    const bozza = bozzeAnagraficaLex.leggi(idBozzaLex)
+    return bozza?.area === initialTab() ? bozza : null
+  })
   const [loading, setLoading] = useState(true)
   useBusyActivity(loading, 'Caricamento dell’anagrafica…')
   const [clientCompleteness, setClientCompleteness] = useState<RegistryCompletenessItem[]>([])
@@ -2026,8 +2086,8 @@ export function NuovoClientePage() {
       {tab === 'cliente' ? <StatsStrip data={data}/> : null}
 
       <div className="iu-cln-tabs" role="group" aria-label="Scelta anagrafica">
-        <button type="button" className={tab === 'cliente' ? 'is-active' : ''} aria-pressed={tab === 'cliente'} onClick={() => setTab('cliente')} disabled={data.mode === 'edit_subject'}><UserPlus size={17}/>{data.mode === 'edit' ? 'Cliente' : 'Nuovo Cliente'}</button>
-        <button type="button" className={tab === 'soggetto' ? 'is-active' : ''} aria-pressed={tab === 'soggetto'} onClick={() => setTab('soggetto')} disabled={data.mode === 'edit'}><UsersRound size={17}/>{data.mode === 'edit_subject' ? 'Soggetto' : 'Nuovo Soggetto'}</button>
+        <button type="button" className={tab === 'cliente' ? 'is-active' : ''} aria-pressed={tab === 'cliente'} onClick={() => setTab('cliente')} disabled={data.mode === 'edit_subject' || bozzaLex?.area === 'soggetto'}><UserPlus size={17}/>{data.mode === 'edit' ? 'Cliente' : 'Nuovo Cliente'}</button>
+        <button type="button" className={tab === 'soggetto' ? 'is-active' : ''} aria-pressed={tab === 'soggetto'} onClick={() => setTab('soggetto')} disabled={data.mode === 'edit' || bozzaLex?.area === 'cliente'}><UsersRound size={17}/>{data.mode === 'edit_subject' ? 'Soggetto' : 'Nuovo Soggetto'}</button>
         <span>{loading ? 'Caricamento dati...' : 'Salvataggio sicuro attivo'}</span>
       </div>
 
@@ -2046,7 +2106,12 @@ export function NuovoClientePage() {
 
       <section className="iu-cln-layout">
         <div className="iu-cln-main">
-          {tab === 'cliente' ? <ClientForm data={data} onCompleteness={setClientCompleteness}/> : <SubjectForm data={data} onCompleteness={setSubjectCompleteness}/>}
+          {idBozzaLex && !bozzaLex ? (
+            <p className="iu-cln-flow-alert" role="status">La bozza di Lex è scaduta o non è disponibile in questa sessione. Puoi compilare la scheda qui.</p>
+          ) : null}
+          {tab === 'cliente'
+            ? <ClientForm data={data} onCompleteness={setClientCompleteness} bozzaLex={bozzaLex?.area === 'cliente' ? bozzaLex : null} idBozzaLex={idBozzaLex}/>
+            : <SubjectForm data={data} onCompleteness={setSubjectCompleteness} bozzaLex={bozzaLex?.area === 'soggetto' ? bozzaLex : null} idBozzaLex={idBozzaLex}/>}
         </div>
         <QualityRail data={data} items={tab === 'cliente' ? clientCompleteness : subjectCompleteness}/>
       </section>

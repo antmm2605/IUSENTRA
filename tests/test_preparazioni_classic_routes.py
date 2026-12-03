@@ -1,4 +1,5 @@
 """Scrittore classico governato: bozza leggibile anche su conflitto o risposta incerta."""
+from html.parser import HTMLParser
 from pathlib import Path
 from types import SimpleNamespace
 from uuid import uuid4
@@ -19,7 +20,6 @@ def classic(context, monkeypatch):
     manager = GestionePreparazioniSql(repo)
     monkeypatch.setattr(module, "get_wizard_pro", lambda: manager)
     monkeypatch.setattr(module, "get_fascicoli", lambda: SimpleNamespace(get=lambda key: None))
-    monkeypatch.setattr(module, "get_agenda", lambda: SimpleNamespace(get=lambda key: None))
     app = Flask(__name__)
     app.secret_key = "prova-tecnica"
     app.jinja_loader = ChoiceLoader([DictLoader({"base.html": "{% block content %}{% endblock %}"}),
@@ -54,6 +54,7 @@ def test_classic_uncertain_response_retries_original_command(classic, monkeypatc
     body = {"commandKey": str(uuid4()), "expectedRevision": "0", "note_preparazione": "Nota da recuperare"}
     def unavailable(*args, **kwargs):
         raise RuntimeError("Guasto controllato")
+    esegui = manager.execute
     monkeypatch.setattr(manager, "execute", unavailable)
     result = client.post(f'/wizard-pro/{item["id"]}/step/3', data=body)
     html = result.get_data(as_text=True)
@@ -61,7 +62,27 @@ def test_classic_uncertain_response_retries_original_command(classic, monkeypatc
     assert "Recupera lo stesso salvataggio" in html and body["commandKey"] in html
     assert 'name="expectedRevision" value="0"' in html
     assert "Nota da recuperare" in html
+    assert result.headers["Cache-Control"] == "no-store"
     assert repo.get(item["id"])["revision"] == 0
+
+    class CampiRecupero(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.campi = {}
+
+        def handle_starttag(self, tag, attributi):
+            valori = dict(attributi)
+            if tag == "input" and valori.get("type") == "hidden":
+                self.campi[valori["name"]] = valori["value"]
+
+    modulo = CampiRecupero()
+    modulo.feed(html)
+    assert modulo.campi == body
+    monkeypatch.setattr(manager, "execute", esegui)
+    recuperata = client.post(f'/wizard-pro/{item["id"]}/step/3', data=modulo.campi)
+    assert recuperata.status_code == 302
+    assert repo.get(item["id"])["record"]["note_preparazione"] == "Nota da recuperare"
+    assert repo.get(item["id"])["revision"] == 1
 
 
 def test_classic_esito_requires_both_permissions(classic):
@@ -75,3 +96,12 @@ def test_classic_esito_requires_fascicolo_permission(classic):
     permissions.remove("fascicoli.scrivi")
     response = client.post(f'/wizard-pro/{item["id"]}/step/5', data={"commandKey": str(uuid4()), "expectedRevision": "0"})
     assert response.status_code == 403 and repo.get(item["id"])["revision"] == 0
+
+
+def test_classic_form_keeps_json_for_api_callers(classic):
+    client, _, repo, item, _, _ = classic
+    result = client.post(f'/wizard-pro/{item["id"]}/step/3', data={"note_preparazione": "Bozza"},
+                         headers={"Accept": "application/json"})
+    assert result.status_code == 428
+    assert result.json["code"] == "precondition_required"
+    assert repo.get(item["id"])["revision"] == 0

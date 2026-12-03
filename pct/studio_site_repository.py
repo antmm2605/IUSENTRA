@@ -312,7 +312,7 @@ class StudioSiteRepository:
                 str(preset.get("preview") or ""),
                 _json_dump(preset.get("tokens") or {}),
                 _json_dump(preset.get("home_blocks") or []),
-                1,
+                True,
             )
             conn.execute(
                 """
@@ -536,9 +536,9 @@ class StudioSiteRepository:
         clauses = ["1 = 1"]
         params: list[Any] = []
         if published_only:
-            clauses.append("is_published = 1")
+            clauses.append("is_published = TRUE")
         if active_only:
-            clauses.append("is_active = 1")
+            clauses.append("is_active = TRUE")
         if query:
             token = f"%{clean_text(query).lower()}%"
             clauses.append(
@@ -620,11 +620,11 @@ class StudioSiteRepository:
                     clean_text(defaults.get("facebook_url")),
                     clean_text(defaults.get("instagram_url")),
                     clean_text(defaults.get("linkedin_url")),
-                    1 if truthy(defaults.get("show_legal_tools")) else 0,
-                    1 if truthy(defaults.get("show_applications")) else 0,
-                    1 if truthy(defaults.get("show_legal_news")) else 0,
-                    1 if truthy(defaults.get("is_published")) else 0,
-                    0 if defaults.get("is_active") is False else 1,
+                    truthy(defaults.get("show_legal_tools")),
+                    truthy(defaults.get("show_applications")),
+                    truthy(defaults.get("show_legal_news")),
+                    truthy(defaults.get("is_published")),
+                    defaults.get("is_active") is not False,
                 ),
             )
             conn.commit()
@@ -686,11 +686,11 @@ class StudioSiteRepository:
                     clean_text(self._valore_aggiornato(payload, current, "facebook_url")),
                     clean_text(self._valore_aggiornato(payload, current, "instagram_url")),
                     clean_text(self._valore_aggiornato(payload, current, "linkedin_url")),
-                    1 if truthy(payload.get("show_legal_tools", current.get("show_legal_tools"))) else 0,
-                    1 if truthy(payload.get("show_applications", current.get("show_applications"))) else 0,
-                    1 if truthy(payload.get("show_legal_news", current.get("show_legal_news"))) else 0,
-                    1 if truthy(payload.get("is_published", current.get("is_published"))) else 0,
-                    0 if payload.get("is_active", current.get("is_active")) is False else 1,
+                    truthy(payload.get("show_legal_tools", current.get("show_legal_tools"))),
+                    truthy(payload.get("show_applications", current.get("show_applications"))),
+                    truthy(payload.get("show_legal_news", current.get("show_legal_news"))),
+                    truthy(payload.get("is_published", current.get("is_published"))),
+                    payload.get("is_active", current.get("is_active")) is not False,
                     clean_text(payload.get("theme_template") or current.get("theme_template") or DEFAULT_THEME_TEMPLATE),
                     clean_text(payload.get("theme_variant") or current.get("theme_variant") or "default"),
                     _json_column_value(
@@ -704,8 +704,8 @@ class StudioSiteRepository:
                     _json_column_value(payload.get("layout_json", current.get("layout_json")), {}),
                     _json_column_value(payload.get("effects_json", current.get("effects_json")), {}),
                     sanitize_custom_css(payload.get("custom_css", current.get("custom_css"))),
-                    1 if truthy(payload.get("cookie_banner_enabled", current.get("cookie_banner_enabled"))) else 0,
-                    1 if truthy(payload.get("analytics_enabled", current.get("analytics_enabled"))) else 0,
+                    truthy(payload.get("cookie_banner_enabled", current.get("cookie_banner_enabled"))),
+                    truthy(payload.get("analytics_enabled", current.get("analytics_enabled"))),
                     clean_text(self._valore_aggiornato(payload, current, "analytics_provider")),
                     clean_text(self._valore_aggiornato(payload, current, "analytics_id")),
                     _json_column_value(payload.get("seo_json", current.get("seo_json")), {}),
@@ -774,6 +774,19 @@ class StudioSiteRepository:
                 LIMIT ?
                 """,
                 (int(site_id), int(limit or 20)),
+            ).fetchall()
+        return [self._row_to_dict(row) or {} for row in rows]
+
+    def list_design_revision_headers(self, site_id: int, *, limit: int, offset: int) -> list[dict[str, Any]]:
+        with self._connect() as conn:
+            rows = conn.execute(
+                """
+                SELECT id, label, created_at, created_by FROM site_design_revision
+                WHERE site_id = ?
+                ORDER BY created_at DESC, id DESC
+                LIMIT ? OFFSET ?
+                """,
+                (int(site_id), int(limit), int(offset)),
             ).fetchall()
         return [self._row_to_dict(row) or {} for row in rows]
 
@@ -893,13 +906,14 @@ class StudioSiteRepository:
             conn.commit()
         return self.get_ai_article_job(site_id, job_id) or {}
 
-    def list_ai_article_jobs(self, site_id: int, *, limit: int | None = 30) -> list[dict[str, Any]]:
+    def list_ai_article_jobs(self, site_id: int, *, limit: int | None = 30, offset: int = 0) -> list[dict[str, Any]]:
         return self._list_rows(
             "site_ai_article_job",
             site_id=site_id,
             order_by="created_at DESC, id DESC",
             json_fields=("payload_json", "result_json", "risk_checklist_json"),
             limit=limit,
+            offset=offset,
         )
 
     def get_ai_article_job(self, site_id: int, job_id: int) -> dict[str, Any] | None:
@@ -946,6 +960,7 @@ class StudioSiteRepository:
         order_by: str = "id ASC",
         json_fields: tuple[str, ...] = (),
         limit: int | None = None,
+        offset: int = 0,
     ) -> list[dict[str, Any]]:
         sql = f"SELECT * FROM {table} WHERE site_id = ?"
         query_params: list[Any] = [int(site_id)]
@@ -956,6 +971,9 @@ class StudioSiteRepository:
         if limit:
             sql += " LIMIT ?"
             query_params.append(int(limit))
+            if offset:
+                sql += " OFFSET ?"
+                query_params.append(int(offset))
         with self._connect() as conn:
             rows = conn.execute(sql, tuple(query_params)).fetchall()
         return [self._row_to_dict(row, json_fields=json_fields) or {} for row in rows]
@@ -1032,11 +1050,11 @@ class StudioSiteRepository:
             if is_home:
                 if page_id:
                     conn.execute(
-                        "UPDATE site_page SET is_home = 0 WHERE site_id = ? AND id <> ?",
+                        "UPDATE site_page SET is_home = FALSE WHERE site_id = ? AND id <> ?",
                         (int(site_id), int(page_id)),
                     )
                 else:
-                    conn.execute("UPDATE site_page SET is_home = 0 WHERE site_id = ?", (int(site_id),))
+                    conn.execute("UPDATE site_page SET is_home = FALSE WHERE site_id = ?", (int(site_id),))
             if current:
                 conn.execute(
                     """
@@ -1051,9 +1069,9 @@ class StudioSiteRepository:
                         clean_text(self._valore_aggiornato(payload, current, "excerpt")),
                         _json_dump(body),
                         clean_text(payload.get("status") or current.get("status") or "draft"),
-                        1 if truthy(payload.get("show_in_menu", current.get("show_in_menu"))) else 0,
+                        truthy(payload.get("show_in_menu", current.get("show_in_menu"))),
                         int(self._valore_aggiornato(payload, current, "sort_order") or 0),
-                        1 if is_home else 0,
+                        is_home,
                         clean_text(self._valore_aggiornato(payload, current, "seo_title")),
                         clean_text(self._valore_aggiornato(payload, current, "seo_description")),
                         int(page_id),
@@ -1079,9 +1097,9 @@ class StudioSiteRepository:
                         clean_text(payload.get("excerpt")),
                         _json_dump(body),
                         clean_text(payload.get("status") or "draft"),
-                        1 if truthy(payload.get("show_in_menu", True)) else 0,
+                        truthy(payload.get("show_in_menu", True)),
                         int(payload.get("sort_order") or 0),
-                        1 if is_home else 0,
+                        is_home,
                         clean_text(payload.get("seo_title")),
                         clean_text(payload.get("seo_description")),
                     ),
@@ -1097,7 +1115,7 @@ class StudioSiteRepository:
             "site_article",
             site_id=site_id,
             where="status = 'published'" if published_only else "",
-            order_by="COALESCE(NULLIF(published_at, ''), created_at) DESC, id DESC",
+            order_by="COALESCE(NULLIF(published_at, ''), CAST(created_at AS TEXT)) DESC, id DESC",
             json_fields=("body_json",),
             limit=limit,
         )
@@ -1153,33 +1171,62 @@ class StudioSiteRepository:
                 conn.commit()
                 target_id = int(article_id)
             else:
-                target_id = self._insert_returning_id(
-                    conn,
-                    """
-                    INSERT INTO site_article (
-                        site_id, title, slug, excerpt, cover_url, category, tags_csv, author_name,
-                        body_json, status, published_at, seo_title, seo_description, updated_at
-                    )
-                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP)
-                    """,
-                    (
-                        int(site_id),
-                        clean_text(payload.get("title")),
-                        slug,
-                        clean_text(payload.get("excerpt")),
-                        clean_text(payload.get("cover_url")),
-                        clean_text(payload.get("category")),
-                        clean_text(payload.get("tags_csv")),
-                        clean_text(payload.get("author_name")),
-                        _json_dump(body),
-                        clean_text(payload.get("status") or "draft"),
-                        clean_text(payload.get("published_at")),
-                        clean_text(payload.get("seo_title")),
-                        clean_text(payload.get("seo_description")),
-                    ),
-                )
+                target_id = self._insert_article(conn, site_id, payload, slug, body)
                 conn.commit()
         return self.get_article(site_id, target_id) or {}
+
+    def _insert_article(self, conn: Any, site_id: int, payload: dict[str, Any], slug: str, body: list) -> int:
+        return self._insert_returning_id(
+            conn,
+            """
+            INSERT INTO site_article (
+                site_id, title, slug, excerpt, cover_url, category, tags_csv, author_name,
+                body_json, status, published_at, seo_title, seo_description, updated_at
+            )
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP)
+            """,
+            (
+                int(site_id),
+                clean_text(payload.get("title")),
+                slug,
+                clean_text(payload.get("excerpt")),
+                clean_text(payload.get("cover_url")),
+                clean_text(payload.get("category")),
+                clean_text(payload.get("tags_csv")),
+                clean_text(payload.get("author_name")),
+                _json_dump(body),
+                clean_text(payload.get("status") or "draft"),
+                clean_text(payload.get("published_at")),
+                clean_text(payload.get("seo_title")),
+                clean_text(payload.get("seo_description")),
+            ),
+        )
+
+    def save_article_for_job(
+        self, site_id: int, job: dict[str, Any], payload: dict[str, Any],
+    ) -> dict[str, Any]:
+        """Salva la bozza e il collegamento alla lavorazione nella stessa transazione."""
+        job_id = int(job["id"])
+        slug = self._unique_content_slug("site_article", site_id, str(payload.get("slug") or payload.get("title") or ""))
+        body = parse_blocks(payload.get("body_json"))
+        with self._connect() as conn:
+            query = "SELECT * FROM site_ai_article_job WHERE site_id = ? AND id = ?"
+            if self._postgres_backend is not None:
+                query += " FOR UPDATE"
+            else:
+                conn.execute("BEGIN IMMEDIATE")
+            row = conn.execute(query, (site_id, job_id)).fetchone()
+            corrente = self._row_to_dict(row, json_fields=("payload_json", "result_json", "risk_checklist_json"))
+            if corrente != job or corrente.get("article_id"):
+                raise ValueError("La lavorazione è cambiata. Riapri la proposta.")
+            articolo_id = self._insert_article(conn, site_id, payload, slug, body)
+            conn.execute(
+                """UPDATE site_ai_article_job SET status = ?, article_id = ?, updated_at = CURRENT_TIMESTAMP
+                   WHERE site_id = ? AND id = ?""",
+                ("draft_created", articolo_id, site_id, job_id),
+            )
+            conn.commit()
+        return self.get_article(site_id, articolo_id) or {}
 
     def delete_article(self, site_id: int, article_id: int) -> None:
         self._delete_row("site_article", site_id=site_id, row_id=article_id)
@@ -1214,7 +1261,7 @@ class StudioSiteRepository:
                         clean_text(self._valore_aggiornato(payload, current, "long_description")),
                         clean_text(self._valore_aggiornato(payload, current, "icon")),
                         int(self._valore_aggiornato(payload, current, "sort_order") or 0),
-                        1 if truthy(payload.get("is_visible", current.get("is_visible"))) else 0,
+                        truthy(payload.get("is_visible", current.get("is_visible"))),
                         int(service_id),
                         int(site_id),
                     ),
@@ -1239,7 +1286,7 @@ class StudioSiteRepository:
                         clean_text(payload.get("long_description")),
                         clean_text(payload.get("icon")),
                         int(payload.get("sort_order") or 0),
-                        1 if truthy(payload.get("is_visible", True)) else 0,
+                        truthy(payload.get("is_visible", True)),
                     ),
                 )
                 conn.commit()
@@ -1279,7 +1326,7 @@ class StudioSiteRepository:
                         clean_text(self._valore_aggiornato(payload, current, "email")),
                         clean_text(self._valore_aggiornato(payload, current, "phone")),
                         int(self._valore_aggiornato(payload, current, "sort_order") or 0),
-                        1 if truthy(payload.get("is_visible", current.get("is_visible"))) else 0,
+                        truthy(payload.get("is_visible", current.get("is_visible"))),
                         int(professional_id),
                         int(site_id),
                     ),
@@ -1305,7 +1352,7 @@ class StudioSiteRepository:
                         clean_text(payload.get("email")),
                         clean_text(payload.get("phone")),
                         int(payload.get("sort_order") or 0),
-                        1 if truthy(payload.get("is_visible", True)) else 0,
+                        truthy(payload.get("is_visible", True)),
                     ),
                 )
                 conn.commit()
@@ -1326,9 +1373,9 @@ class StudioSiteRepository:
         with self._connect() as conn:
             if is_primary:
                 if office_id:
-                    conn.execute("UPDATE site_office SET is_primary = 0 WHERE site_id = ? AND id <> ?", (int(site_id), int(office_id)))
+                    conn.execute("UPDATE site_office SET is_primary = FALSE WHERE site_id = ? AND id <> ?", (int(site_id), int(office_id)))
                 else:
-                    conn.execute("UPDATE site_office SET is_primary = 0 WHERE site_id = ?", (int(site_id),))
+                    conn.execute("UPDATE site_office SET is_primary = FALSE WHERE site_id = ?", (int(site_id),))
             if current:
                 conn.execute(
                     """
@@ -1350,8 +1397,8 @@ class StudioSiteRepository:
                         clean_text(self._valore_aggiornato(payload, current, "email")),
                         clean_text(self._valore_aggiornato(payload, current, "opening_hours")),
                         clean_text(self._valore_aggiornato(payload, current, "map_url")),
-                        1 if is_primary else 0,
-                        1 if truthy(payload.get("is_visible", current.get("is_visible"))) else 0,
+                        is_primary,
+                        truthy(payload.get("is_visible", current.get("is_visible"))),
                         int(office_id),
                         int(site_id),
                     ),
@@ -1381,8 +1428,8 @@ class StudioSiteRepository:
                         clean_text(payload.get("email")),
                         clean_text(payload.get("opening_hours")),
                         clean_text(payload.get("map_url")),
-                        1 if is_primary else 0,
-                        1 if truthy(payload.get("is_visible", True)) else 0,
+                        is_primary,
+                        truthy(payload.get("is_visible", True)),
                     ),
                 )
                 conn.commit()
@@ -1395,7 +1442,7 @@ class StudioSiteRepository:
         return self._list_rows(
             "site_booking_rule",
             site_id=site_id,
-            where="is_active = 1" if active_only else "",
+            where="is_active = TRUE" if active_only else "",
             order_by="weekday ASC, start_time ASC",
         )
 
@@ -1420,7 +1467,7 @@ class StudioSiteRepository:
                         clean_text(self._valore_aggiornato(payload, current, "end_time")),
                         int(self._valore_aggiornato(payload, current, "slot_minutes") or 30),
                         int(self._valore_aggiornato(payload, current, "max_requests_per_slot") or 1),
-                        1 if truthy(payload.get("is_active", current.get("is_active"))) else 0,
+                        truthy(payload.get("is_active", current.get("is_active"))),
                         int(rule_id),
                         int(site_id),
                     ),
@@ -1445,7 +1492,7 @@ class StudioSiteRepository:
                         clean_text(payload.get("end_time")),
                         int(payload.get("slot_minutes") or 30),
                         int(payload.get("max_requests_per_slot") or 1),
-                        1 if truthy(payload.get("is_active", True)) else 0,
+                        truthy(payload.get("is_active", True)),
                     ),
                 )
                 conn.commit()
@@ -1505,7 +1552,7 @@ class StudioSiteRepository:
                     clean_text(payload.get("requested_time")),
                     clean_text(payload.get("subject")),
                     clean_text(payload.get("notes")),
-                    1 if truthy(payload.get("privacy_accepted")) else 0,
+                    truthy(payload.get("privacy_accepted")),
                     clean_text(payload.get("status") or "pending"),
                     clean_text(payload.get("agenda_event_id")),
                     clean_text(payload.get("reviewed_by")),
@@ -1537,7 +1584,7 @@ class StudioSiteRepository:
                     clean_text(updates.get("requested_time") or current.get("requested_time")),
                     clean_text(updates.get("subject") or current.get("subject")),
                     clean_text(updates.get("notes") or current.get("notes")),
-                    1 if truthy(updates.get("privacy_accepted", current.get("privacy_accepted"))) else 0,
+                    truthy(updates.get("privacy_accepted", current.get("privacy_accepted"))),
                     clean_text(updates.get("status") or current.get("status")),
                     clean_text(updates.get("agenda_event_id") or current.get("agenda_event_id")),
                     clean_text(updates.get("reviewed_by") or current.get("reviewed_by")),
@@ -1557,6 +1604,9 @@ class StudioSiteRepository:
             limit=limit,
         )
 
+    def get_contact_submission(self, site_id: int, submission_id: int) -> dict[str, Any] | None:
+        return self._get_row("site_contact_submission", site_id=site_id, row_id=submission_id)
+
     def create_contact_submission(self, site_id: int, payload: dict[str, Any]) -> dict[str, Any] | None:
         with self._connect() as conn:
             submission_id = self._insert_returning_id(
@@ -1574,7 +1624,7 @@ class StudioSiteRepository:
                     clean_text(payload.get("phone")),
                     clean_text(payload.get("subject")),
                     clean_text(payload.get("message")),
-                    1 if truthy(payload.get("privacy_accepted")) else 0,
+                    truthy(payload.get("privacy_accepted")),
                 ),
             )
             conn.commit()
@@ -1620,7 +1670,7 @@ class StudioSiteRepository:
     def platform_stats(self) -> dict[str, Any]:
         with self._connect() as conn:
             site_count = conn.execute("SELECT COUNT(*) AS total FROM site_studio").fetchone()
-            published_count = conn.execute("SELECT COUNT(*) AS total FROM site_studio WHERE is_published = 1").fetchone()
+            published_count = conn.execute("SELECT COUNT(*) AS total FROM site_studio WHERE is_published = TRUE").fetchone()
             booking_count = conn.execute("SELECT COUNT(*) AS total FROM site_booking_request WHERE status = 'pending'").fetchone()
             contact_count = conn.execute("SELECT COUNT(*) AS total FROM site_contact_submission").fetchone()
         return {

@@ -61,3 +61,64 @@ def test_visible_timestamp_uses_rome_and_never_exposes_invalid_raw_input():
     assert _date_label("2026-01-08T17:15:00Z") == "08/01/2026 18:15"
     assert _date_label("2026-10-08") == "08/10/2026"
     assert _date_label("unparseable-timestamp") == "n.d."
+
+
+def test_lex_consulta_stato_moduli_e_integrita_nativi(tmp_path):
+    from tests.test_lex_assistente_context_real_requests import _login, _seed_studio_con_moscato
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        nativo = client.get("/api/v1/ui/admin/database").get_json()
+        stato = lex("Mostra lo stato del database tecnico")["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Fonte primaria", "value": str(nativo["sourceTruth"]["authoritative"])} in stato[0]["fields"]
+        assert {"label": "Moduli monitorati", "value": str(nativo["summary"]["modulesMonitored"])} in stato[0]["fields"]
+        azioni = {voce["label"]: voce["prompt"] for voce in stato[-1]["items"] if "prompt" in voce}
+        assert "path" not in repr(stato[0]["fields"]).lower()
+        moduli = lex(azioni["Mostra i moduli"])["lex_unified_chat"]["renderer_blocks"]
+        assert moduli[0]["title"] == nativo["modules"][0]["label"]
+        verifica_nativa = client.get("/admin/database/verifica").get_json()
+        risposta = lex(azioni["Verifica l’integrità"])["answer"]
+        assert verifica_nativa["ok"]
+        if verifica_nativa["n_problemi"]:
+            assert risposta == f'Problemi rilevati dalla verifica: {verifica_nativa["n_problemi"]}.'
+        else:
+            assert "non ha rilevato problemi" in risposta
+
+        precheck_nativo = client.post("/admin/database/preverifica-sqlite").get_json()
+        precheck_lex = lex(azioni["Esegui pre-verifica SQLite"])
+        assert precheck_lex["answer"] == precheck_nativo["messaggio"]
+        scheda, *moduli_precheck, fonte = precheck_lex["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Stato", "value": precheck_nativo["stato"]} in scheda["fields"]
+        assert [blocco["title"] for blocco in moduli_precheck] == list(
+            precheck_nativo["audit_migrazione"]["precheck"].get("modules") or {}
+        )
+        uso_nativo = client.get("/api/v1/ui/admin/database").get_json()["usage"]
+        uso_lex = lex(azioni["Mostra statistiche d’uso"])
+        if uso_nativo["available"]:
+            scheda_uso = uso_lex["lex_unified_chat"]["renderer_blocks"][0]
+            assert any(campo["label"] == "Eventi rilevati" for campo in scheda_uso["fields"])
+        else:
+            assert "non sono disponibili" in uso_lex["answer"]
+
+        proposta = lex(azioni["Prepara ottimizzazione"])["lex_unified_chat"]["renderer_blocks"][0]
+        conferma = proposta["actions"][0]["prompt"]
+        ottimizzazione = lex(conferma)
+        assert "completata" in ottimizzazione["answer"].lower()
+        assert "non è più valida" in lex(conferma)["answer"]
+
+        from io import BytesIO
+        from zipfile import ZipFile
+
+        anteprima_zip = lex(azioni["Esporta ZIP"])["lex_unified_chat"]["renderer_blocks"][0]
+        download = client.get(anteprima_zip["actions"][0]["href"])
+        assert download.mimetype == "application/zip"
+        with ZipFile(BytesIO(download.data)) as zip_file:
+            assert "manifest.json" in zip_file.namelist()
+        download.close()

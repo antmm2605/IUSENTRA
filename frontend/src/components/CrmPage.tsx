@@ -1,5 +1,5 @@
 import { useBusyActivity } from '../ui/useBusyActivity'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import {
   AlertTriangle,
   ArrowRight,
@@ -287,7 +287,7 @@ function AmlPanel({ data, lead, onDone, onMessage }:{data:CrmData; lead:CrmLead;
   )
 }
 
-function LeadCard({ data, lead, onDone, onMessage }:{data:CrmData; lead:CrmLead; onDone:()=>void; onMessage:(text:string)=>void}) {
+function LeadCard({ data, lead, selected, onDone, onMessage }:{data:CrmData; lead:CrmLead; selected:boolean; onDone:()=>void; onMessage:(text:string)=>void}) {
   const [busy, setBusy] = useState(false)
   useBusyActivity(busy, 'Operazione in corso…')
   const [showLostReason, setShowLostReason] = useState(false)
@@ -295,6 +295,10 @@ function LeadCard({ data, lead, onDone, onMessage }:{data:CrmData; lead:CrmLead;
   const [showClearance, setShowClearance] = useState(false)
   const [wallMode, setWallMode] = useState<'create'|'manage'|null>(null)
   const [lostReason, setLostReason] = useState('')
+  const card = useRef<HTMLElement>(null)
+  useEffect(() => {
+    if (selected) card.current?.scrollIntoView({ block: 'center', inline: 'nearest' })
+  }, [selected])
   const next = NEXT_STATE[lead.stato]
   const act = async (href: string, body: Record<string, unknown>) => {
     setBusy(true)
@@ -304,11 +308,14 @@ function LeadCard({ data, lead, onDone, onMessage }:{data:CrmData; lead:CrmLead;
     if (result.ok) onDone()
   }
   return (
-    <article className="iu-crm-card">
+    <article className="iu-crm-card" ref={card} aria-current={selected || undefined}>
       <header>
         <strong>{lead.denominazione}</strong>
         <Badge tone={lead.conflitto.tone}>{lead.conflitto.label}</Badge>
       </header>
+      {selected ? <small>Incarico selezionato · {lead.id}</small> : null}
+      <a href="#lex" data-lex-open data-lex-context="crm"
+        data-lex-prefill={`Mostra l’incarico in arrivo ID ${lead.id}`}>Leggi l’incarico in Lex</a>
       <div className="iu-crm-card__meta">
         <span>{lead.fonteLabel}{lead.materia ? ` · ${lead.materia}` : ''}{lead.creatoIl ? ` · ${formatDateIt(lead.creatoIl, lead.creatoIl)}` : ''}</span>
         {lead.email ? <span><Mail size={12}/> {lead.email}</span> : null}
@@ -370,7 +377,32 @@ function LeadCard({ data, lead, onDone, onMessage }:{data:CrmData; lead:CrmLead;
 export function CrmPage() {
   const [data, setData] = useState<CrmData | null>(null)
   const [message, setMessage] = useState('')
-  const load = () => { getCrmPage().then(setData).catch(() => setData(emptyCrmData)) }
+  const [selectedLead, setSelectedLead] = useState(() => new URLSearchParams(window.location.search).get('incarico'))
+  const clearSelection = () => {
+    const url = new URL(window.location.href)
+    url.searchParams.delete('incarico')
+    window.history.replaceState(window.history.state, '', url)
+    setSelectedLead(null)
+  }
+  const [filters, setFilters] = useState(() => {
+    const params = new URLSearchParams(window.location.search)
+    return { q: params.get('q') ?? '', stato: params.get('stato') ?? '', cliente: params.get('cliente') ?? '' }
+  })
+  const appliedFilters = useRef(filters)
+  const requestVersion = useRef(0)
+  const load = async () => {
+    const version = ++requestVersion.current
+    const result = await getCrmPage(appliedFilters.current).catch(() => emptyCrmData)
+    if (version === requestVersion.current) setData(result)
+  }
+  const clearCustomerFilter = () => {
+    const url = new URL(window.location.href)
+    url.searchParams.delete('cliente')
+    window.history.replaceState(window.history.state, '', url)
+    setFilters({ ...filters, cliente: '' })
+    appliedFilters.current = { ...appliedFilters.current, cliente: '' }
+    void load()
+  }
   useEffect(() => { load() }, [])
   if (!data) {
     return <main className="iu-crm-page"><div className="iu-crm-loading">Caricamento pipeline...</div></main>
@@ -386,7 +418,7 @@ export function CrmPage() {
           <Badge tone={column.tone}>{column.count}</Badge>
         </header>
         {column.leads.length ? column.leads.map((lead) => (
-          <LeadCard data={data} lead={lead} onDone={load} onMessage={setMessage} key={lead.id}/>
+          <LeadCard data={data} lead={lead} selected={lead.id === selectedLead} onDone={load} onMessage={setMessage} key={lead.id}/>
         )) : <p className="iu-crm-column__empty"><ChevronRight size={13}/> Nessun contatto</p>}
       </div>
     )
@@ -407,6 +439,16 @@ export function CrmPage() {
       </section>
       <div className="iu-crm-toolbar">
         <NewLeadForm data={data} onDone={load} onMessage={setMessage} />
+        {selectedLead ? <button type="button" onClick={clearSelection}>Deseleziona incarico</button> : null}
+        {filters.cliente ? <button type="button" onClick={clearCustomerFilter}>Rimuovi filtro cliente</button> : null}
+        <form onSubmit={(event) => { event.preventDefault(); appliedFilters.current = filters; void load() }}>
+          <label>Nome incarico <input value={filters.q} onChange={(event) => setFilters({ ...filters, q: event.target.value })}/></label>
+          <label>Stato incarico <select value={filters.stato} onChange={(event) => setFilters({ ...filters, stato: event.target.value })}>
+            <option value="">Tutti</option>
+            {data.columns.map((column) => <option key={column.stato} value={column.stato}>{column.label}</option>)}
+          </select></label>
+          <button type="submit">Cerca incarichi</button>
+        </form>
         {data.summary.perFonte.length ? (
           <div className="iu-crm-sources" aria-label="Contatti per fonte">
             {data.summary.perFonte.slice(0, 4).map((f) => <span key={f.fonte}>{f.label}: <strong>{f.count}</strong></span>)}

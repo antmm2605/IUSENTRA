@@ -17,7 +17,7 @@ from __future__ import annotations
 import logging
 import threading
 from dataclasses import fields
-from typing import Any
+from typing import Any, Callable
 
 from flask import current_app, g, has_request_context
 
@@ -154,6 +154,7 @@ def anteprima(
     gestione_scadenziario: Any,
     id_fascicolo: str = "",
     avvia_lettura: bool = True,
+    fascicolo_visibile: Callable[[Any], bool] | None = None,
 ) -> dict[str, Any]:
     """Le scadenze già lette dai PDF, senza aprire file; i PDF nuovi si leggono in sfondo."""
     from web.services.registro_letture_runtime import registro_corrente
@@ -161,6 +162,8 @@ def anteprima(
     registro = registro_corrente()
     tenant = _tenant()
     fascicoli = pdf._fascicoli_da_scansionare(gestione_fascicoli, id_fascicolo)
+    if fascicolo_visibile is not None:
+        fascicoli = [fascicolo for fascicolo in fascicoli if fascicolo_visibile(fascicolo)]
     markers, semantic = pdf._existing_import_markers(gestione_scadenziario)
     candidati: list[pdf.PdfDeadlineCandidate] = []
     letti = da_leggere = 0

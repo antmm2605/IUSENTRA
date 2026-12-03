@@ -561,12 +561,22 @@ class PDPPenaleWorkflowRepository:
             raise KeyError(f"Record non trovato in {table}: {pk}")
         return result
 
-    def _update(self, table: str, pk: str, changes: Mapping[str, Any]) -> dict[str, Any]:
+    def _update(self, table: str, pk: str, changes: Mapping[str, Any], *,
+                attesi: Mapping[str, Any] | None = None) -> dict[str, Any]:
         if not changes:
             return self._get_by_id(table, pk)
-        assignments = ", ".join(f"{col} = ?" for col in changes.keys())
+        assignments = ", ".join(f"{col} = ?" for col in changes)
         params = tuple(_normalize_value(value) for value in changes.values()) + (pk,)
-        self.conn.execute(f"UPDATE {table} SET {assignments} WHERE id = ?", params)
+        where = "id = ?"
+        if attesi is not None:
+            where += "".join(f" AND {col} IS NULL" if value is None else f" AND {col} = ?" for col, value in attesi.items())
+            params += tuple(_normalize_value(value) for value in attesi.values() if value is not None)
+        risultato = self.conn.execute(f"UPDATE {table} SET {assignments} WHERE {where}", params)
+        if attesi is not None and risultato.rowcount != 1:
+            from pct.deposito_documenti import ClassificazioneDepositoAggiornata
+
+            self.conn.rollback()
+            raise ClassificazioneDepositoAggiornata("Il procedimento PDP è cambiato. Riapri la proposta.")
         self.conn.commit()
         return self._get_by_id(table, pk)
 
@@ -600,13 +610,15 @@ class PDPPenaleWorkflowRepository:
     def get_case(self, case_id: str) -> dict[str, Any]:
         return self._get_by_id("criminal_cases", case_id)
 
-    def update_case(self, case_id: str, **changes: Any) -> dict[str, Any]:
+    def update_case(self, case_id: str, *, attesi: Mapping[str, Any] | None = None, **changes: Any) -> dict[str, Any]:
         filtered = {
             key: value
             for key, value in changes.items()
             if key in self._CASE_MUTABLE_FIELDS and key != "id"
         }
-        return self._update("criminal_cases", case_id, filtered)
+        if attesi is not None and not set(attesi).issubset(self._CASE_MUTABLE_FIELDS):
+            raise ValueError("Campi di verifica del procedimento non validi.")
+        return self._update("criminal_cases", case_id, filtered, attesi=attesi)
 
     def list_cases_for_practice(self, practice_id: str) -> list[dict[str, Any]]:
         rows = self.conn.execute(
@@ -719,6 +731,16 @@ class PDPPenaleWorkflowRepository:
             },
         )
 
+    def documenti_richiesta_accesso(self, caso_id: str, richiesta_id: str) -> dict[str, str]:
+        righe = self.conn.execute(
+            "SELECT d.id, x.relation_type FROM criminal_access_request_documents x "
+            "JOIN criminal_access_requests r ON r.id = x.access_request_id "
+            "JOIN criminal_case_documents d ON d.id = x.document_id AND d.criminal_case_id = r.criminal_case_id "
+            "WHERE r.criminal_case_id = ? AND r.id = ? ORDER BY x.id",
+            (caso_id, richiesta_id),
+        ).fetchall()
+        return {r["id"]: r["relation_type"] for r in righe}
+
     def register_pec_message(self, *, mailbox: str, subject: str, **extra: Any) -> dict[str, Any]:
         data = {
             "id": _new_id("pec"),
@@ -808,20 +830,33 @@ class PDPPenaleWorkflowRepository:
             ).fetchall()
         return [_row_to_dict(row) for row in rows if row is not None]
 
-    def close_task(self, task_id: str, *, completion_note: str | None = None) -> dict[str, Any]:
+    def close_task(self, task_id: str, *, completion_note: str | None = None,
+                   revisione: str | None = None) -> dict[str, Any]:
+        from pct.deposito_documenti import ClassificazioneDepositoAggiornata, revisione_deposito
+
         task = self._get_by_id("criminal_workflow_tasks", task_id)
+        caso_id = task["criminal_case_id"]
+        if revisione is not None and revisione != revisione_deposito(caso_id, task):
+            raise ClassificazioneDepositoAggiornata("L’attività è cambiata. Riapri la proposta.")
+        if task["status"] not in {"open", "in_progress"}:
+            raise ClassificazioneDepositoAggiornata("L’attività non è più aperta.")
         description = str(task.get("description") or "")
         if completion_note:
             description = "\n".join(part for part in [description.strip(), completion_note.strip()] if part).strip()
-        return self._update(
-            "criminal_workflow_tasks",
-            task_id,
-            {
-                "status": "done",
-                "completed_at": self.conn.execute(f"SELECT {_now_sql()}").fetchone()[0],
-                "description": description or None,
-            },
+        colonne = ("task_type", "title", "description", "status", "priority", "due_at")
+        condizioni = "".join(f" AND {colonna} IS NULL" if task[colonna] is None else f" AND {colonna} = ?"
+                             for colonna in colonne)
+        valori = tuple(task[colonna] for colonna in colonne if task[colonna] is not None)
+        aggiornato = self.conn.execute(
+            f"UPDATE criminal_workflow_tasks SET status = 'done', completed_at = {_now_sql()}, description = ? "
+            f"WHERE id = ? AND criminal_case_id = ?{condizioni}",
+            (description or None, task_id, caso_id, *valori),
         )
+        if aggiornato.rowcount != 1:
+            self.conn.rollback()
+            raise ClassificazioneDepositoAggiornata("L’attività è cambiata. Riapri la proposta.")
+        self.conn.commit()
+        return self._get_by_id("criminal_workflow_tasks", task_id)
 
     def get_access_request(self, access_request_id: str) -> dict[str, Any]:
         return self._get_by_id("criminal_access_requests", access_request_id)

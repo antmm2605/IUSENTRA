@@ -2,10 +2,12 @@
 
 from __future__ import annotations
 
+import uuid
 from datetime import datetime
 from typing import Any
 
 from pct.timesheet import StatoTimesheet
+from pct.timesheet_sql_writer import TimesheetConflict
 from web.helpers import get_clienti, get_fascicoli, get_time_tracking, get_timesheet
 from web.services import topbar_timer_contesto as contesto
 from web.services.topbar_operational import ROME_TZ, TopbarApiError, _clean_text, _user_id, _username
@@ -104,10 +106,24 @@ def stop_timer_payload(user: Any, timer_id: str, payload: dict[str, Any] | None 
     """Ferma il timer e registra il tempo nel timesheet; «discard» lo ferma senza registrare."""
 
     dati = payload or {}
-    if "description" in dati:
-        update_timer_payload(user, timer_id, {"description": dati.get("description")})
-    timer = _timer_action(user, timer_id, "stop")
-    time_entry = None if dati.get("discard") else _save_timer_to_timesheet(user, timer)
+    repo = get_time_tracking()
+    timesheet = get_timesheet()
+    scarta = bool(dati.get("discard"))
+    descrizione = _clean_text(dati.get("description") or "") if "description" in dati else None
+    try:
+        if repo._studio_db is not None and repo._studio_db is timesheet._studio_db:
+            timer, time_entry = repo.chiudi_con_timesheet(
+                timer_id, _user_id(user), timesheet, lambda timer: _crea_voce_timer(user, timer, timesheet),
+                scarta=scarta, descrizione=descrizione,
+            )
+        else:
+            timer, time_entry = _chiudi_su_archivi_distinti(user, timer_id, repo, timesheet, scarta, descrizione)
+    except KeyError as exc:
+        raise TopbarApiError("Timer non trovato.", 404) from exc
+    except PermissionError as exc:
+        raise TopbarApiError("Timer non autorizzato.", 403) from exc
+    except RuntimeError as exc:
+        raise TopbarApiError(str(exc), 409) from exc
     saved = None
     if time_entry is not None:
         info = contesto.collegamenti(time_entry.id_fascicolo, time_entry.id_cliente)
@@ -155,15 +171,54 @@ def _timer_to_api(timer: Any | None) -> dict[str, Any] | None:
     }
 
 
-def _save_timer_to_timesheet(user: Any, timer: Any):
-    if getattr(timer, "status", "") != "stopped":
-        return None
-    if getattr(timer, "timesheet_entry_id", ""):
-        return None
+def _chiudi_su_archivi_distinti(user, timer_id, repo, timesheet, scarta, descrizione):
+    utente_id = _user_id(user)
+    try:
+        timer = repo.ferma_per_registrazione(timer_id, utente_id, scarta=scarta, descrizione=descrizione)
+    except RuntimeError:
+        # Un altro processo può avere già registrato la stessa decisione.
+        repo = get_time_tracking()
+        timer = repo.get(timer_id)
+        if not timer or timer.user_id != utente_id or timer.status != "stopped" or timer.discarded != scarta:
+            raise
+    if scarta:
+        return timer, None
+    if timer.timesheet_entry_id:
+        voce = timesheet.get(timer.timesheet_entry_id)
+        if voce is None:
+            raise RuntimeError("Voce del timer già collegata ma non disponibile.")
+        return timer, voce
+    id_stabile = uuid.uuid5(uuid.NAMESPACE_URL, f"iusentra:timesheet:timer:{timer.id}").hex
+    voce = timesheet.get(id_stabile)
+    if voce is None:
+        storiche = [riga for riga in timesheet.per_utente(id_utente=utente_id)
+                    if riga.origine == "timer-topbar" and riga.dati_json.get("timer_id") == timer.id]
+        if len(storiche) > 1:
+            raise RuntimeError("Controlla le voci già registrate per questo timer.")
+        voce = storiche[0] if storiche else None
+    if voce is None:
+        try:
+            voce = _crea_voce_timer(user, timer, timesheet, id_voce=id_stabile)
+        except TimesheetConflict:
+            voce = get_timesheet().get(id_stabile)
+            if voce is None:
+                raise
+    if voce.id_utente != utente_id or voce.origine != "timer-topbar" or voce.dati_json.get("timer_id") != timer.id:
+        raise RuntimeError("La voce esistente non corrisponde al timer.")
+    try:
+        timer = repo.collega_timesheet(timer.id, utente_id, voce.id)
+    except RuntimeError:
+        timer = get_time_tracking().get(timer_id)
+        if not timer or timer.user_id != utente_id or timer.timesheet_entry_id != voce.id:
+            raise
+    return timer, voce
+
+
+def _crea_voce_timer(user: Any, timer: Any, timesheet: Any, *, id_voce: str = ""):
     minutes = contesto.minuti_da_secondi(int(timer.elapsed_seconds or 0))
     description = _clean_text(timer.description) or ACTIVITY_LABELS.get(timer.activity_type, "Attività")
-    entry = get_timesheet().crea(
-        descrizione=description,
+    return timesheet.crea(
+        id_voce=id_voce, descrizione=description,
         minuti=minutes,
         id_fascicolo=timer.case_id,
         id_cliente=timer.client_id,
@@ -175,5 +230,3 @@ def _save_timer_to_timesheet(user: Any, timer: Any):
         origine="timer-topbar",
         dati_json={"timer_id": timer.id, "activity_type": timer.activity_type},
     )
-    get_time_tracking().collega_timesheet(timer.id, _user_id(user), entry.id)
-    return entry

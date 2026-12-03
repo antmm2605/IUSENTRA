@@ -10,8 +10,9 @@ import csv
 import io
 from datetime import date
 
-from flask import Blueprint, Response, g, redirect, url_for, current_app
+from flask import Blueprint, Response, abort, g, redirect, request, url_for, current_app
 
+from pct.clienti import TipoCliente
 from web.services.react_fascicoli_bridge import payment_summary_for_fascicolo_fast
 from web.helpers import get_agenda, get_clienti, get_fascicoli, get_fatturazione as _shared_get_fatturazione, get_scadenziario
 
@@ -53,6 +54,7 @@ def clienti_csv():
     rows = []
     for c in get_clienti().tutti():
         r = getattr(c, "recapiti", None)
+        indirizzo = c.indirizzo_sede_legale if c.tipo == TipoCliente.PERSONA_GIURIDICA else c.indirizzo_residenza
         rows.append({
             "ID":                c.id,
             "Tipo":              c.tipo.value if c.tipo else "",
@@ -60,7 +62,7 @@ def clienti_csv():
             "Codice Fiscale":    c.codice_fiscale or "",
             "Partita IVA":       getattr(c, "partita_iva", "") or "",
             "Data nascita":      c.data_nascita or "",
-            "Indirizzo":         c.indirizzo or "",
+            "Indirizzo":         str(indirizzo or ""),
             "Cellulare":         r.cellulare if r else "",
             "Telefono":          r.telefono if r else "",
             "Email":             r.email if r else "",
@@ -116,9 +118,12 @@ def fascicoli_csv():
 @export_csv.route("/agenda.csv")
 @_richiedi_login
 def agenda_csv():
+    from web.services.calendario_export import filtra_export_calendario, richiedi_export_calendario
+
+    richiedi_export_calendario("agenda.leggi")
     gc = get_clienti()
     rows = []
-    for a in get_agenda().tutti():
+    for a in filtra_export_calendario(get_agenda().tutti(), lambda voce: voce.data_ora_dt.date(), get_fascicoli):
         cliente = gc.get(a.id_cliente) if getattr(a, "id_cliente", None) else None
         rows.append({
             "ID":         a.id,
@@ -131,7 +136,9 @@ def agenda_csv():
             "Stato":      a.stato.value if a.stato else "",
             "Descrizione": getattr(a, "descrizione", "") or "",
         })
-    return _csv_response(rows, f"agenda_{date.today()}.csv")
+    risposta = _csv_response(rows, f"agenda_{date.today()}.csv")
+    risposta.headers["Cache-Control"] = "no-store"
+    return risposta
 
 
 # ================================================================ SCADENZE
@@ -160,17 +167,26 @@ def scadenze_csv():
 @export_csv.route("/fatturazione.csv")
 @_richiedi_login
 def fatturazione_csv():
-    gf = _shared_get_fatturazione()
-    gc = get_clienti()
+    from web.services.clienti_visibilita import loader_clienti_visibili
+    from web.services.react_fatturazione_bridge import documenti_archivio_visibili
+
+    utente = g.utente_corrente
+    if not utente.ha_permesso("fatturazione.leggi"):
+        abort(403)
+    clienti = {c.id: c for c in loader_clienti_visibili(get_clienti)().tutti(stato=None)}
+    carica_fascicolo = get_fascicoli().get if utente.ha_permesso("fascicoli.leggi") else None
+    documenti, _ = documenti_archivio_visibili(
+        _shared_get_fatturazione().tutte(), request.args, clienti=clienti, carica_fascicolo=carica_fascicolo,
+    )
     rows = []
-    for p in gf.tutte():
-        cliente = gc.get(p.id_cliente) if p.id_cliente else None
+    for p in documenti:
+        cliente = clienti.get(p.id_cliente)
         rows.append({
-            "Numero":          p.numero,
-            "Data emissione":  p.data_emissione,
-            "Data scadenza":   p.data_scadenza or "",
-            "Cliente":         cliente.nome_completo if cliente else "",
-            "CF/PIVA cliente": (cliente.codice_fiscale if cliente else "") or "",
+            "Numero":          _testo_cella_fatturazione(p.numero),
+            "Data emissione":  _testo_cella_fatturazione(p.data_emissione),
+            "Data scadenza":   _testo_cella_fatturazione(p.data_scadenza),
+            "Cliente":          _testo_cella_fatturazione(cliente.nome_completo if cliente else ""),
+            "CF/PIVA cliente": _testo_cella_fatturazione(cliente.codice_fiscale if cliente else ""),
             "Imponibile":      f"{p.imponibile:.2f}",
             "Cassa Forense":   f"{p.cassa_forense:.2f}",
             "IVA":             f"{p.iva:.2f}",
@@ -178,8 +194,15 @@ def fatturazione_csv():
             "Ritenuta":        f"{p.ritenuta:.2f}",
             "Totale":          f"{p.totale:.2f}",
             "Stato":           p.stato.value,
-            "Data pagamento":  p.data_pagamento or "",
-            "Metodo pagamento": p.metodo_pagamento or "",
-            "Note":            p.note or "",
+            "Data pagamento":  _testo_cella_fatturazione(p.data_pagamento),
+            "Metodo pagamento": _testo_cella_fatturazione(p.metodo_pagamento),
+            "Note":             _testo_cella_fatturazione(p.note),
         })
     return _csv_response(rows, f"parcelle_{date.today()}.csv")
+
+
+def _testo_cella_fatturazione(valore: str | None) -> str:
+    testo = str(valore or "")
+    if testo.lstrip().startswith(("=", "+", "-", "@")) or testo.startswith(("\t", "\r", "\n")):
+        return "'" + testo
+    return testo

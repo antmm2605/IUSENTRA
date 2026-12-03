@@ -3366,7 +3366,22 @@ function TemplateCompilerView({ modelCode }: { modelCode: string }) {
         setData(payload)
         const initialDraft = guideDraftFromData(payload)
         const initialFields = allCompilerFields(payload)
-        setGuideDraftText(isFreeEditorRoute() ? '' : looksLikeEditorHtml(initialDraft)
+        let testoLibero = ''
+        if (isFreeEditorRoute()) {
+          const indirizzo = new URL(window.location.href)
+          const testoLex = new URLSearchParams(indirizzo.hash.slice(1)).get('testo_lex')
+          const fascicoloRichiesto = indirizzo.searchParams.get('id_fascicolo')
+          if (testoLex && testoLex.length <= 3200) {
+            if (!fascicoloRichiesto || payload.selectors.selectedFascicoloId === fascicoloRichiesto) {
+              testoLibero = plainTextToEditorHtml(testoLex)
+            } else {
+              setSubmitError('Il fascicolo richiesto non è disponibile. Il testo della bozza non è stato inserito.')
+            }
+            indirizzo.hash = ''
+            window.history.replaceState(window.history.state, '', indirizzo)
+          }
+        }
+        setGuideDraftText(isFreeEditorRoute() ? testoLibero : looksLikeEditorHtml(initialDraft)
           ? resolveDraftHtmlPlaceholders(initialDraft, initialFields, {})
           : resolveDraftPlaceholders(initialDraft, initialFields, {}))
         setGuideFontSize(payload.guidePreview.editorLayout?.fontSize || payload.editorLayout.fontSize || 12)

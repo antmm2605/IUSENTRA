@@ -4,13 +4,18 @@ from __future__ import annotations
 
 import json
 from datetime import datetime, timezone
+from hashlib import sha256
+from pathlib import Path
 from typing import Any, Callable
 
+from pct.sync import FileLock
+from web.services.registro_letture_runtime import percorso_registro
 from web.services.studio_site_runtime import (
     approve_booking_request_for_current_site,
     audit_studio_site_action,
     build_studio_site_dashboard_payload,
     create_lead_cliente_from_submission,
+    find_site_for_current_tenant,
     get_site_for_current_tenant,
     reject_booking_request_for_current_site,
     studio_site_repository,
@@ -503,13 +508,8 @@ def build_react_sito_contatti_payload(
     }
 
 
-def _find_contact(submission_id: int) -> tuple[int, Any, dict[str, Any] | None]:
-    site = get_site_for_current_tenant()
-    repo = studio_site_repository()
-    site_id = int(site["id"])
-    rows = repo.list_contact_submissions(site_id, limit=1000)
-    row = next((item for item in rows if _int(item.get("id")) == int(submission_id)), None)
-    return site_id, repo, row
+def contact_submission_revision(record: dict[str, Any]) -> str:
+    return sha256(json.dumps(record, sort_keys=True, default=str).encode("utf-8")).hexdigest()
 
 
 def _mutation_error(message: str, field: str = "form") -> dict[str, Any]:
@@ -532,7 +532,10 @@ def assign_react_sito_contatto(_id_contatto: str, _payload: dict[str, Any]) -> d
     return _mutation_error("Assegnazione contatto non disponibile nel percorso corrente.", "assignee")
 
 
-def link_react_sito_contatto(id_contatto: str, payload: dict[str, Any], *, get_clienti: Loader | None = None) -> dict[str, Any]:
+def link_react_sito_contatto(
+    id_contatto: str, payload: dict[str, Any], *, get_clienti: Loader | None = None,
+    expected_revision: str | None = None,
+) -> dict[str, Any]:
     allowed = {"mode", "cliente_id"}
     unknown = sorted(set(payload) - allowed)
     if unknown:
@@ -540,9 +543,23 @@ def link_react_sito_contatto(id_contatto: str, payload: dict[str, Any], *, get_c
     contact_id = _int(id_contatto)
     if contact_id <= 0:
         return _mutation_error("Identificativo contatto non valido.", "id_contatto")
-    site_id, repo, submission = _find_contact(contact_id)
-    if submission is None:
-        return _mutation_error("Richiesta contatto non trovata.", "id_contatto")
+    site = get_site_for_current_tenant() if expected_revision is None else find_site_for_current_tenant()
+    if not site:
+        return _mutation_error("Sito Studio non disponibile.")
+    site_id = int(site["id"])
+    repo = studio_site_repository()
+    lock = Path(percorso_registro()).resolve().parent / "contatti_sito" / f"{site_id}-{contact_id}"
+    with FileLock(str(lock)):
+        submission = repo.get_contact_submission(site_id, contact_id)
+        if submission is None:
+            return _mutation_error("Richiesta contatto non trovata.", "id_contatto")
+        if expected_revision is not None and contact_submission_revision(submission) != expected_revision:
+            return _mutation_error("La richiesta è cambiata. Consulta i dati e riapri la proposta.")
+        return _link_contact(site_id, repo, submission, payload, get_clienti)
+
+
+def _link_contact(site_id, repo, submission, payload, get_clienti) -> dict[str, Any]:
+    contact_id = int(submission["id"])
     existing = _text(submission.get("lead_cliente_id"))
     if existing:
         return {"ok": True, "message": "Cliente già collegato alla richiesta.", "errors": {}, "item": _contact(submission)}
@@ -558,8 +575,7 @@ def link_react_sito_contatto(id_contatto: str, payload: dict[str, Any], *, get_c
             resource_id=str(contact_id),
             details=f"Cliente {cliente_id} collegato alla richiesta contatto {contact_id}.",
         )
-        rows = repo.list_contact_submissions(site_id, limit=1000)
-        updated = next((item for item in rows if _int(item.get("id")) == contact_id), submission)
+        updated = repo.get_contact_submission(site_id, contact_id) or submission
         return {"ok": True, "message": "Cliente collegato alla richiesta.", "errors": {}, "item": _contact(updated)}
     mode = _text(payload.get("mode") or "create_lead")
     if mode != "create_lead":
@@ -574,8 +590,7 @@ def link_react_sito_contatto(id_contatto: str, payload: dict[str, Any], *, get_c
         resource_id=str(contact_id),
         details=f"Cliente potenziale {lead_id} creato dalla richiesta contatto {contact_id}.",
     )
-    rows = repo.list_contact_submissions(site_id, limit=1000)
-    updated = next((item for item in rows if _int(item.get("id")) == contact_id), submission)
+    updated = repo.get_contact_submission(site_id, contact_id) or submission
     return {"ok": True, "message": "Cliente potenziale creato e collegato.", "errors": {}, "item": _contact(updated)}
 
 

@@ -40,6 +40,16 @@ export function RiepilogoDepositi({ fascicoloId, tipo, tipi, depositi, onAggiorn
 }) {
   const [esito, setEsito] = useState<EsitoRiepilogo | null>(null)
   const [messaggio, setMessaggio] = useState('')
+  const [proposta] = useState(() => new URLSearchParams(window.location.search))
+  const [confermata, setConfermata] = useState(false)
+  const [inInvio, setInInvio] = useState(false)
+  const revisione = proposta.get('lex_revisione_deposito') || ''
+  const valida = /^[a-f0-9]{64}$/.test(revisione)
+  const idProposto = valida ? proposta.get('lex_deposito') : null
+  const tipoProposto = valida ? tipi.find(voce => voce.id === proposta.get('lex_tipo')) : undefined
+  const statoProposto = proposta.get('lex_stato') || ''
+  const aggiornaProposto = (id: string) => idProposto === id && STATI.includes(statoProposto)
+
   const verifica = async (evento: FormEvent<HTMLFormElement>) => {
     evento.preventDefault()
     const file = (evento.currentTarget.elements.namedItem('riepilogo') as HTMLInputElement).files?.[0]
@@ -57,24 +67,37 @@ export function RiepilogoDepositi({ fascicoloId, tipo, tipi, depositi, onAggiorn
   const aggiorna = async (evento: FormEvent<HTMLFormElement>, id: string) => {
     evento.preventDefault()
     const f = new FormData(evento.currentTarget)
+    const daLex = aggiornaProposto(id) && !confermata
+    setInInvio(true)
     try {
-      await patApi.deposito(fascicoloId, { id, stato: f.get('stato'), identificativo: String(f.get('identificativo') || '').trim() })
+      await patApi.deposito(fascicoloId, { id, stato: f.get('stato'), identificativo: String(f.get('identificativo') || '').trim(),
+        revisione: daLex ? revisione : undefined })
+      if (daLex) setConfermata(true)
+      setMessaggio('Deposito aggiornato nel fascicolo.')
       onAggiorna()
     } catch (e) {
       setMessaggio(e instanceof Error ? e.message : 'Aggiornamento non riuscito.')
+    } finally {
+      setInInvio(false)
     }
   }
   const registra = async (evento: FormEvent<HTMLFormElement>) => {
     evento.preventDefault()
     const modulo = evento.currentTarget
     const f = new FormData(modulo)
+    const daLex = Boolean(tipoProposto) && !confermata
+    setInInvio(true)
     try {
-      await patApi.deposito(fascicoloId, { tipo: f.get('tipo'), stato: f.get('stato'), identificativo: String(f.get('identificativo') || '').trim(), note: String(f.get('note') || '').trim() })
+      await patApi.deposito(fascicoloId, { tipo: f.get('tipo'), stato: f.get('stato'), identificativo: String(f.get('identificativo') || '').trim(), note: String(f.get('note') || '').trim(),
+        revisione: daLex ? revisione : undefined })
+      if (daLex) setConfermata(true)
       setMessaggio('Deposito registrato nel fascicolo.')
       modulo.reset()
       onAggiorna()
     } catch (e) {
       setMessaggio(e instanceof Error ? e.message : 'Registrazione non riuscita.')
+    } finally {
+      setInInvio(false)
     }
   }
   return (
@@ -90,6 +113,7 @@ export function RiepilogoDepositi({ fascicoloId, tipo, tipi, depositi, onAggiorn
       </form>
       {esito ? <Esito esito={esito}/> : null}
       <h5>Depositi del fascicolo</h5>
+      {idProposto && !depositi.some(d => d.id === idProposto) ? <p role="status">Il deposito della proposta non è più presente.</p> : null}
       <ul className="iu-pat-elenco">
         {depositi.map((d) => (
           <li key={d.id}>
@@ -99,9 +123,9 @@ export function RiepilogoDepositi({ fascicoloId, tipo, tipi, depositi, onAggiorn
               <Badge tone={d.stato === 'depositato' ? 'success' : d.stato === 'rifiutato' ? 'danger' : 'info'}>{d.stato}</Badge>
             </div>
             <form className="iu-pat-doc__scelte" onSubmit={(e) => void aggiorna(e, d.id)}>
-              <label className="iu-pat-compatto">Stato sul portale<select name="stato" defaultValue={d.stato}>{STATI.map((s) => <option key={s} value={s}>{s}</option>)}</select></label>
+              <label className="iu-pat-compatto">Stato sul portale<select name="stato" defaultValue={aggiornaProposto(d.id) ? statoProposto : d.stato}>{STATI.map((s) => <option key={s} value={s}>{s}</option>)}</select></label>
               <label className="iu-pat-compatto">Identificativo deposito<input name="identificativo" defaultValue={d.identificativo || ''}/></label>
-              <button type="submit">Aggiorna</button>
+              <button type="submit" disabled={inInvio}>{aggiornaProposto(d.id) && !confermata ? "Conferma stato PAT" : "Aggiorna"}</button>
             </form>
           </li>
         ))}
@@ -111,12 +135,12 @@ export function RiepilogoDepositi({ fascicoloId, tipo, tipi, depositi, onAggiorn
         <h5>Registra un deposito già fatto</h5>
         <p className="iu-pat-nota">Per i depositi fatti prima di usare IUSENTRA o fuori dal fascicolo: stato e identificativo come li mostra «Elenco depositi» del portale. Nessun invio.</p>
         <div className="iu-pat-form">
-          <label>Tipo di deposito<select name="tipo" defaultValue={tipo}>{tipi.map((t) => <option key={t.id} value={t.id}>{t.nome}</option>)}</select></label>
+          <label>Tipo di deposito<select name="tipo" defaultValue={tipoProposto?.id || tipo}>{tipi.map((t) => <option key={t.id} value={t.id}>{t.nome}</option>)}</select></label>
           <label>Stato sul portale<select name="stato" defaultValue="depositato">{STATI.map((s) => <option key={s} value={s}>{s}</option>)}</select></label>
           <label>Identificativo deposito<input name="identificativo" placeholder="dalla ricevuta del portale"/></label>
           <label className="iu-pat-largo">Note<input name="note" maxLength={300} placeholder="es. ricorso depositato il …"/></label>
         </div>
-        <div className="iu-pat-barra"><button type="submit" className="iu-pat-primario">Registra deposito</button></div>
+        <div className="iu-pat-barra"><button type="submit" className="iu-pat-primario" disabled={inInvio}>Registra deposito</button></div>
       </form>
     </div>
   )

@@ -46,7 +46,7 @@ const sortLabels: Record<SortKey, string> = {
 }
 
 function normalizeText(value: string): string {
-  return value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+  return value.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim()
 }
 
 function hasNoContacts(item: SoggettoRow): boolean {
@@ -98,7 +98,7 @@ function initialSubjectQuery(): string {
 function sortRows(rows: SoggettoRow[], sort: SortKey): SoggettoRow[] {
   const copy = [...rows]
   if (sort === 'fascicoli') return copy.sort((a, b) => b.matters - a.matters || a.name.localeCompare(b.name, 'it'))
-  if (sort === 'completezza') return copy.sort((a, b) => b.missingFields.length - a.missingFields.length || Number(hasNoContacts(b)) - Number(hasNoContacts(a)))
+  if (sort === 'completezza') return copy.sort((a, b) => b.missingFields.length - a.missingFields.length || Number(hasNoContacts(b)) - Number(hasNoContacts(a)) || a.name.localeCompare(b.name, 'it'))
   return copy.sort((a, b) => a.name.localeCompare(b.name, 'it'))
 }
 
@@ -294,11 +294,26 @@ export function SoggettiPage() {
   const [loading, setLoading] = useState(true)
   useBusyActivity(loading, 'Caricamento dei soggetti…')
   const [query, setQuery] = useState(initialSubjectQuery)
-  const [typeFilter, setTypeFilter] = useState<SoggettoTipo>('tutti')
-  const [roleFilter, setRoleFilter] = useState('tutti')
-  const [qualityOnly, setQualityOnly] = useState(false)
-  const [metric, setMetric] = useState('')
-  const [sort, setSort] = useState<SortKey>('nome')
+  const [initialFilters] = useState(() => new URLSearchParams(window.location.search))
+  const [typeFilter, setTypeFilter] = useState<SoggettoTipo>(() => {
+    const value = initialFilters.get('tipo')
+    const types = ['PERSONA_FISICA', 'PERSONA_GIURIDICA', 'PUBBLICA_AMMINISTRAZIONE', 'ENTE', 'CONDOMINIO', 'ASSOCIAZIONE', 'PROFESSIONISTA']
+    if (value && types.includes(value)) return value as SoggettoTipo
+    return initialFilters.get('metrica') === 'fisiche' ? 'PERSONA_FISICA' : 'tutti'
+  })
+  const [roleFilter, setRoleFilter] = useState(() => initialFilters.get('qualifica') || 'tutti')
+  const [qualityOnly, setQualityOnly] = useState(() => {
+    const value = initialFilters.get('da_completare')
+    return value === null ? initialFilters.get('metrica') === 'qualita' : value === '1'
+  })
+  const [metric, setMetric] = useState(() => {
+    const value = initialFilters.get('metrica') || ''
+    return ['enti', 'recapiti', 'fascicoli', 'fisiche', 'qualita'].includes(value) ? value : ''
+  })
+  const [sort, setSort] = useState<SortKey>(() => {
+    const value = initialFilters.get('ordine')
+    return value === 'fascicoli' || value === 'completezza' ? value : 'nome'
+  })
   const [selected, setSelected] = useState<Set<string>>(new Set())
   const [deletingIds, setDeletingIds] = useState<Set<string>>(new Set())
   const [bulkDeleting, setBulkDeleting] = useState(false)
@@ -307,10 +322,38 @@ export function SoggettiPage() {
   const [error, setError] = useState('')
   const selectedId = routeSubjectId()
   const matterFilter = initialMatterFilter()
+  const processRole = initialFilters.get('ruolo_processuale') || ''
+  function hrefWithoutProcessRole() {
+    const params = new URLSearchParams(initialFilters)
+    params.delete('ruolo_processuale')
+    for (const [key, value] of Object.entries({
+      q: query.trim(),
+      tipo: typeFilter === 'tutti' ? '' : typeFilter,
+      qualifica: roleFilter === 'tutti' ? '' : roleFilter,
+      metrica: metric,
+      ordine: sort === 'nome' ? '' : sort,
+      da_completare: qualityOnly ? '1' : metric === 'qualita' ? '0' : '',
+    })) {
+      if (value) params.set(key, value)
+      else params.delete(key)
+    }
+    params.delete('search')
+    const queryString = params.toString()
+    return `${window.location.pathname}${queryString ? `?${queryString}` : ''}${window.location.hash}`
+  }
+
+  const processFilters = useMemo(() => {
+    const params = new URLSearchParams()
+    if (processRole) {
+      params.set('ruolo_processuale', processRole)
+      if (matterFilter) params.set('fascicolo', matterFilter)
+    }
+    return params
+  }, [processRole, matterFilter])
 
   useEffect(() => {
     let alive = true
-    getSoggettiPage(true).then((payload) => {
+    getSoggettiPage(true, processFilters).then((payload) => {
       if (alive) setData(payload)
     }).catch(reason => { if (alive) setError(reason instanceof Error ? reason.message : 'Dati soggetti non disponibili.') }).finally(() => {
       if (alive) setLoading(false)
@@ -318,16 +361,17 @@ export function SoggettiPage() {
     return () => {
       alive = false
     }
-  }, [])
+  }, [processFilters])
 
   useOperationalRefresh(['soggetti', 'clienti'], async () => {
-    try { setData(await getSoggettiPage(true)); setError('') }
+    try { setData(await getSoggettiPage(true, processFilters)); setError('') }
     catch (reason) { setError(reason instanceof Error ? reason.message : 'Dati soggetti non disponibili.') }
   })
   const filtered = useMemo(() => sortRows(data.items.filter((item) => {
     if (!visible(item, query)) return false
     if (matterFilter && !item.matterIds.includes(matterFilter)) return false
     if (typeFilter !== 'tutti' && item.type !== typeFilter) return false
+    if (metric === 'fisiche' && item.type !== 'PERSONA_FISICA') return false
     if (metric === 'enti' && !item.isLegal) return false
     if (metric === 'recapiti' && !hasNoContacts(item)) return false
     if (metric === 'fascicoli' && item.matters < 1) return false
@@ -362,7 +406,7 @@ export function SoggettiPage() {
 
   const refresh = () => {
     setLoading(true)
-    getSoggettiPage(true).then(setData).finally(() => setLoading(false))
+    getSoggettiPage(true, processFilters).then(setData).finally(() => setLoading(false))
   }
 
   const handleDelete = async (item: SoggettoRow) => {
@@ -441,15 +485,16 @@ export function SoggettiPage() {
       <section className="iu-sogg-toolbar">
         <label className="iu-sogg-search"><Search size={17}/><input value={query} onChange={(event) => setQuery(event.currentTarget.value)} placeholder="Cerca soggetto, ruolo, CF, PEC o fascicolo..."/></label>
         <label><Filter size={15}/><select aria-label="Filtra per tipo soggetto" value={typeFilter} onChange={(event) => setTypeFilter(event.currentTarget.value as SoggettoTipo)}>{data.facets.types.map((item) => <option value={item.value} key={item.value}>{item.label} ({item.count})</option>)}</select></label>
-        <label><BriefcaseBusiness size={15}/><select aria-label="Filtra per ruolo" value={roleFilter} onChange={(event) => setRoleFilter(event.currentTarget.value)}>{data.facets.roles.map((item) => <option value={item.value} key={item.value}>{item.label} ({item.count})</option>)}</select></label>
+        <label><BriefcaseBusiness size={15}/><select aria-label="Filtra per qualifica anagrafica" value={roleFilter} onChange={(event) => setRoleFilter(event.currentTarget.value)}>{data.facets.roles.map((item) => <option value={item.value} key={item.value}>{item.label} ({item.count})</option>)}</select></label>
         <label><BadgeCheck size={15}/><select aria-label="Ordina soggetti" value={sort} onChange={(event) => setSort(event.currentTarget.value as SortKey)}>{Object.entries(sortLabels).map(([value, label]) => <option value={value} key={value}>{label}</option>)}</select></label>
-        <button className={qualityOnly ? 'is-active' : ''} type="button" onClick={() => setQualityOnly((value) => !value)}>Solo da completare</button>
+        <button className={qualityOnly ? 'is-active' : ''} type="button" aria-pressed={qualityOnly} onClick={() => setQualityOnly((value) => !value)}>Solo da completare</button>
       </section>
 
       <section className="iu-sogg-status">
         <span className={loading ? '' : 'is-ok'}>{loading ? 'Caricamento soggetti...' : 'Dati aggiornati'}</span>
         <small><ShieldCheck size={14}/> Le operazioni di dettaglio, modifica ed eliminazione restano allineate con i dati di studio.</small>
         {matterFilter ? <small className="iu-sogg-status__selected">Filtro fascicolo attivo</small> : null}
+        {processRole && <small className="iu-sogg-status__selected"><span>Ruolo processuale: {processRole.toLowerCase().replaceAll('_', ' ')}</span> <button type="button" onClick={() => window.location.assign(hrefWithoutProcessRole())}>Rimuovi filtro per ruolo processuale</button></small>}
         {metric && <small>Filtro card: {({ fisiche: 'Persone fisiche', enti: 'Enti e società', qualita: 'Da completare', recapiti: 'Senza recapiti', fascicoli: 'Con fascicoli' } as Record<string,string>)[metric]} <button type="button" onClick={() => selectMetric('')}>Azzera filtro card</button></small>}
         {selectedVisible ? <small className="iu-sogg-status__selected">{selectedVisible} selezionati</small> : null}
         {feedback ? <small className="iu-sogg-status__feedback">{feedback}</small> : null}

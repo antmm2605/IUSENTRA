@@ -130,16 +130,9 @@ def adatta(payload: dict[str, Any]) -> dict[str, Any]:
                   for job in gruppo.get("jobs") or []}
         giorno = notte.get("notte")
         prossimo = notte.get("prossimo") or ""
-        motore = notte.get("motore_prossimo")
-        stato_passo = ""
-        if motore and motore in (semaforo.get("motori_in_coda") or []):
-            stato_passo = "In attesa del semaforo"
-        elif motore and motore == semaforo.get("motore_attivo"):
-            stato_passo = "Turno del motore acquisito"
-        elif notte.get("passo_avviato_alle"):
-            stato_passo = "Passo avviato, esito ancora da registrare"
-        elif prossimo:
-            stato_passo = "Da avviare"
+        from web.services.scheduler_admin_surface import stato_passo_notturno
+
+        stato_passo = stato_passo_notturno(notte, semaforo)
 
         def nome_lavoro(chiave: str) -> str:
             return titoli.get(chiave) or chiave.removeprefix("__").replace("_", " ").capitalize()

@@ -12,6 +12,7 @@ from functools import wraps
 from flask import Flask, Response, g, jsonify, request
 
 from web.blueprints.react_shell import render_react_shell_response
+from pct.prima_nota import FiltroPrimaNotaNonValido
 from pct.prima_nota_repository import PrimaNotaConflict
 from pct.pagamenti_giustizia import format_importo_euro_it
 
@@ -66,6 +67,8 @@ def register_prima_nota_routes(app: Flask, core: dict[str, Any]) -> None:
             return jsonify(
                 build_react_prima_nota_payload(get_prima_nota=get_prima_nota, query=request.args)
             )
+        except FiltroPrimaNotaNonValido as exc:
+            return _validation_error(exc)
         except Exception as exc:
             app.logger.exception("Errore payload prima nota: %s", exc)
             return jsonify({"ok": False, "message": "Prima nota non disponibile. Il registro esistente è preservato; riprova il caricamento."}), 503
@@ -143,10 +146,12 @@ def register_prima_nota_routes(app: Flask, core: dict[str, Any]) -> None:
         if not _permesso(scrittura=True):
             return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
         utente = g.get("utente_corrente")
+        dati = request.get_json(silent=True) or request.form
         try:
             registro = get_prima_nota()
             creati = registro.incassi_da_parcelle(
-                get_fatturazione(), attore=getattr(utente, "username", "") or ""
+                get_fatturazione(), attore=getattr(utente, "username", "") or "",
+                anteprima=str(dati.get("anteprima") or ""),
             )
         except ValueError as exc:
             return _validation_error(exc)
@@ -166,7 +171,7 @@ def register_prima_nota_routes(app: Flask, core: dict[str, Any]) -> None:
     @_governed_write
     def prima_nota_riconciliazione_analizza():
         """Analizza l'estratto conto CSV e propone gli abbinamenti (mai automatici)."""
-        from pct.riconciliazione_bancaria import parse_estratto_csv, proponi_abbinamenti
+        from web.services.prima_nota_analisi_bancaria import analizza_estratto
 
         if not _permesso(scrittura=True):
             return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
@@ -179,47 +184,12 @@ def register_prima_nota_routes(app: Flask, core: dict[str, Any]) -> None:
         if len(contenuto) > 2 * 1024 * 1024:
             return jsonify({"ok": False, "message": "File oltre 2 MB: esporta un periodo piu' breve."}), 400
         try:
-            testo = contenuto.decode("utf-8-sig")
-        except UnicodeDecodeError:
-            testo = contenuto.decode("latin-1", errors="replace")
-        righe, avvisi = parse_estratto_csv(testo)
-        if not righe:
-            return jsonify({"ok": False, "message": " ".join(avvisi) or "Nessun movimento leggibile nel file."}), 400
-        registro = get_prima_nota()
-        proposte = proponi_abbinamenti(righe, registro.registro())
-        movimenti_index = {m.id: m for m in registro.registro()}
-
-        def _movimento_breve(mid: str) -> dict[str, Any]:
-            m = movimenti_index.get(mid)
-            return {
-                "id": mid,
-                "data": getattr(m, "data", ""),
-                "importo": float(getattr(m, "importo", 0.0)),
-                "causale": getattr(m, "causale", "") or getattr(m, "controparte", ""),
-            } if m else {"id": mid}
-
-        payload = [
-            {
-                "riga": {
-                    "id": p.riga.id,
-                    "data": p.riga.data,
-                    "importo": p.riga.importo,
-                    "descrizione": p.riga.descrizione,
-                    "verso": p.riga.verso,
-                },
-                "tipo": p.tipo,
-                "movimento": _movimento_breve(p.movimento_id) if p.movimento_id else None,
-                "candidati": [_movimento_breve(mid) for mid in p.candidati],
-            }
-            for p in proposte
-        ]
-        audit("prima_nota.riconciliazione_analisi", "prima_nota", "estratto", dettagli=f"{len(righe)} righe, {len(avvisi)} avvisi")
-        conteggi = {
-            "abbinamenti": sum(1 for p in proposte if p.tipo == "abbinamento"),
-            "ambigui": sum(1 for p in proposte if p.tipo == "ambiguo"),
-            "nuovi": sum(1 for p in proposte if p.tipo == "nuovo_movimento"),
-        }
-        return jsonify({"ok": True, "proposte": payload, "avvisi": avvisi, "conteggi": conteggi})
+            esito = analizza_estratto(contenuto, get_prima_nota())
+        except ValueError as exc:
+            return jsonify({"ok": False, "message": str(exc)}), 400
+        audit("prima_nota.riconciliazione_analisi", "prima_nota", "estratto",
+              dettagli=f"{len(esito['proposte'])} righe, {len(esito['avvisi'])} avvisi")
+        return jsonify(esito)
 
     @app.route("/prima-nota/riconciliazione/conferma", methods=["POST"])
     @_governed_write
@@ -293,10 +263,20 @@ def register_prima_nota_routes(app: Flask, core: dict[str, Any]) -> None:
     def prima_nota_esporta():
         if not _permesso():
             return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
-        csv_text = get_prima_nota().esporta_csv(
-            dal=str(request.args.get("dal") or ""),
-            al=str(request.args.get("al") or ""),
-        )
+        tipo = str(request.args.get("tipo") or "")
+        if tipo and tipo not in {"INCASSO", "PAGAMENTO"}:
+            return jsonify({"ok": False, "message": "Tipo movimento non valido."}), 400
+        try:
+            csv_text = get_prima_nota().esporta_csv(
+                dal=str(request.args.get("dal") or ""),
+                al=str(request.args.get("al") or ""),
+                tipo=tipo,
+                categoria=str(request.args.get("categoria") or ""),
+                metodo=str(request.args.get("metodo") or ""),
+                da_riconciliare=request.args.get("da_riconciliare") == "1",
+            )
+        except ValueError as exc:
+            return _validation_error(exc)
         audit("prima_nota.export", "prima_nota", "csv", dettagli="export commercialista")
         return Response(
             "﻿" + csv_text,

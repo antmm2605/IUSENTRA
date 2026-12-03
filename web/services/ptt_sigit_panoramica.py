@@ -11,6 +11,8 @@ from typing import Any
 
 from flask import current_app
 
+from web.services.clienti_visibilita import accesso_globale_clienti, clienti_condivisi_con_utente
+
 from pct.fascicoli import TipoFascicolo
 from pct.ptt_sigit import catalogo, termini
 from web.services import ptt_sigit_contesto as contesto
@@ -29,12 +31,15 @@ def _riga(fascicolo: Any, salvato: dict[str, Any]) -> dict[str, Any]:
             "link": f"/fascicoli/{fascicolo.id}#ptt-sigit"}
 
 
-def panoramica() -> dict[str, Any]:
+def panoramica(*, api_key: bool = False) -> dict[str, Any]:
     try:
         fascicoli = current_app.extensions["core_runtime"]["get_fascicoli"]().tutti(tipo=TipoFascicolo.TRIBUTARIO)
     except Exception:
         current_app.logger.warning("Fascicoli tributari non leggibili per la pagina PTT", exc_info=True)
         fascicoli = []
+    if not (api_key or accesso_globale_clienti()):
+        condivisi = clienti_condivisi_con_utente()
+        fascicoli = [f for f in fascicoli if not f.id_cliente or str(f.id_cliente) in condivisi]
     archivio = contesto.archivio()
     righe = [_riga(f, archivio.fascicolo(f.id)) for f in fascicoli]
     righe.sort(key=lambda r: (r["termine"] is None, (r["termine"] or {}).get("scadenza", ""), r["titolo"]))

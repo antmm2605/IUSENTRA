@@ -1102,18 +1102,35 @@ class DeadlinePracticeRepository:
         self._write_json(payload)
         return hashed
 
-    def list_audit(self, limit: int = 20) -> list[dict[str, Any]]:
+    def list_audit(
+        self, limit: int = 20, *, user_id: str | None = None, audit_id: str = "", offset: int = 0,
+    ) -> list[dict[str, Any]]:
+        limit = max(1, int(limit))
+        offset = max(0, int(offset))
         if self.backend == "sqlite":
+            where = []
+            params: list[Any] = []
+            if user_id is not None:
+                where.append("user_id = ?")
+                params.append(user_id)
+            if audit_id:
+                where.append("id = ?")
+                params.append(audit_id)
+            selection = " WHERE " + " AND ".join(where) if where else ""
             with sqlite3.connect(self.path) as conn:
                 conn.row_factory = sqlite3.Row
                 rows = conn.execute(
-                    "SELECT * FROM deadline_audit_logs ORDER BY created_at DESC LIMIT ?",
-                    (max(1, int(limit)),),
+                    "SELECT * FROM deadline_audit_logs" + selection
+                    + " ORDER BY created_at DESC, rowid DESC LIMIT ? OFFSET ?",
+                    [*params, limit, offset],
                 ).fetchall()
                 return [dict(row) for row in rows]
-        rows = list(self._read_json().get("audit_logs", []))
+        rows = [
+            row for row in reversed(self._read_json().get("audit_logs", []))
+            if (user_id is None or row.get("user_id") == user_id) and (not audit_id or row.get("id") == audit_id)
+        ]
         rows.sort(key=lambda row: str(row.get("created_at") or ""), reverse=True)
-        return rows[: max(1, int(limit))]
+        return rows[offset:offset + limit]
 
     def save_notification_plan(
         self,

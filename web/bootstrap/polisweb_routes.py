@@ -39,30 +39,39 @@ def register_polisweb_routes(
         # Pagina React (TelematicoSurfacePage/TelematicoPage): la vista Jinja è stata tolta.
         return render_react_shell_response("polisWeb")
 
+    def aggiorna_registro(id_fasc: str, username: str) -> dict[str, Any]:
+        from web.services.polisweb_fascicolo_sync import sincronizza_fascicolo_da_registro
+
+        esito = sincronizza_fascicolo_da_registro(
+            id_fasc,
+            get_fascicoli=get_fascicoli,
+            get_clienti=get_clienti,
+            get_soggetti=get_soggetti,
+            get_scadenziario=get_scadenziario,
+            auth_mode=polis_auth_mode(),
+            avvocato_referente=username,
+        )
+        if esito.get("ok"):
+            audit("polisweb.sincronizza_fascicolo", "fascicolo", id_fasc)
+        return esito
+
+    app.extensions["polisweb_aggiornamento_registro"] = {
+        "aggiorna": aggiorna_registro,
+        "canale": polis_auth_mode,
+    }
+
     @app.route("/fascicoli/<id_fasc>/sincronizza-registro", methods=["POST"])
     def fascicolo_sincronizza_registro(id_fasc):
         from flask import jsonify
-
-        from web.services.polisweb_fascicolo_sync import sincronizza_fascicolo_da_registro
 
         utente = g.utente_corrente
         if not utente or not utente.ha_permesso("fascicoli.scrivi"):
             return jsonify({"ok": False, "message": "Permesso insufficiente.", "errore": "Permesso insufficiente."}), 403
         try:
-            esito = sincronizza_fascicolo_da_registro(
-                id_fasc,
-                get_fascicoli=get_fascicoli,
-                get_clienti=get_clienti,
-                get_soggetti=get_soggetti,
-                get_scadenziario=get_scadenziario,
-                auth_mode=polis_auth_mode(),
-                avvocato_referente=getattr(utente, "username", "") or "",
-            )
+            esito = aggiorna_registro(id_fasc, getattr(utente, "username", "") or "")
         except Exception as exc:
             app.logger.exception("Errore sincronizzazione registro fascicolo %s: %s", id_fasc, exc)
             return jsonify({"ok": False, "message": f"Sincronizzazione non riuscita: {exc}"}), 200
-        if esito.get("ok"):
-            audit("polisweb.sincronizza_fascicolo", "fascicolo", id_fasc)
         esito.setdefault("messaggio", esito.get("message", ""))
         return jsonify(esito)
 

@@ -312,7 +312,7 @@ def _association_notice(item, clienti, fascicoli):
     return ""
 
 
-def _preventivo_record(preventivo: Any, clienti: dict[str, Any], fascicoli: dict[str, Any]) -> dict[str, Any]:
+def preventivo_archive_item(preventivo: Any, clienti: dict[str, Any], fascicoli: dict[str, Any]) -> dict[str, Any]:
     pid = _text(getattr(preventivo, "id", ""))
     status = _enum(getattr(preventivo, "stato", ""))
     id_cliente = _text(getattr(preventivo, "id_cliente", ""))
@@ -339,7 +339,7 @@ def _preventivo_record(preventivo: Any, clienti: dict[str, Any], fascicoli: dict
     }
 
 
-def _conferimento_record(conferimento: Any, clienti: dict[str, Any], fascicoli: dict[str, Any]) -> dict[str, Any]:
+def conferimento_archive_item(conferimento: Any, clienti: dict[str, Any], fascicoli: dict[str, Any]) -> dict[str, Any]:
     cid = _text(getattr(conferimento, "id", ""))
     status = _enum(getattr(conferimento, "stato", ""))
     id_cliente = _text(getattr(conferimento, "id_cliente", ""))
@@ -442,6 +442,9 @@ def _form_defaults(query: dict[str, Any] | None) -> dict[str, Any]:
     }
 
 
+STATI_PREVENTIVO_COLLEGABILE = frozenset({"ACCETTATO", "CONVERTITO", "INVIATO", "APERTO", "VERIFICATO"})
+
+
 def _prefill_conferimento(defaults: dict[str, Any], preventivi: list[Any]) -> dict[str, Any]:
     estimate_id = _text(defaults.get("id_preventivo"))
     if not estimate_id:
@@ -514,8 +517,8 @@ def build_react_preventivi_payload(
     fascicoli_list = _safe_all(get_fascicoli, "tutti", warnings, "fascicoli")
     clienti = {_text(getattr(cliente, "id", "")): cliente for cliente in clienti_list}
     fascicoli = {_text(getattr(fascicolo, "id", "")): fascicolo for fascicolo in fascicoli_list}
-    preventivo_records = [_preventivo_record(item, clienti, fascicoli) for item in preventivi[:240]]
-    conferimento_records = [_conferimento_record(item, clienti, fascicoli) for item in conferimenti[:240]]
+    preventivo_records = [preventivo_archive_item(item, clienti, fascicoli) for item in preventivi[:240]]
+    conferimento_records = [conferimento_archive_item(item, clienti, fascicoli) for item in conferimenti[:240]]
     records = preventivo_records + conferimento_records
     defaults = _prefill_conferimento(_form_defaults(query), preventivi) if route == "/preventivi/conferimento/nuovo" else _form_defaults(query)
     statuses = [{"value": item.value, "label": _status_label(item.value), "tone": _status_tone(item.value)} for item in StatoPreventivo]
@@ -543,7 +546,7 @@ def build_react_preventivi_payload(
             _section("stati_conferimento", "Stati conferimento", "distribution", [_item(code.lower(), _status_label(code), len([row for row in conferimento_records if row["state"] == code]), "Conteggio archivio", _status_tone(code)) for code in ("ATTIVO", "DEFINITO", "REVOCATO")], "Nessun conferimento."),
         ],
         "records": records,
-        "estimates": [_estimate_option(item, clienti) for item in preventivi if _enum(getattr(item, "stato", "")) in {"ACCETTATO", "CONVERTITO", "INVIATO", "APERTO", "VERIFICATO"}],
+        "estimates": [_estimate_option(item, clienti) for item in preventivi if _enum(getattr(item, "stato", "")) in STATI_PREVENTIVO_COLLEGABILE],
         "assignments": conferimento_records,
         "statuses": statuses,
         "clients": [_client_option(item) for item in clienti_list],
@@ -766,6 +769,8 @@ def _validate_conferimento_payload(payload: dict[str, Any], *, get_preventivi: C
             preventivo = None
         if not preventivo:
             errors["id_preventivo"] = "Preventivo non trovato."
+    if preventivo and id_cliente and id_cliente != _text(getattr(preventivo, "id_cliente", "")):
+        errors["id_preventivo"] = "Il preventivo non appartiene al cliente selezionato."
     if not id_cliente and preventivo:
         id_cliente = _text(getattr(preventivo, "id_cliente", ""))
     if not id_fascicolo and preventivo:
@@ -903,6 +908,19 @@ def create_react_conferimento(
     return {"ok": True, "message": f"Conferimento {_text(getattr(item, 'numero', ''))} creato.", "errors": {}, "item": _created_item(item, "conferimento"), "redirect_href": redirect_href}, 200
 
 
+def preventivo_detail_item(preventivo: Any, clienti: dict[str, Any], fascicoli: dict[str, Any]) -> dict[str, Any]:
+    item = preventivo_archive_item(preventivo, clienti, fascicoli)
+    item["voci"] = [
+        {
+            "descrizione": etichetta_fase(_text(getattr(voce, "descrizione", ""))),
+            "tipo": _enum(getattr(voce, "tipo", "")),
+            "importoDisplay": _money(getattr(voce, "importo", 0)),
+        }
+        for voce in (getattr(preventivo, "voci", None) or [])
+    ]
+    return item
+
+
 def build_react_preventivo_detail_payload(
     *,
     get_preventivi: Callable[[], Any],
@@ -922,13 +940,12 @@ def build_react_preventivo_detail_payload(
     fascicoli_list = _safe_all(get_fascicoli, "tutti", warnings, "fascicoli")
     clienti = {_text(getattr(cliente, "id", "")): cliente for cliente in clienti_list}
     fascicoli = {_text(getattr(fascicolo, "id", "")): fascicolo for fascicolo in fascicoli_list}
-    item = _preventivo_record(preventivo, clienti, fascicoli)
-    item["voci"] = [{"descrizione": etichetta_fase(_text(getattr(voce, "descrizione", ""))), "tipo": _enum(getattr(voce, "tipo", "")), "importoDisplay": _money(getattr(voce, "importo", 0))} for voce in list(getattr(preventivo, "voci", []) or [])]
+    item = preventivo_detail_item(preventivo, clienti, fascicoli)
     return {"ok": True, "source": "repository_reali", "generated_at": _iso_now(), "contracts": _contracts("/preventivi"), "item": item, "warnings": warnings}, 200
 
 
-def _conferimento_detail_item(conferimento: Any, cliente: Any, fascicolo: Any, preventivo: Any) -> dict[str, Any]:
-    item = _conferimento_record(
+def conferimento_detail_item(conferimento: Any, cliente: Any, fascicolo: Any, preventivo: Any) -> dict[str, Any]:
+    item = conferimento_archive_item(
         conferimento,
         {_text(getattr(cliente, "id", "")): cliente} if cliente else {},
         {_text(getattr(fascicolo, "id", "")): fascicolo} if fascicolo else {},
@@ -1022,7 +1039,7 @@ def build_react_conferimento_detail_payload(
         "source": "repository_reali",
         "generated_at": _iso_now(),
         "contracts": _contracts(f"/preventivi/conferimento/{id_conferimento}"),
-        "item": _conferimento_detail_item(conferimento, cliente, fascicolo, preventivo),
+        "item": conferimento_detail_item(conferimento, cliente, fascicolo, preventivo),
         "statuses": [
             {"value": item.value, "label": _status_label(item.value), "tone": _status_tone(item.value)}
             for item in StatoConferimento
@@ -1036,6 +1053,7 @@ def update_react_preventivo_status(
     get_preventivi: Callable[[], Any],
     get_utenti: Callable[[], Any],
     current_user: Any,
+    record_visible: Callable[[Any], bool],
     id_preventivo: str,
     payload: dict[str, Any],
     ip_address: str = "",
@@ -1058,7 +1076,7 @@ def update_react_preventivo_status(
         manager = get_preventivi()
         from pct.preventivi_sql_writer import PreventiviConflict
         item = manager.get_preventivo(id_preventivo)
-        if item is None:
+        if item is None or not record_visible(item):
             raise KeyError(id_preventivo)
         if not payload.get("revision") or payload["revision"] != item.revisione:
             raise PreventiviConflict("La scheda è cambiata: ricaricala prima di aggiornare lo stato.")
@@ -1077,6 +1095,7 @@ def update_react_conferimento_status(
     get_preventivi: Callable[[], Any],
     get_utenti: Callable[[], Any],
     current_user: Any,
+    record_visible: Callable[[Any], bool],
     id_conferimento: str,
     payload: dict[str, Any],
     ip_address: str = "",
@@ -1099,7 +1118,7 @@ def update_react_conferimento_status(
         manager = get_preventivi()
         from pct.preventivi_sql_writer import PreventiviConflict
         item = manager.get_conferimento(id_conferimento)
-        if item is None:
+        if item is None or not record_visible(item):
             raise KeyError(id_conferimento)
         if not payload.get("revision") or payload["revision"] != item.revisione:
             raise PreventiviConflict("La scheda è cambiata: ricaricala prima di aggiornare lo stato.")

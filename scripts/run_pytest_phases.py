@@ -180,6 +180,7 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         REPO_ROOT / "tests" / "test_global_search.py",
         REPO_ROOT / "tests" / "test_controllo_studio_completamento_collettivo.py",
         REPO_ROOT / "tests" / "test_fascicolo_quadro.py",
+        REPO_ROOT / "tests" / "test_daily_plan_api.py",
         REPO_ROOT / "tests" / "test_official_web_gazzetta.py",
         REPO_ROOT / "tests" / "test_assistente_language_guidance.py",
         REPO_ROOT / "tests" / "test_assistente_social_intent.py",

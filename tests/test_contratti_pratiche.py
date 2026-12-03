@@ -86,7 +86,7 @@ def client(tmp_path, monkeypatch):
 
     class Fascicoli:
         def get(self, fid):
-            return SimpleNamespace(id=fid) if fid == "F1" else None
+            return SimpleNamespace(id=fid, id_cliente="cliente1") if fid == "F1" else None
 
         def tutti(self):
             return [SimpleNamespace(id="F1", numero="2026/001", titolo="Rossi c. Bianchi", nome_cliente="Rossi")]
@@ -108,10 +108,12 @@ def client(tmp_path, monkeypatch):
 
     @app.before_request
     def _utente():
-        g.utente_corrente = SimpleNamespace(username="avv", ha_permesso=lambda p: True)
+        if g.get("utente_corrente") is None:
+            g.utente_corrente = SimpleNamespace(id="avv", username="avv", ha_permesso=lambda p: True)
 
     c = app.test_client()
     c.documenti = documenti
+    c.archivio = arch
     return c
 
 
@@ -135,3 +137,97 @@ def test_api_percorso_completo(client):
     assert client.get(f"{base}/pratiche/{pid}").get_json()["pratica"]["documenti"][0]["documento_id"] == "D1"
     assert client.get(f"{base}/fascicoli?q=rossi").get_json()["fascicoli"][0]["numero"] == "2026/001"
     assert client.delete(f"{base}/pratiche/{pid}").get_json()["ok"]
+
+
+def test_lex_lavora_sulla_stessa_pratica_delle_api_contratti(client, tmp_path, monkeypatch):
+    from flask import session
+
+    from lex.http_contratti_studio import contratti_studio_http_payload as lex
+
+    fascicoli = {"F1": SimpleNamespace(id="F1", id_cliente="cliente1")}
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: fascicoli)
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "registro.json")
+    client.application.secret_key = "solo-collaudo"
+    archivio = client.archivio
+    privata = archivio.crea("agenzia", {"titolo": "Riservata", "fascicolo_id": "altro"}, "prova")
+
+    def blocchi(risposta):
+        return risposta["lex_unified_chat"]["renderer_blocks"]
+
+    def conferma(domanda):
+        return blocchi(lex(domanda))[0]["actions"][0]["prompt"]
+
+    with client.application.test_request_context():
+        permessi = {"fascicoli.leggi", "fascicoli.scrivi", "clienti.leggi"}
+        g.utente_corrente = SimpleNamespace(id="avv", username="avv", ha_permesso=permessi.__contains__)
+        session["tenant_slug"] = "studio-prova"
+        assert lex("Apri l’agenda") is None
+        assert "Famiglie censite" in lex("Mostra il catalogo dei contratti")["answer"]
+        assert "Area" in str(blocchi(lex("Mostra la famiglia contrattuale id agenzia"))[0]["fields"])
+        assert "non è disponibile" in lex("Mostra la famiglia contrattuale id inesistente")["answer"]
+        assert "non è presente" in lex("Mostra il catalogo dei contratti area inesistente")["answer"]
+        assert "non è disponibile" in lex(f"Mostra la pratica contrattuale id {privata['id']}")["answer"]
+        assert "Pratiche contrattuali 0" in lex("Elenca le pratiche contrattuali")["answer"]
+        assert "fascicolo accessibile" in lex("Crea una pratica contrattuale con modello agenzia nel fascicolo id altro")["answer"]
+        assert "modello richiesto" in lex("Crea una pratica contrattuale con modello inesistente")["answer"]
+        area = blocchi(lex("Mostra il catalogo dei contratti"))[1]["items"][0]["prompt"]
+        assert blocchi(lex(area))[0]["items"]
+
+
+        crea = conferma("Crea una pratica contrattuale con modello agenzia nel fascicolo id F1; titolo: Agenzia di prova")
+        assert len(archivio.elenco()) == 1
+        session["tenant_slug"] = "altro"
+        assert "non è più valida" in lex(crea)["answer"]
+        session["tenant_slug"] = "studio-prova"
+        assert "Pratica contrattuale creata" in lex(crea)["answer"]
+        assert "non è più disponibile" in lex(crea)["answer"]
+        pratica = next(p for p in archivio.elenco() if p["id"] != privata["id"])
+        pid = pratica["id"]
+        rif = f"pratica contrattuale id {pid}"
+        assert [r["title"] for r in blocchi(lex("Elenca le pratiche contrattuali"))[:-1]] == ["Agenzia di prova"]
+        assert "Ultima pagina" in lex("Elenca le pratiche contrattuali pagina 2")["answer"]
+        assert "Mostra la bozza" in str(blocchi(lex(f"Mostra la {rif}"))[0]["actions"])
+        assert "non ha versioni" in lex(f"Mostra lo storico della {rif}")["answer"]
+        assert "Questionario" in lex(f"Mostra il questionario della {rif}")["answer"]
+
+        assert "codici distinti" in lex(f"Compila la bozza della {rif}; inesistente: valore")["answer"]
+        modifica = conferma(f"Compila la bozza della {rif}; corrispettivo: euro 1250")
+        assert "Campi della bozza aggiornati" in lex(modifica)["answer"]
+        compila = conferma(f"Compila la parte a della {rif}; nome: Alfa Test")
+        assert "Campi della bozza aggiornati" in lex(compila)["answer"]
+        note = conferma(f"Rispondi al questionario della {rif}; patto_non_concorrenza: sì")
+        assert "Risposte del questionario aggiornate" in lex(note)["answer"]
+        assert "Risposta non valida" in lex(f"Rispondi al questionario della {rif}; patto_non_concorrenza: forse")["answer"]
+        assert "non è più disponibile" in lex(note)["answer"]
+
+        assert archivio.pratica(pid)["fatti"]["patto_non_concorrenza"] is True
+        assert "non è presente" in lex(f"Registra la valutazione del punto inesistente della {rif}; nota: Controllato")["answer"]
+
+        doc, testo, _ = blocchi(lex(f"Mostra la bozza della {rif}"))
+        assert "Alfa Test" in testo["text"] and "euro 1250" in testo["text"]
+        link = doc["actions"][0]["href"]
+        assert client.get(link).data[:2] == b"PK"
+        assert "Stato non riconosciuto" in lex(f"Cambia lo stato della {rif} a inesistente")["answer"]
+        assert "già nello stato" in lex(f"Cambia lo stato della {rif} a bozza")["answer"]
+        stato = conferma(f"Cambia lo stato della {rif} a in_revisione")
+        [versioni, _] = blocchi(lex(f"Mostra lo storico della {rif}"))
+        versione = versioni["items"][0]["prompt"]
+        assert "Versione storica" in lex(versione)["answer"]
+        assert "Stato della pratica contrattuale aggiornato" in lex(stato)["answer"]
+        assert "Lo storico è cambiato" in lex(versione)["answer"]
+
+        bozza_obsoleta = conferma(f"Salva la bozza della {rif} nel fascicolo")
+        archivio.aggiorna(pid, {"note": "Variazione di prova"})
+        assert "cambiata" in lex(bozza_obsoleta)["answer"]
+        assert not client.documenti
+        salva = conferma(f"Salva la bozza della {rif} nel fascicolo")
+        esito = blocchi(lex(salva))
+        assert esito[0]["items"][0]["href"] == "/fascicoli/F1/documenti/D1/visualizza"
+        assert client.documenti[0][0] == "F1"
+        elimina = conferma(f"Elimina la {rif}")
+        permessi.remove("fascicoli.scrivi")
+        assert "non consente" in lex(elimina)["answer"]
+        permessi.add("fascicoli.scrivi")
+        assert "Pratica contrattuale eliminata" in lex(elimina)["answer"]
+        assert "non è disponibile" in lex(f"Mostra la {rif}")["answer"]
+        assert archivio.pratica(privata["id"])["titolo"] == "Riservata"

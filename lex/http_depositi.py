@@ -217,6 +217,7 @@ def _ricevuta_deposito(fascicolo, id_deposito: str, fase: str, verbo: str, pagin
             return _risposta_originale(
                 lambda risposta_testo, blocchi=None: risposta(risposta_testo, [*(blocchi or []), fonte]),
                 raw, f"{messaggio_id}.eml", f"Ricevuta {nome_fase} · Deposito {deposito.id}", href, pagina,
+                impronta_mime=record["mime_sha256"],
             )
     if allegato or verbo.casefold() == "scarica":
         return risposta("Non è disponibile un originale PEC verificato per questa ricevuta.", [fonte])

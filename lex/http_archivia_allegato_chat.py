@@ -50,6 +50,8 @@ def archivia_allegato_chat_http_payload(question: str, allegati: list, fascicolo
     from web.helpers import get_fascicoli
     from web.services.archivio_letture_runtime import _bytes_documento
 
+    from .http_completa_scadenza import _identita_fascicolo
+
     def risposta(messaggio: str, scheda: dict | None = None) -> dict:
         payload = direct_answer_payload(question, messaggio, query_type=_AMBITO)
         if scheda:
@@ -78,6 +80,9 @@ def archivia_allegato_chat_http_payload(question: str, allegati: list, fascicolo
             if (not dati or len(dati) > MAX_ATTACHMENT_BYTES
                     or sha256(dati).hexdigest() != proposta["impronta"]):
                 return risposta("Il file non coincide con quello della proposta. Allegalo di nuovo e ripeti la richiesta.")
+            fascicoli = fascicoli_per_riferimento(get_fascicoli(), "", proposta["fascicolo"])
+            if len(fascicoli) != 1 or _identita_fascicolo(fascicoli[0]) != proposta.get("identita_fascicolo"):
+                return risposta("I riferimenti del fascicolo sono cambiati. Riapri la proposta.")
             percorso.unlink()
             if proposta.get("documento"):
                 return risposta("Nuova versione salvata. La versione precedente resta nello storico.",
@@ -115,7 +120,10 @@ def archivia_allegato_chat_http_payload(question: str, allegati: list, fascicolo
             return risposta("Il nome del file allegato non è valido.")
         fascicolo = fascicoli[0]
         destinazione = {}
-        campi = [("Fascicolo", fascicolo.titolo), ("Impronta del file allegato", impronta)]
+        campi = [
+            ("Fascicolo", fascicolo.titolo), ("R.G.", fascicolo.rg_completo),
+            ("Ufficio giudiziario", fascicolo.tribunale), ("Impronta del file allegato", impronta),
+        ]
         if sostituzione:
             riferimento_doc = sostituzione["documento"].strip(' “”«»"')
             documenti = _seleziona_documenti(fascicoli, riferimento_doc)
@@ -135,6 +143,7 @@ def archivia_allegato_chat_http_payload(question: str, allegati: list, fascicolo
         nonce = secrets.token_hex(12)
         crea_conferma(_AMBITO, nonce, {"creato": time.time(), "utente": str(utente.id), "studio": session.get("tenant_slug"),
                        "fascicolo": str(fascicolo.id), "titolo": fascicolo.titolo, "allegato": id_allegato,
+                       "identita_fascicolo": _identita_fascicolo(fascicolo),
                        "nome": nome_file, "impronta": impronta, **destinazione})
         scheda = _scheda(nome_file, campi)
         label = "Conferma nuova versione" if sostituzione else "Conferma archiviazione allegato"

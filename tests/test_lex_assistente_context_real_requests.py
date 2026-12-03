@@ -4601,3 +4601,79 @@ def test_lex_dettagli_agenda_e_scadenziario_scelgono_il_fascicolo_esatto(tmp_pat
             altro_fascicolo = righe["Reggio Calabria"][0].id
             negato = chat(f"{richiesta_id} del fascicolo ID {altro_fascicolo}")
             assert "Non ho trovato" in negato["answer"] and not negato.get("lex_unified_chat")
+
+
+def test_lex_archivia_i_byte_originali_e_controlla_la_sostituzione(tmp_path):
+    import base64
+    from hashlib import sha256
+    from uuid import uuid4
+
+    import fitz
+
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    def archivio():
+        return GestioneFascicoli(db_path=percorsi["FASCICOLI_DB"], documents_dir=percorsi["FASCICOLI_DOCS"],
+                                studio_db=StudioDB.get(percorsi["STUDIO_DB"]))
+
+    pratica = archivio().nuovo("Fascicolo allegati QA", TipoFascicolo.CIVILE)
+
+    def pdf(testo):
+        with fitz.open() as documento:
+            documento.new_page().insert_text((50, 50), testo)
+            return documento.tobytes()
+
+    originale = pdf("Documento originale di collaudo")
+    aggiornato = pdf("Documento di collaudo aggiornato")
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(domanda, **extra):
+            risposta = client.post("/api/assistente/chat", json={
+                "messages": [{"role": "user", "content": domanda}], **extra,
+            })
+            assert risposta.status_code == 200
+            evento = next(riga for riga in risposta.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(evento[6:])["payload"]
+
+        def proponi(domanda, dati, nome):
+            allegato = {"id": uuid4().hex, "name": nome, "archive_sha256": sha256(dati).hexdigest()}
+            esito = chat(domanda, archive_attachments=[allegato])
+            scheda, = esito["lex_unified_chat"]["renderer_blocks"]
+            azione, = scheda["actions"]
+            assert azione["requires_confirmation"]
+            return azione["prompt"]
+
+        def conferma(comando, dati):
+            return chat(comando, archive_file=base64.b64encode(dati).decode("ascii"))
+
+        archivia = f"Archivia l’allegato nel fascicolo ID {pratica.id}"
+        assert "Allega un solo file" in chat(archivia)["answer"]
+        vecchio = proponi(archivia, originale, "Collaudo.pdf")
+        archivio().aggiorna(pratica.id, tribunale="Tribunale di Palmi")
+        assert "riferimenti del fascicolo sono cambiati" in conferma(vecchio, originale)["answer"]
+        assert not archivio().get(pratica.id).documenti
+        comando = proponi(archivia, originale, "Collaudo.pdf")
+        assert "Il file non coincide" in conferma(comando, aggiornato)["answer"]
+        assert not archivio().get(pratica.id).documenti
+        esito = conferma(comando, originale)
+        assert "lex_unified_chat" in esito, esito["answer"]
+        [documento] = archivio().get(pratica.id).documenti
+        [scheda] = esito["lex_unified_chat"]["renderer_blocks"]
+        download = next(a["href"] for a in scheda["actions"] if a["href"].endswith("/scarica"))
+        assert client.get(download).data == originale
+        assert "non è più valida" in conferma(comando, originale)["answer"]
+
+        sostituisci = f"Sostituisci il documento ID {documento.id} con l’allegato nel fascicolo ID {pratica.id}"
+        comando = proponi(sostituisci, aggiornato, "Collaudo.pdf")
+        assert client.get(download).data == originale
+        assert "Nuova versione salvata" in conferma(comando, aggiornato)["answer"]
+        assert client.get(download).data == aggiornato
+        [recente] = archivio().get(pratica.id).documenti
+        assert recente.id == documento.id and recente.hash_sha256 == sha256(aggiornato).hexdigest()
+        [precedente] = recente.versioni
+        assert precedente.hash_sha256 == sha256(originale).hexdigest()

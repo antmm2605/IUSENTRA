@@ -742,6 +742,17 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
         assert "id_documento" not in parametri_reggio
         assert consultazioni[-1] == reggio.id
         assert opzioni_reggio["items"][0]["label"] == "Verifica il fascicolo con smart card"
+        prima = list(consultazioni)
+        comando = "Verifica la sentenza del cliente Marco Moscato con RG 23/2026"
+        incompleta = verifica_file(comando + " con PolisWeb")
+        assert "Indica anche l’ufficio giudiziario" in incompleta["answer"]
+        conflitto = verifica_file(comando + " o RG 24/2026 presso Tribunale di Palmi con PolisWeb")
+        assert "Indica un solo numero di R.G." in conflitto["answer"]
+        assert consultazioni == prima
+        diretto = verifica_file(comando + " presso Tribunale di Palmi con PolisWeb")
+        quadro, _ = diretto["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "SHA-256 del PDF archiviato", "value": sha256(originale_palmi).hexdigest()} in quadro["fields"]
+        assert consultazioni == [*prima, palmi.id]
         assert {"label": "SHA-256 del PDF archiviato", "value": sha256(originale_reggio).hexdigest()} in stato["fields"]
 
         from web.bootstrap.fascicoli_document_helpers import percorso_documento_lettura

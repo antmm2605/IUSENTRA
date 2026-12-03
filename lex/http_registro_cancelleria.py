@@ -219,19 +219,43 @@ _VERIFICA_LIVE = re.compile(
 )
 
 
+_FONTE_RISCONTRO_SENTENZA = r"(?:l[’'])?(?:ufficio giudiziario|polisweb|il registro di cancelleria)"
 _VERIFICA_SENTENZA_CORRENTE = re.compile(
     r"(?:verifica(?:la|mela)?|riscontra(?:la)?)"
-    r"(?: (?:questa|la) sentenza)? (?:con|presso|su) "
-    r"(?:l[’'])?(?:ufficio giudiziario|polisweb|il registro di cancelleria)",
+    rf"(?: (?:questa|la) sentenza)? (?:con|presso|su) {_FONTE_RISCONTRO_SENTENZA}",
+    re.I,
+)
+_VERIFICA_SENTENZA_IDENTIFICATA = re.compile(
+    r"(?:verifica|riscontra) (?:la )?sentenza (?P<riferimento>.+?)"
+    rf" (?:con|presso|su) {_FONTE_RISCONTRO_SENTENZA}",
     re.I,
 )
 
 
 def verifica_sentenza_corrente_http_payload(question: str, riferimento: object) -> dict | None:
-    if not _VERIFICA_SENTENZA_CORRENTE.fullmatch(question.strip().rstrip(".?!")):
+    testo = question.strip().rstrip(".?!")
+    richiesta = _VERIFICA_SENTENZA_IDENTIFICATA.fullmatch(testo)
+    if not richiesta and not _VERIFICA_SENTENZA_CORRENTE.fullmatch(testo):
         return None
 
-    from .http_sentenza_cliente import riferimento_sentenza_pec_selezionata, riferimento_sentenza_selezionata
+    from .http_sentenza_cliente import (
+        chiarisci_rg_sentenza, riferimento_sentenza_cliente, riferimento_sentenza_pec_selezionata,
+        riferimento_sentenza_selezionata, sentenza_cliente_http_payload,
+    )
+
+    if richiesta:
+        domanda_sentenza = f"Mostra la sentenza {richiesta['riferimento']}"
+        if chiarimento := chiarisci_rg_sentenza(domanda_sentenza):
+            return direct_answer_payload(question, chiarimento["answer"], query_type="verifica_polisweb")
+        if identificazione := riferimento_sentenza_cliente(domanda_sentenza):
+            selezione = sentenza_cliente_http_payload(question, *identificazione)
+            if not (riferimento := selezione.get("riferimento_sentenza")):
+                return selezione
+        else:
+            return direct_answer_payload(
+                question, "Indica il cliente, il numero di R.G., l’anno e l’ufficio giudiziario della sentenza.",
+                query_type="verifica_polisweb",
+            )
 
     if isinstance(riferimento, str) and len(riferimento) <= 300:
         candidato = f"Mostra la {riferimento}"

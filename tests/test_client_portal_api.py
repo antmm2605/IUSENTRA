@@ -844,3 +844,62 @@ def test_lex_crea_una_richiesta_documentale_visibile_dal_portale_cliente(tmp_pat
         assert {"label": "ID richiesta", "value": nuova["id"]} in richiesta["fields"]
         assert {"label": "Scadenza", "value": "2027-03-15"} in richiesta["fields"]
         assert "non è più valida" in lex(conferma)["answer"]
+
+
+def test_lex_crea_e_ritrova_il_riepilogo_finale_nella_pratica_nativa(tmp_path):
+    app = _app(tmp_path)
+    _crea_operatore(app)
+    cliente, fascicolo = _seed_cliente_fascicolo(app)
+
+    with app.test_client() as client:
+        _login(client)
+        token, invito = _create_invite(client, cliente.id, fascicolo.id)
+        base = "/api/v1/ui/client-portal"
+        assert client.post(f"{base}/public/invites/{token}/accept", json={}).status_code == 200
+        headers = {"X-Client-Portal-Token": token}
+        ambito = f"nel Portale Clienti del fascicolo ID {fascicolo.id}"
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def riepiloghi():
+            return client.get(f"{base}/public/dashboard", headers=headers).get_json()["evidencePacks"]
+
+        elenco = f"Elenca i riepiloghi finali {ambito}"
+        assert "non contiene riepiloghi finali" in lex(elenco)["answer"]
+        assert "un solo fascicolo visibile" in lex(elenco.replace(fascicolo.id, "inesistente"))["answer"]
+        assert not riepiloghi()
+        proposta = lex(f"Prepara il riepilogo finale {ambito}")
+        scheda, = proposta["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "ID fascicolo", "value": fascicolo.id} in scheda["fields"]
+        assert not riepiloghi()
+        conferma = scheda["actions"][0]["prompt"]
+        creata = lex(conferma)
+        assert "Riepilogo finale preparato" in creata["answer"]
+        assert "non è più valida" in lex(conferma)["answer"]
+        registro, = riepiloghi()
+        attestazione, = creata["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "ID riepilogo", "value": registro["id"]} in attestazione["fields"]
+        assert {"label": "Documenti", "value": "0"} in attestazione["fields"]
+        assert "pagina richiesta non è disponibile" in lex(elenco + " pagina 2")["answer"]
+
+        for _ in range(12):
+            nativo = client.post(f"{base}/studio/evidence-packs", json={"matterId": invito["invite"]["matter_id"]}).get_json()
+            assert nativo["ok"], nativo
+        prima = lex(elenco)["lex_unified_chat"]["renderer_blocks"]
+        assert len(prima) == 13
+        prompt = prima[-1]["items"][0]["prompt"]
+        assert prima[-1]["items"][0]["label"] == "Pagina successiva"
+        seconda = lex(prompt)
+        assert "Pagina 2 di 2" in seconda["answer"]
+        blocchi_seconda = seconda["lex_unified_chat"]["renderer_blocks"]
+        assert len(blocchi_seconda) == 2
+
+        def ids(blocchi):
+            return {campo["value"] for voce in blocchi if voce["type"] == "client_card"
+                    for campo in voce["fields"] if campo["label"] == "ID riepilogo"}
+
+        assert ids(prima).isdisjoint(ids(blocchi_seconda))
+        assert ids(prima) | ids(blocchi_seconda) == {voce["id"] for voce in riepiloghi()}

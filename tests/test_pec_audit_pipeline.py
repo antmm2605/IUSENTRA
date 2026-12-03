@@ -6230,6 +6230,26 @@ def test_lex_operational_tools_expose_pec_audit_control_context(tmp_path):
     assert record["normative_references"]
     assert any(source.source_id == "pec_audit" for source in result.sources)
 
+    dettaglio = tools.get_pec_audit_message(record["id"], context)
+    assert dettaglio.ok and dettaglio.data[0]["id"] == record["id"]
+    assert dettaglio.data[0]["confidence"]
+    assert not tools.get_pec_audit_message("inesistente", context).ok
+
+    casella = sql_mailbox(str(tmp_path / "email" / "casella.json"))
+    intestazione = repo.get_message_detail(record["id"])["message"]["message_id_header"]
+    casella.aggiungi(EmailRicevuta(id="PEC-COLLEGATA", oggetto="Riscontro locale", message_id=intestazione))
+    casella.aggiungi(EmailRicevuta(id="PEC-ESTRANEA", oggetto="Messaggio senza analisi", message_id="<estranea@example.test>"))
+    tools.repositories["email_pec"] = casella
+    collegato = tools.get_pec_audit_for_email("PEC-COLLEGATA", context)
+    assert collegato.ok and collegato.data[0]["id"] == record["id"]
+    non_collegato = tools.get_pec_audit_for_email("PEC-ESTRANEA", context)
+    assert not non_collegato.ok and not non_collegato.data
+    assert "non ha ancora un controllo" in non_collegato.coverage_gaps[0]
+
+    altro_studio = PecAuditRepository(tmp_path / "pec_audit.sqlite", tenant_id="altro-studio")
+    strumenti_altro_studio = OperationalKnowledgeTools(repositories={"pec_audit": altro_studio, "email_pec": casella})
+    assert not strumenti_altro_studio.get_pec_audit_for_email("PEC-COLLEGATA", context).ok
+
 
 def test_pec_api_demo_digest_mime_and_quick_action(tmp_path, monkeypatch):
     from web.blueprints.pec_pipeline_api import pec_pipeline_api

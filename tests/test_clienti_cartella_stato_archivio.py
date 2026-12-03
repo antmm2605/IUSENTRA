@@ -1,4 +1,5 @@
 from types import SimpleNamespace
+import pytest
 
 from pct.clienti import Cliente, TipoCliente
 from pct.fascicoli import Fascicolo, StatoFascicolo, TipoFascicolo

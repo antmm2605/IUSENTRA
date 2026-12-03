@@ -219,3 +219,55 @@ def test_registro_tariffario_mostra_etichette_e_non_chiavi_tecniche():
     )
     assert righe[0]["practice_label"] == "Insinuazione al passivo"
     assert righe[1]["practice_label"] == "Fase distributiva"
+
+
+def test_lex_tariffario_usa_il_calcolo_nativo_e_il_cliente_del_fascicolo(tmp_path):
+    from urllib.parse import parse_qs, urlsplit
+
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.storage import StudioDB
+    from pct.tariffario_catalogo import tariffario_rule_rows
+    from pct.tenant import GestioneTenant
+    from tests.test_lex_assistente_context_real_requests import _login as login_studio, _seed_studio_con_moscato
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(percorsi["STUDIO_DB"])
+    [cliente] = GestioneClienti(db_path=percorsi["CLIENTI_DB"], studio_db=db).tutti()
+    archivio = GestioneFascicoli(db_path=percorsi["FASCICOLI_DB"], documents_dir=percorsi["FASCICOLI_DOCS"], studio_db=db)
+    fascicolo = archivio.nuovo("Contenzioso civile QA", TipoFascicolo.CIVILE, id_cliente=cliente.id)
+
+    with app.test_client() as client:
+        login_studio(client, studio, admin)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        codice = tariffario_rule_rows()[0]["rule_code"]
+        voce_nativa = client.get(f"/api/v1/ui/tariffario/{codice}").get_json()["item"]
+        voce = lex(f"Mostra la voce del Tariffario codice {codice}")["lex_unified_chat"]["renderer_blocks"][0]
+        assert voce["title"] == voce_nativa["title"]
+        assert "non trovata" in lex("Mostra la voce del Tariffario codice inesistente")["answer"]
+
+        materia, grado = "Civile di cognizione", "Giudice di Pace"
+        parametri = {"materia": materia, "grado": grado, "valore": "5200.0"}
+        base = f"Calcola il tariffario per {materia} grado {grado} con valore di 5.200 euro"
+        assert "Indica una materia" in lex(base.replace(materia, "materia inesistente"))["answer"]
+        assert "Indica un grado" in lex(base.replace(grado, "grado inesistente"))["answer"]
+        assert "solo cliente visibile" in lex(base + " per il cliente inesistente")["answer"]
+        destinatario = f" per il cliente ID {cliente.id} nel fascicolo ID "
+        assert "un solo fascicolo del cliente" in lex(base + destinatario + "inesistente")["answer"]
+        esito = lex(base + destinatario + fascicolo.id)
+        assert esito["query_type"] == "tariffario_calcolo"
+        confronto = client.post("/api/v1/ui/tariffario/calcola", json=parametri).get_json()["result"]
+        schede = esito["lex_unified_chat"]["renderer_blocks"]
+        valori = {campo["label"]: campo["value"] for campo in schede[0]["fields"]}
+        assert valori["Base"] == confronto["rangeTotals"]["base"]
+        links = next(scheda["items"] for scheda in schede if scheda.get("title") == "Documenti dal calcolo")
+        assert {urlsplit(link["href"]).path for link in links} == {"/preventivi/wizard", "/fatturazione/nuova"}
+        for link in links:
+            query = parse_qs(urlsplit(link["href"]).query)
+            assert query["id_cliente"] == [cliente.id] and query["id_fascicolo"] == [fascicolo.id]

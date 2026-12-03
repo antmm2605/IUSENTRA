@@ -789,3 +789,79 @@ def test_preventivo_in_bozza_non_si_manda_alla_firma(tmp_path: Path):
 
     assert rifiutato.status_code == 422
     assert rifiutato.get_json()["code"] == "validation_error"
+
+
+def test_lex_richiede_firma_solo_sul_pdf_verificato_nella_pratica(tmp_path):
+    import fitz
+
+    from pct.document_crypto import encrypt_doc
+    from pct.fascicoli import TipoDocumento
+
+    app = _app(tmp_path)
+    _crea_operatore(app)
+    cliente, fascicolo = _seed_cliente_fascicolo(app)
+    firma_portale = "routes.appV2.clientPortal.signatures"
+    app.config["FEATURE_FLAGS"][firma_portale] = False
+
+    def genera(testo):
+        with fitz.open() as pdf:
+            pdf.new_page().insert_text((50, 50), testo)
+            return pdf.tobytes()
+
+    pdf_iniziale = genera("Procura di prova originale")
+    pdf_nuovo = genera("Procura di prova aggiornata")
+    with app.app_context():
+        fascicoli = GestioneFascicoli(
+            db_path=app.config["FASCICOLI_DB"], documents_dir=app.config["FASCICOLI_DOCS"],
+        )
+        doc = fascicoli.aggiungi_documento(fascicolo.id, "Procura.pdf", TipoDocumento.ALTRO, pdf_iniziale)
+        percorso = fascicoli.percorso_documento_lettura(fascicolo.id, doc.id)
+
+    client, token = _client_with_invite(app, cliente, fascicolo)
+
+    def lex(domanda):
+        response = client.post("/api/assistente/context", json={"question": domanda})
+        assert response.status_code == 200
+        return response.get_json()
+
+    def blocchi(payload):
+        return payload["lex_unified_chat"]["renderer_blocks"]
+
+    def prepara(domanda):
+        [scheda] = blocchi(lex(domanda))
+        [azione] = scheda["actions"]
+        assert azione["requires_confirmation"]
+        return azione["prompt"]
+
+    domanda = (
+        f"Richiedi la firma del PDF archiviato ID {doc.id} nel Portale Clienti del fascicolo ID {fascicolo.id}"
+        "; titolo Procura; scadenza 2030-01-30; descrizione Verificare e firmare"
+    )
+    elenco = f"Elenca le richieste di firma del Portale Clienti del fascicolo ID {fascicolo.id}"
+    assert "non sono attive" in lex(domanda)["answer"]
+    app.config["FEATURE_FLAGS"][firma_portale] = True
+    assert "non contiene richieste" in lex(elenco)["answer"]
+    assert "un solo fascicolo visibile" in lex(domanda.replace(fascicolo.id, "inesistente"))["answer"]
+    assert "non risulta nell’archivio" in lex(domanda.replace(doc.id, "inesistente"))["answer"]
+    assert "scadenza valida" in lex(domanda.replace("2030-01-30", "2030-02-31"))["answer"]
+
+    prima = prepara(domanda)
+    percorso.write_bytes(encrypt_doc(pdf_nuovo))
+    assert "sono cambiati" in lex(prima)["answer"]
+    assert "non contiene richieste" in lex(elenco)["answer"]
+    seconda = prepara(domanda)
+    assert "Richiesta di firma registrata" in lex(seconda)["answer"]
+    assert "non è più valida" in lex(seconda)["answer"]
+    [richiesta] = blocchi(lex(elenco))
+    dati = {voce["label"]: voce["value"] for voce in richiesta["fields"]}
+    assert richiesta["title"] == "Procura"
+    assert (dati["Documento"], dati["Scadenza"], dati["Descrizione"]) == ("Procura.pdf", "2030-01-30", "Verificare e firmare")
+    assert "pagina richiesta non è disponibile" in lex(elenco + " pagina 2")["answer"]
+
+    file = client.get(f"/api/v1/ui/client-portal/studio/documents/{dati['ID documento']}/download")
+    assert file.status_code == 200 and file.data == pdf_nuovo
+    selezione = f"Richiedi la firma del documento ID {dati['ID documento']} nel Portale Clienti del fascicolo ID {fascicolo.id}"
+    assert "non appartiene alla pratica" in lex(selezione.replace(dati["ID documento"], "inesistente"))["answer"]
+    assert "Richiesta di firma registrata" in lex(prepara(selezione + "; titolo PDF già nel portale"))["answer"]
+    assert {voce["title"] for voce in blocchi(lex(elenco))} == {"Procura", "PDF già nel portale"}
+    assert token not in str(blocchi(lex(elenco)))

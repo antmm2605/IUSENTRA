@@ -183,6 +183,7 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         REPO_ROOT / "tests" / "test_daily_plan_api.py",
         REPO_ROOT / "tests" / "test_lex_completa_scadenza.py",
         REPO_ROOT / "tests" / "test_backup.py",
+        REPO_ROOT / "tests" / "test_client_portal_signing_api.py",
         REPO_ROOT / "tests" / "test_react_timesheet.py",
         REPO_ROOT / "tests" / "test_calendar_api.py",
         REPO_ROOT / "tests" / "test_correlazioni_ricevute_archivio.py",

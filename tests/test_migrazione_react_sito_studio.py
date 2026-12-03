@@ -690,3 +690,80 @@ def test_lex_carica_nella_libreria_sito_solo_l_immagine_originale_confermata(tmp
         assert download_jpeg.status_code == 200 and download_jpeg.mimetype == "image/jpeg"
         assert download_jpeg.data == dati_jpeg
         assert len(libreria()) == 2
+
+
+def test_lex_collega_contatto_e_crea_cliente_potenziale_nello_studio_attivo(tmp_path):
+    import json
+    from types import SimpleNamespace
+
+    from flask import g
+
+    from pct.clienti import GestioneClienti, StatoCliente
+    from pct.storage import StudioDB
+    from pct.tenant import GestioneTenant
+    from tests.test_lex_assistente_context_real_requests import _login, _seed_studio_con_moscato
+    from web.services.studio_site_runtime import ensure_current_studio_site, studio_site_repository
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    app.config["SITE_STUDIO_DB"] = str(tmp_path / "sito-collaudo.db")
+    percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+
+    def anagrafica():
+        return GestioneClienti(db_path=percorsi["CLIENTI_DB"], studio_db=StudioDB.get(percorsi["STUDIO_DB"]))
+
+    with app.test_request_context():
+        g.tenant, g.utente_corrente = studio, admin
+        sito = ensure_current_studio_site()["id"]
+        repo = studio_site_repository()
+        cliente, = anagrafica().tutti()
+        base = {"full_name": "Elena Verdi", "email": "elena@example.invalid", "phone": "3330000000",
+                "subject": "Richiesta di collaudo", "message": "Testo integrale prova contatto"}
+        da_collegare, da_creare, concorrente = (repo.create_contact_submission(sito, base)["id"] for _ in range(3))
+        g.tenant = SimpleNamespace(slug="secondo-studio", nome="Secondo Studio")
+        altro_sito = ensure_current_studio_site()["id"]
+        esterno = repo.create_contact_submission(altro_sito, {**base, "subject": "RISERVATO ALTRO STUDIO"})["id"]
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(testo):
+            risposta = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": testo}]})
+            assert risposta.status_code == 200
+            evento = next(riga for riga in risposta.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(evento[6:])["payload"]
+
+        def proponi(domanda):
+            scheda, azioni = chat(domanda)["lex_unified_chat"]["renderer_blocks"]
+            assert {"label": "Richiedente", "value": "Elena Verdi"} in scheda["fields"]
+            return azioni["items"][0]["prompt"]
+
+        comando = "Collega la richiesta di contatto del sito dello studio ID {} al cliente ID {}"
+        assert "non è disponibile nel sito" in chat(comando.format(esterno, cliente.id))["answer"]
+        assert "non è accessibile" in chat(comando.format(da_collegare, "inesistente"))["answer"]
+        conferma = proponi(comando.format(da_collegare, cliente.id))
+        assert not repo.get_contact_submission(sito, da_collegare)["lead_cliente_id"]
+        esito = chat(conferma)
+        assert "Cliente collegato alla richiesta" in esito["answer"]
+        assert any(azione["href"] == f"/clienti/{cliente.id}" for azione in esito["lex_unified_chat"]["renderer_blocks"][0]["items"])
+        assert "non è più disponibile" in chat(conferma)["answer"]
+        assert "già collegata" in chat(comando.format(da_collegare, cliente.id))["answer"]
+
+        crea = "Crea un cliente potenziale dalla richiesta di contatto del sito dello studio ID {}"
+        superata = proponi(crea.format(concorrente))
+        nativo = client.post(f"/api/v1/ui/sito-studio/contatti/{concorrente}/collega", json={"cliente_id": cliente.id})
+        assert nativo.status_code == 200
+        assert "La richiesta è cambiata" in chat(superata)["answer"]
+        assert "Cliente potenziale creato e collegato" in chat(proponi(crea.format(da_creare)))["answer"]
+        assert not repo.get_contact_submission(altro_sito, esterno)["lead_cliente_id"]
+
+    with app.test_request_context():
+        g.tenant, g.utente_corrente = studio, admin
+        ident = repo.get_contact_submission(sito, da_creare)["lead_cliente_id"]
+        lead = anagrafica().get(ident)
+        assert lead.stato == StatoCliente.POTENZIALE
+        assert (lead.nome, lead.cognome, lead.recapiti.email, lead.recapiti.cellulare) == (
+            "Elena", "Verdi", base["email"], base["phone"],
+        )
+        assert base["subject"] in lead.note and base["message"] in lead.note
+        assert repo.get_contact_submission(sito, da_collegare)["lead_cliente_id"] == cliente.id
+        assert len(anagrafica().tutti()) == 2

@@ -568,3 +568,134 @@ def test_lex_parcella_mostra_solo_incasso_e_residuo_riscontrati(invoice_receipts
     campi = {riga["label"]: riga["value"] for riga in blocco["fields"]}
     assert "100,00" in campi["Incassi registrati"]
     assert "900,00" in campi["Residuo"]
+
+
+def test_lex_parcella_usa_saldo_sql_e_predispone_azioni_sulla_revisione(invoice_receipts, monkeypatch):
+    from types import SimpleNamespace
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask, g
+
+    from lex.http_parcella import parcella_http_payload as lex
+
+    repo, cash, manager, invoice_id = invoice_receipts
+    bozza = manager.crea(
+        id_cliente="cliente-1", voci=[VoceParcella(descrizione="Bozza collaudo", prezzo_unitario=100)],
+        applica_iva=False, applica_cassa=False, applica_ritenuta=False, applica_bollo=False,
+    )
+    from pct.payment_confirmations import prepare_schema
+
+    prepare_schema(repo.db.conn, postgres=getattr(repo.db, "backend_kind", "") == "postgresql")
+    (getattr(repo.db, "raw_conn", None) or repo.db.conn).commit()
+    monkeypatch.setattr("web.helpers.get_pagamenti", lambda: SimpleNamespace(_studio_db=repo.db))
+    monkeypatch.setattr("web.services.payment_confirmations_runtime.current_payment_repository", lambda _: repo)
+    proforma = manager.crea(
+        id_cliente="cliente-1", voci=[VoceParcella(descrizione="Proforma di prova", prezzo_unitario=100)],
+        dati_personalizzati={"document": {"documento_operativo": "PROFORMA"}},
+    )
+    clienti = {"cliente-1": SimpleNamespace(id="cliente-1", nome_completo="Ada Rossi")}
+    monkeypatch.setattr("web.helpers.get_fatturazione", lambda: GestioneFatturazione(manager.db_path, studio_db=manager._studio_db))
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: SimpleNamespace(get=clienti.get, tutti=lambda **_: list(clienti.values())))
+    monkeypatch.setattr("web.services.invoice_receipts_runtime.current_invoice_receipts", lambda **_: repo)
+    permessi = {"clienti.leggi", "fatturazione.leggi", "fatturazione.scrivi"}
+
+    def blocchi(domanda):
+        return lex(domanda)["lex_unified_chat"]["renderer_blocks"]
+
+    def link(domanda, posizione=0):
+        return urlsplit(blocchi(domanda)[posizione]["items"][0]["href"])
+
+    def parametri(domanda, posizione=0):
+        return parse_qs(link(domanda, posizione).query)
+
+    fattura = f"fattura id {invoice_id}"
+    rif_bozza = f"fattura id {bozza.id}"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=permessi.__contains__)
+        assert lex("Apri l’agenda") is None
+        assert "Non ho trovato" in lex(f"Leggi la {fattura} del cliente Ada Verdi")["answer"]
+        assert "Non ho trovato" in lex("Leggi la fattura id inesistente")["answer"]
+        assert blocchi(f"Leggi la {fattura} del cliente Ada Rossi")[1]["title"] == "Compenso"
+        assert "Non ho trovato" in lex(f"Leggi la proforma id {invoice_id}")["answer"]
+        permessi.remove("clienti.leggi")
+        assert "Non ho trovato" in lex(f"Leggi la {fattura}")["answer"]
+        permessi.add("clienti.leggi")
+
+        assert "1 pagine" in lex(f"Leggi la {fattura} pagina 2")["answer"]
+        assert blocchi(f"Apri il PDF della {fattura}")[0]["href"] == f"/fatturazione/{invoice_id}/pdf?viewer=mobile"
+        assert link(f"Scarica la {fattura} in PDF").query == "download=1"
+        assert link(f"Scarica l’XML della {fattura}").path == f"/fatturazione/{invoice_id}/xml"
+        assert "dopo la conferma" in lex(f"Scarica l’XML della proforma id {proforma.id}")["answer"]
+        assert "dopo la conferma" in lex(f"Mostra lo stato SdI della proforma id {proforma.id}")["answer"]
+
+
+        assert "lo stato desiderato" in lex(f"Segna la {fattura}")["answer"]
+        assert "già nello stato" in lex(f"Emetti la {fattura}")["answer"]
+        assert parametri(f"Segna la {fattura} come pagata", 0)["tab"] == ["incassi"]
+        assert parametri(f"Annulla la {fattura}", 1)["lex_stato"] == ["ANNULLATA"]
+        assert "registrato" in lex(f"Mostra lo stato SdI della {fattura}")["answer"]
+        esito = link(f"Prepara l’esito SdI della {fattura} come consegnata identificativo 321 protocollo “Ricevuta prova”")
+        assert parse_qs(esito.fragment.split("?", 1)[1])["identificativo"] == ["321"]
+        assert parse_qs(esito.fragment.split("?", 1)[1])["protocollo"] == ["Ricevuta prova"]
+
+        nota = f"Prepara una nota di credito per la {fattura}"
+        assert parametri(nota, 0)["id_fattura_collegata"] == [invoice_id]
+        assert "voci-lex" in link(nota + " con voce “Rettifica” da 25 euro").fragment
+        assert "fattura originaria emessa" in lex(f"Prepara una nota di credito per la {rif_bozza}")["answer"]
+
+        modifica = f"Modifica la bozza di {rif_bozza}"
+        nuove = link(modifica + " con nota “Promemoria” e scadenza 2027-01-31")
+        campi = parse_qs(nuove.fragment.split("?", 1)[1])
+        assert (campi["nota"], campi["scadenza"]) == (["Promemoria"], ["2027-01-31"])
+        assert "data di scadenza non è valida" in lex(modifica + " con scadenza 31/02/2027")["answer"]
+        assert "una sola nota" in lex(modifica + " con nota “Uno” e nota “Due”")["answer"]
+        assert "non ancora inviata" in lex(f"Modifica la {fattura} con nota “Prova”")["answer"]
+        aggiungi = link(f"Aggiungi alla {rif_bozza} una voce “Visura” da 15 euro")
+        sostituisci = link(f"Sostituisci la voce 1 della {rif_bozza} con una voce “Visura” da 20 euro")
+        assert parse_qs(aggiungi.fragment.split("?", 1)[1])["azione"] == ["aggiungi"]
+        assert parse_qs(sostituisci.fragment.split("?", 1)[1])["posizione"] == ["1"]
+        assert "almeno una voce" in lex(f"Rimuovi la voce 1 della {rif_bozza}")["answer"]
+        assert "una posizione presente" in lex(f"Rimuovi la voce 2 della {rif_bozza}")["answer"]
+        assert len(_invoice(manager, bozza.id).voci) == 1
+        assert "descrizione tra virgolette" in lex(f"Aggiungi alla {rif_bozza} una voce invalida")["answer"]
+        assert "fino a cinque voci" in lex(nota + " con voce invalida")["answer"]
+        assert "non ancora inviata" in lex(f"Aggiungi alla {fattura} una voce “Visura” da 15 euro")["answer"]
+
+
+        incassi = f"Mostra gli incassi della {fattura}"
+        assert "Non risultano incassi" in lex(incassi)["answer"]
+        primo = _receive(repo, manager, invoice_id, 10000)
+        assert any("100,00" in riga["title"] for riga in blocchi(incassi)[1:-1])
+        assert "1 pagine" in lex(incassi + " pagina 2")["answer"]
+        prepara = f"Prepara un incasso di {{}} euro per la {fattura} il {{}} tramite bonifico"
+        proposta = parametri(prepara.format("45,50", "21/10/2026"), 1)
+        assert proposta["lex_incasso"] == ["4550"]
+        assert proposta["lex_metodo_incasso"] == ["banca"]
+        assert proposta["lex_revisione_incasso"] == [parcella_revision(_invoice(manager, invoice_id))]
+        crea_link = f"Prepara un link di pagamento per la {fattura}"
+        assert "da 1 a 90 giorni" in lex(crea_link + " per 0 giorni")["answer"]
+        pagamento = link(crea_link + " per 15 giorni", 1)
+        dati_link = parse_qs(pagamento.fragment.split("?", 1)[1])
+        assert (dati_link["centesimi"], dati_link["giorni"]) == (["90000"], ["15"])
+        assert dati_link["revisione"] == proposta["lex_revisione_incasso"]
+
+        assert "data effettiva valida" in lex(prepara.format("45,50", "31/02/2026"))["answer"]
+        assert "importo positivo" in lex(prepara.format("0", "21/10/2026"))["answer"]
+        assert "importo non è registrabile" in lex(prepara.format("900,01", "21/10/2026"))["answer"]
+
+        storno = f"Storna l’incasso id {primo['movement_id']} della {fattura}"
+        assert parametri(storno, 1)["lex_storno"] == [primo["movement_id"]]
+        assert parametri(f"Storna l’incasso di 100 euro del 20/10/2026 della {fattura}", 1)["lex_storno"] == [primo["movement_id"]]
+        assert "Non ho trovato un incasso" in lex(f"Storna l’incasso id inesistente della {fattura}")["answer"]
+        assert len(cash.load()) == 1
+        repo.reverse(
+            invoice_id=invoice_id, movement_id=primo["movement_id"], paid_on="2026-10-21",
+            reason="Storno di prova", command_key=str(uuid4()), expected_revision=proposta["lex_revisione_incasso"][0],
+        )
+        assert "già stornato" in lex(storno)["answer"]
+        assert any("Incasso stornato" in riga["title"] for riga in blocchi(incassi)[1:-1])
+        assert any(riga["title"].startswith("Storno ·") for riga in blocchi(incassi)[1:-1])
+
+        permessi.remove("fatturazione.scrivi")
+        for domanda in (prepara.format("15", "21/10/2026"), storno, nota, f"Annulla la {fattura}", modifica + " con nota “Prova”"):
+            assert "non consente" in lex(domanda)["answer"]

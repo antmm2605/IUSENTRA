@@ -7304,7 +7304,8 @@ def filtro_archivio_fascicoli(filtri, visibili):
     from pct.pec_case_identity import case_identity_evidence
 
     rg = filtri.get("rg", "").strip()
-    rg_completo = re.fullmatch(r"[0-9]+/[0-9]{4}", rg)
+    numero, _, anno = rg.partition("/")
+    rg_completo = rg.isascii() and numero.isdecimal() and len(anno) == 4 and anno.isdecimal()
     ufficio = filtri.get("court", "").strip().casefold()
     cliente = filtri.get("client", "").strip().casefold()
 

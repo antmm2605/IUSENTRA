@@ -691,6 +691,9 @@ def test_diffida_nominata_precompila_i_dati_dell_anagrafica_senza_manipolare_la_
 
 def test_lettura_scheda_usa_solo_clienti_visibili_e_i_campi_del_modulo(monkeypatch):
     from types import SimpleNamespace
+
+    from flask import Flask, g
+
     from lex.http_anagrafica_cliente import anagrafica_cliente_http_payload, riferimento_anagrafica_cliente
     from pct.clienti import Cliente, Indirizzo, Recapiti, TipoCliente
     from web.services import clienti_visibilita
@@ -706,13 +709,15 @@ def test_lettura_scheda_usa_solo_clienti_visibili_e_i_campi_del_modulo(monkeypat
         lambda _: lambda: SimpleNamespace(tutti=lambda: [visibile]),
     )
     domanda = "Mostrami tutti i dati anagrafici del cliente Mario Rossi"
-    payload = anagrafica_cliente_http_payload(domanda, riferimento_anagrafica_cliente(domanda))
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        payload = anagrafica_cliente_http_payload(domanda, riferimento_anagrafica_cliente(domanda))
+        negato = anagrafica_cliente_http_payload("Leggi l’anagrafica del cliente Invisibile", "invisibile")
     blocchi = payload["lex_unified_chat"]["renderer_blocks"]
     assert "Via Collaudo 42" in str(blocchi)
     assert "studio@example.test" in str(blocchi)
     assert "/clienti/ammesso/cartella" in str(blocchi)
     assert "Nota non esposta" not in str(payload)
-    negato = anagrafica_cliente_http_payload("Leggi l’anagrafica del cliente Invisibile", "invisibile")
     assert "scheda cliente visibile" in negato["answer"]
     assert "lex_unified_chat" not in negato
 

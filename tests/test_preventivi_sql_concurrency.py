@@ -214,6 +214,7 @@ def test_stato_http_rifiuta_revisione_obsoleta_senza_audit(bank, monkeypatch, ki
         get_preventivi=manager,
         get_utenti=lambda: None,
         current_user=SimpleNamespace(ha_permesso=lambda value: True),
+        record_visible=lambda record: record.id == item.id,
         payload={"stato": "BOZZA" if kind == "preventivo" else "ATTIVO", "revision": "obsoleta"},
         **kwargs,
     )
@@ -260,10 +261,10 @@ def test_collegamento_storico_non_diventa_associazione_durante_modifica_note(ban
         delete_all=False,
     )
     gp = manager()
-    from web.services.react_preventivi_bridge import _preventivo_record
+    from web.services.react_preventivi_bridge import preventivo_archive_item
 
     item = gp.get_preventivo(one)
-    record = _preventivo_record(
+    record = preventivo_archive_item(
         item, {"cliente-controllato": SimpleNamespace(nome="Cliente", cognome="Controllato")}, {}
     )
     assert "non presente" in record["associationNotice"]
@@ -307,6 +308,7 @@ def test_stato_con_revisione_corrente_salva_e_audita_una_volta(bank, monkeypatch
         get_preventivi=manager,
         get_utenti=lambda: None,
         current_user=SimpleNamespace(ha_permesso=lambda value: True),
+        record_visible=lambda record: record.id == item.id,
         payload={"stato": state, "revision": item.revisione},
         **{f"id_{kind}": item.id},
     )

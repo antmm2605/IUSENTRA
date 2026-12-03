@@ -1,6 +1,7 @@
 """Cross-check procedural identity without treating a recipient tax code as a party."""
 from __future__ import annotations
 import re
+from itertools import pairwise, takewhile
 import unicodedata
 from typing import Any
 
@@ -53,6 +54,17 @@ def _case_role(fascicolo: Any) -> tuple[str, str] | None:
     return None
 
 
+def _source_role(text: str) -> tuple[str, str] | None:
+    for before, after in pairwise(text.split('/')):
+        year = re.match(r'[0-9]{4}(?![0-9])', after.lstrip())
+        if not year:
+            continue
+        digits = ''.join(takewhile(lambda char: '0' <= char <= '9', reversed(before.rstrip())))
+        if digits:
+            return digits[::-1].lstrip('0') or '0', year.group()
+    return None
+
+
 def case_identity_evidence(profile: dict[str, Any], fascicolo: Any, client: dict[str, Any] | None = None) -> dict[str, Any]:
     source_office = chiave_ufficio_giudiziario(profile.get('ufficio'))
     ufficio_fascicolo = getattr(fascicolo, 'tribunale', '')
@@ -71,9 +83,8 @@ def case_identity_evidence(profile: dict[str, Any], fascicolo: Any, client: dict
     # Only an explicit XML client/party label supports an identity contradiction;
     # a guessed name in a subject line must not exclude the client's case.
     name_certified = str(profile.get('cliente_origine') or '').startswith('Comunicazione.xml:')
-    source_rg = re.search(r'(?<![0-9])([0-9]+)\s*/\s*([0-9]{4})(?![0-9])', str(profile.get('numero_ruolo_certificato') or profile.get('numero_rg') or ''))
+    source_rg_key = _source_role(str(profile.get('numero_ruolo_certificato') or profile.get('numero_rg') or ''))
     case_rg = _case_role(fascicolo)
-    source_rg_key = (str(int(source_rg.group(1))), source_rg.group(2)) if source_rg else None
     rg_match = bool(source_rg_key and case_rg and source_rg_key == case_rg)
     conflicts = []
     if source_name == case_name and profile.get('codice_fiscale_cliente_stato') in {'letto_non_valido', 'fonti_discordanti'}:

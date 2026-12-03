@@ -18,7 +18,7 @@ _RICHIESTA = re.compile(
     r"(?:\s+per\s+(scadenze|agenda|notifiche|comunicazioni|incassi))?"
     r"(?:\s+(oggi|domani|scadute|questa settimana|entro 30 giorni|da leggere|senza data|esito da registrare))?"
     r"(?:\s+del fascicolo ([^;]+?))?(?:\s+cerca(?:ndo)?\s+([^;]+?))?"
-    r"(?P<avanzati>(?:\s*;\s*[^;\n]+?)*?)"
+    r"(?P<avanzati>(?:\s*;[^;\n]+?(?:;[^;\n]+?)*?)?)"
     r"(?:\s+pagina ([1-9]\d{0,4}))?\s*[.?!]?\s*$",
     re.I,
 )

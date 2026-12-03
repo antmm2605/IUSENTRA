@@ -244,7 +244,7 @@ def test_correction_unlinks_only_selected_revision_and_preserves_subjects(subjec
     app = Flask(__name__)
     app.secret_key = 'solo-collaudo'
     events = []
-    app.add_url_rule("/fascicoli/<id_fasc>", "dettaglio_fascicolo", lambda id_fasc: id_fasc)
+    app.add_url_rule("/fascicoli/<id_fasc>", "dettaglio_fascicolo", lambda id_fasc: ("", 204))
 
     @app.before_request
     def utente_di_collaudo():

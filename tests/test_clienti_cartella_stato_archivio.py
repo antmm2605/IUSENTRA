@@ -208,8 +208,8 @@ def test_sentenza_riusa_ufficio_rg_e_cliente_nella_sintesi():
     from lex.http_sentenza_cliente import riferimento_sentenza_cliente
 
     domanda = "Mostrami la sentenza del cliente “Mario Rossi” con RG n. 00123 ed anno 2026 del Tribunale di Milano"
-    assert riferimento_sentenza_cliente(domanda) == ("Mario Rossi", 123, 2026, False, "Tribunale di Milano")
-    assert riferimento_sentenza_cliente("Fammi una sintesi", domanda) == ("Mario Rossi", 123, 2026, True, "Tribunale di Milano")
+    assert riferimento_sentenza_cliente(domanda) == ("Mario Rossi", 123, 2026, False, "Tribunale di Milano", "", "")
+    assert riferimento_sentenza_cliente("Fammi una sintesi", domanda) == ("Mario Rossi", 123, 2026, True, "Tribunale di Milano", "", "")
     assert riferimento_sentenza_cliente("Fammi una sintesi") is None
 
 
@@ -218,9 +218,9 @@ def test_sentenza_conserva_la_sede_scelta_nel_riepilogo_successivo():
 
     domanda = "Mostra la sentenza del cliente Mario Rossi RG 123/2026"
     scelta = "Tribunale di Milano"
-    assert riferimento_sentenza_cliente(scelta, domanda) == ("Mario Rossi", 123, 2026, False, scelta)
-    assert riferimento_sentenza_cliente("Fammi una sintesi", scelta, domanda) == ("Mario Rossi", 123, 2026, True, scelta)
-    assert riferimento_sentenza_cliente("Ufficio: MIL01", domanda) == ("Mario Rossi", 123, 2026, False, "MIL01")
+    assert riferimento_sentenza_cliente(scelta, domanda) == ("Mario Rossi", 123, 2026, False, scelta, "", "")
+    assert riferimento_sentenza_cliente("Fammi una sintesi", scelta, domanda) == ("Mario Rossi", 123, 2026, True, scelta, "", "")
+    assert riferimento_sentenza_cliente("Ufficio: MIL01", domanda) == ("Mario Rossi", 123, 2026, False, "MIL01", "", "")
     assert riferimento_sentenza_cliente("Fammi una sintesi", scelta, "Qual è la prossima scadenza?") is None
 
 
@@ -627,7 +627,7 @@ def test_inventario_documenti_lex_distingue_archivio_e_catalogo_portale(monkeypa
     gestore = SimpleNamespace(get=lambda id_fasc: fascicolo if id_fasc == "F1" else None)
     monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
     domanda = "Elencami i documenti del fascicolo"
-    assert _RICHIESTA.fullmatch(domanda + " pagina 2").groups() == (None, None, None, "2")
+    assert _RICHIESTA.fullmatch(domanda + " pagina 2").groups() == (None, None, None, None, "2")
     with Flask(__name__).test_request_context():
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
         assert "non consente" in inventario_documenti_http_payload(domanda, "F1")["answer"]

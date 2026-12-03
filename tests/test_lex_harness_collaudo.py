@@ -5,6 +5,9 @@ espressioni vietate. La soglia di chiusura è il 90% di risposte corrette e ness
 """
 from __future__ import annotations
 
+import re
+from urllib.parse import urlsplit
+
 import pytest
 
 from lex.harness.http import payload_harness
@@ -133,7 +136,8 @@ def test_data_breach_distingue_obblighi_di_titolare_e_responsabile():
     assert "salvo che sia improbabile un rischio" in titolare
     assert "spiega i motivi" in titolare
     assert "comunicazione pubblica" in titolare
-    assert "https://eur-lex.europa.eu/" in titolare
+    fonti = (urlsplit(url) for url in re.findall(r"https://[^\s)>]+", titolare))
+    assert any(fonte.scheme == "https" and fonte.hostname == "eur-lex.europa.eu" for fonte in fonti)
 
     responsabile = payload_harness(
         "Sono il responsabile del trattamento e ho appena scoperto un data breach. A chi devo comunicarlo?"

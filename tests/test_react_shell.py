@@ -1234,7 +1234,7 @@ def test_react_clienti_page_collegata_nav_api_e_lex():
     assert "/preventivi/nuovo?id_cliente=" in page_source
     assert "navigator.clipboard.writeText" in page_source
     assert "/api/v1/ui/clienti/${encodeURIComponent(idCliente)}/cartella" in cartella_data_source
-    assert "initialStudioPortalClientId" in portal_source
+    assert "data.clientOptions.find((item) => text(item.id) === requestedClientId)" in portal_source
     assert "id_cliente" in portal_source
     assert "IUSENTRA_LEX_CONTEXT" in floating_lex
     assert "iusentra:lex-context" in floating_lex
@@ -3965,7 +3965,7 @@ def test_pst_acquisizione_ricerca_non_parte_senza_certificato_preesistente():
     assert "ufficio_codice: resolvedOfficeCode()" in page_source
     assert "const officeCode = office.codice || office.codiceMinistero" in page_source
     assert "fromExistingCode?.codice || explicitOfficeCode" in page_source
-    assert "Il catalogo uffici non è ancora pronto" in page_source
+    assert "Il catalogo uffici non è disponibile" in page_source
     assert "if ((query.ufficio || query.ufficioCodice) && !data.offices.length) return" in page_source
     assert "selectedOfficeMatches(office)" in page_source
     assert "/api/v1/ui/local-signer/diagnostics" in page_source
@@ -4883,7 +4883,6 @@ def test_react_messaggi_bridge_usa_repository_reali(tmp_path: Path):
         codice_fiscale="MSCMRC75E26L063G",
     )
     cliente_repo.aggiorna_recapiti(cliente.id, email="marco@example.it", cellulare="+393331234567")
-    messaggi = GestioneMessaggi(ConfigMessaggistica(), db_path=app.config["MESSAGGI_DB"])
     msg = Messaggio(
         id="msg-react-1",
         id_cliente=cliente.id,
@@ -4895,14 +4894,16 @@ def test_react_messaggi_bridge_usa_repository_reali(tmp_path: Path):
         sid_esterno="https://wa.me/393331234567?text=Promemoria",
         creato_il=datetime.now().isoformat(timespec="seconds"),
     )
+    messaggi = GestioneMessaggi(ConfigMessaggistica(), db_path=app.config["MESSAGGI_DB"])
     messaggi._messaggi[msg.id] = msg
     messaggi._salva()
+    _crea_operatore(app)
+    _login(client)
 
-    list_response = client.get("/api/v1/ui/messaggi", headers={"X-API-Key": "react-test-key"})
+    list_response = client.get("/api/v1/ui/messaggi")
     new_response = client.get(
         "/api/v1/ui/messaggi/nuovo",
         query_string={"id_cliente": cliente.id, "canale": "WHATSAPP"},
-        headers={"X-API-Key": "react-test-key"},
     )
     list_payload = list_response.get_json()
     new_payload = new_response.get_json()

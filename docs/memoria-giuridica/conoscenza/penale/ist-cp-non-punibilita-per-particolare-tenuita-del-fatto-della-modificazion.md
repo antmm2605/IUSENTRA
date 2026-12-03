@@ -1,9 +1,9 @@
 # Non punibilità per particolare tenuità del fatto. Della modificazione e applicazione della pena
 
-- ID: `ist-cp-non-punibilita-per-particolare-tenuita-del-fatto-della-modificazion` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-non-punibilita-per-particolare-tenuita-del-fatto-della-modificazion` · materia: penale · revisione 12 · ultimo controllo 03/12/2026 18:53
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
-**Sintesi.** Norme di riferimento: art. 131-bis c.p., art. 132 c.p., art. 133 c.p., art. 133-bis c.p..
+**Sintesi.** richiesta di archiviazione o di proscioglimento per particolare tenuità del fatto.
 
 ## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
 - Si dice anche: particolare tenuità del fatto · non punibilità per tenuità · commisurazione della pena · gravità del reato
@@ -13,9 +13,6 @@
 ## Presupposti
 - Nei reati per i quali è prevista la pena detentiva non superiore nel minimo a due anni, ovvero la pena pecuniaria, sola o congiunta alla predetta pena, la punibilità è esclusa quando, per le modalità della condotta e per l'esiguità del danno o del pericolo, valutate ai sensi dell'articolo 133, primo comma, anche in considerazione della condotta susseguente al reato, l'offesa è di particolare tenuità e il comportamento risulta non abituale. — _art. 131-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'offesa non può essere ritenuta di particolare tenuità, ai sensi del primo comma, quando l'autore ha agito per motivi abietti o futili, o con crudeltà, anche in danno di animali, o ha adoperato sevizie o, ancora, ha profittato delle condizioni di minorata difesa della vittima, anche in riferimento all'età della stessa ovvero quando la condotta ha cagionato o da essa sono derivate, quali conseguenze non volute, la morte o le lesioni gravissime di una persona. — _art. 131-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- La disposizione del primo comma si applica anche quando la legge prevede la particolare tenuità del danno o del pericolo come circostanza attenuante. — _art. 131-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Nei limiti fissati dalla legge, il giudice applica la pena discrezionalmente; esso deve indicare i motivi che giustificano l'uso di tal potere discrezionale. — _art. 132 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Nella determinazione dell'ammontare della multa o dell'ammenda il giudice deve tenere conto, oltre che dei criteri indicati dall'articolo precedente, anche delle condizioni economiche e patrimoniali del reo. — _art. 133-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Ai fini della determinazione della pena detentiva prevista nel primo comma non si tiene conto delle circostanze, ad eccezione di quelle per le quali la legge stabilisce una pena di specie diversa da quella ordinaria del reato e di quelle ad effetto speciale. — _art. 131-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -29,7 +26,8 @@
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
-- Nell'esercizio del potere discrezionale indicato nell'articolo precedente, il giudice deve tener conto della gravità del reato, desunta: 1° dalla natura, dalla specie, dai mezzi, dall'oggetto, dal tempo, dal luogo e da ogni altra modalità dell'azione; 2° dalla gravità del danno o del pericolo cagionato alla persona offesa dal reato; 3° dalla intensità del dolo o dal grado della colpa. — _art. 133 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nei reati con pena detentiva non superiore nel minimo a due anni, o con pena pecuniaria, la punibilità è esclusa quando, per le modalità della condotta e l'esiguità del danno o del pericolo, valutate anche considerando la condotta successiva al reato, l'offesa è di particolare tenuità e il comportamento non è abituale. — _art. 131-bis c.p._ (ancora letterale trovata nel testo vigente)
+- Non si applica, fra l'altro, se l'autore ha agito per motivi abietti o futili o con crudeltà, se ha approfittato della minorata difesa della vittima, per i delitti che la norma elenca espressamente, e quando il comportamento è abituale (anche per più reati della stessa indole). — _art. 131-bis c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
 _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
@@ -38,7 +36,10 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
 
 ## Documenti e dati da verificare
-_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+- reato contestato e pena minima (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- valore del danno (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- condotta dopo il fatto (restituzione, risarcimento) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- precedenti della stessa indole (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
@@ -48,14 +49,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Secondo la giurisprudenza di legittimità, l’onere motivazionale relativo agliincrementi applicati per la continuazione va rapportato alla loro concretaconsistenza: aumenti contenuti non richiedono una puntuale illustrazione deisingoli criteri di quantificazione, essendo sufficiente che non emerga un usoarbitrario del potere discrezionale attribuito al giudice dall’art. 132 cod. pen. — _Corte di Cassazione — penale, sez. 5, n. 40182/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
-- nessuno
+- Regola di Lex «pen_tenuita»
 
 ## Limiti e lacune dichiarate
-- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Questioni interpretative.
 - 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 40669/2026, Corte di Cassazione — penale, sez. 7, n. 40651/2026, Corte di Cassazione — penale, sez. 7, n. 40718/2026, Corte costituzionale, n. 206/2026, Corte costituzionale, n. 186/2026, Corte costituzionale, n. 96/2026.
-- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
-- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 - art. 136 c.p.: Corte cost. n. 149/1971 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
 - art. 136 c.p.: Corte cost. n. 131/1979 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -87,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2936, norma:cc:2947, norma:cpc:23, norma:cpc:413
 - r10 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 03/12/2026 18:53 · contenuto delle regole cambiato con le stesse fonti

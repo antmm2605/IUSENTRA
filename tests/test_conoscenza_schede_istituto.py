@@ -671,7 +671,13 @@ def test_istituto_data_breach_con_norme_vigenti_e_procedura():
     assert s["materia"] == "privacy" and {f["chiave"] for f in s["fonti"]} >= {"gdpr:4", "gdpr:33", "gdpr:34"}
     termini = " ".join(v["testo"] for v in s["sezioni"]["termini"]["voci"])
     assert "72 ore" in termini and "motivi del ritardo" in termini
-    assert all(v["verifica"].startswith(("ancora", "frase esatta")) for sez in s["sezioni"].values() for v in sez["voci"])
+    for sezione, contenuto in s["sezioni"].items():
+        for voce in contenuto["voci"]:
+            if sezione == "documenti" and voce["verifica"].startswith("dato da raccogliere"):
+                assert not voce["fonti"]
+                continue
+            assert voce["verifica"].startswith(("ancora", "frase esatta"))
+            assert voce["fonti"]
     assert [x["id"] for x in s["strumenti"] if x["tipo"] == "procedura_guidata"] == ["violazione_dati_personali"]
     assert [x["id"] for x in consultazione.schede_per_procedura("violazione_dati_personali")] == ["ist-data-breach"]
 

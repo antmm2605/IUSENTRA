@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "pipeline": "schede-istituto/1",
- "aggiornato_il": "2026-11-28T19:00:25+01:00",
+ "aggiornato_il": "2026-12-03T18:53:12+01:00",
  "schede": {
   "ist-abbreviato": {
    "id": "ist-abbreviato",
@@ -258553,8 +258553,11 @@
    "istituto": "cp_estinzione_del_reato",
    "materia": "penale",
    "titolo": "Estinzione del reato",
-   "tipo": "pagina_di_norma",
-   "regole": [],
+   "tipo": "istituto",
+   "regole": [
+    "pen_oblazione",
+    "pen_condotte_riparatorie"
+   ],
    "pipeline": "schede-istituto/1",
    "sezioni": {
     "presupposti": {
@@ -258605,121 +258608,6 @@
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
        "provenienza": "frase di art. 151 c.p. (norma di riferimento dell'istituto)",
        "etichetta": "Testo della norma"
-      },
-      {
-       "testo": "Nei reati punibili a querela della persona offesa, la remissione estingue il reato.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cp:152",
-         "citazione": "art. 152 c.p.",
-         "rubrica": "Remissione della querela",
-         "comma": "",
-         "ancora": "punibili a querela della persona offesa, la remissione estingue il reato",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art152",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "e1776bcb6189d67a"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 152 c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Condizione di procedibilità nel testo della norma"
-      },
-      {
-       "testo": "Vi è remissione tacita, quando il querelante ha compiuto fatti incompatibili con la volontà di persistere nella querela. Vi è altresì remissione tacita: 1) quando il querelante, senza giustificato motivo, non compare all'udienza alla quale è stato citato in qualità di testimone; 2) quando il querelante ha partecipato a un programma di giustizia riparativa concluso con un esito riparativo; nondimeno, quando l'esito riparativo comporta l'assunzione da parte dell'imputato di impegni comportamentali, la querela si intende rimessa solo quando gli impegni sono stati rispettati.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cp:152",
-         "citazione": "art. 152 c.p.",
-         "rubrica": "Remissione della querela",
-         "comma": "",
-         "ancora": "Vi e' altresi' remissione tacita: 1) quando il querelante, senza giustificato motivo, non compare all'udienza alla quale e' stato citato in qualita' di testimone; 2) quando il querelante ha partecipato a un programma di giustizia riparativa concluso con un esito riparativo; nondimeno, quando l'esito riparativo comporta l'assunzione da parte dell'imputato di impegni comportamentali, la querela si i",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art152",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "e1776bcb6189d67a"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 152 c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Testo della norma, non sintesi dei presupposti"
-      },
-      {
-       "testo": "Per i minori degli anni quattordici e per gli interdetti a cagione di infermità di mente, il diritto di remissione è esercitato dal loro legale rappresentante.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cp:153",
-         "citazione": "art. 153 c.p.",
-         "rubrica": "Esercizio del diritto di remissione. Incapaci",
-         "comma": "",
-         "ancora": "Per i minori degli anni quattordici e per gli interdetti a cagione di infermita' di mente, il diritto di remissione e' esercitato dal loro legale rappresentante",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art153",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "d8c7ad7c599e4a4e"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 153 c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Testo della norma, non sintesi dei presupposti"
-      },
-      {
-       "testo": "art. 152 c.p.: Nei reati punibili a querela della persona offesa, la remissione estingue il reato.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cp:152",
-         "citazione": "art. 152 c.p.",
-         "rubrica": "Remissione della querela",
-         "comma": "",
-         "ancora": "Nei ((reati)) punibili a querela della persona offesa, la remissione estingue il reato",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art152",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "e1776bcb6189d67a"
-        }
-       ],
-       "verifica": "ancora letterale trovata nel testo vigente",
-       "provenienza": "testo vigente dell'articolo e norme sulla competenza che lo nominano",
-       "etichetta": "Procedibilità nel testo della norma"
-      },
-      {
-       "testo": "art. 158 c.p.: Nondimeno, nei reati punibili a querela, istanza o richiesta, il termine della prescrizione decorre dal giorno del commesso reato.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cp:158",
-         "citazione": "art. 158 c.p.",
-         "rubrica": "Decorrenza del termine della prescrizione",
-         "comma": "",
-         "ancora": "Nondimeno, nei reati punibili a querela, istanza o richiesta, il termine della prescrizione decorre dal giorno del commesso reato",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art158",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "c693ab047bcce766"
-        }
-       ],
-       "verifica": "ancora letterale trovata nel testo vigente",
-       "provenienza": "testo vigente dell'articolo e norme sulla competenza che lo nominano",
-       "etichetta": "Procedibilità nel testo della norma"
       }
      ]
     },
@@ -258770,75 +258658,6 @@
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
        "provenienza": "frase di art. 151 c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Limite o eccezione nel testo della norma"
-      },
-      {
-       "testo": "La disposizione di cui al terzo comma, numero 1), non si applica quando il querelante è persona incapace per ragioni, anche sopravvenute, di età o di infermità, ovvero persona in condizione di particolare vulnerabilità ai sensi dell'articolo 90-quater del codice di procedura penale.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cp:152",
-         "citazione": "art. 152 c.p.",
-         "rubrica": "Remissione della querela",
-         "comma": "",
-         "ancora": "La disposizione di cui al terzo comma, numero 1), non si applica quando il querelante e' persona incapace per ragioni, anche sopravvenute, di eta' o di infermita', ovvero persona in condizione di particolare vulnerabilita' ai sensi dell'articolo 90-quater del codice di procedura penale",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art152",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "e1776bcb6189d67a"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 152 c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Limite o eccezione nel testo della norma"
-      },
-      {
-       "testo": "La stessa disposizione non si applica altresì quando la persona che ha proposto querela ha agito nella qualità di esercente la responsabilità genitoriale su un minore, ovvero di rappresentante legale di una persona minore o incapace, ovvero di persona munita di poteri per proporre querela nell'interesse della persona offesa priva in tutto o in parte di autonomia, ovvero di curatore speciale nominato ai sensi dell'articolo 121. La remissione può intervenire solo prima della condanna, salvi i casi per i quali la legge disponga altrimenti.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cp:152",
-         "citazione": "art. 152 c.p.",
-         "rubrica": "Remissione della querela",
-         "comma": "",
-         "ancora": "La stessa disposizione non si applica altresi' quando la persona che ha proposto querela ha agito nella qualita' di esercente la responsabilita' genitoriale su un minore, ovvero di rappresentante legale di una persona minore o incapace, ovvero di persona munita di poteri per proporre querela nell'interesse della persona offesa priva in tutto o in parte di autonomia, ovvero di curatore speciale nom",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art152",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "e1776bcb6189d67a"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 152 c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Limite o eccezione nel testo della norma"
-      },
-      {
-       "testo": "Il rappresentante può rimettere la querela proposta da lui o dal rappresentato, ma la remissione non ha effetto, se questi manifesta volontà contraria.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cp:153",
-         "citazione": "art. 153 c.p.",
-         "rubrica": "Esercizio del diritto di remissione. Incapaci",
-         "comma": "",
-         "ancora": "Il rappresentante puo' rimettere la querela proposta da lui o dal rappresentato, ma la remissione non ha effetto, se questi manifesta volonta' contraria",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art153",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "d8c7ad7c599e4a4e"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 153 c.p. (norma di riferimento dell'istituto)",
        "etichetta": "Limite o eccezione nel testo della norma"
       },
       {
@@ -259213,75 +259032,6 @@
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
        "provenienza": "frase di art. 157 c.p. (norma di riferimento dell'istituto)",
        "etichetta": "Termine nel testo della norma"
-      },
-      {
-       "testo": "La prescrizione non estingue i reati per i quali la legge prevede la pena dell'ergastolo, anche come effetto dell'applicazione di circostanze aggravanti.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cp:157",
-         "citazione": "art. 157 c.p.",
-         "rubrica": "Prescrizione. Tempo necessario a prescrivere",
-         "comma": "",
-         "ancora": "La prescrizione non estingue i reati per i quali la legge prevede la pena dell'ergastolo, anche come effetto dell'applicazione di circostanze aggravanti",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "7566893a65bf3146"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 157 c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Termine nel testo della norma"
-      },
-      {
-       "testo": "Il termine della prescrizione decorre, per il reato consumato, dal giorno della consumazione; per il reato tentato, dal giorno in cui è cessata l'attività del colpevole; per il reato permanente o continuato, dal giorno in cui è cessata la permanenza o la continuazione . Quando la legge fa dipendere la punibilità del reato dal verificarsi di una condizione, il termine della prescrizione decorre dal giorno in cui la condizione si è verificata.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cp:158",
-         "citazione": "art. 158 c.p.",
-         "rubrica": "Decorrenza del termine della prescrizione",
-         "comma": "",
-         "ancora": "Il termine della prescrizione decorre, per il reato consumato, dal giorno della consumazione; per il reato tentato, dal giorno in cui e' cessata l'attivita' del colpevole; per il reato permanente o continuato, dal giorno in cui e' cessata la permanenza o la continuazione",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art158",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "c693ab047bcce766"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 158 c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Termine nel testo della norma"
-      },
-      {
-       "testo": "Nondimeno, nei reati punibili a querela, istanza o richiesta, il termine della prescrizione decorre dal giorno del commesso reato.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cp:158",
-         "citazione": "art. 158 c.p.",
-         "rubrica": "Decorrenza del termine della prescrizione",
-         "comma": "",
-         "ancora": "Nondimeno, nei reati punibili a querela, istanza o richiesta, il termine della prescrizione decorre dal giorno del commesso reato",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art158",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "c693ab047bcce766"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 158 c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Termine nel testo della norma"
       }
      ]
     },
@@ -259289,53 +259039,73 @@
      "stato": "compilata",
      "voci": [
       {
-       "testo": "Nell'atto di remissione può essere fatta rinuncia al diritto alle restituzioni e al risarcimento del danno.",
+       "testo": "Nelle contravvenzioni punite con la sola ammenda il contravventore è ammesso a pagare, prima dell'apertura del dibattimento o prima del decreto di condanna, la terza parte del massimo della pena oltre le spese del procedimento; il pagamento estingue il reato.",
        "fonti": [
         {
          "tipo": "norma",
-         "chiave": "cp:152",
-         "citazione": "art. 152 c.p.",
-         "rubrica": "Remissione della querela",
+         "chiave": "cp:162",
+         "citazione": "art. 162 c.p.",
+         "rubrica": "Oblazione nelle contravvenzioni",
          "comma": "",
-         "ancora": "Nell'atto di remissione puo' essere fatta rinuncia al diritto alle restituzioni e al risarcimento del danno",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art152",
+         "ancora": "prima dell'apertura del dibattimento, ovvero prima del decreto di condanna",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art162",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "e1776bcb6189d67a"
+         "versione": "60f413dd53f1c9e5"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 152 c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola pen_oblazione"
       },
       {
-       "testo": "I minori, che hanno compiuto gli anni quattordici, e gli inabilitati possono esercitare il diritto di remissione, anche quando la querela è stata proposta dal rappresentante, ma, in ogni caso , la remissione non ha effetto senza l'approvazione di questo.",
+       "testo": "Se la pena è alternativa (arresto o ammenda) può essere ammesso a pagare la metà del massimo dell'ammenda, da depositare con la domanda. L'oblazione non è ammessa nei casi di recidiva reiterata, abitualità o professionalità, né se restano conseguenze dannose o pericolose eliminabili dal contravventore; il giudice può respingerla per la gravità del fatto.",
        "fonti": [
         {
          "tipo": "norma",
-         "chiave": "cp:153",
-         "citazione": "art. 153 c.p.",
-         "rubrica": "Esercizio del diritto di remissione. Incapaci",
+         "chiave": "cp:162bis",
+         "citazione": "art. 162-bis c.p.",
+         "rubrica": "Oblazione nelle contravvenzioni punite con pene alternative",
          "comma": "",
-         "ancora": "I minori, che hanno compiuto gli anni quattordici, e gli inabilitati possono esercitare il diritto di remissione, anche quando la querela e' stata proposta dal rappresentante, ma, in ogni caso , la remissione non ha effetto senza l'approvazione di questo",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art153",
+         "ancora": "alla meta' del massimo dell'ammenda",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art162bis",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "d8c7ad7c599e4a4e"
+         "versione": "c335d99c0462d4ad"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 153 c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola pen_oblazione"
       },
       {
-       "testo": "Nei casi di procedibilità a querela soggetta a remissione, il giudice dichiara estinto il reato, sentite le parti e la persona offesa, quando l'imputato ha riparato interamente, entro il termine massimo della dichiarazione di apertura del dibattimento di primo grado, il danno cagionato dal reato, mediante le restituzioni o il risarcimento, e ha eliminato, ove possibile, le conseguenze dannose o pericolose del reato.",
+       "testo": "La domanda respinta può essere riproposta sino all'inizio della discussione finale del dibattimento di primo grado.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "cp:162bis",
+         "citazione": "art. 162-bis c.p.",
+         "rubrica": "Oblazione nelle contravvenzioni punite con pene alternative",
+         "comma": "",
+         "ancora": "sino all'inizio della discussione finale del dibattimento di primo grado",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art162bis",
+         "aggiornamento": "",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "c335d99c0462d4ad"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola pen_oblazione"
+      },
+      {
+       "testo": "Nei reati procedibili a querela soggetta a remissione il giudice dichiara estinto il reato, sentite le parti e la persona offesa, se l'imputato ha riparato interamente il danno, con le restituzioni o il risarcimento, entro l'apertura del dibattimento di primo grado e ha eliminato, ove possibile, le conseguenze dannose o pericolose.",
        "fonti": [
         {
          "tipo": "norma",
@@ -259343,7 +259113,7 @@
          "citazione": "art. 162-ter c.p.",
          "rubrica": "Estinzione del reato per condotte riparatorie",
          "comma": "",
-         "ancora": "Nei casi di procedibilita' a querela soggetta a remissione, il giudice dichiara estinto il reato, sentite le parti e la persona offesa, quando l'imputato ha riparato interamente, entro il termine massimo della dichiarazione di apertura del dibattimento di primo grado, il danno cagionato dal reato, mediante le restituzioni o il risarcimento, e ha eliminato, ove possibile, le conseguenze dannose o p",
+         "ancora": "Nei casi di procedibilita' a querela soggetta a remissione",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art162ter",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
@@ -259353,12 +259123,11 @@
          "versione": "21649db9fb574c0c"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 162-ter c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola pen_condotte_riparatorie"
       },
       {
-       "testo": "Il risarcimento del danno può essere riconosciuto anche in seguito ad offerta reale ai sensi degli articoli 1208 e seguenti del codice civile , formulata dall'imputato e non accettata dalla persona offesa, ove il giudice riconosca la congruità della somma offerta a tale titolo.",
+       "testo": "Il risarcimento può essere riconosciuto anche con un'offerta reale non accettata dalla persona offesa, se il giudice ne riconosce la congruità; chi dimostra di non aver potuto pagare in tempo per fatto non suo può chiedere un termine ulteriore non superiore a sei mesi, anche per pagare a rate.",
        "fonti": [
         {
          "tipo": "norma",
@@ -259366,7 +259135,7 @@
          "citazione": "art. 162-ter c.p.",
          "rubrica": "Estinzione del reato per condotte riparatorie",
          "comma": "",
-         "ancora": "Il risarcimento del danno puo' essere riconosciuto anche in seguito ad offerta reale ai sensi degli articoli 1208 e seguenti del codice civile , formulata dall'imputato e non accettata dalla persona offesa, ove il giudice riconosca la congruita' della somma offerta a tale titolo",
+         "ancora": "offerta reale",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art162ter",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
@@ -259376,32 +259145,30 @@
          "versione": "21649db9fb574c0c"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 162-ter c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola pen_condotte_riparatorie"
       },
       {
-       "testo": "Qualora la pena inflitta non sia superiore ad un anno e sia stato riparato interamente il danno, prima che sia stata pronunciata la sentenza di primo grado, mediante il risarcimento di esso e, quando sia possibile, mediante le restituzioni, nonché qualora il colpevole, entro lo stesso termine e fuori del caso previsto nel quarto comma dell'articolo 56, si sia adoperato spontaneamente ed efficacemente per elidere o attenuare le conseguenze dannose o pericolose del reato da lui eliminabili nonché qualora il colpevole, entro lo stesso termine, abbia partecipato a un programma di giustizia riparativa concluso con un esito riparativo, , il giudice può ordinare che l'esecuzione della pena, determinata nel caso di pena pecuniaria ragguagliandola a norma dell'articolo 135, rimanga sospesa per il termine di un anno.",
+       "testo": "Non si applica agli atti persecutori.",
        "fonti": [
         {
          "tipo": "norma",
-         "chiave": "cp:163",
-         "citazione": "art. 163 c.p.",
-         "rubrica": "Sospensione condizionale della pena",
+         "chiave": "cp:162ter",
+         "citazione": "art. 162-ter c.p.",
+         "rubrica": "Estinzione del reato per condotte riparatorie",
          "comma": "",
-         "ancora": "Qualora la pena inflitta non sia superiore ad un anno e sia stato riparato interamente il danno, prima che sia stata pronunciata la sentenza di primo grado, mediante il risarcimento di esso e, quando sia possibile, mediante le restituzioni, nonche' qualora il colpevole, entro lo stesso termine e fuori del caso previsto nel quarto comma dell'articolo 56, si sia adoperato spontaneamente ed efficacem",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art163",
+         "ancora": "non si applicano nei casi di cui all'articolo 612-bis",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art162ter",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2b84ebdf73464402"
+         "versione": "21649db9fb574c0c"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 163 c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola pen_condotte_riparatorie"
       }
      ]
     },
@@ -259439,9 +259206,51 @@
      ]
     },
     "documenti": {
-     "stato": "mancante",
-     "voci": [],
-     "motivo": "nessun dato da raccogliere indicato dalle regole"
+     "stato": "compilata",
+     "voci": [
+      {
+       "testo": "contravvenzione contestata e pena prevista (sola ammenda o pena alternativa)",
+       "fonti": [],
+       "provenienza": "regola pen_oblazione",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "precedenti",
+       "fonti": [],
+       "provenienza": "regola pen_oblazione",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "fase del procedimento",
+       "fonti": [],
+       "provenienza": "regola pen_oblazione",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "conseguenze del reato ancora da eliminare",
+       "fonti": [],
+       "provenienza": "regola pen_oblazione",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "reato e procedibilità a querela",
+       "fonti": [],
+       "provenienza": "regola pen_condotte_riparatorie",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "danno e somma offerta",
+       "fonti": [],
+       "provenienza": "regola pen_condotte_riparatorie",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "posizione della persona offesa",
+       "fonti": [],
+       "provenienza": "regola pen_condotte_riparatorie",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      }
+     ]
     },
     "questioni": {
      "stato": "mancante",
@@ -259834,16 +259643,26 @@
      "stato_biblioteca": "vigente"
     }
    ],
-   "strumenti": [],
+   "strumenti": [
+    {
+     "tipo": "regola_lex",
+     "id": "pen_oblazione",
+     "titolo": "Regola di Lex «pen_oblazione»",
+     "collegamento": ""
+    },
+    {
+     "tipo": "regola_lex",
+     "id": "pen_condotte_riparatorie",
+     "titolo": "Regola di Lex «pen_condotte_riparatorie»",
+     "collegamento": ""
+    }
+   ],
    "lacune": [
-    "Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.",
-    "Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).",
+    "Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).",
     "33 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 34265/2026, Corte di Cassazione — penale, sez. 7, n. 32418/2026, Corte di Cassazione — penale, sez. 3, n. 30303/2026, Corte costituzionale, n. 4/2016, Corte costituzionale, n. 45/2015, Corte costituzionale, n. 23/2013.",
-    "Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.",
-    "Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).",
     "art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale."
    ],
-   "sintesi": "Norme di riferimento: art. 150 c.p., art. 151 c.p., art. 152 c.p., art. 153 c.p..",
+   "sintesi": "domanda di oblazione prima dell'apertura del dibattimento o del decreto di condanna, con il pagamento della somma.",
    "norme_abrogate": [],
    "ricerca_speciale": {
     "giudice_rito": {
@@ -259874,10 +259693,9 @@
     "sha256_albero": "31f3cbb3ecc9fc57"
    },
    "fonti_dirette": 27,
-   "sezioni_compilate": 5,
+   "sezioni_compilate": 6,
    "sezioni_mancanti": [
     "Giudice e rito",
-    "Documenti e dati da verificare",
     "Questioni interpretative",
     "Giurisprudenza che cita le norme (orientamenti da valutare)"
    ],
@@ -259912,10 +259730,10 @@
     "norma:cp:169": "5621164332c2ee62",
     "norma:cp:170": "66e1175de532eb81"
    },
-   "impronta": "a7baf0ee309b450b2217fd66f50de146033b2fb2cc9685ca78124af362f586c5",
-   "revisione": 15,
-   "generata_il": "2026-11-28T18:06:14+01:00",
-   "ultimo_controllo": "2026-11-28T19:00:25+01:00",
+   "impronta": "2e78ac92df2eff49dd9b409111e1d4b040953808a059abcc5b9f767b7fb84945",
+   "revisione": 16,
+   "generata_il": "2026-12-03T18:53:12+01:00",
+   "ultimo_controllo": "2026-12-03T18:53:12+01:00",
    "storia": [
     {
      "revisione": 1,
@@ -260006,6 +259824,12 @@
      "data": "2026-11-28T18:06:14+01:00",
      "impronta": "a7baf0ee309b450b",
      "motivo": "fonti cambiate: norma:cp:124"
+    },
+    {
+     "revisione": 16,
+     "data": "2026-12-03T18:53:12+01:00",
+     "impronta": "2e78ac92df2eff49",
+     "motivo": "contenuto delle regole cambiato con le stesse fonti"
     }
    ],
    "stato_ciclo": "attiva"
@@ -274948,8 +274772,10 @@
    "istituto": "cp_non_punibilita_per_particolare_tenuita_del_fatto_della_modificazion",
    "materia": "penale",
    "titolo": "Non punibilità per particolare tenuità del fatto. Della modificazione e applicazione della pena",
-   "tipo": "pagina_di_norma",
-   "regole": [],
+   "tipo": "istituto",
+   "regole": [
+    "pen_tenuita"
+   ],
    "pipeline": "schede-istituto/1",
    "sezioni": {
     "presupposti": {
@@ -274999,75 +274825,6 @@
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
        "provenienza": "frase di art. 131-bis c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Testo della norma, non sintesi dei presupposti"
-      },
-      {
-       "testo": "La disposizione del primo comma si applica anche quando la legge prevede la particolare tenuità del danno o del pericolo come circostanza attenuante.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cp:131bis",
-         "citazione": "art. 131-bis c.p.",
-         "rubrica": "Esclusione della punibilità per particolare tenuità del fatto",
-         "comma": "",
-         "ancora": "La disposizione del primo comma si applica anche quando la legge prevede la particolare tenuita' del danno o del pericolo come circostanza attenuante",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art131bis",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "19673a5484cc6a2a"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 131-bis c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Testo della norma, non sintesi dei presupposti"
-      },
-      {
-       "testo": "Nei limiti fissati dalla legge, il giudice applica la pena discrezionalmente; esso deve indicare i motivi che giustificano l'uso di tal potere discrezionale.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cp:132",
-         "citazione": "art. 132 c.p.",
-         "rubrica": "Potere discrezionale del giudice nell'applicazione della pena: limiti",
-         "comma": "",
-         "ancora": "Nei limiti fissati dalla legge, il giudice applica la pena discrezionalmente; esso deve indicare i motivi che giustificano l'uso di tal potere discrezionale",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art132",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "d2a75ac60bfda69f"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 132 c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Testo della norma, non sintesi dei presupposti"
-      },
-      {
-       "testo": "Nella determinazione dell'ammontare della multa o dell'ammenda il giudice deve tenere conto, oltre che dei criteri indicati dall'articolo precedente, anche delle condizioni economiche e patrimoniali del reo.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cp:133bis",
-         "citazione": "art. 133-bis c.p.",
-         "rubrica": "Condizioni economiche e patrimoniali del reo; valutazione agli effetti della pena pecuniaria",
-         "comma": "",
-         "ancora": "Nella determinazione dell'ammontare della multa o dell'ammenda il giudice deve tenere conto, oltre che dei criteri indicati dall'articolo precedente, anche delle condizioni economiche",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art133bis",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "2f034833388fa586"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 133-bis c.p. (norma di riferimento dell'istituto)",
        "etichetta": "Testo della norma, non sintesi dei presupposti"
       }
      ]
@@ -275224,27 +274981,48 @@
      "stato": "compilata",
      "voci": [
       {
-       "testo": "Nell'esercizio del potere discrezionale indicato nell'articolo precedente, il giudice deve tener conto della gravità del reato, desunta: 1° dalla natura, dalla specie, dai mezzi, dall'oggetto, dal tempo, dal luogo e da ogni altra modalità dell'azione; 2° dalla gravità del danno o del pericolo cagionato alla persona offesa dal reato; 3° dalla intensità del dolo o dal grado della colpa.",
+       "testo": "Nei reati con pena detentiva non superiore nel minimo a due anni, o con pena pecuniaria, la punibilità è esclusa quando, per le modalità della condotta e l'esiguità del danno o del pericolo, valutate anche considerando la condotta successiva al reato, l'offesa è di particolare tenuità e il comportamento non è abituale.",
        "fonti": [
         {
          "tipo": "norma",
-         "chiave": "cp:133",
-         "citazione": "art. 133 c.p.",
-         "rubrica": "Gravità del reato: valutazione agli effetti della pena",
+         "chiave": "cp:131bis",
+         "citazione": "art. 131-bis c.p.",
+         "rubrica": "Esclusione della punibilità per particolare tenuità del fatto",
          "comma": "",
-         "ancora": "Nell'esercizio del potere discrezionale indicato nell'articolo precedente, il giudice deve tener conto della gravita' del reato, desunta: 1° dalla natura, dalla specie, dai mezzi, dall'oggetto, dal tempo, dal luogo e da ogni altra modalita' dell'azione; 2° dalla gravita' del danno o del pericolo cagionato alla persona offesa dal reato; 3° dalla intensita' del dolo o dal grado della colpa",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art133",
+         "ancora": "non superiore nel minimo a due anni",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art131bis",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "9bf57feb9178b900"
+         "versione": "19673a5484cc6a2a"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 133 c.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola pen_tenuita"
+      },
+      {
+       "testo": "Non si applica, fra l'altro, se l'autore ha agito per motivi abietti o futili o con crudeltà, se ha approfittato della minorata difesa della vittima, per i delitti che la norma elenca espressamente, e quando il comportamento è abituale (anche per più reati della stessa indole).",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "cp:131bis",
+         "citazione": "art. 131-bis c.p.",
+         "rubrica": "Esclusione della punibilità per particolare tenuità del fatto",
+         "comma": "",
+         "ancora": "motivi abietti o futili",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art131bis",
+         "aggiornamento": "",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "19673a5484cc6a2a"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola pen_tenuita"
       }
      ]
     },
@@ -275259,9 +275037,33 @@
      "motivo": "nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto"
     },
     "documenti": {
-     "stato": "mancante",
-     "voci": [],
-     "motivo": "nessun dato da raccogliere indicato dalle regole"
+     "stato": "compilata",
+     "voci": [
+      {
+       "testo": "reato contestato e pena minima",
+       "fonti": [],
+       "provenienza": "regola pen_tenuita",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "valore del danno",
+       "fonti": [],
+       "provenienza": "regola pen_tenuita",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "condotta dopo il fatto (restituzione, risarcimento)",
+       "fonti": [],
+       "provenienza": "regola pen_tenuita",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "precedenti della stessa indole",
+       "fonti": [],
+       "provenienza": "regola pen_tenuita",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      }
+     ]
     },
     "questioni": {
      "stato": "mancante",
@@ -275486,18 +275288,22 @@
      "norma": "cp:132"
     }
    ],
-   "strumenti": [],
+   "strumenti": [
+    {
+     "tipo": "regola_lex",
+     "id": "pen_tenuita",
+     "titolo": "Regola di Lex «pen_tenuita»",
+     "collegamento": ""
+    }
+   ],
    "lacune": [
-    "Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.",
-    "Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.",
+    "Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Questioni interpretative.",
     "26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 40669/2026, Corte di Cassazione — penale, sez. 7, n. 40651/2026, Corte di Cassazione — penale, sez. 7, n. 40718/2026, Corte costituzionale, n. 206/2026, Corte costituzionale, n. 186/2026, Corte costituzionale, n. 96/2026.",
-    "Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.",
-    "Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).",
     "art. 136 c.p.: Corte cost. n. 149/1971 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.",
     "art. 136 c.p.: Corte cost. n. 131/1979 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.",
     "Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti."
    ],
-   "sintesi": "Norme di riferimento: art. 131-bis c.p., art. 132 c.p., art. 133 c.p., art. 133-bis c.p..",
+   "sintesi": "richiesta di archiviazione o di proscioglimento per particolare tenuità del fatto.",
    "norme_abrogate": [],
    "ricerca_speciale": {
     "giudice_rito": {
@@ -275533,12 +275339,11 @@
     "sha256_albero": "31f3cbb3ecc9fc57"
    },
    "fonti_dirette": 13,
-   "sezioni_compilate": 4,
+   "sezioni_compilate": 5,
    "sezioni_mancanti": [
     "Termini",
     "Giudice e rito",
     "Prove e oneri",
-    "Documenti e dati da verificare",
     "Questioni interpretative"
    ],
    "stato_verifica": "lacune",
@@ -275558,10 +275363,10 @@
     "pronuncia:Corte di Cassazione — penale|40016/2026": "52f2a28f72fdd043",
     "pronuncia:Corte di Cassazione — penale|40182/2026": "90ff6aa16473b76c"
    },
-   "impronta": "68a40a1b60298284a72d7300f1f78599d41b1fbb99692a7bdfc937cf3e24372f",
-   "revisione": 11,
-   "generata_il": "2026-11-28T13:09:09+01:00",
-   "ultimo_controllo": "2026-11-28T19:00:25+01:00",
+   "impronta": "f075743686d55820f07a14a3c5e4d6fdce16c9531c36c7365988e48563fc3c1d",
+   "revisione": 12,
+   "generata_il": "2026-12-03T18:53:12+01:00",
+   "ultimo_controllo": "2026-12-03T18:53:12+01:00",
    "storia": [
     {
      "revisione": 1,
@@ -275627,6 +275432,12 @@
      "revisione": 11,
      "data": "2026-11-28T13:09:09+01:00",
      "impronta": "68a40a1b60298284",
+     "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 12,
+     "data": "2026-12-03T18:53:12+01:00",
+     "impronta": "f075743686d55820",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
     }
    ],
@@ -392670,34 +392481,36 @@
    "istituto": "cpp_procedimento_per_decreto",
    "materia": "procedura penale",
    "titolo": "Procedimento per decreto",
-   "tipo": "pagina_di_norma",
-   "regole": [],
+   "tipo": "istituto",
+   "regole": [
+    "pen_opposizione_decreto_penale"
+   ],
    "pipeline": "schede-istituto/1",
    "sezioni": {
     "presupposti": {
      "stato": "compilata",
      "voci": [
       {
-       "testo": "Con l'atto di opposizione l'imputato può chiedere al giudice che ha emesso il decreto di condanna il giudizio immediato ovvero il giudizio abbreviato o l'applicazione della pena a norma dell'articolo 444.",
+       "testo": "Con l'istanza, l'imputato può chiedere un termine di sessanta giorni per depositare la dichiarazione di disponibilità dell'ente o dell'associazione di cui all'articolo 56-bis, primo comma, e il programma dell'ufficio di esecuzione penale esterna.",
        "fonti": [
         {
          "tipo": "norma",
-         "chiave": "cpp:461",
-         "citazione": "art. 461 c.p.p.",
-         "rubrica": "Opposizione",
+         "chiave": "cpp:459",
+         "citazione": "art. 459 c.p.p.",
+         "rubrica": "Casi di procedimento per decreto",
          "comma": "",
-         "ancora": "Con l'atto di opposizione l'imputato puo' chiedere al giudice che ha emesso il decreto di condanna il giudizio immediato ovvero il giudizio abbreviato o l'applicazione della pena a norma dell'articolo 444",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art461",
+         "ancora": "Con l'istanza, l'imputato puo' chiedere un termine di sessanta giorni per depositare la dichiarazione di disponibilita' dell'ente o dell'associazione di cui all'articolo 56-bis, primo comma, e il programma dell'ufficio di esecuzione penale esterna",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art459",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "a923811454f3840c"
+         "versione": "027cc7a73648d2c1"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
-       "provenienza": "nozione nel testo di art. 461 c.p.p.",
+       "provenienza": "nozione nel testo di art. 459 c.p.p.",
        "etichetta": "Nozione o fattispecie nel testo della norma"
       },
       {
@@ -392745,75 +392558,6 @@
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
        "provenienza": "frase di art. 459 c.p.p. (norma di riferimento dell'istituto)",
        "etichetta": "Testo della norma, non sintesi dei presupposti"
-      },
-      {
-       "testo": "Il decreto, anche se divenuto esecutivo non ha efficacia di giudicato nel giudizio civile o amministrativo.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cpp:460",
-         "citazione": "art. 460 c.p.p.",
-         "rubrica": "Requisiti del decreto di condanna",
-         "comma": "",
-         "ancora": "se divenuto esecutivo non ha efficacia di giudicato nel giudizio civile o amministrativo",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art460",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "bed5b6eda116f5ad"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 460 c.p.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Testo della norma, non sintesi dei presupposti"
-      },
-      {
-       "testo": "Se l'opponente ha chiesto il giudizio immediato, il giudice emette decreto a norma dell'articolo 456, comma, 3 e.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cpp:464",
-         "citazione": "art. 464 c.p.p.",
-         "rubrica": "Giudizio conseguente all'opposizione",
-         "comma": "",
-         "ancora": "Se l'opponente ha chiesto il giudizio immediato, il giudice emette decreto a norma dell'articolo 456, comma, 3 e",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "af6de9386d011e55"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 464 c.p.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Testo della norma, non sintesi dei presupposti"
-      },
-      {
-       "testo": "Se l'opponente ha chiesto l'applicazione della pena a norma dell'articolo 444, il giudice fissa con decreto un termine entro il quale il pubblico ministero deve esprimere il consenso, disponendo che la richiesta e il decreto siano notificati al pubblico ministero a cura dell'opponente.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cpp:464",
-         "citazione": "art. 464 c.p.p.",
-         "rubrica": "Giudizio conseguente all'opposizione",
-         "comma": "",
-         "ancora": "Se l'opponente ha chiesto l'applicazione della pena a norma dell'articolo 444, il giudice fissa con decreto un termine entro il quale il pubblico ministero deve esprimere il consenso, disponendo che la richiesta e il decreto siano notificati al pubblico ministero a cura dell'opponente",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "af6de9386d011e55"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 464 c.p.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Testo della norma, non sintesi dei presupposti"
       }
      ]
     },
@@ -392838,6 +392582,29 @@
          "stato": "vigente",
          "nota_abrogazione": "",
          "versione": "027cc7a73648d2c1"
+        }
+       ],
+       "verifica": "dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione)",
+       "provenienza": "dichiarazione di illegittimità costituzionale annotata sul testo vigente"
+      },
+      {
+       "testo": "art. 460 c.p.p., comma 4: Corte cost. n. 504/2000 ha dichiarato «l'illegittimità costituzionale dell'art. 460, comma 4, del codice di procedura penale, nella parte in cui non prevede la revoca del decreto penale di condanna e la restituzione degli atti al pubblico ministero anche nel caso in cui non sia possibile la notificazione nel domicilio dichiarato a norma dell'art. 161 del codice di procedura penale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore.",
+       "etichetta": "Pronuncia della Corte costituzionale sul testo",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "cpp:460",
+         "citazione": "art. 460 c.p.p.",
+         "rubrica": "Requisiti del decreto di condanna",
+         "comma": "",
+         "ancora": "",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art460",
+         "aggiornamento": "",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "bed5b6eda116f5ad"
         }
        ],
        "verifica": "dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione)",
@@ -392985,75 +392752,6 @@
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
        "provenienza": "frase di art. 459 c.p.p. (norma di riferimento dell'istituto)",
        "etichetta": "Termine nel testo della norma"
-      },
-      {
-       "testo": "Il decreto di condanna contiene: a) le generalità dell'imputato o le altre indicazioni personali che valgano a identificarlo nonché, quando occorre, quelle della persona civilmente obbligata per la pena pecuniaria; b) l'enunciazione del fatto, delle circostanze e delle disposizioni di legge violate; c) la concisa esposizione dei motivi di fatto e di diritto su cui la decisione è fondata, comprese le ragioni dell'eventuale diminuzione della pena al di sotto del minimo edittale; d) il dispositivo , con l'indicazione specifica della riduzione di un quinto della pena pecuniaria nel caso previsto dalla lettera h-ter ); e) l'avviso che l'imputato e la persona civilmente obbligata per la pena pecuniaria possono proporre opposizione entro quindici giorni dalla notificazione del decreto e che l'imputato può chiedere mediante l'opposizione il giudizio immediato ovvero il giudizio abbreviato o l'applicazione della pena a norma dell'articolo 444; f) l'avvertimento all'imputato e alla persona civilmente obbligata per la pena pecuniaria che, in caso di mancata opposizione, il decreto diviene esecutivo; g) l'avviso che l'imputato e la persona civilmente obbligata per la pena pecuniaria hanno la facoltà di nominare un difensore; h) la data e la sottoscrizione del giudice e dell'ausiliario che lo assiste ; h-bis) l'avviso all'imputato della facoltà di accedere ai programmi di giustizia riparativa; …",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cpp:460",
-         "citazione": "art. 460 c.p.p.",
-         "rubrica": "Requisiti del decreto di condanna",
-         "comma": "",
-         "ancora": "Il decreto di condanna contiene: a) le generalita' dell'imputato o le altre indicazioni personali che valgano a identificarlo nonche', quando occorre, quelle della persona civilmente obbligata per la pena pecuniaria; b) l'enunciazione del fatto, delle circostanze e delle disposizioni di legge violate; c) la concisa esposizione dei motivi di fatto e di diritto su cui la decisione e' fondata, compre",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art460",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "bed5b6eda116f5ad"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 460 c.p.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Termine nel testo della norma"
-      },
-      {
-       "testo": "Il decreto penale di condanna non comporta la condanna al pagamento delle spese del procedimento, né l'applicazione di pene accessorie. Nel termine di quindici giorni dalla notifica del decreto il condannato può effettuare il pagamento della sanzione nella misura ridotta di un quinto, con rinuncia all'opposizione.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cpp:460",
-         "citazione": "art. 460 c.p.p.",
-         "rubrica": "Requisiti del decreto di condanna",
-         "comma": "",
-         "ancora": "Nel termine di quindici giorni dalla notifica del decreto il condannato puo' effettuare il pagamento della sanzione nella misura ridotta di un quinto, con rinuncia all'opposizione",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art460",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "bed5b6eda116f5ad"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 460 c.p.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Termine nel testo della norma"
-      },
-      {
-       "testo": "Il reato è estinto se il condannato ha pagato la pena pecuniaria e, nel termine di cinque anni, quando il decreto concerne un delitto, ovvero di due anni, quando il decreto concerne una contravvenzione, ... non commette un delitto ovvero una contravvenzione della stessa indole.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cpp:460",
-         "citazione": "art. 460 c.p.p.",
-         "rubrica": "Requisiti del decreto di condanna",
-         "comma": "",
-         "ancora": "nel termine di cinque anni, quando il decreto concerne un delitto, ovvero di due anni, quando il decreto concerne una contravvenzione",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art460",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "bed5b6eda116f5ad"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 460 c.p.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Termine nel testo della norma"
       }
      ]
     },
@@ -393061,119 +392759,70 @@
      "stato": "compilata",
      "voci": [
       {
-       "testo": "Alla pena pecuniaria irrogata in sostituzione della pena detentiva si applica l' articolo 133-ter del codice penale . Entro gli stessi limiti, la pena detentiva può essere sostituita altresì con il lavoro di pubblica utilità di cui all' articolo 56-bis della legge 24 novembre 1981, n. 689 , se l'indagato, prima dell'esercizio dell'azione penale, ne fa richiesta al pubblico ministero, presentando il programma di trattamento elaborato dall'ufficio di esecuzione penale esterna con la relativa dichiarazione di disponibilità dell'ente.",
+       "testo": "Contro il decreto penale di condanna l'imputato può proporre opposizione entro quindici giorni dalla notificazione, nella cancelleria del giudice per le indagini preliminari che lo ha emesso o del tribunale o del giudice di pace del luogo in cui si trova.",
        "fonti": [
         {
          "tipo": "norma",
-         "chiave": "cpp:459",
-         "citazione": "art. 459 c.p.p.",
-         "rubrica": "Casi di procedimento per decreto",
+         "chiave": "cpp:461",
+         "citazione": "art. 461 c.p.p.",
+         "rubrica": "Opposizione",
          "comma": "",
-         "ancora": "Alla pena pecuniaria irrogata in sostituzione della pena detentiva si applica l' articolo 133-ter del codice penale . Entro gli stessi limiti, la pena detentiva puo' essere sostituita altresi' con il lavoro di pubblica utilita' di cui all' articolo 56-bis della legge 24 novembre 1981, n. 689 , se l'indagato, prima dell'esercizio dell'azione penale, ne fa richiesta al pubblico ministero, presentand",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art459",
+         "ancora": "Nel termine di quindici giorni dalla notificazione del decreto",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art461",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "027cc7a73648d2c1"
+         "versione": "a923811454f3840c"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 459 c.p.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola pen_opposizione_decreto_penale"
       },
       {
-       "testo": "Con l'istanza, l'imputato può chiedere un termine di sessanta giorni per depositare la dichiarazione di disponibilità dell'ente o dell'associazione di cui all'articolo 56-bis, primo comma, e il programma dell'ufficio di esecuzione penale esterna.",
+       "testo": "L'opposizione indica, a pena di inammissibilità, gli estremi, la data e il giudice del decreto; con l'opposizione si può chiedere il giudizio immediato, il giudizio abbreviato o l'applicazione della pena.",
        "fonti": [
         {
          "tipo": "norma",
-         "chiave": "cpp:459",
-         "citazione": "art. 459 c.p.p.",
-         "rubrica": "Casi di procedimento per decreto",
+         "chiave": "cpp:461",
+         "citazione": "art. 461 c.p.p.",
+         "rubrica": "Opposizione",
          "comma": "",
-         "ancora": "Con l'istanza, l'imputato puo' chiedere un termine di sessanta giorni per depositare la dichiarazione di disponibilita' dell'ente o dell'associazione di cui all'articolo 56-bis, primo comma, e il programma dell'ufficio di esecuzione penale esterna",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art459",
+         "ancora": "a pena di inammissibilita', gli estremi del decreto di condanna",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art461",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "027cc7a73648d2c1"
+         "versione": "a923811454f3840c"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 459 c.p.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola pen_opposizione_decreto_penale"
       },
       {
-       "testo": "In difetto dei presupposti, il giudice respinge la richiesta e, se non è stata proposta, congiuntamente o successivamente, tempestiva opposizione, dichiara esecutivo il decreto .",
+       "testo": "Senza opposizione, o se è inammissibile, il giudice ne ordina l'esecuzione.",
        "fonti": [
         {
          "tipo": "norma",
-         "chiave": "cpp:459",
-         "citazione": "art. 459 c.p.p.",
-         "rubrica": "Casi di procedimento per decreto",
+         "chiave": "cpp:461",
+         "citazione": "art. 461 c.p.p.",
+         "rubrica": "Opposizione",
          "comma": "",
-         "ancora": "e, se non e' stata proposta, congiuntamente o successivamente, tempestiva opposizione, dichiara esecutivo il decreto",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art459",
+         "ancora": "il giudice che ha emesso il decreto di condanna ne ordina l'esecuzione",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art461",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "027cc7a73648d2c1"
+         "versione": "a923811454f3840c"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 459 c.p.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
-      },
-      {
-       "testo": "Il pubblico ministero può chiedere l'applicazione di una pena diminuita sino alla metà rispetto al minimo edittale.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cpp:459",
-         "citazione": "art. 459 c.p.p.",
-         "rubrica": "Casi di procedimento per decreto",
-         "comma": "",
-         "ancora": "Il pubblico ministero puo' chiedere l'applicazione di una pena diminuita sino alla meta' rispetto al minimo edittale",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art459",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "027cc7a73648d2c1"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 459 c.p.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
-      },
-      {
-       "testo": "Con il decreto di condanna il giudice applica la pena nella misura richiesta dal pubblico ministero indicando l'entità dell'eventuale diminuzione della pena stessa al di sotto del minimo edittale; ordina la confisca, nei casi previsti dall' articolo 240, secondo comma del codice penale , o la restituzione delle cose sequestrate; concede la sospensione condizionale della pena.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "cpp:460",
-         "citazione": "art. 460 c.p.p.",
-         "rubrica": "Requisiti del decreto di condanna",
-         "comma": "",
-         "ancora": "Con il decreto di condanna il giudice applica la pena nella misura richiesta dal pubblico ministero indicando l'entita' dell'eventuale diminuzione della pena stessa al di sotto del minimo edittale; ordina la confisca, nei casi previsti dall' articolo 240, secondo comma del codice penale , o la restituzione delle cose sequestrate; concede la sospensione condizionale della pena",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art460",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "bed5b6eda116f5ad"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 460 c.p.p. (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola pen_opposizione_decreto_penale"
       }
      ]
     },
@@ -393188,9 +392837,27 @@
      "motivo": "nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto"
     },
     "documenti": {
-     "stato": "mancante",
-     "voci": [],
-     "motivo": "nessun dato da raccogliere indicato dalle regole"
+     "stato": "compilata",
+     "voci": [
+      {
+       "testo": "decreto: estremi, data e giudice",
+       "fonti": [],
+       "provenienza": "regola pen_opposizione_decreto_penale",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "data della notificazione",
+       "fonti": [],
+       "provenienza": "regola pen_opposizione_decreto_penale",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "rito da chiedere",
+       "fonti": [],
+       "provenienza": "regola pen_opposizione_decreto_penale",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      }
+     ]
     },
     "questioni": {
      "stato": "mancante",
@@ -393200,6 +392867,24 @@
     "orientamenti": {
      "stato": "compilata",
      "voci": [
+      {
+       "testo": "Come stabilito dalla Cassazione, sulla linea della propria precedente giurisprudenza che assimila la opposizione a decreto penale ai mezzi di impugnazione, l'art. 461, primo comma, cod. proc. pen., secondo cui l'opposizione a decreto penale si propone \"mediante dichiarazione ricevuta nella cancelleria\", non e' incompatibile con la norma contenuta nel successivo art. 583, il quale prevede in via generale che l'impugnazione puo' essere proposta \"mediante telegramma ovvero con atto da trasmettersi a mezzo raccomandata\".",
+       "provenienza": "principio di diritto di una pronuncia che applica art. 461 c.p.p.",
+       "verifica": "massima: fatti e motivazione della decisione non letti",
+       "orientamento": "non classificato (lo valuta l'avvocato; nessuna prevalenza automatica)",
+       "fonti": [
+        {
+         "tipo": "pronuncia",
+         "chiave": "Corte costituzionale|225/1993",
+         "citazione": "Corte costituzionale, n. 225/1993",
+         "url": "https://www.cortecostituzionale.it/scheda-pronuncia/1993/225",
+         "tipo_testo": "testo integrale",
+         "data": "1993-05-07",
+         "versione": "cc1:dab49b2a4d83",
+         "norma": "cpp:461"
+        }
+       ]
+      },
       {
        "testo": "Deve, pertanto, essere affermato il seguente principio di diritto: «In caso diapplicazione della continuazione in sede esecutiva tra un reato giudicato con ritoordinario e un reato oggetto di decreto penale di condanna, il giudice, neldeterminare la pena unica, deve applicare, con riferimento a quest’ultimo, lariduzione prevista dall’art. 459 cod. proc. pen., dando conto in motivazione diaverne tenuto conto nella determinazione del trattamento sanzionatorio».3.",
        "provenienza": "principio di diritto di una pronuncia che applica art. 459 c.p.p.",
@@ -393251,24 +392936,6 @@
          "data": "2011-07-27",
          "versione": "cc1:59288439f20a",
          "norma": "cpp:460"
-        }
-       ]
-      },
-      {
-       "testo": "Come stabilito dalla Cassazione, sulla linea della propria precedente giurisprudenza che assimila la opposizione a decreto penale ai mezzi di impugnazione, l'art. 461, primo comma, cod. proc. pen., secondo cui l'opposizione a decreto penale si propone \"mediante dichiarazione ricevuta nella cancelleria\", non e' incompatibile con la norma contenuta nel successivo art. 583, il quale prevede in via generale che l'impugnazione puo' essere proposta \"mediante telegramma ovvero con atto da trasmettersi a mezzo raccomandata\".",
-       "provenienza": "principio di diritto di una pronuncia che applica art. 461 c.p.p.",
-       "verifica": "massima: fatti e motivazione della decisione non letti",
-       "orientamento": "non classificato (lo valuta l'avvocato; nessuna prevalenza automatica)",
-       "fonti": [
-        {
-         "tipo": "pronuncia",
-         "chiave": "Corte costituzionale|225/1993",
-         "citazione": "Corte costituzionale, n. 225/1993",
-         "url": "https://www.cortecostituzionale.it/scheda-pronuncia/1993/225",
-         "tipo_testo": "testo integrale",
-         "data": "1993-05-07",
-         "versione": "cc1:dab49b2a4d83",
-         "norma": "cpp:461"
         }
        ]
       }
@@ -393362,6 +393029,16 @@
     },
     {
      "tipo": "pronuncia",
+     "chiave": "Corte costituzionale|225/1993",
+     "citazione": "Corte costituzionale, n. 225/1993",
+     "url": "https://www.cortecostituzionale.it/scheda-pronuncia/1993/225",
+     "tipo_testo": "testo integrale",
+     "data": "1993-05-07",
+     "versione": "cc1:dab49b2a4d83",
+     "norma": "cpp:461"
+    },
+    {
+     "tipo": "pronuncia",
      "chiave": "Corte di Cassazione — penale|26847/2026",
      "citazione": "Corte di Cassazione — penale, sez. 5, n. 26847/2026",
      "url": "https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026526847S&rows=1&wt=json",
@@ -393389,27 +393066,23 @@
      "data": "2011-07-27",
      "versione": "cc1:59288439f20a",
      "norma": "cpp:460"
-    },
-    {
-     "tipo": "pronuncia",
-     "chiave": "Corte costituzionale|225/1993",
-     "citazione": "Corte costituzionale, n. 225/1993",
-     "url": "https://www.cortecostituzionale.it/scheda-pronuncia/1993/225",
-     "tipo_testo": "testo integrale",
-     "data": "1993-05-07",
-     "versione": "cc1:dab49b2a4d83",
-     "norma": "cpp:461"
     }
    ],
-   "strumenti": [],
-   "lacune": [
-    "Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.",
-    "Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.",
-    "Corte costituzionale, n. 254/2011: disponibile solo la massima; fatti e motivazione non letti.",
-    "Corte costituzionale, n. 225/1993: disponibile solo la massima; fatti e motivazione non letti.",
-    "27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 39713/2026, Corte di Cassazione — penale, sez. 3, n. 28842/2026, Corte costituzionale, n. 155/2019, Corte costituzionale, n. 59/2019, Corte costituzionale, n. 23/2015, Corte di Cassazione — penale, sez. 1, n. 15048/2026."
+   "strumenti": [
+    {
+     "tipo": "regola_lex",
+     "id": "pen_opposizione_decreto_penale",
+     "titolo": "Regola di Lex «pen_opposizione_decreto_penale»",
+     "collegamento": ""
+    }
    ],
-   "sintesi": "Norme di riferimento: art. 459 c.p.p., art. 460 c.p.p., art. 461 c.p.p., art. 462 c.p.p..",
+   "lacune": [
+    "Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative.",
+    "Corte costituzionale, n. 225/1993: disponibile solo la massima; fatti e motivazione non letti.",
+    "Corte costituzionale, n. 254/2011: disponibile solo la massima; fatti e motivazione non letti.",
+    "27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 36537/2026, Corte di Cassazione — penale, sez. 4, n. 36540/2026, Corte di Cassazione — penale, sez. 5, n. 36365/2026, Corte costituzionale, n. 127/2001, Corte costituzionale, n. 560/2000, Corte di Cassazione — penale, sez. 4, n. 39713/2026."
+   ],
+   "sintesi": "opposizione nella cancelleria del giudice entro quindici giorni dalla notificazione del decreto.",
    "norme_abrogate": [],
    "ricerca_speciale": {
     "giudice_rito": {
@@ -393440,11 +393113,10 @@
     "sha256_albero": "955c00ce34fa77c1"
    },
    "fonti_dirette": 10,
-   "sezioni_compilate": 5,
+   "sezioni_compilate": 6,
    "sezioni_mancanti": [
     "Giudice e rito",
     "Prove e oneri",
-    "Documenti e dati da verificare",
     "Questioni interpretative"
    ],
    "stato_verifica": "lacune",
@@ -393456,15 +393128,15 @@
     "norma:cpp:462": "c6b6bce1ab82b4fb",
     "norma:cpp:463": "45007c76323044d3",
     "norma:cpp:464": "af6de9386d011e55",
+    "pronuncia:Corte costituzionale|225/1993": "cc1:dab49b2a4d83",
     "pronuncia:Corte di Cassazione — penale|26847/2026": "0cd70cbf93d3f20d",
     "pronuncia:Corte di Cassazione — penale|38564/2025": "3225fbaebb8246db",
-    "pronuncia:Corte costituzionale|254/2011": "cc1:59288439f20a",
-    "pronuncia:Corte costituzionale|225/1993": "cc1:dab49b2a4d83"
+    "pronuncia:Corte costituzionale|254/2011": "cc1:59288439f20a"
    },
-   "impronta": "fa825927708cb4778a26fc40be35301e5358ccba51415cbb0b175a8ea1d5bdff",
-   "revisione": 12,
-   "generata_il": "2026-11-28T18:25:14+01:00",
-   "ultimo_controllo": "2026-11-28T19:00:25+01:00",
+   "impronta": "83ce373851be100e50c19b31674188a8120235e3c01a34bdcd42ad30dd6bad56",
+   "revisione": 13,
+   "generata_il": "2026-12-03T18:53:12+01:00",
+   "ultimo_controllo": "2026-12-03T18:53:12+01:00",
    "storia": [
     {
      "revisione": 1,
@@ -393536,6 +393208,12 @@
      "revisione": 12,
      "data": "2026-11-28T18:25:14+01:00",
      "impronta": "fa825927708cb477",
+     "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 13,
+     "data": "2026-12-03T18:53:12+01:00",
+     "impronta": "83ce373851be100e",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
     }
    ],
@@ -404382,7 +404060,9 @@
    "materia": "privacy",
    "titolo": "Violazione dei dati personali (data breach)",
    "tipo": "istituto",
-   "regole": [],
+   "regole": [
+    "data_breach"
+   ],
    "pipeline": "schede-istituto/1",
    "sezioni": {
     "presupposti": {
@@ -404409,75 +404089,6 @@
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
        "provenienza": "norma speciale dell'istituto (voce «data_breach_definizione»)"
-      },
-      {
-       "testo": "12) «violazione dei dati personali»: la violazione di sicurezza che comporta accidentalmente o in modo illecito la distruzione, la perdita, la modifica, la divulgazione non autorizzata o l'accesso ai dati personali trasmessi, conservati o comunque trattati.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "gdpr:4",
-         "citazione": "art. 4 Reg. UE 2016/679",
-         "rubrica": "Definizioni (n. 12: violazione dei dati personali)",
-         "comma": "",
-         "ancora": "12) «violazione dei dati personali»: la violazione di sicurezza che comporta accidentalmente o in modo illecito la distruzione, la perdita, la modifica, la divulgazione non autorizzata o l'accesso ai dati personali trasmessi, conservati o comunque trattati",
-         "url": "",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "c36c131809438b9d"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 4 Reg. UE 2016/679 (norma di riferimento dell'istituto)",
-       "etichetta": "Testo della norma, non sintesi dei presupposti"
-      },
-      {
-       "testo": "Quando la violazione dei dati personali è suscettibile di presentare un rischio elevato per i diritti e le libertà delle persone fisiche, il titolare del trattamento comunica la violazione all'interessato senza ingiustificato ritardo.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "gdpr:34",
-         "citazione": "art. 34 Reg. UE 2016/679",
-         "rubrica": "Comunicazione di una violazione dei dati personali all'interessato",
-         "comma": "",
-         "ancora": "Quando la violazione dei dati personali è suscettibile di presentare un rischio elevato per i diritti e le libertà delle persone fisiche, il titolare del trattamento comunica la violazione all'interessato senza ingiustificato ritardo",
-         "url": "",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "0220d41930937f8a"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 34 Reg. UE 2016/679 (norma di riferimento dell'istituto)",
-       "etichetta": "Testo della norma, non sintesi dei presupposti"
-      },
-      {
-       "testo": "Non è richiesta la comunicazione all'interessato di cui al paragrafo 1 se è soddisfatta una delle seguenti condizioni: a) il titolare del trattamento ha messo in atto le misure tecniche e organizzative adeguate di protezione e tali misure erano state applicate ai dati personali oggetto della violazione, in particolare quelle destinate a rendere i dati personali incomprensibili a chiunque non sia autorizzato ad accedervi, quali la cifratura; b) il titolare del trattamento ha successivamente adottato misure atte a scongiurare il sopraggiungere di un rischio elevato per i diritti e le libertà degli interessati di cui al paragrafo 1; c) detta comunicazione richiederebbe sforzi sproporzionati.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "gdpr:34",
-         "citazione": "art. 34 Reg. UE 2016/679",
-         "rubrica": "Comunicazione di una violazione dei dati personali all'interessato",
-         "comma": "",
-         "ancora": "Non è richiesta la comunicazione all'interessato di cui al paragrafo 1 se è soddisfatta una delle seguenti condizioni: a) il titolare del trattamento ha messo in atto le misure tecniche e organizzative adeguate di protezione e tali misure erano state applicate ai dati personali oggetto della violazione, in particolare quelle destinate a rendere i dati personali incomprensibili a chiunque non sia a",
-         "url": "",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "0220d41930937f8a"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 34 Reg. UE 2016/679 (norma di riferimento dell'istituto)",
-       "etichetta": "Testo della norma, non sintesi dei presupposti"
       }
      ]
     },
@@ -404494,7 +404105,7 @@
          "rubrica": "Comunicazione di una violazione dei dati personali all'interessato",
          "comma": "",
          "ancora": "Non è richiesta la comunicazione all'interessato di cui al paragrafo 1 se è soddisfatta una delle seguenti condizioni",
-         "url": "",
+         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=it",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
@@ -404521,7 +404132,7 @@
          "rubrica": "Notifica di una violazione dei dati personali all'autorità di controllo",
          "comma": "",
          "ancora": "senza ingiustificato ritardo e, ove possibile, entro 72 ore dal momento in cui ne è venuto a conoscenza",
-         "url": "",
+         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=it",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
@@ -404543,7 +404154,7 @@
          "rubrica": "Notifica di una violazione dei dati personali all'autorità di controllo",
          "comma": "",
          "ancora": "Il responsabile del trattamento informa il titolare del trattamento senza ingiustificato ritardo dopo essere venuto a conoscenza della violazione",
-         "url": "",
+         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=it",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
@@ -404565,7 +404176,7 @@
          "rubrica": "Comunicazione di una violazione dei dati personali all'interessato",
          "comma": "",
          "ancora": "è suscettibile di presentare un rischio elevato per i diritti e le libertà delle persone fisiche, il titolare del trattamento comunica la violazione all'interessato senza ingiustificato ritardo",
-         "url": "",
+         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=it",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
@@ -404576,52 +404187,6 @@
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
        "provenienza": "norma speciale dell'istituto (voce «data_breach_comunicazione»)"
-      },
-      {
-       "testo": "In caso di violazione dei dati personali, il titolare del trattamento notifica la violazione all'autorità di controllo competente a norma dell'articolo 55 senza ingiustificato ritardo e, ove possibile, entro 72 ore dal momento in cui ne è venuto a conoscenza, a meno che sia improbabile che la violazione dei dati personali presenti un rischio per i diritti e le libertà delle persone fisiche.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "gdpr:33",
-         "citazione": "art. 33 Reg. UE 2016/679",
-         "rubrica": "Notifica di una violazione dei dati personali all'autorità di controllo",
-         "comma": "",
-         "ancora": "In caso di violazione dei dati personali, il titolare del trattamento notifica la violazione all'autorità di controllo competente a norma dell'articolo 55 senza ingiustificato ritardo e, ove possibile, entro 72 ore dal momento in cui ne è venuto a conoscenza, a meno che sia improbabile che la violazione dei dati personali presenti un rischio per i diritti e le libertà delle persone fisiche",
-         "url": "",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "f5af0e5859b6969a"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 33 Reg. UE 2016/679 (norma di riferimento dell'istituto)",
-       "etichetta": "Termine nel testo della norma"
-      },
-      {
-       "testo": "Qualora la notifica all'autorità di controllo non sia effettuata entro 72 ore, è corredata dei motivi del ritardo.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "gdpr:33",
-         "citazione": "art. 33 Reg. UE 2016/679",
-         "rubrica": "Notifica di una violazione dei dati personali all'autorità di controllo",
-         "comma": "",
-         "ancora": "Qualora la notifica all'autorità di controllo non sia effettuata entro 72 ore, è corredata dei motivi del ritardo",
-         "url": "",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "f5af0e5859b6969a"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 33 Reg. UE 2016/679 (norma di riferimento dell'istituto)",
-       "etichetta": "Termine nel testo della norma"
       }
      ]
     },
@@ -404629,7 +404194,51 @@
      "stato": "compilata",
      "voci": [
       {
-       "testo": "Nel caso in cui il titolare del trattamento non abbia ancora comunicato all'interessato la violazione dei dati personali, l'autorità di controllo può richiedere, dopo aver valutato la probabilità che la violazione dei dati personali presenti un rischio elevato, che vi provveda o può decidere che una delle condizioni di cui al paragrafo 3 è soddisfatta.",
+       "testo": "Il titolare notifica all'autorità competente senza ingiustificato ritardo e, ove possibile, entro 72 ore da quando viene a conoscenza della violazione, salvo che sia improbabile un rischio per i diritti e le libertà delle persone. Se la notifica è tardiva, il titolare ne spiega i motivi.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "gdpr:33",
+         "citazione": "art. 33 Reg. UE 2016/679",
+         "rubrica": "Notifica di una violazione dei dati personali all'autorità di controllo",
+         "comma": "",
+         "ancora": "senza ingiustificato ritardo e, ove possibile, entro 72 ore",
+         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=it",
+         "aggiornamento": "",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "f5af0e5859b6969a"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola data_breach"
+      },
+      {
+       "testo": "Il responsabile del trattamento informa il titolare senza ingiustificato ritardo dopo aver appreso della violazione.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "gdpr:33",
+         "citazione": "art. 33 Reg. UE 2016/679",
+         "rubrica": "Notifica di una violazione dei dati personali all'autorità di controllo",
+         "comma": "",
+         "ancora": "Il responsabile del trattamento informa il titolare del trattamento senza ingiustificato ritardo",
+         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=it",
+         "aggiornamento": "",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "f5af0e5859b6969a"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola data_breach"
+      },
+      {
+       "testo": "In caso di rischio elevato il titolare comunica la violazione agli interessati senza ingiustificato ritardo. Il titolare può ometterla se le protezioni applicate rendono i dati incomprensibili agli estranei oppure se misure successive scongiurano il rischio elevato. Se la comunicazione individuale richiede sforzi sproporzionati, serve una comunicazione pubblica o una misura analoga altrettanto efficace.",
        "fonti": [
         {
          "tipo": "norma",
@@ -404637,8 +404246,8 @@
          "citazione": "art. 34 Reg. UE 2016/679",
          "rubrica": "Comunicazione di una violazione dei dati personali all'interessato",
          "comma": "",
-         "ancora": "Nel caso in cui il titolare del trattamento non abbia ancora comunicato all'interessato la violazione dei dati personali, l'autorità di controllo può richiedere, dopo aver valutato la probabilità che la violazione dei dati personali presenti un rischio elevato, che vi provveda o può decidere che una delle condizioni di cui al paragrafo 3 è soddisfatta",
-         "url": "",
+         "ancora": "rischio elevato per i diritti e le libertà delle persone fisiche",
+         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=it",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
@@ -404647,9 +404256,8 @@
          "versione": "0220d41930937f8a"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 34 Reg. UE 2016/679 (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola data_breach"
       }
      ]
     },
@@ -404667,6 +404275,24 @@
      "stato": "compilata",
      "voci": [
       {
+       "testo": "ruolo di chi ha ricevuto la notizia (titolare o responsabile)",
+       "fonti": [],
+       "provenienza": "regola data_breach",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "momento in cui il titolare ha avuto conoscenza della violazione",
+       "fonti": [],
+       "provenienza": "regola data_breach",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "rischio per gli interessati e misure effettivamente adottate",
+       "fonti": [],
+       "provenienza": "regola data_breach",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
        "testo": "La notifica descrive almeno la natura della violazione (categorie e numero approssimativo di interessati e di registrazioni), il contatto del responsabile della protezione dei dati, le probabili conseguenze e le misure adottate o proposte.",
        "fonti": [
         {
@@ -404676,7 +404302,7 @@
          "rubrica": "Notifica di una violazione dei dati personali all'autorità di controllo",
          "comma": "",
          "ancora": "descrivere la natura della violazione dei dati personali compresi, ove possibile, le categorie e il numero approssimativo di interessati",
-         "url": "",
+         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=it",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
@@ -404721,7 +404347,7 @@
      "chiave": "gdpr:33",
      "citazione": "art. 33 Reg. UE 2016/679",
      "rubrica": "Notifica di una violazione dei dati personali all'autorità di controllo",
-     "url": "",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=it",
      "aggiornamento": "",
      "origine": "istantanea dell'archivio",
      "vigente": true,
@@ -404735,7 +404361,7 @@
      "chiave": "gdpr:34",
      "citazione": "art. 34 Reg. UE 2016/679",
      "rubrica": "Comunicazione di una violazione dei dati personali all'interessato",
-     "url": "",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=it",
      "aggiornamento": "",
      "origine": "istantanea dell'archivio",
      "vigente": true,
@@ -404747,6 +404373,12 @@
    ],
    "strumenti": [
     {
+     "tipo": "regola_lex",
+     "id": "data_breach",
+     "titolo": "Regola di Lex «data_breach»",
+     "collegamento": ""
+    },
+    {
      "tipo": "procedura_guidata",
      "id": "violazione_dati_personali",
      "titolo": "Procedura guidata: Data breach — violazione dei dati personali",
@@ -404754,7 +404386,6 @@
     }
    ],
    "lacune": [
-    "Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.",
     "Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare)."
    ],
    "sintesi": "Norme di riferimento: art. 4 Reg. UE 2016/679, art. 33 Reg. UE 2016/679, art. 34 Reg. UE 2016/679.",
@@ -404795,10 +404426,10 @@
     "norma:gdpr:33": "f5af0e5859b6969a",
     "norma:gdpr:34": "0220d41930937f8a"
    },
-   "impronta": "ae7c3cd949ea88289c74c67722a219afd52fa590016ebbae469c7d0442a642bb",
-   "revisione": 7,
-   "generata_il": "2026-11-26T10:59:31+01:00",
-   "ultimo_controllo": "2026-11-28T19:00:25+01:00",
+   "impronta": "b566c072e4414ccc55235948daa0bff44a1315451fa7b9ee9ed4ac621e1ed4e9",
+   "revisione": 8,
+   "generata_il": "2026-12-03T18:53:12+01:00",
+   "ultimo_controllo": "2026-12-03T18:53:12+01:00",
    "storia": [
     {
      "revisione": 1,
@@ -404841,6 +404472,12 @@
      "data": "2026-11-26T10:59:31+01:00",
      "impronta": "ae7c3cd949ea8828",
      "motivo": "fonti cambiate: norma:cpc:409, norma:cpc:473bis"
+    },
+    {
+     "revisione": 8,
+     "data": "2026-12-03T18:53:12+01:00",
+     "impronta": "b566c072e4414ccc",
+     "motivo": "contenuto delle regole cambiato con le stesse fonti"
     }
    ],
    "stato_ciclo": "attiva"
@@ -498498,7 +498135,8 @@
    "tipo": "istituto",
    "regole": [
     "termine_querela",
-    "pen_querela"
+    "pen_querela",
+    "pen_difesa_querelato"
    ],
    "pipeline": "schede-istituto/1",
    "sezioni": {
@@ -498714,6 +498352,109 @@
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
        "provenienza": "regola pen_querela"
+      },
+      {
+       "testo": "Il diritto di querela si esercita entro tre mesi dal giorno della notizia del fatto: la tempestività della querela è da verificare per prima.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "cp:124",
+         "citazione": "art. 124 c.p.",
+         "rubrica": "Termine per proporre la querela",
+         "comma": "",
+         "ancora": "decorsi tre mesi dal giorno della notizia del fatto",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124",
+         "aggiornamento": "16/07/2026",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "10c433c455251474"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola pen_difesa_querelato"
+      },
+      {
+       "testo": "Con l'informazione di garanzia il pubblico ministero indica il fatto, le norme che si assumono violate e invita a nominare un difensore di fiducia; con l'avviso di conclusione delle indagini l'indagato e il difensore possono prendere visione degli atti ed estrarne copia.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "cpp:369",
+         "citazione": "art. 369 c.p.p.",
+         "rubrica": "Informazione di garanzia",
+         "comma": "",
+         "ancora": "a esercitare la facolta' di nominare un difensore di fiducia",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art369",
+         "aggiornamento": "",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "34e0e45bc15a326f"
+        },
+        {
+         "tipo": "norma",
+         "chiave": "cpp:415bis",
+         "citazione": "art. 415-bis c.p.p.",
+         "rubrica": "Avviso all'indagato della conclusione delle indagini",
+         "comma": "",
+         "ancora": "hanno facolta' di prenderne visione ed estrarne copia",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art415bis",
+         "aggiornamento": "",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "8a1eb8f70593d9b3"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola pen_difesa_querelato"
+      },
+      {
+       "testo": "Se il querelante rimette la querela, la remissione non produce effetto se il querelato la ricusa, anche tacitamente.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "cp:155",
+         "citazione": "art. 155 c.p.",
+         "rubrica": "Accettazione della remissione",
+         "comma": "",
+         "ancora": "La remissione non produce effetto, se il querelato l'ha espressamente o tacitamente ricusata",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art155",
+         "aggiornamento": "",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "23024637bbab6f3f"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola pen_difesa_querelato"
+      },
+      {
+       "testo": "Nei reati procedibili a querela soggetta a remissione, la riparazione integrale del danno entro l'apertura del dibattimento di primo grado estingue il reato.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "cp:162ter",
+         "citazione": "art. 162-ter c.p.",
+         "rubrica": "Estinzione del reato per condotte riparatorie",
+         "comma": "",
+         "ancora": "Nei casi di procedibilita' a querela soggetta a remissione",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art162ter",
+         "aggiornamento": "",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "21649db9fb574c0c"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola pen_difesa_querelato"
       }
      ]
     },
@@ -498784,6 +498525,30 @@
        "testo": "querelato",
        "fonti": [],
        "provenienza": "regola pen_querela",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "reato contestato e data del fatto",
+       "fonti": [],
+       "provenienza": "regola pen_difesa_querelato",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "data della querela e della notizia del fatto",
+       "fonti": [],
+       "provenienza": "regola pen_difesa_querelato",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "atti ricevuti",
+       "fonti": [],
+       "provenienza": "regola pen_difesa_querelato",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "posizione della persona offesa",
+       "fonti": [],
+       "provenienza": "regola pen_difesa_querelato",
        "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
       }
      ]
@@ -498862,6 +498627,58 @@
     },
     {
      "tipo": "norma",
+     "chiave": "cpp:369",
+     "citazione": "art. 369 c.p.p.",
+     "rubrica": "Informazione di garanzia",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art369",
+     "aggiornamento": "",
+     "origine": "istantanea dell'archivio",
+     "vigente": true,
+     "stato": "vigente",
+     "nota_abrogazione": "",
+     "versione": "34e0e45bc15a326f"
+    },
+    {
+     "tipo": "norma",
+     "chiave": "cpp:415bis",
+     "citazione": "art. 415-bis c.p.p.",
+     "rubrica": "Avviso all'indagato della conclusione delle indagini",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art415bis",
+     "aggiornamento": "",
+     "origine": "istantanea dell'archivio",
+     "vigente": true,
+     "stato": "vigente",
+     "nota_abrogazione": "",
+     "versione": "8a1eb8f70593d9b3"
+    },
+    {
+     "tipo": "norma",
+     "chiave": "cp:155",
+     "citazione": "art. 155 c.p.",
+     "rubrica": "Accettazione della remissione",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art155",
+     "aggiornamento": "",
+     "origine": "istantanea dell'archivio",
+     "vigente": true,
+     "stato": "vigente",
+     "nota_abrogazione": "",
+     "versione": "23024637bbab6f3f"
+    },
+    {
+     "tipo": "norma",
+     "chiave": "cp:162ter",
+     "citazione": "art. 162-ter c.p.",
+     "rubrica": "Estinzione del reato per condotte riparatorie",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art162ter",
+     "aggiornamento": "",
+     "origine": "istantanea dell'archivio",
+     "vigente": true,
+     "stato": "vigente",
+     "nota_abrogazione": "",
+     "versione": "21649db9fb574c0c"
+    },
+    {
+     "tipo": "norma",
      "chiave": "cpp:337",
      "citazione": "art. 337 c.p.p.",
      "rubrica": "Formalità della querela",
@@ -498902,11 +498719,17 @@
      "id": "pen_querela",
      "titolo": "Regola di Lex «pen_querela»",
      "collegamento": ""
+    },
+    {
+     "tipo": "regola_lex",
+     "id": "pen_difesa_querelato",
+     "titolo": "Regola di Lex «pen_difesa_querelato»",
+     "collegamento": ""
     }
    ],
    "lacune": [
     "Sezioni senza fonte: Prove e oneri, Questioni interpretative.",
-    "9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 39483/2026, Corte di Cassazione — penale, sez. 2, n. 39535/2026, Corte costituzionale, n. 244/2021, Corte costituzionale, n. 236/2011, Corte costituzionale, n. 146/2010, Corte di Cassazione — penale, sez. 2, n. 39509/2026.",
+    "14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 39483/2026, Corte di Cassazione — penale, sez. 2, n. 39535/2026, Corte costituzionale, n. 244/2021, Corte costituzionale, n. 236/2011, Corte costituzionale, n. 146/2010, Corte di Cassazione — penale, sez. 2, n. 39509/2026.",
     "1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 263/2000."
    ],
    "sintesi": "querela scritta o orale all'autorità giudiziaria o alla polizia giudiziaria entro tre mesi dalla notizia del fatto.",
@@ -498926,7 +498749,7 @@
      "Mi hanno rubato in casa e voglio presentare querela contro chi ho riconosciuto."
     ]
    },
-   "fonti_dirette": 5,
+   "fonti_dirette": 9,
    "sezioni_compilate": 7,
    "sezioni_mancanti": [
     "Prove e oneri",
@@ -498938,13 +498761,17 @@
     "norma:cp:120": "480c64af733379ec",
     "norma:cp:124": "10c433c455251474",
     "norma:cpp:336": "6077f31820720cd1",
+    "norma:cpp:369": "34e0e45bc15a326f",
+    "norma:cpp:415bis": "8a1eb8f70593d9b3",
+    "norma:cp:155": "23024637bbab6f3f",
+    "norma:cp:162ter": "21649db9fb574c0c",
     "norma:cpp:337": "d560a5f20c624c70",
     "pronuncia:Corte di Cassazione — penale|39664/2026": "2a5820478a5672f8"
    },
-   "impronta": "cfb859b6f66588bd47cfcf6a5c5a7b1a77ecc5b7cdc05ddbc21ac24fe0b59278",
-   "revisione": 13,
-   "generata_il": "2026-11-28T13:12:48+01:00",
-   "ultimo_controllo": "2026-11-28T19:00:25+01:00",
+   "impronta": "2df79d1949627b7346797676aa473cbbf2ed93cde3d182495ce82cc04b9be6c0",
+   "revisione": 14,
+   "generata_il": "2026-12-03T18:53:12+01:00",
+   "ultimo_controllo": "2026-12-03T18:53:12+01:00",
    "storia": [
     {
      "revisione": 1,
@@ -499023,6 +498850,12 @@
      "data": "2026-11-28T13:12:48+01:00",
      "impronta": "cfb859b6f66588bd",
      "motivo": "fonti cambiate: norma:cpp:337"
+    },
+    {
+     "revisione": 14,
+     "data": "2026-12-03T18:53:12+01:00",
+     "impronta": "2df79d1949627b73",
+     "motivo": "fonti cambiate: norma:cp:155, norma:cp:162ter, norma:cpp:369, norma:cpp:415bis"
     }
    ],
    "stato_ciclo": "attiva"

@@ -3561,6 +3561,10 @@ def test_assistente_sentenza_stesso_rg_e_ufficio_sceglie_registro(tmp_path: Path
     from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
     from pct.tenant import GestioneTenant
 
+    def ocr_inatteso(*args, **kwargs):
+        raise AssertionError("La sentenza di collaudo ha testo nativo estraibile.")
+
+    monkeypatch.setattr("web.services.document_ocr_documento.recognize_page", ocr_inatteso)
     app, studio, admin = _seed_studio_con_moscato(tmp_path)
     paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
     db = StudioDB.get(paths["STUDIO_DB"])
@@ -3576,7 +3580,13 @@ def test_assistente_sentenza_stesso_rg_e_ufficio_sceglie_registro(tmp_path: Path
             sub_procedimento="2" if registro == "LAVORO" else "",
         )
         with fitz.open() as pdf:
-            pdf.new_page().insert_text((60, 60), f"TRIBUNALE DI PALMI\nRG 91/2026\nSENTENZA\nMarco Moscato\nP.Q.M.\n{registro}")
+            pdf.new_page().insert_text(
+                (60, 60),
+                "TRIBUNALE DI PALMI\nRG 91/2026\nSENTENZA\nMarco Moscato\n"
+                "La parte ha depositato la documentazione indicata in udienza.\n"
+                "Il giudice ha esaminato la domanda e le osservazioni delle parti.\n"
+                f"P.Q.M.\n{registro}",
+            )
             originale = pdf.tobytes()
         documento = fascicoli.aggiungi_documento(fascicolo.id, f"Sentenza {registro}.pdf", TipoDocumento.SENTENZA, originale)
         documenti[registro] = documento.id, originale, fascicolo.id

@@ -1,6 +1,6 @@
 # Violazione dei dati personali (data breach)
 
-- ID: `ist-data-breach` · materia: privacy · revisione 7 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-data-breach` · materia: privacy · revisione 8 · ultimo controllo 03/12/2026 18:53
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 4 Reg. UE 2016/679, art. 33 Reg. UE 2016/679, art. 34 Reg. UE 2016/679.
@@ -13,9 +13,6 @@
 
 ## Presupposti
 - Violazione dei dati personali: la violazione di sicurezza che comporta accidentalmente o in modo illecito la distruzione, la perdita, la modifica, la divulgazione non autorizzata o l'accesso ai dati personali trasmessi, conservati o comunque trattati. — _art. 4 Reg. UE 2016/679_ (ancora letterale trovata nel testo vigente)
-- 12) «violazione dei dati personali»: la violazione di sicurezza che comporta accidentalmente o in modo illecito la distruzione, la perdita, la modifica, la divulgazione non autorizzata o l'accesso ai dati personali trasmessi, conservati o comunque trattati. — _art. 4 Reg. UE 2016/679_ (frase esatta del testo vigente (ancora letterale controllata))
-- Quando la violazione dei dati personali è suscettibile di presentare un rischio elevato per i diritti e le libertà delle persone fisiche, il titolare del trattamento comunica la violazione all'interessato senza ingiustificato ritardo. — _art. 34 Reg. UE 2016/679_ (frase esatta del testo vigente (ancora letterale controllata))
-- Non è richiesta la comunicazione all'interessato di cui al paragrafo 1 se è soddisfatta una delle seguenti condizioni: a) il titolare del trattamento ha messo in atto le misure tecniche e organizzative adeguate di protezione e tali misure erano state applicate ai dati personali oggetto della violazione, in particolare quelle destinate a rendere i dati personali incomprensibili a chiunque non sia autorizzato ad accedervi, quali la cifratura; b) il titolare del trattamento ha successivamente adottato misure atte a scongiurare il sopraggiungere di un rischio elevato per i diritti e le libertà degli interessati di cui al paragrafo 1; c) detta comunicazione richiederebbe sforzi sproporzionati. — _art. 34 Reg. UE 2016/679_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - La comunicazione agli interessati non è richiesta se i dati erano protetti con misure che li rendono incomprensibili a chi non è autorizzato (come la cifratura), se il titolare ha poi scongiurato il rischio elevato o se richiederebbe sforzi sproporzionati. — _art. 34 Reg. UE 2016/679_ (ancora letterale trovata nel testo vigente)
@@ -24,11 +21,11 @@
 - Il titolare notifica la violazione all'autorità di controllo senza ingiustificato ritardo e, ove possibile, entro 72 ore dal momento in cui ne è venuto a conoscenza, salvo che sia improbabile un rischio per i diritti e le libertà delle persone fisiche; oltre le 72 ore la notifica è corredata dei motivi del ritardo. — _art. 33 Reg. UE 2016/679_ (ancora letterale trovata nel testo vigente)
 - Il responsabile del trattamento informa il titolare senza ingiustificato ritardo dopo essere venuto a conoscenza della violazione. — _art. 33 Reg. UE 2016/679_ (ancora letterale trovata nel testo vigente)
 - Se la violazione può presentare un rischio elevato per i diritti e le libertà delle persone fisiche, il titolare la comunica agli interessati senza ingiustificato ritardo, con linguaggio semplice e chiaro. — _art. 34 Reg. UE 2016/679_ (ancora letterale trovata nel testo vigente)
-- In caso di violazione dei dati personali, il titolare del trattamento notifica la violazione all'autorità di controllo competente a norma dell'articolo 55 senza ingiustificato ritardo e, ove possibile, entro 72 ore dal momento in cui ne è venuto a conoscenza, a meno che sia improbabile che la violazione dei dati personali presenti un rischio per i diritti e le libertà delle persone fisiche. — _art. 33 Reg. UE 2016/679_ (frase esatta del testo vigente (ancora letterale controllata))
-- Qualora la notifica all'autorità di controllo non sia effettuata entro 72 ore, è corredata dei motivi del ritardo. — _art. 33 Reg. UE 2016/679_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Nel caso in cui il titolare del trattamento non abbia ancora comunicato all'interessato la violazione dei dati personali, l'autorità di controllo può richiedere, dopo aver valutato la probabilità che la violazione dei dati personali presenti un rischio elevato, che vi provveda o può decidere che una delle condizioni di cui al paragrafo 3 è soddisfatta. — _art. 34 Reg. UE 2016/679_ (frase esatta del testo vigente (ancora letterale controllata))
+- Il titolare notifica all'autorità competente senza ingiustificato ritardo e, ove possibile, entro 72 ore da quando viene a conoscenza della violazione, salvo che sia improbabile un rischio per i diritti e le libertà delle persone. Se la notifica è tardiva, il titolare ne spiega i motivi. — _art. 33 Reg. UE 2016/679_ (ancora letterale trovata nel testo vigente)
+- Il responsabile del trattamento informa il titolare senza ingiustificato ritardo dopo aver appreso della violazione. — _art. 33 Reg. UE 2016/679_ (ancora letterale trovata nel testo vigente)
+- In caso di rischio elevato il titolare comunica la violazione agli interessati senza ingiustificato ritardo. Il titolare può ometterla se le protezioni applicate rendono i dati incomprensibili agli estranei oppure se misure successive scongiurano il rischio elevato. Se la comunicazione individuale richiede sforzi sproporzionati, serve una comunicazione pubblica o una misura analoga altrettanto efficace. — _art. 34 Reg. UE 2016/679_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
 _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
@@ -37,6 +34,9 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
 
 ## Documenti e dati da verificare
+- ruolo di chi ha ricevuto la notizia (titolare o responsabile) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- momento in cui il titolare ha avuto conoscenza della violazione (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- rischio per gli interessati e misure effettivamente adottate (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - La notifica descrive almeno la natura della violazione (categorie e numero approssimativo di interessati e di registrazioni), il contatto del responsabile della protezione dei dati, le probabili conseguenze e le misure adottate o proposte. — _art. 33 Reg. UE 2016/679_ (ancora letterale trovata nel testo vigente)
 
 ## Questioni interpretative
@@ -46,16 +46,16 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
+- Regola di Lex «data_breach»
 - Procedura guidata: Data breach — violazione dei dati personali — `/legal-skills/percorsi?percorso=violazione_dati_personali`
 
 ## Limiti e lacune dichiarate
-- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 
 ## Fonti con versione
 - art. 4 Reg. UE 2016/679 (Definizioni (n. 12: violazione dei dati personali)) — testo vigente, aggiornamento archivio n.d., versione `c36c131809438b9d`
-- art. 33 Reg. UE 2016/679 (Notifica di una violazione dei dati personali all'autorità di controllo) — testo vigente, aggiornamento archivio n.d., versione `f5af0e5859b6969a`
-- art. 34 Reg. UE 2016/679 (Comunicazione di una violazione dei dati personali all'interessato) — testo vigente, aggiornamento archivio n.d., versione `0220d41930937f8a`
+- art. 33 Reg. UE 2016/679 (Notifica di una violazione dei dati personali all'autorità di controllo) — testo vigente, aggiornamento archivio n.d., versione `f5af0e5859b6969a` — https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=it
+- art. 34 Reg. UE 2016/679 (Comunicazione di una violazione dei dati personali all'interessato) — testo vigente, aggiornamento archivio n.d., versione `0220d41930937f8a` — https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=it
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 05:38 · prima generazione
@@ -65,3 +65,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:cpc:473bis, norma:cpc:9, norma:privacy:152
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:409, norma:cpc:473bis
+- r8 · 03/12/2026 18:53 · contenuto delle regole cambiato con le stesse fonti

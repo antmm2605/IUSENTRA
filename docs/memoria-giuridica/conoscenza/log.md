@@ -65185,3 +65185,49 @@ rinominate: 0
 invariate: 776
 ritirate: 0
 schede: 781
+
+## [2026-12-03T18:53:12+01:00] aggiornamento | Estinzione del reato
+event_id: ccbe4345a3b0ecbb9dac
+scheda: ist-cp-estinzione-del-reato
+status: completato
+revision: 15 -> 16
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-12-03T18:53:12+01:00] aggiornamento | Non punibilità per particolare tenuità del fatto. Della modificazione e applicazione della pena
+event_id: bfaac3ee8ae17177e15e
+scheda: ist-cp-non-punibilita-per-particolare-tenuita-del-fatto-della-modificazion
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-12-03T18:53:12+01:00] aggiornamento | Procedimento per decreto
+event_id: 2df08a426987fcc764a5
+scheda: ist-cpp-procedimento-per-decreto
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-12-03T18:53:12+01:00] aggiornamento | Violazione dei dati personali (data breach)
+event_id: 04cdbf8d5c2565fbb1c6
+scheda: ist-data-breach
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-12-03T18:53:12+01:00] aggiornamento | Querela
+event_id: e25dd0046f9dd84fcf6a
+scheda: ist-querela
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cp:155, norma:cp:162ter, norma:cpp:369, norma:cpp:415bis
+fonti_aggiunte: norma:cp:155, norma:cp:162ter, norma:cpp:369, norma:cpp:415bis
+
+## [2026-12-03T18:53:12+01:00] controllo | passaggio di controllo
+event_id: feb6fb98e4b1020e37d1
+status: completato
+generate: 0
+aggiornate: 5
+rinominate: 0
+invariate: 776
+ritirate: 0
+schede: 781

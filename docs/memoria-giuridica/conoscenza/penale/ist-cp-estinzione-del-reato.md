@@ -1,9 +1,9 @@
 # Estinzione del reato
 
-- ID: `ist-cp-estinzione-del-reato` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-estinzione-del-reato` · materia: penale · revisione 16 · ultimo controllo 03/12/2026 18:53
+- Stato: lacune · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
-**Sintesi.** Norme di riferimento: art. 150 c.p., art. 151 c.p., art. 152 c.p., art. 153 c.p..
+**Sintesi.** domanda di oblazione prima dell'apertura del dibattimento o del decreto di condanna, con il pagamento della somma.
 
 ## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
 - Si dice anche: estinzione del reato · remissione della querela · amnistia · ritiro della querela
@@ -13,18 +13,10 @@
 ## Presupposti
 - La morte del reo, avvenuta prima della condanna, estingue il reato. — _art. 150 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'amnistia estingue il reato, e, se vi è stata condanna, fa cessare l'esecuzione della condanna e le pene accessorie. Nel concorso di più reati, l'amnistia si applica ai singoli reati per i quali è conceduta. — _art. 151 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Nei reati punibili a querela della persona offesa, la remissione estingue il reato. — _art. 152 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Vi è remissione tacita, quando il querelante ha compiuto fatti incompatibili con la volontà di persistere nella querela. Vi è altresì remissione tacita: 1) quando il querelante, senza giustificato motivo, non compare all'udienza alla quale è stato citato in qualità di testimone; 2) quando il querelante ha partecipato a un programma di giustizia riparativa concluso con un esito riparativo; nondimeno, quando l'esito riparativo comporta l'assunzione da parte dell'imputato di impegni comportamentali, la querela si intende rimessa solo quando gli impegni sono stati rispettati. — _art. 152 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Per i minori degli anni quattordici e per gli interdetti a cagione di infermità di mente, il diritto di remissione è esercitato dal loro legale rappresentante. — _art. 153 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 152 c.p.: Nei reati punibili a querela della persona offesa, la remissione estingue il reato. — _art. 152 c.p._ (ancora letterale trovata nel testo vigente)
-- art. 158 c.p.: Nondimeno, nei reati punibili a querela, istanza o richiesta, il termine della prescrizione decorre dal giorno del commesso reato. — _art. 158 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - La estinzione del reato per effetto dell'amnistia è limitata ai reati commessi a tutto il giorno precedente la data del decreto, salvo che questo stabilisca una data diversa. — _art. 151 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'amnistia non si applica ai recidivi, nei casi preveduti dai capoversi dell'articolo 99, né ai delinquenti abituali, o professionali o per tendenza, salvo che il decreto disponga diversamente. — _art. 151 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- La disposizione di cui al terzo comma, numero 1), non si applica quando il querelante è persona incapace per ragioni, anche sopravvenute, di età o di infermità, ovvero persona in condizione di particolare vulnerabilità ai sensi dell'articolo 90-quater del codice di procedura penale. — _art. 152 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- La stessa disposizione non si applica altresì quando la persona che ha proposto querela ha agito nella qualità di esercente la responsabilità genitoriale su un minore, ovvero di rappresentante legale di una persona minore o incapace, ovvero di persona munita di poteri per proporre querela nell'interesse della persona offesa priva in tutto o in parte di autonomia, ovvero di curatore speciale nominato ai sensi dell'articolo 121. La remissione può intervenire solo prima della condanna, salvi i casi per i quali la legge disponga altrimenti. — _art. 152 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il rappresentante può rimettere la querela proposta da lui o dal rappresentato, ma la remissione non ha effetto, se questi manifesta volontà contraria. — _art. 153 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - art. 151 c.p., primo comma: Corte cost. n. 175/1971 ha dichiarato «l'illegittimità costituzionale del comma 1 del presente articolo, nella parte in cui esclude la rinunzia, con le conseguenze indicate in motivazione, all'applicazione dell'amnistia». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 151 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 156 c.p.: Corte cost. n. 151/1975 ha dichiarato «l'illegittimità costituzionale del presente articolo nella parte in cui non attribuisce l'esercizio del diritto di remissione della querela agli eredi della persona offesa dal reato, allorché tutti vi consentano». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 156 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
@@ -43,16 +35,14 @@
 ## Termini
 - La prescrizione estingue il reato decorso il tempo corrispondente al massimo della pena edittale stabilita dalla legge e comunque un tempo non inferiore a sei anni se si tratta di delitto e a quattro anni se si tratta di contravvenzione, ancorchè puniti con la sola pena pecuniaria. — _art. 157 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La prescrizione è sempre espressamente rinunciabile dall'imputato. — _art. 157 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- La prescrizione non estingue i reati per i quali la legge prevede la pena dell'ergastolo, anche come effetto dell'applicazione di circostanze aggravanti. — _art. 157 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il termine della prescrizione decorre, per il reato consumato, dal giorno della consumazione; per il reato tentato, dal giorno in cui è cessata l'attività del colpevole; per il reato permanente o continuato, dal giorno in cui è cessata la permanenza o la continuazione . Quando la legge fa dipendere la punibilità del reato dal verificarsi di una condizione, il termine della prescrizione decorre dal giorno in cui la condizione si è verificata. — _art. 158 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Nondimeno, nei reati punibili a querela, istanza o richiesta, il termine della prescrizione decorre dal giorno del commesso reato. — _art. 158 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Nell'atto di remissione può essere fatta rinuncia al diritto alle restituzioni e al risarcimento del danno. — _art. 152 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- I minori, che hanno compiuto gli anni quattordici, e gli inabilitati possono esercitare il diritto di remissione, anche quando la querela è stata proposta dal rappresentante, ma, in ogni caso , la remissione non ha effetto senza l'approvazione di questo. — _art. 153 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Nei casi di procedibilità a querela soggetta a remissione, il giudice dichiara estinto il reato, sentite le parti e la persona offesa, quando l'imputato ha riparato interamente, entro il termine massimo della dichiarazione di apertura del dibattimento di primo grado, il danno cagionato dal reato, mediante le restituzioni o il risarcimento, e ha eliminato, ove possibile, le conseguenze dannose o pericolose del reato. — _art. 162-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il risarcimento del danno può essere riconosciuto anche in seguito ad offerta reale ai sensi degli articoli 1208 e seguenti del codice civile , formulata dall'imputato e non accettata dalla persona offesa, ove il giudice riconosca la congruità della somma offerta a tale titolo. — _art. 162-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Qualora la pena inflitta non sia superiore ad un anno e sia stato riparato interamente il danno, prima che sia stata pronunciata la sentenza di primo grado, mediante il risarcimento di esso e, quando sia possibile, mediante le restituzioni, nonché qualora il colpevole, entro lo stesso termine e fuori del caso previsto nel quarto comma dell'articolo 56, si sia adoperato spontaneamente ed efficacemente per elidere o attenuare le conseguenze dannose o pericolose del reato da lui eliminabili nonché qualora il colpevole, entro lo stesso termine, abbia partecipato a un programma di giustizia riparativa concluso con un esito riparativo, , il giudice può ordinare che l'esecuzione della pena, determinata nel caso di pena pecuniaria ragguagliandola a norma dell'articolo 135, rimanga sospesa per il termine di un anno. — _art. 163 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nelle contravvenzioni punite con la sola ammenda il contravventore è ammesso a pagare, prima dell'apertura del dibattimento o prima del decreto di condanna, la terza parte del massimo della pena oltre le spese del procedimento; il pagamento estingue il reato. — _art. 162 c.p._ (ancora letterale trovata nel testo vigente)
+- Se la pena è alternativa (arresto o ammenda) può essere ammesso a pagare la metà del massimo dell'ammenda, da depositare con la domanda. L'oblazione non è ammessa nei casi di recidiva reiterata, abitualità o professionalità, né se restano conseguenze dannose o pericolose eliminabili dal contravventore; il giudice può respingerla per la gravità del fatto. — _art. 162-bis c.p._ (ancora letterale trovata nel testo vigente)
+- La domanda respinta può essere riproposta sino all'inizio della discussione finale del dibattimento di primo grado. — _art. 162-bis c.p._ (ancora letterale trovata nel testo vigente)
+- Nei reati procedibili a querela soggetta a remissione il giudice dichiara estinto il reato, sentite le parti e la persona offesa, se l'imputato ha riparato interamente il danno, con le restituzioni o il risarcimento, entro l'apertura del dibattimento di primo grado e ha eliminato, ove possibile, le conseguenze dannose o pericolose. — _art. 162-ter c.p._ (ancora letterale trovata nel testo vigente)
+- Il risarcimento può essere riconosciuto anche con un'offerta reale non accettata dalla persona offesa, se il giudice ne riconosce la congruità; chi dimostra di non aver potuto pagare in tempo per fatto non suo può chiedere un termine ulteriore non superiore a sei mesi, anche per pagare a rate. — _art. 162-ter c.p._ (ancora letterale trovata nel testo vigente)
+- Non si applica agli atti persecutori. — _art. 162-ter c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
 _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
@@ -61,7 +51,13 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 - La sospensione del procedimento con messa alla prova dell'imputato non può essere concessa più di una volta. La sospensione del procedimento con messa alla prova non si applica nei casi previsti dagli articoli 102, 103, 104, 105 e 108. — _art. 168-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
-_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+- contravvenzione contestata e pena prevista (sola ammenda o pena alternativa) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- precedenti (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- fase del procedimento (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- conseguenze del reato ancora da eliminare (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- reato e procedibilità a querela (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- danno e somma offerta (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- posizione della persona offesa (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
@@ -70,14 +66,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
-- nessuno
+- Regola di Lex «pen_oblazione»
+- Regola di Lex «pen_condotte_riparatorie»
 
 ## Limiti e lacune dichiarate
-- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 33 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 34265/2026, Corte di Cassazione — penale, sez. 7, n. 32418/2026, Corte di Cassazione — penale, sez. 3, n. 30303/2026, Corte costituzionale, n. 4/2016, Corte costituzionale, n. 45/2015, Corte costituzionale, n. 23/2013.
-- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
-- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 - art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
 
 ## Fonti con versione
@@ -125,3 +119,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r13 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124
 - r14 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 28/11/2026 18:06 · fonti cambiate: norma:cp:124
+- r16 · 03/12/2026 18:53 · contenuto delle regole cambiato con le stesse fonti

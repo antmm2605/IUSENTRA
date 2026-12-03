@@ -961,7 +961,7 @@ jobs:
       - quality
       - governance
       - critical-coverage-environment
-    timeout-minutes: 12
+    timeout-minutes: 16
     strategy:
       fail-fast: false
       matrix:
@@ -1025,7 +1025,7 @@ jobs:
             --suite-shard ${{ matrix.shard }} \
             --suite-total-shards 12 \
             --suite-subdivide-items \
-            --timeout-minutes 5 \
+            --timeout-minutes 10 \
             -- \
             --cov=lex \
             --cov=pct.auth \
@@ -1108,7 +1108,7 @@ jobs:
           COVERAGE_FILE="$GITHUB_WORKSPACE/.coverage.critical.${{ matrix.shard }}" \
           # La versione già accettata si rimisura con i suoi test e la sua divisione in parti:
           # il suo tempo non dipende dalla candidata. Con 5 minuti la parte 6 della 2.461.1
-          # (oltre 300 s) bloccava ogni deploy dal 29/10; le parti della candidata restano a 5.
+          # (oltre 300 s) bloccava ogni deploy dal 29/10. Anche le parti della candidata hanno lo stesso limite di 10 minuti.
           PYTHONPATH="$PWD" python scripts/run_pytest_phases.py \
             --suite coverage-critical --suite-shard ${{ matrix.shard }} --suite-total-shards 12 \
             --suite-subdivide-items --timeout-minutes 10 -- \

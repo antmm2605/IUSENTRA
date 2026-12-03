@@ -6087,7 +6087,8 @@
    "nome": "Querela",
    "regole": [
     "termine_querela",
-    "pen_querela"
+    "pen_querela",
+    "pen_difesa_querelato"
    ],
    "norme": [
     {
@@ -7286,7 +7287,9 @@
    "id": "data_breach",
    "materia": "privacy",
    "nome": "Violazione dei dati personali (data breach)",
-   "regole": [],
+   "regole": [
+    "data_breach"
+   ],
    "norme": [
     {
      "chiave": "gdpr:4",
@@ -35911,7 +35914,9 @@
    "id": "cp_non_punibilita_per_particolare_tenuita_del_fatto_della_modificazion",
    "materia": "penale",
    "nome": "Non punibilità per particolare tenuità del fatto. Della modificazione e applicazione della pena",
-   "regole": [],
+   "regole": [
+    "pen_tenuita"
+   ],
    "norme": [
     {
      "chiave": "cp:131bis",
@@ -36004,7 +36009,10 @@
    "id": "cp_estinzione_del_reato",
    "materia": "penale",
    "nome": "Estinzione del reato",
-   "regole": [],
+   "regole": [
+    "pen_oblazione",
+    "pen_condotte_riparatorie"
+   ],
    "norme": [
     {
      "chiave": "cp:150",
@@ -44986,7 +44994,9 @@
    "id": "cpp_procedimento_per_decreto",
    "materia": "procedura penale",
    "nome": "Procedimento per decreto",
-   "regole": [],
+   "regole": [
+    "pen_opposizione_decreto_penale"
+   ],
    "norme": [
     {
      "chiave": "cpp:459",

@@ -5311,3 +5311,62 @@ def test_lex_scadenze_filtra_e_esporta_lo_stesso_insieme_nativo(tmp_path):
         assert "Non risultano scadenze registrate visibili" in lex("Esporta tutte le scadenze; cerca inesistente in CSV")["answer"]
         singola = lex(f"Esporta tutte le scadenze {filtri}; cerca Memoria inclusa 10 in CSV")
         assert "1 scadenza visibile" in singola["answer"]
+
+
+def test_lex_agenda_conserva_fascicolo_e_filtri_nel_cambio_pagina(tmp_path):
+    from pct.agenda import Agenda, StatoAppuntamento, TipoAppuntamento
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    cliente, = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).tutti()
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+    pratica = fascicoli.nuovo("Pratica inclusa", TipoFascicolo.CIVILE, id_cliente=cliente.id)
+    esclusa = fascicoli.nuovo("Pratica esclusa", TipoFascicolo.CIVILE, id_cliente=cliente.id)
+    agenda = Agenda(db_path=paths["AGENDA_DB"], studio_db=db)
+    attesi = {f"Istruttoria {giorno:02d}" for giorno in range(10, 19)}
+
+    def inserisci(titolo, giorno, tipo, fascicolo_id, **kwargs):
+        return agenda.aggiungi(titolo, tipo, f"2027-01-{giorno:02d}T09:00", id_fascicolo=fascicolo_id,
+                              allow_overlap=True, **kwargs)
+
+    for giorno in range(10, 19):
+        inserisci(f"Istruttoria {giorno:02d}", giorno, TipoAppuntamento.UDIENZA, pratica.id, avvocato="Verifica")
+    inserisci("Istruttoria esclusa per fascicolo", 15, TipoAppuntamento.UDIENZA, esclusa.id, avvocato="Verifica")
+    inserisci("Istruttoria esclusa per ruolo", 16, TipoAppuntamento.UDIENZA, pratica.id, avvocato="Diverso")
+    inserisci("Istruttoria cancellata", 17, TipoAppuntamento.UDIENZA, pratica.id, avvocato="Verifica", stato=StatoAppuntamento.ANNULLATO)
+    inserisci("Istruttoria esclusa per tipo", 18, TipoAppuntamento.ALTRO, pratica.id, avvocato="Verifica")
+    inserisci("Comparizione senza parola cercata", 18, TipoAppuntamento.UDIENZA, pratica.id, avvocato="Verifica")
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(question):
+            response = client.post("/api/assistente/context", json={"question": question})
+            assert response.status_code == 200
+            return response.get_json()
+
+        periodo = "dal 10/01/2027 al 18/01/2027"
+        filtri = f"del cliente ID {cliente.id} {periodo}; fascicolo ID {pratica.id}; responsabile Verifica; stato aperti; priorità media; cerca istruttoria"
+        domanda = f"Mostra le udienze {filtri}"
+        prima = lex(domanda)["lex_unified_chat"]["renderer_blocks"]
+        assert len(prima) == 9
+        prompt = next(azione["prompt"] for azione in prima[-1]["items"] if azione["label"] == "Pagina successiva")
+        assert prompt == domanda + " pagina 2"
+        seconda = lex(prompt)["lex_unified_chat"]["renderer_blocks"]
+        assert len(seconda) == 2
+        assert {voce["title"] for voce in prima[:-1] + seconda[:-1]} == attesi
+        assert seconda[-1]["items"][-1] == {"label": "Pagina precedente", "prompt": domanda + " pagina 1"}
+        assert "disponibili in 2 pagine" in lex(domanda + " pagina 3")["answer"]
+        assert "Nessun impegno" in lex(f"Mostra le udienze {periodo}; stato rinviato")["answer"]
+        assert "Scegli una priorità" in lex(f"Mostra le udienze {periodo}; priorità insolita")["answer"]
+        assert "scegli stato programmato" in lex(f"Mostra le udienze {periodo}; stato insolito")["answer"]
+        assert "Indica una sola volta" in lex(f"Mostra le udienze {periodo}; cerca uno; cerca due")["answer"]
+        assert "data valida" in lex("Mostra le udienze dal 32/01/2027 al 18/01/2027")["answer"]
+        assert "deve precedere" in lex("Mostra le udienze dal 19/01/2027 al 18/01/2027")["answer"]
+        assert "un solo fascicolo visibile" in lex(f"Mostra le udienze {periodo}; fascicolo ID inesistente")["answer"]
+        assert "Non ho trovato una scheda cliente" in lex(f"Mostra le udienze del cliente Inesistente {periodo}")["answer"]
+        assert "Indica una data o un intervallo" in lex("Mostra le udienze quando ho tempo")["answer"]

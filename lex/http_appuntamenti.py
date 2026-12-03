@@ -179,9 +179,11 @@ def appuntamenti_http_payload(question: str) -> dict | None:
                 ("matter", "Procedimento"), ("client", "Cliente"), ("owner", "Responsabile"), ("notes", "Note"),
             ) if evento.get(key)],
         })
+    richiesta_base = re.sub(r"\s+pagina [1-9]\d{0,4}$", "", question.strip().rstrip(".!?"), flags=re.I)
+    for titolo, numero in (("Pagina precedente", pagina - 1), ("Pagina successiva", pagina + 1)):
+        if 1 <= numero <= totale:
+            fonte["items"].append({"label": titolo, "prompt": f"{richiesta_base} pagina {numero}"})
     testo = f"Gli impegni visibili per il periodo {periodo} sono {len(risultati)}. Pagina {pagina} di {totale}."
-    if pagina < totale:
-        testo += f" Per continuare, ripeti la richiesta con «pagina {pagina + 1}»."
     return risposta(testo, [*blocchi, fonte])
 
 

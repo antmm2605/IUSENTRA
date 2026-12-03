@@ -347,6 +347,24 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         # 12 test, quanti gli shard: la divisione è per posizione in ordine alfabetico, quindi ogni shard ne
         # riceve uno e tutti gli altri test restano nello shard di prima.
         REPO_ROOT / "tests" / "test_storage_invalidazione_connessioni.py",
+        # Flussi nativi richiamati da Lex: portali, sito, CRM e attività dello studio.
+        REPO_ROOT / "tests" / "test_pat_formweb_api.py",
+        REPO_ROOT / "tests" / "test_penale_pdp_api.py",
+        REPO_ROOT / "tests" / "test_migrazione_react_sito_studio.py",
+        REPO_ROOT / "tests" / "test_telematico_dashboard.py",
+        REPO_ROOT / "tests" / "test_mediazione_procedimenti.py",
+        REPO_ROOT / "tests" / "test_crm_routes.py",
+        REPO_ROOT / "tests" / "test_ptt_sigit_api.py",
+        REPO_ROOT / "tests" / "test_preparazioni_http.py",
+        REPO_ROOT / "tests" / "test_pec_notification_presidio.py",
+        REPO_ROOT / "tests" / "test_parcella_incassi_repository.py",
+        REPO_ROOT / "tests" / "test_invoice_receipts_routes.py",
+        REPO_ROOT / "tests" / "test_migrazione_react_checklist_portali.py",
+        REPO_ROOT / "tests" / "test_react_statistiche_context.py",
+        REPO_ROOT / "tests" / "test_contabilita_studio.py",
+        REPO_ROOT / "tests" / "test_uffici_competenti.py",
+        REPO_ROOT / "tests" / "test_prima_nota.py",
+        REPO_ROOT / "tests" / "test_editor_new_document_routes.py",
     ),
     "e2e-smoke": (
         REPO_ROOT / "tests" / "e2e" / "test_studio_reale_flow.py",

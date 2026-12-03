@@ -4389,7 +4389,11 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
         scheda = ultima["lex_unified_chat"]["renderer_blocks"][0]
         assert scheda["title"] == "Sentenza 7.pdf"
         apri, riassumi = [azione["prompt"] for azione in scheda["actions"] if "prompt" in azione]
-        assert sha256(validi["Sentenza 7.pdf"]).hexdigest() in apri and errato not in str(ultima)
+        impronta = sha256(validi["Sentenza 7.pdf"]).hexdigest()
+        assert impronta in apri and errato not in str(ultima)
+        diversa = chiedi(apri.replace(impronta, "0" * 64))
+        assert "non è disponibile o non coincide più" in diversa["answer"]
+        assert not diversa.get("lex_unified_chat")
 
         aperta = chiedi(apri)
         pdf = next(b for b in aperta["lex_unified_chat"]["renderer_blocks"] if b["type"] == "sentenza_pdf")

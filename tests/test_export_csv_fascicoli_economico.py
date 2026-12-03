@@ -108,6 +108,7 @@ def test_lex_esporta_con_le_rotte_native_e_i_permessi_del_profilo(tmp_path, monk
     monkeypatch.setattr("web.helpers.get_clienti", lambda: SimpleNamespace(tutti=lambda **_: clienti))
     monkeypatch.setattr("web.helpers.get_fatturazione", lambda: fatture)
     app.register_blueprint(modulo.export_csv)
+    app.add_url_rule("/agenda", "agenda_view", lambda: "Agenda")
     register_calendar_routes(
         app, cfg_data_path=lambda _: str(tmp_path / "agenda.json"),
         get_agenda=lambda: SimpleNamespace(tutti=lambda: agenda),
@@ -124,7 +125,7 @@ def test_lex_esporta_con_le_rotte_native_e_i_permessi_del_profilo(tmp_path, monk
 
     def azione(domanda):
         payload = _harness_http_payload(domanda, attachments=[], data={})
-        assert payload["query_type"] in {"export_calendario", "elenco_fatture"}
+        assert payload["query_type"] in {"export_calendario", "elenco_fatture", "stampa_agenda"}
         return payload
 
     client = app.test_client()
@@ -173,3 +174,62 @@ def test_lex_esporta_con_le_rotte_native_e_i_permessi_del_profilo(tmp_path, monk
         app.preprocess_request()
         assert "non consente" in azione("Scarica il calendario completo in iCal")["answer"]
     assert client.get("/calendario/completo/export.ics").status_code == 403
+
+    pratica = SimpleNamespace(
+        id="f1", numero="2027/001", titolo="Pratica fatturazione", rg_completo="",
+        id_cliente="visibile",
+    )
+    archivio_pratiche = SimpleNamespace(get={pratica.id: pratica}.get, tutti=lambda **_: [pratica])
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: archivio_pratiche)
+    monkeypatch.setattr(modulo, "get_fascicoli", lambda: archivio_pratiche)
+    documenti = {
+        fatture.crea(
+            id_cliente="visibile", id_fascicolo=pratica.id, data_emissione="2027-01-21",
+            voci=[VoceParcella(descrizione=f"Voce {numero}", prezzo_unitario=100)],
+        ).id
+        for numero in range(9)
+    }
+    fatture.crea(
+        id_cliente="visibile", data_emissione="2027-01-21",
+        voci=[VoceParcella(descrizione="Proforma", prezzo_unitario=100)],
+        dati_personalizzati={"document": {"documento_operativo": "PROFORMA"}},
+    )
+
+    with app.test_request_context():
+        app.preprocess_request()
+        assert "non consente di consultare i fascicoli" in azione(
+            "Elenca le fatture del fascicolo id f1"
+        )["answer"]
+        permessi.add("fascicoli.leggi")
+        filtri = {"fascicolo_id": pratica.id}
+        elenco = _harness_http_payload("Elenca le fatture in bozza del 2027", attachments=[], data=filtri)
+        assert "visibili 9" in elenco["answer"]
+        schede = elenco["lex_unified_chat"]["renderer_blocks"]
+        assert len(schede[:-1]) == 8
+        prossimo = next(voce["prompt"] for voce in schede[-1]["items"] if voce["label"] == "Pagina successiva")
+        assert "del fascicolo ID f1" in prossimo
+        seconda = azione(prossimo)["lex_unified_chat"]["renderer_blocks"]
+        assert len(seconda[:-1]) == 1
+        assert {voce["actions"][0]["prompt"].split()[-1] for voce in [*schede[:-1], seconda[0]]} == documenti
+        assert "disponibili in 2 pagine" in azione(prossimo.replace("pagina 2", "pagina 3"))["answer"]
+        assert "Non risultano documenti" in azione("Elenca le fatture emesse del fascicolo id f1")["answer"]
+        assert "un solo fascicolo visibile" in azione("Elenca le fatture del fascicolo id ignoto")["answer"]
+        assert "Scegli le bozze" in azione("Elenca le bozze di fatturazione emesse")["answer"]
+        assert "date valide" in azione("Elenca le fatture dal 31/02/2027 al 2027-03-01")["answer"]
+        assert "visibili 1" in azione("Elenca le proforma")["answer"]
+        filtrato = azione("Esporta l’agenda in ICS fascicolo f1")
+        download = filtrato["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        assert download == "/agenda/export.ics?id_fascicolo=f1"
+        assert "un solo fascicolo visibile" in azione("Esporta l’agenda in ICS fascicolo ignoto")["answer"]
+        assert "Usa i filtri" in azione("Esporta l’agenda in ICS domani")["answer"]
+        assert "Scegli ICS" in azione("Esporta il calendario completo in CSV")["answer"]
+        stampa = azione("Stampa l’agenda mensile del 2027-01-21 con ricerca “Colloqui”")
+        stampa_href = stampa["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        assert stampa_href == "/agenda?vista=month&stampa=1&data=2027-01-21&q=Colloqui"
+        assert "data valida" in azione("Stampa l’agenda mensile del 2027-02-31")["answer"]
+        assert "testo da cercare" in azione("Stampa l’agenda con ricerca “ ”")["answer"]
+        permessi.remove("agenda.leggi")
+        assert "non consente di consultare" in azione("Stampa l’agenda")["answer"]
+
+        permessi.remove("fatturazione.leggi")
+        assert "non consente di consultare" in azione("Elenca le fatture")["answer"]

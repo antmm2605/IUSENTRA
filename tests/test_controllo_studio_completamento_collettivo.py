@@ -154,3 +154,139 @@ def test_lex_completa_solo_le_scadute_selezionate_dopo_conferma(monkeypatch, db,
     }
     assert "Adempimento confermato" in righe["prima"]["note"]
     assert audit[0][0][0] == "scadenze.completamento_collettivo"
+
+
+def test_lex_priorita_conserva_filtri_ordine_e_fonte(monkeypatch, db, tmp_path):
+    from urllib.parse import parse_qs, urlsplit
+
+    from lex.http_priorita_studio import priorita_studio_http_payload
+    from pct.controllo_studio.voce import Voce
+    from pct.scadenziario import GestioneScadenziario
+
+    for identificativo in ("a", "b", "c", "fuori", "stato", "collegata"):
+        inserisci(db, identificativo)
+    archivio = GestioneScadenziario(str(tmp_path / "scadenze.json"), studio_db=db)
+    monkeypatch.setattr("web.helpers.get_scadenziario", lambda: archivio)
+    carica_scadenza = archivio.get
+    esito_udienza = SimpleNamespace(id_appuntamento="A1", id_fascicolo="F1")
+    monkeypatch.setattr(archivio, "get", lambda sid: esito_udienza if sid == "esito" else carica_scadenza(sid))
+    preparazione = SimpleNamespace(id="P1", id_appuntamento="A1", id_fascicolo="F1", stato="attivo")
+    monkeypatch.setattr("web.helpers.get_wizard_pro", lambda: SimpleNamespace(lista=lambda: [preparazione]))
+    fascicolo = SimpleNamespace(id="F1", id_cliente="", titolo="Fascicolo collaudo")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(
+        get={"F1": fascicolo}.get,
+        tutti=lambda **_: [fascicolo],
+    ))
+    voci = [
+        Voce("scadenza-a", "scadenze", "Zeta", data="2026-09-11", data_riferimento="2026-09-27",
+             gravita="alta", etichetta="Da eseguire", fascia="scaduto"),
+        Voce("scadenza-b", "scadenze", "Alfa", data="2026-09-13", data_riferimento="2026-09-23",
+             gravita="alta", etichetta="Da eseguire", fascia="scaduto"),
+        Voce("scadenza-c", "scadenze", "Normale", data_riferimento="2026-09-26",
+             etichetta="Da eseguire", fascia="scaduto"),
+        Voce("scadenza-fuori", "scadenze", "Prima dell’intervallo", data_riferimento="2026-09-12",
+             gravita="alta", etichetta="Da eseguire", fascia="scaduto"),
+        Voce("scadenza-stato", "scadenze", "Altro stato", data_riferimento="2026-09-24",
+             gravita="alta", etichetta="Da verificare", fascia="scaduto"),
+        Voce("scadenza-collegata", "scadenze", "Collegata", data_riferimento="2026-09-24",
+             gravita="alta", etichetta="Da eseguire", fascia="scaduto", fascicolo={"id": "F1"}),
+        Voce("scadenza-esito", "scadenze", "Esito dell’udienza", fascia="esito_udienza", fascicolo={"id": "F1"}),
+    ]
+    quadro = {"voci": [v.to_dict() for v in voci], "fonti_non_disponibili": ["Agenda"]}
+    monkeypatch.setattr("web.services.controllo_studio_runtime.costruisci_per_richiesta", lambda **_: quadro)
+    base = "Mostra le priorità dello studio per scadenze scadute"
+    filtri = "; priorità alta; stato Da eseguire; data fonte; dal 2026-09-20; al 2026-09-30; senza fascicolo"
+    with Flask(__name__).test_request_context():
+        assert "non consente di consultare" in priorita_studio_http_payload(base)["answer"]
+        permessi = {"scadenziario.leggi", "scadenziario.scrivi"}
+        g.utente_corrente = SimpleNamespace(ha_permesso=permessi.__contains__)
+        nel_fascicolo = base + " del fascicolo ID F1"
+        assert "non consente di consultare il fascicolo" in priorita_studio_http_payload(nel_fascicolo)["answer"]
+        assert "Scegli un fascicolo oppure" in priorita_studio_http_payload(nel_fascicolo + "; senza fascicolo")["answer"]
+        permessi.add("fascicoli.leggi")
+        assert "Indica un solo fascicolo visibile" in priorita_studio_http_payload(base + " del fascicolo ID F2")["answer"]
+        collegata = priorita_studio_http_payload(nel_fascicolo)
+        assert [b["title"] for b in collegata["lex_unified_chat"]["renderer_blocks"] if b["type"] == "client_card"] == ["Collegata"]
+        risultato = priorita_studio_http_payload(base + filtri + "; ordina recenti")
+        assert "Fonti non disponibili: Agenda." in risultato["answer"]
+        blocchi = risultato["lex_unified_chat"]["renderer_blocks"]
+        assert [b["title"] for b in blocchi if b["type"] == "client_card"] == ["Zeta", "Alfa"]
+        fonte = parse_qs(urlsplit(blocchi[-1]["items"][0]["href"]).query)
+        assert fonte == {
+            "area": ["scadenze"], "periodo": ["scaduto"], "priorita": ["alta"], "stato": ["Da eseguire"],
+            "data": ["fonte"], "da": ["2026-09-20"], "a": ["2026-09-30"],
+            "fascicolo": ["non_collegato"], "ordine": ["recenti"],
+        }
+
+        risultato = priorita_studio_http_payload(base + filtri + "; ordina titolo")
+        assert [b["title"] for b in risultato["lex_unified_chat"]["renderer_blocks"] if b["type"] == "client_card"] == [
+            "Alfa", "Zeta",
+        ]
+        dettaglio = priorita_studio_http_payload("Mostra la priorità ID scadenza-a")
+        assert "priorità selezionata" in dettaglio["answer"]
+        assert dettaglio["lex_unified_chat"]["renderer_blocks"][1]["items"] == [
+            {"label": "Verifica il completamento", "prompt": "Completa la scadenza id a"},
+        ]
+        permessi.add("agenda.leggi")
+        udienza = priorita_studio_http_payload("Mostra la priorità ID scadenza-esito")
+        assert udienza["lex_unified_chat"]["renderer_blocks"][1]["items"] == [
+            {"label": "Consulta l’esito dell’udienza", "prompt": "Mostra esito udienza ID P1 del fascicolo ID F1"},
+        ]
+        for filtri_errati, messaggio in [
+            ("; dal errata", "formato AAAA-MM-GG"),
+            ("; dal 2026-10-01; al 2026-09-01", "data iniziale"),
+            ("; priorità alta; priorità normale", "una sola volta"),
+            ("; priorità inesistente", "Valori disponibili"),
+        ]:
+            assert messaggio in priorita_studio_http_payload(base + filtri_errati)["answer"]
+
+
+def test_lex_priorita_marca_le_pec_nella_casella_primaria(monkeypatch, db, tmp_path):
+    from lex.http_priorita_studio import priorita_studio_http_payload
+    from pct.controllo_studio.voce import Voce
+    from pct.email_mailbox_repository import EmailMailboxRepository
+    from pct.email_sql_client import GestioneEmailSQL
+
+    path = tmp_path / "email" / "casella.json"
+    archivio = EmailMailboxRepository(db, "studio", "pec", path)
+    archivio.ensure_schema()
+    archivio.initialize({
+        chiave: {"id": chiave, "cartella": "INBOX", "stato": "NON_LETTA", "letta_il": ""}
+        for chiave in ("prima", "seconda", "fuori")
+    }, source_of_truth="sqlite")
+    gestore = GestioneEmailSQL(str(path), studio_db=db, tenant_key="studio", mailbox_kind="pec", tenant_root=tmp_path)
+    monkeypatch.setattr("web.helpers.get_email_pec", lambda: gestore)
+    quadro = {"voci": [
+        Voce(f"pec-{chiave}", "comunicazioni", chiave,
+             fascia="da_leggere" if chiave != "fuori" else "").to_dict()
+        for chiave in ("prima", "seconda", "fuori")
+    ]}
+    monkeypatch.setattr("web.services.controllo_studio_runtime.costruisci_per_richiesta", lambda **_: quadro)
+
+    app = Flask(__name__)
+    audit = []
+    app.extensions["core_runtime"] = {"audit": lambda *args, **kwargs: audit.append(args)}
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda p: p == "agenda.leggi")
+        assert "non consente di segnare" in priorita_studio_http_payload(
+            "Segna lette le priorità PEC id pec-prima, pec-seconda"
+        )["answer"]
+        g.utente_corrente.ha_permesso = lambda p: p == "messaggi.leggi"
+        assert "una sola volta" in priorita_studio_http_payload("Segna lette le priorità PEC id pec-prima, pec-prima")["answer"]
+        assert "separati da virgole" in priorita_studio_http_payload("Segna lette le priorità PEC id pec-prima, seconda")["answer"]
+        assert "non sono più visibili" in priorita_studio_http_payload("Segna lette le priorità PEC id pec-prima, pec-assente")["answer"]
+        assert all(r["stato"] == "NON_LETTA" for r in archivio.load().values())
+
+        lista = priorita_studio_http_payload("Mostra le priorità dello studio per comunicazioni da leggere")
+        azioni = lista["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        pagina = next(a["prompt"] for a in azioni if "questa pagina" in a["label"])
+        assert "2 comunicazioni segnate come lette" in priorita_studio_http_payload(pagina)["answer"]
+        assert {k: r["stato"] for k, r in archivio.load().items()} == {
+            "prima": "LETTA", "seconda": "LETTA", "fuori": "NON_LETTA",
+        }
+
+        dettaglio = priorita_studio_http_payload("Mostra la priorità id pec-fuori")
+        singola = dettaglio["lex_unified_chat"]["renderer_blocks"][1]["items"][0]["prompt"]
+        assert "PEC segnata come letta" in priorita_studio_http_payload(singola)["answer"]
+        assert archivio.load()["fuori"]["stato"] == "LETTA"
+        assert [evento[0] for evento in audit] == ["controllo_studio.pec_lette", "pec.letta"]

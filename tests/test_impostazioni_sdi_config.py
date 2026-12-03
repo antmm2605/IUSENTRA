@@ -194,7 +194,7 @@ def test_lex_consulta_stato_sdi_e_pagamenti_senza_credenziali(tmp_path):
         assert "non è più valida" in domanda(nuovo)["answer"]
 
 
-def test_lex_notifiche_legge_promemoria_e_registro_senza_numeri(tmp_path, monkeypatch):
+def test_lex_notifiche_legge_promemoria_e_registro_con_dettagli_del_profilo(tmp_path, monkeypatch):
     from datetime import date, timedelta
 
     from pct.agenda import Agenda, TipoAppuntamento
@@ -234,7 +234,8 @@ def test_lex_notifiche_legge_promemoria_e_registro_senza_numeri(tmp_path, monkey
         registro = lex(azioni["Mostra registro WhatsApp"])
         assert registro[0]["title"] == "promemoria"
         assert {"label": "Esito", "value": "inviata"} in registro[0]["fields"]
-        assert numero not in repr(stato + promemoria + registro)
+        assert numero not in repr(stato + promemoria)
+        assert {"label": "Numero", "value": numero} in registro[0]["fields"]
 
         from pct import notifiche_wa
 
@@ -270,19 +271,31 @@ def test_lex_notifiche_legge_promemoria_e_registro_senza_numeri(tmp_path, monkey
 def test_lex_programma_promemoria_e_scheduler_usa_orario_e_canale_salvati(tmp_path, monkeypatch):
     from datetime import datetime
 
+    from pct import notifiche_wa
     from pct import scheduler_promemoria_wa as scheduler
+    from pct.agenda import Agenda, TipoAppuntamento
+    from pct.clienti import GestioneClienti, Recapiti
     from pct.tenant import GestioneTenant
     from tests.test_lex_assistente_context_real_requests import _login, _seed_studio_con_moscato
 
     app, studio, admin = _seed_studio_con_moscato(tmp_path)
     paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    clienti = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db)
+    moscato = next(iter(clienti.tutti()))
+    numero = "+393332223334"
+    clienti.aggiorna(moscato.id, recapiti=Recapiti(cellulare=numero))
+    evento = Agenda(db_path=paths["AGENDA_DB"], studio_db=db).aggiungi(
+        "Promemoria pianificato", TipoAppuntamento.UDIENZA, "2026-12-04T10:30:00",
+        id_cliente=moscato.id, cliente=moscato.nome_completo,
+    )
     chiamate = []
 
-    def invio_simulato(agenda, get_cliente, config, nome, *, oggi):
-        chiamate.append((config.ha_twilio, oggi))
-        return [{"esito": {"ok": True}}]
+    def invio_simulato(destinatario, messaggio, config):
+        chiamate.append((destinatario, messaggio, config.ha_twilio))
+        return {"ok": True}
 
-    monkeypatch.setattr(scheduler, "promemoria_appuntamenti_di_domani", invio_simulato)
+    monkeypatch.setattr(notifiche_wa, "invia_messaggio", invio_simulato)
     with app.test_client() as client:
         _login(client, studio, admin)
         assert client.post("/api/v1/ui/impostazioni/whatsapp", json={
@@ -314,4 +327,7 @@ def test_lex_programma_promemoria_e_scheduler_usa_orario_e_canale_salvati(tmp_pa
     assert chiamate == []
     assert esegui(giorno) == {"inviati": 1, "errori": 0}
     assert esegui(giorno) is None
-    assert chiamate == [(True, giorno.date())]
+    [(destinatario, messaggio, twilio)] = chiamate
+    assert destinatario == numero and evento.titolo in messaggio and twilio
+    [registrata] = json.loads(Path(paths["NOTIFICHE_LOG"]).read_text())
+    assert registrata["id_appuntamento"] == evento.id and registrata["origine"] == "scheduler"

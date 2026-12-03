@@ -8,9 +8,9 @@ La mappa censisce gli endpoint JSON React sotto `/api/v1/ui` e il relativo presi
 
 ## Sommario
 
-- Endpoint React API censiti: 350.
-- Endpoint con `_richiedi_auth`: 350/350.
-- Endpoint con metodo di scrittura o cancellazione: 178.
+- Endpoint React API censiti: 354.
+- Endpoint con `_richiedi_auth`: 354/354.
+- Endpoint con metodo di scrittura o cancellazione: 180.
 - Endpoint con superficie file/upload/download/export/evidence: 16.
 - Route manifest censite: 119; critical: 18; high/P1: 77.
 - Parametri controllo bloccati: `tenant_id`, `tenant_slug`, `studio_id`, `studio_slug`, `user_id`, `api_key`, `token`, `access_token`, `refresh_token`, `redirect`, `redirect_url`, `return_url`, `next`, path filesystem.
@@ -59,6 +59,7 @@ La mappa censisce gli endpoint JSON React sotto `/api/v1/ui` e il relativo presi
 | `POST` | `/api/v1/ui/backup/ripristina` | Backup | P0 | `backup.leggi/esegui` | archivi e verifiche integrita | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `POST` | `/api/v1/ui/backup/verifica` | Backup | P0 | `backup.leggi/esegui` | archivi e verifiche integrita | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `GET` | `/api/v1/ui/bootstrap` | Bootstrap React | P0 | `sessione/API tenant-aware` | menu, feature flag e contesto studio | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
+| `GET` | `/api/v1/ui/calendari/<provider>/avvia-collegamento` | Sincronizzazione calendari | P0 | `admin.configura` | account calendari e feed tenant | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `GET` | `/api/v1/ui/calendari/accounts` | Sincronizzazione calendari | P0 | `admin.configura` | account calendari e feed tenant | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `POST` | `/api/v1/ui/calendari/accounts/<account_id>/disconnect` | Sincronizzazione calendari | P0 | `admin.configura` | account calendari e feed tenant | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `POST` | `/api/v1/ui/calendari/accounts/<account_id>/sync` | Sincronizzazione calendari | P0 | `admin.configura` | account calendari e feed tenant | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
@@ -107,6 +108,8 @@ La mappa censisce gli endpoint JSON React sotto `/api/v1/ui` e il relativo presi
 | `GET` | `/api/v1/ui/fascicoli/<id_fasc>/depositi` | Fascicoli e documenti | P0 | `sessione/API tenant-aware` | fascicoli, documenti e depositi | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `GET` | `/api/v1/ui/fascicoli/<id_fasc>/depositi/<deposito_id>/evidence-pack` | Fascicoli e documenti | P0 | `sessione/API tenant-aware` | fascicoli, documenti e depositi | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `POST` | `/api/v1/ui/fascicoli/<id_fasc>/depositi/<deposito_id>/importa-ricevuta` | Fascicoli e documenti | P0 | `sessione/API tenant-aware` | fascicoli, documenti e depositi | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
+| `GET` | `/api/v1/ui/fascicoli/<id_fasc>/depositi/<deposito_id>/ricevute/<ricevuta_id>/originale` | Fascicoli e documenti | P0 | `sessione/API tenant-aware` | fascicoli, documenti e depositi | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
+| `GET,POST` | `/api/v1/ui/fascicoli/<id_fasc>/depositi/<deposito_id>/ricevute/carica` | Fascicoli e documenti | P0 | `sessione/API tenant-aware` | fascicoli, documenti e depositi | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `GET` | `/api/v1/ui/fascicoli/<id_fasc>/depositi/<deposito_id>/timeline` | Fascicoli e documenti | P0 | `sessione/API tenant-aware` | fascicoli, documenti e depositi | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `POST` | `/api/v1/ui/fascicoli/<id_fasc>/depositi/invia` | Fascicoli e documenti | P0 | `sessione/API tenant-aware` | fascicoli, documenti e depositi | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `POST` | `/api/v1/ui/fascicoli/<id_fasc>/depositi/prepara` | Fascicoli e documenti | P0 | `sessione/API tenant-aware` | fascicoli, documenti e depositi | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
@@ -224,7 +227,7 @@ La mappa censisce gli endpoint JSON React sotto `/api/v1/ui` e il relativo presi
 | `POST` | `/api/v1/ui/incassi-pagamenti/<id_pagamento>/collega` | Incassi e pagamenti | P0 | `fatturazione.leggi/scrivi` | link pagamento e provider | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `POST` | `/api/v1/ui/incassi-pagamenti/<id_pagamento>/link-pagamento` | Incassi e pagamenti | P0 | `fatturazione.leggi/scrivi` | link pagamento e provider | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `POST` | `/api/v1/ui/incassi-pagamenti/<id_pagamento>/stato` | Incassi e pagamenti | P0 | `fatturazione.leggi/scrivi` | link pagamento e provider | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
-| `POST` | `/api/v1/ui/incassi-pagamenti/esporta` | Incassi e pagamenti | P0 | `fatturazione.leggi/scrivi` | link pagamento e provider | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
+| `GET,POST` | `/api/v1/ui/incassi-pagamenti/esporta` | Incassi e pagamenti | P0 | `fatturazione.leggi/scrivi` | link pagamento e provider | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `POST` | `/api/v1/ui/incassi-pagamenti/incasso` | Incassi e pagamenti | P0 | `fatturazione.leggi/scrivi` | link pagamento e provider | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `GET` | `/api/v1/ui/legal-intelligence` | Ricerca legale | P1 | `sessione/API tenant-aware` | fonti e cronologia ricerca | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `GET` | `/api/v1/ui/legal-intelligence/mediazione` | Ricerca legale | P1 | `sessione/API tenant-aware` | fonti e cronologia ricerca | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
@@ -273,6 +276,7 @@ La mappa censisce gli endpoint JSON React sotto `/api/v1/ui` e il relativo presi
 | `POST` | `/api/v1/ui/preventivi/<preventivo_id>/apri-fascicolo` | Preventivi | P0 | `fatturazione.leggi/scrivi` | offerte e conferimenti | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `GET` | `/api/v1/ui/preventivi/conferimento/<id_conferimento>` | Preventivi | P0 | `fatturazione.leggi/scrivi` | offerte e conferimenti | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `POST` | `/api/v1/ui/preventivi/conferimento/<id_conferimento>/stato` | Preventivi | P0 | `fatturazione.leggi/scrivi` | offerte e conferimenti | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
+| `POST` | `/api/v1/ui/preventivi/conferimento/<id_conferimento>/workflow/firma-studio` | Preventivi | P0 | `fatturazione.leggi/scrivi` | offerte e conferimenti | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `GET` | `/api/v1/ui/preventivi/conferimento/nuovo` | Preventivi | P0 | `fatturazione.leggi/scrivi` | offerte e conferimenti | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `POST` | `/api/v1/ui/preventivi/conferimento/nuovo` | Preventivi | P0 | `fatturazione.leggi/scrivi` | offerte e conferimenti | auth, tenant-aware, RBAC dominio, guardrail fase 5 |
 | `GET` | `/api/v1/ui/preventivi/nuovo` | Preventivi | P0 | `fatturazione.leggi/scrivi` | offerte e conferimenti | auth, tenant-aware, RBAC dominio, guardrail fase 5 |

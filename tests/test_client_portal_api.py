@@ -903,3 +903,52 @@ def test_lex_crea_e_ritrova_il_riepilogo_finale_nella_pratica_nativa(tmp_path):
 
         assert ids(prima).isdisjoint(ids(blocchi_seconda))
         assert ids(prima) | ids(blocchi_seconda) == {voce["id"] for voce in riepiloghi()}
+
+
+def test_lex_distingue_l_informativa_corrente_dalla_prova_registrata(tmp_path, monkeypatch):
+    from web.services import client_portal_privacy_testi as testi
+
+    app = _app(tmp_path)
+    _crea_operatore(app)
+    cliente, fascicolo = _seed_cliente_fascicolo(app)
+    with app.test_client() as client:
+        _login(client)
+        token, _ = _create_invite(client, cliente.id, fascicolo.id)
+        base = "/api/v1/ui/client-portal/public"
+        assert client.post(f"{base}/invites/{token}/accept", json={}).status_code == 200
+        headers = {"X-Client-Portal-Token": token}
+        ambito = f"nel Portale Clienti del fascicolo ID {fascicolo.id}"
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        elenco = f"Mostra i consensi privacy {ambito}"
+        corrente = f"Mostra l’informativa privacy corrente {ambito}"
+        schede = lex(elenco)["lex_unified_chat"]["renderer_blocks"]
+        originali = [scheda for scheda in schede if scheda["type"] == "client_card"]
+        assert any(voce["subtitle"] == "Presa visione non registrata" for voce in originali)
+        assert "pagina richiesta non è disponibile" in lex(elenco + " pagina 2")["answer"]
+        assert "un solo fascicolo visibile" in lex(elenco.replace(fascicolo.id, "inesistente"))["answer"]
+        assert "non appartiene alla pratica" in lex(f"Leggi l’informativa registrata del consenso ID inesistente {ambito}")["answer"]
+
+        testo_originario = lex(corrente)["lex_unified_chat"]["renderer_blocks"][0]["text"]
+        consenso = client.post(f"{base}/consents", headers=headers, json={
+            "key": testi.CHIAVE_INFORMATIVA, "accepted": True, "version": "versione-del-browser",
+            "testo_informativa": "testo-manomesso",
+        }).get_json()
+        assert consenso["ok"], consenso
+        assert consenso["item"]["version"] == testi.VERSIONE_INFORMATIVA
+        blocchi = lex(elenco)["lex_unified_chat"]["renderer_blocks"]
+        presa_visione = next(voce for voce in blocchi if voce.get("subtitle") == "Presa visione registrata")
+        assert {"label": "ID consenso", "value": consenso["item"]["id"]} in presa_visione["fields"]
+
+        monkeypatch.setattr(testi, "VERSIONE_INFORMATIVA", "versione-nuova-di-prova")
+        monkeypatch.setattr(testi, "testo_informativa", lambda: "Testo corrente aggiornato")
+        nuovo = lex(corrente)["lex_unified_chat"]["renderer_blocks"][0]
+        assert nuovo["text"] == "Testo corrente aggiornato"
+        prova = lex(presa_visione["actions"][0]["prompt"])["lex_unified_chat"]["renderer_blocks"]
+        assert prova[0]["text"] == testo_originario
+        assert prova[1]["text"] == testi.DICHIARAZIONE_INFORMATIVA
+        assert "testo-manomesso" not in repr(prova)

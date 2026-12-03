@@ -584,3 +584,45 @@ def test_endpoint_testo_bozza_rispetta_fascicolo_cliente_e_bozza(monkeypatch):
     app, salvati = _app_passaggi(monkeypatch, fascicolo=fascicolo, voce=voce, permessi=("fascicoli.leggi",))
     with app.test_client() as client:
         assert client.post(url, json={"html": "x"}).status_code == 403 and salvati == []
+
+
+def test_lex_bozze_prossimi_passi_legge_e_aggiorna_solo_dopo_conferma(ambiente_pdf, tmp_path, monkeypatch):
+    from flask import g
+
+    from lex.http_regole_studio import bozze_passaggi_http_payload, modifica_testo_bozza_passi_http_payload
+
+    runtime, repository, archivio = ambiente_pdf
+    runtime.prepara_bozze_fascicolo("F1", lettura=_lettura_note(), archivio=archivio, oggi=OGGI)
+    documento, = repository.documenti.values()
+    runtime.salva_dall_editor("F1", documento.id, "<p>Testo di collaudo.</p>", autore="avv1")
+    fascicolo = repository.get("F1")
+    fascicolo.titolo = "Fascicolo collaudo"
+    monkeypatch.setattr(repository, "get", lambda fid: fascicolo if fid == "F1" else None)
+    monkeypatch.setattr(repository, "tutti", lambda **_: [fascicolo], raising=False)
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "letture.json")
+    permessi = {"fascicoli.leggi"}
+    g.utente_corrente = SimpleNamespace(id="avv1", username="avv1", ha_permesso=permessi.__contains__)
+
+    elenco = bozze_passaggi_http_payload("Mostra le bozze dei prossimi passi modificate del fascicolo ID F1")
+    scheda = elenco["lex_unified_chat"]["renderer_blocks"][0]
+    assert [a["label"] for a in scheda["actions"]] == ["Leggi il testo della bozza", "Apri il PDF della bozza"]
+    lettura = scheda["actions"][0]["prompt"]
+    assert bozze_passaggi_http_payload(lettura)["lex_unified_chat"]["renderer_blocks"][0]["text"] == "Testo di collaudo."
+    assert "occupa 1 parti" in bozze_passaggi_http_payload(lettura + " parte 2")["answer"]
+
+    base = f"Sostituisci nella bozza dei prossimi passi ID {documento.id} del fascicolo ID F1 il testo "
+    comando = base + "«Testo di collaudo» con «Testo revisionato»"
+    assert "non consente di modificare" in modifica_testo_bozza_passi_http_payload(comando)["answer"]
+    permessi.add("fascicoli.scrivi")
+    assert "coincide" in modifica_testo_bozza_passi_http_payload(base + "«collaudo» con «collaudo»")["answer"]
+    assert "una sola volta" in modifica_testo_bozza_passi_http_payload(base + "«testo assente» con «altro»")["answer"]
+    proposta = modifica_testo_bozza_passi_http_payload(comando)
+    azione = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]
+    assert azione["requires_confirmation"]
+    assert "Testo di collaudo." in _testo_pdf(repository.percorso_documento("F1", documento.id).read_bytes())
+    conferma = azione["prompt"]
+    aggiornato = modifica_testo_bozza_passi_http_payload(conferma)
+    assert "PDF rigenerato" in aggiornato["answer"]
+    assert "Testo revisionato." in _testo_pdf(repository.percorso_documento("F1", documento.id).read_bytes())
+    assert len(repository.documenti) == 1
+    assert "non è più valida" in modifica_testo_bozza_passi_http_payload(conferma)["answer"]

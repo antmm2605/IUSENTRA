@@ -298,3 +298,157 @@ def test_note_non_ipotizzano_la_conseguenza_mentre_manca_la_lettura():
     pannello = PER_ENDPOINT["api_v1_passaggi.fascicolo_passaggi"]
     assert not pannello.memorizzabile(b'{"ok":true,"lettura_in_preparazione":true,"passaggi":[]}')
     assert pannello.memorizzabile(b'{"ok":true,"lettura_in_preparazione":false,"passaggi":[]}')
+
+
+def test_lex_regole_studio_elenca_diario_e_conferma_le_modifiche(repo, tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask, g, session
+
+    from lex.http_regole_studio import modifica_regole_studio_http_payload, regole_studio_http_payload
+
+    termine = _uno(_passaggi(_fascicolo("F1"), scadenze=[_note("S1")]), REGOLA_TERMINE)
+    regola = repo.crea(regola_da_correzione(
+        termine, azione="modifica_valore", ambito="ufficio", campo="ora", valore="12:00",
+        autore_id="avv1", autore_nome="Avv. Collaudo", motivo="Prassi della cancelleria",
+    ))
+    monkeypatch.setattr("web.services.passaggi_runtime.repository_corrente", lambda: repo)
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "letture.json")
+    app = Flask(__name__)
+    app.secret_key = "solo-collaudo-regole"
+
+    with app.test_request_context():
+        session["tenant_slug"] = "studio-a"
+        permessi = set()
+        g.utente_corrente = SimpleNamespace(id="avv1", nome_completo="Avv. Collaudo", ha_permesso=permessi.__contains__)
+        elenco = "Mostra le regole dello studio attive"
+        modifica = f"Modifica la regola dello studio ID {regola.id}; valore = 11:00"
+        assert "non consente di consultare" in regole_studio_http_payload(elenco)["answer"]
+        permessi.add("fascicoli.leggi")
+        schede = regole_studio_http_payload(elenco)["lex_unified_chat"]["renderer_blocks"]
+        diario = schede[0]["actions"][0]["prompt"]
+        assert "1 eventi nel diario" in regole_studio_http_payload(diario)["answer"]
+        assert "Regola dello studio non trovata" in regole_studio_http_payload(
+            "Mostra il diario della regola studio ID inesistente"
+        )["answer"]
+        assert "non consente di modificare" in modifica_regole_studio_http_payload(modifica)["answer"]
+
+        permessi.add("fascicoli.scrivi")
+        proposta = modifica_regole_studio_http_payload(modifica)
+        azione = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]
+        conferma = azione["prompt"]
+        assert azione["requires_confirmation"]
+        assert repo.leggi(regola.id).valore == "12:00"
+        session["tenant_slug"] = "studio-b"
+        assert "non è più valida" in modifica_regole_studio_http_payload(conferma)["answer"]
+        session["tenant_slug"] = "studio-a"
+        assert "Regola dello studio aggiornata" in modifica_regole_studio_http_payload(conferma)["answer"]
+        assert repo.leggi(regola.id).valore == "11:00"
+        assert "non è più valida" in modifica_regole_studio_http_payload(conferma)["answer"]
+
+        doppia = modifica_regole_studio_http_payload(f"Disattiva la regola dello studio ID {regola.id}")
+        conferma_stato = doppia["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert repo.leggi(regola.id).attiva
+        assert "Regola dello studio aggiornata" in modifica_regole_studio_http_payload(conferma_stato)["answer"]
+        assert not repo.leggi(regola.id).attiva
+        assert "0 regole corrispondenti" in regole_studio_http_payload(elenco)["answer"]
+        disattivate = regole_studio_http_payload("Mostra le regole dello studio disattivate")
+        assert "1 regole corrispondenti" in disattivate["answer"]
+        assert [x["evento"] for x in repo.eventi(regola.id)] == ["creata", "modificata", "disattivata"]
+
+
+def test_lex_passaggi_mostra_regola_fonte_e_valore_del_fascicolo_scelto(repo, monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask, g
+
+    from lex.http_regole_studio import passaggi_fascicolo_http_payload
+
+    regola = _regola_ora(repo, "ufficio", valore="12:00")
+    originali = [
+        _uno(_passaggi(_fascicolo("F1"), scadenze=[_note(f"S{n}")]), REGOLA_TERMINE)
+        for n in range(7)
+    ]
+    corretti, _ = applica_regole(originali, repo.attive_per({REGOLA_TERMINE}))
+    visibile = SimpleNamespace(id="F1", titolo="Fascicolo collaudo", id_cliente="C1")
+    riservato = SimpleNamespace(id="F2", titolo="Fascicolo riservato", id_cliente="C2")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(tutti=lambda **_: [visibile, riservato]))
+    monkeypatch.setattr("web.services.clienti_visibilita.clienti_condivisi_con_utente", lambda: {"C1"})
+    letture = []
+
+    def carica(identificativo):
+        letture.append(identificativo)
+        return {"passaggi": [p.come_dizionario() for p in corretti], "lettura_in_preparazione": True}
+
+    monkeypatch.setattr("web.services.passaggi_runtime.payload_passaggi", carica)
+    with Flask(__name__).test_request_context():
+        domanda = "Mostra i passaggi del fascicolo ID F1"
+        assert "non consente di consultare" in passaggi_fascicolo_http_payload(domanda)["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda p: p == "fascicoli.leggi")
+        assert "un solo fascicolo visibile" in passaggi_fascicolo_http_payload(
+            "Mostra i passaggi del fascicolo ID F2"
+        )["answer"]
+        assert letture == []
+
+        esito = passaggi_fascicolo_http_payload(domanda)
+        assert "La lettura documentale è in preparazione" in esito["answer"]
+        blocchi = esito["lex_unified_chat"]["renderer_blocks"]
+        assert len(blocchi[:-1]) == 6
+        scheda = blocchi[0]
+        campi = {f["label"]: f["value"] for f in scheda["fields"]}
+        assert campi["Regola del software"]
+        assert "12:00" in campi.values()
+        assert [v for k, v in campi.items() if k.endswith("prima della correzione")] == ["09:30"]
+        assert f"Mostra il diario della regola studio ID {regola.id}" in [
+            voce.get("prompt") for voce in scheda["actions"]
+        ]
+        pagina_due = blocchi[-1]["items"][-1]["prompt"]
+        ultima = passaggi_fascicolo_http_payload(pagina_due)["lex_unified_chat"]["renderer_blocks"]
+        assert letture == ["F1", "F1"]
+        assert len(ultima[:-1]) == 1
+        assert ultima[-1]["items"][1]["label"] == "Pagina precedente"
+
+
+def test_lex_correzione_passaggio_ricontrolla_fascicolo_e_scrive_nel_registro(repo, tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask, g, session
+
+    from lex.http_regole_studio import correggi_passaggio_http_payload
+
+    termine = _uno(_passaggi(_fascicolo("F1"), scadenze=[_note("S1")]), REGOLA_TERMINE)
+    fascicolo = SimpleNamespace(id="F1", id_cliente="C1")
+    visibili = {"F1": fascicolo}
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: visibili)
+    monkeypatch.setattr("web.services.clienti_visibilita.clienti_condivisi_con_utente", lambda: {"C1"})
+    monkeypatch.setattr("web.services.passaggi_runtime.repository_corrente", lambda: repo)
+    monkeypatch.setattr("web.services.passaggi_runtime.dati_del_fascicolo", lambda _: {"id": "F1"})
+    monkeypatch.setattr("web.services.passaggi_runtime.passaggi_software", lambda _: [termine])
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "letture.json")
+    app = Flask(__name__)
+    app.secret_key = "solo-collaudo-correzione"
+    base = f"Correggi il passaggio chiave {termine.chiave} del fascicolo ID F1; ambito ufficio; azione modifica_valore"
+
+    with app.test_request_context():
+        session["tenant_slug"] = "studio-a"
+        g.utente_corrente = SimpleNamespace(id="u1", nome_completo="Avv. Collaudo", ha_permesso=lambda _: True)
+        assert "Indica un campo del passaggio" in correggi_passaggio_http_payload(base)["answer"]
+        assert "ciascun campo una sola volta" in correggi_passaggio_http_payload(
+            base + "; campo = ora; campo = data"
+        )["answer"]
+        domanda = base + "; campo = ora; valore = 12:00; motivo = Appuntamento della cancelleria"
+        proposta = correggi_passaggio_http_payload(domanda)
+        azione = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]
+        assert azione["requires_confirmation"]
+        assert repo.elenco() == []
+        visibili.clear()
+        assert "fascicolo richiesto non è accessibile" in correggi_passaggio_http_payload(azione["prompt"])["answer"]
+        assert repo.elenco() == []
+
+        visibili[fascicolo.id] = fascicolo
+        ripetuta = correggi_passaggio_http_payload(domanda)
+        conferma = ripetuta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert "Regola dello studio registrata" in correggi_passaggio_http_payload(conferma)["answer"]
+        salvata, = repo.elenco()
+        assert salvata.valore == "12:00" and salvata.campo == "ora" and salvata.ufficio == "Tribunale di Milano"
+        assert "conferma non è più valida" in correggi_passaggio_http_payload(conferma)["answer"]

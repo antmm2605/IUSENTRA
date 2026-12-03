@@ -12,7 +12,7 @@ def riferimento_anagrafica_cliente(question: str) -> str:
 
     testo = normalize_text(question)
     match = re.fullmatch(
-        r"(?:mostra(?:mi)?|leggi(?:mi)?|consulta|dammi) "
+        r"(?:mostra(?:mi)?|leggi(?:mi)?|consulta|dammi|mi dai|mi dati|quali sono) "
         r"(?:(?:tutt[ai] )?(?:la |l |i )?)?"
         r"(?:scheda(?: anagrafica)?|anagrafica|dati(?: anagrafici)?) "
         r"(?:(?:del |della |di )?cliente |di )(.+)", testo,
@@ -45,6 +45,16 @@ _SEZIONI_MIRATE = {
         "data_costituzione", "rappresentante_legale", "cf_rappresentante",
     )),
     "recapiti": ("Recapiti", _GRUPPI["Recapiti"]),
+    "email": ("Email", ("email",)),
+    "e mail": ("Email", ("email",)),
+    "indirizzo email": ("Email", ("email",)),
+    "pec": ("PEC", ("pec",)),
+    "indirizzo pec": ("PEC", ("pec",)),
+    "telefono": ("Telefono", ("telefono",)),
+    "numero di telefono": ("Telefono", ("telefono",)),
+    "cellulare": ("Cellulare", ("cellulare",)),
+    "codice fiscale": ("Codice fiscale", ("codice_fiscale",)),
+    "partita iva": ("Partita IVA", ("partita_iva",)),
     "tag": ("Tag cliente", ("tag",)),
     "note": ("Note della scheda cliente", ("note",)),
     "dati dello studio": ("Dati dello studio", _GRUPPI["Dati dello studio"]),
@@ -56,11 +66,11 @@ def riferimento_sezione_anagrafica(question: str) -> tuple[str, str] | None:
 
     testo = normalize_text(question)
     match = re.fullmatch(
-        r"(?:mostra(?:mi)?|leggi|consulta|dammi) (?:il |i |la |gli |le )?"
-        r"(consenso(?: al trattamento| privacy)?|dati societari|dati dello studio|recapiti|tag|note|indirizzi|residenza|domicilio|sede legale|dati del documento d(?:i)? identita) (?:del|della) cliente (.+)",
+        r"(?:mostra(?:mi)?|leggi|consulta|dammi|mi dai|qual e|quali sono) (?:il |i |la |gli |le |l )?"
+        r"(.+?) (?:del|della) cliente (.+)",
         testo,
     )
-    return (match[2], match[1]) if match else None
+    return (match[2], match[1]) if match and match[1] in _SEZIONI_MIRATE else None
 
 _ETICHETTE = {
     "codice_ateco": "Codice ATECO", "data_costituzione": "Data di costituzione",

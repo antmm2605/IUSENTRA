@@ -193,6 +193,21 @@ def test_assistente_legge_campi_mirati_della_scheda_cliente(tmp_path: Path):
         assert {"label": "Numero", "value": "COLLAUDO123"} in documento["fields"]
         assert {"label": "Data scadenza", "value": "2030-01-30"} in documento["fields"]
 
+        for domanda, campo, valore in (
+            ("Mi dai il numero di telefono", "Telefono", "0966123456"),
+            ("Qual è l’indirizzo PEC", "PEC", "marco.moscato@pec.example.test"),
+            ("Mostra l’email", "Email", "marco.moscato@example.test"),
+            ("Qual è il codice fiscale", "Codice fiscale", cliente.codice_fiscale),
+        ):
+            payload = client.post("/api/assistente/context", json={
+                "question": f"{domanda} del cliente Marco Moscato",
+            }).get_json()
+            assert [blocco["type"] for blocco in payload["lex_unified_chat"]["renderer_blocks"]] == [
+                "client_card", "client_card", "actions",
+            ]
+            assert payload["lex_unified_chat"]["renderer_blocks"][1]["fields"] == [{"label": campo, "value": valore}]
+
+
 
         for richiesta, campi_attesi in (
             ("Mostra le note", [{"label": "Note", "value": "Richiamare al mattino."}]),

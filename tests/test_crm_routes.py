@@ -361,3 +361,73 @@ def test_lex_crea_e_aggiorna_incarico_nativo_con_controllo_revisione(tmp_path, m
         assert "già collegato" in lex(f"Converti incarico in arrivo ID {contatto.id} in cliente")["answer"]
         assert "non è più disponibile" in lex(comando)["answer"]
         assert [c.id for c in clienti.tutti()] == [cliente.id]
+
+
+def test_lex_usa_verifica_aml_e_stati_nativi_con_controllo_revisione(tmp_path, monkeypatch):
+    from lex.http_incarichi_crm import incarichi_crm_http_payload as lex
+
+    app, crm, aml, db = _app(tmp_path)
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "letture.json")
+    lead = crm.nuovo(denominazione="Cliente AML di collaudo")
+    crm.verifica_conflitti(lead.id)
+    da_collegare = crm.nuovo(denominazione="Incarico privo di cliente")
+    crm.converti_in_cliente(lead.id, crea_cliente=lambda _: {"id": "CL-AML-QA"})
+
+    def proponi(domanda):
+        scheda, = lex(domanda)["lex_unified_chat"]["renderer_blocks"]
+        azione, = scheda["actions"]
+        return azione["prompt"]
+
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(id="qa", username="avv.qa", ha_permesso=lambda _p: True)
+        riferimento = f"l’adeguata verifica dell’incarico in arrivo ID {lead.id}"
+        avvia = f"Avvia {riferimento}; "
+        modifica = f"Modifica {riferimento}; "
+        completa = f"Completa {riferimento} con livello "
+        assert "Collega il cliente" in lex(avvia.replace(lead.id, da_collegare.id) + "prestazione: gestione_denaro")["answer"]
+        assert "scheda di adeguata verifica da modificare" in lex(modifica + "note: Prova")["answer"]
+        assert "disponibile" in lex(completa + "rafforzata")["answer"]
+        assert "Indica la prestazione e lo scopo" in lex(avvia + "note: Prova")["answer"]
+        assert "codice della prestazione" in lex(avvia + "prestazione: inesistente; scopo: Prova")["answer"]
+        assert "Indica sì oppure no" in lex(avvia + "prestazione: gestione_denaro; scopo: Prova; cliente pep: forse")["answer"]
+        comando = avvia + "prestazione: gestione_denaro; scopo: Gestione del corrispettivo; titolare: Cliente AML; cliente pep: no"
+        conferma = proponi(comando)
+        assert not aml.per_lead(lead.id)
+        assert "avviata" in lex(conferma)["answer"]
+        assert "non è più disponibile" in lex(conferma)["answer"]
+        verifica, = aml.per_lead(lead.id)
+        assert verifica.cliente_id == "CL-AML-QA"
+        assert "ha già una scheda" in lex(comando)["answer"]
+
+        vecchia = proponi(completa + "ordinaria")
+        assert "aggiornata" in lex(proponi(modifica + "cliente pep: sì; note: Verifica operatore"))["answer"]
+        assert "è cambiata" in lex(vecchia)["answer"]
+        assert "rafforzata" in lex(proponi(completa + "ordinaria"))["answer"].lower()
+        assert "confermata e rinnovo programmato" in lex(proponi(completa + "rafforzata"))["answer"]
+        salvata = aml.get(verifica.id)
+        assert salvata.cliente_pep and salvata.livello_scelto == "RAFFORZATA"
+        assert salvata.scadenza_controllo
+        assert db.conn.execute("SELECT COUNT(*) FROM aml_verifications").fetchone()[0] == 1
+        assert "già completata" in lex(completa + "rafforzata")["answer"]
+
+        stato = f"Cambia lo stato dell’incarico in arrivo ID {da_collegare.id} a "
+        assert "non è disponibile" in lex(stato.replace(da_collegare.id, "inesistente") + "contattato")["answer"]
+        assert "non è riconosciuto" in lex(stato + "sconosciuto")["answer"]
+        assert "già nello stato" in lex(stato + "nuovo")["answer"]
+        assert "motivo della chiusura" in lex(stato + "perso")["answer"]
+        proposta, _ = lex(stato + "contattato")["lex_unified_chat"]["renderer_blocks"]
+        da_rivedere = proposta["actions"][0]["prompt"]
+        assert crm.get(da_collegare.id).stato == "NUOVO"
+        crm.cambia_stato(da_collegare.id, "APPUNTAMENTO")
+        assert "stato dell’incarico è cambiato" in lex(da_rivedere)["answer"]
+        proposta, _ = lex(stato + "perso; motivo: Rinuncia comunicata")["lex_unified_chat"]["renderer_blocks"]
+        esito = lex(proposta["actions"][0]["prompt"])
+        assert "aggiornato" in esito["answer"]
+        chiuso = crm.get(da_collegare.id)
+        assert chiuso.stato == "PERSO" and chiuso.motivo_perso == "Rinuncia comunicata"
+
+        conflitti = f"Verifica i conflitti dell’incarico in arrivo ID {da_collegare.id}"
+        assert "non è disponibile" in lex(conflitti.replace(da_collegare.id, "inesistente"))["answer"]
+        verificato = lex(conflitti)
+        assert "Verifica conflitti registrata nel CRM" in verificato["answer"]
+        assert {"label": "Riscontri", "value": "0"} in verificato["lex_unified_chat"]["renderer_blocks"][0]["fields"]

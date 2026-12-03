@@ -359,3 +359,80 @@ def test_superfici_cliente_fascicolo_e_timesheet_renderizzano_blocchi_operativi(
     assert dashboard.status_code == 200
     html_dashboard = dashboard.get_data(as_text=True)
     _assert_react_shell(html_dashboard)
+
+
+def test_lex_osservabilita_rispetta_ambito_e_sezioni_native(monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask, g
+
+    from lex.orchestrator_http import _harness_http_payload
+    from web.services import react_piattaforma_pagine_sistema as sistema
+
+    snapshot = {
+        "summary": {"status_label": "Degrado registrato", "degraded": True, "errors": 1},
+        "storage": {"default_mode": "SQLITE", "disk_used_percent": 30},
+        "runtime": {"uptime_seconds": 18, "lex": {"first_token": {"avg_ms": 31, "p95_ms": 40}},
+                    "http": {"buckets": [{"bucket": "agenda", "count": 6, "avg_ms": 1, "p95_ms": 2, "max_ms": 3}]}},
+        "alerts": [{"family": "OCR", "normalized_code": "RALLENTAMENTO", "severity": "danger",
+                    "operator_message": "Coda in attesa", "remediation": "Esamina i processi"}],
+        "providers": {"local_ai": {"stato": "Disponibile"}},
+        "ocr": {"in_coda": 8},
+        "product": {"capabilities": [{"label": f"Funzione {n}", "status": "Operativa"} for n in range(10)]},
+    }
+    accessi = []
+
+    def carica():
+        accessi.append(True)
+        return snapshot
+
+    monkeypatch.setattr(sistema, "costruisci_osservabilita", carica)
+    app = Flask(__name__)
+
+    def lex(domanda):
+        return _harness_http_payload(domanda, attachments=[], data={})
+
+    def blocchi(payload):
+        return payload["lex_unified_chat"]["renderer_blocks"]
+
+    domanda = "Mostra l’osservabilità della piattaforma"
+    with app.test_request_context():
+        utente = SimpleNamespace(is_superadmin=False, ha_permesso=lambda _: False)
+        g.utente_corrente = utente
+        assert "richiede un account amministratore" in lex(domanda)["answer"]
+        utente.ha_permesso = lambda p: p == "audit.leggi"
+        assert blocchi(lex(domanda))[0]["items"][0]["href"] == "/registro-attivita"
+        assert accessi == []
+        utente.is_superadmin = True
+
+        prima = lex(domanda)
+        assert prima["query_type"] == "osservabilita_piattaforma"
+        assert blocchi(prima)[-1]["items"][0]["href"] == "/admin/osservabilita"
+        dati_nativi = sistema.osservabilita(snapshot)["sections"][0]["items"]
+        assert blocchi(prima)[0]["fields"] == [
+            {"label": riga["label"], "value": riga["value"]} for riga in dati_nativi if riga["value"]
+        ]
+        avvisi = blocchi(lex(domanda + " avvisi"))
+        assert "RALLENTAMENTO" in avvisi[0]["title"]
+        assert "Coda in attesa" in avvisi[0]["fields"][-1]["value"]
+        endpoint = blocchi(lex(domanda + " endpoint"))[0]
+        assert endpoint["title"] == "agenda"
+        assert {"label": "Campioni", "value": "6"} in endpoint["fields"]
+        assert blocchi(lex(domanda + " ai locale"))[0]["fields"][0]["value"] == "Disponibile"
+        assert blocchi(lex(domanda + " OCR"))[0]["fields"][0]["value"] == "8"
+        funzioni = blocchi(lex(domanda + " funzioni"))
+        assert len(funzioni[:-1]) == 8
+        prossima = funzioni[-1]["items"][-1]["prompt"]
+        assert [riga["title"] for riga in blocchi(lex(prossima))[:-1]] == ["Funzione 8", "Funzione 9"]
+        assert "Ultima pagina disponibile 2" in lex(domanda + " funzioni pagina 3")["answer"]
+
+        snapshot["alerts"] = []
+        assert blocchi(lex(domanda + " avvisi"))[0]["items"]
+        snapshot["runtime"]["http"]["buckets"] = []
+        assert "Nessun campione HTTP" in blocchi(lex(domanda + " endpoint"))[0]["items"][0]
+
+        def indisponibile():
+            raise ValueError("Origine non disponibile di prova")
+
+        monkeypatch.setattr(sistema, "costruisci_osservabilita", indisponibile)
+        assert "non sono disponibili" in lex(domanda)["answer"]

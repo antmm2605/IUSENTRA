@@ -442,6 +442,11 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
         modifica_pianificazioni_http_payload, pianificazioni_http_payload, stato_operativo_pianificazioni_http_payload,
     )
 
+    from .http_osservabilita import osservabilita_http_payload
+
+    if osservabilita := osservabilita_http_payload(question):
+        return osservabilita
+
     if stato_pianificazioni := stato_operativo_pianificazioni_http_payload(question):
         return stato_pianificazioni
 

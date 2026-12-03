@@ -191,6 +191,8 @@ def test_client_portal_videocall_visibile_e_validata(tmp_path: Path):
 
 
 def test_client_portal_invito_cliente_chat_upload_e_consenso(tmp_path: Path):
+    import fitz
+
     app = _app(tmp_path)
     _crea_operatore(app)
     cliente, fascicolo = _seed_cliente_fascicolo(app)
@@ -233,6 +235,17 @@ def test_client_portal_invito_cliente_chat_upload_e_consenso(tmp_path: Path):
         assert consent.status_code == 200
         assert consent.get_json()["ok"] is True
 
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        ambito = f"nel Portale Clienti del fascicolo ID {fascicolo.id}"
+        lettura = f"Mostra la conversazione {ambito}"
+        assert "non contiene messaggi" in lex(lettura)["answer"]
+        assert "non contiene documenti" in lex(f"Elenca i documenti {ambito}")["answer"]
+        assert "1 a 4000 caratteri" in lex(f'Pubblica un messaggio “ ” {ambito}')["answer"]
+
         message = client.post(
             "/api/v1/ui/client-portal/public/messages",
             json={"body": "Buongiorno studio, ho caricato il documento."},
@@ -241,12 +254,18 @@ def test_client_portal_invito_cliente_chat_upload_e_consenso(tmp_path: Path):
         assert message.status_code == 200
         assert message.get_json()["ok"] is True
 
+        with fitz.open() as pdf:
+            pdf.new_page().insert_text(
+                (50, 50), "Documento dimostrativo del portale dello studio.\n"
+                "La relazione contiene un paragrafo di prova per verificare la lettura del documento originale.",
+            )
+            originale = pdf.tobytes()
         request_id = payload["documentRequests"][0]["id"]
         upload = client.post(
             "/api/v1/ui/client-portal/public/documents",
             data={
                 "requestId": request_id,
-                "file": (io.BytesIO(b"%PDF-1.4\ncontenuto"), "../../carta-identita.pdf"),
+                "file": (io.BytesIO(originale), "../../carta-identita.pdf"),
             },
             content_type="multipart/form-data",
             headers={"X-Client-Portal-Token": token},
@@ -262,6 +281,46 @@ def test_client_portal_invito_cliente_chat_upload_e_consenso(tmp_path: Path):
         assert stored_name.endswith("_carta-identita.pdf")
         assert ".." not in stored_name
         assert "/" in stored_name
+
+        documenti = lex(f"Elenca i documenti {ambito}")["lex_unified_chat"]["renderer_blocks"]
+        [scheda] = documenti
+        assert scheda["title"] == "carta-identita.pdf"
+        azioni = {azione["label"]: azione for azione in scheda["actions"]}
+        opened = client.get(azioni["Apri PDF"]["href"])
+        assert opened.data == originale and opened.mimetype == "application/pdf"
+        assert client.get(azioni["Scarica il documento"]["href"]).data == originale
+        testo = lex(azioni["Leggi il testo"]["prompt"])["lex_unified_chat"]["renderer_blocks"]
+        assert "La relazione contiene" in str(testo)
+        riassunto = lex(f'Sintetizza il documento "carta-identita.pdf" {ambito}')
+        assert "documento originale" in str(riassunto["lex_unified_chat"]["renderer_blocks"])
+        assert "Nessun documento" in lex(f"Mostra il documento ID inesistente {ambito}")["answer"]
+        assert "carta-identita.pdf" in lex(f'Apri il documento "carta-identita.pdf" {ambito}')["answer"]
+        for domanda in (lettura, f"Elenca i documenti {ambito}"):
+            errata = lex(domanda.replace(fascicolo.id, "inesistente"))
+            assert "un solo fascicolo visibile" in errata["answer"]
+            assert not errata.get("lex_unified_chat")
+
+        iniziali = lex(lettura)["lex_unified_chat"]["renderer_blocks"]
+        assert "ho caricato il documento" in str(iniziali)
+        testo_risposta = "Ricezione del documento confermata nel collaudo."
+        anteprima = lex(f'Pubblica un messaggio “{testo_risposta}” {ambito}')
+        azione, = anteprima["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        assert "Ricezione del documento" not in str(lex(lettura)["lex_unified_chat"]["renderer_blocks"])
+        assert "Messaggio pubblicato" in lex(azione["prompt"])["answer"]
+        assert "non è più valida" in lex(azione["prompt"])["answer"]
+        corrente = client.get("/api/v1/ui/client-portal/public/dashboard", headers={"X-Client-Portal-Token": token})
+        assert testo_risposta in corrente.get_data(as_text=True)
+        esporta = lex(f"Esporta la conversazione {ambito}")["lex_unified_chat"]["renderer_blocks"][0]
+        scarica = client.get(esporta["actions"][0]["href"])
+        assert scarica.status_code == 200 and testo_risposta in scarica.get_data(as_text=True)
+
+        assert "pagina richiesta non è disponibile" in lex(lettura + " pagina 2")["answer"]
+        assert "pagina richiesta non è disponibile" in lex(f"Elenca i documenti {ambito} pagina 2")["answer"]
+        percorso = portal_db.parent / "uploads" / stored_name
+        assert percorso.read_bytes() == originale
+        percorso.write_bytes(b"Contenuto alterato nel collaudo")
+        assert "L’impronta del file non corrisponde" in lex(azioni["Leggi il testo"]["prompt"])["answer"]
+        assert client.get(azioni["Scarica il documento"]["href"]).status_code != 200
 
 
 def test_client_portal_shell_studio_e_cliente(tmp_path: Path):
@@ -654,3 +713,41 @@ def test_lex_crea_e_revoca_inviti_del_portale_senza_esporre_il_token(tmp_path):
         [scheda_revocata] = lex(elenco)["lex_unified_chat"]["renderer_blocks"]
         assert scheda_revocata["subtitle"] == "Revocato"
         assert "non è più valida" in lex(revoca)["answer"]
+
+
+def test_lex_modifica_impostazioni_del_portale_e_rileva_revisioni(tmp_path):
+    app = _app(tmp_path)
+    _crea_operatore(app)
+
+    with app.test_client() as client:
+        _login(client)
+        nativo = "/api/v1/ui/client-portal/studio/settings"
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def proponi(campi):
+            scheda, = lex(f"Modifica le impostazioni del Portale Clienti {campi}")["lex_unified_chat"]["renderer_blocks"]
+            conferma, = scheda["actions"]
+            assert conferma["requires_confirmation"]
+            return conferma["prompt"]
+
+        prima = client.get(nativo).get_json()["settings"]
+        lettura = "Mostra le impostazioni del Portale Clienti"
+        assert f"{prima['inviteExpiresDays']} giorni" in str(lex(lettura)["lex_unified_chat"]["renderer_blocks"])
+        comando = "Modifica le impostazioni del Portale Clienti "
+        assert "una sola volta" in lex(comando + "durata inviti 20; durata inviti 21")["answer"]
+        assert "attiva o disattiva" in lex(comando + "notifiche email forse")["answer"]
+        vecchia = proponi("durata inviti 23; limite upload 30; notifiche email no")
+        assert client.get(nativo).get_json()["settings"] == prima
+        assert client.post(nativo, json={"inviteExpiresDays": 19}).get_json()["ok"]
+        assert "sono cambiate" in lex(vecchia)["answer"]
+        conferma = proponi("durata inviti 23; limite upload 30; notifiche email no")
+        assert "aggiornate" in lex(conferma)["answer"]
+        valori = client.get(nativo).get_json()["settings"]
+        assert valori["inviteExpiresDays"] == 23 and valori["maxUploadMb"] == 30
+        assert not valori["notifications"]["email"]
+        assert "23 giorni" in str(lex(lettura)["lex_unified_chat"]["renderer_blocks"])
+        assert "non è più valida" in lex(conferma)["answer"]

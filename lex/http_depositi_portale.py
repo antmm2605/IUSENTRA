@@ -27,7 +27,8 @@ _EXCEL_PARTI = re.compile(
 _PREPARA_PDP = re.compile(
     r"\s*(?:prepara(?:mi)?|crea)\s+(?:una bozza di |il )?deposito\s+(?:pdp|penale)\s+atto\s+(.+?)"
     r"\s+con (?:il )?(?:documento|file)\s+(.+?)\s+(?:nel|del) fascicolo\s+([^;]+?)"
-    r"(?:\s*;\s*abilitante(?: ID)?\s+([a-z0-9_-]+))?\s*[.!?]?\s*$",
+    r"(?:\s*;\s*abilitante(?: ID)?\s+([a-z0-9_-]+))?"
+    r"(?:\s*;\s*allegati?(?: ID)?\s+([a-z0-9_-]+(?:\s*,\s*[a-z0-9_-]+)*))?\s*[.!?]?\s*$",
     re.I,
 )
 _CONFERMA_PREPARA_PDP = re.compile(r"\s*conferma preparazione deposito PDP ([a-f0-9]{24})[.!?]?\s*$", re.I)
@@ -751,6 +752,18 @@ def depositi_portale_http_payload(question: str, fascicolo_id: str = "") -> dict
                 return risposta("Indica un documento abilitante distinto, presente nel fascicolo e con impronta registrata.", [fonte])
             file.append({"documentoId": abilitante.id, "ruolo": "abilitante", "oggetto": abilitante.nome})
             impronte_attese[abilitante.id] = abilitante.hash_sha256
+        allegati = []
+        if prepara_pdp[5]:
+            identificativi = [voce.strip().casefold() for voce in prepara_pdp[5].split(",")]
+            disponibili = {d.id.casefold(): d for d in fascicolo.documenti if not d.eliminato_il and d.hash_sha256}
+            allegati = [disponibili.get(identificativo) for identificativo in identificativi]
+            gia_scelti = {voce["documentoId"].casefold() for voce in file}
+            if (len(set(identificativi)) != len(identificativi) or gia_scelti.intersection(identificativi)
+                    or any(allegato is None for allegato in allegati)):
+                return risposta("Indica allegati distinti, presenti nel fascicolo e con impronta registrata.", [fonte])
+            for allegato in allegati:
+                file.append({"documentoId": allegato.id, "ruolo": "allegato", "oggetto": allegato.nome})
+                impronte_attese[allegato.id] = allegato.hash_sha256
         try:
             revisione = revisione_preparazione(fascicolo.id, fascicolo, ufficio, atto.codice, documento["id"])
         except LookupError:
@@ -778,6 +791,7 @@ def depositi_portale_http_payload(question: str, fascicolo_id: str = "") -> dict
         })
         if abilitante_id:
             scheda["fields"].append({"label": "Documento abilitante", "value": abilitante.nome})
+        scheda["fields"].extend({"label": "Allegato", "value": allegato.nome} for allegato in allegati)
         scheda["fields"].append({"label": "Soggetto selezionato", "value": soggetti[0]["nome"] if soggetti else "Da indicare"})
         scheda["actions"] = [{"label": "Conferma preparazione PDP", "kind": "mutation", "requires_confirmation": True,
                              "prompt": f"Conferma preparazione deposito PDP {nonce}"}]

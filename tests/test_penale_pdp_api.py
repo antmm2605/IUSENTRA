@@ -488,17 +488,27 @@ def test_lex_prepara_deposito_pdp_con_abilitante(tmp_path, monkeypatch):
 
     fid, nomina, verbale = _fascicolo(app)
     base = f"/api/v1/ui/penale/fascicoli/{fid}"
-    richiesta = f"Prepara il deposito PDP atto P02 con il documento ID {nomina} del fascicolo ID {fid}; abilitante ID {verbale}"
+    with app.app_context():
+        gestore = app.extensions["core_runtime"]["get_fascicoli"]()
+        allegati = [
+            gestore.aggiungi_documento(fid, nome, TipoDocumento.ALLEGATO, pdf_testo(nome))
+            for nome in ("Memoria.pdf", "Ricevuta.pdf")
+        ]
+    richiesta_base = f"Prepara il deposito PDP atto P02 con il documento ID {nomina} del fascicolo ID {fid}; abilitante ID {verbale}"
+    richiesta = richiesta_base + "; allegati ID " + ", ".join(doc.id for doc in allegati)
     with app.test_client() as client:
         assert client.get(base, headers=H).get_json()["soggetti"]
         def lex(question):
             return client.post("/api/v1/ui/test-lex-pdp-abilitante", headers=H, json={"question": question}).get_json()
 
         assert "documento abilitante distinto" in lex(richiesta.replace(verbale, nomina))["answer"]
+        for identificativi in ("inesistente", verbale, f"{allegati[0].id}, {allegati[0].id}"):
+            assert "Indica allegati distinti" in lex(richiesta_base + "; allegati ID " + identificativi)["answer"]
 
         def proponi():
             scheda = lex(richiesta)["lex_unified_chat"]["renderer_blocks"][0]
             assert any(campo["label"] == "Documento abilitante" for campo in scheda["fields"])
+            assert [campo["value"] for campo in scheda["fields"] if campo["label"] == "Allegato"] == [doc.nome for doc in allegati]
             return scheda["actions"][0]["prompt"]
 
         conferma = proponi()
@@ -506,12 +516,18 @@ def test_lex_prepara_deposito_pdp_con_abilitante(tmp_path, monkeypatch):
 
         def alterato(fid, documento):
             nome, contenuto = leggi(fid, documento)
-            return nome, contenuto + b"\n% cambia\n" if documento == verbale else contenuto
+            return nome, contenuto + b"\n% cambia\n" if documento == alterato_id else contenuto
 
-        with monkeypatch.context() as modificato:
-            modificato.setattr(penale_pdp_depositi, "_leggi", alterato)
-            assert "Un documento del deposito è cambiato" in lex(conferma)["answer"]
+        for alterato_id in (verbale, allegati[1].id):
+            with monkeypatch.context() as modificato:
+                modificato.setattr(penale_pdp_depositi, "_leggi", alterato)
+                assert "Un documento del deposito è cambiato" in lex(conferma)["answer"]
+            conferma = proponi()
         assert not client.get(base, headers=H).get_json()["depositi"]
-        assert "salvata in IUSENTRA" in lex(proponi())["answer"]
+        assert "salvata in IUSENTRA" in lex(conferma)["answer"]
+        assert "non è più disponibile" in lex(conferma)["answer"]
         [pronto] = client.get(base, headers=H).get_json()["depositi"]
         assert pronto["stato"] == "PRONTO"
+        assert {(voce["documentoId"], voce["ruolo"]) for voce in pronto["file"]} == {
+            (nomina, "principale"), (verbale, "abilitante"), *((doc.id, "allegato") for doc in allegati),
+        }

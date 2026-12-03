@@ -1,0 +1,1 @@
+import{en as e}from"./lettura-fascicolo-BjQC4yhu.js";import{t}from"./LegalSkillsProfilePage-UtpDT31h.js";var n=e();function r(){return(0,n.jsx)(t,{})}export{r as ColdStartInterviewPage};

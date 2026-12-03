@@ -398,3 +398,12 @@ test('gli esempi di Lex seguono la scheda delle impostazioni richiesta', async (
   assert.ok(esempiLexPerModulo('/impostazioni?tab=ignota', senzaPermessi)
     .includes('Mostra il riepilogo delle impostazioni dello studio'))
 })
+
+test('Lex apre il riscontro PolisWeb dai suggerimenti del fascicolo e della chat operativa', async () => {
+  const { esempiLexPerModulo } = await import('../../frontend/src/studioLexExamples.ts')
+  const verificaSentenza = 'Verifica la sentenza del cliente {cliente} RG {numero}/{anno} presso {ufficio giudiziario} con PolisWeb'
+  const utenteLex = permesso => ['ai.usa', 'clienti.leggi', 'fascicoli.leggi'].includes(permesso)
+  assert.ok(esempiLexPerModulo('/lex-operativo', utenteLex).includes(verificaSentenza))
+  assert.ok(esempiLexPerModulo('/fascicoli', permesso => permesso === 'fascicoli.leggi').includes(verificaSentenza))
+  assert.ok(!esempiLexPerModulo('/lex-operativo', permesso => permesso === 'ai.usa').includes(verificaSentenza))
+})

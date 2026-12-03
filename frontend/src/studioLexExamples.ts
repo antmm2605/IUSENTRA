@@ -13,6 +13,8 @@ const pianoGiorno = [...agenda, ...scadenze]
 const udienze = [...agenda, ...fascicoli]
 const scriveUdienze = [...scriveAgenda, ...fascicoli]
 
+const verificaSentenza = 'Verifica la sentenza del cliente {cliente} RG {numero}/{anno} presso {ufficio giudiziario} con PolisWeb'
+
 const esempiCartellaCliente: readonly Esempio[] = [
   { testo: 'Mostra la scheda anagrafica del cliente ID {id cliente}', permessi: ['clienti.leggi'] },
   { testo: 'Mostra i documenti d’identità del cliente ID {id cliente}', permessi: ['clienti.leggi', ...fascicoli] },
@@ -29,6 +31,7 @@ const esempi: Readonly<Record<string, readonly Esempio[]>> = {
   '/lex-operativo': [
     { testo: 'Genera una procura alle liti per {cliente}', permessi: ['ai.usa', 'clienti.leggi'] },
     { testo: 'Mostra la sentenza del cliente {cliente} RG {numero}/{anno} presso {ufficio giudiziario}', permessi: ['ai.usa', 'clienti.leggi', ...fascicoli] },
+    { testo: verificaSentenza, permessi: ['ai.usa', 'clienti.leggi', ...fascicoli] },
   ],
   '/sito-studio': [
     { testo: 'Mostra i contenuti del sito dello studio', permessi: ['admin.configura'] },
@@ -322,6 +325,7 @@ const esempi: Readonly<Record<string, readonly Esempio[]>> = {
   '/fascicoli': [
     { testo: 'Mostrami la sentenza del cliente {cliente} RG {numero}/{anno} presso {ufficio giudiziario}', permessi: fascicoli },
     { testo: 'Fammi una sintesi della sentenza del cliente {cliente} RG {numero}/{anno} presso {ufficio giudiziario}', permessi: fascicoli },
+    { testo: verificaSentenza, permessi: fascicoli },
     { testo: 'Elenca le sentenze archiviate del fascicolo ID {id fascicolo}', permessi: fascicoli },
     { testo: 'Elenca le sentenze allegate del fascicolo ID {id fascicolo}', permessi: [...fascicoli, 'messaggi.leggi'] },
     { testo: 'Mostra le udienze e scadenze del fascicolo RG {numero}/{anno} presso {ufficio giudiziario}', permessi: udienze },

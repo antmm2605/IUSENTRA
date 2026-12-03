@@ -15,6 +15,7 @@ import subprocess
 import sys
 import tarfile
 import tempfile
+import time
 from datetime import UTC, datetime
 from contextlib import chdir
 from fractions import Fraction
@@ -267,10 +268,29 @@ def download_shards(repo: str, run_id: int, family: str, destination: Path, atte
     else:
         raise ValueError("Registro degli artefatti oltre il limite di acquisizione governata")
     names = select_artifact_names(artifacts, family, attempt)
-    command = ["gh", "run", "download", str(run_id), "--repo", repo, "--dir", str(destination)]
+    destination.mkdir(parents=True, exist_ok=True)
     for name in names:
-        command.extend(["--name", name])
-    subprocess.run(command, check=True)
+        for pause in (3, 10, None):
+            with tempfile.TemporaryDirectory(prefix="download-", dir=destination) as temporary:
+                staging = Path(temporary) / "dati"
+                command = ["gh", "run", "download", str(run_id), "--repo", repo,
+                           "--dir", str(staging), "--name", name]
+                try:
+                    result = subprocess.run(command, capture_output=True, text=True, timeout=40)
+                    if result.returncode == 0:
+                        if not staging.is_dir():
+                            raise ValueError(f"Archivio scaricato senza contenuto: {name}")
+                        staging.rename(destination / name)
+                        break
+                    transient = re.search(r"HTTP (?:429|5\d{2})\b", result.stderr)
+                    if not transient:
+                        raise ValueError(f"Download di {name} rifiutato da GitHub (codice {result.returncode})")
+                except subprocess.TimeoutExpired:
+                    pass
+                if pause is None:
+                    raise ValueError(f"Download di {name} non riuscito dopo tre tentativi")
+                print(f"Download temporaneamente indisponibile per {name}, nuovo tentativo tra {pause} s.", flush=True)
+                time.sleep(pause)
 
 
 DEPLOY_ACCEPTANCE_STEPS = frozenset({

@@ -273,6 +273,33 @@ def test_coverage_original_artifacts_and_missing_or_ambiguous_records():
         select_artifact_names(artifacts + [artifacts[0]], "coverage-critical", 1)
 
 
+def test_download_shards_ritenta_solo_lo_shard_con_errore_temporaneo(tmp_path, monkeypatch):
+    from subprocess import CompletedProcess
+    from tools import check_critical_coverage_regression as gate
+
+    artifacts = [{"name": f"coverage-critical-{numero}-attempt-1"} for numero in range(1, 13)]
+    monkeypatch.setattr(gate, "github_json", lambda *_args: {"artifacts": artifacts, "total_count": len(artifacts)})
+    chiamate, attese = [], []
+    monkeypatch.setattr(gate.time, "sleep", attese.append)
+
+    def download(command, **kwargs):
+        name = command[command.index("--name") + 1]
+        chiamate.append(name)
+        if name == artifacts[2]["name"] and chiamate.count(name) == 1:
+            return CompletedProcess(command, 1, stderr="HTTP 503: Egress is over the account limit.")
+        directory = Path(command[command.index("--dir") + 1])
+        directory.mkdir()
+        shard = name.split("-")[2]
+        (directory / f".coverage.critical.{shard}").write_bytes(b"misura")
+        return CompletedProcess(command, 0, stderr="")
+
+    monkeypatch.setattr(gate.subprocess, "run", download)
+    gate.download_shards("studio/progetto", 42, "coverage-critical", tmp_path, 1)
+    assert len(collect_shards(tmp_path)) == 12
+    assert len(chiamate) == 13 and attese == [3]
+    assert chiamate.count(artifacts[2]["name"]) == 2
+
+
 def test_critical_coverage_gate_uses_governed_config():
     workflow = Path(".github/workflows/ci.yml").read_text(encoding="utf-8")
     assert "tests/test_lex_docling_parser.py" in workflow

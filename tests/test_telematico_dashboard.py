@@ -401,3 +401,56 @@ def test_lex_catalogo_sigit_mostra_le_corti_e_le_voci_tributarie():
         assert corte["actions"][0]["href"] == sede("PBA")["fonte"]
         allegati = panoramica_pat_ptt_http_payload("Mostra il catalogo PTT allegati cerca atto impugnato")
         assert any(riga.get("title") == "ATTO IMPUGNATO" for riga in allegati["lex_unified_chat"]["renderer_blocks"])
+
+
+def test_lex_centro_telematico_e_catalogo_pat_usano_i_dati_nativi(tmp_path):
+    import csv
+    from io import StringIO
+
+    from pct.storage import StudioDB
+    from pct.tenant import GestioneTenant
+    from tests.test_lex_assistente_context_real_requests import _login, _seed_studio_con_moscato
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    fascicoli = GestioneFascicoli(db_path=percorsi["FASCICOLI_DB"], documents_dir=percorsi["FASCICOLI_DOCS"],
+                                 studio_db=StudioDB.get(percorsi["STUDIO_DB"]))
+    pratica = fascicoli.nuovo("Ricorso amministrativo demo", TipoFascicolo.AMMINISTRATIVO,
+                              tribunale="TAR Lazio", numero_rg="876", anno_rg=2026)
+    fascicolo_id = pratica.id
+    fascicoli.aggiorna(fascicolo_id, source="PAT", source_external_id="TAR-LAZIO:876:2026:RICORSO")
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        nativo = client.get("/api/v1/ui/telematico").get_json()
+        centro = lex("Mostra il Centro Servizi Telematici")
+        assert centro["query_type"] == "centro_telematico"
+        schede = centro["lex_unified_chat"]["renderer_blocks"]
+        assert {voce["label"] for voce in nativo["channels"]} <= {scheda["title"] for scheda in schede}
+        pat = lex("Mostra la cabina telematica PAT")
+        assert "PAT / SIGA" in str(pat["lex_unified_chat"]["renderer_blocks"])
+        assert "PDP Penale" not in str(pat["lex_unified_chat"]["renderer_blocks"])
+        assert lex("Mostra la cabina telematica PAT import incompleti")["query_type"] == "centro_telematico"
+
+        cerca = "archivio telematico PAT cerca Ricorso amministrativo"
+        filtrato = lex(f"Mostra l’{cerca}")
+        assert filtrato["query_type"] == "catalogo_telematico"
+        intestazione, pratica = filtrato["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Risultati", "value": "1"} in intestazione["fields"]
+        assert fascicolo_id in pratica["actions"][0]["href"]
+        assert "Nessun risultato" in lex("Mostra l’archivio telematico PAT cerca nome inesistente")["answer"]
+
+        esportato = lex(f"Esporta l’{cerca}")
+        assert "CSV pronto con 1" in esportato["answer"]
+        scheda, = esportato["lex_unified_chat"]["renderer_blocks"]
+        url = next(azione["href"] for azione in scheda["actions"] if azione["label"].startswith("Scarica CSV"))
+        download = client.get(url)
+        assert download.status_code == 200
+        righe = list(csv.reader(StringIO(download.data.decode("utf-8-sig")), delimiter=";"))
+        assert len(righe) == 2 and righe[1][:3] == [pratica["title"], "TAR Lazio · RG 876/2026", "PAT / SIGA"]

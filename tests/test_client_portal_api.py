@@ -751,3 +751,52 @@ def test_lex_modifica_impostazioni_del_portale_e_rileva_revisioni(tmp_path):
         assert not valori["notifications"]["email"]
         assert "23 giorni" in str(lex(lettura)["lex_unified_chat"]["renderer_blocks"])
         assert "non è più valida" in lex(conferma)["answer"]
+
+
+def test_lex_legge_le_risposte_pubblicate_e_i_sondaggi_della_pratica(tmp_path):
+    app = _app(tmp_path)
+    _crea_operatore(app)
+    cliente, fascicolo = _seed_cliente_fascicolo(app)
+
+    with app.test_client() as client:
+        _login(client)
+        token, _ = _create_invite(client, cliente.id, fascicolo.id)
+        base = "/api/v1/ui/client-portal/public"
+        assert client.post(f"{base}/invites/{token}/accept", json={}).status_code == 200
+        headers = {"X-Client-Portal-Token": token}
+        cruscotto = client.get(f"{base}/dashboard", headers=headers).get_json()
+        questionario, = cruscotto["questionnaires"]
+        ambito = f"nel Portale Clienti del fascicolo ID {fascicolo.id}"
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        elenco = f"Mostra i questionari {ambito}"
+        sondaggi = f"Mostra i sondaggi {ambito}"
+        assert "Nessun sondaggio" in lex(sondaggi)["answer"]
+        scheda, = lex(elenco)["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == questionario["title"]
+        prompt = scheda["actions"][0]["prompt"]
+        assert "Risposta assente." in str(lex(prompt)["lex_unified_chat"]["renderer_blocks"])
+        assert "non appartiene alla pratica" in lex(prompt.replace(questionario["id"], "inesistente"))["answer"]
+        assert "pagina richiesta non è disponibile" in lex(elenco + " pagina 2")["answer"]
+
+        risultato = client.post(f"{base}/questionnaires/{questionario['id']}", headers=headers, json={
+            "responses": {"obiettivo": "Ottenere copia del contratto", "nota": "Originale disponibile"},
+        }).get_json()
+        assert risultato["ok"], risultato
+        blocchi = lex(prompt)["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Stato", "value": "Inviato"} in blocchi[0]["fields"]
+        assert {voce["text"] for voce in blocchi if voce["type"] == "document_text"} == {
+            "Ottenere copia del contratto", "Risposta assente.", "Originale disponibile",
+        }
+
+        risultato = client.post(f"{base}/surveys", headers=headers, json={
+            "rating": 4, "comment": "Il quadro cronologico è chiaro.",
+        }).get_json()
+        assert risultato["ok"], risultato
+        sondaggio, = lex(sondaggi)["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Valutazione", "value": "4 su 5"} in sondaggio["fields"]
+        assert {"label": "Commento", "value": "Il quadro cronologico è chiaro."} in sondaggio["fields"]

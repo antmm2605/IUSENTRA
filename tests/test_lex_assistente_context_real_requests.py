@@ -4525,3 +4525,56 @@ def test_lex_distingue_catalogo_polisweb_pdf_archiviato_e_originale_da_verificar
         campi = {f["label"]: f["value"] for f in allineamento["fields"]}
         assert campi["Riscontro del documento"] == "Corrispondenza nel catalogo acquisito"
         assert campi["Confronto con l’originale ministeriale"] == "Confronto dei byte da eseguire"
+
+
+def test_lex_dettagli_agenda_e_scadenziario_scelgono_il_fascicolo_esatto(tmp_path):
+    from pct.agenda import Agenda, TipoAppuntamento
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.scadenziario import GestioneScadenziario, TipoTermine
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(percorsi["STUDIO_DB"])
+    fascicoli = GestioneFascicoli(
+        db_path=percorsi["FASCICOLI_DB"], documents_dir=percorsi["FASCICOLI_DOCS"], studio_db=db,
+    )
+    agenda = Agenda(db_path=percorsi["AGENDA_DB"], studio_db=db)
+    termini = GestioneScadenziario(db_path=percorsi["SCADENZIARIO_DB"], studio_db=db)
+    righe = {}
+    for giorno, citta in enumerate(("Palmi", "Reggio Calabria"), 21):
+        pratica = fascicoli.nuovo(f"Fascicolo {citta}", TipoFascicolo.CIVILE,
+                                  numero_rg="881", anno_rg=2026, tribunale=f"Tribunale di {citta}")
+        evento = agenda.aggiungi("Esame istruttorio", TipoAppuntamento.UDIENZA, f"2027-01-{giorno}T11:00",
+                                 durata_minuti=60, luogo=f"Aula {citta}", id_fascicolo=pratica.id)
+        scadenza = termini.nuova("Deposito memoria", TipoTermine.DEPOSITO_MEMORIA, "2027-01-19",
+                                 id_fascicolo=pratica.id, note=f"Nota {citta}")
+        righe[citta] = pratica, evento, scadenza
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(domanda):
+            response = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]})
+            assert response.status_code == 200
+            evento = next(riga for riga in response.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(evento[6:])["payload"]
+
+        pratica, evento, scadenza = righe["Palmi"]
+        for comando, richiesta_id, tipo, atteso, indirizzo in [
+            ("Mostra i dettagli dell’udienza Esame istruttorio", f"Mostra l’udienza ID {evento.id}",
+             "dettaglio_appuntamento", "Aula Palmi", f"/agenda/{evento.id}"),
+            ("Mostra i dettagli della scadenza Deposito memoria", f"Mostra la scadenza ID {scadenza.id}",
+             "dettaglio_scadenza", "Nota Palmi", f"/scadenziario/{scadenza.id}"),
+        ]:
+            ambiguo = chat(comando)
+            assert "Più" in ambiguo["answer"] and not ambiguo.get("lex_unified_chat")
+            esito = chat(f"{comando} del fascicolo ID {pratica.id}")
+            assert esito["query_type"] == tipo
+            blocchi = esito["lex_unified_chat"]["renderer_blocks"]
+            assert atteso in str(blocchi) and "Reggio Calabria" not in str(blocchi)
+            assert indirizzo in str(blocchi)
+            assert atteso in str(chat(richiesta_id)["lex_unified_chat"]["renderer_blocks"])
+            altro_fascicolo = righe["Reggio Calabria"][0].id
+            negato = chat(f"{richiesta_id} del fascicolo ID {altro_fascicolo}")
+            assert "Non ho trovato" in negato["answer"] and not negato.get("lex_unified_chat")

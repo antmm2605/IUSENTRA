@@ -553,6 +553,19 @@ def test_identita_richiede_consenso_poi_upload_e_review(tmp_path: Path):
         + len([item for item in dashboard_payload["questionnaires"] if item.get("status") == "aperto"])
     )
 
+    def lex(domanda):
+        risposta = client.post("/api/assistente/context", json={"question": domanda})
+        assert risposta.status_code == 200
+        return risposta.get_json()
+
+    ambito = f"nel Portale Clienti del fascicolo ID {fascicolo.id}"
+    respingi = f"Respingi il documento ID {secondo_id} {ambito}; nota Da verificare"
+    assert "non risulta nella pratica" in lex(respingi.replace(secondo_id, "inesistente"))["answer"]
+    assert "un solo fascicolo" in lex(respingi.replace(fascicolo.id, "inesistente"))["answer"]
+    assert "fino a 1000 caratteri" in lex(respingi + "a" * 1001)["answer"]
+    anteprima = lex(respingi)["lex_unified_chat"]["renderer_blocks"][0]
+    conferma_superata = anteprima["actions"][1]["prompt"]
+
     review = client.post(
         f"/api/v1/ui/client-portal/studio/documents/{secondo_id}/review",
         json={"decision": "approvato", "note": "Documento leggibile."},
@@ -567,6 +580,20 @@ def test_identita_richiede_consenso_poi_upload_e_review(tmp_path: Path):
     )
     assert identity_request_approvata["status"] == "approvato"
     assert identity_request_approvata["document_status"] == "approvato"
+    assert "documento o la pratica sono cambiati" in lex(conferma_superata)["answer"]
+
+    terzo = _upload().get_json()["item"]
+    assert terzo["status"] == "in_revisione"
+    approva = f"Approva il documento ID {terzo['id']} {ambito}; nota Originale leggibile"
+    scheda, = lex(approva)["lex_unified_chat"]["renderer_blocks"]
+    originale = client.get(scheda["actions"][0]["href"])
+    assert originale.status_code == 200 and originale.data == JPEG_1PX
+    conferma = scheda["actions"][1]["prompt"]
+    assert "approvato nel Portale Clienti" in lex(conferma)["answer"]
+    assert "non è più valida" in lex(conferma)["answer"]
+    with sqlite3.connect(_portal_db_path(tmp_path)) as conn:
+        riga = conn.execute("SELECT status, review_note FROM client_portal_documents WHERE id = ?", (terzo["id"],)).fetchone()
+    assert riga == ("approvato", "Originale leggibile")
 
     formato = client.post(
         "/api/v1/ui/client-portal/public/signing/identity-document",

@@ -242,3 +242,22 @@ def test_link_requires_its_real_invoice_and_prevents_deleting_that_draft(payment
         delete_draft(payment_database, invoice.id, parcella_revision(invoice))
     assert payment_database.conn.execute('SELECT id FROM parcelle WHERE id=?', (invoice.id,)).fetchone()
     assert ledger.get_by_id(link.id).stato == 'ATTESO'
+
+
+def test_failure_confirmation_rejects_an_edited_link_even_while_pending(payment_database, tmp_path):
+    ledger = manager(payment_database, tmp_path)
+    link = new_link(ledger)
+    old_revision = ledger.get_by_id(link.id).revisione()
+    payload = json.loads(payment_database.conn.execute('SELECT dati_json FROM payment_links WHERE id=?', (link.id,)).fetchone()[0])
+    payload['note'] = 'Modifica registrata dopo la proposta'
+    payment_database.conn.execute('UPDATE payment_links SET dati_json=? WHERE id=?', (json.dumps(payload), link.id))
+    (payment_database.raw_conn if getattr(payment_database, 'backend_kind', '') == 'postgresql' else payment_database.conn).commit()
+
+    with pytest.raises(PaymentLinkConflict, match='collegamento è cambiato'):
+        ledger.segna_fallito(link.id, expected_state='ATTESO', expected_link_revision=old_revision)
+    current = ledger.get_by_id(link.id)
+    assert current.stato == 'ATTESO'
+    assert current.note == payload['note']
+
+    ledger.segna_fallito(link.id, expected_state='ATTESO', expected_link_revision=current.revisione())
+    assert ledger.get_by_id(link.id).stato == 'FALLITO'

@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import hashlib
 import hmac
+import hashlib
 import json
 import os
 import secrets
@@ -186,6 +187,10 @@ class LinkPagamento:
 
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)
+
+    def revisione(self) -> str:
+        testo = json.dumps(self.to_dict(), sort_keys=True, ensure_ascii=False)
+        return hashlib.sha256(testo.encode()).hexdigest()
 
     @staticmethod
     def from_dict(d: Dict[str, Any]) -> "LinkPagamento":
@@ -421,9 +426,12 @@ class GestionePagamenti:
                     setattr(lp, key, value)
                 raise
 
-    def segna_fallito(self, id_link: str, provider: str = "", *, expected_state: str = ""):
+    def segna_fallito(
+        self, id_link: str, provider: str = "", *, expected_state: str = "", expected_link_revision: str = "",
+    ):
         lp = self.get_by_id(id_link)
-        if expected_state and (lp is None or lp.stato != expected_state):
+        if ((expected_state and (lp is None or lp.stato != expected_state))
+                or (expected_link_revision and (lp is None or lp.revisione() != expected_link_revision))):
             from pct.payment_links_sql import PaymentLinkConflict
 
             raise PaymentLinkConflict("Il collegamento è cambiato. Verifica lo stato aggiornato.")

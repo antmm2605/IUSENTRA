@@ -537,6 +537,7 @@ def update_react_pagamento_status(
     payload: dict[str, Any],
     ip_address: str,
     get_fascicoli: Callable[[], Any] | None = None,
+    expected_link_revision: str = "",
 ) -> tuple[dict[str, Any], int]:
     allowed = {"stato", "metodo_pagamento", "note", "expected_revision", "expected_state"}
     unknown = sorted(set(payload) - allowed)
@@ -570,7 +571,8 @@ def update_react_pagamento_status(
         if atteso != "ATTESO" or _enum(getattr(row, "stato", "")) != atteso:
             return _json_error("Il collegamento è cambiato. Verifica lo stato aggiornato.", {"stato": "Il link deve risultare atteso."}, status=409)
         try:
-            manager.segna_fallito(payment_id, method, expected_state=atteso)
+            precondizioni = {"expected_link_revision": expected_link_revision} if expected_link_revision else {}
+            manager.segna_fallito(payment_id, method, expected_state=atteso, **precondizioni)
         except PaymentLinkConflict as exc:
             return _json_error(str(exc), {"stato": str(exc)}, status=409)
     _audit(get_utenti, current_user, "pagamenti.stato", payment_id, f"stato={state}", ip_address)

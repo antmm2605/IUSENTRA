@@ -4905,3 +4905,75 @@ def test_lex_modifica_soggetto_preservando_identita_e_collegamenti(tmp_path):
         assert salvato.note == "Valore aggiornato dallo studio"
         assert salvato.tag == ["revisione", "collaudo"]
         assert "non è più valida" in lex(conferma)["answer"]
+
+
+def test_lex_conferma_solo_il_collegamento_di_pagamento_esatto_e_ancora_atteso(tmp_path):
+    from pct.clienti import GestioneClienti, TipoCliente
+    from pct.fatturazione import GestioneFatturazione, VoceParcella
+    from pct.pagamenti import GestionePagamenti
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    anagrafiche = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db)
+    cliente, = anagrafiche.tutti()
+    altro_cliente = anagrafiche.nuovo(TipoCliente.PERSONA_FISICA, nome="Piero", cognome="Collaudo")
+    fatture = GestioneFatturazione(db_path=paths["FATTURAZIONE_DB"], studio_db=db)
+    pagamenti = GestionePagamenti(paths["PAGAMENTI_DIR"], studio_db=db)
+
+    def crea_link(anagrafica, importo, causale):
+        parcella = fatture.crea(id_cliente=anagrafica.id, voci=[VoceParcella(descrizione=causale, prezzo_unitario=importo)])
+        return pagamenti.crea_link(parcella.id, anagrafica.id, parcella.netto_a_pagare, causale)
+
+    primo = crea_link(cliente, 42.50, "Rimborso collaudo")
+    secondo = crea_link(cliente, 13.00, "Diritti collaudo")
+    nascosto = crea_link(altro_cliente, 80.00, "Non visibile")
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def prepara(link):
+            risposta = lex(f"Segna il link di pagamento ID {link.id} del cliente ID {cliente.id} come fallito")
+            actions = risposta["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+            assert link.token not in repr(risposta)
+            return next(azione["prompt"] for azione in actions if azione.get("requires_confirmation"))
+
+        def stato(link):
+            gestore = GestionePagamenti(paths["PAGAMENTI_DIR"], studio_db=db)
+            return next(item.stato for item in gestore.tutti_link() if item.id == link.id)
+
+        comando = "Mostra i link di pagamento attesi del cliente Marco Moscato"
+        elenco = lex(comando)
+        assert primo.id in repr(elenco) and secondo.id in repr(elenco)
+        assert nascosto.id not in repr(elenco)
+        assert primo.token not in repr(elenco)
+        assert "disponibili in 1 pagine" in lex(comando + " pagina 2")["answer"]
+        assert "Non risultano" in lex(f"Mostra il link di pagamento ID {nascosto.id} del cliente ID {cliente.id}")["answer"]
+        assert "un solo cliente" in lex("Mostra i link di pagamento del cliente Inesistente")["answer"]
+
+        vecchia = prepara(secondo)
+        nativo = client.post(f"/api/v1/ui/incassi-pagamenti/{secondo.id}/stato", json={
+            "stato": "FALLITO", "expected_state": "ATTESO",
+        })
+        assert nativo.status_code == 200 and nativo.get_json()["ok"]
+        assert "collegamento è cambiato" in lex(vecchia)["answer"]
+
+        proposta = prepara(primo)
+        assert stato(primo) == "ATTESO"
+        assert "segnato come fallito" in lex(proposta)["answer"]
+        assert stato(primo) == "FALLITO" and stato(secondo) == "FALLITO" and stato(nascosto) == "ATTESO"
+        assert "non è più valida" in lex(proposta)["answer"]
+        assert "un link atteso" in lex(f"Segna il link di pagamento ID {primo.id} come fallito")["answer"]
+        esportazione = lex(f"Esporta i link di pagamento ID {primo.id} del cliente ID {cliente.id} in CSV")
+        href = esportazione["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        csv = client.get(href)
+        assert csv.status_code == 200 and csv.mimetype == "text/csv"
+        contenuto = csv.get_data(as_text=True)
+        assert primo.descrizione in contenuto and secondo.descrizione not in contenuto
+        assert primo.token not in contenuto

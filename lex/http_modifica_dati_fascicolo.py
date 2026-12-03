@@ -23,10 +23,31 @@ _CAMPI = {
     "testo_personalizzabile_1": "Testo personalizzabile 1", "testo_personalizzabile_2": "Testo personalizzabile 2",
 }
 _RICHIESTA = re.compile(
-    r"(?:modifica|aggiorna) (?:i )?dati del fascicolo id ([a-z0-9_-]{1,100})(?:\s+(\{[\s\S]*\}))?[.!?]?",
+    r"(?:modifica|aggiorna) (?:i )?dati del fascicolo id ([a-z0-9_-]{1,100})(?:\s+(\{[\s\S]*\})|\s*;\s*([\s\S]+))?[.!?]?",
     re.I,
 )
 _CONFERMA = re.compile(r"conferma aggiornamento dati fascicolo ([a-f0-9]{24})[.!?]?", re.I)
+
+
+_CAMPI_TESTO = {
+    **{campo.replace("_", " "): campo for campo in _CAMPI},
+    **{etichetta.casefold(): campo for campo, etichetta in _CAMPI.items()},
+    "aggiungi nota": "aggiungi_note",
+}
+_CAMPO_TESTO = re.compile(
+    r"(?P<campo>[^;]+?)\s*(?:=|:)\s*(?P<valore>[^;]*)",
+)
+
+
+def _leggi_campi_testo(testo: str) -> dict[str, str]:
+    campi = {}
+    for segmento in testo.split(";"):
+        voce = _CAMPO_TESTO.fullmatch(segmento.strip())
+        campo = _CAMPI_TESTO.get(" ".join(voce["campo"].casefold().split())) if voce else None
+        if not campo or campo in campi:
+            raise ValueError("Indica ciascun campo una sola volta nel formato «Campo = valore».")
+        campi[campo] = voce["valore"]
+    return campi
 
 
 def modifica_dati_fascicolo_http_payload(question: str) -> dict | None:
@@ -81,19 +102,19 @@ def modifica_dati_fascicolo_http_payload(question: str) -> dict | None:
                 _scheda(aggiornato.titolo, [(_CAMPI[campo], getattr(aggiornato, campo) or "Vuoto") for campo in dati["campi"]]),
             ], [{"label": "Apri fascicolo", "href": f"/fascicoli/{quote(str(aggiornato.id), safe='')}"}])
 
-        riferimento, testo = proposta.groups()
+        riferimento, testo, campi_testo = proposta.groups()
         pratiche = fascicoli_per_riferimento(get_fascicoli(), f"id {riferimento}")
         if len(pratiche) != 1:
             return risposta("Il fascicolo indicato non è accessibile nello studio attivo.")
         fascicolo = pratiche[0]
-        if not testo:
-            return risposta("Indica i campi da aggiornare in un oggetto JSON.", [
+        if not (testo or campi_testo):
+            return risposta("Dopo l’ID aggiungi i campi, per esempio «; Giudice = Maria Rossi; Sezione = Civile».", [
                 _scheda("Campi modificabili", [(label, campo) for campo, label in _CAMPI.items()]),
             ])
         try:
-            bozza = json.loads(testo)
-        except ValueError:
-            return risposta("I dati non formano un oggetto JSON valido.")
+            bozza = json.loads(testo) if testo else _leggi_campi_testo(campi_testo)
+        except ValueError as exc:
+            return risposta("I dati non formano un oggetto JSON valido." if testo else str(exc))
         campi_ammessi = {*_CAMPI, "aggiungi_note"}
         if not isinstance(bozza, dict) or not bozza or set(bozza) - campi_ammessi:
             return risposta("Indica almeno un campo modificabile della scheda fascicolo.")

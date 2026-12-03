@@ -4723,3 +4723,102 @@ def test_lex_modifica_scheda_anagrafica_e_conserva_i_dati_non_selezionati(tmp_pa
         assert salvato.documento.numero == "COLLAUDO125"
         assert salvato.note == "Valore aggiornato dallo studio"
         assert "non è più valida" in lex(conferma)["answer"]
+
+
+def test_lex_note_faldone_condivise_con_la_scrittura_nativa(tmp_path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        elenco = client.get("/api/v1/ui/clienti").get_json()["items"]
+        cliente = next(voce for voce in elenco if voce["name"] == "Moscato Marco")
+        ambito = f"del faldone del cliente ID {cliente['id']}"
+        lettura = f"Leggi le note {ambito}"
+        endpoint = f"/clienti/{cliente['id']}/faldone/note"
+
+        def scrivi_nativo(sezione, testo):
+            risposta = client.post(endpoint, json={"sezione": sezione, "testo": testo}).get_json()
+            assert risposta["ok"], risposta
+
+        def proposta(sezione, testo):
+            domanda = f'Aggiorna la nota della sezione {sezione} {ambito} a "{testo}"'
+            return lex(domanda)
+
+        assert "non contiene note" in lex(lettura)["answer"]
+        assert "una sola scheda" in lex("Mostra le note del faldone del cliente Inesistente")["answer"]
+        assert "sezione valida" in proposta("_riservata", "Testo")["answer"]
+        scrivi_nativo("Mandato", "Prima nota")
+        scrivi_nativo("Contatti", "Conservare il recapito principale")
+        assert "già registrato" in proposta("mandato", "Prima nota")["answer"]
+        vecchia = proposta("mandato", "Modifica superata")["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        scrivi_nativo("Mandato", "Revisione nativa")
+        assert "sono cambiate" in lex(vecchia)["answer"]
+
+        scheda, = proposta("mandato", "Nota aggiornata")["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["subtitle"] == "Mandato"
+        conferma = scheda["actions"][0]["prompt"]
+        assert "Nota aggiornata" not in str(lex(lettura)["lex_unified_chat"]["renderer_blocks"])
+        assert "aggiornata nel faldone" in lex(conferma)["answer"]
+        campi = lex(lettura)["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+        assert {"label": "Mandato", "value": "Nota aggiornata"} in campi
+        assert {"label": "Contatti", "value": "Conservare il recapito principale"} in campi
+        assert "non è più valida" in lex(conferma)["answer"]
+
+        scrivi_nativo("Mandáto", "Sezione distinta")
+        assert "Più sezioni corrispondono" in proposta("mandato", "Non scegliere automaticamente")["answer"]
+        campi = lex(lettura)["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+        assert {"label": "Mandáto", "value": "Sezione distinta"} in campi
+
+
+def test_lex_modifica_dati_fascicolo_con_etichette_e_conferma(tmp_path):
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    fascicoli = GestioneFascicoli(
+        db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=StudioDB.get(paths["STUDIO_DB"]),
+    )
+    pratica = fascicoli.nuovo("Procedimento di collaudo", TipoFascicolo.CIVILE, numero_rg="95", anno_rg=2026,
+                             tribunale="Tribunale di Palmi", note="Nota originale")
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def prepara(campi):
+            risposta = lex(comando + campi)
+            pulsanti = risposta["lex_unified_chat"]["renderer_blocks"][-1]
+            return pulsanti["items"][0]["prompt"]
+
+        comando = f"Aggiorna i dati del fascicolo ID {pratica.id}"
+        assert "Giudice = Maria Rossi" in lex(comando)["answer"]
+        for campi in ("; Giudice = Rossi; Giudice = Verdi", "; Numero RG = 96", "; mia nota"):
+            assert "Campo = valore" in lex(comando + campi)["answer"]
+        assert "Scegli una sola operazione" in lex(comando + "; Note = A; Aggiungi nota = B")["answer"]
+        assert "titolo del fascicolo è obbligatorio" in lex(comando + "; Titolo = ")["answer"]
+        assert "già i valori" in lex(comando + "; Titolo = Procedimento di collaudo")["answer"]
+
+        vecchia = prepara(' {"giudice":"Modifica superata"}')
+        fascicoli.aggiorna(pratica.id, note="Ultima nota dello studio")
+        assert "fascicolo è cambiato" in lex(vecchia)["answer"]
+
+        conferma = prepara("; Giudice = Maria Rossi; Sezione = Civile; Aggiungi nota = Nominativo verificato.")
+        assert "Dati del fascicolo aggiornati" in lex(conferma)["answer"]
+        assert "non è più disponibile" in lex(conferma)["answer"]
+        aggiornato = GestioneFascicoli(
+            db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=StudioDB.get(paths["STUDIO_DB"]),
+        ).get(pratica.id)
+        assert aggiornato.giudice == "Maria Rossi"
+        assert aggiornato.sezione == "Civile"
+        assert aggiornato.note == "Ultima nota dello studio\nNominativo verificato."
+        assert aggiornato.numero_rg == "95"
+        assert aggiornato.tribunale == "Tribunale di Palmi"

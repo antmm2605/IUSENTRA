@@ -131,3 +131,81 @@ def test_proposte_sql_da_generazione_a_api_conferma_e_riapertura(tmp_path):
         assert entry.id_utente == worker_id
         assert len([row for row in saved.tutte() if row.origine == 'tracking_passivo']) == 1
         assert not tracking_path.exists()
+
+
+def test_lex_esamina_conferma_e_scarta_proposte_sql_dal_timesheet(tmp_path):
+    from types import SimpleNamespace
+    from urllib.parse import parse_qs, urlsplit
+
+    from pct.time_tracking_passivo import GestioneTrackingPassivo
+
+    app = _app(tmp_path)
+    _crea_operatore(app)
+    cliente, fascicolo = _seed_cliente_fascicolo(app)
+    with app.test_client() as client:
+        _login(client)
+        with client.session_transaction() as session:
+            actor_id = session["user_id"]
+        with app.app_context():
+            from web.helpers import get_utenti
+
+            worker_id = next(user.id for user in get_utenti().tutti() if user.id != actor_id)
+            manager = get_timesheet()
+            tracking_path = Path(manager.db_path).parent / "tracking_passivo.json"
+            tracking = GestioneTrackingPassivo(str(tracking_path), studio_db=manager._studio_db)
+            eventi = [
+                SimpleNamespace(
+                    timestamp=f"2026-10-{giorno}T10:{minuto}:00", azione="fascicoli.apri",
+                    risorsa_tipo="fascicolo", risorsa_id=fascicolo.id, id_utente=worker_id, username="operatore fonte", esito="OK",
+                )
+                for giorno in ("17", "18") for minuto in ("00", "10")
+            ]
+            una, due = tracking.genera_da_eventi(eventi)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def blocchi(payload):
+            return payload["lex_unified_chat"]["renderer_blocks"]
+
+        def azione(domanda):
+            return blocchi(lex(domanda))[-1]["items"][0]
+
+        native = client.get("/api/v1/ui/timesheet").get_json()["trackingProposals"]
+        assert {voce["id"] for voce in native} == {una["id"], due["id"]}
+        elenco = f"Mostra le proposte del Timesheet del fascicolo id {fascicolo.id}"
+        assert {riga["title"] for riga in blocchi(lex(elenco))[:-1]} == {riga["descrizione"] for riga in native}
+        assert "disponibili in 1 pagine" in lex(elenco + " pagina 2")["answer"]
+        assert "Nessuna" not in lex(elenco)["answer"]
+        assert "Non risultano proposte visibili" in lex("Esamina la proposta Timesheet ID ignoto")["answer"]
+        esamina = azione(f"Esamina la proposta Timesheet ID {una['id'].lower()}")
+        assert parse_qs(urlsplit(esamina["href"]).query) == {"id_proposta": [una["id"]]}
+        assert "minuti positivi" in lex(f"Conferma la proposta Timesheet ID {una['id']} con 0 minuti")["answer"]
+
+        comando = f"Conferma la proposta Timesheet ID {una['id']} con 35 minuti descrizione “Esame degli allegati”"
+        anteprima = lex(comando)
+        righe = blocchi(anteprima)
+        assert {"label": "Minuti confermati", "value": "35"} in righe[0]["fields"]
+        assert {"label": "Descrizione confermata", "value": "Esame degli allegati"} in righe[0]["fields"]
+        conferma = righe[-1]["items"][0]["prompt"]
+        assert not client.get("/api/v1/ui/timesheet").get_json()["entries"]
+
+        esito = lex(conferma)
+        assert "Voce timesheet registrata: 35 minuti" in esito["answer"]
+        href = blocchi(esito)[0]["items"][0]["href"]
+        entry_id = parse_qs(urlsplit(href).query)["id_voce"][0]
+        assert "non è più valida" in lex(conferma)["answer"]
+
+        scarto = azione(f"Scarta la proposta Timesheet ID {due['id']} motivo “Sessione già rendicontata”")
+        assert scarto["requires_confirmation"]
+        assert "Proposta scartata" in lex(scarto["prompt"])["answer"]
+        assert "Non risultano proposte visibili" in lex(elenco)["answer"]
+        assert not client.get("/api/v1/ui/timesheet").get_json()["trackingProposals"]
+
+    with app.app_context():
+        [entry] = get_timesheet().tutte()
+        assert entry.id == entry_id
+        assert entry.id_cliente == cliente.id and entry.id_fascicolo == fascicolo.id and entry.id_utente == worker_id
+        assert entry.minuti == 35 and entry.descrizione == "Esame degli allegati"

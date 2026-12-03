@@ -1398,32 +1398,6 @@ def _official_case_details(rows: list[dict[str, Any]]) -> dict[str, str]:
     }
 
 
-def _official_case_summary_lines(rows: list[dict[str, Any]]) -> list[str]:
-    return _official_case_summary_lines_from_details(_official_case_details(rows))
-
-
-def _official_case_summary_lines_from_details(details: dict[str, str]) -> list[str]:
-    lines: list[str] = []
-    question_text = details.get("question_text", "")
-    references = details.get("references", "")
-    if question_text:
-        lines.append(f"- Questione: {_sentence_text(question_text)}")
-    if references:
-        lines.append(f"- Riferimenti normativi: {_sentence_text(references)}")
-    info_parts = []
-    if inserted_at := (_format_italian_date(details.get("inserted_at", "")) or details.get("inserted_at", "")):
-        info_parts.append(f"inserita il {inserted_at}")
-    if hearing := (_format_italian_date(details.get("hearing", "")) or details.get("hearing", "")):
-        info_parts.append(f"udienza {hearing}")
-    if relator := details.get("relator", ""):
-        info_parts.append(f"relatore {relator}")
-    if ricorrente := details.get("ricorrente", ""):
-        info_parts.append(f"ricorrente {ricorrente}")
-    if info_parts:
-        lines.append("- Scheda: " + "; ".join(info_parts) + ".")
-    return lines
-
-
 def _extract_segment(text: str, start_pattern: str, stop_patterns: tuple[str, ...], *, include_start: bool = False) -> str:
     match = re.search(start_pattern, text, re.IGNORECASE)
     if not match:
@@ -1497,10 +1471,6 @@ def _official_attachment_analysis(row: dict[str, Any]) -> dict[str, Any]:
     return analysis
 
 
-def _official_attachment_summary_lines(row: dict[str, Any]) -> list[str]:
-    return _official_attachment_summary_lines_from_analysis(_official_attachment_analysis(row))
-
-
 def _official_normative_explanation_lines(
     case_details: dict[str, str],
     attachment_analysis: dict[str, Any],
@@ -1534,47 +1504,6 @@ def _official_normative_explanation_lines(
     if re.search(r"\b81\b", lowered):
         lines.append("- Art. 81 c.p.: disciplina la continuazione e incide sul calcolo della pena complessiva.")
     return _unique_preserve_order(lines)
-
-
-def _official_attachment_summary_lines_from_analysis(
-    analysis: dict[str, Any],
-    *,
-    reference_conflict: dict[str, str] | None = None,
-) -> list[str]:
-    if not analysis:
-        return []
-    has_conflict = bool(reference_conflict)
-    lines = [
-        f"- Natura dell'atto: {_sentence_text(analysis.get('nature'))}",
-    ]
-    if has_conflict:
-        lines.append(
-            "- Avvertenza: questa sintesi riguarda il PDF collegato, che riporta un numero R.G. diverso; "
-            "non attribuisce con certezza quei fatti alla scheda richiesta."
-        )
-    if not has_conflict and analysis.get("proceeding"):
-        lines.append(f"- Vicenda processuale: {_sentence_text(_short_text(analysis['proceeding'], max_length=520))}")
-    if not has_conflict and analysis.get("penalty"):
-        lines.append(f"- Pena concordata: {_sentence_text(_short_text(analysis['penalty'], max_length=520))}")
-    complaints = list(analysis.get("complaints") or [])
-    if complaints:
-        if has_conflict:
-            lines.append("- Motivi/censure leggibili nel PDF collegato, da verificare prima dell'attribuzione:")
-        else:
-            lines.append("- Motivi del ricorso:")
-        lines.extend(f"  - {_sentence_text(item)}" for item in complaints[:4])
-    if analysis.get("legal_theme"):
-        prefix = "Punto di diritto nel PDF collegato" if has_conflict else "Punto di diritto"
-        lines.append(f"- {prefix}: {_sentence_text(_short_text(analysis['legal_theme'], max_length=420))}")
-    articles = list(analysis.get("article_references") or [])
-    if articles:
-        label = "Articoli richiamati nel PDF collegato" if has_conflict else "Articoli richiamati nell'allegato"
-        lines.append(f"- {label}: " + "; ".join(articles[:8]) + ".")
-    if analysis.get("legal_distinction"):
-        lines.append(f"- Snodo giuridico: {_sentence_text(analysis['legal_distinction'])}")
-    if analysis.get("status"):
-        lines.append(f"- Stato: {_sentence_text(analysis['status'])}")
-    return lines
 
 
 def _complaint_lines(text: str) -> list[str]:
@@ -1653,103 +1582,6 @@ def _official_concise_legal_source_lines(
         lines.append("- Allegato/PDF: ordinanza di rimessione collegata dalla scheda; il link cliccabile è riportato sotto.")
     if wants_citation:
         lines.append("- Uso prudente: può essere citata come questione pendente e allegato collegato, non come arresto definitivo o decisione finale.")
-    return _unique_preserve_order(lines)
-
-
-def _official_question_answer_lines(
-    question: str,
-    case_details: dict[str, str],
-    attachment_analysis: dict[str, Any],
-    *,
-    reference_conflict: dict[str, str] | None = None,
-) -> list[str]:
-    if not case_details and not attachment_analysis:
-        return []
-    normalized = clean_spaces(question).lower()
-    wants_summary = any(token in normalized for token in ("sintesi", "sintetizz", "riassum", "cosa dice", "spieg"))
-    wants_legal_theme = any(token in normalized for token in ("punto di diritto", "quesito", "questione", "principio", "deducibil"))
-    wants_motives = any(token in normalized for token in ("motivi", "censure", "doglian"))
-    wants_nature = any(token in normalized for token in ("sentenza", "pendente", "che atto", "natura"))
-    wants_schedule = any(token in normalized for token in ("udienza", "quando", "norme", "riferimenti normativi", "artt", "articoli"))
-    wants_articles = any(token in normalized for token in ("art.", "artt", "articolo", "articoli", "norme", "riferimenti normativi"))
-    wants_people = any(token in normalized for token in ("ricorrente", "relatore", "parti", "chi è", "chi ha"))
-    wants_status = any(token in normalized for token in ("esito", "decisa", "deciso", "decisione finale", "risultato"))
-    wants_citation = any(token in normalized for token in ("citare", "citazione", "usare in atto", "utilizzare in atto", "valore"))
-    wants_attachment = any(token in normalized for token in ("allegato", "pdf", "ordinanza", "link", "scaricare"))
-    if not any((wants_summary, wants_legal_theme, wants_motives, wants_nature, wants_schedule, wants_articles, wants_people, wants_status, wants_citation, wants_attachment)):
-        wants_summary = True
-
-    lines: list[str] = []
-    case_question = case_details.get("question_text", "")
-    legal_theme = clean_spaces(attachment_analysis.get("legal_theme") or case_question)
-    has_conflict = bool(reference_conflict)
-    if wants_summary or wants_nature:
-        lines.append("- Non risulta una sentenza definitiva: la fonte disponibile è una questione penale pendente con ordinanza/nota di rimessione.")
-    if wants_summary:
-        if case_question:
-            lines.append(
-                "- In sintesi: la Cassazione deve chiarire "
-                + _lowercase_initial(_sentence_text(case_question))
-            )
-        elif legal_theme:
-            lines.append(f"- In sintesi: {_sentence_text(legal_theme)}")
-        proceeding = clean_spaces(attachment_analysis.get("proceeding"))
-        if has_conflict:
-            lines.append(
-                "- Attenzione: il PDF collegato riporta R.G. "
-                f"{reference_conflict.get('found', '')}, mentre la domanda/scheda indica R.G. "
-                f"{reference_conflict.get('asked', '')}; Lex quindi tiene separati scheda e PDF."
-            )
-        elif proceeding:
-            lines.append(f"- Contesto processuale: {_sentence_text(_short_text(proceeding, max_length=360))}")
-    if wants_nature and attachment_analysis.get("nature") and not (wants_summary or has_conflict):
-        lines.append(f"- Natura dell'atto: {_sentence_text(attachment_analysis['nature'])}")
-    if wants_legal_theme and legal_theme:
-        lines.append(f"- Punto di diritto: {_sentence_text(_short_text(legal_theme, max_length=420))}")
-    complaints = list(attachment_analysis.get("complaints") or [])
-    if wants_motives and complaints:
-        if has_conflict:
-            lines.append("- Motivi/censure indicati nel PDF collegato, da non attribuire automaticamente a R.G. "
-                         f"{reference_conflict.get('asked', '')}:")
-        else:
-            lines.append("- Motivi/censure indicati nell'ordinanza:")
-        lines.extend(f"  - {_sentence_text(item)}" for item in complaints[:4])
-    if wants_schedule:
-        hearing = _format_italian_date(case_details.get("hearing")) or clean_spaces(case_details.get("hearing"))
-        references = clean_spaces(case_details.get("references"))
-        if hearing:
-            lines.append(f"- Udienza indicata in scheda: {hearing}.")
-        if references:
-            lines.append(f"- Norme indicate: {_sentence_text(references)}")
-    if wants_articles:
-        articles = _unique_preserve_order(
-            [clean_spaces(case_details.get("references"))]
-            + [clean_spaces(item) for item in list(attachment_analysis.get("article_references") or [])]
-        )
-        articles = [item for item in articles if item]
-        if articles:
-            lines.append("- Articoli/riferimenti trovati: " + "; ".join(articles[:10]) + ".")
-    if wants_people:
-        ricorrente = clean_spaces(case_details.get("ricorrente"))
-        relator = clean_spaces(case_details.get("relator"))
-        if ricorrente:
-            lines.append(f"- Ricorrente indicato nella scheda: {ricorrente}.")
-        if relator:
-            lines.append(f"- Relatore indicato nella scheda: {relator}.")
-    if wants_attachment:
-        if has_conflict:
-            lines.append(
-                "- Allegato collegato individuato: ordinanza di rimessione; il PDF è cliccabile sotto, "
-                "ma il numero R.G. interno va verificato prima di usarlo come allegato della scheda richiesta."
-            )
-        else:
-            lines.append("- Allegato ufficiale individuato: ordinanza di rimessione; il collegamento al PDF è riportato nella sezione Allegato ufficiale.")
-    if wants_status and attachment_analysis.get("status"):
-        lines.append(f"- Esito/stato: {_sentence_text(attachment_analysis['status'])}")
-    if wants_citation:
-        lines.append("- Uso prudente: trattala come fonte ufficiale su questione pendente e ordinanza di rimessione, non come arresto definitivo di Cassazione.")
-    if wants_summary and attachment_analysis.get("status"):
-        lines.append(f"- Stato: {_sentence_text(attachment_analysis['status'])}")
     return _unique_preserve_order(lines)
 
 
@@ -1862,13 +1694,6 @@ def _normalize_code_label(value: str) -> str:
         "cod. proc. civ.": "c.p.c.",
     }
     return replacements.get(code, code)
-
-
-def _lowercase_initial(value: str) -> str:
-    text = clean_spaces(value)
-    if not text:
-        return ""
-    return text[:1].lower() + text[1:]
 
 
 def _unique_preserve_order(lines: list[str]) -> list[str]:

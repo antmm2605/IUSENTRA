@@ -306,3 +306,41 @@ def test_lex_gestisce_barriera_crm_con_conferme(tmp_path, monkeypatch):
         assert "revocata" in incarichi_crm_http_payload(revoca)["answer"]
         assert not stato()["attiva"]
         assert "non è più disponibile" in incarichi_crm_http_payload(revoca)["answer"]
+
+
+def test_lex_crea_e_aggiorna_incarico_nativo_con_controllo_revisione(tmp_path, monkeypatch):
+    from lex.http_incarichi_crm import incarichi_crm_http_payload as lex
+
+    app, crm, _, db = _app(tmp_path)
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "letture.json")
+
+    def proponi(domanda):
+        scheda, = lex(domanda)["lex_unified_chat"]["renderer_blocks"]
+        azione, = scheda["actions"]
+        return azione["prompt"]
+
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(id="qa", username="avv.qa", ha_permesso=lambda _p: True)
+        assert "denominazione del contatto" in lex("Crea un incarico in arrivo; email: qa@example.test")["answer"]
+        assert "fonte indicata" in lex("Crea un incarico in arrivo; denominazione: Contatto QA; fonte: ignota")["answer"]
+        creazione = proponi("Crea un incarico in arrivo; denominazione: Contatto QA; email: qa@example.test")
+        assert not crm.tutti()
+        risposta = lex(creazione)
+        [contatto] = crm.tutti()
+        assert contatto.denominazione == "Contatto QA" and contatto.email == "qa@example.test"
+        assert contatto.id in str(risposta)
+        assert "non è più disponibile" in lex(creazione)["answer"]
+        vecchia = proponi(f"Correggi incarico in arrivo ID {contatto.id}; email: vecchia@example.test")
+        nuova = proponi(f"Correggi incarico in arrivo ID {contatto.id}; email: aggiornata@example.test")
+        assert crm.get(contatto.id).email == "qa@example.test"
+        assert "aggiornati" in lex(nuova)["answer"].lower()
+        assert crm.get(contatto.id).email == "aggiornata@example.test"
+        assert "sono cambiati" in lex(vecchia)["answer"]
+        assert crm.get(contatto.id).email == "aggiornata@example.test"
+        assert "aggiornata@example.test" in str(lex(f"Mostra incarico in arrivo ID {contatto.id}"))
+        assert "Esegui la verifica conflitti" in lex(f"Converti incarico in arrivo ID {contatto.id} in cliente")["answer"]
+        g.utente_corrente.ha_permesso = lambda p: p == "clienti.leggi"
+        assert "non consente di modificare" in lex(
+            f"Correggi incarico in arrivo ID {contatto.id}; email: rifiutata@example.test"
+        )["answer"]
+        assert db.conn.execute("SELECT COUNT(*) FROM crm_leads").fetchone()[0] == 1

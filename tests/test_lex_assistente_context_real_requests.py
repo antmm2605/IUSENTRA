@@ -5626,3 +5626,73 @@ def test_lex_modifica_dati_studio_con_la_revisione_della_configurazione_nativa(t
         recapiti, *_ = lex("Mostra i recapiti dello studio")["lex_unified_chat"]["renderer_blocks"]
         assert {"label": "Telefono", "value": "0966123000"} in recapiti["fields"]
         assert nativo()["nome"] == prima["nome"]
+
+
+def test_lex_esegue_il_ciclo_del_cestino_del_fascicolo_su_documenti_distinti(tmp_path):
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+
+    def archivio():
+        return GestioneFascicoli(db_path=percorsi["FASCICOLI_DB"], documents_dir=percorsi["FASCICOLI_DOCS"],
+                                studio_db=StudioDB.get(percorsi["STUDIO_DB"]))
+
+    gestore = archivio()
+    fascicolo = gestore.nuovo("Cestino di collaudo", TipoFascicolo.CIVILE)
+    primo = gestore.aggiungi_documento(fascicolo.id, "Allegato.txt", TipoDocumento.ALLEGATO, b"Versione da conservare.")
+    omonimo = gestore.aggiungi_documento(fascicolo.id, "Allegato.txt", TipoDocumento.ALLEGATO, b"Documento diverso.",
+                                        nome_originale=primo.nome)
+    base = f"/fascicoli/{fascicolo.id}/documenti"
+    percorso = gestore.percorso_documento_lettura(fascicolo.id, primo.id)
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            esito = client.post("/api/assistente/context", json={"question": domanda})
+            assert esito.status_code == 200
+            return esito.get_json()
+
+        def prepara(comando):
+            esito = lex(comando)
+            scheda, = esito["lex_unified_chat"]["renderer_blocks"]
+            conferma, = scheda["actions"]
+            assert conferma["requires_confirmation"]
+            return conferma["prompt"], esito["answer"]
+
+        elenco = f"Mostra il cestino del fascicolo ID {fascicolo.id}"
+        assert "è vuoto" in lex(elenco)["answer"]
+        assert "Indica un solo fascicolo" in lex("Mostra il cestino del fascicolo ID inesistente")["answer"]
+        suffisso = f"nel fascicolo ID {fascicolo.id}"
+        assert "il nome è ambiguo" in lex(f'Sposta nel cestino il documento "{primo.nome}" {suffisso}')["answer"]
+        sposta = f"Sposta nel cestino il documento ID {primo.id} {suffisso}"
+        recupera = f"Ripristina il documento ID {primo.id} dal cestino {suffisso}"
+        definitivo = f"Elimina definitivamente il documento ID {primo.id} dal cestino {suffisso}"
+
+        proposta, _ = prepara(sposta)
+        assert percorso.exists() and not archivio().get(fascicolo.id).documenti_cestino
+        assert "spostato nel cestino" in lex(proposta)["answer"]
+        assert "non è più valida" in lex(proposta)["answer"]
+        assert percorso.exists()
+        voce, fonte = lex(elenco)["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "ID documento", "value": primo.id} in voce["fields"]
+        assert fonte["items"][0]["href"] == f"/documenti?scope=cestino&fascicolo={fascicolo.id}"
+        assert "ha 1 pagine" in lex(elenco + " pagina 2")["answer"]
+
+        proposta, _ = prepara(recupera)
+        assert "ripristinato nel fascicolo" in lex(proposta)["answer"]
+        assert client.get(f"{base}/{primo.id}/scarica").data == b"Versione da conservare."
+        assert "è vuoto" in lex(elenco)["answer"]
+
+        assert "spostato nel cestino" in lex(prepara(sposta)[0])["answer"]
+        proposta, avviso = prepara(definitivo)
+        assert "è definitiva" in avviso and percorso.exists()
+        assert client.post(f"{base}/{primo.id}/ripristina", headers={"Accept": "application/json"}).get_json()["ok"]
+        assert client.post(f"{base}/{primo.id}/elimina", headers={"Accept": "application/json"}).get_json()["ok"]
+        assert "Il documento è cambiato" in lex(proposta)["answer"]
+        assert percorso.exists()
+        assert "eliminato definitivamente" in lex(prepara(definitivo)[0])["answer"]
+        assert "è vuoto" in lex(elenco)["answer"] and not percorso.exists()
+        assert client.get(f"{base}/{omonimo.id}/scarica").data == b"Documento diverso."

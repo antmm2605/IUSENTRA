@@ -154,6 +154,14 @@ def versioni_documento_http_payload(question: str, fascicolo_id: str = "") -> di
                     ),
                 })
         blocchi.append(scheda)
+    if pagine > 1:
+        comando = f"Mostra le versioni del documento ID {doc.id} nel fascicolo ID {fascicolo.id}"
+        navigazione = []
+        if pagina > 1:
+            navigazione.append({"label": "Pagina precedente", "prompt": f"{comando} pagina {pagina - 1}"})
+        if pagina < pagine:
+            navigazione.append({"label": "Pagina successiva", "prompt": f"{comando} pagina {pagina + 1}"})
+        blocchi.append({"type": "actions", "items": navigazione})
     return risposta(f"Storico del documento. Pagina {pagina} di {pagine}.", blocchi)
 
 

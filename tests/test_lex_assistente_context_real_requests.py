@@ -4708,6 +4708,64 @@ def test_lex_archivia_i_byte_originali_e_controlla_la_sostituzione(tmp_path):
         [precedente] = recente.versioni
         assert precedente.hash_sha256 == sha256(originale).hexdigest()
 
+        riferimento = f"documento ID {documento.id} nel fascicolo ID {pratica.id}"
+        storico = chat(f"Mostra le versioni del {riferimento}")
+        _, attuale, storica = storico["lex_unified_chat"]["renderer_blocks"]
+        assert attuale["title"] == "Versione attuale" and storica["title"] == "Versione 1"
+        scarica_storica = next(a["href"] for a in storica["actions"] if a.get("kind") == "download")
+        assert client.get(scarica_storica).data == originale
+        assert client.get(attuale["actions"][0]["href"]).data == aggiornato
+        confronto = next(a["prompt"] for a in storica["actions"] if a["label"] == "Confronta con la versione attuale")
+        esito = chat(confronto)
+        modifica, *_ = esito["lex_unified_chat"]["renderer_blocks"]
+        assert {"Prima": "Documento originale di collaudo", "Dopo": "Documento di collaudo aggiornato"} == {
+            riga["label"]: riga["value"] for riga in modifica["fields"]
+        }
+        confronto_byte = next(a["prompt"] for a in storica["actions"] if "byte per byte" in a["label"])
+        diverso = chat(confronto_byte)
+        assert "contenuti binari diversi" in diverso["answer"]
+        assert [client.get(riga["actions"][0]["href"]).data
+                for riga in diverso["lex_unified_chat"]["renderer_blocks"]] == [originale, aggiornato]
+        assert "file completi" in chat(confronto_byte + " pagina 1")["answer"]
+        assert "due versioni diverse" in chat(f"Confronta le versioni 1 e 1 del {riferimento}")["answer"]
+        assert "una sola pagina" in chat(confronto + " da pagina 1 a pagina 2")["answer"]
+        assert "Indica il numero" in chat(f"Sintetizza le versioni del {riferimento}")["answer"]
+        assert "non è nello storico" in chat(f"Mostra la versione 100 del {riferimento}")["answer"]
+        assert "disponibile in 1 pagine" in chat(f"Mostra le versioni del {riferimento} pagina 2")["answer"]
+        assert "non è disponibile" in chat(f"Confronta le versioni 1 e 100 del {riferimento}")["answer"]
+        letta = chat(f"Leggi la versione 1 del {riferimento} pagina 1")
+        assert "Documento originale di collaudo" in str(letta["lex_unified_chat"]["renderer_blocks"])
+        sintetizzata = chat(f"Sintetizza la versione attuale del {riferimento}")
+        assert "Documento di collaudo aggiornato" in str(sintetizzata["lex_unified_chat"]["renderer_blocks"])
+        ripristina = next(a["prompt"] for a in storica["actions"] if "ripristino" in a["label"])
+        proposta = chat(ripristina)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        assert client.get(download).data == aggiornato
+        assert "Versione 1 ripristinata" in chat(proposta)["answer"]
+        assert client.get(download).data == originale
+        assert "non è più valida" in chat(proposta)["answer"]
+        assert "coincidono byte per byte" in chat(confronto_byte)["answer"]
+        assert "stesso testo" in chat(confronto)["answer"]
+        assert [v.hash_sha256 for v in archivio().get(pratica.id).documenti[0].versioni] == [
+            sha256(originale).hexdigest(), sha256(aggiornato).hexdigest(),
+        ]
+
+        for numero in range(3, 10):
+            archivio().sostituisci_documento(pratica.id, documento.id, "Collaudo.pdf", pdf(f"Versione di collaudo {numero}"))
+        prima = chat(f"Mostra le versioni del {riferimento}")
+        assert "Pagina 1 di 2" in prima["answer"]
+        copertina, *righe_prima, prossima = prima["lex_unified_chat"]["renderer_blocks"]
+        [azione] = prossima["items"]
+        assert azione["label"] == "Pagina successiva"
+        seconda = chat(azione["prompt"])
+        assert "Pagina 2 di 2" in seconda["answer"]
+        copertina_due, *righe_seconda, precedente = seconda["lex_unified_chat"]["renderer_blocks"]
+        assert copertina == copertina_due
+        assert {riga["title"] for riga in righe_prima}.isdisjoint(riga["title"] for riga in righe_seconda)
+        assert len(righe_prima) + len(righe_seconda) == len(archivio().get(pratica.id).documenti[0].versioni) + 1
+        [azione] = precedente["items"]
+        assert azione["label"] == "Pagina precedente"
+        assert chat(azione["prompt"])["lex_unified_chat"]["renderer_blocks"] == prima["lex_unified_chat"]["renderer_blocks"]
+
 
 def test_lex_modifica_scheda_anagrafica_e_conserva_i_dati_non_selezionati(tmp_path):
     from pct.clienti import GestioneClienti, TipoCliente
@@ -5442,6 +5500,32 @@ def test_lex_salva_conferimento_nativo_esatto_e_riusa_il_risultato(tmp_path):
         assert conferimento().id == registrazione.id
         assert "già un conferimento" in lex(comando)["answer"]
 
+        accetta = f"Registra l’accettazione in studio del preventivo ID {bozza.id}"
+        assert "non è accessibile" in lex(accetta.replace(bozza.id, "inesistente"))["answer"]
+        assert "non è più disponibile" in lex("Conferma accettazione in studio " + "0" * 24)["answer"]
+        superata = prepara(accetta)
+        with app.app_context():
+            gp = get_preventivi()
+            assert gp.get_preventivo(bozza.id).stato is StatoPreventivo.BOZZA
+            gp.aggiorna_preventivo(bozza.id, oggetto="Preventivo accettato da Rossi Mario")
+        assert "dati sono cambiati" in lex(superata)["answer"]
+        conferma = prepara(accetta)
+        esito = lex(conferma)
+        assert "Accettazione cliente registrata in studio" in esito["answer"]
+        azioni = esito["lex_unified_chat"]["renderer_blocks"][0]["items"]
+        with app.app_context():
+            gp = get_preventivi()
+            accettato = gp.get_preventivo(bozza.id)
+            incarico = gp.get_conferimento_principale_preventivo(bozza.id)
+        assert accettato.stato is StatoPreventivo.ACCETTATO and accettato.accettato_via == "STUDIO"
+        assert incarico.id_preventivo == bozza.id and incarico.id_cliente == cliente.id
+        assert incarico.oggetto == "Conferimento incarico - Preventivo accettato da Rossi Mario" and not incarico.firma_cliente_eseguita
+        assert azioni[0]["href"] == f"/preventivi/conferimento/{incarico.id}"
+        assert azioni[1]["prompt"].endswith(incarico.id)
+        assert client.get(azioni[0]["href"]).status_code == 200
+        assert "già accettato" in lex(conferma)["answer"]
+        assert "già accettato" in lex(accetta)["answer"]
+
 
 def test_lex_presa_visione_discordanze_conserva_revisione_studio_e_fonte(tmp_path, monkeypatch):
     from pct.discordanze_letture_repository import RegistroDiscordanze
@@ -5499,3 +5583,46 @@ def test_lex_presa_visione_discordanze_conserva_revisione_studio_e_fonte(tmp_pat
         blocchi = lex("Mostra le discordanze dello studio")["lex_unified_chat"]["renderer_blocks"]
         assert {"label": "Presa visione", "value": "Registrata"} in blocchi[0]["fields"]
         assert not any(azione.get("requires_confirmation") for azione in blocchi[-1]["items"])
+
+
+def test_lex_modifica_dati_studio_con_la_revisione_della_configurazione_nativa(tmp_path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        url = "/api/v1/ui/impostazioni"
+
+        def nativo():
+            esito = client.get(url)
+            assert esito.status_code == 200
+            return esito.get_json()["studio"]
+
+        def lex(domanda):
+            esito = client.post("/api/assistente/context", json={"question": domanda})
+            assert esito.status_code == 200
+            return esito.get_json()
+
+        def prepara(domanda):
+            scheda, = lex(domanda)["lex_unified_chat"]["renderer_blocks"]
+            conferma, = scheda["actions"]
+            assert conferma["requires_confirmation"]
+            return conferma["prompt"]
+
+        domanda = 'Modifica il telefono dello studio a "0966123000"'
+        assert "Indica un campo" in lex('Modifica il campo inesistente dello studio a "x"')["answer"]
+        assert "tra 0 e 31" in lex('Imposta il giorno patrono dello studio a "99"')["answer"]
+        prima = nativo()
+        superata = prepara(domanda)
+        assert nativo() == prima
+        scritta = client.post(url + "/studio", json={**prima, "telefono": "0966123999"})
+        assert scritta.status_code == 200 and scritta.get_json()["ok"]
+        assert "sono cambiati" in lex(superata)["answer"]
+        assert nativo()["telefono"] == "0966123999"
+
+        conferma = prepara(domanda)
+        risultato = lex(conferma)["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "telefono", "value": "0966123000"} in risultato["fields"]
+        assert nativo()["telefono"] == "0966123000"
+        assert "non è più valida" in lex(conferma)["answer"]
+        recapiti, *_ = lex("Mostra i recapiti dello studio")["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Telefono", "value": "0966123000"} in recapiti["fields"]
+        assert nativo()["nome"] == prima["nome"]

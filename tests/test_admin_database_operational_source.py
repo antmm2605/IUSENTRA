@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import pytest
 
+from tests.test_database import client_admin as client_admin
+
 from web.services.react_admin_database_bridge import DIRECT_JSON_MODULES, _date_label, build_react_admin_database_payload
 
 
@@ -122,3 +124,53 @@ def test_lex_consulta_stato_moduli_e_integrita_nativi(tmp_path):
         with ZipFile(BytesIO(download.data)) as zip_file:
             assert "manifest.json" in zip_file.namelist()
         download.close()
+
+
+def test_lex_ripara_solo_il_piano_database_confermato_e_conserva_la_copia(client_admin):
+    import json
+    from pathlib import Path
+
+    config = client_admin.application.config
+    scadenze = Path(config["SCADENZIARIO_DB"])
+    fascicoli = Path(config["FASCICOLI_DB"])
+    for percorso in (scadenze, fascicoli):
+        percorso.parent.mkdir(parents=True, exist_ok=True)
+    fascicoli.write_text("[]", encoding="utf-8")
+
+    def lex(domanda):
+        risposta = client_admin.post("/api/assistente/context", json={"question": domanda})
+        assert risposta.status_code == 200
+        return risposta.get_json()
+
+    def prepara():
+        proposta = lex("Prepara la riparazione del database")
+        scheda = proposta["lex_unified_chat"]["renderer_blocks"][0]
+        return scheda["actions"][0]["prompt"]
+
+    fonti = [{
+        "id": f"orfana-{n:02d}", "titolo": f"Termine di prova {n:02d}", "data_scadenza": "2027-01-15",
+        "id_fascicolo": f"F-MANCANTE-{n:02d}",
+    } for n in range(13)]
+    scadenze.write_text(json.dumps(fonti), encoding="utf-8")
+    vecchia = prepara()
+    assert json.loads(scadenze.read_text(encoding="utf-8")) == fonti
+    pagina_2 = lex("Prepara la riparazione del database pagina 2")
+    assert len(pagina_2["lex_unified_chat"]["renderer_blocks"][0]["items"]) == 1
+    assert "occupano 2 pagine" in lex("Prepara la riparazione del database pagina 3")["answer"]
+
+    fonti[0]["id_fascicolo"] = "DIVERSO"
+    scadenze.write_text(json.dumps(fonti), encoding="utf-8")
+    assert "dati del database sono cambiati" in lex(vecchia)["answer"]
+    assert json.loads(scadenze.read_text(encoding="utf-8")) == fonti
+    conferma = prepara()
+    esito = lex(conferma)
+    assert "Riparazione completata" in esito["answer"]
+    campi = esito["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+    assert {"label": "Riparazioni applicate", "value": "13"} in campi
+    copie = next(campo["value"] for campo in campi if campo["label"] == "Copie di sicurezza")
+    assert int(copie) >= 1
+    nuovi = json.loads(scadenze.read_text(encoding="utf-8"))
+    assert [voce["id"] for voce in nuovi] == [voce["id"] for voce in fonti]
+    assert all(not voce["id_fascicolo"] for voce in nuovi)
+    assert "DIVERSO" in nuovi[0]["note"]
+    assert "non è più valida" in lex(conferma)["answer"]

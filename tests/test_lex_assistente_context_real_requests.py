@@ -4329,3 +4329,160 @@ def test_lex_distingue_sentenze_omonime_censite_nel_catalogo_pst(tmp_path: Path,
         respinto = client.post("/api/assistente/context", json={"question": scelta["prompt"].replace("S-2", "S-999")}).get_json()
         assert "non risulta nel catalogo acquisito" in respinto["answer"]
         assert len(chiamate) == 1
+
+
+def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_path: Path):
+    from email.message import EmailMessage
+    from hashlib import sha256
+
+    import fitz
+
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    cliente = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).tutti()[0]
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+    fascicolo = fascicoli.nuovo(
+        "Fascicolo EML di collaudo", TipoFascicolo.CIVILE, id_cliente=cliente.id, nome_cliente=cliente.nome_completo,
+        numero_rg="23", anno_rg=2026, tribunale="Tribunale di Palmi",
+    )
+
+    def pdf_sentenza(ufficio, esito):
+        with fitz.open() as pdf:
+            pdf.new_page().insert_text(
+                (65, 65),
+                f"TRIBUNALE DI {ufficio.upper()}\nRG 23/2026\nSENTENZA\nTRA Marco Moscato e la controparte.\n"
+                "Il giudice ha esaminato la domanda e la documentazione depositata dalle parti.\n"
+                f"P.Q.M.\n{esito}.",
+            )
+            return pdf.tobytes()
+
+    messaggio = EmailMessage()
+    messaggio["Subject"] = "Atto archiviato per collaudo"
+    messaggio.set_content("Testo del messaggio controllato.")
+    validi = {f"Sentenza {n}.pdf": pdf_sentenza("Palmi", f"Il giudice decide sulla domanda {n}") for n in range(1, 8)}
+    errato = "Sentenza di altro ufficio.pdf"
+    for nome, documento in {**validi, errato: pdf_sentenza("Reggio Calabria", "Il giudice rigetta la domanda")}.items():
+        messaggio.add_attachment(documento, maintype="application", subtype="pdf", filename=nome)
+    fascicoli.aggiungi_documento(fascicolo.id, "Comunicazione.eml", TipoDocumento.ALTRO, messaggio.as_bytes())
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chiedi(domanda):
+            risposta = client.post("/api/assistente/context", json={"question": domanda})
+            assert risposta.status_code == 200
+            return risposta.get_json()
+
+        elenco = f"Elenca le sentenze allegate del fascicolo ID {fascicolo.id}"
+        prima = chiedi(elenco)
+        assert "Pagina 1 di 2" in prima["answer"], prima["answer"]
+        schede = prima["lex_unified_chat"]["renderer_blocks"]
+        assert [b["title"] for b in schede if b["type"] == "client_card"] == list(validi)[:6]
+        successiva = schede[-1]["items"][0]["prompt"]
+        ultima = chiedi(successiva)
+        assert "Pagina 2 di 2" in ultima["answer"]
+        scheda = ultima["lex_unified_chat"]["renderer_blocks"][0]
+        assert scheda["title"] == "Sentenza 7.pdf"
+        apri, riassumi = [azione["prompt"] for azione in scheda["actions"] if "prompt" in azione]
+        assert sha256(validi["Sentenza 7.pdf"]).hexdigest() in apri and errato not in str(ultima)
+
+        aperta = chiedi(apri)
+        pdf = next(b for b in aperta["lex_unified_chat"]["renderer_blocks"] if b["type"] == "sentenza_pdf")
+        assert client.get(pdf["href"]).data == validi["Sentenza 7.pdf"]
+        sintesi = chiedi(riassumi)
+        testo = next(b["text"] for b in sintesi["lex_unified_chat"]["renderer_blocks"] if b["type"] == "document_text")
+        assert "domanda 7" in testo
+        assert "rigetta la domanda" not in testo
+        assert "Ultima pagina" in chiedi(elenco + " pagina 3")["answer"]
+
+        elenco_archivio = f"Elenca le sentenze archiviate del fascicolo ID {fascicolo.id}"
+        assert "Non risultano sentenze archiviate" in chiedi(elenco_archivio)["answer"]
+        for nome, documento in validi.items():
+            fascicoli.aggiungi_documento(fascicolo.id, nome, TipoDocumento.SENTENZA, documento)
+        prima_archiviata = chiedi(elenco_archivio)
+        assert "Pagina 1 di 2" in prima_archiviata["answer"]
+        schede = prima_archiviata["lex_unified_chat"]["renderer_blocks"]
+        seconda_archiviata = chiedi(schede[-1]["items"][0]["prompt"])
+        assert "Pagina 2 di 2" in seconda_archiviata["answer"]
+        ultima, navigazione = seconda_archiviata["lex_unified_chat"]["renderer_blocks"]
+        assert {voce["title"] for voce in schede[:-1]} | {ultima["title"]} == set(validi)
+        assert navigazione["items"][0]["label"] == "Pagina precedente"
+        aperta = chiedi(ultima["actions"][0]["prompt"])
+        pdf = next(b for b in aperta["lex_unified_chat"]["renderer_blocks"] if b["type"] == "sentenza_pdf")
+        assert client.get(pdf["href"]).data == validi[ultima["title"]]
+        assert "Ultima pagina" in chiedi(elenco_archivio + " pagina 3")["answer"]
+
+
+def test_lex_distingue_catalogo_polisweb_pdf_archiviato_e_originale_da_verificare(tmp_path: Path):
+    import fitz
+
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.pst_servizi_catalogo import SERVIZIO_PST_DOCUMENTI_FASCICOLO
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    cliente = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).tutti()[0]
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+    fascicolo = fascicoli.nuovo(
+        "Consultazione del registro", TipoFascicolo.LAVORO, id_cliente=cliente.id, nome_cliente=cliente.nome_completo,
+        numero_rg="95", anno_rg=2026, tribunale="Tribunale di Palmi", codice_ufficio_portale="PALMI",
+        registro_portale="LAVORO", sub_procedimento="2",
+    )
+    anagrafica = {
+        "codice_ufficio_portale": "PALMI", "numero_fascicolo": "00095", "anno_fascicolo": "2026",
+        "registro_portale": "LAVORO", "sub_procedimento": "2", "tipo_atto": "SENTENZA",
+    }
+    fascicoli.sincronizza_deposito_portale(
+        fascicolo.id, fonte="PolisWeb / PST", servizio_portale=SERVIZIO_PST_DOCUMENTI_FASCICOLO,
+        id_deposito_esterno="DEP-PALMI-95", tipo_atto="SENTENZA",
+        documenti_portale=[
+            {**anagrafica, "id_documento": "DOC-95", "nome": "Sentenza 95.pdf"},
+            {**anagrafica, "id_documento": "DOC-ERRATO", "nome": "Sentenza di altra sede.pdf",
+             "codice_ufficio_portale": "REGGIO"},
+        ],
+    )
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chiedi():
+            risposta = client.post("/api/assistente/context", json={"question": (
+                "Mostra la sentenza del cliente Marco Moscato con RG 95/2026 presso Tribunale di Palmi; "
+                "registro Lavoro; subprocedimento 2"
+            )})
+            assert risposta.status_code == 200
+            return risposta.get_json()
+
+        prima = chiedi()
+        blocchi = prima["lex_unified_chat"]["renderer_blocks"]
+        assert not any(b["type"] == "sentenza_pdf" for b in blocchi)
+        assert any(b.get("title") == "Sentenza 95.pdf" for b in blocchi)
+        assert "DOC-95" in str(blocchi)
+        assert "DOC-ERRATO" not in str(blocchi)
+
+        with fitz.open() as pdf:
+            pdf.new_page().insert_text(
+                (65, 65),
+                "TRIBUNALE DI PALMI\nRG 95/2026\nSENTENZA\nTRA Marco Moscato e la controparte.\n"
+                "Il giudice ha esaminato la domanda e la documentazione depositata dalle parti.\nP.Q.M.\nAccoglie.",
+            )
+            originale = pdf.tobytes()
+        fascicoli.aggiungi_documento(fascicolo.id, "Sentenza 95.pdf", TipoDocumento.SENTENZA,
+                                     originale, id_documento_portale="DOC-95")
+        archiviata = chiedi()
+        assert "Registro verificato nel catalogo: LAVORO." in archiviata["answer"]
+        assert "Subprocedimento verificato: 2." in archiviata["answer"]
+        blocchi = archiviata["lex_unified_chat"]["renderer_blocks"]
+        pdf_archiviato = next(b for b in blocchi if b["type"] == "sentenza_pdf")
+        assert client.get(pdf_archiviato["href"]).data == originale
+        allineamento = next(b for b in blocchi if b.get("title") == "Allineamento del fascicolo con PolisWeb")
+        campi = {f["label"]: f["value"] for f in allineamento["fields"]}
+        assert campi["Riscontro del documento"] == "Corrispondenza nel catalogo acquisito"
+        assert campi["Confronto con l’originale ministeriale"] == "Confronto dei byte da eseguire"

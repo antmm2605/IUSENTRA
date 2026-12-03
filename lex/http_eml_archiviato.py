@@ -107,9 +107,10 @@ def eml_archiviato_http_payload(question: str) -> dict | None:
 
     if raw and len(raw) > MAX_DOCUMENTO_BYTES:
         return risposta("L’originale supera il limite del lettore interattivo di IUSENTRA.")
-    verificata = bool(impronta_mime and raw and sha256(raw).hexdigest() == impronta_mime)
+    if impronta_mime and raw and sha256(raw).hexdigest() != impronta_mime:
+        return risposta("L’originale MIME di questa PEC non coincide con l’impronta registrata.")
     return _risposta_originale(
-        risposta, raw, nome_file, fonte, href, pagina, allegato, impronta_mime=impronta_mime if verificata else "",
+        risposta, raw, nome_file, fonte, href, pagina, allegato, impronta_mime=impronta_mime,
     )
 
 

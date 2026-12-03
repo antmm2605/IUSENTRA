@@ -434,6 +434,15 @@ def test_lex_usa_la_ricerca_della_gazzetta_del_gestionale(tmp_path: Path, archiv
     app = _app(tmp_path, GAZZETTA_UFFICIALE_DB=str(archivio.percorso))
     with app.test_client() as client:
         _login(client)
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        assert "Indica cosa cercare" in lex('Cerca nella Gazzetta Ufficiale " "')["answer"]
+        assert "serie indicata non è disponibile" in lex('Cerca nella Gazzetta Ufficiale "dati" serie XX')["answer"]
+        date_errate = 'Cerca nella Gazzetta Ufficiale "dati" dal 2026-21-01 al 2026-10-01'
+        assert "Indica due date valide" in lex(date_errate)["answer"]
         parametri = {
             "q": "26A05934", "serie": "SG", "dal": "2026-11-01", "al": "2026-11-09", "tutti": "1",
         }
@@ -450,7 +459,8 @@ def test_lex_usa_la_ricerca_della_gazzetta_del_gestionale(tmp_path: Path, archiv
 
         atto_id = nativa["items"][0]["id"]
         archivio.salva_testo(
-            atto_id, testo="Art. 1\nTesto archiviato di collaudo.", intestazione="Decreto di prova",
+            atto_id, testo="Art. 1\nTesto archiviato di collaudo. " * 330 + "Fine della seconda pagina.",
+            intestazione="Decreto di prova",
             sha256="0" * 64, url_testo="https://www.gazzettaufficiale.it/t",
             articoli=1, letto_il="2026-11-26T10:00:00Z",
         )
@@ -458,7 +468,12 @@ def test_lex_usa_la_ricerca_della_gazzetta_del_gestionale(tmp_path: Path, archiv
         originale = client.get(radice + "/testo").get_json()
         dettaglio = client.post("/api/assistente/context", json={"question": scheda["actions"][0]["prompt"]}).get_json()
         testo = dettaglio["lex_unified_chat"]["renderer_blocks"][0]
-        assert testo["text"] == originale["text"]
+        assert testo["text"] == originale["text"][:8000]
+        azione = next(voce["prompt"] for voce in dettaglio["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+                      if voce["label"] == "Pagina successiva")
+        seconda = lex(azione)
+        assert seconda["lex_unified_chat"]["renderer_blocks"][0]["text"] == originale["text"][8000:]
+        assert "Pagine disponibili: 2" in lex(azione.replace("pagina 2", "pagina 3"))["answer"]
         assert testo["subtitle"] == originale["source"]
 
         sommario_nativo = client.get(radice + "/sommario").get_json()["items"]

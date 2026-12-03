@@ -43,7 +43,7 @@ Inventario generato da `scripts/react-migration/generate_app_v2_test_docs.py`. N
 | --- | --- | --- |
 | acquisition-ocr | 20 | tests/test_document_ocr.py, tests/test_document_ocr_documento.py, tests/test_document_ocr_formato.py, tests/test_editor_html_docx.py, tests/test_document_tools.py ... |
 | complementare | 0 | n.d. |
-| coverage-critical | 425 | tests/test_clienti_cartella_stato_archivio.py, tests/test_migrazione_react_sito_studio.py, tests/test_telematico_dashboard.py, tests/test_collaboratori_fascicolo_api.py, tests/test_react_condivisioni.py ... |
+| coverage-critical | 426 | tests/test_gazzetta_ufficiale.py, tests/test_clienti_cartella_stato_archivio.py, tests/test_migrazione_react_sito_studio.py, tests/test_telematico_dashboard.py, tests/test_collaboratori_fascicolo_api.py ... |
 | e2e-nightly | 4 | tests/e2e/test_studio_reale_flow.py, tests/e2e/test_ai_pipeline_full.py, tests/e2e/test_tenant_migration_full.py, tests/e2e/test_operational_crash_day.py |
 | e2e-smoke | 1 | tests/e2e/test_studio_reale_flow.py |
 | legal-tools | 10 | tests/test_calcolatori_decadenze_e_cassazione.py, tests/test_normative_article_reader.py, tests/test_strumenti_legali.py, tests/test_strumenti_legali_end_to_end.py, tests/test_strumenti_processuali.py ... |

@@ -78,6 +78,35 @@ const esempi: Readonly<Record<string, readonly Esempio[]>> = {
     { testo: 'Salva il conferimento dal preventivo ID {id preventivo} del {data AAAA-MM-GG} con avvocato referente {nome}', permessi: ['fatturazione.leggi', 'fatturazione.scrivi'] },
     { testo: 'Annota la firma già apposta del conferimento ID {id conferimento}', permessi: ['fatturazione.leggi', 'fatturazione.scrivi'] },
   ],
+  '/preventivi/nuovo': [
+    { testo: 'Prepara un preventivo per il cliente {cliente} con oggetto “{oggetto}”', permessi: ['fatturazione.leggi', 'fatturazione.scrivi'] },
+  ],
+  '/preventivi/conferimento/nuovo': [
+    { testo: 'Prepara un conferimento per il cliente {cliente} con compenso {importo} euro', permessi: ['fatturazione.leggi', 'fatturazione.scrivi'] },
+  ],
+  '/export/fatturazione.csv': [
+    { testo: 'Esporta i documenti di fatturazione in CSV', permessi: ['fatturazione.leggi'] },
+  ],
+  '/agenda/export.ics': [
+    { testo: 'Scarica l’Agenda in iCal', permessi: agenda },
+    { testo: 'Esporta l’agenda in ICS dal {AAAA-MM-GG} al {AAAA-MM-GG}', permessi: agenda },
+  ],
+  '/scadenziario/export.ics': [
+    { testo: 'Esporta lo Scadenziario in iCal', permessi: scadenze },
+  ],
+  '/registro-attivita': [
+    { testo: 'Mostra il Registro attività dello studio', permessi: ['audit.leggi'] },
+    { testo: 'Mostra il Registro attività dello studio operatore “{username}”', permessi: ['audit.leggi'] },
+  ],
+  '/audit/esporta.csv': [
+    { testo: 'Esporta il Registro attività dello studio in CSV', permessi: ['audit.leggi'] },
+  ],
+  '/privacy/registro/nuovo': [
+    { testo: 'Crea un trattamento privacy; nome: {nome}; finalità: {finalità}', permessi: ['utenti.leggi', 'admin.configura'] },
+  ],
+  '/utenti/nuovo': [
+    { testo: 'Prepara un nuovo utente {username}; ruolo {ruolo}', permessi: ['utenti.leggi', 'utenti.scrivi'] },
+  ],
   '/impostazioni': [
     { testo: 'Mostra il riepilogo delle impostazioni dello studio', permessi: [] },
     { testo: 'Mostra le impostazioni dello studio da completare', permessi: [] },

@@ -286,6 +286,8 @@ def elenco_preparazioni_udienza_http_payload(question: str, fascicolo_id: str = 
     per_pagina = 8
     pagine = (len(voci) + per_pagina - 1) // per_pagina
     if pagina > pagine:
+        if pagine == 1:
+            return risposta("Le preparazioni sono disponibili in una sola pagina.")
         return risposta(f"Le preparazioni sono disponibili in {pagine} pagine.")
     agenda = get_agenda()
     blocchi = []

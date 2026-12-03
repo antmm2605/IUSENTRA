@@ -202,3 +202,35 @@ def test_lex_passi_aggiornano_la_preparazione_nativa_con_revisioni(http, monkeyp
     permissions.remove("agenda.scrivi")
     assert "non consente" in str(lex(f"Aggiorna preparazione udienza ID {item['id']}; passo 1; nota quadro Seconda"))
     assert repo.get(item["id"])["revision"] == 3
+
+
+def test_lex_elenca_preparazioni_per_fascicolo_e_stato(http, monkeypatch):
+    from lex.http_passi_udienza import elenco_preparazioni_udienza_http_payload
+    from web import helpers
+
+    client, _, _, item, permissions, _ = http
+    permissions.add("fascicoli.leggi")
+    get_cases = helpers.get_fascicoli
+
+    def cases():
+        manager = get_cases()
+        manager.tutti = lambda **kwargs: [manager.get("F1")]
+        return manager
+
+    monkeypatch.setattr(helpers, "get_fascicoli", cases)
+
+    def lex(domanda):
+        with client.application.test_request_context():
+            client.application.preprocess_request()
+            return elenco_preparazioni_udienza_http_payload(domanda)
+
+    assert lex("Apri l’agenda") is None
+    elenco = lex("Elenca le preparazioni d’udienza del fascicolo ID F1")
+    scheda, = elenco["lex_unified_chat"]["renderer_blocks"]
+    assert item["id"] in scheda["url"]
+    assert "1 preparazione visibile" in str(elenco)
+    assert "una sola pagina" in str(lex("Elenca le preparazioni d’udienza pagina 2"))
+    assert "Non risultano preparazioni" in str(lex("Elenca le preparazioni d’udienza archiviate"))
+    assert "un solo fascicolo visibile" in str(lex("Elenca le preparazioni d’udienza del fascicolo ID F2"))
+    permissions.remove("fascicoli.leggi")
+    assert "non consente" in str(lex("Elenca le preparazioni d’udienza"))

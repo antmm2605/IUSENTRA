@@ -1,4 +1,5 @@
 import { Button as ActionButton } from '../ui/Button'
+import { CampoData } from '../ui/CampoData'
 import { submitOrdinaryEmailViaTransport, hasUncertainOrdinaryEmail, acknowledgeUnsentOrdinaryEmail } from '../ordinaryEmailSend'
 import { beginActivity } from '../ui/activity'
 import { useBusyActivity } from '../ui/useBusyActivity'
@@ -2054,8 +2055,8 @@ function EmailMailboxWorkspace({ mode }: { mode: MailboxMode }) {
         <section className="iu-mail-advanced" aria-label={`Filtri avanzati ${copy.title}`} data-iusentra-sequence-slot="context-filters">
           <label><span>Oggetto</span><input value={subjectFilter} onChange={(event) => setSubjectFilter(event.target.value)} maxLength={240} /></label>
           <label><span>Mittente</span><input value={senderFilter} onChange={(event) => setSenderFilter(event.target.value)} maxLength={240} /></label>
-          <label><span>Dal</span><input type="date" value={dateFrom} onChange={(event) => setDateFrom(event.target.value)} /></label>
-          <label><span>Al</span><input type="date" value={dateTo} onChange={(event) => setDateTo(event.target.value)} /></label>
+          <label><span>Dal</span><CampoData value={dateFrom} onChange={setDateFrom} /></label>
+          <label><span>Al</span><CampoData value={dateTo} onChange={setDateTo} /></label>
           <label><span>Stato lettura</span><select aria-label="Stato lettura" value={status} onChange={(event) => setStatus(event.target.value as EmailStatus)}>{data.facets.statuses.map((facet) => <option value={facet.value} key={facet.value}>{facet.label} ({facet.count})</option>)}</select></label>
           {copy.includeTelematic ? <label><span>Esito PCT</span><select aria-label="Esito PCT" value={pctStatus} onChange={(event) => setPctStatus(event.target.value)}>{data.facets.pctStatuses.map((facet) => <option value={facet.value} key={facet.value || 'all'}>{facet.label} ({facet.count})</option>)}</select></label> : null}
           <label><span>Ordinamento</span><select value={sort} onChange={(event) => setSort(event.target.value as SortKey)}>{sortOptions.map((item) => <option value={item} key={item}>{sortLabels[item]}</option>)}</select></label>

@@ -8,10 +8,10 @@ La mappa collega endpoint Flask reali, pagine App V2 e contratti OpenAPI. Gli en
 
 ## Sommario
 
-- Endpoint React API contrattualizzati: 476.
-- Endpoint P0/P1 contrattualizzati: 404.
+- Endpoint React API contrattualizzati: 482.
+- Endpoint P0/P1 contrattualizzati: 410.
 - Endpoint con provider verification 200 rappresentativa: 31.
-- Endpoint con provider verification auth-error: 433.
+- Endpoint con provider verification auth-error: 439.
 - Endpoint pubblici della pagina di accesso (stato 200, scritture in errore sicuro senza credenziali): 3.
 - Endpoint pubblici Portale Cliente verificati con errore sicuro senza token valido: 40.
 - Endpoint P2/P3: mappati e completi per autenticazione/errori; success-body da raffinare quando la pagina passa a priorita superiore.
@@ -59,6 +59,7 @@ La mappa collega endpoint Flask reali, pagine App V2 e contratti OpenAPI. Gli en
 | Backup | `/api/v1/ui/backup/ripristina` | `POST` | Backup | P0 | complete | auth-error | `backup.leggi/esegui` | `n/a` | current_tenant | complete-auth-error |
 | Backup | `/api/v1/ui/backup/verifica` | `POST` | Backup | P0 | complete | auth-error | `backup.leggi/esegui` | `n/a` | current_tenant | complete-auth-error |
 | Bootstrap React | `/api/v1/ui/bootstrap` | `GET` | Bootstrap React | P1 | verified | success+auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | verified |
+| Sincronizzazione calendari | `/api/v1/ui/calendari/{provider}/avvia-collegamento` | `GET` | Sincronizzazione calendari | P0 | complete | auth-error | `admin.configura` | `n/a` | current_tenant | complete-auth-error |
 | Sincronizzazione calendari | `/api/v1/ui/calendari/accounts` | `GET` | Sincronizzazione calendari | P0 | complete | auth-error | `admin.configura` | `n/a` | current_tenant | complete-auth-error |
 | Sincronizzazione calendari | `/api/v1/ui/calendari/accounts/{account_id}/disconnect` | `POST` | Sincronizzazione calendari | P0 | complete | auth-error | `admin.configura` | `n/a` | current_tenant | complete-auth-error |
 | Sincronizzazione calendari | `/api/v1/ui/calendari/accounts/{account_id}/sync` | `POST` | Sincronizzazione calendari | P0 | complete | auth-error | `admin.configura` | `n/a` | current_tenant | complete-auth-error |
@@ -164,6 +165,9 @@ La mappa collega endpoint Flask reali, pagine App V2 e contratti OpenAPI. Gli en
 | Fascicoli e documenti | `/api/v1/ui/fascicoli/{id_fasc}/depositi` | `GET` | Fascicoli e documenti | P0 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
 | Fascicoli e documenti | `/api/v1/ui/fascicoli/{id_fasc}/depositi/{deposito_id}/evidence-pack` | `GET` | Fascicoli e documenti | P0 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
 | Fascicoli e documenti | `/api/v1/ui/fascicoli/{id_fasc}/depositi/{deposito_id}/importa-ricevuta` | `POST` | Fascicoli e documenti | P0 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
+| Fascicoli e documenti | `/api/v1/ui/fascicoli/{id_fasc}/depositi/{deposito_id}/ricevute/{ricevuta_id}/originale` | `GET` | Fascicoli e documenti | P0 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
+| Fascicoli e documenti | `/api/v1/ui/fascicoli/{id_fasc}/depositi/{deposito_id}/ricevute/carica` | `GET` | Fascicoli e documenti | P0 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
+| Fascicoli e documenti | `/api/v1/ui/fascicoli/{id_fasc}/depositi/{deposito_id}/ricevute/carica` | `POST` | Fascicoli e documenti | P0 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
 | Fascicoli e documenti | `/api/v1/ui/fascicoli/{id_fasc}/depositi/{deposito_id}/timeline` | `GET` | Fascicoli e documenti | P0 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
 | Fascicoli e documenti | `/api/v1/ui/fascicoli/{id_fasc}/depositi/invia` | `POST` | Fascicoli e documenti | P0 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
 | Fascicoli e documenti | `/api/v1/ui/fascicoli/{id_fasc}/depositi/prepara` | `POST` | Fascicoli e documenti | P0 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
@@ -284,6 +288,7 @@ La mappa collega endpoint Flask reali, pagine App V2 e contratti OpenAPI. Gli en
 | Incassi e pagamenti | `/api/v1/ui/incassi-pagamenti/{id_pagamento}/collega` | `POST` | Incassi e pagamenti | P0 | complete | auth-error | `fatturazione.leggi/scrivi` | `n/a` | current_tenant | complete-auth-error |
 | Incassi e pagamenti | `/api/v1/ui/incassi-pagamenti/{id_pagamento}/link-pagamento` | `POST` | Incassi e pagamenti | P0 | complete | auth-error | `fatturazione.leggi/scrivi` | `n/a` | current_tenant | complete-auth-error |
 | Incassi e pagamenti | `/api/v1/ui/incassi-pagamenti/{id_pagamento}/stato` | `POST` | Incassi e pagamenti | P0 | complete | auth-error | `fatturazione.leggi/scrivi` | `n/a` | current_tenant | complete-auth-error |
+| Incassi e pagamenti | `/api/v1/ui/incassi-pagamenti/esporta` | `GET` | Incassi e pagamenti | P0 | complete | auth-error | `fatturazione.leggi/scrivi` | `n/a` | current_tenant | complete-auth-error |
 | Incassi e pagamenti | `/api/v1/ui/incassi-pagamenti/esporta` | `POST` | Incassi e pagamenti | P0 | complete | auth-error | `fatturazione.leggi/scrivi` | `n/a` | current_tenant | complete-auth-error |
 | Incassi e pagamenti | `/api/v1/ui/incassi-pagamenti/incasso` | `POST` | Incassi e pagamenti | P0 | complete | auth-error | `fatturazione.leggi/scrivi` | `n/a` | current_tenant | complete-auth-error |
 | Ricerca legale | `/api/v1/ui/legal-intelligence` | `GET` | Lex (/app/lex) | P1 | verified | success+auth-error | `sessione/API tenant-aware` | `routes.appV2.legalResearch.home` | current_tenant | verified |
@@ -335,6 +340,7 @@ La mappa collega endpoint Flask reali, pagine App V2 e contratti OpenAPI. Gli en
 | Preventivi | `/api/v1/ui/preventivi/{preventivo_id}/apri-fascicolo` | `POST` | Preventivi | P0 | complete | auth-error | `fatturazione.leggi/scrivi` | `n/a` | current_tenant | complete-auth-error |
 | Preventivi | `/api/v1/ui/preventivi/conferimento/{id_conferimento}` | `GET` | Preventivi | P0 | complete | auth-error | `fatturazione.leggi/scrivi` | `n/a` | current_tenant | complete-auth-error |
 | Preventivi | `/api/v1/ui/preventivi/conferimento/{id_conferimento}/stato` | `POST` | Preventivi | P0 | complete | auth-error | `fatturazione.leggi/scrivi` | `n/a` | current_tenant | complete-auth-error |
+| Preventivi | `/api/v1/ui/preventivi/conferimento/{id_conferimento}/workflow/firma-studio` | `POST` | Preventivi | P0 | complete | auth-error | `fatturazione.leggi/scrivi` | `n/a` | current_tenant | complete-auth-error |
 | Preventivi | `/api/v1/ui/preventivi/conferimento/nuovo` | `GET` | Preventivi | P0 | complete | auth-error | `fatturazione.leggi/scrivi` | `n/a` | current_tenant | complete-auth-error |
 | Preventivi | `/api/v1/ui/preventivi/conferimento/nuovo` | `POST` | Preventivi | P0 | complete | auth-error | `fatturazione.leggi/scrivi` | `n/a` | current_tenant | complete-auth-error |
 | Preventivi | `/api/v1/ui/preventivi/nuovo` | `GET` | Preventivi | P0 | complete | auth-error | `fatturazione.leggi/scrivi` | `n/a` | current_tenant | complete-auth-error |

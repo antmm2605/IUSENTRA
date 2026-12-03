@@ -11,6 +11,7 @@ from typing import Any
 from flask import Flask, flash, g, jsonify, redirect, request, url_for
 
 from pct.document_signature_state import document_has_real_digital_signature
+from .fascicoli_attestazione_routes import register_fascicoli_attestazione_routes
 from web.services.fascicoli_signature_options import (
     messaggio_firma_pubblico as _messaggio_firma_pubblico,
     metadata_firma_cades as _metadata_firma_cades,
@@ -646,9 +647,4 @@ def register_fascicoli_signature_routes(
             app.logger.exception("Errore firma_documento(%s, %s): %s", id_fasc, id_doc, exc)
             return _chiudi_risposta(False, signature_storage_error_message(exc), "danger", status=500)
 
-    @app.route("/fascicoli/<id_fasc>/documenti/<id_doc>/attestazione", methods=["GET", "POST"])
-    def attestazione_conformita(id_fasc, id_doc):
-        """Attestazione di conformità scritta sul PDF nei riquadri scelti, poi firma digitale del documento."""
-        from web.services.attestazione_conformita_runtime import risposta_rotta
-
-        return risposta_rotta(get_fascicoli(), id_fasc, id_doc, decrypt_doc=decrypt_doc, encrypt_doc=encrypt_doc, audit=audit)
+    register_fascicoli_attestazione_routes(app, get_fascicoli=get_fascicoli, decrypt_doc=decrypt_doc, encrypt_doc=encrypt_doc, audit=audit)

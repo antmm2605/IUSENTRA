@@ -1,0 +1,1 @@
+import{gt as e}from"./lettura-fascicolo-B9lCOrmE.js";var t=(t,n)=>e(t,n,{ok:!1,message:`Connessione interrotta: bozza e comando conservati per il recupero.`},{headers:{"X-Requested-With":`XMLHttpRequest`}});export{t};

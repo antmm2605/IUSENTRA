@@ -7,6 +7,7 @@ from types import SimpleNamespace
 from flask import Flask, g
 
 from pct.antiriciclaggio import GestioneAntiriciclaggio
+from pct.clienti import GestioneClienti
 from pct.crm_intake import GestioneCrmIntake
 from pct.storage import StudioDB
 from web.bootstrap.crm_routes import register_crm_routes
@@ -38,6 +39,7 @@ def _app(tmp_path):
     aml = GestioneAntiriciclaggio(
         db_path=str(tmp_path / "antiriciclaggio" / "verifiche.json"), studio_db=db, tenant_id="tenant-qa"
     )
+    clienti = GestioneClienti(db_path=str(tmp_path / "clienti.json"), studio_db=db)
     app = Flask(__name__)
     app.config.update(TESTING=True, SECRET_KEY="qa")
 
@@ -50,7 +52,7 @@ def _app(tmp_path):
         {
             "get_crm": lambda: crm,
             "get_antiriciclaggio": lambda: aml,
-            "get_clienti": lambda: _Repository(),
+            "get_clienti": lambda: clienti,
             "get_soggetti": lambda: _Repository(),
             "get_utenti": _Users,
             "audit": lambda *args, **kwargs: None,
@@ -344,3 +346,18 @@ def test_lex_crea_e_aggiorna_incarico_nativo_con_controllo_revisione(tmp_path, m
             f"Correggi incarico in arrivo ID {contatto.id}; email: rifiutata@example.test"
         )["answer"]
         assert db.conn.execute("SELECT COUNT(*) FROM crm_leads").fetchone()[0] == 1
+
+        g.utente_corrente.ha_permesso = lambda _: True
+        crm.verifica_conflitti(contatto.id)
+        comando = proponi(f"Converti incarico in arrivo ID {contatto.id} in cliente")
+        clienti = GestioneClienti(db_path=str(tmp_path / "clienti.json"), studio_db=db)
+        assert not clienti.tutti()
+        conversione = lex(comando)
+        clienti = GestioneClienti(db_path=str(tmp_path / "clienti.json"), studio_db=db)
+        [cliente] = clienti.tutti()
+        assert cliente.recapiti.email == "aggiornata@example.test"
+        [azione] = conversione["lex_unified_chat"]["renderer_blocks"][0]["items"]
+        assert cliente.id in azione["href"]
+        assert "già collegato" in lex(f"Converti incarico in arrivo ID {contatto.id} in cliente")["answer"]
+        assert "non è più disponibile" in lex(comando)["answer"]
+        assert [c.id for c in clienti.tutti()] == [cliente.id]

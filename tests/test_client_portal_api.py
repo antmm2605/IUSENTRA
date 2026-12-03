@@ -571,3 +571,46 @@ def test_client_portal_scarica_documento_con_la_sessione_senza_codice_nel_link(t
         negato = estraneo.get(f"/api/v1/ui/client-portal/public/documents/{documento}/download")
         assert not negato.data.startswith(b"%PDF")
         assert negato.get_json()["ok"] is False
+
+
+def test_lex_propone_e_legge_appuntamenti_nel_portale_cliente(tmp_path):
+    app = _app(tmp_path)
+    _crea_operatore(app)
+    cliente, fascicolo = _seed_cliente_fascicolo(app)
+
+    with app.test_client() as client:
+        _login(client)
+        token, _ = _create_invite(client, cliente.id, fascicolo.id)
+        assert client.post(f"/api/v1/ui/client-portal/public/invites/{token}/accept", json={}).status_code == 200
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def appuntamenti_cliente():
+            response = client.get("/api/v1/ui/client-portal/public/dashboard", headers={"X-Client-Portal-Token": token})
+            assert response.status_code == 200
+            return response.get_json()["appointments"]
+
+        base = f"nel Portale Clienti del fascicolo ID {fascicolo.id}"
+        elenco = f"Elenca gli appuntamenti {base}"
+        assert "non contiene appuntamenti" in lex(elenco)["answer"]
+        comando = f"Proponi un appuntamento “Colloquio di collaudo” {base}"
+        assert "ambiguo o inesistente" in lex(f"{comando}; 2026-10-25 02:30")["answer"]
+        assert "superiore a zero" in lex(f"{comando}; 2026-06-08 10:00; durata 0 minuti")["answer"]
+        anteprima = lex(f"{comando}; 2026-06-08 10:00; durata 30 minuti; luogo Aula QA; "
+                        "videocall https://meet.example.test/studio/collaudo")
+        scheda, = anteprima["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Inizio", "value": "08/06/2026 10:00"} in scheda["fields"]
+        assert {"label": "Fine", "value": "08/06/2026 10:30"} in scheda["fields"]
+        conferma, = scheda["actions"]
+        assert conferma["requires_confirmation"]
+        assert not appuntamenti_cliente()
+        assert "Appuntamento proposto nel Portale Clienti" in lex(conferma["prompt"])["answer"]
+        [evento] = appuntamenti_cliente()
+        assert evento["title"] == "Colloquio di collaudo" and evento["starts_at"] == "2026-06-08T08:00:00+00:00"
+        assert evento["video_url"] == "https://meet.example.test/studio/collaudo"
+        assert "non è più valida" in lex(conferma["prompt"])["answer"]
+        assert "Aula QA" in str(lex(elenco)["lex_unified_chat"]["renderer_blocks"])
+        assert "pagina richiesta non è disponibile" in lex(elenco + " pagina 2")["answer"]

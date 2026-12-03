@@ -66,3 +66,139 @@ def test_native_edit_preserves_historical_json_extensions_and_stale_snapshot_gua
             current={model.id: replace(projected, note='Bozza superata')})
     stored = json.loads(db.conn.execute(f'SELECT dati_json FROM {table} WHERE id=?', (model.id,)).fetchone()[0])
     assert stored['note'] == changed.note and stored['controlled_legacy_extension'] == extension
+
+
+def test_lex_agenda_sposta_modifica_e_aggiorna_solo_l_appuntamento_confermato(calendar_database, tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask, g, session
+
+    from lex.http_sposta_appuntamento import gestisci_appuntamento_http_payload
+    from pct.agenda import Agenda
+
+    agenda = Agenda(str(tmp_path / "agenda.json"), studio_db=calendar_database)
+    appuntamento = agenda.aggiungi("Colloquio controllato", TipoAppuntamento.ALTRO, "2027-01-18T10:00:00", 30, "Studio")
+    secondo = agenda.aggiungi("Colloquio controllato", TipoAppuntamento.ALTRO, "2027-01-19T10:00:00", 30, "Studio")
+    monkeypatch.setattr("web.helpers.get_agenda", lambda: agenda)
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "letture.json")
+    app = Flask(__name__)
+    app.secret_key = "solo-collaudo-agenda"
+    audit, sincronizzate, allineate = [], [], []
+    app.extensions["core_runtime"] = {
+        "audit": lambda *args: audit.append(args),
+        "sync_pubblica": lambda *args: sincronizzate.append(args),
+    }
+    app.extensions["allinea_agenda_scadenze"] = {
+        "spostamento": lambda *args: allineate.append(("spostamento", *args)),
+        "eliminazione": lambda *args, **kwargs: allineate.append(("eliminazione", *args)),
+    }
+
+    def conferma(payload):
+        return next(a["prompt"] for a in payload["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+                    if a.get("requires_confirmation"))
+
+    with app.test_request_context():
+        assert gestisci_appuntamento_http_payload("Mostra l’Agenda") is None
+        session["tenant_slug"] = "studio"
+        permessi = {"agenda.leggi"}
+        g.utente_corrente = SimpleNamespace(id="op", ha_permesso=permessi.__contains__)
+        id_voce = f"l’appuntamento ID {appuntamento.id}"
+        sposta = f"Sposta {id_voce} al"
+        assert "non consente di modificare" in gestisci_appuntamento_http_payload(sposta + " 20/01/2027")["answer"]
+        permessi.add("agenda.scrivi")
+        assert "Più appuntamenti corrispondono" in gestisci_appuntamento_http_payload(
+            "Sposta l’appuntamento Colloquio controllato al 20/01/2027"
+        )["answer"]
+        assert "data e un orario validi" in gestisci_appuntamento_http_payload(sposta + " 31/02/2027")["answer"]
+        conflitto = gestisci_appuntamento_http_payload(sposta + " 19/01/2027 alle 10:00")
+        assert "si sovrappone" in conflitto["answer"]
+        assert all(not a.get("requires_confirmation") for a in conflitto["lex_unified_chat"]["renderer_blocks"][-1]["items"])
+
+        prima = agenda.get(appuntamento.id).data_ora
+        token = conferma(gestisci_appuntamento_http_payload(sposta + " 20/01/2027 alle 11:00"))
+        assert agenda.get(appuntamento.id).data_ora == prima and not sincronizzate
+        assert "Appuntamento spostato" in gestisci_appuntamento_http_payload(token)["answer"]
+        assert agenda.get(appuntamento.id).data_ora == "2027-01-20T11:00:00"
+        assert agenda.get(secondo.id).data_ora == "2027-01-19T10:00:00"
+        assert allineate == [("spostamento", appuntamento.id, prima, "2027-01-20T11:00:00")]
+        assert "conferma non è più valida" in gestisci_appuntamento_http_payload(token)["answer"]
+
+        modifica = f"Modifica {id_voce}; "
+        assert "da 4 a 200" in gestisci_appuntamento_http_payload(modifica + "titolo no")["answer"]
+        assert "una sola volta" in gestisci_appuntamento_http_payload(modifica + "luogo Studio; luogo Altro")["answer"]
+        assert "come numero di minuti" in gestisci_appuntamento_http_payload(modifica + "durata molte")["answer"]
+        modifica_valida = modifica + "titolo Revisione atti; durata 45; luogo svuota; note Verifica conclusa"
+        token = conferma(gestisci_appuntamento_http_payload(modifica_valida))
+        obsoleta = conferma(gestisci_appuntamento_http_payload(modifica + "titolo Titolo obsoleto"))
+        assert "Dati dell’appuntamento aggiornati" in gestisci_appuntamento_http_payload(token)["answer"]
+        letta = agenda.get(appuntamento.id)
+        assert (letta.titolo, letta.durata_minuti, letta.luogo, letta.note) == ("Revisione atti", 45, "", "Verifica conclusa")
+        assert "L’appuntamento è cambiato" in gestisci_appuntamento_http_payload(obsoleta)["answer"]
+        assert agenda.get(appuntamento.id).titolo == "Revisione atti"
+
+        token = conferma(gestisci_appuntamento_http_payload(f"Annulla {id_voce}"))
+        assert "aggiornato a annullato" in gestisci_appuntamento_http_payload(token)["answer"]
+        assert agenda.get(appuntamento.id).stato.value == "ANNULLATO"
+        assert "già nello stato" in gestisci_appuntamento_http_payload(f"Annulla {id_voce}")["answer"]
+        assert "non consente lo spostamento" in gestisci_appuntamento_http_payload(sposta + " 21/01/2027")["answer"]
+
+        assert "non consente di modificare" in gestisci_appuntamento_http_payload(f"Elimina {id_voce}")["answer"]
+        permessi.add("agenda.elimina")
+        token = conferma(gestisci_appuntamento_http_payload(f"Elimina {id_voce}"))
+        assert "Appuntamento eliminato" in gestisci_appuntamento_http_payload(token)["answer"]
+        assert agenda.get(appuntamento.id) is None and agenda.get(secondo.id) is not None
+        assert [evento[0] for evento in audit] == ["agenda.sposta", "agenda.modifica", "agenda.stato", "agenda.elimina"]
+        assert [voce[0] for voce in sincronizzate] == ["modifica", "modifica", "modifica", "elimina"]
+
+
+def test_lex_agenda_verifica_cliente_e_fascicolo_prima_di_riassegnare(calendar_database, tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask, g, session
+
+    from lex.http_sposta_appuntamento import gestisci_appuntamento_http_payload
+    from pct.agenda import Agenda
+    from pct.clienti import GestioneClienti, TipoCliente
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+
+    agenda = Agenda(str(tmp_path / "agenda.json"), studio_db=calendar_database)
+    clienti = GestioneClienti(str(tmp_path / "clienti.json"), studio_db=calendar_database)
+    fascicoli = GestioneFascicoli(str(tmp_path / "fascicoli.json"), str(tmp_path / "documenti"), studio_db=calendar_database)
+    cliente = clienti.nuovo(TipoCliente.PERSONA_FISICA, nome="Alba", cognome="Collaudo")
+    altro = clienti.nuovo(TipoCliente.PERSONA_FISICA, nome="Bruno", cognome="Collaudo")
+    fascicolo = fascicoli.nuovo("Fascicolo agenda", TipoFascicolo.CIVILE, id_cliente=cliente.id, tribunale="Tribunale di Palmi",
+                               numero_rg="95", anno_rg=2026)
+    appuntamento = agenda.aggiungi("Colloquio da collegare", TipoAppuntamento.ALTRO, "2027-01-18T10:00:00")
+    monkeypatch.setattr("web.helpers.get_agenda", lambda: agenda)
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: clienti)
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: fascicoli)
+    monkeypatch.setattr("web.helpers.get_scadenziario", lambda: SimpleNamespace(tutte=lambda **_: []))
+    monkeypatch.setattr("web.helpers.get_wizard_pro", lambda: SimpleNamespace(lista=lambda: []))
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "letture.json")
+    app = Flask(__name__)
+    app.secret_key = "solo-collaudo-collegamenti"
+    app.extensions["core_runtime"] = {"audit": lambda *args: None, "sync_pubblica": lambda *args: None}
+    app.extensions["allinea_agenda_scadenze"] = {}
+
+    with app.test_request_context():
+        session["tenant_slug"] = "studio"
+        permessi = {"agenda.leggi", "agenda.scrivi", "fascicoli.leggi", "clienti.leggi"}
+        g.utente_corrente = SimpleNamespace(id="op", ha_permesso=permessi.__contains__)
+        comando = f"Modifica l’appuntamento ID {appuntamento.id}; fascicolo ID {fascicolo.id}"
+        assert "non coincide" in gestisci_appuntamento_http_payload(comando + f"; cliente ID {altro.id}")["answer"]
+        proposta = gestisci_appuntamento_http_payload(comando)
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
+        assert agenda.get(appuntamento.id).id_fascicolo == ""
+        permessi.remove("fascicoli.leggi")
+        assert "destinazione non è più visibile" in gestisci_appuntamento_http_payload(conferma)["answer"]
+        assert agenda.get(appuntamento.id).id_fascicolo == ""
+        permessi.add("fascicoli.leggi")
+
+        proposta = gestisci_appuntamento_http_payload(comando)
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
+        assert "Dati dell’appuntamento aggiornati" in gestisci_appuntamento_http_payload(conferma)["answer"]
+        collegato = agenda.get(appuntamento.id)
+        assert collegato.id_fascicolo == fascicolo.id and collegato.id_cliente == cliente.id
+        assert collegato.tribunale == "Tribunale di Palmi"
+        invariata = gestisci_appuntamento_http_payload(comando, fascicolo.id)
+        assert "già registrati" in invariata["answer"]

@@ -118,13 +118,21 @@ def test_lex_ricerca_indice_in_sola_lettura_e_rispetta_cartella_condivisa(tmp_pa
     from lex.http_ricerca_studio import ricerca_studio_http_payload
 
     path = tmp_path / "global_search.db"
+    numerati = [{"id": f"N{n}", "nome": f"Promemoria {n}.pdf"} for n in range(1, 10)]
     repository = GlobalSearchRepository(path)
     try:
-        indexer = GlobalSearchIndexer(repository, adapters=[FascicoliSearchAdapter()])
+        indexer = GlobalSearchIndexer(repository, adapters=[FascicoliSearchAdapter(), DocumentiSearchAdapter()])
         indexer.reindex_all({
             "tenant_id": "tenant-a",
             "fascicoli": FakeManager([
-                {"id": "F1", "titolo": "Conferma verifica", "id_cliente": "C1"},
+                {
+                    "id": "F1", "titolo": "Conferma verifica", "id_cliente": "C1",
+                    "documenti": [
+                        {"id": "D1", "nome": "Sentenza campione.pdf"},
+                        {"id": "D2", "nome": "Sentenza superata.pdf"},
+                        *numerati,
+                    ],
+                },
                 {"id": "F2", "titolo": "Conferma riservata", "id_cliente": "C2"},
             ]),
         })
@@ -133,19 +141,204 @@ def test_lex_ricerca_indice_in_sola_lettura_e_rispetta_cartella_condivisa(tmp_pa
     monkeypatch.setattr("web.services.global_search_context.percorso_indice_ricerca_studio", lambda: path)
     monkeypatch.setattr("web.blueprints.global_search._tenant_id", lambda: "tenant-a")
     monkeypatch.setattr("web.services.clienti_visibilita.clienti_condivisi_con_utente", lambda: {"C1"})
-    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: {"F1": SimpleNamespace(id_cliente="C1")})
+    fascicolo = SimpleNamespace(
+        id="F1", id_cliente="C1", titolo="Conferma verifica",
+        documenti=[
+            SimpleNamespace(id="D1", eliminato_il=None),
+            SimpleNamespace(id="D2", eliminato_il="2026-12-01"),
+            *(SimpleNamespace(id=doc["id"], eliminato_il=None) for doc in numerati),
+        ],
+    )
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(
+        get={"F1": fascicolo}.get,
+        tutti=lambda **_: [fascicolo],
+    ))
 
     def vietato(*_):
         raise AssertionError("Lex non deve alterare lo schema dell’indice.")
 
     monkeypatch.setattr(GlobalSearchRepository, "_ensure_schema", vietato)
     with Flask(__name__).test_request_context():
+        assert "Accedi allo studio" in ricerca_studio_http_payload("Cerca nello studio Conferma")["answer"]
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "fascicoli.leggi")
-        risposta = ricerca_studio_http_payload("Cerca nello studio “Conferma”")
+        risposta = ricerca_studio_http_payload("Cerca nello studio “Conferma” solo in fascicoli")
+        suggerimenti = ricerca_studio_http_payload("Mostra i suggerimenti di ricerca nello studio per “Conferma”")
+        scorciatoie = suggerimenti["lex_unified_chat"]["renderer_blocks"][0]["items"]
+        assert scorciatoie == [{"label": "Conferma verifica", "href": "/fascicoli/F1"}]
+        assert "disponibili in 1" in ricerca_studio_http_payload("Cerca nello studio “Conferma” pagina 2")["answer"]
+        assert "Non ho trovato risultati visibili" in ricerca_studio_http_payload("Cerca nello studio nessunrisultato")["answer"]
+        assert "da 2 a 200 caratteri" in ricerca_studio_http_payload("Cerca nello studio x")["answer"]
+        assert "Indica un solo fascicolo visibile" in ricerca_studio_http_payload(
+            "Cerca nello studio Conferma nel fascicolo ID F2"
+        )["answer"]
+        documenti = ricerca_studio_http_payload("Cerca nello studio Sentenza solo in documenti nel fascicolo ID F1")
+        assert "Fascicolo «Conferma verifica»" in documenti["answer"]
+        schede = [b for b in documenti["lex_unified_chat"]["renderer_blocks"] if b["type"] == "client_card"]
+        assert [(b["title"], b["url"]) for b in schede] == [
+            ("Sentenza campione.pdf", "/fascicoli/F1/documenti/D1/visualizza"),
+        ]
+        prima = ricerca_studio_http_payload("Cerca nello studio Promemoria solo in documenti")
+        ultima = ricerca_studio_http_payload("Cerca nello studio Promemoria solo in documenti pagina 2")
+        assert "pagina 2" in prima["answer"]
+        prima_pagina = {b["url"] for b in prima["lex_unified_chat"]["renderer_blocks"] if b["type"] == "client_card"}
+        seconda_pagina = {b["url"] for b in ultima["lex_unified_chat"]["renderer_blocks"] if b["type"] == "client_card"}
+        assert len(prima_pagina) == 8 and len(seconda_pagina) == 1
+        assert prima_pagina.isdisjoint(seconda_pagina)
+        assert "Indica una categoria" in ricerca_studio_http_payload(
+            "Cerca nello studio Conferma solo in sconosciuta"
+        )["answer"]
+        assert "non consente di consultare questa categoria" in ricerca_studio_http_payload(
+            "Cerca nello studio Conferma solo in economia"
+        )["answer"]
+        g.utente_corrente.ha_permesso = lambda p: p == "agenda.leggi"
+        assert "non consente di consultare il fascicolo" in ricerca_studio_http_payload(
+            "Cerca nello studio Conferma nel fascicolo ID F1"
+        )["answer"]
     blocchi = risposta["lex_unified_chat"]["renderer_blocks"]
     assert [(blocco["title"], blocco.get("url")) for blocco in blocchi if blocco["type"] == "client_card"] == [
         ("Conferma verifica", "/fascicoli/F1"),
     ]
+
+
+
+
+def test_lex_stato_indice_visibile_soltanto_a_chi_configura_lo_studio(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask, g
+
+    from lex.http_ricerca_studio import stato_indice_ricerca_http_payload
+
+    path = tmp_path / "global_search.db"
+    monkeypatch.setattr("web.services.global_search_context.percorso_indice_ricerca_studio", lambda: path)
+    monkeypatch.setattr("web.blueprints.global_search._tenant_id", lambda: "studio-a")
+    domanda = "Mostra lo stato dell’indice di Ricerca Studio"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda p: p == "fascicoli.leggi")
+        assert "richiede il permesso" in stato_indice_ricerca_http_payload(domanda)["answer"]
+        g.utente_corrente.ha_permesso = lambda p: p == "admin.configura"
+        assert "non è ancora disponibile" in stato_indice_ricerca_http_payload(domanda)["answer"]
+
+        repository = GlobalSearchRepository(path)
+        try:
+            indexer = GlobalSearchIndexer(repository, adapters=[FascicoliSearchAdapter()])
+            for tenant in ("studio-a", "studio-b"):
+                entries = [{"id": f"F{n}", "titolo": f"Fascicolo {n}"} for n in range(1 if tenant == "studio-a" else 2)]
+                indexer.reindex_all({"tenant_id": tenant, "fascicoli": FakeManager(entries)})
+        finally:
+            repository.close()
+
+        risultato = stato_indice_ricerca_http_payload(domanda)
+        scheda, tipologie, collegamento = risultato["lex_unified_chat"]["renderer_blocks"]
+        assert any(campo["label"] == "Voci indicizzate" and str(campo["value"]) == "1" for campo in scheda["fields"])
+        assert tipologie["fields"][0]["label"] == "Fascicolo"
+        assert collegamento["items"][0]["href"] == "/global-search"
+
+
+def test_lex_aggiorna_indice_solo_dopo_conferma_dello_stesso_studio(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask, g, session
+
+    from lex.http_ricerca_studio import aggiorna_ricerca_studio_http_payload
+
+    app = Flask(__name__)
+    app.secret_key = "solo-collaudo-indice"
+    chiamate = []
+
+    def aggiorna():
+        chiamate.append(session["tenant_slug"])
+        return {"stats": {"total": 3}, "report": {"errors": ["fonte indisponibile"]}}, 200
+
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "letture.json")
+    monkeypatch.setattr("web.blueprints.global_search._tenant_id", lambda: session["tenant_slug"])
+    monkeypatch.setattr("web.blueprints.global_search.aggiorna_indice_studio", aggiorna)
+    with app.test_request_context():
+        session["tenant_slug"] = "studio-a"
+        g.utente_corrente = SimpleNamespace(id="operatore", ha_permesso=lambda _: False)
+        domanda = "Aggiorna l’indice di Cerca nello studio"
+        assert "non consente" in aggiorna_ricerca_studio_http_payload(domanda)["answer"]
+
+        g.utente_corrente.ha_permesso = lambda p: p == "fascicoli.leggi"
+        proposta = aggiorna_ricerca_studio_http_payload(domanda)
+        azione, = proposta["lex_unified_chat"]["renderer_blocks"][0]["items"]
+        assert azione["requires_confirmation"]
+        assert chiamate == []
+
+        session["tenant_slug"] = "studio-b"
+        conferma = azione["prompt"]
+        assert "non è più valida" in aggiorna_ricerca_studio_http_payload(conferma)["answer"]
+        assert chiamate == []
+
+        session["tenant_slug"] = "studio-a"
+        risposta = aggiorna_ricerca_studio_http_payload(conferma)
+        assert "Voci indicizzate: 3." in risposta["answer"]
+        assert "ha restituito errori" in risposta["answer"]
+        assert "non è più valida" in aggiorna_ricerca_studio_http_payload(conferma)["answer"]
+        assert chiamate == ["studio-a"]
+
+
+
+def test_lex_reindicizza_la_scheda_scelta_e_ricontrolla_i_permessi(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask, g, session
+
+    from lex.http_ricerca_studio import aggiorna_ricerca_studio_http_payload
+
+    app = Flask(__name__)
+    app.secret_key = "solo-collaudo-scheda"
+    clienti = {"C1": SimpleNamespace(id="C1", nome_completo="Cliente collaudo")}
+    documento = SimpleNamespace(id="D1", nome="Sentenza campione.pdf", eliminato_il=None)
+    fascicolo = SimpleNamespace(id="F1", id_cliente="C1", titolo="Fascicolo collaudo", documenti=[documento])
+    chiamate = []
+
+    def aggiorna(tipo, identificativo):
+        chiamate.append((tipo, identificativo))
+        return {"report": {"indexed": True}}, 200
+
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "letture.json")
+    monkeypatch.setattr("web.blueprints.global_search._tenant_id", lambda: session["tenant_slug"])
+    monkeypatch.setattr("web.blueprints.global_search.aggiorna_voce_indice_studio", aggiorna)
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: clienti)
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(tutti=lambda **_: [fascicolo]))
+    with app.test_request_context():
+        session["tenant_slug"] = "studio"
+        permessi = {"clienti.leggi"}
+        g.utente_corrente = SimpleNamespace(id="operatore", ha_permesso=permessi.__contains__)
+        domanda = "Reindicizza il cliente ID C1"
+        assert "richiede il permesso" in aggiorna_ricerca_studio_http_payload(domanda)["answer"]
+
+        permessi.add("admin.configura")
+        assert "non è consultabile" in aggiorna_ricerca_studio_http_payload("Reindicizza il cliente ID C2")["answer"]
+
+        proposta = aggiorna_ricerca_studio_http_payload(domanda)
+        assert "Cliente collaudo" in proposta["answer"]
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["prompt"]
+        permessi.remove("admin.configura")
+        assert "non è consultabile" in aggiorna_ricerca_studio_http_payload(conferma)["answer"]
+        assert chiamate == []
+
+        permessi.add("admin.configura")
+        proposta = aggiorna_ricerca_studio_http_payload(domanda)
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["prompt"]
+        assert "Scheda aggiornata" in aggiorna_ricerca_studio_http_payload(conferma)["answer"]
+        assert chiamate == [("cliente", "C1")]
+
+        reindicizza = "Reindicizza il documento ID D1 del fascicolo ID F1"
+        assert "non è consultabile" in aggiorna_ricerca_studio_http_payload(reindicizza)["answer"]
+        permessi.add("fascicoli.leggi")
+        proposta = aggiorna_ricerca_studio_http_payload(reindicizza)
+        assert "Sentenza campione.pdf" in proposta["answer"]
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["prompt"]
+        documento.eliminato_il = "2026-12-01"
+        assert "non è consultabile" in aggiorna_ricerca_studio_http_payload(conferma)["answer"]
+
+        proposta = aggiorna_ricerca_studio_http_payload("Reindicizza il fascicolo ID F1")
+        assert "Fascicolo collaudo" in proposta["answer"]
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["prompt"]
+        assert "Scheda aggiornata" in aggiorna_ricerca_studio_http_payload(conferma)["answer"]
+        assert chiamate == [("cliente", "C1"), ("fascicolo", "F1")]
 
 
 def test_filtri_fascicolo_e_tipo_sono_applicati_prima_del_limite(tmp_path):

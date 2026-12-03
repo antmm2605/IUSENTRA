@@ -177,6 +177,7 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
     ),
     "coverage-critical": (
         REPO_ROOT / "tests" / "test_lex_case_law_exact_search.py",
+        REPO_ROOT / "tests" / "test_global_search.py",
         REPO_ROOT / "tests" / "test_official_web_gazzetta.py",
         REPO_ROOT / "tests" / "test_assistente_language_guidance.py",
         REPO_ROOT / "tests" / "test_assistente_social_intent.py",
@@ -265,6 +266,7 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         REPO_ROOT / "tests" / "test_docker_cleanup_rollback.py",
         REPO_ROOT / "tests" / "test_preventivi_sql_concurrency.py",
         REPO_ROOT / "tests" / "test_timesheet_command_json.py",
+        REPO_ROOT / "tests" / "test_timer_timesheet_atomico.py",
         REPO_ROOT / "tests" / "test_template_runtime_snapshot_sql.py",
         REPO_ROOT / "tests" / "test_deposit_query_worker_runtime.py",
         REPO_ROOT / "tests" / "test_lex_deposit_query_tool.py",

@@ -43,7 +43,7 @@ Inventario generato da `scripts/react-migration/generate_app_v2_test_docs.py`. N
 | --- | --- | --- |
 | acquisition-ocr | 20 | tests/test_document_ocr.py, tests/test_document_ocr_documento.py, tests/test_document_ocr_formato.py, tests/test_editor_html_docx.py, tests/test_document_tools.py ... |
 | complementare | 0 | n.d. |
-| coverage-critical | 411 | tests/test_preparazioni_http.py, tests/test_impostazioni_pec_local_signer_react.py, tests/test_lex_case_law_exact_search.py, tests/test_global_search.py, tests/test_controllo_studio_completamento_collettivo.py ... |
+| coverage-critical | 412 | tests/test_impostazioni_firma.py, tests/test_preparazioni_http.py, tests/test_impostazioni_pec_local_signer_react.py, tests/test_lex_case_law_exact_search.py, tests/test_global_search.py ... |
 | e2e-nightly | 4 | tests/e2e/test_studio_reale_flow.py, tests/e2e/test_ai_pipeline_full.py, tests/e2e/test_tenant_migration_full.py, tests/e2e/test_operational_crash_day.py |
 | e2e-smoke | 1 | tests/e2e/test_studio_reale_flow.py |
 | legal-tools | 10 | tests/test_calcolatori_decadenze_e_cassazione.py, tests/test_normative_article_reader.py, tests/test_strumenti_legali.py, tests/test_strumenti_legali_end_to_end.py, tests/test_strumenti_processuali.py ... |
@@ -1228,7 +1228,7 @@ Inventario generato da `scripts/react-migration/generate_app_v2_test_docs.py`. N
 | Impostazioni | Security | tests/test_postgres_backup.py | audit | estendere solo se emerge una route/area non coperta dalla matrice | censito |
 | Impostazioni | Tenant isolation | tests/test_hetzner_backup_retention.py | tenant, feature flag, file, audit | estendere solo se emerge una route/area non coperta dalla matrice | censito |
 | Impostazioni | Tenant isolation | tests/test_hetzner_structured_backup.py | tenant, audit | estendere solo se emerge una route/area non coperta dalla matrice | censito |
-| Impostazioni | Tenant isolation | tests/test_impostazioni_firma.py | tenant, file, audit | estendere solo se emerge una route/area non coperta dalla matrice | censito |
+| Impostazioni | Tenant isolation | tests/test_impostazioni_firma.py | 403/RBAC, tenant, file, audit | estendere solo se emerge una route/area non coperta dalla matrice | censito |
 | Impostazioni | Tenant isolation | tests/test_impostazioni_sdi_config.py | tenant, feature flag, contratto | estendere solo se emerge una route/area non coperta dalla matrice | censito |
 | Impostazioni | Tenant isolation | tests/test_scheduler_backup_registro.py | tenant | estendere solo se emerge una route/area non coperta dalla matrice | censito |
 | Lex/Ricerca | API contract | lex/tests/test_archivi_pubblici_lex.py | tenant | provider verification copre campione; estendere schema response P0/P1 puntuali | censito |

@@ -113,3 +113,53 @@ def test_script_impostazioni_firma_verifica_local_signer_sul_pc_locale():
     assert "const LOCAL_SIGNER_BASE = 'http://127.0.0.1:27272';" in script
     assert "LOCAL_SIGNER_BASE + '/ping'" in script
     assert "/api/firma/pkcs11/status" not in script
+
+
+def test_lex_firma_aggiorna_le_impostazioni_native_e_gestisce_conferme_superate(tmp_path):
+    from flask import g
+
+    from lex.http_configurazione_firma import (
+        configurazione_firma_http_payload,
+        modifica_configurazione_firma_http_payload,
+        modifica_firma_personale_http_payload,
+    )
+    from web.services.firma_profilo_runtime import payload_personale
+    from web.services.react_impostazioni_bridge import leggi_configurazione_firma_studio
+
+    app = create_app(_cfg_web(tmp_path))
+    with app.test_client() as client:
+        assert client.post("/login", data={"username": "admin", "password": "admin"}).status_code == 302
+        client.get("/api/v1/ui/impostazioni")
+        assert g.utente_corrente.ha_permesso("admin.configura")
+
+        def proponi(handler, domanda):
+            scheda, = handler(domanda)["lex_unified_chat"]["renderer_blocks"]
+            azione, = scheda["actions"]
+            assert azione["requires_confirmation"]
+            return azione["prompt"]
+
+        modifica = modifica_configurazione_firma_http_payload
+        assert "tra 1 e 365" in modifica('Imposta il preavviso del certificato a "0"')["answer"]
+        assert "valori disponibili" in modifica('Imposta il canale di firma in "non valido"')["answer"]
+        vecchia = proponi(modifica, 'Imposta il preavviso del certificato a "67"')
+        nuova = proponi(modifica, 'Imposta il preavviso del certificato a "68"')
+        assert leggi_configurazione_firma_studio()["certificato_giorni_preavviso"] != 68
+        assert "lex_unified_chat" in modifica(nuova)
+        assert leggi_configurazione_firma_studio()["certificato_giorni_preavviso"] == 68
+        assert "lex_unified_chat" not in modifica(vecchia)
+        assert leggi_configurazione_firma_studio()["certificato_giorni_preavviso"] == 68
+        assert "68" in str(configurazione_firma_http_payload("Mostra la configurazione della firma"))
+        assert "tab=firma" in str(configurazione_firma_http_payload("Apri le impostazioni della firma"))
+
+        personale = modifica_firma_personale_http_payload
+        assert "Firma dello studio, Dispositivo o Firma remota" in personale(
+            'Imposta la mia firma in "altro"')["answer"]
+        comando = proponi(personale, 'Imposta la mia firma in "Dispositivo"')
+        assert payload_personale()["valori"]["canale"] == "studio"
+        assert "lex_unified_chat" in personale(comando)
+        assert payload_personale()["valori"]["canale"] == "pkcs11"
+        assert "Profilo personale" in str(configurazione_firma_http_payload("Mostra la mia firma"))
+        assert "già impostato" in personale('Imposta la mia firma in "Dispositivo"')["answer"]
+        assert "lex_unified_chat" in personale(proponi(personale, "Ripristina la firma dello studio per me"))
+        assert payload_personale()["valori"]["canale"] == "studio"
+        assert "non è più valida" in personale(comando)["answer"]

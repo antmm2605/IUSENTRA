@@ -713,3 +713,111 @@ def test_api_fascicolo_segnala_cades_legacy_da_rigenerare_senza_controfirma(tmp_
     assert row["signatureNeedsRefresh"] is True
     assert "signingCertificateV2" in row["signatureMissingAttributes"]
     assert row["statusLabel"] == "Firma CAdES-BES da aggiornare"
+
+
+def test_lex_applica_profilo_regia_con_revisione_e_checklist_native(tmp_path):
+    from tests.test_applicazioni import _crea_operatore, _login
+
+    app, _, fascicolo = _app_with_fascicolo(tmp_path)
+    _crea_operatore(app)
+    endpoint = f"/api/v1/ui/fascicoli/{fascicolo.id}/regia"
+    codice = "PROC_LIC_IMP_001"
+    with app.test_client() as client:
+        _login(client)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def prepara():
+            riepilogo, scheda = lex(comando)["lex_unified_chat"]["renderer_blocks"]
+            assert {"label": "Stato", "value": "Da confermare"} in riepilogo["fields"]
+            assert {"label": "Codice", "value": codice} in scheda["fields"]
+            return scheda["actions"][0]["prompt"]
+
+        ambito = f"del fascicolo ID {fascicolo.id}"
+        elenco = f"Mostra il profilo procedurale {ambito}"
+        duplicato = f"Applica il profilo procedurale codice NON_ESISTE {ambito}"
+        comando = f"Applica il profilo procedurale codice {codice} {ambito}"
+        nativo = client.get(endpoint).get_json()
+        assert nativo["profile"]["candidate"]["code"] == codice
+        assert codice in repr(lex(elenco))
+        assert "un solo fascicolo visibile" in lex(elenco.replace(fascicolo.id, "inesistente"))["answer"]
+        assert "non figura" in lex(duplicato)["answer"]
+        assert "Le scelte disponibili" in lex(elenco + " pagina 999")["answer"]
+
+        vecchia = prepara()
+        with app.app_context():
+            app.extensions["core_runtime"]["get_fascicoli"]().aggiorna(fascicolo.id, titolo="Regia aggiornata dallo studio")
+        assert "Regia aggiornata dallo studio" in repr(lex(elenco))
+        assert "cambiato" in lex(vecchia)["answer"]
+        assert client.get(endpoint).get_json()["page_state"] == "profilo_da_confermare"
+
+        conferma = prepara()
+        esito = lex(conferma)
+        assert "Riapri la proposta" not in esito["answer"]
+        assert "non è più valida" in lex(conferma)["answer"]
+        dopo = client.get(endpoint).get_json()
+        assert dopo["page_state"] != "profilo_da_confermare"
+        assert dopo["profile"]["code"] == codice
+        assert dopo["checklist"]
+        riepilogo = lex(elenco)["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Codice applicato", "value": codice} in riepilogo["fields"]
+
+
+def test_lex_regia_lega_cronologia_e_ricevuta_originale_alla_sessione_esatta(tmp_path):
+    from hashlib import sha256
+
+    from pct.practice_engine.receipt_tracker import import_receipt
+    from tests.test_applicazioni import _crea_operatore, _login
+
+    app, _, fascicolo = _app_with_fascicolo(tmp_path)
+    _crea_operatore(app)
+    with app.test_client() as client:
+        _login(client)
+        _conferma_profilo_regia(app, client, fascicolo)
+
+        def lex(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        ambito = f"del fascicolo ID {fascicolo.id}"
+        assert "non ha sessioni" in lex(f"Mostra le sessioni di deposito Regia {ambito}")["answer"]
+        originale = b"Subject: ricevuta di collaudo\r\n\r\nAccettazione del messaggio di prova.\r\n"
+        with app.app_context():
+            repo = app.extensions["core_runtime"]["get_practice_engine"]()
+            sessione = repo.create_deposit_session(fascicolo.id, "PROC_LIC_IMP_001", "PCT_LAVORO", status="INVIATO")
+            altro = repo.create_deposit_session(fascicolo.id, "PROC_LIC_IMP_001", "PCT_LAVORO", status="IN_PREPARAZIONE")
+            risultato = import_receipt(
+                repo, deposito_id=sessione.id, fascicolo_id=fascicolo.id, channel="PCT_LAVORO",
+                payload={"receipt_type": "ACCETTAZIONE_PEC", "positive": True}, original_bytes=originale, original_name="accettazione.eml",
+            )
+            ricevuta = risultato["receipt"]
+
+        assert "Indica l’ID della sessione" in lex(f"Mostra le ricevute del deposito Regia {ambito}")["answer"]
+        errore = lex(f"Mostra le ricevute del deposito Regia sessione ID dep_inesistente {ambito}")
+        assert "non appartiene al fascicolo" in errore["answer"]
+        in_sessione = f"sessione ID {sessione.id} {ambito}"
+        vuota = lex(f"Mostra le ricevute del deposito Regia sessione ID {altro.id} {ambito}")
+        assert "non riporta voci" in vuota["answer"]
+        assert "disponibili in 1 pagine" in lex(f"Mostra le ricevute del deposito Regia {in_sessione} pagina 2")["answer"]
+
+        elenco = lex(f"Mostra le ricevute del deposito Regia {in_sessione}")
+        _, scheda, scheda_ricevuta = elenco["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Impronta SHA-256", "value": sha256(originale).hexdigest()} in scheda_ricevuta["fields"]
+        assert scheda_ricevuta["title"] == "accettazione.eml"
+        download = client.get(scheda_ricevuta["actions"][0]["href"])
+        assert download.status_code == 200 and download.data == originale
+        carica = lex(f"Carica la ricevuta del deposito Regia {in_sessione}")["lex_unified_chat"]["renderer_blocks"][-1]
+        assert carica["actions"][-1]["href"].endswith("/ricevute/carica")
+        assert client.get(carica["actions"][-1]["href"]).status_code == 200
+        assert client.get(scheda["actions"][0]["href"]).mimetype == "application/zip"
+        pacchetto = lex(f"Mostra il pacchetto prove del deposito Regia {in_sessione}")
+        assert "pacchetto prove del gestionale" in pacchetto["answer"]
+        assert pacchetto["lex_unified_chat"]["renderer_blocks"][-1]["actions"][0] == scheda["actions"][0]
+        cronologia = lex(f"Mostra la cronologia del deposito Regia {in_sessione}")
+        assert len(cronologia["lex_unified_chat"]["renderer_blocks"]) > 2
+        Path(ricevuta.original_path).write_bytes(b"Alterazione di prova")
+        assert client.get(scheda_ricevuta["actions"][0]["href"]).status_code == 409

@@ -237,6 +237,12 @@ def test_assistente_chat_stream_risponde_con_dati_cliente_reali(tmp_path: Path):
             json={"message": "mi dati i dati del cliente marco moscato", "context_label": "Contesto clienti"},
         )
 
+        stream = response.get_data(as_text=True)
+        assert response.status_code == 200
+        assert "Moscato Marco" in stream
+        assert "marco.moscato@example.test" in stream
+        assert "base documentale disponibile non e' ancora sufficiente" not in stream
+
         studio_nativo = client.get("/api/v1/ui/studio").get_json()
         studio_lex = client.post("/api/assistente/chat", json={"messages": [
             {"role": "user", "content": "Mostra il quadro organizzativo dello studio"},
@@ -291,14 +297,6 @@ def test_assistente_chat_stream_risponde_con_dati_cliente_reali(tmp_path: Path):
         pdf = client.get(azione_pdf["href"])
         assert pdf.status_code == 200 and pdf.mimetype == "application/pdf"
         assert pdf.data.startswith(b"%PDF-")
-
-
-
-    stream = response.get_data(as_text=True)
-    assert response.status_code == 200
-    assert "Moscato Marco" in stream
-    assert "marco.moscato@example.test" in stream
-    assert "base documentale disponibile non e' ancora sufficiente" not in stream
 
 
 def test_assistente_chat_questione_penale_rg_non_finisce_nell_editor(tmp_path: Path, monkeypatch):

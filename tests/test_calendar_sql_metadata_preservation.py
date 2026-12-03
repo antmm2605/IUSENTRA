@@ -156,6 +156,7 @@ def test_lex_agenda_verifica_cliente_e_fascicolo_prima_di_riassegnare(calendar_d
 
     from flask import Flask, g, session
 
+    from lex.http_crea_appuntamento import crea_appuntamento_http_payload as crea
     from lex.http_sposta_appuntamento import gestisci_appuntamento_http_payload
     from pct.agenda import Agenda
     from pct.clienti import GestioneClienti, TipoCliente
@@ -202,3 +203,59 @@ def test_lex_agenda_verifica_cliente_e_fascicolo_prima_di_riassegnare(calendar_d
         assert collegato.tribunale == "Tribunale di Palmi"
         invariata = gestisci_appuntamento_http_payload(comando, fascicolo.id)
         assert "già registrati" in invariata["answer"]
+
+        nuovo = "Crea un appuntamento “Colloquio cliente” il 2027-01-19 alle 10:30 per 45 minuti"
+        domanda = f"{nuovo}; fascicolo ID {fascicolo.id}; luogo Studio; promemoria 30; note Verificare allegati"
+
+        def conferma_nuovo():
+            scheda, azioni = crea(domanda)["lex_unified_chat"]["renderer_blocks"]
+            assert {"label": "Cliente", "value": cliente.nome_completo} in scheda["fields"]
+            assert {"label": "R.G.", "value": fascicolo.rg_completo} in scheda["fields"]
+            return azioni["items"][0]["prompt"]
+
+        assert crea("Apri l’agenda") is None
+        for comando_errato, messaggio in (
+            ("Crea un appuntamento", "titolo tra virgolette"),
+            (nuovo.replace("Colloquio cliente", "X"), "titolo da 4"),
+            (nuovo.replace("10:30", "26:30"), "data e un’ora valide"),
+            (nuovo + "; luogo Uno; luogo Due", "una sola volta"),
+            (nuovo + "; durata 30", "una sola durata"),
+            (nuovo.replace("45 minuti", "0 minuti"), "durata in minuti"),
+            (nuovo + "; promemoria ieri", "numero di minuti"),
+            (nuovo + "; tipo ignoto", "tipo indicato"),
+            (nuovo + "; cliente id ignoto", "un solo cliente visibile"),
+            (nuovo + "; fascicolo id ignoto", "un solo fascicolo visibile"),
+            (domanda + f"; cliente ID {altro.id}", "non coincide"),
+        ):
+            assert messaggio in crea(comando_errato)["answer"]
+
+        prima = conferma_nuovo()
+        assert len(agenda.tutti()) == 1
+        session["tenant_slug"] = "altro-studio"
+        assert "non è più valida" in crea(prima)["answer"]
+        session["tenant_slug"] = "studio"
+        permessi.remove("agenda.scrivi")
+        assert "non consente di creare" in crea(prima)["answer"]
+        permessi.add("agenda.scrivi")
+        permessi.remove("fascicoli.leggi")
+        assert "fascicolo non è più accessibile" in crea(prima)["answer"]
+        permessi.add("fascicoli.leggi")
+
+        seconda = conferma_nuovo()
+        clienti.aggiorna(cliente.id, codice_fiscale="CLLLBA80A41H501Q")
+        assert "anagrafica del cliente è cambiata" in crea(seconda)["answer"]
+        terza = conferma_nuovo()
+        ostacolo = agenda.aggiungi("Altro impegno", TipoAppuntamento.ALTRO, "2027-01-19T10:45:00")
+        assert "si sovrappone" in crea(terza)["answer"]
+        assert "si sovrappone" in crea(domanda)["answer"]
+        agenda.elimina(ostacolo.id)
+        quarta = conferma_nuovo()
+        esito = crea(quarta)
+        assert "aggiunto all’Agenda" in esito["answer"]
+        href = esito["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        salvato = Agenda(str(tmp_path / "agenda.json"), studio_db=calendar_database).get(href.rsplit("/", 1)[-1])
+        assert (salvato.id_fascicolo, salvato.id_cliente, salvato.data_ora, salvato.durata_minuti) == (
+            fascicolo.id, cliente.id, "2027-01-19T10:30:00", 45,
+        )
+        assert (salvato.tribunale, salvato.reminder_minuti, salvato.note) == ("Tribunale di Palmi", 30, "Verificare allegati")
+        assert "non è più valida" in crea(quarta)["answer"]

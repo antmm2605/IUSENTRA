@@ -535,6 +535,10 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
     from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
     from pct.tenant import GestioneTenant
 
+    def ocr_inatteso(*args, **kwargs):
+        raise AssertionError("Le pagine della sentenza di collaudo hanno testo nativo estraibile.")
+
+    monkeypatch.setattr("web.services.document_ocr_documento.recognize_page", ocr_inatteso)
     app, studio, admin = _seed_studio_con_moscato(tmp_path)
     paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
     db = StudioDB.get(paths["STUDIO_DB"])
@@ -550,7 +554,12 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
             pagina.insert_text((60, 60), f"TRIBUNALE DI {ufficio.upper()}\nRG 23/2026\nSENTENZA\n"
                                "Tra Marco Moscato e la controparte.\nIn fatto: controversia contrattuale.\n"
                                "In diritto: il giudice esamina i documenti prodotti.")
-            pdf.new_page().insert_text((60, 60), f"P.Q.M.\nIl Tribunale {esito}.")
+            pdf.new_page().insert_text(
+                (60, 60),
+                f"P.Q.M.\nIl Tribunale {esito}.\n"
+                "La decisione riguarda le richieste formulate dalle parti e i documenti esaminati.\n"
+                "La cancelleria provvede alla comunicazione della sentenza.",
+            )
             originale = pdf.tobytes()
         doc = fascicoli.aggiungi_documento(
             fascicolo.id, f"Sentenza {ufficio}.pdf", TipoDocumento.SENTENZA, originale,

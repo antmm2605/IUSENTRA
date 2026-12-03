@@ -51,7 +51,10 @@ def test_widget_builds_single_chat_payload_contract():
         assert field in payload_body
     assert "messagesPayload.push({ role: 'user', content: currentText });" in payload_body
     assert "messagesPayload = messagesPayload.slice(-HISTORY_LIMIT);" in payload_body
-    assert "state.attachments.slice()" in payload_body
+    assert "state.attachments.filter(function (item) { return !item.archive_only; })" in payload_body
+    assert "attachments: fontiDocumento" in payload_body
+    assert "archive_attachments: allegatiArchivio" in payload_body
+    assert "archive_sha256: original.sha256" in payload_body
     assert "currentActiveContextPayload()" in widget_js
 
 

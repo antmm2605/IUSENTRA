@@ -6,6 +6,7 @@ from urllib.parse import quote
 
 from .fascicolo_accesso import fascicoli_per_riferimento
 from .formatting.ui_payloads import direct_answer_payload
+from .http_lettura_email import prompt_fonti_pec_audit
 
 _RICHIESTA = re.compile(
     r"\s*(?:elenca(?:mi)?|mostra(?:mi)?|leggi|quali sono)\s+(?:(?:le|i)\s+)?"
@@ -61,7 +62,7 @@ def comunicazioni_fascicolo_http_payload(question: str, fascicolo_id: str = "") 
             db_path=_tenant_cfg_value("EMAIL_CASELLA_DB", "./email/casella.json"),
             messaggi_db=_tenant_cfg_value("MESSAGGI_DB", "./messaggi/storico.json"),
             tenant_id=_tenant_runtime_label(), folder="TUTTE",
-            limit=_PER_PAGINA, offset=offset, fascicolo_id=str(fascicolo.id),
+            limit=_PER_PAGINA, offset=offset, fascicolo_id=str(fascicolo.id), sola_lettura=True,
         )
 
     totale_pec = pec["summary"]["filtered"]
@@ -77,12 +78,17 @@ def comunicazioni_fascicolo_http_payload(question: str, fascicolo_id: str = "") 
         blocchi.append({"type": "client_card", "title": voce["subject"], "fields": campi})
         if href := voce.get("detailHref"):
             collegamenti.append({"label": f"Apri PEC · {voce['subject']}", "href": href})
-            collegamenti.append({"label": f"Leggi in chat · {voce['subject']}", "prompt": f"Leggi {href}"})
+            comando = prompt_fonti_pec_audit(voce.get("operationalHref") or href)
+            if not comando and re.fullmatch(r"/email/messaggio/[\w-]{1,200}", href):
+                comando = f"Leggi {href}"
+            if comando:
+                collegamenti.append({"label": f"Leggi in chat · {voce['subject']}", "prompt": comando})
     inizio_archiviate = max(0, offset - totale_pec)
     for voce in archiviate[inizio_archiviate:inizio_archiviate + _PER_PAGINA - len(blocchi)]:
         collegamenti.append({"label": f"Apri EML archiviato · {voce['name']}", "href": voce["href"]})
         collegamenti.append({
-            "label": f"Leggi in chat · {voce['name']}", "prompt": f"Leggi {voce['href']}",
+            "label": f"Leggi in chat · {voce['name']}",
+            "prompt": f"Leggi il documento ID {voce['id']} nel fascicolo ID {fascicolo.id}",
         })
     blocchi.append({"type": "actions", "title": "Messaggi e fonti", "items": collegamenti})
     totale = totale_pec + len(archiviate)

@@ -6214,3 +6214,81 @@ def test_lex_conferma_numerazione_fatture_con_la_revisione_del_solo_anno(tmp_pat
         assert nativo()["ultimoNumeroConfigurato"] == 44
         assert nativo(anno + 1) == altra
         assert "non è più disponibile" in lex(conferma)["answer"]
+
+
+def test_lex_comunicazioni_fascicolo_pagina_e_apre_eml_esatto(tmp_path):
+    from email.message import EmailMessage
+
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.pec_pipeline import PecAuditRepository
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    fascicoli = GestioneFascicoli(
+        db_path=percorsi["FASCICOLI_DB"], documents_dir=percorsi["FASCICOLI_DOCS"], studio_db=StudioDB.get(percorsi["STUDIO_DB"]),
+    )
+    pratica = fascicoli.nuovo("Comunicazioni della pratica", TipoFascicolo.CIVILE)
+    altra = fascicoli.nuovo("Comunicazioni di altra pratica", TipoFascicolo.CIVILE)
+
+    def archivia(fascicolo, numero, testo):
+        eml = EmailMessage()
+        eml["From"], eml["To"] = "mittente@example.test", "studio@example.test"
+        eml["Subject"] = f"Comunicazione {numero}"
+        eml.set_content(testo)
+        originale = eml.as_bytes()
+        doc = fascicoli.aggiungi_documento(fascicolo.id, f"messaggio-{numero}.eml", TipoDocumento.ALLEGATO, originale)
+        return doc, originale
+
+    for numero in range(8):
+        archivia(pratica, numero, f"Testo intermedio {numero}.")
+    ultimo, originale = archivia(pratica, 8, "Contenuto dell'ultimo EML della pratica.")
+    archivia(altra, 8, "Contenuto di un'altra pratica.")
+
+    audit = PecAuditRepository(Path(percorsi["EMAIL_CASELLA_DB"]).parent / "pec_audit.sqlite", tenant_id=studio.slug)
+    riferimenti = []
+    for riferimento, titolo in ((pratica.id, "PEC della pratica"), (altra.id, "PEC di altra pratica")):
+        eml = EmailMessage()
+        eml["From"], eml["To"] = "mittente@example.test", "studio@example.test"
+        eml["Subject"] = titolo
+        eml.set_content(f"Corpo di collaudo: {titolo}.")
+        messaggio = audit.ingest_mime(
+            eml.as_bytes(), account_email="studio@example.test", folder="INBOX", imap_uid=riferimento,
+        )
+        riferimenti.append((riferimento, studio.slug, messaggio["id"]))
+    audit.run_pending_jobs(limit=12, actor="qa")
+    with audit.connect() as conn:
+        conn.executemany("UPDATE pec_messages SET linked_fascicolo_id=? WHERE tenant_id=? AND id=?", riferimenti)
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            esito = client.post("/api/assistente/context", json={"question": domanda})
+            assert esito.status_code == 200
+            return esito.get_json()
+
+        comando = f"Mostra i messaggi archiviati del fascicolo ID {pratica.id}"
+        assert "Pagina 1 di 2" in lex(comando)["answer"]
+        seconda = lex(comando + " pagina 2")
+        assert "Pagina 2 di 2" in seconda["answer"]
+        [azioni] = seconda["lex_unified_chat"]["renderer_blocks"]
+        [apri, leggi] = [voce for voce in azioni["items"] if ultimo.nome in voce["label"]]
+        assert apri["href"] == f"/fascicoli/{pratica.id}/documenti/{ultimo.id}/visualizza"
+        assert client.get(apri["href"]).status_code == 200
+        assert client.get(f"/fascicoli/{pratica.id}/documenti/{ultimo.id}/scarica").data == originale
+        lettura = lex(leggi["prompt"])
+        assert "dell'ultimo EML della pratica" in str(lettura["lex_unified_chat"]["renderer_blocks"])
+        assert "un'altra pratica" not in str(lettura)
+        assert "Sono disponibili 2 pagine" in lex(comando + " pagina 3")["answer"]
+        assert "Non ho trovato un fascicolo visibile" in lex(comando.replace(pratica.id, "inesistente"))["answer"]
+
+        pec = lex(f"Mostra le PEC collegate del fascicolo ID {pratica.id}")
+        assert "1 PEC in casella e 0 messaggi EML" in pec["answer"], pec["answer"]
+        scheda, azioni_pec = pec["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == "PEC della pratica"
+        assert "PEC di altra pratica" not in str(pec)
+        [leggi_pec] = [voce for voce in azioni_pec["items"] if voce.get("prompt")]
+        assert leggi_pec["prompt"].startswith("Leggi la PEC da audit ID ")
+        risposta_pec = lex(leggi_pec["prompt"])
+        assert "Corpo di collaudo: PEC della pratica." in str(risposta_pec["lex_unified_chat"]["renderer_blocks"])

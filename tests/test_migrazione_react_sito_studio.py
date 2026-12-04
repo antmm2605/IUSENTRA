@@ -426,8 +426,10 @@ def test_lex_controlli_sito_mostra_gli_errori_nativi_e_rispetta_i_permessi(tmp_p
     with app.test_request_context():
         g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "admin.configura")
-        sito = ensure_current_studio_site()
         repo = studio_site_repository()
+        assert "non ha ancora un sito configurato" in controlla("Controlla il sito dello studio")["answer"]
+        assert repo.get_site_by_tenant_slug("studio-a") is None
+        sito = ensure_current_studio_site()
         repo.save_site(sito["id"], {"analytics_enabled": True, "cookie_banner_enabled": False})
         repo.save_page(sito["id"], {"title": "Pagina di prova", "body_json": [{"type": "hero", "image_url": "/foto.png"}]})
         assert "immagine senza testo alternativo" in json.dumps(controlla("Controlla il sito dello studio"))
@@ -435,6 +437,7 @@ def test_lex_controlli_sito_mostra_gli_errori_nativi_e_rispetta_i_permessi(tmp_p
         risultato = json.dumps(controlla(domanda))
         assert "Analytics attivo senza banner cookie/consenso" in risultato
         assert "immagine senza testo alternativo" not in risultato
+        assert "disponibili in 1 pagine" in controlla(domanda + " pagina 2")["answer"]
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
         negato = json.dumps(controlla(domanda))
         assert "non consente" in negato and "Analytics" not in negato

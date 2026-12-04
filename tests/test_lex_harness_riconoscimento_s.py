@@ -123,6 +123,21 @@ def test_non_gemelli_ed_equivalenti():
     assert len(coppie()) > 150
 
 
+def test_confronto_regole_conserva_le_ambiguita_se_mancano_gli_esempi(tmp_path, monkeypatch):
+    from lex.harness import gemelli as catalogo
+
+    with monkeypatch.context() as isolato:
+        isolato.setattr(catalogo, "FILE", tmp_path / "coppie-non-disponibili.json")
+        catalogo.coppie.cache_clear()
+        try:
+            assert catalogo.gemello_fra("civ_appello", ["caparra_confirmatoria"]) is None
+            assert catalogo.gemello_fra("civ_appello", ["caparra_confirmatoria", "civ_cassazione"]) == (
+                "civ_cassazione", catalogo.gemelli("civ_appello", "civ_cassazione"),
+            )
+        finally:
+            catalogo.coppie.cache_clear()
+
+
 def test_i_motivi_mostrati_non_citano_articoli():
     import re
 

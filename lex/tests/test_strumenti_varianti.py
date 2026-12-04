@@ -97,6 +97,15 @@ def test_si_correggono_solo_le_forme_certe_e_si_scrive_il_motivo():
     assert len(e.correzioni) == 4 and all("→" in c for c in e.correzioni)
 
 
+def test_converte_solo_i_limiti_interi_e_le_opzioni_di_ricerca_esplicite():
+    avvisi = valida({"nome": "avvisi_utente", "parametri": {"limite": " 12 "}})
+    assert avvisi.valida and avvisi.chiamata["parametri"]["limite"] == 12
+    assert not valida({"nome": "avvisi_utente", "parametri": {"limite": "12,5"}}).valida
+    ricerca = valida({"nome": "web_ufficiale", "parametri": {"cerca": "test", "solo_ufficiali": "TRUE"}})
+    assert ricerca.valida and ricerca.chiamata["parametri"]["solo_ufficiali"] is True
+    assert not valida({"nome": "web_ufficiale", "parametri": {"cerca": "test", "solo_ufficiali": "forse"}}).valida
+
+
 def test_data_iso_inesistente_non_si_corregge():
     assert not valida({"nome": "agenda_udienze", "parametri": {"dal": "2026-02-31"}}).valida
 

@@ -4970,7 +4970,7 @@ def test_lex_modifica_scheda_anagrafica_e_conserva_i_dati_non_selezionati(tmp_pa
         assert "non è più valida" in lex(conferma)["answer"]
 
 
-def test_lex_note_faldone_condivise_con_la_scrittura_nativa(tmp_path):
+def test_lex_note_faldone_condivise_con_la_scrittura_nativa(tmp_path, monkeypatch):
     app, studio, admin = _seed_studio_con_moscato(tmp_path)
     with app.test_client() as client:
         _login(client, studio, admin)
@@ -5018,6 +5018,16 @@ def test_lex_note_faldone_condivise_con_la_scrittura_nativa(tmp_path):
         assert "Più sezioni corrispondono" in proposta("mandato", "Non scegliere automaticamente")["answer"]
         campi = lex(lettura)["lex_unified_chat"]["renderer_blocks"][0]["fields"]
         assert {"label": "Mandáto", "value": "Sezione distinta"} in campi
+
+        permesso = type(admin).ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(type(admin), "ha_permesso", lambda utente, chiave: chiave != "clienti.scrivi" and permesso(utente, chiave))
+            assert "non consente di aggiornare" in proposta("Contatti", "Modifica negata")["answer"]
+            assert "Conservare il recapito principale" in repr(lex(lettura))
+        with monkeypatch.context() as limitato:
+            limitato.setattr(type(admin), "ha_permesso", lambda utente, chiave: chiave != "clienti.leggi" and permesso(utente, chiave))
+            rifiuto = lex(lettura)
+            assert "non consente di consultare" in rifiuto["answer"] and "Nota aggiornata" not in repr(rifiuto)
 
 
 def test_lex_modifica_dati_fascicolo_con_etichette_e_conferma(tmp_path):

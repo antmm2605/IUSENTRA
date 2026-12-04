@@ -5140,7 +5140,16 @@ def test_lex_archivia_i_byte_originali_e_controlla_la_sostituzione(tmp_path):
             sha256(originale).hexdigest(), sha256(aggiornato).hexdigest(),
         ]
 
-        for numero in range(3, 10):
+        assert "coincide con il file corrente" in chat(ripristina)["answer"]
+        assert "non è nello storico" in chat(ripristina.replace("versione 1", "versione 100"))["answer"]
+        seconda_versione = ripristina.replace("versione 1", "versione 2")
+        obsoleta = chat(seconda_versione)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        nuova = pdf("Versione di collaudo 3")
+        archivio().sostituisci_documento(pratica.id, documento.id, "Collaudo.pdf", nuova)
+        assert "cambiato" in chat(obsoleta)["answer"]
+        assert client.get(download).data == nuova
+
+        for numero in range(4, 10):
             archivio().sostituisci_documento(pratica.id, documento.id, "Collaudo.pdf", pdf(f"Versione di collaudo {numero}"))
         prima = chat(f"Mostra le versioni del {riferimento}")
         assert "Pagina 1 di 2" in prima["answer"]

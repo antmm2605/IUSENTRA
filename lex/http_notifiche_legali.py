@@ -349,7 +349,9 @@ def _azione_presidio(risposta, utente, richiesta, conferma, *, decisione):
             })
             scheda = _scheda(nome, [("ID presidio", presidio), ("ID fascicolo", fid)])
             scheda["actions"] = [{
-                "label": f"Conferma {nome.lower()}", "prompt": f"Conferma {nome.lower()} presidio {nonce}",
+                "label": f"Conferma {nome.lower()}",
+                "kind": "mutation", "requires_confirmation": True,
+                "prompt": f"Conferma {nome.lower()} presidio {nonce}",
             }]
             return risposta("Verifica il presidio prima di confermare l’operazione.", [scheda])
         if decisione == "revise-decision":
@@ -372,7 +374,9 @@ def _azione_presidio(risposta, utente, richiesta, conferma, *, decisione):
                 ("ID presidio", presidio), ("ID fascicolo", fid), ("Nuovo stato", destinazione), ("Motivazione", motivo),
             ])
             scheda["actions"] = [{
-                "label": "Conferma rettifica decisione", "prompt": f"Conferma rettifica decisione presidio {nonce}",
+                "label": "Conferma rettifica decisione",
+                "kind": "mutation", "requires_confirmation": True,
+                "prompt": f"Conferma rettifica decisione presidio {nonce}",
             }]
             return risposta("Verifica il nuovo stato e la motivazione prima di confermare.", [scheda])
         if decisione:
@@ -406,7 +410,9 @@ def _azione_presidio(risposta, utente, richiesta, conferma, *, decisione):
                 ("ID presidio", presidio), ("ID fascicolo", fid), ("Stato", voce["status"]), ("Motivazione", motivo),
             ])
             scheda["actions"] = [{
-                "label": f"Conferma {nome.lower()}", "prompt": f"Conferma {nome.lower()} presidio {nonce}",
+                "label": f"Conferma {nome.lower()}",
+                "kind": "mutation", "requires_confirmation": True,
+                "prompt": f"Conferma {nome.lower()} presidio {nonce}",
             }]
             return risposta("Verifica il presidio e la motivazione prima di confermare.", [scheda])
         operatore = current_actor_id()
@@ -442,7 +448,9 @@ def _azione_presidio(risposta, utente, richiesta, conferma, *, decisione):
         ])
         operazione = "presa in carico" if autore_assegnatario else "assegnazione"
         scheda["actions"] = [{
-            "label": f"Conferma {operazione}", "prompt": f"Conferma {operazione} presidio {nonce}",
+            "label": f"Conferma {operazione}",
+            "kind": "mutation", "requires_confirmation": True,
+            "prompt": f"Conferma {operazione} presidio {nonce}",
         }]
         return risposta("Verifica l’assegnazione prima di confermare.", [scheda])
     except FileNotFoundError:
@@ -506,7 +514,9 @@ def _collega_documento(risposta, utente, richiesta, conferma):
             ("ID presidio", presidio), ("Fascicolo", fascicolo.titolo), ("Documento", documento.nome),
         ])
         scheda["actions"] = [{
-            "label": "Conferma collegamento", "prompt": f"Conferma collegamento documento al presidio {nonce}",
+            "label": "Conferma collegamento",
+            "kind": "mutation", "requires_confirmation": True,
+            "prompt": f"Conferma collegamento documento al presidio {nonce}",
         }]
         return risposta("Verifica il documento prima di confermare il collegamento.", [scheda])
     except FileNotFoundError:

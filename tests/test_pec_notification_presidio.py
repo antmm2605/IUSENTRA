@@ -1098,7 +1098,9 @@ def test_lex_presa_in_carico_protegge_assegnazione_successiva(tmp_path, monkeypa
 
         def proposta_collegamento():
             risposta = notifiche_legali_http_payload(domanda)
-            return risposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+            [azione] = risposta["lex_unified_chat"]["renderer_blocks"][0]["actions"]
+            assert azione["kind"] == "mutation" and azione["requires_confirmation"]
+            return azione["prompt"]
 
         assert "non è presente" in notifiche_legali_http_payload(domanda.replace("ID D1", "ID D2"))["answer"]
         collegamento = proposta_collegamento()

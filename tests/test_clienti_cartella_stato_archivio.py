@@ -2657,3 +2657,77 @@ def test_lex_precompila_preventivo_e_conferimento_dal_cliente(monkeypatch):
         assert "non consente la preparazione" in nuovo_preventivo_http_payload(
             "Crea un preventivo per il cliente Ada Rossi"
         )["answer"]
+
+
+def test_lex_collega_e_scollega_solo_il_ruolo_confermato_nel_repository_sql(tmp_path, monkeypatch):
+    from flask import Flask, g, session
+
+    from lex.http_soggetti_parti import soggetti_parti_http_payload as lex
+    from pct.clienti import GestioneClienti
+    from pct.fascicoli import GestioneFascicoli
+    from pct.soggetti import GestioneSoggetti, RuoloSoggetto, TipoSoggetto
+    from pct.storage import StudioDB
+
+    db = StudioDB(str(tmp_path / "studio.db"))
+
+    def soggetti():
+        return GestioneSoggetti(str(tmp_path / "soggetti.json"), str(tmp_path / "parti.json"), studio_db=db)
+
+    def fascicoli():
+        return GestioneFascicoli(str(tmp_path / "fascicoli.json"), studio_db=db)
+
+    audit = []
+    app = Flask(__name__)
+    app.secret_key = "solo-collaudo"
+    app.extensions["core_runtime"] = {"audit": lambda *args, **_: audit.append(args)}
+    monkeypatch.setattr("web.helpers.get_soggetti", soggetti)
+    monkeypatch.setattr("web.helpers.get_fascicoli", fascicoli)
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "registro.json")
+    try:
+        albo = soggetti()
+        persona = albo.crea(TipoSoggetto.PERSONA_FISICA, nome="Alba", cognome="Bianchi")
+        cliente = GestioneClienti(str(tmp_path / "clienti.json"), studio_db=db).nuovo(
+            TipoCliente.PERSONA_FISICA, nome="Marco", cognome="Collaudo",
+        )
+        pratica = fascicoli().nuovo(
+            "Pratica di collaudo", TipoFascicolo.CIVILE, id_cliente=cliente.id, nome_cliente=cliente.nome_completo,
+            controparte="Controparte storica",
+        )
+        albo.aggiungi_parte(pratica.id, persona.id, RuoloSoggetto.ALTRO)
+
+        def ruoli():
+            return {parte.ruolo: parte.note for parte, voce in soggetti().parti_fascicolo(pratica.id) if voce.id == persona.id}
+
+        with app.test_request_context():
+            g.utente_corrente = SimpleNamespace(id="operatore", ha_permesso=lambda _: True)
+            session["tenant_slug"] = "studio-prova"
+            comando = f"Collega il soggetto ID {persona.id} come testimone al fascicolo ID {pratica.id}; nota “Verbale di prova”"
+
+            def conferma(payload):
+                scheda, = payload["lex_unified_chat"]["renderer_blocks"]
+                return next(voce["prompt"] for voce in scheda["actions"] if voce.get("requires_confirmation"))
+
+            proposta = conferma(lex(comando))
+            assert ruoli() == {RuoloSoggetto.ALTRO: ""}
+            session["tenant_slug"] = "studio-diverso"
+            assert "non è più valida" in lex(proposta)["answer"]
+            session["tenant_slug"] = "studio-prova"
+            assert "collegato al fascicolo come Testimone" in lex(proposta)["answer"]
+            assert ruoli() == {RuoloSoggetto.ALTRO: "", RuoloSoggetto.TESTIMONE: "Verbale di prova"}
+            assert "già collegato" in lex(comando)["answer"]
+
+            elenco = lex(f"Mostra tutte le parti del fascicolo ID {pratica.id}")
+            fiches = elenco["lex_unified_chat"]["renderer_blocks"][:-1]
+            assert {voce["title"] for voce in fiches} == {persona.nome_completo, cliente.nome_completo, "Controparte storica"}
+            testimone = next(voce for voce in fiches if voce.get("subtitle") == "Testimone")
+            assert {"label": "Note del ruolo nel fascicolo", "value": "Verbale di prova"} in testimone["fields"]
+
+            comando = f"Scollega il soggetto ID {persona.id} come testimone dal fascicolo ID {pratica.id}"
+            rimozione = conferma(lex(comando))
+            assert len(ruoli()) == 2
+            assert "scollegato dal fascicolo come Testimone" in lex(rimozione)["answer"]
+            assert "non è più valida" in lex(rimozione)["answer"]
+            assert ruoli() == {RuoloSoggetto.ALTRO: ""}
+        assert [evento[0] for evento in audit] == ["soggetti.aggiungi_parte", "soggetti.rimuovi_parte"]
+    finally:
+        db.chiudi()

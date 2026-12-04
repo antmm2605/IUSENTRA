@@ -177,15 +177,21 @@ def register_fascicoli_document_view_routes(
 
     @app.route("/fascicoli/<id_fasc>/documenti/<id_doc>/scarica")
     def scarica_documento(id_fasc, id_doc):
+        from web.services.clienti_visibilita import cliente_visibile
+
         utente = getattr(g, "utente_corrente", None)
         if utente is None or not utente.ha_permesso("fascicoli.leggi"):
             abort(403)
         impronta = request.args.get("impronta")
         gestore_fascicoli = get_fascicoli()
         try:
-            percorso = percorso_documento_lettura(gestore_fascicoli, id_fasc, id_doc)
             fascicolo = gestore_fascicoli.get(id_fasc)
-            documento = next(doc for doc in fascicolo.documenti if doc.id == id_doc)
+            if fascicolo is None or (fascicolo.id_cliente and not cliente_visibile(fascicolo.id_cliente)):
+                abort(404)
+            documento = next((doc for doc in fascicolo.documenti if doc.id == id_doc), None)
+            if documento is None or documento.eliminato_il:
+                abort(404)
+            percorso = percorso_documento_lettura(gestore_fascicoli, id_fasc, id_doc)
             data = _leggi_documento_con_impronta(percorso, fascicolo, documento, impronta)
             download_name = nome_documento_operativo(documento, percorso, data)
             _record_document_operational_audit(

@@ -34,9 +34,18 @@ def _pagina_corrispondenze(voci: list, numero: int, domanda: str) -> tuple[list,
     return voci[inizio:inizio + _CORRISPONDENZE_PER_PAGINA], pagine, azioni
 
 
-def riferimento_documento_cliente(question: str) -> tuple[str, str, int, int, bool] | None:
+def _modalita_documento(azione: str, pagina: str | None, parte: str | None) -> str:
+    azione = azione.casefold()
+    if azione.startswith("scarica"):
+        return "scarica_parte" if pagina or parte else "scarica"
+    if azione.startswith(("apri", "visualizza")) and not (pagina or parte):
+        return "anteprima"
+    return "testo"
+
+
+def riferimento_documento_cliente(question: str) -> tuple[str, str, int, int, str] | None:
     match = re.fullmatch(
-        r"\s*(leggi(?:mi)?|mostra(?:mi)?|trascrivi(?:mi)?|apri(?:mi)?|visualizza)\s+(?:(?:il )?testo\s+(?:del |di )?)?"
+        r"\s*(leggi(?:mi)?|mostra(?:mi)?|trascrivi(?:mi)?|apri(?:mi)?|visualizza|scarica(?:mi)?)\s+(?:(?:il )?testo\s+(?:del |di )?)?"
         r"(?:il )?(?:documento|file)\s+(.+?)"
         r"(?:\s+(?:del|di) cliente\s+(.+?))?"
         r"(?:\s+pagina ([1-9]\d{0,3}))?(?:\s+parte ([1-9]\d{0,4}))?\s*[?!]?\s*",
@@ -46,13 +55,13 @@ def riferimento_documento_cliente(question: str) -> tuple[str, str, int, int, bo
     if not match:
         return None
     azione, nome, cliente, pagina, parte = match.groups()
-    anteprima = azione.casefold().startswith(("apri", "visualizza")) and not (pagina or parte)
-    return nome.strip(" “„”«»\""), (cliente or "").strip(" “„”«»\""), int(pagina or 1), int(parte or 1), anteprima
+    modalita = _modalita_documento(azione, pagina, parte)
+    return nome.strip(" “„”«»\""), (cliente or "").strip(" “„”«»\""), int(pagina or 1), int(parte or 1), modalita
 
 
-def riferimento_documento_fascicolo(question: str) -> tuple[str, str, int, int, bool] | None:
+def riferimento_documento_fascicolo(question: str) -> tuple[str, str, int, int, str] | None:
     match = re.fullmatch(
-        r"\s*(leggi(?:mi)?|mostra(?:mi)?|trascrivi(?:mi)?|apri(?:mi)?|visualizza)\s+"
+        r"\s*(leggi(?:mi)?|mostra(?:mi)?|trascrivi(?:mi)?|apri(?:mi)?|visualizza|scarica(?:mi)?)\s+"
         r"(?:(?:il )?testo\s+(?:del |di )?)?(?:il )?(?:documento|file)\s+(.+?)"
         r"\s+(?:del|nel) fascicolo\s+(.+?)"
         r"(?:\s+pagina ([1-9]\d{0,3}))?(?:\s+parte ([1-9]\d{0,4}))?\s*[?!]?\s*",
@@ -62,8 +71,8 @@ def riferimento_documento_fascicolo(question: str) -> tuple[str, str, int, int, 
     if not match:
         return None
     azione, nome, fascicolo, pagina, parte = match.groups()
-    anteprima = azione.casefold().startswith(("apri", "visualizza")) and not (pagina or parte)
-    return nome.strip(' “„”«»"'), fascicolo.strip(' “„”«»"'), int(pagina or 1), int(parte or 1), anteprima
+    modalita = _modalita_documento(azione, pagina, parte)
+    return nome.strip(' “„”«»"'), fascicolo.strip(' “„”«»"'), int(pagina or 1), int(parte or 1), modalita
 
 
 def riferimento_sintesi_documento(question: str) -> tuple[str, str, str, int, int | None] | None:
@@ -278,7 +287,7 @@ def documento_cliente_http_payload(
     question: str, nome: str, riferimento_cliente: str, pagina: int, parte: int, *, fascicolo_id: str = "",
     riferimento_fascicolo: str = "", anteprima: bool = False,
     sintesi: bool = False, ultima_pagina: int | None = None, informazioni: bool = False,
-    pagina_corrispondenze: int = 1,
+    pagina_corrispondenze: int = 1, scarica: bool = False,
 ) -> dict:
     import logging
 
@@ -301,7 +310,8 @@ def documento_cliente_http_payload(
     def collegamento(fascicolo, documento) -> str:
         fid = quote(str(fascicolo.id), safe="")
         did = quote(str(documento.id), safe="")
-        return f"/fascicoli/{fid}/documenti/{did}/visualizza"
+        operazione = "scarica" if scarica else "visualizza"
+        return f"/fascicoli/{fid}/documenti/{did}/{operazione}"
 
     utente = g.get("utente_corrente")
     if not utente or not utente.ha_permesso("fascicoli.leggi"):
@@ -381,12 +391,13 @@ def documento_cliente_http_payload(
             if pagina_corrispondenze > pagine:
                 return risposta(f"Le corrispondenze sono disponibili in {pagine} pagine.")
             azioni = [
-                {"label": f"{doc.nome} · {fas.titolo} · ID {doc.id}", "href": collegamento(fas, doc)}
+                {"label": f"{doc.nome} · {fas.titolo} · ID {doc.id}", "href": collegamento(fas, doc),
+                 **({"kind": "download"} if scarica else {})}
                 for fas, doc in voci
             ]
             return risposta(
                 f"Documenti corrispondenti {len(documenti)}. Pagina {pagina_corrispondenze} di {pagine}. "
-                "Apri quello corretto oppure ripeti la richiesta indicando il suo ID.",
+                "Scegli quello corretto oppure ripeti la richiesta indicando il suo ID.",
                 [{"type": "actions", "title": "Documenti corrispondenti", "items": [*azioni, *navigazione]}],
             )
         fascicolo, documento = documenti[0]
@@ -395,6 +406,9 @@ def documento_cliente_http_payload(
         fonte = {"type": "actions", "title": "Fonte", "items": [{
             "label": "Apri il documento originale", "href": collegamento(fascicolo, documento),
         }]}
+        if scarica:
+            fonte["items"][0].update(label="Scarica il documento originale", kind="download")
+            return risposta(f"Ho trovato «{documento.nome}» nel fascicolo «{fascicolo.titolo}».", [fonte])
         if informazioni:
             scheda = _scheda_informazioni_documento(fascicolo, documento)
             return risposta(f"Informazioni registrate per «{documento.nome}».", [scheda, fonte])

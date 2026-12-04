@@ -7398,7 +7398,7 @@ def test_assistente_scarica_zip_della_sola_cartella_cliente_richiesta(tmp_path: 
                 assert voce["id"] == documento.id and contenuto.read(voce["percorso"]) == originale
 
 
-def test_lex_legge_e_sintetizza_docx_del_cliente_identificato(tmp_path):
+def test_lex_legge_e_sintetizza_docx_del_cliente_identificato(tmp_path, monkeypatch):
     from io import BytesIO
 
     from docx import Document
@@ -7447,6 +7447,20 @@ def test_lex_legge_e_sintetizza_docx_del_cliente_identificato(tmp_path):
         anteprima = chat(f"Visualizza il documento «{titolo}» del cliente {cliente.codice_fiscale}")
         assert anteprima["query_type"] == "documento_cliente"
         assert anteprima["lex_unified_chat"]["renderer_blocks"] == [fonte]
+        download = chat(f"Scarica il documento «{titolo}» del cliente {cliente.codice_fiscale}")
+        [blocco] = download["lex_unified_chat"]["renderer_blocks"]
+        [azione] = blocco["items"]
+        assert azione["href"] == fonte["items"][0]["href"].removesuffix("/visualizza") + "/scarica"
+        assert azione["kind"] == "download"
+        originale = client.get(azione["href"])
+        assert originale.status_code == 200 and originale.headers["Content-Disposition"].startswith("attachment;")
+        assert Document(BytesIO(originale.data)).paragraphs[0].text == contenuto
+        with monkeypatch.context() as visibilita:
+            visibilita.setattr("web.services.clienti_visibilita.cliente_visibile", lambda _: False)
+            assert client.get(azione["href"]).status_code == 404
+
+        assert "senza pagina" in chat(f"Scarica il documento «{titolo}» del cliente {cliente.codice_fiscale} pagina 2")["answer"]
+
         assert "Più schede cliente" in chat(f"Apri il documento «{titolo}» del cliente {cliente.nome_completo}")["answer"]
         assert "cartella cliente visibile" in chat(f"Apri il documento «{titolo}» del cliente Persona inesistente")["answer"]
 

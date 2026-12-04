@@ -1485,23 +1485,28 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
             pagina_corrispondenze=pagina_corrispondenze,
         )
 
+    from .formatting.ui_payloads import direct_answer_payload
+
     if richiesta_fascicolo := riferimento_documento_fascicolo(domanda_senza_pagina):
-        nome, riferimento, pagina, parte, anteprima = richiesta_fascicolo
+        nome, riferimento, pagina, parte, modalita = richiesta_fascicolo
+        if modalita == "scarica_parte":
+            return direct_answer_payload(question, "Per scaricare il file originale, indica il documento senza pagina o parte.", query_type="documento_cliente")
         return documento_cliente_http_payload(
-            question, nome, "", pagina, parte, riferimento_fascicolo=riferimento, anteprima=anteprima,
+            question, nome, "", pagina, parte, riferimento_fascicolo=riferimento, anteprima=modalita == "anteprima", scarica=modalita == "scarica",
             pagina_corrispondenze=pagina_corrispondenze,
         )
 
     if richiesta_documento := riferimento_documento_cliente(domanda_senza_pagina):
-        nome, cliente, pagina, parte, anteprima = richiesta_documento
+        nome, cliente, pagina, parte, modalita = richiesta_documento
+        if modalita == "scarica_parte":
+            return direct_answer_payload(question, "Per scaricare il file originale, indica il documento senza pagina o parte.", query_type="documento_cliente")
         if data.get("_fascicolo_negato") and not cliente:
             from .fascicolo_accesso import NEGATO
-            from .formatting.ui_payloads import direct_answer_payload
 
             return direct_answer_payload(question, NEGATO, query_type="documento_cliente")
         return documento_cliente_http_payload(
             question, nome, cliente, pagina, parte, fascicolo_id=clean_spaces(data.get("fascicolo_id")),
-            anteprima=anteprima, pagina_corrispondenze=pagina_corrispondenze,
+            anteprima=modalita == "anteprima", scarica=modalita == "scarica", pagina_corrispondenze=pagina_corrispondenze,
         )
 
     from .http_rappresentante_cliente import rappresentante_cliente_http_payload

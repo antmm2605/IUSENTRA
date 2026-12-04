@@ -74,7 +74,7 @@
     "lex/http_discordanze_studio.py": "b255f59c6ced3db524f89e556cfbfa3baf6fa55ca98b180f3e1cd39fd1c47050",
     "lex/http_documenti_portale_cliente.py": "29ddcf554313e502d9db2d2769c11a345cdba6eff43dd071c595c5d6d2e40ee8",
     "lex/http_documenti_regia.py": "aa30c9a03266f20f6cad8f5de3de73bbc9aae1706fd58903ef0a247886b62a1e",
-    "lex/http_documento_cliente.py": "cc5c9f8e6b335b2e76d4591a9d247de92864bc2599a9fad3ae53c5c198282b81",
+    "lex/http_documento_cliente.py": "a5fc5cf7eea9bd69d0556c73d4040854792af55825167df4aed77490ee0ff143",
     "lex/http_editor_libero.py": "a7575553b3621ab884d1a19042097cd735cdabcd3aa16f175fac4cdc2d5f0f3e",
     "lex/http_elenco_fascicoli.py": "f70a9c3d5061cab7bbb2cba26eec228bc47aa66eb1c76c768f8682da29057ae0",
     "lex/http_elenco_fatture.py": "a2ddca6bcf2a26760f1fd5d7d02ab54fb73843ff7d99e6ba8ef0bf59427b7c15",

@@ -88,11 +88,14 @@ def test_lettore_cliente_seleziona_titolo_esatto_e_ignora_documenti_eliminati():
     from lex.http_documento_cliente import _seleziona_documenti, riferimento_documento_cliente
 
     domanda = "Leggi il documento “Atto.pdf” del cliente Mario Rossi pagina 2 parte 3"
-    assert riferimento_documento_cliente(domanda) == ("Atto.pdf", "Mario Rossi", 2, 3, False)
+    assert riferimento_documento_cliente(domanda) == ("Atto.pdf", "Mario Rossi", 2, 3, "testo")
     assert riferimento_documento_cliente("Apri il documento “Atto.pdf” del cliente Mario Rossi") == (
-        "Atto.pdf", "Mario Rossi", 1, 1, True,
+        "Atto.pdf", "Mario Rossi", 1, 1, "anteprima",
     )
 
+    assert riferimento_documento_cliente("Scarica il documento “Atto.pdf” del cliente Mario Rossi") == (
+        "Atto.pdf", "Mario Rossi", 1, 1, "scarica",
+    )
     sepolto = SimpleNamespace(id="X", nome="Atto.pdf", eliminato_il="2026-01-01")
     documento = SimpleNamespace(id="A", nome="Atto.pdf")
     simile = SimpleNamespace(id="B", nome="Atto aggiornato.pdf")
@@ -1333,10 +1336,10 @@ def test_documento_per_fascicolo_nominato_usa_solo_la_pratica_indicata(monkeypat
     gestore = SimpleNamespace(tutti=lambda **_: [attivo, richiesto])
     monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
     domanda = "Visualizza il documento “Atto.pdf” del fascicolo “Pratica richiesta”"
-    assert riferimento_documento_fascicolo(domanda) == ("Atto.pdf", "Pratica richiesta", 1, 1, True)
+    assert riferimento_documento_fascicolo(domanda) == ("Atto.pdf", "Pratica richiesta", 1, 1, "anteprima")
     assert riferimento_documento_fascicolo(
         "Leggi il documento “Atto.pdf” del fascicolo “Pratica richiesta” pagina 2 parte 3"
-    ) == ("Atto.pdf", "Pratica richiesta", 2, 3, False)
+    ) == ("Atto.pdf", "Pratica richiesta", 2, 3, "testo")
     with Flask(__name__).test_request_context():
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
         payload = documento_cliente_http_payload(
@@ -1398,7 +1401,7 @@ def test_navigazione_lettore_mantiene_documento_e_salta_pagina_senza_testo():
     comando = "Leggi il documento id D1 nel fascicolo id F1"
     _, blocchi = formatta_testo_documento("", 3, "", [], "Atto.pdf", 2, 1, comando=comando)
     assert [riferimento_documento_fascicolo(voce["prompt"]) for voce in blocchi[0]["items"]] == [
-        ("id D1", "id F1", 1, 1, False), ("id D1", "id F1", 3, 1, False),
+        ("id D1", "id F1", 1, 1, "testo"), ("id D1", "id F1", 3, 1, "testo"),
     ]
 
 

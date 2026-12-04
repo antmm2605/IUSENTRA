@@ -469,6 +469,8 @@ def test_lex_operazioni_multiple_posta_passano_dal_servizio_nativo(tmp_path):
 
 
 def test_lex_legge_corpo_allegati_e_omonimi_dalla_casella_sql(tmp_path):
+    from hashlib import sha256
+
     import fitz
 
     from pct.email_client import CartellaEmail, EmailRicevuta
@@ -544,9 +546,24 @@ def test_lex_legge_corpo_allegati_e_omonimi_dalla_casella_sql(tmp_path):
 
         allegato = next(scheda for scheda in blocchi(prima) if scheda.get("title") == "Decisione.pdf")
         leggi, sintetizza, scarica = allegato["actions"]
-        assert "accoglie" in str(blocchi(lex(leggi["prompt"])))
+        lettura = blocchi(lex(leggi["prompt"]))
+        assert "accoglie" in str(lettura)
+        originale, download = lettura[-1]["items"]
+        impronta = sha256(documento).hexdigest()
+        assert originale["href"].endswith(f"?impronta={impronta}")
+        assert download["href"] == originale["href"] + "&download=1"
+        assert client.get(download["href"]).data == documento
+        assert client.get(download["href"].replace(impronta, "0" * 64)).status_code == 409
+        mobile = client.get(originale["href"] + "&viewer=mobile")
+        assert mobile.status_code == 200 and mobile.mimetype == "text/html"
+        assert mobile.get_data(as_text=True).count(f"impronta={impronta}") >= 2
+        pagina = client.get(originale["href"] + "&viewer=mobile&page=1")
+        assert pagina.status_code == 200 and pagina.mimetype == "image/png"
         assert "accoglie" in str(blocchi(lex(sintetizza["prompt"])))
         assert client.get(scarica["href"]).data == documento
         assert "Più allegati" in lex("Leggi l’allegato “Decisione.pdf” dell’email ordinaria con id uguale")["answer"]
+        assert "Non ho trovato il messaggio" in lex(
+            "Leggi l’allegato indice 0 dell’email ordinaria con id inesistente",
+        )["answer"]
         assert "Non ho trovato l’allegato" in lex("Leggi l’allegato indice 2 dell’email ordinaria con id uguale")["answer"]
         assert "Ripristina il messaggio" in lex("Rispondi all’email ordinaria id cestino")["answer"]

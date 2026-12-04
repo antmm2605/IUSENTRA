@@ -17,8 +17,6 @@ Routes:
 from __future__ import annotations
 
 import os
-import re
-from hashlib import sha256
 from io import BytesIO
 from functools import wraps
 from pathlib import Path
@@ -31,6 +29,7 @@ from flask import (
 from pct.config_studio import _SMTPv4, _SMTP_SSLv4
 from pct.notifiche_legali import is_legal_notification_subject as _is_legal_notification_subject
 from web.bootstrap.fascicoli_document_helpers import (
+    contenuto_allegato_con_impronta,
     pdf_mobile_preview_html,
     pdf_page_count,
     preview_error_html,
@@ -295,18 +294,7 @@ def allegato(id_email: str, indice_allegato: int):
                 )
             abort(404)
     impronta = request.args.get("impronta")
-    if impronta is not None:
-        from web.services.document_ocr_documento import MAX_DOCUMENTO_BYTES
-
-        if not re.fullmatch(r"[a-f0-9]{64}", impronta):
-            abort(400)
-        if percorso:
-            with Path(percorso).open("rb") as allegato_file:
-                contenuto_archivio = allegato_file.read(MAX_DOCUMENTO_BYTES + 1)
-        if contenuto_archivio is None or len(contenuto_archivio) > MAX_DOCUMENTO_BYTES:
-            abort(413)
-        if sha256(contenuto_archivio).hexdigest() != impronta:
-            return Response("L’allegato è cambiato. Riapri la sentenza in Lex.", status=409, mimetype="text/plain")
+    contenuto_archivio = contenuto_allegato_con_impronta(percorso, contenuto_archivio, impronta)
     info = (em.allegati or [])[indice_allegato]
     nome_download = info.get("nome") or info.get("nome_file") or (percorso.name if percorso else "allegato")
     download_requested = request.args.get("download") == "1"

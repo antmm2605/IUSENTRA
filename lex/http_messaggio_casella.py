@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import logging
 import re
+from hashlib import sha256
 from urllib.parse import parse_qs, quote, urlencode, urlsplit
 
 from .formatting.ui_payloads import direct_answer_payload
@@ -115,15 +116,29 @@ def _leggi_allegato_casella(
         {"label": "Apri l’allegato originale", "href": allegato["viewHref"]},
         {"label": "Scarica l’allegato originale", "kind": "download", "href": allegato["downloadHref"]},
     ]}
-    percorso = gestore.percorso_allegato(email, indice)
     dimensione = gestore._size_allegato_info(email.allegati[indice] or {})
-    if dimensione > MAX_DOCUMENTO_BYTES or (percorso and percorso.stat().st_size > MAX_DOCUMENTO_BYTES):
+    if dimensione > MAX_DOCUMENTO_BYTES:
         return "L’allegato supera il limite del lettore interattivo di IUSENTRA.", [originale]
-    data = gestore.leggi_allegato(email, indice)
+    try:
+        percorso = gestore.percorso_allegato(email, indice)
+        if percorso and percorso.stat().st_size > MAX_DOCUMENTO_BYTES:
+            return "L’allegato supera il limite del lettore interattivo di IUSENTRA.", [originale]
+    except FileNotFoundError:
+        pass
+    except OSError:
+        return "Il contenuto dell’allegato non è disponibile nella casella locale.", []
+    try:
+        data = gestore.leggi_allegato(email, indice)
+    except OSError:
+        data = None
     if data is None:
         return "Il contenuto dell’allegato non è disponibile nella casella locale.", []
     if len(data) > MAX_DOCUMENTO_BYTES:
         return "L’allegato supera il limite del lettore interattivo di IUSENTRA.", [originale]
+    impronta = sha256(data).hexdigest()
+    href = f"{allegato['viewHref']}?impronta={impronta}"
+    originale["items"][0]["href"] = href
+    originale["items"][1]["href"] = f"{href}&download=1"
     riferimento = _riferimento_allegato_id("pec" if base == "/email" else "ordinaria", id_email, indice)
     try:
         if sintesi:

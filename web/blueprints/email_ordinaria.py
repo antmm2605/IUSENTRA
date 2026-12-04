@@ -29,6 +29,7 @@ from flask import (
 
 from pct.notifiche_legali import is_legal_notification_subject as _is_legal_notification_subject
 from web.bootstrap.fascicoli_document_helpers import (
+    contenuto_allegato_con_impronta,
     pdf_mobile_preview_html,
     pdf_page_count,
     preview_error_html,
@@ -150,6 +151,7 @@ def _serve_attachment_pdf_reader(
                 indice_allegato=indice_allegato,
                 viewer="mobile",
                 page=page,
+                impronta=request.args.get("impronta"),
             )
             for page in range(1, total_pages + 1)
         ]
@@ -432,6 +434,8 @@ def allegato(id_email: str, indice_allegato: int):
                     mimetype="text/plain; charset=utf-8",
                 )
             abort(404)
+    impronta = request.args.get("impronta")
+    contenuto_archivio = contenuto_allegato_con_impronta(percorso, contenuto_archivio, impronta)
     info = (email_obj.allegati or [])[indice_allegato]
     nome_download = info.get("nome") or info.get("nome_file") or (Path(percorso).name if percorso else "allegato")
     mime_salvato = str(info.get("mime") or "").strip()
@@ -449,6 +453,7 @@ def allegato(id_email: str, indice_allegato: int):
             id_email=id_email,
             indice_allegato=indice_allegato,
             download=1,
+            impronta=impronta,
         )
         if preview.unavailable_reason:
             return preview_unavailable_html(nome_download, scarica_url, elenco_file=preview.archive_entries)

@@ -6470,3 +6470,41 @@ def test_lex_attestazione_confermata_salva_il_pdf_esatto_e_apre_la_firma(tmp_pat
         _, _, *storico = lex(f"Mostra le versioni del {riferimento}")["lex_unified_chat"]["renderer_blocks"]
         assert {client.get(riga["actions"][0]["href"]).data for riga in storico} == {originale, revisione}
         assert "non è più valida" in lex(conferma)["answer"]
+
+
+def test_lex_local_signer_usa_catalogo_e_diagnosi_native_dello_studio(tmp_path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            risposta = client.post("/api/assistente/context", json={"question": domanda})
+            assert risposta.status_code == 200
+            return risposta.get_json()
+
+        diagnostica = "Mostra la diagnosi del Local Signer"
+        assert "non riporta diagnosi" in lex(diagnostica)["answer"]
+        for numero, esito in enumerate((True, False)):
+            response = client.post("/api/v1/ui/local-signer/diagnostics", json={
+                "source": "browser-local-signer",
+                "context": {"event": f"collaudo-{numero}", "codice_fiscale": "Valore da non mostrare"},
+                "local_signer": {"ok": esito, "versione": f"1.0.{numero}"},
+            })
+            assert response.status_code == 200 and response.get_json()["ok"]
+
+        [ultima, precedente] = lex(diagnostica + " ultime 2")["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Versione rilevata", "value": "1.0.1"} in ultima["fields"]
+        assert {"label": "Esito", "value": "Negativo"} in ultima["fields"]
+        assert {"label": "Esito", "value": "Positivo"} in precedente["fields"]
+        assert "Valore da non mostrare" not in repr([ultima, precedente])
+        latest = client.get("/api/v1/ui/local-signer/diagnostics/latest?limit=1").get_json()["items"][0]
+        assert {"label": "Evento", "value": latest["context"]["event"]} in ultima["fields"]
+
+        [installer] = lex("Scarica il pacchetto Local Signer per Windows")["lex_unified_chat"]["renderer_blocks"]
+        assert installer["actions"] == [{"label": "Scarica installer Windows", "href": "/polisWeb/local-signer/setup/windows"}]
+        [controllo] = lex("Verifica il Local Signer")["lex_unified_chat"]["renderer_blocks"]
+        assert controllo["actions"][0]["href"] == "/portali/pst/acquisizione?passo=accesso"
+        guida = lex("Consulta il Local Signer")["lex_unified_chat"]["renderer_blocks"]
+        critici = lex("Mostra i controlli critici della firma digitale")["lex_unified_chat"]["renderer_blocks"]
+        assert len(guida[0]["actions"]) == 4 and len(guida) >= len(critici) > 1
+        assert all(campo["label"].endswith("(critico)") for scheda in critici[1:] for campo in scheda["fields"])

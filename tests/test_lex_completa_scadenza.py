@@ -439,3 +439,31 @@ def test_regole_ufficio_richiedono_un_repertorio_coerente_e_una_data_valida():
     fascicolo.codice_ufficio_portale = "0002"
     with pytest.raises(ValueError, match="non coincidono"):
         dati_ufficio_calcolo({}, fascicolo, uffici)
+
+
+def test_ricalcolo_non_trasferisce_provenienza_tra_fascicoli():
+    import pytest
+    from flask import Flask
+
+    from lex.scadenza_ricalcolo import ricalcola_scadenza
+    from pct.scadenziario import Scadenza, StatoTermine
+
+    app = Flask(__name__)
+    origine = SimpleNamespace(id="F1", tribunale="Tribunale di Palmi")
+    destinazione = SimpleNamespace(id="F2", tribunale="Tribunale di Reggio Calabria")
+    scadenza = Scadenza(stato=StatoTermine.COMPLETATO)
+    with app.app_context():
+        with pytest.raises(ValueError, match="aperte o scadute"):
+            ricalcola_scadenza(scadenza, origine, destinazione, {})
+        scadenza.stato = StatoTermine.APERTO
+        with pytest.raises(ValueError, match="evento origine e profilo"):
+            ricalcola_scadenza(scadenza, origine, destinazione, {})
+        scadenza.source_event_at = "2026-12-01"
+        scadenza.deadline_profile_code = "TERM_30_DAYS"
+        with pytest.raises(ValueError, match="fascicolo di destinazione"):
+            ricalcola_scadenza(scadenza, origine, None, {})
+        for campo in ("id_appuntamento", "source_message_id", "source_document_name", "source_snippet"):
+            setattr(scadenza, campo, "fonte-registrata")
+            with pytest.raises(ValueError, match="legato a un evento o a un documento"):
+                ricalcola_scadenza(scadenza, origine, destinazione, {})
+            setattr(scadenza, campo, "")

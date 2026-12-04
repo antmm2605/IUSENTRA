@@ -400,3 +400,42 @@ def test_responsabile_scadenza_distinguere_omonimi_e_profili_inattivi():
     assert riferimento_responsabile(gestore, "ID u3") is None
     assert riferimento_responsabile(gestore, '“”') is None
     assert nome_responsabile(inattivo) == "ada.3"
+
+
+def test_regole_ufficio_richiedono_un_repertorio_coerente_e_una_data_valida():
+    import pytest
+    from lex.scadenza_ufficio import dati_ufficio_calcolo
+
+    uffici = [
+        {"codice": "0001", "nome": "Tribunale di Palmi"},
+        {"codice": "0002", "nome": "Tribunale di Milano"},
+    ]
+    fascicolo = SimpleNamespace(tribunale="Tribunale di Palmi", codice_ufficio_portale="0001")
+    impostazioni = dati_ufficio_calcolo({
+        "ufficio": "codice 0001", "patrono": "Ricorrenza di collaudo", "data patrono": "18/05",
+        "modalità ufficio": "chiuso", "fonte ufficio": "https://ufficio.example.test/calendario",
+        "ultima verifica": "2026-12-01", "osservanza ottobre": "sì",
+    }, fascicolo, uffici)
+    assert impostazioni == {
+        "judicial_office_id": "0001", "office_patron_name": "Ricorrenza di collaudo",
+        "office_patron_day": 18, "office_patron_month": 5, "office_operating_mode": "closed",
+        "office_source_url": "https://ufficio.example.test/calendario", "office_verified_at": "2026-12-01",
+        "october_observance_blocks": True,
+    }
+
+    for opzioni, messaggio in [
+        ({"ufficio": "codice 0002"}, "non corrisponde"),
+        ({"data patrono": "31/02"}, "non è valida"),
+        ({"data patrono": "18 maggio"}, "giorno/mese"),
+        ({"modalità ufficio": "indeterminata"}, "modalità ufficio"),
+        ({"patrono": "Ricorrenza"}, "giorno e il mese"),
+        ({"fonte ufficio": "file:///prova"}, "HTTP o HTTPS"),
+        ({"ultima verifica": "31/11/2026"}, "AAAA-MM-GG"),
+        ({"osservanza ottobre": "forse"}, "osservanza di ottobre"),
+    ]:
+        with pytest.raises(ValueError, match=messaggio):
+            dati_ufficio_calcolo(opzioni, fascicolo, uffici)
+
+    fascicolo.codice_ufficio_portale = "0002"
+    with pytest.raises(ValueError, match="non coincidono"):
+        dati_ufficio_calcolo({}, fascicolo, uffici)

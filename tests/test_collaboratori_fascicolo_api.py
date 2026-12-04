@@ -250,7 +250,14 @@ def test_lex_condivide_e_revoca_tramite_le_rotte_native(tmp_path: Path, monkeypa
 
         elenco = chiedi("Mostra i link temporanei attivi")
         assert "Link di prova" in json.dumps(elenco) and token not in json.dumps(elenco)
-        proposta = chiedi(f"Revoca il link temporaneo id {link_temporaneo.id} della cartella cliente id {cliente.id}")
+        revoca_link = f"Revoca il link temporaneo id {link_temporaneo.id} della cartella cliente id {cliente.id}"
+        assert "Non risulta un link attivo" in chiedi(revoca_link.replace(cliente.id, "inesistente"))["answer"]
+        assert "Non risulta un link attivo" in chiedi(revoca_link.replace(link_temporaneo.id, "inesistente"))["answer"]
+        obsoleta = conferma(chiedi(revoca_link))
+        with app.app_context():
+            app.extensions["core_runtime"]["get_clienti"]().aggiorna(cliente.id, nome="Giulia Aggiornata")
+        assert "Il link o la cartella è cambiato" in chiedi(obsoleta)["answer"]
+        proposta = chiedi(revoca_link)
         with app.app_context():
             assert app.extensions["core_runtime"]["get_condivisioni"]().verifica_link_temporaneo(token) is not None
         assert "Link temporaneo revocato" in json.dumps(chiedi(conferma(proposta)))

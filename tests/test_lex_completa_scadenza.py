@@ -354,10 +354,31 @@ def test_lex_crea_e_calcola_scadenze_con_motore_nativo(tmp_path, monkeypatch):
             assert calcolata.legal_due_at == anteprima["Termine calcolato"]
             assert calcolata.operational_due_at == anteprima["Termine operativo"]
 
+            repertorio = [{"codice": "0001", "nome": "Tribunale di prova"}]
+            app.extensions["core_runtime"]["judicial_offices"] = lambda: repertorio
+            riferimento = f"Modifica la scadenza id {calcolata.id}"
+            ricalcolo = riferimento + "; ricalcola sì; ufficio codice 0001; osservanza ottobre sì"
+            assert "univoco" in completa_scadenza_http_payload(
+                ricalcolo.replace("0001", "0002"),
+            )["answer"]
+            esito = completa_scadenza_http_payload(ricalcolo)
+            assert campi(esito)["Termine legale dopo"] == calcolata.legal_due_at
+            azione = next(
+                voce for voce in esito["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+                if voce.get("requires_confirmation")
+            )
+            assert gestore().get(calcolata.id).judicial_office_id == ""
+            assert "Dati della scadenza aggiornati" in completa_scadenza_http_payload(azione["prompt"])["answer"]
+            aggiornata = gestore().get(calcolata.id)
+            assert aggiornata.judicial_office_id == "0001" and aggiornata.october_observance_blocks
+            assert aggiornata.source_event_at == calcolata.source_event_at
+            assert aggiornata.legal_due_at == anteprima["Termine calcolato"]
+            assert aggiornata.operational_due_at == anteprima["Termine operativo"]
+
             permessi.remove("scadenziario.scrivi")
             assert "non consente di creare" in crea(comando)["answer"]
             permessi.remove("scadenziario.leggi")
             assert "non consente di consultare" in calcola_scadenza_http_payload(calcolo)["answer"]
-        assert audit.call_count == sync.call_count == 2
+        assert audit.call_count == sync.call_count == 3
     finally:
         db.chiudi()

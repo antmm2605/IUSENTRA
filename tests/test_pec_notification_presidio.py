@@ -1184,6 +1184,9 @@ def test_lex_conferma_notifica_rispetta_riconciliazione(tmp_path, monkeypatch, p
         for azione, tipo in (("Riprova l’elaborazione", "retry"), ("Riconcilia le ricevute", "reconcile_unmatched")):
             proposta_coda = notifiche_legali_http_payload(f"{azione} del presidio ID {pid} del fascicolo ID FASC-001")
             comando_coda = proposta_coda["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+            scambio = (comando_coda.replace("nuovo tentativo", "riconciliazione") if tipo == "retry"
+                       else comando_coda.replace("riconciliazione", "nuovo tentativo"))
+            assert "non corrisponde all’azione proposta" in notifiche_legali_http_payload(scambio)["answer"]
             esito_coda = notifiche_legali_http_payload(comando_coda)
             if prova_presente and tipo == "reconcile_unmatched":
                 assert "prova di notifica già depositata" in esito_coda["answer"]
@@ -1208,6 +1211,12 @@ def test_lex_conferma_notifica_rispetta_riconciliazione(tmp_path, monkeypatch, p
                         return next(campo["value"] for campo in blocchi[0]["fields"] if campo["label"] == "Stato")
 
                     assert stato() == "In coda"
+                    assert "non è disponibile per il presidio indicato" in notifiche_legali_http_payload(
+                        prompt_stato.replace(job, "00000000-0000-4000-8000-000000000000")
+                    )["answer"]
+                    assert "Non ho trovato il presidio nel fascicolo indicato" in notifiche_legali_http_payload(
+                        prompt_stato.replace(pid, "presidio-estraneo")
+                    )["answer"]
                     coda = NotificationPresidioWorkQueue(repo)
                     assert coda.claim_next_job("test-worker", job_types=["retry"])["id"] == job
                     assert stato() == "In corso"

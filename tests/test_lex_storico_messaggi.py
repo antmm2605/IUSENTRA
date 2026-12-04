@@ -262,3 +262,44 @@ def test_lex_ricerca_pec_passando_i_filtri_al_catalogo_nativo(monkeypatch):
         azione = payload["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]
         assert "Pagina 2 di 2" in ricerca_email_http_payload(azione["prompt"])["answer"]
         assert chiamate[1] == {**chiamate[0], "offset": 8}
+
+
+def test_lex_ricerca_email_propone_le_azioni_solo_con_permessi_e_id_validi(monkeypatch):
+    from lex.http_ricerca_email import ricerca_email_http_payload as lex
+
+    azioni = []
+    righe = [
+        {"id": "m1", "subject": "Ricevuta", "folder": "INBOX", "status": "NON_LETTA", "detailHref": "/email/messaggio/m1"},
+        {"id": "m2", "subject": "Sposta", "folder": "CESTINO", "status": "LETTA", "detailHref": "/email/messaggio/m2"},
+        {"id": "pec-audit:a83", "subject": "Riscontro PCT", "auditOnly": True, "operationalHref": "/presidio/a83"},
+    ]
+
+    def leggi(**criteri):
+        azioni.append(criteri)
+        return {"summary": {"filtered": len(righe)}, "items": righe}
+
+    monkeypatch.setattr("web.services.react_email_bridge.build_react_email_payload", leggi)
+    monkeypatch.setattr("web.services.tenant_paths.tenant_data_path", lambda *_, **__: "/collaudo/pec")
+    monkeypatch.setattr("web.blueprints.api_v1_react._tenant_runtime_label", lambda: "studio-collaudo")
+
+    with Flask(__name__).test_request_context():
+        assert "non consente" in lex("Cerca PEC")["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "messaggi.leggi")
+        assert "formato AAAA-MM-GG" in lex("Cerca PEC dal 2026-02-31 al 2026-03-03")["answer"]
+        assert "data iniziale" in lex("Cerca PEC dal 2026-03-31 al 2026-03-01")["answer"]
+        assert "disponibili nella casella PEC" in lex("Cerca email ordinaria; solo PEC/PST")["answer"]
+        assert "un solo esito PCT" in lex("Cerca PEC; esito PCT ERROR; esito PCT OK")["answer"]
+        assert not azioni
+
+        risultato = lex("Cerca PEC; solo PEC/PST; esito PCT OK")
+        prima, cestino, audit, collegamenti = risultato["lex_unified_chat"]["renderer_blocks"]
+        assert all(not scheda.get("actions") for scheda in (prima, cestino, audit))
+        assert azioni[-1]["solo_pst"] and azioni[-1]["stato_pct"] == "OK"
+        assert {"label": "Leggi in chat · Riscontro PCT", "prompt": "Leggi la PEC da audit ID a83"} in collegamenti["items"]
+        assert {"label": "Apri · Riscontro PCT", "href": "/presidio/a83"} in collegamenti["items"]
+
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope in {"messaggi.leggi", "messaggi.scrivi"})
+        prima, cestino, audit, _ = lex("Cerca PEC")["lex_unified_chat"]["renderer_blocks"]
+        assert prima["actions"][0]["prompt"] == "Segna come letto il messaggio PEC ID m1"
+        assert cestino["actions"][0]["prompt"] == "Ripristina dal cestino il messaggio PEC ID m2"
+        assert not audit.get("actions")

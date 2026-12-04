@@ -252,9 +252,9 @@ def test_lex_modifica_contenuti_chiede_conferma_e_controlla_la_revisione(tmp_pat
         articolo = repo.save_article(sito["id"], {
             "title": "Bozza", "status": "draft", "seo_title": "Titolo SEO",
         })
-        domanda = f"Modifica l’articolo del sito dello studio id {articolo['id']} "
-        assert "Stato articolo non ammesso" in json.dumps(modifica(domanda + '{"status":"ignoto"}'))
-        proposta = modifica(domanda + '{"status":"published","body_json":[{"type":"text","text":"Contenuto"}]}')
+        domanda_articolo = f"Modifica l’articolo del sito dello studio id {articolo['id']}"
+        assert "Stato articolo non ammesso" in json.dumps(modifica(domanda_articolo + ' {"status":"ignoto"}'))
+        proposta = modifica(domanda_articolo + ' {"status":"published","body_json":[{"type":"text","text":"Contenuto"}]}')
         conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
         assert repo.get_article(sito["id"], articolo["id"])["status"] == "draft"
         assert "Articolo aggiornato" in json.dumps(modifica(conferma))
@@ -291,10 +291,81 @@ def test_lex_modifica_contenuti_chiede_conferma_e_controlla_la_revisione(tmp_pat
         salvata = repo.get_page(sito["id"], pagina["id"])
         assert salvata["status"] == "draft" and salvata["body_json"][0]["text"] == "Testo di prova Lex"
         assert repo.get_page(sito["id"], pagina["id"]) is not None
+        duplica = conferma_pagina("Duplica " + riferimento)
+        g.tenant = SimpleNamespace(slug="studio-b", nome="Studio B")
+        secondo_sito = ensure_current_studio_site()
+        assert "non è valida per la sessione attiva" in modifica(duplica)["answer"]
+        assert repo.get_page(secondo_sito["id"], pagina["id"]) is None
+        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        pagine_prima = {p["id"] for p in repo.list_pages(sito["id"])}
+        assert "duplicata" in modifica(duplica)["answer"].lower()
+        assert "non è più disponibile" in modifica(duplica)["answer"]
+        [copia] = [p for p in repo.list_pages(sito["id"]) if p["id"] not in pagine_prima]
+        assert copia["title"] == f"Copia di {titolo}"
+        assert copia["status"] == "draft" and copia["body_json"] == salvata["body_json"]
+
+        from web.services.studio_site_assets import builder_asset_file, create_generated_svg_asset
+
+        immagine = create_generated_svg_asset(sito, title="Sede di collaudo", alt_text="Ingresso dello studio")
+        file_immagine = builder_asset_file(sito, immagine)
+        assert file_immagine.is_file()
+        collega = f"Collega immagine ID {immagine['id']} al blocco 1 della pagina ID {copia['id']}"
+        assert "contiene 1 blocchi" in modifica(collega.replace("blocco 1", "blocco 2"))["answer"]
+        collega_senza_file = conferma_pagina(collega)
+        contenuto_immagine = file_immagine.read_bytes()
+        file_immagine.unlink()
+        assert "file dell’immagine non è più disponibile" in modifica(collega_senza_file)["answer"]
+        file_immagine.write_bytes(contenuto_immagine)
+        assert "Immagine collegata" in modifica(conferma_pagina(collega))["answer"]
+        [blocco_copia] = repo.get_page(sito["id"], copia["id"])["body_json"]
+        assert blocco_copia["image_alt"] == "Ingresso dello studio"
+        assert blocco_copia["image_url"].endswith(file_immagine.name)
+        assert blocco_copia["text"] == salvata["body_json"][0]["text"]
+
+        destinazione = f"la pagina del sito dello studio id {copia['id']}"
+        modifica_titolo = conferma_pagina("Modifica " + destinazione + ' {"title":"Copia per il pubblico"}')
+        assert modifica(modifica_titolo)["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["href"].endswith(str(copia["id"]))
+        pubblica = conferma_pagina("Pubblica " + destinazione)
+        assert repo.get_page(sito["id"], copia["id"])["status"] == "draft"
+        assert "Modifiche pubblicate" in modifica(pubblica)["answer"]
+        pubblicata = repo.get_page(sito["id"], copia["id"])
+        assert pubblicata["title"] == "Copia per il pubblico" and pubblicata["status"] == "published"
+        assert pubblicata["body_json"] == [blocco_copia]
+        assert repo.get_page(sito["id"], pagina["id"])["status"] == "draft"
+
         elimina = conferma_pagina("Elimina " + riferimento)
         assert repo.get_page(sito["id"], pagina["id"]) is not None
         assert "/sito-studio/builder" in json.dumps(modifica(elimina))
         assert repo.get_page(sito["id"], pagina["id"]) is None
+        impostazioni = 'Modifica le impostazioni del sito dello studio {"site_description":"Descrizione sintetica Lex"}'
+        modifica_impostazioni = conferma_pagina(impostazioni)
+        g.utente_corrente.ha_permesso = lambda _: False
+        assert "non consente di modificare" in modifica(modifica_impostazioni)["answer"]
+        g.utente_corrente.ha_permesso = lambda permesso: permesso == "admin.configura"
+        assert repo.get_site_by_id(sito["id"]).get("site_description") != "Descrizione sintetica Lex"
+        modifica(modifica_impostazioni)
+        impostate = repo.get_site_by_id(sito["id"])
+        assert impostate["site_description"] == "Descrizione sintetica Lex"
+        assert impostate["public_slug"] == sito["public_slug"]
+
+
+        prima_articoli = {a["id"] for a in repo.list_articles(sito["id"])}
+        bozza = "Crea una bozza articolo del sito dello studio"
+        assert "Campi disponibili" in json.dumps(modifica(bozza))
+        assert "oggetto JSON valido" in modifica(bozza + ' {"title":}')["answer"]
+        assert "Indica almeno un campo" in modifica(bozza + " {}")["answer"]
+        assert "titolo da 1 a 200" in modifica(bozza + ' {"author_name":"Avv. Collaudo"}')["answer"]
+        conferma_bozza = conferma_pagina(bozza + ' {"title":"Bozza da Lex","author_name":"Avv. Collaudo"}')
+        assert {a["id"] for a in repo.list_articles(sito["id"])} == prima_articoli
+        modifica(conferma_bozza)
+        [creata] = [a for a in repo.list_articles(sito["id"]) if a["id"] not in prima_articoli]
+        assert creata["title"] == "Bozza da Lex" and creata["status"] == "draft"
+        assert creata["author_name"] == "Avv. Collaudo"
+
+        assert "Per modificare una voce indica l’ID" in modifica("Modifica il servizio del sito dello studio")["answer"]
+        assert "Controlla i campi" in modifica('Crea un servizio del sito dello studio {"title":""}')["answer"]
+        assert "lista di blocchi" in modifica(domanda_articolo + ' {"body_json":[1]}')["answer"]
+        assert "testo, numerico o booleano" in modifica(domanda_articolo + ' {"title":null}')["answer"]
 
 
 def test_lex_revisioni_sito_legge_la_fotografia_storica_e_rispetta_lo_studio(tmp_path):

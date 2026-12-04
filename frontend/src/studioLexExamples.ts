@@ -468,6 +468,7 @@ const esempi: Readonly<Record<string, readonly Esempio[]>> = {
     { testo: 'Esporta il foglio Excel dei ricorrenti PAT del fascicolo ID {id fascicolo}', permessi: fascicoli },
   ],
   '/sigit': [
+    { testo: 'Verifica la connessione al PTT', permessi: ['ai.usa'] },
     { testo: 'Apri l’acquisizione guidata PTT del fascicolo ID {id fascicolo}', permessi: [...fascicoli, 'telematico.leggi'] },
     { testo: 'Mostra il quadro PTT del fascicolo ID {id fascicolo}', permessi: fascicoli },
     { testo: 'Mostra il deposito PTT ID {id deposito} del fascicolo ID {id fascicolo}', permessi: fascicoli },

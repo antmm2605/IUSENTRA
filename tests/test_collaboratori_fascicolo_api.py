@@ -327,7 +327,12 @@ def test_lex_archivia_con_zip_e_ripristina_lo_stesso_fascicolo(tmp_path: Path, m
 
         proposta = chiedi(azione(chiedi(f"Archivia il fascicolo id {fascicolo.id}")))
         assert leggi().stato.value != "ARCHIVIATO"
-        confermato = chiedi(azione(proposta))
+        conferma = azione(proposta)
+        assert conferma.startswith("Conferma archiviazione fascicolo ")
+        discordante = conferma.replace("archiviazione", "eliminazione")
+        assert "non corrisponde all’azione proposta" in chiedi(discordante)["answer"]
+        assert leggi().stato.value != "ARCHIVIATO"
+        confermato = chiedi(conferma)
         assert "archiviato con ZIP" in confermato["answer"]
         azioni = confermato["lex_unified_chat"]["renderer_blocks"][-1]["items"]
         href = next(voce["href"] for voce in azioni if voce["label"] == "Scarica ZIP fascicolo")

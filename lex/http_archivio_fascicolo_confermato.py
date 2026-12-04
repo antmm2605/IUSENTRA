@@ -18,7 +18,6 @@ _AMBITO = "archiviazione_fascicolo_confermata"
 _RICHIESTA = re.compile(
     r"(?:(archivia|ripristina|sospendi|riprendi|definisci) in chat|(elimina)(?: in chat)?) (?:il )?fascicolo (.+?)[.!?]?", re.I,
 )
-_CONFERMA = re.compile(r"conferma gestione archivio fascicolo ([a-f0-9]{24})[.!?]?", re.I)
 
 _OPERAZIONI = {
     "archivia": ("fascicoli.archivia", "archiviazione", "Fascicolo archiviato con ZIP."),
@@ -28,6 +27,11 @@ _OPERAZIONI = {
     "definisci": ("fascicoli.scrivi", "definizione", "Fascicolo definito con ZIP."),
     "elimina": ("fascicoli.elimina", "eliminazione", "Fascicolo rimosso dall’elenco."),
 }
+
+_CONFERME = "|".join(["gestione archivio", *(operazione[1] for operazione in _OPERAZIONI.values())])
+_CONFERMA = re.compile(
+    r"conferma (?P<azione>" + _CONFERME + r") fascicolo (?P<nonce>[a-f0-9]{24})[.!?]?", re.I,
+)
 
 
 def _revisione(fascicolo) -> str:
@@ -62,13 +66,15 @@ def archivio_fascicolo_confermato_http_payload(question: str) -> dict | None:
     contesto = [str(utente.id), session.get("tenant_slug")]
     try:
         if conferma:
-            percorso = percorso_conferma(_AMBITO, conferma[1].casefold())
+            percorso = percorso_conferma(_AMBITO, conferma["nonce"].casefold())
             try:
                 dati = json.loads(percorso.read_text(encoding="utf-8"))
             except FileNotFoundError:
                 return risposta("La conferma non è più disponibile.")
             if dati["contesto"] != contesto or time.time() - dati["creato"] > TTL:
                 return risposta("La conferma non è valida per la sessione attiva.")
+            if conferma["azione"].casefold() != dati.get("conferma", "gestione archivio"):
+                return risposta("La conferma non corrisponde all’azione proposta.")
             azione = dati.get("azione") or ("archivia" if dati.get("archivia") else "ripristina")
             permesso, _, messaggio = _OPERAZIONI[azione]
             if not utente_ha_permesso(permesso):
@@ -153,7 +159,7 @@ def archivio_fascicolo_confermato_http_payload(question: str) -> dict | None:
         nonce = secrets.token_hex(12)
         crea_conferma(_AMBITO, nonce, {
             "contesto": contesto, "creato": time.time(), "id": str(fascicolo.id),
-            "revisione": _revisione(fascicolo), "azione": azione, "definizione": definizione,
+            "revisione": _revisione(fascicolo), "azione": azione, "definizione": definizione, "conferma": etichetta,
         })
         messaggio = {
             "archivia": "Conferma per archiviare il fascicolo con lo ZIP del gestionale.",
@@ -169,7 +175,8 @@ def archivio_fascicolo_confermato_http_payload(question: str) -> dict | None:
             ("esito_finale", "Esito finale"), ("motivo", "Motivo"), ("note", "Note"),
         ))
         return risposta(messaggio, [_scheda(fascicolo.titolo, campi)], [{
-            "label": f"Conferma {etichetta}", "prompt": f"Conferma gestione archivio fascicolo {nonce}",
+            "label": f"Conferma {etichetta}", "prompt": f"Conferma {etichetta} fascicolo {nonce}",
+            "kind": "mutation", "requires_confirmation": True,
         }])
     except Exception:
         current_app.logger.exception("Operazione Lex sull’archivio fascicoli non riuscita")

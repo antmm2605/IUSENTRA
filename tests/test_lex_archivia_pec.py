@@ -339,7 +339,10 @@ def test_riscontro_pec_distingue_ufficio_con_rg_uguale():
     profilo = {"numero_ruolo_certificato": "10/2026", "ufficio": "Tribunale di Reggio Calabria"}
     dettaglio = {"validation_report": {"procedural_profile": profilo}}
     riscontro = _riscontro_fascicolo_pec(dettaglio, fascicolo)
-    assert riscontro == {"rg": "10/2026", "ufficio": profilo["ufficio"], "esito": "Ufficio giudiziario discordante"}
+    assert riscontro == {
+        "rg": "10/2026", "ufficio": profilo["ufficio"], "esito": "Ufficio giudiziario discordante",
+        "conflitti": ["Ufficio giudiziario discordante"],
+    }
 
     profilo["ufficio"] = "Tribunale di Palmi"
     assert "RG e ufficio giudiziario coincidono" in _riscontro_fascicolo_pec(dettaglio, fascicolo)["esito"]

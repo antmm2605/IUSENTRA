@@ -384,3 +384,15 @@ def test_github_json_si_ferma_se_l_api_rifiuta_l_autorizzazione(monkeypatch):
     monkeypatch.setattr(gate.subprocess, "run", lambda *_args, **_kwargs: next(risposte))
     with pytest.raises(ValueError, match="ha rifiutato la lettura"):
         gate.github_json("example/repo", "actions/runs/123")
+
+
+def test_ci_checkout_uses_immutable_event_commit():
+    workflow = yaml.safe_load(Path(".github/workflows/ci.yml").read_text(encoding="utf-8"))
+    for job_name, job in workflow["jobs"].items():
+        for step in job.get("steps", []):
+            if not step.get("uses", "").startswith("actions/checkout@"):
+                continue
+            ref = step.get("with", {}).get("ref")
+            if ref is None:
+                continue  # checkout uses the commit attached to the workflow event
+            assert ref == "${{ github.sha }}", (job_name, step.get("name"), ref)

@@ -75,7 +75,8 @@ def bozza_apribile_nell_editor(documento) -> bool:
 
     return not documento.eliminato_il and (
         e_bozza_del_software(documento) or (
-            documento.fonte_documento == "TEMPLATE_ATTI_COMPILATORE" and "bozza-editor" in (documento.tags or [])
+            documento.fonte_documento in {"TEMPLATE_ATTI_COMPILATORE", "REDAZIONE_STUDIO"}
+            and "bozza-editor" in (documento.tags or [])
         )
     )
 

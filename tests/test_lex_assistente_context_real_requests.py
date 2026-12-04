@@ -3220,7 +3220,7 @@ def test_lex_consulta_stato_proposte_e_fonti_dell_apprendimento(tmp_path: Path, 
         assert not chat("Cosa sta imparando Lex?").get("lex_unified_chat")
 
 
-def test_lex_apre_il_foglio_bianco_sul_fascicolo_indicato(tmp_path: Path):
+def test_lex_apre_il_foglio_bianco_sul_fascicolo_indicato(tmp_path: Path, monkeypatch):
     from urllib.parse import parse_qs, urlsplit
 
     from pct.fascicoli import GestioneFascicoli, TipoFascicolo
@@ -3249,6 +3249,28 @@ def test_lex_apre_il_foglio_bianco_sul_fascicolo_indicato(tmp_path: Path):
         assert nativo.status_code == 200
         assert nativo.get_json()["selectors"]["selectedFascicoloId"] == fascicolo.id
         assert "non è disponibile" in chat("Apri un foglio bianco nel fascicolo ID inesistente")["answer"]
+
+        testo = "Prima riga & seconda riga"
+        precompilato = chat(f'Prepara un foglio bianco nel fascicolo ID {fascicolo.id} con testo “{testo}”')
+        href = precompilato["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        assert parse_qs(urlsplit(href).fragment) == {"testo_lex": [testo]}
+        assert "Indica il testo" in chat('Prepara un foglio bianco con testo “   ”')["answer"]
+
+        from uuid import uuid4
+
+        documento = client.post(f"/api/editor/{fascicolo.id}/nuovo", json={
+            "titolo": "Bozza di collaudo", "html": "<p>Prima riga &amp; seconda riga</p>", "command_id": str(uuid4()),
+        })
+        assert documento.status_code == 201
+        did = documento.get_json()["document_id"]
+        comando = f"Apri la bozza ID {did} del fascicolo ID {fascicolo.id} nell’editor"
+        link = chat(comando)["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        assert link == f"/fascicoli/{fascicolo.id}/documenti/{did}/editor"
+        assert client.get(link).status_code == 200
+        assert "bozza richiesta non è disponibile" in chat(comando.replace(did, "inesistente"))["answer"]
+        permesso = type(admin).ha_permesso
+        monkeypatch.setattr(type(admin), "ha_permesso", lambda utente, scope: scope != "fascicoli.scrivi" and permesso(utente, scope))
+        assert "non consente di aprire la bozza in modifica" in chat(comando)["answer"]
 
 
 def test_lex_legge_anteprima_ics_e_importa_solo_eventi_confermati(tmp_path: Path):

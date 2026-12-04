@@ -128,7 +128,7 @@
     "lex/http_nuova_attivita.py": "b2fa99ade9a4ff1aa9d5e6a58c3d585dae57d6744e85f3f8f87ae77cdd152354",
     "lex/http_nuova_parcella.py": "0c3c32b254ed1ccb4d5b00e7c3e70aab3b6e6ce977e43ea61ce63e934f9d2e37",
     "lex/http_nuovo_fascicolo.py": "10ef4ada1786242b309ff1b65b606c9915ef135ea38b5464cf229ee769c46d3b",
-    "lex/http_operazioni_multiple_posta.py": "983c02863fd1d52c4e15faee2d9d3390dbe53e7a880a07ff923c337dcd660bc5",
+    "lex/http_operazioni_multiple_posta.py": "4fb3456e39176dc157023cdf7ee8cdfbd5e6c548df89bbdfe69e72c17e2325a7",
     "lex/http_operazioni_uffici.py": "19eef0e04b93bb3a7e779238cebbb229cecf280f4fb55c7d19a5dfaea9a65513",
     "lex/http_ore_lavorate.py": "cb7786110959db7d333df60e86436f57185369162804a128c6b941d28595184b",
     "lex/http_osservabilita.py": "fe65a13583298a0ae981edce978a1f84ebcd9f1a8aa6fab6f43e7aef16f30411",

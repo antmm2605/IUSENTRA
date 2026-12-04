@@ -421,6 +421,32 @@ def test_lex_operazioni_multiple_posta_passano_dal_servizio_nativo(tmp_path):
 
         assert "non è disponibile nella casella" in chiedi("Segna come letti i messaggi PEC id A1, inesistente")["answer"]
         assert "Indica un solo ID" in chiedi("Segna come non letti i messaggi PEC id A1, A2")["answer"]
+        filtro = 'Segna come letti tutti i messaggi PEC con oggetto "PEC A"'
+        proposta = chiedi(filtro)
+        scheda = proposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Messaggi selezionati", "value": "3"} in scheda["fields"]
+        assert sql_mailbox(pec_path).get_readonly("A1").stato == "NON_LETTA"
+        conferma_filtro = azione(filtro)
+        sql_mailbox(pec_path).aggiungi(EmailRicevuta(id="A4", oggetto="PEC A4", cartella=CartellaEmail.INBOX))
+        assert "selezione è cambiata" in chiedi(conferma_filtro)["answer"]
+        assert sql_mailbox(pec_path).get_readonly("A4").stato == "NON_LETTA"
+        sql_mailbox(pec_path).sposta_cestino("A4")
+        assert "non è più disponibile" in chiedi(conferma_filtro)["answer"]
+        gestore_ordinaria = sql_mailbox(ordinaria_path)
+        ids_ordinaria = ["A1", *(f"M{i:02}" for i in range(52))]
+        for identificativo in ids_ordinaria[1:]:
+            gestore_ordinaria.aggiungi(EmailRicevuta(
+                id=identificativo, oggetto=f"Email {identificativo}",
+                mittente="Persona di prova <fonte@example.test>", cartella=CartellaEmail.INBOX,
+            ))
+        ordinaria = 'Segna come lette tutte le email ordinarie con mittente "fonte@example.test"'
+        blocchi = chiedi(ordinaria)["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Messaggi selezionati", "value": "53"} in blocchi[0]["fields"]
+        assert len(blocchi) == 10  # Riepilogo, otto messaggi e azioni.
+        conferma_ordinaria = blocchi[-1]["items"][0]["prompt"]
+        assert "53" in chiedi(conferma_ordinaria)["answer"]
+        assert all(gestore_ordinaria.get_readonly(identificativo).stato == "LETTA" for identificativo in ids_ordinaria)
+        assert sql_mailbox(pec_path).get_readonly("A1").stato == "NON_LETTA"
         comando = azione("Segna come letti i messaggi PEC id A1, A2")
         assert sql_mailbox(pec_path).get_readonly("A1").stato == "NON_LETTA"
         esito = chiedi(comando)
@@ -430,7 +456,7 @@ def test_lex_operazioni_multiple_posta_passano_dal_servizio_nativo(tmp_path):
         assert "fuori dalla cartella" in chiedi("Elimina definitivamente i messaggi PEC id A1, A2")["answer"]
         comando = azione("Sposta nel cestino i messaggi PEC id A1, A2")
         assert "spostati nel cestino" in chiedi(comando)["answer"]
-        assert sql_mailbox(pec_path).ids_nel_cestino() == ["A1", "A2"]
+        assert sql_mailbox(pec_path).ids_nel_cestino() == ["A1", "A2", "A4"]
         assert "già nel cestino" in chiedi("Sposta nel cestino i messaggi PEC id A1, A3")["answer"]
         assert sql_mailbox(pec_path).get_readonly("A3").cartella == CartellaEmail.INBOX
         comando = azione("Elimina definitivamente i messaggi PEC id A1, A2")

@@ -6,6 +6,7 @@ import re
 import secrets
 import time
 from hashlib import sha256
+from urllib.parse import urlencode
 
 from .conferme_operazioni import TTL, crea_conferma, percorso_conferma
 from .formatting.ui_payloads import direct_answer_payload
@@ -16,6 +17,11 @@ _RICHIESTA = re.compile(
     r"(segna come (?:non )?lett[aeio]|ripristina dal cestino|sposta nel cestino|elimina definitivamente) (?:(?:i|il) )?"
     r"messaggio? (?:della |dell[’'])?(PEC|e-?mail ordinaria|posta ordinaria) id "
     r"([a-z0-9_-]+(?:\s*,\s*[a-z0-9_-]+)*)[.!?]?", re.I,
+)
+_LETTURA_FILTRATA = re.compile(
+    r'(?:segna come lett[ei]) tutt[ei] (?:(?:i messaggi (?:della |dell[’\'])?)|le )'
+    r'(?P<casella>PEC|e-?mail ordinari[ae]|posta ordinaria) (?:con|per) '
+    r'(?P<campo>oggetto|mittente) (?P<valore>"[^"\r\n]+"|“[^”\r\n]+”)[.!?]?', re.I,
 )
 _CONFERMA = re.compile(r"conferma operazione multipla posta ([a-f0-9]{24})[.!?]?", re.I)
 _ETICHETTE = {
@@ -30,13 +36,15 @@ _ETICHETTE = {
 def operazioni_multiple_posta_http_payload(question: str) -> dict | None:
     proposta = _RICHIESTA.fullmatch(question.strip())
     conferma = _CONFERMA.fullmatch(question.strip())
-    if not (proposta or conferma):
+    filtrata = _LETTURA_FILTRATA.fullmatch(question.strip())
+    if not (proposta or conferma or filtrata):
         return None
 
     from flask import current_app, g, session
     from pct.sync import FileLock
     from web.blueprints import email_client, email_ordinaria
-    from web.blueprints.api_v1_react import _email_bulk_action
+    from web.blueprints.api_v1_react import _email_bulk_action, _tenant_cfg_value, _tenant_runtime_label
+    from web.services.email_selection import select_mailbox_ids
     from web.services.permessi_route import utente_ha_permesso
 
     caselle = {
@@ -75,6 +83,7 @@ def operazioni_multiple_posta_http_payload(question: str) -> dict | None:
     if not utente_ha_permesso("messaggi.leggi"):
         return risposta("Il profilo attivo non consente di consultare la casella.")
     contesto = [str(g.utente_corrente.id), session.get("tenant_slug")]
+    filtri = {}
     try:
         if conferma:
             percorso = percorso_conferma(_AMBITO, conferma[1].casefold())
@@ -85,6 +94,14 @@ def operazioni_multiple_posta_http_payload(question: str) -> dict | None:
             if dati["contesto"] != contesto or time.time() - dati["creato"] > TTL:
                 return risposta("La conferma non è valida per la sessione attiva.")
             canale, azione, ids = dati["canale"], dati["azione"], dati["ids"]
+            filtri = dati.get("filtri", {})
+        elif filtrata:
+            canale = "pec" if filtrata["casella"].casefold() == "pec" else "ordinaria"
+            azione, ids = "read", []
+            valore = filtrata["valore"][1:-1].strip()
+            if not valore or len(valore) > 200:
+                return risposta("Indica un filtro da 1 a 200 caratteri.")
+            filtri = {filtrata["campo"].casefold(): valore}
         else:
             verbo, casella, lista = proposta.groups()
             verbo = verbo.casefold()
@@ -104,11 +121,23 @@ def operazioni_multiple_posta_http_payload(question: str) -> dict | None:
             return risposta("Il profilo attivo non consente questa operazione sulla posta.")
         nome, href, db_key, db_path, prefix, carica = caselle[canale]
         link = {"label": f"Apri {nome}", "href": href}
+        if filtri:
+            link = {"label": "Apri i risultati filtrati", "href": f"{href}?{urlencode(filtri)}"}
+
+        def ids_filtrati():
+            return sorted(set(select_mailbox_ids(
+                _tenant_cfg_value(db_key, db_path), filtri,
+                ordinary=canale == "ordinaria", tenant_id=_tenant_runtime_label(),
+            )["ids"]))
+
         if conferma:
             lock = percorso_conferma("svuota_cestino_posta", canale)
             with FileLock(str(lock)):
                 if not percorso.exists():
                     return risposta("La conferma non è più disponibile.")
+                if filtri and ids_filtrati() != ids:
+                    percorso.unlink(missing_ok=True)
+                    return risposta("La selezione è cambiata. Riapri la proposta.")
                 righe, errore = selezione(carica, ids, azione)
                 if errore or revisione(righe) != dati["revisione"]:
                     return risposta("La selezione è cambiata. Riapri la proposta.")
@@ -138,20 +167,33 @@ def operazioni_multiple_posta_http_payload(question: str) -> dict | None:
                 percorso.unlink(missing_ok=True)
             return risposta(testo, azioni=[link])
 
+        if filtri:
+            ids = ids_filtrati()
+            if not ids:
+                return risposta("Nessun messaggio corrisponde al filtro nella posta in arrivo.", azioni=[link])
         righe, errore = selezione(carica, ids, azione)
         if errore:
             return risposta(errore)
         nonce = secrets.token_hex(12)
         crea_conferma(_AMBITO, nonce, {
             "contesto": contesto, "creato": time.time(), "canale": canale, "azione": azione,
-            "ids": ids, "revisione": revisione(righe),
+            "ids": ids, "revisione": revisione(righe), "filtri": filtri,
         })
-        schede = [_scheda(nome, [("Operazione", _ETICHETTE[azione]), ("Messaggi selezionati", str(len(ids)))])]
+        campi = [("Operazione", _ETICHETTE[azione]), ("Messaggi selezionati", str(len(ids)))]
+        if filtri:
+            campo, valore = next(iter(filtri.items()))
+            campi.append((campo.capitalize(), valore))
+            if len(ids) > 8:
+                campi.append(("Anteprima", "Primi 8 messaggi della selezione"))
+        schede = [_scheda(nome, campi)]
+        anteprima = zip(ids[:8], righe[:8]) if filtri else zip(ids, righe)
         schede.extend(_scheda(messaggio.oggetto or "Senza oggetto", [("ID messaggio", ident)])
-                      for ident, messaggio in zip(ids, righe))
-        return risposta("Verifica la selezione prima di confermare l’operazione.", schede, [
-            {"label": "Conferma operazione sui messaggi", "prompt": f"Conferma operazione multipla posta {nonce}"},
-        ])
+                      for ident, messaggio in anteprima)
+        conferma_azione = {
+            "label": "Conferma operazione sui messaggi", "prompt": f"Conferma operazione multipla posta {nonce}",
+        }
+        azioni = [conferma_azione, link] if filtri else [conferma_azione]
+        return risposta("Verifica la selezione prima di confermare l’operazione.", schede, azioni)
     except Exception:
         current_app.logger.exception("Operazione multipla Lex sulla posta non riuscita")
         return risposta("Operazione interrotta. Verifica la cartella della posta prima di riprovare.")

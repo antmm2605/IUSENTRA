@@ -310,6 +310,7 @@ def test_pagina_pdp_e_centro_telematico_con_la_nuova_logica(tmp_path):
 
 def test_accesso_agli_atti_in_react_usa_le_rotte_collaudate(tmp_path):
     from types import SimpleNamespace
+    from urllib.parse import parse_qs, urlsplit
     from flask import g, request
 
     from lex.http_pdp_accesso import accesso_pdp_http_payload
@@ -318,7 +319,8 @@ def test_accesso_agli_atti_in_react_usa_le_rotte_collaudate(tmp_path):
 
     @app.post("/api/v1/ui/test-lex-pdp-attivita")
     def lex_pdp():
-        g.utente_corrente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda _: True)
+        limitati = request.headers.get("X-Test-Limited-Visibility") == "1"
+        g.utente_corrente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda p: not limitati or p == "fascicoli.leggi")
         return accesso_pdp_http_payload(request.get_json()["question"])
 
     fid, nomina, _verbale = _fascicolo(app)
@@ -411,6 +413,58 @@ def test_accesso_agli_atti_in_react_usa_le_rotte_collaudate(tmp_path):
         assert "già registrato" in lex(domanda_richiesta)["answer"]
         [nuova] = [r for r in client.get(base, headers=H).get_json()["richieste"] if r["riferimento"] == "RIF-QA-2"]
         assert nuova["statoEtichetta"] == "Depositata" and nuova["note"] == "Copia acquisita"
+
+        ambito = f"di accesso agli atti PDP del fascicolo ID {fid}"
+
+        def blocchi(payload):
+            return payload["lex_unified_chat"]["renderer_blocks"]
+
+        assert "Indica una sola richiesta" in lex(f"Mostra la richiesta ID sconosciuta {ambito}")["answer"]
+        richiesta, _ = blocchi(lex(f"Mostra la richiesta riferimento RIF-QA-2 {ambito}"))
+        assert {"label": "ID", "value": nuova["id"]} in richiesta["fields"]
+        assert {"label": "Note", "value": "Copia acquisita"} in richiesta["fields"]
+        *documenti, fonte = blocchi(lex(f"Mostra i documenti {ambito}"))
+        assert any(azione["href"].endswith(f"/{nomina}/visualizza")
+                   for riga in documenti for azione in riga.get("actions", []))
+        assert fonte["items"][0]["href"] == f"/fascicoli/{fid}?pdp=accesso#penale-pdp"
+        pec, _ = blocchi(lex(f"Mostra la PEC {ambito}"))
+        assert pec["title"] == "Accesso atti autorizzato" and "Abc123XY" not in repr(pec)
+
+        for domanda, risposta in ((f"Mostra la PEC {ambito}", "consultare la PEC"),
+                                  (domanda_richiesta, "modificare l’accesso agli atti PDP")):
+            negato = client.post("/api/v1/ui/test-lex-pdp-attivita", headers={**H, "X-Test-Limited-Visibility": "1"},
+                                 json={"question": domanda}).get_json()
+            assert risposta in negato["answer"] and "lex_unified_chat" not in negato
+        importa = lex(f"Importa il pacchetto scaricato dal PDP nel fascicolo ID {fid}")
+        scheda_importa, azioni_importa = blocchi(importa)
+        assert any(campo["label"] == "Ufficio del fascicolo" for campo in scheda_importa["fields"])
+        indirizzo = urlsplit(azioni_importa["items"][0]["href"])
+        assert indirizzo.path == f"/fascicoli/{fid}" and indirizzo.fragment == "penale-pdp"
+        assert set(parse_qs(indirizzo.query)) == {"pdp", "pdp_importa"}
+        assert "Indica il tipo e lo stato" in lex(domanda_richiesta.replace("Copia di atti", "inesistente"))["answer"]
+        assert "già collegato" in lex(domanda_collega)["answer"]
+        assert "una sola attività aperta" in lex(completa)["answer"]
+        *cronologia, _ = blocchi(lex(f"Mostra la cronologia {ambito}"))
+        assert cronologia and all(voce["title"] for voce in cronologia)
+
+        for numero in range(10):
+            risposta = client.post(f"{base}/nuova-attivita", headers=H, data={
+                "task_type": "download_case_file", "title": f"Verifica documento {numero}", "priority": "high",
+            })
+            assert risposta.get_json()["ok"]
+        titolo_attivita = f"Mostra le attività {ambito}"
+        prima = lex(titolo_attivita)
+        assert "Pagina 1 di 2" in prima["answer"]
+        avanti = next(azione["prompt"] for azione in blocchi(prima)[-1]["items"] if azione["label"] == "Pagina successiva")
+        assert avanti.endswith(f"ID {fid} pagina 2")
+        seconda = lex(avanti)
+        assert "Pagina 2 di 2" in seconda["answer"]
+        attivita_native = client.get(base, headers=H).get_json()["attivita"]
+        titoli_lex = [voce["title"] for pagina in (prima, seconda) for voce in blocchi(pagina)[:-1]]
+        assert titoli_lex == [voce["titolo"] for voce in attivita_native]
+        indietro = next(azione["prompt"] for azione in blocchi(seconda)[-1]["items"] if azione["label"] == "Pagina precedente")
+        assert blocchi(lex(indietro)) == blocchi(prima)
+        assert "disponibile in 2 pagine" in lex(titolo_attivita + " pagina 3")["answer"]
 
         errata = client.post(f"{base}/sconosciuta", headers=H)
         assert errata.status_code == 400

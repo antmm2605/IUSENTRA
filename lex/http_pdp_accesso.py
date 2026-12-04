@@ -319,6 +319,15 @@ def accesso_pdp_http_payload(question: str, fascicolo_id: str = "") -> dict | No
     pagine = (len(righe) + _PER_PAGINA - 1) // _PER_PAGINA
     if pagina > pagine:
         return risposta(f"La sezione è disponibile in {pagine} pagine.")
+    if pagine > 1:
+        sezione = f"{categoria} di " if match[1] else ""
+        if identificativo:
+            sezione = f"{categoria} ID {identificativo} di "
+        comando = f"Mostra {sezione}accesso agli atti PDP del fascicolo ID {fascicolo.id}"
+        if pagina > 1:
+            fonte["items"].append({"label": "Pagina precedente", "prompt": f"{comando} pagina {pagina - 1}"})
+        if pagina < pagine:
+            fonte["items"].append({"label": "Pagina successiva", "prompt": f"{comando} pagina {pagina + 1}"})
     inizio = (pagina - 1) * _PER_PAGINA
     return risposta(f"Accesso agli atti del fascicolo «{fascicolo.titolo}». Pagina {pagina} di {pagine}.",
                     righe[inizio:inizio + _PER_PAGINA])

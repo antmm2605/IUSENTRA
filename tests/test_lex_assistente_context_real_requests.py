@@ -4992,11 +4992,21 @@ def test_lex_archivia_i_byte_originali_e_controlla_la_sostituzione(tmp_path):
 
         archivia = f"Archivia l’allegato nel fascicolo ID {pratica.id}"
         assert "Allega un solo file" in chat(archivia)["answer"]
+        assert "un solo fascicolo visibile" in chat(archivia.replace(pratica.id, "inesistente"))["answer"]
+        dato_allegato = {"id": uuid4().hex, "name": "Collaudo.pdf", "archive_sha256": sha256(originale).hexdigest()}
+        assert "file originale non è più disponibile" in chat(
+            archivia, archive_attachments=[{**dato_allegato, "archive_sha256": ""}],
+        )["answer"]
         vecchio = proponi(archivia, originale, "Collaudo.pdf")
         archivio().aggiorna(pratica.id, tribunale="Tribunale di Palmi")
         assert "riferimenti del fascicolo sono cambiati" in conferma(vecchio, originale)["answer"]
         assert not archivio().get(pratica.id).documenti
         comando = proponi(archivia, originale, "Collaudo.pdf")
+        assert "file originale non è più disponibile" in chat(comando)["answer"]
+        assert "file originale non è leggibile" in chat(comando, archive_file="%%%")["answer"]
+        nonce, allegato_atteso = comando.rsplit(" ", 1)
+        allegato_diverso = "f" * 32 if allegato_atteso != "f" * 32 else "a" * 32
+        assert "non è più valida" in conferma(f"{nonce} {allegato_diverso}", originale)["answer"]
         assert "Il file non coincide" in conferma(comando, aggiornato)["answer"]
         assert not archivio().get(pratica.id).documenti
         esito = conferma(comando, originale)

@@ -379,9 +379,21 @@ def test_lex_archivia_con_zip_e_ripristina_lo_stesso_fascicolo(tmp_path: Path, m
         assert leggi().stato.value == "APERTO"
         assert fascicolo.titolo not in json.dumps(chiedi(domanda_archivio), ensure_ascii=False)
 
-        proposta = chiedi(azione(chiedi(f"Sospendi il fascicolo id {fascicolo.id}")))
+        domanda_sospendi = azione(chiedi(f"Sospendi il fascicolo id {fascicolo.id}"))
+        conferma_sospensione = azione(chiedi(domanda_sospendi))
         assert leggi().stato.value == "APERTO"
-        assert "Fascicolo sospeso" in chiedi(azione(proposta))["answer"]
+        permesso = Utente.ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(Utente, "ha_permesso", lambda utente, chiave: chiave != "fascicoli.scrivi" and permesso(utente, chiave))
+            assert "non consente" in chiedi(conferma_sospensione)["answer"]
+            assert "non consente" in chiedi(domanda_sospendi)["answer"]
+        with app.app_context():
+            app.extensions["core_runtime"]["get_fascicoli"]().aggiorna(fascicolo.id, note="Nuova revisione di prova")
+        assert "Il fascicolo è cambiato" in chiedi(conferma_sospensione)["answer"]
+        assert leggi().stato.value == "APERTO"
+        conferma_sospensione = azione(chiedi(domanda_sospendi))
+        assert "Fascicolo sospeso" in chiedi(conferma_sospensione)["answer"]
+        assert "stato attuale" in chiedi(domanda_sospendi)["answer"].lower()
         assert leggi().stato.value == "SOSPESO"
         proposta = chiedi(f"Riprendi in chat il fascicolo id {fascicolo.id}")
         assert "stato In corso" in chiedi(azione(proposta))["answer"]

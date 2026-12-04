@@ -18,7 +18,18 @@ def test_storico_controlla_visibilita_anche_aprendo_un_id(monkeypatch):
         canale=CanaleMsggio.SMS, stato=StatoMessaggio.INVIATO,
         corpo="Testo del cliente visibile.", creato_il="2026-12-03T08:30:00",
     )
+    from pct.fascicoli import Fascicolo, TipoFascicolo
     from pct.notifiche_wa import wa_link
+
+    pratiche = {
+        "F1": Fascicolo(id="F1", numero="2026/1", titolo="Pratica esatta", tipo=TipoFascicolo.CIVILE,
+                        numero_rg="345", anno_rg=2026, tribunale="Tribunale di Palmi"),
+        "F2": Fascicolo(id="F2", numero="2026/2", titolo="Altra pratica", tipo=TipoFascicolo.CIVILE,
+                        numero_rg="345", anno_rg=2026, tribunale="Tribunale di Reggio Calabria"),
+    }
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(
+        get=pratiche.get, tutti=lambda **_: list(pratiche.values()),
+    ))
 
     whatsapp = Messaggio(id="msg-wa-manuale", canale=CanaleMsggio.WHATSAPP, stato=StatoMessaggio.IN_CODA)
     whatsapp.sid_esterno = wa_link("+393331234567", "Prova")
@@ -60,6 +71,18 @@ def test_storico_controlla_visibilita_anche_aprendo_un_id(monkeypatch):
         assert "Indica date valide" in storico_messaggi_http_payload(
             "Mostra lo storico dei messaggi dal 2026-11-31 al 2026-12-03"
         )["answer"]
+        assert "data iniziale" in storico_messaggi_http_payload(
+            "Mostra lo storico dei messaggi dal 2026-12-03 al 2026-12-01"
+        )["answer"]
+        visibile.id_fascicolo, riservato.id_fascicolo = "F1", "F2"
+        pratica = "Mostra lo storico dei messaggi del fascicolo RG 345/2026"
+        assert "non consente di consultare il fascicolo" in storico_messaggi_http_payload(pratica)["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda key: key in {"messaggi.leggi", "fascicoli.leggi"})
+        assert "Indica un solo fascicolo" in storico_messaggi_http_payload(pratica)["answer"]
+        esatto = storico_messaggi_http_payload(pratica + " presso il Tribunale di Palmi")
+        assert "Comunicazioni registrate 1" in esatto["answer"]
+        assert "/messaggi/msg-visibile" in repr(esatto) and "/messaggi/msg-riservato" not in repr(esatto)
+        visibile.id_fascicolo = riservato.id_fascicolo = ""
         filtrati = storico_messaggi_http_payload("Mostra lo storico dei messaggi canale WhatsApp stato fallito")
         assert "Comunicazioni registrate 1" in filtrati["answer"]
         assert "/messaggi/msg-wa" in str(filtrati)
@@ -117,6 +140,12 @@ def test_lex_invio_telefono_richiede_conferma_e_non_dichiara_inviato_il_fallback
         g.utente_corrente = SimpleNamespace(id="operatore", ha_permesso=lambda _: True)
         sms_id = comando("SMS")
         assert not invii
+        g.utente_corrente = SimpleNamespace(id="altro-operatore", ha_permesso=lambda _: True)
+        assert "non è valida per la sessione" in conferma(sms_id)["answer"]
+        g.utente_corrente = SimpleNamespace(id="operatore", ha_permesso=lambda p: p != "messaggi.scrivi")
+        assert "non consente di inviare" in conferma(sms_id)["answer"]
+        g.utente_corrente = SimpleNamespace(id="operatore", ha_permesso=lambda _: True)
+        assert not invii
         assert conferma(sms_id)["answer"] == "Messaggio SMS inviato."
         assert invii[0][1]["telefono"] == "+393331234567"
         assert "non è più disponibile" in conferma(sms_id)["answer"]
@@ -131,6 +160,15 @@ def test_lex_invio_telefono_richiede_conferma_e_non_dichiara_inviato_il_fallback
             voce["label"] == "Apri WhatsApp Web per inviare"
             for voce in esito["lex_unified_chat"]["renderer_blocks"][-1]["items"]
         )
+
+        def fallito(**dati):
+            invii.append(("SMS", dati))
+            return Messaggio(id="SMS-FALLITO", canale=CanaleMsggio.SMS, stato=StatoMessaggio.FALLITO)
+
+        monkeypatch.setattr("web.helpers.get_messaggi", lambda: SimpleNamespace(invia_sms=fallito, invia_whatsapp=whatsapp))
+        esito = conferma(comando("SMS"))
+        assert "Invio SMS non riuscito" in esito["answer"]
+        assert "/messaggi/SMS-FALLITO" in repr(esito)
 
 
 def test_lex_invio_pec_nativo_e_fallback_local_signer_senza_credenziali(tmp_path, monkeypatch):

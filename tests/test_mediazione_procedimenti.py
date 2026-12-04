@@ -388,6 +388,16 @@ def test_lex_registra_deposito_proroga_ed_esito_di_mediazione_nella_api_nativa(p
         assert corrente()["accordo_documento"] == "ACCORDO"
         assert any(doc.id == "ALLEGATO" for doc in pratica.documenti)
 
+        nuova = prepara('Crea un procedimento di mediazione intitolato "Nuova prova" con oggetto "Accessi comuni" del fascicolo')
+        assert len(repo.lista(pratica.id)) == 1
+        creata = lex(nuova)
+        assert "salvato in bozza" in creata["answer"]
+        nuovo, = [voce for voce in repo.lista(pratica.id) if voce["id"] != identificativo]
+        assert nuovo["titolo"] == "Nuova prova" and nuovo["oggetto"] == "Accessi comuni"
+        assert nuovo["stato"] == "bozza" and nuovo["versione"] == 1
+        assert nuovo["id"] in creata["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        assert "non è più valida" in lex(nuova)["answer"]
+
 
 def test_lex_bozza_mediazione_distingue_preparazione_e_download_salvato(procedure, monkeypatch):
     from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload

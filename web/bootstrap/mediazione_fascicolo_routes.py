@@ -70,12 +70,15 @@ def register_mediazione_fascicolo_routes(
                         raise ValueError("Il procedimento è cambiato. Riapri la proposta dell’incontro.")
                     body = {**previous, "incontri": [*previous.get("incontri", []), aggiunta_incontro["incontro"]]}
                 if aggiornamento_lex is not None:
-                    if not previous or previous["versione"] != version:
+                    if aggiornamento_lex["azione"] == "nuovo procedimento":
+                        if identifier or version != 0:
+                            raise ValueError("La proposta di nuova mediazione non è valida.")
+                    elif not previous or previous["versione"] != version:
                         raise ValueError("Il procedimento è cambiato. Riapri la proposta.")
                     documenti = aggiornamento_lex["documenti"]
                     if riferimenti_documentali(fasc, documenti) != documenti:
                         raise ValueError("I documenti della mediazione sono cambiati. Riapri la proposta.")
-                    body = {**previous, **aggiornamento_lex["dati"]}
+                    body = {**(previous or {}), **aggiornamento_lex["dati"]}
                 payload = normalizza(body, {d.id for d in fasc.documenti})
                 collega_organismo(payload, previous, app.config)
                 salvato = repo.salva(fasc.id, identifier, version, payload, str(user.id))

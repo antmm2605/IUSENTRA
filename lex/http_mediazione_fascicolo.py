@@ -22,9 +22,9 @@ _RICHIESTA = re.compile(
 _CITAZIONE = r'(?:"[^"\r\n]+"|“[^”\r\n]+”|«[^»\r\n]+»)'
 _NUOVA = re.compile(
     rf"\s*(?:prepara|crea|registra|apri)\s+(?:(?:un|una)\s+)?(?:nuov[oa]\s+)?"
-    rf"(?:procedimento di mediazione|mediazione)\s+(?P<titolo>{_CITAZIONE})"
+    rf"(?:procedimento di mediazione|mediazione)\s+(?:(?:dal titolo|intitolat[oa])\s+)?(?P<titolo>{_CITAZIONE})"
     rf"(?:\s+(?:con\s+)?oggetto\s+(?P<oggetto>{_CITAZIONE}))?"
-    r"\s+(?:nel fascicolo|nella pratica)(?:\s+(?P<fascicolo>.+?))?\s*[.!?]?\s*$",
+    r"\s+(?:nel fascicolo|del fascicolo|nella pratica|della pratica)(?:\s+(?P<fascicolo>.+?))?\s*[.!?]?\s*$",
     re.I,
 )
 
@@ -197,6 +197,7 @@ _ETICHETTE_VERIFICHE = {
 
 _AMBITO_MODIFICA = "modifica_mediazione"
 _ESITI_MODIFICA = {
+    "nuovo procedimento": "Procedimento di mediazione salvato in bozza.",
     "deposito": "Deposito di mediazione registrato.",
     "esito": "Esito di mediazione registrato.",
     "proroga": "Proroga di mediazione registrata.",
@@ -274,7 +275,8 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
         if not esito_nativo.get("ok"):
             return risposta(esito_nativo.get("message") or "La mediazione non è stata aggiornata.")
         fid = quote(str(proposta["fascicolo"]), safe="")
-        parametri = urlencode({"fascicolo": proposta["fascicolo"], "procedimento": proposta["id"]})
+        identificativo = esito_nativo.get("procedimento_salvato") or proposta["id"]
+        parametri = urlencode({"fascicolo": proposta["fascicolo"], "procedimento": identificativo})
         return risposta(_ESITI_MODIFICA[proposta["azione"]], [{
             "type": "actions", "items": [{"label": "Apri procedimento di mediazione", "href": f"/fascicoli/{fid}#mediazione?{parametri}"}],
         }])
@@ -336,12 +338,33 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
         return risposta("Il registro delle mediazioni non è leggibile in questa richiesta.")
 
     fid = quote(str(fascicolo.id), safe="")
+
+    def azioni_aggiornamento(azione, procedimento, dati, documenti, label, href):
+        from web.services.mediazione_fascicolo import riferimenti_documentali
+
+        azioni = [{"label": label, "href": href}]
+        if contesto:
+            nonce = secrets.token_hex(12)
+            crea_conferma(_AMBITO_MODIFICA, nonce, {
+                "contesto": contesto, "creato": time.time(), "fascicolo": fascicolo.id, "id": procedimento["id"],
+                "versione": procedimento["versione"], "azione": azione, "dati": dati,
+                "documenti": riferimenti_documentali(fascicolo, documenti),
+            })
+            azioni.append({
+                "label": f"Conferma {azione}", "kind": "mutation", "requires_confirmation": True,
+                "prompt": f"Conferma {azione} di mediazione {nonce}",
+            })
+        return azioni
+
     if nuova:
         parametri = urlencode({"fascicolo": fascicolo.id, "nuova": "1", "titolo": titolo, "oggetto": oggetto})
-        return risposta("Verifica i dati nel modulo Mediazione e premi «Salva procedimento» per registrare la bozza.", [{
+        return risposta("Verifica i dati e conferma per salvare il procedimento in bozza.", [{
             "type": "client_card", "title": titolo, "subtitle": fascicolo.titolo,
             "fields": [{"label": "Oggetto", "value": oggetto}] if oggetto else [],
-            "actions": [{"label": "Apri Nuova mediazione", "href": f"/fascicoli/{fid}#mediazione?{parametri}"}],
+            "actions": azioni_aggiornamento(
+                "nuovo procedimento", {"id": "", "versione": 0}, {"titolo": titolo, "oggetto": oggetto}, (),
+                "Apri Nuova mediazione", f"/fascicoli/{fid}#mediazione?{parametri}",
+            ),
         }])
 
     if nome:
@@ -382,23 +405,6 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
             "type": "client_card", "title": titolo, "fields": campi,
             "actions": [{"label": "Apri verifiche della mediazione", "href": f"/fascicoli/{fid}#mediazione?{parametri}"}],
         }])
-
-    def azioni_aggiornamento(azione, procedimento, dati, documenti, label, href):
-        from web.services.mediazione_fascicolo import riferimenti_documentali
-
-        azioni = [{"label": label, "href": href}]
-        if contesto:
-            nonce = secrets.token_hex(12)
-            crea_conferma(_AMBITO_MODIFICA, nonce, {
-                "contesto": contesto, "creato": time.time(), "fascicolo": fascicolo.id, "id": procedimento["id"],
-                "versione": procedimento["versione"], "azione": azione, "dati": dati,
-                "documenti": riferimenti_documentali(fascicolo, documenti),
-            })
-            azioni.append({
-                "label": f"Conferma {azione}", "kind": "mutation", "requires_confirmation": True,
-                "prompt": f"Conferma {azione} di mediazione {nonce}",
-            })
-        return azioni
 
     if deposito:
         from pct.mediazione_procedimenti import normalizza

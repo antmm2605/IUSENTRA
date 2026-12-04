@@ -182,6 +182,15 @@ def _facet(counter: Counter[str], label_map: Mapping[str, str] | None = None) ->
     ]
 
 
+def filtro_fascicoli_archivio(*, api_key: bool = False) -> Callable[[Any], bool] | None:
+    from web.services.clienti_visibilita import accesso_globale_clienti, clienti_condivisi_con_utente
+
+    if api_key or accesso_globale_clienti():
+        return None
+    condivisi = clienti_condivisi_con_utente()
+    return lambda fascicolo: not fascicolo.id_cliente or str(fascicolo.id_cliente) in condivisi
+
+
 def build_react_document_archive_payload(
     *,
     get_fascicoli: Callable[[], Any],

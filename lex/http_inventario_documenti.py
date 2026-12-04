@@ -43,8 +43,7 @@ def campi_inventario_documento(voce: dict) -> list[dict]:
 def _archivio_documenti_studio(question: str, richiesta: re.Match[str]) -> dict:
     from flask import current_app, g
     from web.helpers import get_fascicoli
-    from web.services.clienti_visibilita import cliente_visibile
-    from web.services.react_document_archive_bridge import build_react_document_archive_payload
+    from web.services.react_document_archive_bridge import build_react_document_archive_payload, filtro_fascicoli_archivio
 
     utente = g.get("utente_corrente")
     query_type = "archivio_documenti_studio"
@@ -64,7 +63,7 @@ def _archivio_documenti_studio(question: str, richiesta: re.Match[str]) -> dict:
     try:
         archivio = build_react_document_archive_payload(
             get_fascicoli=get_fascicoli, query=query,
-            fascicolo_visibile=lambda fascicolo: not fascicolo.id_cliente or cliente_visibile(fascicolo.id_cliente),
+            fascicolo_visibile=filtro_fascicoli_archivio(),
         )
     except Exception:
         current_app.logger.exception("Lettura dell’archivio documentale da Lex non riuscita")

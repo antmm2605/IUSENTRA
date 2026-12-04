@@ -94,6 +94,7 @@ def test_archivio_documenti_react_espone_comandi_e_layout_operativi():
 def test_lex_consulta_archivio_e_cestino_solo_dei_fascicoli_visibili(monkeypatch):
     from flask import Flask, g
     from lex.http_inventario_documenti import inventario_documenti_http_payload
+    from web.blueprints import api_v1_react
 
     visibile = SimpleNamespace(
         id="FASC-1", id_cliente="C1", titolo="Ricorso lavoro",
@@ -107,11 +108,17 @@ def test_lex_consulta_archivio_e_cestino_solo_dei_fascicoli_visibili(monkeypatch
     )
     gestore = SimpleNamespace(tutti=lambda archiviati: [visibile, nascosto])
     monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
-    monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda cid: cid == "C1")
+    monkeypatch.setattr("web.services.clienti_visibilita.clienti_condivisi_con_utente", lambda: {"C1"})
+    monkeypatch.setattr(api_v1_react, "_fascicoli_loader", lambda: lambda: gestore)
+    monkeypatch.setattr(api_v1_react, "_api_key_valida", lambda: False)
     domanda = "Mostra l’archivio documentale dello studio cerca “Ricorso” tipo RICORSO formato PDF"
     with Flask(__name__).test_request_context():
         assert "non consente" in inventario_documenti_http_payload(domanda)["answer"]
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "fascicoli.leggi")
+        nativo = api_v1_react.editor_professionale_react_payload().get_json()
+        assert nativo["summary"] == {"active": 1, "trash": 1, "matters": 1, "formats": 1}
+        assert [voce["id"] for voce in nativo["items"]] == ["DOC-1"]
+        assert [voce["value"] for voce in nativo["facets"]["matters"]] == ["FASC-1"]
         risposta = inventario_documenti_http_payload(domanda)
         assert risposta["answer"] == "Documenti trovati 1. Pagina 1 di 1."
         fonte, scheda = risposta["lex_unified_chat"]["renderer_blocks"]

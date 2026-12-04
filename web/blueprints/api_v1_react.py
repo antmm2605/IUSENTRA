@@ -8033,10 +8033,16 @@ def studio_module_react_payload(module_id: str):
 @api_v1_react.get("/editor-professionale")
 @_richiedi_auth
 def editor_professionale_react_payload():
+    from web.services.react_document_archive_bridge import filtro_fascicoli_archivio
+
+    api_key = _api_key_valida()
+    if not (api_key or _session_user_can("fascicoli.leggi")):
+        return jsonify({"ok": False, "message": "Operazione non autorizzata."}), 403
     try:
         payload = build_react_document_archive_payload(
             get_fascicoli=_fascicoli_loader(),
             query=dict(request.args),
+            fascicolo_visibile=filtro_fascicoli_archivio(api_key=api_key),
         )
         return jsonify(payload)
     except Exception as exc:

@@ -639,9 +639,6 @@ def test_lex_propone_e_legge_appuntamenti_nel_portale_cliente(tmp_path):
 
     with app.test_client() as client:
         _login(client)
-        token, _ = _create_invite(client, cliente.id, fascicolo.id)
-        assert client.post(f"/api/v1/ui/client-portal/public/invites/{token}/accept", json={}).status_code == 200
-
         def lex(domanda):
             response = client.post("/api/assistente/context", json={"question": domanda})
             assert response.status_code == 200
@@ -654,10 +651,17 @@ def test_lex_propone_e_legge_appuntamenti_nel_portale_cliente(tmp_path):
 
         base = f"nel Portale Clienti del fascicolo ID {fascicolo.id}"
         elenco = f"Elenca gli appuntamenti {base}"
+        assert "non risulta una pratica" in lex(elenco)["answer"]
+        assert "un solo fascicolo visibile" in lex(elenco.replace(fascicolo.id, "inesistente"))["answer"]
+        token, _ = _create_invite(client, cliente.id, fascicolo.id)
+        assert client.post(f"/api/v1/ui/client-portal/public/invites/{token}/accept", json={}).status_code == 200
         assert "non contiene appuntamenti" in lex(elenco)["answer"]
         comando = f"Proponi un appuntamento “Colloquio di collaudo” {base}"
         assert "ambiguo o inesistente" in lex(f"{comando}; 2026-10-25 02:30")["answer"]
         assert "superiore a zero" in lex(f"{comando}; 2026-06-08 10:00; durata 0 minuti")["answer"]
+        assert "data e un’ora valide" in lex(f"{comando}; 2026-02-31 10:00")["answer"]
+        assert "link HTTP o HTTPS" in lex(f"{comando}; 2026-06-08 10:00; videocall ftp://riunione.example.test/collaudo")["answer"]
+        assert appuntamenti_cliente() == []
         anteprima = lex(f"{comando}; 2026-06-08 10:00; durata 30 minuti; luogo Aula QA; "
                         "videocall https://meet.example.test/studio/collaudo")
         scheda, = anteprima["lex_unified_chat"]["renderer_blocks"]

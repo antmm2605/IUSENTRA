@@ -818,9 +818,10 @@ def test_preventivo_in_bozza_non_si_manda_alla_firma(tmp_path: Path):
     assert rifiutato.get_json()["code"] == "validation_error"
 
 
-def test_lex_richiede_firma_solo_sul_pdf_verificato_nella_pratica(tmp_path):
+def test_lex_richiede_firma_solo_sul_pdf_verificato_nella_pratica(tmp_path, monkeypatch):
     import fitz
 
+    from pct.auth import Utente
     from pct.document_crypto import encrypt_doc
     from pct.fascicoli import TipoDocumento
 
@@ -842,6 +843,7 @@ def test_lex_richiede_firma_solo_sul_pdf_verificato_nella_pratica(tmp_path):
             db_path=app.config["FASCICOLI_DB"], documents_dir=app.config["FASCICOLI_DOCS"],
         )
         doc = fascicoli.aggiungi_documento(fascicolo.id, "Procura.pdf", TipoDocumento.ALTRO, pdf_iniziale)
+        appunto = fascicoli.aggiungi_documento(fascicolo.id, "Appunto.txt", TipoDocumento.ALTRO, b"Testo non firmabile")
         percorso = fascicoli.percorso_documento_lettura(fascicolo.id, doc.id)
 
     client, token = _client_with_invite(app, cliente, fascicolo)
@@ -870,6 +872,7 @@ def test_lex_richiede_firma_solo_sul_pdf_verificato_nella_pratica(tmp_path):
     assert "non contiene richieste" in lex(elenco)["answer"]
     assert "un solo fascicolo visibile" in lex(domanda.replace(fascicolo.id, "inesistente"))["answer"]
     assert "non risulta nell’archivio" in lex(domanda.replace(doc.id, "inesistente"))["answer"]
+    assert "serve un PDF" in lex(domanda.replace(doc.id, appunto.id))["answer"]
     assert "scadenza valida" in lex(domanda.replace("2030-01-30", "2030-02-31"))["answer"]
 
     prima = prepara(domanda)
@@ -892,3 +895,13 @@ def test_lex_richiede_firma_solo_sul_pdf_verificato_nella_pratica(tmp_path):
     assert "Richiesta di firma registrata" in lex(prepara(selezione + "; titolo PDF già nel portale"))["answer"]
     assert {voce["title"] for voce in blocchi(lex(elenco))} == {"Procura", "PDF già nel portale"}
     assert token not in str(blocchi(lex(elenco)))
+
+    permesso = Utente.ha_permesso
+    with monkeypatch.context() as limitato:
+        limitato.setattr(Utente, "ha_permesso", lambda utente, chiave: chiave != "clienti.scrivi" and permesso(utente, chiave))
+        assert "non consente di predisporre" in lex(domanda)["answer"]
+        assert {voce["title"] for voce in blocchi(lex(elenco))} == {"Procura", "PDF già nel portale"}
+    with monkeypatch.context() as limitato:
+        limitato.setattr(Utente, "ha_permesso", lambda utente, chiave: chiave != "clienti.leggi" and permesso(utente, chiave))
+        negato = lex(elenco)
+        assert "non consente di consultare" in negato["answer"] and "Procura.pdf" not in repr(negato)

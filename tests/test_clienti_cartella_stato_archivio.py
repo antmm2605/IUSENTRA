@@ -1051,6 +1051,36 @@ def test_conto_economico_lex_usa_il_conto_nativo_e_non_cambia_lo_stato(monkeypat
         assert "fascicolo visibile" in conto_economico_http_payload(richiesta, "F1")["answer"]
 
 
+def test_conto_economico_lex_senza_accesso_ai_documenti(monkeypatch):
+    from flask import Flask, g
+    from lex.http_conto_economico import conto_economico_http_payload
+
+    fascicolo = Fascicolo(id="F1", numero="2026/1", titolo="Pratica Rossi", tipo=TipoFascicolo.CIVILE)
+    conto = {
+        "ok": True,
+        "righe": [{"etichetta": "Esborsi", "fonti": [{"label": "Ricevuta cartacea"}]}],
+        "percorso": {"prossimoPasso": "Verifica esborsi"},
+    }
+
+    def carica(fascicolo_id, *, lettura, puo_leggere_fascicolo):
+        assert fascicolo_id == "F1" and lettura is None and not puo_leggere_fascicolo
+        return conto
+
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda _: fascicolo))
+    monkeypatch.setattr("web.services.fascicolo_conto_economico_runtime.conto_economico_con_riscontri", carica)
+    richiesta = "Mostrami il conto economico del fascicolo"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fatturazione.leggi")
+        assert "Indica il titolo" in conto_economico_http_payload(richiesta)["answer"]
+        risposta = conto_economico_http_payload(richiesta, "F1")
+        assert "Verifica esborsi" in risposta["answer"]
+        blocco = risposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert blocco["fields"] == [{"label": "Fonti", "value": "Ricevuta cartacea"}]
+        assert blocco["actions"] == []
+        conto["ok"] = False
+        assert "non è disponibile" in conto_economico_http_payload(richiesta, "F1")["answer"]
+
+
 def test_elenco_fascicoli_lex_invoca_catalogo_con_filtri_e_scope(monkeypatch):
     from flask import Flask, g
     from lex.http_elenco_fascicoli import elenco_fascicoli_http_payload

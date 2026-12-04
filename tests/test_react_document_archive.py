@@ -160,12 +160,13 @@ def test_chat_archivio_documenti_condivide_risultati_e_originale_della_pagina(tm
         nativo = client.get("/api/v1/ui/editor-professionale", query_string={"tipo": "RICORSO", "formato": "PDF"})
         assert nativo.status_code == 200
         [documento] = nativo.get_json()["items"]
-        chat = client.post("/api/assistente/chat", json={"messages": [{
-            "role": "user", "content": "Mostra l’archivio documentale dello studio tipo RICORSO formato PDF",
-        }]})
-        assert chat.status_code == 200
-        evento = next(riga[6:] for riga in chat.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
-        payload = json.loads(evento)["payload"]
+        def chiedi(domanda):
+            chat = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]})
+            assert chat.status_code == 200
+            evento = next(riga[6:] for riga in chat.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+            return json.loads(evento)["payload"]
+
+        payload = chiedi("Mostra l’archivio documentale dello studio tipo RICORSO formato PDF")
         assert payload["query_type"] == "archivio_documenti_studio"
         _, scheda = payload["lex_unified_chat"]["renderer_blocks"]
         assert scheda["title"] == documento["name"]
@@ -174,3 +175,23 @@ def test_chat_archivio_documenti_condivide_risultati_e_originale_della_pagina(tm
         risposta = client.get(scarica)
         assert risposta.status_code == 200
         assert risposta.data == originale
+
+
+        sposta = next(azione["prompt"] for azione in scheda["actions"] if azione["label"] == "Sposta nel cestino")
+        proposta = chiedi(sposta)
+        assert proposta["query_type"] == "cestino_documenti"
+        assert client.get(scarica).data == originale
+        [conferma] = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"]
+        assert conferma["requires_confirmation"]
+        chiedi(conferma["prompt"])
+
+        cestino = chiedi("Mostra il cestino dei documenti dello studio tipo RICORSO")
+        _, scheda_cestino = cestino["lex_unified_chat"]["renderer_blocks"]
+        assert scheda_cestino["title"] == documento["name"]
+        azioni = {azione["label"]: azione["prompt"] for azione in scheda_cestino["actions"] if "prompt" in azione}
+        assert set(azioni) == {"Ripristina", "Elimina definitivamente"}
+        proposta_ripristino = chiedi(azioni["Ripristina"])
+        [conferma_ripristino] = proposta_ripristino["lex_unified_chat"]["renderer_blocks"][0]["actions"]
+        assert conferma_ripristino["requires_confirmation"]
+        chiedi(conferma_ripristino["prompt"])
+        assert client.get(scarica).data == originale

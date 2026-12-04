@@ -75,6 +75,7 @@ def _archivio_documenti_studio(question: str, richiesta: re.Match[str]) -> dict:
     link = "/documenti?" + urlencode({chiave: valore for chiave, valore in query.items() if valore})
     fonte = {"type": "actions", "title": "Archivio documentale", "items": [{"label": "Apri Documenti", "href": link}]}
     blocchi = [fonte]
+    modifica = utente.ha_permesso("fascicoli.scrivi")
     for voce in archivio["items"]:
         scheda = _scheda(voce["name"], [
             ("Tipo", voce["typeLabel"]), ("Formato", voce["format"]),
@@ -89,13 +90,21 @@ def _archivio_documenti_studio(question: str, richiesta: re.Match[str]) -> dict:
         scheda["actions"] = [{"label": "Apri il fascicolo", "href": azioni["matter"]}]
         if azioni["preview"]:
             scheda["actions"].append({"label": "Apri il documento", "href": azioni["preview"]})
+        riferimento = f"documento ID {voce['id']} nel fascicolo ID {voce['matterId']}"
         if azioni["download"]:
-            riferimento = f"documento ID {voce['id']} nel fascicolo ID {voce['matterId']}"
             scheda["actions"].extend([
                 {"label": "Scarica il documento", "href": azioni["download"], "kind": "download"},
                 {"label": "Leggi il testo", "prompt": f"Leggi il {riferimento}"},
                 {"label": "Sintetizza", "prompt": f"Sintetizza il {riferimento}"},
             ])
+        if modifica and azioni["delete"]:
+            scheda["actions"].append({"label": "Sposta nel cestino", "prompt": f"Sposta nel cestino il {riferimento}"})
+        if modifica and azioni["restore"]:
+            scheda["actions"].append({"label": "Ripristina", "prompt": f"Ripristina il {riferimento}"})
+        if modifica and azioni["permanentDelete"]:
+            scheda["actions"].append({
+                "label": "Elimina definitivamente", "prompt": f"Elimina definitivamente il {riferimento}",
+            })
         blocchi.append(scheda)
 
     if paginazione["pages"] > 1:

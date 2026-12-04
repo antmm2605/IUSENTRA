@@ -1617,3 +1617,30 @@ def test_tutti_i_calcolatori_della_suite_sono_migrati_in_react(tmp_path):
     catalogo = {voce["id"] for voce in _gestore(tmp_path).catalogo_moduli() if not voce.get("componente")}
     fuori_schema = catalogo - set(SCHEMI_CALCOLATORI)
     assert fuori_schema == set()
+
+
+@pytest.mark.parametrize(("strumento", "domanda", "fascicolo_aperto", "attesi"), [
+    ("norma_testo_vigente", "Leggi art. 163 c.p.c., comma 3", False,
+     {"articolo": "163", "atto": "c.p.c.", "comma": "3"}),
+    ("sentenze_per_norma", "Sentenze su art. 163 c.p.c.", False, {"norma": "art. 163 c.p.c."}),
+    ("giurisprudenza_cassazione_consulta", "Cerca sentenze di Cassazione sulla responsabilità medica",
+     False, {"corte": "cassazione", "cerca": "responsabilita medica"}),
+    ("giustizia_amministrativa", "Cerca sentenze TAR sull’accesso agli atti", False,
+     {"organo": "tar", "cerca": "accesso agli atti"}),
+    ("prassi_ade_inps", "Cerca circolari INPS sul congedo parentale", False,
+     {"ente": "inps", "cerca": "congedo parentale"}),
+    ("agenda_udienze", "Mostra le udienze dal 01/01/2025 al 31/01/2025", False,
+     {"dal": "01/01/2025", "al": "31/01/2025"}),
+    ("fascicolo_quadro", "Mostra il fascicolo Rossi", False, {"fascicolo": "Rossi"}),
+    ("fascicolo_quadro", "Mostra il fascicolo", True, {"fascicolo": "corrente"}),
+    ("fascicolo_quadro", "Mostra il riepilogo", False, None),
+    ("norma_testo_vigente", "Leggi la norma", False, None),
+    ("sentenze_per_norma", "Cerca le sentenze su questa norma", False, None),
+    ("inesistente", "Mostra il fascicolo Rossi", False, None),
+    ("calcolo:inesistente", "Calcola la data", False, None),
+])
+def test_lex_estrae_soltanto_i_parametri_disponibili(strumento, domanda, fascicolo_aperto, attesi):
+    from lex.strumenti.parametri import chiamata_per
+
+    risultato = chiamata_per(strumento, domanda, fascicolo_aperto, regole=[])
+    assert risultato == (None if attesi is None else {"nome": strumento, "parametri": attesi})

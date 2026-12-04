@@ -1900,8 +1900,19 @@ def test_assistente_filtra_fascicoli_del_soggetto_per_ruolo(tmp_path: Path):
             evento = next(riga for riga in stream.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
             return json.loads(evento[6:])["payload"]
 
-        proposta = chat(f"Crea un nuovo soggetto Nome Giulia; Cognome Collaudo; Ruolo testimone; Fascicolo ID {primo.id}; Nota collegamento Presente al sopralluogo")
+        nuovo = (
+            f"Crea un nuovo soggetto Nome Giulia; Cognome Collaudo; Ruolo testimone; Fascicolo ID {primo.id}; "
+            "Nota collegamento Presente al sopralluogo"
+        )
+        assert "Indica il ruolo della nuova parte" in chat(nuovo.replace("Ruolo testimone", "Ruolo inesistente"))["answer"]
+        assert "un solo fascicolo visibile" in chat(nuovo.replace(primo.id, "inesistente"))["answer"]
+        assert "tipo di soggetto supportato" in chat(nuovo + "; Tipo inesistente")["answer"]
+        obsoleta = chat(nuovo)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        fascicoli.aggiorna(primo.id, codice_ufficio_portale="UFFICIO-VERIFICA")
+        assert "I dati identificativi del fascicolo sono cambiati" in chat(obsoleta)["answer"]
+        proposta = chat(nuovo)
         scheda = proposta["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Codice ufficio giudiziario", "value": "UFFICIO-VERIFICA"} in scheda["fields"]
         assert primo.titolo in json.dumps(scheda)
         assert "Giulia Collaudo" not in client.get("/api/v1/ui/soggetti").get_data(as_text=True)
         conferma = scheda["actions"][0]["prompt"]
@@ -2702,6 +2713,15 @@ def test_lex_crea_cliente_e_rilegge_anagrafica(tmp_path: Path):
             "Codice fiscale VRFLBA80A41H501R; Residenza Via Verifica, 14, 00100 Roma (RM); "
             "Tipo documento Passaporto; Numero documento P-COLLAUDO"
         )
+        for variazione, messaggio in (
+            ("; Tipo inesistente", "tipo Persona fisica o Persona giuridica"),
+            ("; Tipo Persona giuridica", "indica la ragione sociale"),
+            ("; Codice fiscale rappresentante invalido", "codice fiscale del rappresentante non è valido"),
+        ):
+            assert messaggio in chat(domanda + variazione)["answer"]
+        assert "tipo di documento non corrisponde" in chat(domanda.replace("Passaporto", "Sconosciuto"))["answer"]
+        assert "Indica almeno un dato del documento" in chat(domanda.removesuffix("; Numero documento P-COLLAUDO"))["answer"]
+        assert "via, civico e CAP" in chat(domanda.replace("Via Verifica, 14, 00100 Roma (RM)", "Senza civico"))["answer"]
         proposta = chat(domanda)
         assert not any(voce["name"] == "Verifica Alba" for voce in elenco())
         comando = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]

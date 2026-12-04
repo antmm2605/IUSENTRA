@@ -98,9 +98,14 @@ def crea_soggetto_http_payload(question: str, fascicolo_id: str = "") -> dict | 
         if len(fascicoli) != 1:
             return risposta("Indica un solo fascicolo visibile. Se il RG è condiviso, specifica l’ufficio giudiziario.")
         fascicolo = fascicoli[0]
-        identita_fascicolo = [fascicolo.id_cliente, fascicolo.titolo, fascicolo.rg_completo, fascicolo.tribunale]
-        if conferma and identita_fascicolo != proposta["identita_fascicolo"]:
-            return risposta("I dati identificativi del fascicolo sono cambiati. Riapri la proposta.")
+        identita_fascicolo = [
+            fascicolo.id_cliente, fascicolo.titolo, fascicolo.rg_completo, fascicolo.tribunale, fascicolo.codice_ufficio_portale,
+        ]
+        if conferma:
+            identita_attesa = proposta["identita_fascicolo"]
+            identita_corrente = identita_fascicolo[:4] if len(identita_attesa) == 4 else identita_fascicolo
+            if identita_corrente != identita_attesa:
+                return risposta("I dati identificativi del fascicolo sono cambiati. Riapri la proposta.")
         collegamento = (fascicolo.id, ruolo, campi.get("nota_collegamento", ""))
 
     tipo_val = campi.get("tipo", "Persona giuridica" if campi.get("ragione_sociale") else "Persona fisica")
@@ -156,6 +161,7 @@ def crea_soggetto_http_payload(question: str, fascicolo_id: str = "") -> dict | 
         {"label": label, "value": valore} for label, valore in (
             ("Fascicolo", fascicolo.titolo), ("ID fascicolo", fascicolo.id),
             ("Registro generale", fascicolo.rg_completo), ("Ufficio giudiziario", fascicolo.tribunale),
+            ("Codice ufficio giudiziario", fascicolo.codice_ufficio_portale),
             ("Ruolo nel fascicolo", ruolo.label),
         ) if valore
     ] if fascicolo else []

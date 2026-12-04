@@ -779,6 +779,19 @@ def test_registro_cancelleria_lex_legge_lo_stesso_storico_del_pannello(tmp_path,
         terza = registro_cancelleria_http_payload(seconda_azioni[-1]["prompt"])
         assert "Pagina 3 di 3" in terza["answer"]
         assert terza["lex_unified_chat"]["renderer_blocks"][-2]["fields"][-1]["value"] == "2026-12-10"
+        altro = Fascicolo(
+            id="F2", numero="2026/2", titolo="Altra pratica", tipo=TipoFascicolo.CIVILE,
+            tribunale="Tribunale di Roma", numero_rg="345", anno_rg=2026,
+        )
+        gestore.tutti = lambda **_: [fascicolo, altro]
+        gestore.get = {"F1": fascicolo, "F2": altro}.get
+        assert "Indica il titolo" in registro_cancelleria_http_payload(domanda)["answer"]
+        assert "Più fascicoli" in registro_cancelleria_http_payload(f"{domanda} RG 345/2026")["answer"]
+        roma = registro_cancelleria_http_payload(f"{domanda} RG 345/2026 presso il Tribunale di Roma")
+        assert "Non risultano variazioni" in roma["answer"]
+        blocchi_roma = roma["lex_unified_chat"]["renderer_blocks"]
+        assert blocchi_roma[0]["title"] == "Altra pratica"
+        assert not any(voce.get("href", "").startswith("/fascicoli/F1") for voce in blocchi_roma[-1]["items"])
         fascicolo.id_cliente = "C1"
         monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda _: False)
         assert "fascicolo visibile" in registro_cancelleria_http_payload(domanda, "F1")["answer"]

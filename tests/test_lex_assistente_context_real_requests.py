@@ -468,9 +468,6 @@ def test_chat_procura_legge_anagrafica_e_fascicolo_indicati(tmp_path: Path):
     clienti = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db)
     cliente = next(c for c in clienti.tutti() if c.codice_fiscale == "MSCMRC80A01H501Z")
     fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
-    pratica = fascicoli.nuovo("Recupero credito Moscato", TipoFascicolo.CIVILE, id_cliente=cliente.id,
-                             nome_cliente=cliente.nome_completo, numero_rg="23", anno_rg=2026,
-                             tribunale="Tribunale di Palmi")
 
     with app.test_client() as client:
         _login(client, studio, admin)
@@ -481,6 +478,14 @@ def test_chat_procura_legge_anagrafica_e_fascicolo_indicati(tmp_path: Path):
             evento = next(riga for riga in response.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
             return json.loads(evento[6:])["payload"]
 
+        solo_cliente = chat("Genera una procura alle liti di Marco Moscato")
+        assert "Anteprima della procura da completare" in solo_cliente["answer"]
+        assert "MSCMRC80A01H501Z" in solo_cliente["answer"] and "Via Roma" in solo_cliente["answer"]
+        assert f"id_cliente={cliente.id}" in json.dumps(solo_cliente, ensure_ascii=False)
+
+        pratica = fascicoli.nuovo("Recupero credito Moscato", TipoFascicolo.CIVILE, id_cliente=cliente.id,
+                                 nome_cliente=cliente.nome_completo, numero_rg="23", anno_rg=2026,
+                                 tribunale="Tribunale di Palmi")
         risultato = chat("Genera una procura alle liti per Marco Moscato, RG 23/2026 presso il Tribunale di Palmi")
         risposta = risultato["answer"]
         assert "Anteprima della procura" in risposta

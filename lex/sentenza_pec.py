@@ -28,8 +28,47 @@ class SentenzaPec:
         return f"{self.href}{separatore}download=1"
 
 
-def _nome_sentenza(nome: str) -> bool:
-    return nome.casefold().endswith((".pdf", ".p7m")) and bool(re.search(r"(?<![a-z])sentenz[ae]", nome, re.I))
+_TITOLO_SENTENZA = re.compile(
+    r"^[ \t]*(?:la seguente[ \t]+)?s[ \t]*e[ \t]*n[ \t]*t[ \t]*e[ \t]*n[ \t]*z[ \t]*a"
+    r"(?=[ \t]*(?:$|n\.|non definitiva\b|definitiva\b|parziale\b|[:.]))",
+    re.I | re.M,
+)
+_FORMULA_SENTENZA = re.compile(
+    r"\bha\s+(?:pronunciato|emesso)\s+(?:in pari data\s+)?(?:la\s+seguente\s+)?sentenza\b", re.I,
+)
+
+
+def _possibile_pdf(nome: str) -> bool:
+    return nome.casefold().endswith((".pdf", ".p7m"))
+
+
+def _righe_frontespizio(pagina) -> str:
+    righe = []
+    for blocco in getattr(pagina, "blocks", ()):
+        testo = blocco.get("testo", "")
+        if not testo:
+            continue
+        interruzioni = [0, *blocco.get("a_capo", ()), len(testo)]
+        righe.extend(testo[inizio:fine].rstrip() for inizio, fine in zip(interruzioni, interruzioni[1:]))
+    return "\n".join(righe) if righe else "\n".join(pagina.paragraphs)
+
+
+
+def _intestazione_sentenza(testo: str, nome: str) -> bool:
+    intestazione = re.split(
+        r"\b(?:motivazione|motivi della decisione|ragioni della decisione|svolgimento del processo)\b"
+        r"|\bP\.\s*Q\.\s*M\.(?=\s|$)",
+        testo[:6000], maxsplit=1, flags=re.I,
+    )[0]
+    if _TITOLO_SENTENZA.search(intestazione) or _FORMULA_SENTENZA.search(intestazione):
+        return True
+    if not re.search(r"(?<![a-z])sentenz[ae]", nome, re.I):
+        return False
+
+    from pct.archivio_letture.natura_provvedimento import testo_di_sentenza
+
+    return testo_di_sentenza(intestazione)
+
 
 
 def _verifica_pdf(
@@ -52,6 +91,8 @@ def _verifica_pdf(
     except DocumentToolError:
         return None
     testo = "\n".join(prima.paragraphs)
+    if not _intestazione_sentenza(_righe_frontespizio(prima), nome):
+        return None
     prova = document_case_identity_evidence(testo, fascicolo)
     if not prova["complete_match"]:
         return None
@@ -86,11 +127,11 @@ def iter_sentenze_eml_fascicolo_verificate(
             nome, dati, impronta = allegato["nome"], allegato["data"], allegato["sha256"]
             if impronta_scelta and impronta != impronta_scelta:
                 continue
-            if impronta in uniche or not _nome_sentenza(nome):
+            if impronta in uniche or not _possibile_pdf(nome):
                 continue
             href = f"{base}/allegati-eml/{indice}?impronta={impronta}"
             verificato = _verifica_pdf(fascicolo, nome, dati, href, messaggio["href"], impronta, cliente=cliente)
-            if verificato and re.search(r"\bsentenza\b", "\n".join(verificato.prima.paragraphs)[:6000], re.I):
+            if verificato:
                 uniche.add(impronta)
                 yield verificato
                 if impronta_scelta:
@@ -121,7 +162,7 @@ def iter_sentenze_pec_verificate(
                     yield mail.to_dict()
             return
         with mailbox_reader(path, expected_tenant=_tenant_runtime_label()) as repo:
-            yield from repo.iter_candidates_for_judgment(anno)
+            yield from repo.iter_candidates_for_judgment(anno, includi_generici=True)
 
     uniche: set[str] = set()
     for messaggio in messaggi_candidati():
@@ -132,7 +173,7 @@ def iter_sentenze_pec_verificate(
         email = EmailRicevuta.from_dict(messaggio)
         for allegato in _attachment_rows(email, base_path="/email"):
             nome = allegato["name"]
-            if not _nome_sentenza(nome):
+            if not _possibile_pdf(nome):
                 continue
             indice = allegato["index"]
             info = email.allegati[indice]

@@ -4701,11 +4701,11 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
         numero_rg="23", anno_rg=2026, tribunale="Tribunale di Palmi",
     )
 
-    def pdf_sentenza(ufficio, esito, epigrafe="TRA Marco Moscato e la controparte.\n"):
+    def pdf_sentenza(ufficio, esito, epigrafe="TRA Marco Moscato e la controparte.\n", titolo="SENTENZA"):
         with fitz.open() as pdf:
             pdf.new_page().insert_text(
                 (65, 65),
-                f"TRIBUNALE DI {ufficio.upper()}\nRG 23/2026\nSENTENZA\n{epigrafe}"
+                f"TRIBUNALE DI {ufficio.upper()}\nRG 23/2026\n{titolo}\n{epigrafe}"
                 "Il giudice ha esaminato la domanda e la documentazione depositata dalle parti.\n"
                 f"P.Q.M.\n{esito}.",
             )
@@ -4761,19 +4761,28 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
         nome_firmata_pec = "Sentenza firmata PEC.pdf.p7m"
         pdf_firmata_pec = pdf_sentenza("Palmi", "Conferma la decisione del giudizio di opposizione")
         busta_firmata_pec = _busta_cades(pdf_firmata_pec)
+        nome_generico_pec = "provvedimento-905.pdf"
+        pdf_generico_pec = pdf_sentenza("Palmi", "Pronuncia accoglimento sulla querela", titolo="S E N T E N Z A")
+        provvedimento_estraneo = pdf_sentenza(
+            "Palmi", "Fissa l’udienza", titolo="ORDINANZA",
+            epigrafe="TRA Marco Moscato e la controparte.\nRichiamata la sentenza di altro giudizio.\n",
+        )
         with app.app_context():
             casella = create_email_mailbox(paths["EMAIL_CASELLA_DB"])
             for messaggio_id, nome, dati in (
                 ("pec-esatta", "Sentenza PEC.pdf", pdf_pec),
                 ("pec-duplicata", "Sentenza PEC duplicata.pdf", pdf_pec),
                 ("pec-firmata", nome_firmata_pec, busta_firmata_pec),
+                ("pec-generica", nome_generico_pec, pdf_generico_pec),
+                ("pec-ordinanza", "Sentenza nome errato.pdf", provvedimento_estraneo),
                 ("pec-errata", errato, pdf_sentenza("Reggio Calabria", "Rigetta la domanda")),
             ):
                 mime = "application/pkcs7-mime" if nome.endswith(".p7m") else "application/pdf"
                 allegato = casella._salva_allegato(messaggio_id, nome, dati)
                 casella._carica()[messaggio_id] = EmailRicevuta(
                     id=messaggio_id, allegati=[{**allegato, "nome": nome, "size": len(dati), "mime": mime}],
-                    mittente="cancelleria@giustiziacert.test", oggetto="Sentenza depositata RG 23/2026",
+                    mittente="cancelleria@giustiziacert.test",
+                    oggetto="Provvedimento depositato RG 23/2026" if messaggio_id == "pec-generica" else "Sentenza depositata RG 23/2026",
                     data="2026-12-01T12:00:00+01:00",
                 )
             for i in range(205):
@@ -4801,6 +4810,9 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
         seconda_mail.set_content("Testo del secondo messaggio.")
         for nome, documento in ulteriori.items():
             seconda_mail.add_attachment(documento, maintype="application", subtype="pdf", filename=nome)
+        nome_generico_eml = "atto 842.pdf"
+        pdf_generico_eml = pdf_sentenza("Palmi", "Decide sul ricorso di collaudo")
+        seconda_mail.add_attachment(pdf_generico_eml, maintype="application", subtype="pdf", filename=nome_generico_eml)
         nome_firmata = "Sentenza firmata.pdf.p7m"
         pdf_firmata = pdf_sentenza(
             "Palmi", "Accoglie la domanda di diritto di passaggio", epigrafe="Frontespizio: Marco Moscato.\n",
@@ -4824,7 +4836,13 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
                 if voce["type"] == "client_card":
                     assert voce["title"] not in indice
                     indice[voce["title"]] = voce
-        assert set(indice) == {*validi, *ulteriori, dalla_pec["title"], nome_firmata, nome_firmata_pec}
+        assert set(indice) == {*validi, *ulteriori, dalla_pec["title"], nome_firmata, nome_firmata_pec,
+                               nome_generico_pec, nome_generico_eml}
+        for nome, documento in ((nome_generico_pec, pdf_generico_pec), (nome_generico_eml, pdf_generico_eml)):
+            azioni_generico = {azione["label"]: azione for azione in indice[nome]["actions"]}
+            blocchi_generico = chiedi(azioni_generico["Mostra il PDF"]["prompt"])["lex_unified_chat"]["renderer_blocks"]
+            pdf = next(voce for voce in blocchi_generico if voce["type"] == "sentenza_pdf")
+            assert client.get(pdf["href"]).data == documento
         for nome, originale, interno, frase in (
             (nome_firmata, busta_firmata, pdf_firmata, "diritto di passaggio"),
             (nome_firmata_pec, busta_firmata_pec, pdf_firmata_pec, "giudizio di opposizione"),

@@ -113,13 +113,20 @@ class MailboxChecks(unittest.TestCase):
                            "oggetto": f"Sentenza RG {i}/2026", "stato": "NON_LETTA"}
             for i in range(205)
         }
-        pec.initialize(records, source_of_truth=self.backend)
+        generico = {
+            **records["pec-001"], "id": "provvedimento-generico", "oggetto": "Provvedimento RG 42/2026",
+            "cartella": "ARCHIVIO", "allegati": [{"nome": "atto.pdf", "size": 20}],
+        }
+        pec.initialize({**records, generico["id"]: generico}, source_of_truth=self.backend)
         for altra in (ordinary, altro_studio):
             altra.initialize({"esterna": {**records["pec-001"], "id": "esterna"}}, source_of_truth=self.backend)
 
         esiti = list(pec.iter_candidates_for_judgment(2026))
         assert [riga["id"] for riga in esiti] == list(records)
         assert all(riga["stato"] == "NON_LETTA" for riga in esiti)
+        estesi = list(pec.iter_candidates_for_judgment(2026, includi_generici=True))
+        assert [riga["id"] for riga in estesi] == [*records, generico["id"]]
+        assert estesi[-1]["cartella"] == "ARCHIVIO"
         assert pec.original is None
 
     def test_count_missing_catalog_is_explicit_and_does_not_initialize(self):

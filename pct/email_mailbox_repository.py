@@ -416,15 +416,21 @@ class EmailMailboxRepository:
         ).fetchall()
         return _validate({str(row[0]): json.loads(row[1]) for row in rows})
 
-    def iter_candidates_for_judgment(self, year: int):
+    def iter_candidates_for_judgment(self, year: int, *, includi_generici: bool = False):
         """Scorre la preselezione della casella in ordine stabile, senza caricarla tutta."""
         self._assert_initialized()
         base = (
             "SELECT message_key,payload_json,message_date FROM email_mailbox_records "
             "WHERE tenant_key=? AND mailbox_kind=? AND folder IN ('INBOX','ARCHIVIO') "
-            "AND payload_json LIKE ? AND lower(payload_json) LIKE ? "
+            "AND payload_json LIKE ? "
         )
-        parametri = (self.tenant, self.kind, f"%{int(year)}%", "%sentenz%")
+        parametri = (self.tenant, self.kind, f"%{int(year)}%")
+        if includi_generici:
+            base += "AND (lower(payload_json) LIKE ? OR lower(payload_json) LIKE ? OR lower(payload_json) LIKE ?) "
+            parametri += ("%sentenz%", "%.pdf%", "%.p7m%")
+        else:
+            base += "AND lower(payload_json) LIKE ? "
+            parametri += ("%sentenz%",)
         dopo = ""
         cursore = ()
         while True:

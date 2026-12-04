@@ -637,3 +637,43 @@ def test_lex_panoramiche_pat_e_ptt_distinguono_registri_e_pagine(tmp_path):
         assert "Nessun fascicolo PTT" in lex("Mostra i fascicoli PTT dello studio cerca inesistente")["answer"]
         permessi.remove("fascicoli.leggi")
         assert "non consente" in lex("Mostra la panoramica PAT dello studio")["answer"]
+
+
+def test_lex_pacchetto_pat_vincola_lo_zip_alla_selezione_verificata(tmp_path):
+    app = _app(tmp_path)
+    fid, _, docs = _fascicolo(app)
+    base = f"/api/v1/ui/amministrativo/fascicoli/{fid}"
+
+    with app.test_client() as client:
+        client.post("/login", data={"username": "admin", "password": "admin"})
+
+        def lex(question):
+            risposta = client.post("/api/assistente/context", json={"question": question})
+            assert risposta.status_code == 200
+            return risposta.get_json()
+
+        assert "Indica il titolo" in lex("Prepara il pacchetto PAT del fascicolo")["answer"]
+        assert "Indica un solo fascicolo visibile" in lex("Prepara il pacchetto PAT del fascicolo ID inesistente")["answer"]
+        with app.app_context():
+            fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
+            civile = fascicoli.nuovo("Fascicolo civile estraneo", TipoFascicolo.CIVILE)
+        assert "richiede un fascicolo amministrativo" in lex(f"Prepara lo ZIP PAT del fascicolo ID {civile.id}")["answer"]
+
+        comando = f"Scarica il pacchetto di deposito PAT del fascicolo ID {fid}"
+        risposta = lex(comando)
+        assert "3 documenti selezionati" in risposta["answer"]
+        *documenti, collegamenti = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert len(documenti) == 3
+        href = collegamenti["items"][0]["href"]
+        assert href.startswith(f"{base}/pacchetto?revisione=")
+        zip_nativo = client.get(href, headers=H)
+        assert zip_nativo.status_code == 200
+        with zipfile.ZipFile(io.BytesIO(zip_nativo.data)) as contenuto:
+            impronte = {hashlib.sha256(contenuto.read(nome)).hexdigest() for nome in contenuto.namelist()
+                       if nome != "Indice deposito.csv"}
+            assert impronte == {doc.hash_sha256 for doc in docs.values()}
+
+        for doc in docs.values():
+            assert client.post(f"{base}/documenti/{doc.id}", headers=H, json={"ruolo": "escludi"}).status_code == 200
+        assert client.get(href, headers=H).status_code == 409
+        assert "Nessun documento è selezionato" in lex(comando)["answer"]

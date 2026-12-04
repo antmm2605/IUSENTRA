@@ -8,7 +8,7 @@ from .fascicolo_accesso import fascicoli_per_riferimento
 from .formatting.ui_payloads import direct_answer_payload
 
 _RICHIESTA = re.compile(
-    r"\s*(?:prepara(?:mi)?|scarica|mostra(?:mi)?)\s+(?:il )?(?:pacchetto|zip)"
+    r"\s*(?:prepara(?:mi)?|scarica|mostra(?:mi)?)\s+(?:(?:il|lo) )?(?:pacchetto|zip)"
     r"(?:\s+(?:di|del) deposito)?\s+(pat|formweb|ptt|sigit)\s+del fascicolo"
     r"(?:\s+(.+?))?\s*[?!]?\s*$",
     re.I,

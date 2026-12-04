@@ -284,3 +284,29 @@ def test_catalogo_acquisizione_ptt_usa_i_codici_delle_corti_sigit(tmp_path):
     assert uffici["PBA"]["nome"] == attese["PBA"]["nome"]
     assert uffici["PBA"]["comune"] == "Bari"
     assert payload["officeSummary"]["source"] == "Catalogo PTT / SIGIT"
+
+
+def test_lex_zip_sigit_scarica_i_file_del_fascicolo_scelto(tmp_path):
+    import hashlib
+
+    app = _app(tmp_path)
+    fid, docs = _fascicolo(app)
+    with app.test_client() as client:
+        client.post("/login", data={"username": "admin", "password": "admin"})
+        for comando in (
+            f"Prepara il pacchetto SIGIT del fascicolo ID {fid}",
+            f"Mostra lo ZIP di deposito SIGIT del fascicolo ID {fid}",
+        ):
+            risposta = client.post("/api/assistente/context", json={"question": comando}).get_json()
+            link = next(azione["href"]
+                        for blocco in risposta["lex_unified_chat"]["renderer_blocks"]
+                        for azione in (blocco.get("actions") or blocco.get("items") or [])
+                        if "/pacchetto?revisione=" in azione.get("href", ""))
+            assert link.startswith(f"/api/v1/ui/tributario/fascicoli/{fid}/")
+            scaricato = client.get(link, headers=H)
+            assert scaricato.status_code == 200
+            with zipfile.ZipFile(io.BytesIO(scaricato.data)) as contenuto:
+                impronte = {hashlib.sha256(contenuto.read(nome)).hexdigest() for nome in contenuto.namelist()
+                           if nome != "Indice deposito PTT.csv"}
+            assert docs["avviso"].hash_sha256 in impronte
+            assert docs["zip"].hash_sha256 in impronte

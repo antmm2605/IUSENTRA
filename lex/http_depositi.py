@@ -262,8 +262,15 @@ def depositi_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
             if collegamenti:
                 blocchi.append({"type": "actions", "title": f"Fonti PEC del deposito {voce['id']}", "items": collegamenti})
     testo = f"Risultano {len(risultati)} depositi registrati nel fascicolo «{fascicolo.titolo}». Pagina {pagina} di {totale}."
-    if pagina < totale:
-        testo += f" Per continuare, ripeti la richiesta con «pagina {pagina + 1}»."
+    comando = "Mostra le ricevute dei depositi" if ricevute else "Mostra i depositi"
+    if canale:
+        comando += f" {canale}"
+    if id_deposito:
+        comando += f" ID {id_deposito}"
+    comando += f" del fascicolo ID {fascicolo.id}"
+    for etichetta, numero in (("Pagina precedente", pagina - 1), ("Pagina successiva", pagina + 1)):
+        if 1 <= numero <= totale:
+            fonte["items"].append({"label": etichetta, "prompt": f"{comando} pagina {numero}"})
     return risposta(testo, [*blocchi, fonte])
 
 

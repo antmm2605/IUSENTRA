@@ -2731,3 +2731,58 @@ def test_lex_collega_e_scollega_solo_il_ruolo_confermato_nel_repository_sql(tmp_
         assert [evento[0] for evento in audit] == ["soggetti.aggiungi_parte", "soggetti.rimuovi_parte"]
     finally:
         db.chiudi()
+
+
+def test_lex_depositi_filtra_il_canale_e_protegge_le_fonti_pec(monkeypatch):
+    from flask import Flask, g
+
+    from lex.http_depositi import depositi_http_payload as lex
+    from pct.fascicoli import EsitoDepositoPCT
+    from web.services.react_fascicoli_bridge import _deposits
+
+    pratica = Fascicolo(id="F1", titolo="Pratica PCT", tipo=TipoFascicolo.CIVILE, numero="2026/01")
+    civile = [
+        EsitoDepositoPCT(
+            id=f"PCT{i}", timestamp=f"2026-11-{i:02}T11:00:00", stato="CONSEGNATO", tipo_atto="MEMORIA",
+            pec_destinatario="cancelleria@giustiziacert.test", id_deposito_esterno=f"BUSTA{i}", fonte_portale="PEC_PCT",
+            ricevuta_consegna=f"Ricevuta sintetica {i}",
+        ) for i in range(1, 8)
+    ]
+    civile[0].fonti_ricevute = {"consegna": "ricevuta-uno"}
+    penale = EsitoDepositoPCT(
+        id="PDP1", timestamp="2026-12-01T10:00:00", stato="INVIATO", tipo_atto="MEMORIA",
+        pec_destinatario="", id_deposito_esterno="PENALE1", fonte_portale="PDP",
+    )
+    pratica.depositi_pct = [*civile, penale]
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(tutti=lambda **_: [pratica]))
+    monkeypatch.setattr("web.services.registro_letture_runtime.registro_corrente",
+                        lambda: SimpleNamespace(fatti=lambda *_, **__: []))
+
+    permessi = {"fascicoli.leggi"}
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=permessi.__contains__)
+        comando = "Mostra i depositi PCT del fascicolo ID F1"
+        nativo = _deposits(pratica)
+        lista = lex(comando)
+        assert "Pagina 1 di 2" in lista["answer"]
+        schede = lista["lex_unified_chat"]["renderer_blocks"][:-1]
+        assert [voce["subtitle"] for voce in schede] == [
+            f"ID {voce['id']}" for voce in nativo if voce["source"] == "PEC_PCT"
+        ][:6]
+        assert "PENALE1" not in repr(lista)
+
+        avanti = lista["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]
+        assert avanti["prompt"] == comando + " pagina 2"
+        ultima, navigazione = lex(avanti["prompt"])["lex_unified_chat"]["renderer_blocks"]
+        assert ultima["subtitle"] == f"ID {[voce for voce in nativo if voce['source'] == 'PEC_PCT'][-1]['id']}"
+        assert navigazione["items"][-1]["prompt"] == comando + " pagina 1"
+        assert "disponibili in 2 pagine" in lex(comando + " pagina 3")["answer"]
+
+        lettura = "Mostra lo stato del deposito PCT id BUSTA1 del fascicolo ID F1"
+        solo_stato = lex(lettura)["lex_unified_chat"]["renderer_blocks"]
+        assert solo_stato[0]["subtitle"] == "ID PCT1" and "ricevuta-uno" not in repr(solo_stato)
+        permessi.add("messaggi.leggi")
+        scheda, fonti, _ = lex(lettura)["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["subtitle"] == "ID PCT1"
+        assert fonti["items"][0]["href"] == "/email/?audit_id=ricevuta-uno"
+        assert "Non risultano depositi" in lex(lettura.replace("BUSTA1", "PENALE1"))["answer"]

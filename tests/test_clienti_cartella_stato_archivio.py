@@ -2786,3 +2786,45 @@ def test_lex_depositi_filtra_il_canale_e_protegge_le_fonti_pec(monkeypatch):
         assert scheda["subtitle"] == "ID PCT1"
         assert fonti["items"][0]["href"] == "/email/?audit_id=ricevuta-uno"
         assert "Non risultano depositi" in lex(lettura.replace("BUSTA1", "PENALE1"))["answer"]
+
+
+def test_lex_elenco_fascicoli_usa_il_presidio_economico_per_le_bozze(monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask, g
+    from lex.http_elenco_fascicoli import elenco_fascicoli_http_payload as lex
+
+    richieste = []
+
+    def carica(**filtri):
+        richieste.append(filtri)
+        return {"items": [{
+            "id": "F1", "title": "Pratica con proforma", "refreshPending": True,
+            "paymentSummary": {
+                "items": {"parcella": {"statusLabel": "Da emettere"}, "contributo_unificato": {
+                    "statusLabel": "Pagato", "importoLabel": "€ 98,00",
+                }},
+                "proformaPresidio": {"existingCount": 1, "existingDraftCount": 1,
+                                     "statusLabel": "Una bozza", "totalLabel": "€ 240,00"},
+            },
+        }], "pagination": {"total": 1, "pages": 1}}
+
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {"build_fascicoli_list_payload": carica}
+    monkeypatch.setattr("web.services.clienti_visibilita.clienti_condivisi_con_utente", lambda: {"C1"})
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso={"fascicoli.leggi", "fatturazione.leggi"}.__contains__)
+        comando = "Elenca i fascicoli attivi; parcella da emettere; contributo unificato pagato"
+        esito = lex(comando)
+        assert richieste[-1]["payment_filters"] == {"parcella": "da_emettere", "contributo_unificato": "pagato"}
+        scheda, azioni = esito["lex_unified_chat"]["renderer_blocks"]
+        campi = {riga["label"]: riga["value"] for riga in scheda["fields"]}
+        assert campi == {"Contributo unificato": "Pagato · € 98,00", "Parcella": "Una bozza · € 240,00",
+                         "Dati": "Aggiornamento in corso"}
+        apri_bozze = next(voce["href"] for voce in scheda["actions"] if voce["label"] == "Apri le bozze del fascicolo")
+        assert parse_qs(urlsplit(apri_bozze).query) == {"id_fascicolo": ["F1"], "stato": ["BOZZA"]}
+        esporta = next(voce["href"] for voce in azioni["items"] if voce["label"] == "Esporta tutti i risultati in CSV")
+        assert {"parcella": ["da_emettere"], "cu": ["pagato"]}.items() <= parse_qs(urlsplit(esporta).query).items()
+        assert "uno stato economico previsto" in lex("Elenca i fascicoli attivi; contributo unificato da emettere")["answer"]
+        assert "un solo stato" in lex(comando + "; parcella pagata")["answer"]
+        assert len(richieste) == 1

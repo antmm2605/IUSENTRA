@@ -285,39 +285,64 @@ def test_lex_document_context_marca_p7m_detached_come_ai_readable_se_esiste_orig
 
 
 def test_lex_document_context_non_indicizza_durante_apertura_fascicolo(tmp_path: Path, monkeypatch):
+    from hashlib import sha256
+
     from web.services import document_intelligence_runtime as runtime
 
     _write_studio_config(tmp_path / "config" / "studio.json")
     app = create_app(_cfg_web(tmp_path))
+    contenuto_corrente = b"Memoria della versione attuale"
+    testo_indicizzato = b"Testo esatto del documento collegato"
     with app.app_context():
         fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
         fascicolo = fascicoli.nuovo("RG 401/2026", TipoFascicolo.CIVILE)
-        fascicoli.aggiungi_documento(
+        cambiato = fascicoli.aggiungi_documento(
             fascicolo.id,
             "memoria.pdf",
             TipoDocumento.ATTO_GIUDIZIARIO,
-            b"%PDF-1.4\n%%EOF",
+            contenuto_corrente,
             caricato_da="admin",
+        )
+        collegato = fascicoli.aggiungi_documento(
+            fascicolo.id, "atto-collegato.pdf", TipoDocumento.ATTO_GIUDIZIARIO, testo_indicizzato, caricato_da="admin",
         )
 
     chiamate: list[dict[str, object]] = []
 
     def riepilogo(_fascicolo_id: str, **kwargs):
         chiamate.append(dict(kwargs))
-        return {"total_documents": 1, "ready": 0, "not_indexed": 1, "warnings": []}
+        return {"total_documents": 2, "ready": 1, "not_indexed": 1, "warnings": []}
 
     class Service:
         def list_fascicolo_documents(self, *_args, **_kwargs):
-            return []
+            return [
+                SimpleNamespace(id="vecchio", sha256=sha256(b"Versione superata").hexdigest(),
+                                status="ready", original_filename="memoria.pdf"),
+                SimpleNamespace(id="esatto", sha256=sha256(testo_indicizzato).hexdigest(),
+                                status="ready", original_filename="atto-collegato.pdf"),
+            ]
+
+        def get_fascicolo_document_text(self, _tenant_id, _fascicolo_id, documento_id, _utente):
+            assert documento_id == "esatto"
+            return SimpleNamespace(text=testo_indicizzato.decode(), version_id="testo-esatto")
 
     monkeypatch.setattr(runtime, "build_lex_indexing_summary_payload", riepilogo)
     monkeypatch.setattr(runtime, "build_document_ai_service", lambda: Service())
-    monkeypatch.setattr(runtime, "collect_document_ai_sources_for_fascicolo", lambda *_args, **_kwargs: [])
 
     with app.test_request_context("/fascicoli/lettura"):
+        fonti = runtime.collect_document_ai_sources_for_fascicolo(fascicolo.id)
+        assert {fonte.source_id: fonte.sha256 for fonte in fonti} == {
+            cambiato.id: sha256(contenuto_corrente).hexdigest(),
+            collegato.id: sha256(testo_indicizzato).hexdigest(),
+        }
         rows = load_document_context(fascicolo_id=fascicolo.id)
 
-    assert [row["nome"] for row in rows] == ["memoria.pdf"]
+    per_id = {row["id"]: row for row in rows}
+    assert per_id[cambiato.id]["lex_index_status"] == "not_indexed"
+    assert not per_id[cambiato.id].get("lex_text_excerpt")
+    assert per_id[collegato.id]["lex_index_status"] == "ready"
+    assert per_id[collegato.id]["lex_text_excerpt"] == testo_indicizzato.decode()
+    assert per_id[collegato.id]["lex_version_id"] == "testo-esatto"
     assert chiamate
     assert chiamate[0]["process"] is False
     assert chiamate[0]["retry_errors"] is False

@@ -80,21 +80,12 @@ def _document_ai_snapshot(
         return {}
 
     records_by_sha: dict[str, Any] = {}
-    records_by_name: dict[str, Any] = {}
     for record in records:
         sha = str(getattr(record, "sha256", "") or "").strip()
         if sha:
             current = records_by_sha.get(sha)
             if current is None or _record_rank(record) > _record_rank(current):
                 records_by_sha[sha] = record
-        for name in (
-            str(getattr(record, "original_filename", "") or "").strip().casefold(),
-            str(getattr(record, "safe_filename", "") or "").strip().casefold(),
-        ):
-            if name:
-                current = records_by_name.get(name)
-                if current is None or _record_rank(record) > _record_rank(current):
-                    records_by_name[name] = record
 
     source_by_document_id: dict[str, Any] = {}
     for source in sources:
@@ -105,18 +96,9 @@ def _document_ai_snapshot(
 
     rows: dict[str, dict[str, Any]] = {}
     for document_id, source in source_by_document_id.items():
-        record = None
+        # Una versione precedente o un allegato omonimo possono avere testo diverso.
         sha = str(getattr(source, "sha256", "") or "").strip()
-        if sha:
-            record = records_by_sha.get(sha)
-        if record is None:
-            for name in (
-                str(getattr(source, "filename", "") or "").strip().casefold(),
-                str(getattr(source, "safe_filename", "") or "").strip().casefold(),
-            ):
-                if name and name in records_by_name:
-                    record = records_by_name[name]
-                    break
+        record = records_by_sha.get(sha) if sha else None
         status = _status_for_record(record, source=source)
         text_payload: dict[str, Any] = {}
         if record is not None and status == "ready":

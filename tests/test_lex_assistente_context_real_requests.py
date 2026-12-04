@@ -2660,9 +2660,21 @@ def test_lex_elimina_selezione_clienti_solo_dopo_conferma(tmp_path: Path):
 
         assert "ha fascicoli collegati" in chat(f"Elimina i clienti ID {primo.id}, ID {protetto.id}")["answer"]
         selezione = {primo.id, secondo.id}
-        proposta = chat(f"Elimina i clienti ID {primo.id}, ID {secondo.id}")
+        assert "almeno due ID cliente distinti" in chat(f"Elimina i clienti ID {primo.id}, ID {primo.id}")["answer"]
+        assert "non è accessibile" in chat(f"Elimina i clienti ID {primo.id}, ID inesistente")["answer"]
+
+        def prepara():
+            proposta = chat(f"Elimina i clienti ID {primo.id}, ID {secondo.id}")
+            assert selezione <= ids_correnti()
+            return proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+
+        precedente = prepara()
+        clienti.aggiorna_recapiti(secondo.id, email="cambiato@example.test")
+        assert "scheda cliente è cambiata" in chat(precedente)["answer"]
+        conferma = prepara()
+        discordante = conferma.replace("anagrafica clienti", "anagrafica cliente")
+        assert "non corrisponde al numero di schede" in chat(discordante)["answer"]
         assert selezione <= ids_correnti()
-        conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
         assert "2 schede cliente eliminate" in chat(conferma)["answer"]
         assert ids_correnti() == {protetto.id}
         assert "non è più valida" in chat(conferma)["answer"]

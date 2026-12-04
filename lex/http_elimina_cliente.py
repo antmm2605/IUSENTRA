@@ -14,7 +14,7 @@ from .http_modifica_cliente import revisione_cliente
 _AMBITO = "eliminazione_anagrafica_cliente"
 _SINGOLO = re.compile(r"(?:elimina|cancella) (?:la scheda del |il )?cliente\s+(.+)", re.I)
 _MULTIPLO = re.compile(r"(?:elimina|cancella) (?:i )?clienti\s+(.+)", re.I | re.S)
-_CONFERMA = re.compile(r"conferma eliminazione anagrafica client[ei] ([a-f0-9]{24})", re.I)
+_CONFERMA = re.compile(r"conferma eliminazione anagrafica (?P<ambito>client[ei]) (?P<nonce>[a-f0-9]{24})", re.I)
 
 
 def elimina_cliente_http_payload(question: str) -> dict | None:
@@ -51,17 +51,20 @@ def elimina_cliente_http_payload(question: str) -> dict | None:
     scrivibile = runtime.get("cliente_accessibile")
 
     if conferma:
-        percorso = percorso_conferma(_AMBITO, conferma[1].casefold())
+        percorso = percorso_conferma(_AMBITO, conferma["nonce"].casefold())
         scaduta = "La conferma non è più valida. Riapri la proposta."
         try:
             proposta = json.loads(percorso.read_text(encoding="utf-8"))
             if (proposta["utente"] != str(utente.id) or proposta["studio"] != studio
                     or time.time() - proposta["creato"] > TTL):
                 return risposta(scaduta)
+            revisioni = proposta["revisioni"]
+            etichetta = "cliente" if len(revisioni) == 1 else "clienti"
+            if conferma["ambito"].casefold() != etichetta:
+                return risposta("La conferma non corrisponde al numero di schede della proposta.")
             percorso.unlink()
         except FileNotFoundError:
             return risposta(scaduta)
-        revisioni = proposta["revisioni"]
         ids = list(revisioni)
     elif multiplo:
         richiesti = [

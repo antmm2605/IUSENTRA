@@ -148,11 +148,12 @@ def test_lex_legge_richieste_sito_senza_bootstrap_e_solo_dello_studio_attivo(tmp
         assert "non consente" in negato and "Contatto" not in negato
 
 
-def test_lex_prenotazione_rifiuta_conferma_di_altro_utente_o_su_dati_cambiati(tmp_path):
+def test_lex_prenotazione_rifiuta_conferma_di_altro_utente_o_su_dati_cambiati(tmp_path, monkeypatch):
     import json
     from types import SimpleNamespace
     from flask import Flask, g
 
+    from pct.agenda import Agenda
     from lex.http_gestione_prenotazioni_sito import gestione_prenotazioni_sito_http_payload as gestione
     from web.services.studio_site_runtime import ensure_current_studio_site, studio_site_repository
 
@@ -178,6 +179,36 @@ def test_lex_prenotazione_rifiuta_conferma_di_altro_utente_o_su_dati_cambiati(tm
         repo.update_booking_request(sito["id"], ident, notes="Richiesta modificata")
         assert "è cambiata" in json.dumps(gestione(comando), ensure_ascii=False)
         assert repo.get_booking_request(sito["id"], ident)["status"] == "pending"
+
+        assert "La sede collegata" in gestione(f"Approva la prenotazione del sito dello studio id {ident}")["answer"]
+        proposta = gestione(f"Rifiuta la prenotazione del sito dello studio id {ident}")
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        assert gestione(conferma)["answer"] == "Prenotazione rifiutata."
+        assert repo.get_booking_request(sito["id"], ident)["status"] == "rejected"
+        assert "non è più disponibile" in gestione(conferma)["answer"]
+        assert "non risulta una prenotazione in attesa" in gestione(f"Rifiuta la prenotazione del sito id {ident}")["answer"]
+
+        agenda = Agenda(db_path=str(tmp_path / "agenda.json"))
+        monkeypatch.setattr("web.services.studio_site_runtime.get_agenda", lambda: agenda)
+        sede = repo.save_office(sito["id"], {"name": "Sede di collaudo", "city": "Palmi"})
+        prenotazione = repo.create_booking_request(sito["id"], {
+            "customer_name": "Richiedente B", "customer_email": "b@example.test", "office_id": sede["id"],
+            "requested_date": "2027-01-20", "requested_time": "11:00",
+        })
+        proposta = gestione(f"Approva la prenotazione del sito dello studio id {prenotazione['id']}")
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        assert agenda.tutti() == []
+        g.utente_corrente.ha_permesso = lambda scope: scope in {"admin.configura", "agenda.leggi"}
+        esito = gestione(conferma)
+        assert "L’appuntamento è presente in agenda" in esito["answer"]
+        appuntamento, = agenda.tutti()
+        assert appuntamento.cliente == "Richiedente B" and "Palmi" in appuntamento.luogo
+        registrata = repo.get_booking_request(sito["id"], prenotazione["id"])
+        assert registrata["agenda_event_id"] == appuntamento.id and registrata["status"] == "approved"
+        azioni = esito["lex_unified_chat"]["renderer_blocks"][0]["items"]
+        assert {"label": "Apri appuntamento", "href": f"/agenda/{appuntamento.id}"} in azioni
+        assert "non è più disponibile" in gestione(conferma)["answer"]
+        assert len(agenda.tutti()) == 1
 
 
 def test_lex_contenuti_sito_include_bozze_e_non_legge_altri_studi(tmp_path):

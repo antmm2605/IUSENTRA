@@ -273,6 +273,14 @@ def test_lex_evidenze_e_storico_solo_del_presidio_nel_fascicolo(monkeypatch):
         negato = lex.notifiche_legali_http_payload("Mostra evidenze del presidio ID P2 del fascicolo ID F1")
         assert "Non ho trovato" in negato["answer"]
         assert letture == []
+        domanda = "Mostra evidenze del presidio ID P1 del fascicolo ID F1"
+        with monkeypatch.context() as non_visibile:
+            non_visibile.setattr(lex, "fascicoli_per_riferimento", lambda *_: [])
+            assert "Non ho trovato un fascicolo visibile" in lex.notifiche_legali_http_payload(domanda)["answer"]
+        with monkeypatch.context() as ambiguo:
+            ambiguo.setattr(lex, "fascicoli_per_riferimento", lambda *_: [fascicolo, SimpleNamespace(id="F2")])
+            assert "Più fascicoli corrispondono" in lex.notifiche_legali_http_payload(domanda)["answer"]
+        assert not letture
         prove_lex = lex.notifiche_legali_http_payload("Mostra evidenze del presidio ID P1 del fascicolo ID F1")
         assert letture == ["P1"]
         scheda, = prove_lex["lex_unified_chat"]["renderer_blocks"]
@@ -297,6 +305,10 @@ def test_lex_evidenze_e_storico_solo_del_presidio_nel_fascicolo(monkeypatch):
         assert "/E9/content" not in repr(seconda)
         assert seconda[-1]["items"] == [{"label": "Pagina precedente", "prompt": base + " pagina 1"}]
         assert "Ultima pagina disponibile 2" in lex.notifiche_legali_http_payload(base + " pagina 3")["answer"]
+
+        with monkeypatch.context() as vuoto:
+            vuoto.setattr(notification_presidia_payloads, "build_evidence_payload", lambda *_: {"items": []})
+            assert "non ha registrazioni" in lex.notifiche_legali_http_payload(base)["answer"]
 
         monkeypatch.setattr(notification_presidia_runtime, "legal_notification_presidia_rollout", lambda **_: {"enabled": False})
         assert "non è attivo" in lex.notifiche_legali_http_payload(base)["answer"]

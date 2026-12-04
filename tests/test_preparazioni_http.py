@@ -138,6 +138,19 @@ def test_lex_esito_confermato_consegna_agenda_scadenza_e_attivita(http, monkeypa
 
     richiesta = (f"Registra esito udienza ID {item['id']} del fascicolo ID F1; esito rinvio; "
                  "rinvio 2099-12-16 15:00; note Testo del verbale; termine «Note assegnate» al 2099-12-10 perentorio")
+    for diversa, messaggio in (
+        (richiesta.replace("ID F1", "ID inesistente"), "non è visibile"),
+        (richiesta.replace("2099-12-16", "2000-12-16"), "data di rinvio deve essere futura"),
+        (richiesta + "; rinvio il 17/12/2099", "una sola data di rinvio"),
+        (richiesta.replace("esito rinvio", "esito riserva"), "richiede l’esito «rinvio»"),
+        (richiesta.replace("esito rinvio", "esito sconosciuto"), "Indica un esito"),
+        (richiesta + "; note altra nota", "separati da punto e virgola"),
+        (richiesta + "; termine «Note assegnate» al 10/12/2099", "compare due volte"),
+        (richiesta.replace("15:00", "30:00"), "Orario del rinvio non valido"),
+    ):
+        assert messaggio in lex(diversa)["answer"]
+    assert db.conn.execute("SELECT count(*) FROM appuntamenti").fetchone()[0] == 1
+    assert repo.get(item["id"])["revision"] == 0
     anteprima = lex(richiesta)
     conferma = anteprima["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
     assert repo.get(item["id"])["revision"] == 0

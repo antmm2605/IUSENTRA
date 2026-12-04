@@ -133,7 +133,7 @@ def test_proposte_sql_da_generazione_a_api_conferma_e_riapertura(tmp_path):
         assert not tracking_path.exists()
 
 
-def test_lex_esamina_conferma_e_scarta_proposte_sql_dal_timesheet(tmp_path):
+def test_lex_esamina_conferma_e_scarta_proposte_sql_dal_timesheet(tmp_path, monkeypatch):
     from types import SimpleNamespace
     from urllib.parse import parse_qs, urlsplit
 
@@ -179,6 +179,9 @@ def test_lex_esamina_conferma_e_scarta_proposte_sql_dal_timesheet(tmp_path):
         assert {riga["title"] for riga in blocchi(lex(elenco))[:-1]} == {riga["descrizione"] for riga in native}
         assert "disponibili in 1 pagine" in lex(elenco + " pagina 2")["answer"]
         assert "Nessuna" not in lex(elenco)["answer"]
+        assert "un solo fascicolo visibile" in lex(elenco.replace(fascicolo.id, "inesistente"))["answer"]
+        assert len({voce["descrizione"] for voce in native}) == 1
+        assert "Più proposte corrispondono" in lex(f"Esamina la proposta Timesheet «{native[0]['descrizione']}»")["answer"]
         assert "Non risultano proposte visibili" in lex("Esamina la proposta Timesheet ID ignoto")["answer"]
         esamina = azione(f"Esamina la proposta Timesheet ID {una['id'].lower()}")
         assert parse_qs(urlsplit(esamina["href"]).query) == {"id_proposta": [una["id"]]}
@@ -192,6 +195,14 @@ def test_lex_esamina_conferma_e_scarta_proposte_sql_dal_timesheet(tmp_path):
         conferma = righe[-1]["items"][0]["prompt"]
         assert not client.get("/api/v1/ui/timesheet").get_json()["entries"]
 
+        from pct.auth import Utente
+
+        permesso = Utente.ha_permesso
+        with monkeypatch.context() as profilo:
+            profilo.setattr(Utente, "ha_permesso", lambda utente, scope: scope != "fatturazione.scrivi" and permesso(utente, scope))
+            assert "non consente di definire" in lex(comando)["answer"]
+            assert "non consente di definire" in lex(conferma)["answer"]
+            assert not client.get("/api/v1/ui/timesheet").get_json()["entries"]
         esito = lex(conferma)
         assert "Voce timesheet registrata: 35 minuti" in esito["answer"]
         href = blocchi(esito)[0]["items"][0]["href"]

@@ -50,7 +50,12 @@ def crediti_aperti_http_payload(question: str) -> dict | None:
         filtri = {}
         if richiesta["cliente"]:
             riferimento = normalize_text(richiesta["cliente"].strip(' “„”«»"'))
-            candidati = clienti_per_riferimento(list(clienti.values()), riferimento)
+            codice_fiscale = re.fullmatch(r"codice fiscale ([a-z0-9]+)", riferimento)
+            if codice_fiscale:
+                candidati = [cliente for cliente in clienti.values()
+                             if normalize_text(cliente.codice_fiscale) == codice_fiscale[1]]
+            else:
+                candidati = clienti_per_riferimento(list(clienti.values()), riferimento)
             if len(candidati) != 1:
                 return risposta("Indica un solo cliente visibile, usando il nome completo, il codice fiscale o l’ID.")
             filtri["id_cliente"] = candidati[0].id
@@ -102,10 +107,16 @@ def crediti_aperti_http_payload(question: str) -> dict | None:
             "label": f"Apri gli incassi di {riga['label']}",
             "href": "/fatturazione?" + urlencode({"id_documento": riga["id"].partition(":")[2], "tab": "incassi"}),
         })
+    if pagine > 1:
+        comando = f"Mostra {richiesta['tipo']}"
+        if cliente_id := filtri.get("id_cliente"):
+            comando += f" del cliente ID {cliente_id}"
+        if pagina > 1:
+            links.append({"label": "Pagina precedente", "prompt": f"{comando} pagina {pagina - 1}"})
+        if pagina < pagine:
+            links.append({"label": "Pagina successiva", "prompt": f"{comando} pagina {pagina + 1}"})
     blocchi.append({"type": "actions", "title": "Incassi e pagamenti", "items": links})
     testo = f"Documenti visibili {len(righe)}. Pagina {pagina} di {pagine}." if righe else "Non risultano documenti visibili per il riepilogo richiesto."
-    if pagina < pagine:
-        testo += f" Per continuare, ripeti la richiesta con «pagina {pagina + 1}»."
     if any(warning["code"] == "fatturazione_non_disponibile" for warning in vista["warnings"]):
         testo += " I totali del cruscotto sono da riscontrare."
     return risposta(testo, blocchi)

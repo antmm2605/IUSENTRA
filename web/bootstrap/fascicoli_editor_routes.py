@@ -110,6 +110,7 @@ def register_fascicoli_editor_routes(
     @app.route("/fascicoli/<id_fasc>/documenti/<id_doc>/converti-pdfa", methods=["POST"])
     def converti_documento_pdfa(id_fasc, id_doc, *, impronta_attesa: str = "", da_lex: bool = False):
         from pct.document_signature_state import document_bytes_have_real_digital_signature
+        from pct.fascicoli import revisione_rinomina_documento
         from pct.validazione import converti_pdfa
         from web.services.clienti_visibilita import cliente_visibile
 
@@ -193,16 +194,25 @@ def register_fascicoli_editor_routes(
                         return jsonify(ok=False, messaggio=msg), 409
                     flash(msg, "warning")
                     return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc))
-                gestore_fascicoli.sostituisci_documento(
-                    id_fasc,
-                    id_doc,
-                    nome_file=documento.nome,
-                    contenuto=encrypt_doc(contenuto_convertito),
-                    caricato_da=getattr(utente, "username", "") or "conversione PDF/A",
-                    note="Convertito in PDF/A-2B",
-                    preserve_version_snapshot=True,
-                    hash_contenuto_sha256=hashlib.sha256(contenuto_convertito).hexdigest(),
-                )
+                try:
+                    gestore_fascicoli.sostituisci_documento(
+                        id_fasc,
+                        id_doc,
+                        nome_file=documento.nome,
+                        contenuto=encrypt_doc(contenuto_convertito),
+                        caricato_da=getattr(utente, "username", "") or "conversione PDF/A",
+                        note="Convertito in PDF/A-2B",
+                        preserve_version_snapshot=True,
+                        hash_contenuto_sha256=hashlib.sha256(contenuto_convertito).hexdigest(),
+                        revisione_attesa=(*revisione_rinomina_documento(documento), impronta),
+                        salvataggio_mirato=True,
+                    )
+                except (KeyError, ValueError):
+                    msg = "Il PDF non è più sostituibile. Riapri la conversione dal fascicolo."
+                    if risposta_json:
+                        return jsonify(ok=False, messaggio=msg), 409
+                    flash(msg, "warning")
+                    return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fasc))
                 versione = str(controllo.get("versione") or "PDF/A-2B")
                 documento_aggiornato = next((d for d in gestore_fascicoli.get(id_fasc).documenti if d.id == id_doc), documento)
                 gestore_fascicoli.aggiorna_documento_metadati(

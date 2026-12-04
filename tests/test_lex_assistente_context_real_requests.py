@@ -5667,6 +5667,36 @@ def test_lex_esegue_il_ciclo_del_cestino_del_fascicolo_su_documenti_distinti(tmp
         assert "Indica un solo fascicolo" in lex("Mostra il cestino del fascicolo ID inesistente")["answer"]
         suffisso = f"nel fascicolo ID {fascicolo.id}"
         assert "il nome è ambiguo" in lex(f'Sposta nel cestino il documento "{primo.nome}" {suffisso}')["answer"]
+
+        def metadati(campo, valore, documento=None):
+            identificativo = documento or f"ID {primo.id}"
+            return f'Aggiorna {campo} del documento {identificativo} a {valore} {suffisso}'
+
+        assert "il nome è ambiguo" in lex(metadati("note", '"Nota"', f'"{primo.nome}"'))["answer"]
+        assert "data valida" in lex(metadati("data", "2026-02-31"))["answer"]
+        assert "Indica un solo fascicolo" in lex(metadati("data", "2026-02-13").replace(fascicolo.id, "inesistente"))["answer"]
+        note = metadati("note", '"Nota Lex verificata"')
+        superata, _ = prepara(note)
+        risposta_nativa = client.post(f"{base}/{primo.id}/metadati", headers={"Accept": "application/json"},
+                                      data={"note": "Nota nativa", "data_documento": "2026-02-10", "tags": "nativo"})
+        assert risposta_nativa.get_json()["ok"]
+        assert "dati cambiati nel frattempo" in lex(superata)["answer"]
+        assert "Dati del documento aggiornati" in lex(prepara(note)[0])["answer"]
+        assert "già questo valore" in lex(note)["answer"]
+        aggiorna_tag, _ = prepara(metadati("etichette", '"atto, urgenza, atto"'))
+        assert "Dati del documento aggiornati" in lex(aggiorna_tag)["answer"]
+        assert "non è più valida" in lex(aggiorna_tag)["answer"]
+        aggiorna_data, _ = prepara(metadati("data", "2026-02-11"))
+        aggiornata = lex(aggiorna_data)
+        assert "Dati del documento aggiornati" in aggiornata["answer"]
+        assert aggiornata["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"].endswith("#documenti")
+
+        correnti = {doc.id: doc for doc in archivio().get(fascicolo.id).documenti}
+        assert correnti[primo.id].note == "Nota Lex verificata"
+        assert set(correnti[primo.id].tags) == {"atto", "urgenza"}
+        assert correnti[primo.id].data_documento == "2026-02-11"
+        assert not correnti[omonimo.id].note and not correnti[omonimo.id].tags
+        assert client.get(f"{base}/{primo.id}/scarica").data == b"Versione da conservare."
         sposta = f"Sposta nel cestino il documento ID {primo.id} {suffisso}"
         recupera = f"Ripristina il documento ID {primo.id} dal cestino {suffisso}"
         definitivo = f"Elimina definitivamente il documento ID {primo.id} dal cestino {suffisso}"
@@ -5696,3 +5726,208 @@ def test_lex_esegue_il_ciclo_del_cestino_del_fascicolo_su_documenti_distinti(tmp
         assert "eliminato definitivamente" in lex(prepara(definitivo)[0])["answer"]
         assert "è vuoto" in lex(elenco)["answer"] and not percorso.exists()
         assert client.get(f"{base}/{omonimo.id}/scarica").data == b"Documento diverso."
+
+
+def test_lex_crediti_paginati_e_csv_conservano_cliente_e_riepilogo(tmp_path):
+    import csv
+    from datetime import date
+    from hashlib import sha256
+    from io import StringIO
+    from urllib.parse import parse_qs, urlsplit
+    from uuid import uuid4
+
+    from pct.clienti import GestioneClienti, TipoCliente
+    from pct.fatturazione import GestioneFatturazione, StatoParcella, VoceParcella, parcella_revision
+    from pct.parcella_incassi_repository import ParcellaIncassiRepository
+    from pct.prima_nota_repository import PrimaNotaRepository
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(percorsi["STUDIO_DB"])
+    clienti = GestioneClienti(db_path=percorsi["CLIENTI_DB"], studio_db=db)
+    primo, = clienti.tutti()
+    omonimo = clienti.nuovo(TipoCliente.PERSONA_FISICA, nome=primo.nome, cognome=primo.cognome,
+                           codice_fiscale="MSCMRC81A01H501D")
+    fatture = GestioneFatturazione(db_path=percorsi["FATTURAZIONE_DB"], studio_db=db)
+
+    def fattura(cliente, stato, importo):
+        voce = fatture.crea(id_cliente=cliente.id, voci=[VoceParcella(descrizione="Collaudo crediti", prezzo_unitario=importo)])
+        fatture.cambia_stato(voce.id, stato)
+        return voce.id
+
+    emesse = {fattura(primo, StatoParcella.EMESSA, 100 + i) for i in range(9)}
+    scaduta = fattura(primo, StatoParcella.SCADUTA, 400)
+    pagata = fattura(primo, StatoParcella.EMESSA, 300)
+    estranea = fattura(omonimo, StatoParcella.EMESSA, 800)
+    crediti = emesse | {scaduta}
+
+    sorgente_cassa = tmp_path / "cassa-pre-adozione.json"
+    sorgente_cassa.write_text("{}", encoding="utf-8")
+    cassa = PrimaNotaRepository(db, studio.slug, actor_key=str(admin.id))
+    cassa.ensure_schema()
+    cassa.initialize({}, source_sha256=sha256(sorgente_cassa.read_bytes()).hexdigest(), backup_reference=str(sorgente_cassa))
+    incassi = ParcellaIncassiRepository(db, studio.slug, actor_key=str(admin.id))
+    incassi.ensure_schema()
+    saldo = incassi.summary(pagata)["residual_cents"]
+    registrata = incassi.register(invoice_id=pagata, amount_cents=saldo, paid_on=date.today().isoformat(),
+                                   method="banca", note="Incasso annuale di collaudo", command_key=str(uuid4()),
+                                   expected_revision=parcella_revision(fatture.get(pagata)))
+    assert registrata["status"] == "PAID"
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        def lex(domanda):
+            esito = client.post("/api/assistente/context", json={"question": domanda})
+            assert esito.status_code == 200
+            return esito.get_json()
+
+        def renderer(payload):
+            return payload["lex_unified_chat"]["renderer_blocks"]
+
+        def azioni(payload):
+            return renderer(payload)[-1]["items"]
+
+        def documenti(payload):
+            return {parse_qs(urlsplit(voce.get("href", "")).query)["id_documento"][0]
+                    for voce in azioni(payload) if voce["label"].startswith("Apri gli incassi di")}
+
+        comando = f"Mostra i crediti aperti del cliente codice fiscale {primo.codice_fiscale}"
+        assert "Indica un solo cliente" in lex("Mostra i crediti aperti del cliente Marco Moscato")["answer"]
+        prima = lex(comando)
+        assert "Documenti visibili 10. Pagina 1 di 2." in prima["answer"]
+        avanti = next(azione["prompt"] for azione in azioni(prima) if azione["label"] == "Pagina successiva")
+        assert avanti.endswith(f"del cliente ID {primo.id} pagina 2")
+        seconda = lex(avanti)
+        assert "Pagina 2 di 2" in seconda["answer"]
+        assert documenti(prima).isdisjoint(documenti(seconda))
+        assert documenti(prima) | documenti(seconda) == crediti
+        indietro = next(azione["prompt"] for azione in azioni(seconda) if azione["label"] == "Pagina precedente")
+        assert documenti(lex(indietro)) == documenti(prima)
+        assert "disponibili in 2 pagine" in lex(comando + " pagina 3")["answer"]
+        assert documenti(lex(f"Mostra gli insoluti del cliente ID {primo.id}")) == {scaduta}
+        incassato = lex(f"Mostra gli incassi dell’anno del cliente ID {primo.id}")
+        assert documenti(incassato) == {pagata}
+        assert any(campo["label"] == "Incassato nell’anno" for campo in renderer(incassato)[1]["fields"])
+        assert "Non risultano documenti visibili" in lex(f"Esporta gli insoluti del cliente ID {omonimo.id} in CSV")["answer"]
+
+        righe_native = client.get("/api/v1/ui/incassi-pagamenti").get_json()["cardRecords"]
+        esportazione = lex(f"Esporta i crediti aperti del cliente ID {primo.id} in CSV")
+        indirizzo = azioni(esportazione)[0]["href"]
+        assert parse_qs(urlsplit(indirizzo).query) == {"riepilogo": ["crediti"], "id_cliente": [primo.id]}
+        risposta = client.get(indirizzo)
+        assert risposta.status_code == 200
+        csv_lex = list(csv.DictReader(StringIO(risposta.data.decode("utf-8-sig")), delimiter=";"))
+        attese = [riga["label"] for riga in righe_native if riga["id"].partition(":")[2] in crediti]
+        assert [riga["Documento"] for riga in csv_lex] == attese
+        assert estranea not in documenti(prima) | documenti(seconda)
+
+
+def test_lex_conversione_pdfa_conserva_originale_e_blocca_documenti_firmati(tmp_path, monkeypatch):
+    from hashlib import sha256
+    from shutil import which
+
+    import pymupdf
+
+    from pct import validazione
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+    from tests.test_pat_formweb import pdf_pades
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+
+    def archivio():
+        return GestioneFascicoli(db_path=percorsi["FASCICOLI_DB"], documents_dir=percorsi["FASCICOLI_DOCS"],
+                                studio_db=StudioDB.get(percorsi["STUDIO_DB"]))
+
+    def pdf(testo):
+        with pymupdf.open() as documento:
+            documento.new_page().insert_text((50, 50), testo)
+            return documento.tobytes()
+
+    originale = pdf("Originale di collaudo per la conversione")
+    aggiornato = pdf("Versione aggiornata da conservare nello storico")
+    gestore = archivio()
+    fascicolo = gestore.nuovo("Conversione PDF/A di collaudo", TipoFascicolo.CIVILE)
+
+    def aggiungi(nome, dati, **kwargs):
+        return gestore.aggiungi_documento(fascicolo.id, nome, TipoDocumento.ALLEGATO, dati, **kwargs)
+
+    documento = aggiungi("Originale.pdf", originale)
+    telematico = aggiungi("Da PolisWeb.pdf", originale, fonte_documento="PORTALE_TELEMATICO")
+    firmato = aggiungi("Firmato.pdf", pdf_pades(originale))
+    testo = aggiungi("Testo.txt", b"Documento di testo.")
+    illeggibile = aggiungi("Illeggibile.pdf", b"Byte che non sono PDF.")
+    gia_pdfa = aggiungi("Gia convertito.pdf", originale, tags=["PDF/A-2B"])
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            esito = client.post("/api/assistente/context", json={"question": domanda})
+            assert esito.status_code == 200
+            return esito.get_json()
+
+        def comando(voce):
+            return f"Converti il documento ID {voce.id} in PDF/A-2B nel fascicolo ID {fascicolo.id}"
+
+        def proponi():
+            scheda, = lex(comando(documento))["lex_unified_chat"]["renderer_blocks"]
+            azione, = scheda["actions"]
+            assert azione["requires_confirmation"]
+            return azione["prompt"]
+
+        assert "Indica un solo documento" in lex(comando(documento).replace(documento.id, "inesistente"))["answer"]
+        assert "Indica un solo fascicolo" in lex(comando(documento).replace(fascicolo.id, "inesistente"))["answer"]
+        for voce, messaggio in ((telematico, "forma ricevuta"), (firmato, "già firmato"), (testo, "seleziona un PDF"),
+                                (illeggibile, "non è disponibile o non è leggibile"), (gia_pdfa, "già registrato")):
+            assert messaggio in lex(comando(voce))["answer"]
+
+        vecchia = proponi()
+        archivio().sostituisci_documento(fascicolo.id, documento.id, documento.nome, aggiornato)
+        assert "Il PDF è cambiato" in lex(vecchia)["answer"]
+        nuova = proponi()
+        assert "non è più valida" in lex(vecchia)["answer"]
+
+        if not any(which(binario) for binario in ("gs", "gswin64c", "gswin32c")):
+            # Sostituisce solo il convertitore esterno. Verifica, salvataggio e storico restano quelli nativi.
+            def convertitore_di_prova(percorso):
+                with pymupdf.open(percorso) as lettore:
+                    lettore.set_xml_metadata(
+                        '<x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">'
+                        '<rdf:Description xmlns:pdfaid="http://www.aiim.org/pdfa/ns/id/">'
+                        '<pdfaid:part>2</pdfaid:part><pdfaid:conformance>B</pdfaid:conformance></rdf:Description></rdf:RDF></x:xmpmeta>'
+                    )
+                    contenuto = lettore.tobytes()
+                Path(percorso).write_bytes(contenuto)
+                return {"ok": True}
+
+            monkeypatch.setattr(validazione, "converti_pdfa", convertitore_di_prova)
+
+        salvato_nel_frattempo = pdf("Versione salvata durante la conversione")
+        sostituisci = GestioneFascicoli.sostituisci_documento
+
+        def sostituisci_dopo_scrittura_nativa(gestore, id_fasc, id_doc, **kwargs):
+            sostituisci(archivio(), id_fasc, id_doc, documento.nome, salvato_nel_frattempo)
+            return sostituisci(gestore, id_fasc, id_doc, **kwargs)
+
+        with monkeypatch.context() as concorrente:
+            concorrente.setattr(GestioneFascicoli, "sostituisci_documento", sostituisci_dopo_scrittura_nativa)
+            assert "non è più sostituibile" in lex(nuova)["answer"]
+        percorso = archivio().percorso_documento_lettura(fascicolo.id, documento.id)
+        assert percorso.read_bytes() == salvato_nel_frattempo
+
+        convertita = lex(proponi())
+        assert "Documento convertito in PDF/A-2B" in convertita["answer"]
+        scheda, = convertita["lex_unified_chat"]["renderer_blocks"]
+        visualizza = scheda["actions"][0]["href"]
+        corrente = client.get(visualizza).data
+        assert corrente.startswith(b"%PDF-")
+        assert {"label": "Impronta SHA-256", "value": sha256(corrente).hexdigest()} in scheda["fields"]
+        [versioni, _, *storico] = lex(
+            f"Mostra le versioni del documento ID {documento.id} nel fascicolo ID {fascicolo.id}"
+        )["lex_unified_chat"]["renderer_blocks"]
+        assert versioni["title"] == documento.nome
+        assert {client.get(riga["actions"][0]["href"]).data for riga in storico} == {originale, aggiornato, salvato_nel_frattempo}
+        assert "già registrato" in lex(comando(documento))["answer"]

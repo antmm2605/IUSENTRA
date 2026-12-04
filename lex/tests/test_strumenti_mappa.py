@@ -166,3 +166,23 @@ def test_generatore_distingue_sorgenti_mancanti_e_voci_superate():
     assert len(risultato) == 2
     assert "nuovo" in risultato[0] and "nel codice ma non in mappa" in risultato[0]
     assert "superato" in risultato[1] and "in mappa ma non nel codice" in risultato[1]
+
+
+@pytest.mark.parametrize(("domanda", "categoria"), [
+    ("calcola gli interessi legali", "calcoli"),
+    ("deposito telematico ricevute esiti busta", "telematico"),
+    ("norme e giurisprudenza sulla caparra", "fonti_pubbliche"),
+    ("fascicolo documenti atti udienze", "fascicolo"),
+])
+def test_categorie_vicine_riconoscono_la_funzione_nella_mappa(domanda, categoria):
+    from lex.strumenti.categorie import ETICHETTE, piu_vicine
+
+    scelte = piu_vicine(domanda, quante=2)
+    assert scelte[0] == {"categoria": categoria, "etichetta": ETICHETTE[categoria]}
+    assert len({voce["categoria"] for voce in scelte}) == 2
+
+
+def test_categorie_senza_segnali_restano_prevedibili():
+    from lex.strumenti.categorie import piu_vicine
+
+    assert [voce["categoria"] for voce in piu_vicine("per il mio")] == ["calcoli", "fonti_pubbliche"]

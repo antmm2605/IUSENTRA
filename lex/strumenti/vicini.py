@@ -104,7 +104,7 @@ class Indice:
         simili = self.vettori @ self.vettore(domanda)
         migliori = np.argsort(-simili)[: k * 3]
         tutti = [Vicino(float(simili[i]), self.etichette[i], self.esempi[i]["fascicolo_aperto"], self.esempi[i]["domanda"])
-                 for i in migliori]
+                 for i in migliori if simili[i] > 0]
         # La stessa domanda con o senza fascicolo aperto chiede strumenti diversi: prima i vicini dello stesso contesto.
         stessi = [v for v in tutti if v.fascicolo_aperto == fascicolo_aperto]
         return (stessi + [v for v in tutti if v.fascicolo_aperto != fascicolo_aperto])[:k]

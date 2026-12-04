@@ -390,3 +390,49 @@ def test_g_server_spento_vota_con_regole_e_vicini():
                              vicini=_VicinoFinto([("calcolo:interessi", 1.0)]))
     e = varianti.scegli(DOMANDA_CALCOLO, variante="G", config=spento)
     assert e.chiamate[0]["parametri"]["strumento"] == "interessi" and e.modello_disponibile is False
+
+
+def test_indice_vicini_riusa_cache_e_contesto_senza_voti_dai_vettori_opposti(tmp_path, monkeypatch):
+    from lex.strumenti.vicini import Indice, esempi_da_file
+
+    file = tmp_path / "esempi.jsonl"
+    modelli = [{"nome": "modelli_atto", "parametri": {}}]
+    scadenze = [{"nome": "scadenziario", "parametri": {}}]
+    agenda = [{"nome": "agenda_udienze", "parametri": {}}]
+    righe = [
+        {"messages": [
+            {"role": "user", "content": "[fascicolo aperto] Termine della pratica"},
+            {"role": "assistant", "content": json.dumps({"strumenti": scadenze})},
+        ]},
+        {"domanda": "Prossime udienze dello studio", "strumenti": agenda},
+        {"domanda": "Scrivere una locazione", "contesto": {"fascicolo_aperto": True}, "strumenti": modelli},
+    ]
+    file.write_text("\n\n".join(json.dumps(riga) for riga in righe), encoding="utf-8")
+    chiamate = []
+    vettori = {
+        "Termine della pratica": [0.8, 0.6],
+        "Prossime udienze dello studio": [1.0, 0.0],
+        "Scrivere una locazione": [-1.0, 0.0],
+        "Quali sono le prossime scadenze?": [1.0, 0.0],
+    }
+
+    def embedding(testi, url, modello, timeout=60):
+        chiamate.append((tuple(testi), modello))
+        return [vettori[testo] for testo in testi]
+
+    monkeypatch.setattr("lex.strumenti.vicini._embed", embedding)
+    cache = tmp_path / "indice"
+    esempi = esempi_da_file(file)
+    assert [e["fascicolo_aperto"] for e in esempi] == [True, False, True]
+    reale = Indice.da_esempi(file, cartella_cache=cache, modello="vettori-collaudo")
+    assert len(chiamate) == 1
+    ricaricato = Indice.da_esempi(file, cartella_cache=cache, modello="vettori-collaudo")
+    assert len(chiamate) == 1
+    domanda = "Quali sono le prossime scadenze?"
+    assert reale.voto(domanda, True)["sequenza"] == ("scadenziario",)
+    assert ricaricato.voto(domanda, False)["sequenza"] == ("agenda_udienze",)
+    assert len(chiamate) == 3
+    assert reale.voto(domanda, True)["classifica"][0][0] == "scadenziario"
+    assert len(chiamate) == 3
+    Indice.da_esempi(file, cartella_cache=cache, modello="vettori-aggiornati")
+    assert len(chiamate) == 4 and len(list(cache.glob("*.npy"))) == 2

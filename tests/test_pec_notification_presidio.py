@@ -1069,6 +1069,9 @@ def test_lex_presa_in_carico_protegge_assegnazione_successiva(tmp_path, monkeypa
         assert "è cambiata" in notifiche_legali_http_payload(conferma)["answer"]
         assert repo.get_presidio(pid)["assigned_user_id"] == "altro-operatore"
         valida = prepara()
+        discordante = valida.replace("presa in carico", "assegnazione")
+        assert "non corrisponde" in notifiche_legali_http_payload(discordante)["answer"]
+        assert repo.get_presidio(pid)["assigned_user_id"] == "altro-operatore"
         assert "Presidio preso in carico." in notifiche_legali_http_payload(valida)["answer"]
         assert repo.get_presidio(pid)["assigned_user_id"] == "avvocato.qa"
         assert "non è più disponibile" in notifiche_legali_http_payload(valida)["answer"]
@@ -1144,7 +1147,11 @@ def test_lex_presa_in_carico_protegge_assegnazione_successiva(tmp_path, monkeypa
         repo.transition(pid, "NEEDS_REVIEW", actor="studio", reason="Verifica successiva", evidence={}, idempotency_key="test-revisione")
         assert "Stato atteso" in notifiche_legali_http_payload(decisione)["answer"]
         assert repo.get_presidio(pid)["status"] == "NEEDS_REVIEW"
-        assert "Notifica registrata come non necessaria." in notifiche_legali_http_payload(prepara_decisione())["answer"]
+        valida = prepara_decisione()
+        discordante = valida.replace("notifica non necessaria", "notifica necessaria")
+        assert "non corrisponde" in notifiche_legali_http_payload(discordante)["answer"]
+        assert repo.get_presidio(pid)["status"] == "NEEDS_REVIEW"
+        assert "Notifica registrata come non necessaria." in notifiche_legali_http_payload(valida)["answer"]
         assert repo.get_presidio(pid)["status"] == "NOT_REQUIRED"
         assert repo.verify_transition_chain(pid)["ok"]
 

@@ -49,7 +49,19 @@ _CODA = re.compile(
     r"(?:riconcilia le ricevute del|riprova l['’]elaborazione del) presidio id ([a-z0-9_-]+)"
     r" del fascicolo id ([a-z0-9_-]+)[.!?]?", re.I,
 )
-_CONFERMA_PRENDI = re.compile(r"conferma (?:presa in carico|assegnazione|rettifica decisione|riconciliazione|nuovo tentativo|notifica (?:non )?necessaria) presidio ([a-f0-9]{24})[.!?]?", re.I)
+_AZIONI_CONFERMA = {
+    "revise-decision": "rettifica decisione",
+    "reconcile": "riconciliazione",
+    "retry": "nuovo tentativo",
+    "confirm": "notifica necessaria",
+    "not-required": "notifica non necessaria",
+    "claim": "presa in carico",
+    "assign": "assegnazione",
+}
+_CONFERMA_PRENDI = re.compile(
+    r"conferma (?P<azione>" + "|".join(_AZIONI_CONFERMA.values()) + r") presidio (?P<nonce>[a-f0-9]{24})[.!?]?",
+    re.I,
+)
 _AMBITO_PRENDI = "presidio_presa_in_carico"
 _COLLEGA = re.compile(
     r"collega il documento id ([a-z0-9_-]+) al presidio id ([a-z0-9_-]+) del fascicolo id ([a-z0-9_-]+)[.!?]?", re.I,
@@ -288,7 +300,7 @@ def _azione_presidio(risposta, utente, richiesta, conferma, *, decisione):
     contesto = [str(utente.id), session.get("tenant_slug")]
     try:
         if conferma:
-            nonce = conferma[1].casefold()
+            nonce = conferma["nonce"].casefold()
             percorso = percorso_conferma(_AMBITO_PRENDI, nonce)
             proposta = json.loads(percorso.read_text(encoding="utf-8"))
             if proposta["contesto"] != contesto or time.time() - proposta["creato"] > TTL:
@@ -296,6 +308,9 @@ def _azione_presidio(risposta, utente, richiesta, conferma, *, decisione):
             presidio, fid = proposta["presidio"], proposta["fascicolo"]
             richiesto = proposta.get("destinatario")
             decisione = proposta.get("operazione", "")
+            azione = decisione or ("claim" if richiesto == current_actor_id() else "assign")
+            if conferma["azione"].casefold() != _AZIONI_CONFERMA[azione]:
+                return risposta("La conferma non corrisponde all’azione proposta.")
         else:
             presidio, fid = richiesta.groups()[:2]
             richiesto = richiesta[3] if richiesta.lastindex == 3 and not decisione else None

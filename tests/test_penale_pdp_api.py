@@ -54,6 +54,12 @@ def test_flusso_completo_deposito_penale(tmp_path):
         def lex(domanda):
             return client.post("/api/v1/ui/test-lex-pdp", headers=H, json={"question": domanda}).get_json()
 
+        with app.app_context():
+            fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
+            senza_ufficio = fascicoli.nuovo("Pratica penale senza ufficio", TipoFascicolo.PENALE)
+        assert "Non risulta inizializzato un procedimento PDP" in lex(
+            f"Mostra gli atti iniziali PDP del fascicolo ID {senza_ufficio.id}"
+        )["answer"]
         catalogo = lex(f"Mostra gli atti iniziali PDP del fascicolo ID {fid}")
         assert "Catalogo PDP" in catalogo["answer"]
         schede_lex = catalogo["lex_unified_chat"]["renderer_blocks"]
@@ -257,6 +263,12 @@ def test_flusso_completo_deposito_penale(tmp_path):
         esito_udienze = lex(conferma_udienze)["answer"]
         assert "importate 2" in esito_udienze and "aggiunte in agenda 1" in esito_udienze
         assert len(client.get(base, headers=H).get_json()["udienze"]) == 2
+        elenco_udienze = lex(f"Mostra le udienze PDP del fascicolo ID {fid}")["lex_unified_chat"]["renderer_blocks"]
+        schede_udienze = {voce["title"]: voce for voce in elenco_udienze if voce["type"] == "client_card"}
+        assert set(schede_udienze) == {"Prima udienza", "Udienza preliminare"}
+        assert {voce["label"]: voce["value"] for voce in schede_udienze["Prima udienza"]["fields"]}.items() >= {
+            "Aula": "2", "Luogo": "Palmi",
+        }.items()
         duplicato = lex(proponi_udienze())["answer"]
         assert "importate 0" in duplicato and "aggiunte in agenda 0" in duplicato
 

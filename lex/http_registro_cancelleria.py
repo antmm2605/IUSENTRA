@@ -282,11 +282,33 @@ def verifica_sentenza_corrente_http_payload(question: str, riferimento: object, 
                     f"Verifica il fascicolo id {fascicolo} documento id {documento} con impronta {impronta} con PolisWeb",
                     domanda_originale=question,
                 )
-        if riferimento_sentenza_pec_selezionata(candidato):
-            return direct_answer_payload(
-                question, "Apri la sentenza archiviata nel fascicolo per collegare il PDF al riscontro con PolisWeb.",
-                query_type="verifica_polisweb",
+        if allegato := riferimento_sentenza_pec_selezionata(candidato):
+            from web.helpers import get_fascicoli
+            from .http_sentenza_cliente import _sentenze
+
+            fid, impronta, _ = allegato
+            esito_allegato = sentenza_cliente_http_payload(
+                question, fascicolo_id=fid, impronta_allegato=impronta,
             )
+            if esito_allegato.get("riferimento_sentenza") != riferimento:
+                return direct_answer_payload(question, esito_allegato["answer"], query_type="verifica_polisweb")
+
+            pratiche = fascicoli_per_riferimento(get_fascicoli(), "", fid)
+            copie = [
+                str(doc.id) for _, doc in _sentenze(pratiche)
+                if str(doc.id_documento_portale or "").strip()
+                and str(doc.hash_contenuto_sha256 or "").casefold() == impronta
+            ]
+            documento = f" documento id {copie[0]} con impronta {impronta}" if len(copie) == 1 else ""
+            riscontro = verifica_registro_http_payload(
+                f"Verifica il fascicolo id {fid}{documento} con PolisWeb", domanda_originale=question,
+            )
+            if riscontro and not documento:
+                riscontro["answer"] += (
+                    " Questo riscontro riguarda il fascicolo. Per confrontare i byte dell’allegato serve"
+                    " una copia archiviata con lo stesso SHA-256 e un identificativo PolisWeb univoco."
+                )
+            return riscontro
     return direct_answer_payload(
         question, "Apri o sintetizza la sentenza indicando cliente, R.G. e ufficio giudiziario, poi chiedi il riscontro.",
         query_type="verifica_polisweb",

@@ -4614,9 +4614,10 @@ def test_lex_distingue_sentenze_omonime_censite_nel_catalogo_pst(tmp_path: Path,
         assert len(chiamate) == 1
 
 
-def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_path: Path):
+def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_path: Path, monkeypatch):
     from email.message import EmailMessage
     from hashlib import sha256
+    from urllib.parse import parse_qs, urlsplit
 
     import fitz
 
@@ -4656,8 +4657,8 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
     with app.test_client() as client:
         _login(client, studio, admin)
 
-        def chiedi(domanda):
-            risposta = client.post("/api/assistente/context", json={"question": domanda})
+        def chiedi(domanda, **riferimenti):
+            risposta = client.post("/api/assistente/context", json={"question": domanda, **riferimenti})
             assert risposta.status_code == 200
             return risposta.get_json()
 
@@ -4757,6 +4758,38 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
         pdf = next(b for b in aperta["lex_unified_chat"]["renderer_blocks"] if b["type"] == "sentenza_pdf")
         assert client.get(pdf["href"]).data == validi[ultima["title"]]
         assert "Ultima pagina" in chiedi(elenco_archivio + " pagina 3")["answer"]
+
+        consultazioni = []
+
+        def riscontra(fascicolo_richiesto, *, documento_portale, **_):
+            consultazioni.append((fascicolo_richiesto.id, documento_portale))
+            return {"ok": False, "requires_local_signer": True, "message": "Riscontro con smart card."}
+
+        monkeypatch.setattr("web.services.polisweb_fascicolo_sync.verifica_fascicolo_nel_registro", riscontra)
+        verifica = "Verifica questa sentenza con PolisWeb"
+        riferimento = leggi["riferimento_sentenza"]
+        sbagliato = riferimento.replace(sha256(pdf_pec).hexdigest(), "0" * 64)
+        assert "non è disponibile o non coincide più" in chiedi(verifica, riferimento_sentenza=sbagliato)["answer"]
+        assert consultazioni == []
+
+        sola_pratica = chiedi(verifica, riferimento_sentenza=riferimento)
+        assert "Questo riscontro riguarda il fascicolo" in sola_pratica["answer"]
+        assert consultazioni == [(fascicolo.id, "")]
+
+        fascicoli.aggiungi_documento(
+            fascicolo.id, "Sentenza ministeriale diversa.pdf", TipoDocumento.SENTENZA,
+            validi["Sentenza 1.pdf"], id_documento_portale="ID-ALTRO-PDF",
+        )
+        copia = fascicoli.aggiungi_documento(
+            fascicolo.id, "Copia della sentenza PEC.pdf", TipoDocumento.SENTENZA, pdf_pec,
+            id_documento_portale="ID-STESSO-PDF",
+        )
+        con_pdf = chiedi(verifica, riferimento_sentenza=riferimento)
+        assert consultazioni[-1] == (fascicolo.id, "ID-STESSO-PDF")
+        azioni = con_pdf["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        query = parse_qs(urlsplit(azioni[0]["href"]).query)
+        assert query["id_documento_archiviato"] == [copia.id]
+        assert query["impronta_documento_archiviato"] == [sha256(pdf_pec).hexdigest()]
 
 
 def test_lex_distingue_catalogo_polisweb_pdf_archiviato_e_originale_da_verificare(tmp_path: Path):

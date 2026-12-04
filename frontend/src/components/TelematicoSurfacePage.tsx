@@ -6804,8 +6804,16 @@ function AcquisitionWizard({
                 <div className="iu-tel-local-signer-inline">
                   <ShieldCheck size={16}/>
                   <span>Local Signer non raggiungibile sul PC. Avvialo dal pacchetto installato e ripeti la ricerca.</span>
-                  <button type="button" disabled={localSigner.checking} onClick={() => checkLocalSigner(true)}>
+                  <button type="button" disabled={localSigner.checking} onClick={() => checkLocalSigner(true, { verifyPstDevice: true })}>
                     {localSigner.checking ? 'Verifica...' : 'Avvia e verifica'}
+                  </button>
+                </div>
+              ) : portal === 'pst' && localSignerDesktopSupported ? (
+                <div className="iu-tel-local-signer-inline" role="status">
+                  <ShieldCheck size={16}/>
+                  <span>{localSigner.message}</span>
+                  <button type="button" disabled={localSigner.checking} onClick={() => checkLocalSigner(false, { verifyPstDevice: true })}>
+                    {localSigner.checking ? 'Verifica...' : 'Verifica smart card'}
                   </button>
                 </div>
               ) : null}

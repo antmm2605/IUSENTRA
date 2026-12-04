@@ -2495,6 +2495,9 @@ def test_react_wizard_pst_verifica_local_signer_dal_browser():
     assert "data.localSigner.browserUrl" in source
     assert "/ping?light=1" in source
     assert 'verifyPstDevice: true' in source
+    ricerca = source[source.index("{step === 2 ? ("):source.index('className="iu-tel-acq-form">')]
+    assert "Verifica smart card" in ricerca
+    assert "checkLocalSigner(false, { verifyPstDevice: true })" in ricerca
     assert 'Local Signer raggiungibile. Nessun token o certificato PST compatibile rilevato.' in source
     assert "iusentra-local-signer://restart" in source
     assert "iframe.src = uri" in source

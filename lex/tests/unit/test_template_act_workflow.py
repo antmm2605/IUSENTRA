@@ -630,6 +630,8 @@ def test_procura_distingue_omonimi_e_non_usa_un_cliente_attivo_come_ripiego():
     )
     assert not payload["act_context"]["client_id"]
     assert not payload["prefill"]
+    assert "Non ho trovato un cliente visibile in anagrafica" in payload["answer"]
+    assert "Nessuna bozza è stata creata" in payload["answer"]
 
 
 def test_procura_con_cli_nominato_verifica_i_permessi_del_profilo_autenticato(monkeypatch):

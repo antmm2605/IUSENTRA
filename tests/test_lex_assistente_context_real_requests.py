@@ -4677,6 +4677,10 @@ def test_lex_procura_omonimi_sceglie_cf_e_fascicolo_senza_scambiare_anagrafica(t
             evento = next(riga for riga in response.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
             return json.loads(evento[6:])["payload"]
 
+        sconosciuto = chat("Genera una procura alle liti per Giacomo Collaudofittizio")
+        assert "Non ho trovato un cliente visibile in anagrafica" in sconosciuto["answer"]
+        assert "Nessuna bozza è stata creata" in sconosciuto["answer"]
+
         base = "Genera una procura alle liti per Marco Moscato"
         riferimento = ", RG 345/2026 presso il Tribunale di Palmi"
         ambigua = chat(base + riferimento)

@@ -1826,7 +1826,11 @@ def run_template_act_workflow(request: Any, context: dict[str, Any], evidence: d
         confidence = 0.7
         answer_mode = "needs_review"
     elif not act_context.cliente or not act_context.fascicolo:
-        if not act_context.cliente:
+        if not act_context.cliente and riferimento_cliente:
+            answer = ("Non ho trovato un cliente visibile in anagrafica con i riferimenti indicati. "
+                      "Controlla il nominativo oppure indica il codice fiscale, la partita IVA o l’ID del cliente. "
+                      "Nessuna bozza è stata creata.")
+        elif not act_context.cliente:
             answer = (f"Posso aiutarti a preparare {template.name.lower()}. Per quale cliente la vuoi preparare? "
                       "Seleziona il cliente e il fascicolo nella redazione guidata: recupererò i dati già presenti "
                       "e ti chiederò soltanto quelli mancanti. Nessuna bozza è stata creata.")

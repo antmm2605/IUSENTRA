@@ -23,6 +23,38 @@ def riferimenti_documentali(fascicolo, identificativi) -> dict[str, list[str]]:
     }
 
 
+def profilo_parte_mediazione(anagrafica) -> dict[str, str]:
+    indirizzi = [
+        str(indirizzo) for campo in ("indirizzo_sede_legale", "indirizzo_residenza", "indirizzo")
+        if (indirizzo := getattr(anagrafica, campo, None)) is not None
+    ]
+    return {
+        "nome": anagrafica.nome_completo,
+        "codice_fiscale": anagrafica.codice_fiscale or anagrafica.partita_iva,
+        "indirizzo": next((valore for valore in indirizzi if valore), ""),
+        "pec": anagrafica.recapiti.pec,
+        "email": anagrafica.recapiti.email,
+    }
+
+
+def anagrafica_mediazione_invariata(riferimento: dict) -> bool:
+    from web.helpers import get_clienti, get_soggetti
+    from web.services.clienti_visibilita import cliente_visibile, loader_clienti_visibili
+    from web.services.permessi_route import utente_ha_permesso
+
+    identificativo = riferimento["id"]
+    if riferimento["tipo"] == "cliente":
+        anagrafica = loader_clienti_visibili(get_clienti)().get(identificativo)
+    else:
+        if not utente_ha_permesso("clienti.leggi"):
+            return False
+        anagrafica = get_soggetti().get(identificativo)
+        if anagrafica and anagrafica.id_cliente and not cliente_visibile(anagrafica.id_cliente):
+            return False
+    return bool(anagrafica and profilo_parte_mediazione(anagrafica) == riferimento["profilo"])
+
+
+
 def _website(raw):
     try:
         return public_url(raw)

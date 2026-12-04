@@ -551,7 +551,7 @@ def test_lex_parti_mediazione_filtrate_per_ruolo_e_difensore(procedure, monkeypa
         assert "Alba Bianchi" not in str(solo_invitati) and "Paolo Neri" in str(solo_invitati)
 
 
-def test_lex_parte_mediazione_precompila_cliente_visibile_e_rispetta_la_versione(procedure, monkeypatch):
+def test_lex_parte_mediazione_precompila_cliente_visibile_e_rispetta_la_versione(procedure, monkeypatch, tmp_path):
     from urllib.parse import parse_qs, urlsplit
 
     from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
@@ -568,11 +568,20 @@ def test_lex_parte_mediazione_precompila_cliente_visibile_e_rispetta_la_versione
         recapiti=Recapiti(pec="alba@pec.example.test"),
     )
     monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
-    monkeypatch.setattr("web.helpers.get_clienti", lambda: SimpleNamespace(tutti=lambda **_: [cliente]))
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: SimpleNamespace(
+        tutti=lambda **_: [cliente], get=lambda ident: cliente if ident == cliente.id else None,
+    ))
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "letture.json")
+    app = Flask(__name__)
+    app.config.update(SECRET_KEY="collaudo", FASCICOLI_DB=str(tmp_path / "fascicoli.json"))
+    register_mediazione_fascicolo_routes(
+        app, get_fascicoli=lambda: gestore, cliente_accessibile=lambda _: True,
+        salva_documento_fascicolo=None, decrypt_doc=lambda dati: dati,
+    )
     domanda = "Aggiungi il cliente «C1» come aderente con difensore «Avv. Blu» alla mediazione «MED-21» del fascicolo"
-    with Flask(__name__).test_request_context():
+    with app.test_request_context(method="POST"):
         abilitazioni = {"fascicoli.leggi", "fascicoli.scrivi"}
-        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        g.utente_corrente = SimpleNamespace(id="qa", ha_permesso=abilitazioni.__contains__)
         assert "anagrafica visibile" in mediazione_fascicolo_http_payload(domanda, pratica.id)["answer"]
         abilitazioni.add("clienti.leggi")
         risultato = mediazione_fascicolo_http_payload(domanda, pratica.id)
@@ -583,6 +592,31 @@ def test_lex_parte_mediazione_precompila_cliente_visibile_e_rispetta_la_versione
         assert dati["indirizzo"] == ["Via Collaudo 42"] and dati["pec"] == ["alba@pec.example.test"]
         assert dati["ruolo"] == ["aderente"] and dati["difensore"] == ["Avv. Blu"]
         assert len(repo.lista(pratica.id)[0]["parti"]) == 1
+
+        def conferma(payload):
+            azioni = payload["lex_unified_chat"]["renderer_blocks"][0]["actions"]
+            return next(azione["prompt"] for azione in azioni if azione.get("requires_confirmation"))
+
+        assert {"label": "PEC", "value": "alba@pec.example.test"} in scheda["fields"]
+        obsoleta = conferma(risultato)
+        cliente.recapiti.pec = "aggiornata@pec.example.test"
+        assert "anagrafica della parte è cambiata" in mediazione_fascicolo_http_payload(obsoleta)["answer"]
+        assert len(repo.lista(pratica.id)[0]["parti"]) == 1
+        proposta = conferma(mediazione_fascicolo_http_payload(domanda, pratica.id))
+        abilitazioni.remove("clienti.leggi")
+        assert "non è più visibile" in mediazione_fascicolo_http_payload(proposta)["answer"]
+        abilitazioni.add("clienti.leggi")
+        proposta = conferma(mediazione_fascicolo_http_payload(domanda, pratica.id))
+        assert "Parte aggiunta alla mediazione" in mediazione_fascicolo_http_payload(proposta)["answer"]
+        parti = repo.lista(pratica.id)[0]["parti"]
+        originale, aggiunta = parti
+        assert aggiunta["nome"] == cliente.nome_completo and aggiunta["pec"] == cliente.recapiti.pec
+
+        rimozione = f"Rimuovi la parte «{cliente.nome_completo}» come aderente dalla mediazione «MED-21» del fascicolo"
+        proposta = conferma(mediazione_fascicolo_http_payload(rimozione, pratica.id))
+        assert repo.lista(pratica.id)[0]["parti"] == [originale, aggiunta]
+        assert "Parte rimossa dalla mediazione" in mediazione_fascicolo_http_payload(proposta)["answer"]
+        assert repo.lista(pratica.id)[0]["parti"] == [originale]
 
 
 def test_lex_rimuovi_parte_mediazione_seleziona_riga_e_ruolo_senza_mutare(procedure, monkeypatch):

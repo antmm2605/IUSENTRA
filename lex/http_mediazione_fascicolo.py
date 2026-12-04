@@ -203,6 +203,8 @@ _ESITI_MODIFICA = {
     "proroga": "Proroga di mediazione registrata.",
     "collegamento documento": "Documento di mediazione collegato.",
     "scollegamento documento": "Documento di mediazione scollegato. Il file resta nel fascicolo.",
+    "aggiunta parte": "Parte aggiunta alla mediazione.",
+    "rimozione parte": "Parte rimossa dalla mediazione.",
 }
 _CONFERMA_MODIFICA = re.compile(
     r"conferma (?P<azione>" + "|".join(map(re.escape, _ESITI_MODIFICA)) + r") di mediazione (?P<nonce>[a-f0-9]{24})", re.I,
@@ -339,7 +341,7 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
 
     fid = quote(str(fascicolo.id), safe="")
 
-    def azioni_aggiornamento(azione, procedimento, dati, documenti, label, href):
+    def azioni_aggiornamento(azione, procedimento, dati, documenti, label, href, *, anagrafica=None):
         from web.services.mediazione_fascicolo import riferimenti_documentali
 
         azioni = [{"label": label, "href": href}]
@@ -349,6 +351,7 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
                 "contesto": contesto, "creato": time.time(), "fascicolo": fascicolo.id, "id": procedimento["id"],
                 "versione": procedimento["versione"], "azione": azione, "dati": dati,
                 "documenti": riferimenti_documentali(fascicolo, documenti),
+                "anagrafica": anagrafica,
             })
             azioni.append({
                 "label": f"Conferma {azione}", "kind": "mutation", "requires_confirmation": True,
@@ -628,16 +631,20 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
         parametri = urlencode({"fascicolo": fascicolo.id, "procedimento": procedimento["id"],
                                "versione": procedimento["versione"], "parte": "1", "rimuovi_indice": indice,
                                "nome": parte["nome"], "ruolo": parte["ruolo"]})
-        return risposta("Verifica la rimozione della parte nel modulo e premi «Salva procedimento».", [{
+        return risposta("Verifica la parte e il ruolo prima di confermare la rimozione.", [{
             "type": "client_card", "title": parte["nome"], "subtitle": procedimento.get("titolo") or fascicolo.titolo,
             "fields": [{"label": "Ruolo da rimuovere", "value": _RUOLI_PARTI.get(parte["ruolo"], parte["ruolo"])}],
-            "actions": [{"label": "Apri Rimuovi parte dalla mediazione", "href": f"/fascicoli/{fid}#mediazione?{parametri}"}],
+            "actions": azioni_aggiornamento(
+                "rimozione parte", procedimento, {"parti": residue}, (),
+                "Apri Rimuovi parte dalla mediazione", f"/fascicoli/{fid}#mediazione?{parametri}",
+            ),
         }])
 
     if aggiungi_parte:
         from pct.template_atti_lex_service import clienti_per_riferimento
         from web.helpers import get_clienti, get_soggetti
         from web.services.clienti_visibilita import cliente_visibile, loader_clienti_visibili
+        from web.services.mediazione_fascicolo import profilo_parte_mediazione
 
         if len(procedimenti) != 1:
             return risposta("Più procedimenti corrispondono. Indica il titolo, il protocollo o l’ID della mediazione tra virgolette.")
@@ -647,6 +654,7 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
         nominativo = aggiungi_parte["nominativo"][1:-1].strip()
         parte = {"nome": nominativo, "ruolo": ruolo, "difensore": (aggiungi_parte["difensore"] or "")[1:-1].strip()}
         origine = aggiungi_parte["origine"].casefold()
+        anagrafica = None
         if origine != "la parte":
             if origine == "il soggetto":
                 if not utente_ha_permesso("clienti.leggi"):
@@ -660,16 +668,11 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
             if len(candidati) != 1:
                 return risposta("Indica una sola anagrafica visibile tramite nome completo, codice fiscale, partita IVA o ID.")
             dati = candidati[0]
-            indirizzi = [
-                str(voce) for chiave in ("indirizzo_sede_legale", "indirizzo_residenza", "indirizzo")
-                if (voce := getattr(dati, chiave, None)) is not None
-            ]
-            parte.update({
-                "nome": dati.nome_completo,
-                "codice_fiscale": dati.codice_fiscale or dati.partita_iva,
-                "indirizzo": next((voce for voce in indirizzi if voce), ""),
-                "pec": dati.recapiti.pec, "email": dati.recapiti.email,
-            })
+            profilo = profilo_parte_mediazione(dati)
+            parte.update(profilo)
+            anagrafica = {
+                "tipo": "soggetto" if origine == "il soggetto" else "cliente", "id": dati.id, "profilo": profilo,
+            }
         if not parte["nome"] or any(len(valore) > 250 for valore in parte.values()):
             return risposta("Indica un nominativo e usa al massimo 250 caratteri per ciascun campo della parte.")
         presenti = procedimento.get("parti", [])
@@ -688,10 +691,19 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
             return risposta("Prima di aggiungere invitati o aderenti, indica almeno una parte istante.")
         parametri = urlencode({"fascicolo": fascicolo.id, "procedimento": procedimento["id"],
                                "versione": procedimento["versione"], "parte": "1", **parte})
-        return risposta("Verifica la parte nel modulo e premi «Salva procedimento».", [{
+        campi = [("Ruolo", _RUOLI_PARTI[ruolo]), *(
+            (etichetta, parte.get(chiave)) for etichetta, chiave in (
+                ("Identificativo fiscale", "codice_fiscale"), ("Indirizzo", "indirizzo"),
+                ("PEC", "pec"), ("Email", "email"), ("Difensore", "difensore"),
+            )
+        )]
+        return risposta("Verifica i dati anagrafici e il ruolo prima di confermare.", [{
             "type": "client_card", "title": parte["nome"], "subtitle": procedimento.get("titolo") or fascicolo.titolo,
-            "fields": [{"label": "Ruolo", "value": _RUOLI_PARTI[ruolo]}],
-            "actions": [{"label": "Apri Aggiungi parte alla mediazione", "href": f"/fascicoli/{fid}#mediazione?{parametri}"}],
+            "fields": [{"label": label, "value": valore} for label, valore in campi if valore],
+            "actions": azioni_aggiornamento(
+                "aggiunta parte", procedimento, {"parti": [*presenti, parte]}, (),
+                "Apri Aggiungi parte alla mediazione", f"/fascicoli/{fid}#mediazione?{parametri}", anagrafica=anagrafica,
+            ),
         }])
 
     if parti:

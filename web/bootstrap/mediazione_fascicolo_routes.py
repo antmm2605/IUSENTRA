@@ -6,7 +6,7 @@ from flask import g, jsonify, request
 from pct.fascicoli import TipoDocumento
 from pct.mediazione_procedimenti import FONTI, MediazioneProcedimentiRepository, calendario, normalizza, verifica
 from web.services.mediazione_fascicolo import (
-    acquisisci_modulo, collega_organismo, organismo, organismi, riferimenti_documentali,
+    acquisisci_modulo, anagrafica_mediazione_invariata, collega_organismo, organismo, organismi, riferimenti_documentali,
 )
 
 
@@ -75,6 +75,8 @@ def register_mediazione_fascicolo_routes(
                             raise ValueError("La proposta di nuova mediazione non è valida.")
                     elif not previous or previous["versione"] != version:
                         raise ValueError("Il procedimento è cambiato. Riapri la proposta.")
+                    if (anagrafica := aggiornamento_lex.get("anagrafica")) and not anagrafica_mediazione_invariata(anagrafica):
+                        raise ValueError("L’anagrafica della parte è cambiata o non è più visibile. Riapri la proposta.")
                     documenti = aggiornamento_lex["documenti"]
                     if riferimenti_documentali(fasc, documenti) != documenti:
                         raise ValueError("I documenti della mediazione sono cambiati. Riapri la proposta.")

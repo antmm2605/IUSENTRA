@@ -8,9 +8,11 @@ from __future__ import annotations
 
 import json
 import os
+import re
+from hashlib import sha256
 from pathlib import Path
 
-from flask import current_app, g, has_app_context, has_request_context
+from flask import Response, abort, current_app, g, has_app_context, has_request_context
 
 from pct.core_storage_backend import build_core_storage_backend
 from pct.storage import StudioDB
@@ -153,6 +155,28 @@ def create_email_mailbox(db_path, *, actor_key=None, load_catalog=True, allow_in
             raise
         _initialize_empty_sql_catalog(backend, tenant_key, kind, path, profile.effective_mode.lower())
         return GestioneEmailSQL(str(path), **kwargs)
+
+
+def contenuto_allegato_con_impronta(
+    percorso: Path | None, contenuto: bytes | None, impronta: str | None,
+) -> bytes | None:
+    if impronta is None:
+        return contenuto
+    from web.services.document_ocr_documento import MAX_DOCUMENTO_BYTES
+
+    if not re.fullmatch(r"[a-f0-9]{64}", impronta):
+        abort(400)
+    if percorso is not None:
+        try:
+            with Path(percorso).open("rb") as allegato:
+                contenuto = allegato.read(MAX_DOCUMENTO_BYTES + 1)
+        except OSError:
+            abort(409, description="L’allegato non è più disponibile. Riaprilo in Lex.")
+    if contenuto is None or len(contenuto) > MAX_DOCUMENTO_BYTES:
+        abort(413)
+    if sha256(contenuto).hexdigest() != impronta:
+        abort(Response("L’allegato è cambiato. Riaprilo in Lex.", status=409, mimetype="text/plain"))
+    return contenuto
 
 
 def count_email_mailbox(db_path) -> int:

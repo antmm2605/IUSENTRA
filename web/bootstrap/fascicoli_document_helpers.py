@@ -3,16 +3,14 @@
 from __future__ import annotations
 
 import io
-import re
 from collections.abc import Callable
 from email import policy
 from email.parser import BytesParser
-from hashlib import sha256
 from html import escape
 from pathlib import Path
 from typing import Any
 
-from flask import Response, abort, current_app, g, redirect, request, send_file, url_for
+from flask import current_app, g, redirect, request, send_file, url_for
 
 from pct.fascicoli import TipoDocumento
 from pct.fascicolo_document_catalog import catalog_tipo_documento_per_nome
@@ -30,28 +28,6 @@ PREVIEW_EXTENSIONS = (
     ".tsd",
     ".m7m",
 )
-
-
-def contenuto_allegato_con_impronta(
-    percorso: Path | None, contenuto: bytes | None, impronta: str | None,
-) -> bytes | None:
-    if impronta is None:
-        return contenuto
-    from web.services.document_ocr_documento import MAX_DOCUMENTO_BYTES
-
-    if not re.fullmatch(r"[a-f0-9]{64}", impronta):
-        abort(400)
-    if percorso is not None:
-        try:
-            with Path(percorso).open("rb") as allegato:
-                contenuto = allegato.read(MAX_DOCUMENTO_BYTES + 1)
-        except OSError:
-            abort(409, description="L’allegato non è più disponibile. Riaprilo in Lex.")
-    if contenuto is None or len(contenuto) > MAX_DOCUMENTO_BYTES:
-        abort(413)
-    if sha256(contenuto).hexdigest() != impronta:
-        abort(Response("L’allegato è cambiato. Riaprilo in Lex.", status=409, mimetype="text/plain"))
-    return contenuto
 
 
 def estrai_pdf_da_raw(data: bytes) -> bytes | None:

@@ -29,7 +29,6 @@ from flask import (
 from pct.config_studio import _SMTPv4, _SMTP_SSLv4
 from pct.notifiche_legali import is_legal_notification_subject as _is_legal_notification_subject
 from web.bootstrap.fascicoli_document_helpers import (
-    contenuto_allegato_con_impronta,
     pdf_mobile_preview_html,
     pdf_page_count,
     preview_error_html,
@@ -41,7 +40,7 @@ from web.services.mailbox_sync_runtime import run_pec_mailbox_sync
 from web.services.signed_attachment_preview import attachment_mimetype, build_attachment_preview_payload
 from web.services.tenant_paths import TenantDataPathError, tenant_data_path
 from werkzeug.utils import secure_filename
-from web.services.email_storage_runtime import create_email_mailbox
+from web.services.email_storage_runtime import contenuto_allegato_con_impronta, create_email_mailbox
 from web.services.email_storage_errors import MAILBOX_STORAGE_ERRORS, register_mailbox_errors
 
 email_client = Blueprint("email_client", __name__, url_prefix="/email")

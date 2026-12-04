@@ -729,3 +729,63 @@ def test_lex_pacchetto_pat_vincola_lo_zip_alla_selezione_verificata(tmp_path):
             assert client.post(f"{base}/documenti/{doc.id}", headers=H, json={"ruolo": "escludi"}).status_code == 200
         assert client.get(href, headers=H).status_code == 409
         assert "Nessun documento è selezionato" in lex(comando)["answer"]
+
+
+def test_lex_classifica_documenti_pat_e_ptt_sulla_revisione_nativa(tmp_path):
+    from urllib.parse import parse_qs, urlsplit
+
+    app = _app(tmp_path)
+    fid_pat, _, pat = _fascicolo(app)
+    with app.app_context():
+        fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
+        pratica = fascicoli.nuovo("Collaudo classificazione tributaria", TipoFascicolo.TRIBUTARIO)
+        fid_ptt = pratica.id
+        avviso = fascicoli.aggiungi_documento(fid_ptt, "Avviso tributario.pdf", TipoDocumento.ALLEGATO, pdf_testo("Avviso"))
+        fascicoli.aggiungi_documento(fid_ptt, "Documento da conservare.pdf", TipoDocumento.ALLEGATO, pdf_testo("Altro"))
+
+    with app.test_client() as client:
+        client.post("/login", data={"username": "admin", "password": "admin"})
+
+        def chat(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        for sigla, area, fid, doc, altro in (
+            ("PAT", "amministrativo", fid_pat, pat["delibera"], fid_ptt),
+            ("PTT", "tributario", fid_ptt, avviso, fid_pat),
+        ):
+            base = f"/api/v1/ui/{area}/fascicoli/{fid}"
+            endpoint = f"{base}/documenti/{doc.id}"
+            comando = f'Classifica il documento "{doc.nome}" come non depositare per il {sigla} nel fascicolo ID {fid}'
+
+            def prepara(domanda):
+                esito = chat(domanda)
+                assert esito["query_type"] == f"classificazione_{sigla.lower()}"
+                [scheda] = esito["lex_unified_chat"]["renderer_blocks"]
+                [azione] = scheda["items"]
+                link = urlsplit(azione["href"])
+                assert link.path == f"/fascicoli/{fid}"
+                return parse_qs(link.query)
+
+            assert "ruolo indicato non è previsto" in chat(comando.replace("non depositare", "ruolo inventato"))["answer"]
+            assert "non è disponibile per questo tipo di fascicolo" in chat(comando.replace(fid, altro))["answer"]
+            assert "un solo documento presente" in chat(comando.replace(doc.nome, "inesistente.pdf"))["answer"]
+            assert "un solo fascicolo visibile" in chat(comando.replace(fid, "inesistente"))["answer"]
+            prima = client.get(base, headers=H).get_json()["documenti"]
+            proposta = prepara(comando)
+            assert proposta["lex_documento"] == [doc.id] and proposta["lex_ruolo"] == ["escludi"]
+            assert proposta == prepara(comando.replace(f'"{doc.nome}"', f"ID {doc.id}"))
+            assert client.get(base, headers=H).get_json()["documenti"] == prima
+
+            assert client.post(endpoint, headers=H, json={"ruolo": "allegato", "descrizione": "Descrizione nuova"}).status_code == 200
+            vecchia = {"ruolo": "escludi", "revision": proposta["lex_revisione"][0]}
+            assert client.post(endpoint, headers=H, json=vecchia).status_code == 409
+            revisione = prepara(comando)["lex_revisione"][0]
+            risposta = client.post(endpoint, headers=H, json={"ruolo": "escludi", "revision": revisione})
+            assert risposta.status_code == 200
+            dati = {voce["id"]: voce for voce in risposta.get_json()["documenti"]}
+            assert dati[doc.id]["ruolo"] == "escludi"
+            assert {voce["id"]: voce for voce in prima if voce["id"] != doc.id} == {
+                ident: voce for ident, voce in dati.items() if ident != doc.id
+            }

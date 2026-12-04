@@ -6749,3 +6749,56 @@ def test_lex_apre_i_pdf_nativi_di_fascicolo_e_faldone_per_ufficio_e_cliente(tmp_
             assert palmi.titolo in testo and "Tribunale di Reggio Calabria" not in testo
             if destinazione == "pdf":
                 assert testo.count(palmi.titolo) == 1
+
+
+def test_assistente_scarica_zip_della_sola_cartella_cliente_richiesta(tmp_path: Path):
+    from io import BytesIO
+    from zipfile import ZipFile
+
+    from pct.clienti import GestioneClienti, TipoCliente
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    clienti = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db)
+    cliente, = clienti.tutti()
+    omonimo = clienti.nuovo(TipoCliente.PERSONA_FISICA, nome="Marco", cognome="Moscato")
+    fascicoli = GestioneFascicoli(
+        db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db,
+    )
+    attivo = fascicoli.nuovo("Pratica attiva", TipoFascicolo.CIVILE, id_cliente=cliente.id)
+    archiviato = fascicoli.nuovo("Pratica archiviata", TipoFascicolo.CIVILE, id_cliente=cliente.id)
+    fascicoli.nuovo("Pratica omonimo", TipoFascicolo.CIVILE, id_cliente=omonimo.id)
+    originale = b"Documento della pratica attiva"
+    documento = fascicoli.aggiungi_documento(attivo.id, "Documento.txt", TipoDocumento.ALTRO, originale)
+    fascicoli.archivia(archiviato.id, crea_zip=False)
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(testo):
+            response = client.post("/api/assistente/context", json={"question": testo})
+            assert response.status_code == 200
+            return response.get_json()
+
+        domanda = "Scarica lo ZIP della cartella del cliente"
+        ambigua = chat(f"{domanda} Marco Moscato")
+        assert "Indica una sola scheda cliente" in ambigua["answer"]
+        for suffisso, id_attesi in (("", {attivo.id}), (" inclusi i fascicoli archiviati", {attivo.id, archiviato.id})):
+            risposta = chat(f"{domanda} ID {cliente.id}{suffisso}")
+            scheda, = risposta["lex_unified_chat"]["renderer_blocks"]
+            href = scheda["actions"][0]["href"]
+            assert href == f"/clienti/{cliente.id}/esporta" + ("?archiviati=1" if suffisso else "")
+            scaricata = client.get(href)
+            assert scaricata.status_code == 200 and scaricata.mimetype == "application/zip"
+            with ZipFile(BytesIO(scaricata.data)) as contenuto:
+                anagrafica = json.loads(contenuto.read("anagrafica.json"))
+                assert anagrafica["id"] == cliente.id
+                indice = json.loads(contenuto.read("indice.json"))
+                assert {riga["id"] for riga in indice["fascicoli"]} == id_attesi
+                assert indice["inclusi_fascicoli_archiviati"] == bool(suffisso)
+                riga_attiva = next(riga for riga in indice["fascicoli"] if riga["id"] == attivo.id)
+                voce, = riga_attiva["documenti"]
+                assert voce["id"] == documento.id and contenuto.read(voce["percorso"]) == originale

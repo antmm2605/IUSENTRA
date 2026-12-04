@@ -1670,13 +1670,19 @@ def run_template_act_workflow(request: Any, context: dict[str, Any], evidence: d
     compliance: Any = None
     riferimento_cliente, riferimento_fascicolo = riferimenti_anagrafici_atto(query)
     prefill_da_anagrafica = bool(riferimento_cliente and not riferimento_fascicolo)
+    procura_senza_fascicolo = bool(
+        template.model_code == "CIV_PROC_001" and prefill_da_anagrafica and act_context.case_options
+        and not act_context.fascicolo and not act_context.fascicolo_id
+    )
     if (template.found and not lookup_only and not act_context.forbidden and not act_context.client_options
-            and not act_context.case_options and act_context.cliente
+            and (not act_context.case_options or procura_senza_fascicolo) and act_context.cliente
             and (act_context.fascicolo or prefill_da_anagrafica) and not template.ambiguous):
-        prefill = build_prefill(template.model_code, act_context.fascicolo, act_context.cliente, act_context.utente, act_context.config,
-                                act_context.parti_ruoli or act_context.parti)
+        parti = [] if procura_senza_fascicolo else act_context.parti_ruoli or act_context.parti
+        prefill = build_prefill(
+            template.model_code, act_context.fascicolo, act_context.cliente, act_context.utente, act_context.config, parti,
+        )
         manual_payload = metadata.get("template_payload") if isinstance(metadata.get("template_payload"), dict) else {}
-        if manual_payload:
+        if manual_payload and not procura_senza_fascicolo:
             prefill.payload.update(manual_payload)
             refreshed_missing = []
             for row in prefill.missing_fields:
@@ -1797,7 +1803,10 @@ def run_template_act_workflow(request: Any, context: dict[str, Any], evidence: d
                 "items": scelte,
             }
             blocks.insert(1, blocco_scelte)
-        lines.append("Scegli il cliente o il fascicolo corretto prima della precompilazione.")
+        if procura_senza_fascicolo and prefill is not None:
+            lines.append("Ho precompilato i dati anagrafici del cliente. Scegli il fascicolo per completare la procura.")
+        else:
+            lines.append("Scegli il cliente o il fascicolo corretto prima della precompilazione.")
         answer = "\n".join(lines)
         confidence = 0.58
         answer_mode = "needs_review"

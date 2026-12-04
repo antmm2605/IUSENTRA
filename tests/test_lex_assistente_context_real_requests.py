@@ -457,7 +457,7 @@ def test_assistente_context_diffida_chiede_fascicolo_prima_di_compilare_senza_fo
     assert "\ufffd" not in answer
 
 
-def test_chat_procura_legge_anagrafica_e_fascicolo_indicati(tmp_path: Path):
+def test_chat_procura_legge_anagrafica_e_fascicolo_indicati(tmp_path: Path, monkeypatch):
     from pct.clienti import GestioneClienti
     from pct.fascicoli import GestioneFascicoli, TipoFascicolo
     from pct.tenant import GestioneTenant
@@ -548,6 +548,16 @@ def test_chat_procura_legge_anagrafica_e_fascicolo_indicati(tmp_path: Path):
         assert doc_id in scaricato["actions"][0]["href"]
         assert "non è più valida" in chat(conferma)["answer"]
 
+        senza_cliente = fascicoli.nuovo("Collaudo senza cliente", TipoFascicolo.CIVILE)
+        assert "Collega l’anagrafica" in chat(f"Salva la bozza di procura nel fascicolo ID {senza_cliente.id}")["answer"]
+        assert "fascicolo accessibile" in chat("Salva la bozza di procura nel fascicolo ID inesistente")["answer"]
+        modello_assente = f"Salva la bozza del modello INESISTENTE nel fascicolo ID {pratica.id}"
+        assert "modello richiesto non è disponibile" in chat(modello_assente)["answer"]
+        permesso = type(admin).ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(type(admin), "ha_permesso", lambda utente, chiave: chiave != "fascicoli.scrivi" and permesso(utente, chiave))
+            assert "non consente di salvare" in chat(comando_salva)["answer"]
+
 
 def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path: Path, monkeypatch):
     from hashlib import sha256
@@ -610,6 +620,17 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
 
         def verifica_file(domanda):
             return chat([{"role": "user", "content": domanda}])
+
+        procura = verifica_file("Genera una procura alle liti di Marco Moscato")
+        constatazione, anteprima = procura["answer"].split("Anteprima della procura da completare", 1)
+        assert "Scegli il fascicolo per completare la procura" in constatazione
+        assert palmi.titolo in constatazione and reggio.titolo in constatazione
+        assert "MSCMRC80A01H501Z" in anteprima and "Via Roma" in anteprima
+        assert "23/2026" not in anteprima and "Reggio Calabria" not in anteprima and "Tribunale di Palmi" not in anteprima
+        assert not procura.get("created_document")
+        assert "Scegli il fascicolo" in {
+            blocco.get("title") for blocco in procura["lex_unified_chat"]["renderer_blocks"]
+        }
 
         impronta = verifica_file(f"Calcola impronta SHA-256 del documento ID {doc_palmi.id} del fascicolo ID {palmi.id}")
         assert impronta["query_type"] == "impronta_documenti"

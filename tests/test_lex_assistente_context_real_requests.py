@@ -6313,3 +6313,64 @@ def test_lex_comunicazioni_fascicolo_pagina_e_apre_eml_esatto(tmp_path):
         assert leggi_pec["prompt"].startswith("Leggi la PEC da audit ID ")
         risposta_pec = lex(leggi_pec["prompt"])
         assert "Corpo di collaudo: PEC della pratica." in str(risposta_pec["lex_unified_chat"]["renderer_blocks"])
+
+
+def test_lex_firma_archiviata_distingue_busta_firmata_e_certificato_qualificato(tmp_path, monkeypatch):
+    from hashlib import sha256
+    from urllib.parse import parse_qs, urlsplit
+
+    from pct import eidas_document_validation
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+    from tests.buste_firma_fixtures import PDF_PROVA
+    from tests.test_pec_allegati_firmati import _busta_cades
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    fascicoli = GestioneFascicoli(
+        db_path=percorsi["FASCICOLI_DB"], documents_dir=percorsi["FASCICOLI_DOCS"], studio_db=StudioDB.get(percorsi["STUDIO_DB"]),
+    )
+    pratica = fascicoli.nuovo("Verifica delle firme dei documenti", TipoFascicolo.CIVILE)
+    unsigned = fascicoli.aggiungi_documento(pratica.id, "atto-non-firmato.pdf", TipoDocumento.ALLEGATO, PDF_PROVA)
+    firmato = _busta_cades(PDF_PROVA)
+    busta = fascicoli.aggiungi_documento(pratica.id, "atto-firmato.pdf.p7m", TipoDocumento.ALLEGATO, firmato)
+    monkeypatch.setattr(eidas_document_validation, "_trusted_registry", lambda: (
+        eidas_document_validation.TSPRegistry(), {"paesi_verificati": [], "paesi_non_disponibili": ["IT"]},
+    ))
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            esito = client.post("/api/assistente/context", json={"question": domanda})
+            assert esito.status_code == 200
+            return esito.get_json()
+
+        riferimento = f"nel fascicolo ID {pratica.id}"
+        assert "Indica un solo fascicolo" in lex("Verifica la firma del documento ID inesistente")["answer"]
+        assert "Indica un solo documento" in lex(f"Verifica la firma del documento ID inesistente {riferimento}")["answer"]
+        assert "non ha rilevato firme" in lex(f"Verifica la firma del documento ID {unsigned.id} {riferimento}")["answer"]
+        risposta = lex(f"Verifica la firma del documento «atto-firmato.pdf.p7m» {riferimento}")
+        assert "Firme rilevate 1" in risposta["answer"]
+        scheda, firmatario = risposta["lex_unified_chat"]["renderer_blocks"]
+        base = f"/fascicoli/{pratica.id}/documenti/{busta.id}"
+        nativa = client.get(f"/api{base}/info-firma").get_json()
+        impronta = sha256(firmato).hexdigest()
+        assert {"label": "Impronta SHA-256", "value": impronta} in scheda["fields"]
+        assert scheda["actions"][1]["href"] == f"{base}/visualizza"
+        assert firmatario["title"] == nativa["firme"][0]["intestatario"] == "Prova firma"
+
+        apri_firma = lex(f"Firma il documento ID {unsigned.id} con firma esterna {riferimento}")
+        link = apri_firma["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        destinazione = urlsplit(link)
+        assert destinazione.path == f"/fascicoli/{pratica.id}/documenti/{unsigned.id}/firma"
+        assert parse_qs(destinazione.query)["impronta"] == [sha256(PDF_PROVA).hexdigest()]
+        assert destinazione.fragment == "firma-esterna"
+        assert "contiene già firme" in lex(f"Firma il documento ID {busta.id} {riferimento}")["answer"]
+
+        esito_eidas = lex(f"Verifica eIDAS del documento ID {busta.id} {riferimento}")
+        assert "Firme rilevate 1" in esito_eidas["answer"]
+        scheda_eidas, esito_firma = esito_eidas["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Liste non disponibili", "value": "IT"} in scheda_eidas["fields"]
+        assert {"label": "Certificato qualificato", "value": "Non accertato"} in esito_firma["fields"]
+        assert {"label": "Dispositivo qualificato", "value": "Non accertato"} in esito_firma["fields"]

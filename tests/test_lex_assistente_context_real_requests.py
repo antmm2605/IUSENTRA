@@ -1672,6 +1672,10 @@ def test_assistente_legge_lavorazione_appuntamento(tmp_path: Path):
         assert scadenziario.get(decorsa.id).stato is StatoTermine.BOZZA
         assert "Non risultano proposte visibili" in lex("Esamina la proposta di scadenza «Altra proposta»")["answer"]
         assert "disponibili in 1 pagine" in lex("Mostra le proposte di scadenza in attesa pagina 2")["answer"]
+        non_trovato = lex("Mostra le proposte di scadenza del fascicolo ID inesistente")
+        assert "un solo fascicolo visibile" in non_trovato["answer"]
+        assert proposta.titolo not in repr(non_trovato)
+        assert not non_trovato.get("lex_unified_chat", {}).get("renderer_blocks")
         domanda_proposta = f"Conferma la proposta di scadenza «{proposta.titolo}»"
         anteprima = lex(domanda_proposta)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
         scadenziario.aggiorna(proposta.id, note="Fonte aggiornata durante il riesame")

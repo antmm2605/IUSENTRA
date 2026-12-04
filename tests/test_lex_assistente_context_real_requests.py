@@ -6945,3 +6945,51 @@ def test_assistente_scarica_zip_della_sola_cartella_cliente_richiesta(tmp_path: 
                 riga_attiva = next(riga for riga in indice["fascicoli"] if riga["id"] == attivo.id)
                 voce, = riga_attiva["documenti"]
                 assert voce["id"] == documento.id and contenuto.read(voce["percorso"]) == originale
+
+
+def test_lex_legge_e_sintetizza_docx_del_cliente_identificato(tmp_path):
+    from io import BytesIO
+
+    from docx import Document
+    from pct.clienti import GestioneClienti, TipoCliente
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    clienti = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db)
+    cliente, = clienti.tutti()
+    omonimo = clienti.nuovo(TipoCliente.PERSONA_FISICA, nome=cliente.nome, cognome=cliente.cognome)
+    fascicoli = GestioneFascicoli(
+        db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db,
+    )
+    titolo = "Relazione.docx"
+    contenuto = "Il cliente ha consegnato la documentazione richiesta per il fascicolo."
+    for persona, testo in ((cliente, contenuto), (omonimo, "Documento riservato dell’omonimo.")):
+        pratica = fascicoli.nuovo(f"Fascicolo {persona.id}", TipoFascicolo.CIVILE, id_cliente=persona.id)
+        word = Document()
+        word.add_paragraph(testo)
+        memoria = BytesIO()
+        word.save(memoria)
+        fascicoli.aggiungi_documento(pratica.id, titolo, TipoDocumento.ALTRO, memoria.getvalue())
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(testo):
+            risposta = client.post("/api/assistente/context", json={"question": testo})
+            assert risposta.status_code == 200
+            return risposta.get_json()
+
+        domanda = f"Sintetizza il documento «{titolo}» del cliente"
+        assert "Più schede cliente" in chat(f"{domanda} {cliente.nome_completo}")["answer"]
+        assert "cartella cliente visibile" in chat(f"{domanda} Persona inesistente")["answer"]
+        risposta = chat(f"{domanda} {cliente.codice_fiscale}")
+        estratto, fonte = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert contenuto in estratto["text"] and "dell’omonimo" not in estratto["text"]
+        assert fonte["items"][0]["href"].startswith("/fascicoli/")
+        precisa = chat(f"{domanda} {cliente.codice_fiscale} da pagina 2 a pagina 2")
+        assert "prima pagina richiesta non è disponibile" in precisa["answer"]
+        testuale = chat(f"Leggi il documento «{titolo}» del cliente {cliente.codice_fiscale}")
+        assert contenuto in testuale["lex_unified_chat"]["renderer_blocks"][0]["text"]

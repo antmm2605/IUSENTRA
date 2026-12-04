@@ -199,9 +199,28 @@ def test_lex_passi_aggiornano_la_preparazione_nativa_con_revisioni(http, monkeyp
     assert "Preparazione dell’udienza aggiornata" in str(lex(proponi(f"documento {indice} pronto")))
     assert "Ricevuta da controllare · Pronto" in str(lex(dettaglio))
     assert "un solo documento" in str(lex(f"Aggiorna preparazione udienza ID {item['id']}; documento 999 pronto"))
-    permissions.remove("agenda.scrivi")
-    assert "non consente" in str(lex(f"Aggiorna preparazione udienza ID {item['id']}; passo 1; nota quadro Seconda"))
+    base = f"Aggiorna preparazione udienza ID {item['id']}; "
+    for comando, messaggio in [
+        ("passo 7", "passo da 1 a 4"),
+        ("passo 1", "Indica un campo"),
+        ("passo 1; tipo sconosciuto", "Tipo di udienza non riconosciuto"),
+        ("passo 1; nota quadro Uno; nota quadro Due", "una sola volta"),
+        ("verifica testimoni forse", "«sì» o «no»"),
+        ("verifica testimoni sì; verifica originali sì", "una sola verifica"),
+    ]:
+        assert messaggio in lex(base + comando)["answer"]
     assert repo.get(item["id"])["revision"] == 3
+    for comando in ("passo 1; tipo istruttoria", "verifica testimoni sì", "passo 4; firma pronta sì"):
+        conferma = proponi(comando)
+        assert "Preparazione dell’udienza aggiornata" in lex(conferma)["answer"]
+        assert "non è più valida" in lex(conferma)["answer"]
+    scheda = gestione.carica(item["id"])
+    assert scheda.tipo_udienza == "istruttoria" and scheda.verifiche_tipo == {"testimoni": True}
+    assert scheda.precheck_firma_ok is True
+
+    permissions.remove("agenda.scrivi")
+    assert "non consente" in str(lex(base + "passo 1; nota quadro Seconda"))
+    assert repo.get(item["id"])["revision"] == 6
 
 
 def test_lex_elenca_preparazioni_per_fascicolo_e_stato(http, monkeypatch):

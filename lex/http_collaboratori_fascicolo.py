@@ -32,7 +32,9 @@ _REVOCA = re.compile(
 _CONFERMA = re.compile(r"conferma gestione collaboratore ([a-f0-9]{24})[.!?]?", re.I)
 
 
-def collaboratori_fascicolo_http_payload(question: str) -> dict | None:
+def collaboratori_fascicolo_http_payload(
+    question: str, *, domanda_originale: str = "", link_pannello: str = "",
+) -> dict | None:
     lettura = _LEGGI.fullmatch(question.strip())
     condivisione = _CONDIVIDI.fullmatch(question.strip())
     revoca = _REVOCA.fullmatch(question.strip())
@@ -47,7 +49,7 @@ def collaboratori_fascicolo_http_payload(question: str) -> dict | None:
     from web.services.clienti_visibilita import cliente_visibile
 
     def risposta(testo, schede=(), azioni=()):
-        payload = direct_answer_payload(question, testo, query_type=_AMBITO)
+        payload = direct_answer_payload(domanda_originale or question, testo, query_type=_AMBITO)
         blocchi = list(schede)
         if azioni:
             blocchi.append({"type": "actions", "items": list(azioni)})
@@ -157,12 +159,18 @@ def collaboratori_fascicolo_http_payload(question: str) -> dict | None:
         messaggio = f"Verifica i dati prima di confermare la {azione}."
         if cartella:
             messaggio += " Se il collaboratore ha un indirizzo email, IUSENTRA gli invia una notifica."
+        azioni = [{
+            "label": f"Conferma {azione}", "prompt": f"Conferma gestione collaboratore {nonce}",
+            "kind": "mutation", "requires_confirmation": True,
+        }]
+        if link_pannello:
+            azioni.append({"label": "Verifica nel pannello", "href": link_pannello})
         return risposta(messaggio, [
             _scheda(titolo, [
                 ("ID cartella cliente" if cartella else "ID fascicolo", fid), ("Collaboratore", voce["name"]), ("ID collaboratore", ident),
                 ("Ruolo", ruoli[ruolo]), ("Scadenza", scadenza or "Nessuna"),
             ]),
-        ], [{"label": f"Conferma {azione}", "prompt": f"Conferma gestione collaboratore {nonce}"}])
+        ], azioni)
     except Exception:
         current_app.logger.exception("Operazione Lex sui collaboratori del fascicolo non riuscita")
         return risposta("Operazione interrotta. Verifica gli accessi al fascicolo prima di riprovare.")

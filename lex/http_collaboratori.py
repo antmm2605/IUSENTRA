@@ -120,11 +120,21 @@ def collaboratori_http_payload(question: str, fascicolo_id: str = "") -> dict | 
             params.update(lex_revoca=destinatario["sharedAt"])
         percorso, separatore, sezione = href.partition("#")
         link = f"{percorso}?{urlencode(params)}{separatore}{sezione}"
-        testo = (
-            f"Ho preparato l’accesso in {ruolo.casefold()} per {destinatario['name']} a «{titolo}»."
-            if condivisione else f"Ho preparato la revoca dell’accesso di {destinatario['name']} a «{titolo}»."
-        )
-        return risposta(testo + " Verifica e conferma dal pannello Collaboratori.", [{
+        from .http_collaboratori_fascicolo import collaboratori_fascicolo_http_payload
+
+        tipo = "fascicolo" if per_fascicolo else "cartella cliente"
+        ident = params["lex_collaboratore"]
+        if condivisione:
+            comando = f"Condividi {tipo} ID {ambito_id} con il collaboratore ID {ident} con ruolo {ruolo}"
+            if scadenza:
+                comando += f" fino al {scadenza}"
+        else:
+            preposizione = "al" if per_fascicolo else "alla"
+            comando = f"Revoca l’accesso {preposizione} {tipo} ID {ambito_id} al collaboratore ID {ident}"
+        proposta = collaboratori_fascicolo_http_payload(comando, domanda_originale=question, link_pannello=link)
+        if proposta is not None:
+            return proposta
+        return risposta("Verifica l’accesso dal pannello Collaboratori.", [{
             "type": "actions", "title": "Collaboratori", "items": [{"label": "Verifica nel pannello", "href": link}],
         }])
 

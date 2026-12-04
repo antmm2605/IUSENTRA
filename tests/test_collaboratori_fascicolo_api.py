@@ -208,7 +208,7 @@ def test_lex_condivide_e_revoca_tramite_le_rotte_native(tmp_path: Path, monkeypa
         assert "collab-1" in json.dumps(chiedi(azione))
         domanda_nominativa = f"Condividi il fascicolo id {fascicolo.id} con collega-lex come lettura fino al 2099-01-31"
         payload = chiedi(domanda_nominativa)
-        link = payload["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        link = payload["lex_unified_chat"]["renderer_blocks"][-1]["items"][1]["href"]
         url = urlsplit(link)
         assert url.path == f"/fascicoli/{fascicolo.id}"
         assert url.fragment == "collaboratori-fascicolo"
@@ -218,32 +218,31 @@ def test_lex_condivide_e_revoca_tramite_le_rotte_native(tmp_path: Path, monkeypa
         }
         assert "username" in chiedi(domanda_nominativa.replace("collega-lex", "utente-inesistente"))["answer"]
         assert id_collega not in accessi()
-        proposta = chiedi(f"Condividi il fascicolo id {fascicolo.id} con il collaboratore id {id_collega} con ruolo LETTURA")
-        autorizza = conferma(proposta)
+        assert payload["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["requires_confirmation"]
+        autorizza = conferma(payload)
         assert id_collega not in accessi()
         assert "Fascicolo condiviso" in json.dumps(chiedi(autorizza))
         assert accessi()[id_collega]["role"] == "LETTURA"
+        assert accessi()[id_collega]["deadline"] == "2099-01-31"
         payload = chiedi(f"Revoca l’accesso di collega-lex al fascicolo id {fascicolo.id}")
-        link = payload["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        link = payload["lex_unified_chat"]["renderer_blocks"][-1]["items"][1]["href"]
         assert parse_qs(urlsplit(link).query) == {
             "lex_collaboratore": [id_collega], "lex_ambito": [fascicolo.id],
             "lex_revoca": [accessi()[id_collega]["sharedAt"]],
         }
         assert id_collega in accessi()
-        proposta = chiedi(f"Revoca l’accesso al fascicolo id {fascicolo.id} al collaboratore id {id_collega}")
-        assert id_collega in accessi()
-        assert "Accesso al fascicolo revocato" in json.dumps(chiedi(conferma(proposta)))
+        assert "Accesso al fascicolo revocato" in json.dumps(chiedi(conferma(payload)))
         assert id_collega not in accessi()
         assert "non è più disponibile" in json.dumps(chiedi(autorizza), ensure_ascii=False)
 
         cartella = f"/api/v1/clienti/{cliente.id}/condivisioni"
         assert id_collega in json.dumps(chiedi(f"Mostra i collaboratori disponibili per la cartella cliente id {cliente.id}"))
-        proposta = chiedi(f"Condividi la cartella cliente id {cliente.id} con il collaboratore id {id_collega} con ruolo LETTURA")
+        proposta = chiedi(f"Condividi la cartella cliente id {cliente.id} con collega-lex come lettura")
         assert "notifica" in json.dumps(proposta)
         assert not notifiche
         assert "aggiunto" in json.dumps(chiedi(conferma(proposta)))
         assert any(voce["idUser"] == id_collega for voce in client.get(cartella).get_json()["collaborators"])
-        proposta = chiedi(f"Revoca l’accesso alla cartella cliente id {cliente.id} al collaboratore id {id_collega}")
+        proposta = chiedi(f"Revoca l’accesso di collega-lex alla cartella cliente id {cliente.id}")
         assert "notifica" in json.dumps(proposta) and len(notifiche) == 1
         assert "revocato" in json.dumps(chiedi(conferma(proposta)))
         assert all(voce["idUser"] != id_collega for voce in client.get(cartella).get_json()["collaborators"])

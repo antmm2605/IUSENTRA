@@ -48,6 +48,7 @@ import { SourceDocumentModal } from './SourceDocumentModal'
 import { OperationalModal } from './OperationalModal'
 import type { AgendaEvent, AgendaKind, AgendaView } from '../agendaData'
 import { formatDateIt } from '../formatting'
+import { isoDaValore } from '../ui/campoDataValore'
 import { AGENDA_ACTIVITY_PREFIX, agendaActivityText, isWrittenHearing, agendaDeadlineCalculatorHref, agendaProposedSteps, type AgendaProposedStep } from '../features/agenda/agendaDetailActions'
 import { cleanAccessInfo, plausiblePasscode, readablePlatform } from '../features/scadenziario/deadlineDetailFacts'
 import {
@@ -441,6 +442,9 @@ export function AgendaPage() {
       status: parametri.get('stato') || '',
       matter: parametri.get('fascicolo') || '',
       owner: parametri.get('responsabile') || '',
+      client: parametri.get('id_cliente') || '',
+      from: isoDaValore(parametri.get('dal') || '', false),
+      to: isoDaValore(parametri.get('al') || '', false),
     }
   })
   const [quickFilter, setQuickFilter] = useState('periodo')
@@ -495,6 +499,9 @@ export function AgendaPage() {
       stato: filters.status,
       fascicolo: filters.matter,
       responsabile: filters.owner,
+      id_cliente: filters.client,
+      dal: filters.from,
+      al: filters.to,
     })) {
       if (value) params.set(parameter, value)
       else params.delete(parameter)

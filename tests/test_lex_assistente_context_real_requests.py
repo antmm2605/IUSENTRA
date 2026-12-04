@@ -6218,6 +6218,14 @@ def test_lex_agenda_conserva_fascicolo_e_filtri_nel_cambio_pagina(tmp_path):
         domanda = f"Mostra le udienze {filtri}"
         prima = lex(domanda)["lex_unified_chat"]["renderer_blocks"]
         assert len(prima) == 9
+
+        from urllib.parse import parse_qs, urlsplit
+
+        href = next(voce["href"] for voce in prima[-1]["items"] if voce["label"] == "Apri Agenda")
+        parametri = parse_qs(urlsplit(href).query)
+        assert parametri["id_cliente"] == [cliente.id]
+        assert parametri["fascicolo"] == [pratica.id]
+        assert parametri["dal"] == ["2027-01-10"] and parametri["al"] == ["2027-01-18"]
         prompt = next(azione["prompt"] for azione in prima[-1]["items"] if azione["label"] == "Pagina successiva")
         assert prompt == domanda + " pagina 2"
         seconda = lex(prompt)["lex_unified_chat"]["renderer_blocks"]

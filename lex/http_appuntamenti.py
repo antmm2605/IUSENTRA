@@ -153,7 +153,9 @@ def appuntamenti_http_payload(question: str) -> dict | None:
 
     periodo = inizio.strftime("%d/%m/%Y") if inizio == fine else f"dal {inizio:%d/%m/%Y} al {fine:%d/%m/%Y}"
     parametri = {
-        "data": inizio.isoformat(), **({"vista": "day"} if inizio == fine else {}),
+        "data": inizio.isoformat(), "dal": inizio.isoformat(), "al": fine.isoformat(),
+        **({"vista": "day"} if inizio == fine else {}),
+        **({"id_cliente": id_cliente} if id_cliente else {}),
         **({"tipo": "udienza"} if tipo == "udienze" else {}),
         **{chiave: valore for chiave, valore in avanzati.items() if chiave != "fascicolo"},
         **({"fascicolo": fascicolo_filtro} if fascicolo_filtro else {}),

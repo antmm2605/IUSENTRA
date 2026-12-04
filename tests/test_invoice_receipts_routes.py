@@ -162,3 +162,40 @@ def test_lex_storna_incasso_collegato_dalla_prima_nota(invoice_receipts, tmp_pat
         assert "Storno registrato" in registra_incasso_http_payload(conferma)["answer"]
     assert repo.summary(invoice_id)["paid_cents"] == 0
     assert len(cash.load()) == 2
+
+
+def test_lex_registra_una_volta_l_incasso_e_legge_il_saldo_nativo(invoice_receipts, tmp_path, monkeypatch):
+    from lex.http_registra_incasso import registra_incasso_http_payload as lex
+    from web import helpers
+    from web.services import clienti_visibilita, invoice_receipts_runtime, registro_letture_runtime
+
+    repo, cash, manager, invoice_id = invoice_receipts
+    app = Flask(__name__)
+    monkeypatch.setattr(helpers, "get_fatturazione", lambda: manager)
+    monkeypatch.setattr(clienti_visibilita, "cliente_visibile", lambda _: True)
+    monkeypatch.setattr(invoice_receipts_runtime, "current_invoice_receipts", lambda **_: repo)
+    monkeypatch.setattr(registro_letture_runtime, "percorso_registro", lambda: tmp_path / "letture.json")
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
+        richiesta = f"Registra un incasso per la parcella ID {invoice_id} di 250,45 euro in data 20/10/2026 tramite bonifico"
+        assert "La parcella non è accessibile" in lex(richiesta.replace(invoice_id, "inesistente"))["answer"]
+        assert "entro il residuo" in lex(richiesta.replace("250,45", "1500"))["answer"]
+        assert "data" in lex(richiesta.replace("20/10/2026", "31/10/2999"))["answer"].lower()
+        scheda, azioni = lex(richiesta)["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Importo", "value": "€ 250,45"} in scheda["fields"]
+        [conferma] = [azione["prompt"] for azione in azioni["items"]]
+        assert cash.load() == {}
+        assert "non corrisponde" in lex(conferma.replace("registrazione", "storno"))["answer"]
+        assert "Incasso registrato" in lex(conferma)["answer"]
+        assert "Incasso già registrato" in lex(conferma)["answer"]
+
+        lettura = f"Mostra gli incassi della parcella ID {invoice_id}"
+        saldo, incasso, _ = lex(lettura)["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Residuo", "value": "€ 749,55"} in saldo["fields"]
+        registro = repo.summary(invoice_id)
+        [movimento] = registro["receipts"]
+        assert registro["paid_cents"] == 25045 and registro["residual_cents"] == 74955
+        assert incasso["actions"][0]["prompt"].endswith(movimento["movement_id"])
+        assert "disponibili in 1 pagine" in lex(lettura + " pagina 2")["answer"]
+    [movimento_cassa] = cash.load().values()
+    assert movimento_cassa["parcella_id"] == invoice_id and movimento_cassa["importo"] == 250.45

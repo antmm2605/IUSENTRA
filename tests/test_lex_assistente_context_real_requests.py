@@ -5931,3 +5931,88 @@ def test_lex_conversione_pdfa_conserva_originale_e_blocca_documenti_firmati(tmp_
         assert versioni["title"] == documento.nome
         assert {client.get(riga["actions"][0]["href"]).data for riga in storico} == {originale, aggiornato, salvato_nel_frattempo}
         assert "già registrato" in lex(comando(documento))["answer"]
+
+
+def test_lex_salva_solo_la_bozza_fattura_confermata_per_il_fascicolo_esatto(tmp_path):
+    from urllib.parse import parse_qs, urlsplit
+
+    from pct.clienti import GestioneClienti, TipoCliente
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.fatturazione import GestioneFatturazione, StatoParcella
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(percorsi["STUDIO_DB"])
+
+    def anagrafica():
+        return GestioneClienti(db_path=percorsi["CLIENTI_DB"], studio_db=db)
+
+    def archivio_fatture():
+        return GestioneFatturazione(db_path=percorsi["FATTURAZIONE_DB"], studio_db=db)
+
+    cliente, = anagrafica().tutti()
+    omonimo = anagrafica().nuovo(TipoCliente.PERSONA_FISICA, nome=cliente.nome, cognome=cliente.cognome,
+                                codice_fiscale="MSCMRC81A01H501D")
+    fascicoli = GestioneFascicoli(db_path=percorsi["FASCICOLI_DB"], documents_dir=percorsi["FASCICOLI_DOCS"], studio_db=db)
+    milano = fascicoli.nuovo("Fascicolo Milano", TipoFascicolo.CIVILE, id_cliente=cliente.id,
+                             numero_rg="454", anno_rg=2026, tribunale="Tribunale di Milano")
+    roma = fascicoli.nuovo("Fascicolo Roma", TipoFascicolo.CIVILE, id_cliente=omonimo.id,
+                           numero_rg="454", anno_rg=2026, tribunale="Tribunale di Roma")
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            esito = client.post("/api/assistente/context", json={"question": domanda})
+            assert esito.status_code == 200
+            return esito.get_json()
+
+        modello = f"Prepara una proforma per il cliente ID {cliente.id} nel fascicolo ID {milano.id}"
+        voci = ' con voce "Studio atti" da 125,50 euro quantità 2 e voce "Visura" da 20 euro tipo spese'
+        assert "appartengono a schede diverse" in lex(modello.replace(milano.id, roma.id) + voci)["answer"]
+        assert "un importo positivo" in lex(modello + ' con voce "Studio atti" da 0 euro')["answer"]
+        assert "Conferma salvataggio" not in repr(lex(modello))
+        assert "Indica un solo cliente" in lex(f"Prepara una proforma per il cliente Marco Moscato{voci}")["answer"]
+        assert "un solo fascicolo" in lex(modello.replace(milano.id, "inesistente") + voci)["answer"]
+        assert "fino a cinque voci" in lex(modello + ' con voce "Studio" da 10 euro' + ' e voce "Studio" da 10 euro' * 5)["answer"]
+
+        def proponi():
+            scheda, azioni = lex(modello + voci)["lex_unified_chat"]["renderer_blocks"]
+            assert {"label": "Fascicolo", "value": milano.titolo} in scheda["fields"]
+            indirizzo = urlsplit(azioni["items"][0]["href"])
+            assert parse_qs(indirizzo.query) == {
+                "id_cliente": [cliente.id], "documento_operativo": ["PROFORMA"], "id_fascicolo": [milano.id],
+            }
+            assert {"label": "Studio atti", "value": "2 × € 125,50"} in scheda["fields"]
+            conferma = azioni["items"][1]
+            assert conferma["requires_confirmation"]
+            return conferma["prompt"]
+
+        incompleta = lex(proponi())
+        assert "dello studio nelle impostazioni" in incompleta["answer"] and not archivio_fatture().tutte()
+        impostazioni = "/api/v1/ui/impostazioni"
+        dati_studio = client.get(impostazioni).get_json()["studio"]
+        configurato = client.post(impostazioni + "/studio", json={
+            **dati_studio, "cf": "RSSMRA80A01H501U", "iban": "IT60X0542811101000000123456",
+        })
+        assert configurato.get_json()["ok"]
+
+        sospesa = proponi()
+        assert not archivio_fatture().tutte()
+        anagrafica().aggiorna(cliente.id, nome="Marco Carlo")
+        assert "sono cambiati" in lex(sospesa)["answer"]
+        assert not archivio_fatture().tutte()
+        conferma = proponi()
+        esito = lex(conferma)
+        assert "creata" in esito["answer"], esito["answer"]
+        [bozza] = archivio_fatture().tutte()
+        assert bozza.stato == StatoParcella.BOZZA and not bozza.sdi_data_invio
+        assert bozza.id_cliente == cliente.id and bozza.id_fascicolo == milano.id
+        assert bozza.dati_personalizzati["document"]["documento_operativo"] == "PROFORMA"
+        assert [(r.descrizione, r.quantita, r.prezzo_unitario, r.tipo) for r in bozza.voci] == [
+            ("Studio atti", 2, 125.50, "ONORARIO"), ("Visura", 1, 20, "SPESE"),
+        ]
+        [azione] = esito["lex_unified_chat"]["renderer_blocks"][0]["items"]
+        assert parse_qs(urlsplit(azione["href"]).query) == {"id_documento": [bozza.id]}
+        assert "non è più valida" in lex(conferma)["answer"]
+        assert [p.id for p in archivio_fatture().tutte()] == [bozza.id]

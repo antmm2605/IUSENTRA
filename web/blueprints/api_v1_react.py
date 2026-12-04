@@ -13650,7 +13650,7 @@ def fatturazione_nuova_page():
 
 @api_v1_react.post("/fatturazione/nuova")
 @_richiedi_auth
-def fatturazione_nuova_crea():
+def fatturazione_nuova_crea(*, dati_lex: dict | None = None):
     utente = g.get("utente_corrente")
     if not utente:
         return jsonify({
@@ -13667,9 +13667,12 @@ def fatturazione_nuova_crea():
             "item": None,
         }), 403
 
-    payload, error_response = _request_json_object()
-    if error_response is not None:
-        return error_response
+    if dati_lex is None:
+        payload, error_response = _request_json_object()
+        if error_response is not None:
+            return error_response
+    else:
+        payload = dati_lex
 
     id_preventivo = str(payload.get("id_preventivo") or "").strip()
     if id_preventivo:

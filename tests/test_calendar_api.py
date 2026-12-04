@@ -367,3 +367,42 @@ def test_lex_pagina_le_sincronizzazioni_del_calendario_con_account_e_filtro(tmp_
         assert "indica lo stato" in chat(comando.replace("non riuscite", "ignorati"))["answer"]
         successo = chat(f"Mostra le sincronizzazioni del calendario ID {completato['id']} stato completate")
         assert "Completato" in repr(successo) and completato["id"] in repr(successo)
+
+
+def test_lex_guida_i_fornitori_e_collega_una_sola_volta_il_calendario_demo(tmp_path):
+    from tests.test_applicazioni import _crea_operatore, _login
+
+    app = create_app(_cfg_web(tmp_path))
+    _crea_operatore(app)
+    with app.test_client() as client:
+        _login(client)
+
+        def chat(testo):
+            risposta = client.post("/api/assistente/context", json={"question": testo})
+            assert risposta.status_code == 200
+            return risposta.get_json()
+
+        def scheda(testo):
+            blocco, = chat(testo)["lex_unified_chat"]["renderer_blocks"]
+            return blocco
+
+        for nome, fornitore in (("Google Calendar", "google"), ("Microsoft 365", "microsoft")):
+            azioni = scheda(f"Collega {nome}")["actions"]
+            assert azioni[0]["href"] == f"/api/v1/ui/calendari/{fornitore}/avvia-collegamento"
+            assert azioni[1]["href"] == f"/impostazioni/calendario#collega-calendario-{fornitore}"
+        assert scheda("Collega Apple iCloud")["actions"][0]["href"].endswith("#collega-calendario-apple")
+        riservati = scheda("Mostra i link calendario per Google Calendar")["actions"]
+        assert {voce["href"].rsplit("-", 1)[-1] for voce in riservati} == {"agenda", "scadenze", "completo", "google"}
+
+        comando = "Collega il calendario di prova"
+        anteprima = scheda(comando)["actions"][0]
+        assert anteprima["requires_confirmation"]
+        indirizzo = "/api/v1/ui/calendari/accounts"
+        assert not any(voce["provider"] == "demo" for voce in client.get(indirizzo).get_json()["accounts"])
+        confermato = scheda(anteprima["prompt"])
+        demo, = [voce for voce in client.get(indirizzo).get_json()["accounts"] if voce["provider"] == "demo"]
+        assert {voce["label"]: voce["value"] for voce in confermato["fields"]}["ID account"] == demo["id"]
+        assert "non è più valida" in chat(anteprima["prompt"])["answer"]
+        ripetuto = scheda(comando)["actions"][0]["prompt"]
+        assert "già collegato" in chat(ripetuto)["answer"]
+        assert [voce["id"] for voce in client.get(indirizzo).get_json()["accounts"] if voce["provider"] == "demo"] == [demo["id"]]

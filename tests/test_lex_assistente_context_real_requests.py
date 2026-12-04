@@ -4716,6 +4716,31 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
         assert client.get(pdf["href"]).data == pdf_pec
         assert errato not in repr(seconda_con_pec)
 
+        ulteriori = {f"Sentenza {n}.pdf": pdf_sentenza("Palmi", f"Il giudice decide sulla domanda {n}")
+                     for n in range(8, 14)}
+        seconda_mail = EmailMessage()
+        seconda_mail["Subject"] = "Altre sentenze di collaudo"
+        seconda_mail.set_content("Testo del secondo messaggio.")
+        for nome, documento in ulteriori.items():
+            seconda_mail.add_attachment(documento, maintype="application", subtype="pdf", filename=nome)
+        fascicoli.aggiungi_documento(fascicolo.id, "Altra comunicazione.eml", TipoDocumento.ALTRO, seconda_mail.as_bytes())
+
+        indice = {}
+        for pagina in range(1, 4):
+            risultato = chiedi(f"{elenco} pagina {pagina}")
+            assert f"Pagina {pagina} di 3" in risultato["answer"]
+            raccolte = risultato["lex_unified_chat"]["renderer_blocks"]
+            for voce in raccolte:
+                if voce["type"] == "client_card":
+                    assert voce["title"] not in indice
+                    indice[voce["title"]] = voce
+        assert set(indice) == {*validi, *ulteriori, dalla_pec["title"]}
+        scheda = indice["Sentenza 13.pdf"]
+        visualizza = next(azione["prompt"] for azione in scheda["actions"] if azione["label"] == "Mostra il PDF")
+        ritrovata = chiedi(visualizza)
+        documento = next(voce for voce in ritrovata["lex_unified_chat"]["renderer_blocks"] if voce["type"] == "sentenza_pdf")
+        assert client.get(documento["href"]).data == ulteriori["Sentenza 13.pdf"]
+
         elenco_archivio = f"Elenca le sentenze archiviate del fascicolo ID {fascicolo.id}"
         assert "Non risultano sentenze archiviate" in chiedi(elenco_archivio)["answer"]
         for nome, documento in validi.items():

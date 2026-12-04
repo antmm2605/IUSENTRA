@@ -758,18 +758,29 @@ def sentenza_cliente_http_payload(
             allegati = []
             motivo_pec = ""
             if utente.ha_permesso("messaggi.leggi"):
-                from .sentenza_pec import sentenze_eml_fascicolo_verificate, sentenze_pec_verificate
+                from itertools import chain
+
+                from .sentenza_pec import iter_sentenze_eml_fascicolo_verificate, iter_sentenze_pec_verificate
                 from web.services.document_tools import DocumentToolError
 
                 try:
-                    allegati = sentenze_eml_fascicolo_verificate(gestore, fascicolo, impronta_scelta=impronta_allegato, cliente=cliente)
-                    if not impronta_allegato or not allegati:
-                        from hashlib import sha256
-
-                        per_impronta = {sha256(voce.dati).digest(): voce for voce in allegati}
-                        for voce in sentenze_pec_verificate(fascicolo, anno, impronta_scelta=impronta_allegato, cliente=cliente):
-                            per_impronta.setdefault(sha256(voce.dati).digest(), voce)
-                        allegati = list(per_impronta.values())
+                    viste = set()
+                    for voce in chain(
+                        iter_sentenze_eml_fascicolo_verificate(
+                            gestore, fascicolo, impronta_scelta=impronta_allegato, cliente=cliente,
+                        ),
+                        iter_sentenze_pec_verificate(
+                            fascicolo, anno, impronta_scelta=impronta_allegato, cliente=cliente,
+                        ),
+                    ):
+                        if voce.impronta in viste:
+                            continue
+                        viste.add(voce.impronta)
+                        if len(allegati) == 1:
+                            allegati[0] = allegati[0].metadati()
+                        allegati.append(voce.metadati() if allegati else voce)
+                        if impronta_allegato:
+                            break
                 except DocumentToolError as exc:
                     motivo_pec = str(exc)
             if not allegati:
@@ -786,7 +797,6 @@ def sentenza_cliente_http_payload(
                     return risposta(f"Non ho trovato una sentenza archiviata o un allegato PEC con intestazione verificabile per RG {numero}/{anno}.")
                 return risposta(f"Non ho trovato una sentenza archiviata nei fascicoli visibili del cliente per RG {numero}/{anno}.")
             if len(allegati) > 1 or (solo_allegati and not sintesi):
-                from hashlib import sha256
                 from .http_depositi_portale import _scheda
 
                 per_pagina = _SENTENZE_PER_PAGINA
@@ -797,7 +807,7 @@ def sentenza_cliente_http_payload(
                 offset = (pagina - 1) * per_pagina
                 schede = []
                 for allegato in allegati[offset:offset + per_pagina]:
-                    impronta = sha256(allegato.dati).hexdigest()
+                    impronta = allegato.impronta
                     riferimento = f"sentenza allegata con impronta {impronta} del fascicolo id {fascicolo.id}"
                     fonte_allegato = "EML archiviato" if allegato.href.startswith("/fascicoli/") else "PEC"
                     campi = [
@@ -834,9 +844,7 @@ def sentenza_cliente_http_payload(
             }, {
                 "label": "Scarica la sentenza originale", "kind": "download", "href": allegato.download_href,
             }]
-            from hashlib import sha256
-
-            impronta = sha256(dati).hexdigest()
+            impronta = allegato.impronta
             scelta = f"sentenza allegata con impronta {impronta} del fascicolo id {fascicolo.id}"
             if allegato.href.startswith("/fascicoli/"):
                 descrizione_fonte = "nell’EML archiviato"

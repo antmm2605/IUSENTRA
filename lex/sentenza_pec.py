@@ -3,7 +3,8 @@ from __future__ import annotations
 
 import hashlib
 import re
-from dataclasses import dataclass
+from collections.abc import Iterator
+from dataclasses import dataclass, replace
 from urllib.parse import quote
 
 
@@ -14,8 +15,12 @@ class SentenzaPec:
     messaggio_href: str
     dati: bytes
     totale: int
-    prima: object
+    prima: object | None
+    impronta: str
     riscontro_parte: str = "non_evidenziato"
+
+    def metadati(self) -> SentenzaPec:
+        return replace(self, dati=b"", prima=None)
 
     @property
     def download_href(self) -> str:
@@ -27,7 +32,9 @@ def _nome_sentenza(nome: str) -> bool:
     return nome.casefold().endswith((".pdf", ".p7m")) and bool(re.search(r"(?<![a-z])sentenz[ae]", nome, re.I))
 
 
-def _verifica_pdf(fascicolo, nome: str, dati: bytes, href: str, messaggio_href: str, *, cliente=None) -> SentenzaPec | None:
+def _verifica_pdf(
+    fascicolo, nome: str, dati: bytes, href: str, messaggio_href: str, impronta: str, *, cliente=None,
+) -> SentenzaPec | None:
     from pct.pec_case_identity import document_case_identity_evidence
     from web.services.document_ocr_documento import conta_pagine, riconosci_pagina
     from web.services.document_tools import DocumentToolError
@@ -45,17 +52,19 @@ def _verifica_pdf(fascicolo, nome: str, dati: bytes, href: str, messaggio_href: 
     riscontro = riscontro_parte_sentenza(testo, fascicolo, cliente)
     if riscontro["conflitto"]:
         return None
-    return SentenzaPec(nome, href, messaggio_href, dati, totale, prima, riscontro["stato"])
+    return SentenzaPec(nome, href, messaggio_href, dati, totale, prima, impronta, riscontro["stato"])
 
 
-def sentenze_eml_fascicolo_verificate(gestore, fascicolo, *, impronta_scelta: str = "", cliente=None) -> list[SentenzaPec]:
+def iter_sentenze_eml_fascicolo_verificate(
+    gestore, fascicolo, *, impronta_scelta: str = "", cliente=None,
+) -> Iterator[SentenzaPec]:
     from pct.document_crypto import ChiaveDocumentiMancante, decrypt_doc
     from pct.email_client import GestioneEmailRicevute
     from web.bootstrap.fascicoli_document_helpers import percorso_documento_lettura
     from web.services.document_ocr_documento import MAX_DOCUMENTO_BYTES
     from web.services.react_email_bridge import fascicolo_email_archiviate
 
-    risultati = {}
+    uniche: set[str] = set()
     for messaggio in fascicolo_email_archiviate(fascicolo):
         try:
             percorso = percorso_documento_lettura(gestore, fascicolo.id, messaggio["id"])
@@ -71,18 +80,20 @@ def sentenze_eml_fascicolo_verificate(gestore, fascicolo, *, impronta_scelta: st
             nome, dati, impronta = allegato["nome"], allegato["data"], allegato["sha256"]
             if impronta_scelta and impronta != impronta_scelta:
                 continue
-            if impronta in risultati or not _nome_sentenza(nome) or not dati.startswith(b"%PDF-"):
+            if impronta in uniche or not _nome_sentenza(nome) or not dati.startswith(b"%PDF-"):
                 continue
             href = f"{base}/allegati-eml/{indice}?impronta={impronta}"
-            verificato = _verifica_pdf(fascicolo, nome, dati, href, messaggio["href"], cliente=cliente)
+            verificato = _verifica_pdf(fascicolo, nome, dati, href, messaggio["href"], impronta, cliente=cliente)
             if verificato and re.search(r"\bsentenza\b", "\n".join(verificato.prima.paragraphs)[:6000], re.I):
-                risultati[impronta] = verificato
-                if impronta_scelta or len(risultati) == 8:
-                    return list(risultati.values())
-    return list(risultati.values())
+                uniche.add(impronta)
+                yield verificato
+                if impronta_scelta:
+                    return
 
 
-def sentenze_pec_verificate(fascicolo, anno: int, *, impronta_scelta: str = "", cliente=None) -> list[SentenzaPec]:
+def iter_sentenze_pec_verificate(
+    fascicolo, anno: int, *, impronta_scelta: str = "", cliente=None,
+) -> Iterator[SentenzaPec]:
     from pct.notifiche_legali import _email_is_from_office, _email_is_pct_deposit_receipt, _email_matches_fascicolo
     from web.blueprints.api_v1_react import _tenant_runtime_label
     from web.services.document_ocr_documento import MAX_DOCUMENTO_BYTES
@@ -105,7 +116,7 @@ def sentenze_pec_verificate(fascicolo, anno: int, *, impronta_scelta: str = "", 
             raise DocumentToolError("Troppe PEC candidate per verificare in modo univoco la sentenza.")
     from pct.email_client import EmailRicevuta
 
-    risultati = {}
+    uniche: set[str] = set()
     for messaggio in messaggi:
         if not (_email_matches_fascicolo(messaggio, fascicolo) and _email_is_from_office(messaggio)):
             continue
@@ -127,13 +138,13 @@ def sentenze_pec_verificate(fascicolo, anno: int, *, impronta_scelta: str = "", 
             if not dati or len(dati) > MAX_DOCUMENTO_BYTES:
                 continue
             impronta = hashlib.sha256(dati).hexdigest()
-            if impronta in risultati or (impronta_scelta and impronta != impronta_scelta):
+            if impronta in uniche or (impronta_scelta and impronta != impronta_scelta):
                 continue
             href_messaggio = f"/email/messaggio/{quote(str(email.id), safe='')}"
             href = f"{allegato['viewHref']}?impronta={impronta}"
-            verificato = _verifica_pdf(fascicolo, nome, dati, href, href_messaggio, cliente=cliente)
+            verificato = _verifica_pdf(fascicolo, nome, dati, href, href_messaggio, impronta, cliente=cliente)
             if verificato:
-                risultati[impronta] = verificato
-                if impronta_scelta or len(risultati) == 8:
-                    return list(risultati.values())
-    return list(risultati.values())
+                uniche.add(impronta)
+                yield verificato
+                if impronta_scelta:
+                    return

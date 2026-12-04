@@ -1336,6 +1336,19 @@ def test_collaboratori_lex_verifica_visibilita_e_gestione_del_fascicolo(monkeypa
         pratica = collaboratori_http_payload(domanda)
         assert pratica["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["href"] == "/fascicoli/F1#collaboratori-fascicolo"
 
+        condivisioni.collaboratori_fascicolo = lambda _: [
+            SimpleNamespace(**{**vars(accesso), "id_utente": f"U{i}", "nome_completo": f"Collaboratore {i}"})
+            for i in range(10)
+        ]
+        prima = collaboratori_http_payload(domanda)["lex_unified_chat"]["renderer_blocks"]
+        assert [blocco["title"] for blocco in prima[:-1]] == [f"Collaboratore {i}" for i in range(8)]
+        avanti = prima[-1]["items"][1]
+        assert avanti["prompt"] == "Mostra i collaboratori del fascicolo ID F1 pagina 2"
+        seconda = collaboratori_http_payload(avanti["prompt"])["lex_unified_chat"]["renderer_blocks"]
+        assert [blocco["title"] for blocco in seconda[:-1]] == ["Collaboratore 8", "Collaboratore 9"]
+        assert seconda[-1]["items"][1]["prompt"] == "Mostra i collaboratori del fascicolo ID F1 pagina 1"
+        assert "disponibili in 2 pagine" in collaboratori_http_payload(domanda + " pagina 3")["answer"]
+
 
 def test_indirizzi_italiani_ed_esteri_distinguono_cap_provincia_e_nazione():
     from lex.http_modifica_recapito import _prepara_indirizzo

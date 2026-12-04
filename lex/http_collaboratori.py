@@ -149,6 +149,10 @@ def collaboratori_http_payload(question: str, fascicolo_id: str = "") -> dict | 
             campi.append({"label": "Stato", "value": "In scadenza"})
         blocchi.append({"type": "client_card", "title": voce["name"], "fields": campi})
     testo = f"Collaboratori registrati {len(collaboratori)} per «{titolo}». Pagina {pagina} di {totale}."
-    if pagina < totale:
-        testo += f" Per continuare, ripeti la richiesta con «pagina {pagina + 1}»."
+    ambito = f"del fascicolo ID {fascicolo.id}" if per_fascicolo else f"della cartella cliente ID {cliente.id}"
+    for etichetta, numero in (("Pagina precedente", pagina - 1), ("Pagina successiva", pagina + 1)):
+        if 1 <= numero <= totale:
+            fonte["items"].append({
+                "label": etichetta, "prompt": f"Mostra i collaboratori {ambito} pagina {numero}",
+            })
     return risposta(testo, [*blocchi, fonte])

@@ -4827,7 +4827,7 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
         assert "rigetta la domanda" not in testo
         assert "Ultima pagina" in chiedi(elenco + " pagina 3")["answer"]
 
-        from pct.email_client import EmailRicevuta
+        from pct.email_client import EmailRicevuta, GestioneEmailRicevute
         from web.services.email_storage_runtime import create_email_mailbox
 
         pdf_pec = pdf_sentenza("Palmi", "La domanda depositata via PEC è accolta")
@@ -4866,7 +4866,19 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
                 )
             casella._salva()
 
-        seconda_con_pec = chiedi(elenco + " pagina 2")
+        percorso_originale = GestioneEmailRicevute.percorso_allegato
+        percorsi_in_transito = []
+
+        def percorso_durante_riordino(casella, email, indice):
+            if email.id == "pec-esatta":
+                percorsi_in_transito.append(email.id)
+                return tmp_path / "allegato-spostato.pdf"
+            return percorso_originale(casella, email, indice)
+
+        with monkeypatch.context() as riordino:
+            riordino.setattr(GestioneEmailRicevute, "percorso_allegato", percorso_durante_riordino)
+            seconda_con_pec = chiedi(elenco + " pagina 2")
+        assert percorsi_in_transito == ["pec-esatta"]
         schede = seconda_con_pec["lex_unified_chat"]["renderer_blocks"]
         dalla_pec, = [voce for voce in schede if voce.get("title", "").startswith("Sentenza PEC")]
         assert {voce["label"]: voce["value"] for voce in dalla_pec["fields"]}["Provenienza"] == "PEC"

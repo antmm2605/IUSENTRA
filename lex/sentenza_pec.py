@@ -179,10 +179,19 @@ def iter_sentenze_pec_verificate(
             info = email.allegati[indice]
             if gestore._size_allegato_info(info) > MAX_DOCUMENTO_BYTES:
                 continue
-            percorso = gestore.percorso_allegato(email, indice)
-            if percorso and percorso.stat().st_size > MAX_DOCUMENTO_BYTES:
+            try:
+                percorso = gestore.percorso_allegato(email, indice)
+                if percorso and percorso.stat().st_size > MAX_DOCUMENTO_BYTES:
+                    continue
+            except FileNotFoundError:
+                # L'archiviazione della casella può spostare l'allegato nel frattempo.
+                pass
+            except OSError:
                 continue
-            dati = gestore.leggi_allegato(email, indice)
+            try:
+                dati = gestore.leggi_allegato(email, indice)
+            except OSError:
+                continue
             if not dati or len(dati) > MAX_DOCUMENTO_BYTES:
                 continue
             impronta = hashlib.sha256(dati).hexdigest()

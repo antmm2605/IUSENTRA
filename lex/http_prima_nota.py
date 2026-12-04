@@ -5,12 +5,11 @@ import json
 import re
 import secrets
 import time
-from datetime import date
 from urllib.parse import quote, urlencode
 
 from .conferme_operazioni import TTL, crea_conferma, percorso_conferma
 from .formatting.ui_payloads import direct_answer_payload
-from .periodo_consultazione import PERIODO, leggi_periodo
+from .periodo_consultazione import estrai_periodo_con_limiti
 
 _RICHIESTA = re.compile(
     r"(?:mostra(?:mi)?|elenca(?:mi)?|consulta|apri|qual è)\s+(?:"
@@ -59,12 +58,10 @@ def prima_nota_http_payload(question: str) -> dict | None:
     pagina = _PAGINA.search(coda) if richiesta else None
     coda = coda[:pagina.start()] if pagina else coda
     intervallo, *criteri = coda.split(";")
-    periodo = PERIODO.fullmatch(intervallo.rstrip())
-    if intervallo.strip() and not periodo and not esporta:
-        return None
 
     from flask import current_app, g, session
     from pct.formatting import format_date_it
+    from pct.ora_italiana import oggi_roma
     from web.services.react_prima_nota_bridge import build_react_prima_nota_payload, opzioni_prima_nota
 
     def risposta(testo: str, blocchi: list[dict] | None = None) -> dict:
@@ -77,21 +74,24 @@ def prima_nota_http_payload(question: str) -> dict | None:
     if not utente or not utente.ha_permesso("fatturazione.leggi"):
         return risposta("Il profilo attivo non consente di consultare la Prima nota.")
 
-    if esporta and intervallo.strip() and not periodo:
-        return risposta("Indica il periodo come «dal 01/10/2026 al 31/10/2026» oppure chiedi l’intero registro.")
-
     if (storno or conferma_storno) and not utente.ha_permesso("fatturazione.scrivi"):
         return risposta("Il profilo attivo non consente di stornare movimenti in Prima nota.")
 
     filtri = {}
-    if periodo:
+    if intervallo.strip():
         try:
-            dal, al = leggi_periodo(periodo, date.today())
+            periodo = estrai_periodo_con_limiti(intervallo.rstrip(), oggi_roma())
         except ValueError:
             return risposta("Indica date valide per consultare la Prima nota.")
-        if al < dal:
+        if periodo is None or periodo[0] != 0:
+            return risposta("Indica il periodo, una data iniziale o una data finale per esportare il registro.") if esporta else None
+        _, dal, al = periodo
+        if dal and al and al < dal:
             return risposta("La data iniziale deve precedere o coincidere con quella finale.")
-        filtri.update(dal=dal.isoformat(), al=al.isoformat())
+        if dal:
+            filtri["dal"] = dal.isoformat()
+        if al:
+            filtri["al"] = al.isoformat()
     tipo = (comando["tipo"] or "").casefold().rpartition(" ")[2] if comando else ""
     if tipo in {"incassi", "pagamenti"}:
         filtri["tipo"] = {"incassi": "INCASSO", "pagamenti": "PAGAMENTO"}[tipo]
@@ -114,7 +114,8 @@ def prima_nota_http_payload(question: str) -> dict | None:
         href = "/prima-nota/esporta.csv"
         if filtri:
             href += "?" + urlencode(filtri)
-        periodo_export = f"dal {format_date_it(filtri['dal'])} al {format_date_it(filtri['al'])}" if periodo else "per tutte le date"
+        limiti = [(nome, filtri[nome]) for nome in ("dal", "al") if nome in filtri]
+        periodo_export = " ".join(f"{nome} {format_date_it(data)}" for nome, data in limiti) or "per tutte le date"
         oggetto = {"incassi": "gli incassi", "pagamenti": "i pagamenti"}.get(tipo, "i movimenti")
         return risposta(f"Scarica il CSV con {oggetto} della Prima nota {periodo_export}.", [{
             "type": "actions", "title": "Esportazione Prima nota",

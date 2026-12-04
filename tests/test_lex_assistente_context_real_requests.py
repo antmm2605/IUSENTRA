@@ -2688,6 +2688,26 @@ def test_assistente_registra_movimento_manual_prima_nota(tmp_path: Path):
         csv = client.get(collegamento)
         assert csv.status_code == 200 and csv.mimetype == "text/csv"
         assert "Prova Lex" in csv.get_data(as_text=True)
+
+        from urllib.parse import parse_qs, urlsplit
+
+        for limite, chiave, valore in (
+            ("dal 21/10/2026", "dal", "2026-10-21"),
+            ("fino al 21/10/2026", "al", "2026-10-21"),
+        ):
+            lista = chat(f"Mostra gli incassi in prima nota {limite}; categoria onorari")
+            blocchi = lista["lex_unified_chat"]["renderer_blocks"]
+            voce = next(blocco for blocco in blocchi if "Prova Lex" in blocco.get("title", ""))
+            assert {"label": "ID movimento", "value": movimento["id"]} in voce["fields"]
+            esporta = chat(f"Esporta gli incassi in prima nota {limite}; categoria onorari")
+            href = esporta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+            parametri = parse_qs(urlsplit(href).query)
+            assert parametri[chiave] == [valore]
+            assert ({"dal", "al"} & parametri.keys()) == {chiave}
+            dati = client.get(href)
+            assert dati.status_code == 200 and dati.mimetype == "text/csv"
+            assert dati.get_data() == csv.get_data()
+        assert "Non risultano movimenti" in chat("Mostra gli incassi in prima nota fino al 20/10/2026")["answer"]
         assert "1 pagine" in chat(f"Mostra gli incassi in prima nota {periodo} pagina 2")["answer"]
         assert "Non risultano movimenti" in chat(f"Mostra i pagamenti in prima nota {periodo}")["answer"]
         assert "movimenti da riconciliare" in repr(chat("Mostra i movimenti da riconciliare in prima nota").get("lex_unified_chat"))

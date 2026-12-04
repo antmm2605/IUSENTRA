@@ -147,7 +147,7 @@
     "lex/http_preferenze_automazioni.py": "ee2733be8d7ff0b5c1135067ee87d4151fe265b65437083cee1ef12baa2be596",
     "lex/http_prepara_deposito_regia.py": "798e1b0f35a78705b0fb2f015fce9743326211195356fdf2fdd5b3f902792b6c",
     "lex/http_preventivo.py": "57deb35fd0d7aab20762b3ec11dec625a13275992bfa38ea53c41fbcf5ed3607",
-    "lex/http_prima_nota.py": "6a82db2759c83a3adff37ce598a8def79c590107636925d27260ca64f44ff8f0",
+    "lex/http_prima_nota.py": "3239e5a0678839f459ae86a143283d2ef6f2f32fc0d6ac47f6f4f29d4bf43928",
     "lex/http_priorita_studio.py": "e88bacd13ef47d374ffdb2de4b9feedc3efc18d1a3be056fc7f7203f64940cf2",
     "lex/http_privacy_portale_cliente.py": "fa3c6faa84b498b0d218140077d7d6e21a59e088d7c53cc9de2f60b29ca57deb",
     "lex/http_procedimenti_cliente.py": "6b53f5d9a5d6882a7a97e9171e7be88c385628076432bb7dc8dfa0721690050f",

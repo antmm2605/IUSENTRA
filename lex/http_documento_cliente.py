@@ -189,18 +189,25 @@ def _sintesi_documento(
 ) -> tuple[str, list[dict]]:
     from pct.document_intelligence.extraction import extract_text_from_document
     from web.services.document_ocr_documento import conta_pagine, riconosci_pagina
+    from web.services.document_tools import DocumentToolError
 
     if ultima is not None and (ultima < prima or ultima - prima + 1 > _MAX_PAGINE_SINTESI):
         return f"Indica un intervallo valido di massimo {_MAX_PAGINE_SINTESI} pagine.", []
     suffisso = Path(nome).suffix.casefold()
     avvisi = []
     testi = {}
+    primo_errore = None
     if data.startswith(b"%PDF-") or suffisso in _PAGINE_NATIVE or nome.casefold().endswith(".pdf.p7m"):
         nome_lettura = nome + ".pdf" if data.startswith(b"%PDF-") and suffisso != ".pdf" else nome
         totale = conta_pagine(data, nome_lettura)
         fine = min(ultima or prima + _MAX_PAGINE_SINTESI - 1, totale)
         for numero in range(prima, fine + 1):
-            pagina = riconosci_pagina(data, nome_lettura, numero)
+            try:
+                pagina = riconosci_pagina(data, nome_lettura, numero)
+            except DocumentToolError as exc:
+                if primo_errore is None:
+                    primo_errore = exc
+                continue
             testi[numero] = "\n".join(pagina.paragraphs)
             if pagina.origine == "ocr":
                 avvisi.append(f"Pagina {numero} letta con OCR. Verifica gli estratti sull’originale.")
@@ -221,8 +228,12 @@ def _sintesi_documento(
         avvisi.append("Pagine senza testo estratto. " + ", ".join(mancanti) + ".")
     estratti = _estratti_per_sintesi([(numero, testi.get(numero, "")) for numero in range(prima, fine + 1)])
     if not estratti:
+        if primo_errore is not None:
+            raise primo_errore
         return "Il lettore non ha restituito testo sufficiente per una sintesi.", []
     testo = f"Sintesi per estratti di «{nome}», da pagina {prima} a pagina {fine} su {totale}."
+    if mancanti:
+        testo += " La lettura testuale è parziale."
     blocchi = [{"type": "document_text", "title": "Sintesi per estratti", "subtitle": nome,
                 "text": "\n\n".join(estratti), "items": avvisi}]
     if fine < totale:

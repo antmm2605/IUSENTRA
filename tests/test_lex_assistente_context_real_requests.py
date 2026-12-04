@@ -970,6 +970,12 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
                 "per il cliente Marco Moscato"
             )
             parziale = verifica_file(domanda)
+            documento = verifica_file(f"Sintetizza il documento ID {doc_terza.id} nel fascicolo ID {terza.id}")
+        assert "lettura testuale è parziale" in documento["answer"]
+        testo_documento, fonte_documento = documento["lex_unified_chat"]["renderer_blocks"]
+        assert "Pagina 3" in testo_documento["text"] and "dichiara inammissibile il ricorso" in testo_documento["text"]
+        assert "Pagine senza testo estratto. 2." in testo_documento["items"]
+        assert client.get(fonte_documento["items"][0]["href"]).data == originale_terza
         assert "lettura testuale è parziale" in parziale["answer"]
         estratto, *_, fonti = parziale["lex_unified_chat"]["renderer_blocks"]
         assert "2 pagine lette su 3" in estratto["subtitle"]

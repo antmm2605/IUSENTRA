@@ -226,7 +226,7 @@ def modifica_account_utente_http_payload(question: str) -> dict | None:
         r"(?:modifica|aggiorna) (?:il )?profilo dell['’]utente (?:id )?([\w.@-]{1,160})"
         r"\s*[;\n]\s*(.+)", question.strip(), re.I | re.S,
     )
-    conferma = re.fullmatch(r"conferma (?:stato account|ruolo utente|profilo utente) studio ([a-f0-9]{24})", question.strip(), re.I)
+    conferma = re.fullmatch(r"conferma (stato account|ruolo utente|profilo utente) studio ([a-f0-9]{24})", question.strip(), re.I)
     if not (richiesta or richiesta_ruolo or richiesta_profilo or conferma):
         return None
 
@@ -260,10 +260,11 @@ def modifica_account_utente_http_payload(question: str) -> dict | None:
         return [voce.ruolo.value, bool(voce.attivo), voce.nome_completo, voce.email]
 
     if conferma:
-        percorso = percorso_conferma(ambito, conferma[1].casefold())
+        percorso = percorso_conferma(ambito, conferma[2].casefold())
         try:
             dati = json.loads(percorso.read_text(encoding="utf-8"))
-            if dati["contesto"] != contesto or time.time() - dati["creato"] > TTL:
+            if (dati["contesto"] != contesto or time.time() - dati["creato"] > TTL
+                    or dati.get("oggetto") != conferma[1].casefold()):
                 return risposta("La conferma non è più valida.")
             percorso.unlink()
         except FileNotFoundError:

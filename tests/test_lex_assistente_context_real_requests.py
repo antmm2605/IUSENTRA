@@ -4048,6 +4048,8 @@ def test_assistente_disabilita_e_riattiva_utente_con_conferma(tmp_path: Path):
             proposta = chiedi(f"{verbo} l’utente {account.username}")
             comando = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
             assert stato() is not atteso
+            assert "conferma non è più valida" in chiedi(comando.replace("stato account", "ruolo utente"))["answer"]
+            assert stato() is not atteso
             assert "Stato account aggiornato" in chiedi(comando)["answer"]
             assert stato() is atteso
             assert "conferma non è più valida" in chiedi(comando)["answer"]
@@ -4067,6 +4069,9 @@ def test_assistente_disabilita_e_riattiva_utente_con_conferma(tmp_path: Path):
         )["answer"]
 
         richiesta = f"Modifica il profilo dell’utente {account.username}; nome completo = Anna Riva"
+        assert "Indica un indirizzo email valido" in chiedi(richiesta + "; email = errato")["answer"]
+        assert "Indica una sola volta" in chiedi(richiesta + "; nome completo = Altro nome")["answer"]
+        assert "nome completo = valore" in chiedi(richiesta + "; ruolo = avvocato")["answer"]
         proposta = chiedi(richiesta)
         comando = proposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
         assert client.post(f"/api/v1/ui/utenti/{account.id}/profilo", json={

@@ -334,6 +334,14 @@ body.support-customer-page--fullscreen {
 
 /* Tablet e telefono */
 
+.iu-support-customer__advanced--active {
+  position: sticky;
+  top: 8px;
+  z-index: 2;
+  border-color: #9a3412;
+  background: #fff7ed;
+}
+
 @media (max-width: 860px) {
   .iu-support-customer {
     padding: 12px;

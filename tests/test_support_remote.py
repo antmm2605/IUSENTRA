@@ -137,13 +137,13 @@ def test_support_pc_agent_http_arm_execute_and_reject_wrong_token():
     thread.start()
     base = f"http://127.0.0.1:{server.server_address[1]}"
 
-    def request(path: str, payload: dict | None = None) -> tuple[int, dict]:
+    def request(path: str, payload: dict | None = None, *, origin="http://127.0.0.1:8080") -> tuple[int, dict]:
         data = None if payload is None else json.dumps(payload).encode("utf-8")
         req = urllib.request.Request(
             f"{base}{path}",
             data=data,
             method="POST" if payload is not None else "GET",
-            headers={"Content-Type": "application/json", "Origin": "http://127.0.0.1:8080"},
+            headers={"Content-Type": "application/json", **({"Origin": origin} if origin else {})},
         )
         try:
             with urllib.request.urlopen(req, timeout=3) as response:  # noqa: S310 - localhost test
@@ -155,6 +155,11 @@ def test_support_pc_agent_http_arm_execute_and_reject_wrong_token():
         status_code, status = request("/status")
         assert status_code == 200
         assert status["agent"] == "IUSENTRA Support Remote Agent"
+
+        for origin in ("", "https://esempio.invalid"):
+            assert request("/arm", {}, origin=origin)[0] == 403
+            assert request("/execute", {}, origin=origin)[0] == 403
+            assert request("/screenshot", {}, origin=origin)[0] == 403
 
         arm_code, arm = request("/arm", {"session_id": "sessione-http-test", "token": "segreto"})
         assert arm_code == 200
@@ -439,8 +444,7 @@ def test_support_remote_studio_user_can_request_assistance_from_studio(tmp_path:
         payload = request_response.get_json()
         public_id = payload["session"]["public_id"]
         client_token = payload["session"]["client_token"]
-        join_page = client.get(f"/support/join/{client_token}?_legacy=1")
-        join_page_react = client.get(f"/support/join/{client_token}")
+        join_page = client.get(f"/support/join/{client_token}")
 
         with client.session_transaction() as session_tx:
             session_tx.clear()
@@ -483,20 +487,10 @@ def test_support_remote_studio_user_can_request_assistance_from_studio(tmp_path:
     assert join_page.status_code == 200
     join_html = join_page.get_data(as_text=True)
     assert "Assistenza remota con consenso esplicito" in join_html
-    assert "Richiesta visualizzata dal SUPERADMIN" in join_html
-    assert 'id="customerFullscreenBtn"' in join_html
-    assert 'id="compactChatBtn"' in join_html
-    assert 'id="localAgentPreview"' not in join_html
-    assert 'id="localPreview"' not in join_html
-    assert 'id="customerScreenPanel"' in join_html
-    assert 'id="customerChatPanel">\n        <div class="card-header fw-semibold">\n          <i class="bi bi-chat-dots' in join_html
-    assert 'id="startBtn" type="button" disabled' in join_html
-    assert "support-customer-shell--fullscreen" in join_html
-    assert "support-customer-chat--compact" in join_html
-    assert join_page_react.status_code == 200
-    join_react_html = join_page_react.get_data(as_text=True)
-    assert 'id="support-customer-react-root" data-support-customer-room="1"' in join_react_html
-    assert 'id="startBtn"' not in join_react_html
+    assert 'id="support-customer-react-root" data-support-customer-room="1"' in join_html
+    assert '"status": "waiting_operator"' in join_html
+    assert '"advanced_control_approved": false' in join_html
+    assert 'id="startBtn"' not in join_html
     assert console.status_code == 200
     console_html = console.get_data(as_text=True)
     assert "Panoramica dello studio" in console_html
@@ -719,16 +713,15 @@ def test_support_remote_closed_customer_link_is_read_only(tmp_path: Path):
             f"/support/api/{public_id}/close?role=operator",
             json={},
         )
-        join_page = client.get(f"/support/join/{client_token}?_legacy=1")
         join_page_react = client.get(f"/support/join/{client_token}")
+        start_response = client.post(
+            f"/support/api/{public_id}/start?role=client",
+            headers={"X-Support-Token": client_token},
+            json={},
+        )
 
-    html = join_page.get_data(as_text=True)
     assert close_response.status_code == 200
-    assert join_page.status_code == 200
-    assert "Sessione conclusa" in html
-    assert "Questo link appartiene a una sessione già chiusa" in html
-    assert 'id="startBtn" type="button" disabled' in html
-    assert '"closed": true' in html
+    assert start_response.status_code == 409
     react_html = join_page_react.get_data(as_text=True)
     assert join_page_react.status_code == 200
     assert 'id="support-customer-react-root"' in react_html
@@ -757,14 +750,27 @@ def test_support_remote_pc_control_request_does_not_require_external_template(tm
         operator_room = client.get(f"/support/operatore/{public_id}")
         assert operator_room.status_code == 200
 
+        client_endpoint = f"/support/api/{public_id}/escalation?role=client"
+        token_header = {"X-Support-Token": payload["session"]["client_token"]}
+        assert client.post(client_endpoint, json={"action": "approve"}, headers=token_header).status_code == 409
         request_response = client.post(
             f"/support/api/{public_id}/escalation?role=operator",
             json={"action": "request"},
         )
         approve_response = client.post(
-            f"/support/api/{public_id}/escalation?role=client&token={payload['session']['client_token']}",
+            client_endpoint,
             json={"action": "approve"},
+            headers=token_header,
         )
+        revoked = client.post(client_endpoint, json={"action": "reject"}, headers=token_header)
+        assert revoked.status_code == 200
+        assert revoked.get_json()["session"]["advanced_control_approved"] is False
+        assert revoked.get_json()["session"]["advanced_control_requested"] is False
+        assert client.post(client_endpoint, json={"action": "approve"}, headers=token_header).status_code == 409
+        assert client.post(f"/support/api/{public_id}/close?role=operator", json={}).status_code == 200
+        assert client.post(
+            f"/support/api/{public_id}/escalation?role=operator", json={"action": "request"}
+        ).status_code == 409
 
     assert request_response.status_code == 200
     assert request_response.get_json()["session"]["advanced_control_requested"] is True
@@ -801,14 +807,14 @@ def test_support_remote_operator_room_has_full_screen_control_panel(tmp_path: Pa
     operator_component = Path("frontend/src/components/SupportOperatorRoom.tsx").read_text(encoding="utf-8")
     assert "Stanza operatore" in operator_component
     assert "Richiedi controllo PC" in operator_component
-    assert "Local Signer aggiornato o agente IUSENTRA Assistenza" in operator_component
-    assert "Schermo cliente condiviso tramite Local Signer o agente locale" in operator_component
+    assert "il cliente deve scegliere «Condividi desktop» e autorizzare il controllo" in operator_component
+    assert 'id="remoteAgentFrame"' in operator_component
     assert 'id="remoteAudio"' in operator_component
     assert 'id="operatorMuteMicBtn"' in operator_component
     assert "Muta microfono" in operator_component
 
 
-def test_support_remote_pc_control_scripts_use_browser_screen_and_local_signer_fallback():
+def test_support_remote_pc_control_requires_the_agent_desktop():
     operator_script = Path("web/static/js/support_operator_room.js").read_text(encoding="utf-8")
     agent_source = Path("pct/support_remote.py").read_text(encoding="utf-8")
     local_signer = Path("tools/local_signer.py").read_text(encoding="utf-8")
@@ -818,6 +824,7 @@ def test_support_remote_pc_control_scripts_use_browser_screen_and_local_signer_f
     assert "remoteDisplayedRect" in operator_script
     assert "remoteFrameMeta" in operator_script
     assert "remoteFrameMeta = {" in operator_script
+    assert "controlApproved && clientConnected && !sessionClosed && remoteDisplayedRect()" in operator_script
     assert 'pc.addTransceiver("audio", { direction: "recvonly" })' in operator_script
     assert 'pc.addTransceiver("video", { direction: "recvonly" })' in operator_script
     assert 'const remoteAudio = $("remoteAudio")' in operator_script

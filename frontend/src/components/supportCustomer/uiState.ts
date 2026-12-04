@@ -70,5 +70,5 @@ export function takeChargeVisible(state: SupportCustomerViewState): boolean {
 }
 
 export function advancedBannerVisible(state: SupportCustomerViewState): boolean {
-  return !state.sessionClosed && state.advancedRequested
+  return !state.sessionClosed && (state.advancedRequested || state.advancedActive)
 }

@@ -1,5 +1,5 @@
 import type { LocalSupportAgent } from './localAgent'
-import { errorMessage, errorName } from './mediaCapture'
+import { errorMessage } from './mediaCapture'
 import type { SupportRealtimeMessage } from './types'
 
 /**
@@ -20,7 +20,6 @@ type AgentScreenRelayOptions = {
   token: string
   send: (message: SupportRealtimeMessage) => boolean
   onStatus: (text: string) => void
-  onNotice: (text: string) => void
   isClosed: () => boolean
 }
 
@@ -37,6 +36,7 @@ export function agentScreenIntervalMs(controlArmed: boolean): number {
 export class AgentScreenRelay {
   private screenArmed = false
   private controlArmed = false
+  private lastFrameAt = 0
   private timer: number | null = null
   private readonly options: AgentScreenRelayOptions
 
@@ -63,6 +63,9 @@ export class AgentScreenRelay {
         ...this.credentials(),
         ...agentScreenQuality(this.controlArmed),
       })
+      if (this.options.isClosed() || !this.screenArmed) return
+      if (typeof frame.image !== 'string' || !frame.image) throw new Error('Fotogramma del desktop non ricevuto.')
+      this.lastFrameAt = Date.now()
       this.options.onStatus('Schermo condiviso tramite agente locale')
       this.options.send({
         type: 'screen_frame',
@@ -107,6 +110,7 @@ export class AgentScreenRelay {
   }
 
   async ensureControl(): Promise<void> {
+    if (!this.screenArmed) throw new Error('Per usare mouse e tastiera occorre condividere il desktop.')
     this.options.onStatus('Verifico Local Signer o agente IUSENTRA Assistenza sul PC')
     const status = await this.options.agent.fetchAgent('/status')
     if (!status.ok) throw new Error('Local Signer o agente IUSENTRA Assistenza non disponibile sul PC.')
@@ -121,15 +125,11 @@ export class AgentScreenRelay {
     this.restartTimer()
   }
 
-  /** Fallback della condivisione: schermo inviato dall'agente locale a fotogrammi. */
-  async start(originalError?: unknown): Promise<void> {
+  async start(): Promise<void> {
     await this.ensureScreenShare()
     await this.captureAndRelay()
     this.restartTimer()
     this.options.onStatus('Schermo condiviso tramite agente locale')
-    if (errorName(originalError) === 'NotAllowedError') {
-      this.options.onNotice("Il browser ha bloccato la condivisione schermo: sto usando l'agente locale autorizzato.")
-    }
   }
 
   async disarm(): Promise<void> {
@@ -137,6 +137,7 @@ export class AgentScreenRelay {
     if (!this.screenArmed && !this.controlArmed) return
     this.screenArmed = false
     this.controlArmed = false
+    this.lastFrameAt = 0
     try {
       await this.options.agent.fetchAgent('/disarm', this.credentials())
     } catch (error) {
@@ -145,10 +146,14 @@ export class AgentScreenRelay {
   }
 
   /** Comando `remote_control` dell'operatore: eseguito sull'agente, con conferma `remote_control_ack`. */
-  async executeRemoteCommand(message: SupportRealtimeMessage): Promise<void> {
+  async executeRemoteCommand(message: SupportRealtimeMessage, approved: boolean): Promise<void> {
     const commandId = typeof message.id === 'string' || typeof message.id === 'number' ? message.id : `${Date.now()}`
     try {
-      if (!this.controlArmed) await this.ensureControl()
+      if (!approved || !this.screenArmed || !this.controlArmed || this.options.isClosed()
+          || Date.now() - this.lastFrameAt > 3000) {
+        this.options.send({ type: 'remote_control_ack', id: commandId, ok: false, error: 'Controllo PC non autorizzato.' })
+        return
+      }
       const result = await this.options.agent.fetchAgent('/execute', {
         ...this.credentials(),
         command: message.command && typeof message.command === 'object' ? message.command : {},

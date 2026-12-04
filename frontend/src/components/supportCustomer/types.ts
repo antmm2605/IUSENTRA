@@ -73,6 +73,7 @@ export type SupportCustomerViewState = {
   micMuted: boolean
   micTrackCount: number
   advancedRequested: boolean
+  advancedActive: boolean
   advancedBusy: boolean
   chat: ChatMessage[]
   fullscreen: boolean

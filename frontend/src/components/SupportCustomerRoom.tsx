@@ -44,6 +44,11 @@ function SupportCustomerRoomView({ bootstrap, sessione }: { bootstrap: SupportCu
     <main className={shellClasses} id="supportCustomerShell" ref={shellRef} data-support-customer-react="true">
       <CustomerHero state={state} onToggleFullscreen={toggleFullscreen} onToggleCompactChat={() => controller.toggleCompactChat()} />
       <CustomerNotices state={state} />
+      <AdvancedControlBanner
+        state={state}
+        onApprove={() => { void controller.approveAdvanced() }}
+        onReject={() => { void controller.rejectAdvanced() }}
+      />
       <div className="iu-support-customer__grid">
         <ConsentPanel
           state={state}
@@ -52,6 +57,7 @@ function SupportCustomerRoomView({ bootstrap, sessione }: { bootstrap: SupportCu
           onStart={() => {
             void controller.startSession()
           }}
+          onStartDesktop={() => { void controller.startSession(true) }}
           onStop={() => {
             void controller.stopSession()
           }}
@@ -59,15 +65,6 @@ function SupportCustomerRoomView({ bootstrap, sessione }: { bootstrap: SupportCu
         />
         <CustomerChatPanel state={state} onSend={(text) => controller.sendChat(text)} />
       </div>
-      <AdvancedControlBanner
-        state={state}
-        onApprove={() => {
-          void controller.approveAdvanced()
-        }}
-        onReject={() => {
-          void controller.rejectAdvanced()
-        }}
-      />
     </main>
   )
 }

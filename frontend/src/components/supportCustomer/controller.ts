@@ -60,6 +60,7 @@ export function initialViewState(boot: SupportCustomerBootstrap, session: Suppor
     micMuted: false,
     micTrackCount: 0,
     advancedRequested: false,
+    advancedActive: false,
     advancedBusy: false,
     chat: [],
     fullscreen: false,
@@ -106,6 +107,7 @@ export class SupportCustomerController {
       },
       onUnexpectedClose: () => {
         if (this.state.sessionClosed) return
+        if (this.state.advancedActive) void this.rejectAdvanced()
         this.setStatus('Canale realtime chiuso')
         this.setPeer(false)
       },
@@ -120,7 +122,6 @@ export class SupportCustomerController {
       token: boot.authToken,
       send: (message) => this.channel.send(message),
       onStatus,
-      onNotice: (text) => this.appendChat(text, 'me'),
       isClosed: () => this.state.sessionClosed,
     })
     this.peer = new SupportPeerLink({
@@ -259,11 +260,14 @@ export class SupportCustomerController {
 
   private applySession(session: SupportCustomerSession): void {
     const closed = this.state.sessionClosed
+    const active = this.state.advancedActive && session.advanced_control_approved === true
+    if (this.state.advancedActive && !active) void this.relay.disarm()
     this.store.update({
       statusText: session.status_label || 'Sessione aggiornata',
       operatorConnected: Boolean(session.presence?.operator),
       operatorReadyForStart: closed ? this.state.operatorReadyForStart : operatorHasTakenCharge(session),
       advancedRequested: Boolean(session.advanced_control_requested && !session.advanced_control_approved),
+      advancedActive: active,
     })
     if (session.status === 'closed') this.markSessionClosed('closed')
   }
@@ -305,7 +309,7 @@ export class SupportCustomerController {
           this.appendChat(`Operatore: ${String(message.text ?? '')}`, 'other')
           return
         case 'remote_control':
-          await this.relay.executeRemoteCommand(message)
+          await this.relay.executeRemoteCommand(message, this.state.advancedActive)
           return
         case 'error':
           this.setStatus(`Canale realtime: ${String(message.message || 'errore non specificato')}`)
@@ -321,7 +325,7 @@ export class SupportCustomerController {
 
   // ── Avvio e chiusura ─────────────────────────────────────────────────────
 
-  async startSession(): Promise<void> {
+  async startSession(shareDesktop = false): Promise<void> {
     const current = this.state
     if (current.sessionClosed) {
       this.markSessionClosed(current.closedReason || 'closed')
@@ -337,6 +341,7 @@ export class SupportCustomerController {
       await postConsent(this.boot, current.consent)
       this.media = await acquireCustomerMedia({
         consent: current.consent,
+        shareDesktop,
         micMuted: current.micMuted,
         relay: this.relay,
         isActive: () => !this.state.sessionClosed && this.state.supportStarted,
@@ -362,6 +367,8 @@ export class SupportCustomerController {
   }
 
   async stopSession(): Promise<void> {
+    this.store.update({ advancedRequested: false, stopEnabled: false })
+    this.teardown()
     let closedOnServer = false
     try {
       await postClose(this.boot)
@@ -369,9 +376,8 @@ export class SupportCustomerController {
     } catch (error) {
       console.error(error)
     } finally {
-      this.teardown()
       this.store.update({ stopEnabled: false, operatorReadyForStart: false })
-      this.setStatus('Sessione chiusa')
+      this.setStatus(closedOnServer ? 'Sessione chiusa' : 'Assistenza interrotta sul PC. Chiusura online da confermare.')
     }
     // Il server ha chiuso la sessione: il link resta in sola lettura (lo script
     // legacy ci arrivava solo al successivo aggiornamento di stato).
@@ -387,7 +393,7 @@ export class SupportCustomerController {
     stopStream(this.media.screenStream)
     stopStream(this.media.micStream)
     this.media = { localStream: null, micStream: null, screenStream: null }
-    this.store.update({ micMuted: false, supportStarted: false, micTrackCount: 0 })
+    this.store.update({ micMuted: false, supportStarted: false, micTrackCount: 0, advancedActive: false })
   }
 
   markSessionClosed(reason: 'closed' | 'unavailable' = 'closed', message = ''): void {
@@ -410,17 +416,26 @@ export class SupportCustomerController {
   // ── Controllo PC (escalation) ────────────────────────────────────────────
 
   async approveAdvanced(): Promise<void> {
-    if (this.state.sessionClosed || this.state.advancedBusy) return
+    if (this.state.sessionClosed || this.state.advancedBusy || !this.state.advancedRequested) return
     this.store.update({ advancedBusy: true })
     try {
       await this.relay.ensureControl()
       await this.channel.connect()
+      if (this.state.sessionClosed || !this.state.advancedRequested) {
+        await this.relay.disarm()
+        return
+      }
       await postEscalation(this.boot, 'approve')
-      this.store.update({ advancedRequested: false })
+      if (this.state.sessionClosed || !this.state.advancedRequested) {
+        await this.relay.disarm()
+        return
+      }
+      this.store.update({ advancedRequested: false, advancedActive: true })
       this.appendChat('Hai approvato il controllo remoto del PC.', 'me')
       this.startPolling()
       await this.syncState()
     } catch (error) {
+      await this.relay.disarm()
       // «Failed to fetch» = agente non in esecuzione o rete locale bloccata dal browser.
       const raw = errorMessage(error)
       const visibleMessage = AGENT_UNREACHABLE.test(raw) ? ADVANCED_AGENT_REQUIRED_MESSAGE : `Errore: ${raw}`
@@ -433,15 +448,17 @@ export class SupportCustomerController {
 
   async rejectAdvanced(): Promise<void> {
     if (this.state.sessionClosed || this.state.advancedBusy) return
-    this.store.update({ advancedBusy: true })
+    const revoked = this.state.advancedActive
+    this.store.update({ advancedBusy: true, advancedActive: false })
+    const disarming = this.relay.disarm()
     try {
       await postEscalation(this.boot, 'reject')
-      await this.relay.disarm()
       this.store.update({ advancedRequested: false })
-      this.appendChat('Hai rifiutato il controllo remoto del PC.', 'me')
+      this.appendChat(revoked ? 'Hai revocato il controllo remoto del PC.' : 'Hai rifiutato il controllo remoto del PC.', 'me')
     } catch (error) {
-      this.setStatus(`Errore: ${errorMessage(error)}`)
+      this.setStatus(`Controllo interrotto sul PC. Stato online da verificare: ${errorMessage(error)}`)
     } finally {
+      await disarming
       this.store.update({ advancedBusy: false })
     }
   }

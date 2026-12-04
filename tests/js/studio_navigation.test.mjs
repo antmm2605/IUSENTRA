@@ -380,13 +380,8 @@ test('il menu Comunicazioni distingue consultazione e composizione secondo i per
 })
 
 
-test('le voci del menu hanno esempi contestuali per un profilo abilitato', async () => {
+test('i suggerimenti del menu rispettano i permessi di configurazione', async () => {
   const { esempiLexPerModulo } = await import('../../frontend/src/studioLexExamples.ts')
-  const sorgente = readFileSync(new URL('../../frontend/src/App.tsx', import.meta.url), 'utf8')
-  const menu = sorgente.slice(sorgente.indexOf('const studioNav:'), sorgente.indexOf('function normaliseRoutePath'))
-  const voci = Array.from(menu.matchAll(/\blabel: '[^']+'.*?\bhref: '([^']+)'/g), voce => voce[1])
-  assert.ok(voci.length >= 60)
-  assert.deepEqual(voci.filter(href => !esempiLexPerModulo(href, () => true).length), [])
   assert.deepEqual(esempiLexPerModulo('/impostazioni/calendario', () => false), [])
   assert.deepEqual(esempiLexPerModulo('/sito-studio/builder', () => false), [])
   assert.ok(esempiLexPerModulo('/sito-studio/contatti', p => p === 'admin.configura')
@@ -441,7 +436,8 @@ test('il menu trova le operazioni di mediazione e la lettura delle caselle con i
   assert.match(rispondiDalMenu(domanda, [], sezioni, descrivi(scrittura)), /Elenco fascicoli.*Registra il deposito effettivo/)
 })
 
-test('Lex elenca e ritrova ogni voce del menu reale con la sezione corrispondente', () => {
+test('Lex elenca e ritrova ogni voce del menu reale con la sezione corrispondente', async () => {
+  const { esempiLexPerModulo } = await import('../../frontend/src/studioLexExamples.ts')
   const sorgente = readFileSync(new URL('../../frontend/src/App.tsx', import.meta.url), 'utf8')
   const dichiarazioni = sorgente.slice(sorgente.indexOf('const studioNav:'), sorgente.indexOf('function normaliseRoutePath'))
   const voci = blocco => Array.from(
@@ -459,7 +455,17 @@ test('Lex elenca e ritrova ogni voce del menu reale con la sezione corrispondent
   assert.deepEqual(principali.map(voce => voce.href), ['/', '/oggi', '/workspace-intelligente', '/global-search', '/timesheet'])
   assert.ok(sezioni.length >= 10)
   const hrefOrdinati = elementi => elementi.map(voce => voce.href).sort()
-  assert.deepEqual(hrefOrdinati([...principali, ...sezioni.flatMap(sezione => sezione.items)]), hrefOrdinati(voci(dichiarazioni)))
+  const vociMenu = [...principali, ...sezioni.flatMap(sezione => sezione.items)]
+  assert.ok(vociMenu.length >= 60)
+  assert.deepEqual(hrefOrdinati(vociMenu), hrefOrdinati(voci(dichiarazioni)))
+  const descrivi = href => ({ description: '', chatExamples: esempiLexPerModulo(href, () => true) })
+  for (const voce of vociMenu) {
+    const esempi = descrivi(voce.href).chatExamples
+    assert.ok(esempi.length, `Mancano esempi per ${voce.href}`)
+    const descrizione = rispondiDalMenu(`Cosa posso fare in ${voce.label}`, principali, sezioni, descrivi)
+    assert.ok(descrizione?.includes(`[${voce.label}](${voce.href})`), voce.href)
+    for (const esempio of esempi) assert.ok(descrizione.includes(`«${esempio}»`), voce.href)
+  }
   const menu = rispondiDalMenu('Mostra il menu completo', principali, sezioni)
   assert.equal(rispondiDalMenu('Mostrami il menù e i sottomenù', principali, sezioni), menu)
   assert.equal(rispondiDalMenu('Tutte le funzioni del menu', principali, sezioni), menu)

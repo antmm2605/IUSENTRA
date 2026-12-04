@@ -474,6 +474,7 @@ def test_lex_legge_corpo_allegati_e_omonimi_dalla_casella_sql(tmp_path):
     import fitz
 
     from pct.email_client import CartellaEmail, EmailRicevuta
+    from web.services.document_ocr_documento import MAX_DOCUMENTO_BYTES
 
     cfg = _cfg_web(tmp_path)
     cfg["MULTI_TENANT"] = False
@@ -504,6 +505,15 @@ def test_lex_legge_corpo_allegati_e_omonimi_dalla_casella_sql(tmp_path):
         casella.aggiungi(EmailRicevuta(id=ident, oggetto="Riscontro ordinario", data="2026-03-10T12:00:00", corpo_testo=corpo))
     sql_mailbox(pec_path).aggiungi(EmailRicevuta(id="pec-estranea", oggetto="Riscontro ordinario"))
     casella.aggiungi(EmailRicevuta(id="cestino", oggetto="Messaggio cestinato", cartella=CartellaEmail.CESTINO))
+    invalido = b"Allegato senza struttura PDF"
+    corrotto = casella._salva_allegato("allegati-da-verificare", "Corrotto.pdf", invalido)
+    casella.aggiungi(EmailRicevuta(
+        id="allegati-da-verificare", oggetto="Formati da verificare", allegati=[
+            {"nome": "Grande.pdf", "size": MAX_DOCUMENTO_BYTES + 1, "mime": "application/pdf"},
+            {"nome": "Assente.pdf", "mime": "application/pdf"},
+            {**corrotto, "nome": "Corrotto.pdf", "size": len(invalido), "mime": "application/pdf"},
+        ],
+    ))
 
     with app.test_client() as client:
         _autentica_admin_session(app, client, cfg)
@@ -567,3 +577,35 @@ def test_lex_legge_corpo_allegati_e_omonimi_dalla_casella_sql(tmp_path):
         )["answer"]
         assert "Non ho trovato l’allegato" in lex("Leggi l’allegato indice 2 dell’email ordinaria con id uguale")["answer"]
         assert "Ripristina il messaggio" in lex("Rispondi all’email ordinaria id cestino")["answer"]
+
+        casi = "dell’email ordinaria con id allegati-da-verificare"
+        assert "supera il limite" in lex(f"Leggi l’allegato “Grande.pdf” {casi}")["answer"]
+        assert "contenuto dell’allegato non è disponibile" in lex(f"Leggi l’allegato “Assente.pdf” {casi}")["answer"]
+        assert "lettore non ha restituito il testo" in lex(f"Leggi l’allegato “Corrotto.pdf” {casi}")["answer"]
+
+
+def test_lex_pagina_i_messaggi_omonimi_nella_casella_json_senza_riscriverla(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    from lex.http_messaggio_casella import _messaggi_con_oggetto
+    from pct.email_client import EmailRicevuta, GestioneEmailRicevute
+    from web.services import email_storage_runtime, storage_runtime
+
+    path = tmp_path / "email" / "casella.json"
+    archivio = GestioneEmailRicevute(str(path))
+    for n in range(10, -1, -1):
+        archivio.aggiungi(EmailRicevuta(
+            id=f"test-{n:02}", oggetto="Riscontro storico", data="2026-03-10T12:00:00",
+        ))
+    archivio.aggiungi(EmailRicevuta(id="estraneo", oggetto="Altro riscontro"))
+    precedente = path.read_bytes()
+    profilo = SimpleNamespace(effective_mode="JSON", selected_mode="JSON")
+    monkeypatch.setattr(email_storage_runtime, "_context_for_path", lambda _: (None, tmp_path))
+    monkeypatch.setattr(email_storage_runtime, "resolve_storage_runtime", lambda **_: profilo)
+    monkeypatch.setattr(storage_runtime, "get_request_storage_runtime", lambda _: profilo)
+
+    prima = _messaggi_con_oggetto(str(path), "single-tenant", "RISCONTRO STORICO", 1)
+    seconda = _messaggi_con_oggetto(str(path), "single-tenant", "RISCONTRO STORICO", 2)
+    assert [voce["id"] for voce in prima[:8] + seconda] == [f"test-{n:02}" for n in range(11)]
+    assert len(prima) == 9
+    assert path.read_bytes() == precedente

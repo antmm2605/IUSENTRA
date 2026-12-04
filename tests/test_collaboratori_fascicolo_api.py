@@ -247,9 +247,11 @@ def test_lex_condivide_e_revoca_tramite_le_rotte_native(tmp_path: Path, monkeypa
     assert "condivisione.pulizia" in _audit(app)
 
 
-def test_lex_archivia_con_zip_e_ripristina_lo_stesso_fascicolo(tmp_path: Path):
+def test_lex_archivia_con_zip_e_ripristina_lo_stesso_fascicolo(tmp_path: Path, monkeypatch):
     import json
     from zipfile import ZipFile
+
+    from pct.auth import Utente
 
     app = _app(tmp_path)
     _crea_operatore(app)
@@ -339,9 +341,24 @@ def test_lex_archivia_con_zip_e_ripristina_lo_stesso_fascicolo(tmp_path: Path):
         assert definito.archivio.esito_finale == "Accordo di prova"
         assert Path(definito.archivio.percorso_zip).is_file()
 
-        proposta = chiedi(f"Disattiva i controlli automatici di conformità del fascicolo id {fascicolo.id}")
+        disattiva = f"Disattiva i controlli automatici di conformità del fascicolo id {fascicolo.id}"
+        leggi_controlli = f"Mostra i controlli automatici di conformità del fascicolo id {fascicolo.id}"
+        proposta = chiedi(disattiva)
         assert leggi().compliance_controls_enabled
-        assert "Controlli automatici disattivati" in chiedi(azione(proposta))["answer"]
+        permesso = Utente.ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(Utente, "ha_permesso", lambda utente, chiave: chiave != "fascicoli.scrivi" and permesso(utente, chiave))
+            stato = chiedi(leggi_controlli)
+            assert "Attivi" in json.dumps(stato) and "Prepara modifica" not in json.dumps(stato)
+            assert "non consente" in chiedi(azione(proposta))["answer"]
+        with app.app_context():
+            app.extensions["core_runtime"]["get_fascicoli"]().aggiorna(fascicolo.id, note="Nuova revisione di conformità")
+        assert "Il fascicolo è cambiato" in chiedi(azione(proposta))["answer"]
+        assert leggi().compliance_controls_enabled
+        conferma = azione(chiedi(disattiva))
+        assert "Controlli automatici disattivati" in chiedi(conferma)["answer"]
+        assert "non è più disponibile" in chiedi(conferma)["answer"]
+        assert "già nello stato" in chiedi(disattiva)["answer"]
         assert not leggi().compliance_controls_enabled
         stato = chiedi(f"Mostra i controlli automatici di conformità del fascicolo id {fascicolo.id}")
         assert "Disattivati" in json.dumps(stato)

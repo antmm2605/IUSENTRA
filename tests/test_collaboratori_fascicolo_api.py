@@ -153,6 +153,7 @@ def test_collaboratori_fascicolo_api_richiede_permesso_di_gestione(tmp_path: Pat
 
 def test_lex_condivide_e_revoca_tramite_le_rotte_native(tmp_path: Path, monkeypatch):
     import json
+    from urllib.parse import parse_qs, urlsplit
     from pct.auth import Utente
     from pct.messaggi import GestioneMessaggi
 
@@ -193,11 +194,30 @@ def test_lex_condivide_e_revoca_tramite_le_rotte_native(tmp_path: Path, monkeypa
         assert any(campo["label"] == "Data condivisione" for campo in schede[0]["fields"])
         azione = schede[0]["actions"][0]["prompt"]
         assert "collab-1" in json.dumps(chiedi(azione))
+        domanda_nominativa = f"Condividi il fascicolo id {fascicolo.id} con collega-lex come lettura fino al 2099-01-31"
+        payload = chiedi(domanda_nominativa)
+        link = payload["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        url = urlsplit(link)
+        assert url.path == f"/fascicoli/{fascicolo.id}"
+        assert url.fragment == "collaboratori-fascicolo"
+        assert parse_qs(url.query) == {
+            "lex_collaboratore": [id_collega], "lex_ambito": [fascicolo.id],
+            "lex_accesso": ["LETTURA"], "lex_scadenza": ["2099-01-31"],
+        }
+        assert "username" in chiedi(domanda_nominativa.replace("collega-lex", "utente-inesistente"))["answer"]
+        assert id_collega not in accessi()
         proposta = chiedi(f"Condividi il fascicolo id {fascicolo.id} con il collaboratore id {id_collega} con ruolo LETTURA")
         autorizza = conferma(proposta)
         assert id_collega not in accessi()
         assert "Fascicolo condiviso" in json.dumps(chiedi(autorizza))
         assert accessi()[id_collega]["role"] == "LETTURA"
+        payload = chiedi(f"Revoca l’accesso di collega-lex al fascicolo id {fascicolo.id}")
+        link = payload["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        assert parse_qs(urlsplit(link).query) == {
+            "lex_collaboratore": [id_collega], "lex_ambito": [fascicolo.id],
+            "lex_revoca": [accessi()[id_collega]["sharedAt"]],
+        }
+        assert id_collega in accessi()
         proposta = chiedi(f"Revoca l’accesso al fascicolo id {fascicolo.id} al collaboratore id {id_collega}")
         assert id_collega in accessi()
         assert "Accesso al fascicolo revocato" in json.dumps(chiedi(conferma(proposta)))

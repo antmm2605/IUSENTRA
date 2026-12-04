@@ -403,19 +403,21 @@ def test_lex_catalogo_sigit_mostra_le_corti_e_le_voci_tributarie():
         assert any(riga.get("title") == "ATTO IMPUGNATO" for riga in allegati["lex_unified_chat"]["renderer_blocks"])
 
 
-def test_lex_centro_telematico_e_catalogo_pat_usano_i_dati_nativi(tmp_path):
+def test_lex_centro_telematico_e_catalogo_pat_usano_i_dati_nativi(tmp_path, monkeypatch):
     import csv
     from io import StringIO
 
+    from pct.clienti import GestioneClienti
     from pct.storage import StudioDB
     from pct.tenant import GestioneTenant
     from tests.test_lex_assistente_context_real_requests import _login, _seed_studio_con_moscato
 
     app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
     percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
-    fascicoli = GestioneFascicoli(db_path=percorsi["FASCICOLI_DB"], documents_dir=percorsi["FASCICOLI_DOCS"],
-                                 studio_db=StudioDB.get(percorsi["STUDIO_DB"]))
-    pratica = fascicoli.nuovo("Ricorso amministrativo demo", TipoFascicolo.AMMINISTRATIVO,
+    db = StudioDB.get(percorsi["STUDIO_DB"])
+    cliente, = GestioneClienti(db_path=percorsi["CLIENTI_DB"], studio_db=db).tutti()
+    fascicoli = GestioneFascicoli(db_path=percorsi["FASCICOLI_DB"], documents_dir=percorsi["FASCICOLI_DOCS"], studio_db=db)
+    pratica = fascicoli.nuovo("Ricorso amministrativo demo", TipoFascicolo.AMMINISTRATIVO, id_cliente=cliente.id,
                               tribunale="TAR Lazio", numero_rg="876", anno_rg=2026)
     fascicolo_id = pratica.id
     fascicoli.aggiorna(fascicolo_id, source="PAT", source_external_id="TAR-LAZIO:876:2026:RICORSO")
@@ -454,3 +456,17 @@ def test_lex_centro_telematico_e_catalogo_pat_usano_i_dati_nativi(tmp_path):
         assert download.status_code == 200
         righe = list(csv.reader(StringIO(download.data.decode("utf-8-sig")), delimiter=";"))
         assert len(righe) == 2 and righe[1][:3] == [pratica["title"], "TAR Lazio · RG 876/2026", "PAT / SIGA"]
+
+        permesso = type(admin).ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(type(admin), "ha_permesso", lambda utente, chiave: chiave != "clienti.leggi" and permesso(utente, chiave))
+            riservata = lex(f"Mostra l’{cerca}")
+            assert "Nessun risultato" in riservata["answer"] and fascicolo_id not in repr(riservata)
+            centro_filtrato = lex("Mostra il Centro Servizi Telematici")
+            assert "non consente" not in centro_filtrato["answer"] and fascicolo_id not in repr(centro_filtrato)
+        with monkeypatch.context() as limitato:
+            limitato.setattr(type(admin), "ha_permesso", lambda utente, chiave: chiave != "fascicoli.leggi" and permesso(utente, chiave))
+            for domanda in ("Mostra il Centro Servizi Telematici", f"Mostra l’{cerca}", f"Esporta l’{cerca}"):
+                risposta = lex(domanda)
+                assert "non consente" in risposta["answer"]
+                assert fascicolo_id not in repr(risposta) and "downloadUrl" not in repr(risposta)

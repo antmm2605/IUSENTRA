@@ -348,8 +348,9 @@ def test_lex_sincronizza_solo_la_casella_confermata(tmp_path, monkeypatch):
         assert chiamate == ["pec", "ordinaria", "esiti"]
 
 
-def test_lex_cestino_posta_conferma_selezione_e_isola_le_caselle(tmp_path):
+def test_lex_cestino_posta_conferma_selezione_e_isola_le_caselle(tmp_path, monkeypatch):
     import json
+    from pct.auth import Utente
     from pct.email_client import CartellaEmail, EmailRicevuta
 
     cfg = _cfg_web(tmp_path)
@@ -379,7 +380,15 @@ def test_lex_cestino_posta_conferma_selezione_e_isola_le_caselle(tmp_path):
         sql_mailbox(pec_path).aggiungi(EmailRicevuta(id="PEC-B", oggetto="Aggiunta dopo l’anteprima", cartella=CartellaEmail.CESTINO))
         assert "Il cestino è cambiato" in chiedi(conferma(proposta))["answer"]
         assert sql_mailbox(pec_path).ids_nel_cestino() == ["PEC-A", "PEC-B"]
-        assert "Messaggi eliminati: 2" in chiedi(conferma(chiedi(domanda)))["answer"]
+        comando = conferma(chiedi(domanda))
+        permesso = Utente.ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(Utente, "ha_permesso", lambda utente, chiave: chiave != "admin.configura" and permesso(utente, chiave))
+            assert "non consente di svuotare" in chiedi(comando)["answer"]
+            assert sql_mailbox(pec_path).ids_nel_cestino() == ["PEC-A", "PEC-B"]
+        assert "Messaggi eliminati: 2" in chiedi(comando)["answer"]
+        assert "non è più disponibile" in chiedi(comando)["answer"]
+        assert "è vuoto" in chiedi(domanda)["answer"]
         assert sql_mailbox(pec_path).ids_nel_cestino() == []
         assert sql_mailbox(pec_path).get_readonly("PEC-INBOX") is not None
         assert sql_mailbox(ordinaria_path).ids_nel_cestino() == ["ORD-A"]
@@ -410,6 +419,8 @@ def test_lex_operazioni_multiple_posta_passano_dal_servizio_nativo(tmp_path):
             proposta = chiedi(domanda)
             return proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
 
+        assert "non è disponibile nella casella" in chiedi("Segna come letti i messaggi PEC id A1, inesistente")["answer"]
+        assert "Indica un solo ID" in chiedi("Segna come non letti i messaggi PEC id A1, A2")["answer"]
         comando = azione("Segna come letti i messaggi PEC id A1, A2")
         assert sql_mailbox(pec_path).get_readonly("A1").stato == "NON_LETTA"
         esito = chiedi(comando)
@@ -420,6 +431,8 @@ def test_lex_operazioni_multiple_posta_passano_dal_servizio_nativo(tmp_path):
         comando = azione("Sposta nel cestino i messaggi PEC id A1, A2")
         assert "spostati nel cestino" in chiedi(comando)["answer"]
         assert sql_mailbox(pec_path).ids_nel_cestino() == ["A1", "A2"]
+        assert "già nel cestino" in chiedi("Sposta nel cestino i messaggi PEC id A1, A3")["answer"]
+        assert sql_mailbox(pec_path).get_readonly("A3").cartella == CartellaEmail.INBOX
         comando = azione("Elimina definitivamente i messaggi PEC id A1, A2")
         sql_mailbox(pec_path).ripristina("A2")
         assert "selezione è cambiata" in chiedi(comando)["answer"]

@@ -2800,6 +2800,13 @@ def test_lex_collega_e_scollega_solo_il_ruolo_confermato_nel_repository_sql(tmp_
             voci = elenco_soggetti_http_payload(filtri)["lex_unified_chat"]["renderer_blocks"]
             assert [voce["title"] for voce in voci[:-1]] == [persona.nome_completo]
             assert {"label": "Ruolo nel fascicolo", "value": "Testimone"} in voci[0]["fields"]
+            ricerca_libera = elenco_soggetti_http_payload("Cerca i soggetti Bianchi")
+            schede = ricerca_libera["lex_unified_chat"]["renderer_blocks"][:-1]
+            assert [voce["title"] for voce in schede] == [persona.nome_completo]
+            assert "Indica un ruolo processuale" in elenco_soggetti_http_payload(
+                filtri.replace("testimone", "qualifica inesistente"),
+            )["answer"]
+            assert "Nessun soggetto visibile" in elenco_soggetti_http_payload("Mostra i soggetti enti e società")["answer"]
             assert "Nessun soggetto visibile" in elenco_soggetti_http_payload(
                 filtri.replace("testimone", "controparte")
             )["answer"]

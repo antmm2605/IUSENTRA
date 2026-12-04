@@ -2395,6 +2395,17 @@ def test_assistente_importa_csv_recupero_crediti_archiviato(tmp_path: Path):
         def chat(testo):
             return client.post("/api/assistente/context", json={"question": testo}).get_json()
 
+        assert "fascicolo richiesto non è disponibile" in chat(
+            domanda.replace(f"del fascicolo id {pratica.id}", "del fascicolo id inesistente"),
+        )["answer"]
+        assert "creditore non è disponibile" in chat(
+            domanda.replace(f"per il creditore id {creditore.id}", "per il creditore id inesistente"),
+        )["answer"]
+        assert "Indica un documento CSV archiviato" in chat(
+            domanda.replace(f"documento id {file.id}", "documento id inesistente"),
+        )["answer"]
+        assert not archivio.tutte()
+
         proposta = chat(domanda)
         scheda, azioni = proposta["lex_unified_chat"]["renderer_blocks"]
         assert {"label": "Righe da correggere", "value": "1"} in scheda["fields"]

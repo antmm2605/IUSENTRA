@@ -784,7 +784,7 @@ def test_lex_carica_nella_libreria_sito_solo_l_immagine_originale_confermata(tmp
         assert len(libreria()) == 2
 
 
-def test_lex_collega_contatto_e_crea_cliente_potenziale_nello_studio_attivo(tmp_path):
+def test_lex_collega_contatto_e_crea_cliente_potenziale_nello_studio_attivo(tmp_path, monkeypatch):
     import json
     from types import SimpleNamespace
 
@@ -832,6 +832,10 @@ def test_lex_collega_contatto_e_crea_cliente_potenziale_nello_studio_attivo(tmp_
         comando = "Collega la richiesta di contatto del sito dello studio ID {} al cliente ID {}"
         assert "non è disponibile nel sito" in chat(comando.format(esterno, cliente.id))["answer"]
         assert "non è accessibile" in chat(comando.format(da_collegare, "inesistente"))["answer"]
+        superata_cliente = proponi(comando.format(da_collegare, cliente.id))
+        anagrafica().aggiorna(cliente.id, nome="Marco aggiornato")
+        assert "I dati del cliente sono cambiati" in chat(superata_cliente)["answer"]
+        assert not repo.get_contact_submission(sito, da_collegare)["lead_cliente_id"]
         conferma = proponi(comando.format(da_collegare, cliente.id))
         assert not repo.get_contact_submission(sito, da_collegare)["lead_cliente_id"]
         esito = chat(conferma)
@@ -841,6 +845,11 @@ def test_lex_collega_contatto_e_crea_cliente_potenziale_nello_studio_attivo(tmp_
         assert "già collegata" in chat(comando.format(da_collegare, cliente.id))["answer"]
 
         crea = "Crea un cliente potenziale dalla richiesta di contatto del sito dello studio ID {}"
+        permesso = type(admin).ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(type(admin), "ha_permesso", lambda utente, chiave: chiave != "clienti.scrivi" and permesso(utente, chiave))
+            assert "non consente di creare clienti" in chat(crea.format(da_creare))["answer"]
+            assert not repo.get_contact_submission(sito, da_creare)["lead_cliente_id"]
         superata = proponi(crea.format(concorrente))
         nativo = client.post(f"/api/v1/ui/sito-studio/contatti/{concorrente}/collega", json={"cliente_id": cliente.id})
         assert nativo.status_code == 200

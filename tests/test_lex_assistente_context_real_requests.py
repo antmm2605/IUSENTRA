@@ -504,7 +504,15 @@ def test_chat_procura_legge_anagrafica_e_fascicolo_indicati(tmp_path: Path, monk
         from pct.clienti import Indirizzo
         from pct.document_crypto import decrypt_doc
 
-        comando_salva = f"Salva la bozza di procura nel fascicolo ID {pratica.id}"
+        comando_salva = next(
+            voce["prompt"] for blocco in risultato["lex_unified_chat"]["renderer_blocks"]
+            for voce in blocco.get("items", []) if isinstance(voce, dict) and voce.get("id") == "save_template_in_case"
+        )
+        assert comando_salva.endswith(f"fascicolo id {pratica.id} per il cliente id {cliente.id}")
+        cliente_non_coincidente = comando_salva.removesuffix(cliente.id) + "CLIENTE-DIVERSO"
+        negato = chat(cliente_non_coincidente)
+        assert "non coincide" in negato["answer"] and not negato.get("lex_unified_chat")
+        assert not fascicoli.get(pratica.id).documenti
         proposta = chat(comando_salva)["lex_unified_chat"]["renderer_blocks"]
         assert "Via Roma" in proposta[0]["text"]
         prima_conferma = proposta[1]["actions"][0]["prompt"]

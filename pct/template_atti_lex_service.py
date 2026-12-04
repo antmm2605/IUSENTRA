@@ -1392,7 +1392,8 @@ def build_template_actions(
                        if code == "CIV_PROC_001"
                        else f"Salva la bozza del modello {code} nel fascicolo id {act_context.fascicolo_id}")
             actions.append({
-                "id": "save_template_in_case", "label": "Salva bozza nel fascicolo", "prompt": comando,
+                "id": "save_template_in_case", "label": "Salva bozza nel fascicolo",
+                "prompt": f"{comando} per il cliente id {act_context.client_id}",
             })
     if prefill and prefill.missing_fields:
         if (act_context.client_id and act_context.cliente and not act_context.forbidden

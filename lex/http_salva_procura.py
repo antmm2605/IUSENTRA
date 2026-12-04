@@ -17,12 +17,13 @@ from .http_depositi_portale import _scheda
 
 _MODELLO = "CIV_PROC_001"
 _AMBITO = "salvataggio_procura"
+_RIFERIMENTO_CLIENTE = r"(?: per il cliente id (?P<cliente>[a-z0-9_-]+))?"
 _SALVA = re.compile(
-    r"salva (?:la )?bozza (?:di|della) procura(?: alle liti)? (?:nel|in questo) fascicolo(?: id ([a-z0-9_-]+))?", re.I,
+    r"salva (?:la )?bozza (?:di|della) procura(?: alle liti)? (?:nel|in questo) fascicolo(?: id (?P<fascicolo>[a-z0-9_-]+))?" + _RIFERIMENTO_CLIENTE, re.I,
 )
 _SALVA_MODELLO = re.compile(
     r"salva (?:la )?bozza (?:del )?modello (?P<modello>[a-z0-9_]{1,60})"
-    r" (?:nel|in questo) fascicolo(?: id (?P<fascicolo>[a-z0-9_-]+))?", re.I,
+    r" (?:nel|in questo) fascicolo(?: id (?P<fascicolo>[a-z0-9_-]+))?" + _RIFERIMENTO_CLIENTE, re.I,
 )
 _CONFERMA = re.compile(r"conferma salvataggio (?:procura|bozza) ([a-f0-9]{24})", re.I)
 
@@ -63,12 +64,10 @@ def salva_procura_http_payload(question: str, fascicolo_id: str = "") -> dict | 
                 return risposta("La conferma non è più valida. Riapri la proposta.")
             fascicolo_id = proposta["fascicolo"]
             codice = proposta.get("modello", _MODELLO)
-        elif richiesta_modello:
-            fascicolo_id = richiesta_modello["fascicolo"] or fascicolo_id
-            codice = richiesta_modello["modello"].upper()
         else:
-            fascicolo_id = richiesta[1] or fascicolo_id
-            codice = _MODELLO
+            comando = richiesta_modello or richiesta
+            fascicolo_id = comando["fascicolo"] or fascicolo_id
+            codice = richiesta_modello["modello"].upper() if richiesta_modello else _MODELLO
 
         modello = get_modello(codice)
         if not modello:
@@ -78,6 +77,9 @@ def salva_procura_http_payload(question: str, fascicolo_id: str = "") -> dict | 
         if not fascicoli:
             return risposta("Apri o indica un fascicolo accessibile per salvare la bozza.")
         fascicolo = fascicoli[0]
+        if not conferma and comando["cliente"]:
+            if str(fascicolo.id_cliente or "").casefold() != comando["cliente"].casefold():
+                return risposta("Il cliente collegato al fascicolo è cambiato o non coincide con quello indicato. Riapri l’anteprima.")
         cliente = get_clienti().get(fascicolo.id_cliente) if fascicolo.id_cliente else None
         if not cliente:
             return risposta("Collega l’anagrafica del cliente al fascicolo prima di salvare la bozza.")

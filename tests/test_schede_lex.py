@@ -222,6 +222,16 @@ def test_procura_del_fascicolo_passa_al_compilatore_con_l_anagrafica_collegata(m
     assert contesto["active_context"] == {"case_id": "F1", "client_id": "CL1", "model_code": "CIV_PROC_001"}
 
 
+
+def test_salvataggio_procura_riconosce_il_cliente_della_proposta():
+    from flask import Flask
+    from lex.http_salva_procura import salva_procura_http_payload
+
+    with Flask(__name__).test_request_context():
+        risposta = salva_procura_http_payload("Salva la bozza di procura nel fascicolo ID F1 per il cliente ID C2")
+        assert risposta["query_type"] == "salvataggio_procura"
+        assert "non consente" in risposta["answer"]
+
 def test_elenco_procure_usa_solo_bozze_non_firmate_del_compilatore(monkeypatch):
     from types import SimpleNamespace
     from flask import Flask, g

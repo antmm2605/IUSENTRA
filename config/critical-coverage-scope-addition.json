@@ -190,7 +190,7 @@
     "lex/http_risolvi_conflitto_calendario.py": "359d0d4742a8d181a794d2cab9b8ac64b52a6c536da1b630b79180049bf0de85",
     "lex/http_rotazione_documento.py": "ddf28d972214ec6bb4a876c5d68bbe4b99a1abf00d909b27621efc081e03dc4e",
     "lex/http_salva_conferimento.py": "6563400be3b7d3efdd89afd0730b4cd04d24aebdd3f67f91c529e49b21adab11",
-    "lex/http_salva_procura.py": "e7aea006575dba0fe4cf20b7f62c5cb3a75cc9fca37ce7cf8ea3044a1015a38d",
+    "lex/http_salva_procura.py": "40ee80533744075d9204452623b1b0713be73abb958f02e4385780c37d03f6bd",
     "lex/http_salva_verifica_notifiche.py": "21a3a1e6a687072e471b59519a80d0d05841c922c5ec1656e600a8e0ba7a0a10",
     "lex/http_scadenze.py": "39a5f07fb8ebe505595adacbe221e59fba997c6dcd0be1328c2609c322116fe9",
     "lex/http_scadenze_pdf.py": "487ef714d4298ae882ffa09ca111dcb676696b48abca26dfcc0b96187236be04",

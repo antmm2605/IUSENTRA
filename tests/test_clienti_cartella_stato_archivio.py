@@ -1028,6 +1028,38 @@ def test_bozza_messaggio_lex_precompila_recapito_specifico_senza_invii(monkeypat
         cliente.recapiti.pec = ""
         assert "manca un indirizzo valido per PEC" in bozza_messaggio_http_payload(domanda, "F1")["answer"]
 
+        assert "Indica il cliente o il fascicolo" in bozza_messaggio_http_payload("Prepara una PEC")["answer"]
+        assert "destinatario" in bozza_messaggio_http_payload(domanda)["answer"]
+        assert "un solo cliente" in bozza_messaggio_http_payload(
+            "Prepara una email al cliente Non Esistente oggetto “Aggiornamento”"
+        )["answer"]
+        assert "da 1 a 250" in bozza_messaggio_http_payload(
+            'Prepara una PEC al cliente Mario Rossi oggetto "' + "x" * 251 + '"'
+        )["answer"]
+        sospeso = SimpleNamespace(ha_permesso=lambda scope: scope == "messaggi.scrivi")
+        g.utente_corrente = sospeso
+        assert "non consente di consultare il fascicolo" in bozza_messaggio_http_payload(domanda, "F1")["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
+
+        telefono = "Prepara un SMS al cliente Mario Rossi testo “Conferma ricezione”"
+        assert "manca un numero valido per SMS" in bozza_messaggio_http_payload(telefono)["answer"]
+        assert "testo del messaggio tra virgolette" in bozza_messaggio_http_payload(
+            "Prepara un WhatsApp al cliente Mario Rossi"
+        )["answer"]
+        assert "da 1 a 3000" in bozza_messaggio_http_payload(
+            'Prepara un SMS al cliente Mario Rossi testo "' + "x" * 3001 + '"'
+        )["answer"]
+        cliente.recapiti.cellulare = "+393331234567"
+        for canale in ("SMS", "WhatsApp"):
+            bozza = bozza_messaggio_http_payload(telefono.replace("SMS", canale))
+            url = urlsplit(bozza["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"])
+            assert url.path == "/messaggi/nuovo"
+            assert parse_qs(url.query) == {"canale": [canale.upper()], "id_cliente": ["C1"]}
+            assert parse_qs(url.fragment.split("?", 1)[1]) == {
+                "canale": [canale.upper()], "id_cliente": ["C1"], "telefono": [cliente.recapiti.cellulare],
+                "testo": ["Conferma ricezione"],
+            }
+
 
 def test_conto_economico_lex_usa_il_conto_nativo_e_non_cambia_lo_stato(monkeypatch):
     from flask import Flask, g

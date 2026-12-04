@@ -7,7 +7,7 @@ from urllib.parse import quote, urlencode
 from .fascicolo_accesso import fascicoli_per_riferimento
 from .formatting.ui_payloads import direct_answer_payload
 
-_INIZIO = re.compile(r"\s*(?:prepara(?:mi)?|componi|scrivi(?:mi)?|redigi)\s+(?:una\s+)?(?:bozza\s+(?:di\s+)?)?(pec|email(?: ordinaria)?|sms|whatsapp)\b", re.I)
+_INIZIO = re.compile(r"\s*(?:prepara(?:mi)?|componi|scrivi(?:mi)?|redigi)\s+(?:(?:un|una)\s+)?(?:bozza\s+(?:di\s+)?)?(pec|email(?: ordinaria)?|sms|whatsapp)\b", re.I)
 _INVIA = re.compile(r"\s*invia(?: in chat)?\s+(?:(?:un|una)\s+)?(?:messaggio\s+)?(sms|whatsapp|pec|email(?: ordinaria)?)\b", re.I)
 _TESTO = r'(?:"([^"\r\n]+)"|“([^”\r\n]+)”|«([^»\r\n]+)»)'
 _DETTAGLI = re.compile(

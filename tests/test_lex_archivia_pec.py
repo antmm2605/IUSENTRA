@@ -51,6 +51,36 @@ def test_archivia_pec_originale_dopo_conferma_monouso(tmp_path, monkeypatch):
         assert "lex_unified_chat" not in archivia_pec_http_payload(conferma)
         assert len(gestore().get(fascicolo.id).documenti) == 1
 
+        seconda_pec = repo.ingest_mime(
+            raw.replace(b"PEC di prova", b"PEC per confronto"), account_email="studio@example.test", enqueue=False,
+        )
+        comando = f"Archivia la PEC audit ID {seconda_pec['id']} nel fascicolo ID {fascicolo.id}"
+        fascicolo.tribunale = "Tribunale di Roma"
+        fascicolo.numero_rg, fascicolo.anno_rg = 123, 2025
+        from lex import http_archivia_pec
+
+        monkeypatch.setattr(http_archivia_pec, "fascicoli_per_riferimento", lambda *args: [fascicolo])
+        leggi_dettaglio = repo.get_message_detail
+
+        def dettaglio_con_ufficio(message_id):
+            dettaglio = leggi_dettaglio(message_id)
+            dettaglio["validation_report"] = {
+                "procedural_profile": {"ufficio": "Tribunale di Milano", "numero_rg": "123/2025"},
+            }
+            return dettaglio
+
+        azioni = archivia_pec_http_payload(comando)["lex_unified_chat"]["renderer_blocks"][0]["actions"]
+        assert azioni[-1]["label"] == "Conferma archiviazione PEC"
+        monkeypatch.setattr(repo, "get_message_detail", dettaglio_con_ufficio)
+        assert "sono cambiati" in archivia_pec_http_payload(azioni[-1]["prompt"])["answer"]
+        scheda = archivia_pec_http_payload(comando)["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Riscontro PEC e fascicolo", "value": "Ufficio giudiziario discordante"} in scheda["fields"]
+        assert scheda["actions"] == [
+            {"label": "Apri il controllo PEC", "href": f"/email/?audit_id={seconda_pec['id']}"},
+            {"label": "Verifica il fascicolo con PolisWeb", "prompt": f"Verifica il fascicolo id {fascicolo.id} con PolisWeb"},
+        ]
+        assert len(gestore().get(fascicolo.id).documenti) == 1
+
 
 def test_chat_archivia_pec_dopo_indicazione_del_fascicolo(tmp_path):
     import json

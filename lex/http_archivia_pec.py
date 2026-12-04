@@ -59,7 +59,7 @@ def archivia_pec_http_payload(question: str, *, precedente: str = "") -> dict | 
                 return risposta("I dati del fascicolo sono cambiati. Riapri la proposta.")
             repo = _repo()
             verifica = _riscontro_fascicolo_pec(repo.get_message_detail(proposta["pec"]), fascicoli[0])
-            if verifica != proposta.get("riscontro"):
+            if verifica.pop("conflitti") or verifica != proposta.get("riscontro"):
                 return risposta("I dati del controllo PEC sono cambiati. Riapri la proposta.")
             percorso.unlink()
             esito = repo.save_to_fascicolo(
@@ -89,17 +89,22 @@ def archivia_pec_http_payload(question: str, *, precedente: str = "") -> dict | 
         verifica = _riscontro_fascicolo_pec(repo.get_message_detail(richiesta[1]), fascicolo)
         raw, messaggio = repo.original_mime(richiesta[1])
         intestazioni = json.loads(messaggio["metadata_json"] or "{}").get("headers") or {}
-        nonce = secrets.token_hex(12)
-        crea_conferma(_AMBITO, nonce, {
-            **identita, "creato": time.time(), "pec": richiesta[1], "fascicolo": str(fascicolo.id),
-            "impronta": sha256(raw).hexdigest(), "destinazione": destinazione, "riscontro": verifica,
-        })
         scheda = _scheda(str(intestazioni.get("subject") or "PEC"), [
             *destinazione.items(),
             ("RG rilevato nella PEC", verifica["rg"]),
             ("Ufficio rilevato nella PEC", verifica["ufficio"]),
             ("Riscontro PEC e fascicolo", verifica["esito"]),
         ])
+        if verifica.pop("conflitti"):
+            scheda["actions"] = [{"label": "Apri il controllo PEC", "href": f"/email/?audit_id={richiesta[1]}"}]
+            if azione_pst := _azione_verifica_pst(fascicolo):
+                scheda["actions"].append(azione_pst)
+            return risposta("I dati della PEC e del fascicolo sono discordanti. Verificali nel controllo PEC prima di archiviare.", scheda)
+        nonce = secrets.token_hex(12)
+        crea_conferma(_AMBITO, nonce, {
+            **identita, "creato": time.time(), "pec": richiesta[1], "fascicolo": str(fascicolo.id),
+            "impronta": sha256(raw).hexdigest(), "destinazione": destinazione, "riscontro": verifica,
+        })
         scheda["actions"] = [{"label": "Conferma archiviazione PEC", "kind": "mutation",
                               "requires_confirmation": True, "prompt": f"Conferma archiviazione PEC {nonce}"}]
         if azione_pst := _azione_verifica_pst(fascicolo):
@@ -158,6 +163,7 @@ def _riscontro_fascicolo_pec(dettaglio: dict, fascicolo) -> dict:
         "rg": str(profilo.get("numero_ruolo_certificato") or profilo.get("numero_rg") or ""),
         "ufficio": str(profilo.get("ufficio") or ""),
         "esito": esito,
+        "conflitti": conflitti,
     }
 
 

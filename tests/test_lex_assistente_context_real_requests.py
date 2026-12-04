@@ -2713,6 +2713,40 @@ def test_lex_procura_societaria_usa_anagrafica_e_rappresentante(tmp_path: Path):
         for dato in ("Società Verifica Lex", "Alba Verifica", "00001234566", "Via Verifica", "68/2026"):
             assert dato in testo
 
+        bozza_precedente = chat(f"Salva la bozza di procura nel fascicolo ID {fascicolo.id}")
+        conferma_precedente = bozza_precedente["lex_unified_chat"]["renderer_blocks"][1]["actions"][0]["prompt"]
+        aggiorna = f'Aggiorna il legale rappresentante del cliente ID {id_cliente} a "Mario Rossi"'
+        valido = aggiorna + " con codice fiscale RSSMRA80A01H501U"
+        assert "non è accessibile in scrittura" in chat(valido.replace(id_cliente, "inesistente"))["answer"]
+        assert "disponibile per le persone giuridiche" in chat(valido.replace(f"ID {id_cliente}", "Marco Moscato"))["answer"]
+        assert "codice fiscale del rappresentante non è valido" in chat(aggiorna + " con CF NONVALIDO")["answer"]
+        assert "Indica il nome del legale rappresentante" in chat(valido.replace("Mario Rossi", "  "))["answer"]
+        proposta = chat(valido.replace(f"ID {id_cliente}", "Società Verifica Lex con partita IVA 00001234566"))
+        [scheda_rappresentante] = proposta["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Rappresentante registrato", "value": "Alba Verifica"} in scheda_rappresentante["fields"]
+        assert {"label": "Nuovo rappresentante", "value": "Mario Rossi"} in scheda_rappresentante["fields"]
+        conferma_rappresentante = scheda_rappresentante["actions"][0]["prompt"]
+        assert "Legale rappresentante aggiornato" in chat(conferma_rappresentante)["answer"]
+        assert "già registrato" in chat(valido)["answer"]
+        assert "non è più valida" in chat(conferma_rappresentante)["answer"]
+        assert "I dati della bozza sono cambiati" in chat(conferma_precedente)["answer"]
+
+        nuova = chat(f"Salva la bozza di procura nel fascicolo ID {fascicolo.id}")
+        anteprima, nuova_scheda = nuova["lex_unified_chat"]["renderer_blocks"]
+        assert "Mario Rossi" in anteprima["text"] and "Alba Verifica" not in anteprima["text"]
+        nuova_bozza = chat(nuova_scheda["actions"][0]["prompt"])
+        assert "Procura salvata come bozza modificabile" in nuova_bozza["answer"]
+        documenti = chat(elenco_prompt)["lex_unified_chat"]["renderer_blocks"]
+        ids = {campo["value"] for voce in documenti for campo in voce["fields"] if campo["label"] == "ID documento"}
+        assert id_documento in ids and len(ids) == 2
+        altra = next(iter(ids - {id_documento}))
+        nuova_copia = client.get(f"/fascicoli/{fascicolo.id}/documenti/{altra}/scarica").data
+        with ZipFile(BytesIO(nuova_copia)) as docx:
+            testo = docx.read("word/document.xml").decode("utf-8")
+        assert "Mario Rossi" in testo and "Alba Verifica" not in testo
+        assert client.get(f"/fascicoli/{fascicolo.id}/documenti/{id_documento}/scarica").data == scaricato.data
+
+
 
 def test_lex_elenco_fatture_pagina_e_apre_documenti_filtrati(tmp_path: Path):
     from pct.clienti import GestioneClienti

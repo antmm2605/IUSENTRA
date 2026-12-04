@@ -379,3 +379,29 @@ def test_generazione_parcella_rollback_se_una_voce_concorre(archivi_parcelle_tim
     assert documenti.tutte() == parcelle.tutte() == []
     assert [persistito.get(voce.id).stato for voce in voci] == [StatoTimesheet.VALIDATO] * 2
     assert persistito.get(voci[1].id).note == "Modifica concorrente"
+
+
+def test_parcella_rifiuta_la_revisione_superata_anche_con_archivio_riletto(archivi_parcelle_timesheet):
+    from pct.economic_pipeline import genera_parcella_da_timesheet
+    from pct.timesheet import StatoTimesheet
+    from pct.timesheet_sql_writer import TimesheetConflict
+
+    id_cliente, apri = archivi_parcelle_timesheet
+    timesheet, _ = apri()
+    voce = timesheet.crea(
+        descrizione="Esame degli atti", minuti=60, valore_unitario=100, id_cliente=id_cliente,
+        stato=StatoTimesheet.VALIDATO,
+    )
+    revisioni = {voce.id: voce.revisione}
+    altro, _ = apri()
+    altro.aggiorna(voce.id, minuti=90)
+    corrente, parcelle = apri()
+
+    with pytest.raises(TimesheetConflict):
+        genera_parcella_da_timesheet(
+            timesheet=corrente, fatturazione=parcelle, entry_ids=[voce.id], entry_revisions=revisioni,
+        )
+
+    assert parcelle.tutte() == []
+    aggiornata = corrente.get(voce.id)
+    assert aggiornata.minuti == 90 and aggiornata.stato is StatoTimesheet.VALIDATO

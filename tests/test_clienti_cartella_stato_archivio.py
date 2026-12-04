@@ -951,6 +951,22 @@ def test_registro_attivita_lex_usa_filtri_nativi_e_permesso(monkeypatch):
         assert any(campo["value"] == "Registrazione di collaudo" for campo in blocchi[0]["fields"])
         assert blocchi[1]["items"][0]["href"] == "/registro-attivita?da=2026-11-25&a=2026-11-25&id_utente=U1&azione=clienti.crea"
 
+        dettaglio = registro_attivita_http_payload(blocchi[0]["actions"][0]["prompt"])
+        scheda, = dettaglio["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "ID evento", "value": "A1"} in scheda["fields"]
+        assert chiamate[-1] == {"limit": 10000}
+        assert "Evento audit non trovato" in registro_attivita_http_payload("Mostra evento audit id inesistente")["answer"]
+
+        esportazione = domanda.replace("Mostrami il", "Esporta il") + " in CSV"
+        snapshot = list(chiamate)
+        [scheda] = registro_attivita_http_payload(esportazione)["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["items"][0]["href"] == (
+            "/audit/esporta.csv?da=2026-11-25&a=2026-11-25T23%3A59%3A59.999999&id_utente=U1&azione=clienti.crea"
+        )
+        assert "Ometti il numero di pagina" in registro_attivita_http_payload(esportazione.removesuffix(" in CSV") + " pagina 2")["answer"]
+        assert "un solo operatore" in registro_attivita_http_payload(domanda.replace("Mario Rossi", "Inesistente"))["answer"]
+        assert chiamate == snapshot
+
 
 def test_utenti_studio_lex_isola_studio_e_legge_permessi_effettivi(monkeypatch):
     from flask import Flask, g

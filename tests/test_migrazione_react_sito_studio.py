@@ -390,7 +390,14 @@ def test_lex_revisioni_sito_legge_la_fotografia_storica_e_rispetta_lo_studio(tmp
             repo.save_design_revision(site_id, label=f"Successiva {i}", snapshot={})
         assert "Pagina successiva" in json.dumps(leggi("Mostra le revisioni del sito dello studio"))
         assert "Prima modifica" in json.dumps(leggi("Mostra le revisioni del sito dello studio pagina 2"))
-        domanda = f"Mostra la revisione del sito dello studio id {revisione['id']} pagina id {pagina['id']}"
+        versione = f"Mostra la revisione del sito dello studio id {revisione['id']}"
+        storia = leggi(versione)["lex_unified_chat"]["renderer_blocks"]
+        design = next(voce for voce in storia if voce.get("title") == "Design salvato")
+        assert any(campo["label"] == "Pagine conservate" for campo in design["fields"])
+        pagina_storica = next(voce for voce in storia if voce.get("title") == "Pagina storica")
+        domanda = pagina_storica["actions"][0]["prompt"]
+        assert domanda == versione + f" pagina id {pagina['id']}"
+        assert "La pagina non è presente" in leggi(versione + " pagina id 99999")["answer"]
         dettaglio = json.dumps(leggi(domanda))
         assert "Testo storico" in dettaglio and "Testo attuale" not in dettaglio
         g.tenant = SimpleNamespace(slug="studio-b", nome="Studio B")

@@ -609,3 +609,51 @@ def test_lex_pagina_i_messaggi_omonimi_nella_casella_json_senza_riscriverla(tmp_
     assert [voce["id"] for voce in prima[:8] + seconda] == [f"test-{n:02}" for n in range(11)]
     assert len(prima) == 9
     assert path.read_bytes() == precedente
+
+
+def test_lex_sentenza_da_casella_json_esclude_le_ricevute_e_i_messaggi_inviati(tmp_path, monkeypatch):
+    from hashlib import sha256
+    from types import SimpleNamespace
+
+    import fitz
+
+    from lex.sentenza_pec import iter_sentenze_pec_verificate
+    from pct.email_client import CartellaEmail, EmailRicevuta, GestioneEmailRicevute
+    from pct.fascicoli import Fascicolo, TipoFascicolo
+    from web.services import email_storage_runtime, storage_runtime, tenant_paths
+    from web.services.document_ocr_documento import MAX_DOCUMENTO_BYTES
+
+    path = tmp_path / "email" / "casella.json"
+    archivio = GestioneEmailRicevute(str(path))
+    with fitz.open() as pdf:
+        pdf.new_page().insert_text((60, 60), "TRIBUNALE DI PALMI\nRG 23/2026\nSENTENZA\n"
+                                  "TRA Marco Moscato e la controparte.\n"
+                                  "P.Q.M.\nIl giudice accoglie la domanda di collaudo.")
+        originale = pdf.tobytes()
+    for ident, titolo, cartella in (
+        ("ricevuta", "Accettazione deposito RG 23/2026", CartellaEmail.INBOX),
+        ("inviata", "Atto inviato RG 23/2026", CartellaEmail.INVIATI),
+        ("archiviata", "Provvedimento depositato RG 23/2026", "ARCHIVIO"),
+    ):
+        nome = "atto.pdf"
+        allegato = archivio._salva_allegato(ident, nome, originale)
+        archivio.aggiungi(EmailRicevuta(
+            id=ident, oggetto=titolo, mittente="cancelleria@giustiziacert.test", cartella=cartella,
+            allegati=[
+                {"nome": "oltre-limite.pdf", "size": MAX_DOCUMENTO_BYTES + 1},
+                {**allegato, "nome": nome, "size": len(originale), "mime": "application/pdf"},
+            ],
+        ))
+    profilo = SimpleNamespace(effective_mode="JSON", selected_mode="JSON")
+    monkeypatch.setattr(tenant_paths, "tenant_data_path", lambda *_, **__: str(path))
+    monkeypatch.setattr(email_storage_runtime, "_context_for_path", lambda _: (None, tmp_path))
+    monkeypatch.setattr(email_storage_runtime, "resolve_storage_runtime", lambda **_: profilo)
+    monkeypatch.setattr(storage_runtime, "get_request_storage_runtime", lambda _: profilo)
+    fascicolo = Fascicolo(
+        id="F1", numero="2026/1", titolo="Esempio", tipo=TipoFascicolo.CIVILE, numero_rg="23", anno_rg=2026,
+        tribunale="Tribunale di Palmi", nome_cliente="Marco Moscato",
+    )
+    impronta = sha256(originale).hexdigest()
+    [sentenza] = iter_sentenze_pec_verificate(fascicolo, 2026, impronta_scelta=impronta)
+    assert sentenza.href == f"/email/messaggio/archiviata/allegato/1?impronta={impronta}"
+    assert sentenza.dati == originale

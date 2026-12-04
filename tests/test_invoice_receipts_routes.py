@@ -159,7 +159,15 @@ def test_lex_storna_incasso_collegato_dalla_prima_nota(invoice_receipts, tmp_pat
         azioni = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"]
         conferma = next(azione["prompt"] for azione in azioni if azione.get("requires_confirmation"))
         assert repo.summary(invoice_id)["paid_cents"] == 40000
+        assert "La conferma non è più disponibile" in registra_incasso_http_payload(
+            "Conferma storno incasso " + "0" * 24,
+        )["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fatturazione.leggi")
+        assert "non consente" in registra_incasso_http_payload(conferma)["answer"]
+        assert repo.summary(invoice_id)["paid_cents"] == 40000
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
         assert "Storno registrato" in registra_incasso_http_payload(conferma)["answer"]
+        assert "Storno già registrato" in registra_incasso_http_payload(conferma)["answer"]
     assert repo.summary(invoice_id)["paid_cents"] == 0
     assert len(cash.load()) == 2
 

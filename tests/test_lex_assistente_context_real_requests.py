@@ -6634,3 +6634,65 @@ def test_lex_sincronizza_il_repertorio_uffici_e_rilegge_il_report_nativo(tmp_pat
             assert "non consente" in chat(storico)["answer"]
             assert "non consente" in chat("Sincronizza gli uffici giudiziari")["answer"]
             assert client.get("/api/uffici/sync/report").status_code == 403
+
+
+def test_lex_apre_i_pdf_nativi_di_fascicolo_e_faldone_per_ufficio_e_cliente(tmp_path):
+    import fitz
+
+    from pct.clienti import GestioneClienti, TipoCliente
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.tenant import GestioneTenant
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    clienti = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db)
+    cliente, = clienti.tutti()
+    omonimo = clienti.nuovo(TipoCliente.PERSONA_FISICA, nome=cliente.nome, cognome=cliente.cognome)
+    fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
+    palmi = fascicoli.nuovo(
+        "Pratica Palmi di collaudo", TipoFascicolo.CIVILE, id_cliente=cliente.id,
+        numero_rg="345", anno_rg=2026, tribunale="Tribunale di Palmi",
+    )
+    reggio = fascicoli.nuovo(
+        "Pratica Reggio dell’omonimo", TipoFascicolo.CIVILE, id_cliente=omonimo.id,
+        numero_rg="345", anno_rg=2026, tribunale="Tribunale di Reggio Calabria",
+    )
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def pdf(domanda, url):
+            esito = chat(domanda)
+            assert esito["query_type"] == "pdf_fascicolo_cliente"
+            [scheda] = esito["lex_unified_chat"]["renderer_blocks"]
+            [azione] = scheda["actions"]
+            assert azione["href"] == url
+            risposta = client.get(url)
+            assert risposta.status_code == 200 and risposta.mimetype == "application/pdf"
+            with fitz.open(stream=risposta.data, filetype="pdf") as documento:
+                return "\n".join(pagina.get_text() for pagina in documento)
+
+        assert "Indica un solo fascicolo" in chat("Scarica il PDF del fascicolo RG 345/2026")["answer"]
+        copertina = pdf(
+            "Apri la copertina PDF del fascicolo RG 345/2026 presso il Tribunale di Palmi",
+            f"/fascicoli/{palmi.id}/copertina",
+        )
+        assert palmi.titolo in copertina and "Tribunale di Palmi" in copertina
+        ubicazione = pdf(f"Scarica il PDF del fascicolo ID {reggio.id}", f"/fascicoli/{reggio.id}/pdf")
+        assert reggio.numero in ubicazione and "Reggio" in ubicazione and palmi.titolo not in ubicazione
+        assert "Più schede cliente visibili" in chat("Scarica il PDF del faldone del cliente Marco Moscato")["answer"]
+        assert "Non ho trovato una cartella" in chat("Apri la copertina del faldone cliente persona inesistente")["answer"]
+        for estratto, destinazione in (("la copertina", "copertina"), ("il PDF", "pdf")):
+            testo = pdf(
+                f"Apri {estratto} del faldone del cliente CF {cliente.codice_fiscale}",
+                f"/clienti/{cliente.id}/faldone/{destinazione}",
+            )
+            assert palmi.titolo in testo and "Tribunale di Reggio Calabria" not in testo
+            if destinazione == "pdf":
+                assert testo.count(palmi.titolo) == 1

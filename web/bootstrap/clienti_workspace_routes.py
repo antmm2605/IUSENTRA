@@ -131,13 +131,9 @@ def register_clienti_workspace_routes(
                 "CONSULENZA",
                 "ALTRO",
             ]
-            fascicoli_per_tipo_raw: dict[str, list[dict[str, Any]]] = {}
-            for tipo in ordine:
-                gruppo = [fascicolo.to_dict() for fascicolo in fascicoli_attivi if fascicolo.tipo.value == tipo]
-                if gruppo:
-                    fascicoli_per_tipo_raw[tipo] = gruppo
+            fascicoli_per_tipo: dict[str, list[dict[str, Any]]] = {tipo: [] for tipo in ordine}
             for fascicolo in fascicoli_attivi:
-                fascicoli_per_tipo_raw.setdefault(fascicolo.tipo.value, []).append(fascicolo.to_dict())
+                fascicoli_per_tipo.setdefault(fascicolo.tipo.value, []).append(fascicolo.to_dict())
 
             scad_pdf: list[dict[str, Any]] = []
             for fascicolo in tutti:
@@ -188,7 +184,7 @@ def register_clienti_workspace_routes(
                     "codice_fiscale": cliente.codice_fiscale or "",
                     "partita_iva": getattr(cliente, "partita_iva", "") or "",
                 },
-                fascicoli_per_tipo=fascicoli_per_tipo_raw,
+                fascicoli_per_tipo={tipo: gruppo for tipo, gruppo in fascicoli_per_tipo.items() if gruppo},
                 scadenze_aperte=scad_pdf,
                 timeline=timeline_pdf[:20],
                 note=note,

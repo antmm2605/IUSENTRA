@@ -2264,6 +2264,13 @@ def test_assistente_salva_dati_verificati_notifiche_con_revisione(tmp_path: Path
             assert fonte.id in scheda["url"]
             return azioni["items"][0]["prompt"]
 
+        assert "Non risultano dati verificati" in chat(
+            f"Mostra i dati verificati delle notifiche del fascicolo id {pratica.id} atto id {atto.id}",
+        )["answer"]
+        assert "Indica ciascun dato una sola volta" in chat(domanda + "; notifica estero=no")["answer"]
+        assert "Per le condizioni indica sì o no" in chat(domanda.replace("estero=no", "estero=forse"))["answer"]
+        assert "Indica notifica estero" in chat(domanda.replace("; notifica estero=no", ""))["answer"]
+
         conferma = prepara()
         obsoleta = prepara()
         assert not archivio.elenco(pratica.id)

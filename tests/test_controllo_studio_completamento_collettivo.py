@@ -204,6 +204,51 @@ def test_lex_completa_solo_le_scadute_selezionate_dopo_conferma(monkeypatch, db,
     assert all("Verifica conclusa" in righe[sid]["note"] for sid in ("non-selezionata", "futura"))
 
 
+
+def test_lex_completamento_selezione_verifica_lo_stesso_rg_nell_ufficio_richiesto(db, monkeypatch, tmp_path):
+    from lex.http_completa_scadenze import completa_scadenze_http_payload as lex
+    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.scadenziario import GestioneScadenziario
+
+    fascicoli = GestioneFascicoli(str(tmp_path / "fascicoli.json"), studio_db=db)
+    roma = fascicoli.nuovo("Pratica civile", TipoFascicolo.CIVILE, numero_rg="42", anno_rg=2026, tribunale="Tribunale di Roma")
+    milano = fascicoli.nuovo("Pratica civile", TipoFascicolo.CIVILE, numero_rg="42", anno_rg=2026, tribunale="Tribunale di Milano")
+    mirror = str(tmp_path / "scadenze.json")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: fascicoli)
+    monkeypatch.setattr("web.helpers.get_scadenziario", lambda: GestioneScadenziario(mirror, studio_db=db))
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: str(tmp_path / "letture.json"))
+    for sid, pratica in (("roma-1", roma), ("roma-2", roma), ("milano-1", milano)):
+        inserisci(db, sid, "2020-01-01")
+        db.conn.execute(
+            "UPDATE scadenze SET id_fascicolo = ?, dati_json = json_set(dati_json, '$.id_fascicolo', ?) WHERE id = ?",
+            (pratica.id, pratica.id, sid),
+        )
+        db.conn.execute("COMMIT")
+
+    app = Flask(__name__)
+    app.secret_key = "solo test"
+    app.extensions["core_runtime"] = {"audit": lambda *args, **kwargs: None, "sync_pubblica": lambda *args: None}
+    with app.test_request_context():
+        def stati():
+            return dict(db.conn.execute("SELECT id, stato FROM scadenze").fetchall())
+
+        g.utente_corrente = SimpleNamespace(id="test", username="operatore", ha_permesso=lambda _: True)
+        domanda = "Completa le scadenze ID roma-1, roma-2 del fascicolo RG 42/2026"
+        assert "un solo fascicolo visibile" in lex(domanda)["answer"]
+        assert "non è disponibile" in lex(domanda + " presso il Tribunale di Milano")["answer"]
+        assert "non è disponibile" in lex(domanda.replace("roma-2", "milano-1") + " presso il Tribunale di Roma")["answer"]
+        g.utente_corrente.ha_permesso = lambda scope: scope != "fascicoli.leggi"
+        assert "non consente di consultare il fascicolo" in lex(domanda)["answer"]
+        g.utente_corrente.ha_permesso = lambda _: True
+        assert stati() == {"roma-1": "APERTO", "roma-2": "APERTO", "milano-1": "APERTO"}
+
+        proposta = lex(domanda + " presso il Tribunale di Roma")["lex_unified_chat"]["renderer_blocks"]
+        assert all({"label": "Ufficio giudiziario", "value": "Tribunale di Roma"} in scheda["fields"] for scheda in proposta[:-1])
+        assert all({"label": "R.G.", "value": roma.rg_completo} in scheda["fields"] for scheda in proposta[:-1])
+        assert "2 scadenze segnate come completate" in lex(proposta[-1]["items"][0]["prompt"])["answer"]
+        assert stati() == {"roma-1": "COMPLETATO", "roma-2": "COMPLETATO", "milano-1": "APERTO"}
+
+
 def test_lex_priorita_conserva_filtri_ordine_e_fonte(monkeypatch, db, tmp_path):
     from urllib.parse import parse_qs, urlsplit
 

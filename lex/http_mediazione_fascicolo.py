@@ -1,10 +1,14 @@
 """Consultazione dei procedimenti di mediazione collegati al fascicolo."""
 from __future__ import annotations
 
+import json
 import re
+import secrets
+import time
 from datetime import datetime
 from urllib.parse import quote, urlencode
 
+from .conferme_operazioni import TTL, crea_conferma, percorso_conferma
 from .fascicolo_accesso import fascicoli_per_riferimento
 from .formatting.ui_payloads import direct_answer_payload
 
@@ -32,6 +36,9 @@ _INCONTRO = re.compile(
     r"\s+(?:del fascicolo|della pratica)(?:\s+(?P<fascicolo>.+?))?\s*[.!?]?\s*$",
     re.I,
 )
+
+_CONFERMA_INCONTRO = re.compile(r"conferma incontro di mediazione ([a-f0-9]{24})", re.I)
+_AMBITO_INCONTRO = "incontro_mediazione"
 
 _BOZZA_PDF = re.compile(
     r"\s*(?P<azione>prepara|genera|crea|mostra(?:mi)?|apri|scarica)\s+(?:la\s+)?"
@@ -198,6 +205,7 @@ _STATI = {
 def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
     nuova = _NUOVA.fullmatch(question)
     incontro = _INCONTRO.fullmatch(question)
+    conferma_incontro = _CONFERMA_INCONTRO.fullmatch(question.strip().rstrip(".?!"))
     bozza_pdf = _BOZZA_PDF.fullmatch(question)
     documenti = _DOCUMENTI.fullmatch(question)
     collega_documento = _COLLEGA_DOCUMENTO.fullmatch(question)
@@ -213,10 +221,10 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
     if verifiche and not verifiche["tipo"] and verifiche["azione"].casefold() != "cosa manca":
         verifiche = None
     match = nuova or incontro or bozza_pdf or documenti or collega_documento or storico or parti or aggiungi_parte or rimuovi_parte or date_mediazione or proroga or esito or deposito or verifiche or _RICHIESTA.fullmatch(question)
-    if not match:
+    if not (match or conferma_incontro):
         return None
 
-    from flask import current_app
+    from flask import current_app, g, session
     from pct.mediazione_procedimenti import MediazioneProcedimentiRepository
     from pct.template_atti_lex_service import normalize_text
     from web.helpers import get_fascicoli
@@ -232,8 +240,30 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
     if not utente_ha_permesso("fascicoli.leggi"):
         return risposta("Il profilo attivo non consente di consultare le mediazioni del fascicolo.")
     genera_pdf = bozza_pdf and bozza_pdf["azione"].casefold() in {"prepara", "genera", "crea"}
-    if (nuova or incontro or genera_pdf or collega_documento or aggiungi_parte or rimuovi_parte or proroga or esito or deposito) and not utente_ha_permesso("fascicoli.scrivi"):
+    modifica = nuova or incontro or conferma_incontro or genera_pdf or collega_documento or aggiungi_parte or rimuovi_parte or proroga or esito or deposito
+    if modifica and not utente_ha_permesso("fascicoli.scrivi"):
         return risposta("Il profilo attivo non consente di modificare la mediazione nel fascicolo.")
+    utente_id = str(getattr(g.get("utente_corrente"), "id", "") or "")
+    contesto = [utente_id, session.get("tenant_slug")] if utente_id else None
+    if conferma_incontro:
+        percorso = percorso_conferma(_AMBITO_INCONTRO, conferma_incontro[1].casefold())
+        try:
+            proposta = json.loads(percorso.read_text(encoding="utf-8"))
+            if not contesto or proposta["contesto"] != contesto or time.time() - proposta["creato"] > TTL:
+                return risposta("La conferma non è più valida. Riapri il procedimento di mediazione.")
+            percorso.unlink()
+        except FileNotFoundError:
+            return risposta("La conferma non è più valida. Riapri il procedimento di mediazione.")
+        nativa = current_app.view_functions["fascicolo_mediazioni"](proposta["fascicolo"], aggiunta_incontro=proposta)
+        esito_nativo = current_app.make_response(nativa).get_json() or {}
+        if not esito_nativo.get("ok"):
+            return risposta(esito_nativo.get("message") or "L’incontro non è stato registrato.")
+        fid = quote(str(proposta["fascicolo"]), safe="")
+        parametri = urlencode({"fascicolo": proposta["fascicolo"], "procedimento": proposta["id"]})
+        return risposta("Incontro di mediazione registrato.", [{
+            "type": "actions", "items": [{"label": "Apri procedimento di mediazione", "href": f"/fascicoli/{fid}#mediazione?{parametri}"}],
+        }])
+
     if nuova:
         riferimento = nuova["fascicolo"]
         titolo = nuova["titolo"][1:-1].strip()
@@ -760,11 +790,25 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
             return risposta("Il procedimento ha raggiunto il limite di 100 incontri registrabili.")
         parametri = urlencode({"fascicolo": fascicolo.id, "procedimento": procedimento["id"],
                                "versione": procedimento["versione"], **incontro_bozza})
-        return risposta("Verifica l’incontro nel modulo e premi «Salva procedimento».", [{
+        azioni = [{"label": "Apri Aggiungi incontro di mediazione", "href": f"/fascicoli/{fid}#mediazione?{parametri}"}]
+        if contesto:
+            nonce = secrets.token_hex(12)
+            crea_conferma(_AMBITO_INCONTRO, nonce, {
+                "contesto": contesto, "creato": time.time(), "fascicolo": fascicolo.id, "id": procedimento["id"],
+                "versione": procedimento["versione"], "incontro": incontro_bozza,
+            })
+            azioni.append({
+                "label": "Conferma la registrazione", "kind": "mutation", "requires_confirmation": True,
+                "prompt": f"Conferma incontro di mediazione {nonce}",
+            })
+        return risposta("Verifica i dati dell’incontro prima di registrarlo.", [{
             "type": "client_card", "title": procedimento.get("titolo") or "Procedimento di mediazione",
             "subtitle": fascicolo.titolo,
-            "fields": [{"label": "Incontro", "value": quando.strftime("%d/%m/%Y %H:%M")}],
-            "actions": [{"label": "Apri Aggiungi incontro di mediazione", "href": f"/fascicoli/{fid}#mediazione?{parametri}"}],
+            "fields": [{"label": label, "value": valore} for label, valore in (
+                ("Incontro", quando.strftime("%d/%m/%Y %H:%M")), ("Luogo", incontro_bozza["luogo"]),
+                ("Presenze", incontro_bozza["presenze"]), ("Note", incontro_bozza["note"]),
+            ) if valore],
+            "actions": azioni,
         }])
 
     blocchi = []

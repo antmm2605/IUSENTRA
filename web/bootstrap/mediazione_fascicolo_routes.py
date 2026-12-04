@@ -47,11 +47,11 @@ def register_mediazione_fascicolo_routes(
         return jsonify(ok=False, message="Operazione non riuscita. I dati inseriti restano nel modulo; riprova il salvataggio."), 503
 
     @app.route("/api/fascicoli/<id_fasc>/mediazioni", methods=["GET", "POST"])
-    def fascicolo_mediazioni(id_fasc):
+    def fascicolo_mediazioni(id_fasc, *, aggiunta_incontro=None):
         try:
             gf, fasc, repo, user = context(id_fasc, request.method == "POST")
             if request.method == "POST":
-                body = request.get_json(silent=True)
+                body = aggiunta_incontro if aggiunta_incontro is not None else request.get_json(silent=True)
                 if not isinstance(body, dict):
                     raise ValueError("Dati del procedimento non validi.")
                 identifier = str(body.get("id") or "")
@@ -61,6 +61,10 @@ def register_mediazione_fascicolo_routes(
                 version = body.get("versione", 0)
                 if not isinstance(version, int) or isinstance(version, bool) or version < 0 or (previous and version == 0):
                     raise ValueError("Versione del procedimento non valida.")
+                if aggiunta_incontro is not None:
+                    if not previous or previous["versione"] != version:
+                        raise ValueError("Il procedimento è cambiato. Riapri la proposta dell’incontro.")
+                    body = {**previous, "incontri": [*previous.get("incontri", []), aggiunta_incontro["incontro"]]}
                 payload = normalizza(body, {d.id for d in fasc.documenti})
                 collega_organismo(payload, previous, app.config)
                 salvato = repo.salva(fasc.id, identifier, version, payload, str(user.id))

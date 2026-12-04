@@ -236,7 +236,7 @@ def test_lex_prepara_nuova_mediazione_senza_creare_il_procedimento(procedure, mo
         assert not repo.lista(pratica.id)
 
 
-def test_lex_incontro_mediazione_vincola_la_bozza_a_procedimento_e_versione(procedure, monkeypatch):
+def test_lex_incontro_mediazione_vincola_la_bozza_a_procedimento_e_versione(procedure, monkeypatch, tmp_path):
     from urllib.parse import parse_qs, urlsplit
 
     from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
@@ -251,9 +251,16 @@ def test_lex_incontro_mediazione_vincola_la_bozza_a_procedimento_e_versione(proc
         "Aggiungi un incontro il 18/12/2026 alle 14:15 luogo «Sede nuova» "
         "nella mediazione «MED-21» del fascicolo"
     )
-    with Flask(__name__).test_request_context():
+    app = Flask(__name__)
+    app.config.update(SECRET_KEY="collaudo", FASCICOLI_DB=str(tmp_path / "fascicoli.json"))
+    register_mediazione_fascicolo_routes(
+        app, get_fascicoli=lambda: gestore, cliente_accessibile=lambda _: True,
+        salva_documento_fascicolo=None, decrypt_doc=lambda dati: dati,
+    )
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "letture.json")
+    with app.test_request_context(method="POST"):
         abilitazioni = {"fascicoli.leggi"}
-        g.utente_corrente = SimpleNamespace(ha_permesso=abilitazioni.__contains__)
+        g.utente_corrente = SimpleNamespace(id="qa", ha_permesso=abilitazioni.__contains__)
         assert "non consente" in mediazione_fascicolo_http_payload(domanda, pratica.id)["answer"]
         abilitazioni.add("fascicoli.scrivi")
         esito = mediazione_fascicolo_http_payload(domanda, pratica.id)
@@ -265,6 +272,23 @@ def test_lex_incontro_mediazione_vincola_la_bozza_a_procedimento_e_versione(proc
         assert "data e un orario validi" in mediazione_fascicolo_http_payload(
             domanda.replace("14:15", "26:15"), pratica.id,
         )["answer"]
+
+
+        def conferma(payload):
+            azioni = payload["lex_unified_chat"]["renderer_blocks"][0]["actions"]
+            return next(azione["prompt"] for azione in azioni if azione.get("requires_confirmation"))
+
+        precedente = conferma(esito)
+        [salvato] = repo.lista(pratica.id)
+        repo.salva(pratica.id, identificativo, salvato["versione"], dict(salvato, note_riservate="Nota preservata"), "studio")
+        assert "procedimento è cambiato" in mediazione_fascicolo_http_payload(precedente)["answer"]
+        proposta = conferma(mediazione_fascicolo_http_payload(domanda, pratica.id))
+        assert "Incontro di mediazione registrato" in mediazione_fascicolo_http_payload(proposta)["answer"]
+        assert "non è più valida" in mediazione_fascicolo_http_payload(proposta)["answer"]
+        assert "già registrato" in mediazione_fascicolo_http_payload(domanda, pratica.id)["answer"]
+    [salvato] = repo.lista(pratica.id)
+    assert salvato["versione"] == 3 and salvato["note_riservate"] == "Nota preservata"
+    assert [riga["luogo"] for riga in salvato["incontri"]] == ["Prima sede", "Sede nuova"]
 
 
 def test_lex_bozza_mediazione_distingue_preparazione_e_download_salvato(procedure, monkeypatch):

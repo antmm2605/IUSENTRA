@@ -1600,6 +1600,10 @@ def test_assistente_legge_lavorazione_appuntamento(tmp_path: Path):
                                   id_appuntamento=impegno.id, stato=StatoTermine.BOZZA)
     da_scartare = scadenziario.nuova("Proposta da escludere", TipoTermine.ALTRO, "2030-12-11",
                                      id_appuntamento=impegno.id, stato=StatoTermine.BOZZA)
+    decorsa = scadenziario.nuova(
+        "Proposta di appello decorsa", TipoTermine.IMPUGNAZIONE, "2024-12-01", stato=StatoTermine.BOZZA,
+        deadline_profile_code="CIV_APPELLO_LUNGO", perentorio=True,
+    )
     with app.test_client() as client:
         _login(client, studio, admin)
         nativo = client.get("/api/v1/ui/agenda/lavorazione", query_string={"id": impegno.id}).get_json()
@@ -1623,9 +1627,24 @@ def test_assistente_legge_lavorazione_appuntamento(tmp_path: Path):
         assert {"label": "ID scadenza", "value": proposta.id} in riepilogo_scadenza["fields"]
         assert relativa["title"] == nativa_scadenza["proposte"][0]["titolo"]
         assert link["items"][0]["href"] == f"/scadenziario/{proposta.id}"
-        decisione = client.post("/api/assistente/context", json={
-            "question": scheda_proposta["actions"][0]["prompt"],
-        }).get_json()
+        def lex(domanda):
+            return client.post("/api/assistente/context", json={"question": domanda}).get_json()
+
+        assert scheda_proposta["actions"][0]["prompt"].endswith(proposta.id)
+        elenco = lex("Mostra le proposte di scadenza in attesa")["lex_unified_chat"]["renderer_blocks"]
+        assert {voce["title"] for voce in elenco if voce["type"] == "client_card"} == {proposta.titolo, da_scartare.titolo}
+        scadute = lex("Mostra le proposte di scadenza decorse")["lex_unified_chat"]["renderer_blocks"]
+        assert scadute[0]["title"] == decorsa.titolo
+        assert "già decorso" in lex(f"Conferma la proposta di scadenza «{decorsa.titolo}»")["answer"]
+        assert "già decorso" in lex(f"Conferma la proposta di scadenza ID {decorsa.id}")["answer"]
+        assert scadenziario.get(decorsa.id).stato is StatoTermine.BOZZA
+        assert "Non risultano proposte visibili" in lex("Esamina la proposta di scadenza «Altra proposta»")["answer"]
+        assert "disponibili in 1 pagine" in lex("Mostra le proposte di scadenza in attesa pagina 2")["answer"]
+        domanda_proposta = f"Conferma la proposta di scadenza «{proposta.titolo}»"
+        anteprima = lex(domanda_proposta)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        scadenziario.aggiorna(proposta.id, note="Fonte aggiornata durante il riesame")
+        assert "La proposta è cambiata" in lex(anteprima)["answer"]
+        decisione = lex(domanda_proposta)
         conferma = decisione["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
         prima = client.get("/api/v1/ui/agenda/lavorazione", query_string={"id": impegno.id}).get_json()
         assert [riga["id"] for riga in prima["proposte"]] == [proposta.id, da_scartare.id]

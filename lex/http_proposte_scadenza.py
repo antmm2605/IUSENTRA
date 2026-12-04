@@ -19,6 +19,7 @@ _AZIONE = re.compile(
     r"(?:\s+(?:del fascicolo|della pratica)\s+(.+?))?\s*[.!?]?\s*$", re.I,
 )
 _PER_PAGINA = 8
+_TERMINE_DECORSO = "Il termine proposto è già decorso. Puoi riesaminarlo con «Esamina la proposta di scadenza»."
 
 
 def proposte_scadenza_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
@@ -83,7 +84,9 @@ def proposte_scadenza_http_payload(question: str, fascicolo_id: str = "") -> dic
     if not voci:
         return risposta("Non risultano proposte visibili con questo riferimento.")
     if azione and verbo.casefold() == "conferma" and voci[0][1] == "proposte-decorse":
-        return risposta("Il termine proposto è già decorso. Puoi riesaminarlo con «Esamina la proposta di scadenza».")
+        return risposta(_TERMINE_DECORSO)
+    if azione and verbo.casefold() in {"conferma", "scarta"}:
+        return decidi_proposta_scadenza_http_payload(question, scelta=(verbo.casefold(), voci[0][0]["id"]))
 
     pagina = int(lista[3] or 1) if lista else 1
     pagine = (len(voci) + _PER_PAGINA - 1) // _PER_PAGINA
@@ -117,11 +120,11 @@ _MODIFICA_ID = re.compile(
 _CONFERMA_MODIFICA = re.compile(r"conferma decisione proposta scadenza ([a-f0-9]{24})", re.I)
 
 
-def decidi_proposta_scadenza_http_payload(question: str) -> dict | None:
+def decidi_proposta_scadenza_http_payload(question: str, *, scelta: tuple[str, str] | None = None) -> dict | None:
     testo = question.strip().rstrip(".?!")
     modifica = _MODIFICA_ID.fullmatch(testo)
     conferma = _CONFERMA_MODIFICA.fullmatch(testo)
-    if not (modifica or conferma):
+    if not (modifica or conferma or scelta):
         return None
 
     import json
@@ -131,6 +134,7 @@ def decidi_proposta_scadenza_http_payload(question: str) -> dict | None:
 
     from flask import current_app, g
     from pct.agenda_lavorazione import e_bozza
+    from pct.proposte_decorse import AZIONABILE, classifica
     from web.helpers import get_fascicoli, get_scadenziario
     from web.services.registro_letture_runtime import tenant_corrente
     from web.services.scadenza_proposta_accesso import proposta_scadenza_visibile
@@ -158,11 +162,16 @@ def decidi_proposta_scadenza_http_payload(question: str) -> dict | None:
         except FileNotFoundError:
             return risposta("La conferma non è più valida. Riapri la proposta.")
         azione, identificativo, motivo = proposta["azione"], proposta["id"], proposta["motivo"]
+    elif scelta:
+        azione, identificativo = scelta
+        motivo = ""
     else:
         azione, identificativo, motivo = modifica[1].casefold(), modifica[2], (modifica[3] or "").strip()
     scadenza = get_scadenziario().get(identificativo)
     if not scadenza or not e_bozza(scadenza) or not proposta_scadenza_visibile(scadenza, get_fascicoli):
         return risposta("Nessuna proposta in bozza consultabile con questo riferimento.")
+    if azione == "conferma" and classifica(scadenza) != AZIONABILE:
+        return risposta(_TERMINE_DECORSO)
     revisione = sha256(json.dumps(scadenza.to_dict(), sort_keys=True).encode()).hexdigest()
     if conferma:
         if proposta["revisione"] != revisione:

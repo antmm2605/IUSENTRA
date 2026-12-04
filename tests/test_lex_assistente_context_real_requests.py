@@ -6075,6 +6075,29 @@ def test_lex_scadenze_filtra_e_esporta_lo_stesso_insieme_nativo(tmp_path):
         assert {voce["title"] for voce in prima[:-1] + seconda[:-1]} == attesi
         assert "disponibili in 2 pagine" in lex(domanda + " pagina 3")["answer"]
 
+        from urllib.parse import parse_qs, urlsplit
+
+        ambito = f"; fascicolo ID {pratica.id}; tipo deposito memoria; solo perentorie"
+        for limite, chiave, valore, titoli in (
+            ("dal 01/02/2027", "dal", "2027-02-01", {"Memoria esclusa per periodo"}),
+            ("fino al 12/01/2027", "al", "2027-01-12", {f"Memoria inclusa {g}" for g in (10, 11, 12)}),
+        ):
+            vista = lex(f"Mostra tutte le scadenze {limite}{ambito}")
+            blocchi = vista["lex_unified_chat"]["renderer_blocks"]
+            assert {voce["title"] for voce in blocchi[:-1]} == titoli
+            href_vista = blocchi[-1]["items"][0]["href"]
+            parametri = parse_qs(urlsplit(href_vista).query)
+            assert parametri[chiave] == [valore]
+            assert ({"dal", "al"} & parametri.keys()) == {chiave}
+            esportazione = lex(f"Esporta tutte le scadenze {limite}{ambito} in CSV")
+            href_csv = esportazione["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+            assert parse_qs(urlsplit(href_csv).query) == parametri
+            csv = client.get(href_csv)
+            assert csv.status_code == 200 and csv.mimetype == "text/csv"
+            contenuto = csv.get_data(as_text=True)
+            assert all(titolo in contenuto for titolo in titoli)
+            assert all(titolo not in contenuto for titolo in (attesi | {"Memoria esclusa per periodo"}) - titoli)
+
         for formato, mime in (("CSV", "text/csv"), ("iCal", "text/calendar")):
             risposta = lex(f"Esporta le scadenze tutte {filtri} in {formato}")
             href = risposta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]

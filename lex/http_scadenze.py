@@ -6,7 +6,7 @@ from datetime import date, datetime
 from urllib.parse import quote, urlencode
 
 from .formatting.ui_payloads import direct_answer_payload
-from .periodo_consultazione import PERIODO, leggi_periodo
+from .periodo_consultazione import estrai_periodo_con_limiti
 
 _RICHIESTA = re.compile(
     r"\s*(?:mostra(?:mi)?|elenca(?:mi)?|quali sono|quali (?:ho|abbiamo)|che)\s+"
@@ -61,15 +61,19 @@ def _filtri_scadenze(question: str, oggi: date) -> tuple[dict[str, str], str, in
             continue
         return "Usa filtri come «tipo deposito memoria», «priorità alta», «fascicolo ID …» o «solo perentorie»."
 
-    if periodo := PERIODO.search(testo):
-        testo = testo[:periodo.start()].strip()
-        try:
-            inizio, fine = leggi_periodo(periodo, oggi)
-        except ValueError:
-            return "Indica una data valida per consultare lo Scadenziario."
-        if inizio > fine:
+    try:
+        periodo = estrai_periodo_con_limiti(testo, oggi)
+    except ValueError:
+        return "Indica una data valida per consultare lo Scadenziario."
+    if periodo:
+        posizione, inizio, fine = periodo
+        testo = testo[:posizione].strip()
+        if inizio and fine and inizio > fine:
             return "La data iniziale deve precedere o coincidere con quella finale."
-        filtri.update(dal=inizio.isoformat(), al=fine.isoformat())
+        if inizio:
+            filtri["dal"] = inizio.isoformat()
+        if fine:
+            filtri["al"] = fine.isoformat()
     cliente = re.fullmatch(r"(?:per\s+(?:il\s+)?|del\s+)cliente\s+(.+)", testo, re.I)
     if testo and not cliente:
         return "Indica il cliente o il periodo. Per esempio «Mostrami le scadenze aperte del cliente Mario Rossi questa settimana»."

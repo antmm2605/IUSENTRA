@@ -11,6 +11,12 @@ PERIODO = re.compile(
     re.I,
 )
 
+_LIMITE_PERIODO = re.compile(rf"(?:^|\s)(dal|(?:fino\s+)?al)\s+({_DATA})$", re.I)
+
+
+def _data_civile(valore: str) -> date:
+    return datetime.strptime(valore, "%d/%m/%Y").date() if "/" in valore else date.fromisoformat(valore)
+
 
 def leggi_periodo(periodo: re.Match[str], oggi: date) -> tuple[date, date]:
     relativo, giorno, da, a = periodo.groups()
@@ -24,8 +30,18 @@ def leggi_periodo(periodo: re.Match[str], oggi: date) -> tuple[date, date]:
             "la prossima settimana": (lunedi + timedelta(days=7), lunedi + timedelta(days=13)),
         }[relativo.lower()]
     else:
-        inizio, fine = (
-            datetime.strptime(d, "%d/%m/%Y").date() if "/" in d else date.fromisoformat(d)
-            for d in (giorno or da, giorno or a)
-        )
+        inizio, fine = (_data_civile(d) for d in (giorno or da, giorno or a))
     return inizio, fine
+
+
+
+def estrai_periodo_con_limiti(testo: str, oggi: date) -> tuple[int, date | None, date | None] | None:
+    if periodo := PERIODO.search(testo):
+        inizio, fine = leggi_periodo(periodo, oggi)
+        return periodo.start(), inizio, fine
+    if limite := _LIMITE_PERIODO.search(testo):
+        valore = _data_civile(limite[2])
+        if limite[1].casefold() == "dal":
+            return limite.start(), valore, None
+        return limite.start(), None, valore
+    return None

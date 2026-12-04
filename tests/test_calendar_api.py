@@ -59,6 +59,35 @@ def test_lex_collega_e_sincronizza_calendario_di_prova(tmp_path):
         assert "pagina" in cronologia["answer"].lower()
 
 
+        def prepara(domanda):
+            [scheda] = lex(domanda)["lex_unified_chat"]["renderer_blocks"]
+            return scheda["actions"][0]["prompt"]
+
+        def calendari():
+            return client.get("/api/v1/ui/calendari/accounts").get_json()
+
+        [demo] = calendari()["connected_calendars"]
+        pausa = f"Metti in pausa il calendario ID {demo['id']}"
+        assert "non è presente" in lex("Metti in pausa il calendario ID inesistente")["answer"]
+        conferma_pausa = prepara(pausa)
+        assert calendari()["connected_calendars"][0]["enabled"]
+        assert "In pausa" in lex(conferma_pausa)["answer"]
+        assert not calendari()["connected_calendars"][0]["enabled"]
+        assert "già nello stato" in lex(pausa)["answer"]
+        assert "non è più valida" in lex(conferma_pausa)["answer"]
+        assert "Stato: Attivo" in lex(prepara(f"Riattiva il calendario ID {demo['id']}"))["answer"]
+        assert calendari()["connected_calendars"][0]["enabled"]
+
+        scollega = f"Scollega l’account calendario ID {account['id']}"
+        assert "Nessun account calendario" in lex("Scollega l’account calendario ID inesistente")["answer"]
+        conferma_disconnessione = prepara(scollega)
+        assert calendari()["accounts"][0]["id"] == account["id"]
+        assert "scollegato" in lex(conferma_disconnessione)["answer"].lower()
+        assert calendari()["accounts"] == []
+        assert not calendari()["connected_calendars"][0]["enabled"]
+        assert "non è più valida" in lex(conferma_disconnessione)["answer"]
+
+
 def test_lex_avvio_oauth_valida_studio_sessione_e_fornitore(tmp_path, monkeypatch):
     from types import SimpleNamespace
     from urllib.parse import parse_qs, urlsplit
@@ -156,3 +185,51 @@ def test_lex_collega_webcal_in_sola_lettura_dopo_conferma(tmp_path, monkeypatch)
         nuovo = lex(comando)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
         assert "già collegata" in lex(nuovo)["answer"]
         assert chiamate == [sorgente]
+
+
+def test_lex_modifica_e_rimuove_solo_il_profilo_webcal_confermato(tmp_path):
+    from tests.test_applicazioni import _crea_operatore, _login
+    from web.helpers import get_calendar_sync
+
+    app = create_app(_cfg_web(tmp_path))
+    _crea_operatore(app)
+    nome = "Calendario udienze"
+    with app.app_context():
+        configurazione = get_calendar_sync()
+        primo = configurazione.create_profile(nome=nome, provider="webcal", source_url="https://example.test/primo.ics")
+        secondo = configurazione.create_profile(nome=nome, provider="webcal", source_url="https://example.test/secondo.ics")
+
+    with app.test_client() as client:
+        _login(client)
+
+        def lex(domanda):
+            risposta = client.post("/api/assistente/context", json={"question": domanda})
+            assert risposta.status_code == 200
+            return risposta.get_json()
+
+        def prepara(domanda):
+            risposta = lex(domanda)
+            assert "example.test" not in repr(risposta)
+            [scheda] = risposta["lex_unified_chat"]["renderer_blocks"]
+            return scheda["actions"][0]["prompt"]
+
+        def profili():
+            with app.app_context():
+                return {profilo["id"]: profilo for profilo in get_calendar_sync().list_profiles()}
+
+        assert "Più calendari" in lex(f'Metti in pausa il profilo calendario "{nome}"')["answer"]
+        assert "Indica l’ID" in lex(f'Rimuovi il profilo calendario "{nome}"')["answer"]
+        pausa = f"Metti in pausa il profilo calendario ID {primo['id']}"
+        assert profili()[primo["id"]]["enabled"]
+        assert "In pausa" in lex(prepara(pausa))["answer"]
+        assert not profili()[primo["id"]]["enabled"] and profili()[secondo["id"]]["enabled"]
+
+        elimina = f"Rimuovi il profilo calendario ID {primo['id']}"
+        conferma_precedente = prepara(elimina)
+        nativo = client.post(f"/api/v1/ui/impostazioni/calendari/profili/{primo['id']}/stato")
+        assert nativo.status_code == 200 and nativo.get_json()["profile"]["enabled"]
+        assert "cambiato" in lex(conferma_precedente)["answer"]
+        assert set(profili()) == {primo["id"], secondo["id"]}
+        conferma = prepara(elimina)
+        assert "eliminato" in lex(conferma)["answer"].lower()
+        assert set(profili()) == {secondo["id"]} and profili()[secondo["id"]]["enabled"]

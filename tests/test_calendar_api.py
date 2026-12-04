@@ -233,3 +233,66 @@ def test_lex_modifica_e_rimuove_solo_il_profilo_webcal_confermato(tmp_path):
         conferma = prepara(elimina)
         assert "eliminato" in lex(conferma)["answer"].lower()
         assert set(profili()) == {secondo["id"]} and profili()[secondo["id"]]["enabled"]
+
+
+def test_lex_risoluzione_conflitto_calendario_verifica_la_voce_corrente(tmp_path):
+    from pct.agenda import TipoAppuntamento
+    from tests.test_applicazioni import _crea_operatore, _login
+    from web.services.react_impostazioni_calendar import _engine
+
+    app = create_app(_cfg_web(tmp_path))
+    _crea_operatore(app)
+    with app.app_context():
+        engine = _engine()
+        locale = engine.agenda.aggiungi("Udienze dello studio", TipoAppuntamento.UDIENZA, "2027-01-15T10:00:00")
+        altra = engine.agenda.aggiungi("Riunione distinta", TipoAppuntamento.RIUNIONE, "2027-02-15T10:00:00")
+
+        def crea_conflitto(voce, remoto):
+            return engine.conflicts.create_conflict(
+                tenant_id=engine.tenant_id, local_type="agenda", local_id=voce.id, provider="demo",
+                conflict_type="modifica_concorrente", local_snapshot=voce.to_dict(), remote_snapshot=remoto,
+            )["id"]
+
+        esatto = crea_conflitto(locale, {
+            "title": "Udienza dal calendario", "start": "2027-01-15T12:00:00+01:00", "end": "2027-01-15T13:00:00+01:00",
+        })
+        da_ignorare = crea_conflitto(altra, {"title": "Udienze diverse", "deleted": True})
+
+    with app.test_client() as client:
+        _login(client)
+
+        def lex(domanda):
+            risposta = client.post("/api/assistente/context", json={"question": domanda})
+            assert risposta.status_code == 200
+            return risposta.get_json()
+
+        def prepara(comando):
+            [scheda] = lex(comando)["lex_unified_chat"]["renderer_blocks"]
+            return scheda["actions"][0]["prompt"]
+
+        richiesta = f"Risolvi il conflitto calendario ID {esatto}"
+        [riepilogo] = lex(richiesta)["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Voce in IUSENTRA", "value": locale.titolo} in riepilogo["fields"]
+        assert {"label": "Voce sul calendario", "value": "Udienza dal calendario"} in riepilogo["fields"]
+        remoto = next(azione["prompt"] for azione in riepilogo["actions"] if azione["label"] == "Usa calendario esterno")
+        conferma_precedente = prepara(remoto)
+        with app.app_context():
+            _engine().agenda.modifica(locale.id, titolo="Udienza riesaminata in studio")
+        assert "Il conflitto è cambiato" in lex(conferma_precedente)["answer"]
+
+        conferma = prepara(remoto)
+        assert "Stato: Risolto" in lex(conferma)["answer"]
+        assert "non è più valida" in lex(conferma)["answer"]
+        assert "non è aperto" in lex(richiesta)["answer"]
+        richiesta_ignora = f"Risolvi il conflitto calendario ID {da_ignorare}"
+        [ignora] = lex(richiesta_ignora)["lex_unified_chat"]["renderer_blocks"]
+        assert "Usa calendario esterno" not in {azione["label"] for azione in ignora["actions"]}
+        assert "non contiene una voce con data" in lex(richiesta_ignora + " usa il calendario esterno")["answer"]
+        assert "Stato: Ignorato" in lex(prepara(richiesta_ignora + " ignora"))["answer"]
+
+    with app.app_context():
+        engine = _engine()
+        assert engine.agenda.get(locale.id).titolo == "Udienza dal calendario"
+        assert engine.agenda.get(altra.id).titolo == altra.titolo
+        assert engine.conflicts.get(esatto, engine.tenant_id)["status"] == "resolved"
+        assert engine.conflicts.get(da_ignorare, engine.tenant_id)["status"] == "ignored"

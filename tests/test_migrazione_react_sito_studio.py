@@ -348,6 +348,9 @@ def test_lex_modifica_contenuti_chiede_conferma_e_controlla_la_revisione(tmp_pat
         contenuto_immagine = file_immagine.read_bytes()
         file_immagine.unlink()
         assert "file dell’immagine non è più disponibile" in modifica(collega_senza_file)["answer"]
+        file_immagine.write_bytes(contenuto_immagine + b"\n")
+        assert "file dell’immagine è cambiato" in modifica(collega_senza_file)["answer"]
+        assert not repo.get_page(sito["id"], copia["id"])["body_json"][0].get("image_url")
         file_immagine.write_bytes(contenuto_immagine)
         assert "Immagine collegata" in modifica(conferma_pagina(collega))["answer"]
         [blocco_copia] = repo.get_page(sito["id"], copia["id"])["body_json"]

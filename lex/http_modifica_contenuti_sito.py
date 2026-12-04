@@ -5,7 +5,7 @@ import json
 import re
 import secrets
 import time
-from hashlib import sha256
+from hashlib import file_digest, sha256
 
 from .conferme_operazioni import TTL, crea_conferma, percorso_conferma
 from .formatting.ui_payloads import direct_answer_payload
@@ -122,6 +122,9 @@ def modifica_contenuti_sito_http_payload(question: str) -> dict | None:
                     file_immagine = builder_asset_file(sito_corrente, immagine)
                     if file_immagine is None or not file_immagine.is_file():
                         return risposta("Il file dell’immagine non è più disponibile.")
+                    with file_immagine.open("rb") as fonte_immagine:
+                        if file_digest(fonte_immagine, "sha256").hexdigest() != dati.get("impronta_immagine"):
+                            return risposta("Il file dell’immagine è cambiato. Riapri la proposta.")
                 cancellazione = dati.get("elimina", False)
                 if chiave == "pagina":
                     operazione = dati["operazione"]
@@ -180,6 +183,8 @@ def modifica_contenuti_sito_http_payload(question: str) -> dict | None:
             file_immagine = builder_asset_file(sito, immagine)
             if file_immagine is None or not file_immagine.is_file():
                 return risposta("Il file dell’immagine non è disponibile.")
+            with file_immagine.open("rb") as fonte_immagine:
+                impronta_immagine = file_digest(fonte_immagine, "sha256").hexdigest()
             blocchi = normalize_blocks(pagina.get("body_json") or [])
             if posizione > len(blocchi):
                 return risposta(f"La pagina contiene {len(blocchi)} blocchi.")
@@ -191,6 +196,7 @@ def modifica_contenuti_sito_http_payload(question: str) -> dict | None:
                 "contesto": contesto, "creato": time.time(), "chiave": "pagina", "id": str(id_pagina),
                 "valori": {"blocks": blocchi}, "revisione": _revisione(pagina), "operazione": "salva",
                 "immagine": id_immagine, "revisione_immagine": _revisione(immagine), "slug_sito": sito["public_slug"],
+                "impronta_immagine": impronta_immagine,
             })
             messaggio = (
                 "La pagina è pubblicata. Conferma per aggiornare l’immagine sulla pagina pubblicata."

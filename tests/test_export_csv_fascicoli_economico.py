@@ -200,6 +200,28 @@ def test_lex_esporta_con_le_rotte_native_e_i_permessi_del_profilo(tmp_path, monk
     storico = client.get(href).get_data(as_text=True)
     assert "Appuntamento visibile" in storico and "ANNULLATO" in storico
     assert "Appuntamento altro cliente" not in storico and "Appuntamento riservato" not in storico
+    with app.test_request_context():
+        app.preprocess_request()
+        payload = azione('Esporta l’agenda in ICS stato annullato cliente "Collaudo Alba"')
+        [scheda] = payload["lex_unified_chat"]["renderer_blocks"]
+        href = scheda["actions"][0]["href"]
+        assert "stato=ANNULLATO" in href and "id_cliente=visibile" in href
+    storico_ics = client.get(href).get_data(as_text=True)
+    assert storico_ics.count("BEGIN:VEVENT") == 1
+    assert "Appuntamento visibile" in storico_ics and "STATUS:CANCELLED" in storico_ics
+    assert "BEGIN:VALARM" not in storico_ics
+    assert "TRANSP:TRANSPARENT" in storico_ics
+    completo_ics = client.get("/calendario/completo/export.ics").get_data(as_text=True)
+    annullato = next(evento for evento in completo_ics.split("BEGIN:VEVENT") if "UID:a1@pct-agenda" in evento)
+    operativo = next(evento for evento in completo_ics.split("BEGIN:VEVENT") if "UID:a3@pct-agenda" in evento)
+    assert "STATUS:CANCELLED" in annullato and "BEGIN:VALARM" not in annullato
+    assert "STATUS:CONFIRMED" in operativo and "BEGIN:VALARM" in operativo
+
+    assert client.get("/agenda/export.ics?stato=errato").status_code == 400
+    agenda[1].stato = StatoAppuntamento.COMPLETATO
+    completato_ics = client.get("/agenda/export.ics?stato=COMPLETATO").get_data(as_text=True)
+    assert "Stato: completato" in completato_ics and "BEGIN:VALARM" not in completato_ics
+    agenda[1].stato = StatoAppuntamento.ANNULLATO
     assert client.get("/export/agenda.csv?stato=errato").status_code == 400
     assert "Appuntamento visibile" not in client.get("/export/agenda.csv?stato=COMPLETATO").get_data(as_text=True)
 

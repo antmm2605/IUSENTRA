@@ -7,6 +7,8 @@ from typing import TypeVar
 
 from flask import abort, g, request
 
+from pct.agenda import Appuntamento, StatoAppuntamento
+
 from .clienti_visibilita import cliente_visibile
 
 _T = TypeVar("_T")
@@ -64,3 +66,15 @@ def filtra_export_calendario(
         if not cliente_filtro or cliente_filtro == (cliente_id or cliente_fascicolo):
             risultati.append(voce)
     return risultati
+
+
+def filtra_export_appuntamenti(
+    appuntamenti: Iterable[Appuntamento], get_fascicoli: Callable,
+) -> list[Appuntamento]:
+    filtro = request.args.get("stato", "").strip().upper()
+    try:
+        stato = StatoAppuntamento(filtro) if filtro else None
+    except ValueError:
+        abort(400, description="Indica uno stato valido dell’appuntamento.")
+    selezionati = (a for a in appuntamenti if stato is None or a.stato == stato)
+    return filtra_export_calendario(selezionati, lambda voce: voce.data_ora_dt.date(), get_fascicoli)

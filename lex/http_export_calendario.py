@@ -58,7 +58,7 @@ def export_calendario_http_payload(question: str, fascicolo_id: str = "") -> dic
         return risposta("Il profilo attivo non consente di esportare il calendario richiesto.")
 
     try:
-        opzioni, campi = _filtri_calendario(filtri, utente, fascicolo_id, accetta_stato=(tipo, formato) == ("agenda", "csv"))
+        opzioni, campi = _filtri_calendario(filtri, utente, fascicolo_id, accetta_stato=tipo == "agenda")
     except ValueError as exc:
         return risposta(str(exc))
     campi.insert(0, ("Formato", formato.upper()))
@@ -74,7 +74,7 @@ def _filtri_calendario(filtri: str, utente, fascicolo_id: str, *, accetta_stato:
     while filtri:
         match = _FILTRO.match(filtri)
         if not match:
-            raise ValueError("Usa i filtri «dal», «al», «fascicolo» o «cliente», oppure «stato» per l’Agenda in CSV. Metti tra virgolette i riferimenti di più parole.")
+            raise ValueError("Usa i filtri «dal», «al», «fascicolo» o «cliente», oppure «stato» per l’Agenda. Metti tra virgolette i riferimenti di più parole.")
         chiave = match["chiave"].casefold().split()[-1]
         valore = match["valore"].strip(' “„”«»"')
         if chiave == "fascicolo":
@@ -102,7 +102,7 @@ def _filtri_calendario(filtri: str, utente, fascicolo_id: str, *, accetta_stato:
             valore = clienti[0].nome_completo
         elif chiave == "stato":
             if not accetta_stato:
-                raise ValueError("Scegli Agenda in CSV per esportare gli appuntamenti per stato.")
+                raise ValueError("Scegli Agenda per esportare gli appuntamenti per stato.")
             parametro = "stato"
             try:
                 valore_query = StatoAppuntamento(valore.upper()).value

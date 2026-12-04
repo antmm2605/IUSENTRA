@@ -118,21 +118,12 @@ def fascicoli_csv():
 @export_csv.route("/agenda.csv")
 @_richiedi_login
 def agenda_csv():
-    from flask import abort
-    from pct.agenda import StatoAppuntamento
-    from web.services.calendario_export import filtra_export_calendario, richiedi_export_calendario
+    from web.services.calendario_export import filtra_export_appuntamenti, richiedi_export_calendario
 
     richiedi_export_calendario("agenda.leggi")
-    stato_filtro = request.args.get("stato", "").strip().upper()
-    try:
-        stato = StatoAppuntamento(stato_filtro) if stato_filtro else None
-    except ValueError:
-        abort(400, description="Indica uno stato valido dell’appuntamento.")
-
     gc = get_clienti()
     rows = []
-    appuntamenti = (a for a in get_agenda().tutti() if stato is None or a.stato == stato)
-    for a in filtra_export_calendario(appuntamenti, lambda voce: voce.data_ora_dt.date(), get_fascicoli):
+    for a in filtra_export_appuntamenti(get_agenda().tutti(), get_fascicoli):
         cliente = gc.get(a.id_cliente) if getattr(a, "id_cliente", None) else None
         rows.append({
             "ID":         a.id,

@@ -44,10 +44,12 @@ def register_calendar_routes(
         return base
 
     from web.helpers import get_fascicoli
-    from web.services.calendario_export import filtra_export_calendario, richiedi_export_calendario
+    from web.services.calendario_export import (
+        filtra_export_appuntamenti, filtra_export_calendario, richiedi_export_calendario,
+    )
 
     def _appuntamenti_da_esportare():
-        return filtra_export_calendario(get_agenda().tutti(), lambda voce: voce.data_ora_dt.date(), get_fascicoli)
+        return filtra_export_appuntamenti(get_agenda().tutti(), get_fascicoli)
 
     def _scadenze_da_esportare():
         if "vista" in request.args:

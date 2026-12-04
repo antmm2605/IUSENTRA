@@ -164,6 +164,9 @@ class ICalBuilder:
         allarme_min:   Optional[int] = 60,      # singolo allarme (retrocompatibilità)
         allarmi_min:   Optional[List[int]] = None,  # lista allarmi, sovrascrive allarme_min
         last_modified: Optional[datetime] = None,
+        *,
+        annullato: bool = False,
+        trasparente: bool = False,
     ) -> "ICalBuilder":
         if dtend is None:
             dtend = dtstart + timedelta(hours=1)
@@ -176,9 +179,9 @@ class ICalBuilder:
             f"DTSTAMP:{dtstamp}",
             f"DTSTART:{_dt(dtstart)}",
             f"DTEND:{_dt(dtend)}",
-            "STATUS:CONFIRMED",
+            "STATUS:CANCELLED" if annullato else "STATUS:CONFIRMED",
             f"SEQUENCE:{_sequence(last_modified)}",
-            "TRANSP:OPAQUE",
+            "TRANSP:TRANSPARENT" if trasparente or annullato else "TRANSP:OPAQUE",
         ]
         if last_modified:
             lines.append(f"LAST-MODIFIED:{_dt(last_modified)}")
@@ -194,7 +197,7 @@ class ICalBuilder:
         allarmi = allarmi_min if allarmi_min is not None else (
             [allarme_min] if allarme_min is not None else []
         )
-        for am in allarmi:
+        for am in ([] if annullato else allarmi):
             if am >= 1440:  # ≥ 1 giorno → usa giorni
                 trigger = f"-P{am // 1440}D"
             elif am >= 60:  # ≥ 1 ora
@@ -287,7 +290,14 @@ def agenda_to_ical(appuntamenti, studio_nome: str = "IUSENTRA",
     Usa data_ora_dt (property datetime) e reminder_minuti per l'allarme.
     """
     cal = ICalBuilder(cal_name=f"Agenda — {studio_nome}")
+    _aggiungi_appuntamenti(cal, appuntamenti, base_url, includi_avvocato=True)
+    return cal.build()
+
+
+def _aggiungi_appuntamenti(cal, appuntamenti, base_url: str, *, includi_avvocato: bool = False) -> None:
     for a in appuntamenti:
+        stato = getattr(a, "stato", "")
+        storico = stato in {"ANNULLATO", "COMPLETATO"}
         # Costruzione descrizione
         desc_parts = []
         note = _visible_calendar_text(getattr(a, "note", "") or "", 700)
@@ -297,8 +307,11 @@ def agenda_to_ical(appuntamenti, studio_nome: str = "IUSENTRA",
             desc_parts.append(f"Tipo: {a.tipo.value}")
         if getattr(a, "procedimento", ""):
             desc_parts.append(f"Procedimento: {a.procedimento}")
-        if getattr(a, "avvocato", ""):
+        if includi_avvocato and getattr(a, "avvocato", ""):
             desc_parts.append(f"Avv.: {a.avvocato}")
+
+        if stato:
+            desc_parts.append(f"Stato: {stato.lower()}")
 
         # Datetime dell'evento (usa data_ora_dt se disponibile)
         dt_start = getattr(a, "data_ora_dt", None) or a.data_ora
@@ -331,10 +344,11 @@ def agenda_to_ical(appuntamenti, studio_nome: str = "IUSENTRA",
             location=getattr(a, "luogo", "") or "",
             description="\n".join(desc_parts),
             url=f"{base_url}/agenda/{a.id}" if base_url else "",
-            allarme_min=reminder,
+            allarme_min=None if storico else reminder,
+            annullato=stato == "ANNULLATO",
+            trasparente=storico,
             last_modified=last_mod,
         )
-    return cal.build()
 
 
 def scadenze_to_ical(scadenze, studio_nome: str = "IUSENTRA") -> str:
@@ -400,47 +414,7 @@ def agenda_scadenze_to_ical(appuntamenti, scadenze,
     """
     cal = ICalBuilder(cal_name=f"Studio — {studio_nome}")
 
-    # ---- Appuntamenti ----
-    for a in appuntamenti:
-        desc_parts = []
-        note = _visible_calendar_text(getattr(a, "note", "") or "", 700)
-        if note:
-            desc_parts.append(note)
-        if getattr(a, "tipo", None):
-            desc_parts.append(f"Tipo: {a.tipo.value}")
-        if getattr(a, "procedimento", ""):
-            desc_parts.append(f"Procedimento: {a.procedimento}")
-
-        dt_start = getattr(a, "data_ora_dt", None) or a.data_ora
-        if isinstance(dt_start, str):
-            try:
-                dt_start = datetime.fromisoformat(dt_start)
-            except Exception:
-                continue
-
-        durata   = getattr(a, "durata_minuti", 60) or 60
-        dt_end   = dt_start + timedelta(minutes=durata)
-        reminder = getattr(a, "reminder_minuti", 60)
-
-        mod = getattr(a, "modificato_il", None)
-        last_mod = None
-        if mod:
-            try:
-                last_mod = datetime.fromisoformat(mod)
-            except Exception:
-                pass
-
-        cal.aggiungi_evento(
-            uid=f"{a.id}@pct-agenda",
-            summary=_visible_calendar_text(getattr(a, "titolo", ""), 140) or "Appuntamento",
-            dtstart=dt_start,
-            dtend=dt_end,
-            location=getattr(a, "luogo", "") or "",
-            description="\n".join(desc_parts),
-            url=f"{base_url}/agenda/{a.id}" if base_url else "",
-            allarme_min=reminder,
-            last_modified=last_mod,
-        )
+    _aggiungi_appuntamenti(cal, appuntamenti, base_url)
 
     # ---- Scadenze ----
     for s in scadenze:

@@ -138,3 +138,39 @@ def test_lex_consulta_archivio_e_cestino_solo_dei_fascicoli_visibili(monkeypatch
         assert fonte["items"][0]["href"].endswith("&page=2")
         assert navigazione["items"] == [{"label": "Pagina precedente", "prompt": domanda + " pagina 1"}]
         assert scheda["title"].startswith("Ricorso")
+
+
+def test_chat_archivio_documenti_condivide_risultati_e_originale_della_pagina(tmp_path):
+    import json
+
+    from pct.fascicoli import TipoDocumento, TipoFascicolo
+    from tests.test_penale_pdp import pdf_testo
+    from tests.test_react_shell import _app
+
+    app = _app(tmp_path)
+    originale = pdf_testo("Ricorso di collaudo")
+    with app.app_context():
+        fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
+        pratica = fascicoli.nuovo("Pratica di collaudo", TipoFascicolo.CIVILE)
+        fascicoli.aggiungi_documento(pratica.id, "Ricorso.pdf", TipoDocumento.RICORSO, originale)
+        fascicoli.aggiungi_documento(pratica.id, "Dichiarazione.pdf", TipoDocumento.ALLEGATO, pdf_testo("Altro atto"))
+
+    with app.test_client() as client:
+        assert client.post("/login", data={"username": "admin", "password": "admin"}).status_code == 302
+        nativo = client.get("/api/v1/ui/editor-professionale", query_string={"tipo": "RICORSO", "formato": "PDF"})
+        assert nativo.status_code == 200
+        [documento] = nativo.get_json()["items"]
+        chat = client.post("/api/assistente/chat", json={"messages": [{
+            "role": "user", "content": "Mostra l’archivio documentale dello studio tipo RICORSO formato PDF",
+        }]})
+        assert chat.status_code == 200
+        evento = next(riga[6:] for riga in chat.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
+        payload = json.loads(evento)["payload"]
+        assert payload["query_type"] == "archivio_documenti_studio"
+        _, scheda = payload["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == documento["name"]
+        scarica = next(azione["href"] for azione in scheda["actions"] if azione.get("kind") == "download")
+        assert scarica == documento["actions"]["download"]
+        risposta = client.get(scarica)
+        assert risposta.status_code == 200
+        assert risposta.data == originale

@@ -2686,7 +2686,7 @@ def test_assistente_registra_movimento_manual_prima_nota(tmp_path: Path):
         assert "conferma non è più valida" in chat(conferma)["answer"]
 
 
-def test_lex_elimina_selezione_clienti_solo_dopo_conferma(tmp_path: Path):
+def test_lex_elimina_selezione_clienti_solo_dopo_conferma(tmp_path: Path, monkeypatch):
     from pct.clienti import GestioneClienti, TipoCliente
     from pct.fascicoli import GestioneFascicoli, TipoFascicolo
     from pct.tenant import GestioneTenant
@@ -2726,6 +2726,20 @@ def test_lex_elimina_selezione_clienti_solo_dopo_conferma(tmp_path: Path):
         precedente = prepara()
         clienti.aggiorna_recapiti(secondo.id, email="cambiato@example.test")
         assert "scheda cliente è cambiata" in chat(precedente)["answer"]
+        durante_scrittura = prepara()
+        elimina_selezione = GestioneClienti.elimina_schede
+
+        def aggiorna_prima_della_transazione(archivio, ids, **opzioni):
+            GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).aggiorna_recapiti(
+                secondo.id, email="aggiornamento.concorrente@example.test",
+            )
+            return elimina_selezione(archivio, ids, **opzioni)
+
+        with monkeypatch.context() as concorrente:
+            concorrente.setattr(GestioneClienti, "elimina_schede", aggiorna_prima_della_transazione)
+            assert "aggiornata da un altro utente" in chat(durante_scrittura)["answer"]
+        assert selezione <= ids_correnti()
+
         conferma = prepara()
         discordante = conferma.replace("anagrafica clienti", "anagrafica cliente")
         assert "non corrisponde al numero di schede" in chat(discordante)["answer"]
@@ -2733,6 +2747,15 @@ def test_lex_elimina_selezione_clienti_solo_dopo_conferma(tmp_path: Path):
         assert "2 schede cliente eliminate" in chat(conferma)["answer"]
         assert ids_correnti() == {protetto.id}
         assert "non è più valida" in chat(conferma)["answer"]
+        assert "una sola scheda cliente" in chat("Elimina il cliente Nome inesistente")["answer"]
+        singolo = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).nuovo(
+            TipoCliente.PERSONA_FISICA, nome="Singolo", cognome="Collaudo",
+        )
+        proposta = chat(f"Elimina il cliente ID {singolo.id}")
+        azione = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]
+        assert singolo.id in ids_correnti()
+        assert "Scheda cliente eliminata" in chat(azione["prompt"])["answer"]
+        assert ids_correnti() == {protetto.id}
 
 
 def test_lex_crea_cliente_e_rilegge_anagrafica(tmp_path: Path):

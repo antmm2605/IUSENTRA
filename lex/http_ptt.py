@@ -1,4 +1,4 @@
-"""Consultazione del quadro PTT/SIGIT già disponibile nel fascicolo."""
+"""Operazioni PTT/SIGIT e consultazione del quadro tributario del fascicolo."""
 from __future__ import annotations
 
 import json
@@ -9,6 +9,12 @@ from urllib.parse import quote, urlencode
 
 from .fascicolo_accesso import fascicolo_accessibile, fascicoli_per_riferimento
 from .formatting.ui_payloads import direct_answer_payload
+
+_CONNESSIONE_PTT = re.compile(
+    r"\s*(?:verifica|controlla|mostra(?:mi)?)\s+(?:lo stato (?:della |di )?|la )?"
+    r"(?:connessione|raggiungibilità)\s+(?:al |del |con il |con )?(?:portale )?(?:ptt|sigit)\s*[.!?]?\s*$",
+    re.I,
+)
 
 _RICHIESTA = re.compile(
     r"\s*(?:leggi|mostra(?:mi)?|consulta|elenca|apri)\s+(?:(?:il|i|la|le) )?"
@@ -87,7 +93,24 @@ _AMBITO_TERMINE_PTT = "termine_ptt"
 _PER_PAGINA = 8
 
 
+def _connessione_ptt_payload(question: str) -> dict:
+    from flask import g
+    from web.services.ptt_sigit_azioni import connessione
+
+    if not g.get("utente_corrente"):
+        testo = "Accedi allo studio per controllare la connessione al PTT."
+    else:
+        esito = connessione()
+        testo = (
+            f"{esito['messaggio']} Verifica del {esito['verificatoIl']} "
+            f"({esito['millisecondi']} ms). Il controllo riguarda la pagina pubblica di accesso."
+        )
+    return direct_answer_payload(question, testo, query_type="ptt_connessione")
+
+
 def ptt_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
+    if _CONNESSIONE_PTT.fullmatch(question):
+        return _connessione_ptt_payload(question)
     if conferma_deposito := _CONFERMA_DEPOSITO_PTT.fullmatch(question):
         return _conferma_deposito_ptt(question, conferma_deposito[1].casefold())
     if conferma_termine := _CONFERMA_TERMINE_PTT.fullmatch(question):

@@ -101,6 +101,30 @@ def test_non_tributario_e_connessione(tmp_path, monkeypatch):
         assert catalogo["corte"]["codice"] == "PBA"
 
 
+def test_lex_connessione_ptt_usa_la_verifica_della_pagina_tributaria(tmp_path, monkeypatch):
+    from web.services import ptt_sigit_azioni
+
+    app = _app(tmp_path)
+    monkeypatch.setattr(ptt_sigit_azioni, "_CONNESSIONE", {})
+    casi = [
+        ((200, b"Processo Tributario Telematico"), "Verifica la connessione al PTT", True),
+        ((200, b"Risposta inattesa"), "Controlla la raggiungibilità del SIGIT", False),
+    ]
+    with app.test_client() as client:
+        client.post("/login", data={"username": "admin", "password": "admin"})
+        for risposta_portale, domanda, raggiungibile in casi:
+            monkeypatch.setattr(ptt_sigit_azioni, "_leggi", lambda url, limite: risposta_portale)
+            ptt_sigit_azioni._CONNESSIONE.clear()
+            nativo = client.get("/api/v1/ui/tributario/connessione").get_json()
+            assert nativo["raggiungibile"] is raggiungibile
+            risposta = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]})
+            assert risposta.status_code == 200
+            testo = risposta.get_data(as_text=True)
+            assert nativo["messaggio"] in testo
+            assert nativo["verificatoIl"] in testo
+            assert "pagina pubblica di accesso" in testo
+
+
 def test_fascicolo_veloce_tributario_apre_il_ptt(tmp_path):
     app = _app(tmp_path)
     with app.test_client() as client:

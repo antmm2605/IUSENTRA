@@ -10,6 +10,14 @@ CASO 2: "dati del cliente marco moscato"
 from __future__ import annotations
 
 
+def test_scarica_la_sentenza_selezionata_come_seguito():
+    from lex.http_sentenza_cliente import richiesta_seguito_sentenza
+
+    assert richiesta_seguito_sentenza("Scaricala") == (False, "")
+    assert richiesta_seguito_sentenza("Scarica la sentenza originale") == (False, "")
+    assert richiesta_seguito_sentenza("Scarica le fatture") is None
+
+
 # ─────────────────────────────────────────────────────────────────
 # TC-01  should_run_public_research — giurisprudenza_specifica
 # ─────────────────────────────────────────────────────────────────

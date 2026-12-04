@@ -39,7 +39,7 @@ _SEZIONE = re.compile(
     r"(?P<sezione>fatti|motivazione|dispositivo) della sentenza\b", re.I,
 )
 _VERBO_SENTENZA_SELEZIONATA = (
-    r"(?:(?P<azione>mostra|apri|leggi|riassumi|sintetizza) (?:la )?"
+    r"(?:(?P<azione>mostra|apri|leggi|riassumi|sintetizza|scarica) (?:la )?"
     r"|(?:mostra|leggi) (?:i fatti|la motivazione|il dispositivo) della )"
 )
 _PAGINA_SENTENZA = re.compile(
@@ -79,8 +79,14 @@ _SINTESI_BREVE = re.compile(
     r"(?:(?:ora|adesso)\s+)?(?:fammi|fai|mostrami|dammi|mi fai|mi dai|puoi farmi|puoi darmi)\s+(?:una|la)\s+sintesi"
     r"(?:\s+della sentenza)?|riassumila|sintetizzala|riassumi la sentenza", re.I,
 )
+_SCARICA_BREVE = re.compile(
+    r"(?:(?:ora|adesso) )?(?:scaricala|scarica(?:mi)? (?:il PDF della |la )?sentenza(?: originale)?)", re.I,
+)
+_SCARICA_SENTENZA = re.compile(
+    r"^(?:(?:ora|adesso) )?scarica(?:mi)? (?:il PDF della |la )?sentenza\b", re.I,
+)
 _SENTENZA_FASCICOLO = re.compile(
-    r"(?:(?:mostra(?:mi)?|apri|leggi|visualizza|riassumi|sintetizza) (?:il PDF della |la )?sentenza"
+    r"(?:(?:mostra(?:mi)?|apri|leggi|visualizza|riassumi|sintetizza|scarica(?:mi)?) (?:il PDF della |la )?sentenza"
     r"|(?:fammi|fai|mostrami|dammi|mi fai|mi dai|puoi farmi|puoi darmi) (?:una|la) sintesi della sentenza"
     r"|(?:mostra(?:mi)?|leggi(?:mi)?|estrai) (?:(?:il|la|i) )?(?:fatti|motivazione|dispositivo) della sentenza)"
     r"(?P<fascicolo> (?:di|in) (?:questo|quel) fascicolo)?", re.I,
@@ -124,6 +130,8 @@ def richiesta_seguito_sentenza(question: str) -> tuple[bool, str] | None:
     testo = question.strip().rstrip(".?!")
     if _SINTESI_BREVE.fullmatch(testo):
         return True, ""
+    if _SCARICA_BREVE.fullmatch(testo):
+        return False, ""
     if sezione := _SEZIONE.fullmatch(testo):
         return False, sezione["sezione"].casefold()
     return None
@@ -931,6 +939,11 @@ def sentenza_cliente_http_payload(
                 ("ID cliente collegato", cliente_collegato.id if cliente_collegato else ""),
                 ("SHA-256 del PDF archiviato", impronta),
             ]))
+        domanda = question.strip().rstrip(".?!")
+        if _SCARICA_SENTENZA.match(domanda) or _SCARICA_BREVE.fullmatch(domanda):
+            download = next(voce for voce in voci if voce.get("kind") == "download")
+            fonte["items"] = [download, *[voce for voce in voci if voce is not download]]
+            return risposta(trovato + verifica, [*schede_pst, fonte], riferimento_pdf=scelta)
         if pagina_richiesta:
             if pagina_richiesta > totale:
                 return risposta(f"Il PDF della sentenza ha {totale} pagine. Indica una pagina da 1 a {totale}.", [fonte])

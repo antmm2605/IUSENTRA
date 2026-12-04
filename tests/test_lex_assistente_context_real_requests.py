@@ -938,6 +938,16 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
         assert all(riga["type"] != "sentenza_pdf" for riga in fuori["lex_unified_chat"]["renderer_blocks"])
 
         memoria = pagina["riferimento_sentenza"]
+        scaricata = client.post("/api/assistente/context", json={
+            "question": "Scaricala", "riferimento_sentenza": memoria,
+        }).get_json()
+        assert scaricata["riferimento_sentenza"] == memoria
+        azioni_download = next(blocco["items"] for blocco in scaricata["lex_unified_chat"]["renderer_blocks"]
+                               if blocco["type"] == "actions")
+        assert azioni_download[0]["label"] == "Scarica la sentenza originale"
+        assert client.get(azioni_download[0]["href"]).data == originale_palmi
+        assert all(blocco["type"] != "sentenza_pdf" for blocco in scaricata["lex_unified_chat"]["renderer_blocks"])
+
         domanda_riscontro = "Verificala con l’ufficio giudiziario"
         risposta_riscontro = client.post("/api/assistente/context", json={
             "question": domanda_riscontro, "riferimento_sentenza": memoria,
@@ -957,7 +967,7 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
             assert any(riga.get("title") == titolo for riga in seguito["lex_unified_chat"]["renderer_blocks"])
         percorso_pdf = fascicoli.percorso_documento(palmi.id, doc_palmi.id)
         percorso_pdf.write_bytes(originale_reggio)
-        for operazione in ("Mostra", "Sintetizza"):
+        for operazione in ("Mostra", "Sintetizza", "Scarica"):
             conflitto = chat([{"role": "user", "content": (
                 f"{operazione} la sentenza del cliente Marco Moscato con RG 23/2026 ufficio Tribunale di Palmi"
             )}])
@@ -973,7 +983,7 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
         }).get_json()
         assert "Il PDF della sentenza è cambiato" in riscontro_obsoleto["answer"]
         assert not riscontro_obsoleto.get("lex_unified_chat")
-        for domanda in ("Apri pagina 2 della sentenza", "Fammi una sintesi", "Mostra il dispositivo della sentenza"):
+        for domanda in ("Apri pagina 2 della sentenza", "Fammi una sintesi", "Mostra il dispositivo della sentenza", "Scaricala"):
             obsoleta = client.post("/api/assistente/context", json={
                 "question": domanda, "riferimento_sentenza": memoria,
             }).get_json()

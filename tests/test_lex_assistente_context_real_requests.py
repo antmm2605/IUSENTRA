@@ -2093,6 +2093,19 @@ def test_assistente_filtra_ore_lavorate_per_fascicolo(tmp_path: Path):
         assert {"label": "Voci conteggiate", "value": "1"} in totali["fields"]
         assert voce["title"] == "Ricerca documenti"
         assert f"id_fascicolo={primo.id}" in fonte["items"][0]["href"]
+
+        for domanda, messaggio in (
+            ("Mostra le ore lavorate dal 31/02/2026 al 02/03/2026", "due date valide"),
+            ("Mostra le ore lavorate dal 03/12/2026 al 01/12/2026", "data iniziale deve precedere"),
+            ("Mostra le ore lavorate; stato sconosciuto", "stati disponibili"),
+            ("Mostra le ore lavorate stato aperto; stato validato", "stato una sola volta"),
+            ("Mostra le ore lavorate; fatturabile forse", "indica sì o no"),
+            ("Mostra le ore lavorate; ordina per cliente", "ordinare le voci per tempo o valore"),
+            ("Quante ore ho lavorato; operatore altro-operatore", "Togli il filtro operatore"),
+        ):
+            risposta = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+            assert messaggio in risposta["answer"]
+            assert "lex_unified_chat" not in risposta
         assert "stato=APERTO" in fonte["items"][0]["href"]
         azioni = {azione["label"]: azione["prompt"] for azione in voce["actions"]}
         assert set(azioni) == {"Valida", "Annulla"}

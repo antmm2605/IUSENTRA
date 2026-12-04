@@ -367,6 +367,14 @@ def test_lex_modifica_contenuti_chiede_conferma_e_controlla_la_revisione(tmp_pat
         pubblicata = repo.get_page(sito["id"], copia["id"])
         assert pubblicata["title"] == "Copia per il pubblico" and pubblicata["status"] == "published"
         assert pubblicata["body_json"] == [blocco_copia]
+        altra_immagine = create_generated_svg_asset(sito, title="Immagine da rimuovere", alt_text="Segnaposto di collaudo")
+        altro_file = builder_asset_file(sito, altra_immagine)
+        assert altro_file.is_file()
+        rimuovi = conferma_pagina(f"Elimina l’immagine del sito dello studio ID {altra_immagine['id']}")
+        assert altro_file.is_file() and repo.get_asset(sito["id"], altra_immagine["id"])
+        assert "Immagine rimossa" in modifica(rimuovi)["answer"]
+        assert not altro_file.exists() and not repo.get_asset(sito["id"], altra_immagine["id"])
+        assert file_immagine.is_file() and repo.get_asset(sito["id"], immagine["id"])
         assert repo.get_page(sito["id"], pagina["id"])["status"] == "draft"
 
         elimina = conferma_pagina("Elimina " + riferimento)

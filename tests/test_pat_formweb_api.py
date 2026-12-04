@@ -123,10 +123,11 @@ def test_riepilogo_verificato_salvato_e_deposito_registrato(tmp_path):
     from lex.http_panoramica_pat_ptt import panoramica_pat_ptt_http_payload
 
     app = _app(tmp_path)
+    permessi = {"fascicoli.leggi", "fascicoli.scrivi", "clienti.leggi"}
 
     @app.post("/api/v1/ui/test-lex-riepilogo")
     def lex_riepilogo():
-        g.utente_corrente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda permesso: permesso in {"fascicoli.leggi", "fascicoli.scrivi", "clienti.leggi"})
+        g.utente_corrente = SimpleNamespace(id="qa", username="qa", ha_permesso=permessi.__contains__)
         domanda = request.get_json()["question"]
         return panoramica_pat_ptt_http_payload(domanda) or depositi_portale_http_payload(domanda)
 
@@ -215,6 +216,31 @@ def test_riepilogo_verificato_salvato_e_deposito_registrato(tmp_path):
             content_type="multipart/form-data").get_json()
         assert not non_firmato["esito"]["conforme"] and non_firmato["deposito"]["stato"] == "in preparazione"
         assert client.post(f"{base}/depositi", headers=H, json={"tipo": "ricorso", "stato": "perso"}).status_code == 400
+
+        depositi_precedenti = client.get(base, headers=H).get_json()["depositi"]
+        assert "non è presente" in lex(domanda.replace(salvato["id"], "inesistente"))["answer"]
+        assert "fascicolo amministrativo visibile" in lex(domanda.replace(fid, "inesistente"))["answer"]
+        permessi.remove("fascicoli.leggi")
+        assert "non consente" in lex(domanda)["answer"]
+        permessi.add("fascicoli.leggi")
+
+        assert client.post(f"{base}/documenti/{docs['delibera'].id}", headers=H, json={"ruolo": "allegato"}).status_code == 200
+        confronto = lex(domanda)
+        assert "richiede verifica" in confronto["answer"]
+        schede = confronto["lex_unified_chat"]["renderer_blocks"]
+        delibera = next(scheda for scheda in schede if "Delibera" in scheda["title"])
+        assert {"label": "Impronta presente nel riepilogo", "value": "No"} in delibera["fields"]
+
+        for doc in docs.values():
+            assert client.post(f"{base}/documenti/{doc.id}", headers=H, json={"ruolo": "escludi"}).status_code == 200
+        confronto = lex(domanda)
+        assert "Non ci sono documenti selezionati" in confronto["answer"]
+        estranee = next(scheda for scheda in confronto["lex_unified_chat"]["renderer_blocks"]
+                         if scheda["title"] == "Impronte estranee")
+        assert {voce["value"] for voce in estranee["fields"]} == {
+            docs["ricorso"].hash_sha256.upper(), docs["procura"].hash_sha256.upper(),
+        }
+        assert client.get(base, headers=H).get_json()["depositi"] == depositi_precedenti
 
 
 def test_sezione_solo_per_fascicoli_amministrativi_e_catalogo(tmp_path, monkeypatch):

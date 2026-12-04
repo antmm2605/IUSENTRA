@@ -562,7 +562,7 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
     cliente = next(iter(GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).tutti()))
     fascicoli = GestioneFascicoli(db_path=paths["FASCICOLI_DB"], documents_dir=paths["FASCICOLI_DOCS"], studio_db=db)
 
-    def archivia_sentenza(ufficio, esito):
+    def archivia_sentenza(ufficio, esito, *, pagina_senza_testo=False):
         fascicolo = fascicoli.nuovo(f"Contenzioso Moscato - {ufficio}", TipoFascicolo.CIVILE,
                                     id_cliente=cliente.id, nome_cliente=cliente.nome_completo,
                                     numero_rg="23", anno_rg=2026, tribunale=f"Tribunale di {ufficio}")
@@ -571,6 +571,8 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
             pagina.insert_text((60, 60), f"TRIBUNALE DI {ufficio.upper()}\nRG 23/2026\nSENTENZA\n"
                                "Tra Marco Moscato e la controparte.\nIn fatto: controversia contrattuale.\n"
                                "In diritto: il giudice esamina i documenti prodotti.")
+            if pagina_senza_testo:
+                pdf.new_page()
             pdf.new_page().insert_text(
                 (60, 60),
                 f"P.Q.M.\nIl Tribunale {esito}.\n"
@@ -951,6 +953,28 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
             }).get_json()
             assert "La sentenza è cambiata" in obsoleta["answer"]
             assert not obsoleta.get("lex_unified_chat")
+
+        from web.services.document_tools import DocumentToolError
+
+        terza, doc_terza, originale_terza = archivia_sentenza(
+            "Vibo Valentia", "dichiara inammissibile il ricorso", pagina_senza_testo=True,
+        )
+
+        def ocr_non_disponibile(*args, **kwargs):
+            raise DocumentToolError("Motore OCR non disponibile")
+
+        with monkeypatch.context() as ocr_assente:
+            ocr_assente.setattr("web.services.document_ocr_documento.recognize_page", ocr_non_disponibile)
+            domanda = "Sintetizza la sentenza del cliente Marco Moscato RG 23/2026 presso il Tribunale di Vibo Valentia"
+            parziale = verifica_file(domanda)
+        assert "lettura testuale è parziale" in parziale["answer"]
+        estratto, *_, fonti = parziale["lex_unified_chat"]["renderer_blocks"]
+        assert "2 pagine lette su 3" in estratto["subtitle"]
+        assert "dichiara inammissibile il ricorso" in estratto["text"]
+        assert "Pagine senza testo estratto: 2" in estratto["items"]
+        pagina_decisione = next(azione["href"] for azione in fonti["items"] if azione["label"] == "Apri il PDF a pagina 3")
+        assert terza.id in pagina_decisione and doc_terza.id in pagina_decisione
+        assert client.get(pagina_decisione.split("#", 1)[0]).data == originale_terza
 
 
 

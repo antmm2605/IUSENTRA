@@ -527,6 +527,7 @@ def sentenza_cliente_http_payload(
     from web.helpers import get_clienti, get_fascicoli
     from web.services.clienti_visibilita import cliente_visibile, loader_clienti_visibili
     from web.services.document_ocr_documento import MAX_DOCUMENTO_BYTES, conta_pagine, riconosci_pagina
+    from web.services.document_tools import DocumentToolError
 
     def risposta(testo: str, blocchi: list[dict] | None = None, *, riferimento_pdf: str = "") -> dict:
         payload = direct_answer_payload(question, testo, query_type="sentenza_cliente")
@@ -932,7 +933,11 @@ def sentenza_cliente_http_payload(
         mancanti = []
         ocr = False
         for n in range(1, totale + 1):
-            pagina = prima if n == 1 else riconosci_pagina(dati, filename, n)
+            try:
+                pagina = prima if n == 1 else riconosci_pagina(dati, filename, n)
+            except DocumentToolError:
+                mancanti.append(n)
+                continue
             testo = "\n".join(pagina.paragraphs).strip()
             if testo:
                 pagine.append((n, testo))
@@ -944,6 +949,7 @@ def sentenza_cliente_http_payload(
         avvisi = ["Verifica i passaggi riconosciuti con OCR sul PDF."] if ocr else []
         if mancanti:
             avvisi.append("Pagine senza testo estratto: " + ", ".join(map(str, mancanti)))
+            verifica += " La lettura testuale è parziale. Le pagine indicate restano disponibili nel PDF."
         if sezione:
             titolo, formula = _FORMULE_SEZIONI[sezione]
             estratto = _testo_sezione(pagine, titolo)

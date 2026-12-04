@@ -608,3 +608,49 @@ def test_lex_prepara_deposito_pdp_con_abilitante(tmp_path, monkeypatch):
         assert {(voce["documentoId"], voce["ruolo"]) for voce in pronto["file"]} == {
             (nomina, "principale"), (verbale, "abilitante"), *((doc.id, "allegato") for doc in allegati),
         }
+
+
+def test_lex_pagina_i_procedimenti_pdp_con_filtri_e_ordine_nativi(tmp_path):
+    app = _app(tmp_path)
+    with app.app_context():
+        fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
+        titoli = [f"Collaudo penale {numero:02}" for numero in range(10)]
+        for titolo in titoli:
+            fascicoli.nuovo(titolo, TipoFascicolo.PENALE, tribunale="Tribunale di Palmi")
+        fascicoli.nuovo("Altro procedimento penale", TipoFascicolo.PENALE)
+        fascicoli.nuovo("Collaudo civile escluso", TipoFascicolo.CIVILE)
+
+    with app.test_client() as client:
+        client.post("/login", data={"username": "admin", "password": "admin"})
+
+        def chat(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        nativo = client.get("/api/v1/ui/penale/panoramica", headers=H).get_json()
+        assert nativo["totali"]["procedimenti"] == 11
+        selezione = [voce for voce in nativo["procedimenti"] if voce["titolo"] in titoli]
+        domanda = 'Mostra i procedimenti PDP dello studio non autorizzati cerca "Collaudo penale"'
+        prima = chat(domanda)
+        assert prima["query_type"] == "panoramica_pdp" and "Pagina 1 di 2" in prima["answer"]
+        riepilogo, *schede_prima = prima["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Procedimenti visibili", "value": "11"} in riepilogo["fields"]
+        assert {"label": "Procedimenti nel filtro", "value": "10"} in riepilogo["fields"]
+        avanti = riepilogo["actions"][-1]
+        assert avanti["label"] == "Pagina successiva" and avanti["prompt"] == domanda + " pagina 2"
+
+        seconda = chat(avanti["prompt"])
+        assert "Pagina 2 di 2" in seconda["answer"]
+        riepilogo, *schede_seconda = seconda["lex_unified_chat"]["renderer_blocks"]
+        indietro = riepilogo["actions"][-1]
+        assert indietro["label"] == "Pagina precedente" and indietro["prompt"] == domanda + " pagina 1"
+        schede = [*schede_prima, *schede_seconda]
+        assert [scheda["title"] for scheda in schede] == [voce["titolo"] for voce in selezione]
+        assert [[azione["href"] for azione in scheda["actions"]] for scheda in schede] == [
+            [voce["href"], voce["accessoAttiHref"]] for voce in selezione
+        ]
+        assert "disponibile in 2 pagine" in chat(domanda + " pagina 3")["answer"]
+        assert "Nessun procedimento PDP" in chat("Mostra i procedimenti PDP in attesa di esito")["answer"]
+        da_fare = chat("Mostra i procedimenti PDP dello studio da fare cerca inesistente")
+        assert "Nessun procedimento PDP" in da_fare["answer"]

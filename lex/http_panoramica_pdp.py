@@ -70,6 +70,15 @@ def panoramica_pdp_http_payload(question: str) -> dict | None:
     pagine = (len(righe) + _PER_PAGINA - 1) // _PER_PAGINA
     if pagina > pagine:
         return risposta(f"La panoramica è disponibile in {pagine} pagine.", [riepilogo])
+    comando = "Mostra i procedimenti PDP dello studio"
+    if match[1]:
+        comando += f" {match[1]}"
+    if cerca:
+        comando += f" cerca {match[2]}"
+    if pagina > 1:
+        riepilogo["actions"].append({"label": "Pagina precedente", "prompt": f"{comando} pagina {pagina - 1}"})
+    if pagina < pagine:
+        riepilogo["actions"].append({"label": "Pagina successiva", "prompt": f"{comando} pagina {pagina + 1}"})
     inizio = (pagina - 1) * _PER_PAGINA
     schede = []
     for voce in righe[inizio:inizio + _PER_PAGINA]:

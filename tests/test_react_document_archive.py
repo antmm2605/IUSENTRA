@@ -124,6 +124,12 @@ def test_lex_consulta_archivio_e_cestino_solo_dei_fascicoli_visibili(monkeypatch
         fonte, scheda = risposta["lex_unified_chat"]["renderer_blocks"]
         assert fonte["items"][0]["href"] == "/documenti?scope=attivi&q=Ricorso&tipo=RICORSO&formato=PDF&page=1"
         assert scheda["title"] == "Ricorso.pdf"
+        esportazione = inventario_documenti_http_payload(
+            "Prepara l’esportazione degli originali dell’archivio documentale dello studio formato PDF"
+        )
+        assert "Originali selezionati in questa pagina: 1." in esportazione["answer"]
+        fonte = esportazione["lex_unified_chat"]["renderer_blocks"][0]
+        assert fonte["items"][0]["href"] == "/documenti?scope=attivi&formato=PDF&page=1&originale=FASC-1%3ADOC-1"
         assert scheda["actions"][1]["href"] == "/fascicoli/FASC-1/documenti/DOC-1/visualizza"
         assert scheda["actions"][-1]["prompt"] == "Sintetizza il documento ID DOC-1 nel fascicolo ID FASC-1"
         cestino = inventario_documenti_http_payload("Mostra il cestino dei documenti dello studio nel fascicolo ID FASC-1")
@@ -149,6 +155,7 @@ def test_lex_consulta_archivio_e_cestino_solo_dei_fascicoli_visibili(monkeypatch
 
 def test_chat_archivio_documenti_condivide_risultati_e_originale_della_pagina(tmp_path):
     import json
+    from urllib.parse import parse_qs, urlsplit
 
     from pct.fascicoli import TipoDocumento, TipoFascicolo
     from tests.test_penale_pdp import pdf_testo
@@ -182,6 +189,13 @@ def test_chat_archivio_documenti_condivide_risultati_e_originale_della_pagina(tm
         risposta = client.get(scarica)
         assert risposta.status_code == 200
         assert risposta.data == originale
+
+        esportazione = chiedi("Prepara l’esportazione degli originali dell’archivio documentale dello studio formato PDF")
+        assert "Originali selezionati in questa pagina: 2." in esportazione["answer"]
+        link_export = esportazione["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        chiavi = parse_qs(urlsplit(link_export).query)["originale"]
+        tutti = client.get("/api/v1/ui/editor-professionale", query_string={"formato": "PDF"}).get_json()["items"]
+        assert chiavi == [f"{voce['matterId']}:{voce['id']}" for voce in tutti]
 
         sposta = next(azione["prompt"] for azione in scheda["actions"] if azione["label"] == "Sposta nel cestino")
         proposta = chiedi(sposta)

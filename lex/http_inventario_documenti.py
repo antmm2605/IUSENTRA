@@ -19,7 +19,8 @@ _RICHIESTA = re.compile(
     re.I,
 )
 _ARCHIVIO_STUDIO = re.compile(
-    r"(?:elenca(?:mi)?|mostra(?:mi)?|consulta|cerca(?:mi)?)\s+(?:l[’']|il |i )?"
+    r"(?:(?:elenca(?:mi)?|mostra(?:mi)?|consulta|cerca(?:mi)?)\s+(?:l[’']|il |i )?"
+    r"|(?P<esporta>prepara l[’']esportazione degli originali dell[’']))"
     r'(?P<ambito>archivio (?:documentale|dei documenti)|cestino dei documenti|documenti) dello studio'
     r'(?: cerca (?P<ricerca>"[^"\r\n]+"|“[^”\r\n]+”|«[^»\r\n]+»))?'
     r'(?: tipo (?P<tipo>[a-z0-9_]+))?(?: formato (?P<formato>[a-z0-9.]+))?'
@@ -71,8 +72,15 @@ def _archivio_documenti_studio(question: str, richiesta: re.Match[str]) -> dict:
 
     paginazione = archivio["pagination"]
     query["page"] = paginazione["page"]
-    link = "/documenti?" + urlencode({chiave: valore for chiave, valore in query.items() if valore})
-    fonte = {"type": "actions", "title": "Archivio documentale", "items": [{"label": "Apri Documenti", "href": link}]}
+    parametri = [(chiave, valore) for chiave, valore in query.items() if valore]
+    export = richiesta["esporta"]
+    originali = [
+        f"{voce['matterId']}:{voce['id']}"
+        for voce in archivio["items"] if voce["actions"]["download"]
+    ] if export else []
+    link = "/documenti?" + urlencode(parametri + [("originale", chiave) for chiave in originali])
+    etichetta = "Apri Documenti con gli originali selezionati" if originali else "Apri Documenti"
+    fonte = {"type": "actions", "title": "Archivio documentale", "items": [{"label": etichetta, "href": link}]}
     blocchi = [fonte]
     modifica = utente.ha_permesso("fascicoli.scrivi")
     for voce in archivio["items"]:
@@ -122,6 +130,10 @@ def _archivio_documenti_studio(question: str, richiesta: re.Match[str]) -> dict:
     testo = f"Documenti trovati {paginazione['total']}. Pagina {paginazione['page']} di {paginazione['pages']}."
     if not paginazione["total"]:
         testo = "Nessun documento visibile corrisponde alla richiesta."
+    if export and originali:
+        testo += f" Originali selezionati in questa pagina: {len(originali)}. Apri Documenti per esportarli."
+    elif export and paginazione["total"]:
+        testo += " In questa pagina non ci sono originali scaricabili."
     payload = direct_answer_payload(question, testo, query_type=query_type)
     payload["lex_unified_chat"] = {"engine": "Documenti IUSENTRA", "renderer_blocks": blocchi}
     return payload

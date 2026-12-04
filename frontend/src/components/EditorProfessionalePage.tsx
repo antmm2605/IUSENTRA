@@ -91,7 +91,9 @@ export function EditorProfessionalePage() {
   const [refreshToken, setRefreshToken] = useState(0)
   const [message, setMessage] = useState('')
   const [error, setError] = useState('')
-  const [selected, setSelected] = useState<Set<string>>(new Set())
+  const [selected, setSelected] = useState(
+    () => new Set(new URLSearchParams(window.location.search).getAll('originale').slice(0, 50)),
+  )
   const [exporting, setExporting] = useState(false)
   useBusyActivity(exporting, 'Preparazione dei documenti da scaricare…')
   const [pendingAction, setPendingAction] = useState<PendingAction | null>(null)
@@ -124,7 +126,7 @@ export function EditorProfessionalePage() {
       if (!active) return
       setData(payload)
       setError(payload.message)
-      const visible = new Set(payload.items.map(rowKey))
+      const visible = new Set(payload.items.filter(row => row.actions.download).map(rowKey))
       setSelected((current) => new Set([...current].filter((key) => visible.has(key))))
       setLoading(false)
     })

@@ -5634,6 +5634,20 @@ def test_lex_modifica_soggetto_preservando_identita_e_collegamenti(tmp_path):
             assert client.get(f"/api/v1/ui/soggetti/{voce.id}/modifica").status_code == 404
         assert client.get(f"/api/v1/ui/soggetti/{soggetto.id}/modifica").status_code == 200
 
+        recapito = f"Imposta la PEC del testimone del fascicolo ID {pratica.id} a prova@pec.example.test"
+        [scheda] = lex(recapito)["lex_unified_chat"]["renderer_blocks"]
+        conferma_recapito = next(azione["prompt"] for azione in scheda["actions"] if azione.get("requires_confirmation"))
+        collega = nuovo_archivio.crea(TipoSoggetto.PERSONA_FISICA, nome="Alba", cognome="Collaudo")
+        nuovo_archivio.aggiungi_parte(pratica.id, collega.id, RuoloSoggetto.TESTIMONE)
+        assert "ruolo nel fascicolo è cambiato" in lex(conferma_recapito)["answer"]
+        assert not nuovo_archivio.get(soggetto.id).recapiti.pec
+        [scheda] = lex(recapito.replace("testimone del", "testimone «Piero Collaudo» del"))["lex_unified_chat"]["renderer_blocks"]
+        conferma_recapito = next(azione["prompt"] for azione in scheda["actions"] if azione.get("requires_confirmation"))
+        assert "PEC aggiornata" in lex(conferma_recapito)["answer"]
+        rileggi = GestioneSoggetti(paths["SOGGETTI_DB"], paths["SOGGETTI_PARTI_DB"], studio_db=db)
+        assert rileggi.get(soggetto.id).recapiti.pec == "prova@pec.example.test"
+        assert not rileggi.get(collega.id).recapiti.pec
+
 
 def test_lex_conferma_solo_il_collegamento_di_pagamento_esatto_e_ancora_atteso(tmp_path):
     from pct.clienti import GestioneClienti, TipoCliente

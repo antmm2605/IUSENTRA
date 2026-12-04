@@ -3,6 +3,7 @@ import { normalizeSourceCandidates, type SourceCandidate } from './sourceEvidenc
 import type { Tone } from './data'
 
 export type AgendaView = 'day' | 'week' | 'month' | 'timeline'
+export type AgendaDateRange = { from: Date; to: Date }
 export type AgendaKind = 'tutti' | 'udienza' | 'appuntamento' | 'scadenza' | 'deposito' | 'call' | 'studio'
 export type AgendaPriority = 'critica' | 'alta' | 'media' | 'bassa'
 export type AgendaSyncStatus = 'sincronizzato' | 'locale' | 'da_sincronizzare' | 'errore'
@@ -342,14 +343,27 @@ export function normalizeAgendaEvent(item: unknown, index = 0): AgendaEvent | nu
   }
 }
 
-export function buildAgendaPageData(events: AgendaEvent[], anchor = new Date(), source = 'api', view: AgendaView = 'week'): AgendaPageData {
+export function buildAgendaPageData(
+  events: AgendaEvent[], anchor = new Date(), source = 'api', view: AgendaView = 'week', periodo?: AgendaDateRange,
+): AgendaPageData {
   const todayKey = toDateKey(new Date())
-  const range = agendaRange(anchor, view)
-  const totalDays = Math.max(1, Math.round((range.to.getTime() - range.from.getTime()) / 86400000) + 1)
+  const range = periodo ?? agendaRange(anchor, view)
   const ordered = [...events].sort((a, b) => new Date(a.start).getTime() - new Date(b.start).getTime())
-  const days: AgendaDay[] = Array.from({ length: totalDays }, (_, index) => {
-    const day = addDays(range.from, index)
-    const iso = toDateKey(day)
+  const from = toDateKey(range.from)
+  const to = toDateKey(range.to)
+  const periodEvents = ordered.filter((event) => event.date >= from && event.date <= to)
+  const totalDays = Math.max(1, Math.round((range.to.getTime() - range.from.getTime()) / 86400000) + 1)
+  const eventsByDate = new Map<string, AgendaEvent[]>()
+  for (const event of periodEvents) {
+    const dailyEvents = eventsByDate.get(event.date)
+    if (dailyEvents) dailyEvents.push(event)
+    else eventsByDate.set(event.date, [event])
+  }
+  const dateKeys = periodo && view === 'timeline'
+    ? [...eventsByDate.keys()]
+    : Array.from({ length: totalDays }, (_, index) => toDateKey(addDays(range.from, index)))
+  const days: AgendaDay[] = dateKeys.map(iso => {
+    const day = new Date(iso + 'T12:00:00')
     return {
       id: iso,
       iso,
@@ -359,10 +373,9 @@ export function buildAgendaPageData(events: AgendaEvent[], anchor = new Date(), 
       isToday: iso === todayKey,
       isWeekend: day.getDay() === 0 || day.getDay() === 6,
       isOutsideMonth: view === 'month' && day.getMonth() !== anchor.getMonth(),
-      events: ordered.filter((event) => event.date === iso),
+      events: eventsByDate.get(iso) ?? [],
     }
   })
-  const periodEvents = ordered.filter((event) => event.date >= toDateKey(range.from) && event.date <= toDateKey(range.to))
   return {
     generatedAt: new Date().toISOString(),
     source,
@@ -436,8 +449,8 @@ async function fetchAgendaEndpoint(path: string, from: string, to: string): Prom
   return { items: asArray(payload), source }
 }
 
-export async function getAgendaPage(anchor = new Date(), view: AgendaView = 'week'): Promise<AgendaPageData> {
-  const range = agendaRange(anchor, view)
+export async function getAgendaPage(anchor = new Date(), view: AgendaView = 'week', periodo?: AgendaDateRange): Promise<AgendaPageData> {
+  const range = periodo ?? agendaRange(anchor, view)
   const from = toDateKey(range.from)
   const to = toDateKey(range.to)
   try {
@@ -452,12 +465,12 @@ export async function getAgendaPage(anchor = new Date(), view: AgendaView = 'wee
         return []
       }
     })
-    const payload = buildAgendaPageData(events, anchor, result.source, view)
+    const payload = buildAgendaPageData(events, anchor, result.source, view, periodo)
     payload.diagnostic = failures.join(' | ')
     if (failures.length) payload.source = 'parziale'
     return payload
   } catch (error) {
-    const payload = buildAgendaPageData([], anchor, 'errore_controllato', view)
+    const payload = buildAgendaPageData([], anchor, 'errore_controllato', view, periodo)
     payload.diagnostic = error instanceof Error ? error.message : 'Caricamento non disponibile'
     return payload
   }

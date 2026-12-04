@@ -24,7 +24,7 @@
     "lex/http_anagrafica_cliente.py": "ce71797203c1909ba73be7f994f4f02b1d8f0fb7bbe9f6557db343483bafe189",
     "lex/http_antiriciclaggio.py": "e6be2b5c2a42d0932aa69a7d33e20cedad03d143eab7e1d3b1780acc48d03ae9",
     "lex/http_apprendimento_lex.py": "c979893d67e2c4112e934a59d9f6887a9adf4b8a3176a053eae8ba1d37db4177",
-    "lex/http_appuntamenti.py": "82bb2daccf19d92a71ee53d162f60be1627269b4fc6f8b3032c485c84734cad3",
+    "lex/http_appuntamenti.py": "ea2f136739ac2953b9f0d17f771af7b38a9ec98e95f81619f240b9515ae45125",
     "lex/http_appuntamenti_portale_cliente.py": "006fb73516bc3e621dc3d8f113a8a8ec807263f066027c3415e16ac3bd116dd7",
     "lex/http_archivia_allegato_chat.py": "527e96c9a8ee5683099e41288f57fdb03793cf09f05ffc4e48c42a7216d79ae3",
     "lex/http_archivia_pec.py": "17a54133af9bc34daf748b2ee136e3b82f41e136b4abd25fd0118876efceacfc",

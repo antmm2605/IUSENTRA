@@ -447,6 +447,10 @@ export function AgendaPage() {
       to: isoDaValore(parametri.get('al') || '', false),
     }
   })
+  const periodoElenco = useMemo(() => {
+    if (view !== 'timeline' || !filters.from || !filters.to || filters.from > filters.to) return undefined
+    return { from: new Date(filters.from + 'T12:00:00'), to: new Date(filters.to + 'T12:00:00') }
+  }, [view, filters.from, filters.to])
   const [quickFilter, setQuickFilter] = useState('periodo')
   const [filtro, setFiltro] = useState<FiltroRapido>('tutti')
   const [filtriAvanzati, setFiltriAvanzati] = useState(() => Object.values(filters).some(Boolean))
@@ -516,7 +520,7 @@ export function AgendaPage() {
     const request = ++loadingRequest.current
     setForegroundLoading(!silent)
     setLoading(true)
-    return getAgendaPage(anchorDate, view).then((payload) => {
+    return getAgendaPage(anchorDate, view, periodoElenco).then((payload) => {
       if (request !== loadingRequest.current) return
       if (payload.source !== 'errore_controllato') setEvents(payload.events)
       setDataDiagnostic(payload.diagnostic)
@@ -527,7 +531,7 @@ export function AgendaPage() {
   useEffect(() => {
     void refresh()
     return () => { loadingRequest.current += 1 }
-  }, [anchorDate, view])
+  }, [anchorDate, view, periodoElenco])
 
   // L'agenda intera costa alcuni secondi al server: le modifiche fatte da altri (lavori automatici, letture dei
   // fascicoli) la aggiornano al più ogni 30 secondi e non mentre la scheda è nascosta; i comandi restano immediati.
@@ -542,7 +546,10 @@ export function AgendaPage() {
     if (quickFilter === 'alert') return event.priority === 'alta' || event.priority === 'critica'
     return corrispondeFiltro(event, filtro)
   }), [researchedEvents, kind, quickFilter, filtro])
-  const agenda = useMemo(() => buildAgendaPageData(filteredEvents, anchorDate, 'client', view), [filteredEvents, anchorDate, view])
+  const agenda = useMemo(
+    () => buildAgendaPageData(filteredEvents, anchorDate, 'client', view, periodoElenco),
+    [filteredEvents, anchorDate, view, periodoElenco],
+  )
   const highlightEvents = useMemo(
     () => [...filteredEvents].sort((left, right) => new Date(left.start).getTime() - new Date(right.start).getTime()),
     [filteredEvents],
@@ -606,13 +613,21 @@ export function AgendaPage() {
   const sourceLabel = loading ? 'Aggiornamento agenda…' : dataSource === 'errore_controllato'
     ? 'Agenda non aggiornata. Riprova tra poco.' : dataSource === 'parziale'
       ? 'Alcune attività non sono disponibili. Riprova.' : 'Dati agenda aggiornati'
-  const dateLabel = view === 'day'
+  const dateLabel = periodoElenco ? rangeLabel(periodoElenco.from, periodoElenco.to) : view === 'day'
     ? anchorDate.toLocaleDateString('it-IT')
     : view === 'month' || view === 'timeline'
       ? anchorDate.toLocaleDateString('it-IT', { timeZone: 'Europe/Rome', month: 'long', year: 'numeric' })
       : rangeLabel(weekStart, weekEnd)
 
   const shiftPeriod = (direction: -1 | 1) => {
+    if (periodoElenco) {
+      const giorni = 1 + Math.round((periodoElenco.to.getTime() - periodoElenco.from.getTime()) / 86400000)
+      const from = addDays(periodoElenco.from, direction * giorni)
+      const to = addDays(periodoElenco.to, direction * giorni)
+      setFilters(current => ({ ...current, from: toDateKey(from), to: toDateKey(to) }))
+      setAnchorDate(from)
+      return
+    }
     setAnchorDate((current) => view === 'month' || view === 'timeline'
       ? addMonths(current, direction)
       : addDays(current, view === 'day' ? direction : direction * 7))
@@ -709,7 +724,10 @@ export function AgendaPage() {
         <h1>Agenda</h1>
         <div className="iu-ruolo-periodo">
           <button type="button" onClick={() => shiftPeriod(-1)} aria-label="Periodo precedente"><ChevronLeft size={16}/></button>
-          <button type="button" onClick={() => setAnchorDate(today)}>Oggi</button>
+          <button type="button" onClick={() => {
+            if (periodoElenco) setFilters(current => ({ ...current, from: '', to: '' }))
+            setAnchorDate(today)
+          }}>Oggi</button>
           <button type="button" onClick={() => shiftPeriod(1)} aria-label="Periodo successivo"><ChevronRight size={16}/></button>
           <strong>{dateLabel}</strong>
         </div>

@@ -1,0 +1,1 @@
+import{X as e,en as t}from"./lettura-fascicolo-D3kJGyBp.js";import"./app-BWKs5j1B.js";var n=t();function r({title:t,message:r,action:i}){return(0,n.jsx)(e,{title:t,message:r,action:i,className:`iu-empty-state`})}export{r as t};

@@ -3329,3 +3329,34 @@ def test_operational_agent_prepara_archivio_pdp_penale_tenant_aware(tmp_path: Pa
     with sqlite3.connect(str(pdp_db)) as conn:
         tables = {row[0] for row in conn.execute("SELECT name FROM sqlite_master WHERE type='table'")}
     assert "criminal_cases" in tables
+
+
+def test_le_conferme_scadute_si_puliscono_nel_solo_ambito(tmp_path, monkeypatch):
+    import json
+    import os
+    import time
+
+    from lex.conferme_operazioni import TTL, crea_conferma, percorso_conferma
+
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "registro.json")
+    adesso = time.time()
+    ambito = "collaudo_procura"
+    scaduta, valida, nuova, altro_ambito = ("a" * 24, "b" * 24, "c" * 24, "d" * 24)
+    crea_conferma(ambito, scaduta, {"creato": adesso - TTL - 10, "bozza": "scaduta"})
+    crea_conferma(ambito, valida, {"creato": adesso, "bozza": "valida"})
+    crea_conferma("altro_collaudo", altro_ambito, {"creato": adesso - TTL - 10})
+
+    vecchio = percorso_conferma(ambito, scaduta)
+    separato = percorso_conferma("altro_collaudo", altro_ambito)
+    os.utime(vecchio, (adesso - TTL - 10, adesso - TTL - 10))
+    os.utime(separato, (adesso - TTL - 10, adesso - TTL - 10))
+    appunto = vecchio.parent / "appunto.txt"
+    appunto.write_text("Annotazione", encoding="utf-8")
+    os.utime(appunto, (adesso - TTL - 10, adesso - TTL - 10))
+
+    proposta = {"creato": adesso, "bozza": "nuova"}
+    crea_conferma(ambito, nuova, proposta)
+
+    assert not vecchio.exists() and separato.exists() and appunto.exists()
+    assert json.loads(percorso_conferma(ambito, valida).read_text(encoding="utf-8"))["bozza"] == "valida"
+    assert json.loads(percorso_conferma(ambito, nuova).read_text(encoding="utf-8")) == proposta

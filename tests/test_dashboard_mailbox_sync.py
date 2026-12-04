@@ -468,12 +468,14 @@ def test_lex_operazioni_multiple_posta_passano_dal_servizio_nativo(tmp_path):
         assert originale.path == "/email-ordinaria/" and parse_qs(originale.query)["id"] == ["A1"]
 
 
-def test_lex_legge_corpo_allegati_e_omonimi_dalla_casella_sql(tmp_path):
+def test_lex_legge_corpo_allegati_e_omonimi_dalla_casella_sql(tmp_path, monkeypatch):
     from hashlib import sha256
 
     import fitz
 
+    from pct.auth import Utente
     from pct.email_client import CartellaEmail, EmailRicevuta
+    from pct.email_sql_client import GestioneEmailSQL
     from web.services.document_ocr_documento import MAX_DOCUMENTO_BYTES
 
     cfg = _cfg_web(tmp_path)
@@ -582,6 +584,17 @@ def test_lex_legge_corpo_allegati_e_omonimi_dalla_casella_sql(tmp_path):
         assert "supera il limite" in lex(f"Leggi l’allegato “Grande.pdf” {casi}")["answer"]
         assert "contenuto dell’allegato non è disponibile" in lex(f"Leggi l’allegato “Assente.pdf” {casi}")["answer"]
         assert "lettore non ha restituito il testo" in lex(f"Leggi l’allegato “Corrotto.pdf” {casi}")["answer"]
+
+        with monkeypatch.context() as in_transito:
+            in_transito.setattr(GestioneEmailSQL, "percorso_allegato", lambda *_: tmp_path / "allegato-spostato.pdf")
+            assert "accoglie" in str(blocchi(lex(leggi["prompt"])))
+
+        permesso = Utente.ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(Utente, "ha_permesso", lambda utente, chiave:
+                             chiave != "messaggi.scrivi" and permesso(utente, chiave))
+            assert "non consente di comporre risposte" in lex("Rispondi all’email ordinaria id uguale")["answer"]
+            assert "Corpo controllato" in str(blocchi(lex(domanda)))
 
 
 def test_lex_pagina_i_messaggi_omonimi_nella_casella_json_senza_riscriverla(tmp_path, monkeypatch):

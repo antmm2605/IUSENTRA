@@ -469,10 +469,18 @@ def test_lex_dettaglio_termini_quadro_distingue_bozze_e_scadenze_attive(monkeypa
     monkeypatch.setattr("web.services.riscontri_processuali_runtime.lettura_consultiva", lambda _: None)
     with Flask(__name__).test_request_context():
         domanda = "Mostra i termini del quadro del fascicolo id F-QUADRO"
+        assert "non consente di consultare il quadro" in quadro_fascicolo_http_payload(domanda)["answer"]
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
         payload = quadro_fascicolo_http_payload(domanda)
         assert "Termine registrato" in str(payload) and "/scadenziario/T1" in str(payload)
         assert "Bozza da verificare" in str(payload) and "Termine passato" not in str(payload)
+        assert "Indica il fascicolo tramite ID" in quadro_fascicolo_http_payload(
+            "Mostra i termini del quadro del fascicolo",
+        )["answer"]
+        assert "Indica un solo fascicolo visibile" in quadro_fascicolo_http_payload(
+            domanda.replace("F-QUADRO", "ALTRO"),
+        )["answer"]
+        assert "Il dettaglio dei termini è disponibile" in quadro_fascicolo_http_payload(domanda + " pagina 2")["answer"]
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "fascicoli.leggi")
         assert "non consente" in quadro_fascicolo_http_payload(domanda)["answer"]
 

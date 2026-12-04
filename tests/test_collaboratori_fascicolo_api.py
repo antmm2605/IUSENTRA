@@ -392,6 +392,8 @@ def test_lex_archivia_con_zip_e_ripristina_lo_stesso_fascicolo(tmp_path: Path, m
         assert leggi().stato.value == "APERTO"
         assert fascicolo.titolo not in json.dumps(chiedi(domanda_archivio), ensure_ascii=False)
 
+        assert "Il fascicolo non è archiviato" in chiedi(f"Ripristina in chat il fascicolo ID {fascicolo.id}")["answer"]
+        assert "Indica un solo fascicolo visibile" in chiedi("Sospendi in chat il fascicolo ID inesistente")["answer"]
         domanda_sospendi = azione(chiedi(f"Sospendi il fascicolo id {fascicolo.id}"))
         conferma_sospensione = azione(chiedi(domanda_sospendi))
         assert leggi().stato.value == "APERTO"

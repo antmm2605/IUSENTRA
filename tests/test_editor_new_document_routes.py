@@ -237,6 +237,12 @@ def test_lex_crea_e_riapre_lo_stesso_docx_del_verbale(environment, monkeypatch, 
             return verbale_udienza_http_payload(domanda)
 
     richiesta = f"Crea verbale preparazione udienza ID {scheda.id} del fascicolo ID {matter}"
+    lettura = f"Mostra verbale preparazione udienza ID {scheda.id}"
+    assert "non ho trovato" in lex("Mostra verbale preparazione udienza ID inesistente")["answer"].lower()
+    assert "non ha ancora" in lex(lettura)["answer"]
+    permissions.remove("agenda.scrivi")
+    assert "non consente" in lex(richiesta)["answer"]
+    permissions.add("agenda.scrivi")
     proposta = lex(richiesta)
     conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
     assert not repo().get(matter).documenti
@@ -246,6 +252,7 @@ def test_lex_crea_e_riapre_lo_stesso_docx_del_verbale(environment, monkeypatch, 
     proposta = lex(richiesta)
     conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
     assert "Bozza del verbale creata" in str(lex(conferma))
+    assert "non è più valida" in lex(conferma)["answer"]
     doc, = repo().get(matter).documenti
     assert "preparazione-verbale:" + scheda.id in doc.tags
     archivio = repo()

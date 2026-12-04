@@ -2525,6 +2525,7 @@ def test_assistente_analizza_estratto_conto_archiviato(tmp_path: Path, monkeypat
     from io import BytesIO
 
     from lex import fascicolo_accesso
+    from pct.auth import Utente
     from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
     from pct.tenant import GestioneTenant
 
@@ -2554,6 +2555,21 @@ def test_assistente_analizza_estratto_conto_archiviato(tmp_path: Path, monkeypat
             response = client.post("/api/assistente/context", json={"question": question})
             assert response.status_code == 200
             return response.get_json()["answer"]
+
+        apertura = client.post("/api/assistente/context", json={
+            "question": "Apri la riconciliazione bancaria in Prima nota",
+        }).get_json()
+        [pannello] = apertura["lex_unified_chat"]["renderer_blocks"]
+        assert pannello["items"][0]["href"] == "/prima-nota#riconciliazione-bancaria"
+        permesso = Utente.ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(Utente, "ha_permesso", lambda utente, chiave:
+                             chiave != "fatturazione.scrivi" and permesso(utente, chiave))
+            assert "non consente di analizzare estratti conto" in lex(domanda)
+        with monkeypatch.context() as limitato:
+            limitato.setattr(Utente, "ha_permesso", lambda utente, chiave:
+                             chiave != "fascicoli.leggi" and permesso(utente, chiave))
+            assert "non consente di consultare il fascicolo" in lex(domanda)
 
         assert "Il fascicolo richiesto non è disponibile" in lex(domanda.replace(pratica.id, "inesistente"))
         assert "Indica un estratto conto CSV" in lex(domanda.replace(fonte.id, "inesistente"))

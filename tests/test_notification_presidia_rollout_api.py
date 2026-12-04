@@ -255,7 +255,21 @@ def test_lex_evidenze_e_storico_solo_del_presidio_nel_fascicolo(monkeypatch):
     }]})
 
     with app.test_request_context():
+        assert "non consente di consultare" in lex.notifiche_legali_http_payload(
+            "Mostra evidenze del presidio ID P1 del fascicolo ID F1",
+        )["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso.endswith(".leggi"))
+        assert "non consente di collegare" in lex.notifiche_legali_http_payload(
+            "Collega il documento ID D1 al presidio ID P1 del fascicolo ID F1",
+        )["answer"]
+        assert "non consente di modificare" in lex.notifiche_legali_http_payload(
+            "Prendi in carico il presidio ID P1 del fascicolo ID F1",
+        )["answer"]
+        assert not letture
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda _p: True)
+        assert "Indica il titolo" in lex.notifiche_legali_http_payload(
+            "Mostra le notifiche legali del fascicolo",
+        )["answer"]
         negato = lex.notifiche_legali_http_payload("Mostra evidenze del presidio ID P2 del fascicolo ID F1")
         assert "Non ho trovato" in negato["answer"]
         assert letture == []

@@ -6202,6 +6202,7 @@ def test_lex_agenda_conserva_fascicolo_e_filtri_nel_cambio_pagina(tmp_path):
     inserisci("Istruttoria esclusa per fascicolo", 15, TipoAppuntamento.UDIENZA, esclusa.id, avvocato="Verifica")
     inserisci("Istruttoria esclusa per ruolo", 16, TipoAppuntamento.UDIENZA, pratica.id, avvocato="Diverso")
     inserisci("Istruttoria cancellata", 17, TipoAppuntamento.UDIENZA, pratica.id, avvocato="Verifica", stato=StatoAppuntamento.ANNULLATO)
+    inserisci("Istruttoria completata", 17, TipoAppuntamento.UDIENZA, pratica.id, avvocato="Verifica", stato=StatoAppuntamento.COMPLETATO)
     inserisci("Istruttoria esclusa per tipo", 18, TipoAppuntamento.ALTRO, pratica.id, avvocato="Verifica")
     inserisci("Comparizione senza parola cercata", 18, TipoAppuntamento.UDIENZA, pratica.id, avvocato="Verifica")
 
@@ -6235,6 +6236,16 @@ def test_lex_agenda_conserva_fascicolo_e_filtri_nel_cambio_pagina(tmp_path):
         assert seconda[-1]["items"][-1] == {"label": "Pagina precedente", "prompt": domanda + " pagina 1"}
         assert "disponibili in 2 pagine" in lex(domanda + " pagina 3")["answer"]
         assert "Nessun impegno" in lex(f"Mostra le udienze {periodo}; stato rinviato")["answer"]
+
+        for stato, titolo in (("annullato", "Istruttoria cancellata"), ("completato", "Istruttoria completata")):
+            storico = lex(f"Mostra le udienze {periodo}; stato {stato}; fascicolo ID {pratica.id}")
+            scheda, = storico["lex_unified_chat"]["renderer_blocks"]
+            assert scheda["title"] == titolo
+            assert {"label": "Stato", "value": stato.capitalize()} in scheda["fields"]
+            azione = scheda["actions"][0]
+            assert azione["label"] == "Leggi appuntamento"
+            dettaglio = lex(azione["prompt"])["lex_unified_chat"]["renderer_blocks"][0]
+            assert dettaglio["title"] == titolo
         assert "Scegli una priorità" in lex(f"Mostra le udienze {periodo}; priorità insolita")["answer"]
         assert "scegli stato programmato" in lex(f"Mostra le udienze {periodo}; stato insolito")["answer"]
         assert "Indica una sola volta" in lex(f"Mostra le udienze {periodo}; cerca uno; cerca due")["answer"]

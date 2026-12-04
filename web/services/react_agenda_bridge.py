@@ -1011,11 +1011,13 @@ def _etichetta_ora_appuntamento(start: datetime) -> str:
     return start.strftime("%H:%M")
 
 
-def _agenda_event(item: Any, *, pec_profile: Mapping[str, Any] | None = None) -> dict[str, Any] | None:
+def _agenda_event(
+    item: Any, *, pec_profile: Mapping[str, Any] | None = None, includi_storici: bool = False,
+) -> dict[str, Any] | None:
     # L'Agenda operativa non deve riproporre appuntamenti già chiusi o
     # annullati: restano nello storico del repository, ma non sono attività
     # da svolgere né possono riattivare un avviso derivato dalla PEC.
-    if _enum_value(getattr(item, "stato", "")) in {"COMPLETATO", "ANNULLATO"}:
+    if not includi_storici and _enum_value(getattr(item, "stato", "")) in {"COMPLETATO", "ANNULLATO"}:
         return None
     if is_legacy_pec_agenda_item(item):
         return None

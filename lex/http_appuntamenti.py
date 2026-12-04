@@ -1,4 +1,4 @@
-"""Lettura degli impegni operativi dall'Agenda dello studio."""
+"""Lettura degli impegni operativi e storici dell’Agenda dello studio."""
 from __future__ import annotations
 
 import re
@@ -38,8 +38,8 @@ def _appuntamenti_domanda(question: str, oggi: date) -> tuple[str, str, date, da
         avanzati[chiave] = valore
     if "stato" in avanzati:
         stato = avanzati["stato"].upper()
-        if stato not in {"PROGRAMMATO", "CONFERMATO", "RINVIATO", "APERTI"}:
-            return "Per gli impegni operativi scegli stato programmato, confermato, rinviato oppure aperti."
+        if stato not in {"PROGRAMMATO", "CONFERMATO", "RINVIATO", "APERTI", "COMPLETATO", "ANNULLATO"}:
+            return "Per consultare l’Agenda scegli stato programmato, confermato, rinviato, aperti, completato o annullato."
         avanzati["stato"] = "aperti" if stato == "APERTI" else f"stato:{stato}"
     if "priorita" in avanzati:
         avanzati["priorita"] = avanzati["priorita"].lower()
@@ -112,6 +112,8 @@ def appuntamenti_http_payload(question: str) -> dict | None:
     condivisi = set() if globale else clienti_condivisi_con_utente()
     fascicoli = {}
     risultati = []
+    stato = avanzati.get("stato", "")
+    storico = stato in {"stato:COMPLETATO", "stato:ANNULLATO"}
     for voce in get_agenda().cerca(da=inizio, a=fine):
         if voce.id_cliente and not globale and voce.id_cliente not in condivisi:
             continue
@@ -129,7 +131,7 @@ def appuntamenti_http_payload(question: str) -> dict | None:
                 continue
         if id_cliente and id_cliente != (voce.id_cliente or proprietario_fascicolo):
             continue
-        evento = _agenda_event(voce)
+        evento = _agenda_event(voce, includi_storici=storico)
         if not evento or (tipo == "udienze" and evento["kind"] != "UDIENZA"):
             continue
         if fascicolo_filtro and evento["matterId"] != fascicolo_filtro:
@@ -138,7 +140,6 @@ def appuntamenti_http_payload(question: str) -> dict | None:
             continue
         if avanzati.get("priorita") and evento["priority"].lower() != avanzati["priorita"]:
             continue
-        stato = avanzati.get("stato", "")
         if stato == "aperti" and evento["status"] in {"ANNULLATO", "COMPLETATO", "RINVIATO"}:
             continue
         if stato.startswith("stato:") and evento["status"] != stato[6:]:
@@ -160,33 +161,41 @@ def appuntamenti_http_payload(question: str) -> dict | None:
         **{chiave: valore for chiave, valore in avanzati.items() if chiave != "fascicolo"},
         **({"fascicolo": fascicolo_filtro} if fascicolo_filtro else {}),
     }
-    fonte = {"type": "actions", "title": "Fonte", "items": [{
-        "label": "Apri Agenda", "href": "/agenda?" + urlencode(parametri),
-    }]}
+    fonte = {"type": "actions", "title": "Fonte", "items": []}
+    if not storico:
+        fonte["items"].append({"label": "Apri Agenda", "href": "/agenda?" + urlencode(parametri)})
     if not risultati:
-        return risposta(f"Nessun impegno operativo visibile per il periodo {periodo}.", [fonte])
+        ambito = "storico" if storico else "operativo"
+        return risposta(f"Nessun impegno {ambito} visibile per il periodo {periodo}.", [fonte] if fonte["items"] else None)
     totale = (len(risultati) + _PER_PAGINA - 1) // _PER_PAGINA
     if pagina > totale:
-        return risposta(f"Gli impegni sono disponibili in {totale} pagine.", [fonte])
+        return risposta(f"Gli impegni sono disponibili in {totale} pagine.", [fonte] if fonte["items"] else None)
     risultati.sort(key=lambda evento: evento["start"])
     primo = (pagina - 1) * _PER_PAGINA
     blocchi = []
     for evento in risultati[primo:primo + _PER_PAGINA]:
         data = datetime.fromisoformat(evento["start"])
-        blocchi.append({
+        scheda = {
             "type": "client_card", "title": evento["title"], "subtitle": f"{data:%d/%m/%Y} · {evento['timeLabel']}",
-            "url": f"/agenda/{quote(evento['id'], safe='')}",
             "fields": [{"label": label, "value": evento[key]} for key, label in (
                 ("durationLabel", "Durata"), ("location", "Luogo"), ("court", "Ufficio giudiziario"),
                 ("matter", "Procedimento"), ("client", "Cliente"), ("owner", "Responsabile"), ("notes", "Note"),
             ) if evento.get(key)],
-        })
+        }
+        if storico:
+            scheda["fields"].append({"label": "Stato", "value": evento["status"].capitalize()})
+            scheda["actions"] = [{"label": "Leggi appuntamento", "prompt": f"Leggi appuntamento ID {evento['id']}"}]
+        else:
+            scheda["url"] = f"/agenda/{quote(evento['id'], safe='')}"
+        blocchi.append(scheda)
     richiesta_base = re.sub(r"\s+pagina [1-9]\d{0,4}$", "", question.strip().rstrip(".!?"), flags=re.I)
     for titolo, numero in (("Pagina precedente", pagina - 1), ("Pagina successiva", pagina + 1)):
         if 1 <= numero <= totale:
             fonte["items"].append({"label": titolo, "prompt": f"{richiesta_base} pagina {numero}"})
     testo = f"Gli impegni visibili per il periodo {periodo} sono {len(risultati)}. Pagina {pagina} di {totale}."
-    return risposta(testo, [*blocchi, fonte])
+    if fonte["items"]:
+        blocchi.append(fonte)
+    return risposta(testo, blocchi)
 
 
 _DETTAGLIO_APPUNTAMENTO = re.compile(

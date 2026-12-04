@@ -5853,6 +5853,18 @@ def test_lex_modifica_domicilio_e_stato_del_cliente_senza_confondere_conferme(tm
         assert salvata.indirizzo_residenza == cliente.indirizzo_residenza
         assert "già registrato" in lex(domicilio)["answer"]
 
+        assert "Provincia" in lex(
+            f'Modifica la residenza del {riferimento} in "Via Roma, 19, 00185, Roma, Italia"',
+        )["answer"]
+        assert anagrafiche().get(cliente.id).indirizzo_residenza == cliente.indirizzo_residenza
+        residenza = prepara(f'Modifica la residenza del {riferimento} in "Via Roma, 19, 00185 Roma (rm)"')
+        assert "Indirizzo aggiornato" in lex(residenza)["answer"]
+        aggiornata = anagrafiche().get(cliente.id)
+        assert aggiornata.indirizzo_residenza.comune == "Roma"
+        assert aggiornata.indirizzo_residenza.provincia == "RM"
+        assert aggiornata.indirizzo_residenza.cap == "00185"
+        assert aggiornata.indirizzo_domicilio == salvata.indirizzo_domicilio
+
         email = f'Imposta l’email del {riferimento} a "nuovo.recapito@example.test"'
         recapito_obsoleto = prepara(email)
         anagrafiche().aggiorna_recapiti(cliente.id, email="altro.recapito@example.test")

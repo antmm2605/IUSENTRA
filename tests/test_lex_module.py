@@ -578,6 +578,42 @@ def _seed_lex_operational_runtime(tmp_path: Path) -> tuple[object, str]:
     return app, fascicolo.id
 
 
+
+def test_lex_indice_nativo_distingue_il_testo_della_versione_corrente(tmp_path: Path):
+    from flask import g
+
+    from web.helpers import get_fascicoli
+    from web.services.document_intelligence_runtime import build_lex_indexing_summary_payload
+
+    _write_studio_config(tmp_path / "config" / "studio.json")
+    app = create_app(_cfg_web(tmp_path))
+    prima = "Prima edizione con argomento sostituito dopo la revisione."
+    seconda = "Seconda edizione con conclusioni modificate dopo il riesame."
+    with app.test_request_context("/fascicoli/lettura"):
+        g.utente_corrente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda _: True)
+        fascicoli = get_fascicoli()
+        fascicolo = fascicoli.nuovo("Verifica archivio per versione", TipoFascicolo.CIVILE)
+        documento = fascicoli.aggiungi_documento(fascicolo.id, "memoria.txt", TipoDocumento.ALLEGATO, prima.encode())
+
+        def leggi():
+            [riga] = load_document_context(fascicolo_id=fascicolo.id)
+            assert riga["id"] == documento.id
+            return riga
+
+        def indicizza():
+            esito = build_lex_indexing_summary_payload(fascicolo.id, process=True, apply_automations=False)
+            assert esito["ready"] == 1, esito
+
+        indicizza()
+        assert leggi()["lex_text_excerpt"] == prima
+        fascicoli.sostituisci_documento(fascicolo.id, documento.id, documento.nome, seconda.encode())
+        non_indicizzata = leggi()
+        assert non_indicizzata["lex_index_status"] == "not_indexed"
+        assert not non_indicizzata.get("lex_text_excerpt")
+        indicizza()
+        assert leggi()["lex_text_excerpt"] == seconda
+
+
 def test_lex_document_context_non_taglia_fascicolo_con_piu_di_otto_documenti(tmp_path: Path):
     _write_studio_config(tmp_path / "config" / "studio.json")
     app = create_app(_cfg_web(tmp_path))

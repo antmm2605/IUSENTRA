@@ -1,3 +1,8 @@
+## 2.490.32 — 04/12/2026
+
+- Lex consulta i dettagli dei depositi PTT per ID o numero di ricevuta e dei depositi PAT per ID o identificativo Formweb. Le schede riportano i dati registrati nel fascicolo.
+- Se i riferimenti di una procura non corrispondono a un cliente visibile, Lex indica quali dati usare per cercarlo in anagrafica.
+
 ## 2.490.31 — 04/12/2026
 
 - Lex consulta, stampa ed esporta l’Agenda per cliente, fascicolo e periodo, con selezione per stato e promemoria disattivati negli ICS degli appuntamenti annullati o completati.

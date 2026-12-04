@@ -2513,6 +2513,24 @@ def test_assistente_analizza_estratto_conto_archiviato(tmp_path: Path):
             assert {"label": "Esito", "value": "Nuovo movimento"} in voce["fields"]
         assert azioni["items"][0]["href"] == "/prima-nota#riconciliazione-bancaria"
 
+        def lex(question):
+            response = client.post("/api/assistente/context", json={"question": question})
+            assert response.status_code == 200
+            return response.get_json()["answer"]
+
+        assert "Il fascicolo richiesto non è disponibile" in lex(domanda.replace(pratica.id, "inesistente"))
+        assert "Indica un estratto conto CSV" in lex(domanda.replace(fonte.id, "inesistente"))
+        assert "disponibili in 1 pagine" in lex(domanda + " pagina 2")
+        percorso = fascicoli.percorso_documento(pratica.id, fonte.id)
+        originale = percorso.read_bytes()
+        conferma_superata = voci[0]["actions"][0]["prompt"]
+        try:
+            percorso.write_bytes(csv + b"\n")
+            assert "L’estratto conto è cambiato" in lex(conferma_superata)
+            assert not client.get("/api/v1/ui/prima-nota").get_json()["movimenti"]
+        finally:
+            percorso.write_bytes(originale)
+
         protocollo = client.get("/api/v1/ui/prima-nota").get_json()["writeProtocol"]
         dati = {"data": "2026-08-01", "tipo": "INCASSO", "importo": 1220.50,
                 "categoria": "onorari", "metodo": "banca", "causale": "Bonifico di prova"}

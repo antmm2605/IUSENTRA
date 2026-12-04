@@ -9,7 +9,28 @@ from .formatting.ui_payloads import direct_answer_payload
 
 _ID_DOCUMENTO_PORTALE = re.compile(r"id (?:sul portale|portale|ministeriale)\s+(.+)", re.I)
 _CARATTERI_PER_PARTE = 4500
+_CORRISPONDENZE_PER_PAGINA = 8
+_PAGINA_CORRISPONDENZE = re.compile(r"\s+corrispondenze pagina ([1-9]\d{0,5})[.!?]?\s*$", re.I)
+
+
+def pagina_corrispondenze_documento(domanda: str) -> tuple[str, int]:
+    if match := _PAGINA_CORRISPONDENZE.search(domanda):
+        return domanda[:match.start()], int(match[1])
+    return domanda, 1
 _PAGINE_NATIVE = {".pdf", ".png", ".jpg", ".jpeg", ".webp", ".tif", ".tiff", ".bmp"}
+
+
+def _pagina_corrispondenze(voci: list, numero: int, domanda: str) -> tuple[list, int, list[dict]]:
+    pagine = (len(voci) + _CORRISPONDENZE_PER_PAGINA - 1) // _CORRISPONDENZE_PER_PAGINA
+    inizio = (numero - 1) * _CORRISPONDENZE_PER_PAGINA
+    domanda_base, _ = pagina_corrispondenze_documento(domanda)
+    domanda_base = domanda_base.rstrip(" .!?")
+    azioni = [
+        {"label": titolo, "prompt": f"{domanda_base} corrispondenze pagina {indice}"}
+        for titolo, indice in (("Pagina precedente", numero - 1), ("Pagina successiva", numero + 1))
+        if 1 <= indice <= pagine
+    ]
+    return voci[inizio:inizio + _CORRISPONDENZE_PER_PAGINA], pagine, azioni
 
 
 def riferimento_documento_cliente(question: str) -> tuple[str, str, int, int] | None:
@@ -251,6 +272,7 @@ def documento_cliente_http_payload(
     question: str, nome: str, riferimento_cliente: str, pagina: int, parte: int, *, fascicolo_id: str = "",
     riferimento_fascicolo: str = "", anteprima: bool = False,
     sintesi: bool = False, ultima_pagina: int | None = None, informazioni: bool = False,
+    pagina_corrispondenze: int = 1,
 ) -> dict:
     import logging
 
@@ -316,16 +338,22 @@ def documento_cliente_http_payload(
                         and voce["portalDocumentId"] and voce["portalDocumentId"].casefold() == cercato
                     )
                 if risultati:
+                    risultati.sort(key=lambda riga: (riga[0].titolo.casefold(), str(riga[0].id), str(riga[1]["name"])))
+                    voci, pagine, navigazione = _pagina_corrispondenze(risultati, pagina_corrispondenze, question)
+                    if pagina_corrispondenze > pagine:
+                        return risposta(f"Le corrispondenze sono disponibili in {pagine} pagine.")
                     azioni = [
                         {"label": f"Vai all’acquisizione · {voce['name']} · {fas.titolo} · {voce['portalDocumentId']}",
                          "href": voce["actions"]["acquire"]}
-                        for fas, voce in risultati[:8] if voce["actions"]["acquire"]
+                        for fas, voce in voci if voce["actions"]["acquire"]
                     ]
                     messaggio = (
                         "Il documento risulta nel catalogo del portale ed è ancora da acquisire nel fascicolo."
                         if len(risultati) == 1 else "L’ID compare in più fascicoli. Scegli il fascicolo per l’acquisizione."
                     )
-                    blocchi = [{"type": "actions", "title": "Acquisizione dal portale", "items": azioni}]
+                    if pagine > 1:
+                        messaggio += f" Pagina {pagina_corrispondenze} di {pagine}."
+                    blocchi = [{"type": "actions", "title": "Acquisizione dal portale", "items": [*azioni, *navigazione]}]
                     if informazioni and len(risultati) == 1:
                         from .http_inventario_documenti import campi_inventario_documento
 
@@ -341,12 +369,20 @@ def documento_cliente_http_payload(
                         })
                     return risposta(messaggio, blocchi)
             return risposta("Non ho trovato il documento richiesto nei fascicoli visibili selezionati.")
-        if len(documenti) > 1:
-            return risposta("Più documenti corrispondono. Apri quello corretto oppure ripeti la richiesta indicando il suo ID.", [{
-                "type": "actions", "title": "Documenti corrispondenti",
-                "items": [{"label": f"{doc.nome} · {fas.titolo} · ID {doc.id}", "href": collegamento(fas, doc)}
-                          for fas, doc in documenti[:8]],
-            }])
+        if len(documenti) > 1 or pagina_corrispondenze > 1:
+            documenti.sort(key=lambda riga: (riga[0].titolo.casefold(), str(riga[0].id), str(riga[1].id)))
+            voci, pagine, navigazione = _pagina_corrispondenze(documenti, pagina_corrispondenze, question)
+            if pagina_corrispondenze > pagine:
+                return risposta(f"Le corrispondenze sono disponibili in {pagine} pagine.")
+            azioni = [
+                {"label": f"{doc.nome} · {fas.titolo} · ID {doc.id}", "href": collegamento(fas, doc)}
+                for fas, doc in voci
+            ]
+            return risposta(
+                f"Documenti corrispondenti {len(documenti)}. Pagina {pagina_corrispondenze} di {pagine}. "
+                "Apri quello corretto oppure ripeti la richiesta indicando il suo ID.",
+                [{"type": "actions", "title": "Documenti corrispondenti", "items": [*azioni, *navigazione]}],
+            )
         fascicolo, documento = documenti[0]
         if fascicolo.id_cliente and not cliente_visibile(fascicolo.id_cliente):
             return risposta("Il documento richiesto non è visibile con il profilo attivo.")

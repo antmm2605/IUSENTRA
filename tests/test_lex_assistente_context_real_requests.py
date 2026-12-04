@@ -4525,6 +4525,11 @@ def test_lex_inventario_documenti_portale_non_nasconde_atti_omonimi(tmp_path: Pa
         assert "ancora da acquisire" in assente["answer"]
         azioni_mancante = assente["lex_unified_chat"]["renderer_blocks"][0]["items"]
         assert len(azioni_mancante) == 1
+        fuori_pagina = client.post("/api/assistente/context", json={
+            "question": domanda.replace("DOC-1", "DOC-2") + " corrispondenze pagina 2",
+        }).get_json()
+        assert "Le corrispondenze sono disponibili" in fuori_pagina["answer"]
+        assert not fuori_pagina.get("lex_unified_chat")
         dettagli_portale = client.post("/api/assistente/context", json={
             "question": f"Mostra i metadati del documento ID ministeriale DOC-2 nel fascicolo ID {fascicolo.id}",
         }).get_json()
@@ -7057,3 +7062,35 @@ def test_lex_legge_e_sintetizza_docx_del_cliente_identificato(tmp_path):
         assert "prima pagina richiesta non è disponibile" in precisa["answer"]
         testuale = chat(f"Leggi il documento «{titolo}» del cliente {cliente.codice_fiscale}")
         assert contenuto in testuale["lex_unified_chat"]["renderer_blocks"][0]["text"]
+
+        originali = {}
+        for numero in range(1, 10):
+            pratica = fascicoli.nuovo(f"Fascicolo omonimi {numero}", TipoFascicolo.CIVILE, id_cliente=cliente.id)
+            testo = f"Relazione controllata del fascicolo {numero}."
+            word = Document()
+            word.add_paragraph(testo)
+            memoria = BytesIO()
+            word.save(memoria)
+            documento = fascicoli.aggiungi_documento(pratica.id, titolo, TipoDocumento.ALTRO, memoria.getvalue())
+            originali[f"/fascicoli/{pratica.id}/documenti/{documento.id}/visualizza"] = (pratica.id, documento.id, testo)
+
+        richiesta = f"{domanda} {cliente.codice_fiscale} da pagina 1 a pagina 1"
+        prima = chat(richiesta)
+        assert "Documenti corrispondenti 10. Pagina 1 di 2" in prima["answer"]
+        azioni_prima = prima["lex_unified_chat"]["renderer_blocks"][0]["items"]
+        avanti = azioni_prima[-1]["prompt"]
+        assert avanti == richiesta + " corrispondenze pagina 2"
+        seconda = chat(avanti)
+        assert "Documenti corrispondenti 10. Pagina 2 di 2" in seconda["answer"]
+        azioni_seconda = seconda["lex_unified_chat"]["renderer_blocks"][0]["items"]
+        href_prima = {voce["href"] for voce in azioni_prima[:-1]}
+        href_seconda = {voce["href"] for voce in azioni_seconda[:-1]}
+        assert len(href_prima) == 8 and len(href_seconda) == 2 and not href_prima & href_seconda
+        assert href_prima | href_seconda == set(originali) | {fonte["items"][0]["href"]}
+        assert azioni_seconda[-1]["prompt"] == richiesta + " corrispondenze pagina 1"
+        assert "disponibili in 2 pagine" in chat(richiesta + " corrispondenze pagina 3")["answer"]
+        scelto = next(href for href in href_seconda if href in originali)
+        fid, did, testo = originali[scelto]
+        assert client.get(scelto).status_code == 200
+        estratto = chat(f"Sintetizza il documento ID {did} nel fascicolo ID {fid}")["lex_unified_chat"]["renderer_blocks"][0]
+        assert testo in estratto["text"]

@@ -416,17 +416,34 @@ class EmailMailboxRepository:
         ).fetchall()
         return _validate({str(row[0]): json.loads(row[1]) for row in rows})
 
-    def load_candidates_for_judgment(self, year: int):
-        """Preselezione circoscritta alla casella; il matching del PDF è a valle."""
+    def iter_candidates_for_judgment(self, year: int):
+        """Scorre la preselezione della casella in ordine stabile, senza caricarla tutta."""
         self._assert_initialized()
-        rows = self.db.conn.execute(
-            "SELECT message_key,payload_json FROM email_mailbox_records "
+        base = (
+            "SELECT message_key,payload_json,message_date FROM email_mailbox_records "
             "WHERE tenant_key=? AND mailbox_kind=? AND folder IN ('INBOX','ARCHIVIO') "
             "AND payload_json LIKE ? AND lower(payload_json) LIKE ? "
-            "ORDER BY message_date DESC, message_key LIMIT 201",
-            (self.tenant, self.kind, f"%{int(year)}%", "%sentenz%"),
-        ).fetchall()
-        return _validate({str(row[0]): json.loads(row[1]) for row in rows})
+        )
+        parametri = (self.tenant, self.kind, f"%{int(year)}%", "%sentenz%")
+        dopo = ""
+        cursore = ()
+        while True:
+            righe = self.db.conn.execute(
+                base + dopo + "ORDER BY message_date DESC, message_key LIMIT 50", (*parametri, *cursore),
+            ).fetchall()
+            candidati = _validate({str(riga[0]): json.loads(riga[1]) for riga in righe})
+            yield from candidati.values()
+            if len(righe) < 50:
+                return
+            chiave, data = righe[-1][0], righe[-1][2]
+            dopo = "AND (message_date < ? OR (message_date = ? AND message_key > ?)) "
+            cursore = (data, data, chiave)
+
+    def load_candidates_for_judgment(self, year: int):
+        """Preselezione circoscritta alla casella per i lettori che richiedono un elenco."""
+        from itertools import islice
+
+        return {str(riga["id"]): riga for riga in islice(self.iter_candidates_for_judgment(year), 201)}
 
     def save(self, records, *, actor_key='system', action='save', reload_records=True, required_folder=None):
         records = _validate(records)

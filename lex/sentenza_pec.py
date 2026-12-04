@@ -97,7 +97,6 @@ def iter_sentenze_pec_verificate(
     from pct.notifiche_legali import _email_is_from_office, _email_is_pct_deposit_receipt, _email_matches_fascicolo
     from web.blueprints.api_v1_react import _tenant_runtime_label
     from web.services.document_ocr_documento import MAX_DOCUMENTO_BYTES
-    from web.services.document_tools import DocumentToolError
     from web.services.email_mailbox_readonly import mailbox_reader
     from web.services.email_storage_runtime import create_email_mailbox
     from web.services.react_email_bridge import _attachment_rows
@@ -107,17 +106,19 @@ def iter_sentenze_pec_verificate(
     path = tenant_data_path("EMAIL_CASELLA_DB", "./email/casella.json", require_tenant=True)
     profile = get_request_storage_runtime(path)
     gestore = create_email_mailbox(db_path=path, load_catalog=False, allow_initialize=False)
-    if profile.effective_mode == "JSON" and profile.selected_mode == "JSON":
-        messaggi = [mail.to_dict() for mail in gestore._carica().values() if mail.cartella in {"INBOX", "ARCHIVIO"}]
-    else:
-        with mailbox_reader(path, expected_tenant=_tenant_runtime_label()) as repo:
-            messaggi = list(repo.load_candidates_for_judgment(anno).values())
-        if len(messaggi) > 200:
-            raise DocumentToolError("Troppe PEC candidate per verificare in modo univoco la sentenza.")
     from pct.email_client import EmailRicevuta
 
+    def messaggi_candidati():
+        if profile.effective_mode == "JSON" and profile.selected_mode == "JSON":
+            for mail in gestore._carica().values():
+                if mail.cartella in {"INBOX", "ARCHIVIO"}:
+                    yield mail.to_dict()
+            return
+        with mailbox_reader(path, expected_tenant=_tenant_runtime_label()) as repo:
+            yield from repo.iter_candidates_for_judgment(anno)
+
     uniche: set[str] = set()
-    for messaggio in messaggi:
+    for messaggio in messaggi_candidati():
         if not (_email_matches_fascicolo(messaggio, fascicolo) and _email_is_from_office(messaggio)):
             continue
         if _email_is_pct_deposit_receipt(messaggio):

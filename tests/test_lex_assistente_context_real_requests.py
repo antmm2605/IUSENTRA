@@ -4705,6 +4705,12 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
                     mittente="cancelleria@giustiziacert.test", oggetto="Sentenza depositata RG 23/2026",
                     data="2026-12-01T12:00:00+01:00",
                 )
+            for i in range(205):
+                messaggio_id = f"pec-altra-pratica-{i:03}"
+                casella._carica()[messaggio_id] = EmailRicevuta(
+                    id=messaggio_id, mittente="cancelleria@giustiziacert.test",
+                    oggetto=f"Sentenza depositata RG {1000 + i}/2026", data="2026-12-02T12:00:00+01:00",
+                )
             casella._salva()
 
         seconda_con_pec = chiedi(elenco + " pagina 2")

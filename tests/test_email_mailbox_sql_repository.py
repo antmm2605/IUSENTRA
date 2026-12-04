@@ -104,6 +104,24 @@ class MailboxChecks(unittest.TestCase):
         assert matches["inbox"]["stato"] == "NON_LETTA"
         assert pec.original is None
 
+    def test_judgment_iterator_covers_repeated_timestamps_without_crossing_mailboxes(self):
+        pec = self.repo(tenant=self.tenant + "-judgment-pages")
+        ordinary = self.repo(tenant=self.tenant + "-judgment-pages", kind="ordinary")
+        altro_studio = self.repo(tenant=self.tenant + "-outside")
+        records = {
+            f"pec-{i:03}": {"id": f"pec-{i:03}", "cartella": "INBOX", "data": "2026-11-30T12:00:00",
+                           "oggetto": f"Sentenza RG {i}/2026", "stato": "NON_LETTA"}
+            for i in range(205)
+        }
+        pec.initialize(records, source_of_truth=self.backend)
+        for altra in (ordinary, altro_studio):
+            altra.initialize({"esterna": {**records["pec-001"], "id": "esterna"}}, source_of_truth=self.backend)
+
+        esiti = list(pec.iter_candidates_for_judgment(2026))
+        assert [riga["id"] for riga in esiti] == list(records)
+        assert all(riga["stato"] == "NON_LETTA" for riga in esiti)
+        assert pec.original is None
+
     def test_count_missing_catalog_is_explicit_and_does_not_initialize(self):
         with self.assertRaises(MailboxNotInitialized):
             self.repo(tenant=self.tenant + '-missing').count()

@@ -853,3 +853,37 @@ def test_lex_regia_lega_cronologia_e_ricevuta_originale_alla_sessione_esatta(tmp
         assert len(cronologia["lex_unified_chat"]["renderer_blocks"]) > 2
         Path(ricevuta.original_path).write_bytes(b"Alterazione di prova")
         assert client.get(scheda_ricevuta["actions"][0]["href"]).status_code == 409
+
+        from web.helpers import get_fascicoli
+
+        consegna = b"Subject: Consegna PEC di collaudo\r\n\r\nConsegnato al destinatario di prova.\r\n"
+        with app.app_context():
+            deposito = repo.create_deposit_session(fascicolo.id, "PROC_LIC_IMP_001", "PCT_LAVORO", status="INVIATO")
+            documento = get_fascicoli().aggiungi_documento(fascicolo.id, "consegna.eml", TipoDocumento.ALLEGATO, consegna)
+        associa = f"Importa la ricevuta Regia ID {documento.id} nella sessione {deposito.id} come CONSEGNA_PEC esito positivo {ambito}"
+        assert "non è previsto dalla Regia" in lex(associa.replace("CONSEGNA_PEC", "NON_PREVISTO"))["answer"]
+        assert "non appartiene" in lex(associa.replace(deposito.id, "dep_inesistente"))["answer"]
+        assert "un solo documento" in lex(associa.replace(documento.id, "inesistente"))["answer"]
+
+        def proponi_importazione(domanda):
+            scheda, = lex(domanda)["lex_unified_chat"]["renderer_blocks"]
+            assert {"label": "Sessione", "value": deposito.id} in scheda["fields"]
+            assert scheda["actions"][0]["requires_confirmation"]
+            return scheda["actions"][0]["prompt"]
+
+        conferma = proponi_importazione(associa)
+        with app.app_context():
+            assert not repo.list_receipts(deposito.id)
+        registrata = lex(conferma)
+        assert "Ricevuta registrata nella sessione" in registrata["answer"]
+        [scheda] = registrata["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Impronta SHA-256", "value": sha256(consegna).hexdigest()} in scheda["fields"]
+        assert client.get(scheda["actions"][0]["href"]).data == consegna
+        assert "non è più valida" in lex(conferma)["answer"]
+        assert "già registrata" in lex(proponi_importazione(associa))["answer"]
+        assert "tipo o un esito diverso" in lex(proponi_importazione(associa.replace("positivo", "negativo")))["answer"]
+        with app.app_context():
+            aggiornato = app.extensions["core_runtime"]["get_practice_engine"]()
+            [importata] = aggiornato.list_receipts(deposito.id)
+            assert importata.fascicolo_id == fascicolo.id and importata.original_hash_sha256 == sha256(consegna).hexdigest()
+            assert len(aggiornato.list_receipts(sessione.id)) == 1

@@ -1186,7 +1186,8 @@ jobs:
     needs:
       - quality
       - governance
-    timeout-minutes: 12
+    # L’installazione di LibreOffice compete per il tempo con il collaudo del flusso documentale.
+    timeout-minutes: 25
 
     steps:
       - name: Checkout
@@ -1219,8 +1220,8 @@ jobs:
 
       - name: Install document converter for compilation regression tests
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends libreoffice-writer
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends libreoffice-writer
 
       - name: Compilation sheets and complete document flow
         env:

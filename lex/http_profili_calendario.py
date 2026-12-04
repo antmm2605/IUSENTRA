@@ -138,5 +138,10 @@ def profili_calendario_http_payload(question: str) -> dict | None:
     pagine = (len(blocchi) + _PER_PAGINA - 1) // _PER_PAGINA
     if pagina > pagine:
         return risposta(f"L’elenco è disponibile in {pagine} pagine.", [fonte])
+    comando = re.sub(r" pagina [1-9]\d{0,3}$", "", richiesta[0], flags=re.I)
+    if pagina > 1:
+        fonte["items"].append({"label": "Pagina precedente", "prompt": f"{comando} pagina {pagina - 1}"})
+    if pagina < pagine:
+        fonte["items"].append({"label": "Pagina successiva", "prompt": f"{comando} pagina {pagina + 1}"})
     inizio = (pagina - 1) * _PER_PAGINA
     return risposta(f"{titolo}. Pagina {pagina} di {pagine}.", [*blocchi[inizio:inizio + _PER_PAGINA], fonte])

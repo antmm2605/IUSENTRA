@@ -217,12 +217,20 @@ def test_lex_modifica_e_rimuove_solo_il_profilo_webcal_confermato(tmp_path):
             with app.app_context():
                 return {profilo["id"]: profilo for profilo in get_calendar_sync().list_profiles()}
 
+        assert "Più calendari" in lex(f'Mostra i calendari collegati "{nome}"')["answer"]
+        assert "non è presente" in lex("Mostra i calendari collegati ID inesistente")["answer"]
+        assert "si applica a conflitti e sincronizzazioni" in lex("Mostra i calendari collegati stato completate")["answer"]
         assert "Più calendari" in lex(f'Metti in pausa il profilo calendario "{nome}"')["answer"]
         assert "Indica l’ID" in lex(f'Rimuovi il profilo calendario "{nome}"')["answer"]
         pausa = f"Metti in pausa il profilo calendario ID {primo['id']}"
         assert profili()[primo["id"]]["enabled"]
         assert "In pausa" in lex(prepara(pausa))["answer"]
         assert not profili()[primo["id"]]["enabled"] and profili()[secondo["id"]]["enabled"]
+        stato = lex(f"Mostra i calendari collegati ID {primo['id']}")
+        scheda, _ = stato["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Attivazione", "value": "In pausa"} in scheda["fields"]
+        assert {"label": "ID profilo", "value": primo["id"]} in scheda["fields"]
+        assert secondo["id"] not in repr(stato) and "example.test" not in repr(stato)
 
         elimina = f"Rimuovi il profilo calendario ID {primo['id']}"
         conferma_precedente = prepara(elimina)
@@ -270,6 +278,10 @@ def test_lex_risoluzione_conflitto_calendario_verifica_la_voce_corrente(tmp_path
             [scheda] = lex(comando)["lex_unified_chat"]["renderer_blocks"]
             return scheda["actions"][0]["prompt"]
 
+        elenco = lex("Mostra i conflitti del calendario stato aperti")
+        assert esatto in repr(elenco) and da_ignorare in repr(elenco)
+        assert "stato aperti, risolti o ignorati" in lex("Mostra i conflitti del calendario stato completate")["answer"]
+        assert "specifico indica il suo ID" in lex('Mostra i conflitti del calendario "Udienza"')["answer"]
         richiesta = f"Risolvi il conflitto calendario ID {esatto}"
         [riepilogo] = lex(richiesta)["lex_unified_chat"]["renderer_blocks"]
         assert {"label": "Voce in IUSENTRA", "value": locale.titolo} in riepilogo["fields"]
@@ -289,6 +301,13 @@ def test_lex_risoluzione_conflitto_calendario_verifica_la_voce_corrente(tmp_path
         assert "Usa calendario esterno" not in {azione["label"] for azione in ignora["actions"]}
         assert "non contiene una voce con data" in lex(richiesta_ignora + " usa il calendario esterno")["answer"]
         assert "Stato: Ignorato" in lex(prepara(richiesta_ignora + " ignora"))["answer"]
+        assert "Nessuna voce disponibile" in lex("Mostra i conflitti del calendario")["answer"]
+        chiuso, _ = lex(
+            f"Mostra la cronologia dei conflitti del calendario ID {esatto} stato risolti"
+        )["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Decisione registrata", "value": "Usa calendario esterno"} in chiuso["fields"]
+        ignorati = lex("Mostra la cronologia dei conflitti del calendario stato ignorati")
+        assert da_ignorare in repr(ignorati) and esatto not in repr(ignorati)
 
     with app.app_context():
         engine = _engine()
@@ -296,3 +315,55 @@ def test_lex_risoluzione_conflitto_calendario_verifica_la_voce_corrente(tmp_path
         assert engine.agenda.get(altra.id).titolo == altra.titolo
         assert engine.conflicts.get(esatto, engine.tenant_id)["status"] == "resolved"
         assert engine.conflicts.get(da_ignorare, engine.tenant_id)["status"] == "ignored"
+
+
+def test_lex_pagina_le_sincronizzazioni_del_calendario_con_account_e_filtro(tmp_path):
+    from tests.test_applicazioni import _crea_operatore, _login
+    from web.services.react_impostazioni_calendar import _engine, cronologia_sincronizzazioni_calendario
+
+    app = create_app(_cfg_web(tmp_path))
+    _crea_operatore(app)
+    nome = "Calendario di collaudo"
+    dettaglio_riservato = "Dettaglio interno del fornitore di collaudo"
+    with app.app_context():
+        engine = _engine()
+        repo = engine.repository
+        tenant = engine.tenant_id
+        primo = repo.upsert_account({"tenant_id": tenant, "display_name": nome})
+        secondo = repo.upsert_account({"tenant_id": tenant, "display_name": nome})
+        repo.create_job(tenant_id=tenant, account_id=secondo["id"], action="sync", status="failed")
+        for _ in range(10):
+            repo.create_job(
+                tenant_id=tenant, account_id=primo["id"], action="sync", status="failed", error=dettaglio_riservato,
+            )
+        completato = repo.create_job(tenant_id=tenant, account_id=primo["id"], action="sync", status="success")
+        storico, _ = cronologia_sincronizzazioni_calendario()
+        nativi = [job for job in storico if job["account_id"] == primo["id"] and job["status"] == "failed"]
+
+    with app.test_client() as client:
+        _login(client)
+
+        def chat(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        assert "Più account" in chat(f'Mostra le sincronizzazioni del calendario "{nome}"')["answer"]
+        comando = f"Mostra la cronologia delle sincronizzazioni del calendario ID {primo['id']} per stato non riuscite"
+        prima = chat(comando)
+        assert prima["query_type"] == "profili_calendario" and "Pagina 1 di 2" in prima["answer"]
+        *pagina_uno, azioni = prima["lex_unified_chat"]["renderer_blocks"]
+        avanti = azioni["items"][-1]
+        assert avanti["prompt"] == comando + " pagina 2"
+        seconda = chat(avanti["prompt"])
+        *pagina_due, azioni = seconda["lex_unified_chat"]["renderer_blocks"]
+        assert azioni["items"][-1]["prompt"] == comando + " pagina 1"
+        schede = [*pagina_uno, *pagina_due]
+        assert [next(campo["value"] for campo in scheda["fields"] if campo["label"] == "ID sincronizzazione")
+                for scheda in schede] == [job["id"] for job in nativi]
+        assert dettaglio_riservato not in repr(schede)
+        assert {"label": "Errore", "value": "Errore registrato nelle impostazioni"} in schede[0]["fields"]
+        assert "disponibile in 2 pagine" in chat(comando + " pagina 3")["answer"]
+        assert "indica lo stato" in chat(comando.replace("non riuscite", "ignorati"))["answer"]
+        successo = chat(f"Mostra le sincronizzazioni del calendario ID {completato['id']} stato completate")
+        assert "Completato" in repr(successo) and completato["id"] in repr(successo)

@@ -30,8 +30,9 @@ def _baseline_api(monkeypatch, runs, jobs, ci=None):
             return {'workflow_runs': [{'status': 'completed', 'conclusion': 'success', **run} for run in (ci or [])]}
         run_id = int(endpoint.split('/')[2])
         page = int(endpoint.rsplit('page=', 1)[1])
+        page_size = int(endpoint.split('per_page=', 1)[1].split('&', 1)[0])
         records = jobs[run_id]
-        return {'jobs': records[(page - 1) * 100:page * 100], 'total_count': len(records)}
+        return {'jobs': records[(page - 1) * page_size:page * page_size], 'total_count': len(records)}
 
     monkeypatch.setattr(gate, 'github_json', response)
     return calls
@@ -94,7 +95,7 @@ def test_coverage_actual_deploy_without_matching_ci_still_blocks(monkeypatch):
 
 def test_coverage_deploy_proofs_paginate_all_attempts(monkeypatch):
     from tools.check_critical_coverage_regression import verified_deployment_time
-    records = [{'name': 'other', 'conclusion': 'success'} for _ in range(100)]
+    records = [{'name': 'other', 'conclusion': 'success'} for _ in range(20)]
     records.append(_deploy_proof('2026-10-14T04:31:00Z'))
     calls = _baseline_api(monkeypatch, [], {1: records})
     assert verified_deployment_time('example/repo', 1).isoformat() == '2026-10-14T04:31:00+00:00'
@@ -345,3 +346,41 @@ def test_coverage_baseline_ignora_la_ci_non_riuscita_dello_stesso_commit(monkeyp
                   [{'id': 10, 'head_sha': 'a' * 40, 'updated_at': '2026-10-14T04:00:00Z', 'conclusion': 'failure'}])
     with pytest.raises(ValueError, match='CI positiva'):
         select_baseline('example/repo', 'c' * 40)
+
+
+def test_github_json_riprova_un_errore_temporaneo_senza_cambiare_riferimento(monkeypatch):
+    from subprocess import CompletedProcess, TimeoutExpired
+    import tools.check_critical_coverage_regression as gate
+
+    comandi = []
+    attese = []
+    risposte = iter([
+        CompletedProcess([], 1, stdout="", stderr="gh: Bad Gateway (HTTP 502)"),
+        TimeoutExpired(["gh"], 40),
+        CompletedProcess([], 0, stdout='{"jobs":[],"total_count":0}', stderr=""),
+    ])
+
+    def esegui(comando, **kwargs):
+        comandi.append(comando)
+        assert kwargs["timeout"] == 40
+        risposta = next(risposte)
+        if isinstance(risposta, Exception):
+            raise risposta
+        return risposta
+
+    monkeypatch.setattr(gate.subprocess, "run", esegui)
+    monkeypatch.setattr(gate.time, "sleep", attese.append)
+    endpoint = "actions/runs/123/jobs?filter=all"
+    assert gate.github_json("example/repo", endpoint) == {"jobs": [], "total_count": 0}
+    assert comandi == [["gh", "api", f"repos/example/repo/{endpoint}"]] * 3
+    assert attese == [3, 10]
+
+
+def test_github_json_si_ferma_se_l_api_rifiuta_l_autorizzazione(monkeypatch):
+    from subprocess import CompletedProcess
+    import tools.check_critical_coverage_regression as gate
+
+    risposte = iter([CompletedProcess([], 1, stdout="", stderr="gh: Forbidden (HTTP 403)")])
+    monkeypatch.setattr(gate.subprocess, "run", lambda *_args, **_kwargs: next(risposte))
+    with pytest.raises(ValueError, match="ha rifiutato la lettura"):
+        gate.github_json("example/repo", "actions/runs/123")

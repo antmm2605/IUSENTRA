@@ -232,8 +232,21 @@ def measure(directory: Path, source_root: Path, output: Path, metadata: dict[str
 
 
 def github_json(repo: str, endpoint: str) -> dict[str, Any]:
-    response = subprocess.run(["gh", "api", f"repos/{repo}/{endpoint}"], check=True, capture_output=True, text=True)
-    return json.loads(response.stdout)
+    command = ["gh", "api", f"repos/{repo}/{endpoint}"]
+    for pause in (3, 10, None):
+        try:
+            response = subprocess.run(command, capture_output=True, text=True, timeout=40)
+        except subprocess.TimeoutExpired:
+            pass
+        else:
+            if response.returncode == 0:
+                return json.loads(response.stdout)
+            if not re.search(r"HTTP (?:429|5\d{2})\b|timed? out|connection reset|unexpected EOF", response.stderr, re.I):
+                raise ValueError(f"GitHub ha rifiutato la lettura di {endpoint} (codice {response.returncode})")
+        if pause is None:
+            raise ValueError(f"GitHub non ha restituito {endpoint} dopo tre tentativi")
+        print(f"GitHub temporaneamente indisponibile per {endpoint}, nuovo tentativo tra {pause} s.", flush=True)
+        time.sleep(pause)
 
 
 def select_artifact_names(artifacts: list[dict[str, Any]], family: str, attempt: int) -> list[str]:
@@ -311,8 +324,9 @@ def verified_deployment_time(repo: str, run_id: int) -> datetime | None:
     """Un workflow superato può riuscire senza aver distribuito alcun codice."""
     accepted = []
     count = 0
-    for page in range(1, 11):
-        response = github_json(repo, f'actions/runs/{run_id}/jobs?filter=all&per_page=100&page={page}')
+    page_size = 20
+    for page in range(1, 1000 // page_size + 1):
+        response = github_json(repo, f'actions/runs/{run_id}/jobs?filter=all&per_page={page_size}&page={page}')
         jobs = response['jobs']
         count += len(jobs)
         for job in jobs:

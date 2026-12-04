@@ -235,6 +235,27 @@ def test_backup_interrotto_senza_manifest_si_elimina_e_si_rifa(tmp_path):
     assert [p.name for p in (tmp_path / 'backup').iterdir()] == ['letture']
     conn.close()
 
+def test_backup_segnala_lo_spazio_necessario_prima_di_scrivere(tmp_path, monkeypatch):
+    from contextlib import closing
+    import sqlite3
+    from types import SimpleNamespace
+
+    from scripts import query_index_backup
+
+    db = tmp_path / "registro.db"
+    destinazione = tmp_path / "source-events-guard"
+    disponibile = 1024
+    monkeypatch.setattr(query_index_backup.shutil, "disk_usage", lambda _: SimpleNamespace(free=disponibile))
+    with closing(sqlite3.connect(db)) as conn:
+        conn.execute("CREATE TABLE t (x)")
+        richiesto = 1024 ** 3 + db.stat().st_size
+        database = SimpleNamespace(conn=conn, db_path=db, backend_kind="sqlite")
+        with pytest.raises(RuntimeError, match=f"libero={disponibile}, richiesto={richiesto}"):
+            query_index_backup.verified_backup(database, destinazione)
+    assert not (destinazione / "studio.db").exists()
+    assert not (destinazione / "manifest.json").exists()
+
+
 def test_consegna_non_consuma_tentativi_se_il_registro_sqlite_e_occupato(registry, monkeypatch):
     if registry.backend_kind != 'sqlite':
         pytest.skip('Contesa del registro SQLite.')

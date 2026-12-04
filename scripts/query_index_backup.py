@@ -43,8 +43,12 @@ def verified_backup(database, destination):
         page_size = int(database.conn.execute('PRAGMA page_size').fetchone()[0])
         source_bytes = max(Path(database.db_path).stat().st_size, page_count * page_size)
     required = 1024 ** 3 + source_bytes
-    if shutil.disk_usage(destination).free < required:
-        raise RuntimeError('Spazio insufficiente per il backup SQL coerente.')
+    free = shutil.disk_usage(destination).free
+    if free < required:
+        raise RuntimeError(
+            f'Spazio insufficiente per il backup SQL coerente in {destination}: '
+            f'libero={free}, richiesto={required}, mancante={required - free} byte.'
+        )
     result = backup_postgres(database.dsn, snapshot) if postgres else _backup_sqlite(Path(database.db_path), snapshot)
     manifest = {'source': source, 'postgres': postgres, 'backup': result}
     with manifest_path.open('x', encoding='utf-8') as output:

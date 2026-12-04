@@ -3367,16 +3367,25 @@ def test_lex_legge_anteprima_ics_e_importa_solo_eventi_confermati(tmp_path: Path
     with app.test_client() as client:
         _login(client, studio, admin)
 
-        def chat(testo, file_ics=raw):
+        def chat(testo, file_ics=raw, allegati=None):
             risposta = client.post("/api/assistente/chat", json={
                 "messages": [{"role": "user", "content": testo}],
-                "archive_attachments": [allegato], "archive_file": base64.b64encode(file_ics).decode(),
+                "archive_attachments": [allegato] if allegati is None else allegati,
+                "archive_file": base64.b64encode(file_ics).decode(),
             })
             assert risposta.status_code == 200
             evento = next(riga for riga in risposta.get_data(as_text=True).splitlines() if riga.startswith("data: {"))
             return json.loads(evento[6:])["payload"]
 
-        proposta = chat("Importa il calendario ICS")
+        importazione = "Importa il calendario ICS"
+        fonte = chat(importazione, allegati=[])["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        assert fonte == "/agenda/importa" and client.get(fonte).status_code == 200
+        alternativa = {**allegato, "id": "b" * 32, "name": "altra-agenda.ics"}
+        assert "Sono presenti più file ICS" in chat(importazione, allegati=[allegato, alternativa])["answer"]
+        assert "non è disponibile nella chat" in chat(importazione + ' "non-allegato.ics"')["answer"]
+        scelta = chat(importazione + ' "agenda.ics"', allegati=[allegato, alternativa])
+        assert scelta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["attachment_id"] == identificativo
+        proposta = chat(importazione)
         scheda = proposta["lex_unified_chat"]["renderer_blocks"][0]
         comando = next(a["prompt"] for a in scheda["actions"] if a["label"] == "Mostra gli eventi in Lex")
         assert "non coincide" in chat(comando, raw + b"\n")["answer"]

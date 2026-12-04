@@ -355,6 +355,9 @@ test('il sottomenu PolisWeb rende reperibile la verifica di fascicolo e sentenza
   assert.match(rispondiDalMenu('Cerca una funzione deposito PTT ID', ptt, [], lettura), /Mostra il deposito PTT ID/)
   assert.match(rispondiDalMenu('Cerca una funzione deposito SIGIT ricevuta', ptt, [], lettura), /Leggi il dettaglio del deposito SIGIT ricevuta/)
   assert.deepEqual(telematico('/sigit').chatExamples, [])
+  const pat = [{ label: 'Amministrativo: PAT (TAR)', href: '/pat' }]
+  assert.match(rispondiDalMenu('Cerca una funzione dettaglio deposito identificativo Formweb', pat, [], lettura), /Mostra il dettaglio del deposito Formweb identificativo/)
+  assert.deepEqual(telematico('/pat').chatExamples, [])
 })
 
 

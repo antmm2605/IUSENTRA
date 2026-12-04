@@ -11,7 +11,7 @@ from pct.formatting import format_date_it, format_datetime_it
 
 from .fascicolo_accesso import fascicolo_accessibile
 from .formatting.ui_payloads import direct_answer_payload
-from .http_depositi_portale import _scheda
+from .http_depositi_portale import _scheda, scheda_deposito_pat
 from web.services import pat_formweb_panoramica, ptt_sigit_panoramica
 
 _RICHIESTA = re.compile(
@@ -422,17 +422,7 @@ def _quadro_pat(question: str, sezione: str, fascicolo_id: str, pagina: str | No
     elif sezione == "depositi":
         if not quadro["depositi"]:
             return risposta("Non risultano depositi Formweb registrati per il fascicolo.", [scheda])
-        for deposito in quadro["depositi"]:
-            riepilogo = deposito.get("riepilogo") or {}
-            righe.append(_scheda(deposito.get("tipo") or "Deposito Formweb", [
-                ("ID deposito", deposito["id"]),
-                ("Stato registrato", deposito.get("stato")),
-                ("Identificativo del portale", deposito.get("identificativo")),
-                ("Creato il", format_datetime_it(deposito.get("creatoIl"))),
-                ("Aggiornato il", format_datetime_it(deposito.get("aggiornatoIl"))),
-                ("Note", deposito.get("note")),
-                ("Esito riepilogo", ("Conforme" if riepilogo.get("conforme") else "Da verificare") if riepilogo else ""),
-            ]))
+        righe = [scheda_deposito_pat(deposito) for deposito in quadro["depositi"]]
     numero = int(pagina or 1)
     pagine = max(1, (len(righe) + _PER_PAGINA - 1) // _PER_PAGINA)
     if numero > pagine:

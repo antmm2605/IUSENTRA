@@ -1,0 +1,1 @@
+import{t as e}from"./ImpostazioniPage-CBdysjd8.js";export{e as ImpostazioniPage};

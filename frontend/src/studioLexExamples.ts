@@ -463,6 +463,8 @@ const esempi: Readonly<Record<string, readonly Esempio[]>> = {
     { testo: 'Apri l’acquisizione guidata PAT del fascicolo ID {id fascicolo}', permessi: [...fascicoli, 'telematico.leggi'] },
     { testo: 'Mostra il procedimento PAT del fascicolo ID {id fascicolo}', permessi: fascicoli },
     { testo: 'Mostra i depositi PAT del fascicolo ID {id fascicolo}', permessi: fascicoli },
+    { testo: 'Mostra il dettaglio del deposito PAT ID {id deposito} del fascicolo ID {id fascicolo}', permessi: fascicoli },
+    { testo: 'Mostra il dettaglio del deposito Formweb identificativo {identificativo} del fascicolo ID {id fascicolo}', permessi: fascicoli },
     { testo: 'Esporta il foglio Excel dei ricorrenti PAT del fascicolo ID {id fascicolo}', permessi: fascicoli },
   ],
   '/sigit': [

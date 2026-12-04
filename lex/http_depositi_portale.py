@@ -96,6 +96,12 @@ _STATO_PDP = re.compile(
     r"([a-z0-9_/-]{1,200})\s+(?:come|a|in)\s+(.+?)\s+(?:nel|del) fascicolo\s+(.+?)\s*[?!]?\s*$",
     re.I,
 )
+_DETTAGLIO_PAT = re.compile(
+    r"\s*(?:leggi|mostra(?:mi)?|consulta|apri)\s+(?:il )?dettaglio\s+(?:del )?deposito"
+    r"\s+(?:pat|formweb|amministrativo)\s+(id|identificativo)\s+([^;\r\n]+?)"
+    r"\s+(?:del|nel) fascicolo\s+(.+?)\s*[?!]?\s*$",
+    re.I,
+)
 _DETTAGLIO_PDP = re.compile(
     r"\s*(?:leggi|mostra(?:mi)?|consulta|apri)\s+(?:(?:il|la|i|l['’])\s*)?"
     r"(ricevuta|esito|controlli|dettaglio)\s+(?:del )?deposito\s+(?:pdp|penale)"
@@ -147,6 +153,21 @@ def _scheda(titolo: str, campi: list[tuple]) -> dict:
 
 def _documento_href(base: str, identificativo: str) -> str:
     return f"{base}/documenti/{quote(identificativo, safe='')}/visualizza"
+
+
+def scheda_deposito_pat(deposito: dict) -> dict:
+    from pct.formatting import format_datetime_it
+
+    riepilogo = deposito.get("riepilogo") or {}
+    return _scheda(deposito.get("tipo") or "Deposito Formweb", [
+        ("ID deposito", deposito["id"]),
+        ("Stato registrato", deposito.get("stato")),
+        ("Identificativo del portale", deposito.get("identificativo")),
+        ("Creato il", format_datetime_it(deposito.get("creatoIl"))),
+        ("Aggiornato il", format_datetime_it(deposito.get("aggiornatoIl"))),
+        ("Note", deposito.get("note")),
+        ("Esito riepilogo", ("Conforme" if riepilogo.get("conforme") else "Da verificare") if riepilogo else ""),
+    ])
 
 
 def _righe_pat(dati: dict, richiesta: str, base: str) -> list[dict]:
@@ -469,6 +490,7 @@ def depositi_portale_http_payload(question: str, fascicolo_id: str = "") -> dict
     aggiorna = _AGGIORNA_PAT.fullmatch(question)
     verifica = _VERIFICA_RIEPILOGO.fullmatch(question)
     compilazione = _SCHEDA_COMPILAZIONE.fullmatch(question)
+    dettaglio_pat = _DETTAGLIO_PAT.fullmatch(question)
     dettaglio_pdp = _DETTAGLIO_PDP.fullmatch(question)
     stato_pdp = _STATO_PDP.fullmatch(question)
     prepara_pdp = _PREPARA_PDP.fullmatch(question)
@@ -481,7 +503,7 @@ def depositi_portale_http_payload(question: str, fascicolo_id: str = "") -> dict
     atto_pdp = _SCHEDA_ATTO_PDP.fullmatch(question)
     scheda_deposito_pdp = _SCHEDA_DEPOSITO_PDP.fullmatch(question)
     if not any((match, excel, cambio, conferma, registra, aggiorna, verifica, compilazione,
-                dettaglio_pdp, stato_pdp, prepara_pdp, ricevuta_pdp, export_pdp, registro_pdp, soggetto_pdp, procedimento_pdp, catalogo_pdp, atto_pdp, scheda_deposito_pdp)):
+                dettaglio_pat, dettaglio_pdp, stato_pdp, prepara_pdp, ricevuta_pdp, export_pdp, registro_pdp, soggetto_pdp, procedimento_pdp, catalogo_pdp, atto_pdp, scheda_deposito_pdp)):
         return None
 
     from flask import g
@@ -511,6 +533,8 @@ def depositi_portale_http_payload(question: str, fascicolo_id: str = "") -> dict
         richiesta, portale, id_deposito, riferimento, pagina_raw = "prepara", "pdp", "", prepara_pdp[3], "1"
     elif stato_pdp:
         richiesta, portale, id_deposito, riferimento, pagina_raw = "depositi", "pdp", stato_pdp[1], stato_pdp[3], "1"
+    elif dettaglio_pat:
+        richiesta, portale, id_deposito, riferimento, pagina_raw = "depositi", "pat", "", dettaglio_pat[3], "1"
     elif dettaglio_pdp:
         richiesta, portale, id_deposito, riferimento, pagina_raw = "depositi", "pdp", dettaglio_pdp[2], dettaglio_pdp[3], "1"
     elif compilazione:
@@ -937,6 +961,16 @@ def depositi_portale_http_payload(question: str, fascicolo_id: str = "") -> dict
             "label": f"Scarica Excel {gruppo}",
             "href": f"/api/v1/ui/amministrativo/fascicoli/{fid}/excel-parti/{ruolo}?revisione={revisione_pacchetto(parti)}",
         })
+    if dettaglio_pat:
+        campo = dettaglio_pat[1].casefold()
+        valore = dettaglio_pat[2].strip(' “„”«»"').casefold()
+        depositi = [d for d in dati["depositi"] if str(d.get(campo) or "").casefold() == valore]
+        if not depositi:
+            return risposta("Nessun deposito PAT del fascicolo corrisponde al riferimento indicato.", [fonte])
+        if len(depositi) > 1:
+            return risposta("Più depositi PAT hanno lo stesso identificativo. Indica l’ID del deposito.", [fonte])
+        return risposta(f"Dettaglio archiviato del deposito PAT del fascicolo «{fascicolo.titolo}».",
+                        [scheda_deposito_pat(depositi[0]), fonte])
     if id_deposito:
         chiave = id_deposito.casefold()
         dati["depositi"] = [d for d in dati["depositi"]

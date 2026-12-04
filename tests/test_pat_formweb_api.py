@@ -174,6 +174,14 @@ def test_riepilogo_verificato_salvato_e_deposito_registrato(tmp_path):
         def lex(question):
             return client.post("/api/v1/ui/test-lex-riepilogo", headers=H, json={"question": question}).get_json()
 
+        for riferimento in (f"ID {did}", "identificativo 2026TAR0001"):
+            dettaglio = lex(f"Mostra il dettaglio del deposito PAT {riferimento} del fascicolo ID {fid}")
+            assert dettaglio["lex_unified_chat"]["renderer_blocks"][0] == scheda_deposito
+        assert "Nessun deposito PAT" in lex(
+            f"Leggi il dettaglio del deposito Formweb identificativo 2026TAR000 del fascicolo ID {fid}"
+        )["answer"]
+        assert client.get(base, headers=H).get_json()["depositi"] == quadro["depositi"]
+
         comando_file = f'Controlla il riepilogo Formweb file "{salvato["nome"]}" del fascicolo ID {fid}'
         risposta_file = lex(comando_file)
         assert "Verifica del riepilogo archiviato" in risposta_file["answer"]

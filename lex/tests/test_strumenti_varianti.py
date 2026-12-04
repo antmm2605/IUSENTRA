@@ -188,14 +188,23 @@ def test_c_server_appena_avviato_lento_solo_alla_prima_chiamata(server):
     assert mod._limite(config.modello) == 0.3  # dopo la prima risposta vale il limite normale
 
 
-def test_riscaldamento_all_avvio_poi_limite_normale(server):
+def test_riscaldamento_all_avvio_poi_limite_normale(server, monkeypatch):
     server.risposta = {"strumenti": []}
     server.attese = [0.8]
     config = server.config(timeout=0.3, riscaldamento=2.0)
+    timeout_inviati = []
+    urlopen = mod.urllib.request.urlopen
+
+    def registra_timeout(req, *, timeout):
+        timeout_inviati.append(timeout)
+        return urlopen(req, timeout=timeout)
+
+    monkeypatch.setattr(mod.urllib.request, "urlopen", registra_timeout)
     assert mod.riscalda(config.modello) is True and len(server.richieste) == 1
-    inizio = time.perf_counter()
     e = scegli_ibrida(DOMANDA_MUTA, config=config)
-    assert e.modello_disponibile is True and time.perf_counter() - inizio < 0.3
+    assert e.modello_disponibile is True
+    assert len(server.richieste) == 2
+    assert timeout_inviati == [2.0, 0.3]
 
 
 def test_riscaldamento_troppo_lento_si_ritenta_alla_domanda_seguente(server):

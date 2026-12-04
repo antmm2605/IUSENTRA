@@ -239,6 +239,6 @@
     "lex/strumenti/vicini.py": "4b57fa18be13673571f7b22e9856b854aed29f57dac1c90fa62a63a81fa225a8",
     "lex/tests/test_strumenti_calcolatori_30_11.py": "e5a2ed1c0dc6954c74dab541312d64a53821b1c5f01ec3c1387f13a28ae9979c",
     "lex/tests/test_strumenti_predefinita.py": "fc46e9b012503d6249fbf9ab9aca004aa59d005f47420cd9207359e651e21ad5",
-    "lex/tests/test_strumenti_varianti.py": "b39c9ce9ccf1d5fb8fb3a10a281f94cf15c39a2bb2bf96eec713485b4340c739"
+    "lex/tests/test_strumenti_varianti.py": "61e12a9997b307e69caf1d7304717930945cf70b8592d1f5904201aa14032a1d"
   }
 }

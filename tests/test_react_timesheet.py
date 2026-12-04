@@ -260,6 +260,24 @@ def test_lex_genera_parcella_timesheet_solo_dopo_conferma_e_revisione(tmp_path):
         assert client.get(scheda["items"][0]["href"], follow_redirects=True).status_code == 200
         assert "non è più valida" in chat(corrente)["answer"]
 
+        assert "già fatturata" in chat(f"Riapri la voce del timesheet ID {voci[0].id}")["answer"]
+        assert "un solo fascicolo visibile" in chat(
+            f"Annulla la voce del timesheet ID {voci[2].id} del fascicolo ID inesistente",
+        )["answer"]
+        assert "Non ho trovato una voce" in chat("Annulla la voce del timesheet «Inesistente»")["answer"]
+
+        def cambia_stato(azione):
+            proposta = chat(f'{azione} la voce del timesheet «Attività esclusa» del fascicolo ID {fascicolo.id}')
+            scheda, azioni = proposta["lex_unified_chat"]["renderer_blocks"]
+            assert {"label": "Fascicolo", "value": fascicolo.titolo} in scheda["fields"]
+            conferma = next(voce["prompt"] for voce in azioni["items"] if voce.get("requires_confirmation"))
+            assert "Stato registrato" in chat(conferma)["answer"]
+
+        cambia_stato("Annulla")
+        assert "già nello stato" in chat(f"Annulla la voce del timesheet ID {voci[2].id}")["answer"]
+        cambia_stato("Riapri")
+        cambia_stato("Valida")
+
     with app.app_context():
         parcella, = get_fatturazione().tutte()
         assert parcella.id_cliente == cliente.id and parcella.id_fascicolo == fascicolo.id

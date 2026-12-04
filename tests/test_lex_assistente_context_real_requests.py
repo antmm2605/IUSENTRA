@@ -5885,6 +5885,11 @@ def test_lex_scadenze_filtra_e_esporta_lo_stesso_insieme_nativo(tmp_path):
     scadenziario.nuova("Memoria esclusa per periodo", TipoTermine.DEPOSITO_MEMORIA, "2027-02-15",
                        id_fascicolo=pratica.id, perentorio=True)
 
+    scadenziario.nuova("Memoria da programmare", TipoTermine.DEPOSITO_MEMORIA, "2099-03-15",
+                       id_fascicolo=pratica.id)
+    scadenziario.nuova("Memoria da programmare altro fascicolo", TipoTermine.DEPOSITO_MEMORIA, "2099-03-15",
+                       id_fascicolo=esclusa.id)
+
     with app.test_client() as client:
         _login(client, studio, admin)
 
@@ -5912,6 +5917,17 @@ def test_lex_scadenze_filtra_e_esporta_lo_stesso_insieme_nativo(tmp_path):
             contenuto = risorsa.get_data(as_text=True)
             assert all(titolo in contenuto for titolo in attesi)
             assert "Memoria esclusa" not in contenuto
+
+        risposta = lex(
+            f'Esporta le scadenze in CSV stato tutte priorità bassa tipo "deposito memoria" fascicolo "ID {pratica.id}"',
+        )
+        href = risposta["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        risorsa = client.get(href)
+        assert risorsa.status_code == 200 and risorsa.mimetype == "text/csv"
+        contenuto = risorsa.get_data(as_text=True)
+        assert "Memoria da programmare" in contenuto
+        assert "altro fascicolo" not in contenuto and "Memoria inclusa" not in contenuto
+        assert "un solo fascicolo visibile" in lex('Esporta le scadenze CSV fascicolo "ID inesistente"')["answer"]
 
         assert "Rimuovi il numero di pagina" in lex(f"Esporta le scadenze tutte {filtri} pagina 2 in CSV")["answer"]
         assert "non corrisponde a un valore" in lex("Mostra le scadenze; tipo inesistente")["answer"]

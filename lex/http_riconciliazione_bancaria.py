@@ -64,8 +64,9 @@ def _analizza_csv_archiviato(question: str, file: re.Match | None, conferma: re.
     from pct.formatting import format_euro_it
     from web.bootstrap.fascicoli_document_helpers import percorso_documento_lettura
     from web.helpers import get_fascicoli
+    from web.services.clienti_visibilita import cliente_visibile
     from web.services.prima_nota_analisi_bancaria import analizza_estratto
-    from .fascicolo_accesso import fascicoli_per_riferimento
+    from .fascicolo_accesso import fascicolo_accessibile, fascicoli_per_riferimento
 
     def risposta(testo, blocchi=()):
         payload = direct_answer_payload(question, testo, query_type="riconciliazione_bancaria")
@@ -98,6 +99,12 @@ def _analizza_csv_archiviato(question: str, file: re.Match | None, conferma: re.
     if not documento or PurePath(documento.nome).suffix.casefold() not in {".csv", ".txt"}:
         return risposta("Indica un estratto conto CSV archiviato nel fascicolo.")
     runtime = current_app.extensions["core_runtime"]
+    def movimento_visibile(movimento):
+        return (
+            (not movimento.cliente_id or cliente_visibile(movimento.cliente_id))
+            and (not movimento.fascicolo_id or fascicolo_accessibile(movimento.fascicolo_id))
+        )
+
     limite = 2 * 1024 * 1024
     try:
         with percorso_documento_lettura(gestore, fid, did).open("rb") as sorgente:
@@ -111,7 +118,7 @@ def _analizza_csv_archiviato(question: str, file: re.Match | None, conferma: re.
         if conferma and impronta != proposta["impronta"]:
             return risposta("L’estratto conto è cambiato. Riapri l’analisi.")
         registro = runtime["get_prima_nota"]()
-        analisi = analizza_estratto(dati, registro)
+        analisi = analizza_estratto(dati, registro, movimento_visibile=movimento_visibile)
     except ValueError as exc:
         return risposta(str(exc))
     except OSError:
@@ -164,7 +171,7 @@ def _analizza_csv_archiviato(question: str, file: re.Match | None, conferma: re.
     if pagina > pagine:
         return risposta(f"Le proposte sono disponibili in {pagine} pagine.")
     tipi = {"abbinamento": "Abbinamento proposto", "ambiguo": "Più candidati", "nuovo_movimento": "Nuovo movimento",
-            "gia_riconciliato": "Già riconciliato"}
+            "gia_riconciliato": "Già riconciliato", "verifica_necessaria": "Da verificare in Prima nota"}
     blocchi = []
     for proposta in proposte[(pagina - 1) * 8:pagina * 8]:
         riga = proposta["riga"]

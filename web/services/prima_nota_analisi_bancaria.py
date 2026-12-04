@@ -1,10 +1,14 @@
 """Analisi canonica di un estratto conto CSV per la Prima nota."""
+from collections.abc import Callable
 from typing import Any
 
+from pct.prima_nota import MovimentoPrimaNota
 from pct.riconciliazione_bancaria import parse_estratto_csv, proponi_abbinamenti
 
 
-def analizza_estratto(contenuto: bytes, registro) -> dict:
+def analizza_estratto(
+    contenuto: bytes, registro, *, movimento_visibile: Callable[[MovimentoPrimaNota], bool] | None = None,
+) -> dict:
     try:
         testo = contenuto.decode("utf-8-sig")
     except UnicodeDecodeError:
@@ -25,6 +29,18 @@ def analizza_estratto(contenuto: bytes, registro) -> dict:
             "causale": getattr(m, "causale", "") or getattr(m, "controparte", ""),
         } if m else {"id": mid}
 
+    def _dati_abbinamento(proposta) -> dict:
+        identificativi = [mid for mid in (proposta.movimento_id, *proposta.candidati) if mid]
+        if movimento_visibile is not None and any(
+            mid not in movimenti_index or not movimento_visibile(movimenti_index[mid]) for mid in identificativi
+        ):
+            return {"tipo": "verifica_necessaria", "movimento": None, "candidati": []}
+        return {
+            "tipo": proposta.tipo,
+            "movimento": _movimento_breve(proposta.movimento_id) if proposta.movimento_id else None,
+            "candidati": [_movimento_breve(mid) for mid in proposta.candidati],
+        }
+
     payload = [
         {
             "riga": {
@@ -34,15 +50,13 @@ def analizza_estratto(contenuto: bytes, registro) -> dict:
                 "descrizione": p.riga.descrizione,
                 "verso": p.riga.verso,
             },
-            "tipo": p.tipo,
-            "movimento": _movimento_breve(p.movimento_id) if p.movimento_id else None,
-            "candidati": [_movimento_breve(mid) for mid in p.candidati],
+            **_dati_abbinamento(p),
         }
         for p in proposte
     ]
     conteggi = {
-        "abbinamenti": sum(1 for p in proposte if p.tipo == "abbinamento"),
-        "ambigui": sum(1 for p in proposte if p.tipo == "ambiguo"),
-        "nuovi": sum(1 for p in proposte if p.tipo == "nuovo_movimento"),
+        "abbinamenti": sum(1 for p in payload if p["tipo"] == "abbinamento"),
+        "ambigui": sum(1 for p in payload if p["tipo"] == "ambiguo"),
+        "nuovi": sum(1 for p in payload if p["tipo"] == "nuovo_movimento"),
     }
     return {"ok": True, "proposte": payload, "avvisi": avvisi, "conteggi": conteggi}

@@ -2508,9 +2508,10 @@ def test_assistente_calcola_compensi_per_procedimento_e_fase(tmp_path: Path):
         assert risultato["lex_unified_chat"]["renderer_blocks"] == esito["lex_unified_chat"]["renderer_blocks"]
 
 
-def test_assistente_analizza_estratto_conto_archiviato(tmp_path: Path):
+def test_assistente_analizza_estratto_conto_archiviato(tmp_path: Path, monkeypatch):
     from io import BytesIO
 
+    from lex import fascicolo_accesso
     from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
     from pct.tenant import GestioneTenant
 
@@ -2556,7 +2557,8 @@ def test_assistente_analizza_estratto_conto_archiviato(tmp_path: Path):
 
         protocollo = client.get("/api/v1/ui/prima-nota").get_json()["writeProtocol"]
         dati = {"data": "2026-08-01", "tipo": "INCASSO", "importo": 1220.50,
-                "categoria": "onorari", "metodo": "banca", "causale": "Bonifico di prova"}
+                "categoria": "onorari", "metodo": "banca", "causale": "Causale movimento riservato",
+                "fascicoloId": pratica.id}
         if protocollo["persistentCommands"]:
             dati.update(expectedRevision=protocollo["revision"], commandKey="prova-estratto-conto")
         creata = client.post("/prima-nota/registra", json=dati).get_json()
@@ -2565,6 +2567,14 @@ def test_assistente_analizza_estratto_conto_archiviato(tmp_path: Path):
         scheda = analisi["lex_unified_chat"]["renderer_blocks"][0]
         assert {"label": "Esito", "value": "Abbinamento proposto"} in scheda["fields"]
         conferma = scheda["actions"][0]["prompt"]
+        with monkeypatch.context() as m:
+            m.setattr(fascicolo_accesso, "fascicolo_accessibile", lambda _: False)
+            riservata = client.post("/api/assistente/context", json={"question": domanda}).get_json()
+            assert "Causale movimento riservato" not in repr(riservata)
+            scheda_riservata = riservata["lex_unified_chat"]["renderer_blocks"][0]
+            assert {"label": "Esito", "value": "Da verificare in Prima nota"} in scheda_riservata["fields"]
+            assert not scheda_riservata["actions"]
+            assert "La proposta non è più disponibile" in lex(conferma)
         esito = client.post("/api/assistente/context", json={"question": conferma}).get_json()
         assert "Movimento riconciliato" in esito["answer"]
         ripetuta = client.post("/api/assistente/context", json={"question": conferma}).get_json()

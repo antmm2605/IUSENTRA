@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from datetime import date
-from typing import Any, Iterable
+from typing import Any, Iterable, Mapping
 
 from pct.fatturazione import VoceParcella
 from pct.timesheet import StatoTimesheet
@@ -126,10 +126,13 @@ def genera_parcella_da_timesheet(
     creato_da: str = "",
     entry_ids: Iterable[str] | None = None,
     data_scadenza: str | None = None,
+    entry_revisions: Mapping[str, str] | None = None,
 ) -> dict[str, Any]:
     ids = _normalize_entry_ids(entry_ids)
     selection = select_billable_timesheet_entries(timesheet.tutte(), entry_ids=ids)
-    if ids and {voce.id for voce in selection.entries} != ids:
+    revisioni = {voce.id: voce.revisione for voce in selection.entries} if entry_revisions is not None else None
+    if ((ids and {voce.id for voce in selection.entries} != ids)
+            or (entry_revisions is not None and revisioni != entry_revisions)):
         from pct.timesheet_sql_writer import TimesheetConflict
 
         raise TimesheetConflict("Le voci selezionate sono cambiate. Aggiorna il Timesheet prima di riprovare.")

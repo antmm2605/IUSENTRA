@@ -209,3 +209,63 @@ def test_lex_esamina_conferma_e_scarta_proposte_sql_dal_timesheet(tmp_path):
         assert entry.id == entry_id
         assert entry.id_cliente == cliente.id and entry.id_fascicolo == fascicolo.id and entry.id_utente == worker_id
         assert entry.minuti == 35 and entry.descrizione == "Esame degli allegati"
+
+
+def test_lex_genera_parcella_timesheet_solo_dopo_conferma_e_revisione(tmp_path):
+    from web.helpers import get_fatturazione
+
+    app = _app(tmp_path)
+    _crea_operatore(app)
+    cliente, fascicolo = _seed_cliente_fascicolo(app)
+    with app.app_context():
+        timesheet = get_timesheet()
+        voci = [timesheet.crea(
+            descrizione=descrizione, minuti=60, valore_unitario=100, data_attivita="2026-11-25",
+            id_fascicolo=fascicolo.id, id_cliente=cliente.id, stato=StatoTimesheet.VALIDATO,
+        ) for descrizione in ("Studio atti", "Riunione", "Attività esclusa")]
+
+    with app.test_client() as client:
+        _login(client)
+
+        def chat(testo):
+            risposta = client.post("/api/assistente/context", json={"question": testo})
+            assert risposta.status_code == 200
+            return risposta.get_json()
+
+        ids = f"{voci[0].id},{voci[1].id}"
+        comando = f"Genera una parcella dal timesheet delle voci ID {ids}; scadenza 12/01/2027"
+
+        def proponi():
+            proposta = chat(comando)
+            scheda, azioni = proposta["lex_unified_chat"]["renderer_blocks"]
+            campi = {riga["label"]: riga["value"] for riga in scheda["fields"]}
+            assert campi["Voci validate fatturabili"] == "2"
+            assert campi["Data di scadenza"] == "2027-01-12"
+            anteprima = next(voce for voce in azioni["items"] if voce.get("requires_confirmation"))
+            return anteprima["prompt"]
+
+        superata = proponi()
+        with app.app_context():
+            assert get_fatturazione().tutte() == []
+            get_timesheet().aggiorna(voci[1].id, note="Nuova annotazione")
+        assert "Le voci selezionate sono cambiate" in chat(superata)["answer"]
+        with app.app_context():
+            assert get_fatturazione().tutte() == []
+            assert get_timesheet().get(voci[0].id).stato is StatoTimesheet.VALIDATO
+
+        corrente = proponi()
+        esito = chat(corrente)
+        assert "generata da 2 voci timesheet validate" in esito["answer"]
+        scheda, = esito["lex_unified_chat"]["renderer_blocks"]
+        assert client.get(scheda["items"][0]["href"], follow_redirects=True).status_code == 200
+        assert "non è più valida" in chat(corrente)["answer"]
+
+    with app.app_context():
+        parcella, = get_fatturazione().tutte()
+        assert parcella.id_cliente == cliente.id and parcella.id_fascicolo == fascicolo.id
+        assert parcella.data_scadenza == "2027-01-12"
+        assert set(parcella.dati_personalizzati["timesheet_entry_ids"]) == {voce.id for voce in voci[:2]}
+        assert {voce.descrizione for voce in parcella.voci} == {"2026-11-25 - Studio atti", "2026-11-25 - Riunione"}
+        assert [get_timesheet().get(voce.id).stato for voce in voci] == [
+            StatoTimesheet.FATTURATO, StatoTimesheet.FATTURATO, StatoTimesheet.VALIDATO,
+        ]

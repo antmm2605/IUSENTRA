@@ -155,58 +155,64 @@ def register_timesheet_routes(
             return redirect(url_for("dettaglio_fascicolo", id_fasc=id_fascicolo, focus="workflow"))
         return redirect(url_for("timesheet_lista", id_cliente=id_cliente, id_fascicolo=id_fascicolo))
 
-    @app.route("/timesheet/genera-parcella", methods=["POST"])
-    def timesheet_genera_parcella():
-        import json
+    def genera_parcella_timesheet(ids, *, revisioni=None, data_scadenza=None):
         from web.services.timesheet_accesso import voce_timesheet_visibile
 
         utente = g.get("utente_corrente")
         if not utente or not utente.ha_permesso("fatturazione.scrivi"):
-            return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
+            raise PermissionError("Permesso insufficiente.")
+        if not ids or not all(ids):
+            raise ValueError("Seleziona almeno una voce timesheet.")
         gestore = get_timesheet()
-        gestore_fatturazione = get_fatturazione()
+        voci = [gestore.get(identificativo) for identificativo in ids]
+        if any(voce is None or not voce_timesheet_visibile(voce, get_fascicoli) for voce in voci):
+            raise KeyError("Una voce selezionata non è disponibile.")
+        if revisioni is not None and (not isinstance(revisioni, dict) or set(revisioni) != set(ids) or any(
+            voce.revisione != revisioni[voce.id] or voce.stato != StatoTimesheet.VALIDATO or not voce.fatturabile
+            for voce in voci
+        )):
+            raise TimesheetConflict("Le voci selezionate sono cambiate. Riapri la proposta da Lex.")
+        payload = genera_parcella_da_timesheet(
+            timesheet=gestore,
+            fatturazione=get_fatturazione(),
+            creato_da=getattr(utente, "username", ""),
+            entry_ids=ids,
+            entry_revisions=revisioni,
+            data_scadenza=data_scadenza,
+        )
+        parcella = payload["parcella"]
+        audit("timesheet.parcella", "parcella", parcella.id, dettagli=f"origine=timesheet voci={len(payload['entries'])}")
+        return {
+            "ok": True,
+            "message": f"Parcella {parcella.numero} generata da {len(payload['entries'])} voci timesheet validate.",
+            "id": parcella.id,
+            "redirect": url_for("fatturazione.dettaglio", id_parcella=parcella.id),
+        }
+
+    app.extensions["genera_parcella_timesheet"] = genera_parcella_timesheet
+
+    @app.route("/timesheet/genera-parcella", methods=["POST"])
+    def timesheet_genera_parcella():
+        import json
+
+        utente = g.get("utente_corrente")
+        if not utente or not utente.ha_permesso("fatturazione.scrivi"):
+            return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
         id_cliente = str(request.form.get("id_cliente", "") or "").strip()
         id_fascicolo = str(request.form.get("id_fascicolo", "") or "").strip()
         try:
-            ids = list(dict.fromkeys(request.form.getlist("entry_ids")))
-            if not ids or not all(ids):
-                raise ValueError("Seleziona almeno una voce timesheet.")
-            voci = [gestore.get(identificativo) for identificativo in ids]
-            if any(voce is None or not voce_timesheet_visibile(voce, get_fascicoli) for voce in voci):
-                raise KeyError("Una voce selezionata non è disponibile.")
-            if "entry_revisions" in request.form:
-                revisioni = json.loads(request.form["entry_revisions"])
-                if not isinstance(revisioni, dict) or set(revisioni) != set(ids) or any(
-                    voce.revisione != revisioni[voce.id] or voce.stato != StatoTimesheet.VALIDATO or not voce.fatturabile
-                    for voce in voci
-                ):
-                    raise TimesheetConflict("Le voci selezionate sono cambiate. Riapri la proposta da Lex.")
-            payload = genera_parcella_da_timesheet(
-                timesheet=gestore,
-                fatturazione=gestore_fatturazione,
-                creato_da=getattr(g.get("utente_corrente"), "username", ""),
-                entry_ids=ids,
+            revisioni = json.loads(request.form["entry_revisions"]) if "entry_revisions" in request.form else None
+            if "entry_revisions" in request.form and revisioni is None:
+                raise TimesheetConflict("Le voci selezionate sono cambiate. Riapri la proposta da Lex.")
+            payload = genera_parcella_timesheet(
+                list(dict.fromkeys(request.form.getlist("entry_ids"))),
+                revisioni=revisioni,
                 data_scadenza=str(request.form.get("data_scadenza", "") or "").strip() or None,
             )
-            parcella = payload["parcella"]
-            audit(
-                "timesheet.parcella",
-                "parcella",
-                parcella.id,
-                dettagli=f"origine=timesheet voci={len(payload['entries'])}",
-            )
             if _richiede_json():
-                return jsonify({
-                    "ok": True,
-                    "message": f"Parcella {parcella.numero} generata da {len(payload['entries'])} voci timesheet validate.",
-                    "id": parcella.id,
-                    "redirect": url_for("fatturazione.dettaglio", id_parcella=parcella.id),
-                })
-            flash(
-                f"Parcella {parcella.numero} generata da {len(payload['entries'])} voci timesheet validate.",
-                "success",
-            )
-            return redirect(url_for("fatturazione.dettaglio", id_parcella=parcella.id))
+                return jsonify(payload)
+            flash(payload["message"], "success")
+            return redirect(payload["redirect"])
         except Exception as exc:
             if _richiede_json():
                 return _errore_json(exc)

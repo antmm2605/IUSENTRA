@@ -389,7 +389,39 @@ def test_lex_risponde_con_i_dati_dei_calcolatori_specialistici(domanda, strument
          "presc_coeff_interruzione": "1"},
         "Calcola la prescrizione penale di un delitto consumato il 16/09/2020",
     ),
-], ids=["occasionale", "imu", "successione", "usufrutto", "acconto", "prescrizione"])
+    (
+        "canone_locazione",
+        "Calcola l'adeguamento del canone di locazione mensile di 850 euro al 75% da gennaio 2024 a gennaio 2025",
+        {"loc_canone": 850, "loc_perc_adeguamento": 75, "loc_anno_base": "2024", "loc_mese_base": "1",
+         "loc_anno_fine": "2025", "loc_mese_fine": "1"},
+        "Calcola l'adeguamento del canone di locazione mensile di 850 euro da gennaio 2024 a gennaio 2025",
+    ),
+    (
+        "onorari_forensi",
+        "Calcola gli onorari forensi medi per una causa civile di 2800 euro davanti al giudice di pace, per tutte le fasi",
+        {"onorari_valore": 2800, "onorari_materia": "CIVILE_COGN", "onorari_grado": "GIUDICE_DI_PACE",
+         "onorari_complessita": "media", "onorari_includi_spese_generali": "1"},
+        "Calcola gli onorari forensi medi per una causa civile davanti al giudice di pace, per tutte le fasi",
+    ),
+    (
+        "patrocinio_spese_stato",
+        "Verifica il patrocinio a spese dello Stato per reddito imponibile di 8000 euro nel processo civile al 31/01/2026 "
+        "senza familiari conviventi",
+        {"pat_processo": "civile", "pat_reddito_richiedente": 8000, "pat_redditi_conviventi": "0",
+         "pat_familiari_conviventi": "0", "pat_data_riferimento": "2026-01-31"},
+        "Verifica il patrocinio a spese dello Stato per reddito imponibile di 8000 euro nel processo civile",
+    ),
+    (
+        "taeg",
+        "Calcola il TAEG di un finanziamento da 12000 euro al TAN del 6%, in un anno con 12 rate mensili, "
+        "senza spese iniziali, periodiche o per rata",
+        {"taeg_capitale": 12000, "taeg_tan": "6", "taeg_durata_anni": 1, "taeg_rate_anno": 12,
+         "taeg_spese_iniziali": 0, "taeg_spese_rata": 0, "taeg_spese_annue": 0},
+        "Calcola il TAEG di un finanziamento da 12000 euro al TAN del 6%, in un anno con 10 rate mensili, "
+        "senza spese iniziali, periodiche o per rata",
+    ),
+], ids=["occasionale", "imu", "successione", "usufrutto", "acconto", "prescrizione",
+        "canone", "onorari", "patrocinio", "taeg"])
 def test_lex_dati_da_domanda_e_risultato_del_calcolatore_nativo(strumento, domanda, campi, incompleta):
     from lex.calcoli_certi.presentazione import righe_sintetiche
 

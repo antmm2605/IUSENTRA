@@ -469,3 +469,62 @@ def test_lex_notifiche_verifica_i_permessi_prima_di_caricare_dati_riservati():
         assert "non consente" in risposta_registro["answer"]
         assert "Agenda e Comunicazioni" in risposta_promemoria["answer"]
         assert all("lex_unified_chat" not in risposta for risposta in (risposta_registro, risposta_promemoria))
+
+
+def test_lex_riallinea_proforme_con_i_valori_nativi_e_blocca_revisioni_superate(tmp_path):
+    from pct.clienti import GestioneClienti
+    from pct.fatturazione import GestioneFatturazione, VoceParcella
+    from pct.tenant import GestioneTenant
+    from tests.test_lex_assistente_context_real_requests import _login, _seed_studio_con_moscato
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    db = StudioDB.get(paths["STUDIO_DB"])
+    cliente, = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).tutti()
+    def archivio():
+        return GestioneFatturazione(db_path=paths["FATTURAZIONE_DB"], studio_db=db)
+
+    comando = "Riallinea tutte le proforme alle impostazioni di fatturazione"
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(testo):
+            esito = client.post("/api/assistente/context", json={"question": testo})
+            assert esito.status_code == 200
+            return esito.get_json()
+
+        assert "IBAN dello studio mancante" in chat(comando)["answer"]
+        studio_config = client.post("/api/v1/ui/impostazioni/studio", json={
+            "iban": "IT60X0542811101000000123456", "banca": "Banca di collaudo",
+        })
+        assert studio_config.get_json()["ok"]
+        assert "Nessuna proforma da aggiornare" in chat(comando)["answer"]
+        nativo = client.post("/api/v1/ui/impostazioni/fatturazione", json={
+            "regime_fiscale": "RF01", "applica_iva": True, "aliquota_iva": 10,
+        })
+        assert nativo.get_json()["ok"]
+        parcella = archivio().crea(
+            id_cliente=cliente.id, data_scadenza="2027-01-21",
+            voci=[VoceParcella(descrizione="Compenso di prova", prezzo_unitario=100.0)],
+            dati_personalizzati={"document": {"documento_operativo": "PROFORMA", "aliquota_iva": "22"}},
+        )
+
+        def proponi():
+            scheda, = chat(comando)["lex_unified_chat"]["renderer_blocks"]
+            assert {voce["label"]: str(voce["value"]) for voce in scheda["fields"]}["Aggiornabili"] == "1"
+            azione, = scheda["actions"]
+            assert azione["requires_confirmation"]
+            return azione["prompt"]
+
+        superata = proponi()
+        archivio().aggiorna(parcella.id, note="Modifica concorrente")
+        assert "cambiat" in chat(superata)["answer"].lower()
+        assert archivio().get(parcella.id).aliquota_iva == 22
+        conferma = proponi()
+        salvate, = chat(conferma)["lex_unified_chat"]["renderer_blocks"]
+        assert {voce["label"]: str(voce["value"]) for voce in salvate["fields"]}["Aggiornate"] == "1"
+        aggiornata = archivio().get(parcella.id)
+        assert aggiornata.aliquota_iva == 10 and aggiornata.iva == 11.96
+        assert aggiornata.data_scadenza == "2027-01-21" and aggiornata.note == "Modifica concorrente"
+        assert "non è più valida" in chat(conferma)["answer"]

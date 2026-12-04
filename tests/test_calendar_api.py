@@ -67,12 +67,20 @@ def test_lex_collega_e_sincronizza_calendario_di_prova(tmp_path):
             return client.get("/api/v1/ui/calendari/accounts").get_json()
 
         [demo] = calendari()["connected_calendars"]
+        sincronizza = f"Sincronizza il calendario ID {demo['id']}"
+        assert "non è presente" in lex("Sincronizza il calendario ID inesistente")["answer"]
+        conferma_sync = prepara(sincronizza)
         pausa = f"Metti in pausa il calendario ID {demo['id']}"
         assert "non è presente" in lex("Metti in pausa il calendario ID inesistente")["answer"]
         conferma_pausa = prepara(pausa)
         assert calendari()["connected_calendars"][0]["enabled"]
         assert "In pausa" in lex(conferma_pausa)["answer"]
         assert not calendari()["connected_calendars"][0]["enabled"]
+        assert "in pausa" in lex(sincronizza)["answer"]
+        obsoleta = lex(conferma_sync)
+        assert "cambiato" in obsoleta["answer"]
+        assert "lex_unified_chat" not in obsoleta
+        assert "non è più valida" in lex(conferma_sync)["answer"]
         assert "già nello stato" in lex(pausa)["answer"]
         assert "non è più valida" in lex(conferma_pausa)["answer"]
         assert "Stato: Attivo" in lex(prepara(f"Riattiva il calendario ID {demo['id']}"))["answer"]

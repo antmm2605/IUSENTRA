@@ -938,6 +938,24 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
         assert all(riga["type"] != "sentenza_pdf" for riga in fuori["lex_unified_chat"]["renderer_blocks"])
 
         memoria = pagina["riferimento_sentenza"]
+        domanda_download = "Scarica la sentenza del cliente Marco Moscato con RG 23/2026"
+        selezione_ufficio = verifica_file(domanda_download)
+        [uffici] = selezione_ufficio["lex_unified_chat"]["renderer_blocks"]
+        pulsante_palmi = next(item for item in uffici["items"] if item["label"] == "Tribunale di Palmi")
+        assert pulsante_palmi["prompt"].startswith("Scarica la sentenza")
+        da_pulsante = verifica_file(pulsante_palmi["prompt"])
+        da_ufficio = chat([
+            {"role": "user", "content": domanda_download},
+            {"role": "assistant", "content": selezione_ufficio["answer"]},
+            {"role": "user", "content": "Tribunale di Palmi"},
+        ])
+        for esito in (da_pulsante, da_ufficio):
+            assert esito["riferimento_sentenza"] == memoria
+            blocchi_download = esito["lex_unified_chat"]["renderer_blocks"]
+            assert all(blocco["type"] != "sentenza_pdf" for blocco in blocchi_download)
+            fonte_download = next(blocco for blocco in blocchi_download if blocco["type"] == "actions")
+            assert fonte_download["items"][0]["label"] == "Scarica la sentenza originale"
+
         scaricata = client.post("/api/assistente/context", json={
             "question": "Scaricala", "riferimento_sentenza": memoria,
         }).get_json()

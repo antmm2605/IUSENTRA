@@ -18,6 +18,15 @@ def test_scarica_la_sentenza_selezionata_come_seguito():
     assert richiesta_seguito_sentenza("Scarica le fatture") is None
 
 
+def test_risposta_con_ufficio_conserva_la_richiesta_di_download():
+    from lex.http_sentenza_cliente import richiesta_download_sentenza
+
+    richiesta = "Scarica la sentenza del cliente Rossi RG 23/2026"
+    assert richiesta_download_sentenza("Tribunale di Palmi", richiesta)
+    assert not richiesta_download_sentenza("Tribunale di Palmi", richiesta.replace("Scarica", "Mostra"))
+    assert not richiesta_download_sentenza("Fammi una sintesi", richiesta)
+
+
 # ─────────────────────────────────────────────────────────────────
 # TC-01  should_run_public_research — giurisprudenza_specifica
 # ─────────────────────────────────────────────────────────────────

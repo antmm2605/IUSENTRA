@@ -126,6 +126,13 @@ def riferimento_elenco_sentenze_allegate(question: str) -> tuple[str, int] | Non
     return (richiesta[1], int(richiesta[2] or 1)) if richiesta else None
 
 
+def richiesta_download_sentenza(question: str, precedente: str = "") -> bool:
+    testo = question.strip().rstrip(".?!")
+    if _RISPOSTA_UFFICIO.fullmatch(testo):
+        testo = precedente.strip().rstrip(".?!")
+    return bool(_SCARICA_SENTENZA.match(testo) or _SCARICA_BREVE.fullmatch(testo))
+
+
 def richiesta_seguito_sentenza(question: str) -> tuple[bool, str] | None:
     testo = question.strip().rstrip(".?!")
     if _SINTESI_BREVE.fullmatch(testo):
@@ -527,7 +534,7 @@ def sentenza_cliente_http_payload(
     question: str, nome: str = "", numero: int = 0, anno: int = 0, sintesi: bool = False,
     ufficio: str = "", registro: str = "", subprocedimento: str = "", *, fascicolo_id: str = "", fascicolo_negato: bool = False, documento_id: str = "",
     impronta_allegato: str = "", solo_allegati: bool = False, impronta_documento: str = "", sezione: str = "",
-    pagina_richiesta: int = 0, pagina_elenco: int = 0, solo_da_acquisire: bool = False,
+    pagina_richiesta: int = 0, pagina_elenco: int = 0, solo_da_acquisire: bool = False, scarica: bool = False,
 ) -> dict:
     from flask import g
     from .sentenza_riscontro import riscontro_parte_sentenza
@@ -552,6 +559,7 @@ def sentenza_cliente_http_payload(
     if not utente or not utente.ha_permesso("fascicoli.leggi"):
         return risposta("Il profilo attivo non consente di consultare le sentenze dei fascicoli.")
     sezione = sezione or richiesta_sezione_sentenza(question)
+    scarica = scarica or richiesta_download_sentenza(question)
     fonte = None
     try:
         gestore = get_fascicoli()
@@ -589,6 +597,8 @@ def sentenza_cliente_http_payload(
                 return risposta(f"Nessun fascicolo visibile per RG {numero}/{anno} corrisponde al registro o al subprocedimento indicato.")
         if len(corrispondenti) > 1:
             operazione = "Sintetizza la" if sintesi else "Mostra la"
+            if scarica:
+                operazione = "Scarica la"
             if sezione:
                 operazione = f"Mostra {_FORMULE_SEZIONI[sezione][1]} della"
             oggetto = "sentenza allegata" if solo_allegati else "sentenza"
@@ -939,8 +949,7 @@ def sentenza_cliente_http_payload(
                 ("ID cliente collegato", cliente_collegato.id if cliente_collegato else ""),
                 ("SHA-256 del PDF archiviato", impronta),
             ]))
-        domanda = question.strip().rstrip(".?!")
-        if _SCARICA_SENTENZA.match(domanda) or _SCARICA_BREVE.fullmatch(domanda):
+        if scarica:
             download = next(voce for voce in voci if voce.get("kind") == "download")
             fonte["items"] = [download, *[voce for voce in voci if voce is not download]]
             return risposta(trovato + verifica, [*schede_pst, fonte], riferimento_pdf=scelta)

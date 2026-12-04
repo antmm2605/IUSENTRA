@@ -1267,7 +1267,7 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
         chiarisci_rg_sentenza, elenco_sentenze_fascicolo_http_payload, riferimento_elenco_sentenze_allegate,
         riferimento_sentenza_cliente, riferimento_sentenza_pec_selezionata,
         riferimento_sentenza_fascicolo_id, riferimento_sentenza_selezionata,
-        richiesta_pagina_sentenza, richiesta_seguito_sentenza, richiesta_sezione_sentenza,
+        richiesta_download_sentenza, richiesta_pagina_sentenza, richiesta_seguito_sentenza, richiesta_sezione_sentenza,
         richiesta_sentenza_del_fascicolo, richiesta_sentenze_allegate,
         sentenza_cliente_http_payload,
     )
@@ -1390,6 +1390,7 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
             question, *richiesta_sentenza,
             solo_allegati=richiesta_sentenze_allegate(question, precedente, anteprecedente),
             sezione=richiesta_sezione_sentenza(question, precedente),
+            scarica=richiesta_download_sentenza(question, precedente),
         )
     if (fascicolo_sentenza or fascicolo_negato) and richiesta_sentenza_del_fascicolo(question, precedente):
         return sentenza_cliente_http_payload(

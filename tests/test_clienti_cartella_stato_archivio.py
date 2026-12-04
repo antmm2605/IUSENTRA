@@ -2662,6 +2662,7 @@ def test_lex_precompila_preventivo_e_conferimento_dal_cliente(monkeypatch):
 def test_lex_collega_e_scollega_solo_il_ruolo_confermato_nel_repository_sql(tmp_path, monkeypatch):
     from flask import Flask, g, session
 
+    from lex.http_elenco_soggetti import elenco_soggetti_http_payload
     from lex.http_soggetti_parti import soggetti_parti_http_payload as lex
     from pct.clienti import GestioneClienti
     from pct.fascicoli import GestioneFascicoli
@@ -2682,6 +2683,8 @@ def test_lex_collega_e_scollega_solo_il_ruolo_confermato_nel_repository_sql(tmp_
     app.extensions["core_runtime"] = {"audit": lambda *args, **_: audit.append(args)}
     monkeypatch.setattr("web.helpers.get_soggetti", soggetti)
     monkeypatch.setattr("web.helpers.get_fascicoli", fascicoli)
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: GestioneClienti(str(tmp_path / "clienti.json"), studio_db=db))
+    monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda cid: bool(cid))
     monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "registro.json")
     try:
         albo = soggetti()
@@ -2715,6 +2718,22 @@ def test_lex_collega_e_scollega_solo_il_ruolo_confermato_nel_repository_sql(tmp_
             assert "collegato al fascicolo come Testimone" in lex(proposta)["answer"]
             assert ruoli() == {RuoloSoggetto.ALTRO: "", RuoloSoggetto.TESTIMONE: "Verbale di prova"}
             assert "già collegato" in lex(comando)["answer"]
+
+            filtri = f"Mostra i soggetti con fascicoli; fascicolo ID {pratica.id}; ruolo testimone; ordina per fascicoli"
+            voci = elenco_soggetti_http_payload(filtri)["lex_unified_chat"]["renderer_blocks"]
+            assert [voce["title"] for voce in voci[:-1]] == [persona.nome_completo]
+            assert {"label": "Ruolo nel fascicolo", "value": "Testimone"} in voci[0]["fields"]
+            assert "Nessun soggetto visibile" in elenco_soggetti_http_payload(
+                filtri.replace("testimone", "controparte")
+            )["answer"]
+            assert "filtri distinti" in elenco_soggetti_http_payload(filtri + "; ruolo testimone")["answer"]
+            assert "pagina positivo" in elenco_soggetti_http_payload(filtri + "; pagina 0")["answer"]
+            assert "pagina 2 non esiste" in elenco_soggetti_http_payload(filtri + "; pagina 2")["answer"]
+            assert "ordinare per nome" in elenco_soggetti_http_payload(filtri.replace("per fascicoli", "per data"))["answer"]
+            assert "tipo di soggetto supportato" in elenco_soggetti_http_payload(filtri + "; tipo sconosciuto")["answer"]
+            g.utente_corrente.ha_permesso = lambda scope: scope != "fascicoli.leggi"
+            assert "non consente la consultazione dei fascicoli" in elenco_soggetti_http_payload(filtri)["answer"]
+            g.utente_corrente.ha_permesso = lambda _: True
 
             elenco = lex(f"Mostra tutte le parti del fascicolo ID {pratica.id}")
             fiches = elenco["lex_unified_chat"]["renderer_blocks"][:-1]

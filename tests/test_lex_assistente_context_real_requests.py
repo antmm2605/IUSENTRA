@@ -6211,6 +6211,20 @@ def test_lex_scadenze_filtra_e_esporta_lo_stesso_insieme_nativo(tmp_path):
 
         from urllib.parse import parse_qs, urlsplit
 
+        domanda_naturale = f"tutte le scadenze del fascicolo «{pratica.titolo}» {periodo}"
+        vista_naturale = lex(f"Mostra {domanda_naturale}")["lex_unified_chat"]["renderer_blocks"]
+        parametri_naturali = parse_qs(urlsplit(vista_naturale[-1]["items"][0]["href"]).query)
+        assert parametri_naturali["id_fascicolo"] == [pratica.id]
+        download_naturale = lex(f"Esporta {domanda_naturale} in CSV")["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        assert parse_qs(urlsplit(download_naturale).query) == parametri_naturali
+        contenuto = client.get(download_naturale).get_data(as_text=True)
+        assert all(titolo in contenuto for titolo in attesi) and "Memoria esclusa" not in contenuto
+        assert "Non ho trovato un fascicolo visibile" in lex("Mostra le scadenze del fascicolo «Inesistente»")["answer"]
+        senza_tutte = lex(f"Mostra le scadenze del fascicolo «{pratica.titolo}» {periodo}")
+        assert senza_tutte["query_type"] == "scadenze_registrate"
+        href_senza_tutte = senza_tutte["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["href"]
+        assert parse_qs(urlsplit(href_senza_tutte).query)["id_fascicolo"] == [pratica.id]
+
         ambito = f"; fascicolo ID {pratica.id}; tipo deposito memoria; solo perentorie"
         for limite, chiave, valore, titoli in (
             ("dal 01/02/2027", "dal", "2027-02-01", {"Memoria esclusa per periodo"}),
@@ -6259,7 +6273,7 @@ def test_lex_scadenze_filtra_e_esporta_lo_stesso_insieme_nativo(tmp_path):
         assert "data valida" in lex("Mostra le scadenze dal 32/01/2027 al 18/01/2027")["answer"]
         assert "deve precedere" in lex("Mostra le scadenze dal 19/01/2027 al 18/01/2027")["answer"]
         assert "Non ho trovato una scheda cliente" in lex("Mostra le scadenze del cliente Inesistente")["answer"]
-        assert "Indica il cliente o il periodo" in lex("Mostra le scadenze del prossimo triennio")["answer"]
+        assert "Indica il cliente, il fascicolo o il periodo" in lex("Mostra le scadenze del prossimo triennio")["answer"]
         assert "un solo fascicolo visibile" in lex("Mostra le scadenze; fascicolo ID inesistente")["answer"]
         assert "Non risultano scadenze registrate visibili" in lex("Mostra le scadenze; cerca inesistente")["answer"]
         assert "Non risultano scadenze registrate visibili" in lex("Esporta tutte le scadenze; cerca inesistente in CSV")["answer"]

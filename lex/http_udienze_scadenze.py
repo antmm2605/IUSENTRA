@@ -74,6 +74,17 @@ def udienze_scadenze_http_payload(question: str, fascicolo_id: str = "") -> dict
     from web.helpers import get_fascicoli, get_scadenziario
     from web.services.react_fascicoli_bridge import _appointments, _deadlines, _enum_value
 
+    richiesta, riferimento, pagina_raw = match.groups()
+    richiesta = richiesta.lower()
+    if richiesta == "scadenze" and riferimento:
+        from .periodo_consultazione import estrai_periodo_con_limiti
+
+        try:
+            if estrai_periodo_con_limiti(riferimento, oggi_roma()):
+                return None
+        except ValueError:
+            return None
+
     def risposta(testo: str, blocchi: list[dict] | None = None) -> dict:
         payload = direct_answer_payload(question, testo, query_type="udienze_scadenze_fascicolo")
         if blocchi:
@@ -83,8 +94,6 @@ def udienze_scadenze_http_payload(question: str, fascicolo_id: str = "") -> dict
     utente = g.get("utente_corrente")
     if not utente or not utente.ha_permesso("fascicoli.leggi"):
         return risposta("Il profilo attivo non consente di consultare il fascicolo.")
-    richiesta, riferimento, pagina_raw = match.groups()
-    richiesta = richiesta.lower()
     vuole_agenda = richiesta in {"udienze", "appuntamenti", "udienze e scadenze"}
     vuole_termini = richiesta in {"scadenze", "termini", "udienze e scadenze"}
     puo_agenda = utente.ha_permesso("agenda.leggi")

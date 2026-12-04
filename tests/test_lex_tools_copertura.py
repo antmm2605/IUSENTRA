@@ -12,6 +12,16 @@ from pct.daily_plan.clock import Clock, ROME_TZ, system_clock
 from zoneinfo import ZoneInfo
 
 
+def test_scadenze_del_fascicolo_con_periodo_in_linguaggio_naturale():
+    from lex.http_scadenze import _filtri_scadenze
+
+    domanda = "Mostra le scadenze completate del fascicolo «Pratica Milano» dal 10/01/2027 al 18/01/2027"
+    assert _filtri_scadenze(domanda, date(2027, 1, 25)) == ({
+        "vista": "completate", "dal": "2027-01-10", "al": "2027-01-18", "fascicolo": "Pratica Milano",
+    }, "", 1)
+    assert "una sola volta" in _filtri_scadenze(domanda + "; fascicolo ID F2", date(2027, 1, 25))
+
+
 # ──────────────────────────────────────────────
 # Clock
 # ──────────────────────────────────────────────

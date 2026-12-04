@@ -9,7 +9,7 @@ from .formatting.ui_payloads import direct_answer_payload
 from .periodo_consultazione import estrai_periodo_con_limiti
 
 _RICHIESTA = re.compile(
-    r"\s*(?:mostra(?:mi)?|elenca(?:mi)?|quali sono|quali (?:ho|abbiamo)|che)\s+"
+    r"\s*(?:mostra(?:mi)?|elenca(?:mi)?|leggi(?:mi)?|quali sono|quali (?:ho|abbiamo)|che)\s+"
     r"(?:(?P<tutte>tutte)\s+)?(?:le\s+)?scadenze\b"
     r"(?:\s+(?P<vista>aperte|scadute|imminenti|completate|tutte|critiche|alte|avanzate|operative|PEC|da presidiare|esiti udienza)\b)?",
     re.I,
@@ -75,8 +75,16 @@ def _filtri_scadenze(question: str, oggi: date) -> tuple[dict[str, str], str, in
         if fine:
             filtri["al"] = fine.isoformat()
     cliente = re.fullmatch(r"(?:per\s+(?:il\s+)?|del\s+)cliente\s+(.+)", testo, re.I)
-    if testo and not cliente:
-        return "Indica il cliente o il periodo. Per esempio «Mostrami le scadenze aperte del cliente Mario Rossi questa settimana»."
+    fascicolo = re.fullmatch(r"(?:(?:del|nel|per il) fascicolo|della pratica)\s+(.+)", testo, re.I)
+    if fascicolo:
+        if "fascicolo" in filtri:
+            return "Indica ciascun filtro dello Scadenziario una sola volta."
+        riferimento = fascicolo[1].strip(' “„”«»"')
+        if not riferimento:
+            return "Indica il titolo, il numero interno o l’ID del fascicolo."
+        filtri["fascicolo"] = riferimento
+    elif testo and not cliente:
+        return "Indica il cliente, il fascicolo o il periodo. Per esempio «Mostrami le scadenze aperte del cliente Mario Rossi questa settimana»."
     return filtri, cliente[1].strip(' “„”«»"') if cliente else "", int(pagina[1]) if pagina else 1
 
 

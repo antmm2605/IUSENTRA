@@ -348,3 +348,24 @@ def test_lex_conferma_riconciliazione_solo_su_anteprima_corrente(registro, tmp_p
         movimento, = registro.registro()
         assert movimento.importo == 275
         assert "conferma non è più valida" in riconcilia_parcelle_http_payload(conferma)["answer"]
+
+        parcelle[:] = [_parcella(pid=f"Q{i:02}", numero=f"PAG-{i:02}", totale=i * 10) for i in range(1, 11)]
+        prima_pagina = riconcilia_parcelle_http_payload("Mostra le parcelle da riconciliare in Prima nota")
+        assert "Pagina 1 di 2" in prima_pagina["answer"]
+        assert "pagina 2" in prima_pagina["answer"]
+        prima_pagina = prima_pagina["lex_unified_chat"]["renderer_blocks"]
+        seconda_pagina = riconcilia_parcelle_http_payload("Mostra le parcelle da riconciliare in Prima nota pagina 2")
+        assert "Pagina 2 di 2" in seconda_pagina["answer"]
+        seconda_pagina = seconda_pagina["lex_unified_chat"]["renderer_blocks"]
+        assert len(prima_pagina[1:-1]) == 8
+        assert len(seconda_pagina[1:-1]) == 2
+        titoli_prima_pagina = {blocco["title"] for blocco in prima_pagina[1:-1]}
+        assert titoli_prima_pagina.isdisjoint(blocco["title"] for blocco in seconda_pagina[1:-1])
+        assert not any(item.get("requires_confirmation") for item in seconda_pagina[-1]["items"])
+        assert "disponibili in 2 pagine" in riconcilia_parcelle_http_payload(
+            "Mostra le parcelle da riconciliare in Prima nota pagina 3",
+        )["answer"]
+        conferma_lotto = prepara()
+        session["tenant_slug"] = "altro-studio"
+        assert "conferma non è più valida" in riconcilia_parcelle_http_payload(conferma_lotto)["answer"]
+        assert len(registro.registro()) == 1

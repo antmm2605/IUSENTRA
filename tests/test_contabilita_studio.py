@@ -154,3 +154,66 @@ def test_lex_periodicita_iva_mensile_nel_riepilogo_e_nel_csv(tmp_path):
     assert any(campo["label"] == periodo for campo in iva["fields"])
     assert all("periodicita=mensile" in azione["href"] for azione in blocchi[-1]["items"])
     assert app.test_client().get(blocchi[-1]["items"][-1]["href"]).status_code == 200
+
+
+def test_lex_pagina_le_fatture_visibili_e_riusa_le_liquidazioni_native(tmp_path, monkeypatch):
+    from lex.http_riepilogo_prima_nota import riepilogo_prima_nota_http_payload
+    from pct.formatting import format_euro_it
+
+    fatture = []
+    for numero in range(1, 11):
+        fattura = _parcella(f"2026/{numero}", f"2026-01-{numero:02d}", split=numero == 9)
+        fattura.id = f"fattura-{numero}"
+        if numero == 10:
+            fattura.id_cliente = "CLIENTE-RISERVATO"
+        fatture.append(fattura)
+    fatture.append(_parcella("Proforma da escludere", "2026-01-19", trasmessa=False))
+    fatturazione = SimpleNamespace(tutte=lambda: fatture)
+    core = {
+        "get_prima_nota": lambda: _registro(tmp_path),
+        "get_config_studio": lambda: SimpleNamespace(config=SimpleNamespace(
+            fatturazione=SimpleNamespace(regime_fiscale="RF01"),
+        )),
+        "get_fatturazione": lambda: fatturazione,
+        "audit": lambda *args, **kwargs: None,
+    }
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = core
+    register_contabilita_routes(app, core)
+    monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda cliente_id: cliente_id == "C1")
+
+    @app.before_request
+    def utente():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: True)
+
+    with app.test_request_context():
+        utente()
+        comando = "Consulta il registro delle fatture emesse 2026"
+        prima = riepilogo_prima_nota_http_payload(comando)
+        seconda = riepilogo_prima_nota_http_payload(comando + " pagina 2")
+        fuori_pagina = riepilogo_prima_nota_http_payload(comando + " pagina 3")
+        liquidazioni = riepilogo_prima_nota_http_payload("Mostra le liquidazioni IVA 2026 mensile")
+        csv = riepilogo_prima_nota_http_payload("Esporta il registro delle fatture emesse in CSV per il 2026 mensile")
+        fuori_intervallo = riepilogo_prima_nota_http_payload("Consulta il registro IVA 1900")
+    assert "Fatture visibili 9. Pagina 1 di 2" in prima["answer"]
+    assert "Fatture visibili 9. Pagina 2 di 2" in seconda["answer"]
+    assert "disponibili in 2 pagine" in fuori_pagina["answer"]
+    assert "anno dal 2000 al 2100" in fuori_intervallo["answer"]
+    _, _, nona, azioni = seconda["lex_unified_chat"]["renderer_blocks"]
+    assert nona["title"] == "Fattura 2026/9"
+    assert {"label": "Esigibilità", "value": "scissione dei pagamenti"} in nona["fields"]
+    assert azioni["items"][-1]["href"] == "/fatturazione?id_documento=fattura-9"
+    assert "fattura-10" not in str(prima) and "fattura-10" not in str(seconda)
+    assert "Proforma da escludere" not in str(prima) and "Proforma da escludere" not in str(seconda)
+
+    riepilogo, mensili, azioni_mensili = liquidazioni["lex_unified_chat"]["renderer_blocks"]
+    assert {"label": "Proforma escluse", "value": "1"} in riepilogo["fields"]
+    native = app.test_client().get("/api/v1/ui/prima-nota/riepilogo?anno=2026&periodicita=mensile").get_json()
+    assert mensili["fields"] == [
+        {"label": voce["periodo"], "value": format_euro_it(voce["iva_a_debito"])}
+        for voce in native["registro_iva"]["liquidazioni"]
+    ]
+    href = csv["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+    assert href == azioni_mensili["items"][0]["href"]
+    atteso = csv_registro(registro_fatture_emesse(fatturazione, 2026, periodicita="mensile"))
+    assert app.test_client().get(href).get_data(as_text=True) == atteso

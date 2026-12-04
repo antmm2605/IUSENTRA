@@ -382,3 +382,21 @@ def test_lex_crea_e_calcola_scadenze_con_motore_nativo(tmp_path, monkeypatch):
         assert audit.call_count == sync.call_count == 3
     finally:
         db.chiudi()
+
+
+def test_responsabile_scadenza_distinguere_omonimi_e_profili_inattivi():
+    from lex.scadenza_responsabile import nome_responsabile, riferimento_responsabile
+
+    omonimi = [
+        SimpleNamespace(id="u1", username="ada.1", nome_completo="Ada Rossi", attivo=True),
+        SimpleNamespace(id="u2", username="ada.2", nome_completo="Ada Rossi", attivo=True),
+    ]
+    inattivo = SimpleNamespace(id="u3", username="ada.3", nome_completo="", attivo=False)
+    persone = {voce.id: voce for voce in (*omonimi, inattivo)}
+    gestore = SimpleNamespace(get=persone.get, tutti=lambda *, solo_attivi: omonimi if solo_attivi else persone.values())
+    assert riferimento_responsabile(gestore, "Ada Rossi") is None
+    assert riferimento_responsabile(gestore, "«ada.2»") is omonimi[1]
+    assert riferimento_responsabile(gestore, "ID u1") is omonimi[0]
+    assert riferimento_responsabile(gestore, "ID u3") is None
+    assert riferimento_responsabile(gestore, '“”') is None
+    assert nome_responsabile(inattivo) == "ada.3"

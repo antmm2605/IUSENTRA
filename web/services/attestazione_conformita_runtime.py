@@ -111,7 +111,10 @@ def applica(gestore: Any, id_fasc: str, documento: Any, esito: att.Esito, encryp
     return aggiornato
 
 
-def risposta_rotta(gestore: Any, id_fasc: str, id_doc: str, *, decrypt_doc: Any, encrypt_doc: Any, audit: Any) -> Any:
+def risposta_rotta(
+    gestore: Any, id_fasc: str, id_doc: str, *, decrypt_doc: Any, encrypt_doc: Any, audit: Any,
+    proposta: dict[str, Any] | None = None,
+) -> Any:
     """GET: dati dello studio, scelte e lettore. POST con «anteprima»: le pagine risultanti. POST: scrive e passa alla firma.
 
     Nel POST arrivano anche i riquadri disegnati dall'avvocato nel lettore («riquadroAttestazione»,
@@ -136,11 +139,11 @@ def risposta_rotta(gestore: Any, id_fasc: str, id_doc: str, *, decrypt_doc: Any,
     if gia_firmato(documento):
         return jsonify({"ok": False, "messaggio": "Il documento è già firmato: l'attestazione si scrive prima della firma, "
                         "altrimenti la firma non sarebbe più valida. Riparti dalla copia non firmata."}), 409
-    dati = request.get_json(silent=True) or request.form.to_dict()
+    dati = proposta["dati"] if proposta is not None else (request.get_json(silent=True) or request.form.to_dict())
     try:
         originale = decrypt_doc(gestore.percorso_documento_lettura(id_fasc, id_doc).read_bytes())
         impronta = hashlib.sha256(originale).hexdigest()
-        attesa = request.args.get("impronta")
+        attesa = proposta["impronta"] if proposta is not None else request.args.get("impronta")
         if attesa is not None and impronta != attesa.casefold():
             return jsonify(ok=False, messaggio="Il PDF è cambiato. Riapri l’attestazione dal fascicolo."), 409
         if request.method == "GET":

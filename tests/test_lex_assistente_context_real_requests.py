@@ -6374,3 +6374,99 @@ def test_lex_firma_archiviata_distingue_busta_firmata_e_certificato_qualificato(
         assert {"label": "Liste non disponibili", "value": "IT"} in scheda_eidas["fields"]
         assert {"label": "Certificato qualificato", "value": "Non accertato"} in esito_firma["fields"]
         assert {"label": "Dispositivo qualificato", "value": "Non accertato"} in esito_firma["fields"]
+
+        rinomina = f'Rinomina il documento ID {busta.id} in "Busta verificata" {riferimento}'
+        assert "Indica un solo documento" in lex(rinomina.replace(busta.id, "inesistente"))["answer"]
+        assert "estensione del documento" in lex(rinomina.replace("Busta verificata", "Busta verificata.txt"))["answer"]
+        assert "ha già questo nome" in lex(rinomina.replace("Busta verificata", busta.nome))["answer"]
+
+        def anteprima_rinomina():
+            [scheda_rinomina] = lex(rinomina)["lex_unified_chat"]["renderer_blocks"]
+            assert {"label": "Nuovo nome", "value": "Busta verificata.pdf.p7m"} in scheda_rinomina["fields"]
+            return scheda_rinomina["actions"][0]["prompt"]
+
+        precedente = anteprima_rinomina()
+        aggiorna = client.post(f"{base}/rinomina", json={"nome_file": "Verifica parallela"},
+                               headers={"Accept": "application/json", "X-Requested-With": "XMLHttpRequest"})
+        assert aggiorna.status_code == 200 and aggiorna.get_json()["ok"]
+        assert "documento è cambiato" in lex(precedente)["answer"]
+        conferma = anteprima_rinomina()
+        assert "Nome documento aggiornato" in lex(conferma)["answer"]
+        assert "non è più valida" in lex(conferma)["answer"]
+        dopo = client.get(f"/api{base}/info-firma").get_json()
+        assert dopo["nome"] == "Busta verificata.pdf.p7m" and dopo["sha256"] == impronta
+        assert dopo["firme"] == nativa["firme"]
+        assert client.get(f"/api/fascicoli/{pratica.id}/documenti/{unsigned.id}/info-firma").get_json()["nome"] == unsigned.nome
+
+
+def test_lex_attestazione_confermata_salva_il_pdf_esatto_e_apre_la_firma(tmp_path):
+    import io
+    from hashlib import sha256
+    from urllib.parse import parse_qs, urlsplit
+
+    from pypdf import PdfReader
+
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.tenant import GestioneTenant
+    from tests.test_penale_pdp import pdf_testo
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    fascicoli = GestioneFascicoli(
+        db_path=percorsi["FASCICOLI_DB"], documents_dir=percorsi["FASCICOLI_DOCS"], studio_db=StudioDB.get(percorsi["STUDIO_DB"]),
+    )
+    pratica = fascicoli.nuovo("Rilascio attestazione", TipoFascicolo.CIVILE)
+    originale = pdf_testo("Originale di collaudo")
+    documento = fascicoli.aggiungi_documento(pratica.id, "Atto.pdf", TipoDocumento.ALLEGATO, originale)
+    firmato = fascicoli.aggiungi_documento(
+        pratica.id, "Altra copia.pdf", TipoDocumento.ALLEGATO, pdf_testo("Copia con stato firmato"), firmato=True,
+    )
+    base = f"/fascicoli/{pratica.id}/documenti/{documento.id}"
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def lex(domanda):
+            risposta = client.post("/api/assistente/context", json={"question": domanda})
+            assert risposta.status_code == 200
+            return risposta.get_json()
+
+        comando = f"Prepara l’attestazione di conformità del documento ID {documento.id} nel fascicolo ID {pratica.id}"
+        assert "Indica un solo documento" in lex(comando.replace(documento.id, "inesistente"))["answer"]
+        assert "già firmato" in lex(comando.replace(documento.id, firmato.id))["answer"]
+        [modulo] = lex(comando)["lex_unified_chat"]["renderer_blocks"]
+        parametri = parse_qs(urlsplit(modulo["actions"][0]["href"]).query)
+        assert parametri["attesta_documento"] == [documento.id]
+        assert parametri["impronta_attestazione"] == [sha256(originale).hexdigest()]
+        assert "oggetto JSON valido" in lex(comando + ' con dati {"luogo":}')["answer"]
+        assert "opzioni del modulo" in lex(comando + ' con dati {"anteprima":false}')["answer"]
+
+        dati = ' con dati {"avvocato":"Ada Collaudo","luogo":"Taurianova","data":"2026-10-19","posizione":"pagina"}'
+
+        def prepara():
+            [scheda] = lex(comando + dati)["lex_unified_chat"]["renderer_blocks"]
+            [formula] = [campo["value"] for campo in scheda["fields"] if campo["label"] == "Testo da apporre"]
+            assert "Avv. Ada Collaudo" in formula and "Taurianova, 19.10.2026" in formula
+            return scheda["actions"][-1]["prompt"]
+
+        precedente = prepara()
+        assert client.get(f"{base}/scarica").data == originale
+        revisione = pdf_testo("Atto aggiornato nel fascicolo")
+        fascicoli.sostituisci_documento(pratica.id, documento.id, documento.nome, revisione)
+        assert "Il PDF è cambiato" in lex(precedente)["answer"]
+        assert client.get(f"{base}/scarica").data == revisione
+
+        conferma = prepara()
+        esito = lex(conferma)
+        assert "Ora firma digitalmente" in esito["answer"]
+        [salvata] = esito["lex_unified_chat"]["renderer_blocks"]
+        link = urlsplit(salvata["actions"][0]["href"])
+        assert link.path == f"{base}/firma"
+        finale = client.get(f"{base}/scarica").data
+        assert parse_qs(link.query)["impronta"] == [sha256(finale).hexdigest()]
+        testo_pdf = " ".join(" ".join((p.extract_text() or "").split()) for p in PdfReader(io.BytesIO(finale)).pages)
+        assert "Atto aggiornato nel fascicolo" in testo_pdf and "Ada Collaudo" in testo_pdf
+        riferimento = f"documento ID {documento.id} nel fascicolo ID {pratica.id}"
+        _, _, *storico = lex(f"Mostra le versioni del {riferimento}")["lex_unified_chat"]["renderer_blocks"]
+        assert {client.get(riga["actions"][0]["href"]).data for riga in storico} == {originale, revisione}
+        assert "non è più valida" in lex(conferma)["answer"]

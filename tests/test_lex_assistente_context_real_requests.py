@@ -3730,7 +3730,13 @@ def test_assistente_pagina_ricevute_sdi_della_fattura_esatta(tmp_path: Path):
     fatture = GestioneFatturazione(db_path=paths["FATTURAZIONE_DB"], studio_db=db)
     fattura = fatture.crea(id_cliente=cliente.id, voci=[VoceParcella(descrizione="Collaudo", prezzo_unitario=100, quantita=1)])
     ricevute = [{"status": "CONSEGNATA", "sdi_id": str(i), "filename": f"ricevuta-{i}.xml"} for i in range(1, 10)]
-    fatture.aggiorna(fattura.id, dati_personalizzati={"fatturapa_workflow": {"sdi_receipts": ricevute}})
+    ricevute[0].update(sha256="a" * 64, source={"message_id": "id-allegato", "href": "https://example.test/estraneo"})
+    fatture.aggiorna(
+        fattura.id, sdi_stato="CONSEGNATA", sdi_ricevuta="Protocollo di collaudo",
+        dati_personalizzati={"fatturapa_workflow": {
+            "sdi_receipts": ricevute, "sdi_manual_outcome": {"status": "CONSEGNATA"},
+        }},
+    )
     with app.test_client() as client:
         _login(client, studio, admin)
 
@@ -3739,7 +3745,12 @@ def test_assistente_pagina_ricevute_sdi_della_fattura_esatta(tmp_path: Path):
 
         prima = chiedi(f"Mostra le ricevute SdI della fattura ID {fattura.id}")
         assert "Pagina 1 di 2" in prima["answer"]
-        azioni = prima["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        schede = prima["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Origine dello stato", "value": "Registrazione manuale"} in schede[0]["fields"]
+        assert {"label": "Ricevuta o protocollo registrato", "value": "Protocollo di collaudo"} in schede[0]["fields"]
+        azioni = schede[-1]["items"]
+        assert all("example.test" not in voce.get("href", "") for voce in azioni)
+        assert not any(voce["label"] == "Apri l’allegato PEC della ricevuta 1" for voce in azioni)
         pagina = next(voce["prompt"] for voce in azioni if voce["label"] == "Pagina successiva")
         assert fattura.id in pagina
         seconda = chiedi(pagina)
@@ -3747,6 +3758,9 @@ def test_assistente_pagina_ricevute_sdi_della_fattura_esatta(tmp_path: Path):
         blocchi = seconda["lex_unified_chat"]["renderer_blocks"]
         assert {"label": "File trasmesso", "value": "ricevuta-9.xml"} in blocchi[1]["fields"]
         assert blocchi[-1]["items"][-1]["label"] == "Pagina precedente"
+        fuori = chiedi(f"Mostra le ricevute SdI della fattura ID {fattura.id} pagina 3")
+        assert "occupano 2 pagine" in fuori["answer"]
+        assert fuori["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"] == pagina
 
 
 def test_assistente_legge_solo_ricevute_sdi_non_abbinate_del_tenant(tmp_path: Path, monkeypatch):

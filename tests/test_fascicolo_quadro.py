@@ -437,6 +437,21 @@ def test_lex_quadro_riporta_il_brano_salvato_e_apre_solo_la_fonte_attiva(monkeyp
         esito = quadro_fascicolo_http_payload(domanda)["lex_unified_chat"]["renderer_blocks"][1]
         assert "Documento non presente" in str(esito) and "actions" not in esito
 
+        from pct.fascicolo_quadro import riga_documenti
+
+        monkeypatch.setattr("web.services.fascicolo_quadro_runtime._numero_documenti", lambda _: 2)
+        monkeypatch.setattr("web.services.fascicolo_quadro_runtime.documenti_da_classificare", lambda _: 1)
+        monkeypatch.setattr("web.services.fascicolo_quadro_runtime.quadro_fascicolo", lambda _: {
+            "ok": True, "righe": [riga_documenti(2, 1, {"da_confermare": 3})],
+            "lettura_precedente": True,
+        })
+        parziale = quadro_fascicolo_http_payload(domanda)
+        assert "Lettura" in repr(parziale) and "aggiornamento in corso" in repr(parziale)
+        assert "2 documenti" in repr(parziale) and "1 da classificare" in repr(parziale)
+        assert "3 PEC da confermare" not in repr(parziale)
+        g.utente_corrente.ha_permesso = lambda _: True
+        assert "3 PEC da confermare" in repr(quadro_fascicolo_http_payload(domanda))
+
 
 def test_lex_dettaglio_termini_quadro_distingue_bozze_e_scadenze_attive(monkeypatch):
     from types import SimpleNamespace

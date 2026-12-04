@@ -718,7 +718,9 @@ def test_api_fascicolo_segnala_cades_legacy_da_rigenerare_senza_controfirma(tmp_
 def test_lex_applica_profilo_regia_con_revisione_e_checklist_native(tmp_path):
     from tests.test_applicazioni import _crea_operatore, _login
 
-    app, _, fascicolo = _app_with_fascicolo(tmp_path)
+    app, gf, fascicolo = _app_with_fascicolo(tmp_path)
+    selezionato = gf.aggiungi_documento(fascicolo.id, "Atto verificato.pdf", TipoDocumento.ALLEGATO, pdfa_bytes())
+    alternativo = gf.aggiungi_documento(fascicolo.id, "Altro atto.pdf", TipoDocumento.ALLEGATO, pdfa_bytes())
     _crea_operatore(app)
     endpoint = f"/api/v1/ui/fascicoli/{fascicolo.id}/regia"
     codice = "PROC_LIC_IMP_001"
@@ -742,6 +744,8 @@ def test_lex_applica_profilo_regia_con_revisione_e_checklist_native(tmp_path):
         comando = f"Applica il profilo procedurale codice {codice} {ambito}"
         nativo = client.get(endpoint).get_json()
         assert nativo["profile"]["candidate"]["code"] == codice
+        collega = f"Collega il documento ID {selezionato.id} al requisito ATTO_PRINCIPALE {ambito}"
+        assert "Conferma prima il profilo" in lex(collega)["answer"]
         assert codice in repr(lex(elenco))
         assert "un solo fascicolo visibile" in lex(elenco.replace(fascicolo.id, "inesistente"))["answer"]
         assert "non figura" in lex(duplicato)["answer"]
@@ -764,6 +768,34 @@ def test_lex_applica_profilo_regia_con_revisione_e_checklist_native(tmp_path):
         assert dopo["checklist"]
         riepilogo = lex(elenco)["lex_unified_chat"]["renderer_blocks"][0]
         assert {"label": "Codice applicato", "value": codice} in riepilogo["fields"]
+
+        def prepara_documento():
+            scheda, = lex(collega)["lex_unified_chat"]["renderer_blocks"]
+            assert {"label": "Documento da collegare", "value": selezionato.nome} in scheda["fields"]
+            assert {"label": "Requisito", "value": "ATTO_PRINCIPALE"} in scheda["fields"]
+            assert scheda["actions"][0]["requires_confirmation"]
+            return scheda["actions"][0]["prompt"]
+
+        assert "un solo requisito" in lex(collega.replace("ATTO_PRINCIPALE", "INESISTENTE"))["answer"]
+        assert "un solo documento" in lex(collega.replace(selezionato.id, "inesistente"))["answer"]
+        slots = f"/api/v1/ui/fascicoli/{fascicolo.id}/document-slots"
+        superata = prepara_documento()
+        diversa = client.post(f"{slots}/ATTO_PRINCIPALE/link", json={"document_id": alternativo.id})
+        assert diversa.get_json()["slot"]["document_id"] == alternativo.id
+        assert "il documento è cambiato" in lex(superata)["answer"]
+
+        comando_documento = prepara_documento()
+        assert "Documento collegato allo slot" in lex(comando_documento)["answer"]
+        assert "non è più valida" in lex(comando_documento)["answer"]
+        assert "già collegato" in lex(collega)["answer"]
+        valida = lex(f"Valida il requisito ATTO_PRINCIPALE {ambito}")
+        assert "Validazione del requisito eseguita" in valida["answer"]
+        scheda, *risultati = valida["lex_unified_chat"]["renderer_blocks"]
+        nativo = client.post(f"{slots}/ATTO_PRINCIPALE/validate").get_json()
+        assert nativo["ok"] and nativo["slot"]["document_id"] == selezionato.id
+        assert {"label": "Stato", "value": nativo["slot"]["status"]} in scheda["fields"]
+        assert {"label": "Documento", "value": selezionato.id} in scheda["fields"]
+        assert [riga["title"] for riga in risultati] == [riga["key"] for riga in nativo["results"]]
 
 
 def test_lex_regia_lega_cronologia_e_ricevuta_originale_alla_sessione_esatta(tmp_path):

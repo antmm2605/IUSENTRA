@@ -185,6 +185,18 @@ def test_lex_condivide_e_revoca_tramite_le_rotte_native(tmp_path: Path, monkeypa
         def accessi():
             return {riga["idUser"]: riga for riga in client.get(base).get_json()["collaborators"]}
 
+        riepilogo = chiedi("Mostra il riepilogo delle cartelle condivise")
+        campi = riepilogo["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+        assert {voce["label"]: voce["value"] for voce in campi}["Link temporanei attivi"] == "2"
+        comando_scadenze = "Mostra gli accessi in scadenza per istruttoria scrittura"
+        elenco_scadenze = chiedi(comando_scadenze)["lex_unified_chat"]["renderer_blocks"]
+        scheda_scadenza = elenco_scadenze[0]
+        assert scheda_scadenza["title"] == cliente.nome_completo
+        assert {voce["label"]: voce["value"] for voce in scheda_scadenza["fields"]}["Tag"] == "istruttoria"
+        assert {"label": "Stato", "value": "In scadenza"} in scheda_scadenza["fields"]
+        assert "disponibili in 1 pagine" in chiedi(comando_scadenze + " pagina 2")["answer"]
+        assert "Nessuna condivisione visibile" in chiedi("Mostra gli accessi scaduti")["answer"]
+
         elenco = chiedi(f"Mostra i collaboratori del fascicolo id {fascicolo.id}")
         assert "collab-1" in json.dumps(elenco)
         filtrate = chiedi("Mostra gli accessi condivisi per lettura")

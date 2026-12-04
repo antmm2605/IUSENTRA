@@ -372,6 +372,18 @@ def _archive_preview_payload(
     )
 
 
+def pdf_allegato_email(nome: str, dati: bytes) -> tuple[str, bytes] | None:
+    """Restituisce il PDF diretto o il contenuto PDF della busta firmata."""
+    if dati.startswith(b"%PDF-"):
+        return nome[:-4] if nome.casefold().endswith(".p7m") else nome, dati
+    if not nome.casefold().endswith(".p7m"):
+        return None
+    anteprima = build_attachment_preview_payload(nome_file=nome, data=dati)
+    if anteprima.mimetype == "application/pdf" and anteprima.data.startswith(b"%PDF-"):
+        return anteprima.download_name, anteprima.data
+    return None
+
+
 def build_attachment_preview_payload(
     *,
     nome_file: str,

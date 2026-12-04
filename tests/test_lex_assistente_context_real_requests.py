@@ -4658,6 +4658,7 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
     from pct.clienti import GestioneClienti
     from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
     from pct.tenant import GestioneTenant
+    from tests.test_pec_allegati_firmati import _busta_cades
 
     app, studio, admin = _seed_studio_con_moscato(tmp_path)
     paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
@@ -4726,16 +4727,21 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
         from web.services.email_storage_runtime import create_email_mailbox
 
         pdf_pec = pdf_sentenza("Palmi", "La domanda depositata via PEC è accolta")
+        nome_firmata_pec = "Sentenza firmata PEC.pdf.p7m"
+        pdf_firmata_pec = pdf_sentenza("Palmi", "Conferma la decisione del giudizio di opposizione")
+        busta_firmata_pec = _busta_cades(pdf_firmata_pec)
         with app.app_context():
             casella = create_email_mailbox(paths["EMAIL_CASELLA_DB"])
             for messaggio_id, nome, dati in (
                 ("pec-esatta", "Sentenza PEC.pdf", pdf_pec),
                 ("pec-duplicata", "Sentenza PEC duplicata.pdf", pdf_pec),
+                ("pec-firmata", nome_firmata_pec, busta_firmata_pec),
                 ("pec-errata", errato, pdf_sentenza("Reggio Calabria", "Rigetta la domanda")),
             ):
+                mime = "application/pkcs7-mime" if nome.endswith(".p7m") else "application/pdf"
                 allegato = casella._salva_allegato(messaggio_id, nome, dati)
                 casella._carica()[messaggio_id] = EmailRicevuta(
-                    id=messaggio_id, allegati=[{**allegato, "nome": nome, "size": len(dati), "mime": "application/pdf"}],
+                    id=messaggio_id, allegati=[{**allegato, "nome": nome, "size": len(dati), "mime": mime}],
                     mittente="cancelleria@giustiziacert.test", oggetto="Sentenza depositata RG 23/2026",
                     data="2026-12-01T12:00:00+01:00",
                 )
@@ -4764,6 +4770,16 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
         seconda_mail.set_content("Testo del secondo messaggio.")
         for nome, documento in ulteriori.items():
             seconda_mail.add_attachment(documento, maintype="application", subtype="pdf", filename=nome)
+        nome_firmata = "Sentenza firmata.pdf.p7m"
+        pdf_firmata = pdf_sentenza("Palmi", "Accoglie la domanda di diritto di passaggio")
+        busta_firmata = _busta_cades(pdf_firmata)
+        seconda_mail.add_attachment(busta_firmata, maintype="application", subtype="pkcs7-mime", filename=nome_firmata)
+        seconda_mail.add_attachment(
+            b"%PDF-1.7\nPDF danneggiato", maintype="application", subtype="pdf", filename="Sentenza illeggibile.pdf",
+        )
+        seconda_mail.add_attachment(
+            b"Allegato senza busta CMS", maintype="application", subtype="pkcs7-mime", filename="Sentenza non firmata.pdf.p7m",
+        )
         fascicoli.aggiungi_documento(fascicolo.id, "Altra comunicazione.eml", TipoDocumento.ALTRO, seconda_mail.as_bytes())
 
         indice = {}
@@ -4775,7 +4791,23 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
                 if voce["type"] == "client_card":
                     assert voce["title"] not in indice
                     indice[voce["title"]] = voce
-        assert set(indice) == {*validi, *ulteriori, dalla_pec["title"]}
+        assert set(indice) == {*validi, *ulteriori, dalla_pec["title"], nome_firmata, nome_firmata_pec}
+        for nome, originale, interno, frase in (
+            (nome_firmata, busta_firmata, pdf_firmata, "diritto di passaggio"),
+            (nome_firmata_pec, busta_firmata_pec, pdf_firmata_pec, "giudizio di opposizione"),
+        ):
+            azioni_firmata = {azione["label"]: azione for azione in indice[nome]["actions"]}
+            comando_firmata = azioni_firmata["Mostra il PDF"]["prompt"]
+            impronta = sha256(originale).hexdigest()
+            assert impronta in comando_firmata
+            firmata = chiedi(comando_firmata)["lex_unified_chat"]["renderer_blocks"]
+            pdf = next(voce for voce in firmata if voce["type"] == "sentenza_pdf")
+            anteprima = client.get(pdf["href"])
+            assert anteprima.mimetype == "application/pdf" and anteprima.data == interno
+            assert client.get(pdf["href"].replace(impronta, "0" * 64)).status_code == 409
+            assert client.get(azioni_firmata["Scarica la sentenza originale"]["href"]).data == originale
+            testo_firmata = chiedi(azioni_firmata["Sintetizza la sentenza"]["prompt"])["lex_unified_chat"]["renderer_blocks"]
+            assert any(frase in voce.get("text", "") for voce in testo_firmata)
         scheda = indice["Sentenza 13.pdf"]
         visualizza = next(azione["prompt"] for azione in scheda["actions"] if azione["label"] == "Mostra il PDF")
         ritrovata = chiedi(visualizza)

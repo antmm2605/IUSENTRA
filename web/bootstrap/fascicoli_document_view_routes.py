@@ -249,6 +249,7 @@ def register_fascicoli_document_view_routes(
         from web.services.clienti_visibilita import cliente_visibile
         from web.services.document_ocr_documento import MAX_DOCUMENTO_BYTES
         from web.services.react_email_bridge import fascicolo_email_archiviate
+        from web.services.signed_attachment_preview import pdf_allegato_email
 
         utente = g.get("utente_corrente")
         if not utente or not all(utente.ha_permesso(p) for p in ("fascicoli.leggi", "messaggi.leggi")):
@@ -281,11 +282,12 @@ def register_fascicoli_document_view_routes(
             abort(409)
         nome = re.split(r"[/\\]", allegato["nome"])[-1]
         nome = re.sub(r"[\x00-\x1f\x7f]", "", nome).strip() or f"allegato-{indice + 1}.bin"
-        anteprima_pdf = allegato["data"].startswith(b"%PDF-") and request.args.get("download") != "1"
+        anteprima = pdf_allegato_email(nome, allegato["data"]) if request.args.get("download") != "1" else None
+        nome_file, byte_file = anteprima or (nome, allegato["data"])
         risposta = send_file(
-            io.BytesIO(allegato["data"]), download_name=nome,
-            mimetype="application/pdf" if anteprima_pdf else "application/octet-stream",
-            as_attachment=not anteprima_pdf,
+            io.BytesIO(byte_file), download_name=nome_file,
+            mimetype="application/pdf" if anteprima else "application/octet-stream",
+            as_attachment=anteprima is None,
         )
         risposta.cache_control.no_store = True
         risposta.headers["X-Content-Type-Options"] = "nosniff"

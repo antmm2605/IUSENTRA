@@ -38,11 +38,17 @@ def _verifica_pdf(
     from pct.pec_case_identity import document_case_identity_evidence
     from web.services.document_ocr_documento import conta_pagine, riconosci_pagina
     from web.services.document_tools import DocumentToolError
+    from web.services.signed_attachment_preview import pdf_allegato_email
     from .sentenza_riscontro import riscontro_parte_sentenza
 
+    anteprima = pdf_allegato_email(nome, dati)
+    if anteprima is None:
+        return None
+    nome_pdf, dati_pdf = anteprima
+
     try:
-        totale = conta_pagine(dati, nome)
-        prima = riconosci_pagina(dati, nome, 1)
+        totale = conta_pagine(dati_pdf, nome_pdf)
+        prima = riconosci_pagina(dati_pdf, nome_pdf, 1)
     except DocumentToolError:
         return None
     testo = "\n".join(prima.paragraphs)
@@ -52,7 +58,7 @@ def _verifica_pdf(
     riscontro = riscontro_parte_sentenza(testo, fascicolo, cliente)
     if riscontro["conflitto"]:
         return None
-    return SentenzaPec(nome, href, messaggio_href, dati, totale, prima, impronta, riscontro["stato"])
+    return SentenzaPec(nome, href, messaggio_href, dati_pdf, totale, prima, impronta, riscontro["stato"])
 
 
 def iter_sentenze_eml_fascicolo_verificate(
@@ -80,7 +86,7 @@ def iter_sentenze_eml_fascicolo_verificate(
             nome, dati, impronta = allegato["nome"], allegato["data"], allegato["sha256"]
             if impronta_scelta and impronta != impronta_scelta:
                 continue
-            if impronta in uniche or not _nome_sentenza(nome) or not dati.startswith(b"%PDF-"):
+            if impronta in uniche or not _nome_sentenza(nome):
                 continue
             href = f"{base}/allegati-eml/{indice}?impronta={impronta}"
             verificato = _verifica_pdf(fascicolo, nome, dati, href, messaggio["href"], impronta, cliente=cliente)

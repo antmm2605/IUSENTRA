@@ -812,7 +812,7 @@ def sentenza_cliente_http_payload(
                     fonte_allegato = "EML archiviato" if allegato.href.startswith("/fascicoli/") else "PEC"
                     campi = [
                         ("Fascicolo", fascicolo.titolo), ("Provenienza", fonte_allegato),
-                        ("Pagine del PDF", allegato.totale), ("Impronta del PDF", impronta),
+                        ("Pagine del PDF", allegato.totale), ("Impronta dell’allegato originale", impronta),
                     ]
                     if allegato.riscontro_parte == "identificativo":
                         campi.append(("Identificativo della parte", "Conforme all’anagrafica"))

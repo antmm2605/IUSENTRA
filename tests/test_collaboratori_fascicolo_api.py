@@ -206,6 +206,15 @@ def test_lex_condivide_e_revoca_tramite_le_rotte_native(tmp_path: Path, monkeypa
         assert any(campo["label"] == "Data condivisione" for campo in schede[0]["fields"])
         azione = schede[0]["actions"][0]["prompt"]
         assert "collab-1" in json.dumps(chiedi(azione))
+        domanda_id = f"Condividi il fascicolo ID {fascicolo.id} con il collaboratore ID {id_collega} con ruolo"
+        assert "Ruolo non valido" in chiedi(domanda_id + " sconosciuto")["answer"]
+        assert "scadenza non è valida" in chiedi(domanda_id + " lettura fino al 2099-02-31")["answer"]
+        assert "scadenza non può essere nel passato" in chiedi(domanda_id + " lettura fino al 2000-01-01")["answer"]
+        assert "non è disponibile" in chiedi(domanda_id.replace(id_collega, "inesistente") + " lettura")["answer"]
+        assert "non accessibile nello studio attivo" in chiedi(
+            "Mostra i collaboratori del fascicolo ID inesistente",
+        )["answer"]
+        assert id_collega not in accessi()
         domanda_nominativa = f"Condividi il fascicolo id {fascicolo.id} con collega-lex come lettura fino al 2099-01-31"
         payload = chiedi(domanda_nominativa)
         link = payload["lex_unified_chat"]["renderer_blocks"][-1]["items"][1]["href"]

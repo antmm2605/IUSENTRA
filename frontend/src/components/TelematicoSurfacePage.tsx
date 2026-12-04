@@ -4391,7 +4391,7 @@ function AcquisitionWizard({
 
   const checkLocalSigner = async (
     tryStart = false,
-    options: { silent?: boolean; timeoutMs?: number } = {},
+    options: { silent?: boolean; timeoutMs?: number; verifyPstDevice?: boolean } = {},
   ): Promise<BrowserLocalSignerStatus> => {
     if (!localSignerDesktopSupported) {
       const next = {
@@ -4425,9 +4425,6 @@ function AcquisitionWizard({
       try {
         const { payload, ok, transport } = await localSignerBrowserJson(endpoint, undefined, options.timeoutMs || 3500)
         const version = asText(payload.versione || payload.version || payload.local_signer_version)
-        const tokenList = asList(payload.token || payload.tokens)
-        const firstToken = asRecord(tokenList[0])
-        const tokenLabel = asText(firstToken.label || firstToken.manufacturer || firstToken.subject)
         const outdated = Boolean(data.localSigner.latestVersion && version && compareVersions(version, data.localSigner.latestVersion) < 0)
         const reachable = ok && Boolean(payload.ok !== false)
         if (!reachable) {
@@ -4435,6 +4432,32 @@ function AcquisitionWizard({
           continue
         }
         resolvedLocalSignerBrowserRoute = { baseUrl, transport }
+        let tokenLabel = ''
+        let message = outdated
+          ? `Local Signer rilevato su questo PC, ma serve la versione ${data.localSigner.latestVersion}. Aggiorno prima di avviare la ricerca.`
+          : 'Local Signer raggiungibile su questo PC.'
+        if (!outdated && portal === 'pst' && options.verifyPstDevice) {
+          try {
+            const percorso = `/ping${signerCertPreferenceQuery(status)}`
+            const { payload: dispositivo, ok: esito } = await localSignerBrowserJson(
+              localSignerEndpoint(percorso, baseUrl), undefined, LOCAL_SIGNER_PST_STATUS_TIMEOUT_MS,
+            )
+            if (!esito || dispositivo.ok === false) throw new Error('Verifica dispositivo non disponibile')
+            const token = asList(dispositivo.token || dispositivo.tokens)
+            const primo = asRecord(token[0])
+            tokenLabel = asText(primo.label || primo.manufacturer || primo.subject)
+            const certificato = coercePstCertificate(dispositivo)
+            if (certificateMatchesPstPreferences(certificato, asRecord(status.cert_preferences), status)) {
+              message = 'Local Signer raggiungibile. Certificato PST individuato. La sessione si verifica al momento dell’accesso.'
+            } else if (token.length > 0) {
+              message = 'Local Signer raggiungibile. Token rilevato. La disponibilità del certificato PST si verifica al momento dell’accesso.'
+            } else {
+              message = 'Local Signer raggiungibile. Nessun token o certificato PST compatibile rilevato. Controlla il collegamento della smart card e i driver del dispositivo.'
+            }
+          } catch {
+            message = 'Local Signer raggiungibile. Il controllo della smart card non ha restituito un esito. Ripeti la verifica del dispositivo.'
+          }
+        }
         const next = {
         checked: true,
         checking: false,
@@ -4445,9 +4468,7 @@ function AcquisitionWizard({
         tokenLabel,
         baseUrl,
         probeUrls,
-        message: outdated && reachable
-          ? `Local Signer rilevato su questo PC, ma serve la versione ${data.localSigner.latestVersion}. Aggiorno prima di avviare la ricerca.`
-            : 'Local Signer rilevato su questo PC. La ricerca può usare il canale locale autorizzato.',
+        message,
       }
         if (!options.silent) setLocalSigner(next)
         if (outdated && reachable && !options.silent) {
@@ -6712,14 +6733,14 @@ function AcquisitionWizard({
                 <span><strong>Canale</strong>{portalLabel(portal)}</span>
                 <span><strong>Stato</strong>{asText(status.status_text || status.label || status.mode, 'Da verificare')}</span>
                 <span><strong>Local Signer</strong>{localSigner.unsupported ? 'Solo desktop' : localSigner.outdated ? 'Da aggiornare' : localSigner.ok ? 'Rilevato sul PC' : 'Da verificare dal PC'}</span>
-                <button type="button" disabled={localSigner.checking || localSigner.unsupported} onClick={() => checkLocalSigner(false)}>
+                <button type="button" disabled={localSigner.checking || localSigner.unsupported} onClick={() => checkLocalSigner(false, { verifyPstDevice: true })}>
                   <RefreshCw size={15}/> {localSigner.checking ? 'Verifica...' : 'Verifica Local Signer'}
                 </button>
               </div>
               <div className={`iu-tel-local-signer-card ${localSigner.outdated ? 'is-warning' : localSigner.ok ? 'is-ok' : 'is-missing'}`}>
                 <ShieldCheck size={18}/>
                 <div>
-                  <strong>{localSigner.unsupported ? 'Disponibile solo su desktop' : localSigner.outdated ? 'Aggiornamento richiesto' : localSigner.ok ? 'Local Signer pronto' : 'Controllo locale richiesto'}</strong>
+                  <strong>{localSigner.unsupported ? 'Disponibile solo su desktop' : localSigner.outdated ? 'Aggiornamento richiesto' : localSigner.ok ? 'Local Signer raggiungibile' : 'Controllo locale richiesto'}</strong>
                   <span>{localSigner.message}</span>
                   <small>
                     Servizio locale IUSENTRA sul PC in uso
@@ -6730,7 +6751,7 @@ function AcquisitionWizard({
                 </div>
               </div>
               <div className="iu-tel-acq-actions">
-                <button type="button" disabled={localSigner.unsupported} onClick={() => checkLocalSigner(true)}><RefreshCw size={15}/> Avvia e verifica</button>
+                <button type="button" disabled={localSigner.unsupported} onClick={() => checkLocalSigner(true, { verifyPstDevice: true })}><RefreshCw size={15}/> Avvia e verifica</button>
                 {localSigner.unsupported ? null : <button type="button" disabled={localSigner.checking} onClick={updateLocalSignerAutomatically}><Download size={15}/> Aggiorna automaticamente</button>}
                 {localSigner.unsupported ? null : <a href={localSignerInstallHref(data)}><Download size={15}/> Installa o aggiorna</a>}
                 <button type="button" disabled={localSigner.unsupported} onClick={() => setStep(2)}><ArrowRight size={15}/> {isPatAcquisition ? 'Vai alla consegna SIGA' : 'Vai alla ricerca'}</button>

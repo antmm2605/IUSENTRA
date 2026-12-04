@@ -2494,6 +2494,8 @@ def test_react_wizard_pst_verifica_local_signer_dal_browser():
     css_source = Path("frontend/src/components/TelematicoSurfacePage.css").read_text(encoding="utf-8")
     assert "data.localSigner.browserUrl" in source
     assert "/ping?light=1" in source
+    assert 'verifyPstDevice: true' in source
+    assert 'Local Signer raggiungibile. Nessun token o certificato PST compatibile rilevato.' in source
     assert "iusentra-local-signer://restart" in source
     assert "iframe.src = uri" in source
     assert "link.click()" in source

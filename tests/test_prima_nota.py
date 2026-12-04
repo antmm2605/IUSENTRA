@@ -317,6 +317,28 @@ def test_lex_conferma_riconciliazione_solo_su_anteprima_corrente(registro, tmp_p
             azioni = esito["lex_unified_chat"]["renderer_blocks"][-1]["items"]
             return next(azione["prompt"] for azione in azioni if azione.get("requires_confirmation"))
 
+        lotto = [*parcelle, _parcella(pid="P2", totale=1000, numero="RISERVATA")]
+        lotto[-1].id_fascicolo = "F2"
+        senza_fascicoli = {"fatturazione.leggi", "fatturazione.scrivi"}
+        g.utente_corrente.ha_permesso = senza_fascicoli.__contains__
+        assert "Non risultano parcelle pagate" in riconcilia_parcelle_http_payload(
+            "Mostra le parcelle da riconciliare in Prima nota",
+        )["answer"]
+        g.utente_corrente.ha_permesso = lambda scope: scope in {"fatturazione.leggi", "fascicoli.leggi"}
+        assert "non consente di riconciliare" in riconcilia_parcelle_http_payload(
+            "Riconcilia le parcelle pagate in Prima nota",
+        )["answer"]
+        g.utente_corrente.ha_permesso = lambda _: True
+
+        prima = prepara()
+        parcelle[:] = lotto
+        parziale = riconcilia_parcelle_http_payload("Riconcilia le parcelle pagate in Prima nota")
+        assert "RISERVATA" not in repr(parziale)
+        assert not any(blocco["type"] == "actions" for blocco in parziale["lex_unified_chat"]["renderer_blocks"])
+        assert "Il lotto è cambiato" in riconcilia_parcelle_http_payload(prima)["answer"]
+        assert not registro.registro()
+        parcelle[:] = lotto[:1]
+
         obsoleta = prepara()
         parcelle[:] = [_parcella(totale=275)]
         assert "Il lotto è cambiato" in riconcilia_parcelle_http_payload(obsoleta)["answer"]

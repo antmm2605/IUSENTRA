@@ -689,3 +689,15 @@ def test_le_parole_del_testo_nativo_hanno_il_riquadro_esatto_dei_caratteri():
     larghezze = {parola["text"]: parola["width"] for parola in parole}
     # «MMMMMMMM» e' molto piu' largo di quattro volte «il»
     assert larghezze["MMMMMMMM"] > larghezze["il"] * 8
+
+
+def test_pdf_breve_conserva_il_testo_nativo_se_ocr_non_disponibile(monkeypatch):
+    def non_disponibile(*args, **kwargs):
+        raise DocumentToolError("Motore OCR non disponibile")
+
+    monkeypatch.setattr(riconoscimento, "recognize_page", non_disponibile)
+    esito = riconoscimento.riconosci_pagina(_pdf_con_testo(testo="Tribunale di Bari."), "provvedimento.pdf")
+    assert esito.origine == riconoscimento.ORIGINE_TESTO
+    assert "Tribunale di Bari." in " ".join(esito.paragraphs)
+    with pytest.raises(DocumentToolError, match="Motore OCR non disponibile"):
+        riconoscimento.riconosci_pagina(_pdf_senza_testo(), "scansione.pdf")

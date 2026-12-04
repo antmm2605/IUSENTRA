@@ -547,6 +547,38 @@ def _rifinisci(blocchi: Sequence[dict[str, Any]], *, correggi: bool = True) -> t
     return corretti, paragrafi, applicate, riferimenti_del_testo("\n".join(paragrafi))
 
 
+def _risultato_pagina_nativa(sorgente, documento, pagina, indice, numero, parole) -> PaginaRiconosciuta:
+    filetti = _filetti_della_pagina(sorgente, indice)
+    if filetti:
+        # si rileggono le parole con le linee: solo ora si sa che la pagina e' di testo
+        parole = _parole_native(pagina, DPI_RASTERIZZAZIONE / 72.0, filetti)
+    blocchi = analizza_pagina(parole, pagina=numero)
+    blocks, paragrafi, correzioni, riferimenti = _rifinisci(blocchi_con_formato(blocchi, parole), correggi=False)
+    # I tratti si fanno sul testo gia' corretto: le parole si
+    # riabbinano per contenuto, non per posizione.
+    blocks = con_tratti(blocks, parole)
+    _orientamenti_nativi(blocks, pagina)
+    # La posizione nativa è già nel riquadro. Un allineamento dedotto
+    # dalla pagina intera sposterebbe di nuovo celle e colonne strette.
+    for block in blocks:
+        if isinstance(block.get("formato"), dict):
+            block["formato"]["allineamento"] = "sinistra"
+    return PaginaRiconosciuta(
+        numero=numero,
+        origine=ORIGINE_TESTO,
+        pdf=_pagina_pdf(documento, indice),
+        paragraphs=paragrafi,
+        blocks=blocks,
+        figures=[],
+        confidence=1.0,
+        engine="testo del documento",
+        anteprima=anteprima_da_pdf(pagina, DPI_RASTERIZZAZIONE / 72.0),
+        fondo=fondo_grafico_da_pdf(pagina, DPI_RASTERIZZAZIONE / 72.0),
+        correzioni=correzioni,
+        riferimenti=riferimenti,
+    )
+
+
 def riconosci_pagina(
     data: bytes,
     nome: str,
@@ -589,41 +621,20 @@ def riconosci_pagina(
         pagina = documento.load_page(indice)
         parole = _parole_native(pagina, DPI_RASTERIZZAZIONE / 72.0)
         if _caratteri(parole) >= CARATTERI_TESTO_NATIVO_MINIMI:
-            filetti = _filetti_della_pagina(sorgente, indice)
-            if filetti:
-                # si rileggono le parole con le linee: solo ora si sa che la pagina e' di testo
-                parole = _parole_native(pagina, DPI_RASTERIZZAZIONE / 72.0, filetti)
-            blocchi = analizza_pagina(parole, pagina=numero)
-            blocks, paragrafi, correzioni, riferimenti = _rifinisci(blocchi_con_formato(blocchi, parole), correggi=False)
-            # I tratti si fanno sul testo gia' corretto: le parole si
-            # riabbinano per contenuto, non per posizione.
-            blocks = con_tratti(blocks, parole)
-            _orientamenti_nativi(blocks, pagina)
-            # La posizione nativa è già nel riquadro. Un allineamento dedotto
-            # dalla pagina intera sposterebbe di nuovo celle e colonne strette.
-            for block in blocks:
-                if isinstance(block.get("formato"), dict):
-                    block["formato"]["allineamento"] = "sinistra"
-            return PaginaRiconosciuta(
-                numero=numero,
-                origine=ORIGINE_TESTO,
-                pdf=_pagina_pdf(documento, indice),
-                paragraphs=paragrafi,
-                blocks=blocks,
-                figures=[],
-                confidence=1.0,
-                engine="testo del documento",
-                anteprima=anteprima_da_pdf(pagina, DPI_RASTERIZZAZIONE / 72.0),
-                fondo=fondo_grafico_da_pdf(pagina, DPI_RASTERIZZAZIONE / 72.0),
-                correzioni=correzioni,
-                riferimenti=riferimenti,
-            )
+            return _risultato_pagina_nativa(sorgente, documento, pagina, indice, numero, parole)
         immagine = _immagine_pagina(pagina)
+        try:
+            esito = recognize_page(immagine, 0, raddrizza=raddrizza)
+        except DocumentToolError:
+            if not parole:
+                raise
+            return _risultato_pagina_nativa(sorgente, documento, pagina, indice, numero, parole)
+        blocks, paragrafi, correzioni, riferimenti = _rifinisci(esito.blocks)
+        if parole and not any(paragrafo.strip() for paragrafo in paragrafi):
+            return _risultato_pagina_nativa(sorgente, documento, pagina, indice, numero, parole)
     finally:
         documento.close()
 
-    esito = recognize_page(immagine, 0, raddrizza=raddrizza)
-    blocks, paragrafi, correzioni, riferimenti = _rifinisci(esito.blocks)
     return PaginaRiconosciuta(
         numero=numero,
         origine=ORIGINE_OCR,

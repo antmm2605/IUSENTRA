@@ -3919,6 +3919,45 @@ def test_assistente_disabilita_e_riattiva_utente_con_conferma(tmp_path: Path):
         fonte = secondo_fattore["lex_unified_chat"]["renderer_blocks"][-1]
         assert fonte["items"][0]["href"] == "/utenti?stato=secondo-fattore"
 
+        profili = "/api/v1/ui/profili"
+
+        def permessi():
+            nativo = client.get(profili)
+            assert nativo.status_code == 200
+            return next((voce for voce in nativo.get_json()["overrides"] if voce["id"] == account.id), {})
+
+        def proponi_permesso(istruzione):
+            scheda, azioni = chiedi(istruzione)["lex_unified_chat"]["renderer_blocks"]
+            assert {"label": "ID utente", "value": account.id} in scheda["fields"]
+            [azione] = azioni["items"]
+            assert azione["requires_confirmation"]
+            return azione["prompt"]
+
+        concedi = f"Concedi il permesso utenti.leggi all’utente {account.username}"
+        assert "non è riconosciuto" in chiedi(concedi.replace("utenti.leggi", "utenti.inesistente"))["answer"]
+        assert "un solo utente" in chiedi(concedi.replace(account.username, "inesistente"))["answer"]
+        precedente = proponi_permesso(concedi)
+        assert not permessi().get("extraPermissions")
+        nativo = client.post(profili, json={"targetUserId": account.id, "extraPermissions": [],
+                                           "deniedPermissions": ["backup.leggi"]})
+        assert nativo.status_code == 200
+        assert "permessi dell’utente sono cambiati" in chiedi(precedente)["answer"]
+        assert "non è più disponibile" in chiedi(precedente)["answer"]
+        conferma = proponi_permesso(concedi)
+        assert "Permesso aggiornato" in chiedi(conferma)["answer"]
+        assert permessi()["extraPermissions"] == ["utenti.leggi"]
+        assert permessi()["deniedPermissions"] == ["backup.leggi"]
+        assert "ha già la configurazione" in chiedi(concedi)["answer"]
+
+        ripristina = concedi.replace("Concedi", "Ripristina")
+        assert "Permesso aggiornato" in chiedi(proponi_permesso(ripristina))["answer"]
+        assert not permessi()["extraPermissions"]
+        assert permessi()["deniedPermissions"] == ["backup.leggi"]
+        assert "non è più disponibile" in chiedi(conferma)["answer"]
+        nega = f"Nega il permesso agenda.leggi all’utente {account.id}"
+        assert "Permesso aggiornato" in chiedi(proponi_permesso(nega))["answer"]
+        assert permessi()["deniedPermissions"] == ["agenda.leggi", "backup.leggi"]
+
 
 
 
@@ -4653,7 +4692,10 @@ def test_lex_archivia_i_byte_originali_e_controlla_la_sostituzione(tmp_path):
 
     def pdf(testo):
         with fitz.open() as documento:
-            documento.new_page().insert_text((50, 50), testo)
+            pagina = documento.new_page()
+            pagina.insert_text((50, 50), testo)
+            pagina.insert_text((50, 130), "La pagina contiene testo nativo, leggibile senza il riconoscimento ottico.")
+            pagina.insert_text((50, 160), "I riferimenti di collaudo restano identici nelle diverse versioni del PDF.")
             return documento.tobytes()
 
     originale = pdf("Documento originale di collaudo")
@@ -4717,10 +4759,11 @@ def test_lex_archivia_i_byte_originali_e_controlla_la_sostituzione(tmp_path):
         assert client.get(attuale["actions"][0]["href"]).data == aggiornato
         confronto = next(a["prompt"] for a in storica["actions"] if a["label"] == "Confronta con la versione attuale")
         esito = chat(confronto)
+        assert "Confronto del testo estratto" in esito["answer"], esito["answer"]
         modifica, *_ = esito["lex_unified_chat"]["renderer_blocks"]
-        assert {"Prima": "Documento originale di collaudo", "Dopo": "Documento di collaudo aggiornato"} == {
-            riga["label"]: riga["value"] for riga in modifica["fields"]
-        }
+        differenza = {riga["label"]: riga["value"] for riga in modifica["fields"]}
+        assert "Documento originale di collaudo" in differenza["Prima"]
+        assert "Documento di collaudo aggiornato" in differenza["Dopo"]
         confronto_byte = next(a["prompt"] for a in storica["actions"] if "byte per byte" in a["label"])
         diverso = chat(confronto_byte)
         assert "contenuti binari diversi" in diverso["answer"]

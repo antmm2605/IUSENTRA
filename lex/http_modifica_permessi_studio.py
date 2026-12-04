@@ -48,11 +48,13 @@ def modifica_permessi_studio_http_payload(question: str) -> dict | None:
             percorso = percorso_conferma(_AMBITO, conferma[1].casefold())
             try:
                 proposta = json.loads(percorso.read_text(encoding="utf-8"))
+                if proposta["contesto"] != contesto or time.time() - proposta["creato"] > TTL:
+                    return risposta("La conferma non è più valida.")
+                percorso.unlink()
             except FileNotFoundError:
                 return risposta("La conferma non è più disponibile.")
-            if proposta["contesto"] != contesto or time.time() - proposta["creato"] > TTL:
-                return risposta("La conferma non è più valida.")
             dati = proposta["dati"]
+
             def verifica_target(voce):
                 if _configurazione(voce) != proposta["prima"]:
                     return "I permessi dell’utente sono cambiati. Riapri la proposta per vedere la configurazione corrente."
@@ -110,7 +112,8 @@ def modifica_permessi_studio_http_payload(question: str) -> dict | None:
             )],
         }, {
             "type": "actions", "items": [{
-                "label": "Conferma modifica permesso", "prompt": f"Conferma modifica permesso {nonce}",
+                "label": "Conferma modifica permesso", "kind": "mutation", "requires_confirmation": True,
+                "prompt": f"Conferma modifica permesso {nonce}",
             }],
         }])
     except Exception:

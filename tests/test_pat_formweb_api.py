@@ -277,6 +277,32 @@ def test_sezione_solo_per_fascicoli_amministrativi_e_catalogo(tmp_path, monkeypa
         assert client.get("/api/v1/ui/amministrativo/connessione", headers=H).get_json()["raggiungibile"] is False
 
 
+def test_lex_connessione_pat_verifica_le_pagine_pubbliche_del_portale(tmp_path, monkeypatch):
+    from web.services import pat_formweb_azioni
+
+    app = _app(tmp_path)
+    monkeypatch.setattr(pat_formweb_azioni, "_CONNESSIONE", {})
+    casi = [
+        (200, "Verifica la connessione al PAT", True),
+        (503, "Mostra lo stato della connessione al Formweb", False),
+    ]
+    with app.test_client() as client:
+        client.post("/login", data={"username": "admin", "password": "admin"})
+        for stato_modulistica, domanda, raggiungibile in casi:
+            monkeypatch.setattr(
+                pat_formweb_azioni, "_leggi",
+                lambda url, limite: (stato_modulistica, b"") if url.endswith("/env.js") else (200, b"<siga-root>"),
+            )
+            pat_formweb_azioni._CONNESSIONE.clear()
+            nativo = client.get("/api/v1/ui/amministrativo/connessione").get_json()
+            assert nativo["raggiungibile"] is raggiungibile
+            risposta = client.post("/api/assistente/chat", json={"messages": [{"role": "user", "content": domanda}]})
+            assert risposta.status_code == 200
+            testo = risposta.get_data(as_text=True)
+            assert nativo["messaggio"] in testo
+            assert "pagina pubblica di accesso" in testo
+
+
 def test_apertura_fascicolo_amministrativo_imposta_il_procedimento(tmp_path):
     from pct.clienti import GestioneClienti, TipoCliente
     from tests.test_react_shell import _crea_operatore, _login

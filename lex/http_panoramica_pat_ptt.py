@@ -14,6 +14,12 @@ from .formatting.ui_payloads import direct_answer_payload
 from .http_depositi_portale import _scheda, scheda_deposito_pat
 from web.services import pat_formweb_panoramica, ptt_sigit_panoramica
 
+_CONNESSIONE = re.compile(
+    r"\s*(?:verifica|controlla|mostra(?:mi)?)\s+(?:lo stato (?:della |di )?|la )?"
+    r"(?:connessione|raggiungibilità)\s+(?:al |del |con il |con )?(?:portale )?(ptt|sigit|pat|formweb|siga)\s*[.!?]?\s*$",
+    re.I,
+)
+
 _RICHIESTA = re.compile(
     r"\s*(?:mostra(?:mi)?|consulta|elenca|leggi|apri)\s+(?:(?:la|i|il) )?"
     r"(?:panoramica|fascicoli|procedimenti|riepilogo)\s+(pat|formweb|amministrativi|ptt|sigit|tributari)"
@@ -111,7 +117,27 @@ _CATALOGO_TELEMATICO = re.compile(
 _PER_PAGINA = 8
 
 
+def _connessione_portale(question: str, portale: str) -> dict:
+    tributario = portale in {"ptt", "sigit"}
+    query_type = "ptt_connessione" if tributario else "pat_connessione"
+    if not g.get("utente_corrente"):
+        return direct_answer_payload(question, "Accedi allo studio per controllare la connessione.", query_type=query_type)
+
+    from web.services import pat_formweb_azioni, ptt_sigit_azioni
+
+    servizio = ptt_sigit_azioni if tributario else pat_formweb_azioni
+    esito = servizio.connessione()
+    data = f" Verifica del {esito['verificatoIl']}." if esito.get("verificatoIl") else ""
+    testo = (
+        f"{esito['messaggio']}{data} Tempo di risposta {esito['millisecondi']} ms. "
+        "Il controllo riguarda la pagina pubblica di accesso."
+    )
+    return direct_answer_payload(question, testo, query_type=query_type)
+
+
 def panoramica_pat_ptt_http_payload(question: str) -> dict | None:
+    if connessione := _CONNESSIONE.fullmatch(question):
+        return _connessione_portale(question, connessione[1].casefold())
     if catalogo := _CATALOGO_TELEMATICO.fullmatch(question):
         return _catalogo_telematico(question, catalogo[2], tributario=catalogo[1].casefold() in {"ptt", "sigit"})
     procedimento = _PROCEDIMENTO_PAT.fullmatch(question)

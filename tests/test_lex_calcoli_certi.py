@@ -347,3 +347,58 @@ def test_lex_risponde_con_i_dati_dei_calcolatori_specialistici(domanda, strument
     assert esito is not None and esito.tipo == f"calcolatore:{strumento}"
     assert f"/strumenti-legali/?tool={strumento}" in esito.testo
     assert risultato in esito.testo
+
+
+@pytest.mark.parametrize(("strumento", "domanda", "campi", "incompleta"), [
+    (
+        "prestazione_occasionale",
+        "Calcola il netto della prestazione occasionale di 400 euro con committente sostituto d'imposta",
+        {"occ_compenso": 400, "occ_sostituto": "1"},
+        "Calcola il netto della prestazione occasionale di 400 euro",
+    ),
+    (
+        "imu",
+        "Calcola l'IMU della seconda casa A/2 con rendita catastale di 450 euro, aliquota comunale del 1,06%, quota del 50%, per 8 mesi",
+        {"imu_gruppo": "a_non_a10", "imu_rendita": 450, "imu_aliquota": "1.06", "imu_quota": "50",
+         "imu_mesi": "8", "imu_abitazione_principale": "0"},
+        "Calcola l'IMU della seconda casa A/2 con rendita catastale di 450 euro",
+    ),
+    (
+        "imposte_successione",
+        "Calcola l'imposta di successione con coniuge unico erede, quota netta di 1.200.000 euro, senza immobili",
+        {"succ_quota": 1200000, "succ_rapporto": "coniuge_linea_retta", "succ_valore_immobili": "0"},
+        "Calcola l'imposta di successione per un coniuge beneficiario",
+    ),
+    (
+        "usufrutto",
+        "Calcola l'usufrutto vitalizio e la nuda proprietà di un immobile di 170.000 euro, usufruttuario di 68 anni, quota del 50%",
+        {"usu_valore_piena": 170000, "usu_eta": "68", "usu_quota_perc": 50},
+        "Calcola l'usufrutto vitalizio e la nuda proprietà per un immobile di 170.000 euro",
+    ),
+    (
+        "acconto_imposte",
+        "Calcola l'acconto IRPEF per un contribuente non soggetto ISA con rigo differenza di 840 euro",
+        {"acc_rigo_differenza": 840, "acc_imposta": "irpef", "acc_isa": "0"},
+        "Calcola l'acconto IRPEF con rigo differenza di 840 euro",
+    ),
+    (
+        "prescrizione_penale",
+        "Calcola la prescrizione penale di un delitto con pena massima di 8 anni consumato il 16/09/2020 senza sospensioni o interruzioni",
+        {"presc_data_fatto": "2020-09-16", "presc_massimo_edittale_anni": "8", "presc_ergastolo": "0",
+         "presc_contravvenzione": "0", "presc_raddoppio": "0", "presc_giorni_sospensione": "0",
+         "presc_coeff_interruzione": "1"},
+        "Calcola la prescrizione penale di un delitto consumato il 16/09/2020",
+    ),
+], ids=["occasionale", "imu", "successione", "usufrutto", "acconto", "prescrizione"])
+def test_lex_dati_da_domanda_e_risultato_del_calcolatore_nativo(strumento, domanda, campi, incompleta):
+    from lex.calcoli_certi.presentazione import righe_sintetiche
+
+    gestore = GestioneStrumentiLegali()
+    risultato = getattr(gestore, TOOL_METHODS[strumento])(campi)
+    attese = [riga for riga in righe_sintetiche(risultato) if riga.strip()]
+    assert attese
+    esito = risposta_certa(domanda)
+    assert esito is not None and esito.tipo == f"calcolatore:{strumento}"
+    assert all(riga in esito.testo for riga in attese)
+    mancano_dati = risposta_certa(incompleta)
+    assert mancano_dati is not None and mancano_dati.tipo == f"calcolatore_dati_mancanti:{strumento}"

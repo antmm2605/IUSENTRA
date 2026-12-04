@@ -34,6 +34,12 @@ def test_archivia_pec_originale_dopo_conferma_monouso(tmp_path, monkeypatch):
         session["tenant_slug"] = "test"
         g.utente_corrente = SimpleNamespace(id="1", ha_permesso=lambda _: True)
         richiesta = f"Archivia la PEC audit ID {pec['id']} nel fascicolo ID {fascicolo.id}"
+        assert "un solo fascicolo visibile" in archivia_pec_http_payload(
+            richiesta.replace(fascicolo.id, "inesistente"),
+        )["answer"]
+        assert "PEC o la conferma non è più disponibile" in archivia_pec_http_payload(
+            richiesta.replace(pec["id"], "inesistente"),
+        )["answer"]
         assert repo.save_to_fascicolo(pec["id"], fascicolo_id=fascicolo.id, expected_mime_sha256="errato")["ok"] is False
         proposta = archivia_pec_http_payload(richiesta)["lex_unified_chat"]["renderer_blocks"][0]
         assert proposta["title"] == "PEC di prova"
@@ -344,6 +350,13 @@ def test_riscontro_pec_distingue_ufficio_con_rg_uguale():
         "conflitti": ["Ufficio giudiziario discordante"],
     }
 
+    for parziale, messaggio in (
+        ({"numero_rg": "10/2026"}, "RG coincidente. Ufficio giudiziario da verificare"),
+        ({"ufficio": "Tribunale di Palmi"}, "Ufficio giudiziario coincidente. RG da verificare"),
+    ):
+        riscontro = _riscontro_fascicolo_pec({"parsed": {"procedural_profile": parziale}}, fascicolo)
+        assert riscontro["esito"] == messaggio
+        assert riscontro["conflitti"] == []
     profilo["ufficio"] = "Tribunale di Palmi"
     assert "RG e ufficio giudiziario coincidono" in _riscontro_fascicolo_pec(dettaglio, fascicolo)["esito"]
     dettaglio["message"] = {"linked_fascicolo_id": "F2"}

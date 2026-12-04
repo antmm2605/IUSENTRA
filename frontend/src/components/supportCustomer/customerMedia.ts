@@ -11,7 +11,7 @@ import type { SupportConsent } from './types'
 /**
  * acquireMedia() dello script legacy: consenso allo schermo obbligatorio,
  * microfono facoltativo con avvio senza audio se negato, schermo dal browser
- * (getDisplayMedia) e, in mancanza, agente locale (Local Signer / IUSENTRA Assistenza).
+ * (getDisplayMedia) oppure desktop tramite agente locale, su scelta esplicita.
  */
 
 export type CustomerMediaStreams = {
@@ -23,6 +23,7 @@ export type CustomerMediaStreams = {
 
 type AcquireOptions = {
   consent: SupportConsent
+  shareDesktop: boolean
   micMuted: boolean
   relay: AgentScreenRelay
   /** Sessione avviata e non chiusa: serve a segnalare l'interruzione dal browser. */
@@ -34,8 +35,7 @@ type AcquireOptions = {
 
 export const SCREEN_CONSENT_REQUIRED_MESSAGE = 'Per continuare devi autorizzare la condivisione schermo.'
 export const SCREEN_SHARE_UNAVAILABLE_MESSAGE =
-  'Condivisione schermo non disponibile. Consenti la condivisione quando il browser la richiede, '
-  + "oppure usa Local Signer aggiornato o l'agente IUSENTRA Assistenza per il controllo completo del PC."
+  'Condivisione schermo non disponibile. Ripeti la scelta nel browser o avvia la condivisione del desktop.'
 
 async function acquireMicrophone(options: AcquireOptions): Promise<{ micStream: MediaStream | null; tracks: MediaStreamTrack[] }> {
   if (!options.consent.audio) {
@@ -78,10 +78,8 @@ async function acquireBrowserScreen(options: AcquireOptions): Promise<MediaStrea
     })
     return screenStream
   } catch (displayError) {
-    // Richiesta annullata o non consentita dal browser: si prova l'agente locale.
-    console.warn('getDisplayMedia non disponibile, provo agente locale.', displayError)
     if (errorName(displayError) === 'NotAllowedError') {
-      options.onNotice("Condivisione schermo dal browser annullata: provo l'agente locale se installato.")
+      options.onNotice('Condivisione schermo dal browser annullata.')
     }
     return null
   }
@@ -90,10 +88,9 @@ async function acquireBrowserScreen(options: AcquireOptions): Promise<MediaStrea
 export async function acquireCustomerMedia(options: AcquireOptions): Promise<CustomerMediaStreams> {
   if (!options.consent.screen) throw new Error(SCREEN_CONSENT_REQUIRED_MESSAGE)
 
+  const screenStream = options.shareDesktop ? null : await acquireBrowserScreen(options)
+  if (!screenStream && !options.shareDesktop) throw new Error(SCREEN_SHARE_UNAVAILABLE_MESSAGE)
   const { micStream, tracks: audioTracks } = await acquireMicrophone(options)
-
-  // 1) Percorso primario: condivisione nativa del browser, lo schermo viaggia in WebRTC.
-  const screenStream = await acquireBrowserScreen(options)
   if (screenStream) {
     options.onStatus('Schermo condiviso')
     return {
@@ -103,7 +100,6 @@ export async function acquireCustomerMedia(options: AcquireOptions): Promise<Cus
     }
   }
 
-  // 2) Fallback: Local Signer o agente locale IUSENTRA Assistenza (fotogrammi sul canale realtime).
   try {
     await options.relay.start()
     return {
@@ -112,8 +108,8 @@ export async function acquireCustomerMedia(options: AcquireOptions): Promise<Cus
       screenStream: null,
     }
   } catch (agentError) {
-    console.error('Né condivisione browser né agente locale disponibili.', agentError)
+    console.error('Condivisione desktop non disponibile.', agentError)
     stopStream(micStream)
-    throw new Error(SCREEN_SHARE_UNAVAILABLE_MESSAGE)
+    throw new Error('Condivisione del desktop non disponibile. Verifica che il componente IUSENTRA Assistenza sia attivo.')
   }
 }

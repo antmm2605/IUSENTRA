@@ -104,7 +104,7 @@ export default function SupportOperatorRoom({
           <span className={`badge ${clientConnected ? 'bg-success' : 'bg-secondary'}`} id="peerBadge">
             {clientConnected ? 'Cliente collegato' : 'Cliente non collegato'}
           </span>
-          <span className="badge bg-secondary" id="remoteControlBadge">Controllo PC non attivo</span>
+          <span className="badge bg-secondary" id="remoteControlBadge" role="status">Controllo PC non attivo</span>
         </div>
         <div className="iu-support-operator__actions">
           <button className="iu-support-button iu-support-button--primary" id="joinBtn" type="button" disabled={closed}>
@@ -137,7 +137,7 @@ export default function SupportOperatorRoom({
         <div className="support-room__screen support-room__screen--operator" id="remoteScreen">
           <video id="remoteVideo" autoPlay playsInline />
           <audio id="remoteAudio" autoPlay />
-          <img id="remoteAgentFrame" className="support-room__agent-frame d-none" alt="Schermo cliente condiviso tramite Local Signer o agente locale" />
+          <img id="remoteAgentFrame" className="support-room__agent-frame d-none" alt="Schermo condiviso dal cliente" />
           <div className="support-room__screen-empty" id="remoteVideoFallback">
             <Monitor size={34} />
             <span>In attesa dello schermo cliente. Appena il cliente avvia l'assistenza vedrai qui il suo desktop.</span>
@@ -157,7 +157,7 @@ export default function SupportOperatorRoom({
               {iconNode(<Copy size={15} />)}<span>Copia</span>
             </button>
           </div>
-          <p>Il controllo del PC richiede consenso separato del cliente e Local Signer aggiornato o agente IUSENTRA Assistenza.</p>
+          <p>Per usare mouse e tastiera, il cliente deve scegliere «Condividi desktop» e autorizzare il controllo.</p>
         </article>
 
         <article className="iu-support-panel iu-support-panel--control">
@@ -165,10 +165,10 @@ export default function SupportOperatorRoom({
             {iconNode(<MousePointer2 size={17} />)}
             <span>Controllo PC</span>
           </div>
-          <p id="remoteControlHint">Dopo l'approvazione: clic sinistro, clic destro, doppio clic sul video, testo e tasti rapidi.</p>
+          <p id="remoteControlHint">Dopo l’approvazione puoi fare clic sul desktop condiviso, digitare testo e usare i tasti rapidi.</p>
           <div className="iu-support-control-grid">
-            <input className="iu-support-input" id="remoteControlText" placeholder="Testo da digitare sul PC cliente" />
-            <button className="iu-support-button iu-support-button--primary" id="sendRemoteTextBtn" type="button">
+            <input className="iu-support-input" id="remoteControlText" aria-label="Testo per il PC del cliente" placeholder="Testo da digitare sul PC cliente" disabled />
+            <button className="iu-support-button iu-support-button--primary" id="sendRemoteTextBtn" type="button" disabled>
               {iconNode(<Keyboard size={15} />)}<span>Digita</span>
             </button>
           </div>
@@ -183,7 +183,7 @@ export default function SupportOperatorRoom({
               ['ArrowDown', 'Giù'],
               ['ArrowRight', 'Destra'],
             ].map(([key, label]) => (
-              <button className="iu-support-button iu-support-button--compact" type="button" data-remote-key={key} key={key}>
+              <button className="iu-support-button iu-support-button--compact" type="button" data-remote-key={key} key={key} disabled>
                 {label}
               </button>
             ))}

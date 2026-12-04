@@ -123,7 +123,7 @@
   }
 
   function updateControlUi() {
-    const active = Boolean(controlApproved && clientConnected && !sessionClosed);
+    const active = remoteInputAllowed();
     remoteScreen?.classList.toggle("support-room__screen--control-enabled", active);
     remoteControls().forEach((item) => {
       item.disabled = !active || remoteCommandBusy;
@@ -144,10 +144,10 @@
       }
     }
     if (requestAdvancedBtn) {
-      requestAdvancedBtn.disabled = sessionClosed || controlApproved || controlRequested;
-      requestAdvancedBtn.textContent = controlApproved
-        ? (clientConnected ? "Controllo PC attivo" : "In attesa cliente")
-        : "Richiedi controllo PC";
+      const desktopVisible = Boolean(remoteDisplayedRect());
+      requestAdvancedBtn.disabled = sessionClosed || controlApproved || controlRequested || !desktopVisible;
+      requestAdvancedBtn.textContent = active ? "Controllo PC attivo"
+        : (desktopVisible ? "Richiedi controllo PC" : "In attesa del desktop");
     }
   }
 
@@ -215,6 +215,17 @@
       setStatus(session.status_label || "Sessione aggiornata");
       setPeer(Boolean(session.presence && session.presence.client));
       controlRequested = Boolean(session.advanced_control_requested);
+      if (controlApproved && !session.advanced_control_approved && remoteFrameMeta) {
+        remoteFrameMeta = null;
+        if (remoteAgentFrame) {
+          remoteAgentFrame.classList.add("d-none");
+          remoteAgentFrame.removeAttribute("src");
+        }
+        if (remoteVideoFallback) {
+          remoteVideoFallback.textContent = "Condivisione del desktop terminata dal cliente.";
+          remoteVideoFallback.classList.remove("d-none");
+        }
+      }
       controlApproved = Boolean(session.advanced_control_approved);
       updateControlUi();
       if (session.status === "closed") {
@@ -364,6 +375,7 @@
           remoteVideo.srcObject = null;
         }
         remoteVideoFallback?.classList.add("d-none");
+        updateControlUi();
         setStatus("Schermo cliente visibile");
         return;
       }
@@ -380,6 +392,7 @@
         ws.send(JSON.stringify({ type: "answer", sdp: peer.localDescription }));
         if (remoteVideo) remoteVideo.classList.remove("d-none");
         remoteAgentFrame?.classList.add("d-none");
+        updateControlUi();
         return;
       }
       if (message.type === "answer") {
@@ -471,7 +484,7 @@
   }
 
   async function requestAdvanced() {
-    if (sessionClosed || controlApproved || controlRequested) return;
+    if (sessionClosed || controlApproved || controlRequested || !remoteDisplayedRect()) return;
     try {
       await fetchJson(apiUrl("/escalation"), { method: "POST", body: JSON.stringify({ action: "request" }) });
       controlRequested = true;
@@ -565,8 +578,8 @@
   }
 
   function sendRemoteCommand(command) {
-    if (sessionClosed || !controlApproved) {
-      setStatus("Controllo PC non ancora approvato dal cliente");
+    if (!remoteInputAllowed()) {
+      setStatus("Il controllo richiede il desktop condiviso e il consenso del cliente");
       return;
     }
     if (!ws || ws.readyState !== WebSocket.OPEN) {
@@ -582,7 +595,7 @@
 
   function flushRemoteCommandQueue() {
     if (remoteCommandBusy || !remoteCommandQueue.length) return;
-    if (sessionClosed || !controlApproved || !ws || ws.readyState !== WebSocket.OPEN) {
+    if (!remoteInputAllowed() || !ws || ws.readyState !== WebSocket.OPEN) {
       remoteCommandQueue.splice(0, remoteCommandQueue.length);
       remoteCommandBusy = false;
       remoteCommandInFlight = null;
@@ -635,24 +648,18 @@
     remoteControlText.value = "";
   }
 
+  function remoteInputAllowed() {
+    return Boolean(controlApproved && clientConnected && !sessionClosed && remoteDisplayedRect());
+  }
+
   function remoteDisplayedRect() {
-    if (!remoteScreen) return null;
+    if (!remoteScreen || !remoteAgentFrame || remoteAgentFrame.classList.contains("d-none")) return null;
     const rect = remoteScreen.getBoundingClientRect();
     if (!rect.width || !rect.height) return null;
 
-    let sourceWidth = 0;
-    let sourceHeight = 0;
-    if (remoteAgentFrame && !remoteAgentFrame.classList.contains("d-none")) {
-      sourceWidth = Number(remoteFrameMeta?.width || remoteAgentFrame.naturalWidth || 0);
-      sourceHeight = Number(remoteFrameMeta?.height || remoteAgentFrame.naturalHeight || 0);
-    } else if (remoteVideo && !remoteVideo.classList.contains("d-none")) {
-      sourceWidth = Number(remoteVideo.videoWidth || 0);
-      sourceHeight = Number(remoteVideo.videoHeight || 0);
-    }
-
-    if (!sourceWidth || !sourceHeight) {
-      return { left: rect.left, top: rect.top, width: rect.width, height: rect.height };
-    }
+    const sourceWidth = Number(remoteFrameMeta?.width || 0);
+    const sourceHeight = Number(remoteFrameMeta?.height || 0);
+    if (sourceWidth <= 0 || sourceHeight <= 0 || !remoteAgentFrame.naturalWidth) return null;
 
     const sourceRatio = sourceWidth / sourceHeight;
     const containerRatio = rect.width / rect.height;
@@ -679,9 +686,10 @@
     if (!remoteScreen) return;
     event.preventDefault();
     const rect = remoteDisplayedRect();
-    if (!rect.width || !rect.height) return;
-    const xRatio = Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width));
-    const yRatio = Math.max(0, Math.min(1, (event.clientY - rect.top) / rect.height));
+    if (!rect) return;
+    const xRatio = (event.clientX - rect.left) / rect.width;
+    const yRatio = (event.clientY - rect.top) / rect.height;
+    if (xRatio < 0 || xRatio >= 1 || yRatio < 0 || yRatio >= 1) return;
     sendRemoteCommand({
       action,
       button,
@@ -734,6 +742,8 @@
     syncOperatorMicUi();
   });
   requestAdvancedBtn?.addEventListener("click", requestAdvanced);
+  remoteAgentFrame?.addEventListener("load", updateControlUi);
+  remoteAgentFrame?.addEventListener("error", updateControlUi);
   closeBtn?.addEventListener("click", closeSession);
   sendBtn?.addEventListener("click", sendChat);
   copyLinkBtn?.addEventListener("click", copyLink);

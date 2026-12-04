@@ -8,6 +8,7 @@ type ConsentPanelProps = {
   remoteAudioRef: (element: HTMLAudioElement | null) => void
   onConsentChange: (key: keyof SupportConsent, value: boolean) => void
   onStart: () => void
+  onStartDesktop: () => void
   onStop: () => void
   onToggleMic: () => void
 }
@@ -26,7 +27,7 @@ function StartIcon({ kind }: { kind: StartButtonView['kind'] }) {
   return <Hourglass size={16} aria-hidden="true" />
 }
 
-export function ConsentPanel({ state, remoteAudioRef, onConsentChange, onStart, onStop, onToggleMic }: ConsentPanelProps) {
+export function ConsentPanel({ state, remoteAudioRef, onConsentChange, onStart, onStartDesktop, onStop, onToggleMic }: ConsentPanelProps) {
   const closed = state.sessionClosed
   const start = startButtonView(state)
   const startTone = start.kind === 'active' ? 'success' : start.kind === 'ready' ? 'primary' : 'neutral'
@@ -52,7 +53,7 @@ export function ConsentPanel({ state, remoteAudioRef, onConsentChange, onStart, 
         ))}
       </fieldset>
       <p className="iu-support-customer__hint" id="consentHint">
-        I consensi si registrano quando premi Avvia assistenza. La condivisione dello schermo è necessaria per procedere.
+        Puoi scegliere cosa mostrare dal browser. Per consentire all&apos;operatore di usare mouse e tastiera, condividi tutti i monitor con «Condividi desktop». Il controllo richiede una conferma separata.
       </p>
       <div className="iu-support-customer__actions">
         <Button
@@ -68,6 +69,12 @@ export function ConsentPanel({ state, remoteAudioRef, onConsentChange, onStart, 
           <StartIcon kind={start.kind} />
           <span>{start.label}</span>
         </Button>
+        {!state.supportStarted && !closed && (
+          <Button type="button" tone="neutral" disabled={start.disabled} aria-describedby="consentHint" onClick={onStartDesktop}>
+            <Monitor size={16} aria-hidden="true" />
+            <span>Condividi desktop</span>
+          </Button>
+        )}
         <Button
           id="customerMuteMicBtn"
           type="button"

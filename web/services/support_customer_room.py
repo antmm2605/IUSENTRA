@@ -1,9 +1,7 @@
 """Stanza cliente dell'assistenza remota (``/support/join/<token>``).
 
-Costruisce il bootstrap della stanza e decide la resa: pagina React
-(``support/customer_room_react.html`` -> ``SupportCustomerRoom.tsx``) oppure,
-con ``?_legacy=1``, la vista classica (``support/customer_room.html`` +
-``static/js/support_customer_room.js``) finché resta in servizio.
+Costruisce il bootstrap della stanza React
+(``support/customer_room_react.html`` -> ``SupportCustomerRoom.tsx``).
 
 Il cliente riceve solo il proprio token (``client_token``) e una vista ridotta
 della sessione: nessun token o link dell'operatore, nessuna nota interna.
@@ -41,7 +39,7 @@ def _local_signer_latest_version() -> str:
 
 
 def build_customer_room_bootstrap(row: dict[str, Any]) -> dict[str, Any]:
-    """Dati di avvio della stanza cliente (stessi campi della vista classica)."""
+    """Dati di avvio della stanza cliente."""
     return {
         "publicId": row["public_id"],
         "role": "client",

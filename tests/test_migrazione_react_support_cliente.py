@@ -1,10 +1,8 @@
 """Migrazione React della stanza cliente dell'assistenza remota (/support/join/<token>).
 
 Verifica che la pagina servita di default sia la radice React con il bootstrap
-del solo cliente, che la vista classica resti raggiungibile con ``?_legacy=1``,
-che le intestazioni di sicurezza (Permissions-Policy per schermo e microfono,
-CSP con nonce) valgano per entrambe e che i sorgenti React coprano i
-comportamenti dello script legacy ``web/static/js/support_customer_room.js``.
+del solo cliente anche con i vecchi link ``?_legacy=1`` e che restino applicate
+le intestazioni di sicurezza per schermo, microfono e CSP con nonce.
 """
 
 from __future__ import annotations
@@ -114,7 +112,7 @@ def test_stanza_cliente_react_servita_con_bootstrap_del_solo_cliente(tmp_path: P
     assert sessione["presence"] == {"client": False, "operator": False}
 
 
-def test_stanza_cliente_vista_classica_con_legacy(tmp_path: Path):
+def test_stanza_cliente_vecchio_link_usa_react(tmp_path: Path):
     app, superadmin, _, _ = _seed_runtime(tmp_path)
     with app.test_client() as client:
         payload = _create_session(client, superadmin)
@@ -122,9 +120,8 @@ def test_stanza_cliente_vista_classica_con_legacy(tmp_path: Path):
 
     html = response.get_data(as_text=True)
     assert response.status_code == 200
-    assert "support-customer-react-root" not in html
-    assert 'id="startBtn" type="button" disabled' in html
-    assert "js/support_customer_room.js" in html
+    assert "support-customer-react-root" in html
+    assert "js/support_customer_room.js" not in html
     assert 'id="support-customer-bootstrap" type="application/json"' in html
 
 
@@ -227,15 +224,16 @@ def test_entry_react_monta_la_stanza_cliente_in_modo_pigro():
     assert 'data-support-customer-room="1"' in template
 
 
-def test_sorgenti_react_coprono_i_comportamenti_legacy():
+def test_sorgenti_react_coprono_i_comandi_della_stanza_cliente():
     sources = _customer_sources()
-    # Condivisione schermo: browser prima, agente locale come riserva.
+    # Il desktop va scelto esplicitamente.
     for snippet in (
         "getDisplayMedia",
         "getUserMedia({ audio: true, video: false })",
         "frameRate: { ideal: 15, max: 30 }",
         "Per continuare devi autorizzare la condivisione schermo.",
-        "Condivisione schermo dal browser annullata: provo l'agente locale se installato.",
+        "Condivisione schermo dal browser annullata.",
+        "Condividi desktop",
         "Hai interrotto la condivisione dello schermo.",
         "Microfono non autorizzato o non disponibile sul PC: assistenza avviata senza audio.",
         "Microfono non disponibile: assistenza avviata senza audio.",
@@ -271,14 +269,14 @@ def test_sorgenti_react_coprono_i_comportamenti_legacy():
         "visibilitychange",
         "fullscreenchange",
         "beforeunload",
-        # Testi del template legacy
-        "Assistenza remota con consenso esplicito",
+        # Testi della stanza React
+        "Assistenza remota protetta",
         "Richiesta visualizzata dal SUPERADMIN",
         "Autorizzo la condivisione dello schermo",
         "Autorizzo il microfono",
         "Autorizzo la chat tecnica",
-        "Richiesta controllo remoto del PC",
-        "Local Signer aggiornato o l&apos;agente IUSENTRA Assistenza",
+        "Richiesta di controllo del PC",
+        "Revoca il controllo",
         "Sessione conclusa",
     ):
         assert snippet in sources, snippet

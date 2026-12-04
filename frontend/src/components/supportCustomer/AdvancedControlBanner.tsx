@@ -13,23 +13,22 @@ type AdvancedControlBannerProps = {
 export function AdvancedControlBanner({ state, onApprove, onReject }: AdvancedControlBannerProps) {
   if (!advancedBannerVisible(state)) return null
   return (
-    <section className="iu-support-customer__panel iu-support-customer__advanced" id="advancedBanner" aria-labelledby="advancedBannerTitle" role="region">
+    <section className={`iu-support-customer__panel iu-support-customer__advanced${state.advancedActive ? ' iu-support-customer__advanced--active' : ''}`} id="advancedBanner" aria-labelledby="advancedBannerTitle" role="region">
       <h2 className="iu-support-customer__panel-title" id="advancedBannerTitle">
         <ShieldAlert size={17} aria-hidden="true" />
-        <span>Richiesta controllo remoto del PC</span>
+        <span>{state.advancedActive ? 'Controllo del PC attivo' : 'Richiesta di controllo del PC'}</span>
       </h2>
       <p className="iu-support-customer__text-muted">
-        L&apos;operatore ha chiesto il controllo del mouse e della tastiera su questo PC. Approva solo se hai avviato Local Signer aggiornato o l&apos;agente IUSENTRA Assistenza e vuoi consentire il controllo diretto.
-      </p>
-      <p className="iu-support-customer__hint">
-        Puoi revocare il controllo in qualsiasi momento con Termina sessione. La sola visualizzazione dello schermo funziona già dal browser, senza agente.
+        {state.advancedActive
+          ? 'L’operatore può usare il mouse e la tastiera. Puoi revocare il controllo e tenere aperta la chat.'
+          : 'L’operatore chiede di usare il mouse e la tastiera. Consenti il controllo solo se riconosci chi ti sta assistendo.'}
       </p>
       <div className="iu-support-customer__actions">
-        <Button id="approveAdvancedBtn" type="button" tone="primary" disabled={state.advancedBusy} aria-busy={state.advancedBusy} onClick={onApprove}>
-          Approva
-        </Button>
-        <Button id="rejectAdvancedBtn" type="button" tone="neutral" disabled={state.advancedBusy} onClick={onReject}>
-          Rifiuta
+        {!state.advancedActive && <Button id="approveAdvancedBtn" type="button" tone="primary" disabled={state.advancedBusy} aria-busy={state.advancedBusy} onClick={onApprove}>
+          Consenti il controllo
+        </Button>}
+        <Button id="rejectAdvancedBtn" type="button" tone={state.advancedActive ? 'danger' : 'neutral'} disabled={state.advancedBusy} onClick={onReject}>
+          {state.advancedActive ? 'Revoca il controllo' : 'Rifiuta'}
         </Button>
       </div>
     </section>

@@ -20,9 +20,9 @@ export function CustomerHero({ state, onToggleFullscreen, onToggleCompactChat }:
           <p className="iu-support-customer__subtitle">Assistenza remota protetta</p>
         </div>
       </div>
-      <h1 className="iu-support-customer__title">Assistenza remota con consenso esplicito</h1>
+      <h1 className="iu-support-customer__title">Assistenza remota IUSENTRA</h1>
       <p className="iu-support-customer__text">
-        Il SUPERADMIN dello studio può vedere solo lo schermo e l&apos;audio che autorizzi qui. La sessione resta cifrata, tracciata e chiudibile in qualsiasi momento.
+        Scegli cosa condividere con l’operatore. Se chiede di usare mouse e tastiera, potrai decidere qui e revocare il consenso in qualsiasi momento.
       </p>
       <div className="iu-support-customer__badges">
         <span className="iu-badge iu-badge--neutral" id="statusBadge" role="status" aria-live="polite">

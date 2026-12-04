@@ -242,6 +242,8 @@ def build_support_event_story(
         return f"{nome} ha approvato il controllo remoto del PC cliente."
     if event == "advanced_control_rejected":
         return f"{nome} ha rifiutato il controllo remoto del PC cliente."
+    if event == "advanced_control_revoked":
+        return f"{nome} ha revocato il controllo remoto del PC cliente."
     if event == "advanced_control_reset":
         return f"{nome} ha azzerato la richiesta di controllo remoto del PC cliente."
     if event == "note_updated":
@@ -651,6 +653,9 @@ class SupportPcAgentRequestHandler(BaseHTTPRequestHandler):
         self._send_json({"ok": False, "error": "Endpoint non trovato."}, HTTPStatus.NOT_FOUND)
 
     def do_POST(self) -> None:  # noqa: N802
+        if not _support_pc_allowed_origin(self.headers.get("Origin", "")):
+            self._send_json({"ok": False, "error": "Origine assistenza non autorizzata."}, HTTPStatus.FORBIDDEN)
+            return
         path = self.path.split("?", 1)[0]
         try:
             payload = self._read_json()
@@ -690,15 +695,38 @@ class SupportPcAgentRequestHandler(BaseHTTPRequestHandler):
             self._send_json({"ok": False, "error": exc.__class__.__name__}, HTTPStatus.INTERNAL_SERVER_ERROR)
 
     def log_message(self, fmt: str, *args: object) -> None:
-        sys.stderr.write(f"[{SUPPORT_PC_AGENT_NAME}] {self.address_string()} - {fmt % args}\n")
+        if sys.stderr is not None:
+            sys.stderr.write(f"[{SUPPORT_PC_AGENT_NAME}] {self.address_string()} - {fmt % args}\n")
 
 
-def run_support_pc_agent(host: str = SUPPORT_PC_AGENT_DEFAULT_HOST, port: int = SUPPORT_PC_AGENT_DEFAULT_PORT) -> None:
+def run_support_pc_agent(
+    host: str = SUPPORT_PC_AGENT_DEFAULT_HOST,
+    port: int = SUPPORT_PC_AGENT_DEFAULT_PORT,
+    *,
+    parent_pid: int | None = None,
+) -> None:
     global SUPPORT_PC_AGENT_BROWSER_POLICY_STATUS
-    SUPPORT_PC_AGENT_BROWSER_POLICY_STATUS = ensure_support_pc_browser_loopback_policies()
-    httpd = ThreadingHTTPServer((host, port), SupportPcAgentRequestHandler)
-    print(f"{SUPPORT_PC_AGENT_NAME} in ascolto su http://{host}:{port}", flush=True)
-    httpd.serve_forever()
+    with ThreadingHTTPServer((host, port), SupportPcAgentRequestHandler) as httpd:
+        if parent_pid is None:
+            SUPPORT_PC_AGENT_BROWSER_POLICY_STATUS = ensure_support_pc_browser_loopback_policies()
+        else:
+            SUPPORT_PC_AGENT_BROWSER_POLICY_STATUS = {"ok": True, "mode": "native_window"}
+            kernel32 = ctypes.windll.kernel32
+            kernel32.OpenProcess.restype = ctypes.c_void_p
+            parent = kernel32.OpenProcess(0x00100000, False, parent_pid)
+            if not parent:
+                raise RemoteControlError("Finestra IUSENTRA di avvio non disponibile.")
+
+            def stop_with_window() -> None:
+                try:
+                    kernel32.WaitForSingleObject(ctypes.c_void_p(parent), 0xFFFFFFFF)
+                    httpd.shutdown()
+                finally:
+                    kernel32.CloseHandle(ctypes.c_void_p(parent))
+
+            threading.Thread(target=stop_with_window, daemon=True).start()
+        print(f"{SUPPORT_PC_AGENT_NAME} in ascolto su http://{host}:{port}", flush=True)
+        httpd.serve_forever()
 
 
 def support_pc_agent_self_test() -> int:
@@ -737,10 +765,13 @@ def support_pc_agent_main(argv: list[str] | None = None) -> int:
     parser.add_argument("--host", default=SUPPORT_PC_AGENT_DEFAULT_HOST)
     parser.add_argument("--port", type=int, default=SUPPORT_PC_AGENT_DEFAULT_PORT)
     parser.add_argument("--self-test", action="store_true")
+    parser.add_argument("--parent-pid", type=int)
     args = parser.parse_args(argv)
     if args.self_test:
         return support_pc_agent_self_test()
-    run_support_pc_agent(args.host, args.port)
+    if args.parent_pid is not None and (not _support_pc_is_windows() or args.parent_pid <= 0):
+        parser.error("Il processo di avvio deve appartenere a una finestra Windows.")
+    run_support_pc_agent(args.host, args.port, parent_pid=args.parent_pid)
     return 0
 
 

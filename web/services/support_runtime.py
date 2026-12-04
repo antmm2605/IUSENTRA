@@ -598,9 +598,10 @@ def register_support_websocket(app) -> None:
             if not row.get("started_at"):
                 repo.update_session(
                     public_id,
+                    require_open=True,
                     started_at=datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
                 )
-            repo.update_session(public_id, status="active")
+            repo.update_session(public_id, require_open=True, status="active")
             if role == "operator":
                 safe_support_send(ws, {"type": "start_offer"})
             elif other_ws:
@@ -633,6 +634,15 @@ def register_support_websocket(app) -> None:
                     safe_support_send(ws, {"type": "pong"})
                     continue
 
+                if msg_type == "remote_control":
+                    session = repo.get_session_by_public_id(public_id) if role == "operator" else None
+                    if not session or session.get("status") == "closed" or not session.get("advanced_control_approved"):
+                        safe_support_send(ws, {
+                            "type": "remote_control_ack", "id": message.get("id"), "ok": False,
+                            "error": "Controllo PC non autorizzato.",
+                        })
+                        continue
+
                 if msg_type in {"offer", "answer", "ice", "chat", "screen_frame", "remote_control", "remote_control_ack"}:
                     if target_ws:
                         safe_support_send(target_ws, message)
@@ -662,7 +672,7 @@ def register_support_websocket(app) -> None:
                     next_status = "waiting_operator"
                 elif role == "operator" and not current_presence.get("client"):
                     next_status = "waiting_client"
-                repo.update_session(public_id, status=next_status)
+                repo.update_session(public_id, require_open=True, status=next_status)
 
             log_support_event(
                 public_id,

@@ -400,12 +400,13 @@ def consent_api(public_id: str):
         abort(403, description="Solo il cliente può impostare i consensi iniziali.")
     updated = support_repository().update_session(
         public_id,
+        require_open=True,
         consent_screen=bool((request.get_json(silent=True) or {}).get("consent_screen")),
         consent_audio=bool((request.get_json(silent=True) or {}).get("consent_audio")),
         consent_chat=bool((request.get_json(silent=True) or {}).get("consent_chat", True)),
     )
     if updated is None:
-        abort(404)
+        abort(409, description="La sessione di assistenza non è più attiva.")
     log_support_event(
         public_id,
         event_type="consent_updated",
@@ -427,11 +428,12 @@ def start_api(public_id: str):
         abort(403, description="Solo il cliente può avviare l'assistenza dopo il consenso.")
     updated = support_repository().update_session(
         public_id,
+        require_open=True,
         status="active",
         started_at=row["started_at"] or datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
     )
     if updated is None:
-        abort(404)
+        abort(409, description="La sessione di assistenza non è più attiva.")
     log_support_event(
         public_id,
         event_type="session_started",
@@ -447,9 +449,11 @@ def escalation_api(public_id: str):
     row, role, actor_name = authorize_support_http(public_id)
     payload = request.get_json(silent=True) or {}
     action = str(payload.get("action") or "").strip().lower()
+    if row["status"] == "closed":
+        abort(409, description="La sessione di assistenza è chiusa.")
 
     if role == "operator" and action == "request":
-        updated = support_repository().update_session(public_id, advanced_control_requested=True)
+        updated = support_repository().update_session(public_id, require_open=True, advanced_control_requested=True)
         if updated is None:
             abort(404)
         log_support_event(public_id, event_type="advanced_control_requested", actor_role=role, actor_name=actor_name)
@@ -461,32 +465,38 @@ def escalation_api(public_id: str):
         return jsonify({"ok": True, "session": support_session_payload(updated)})
 
     if role == "client" and action == "approve":
+        if not row.get("advanced_control_requested"):
+            abort(409, description="Non c'è una richiesta di controllo da approvare.")
         updated = support_repository().update_session(
             public_id,
+            require_open=True,
             consent_advanced_control=True,
             advanced_control_requested=True,
             advanced_control_approved=True,
         )
         if updated is None:
-            abort(404)
+            abort(409, description="La richiesta di controllo non è più attiva.")
         log_support_event(public_id, event_type="advanced_control_approved", actor_role=role, actor_name=actor_name)
         return jsonify({"ok": True, "session": support_session_payload(updated), "advanced_url": build_advanced_url(public_id)})
 
     if role == "client" and action == "reject":
         updated = support_repository().update_session(
             public_id,
+            require_open=True,
             consent_advanced_control=False,
             advanced_control_requested=False,
             advanced_control_approved=False,
         )
         if updated is None:
             abort(404)
-        log_support_event(public_id, event_type="advanced_control_rejected", actor_role=role, actor_name=actor_name)
+        event_type = "advanced_control_revoked" if row.get("advanced_control_approved") else "advanced_control_rejected"
+        log_support_event(public_id, event_type=event_type, actor_role=role, actor_name=actor_name)
         return jsonify({"ok": True, "session": support_session_payload(updated)})
 
     if role == "operator" and action == "reset":
         updated = support_repository().update_session(
             public_id,
+            require_open=True,
             consent_advanced_control=False,
             advanced_control_requested=False,
             advanced_control_approved=False,

@@ -210,7 +210,9 @@ class SupportRemoteRepository:
             ).fetchone()
         return self._sanitize_session(self._row_to_dict(row))
 
-    def update_session(self, public_id: str, **updates: Any) -> dict[str, Any] | None:
+    def update_session(self, public_id: str, *, require_open: bool = False, **updates: Any) -> dict[str, Any] | None:
+        if updates.get("status") == "closed":
+            updates.update(consent_advanced_control=False, advanced_control_requested=False, advanced_control_approved=False)
         allowed = {
             "studio_slug",
             "studio_nome",
@@ -246,11 +248,16 @@ class SupportRemoteRepository:
         fields.append("updated_at = ?")
         params.append(_utc_now_iso())
         params.append(str(public_id or "").strip())
+        open_clause = " AND status <> 'closed'" if require_open else ""
+        if updates.get("advanced_control_approved") is True:
+            open_clause += " AND advanced_control_requested = 1"
         with self._connect() as conn:
-            conn.execute(
-                f"UPDATE support_session SET {', '.join(fields)} WHERE public_id = ?",
+            cursor = conn.execute(
+                f"UPDATE support_session SET {', '.join(fields)} WHERE public_id = ?{open_clause}",
                 tuple(params),
             )
+            if cursor.rowcount == 0:
+                return None
             conn.commit()
         return self.get_session_by_public_id(public_id)
 

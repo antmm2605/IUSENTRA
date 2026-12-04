@@ -151,6 +151,18 @@ def test_lex_classifica_documento_ptt_con_conferma_e_revisione(tmp_path):
         assert doc_id not in {file["id"] for file in rapporto["file"]}
         assert rapporto["conforme"]
 
+        fascicolo = f"del fascicolo ID {fid}"
+        assert "nome esatto o ID" in lex(f"Controlla il documento PTT {fascicolo}")["answer"]
+        assert "escluso" in lex(f"Controlla il documento PTT {doc_id} {fascicolo}")["answer"]
+        avviso = docs["avviso"]
+        verifica = lex(f"Controlla il documento PTT {avviso.id} {fascicolo}")
+        testata, documento, fonte = verifica["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "File controllati", "value": "1"} in testata["fields"]
+        assert documento["actions"][0]["href"] == f"/fascicoli/{fid}/documenti/{avviso.id}/visualizza"
+        assert fonte["items"][0]["href"] == f"/fascicoli/{fid}?scheda_ptt=documenti#ptt-sigit"
+        assert "disponibile in 1 pagine" in lex(f"Controlla il pacchetto PTT {fascicolo} pagina 2")["answer"]
+        assert "Indica una tipologia PTT prevista" in lex(f"Prepara la scheda PTT tipo inesistente {fascicolo}")["answer"]
+
         procedimento = f"Aggiorna il procedimento SIGIT del fascicolo ID {fid} con dati "
         assert "Corte non presente" in lex(procedimento + '{"corte":"XYZ"}')["answer"]
         nuovo_procedimento = procedimento + (
@@ -191,6 +203,13 @@ def test_lex_classifica_documento_ptt_con_conferma_e_revisione(tmp_path):
         def proponi_deposito(domanda):
             return lex(domanda)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
 
+        assert "non contiene voci" in lex(f"Mostra i depositi PTT {fascicolo}")["answer"]
+        assert "tipologia di deposito prevista" in lex(richiesta_deposito.replace("tipo ricorso", "tipo inesistente"))["answer"]
+        assert "Stato NIR non previsto" in lex(richiesta_deposito.replace("trasmessa", "inesistente"))["answer"]
+        assert "300 caratteri" in lex(richiesta_deposito + "; note: " + "x" * 301)["answer"]
+        assert "un solo deposito PTT" in lex(f"Aggiorna il deposito SIGIT ricevuta inesistente come acquisita {fascicolo}")["answer"]
+        assert "Indica un termine calcolato" in lex(richiesta_termine.replace("costituzione", "inesistente"))["answer"]
+        assert "Indica un solo fascicolo visibile" in lex("Mostra il quadro PTT del fascicolo ID inesistente")["answer"]
         prima, seconda = proponi_deposito(richiesta_deposito), proponi_deposito(richiesta_deposito)
         assert not client.get(base, headers=H).get_json()["depositi"]
         assert "trasmessa" in lex(prima)["answer"]
@@ -201,6 +220,30 @@ def test_lex_classifica_documento_ptt_con_conferma_e_revisione(tmp_path):
         [deposito] = client.get(base, headers=H).get_json()["depositi"]
         assert deposito["ricevuta"] == "SIGIT-QA-001" and deposito["rg"] == "123/2026"
         assert deposito["stato"] == "acquisita" and deposito["note"] == "esito verificato"
+
+
+        def blocchi(domanda):
+            return lex(domanda)["lex_unified_chat"]["renderer_blocks"]
+
+        deposito_lex, _ = blocchi(f"Mostra i depositi PTT {fascicolo}")
+        assert {"label": "Ricevuta registrata", "value": deposito["ricevuta"]} in deposito_lex["fields"]
+        assert {"label": "RG", "value": deposito["rg"]} in deposito_lex["fields"]
+        termini_lex = blocchi(f"Leggi i termini PTT {fascicolo}")
+        assert any({"label": "ID", "value": "costituzione"} in scheda.get("fields", []) for scheda in termini_lex)
+        documenti_lex = blocchi(f"Elenca i documenti PTT {fascicolo}")
+        avviso_lex = next(scheda for scheda in documenti_lex
+                         if {"label": "ID documento", "value": avviso.id} in scheda.get("fields", []))
+        assert avviso_lex["actions"][0]["href"] == documento["actions"][0]["href"]
+        assert "disponibile in" in lex(f"Elenca i documenti PTT {fascicolo} pagina 99")["answer"]
+        quadro_lex = blocchi(f"Mostra il quadro PTT {fascicolo}")
+        assert {"label": "Depositi registrati", "value": "1"} in quadro_lex[1]["fields"]
+        nota = blocchi(f"Leggi la nota di iscrizione a ruolo SIGIT {fascicolo}")
+        assert nota[-1]["items"][0]["href"] == f"/fascicoli/{fid}?scheda_ptt=procedimento#ptt-sigit"
+        nir = blocchi(f"Prepara la scheda PTT tipo ricorso {fascicolo}")
+        assert nir[-1]["items"][0]["href"] == f"/fascicoli/{fid}?scheda_ptt=scheda&ptt_tipo=ricorso#ptt-sigit"
+        nir_pagina_due = blocchi(f"Prepara la scheda PTT tipo ricorso {fascicolo} pagina 2")
+        assert nir_pagina_due[1]["fields"] != nir[1]["fields"]
+        assert nir_pagina_due[-1] == nir[-1]
 
         richiesta_pacchetto = f"Prepara il pacchetto SIGIT del fascicolo ID {fid}"
         risposta = lex(richiesta_pacchetto)

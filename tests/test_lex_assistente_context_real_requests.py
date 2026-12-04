@@ -5594,6 +5594,30 @@ def test_lex_salva_conferimento_nativo_esatto_e_riusa_il_risultato(tmp_path):
         assert "già accettato" in lex(accetta)["answer"]
 
 
+        firma = azioni[1]["prompt"]
+        assert "non è accessibile" in lex(firma.replace(incarico.id, "inesistente"))["answer"]
+        assert "non è più disponibile" in lex("Conferma firma già apposta " + "0" * 24)["answer"]
+        conferma_firma = prepara(firma)
+        altra_conferma = prepara(firma)
+        with app.app_context():
+            gp = get_preventivi()
+            assert not gp.get_conferimento(incarico.id).firma_cliente_eseguita
+        esito_firma = lex(conferma_firma)
+        assert "Firma cliente registrata" in esito_firma["answer"]
+        destinazione = esito_firma["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+        assert client.get(destinazione).status_code == 200
+        with app.app_context():
+            gp = get_preventivi()
+            firmato = gp.get_conferimento(incarico.id)
+            assert firmato.firma_cliente_eseguita and firmato.firma_cliente_via == "STUDIO"
+            assert firmato.id_fascicolo
+            assert destinazione == f"/fascicoli/{firmato.id_fascicolo}"
+            assert firmato.id_cliente == cliente.id
+            assert not gp.get_conferimento(registrazione.id).firma_cliente_eseguita
+        assert "già registrata" in lex(altra_conferma)["answer"]
+        assert "già registrata" in lex(firma)["answer"]
+
+
 def test_lex_presa_visione_discordanze_conserva_revisione_studio_e_fonte(tmp_path, monkeypatch):
     from pct.discordanze_letture_repository import RegistroDiscordanze
     from pct.fascicoli import GestioneFascicoli, TipoFascicolo

@@ -4186,6 +4186,15 @@ def test_assistente_sentenza_stesso_rg_e_ufficio_sceglie_registro(tmp_path: Path
             blocco for blocco in diretto["lex_unified_chat"]["renderer_blocks"] if blocco["type"] == "sentenza_pdf"
         )
         assert documenti["LAVORO"][0] in pdf_diretto["href"]
+        ufficio_in_coda = chiedi(
+            "Mostra la sentenza del cliente Marco Moscato con RG 91/2026 registro Lavoro; "
+            "subprocedimento 2 presso Tribunale di Palmi"
+        )
+        pdf_ufficio_in_coda = next(
+            blocco for blocco in ufficio_in_coda["lex_unified_chat"]["renderer_blocks"] if blocco["type"] == "sentenza_pdf"
+        )
+        assert documenti["LAVORO"][0] in pdf_ufficio_in_coda["href"]
+        assert client.get(pdf_ufficio_in_coda["href"]).data == documenti["LAVORO"][1]
         errato = chiedi(
             "Mostra la sentenza del cliente Marco Moscato con RG 91/2026 presso Tribunale di Palmi; "
             "registro Lavoro; subprocedimento 9"
@@ -4200,6 +4209,12 @@ def test_assistente_sentenza_stesso_rg_e_ufficio_sceglie_registro(tmp_path: Path
             return {"ok": False, "requires_local_signer": True, "message": "Riscontro con smart card."}
 
         monkeypatch.setattr("web.services.polisweb_fascicolo_sync.verifica_fascicolo_nel_registro", verifica_locale)
+        ufficio_discordante = chiedi(
+            "Verifica la sentenza del cliente Marco Moscato con RG 91/2026 registro Lavoro; "
+            "subprocedimento 2 presso Tribunale di Milano con PolisWeb"
+        )
+        assert "l’ufficio «Tribunale di Milano» non coincide" in ufficio_discordante["answer"]
+        assert not consultazioni
         richiesta = "Verifica il fascicolo RG 91/2026 presso Tribunale di Palmi"
         ambigua = chiedi(richiesta + " con PolisWeb")
         opzioni = ambigua["lex_unified_chat"]["renderer_blocks"][0]["items"]

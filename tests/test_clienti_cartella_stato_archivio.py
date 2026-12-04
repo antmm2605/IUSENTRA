@@ -235,6 +235,13 @@ def test_sentenza_riusa_ufficio_rg_e_cliente_nella_sintesi():
     ):
         assert riferimento_sentenza_cliente(richiesta) == ("Mario Rossi", 123, 2026, False, "Tribunale di Milano", "", "")
 
+    for richiesta in (
+        "Apri la sentenza del cliente Mario Rossi RG 123/2026 registro Lavoro; subprocedimento 2 presso il Tribunale di Milano",
+        "Apri la sentenza del cliente Mario Rossi RG 123/2026 registro Lavoro presso il Tribunale di Milano; subprocedimento 2",
+        "Apri la sentenza RG 123/2026 registro Lavoro; subprocedimento 2 presso il Tribunale di Milano per il cliente Mario Rossi",
+    ):
+        assert riferimento_sentenza_cliente(richiesta) == ("Mario Rossi", 123, 2026, False, "Tribunale di Milano", "Lavoro", "2")
+
     assert riferimento_sentenza_cliente("Fammi una sintesi", domanda) == ("Mario Rossi", 123, 2026, True, "Tribunale di Milano", "", "")
     assert riferimento_sentenza_cliente("Fammi una sintesi") is None
 

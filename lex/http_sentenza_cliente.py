@@ -13,14 +13,15 @@ _RG = re.compile(
     r"(?:\s*[/\-]\s*|\s+(?:(?:ed?\s+)?anno\s+|del\s+))(\d{4})\b",
     re.I,
 )
-_UFFICIO = re.compile(
+_INIZIO_UFFICIO = (
     r"\b(?:presso (?:il |la |l['’])?|(?:con )?ufficio(?: giudiziario)?\s*[:=]?\s*"
-    r"|(?:del|della) (?=(?:tribunale|corte|giudice|procura|tar)\b))(.+?)\s*[.!?]?\s*$",
-    re.I,
+    r"|(?:del|della) (?=(?:tribunale|corte|giudice|procura|tar)\b))"
 )
+_UFFICIO = re.compile(_INIZIO_UFFICIO + r"(.+?)\s*[.!?]?\s*$", re.I)
 _QUALIFICATORE_RG = re.compile(
     r"\b(?P<tipo>registro|subprocedimento|sub-procedimento)\s*[:=]?\s+(?P<valore>.*?)"
-    r"(?=\s*(?:[,;]\s*)?(?:registro|subprocedimento|sub-procedimento)\b|$)",
+    r"(?=\s*(?:[,;]\s*)?(?:(?:registro|subprocedimento|sub-procedimento)\b|"
+    + _INIZIO_UFFICIO + r"|(?:per (?:il |la ))?cliente\s+)|$)",
     re.I,
 )
 _RISPOSTA_UFFICIO = re.compile(
@@ -242,7 +243,11 @@ def riferimento_sentenza_cliente(question: str, precedente: str = "", antepreced
     registro = subprocedimento = ""
     qualificatori = list(_QUALIFICATORE_RG.finditer(domanda, rg.end()))
     if qualificatori:
+        parti_domanda = []
+        inizio = 0
         for qualificatore in qualificatori:
+            parti_domanda.append(domanda[inizio:qualificatore.start()])
+            inizio = qualificatore.end()
             valore = qualificatore["valore"].strip(' ,.;!?“”«»"')
             if not valore or len(valore) > 80:
                 return None
@@ -250,7 +255,7 @@ def riferimento_sentenza_cliente(question: str, precedente: str = "", antepreced
                 registro = valore
             else:
                 subprocedimento = valore
-        domanda = domanda[:qualificatori[0].start()].rstrip(" ,;")
+        domanda = "".join([*parti_domanda, domanda[inizio:]]).rstrip(" ,;")
     cliente = re.search(r"\bcliente\s+", domanda, re.I)
     if not cliente:
         return None

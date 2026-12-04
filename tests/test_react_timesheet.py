@@ -255,6 +255,22 @@ def test_lex_genera_parcella_timesheet_solo_dopo_conferma_e_revisione(tmp_path):
             anteprima = next(voce for voce in azioni["items"] if voce.get("requires_confirmation"))
             return anteprima["prompt"]
 
+        cliente_base = f"Prepara la parcella dal timesheet del cliente «{cliente.nome_completo}»"
+        fascicolo_base = f"Prepara la parcella dal timesheet del fascicolo ID {fascicolo.id}"
+        for domanda in (cliente_base, fascicolo_base):
+            proposta = chat(domanda + " dal 25/11/2026 al 25/11/2026")
+            scheda, _ = proposta["lex_unified_chat"]["renderer_blocks"]
+            assert {"label": "Voci validate fatturabili", "value": "3"} in scheda["fields"]
+            assert "date valide" in chat(domanda + " dal 31/11/2026 al 01/12/2026")["answer"]
+            assert "data iniziale" in chat(domanda + " dal 27/11/2026 al 26/11/2026")["answer"]
+        assert "data di scadenza valida" in chat(fascicolo_base + "; scadenza 31/02/2027")["answer"]
+        assert "un solo cliente visibile" in chat("Prepara la parcella dal timesheet del cliente Inesistente")["answer"]
+        assert "un solo fascicolo visibile" in chat(fascicolo_base.replace(fascicolo.id, "inesistente"))["answer"]
+        assert "una sola volta" in chat(comando.replace(voci[1].id, voci[0].id))["answer"]
+        assert "non sono disponibili" in chat(comando.replace(voci[1].id, "inesistente"))["answer"]
+        assert "da 2 a 100 ID" in chat(comando.replace("," + voci[1].id, ""))["answer"]
+        assert "non è più valida" in chat("Conferma parcella timesheet " + "0" * 24)["answer"]
+
         superata = proponi()
         with app.app_context():
             assert get_fatturazione().tutte() == []

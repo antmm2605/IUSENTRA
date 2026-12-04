@@ -332,6 +332,11 @@ const esempi: Readonly<Record<string, readonly Esempio[]>> = {
     { testo: 'Elenca le bozze di procura nel fascicolo ID {id fascicolo}', permessi: fascicoli },
     { testo: 'Salva la bozza di procura nel fascicolo ID {id fascicolo}', permessi: [...fascicoli, 'fascicoli.scrivi', 'clienti.leggi'] },
     { testo: 'Archivia in chat il fascicolo ID {id fascicolo}', permessi: [...fascicoli, 'fascicoli.archivia'] },
+    { testo: 'Mostra i procedimenti di mediazione del fascicolo ID {id fascicolo}', permessi: fascicoli },
+    { testo: 'Crea una mediazione “{titolo}” nel fascicolo ID {id fascicolo}', permessi: [...fascicoli, 'fascicoli.scrivi'] },
+    { testo: 'Aggiungi il cliente “{cliente}” come aderente alla mediazione “{procedimento}” del fascicolo ID {id fascicolo}', permessi: [...fascicoli, 'fascicoli.scrivi', 'clienti.leggi'] },
+    { testo: 'Registra il deposito effettivo del {data} istanza “{istanza}” ricevuta “{ricevuta}” nella mediazione “{procedimento}” del fascicolo ID {id fascicolo}', permessi: [...fascicoli, 'fascicoli.scrivi'] },
+    { testo: 'Registra la conclusione con accordo il {data} verbale “{verbale}” accordo “{accordo}” nella mediazione “{procedimento}” del fascicolo ID {id fascicolo}', permessi: [...fascicoli, 'fascicoli.scrivi'] },
   ],
   '/notifiche-legali': [
     { testo: 'Mostra lo stato delle notifiche legali del fascicolo ID {id fascicolo}', permessi: [...fascicoli, 'messaggi.leggi'] },
@@ -466,6 +471,7 @@ const esempi: Readonly<Record<string, readonly Esempio[]>> = {
   '/email': [
     { testo: 'Mostra le PEC non lette cartella ricevute con allegati', permessi: ['messaggi.leggi'] },
     { testo: 'Cerca PEC per oggetto “{oggetto}”', permessi: ['messaggi.leggi'] },
+    { testo: 'Leggi la PEC con oggetto “{oggetto}”', permessi: ['messaggi.leggi'] },
     { testo: 'Cerca PEC per mittente “{indirizzo}”', permessi: ['messaggi.leggi'] },
     { testo: 'Cerca PEC; solo PEC/PST; solo da presidiare; esito PCT {esito}', permessi: ['messaggi.leggi'] },
     { testo: 'Sincronizza la casella PEC', permessi: ['messaggi.leggi'] },
@@ -474,6 +480,7 @@ const esempi: Readonly<Record<string, readonly Esempio[]>> = {
   '/email-ordinaria': [
     { testo: 'Mostra le email ordinarie non lette cartella ricevute', permessi: ['messaggi.leggi'] },
     { testo: 'Cerca email ordinaria per oggetto “{oggetto}”', permessi: ['messaggi.leggi'] },
+    { testo: 'Leggi l’email ordinaria con oggetto “{oggetto}”', permessi: ['messaggi.leggi'] },
     { testo: 'Cerca email ordinaria per mittente “{indirizzo}”', permessi: ['messaggi.leggi'] },
     { testo: 'Sincronizza la casella email ordinaria', permessi: ['messaggi.leggi'] },
     { testo: 'Prepara una bozza di email ordinaria al cliente {cliente} oggetto “{oggetto}” testo “{testo}”', permessi: ['messaggi.scrivi'] },

@@ -408,6 +408,26 @@ test('Lex apre il riscontro PolisWeb dai suggerimenti del fascicolo e della chat
   assert.ok(!esempiLexPerModulo('/lex-operativo', permesso => permesso === 'ai.usa').includes(verificaSentenza))
 })
 
+test('il menu trova le operazioni di mediazione e la lettura delle caselle con i permessi corretti', async () => {
+  const { esempiLexPerModulo } = await import('../../frontend/src/studioLexExamples.ts')
+  const solaLettura = permesso => permesso === 'fascicoli.leggi'
+  const scrittura = permesso => ['fascicoli.leggi', 'fascicoli.scrivi'].includes(permesso)
+  const letturaClienti = permesso => scrittura(permesso) || permesso === 'clienti.leggi'
+  assert.ok(esempiLexPerModulo('/fascicoli', solaLettura).some(voce => voce.includes('procedimenti di mediazione')))
+  assert.ok(!esempiLexPerModulo('/fascicoli', solaLettura).some(voce => voce.startsWith('Registra il deposito effettivo')))
+  assert.ok(esempiLexPerModulo('/fascicoli', scrittura).some(voce => voce.startsWith('Registra il deposito effettivo')))
+  assert.ok(!esempiLexPerModulo('/fascicoli', scrittura).some(voce => voce.includes('come aderente alla mediazione')))
+  assert.ok(esempiLexPerModulo('/fascicoli', letturaClienti).some(voce => voce.includes('come aderente alla mediazione')))
+  const leggiPosta = permesso => permesso === 'messaggi.leggi'
+  assert.ok(esempiLexPerModulo('/email/', leggiPosta).includes('Leggi la PEC con oggetto “{oggetto}”'))
+  assert.ok(esempiLexPerModulo('/email-ordinaria', leggiPosta).includes('Leggi l’email ordinaria con oggetto “{oggetto}”'))
+  const sezioni = [{ label: 'Fascicoli', items: [{ label: 'Elenco fascicoli', href: '/fascicoli' }] }]
+  const descrivi = permessi => href => ({ description: '', chatExamples: esempiLexPerModulo(href, permessi) })
+  const domanda = 'Cerca una funzione deposito effettivo mediazione'
+  assert.match(rispondiDalMenu(domanda, [], sezioni, descrivi(solaLettura)), /Non ho trovato una funzione/)
+  assert.match(rispondiDalMenu(domanda, [], sezioni, descrivi(scrittura)), /Elenco fascicoli.*Registra il deposito effettivo/)
+})
+
 test('Lex elenca e ritrova ogni voce del menu reale con la sezione corrispondente', () => {
   const sorgente = readFileSync(new URL('../../frontend/src/App.tsx', import.meta.url), 'utf8')
   const dichiarazioni = sorgente.slice(sorgente.indexOf('const studioNav:'), sorgente.indexOf('function normaliseRoutePath'))

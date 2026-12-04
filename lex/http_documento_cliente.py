@@ -13,7 +13,7 @@ _CORRISPONDENZE_PER_PAGINA = 8
 _PAGINA_CORRISPONDENZE = re.compile(r"\s+corrispondenze pagina ([1-9]\d{0,5})[.!?]?\s*$", re.I)
 
 
-def pagina_corrispondenze_documento(domanda: str) -> tuple[str, int]:
+def separa_pagina_corrispondenze(domanda: str) -> tuple[str, int]:
     if match := _PAGINA_CORRISPONDENZE.search(domanda):
         return domanda[:match.start()], int(match[1])
     return domanda, 1
@@ -23,7 +23,7 @@ _PAGINE_NATIVE = {".pdf", ".png", ".jpg", ".jpeg", ".webp", ".tif", ".tiff", ".b
 def _pagina_corrispondenze(voci: list, numero: int, domanda: str) -> tuple[list, int, list[dict]]:
     pagine = (len(voci) + _CORRISPONDENZE_PER_PAGINA - 1) // _CORRISPONDENZE_PER_PAGINA
     inizio = (numero - 1) * _CORRISPONDENZE_PER_PAGINA
-    domanda_base, _ = pagina_corrispondenze_documento(domanda)
+    domanda_base, _ = separa_pagina_corrispondenze(domanda)
     domanda_base = domanda_base.rstrip(" .!?")
     azioni = [
         {"label": titolo, "prompt": f"{domanda_base} corrispondenze pagina {indice}"}

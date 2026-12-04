@@ -400,7 +400,7 @@ class EmailMailboxRepository:
                 records.update((str(row[0]), json.loads(row[1])) for row in rows)
         return _validate(records)
 
-    def load_by_subject(self, subject: str, *, limit: int = 9):
+    def load_by_subject(self, subject: str, *, limit: int = 9, offset: int = 0):
         """Ricerca esatta nell'oggetto, limitata alla casella dello studio."""
         self._assert_initialized()
         field = (
@@ -411,8 +411,8 @@ class EmailMailboxRepository:
         rows = self.db.conn.execute(
             "SELECT message_key,payload_json FROM email_mailbox_records "
             f"WHERE tenant_key=? AND mailbox_kind=? AND lower(trim({field}))=lower(trim(?)) "
-            "ORDER BY message_date DESC, message_key LIMIT ?",
-            (self.tenant, self.kind, subject, max(1, min(int(limit), 100))),
+            "ORDER BY message_date DESC, message_key LIMIT ? OFFSET ?",
+            (self.tenant, self.kind, subject, max(1, min(int(limit), 100)), max(0, int(offset))),
         ).fetchall()
         return _validate({str(row[0]): json.loads(row[1]) for row in rows})
 

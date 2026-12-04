@@ -497,6 +497,10 @@ def test_lex_legge_corpo_allegati_e_omonimi_dalla_casella_sql(tmp_path):
         corpo_testo="Corpo controllato. " * 251 + "Ultima parte del corpo.", allegati=[file, file],
     ))
     casella.aggiungi(EmailRicevuta(id="seconda", oggetto="Riscontro ordinario", mittente="altro@example.test"))
+    omonimi = {f"riscontro-{i:02}": f"Corpo preciso del messaggio {i}." for i in range(10)}
+    for ident, corpo in omonimi.items():
+        casella.aggiungi(EmailRicevuta(id=ident, oggetto="Riscontro ordinario", data="2026-03-10T12:00:00", corpo_testo=corpo))
+    sql_mailbox(pec_path).aggiungi(EmailRicevuta(id="pec-estranea", oggetto="Riscontro ordinario"))
     casella.aggiungi(EmailRicevuta(id="cestino", oggetto="Messaggio cestinato", cartella=CartellaEmail.CESTINO))
 
     with app.test_client() as client:
@@ -511,7 +515,23 @@ def test_lex_legge_corpo_allegati_e_omonimi_dalla_casella_sql(tmp_path):
             return payload["lex_unified_chat"]["renderer_blocks"]
 
         domanda = "Leggi il corpo dell’email ordinaria con id uguale"
-        assert "stesso oggetto" in lex("Leggi l’email ordinaria con oggetto “Riscontro ordinario”")["answer"]
+        ricerca = "Leggi l’email ordinaria con oggetto “Riscontro ordinario”"
+        elenco = lex(ricerca)
+        assert "stesso oggetto" in elenco["answer"] and "Pagina 1" in elenco["answer"]
+        azioni = blocchi(elenco)[0]["items"]
+        avanti = azioni[-1]
+        assert avanti == {"label": "Pagina successiva", "prompt": ricerca + " corrispondenze pagina 2"}
+        successiva = lex(avanti["prompt"])
+        assert "Pagina 2" in successiva["answer"]
+        azioni_seconda = blocchi(successiva)[0]["items"]
+        assert azioni_seconda[-1] == {"label": "Pagina precedente", "prompt": ricerca + " corrispondenze pagina 1"}
+        prima_pagina = {voce["href"].rsplit("/", 1)[-1] for voce in azioni[:-1]}
+        seconda_pagina = {voce["href"].rsplit("/", 1)[-1] for voce in azioni_seconda[:-1]}
+        assert len(prima_pagina) == 8 and len(seconda_pagina) == 4 and not prima_pagina & seconda_pagina
+        assert prima_pagina | seconda_pagina == {*omonimi, "uguale", "seconda"}
+        ident = next(ident for ident in seconda_pagina if ident in omonimi)
+        assert omonimi[ident] in blocchi(lex(f"Leggi l’email ordinaria con ID {ident}"))[1]["text"]
+        assert "Pagina delle corrispondenze non disponibile" in lex(ricerca + " corrispondenze pagina 3")["answer"]
         assert "Non ho trovato un messaggio" in lex("Leggi l’email ordinaria con oggetto “Assente”")["answer"]
         assert "Non ho trovato il messaggio" in lex("Leggi l’email ordinaria con id inesistente")["answer"]
         prima = lex(domanda)

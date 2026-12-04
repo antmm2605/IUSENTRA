@@ -9,6 +9,7 @@ from .formatting.ui_payloads import direct_answer_payload
 
 _LOG = logging.getLogger(__name__)
 _CARATTERI_PER_PARTE = 4500
+_CORRISPONDENZE_PER_PAGINA = 8
 
 
 def riferimento_messaggio_casella(question: str) -> tuple[str, str, str, int] | None:
@@ -137,25 +138,30 @@ def _leggi_allegato_casella(
     return messaggio, [*blocchi, originale]
 
 
-def _messaggi_con_oggetto(path: str, tenant: str, oggetto: str) -> list[dict]:
+def _messaggi_con_oggetto(path: str, tenant: str, oggetto: str, pagina: int) -> list[dict]:
     from web.services.email_mailbox_readonly import mailbox_reader
     from web.services.email_storage_runtime import create_email_mailbox
     from web.services.storage_runtime import get_request_storage_runtime
 
+    offset = (pagina - 1) * _CORRISPONDENZE_PER_PAGINA
+    limit = _CORRISPONDENZE_PER_PAGINA + 1
     profile = get_request_storage_runtime(path)
     if profile.effective_mode == "JSON" and profile.selected_mode == "JSON":
         gestore = create_email_mailbox(path, allow_initialize=False)
         # Come il catalogo nativo, con lettura senza deduplicazione o risalvataggio.
         matches = [mail for mail in gestore._carica().values() if mail.oggetto.strip().casefold() == oggetto.casefold()]
-        return [mail.to_dict() for mail in sorted(matches, key=lambda mail: str(mail.data), reverse=True)[:9]]
+        matches.sort(key=lambda mail: str(mail.id))
+        matches.sort(key=lambda mail: str(mail.data), reverse=True)
+        return [mail.to_dict() for mail in matches[offset:offset + limit]]
 
     with mailbox_reader(path, expected_tenant=tenant) as repo:
-        return list(repo.load_by_subject(oggetto).values())
+        return list(repo.load_by_subject(oggetto, limit=limit, offset=offset).values())
 
 
 def messaggio_casella_http_payload(
     question: str, canale: str, tipo: str, valore: str, parte: int, allegato: str | int | None = None, pagina: int = 1,
     sintesi: bool = False, ultima: int | None = None, *, risposta_testo: str | None = None,
+    pagina_corrispondenze: int = 1,
 ) -> dict:
     from flask import g
 
@@ -190,17 +196,35 @@ def messaggio_casella_http_payload(
         tenant = _tenant_runtime_label()
         if tipo == "oggetto":
             tenant_casella = tenant if _multi_tenant_enabled() else "single-tenant"
-            risultati = _messaggi_con_oggetto(path, tenant_casella, valore)
+            risultati = _messaggi_con_oggetto(path, tenant_casella, valore, pagina_corrispondenze)
             if not risultati:
-                return risposta("Non ho trovato un messaggio con quell’oggetto nella casella selezionata.")
-            if len(risultati) > 1:
-                return risposta("Più messaggi hanno lo stesso oggetto. Apri quello corretto oppure indica il suo ID nella richiesta.", [{
-                    "type": "actions", "title": "Messaggi corrispondenti",
-                    "items": [{
-                        "label": " · ".join(filter(None, (format_datetime_it(r.get("data")), r.get("mittente"), f"ID {r['id']}"))),
-                        "href": f"{base}/messaggio/{quote(r['id'], safe='')}",
-                    } for r in risultati[:8]],
-                }])
+                testo = ("Pagina delle corrispondenze non disponibile." if pagina_corrispondenze > 1
+                         else "Non ho trovato un messaggio con quell’oggetto nella casella selezionata.")
+                return risposta(testo)
+            if len(risultati) > 1 or pagina_corrispondenze > 1:
+                from .http_documento_cliente import separa_pagina_corrispondenze
+
+                azioni = [{
+                    "label": " · ".join(filter(None, (format_datetime_it(r.get("data")), r.get("mittente"), f"ID {r['id']}"))),
+                    "href": f"{base}/messaggio/{quote(r['id'], safe='')}",
+                } for r in risultati[:_CORRISPONDENZE_PER_PAGINA]]
+                domanda_base, _ = separa_pagina_corrispondenze(question)
+                domanda_base = domanda_base.rstrip(" .!?")
+                if pagina_corrispondenze > 1:
+                    azioni.append({
+                        "label": "Pagina precedente",
+                        "prompt": f"{domanda_base} corrispondenze pagina {pagina_corrispondenze - 1}",
+                    })
+                if len(risultati) > _CORRISPONDENZE_PER_PAGINA:
+                    azioni.append({
+                        "label": "Pagina successiva",
+                        "prompt": f"{domanda_base} corrispondenze pagina {pagina_corrispondenze + 1}",
+                    })
+                return risposta(
+                    "Più messaggi hanno lo stesso oggetto. Apri quello corretto oppure indica il suo ID nella richiesta. "
+                    f"Pagina {pagina_corrispondenze}.",
+                    [{"type": "actions", "title": "Messaggi corrispondenti", "items": azioni}],
+                )
             valore = risultati[0]["id"]
         if allegato is not None:
             return risposta(*_leggi_allegato_casella(path, base, valore, allegato, pagina, parte, sintesi, ultima))

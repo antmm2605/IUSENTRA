@@ -1440,22 +1440,28 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
         messaggio_casella_http_payload, riferimento_allegato_casella, riferimento_messaggio_casella, riferimento_risposta_casella,
     )
 
-    if risposta_casella := riferimento_risposta_casella(question):
-        selezione, testo_risposta = risposta_casella
-        return messaggio_casella_http_payload(question, *selezione, risposta_testo=testo_risposta)
-
-    if richiesta_messaggio := (riferimento_allegato_casella(question) or riferimento_messaggio_casella(question)):
-        return messaggio_casella_http_payload(question, *richiesta_messaggio)
-
     from .http_documento_cliente import (
-        documento_cliente_http_payload, pagina_corrispondenze_documento,
+        documento_cliente_http_payload, separa_pagina_corrispondenze,
         riferimento_documento_cliente, riferimento_documento_fascicolo,
         riferimento_informazioni_documento, riferimento_sintesi_documento,
     )
 
-    domanda_documento, pagina_corrispondenze = pagina_corrispondenze_documento(question)
+    domanda_senza_pagina, pagina_corrispondenze = separa_pagina_corrispondenze(question)
 
-    if richiesta_info := riferimento_informazioni_documento(domanda_documento):
+    if risposta_casella := riferimento_risposta_casella(domanda_senza_pagina):
+        selezione, testo_risposta = risposta_casella
+        return messaggio_casella_http_payload(
+            question, *selezione, risposta_testo=testo_risposta, pagina_corrispondenze=pagina_corrispondenze,
+        )
+
+    if richiesta_messaggio := (
+        riferimento_allegato_casella(domanda_senza_pagina) or riferimento_messaggio_casella(domanda_senza_pagina)
+    ):
+        return messaggio_casella_http_payload(
+            question, *richiesta_messaggio, pagina_corrispondenze=pagina_corrispondenze,
+        )
+
+    if richiesta_info := riferimento_informazioni_documento(domanda_senza_pagina):
         nome, riferimento, cliente = richiesta_info
         if data.get("_fascicolo_negato") and not (riferimento or cliente):
             from .fascicolo_accesso import NEGATO
@@ -1467,7 +1473,7 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
             pagina_corrispondenze=pagina_corrispondenze,
         )
 
-    if richiesta_sintesi := riferimento_sintesi_documento(domanda_documento):
+    if richiesta_sintesi := riferimento_sintesi_documento(domanda_senza_pagina):
         nome, riferimento, cliente, prima, ultima = richiesta_sintesi
         if data.get("_fascicolo_negato") and not (riferimento or cliente):
             from .fascicolo_accesso import NEGATO
@@ -1479,14 +1485,14 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
             pagina_corrispondenze=pagina_corrispondenze,
         )
 
-    if richiesta_fascicolo := riferimento_documento_fascicolo(domanda_documento):
+    if richiesta_fascicolo := riferimento_documento_fascicolo(domanda_senza_pagina):
         nome, riferimento, pagina, parte, anteprima = richiesta_fascicolo
         return documento_cliente_http_payload(
             question, nome, "", pagina, parte, riferimento_fascicolo=riferimento, anteprima=anteprima,
             pagina_corrispondenze=pagina_corrispondenze,
         )
 
-    if richiesta_documento := riferimento_documento_cliente(domanda_documento):
+    if richiesta_documento := riferimento_documento_cliente(domanda_senza_pagina):
         if data.get("_fascicolo_negato") and not richiesta_documento[1]:
             from .fascicolo_accesso import NEGATO
             from .formatting.ui_payloads import direct_answer_payload

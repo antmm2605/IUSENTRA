@@ -79,6 +79,7 @@ class MailboxChecks(unittest.TestCase):
         assert list(pec.load_by_subject("  INVITO (udienza)  ")) == ["pec"]
         assert list(ordinary.load_by_subject("Invito (udienza)")) == ["ordinary"]
         assert not pec.load_by_subject("Invito")
+        assert not pec.load_by_subject("Invito (udienza)", offset=1)
         assert pec.load_by_subject("Invito (udienza)")["pec"]["stato"] == "NON_LETTA"
         assert pec.original is None
 

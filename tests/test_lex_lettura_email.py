@@ -160,7 +160,7 @@ def test_lex_legge_mailbox_sql_nativa_con_lo_stesso_id_nei_due_canali(tmp_path):
             def blocchi(esito):
                 return esito["lex_unified_chat"]["renderer_blocks"]
 
-            comando = "Leggi l’email ordinaria ID stesso-id"
+            comando = "  Leggi l’email\tordinaria  ID stesso-id ?  "
             prima = lex(comando)
             scheda, pagina, azioni = blocchi(prima)
             nativa = client.get("/api/v1/ui/email-ordinaria/messaggio/stesso-id")

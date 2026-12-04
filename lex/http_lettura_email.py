@@ -9,10 +9,10 @@ from urllib.parse import parse_qs, quote, unquote, urlencode, urlsplit
 from .formatting.ui_payloads import direct_answer_payload
 
 _RICHIESTA = re.compile(
-    r"\s*(?:leggi|mostra(?:mi)?|apri)\s+(?:(?:il|la)\s+|l['’])?"
-    r"(?:(?:messaggio\s+)?(?P<canale>PEC da audit|PEC|email ordinaria)\s+id\s+|"
-    r"(?:il\s+)?(?:messaggio\s+)?(?P<casella>/email(?:-ordinaria)?)/messaggio/)"
-    r"(?P<id>[\w:-]{1,200})(?:\s+pagina\s+(?P<pagina>[1-9]\d{0,4}))?\s*[.!?]?\s*$",
+    r"(?:leggi|mostra(?:mi)?|apri) (?:(?:il|la) |l['’])?"
+    r"(?:(?:messaggio )?(?P<canale>PEC da audit|PEC|email ordinaria) id |"
+    r"(?:il )?(?:messaggio )?(?P<casella>/email(?:-ordinaria)?)/messaggio/)"
+    r"(?P<id>[\w:-]{1,200})(?: pagina (?P<pagina>[1-9]\d{0,4}))?",
     re.I,
 )
 _CARATTERI_PER_PAGINA = 9000
@@ -38,7 +38,10 @@ def prompt_fonti_pec_audit(href: str) -> str:
 
 
 def lettura_email_http_payload(question: str) -> dict | None:
-    match = _RICHIESTA.fullmatch(question)
+    comando = " ".join(question.split())
+    if comando.endswith((".", "!", "?")):
+        comando = comando[:-1].rstrip()
+    match = _RICHIESTA.fullmatch(comando)
     if not match:
         return None
     if ":" in match["id"] and (match["canale"] or "").casefold() != "pec da audit":

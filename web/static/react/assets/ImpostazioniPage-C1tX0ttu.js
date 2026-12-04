@@ -1,0 +1,1 @@
+import{t as e}from"./ImpostazioniPage-XUIqgw5m.js";export{e as ImpostazioniPage};

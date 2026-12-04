@@ -14,6 +14,7 @@ const udienze = [...agenda, ...fascicoli]
 const scriveUdienze = [...scriveAgenda, ...fascicoli]
 
 const verificaSentenza = 'Verifica la sentenza del cliente {cliente} RG {numero}/{anno} presso {ufficio giudiziario} con PolisWeb'
+const verificaSentenzaPerTitolo = 'Verifica la sentenza del fascicolo «{titolo}» con PolisWeb'
 
 const esempiCartellaCliente: readonly Esempio[] = [
   { testo: 'Mostra la scheda anagrafica del cliente ID {id cliente}', permessi: ['clienti.leggi'] },
@@ -326,6 +327,7 @@ const esempi: Readonly<Record<string, readonly Esempio[]>> = {
     { testo: 'Mostrami la sentenza del cliente {cliente} RG {numero}/{anno} presso {ufficio giudiziario}', permessi: fascicoli },
     { testo: 'Fammi una sintesi della sentenza del cliente {cliente} RG {numero}/{anno} presso {ufficio giudiziario}', permessi: fascicoli },
     { testo: verificaSentenza, permessi: fascicoli },
+    { testo: 'Scarica la sentenza del fascicolo numero {numero interno}', permessi: fascicoli },
     { testo: 'Elenca le sentenze archiviate del fascicolo ID {id fascicolo}', permessi: fascicoli },
     { testo: 'Elenca le sentenze allegate del fascicolo ID {id fascicolo}', permessi: [...fascicoli, 'messaggi.leggi'] },
     { testo: 'Mostra le udienze e scadenze del fascicolo RG {numero}/{anno} presso {ufficio giudiziario}', permessi: udienze },
@@ -446,6 +448,7 @@ const esempi: Readonly<Record<string, readonly Esempio[]>> = {
     { testo: 'Verifica il fascicolo RG {numero}/{anno} presso {ufficio giudiziario} con PolisWeb', permessi: fascicoli },
     { testo: 'Verifica il fascicolo ID {id fascicolo} con PolisWeb', permessi: fascicoli },
     { testo: 'Verifica il fascicolo ID {id fascicolo} documento ID {id sentenza archiviata} con PolisWeb', permessi: fascicoli },
+    { testo: verificaSentenzaPerTitolo, permessi: fascicoli },
     { testo: 'Aggiorna il fascicolo ID {id fascicolo} dal registro di cancelleria', permessi: ['fascicoli.scrivi'] },
   ],
   '/pdp': [
@@ -578,6 +581,7 @@ const esempi: Readonly<Record<string, readonly Esempio[]>> = {
   ],
   '/scadenziario': [
     { testo: 'Mostrami le scadenze aperte del cliente {cliente} questa settimana', permessi: [...scadenze, ...fascicoli] },
+    { testo: 'Mostra tutte le scadenze del fascicolo «{titolo}» dal {data} al {data}', permessi: [...scadenze, ...fascicoli] },
     { testo: 'Mostra la fonte della scadenza ID {id}', permessi: scadenze },
     { testo: 'Mostra le scadenze dai PDF dello studio', permessi: [...scadenze, ...fascicoli] },
     { testo: 'Mostra la lavorazione della scadenza ID {id}', permessi: [...agenda, ...scadenze] },

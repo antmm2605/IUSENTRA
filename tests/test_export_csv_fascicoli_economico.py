@@ -92,7 +92,10 @@ def test_lex_esporta_con_le_rotte_native_e_i_permessi_del_profilo(tmp_path, monk
     app = Flask(__name__)
     clienti = [Cliente(id="visibile", tipo=TipoCliente.PERSONA_FISICA, nome="Alba", cognome="Collaudo"),
                Cliente(id="riservato", tipo=TipoCliente.PERSONA_FISICA, nome="Dati", cognome="Riservati")]
+    clienti.append(Cliente(id="altro", tipo=TipoCliente.PERSONA_FISICA, nome="Piero", cognome="Esempio"))
     agenda = [
+        Appuntamento(id="a3", titolo="Appuntamento altro cliente", tipo=TipoAppuntamento.CONSULTAZIONE, durata_minuti=60, luogo="",
+                     data_ora="2027-01-20T11:00:00", id_cliente="altro"),
         Appuntamento(id="a1", titolo="Appuntamento visibile", tipo=TipoAppuntamento.CONSULTAZIONE, durata_minuti=60, luogo="",
                      data_ora="2027-01-20T10:00:00", id_cliente="visibile"),
         Appuntamento(id="a2", titolo="Appuntamento riservato", tipo=TipoAppuntamento.CONSULTAZIONE, durata_minuti=60, luogo="",
@@ -103,10 +106,16 @@ def test_lex_esporta_con_le_rotte_native_e_i_permessi_del_profilo(tmp_path, monk
     for cliente in clienti:
         fatture.crea(id_cliente=cliente.id, voci=[VoceParcella(descrizione="Prova", prezzo_unitario=100)],
                      data_emissione=date(2027, 1, 20).isoformat())
-    monkeypatch.setattr(modulo, "get_clienti", lambda: SimpleNamespace(tutti=lambda **_: clienti))
+    monkeypatch.setattr(modulo, "get_agenda", lambda: SimpleNamespace(tutti=lambda: agenda))
+    archivio_clienti = SimpleNamespace(tutti=lambda **_: clienti, get={voce.id: voce for voce in clienti}.get)
+    monkeypatch.setattr(modulo, "get_clienti", lambda: archivio_clienti)
     monkeypatch.setattr(modulo, "_shared_get_fatturazione", lambda: fatture)
-    monkeypatch.setattr("web.helpers.get_clienti", lambda: SimpleNamespace(tutti=lambda **_: clienti))
+    monkeypatch.setattr("web.helpers.get_clienti", lambda: archivio_clienti)
     monkeypatch.setattr("web.helpers.get_fatturazione", lambda: fatture)
+    pratiche = {}
+    archivio_pratiche = SimpleNamespace(get=pratiche.get, tutti=lambda **_: list(pratiche.values()))
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: archivio_pratiche)
+    monkeypatch.setattr(modulo, "get_fascicoli", lambda: archivio_pratiche)
     app.register_blueprint(modulo.export_csv)
     app.add_url_rule("/agenda", "agenda_view", lambda: "Agenda")
     register_calendar_routes(
@@ -115,7 +124,7 @@ def test_lex_esporta_con_le_rotte_native_e_i_permessi_del_profilo(tmp_path, monk
         get_scadenziario=lambda: SimpleNamespace(tutte=lambda: [termine]), get_calendar_sync=lambda: None,
     )
     app.extensions["core_runtime"] = {
-        "get_condivisioni": lambda: SimpleNamespace(ids_clienti_accessibili=lambda _: {"visibile"}),
+        "get_condivisioni": lambda: SimpleNamespace(ids_clienti_accessibili=lambda _: {"visibile", "altro"}),
     }
     permessi = {"agenda.leggi", "scadenziario.leggi", "fatturazione.leggi"}
 
@@ -164,6 +173,20 @@ def test_lex_esporta_con_le_rotte_native_e_i_permessi_del_profilo(tmp_path, monk
         assert "un solo cliente visibile" in azione("Esporta i documenti di fatturazione del cliente id riservato in CSV")["answer"]
         assert "data iniziale" in azione("Esporta i documenti di fatturazione dal 2027-01-30 al 2027-01-20 in CSV")["answer"]
 
+    for formato, mime in (("ICS", "text/calendar"), ("CSV", "text/csv")):
+        with app.test_request_context():
+            app.preprocess_request()
+            payload = azione(f'Esporta l’agenda in {formato} cliente "Collaudo Alba" dal 2027-01-20')
+            [scheda] = payload["lex_unified_chat"]["renderer_blocks"]
+            href = scheda["actions"][0]["href"]
+            assert "id_cliente=visibile" in href and "dal=2027-01-20" in href
+            assert "un solo cliente visibile" in azione(f"Esporta l’agenda in {formato} cliente riservato")["answer"]
+        esportato = client.get(href)
+        assert esportato.status_code == 200 and esportato.mimetype == mime
+        dati = esportato.get_data(as_text=True)
+        assert "Appuntamento visibile" in dati and "Appuntamento altro cliente" not in dati and "Appuntamento riservato" not in dati
+    assert "Appuntamento riservato" not in client.get("/agenda/export.ics?id_cliente=riservato").get_data(as_text=True)
+
     esclusi = client.get(download["href"]).get_data(as_text=True)
     assert "Appuntamento visibile" not in esclusi and "Appuntamento riservato" not in esclusi
     csv_filtrato = client.get(indirizzo).get_data(as_text=True)
@@ -179,9 +202,7 @@ def test_lex_esporta_con_le_rotte_native_e_i_permessi_del_profilo(tmp_path, monk
         id="f1", numero="2027/001", titolo="Pratica fatturazione", rg_completo="",
         id_cliente="visibile",
     )
-    archivio_pratiche = SimpleNamespace(get={pratica.id: pratica}.get, tutti=lambda **_: [pratica])
-    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: archivio_pratiche)
-    monkeypatch.setattr(modulo, "get_fascicoli", lambda: archivio_pratiche)
+    pratiche[pratica.id] = pratica
     documenti = {
         fatture.crea(
             id_cliente="visibile", id_fascicolo=pratica.id, data_emissione="2027-01-21",
@@ -228,6 +249,15 @@ def test_lex_esporta_con_le_rotte_native_e_i_permessi_del_profilo(tmp_path, monk
         assert stampa_href == "/agenda?vista=month&stampa=1&data=2027-01-21&q=Colloqui"
         assert "data valida" in azione("Stampa l’agenda mensile del 2027-02-31")["answer"]
         assert "testo da cercare" in azione("Stampa l’agenda con ricerca “ ”")["answer"]
+        agenda.append(Appuntamento(
+            id="collegato", titolo="Appuntamento del fascicolo", tipo=TipoAppuntamento.CONSULTAZIONE,
+            durata_minuti=60, luogo="", data_ora="2027-01-21T10:00:00", id_fascicolo=pratica.id,
+        ))
+        esportazione = azione("Esporta l’agenda in ICS cliente visibile fascicolo f1 fino al 2027-01-21")
+        href = esportazione["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        assert href == "/agenda/export.ics?id_cliente=visibile&id_fascicolo=f1&al=2027-01-21"
+        contenuto = client.get(href).get_data(as_text=True)
+        assert "Appuntamento del fascicolo" in contenuto and "Appuntamento altro cliente" not in contenuto
         permessi.remove("agenda.leggi")
         assert "non consente di consultare" in azione("Stampa l’agenda")["answer"]
 

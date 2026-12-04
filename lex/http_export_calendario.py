@@ -16,7 +16,7 @@ _RICHIESTA = re.compile(
     r'(?: (?:in )?(?P<formato>CSV|ICS|iCal))?(?: (?P<filtri>.+))?', re.I,
 )
 _FILTRO = re.compile(
-    r'\s*(?P<chiave>dal|al|fascicolo)\s+(?P<valore>"[^"\r\n]+"|“[^”\r\n]+”|«[^»\r\n]+»|[\w-]+)(?=\s|$)', re.I,
+    r'\s*(?P<chiave>dal|(?:fino\s+)?al|fascicolo|cliente)\s+(?P<valore>"[^"\r\n]+"|“[^”\r\n]+”|«[^»\r\n]+»|[\w-]+)(?=\s|$)', re.I,
 )
 _FORMATI = {
     ("agenda", "csv"): ("export_csv.agenda_csv", "Agenda", ("agenda.leggi",)),
@@ -60,8 +60,8 @@ def export_calendario_http_payload(question: str, fascicolo_id: str = "") -> dic
     while filtri:
         match = _FILTRO.match(filtri)
         if not match:
-            return risposta("Usa i filtri «dal», «al» o «fascicolo». Metti tra virgolette i riferimenti di più parole.")
-        chiave = match["chiave"].lower()
+            return risposta("Usa i filtri «dal», «al», «fascicolo» o «cliente». Metti tra virgolette i riferimenti di più parole.")
+        chiave = match["chiave"].casefold().split()[-1]
         valore = match["valore"].strip(' “„”«»"')
         if chiave == "fascicolo":
             from web.helpers import get_fascicoli
@@ -74,6 +74,18 @@ def export_calendario_http_payload(question: str, fascicolo_id: str = "") -> dic
             parametro = "id_fascicolo"
             valore_query = fascicoli[0].id
             valore = fascicoli[0].titolo
+        elif chiave == "cliente":
+            from pct.template_atti_lex_service import clienti_per_riferimento, normalize_text
+            from web.helpers import get_clienti
+            from web.services.clienti_visibilita import loader_clienti_visibili
+
+            anagrafica = loader_clienti_visibili(get_clienti)().tutti(stato=None)
+            clienti = clienti_per_riferimento(anagrafica, normalize_text(valore))
+            if len(clienti) != 1:
+                return risposta("Indica un solo cliente visibile, usando il nome completo, il codice fiscale o l’ID.")
+            parametro = "id_cliente"
+            valore_query = clienti[0].id
+            valore = clienti[0].nome_completo
         else:
             parametro = chiave
             try:

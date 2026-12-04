@@ -24,6 +24,7 @@ def filtra_export_calendario(
     dal = request.args.get("dal", "").strip()
     al = request.args.get("al", "").strip()
     fascicolo_id = request.args.get("id_fascicolo", "").strip()
+    cliente_filtro = request.args.get("id_cliente", "").strip()
     try:
         inizio = date.fromisoformat(dal) if dal else None
         fine = date.fromisoformat(al) if al else None
@@ -32,7 +33,10 @@ def filtra_export_calendario(
     if inizio and fine and fine < inizio:
         abort(400, description="La data finale deve essere uguale o successiva a quella iniziale.")
 
-    visibili = {"": True}
+    if cliente_filtro and not cliente_visibile(cliente_filtro):
+        return []
+
+    clienti_fascicoli: dict[str, str | None] = {"": ""}
     gestore = None
     risultati = []
     for voce in voci:
@@ -43,14 +47,20 @@ def filtra_export_calendario(
             giorno = data_voce(voce)
             if giorno is None or (inizio and giorno < inizio) or (fine and giorno > fine):
                 continue
-        if fid not in visibili:
+        if fid not in clienti_fascicoli:
             if gestore is None:
                 gestore = get_fascicoli()
             fascicolo = gestore.get(fid)
-            visibili[fid] = bool(
-                fascicolo and (not fascicolo.id_cliente or cliente_visibile(fascicolo.id_cliente))
+            cliente_fascicolo = str(fascicolo.id_cliente or "") if fascicolo else ""
+            clienti_fascicoli[fid] = (
+                cliente_fascicolo if fascicolo and (not cliente_fascicolo or cliente_visibile(cliente_fascicolo)) else None
             )
+        cliente_fascicolo = clienti_fascicoli[fid]
+        if cliente_fascicolo is None:
+            continue
         cliente_id = str(getattr(voce, "id_cliente", "") or "")
-        if visibili[fid] and (not cliente_id or cliente_visibile(cliente_id)):
+        if cliente_id and not cliente_visibile(cliente_id):
+            continue
+        if not cliente_filtro or cliente_filtro == (cliente_id or cliente_fascicolo):
             risultati.append(voce)
     return risultati

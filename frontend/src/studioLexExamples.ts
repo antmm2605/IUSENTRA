@@ -468,6 +468,8 @@ const esempi: Readonly<Record<string, readonly Esempio[]>> = {
   '/sigit': [
     { testo: 'Apri l’acquisizione guidata PTT del fascicolo ID {id fascicolo}', permessi: [...fascicoli, 'telematico.leggi'] },
     { testo: 'Mostra il quadro PTT del fascicolo ID {id fascicolo}', permessi: fascicoli },
+    { testo: 'Mostra il deposito PTT ID {id deposito} del fascicolo ID {id fascicolo}', permessi: fascicoli },
+    { testo: 'Leggi il dettaglio del deposito SIGIT ricevuta {ricevuta} del fascicolo ID {id fascicolo}', permessi: fascicoli },
     { testo: 'Mostra i termini PTT del fascicolo ID {id fascicolo}', permessi: fascicoli },
     { testo: 'Verifica il pacchetto PTT del fascicolo ID {id fascicolo}', permessi: fascicoli },
   ],

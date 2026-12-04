@@ -18,6 +18,12 @@ _RICHIESTA = re.compile(
     r"(?:\s+pagina ([1-9]\d{0,4}))?\s*[?!]?\s*$",
     re.I,
 )
+_DETTAGLIO_DEPOSITO = re.compile(
+    r"\s*(?:leggi|mostra(?:mi)?|consulta|apri)\s+(?:(?:il )?dettaglio (?:del )?|il )?"
+    r"deposito\s+(?:ptt|sigit|tributario)\s+(id|ricevuta)\s+([^;\r\n]+?)"
+    r"\s+(?:del|nel) fascicolo\s+(.+?)\s*[?!]?\s*$",
+    re.I,
+)
 _CONTROLLO_FILE = re.compile(
     r"\s*(?:verifica|controlla)\s+(?:(?:il |i )?(documento|file|documenti|pacchetto)\s+)(?:ptt|sigit)"
     r"(?:\s+(.+?))?\s+(?:nel|del) fascicolo\s+(.+?)"
@@ -95,6 +101,7 @@ def ptt_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
     if classifica or conferma:
         return _classifica_documento_ptt(question, classifica, conferma)
     match = _RICHIESTA.fullmatch(question)
+    dettaglio = _DETTAGLIO_DEPOSITO.fullmatch(question)
     registra = _REGISTRA_TERMINE.fullmatch(question)
     nuovo = _NUOVO_DEPOSITO.fullmatch(question)
     aggiorna = _AGGIORNA_DEPOSITO.fullmatch(question)
@@ -102,7 +109,7 @@ def ptt_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
     controllo = _CONTROLLO_FILE.fullmatch(question)
     prepara_pacchetto = _PREPARA_PACCHETTO.fullmatch(question)
     apri_sigit = _APRI_SIGIT.fullmatch(question)
-    if not any((match, registra, nuovo, aggiorna, compilazione, controllo, prepara_pacchetto, apri_sigit)):
+    if not any((match, dettaglio, registra, nuovo, aggiorna, compilazione, controllo, prepara_pacchetto, apri_sigit)):
         return None
 
     from flask import g
@@ -129,6 +136,8 @@ def ptt_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
         return risposta("Il profilo attivo non consente di consultare il quadro PTT.")
     if apri_sigit:
         richiesta, riferimento, pagina_raw = "quadro", apri_sigit[2], "1"
+    elif dettaglio:
+        richiesta, riferimento, pagina_raw = "depositi", dettaglio[3], "1"
     elif prepara_pacchetto:
         richiesta, riferimento, pagina_raw = "documenti", *prepara_pacchetto.groups()
     elif controllo:
@@ -350,7 +359,16 @@ def ptt_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
         return risposta(f"Scheda NIR. Pagina {pagina} di {pagine}.", [intestazione, *campi, fonte])
     rows = []
     if richiesta == "depositi":
-        for voce in dati["depositi"]:
+        depositi = dati["depositi"]
+        if dettaglio:
+            campo = dettaglio[1].casefold()
+            valore = dettaglio[2].strip(' “„”«»"').casefold()
+            depositi = [voce for voce in depositi if str(voce.get(campo) or "").casefold() == valore]
+            if not depositi:
+                return risposta("Nessun deposito PTT del fascicolo corrisponde al riferimento indicato.", [fonte])
+            if len(depositi) > 1:
+                return risposta("Più depositi PTT hanno la stessa ricevuta. Indica l’ID del deposito.", [fonte])
+        for voce in depositi:
             rows.append(scheda(f"Deposito PTT {voce['id']}", [
                 ("Tipo", voce.get("tipo")), ("Stato registrato", voce.get("stato")), ("RG", voce.get("rg")),
                 ("Ricevuta registrata", voce.get("ricevuta")), ("Aggiornamento", format_datetime_it(voce.get("aggiornatoIl"))),

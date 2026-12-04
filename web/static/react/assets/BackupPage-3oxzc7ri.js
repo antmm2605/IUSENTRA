@@ -1,0 +1,1 @@
+import{en as e}from"./lettura-fascicolo-N4ayPvQj.js";import{t}from"./ImpostazioniPage-G7TItI9O.js";var n=e();function r(){return(0,n.jsx)(t,{})}export{r as BackupPage};

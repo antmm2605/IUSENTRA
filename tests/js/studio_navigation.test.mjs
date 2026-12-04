@@ -350,6 +350,11 @@ test('il sottomenu PolisWeb rende reperibile la verifica di fascicolo e sentenza
   assert.doesNotMatch(lettura('/polisWeb').chatExamples.join('\n'), /Aggiorna/)
   const scrittura = descrivi('telematico.leggi', 'fascicoli.leggi', 'fascicoli.scrivi')
   assert.match(scrittura('/polisWeb').chatExamples.join('\n'), /Aggiorna il fascicolo/)
+
+  const ptt = [{ label: 'Tributario: PTT', href: '/sigit' }]
+  assert.match(rispondiDalMenu('Cerca una funzione deposito PTT ID', ptt, [], lettura), /Mostra il deposito PTT ID/)
+  assert.match(rispondiDalMenu('Cerca una funzione deposito SIGIT ricevuta', ptt, [], lettura), /Leggi il dettaglio del deposito SIGIT ricevuta/)
+  assert.deepEqual(telematico('/sigit').chatExamples, [])
 })
 
 

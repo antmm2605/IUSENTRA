@@ -156,7 +156,7 @@
     "lex/http_profilo_regia.py": "1a0c22f77a0160c9ef35a854b2e9422e7ea0af971bd6ade39169d2b2eb56d92e",
     "lex/http_proposte_scadenza.py": "53b6673c1717fc6df4a9abe12b4956610baaa8827daedf1810e6b9ce763e9520",
     "lex/http_proposte_timesheet.py": "3f589bec6a0700263b9ea6f088ab56d12d95293e38249bcb06bc7999f94d2fcb",
-    "lex/http_ptt.py": "2ec34295baef8a17aac58050a44c6f1e14b9d3c9e0c58517b68aa657eb6f4e95",
+    "lex/http_ptt.py": "5e941c5cdbf226ab1b77d46007316daafef6d47bdd34d63180f15b285f3f34d3",
     "lex/http_pulizia_condivisioni.py": "6baa96f47ea24ae9eb466acc11c68c2698f5138942a3dab05ad5eb7bfb92631b",
     "lex/http_quadro_fascicolo.py": "eb5eacc12728c6af196d2e88ee25eed1e591f64b9f20fbb6854b14627a12da1c",
     "lex/http_questionari_portale_cliente.py": "7c8079eedc8bac992d72dc7dac0249ff72349b37ce813590a79a81d33471bd63",

@@ -228,6 +228,11 @@ def test_lex_classifica_documento_ptt_con_conferma_e_revisione(tmp_path):
         deposito_lex, _ = blocchi(f"Mostra i depositi PTT {fascicolo}")
         assert {"label": "Ricevuta registrata", "value": deposito["ricevuta"]} in deposito_lex["fields"]
         assert {"label": "RG", "value": deposito["rg"]} in deposito_lex["fields"]
+        per_id, _ = blocchi(f"Mostra il deposito PTT ID {deposito['id']} {fascicolo}")
+        per_ricevuta, _ = blocchi(f"Leggi il dettaglio del deposito SIGIT ricevuta SIGIT-QA-001 {fascicolo}")
+        assert per_id == per_ricevuta == deposito_lex
+        assert "Nessun deposito PTT" in lex(f"Mostra il deposito PTT ricevuta SIGIT-QA-00 {fascicolo}")["answer"]
+        assert client.get(base, headers=H).get_json()["depositi"] == [deposito]
         termini_lex = blocchi(f"Leggi i termini PTT {fascicolo}")
         assert any({"label": "ID", "value": "costituzione"} in scheda.get("fields", []) for scheda in termini_lex)
         documenti_lex = blocchi(f"Elenca i documenti PTT {fascicolo}")

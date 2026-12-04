@@ -4644,6 +4644,13 @@ def test_lex_procura_omonimi_sceglie_cf_e_fascicolo_senza_scambiare_anagrafica(t
             bozza = risposta.split("Anteprima della procura", 1)[1]
             assert primo.codice_fiscale in bozza and "Via Roma" in bozza
             assert secondo.codice_fiscale not in bozza and "Via Collaudo Milano" not in bozza
+        domanda_invertita = "Genera una procura alle liti per RG 345/2026 presso il Tribunale di Palmi per il cliente "
+        con_fascicolo = chat(domanda_invertita + f"codice fiscale {primo.codice_fiscale}")["answer"]
+        bozza_invertita = con_fascicolo.split("Anteprima della procura", 1)[1]
+        assert primo.codice_fiscale in bozza_invertita and "Via Roma" in bozza_invertita
+        assert "345/2026" in bozza_invertita and "Palmi" in bozza_invertita
+        fascicolo_discordante = chat(domanda_invertita + f"codice fiscale {secondo.codice_fiscale}")["answer"]
+        assert "Anteprima della procura" not in fascicolo_discordante
         incompatibile = chat(base + f" con codice fiscale {secondo.codice_fiscale}" + riferimento)["answer"]
         assert "Anteprima della procura" not in incompatibile
         assert primo.codice_fiscale not in incompatibile and "Via Roma" not in incompatibile

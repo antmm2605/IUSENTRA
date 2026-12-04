@@ -190,6 +190,8 @@ def riferimenti_anagrafici_atto(query: str) -> tuple[str, str]:
     if not trovato:
         return "", ""
     cliente, *fascicoli = _FASCICOLO_NOMINATO.split(trovato[1], maxsplit=1)
+    if not fascicoli:
+        _, *fascicoli = _FASCICOLO_NOMINATO.split(testo[:trovato.start()], maxsplit=1)
     riferimento = re.split(r"\s+contro\s+", cliente, maxsplit=1)[0].strip()
     if riferimento.startswith(("fascicolo ", "rg ", "r g ")):
         return "", ""

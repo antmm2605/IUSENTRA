@@ -277,6 +277,12 @@ def test_redazione_di_questo_fascicolo_conserva_il_cliente_nominato():
     domanda = "Redigi un atto di citazione per il cliente Mario Rossi di questo fascicolo"
     assert redazione_del_fascicolo(domanda) == "redigi un atto di citazione per il cliente mario rossi"
     assert riferimenti_anagrafici_atto(domanda) == ("mario rossi", "")
+    assert riferimenti_anagrafici_atto(
+        "Genera una procura alle liti nel fascicolo ID F23 per il cliente Mario Rossi"
+    ) == ("mario rossi", "id f23")
+    assert riferimenti_anagrafici_atto(
+        "Genera una procura alle liti per RG 23/2026 presso il Tribunale di Palmi per il cliente Mario Rossi"
+    ) == ("mario rossi", "rg 23 2026 presso il tribunale di palmi")
     assert not redazione_del_fascicolo("Mostra i documenti di questo fascicolo")
     assert not redazione_del_fascicolo("Prepara un atto di citazione nel fascicolo RG 123/2026")
 

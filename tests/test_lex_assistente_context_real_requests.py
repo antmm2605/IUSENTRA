@@ -5113,9 +5113,11 @@ def test_lex_distingue_catalogo_polisweb_pdf_archiviato_e_originale_da_verificar
         assert campi["Confronto con l’originale ministeriale"] == "Confronto dei byte da eseguire"
 
 
-def test_lex_dettagli_agenda_e_scadenziario_scelgono_il_fascicolo_esatto(tmp_path):
+def test_lex_dettagli_agenda_e_scadenziario_scelgono_il_fascicolo_esatto(tmp_path, monkeypatch):
     from pct.agenda import Agenda, TipoAppuntamento
-    from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from pct.auth import Utente
+    from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
+    from pct.pec_pipeline import PecAuditRepository
     from pct.scadenziario import GestioneScadenziario, TipoTermine
     from pct.tenant import GestioneTenant
 
@@ -5136,6 +5138,29 @@ def test_lex_dettagli_agenda_e_scadenziario_scelgono_il_fascicolo_esatto(tmp_pat
         scadenza = termini.nuova("Deposito memoria", TipoTermine.DEPOSITO_MEMORIA, "2027-01-19",
                                  id_fascicolo=pratica.id, note=f"Nota {citta}")
         righe[citta] = pratica, evento, scadenza
+
+    pratica_palmi = righe["Palmi"][0]
+    fonte_registrata = fascicoli.aggiungi_documento(
+        pratica_palmi.id, "Fonte della scadenza.txt", TipoDocumento.ALTRO, b"Fonte di collaudo.",
+    )
+    fonte = termini.nuova(
+        "Termine con fonte", TipoTermine.DEPOSITO_MEMORIA, "2027-01-21", id_fascicolo=pratica_palmi.id,
+        note=f"PEC_DOCUMENT_PRESIDIO:docpresidio:{pratica_palmi.id}:{fonte_registrata.id}:prova:1",
+    )
+    senza_file = termini.nuova(
+        "Termine con fonte rimossa", TipoTermine.DEPOSITO_MEMORIA, "2027-01-21", id_fascicolo=pratica_palmi.id,
+        note=f"PEC_DOCUMENT_PRESIDIO:docpresidio:{pratica_palmi.id}:NON-PRESENTE:prova:1",
+    )
+
+    pec_audit = PecAuditRepository(Path(percorsi["EMAIL_CASELLA_DB"]).parent / "pec_audit.sqlite", tenant_id=studio.slug)
+    messaggio = pec_audit.ingest_mime(
+        b"From: fonte@example.test\r\nTo: studio@example.test\r\nSubject: Fonte del termine\r\n\r\nProva\r\n",
+        account_email="studio@example.test", enqueue=False,
+    )
+    fonte_pec = termini.nuova(
+        "Termine da PEC", TipoTermine.DEPOSITO_MEMORIA, "2027-01-21", id_fascicolo=pratica_palmi.id,
+        source_message_id=messaggio["id"],
+    )
 
     with app.test_client() as client:
         _login(client, studio, admin)
@@ -5164,6 +5189,25 @@ def test_lex_dettagli_agenda_e_scadenziario_scelgono_il_fascicolo_esatto(tmp_pat
             altro_fascicolo = righe["Reggio Calabria"][0].id
             negato = chat(f"{richiesta_id} del fascicolo ID {altro_fascicolo}")
             assert "Non ho trovato" in negato["answer"] and not negato.get("lex_unified_chat")
+
+        dettaglio = chat(f"Mostra la scadenza ID {fonte.id}")
+        azioni = dettaglio["lex_unified_chat"]["renderer_blocks"][1]["items"]
+        assert {"label": "Apri il documento nel fascicolo",
+                "href": f"/fascicoli/{pratica_palmi.id}/documenti/{fonte_registrata.id}/visualizza"} in azioni
+        dettaglio = chat(f"Mostra la scadenza ID {senza_file.id}")
+        azioni = dettaglio["lex_unified_chat"]["renderer_blocks"][1]["items"]
+        assert all(azione["label"] != "Apri il documento nel fascicolo" for azione in azioni)
+
+        domanda_pec = f"Mostra la scadenza ID {fonte_pec.id}"
+        dettaglio = chat(domanda_pec)
+        azioni = dettaglio["lex_unified_chat"]["renderer_blocks"][1]["items"]
+        assert any(azione["label"] == "Apri la fonte PEC" and messaggio["id"] in azione["href"] for azione in azioni)
+        permesso = Utente.ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(Utente, "ha_permesso", lambda utente, chiave:
+                             chiave != "messaggi.leggi" and permesso(utente, chiave))
+            dettaglio = chat(domanda_pec)
+            assert "Termine da PEC" in repr(dettaglio) and messaggio["id"] not in repr(dettaglio)
 
 
 def test_lex_archivia_i_byte_originali_e_controlla_la_sostituzione(tmp_path, monkeypatch):

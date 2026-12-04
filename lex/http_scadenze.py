@@ -283,17 +283,22 @@ def dettaglio_scadenza_http_payload(question: str, fascicolo_id: str = "") -> di
     azioni = [{"label": "Apri la scadenza", "href": url}]
     href = str(riga.get("sourceHref") or "")
     percorsi_pec = ("/api/v1/ui/email/source/", "/email/?audit_id=", "/email/?pec_audit=")
+    puo_leggere_pec = utente.ha_permesso("messaggi.leggi")
     if riga.get("sourceVerified") and href.startswith("/"):
         if riga.get("sourceKind") == "documento":
             prefisso = f"/fascicoli/{quote(str(voce.id_fascicolo), safe='')}/documenti/"
-            if pratica and href.startswith(prefisso) and href.endswith("/visualizza"):
+            if pratica and any(
+                href == f"{prefisso}{quote(str(documento.id), safe='')}/visualizza"
+                for documento in pratica.documenti
+            ):
                 azioni.append({"label": "Apri il documento nel fascicolo", "href": href})
-        elif riga.get("sourceKind") == "pec" and href.startswith(percorsi_pec):
+        elif puo_leggere_pec and riga.get("sourceKind") == "pec" and href.startswith(percorsi_pec):
             azioni.append({"label": "Apri la fonte PEC", "href": href})
             if prompt := prompt_fonti_pec_audit(href):
                 azioni.append({"label": "Leggi la fonte PEC in chat", "prompt": prompt})
     alternative = []
-    for numero, candidata in enumerate(riga.get("sourceCandidates") or [], start=1):
+    candidati_pec = riga.get("sourceCandidates") if puo_leggere_pec else None
+    for numero, candidata in enumerate(candidati_pec or [], start=1):
         collegamento = str(candidata.get("href") or "")
         if not collegamento.startswith(percorsi_pec):
             continue

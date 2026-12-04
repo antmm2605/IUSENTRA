@@ -136,7 +136,8 @@ def udienze_scadenze_http_payload(question: str, fascicolo_id: str = "") -> dict
     pagina = int(pagina_raw or 1)
     totale = (len(voci) + _PER_PAGINA - 1) // _PER_PAGINA
     if pagina > totale:
-        return risposta(f"Le voci sono disponibili in {totale} pagine." + avviso, [fonte])
+        disponibilita = "una sola pagina" if totale == 1 else f"{totale} pagine"
+        return risposta(f"Le voci sono disponibili in {disponibilita}." + avviso, [fonte])
     primo = (pagina - 1) * _PER_PAGINA
     blocchi = []
     collegamenti = []

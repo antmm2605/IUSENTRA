@@ -870,7 +870,7 @@ def test_udienze_scadenze_del_fascicolo_rispettano_permessi_e_stato(monkeypatch)
         Scadenza(id="S2", id_fascicolo="F1", titolo="Termine già concluso", data_scadenza="2027-01-22", stato=StatoTermine.COMPLETATO),
         Scadenza(id="S3", id_fascicolo="F1", titolo="Udienza visibile", data_scadenza="2027-01-21"),
     ]
-    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda _: fascicolo))
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=lambda fid: fascicolo if fid == "F1" else None))
     monkeypatch.setattr("lex.fascicolo_accesso._cliente_visibile", lambda _: False)
     app = Flask(__name__)
     app.extensions["core_runtime"] = {
@@ -888,6 +888,17 @@ def test_udienze_scadenze_del_fascicolo_rispettano_permessi_e_stato(monkeypatch)
         blocchi = payload["lex_unified_chat"]["renderer_blocks"]
         assert [blocco["title"] for blocco in blocchi if blocco["type"] == "client_card"] == ["Udienza visibile", "Termine registrato"]
         assert blocchi[-1]["items"][0]["href"] == "/fascicoli/F1#udienze"
+
+        assert "Indica il titolo" in udienze_scadenze_http_payload(domanda)["answer"]
+        assert "Non ho trovato" in udienze_scadenze_http_payload(domanda, "F2")["answer"]
+        g.utente_corrente.ha_permesso = lambda scope: scope in {"fascicoli.leggi", "agenda.leggi"}
+        solo_agenda = udienze_scadenze_http_payload(domanda, "F1")
+        assert "non consente di consultare lo Scadenziario" in solo_agenda["answer"]
+        assert "Termine registrato" not in repr(solo_agenda)
+        assert "Udienza visibile" in repr(solo_agenda)
+        assert "fonti richieste" in udienze_scadenze_http_payload("Mostra le scadenze del fascicolo", "F1")["answer"]
+        g.utente_corrente.ha_permesso = lambda _: True
+        assert "disponibili in una sola pagina" in udienze_scadenze_http_payload(domanda + " pagina 2", "F1")["answer"]
 
 
 def test_audit_fascicolo_lex_separa_operazioni_e_prova_e_richiede_permesso(monkeypatch):

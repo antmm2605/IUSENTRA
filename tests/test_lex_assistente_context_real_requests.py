@@ -1907,6 +1907,11 @@ def test_assistente_filtra_fascicoli_del_soggetto_per_ruolo(tmp_path: Path):
         assert "Indica il ruolo della nuova parte" in chat(nuovo.replace("Ruolo testimone", "Ruolo inesistente"))["answer"]
         assert "un solo fascicolo visibile" in chat(nuovo.replace(primo.id, "inesistente"))["answer"]
         assert "tipo di soggetto supportato" in chat(nuovo + "; Tipo inesistente")["answer"]
+        assert "dati identificativi non corrispondono" in chat(nuovo + "; Tipo Persona giuridica")["answer"]
+        assert "nome e cognome oppure la ragione sociale" in chat(nuovo.replace("Cognome Collaudo; ", ""))["answer"]
+        assert "già una scheda anagrafica compatibile" in chat(
+            "Crea un nuovo soggetto Nome Marco; Cognome Moscato; Codice fiscale MSCMRC80A01H501Z",
+        )["answer"]
         obsoleta = chat(nuovo)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
         fascicoli.aggiorna(primo.id, codice_ufficio_portale="UFFICIO-VERIFICA")
         assert "I dati identificativi del fascicolo sono cambiati" in chat(obsoleta)["answer"]
@@ -1943,6 +1948,7 @@ def test_assistente_filtra_fascicoli_del_soggetto_per_ruolo(tmp_path: Path):
             "Elenca soggetti ruolo testimone",
             f"Elenca soggetti fascicolo id {primo.id}; ruolo testimone",
             f"Mostra i fascicoli del soggetto id {soggetto.id} solo come testimone",
+            f"Crea un nuovo soggetto Nome Nuovo; Cognome Testimone; Ruolo testimone; Fascicolo ID {primo.id}",
         ):
             risposta = client.post("/api/assistente/context", json={"question": domanda}).get_json()
             assert "non consente" in risposta["answer"]

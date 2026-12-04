@@ -95,6 +95,16 @@ def test_lettore_cliente_seleziona_titolo_esatto_e_ignora_documenti_eliminati():
     fascicolo = SimpleNamespace(documenti=[sepolto, documento, simile])
     assert _seleziona_documenti([fascicolo], "Atto.pdf") == [(fascicolo, documento)]
     assert _seleziona_documenti([fascicolo], "Atto") == [(fascicolo, documento)]
+    trattino = SimpleNamespace(id="C", nome="Sentenza-ricevuta.pdf")
+    spazio = SimpleNamespace(id="D", nome="Sentenza ricevuta.pdf")
+    alias = SimpleNamespace(id="E", nome="Acquisizione.pdf", nome_originale="Sentenza-ricevuta.pdf")
+    fascicolo.documenti = [trattino, spazio]
+    assert _seleziona_documenti([fascicolo], "Sentenza-ricevuta.pdf") == [(fascicolo, trattino)]
+    assert _seleziona_documenti([fascicolo], "Sentenza ricevuta.pdf") == [(fascicolo, spazio)]
+    assert _seleziona_documenti([fascicolo], "sentenza_ricevuta.pdf") == [(fascicolo, trattino), (fascicolo, spazio)]
+    fascicolo.documenti.append(alias)
+    assert _seleziona_documenti([fascicolo], "Sentenza-ricevuta.pdf") == [(fascicolo, trattino), (fascicolo, alias)]
+
 
 
 def test_lettore_cliente_legge_la_pagina_pdf_scelta_e_attesta_la_fine():

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 from pathlib import Path
 from urllib.parse import quote
 
@@ -140,9 +141,10 @@ def _seleziona_documenti(fascicoli, riferimento: str, *, consenti_id_portale: bo
         chiave = id_portale[1].strip(' “„”«»"').casefold()
     else:
         chiave = riferimento[3:].strip().casefold() if prefisso_id else normalize_text(riferimento)
-    if not chiave:
+    letterale = unicodedata.normalize("NFC", riferimento.strip()).casefold()
+    if not letterale or (prefisso_id and not chiave):
         return []
-    esatti, nomi_senza_estensione = [], []
+    letterali, esatti, nomi_senza_estensione = [], [], []
     for fascicolo in fascicoli:
         for documento in fascicolo.documenti:
             if not getattr(documento, "id", None) or getattr(documento, "eliminato_il", ""):
@@ -153,11 +155,14 @@ def _seleziona_documenti(fascicoli, riferimento: str, *, consenti_id_portale: bo
                     esatti.append((fascicolo, documento))
                 continue
             nomi = _titoli(documento)
-            if chiave in {normalize_text(nome) for nome in (*nomi, documento.id)}:
+            possibili_riferimenti = (*nomi, documento.id)
+            if letterale in {unicodedata.normalize("NFC", nome).casefold() for nome in possibili_riferimenti}:
+                letterali.append((fascicolo, documento))
+            elif chiave and chiave in {normalize_text(nome) for nome in possibili_riferimenti}:
                 esatti.append((fascicolo, documento))
-            elif chiave in {normalize_text(Path(nome).stem) for nome in nomi if nome}:
+            elif chiave and chiave in {normalize_text(Path(nome).stem) for nome in nomi if nome}:
                 nomi_senza_estensione.append((fascicolo, documento))
-    return esatti or nomi_senza_estensione
+    return letterali or esatti or nomi_senza_estensione
 
 
 def _testo_documento(data: bytes, nome: str, numero: int) -> tuple[str, int, str, list[str]]:

@@ -89,6 +89,7 @@ def test_api_react_pec_salva_username_smtp_separato(tmp_path: Path):
 
 
 def test_lex_parametri_posta_rispecchiano_configurazione_nativa_e_conferma(tmp_path, monkeypatch):
+    from pct.auth import Utente
     from tests.test_applicazioni import _crea_operatore, _login
     from web.services import react_impostazioni_bridge
 
@@ -139,6 +140,13 @@ def test_lex_parametri_posta_rispecchiano_configurazione_nativa_e_conferma(tmp_p
         monkeypatch.setattr(react_impostazioni_bridge, "run_react_impostazioni_test", test_connessione)
         assert "ha verificato la connessione" in lex("Verifica SMTP")["answer"]
         assert "non è riuscito" in lex("Verifica ricezione PEC")["answer"]
+        assert chiamate == [("smtp", {}), ("pec-imap", {})]
+
+        permesso = Utente.ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(Utente, "ha_permesso", lambda utente, chiave: chiave != "admin.configura" and permesso(utente, chiave))
+            assert "non consente di configurare o verificare" in lex("Verifica SMTP")["answer"]
+            assert "non consente di modificare" in lex("Modifica la porta invio della PEC a “25”")["answer"]
         assert chiamate == [("smtp", {}), ("pec-imap", {})]
 
         assert "porta intera" in lex("Modifica la porta invio della PEC a “0”")["answer"]

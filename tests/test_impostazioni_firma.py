@@ -151,6 +151,11 @@ def test_lex_firma_aggiorna_le_impostazioni_native_e_gestisce_conferme_superate(
         assert "68" in str(configurazione_firma_http_payload("Mostra la configurazione della firma"))
         assert "tab=firma" in str(configurazione_firma_http_payload("Apri le impostazioni della firma"))
 
+        posizione = proponi(modifica, 'Imposta la posizione della firma visibile in "In basso a sinistra"')
+        assert "lex_unified_chat" in modifica(posizione)
+        assert leggi_configurazione_firma_studio()["visible_signature_mode"] == "basso_sinistra"
+        assert "non è più valida" in modifica(posizione)["answer"]
+
         personale = modifica_firma_personale_http_payload
         assert "Firma dello studio, Dispositivo o Firma remota" in personale(
             'Imposta la mia firma in "altro"')["answer"]

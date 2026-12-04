@@ -193,6 +193,15 @@ def test_lex_consulta_stato_sdi_e_pagamenti_senza_credenziali(tmp_path):
         assert configurazione["bonifico_iban"] == "IT60X0542811101000000123456"
         assert "non è più valida" in domanda(nuovo)["answer"]
 
+        prima_della_modifica = client.get("/api/v1/ui/impostazioni").get_json()
+        assert "Modalità disponibili per Stripe" in domanda("Imposta Stripe in modalità sandbox")["answer"]
+        assert "indirizzo PEC valido" in domanda("Imposta la PEC notifiche SdI a indirizzo-incompleto")["answer"]
+        assert "trattini bassi" in domanda("Imposta il codice canale SdI a codice con spazi")["answer"]
+        assert "già registrata" in domanda("Imposta Stripe in modalità test")["answer"]
+        dopo_le_richieste = client.get("/api/v1/ui/impostazioni").get_json()
+        assert prima_della_modifica["sdi"] == dopo_le_richieste["sdi"]
+        assert prima_della_modifica["pagamenti"] == dopo_le_richieste["pagamenti"]
+
 
 def test_lex_notifiche_legge_promemoria_e_registro_con_dettagli_del_profilo(tmp_path, monkeypatch):
     from datetime import date, timedelta

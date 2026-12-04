@@ -56,10 +56,11 @@ export function rispondiDalMenu(
     const etichetta = voce.label.replace(/[\\[\]]/g, '')
     return `- ${percorso.join(' › ')} › [${etichetta}](${voce.href})`
   }
-  if (/^(?:(?:mostra(?:mi)?|elenca|dimmi) (?:tutte )?(?:(?:il|le) )?)?(?:menu(?: principale| completo| di iusentra| e sottomenu)?|funzioni del menu|tutte le funzioni del menu)$/.test(testo)) {
+  const indiceCompleto = /^(?:(?:mostra(?:mi)?|elenca|dimmi) )?(?:(?:tutt[ie] )?(?:il|i|le) )?(?:menu(?: principale| completo| di iusentra| e (?:i )?sottomenu)?|sottomenu|funzioni del menu)$/
+  if (indiceCompleto.test(testo)) {
     return ['Nel menu IUSENTRA disponibile per questa sessione trovi:', '', ...percorsi.map(riga)].join('\n')
   }
-  const sottomenu = /^(?:(?:mostra(?:mi)?|elenca|dimmi) )?(?:(?:il|i) )?(?:menu|sottomenu)(?: (?:di|del|della|delle|dei))? (.+)$/.exec(testo)
+  const sottomenu = /^(?:(?:mostra(?:mi)?|elenca|dimmi) )?(?:(?:tutti )?(?:il|i) )?(?:menu|sottomenu)(?: (?:di|del|della|delle|dei))? (.+)$/.exec(testo)
   if (sottomenu) {
     const chiave = sottomenu[1]
     const voci = percorsi.filter(({ percorso }) =>

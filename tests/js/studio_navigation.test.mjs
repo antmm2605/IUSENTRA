@@ -428,6 +428,9 @@ test('Lex elenca e ritrova ogni voce del menu reale con la sezione corrispondent
   const hrefOrdinati = elementi => elementi.map(voce => voce.href).sort()
   assert.deepEqual(hrefOrdinati([...principali, ...sezioni.flatMap(sezione => sezione.items)]), hrefOrdinati(voci(dichiarazioni)))
   const menu = rispondiDalMenu('Mostra il menu completo', principali, sezioni)
+  assert.equal(rispondiDalMenu('Mostrami il menù e i sottomenù', principali, sezioni), menu)
+  assert.equal(rispondiDalMenu('Tutte le funzioni del menu', principali, sezioni), menu)
+  assert.equal(rispondiDalMenu('Elenca tutti i sottomenù', principali, sezioni), menu)
   for (const voce of principali) assert.ok(menu.includes(`[${voce.label}](${voce.href})`), voce.href)
   for (const sezione of sezioni) {
     const sottomenu = rispondiDalMenu(`Mostra il sottomenu di ${sezione.label}`, principali, sezioni)

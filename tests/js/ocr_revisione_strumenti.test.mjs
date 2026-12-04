@@ -71,3 +71,17 @@ test('la stampa riconosce un PDF dai primi byte, non dal nome', async () => {
   assert.equal(await eUnPdf(new Blob(['%PDF-1.7 ...'])), true)
   assert.equal(await eUnPdf(new Blob(['<html>errore</html>'], { type: 'application/pdf' })), false)
 })
+
+test('la richiesta OCR inoltra l’ID selezionato al catalogo del fascicolo', async (t) => {
+  const { elencaDocumentiRiconoscibili } = await import('../../frontend/src/services/documentoOcr.ts')
+  const fetch = t.mock.method(globalThis, 'fetch', async () => Response.json({
+    ok: true,
+    documents: [{ id: 'atto+7', nome: 'Atto.pdf', formato: 'pdf' }],
+  }))
+  const elenco = await elencaDocumentiRiconoscibili('F1', undefined, 'atto+7')
+  const [chiamata] = fetch.mock.calls
+  const url = new URL(chiamata.arguments[0], 'https://studio.example.test')
+  assert.equal(url.pathname, '/api/v1/ui/document-tools/fascicoli/F1/documenti-riconoscibili')
+  assert.equal(url.searchParams.get('documento_id'), 'atto+7')
+  assert.equal(elenco[0].id, 'atto+7')
+})

@@ -43,9 +43,11 @@ def riconoscimento_testo_http_payload(question: str, fascicolo_id: str = "") -> 
     if len(candidati) != 1:
         return risposta("Indica un solo documento presente nel fascicolo. Se il nome è ambiguo, usa l’ID.")
     fascicolo, documento = candidati[0]
-    if not any(voce["id"] == str(documento.id) for voce in documenti_riconoscibili(gestore, fascicolo.id)):
+    id_documento = str(documento.id)
+    documenti = documenti_riconoscibili(gestore, fascicolo.id, documento_iniziale=id_documento)
+    if not any(voce["id"] == id_documento for voce in documenti):
         return risposta("Il documento non è disponibile nell’elenco del riconoscimento del testo.")
-    query = urlencode({"ocr_documento": str(documento.id)})
+    query = urlencode({"ocr_documento": id_documento})
     href = f"/fascicoli/{quote(str(fascicolo.id), safe='')}?{query}#documenti"
     scheda = _scheda(documento.nome, [("Fascicolo", fascicolo.titolo)])
     scheda["actions"] = [{"label": "Apri riconoscimento del testo", "href": href}]

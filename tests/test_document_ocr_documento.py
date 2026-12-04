@@ -701,3 +701,38 @@ def test_pdf_breve_conserva_il_testo_nativo_se_ocr_non_disponibile(monkeypatch):
     assert "Tribunale di Bari." in " ".join(esito.paragraphs)
     with pytest.raises(DocumentToolError, match="Motore OCR non disponibile"):
         riconoscimento.riconosci_pagina(_pdf_senza_testo(), "scansione.pdf")
+
+
+def test_lex_e_pannello_ocr_ritrovano_un_documento_oltre_il_limite(monkeypatch, tmp_path, niente_ocr):
+    from types import SimpleNamespace
+    from urllib.parse import parse_qs, urlsplit
+
+    from lex.http_riconoscimento_testo import riconoscimento_testo_http_payload
+    from web import helpers
+
+    documenti = [_Documento(f"d{i}", f"Atto {i}.pdf") for i in range(sorgente_fascicolo.MAX_DOCUMENTI_ELENCO)]
+    percorso = tmp_path / "allegato.pdf"
+    percorso.write_bytes(_pdf_con_testo())
+    gestore = _Gestore([*documenti, _Documento("oltre", "Allegato.pdf")], {"oltre": percorso})
+    fascicolo = gestore.get("F1")
+    fascicolo.id, fascicolo.id_cliente, fascicolo.titolo = "F1", "", "Pratica OCR"
+    monkeypatch.setattr(helpers, "get_fascicoli", lambda: gestore)
+    app = _app(monkeypatch, gestore)
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
+        risposta = riconoscimento_testo_http_payload("Riconosci il testo del documento ID oltre", "F1")
+        scheda, = risposta["lex_unified_chat"]["renderer_blocks"]
+        selezionato, = parse_qs(urlsplit(scheda["actions"][0]["href"]).query)["ocr_documento"]
+
+    client = app.test_client()
+    url = "/api/v1/ui/document-tools/fascicoli/F1/documenti-riconoscibili"
+    consueto = client.get(url).get_json()["documents"]
+    mirato = client.get(url, query_string={"documento_id": selezionato}).get_json()["documents"]
+    assert selezionato == "oltre"
+    assert selezionato not in {voce["id"] for voce in consueto}
+    assert [voce["id"] for voce in mirato] == [selezionato, *(voce["id"] for voce in consueto[:-1])]
+    lettura = client.post(
+        "/api/v1/ui/document-tools/ocr-documento",
+        data={"fascicolo_id": "F1", "documento_id": selezionato, "pagina": "1"},
+    )
+    assert lettura.status_code == 200 and lettura.get_json()["pagina"]["origine"] == "testo"

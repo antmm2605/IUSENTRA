@@ -102,8 +102,11 @@ async function leggiPayload(response: Response): Promise<Payload> {
 }
 
 /** Documenti del fascicolo su cui il riconoscimento puo' lavorare. */
-export async function elencaDocumentiRiconoscibili(fascicoloId: string, signal?: AbortSignal): Promise<DocumentoRiconoscibile[]> {
-  const response = await fetch(`/api/v1/ui/document-tools/fascicoli/${encodeURIComponent(fascicoloId)}/documenti-riconoscibili`, {
+export async function elencaDocumentiRiconoscibili(
+  fascicoloId: string, signal?: AbortSignal, documentoIniziale?: string,
+): Promise<DocumentoRiconoscibile[]> {
+  const query = documentoIniziale ? `?${new URLSearchParams({ documento_id: documentoIniziale })}` : ''
+  const response = await fetch(`/api/v1/ui/document-tools/fascicoli/${encodeURIComponent(fascicoloId)}/documenti-riconoscibili${query}`, {
     credentials: 'same-origin',
     headers: { Accept: 'application/json' },
     signal,

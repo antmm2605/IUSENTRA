@@ -84,7 +84,7 @@ export default function FascicoloOcr({ fascicoloId, reference, documentoIniziale
     setOccupato('Lettura dei documenti del fascicolo…')
     setErrore('')
     try {
-      const elenco = await elencaDocumentiRiconoscibili(fascicoloId)
+      const elenco = await elencaDocumentiRiconoscibili(fascicoloId, undefined, documentoIniziale)
       if (!vivo.current) return
       setDocumenti(elenco)
       const inizialeDisponibile = elenco.some((voce) => voce.id === documentoIniziale)

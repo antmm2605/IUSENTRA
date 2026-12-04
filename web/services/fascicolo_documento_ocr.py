@@ -59,7 +59,9 @@ def _etichetta_dimensione(byte: int) -> str:
     return f"{byte / (1024 * 1024):.1f} MB".replace(".", ",")
 
 
-def documenti_riconoscibili(gestore_fascicoli: Any, fascicolo_id: str) -> list[dict[str, Any]]:
+def documenti_riconoscibili(
+    gestore_fascicoli: Any, fascicolo_id: str, *, documento_iniziale: str = "",
+) -> list[dict[str, Any]]:
     """Documenti del fascicolo su cui il riconoscimento del testo puo' lavorare.
 
     I formati non leggibili (fogli di calcolo, buste XML, archivi) non vengono
@@ -74,7 +76,12 @@ def documenti_riconoscibili(gestore_fascicoli: Any, fascicolo_id: str) -> list[d
         raise DocumentToolError("Fascicolo non trovato.")
 
     voci: list[dict[str, Any]] = []
-    for documento in list(getattr(fascicolo, "documenti", []) or []):
+    documenti = list(getattr(fascicolo, "documenti", []) or [])
+    if documento_iniziale:
+        documenti.sort(key=lambda documento: str(documento.id) != documento_iniziale)
+    for documento in documenti:
+        if getattr(documento, "eliminato_il", ""):
+            continue
         nome = _nome_documento(documento)
         suffisso = _estensione_nota(documento)
         if not suffisso and not riconoscibile(nome):

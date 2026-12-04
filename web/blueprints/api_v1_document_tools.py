@@ -377,7 +377,10 @@ def search_matters():
 def list_recognisable_documents(id_fasc: str):
     """Documenti gia' nel fascicolo su cui si puo' riconoscere il testo."""
     try:
-        response = jsonify({"ok": True, "documents": documenti_riconoscibili(get_fascicoli(), id_fasc)})
+        documenti = documenti_riconoscibili(
+            get_fascicoli(), id_fasc, documento_iniziale=request.args.get("documento_id", "").strip(),
+        )
+        response = jsonify({"ok": True, "documents": documenti})
         response.headers["Cache-Control"] = "no-store"
         return response
     except Exception as exc:

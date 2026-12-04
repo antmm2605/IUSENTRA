@@ -209,3 +209,48 @@ def test_lex_pagina_report_variazioni_uffici_dall_azione():
         indietro, = blocchi[-1]["items"]
         assert indietro["label"] == "Pagina precedente"
         assert indietro["prompt"].endswith("pagina 1")
+
+
+def test_lex_repertorio_apre_il_codice_esatto_e_pagina_i_risultati(monkeypatch):
+    from types import SimpleNamespace
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask, g
+    from lex.http_uffici_giudiziari import uffici_giudiziari_http_payload as lex
+    from pct import uffici_giudiziari
+    from web.services.react_telematico_bridge import build_react_tribunali_payload
+
+    uffici = [
+        {"nome": f"Tribunale di Prova {i}", "codice": f"U{i}", "tipo": "TRIBUNALE", "pec": f"ufficio{i}@pec.test"}
+        for i in range(10)
+    ]
+    uffici.append({"nome": "Procura di Prova", "codice": "P1", "tipo": "PROCURA"})
+    gestore = SimpleNamespace(
+        carica=lambda: uffici, stato=lambda: {"sorgente": "Collaudo", "aggiornato_il": "2026-12-01", "scaduta": False},
+    )
+    monkeypatch.setattr(uffici_giudiziari, "get_gestore", lambda: gestore)
+
+    domanda = "Cerca uffici giudiziari tipo tribunale Prova"
+    report = "Mostra lo stato dell’elenco degli uffici giudiziari"
+    with Flask(__name__).test_request_context():
+        assert "non consente" in lex(domanda)["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "non consente" in lex(report)["answer"]
+        nativo = build_react_tribunali_payload()
+        prima = lex(domanda)["lex_unified_chat"]["renderer_blocks"]
+        assert [blocco["title"] for blocco in prima[1:-1]] == [ufficio["nome"] for ufficio in nativo["offices"][:8]]
+        avanti, = prima[-1]["items"]
+        seconda = lex(avanti["prompt"])["lex_unified_chat"]["renderer_blocks"]
+        assert [blocco["title"] for blocco in seconda[1:-1]] == ["Tribunale di Prova 8", "Tribunale di Prova 9"]
+        assert "in 2 pagine" in lex(domanda + " pagina 3")["answer"]
+
+        esatta = lex("Cerca ufficio giudiziario PEC ufficio1@pec.test")
+        riepilogo, scheda = esatta["lex_unified_chat"]["renderer_blocks"]
+        assert scheda["title"] == "Tribunale di Prova 1"
+        assert {"label": "Codice ufficio", "value": "U1"} in scheda["fields"]
+        assert parse_qs(urlsplit(riepilogo["actions"][0]["href"]).query) == {"q": ["ufficio1@pec.test"]}
+        assert "Nessun ufficio corrisponde" in lex("Cerca ufficio giudiziario codice U")["answer"]
+
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "utenti.leggi")
+        stato, = lex(report)["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Uffici censiti", "value": str(nativo["summary"]["total"])} in stato["fields"]

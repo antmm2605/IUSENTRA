@@ -475,7 +475,12 @@ def test_lex_tema_sito_rifiuta_codici_inesistenti_e_proposte_superate(tmp_path):
     from pct.studio_site_theme import list_theme_templates
     from web.services.studio_site_runtime import ensure_current_studio_site, studio_site_repository
 
+    from web.blueprints.studio_site_builder import studio_site_builder
+    from web.blueprints.studio_site_public import studio_site_public
+
     app = Flask(__name__)
+    app.register_blueprint(studio_site_builder)
+    app.register_blueprint(studio_site_public)
     app.config.update(
         SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"),
         FASCICOLI_DB=str(tmp_path / "fascicoli" / "fascicoli.json"),
@@ -508,6 +513,22 @@ def test_lex_tema_sito_rifiuta_codici_inesistenti_e_proposte_superate(tmp_path):
         comando = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
         repo.save_page(sito["id"], {"title": "Pagina aggiunta dopo la proposta", "status": "draft"})
         assert "Le pagine o il design sono cambiati" in json.dumps(tema(comando))
+
+        attivo = tema("Mostra il tema del sito dello studio")["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Codice", "value": sito["theme_template"]} in attivo["fields"]
+        proposta = tema(base + modello["code"])
+        applica = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        assert "applicato" in tema(applica)["answer"]
+        assert repo.get_site_by_id(sito["id"])["theme_template"] == modello["code"]
+        assert "non è più disponibile" in tema(applica)["answer"]
+
+        prima = {pagina["id"] for pagina in repo.list_pages(sito["id"])}
+        proposta = tema("Genera il sito dello studio in stile istituzionale")
+        genera = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        assert {pagina["id"] for pagina in repo.list_pages(sito["id"])} == prima
+        assert "Generazione del sito completata" in tema(genera)["answer"]
+        nuove = [pagina for pagina in repo.list_pages(sito["id"]) if pagina["id"] not in prima]
+        assert nuove and all(pagina["status"] == "draft" for pagina in nuove)
 
 
 def test_lex_redazione_sito_legge_solo_le_lavorazioni_dello_studio_attivo(tmp_path):

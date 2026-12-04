@@ -243,8 +243,8 @@ def verifica_sentenza_corrente_http_payload(question: str, riferimento: object, 
         return None
 
     from .http_sentenza_cliente import (
-        _RISPOSTA_UFFICIO, chiarisci_rg_sentenza, riferimento_sentenza_cliente, riferimento_sentenza_pec_selezionata,
-        riferimento_sentenza_selezionata, sentenza_cliente_http_payload,
+        _RISPOSTA_UFFICIO, chiarisci_rg_sentenza, riferimento_sentenza_cliente, riferimento_sentenza_fascicolo,
+        riferimento_sentenza_pec_selezionata, riferimento_sentenza_selezionata, sentenza_cliente_http_payload,
     )
 
     scelta_ufficio = bool(precedente_verifica and _RISPOSTA_UFFICIO.fullmatch(question.strip()))
@@ -256,12 +256,18 @@ def verifica_sentenza_corrente_http_payload(question: str, riferimento: object, 
             return direct_answer_payload(question, chiarimento["answer"], query_type="verifica_polisweb")
         identificazione = (riferimento_sentenza_cliente(question, domanda_sentenza) if scelta_ufficio
                            else riferimento_sentenza_cliente(domanda_sentenza))
-        if not identificazione:
+        if identificazione:
+            selezione = sentenza_cliente_http_payload(question, *identificazione)
+        elif not scelta_ufficio and (pratica := riferimento_sentenza_fascicolo(domanda_sentenza)):
+            nome_fascicolo, _, solo_allegati = pratica
+            selezione = sentenza_cliente_http_payload(
+                question, riferimento_fascicolo=nome_fascicolo, solo_allegati=solo_allegati,
+            )
+        else:
             return direct_answer_payload(
-                question, "Indica il cliente, il numero di R.G., l’anno e l’ufficio giudiziario della sentenza.",
+                question, "Indica il cliente, il numero di R.G., l’anno e l’ufficio giudiziario della sentenza oppure il fascicolo.",
                 query_type="verifica_polisweb",
             )
-        selezione = sentenza_cliente_http_payload(question, *identificazione)
         if not (riferimento := selezione.get("riferimento_sentenza")):
             for blocco in selezione.get("lex_unified_chat", {}).get("renderer_blocks", []):
                 if blocco.get("title") != "Uffici giudiziari registrati":

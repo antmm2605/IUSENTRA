@@ -772,6 +772,15 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
         assert consultazioni == [palmi.id, palmi.id]
         chat([{"role": "user", "content": scelta_palmi["prompt"]}])
         assert consultazioni == [palmi.id, palmi.id, palmi.id]
+        titolo_ambiguo = verifica_file(f"Verifica la sentenza del fascicolo «{palmi.titolo}» con PolisWeb")
+        assert "Più fascicoli visibili" in titolo_ambiguo["answer"]
+        assert consultazioni == [palmi.id, palmi.id, palmi.id]
+        numero_interno = verifica_file(f"Verifica la sentenza del fascicolo numero {palmi.numero} con PolisWeb")
+        parametri_numero = parse_qs(urlsplit(numero_interno["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["href"]).query)
+        assert parametri_numero["fascicolo_id"] == [palmi.id]
+        assert parametri_numero["id_documento"] == ["DOC-PALMI"]
+        assert consultazioni[-1] == palmi.id
+
 
         senza_id = chat([{"role": "user", "content": (
             "Mostra la sentenza del cliente Marco Moscato con RG 23/2026 presso Tribunale di Reggio Calabria"

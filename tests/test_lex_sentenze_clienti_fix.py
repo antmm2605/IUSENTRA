@@ -41,6 +41,27 @@ def test_riferimento_sentenza_per_titolo_o_numero_del_fascicolo():
     )
 
 
+def test_riscontro_polisweb_con_titolo_usa_il_pdf_selezionato(monkeypatch):
+    from lex import http_registro_cancelleria, http_sentenza_cliente
+
+    impronta = "a" * 64
+    domanda = "Verifica la sentenza del fascicolo «Recupero credito» con PolisWeb"
+
+    def seleziona(question, *, riferimento_fascicolo, solo_allegati):
+        assert question == domanda and riferimento_fascicolo == "Recupero credito" and not solo_allegati
+        return {"riferimento_sentenza": f"sentenza id D1 del fascicolo id F1 con impronta {impronta}"}
+
+    def verifica(question, *, domanda_originale):
+        assert domanda_originale == domanda
+        assert question == f"Verifica il fascicolo id F1 documento id D1 con impronta {impronta} con PolisWeb"
+        return {"query_type": "verifica_polisweb", "answer": "Riscontro sul PDF richiesto"}
+
+    monkeypatch.setattr(http_sentenza_cliente, "sentenza_cliente_http_payload", seleziona)
+    monkeypatch.setattr(http_registro_cancelleria, "verifica_registro_http_payload", verifica)
+    risposta = http_registro_cancelleria.verifica_sentenza_corrente_http_payload(domanda, None)
+    assert risposta["answer"] == "Riscontro sul PDF richiesto"
+
+
 # ─────────────────────────────────────────────────────────────────
 # TC-01  should_run_public_research — giurisprudenza_specifica
 # ─────────────────────────────────────────────────────────────────

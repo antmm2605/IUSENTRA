@@ -887,3 +887,58 @@ def test_lex_regia_lega_cronologia_e_ricevuta_originale_alla_sessione_esatta(tmp
             [importata] = aggiornato.list_receipts(deposito.id)
             assert importata.fascicolo_id == fascicolo.id and importata.original_hash_sha256 == sha256(consegna).hexdigest()
             assert len(aggiornato.list_receipts(sessione.id)) == 1
+
+
+def test_lex_prepara_solo_la_sessione_regia_confermata_per_il_fascicolo_esatto(tmp_path):
+    from tests.test_applicazioni import _crea_operatore, _login
+
+    app, _, fascicolo = _app_with_fascicolo(tmp_path)
+    _crea_operatore(app)
+
+    def sessioni():
+        with app.app_context():
+            repo = app.extensions["core_runtime"]["get_practice_engine"]()
+            return repo.list_deposit_sessions(fascicolo.id)
+
+    with app.test_client() as client:
+        _login(client)
+
+        def chat(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        comando = f"Prepara la sessione di deposito Regia del fascicolo ID {fascicolo.id}"
+        assert "Conferma prima il profilo" in chat(comando)["answer"]
+        assert "un solo fascicolo visibile" in chat(comando.replace(fascicolo.id, "inesistente"))["answer"]
+        _conferma_profilo_regia(app, client, fascicolo)
+
+        def proponi():
+            [scheda] = chat(comando)["lex_unified_chat"]["renderer_blocks"]
+            assert scheda["title"] == fascicolo.titolo
+            assert {"label": "Ufficio giudiziario", "value": fascicolo.tribunale} in scheda["fields"]
+            [azione] = scheda["actions"]
+            assert azione["requires_confirmation"]
+            return azione["prompt"]
+
+        vecchia = proponi()
+        assert sessioni() == []
+        with app.app_context():
+            gestore = app.extensions["core_runtime"]["get_fascicoli"]()
+            gestore.aggiungi_documento(fascicolo.id, "Aggiornamento dopo la proposta.pdf", TipoDocumento.ALLEGATO, pdfa_bytes())
+        assert "è cambiata" in chat(vecchia)["answer"]
+        assert sessioni() == []
+        conferma = proponi()
+        esito = chat(conferma)
+        assert esito["answer"] == "Sessione creata in preparazione."
+        riepilogo, *controlli = esito["lex_unified_chat"]["renderer_blocks"]
+        [sessione] = sessioni()
+        assert {"label": "Sessione di deposito", "value": sessione.id} in riepilogo["fields"]
+        assert {"label": "Stato", "value": "IN_PREPARAZIONE"} in riepilogo["fields"]
+        assert riepilogo["actions"][0]["href"] == f"/fascicoli/{fascicolo.id}#presidio-fascicolo"
+        nativo = client.post(f"/api/v1/ui/fascicoli/{fascicolo.id}/predeposito/check").get_json()
+        assert [riga["title"] for riga in controlli] == [
+            riga["key"] for riga in [*nativo["blockers"], *nativo["warnings"]]
+        ]
+        assert "non è più valida" in chat(conferma)["answer"]
+        assert [voce.id for voce in sessioni()] == [sessione.id]

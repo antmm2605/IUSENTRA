@@ -187,6 +187,22 @@ def test_lex_esporta_con_le_rotte_native_e_i_permessi_del_profilo(tmp_path, monk
         assert "Appuntamento visibile" in dati and "Appuntamento altro cliente" not in dati and "Appuntamento riservato" not in dati
     assert "Appuntamento riservato" not in client.get("/agenda/export.ics?id_cliente=riservato").get_data(as_text=True)
 
+    from pct.agenda import StatoAppuntamento
+
+    agenda[1].stato = StatoAppuntamento.ANNULLATO
+    with app.test_request_context():
+        app.preprocess_request()
+        payload = azione('Esporta l’agenda in CSV stato annullato cliente "Collaudo Alba"')
+        [scheda] = payload["lex_unified_chat"]["renderer_blocks"]
+        href = scheda["actions"][0]["href"]
+        assert "stato=ANNULLATO" in href and "id_cliente=visibile" in href
+        assert "stato valido" in azione("Esporta l’agenda in CSV stato errato")["answer"]
+    storico = client.get(href).get_data(as_text=True)
+    assert "Appuntamento visibile" in storico and "ANNULLATO" in storico
+    assert "Appuntamento altro cliente" not in storico and "Appuntamento riservato" not in storico
+    assert client.get("/export/agenda.csv?stato=errato").status_code == 400
+    assert "Appuntamento visibile" not in client.get("/export/agenda.csv?stato=COMPLETATO").get_data(as_text=True)
+
     esclusi = client.get(download["href"]).get_data(as_text=True)
     assert "Appuntamento visibile" not in esclusi and "Appuntamento riservato" not in esclusi
     csv_filtrato = client.get(indirizzo).get_data(as_text=True)

@@ -84,7 +84,7 @@
     "lex/http_elimina_soggetto.py": "f927c1b4659c047df8850201f6552555503f224105a278a95ea654915add4334",
     "lex/http_eml_archiviato.py": "49aa8f84b1405d72ba87d317d3e3e15dd3981c897c0f6359832afb9c1602cbca",
     "lex/http_esito_udienza.py": "0c36afecbd3d7ee1dd1af02c25c45958507e394db097d7343b2db21049196048",
-    "lex/http_export_calendario.py": "2c14e02807087f6a8fa98be4b2be5f94ded65de6c7fe51ab60310916cc51b43a",
+    "lex/http_export_calendario.py": "c6f68b139cfd73e84cfa18cc186cc99ef8c7f1b368b292113a26449ee9db1362",
     "lex/http_export_elenchi.py": "b30a208316b344cf237590c3e227bcbae9a175d017daa21b2068ff51c5cb6de2",
     "lex/http_firma_conferimento_studio.py": "ad1675001389963faf08e0a1e1c19c92c3f7e89785384fe0384dc06947beca2e",
     "lex/http_firme_portale_cliente.py": "0f191cde3233c253b2fc732f1ec565e6814de04ccc8df874f62f25bc1b3e080c",

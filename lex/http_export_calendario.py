@@ -6,6 +6,8 @@ from datetime import date
 
 from flask import g, url_for
 
+from pct.agenda import StatoAppuntamento
+
 from .fascicolo_accesso import fascicoli_per_riferimento
 from .formatting.ui_payloads import direct_answer_payload
 from .http_depositi_portale import _scheda
@@ -16,7 +18,7 @@ _RICHIESTA = re.compile(
     r'(?: (?:in )?(?P<formato>CSV|ICS|iCal))?(?: (?P<filtri>.+))?', re.I,
 )
 _FILTRO = re.compile(
-    r'\s*(?P<chiave>dal|(?:fino\s+)?al|fascicolo|cliente)\s+(?P<valore>"[^"\r\n]+"|“[^”\r\n]+”|«[^»\r\n]+»|[\w-]+)(?=\s|$)', re.I,
+    r'\s*(?P<chiave>dal|(?:fino\s+)?al|fascicolo|cliente|stato)\s+(?P<valore>"[^"\r\n]+"|“[^”\r\n]+”|«[^»\r\n]+»|[\w-]+)(?=\s|$)', re.I,
 )
 _FORMATI = {
     ("agenda", "csv"): ("export_csv.agenda_csv", "Agenda", ("agenda.leggi",)),
@@ -60,7 +62,7 @@ def export_calendario_http_payload(question: str, fascicolo_id: str = "") -> dic
     while filtri:
         match = _FILTRO.match(filtri)
         if not match:
-            return risposta("Usa i filtri «dal», «al», «fascicolo» o «cliente». Metti tra virgolette i riferimenti di più parole.")
+            return risposta("Usa i filtri «dal», «al», «fascicolo» o «cliente», oppure «stato» per l’Agenda in CSV. Metti tra virgolette i riferimenti di più parole.")
         chiave = match["chiave"].casefold().split()[-1]
         valore = match["valore"].strip(' “„”«»"')
         if chiave == "fascicolo":
@@ -86,6 +88,15 @@ def export_calendario_http_payload(question: str, fascicolo_id: str = "") -> dic
             parametro = "id_cliente"
             valore_query = clienti[0].id
             valore = clienti[0].nome_completo
+        elif chiave == "stato":
+            if (tipo, formato) != ("agenda", "csv"):
+                return risposta("Scegli Agenda in CSV per esportare gli appuntamenti per stato.")
+            parametro = "stato"
+            try:
+                valore_query = StatoAppuntamento(valore.upper()).value
+            except ValueError:
+                stati = ", ".join(stato.value.lower() for stato in StatoAppuntamento)
+                return risposta(f"Indica uno stato valido tra {stati}.")
         else:
             parametro = chiave
             try:

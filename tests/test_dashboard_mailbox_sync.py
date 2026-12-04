@@ -405,7 +405,7 @@ def test_lex_operazioni_multiple_posta_passano_dal_servizio_nativo(tmp_path):
     ordinaria_path = cfg.get("EMAIL_ORDINARIA_DB") or str(Path(pec_path).with_name("ordinaria.json"))
     for ident in ("A1", "A2", "A3"):
         sql_mailbox(pec_path).aggiungi(EmailRicevuta(id=ident, oggetto=f"PEC {ident}", cartella=CartellaEmail.INBOX))
-    sql_mailbox(ordinaria_path).aggiungi(EmailRicevuta(id="A1", oggetto="Email omonima", mittente="Persona di prova <fonte@example.test>", cartella=CartellaEmail.INBOX))
+    sql_mailbox(ordinaria_path).aggiungi(EmailRicevuta(id="A1", oggetto="Email omonima", mittente="Persona di prova <fonte@example.test>", data="2026-03-08T10:00:00", cartella=CartellaEmail.INBOX))
 
     with app.test_client() as client:
         _autentica_admin_session(app, client, cfg)
@@ -437,15 +437,26 @@ def test_lex_operazioni_multiple_posta_passano_dal_servizio_nativo(tmp_path):
         for identificativo in ids_ordinaria[1:]:
             gestore_ordinaria.aggiungi(EmailRicevuta(
                 id=identificativo, oggetto=f"Email {identificativo}",
-                mittente="Persona di prova <fonte@example.test>", cartella=CartellaEmail.INBOX,
+                mittente="Persona di prova <fonte@example.test>", data="2026-03-08T10:00:00", cartella=CartellaEmail.INBOX,
             ))
-        ordinaria = 'Segna come lette tutte le email ordinarie con mittente "fonte@example.test"'
+        gestore_ordinaria.aggiungi(EmailRicevuta(
+            id="FUORI_DATA", oggetto="Email precedente", mittente="Persona di prova <fonte@example.test>",
+            data="1999-12-31T23:59:59", cartella=CartellaEmail.INBOX,
+        ))
+        ordinaria = ('Segna come lette tutte le email ordinarie con mittente "fonte@example.test" '
+                     'non lette dal 2000-01-01 al 2099-12-31')
+        assert "date valide" in chiedi(ordinaria.replace("2099-12-31", "2099-02-31"))["answer"]
+        assert "almeno un criterio" in chiedi("Segna come lette tutte le email ordinarie")["answer"]
+        assert "senza indicare una pagina" in chiedi(ordinaria + " pagina 2")["answer"]
+        assert "virgolette" in chiedi(ordinaria.replace('"fonte@example.test"', 'fonte@example.test'))["answer"]
+        assert "posta in arrivo" in chiedi(ordinaria.replace("non lette", "non lette cartella cestino"))["answer"]
         blocchi = chiedi(ordinaria)["lex_unified_chat"]["renderer_blocks"]
         assert {"label": "Messaggi selezionati", "value": "53"} in blocchi[0]["fields"]
         assert len(blocchi) == 10  # Riepilogo, otto messaggi e azioni.
         conferma_ordinaria = blocchi[-1]["items"][0]["prompt"]
         assert "53" in chiedi(conferma_ordinaria)["answer"]
         assert all(gestore_ordinaria.get_readonly(identificativo).stato == "LETTA" for identificativo in ids_ordinaria)
+        assert gestore_ordinaria.get_readonly("FUORI_DATA").stato == "NON_LETTA"
         assert sql_mailbox(pec_path).get_readonly("A1").stato == "NON_LETTA"
         comando = azione("Segna come letti i messaggi PEC id A1, A2")
         assert sql_mailbox(pec_path).get_readonly("A1").stato == "NON_LETTA"

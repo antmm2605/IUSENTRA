@@ -22,6 +22,55 @@ _RICHIESTA = re.compile(
 _PER_PAGINA = 8
 
 
+def filtri_ricerca_email(match: re.Match[str], *, lettura_multipla: bool = False) -> tuple[bool, int, dict[str, str]]:
+    canale, campo, filtro, lettura, cartella, allegati, dal, al, telematici, pagina_raw = match.groups()
+    if dal:
+        try:
+            data_iniziale, data_finale = date.fromisoformat(dal), date.fromisoformat(al)
+        except ValueError as exc:
+            raise ValueError("Indica date valide nel formato AAAA-MM-GG.") from exc
+        if data_iniziale > data_finale:
+            raise ValueError("La data iniziale deve precedere o coincidere con quella finale.")
+    if lettura_multipla and campo and not re.fullmatch(r'"[^"\r\n]+"|“[^”\r\n]+”', filtro.strip()):
+        raise ValueError("Racchiudi tra virgolette il testo, l’oggetto o il mittente.")
+    filtro = (filtro or "").strip().strip('“„”«»"').strip()
+    if campo and (not filtro or len(filtro) > 240):
+        raise ValueError("Indica un testo, un oggetto o un mittente di massimo 240 caratteri.")
+    ordinaria = canale.casefold() != "pec"
+    if ordinaria and telematici:
+        raise ValueError("I filtri per PEC/PST ed esiti PCT sono disponibili nella casella PEC.")
+    criteri_pec = [voce.strip().casefold() for voce in telematici.split(";") if voce.strip()]
+    esiti_pct = [voce.removeprefix("esito pct ").upper() for voce in criteri_pec if voce.startswith("esito pct ")]
+    if len(esiti_pct) > 1:
+        raise ValueError("Indica un solo esito PCT per ricerca.")
+    esito_pct = esiti_pct[0] if esiti_pct else ""
+    solo_pst = "solo pec/pst" in criteri_pec
+    solo_collegate = "solo con auto-esiti registrati" in criteri_pec
+    solo_da_presidiare = "solo da presidiare" in criteri_pec
+
+    pagina = int(pagina_raw or 1)
+    campo = (campo or "").casefold()
+    stato = "" if not lettura else "NON_LETTA" if lettura.casefold().startswith("non ") else "LETTA"
+    cartella = (cartella or ("INBOX" if lettura_multipla else "TUTTE")).upper()
+    if cartella == "RICEVUTE":
+        cartella = "INBOX"
+    if lettura_multipla and (cartella != "INBOX" or pagina_raw):
+        raise ValueError("Usa i filtri della posta in arrivo senza indicare una pagina.")
+    filtri = {
+        "cartella": cartella, "stato": stato,
+        "oggetto": filtro if campo == "oggetto" else "",
+        "mittente": filtro if campo in {"da", "mittente"} else "",
+        "q": filtro if campo == "testo" else "",
+        "con_allegati": "1" if allegati else "",
+        "data_da": dal or "", "data_a": al or "",
+        "pst": "1" if solo_pst else "", "collegate": "1" if solo_collegate else "",
+        "da_presidiare": "1" if solo_da_presidiare else "", "stato_pct": esito_pct,
+    }
+    if lettura_multipla and not any(valore for chiave, valore in filtri.items() if chiave != "cartella"):
+        raise ValueError("Indica almeno un criterio per selezionare i messaggi nella posta in arrivo.")
+    return ordinaria, pagina, filtri
+
+
 def ricerca_email_http_payload(question: str) -> dict | None:
     match = _RICHIESTA.fullmatch(question)
     if not match:
@@ -43,59 +92,24 @@ def ricerca_email_http_payload(question: str) -> dict | None:
     if not utente or not utente.ha_permesso("messaggi.leggi"):
         return risposta("Il profilo attivo non consente di leggere le comunicazioni.")
 
-    canale, campo, filtro, lettura, cartella, allegati, dal, al, telematici, pagina_raw = match.groups()
-    if dal:
-        try:
-            if date.fromisoformat(dal) > date.fromisoformat(al):
-                return risposta("La data iniziale deve precedere o coincidere con quella finale.")
-        except ValueError:
-            return risposta("Indica date valide nel formato AAAA-MM-GG.")
-    filtro = (filtro or "").strip().strip('“„”«»"').strip()
-    if campo and (not filtro or len(filtro) > 240):
-        return risposta("Indica un testo, un oggetto o un mittente di massimo 240 caratteri.")
-    ordinaria = canale.casefold() != "pec"
-    if ordinaria and telematici:
-        return risposta("I filtri per PEC/PST ed esiti PCT sono disponibili nella casella PEC.")
-    criteri_pec = [voce.strip().casefold() for voce in telematici.split(";") if voce.strip()]
-    esiti_pct = [voce.removeprefix("esito pct ").upper() for voce in criteri_pec if voce.startswith("esito pct ")]
-    if len(esiti_pct) > 1:
-        return risposta("Indica un solo esito PCT per ricerca.")
-    esito_pct = esiti_pct[0] if esiti_pct else ""
-    solo_pst = "solo pec/pst" in criteri_pec
-    solo_collegate = "solo con auto-esiti registrati" in criteri_pec
-    solo_da_presidiare = "solo da presidiare" in criteri_pec
-
+    try:
+        ordinaria, pagina, filtri = filtri_ricerca_email(match)
+    except ValueError as exc:
+        return risposta(str(exc))
     base = "/email-ordinaria" if ordinaria else "/email"
     chiave = "EMAIL_ORDINARIA_DB" if ordinaria else "EMAIL_CASELLA_DB"
-    pagina = int(pagina_raw or 1)
-    campo = (campo or "").casefold()
-    stato = "" if not lettura else "NON_LETTA" if lettura.casefold().startswith("non ") else "LETTA"
-    cartella = (cartella or "TUTTE").upper()
-    if cartella == "RICEVUTE":
-        cartella = "INBOX"
-    filtri = {
-        "cartella": cartella, "stato": stato,
-        "oggetto": filtro if campo == "oggetto" else "",
-        "mittente": filtro if campo in {"da", "mittente"} else "",
-        "q": filtro if campo == "testo" else "",
-        "con_allegati": "1" if allegati else "",
-        "data_da": dal or "", "data_a": al or "",
-        "pst": "1" if solo_pst else "", "collegate": "1" if solo_collegate else "",
-        "da_presidiare": "1" if solo_da_presidiare else "", "stato_pct": esito_pct,
-    }
     try:
         db_path = tenant_data_path(chiave, require_tenant=True)
         if not db_path:
             return risposta("La casella dello studio attivo non è disponibile.")
         dati = build_react_email_payload(
             db_path=db_path, base_path=base, compose_path=f"{base}/scrivi", include_telematic=not ordinaria,
-            tenant_id=_tenant_runtime_label(), folder=cartella, sola_lettura=True,
-            oggetto=filtro if campo == "oggetto" else "",
-            mittente=filtro if campo in {"da", "mittente"} else "",
-            query=filtro if campo == "testo" else "", con_allegati=bool(allegati), stato=stato,
-            data_da=dal or "", data_a=al or "",
-            solo_pst=solo_pst, solo_collegate=solo_collegate,
-            solo_da_presidiare=solo_da_presidiare, stato_pct=esito_pct,
+            tenant_id=_tenant_runtime_label(), folder=filtri["cartella"], sola_lettura=True,
+            oggetto=filtri["oggetto"], mittente=filtri["mittente"],
+            query=filtri["q"], con_allegati=bool(filtri["con_allegati"]), stato=filtri["stato"],
+            data_da=filtri["data_da"], data_a=filtri["data_a"],
+            solo_pst=bool(filtri["pst"]), solo_collegate=bool(filtri["collegate"]),
+            solo_da_presidiare=bool(filtri["da_presidiare"]), stato_pct=filtri["stato_pct"],
             limit=_PER_PAGINA, offset=(pagina - 1) * _PER_PAGINA,
         )
     except (TenantDataPathError, MailboxNotInitialized):

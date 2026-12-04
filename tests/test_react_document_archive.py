@@ -176,7 +176,6 @@ def test_chat_archivio_documenti_condivide_risultati_e_originale_della_pagina(tm
         assert risposta.status_code == 200
         assert risposta.data == originale
 
-
         sposta = next(azione["prompt"] for azione in scheda["actions"] if azione["label"] == "Sposta nel cestino")
         proposta = chiedi(sposta)
         assert proposta["query_type"] == "cestino_documenti"
@@ -190,8 +189,16 @@ def test_chat_archivio_documenti_condivide_risultati_e_originale_della_pagina(tm
         assert scheda_cestino["title"] == documento["name"]
         azioni = {azione["label"]: azione["prompt"] for azione in scheda_cestino["actions"] if "prompt" in azione}
         assert set(azioni) == {"Ripristina", "Elimina definitivamente"}
+        proposta_eliminazione = chiedi(azioni["Elimina definitivamente"])
+        assert "L’eliminazione è definitiva" in proposta_eliminazione["answer"]
+        [conferma_eliminazione] = proposta_eliminazione["lex_unified_chat"]["renderer_blocks"][0]["actions"]
+        assert conferma_eliminazione["requires_confirmation"]
+        nativo_cestino = client.get("/api/v1/ui/editor-professionale", query_string={"scope": "cestino"})
+        assert [voce["id"] for voce in nativo_cestino.get_json()["items"]] == [documento["id"]]
         proposta_ripristino = chiedi(azioni["Ripristina"])
         [conferma_ripristino] = proposta_ripristino["lex_unified_chat"]["renderer_blocks"][0]["actions"]
         assert conferma_ripristino["requires_confirmation"]
         chiedi(conferma_ripristino["prompt"])
+        assert client.get(scarica).data == originale
+        chiedi(conferma_eliminazione["prompt"])
         assert client.get(scarica).data == originale

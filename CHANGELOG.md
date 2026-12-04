@@ -1,5 +1,6 @@
 ## 2.490.33 — 04/12/2026
 
+- In Cerca nello studio, il filtro per categoria funziona anche dopo il riferimento al fascicolo.
 - Lex mantiene il riferimento della sentenza dopo la navigazione nel PDF. Quando più clienti hanno lo stesso nome, la scelta della scheda conserva il registro, l’anno e l’ufficio giudiziario richiesti.
 - Lex verifica la raggiungibilità delle pagine pubbliche PAT e SIGIT tramite gli stessi controlli dei moduli amministrativo e tributario.
 - La CI distribuisce i casi parametrici dei calcolatori sui dodici shard di copertura.

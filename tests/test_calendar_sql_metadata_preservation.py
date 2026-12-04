@@ -186,6 +186,10 @@ def test_lex_agenda_verifica_cliente_e_fascicolo_prima_di_riassegnare(calendar_d
         permessi = {"agenda.leggi", "agenda.scrivi", "fascicoli.leggi", "clienti.leggi"}
         g.utente_corrente = SimpleNamespace(id="op", ha_permesso=permessi.__contains__)
         comando = f"Modifica l’appuntamento ID {appuntamento.id}; fascicolo ID {fascicolo.id}"
+        assert "un solo fascicolo di destinazione" in gestisci_appuntamento_http_payload(
+            comando.replace(fascicolo.id, "inesistente")
+        )["answer"]
+        assert "un solo cliente visibile" in gestisci_appuntamento_http_payload(comando + "; cliente ID inesistente")["answer"]
         assert "non coincide" in gestisci_appuntamento_http_payload(comando + f"; cliente ID {altro.id}")["answer"]
         proposta = gestisci_appuntamento_http_payload(comando)
         conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]["prompt"]
@@ -203,6 +207,17 @@ def test_lex_agenda_verifica_cliente_e_fascicolo_prima_di_riassegnare(calendar_d
         assert collegato.tribunale == "Tribunale di Palmi"
         invariata = gestisci_appuntamento_http_payload(comando, fascicolo.id)
         assert "già registrati" in invariata["answer"]
+
+        stacca = f"Modifica l’appuntamento ID {appuntamento.id}; fascicolo nessuno"
+        scadenza = SimpleNamespace(id_appuntamento=appuntamento.id)
+        with monkeypatch.context() as dipendenza:
+            dipendenza.setattr("web.helpers.get_scadenziario", lambda: SimpleNamespace(tutte=lambda **_: [scadenza]))
+            assert "collegato a una scadenza" in gestisci_appuntamento_http_payload(stacca)["answer"]
+        preparazione = SimpleNamespace(id_appuntamento="altro-evento", id_appuntamento_rinvio=appuntamento.id)
+        with monkeypatch.context() as dipendenza:
+            dipendenza.setattr("web.helpers.get_wizard_pro", lambda: SimpleNamespace(lista=lambda: [preparazione]))
+            assert "collegato a una preparazione d’udienza" in gestisci_appuntamento_http_payload(stacca)["answer"]
+        assert agenda.get(appuntamento.id).id_fascicolo == fascicolo.id
 
         nuovo = "Crea un appuntamento “Colloquio cliente” il 2027-01-19 alle 10:30 per 45 minuti"
         domanda = f"{nuovo}; fascicolo ID {fascicolo.id}; luogo Studio; promemoria 30; note Verificare allegati"

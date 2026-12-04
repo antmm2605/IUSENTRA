@@ -5098,7 +5098,6 @@ def test_lex_modifica_soggetto_preservando_identita_e_collegamenti(tmp_path):
         assert salvato.tag == ["revisione", "collaudo"]
         assert "non è più valida" in lex(conferma)["answer"]
 
-
         assert "collegato a un fascicolo" in lex(f"Elimina il soggetto ID {soggetto.id}")["answer"]
         assert "Indica una sola scheda" in lex("Elimina il soggetto Inesistente")["answer"]
         eliminabile = nuovo_archivio.crea(TipoSoggetto.PERSONA_FISICA, nome="Pietro", cognome="Collaudo")
@@ -5117,6 +5116,31 @@ def test_lex_modifica_soggetto_preservando_identita_e_collegamenti(tmp_path):
         assert "eliminato" in lex(conferma_eliminazione)["answer"]
         assert client.get(f"/api/v1/ui/soggetti/{eliminabile.id}/modifica").status_code == 404
         assert "non è più valida" in lex(conferma_eliminazione)["answer"]
+        assert client.get(f"/api/v1/ui/soggetti/{soggetto.id}/modifica").status_code == 200
+
+        primo = nuovo_archivio.crea(TipoSoggetto.PERSONA_FISICA, nome="Alberto", cognome="Collaudo")
+        secondo = nuovo_archivio.crea(TipoSoggetto.PERSONA_FISICA, nome="Anna", cognome="Collaudo")
+
+        assert "almeno due ID soggetto distinti" in lex(f"Elimina i soggetti {primo.id}, ID {primo.id}")["answer"]
+        assert "non è accessibile" in lex(f"Elimina i soggetti ID {primo.id}, inesistente")["answer"]
+        assert "soggetto collegato" in lex(f"Elimina i soggetti ID {primo.id}, {soggetto.id}")["answer"]
+        gruppo = f"Elimina i soggetti ID {primo.id}, ID {secondo.id}"
+
+        def conferma_gruppo():
+            schede = lex(gruppo)["lex_unified_chat"]["renderer_blocks"]
+            assert [voce["fields"][0]["value"] for voce in schede[:-1]] == [primo.id, secondo.id]
+            return schede[-1]["items"][0]["prompt"]
+
+        revisione_precedente = conferma_gruppo()
+        nuovo_archivio.aggiorna(secondo.id, note="Cambio a una sola scheda")
+        assert "Una scheda è cambiata" in lex(revisione_precedente)["answer"]
+        for voce in (primo, secondo):
+            assert client.get(f"/api/v1/ui/soggetti/{voce.id}/modifica").status_code == 200
+        eliminazione = conferma_gruppo()
+        assert "2 schede soggetto eliminate" in lex(eliminazione)["answer"]
+        assert "non è più valida" in lex(eliminazione)["answer"]
+        for voce in (primo, secondo):
+            assert client.get(f"/api/v1/ui/soggetti/{voce.id}/modifica").status_code == 404
         assert client.get(f"/api/v1/ui/soggetti/{soggetto.id}/modifica").status_code == 200
 
 
@@ -6559,3 +6583,54 @@ def test_lex_local_signer_usa_catalogo_e_diagnosi_native_dello_studio(tmp_path):
         critici = lex("Mostra i controlli critici della firma digitale")["lex_unified_chat"]["renderer_blocks"]
         assert len(guida[0]["actions"]) == 4 and len(guida) >= len(critici) > 1
         assert all(campo["label"].endswith("(critico)") for scheda in critici[1:] for campo in scheda["fields"])
+
+
+def test_lex_sincronizza_il_repertorio_uffici_e_rilegge_il_report_nativo(tmp_path, monkeypatch):
+    from pct import sync_uffici
+
+    cache = tmp_path / "repertorio-collaudo" / "uffici_giudiziari.json"
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    app.config["UFFICI_GIUDIZIARI_DB"] = str(cache)
+    monkeypatch.setenv("PCT_UFFICI_DB", str(cache))
+    monkeypatch.setattr(sync_uffici, "sync_da_pst", lambda: [])
+    monkeypatch.setattr(sync_uffici, "sync_da_giustizia_amm", lambda: [])
+    monkeypatch.setattr(sync_uffici, "sync_da_giustizia_tributaria", lambda: [])
+    monkeypatch.setattr(sync_uffici, "arricchisci_pec_da_ipa", lambda uffici: (uffici, 0, {"ok": True}))
+
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        storico = "Mostra il report di sincronizzazione degli uffici giudiziari"
+        assert "Nessun sync eseguito" in chat(storico)["answer"]
+        proposta = chat("Sincronizza gli uffici giudiziari")
+        [scheda] = proposta["lex_unified_chat"]["renderer_blocks"]
+        [azione] = scheda["actions"]
+        assert azione["requires_confirmation"]
+        conferma = azione["prompt"]
+        assert sync_uffici.carica_ultimo_report(str(cache)) is None
+        assert "non è più valida" in chat(conferma.replace("uffici sync ", "uffici variazioni "))["answer"]
+        assert sync_uffici.carica_ultimo_report(str(cache)) is None
+
+        assert "Operazione completata dal gestionale" in chat(conferma)["answer"]
+        assert "non è più valida" in chat(conferma)["answer"]
+        nativo = client.get("/api/uffici/sync/report").get_json()
+        assert nativo["ok"] and nativo["resolver_pst"]["ok"]
+        esito = chat(storico)
+        [scheda] = esito["lex_unified_chat"]["renderer_blocks"]
+        assert esito["answer"] == "Report di sincronizzazione registrato."
+        assert {"label": "Uffici nell’elenco", "value": str(nativo["n_totale_post"])} in scheda["fields"]
+        assert {"label": "PEC aggiornate", "value": str(nativo["n_pec_aggiornate"])} in scheda["fields"]
+        assert scheda["actions"][0]["href"] == "/api/uffici/sync/report"
+        assert sync_uffici.carica_ultimo_report(str(cache))["sync_il"] == nativo["sync_il"]
+
+        permesso = type(admin).ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(type(admin), "ha_permesso", lambda utente, chiave: chiave != "utenti.leggi" and permesso(utente, chiave))
+            assert "non consente" in chat(storico)["answer"]
+            assert "non consente" in chat("Sincronizza gli uffici giudiziari")["answer"]
+            assert client.get("/api/uffici/sync/report").status_code == 403

@@ -430,13 +430,18 @@ def test_lex_documenti_mediazione_filtra_verbali_e_rispetta_appartenenza(procedu
     from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
 
     gestore, pratica, repo = procedure
-    ids = {"VERBALE", "RICEVUTA", "ALTRO", "NON_PRESENTE"}
+    ids = {"VERBALE", "RICEVUTA", "ALTRO", "NON_PRESENTE", "PROROGA", "GIUDICE", "MODULO", "COMPILATO"}
     pratica.documenti.extend(SimpleNamespace(id=did, nome=f"{did}.pdf") for did in ids if did != "NON_PRESENTE")
-    repo.salva(pratica.id, "", 0, normalizza({
+    record = normalizza({
         "titolo": "Mediazione accessi", "protocollo": "MED-21", "ricevuta_documento": "RICEVUTA",
+        "data_deposito": "2026-11-01",
+        "proroghe": [{"data_accordo": "2026-12-01", "scadenza": "2027-06-01", "documento": "PROROGA",
+                     "comunicazione_giudice_documento": "GIUDICE"}],
         "allegati_documenti": ["VERBALE", "NON_PRESENTE"],
         "incontri": [{"data_ora": "2026-12-10T09:30", "verbale_documento": "VERBALE"}],
-    }, ids), "avvocato")
+    }, ids)
+    record["moduli_organismo"] = [{"documento": "MODULO", "copie_compilate": ["COMPILATO"]}]
+    repo.salva(pratica.id, "", 0, record, "avvocato")
     repo.salva(pratica.id, "", 0, normalizza({
         "titolo": "Altra mediazione", "protocollo": "MED-22", "allegati_documenti": ["ALTRO"],
     }, ids), "avvocato")
@@ -446,11 +451,21 @@ def test_lex_documenti_mediazione_filtra_verbali_e_rispetta_appartenenza(procedu
         g.utente_corrente = SimpleNamespace(ha_permesso={"fascicoli.leggi"}.__contains__)
         risultato = mediazione_fascicolo_http_payload(domanda, pratica.id)
         schede = risultato["lex_unified_chat"]["renderer_blocks"][:-1]
-        assert [scheda["title"] for scheda in schede] == ["RICEVUTA.pdf", "VERBALE.pdf"]
+        assert [scheda["title"] for scheda in schede] == [
+            "RICEVUTA.pdf", "VERBALE.pdf", "PROROGA.pdf", "GIUDICE.pdf", "MODULO.pdf", "COMPILATO.pdf",
+        ]
         assert schede[1]["subtitle"] == "Verbale incontro 1 · Allegato"
         assert schede[1]["actions"][0]["href"] == f"/fascicoli/{pratica.id}/documenti/VERBALE/visualizza"
         solo_verbali = mediazione_fascicolo_http_payload(domanda.replace("documenti collegati", "verbali"), pratica.id)
         assert [scheda["title"] for scheda in solo_verbali["lex_unified_chat"]["renderer_blocks"][:-1]] == ["VERBALE.pdf"]
+
+
+        for tema, attesi in (
+            ("documenti di proroga", {"PROROGA.pdf": "Accordo di proroga", "GIUDICE.pdf": "Comunicazione al giudice della proroga"}),
+            ("moduli dell’organismo", {"MODULO.pdf": "Modulo acquisito", "COMPILATO.pdf": "Copia compilata"}),
+        ):
+            risposta = mediazione_fascicolo_http_payload(domanda.replace("documenti collegati", tema), pratica.id)
+            assert {scheda["title"]: scheda["subtitle"] for scheda in risposta["lex_unified_chat"]["renderer_blocks"][:-1]} == attesi
 
 
 def test_lex_collega_documento_mediazione_dal_fascicolo_senza_sovrascrivere(procedure, monkeypatch):

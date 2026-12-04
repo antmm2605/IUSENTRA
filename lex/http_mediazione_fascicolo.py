@@ -49,7 +49,8 @@ _BOZZA_PDF = re.compile(
 
 _DOCUMENTI = re.compile(
     r"\s*(?:mostra(?:mi)?|elenca(?:mi)?|apri|trova|scarica)\s+(?:(?:il|i|la|le|gli)\s+)?"
-    r"(?P<tipo>documenti(?: collegati)?|verbale|verbali|ricevuta(?: di deposito)?|allegati|accordo(?: sottoscritto)?|ordinanza|delega)"
+    r"(?P<tipo>documenti(?: collegati| di proroga)?|verbale|verbali|ricevuta(?: di deposito| di pagamento)?"
+    r"|allegati|accordo(?: sottoscritto)?|ordinanza|delega|istanza|moduli(?: dell['’]organismo)?)"
     rf"\s+(?:della|di) mediazione(?:\s+(?P<procedimento>{_CITAZIONE}))?"
     r"\s+(?:del fascicolo|della pratica)(?:\s+(?P<fascicolo>.+?))?\s*[.!?]?\s*$",
     re.I,
@@ -87,7 +88,9 @@ def _documenti_procedimento(procedimento: dict, tipo: str) -> dict[str, list[str
     gruppi = {
         "verbale": "verbale", "verbali": "verbale", "ricevuta": "ricevuta", "ricevuta di deposito": "ricevuta",
         "allegati": "allegato", "accordo": "accordo", "accordo sottoscritto": "accordo",
-        "ordinanza": "ordinanza", "delega": "delega",
+        "ordinanza": "ordinanza", "delega": "delega", "istanza": "istanza",
+        "ricevuta di pagamento": "pagamento", "documenti di proroga": "proroga",
+        "moduli": "modulo", "moduli dell organismo": "modulo",
     }
     filtro = gruppi.get(tipo)
     documenti: dict[str, list[str]] = {}

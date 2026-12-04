@@ -49,7 +49,7 @@ jobs:
   storybook-checks:
     name: "Storybook: pagine e accessibilità"
     runs-on: ubuntu-26.04
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
       - name: Set up pnpm
@@ -63,8 +63,33 @@ jobs:
           cache: "pnpm"
           cache-dependency-path: pnpm-lock.yaml
       - run: pnpm install --frozen-lockfile
+      - name: Cache Storybook Chromium
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-storybook-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('pnpm-lock.yaml') }}
+      - name: Install Chromium system dependencies for Storybook
+        shell: bash
+        run: |
+          for attempt in 1 2; do
+            if timeout 150s pnpm --filter @iusentra/studio exec playwright install-deps chromium; then
+              exit 0
+            fi
+            echo "Installazione delle dipendenze Chromium non riuscita (tentativo $attempt)."
+          done
+          exit 1
       - name: Install Chromium for Storybook
-        run: pnpm --filter @iusentra/studio exec playwright install --with-deps chromium
+        shell: bash
+        env:
+          PLAYWRIGHT_DOWNLOAD_CONNECTION_TIMEOUT: "90000"
+        run: |
+          for attempt in 1 2; do
+            if timeout 180s pnpm --filter @iusentra/studio exec playwright install chromium; then
+              exit 0
+            fi
+            echo "Download di Chromium non riuscito (tentativo $attempt)."
+          done
+          exit 1
       - name: Test stories and accessibility
         run: pnpm --filter @iusentra/studio test:storybook
       - name: Build static Storybook

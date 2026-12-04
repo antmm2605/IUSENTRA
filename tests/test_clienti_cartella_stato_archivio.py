@@ -88,7 +88,11 @@ def test_lettore_cliente_seleziona_titolo_esatto_e_ignora_documenti_eliminati():
     from lex.http_documento_cliente import _seleziona_documenti, riferimento_documento_cliente
 
     domanda = "Leggi il documento “Atto.pdf” del cliente Mario Rossi pagina 2 parte 3"
-    assert riferimento_documento_cliente(domanda) == ("Atto.pdf", "Mario Rossi", 2, 3)
+    assert riferimento_documento_cliente(domanda) == ("Atto.pdf", "Mario Rossi", 2, 3, False)
+    assert riferimento_documento_cliente("Apri il documento “Atto.pdf” del cliente Mario Rossi") == (
+        "Atto.pdf", "Mario Rossi", 1, 1, True,
+    )
+
     sepolto = SimpleNamespace(id="X", nome="Atto.pdf", eliminato_il="2026-01-01")
     documento = SimpleNamespace(id="A", nome="Atto.pdf")
     simile = SimpleNamespace(id="B", nome="Atto aggiornato.pdf")

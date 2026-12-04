@@ -34,9 +34,9 @@ def _pagina_corrispondenze(voci: list, numero: int, domanda: str) -> tuple[list,
     return voci[inizio:inizio + _CORRISPONDENZE_PER_PAGINA], pagine, azioni
 
 
-def riferimento_documento_cliente(question: str) -> tuple[str, str, int, int] | None:
+def riferimento_documento_cliente(question: str) -> tuple[str, str, int, int, bool] | None:
     match = re.fullmatch(
-        r"\s*(?:leggi(?:mi)?|mostra(?:mi)?|trascrivi(?:mi)?)\s+(?:(?:il )?testo\s+(?:del |di )?)?"
+        r"\s*(leggi(?:mi)?|mostra(?:mi)?|trascrivi(?:mi)?|apri(?:mi)?|visualizza)\s+(?:(?:il )?testo\s+(?:del |di )?)?"
         r"(?:il )?(?:documento|file)\s+(.+?)"
         r"(?:\s+(?:del|di) cliente\s+(.+?))?"
         r"(?:\s+pagina ([1-9]\d{0,3}))?(?:\s+parte ([1-9]\d{0,4}))?\s*[?!]?\s*",
@@ -45,8 +45,9 @@ def riferimento_documento_cliente(question: str) -> tuple[str, str, int, int] | 
     )
     if not match:
         return None
-    nome, cliente, pagina, parte = match.groups()
-    return nome.strip(" “„”«»\""), (cliente or "").strip(" “„”«»\""), int(pagina or 1), int(parte or 1)
+    azione, nome, cliente, pagina, parte = match.groups()
+    anteprima = azione.casefold().startswith(("apri", "visualizza")) and not (pagina or parte)
+    return nome.strip(" “„”«»\""), (cliente or "").strip(" “„”«»\""), int(pagina or 1), int(parte or 1), anteprima
 
 
 def riferimento_documento_fascicolo(question: str) -> tuple[str, str, int, int, bool] | None:

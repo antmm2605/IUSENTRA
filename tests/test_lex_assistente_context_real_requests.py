@@ -7444,6 +7444,12 @@ def test_lex_legge_e_sintetizza_docx_del_cliente_identificato(tmp_path):
         assert "prima pagina richiesta non è disponibile" in precisa["answer"]
         testuale = chat(f"Leggi il documento «{titolo}» del cliente {cliente.codice_fiscale}")
         assert contenuto in testuale["lex_unified_chat"]["renderer_blocks"][0]["text"]
+        anteprima = chat(f"Visualizza il documento «{titolo}» del cliente {cliente.codice_fiscale}")
+        assert anteprima["query_type"] == "documento_cliente"
+        assert anteprima["lex_unified_chat"]["renderer_blocks"] == [fonte]
+        assert "Più schede cliente" in chat(f"Apri il documento «{titolo}» del cliente {cliente.nome_completo}")["answer"]
+        assert "cartella cliente visibile" in chat(f"Apri il documento «{titolo}» del cliente Persona inesistente")["answer"]
+
 
         originali = {}
         for numero in range(1, 10):

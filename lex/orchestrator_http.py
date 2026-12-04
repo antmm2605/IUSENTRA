@@ -1493,14 +1493,15 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
         )
 
     if richiesta_documento := riferimento_documento_cliente(domanda_senza_pagina):
-        if data.get("_fascicolo_negato") and not richiesta_documento[1]:
+        nome, cliente, pagina, parte, anteprima = richiesta_documento
+        if data.get("_fascicolo_negato") and not cliente:
             from .fascicolo_accesso import NEGATO
             from .formatting.ui_payloads import direct_answer_payload
 
             return direct_answer_payload(question, NEGATO, query_type="documento_cliente")
         return documento_cliente_http_payload(
-            question, *richiesta_documento, fascicolo_id=clean_spaces(data.get("fascicolo_id")),
-            pagina_corrispondenze=pagina_corrispondenze,
+            question, nome, cliente, pagina, parte, fascicolo_id=clean_spaces(data.get("fascicolo_id")),
+            anteprima=anteprima, pagina_corrispondenze=pagina_corrispondenze,
         )
 
     from .http_rappresentante_cliente import rappresentante_cliente_http_payload

@@ -153,6 +153,7 @@ def test_collaboratori_fascicolo_api_richiede_permesso_di_gestione(tmp_path: Pat
 
 def test_lex_condivide_e_revoca_tramite_le_rotte_native(tmp_path: Path, monkeypatch):
     import json
+    from pct.auth import Utente
     from pct.messaggi import GestioneMessaggi
 
     notifiche = []
@@ -237,7 +238,16 @@ def test_lex_condivide_e_revoca_tramite_le_rotte_native(tmp_path: Path, monkeypa
             registro.crea_link_temporaneo(cliente.id, "operatore", ore_validita=-1)
         assert "sono cambiate" in json.dumps(chiedi(comando_pulizia))
         pulizia = chiedi("Pulisci le condivisioni scadute dello studio")
-        assert "Link rimossi: 2" in json.dumps(chiedi(conferma(pulizia)))
+        conferma_pulizia = conferma(pulizia)
+        permesso = Utente.ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(Utente, "ha_permesso", lambda utente, chiave: chiave != "utenti.scrivi" and permesso(utente, chiave))
+            assert "non consente di pulire" in chiedi(conferma_pulizia)["answer"]
+            with app.app_context():
+                assert len(app.extensions["core_runtime"]["get_condivisioni"]().piano_pulizia_scaduti()["link"]) == 2
+        assert "Link rimossi: 2" in json.dumps(chiedi(conferma_pulizia))
+        assert "non è più disponibile" in chiedi(conferma_pulizia)["answer"]
+        assert "non contiene condivisioni scadute" in chiedi("Pulisci le condivisioni scadute dello studio")["answer"]
         with app.app_context():
             assert not app.extensions["core_runtime"]["get_condivisioni"]().piano_pulizia_scaduti()["link"]
 

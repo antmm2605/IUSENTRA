@@ -852,9 +852,13 @@ def sentenza_cliente_http_payload(
             else:
                 descrizione_fonte = "ricevuta via PEC"
                 trovato = f"Ho trovato «{filename}» nella PEC per il fascicolo «{fascicolo.titolo}»."
-            verifica = " Cliente, RG e ufficio giudiziario coincidono con l’intestazione del PDF."
+            verifica = " R.G. e ufficio giudiziario coincidono con l’intestazione del PDF."
             if allegato.riscontro_parte == "identificativo":
                 verifica += " L’identificativo della parte letto nell’epigrafe coincide con l’anagrafica del cliente."
+            elif allegato.riscontro_parte == "nominativo":
+                verifica += " Il nominativo del cliente compare tra le parti riconosciute nell’epigrafe."
+            else:
+                verifica += " Il nome del cliente compare nell’intestazione. Il riscontro come parte identificata nell’epigrafe è assente."
             if motivo_pec:
                 verifica += f" {motivo_pec}"
         else:

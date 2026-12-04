@@ -4670,11 +4670,11 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
         numero_rg="23", anno_rg=2026, tribunale="Tribunale di Palmi",
     )
 
-    def pdf_sentenza(ufficio, esito):
+    def pdf_sentenza(ufficio, esito, epigrafe="TRA Marco Moscato e la controparte.\n"):
         with fitz.open() as pdf:
             pdf.new_page().insert_text(
                 (65, 65),
-                f"TRIBUNALE DI {ufficio.upper()}\nRG 23/2026\nSENTENZA\nTRA Marco Moscato e la controparte.\n"
+                f"TRIBUNALE DI {ufficio.upper()}\nRG 23/2026\nSENTENZA\n{epigrafe}"
                 "Il giudice ha esaminato la domanda e la documentazione depositata dalle parti.\n"
                 f"P.Q.M.\n{esito}.",
             )
@@ -4771,7 +4771,9 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
         for nome, documento in ulteriori.items():
             seconda_mail.add_attachment(documento, maintype="application", subtype="pdf", filename=nome)
         nome_firmata = "Sentenza firmata.pdf.p7m"
-        pdf_firmata = pdf_sentenza("Palmi", "Accoglie la domanda di diritto di passaggio")
+        pdf_firmata = pdf_sentenza(
+            "Palmi", "Accoglie la domanda di diritto di passaggio", epigrafe="Frontespizio: Marco Moscato.\n",
+        )
         busta_firmata = _busta_cades(pdf_firmata)
         seconda_mail.add_attachment(busta_firmata, maintype="application", subtype="pkcs7-mime", filename=nome_firmata)
         seconda_mail.add_attachment(
@@ -4800,7 +4802,11 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
             comando_firmata = azioni_firmata["Mostra il PDF"]["prompt"]
             impronta = sha256(originale).hexdigest()
             assert impronta in comando_firmata
-            firmata = chiedi(comando_firmata)["lex_unified_chat"]["renderer_blocks"]
+            lettura_firmata = chiedi(comando_firmata)
+            assert "R.G. e ufficio giudiziario coincidono" in lettura_firmata["answer"]
+            if nome == nome_firmata:
+                assert "Il riscontro come parte identificata nell’epigrafe è assente" in lettura_firmata["answer"]
+            firmata = lettura_firmata["lex_unified_chat"]["renderer_blocks"]
             pdf = next(voce for voce in firmata if voce["type"] == "sentenza_pdf")
             anteprima = client.get(pdf["href"])
             assert anteprima.mimetype == "application/pdf" and anteprima.data == interno

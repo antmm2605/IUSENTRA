@@ -807,6 +807,8 @@ def test_lex_carica_nella_libreria_sito_solo_l_immagine_originale_confermata(tmp
         def libreria():
             return client.get("/sito-studio/api/assets").get_json()["assets"]
 
+        elenco = "Mostra le immagini del sito dello studio"
+        assert "è vuota" in chat(elenco)["answer"]
         assert "testo alternativo" in chat(comando)["answer"]
         comando += f' con testo alternativo "{alt}"'
         assert "Allega un solo" in chat(comando, attachments=[])["answer"]
@@ -840,6 +842,17 @@ def test_lex_carica_nella_libreria_sito_solo_l_immagine_originale_confermata(tmp
         assert download.data == originale
         assert "non è più disponibile" in chat(conferma, file=originale)["answer"]
         assert len(libreria()) == 1
+        elenco_immagini = chat(elenco)["lex_unified_chat"]["renderer_blocks"]
+        assert elenco_immagini[0]["title"] == "collaudo"
+        dettaglio = chat(elenco_immagini[0]["actions"][0]["prompt"])["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Testo alternativo", "value": alt} in dettaglio[0]["fields"]
+        assert {"label": "Nome originale", "value": "collaudo.png"} in dettaglio[0]["fields"]
+        azioni_immagine = {voce["label"]: voce for voce in dettaglio[-1]["items"]}
+        assert client.get(azioni_immagine["Apri immagine"]["href"]).data == originale
+        assert client.get(azioni_immagine["Scarica immagine"]["href"]).data == originale
+        assert "Prepara rimozione" in azioni_immagine and len(libreria()) == 1
+        assert "assente nella sezione" in chat("Mostra l’immagine del sito dello studio ID 99999")["answer"]
+        assert "ha 1 pagine" in chat(elenco + " pagina 2")["answer"]
 
         jpeg = io.BytesIO()
         Image.new("RGB", (18, 18), color=(150, 100, 50)).save(jpeg, format="JPEG")

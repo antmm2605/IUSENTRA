@@ -184,6 +184,16 @@ def test_lex_lavora_sulla_stessa_pratica_delle_api_contratti(client, tmp_path, m
         pratica = next(p for p in archivio.elenco() if p["id"] != privata["id"])
         pid = pratica["id"]
         rif = f"pratica contrattuale id {pid}"
+        iniziale = archivio.pratica(pid)
+        permessi.remove("fascicoli.leggi")
+        assert "non consente di consultare" in lex(f"Mostra la {rif}")["answer"]
+        permessi.add("fascicoli.leggi")
+        permessi.remove("fascicoli.scrivi")
+        assert "non consente di creare" in lex("Crea una pratica contrattuale con modello agenzia")["answer"]
+        assert "non consente di compilare" in lex(f"Compila la bozza della {rif}; corrispettivo: euro 1250")["answer"]
+        assert "non consente questa operazione" in lex(f"Salva la bozza della {rif} nel fascicolo")["answer"]
+        assert archivio.pratica(pid) == iniziale
+        permessi.add("fascicoli.scrivi")
         assert [r["title"] for r in blocchi(lex("Elenca le pratiche contrattuali"))[:-1]] == ["Agenzia di prova"]
         assert "Ultima pagina" in lex("Elenca le pratiche contrattuali pagina 2")["answer"]
         assert "Mostra la bozza" in str(blocchi(lex(f"Mostra la {rif}"))[0]["actions"])

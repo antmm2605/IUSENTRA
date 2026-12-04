@@ -25,9 +25,11 @@ def comunicazioni_fascicolo_http_payload(question: str, fascicolo_id: str = "") 
         return None
 
     from flask import g
+    from pct.email_mailbox_repository import MailboxNotInitialized
     from web.blueprints.api_v1_react import _tenant_cfg_value, _tenant_runtime_label
     from web.helpers import get_fascicoli
     from web.services.react_email_bridge import build_react_email_payload, fascicolo_email_archiviate
+    from web.services.tenant_paths import TenantDataPathError
 
     def risposta(testo: str, blocchi: list[dict] | None = None) -> dict:
         payload = direct_answer_payload(question, testo, query_type="comunicazioni_fascicolo")
@@ -57,13 +59,17 @@ def comunicazioni_fascicolo_http_payload(question: str, fascicolo_id: str = "") 
     offset = (pagina - 1) * _PER_PAGINA
     canale = richiesta.casefold().split()[0]
     pec = {"items": [], "summary": {"filtered": 0}}
+    pec_disponibile = True
     if canale != "messaggi":
-        pec = build_react_email_payload(
-            db_path=_tenant_cfg_value("EMAIL_CASELLA_DB", "./email/casella.json"),
-            messaggi_db=_tenant_cfg_value("MESSAGGI_DB", "./messaggi/storico.json"),
-            tenant_id=_tenant_runtime_label(), folder="TUTTE",
-            limit=_PER_PAGINA, offset=offset, fascicolo_id=str(fascicolo.id), sola_lettura=True,
-        )
+        try:
+            pec = build_react_email_payload(
+                db_path=_tenant_cfg_value("EMAIL_CASELLA_DB", "./email/casella.json"),
+                messaggi_db=_tenant_cfg_value("MESSAGGI_DB", "./messaggi/storico.json"),
+                tenant_id=_tenant_runtime_label(), folder="TUTTE",
+                limit=_PER_PAGINA, offset=offset, fascicolo_id=str(fascicolo.id), sola_lettura=True,
+            )
+        except (MailboxNotInitialized, TenantDataPathError):
+            pec_disponibile = False
 
     totale_pec = pec["summary"]["filtered"]
     archiviate = fascicolo_email_archiviate(fascicolo) if canale != "pec" else []
@@ -93,7 +99,10 @@ def comunicazioni_fascicolo_http_payload(question: str, fascicolo_id: str = "") 
     blocchi.append({"type": "actions", "title": "Messaggi e fonti", "items": collegamenti})
     totale = totale_pec + len(archiviate)
     pagine = (totale + _PER_PAGINA - 1) // _PER_PAGINA
-    testo = f"Per «{fascicolo.titolo}» ho trovato {totale_pec} PEC in casella e {len(archiviate)} messaggi EML per questa richiesta."
+    if pec_disponibile:
+        testo = f"Per «{fascicolo.titolo}» ho trovato {totale_pec} PEC in casella e {len(archiviate)} messaggi EML per questa richiesta."
+    else:
+        testo = f"La casella PEC dello studio non è disponibile. Nel fascicolo «{fascicolo.titolo}» restano consultabili {len(archiviate)} EML."
     if pagine:
         testo += f" Pagina {pagina} di {pagine}." if pagina <= pagine else f" Sono disponibili {pagine} pagine."
     if pagina < pagine:

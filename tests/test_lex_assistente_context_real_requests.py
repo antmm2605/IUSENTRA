@@ -6237,7 +6237,7 @@ def test_lex_conferma_numerazione_fatture_con_la_revisione_del_solo_anno(tmp_pat
         assert "non è più disponibile" in lex(conferma)["answer"]
 
 
-def test_lex_comunicazioni_fascicolo_pagina_e_apre_eml_esatto(tmp_path):
+def test_lex_comunicazioni_fascicolo_pagina_e_apre_eml_esatto(tmp_path, monkeypatch):
     from email.message import EmailMessage
 
     from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
@@ -6313,6 +6313,18 @@ def test_lex_comunicazioni_fascicolo_pagina_e_apre_eml_esatto(tmp_path):
         assert leggi_pec["prompt"].startswith("Leggi la PEC da audit ID ")
         risposta_pec = lex(leggi_pec["prompt"])
         assert "Corpo di collaudo: PEC della pratica." in str(risposta_pec["lex_unified_chat"]["renderer_blocks"])
+
+        from pct.email_mailbox_repository import MailboxNotInitialized
+
+        def casella_assente(**_):
+            raise MailboxNotInitialized("Casella di prova assente")
+
+        monkeypatch.setattr("web.services.react_email_bridge.build_react_email_payload", casella_assente)
+        disponibili = lex(f"Mostra le comunicazioni del fascicolo ID {pratica.id} pagina 2")
+        assert "La casella PEC dello studio non è disponibile" in disponibili["answer"]
+        assert "Pagina 2 di 2" in disponibili["answer"]
+        [fonti] = disponibili["lex_unified_chat"]["renderer_blocks"]
+        assert any(voce.get("prompt") == leggi["prompt"] for voce in fonti["items"])
 
 
 def test_lex_firma_archiviata_distingue_busta_firmata_e_certificato_qualificato(tmp_path, monkeypatch):

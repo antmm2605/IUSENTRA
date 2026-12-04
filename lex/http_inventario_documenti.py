@@ -1,11 +1,12 @@
-"""Consultazione dell'inventario documentale nativo del fascicolo."""
+"""Consultazione dell’archivio documentale dello studio e dell’inventario del fascicolo."""
 from __future__ import annotations
 
 import re
 import unicodedata
-from urllib.parse import quote
+from urllib.parse import quote, urlencode
 
 from .fascicolo_accesso import fascicoli_per_riferimento
+from .http_depositi_portale import _scheda
 from .formatting.ui_payloads import direct_answer_payload
 
 _RICHIESTA = re.compile(
@@ -17,6 +18,16 @@ _RICHIESTA = re.compile(
     r"(?:\s+pagina ([1-9]\d{0,4}))?\s*[.!?]?\s*$",
     re.I,
 )
+_ARCHIVIO_STUDIO = re.compile(
+    r"(?:elenca(?:mi)?|mostra(?:mi)?|consulta|cerca(?:mi)?)\s+(?:l[’']|il |i )?"
+    r'(?P<ambito>archivio (?:documentale|dei documenti)|cestino dei documenti|documenti) dello studio'
+    r'(?: cerca (?P<ricerca>"[^"\r\n]+"|“[^”\r\n]+”|«[^»\r\n]+»))?'
+    r'(?: tipo (?P<tipo>[a-z0-9_]+))?(?: formato (?P<formato>[a-z0-9.]+))?'
+    r'(?: nel fascicolo ID (?P<fascicolo>[a-z0-9_-]+))?'
+    r'(?: pagina (?P<pagina>[1-9]\d{0,4}))?[.!?]?',
+    re.I,
+)
+
 _PER_PAGINA = 8
 
 
@@ -29,7 +40,88 @@ def campi_inventario_documento(voce: dict) -> list[dict]:
     ) if voce.get(key) and (key != "documentDate" or voce[key] != voce.get("portalDate"))]
 
 
+def _archivio_documenti_studio(question: str, richiesta: re.Match[str]) -> dict:
+    from flask import current_app, g
+    from web.helpers import get_fascicoli
+    from web.services.clienti_visibilita import cliente_visibile
+    from web.services.react_document_archive_bridge import build_react_document_archive_payload
+
+    utente = g.get("utente_corrente")
+    query_type = "archivio_documenti_studio"
+    if not utente or not utente.ha_permesso("fascicoli.leggi"):
+        return direct_answer_payload(
+            question, "Il profilo attivo non consente di consultare l’archivio documentale.", query_type=query_type,
+        )
+
+    query = {
+        "scope": "cestino" if richiesta["ambito"].lower().startswith("cestino") else "attivi",
+        "q": (richiesta["ricerca"] or "").strip(' "“”«»')[:200],
+        "tipo": (richiesta["tipo"] or "").upper(),
+        "formato": (richiesta["formato"] or "").upper(),
+        "fascicolo": richiesta["fascicolo"] or "",
+        "page": int(richiesta["pagina"] or 1),
+    }
+    try:
+        archivio = build_react_document_archive_payload(
+            get_fascicoli=get_fascicoli, query=query,
+            fascicolo_visibile=lambda fascicolo: not fascicolo.id_cliente or cliente_visibile(fascicolo.id_cliente),
+        )
+    except Exception:
+        current_app.logger.exception("Lettura dell’archivio documentale da Lex non riuscita")
+        return direct_answer_payload(question, "L’archivio documentale non è disponibile. Riprova.", query_type=query_type)
+
+    paginazione = archivio["pagination"]
+    query["page"] = paginazione["page"]
+    link = "/documenti?" + urlencode({chiave: valore for chiave, valore in query.items() if valore})
+    fonte = {"type": "actions", "title": "Archivio documentale", "items": [{"label": "Apri Documenti", "href": link}]}
+    blocchi = [fonte]
+    for voce in archivio["items"]:
+        scheda = _scheda(voce["name"], [
+            ("Tipo", voce["typeLabel"]), ("Formato", voce["format"]),
+            ("Fascicolo", voce["matterTitle"]), ("Riferimento", voce["matterRef"]),
+            ("Cliente", voce["matterClient"]), ("Fonte", voce["source"]),
+            ("Data del documento", voce["documentDate"]), ("Caricato il", voce["uploadedAt"]),
+            ("Spostato nel cestino il", voce["deletedAt"]),
+            ("Spostato nel cestino da", voce["deletedBy"]), ("Note", voce["notes"]),
+            ("Etichette", ", ".join(voce["tags"])),
+        ])
+        azioni = voce["actions"]
+        scheda["actions"] = [{"label": "Apri il fascicolo", "href": azioni["matter"]}]
+        if azioni["preview"]:
+            scheda["actions"].append({"label": "Apri il documento", "href": azioni["preview"]})
+        if azioni["download"]:
+            riferimento = f"documento ID {voce['id']} nel fascicolo ID {voce['matterId']}"
+            scheda["actions"].extend([
+                {"label": "Scarica il documento", "href": azioni["download"], "kind": "download"},
+                {"label": "Leggi il testo", "prompt": f"Leggi il {riferimento}"},
+                {"label": "Sintetizza", "prompt": f"Sintetizza il {riferimento}"},
+            ])
+        blocchi.append(scheda)
+
+    if paginazione["pages"] > 1:
+        comando = question.strip().rstrip(".!?")
+        if richiesta["pagina"]:
+            comando = re.sub(r"\s+pagina \d+$", "", comando, flags=re.I)
+        corrente = paginazione["page"]
+        blocchi.append({
+            "type": "actions", "title": "Pagine dell’archivio", "items": [
+                {"label": label, "prompt": f"{comando} pagina {numero}"}
+                for label, numero in (("Pagina precedente", corrente - 1), ("Pagina successiva", corrente + 1))
+                if 1 <= numero <= paginazione["pages"]
+            ],
+        })
+
+    testo = f"Documenti trovati {paginazione['total']}. Pagina {paginazione['page']} di {paginazione['pages']}."
+    if not paginazione["total"]:
+        testo = "Nessun documento visibile corrisponde alla richiesta."
+    payload = direct_answer_payload(question, testo, query_type=query_type)
+    payload["lex_unified_chat"] = {"engine": "Documenti IUSENTRA", "renderer_blocks": blocchi}
+    return payload
+
+
 def inventario_documenti_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
+    if archivio_studio := _ARCHIVIO_STUDIO.fullmatch(question.strip()):
+        return _archivio_documenti_studio(question, archivio_studio)
     match = _RICHIESTA.fullmatch(question)
     if not match:
         return None

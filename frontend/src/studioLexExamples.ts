@@ -272,6 +272,8 @@ const esempi: Readonly<Record<string, readonly Esempio[]>> = {
     { testo: 'Apri la bozza ID {id documento} del fascicolo ID {id fascicolo} nell’editor', permessi: [...fascicoli, 'fascicoli.scrivi'] },
   ],
   '/documenti': [
+    { testo: 'Mostra l’archivio documentale dello studio cerca “{testo}” formato PDF', permessi: fascicoli },
+    { testo: 'Mostra il cestino dei documenti dello studio', permessi: fascicoli },
     { testo: 'Elenca i documenti in bozza del fascicolo ID {id fascicolo}', permessi: fascicoli },
     { testo: 'Elenca i documenti del fascicolo ID {id fascicolo}', permessi: fascicoli },
     { testo: 'Elenca i documenti archiviati del fascicolo ID {id fascicolo} con nome contenente “{testo}”', permessi: fascicoli },

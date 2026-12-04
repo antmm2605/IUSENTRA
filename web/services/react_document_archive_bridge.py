@@ -186,6 +186,7 @@ def build_react_document_archive_payload(
     *,
     get_fascicoli: Callable[[], Any],
     query: Mapping[str, Any] | None = None,
+    fascicolo_visibile: Callable[[Any], bool] | None = None,
 ) -> dict[str, Any]:
     """Aggrega i documenti reali dei fascicoli senza creare un secondo archivio."""
 
@@ -211,6 +212,8 @@ def build_react_document_archive_payload(
     active_rows: list[dict[str, Any]] = []
     trash_rows: list[dict[str, Any]] = []
     for fascicolo in fascicoli:
+        if fascicolo_visibile is not None and not fascicolo_visibile(fascicolo):
+            continue
         active_rows.extend(_row(fascicolo, doc, in_trash=False) for doc in (getattr(fascicolo, "documenti", []) or []))
         trash_rows.extend(_row(fascicolo, doc, in_trash=True) for doc in (getattr(fascicolo, "documenti_cestino", []) or []))
 

@@ -1,0 +1,1 @@
+import{t as e}from"./ImpostazioniPage-yLi_wBoN.js";export{e as ImpostazioniPage};

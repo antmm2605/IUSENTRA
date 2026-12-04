@@ -89,3 +89,52 @@ def test_archivio_documenti_react_espone_comandi_e_layout_operativi():
     assert ".iu-editor-pro-table" in css
     assert ".iu-editor-pro-filters" in css
     assert "@media(max-width:640px)" in css
+
+
+def test_lex_consulta_archivio_e_cestino_solo_dei_fascicoli_visibili(monkeypatch):
+    from flask import Flask, g
+    from lex.http_inventario_documenti import inventario_documenti_http_payload
+
+    visibile = SimpleNamespace(
+        id="FASC-1", id_cliente="C1", titolo="Ricorso lavoro",
+        documenti=[_documento(doc_id="DOC-1", nome="Ricorso.pdf", tipo="RICORSO")],
+        documenti_cestino=[_documento(doc_id="DOC-2", nome="Bozza riservata.pdf", tipo="RICORSO", eliminato_il="2026-08-14")],
+    )
+    nascosto = SimpleNamespace(
+        id="FASC-2", id_cliente="C2", titolo="Pratica esclusa",
+        documenti=[_documento(doc_id="DOC-3", nome="Ricorso non visibile.pdf", tipo="RICORSO")],
+        documenti_cestino=[_documento(doc_id="DOC-4", nome="Copia non visibile.pdf", tipo="RICORSO")],
+    )
+    gestore = SimpleNamespace(tutti=lambda archiviati: [visibile, nascosto])
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    monkeypatch.setattr("web.services.clienti_visibilita.cliente_visibile", lambda cid: cid == "C1")
+    domanda = "Mostra l’archivio documentale dello studio cerca “Ricorso” tipo RICORSO formato PDF"
+    with Flask(__name__).test_request_context():
+        assert "non consente" in inventario_documenti_http_payload(domanda)["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "fascicoli.leggi")
+        risposta = inventario_documenti_http_payload(domanda)
+        assert risposta["answer"] == "Documenti trovati 1. Pagina 1 di 1."
+        fonte, scheda = risposta["lex_unified_chat"]["renderer_blocks"]
+        assert fonte["items"][0]["href"] == "/documenti?scope=attivi&q=Ricorso&tipo=RICORSO&formato=PDF&page=1"
+        assert scheda["title"] == "Ricorso.pdf"
+        assert scheda["actions"][1]["href"] == "/fascicoli/FASC-1/documenti/DOC-1/visualizza"
+        assert scheda["actions"][-1]["prompt"] == "Sintetizza il documento ID DOC-1 nel fascicolo ID FASC-1"
+        cestino = inventario_documenti_http_payload("Mostra il cestino dei documenti dello studio nel fascicolo ID FASC-1")
+        assert cestino["answer"] == "Documenti trovati 1. Pagina 1 di 1."
+        fonte, scheda = cestino["lex_unified_chat"]["renderer_blocks"]
+        assert fonte["items"][0]["href"] == "/documenti?scope=cestino&fascicolo=FASC-1&page=1"
+        assert scheda["title"] == "Bozza riservata.pdf"
+        assert scheda["actions"] == [{"label": "Apri il fascicolo", "href": "/fascicoli/FASC-1"}]
+        assert "Nessun documento visibile" in inventario_documenti_http_payload(
+            "Elenca i documenti dello studio nel fascicolo ID FASC-2"
+        )["answer"]
+        visibile.documenti.extend(
+            _documento(doc_id=f"DOC-{indice}", nome=f"Ricorso {indice}.pdf", tipo="RICORSO")
+            for indice in range(10, 60)
+        )
+        seconda = inventario_documenti_http_payload(domanda + " pagina 2")
+        assert seconda["answer"] == "Documenti trovati 51. Pagina 2 di 2."
+        fonte, scheda, navigazione = seconda["lex_unified_chat"]["renderer_blocks"]
+        assert fonte["items"][0]["href"].endswith("&page=2")
+        assert navigazione["items"] == [{"label": "Pagina precedente", "prompt": domanda + " pagina 1"}]
+        assert scheda["title"].startswith("Ricorso")

@@ -665,6 +665,24 @@ def test_lex_genera_e_rilegge_lavorazione_redazionale_con_note_interne(tmp_path,
         assert {"label": "Note interne", "value": "Nota di collaudo privata"} in scheda["fields"]
         assert {"label": "Destinatari", "value": "Famiglie"} in scheda["fields"]
         assert "non è più disponibile" in chiedi(conferma)["answer"]
+        comando_bozza = next(
+            voce["prompt"]
+            for voce in chiedi(dettaglio)["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+            if voce["label"] == "Prepara creazione bozza"
+        )
+        conferma_bozza = chiedi(comando_bozza)["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        assert "Articolo creato in bozza" in chiedi(conferma_bozza)["answer"]
+        azioni = chiedi(dettaglio)["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        assert {"Apri articolo collegato", "Prepara copertina articolo", "Prepara pubblicazione articolo"} <= {
+            voce["label"] for voce in azioni
+        }
+        assert "già associata" in chiedi(comando_bozza)["answer"]
+
+        comando = 'Avvia una lavorazione redazionale del sito dello studio su "Argomento"'
+        assert "oggetto JSON valido" in chiedi(comando + ' {invalido}')["answer"]
+        assert "parametri previsti" in chiedi(comando + ' {"parametro_sconosciuto":"valore"}')["answer"]
+        assert "valori di testo" in chiedi(comando + ' {"tono":42}')["answer"]
+        assert len(repo.list_ai_article_jobs(sito["id"])) == 1
 
 
 def test_lex_carica_nella_libreria_sito_solo_l_immagine_originale_confermata(tmp_path):
@@ -838,3 +856,79 @@ def test_lex_collega_contatto_e_crea_cliente_potenziale_nello_studio_attivo(tmp_
         assert base["subject"] in lead.note and base["message"] in lead.note
         assert repo.get_contact_submission(sito, da_collegare)["lead_cliente_id"] == cliente.id
         assert len(anagrafica().tutti()) == 2
+
+
+def test_lex_redazione_vincola_copertina_e_pubblicazione_a_conferme_distinte(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask, g
+
+    from lex.orchestrator_http import _harness_http_payload
+    from web.blueprints.studio_site_public import studio_site_public
+    from web.services.studio_site_runtime import ensure_current_studio_site, studio_site_repository
+
+    monkeypatch.setenv("IUSENTRA_AI_IMAGE_ENABLED", "1")
+    monkeypatch.setenv("IUSENTRA_AI_IMAGE_PROVIDER", "local_stub")
+    app = Flask(__name__)
+    app.register_blueprint(studio_site_public)
+    app.config.update(
+        SECRET_KEY="test",
+        MULTI_TENANT=True,
+        SITE_STUDIO_DB=str(tmp_path / "sito.db"),
+        SITE_STUDIO_ASSETS_DIR=str(tmp_path / "immagini"),
+    )
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(id="admin", ha_permesso=lambda permesso: permesso == "admin.configura")
+        g.tenant = SimpleNamespace(slug="studio-redazione", nome="Studio Redazione")
+        g.data_paths = {"FASCICOLI_DB": str(tmp_path / "fascicoli.json")}
+        sito = ensure_current_studio_site()
+        repo = studio_site_repository()
+        articolo = repo.save_article(sito["id"], {"title": "Articolo di collaudo", "status": "draft"})
+        altro = repo.save_article(sito["id"], {"title": "Altro articolo", "status": "draft"})
+
+        def chiedi(domanda):
+            return _harness_http_payload(domanda, attachments=[], data={})
+
+        def conferma_per(domanda):
+            proposta = chiedi(domanda)
+            return proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+
+        ident = articolo["id"]
+        copertina = f"Genera la copertina dell’articolo redazionale del sito dello studio ID {ident}"
+        pubblica = f"Pubblica l’articolo redazionale del sito dello studio ID {ident}"
+        prima_pubblicazione = conferma_per(pubblica)
+        comando_copertina = conferma_per(copertina)
+        comando_errato = prima_pubblicazione.replace("pubblicazione", "copertina", 1)
+        assert "non corrisponde" in chiedi(comando_errato)["answer"]
+        assert repo.get_article(sito["id"], ident)["status"] == "draft"
+        assert not repo.get_article(sito["id"], ident)["cover_url"]
+
+        assert "Copertina SVG associata" in chiedi(comando_copertina)["answer"]
+        risultato = repo.get_article(sito["id"], ident)
+        assert risultato["cover_url"] and risultato["status"] == "draft"
+        [immagine] = repo.list_assets(sito["id"])
+        assert immagine["url"] == risultato["cover_url"] and immagine["mime_type"] == "image/svg+xml"
+        file_svg = tmp_path / "immagini" / sito["public_slug"] / immagine["filename"]
+        assert "<svg" in file_svg.read_text(encoding="utf-8")
+        assert "non è più disponibile" in chiedi(comando_copertina)["answer"]
+        assert "sono cambiati" in chiedi(prima_pubblicazione)["answer"]
+        assert repo.get_article(sito["id"], ident)["status"] == "draft"
+
+        conferma_pubblicazione = conferma_per(pubblica)
+        assert "segnato come pubblicato" in chiedi(conferma_pubblicazione)["answer"]
+        pubblicato = repo.get_article(sito["id"], ident)
+        assert pubblicato["status"] == "published" and pubblicato["published_at"]
+        assert pubblicato["cover_url"] == risultato["cover_url"]
+        assert "non è più disponibile" in chiedi(conferma_pubblicazione)["answer"]
+        assert repo.get_article(sito["id"], altro["id"]) == altro
+
+        assert "già pubblicato" in chiedi(pubblica)["answer"]
+        assert "non è disponibile" in chiedi(copertina.replace(str(ident), "999999"))["answer"]
+        assert "non è disponibile" in chiedi(pubblica.replace(str(ident), "999999"))["answer"]
+
+        repo.save_site(sito["id"], {"is_published": True, "is_active": True})
+        conferma_altro = conferma_per(f"Pubblica l’articolo redazionale del sito dello studio ID {altro['id']}")
+        esito = chiedi(conferma_altro)
+        assert esito["answer"] == "Articolo pubblicato."
+        link = esito["lex_unified_chat"]["renderer_blocks"][-1]["items"][-1]
+        assert link["href"] == f"/web/{sito['public_slug']}/articoli/{altro['slug']}"

@@ -40,7 +40,10 @@ _COPERTINA = re.compile(
     r"genera (?:la )?copertina (?:dell[’']articolo|per l[’']articolo) redazionale del sito (?:dello studio|studio)"
     r" id ([1-9][0-9]{0,17})[.!?]?", re.I,
 )
-_CONFERMA = re.compile(r"conferma (?:bozza|generazione|pubblicazione|copertina) redazione sito ([a-f0-9]{24})[.!?]?", re.I)
+_CONFERMA = re.compile(
+    r"conferma (?P<azione>bozza|generazione|pubblicazione|copertina) redazione sito "
+    r"(?P<nonce>[a-f0-9]{24})[.!?]?", re.I,
+)
 _DIMENSIONE = 12
 
 
@@ -95,11 +98,15 @@ def redazione_sito_studio_http_payload(question: str) -> dict | None:
             contesto = [utente_id, site_id]
             contesto_generazione = [utente_id, _tenant_context_from_request(require_tenant=True)["tenant_slug"]]
             if conferma:
-                percorso = percorso_conferma(_AMBITO_BOZZA, conferma[1].casefold())
+                percorso = percorso_conferma(_AMBITO_BOZZA, conferma["nonce"].casefold())
                 try:
                     dati = json.loads(percorso.read_text(encoding="utf-8"))
                 except FileNotFoundError:
                     return risposta("La conferma non è più disponibile.")
+                operazioni = {"generazione": "generazione", "pubblica": "pubblicazione", "copertina": "copertina"}
+                azione = next((nome for chiave, nome in operazioni.items() if chiave in dati), "bozza")
+                if conferma["azione"].casefold() != azione:
+                    return risposta("La conferma non corrisponde all’operazione proposta.")
                 atteso = contesto_generazione if "generazione" in dati else contesto
                 if dati["contesto"] != atteso or time.time() - dati["creato"] > TTL:
                     return risposta("La conferma non è valida per la sessione attiva.")
@@ -108,6 +115,8 @@ def redazione_sito_studio_http_payload(question: str) -> dict | None:
                 if "pubblica" in dati or "copertina" in dati:
                     lock = percorso_conferma(AMBITO_CONTENUTI, f"studio-{site_id}")
                     with FileLock(str(lock)):
+                        if not percorso.exists():
+                            return risposta("La conferma non è più disponibile.")
                         articolo_id = dati.get("pubblica") or dati["copertina"]
                         articolo = repo.get_article(site_id, articolo_id)
                         sito_corrente = repo.get_site_by_id(site_id)

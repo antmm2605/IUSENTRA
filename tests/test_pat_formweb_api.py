@@ -789,3 +789,71 @@ def test_lex_classifica_documenti_pat_e_ptt_sulla_revisione_nativa(tmp_path):
             assert {voce["id"]: voce for voce in prima if voce["id"] != doc.id} == {
                 ident: voce for ident, voce in dati.items() if ident != doc.id
             }
+
+
+def test_lex_propone_ruoli_e_stati_formweb_con_i_parametri_nativi(tmp_path):
+    from urllib.parse import parse_qs, urlsplit
+
+    app = _app(tmp_path)
+    fid, _, _ = _fascicolo(app)
+    base = f"/api/v1/ui/amministrativo/fascicoli/{fid}"
+    ambito = f"nel fascicolo ID {fid}"
+    with app.test_client() as client:
+        client.post("/login", data={"username": "admin", "password": "admin"})
+
+        def chat(domanda):
+            response = client.post("/api/assistente/context", json={"question": domanda})
+            assert response.status_code == 200
+            return response.get_json()
+
+        def parametri(domanda, label):
+            esito = chat(domanda)
+            azioni = esito["lex_unified_chat"]["renderer_blocks"][-1]
+            link = next(azione["href"] for azione in azioni["items"] if azione["label"] == label)
+            indirizzo = urlsplit(link)
+            assert indirizzo.path == f"/fascicoli/{fid}" and indirizzo.fragment == "pat-formweb"
+            return {chiave: valori[0] for chiave, valori in parse_qs(indirizzo.query).items()}
+
+        nativo = client.get(base, headers=H).get_json()
+        parte = next(voce for voce in nativo["parti"] if voce["ruolo"] == "resistente")
+        codice = parte["codiceFiscale"]
+        ruolo = f"Assegna il ruolo Formweb di {codice} come non nel deposito {ambito}"
+        assert "già il ruolo" in chat(ruolo.replace("non nel deposito", "resistente"))["answer"]
+        assert "Indica una sola parte" in chat(ruolo.replace(codice, "NOME INESISTENTE"))["answer"]
+        proposta = parametri(ruolo, "Apri la conferma del ruolo")
+        assert proposta["lex_parte"] == parte["id"] and proposta["lex_ruolo"] == "escludi"
+        assert client.get(base, headers=H).get_json()["parti"] == nativo["parti"]
+        endpoint = f"{base}/parti/{parte['id']}"
+        assert client.post(endpoint, headers=H, json={"ruolo": "controinteressato"}).status_code == 200
+        assert client.post(endpoint, headers=H, json={"ruolo": "escludi", "revision": proposta["lex_revisione"]}).status_code == 409
+        revisione = parametri(ruolo, "Apri la conferma del ruolo")["lex_revisione"]
+        esclusa = client.post(endpoint, headers=H, json={"ruolo": "escludi", "revision": revisione})
+        assert esclusa.status_code == 200
+        assert parte["id"] not in {voce["id"] for voce in esclusa.get_json()["parti"]}
+
+        assert "tipo di deposito previsto" in chat(f"Annota un deposito Formweb tipo inesistente {ambito}")["answer"]
+        nuovo = parametri(f"Annota un deposito Formweb tipo ricorso {ambito}", "Apri la conferma del deposito PAT")
+        assert nuovo["lex_tipo"] == "ricorso"
+        assert not client.get(base, headers=H).get_json()["depositi"]
+        creato = client.post(f"{base}/depositi", headers=H, json={
+            "tipo": nuovo["lex_tipo"], "stato": "inviato", "identificativo": "REG-COLLAUDO",
+            "revisione": nuovo["lex_revisione_deposito"],
+        })
+        assert creato.status_code == 200
+        deposito = creato.get_json()["deposito"]
+        aggiornamento = f"Cambia il deposito Formweb REG-COLLAUDO come depositato {ambito}"
+        assert "un solo deposito PAT" in chat(aggiornamento.replace("REG-COLLAUDO", "INESISTENTE"))["answer"]
+        stato = parametri(aggiornamento, "Apri la conferma del deposito PAT")
+        assert stato["lex_deposito"] == deposito["id"] and stato["lex_stato"] == "depositato"
+        assert client.get(base, headers=H).get_json()["depositi"][0]["stato"] == "inviato"
+        risposta = client.post(f"{base}/depositi", headers=H, json={
+            "id": deposito["id"], "stato": "inviato", "note": "Variazione confermata in studio",
+        })
+        assert risposta.status_code == 200
+        superata = {"id": stato["lex_deposito"], "stato": stato["lex_stato"], "revisione": stato["lex_revisione_deposito"]}
+        assert client.post(f"{base}/depositi", headers=H, json=superata).status_code == 409
+        stato = parametri(aggiornamento, "Apri la conferma del deposito PAT")
+        salvato = client.post(f"{base}/depositi", headers=H, json={
+            "id": stato["lex_deposito"], "stato": stato["lex_stato"], "revisione": stato["lex_revisione_deposito"],
+        })
+        assert salvato.status_code == 200 and salvato.get_json()["deposito"]["stato"] == "depositato"

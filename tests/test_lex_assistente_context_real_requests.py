@@ -965,7 +965,10 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
 
         with monkeypatch.context() as ocr_assente:
             ocr_assente.setattr("web.services.document_ocr_documento.recognize_page", ocr_non_disponibile)
-            domanda = "Sintetizza la sentenza del cliente Marco Moscato RG 23/2026 presso il Tribunale di Vibo Valentia"
+            domanda = (
+                "Sintetizza la sentenza RG n° 23/2026 presso il Tribunale di Vibo Valentia "
+                "per il cliente Marco Moscato"
+            )
             parziale = verifica_file(domanda)
         assert "lettura testuale è parziale" in parziale["answer"]
         estratto, *_, fonti = parziale["lex_unified_chat"]["renderer_blocks"]

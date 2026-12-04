@@ -9,7 +9,7 @@ from .formatting.ui_payloads import direct_answer_payload
 
 _LOG = logging.getLogger(__name__)
 _RG = re.compile(
-    r"\br\.?\s*g\.?(?:\s*n\.?)?\s*(\d{1,9})"
+    r"\br\.?\s*g\.?(?:\s*(?:numero|n[.°º]?))?\s*(\d{1,9})"
     r"(?:\s*[/\-]\s*|\s+(?:(?:ed?\s+)?anno\s+|del\s+))(\d{4})\b",
     re.I,
 )
@@ -234,13 +234,16 @@ def riferimento_sentenza_cliente(question: str, precedente: str = "", antepreced
             else:
                 subprocedimento = valore
         domanda = domanda[:qualificatori[0].start()].rstrip(" ,;")
-    ufficio = ""
-    if indicato := _UFFICIO.search(domanda, rg.end()):
-        ufficio = indicato[1].strip(" ,.;!?“”«»\"")
-        domanda = domanda[:indicato.start()].rstrip(" ,;")
     cliente = re.search(r"\bcliente\s+", domanda, re.I)
     if not cliente:
         return None
+    ufficio = ""
+    if cliente.start() >= rg.end() and (prima_del_cliente := _UFFICIO.search(domanda, rg.end(), cliente.start())):
+        ufficio = re.sub(r"\s+(?:per (?:il|la)?|del|della)\s*$", "", prima_del_cliente[1], flags=re.I)
+        ufficio = ufficio.strip(' ,.;!?“”«»"')
+    elif indicato := _UFFICIO.search(domanda, max(rg.end(), cliente.end())):
+        ufficio = indicato[1].strip(' ,.;!?“”«»"')
+        domanda = domanda[:indicato.start()].rstrip(" ,;")
     if cliente.end() <= rg.start():
         riferimento = re.sub(
             r"\s+(?:(?:con|del|nel)\s+(?:il\s+)?numero(?:\s+di)?|numero(?:\s+di)?|con|del|nel)\s*$",

@@ -2997,6 +2997,30 @@ def test_lex_elenco_fatture_pagina_e_apre_documenti_filtrati(tmp_path: Path):
         assert csv.status_code == 200 and csv.mimetype == "text/csv"
         assert len(csv.get_data(as_text=True).strip().splitlines()) == 10
 
+        from urllib.parse import parse_qs, urlsplit
+
+        fatture.crea(
+            id_cliente=cliente.id, id_fascicolo=primo.id, data_emissione="2026-11-30",
+            voci=[VoceParcella(descrizione="Compenso precedente", prezzo_unitario=100, quantita=1)],
+        )
+        for periodo, chiave, valore, totale in (
+            ("dal 01/12/2026", "data_da", "2026-12-01", 9),
+            ("fino al 2026-11-30", "data_a", "2026-11-30", 1),
+        ):
+            filtro = f"documenti di fatturazione in bozza del fascicolo ID {primo.id} {periodo}"
+            lista = chat(f"Mostra i {filtro}")
+            assert f"visibili {totale}." in lista["answer"]
+            link = lista["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["href"]
+            parametri = parse_qs(urlsplit(link).query)
+            assert parametri[chiave] == [valore]
+            assert ({"data_da", "data_a"} & parametri.keys()) == {chiave}
+            export = chat(f"Esporta i {filtro} in CSV")
+            link_csv = export["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["href"]
+            assert parse_qs(urlsplit(link_csv).query)[chiave] == [valore]
+            risposta_csv = client.get(link_csv)
+            assert risposta_csv.status_code == 200 and risposta_csv.mimetype == "text/csv"
+            assert len(risposta_csv.get_data(as_text=True).strip().splitlines()) == totale + 1
+
 
 def test_lex_inventario_documenti_filtra_e_pagina_nel_fascicolo_richiesto(tmp_path: Path):
     from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo

@@ -10,6 +10,8 @@ PERIODO = re.compile(
     rf"|(?:del|il|per il)\s+({_DATA})|dal\s+({_DATA})\s+al\s+({_DATA}))$",
     re.I,
 )
+LIMITI_DATE = rf"(?:dal\s+(?:{_DATA})(?:\s+al\s+(?:{_DATA}))?|(?:fino\s+)?al\s+(?:{_DATA}))"
+
 
 _LIMITE_PERIODO = re.compile(rf"(?:^|\s)(dal|(?:fino\s+)?al)\s+({_DATA})$", re.I)
 

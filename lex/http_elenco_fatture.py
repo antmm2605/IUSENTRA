@@ -7,7 +7,7 @@ from urllib.parse import urlencode
 
 from .fascicolo_accesso import fascicoli_per_riferimento
 from .formatting.ui_payloads import direct_answer_payload
-from .periodo_consultazione import PERIODO, leggi_periodo
+from .periodo_consultazione import LIMITI_DATE, estrai_periodo_con_limiti
 
 _LISTA = re.compile(
     r"(?P<verbo>elenca(?:mi)?|mostra(?:mi)?|consulta|quali sono|esporta|scarica(?:mi)?)\s+"
@@ -17,8 +17,7 @@ _LISTA = re.compile(
     r"(?:\s+(?:del cliente|per il cliente)\s+(?P<cliente>.+?))?"
     r"(?:\s+(?:del fascicolo|della pratica)\s+(?P<fascicolo>.+?))?"
     r"(?:\s+(?:del|dell['’]anno|per il)\s*(?P<anno>\d{4}))?"
-    r"(?P<periodo>\s+dal\s+(?:\d{4}-\d{2}-\d{2}|\d{1,2}/\d{1,2}/\d{4})"
-    r"\s+al\s+(?:\d{4}-\d{2}-\d{2}|\d{1,2}/\d{1,2}/\d{4}))?"
+    rf"(?P<periodo>\s+{LIMITI_DATE})?"
     r"(?:\s+pagina (?P<pagina>[1-9]\d{0,4}))?(?:\s+in csv)?",
     re.I,
 )
@@ -63,16 +62,19 @@ def elenco_fatture_http_payload(question: str, fascicolo_id: str = "") -> dict |
     if richiesta["anno"]:
         filtri["anno_documenti"] = richiesta["anno"]
     if richiesta["periodo"]:
-        periodo = PERIODO.fullmatch(richiesta["periodo"])
-        if periodo is None:
-            return risposta("Indica un periodo con data iniziale e finale.")
         try:
-            dal, al = leggi_periodo(periodo, date.today())
+            periodo = estrai_periodo_con_limiti(richiesta["periodo"], date.today())
         except ValueError:
             return risposta("Indica date valide per consultare i documenti.")
-        if al < dal:
+        if periodo is None or periodo[0] != 0:
+            return risposta("Indica una data iniziale, finale o entrambe.")
+        _, dal, al = periodo
+        if dal and al and al < dal:
             return risposta("La data iniziale deve precedere o coincidere con quella finale.")
-        filtri.update(data_da=dal.isoformat(), data_a=al.isoformat())
+        if dal:
+            filtri["data_da"] = dal.isoformat()
+        if al:
+            filtri["data_a"] = al.isoformat()
     tipo = {
         "fatture": "fattura", "proforma": "proforma",
         "bozze di fatture": "fattura", "bozze di proforma": "proforma",

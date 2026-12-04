@@ -306,6 +306,7 @@ def _verifica_pat(question: str, documento_id: str, fascicolo_id: str, canale: s
     from pct.pat_verifica_modulo import verifica
     from web.blueprints.api_v1_react import _pat_read_document_bytes
     from web.helpers import get_fascicoli
+    from web.services.deposito_route_helpers import PacchettoDepositoAggiornato, verifica_file_pacchetto
 
     def risposta(testo: str, blocchi: list[dict] | None = None) -> dict:
         esito = direct_answer_payload(question, testo, query_type="verifica_modulo_pat")
@@ -328,7 +329,10 @@ def _verifica_pat(question: str, documento_id: str, fascicolo_id: str, canale: s
         contenuto = _pat_read_document_bytes(gestore, fascicolo_id, documento_id)
         if len(contenuto) > 60 * 1024 * 1024:
             return risposta("Il file supera il limite di 60 MB della verifica del modulo PAT.")
+        verifica_file_pacchetto(contenuto, {"sha256": documento.hash_sha256})
         esito = verifica(contenuto, canale)
+    except PacchettoDepositoAggiornato:
+        return risposta("L’impronta del file non corrisponde al documento archiviato. Controlla il documento nel fascicolo.")
     except Exception:
         current_app.logger.exception("Verifica del modulo PAT archiviato da Lex non riuscita")
         return risposta("Il gestionale non è riuscito a leggere o verificare il modulo archiviato.")

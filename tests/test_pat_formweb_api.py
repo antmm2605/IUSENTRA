@@ -387,15 +387,19 @@ def test_lex_compila_modulo_pat_dal_fascicolo_e_scarica_pdf(tmp_path):
     from lex.http_panoramica_pat_ptt import panoramica_pat_ptt_http_payload
 
     app = _app(tmp_path)
+    permessi = {"fascicoli.leggi", "clienti.leggi"}
 
     @app.post("/api/v1/ui/test-lex-pat")
     def lex_pat():
-        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso in {"fascicoli.leggi", "clienti.leggi"})
+        g.utente_corrente = SimpleNamespace(ha_permesso=permessi.__contains__)
         return panoramica_pat_ptt_http_payload(request.get_json()["question"])
 
     fid, _, documenti = _fascicolo(app)
     richiesta = f"Compila il modulo PAT ID deposito_atto del fascicolo ID {fid}"
     with app.test_client() as client:
+        for dati, messaggio in (("{invalido}", "oggetto JSON valido"), ('{"tipologia_atto":42}', "codice campo e testo")):
+            errato = client.post("/api/v1/ui/test-lex-pat", headers=H, json={"question": richiesta + " con dati " + dati}).get_json()
+            assert messaggio in errato["answer"]
         mancante = client.post("/api/v1/ui/test-lex-pat", headers=H, json={"question": richiesta})
         assert "Tipologia atto" in mancante.get_json()["answer"]
         campi = ' con dati {"tipologia_atto":"Memoria"}'
@@ -423,13 +427,26 @@ def test_lex_compila_modulo_pat_dal_fascicolo_e_scarica_pdf(tmp_path):
             alterato = gestore.aggiungi_documento(
                 fid, "Modulo PAT alterato.pdf", TipoDocumento.ALLEGATO, firmato + b"\n% aggiunta dopo la firma\n",
             )
-        def controllo(doc_id):
-            domanda = f"Verifica il modulo PAT firmato documento ID {doc_id} del fascicolo ID {fid} per PEC"
+            percorso = gestore.percorso_documento_lettura(fid, documento.id)
+            assert percorso.resolve().is_relative_to(tmp_path.resolve())
+        def controllo(doc_id, fascicolo_id=fid):
+            domanda = f"Verifica il modulo PAT firmato documento ID {doc_id} del fascicolo ID {fascicolo_id} per PEC"
             return client.post("/api/v1/ui/test-lex-pat", headers=H, json={"question": domanda}).get_json()
 
         assert "ha superato" in controllo(documento.id)["answer"]
         assert "presenta errori" in controllo(alterato.id)["answer"]
         assert "non è presente" in controllo("estraneo")["answer"]
+        assert "fascicolo amministrativo visibile" in controllo(documento.id, "inesistente")["answer"]
+        permessi.remove("fascicoli.leggi")
+        assert "non consente" in controllo(documento.id)["answer"]
+        escluso = client.post("/api/v1/ui/test-lex-pat", headers=H, json={"question": richiesta}).get_json()
+        assert "non consente" in escluso["answer"]
+        permessi.add("fascicoli.leggi")
+
+        percorso.write_bytes(firmato + b"\n% alterazione nell'archivio di collaudo\n")
+        assert "impronta del file non corrisponde" in controllo(documento.id)["answer"]
+        percorso.write_bytes(firmato)
+        assert "ha superato" in controllo(documento.id)["answer"]
 
 
 def test_lex_formweb_prepara_scheda_excel_e_pacchetto(tmp_path):

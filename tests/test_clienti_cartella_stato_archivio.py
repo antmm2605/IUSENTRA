@@ -964,6 +964,19 @@ def test_registro_attivita_lex_usa_filtri_nativi_e_permesso(monkeypatch):
             "/audit/esporta.csv?da=2026-11-25&a=2026-11-25T23%3A59%3A59.999999&id_utente=U1&azione=clienti.crea"
         )
         assert "Ometti il numero di pagina" in registro_attivita_http_payload(esportazione.removesuffix(" in CSV") + " pagina 2")["answer"]
+        assert "data valida" in registro_attivita_http_payload(domanda.replace("25/11", "31/11"))["answer"]
+        assert "data iniziale" in registro_attivita_http_payload(
+            domanda.replace("del 25/11/2026", "dal 26/11/2026 al 25/11/2026")
+        )["answer"]
+        assert "Indica al massimo un operatore" in registro_attivita_http_payload(
+            domanda.replace("azione clienti.crea", "azione clienti.crea azione clienti.modifica")
+        )["answer"]
+        assert "un solo operatore dello studio" in registro_attivita_http_payload(
+            domanda.replace("Mario Rossi", "Operatore inesistente")
+        )["answer"]
+        assert "Indica operatore, azione o periodo" in registro_attivita_http_payload(
+            domanda.replace("azione clienti.crea", "criterio imprevisto")
+        )["answer"]
         assert "un solo operatore" in registro_attivita_http_payload(domanda.replace("Mario Rossi", "Inesistente"))["answer"]
         assert chiamate == snapshot
 

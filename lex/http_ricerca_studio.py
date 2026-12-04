@@ -256,7 +256,7 @@ def ricerca_studio_http_payload(question: str) -> dict | None:
     if richiesta_pagina:
         ricerca = ricerca[:richiesta_pagina.start()]
     fascicolo_selezionato = None
-    filtro_fascicolo = _suffisso(ricerca, r"\s+nel fascicolo (.+)$")
+    filtro_fascicolo = _suffisso(ricerca, r"\s+nel fascicolo (.+?)(?=\s+solo in [a-z_]+$|$)")
     if filtro_fascicolo:
         if not utente.ha_permesso("fascicoli.leggi"):
             return risposta("Il profilo attivo non consente di consultare il fascicolo.")
@@ -264,7 +264,7 @@ def ricerca_studio_http_payload(question: str) -> dict | None:
         if len(candidati) != 1:
             return risposta("Indica un solo fascicolo visibile, usando l’ID o il R.G. con l’ufficio giudiziario.")
         fascicolo_selezionato = candidati[0]
-        ricerca = ricerca[:filtro_fascicolo.start()]
+        ricerca = ricerca[:filtro_fascicolo.start()] + ricerca[filtro_fascicolo.end():]
     filtro_tipo = _suffisso(ricerca, r"\s+solo in ([a-z_]+)$")
     tipo = filtro_tipo[1].casefold() if filtro_tipo else ""
     if filtro_tipo:

@@ -144,7 +144,7 @@ def test_lex_ricerca_indice_in_sola_lettura_e_rispetta_cartella_condivisa(tmp_pa
     monkeypatch.setattr(global_search, "_tenant_id", lambda: "tenant-a")
     monkeypatch.setattr("web.services.clienti_visibilita.clienti_condivisi_con_utente", lambda: {"C1"})
     fascicolo = SimpleNamespace(
-        id="F1", id_cliente="C1", titolo="Conferma verifica",
+        id="F1", id_cliente="C1", titolo="Conferma verifica", numero="1/2026", rg_completo="23/2026",
         documenti=[
             SimpleNamespace(id="D1", eliminato_il=None),
             SimpleNamespace(id="D2", eliminato_il="2026-12-01"),
@@ -179,6 +179,12 @@ def test_lex_ricerca_indice_in_sola_lettura_e_rispetta_cartella_condivisa(tmp_pa
         assert [(b["title"], b["url"]) for b in schede] == [
             ("Sentenza campione.pdf", "/fascicoli/F1/documenti/D1/visualizza"),
         ]
+        invertiti = ricerca_studio_http_payload("Cerca nello studio Sentenza nel fascicolo ID F1 solo in documenti")
+        assert invertiti["answer"] == documenti["answer"]
+        assert invertiti["lex_unified_chat"] == documenti["lex_unified_chat"]
+        assert "Indica una categoria" in ricerca_studio_http_payload(
+            "Cerca nello studio Sentenza nel fascicolo ID F1 solo in sconosciuta"
+        )["answer"]
         prima = ricerca_studio_http_payload("Cerca nello studio Promemoria solo in documenti")
         ultima = ricerca_studio_http_payload("Cerca nello studio Promemoria solo in documenti pagina 2")
         assert "pagina 2" in prima["answer"]

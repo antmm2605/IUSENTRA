@@ -266,3 +266,23 @@ def test_lex_evidenze_e_storico_solo_del_presidio_nel_fascicolo(monkeypatch):
         eventi = lex.notifiche_legali_http_payload("Mostra storico del presidio ID P1 del fascicolo ID F1")
         scheda, = eventi["lex_unified_chat"]["renderer_blocks"]
         assert {"label": "Motivo", "value": "Consegna registrata"} in scheda["fields"]
+
+        evidenze = prove(repo, "P1")["items"]
+        evidenze.extend({
+            **evidenze[0], "id": f"E{n}", "can_view_content": False,
+            "content_url": f"/api/v1/ui/notifiche-legali/presidi/P1/evidence/E{n}/content",
+        } for n in range(2, 10))
+        monkeypatch.setattr(notification_presidia_payloads, "build_evidence_payload", lambda *_: {"items": evidenze})
+        base = "Mostra evidenze del presidio ID P1 del fascicolo ID F1"
+        prima = lex.notifiche_legali_http_payload(base)["lex_unified_chat"]["renderer_blocks"]
+        assert len(prima) == 9
+        assert {"label": "ID", "value": "E8"} in prima[-2]["fields"]
+        [avanti] = prima[-1]["items"]
+        seconda = lex.notifiche_legali_http_payload(avanti["prompt"])["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "ID", "value": "E9"} in seconda[0]["fields"]
+        assert "/E9/content" not in repr(seconda)
+        assert seconda[-1]["items"] == [{"label": "Pagina precedente", "prompt": base + " pagina 1"}]
+        assert "Ultima pagina disponibile 2" in lex.notifiche_legali_http_payload(base + " pagina 3")["answer"]
+
+        monkeypatch.setattr(notification_presidia_runtime, "legal_notification_presidia_rollout", lambda **_: {"enabled": False})
+        assert "non è attivo" in lex.notifiche_legali_http_payload(base)["answer"]

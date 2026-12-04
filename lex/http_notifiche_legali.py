@@ -251,11 +251,8 @@ def _mostra_documenti(risposta, presidio, documenti, pagina):
             ],
             "actions": azioni,
         })
-    if pagina < pagine:
-        blocchi.append({"type": "actions", "items": [{
-            "label": "Pagina successiva",
-            "prompt": f"Mostra documenti del presidio ID {presidio['id']} del fascicolo ID {fascicolo_id} pagina {pagina + 1}",
-        }]})
+    base = f"Mostra documenti del presidio ID {presidio['id']} del fascicolo ID {fascicolo_id}"
+    _aggiungi_paginazione(blocchi, base, pagina, pagine)
     return risposta(f"Documenti del presidio. Pagina {pagina} di {pagine}.", blocchi)
 
 
@@ -283,10 +280,19 @@ def _mostra_storia(risposta, righe, evidenze, pagina, base):
                 ("Operatore", voce["actor_label"]), ("Motivo", voce["reason"]), ("Data", voce["occurred_at"]),
             ])
         blocchi.append(scheda)
-    if pagina < pagine:
-        blocchi.append({"type": "actions", "items": [{"label": "Pagina successiva", "prompt": f"{base} pagina {pagina + 1}"}]})
+    _aggiungi_paginazione(blocchi, base, pagina, pagine)
     titolo = "Evidenze del presidio" if evidenze else "Storico del presidio"
     return risposta(f"{titolo}. Pagina {pagina} di {pagine}.", blocchi)
+
+
+def _aggiungi_paginazione(blocchi, base, pagina, pagine):
+    azioni = [
+        {"label": etichetta, "prompt": f"{base} pagina {numero}"}
+        for etichetta, numero in (("Pagina precedente", pagina - 1), ("Pagina successiva", pagina + 1))
+        if 1 <= numero <= pagine
+    ]
+    if azioni:
+        blocchi.append({"type": "actions", "items": azioni})
 
 
 def _azione_presidio(risposta, utente, richiesta, conferma, *, decisione):

@@ -310,6 +310,9 @@ def test_lex_conferma_riconciliazione_solo_su_anteprima_corrente(registro, tmp_p
     monkeypatch.setattr(registro_letture_runtime, "percorso_registro", lambda: tmp_path / "letture.json")
     with app.test_request_context():
         session["tenant_slug"] = "studio"
+        assert "non consente di consultare" in riconcilia_parcelle_http_payload(
+            "Mostra le parcelle da riconciliare in Prima nota",
+        )["answer"]
         g.utente_corrente = SimpleNamespace(id="op", username="op", ha_permesso=lambda _: True)
 
         def prepara():

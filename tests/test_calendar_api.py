@@ -28,7 +28,8 @@ def test_calendar_demo_api_connect_sync_and_hide_credentials(tmp_path):
         assert synced.get_json()["ok"] is True
 
 
-def test_lex_collega_e_sincronizza_calendario_di_prova(tmp_path):
+def test_lex_collega_e_sincronizza_calendario_di_prova(tmp_path, monkeypatch):
+    from pct.auth import Utente
     from tests.test_applicazioni import _crea_operatore, _login
 
     app = create_app(_cfg_web(tmp_path))
@@ -70,6 +71,11 @@ def test_lex_collega_e_sincronizza_calendario_di_prova(tmp_path):
         sincronizza = f"Sincronizza il calendario ID {demo['id']}"
         assert "non è presente" in lex("Sincronizza il calendario ID inesistente")["answer"]
         conferma_sync = prepara(sincronizza)
+        permesso = Utente.ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(Utente, "ha_permesso", lambda utente, chiave:
+                             chiave != "admin.configura" and permesso(utente, chiave))
+            assert "non consente di sincronizzare" in lex(conferma_sync)["answer"]
         pausa = f"Metti in pausa il calendario ID {demo['id']}"
         assert "non è presente" in lex("Metti in pausa il calendario ID inesistente")["answer"]
         conferma_pausa = prepara(pausa)

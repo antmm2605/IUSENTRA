@@ -5166,7 +5166,7 @@ def test_lex_dettagli_agenda_e_scadenziario_scelgono_il_fascicolo_esatto(tmp_pat
             assert "Non ho trovato" in negato["answer"] and not negato.get("lex_unified_chat")
 
 
-def test_lex_archivia_i_byte_originali_e_controlla_la_sostituzione(tmp_path):
+def test_lex_archivia_i_byte_originali_e_controlla_la_sostituzione(tmp_path, monkeypatch):
     import base64
     from hashlib import sha256
     from uuid import uuid4
@@ -5285,7 +5285,16 @@ def test_lex_archivia_i_byte_originali_e_controlla_la_sostituzione(tmp_path):
         sintetizzata = chat(f"Sintetizza la versione attuale del {riferimento}")
         assert "Documento di collaudo aggiornato" in str(sintetizzata["lex_unified_chat"]["renderer_blocks"])
         ripristina = next(a["prompt"] for a in storica["actions"] if "ripristino" in a["label"])
+        assert "un solo fascicolo visibile" in chat(ripristina.replace(pratica.id, "inesistente"))["answer"]
+        assert "un solo documento presente" in chat(ripristina.replace(documento.id, "inesistente"))["answer"]
         proposta = chat(ripristina)["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["prompt"]
+        from pct.auth import Utente
+
+        permesso = Utente.ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(Utente, "ha_permesso", lambda utente, chiave:
+                             chiave != "fascicoli.scrivi" and permesso(utente, chiave))
+            assert "non consente di ripristinare" in chat(proposta)["answer"]
         assert client.get(download).data == aggiornato
         assert "Versione 1 ripristinata" in chat(proposta)["answer"]
         assert client.get(download).data == originale

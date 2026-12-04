@@ -78,7 +78,7 @@ def elimina_soggetto_http_payload(question: str) -> dict | None:
 
     if conferma:
         try:
-            archivio.elimina(soggetto.id)
+            archivio.elimina_schede([soggetto.id], revisioni={soggetto.id: proposta["revisione"]})
         except SoggettoConcurrentUpdate:
             return risposta("La scheda soggetto è cambiata. Riapri la proposta.")
         except ValueError as exc:

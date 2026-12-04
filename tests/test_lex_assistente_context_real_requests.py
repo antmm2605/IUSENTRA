@@ -5060,6 +5060,27 @@ def test_lex_modifica_soggetto_preservando_identita_e_collegamenti(tmp_path):
         assert "non è più valida" in lex(conferma)["answer"]
 
 
+        assert "collegato a un fascicolo" in lex(f"Elimina il soggetto ID {soggetto.id}")["answer"]
+        assert "Indica una sola scheda" in lex("Elimina il soggetto Inesistente")["answer"]
+        eliminabile = nuovo_archivio.crea(TipoSoggetto.PERSONA_FISICA, nome="Pietro", cognome="Collaudo")
+        comando_elimina = f"Elimina il soggetto ID {eliminabile.id}"
+
+        def prepara_eliminazione():
+            [scheda] = lex(comando_elimina)["lex_unified_chat"]["renderer_blocks"]
+            assert {"label": "ID soggetto", "value": eliminabile.id} in scheda["fields"]
+            return scheda["actions"][0]["prompt"]
+
+        vecchia_eliminazione = prepara_eliminazione()
+        nuovo_archivio.aggiorna(eliminabile.id, note="Cambio da conservare fino alla nuova conferma")
+        assert "scheda soggetto è cambiata" in lex(vecchia_eliminazione)["answer"]
+        conferma_eliminazione = prepara_eliminazione()
+        assert client.get(f"/api/v1/ui/soggetti/{eliminabile.id}/modifica").status_code == 200
+        assert "eliminato" in lex(conferma_eliminazione)["answer"]
+        assert client.get(f"/api/v1/ui/soggetti/{eliminabile.id}/modifica").status_code == 404
+        assert "non è più valida" in lex(conferma_eliminazione)["answer"]
+        assert client.get(f"/api/v1/ui/soggetti/{soggetto.id}/modifica").status_code == 200
+
+
 def test_lex_conferma_solo_il_collegamento_di_pagamento_esatto_e_ancora_atteso(tmp_path):
     from pct.clienti import GestioneClienti, TipoCliente
     from pct.fatturazione import GestioneFatturazione, VoceParcella

@@ -5967,7 +5967,7 @@ def test_lex_salva_solo_la_bozza_fattura_confermata_per_il_fascicolo_esatto(tmp_
             assert esito.status_code == 200
             return esito.get_json()
 
-        modello = f"Prepara una proforma per il cliente ID {cliente.id} nel fascicolo ID {milano.id}"
+        modello = f"Prepara una proforma per il cliente codice fiscale {cliente.codice_fiscale} nel fascicolo ID {milano.id}"
         voci = ' con voce "Studio atti" da 125,50 euro quantità 2 e voce "Visura" da 20 euro tipo spese'
         assert "appartengono a schede diverse" in lex(modello.replace(milano.id, roma.id) + voci)["answer"]
         assert "un importo positivo" in lex(modello + ' con voce "Studio atti" da 0 euro')["answer"]

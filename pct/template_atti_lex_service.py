@@ -230,7 +230,7 @@ def fascicolo_nominato_corrisponde(row: Any, riferimento: str) -> bool:
 
 
 _CLIENTE_CON_IDENTIFICATIVO_FISCALE = re.compile(
-    r"(?P<nome>.+?)\s+(?:con\s+)?(?P<tipo>codice fiscale|c f|cf|partita iva|p iva)\s+(?P<valore>[a-z0-9]+)",
+    r"(?:(?P<nome>.+?)\s+(?:con\s+)?)?(?P<tipo>codice fiscale|c f|cf|partita iva|p iva)\s+(?P<valore>[a-z0-9]+)",
 )
 
 
@@ -251,7 +251,7 @@ def clienti_per_riferimento(clienti: list[Any], riferimento: str) -> list[Any]:
         partita_iva = normalize_text(_value(cliente, "partita_iva"))
         if fiscale:
             campo = partita_iva if fiscale["tipo"] in {"partita iva", "p iva"} else codice_fiscale
-            if fiscale["nome"] in nominativi and fiscale["valore"] == campo:
+            if (fiscale["nome"] is None or fiscale["nome"] in nominativi) and fiscale["valore"] == campo:
                 esatti.append(cliente)
             continue
         identificativi = {*nominativi, normalize_text(_id(cliente)), codice_fiscale, partita_iva}

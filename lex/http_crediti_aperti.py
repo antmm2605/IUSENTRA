@@ -50,12 +50,7 @@ def crediti_aperti_http_payload(question: str) -> dict | None:
         filtri = {}
         if richiesta["cliente"]:
             riferimento = normalize_text(richiesta["cliente"].strip(' “„”«»"'))
-            codice_fiscale = re.fullmatch(r"codice fiscale ([a-z0-9]+)", riferimento)
-            if codice_fiscale:
-                candidati = [cliente for cliente in clienti.values()
-                             if normalize_text(cliente.codice_fiscale) == codice_fiscale[1]]
-            else:
-                candidati = clienti_per_riferimento(list(clienti.values()), riferimento)
+            candidati = clienti_per_riferimento(list(clienti.values()), riferimento)
             if len(candidati) != 1:
                 return risposta("Indica un solo cliente visibile, usando il nome completo, il codice fiscale o l’ID.")
             filtri["id_cliente"] = candidati[0].id

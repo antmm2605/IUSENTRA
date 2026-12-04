@@ -6059,3 +6059,49 @@ def test_lex_salva_solo_la_bozza_fattura_confermata_per_il_fascicolo_esatto(tmp_
         assert parse_qs(urlsplit(azione["href"]).query) == {"id_documento": [bozza.id]}
         assert "non è più valida" in lex(conferma)["answer"]
         assert [p.id for p in archivio_fatture().tutte()] == [bozza.id]
+
+
+def test_lex_conferma_numerazione_fatture_con_la_revisione_del_solo_anno(tmp_path):
+    app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+        endpoint = "/api/v1/ui/fatturazione"
+        anno = 2032
+
+        def lex(domanda):
+            esito = client.post("/api/assistente/context", json={"question": domanda})
+            assert esito.status_code == 200
+            return esito.get_json()
+
+        def nativo(periodo=anno):
+            ritorno = client.get(endpoint, query_string={"anno": periodo})
+            assert ritorno.status_code == 200
+            return ritorno.get_json()["numbering"]
+
+        comando = f"Imposta la numerazione delle fatture del {anno} con ultimo numero 44"
+
+        def proponi():
+            scheda, azioni = lex(comando)["lex_unified_chat"]["renderer_blocks"]
+            assert {"label": "Prossimo numero fiscale con la proposta", "value": f"{anno}/045"} in scheda["fields"]
+            conferma = azioni["items"][1]
+            assert conferma["requires_confirmation"]
+            return conferma["prompt"]
+
+        assert "dal 2000 al 2100" in lex("Mostra la numerazione delle fatture del 1800")["answer"]
+        prima, altra = nativo(), nativo(anno + 1)
+        superata = proponi()
+        assert nativo() == prima
+        scritta = client.post(endpoint + "/numerazione", json={
+            "anno": anno, "ultimoNumeroUsato": 33, "expected_revision": prima["revision"],
+        })
+        assert scritta.status_code == 200 and nativo()["ultimoNumeroConfigurato"] == 33
+        assert "numerazione è cambiata" in lex(superata)["answer"]
+        conferma = proponi()
+        esito = lex(conferma)
+        assert "Numerazione fatture aggiornata" in esito["answer"]
+        azione = esito["lex_unified_chat"]["renderer_blocks"][0]["items"][0]
+        scheda = lex(azione["prompt"])["lex_unified_chat"]["renderer_blocks"][0]
+        assert {"label": "Prossimo numero fiscale", "value": f"{anno}/045"} in scheda["fields"]
+        assert nativo()["ultimoNumeroConfigurato"] == 44
+        assert nativo(anno + 1) == altra
+        assert "non è più disponibile" in lex(conferma)["answer"]

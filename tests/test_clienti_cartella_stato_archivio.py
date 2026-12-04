@@ -1010,6 +1010,27 @@ def test_utenti_studio_lex_isola_studio_e_legge_permessi_effettivi(monkeypatch):
         assert "Segreteria" in profilo["answer"]
         assert "Permessi di base" in profilo["answer"]
 
+        personalizzati = utenti_studio_http_payload("Mostra i permessi personalizzati dell’utente mrossi")
+        schede = {blocco["title"]: blocco for blocco in personalizzati["lex_unified_chat"]["renderer_blocks"]}
+        assert "audit.leggi" in schede["Permessi aggiunti"]["items"]
+        assert "clienti.leggi" in schede["Permessi negati"]["items"]
+        assert "clienti.leggi" not in schede["Permessi effettivi"]["items"]
+        matrice = utenti_studio_http_payload("Quali ruoli hanno il permesso clienti.leggi")
+        campi = matrice["lex_unified_chat"]["renderer_blocks"][0]["fields"]
+        assert {"label": "Segreteria", "value": "Concesso"} in campi
+        assert "non è riconosciuto" in utenti_studio_http_payload("Quali ruoli hanno il permesso inventato.scopo")["answer"]
+        assert "Non ho trovato un ruolo" in utenti_studio_http_payload("Mostra i permessi del ruolo inesistente")["answer"]
+        assert "Mario Rossi" in str(utenti_studio_http_payload("Chi ha il ruolo segreteria"))
+        assert "un solo utente visibile" in utenti_studio_http_payload("Mostra la scheda dell’utente esterno")["answer"]
+
+        reimposta = "Apri la reimpostazione della password dell’utente mrossi"
+        assert "non consente di reimpostare" in utenti_studio_http_payload(reimposta)["answer"]
+        g.utente_corrente.ha_permesso = lambda scope: scope in {"utenti.leggi", "utenti.scrivi"}
+        prepara = utenti_studio_http_payload(reimposta)
+        azione = prepara["lex_unified_chat"]["renderer_blocks"][0]["items"][0]
+        assert azione["href"] == "/utenti/U1/modifica#reimpostazione-credenziale"
+        assert interno.password_hash == "valore-da-non-restutire"
+
 
 def test_bozza_messaggio_lex_precompila_recapito_specifico_senza_invii(monkeypatch):
     from flask import Flask, g

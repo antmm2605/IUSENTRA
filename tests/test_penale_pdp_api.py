@@ -93,6 +93,20 @@ def test_flusso_completo_deposito_penale(tmp_path):
         assert "ABILITANTE" in [e["codice"] for e in bozza["deposito"]["controlli"]["esiti"]]
         did = bozza["deposito"]["id"]
 
+        riferimento = f"del deposito PDP ID {did} del fascicolo ID {fid}"
+        def schede_dettaglio(domanda):
+            return lex(domanda)["lex_unified_chat"]["renderer_blocks"]
+
+        assert "Esito PDF non disponibile" in repr(schede_dettaglio(f"Leggi l’esito {riferimento}"))
+        assert "Nessun confronto registrato" in repr(schede_dettaglio(f"Leggi la ricevuta {riferimento}"))
+        controlli = schede_dettaglio(f"Leggi i controlli {riferimento}")
+        assert "ABILITANTE" in {riga.get("title") for riga in controlli}
+        scheda_compilazione = f"Mostra la scheda di compilazione {riferimento}"
+        righe = schede_dettaglio(scheda_compilazione)
+        assert {"label": "ID deposito", "value": did} in righe[0]["fields"]
+        assert any("Identità confermata" in repr(riga["fields"]) for riga in righe if "fields" in riga)
+        assert "scheda di compilazione è disponibile" in lex(scheda_compilazione + " pagina 99")["answer"]
+
         richiesta["file"].append({"documentoId": verbale, "ruolo": "abilitante", "oggetto": "Verbale di identificazione"})
         pronto = client.post(f"{base}/depositi/{did}", json=richiesta, headers=H).get_json()
         assert pronto["deposito"]["stato"] == "PRONTO", pronto["deposito"]["controlli"]
@@ -172,6 +186,15 @@ def test_flusso_completo_deposito_penale(tmp_path):
         [scheda_esito] = risposta["lex_unified_chat"]["renderer_blocks"]
         assert any(campo["label"] == "Data dell’esito" and "25/09/2026" in campo["value"] for campo in scheda_esito["fields"])
         assert client.get(f"{base}/depositi/{did}", headers=H).get_json()["deposito"]["esitoId"] == esito_corretto.id
+        scheda_ricevuta, confronto, *_ = schede_dettaglio(f"Leggi la ricevuta {riferimento}")
+        assert confronto["title"] == "Confronto registrato della ricevuta"
+        assert any(azione["href"].endswith(f"/{documento.id}/visualizza") for azione in scheda_ricevuta["actions"])
+        risultato_esito = schede_dettaglio(
+            f"Leggi l’esito del deposito PDP identificativo 2026/0012345 del fascicolo ID {fid}"
+        )[0]
+        assert {"label": "Identificativo PDP", "value": "2026/0012345"} in risultato_esito["fields"]
+        assert any(azione["href"].endswith(f"/{esito_corretto.id}/visualizza") for azione in risultato_esito["actions"])
+        assert esito_sede.id not in repr(risultato_esito)
 
         def proponi_procedimento(stato):
             domanda = f"Registra il procedimento PDP come {stato} del fascicolo ID {fid}"

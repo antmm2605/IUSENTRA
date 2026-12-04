@@ -97,7 +97,7 @@ _STATO_PDP = re.compile(
     re.I,
 )
 _DETTAGLIO_PDP = re.compile(
-    r"\s*(?:leggi|mostra(?:mi)?|consulta|apri)\s+(?:(?:il|la|l['’])\s*)?"
+    r"\s*(?:leggi|mostra(?:mi)?|consulta|apri)\s+(?:(?:il|la|i|l['’])\s*)?"
     r"(ricevuta|esito|controlli|dettaglio)\s+(?:del )?deposito\s+(?:pdp|penale)"
     r"\s+(?:con )?(?:id |identificativo )?([a-z0-9_/-]{1,200})\s+(?:del|nel) fascicolo\s+(.+?)\s*[?!]?\s*$",
     re.I,

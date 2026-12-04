@@ -407,3 +407,35 @@ test('Lex apre il riscontro PolisWeb dai suggerimenti del fascicolo e della chat
   assert.ok(esempiLexPerModulo('/fascicoli', permesso => permesso === 'fascicoli.leggi').includes(verificaSentenza))
   assert.ok(!esempiLexPerModulo('/lex-operativo', permesso => permesso === 'ai.usa').includes(verificaSentenza))
 })
+
+test('Lex elenca e ritrova ogni voce del menu reale con la sezione corrispondente', () => {
+  const sorgente = readFileSync(new URL('../../frontend/src/App.tsx', import.meta.url), 'utf8')
+  const dichiarazioni = sorgente.slice(sorgente.indexOf('const studioNav:'), sorgente.indexOf('function normaliseRoutePath'))
+  const voci = blocco => Array.from(
+    blocco.matchAll(/\blabel: '([^']+)'.*?\bhref: '([^']+)'/g),
+    ([, label, href]) => ({ label, href }),
+  )
+  const inizioPrincipali = dichiarazioni.indexOf('const primaryNav:')
+  const inizioSezioni = dichiarazioni.indexOf('const navSections:')
+  const principali = voci(dichiarazioni.slice(inizioPrincipali, inizioSezioni))
+  const sezioni = Array.from(
+    dichiarazioni.slice(inizioSezioni).matchAll(/^  \{\n    id: '[^']+',\n    label: '([^']+)',([\s\S]*?)^  \}/gm),
+    ([, label, blocco]) => ({ label, items: blocco.includes('items: studioNav') ? voci(dichiarazioni.slice(0, inizioPrincipali)) : voci(blocco) }),
+  ).filter(sezione => sezione.items.length)
+
+  assert.deepEqual(principali.map(voce => voce.href), ['/', '/oggi', '/workspace-intelligente', '/global-search', '/timesheet'])
+  assert.ok(sezioni.length >= 10)
+  const hrefOrdinati = elementi => elementi.map(voce => voce.href).sort()
+  assert.deepEqual(hrefOrdinati([...principali, ...sezioni.flatMap(sezione => sezione.items)]), hrefOrdinati(voci(dichiarazioni)))
+  const menu = rispondiDalMenu('Mostra il menu completo', principali, sezioni)
+  for (const voce of principali) assert.ok(menu.includes(`[${voce.label}](${voce.href})`), voce.href)
+  for (const sezione of sezioni) {
+    const sottomenu = rispondiDalMenu(`Mostra il sottomenu di ${sezione.label}`, principali, sezioni)
+    for (const voce of sezione.items) {
+      const link = `[${voce.label}](${voce.href})`
+      assert.ok(menu.includes(link), voce.href)
+      assert.ok(sottomenu.includes(link), voce.href)
+      assert.ok(rispondiDalMenu(`Apri ${voce.label}`, principali, sezioni)?.includes(link), voce.href)
+    }
+  }
+})

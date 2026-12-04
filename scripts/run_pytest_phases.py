@@ -921,9 +921,13 @@ def discover_test_items(files: Iterable[Path]) -> list[str]:
     items: list[str] = []
     for path in files:
         relative = rel(path)
-        # Il banco usa casi caricati dal corpus: l'AST vede una sola funzione,
-        # mentre pytest conosce tutte le domande parametrizzate da distribuire.
-        if relative in {"tests/test_lex_banco_prova.py", "tests/test_strumenti_legali_end_to_end.py"}:
+        # L'AST conta una sola funzione per i casi generati da corpus o cataloghi.
+        # Raccogli i node ID effettivi prima di distribuire questi casi fra shard.
+        if relative in {
+            "lex/tests/test_strumenti_mappa.py",
+            "tests/test_lex_banco_prova.py",
+            "tests/test_strumenti_legali_end_to_end.py",
+        }:
             collected = subprocess.run(
                 [sys.executable, "-m", "pytest", "-o", "addopts=", "--collect-only", "-q", relative],
                 cwd=REPO_ROOT, capture_output=True, text=True, timeout=60, check=False,

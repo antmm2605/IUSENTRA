@@ -40,6 +40,24 @@ def test_legal_tools_batches_expand_parametrized_cases_once() -> None:
     assert set(flattened) == set(items)
 
 
+
+def test_legal_calculator_map_shards_cover_every_catalog_entry_once() -> None:
+    from lex.strumenti.mappa import mappa
+    from scripts.run_pytest_phases import discover_test_items, split_core_shards
+
+    relative = "lex/tests/test_strumenti_mappa.py"
+    prefix = f"{relative}::test_scelta_di_ogni_calcolatore_per_titolo_di_catalogo"
+    expected = {f"{prefix}[{identifier}]" for identifier in mappa()["calcolatori"]}
+    items = discover_test_items([REPO_ROOT / relative])
+    assert prefix not in items
+    assert {item for item in items if item.startswith(prefix + "[")} == expected
+    shards = split_core_shards(items, 12)
+    cases_per_shard = [sum(item in expected for item in shard) for shard in shards]
+    assert sum(cases_per_shard) == len(expected)
+    assert min(cases_per_shard) > 0
+    assert max(cases_per_shard) - min(cases_per_shard) <= 1
+
+
 def _read(relative: str) -> str:
     return (REPO_ROOT / relative).read_text(encoding="utf-8")
 

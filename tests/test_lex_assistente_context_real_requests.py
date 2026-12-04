@@ -2369,11 +2369,23 @@ def test_assistente_legge_recupero_crediti_in_serie(tmp_path: Path):
         registrata.stato = "ricorso_depositato"
         archivio.salva([registrata])
         avanzamento = f"Avanza la posizione di recupero crediti id {posizione.id} a stato decreto_emesso il 2026-09-10"
+        for non_valida, atteso in (
+            (avanzamento.replace("2026-09-10", "2026-02-31"), "data valida per l’evento"),
+            (avanzamento.replace("2026-09-10", "2099-12-01"), "non può essere futura"),
+            (avanzamento.replace("decreto_emesso", "sconosciuto"), "passaggio di stato non è ammesso"),
+        ):
+            rifiutata = client.post("/api/assistente/context", json={"question": non_valida}).get_json()
+            assert atteso in rifiutata["answer"]
+        assert archivio.get(posizione.id).stato == "ricorso_depositato"
         anteprima = client.post("/api/assistente/context", json={"question": avanzamento}).get_json()
         scheda, azioni = anteprima["lex_unified_chat"]["renderer_blocks"]
         assert any("Notifica del decreto" in campo["label"] for campo in scheda["fields"])
         assert archivio.get(posizione.id).stato == "ricorso_depositato"
         conferma = azioni["items"][-1]["prompt"]
+        discordante = conferma.replace("avanzamento posizioni", "generazione bozze")
+        rifiutata = client.post("/api/assistente/context", json={"question": discordante}).get_json()
+        assert "non corrisponde all’azione proposta" in rifiutata["answer"]
+        assert archivio.get(posizione.id).stato == "ricorso_depositato"
         aggiornata = client.post("/api/assistente/context", json={"question": conferma}).get_json()
         assert "Posizioni aggiornate: 1. Scadenze registrate: 1." in aggiornata["answer"]
         assert archivio.get(posizione.id).stato == "decreto_emesso"

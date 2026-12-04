@@ -31,7 +31,10 @@ _BOZZE = re.compile(
     r"prepara (?:le )?bozze di (diffida|ricorso|precetto) per (?:la posizione|le posizioni) di recupero crediti id (.+)",
     re.I,
 )
-_CONFERMA = re.compile(r"conferma fascicoli recupero crediti ([a-f0-9]{24})", re.I)
+_CONFERMA = re.compile(
+    r"conferma (?P<azione>apertura fascicoli|avanzamento posizioni|generazione bozze|fascicoli)"
+    r" recupero crediti (?P<nonce>[a-f0-9]{24})", re.I,
+)
 _AMBITO = "fascicoli_recupero_crediti"
 _PER_PAGINA = 8
 
@@ -88,7 +91,7 @@ def recupero_crediti_http_payload(question: str) -> dict | None:
             return risposta("Il profilo attivo non consente di aprire fascicoli di recupero crediti.")
         studio = session.get("tenant_slug")
         if conferma:
-            percorso = percorso_conferma(_AMBITO, conferma[1].casefold())
+            percorso = percorso_conferma(_AMBITO, conferma["nonce"].casefold())
             try:
                 proposta = json.loads(percorso.read_text(encoding="utf-8"))
                 if (proposta["utente"] != str(utente.id) or proposta["studio"] != studio
@@ -96,6 +99,8 @@ def recupero_crediti_http_payload(question: str) -> dict | None:
                     return risposta("La conferma non è più valida. Riapri la selezione.")
             except FileNotFoundError:
                 return risposta("La conferma non è più valida. Riapri la selezione.")
+            if conferma["azione"].casefold() != proposta.get("azione", "fascicoli"):
+                return risposta("La conferma non corrisponde all’azione proposta.")
             ids = proposta["ids"]
             evento = proposta.get("evento")
             tipo_atto = proposta.get("tipo_atto")
@@ -185,11 +190,13 @@ def recupero_crediti_http_payload(question: str) -> dict | None:
                 return risposta(f"Fascicoli aperti: {totale}.", [fonte])
 
         nonce = secrets.token_hex(12)
-        crea_conferma(_AMBITO, nonce, {"ids": ids, "posizioni": snapshot, "studio": studio,
-                                       "utente": str(utente.id), "creato": time.time(), "evento": evento, "tipo_atto": tipo_atto})
-        etichetta = "Conferma generazione bozze" if tipo_atto else "Conferma avanzamento" if evento else "Conferma apertura fascicoli"
-        fonte["items"].append({"label": etichetta, "kind": "mutation", "requires_confirmation": True,
-                                "prompt": f"Conferma fascicoli recupero crediti {nonce}"})
+        azione = "generazione bozze" if tipo_atto else "avanzamento posizioni" if evento else "apertura fascicoli"
+        crea_conferma(_AMBITO, nonce, {
+            "ids": ids, "posizioni": snapshot, "studio": studio, "utente": str(utente.id),
+            "creato": time.time(), "evento": evento, "tipo_atto": tipo_atto, "azione": azione,
+        })
+        fonte["items"].append({"label": f"Conferma {azione}", "kind": "mutation", "requires_confirmation": True,
+                                "prompt": f"Conferma {azione} recupero crediti {nonce}"})
         if evento:
             dettagli = [{"label": "Stato proposto", "value": STATI[stato]}, {"label": "Data evento", "value": giorno}]
             if nota:

@@ -79,6 +79,9 @@ def test_lex_statistiche_limita_riepilogo_e_sezioni_ai_permessi(monkeypatch):
                                         "items": [{"label": "Aperti", "value": 7}]}]}, records=[
             {"id": "fascicoli_attivi", "label": "Fascicoli in corso", "value": 7},
             {"id": "parcelle", "label": "Parcelle", "value": 90},
+        ], actions=[
+            {"id": "clienti_csv", "label": "Clienti CSV", "href": "/clienti/export.csv"},
+            {"id": "fascicoli_csv", "label": "Fascicoli CSV", "href": "/fascicoli/export.csv"},
         ], sections=[{
             "id": "fatturato_mensile", "title": "Fatturato mensile", "items": [
                 {"label": "Gen", "value": 1234.56, "secondaryValue": 300},
@@ -113,7 +116,18 @@ def test_lex_statistiche_limita_riepilogo_e_sezioni_ai_permessi(monkeypatch):
         negato = statistiche_studio_http_payload(f"{richiesta} indicatore incassi")
         assert "non è disponibile per il profilo" in negato["answer"]
 
+        esportazioni = f"{richiesta} esportazioni"
+        assert "Nessuna esportazione" in statistiche_studio_http_payload(esportazioni)["answer"]
+        permessi.add("clienti.leggi")
+        azioni, _ = statistiche_studio_http_payload(esportazioni)["lex_unified_chat"]["renderer_blocks"]
+        assert azioni["items"] == [{"label": "Clienti CSV", "href": "/clienti/export.csv"}]
+
         permessi.add("fatturazione.leggi")
+        azioni, _ = statistiche_studio_http_payload(esportazioni)["lex_unified_chat"]["renderer_blocks"]
+        assert azioni["items"] == [
+            {"label": "Clienti CSV", "href": "/clienti/export.csv"},
+            {"label": "Fascicoli CSV", "href": "/fascicoli/export.csv"},
+        ]
         mensile = statistiche_studio_http_payload(f"{richiesta} fatturato mensile")
         scheda, _fonte = mensile["lex_unified_chat"]["renderer_blocks"]
         assert scheda["fields"] == [{

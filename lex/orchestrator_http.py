@@ -1266,7 +1266,7 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
     from .http_sentenza_cliente import (
         chiarisci_rg_sentenza, elenco_sentenze_fascicolo_http_payload, riferimento_elenco_sentenze_allegate,
         riferimento_sentenza_cliente, riferimento_sentenza_pec_selezionata,
-        riferimento_sentenza_fascicolo_id, riferimento_sentenza_selezionata,
+        riferimento_sentenza_fascicolo, riferimento_sentenza_selezionata,
         richiesta_download_sentenza, richiesta_pagina_sentenza, richiesta_seguito_sentenza, richiesta_sezione_sentenza,
         richiesta_sentenza_del_fascicolo, richiesta_sentenze_allegate,
         sentenza_cliente_http_payload,
@@ -1317,10 +1317,10 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
             question, fascicolo_id=id_fascicolo, documento_id=id_documento, sintesi=sintesi, impronta_documento=impronta,
         )
 
-    if richiesta_fascicolo := riferimento_sentenza_fascicolo_id(question, precedente):
-        id_fascicolo, sintesi, solo_allegati = richiesta_fascicolo
+    if richiesta_fascicolo := riferimento_sentenza_fascicolo(question, precedente):
+        riferimento, sintesi, solo_allegati = richiesta_fascicolo
         return sentenza_cliente_http_payload(
-            question, fascicolo_id=id_fascicolo, sintesi=sintesi, solo_allegati=solo_allegati,
+            question, riferimento_fascicolo=riferimento, sintesi=sintesi, solo_allegati=solo_allegati,
         )
 
     fascicolo_sentenza = clean_spaces(data.get("fascicolo_id"))
@@ -1368,10 +1368,10 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
             return sentenza_cliente_http_payload(
                 question, fascicolo_id=id_fascicolo, impronta_allegato=impronta, pagina_richiesta=pagina,
             )
-        if pratica := riferimento_sentenza_fascicolo_id(domanda_sentenza, domanda_anteriore):
-            id_fascicolo, _, solo_allegati = pratica
+        if pratica := riferimento_sentenza_fascicolo(domanda_sentenza, domanda_anteriore):
+            riferimento_pratica, _, solo_allegati = pratica
             return sentenza_cliente_http_payload(
-                question, fascicolo_id=id_fascicolo, solo_allegati=solo_allegati, pagina_richiesta=pagina,
+                question, riferimento_fascicolo=riferimento_pratica, solo_allegati=solo_allegati, pagina_richiesta=pagina,
             )
         if identificata := riferimento_sentenza_cliente(domanda_sentenza, domanda_anteriore):
             nome, numero, anno, _, ufficio, registro, subprocedimento = identificata

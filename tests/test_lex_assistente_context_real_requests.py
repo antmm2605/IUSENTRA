@@ -692,6 +692,18 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
         risposta_pdf = client.get(pdf["href"])
         assert risposta_pdf.mimetype == "application/pdf"
         assert risposta_pdf.data == originale_palmi
+        per_titolo = verifica_file(f"Visualizza la sentenza del fascicolo «{palmi.titolo}»")
+        pdf_titolo = next(b for b in per_titolo["lex_unified_chat"]["renderer_blocks"] if b["type"] == "sentenza_pdf")
+        assert pdf_titolo["href"] == pdf["href"]
+        per_numero = verifica_file(f"Scarica la sentenza del fascicolo numero {palmi.numero}")
+        fonte_numero = next(b for b in per_numero["lex_unified_chat"]["renderer_blocks"] if b["type"] == "actions")
+        assert fonte_numero["items"][0]["kind"] == "download"
+        assert client.get(fonte_numero["items"][0]["href"]).data == originale_palmi
+        fascicoli.nuovo(palmi.titolo, TipoFascicolo.CIVILE)
+        doppio_titolo = verifica_file(f"Visualizza la sentenza del fascicolo «{palmi.titolo}»")
+        assert "Più fascicoli visibili" in doppio_titolo["answer"]
+        assert not doppio_titolo.get("lex_unified_chat")
+
         riscontro = next(b for b in blocchi if b.get("title") == "Riscontro sull’intestazione del PDF")
         campi_riscontro = {riga["label"]: riga["value"] for riga in riscontro["fields"]}
         assert campi_riscontro["Ufficio registrato"] == "Tribunale di Palmi"

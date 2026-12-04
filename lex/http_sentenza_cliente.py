@@ -39,7 +39,7 @@ _SEZIONE = re.compile(
     r"(?P<sezione>fatti|motivazione|dispositivo) della sentenza\b", re.I,
 )
 _VERBO_SENTENZA_SELEZIONATA = (
-    r"(?:(?P<azione>mostra|apri|leggi|riassumi|sintetizza|scarica) (?:la )?"
+    r"(?:(?P<azione>mostra|apri|visualizza|leggi|riassumi|sintetizza|scarica) (?:la )?"
     r"|(?:mostra|leggi) (?:i fatti|la motivazione|il dispositivo) della )"
 )
 _PAGINA_SENTENZA = re.compile(
@@ -92,20 +92,22 @@ _SENTENZA_FASCICOLO = re.compile(
     r"(?P<fascicolo> (?:di|in) (?:questo|quel) fascicolo)?", re.I,
 )
 
-_SENTENZA_FASCICOLO_ID = re.compile(
-    _VERBO_SENTENZA_SELEZIONATA + r"sentenza(?P<allegata> allegata)? del fascicolo id (?P<id>[a-z0-9_-]{1,80})",
+_SENTENZA_FASCICOLO_NOMINATO = re.compile(
+    _VERBO_SENTENZA_SELEZIONATA + r"sentenza(?P<allegata> allegata)? (?:del|nel) fascicolo "
+    r'(?:(?:numero )?(?P<numero>\d{4}/\d{1,9})|(?P<riferimento>id [a-z0-9_-]{1,80}|"[^"\r\n]+"|“[^”\r\n]+”|«[^»\r\n]+»))',
     re.I,
 )
 
 
-def riferimento_sentenza_fascicolo_id(question: str, precedente: str = "") -> tuple[str, bool, bool] | None:
+def riferimento_sentenza_fascicolo(question: str, precedente: str = "") -> tuple[str, bool, bool] | None:
     testo = question.strip().rstrip(".?!")
-    richiesta = _SENTENZA_FASCICOLO_ID.fullmatch(testo)
-    sintesi = bool(_SINTESI.search(testo))
-    if not richiesta and _SINTESI_BREVE.fullmatch(testo):
-        richiesta = _SENTENZA_FASCICOLO_ID.fullmatch(precedente.strip().rstrip(".?!"))
+    seguito = bool(_SINTESI_BREVE.fullmatch(testo))
+    richiesta = _SENTENZA_FASCICOLO_NOMINATO.fullmatch(precedente.strip().rstrip(".?!") if seguito else testo)
     if richiesta:
-        return richiesta["id"], sintesi, bool(richiesta["allegata"])
+        riferimento = richiesta["numero"] or richiesta["riferimento"].strip(' “„”«»"')
+        sintesi = seguito or (richiesta["azione"] or "").casefold() in {"riassumi", "sintetizza"}
+        if riferimento:
+            return riferimento, sintesi, bool(richiesta["allegata"])
     return None
 
 
@@ -535,6 +537,7 @@ def sentenza_cliente_http_payload(
     ufficio: str = "", registro: str = "", subprocedimento: str = "", *, fascicolo_id: str = "", fascicolo_negato: bool = False, documento_id: str = "",
     impronta_allegato: str = "", solo_allegati: bool = False, impronta_documento: str = "", sezione: str = "",
     pagina_richiesta: int = 0, pagina_elenco: int = 0, solo_da_acquisire: bool = False, scarica: bool = False,
+    riferimento_fascicolo: str = "",
 ) -> dict:
     from flask import g
     from .sentenza_riscontro import riscontro_parte_sentenza
@@ -566,19 +569,22 @@ def sentenza_cliente_http_payload(
         if fascicolo_negato:
             return risposta("Il fascicolo indicato non è accessibile con il profilo attivo.")
         cliente = None
-        if fascicolo_id:
+        if fascicolo_id or riferimento_fascicolo:
             from pct.pec_case_identity import _case_role
             from .fascicolo_accesso import fascicoli_per_riferimento
 
-            corrispondenti = fascicoli_per_riferimento(gestore, "", fascicolo_id)
+            corrispondenti = fascicoli_per_riferimento(gestore, riferimento_fascicolo, fascicolo_id)
             if not corrispondenti:
                 return risposta("Il fascicolo indicato non è accessibile con il profilo attivo.")
+            if len(corrispondenti) > 1:
+                return risposta("Più fascicoli visibili corrispondono. Indica il numero interno o l’ID del fascicolo.")
             ruolo = _case_role(corrispondenti[0])
             if id_cliente := corrispondenti[0].id_cliente:
                 cliente = loader_clienti_visibili(get_clienti)().get(id_cliente)
             if ruolo:
                 numero, anno = map(int, ruolo)
-            sintesi = sintesi or bool(_SINTESI.search(question))
+            if not riferimento_fascicolo:
+                sintesi = sintesi or bool(_SINTESI.search(question))
         else:
             clienti = loader_clienti_visibili(get_clienti)().tutti(stato=None)
             candidati = clienti_per_riferimento(list(clienti), normalize_text(nome))

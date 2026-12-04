@@ -27,6 +27,20 @@ def test_risposta_con_ufficio_conserva_la_richiesta_di_download():
     assert not richiesta_download_sentenza("Fammi una sintesi", richiesta)
 
 
+def test_riferimento_sentenza_per_titolo_o_numero_del_fascicolo():
+    from lex.http_sentenza_cliente import riferimento_sentenza_fascicolo
+
+    assert riferimento_sentenza_fascicolo("Visualizza la sentenza del fascicolo «Sintesi recupero credito»") == (
+        "Sintesi recupero credito", False, False,
+    )
+    assert riferimento_sentenza_fascicolo("Scarica la sentenza del fascicolo 2026/0021") == (
+        "2026/0021", False, False,
+    )
+    assert riferimento_sentenza_fascicolo("Sintetizza la sentenza allegata del fascicolo ID F1") == (
+        "ID F1", True, True,
+    )
+
+
 # ─────────────────────────────────────────────────────────────────
 # TC-01  should_run_public_research — giurisprudenza_specifica
 # ─────────────────────────────────────────────────────────────────

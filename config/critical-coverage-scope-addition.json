@@ -195,7 +195,7 @@
     "lex/http_scadenze.py": "39a5f07fb8ebe505595adacbe221e59fba997c6dcd0be1328c2609c322116fe9",
     "lex/http_scadenze_pdf.py": "487ef714d4298ae882ffa09ca111dcb676696b48abca26dfcc0b96187236be04",
     "lex/http_scollega_calendario.py": "c551d2a645a4538eaf5bdc2120eb0c351e25c76b7a5959708294c65e5b56cfa6",
-    "lex/http_sentenza_cliente.py": "91363de7bf778d2a644d5c158dcaef77dfdbc42674e098ec8a321967767f3660",
+    "lex/http_sentenza_cliente.py": "b4fd5b2d4d909d5faf9bef370d314b45940932096c415ab6e90020c0f758aeca",
     "lex/http_sincronizza_calendario.py": "de27158cbc7f44d45562c14817e6cc8f39af41d88bb852d5cc961318de906142",
     "lex/http_sincronizza_posta.py": "70db4c7bcf2703be640beb159697af64922ff3621757bc4d2ff35834808534eb",
     "lex/http_soggetti_parti.py": "19c3d3aa40e812c76f089b593af2250ad2e4f378717814fa90fb8cfa589fe24b",

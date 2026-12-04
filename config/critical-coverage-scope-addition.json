@@ -164,7 +164,7 @@
     "lex/http_recupero_crediti.py": "cf75b5a75d5f252fd97b751c935ee62594ac0cf16d68afcdadf59c7957f3fdb3",
     "lex/http_redazione_sito_studio.py": "a5ef62637df48879c6d39f4e06f2d6a907502133451320ccc2e185f6eeb74a24",
     "lex/http_registra_incasso.py": "925b38df32a3d735ec41fd0a8e27f3db9323e800dabb4b5071ee3d7b9a9b4b6f",
-    "lex/http_registro_attivita.py": "108a66e1ce7094f790436b3b0ea95c9ec522789e20fdee5b00f2cd423e591875",
+    "lex/http_registro_attivita.py": "d7f59f6ef44f5d65b4b7fb9b0f606310f70d111007180932600380c5515405ff",
     "lex/http_registro_cancelleria.py": "4c67fb251e3d2c5df9b3c69defddb9452af916469bfc3b03e058a2605cb984b7",
     "lex/http_registro_trattamenti.py": "9c2ba6271ddd84139553cde523cf78dc8fba9a14fcfe0bddcd7324e1731fc632",
     "lex/http_regole_studio.py": "db375b417019b16042428497eff5facbb84ff41fdb7b32b5236b17d9279ed611",

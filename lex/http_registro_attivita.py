@@ -5,7 +5,7 @@ import re
 from urllib.parse import urlencode
 
 from .formatting.ui_payloads import direct_answer_payload
-from .periodo_consultazione import PERIODO, leggi_periodo
+from .periodo_consultazione import estrai_periodo_con_limiti
 
 _RICHIESTA = re.compile(r"\s*(?P<comando>mostra(?:mi)?|elenca(?:mi)?|leggi|esporta)\s+(?:(?:il|lo)\s+|l['’])?"
                         r"(?:registro (?:delle )?attivit[àa]|audit) (?:dello studio|di studio|degli utenti)\b", re.I)
@@ -60,15 +60,19 @@ def registro_attivita_http_payload(question: str) -> dict | None:
     if pagina_raw:
         resto = (" " + resto)[:pagina_raw.start()].strip()
     filtri = {}
-    if periodo := PERIODO.search(resto):
-        try:
-            inizio, fine = leggi_periodo(periodo, oggi_roma())
-        except ValueError:
-            return risposta("Indica una data valida per consultare il Registro attività.")
-        if inizio > fine:
+    try:
+        periodo = estrai_periodo_con_limiti(resto, oggi_roma())
+    except ValueError:
+        return risposta("Indica una data valida per consultare il Registro attività.")
+    if periodo:
+        posizione, inizio, fine = periodo
+        if inizio and fine and inizio > fine:
             return risposta("La data iniziale deve precedere o coincidere con quella finale.")
-        filtri.update(da=inizio.isoformat(), a=fine.isoformat())
-        resto = resto[:periodo.start()].strip()
+        if inizio:
+            filtri["da"] = inizio.isoformat()
+        if fine:
+            filtri["a"] = fine.isoformat()
+        resto = resto[:posizione].strip()
     riferimenti = {}
     while resto:
         campo = _FILTRO.match(resto)

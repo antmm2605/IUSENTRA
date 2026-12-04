@@ -138,8 +138,10 @@ def test_lex_ricerca_indice_in_sola_lettura_e_rispetta_cartella_condivisa(tmp_pa
         })
     finally:
         repository.close()
+    from web.blueprints import global_search
+
     monkeypatch.setattr("web.services.global_search_context.percorso_indice_ricerca_studio", lambda: path)
-    monkeypatch.setattr("web.blueprints.global_search._tenant_id", lambda: "tenant-a")
+    monkeypatch.setattr(global_search, "_tenant_id", lambda: "tenant-a")
     monkeypatch.setattr("web.services.clienti_visibilita.clienti_condivisi_con_utente", lambda: {"C1"})
     fascicolo = SimpleNamespace(
         id="F1", id_cliente="C1", titolo="Conferma verifica",
@@ -208,10 +210,11 @@ def test_lex_stato_indice_visibile_soltanto_a_chi_configura_lo_studio(tmp_path, 
     from flask import Flask, g
 
     from lex.http_ricerca_studio import stato_indice_ricerca_http_payload
+    from web.blueprints import global_search
 
     path = tmp_path / "global_search.db"
     monkeypatch.setattr("web.services.global_search_context.percorso_indice_ricerca_studio", lambda: path)
-    monkeypatch.setattr("web.blueprints.global_search._tenant_id", lambda: "studio-a")
+    monkeypatch.setattr(global_search, "_tenant_id", lambda: "studio-a")
     domanda = "Mostra lo stato dell’indice di Ricerca Studio"
     with Flask(__name__).test_request_context():
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda p: p == "fascicoli.leggi")

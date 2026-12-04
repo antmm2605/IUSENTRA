@@ -57,22 +57,34 @@ def export_calendario_http_payload(question: str, fascicolo_id: str = "") -> dic
     if not utente or not all(utente.ha_permesso(p) for p in permessi):
         return risposta("Il profilo attivo non consente di esportare il calendario richiesto.")
 
+    try:
+        opzioni, campi = _filtri_calendario(filtri, utente, fascicolo_id, accetta_stato=(tipo, formato) == ("agenda", "csv"))
+    except ValueError as exc:
+        return risposta(str(exc))
+    campi.insert(0, ("Formato", formato.upper()))
+
+    scheda = _scheda(titolo, campi)
+    scheda["actions"] = [{"label": f"Scarica {formato.upper()}", "href": url_for(endpoint, **opzioni)}]
+    return risposta("Il file del calendario viene generato quando apri il collegamento.", scheda)
+
+
+def _filtri_calendario(filtri: str, utente, fascicolo_id: str, *, accetta_stato: bool):
     opzioni = {}
-    campi = [("Formato", formato.upper())]
+    campi = []
     while filtri:
         match = _FILTRO.match(filtri)
         if not match:
-            return risposta("Usa i filtri «dal», «al», «fascicolo» o «cliente», oppure «stato» per l’Agenda in CSV. Metti tra virgolette i riferimenti di più parole.")
+            raise ValueError("Usa i filtri «dal», «al», «fascicolo» o «cliente», oppure «stato» per l’Agenda in CSV. Metti tra virgolette i riferimenti di più parole.")
         chiave = match["chiave"].casefold().split()[-1]
         valore = match["valore"].strip(' “„”«»"')
         if chiave == "fascicolo":
             from web.helpers import get_fascicoli
 
             if not utente.ha_permesso("fascicoli.leggi"):
-                return risposta("Il profilo attivo non consente di consultare i fascicoli.")
+                raise ValueError("Il profilo attivo non consente di consultare i fascicoli.")
             fascicoli = fascicoli_per_riferimento(get_fascicoli(), valore, fascicolo_id)
             if len(fascicoli) != 1:
-                return risposta("Indica un solo fascicolo visibile. Puoi usare l’ID oppure il RG con l’ufficio giudiziario.")
+                raise ValueError("Indica un solo fascicolo visibile. Puoi usare l’ID oppure il RG con l’ufficio giudiziario.")
             parametro = "id_fascicolo"
             valore_query = fascicoli[0].id
             valore = fascicoli[0].titolo
@@ -84,19 +96,19 @@ def export_calendario_http_payload(question: str, fascicolo_id: str = "") -> dic
             anagrafica = loader_clienti_visibili(get_clienti)().tutti(stato=None)
             clienti = clienti_per_riferimento(anagrafica, normalize_text(valore))
             if len(clienti) != 1:
-                return risposta("Indica un solo cliente visibile, usando il nome completo, il codice fiscale o l’ID.")
+                raise ValueError("Indica un solo cliente visibile, usando il nome completo, il codice fiscale o l’ID.")
             parametro = "id_cliente"
             valore_query = clienti[0].id
             valore = clienti[0].nome_completo
         elif chiave == "stato":
-            if (tipo, formato) != ("agenda", "csv"):
-                return risposta("Scegli Agenda in CSV per esportare gli appuntamenti per stato.")
+            if not accetta_stato:
+                raise ValueError("Scegli Agenda in CSV per esportare gli appuntamenti per stato.")
             parametro = "stato"
             try:
                 valore_query = StatoAppuntamento(valore.upper()).value
             except ValueError:
                 stati = ", ".join(stato.value.lower() for stato in StatoAppuntamento)
-                return risposta(f"Indica uno stato valido tra {stati}.")
+                raise ValueError(f"Indica uno stato valido tra {stati}.")
         else:
             parametro = chiave
             try:
@@ -104,31 +116,30 @@ def export_calendario_http_payload(question: str, fascicolo_id: str = "") -> dic
                 if valore_query != valore:
                     raise ValueError
             except ValueError:
-                return risposta("Indica date valide nel formato AAAA-MM-GG.")
+                raise ValueError("Indica date valide nel formato AAAA-MM-GG.")
         if parametro in opzioni:
-            return risposta("Indica un solo valore per ogni filtro.")
+            raise ValueError("Indica un solo valore per ogni filtro.")
         opzioni[parametro] = valore_query
         campi.append((chiave.capitalize(), valore))
         filtri = filtri[match.end():].strip()
     if opzioni.get("dal") and opzioni.get("al") and opzioni["dal"] > opzioni["al"]:
-        return risposta("La data finale deve essere uguale o successiva a quella iniziale.")
+        raise ValueError("La data finale deve essere uguale o successiva a quella iniziale.")
 
-    scheda = _scheda(titolo, campi)
-    scheda["actions"] = [{"label": f"Scarica {formato.upper()}", "href": url_for(endpoint, **opzioni)}]
-    return risposta("Il file del calendario viene generato quando apri il collegamento.", scheda)
+    return opzioni, campi
 
 
 _STAMPA = re.compile(
     r"(?:stampa (?:l[’']agenda|agenda)|prepara la stampa dell[’']agenda)"
     r'(?: (giornaliera|settimanale|mensile|cronologica))?'
-    r'(?: del (\d{4}-\d{2}-\d{2}))?(?: con ricerca ("[^"\r\n]+"|“[^”\r\n]+”))?[.!?]?',
+    r'(?: del (\d{4}-\d{2}-\d{2}))?(?: con ricerca ("[^"\r\n]+"|“[^”\r\n]+”))?'
+    r'(?: (?P<filtri>(?:dal|(?:fino\s+)?al|fascicolo|cliente|stato) .+))?',
     re.I,
 )
 _VISTE_STAMPA = {"giornaliera": "day", "settimanale": "week", "mensile": "month", "cronologica": "timeline"}
 
 
-def stampa_agenda_http_payload(question: str) -> dict | None:
-    match = _STAMPA.fullmatch(question.strip())
+def stampa_agenda_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
+    match = _STAMPA.fullmatch(question.strip().rstrip(".!?"))
     if not match:
         return None
 
@@ -138,13 +149,18 @@ def stampa_agenda_http_payload(question: str) -> dict | None:
     utente = g.get("utente_corrente")
     if not utente or not utente.ha_permesso("agenda.leggi"):
         return risposta("Il profilo attivo non consente di consultare l’agenda.")
-    vista, giorno, ricerca = match.groups()
+    vista, giorno, ricerca, filtri = match.groups()
+    try:
+        criteri, campi = _filtri_calendario(filtri or "", utente, fascicolo_id, accetta_stato=True)
+    except ValueError as exc:
+        return risposta(str(exc))
     if giorno:
         try:
             date.fromisoformat(giorno)
         except ValueError:
             return risposta("Indica una data valida nel formato AAAA-MM-GG.")
-    vista = (vista or "settimanale").casefold()
+    giorno = giorno or criteri.get("dal") or criteri.get("al")
+    vista = (vista or ("cronologica" if criteri.get("dal") and criteri.get("al") else "settimanale")).casefold()
     query = ricerca[1:-1].strip() if ricerca else ""
     if ricerca and not query:
         return risposta("Indica il testo da cercare nell’agenda.")
@@ -153,7 +169,12 @@ def stampa_agenda_http_payload(question: str) -> dict | None:
         opzioni["data"] = giorno
     if query:
         opzioni["q"] = query
-    scheda = _scheda("Stampa Agenda", [("Vista", vista.capitalize()), ("Data", giorno), ("Ricerca", query)])
+    if "id_fascicolo" in criteri:
+        criteri["fascicolo"] = criteri.pop("id_fascicolo")
+    if "stato" in criteri:
+        criteri["stato"] = "stato:" + criteri["stato"]
+    opzioni.update(criteri)
+    scheda = _scheda("Stampa Agenda", [("Vista", vista.capitalize()), ("Data", giorno), ("Ricerca", query), *campi])
     scheda["actions"] = [{"label": "Apri Agenda pronta per la stampa", "href": url_for("agenda_view", **opzioni)}]
     payload = risposta("L’agenda si apre con la vista richiesta e il comando Stampa già visibile.")
     payload["lex_unified_chat"] = {"engine": "Agenda IUSENTRA", "renderer_blocks": [scheda]}

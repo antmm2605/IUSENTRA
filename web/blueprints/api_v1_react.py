@@ -17327,6 +17327,13 @@ def preventivi_wizard_create_page():
 @_richiedi_auth
 def agenda():
     from web.helpers import get_wizard_pro
+    storico = request.args.get("stato_storico", "")
+    if storico:
+        from web.services.calendario_export import richiedi_export_calendario
+
+        richiedi_export_calendario("agenda.leggi")
+        if storico not in {"ANNULLATO", "COMPLETATO"}:
+            return jsonify(ok=False, message="Stato storico non valido."), 400
     email_db_path = Path(_tenant_cfg_value("EMAIL_CASELLA_DB", "./email/casella.json"))
     payload = build_react_agenda_payload(
         get_agenda,
@@ -17338,6 +17345,7 @@ def agenda():
         pec_audit_db=str(email_db_path.parent / "pec_audit.sqlite"),
         tenant_id=_tenant_runtime_label(),
         preparazioni_loader=get_wizard_pro,
+        stato_storico=storico,
     )
     return jsonify(payload)
 

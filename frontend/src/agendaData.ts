@@ -415,13 +415,14 @@ function timeParts(value: string): { hours: number; minutes: number } | null {
   return { hours, minutes }
 }
 
-function endpointUrl(path: string, from: string, to: string): string {
+function endpointUrl(path: string, from: string, to: string, statoStorico = ''): string {
   const params = new URLSearchParams()
   if (path.includes('/api/v1/ui/agenda')) {
     params.set('from', from)
     params.set('to', to)
     const selectedId = currentAgendaRouteId()
     if (selectedId) params.set('selected_id', selectedId)
+    if (statoStorico) params.set('stato_storico', statoStorico)
   } else {
     params.set('data_inizio', from)
     params.set('data_fine', to)
@@ -436,8 +437,8 @@ function currentAgendaRouteId(): string {
   return decodeURIComponent(match[1])
 }
 
-async function fetchAgendaEndpoint(path: string, from: string, to: string): Promise<{ items: unknown[]; source: string }> {
-  const response = await fetch(endpointUrl(path, from, to), {
+async function fetchAgendaEndpoint(path: string, from: string, to: string, statoStorico: string): Promise<{ items: unknown[]; source: string }> {
+  const response = await fetch(endpointUrl(path, from, to, statoStorico), {
     credentials: 'same-origin',
     headers: { Accept: 'application/json' },
   })
@@ -449,12 +450,12 @@ async function fetchAgendaEndpoint(path: string, from: string, to: string): Prom
   return { items: asArray(payload), source }
 }
 
-export async function getAgendaPage(anchor = new Date(), view: AgendaView = 'week', periodo?: AgendaDateRange): Promise<AgendaPageData> {
+export async function getAgendaPage(anchor = new Date(), view: AgendaView = 'week', periodo?: AgendaDateRange, statoStorico = ''): Promise<AgendaPageData> {
   const range = periodo ?? agendaRange(anchor, view)
   const from = toDateKey(range.from)
   const to = toDateKey(range.to)
   try {
-    const result = await fetchAgendaEndpoint('/api/v1/ui/agenda', from, to)
+    const result = await fetchAgendaEndpoint('/api/v1/ui/agenda', from, to, statoStorico)
     const failures: string[] = []
     const events = result.items.flatMap((item, index) => {
       try {

@@ -1514,6 +1514,7 @@ def build_react_agenda_payload(
     pec_audit_db: str = "",
     tenant_id: str = "default",
     preparazioni_loader: Callable[[], Any] | None = None,
+    stato_storico: str = "",
 ) -> dict[str, Any]:
     """Return agenda and deadline rows normalized for the React shell."""
 
@@ -1552,9 +1553,14 @@ def build_react_agenda_payload(
         item
         for item in all_appointments
         if _appointment_in_range(item, start, end)
+        and (not stato_storico or _enum_value(getattr(item, "stato", "")) == stato_storico)
     ]
+    if stato_storico and fascicoli_loader is not None:
+        from web.services.calendario_export import filtra_export_calendario
+
+        appointments = filtra_export_calendario(appointments, lambda item: item.data_ora_dt.date(), fascicoli_loader)
     all_deadlines = _safe_items(lambda: deadlines_repo.tutte(solo_aperte=False))
-    deadlines = [item for item in all_deadlines if _deadline_in_range(item, start, end)]
+    deadlines = [] if stato_storico else [item for item in all_deadlines if _deadline_in_range(item, start, end)]
     deadline_rg_keys = {
         _normal_context_key(rg)
         for item in deadlines
@@ -1587,7 +1593,7 @@ def build_react_agenda_payload(
             context_appointments.append(item)
 
     selected = None
-    if selected_id:
+    if selected_id and not stato_storico:
         try:
             selected = agenda_repo.get(selected_id)
         except Exception:
@@ -1605,7 +1611,7 @@ def build_react_agenda_payload(
 
     events: list[dict[str, Any]] = []
     for item in appointments:
-        event = prepared_event(item, pec_profile=pec_profile_for_item(item, pec_profiles))
+        event = prepared_event(item, pec_profile=pec_profile_for_item(item, pec_profiles), includi_storici=bool(stato_storico))
         if event:
             if fascicoli_repo is not None:
                 matter_id = _clean_text(event.get("matterId"), limit=120)

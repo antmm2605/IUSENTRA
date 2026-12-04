@@ -265,6 +265,18 @@ def test_lex_esporta_con_le_rotte_native_e_i_permessi_del_profilo(tmp_path, monk
         assert stampa_href == "/agenda?vista=month&stampa=1&data=2027-01-21&q=Colloqui"
         assert "data valida" in azione("Stampa l’agenda mensile del 2027-02-31")["answer"]
         assert "testo da cercare" in azione("Stampa l’agenda con ricerca “ ”")["answer"]
+        stampa = azione('Stampa l’agenda cliente "Collaudo Alba" fascicolo f1 stato annullato dal 2027-01-20 al 2027-01-30')
+        href = stampa["lex_unified_chat"]["renderer_blocks"][0]["actions"][0]["href"]
+        from urllib.parse import parse_qs, urlsplit
+
+        assert parse_qs(urlsplit(href).query) == {
+            "vista": ["timeline"], "stampa": ["1"], "data": ["2027-01-20"],
+            "id_cliente": ["visibile"], "fascicolo": ["f1"], "stato": ["stato:ANNULLATO"],
+            "dal": ["2027-01-20"], "al": ["2027-01-30"],
+        }
+        assert "un solo cliente visibile" in azione("Stampa l’agenda cliente riservato")["answer"]
+        assert "data finale" in azione("Stampa l’agenda dal 2027-01-31 al 2027-01-20")["answer"]
+
         agenda.append(Appuntamento(
             id="collegato", titolo="Appuntamento del fascicolo", tipo=TipoAppuntamento.CONSULTAZIONE,
             durata_minuti=60, luogo="", data_ora="2027-01-21T10:00:00", id_fascicolo=pratica.id,

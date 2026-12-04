@@ -516,11 +516,13 @@ export function AgendaPage() {
     if (nextHref !== currentHref) window.history.replaceState(window.history.state, '', nextHref)
   }, [anchorDate, view, kind, query, filters])
 
+  const statoStorico = filters.status === 'completati' ? 'COMPLETATO'
+    : /^(stato:)(ANNULLATO|COMPLETATO)$/.exec(filters.status)?.[2] ?? ''
   const refresh = (silent = false) => {
     const request = ++loadingRequest.current
     setForegroundLoading(!silent)
     setLoading(true)
-    return getAgendaPage(anchorDate, view, periodoElenco).then((payload) => {
+    return getAgendaPage(anchorDate, view, periodoElenco, statoStorico).then((payload) => {
       if (request !== loadingRequest.current) return
       if (payload.source !== 'errore_controllato') setEvents(payload.events)
       setDataDiagnostic(payload.diagnostic)
@@ -531,7 +533,7 @@ export function AgendaPage() {
   useEffect(() => {
     void refresh()
     return () => { loadingRequest.current += 1 }
-  }, [anchorDate, view, periodoElenco])
+  }, [anchorDate, view, periodoElenco, statoStorico])
 
   // L'agenda intera costa alcuni secondi al server: le modifiche fatte da altri (lavori automatici, letture dei
   // fascicoli) la aggiornano al più ogni 30 secondi e non mentre la scheda è nascosta; i comandi restano immediati.

@@ -825,7 +825,7 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
 
     from .http_export_calendario import export_calendario_http_payload, stampa_agenda_http_payload
 
-    if stampa_agenda := stampa_agenda_http_payload(question):
+    if stampa_agenda := stampa_agenda_http_payload(question, clean_spaces(data.get("fascicolo_id"))):
         return stampa_agenda
 
     if calendario := export_calendario_http_payload(question, clean_spaces(data.get("fascicolo_id"))):

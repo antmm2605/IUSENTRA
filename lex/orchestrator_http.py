@@ -1343,9 +1343,19 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
     if messaggi_sentenza and messaggi_sentenza[-1] == clean_spaces(question):
         messaggi_sentenza.pop()
     anteprecedente = messaggi_sentenza[-2] if len(messaggi_sentenza) >= 2 and messaggi_sentenza[-1] == clean_spaces(precedente) else ""
-    if apri_pagina := richiesta_pagina_sentenza(question):
-        pagina, riferimento = apri_pagina
+    apri_pagina = richiesta_pagina_sentenza(question)
+    pagina_precedente = richiesta_pagina_sentenza(precedente)
+    seguito_pagina = richiesta_seguito_sentenza(question) if pagina_precedente else None
+    if apri_pagina or seguito_pagina:
+        pagina, riferimento = apri_pagina if apri_pagina else (0, pagina_precedente[1])
         riferimento = riferimento or riferimento_pdf
+        sintesi, sezione = seguito_pagina or (False, "")
+        opzioni_sentenza = {
+            "pagina_richiesta": pagina,
+            "sintesi": sintesi,
+            "sezione": sezione,
+            "scarica": bool(seguito_pagina and richiesta_download_sentenza(question)),
+        }
         domanda_sentenza = riferimento or precedente
         domanda_anteriore = "" if riferimento else anteprecedente
         if not riferimento and richiesta_pagina_sentenza(domanda_sentenza):
@@ -1361,23 +1371,23 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
             id_fascicolo, id_documento, _, impronta = selezionata
             return sentenza_cliente_http_payload(
                 question, fascicolo_id=id_fascicolo, documento_id=id_documento,
-                impronta_documento=impronta, pagina_richiesta=pagina,
+                impronta_documento=impronta, **opzioni_sentenza,
             )
         if allegata := riferimento_sentenza_pec_selezionata(domanda_sentenza, domanda_anteriore):
             id_fascicolo, impronta, _ = allegata
             return sentenza_cliente_http_payload(
-                question, fascicolo_id=id_fascicolo, impronta_allegato=impronta, pagina_richiesta=pagina,
+                question, fascicolo_id=id_fascicolo, impronta_allegato=impronta, **opzioni_sentenza,
             )
         if pratica := riferimento_sentenza_fascicolo(domanda_sentenza, domanda_anteriore):
             riferimento_pratica, _, solo_allegati = pratica
             return sentenza_cliente_http_payload(
-                question, riferimento_fascicolo=riferimento_pratica, solo_allegati=solo_allegati, pagina_richiesta=pagina,
+                question, riferimento_fascicolo=riferimento_pratica, solo_allegati=solo_allegati, **opzioni_sentenza,
             )
         if identificata := riferimento_sentenza_cliente(domanda_sentenza, domanda_anteriore):
             nome, numero, anno, _, ufficio, registro, subprocedimento = identificata
             return sentenza_cliente_http_payload(
-                question, nome, numero, anno, False, ufficio, registro, subprocedimento, pagina_richiesta=pagina,
-                solo_allegati=richiesta_sentenze_allegate(domanda_sentenza, domanda_anteriore),
+                question, nome, numero, anno, ufficio=ufficio, registro=registro, subprocedimento=subprocedimento,
+                solo_allegati=richiesta_sentenze_allegate(domanda_sentenza, domanda_anteriore), **opzioni_sentenza,
             )
         from .formatting.ui_payloads import direct_answer_payload
 

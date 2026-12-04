@@ -960,6 +960,36 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
         [anteprima_precedente] = [riga for riga in pagina_precedente["lex_unified_chat"]["renderer_blocks"]
                                  if riga["type"] == "sentenza_pdf"]
         assert anteprima_precedente["href"] == anteprima_pdf["href"].removesuffix("#page=2") + "#page=1"
+
+        navigazione = [
+            {"role": "user", "content": domanda_base},
+            {"role": "user", "content": "Apri pagina 1 della sentenza"},
+            {"role": "user", "content": "Apri pagina 2 della sentenza"},
+        ]
+        sintesi_dopo_pagina = chat([*navigazione, {"role": "user", "content": "Fammi una sintesi"}])
+        assert sintesi_dopo_pagina["riferimento_sentenza"] == pagina["riferimento_sentenza"]
+        testo_dopo_pagina = next(
+            blocco["text"] for blocco in sintesi_dopo_pagina["lex_unified_chat"]["renderer_blocks"]
+            if blocco["type"] == "document_text"
+        )
+        assert "accoglie la domanda" in testo_dopo_pagina
+        assert "rigetta la domanda" not in testo_dopo_pagina
+        download_dopo_pagina = chat([*navigazione, {"role": "user", "content": "Scaricala"}])
+        assert download_dopo_pagina["riferimento_sentenza"] == pagina["riferimento_sentenza"]
+        azione_download = next(
+            azione for blocco in download_dopo_pagina["lex_unified_chat"]["renderer_blocks"]
+            for azione in blocco.get("items", []) if azione["label"] == "Scarica la sentenza originale"
+        )
+        assert client.get(azione_download["href"]).data == originale_palmi
+
+        dopo_altra_domanda = chat([
+            navigazione[0],
+            {"role": "user", "content": "Mostra il menu completo"},
+            navigazione[-1],
+            {"role": "user", "content": "Fammi una sintesi"},
+        ])
+        assert "Indica la sentenza" in dopo_altra_domanda["answer"]
+        assert not dopo_altra_domanda.get("riferimento_sentenza")
         fuori = chat([{"role": "user", "content": (
             f"Apri pagina 99 della sentenza id {doc_palmi.id} del fascicolo id {palmi.id}"
         )}])

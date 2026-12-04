@@ -416,6 +416,9 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         REPO_ROOT / "tests" / "test_uffici_competenti.py",
         REPO_ROOT / "tests" / "test_prima_nota.py",
         REPO_ROOT / "tests" / "test_editor_new_document_routes.py",
+        REPO_ROOT / "tests" / "test_document_ocr_documento.py",
+        REPO_ROOT / "tests" / "test_email_mailbox_sql_repository.py",
+        REPO_ROOT / "tests" / "test_strumenti_legali.py",
     ),
     "e2e-smoke": (
         REPO_ROOT / "tests" / "e2e" / "test_studio_reale_flow.py",

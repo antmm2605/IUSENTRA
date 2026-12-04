@@ -613,6 +613,20 @@ def test_lex_esito_mediazione_riusa_controlli_e_documenti_del_fascicolo(procedur
         assert "Il gestionale segnala" in mediazione_fascicolo_http_payload(
             domanda.replace("15/12/2026", "15/11/2026"), pratica.id,
         )["answer"]
+        assert "data di conclusione valida" in mediazione_fascicolo_http_payload(
+            domanda.replace("15/12/2026", "31/02/2027"), pratica.id,
+        )["answer"]
+        assert "il verbale conclusivo" in mediazione_fascicolo_http_payload(
+            domanda.replace("con accordo", "senza accordo"), pratica.id,
+        )["answer"]
+        assert "per il verbale conclusivo" in mediazione_fascicolo_http_payload(
+            domanda.replace("VERBALE.pdf", "Esterno.pdf"), pratica.id,
+        )["answer"]
+        nota = "x" * 501
+        assert "al massimo 500 caratteri" in mediazione_fascicolo_http_payload(
+            domanda.replace("nella mediazione", f'note «{nota}» nella mediazione'), pratica.id,
+        )["answer"]
+
 
 
 def test_lex_propone_registrazione_deposito_mediazione_dai_documenti_salvati(procedure, monkeypatch):
@@ -653,6 +667,21 @@ def test_lex_propone_registrazione_deposito_mediazione_dai_documenti_salvati(pro
         assert "per la ricevuta" in mediazione_fascicolo_http_payload(
             domanda.replace("RICEVUTA.pdf", "Esterno.pdf"), pratica.id,
         )["answer"]
+        assert "data valida per il deposito" in mediazione_fascicolo_http_payload(
+            domanda.replace("15/12/2026", "31/02/2027"), pratica.id,
+        )["answer"]
+        protocollo = "x" * 151
+        assert "al massimo 150 caratteri" in mediazione_fascicolo_http_payload(
+            domanda.replace("DEP-9", protocollo), pratica.id,
+        )["answer"]
+        repo.salva(pratica.id, identificativo, 1, normalizza({
+            **dati, "stato": "depositata", "data_deposito": "2026-12-15", "protocollo": "MED-21",
+            "istanza_documento": "ISTANZA", "ricevuta_documento": "RICEVUTA",
+        }, ids), "avvocato")
+        assert "già registrato" in mediazione_fascicolo_http_payload(
+            domanda.replace("DEP-9", "MED-21"), pratica.id,
+        )["answer"]
+
 
 
 def test_lex_verifiche_mediazione_coincidono_con_checklist_nativa(procedure, monkeypatch):

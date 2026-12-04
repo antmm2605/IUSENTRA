@@ -451,3 +451,21 @@ def test_lex_dati_studio_legge_sezioni_native_e_salva_solo_la_revisione_attesa(t
         assert salvato["telefono"] == "0966333300"
         assert salvato["iban"] == "IT60X0542811101000000123456"
         assert "non è più valida" in lex(conferma)["answer"]
+
+
+def test_lex_notifiche_verifica_i_permessi_prima_di_caricare_dati_riservati():
+    from types import SimpleNamespace
+
+    from flask import Flask, g
+    from lex.http_notifiche_studio import notifiche_studio_http_payload
+
+    registro = "Mostra il registro delle notifiche WhatsApp"
+    promemoria = "Mostra i promemoria WhatsApp di domani"
+    with Flask(__name__).test_request_context():
+        assert "Accedi allo studio" in notifiche_studio_http_payload(registro)["answer"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "agenda.leggi")
+        risposta_registro = notifiche_studio_http_payload(registro)
+        risposta_promemoria = notifiche_studio_http_payload(promemoria)
+        assert "non consente" in risposta_registro["answer"]
+        assert "Agenda e Comunicazioni" in risposta_promemoria["answer"]
+        assert all("lex_unified_chat" not in risposta for risposta in (risposta_registro, risposta_promemoria))

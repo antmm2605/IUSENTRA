@@ -528,3 +528,62 @@ def test_lex_riallinea_proforme_con_i_valori_nativi_e_blocca_revisioni_superate(
         assert aggiornata.aliquota_iva == 10 and aggiornata.iva == 11.96
         assert aggiornata.data_scadenza == "2027-01-21" and aggiornata.note == "Modifica concorrente"
         assert "non è più valida" in chat(conferma)["answer"]
+
+
+def test_lex_rigenera_link_calendario_con_la_revisione_nativa(tmp_path, monkeypatch):
+    from pct.cal_token import get_token, revisione_token
+    from pct.tenant import GestioneTenant
+    from tests.test_lex_assistente_context_real_requests import _login, _seed_studio_con_moscato
+
+    app, studio, admin = _seed_studio_con_moscato(tmp_path)
+    paths = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
+    directory = str(Path(paths["AGENDA_DB"]).parent)
+    token_originale = get_token(directory)["token"]
+    revisione_originale = revisione_token(directory)
+    with app.test_client() as client:
+        _login(client, studio, admin)
+
+        def chat(testo):
+            risposta = client.post("/api/assistente/context", json={"question": testo})
+            assert risposta.status_code == 200
+            return risposta.get_json()
+
+        comando = "Rigenera i link del calendario dello studio"
+
+        def proponi():
+            proposta = chat(comando)
+            assert "revoca i link già condivisi" in proposta["answer"]
+            assert token_originale not in repr(proposta)
+            scheda, = proposta["lex_unified_chat"]["renderer_blocks"]
+            azione, = scheda["actions"]
+            assert azione["requires_confirmation"]
+            return azione["prompt"]
+
+        superata = proponi()
+        assert revisione_token(directory) == revisione_originale
+        assert client.post("/api/v1/ui/impostazioni/calendari/rigenera-link").get_json()["ok"]
+        revisione_nativa = revisione_token(directory)
+        token_nativo = get_token(directory)["token"]
+        assert revisione_nativa != revisione_originale
+        assert "I link sono cambiati" in chat(superata)["answer"]
+        assert revisione_token(directory) == revisione_nativa
+
+        conferma = proponi()
+        metodo = type(admin).ha_permesso
+        with monkeypatch.context() as limitato:
+            limitato.setattr(type(admin), "ha_permesso", lambda utente, scope: scope != "admin.configura" and metodo(utente, scope))
+            assert "non consente" in chat(conferma)["answer"]
+            assert revisione_token(directory) == revisione_nativa
+
+        aggiornata = chat(conferma)
+        assert "Link calendario aggiornati" in aggiornata["answer"]
+        token_aggiornato = get_token(directory)["token"]
+        assert token_aggiornato not in repr(aggiornata)
+        ultima_revisione = revisione_token(directory)
+        assert ultima_revisione != revisione_nativa
+        assert "non è più valida" in chat(conferma)["answer"]
+        assert revisione_token(directory) == ultima_revisione
+        for nome in ("agenda", "scadenze", "completo"):
+            assert client.get(f"/cal/{token_nativo}/{nome}.ics").status_code == 403
+            corrente = client.get(f"/cal/{token_aggiornato}/{nome}.ics")
+            assert corrente.status_code == 200 and corrente.mimetype == "text/calendar"

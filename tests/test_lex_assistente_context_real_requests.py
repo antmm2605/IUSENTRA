@@ -1068,6 +1068,32 @@ def test_chat_sentenza_ambigua_richiede_ufficio_e_riassume_pdf_corretto(tmp_path
         assert terza.id in pagina_decisione and doc_terza.id in pagina_decisione
         assert client.get(pagina_decisione.split("#", 1)[0]).data == originale_terza
 
+        percorso_pdf.write_bytes(originale_palmi)
+        copie = {doc_palmi.id: "DOC-PALMI"}
+        for indice in range(6):
+            identificativo = f"DOC-COLLAUDO-{indice}"
+            copia = fascicoli.aggiungi_documento(
+                palmi.id, f"Sentenza collaudo {indice}.pdf", TipoDocumento.SENTENZA, originale_palmi,
+                id_documento_portale=identificativo,
+            )
+            copie[copia.id] = identificativo
+        monkeypatch.setattr(polisweb_fascicolo_sync, "verifica_fascicolo_nel_registro", verifica_per_rg)
+        elenco = verifica_file(f"Verifica la sentenza del fascicolo numero {palmi.numero} con PolisWeb")
+        assert "Pagina 1 di 2" in elenco["answer"]
+        avanti = next(azione["prompt"] for blocco in elenco["lex_unified_chat"]["renderer_blocks"]
+                      for azione in blocco.get("items", []) if azione.get("label") == "Pagina successiva")
+        assert avanti.endswith("pagina 2 con PolisWeb")
+        seconda = verifica_file(avanti)
+        assert "Pagina 2 di 2" in seconda["answer"]
+        scheda = next(b for b in seconda["lex_unified_chat"]["renderer_blocks"] if b["type"] == "client_card")
+        scelto = next(campo["value"] for campo in scheda["fields"] if campo["label"] == "ID documento")
+        azione = next(voce for voce in scheda["actions"] if voce["label"] == "Verifica con PolisWeb")
+        assert scelto in azione["prompt"]
+        verifica_scelta = verifica_file(azione["prompt"])
+        query = parse_qs(urlsplit(verifica_scelta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["href"]).query)
+        assert query["fascicolo_id"] == [palmi.id] and query["id_documento"] == [copie[scelto]]
+
+
 
 
 def test_assistente_legge_le_viste_di_amministrazione(tmp_path: Path):

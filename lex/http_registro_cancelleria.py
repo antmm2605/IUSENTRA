@@ -226,10 +226,29 @@ _VERIFICA_SENTENZA_CORRENTE = re.compile(
     re.I,
 )
 _VERIFICA_SENTENZA_IDENTIFICATA = re.compile(
-    r"(?:verifica|riscontra) (?:la )?sentenza (?P<riferimento>.+?)"
+    r"(?:verifica|riscontra) (?:la )?sentenza (?P<riferimento>.+?)(?: pagina (?P<pagina>[1-9]\d{0,4}))?"
     rf" (?:con|presso|su) {_FONTE_RISCONTRO_SENTENZA}",
     re.I,
 )
+_PAGINA_ELENCO_SENTENZE = re.compile(
+    r"Elenca le sentenze (?P<tipo>archiviate|allegate) (?P<riferimento>del fascicolo id [a-z0-9_-]+ pagina [1-9]\d{0,4})",
+    re.I,
+)
+
+
+def _azioni_selezione_riscontro(selezione: dict) -> None:
+    for blocco in selezione.get("lex_unified_chat", {}).get("renderer_blocks", []):
+        for azione in (*blocco.get("actions", []), *blocco.get("items", [])):
+            if not isinstance(azione, dict):
+                continue
+            prompt = azione.get("prompt") or ""
+            if prompt.startswith("Mostra la sentenza "):
+                azione["prompt"] = f"Verifica la {prompt.removeprefix('Mostra la ')} con PolisWeb"
+                if azione.get("label") == "Mostra il PDF":
+                    azione["label"] = "Verifica con PolisWeb"
+            elif pagina := _PAGINA_ELENCO_SENTENZE.fullmatch(prompt):
+                allegata = " allegata" if pagina["tipo"].casefold() == "allegate" else ""
+                azione["prompt"] = f"Verifica la sentenza{allegata} {pagina['riferimento']} con PolisWeb"
 
 
 def verifica_sentenza_corrente_http_payload(question: str, riferimento: object, precedente: str = "") -> dict | None:
@@ -256,27 +275,30 @@ def verifica_sentenza_corrente_http_payload(question: str, riferimento: object, 
             return direct_answer_payload(question, chiarimento["answer"], query_type="verifica_polisweb")
         identificazione = (riferimento_sentenza_cliente(question, domanda_sentenza) if scelta_ufficio
                            else riferimento_sentenza_cliente(domanda_sentenza))
-        if identificazione:
+        pagina = int(identificata["pagina"] or 0)
+        if identificazione and not pagina:
             selezione = sentenza_cliente_http_payload(question, *identificazione)
         elif not scelta_ufficio and (pratica := riferimento_sentenza_fascicolo(domanda_sentenza)):
             nome_fascicolo, _, solo_allegati = pratica
+            opzioni = {"pagina_elenco": pagina} if pagina else {}
             selezione = sentenza_cliente_http_payload(
-                question, riferimento_fascicolo=nome_fascicolo, solo_allegati=solo_allegati,
+                question, riferimento_fascicolo=nome_fascicolo, solo_allegati=solo_allegati, **opzioni,
             )
+        elif not pagina and (documento := riferimento_sentenza_selezionata(domanda_sentenza)):
+            fid, did, _, impronta = documento
+            selezione = sentenza_cliente_http_payload(
+                question, fascicolo_id=fid, documento_id=did, impronta_documento=impronta,
+            )
+        elif not pagina and (allegato := riferimento_sentenza_pec_selezionata(domanda_sentenza)):
+            fid, impronta, _ = allegato
+            selezione = sentenza_cliente_http_payload(question, fascicolo_id=fid, impronta_allegato=impronta)
         else:
             return direct_answer_payload(
                 question, "Indica il cliente, il numero di R.G., l’anno e l’ufficio giudiziario della sentenza oppure il fascicolo.",
                 query_type="verifica_polisweb",
             )
         if not (riferimento := selezione.get("riferimento_sentenza")):
-            for blocco in selezione.get("lex_unified_chat", {}).get("renderer_blocks", []):
-                if blocco.get("title") != "Uffici giudiziari registrati":
-                    continue
-                for azione in blocco["items"]:
-                    prefisso = "Mostra la sentenza "
-                    if azione["prompt"].startswith(prefisso):
-                        riferimento_ufficio = azione["prompt"][len(prefisso):]
-                        azione["prompt"] = f"Verifica la sentenza {riferimento_ufficio} con PolisWeb"
+            _azioni_selezione_riscontro(selezione)
             return selezione
 
     if isinstance(riferimento, str) and len(riferimento) <= 300:

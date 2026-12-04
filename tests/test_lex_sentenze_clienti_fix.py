@@ -62,6 +62,29 @@ def test_riscontro_polisweb_con_titolo_usa_il_pdf_selezionato(monkeypatch):
     assert risposta["answer"] == "Riscontro sul PDF richiesto"
 
 
+def test_riscontro_polisweb_mantiene_azione_e_pagina_nella_scelta(monkeypatch):
+    from lex import http_registro_cancelleria, http_sentenza_cliente
+
+    def seleziona(_question, **kwargs):
+        assert kwargs["riferimento_fascicolo"] == "id F1"
+        return {"lex_unified_chat": {"renderer_blocks": [
+            {"type": "client_card", "actions": [
+                {"label": "Mostra il PDF", "prompt": "Mostra la sentenza id D1 del fascicolo id F1"},
+            ]},
+            {"type": "actions", "items": [
+                {"label": "Pagina successiva", "prompt": "Elenca le sentenze archiviate del fascicolo ID F1 pagina 2"},
+            ]},
+        ]}}
+
+    monkeypatch.setattr(http_sentenza_cliente, "sentenza_cliente_http_payload", seleziona)
+    prima = http_registro_cancelleria.verifica_sentenza_corrente_http_payload(
+        "Verifica la sentenza del fascicolo id F1 con PolisWeb", None,
+    )
+    documento, pagine = prima["lex_unified_chat"]["renderer_blocks"]
+    assert documento["actions"][0]["prompt"] == "Verifica la sentenza id D1 del fascicolo id F1 con PolisWeb"
+    assert pagine["items"][0]["prompt"] == "Verifica la sentenza del fascicolo ID F1 pagina 2 con PolisWeb"
+
+
 # ─────────────────────────────────────────────────────────────────
 # TC-01  should_run_public_research — giurisprudenza_specifica
 # ─────────────────────────────────────────────────────────────────

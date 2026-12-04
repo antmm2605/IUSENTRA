@@ -5903,6 +5903,7 @@ def test_lex_conversione_pdfa_conserva_originale_e_blocca_documenti_firmati(tmp_
     testo = aggiungi("Testo.txt", b"Documento di testo.")
     illeggibile = aggiungi("Illeggibile.pdf", b"Byte che non sono PDF.")
     gia_pdfa = aggiungi("Gia convertito.pdf", originale, tags=["PDF/A-2B"])
+    da_ruotare = aggiungi("Mappa del fascicolo.pdf", originale)
 
     with app.test_client() as client:
         _login(client, studio, admin)
@@ -5974,6 +5975,38 @@ def test_lex_conversione_pdfa_conserva_originale_e_blocca_documenti_firmati(tmp_
         assert versioni["title"] == documento.nome
         assert {client.get(riga["actions"][0]["href"]).data for riga in storico} == {originale, aggiornato, salvato_nel_frattempo}
         assert "già registrato" in lex(comando(documento))["answer"]
+
+        def ruota(voce, gradi=90):
+            return f"Ruota il documento ID {voce.id} di {gradi} gradi nel fascicolo ID {fascicolo.id}"
+
+        def proponi_rotazione():
+            scheda, = lex(ruota(da_ruotare))["lex_unified_chat"]["renderer_blocks"]
+            assert {"label": "Rotazione oraria", "value": "90°"} in scheda["fields"]
+            [azione] = scheda["actions"]
+            assert azione["requires_confirmation"]
+            return azione["prompt"]
+
+        assert "90, 180 o 270" in lex(ruota(da_ruotare, 33))["answer"]
+        assert "firmato" in lex(ruota(firmato))["answer"]
+        assert "PDF non firmati" in lex(ruota(testo))["answer"]
+        assert "un solo documento" in lex(ruota(da_ruotare).replace(da_ruotare.id, "inesistente"))["answer"]
+        obsoleta = proponi_rotazione()
+        archivio().sostituisci_documento(fascicolo.id, da_ruotare.id, da_ruotare.nome, aggiornato)
+        assert "Il PDF è cambiato" in lex(obsoleta)["answer"]
+        prima = {voce.id for voce in archivio().get(fascicolo.id).documenti}
+        conferma = proponi_rotazione()
+        assert {voce.id for voce in archivio().get(fascicolo.id).documenti} == prima
+        ruotata = lex(conferma)
+        scheda, = ruotata["lex_unified_chat"]["renderer_blocks"]
+        copia = next(azione["href"] for azione in scheda["actions"] if azione["label"] == "Scarica la copia ruotata")
+        risposta = client.get(copia)
+        assert risposta.status_code == 200 and risposta.data != aggiornato
+        with pymupdf.open(stream=risposta.data, filetype="pdf") as pdf_ruotato:
+            assert pdf_ruotato[0].rotation == 90
+            assert "Versione aggiornata" in pdf_ruotato[0].get_text()
+        assert archivio().percorso_documento_lettura(fascicolo.id, da_ruotare.id).read_bytes() == aggiornato
+        assert len({voce.id for voce in archivio().get(fascicolo.id).documenti} - prima) == 1
+        assert "non è più valida" in lex(conferma)["answer"]
 
 
 def test_lex_salva_solo_la_bozza_fattura_confermata_per_il_fascicolo_esatto(tmp_path):

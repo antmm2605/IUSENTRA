@@ -1,3 +1,12 @@
+## 2.490.31 — 04/12/2026
+
+- Lex consulta, stampa ed esporta l’Agenda per cliente, fascicolo e periodo, con selezione per stato e promemoria disattivati negli ICS degli appuntamenti annullati o completati.
+- Le richieste di scadenze per titolo del fascicolo mantengono lo stesso periodo nella consultazione e nelle esportazioni.
+- Lex distingue i nomi esatti dei documenti, apre e scarica gli originali dalla cartella del cliente e verifica la visibilità al momento del download.
+- La procura mantiene il cliente e il fascicolo dell’anteprima. Una variazione dell’anagrafica dopo la proposta richiede una nuova verifica prima di salvare.
+- La ricerca e il riscontro PolisWeb delle sentenze accettano titolo o numero interno del fascicolo. La scelta del PDF mantiene la richiesta di verifica anche durante la paginazione.
+- La ricerca PolisWeb distingue la raggiungibilità del Local Signer dal rilevamento della smart card o del certificato. I log del backup SQL indicano lo spazio disponibile, richiesto e mancante.
+
 ## 2.490.30 — 03/12/2026
 
 - Lex integra consultazione e operazioni contestuali di Agenda, Fascicoli, Anagrafiche, CRM, comunicazioni, scadenze, contabilità e servizi telematici.

@@ -295,7 +295,7 @@ def test_lex_registra_deposito_proroga_ed_esito_di_mediazione_nella_api_nativa(p
     from lex.orchestrator_http import _harness_http_payload
 
     gestore, pratica, repo = procedure
-    ids = {"ISTANZA", "RICEVUTA", "VERBALE", "ACCORDO", "PROROGA"}
+    ids = {"ISTANZA", "RICEVUTA", "VERBALE", "ACCORDO", "PROROGA", "ALLEGATO"}
     pratica.documenti.extend(SimpleNamespace(id=did, nome=f"{did}.pdf", hash_sha256="a" * 64) for did in ids)
     dati = normalizza({
         "titolo": "Mediazione collaudo", "protocollo": "MED-21", "organismo_numero": "123", "sede_id": "collaudo",
@@ -376,6 +376,17 @@ def test_lex_registra_deposito_proroga_ed_esito_di_mediazione_nella_api_nativa(p
         finale = corrente()
         assert finale["stato"] == "accordo" and finale["accordo_documento"] == "ACCORDO"
         assert finale["verbale_documento"] == "VERBALE" and finale["versione"] == 5
+
+        collega = "Collega il documento «ALLEGATO.pdf» come allegato nella mediazione «MED-21» del fascicolo"
+        collega_nonce = prepara(collega)
+        assert not corrente()["allegati_documenti"]
+        assert "Documento di mediazione collegato" in lex(collega_nonce)["answer"]
+        assert corrente()["allegati_documenti"] == ["ALLEGATO"]
+        scollega_nonce = prepara(collega.replace("Collega", "Scollega"))
+        assert "Documento di mediazione scollegato" in lex(scollega_nonce)["answer"]
+        assert not corrente()["allegati_documenti"]
+        assert corrente()["accordo_documento"] == "ACCORDO"
+        assert any(doc.id == "ALLEGATO" for doc in pratica.documenti)
 
 
 def test_lex_bozza_mediazione_distingue_preparazione_e_download_salvato(procedure, monkeypatch):

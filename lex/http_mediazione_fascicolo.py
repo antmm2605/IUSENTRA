@@ -196,14 +196,16 @@ _ETICHETTE_VERIFICHE = {
 }
 
 _AMBITO_MODIFICA = "modifica_mediazione"
-_CONFERMA_MODIFICA = re.compile(
-    r"conferma (?P<azione>deposito|esito|proroga) di mediazione (?P<nonce>[a-f0-9]{24})", re.I,
-)
 _ESITI_MODIFICA = {
     "deposito": "Deposito di mediazione registrato.",
     "esito": "Esito di mediazione registrato.",
     "proroga": "Proroga di mediazione registrata.",
+    "collegamento documento": "Documento di mediazione collegato.",
+    "scollegamento documento": "Documento di mediazione scollegato. Il file resta nel fascicolo.",
 }
+_CONFERMA_MODIFICA = re.compile(
+    r"conferma (?P<azione>" + "|".join(map(re.escape, _ESITI_MODIFICA)) + r") di mediazione (?P<nonce>[a-f0-9]{24})", re.I,
+)
 
 _STATI = {
     "bozza": "In preparazione", "pronta": "Pronta per il deposito", "depositata": "Depositata",
@@ -746,13 +748,16 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
         return risposta(testo, [{"type": "client_card", "title": titolo, "fields": campi}, fonte])
 
     if collega_documento:
+        from pct.mediazione_procedimenti import normalizza
+
         if len(procedimenti) != 1:
             return risposta("Più procedimenti corrispondono. Indica il titolo, il protocollo o l’ID della mediazione tra virgolette.")
         procedimento = procedimenti[0]
         nome_documento = normalize_text(collega_documento["documento"][1:-1])
         candidati = [
             documento for documento in fascicolo.documenti
-            if nome_documento in {normalize_text(documento.nome), normalize_text(documento.id)}
+            if not getattr(documento, "eliminato_il", "")
+            and nome_documento in {normalize_text(documento.nome), normalize_text(documento.id)}
         ]
         if len(candidati) != 1:
             return risposta("Indica un solo documento del fascicolo tramite nome completo o identificativo.")
@@ -776,16 +781,30 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
         if scollega:
             dati_collegamento["azione_doc"] = "scollega"
         parametri = urlencode(dati_collegamento)
+        if campo == "allegati_documenti":
+            allegati = precedente or []
+            valore = [voce for voce in allegati if voce != did] if scollega else [*allegati, did]
+        else:
+            valore = "" if scollega else did
+        aggiornamento = {campo: valore}
+        try:
+            normalizza({**procedimento, **aggiornamento}, {str(doc.id) for doc in fascicolo.documenti})
+        except (ValueError, KeyError) as exc:
+            return risposta(f"Il gestionale segnala: {exc}")
         if scollega:
-            testo = "Verifica la rimozione del collegamento e premi «Salva procedimento». Il file resta nel fascicolo."
+            testo = "Verifica la rimozione del collegamento prima di confermare. Il file resta nel fascicolo."
+            azione = "scollegamento documento"
             etichetta = "Apri Scollega documento dalla mediazione"
         else:
-            testo = "Verifica il documento selezionato e premi «Salva procedimento» per collegarlo."
+            testo = "Verifica il documento selezionato prima di confermare il collegamento."
+            azione = "collegamento documento"
             etichetta = "Apri Collega documento alla mediazione"
         return risposta(testo, [{
             "type": "client_card", "title": documento.nome, "subtitle": procedimento.get("titolo") or fascicolo.titolo,
             "fields": [{"label": "Collegamento", "value": ruolo.capitalize()}],
-            "actions": [{"label": etichetta, "href": f"/fascicoli/{fid}#mediazione?{parametri}"}],
+            "actions": azioni_aggiornamento(
+                azione, procedimento, aggiornamento, (did,), etichetta, f"/fascicoli/{fid}#mediazione?{parametri}",
+            ),
         }])
 
     if documenti:

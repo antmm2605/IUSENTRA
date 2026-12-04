@@ -148,12 +148,60 @@ def test_lex_completa_solo_le_scadute_selezionate_dopo_conferma(monkeypatch, db,
         assert "10 scadenze segnate come completate" in esito["answer"]
         ripetuta = completa_scadenze_http_payload(azione["prompt"])
         assert "conferma non è più valida" in ripetuta["answer"]
+        assert "2 a 50 ID distinti" in completa_scadenze_http_payload(
+            "Completa le scadenze ID futura, futura"
+        )["answer"]
+        assert "nota di adempimento" in completa_scadenze_http_payload(
+            "Completa le scadenze scadute ID non-selezionata; nota Verifica"
+        )["answer"]
+        assert completa_scadenze_http_payload("Mostra le scadenze") is None
+        assert "separati da virgola" in completa_scadenze_http_payload(
+            "Completa le scadenze ???"
+        )["answer"]
+        g.utente_corrente.ha_permesso = lambda p: p != "scadenziario.scrivi"
+        assert "non consente di completare" in completa_scadenze_http_payload(
+            "Completa le scadenze ID non-selezionata, futura"
+        )["answer"]
+        g.utente_corrente.ha_permesso = lambda _: True
+        assert "non è disponibile" in completa_scadenze_http_payload(
+            "Completa le scadenze ID non-selezionata, assente"
+        )["answer"]
+        assert "già chiusa" in completa_scadenze_http_payload(
+            "Completa le scadenze ID non-selezionata, prima"
+        )["answer"]
+        obsoleta = completa_scadenze_http_payload("Completa le scadenze ID non-selezionata, futura")
+        comando_obsoleto = obsoleta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        g.utente_corrente.id = "altro-operatore"
+        assert "conferma non è più valida" in completa_scadenze_http_payload(comando_obsoleto)["answer"]
+        g.utente_corrente.id = "test"
+        db.conn.execute(
+            "UPDATE scadenze SET data_scadenza = ?, dati_json = json_set(dati_json, '$.data_scadenza', ?) "
+            "WHERE id = 'futura'",
+            ("2099-01-02", "2099-01-02"),
+        )
+        db.conn.execute("COMMIT")
+        assert "La selezione è cambiata" in completa_scadenze_http_payload(comando_obsoleto)["answer"]
+        generica = completa_scadenze_http_payload(
+            "Completa le scadenze ID non-selezionata, futura; nota Verifica conclusa"
+        )
+        assert "Nota da aggiungere a tutte: Verifica conclusa" in generica["answer"]
+        comando_generico = generica["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        stati_prima = dict(db.conn.execute(
+            "SELECT id, stato FROM scadenze WHERE id IN ('non-selezionata', 'futura')"
+        ).fetchall())
+        assert stati_prima == {"non-selezionata": "APERTO", "futura": "APERTO"}
+        assert "2 scadenze segnate come completate" in completa_scadenze_http_payload(comando_generico)["answer"]
     righe = {riga["id"]: dict(riga) for riga in db.conn.execute("SELECT id, stato, note FROM scadenze")}
     assert {sid: riga["stato"] for sid, riga in righe.items()} == {
-        **dict.fromkeys(selezionate, "COMPLETATO"), "non-selezionata": "APERTO", "futura": "APERTO",
+        **dict.fromkeys([*selezionate, "non-selezionata", "futura"], "COMPLETATO"),
     }
     assert "Adempimento confermato" in righe["prima"]["note"]
     assert audit[0][0][0] == "scadenze.completamento_collettivo"
+    assert [voce[0][:3] for voce in audit[1:]] == [
+        ("scadenziario.completa", "scadenza", "non-selezionata"),
+        ("scadenziario.completa", "scadenza", "futura"),
+    ]
+    assert all("Verifica conclusa" in righe[sid]["note"] for sid in ("non-selezionata", "futura"))
 
 
 def test_lex_priorita_conserva_filtri_ordine_e_fonte(monkeypatch, db, tmp_path):

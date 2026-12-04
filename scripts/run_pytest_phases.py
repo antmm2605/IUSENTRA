@@ -262,6 +262,8 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         REPO_ROOT / "tests" / "test_tempo_ricerca.py",
         # Ricerca legale unica (2.490.15): il motore comune della pagina e di Lex nel perimetro critico.
         REPO_ROOT / "tests" / "test_ricerca_unica.py",
+        REPO_ROOT / "tests" / "test_articolo_lettura_e_sentenze.py",
+        REPO_ROOT / "tests" / "test_note_vigenti.py",
         REPO_ROOT / "tests" / "test_ricerca_unica_lex.py",
         REPO_ROOT / "tests" / "test_ricerca_unica_rami.py",
         REPO_ROOT / "tests" / "test_ricerca_unica_collaudo_2490_15.py",

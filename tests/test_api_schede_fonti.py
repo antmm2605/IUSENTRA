@@ -14,12 +14,12 @@ from tests.test_topbar_operational_api import _login
 URN = "urn:nir:stato:regio.decreto:1940-10-28;1443"
 
 
-def _biblioteca(tmp_path):
+def _biblioteca(tmp_path, numeri=("196", "192", "51", "125"), *, rubrica=""):
     cartella = tmp_path / "pacchetto" / "atti"
     cartella.mkdir(parents=True)
-    righe = [{"chiave": "codice_procedura_civile", "atto": "c.p.c.", "articolo": a, "rubrica": "", "testo": f"Art. {a}. Testo vigente {a}.",
+    righe = [{"chiave": "codice_procedura_civile", "atto": "c.p.c.", "articolo": a, "rubrica": rubrica, "testo": f"Art. {a}. Testo vigente {a}.",
               "titolo_atto": "Codice di procedura civile", "data_atto": "1940-10-28", "urn": URN, "vigenza": "VIGENTE",
-              "url": "https://www.normattiva.it/uri-res/N2Ls?" + URN, "raccolto_il": "2026-10-01"} for a in ("196", "192", "51", "125")]
+              "url": "https://www.normattiva.it/uri-res/N2Ls?" + URN, "raccolto_il": "2026-10-01"} for a in numeri]
     (cartella / "cpc.jsonl").write_text("\n".join(json.dumps(r) for r in righe) + "\n", encoding="utf-8")
     db = tmp_path / "normativa" / "codici_leggi.sqlite"
     importa_fonti(cartella.parent, db, "2026-10-01")

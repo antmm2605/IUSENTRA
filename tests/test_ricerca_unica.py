@@ -361,3 +361,44 @@ def test_lex_ricerca_prassi_con_i_filtri_della_casella_unica(tmp_path, monkeypat
         assert scheda["title"] == attese[0]["titolo"]
         assert scheda["url"] == attese[0]["link_ufficiale"]
         assert fonte["items"][0]["href"].endswith("scheda=prassi&ente=INPS&anno=2024")
+
+
+def test_lex_sfoglia_indice_normativo_senza_perdere_filtro_o_provenienza(tmp_path, monkeypatch):
+    from lex.ricerca_unica import norme
+    from tests.test_api_schede_fonti import _biblioteca
+    from tests.test_revisione_2410_sicurezza import _app
+    from tests.test_topbar_operational_api import _login
+
+    db = _biblioteca(tmp_path, numeri=tuple(str(numero) for numero in range(100, 115)), rubrica="Collaudo")
+    monkeypatch.setenv("PCT_CODICI_LEGGI_DB", str(db))
+    monkeypatch.setattr(norme, "_CACHE_INDICE", {})
+    app = _app(tmp_path, NORMATTIVA_DB=str(db.with_name("normattiva.sqlite")))
+    with app.test_client() as client:
+        _login(client)
+
+        def chat(domanda):
+            return client.post("/api/assistente/context", json={"question": domanda}).get_json()
+
+        ricerca = chat("Cerca un atto in Codici e leggi “c.p.c.”")
+        atto = ricerca["lex_unified_chat"]["renderer_blocks"][0]
+        identita = atto["fields"][0]["value"]
+        nativo = client.get(f"/api/v1/ui/ricerca-legale/normativa/atti/{identita}/indice?filtro=Collaudo").get_json()
+        assert nativo["trovati"] == 15
+        domanda = atto["actions"][0]["prompt"] + ' con filtro "Collaudo"'
+        prima = chat(domanda)
+        schede_prima = prima["lex_unified_chat"]["renderer_blocks"]
+        avanti = schede_prima[-1]["items"][-1]
+        assert avanti["prompt"] == domanda + " pagina 2"
+        seconda = chat(avanti["prompt"])
+        schede_seconda = seconda["lex_unified_chat"]["renderer_blocks"]
+        assert schede_seconda[-1]["items"][-1]["prompt"] == domanda + " pagina 1"
+        assert [scheda["title"] for scheda in [*schede_prima[:-1], *schede_seconda[:-1]]] == [
+            f"Art. {articolo['numero']}" for articolo in nativo["articoli"]
+        ]
+        assert len(schede_prima[:-1]) == 12 and len(schede_seconda[:-1]) == 3
+        assert "Nessun articolo da mostrare" in chat(domanda + " pagina 3")["answer"]
+
+        articolo = schede_seconda[0]["actions"][0]["prompt"]
+        assert "versione stampata distinta" in chat(articolo + " testo stampato")["answer"]
+        assert "non riporta note" in chat(articolo + " note di aggiornamento")["answer"]
+        assert "Nessun atto" in chat("Cerca un atto in Codici e leggi “zzzzastioinesistente”")["answer"]

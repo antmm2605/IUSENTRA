@@ -642,6 +642,14 @@ def test_lex_panoramiche_pat_e_ptt_distinguono_registri_e_pagine(tmp_path):
 def test_lex_pacchetto_pat_vincola_lo_zip_alla_selezione_verificata(tmp_path):
     app = _app(tmp_path)
     fid, _, docs = _fascicolo(app)
+    with app.app_context():
+        fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
+        allegati = [
+            fascicoli.aggiungi_documento(
+                fid, f"Allegato {numero}.pdf", TipoDocumento.ALLEGATO, pdf_testo(f"Allegato {numero}"),
+            )
+            for numero in range(1, 8)
+        ]
     base = f"/api/v1/ui/amministrativo/fascicoli/{fid}"
 
     with app.test_client() as client:
@@ -661,9 +669,10 @@ def test_lex_pacchetto_pat_vincola_lo_zip_alla_selezione_verificata(tmp_path):
 
         comando = f"Scarica il pacchetto di deposito PAT del fascicolo ID {fid}"
         risposta = lex(comando)
-        assert "3 documenti selezionati" in risposta["answer"]
+        assert "10 documenti selezionati" in risposta["answer"]
+        assert "L’elenco completo è nella scheda Documenti e nell’indice dello ZIP" in risposta["answer"]
         *documenti, collegamenti = risposta["lex_unified_chat"]["renderer_blocks"]
-        assert len(documenti) == 3
+        assert len(documenti) == 8
         href = collegamenti["items"][0]["href"]
         assert href.startswith(f"{base}/pacchetto?revisione=")
         zip_nativo = client.get(href, headers=H)
@@ -671,9 +680,9 @@ def test_lex_pacchetto_pat_vincola_lo_zip_alla_selezione_verificata(tmp_path):
         with zipfile.ZipFile(io.BytesIO(zip_nativo.data)) as contenuto:
             impronte = {hashlib.sha256(contenuto.read(nome)).hexdigest() for nome in contenuto.namelist()
                        if nome != "Indice deposito.csv"}
-            assert impronte == {doc.hash_sha256 for doc in docs.values()}
+            assert impronte == {doc.hash_sha256 for doc in [*docs.values(), *allegati]}
 
-        for doc in docs.values():
+        for doc in [*docs.values(), *allegati]:
             assert client.post(f"{base}/documenti/{doc.id}", headers=H, json={"ruolo": "escludi"}).status_code == 200
         assert client.get(href, headers=H).status_code == 409
         assert "Nessun documento è selezionato" in lex(comando)["answer"]

@@ -19,7 +19,7 @@ _RICHIESTA = re.compile(
     re.I,
 )
 _EXCEL_PARTI = re.compile(
-    r"\s*(?:prepara(?:mi)?|scarica|esporta)\s+(?:il )?(?:foglio )?(?:excel|xlsx)"
+    r"\s*(?:prepara(?:mi)?|scarica|esporta)\s+(?:il |l['’])?(?:foglio )?(?:excel|xlsx)"
     r"\s+(?:(?:dei|delle|per i|per le) )?(ricorrenti|resistenti|controinteressati)"
     r"\s+(?:pat|formweb)\s+del fascicolo\s+(.+?)\s*[?!]?\s*$",
     re.I,

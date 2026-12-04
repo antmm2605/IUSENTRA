@@ -305,8 +305,10 @@ def test_apertura_fascicolo_amministrativo_imposta_il_procedimento(tmp_path):
 def test_ricorso_gia_depositato_dati_letti_e_deposito_registrato(tmp_path, monkeypatch):
     """Fascicolo senza ufficio né NRG: sede e NRG arrivano dall'archivio delle letture, nessun documento riletto."""
     from types import SimpleNamespace
+    from urllib.parse import parse_qs, urlsplit
     from flask import g, request
 
+    from lex.http_depositi_portale import depositi_portale_http_payload
     from lex.http_panoramica_pat_ptt import panoramica_pat_ptt_http_payload
     from pct.registro_letture.fatti_repository import Fatto
     from web.services import archivio_letture_runtime
@@ -316,7 +318,8 @@ def test_ricorso_gia_depositato_dati_letti_e_deposito_registrato(tmp_path, monke
     @app.post("/api/v1/ui/test-lex-dati-rilevati")
     def lex_dati_rilevati():
         g.utente_corrente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda _: True)
-        return panoramica_pat_ptt_http_payload(request.get_json()["question"])
+        domanda = request.get_json()["question"]
+        return panoramica_pat_ptt_http_payload(domanda) or depositi_portale_http_payload(domanda)
 
     with app.app_context():
         gf = app.extensions["core_runtime"]["get_fascicoli"]()
@@ -359,6 +362,12 @@ def test_ricorso_gia_depositato_dati_letti_e_deposito_registrato(tmp_path, monke
         def lex(question):
             return client.post("/api/v1/ui/test-lex-dati-rilevati", headers=H, json={"question": question}).get_json()
 
+        dai_dati = f"Usa i dati letti Formweb nel fascicolo ID {fid}"
+        guidata = lex(dai_dati)
+        azione = guidata["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]
+        parametri = parse_qs(urlsplit(azione["href"]).query)
+        assert parametri["lex_letti"] == [revisione]
+        assert "Verifica i valori e le fonti" in guidata["answer"]
         lettura = lex(f"Mostra i dati rilevati Formweb del fascicolo ID {fid}")
         scheda, *valori = lettura["lex_unified_chat"]["renderer_blocks"]
         assert any({"label": "Documenti", "value": "Sentenza.PDF"} in voce["fields"] for voce in valori)
@@ -370,6 +379,7 @@ def test_ricorso_gia_depositato_dati_letti_e_deposito_registrato(tmp_path, monke
         assert "non è più disponibile" in lex(comando)["answer"]
         assert client.post(url, headers=H, json={"revisioneLetti": revisione}).status_code == 409
         assert confermato["procedimento"]["nrg"] == "202510549" and "nrg" not in confermato["letti"]
+        assert "Non risultano dati PAT da confermare" in lex(dai_dati)["answer"]
         registrato = client.post(f"{base}/depositi", headers=H, json={"tipo": "ricorso", "stato": "depositato", "note": "depositato prima di IUSENTRA"})
         assert registrato.status_code == 200
         quadro = client.get(base, headers=H).get_json()
@@ -531,12 +541,18 @@ def test_lex_formweb_prepara_scheda_excel_e_pacchetto(tmp_path):
             return lex(comando)
 
         assert "Classificazione della parte salvata" in conferma_ruolo("escludi")["answer"]
+        elenco_excel = f"Scarica l’Excel dei resistenti Formweb del fascicolo ID {fid}"
+        assert "Non risultano resistenti" in lex(elenco_excel)["answer"]
         assert client.get(excel, headers=H).status_code == 409
         assert len(apri("parti")) == 3  # riepilogo e due parti
         assert "Classificazione della parte salvata" in conferma_ruolo("resistente")["answer"]
         parti_aggiornate, *_ = apri("parti")
         url = next(a["href"] for a in parti_aggiornate["actions"] if "/excel-parti/resistente?" in a.get("href", ""))
         assert excel_parti.leggi(client.get(url, headers=H).data)[1][-1] == "Comune di Palmi"
+        esito_excel = lex(elenco_excel)
+        fonte_excel = esito_excel["lex_unified_chat"]["renderer_blocks"][-1]
+        accesso = next(azione["href"] for azione in fonte_excel["items"] if azione["label"] == "Scarica Excel resistenti")
+        assert accesso == url
 
         procedimento = f"Aggiorna il procedimento Formweb del fascicolo ID {fid} con dati "
         assert "NRG di 9 cifre" in lex(procedimento + '{"nrg":"12"}')["answer"]

@@ -2580,6 +2580,15 @@ def test_assistente_registra_movimento_manual_prima_nota(tmp_path: Path):
             return client.post("/api/assistente/context", json={"question": testo}).get_json()
 
         domanda = 'Registra un incasso in Prima nota di 45,50 euro il 2026-10-21 categoria "onorari" causale "Prova Lex"'
+        for non_valida, atteso in (
+            (domanda.replace("45,50", "0,00"), "importo positivo"),
+            (domanda.replace("2026-10-21", "31/02/2026"), "data valida"),
+            (domanda.replace('"onorari"', '"categoria inesistente"'), "Valore di categoria assente"),
+            (domanda + ' causale "Duplicata"', "ciascun campo una sola volta"),
+            (domanda + ' campo sconosciuto "Valore"', "Indica importo e data"),
+        ):
+            assert atteso in chat(non_valida)["answer"]
+        assert not client.get("/api/v1/ui/prima-nota").get_json()["movimenti"]
         proposta = chat(domanda)
         assert not client.get("/api/v1/ui/prima-nota").get_json()["movimenti"]
         azioni = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"]

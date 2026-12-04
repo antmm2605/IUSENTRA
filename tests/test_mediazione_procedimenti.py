@@ -441,7 +441,7 @@ def test_lex_documenti_mediazione_filtra_verbali_e_rispetta_appartenenza(procedu
         "incontri": [{"data_ora": "2026-12-10T09:30", "verbale_documento": "VERBALE"}],
     }, ids)
     record["moduli_organismo"] = [{"documento": "MODULO", "copie_compilate": ["COMPILATO"]}]
-    repo.salva(pratica.id, "", 0, record, "avvocato")
+    procedimento_id = repo.salva(pratica.id, "", 0, record, "avvocato")
     repo.salva(pratica.id, "", 0, normalizza({
         "titolo": "Altra mediazione", "protocollo": "MED-22", "allegati_documenti": ["ALTRO"],
     }, ids), "avvocato")
@@ -466,6 +466,24 @@ def test_lex_documenti_mediazione_filtra_verbali_e_rispetta_appartenenza(procedu
         ):
             risposta = mediazione_fascicolo_http_payload(domanda.replace("documenti collegati", tema), pratica.id)
             assert {scheda["title"]: scheda["subtitle"] for scheda in risposta["lex_unified_chat"]["renderer_blocks"][:-1]} == attesi
+
+        ulteriori = [f"FILE-{n}" for n in range(1, 10)]
+        pratica.documenti.extend(SimpleNamespace(id=did, nome=f"{did}.pdf") for did in ulteriori)
+        record["allegati_documenti"].extend(ulteriori)
+        repo.salva(pratica.id, procedimento_id, 1, record, "avvocato")
+        prima = mediazione_fascicolo_http_payload(domanda.replace("documenti collegati", "allegati"), pratica.id)
+        assert "Pagina 1 di 2" in prima["answer"]
+        schede = prima["lex_unified_chat"]["renderer_blocks"]
+        assert [scheda["title"] for scheda in schede[:-1]] == ["VERBALE.pdf", *[f"FILE-{n}.pdf" for n in range(1, 8)]]
+        avanti = schede[-1]["items"][-1]
+        assert avanti["label"] == "Pagina successiva"
+        seconda = mediazione_fascicolo_http_payload(avanti["prompt"])
+        assert "Pagina 2 di 2" in seconda["answer"]
+        schede = seconda["lex_unified_chat"]["renderer_blocks"]
+        assert [scheda["title"] for scheda in schede[:-1]] == ["FILE-8.pdf", "FILE-9.pdf"]
+        assert schede[-1]["items"][-1]["label"] == "Pagina precedente"
+        pagina_assente = mediazione_fascicolo_http_payload(avanti["prompt"].replace("pagina 2", "pagina 3"))
+        assert "Ultima pagina dei documenti disponibili 2" in pagina_assente["answer"]
 
 
 def test_lex_collega_documento_mediazione_dal_fascicolo_senza_sovrascrivere(procedure, monkeypatch):

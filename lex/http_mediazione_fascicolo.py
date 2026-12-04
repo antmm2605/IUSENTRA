@@ -52,7 +52,8 @@ _DOCUMENTI = re.compile(
     r"(?P<tipo>documenti(?: collegati| di proroga)?|verbale|verbali|ricevuta(?: di deposito| di pagamento)?"
     r"|allegati|accordo(?: sottoscritto)?|ordinanza|delega|istanza|moduli(?: dell['’]organismo)?)"
     rf"\s+(?:della|di) mediazione(?:\s+(?P<procedimento>{_CITAZIONE}))?"
-    r"\s+(?:del fascicolo|della pratica)(?:\s+(?P<fascicolo>.+?))?\s*[.!?]?\s*$",
+    r"\s+(?:del fascicolo|della pratica)(?:\s+(?!pagina\s+[1-9]\d{0,4}\s*[.!?]?\s*$)(?P<fascicolo>.+?))?"
+    r"(?:\s+pagina (?P<pagina>[1-9]\d{0,4}))?\s*[.!?]?\s*$",
     re.I,
 )
 
@@ -833,26 +834,43 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
             return risposta("Più procedimenti corrispondono. Indica il titolo, il protocollo o l’ID della mediazione tra virgolette.")
         procedimento = procedimenti[0]
         per_id = {str(doc.id): doc for doc in fascicolo.documenti}
-        blocchi_documenti = []
-        for identificativo, etichette in _documenti_procedimento(procedimento, normalize_text(documenti["tipo"])).items():
-            if documento := per_id.get(identificativo):
-                did = quote(identificativo, safe="")
-                base = f"/fascicoli/{fid}/documenti/{did}"
-                blocchi_documenti.append({
-                    "type": "client_card", "title": documento.nome, "subtitle": " · ".join(etichette),
-                    "actions": [
-                        {"label": "Apri documento", "href": f"{base}/visualizza"},
-                        {"label": "Scarica documento", "href": f"{base}/scarica"},
-                    ],
-                })
+        tipo_documento = documenti["tipo"]
+        riferimenti = [
+            (identificativo, etichette) for identificativo, etichette in
+            _documenti_procedimento(procedimento, normalize_text(tipo_documento)).items()
+            if identificativo in per_id
+        ]
         parametri = urlencode({"fascicolo": fascicolo.id, "procedimento": procedimento["id"]})
-        fonte = {"type": "actions", "title": "Fonte", "items": [
-            {"label": "Apri procedimento di mediazione", "href": f"/fascicoli/{fid}#mediazione?{parametri}"},
-        ]}
-        if not blocchi_documenti:
+        azioni = [{"label": "Apri procedimento di mediazione", "href": f"/fascicoli/{fid}#mediazione?{parametri}"}]
+        fonte = {"type": "actions", "title": "Fonte", "items": azioni}
+        if not riferimenti:
             return risposta("Non risultano documenti collegati corrispondenti nel procedimento.", [fonte])
+        pagina = int(documenti["pagina"] or 1)
+        per_pagina = 8
+        pagine = (len(riferimenti) + per_pagina - 1) // per_pagina
+        if pagina > pagine:
+            return risposta(f"Ultima pagina dei documenti disponibili {pagine}.", [fonte])
+        comando = f"Mostra {tipo_documento} della mediazione «{procedimento['id']}» del fascicolo ID {fascicolo.id}"
+        for etichetta, numero in (("Pagina precedente", pagina - 1), ("Pagina successiva", pagina + 1)):
+            if 1 <= numero <= pagine:
+                azioni.append({"label": etichetta, "prompt": f"{comando} pagina {numero}"})
+        offset = (pagina - 1) * per_pagina
+        blocchi_documenti = []
+        for identificativo, etichette in riferimenti[offset:offset + per_pagina]:
+            did = quote(identificativo, safe="")
+            base = f"/fascicoli/{fid}/documenti/{did}"
+            blocchi_documenti.append({
+                "type": "client_card", "title": per_id[identificativo].nome, "subtitle": " · ".join(etichette),
+                "actions": [
+                    {"label": "Apri documento", "href": f"{base}/visualizza"},
+                    {"label": "Scarica documento", "href": f"{base}/scarica"},
+                ],
+            })
         titolo = procedimento.get("titolo") or "Mediazione"
-        return risposta(f"Documenti collegati a «{titolo}».", [*blocchi_documenti, fonte])
+        testo = f"Documenti collegati a «{titolo}»."
+        if pagine > 1:
+            testo += f" Pagina {pagina} di {pagine}."
+        return risposta(testo, [*blocchi_documenti, fonte])
 
     if bozza_pdf:
         if len(procedimenti) != 1:

@@ -482,6 +482,23 @@ def test_modelli_d_atto(monkeypatch):
     assert altre_fonti.cerca_modelli(leggi_domanda("Cassazione")) == []
 
 
+
+def test_ricerca_unica_segnala_catalogo_modelli_in_preparazione(monkeypatch):
+    from lex.ricerca_unica import cerca
+
+    def modelli_in_preparazione(*args, **kwargs):
+        raise altre_fonti.ModelliInPreparazione()
+
+    monkeypatch.setattr(altre_fonti, "cerca_modelli", modelli_in_preparazione)
+    monkeypatch.setattr(altre_fonti, "cerca_schede", lambda *args, **kwargs: [])
+    esito = cerca("decreto ingiuntivo", ["modelli", "schede"], config={}, tempo=10)
+
+    assert esito["gruppi"]["modelli"]["stato"] == "in_preparazione"
+    assert esito["gruppi"]["modelli"]["risultati"] == []
+    assert esito["gruppi"]["modelli"]["avvisi"]
+    assert esito["gruppi"]["schede"]["stato"] == "ok"
+
+
 def test_modelli_in_preparazione_e_caricamento(monkeypatch):
     from web.services import schede_fonti_runtime
 

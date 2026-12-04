@@ -51,6 +51,7 @@ def filtri_ricerca_email(match: re.Match[str], *, lettura_multipla: bool = False
     pagina = int(pagina_raw or 1)
     campo = (campo or "").casefold()
     stato = "" if not lettura else "NON_LETTA" if lettura.casefold().startswith("non ") else "LETTA"
+    cartella_esplicita = bool(cartella)
     cartella = (cartella or ("INBOX" if lettura_multipla else "TUTTE")).upper()
     if cartella == "RICEVUTE":
         cartella = "INBOX"
@@ -66,8 +67,10 @@ def filtri_ricerca_email(match: re.Match[str], *, lettura_multipla: bool = False
         "pst": "1" if solo_pst else "", "collegate": "1" if solo_collegate else "",
         "da_presidiare": "1" if solo_da_presidiare else "", "stato_pct": esito_pct,
     }
-    if lettura_multipla and not any(valore for chiave, valore in filtri.items() if chiave != "cartella"):
-        raise ValueError("Indica almeno un criterio per selezionare i messaggi nella posta in arrivo.")
+    if lettura_multipla and not cartella_esplicita and not any(
+        valore for chiave, valore in filtri.items() if chiave != "cartella"
+    ):
+        raise ValueError("Indica almeno un criterio o scrivi «nella posta in arrivo» per selezionare l’intera cartella.")
     return ordinaria, pagina, filtri
 
 

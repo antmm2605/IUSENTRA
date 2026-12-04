@@ -457,6 +457,18 @@ def test_lex_operazioni_multiple_posta_passano_dal_servizio_nativo(tmp_path):
         assert "53" in chiedi(conferma_ordinaria)["answer"]
         assert all(gestore_ordinaria.get_readonly(identificativo).stato == "LETTA" for identificativo in ids_ordinaria)
         assert gestore_ordinaria.get_readonly("FUORI_DATA").stato == "NON_LETTA"
+        gestore_ordinaria.aggiungi(EmailRicevuta(
+            id="INVIATO", oggetto="Email inviata", cartella=CartellaEmail.INVIATI,
+        ))
+        tutta_la_posta = "Segna come lette tutte le email ordinarie nella posta in arrivo"
+        blocchi_tutta_la_posta = chiedi(tutta_la_posta)["lex_unified_chat"]["renderer_blocks"]
+        assert {"label": "Cartella", "value": "Posta in arrivo"} in blocchi_tutta_la_posta[0]["fields"]
+        assert {"label": "Messaggi selezionati", "value": "54"} in blocchi_tutta_la_posta[0]["fields"]
+        assert gestore_ordinaria.get_readonly("FUORI_DATA").stato == "NON_LETTA"
+        conferma_tutto = blocchi_tutta_la_posta[-1]["items"][0]["prompt"]
+        assert "1 messaggio" in chiedi(conferma_tutto)["answer"]
+        assert gestore_ordinaria.get_readonly("FUORI_DATA").stato == "LETTA"
+        assert gestore_ordinaria.get_readonly("INVIATO").stato == "NON_LETTA"
         assert sql_mailbox(pec_path).get_readonly("A1").stato == "NON_LETTA"
         comando = azione("Segna come letti i messaggi PEC id A1, A2")
         assert sql_mailbox(pec_path).get_readonly("A1").stato == "NON_LETTA"

@@ -99,7 +99,10 @@ def operazioni_multiple_posta_http_payload(question: str) -> dict | None:
             casella = filtrata["casella"]
             if casella.casefold() == "posta ordinaria":
                 casella = "email ordinaria"
-            ricerca = _RICERCA_EMAIL.fullmatch(f"Cerca {casella}{filtrata['criteri'].rstrip('.!?')}")
+            criteri_utente = filtrata["criteri"].strip().rstrip(".!?").strip()
+            if criteri_utente.casefold() == "nella posta in arrivo":
+                criteri_utente = "cartella inbox"
+            ricerca = _RICERCA_EMAIL.fullmatch(f"Cerca {casella} {criteri_utente}")
             if not ricerca:
                 return risposta("Indica i filtri della ricerca nella posta in arrivo.")
             try:
@@ -108,7 +111,7 @@ def operazioni_multiple_posta_http_payload(question: str) -> dict | None:
                 return risposta(str(exc))
             canale = "ordinaria" if ordinaria else "pec"
             azione, ids = "read", []
-            filtri = {chiave: valore for chiave, valore in criteri.items() if valore and chiave != "cartella"}
+            filtri = {chiave: valore for chiave, valore in criteri.items() if valore}
         else:
             verbo, casella, lista = proposta.groups()
             verbo = verbo.casefold()
@@ -189,14 +192,16 @@ def operazioni_multiple_posta_http_payload(question: str) -> dict | None:
         campi = [("Operazione", _ETICHETTE[azione]), ("Messaggi selezionati", str(len(ids)))]
         if filtri:
             etichette = {
-                "oggetto": "Oggetto", "mittente": "Mittente", "q": "Testo", "stato": "Lettura",
+                "cartella": "Cartella", "oggetto": "Oggetto", "mittente": "Mittente", "q": "Testo", "stato": "Lettura",
                 "con_allegati": "Con allegati", "data_da": "Dal", "data_a": "Al", "pst": "Solo PEC/PST",
                 "collegate": "Con auto-esiti registrati", "da_presidiare": "Da presidiare", "stato_pct": "Esito PCT",
             }
             flag = {"con_allegati", "pst", "collegate", "da_presidiare"}
             valori_lettura = {"LETTA": "Letta", "NON_LETTA": "Non letta"}
             for chiave, valore in filtri.items():
-                if chiave in flag:
+                if chiave == "cartella":
+                    valore = "Posta in arrivo"
+                elif chiave in flag:
                     valore = "Sì"
                 elif chiave == "stato":
                     valore = valori_lettura[valore]

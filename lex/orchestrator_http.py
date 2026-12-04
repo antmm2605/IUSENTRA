@@ -1377,6 +1377,7 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
             nome, numero, anno, _, ufficio, registro, subprocedimento = identificata
             return sentenza_cliente_http_payload(
                 question, nome, numero, anno, False, ufficio, registro, subprocedimento, pagina_richiesta=pagina,
+                solo_allegati=richiesta_sentenze_allegate(domanda_sentenza, domanda_anteriore),
             )
         from .formatting.ui_payloads import direct_answer_payload
 

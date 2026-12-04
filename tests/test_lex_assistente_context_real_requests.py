@@ -4227,6 +4227,38 @@ def test_assistente_sentenza_stesso_rg_e_ufficio_sceglie_registro(tmp_path: Path
         assert precisa["query_type"] == "verifica_polisweb"
         assert consultazioni == [documenti["LAVORO"][2]]
 
+        from pct.clienti import TipoCliente
+
+        omonimo = GestioneClienti(db_path=paths["CLIENTI_DB"], studio_db=db).nuovo(
+            TipoCliente.PERSONA_FISICA, nome="Marco", cognome="Moscato", codice_fiscale="MSCMRC81A01H501C",
+        )
+        riferimenti = "del cliente Marco Moscato RG 91/2026 registro Lavoro; subprocedimento 2 presso Tribunale di Palmi"
+        ambigua = chiedi("Mostra la sentenza " + riferimenti)
+        [scelte] = ambigua["lex_unified_chat"]["renderer_blocks"]
+        assert scelte["title"] == "Scegli il cliente"
+        assert len(scelte["items"]) == 2
+        scelta = next(voce["prompt"] for voce in scelte["items"] if f"ID {cliente.id} " in voce["prompt"])
+        esclusa = next(voce["prompt"] for voce in scelte["items"] if f"ID {omonimo.id} " in voce["prompt"])
+        result = chiedi(scelta)
+        [pdf_cliente] = [blocco for blocco in result["lex_unified_chat"]["renderer_blocks"] if blocco["type"] == "sentenza_pdf"]
+        assert client.get(pdf_cliente["href"]).data == documenti["LAVORO"][1]
+        con_cf = chiedi("Mostra la sentenza " + riferimenti.replace("Marco Moscato", f"codice fiscale {cliente.codice_fiscale}"))
+        assert con_cf["riferimento_sentenza"] == result["riferimento_sentenza"]
+        assert "Nessun fascicolo visibile" in chiedi(esclusa)["answer"]
+
+        pagina_ambigua = chiedi("Apri pagina 1 della sentenza " + riferimenti)
+        [scelte_pagina] = pagina_ambigua["lex_unified_chat"]["renderer_blocks"]
+        pagina = next(voce["prompt"] for voce in scelte_pagina["items"] if f"ID {cliente.id} " in voce["prompt"])
+        confermata = chiedi(pagina)
+        [pdf_pagina] = [blocco for blocco in confermata["lex_unified_chat"]["renderer_blocks"] if blocco["type"] == "sentenza_pdf"]
+        assert pdf_pagina["href"] == pdf_cliente["href"] + "#page=1"
+
+        riscontro = chiedi("Verifica la sentenza " + riferimenti + " con PolisWeb")
+        [scelte_verifica] = riscontro["lex_unified_chat"]["renderer_blocks"]
+        assert all(voce["prompt"].startswith("Verifica la sentenza del cliente ID ")
+                   and voce["prompt"].endswith(" con PolisWeb") for voce in scelte_verifica["items"])
+        assert consultazioni == [documenti["LAVORO"][2]]
+
 
 def test_assistente_buste_polisweb_mostra_metadati_e_documenti_per_busta(tmp_path: Path):
     from hashlib import sha256

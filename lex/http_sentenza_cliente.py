@@ -568,6 +568,15 @@ def sentenza_cliente_http_payload(
         return risposta("Il profilo attivo non consente di consultare le sentenze dei fascicoli.")
     sezione = sezione or richiesta_sezione_sentenza(question)
     scarica = scarica or richiesta_download_sentenza(question)
+    operazione = "Sintetizza la" if sintesi else "Mostra la"
+    if scarica:
+        operazione = "Scarica la"
+    if sezione:
+        operazione = f"Mostra {_FORMULE_SEZIONI[sezione][1]} della"
+    oggetto = "sentenza allegata" if solo_allegati else "sentenza"
+    qualificatori = (f"; registro {registro}" if registro else "")
+    if subprocedimento:
+        qualificatori += f"; subprocedimento {subprocedimento}"
     fonte = None
     try:
         gestore = get_fascicoli()
@@ -594,7 +603,18 @@ def sentenza_cliente_http_payload(
             clienti = loader_clienti_visibili(get_clienti)().tutti(stato=None)
             candidati = clienti_per_riferimento(list(clienti), normalize_text(nome))
             if len(candidati) > 1:
-                return risposta("Più schede cliente visibili corrispondono. Indica il codice fiscale o l’ID della scheda.")
+                sede = f" presso {ufficio}" if ufficio else ""
+                apertura = f"{operazione} {oggetto}"
+                if pagina_richiesta:
+                    apertura = f"Mostra la pagina {pagina_richiesta} della {oggetto}"
+                azioni = [{
+                    "label": f"{candidato.nome_completo} · ID {candidato.id}",
+                    "prompt": f"{apertura} del cliente ID {candidato.id} RG {numero}/{anno}{sede}{qualificatori}",
+                } for candidato in candidati[:_SENTENZE_PER_PAGINA]]
+                testo = "Più schede cliente visibili corrispondono. Scegli la scheda oppure indica il codice fiscale o l’ID."
+                if len(candidati) > len(azioni):
+                    testo += f" Sono mostrate {len(azioni)} delle {len(candidati)} schede corrispondenti."
+                return risposta(testo, [{"type": "actions", "title": "Scegli il cliente", "items": azioni}])
             if not candidati or not cliente_visibile(candidati[0].id):
                 return risposta("Non ho trovato una scheda cliente visibile con questo riferimento.")
             cliente = candidati[0]
@@ -607,20 +627,11 @@ def sentenza_cliente_http_payload(
             if not corrispondenti:
                 return risposta(f"Nessun fascicolo visibile per RG {numero}/{anno} corrisponde al registro o al subprocedimento indicato.")
         if len(corrispondenti) > 1:
-            operazione = "Sintetizza la" if sintesi else "Mostra la"
-            if scarica:
-                operazione = "Scarica la"
-            if sezione:
-                operazione = f"Mostra {_FORMULE_SEZIONI[sezione][1]} della"
-            oggetto = "sentenza allegata" if solo_allegati else "sentenza"
             blocchi = []
             if not ufficio:
                 uffici = sorted({f.tribunale or f.codice_ufficio_portale for f in corrispondenti
                                  if f.tribunale or f.codice_ufficio_portale})
                 azioni = []
-                qualificatori = (f"; registro {registro}" if registro else "")
-                if subprocedimento:
-                    qualificatori += f"; subprocedimento {subprocedimento}"
                 for sede in uffici:
                     _, esatti = _fascicoli_per_rg(corrispondenti, numero, anno, sede)
                     if len(esatti) == 1:

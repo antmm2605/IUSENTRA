@@ -269,7 +269,11 @@ def test_lex_condivide_e_revoca_tramite_le_rotte_native(tmp_path: Path, monkeypa
         proposta = chiedi(revoca_link)
         with app.app_context():
             assert app.extensions["core_runtime"]["get_condivisioni"]().verifica_link_temporaneo(token) is not None
-        assert "Link temporaneo revocato" in json.dumps(chiedi(conferma(proposta)))
+        [azione] = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"]
+        assert azione["kind"] == "mutation" and azione["requires_confirmation"]
+        conferma_link = azione["prompt"]
+        assert "Link temporaneo revocato" in chiedi(conferma_link)["answer"]
+        assert "non è più disponibile" in chiedi(conferma_link)["answer"]
         assert link_temporaneo.id not in json.dumps(chiedi("Mostra i link temporanei attivi"))
         with app.app_context():
             assert app.extensions["core_runtime"]["get_condivisioni"]().verifica_link_temporaneo(token) is None

@@ -95,7 +95,10 @@ def revoca_link_cartella_http_payload(question: str) -> dict | None:
                 ("ID cartella", cid), ("ID link", ident), ("Ruolo", link["roleLabel"]),
                 ("Scadenza", link["expiresLabel"]), ("Descrizione", link["description"]),
             ]),
-        ], [{"label": "Conferma revoca link", "prompt": f"Conferma revoca link cartella {nonce}"}])
+        ], [{
+            "label": "Conferma revoca link", "kind": "mutation", "requires_confirmation": True,
+            "prompt": f"Conferma revoca link cartella {nonce}",
+        }])
     except Exception:
         current_app.logger.exception("Revoca Lex del link temporaneo non riuscita")
         return risposta("Operazione interrotta. Verifica lo stato del link prima di riprovare.")

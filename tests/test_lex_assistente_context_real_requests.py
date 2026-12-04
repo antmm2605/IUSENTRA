@@ -4665,6 +4665,35 @@ def test_lex_elenca_e_apre_solo_sentenza_eml_con_rg_e_ufficio_coincidenti(tmp_pa
         assert "rigetta la domanda" not in testo
         assert "Ultima pagina" in chiedi(elenco + " pagina 3")["answer"]
 
+        from pct.email_client import EmailRicevuta
+        from web.services.email_storage_runtime import create_email_mailbox
+
+        pdf_pec = pdf_sentenza("Palmi", "La domanda depositata via PEC è accolta")
+        with app.app_context():
+            casella = create_email_mailbox(paths["EMAIL_CASELLA_DB"])
+            for messaggio_id, nome, dati in (
+                ("pec-esatta", "Sentenza PEC.pdf", pdf_pec),
+                ("pec-duplicata", "Sentenza PEC duplicata.pdf", pdf_pec),
+                ("pec-errata", errato, pdf_sentenza("Reggio Calabria", "Rigetta la domanda")),
+            ):
+                allegato = casella._salva_allegato(messaggio_id, nome, dati)
+                casella._carica()[messaggio_id] = EmailRicevuta(
+                    id=messaggio_id, allegati=[{**allegato, "nome": nome, "size": len(dati), "mime": "application/pdf"}],
+                    mittente="cancelleria@giustiziacert.test", oggetto="Sentenza depositata RG 23/2026",
+                    data="2026-12-01T12:00:00+01:00",
+                )
+            casella._salva()
+
+        seconda_con_pec = chiedi(elenco + " pagina 2")
+        schede = seconda_con_pec["lex_unified_chat"]["renderer_blocks"]
+        dalla_pec, = [voce for voce in schede if voce.get("title", "").startswith("Sentenza PEC")]
+        assert {voce["label"]: voce["value"] for voce in dalla_pec["fields"]}["Provenienza"] == "PEC"
+        azione = next(voce for voce in dalla_pec["actions"] if voce["label"] == "Mostra il PDF")
+        leggi = chiedi(azione["prompt"])
+        pdf = next(voce for voce in leggi["lex_unified_chat"]["renderer_blocks"] if voce["type"] == "sentenza_pdf")
+        assert client.get(pdf["href"]).data == pdf_pec
+        assert errato not in repr(seconda_con_pec)
+
         elenco_archivio = f"Elenca le sentenze archiviate del fascicolo ID {fascicolo.id}"
         assert "Non risultano sentenze archiviate" in chiedi(elenco_archivio)["answer"]
         for nome, documento in validi.items():

@@ -3291,7 +3291,7 @@ def test_lex_apre_il_foglio_bianco_sul_fascicolo_indicato(tmp_path: Path, monkey
         assert "non consente di aprire la bozza in modifica" in chat(comando)["answer"]
 
 
-def test_lex_legge_anteprima_ics_e_importa_solo_eventi_confermati(tmp_path: Path):
+def test_lex_legge_anteprima_ics_e_importa_solo_eventi_confermati(tmp_path: Path, monkeypatch):
     import base64
     from hashlib import sha256
 
@@ -3336,6 +3336,9 @@ def test_lex_legge_anteprima_ics_e_importa_solo_eventi_confermati(tmp_path: Path
         assert [b["title"] for b in seconda if b["type"] == "client_card"] == ["Evento di prova 09"]
         assert {evento.id for evento in appuntamenti()} == prima_id
 
+        assert "Pagina non disponibile" in chat(comando + " pagina 3")["answer"]
+        assert "originale non è disponibile" in chat(comando, b"")["answer"]
+        assert "non appartengono al file" in chat(f"Importa gli eventi 2, 10 del file ICS ID {identificativo}")["answer"]
         richiesta = f"Importa gli eventi 2, 9 del file ICS ID {identificativo}"
         proposta_importazione = chat(richiesta)
         assert proposta_importazione["query_type"] == "importazione_eventi_ics"
@@ -3369,6 +3372,14 @@ def test_lex_legge_anteprima_ics_e_importa_solo_eventi_confermati(tmp_path: Path
         assert client.get(creato["url"]).status_code == 200
         assert {voce.titolo for voce in appuntamenti()} >= {"Impegno sovrapposto", "Evento di prova 03"}
         assert "Evento di prova 01" not in {voce.titolo for voce in appuntamenti()}
+
+        permesso = type(admin).ha_permesso
+        monkeypatch.setattr(
+            type(admin), "ha_permesso", lambda utente, scope: scope != "agenda.scrivi" and permesso(utente, scope),
+        )
+        sola_lettura = chat(comando)["lex_unified_chat"]["renderer_blocks"][-1]
+        assert [azione["label"] for azione in sola_lettura["items"]] == ["Pagina successiva"]
+        assert "non consente di importare" in chat(richiesta)["answer"]
 
 
 def test_lex_apre_agenda_da_stampare_con_vista_data_e_ricerca(tmp_path: Path):

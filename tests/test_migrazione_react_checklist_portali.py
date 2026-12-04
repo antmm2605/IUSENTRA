@@ -159,6 +159,18 @@ def test_lex_pagina_esiti_predeposito_senza_rieseguire(monkeypatch):
             assert voce["title"] == atteso
         assert esecuzioni == [fascicolo.id]
 
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope in {"fascicoli.leggi", "telematico.leggi"})
+        assert "permesso di scrittura" in lex.checklist_deposito_http_payload(
+            f"Esegui il check predeposito del fascicolo {fascicolo.id}",
+        )["answer"]
+        assert "non riporta voci" in lex.checklist_deposito_http_payload(
+            f"Mostra i documenti richiesti del fascicolo {fascicolo.id}",
+        )["answer"]
+        assert "disponibili in 2 pagine" in lex.checklist_deposito_http_payload(
+            f"Mostra il check predeposito del fascicolo {fascicolo.id} pagina 3",
+        )["answer"]
+        assert esecuzioni == [fascicolo.id]
+
 
 def test_lex_dai_documenti_richiesti_apre_la_validazione_del_requisito():
     from lex.http_checklist_deposito import _scheda_voce

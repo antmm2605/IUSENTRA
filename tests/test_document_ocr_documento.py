@@ -713,16 +713,23 @@ def test_lex_e_pannello_ocr_ritrovano_un_documento_oltre_il_limite(monkeypatch, 
     documenti = [_Documento(f"d{i}", f"Atto {i}.pdf") for i in range(sorgente_fascicolo.MAX_DOCUMENTI_ELENCO)]
     percorso = tmp_path / "allegato.pdf"
     percorso.write_bytes(_pdf_con_testo())
-    gestore = _Gestore([*documenti, _Documento("oltre", "Allegato.pdf")], {"oltre": percorso})
+    gestore = _Gestore([*documenti, _Documento("oltre", "Allegato.pdf"), _Documento("foglio", "Dati.xlsx")],
+                       {"oltre": percorso})
     fascicolo = gestore.get("F1")
     fascicolo.id, fascicolo.id_cliente, fascicolo.titolo = "F1", "", "Pratica OCR"
     monkeypatch.setattr(helpers, "get_fascicoli", lambda: gestore)
     app = _app(monkeypatch, gestore)
     with app.test_request_context():
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "fascicoli.leggi")
-        risposta = riconoscimento_testo_http_payload("Riconosci il testo del documento ID oltre", "F1")
+        comando = "Riconosci il testo del documento ID oltre"
+        assert "un solo fascicolo visibile" in riconoscimento_testo_http_payload(comando, "inesistente")["answer"]
+        assert "un solo documento" in riconoscimento_testo_http_payload(comando.replace("oltre", "mancante"), "F1")["answer"]
+        assert "non è disponibile nell’elenco" in riconoscimento_testo_http_payload(comando.replace("oltre", "foglio"), "F1")["answer"]
+        risposta = riconoscimento_testo_http_payload(comando, "F1")
         scheda, = risposta["lex_unified_chat"]["renderer_blocks"]
         selezionato, = parse_qs(urlsplit(scheda["actions"][0]["href"]).query)["ocr_documento"]
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
+        assert "Il profilo attivo non consente" in riconoscimento_testo_http_payload(comando, "F1")["answer"]
 
     client = app.test_client()
     url = "/api/v1/ui/document-tools/fascicoli/F1/documenti-riconoscibili"

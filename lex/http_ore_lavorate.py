@@ -16,9 +16,18 @@ _INIZIO = re.compile(
     re.I,
 )
 _DATA = r"\d{4}-\d{2}-\d{2}|\d{1,2}/\d{1,2}/\d{4}"
-_PERIODO = re.compile(rf"\s+(?:(oggi|ieri|questa settimana|questo mese)|dal\s+({_DATA})\s+al\s+({_DATA}))$", re.I)
+_PERIODO = re.compile(
+    rf"\s+(?:(?P<relativo>oggi|ieri|questa settimana|questo mese)"
+    rf"|dal\s+(?P<dal>{_DATA})(?:\s+al\s+(?P<al>{_DATA}))?"
+    rf"|(?:fino\s+)?al\s+(?P<fino_al>{_DATA})|il\s+(?P<giorno>{_DATA}))$",
+    re.I,
+)
 _PER_PAGINA = 8
 _PAGINA = re.compile(r"\s+pagina ([1-9]\d{0,4})$", re.I)
+
+
+def _data_timesheet(testo: str) -> date:
+    return datetime.strptime(testo, "%d/%m/%Y").date() if "/" in testo else date.fromisoformat(testo)
 
 
 def _filtri_domanda(question: str, oggi: date) -> tuple[str, str, str, str, dict[str, str], int] | str | None:
@@ -60,13 +69,17 @@ def _filtri_domanda(question: str, oggi: date) -> tuple[str, str, str, str, dict
     periodo = _PERIODO.search(testo)
     if periodo:
         testo = testo[:periodo.start()]
-        relativo, data_da, data_a = periodo.groups()
-        if data_da:
+        relativo = periodo["relativo"]
+        if not relativo:
+            data_da = periodo["dal"] or periodo["giorno"]
+            data_a = periodo["al"] or periodo["fino_al"] or periodo["giorno"]
             try:
-                dal, al = (datetime.strptime(d, "%d/%m/%Y").date() if "/" in d else date.fromisoformat(d) for d in (data_da, data_a))
+                dal, al = (_data_timesheet(d) if d else None for d in (data_da, data_a))
             except ValueError:
-                return "Indica due date valide, per esempio «dal 01/11/2026 al 30/11/2026»."
-            if dal > al:
+                if periodo["dal"] and periodo["al"]:
+                    return "Indica due date valide, per esempio «dal 01/11/2026 al 30/11/2026»."
+                return "Indica una data valida, per esempio «il 01/11/2026»."
+            if dal and al and dal > al:
                 return "La data iniziale deve precedere o coincidere con quella finale."
         else:
             al = oggi
@@ -79,7 +92,7 @@ def _filtri_domanda(question: str, oggi: date) -> tuple[str, str, str, str, dict
     testo = testo.strip()
     filtro = re.fullmatch(r"(?:per\s+(?:il\s+)?|del\s+|nel\s+)(cliente|fascicolo)\s+(.+)", testo, re.I)
     if voce := re.fullmatch(r"id\s+([a-z0-9][a-z0-9_-]{0,127})", testo, re.I):
-        return "voce", voce[1], "", "", opzioni, 1
+        return "voce", voce[1], dal.isoformat() if dal else "", al.isoformat() if al else "", opzioni, 1
     if testo and not filtro:
         return "Per filtrare, indica un cliente o un fascicolo, seguito dal periodo."
     tipo = filtro[1].casefold() if filtro else ""
@@ -311,7 +324,7 @@ def registra_ore_lavorate_http_payload(question: str, fascicolo_id: str = "") ->
         testo_giorno = (giorno or "oggi").casefold()
         if testo_giorno.startswith("il "):
             data = testo_giorno.split(maxsplit=1)[1]
-            data_attivita = datetime.strptime(data, "%d/%m/%Y").date() if "/" in data else date.fromisoformat(data)
+            data_attivita = _data_timesheet(data)
         else:
             data_attivita = oggi - timedelta(days=int(testo_giorno == "ieri"))
     except ValueError:

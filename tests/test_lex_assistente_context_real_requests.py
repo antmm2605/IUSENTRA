@@ -2100,6 +2100,23 @@ def test_assistente_filtra_ore_lavorate_per_fascicolo(tmp_path: Path):
         assert voce["title"] == "Ricerca documenti"
         assert f"id_fascicolo={primo.id}" in fonte["items"][0]["href"]
 
+        for periodo, titoli, filtro, escluso in (
+            ("dal 01/12/2026", {"Ricerca documenti", "Voce validata"}, "data_da=2026-12-01", "data_a="),
+            ("fino al 30/11/2026", {"Attività fuori periodo"}, "data_a=2026-11-30", "data_da="),
+            ("il 03/12/2026", {"Ricerca documenti", "Voce validata"}, "data_da=2026-12-03", ""),
+        ):
+            selezione = client.post("/api/assistente/context", json={
+                "question": f"Mostra le ore lavorate del fascicolo id {primo.id} {periodo}",
+            }).get_json()
+            _, *righe, azioni_periodo = selezione["lex_unified_chat"]["renderer_blocks"]
+            assert {riga["title"] for riga in righe} == titoli
+            href_periodo = azioni_periodo["items"][0]["href"]
+            assert filtro in href_periodo
+            if escluso:
+                assert escluso not in href_periodo
+            else:
+                assert "data_a=2026-12-03" in href_periodo
+
         for domanda, messaggio in (
             ("Mostra le ore lavorate dal 31/02/2026 al 02/03/2026", "due date valide"),
             ("Mostra le ore lavorate dal 03/12/2026 al 01/12/2026", "data iniziale deve precedere"),

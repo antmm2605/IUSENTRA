@@ -412,6 +412,23 @@ def test_lex_revisioni_sito_legge_la_fotografia_storica_e_rispetta_lo_studio(tmp
         assert "stato del sito è cambiato" in json.dumps(ripristina(conferma), ensure_ascii=False)
         assert repo.get_page(site_id, pagina["id"])["body_json"][0]["text"] == "Modifica successiva"
 
+        vuota = repo.save_design_revision(site_id, label="Revisione vuota", snapshot={})
+        assert "non contiene impostazioni o pagine" in ripristina(
+            f"Ripristina la revisione del sito dello studio id {vuota['id']}",
+        )["answer"]
+        proposta = ripristina(comando)
+        conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        g.utente_corrente.id = "altro-operatore"
+        assert "non è valida per la sessione" in ripristina(conferma)["answer"]
+        g.utente_corrente.id = "admin-a"
+        completa = ripristina(conferma)
+        assert f"Revisione ID {revisione['id']} ripristinata" in completa["answer"]
+        assert repo.get_page(site_id, pagina["id"])["body_json"][0]["text"] == "Testo storico"
+        azione = completa["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]
+        copia = leggi(azione["prompt"] + f" pagina id {pagina['id']}")
+        assert "Modifica successiva" in json.dumps(copia, ensure_ascii=False)
+        assert "non è più disponibile" in ripristina(conferma)["answer"]
+
 
 def test_lex_controlli_sito_mostra_gli_errori_nativi_e_rispetta_i_permessi(tmp_path):
     import json

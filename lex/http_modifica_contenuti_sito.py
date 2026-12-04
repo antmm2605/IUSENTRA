@@ -201,7 +201,7 @@ def modifica_contenuti_sito_http_payload(question: str) -> dict | None:
                     ("ID pagina", id_pagina), ("Blocco", posizione), ("Titolo del blocco", blocco.get("title")),
                     ("Immagine", immagine.get("title") or file_immagine.name), ("Testo alternativo", blocco["image_alt"]),
                 ]),
-            ], [{"label": "Conferma collegamento immagine", "prompt": f"Conferma aggiornamento sito {nonce}"}])
+            ], [{"label": "Conferma collegamento immagine", "kind": "mutation", "requires_confirmation": True, "prompt": f"Conferma aggiornamento sito {nonce}"}])
 
         verbo, nome, voce_id, testo = proposta.groups()
         chiave = _NOMI[nome.casefold()]
@@ -255,7 +255,7 @@ def modifica_contenuti_sito_http_payload(question: str) -> dict | None:
                 if operazione == "pubblica" else f"Verifica la pagina prima di confermare l’operazione «{operazione}»."
             )
             return risposta(messaggio, [_scheda("Pagina del Sito Studio", dettagli)], [
-                {"label": "Conferma operazione pagina", "prompt": f"Conferma aggiornamento sito {nonce}"},
+                {"label": "Conferma operazione pagina", "kind": "mutation", "requires_confirmation": True, "prompt": f"Conferma aggiornamento sito {nonce}"},
             ])
         if operazione not in {"crea", "modifica", "elimina"} or (chiave == "immagine" and operazione != "elimina"):
             return None
@@ -283,7 +283,7 @@ def modifica_contenuti_sito_http_payload(question: str) -> dict | None:
             return risposta(
                 "Verifica la voce prima di confermare l’eliminazione.",
                 [_scheda(nome.capitalize(), campi)],
-                [{"label": "Conferma eliminazione", "prompt": f"Conferma aggiornamento sito {nonce}"}],
+                [{"label": "Conferma eliminazione", "kind": "mutation", "requires_confirmation": True, "prompt": f"Conferma aggiornamento sito {nonce}"}],
             )
 
         modifica = verbo.casefold() == "modifica"
@@ -359,7 +359,7 @@ def modifica_contenuti_sito_http_payload(question: str) -> dict | None:
         if chiave == "articolo" and uniti["status"] == "published":
             messaggio = "Conferma il salvataggio dell’articolo con stato Pubblicato."
         return risposta(messaggio, [scheda], [
-            {"label": "Conferma salvataggio", "prompt": f"Conferma aggiornamento sito {nonce}"},
+            {"label": "Conferma salvataggio", "kind": "mutation", "requires_confirmation": True, "prompt": f"Conferma aggiornamento sito {nonce}"},
         ])
     except Forbidden:
         return risposta("Il profilo attivo non consente di modificare i contenuti del Sito Studio.")

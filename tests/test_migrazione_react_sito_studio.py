@@ -274,7 +274,9 @@ def test_lex_modifica_contenuti_chiede_conferma_e_controlla_la_revisione(tmp_pat
         assert "Campi non previsti" in json.dumps(modifica(base + '{"id": "altra-voce"}'))
         domanda = f"Elimina il servizio del sito dello studio id {voce['id']}"
         proposta = modifica(domanda)
-        conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        azione = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]
+        assert azione["kind"] == "mutation" and azione["requires_confirmation"]
+        conferma = azione["prompt"]
         assert repo.get_service(sito["id"], voce["id"]) is not None
         assert "Servizio eliminato" in json.dumps(modifica(conferma))
         assert repo.get_service(sito["id"], voce["id"]) is None
@@ -459,6 +461,10 @@ def test_lex_revisioni_sito_legge_la_fotografia_storica_e_rispetta_lo_studio(tmp
         g.utente_corrente.id = "altro-operatore"
         assert "non è valida per la sessione" in ripristina(conferma)["answer"]
         g.utente_corrente.id = "admin-a"
+        g.utente_corrente.ha_permesso = lambda _: False
+        assert "non consente di ripristinare" in ripristina(conferma)["answer"]
+        g.utente_corrente.ha_permesso = lambda permesso: permesso == "admin.configura"
+        assert proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["requires_confirmation"]
         completa = ripristina(conferma)
         assert f"Revisione ID {revisione['id']} ripristinata" in completa["answer"]
         assert repo.get_page(site_id, pagina["id"])["body_json"][0]["text"] == "Testo storico"

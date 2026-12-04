@@ -107,7 +107,7 @@ def ripristina_revisione_sito_http_payload(question: str) -> dict | None:
             ("ID pagina", pagina["id"]), ("Stato salvato", pagina.get("status")),
         ]) for pagina in presenti)
         return risposta("Conferma per salvare lo stato corrente e applicare la revisione.", schede, [
-            {"label": "Conferma ripristino", "prompt": f"Conferma ripristino revisione sito {nonce}"},
+            {"label": "Conferma ripristino", "kind": "mutation", "requires_confirmation": True, "prompt": f"Conferma ripristino revisione sito {nonce}"},
         ])
     except Forbidden:
         return risposta("Il profilo attivo non consente di ripristinare revisioni del Sito Studio.")

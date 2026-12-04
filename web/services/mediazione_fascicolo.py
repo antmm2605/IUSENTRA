@@ -14,6 +14,15 @@ from pct.mediazione_public_sources import fetch_public, public_url
 from web.services.mediazione_directory_surface import directory
 
 
+def riferimenti_documentali(fascicolo, identificativi) -> dict[str, list[str]]:
+    ids = {str(identificativo) for identificativo in identificativi if identificativo}
+    return {
+        str(doc.id): [doc.nome, str(getattr(doc, "hash_sha256", "") or "")]
+        for doc in fascicolo.documenti
+        if str(doc.id) in ids and not getattr(doc, "eliminato_il", "")
+    }
+
+
 def _website(raw):
     try:
         return public_url(raw)

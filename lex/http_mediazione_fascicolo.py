@@ -195,6 +195,16 @@ _ETICHETTE_VERIFICHE = {
     "assistenza": "Assistenza", "ordinanza": "Ordinanza",
 }
 
+_AMBITO_MODIFICA = "modifica_mediazione"
+_CONFERMA_MODIFICA = re.compile(
+    r"conferma (?P<azione>deposito|esito|proroga) di mediazione (?P<nonce>[a-f0-9]{24})", re.I,
+)
+_ESITI_MODIFICA = {
+    "deposito": "Deposito di mediazione registrato.",
+    "esito": "Esito di mediazione registrato.",
+    "proroga": "Proroga di mediazione registrata.",
+}
+
 _STATI = {
     "bozza": "In preparazione", "pronta": "Pronta per il deposito", "depositata": "Depositata",
     "in_corso": "In corso", "accordo": "Conclusa con accordo",
@@ -206,6 +216,7 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
     nuova = _NUOVA.fullmatch(question)
     incontro = _INCONTRO.fullmatch(question)
     conferma_incontro = _CONFERMA_INCONTRO.fullmatch(question.strip().rstrip(".?!"))
+    conferma_modifica = _CONFERMA_MODIFICA.fullmatch(question.strip().rstrip(".?!"))
     bozza_pdf = _BOZZA_PDF.fullmatch(question)
     documenti = _DOCUMENTI.fullmatch(question)
     collega_documento = _COLLEGA_DOCUMENTO.fullmatch(question)
@@ -221,7 +232,7 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
     if verifiche and not verifiche["tipo"] and verifiche["azione"].casefold() != "cosa manca":
         verifiche = None
     match = nuova or incontro or bozza_pdf or documenti or collega_documento or storico or parti or aggiungi_parte or rimuovi_parte or date_mediazione or proroga or esito or deposito or verifiche or _RICHIESTA.fullmatch(question)
-    if not (match or conferma_incontro):
+    if not (match or conferma_incontro or conferma_modifica):
         return None
 
     from flask import current_app, g, session
@@ -240,11 +251,32 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
     if not utente_ha_permesso("fascicoli.leggi"):
         return risposta("Il profilo attivo non consente di consultare le mediazioni del fascicolo.")
     genera_pdf = bozza_pdf and bozza_pdf["azione"].casefold() in {"prepara", "genera", "crea"}
-    modifica = nuova or incontro or conferma_incontro or genera_pdf or collega_documento or aggiungi_parte or rimuovi_parte or proroga or esito or deposito
+    modifica = nuova or incontro or conferma_incontro or conferma_modifica or genera_pdf or collega_documento or aggiungi_parte or rimuovi_parte or proroga or esito or deposito
     if modifica and not utente_ha_permesso("fascicoli.scrivi"):
         return risposta("Il profilo attivo non consente di modificare la mediazione nel fascicolo.")
     utente_id = str(getattr(g.get("utente_corrente"), "id", "") or "")
     contesto = [utente_id, session.get("tenant_slug")] if utente_id else None
+    if conferma_modifica:
+        percorso = percorso_conferma(_AMBITO_MODIFICA, conferma_modifica["nonce"].casefold())
+        try:
+            proposta = json.loads(percorso.read_text(encoding="utf-8"))
+            if not contesto or proposta["contesto"] != contesto or time.time() - proposta["creato"] > TTL:
+                return risposta("La conferma non è più valida. Riapri il procedimento di mediazione.")
+            if proposta["azione"] != conferma_modifica["azione"].casefold():
+                return risposta("La conferma non corrisponde all’azione proposta.")
+            percorso.unlink()
+        except FileNotFoundError:
+            return risposta("La conferma non è più valida. Riapri il procedimento di mediazione.")
+        nativa = current_app.view_functions["fascicolo_mediazioni"](proposta["fascicolo"], aggiornamento_lex=proposta)
+        esito_nativo = current_app.make_response(nativa).get_json() or {}
+        if not esito_nativo.get("ok"):
+            return risposta(esito_nativo.get("message") or "La mediazione non è stata aggiornata.")
+        fid = quote(str(proposta["fascicolo"]), safe="")
+        parametri = urlencode({"fascicolo": proposta["fascicolo"], "procedimento": proposta["id"]})
+        return risposta(_ESITI_MODIFICA[proposta["azione"]], [{
+            "type": "actions", "items": [{"label": "Apri procedimento di mediazione", "href": f"/fascicoli/{fid}#mediazione?{parametri}"}],
+        }])
+
     if conferma_incontro:
         percorso = percorso_conferma(_AMBITO_INCONTRO, conferma_incontro[1].casefold())
         try:
@@ -349,6 +381,23 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
             "actions": [{"label": "Apri verifiche della mediazione", "href": f"/fascicoli/{fid}#mediazione?{parametri}"}],
         }])
 
+    def azioni_aggiornamento(azione, procedimento, dati, documenti, label, href):
+        from web.services.mediazione_fascicolo import riferimenti_documentali
+
+        azioni = [{"label": label, "href": href}]
+        if contesto:
+            nonce = secrets.token_hex(12)
+            crea_conferma(_AMBITO_MODIFICA, nonce, {
+                "contesto": contesto, "creato": time.time(), "fascicolo": fascicolo.id, "id": procedimento["id"],
+                "versione": procedimento["versione"], "azione": azione, "dati": dati,
+                "documenti": riferimenti_documentali(fascicolo, documenti),
+            })
+            azioni.append({
+                "label": f"Conferma {azione}", "kind": "mutation", "requires_confirmation": True,
+                "prompt": f"Conferma {azione} di mediazione {nonce}",
+            })
+        return azioni
+
     if deposito:
         from pct.mediazione_procedimenti import normalizza
 
@@ -369,7 +418,8 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
             riferimento_doc = normalize_text(deposito[parametro][1:-1])
             candidati = [
                 doc for doc in fascicolo.documenti
-                if riferimento_doc in {normalize_text(doc.nome), normalize_text(doc.id)}
+                if not getattr(doc, "eliminato_il", "")
+                and riferimento_doc in {normalize_text(doc.nome), normalize_text(doc.id)}
             ]
             if len(candidati) != 1:
                 return risposta(f"Indica un solo documento del fascicolo per {etichetta}.")
@@ -388,10 +438,13 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
             return risposta(f"Il gestionale segnala: {exc}")
         parametri = urlencode({"fascicolo": fascicolo.id, "procedimento": procedimento["id"],
                                "versione": procedimento["versione"], "deposito": "1", **proposta_deposito})
-        return risposta("Verifica data, istanza e ricevuta del deposito già effettuato, poi premi «Salva procedimento».", [{
+        return risposta("Verifica data, istanza e ricevuta del deposito già effettuato, poi conferma la registrazione.", [{
             "type": "client_card", "title": procedimento.get("titolo") or "Procedimento di mediazione",
             "fields": [{"label": "Deposito effettuato il", "value": _italian_dates_in_text(data_deposito)}],
-            "actions": [{"label": "Apri Registrazione deposito di mediazione", "href": f"/fascicoli/{fid}#mediazione?{parametri}"}],
+            "actions": azioni_aggiornamento(
+                "deposito", procedimento, proposta_deposito, (proposta_deposito.get("istanza_documento"), proposta_deposito.get("ricevuta_documento")),
+                "Apri Registrazione deposito di mediazione", f"/fascicoli/{fid}#mediazione?{parametri}",
+            ),
         }])
 
     if esito:
@@ -425,7 +478,8 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
             riferimento_doc = normalize_text(esito[parametro][1:-1])
             candidati = [
                 doc for doc in fascicolo.documenti
-                if riferimento_doc in {normalize_text(doc.nome), normalize_text(doc.id)}
+                if not getattr(doc, "eliminato_il", "")
+                and riferimento_doc in {normalize_text(doc.nome), normalize_text(doc.id)}
             ]
             if len(candidati) != 1:
                 return risposta(f"Indica un solo documento del fascicolo per {etichetta}.")
@@ -436,13 +490,16 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
             return risposta(f"Il gestionale segnala: {exc}")
         parametri = urlencode({"fascicolo": fascicolo.id, "procedimento": procedimento["id"],
                                "versione": procedimento["versione"], "esito": "1", **proposta_esito})
-        return risposta("Verifica l’esito e i documenti nel modulo, poi premi «Salva procedimento».", [{
+        return risposta("Verifica l’esito e i documenti e poi conferma la registrazione.", [{
             "type": "client_card", "title": procedimento.get("titolo") or "Procedimento di mediazione",
             "fields": [
                 {"label": "Esito proposto", "value": _STATI[stato]},
                 {"label": "Data di conclusione", "value": _italian_dates_in_text(chiusura)},
             ],
-            "actions": [{"label": "Apri Registrazione esito della mediazione", "href": f"/fascicoli/{fid}#mediazione?{parametri}"}],
+            "actions": azioni_aggiornamento(
+                "esito", procedimento, proposta_esito, (proposta_esito.get("verbale_documento"), proposta_esito.get("accordo_documento")),
+                "Apri Registrazione esito della mediazione", f"/fascicoli/{fid}#mediazione?{parametri}",
+            ),
         }])
 
     if proroga:
@@ -468,7 +525,8 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
             riferimento_documento = normalize_text(proroga[parametro][1:-1])
             candidati = [
                 doc for doc in fascicolo.documenti
-                if riferimento_documento in {normalize_text(doc.nome), normalize_text(doc.id)}
+                if not getattr(doc, "eliminato_il", "")
+                and riferimento_documento in {normalize_text(doc.nome), normalize_text(doc.id)}
             ]
             if len(candidati) != 1:
                 return risposta(f"Indica un solo documento del fascicolo per {etichetta}.")
@@ -482,13 +540,17 @@ def mediazione_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> 
             return risposta(f"Il gestionale segnala: {exc}")
         parametri = urlencode({"fascicolo": fascicolo.id, "procedimento": procedimento["id"],
                                "versione": procedimento["versione"], "proroga": "1", **proposta})
-        return risposta("Verifica l’accordo e le date nel modulo e premi «Salva procedimento».", [{
+        return risposta("Verifica l’accordo e le date prima di confermare la registrazione.", [{
             "type": "client_card", "title": procedimento.get("titolo") or "Procedimento di mediazione",
             "fields": [
                 {"label": "Data dell’accordo", "value": _italian_dates_in_text(proposta["data_accordo"])},
                 {"label": "Nuova scadenza", "value": _italian_dates_in_text(proposta["scadenza"])},
             ],
-            "actions": [{"label": "Apri Aggiungi proroga di mediazione", "href": f"/fascicoli/{fid}#mediazione?{parametri}"}],
+            "actions": azioni_aggiornamento(
+                "proroga", procedimento, {"proroghe": [*precedenti, proposta]},
+                (proposta.get("documento"), proposta.get("comunicazione_giudice_documento")),
+                "Apri Aggiungi proroga di mediazione", f"/fascicoli/{fid}#mediazione?{parametri}",
+            ),
         }])
 
     if date_mediazione:

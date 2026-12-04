@@ -291,6 +291,93 @@ def test_lex_incontro_mediazione_vincola_la_bozza_a_procedimento_e_versione(proc
     assert [riga["luogo"] for riga in salvato["incontri"]] == ["Prima sede", "Sede nuova"]
 
 
+def test_lex_registra_deposito_proroga_ed_esito_di_mediazione_nella_api_nativa(procedure, monkeypatch, tmp_path):
+    from lex.orchestrator_http import _harness_http_payload
+
+    gestore, pratica, repo = procedure
+    ids = {"ISTANZA", "RICEVUTA", "VERBALE", "ACCORDO", "PROROGA"}
+    pratica.documenti.extend(SimpleNamespace(id=did, nome=f"{did}.pdf", hash_sha256="a" * 64) for did in ids)
+    dati = normalizza({
+        "titolo": "Mediazione collaudo", "protocollo": "MED-21", "organismo_numero": "123", "sede_id": "collaudo",
+        "oggetto": "Accessi", "ragioni": "Ragioni di prova", "competenza": "Verifica", "valore": "1000",
+        "parti": [{"nome": "Parte istante", "ruolo": "istante"}, {"nome": "Parte invitata", "ruolo": "invitata"}],
+        "competenza_verificata": True, "informativa_avvocato": True, "riservatezza_verificata": True, "modulo_verificato": True,
+    }, ids)
+    identificativo = repo.salva(pratica.id, "", 0, dati, "avvocato")
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: gestore)
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro", lambda: tmp_path / "letture.json")
+    monkeypatch.setattr("web.services.mediazione_fascicolo.organismo", lambda _, numero: {
+        "numero": numero, "nome": "Organismo di prova", "sito": "", "registro_fonte": "Collaudo",
+        "registro_verificato_il": "2026-01-01", "sedi": [{"id": "collaudo"}],
+    })
+    app = Flask(__name__)
+    app.config.update(SECRET_KEY="collaudo", FASCICOLI_DB=str(tmp_path / "fascicoli.json"))
+    register_mediazione_fascicolo_routes(
+        app, get_fascicoli=lambda: gestore, cliente_accessibile=lambda _: True,
+        salva_documento_fascicolo=None, decrypt_doc=lambda dati: dati,
+    )
+
+    with app.test_request_context(method="POST"):
+        permessi = {"fascicoli.leggi", "fascicoli.scrivi"}
+        g.utente_corrente = SimpleNamespace(id="qa", ha_permesso=permessi.__contains__)
+
+        def lex(testo, fascicolo_id=""):
+            return _harness_http_payload(testo, attachments=[], data={"fascicolo_id": fascicolo_id})
+
+        def prepara(comando):
+            scheda, = lex(comando, pratica.id)["lex_unified_chat"]["renderer_blocks"]
+            return next(azione["prompt"] for azione in scheda["actions"] if azione.get("requires_confirmation"))
+
+        def corrente():
+            [procedimento] = repo.lista(pratica.id)
+            assert procedimento["id"] == identificativo
+            return procedimento
+
+        deposito = (
+            "Registra il deposito effettivo del 01/12/2026 istanza «ISTANZA.pdf» ricevuta «RICEVUTA.pdf» "
+            "nella mediazione «MED-21» del fascicolo"
+        )
+        conferma = prepara(deposito)
+        assert corrente()["stato"] == "bozza"
+        assert "non corrisponde all’azione" in lex(conferma.replace("deposito di mediazione", "esito di mediazione"))["answer"]
+        documento = next(doc for doc in pratica.documenti if doc.id == "RICEVUTA")
+        documento.hash_sha256 = "b" * 64
+        assert "documenti della mediazione sono cambiati" in lex(conferma)["answer"]
+        assert corrente()["versione"] == 1
+        conferma = prepara(deposito)
+        permessi.remove("fascicoli.scrivi")
+        assert "non consente di modificare" in lex(conferma)["answer"]
+        permessi.add("fascicoli.scrivi")
+        assert "Deposito di mediazione registrato" in lex(conferma)["answer"]
+        assert corrente()["stato"] == "depositata"
+        assert corrente()["ricevuta_documento"] == "RICEVUTA"
+        assert "non è più valida" in lex(conferma)["answer"]
+
+        proroga = (
+            "Aggiungi una proroga con accordo del 01/05/2027 e nuova scadenza al 01/07/2027 documento «PROROGA.pdf» "
+            "nella mediazione «MED-21» del fascicolo"
+        )
+        superata = prepara(proroga)
+        precedente = corrente()
+        repo.salva(pratica.id, identificativo, precedente["versione"], dict(precedente, note_riservate="Nota di prova"), "studio")
+        assert "procedimento è cambiato" in lex(superata)["answer"]
+        assert not corrente()["proroghe"]
+        assert "Proroga di mediazione registrata" in lex(prepara(proroga))["answer"]
+        assert corrente()["proroghe"][0]["scadenza"] == "2027-07-01"
+        assert corrente()["note_riservate"] == "Nota di prova"
+
+        esito = (
+            "Registra la conclusione con accordo il 15/05/2027 verbale «VERBALE.pdf» accordo «ACCORDO.pdf» "
+            "nella mediazione «MED-21» del fascicolo"
+        )
+        conferma = prepara(esito)
+        assert corrente()["stato"] == "depositata"
+        assert "Esito di mediazione registrato" in lex(conferma)["answer"]
+        finale = corrente()
+        assert finale["stato"] == "accordo" and finale["accordo_documento"] == "ACCORDO"
+        assert finale["verbale_documento"] == "VERBALE" and finale["versione"] == 5
+
+
 def test_lex_bozza_mediazione_distingue_preparazione_e_download_salvato(procedure, monkeypatch):
     from lex.http_mediazione_fascicolo import mediazione_fascicolo_http_payload
 

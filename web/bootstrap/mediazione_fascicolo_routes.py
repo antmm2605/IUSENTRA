@@ -5,7 +5,9 @@ from flask import g, jsonify, request
 
 from pct.fascicoli import TipoDocumento
 from pct.mediazione_procedimenti import FONTI, MediazioneProcedimentiRepository, calendario, normalizza, verifica
-from web.services.mediazione_fascicolo import acquisisci_modulo, collega_organismo, organismo, organismi
+from web.services.mediazione_fascicolo import (
+    acquisisci_modulo, collega_organismo, organismo, organismi, riferimenti_documentali,
+)
 
 
 def register_mediazione_fascicolo_routes(
@@ -47,11 +49,13 @@ def register_mediazione_fascicolo_routes(
         return jsonify(ok=False, message="Operazione non riuscita. I dati inseriti restano nel modulo; riprova il salvataggio."), 503
 
     @app.route("/api/fascicoli/<id_fasc>/mediazioni", methods=["GET", "POST"])
-    def fascicolo_mediazioni(id_fasc, *, aggiunta_incontro=None):
+    def fascicolo_mediazioni(id_fasc, *, aggiunta_incontro=None, aggiornamento_lex=None):
         try:
             gf, fasc, repo, user = context(id_fasc, request.method == "POST")
             if request.method == "POST":
-                body = aggiunta_incontro if aggiunta_incontro is not None else request.get_json(silent=True)
+                body = aggiornamento_lex if aggiornamento_lex is not None else aggiunta_incontro
+                if body is None:
+                    body = request.get_json(silent=True)
                 if not isinstance(body, dict):
                     raise ValueError("Dati del procedimento non validi.")
                 identifier = str(body.get("id") or "")
@@ -65,6 +69,13 @@ def register_mediazione_fascicolo_routes(
                     if not previous or previous["versione"] != version:
                         raise ValueError("Il procedimento è cambiato. Riapri la proposta dell’incontro.")
                     body = {**previous, "incontri": [*previous.get("incontri", []), aggiunta_incontro["incontro"]]}
+                if aggiornamento_lex is not None:
+                    if not previous or previous["versione"] != version:
+                        raise ValueError("Il procedimento è cambiato. Riapri la proposta.")
+                    documenti = aggiornamento_lex["documenti"]
+                    if riferimenti_documentali(fasc, documenti) != documenti:
+                        raise ValueError("I documenti della mediazione sono cambiati. Riapri la proposta.")
+                    body = {**previous, **aggiornamento_lex["dati"]}
                 payload = normalizza(body, {d.id for d in fasc.documenti})
                 collega_organismo(payload, previous, app.config)
                 salvato = repo.salva(fasc.id, identifier, version, payload, str(user.id))

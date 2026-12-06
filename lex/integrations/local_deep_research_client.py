@@ -178,9 +178,18 @@ class LocalDeepResearchClient:
         if iterations < 1:
             raise ValueError("iterations deve essere almeno 1.")
         assert self.session is not None
+        # LDR interroga i motori esterni tramite SearXNG: esce solo il testo del filtro unico.
+        from lex.retrieval.filtro_ricerca_esterna import filtra_per_ricerca_esterna, traccia_ricerca_esterna_saltata
+
+        filtrato = filtra_per_ricerca_esterna(query)
+        if not filtrato.cercabile:
+            traccia_ricerca_esterna_saltata("local_deep_research", filtrato)
+            raise LocalDeepResearchPolicyError(
+                "Query non inviata a Local Deep Research: dopo il filtro non resta alcun termine giuridico pubblico."
+            )
 
         body: dict[str, Any] = {
-            "query": query,
+            "query": filtrato.testo,
             "search_engines": search_engines or ["searxng"],
             "iterations": iterations,
         }

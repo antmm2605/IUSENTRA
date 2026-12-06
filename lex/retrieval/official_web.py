@@ -15,6 +15,11 @@ from urllib.parse import parse_qs, unquote, urljoin, urlparse
 from lxml import html as lxml_html
 
 from lex.research.source_registry import get_source_registry
+from lex.retrieval.filtro_ricerca_esterna import (
+    TestoFiltrato,
+    filtra_per_ricerca_esterna,
+    traccia_ricerca_esterna_saltata,
+)
 from pct.legal_intelligence import FONTI_UFFICIALI, USER_AGENT, fonti_per_query
 
 DEFAULT_WEB_SOURCE_IDS: tuple[str, ...] = (
@@ -27,7 +32,16 @@ DEFAULT_WEB_SOURCE_IDS: tuple[str, ...] = (
     "agenzia_entrate",
 )
 
+# Motori esterni: si interrogano SOLO con ``_interroga_motore``, che accetta soltanto il testo uscito dal filtro
+# ``lex/retrieval/filtro_ricerca_esterna.py`` (test di guardia: tests/test_filtro_ricerca_esterna.py).
+# Google (06/12/2026): la pagina dei risultati senza chiave risponde con il consenso o con la richiesta di
+# JavaScript, quindi non dà risultati leggibili; la Custom Search JSON API è chiusa ai nuovi clienti e cessa il
+# 01/01/2027. Per i siti ufficiali restano DuckDuckGo e, se non risponde, Yahoo.
 _OFFICIAL_SEARCH_URL = "https://html.duckduckgo.com/html/"
+_OFFICIAL_SEARCH_ENGINES: tuple[tuple[str, str, str], ...] = (
+    ("duckduckgo", _OFFICIAL_SEARCH_URL, "q"),
+    ("yahoo", "https://search.yahoo.com/search", "p"),
+)
 _FREE_SEARCH_URLS: tuple[tuple[str, str, str], ...] = (
     ("duckduckgo", _OFFICIAL_SEARCH_URL, "q"),
     ("google", "https://www.google.com/search", "q"),
@@ -88,6 +102,22 @@ _SOURCE_DOMAIN_ALIASES: dict[str, tuple[str, ...]] = {
 
 def _clean_spaces(value: Any) -> str:
     return " ".join(str(value or "").split()).strip()
+
+
+def _interroga_motore(
+    fetch: Callable[..., Any],
+    search_url: str,
+    query_param: str,
+    filtrato: TestoFiltrato,
+    *,
+    site: str = "",
+    timeout: int = 6,
+) -> Any:
+    """Unica via verso un motore di ricerca esterno: esce solo il testo filtrato."""
+    if not isinstance(filtrato, TestoFiltrato) or not filtrato.cercabile:
+        raise ValueError("Ricerca esterna senza testo filtrato: non inviata.")
+    testo = f"site:{site} {filtrato.testo}" if site else filtrato.testo
+    return fetch(search_url, params={query_param: testo}, headers={"User-Agent": USER_AGENT}, timeout=timeout)
 
 
 def _normalize_domain(value: str) -> str:
@@ -263,6 +293,10 @@ def _extract_result_url(raw_url: str) -> str:
         if uddg:
             return unquote(uddg[0])
     host = _normalize_domain(parsed.netloc)
+    if _host_matches_domain(host, "search.yahoo.com") or _host_matches_domain(host, "r.search.yahoo.com"):
+        found = re.search(r"/RU=([^/]+)/", parsed.path)
+        if found:
+            return unquote(found.group(1))
     if (not parsed.netloc or _host_matches_domain(host, "google.com")) and parsed.path in {
         "/url",
         "/interstitial",
@@ -819,6 +853,7 @@ def search_recognized_official_web(
     source_ids: list[str] | None = None,
     request_get: Callable[..., Any] | None = None,
     limit_results: int = 4,
+    diagnostics: list[dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     registry = get_source_registry()
     query = _clean_spaces(question)
@@ -882,17 +917,23 @@ def search_recognized_official_web(
         _SEARCH_CACHE[cache_key] = (now, [dict(item) for item in direct_results])
         return [dict(item) for item in direct_results]
 
+    filtrato = filtra_per_ricerca_esterna(query)
+    if not filtrato.cercabile:
+        traccia_ricerca_esterna_saltata("siti_ufficiali", filtrato, diagnostics)
+        return []
+
     results: list[dict[str, Any]] = []
     seen_urls: set[str] = set()
 
-    for domain in candidate_domains[:8]:
+    tentativi = [(engine, url, param, domain) for engine, url, param in _OFFICIAL_SEARCH_ENGINES[:1]
+                 for domain in candidate_domains[:8]]
+    tentativi += [(engine, url, param, domain) for engine, url, param in _OFFICIAL_SEARCH_ENGINES[1:]
+                  for domain in candidate_domains[:4]]
+    for engine_name, search_url, query_param, domain in tentativi:
+        if engine_name != _OFFICIAL_SEARCH_ENGINES[0][0] and results:
+            break
         try:
-            response = fetch(
-                _OFFICIAL_SEARCH_URL,
-                params={"q": f"site:{domain} {query}"},
-                headers={"User-Agent": USER_AGENT},
-                timeout=5,
-            )
+            response = _interroga_motore(fetch, search_url, query_param, filtrato, site=domain, timeout=5)
         except Exception:
             continue
 
@@ -912,9 +953,11 @@ def search_recognized_official_web(
         nodes = document.xpath("//div[contains(@class, 'result')]")
         if not nodes:
             nodes = document.xpath("//article")
+        if not nodes and engine_name != _OFFICIAL_SEARCH_ENGINES[0][0]:
+            nodes = _search_result_nodes(document)
 
         for node in nodes:
-            link_nodes = node.xpath(".//a[contains(@class, 'result__a')] | .//h2//a | .//a[@href]")
+            link_nodes = node.xpath(".//a[contains(@class, 'result__a')] | .//h2//a | .//h3//a | .//a[@href]")
             if not link_nodes:
                 continue
             link = link_nodes[0]
@@ -924,6 +967,8 @@ def search_recognized_official_web(
             seen_urls.add(url)
 
             title = _clean_spaces(link.text_content())
+            if engine_name != _OFFICIAL_SEARCH_ENGINES[0][0]:
+                title = _clean_search_title(title, domain)
             snippet_nodes = node.xpath(
                 ".//*[contains(@class, 'result__snippet')] | "
                 ".//*[contains(@class, 'snippet')] | "
@@ -990,6 +1035,11 @@ def search_free_public_web(
         _SEARCH_CACHE[cache_key] = (now, [dict(item) for item in direct_results])
         return [dict(item) for item in direct_results]
 
+    filtrato = filtra_per_ricerca_esterna(query)
+    if not filtrato.cercabile:
+        traccia_ricerca_esterna_saltata("web_libero", filtrato, diagnostics)
+        return []
+
     fetch = request_get
     if fetch is None:
         import requests
@@ -1000,12 +1050,7 @@ def search_free_public_web(
     seen_urls: set[str] = set()
     for engine_name, search_url, query_param in _FREE_SEARCH_URLS:
         try:
-            response = fetch(
-                search_url,
-                params={query_param: query},
-                headers={"User-Agent": USER_AGENT},
-                timeout=6,
-            )
+            response = _interroga_motore(fetch, search_url, query_param, filtrato, timeout=6)
         except Exception as exc:
             if diagnostics is not None:
                 diagnostics.append({"engine": engine_name, "status": "transport_error",

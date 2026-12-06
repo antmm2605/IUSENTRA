@@ -228,14 +228,16 @@ def test_official_web_source_in_modalita_libera_non_usa_allowlist_ufficiale(monk
         tenant_id="tenant-demo",
         user_id="u1",
         session_id="s1",
-        query="cerca quello che voglio",
+        query="cerca appunti liberi su sfratto per morosità",
         fascicolo_id="fas-1",
         metadata={"source_mode": "free_web", "free_web_enabled": True},
         allow_external_research=False,
         require_official_sources=False,
     )
 
-    items = source.search(["cerca quello che voglio"], request=request, context={"workflow": "fascicolo"})
+    items = source.search(
+        ["cerca appunti liberi su sfratto per morosità"], request=request, context={"workflow": "fascicolo"}
+    )
 
     assert len(items) == 1
     assert items[0].source_type == "web_libero"

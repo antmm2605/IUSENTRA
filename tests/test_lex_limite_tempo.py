@@ -38,6 +38,7 @@ def test_richieste_concorrenti_non_superano_il_limite_e_un_utente_non_riempie_il
     monkeypatch.setattr(L, "_POSTI", threading.BoundedSemaphore(3))
     monkeypatch.setattr(L, "_PER_UTENTE", 2)
     monkeypatch.setattr(L, "_UTENTI", {})
+    monkeypatch.setattr(L, "_ATTESA", 0.0)  # qui si misura il rifiuto immediato senza coda
     app = Flask(__name__)
     attivi, massimo, blocco, via = [0], [0], threading.Lock(), threading.Event()
     esiti = []
@@ -126,3 +127,52 @@ def test_la_cronologia_lunga_non_impedisce_una_domanda_breve(monkeypatch):
     assert len(dati["messages"]) == 3
     eccessiva = {"messages": [{"role": "user", "content": "x" * 21}]}
     assert limite.limita_cronologia_chat(eccessiva) is eccessiva
+
+
+def test_con_i_posti_occupati_la_richiesta_attende_e_riceve_la_risposta(monkeypatch):
+    """06/12/2026: Lex risponde sempre. La terza domanda dello stesso utente aspetta il posto, non viene respinta."""
+    import threading
+
+    import lex.limite_tempo as L
+
+    monkeypatch.setattr(L, "_POSTI", threading.BoundedSemaphore(4))
+    monkeypatch.setattr(L, "_PER_UTENTE", 2)
+    monkeypatch.setattr(L, "_UTENTI", {})
+    monkeypatch.setattr(L, "_ATTESA", 5.0)
+    app = Flask(__name__)
+    esiti = []
+
+    def richiesta(pausa):
+        with app.test_request_context("/"):
+            r = L.con_limite(lambda: time.sleep(pausa) or "fatto", secondi=5, chiave="avv")
+            esiti.append(r if isinstance(r, str) else "messaggio")
+
+    fili = [threading.Thread(target=richiesta, args=(0.4,)) for _ in range(3)]
+    for t in fili:
+        t.start()
+    for t in fili:
+        t.join(10)
+    assert esiti == ["fatto", "fatto", "fatto"]
+    assert L._UTENTI == {}
+
+
+def test_una_richiesta_scaduta_libera_subito_il_posto_dell_utente(monkeypatch):
+    """Il calcolo scaduto prosegue in sfondo ma non impedisce all'avvocato la domanda successiva."""
+    import threading
+
+    import lex.limite_tempo as L
+
+    monkeypatch.setattr(L, "_POSTI", threading.BoundedSemaphore(4))
+    monkeypatch.setattr(L, "_PER_UTENTE", 1)
+    monkeypatch.setattr(L, "_UTENTI", {})
+    monkeypatch.setattr(L, "_ATTESA", 0.0)
+    app = Flask(__name__)
+    lento = threading.Event()
+    with app.test_request_context("/"):
+        prima = L.con_limite(lambda: lento.wait(5) and "tardi", secondi=0.3, chiave="avv")
+        assert not isinstance(prima, str)                     # risposta di cortesia per la scaduta
+        assert L._UTENTI == {}                                # posto dell'utente già libero
+        assert L.con_limite(lambda: "subito", secondi=2, chiave="avv") == "subito"
+    lento.set()
+    time.sleep(0.3)
+    assert L._UTENTI == {}                                    # nessun doppio rilascio alla fine del calcolo

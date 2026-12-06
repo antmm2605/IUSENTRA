@@ -9,7 +9,12 @@ della risposta gira in un esecutore dedicato e limitato:
 - ogni utente o sessione ha al massimo ``LEX_RICHIESTE_PER_UTENTE`` (2) calcoli in corso: un solo utente non riempie
   il pool;
 - il testo in ingresso oltre ``LEX_TESTO_MASSIMO`` (20.000 caratteri) non si elabora: un calcolo non può crescere con
-  l'ingresso oltre quel limite.
+  l'ingresso oltre quel limite;
+- Lex risponde sempre (06/12/2026): una richiesta che trova i posti occupati **attende** fino a ``LEX_ATTESA_POSTO``
+  secondi (20) invece di essere respinta subito, e una richiesta scaduta **libera subito il posto dell'utente**: il
+  calcolo che prosegue in sfondo occupa solo il suo posto dell'esecutore. Prima un calcolo scaduto teneva occupato il
+  posto dell'utente fino alla fine, e con il disco lento l'avvocato riceveva «Hai già altre richieste in corso» a ogni
+  domanda successiva.
 """
 from __future__ import annotations
 
@@ -17,6 +22,7 @@ import json
 import logging
 import os
 import threading
+import time
 from concurrent.futures import ThreadPoolExecutor, TimeoutError as _Scaduto
 from typing import Any, Callable
 
@@ -26,8 +32,9 @@ _PER_UTENTE = int(os.environ.get("LEX_RICHIESTE_PER_UTENTE", "2"))
 TESTO_MASSIMO = int(os.environ.get("LEX_TESTO_MASSIMO", "20000"))
 _ESECUTORE = ThreadPoolExecutor(max_workers=_PARALLELE, thread_name_prefix="lex-richiesta")
 _POSTI = threading.BoundedSemaphore(_PARALLELE)
+_ATTESA = float(os.environ.get("LEX_ATTESA_POSTO", "20"))
 _UTENTI: dict[str, int] = {}
-_BLOCCO_UTENTI = threading.Lock()
+_BLOCCO_UTENTI = threading.Condition()
 
 MESSAGGIO_TEMPO = ("**Lex non ha completato la risposta entro {secondi} secondi.**\n- Il server è sotto carico o un archivio "
                    "consultato non risponde. La richiesta è stata interrotta per non bloccare l'applicazione: riprova fra "
@@ -84,9 +91,10 @@ def limita_cronologia_chat(dati: dict[str, Any]) -> dict[str, Any]:
     return {**dati, "messages": messaggi[inizio:]}
 
 
-def _prendi_utente(chiave: str) -> bool:
+def _prendi_utente(chiave: str, attesa: float = 0.0) -> bool:
+    """Prende un posto dell'utente, attendendo fino a ``attesa`` secondi che uno si liberi."""
     with _BLOCCO_UTENTI:
-        if _UTENTI.get(chiave, 0) >= _PER_UTENTE:
+        if not _BLOCCO_UTENTI.wait_for(lambda: _UTENTI.get(chiave, 0) < _PER_UTENTE, timeout=max(0.0, attesa)):
             return False
         _UTENTI[chiave] = _UTENTI.get(chiave, 0) + 1
         return True
@@ -99,6 +107,7 @@ def _rilascia_utente(chiave: str) -> None:
             _UTENTI[chiave] = resto
         else:
             _UTENTI.pop(chiave, None)
+        _BLOCCO_UTENTI.notify_all()
 
 
 def _materializza(risposta: Any) -> Any:
@@ -131,9 +140,13 @@ def con_limite(calcolo: Callable[[], Any], *, secondi: float | None = None, chia
         return risposta_messaggio(MESSAGGIO_LUNGO.format(lunghezza=lunghezza_ingresso(dati), massimo=TESTO_MASSIMO),
                                   "testo oltre il massimo")
     chiave = chiave or "anonimo"
-    if not _prendi_utente(chiave):
+    attesa = _ATTESA
+    inizio = time.monotonic()
+    if not _prendi_utente(chiave, attesa):
         return risposta_messaggio(MESSAGGIO_UTENTE, "richieste dell'utente già in corso")
-    if not _POSTI.acquire(blocking=False):
+    resto_attesa = max(0.0, attesa - (time.monotonic() - inizio))
+    preso = _POSTI.acquire(timeout=resto_attesa) if resto_attesa > 0 else _POSTI.acquire(blocking=False)
+    if not preso:
         _rilascia_utente(chiave)
         return risposta_messaggio(MESSAGGIO_PIENO, "esecutore di Lex pieno")
     stato_g = dict(vars(g))
@@ -144,9 +157,16 @@ def con_limite(calcolo: Callable[[], Any], *, secondi: float | None = None, chia
             setattr(g, nome, valore)
         return _materializza(calcolo())
 
+    una_volta = threading.Lock()
+
+    def libera_utente():
+        # Una sola volta: alla scadenza della richiesta oppure alla fine del calcolo, quale arriva prima.
+        if una_volta.acquire(blocking=False):
+            _rilascia_utente(chiave)
+
     def finito(_):
         _POSTI.release()
-        _rilascia_utente(chiave)
+        libera_utente()
 
     try:
         futuro = _ESECUTORE.submit(esegui)
@@ -157,5 +177,6 @@ def con_limite(calcolo: Callable[[], Any], *, secondi: float | None = None, chia
     try:
         return futuro.result(timeout=secondi)
     except _Scaduto:
+        libera_utente()  # il calcolo prosegue in sfondo sul suo posto dell'esecutore, l'utente può già chiedere altro
         _log.warning("Lex: richiesta oltre %.0f s, risposta di cortesia (il calcolo termina in sfondo)", secondi)
         return risposta_messaggio(MESSAGGIO_TEMPO.format(secondi=int(secondi)), f"oltre {int(secondi)} s")

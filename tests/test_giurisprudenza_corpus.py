@@ -257,3 +257,23 @@ def test_corpus_giurisprudenza_non_crasha_su_query_fts_con_data_e_punteggiatura(
     rows = corpus.cerca_sentenze(q="sentenza n. 8785 del 08/04/2026", limit=4)
 
     assert isinstance(rows, list)
+
+
+def test_ricerca_sentenze_oltre_il_tempo_massimo_non_blocca_lex(tmp_path: Path, monkeypatch):
+    """06/12/2026: la ricerca a testo pieno si interrompe al tempo massimo e non solleva errori."""
+    import pct.giurisprudenza_corpus as modulo
+
+    corpus = GestioneCorpusGiurisprudenza(str(tmp_path / "giurisprudenza_corpus.db"))
+    for numero in range(1, 4):
+        corpus.salva_sentenza({
+            "fonte": {"codice": "cassazione", "nome": "Corte di Cassazione", "tipo_fonte": "ufficiale"},
+            "titolo": f"Cassazione su prescrizione {numero}", "organo_giudicante": "Corte di Cassazione",
+            "numero_sentenza": str(numero), "anno_sentenza": 2026, "data_deposito": "2026-04-10",
+            "tipo_provvedimento": "sentenza", "massima_ufficiale": "Prescrizione del diritto al risarcimento.",
+            "stato_verifica": "verificata",
+        })
+    # Scadenza già passata: SQLite interrompe la query, la ricerca torna senza errore.
+    monkeypatch.setattr(modulo, "_secondi_ricerca_sentenze", lambda: -1.0)
+    assert corpus.cerca_sentenze(q="prescrizione risarcimento", limit=5) == []
+    monkeypatch.setattr(modulo, "_secondi_ricerca_sentenze", lambda: 8.0)
+    assert len(corpus.cerca_sentenze(q="prescrizione risarcimento", limit=5)) == 3

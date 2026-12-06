@@ -1,13 +1,25 @@
 from __future__ import annotations
 
 import hashlib
+import logging
 import os
 import re
 import sqlite3
+import time
 import uuid
 from contextlib import closing
 from pathlib import Path
 from typing import Any
+
+_log_corpus = logging.getLogger(__name__)
+
+
+def _secondi_ricerca_sentenze() -> float:
+    """Tempo massimo della ricerca a testo pieno nell'archivio delle sentenze (``SENTENZE_RICERCA_SECONDI``, 8 s)."""
+    try:
+        return max(0.5, float(os.environ.get("SENTENZE_RICERCA_SECONDI", "8")))
+    except ValueError:
+        return 8.0
 
 SCHEMA_GIURISPRUDENZA_CORPUS = (
     Path(__file__).resolve().parent / "sql" / "20260414_giurisprudenza_corpus.sql"
@@ -1110,19 +1122,34 @@ class GestioneCorpusGiurisprudenza:
                 LIMIT ?
             """
             candidati: dict[int, dict[str, Any]] = {}
-            for indice, ricerca in enumerate(ricerche):
-                # La ricerca «almeno un termine» (OR) su centinaia di migliaia di pronunce costa decine di secondi
-                # con termini comuni: serve solo se quella con tutti i termini non riempie la pagina.
-                if indice and len(candidati) >= limite:
-                    break
-                try:
-                    for row in conn.execute(sql, (ricerca, *filtri_params, rosa)).fetchall():
-                        candidati.setdefault(int(row["id"]), dict(row))
-                except sqlite3.OperationalError as exc:
-                    # Una sintassi FTS non valida si salta; un archivio illeggibile non è «nessun risultato».
-                    if "fts5" not in str(exc).lower() and "syntax" not in str(exc).lower():
-                        raise
-                    continue
+            # Tempo massimo della ricerca a testo pieno (06/12/2026): con l'archivio letto a freddo dal disco una
+            # ricerca OR su termini comuni durava oltre un minuto e la risposta di Lex scadeva. Oltre il limite
+            # SQLite interrompe la query e si usano i candidati già trovati (prima la ricerca con tutti i termini).
+            scadenza = time.monotonic() + _secondi_ricerca_sentenze()
+            conn.set_progress_handler(lambda: 1 if time.monotonic() > scadenza else 0, 20000)
+            try:
+                for indice, ricerca in enumerate(ricerche):
+                    # La ricerca «almeno un termine» (OR) su centinaia di migliaia di pronunce costa decine di
+                    # secondi con termini comuni: serve solo se quella con tutti i termini non riempie la pagina.
+                    if indice and len(candidati) >= limite:
+                        break
+                    if time.monotonic() > scadenza:
+                        break
+                    try:
+                        for row in conn.execute(sql, (ricerca, *filtri_params, rosa)).fetchall():
+                            candidati.setdefault(int(row["id"]), dict(row))
+                    except sqlite3.OperationalError as exc:
+                        messaggio = str(exc).lower()
+                        if "interrupted" in messaggio:
+                            _log_corpus.warning("Ricerca sentenze oltre %.0f s: uso i %d candidati già trovati",
+                                                _secondi_ricerca_sentenze(), len(candidati))
+                            break
+                        # Una sintassi FTS non valida si salta; un archivio illeggibile non è «nessun risultato».
+                        if "fts5" not in messaggio and "syntax" not in messaggio:
+                            raise
+                        continue
+            finally:
+                conn.set_progress_handler(None, 0)
             gia = {int(row["id"]) for row in per_estremi}
             ordinate = _riordina([row for key, row in candidati.items() if key not in gia], domanda, termini)
             from pct.giurisprudenza_richiami import precedenti_richiamati_prima

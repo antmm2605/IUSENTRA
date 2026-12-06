@@ -520,3 +520,32 @@ def test_modelli_in_preparazione_e_caricamento(monkeypatch):
         altre_fonti._carica_modelli()  # un altro caricamento in corso: non si ripete
     finally:
         altre_fonti._MODELLI_LOCK.release()
+
+
+def test_modelli_d_atto_si_fermano_al_limite(monkeypatch):
+    # Prova stabile del limite: modelli distinti oltre il limite chiesto (prima la riga era coperta solo per caso).
+    modelli = [({"codice": f"m{n}", "titolo": f"Ricorso per decreto ingiuntivo {n}", "materia": "Civile"},
+                ["decreto", "ingiuntivo", "ricorso", "civile"]) for n in range(1, 4)]
+    monkeypatch.setattr(altre_fonti, "_MODELLI", modelli)
+    risultati = altre_fonti.cerca_modelli(leggi_domanda("decreto ingiuntivo"), limite=2)
+    assert [r.chiave for r in risultati] == ["modello:m1", "modello:m2"]
+
+
+def test_senza_riscaldamento_una_ricerca_intera_entro_il_limite_dichiara_pronta(monkeypatch):
+    # Prova stabile, senza dipendere dai tempi della macchina: a freddo e senza riscaldamento avviato, la prima
+    # ricerca intera che risulta «già calda» dichiara pronto il processo.
+    import lex.ricerca_unica as ricerca_unica
+
+    monkeypatch.setattr(ricerca_unica, "_RISCALDAMENTO_AVVIATO", False)
+    monkeypatch.setattr(ricerca_unica, "_gia_caldo", lambda gruppi, tempi: True)
+    monkeypatch.setattr(ricerca_unica, "_lavori", lambda d, tipi, **_k: {"norme": lambda: ([], [], 0)})
+    pronto = ricerca_unica._PRONTO.is_set()
+    ricerca_unica._PRONTO.clear()
+    try:
+        esito = ricerca_unica.cerca("usucapione", ["norme"], config={})
+        assert esito["ok"] and ricerca_unica._PRONTO.is_set()
+    finally:
+        if pronto:
+            ricerca_unica._PRONTO.set()
+        else:
+            ricerca_unica._PRONTO.clear()

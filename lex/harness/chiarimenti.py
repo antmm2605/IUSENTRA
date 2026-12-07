@@ -90,6 +90,19 @@ def testo_chiarimento_strumento(scelte: list[str], nomi: list[str], motivo: str 
             "**Scegli una delle domande e rimandala**\n" + righe)
 
 
+def testo_risposta_pronta(nome: str, alternative: list[str], motivo: str = "", nota: str = "") -> str:
+    """Intestazione della risposta pronta sulla prima scelta: il dubbio resta scritto in testa, con le alternative."""
+    altre = " o ".join(f"«{a}»" for a in alternative)
+    perche = f"\n- Perché il dubbio: {motivo[0].upper()}{motivo[1:].rstrip('.')}." if motivo else ""
+    return (f"**Ho preparato la risposta per: {nome}**\n"
+            "- Dai fatti descritti non riconosco con certezza lo strumento: questa è l'ipotesi più vicina. Norme, termini "
+            "e passi qui sotto valgono solo per questo strumento: verifica che sia il tuo caso prima di usarli.\n"
+            f"- **Se invece il caso è {altre}**, clicca sul pulsante dell'alternativa («Se invece il caso è…») oppure "
+            "rimanda la domanda aggiungendo in fondo «(strumento: nome dello strumento)»: apro la risposta completa "
+            "di quello." + perche
+            + (("\n" + nota) if nota else ""))
+
+
 def testo_chiedi_fatti() -> str:
     return ("**Servono i fatti**\n"
             "- La domanda è troppo generica per scegliere lo strumento giusto, e non voglio indovinare. Indicami:\n"

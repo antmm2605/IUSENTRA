@@ -192,7 +192,37 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
               + (f"; {len(esito.affermazioni_tolte)} affermazioni non verificate escluse" if esito.affermazioni_tolte else "")
               + (f"; {len(esito.citazioni_non_verificate)} riferimenti da controllare" if esito.citazioni_non_verificate else "")
               + ".")
-    return _payload(domanda, esito.testo, esito.affidabilita, motivo, esito.fonti, esito.regola, esito.to_dict())
+    payload = _payload(domanda, esito.testo, esito.affidabilita, motivo, esito.fonti, esito.regola, esito.to_dict())
+    _scelte_a_un_clic(payload, esito)
+    return payload
+
+
+def _scelte_a_un_clic(payload: dict[str, Any], esito) -> None:
+    """Strumento non certo: le scelte diventano pulsanti che rimandano la domanda con lo strumento indicato.
+
+    Risposta pronta sulla prima scelta: il segnale del dubbio sta nel payload (``scelta: "proposta"``, lo strumento
+    proposto e le ``alternative``) e nella motivazione dell'affidabilità, così la chat lo mostra sempre."""
+    registro = esito.registro or {}
+    if registro.get("scelta") == "proposta":
+        proposto, alternative = registro["strumento_proposto"], registro["alternative"]
+        payload["lex_harness"].update(scelta="proposta", strumento_proposto=proposto, alternative=alternative)
+        payload["confidence_reason"] = (f"Strumento non certo: risposta preparata per «{proposto['nome']}», con "
+                                        f"{len(alternative)} alternativa/e a un clic. " + payload["confidence_reason"])
+        titolo, sopra = "Se invece il caso è…", True
+        voci = [(a["nome"], a["domanda"]) for a in alternative]
+    elif esito.regola == "chiarimento_strumento" and registro.get("nomi_scelte"):
+        titolo, sopra = "Scegli lo strumento", False
+        voci = list(zip(registro["nomi_scelte"], registro["scelte"]))
+    else:
+        return
+    # Le alternative di una risposta pronta stanno sopra la risposta (placement «top»): il dubbio si vede subito.
+    blocchi: list[dict[str, Any]] = [{"type": "actions", "title": titolo, **({"placement": "top"} if sopra else {}), "items": [
+        {"kind": "lex_strumento", "label": nome, "prompt": domanda, "icon": "arrow-repeat"} for nome, domanda in voci]}]
+    if esito.fonti:
+        # Con i blocchi della chat le fonti si mostrano in un blocco: senza, il riquadro «Fonti» non comparirebbe.
+        blocchi.append({"type": "source_card", "title": "Fonti", "items": [
+            {"title": fonte["title"], "url": fonte["url"]} for fonte in esito.fonti]})
+    payload["lex_unified_chat"] = {"engine": payload["engine"], "renderer_blocks": blocchi}
 
 
 def _confronto_pena_abbreviato(domanda: str) -> dict[str, Any] | None:

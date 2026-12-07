@@ -292,10 +292,12 @@ def test_chiarimento_con_risposta_condizionata_e_alternative(vicini_finti, monke
     risposta = rispondi(
         "Il venditore non si è presentato al rogito e avevamo dato 15.000 euro di caparra confirmatoria: che facciamo?"
     )
-    assert risposta.regola == "chiarimento_strumento"
-    assert risposta.testo.startswith("**Se il caso riguarda ")
+    # Risposta pronta + alternative (decisione del 30/11/2026): risposta completa della prima scelta, dubbio in testa.
+    assert risposta.regola == risposta.registro["strumento_proposto"]["regola"]
+    assert risposta.registro["scelta"] == "proposta"
+    assert risposta.testo.startswith("**Ho preparato la risposta per: ")
     assert risposta.norme_verificate
-    assert len(risposta.registro["scelte"]) == 2
+    assert len(risposta.registro["alternative"]) == 1
 
 
 def test_impugnazione_senza_tipo_di_decisione_chiede_gli_estremi(vicini_finti):

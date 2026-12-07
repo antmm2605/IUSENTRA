@@ -174,3 +174,70 @@ def fuori_rito(regola: str, prima: str, testo: str) -> bool:
     # Fuori rito solo se il testo indica il rito della prima scelta e non quello della scelta: un testo che non dice il
     # processo («abbiamo perso in secondo grado») lascia entrambe.
     return (non_penale and not penale) if penale_r else (penale and not non_penale)
+
+
+# ------------------------------------------------------------------- 5. risposta pronta sulla prima scelta
+# Decisione dell'avvocato del 30/11/2026: quando lo strumento non è certo Lex prepara subito la risposta sulla prima
+# scelta (norma vigente, termini, passi) e tiene le alternative a un clic. I limiti sono fissi: mai lo strumento della
+# parte opposta (prima il lato), mai una domanda vaga (lì si chiedono i fatti), mai con una pretesa negata.
+# Restano alla sola scelta, per prudenza (misura del 07/12/2026 sulle 507 frasi di sviluppo):
+# - le bozze d'atto: non si redige su uno strumento incerto (dentro un fascicolo la bozza verrebbe anche salvata);
+# - le domande di solo termine: lì la risposta è una scadenza, e la prima scelta era giusta 11 volte su 15 (73%);
+# - le scelte di riti diversi (penale e non penale insieme): prima scelta giusta 10 volte su 16 (62%).
+TIPI_CON_RISPOSTA_PRONTA = frozenset({"parere"})
+
+
+def risposta_pronta_esclusa(scelta, c, f) -> str:
+    """Perché sulla prima delle scelte proposte NON si prepara la risposta; stringa vuota se si può preparare.
+
+    ``scelta`` è la Scelta della modalità S con le sue 2-3 scelte (precisazione), ``c`` la comprensione, ``f`` i fatti."""
+    from .ambito import PENALE, accusato_in_prima_persona, parla_l_accusato, rito, si_presenta_vittima
+    from .lato import famiglia, lato_della_parte, scelte_sul_lato
+    from .significato import voci
+    from .riconoscimento import (PAROLE_GENERICA, _per_nome, _racconta_un_reato_subito, _strumenti_della_difesa, lato_scritto,
+                                 variante_attiva)
+
+    if c.tipo not in TIPI_CON_RISPOSTA_PRONTA:
+        return "tipo di richiesta senza risposta pronta"
+    # Solo le scelte della modalità S: è la sola con «prima il lato, poi si decide solo con un segnale forte».
+    if len(scelta.precisazione) < 2 or scelta.fonte in ("", "regole") or variante_attiva() != "S":
+        return "le scelte non vengono dalla struttura sicura"
+    testo, prima = f.testo, scelta.precisazione[0]
+    # Domanda vaga: si chiedono i fatti, non si prepara una risposta.
+    if scelta.chiedi_fatti or scelta.materie or "domanda vaga" in scelta.fonte:
+        return "domanda vaga"
+    if not (c.racconto or f.importi or f.eventi) and len(piano(testo).split()) <= PAROLE_GENERICA:
+        return "domanda vaga"
+    # Pretesa negata («non chiedo la proprietà»): la prima scelta nasce da un'esclusione, non da un fatto.
+    if pretese_negate(testo) or scelta.fonte.startswith(("proprietà esclusa", "istituto escluso")):
+        return "pretesa negata"
+    # Materia e fase: scelte di riti diversi dicono che non si sa nemmeno quale processo è.
+    if len({rito(x) == PENALE for x in scelta.precisazione}) > 1:
+        return "scelte di riti diversi"
+    # Il lato prima di tutto: scritto nel testo e coerente con la prima scelta.
+    if prima in lati_vietati(testo, _per_nome()) or fuori_lato(prima, testo):
+        return "lato opposto"
+    if not lato_scritto(prima, testo) or scelte_sul_lato(testo, prima):
+        return "lato non scritto"
+    fam = famiglia(prima)
+    # Il dubbio dichiarato dalla modalità S è proprio il lato: la prima scelta deve essere lo strumento del lato scritto.
+    if scelta.motivo.startswith("chi agisce o chi subisce") and not (fam and lato_della_parte(testo, fam[0]) == fam[1]):
+        return "lato non scritto"
+    if fam and any((altra := famiglia(x)) and altra[0] == fam[0] and altra[1] != fam[1] for x in scelta.precisazione[1:]):
+        return "lato non scritto"
+    vittima = si_presenta_vittima(testo)
+    accusato = accusato_in_prima_persona(testo) or (parla_l_accusato(testo) and not vittima)
+    if prima in _DELLA_PERSONA_OFFESA and (accusato or not (vittima or _racconta_un_reato_subito(testo))):
+        return "lato opposto" if accusato else "lato non scritto"
+    if prima in _strumenti_della_difesa() and not accusato:
+        return "lato opposto" if vittima else "lato non scritto"
+    # Chi scrive subisce (accusato, condannato, convenuto, spoliatore) o agisce (vittima, attore): la prima scelta non
+    # può essere uno strumento che il catalogo assegna al lato opposto.
+    t = piano(testo)
+    lato_prima = next((v.lato for v in voci() if v.regola == prima), None)
+    subisce = bool(accusato or _CONDANNATO_CIVILE.search(t) or _SPOLIATORE.search(t)
+                   or (_CONVENUTO.search(t) and not _ATTORE.search(t)))
+    agisce = bool(vittima or (_ATTORE.search(t) and not _CONVENUTO.search(t)))
+    if (subisce and not agisce and lato_prima == "attivo") or (agisce and not subisce and lato_prima == "passivo"):
+        return "lato opposto"
+    return ""

@@ -933,18 +933,23 @@
     );
   }
 
-  function renderLexMessageRenderer(payload) {
+  // I blocchi con placement «top» (le alternative di una risposta preparata su uno strumento non certo) stanno
+  // sopra la risposta; tutti gli altri restano sotto, come sempre.
+  function renderLexMessageRenderer(payload, placement) {
     var unified = unifiedChatPayload(payload);
-    var blocks = unified && Array.isArray(unified.renderer_blocks) ? unified.renderer_blocks : [];
+    var top = placement === 'top';
+    var blocks = (unified && Array.isArray(unified.renderer_blocks) ? unified.renderer_blocks : []).filter(function (block) {
+      return (String(block && block.placement || '') === 'top') === top;
+    });
     if (!blocks.length) {
       return '';
     }
     var engine = String(unified.engine || 'Lex Studio Reasoner').trim();
     return (
       '<div class="pct-ai-unified-chat" data-lex-component="LexUnifiedChat">' +
-        '<div class="pct-ai-unified-chat__meta">' +
+        (top ? '' : '<div class="pct-ai-unified-chat__meta">' +
           '<i class="bi bi-cpu"></i><span>' + escapeHtml(engine) + '</span>' +
-        '</div>' +
+        '</div>') +
         blocks.map(function (block) {
           var type = String(block && block.type || '').trim();
           if (type === 'warning') {
@@ -1949,9 +1954,11 @@
     var includeExports = !(options && options.includeExports === false)
       && !(payload && (payload.disableExports || payload.disable_exports));
     var unifiedRenderer = renderLexMessageRenderer(payload);
-    if (unifiedRenderer) {
+    var unifiedTop = renderLexMessageRenderer(payload, 'top');
+    if (unifiedRenderer || unifiedTop) {
       return (
         renderReferenceLabel(payload && payload.referenceLabel) +
+        unifiedTop +
         answer +
         renderConfidence(payload) +
         unifiedRenderer +

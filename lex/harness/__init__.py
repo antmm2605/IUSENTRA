@@ -87,6 +87,7 @@ def _nome_regola(regola: str) -> str:
     return next((v.nome for v in voci() if v.regola == regola), regola.replace("_", " "))
 
 
+AFFIDABILITA_STRUMENTO_PROPOSTO = 0.7   # risposta pronta su uno strumento non certo: al più «media» (alta da 0,8)
 DISTACCO_MASSIMO = 0.12     # una proposta resta solo se non è più lontana di così dal primo strumento
 SOGLIA_SIGNIFICATO = 0.22   # somiglianza minima per proporre uno strumento: fuori materia <= 0,16, in materia >= 0,26 (24/11)
 
@@ -109,7 +110,8 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
     if c.tipo == "norma":
         return risposta_norma(domanda)
     from .chiarimenti import (impugnazione_generica, materia_da_chiarire, testo_chiarimento, testo_chiarimento_lato, testo_chiarimento_strumento,
-                              testo_chiedi_fatti, testo_dati_mancanti, testo_di_che_si_tratta, testo_fuori_materia)
+                              testo_chiedi_fatti, testo_dati_mancanti, testo_di_che_si_tratta, testo_fuori_materia,
+                              testo_risposta_pronta)
     from . import querela
 
     if impugnazione_generica(domanda):
@@ -158,7 +160,10 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
             scelte = [f"{base} (strumento: {n})" for n in nomi_scelte]
             chiarimento = testo_chiarimento_strumento(scelte, nomi_scelte, scelta.motivo, querela.nota(f.testo))
             anteprima = None
-            if c.tipo == "parere" and strumento_indicato(scelte[0]) == scelta.precisazione[0]:
+            from . import scelte_sicure
+
+            esclusa = scelte_sicure.risposta_pronta_esclusa(scelta, c, f)
+            if (c.tipo == "parere" or not esclusa) and strumento_indicato(scelte[0]) == scelta.precisazione[0]:
                 # Usa lo stesso flusso verificato della scelta manuale. Il suffisso riconosciuto evita
                 # di avviare una seconda ricerca di candidati; la risposta resta condizionata all'ipotesi.
                 proposta = rispondi(scelte[0], oggi=f.oggi, comprensione=c)
@@ -166,6 +171,25 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
                         and proposta.norme_verificate and proposta.fonti and not proposta.affermazioni_tolte
                         and not proposta.citazioni_non_verificate):
                     anteprima = proposta
+                elif not esclusa:
+                    esclusa = "la risposta sulla prima scelta non supera la verifica delle fonti o chiede altri dati"
+            elif not esclusa:
+                esclusa = "la prima scelta non ha un nome univoco nel catalogo"
+            riconoscimento = {"fonte": scelta.fonte, "candidati": list(scelta.precisazione),
+                              "confidenza": scelta.confidenza, "motivo": scelta.motivo}
+            if anteprima is not None and not esclusa:
+                # Risposta pronta + alternative (decisione dell'avvocato del 30/11/2026): la risposta completa della
+                # prima scelta, con il dubbio in testa e nel registro; le alternative restano a un clic.
+                alternative = [{"regola": x, "nome": n, "domanda": d} for x, n, d in
+                               zip(scelta.precisazione[1:3], nomi_scelte[1:3], scelte[1:3])]
+                anteprima.testo = (testo_risposta_pronta(nomi_scelte[0], [a["nome"] for a in alternative], scelta.motivo,
+                                                         querela.nota(f.testo)) + "\n\n" + anteprima.testo)
+                # Le norme sono verificate, ma lo strumento non è certo: l'affidabilità non può risultare «alta».
+                anteprima.affidabilita = min(anteprima.affidabilita, AFFIDABILITA_STRUMENTO_PROPOSTO)
+                anteprima.registro = {**anteprima.registro, "scelta": "proposta",
+                                      "strumento_proposto": {"regola": scelta.precisazione[0], "nome": nomi_scelte[0]},
+                                      "alternative": alternative, "riconoscimento": riconoscimento}
+                return anteprima
             if anteprima is not None:
                 riferimenti = "\n".join(f"- {fonte['title']}: {fonte['url']}" for fonte in anteprima.fonti)
                 chiarimento = (f"**Se il caso riguarda {nomi_scelte[0]}**\n\n"
@@ -177,8 +201,8 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
                                    fonti=anteprima.fonti if anteprima else [],
                                    norme_verificate=anteprima.norme_verificate if anteprima else [],
                                    registro={"rule": "chiarimento_strumento", "scelte": scelte,
-                                             "riconoscimento": {"fonte": scelta.fonte, "candidati": list(scelta.precisazione),
-                                                                "confidenza": scelta.confidenza, "motivo": scelta.motivo}})
+                                             "nomi_scelte": nomi_scelte, "risposta_pronta_esclusa": esclusa,
+                                             "riconoscimento": riconoscimento})
         if regola is None and scelta.materie and (c.tipo in {"parere", "redazione"}
                                                   or (c.tipo == "termine" and len(domanda.split()) <= 13)):
             # Domanda vaga: Lex chiede di che cosa si tratta, con le materie possibili (non tace e non propone regole

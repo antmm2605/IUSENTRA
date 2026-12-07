@@ -514,3 +514,23 @@ for (const href of [
   } })
   assert.ok(html.includes('download href="' + href + '"'))
 }
+
+// Risposta pronta su uno strumento non certo: le alternative (placement «top») stanno sopra la risposta, le fonti sotto.
+{
+  const domanda = 'Possiamo impugnare la sentenza? (strumento: ricorso per cassazione civile)'
+  const html = hooks.buildAnswerHtml({ answer: '**Ho preparato la risposta per: appello civile**', lex_unified_chat: {
+    engine: 'Lex — harness passo per passo',
+    renderer_blocks: [
+      { type: 'actions', placement: 'top', title: 'Se invece il caso è…',
+        items: [{ kind: 'lex_strumento', label: 'ricorso per cassazione civile', prompt: domanda }] },
+      { type: 'source_card', title: 'Fonti', items: [{ title: 'Normattiva — art. 325 c.p.c.', url: 'https://www.normattiva.it/x' }] },
+    ],
+  } }, { includeExports: false })
+  const pulsante = html.indexOf('data-lex-action="' + domanda + '"')
+  const risposta = html.indexOf('Ho preparato la risposta per')
+  const fonti = html.indexOf('Normattiva — art. 325 c.p.c.')
+  assert.ok(pulsante >= 0 && risposta >= 0 && fonti >= 0)
+  assert.ok(html.indexOf('Se invece il caso è…') < risposta, 'le alternative stanno sopra la risposta')
+  assert.ok(pulsante < risposta && risposta < fonti, 'pulsante sopra, fonti sotto')
+  assert.equal(html.split('data-lex-action=').length - 1, 1)
+}

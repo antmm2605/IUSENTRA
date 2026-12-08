@@ -1,3 +1,9 @@
+## 2.490.35 — 08/12/2026
+
+- Allinea gli override delle dipendenze frontend alle correzioni di sicurezza di glob, hono, minimatch, ws e cross-spawn, rimuovendo i vincoli che impedivano l'aggiornamento automatico.
+- Il deploy verifica nuovamente commit e servizi prima della manutenzione e produce una ricevuta con inventari, immagini obsolete rimosse, backup conservati, cache e socket verificati. Le risorse non attribuibili restano esplicitamente distinte dalle rimozioni riuscite.
+- Conserva la correzione della Ricerca Studio della 2.490.34 e i relativi controlli di isolamento, visibilità, ordinamento e paginazione.
+
 ## 2.490.34 — 08/12/2026
 
 - Ricerca Studio applica il limite dopo i controlli di visibilità: i risultati privati di altri utenti non nascondono più quelli consultabili successivi, sia con FTS sia con LIKE.

@@ -333,17 +333,41 @@ def test_backup_script_non_archivia_ollama_rigenerabile(tmp_path: Path):
     assert "ollama" not in listing.lower()
 
 
-@pytest.mark.parametrize('mode,expected',[('missing',0),('ok',0),('failed',17)])
-def test_workflow_cleanup_is_scoped_and_preserves_failure(tmp_path,mode,expected):
- import shlex, yaml
- workflow=yaml.safe_load((REPO_ROOT / '.github/workflows/deploy-hetzner.yml').read_text());steps=[s for job in workflow['jobs'].values() for s in job.get('steps',[]) if s.get('name')=='Pulizia immagini e cache build Docker'];assert len(steps)==1
- command=shlex.split(steps[0]['run'])[-1]
- repo=tmp_path/'repo';repo.mkdir();snapshot=tmp_path/'tmp-backup-snapshot';snapshot.mkdir();(snapshot/'kept').write_text('backup')
- command=command.replace('/opt/iusentra/repo',str(repo)).replace('/opt/iusentra/tmp-backup-snapshot',str(snapshot))
- bindir=tmp_path/'bin';bindir.mkdir();calls=tmp_path/'docker.calls';docker=bindir/'docker';docker.write_text('#!/bin/sh\nprintf "%s\\n" "$*" >> "'+str(calls)+'"\n');docker.chmod(0o700)
- if mode!='missing':
-  script=repo/'deploy/hetzner/cleanup_docker_images.sh';script.parent.mkdir(parents=True);script.write_text('exit '+('17' if mode=='failed' else '0')+'\n')
- env={**os.environ,'PATH':str(bindir)+':'+os.environ['PATH']};result=subprocess.run(['bash','-c',command],env=env,capture_output=True,text=True)
- assert result.returncode==expected
- assert not calls.exists(),'No global Docker command is authorized if cleanup helper is missing'
- assert (snapshot/'kept').read_text()=='backup'
+@pytest.mark.parametrize("mode,expected", [("missing", 0), ("ok", 0), ("failed", 17)])
+def test_workflow_cleanup_is_scoped_and_preserves_failure(tmp_path, mode, expected):
+    import yaml
+
+    if not shutil.which("bash"):
+        pytest.skip("bash non disponibile")
+    workflow = yaml.safe_load((REPO_ROOT / ".github/workflows/deploy-hetzner.yml").read_text())
+    steps = [step for job in workflow["jobs"].values() for step in job.get("steps", [])
+             if step.get("name") == "Pulizia immagini e cache build Docker"]
+    assert len(steps) == 1
+    repo = tmp_path / "repo"
+    repo.mkdir()
+    snapshot = tmp_path / "tmp-backup-snapshot"
+    snapshot.mkdir()
+    (snapshot / "kept").write_text("backup")
+    command = steps[0]["run"].replace("/opt/iusentra/repo", _bash_path(repo))
+    command = command.replace("/opt/iusentra/tmp-backup-snapshot", _bash_path(snapshot))
+    bindir = tmp_path / "bin"
+    bindir.mkdir()
+    calls = tmp_path / "docker.calls"
+    docker = bindir / "docker"
+    docker.write_text("#!/bin/sh\nprintf '%s\\n' \"$*\" >> " + shlex.quote(_bash_path(calls)) + "\n")
+    docker.chmod(0o700)
+    ssh = bindir / "ssh"
+    ssh.write_text('#!/bin/sh\nfor remote_command; do :; done\nexec bash -c "$remote_command"\n')
+    ssh.chmod(0o700)
+    if mode != "missing":
+        script = repo / "deploy/hetzner/cleanup_docker_images.sh"
+        script.parent.mkdir(parents=True)
+        script.write_text("echo 'fixture cleanup'\nexit " + ("17" if mode == "failed" else "0") + "\n")
+    env = {**os.environ, "PATH": str(bindir) + os.pathsep + os.environ["PATH"],
+           "HETZNER_USER": "fixture", "HETZNER_HOST": "fixture.invalid"}
+    result = subprocess.run(["bash", "-c", command], cwd=tmp_path, env=env,
+                            capture_output=True, text=True, check=False)
+    assert result.returncode == expected
+    assert not calls.exists(), "Nessun comando Docker globale è autorizzato"
+    assert (snapshot / "kept").read_text() == "backup"
+    assert (tmp_path / "artifacts/deploy/image-cleanup.txt").read_text()

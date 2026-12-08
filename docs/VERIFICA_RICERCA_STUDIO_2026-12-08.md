@@ -179,3 +179,46 @@ Non richiamare reindicizzazioni o correzioni dei dati per questa patch.
 In caso di errore, fermarsi al gate che lo segnala; il ripristino del codice
 segue la procedura del profilo `deploy/hetzner`, senza ripristinare database
 per una modifica che non ne cambia schema o contenuti.
+
+## Seguito della pubblicazione: candidata 2.490.35
+
+La 2.490.34 è stata pubblicata su `main` nel commit
+`753bd0cc5e4a27b9ba64f3f465498fcd2be64426`, con albero identico a quello
+verificato localmente. Il connettore GitHub era già autorizzato: la codifica
+Base64 prevista dall'API ha consentito il trasferimento integrale dei file
+per i quali il percorso UTF-8 non aveva completato l'operazione.
+
+Un run indipendente di Dependabot ha rilevato vincoli che impedivano
+l'aggiornamento automatico delle dipendenze. Non era un test della ricerca
+né uno dei 132 controlli richiesti. Sono stati corretti gli override di
+glob, hono, minimatch, ws e cross-spawn e i duplicati nel package frontend;
+il lockfile è stato rigenerato senza aggiornamenti generali. L'audit completo
+passa da 12 avvisi (3 elevati, 8 moderati, 1 basso) a zero. I 16 test di
+sicurezza delle dipendenze e il typecheck passano.
+
+La richiesta successiva comprende la manutenzione del server dopo il deploy.
+La 2.490.35 aggiunge `post_deploy_cleanup.py` e una ricevuta Actions per lo
+stesso SHA, con verifica preventiva del commit e dei servizi, inventari
+prima/dopo e distinzione fra rimozioni riuscite e risorse conservate. Le
+protezioni delle immagini in uso e di ripristino rimangono nel comando
+esistente. I backup dei tenant non vengono modificati dalla manutenzione;
+la rotazione resta nel backup preventivo verificato. Cache non attribuite
+e socket non dimostrati orfani restano conservati e dichiarati.
+
+I collegamenti fra workflow, script di pulizia, backup e servizi sono stati
+ricostruiti dai sorgenti (**INFERRED**); Graphify non è disponibile in questa
+sessione. La suite aggiuntiva è registrata nel core (fase 10) e nella
+copertura critica. Il nuovo commit richiede nuovamente CI completa,
+verifica della release realmente in esecuzione e ricevuta della manutenzione;
+nessuno di questi esiti remoti è sostituito dalle prove locali.
+
+La verifica integrata della 2.490.35 comprende **98 test Python superati in
+31,09 secondi**, su manutenzione, protezione del rollback, retention,
+backup strutturati, sincronizzazione del deploy, packaging e contratti API.
+Include 40 nuovi casi di manutenzione e verifica il codice d'uscita dello
+step immagini completo anche attraverso `tee`, mediante SSH e Docker finti.
+Sono superati anche i 16 test di sicurezza delle dipendenze, i sei test
+della provenienza, il typecheck e la build Vite. I 905 sorgenti e 330 asset
+risultano concordanti: nessun asset pubblicato cambia, soltanto il manifesto
+dei tre input aggiornati. I test usano dati sintetici e non attestano una
+prova sulla macchina Windows/Docker reale dell'utente.

@@ -49,6 +49,7 @@ CORE_CI_ITEM_SPLIT_PHASES = set(CORE_CI_SUBSHARDS)
 #  La chiave e' il percorso, il valore il numero di fase come lo scrivono
 #  CORE_CI_SUBSHARDS e le "phase:" di ci.yml (numerazione da 1).
 CORE_CI_PINNED_PHASES: dict[str, int] = {
+    "tests/test_hetzner_post_deploy_cleanup.py": 10,
     "tests/test_deposit_query_worker_runtime.py": 9,
     "tests/test_lex_deposit_query_tool.py": 9,
     "tests/test_pec_audit_query_connection.py": 9,
@@ -318,6 +319,7 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         REPO_ROOT / "tests" / "test_tracking_passivo_sql.py",
         REPO_ROOT / "tests" / "test_tracking_passivo_migration.py",
         REPO_ROOT / "tests" / "test_docker_cleanup_rollback.py",
+        REPO_ROOT / "tests" / "test_hetzner_post_deploy_cleanup.py",
         REPO_ROOT / "tests" / "test_preventivi_sql_concurrency.py",
         REPO_ROOT / "tests" / "test_timesheet_command_json.py",
         REPO_ROOT / "tests" / "test_timer_timesheet_atomico.py",
@@ -623,6 +625,7 @@ CORE_TARGETS: tuple[Path, ...] = (
     REPO_ROOT / "tests" / "test_tracking_passivo_sql.py",
     REPO_ROOT / "tests" / "test_tracking_passivo_migration.py",
     REPO_ROOT / "tests" / "test_docker_cleanup_rollback.py",
+    REPO_ROOT / "tests" / "test_hetzner_post_deploy_cleanup.py",
     REPO_ROOT / "tests" / "test_preventivi_sql_concurrency.py",
     REPO_ROOT / "tests" / "test_timesheet_command_json.py",
     REPO_ROOT / "tests" / "test_template_runtime_snapshot_sql.py",

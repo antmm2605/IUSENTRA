@@ -13,6 +13,17 @@ distribuite (deploy del 29/10 fermo su un turno CI oltre il tempo).
 
 ## Registro dei punti
 
+### 8 dicembre 2026 — Completamento rilascio ricerca e manutenzione, candidata 2.490.35
+
+La correzione di Ricerca Studio 2.490.34 è pubblicata su `main` nel commit
+`753bd0cc5e4a27b9ba64f3f465498fcd2be64426`. Il seguito allinea cinque pin di
+dipendenze segnalati dall'updater automatico e aggiunge una ricevuta della
+manutenzione dopo il controllo reale della release sul server. L'audit
+completo passa da 12 avvisi a zero senza modificare soglie o regole CI.
+Gli esiti CI, deploy e pulizia del nuovo SHA devono essere riscontrati
+separatamente: il codice della procedura non costituisce prova di esecuzione.
+Restano esclusi gli archivi reali e le risorse tecniche non attribuite.
+
 ### 8 dicembre 2026 — Ricerca Studio, candidata 2.490.34
 
 Il caso sintetico con 300 risultati privati altrui e un risultato consultabile

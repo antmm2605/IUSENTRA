@@ -295,6 +295,31 @@ l'inventario, conservare le parti richieste dalle immagini e registrare
 spazio, elementi protetti ed eventuali problemi prima di chiudere il lavoro.
 Volumi, database, dati e progetti estranei restano esclusi.
 
+### Ricevuta dopo il deploy
+
+Dalla 2.490.35 il workflow richiama `post_deploy_cleanup.py` dopo i controlli
+di salute della release. Il comando richiede lo SHA atteso e un percorso
+per il rapporto JSON; prima di rimuovere risorse confronta nuovamente il
+commit remoto e i servizi applicativi con la release distribuita.
+
+La ricevuta registra gli inventari tecnici prima e dopo, le immagini
+protette, l'esito della pulizia attribuita, i manifest dei backup strutturati,
+lo spazio disponibile e i socket di prodotto effettivamente verificabili.
+Le copie dei database operativi e gli archivi dei tenant non vengono letti
+o modificati dalla manutenzione. La retention dei backup rimane quella del
+backup preventivo verificato, senza cancellazioni aggiuntive per supposizione.
+
+Un inventario della cache non costituisce prova di appartenenza: i record
+senza provenienza restano nel rapporto fra le risorse conservate. Un socket
+attivo, un collegamento simbolico o un percorso non riconosciuto non viene
+rimosso. Un errore produce una ricevuta con esito non positivo.
+
+GitHub conserva `post-deploy-cleanup-<SHA>-<run>-<tentativo>` per 14 giorni,
+con il rapporto JSON e il log della pulizia delle immagini. Ogni tentativo
+usa un percorso remoto distinto, evitando ricevute vecchie nei rerun.
+Per attestare la manutenzione leggere
+le rimozioni e le risorse conservate del rapporto, oltre all'esito del job.
+
 
 ### Immagine verificata dopo il backup preventivo
 

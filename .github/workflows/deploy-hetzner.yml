@@ -581,13 +581,43 @@ jobs:
         if: ${{ always() && steps.setup_ssh.outcome == 'success' }}
         run: |
           set -euo pipefail
+          mkdir -p artifacts/deploy
           ssh -i ~/.ssh/id_deploy \
               -o BatchMode=yes \
               -o ConnectTimeout=15 \
               -o StrictHostKeyChecking=yes \
               -o UserKnownHostsFile=~/.ssh/known_hosts \
               "${HETZNER_USER}@${HETZNER_HOST}" \
-              'set -e; cd /opt/iusentra/repo; if [ -f deploy/hetzner/cleanup_docker_images.sh ]; then bash deploy/hetzner/cleanup_docker_images.sh; else echo "Pulizia non eseguita: script attribuito assente; cache e backup conservati."; fi'
+              'set -e; cd /opt/iusentra/repo; if [ -f deploy/hetzner/cleanup_docker_images.sh ]; then bash deploy/hetzner/cleanup_docker_images.sh; else echo "Pulizia non eseguita: script attribuito assente; cache e backup conservati."; fi' \
+              | tee artifacts/deploy/image-cleanup.txt
+
+      - name: Verifica e ricevuta manutenzione dopo deploy
+        id: cleanup_report
+        if: ${{ success() && steps.gate.outputs.superato != 'true' }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          [[ "$GITHUB_RUN_ID" =~ ^[0-9]+$ && "$GITHUB_RUN_ATTEMPT" =~ ^[1-9][0-9]*$ ]] || exit 1
+          mkdir -p artifacts/deploy
+          ssh_args=(-i ~/.ssh/id_deploy -o BatchMode=yes -o ConnectTimeout=15
+                    -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts)
+          target="${HETZNER_USER}@${HETZNER_HOST}"
+          report="/opt/iusentra/post-deploy-cleanup-${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          cleanup_exit=0
+          ssh "${ssh_args[@]}" "$target" \
+            "cd /opt/iusentra/repo && python3 deploy/hetzner/post_deploy_cleanup.py --expected-sha '${GITHUB_SHA}' --report '${report}'" \
+            || cleanup_exit=$?
+          scp "${ssh_args[@]}" "${target}:${report}" artifacts/deploy/post-deploy-cleanup.json
+          exit "$cleanup_exit"
+
+      - name: Conserva ricevuta manutenzione server
+        if: ${{ always() && hashFiles('artifacts/deploy/*') != '' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: post-deploy-cleanup-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifacts/deploy/
+          retention-days: 14
+          if-no-files-found: error
 
       - name: Summary deploy
         if: always()
@@ -615,6 +645,7 @@ jobs:
             echo "| Commit remoto | \`${{ steps.state.outputs.remote_head || 'n/d' }}\` |"
             echo "| Gia deployato | \`${{ steps.current.outputs.already_deployed || 'n/d' }}\` |"
             echo "| Backup preventivo | ${backup_state} |"
+            echo "| Ricevuta manutenzione | ${{ steps.cleanup_report.outcome || 'non eseguita' }} |"
             echo "| Esito | ${{ job.status }} |"
             echo
             if [ -n "${HETZNER_DOMAIN:-}" ]; then

@@ -1,5 +1,10 @@
-import pct.global_search.repository as repository_module
+import sqlite3
+from contextlib import closing
+from types import SimpleNamespace
 
+import pytest
+
+import pct.global_search.repository as repository_module
 from pct.global_search.adapters import (
     ClientiSearchAdapter,
     DocumentiSearchAdapter,
@@ -7,6 +12,7 @@ from pct.global_search.adapters import (
     ScadenzeSearchAdapter,
 )
 from pct.global_search.indexer import GlobalSearchIndexer
+from pct.global_search.models import GlobalSearchDocument
 from pct.global_search.repository import GlobalSearchRepository
 
 
@@ -115,6 +121,7 @@ def test_lex_ricerca_indice_in_sola_lettura_e_rispetta_cartella_condivisa(tmp_pa
     from types import SimpleNamespace
 
     from flask import Flask, g
+
     from lex.http_ricerca_studio import ricerca_studio_http_payload
 
     path = tmp_path / "global_search.db"
@@ -376,7 +383,9 @@ def test_filtri_fascicolo_e_tipo_sono_applicati_prima_del_limite(tmp_path):
 
 def test_un_errore_aprendo_indice_non_lascia_bloccata_la_ricostruzione(monkeypatch):
     from types import SimpleNamespace
+
     import pytest
+
     from web.blueprints import global_search
 
     monkeypatch.setattr(global_search, "_tenant_id", lambda: "studio-collaudo")
@@ -396,3 +405,247 @@ def test_un_errore_aprendo_indice_non_lascia_bloccata_la_ricostruzione(monkeypat
     risultato, stato = global_search.aggiorna_indice_studio()
     assert stato == 200 and risultato["stats"]["total"] == 42
     assert global_search.aggiorna_indice_studio()[1] == 429
+
+
+@pytest.fixture(params=("fts", "like"))
+def motore_ricerca(request):
+    return request.param
+
+
+def _voce_ricerca(repository, ident, **fields):
+    values = {
+        "tenant_id": "tenant-a", "entity_type": "documento", "entity_id": ident,
+        "title": "Campione indicizzato", "source_url": "/fascicoli/F1",
+        "fascicolo_id": "F1", "updated_at": "2026-12-01",
+    }
+    values.update(fields)
+    return repository.upsert_document(GlobalSearchDocument(**values))
+
+
+def _imposta_motore(repository, motore):
+    assert repository.fts_enabled, "La regressione FTS deve usare davvero SQLite FTS5."
+    repository.fts_enabled = motore == "fts"
+
+
+def test_ricerca_supera_trecento_privati_prima_del_risultato_visibile(tmp_path, motore_ricerca):
+    with closing(_repo(tmp_path)) as repository:
+        for n in range(300):
+            _voce_ricerca(repository, f"privato-{n}", visibility="privato", metadata={"owner_id": "altro"})
+        _voce_ricerca(repository, "visibile", updated_at="2026-11-30")
+        _voce_ricerca(repository, "proprio", visibility="privato", metadata={"owner_id": 7}, updated_at="2026-11-30")
+        _imposta_motore(repository, motore_ricerca)
+
+        risultati = repository.search(tenant_id="tenant-a", query="Campione", limit=100, user=SimpleNamespace(id="7"))
+        assert {r.entity_id for r in risultati} == {"visibile", "proprio"}
+        assert [r.entity_id for r in repository.search(tenant_id="tenant-a", query="Campione", limit=100)] == ["visibile"]
+
+
+def test_ricerca_conserva_tenant_tipo_fascicolo_oltre_i_candidati_negati(tmp_path, motore_ricerca):
+    with closing(_repo(tmp_path)) as repository:
+        for n in range(305):
+            _voce_ricerca(repository, f"negato-{n}", visibility="privato", metadata={"owner_id": "altro"})
+        _voce_ricerca(repository, "altro-studio", tenant_id="tenant-b")
+        _voce_ricerca(repository, "altro-tipo", entity_type="fascicolo")
+        _voce_ricerca(repository, "altro-fascicolo", fascicolo_id="F2")
+        _voce_ricerca(repository, "visibile", updated_at="2026-11-30")
+        _imposta_motore(repository, motore_ricerca)
+
+        risultati = repository.search(
+            tenant_id="tenant-a", query="Campione", entity_types=["documento"],
+            fascicolo_id="F1", limit=100, user=SimpleNamespace(id="utente"),
+        )
+        assert [(r.tenant_id, r.entity_type, r.fascicolo_id, r.entity_id) for r in risultati] == [
+            ("tenant-a", "documento", "F1", "visibile"),
+        ]
+        assert repository.search(tenant_id="tenant-assente", query="Campione", limit=100) == []
+
+
+def test_visibilita_privata_con_metadati_mancanti_invalidi_e_id_numerico(tmp_path, motore_ricerca):
+    with closing(_repo(tmp_path)) as repository:
+        metadati = {
+            "proprio-numero": '{"owner_id": 7}', "proprio-testo": '{"owner_id": "7"}',
+            "altro": '{"owner_id": "8"}', "assente": "{}", "vuoto": '{"owner_id": ""}',
+            "nullo": "null", "lista": "[]", "testo": '"7"', "non-json": "{",
+        }
+        for ident, raw in metadati.items():
+            row_id = _voce_ricerca(repository, ident, visibility="privato")
+            with repository._conn:
+                repository._conn.execute("UPDATE global_search_index SET metadata_json = ? WHERE id = ?", (raw, row_id))
+        _voce_ricerca(repository, "studio")
+        _imposta_motore(repository, motore_ricerca)
+
+        assert {r.entity_id for r in repository.search(tenant_id="tenant-a", query="Campione", user=SimpleNamespace(id=7))} == {
+            "proprio-numero", "proprio-testo", "studio",
+        }
+        assert [r.entity_id for r in repository.search(tenant_id="tenant-a", query="Campione", user=None)] == ["studio"]
+
+
+def test_fts_senza_visibili_prova_like_su_risultati_consultabili(tmp_path):
+    with closing(_repo(tmp_path)) as repository:
+        _voce_ricerca(repository, "privato", title="Atti", visibility="privato", metadata={"owner_id": "altro"})
+        _voce_ricerca(repository, "visibile", title="Contratti consultabili")
+        assert repository.fts_enabled
+        risultati = repository.search(tenant_id="tenant-a", query="atti", user=SimpleNamespace(id="utente"))
+        assert [r.entity_id for r in risultati] == ["visibile"]
+
+
+def test_filtro_dominio_precede_il_limite_e_non_elabora_tutto_indice(tmp_path, monkeypatch, motore_ricerca):
+    with closing(_repo(tmp_path)) as repository:
+        for n in range(310):
+            _voce_ricerca(repository, f"negato-{n}", client_id="C2")
+        for n in range(700):
+            _voce_ricerca(repository, f"visibile-{n:04d}", client_id="C1", updated_at="2026-11-30")
+        _imposta_motore(repository, motore_ricerca)
+        filtrati, descritti, caricati = [], [], []
+        originale = repository_module.make_snippet
+
+        def conta_corpi(cursor, values):
+            if any(colonna[0] == "body" for colonna in cursor.description):
+                caricati.append(1)
+            return sqlite3.Row(cursor, values)
+
+        def consultabile(row):
+            filtrati.append(row["entity_id"])
+            return row["client_id"] == "C1"
+
+        def descrivi(*args, **kwargs):
+            descritti.append(1)
+            return originale(*args, **kwargs)
+
+        monkeypatch.setattr(repository_module, "make_snippet", descrivi)
+        repository._conn.row_factory = conta_corpi
+        risultati = repository.search(tenant_id="tenant-a", query="Campione", limit=100, result_filter=consultabile)
+        assert len(risultati) == 100
+        assert all(r.client_id == "C1" for r in risultati)
+        assert len(filtrati) <= 610
+        assert len(descritti) <= 300
+        assert len(caricati) <= 909
+
+
+def test_ranking_dei_risultati_visibili_resta_compatibile(tmp_path, motore_ricerca):
+    # Baseline osservata su main e553eac: la finestra di reranking resta limit * 3.
+    # L'uguaglianza del punteggio mantiene l'ordine stabile dei candidati.
+    with closing(_repo(tmp_path)) as repository:
+        for n in range(30):
+            _voce_ricerca(
+                repository, f"voce-{n}", updated_at="",
+                title=("Campione", "Campione aggiuntivo", "Una nota sul Campione")[n % 3],
+                metadata={"ufficiale": "true" if n % 5 == 0 else ""},
+            )
+        with repository._conn:
+            repository._conn.execute("UPDATE global_search_index SET indexed_at = ?", ("2026-12-01",))
+        _imposta_motore(repository, motore_ricerca)
+        attesi = (
+            [("voce-0", 240.0), ("voce-15", 240.0), ("voce-3", 220.0), ("voce-6", 220.0), ("voce-9", 220.0)]
+            if motore_ricerca == "fts" else
+            [("voce-0", 140.0), ("voce-3", 120.0), ("voce-6", 120.0), ("voce-9", 120.0), ("voce-12", 120.0)]
+        )
+        assert [(r.entity_id, r.score) for r in repository.search(tenant_id="tenant-a", query="Campione", limit=5)] == attesi
+
+
+def test_coda_privata_non_degrada_in_query_per_singola_riga(tmp_path, motore_ricerca):
+    with closing(_repo(tmp_path)) as repository:
+        for n in range(299):
+            _voce_ricerca(repository, f"visibile-{n:04d}")
+        for n in range(1000):
+            _voce_ricerca(
+                repository, f"privato-{n:04d}", visibility="privato",
+                metadata={"owner_id": "altro"}, updated_at="2026-11-30",
+            )
+        _voce_ricerca(repository, "altro-studio", tenant_id="tenant-b")
+        _imposta_motore(repository, motore_ricerca)
+        query = []
+        repository._conn.set_trace_callback(query.append)
+        risultati = repository.search(tenant_id="tenant-a", query="Campione", limit=100, user=SimpleNamespace(id="utente"))
+        assert len(risultati) == 100
+        assert all(r.tenant_id == "tenant-a" and r.entity_id.startswith("visibile-") for r in risultati)
+        assert len([sql for sql in query if sql.lstrip().upper().startswith("SELECT")]) < 20
+
+
+def test_lex_pagina_solo_voci_consultabili_oltre_i_limiti_sql(tmp_path, monkeypatch, motore_ricerca):
+    from flask import Flask, g
+
+    from lex.http_ricerca_studio import ricerca_studio_http_payload
+    from web.blueprints import global_search
+
+    path = tmp_path / "global_search.db"
+    with closing(GlobalSearchRepository(path)) as repository:
+        for n in range(305):
+            fields = (
+                {"client_id": "C2"},
+                {"fascicolo_id": "F-assente"},
+                {"entity_id": f"F1:eliminato-{n}"},
+                {"entity_id": f"F2:estraneo-{n}"},
+                {"entity_type": "fascicolo", "fascicolo_id": "", "source_url": "https://example.invalid/riservato"},
+            )[n % 5]
+            _voce_ricerca(repository, f"negato-{n}", **fields)
+        for n in range(17):
+            _voce_ricerca(repository, f"F1:D{n:02d}", client_id="C1", updated_at="2026-11-30")
+        _voce_ricerca(repository, "F1:privato", visibility="privato", metadata={"owner_id": "altro"})
+        _voce_ricerca(repository, "F1:altro-studio", tenant_id="tenant-b")
+        assert repository.fts_enabled
+    if motore_ricerca == "like":
+        monkeypatch.setattr(GlobalSearchRepository, "_has_fts", lambda _: False)
+    monkeypatch.setattr("web.services.global_search_context.percorso_indice_ricerca_studio", lambda: path)
+    monkeypatch.setattr(global_search, "_tenant_id", lambda: "tenant-a")
+    monkeypatch.setattr("web.services.clienti_visibilita.clienti_condivisi_con_utente", lambda: {"C1"})
+    fascicolo = SimpleNamespace(
+        id="F1", id_cliente="C1", titolo="Fascicolo condiviso",
+        documenti=[
+            *(SimpleNamespace(id=f"D{n:02d}", eliminato_il=None) for n in range(17)),
+            *(SimpleNamespace(id=f"eliminato-{n}", eliminato_il="2026-12-01") for n in range(305)),
+            SimpleNamespace(id="privato", eliminato_il=None), SimpleNamespace(id="altro-studio", eliminato_il=None),
+        ],
+    )
+    letture = []
+
+    def leggi_fascicolo(fid):
+        letture.append(fid)
+        return fascicolo if fid == "F1" else None
+
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: SimpleNamespace(get=leggi_fascicolo))
+    prima = path.read_bytes()
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(id="utente", ha_permesso=lambda permesso: permesso == "fascicoli.leggi")
+        pagine = []
+        for pagina in range(1, 4):
+            letture.clear()
+            risposta = ricerca_studio_http_payload(f"Cerca nello studio Campione pagina {pagina}")
+            assert f"Pagina {pagina} di 3" in risposta["answer"]
+            assert letture.count("F1") == 1 and letture.count("F-assente") == 1
+            pagine.append([r["url"] for r in risposta["lex_unified_chat"]["renderer_blocks"] if r["type"] == "client_card"])
+        assert [len(pagina) for pagina in pagine] == [8, 8, 1]
+        urls = [url for pagina in pagine for url in pagina]
+        assert len(set(urls)) == 17
+        assert set(urls) == {f"/fascicoli/F1/documenti/D{n:02d}/visualizza" for n in range(17)}
+        ripetuta = ricerca_studio_http_payload("Cerca nello studio Campione pagina 2")
+        assert [r["url"] for r in ripetuta["lex_unified_chat"]["renderer_blocks"] if r["type"] == "client_card"] == pagine[1]
+        assert "disponibili in 3 pagine" in ricerca_studio_http_payload("Cerca nello studio Campione pagina 4")["answer"]
+        suggerimenti = ricerca_studio_http_payload("Mostra i suggerimenti di ricerca nello studio per Campione pagina 2")
+        assert [r["href"] for r in suggerimenti["lex_unified_chat"]["renderer_blocks"][0]["items"]] == pagine[1]
+    assert path.read_bytes() == prima
+
+
+def test_lex_non_si_ferma_a_soggetti_non_piu_esistenti(tmp_path, monkeypatch, motore_ricerca):
+    from flask import Flask, g
+
+    from lex.http_ricerca_studio import ricerca_studio_http_payload
+    from web.blueprints import global_search
+
+    path = tmp_path / "global_search.db"
+    with closing(GlobalSearchRepository(path)) as repository:
+        for n in range(101):
+            _voce_ricerca(repository, f"assente-{n}", entity_type="soggetto", fascicolo_id="")
+        _voce_ricerca(repository, "presente", entity_type="soggetto", fascicolo_id="", source_url="/soggetti/presente", updated_at="2026-11-30")
+        assert repository.fts_enabled
+    if motore_ricerca == "like":
+        monkeypatch.setattr(GlobalSearchRepository, "_has_fts", lambda _: False)
+    monkeypatch.setattr("web.services.global_search_context.percorso_indice_ricerca_studio", lambda: path)
+    monkeypatch.setattr(global_search, "_tenant_id", lambda: "tenant-a")
+    monkeypatch.setattr("web.helpers.get_soggetti", lambda: SimpleNamespace(
+        get=lambda ident: SimpleNamespace(id="presente", id_cliente="C1") if ident == "presente" else None,
+    ))
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(id="utente", ha_permesso=lambda permesso: permesso == "clienti.leggi")
+        risposta = ricerca_studio_http_payload("Cerca nello studio Campione solo in soggetto")
+    assert [r["url"] for r in risposta["lex_unified_chat"]["renderer_blocks"] if r["type"] == "client_card"] == ["/soggetti/presente"]

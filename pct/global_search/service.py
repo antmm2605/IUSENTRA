@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from collections.abc import Callable
 from pathlib import Path
 from time import perf_counter
 from typing import Any
@@ -36,6 +37,7 @@ class GlobalSearchService:
         limit: int = 20,
         user: Any = None,
         fascicolo_id: str = "",
+        result_filter: Callable[[dict[str, Any]], bool] | None = None,
     ) -> dict[str, Any]:
         started = perf_counter()
         tenant_id = str(context.get("tenant_id") or "default")
@@ -45,6 +47,7 @@ class GlobalSearchService:
             entity_types=entity_types,
             limit=limit,
             user=user, fascicolo_id=fascicolo_id,
+            result_filter=result_filter,
         )
         took_ms = (perf_counter() - started) * 1000
         return {

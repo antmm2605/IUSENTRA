@@ -1,3 +1,9 @@
+## 2.490.34 — 08/12/2026
+
+- Ricerca Studio applica il limite dopo i controlli di visibilità: i risultati privati di altri utenti non nascondono più quelli consultabili successivi, sia con FTS sia con LIKE.
+- Lex seleziona e pagina i risultati dopo i controlli correnti su clienti, soggetti, fascicoli, documenti e collegamenti. Lettura a blocchi, ordinamento stabile e cache limitate alla richiesta; nessuna migrazione o reindicizzazione richiesta.
+- Regressioni su isolamento degli studi, proprietà dei risultati, metadati invalidi, paginazione, ranking e carico delle query. Test aggiuntivi coprono i due percorsi della ricerca unificata segnalati dal gate di copertura precedente, senza modificarne soglie o regole.
+
 ## 2.490.33 — 04/12/2026
 
 - In Cerca nello studio, il filtro per categoria funziona anche dopo il riferimento al fascicolo.

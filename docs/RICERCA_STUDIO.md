@@ -61,6 +61,37 @@ Gli adapter sono difensivi: se un modulo non e' disponibile, la reindicizzazione
 - reindex manuale tracciato in audit
 - funzione `search_for_lex(...)` per Lex AI con fonte interna verificata
 
+## Selezione e visibilità — 2.490.34
+
+FTS e LIKE applicano in SQL studio, tipologia e fascicolo. Un unico cursore
+ordina gli identificativi; le righe complete vengono lette in blocchi di al
+massimo 100, sempre con il filtro studio. Non vengono caricati né ordinati in
+memoria tutti i corpi documentali, né ripetute query con OFFSET crescente.
+
+Il controllo `can_view_result` esclude i privati non appartenenti all'utente.
+Il parametro interno `result_filter` del repository e del servizio permette
+di aggiungere i controlli del consumatore prima del limite. La finestra del
+ranking conserva fino a tre volte il limite richiesto, contando soltanto
+candidati ammessi: i risultati esclusi non la consumano. L'ordine SQL ha l'ID
+come spareggio stabile. Il ranking applicativo e il limite massimo di 100
+risultati restituiti restano quelli esistenti. Se FTS non produce candidati
+ammessi, si prova LIKE con gli stessi filtri.
+
+Lex usa `result_filter` per verificare clienti condivisi, soggetti, fascicoli,
+documenti ancora presenti e URL locali. Le pagine da 8 elementi e i
+suggerimenti derivano dagli stessi primi 100 risultati consultabili. Le cache
+dei controlli vivono nella singola richiesta, con al massimo 128 chiavi per
+fascicoli e soggetti. Il filtro dei privati viene sempre applicato anche in
+presenza del filtro aggiuntivo; `permission_scope` mantiene il contratto
+precedente, senza introdurre nuovi privilegi.
+
+La correzione non modifica schema, indici o archivi e non richiede una
+ricostruzione dell'indice. L'ordinamento dei candidati e la verifica dei
+permessi possono comunque attraversare tutte le corrispondenze se quasi
+nessuna è consultabile: il blocco limita le righe complete materializzate,
+non garantisce un tempo costante. Prove e limiti della verifica sono in
+`docs/VERIFICA_RICERCA_STUDIO_2026-12-08.md`.
+
 ## Uso Lex AI
 
 La funzione riusabile e':

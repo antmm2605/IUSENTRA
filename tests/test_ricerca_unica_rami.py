@@ -482,6 +482,27 @@ def test_modelli_d_atto(monkeypatch):
     assert altre_fonti.cerca_modelli(leggi_domanda("Cassazione")) == []
 
 
+@pytest.mark.parametrize("limite", [1, 2])
+def test_limite_modelli_conta_solo_corrispondenze_distinte(monkeypatch, limite):
+    modelli = [
+        ({"codice": "altro", "titolo": "Memoria difensiva", "materia": "Civile"}, ["memoria", "difensiva"]),
+        ({"codice": "ricorso", "titolo": "Ricorso per decreto ingiuntivo", "materia": "Civile"},
+         ["ricorso", "decreto", "ingiuntivo"]),
+        ({"codice": "copia", "titolo": "RICORSO PER DECRETO INGIUNTIVO", "materia": "Civile"},
+         ["ricorso", "decreto", "ingiuntivo"]),
+        ({"codice": "opposizione", "titolo": "Opposizione a decreto ingiuntivo", "materia": "Civile"},
+         ["opposizione", "decreto", "ingiuntivo"]),
+        ({"codice": "esecuzione", "titolo": "Esecuzione del decreto ingiuntivo", "materia": "Civile"},
+         ["esecuzione", "decreto", "ingiuntivo"]),
+    ]
+    monkeypatch.setattr(altre_fonti, "_MODELLI", modelli)
+
+    risultati = altre_fonti.cerca_modelli(leggi_domanda("decreto ingiuntivo"), limite=limite)
+
+    assert [r.chiave for r in risultati] == ["modello:ricorso", "modello:opposizione"][:limite]
+    assert all(r.link.endswith(r.chiave.removeprefix("modello:")) for r in risultati)
+
+
 
 def test_ricerca_unica_segnala_catalogo_modelli_in_preparazione(monkeypatch):
     from lex.ricerca_unica import cerca

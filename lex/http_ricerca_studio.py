@@ -6,6 +6,7 @@ import logging
 import re
 import secrets
 import time
+from functools import lru_cache
 from urllib.parse import quote, urlencode
 
 from .conferme_operazioni import TTL, crea_conferma, percorso_conferma
@@ -244,7 +245,8 @@ def ricerca_studio_http_payload(question: str) -> dict | None:
     if not utente:
         return risposta("Accedi allo studio per consultare i risultati.")
     tipi = [tipo for tipo, (_, permesso) in _CATEGORIE.items() if utente.ha_permesso(permesso)]
-    condivisi = set() if accesso_globale_clienti() else clienti_condivisi_con_utente()
+    globale = accesso_globale_clienti()
+    condivisi = set() if globale else clienti_condivisi_con_utente()
     if condivisi and "cliente" not in tipi:
         tipi.append("cliente")
     if not tipi:
@@ -284,6 +286,52 @@ def ricerca_studio_http_payload(question: str) -> dict | None:
     fonte = {"type": "actions", "title": "Fonte", "items": [{
         "label": "Apri Cerca nello studio", "href": "/global-search?" + urlencode(parametri),
     }]}
+
+    # I controlli sul dominio partecipano alla selezione prima del tetto di
+    # risultati. Le cache vivono nella richiesta e hanno dimensione limitata.
+    @lru_cache(maxsize=1)
+    def gestore_fascicoli():
+        return get_fascicoli()
+
+    @lru_cache(maxsize=1)
+    def gestore_soggetti():
+        return get_soggetti()
+
+    @lru_cache(maxsize=128)
+    def documenti_consultabili(fid):
+        fascicolo = gestore_fascicoli().get(fid)
+        if not fascicolo or (fascicolo.id_cliente and not globale and fascicolo.id_cliente not in condivisi):
+            return None
+        return frozenset(doc.id for doc in fascicolo.documenti if not doc.eliminato_il)
+
+    @lru_cache(maxsize=128)
+    def soggetto_consultabile(identificativo):
+        soggetto = gestore_soggetti().get(identificativo)
+        return bool(soggetto and (not soggetto.id_cliente or globale or soggetto.id_cliente in condivisi))
+
+    def consultabile(riga):
+        if riga["client_id"] and not globale and riga["client_id"] not in condivisi:
+            return False
+        if riga["entity_type"] == "soggetto" and not soggetto_consultabile(riga["entity_id"]):
+            return False
+        url = riga["source_url"]
+        fid = riga["fascicolo_id"]
+        if fid:
+            if not utente.ha_permesso("fascicoli.leggi"):
+                return False
+            documenti = documenti_consultabili(fid)
+            if documenti is None:
+                return False
+            if riga["entity_type"] == "documento":
+                prefisso, _, id_doc = riga["entity_id"].partition(":")
+                if prefisso != fid or id_doc not in documenti:
+                    return False
+                url = f"/fascicoli/{quote(fid, safe='')}/documenti/{quote(id_doc, safe='')}/visualizza"
+        if not re.match(r"^/(?!/)[^\\\r\n]*$", url):
+            return False
+        riga["source_url"] = url
+        return True
+
     try:
         path = percorso_indice_ricerca_studio()
         if not path.is_file():
@@ -294,40 +342,19 @@ def ricerca_studio_http_payload(question: str) -> dict | None:
             contesto = {"tenant_id": _tenant_id()}
             if not servizio.stats(contesto).get("total"):
                 return risposta("L’indice di Ricerca Studio deve essere aggiornato.", [fonte])
-            esito = servizio.search(contesto, ricerca, entity_types=tipi, limit=_MAX_RISULTATI, user=utente, fascicolo_id=fid_ricerca)
+            esito = servizio.search(
+                contesto, ricerca, entity_types=tipi, limit=_MAX_RISULTATI,
+                user=utente, fascicolo_id=fid_ricerca, result_filter=consultabile,
+            )
         finally:
             repository.close()
     except Exception:
         _LOG.exception("Ricerca Studio non disponibile")
         return risposta("Ricerca Studio non ha restituito risultati consultabili.", [fonte])
 
-    globale = accesso_globale_clienti()
-    fascicoli = {}
     risultati = []
     for riga in esito["results"]:
-        if riga["client_id"] and not globale and riga["client_id"] not in condivisi:
-            continue
-        if riga["entity_type"] == "soggetto":
-            soggetto = get_soggetti().get(riga["entity_id"])
-            if not soggetto or (soggetto.id_cliente and not globale and soggetto.id_cliente not in condivisi):
-                continue
         url = riga["source_url"]
-        fid = riga["fascicolo_id"]
-        if fid:
-            if not utente.ha_permesso("fascicoli.leggi"):
-                continue
-            if fid not in fascicoli:
-                fascicoli[fid] = get_fascicoli().get(fid)
-            fascicolo = fascicoli[fid]
-            if not fascicolo or (fascicolo.id_cliente and not globale and fascicolo.id_cliente not in condivisi):
-                continue
-            if riga["entity_type"] == "documento":
-                prefisso, _, id_doc = riga["entity_id"].partition(":")
-                if prefisso != fid or not any(doc.id == id_doc and not doc.eliminato_il for doc in fascicolo.documenti):
-                    continue
-                url = f"/fascicoli/{quote(fid, safe='')}/documenti/{quote(id_doc, safe='')}/visualizza"
-        if not re.match(r"^/(?!/)[^\\\r\n]*$", url):
-            continue
         selezione = f"{riga['entity_type']}-{riga['entity_id']}"
         anteprima = "/global-search?" + urlencode({**parametri, "risultato": selezione, "limite": _MAX_RISULTATI})
         risultati.append({

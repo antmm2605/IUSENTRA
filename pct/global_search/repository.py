@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import json
 import sqlite3
+from collections.abc import Callable
+from contextlib import closing
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -218,20 +220,24 @@ class GlobalSearchRepository:
         limit: int = 20,
         user: Any = None,
         fascicolo_id: str = "",
+        result_filter: Callable[[dict[str, Any]], bool] | None = None,
     ) -> list[GlobalSearchResult]:
         query = (query or "").strip()
         if not query:
             return []
         limit = max(1, min(int(limit or 20), 100))
-        rows = self._search_fts(tenant_id, query, entity_types, limit * 3, fascicolo_id)
-        if not rows:
-            rows = self._search_like(tenant_id, query, entity_types, limit * 3, fascicolo_id)
+        # La finestra di ranking conta solo candidati consultabili. Un tetto
+        # sulle righe SQL prima dei permessi nascondeva i risultati successivi.
+        rows: list[dict[str, Any]] = []
+        for lookup in (self._search_fts, self._search_like):
+            cursor = lookup(tenant_id, query, entity_types, fascicolo_id)
+            if cursor is not None:
+                rows = self._visible_candidates(cursor, tenant_id, limit * 3, user, result_filter)
+            if rows:
+                break
 
         results: list[GlobalSearchResult] = []
-        for row in rows:
-            data = self._row_to_dict(row)
-            if not can_view_result(user, data):
-                continue
+        for data in rows:
             base_score = float(data.pop("_base_rank", 0.0) or 0.0)
             score = compute_score(data, query, base_score)
             snippet = make_snippet(
@@ -256,6 +262,45 @@ class GlobalSearchRepository:
                 )
             )
         return sorted(results, key=lambda item: item.score, reverse=True)[:limit]
+
+    def _visible_candidates(
+        self,
+        cursor: sqlite3.Cursor,
+        tenant_id: str,
+        limit: int,
+        user: Any,
+        result_filter: Callable[[dict[str, Any]], bool] | None,
+    ) -> list[dict[str, Any]]:
+        results: list[dict[str, Any]] = []
+        # Un solo cursore ordina gli ID, senza corpi documentali né OFFSET
+        # crescenti. Le righe complete si caricano solo in piccoli blocchi.
+        batch_size = min(100, limit)
+        with closing(cursor):
+            while len(results) < limit:
+                batch = cursor.fetchmany(batch_size)
+                if not batch:
+                    break
+                ids = [row["id"] for row in batch]
+                sql = "SELECT * FROM global_search_index WHERE tenant_id = ? AND id IN ({})".format(
+                    ",".join("?" for _ in ids)
+                )
+                with closing(self._conn.execute(sql, [tenant_id, *ids])) as documents:
+                    by_id = {row["id"]: row for row in documents}
+                # IN non garantisce l'ordine: conservare quello del cursore.
+                for candidate in batch:
+                    row = by_id.get(candidate["id"])
+                    if row is None:
+                        continue
+                    data = self._row_to_dict(row)
+                    if not can_view_result(user, data):
+                        continue
+                    if result_filter is not None and not result_filter(data):
+                        continue
+                    data["_base_rank"] = candidate["_base_rank"]
+                    results.append(data)
+                    if len(results) == limit:
+                        break
+        return results
 
     def suggest(self, *, tenant_id: str, query: str, limit: int = 8) -> list[dict[str, Any]]:
         return [
@@ -308,11 +353,10 @@ class GlobalSearchRepository:
         tenant_id: str,
         query: str,
         entity_types: list[str] | None,
-        limit: int,
         fascicolo_id: str = "",
-    ) -> list[sqlite3.Row]:
+    ) -> sqlite3.Cursor | None:
         if not self.fts_enabled:
-            return []
+            return None
         fts_query = self._fts_query(query)
         params: list[Any] = [fts_query, tenant_id]
         type_sql = ""
@@ -322,34 +366,31 @@ class GlobalSearchRepository:
         fascicolo_sql = "AND i.fascicolo_id = ?" if fascicolo_id else ""
         if fascicolo_id:
             params.append(fascicolo_id)
-        params.append(limit)
         sql = f"""
-            SELECT i.*, bm25(global_search_index_fts) AS _base_rank
+            SELECT i.id, bm25(global_search_index_fts) AS _base_rank
             FROM global_search_index_fts f
             JOIN global_search_index i ON i.id = f.rowid
             WHERE global_search_index_fts MATCH ?
               AND i.tenant_id = ?
               {type_sql}
               {fascicolo_sql}
-            ORDER BY _base_rank
-            LIMIT ?
+            ORDER BY _base_rank, i.id
         """
         try:
-            return self._conn.execute(sql, params).fetchall()
+            return self._conn.execute(sql, params)
         except sqlite3.OperationalError:
-            return []
+            return None
 
     def _search_like(
         self,
         tenant_id: str,
         query: str,
         entity_types: list[str] | None,
-        limit: int,
         fascicolo_id: str = "",
-    ) -> list[sqlite3.Row]:
+    ) -> sqlite3.Cursor | None:
         tokens = [t for t in normalize_search_text(query).split() if t]
         if not tokens:
-            return []
+            return None
         where = ["tenant_id = ?"]
         params: list[Any] = [tenant_id]
         for token in tokens:
@@ -362,15 +403,13 @@ class GlobalSearchRepository:
         if fascicolo_id:
             where.append("fascicolo_id = ?")
             params.append(fascicolo_id)
-        params.append(limit)
         sql = f"""
-            SELECT *, 50.0 AS _base_rank
+            SELECT id, 50.0 AS _base_rank
             FROM global_search_index
             WHERE {' AND '.join(where)}
-            ORDER BY updated_at DESC, indexed_at DESC
-            LIMIT ?
+            ORDER BY updated_at DESC, indexed_at DESC, id
         """
-        return self._conn.execute(sql, params).fetchall()
+        return self._conn.execute(sql, params)
 
     @staticmethod
     def _fts_query(query: str) -> str:

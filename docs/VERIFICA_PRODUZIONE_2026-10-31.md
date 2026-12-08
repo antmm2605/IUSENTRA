@@ -13,6 +13,16 @@ distribuite (deploy del 29/10 fermo su un turno CI oltre il tempo).
 
 ## Registro dei punti
 
+### 8 dicembre 2026 — Ricerca Studio, candidata 2.490.34
+
+Il caso sintetico con 300 risultati privati altrui e un risultato consultabile
+restituiva zero righe in FTS e LIKE. Il limite viene ora applicato ai candidati
+ammessi; Lex anticipa anche i controlli del dominio rispetto alla paginazione.
+Le regressioni sono in `tests/test_global_search.py`; il verbale riproducibile
+è `VERIFICA_RICERCA_STUDIO_2026-12-08.md`. Stato alla preparazione:
+verifiche automatiche positive, non verificato su macchina reale; CI e deploy
+del nuovo commit da riscontrare. Nessun archivio reale usato o modificato.
+
 ### 16 novembre 2026 — Panoramica e Notizie utili, versione 2.489.32
 
 Il profilo del processo web locale mostrava una lettura integrale dei fascicoli per Panoramica, due letture dell'indice dall'archivio per Notizie utili e una richiesta in attesa del calcolo di Panoramica. Le quattro richieste occupavano tutti i thread web durante l'accesso allo studio.

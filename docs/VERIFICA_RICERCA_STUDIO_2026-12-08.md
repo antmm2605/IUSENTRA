@@ -1,0 +1,181 @@
+# Verifica Ricerca Studio — 8 dicembre 2026
+
+## Perimetro e stato della candidata
+
+Base: `main`, commit `e553eac7504ac6ec86c2c8f66e9b30bcbbc1d1b8`.
+Versione candidata: **2.490.34**.
+
+La richiesta riguarda il limite applicato prima dei permessi nella ricerca
+SQLite, i filtri aggiuntivi di Lex e le regressioni su FTS, LIKE, paginazione
+e visibilità. Sono stati usati soltanto dati sintetici in directory temporanee.
+Nessun archivio reale è stato consultato, modificato o reindicizzato durante
+lo sviluppo. La patch non introduce migrazioni né modifica le regole RBAC.
+
+Stato alla preparazione del commit: controlli automatici locali superati;
+CI del nuovo SHA e relativo deploy da riscontrare. **Non verificato su
+macchina reale**: questa sessione non dispone della copia Docker dell'utente
+su `127.0.0.1:8080`. Le prove sotto non costituiscono accettazione visiva su
+quella macchina. Il workflow esistente distribuisce solo dopo i gate dello
+stesso commit; il suo esito va verificato separatamente.
+
+## Causa riprodotta
+
+`GlobalSearchRepository.search()` richiedeva a FTS o LIKE al massimo
+`limit * 3` righe, quindi applicava `can_view_result()`. Con limite 100,
+300 righe private di altri utenti precedenti all'unica voce consultabile
+produceva **zero risultati** in entrambi i motori. Aumentare il tetto avrebbe
+soltanto spostato il problema.
+
+Lex aveva un secondo limite: chiedeva 100 risultati al servizio e soltanto
+dopo escludeva clienti non condivisi, soggetti assenti, fascicoli non
+consultabili, documenti eliminati o incoerenti e URL non locali. Anche una
+correzione dei soli permessi dell'indice avrebbe lasciato questo difetto.
+
+## Correzione e catena dei controlli
+
+1. FTS/LIKE filtrano sempre studio, tipi richiesti e fascicolo in SQL, e
+   ordinano ID e rango con spareggio stabile sull'ID.
+2. Un solo cursore legge i candidati. Le righe complete vengono caricate in
+   blocchi di `min(100, limit * 3)` e con un ulteriore predicato sullo studio.
+   Non vengono ripetute query con OFFSET crescente né caricati tutti i corpi.
+3. `can_view_result()` esegue il controllo dei privati; segue l'eventuale
+   `result_filter` del consumatore. Le righe negate non consumano la quota.
+4. Si raccolgono fino a `limit * 3` candidati ammessi per il ranking esistente;
+   score e anteprime vengono calcolati solo per questi. Il risultato finale
+   rimane limitato a 100. Se FTS non fornisce candidati ammessi, si prova LIKE.
+5. Lex passa i propri controlli correnti mediante `result_filter` e conserva
+   il collegamento canonico dei documenti. Card e suggerimenti derivano dalla
+   stessa lista autorizzata, suddivisa nelle pagine esistenti da 8 elementi.
+
+Le cache di Lex vivono solo nella richiesta: un gestore per dominio e fino a
+128 esiti per fascicoli e soggetti. Non si conservano oggetti completi dei
+fascicoli nelle cache del filtro. Il proprietario dei privati continua a
+essere confrontato con la stessa normalizzazione stringa; metadati non
+oggetto non permettono l'accesso. `permission_scope` mantiene la semantica
+precedente, senza introdurre nuovi ruoli o autorizzazioni.
+
+La revisione indipendente ha individuato e corretto anche un possibile
+peggioramento della prima implementazione: ridurre il blocco alla quota
+residua avrebbe prodotto query singole quando mancava l'ultimo candidato.
+Il blocco rimane costante, con interruzione del ciclo interno alla quota.
+
+## Regressioni
+
+`tests/test_global_search.py` contiene 17 nuovi casi parametrizzati e 26
+test complessivi, inclusi quelli precedenti. Il file è già registrato nella
+suite shardabile `coverage-critical`.
+
+| Area | Riscontro |
+| --- | --- |
+| FTS e LIKE | 300 privati altrui non nascondono pubblico e privato proprio successivi |
+| Isolamento | Studio, tipo e fascicolo restano filtrati oltre le righe negate |
+| Visibilità | Utente assente, proprietario numerico/stringa, JSON malformato/non oggetto |
+| Fallback | FTS con soli risultati negati non blocca un risultato LIKE consultabile |
+| Dominio | Il filtro aggiuntivo precede il limite, score e anteprime |
+| Carico | Finestre limitate; 299 ammessi e 1.000 privati non generano query singole |
+| Ranking | ID, ordine e punteggi equivalenti alla baseline sui risultati tutti visibili |
+| Lex | 305 righe escluse e 17 consultabili producono pagine 8 + 8 + 1 |
+| Pagine | Nessun duplicato, ripetizione stabile, pagina fuori intervallo esplicita |
+| Suggerimenti | Stesso insieme autorizzato delle card |
+| Sola lettura | Byte del database invariati dopo ricerche, pagine e suggerimenti |
+
+Prima della correzione sono stati riprodotti risultati vuoti nel caso dei
+300 privati in entrambi i motori e nelle prove di Lex. I test che verificano
+la nuova callback fallivano inizialmente anche perché il parametro non era
+ancora presente; questa distinzione evita di attribuire tutti i fallimenti
+alla sola prova dei 300 privati.
+
+## Controlli eseguiti
+
+Ambiente isolato: Python 3.12.16; dipendenze di test installate rispettando
+`requirements/constraints.txt`, senza modificare dipendenze del progetto.
+L'auto-caricamento dei plugin pytest dell'ambiente condiviso è stato escluso
+per evitare un warning incompatibile di AnyIO, estraneo a queste suite;
+nessun test del progetto è stato saltato.
+
+```bash
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -o addopts='' -q \
+  tests/test_global_search.py tests/test_global_search_indexer.py \
+  tests/test_global_search_api.py tests/test_global_search_stats.py \
+  tests/test_global_search_consolidamento.py tests/test_lex_studio_database_source.py \
+  tests/test_ricerca_unica_collaudo_2490_15.py tests/test_ricerca_unica_rami.py \
+  tests/test_packaging_consistency.py tests/test_openapi_contracts_phase6.py --tb=short
+```
+
+Esito: **120 passed in 49,23 s**. Inoltre:
+
+- Ruff e Flake8 con le selezioni della CI sui file modificati: superati.
+- Hook `.githooks/pre-push`: superato, inclusi packaging, editor PDF,
+  provenienza React, contratti API, mappe di sicurezza, registro e documenti
+  di test App V2, requisiti delle aree e lint dei moduli governati.
+- Build Vite dalla configurazione versionata: superata. Nessun asset del
+  bundle cambia; viene aggiornato il manifesto di provenienza per la versione
+  di `frontend/package.json`.
+- Provenienza verificata: 905 sorgenti e 330 asset; sei test del verificatore
+  della provenienza passati.
+- Versione allineata in package Python, setup, Docker, Railway, frontend e
+  OpenAPI; nessuna modifica alle dipendenze o al lockfile.
+
+## Gate preesistente su main
+
+Il commit base aveva il gate «Regressioni della copertura critica» in errore
+nel run `47402849966`. La percentuale aggregata era salita da 90,6547027% a
+90,6616270%, ma due righe precedentemente coperte erano diventate scoperte:
+`lex/ricerca_unica/__init__.py:232` e `lex/ricerca_unica/altre_fonti.py:183`.
+Il deploy `47402850081` era quindi fermo prima di SSH, backup e distribuzione.
+
+Quattro casi parametrizzati aggiuntivi nei due moduli di test già registrati
+verificano la prontezza dopo una ricerca completata e il limite dei modelli
+dopo deduplicazione. La misura locale prima/dopo conferma entrambe le righe
+coperte; 51 test dei due moduli passano. Nessuna soglia, baseline, workflow o
+protezione è stata modificata. Questo riscontro non sostituisce il gate
+completo del nuovo SHA su GitHub.
+
+## Prestazioni sintetiche e limiti
+
+Confronto sullo stesso database aperto in sola lettura, corpi da 2.048 byte,
+limite 100, SQLite 3.53.1, due warmup e cinque misure alternate per variante.
+Tempi mediani della sola `search()`, esclusi preparazione e apertura.
+
+| Scenario | Motore | Prima, ms | Dopo, ms | Risultati prima → dopo |
+| --- | --- | ---: | ---: | --- |
+| 10.000 consultabili | FTS | 140,129 | 141,895 | 100 → 100 |
+| 10.000 consultabili | LIKE | 155,096 | 157,089 | 100 → 100 |
+| 20.000 consultabili | LIKE | 187,670 | 188,007 | 100 → 100 |
+| 300 privati + 1 consultabile | FTS | 4,464 | 3,886 | 0 → 1 |
+| 300 privati + 1 consultabile | LIKE | 4,226 | 3,977 | 0 → 1 |
+| 10.000 privati + 100 consultabili | FTS | 16,790 | 272,812 | 0 → 100 |
+| 10.000 privati + 100 consultabili | LIKE | 20,370 | 270,725 | 0 → 100 |
+| 299 consultabili + 10.000 privati in coda | FTS | 149,920 | 357,611 | 100 → 100 |
+| 299 consultabili + 10.000 privati in coda | LIKE | 149,533 | 369,804 | 100 → 100 |
+
+Il caso FTS con 20.000 consultabili ha mostrato una differenza da approfondire:
+prima misura 202,172 → 244,303 ms, sovrapposta ad altri processi; due ripetizioni
+senza quei processi 162,170 → 177,876 ms e 177,808 → 196,677 ms. Isolando la
+selezione SQL, il caricamento e il parsing dei candidati su dieci misure,
+le mediane sono 30,008 → 30,196 ms. Si conserva il delta completo osservato,
+senza dichiarare equivalenza prestazionale generale o attribuirlo con
+certezza a una sola causa.
+
+Sui 10.000 e 20.000 risultati tutti visibili vengono materializzate soltanto
+300 righe complete, in tre query di caricamento, con payload identico alla
+baseline. I 10.000 privati più 100 visibili richiedono 101 blocchi; la coda
+di 10.000 privati dopo 299 ammessi ne richiede 103. Proseguire fino alla
+finestra di ranking autorizzata può quindi richiedere più lavoro: il tempo
+precedente di un risultato erroneamente vuoto non misura un comportamento
+equivalente. Non è previsto un limite artificiale che riproduca il difetto.
+
+Queste prove non misurano il database di produzione, concorrenza, latenza
+della rete o tempo percepito nel browser. Graphify e la mappa nel percorso
+documentato non erano disponibili: i collegamenti sono stati ricostruiti
+dai sorgenti, senza affermare una copertura estratta dal grafo.
+
+## Distribuzione e ripristino
+
+Usare il percorso esistente: push del commit revisionato su `main`, gate
+richiesti sullo stesso SHA, quindi workflow `deploy-hetzner.yml` con preflight,
+backup, controllo `EXPECTED_SHA`, salute dei container e `/api/pronto`.
+Non richiamare reindicizzazioni o correzioni dei dati per questa patch.
+In caso di errore, fermarsi al gate che lo segnala; il ripristino del codice
+segue la procedura del profilo `deploy/hetzner`, senza ripristinare database
+per una modifica che non ne cambia schema o contenuti.

@@ -42,6 +42,9 @@ from lex.harness.normalizzazione import normalizza_richiesta
     ("La sentenza del Tribunale di Pavia che ha respinto la nostra domanda di risarcimento ci è stata notificata il "
      "05/11/2026. Non vogliamo andare in Cassazione, vogliamo l'appello: entro quando?",
      ["civ_appello", "civ_cassazione"], "civ_appello"),
+    # Q41 del collaudo: il datore convenuto nel rito del lavoro si difende con la memoria (art. 416 c.p.c.).
+    ("Assisto il datore di lavoro: il dipendente ha impugnato il licenziamento per giusta causa con ricorso. Entro "
+     "quando mi costituisco e cosa devo dedurre?", ["difesa_datore_lavoro", "comparsa_risposta"], "difesa_datore_lavoro"),
 ])
 def test_il_nome_scritto_con_rito_coerente_decide(testo, candidati, attesa):
     assert scelta_dal_nome(candidati, testo) == attesa

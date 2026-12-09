@@ -157,6 +157,11 @@ NOMI: dict[str, str] = {
                                r"\b263\b[^.?]{0,10}\btfue\b",
     "ue_rinvio_pregiudiziale": r"\brinvio pregiudiziale\b",
     "ue_opposizione_ingiunzione_europea": r"\bingiunzione (?:di pagamento )?europea\b",
+    # difesa nel rito del lavoro (art. 416 c.p.c.: memoria difensiva) e comparsa del rito ordinario (art. 167 c.p.c.)
+    "difesa_datore_lavoro": r"\b(?:assist\w*|difend\w*|rappresent\w*)\s+(?:il |la |l |un |una )?(?:datore|azienda|societa "
+                            r"datrice|ditta)\w*\b[^?]{0,200}\b(?:ricors\w*|impugn\w*|licenzia\w*|lavorat\w*|dipendent\w*)|"
+                            r"\bmemoria difensiva\b|\b416\b",
+    "comparsa_risposta": r"\bcomparsa (?:di risposta|di costituzione)\b|\b167\b",
     # tributario (d.lgs. 218/1997)
     "trib_adesione": r"\baccertamento con adesione\b",
     # immigrazione (art. 35 d.lgs. 25/2008)
@@ -223,12 +228,22 @@ def scelta_dal_nome(candidati, testo: str) -> str | None:
     from .lato import famiglia, lato_della_parte
     from .riconoscimento import nome_proprio
 
+    def lato_opposto(x: str) -> bool:
+        fam = famiglia(x)
+        lato = lato_della_parte(testo, fam[0]) if fam else None
+        return lato is not None and lato != fam[1]
+
     distinti: list[str] = []
     for x in candidati:
-        if x and not any(equivalenti(x, y) for y in distinti):
+        # Lo strumento della parte opposta a quella scritta («assisto il datore»: non l'impugnazione del lavoratore)
+        # non è un'alternativa e non tiene aperto il dubbio.
+        if x and not lato_opposto(x) and not any(equivalenti(x, y) for y in distinti):
             distinti.append(x)
-    if len(distinti) < 2:
+    if not distinti:
         return None
+    if len(distinti) == 1:
+        # Le altre scelte erano dello strumento della parte opposta: resta lo strumento scritto, se è nominato.
+        return distinti[0] if strumento_scritto(distinti[0], testo) else None
     scritti = []
     for x in distinti:
         esito = strumento_scritto(x, testo)
@@ -242,10 +257,4 @@ def scelta_dal_nome(candidati, testo: str) -> str | None:
             scritti.append(x)
     if len(scritti) != 1:
         return None
-    scelta = scritti[0]
-    fam = famiglia(scelta)
-    if fam is not None:
-        lato = lato_della_parte(testo, fam[0])
-        if lato is not None and lato != fam[1]:
-            return None
-    return scelta
+    return scritti[0]

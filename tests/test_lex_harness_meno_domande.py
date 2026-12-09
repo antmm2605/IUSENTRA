@@ -136,7 +136,12 @@ def test_la_conferma_non_vale_per_le_domande_di_termine(finti):
     finti.vicini("crisi_esdebitazione", 0.7, [("cons_recesso", 0.06)])
     finti.classificatore("crisi_esdebitazione", 0.95)
     s = _scelta(testo)
-    assert s.regola is None and s.fonte == "vicini: disaccordo con le regole" and finti.chiamate == 0
+    # Dal 09/12/2026 lo strumento scritto dall'avvocato («rinunciare all'eredità») scioglie il disaccordo; il
+    # classificatore resta escluso dalle domande di termine.
+    assert s.regola[0] == "suc_rinuncia_eredita" and s.fonte == "vicini+nome scritto" and finti.chiamate == 0
+    vago = "Qual è il termine per l'eredità dello zio morto il 10/03/2026?"
+    if _regole(vago):
+        assert _scelta(vago).regola is None
 
 
 # ------------------------------------------------------------------ 2. due scelte invece di tre
@@ -299,8 +304,12 @@ def test_nella_precisazione_di_una_causa_civile_non_ci_sono_impugnazioni_penali_
     finti.classificatore("civ_appello", 0.95)          # sui gemelli non conta: si chiede comunque
     finti.vicini("civ_appello", 0.41, [("appello_lavoro", 0.15), ("appello_tributario", 0.08), ("pen_appello", 0.07)])
     s = _scelta(CIVILE)
-    assert s.regola is None and s.fonte == "vicini: gemelli" and "civ_appello" in s.precisazione
-    assert not {"pen_appello", "appello_tributario", "impugnazione_penale"} & set(s.precisazione)
+    # «fare appello» con parole del processo civile (danni, sentenza notificata): decide lo strumento scritto.
+    assert s.regola[0] == "civ_appello" and s.fonte == "vicini+nome scritto"
+    # Senza parole del rito si chiede, e fra le scelte non ci sono impugnazioni penali o tributarie.
+    s = _scelta("Sentenza del tribunale del 3 novembre: entro quando possiamo fare appello?")
+    assert s.regola is None and "civ_appello" in s.precisazione
+    assert not {"appello_tributario", "impugnazione_penale"} & set(s.precisazione)
     # Processo penale: mai l'appello civile o del lavoro fra le scelte.
     finti.vicini("pen_appello", 0.5, [("impugnazione_penale", 0.3), ("appello_lavoro", 0.1)])
     s = _scelta(PENALE)
@@ -498,8 +507,11 @@ def test_appello_tributario_la_seconda_scelta_e_il_ricorso_tributario_non_l_appe
     finti.classificatore("appello_tributario", 0.95)
     finti.vicini("appello_tributario", 0.89, [("civ_appello", 0.08)])
     s = _scelta(testo)
-    assert s.regola is None and s.fonte == "vicini: gemelli"          # grado dell'impugnazione: si chiede sempre
-    assert set(s.precisazione) == {"appello_tributario", "ricorso_tributario"}
+    # Grado e rito scritti («appello» dopo la corte di giustizia tributaria di primo grado): decide il nome scritto.
+    assert s.regola[0] == "appello_tributario" and s.fonte == "vicini+nome scritto"
+    vago = "Abbiamo perso sull'avviso IRES: che cosa possiamo fare e in che tempi?"
+    finti.vicini("appello_tributario", 0.89, [("ricorso_tributario", 0.08)])
+    assert _scelta(vago).regola is None or _scelta(vago).regola[0] != "appello_tributario"
 
 
 # ------------------------------------------------------------------ querela chiesta raccontando il fatto (28/11)

@@ -383,6 +383,11 @@ jobs:
           pnpm --dir frontend exec playwright install --with-deps chromium
           python tools/check_search_access_browser.py --output-dir artifacts/reading-release/search
           python tools/check_reading_release_browser.py --output-dir artifacts/reading-release/browser
+      - name: Preserve synthetic visual evidence independently of Python results
+        if: ${{ !cancelled() && steps.bundle.outcome == 'success' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python artifacts/reading-release/publish.py --visual-evidence
       - name: Preserve the verified candidate as immutable Git blobs
         env:
           GH_TOKEN: ${{ github.token }}

@@ -12,6 +12,7 @@ l'elenco vuoto («nessuna pronuncia trovata»), così la fase non torna a interr
 Uso: python scripts/lex_harness_giurisprudenza.py [--solo chiave1,chiave2] [--secondi 120] [--limite 8]
         [--studio <giurisprudenza_corpus.db>] [--parte 1/3] [--uscita <file.json.gz>]
      python scripts/lex_harness_giurisprudenza.py --unisci parte1.json.gz parte2.json.gz ... [--uscita <file>]
+Con l'archivio lento: SENTENZE_RICERCA_SECONDI=60 e --secondi 180 --pausa 5 (una norma alla volta).
 """
 from __future__ import annotations
 
@@ -86,6 +87,7 @@ def main() -> int:
     ap.add_argument("--parte", default="1/1")
     ap.add_argument("--uscita", default=str(_PRECALCOLATE))
     ap.add_argument("--unisci", nargs="*")
+    ap.add_argument("--pausa", type=float, default=0.0, help="secondi di pausa fra una norma e l'altra")
     args = ap.parse_args()
     uscita = Path(args.uscita)
     if args.unisci:
@@ -121,6 +123,8 @@ def main() -> int:
             print(f"{k}: non consultabile ({'; '.join(errori)})")
             continue
         indice["norme"][k] = voci
+        if args.pausa:
+            __import__("time").sleep(args.pausa)       # archivio condiviso: una richiesta alla volta, con respiro
         if numero % 25 == 0:
             _scrivi(uscita, indice)
             print(f"{numero}/{len(chiavi)} {k}: {len(voci)} pronunce", flush=True)

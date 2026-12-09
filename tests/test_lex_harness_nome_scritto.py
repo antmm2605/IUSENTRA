@@ -115,3 +115,10 @@ def test_modalita_s_chiede_ancora_senza_rito_scritto(vicini_finti, monkeypatch):
     monkeypatch.setenv("LEX_SICURA_GEMELLI", "sempre")
     vicini_finti("civ_appello", 0.56, [("civ_cassazione", 0.3)])
     assert _scelta("Il tribunale ha rigettato la domanda di risarcimento danni: voglio fare appello.").regola is None
+
+
+def test_istituto_nominato_e_scritto_si_risponde(vicini_finti):
+    # Prova in chat 09/12/2026: «Spiegami il rinvio pregiudiziale» chiedeva fra rinvio e giustizia riparativa.
+    vicini_finti("ue_rinvio_pregiudiziale", 0.3, [("pen_giustizia_riparativa", 0.25)])
+    s = _scelta("Spiegami il rinvio pregiudiziale alla Corte di giustizia")
+    assert s.regola is not None and s.regola[0] == "ue_rinvio_pregiudiziale" and not s.precisazione

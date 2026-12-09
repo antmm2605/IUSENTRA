@@ -111,3 +111,14 @@ def test_testo_vigente_degli_altri_atti_dai_testi_archiviati():
     c = candidati("Quali sono i limiti di velocità nel codice della strada?")[0]
     riga = testo_vigente(c)
     assert riga and "Limiti di velocit" in riga["testo"] and riga["url"].endswith("1992-04-30;285~art142")
+
+
+def test_domanda_sul_contenuto_di_un_atto_nominato_riceve_l_articolo():
+    from lex.http_norma_per_rubrica import norma_per_rubrica_http_payload
+
+    p = norma_per_rubrica_http_payload("Quali sono i limiti di velocità nel codice della strada?")
+    assert p is not None and "art. 142 d.lgs. 285/1992" in p["answer"] and "130 km/h" in p["answer"]
+    assert any("1992-04-30;285~art142" in f["url"] for f in p["sources"])
+    # Con i fatti di un caso decide l'harness; senza atto nominato si prosegue.
+    assert norma_per_rubrica_http_payload("Quali sono i limiti di velocità? Il mio cliente ha preso una multa il 03/12/2026") is None
+    assert norma_per_rubrica_http_payload("Quali sono i limiti di velocità?") is None

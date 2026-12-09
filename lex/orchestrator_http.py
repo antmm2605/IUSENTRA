@@ -2273,6 +2273,11 @@ def chat_response(
     if not attachments and (fuori := fuori_ambito_http_payload(current_user_message)):
         return _structured_query_stream(fuori)
 
+    from .http_norma_per_rubrica import norma_per_rubrica_http_payload
+
+    if not attachments and (norma_atto := norma_per_rubrica_http_payload(current_user_message)):
+        return _structured_query_stream(norma_atto)
+
     giuridica = _harness_http_payload(current_user_message, attachments=attachments, data=data, precedente=previous_user_text)
     if giuridica is not None:
         return _structured_query_stream(giuridica)

@@ -735,6 +735,19 @@ def _sicura_vicini(c: Comprensione, f: Fatti, punteggi):
                 and not esclusa_dal_testo(r_nome, f.testo)):
             return Scelta(dalle_regole, (), "nome dell'istituto+regole", conf)
         altre = vicine or [x for x, s in nomi[1:] if s >= SOGLIA_GEMELLO_NOMINATO and not equivalenti(x, nomi[0][0])]
+        if (not sempre and os.environ.get("LEX_SICURA_NOME_SCRITTO", "1").strip() != "0"
+                and re.search(r"^(?:spiegami|spiega|illustrami|cos e|che cos e|cosa e|in cosa consiste|come funziona)\b",
+                              piano(f.testo))):
+            # «Spiegami il rinvio pregiudiziale»: chi chiede di spiegare un istituto scritto non sceglie un rimedio
+            # per un caso; si risponde con quell'istituto. Le domande brevi che lo nominano soltanto («Messa alla
+            # prova.») restano alle scelte (DECIDE_BREVI, misura del valutatore del 28/11).
+            from .nomi_espliciti import scelta_dal_nome
+
+            scritto = scelta_dal_nome([r_nome, nomi[0][0], *altre, *(x for x, _ in nomi[1:3])], f.testo)
+            if scritto is not None and scritto in per_nome and not esclusa_dal_testo(scritto, f.testo):
+                if dalle_regole and equivalenti(dalle_regole[0], scritto):
+                    return Scelta(dalle_regole, (), "nome dell'istituto scritto", conf)
+                return Scelta(per_nome[scritto], (), "nome dell'istituto scritto", conf)
         primi_due = _con_l_altro_lato([r_nome or nomi[0][0], nomi[0][0]], f.testo)
         senza_lato = len(primi_due) > len({r_nome or nomi[0][0], nomi[0][0]})
         s = _chiedi_fra([*primi_due, *altre, *(x for x, _ in nomi[1:])], f.testo, "vicini: istituto nominato", conf,

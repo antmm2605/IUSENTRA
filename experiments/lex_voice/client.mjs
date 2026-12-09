@@ -1,0 +1,112 @@
+import {VoiceTurns, SpeechGate, asWav} from '/turns.mjs';
+
+const toggle = document.querySelector('#toggle');
+const status = s => document.querySelector('#status').textContent = s;
+const metrics = document.querySelector('#metrics');
+let stream, context, tap, source, opening = false, playing = false, activeCase = '';
+let client, seq = 0, speechEnded, lastPlayback;
+const headers = () => ({'X-Voice-Client':client, 'X-Voice-Seq':String(seq)});
+function stopAudio() {
+  playing = false;
+  if (source) {
+    source.onended = null;
+    source.stop();
+    source.disconnect();
+    source = null;
+  }
+}
+const turns = new VoiceTurns({
+  status, stopAudio,
+  async submit(wav, signal) {
+    const response = await fetch('/api/turn', {
+      method:'POST', headers:{...headers(), 'Content-Type':'audio/wav', 'X-Voice-Case':activeCase},
+      body:wav, signal,
+    });
+    if (!response.ok) throw new Error('Voice turn unavailable');
+    return response.json();
+  },
+  async play(result, signal) {
+    const currentContext = context;
+    const bytes = Uint8Array.from(atob(result.audio), x => x.charCodeAt(0));
+    const buffer = await currentContext.decodeAudioData(bytes.buffer);
+    if (signal.aborted || currentContext !== context) return;
+    activeCase = result.case || '';
+    document.querySelector('#answer').textContent = result.text;
+    source = currentContext.createBufferSource();
+    source.buffer = buffer;
+    source.connect(currentContext.destination);
+    playing = true;
+    source.start();
+    lastPlayback = performance.now();
+    metrics.textContent = 'Da fine turno rilevata a riproduzione: ' +
+      Math.round(lastPlayback - speechEnded) + ' ms. Elaborazione server: ' + result.server_ms + ' ms.';
+    status('Lex sta parlando. Puoi interromperlo.');
+    const node = source;
+    await new Promise(resolve => {
+      const done = () => {
+        signal.removeEventListener('abort', done);
+        if (source === node) { source = null; playing = false; node.disconnect(); }
+        resolve();
+      };
+      signal.addEventListener('abort', done, {once:true});
+      node.onended = done;
+    });
+  },
+});
+async function end() {
+  const current = context;
+  context = null;
+  if (client && current) {
+    seq++;
+    fetch('/api/cancel', {method:'POST', headers:headers(), keepalive:true}).catch(() => {});
+  }
+  turns.interrupt();
+  tap?.disconnect();
+  tap = null;
+  stream?.getTracks().forEach(track => track.stop());
+  stream = null;
+  activeCase = '';
+  if (current?.state !== 'closed') await current?.close();
+  toggle.textContent = 'Inizia colloquio';
+  status('Microfono spento');
+}
+toggle.addEventListener('click', async () => {
+  if (opening) return;
+  if (context) return end();
+  opening = true; toggle.disabled = true;
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({video:false,audio:{
+      channelCount:1, echoCancellation:true, noiseSuppression:true, autoGainControl:false,
+    }});
+    context = new AudioContext({sampleRate:16000});
+    await context.resume();
+    await context.audioWorklet.addModule('/worklet.mjs');
+    client = crypto.randomUUID(); seq = 0;
+    const gate = new SpeechGate({
+      rate:context.sampleRate,
+      onStart() {
+        seq++;
+        turns.speechStart();
+        fetch('/api/cancel', {method:'POST', headers:headers()}).catch(() => {});
+      },
+      onEnd(frames) {
+        speechEnded = performance.now();
+        turns.speechEnd(asWav(frames, context.sampleRate));
+      },
+    });
+    tap = new AudioWorkletNode(context, 'microphone-tap');
+    const localTap = tap;
+    tap.port.onmessage = ({data}) => { if (tap === localTap) gate.push(data, playing); };
+    const silence = context.createGain();
+    silence.gain.value = 0;
+    context.createMediaStreamSource(stream).connect(tap).connect(silence).connect(context.destination);
+    toggle.textContent = 'Termina colloquio';
+    status('Ti ascolto…');
+  } catch {
+    await end();
+    status('Microfono non disponibile. Controlla i permessi del browser.');
+  } finally {
+    opening = false; toggle.disabled = false;
+  }
+});
+window.addEventListener('pagehide', () => { if (context) void end(); });

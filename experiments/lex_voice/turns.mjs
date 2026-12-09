@@ -1,0 +1,81 @@
+export class VoiceTurns {
+  constructor({stopAudio, submit, play, status = () => {}}) {
+    Object.assign(this, {stopAudio, submit, play, status});
+    this.generation = 0;
+  }
+  interrupt() {
+    this.generation++;
+    this.stopAudio();
+    this.pending?.abort();
+    this.pending = null;
+  }
+  speechStart() {
+    this.interrupt();
+    this.status('Ti ascolto…');
+  }
+  async speechEnd(wav) {
+    const id = this.generation;
+    const pending = new AbortController();
+    this.pending = pending;
+    const current = () => id === this.generation && !pending.signal.aborted;
+    this.status('Sto controllando…');
+    try {
+      const result = await this.submit(wav, pending.signal);
+      if (current()) await this.play(result, pending.signal);
+      if (current()) this.status('Ti ascolto…');
+    } catch (e) {
+      if (current()) this.status('Voce non disponibile. Riprova tra poco.');
+    } finally {
+      if (this.pending === pending) this.pending = null;
+    }
+  }
+}
+
+export class SpeechGate {
+  constructor({rate, onStart, onEnd}) {
+    Object.assign(this, {rate, onStart, onEnd});
+    this.pre = []; this.voice = []; this.loud = 0; this.quiet = 0;
+    this.total = 0; this.preSamples = 0; this.noise = 0.003;
+  }
+  push(frame, playing = false) {
+    const n = frame.length;
+    const rms = Math.sqrt(frame.reduce((sum, p) => sum + p * p, 0) / n);
+    const loud = rms > Math.max(playing ? .019 : .013, 3.8 * this.noise);
+    if (!this.total && !loud) this.noise = .99 * this.noise + .01 * rms;
+    if (!this.total) {
+      this.pre.push(frame); this.preSamples += n;
+      while (this.preSamples > this.rate * .28 && this.pre.length > 1)
+        this.preSamples -= this.pre.shift().length;
+      this.loud = loud ? this.loud + n : 0;
+      if (this.loud < this.rate * (playing ? .105 : .075)) return;
+      this.voice = this.pre; this.total = this.preSamples;
+      this.pre = []; this.preSamples = 0;
+      this.onStart();
+      return;
+    }
+    this.voice.push(frame); this.total += n;
+    this.quiet = loud ? 0 : this.quiet + n;
+    if (this.quiet >= this.rate * .72 || this.total >= this.rate * 18) {
+      const frames = this.voice;
+      this.voice = []; this.total = 0; this.quiet = 0; this.loud = 0;
+      this.onEnd(frames);
+    }
+  }
+}
+
+export function asWav(frames, rate) {
+  const count = frames.reduce((sum, f) => sum + f.length, 0);
+  const bytes = new ArrayBuffer(44 + 2 * count), v = new DataView(bytes);
+  const letters = (at, s) => [...s].forEach((c, i) => v.setUint8(at + i, c.charCodeAt(0)));
+  const u32 = (at, n) => v.setUint32(at, n, true);
+  const u16 = (at, n) => v.setUint16(at, n, true);
+  letters(0, 'RIFF'); u32(4, bytes.byteLength - 8); letters(8, 'WAVE');
+  letters(12, 'fmt '); u32(16, 16); u16(20, 1); u16(22, 1);
+  u32(24, rate); u32(28, rate * 2); u16(32, 2); u16(34, 16);
+  letters(36, 'data'); u32(40, count * 2);
+  let p = 44;
+  for (const f of frames) for (const sample of f) {
+    v.setInt16(p, Math.max(-1, Math.min(1, sample)) * 32767, true); p += 2;
+  }
+  return bytes;
+}

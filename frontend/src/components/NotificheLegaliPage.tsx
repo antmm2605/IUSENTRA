@@ -68,6 +68,7 @@ import {
   type NotificheLegaliData,
 } from '../notificheLegaliData'
 import { csrfToken } from '../formSubmit'
+import { executeLegalPecAttempt, legalPecScope, pendingLegalPec, readLegalPecLocalReply, type LegalPecSent } from '../localLegalPecSend'
 import { formatDateIt, formatDateTimeIt } from '../formatting'
 import './NotificheLegaliPage.css'
 import { CampoData } from '../ui/CampoData'
@@ -819,6 +820,7 @@ type RelataSignerToken = { slot_id?: number | string; label?: string; manufactur
 type RelataSignerCertificate = { thumbprint?: string; soggetto?: string; scadenza?: string; codice_fiscale?: string }
 type RelataSignerStatus = {
   ok?: boolean
+  pec_send_evidence_v1?: boolean
   token?: RelataSignerToken[]
   token_probe_fresh?: RelataSignerToken[]
   certificato_windows_firma_selezionato?: RelataSignerCertificate
@@ -1389,20 +1391,21 @@ function localPecEndpointForStudioTelematico(value: unknown): string {
 
 async function ensureRelataLocalPecServiceReady(): Promise<void> {
   let status = await fetchRelataLocalSignerStatus(3500)
-  if (status?.ok !== false && status !== null) return
-  requestRelataLocalSignerStart()
-  await waitForRelataSigner(900)
-  status = await fetchRelataLocalSignerStatus(4500)
-  if (status?.ok !== false && status !== null) return
-  throw new Error('Local Signer non raggiungibile: avvialo sul PC e ripeti l’invio PEC.')
+  if (status === null || status.ok === false) {
+    requestRelataLocalSignerStart()
+    await waitForRelataSigner(900)
+    status = await fetchRelataLocalSignerStatus(4500)
+  }
+  if (status === null || status.ok === false) {
+    throw new Error('Local Signer non raggiungibile: avvialo sul PC e ripeti l’invio PEC.')
+  }
+  if (status.pec_send_evidence_v1 !== true) {
+    throw new Error('Aggiorna IUSENTRA Local Signer dalle Impostazioni prima dell’invio PEC: serve la conferma degli allegati e dell’ora effettiva. Nessuna PEC è stata inviata.')
+  }
 }
 
 async function parseLocalPecResponse(response: Response): Promise<Record<string, unknown>> {
-  const payload = await response.json().catch(() => ({} as Record<string, unknown>))
-  if (!response.ok || payload.ok === false) {
-    throw new Error(localPecText(payload.messaggio || payload.message || payload.errore || payload.error, `Local Signer non ha confermato l’invio PEC (HTTP ${response.status}).`))
-  }
-  return payload
+  return readLegalPecLocalReply(response)
 }
 
 function planFiles(outputPlan: Record<string, unknown>): string[] {
@@ -1865,6 +1868,12 @@ export function NotificheLegaliPage() {
   })
   const [modelFields, setModelFields] = useState<Record<string, string>>({})
   const [selectedPracticeId, setSelectedPracticeId] = useState('')
+  const localPecAttemptActive = useRef(false)
+  const [localPecJournalEpoch, setLocalPecJournalEpoch] = useState(0)
+  const pendingLocalPec = useMemo(() => {
+    try { return selectedPracticeId ? pendingLegalPec(legalPecScope(selectedPracticeId)) : null }
+    catch { return null }
+  }, [selectedPracticeId, localPecJournalEpoch])
   const [practiceDetailsById, setPracticeDetailsById] = useState<Record<string, LegalPracticeSuggestion>>({})
   const [practiceSelectionWorking, setPracticeSelectionWorking] = useState(false)
   useBusyActivity(practiceSelectionWorking, 'Collegamento al fascicolo…')
@@ -3717,7 +3726,7 @@ export function NotificheLegaliPage() {
     }
   }
 
-  const sendNotificationLocalPecMessage = async (message: LocalPecMessage, localSendPayload: Record<string, unknown>) => {
+  const sendNotificationLocalPecMessage = async (message: LocalPecMessage, localSendPayload: Record<string, unknown>): Promise<LegalPecSent> => {
     const localPayload = localPecRecord(message.payload)
     if (!Object.keys(localPayload).length) {
       throw new Error('Payload PEC locale non disponibile.')
@@ -3739,119 +3748,110 @@ export function NotificheLegaliPage() {
     return {
       localMessageId: localPecText(message.id || message.messageId),
       messageId,
-      sentAt: localDateTime(),
-      to: localPecText(localPayload.to),
-      subject: localPecText(localPayload.subject),
-      recipients: Array.isArray(message.recipients) ? message.recipients : [],
+      sentAt: localPecText(localResult.sent_at),
+      sendEvidence: localPecRecord(localResult.send_evidence),
+      partial: localResult.partial === true,
+      refusedRecipients: Array.isArray(localResult.refused_destinatari)
+        ? localResult.refused_destinatari.map(String)
+        : Object.keys(localPecRecord(localResult.refused_destinatari)),
     }
   }
 
   const sendNotification = async () => {
-    const invioPec = localDateTime()
+    if (localPecAttemptActive.current) return
+    localPecAttemptActive.current = true
     setWorking(true)
     setSignatureChecking(true)
-    setResult({ ...emptyResult, message: 'Firma relata e preparazione PEC in corso dal PC locale...' })
-    updateLocalPecProgress('firma', 'Firmo la relata corrente dal PC locale.')
     try {
-      if (!selectedPracticeId) {
-        throw new Error('Seleziona prima la pratica della notifica.')
-      }
-      if (!signaturePin.trim()) {
-        signaturePinRef.current?.focus()
-        throw new Error('Inserisci il PIN del dispositivo di firma per firmare la relata.')
-      }
-      const signatureOverrides = {
-        data_relata: todayLocalDate(),
-        ora_relata: currentLocalTime(),
-        data_ora_invio_pec: invioPec,
-      }
-      setNotifica((current) => ({
-        ...current,
-        ...signatureOverrides,
-      }))
-      const signedRelataAttachment = await signCurrentRelataWithLocalSigner(signatureOverrides, { refreshControl: false })
-      updateLocalPecProgress('allegati', 'Relata firmata allegata automaticamente alla PEC.')
-
-      let attestationAttachment = savedAttestationFile
-      if (notificationNeedsAttestazione) {
-        const savedFile = await saveAttestationPdfToFascicolo('', { silent: true })
-        if (!savedFile) {
-          failLocalPecProgress('Attestazione di conformità non salvata nel fascicolo.')
-          setResult({
-            ...emptyResult,
-            blockers: ['Attestazione di conformità non salvata nel fascicolo: la PEC non viene inviata senza l’allegato richiesto.'],
-          })
-          return
-        }
-        attestationAttachment = savedFile
-        setAttestationFileMessage('Attestazione di conformità salvata nel fascicolo e pronta come allegato PEC.')
-      }
-      const payload = {
-        ...buildNotificaPayload(true, signatureOverrides),
-        ...(attestationAttachment?.fileName
-          ? {
+      const scope = legalPecScope(selectedPracticeId)
+      let message: LocalPecMessage | null = null
+      let localSendPayload: Record<string, unknown> | null = null
+      const confirmation = await executeLegalPecAttempt(scope, {
+        prepare: async () => {
+          const invioPec = localDateTime()
+          setResult({ ...emptyResult, message: 'Firma relata e preparazione PEC in corso dal PC locale...' })
+          updateLocalPecProgress('firma', 'Firmo la relata corrente dal PC locale.')
+          await ensureRelataLocalPecServiceReady()
+          if (!signaturePin.trim()) {
+            signaturePinRef.current?.focus()
+            throw new Error('Inserisci il PIN del dispositivo di firma per firmare la relata.')
+          }
+          const signatureOverrides = {
+            data_relata: todayLocalDate(), ora_relata: currentLocalTime(), data_ora_invio_pec: invioPec,
+          }
+          setNotifica((current) => ({ ...current, ...signatureOverrides }))
+          const signedRelataAttachment = await signCurrentRelataWithLocalSigner(signatureOverrides, { refreshControl: false })
+          updateLocalPecProgress('allegati', 'Relata firmata allegata automaticamente alla PEC.')
+          let attestationAttachment = savedAttestationFile
+          if (notificationNeedsAttestazione) {
+            const savedFile = await saveAttestationPdfToFascicolo('', { silent: true })
+            if (!savedFile) throw new Error('Attestazione di conformità non salvata nel fascicolo: la PEC non viene inviata senza l’allegato richiesto.')
+            attestationAttachment = savedFile
+            setAttestationFileMessage('Attestazione di conformità salvata nel fascicolo e pronta come allegato PEC.')
+          }
+          const payload = {
+            ...buildNotificaPayload(true, signatureOverrides),
+            ...(attestationAttachment?.fileName ? {
               attestazione_conformita_file: attestationAttachment.fileName,
               attestazione_conformita_sha256: attestationAttachment.sha256,
               attestazione_conformita_document_id: attestationAttachment.documentId,
-            }
-          : {}),
-        relata_firmata_file: signedRelataAttachment.fileName,
-        relata_firmata_sha256: signedRelataAttachment.sha256,
-        relata_firmata_document_id: signedRelataAttachment.documentId,
-        relata_firmata: true,
-        operazione: 'invio_pec_l53',
-        conferma_invio_pec: true,
-        invio_finale: true,
-        data_ora_invio_pec: invioPec,
-      }
-      const prepared = await postLegalWorkflow(data.azioni.invioPecLocale, payload)
-      if (!prepared.ok) {
-        failLocalPecProgress(prepared.blockers[0] || prepared.message || 'PEC non preparata.')
-        setResult(prepared)
-        return
-      }
-      const messages = localPecMessages(prepared.localPecMessages)
-      if (messages.length !== 1) {
-        throw new Error('Piano PEC non coerente: verifica i destinatari prima dell\'invio.')
-      }
-      updateLocalPecProgress('password', 'Relata firmata e allegata: inserisci la password PEC, resta solo su questo PC.')
-      await ensureRelataLocalPecServiceReady()
-      const localPayload = localPecRecord(messages[0].payload)
-      let localSendPayload = await loadSavedNotificationLocalPecPayload(localPayload)
-      if (!localSendPayload) {
-        const password = await requestNotificationPecPassword(messages[0])
-        localSendPayload = { ...localPayload, password }
-      }
-      updateLocalPecProgress('trasmissione', 'Password acquisita localmente: trasmetto la PEC.')
-      setResult({
-        ...prepared,
-        message: 'Invio PEC dal PC locale in corso.',
-      })
-      const sent = [await sendNotificationLocalPecMessage(messages[0], localSendPayload)]
-      updateLocalPecProgress('conferma', `Message-ID ricevuto: ${sent[0].messageId}. Registro conferma e presidio.`)
-      const confirmation = await postLegalWorkflow(data.azioni.confermaInvioPecLocale, {
-        payload,
-        notificationId: prepared.notificationId,
-        results: sent,
+            } : {}),
+            relata_firmata_file: signedRelataAttachment.fileName,
+            relata_firmata_sha256: signedRelataAttachment.sha256,
+            relata_firmata_document_id: signedRelataAttachment.documentId,
+            relata_firmata: true, operazione: 'invio_pec_l53', conferma_invio_pec: true,
+            invio_finale: true, data_ora_invio_pec: invioPec,
+          }
+          const prepared = await postLegalWorkflow(data.azioni.invioPecLocale, payload)
+          if (!prepared.ok) throw new Error(prepared.blockers[0] || prepared.message || 'PEC non preparata.')
+          const messages = localPecMessages(prepared.localPecMessages)
+          if (messages.length !== 1) throw new Error('Piano PEC non coerente: verifica i destinatari prima dell’invio.')
+          message = messages[0]
+          updateLocalPecProgress('password', 'Relata firmata e allegata: la password PEC resta su questo PC.')
+          const localPayload = localPecRecord(message.payload)
+          localSendPayload = await loadSavedNotificationLocalPecPayload(localPayload)
+          if (!localSendPayload) {
+            const password = await requestNotificationPecPassword(message)
+            localSendPayload = { ...localPayload, password }
+          }
+          setResult({ ...prepared, message: 'Piano PEC pronto per l’invio dal PC locale.' })
+          return {
+            fascicoloId: selectedPracticeId, snapshotPlanId: prepared.snapshotPlanId || '',
+            snapshotPlanSha256: prepared.snapshotPlanSha256 || '', notificationId: prepared.notificationId || '',
+            localMessageId: localPecText(message.id || message.messageId),
+          }
+        },
+        send: async () => {
+          if (!message || !localSendPayload) throw new Error('Piano PEC locale non disponibile.')
+          updateLocalPecProgress('trasmissione', 'Trasmetto la PEC con gli allegati del piano salvato.')
+          return sendNotificationLocalPecMessage(message, localSendPayload)
+        },
+        confirm: async (pending) => {
+          updateLocalPecProgress('conferma', 'Registro l’invio già effettuato, senza ritrasmettere la PEC.')
+          return postLegalWorkflow(data.azioni.confermaInvioPecLocale, {
+            fascicoloId: pending.fascicoloId, snapshotPlanId: pending.snapshotPlanId,
+            snapshotPlanSha256: pending.snapshotPlanSha256, notificationId: pending.notificationId,
+            results: pending.results,
+          })
+        },
       })
       if (confirmation.ok) {
-        completeLocalPecProgress('Invio PEC registrato: presidio notifiche pubblicato per Agenda, Scadenziario, top bar e Web Push.')
+        completeLocalPecProgress(confirmation.message || 'Invio PEC registrato; verifica lo stato delle ricevute nel presidio.')
       } else {
-        failLocalPecProgress('La PEC è partita dal PC locale, ma la conferma/presidio non è stata completata.')
+        failLocalPecProgress('La PEC è partita. Premi Completa registrazione per registrarla senza un nuovo invio.')
       }
       setResult(confirmation.ok ? confirmation : {
         ...confirmation,
-        blockers: confirmation.blockers.length ? confirmation.blockers : ['Conferma invio PEC locale non registrata.'],
+        blockers: confirmation.blockers.length ? confirmation.blockers : ['Invio PEC da registrare: riprendi la conferma senza rispedire.'],
       })
-      setLastControlLabel(confirmation.message || `PEC inviata. Message-ID: ${sent[0].messageId}`)
+      setLastControlLabel(confirmation.message || 'Esito invio PEC acquisito.')
       scrollResultIntoView()
     } catch (error) {
       failLocalPecProgress(error instanceof Error ? error.message : 'Invio PEC non completato.')
-      setResult({
-        ...emptyResult,
-        blockers: [error instanceof Error ? error.message : 'Invio PEC non completato.'],
-      })
+      setResult({ ...emptyResult, blockers: [error instanceof Error ? error.message : 'Invio PEC non completato.'] })
     } finally {
+      localPecAttemptActive.current = false
+      setLocalPecJournalEpoch((value) => value + 1)
       setWorking(false)
       setSignatureChecking(false)
       setLocalPecPassword('')
@@ -5286,7 +5286,7 @@ export function NotificheLegaliPage() {
               })() : null}
               <div className="iu-legal-submit-row">
                 <button className="iu-legal-submit" type="button" disabled={notificationControlBusy} onClick={() => run('notifica')}><ShieldCheck size={16} /> {notificationControlLabel}</button>
-                <button className="iu-legal-submit iu-legal-submit--send" type="button" disabled={!canPrepareNotificationSend} onClick={sendNotification}><Send size={16} /> {working ? 'Invio...' : 'Invia PEC'}</button>
+                <button className="iu-legal-submit iu-legal-submit--send" type="button" disabled={!canPrepareNotificationSend} onClick={sendNotification}><Send size={16} /> {working ? 'Invio...' : pendingLocalPec?.results?.length ? 'Completa registrazione' : pendingLocalPec ? 'Verifica invio precedente' : 'Invia PEC'}</button>
                 {lastControlLabel ? <span className="iu-legal-control-status">{lastControlLabel}</span> : null}
               </div>
             </Panel>

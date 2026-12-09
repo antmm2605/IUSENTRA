@@ -283,7 +283,15 @@ def ricerca_studio_http_payload(question: str) -> dict | None:
             repository.close()
     except Exception:
         _LOG.exception("Ricerca Studio non disponibile")
-        return risposta("Ricerca Studio non ha restituito risultati consultabili.", [fonte])
+        avviso = "Non è stato possibile consultare l’indice dello studio. Riprova tra poco."
+        payload = risposta("Ricerca Studio non è disponibile in questo momento.", [
+            {"type": "warning", "title": "Ricerca non disponibile", "items": [avviso]},
+            fonte,
+        ])
+        # Il composer rende il blocco warning; warnings conserva l’avviso anche
+        # quando la conversazione viene riaperta dalla memoria.
+        payload["warnings"] = [avviso]
+        return payload
 
     risultati = []
     for riga in esito["results"]:

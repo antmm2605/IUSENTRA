@@ -89,6 +89,9 @@ def test_migrazione_presidi_preserva_coda_sqlite_precedente(tmp_path):
     with sqlite3.connect(path) as conn:
         conn.executescript(schema)
         conn.execute("INSERT INTO letture_eventi (id,tenant_id,fascicolo_id,generation,stato,creato_il,aggiornato_il) VALUES (?,?,?,?,?,?,?)", ("old", "studio", "CASE", 7, "pending", "2026-10-12", "2026-10-12"))
+    from tools.prepare_reading_runtime import prepare_queue
+    readonly = RegistroLetture(path, read_only=True)
+    assert prepare_queue(readonly, "studio", tmp_path / "backup")
     registro = RegistroLetture(path)
     assert registro.reclama_evento("studio", "CASE", "nuovo-worker") == {"generation": 7, "forza": False}
     assert not registro.presidi_in_corso("studio", "CASE")
@@ -142,7 +145,8 @@ def test_ocr_riapre_solo_la_fonte_e_accoda_senza_estrarre_parti(tmp_path, monkey
     monkeypatch.setattr(runtime, "leggi_testo", lambda *args, **kwargs: pytest.fail("nessun fatto senza contesto studio"))
     job = SimpleNamespace(registro_path="registro", tenant_id="studio-a", id_fasc="CASE", id_doc="DOC", hash_sha256="a" * 64)
     assert runtime.registra_lettura_ocr_nell_archivio(job, "REPUBBLICA ITALIANA - sentenza di un'altra causa") == 0
-    assert registro.da_leggere("studio-a", "CASE", "motore_documenti") == [objects[0]]
+    # Un OCR tardivo non riapre la lettura positiva dello stesso contenuto.
+    assert registro.da_leggere("studio-a", "CASE", "motore_documenti") == []
     assert registro.stato_evento("studio-a", "CASE") == "pending"
     assert registro.stato_evento("studio-b", "CASE") == "idle"
     assert registro.fatti("studio-a", "CASE", verifiche=None) == []
@@ -161,7 +165,7 @@ def test_ocr_rifiuta_tenant_estraneo_e_versione_sostituita(tmp_path):
 def test_ocr_evento_fallito_non_lascia_lettura_riaperta(tmp_path, monkeypatch):
     registro, objects = _registro(tmp_path)
 
-    def fail(*_args):
+    def fail(*_args, **_kwargs):
         raise RuntimeError("evento non confermato")
 
     monkeypatch.setattr(registro, "_accoda_evento_conn", fail)
@@ -249,18 +253,16 @@ def test_consumer_indicizza_solo_fonti_pendenti(monkeypatch):
 
     chiamate = []
     stato = {"ready": 2, "errors": 1, "not_indexed": 0, "queued": 0, "stale": 0}
-
     def riepilogo(fid, **kwargs):
         chiamate.append((fid, kwargs))
         return dict(stato)
-
     monkeypatch.setattr("web.services.document_intelligence_runtime.build_lex_indexing_summary_payload", riepilogo)
     runtime._indicizza_fonti_pendenti("CASE", "studio-a")
-    assert len(chiamate) == 1 and chiamate[0][1]["process"] is False
+    # L'ingresso è governato per fonte: non autorizza più un force per fascicolo.
+    assert len(chiamate) == 1 and chiamate[0][1]["process"] is True
     stato["stale"] = 1
     runtime._indicizza_fonti_pendenti("CASE", "studio-a")
-    assert len(chiamate) == 3
-    assert chiamate[-1][1]["process"] is True
+    assert len(chiamate) == 2
     assert chiamate[-1][1]["retry_errors"] is False
     assert chiamate[-1][1]["user_context"]["tenant_slug"] == "studio-a"
     assert chiamate[-1][1]["apply_automations"] is False

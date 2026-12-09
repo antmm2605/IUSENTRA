@@ -5,6 +5,9 @@ from __future__ import annotations
 import os
 import time
 from collections import Counter
+from contextlib import nullcontext
+
+from pct.registro_letture.controller_modello import PrenotazionePersa
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from typing import Any
@@ -12,7 +15,7 @@ from typing import Any
 from .busta_cifrata import causa_busta_cifrata, e_busta_cifrata, nota_non_applicabile, separa_non_applicabili
 from .models import LexIndexingSummary
 from .security import DocumentAIValidationError
-from .index_retry import index_source, native_engine_is_current
+from .index_retry import index_source
 from .motivi_lettura import motivo_per_avvocato
 from .index_outcomes import source_error, source_error_key, source_identity
 from .sources import DocumentAISource
@@ -69,6 +72,8 @@ class DocumentAIIndexer:
         retry_errors: bool = False,
         fine_turno: float | None = None,
     ) -> DocumentAIIndexingResult:
+        factory = getattr(self.service, "_reading_controller_factory", None)
+        controller = factory(tenant_id, fascicolo_id, sources) if factory else None
         records = self.service.list_fascicolo_documents(tenant_id, fascicolo_id, user_context)
         indexed = 0
         skipped = 0
@@ -81,78 +86,90 @@ class DocumentAIIndexer:
             if fine_turno is not None and time.monotonic() >= fine_turno:
                 rinviato = True
                 break
-            if source.tenant_id != tenant_id or source.fascicolo_id != fascicolo_id:
-                failure = source_error(source, DocumentAIValidationError("La sorgente non appartiene al fascicolo richiesto."))
-                source_errors.append(failure)
-                errors.append(f"{source.filename}: {failure['message']}")
-                continue
-            if source.sha256 and source.sha256 in attempted_hashes:
-                if source.sha256 in failed_hashes:
-                    failure = dict(failed_hashes[source.sha256])
-                    failure.update(source_identity(source))
-                    failure.update(document_id=str(source.metadata.get("documento_id") or source.source_id), filename=source.filename)
-                    source_errors.append(failure)
-                skipped += 1
-                continue
-            state = _state_for_source(source, records)
-            if state == _READY and _ready_source_has_extracted_text(
-                self.service,
-                tenant_id=tenant_id,
-                fascicolo_id=fascicolo_id,
-                source=source,
-                records=records,
-            ):
-                skipped += 1
-                continue
-            if state == _INDEXING or state == _ARCHIVED:
-                skipped += 1
-                continue
-            if state == _ERROR and not retry_errors:
-                matching = [record for record in records
-                            if record.tenant_id == tenant_id and record.fascicolo_id == fascicolo_id
-                            and record.sha256 == source.sha256 and record.status == _ERROR]
-                failure = None
-                if matching:
-                    record = max(matching, key=lambda item: (item.updated_at, item.id))
-                    outcome = self.service.repository.latest_processing_error(tenant_id, fascicolo_id, record.id, record.current_version_id)
-                    failure = {**source_identity(source), **outcome,
-                               "document_id": str(source.metadata.get("documento_id") or source.source_id),
-                               "filename": source.filename}
-                busta = failure is not None and causa_busta_cifrata(failure.get("error_code"), failure.get("message"))
-                if failure is not None and not busta:
-                    failure["message"] = motivo_per_avvocato(failure.get("error_code"), failure.get("message"))
-                if not (busta and not e_busta_cifrata(source.filename) and source.supported):
-                    # Un messaggio fallito storicamente solo per Atto.enc si rilegge con le regole
-                    # correnti (la busta ora si annota): una volta, poi l'esito è pronto o un errore vero.
-                    if failure is not None:
-                        source_errors.append(failure)
-                        if not busta:
-                            errors.append(f"{source.filename}: {failure['message']}")
+            scope = (controller.source(self.service, source, records, user_context)
+                     if controller is not None else nullcontext(True))
+            with scope as allowed:
+                if not allowed:
                     skipped += 1
                     continue
-            if not source.supported:
-                errors.append(f"{source.filename}: formato non supportato per indicizzazione Lex.")
-                skipped += 1
-                continue
-            try:
                 if source.tenant_id != tenant_id or source.fascicolo_id != fascicolo_id:
-                    raise DocumentAIValidationError("La sorgente non appartiene al fascicolo richiesto.")
-                attempted_hashes.add(source.sha256)
-                record = index_source(self.service, source, records, user_context)
-                if record is not None:
-                    records = [item for item in records if item.id != record.id] + [record]
-                if record is None or record.status != _READY:
-                    raise DocumentAIValidationError("Lettura non completata: il documento non ha un indice pronto.")
-                indexed += 1
-            except Exception as exc:
-                failure = source_error(source, exc)
-                if e_busta_cifrata(source.filename):
-                    failure = nota_non_applicabile(failure)
-                source_errors.append(failure)
-                if source.sha256:
-                    failed_hashes[source.sha256] = failure
-                if not causa_busta_cifrata(failure.get("error_code"), failure.get("message")):
+                    failure = source_error(source, DocumentAIValidationError("La sorgente non appartiene al fascicolo richiesto."))
+                    source_errors.append(failure)
                     errors.append(f"{source.filename}: {failure['message']}")
+                    continue
+                if source.sha256 and source.sha256 in attempted_hashes:
+                    if source.sha256 in failed_hashes:
+                        failure = dict(failed_hashes[source.sha256])
+                        failure.update(source_identity(source))
+                        failure.update(document_id=str(source.metadata.get("documento_id") or source.source_id), filename=source.filename)
+                        source_errors.append(failure)
+                    skipped += 1
+                    continue
+                state = _state_for_source(source, records)
+                if state == _READY and _ready_source_has_extracted_text(
+                    self.service,
+                    tenant_id=tenant_id,
+                    fascicolo_id=fascicolo_id,
+                    source=source,
+                    records=records,
+                ):
+                    skipped += 1
+                    continue
+                if state == _INDEXING or state == _ARCHIVED:
+                    skipped += 1
+                    continue
+                if state == _ERROR and not (retry_errors and controller is None) and not source.metadata.get("_controller_retry"):
+                    matching = [record for record in records
+                                if record.tenant_id == tenant_id and record.fascicolo_id == fascicolo_id
+                                and record.sha256 == source.sha256 and record.status == _ERROR]
+                    failure = None
+                    if matching:
+                        record = max(matching, key=lambda item: (item.updated_at, item.id))
+                        outcome = self.service.repository.latest_processing_error(tenant_id, fascicolo_id, record.id, record.current_version_id)
+                        failure = {**source_identity(source), **outcome,
+                                   "document_id": str(source.metadata.get("documento_id") or source.source_id),
+                                   "filename": source.filename}
+                    busta = failure is not None and causa_busta_cifrata(failure.get("error_code"), failure.get("message"))
+                    if failure is not None and not busta:
+                        failure["message"] = motivo_per_avvocato(failure.get("error_code"), failure.get("message"))
+                    if not (busta and not e_busta_cifrata(source.filename) and source.supported):
+                        # Un messaggio fallito storicamente solo per Atto.enc si rilegge con le regole
+                        # correnti (la busta ora si annota): una volta, poi l'esito è pronto o un errore vero.
+                        if failure is not None:
+                            source_errors.append(failure)
+                            if not busta:
+                                errors.append(f"{source.filename}: {failure['message']}")
+                        skipped += 1
+                        continue
+                if not source.supported:
+                    errors.append(f"{source.filename}: formato non supportato per indicizzazione Lex.")
+                    skipped += 1
+                    continue
+                try:
+                    if source.tenant_id != tenant_id or source.fascicolo_id != fascicolo_id:
+                        raise DocumentAIValidationError("La sorgente non appartiene al fascicolo richiesto.")
+                    attempted_hashes.add(source.sha256)
+                    record = index_source(self.service, source, records, user_context)
+                    if record is not None:
+                        records[:] = [item for item in records if item.id != record.id] + [record]
+                    if record is None or record.status != _READY:
+                        raise DocumentAIValidationError("Lettura non completata: il documento non ha un indice pronto.")
+                    indexed += 1
+                except PrenotazionePersa:
+                    raise
+                except Exception as exc:
+                    if controller is not None:
+                        from .publication import system_failure
+                        if system_failure(exc):
+                            raise
+                    failure = source_error(source, exc)
+                    if e_busta_cifrata(source.filename):
+                        failure = nota_non_applicabile(failure)
+                    source_errors.append(failure)
+                    if source.sha256:
+                        failed_hashes[source.sha256] = failure
+                    if not causa_busta_cifrata(failure.get("error_code"), failure.get("message")):
+                        errors.append(f"{source.filename}: {failure['message']}")
         refreshed = self.service.list_fascicolo_documents(tenant_id, fascicolo_id, user_context)
         summary = build_lex_indexing_summary(sources=sources, records=refreshed, extra_warnings=errors, source_errors=source_errors)
         return DocumentAIIndexingResult(summary=summary, indexed=indexed, skipped=skipped, errors=errors, rinviato=rinviato)
@@ -170,17 +187,10 @@ def _ready_source_has_extracted_text(
 
     source_names = {source.filename.casefold(), source.safe_filename.casefold()}
     matching = [
-        record
-        for record in records
+        record for record in records
         if str(getattr(record, "status", "") or "") == _READY
-        and (
-            (source.sha256 and str(getattr(record, "sha256", "") or "") == source.sha256)
-            or (not source.sha256 and source_names
-            & {
-                str(getattr(record, "original_filename", "") or "").casefold(),
-                str(getattr(record, "safe_filename", "") or "").casefold(),
-            })
-        )
+        and record.tenant_id == tenant_id and record.fascicolo_id == fascicolo_id
+        and source.sha256 and str(getattr(record, "sha256", "") or "") == source.sha256
     ]
     if not matching:
         return False
@@ -192,24 +202,13 @@ def _ready_source_has_extracted_text(
         version_id = str(getattr(record, "current_version_id", "") or "")
         if not version_id:
             continue
-        try:
-            extracted = getter(
-                tenant_id,
-                fascicolo_id,
-                str(getattr(record, "id", "") or ""),
-                version_id,
-            )
-        except Exception:
-            return False
+        extracted = getter(
+            tenant_id, fascicolo_id, str(getattr(record, "id", "") or ""), version_id)
         if extracted is not None and str(getattr(extracted, "text", "") or "").strip():
             from .pdf_quality import has_only_signature_text
-            from .pdf_inspector_engine import ENGINE_VERSION
-
-            if any(name.endswith(('.pdf', '.pdf.p7m')) for name in source_names) and ENGINE_VERSION not in str(getattr(extracted, 'extraction_engine', '') or ''):
-                continue
-
             engine = str(getattr(extracted, "extraction_engine", "") or "")
-            if not native_engine_is_current(source_names, engine):
+            warnings = " ".join(str(item) for item in getattr(extracted, "warnings", [])).casefold()
+            if any(term in warnings for term in ("truncat", "troncat", "partial", "parzial", "incomplet")):
                 continue
             if str(extracted.text).lstrip().startswith("PCTENC"):
                 # Testo letto dal file ancora cifrato: il documento va riletto decifrato.
@@ -232,6 +231,11 @@ def build_lex_indexing_summary(
     extra_warnings: list[str] | None = None,
     source_errors: list[dict[str, Any]] | None = None,
 ) -> LexIndexingSummary:
+    source_errors = list(source_errors or []) + [
+        {**source_identity(source), "document_id": str(source.metadata.get("documento_id") or source.source_id),
+         "filename": source.filename, "error_code": source.metadata["_controller_error"],
+         "message": "Lettura non completata: recupero mirato o verifica della fonte necessario."}
+        for source in sources if source.metadata.get("_controller_error")]
     source_keys = {source_error_key(source_identity(source)) for source in sources if _state_for_source(source, records) != _READY}
     failures, notes = separa_non_applicabili(
         dict(item) for item in list(source_errors or []) if source_error_key(item) in source_keys)
@@ -277,6 +281,9 @@ def build_lex_indexing_summary(
 
 
 def _state_for_source(source: DocumentAISource, records: list[Any]) -> str:
+    controlled = source.metadata.get("_controller_state")
+    if controlled in {_ERROR, _INDEXING}:
+        return controlled
     records = [record for record in records if record.tenant_id == source.tenant_id and record.fascicolo_id == source.fascicolo_id]
     if not source.supported:
         return _ERROR

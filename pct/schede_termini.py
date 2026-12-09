@@ -13,11 +13,12 @@ from datetime import date
 from typing import Any, Iterable
 
 from pct.termini_processuali import LETTURA_PRUDENZIALE, ItalianDeadlineCalculator
+from pct.decorrenze_notifica import CAMPO, descrivi_motivi, seleziona_notifica
 
 # Evento di partenza → fatti dell'archivio delle letture da cui leggerne la data
 BASI = {
     "udienza": [{"categoria": "data", "campo": "udienza"}],
-    "notifica": [{"categoria": "data", "campo": "notifica"}, {"categoria": "prova_notifica"}],
+    "notifica": [{"categoria": "data", "campo": CAMPO}],
     "comunicazione": [{"categoria": "data", "campo": "comunicazione"}],
     "provvedimento": [{"categoria": "data", "campo": "provvedimento"}],
     "evento": [{"categoria": "data", "campo": "evento"}],
@@ -64,8 +65,13 @@ def fatti_base(termine: dict[str, Any], fatti: Iterable[Any]) -> list[Any]:
                     for sel in BASI[termine["base"]])]
 
 
-def data_base(termine: dict[str, Any], fatti: Iterable[Any]) -> date | None:
+def data_base(termine: dict[str, Any], fatti: Iterable[Any], *, decorrenze=(), selezione=None) -> date | None:
     """Date discordanti richiedono riscontro: non si prende la prima disponibile."""
+    if termine["base"] == "notifica":
+        selected = seleziona_notifica(decorrenze, **(selezione or {}))
+        if selected.data is None and selected.osservate:
+            raise ValueError(descrivi_motivi(selected.motivi))
+        return selected.data
     date_lette = {_data(fatto.valore) for fatto in fatti_base(termine, fatti)}
     if len(date_lette) > 1:
         raise ValueError("Più date di partenza discordanti: verificare la fonte pertinente prima del calcolo.")
@@ -86,6 +92,7 @@ def calcola(termine: dict[str, Any], base: date) -> dict[str, Any]:
     r = ItalianDeadlineCalculator().calculate(
         base, valore, "backward" if ritroso else "forward",
         suspend_august=termine["feriale"], period_type=unita, extend_saturday=termine.get("sabato", True),
+        free_term=termine.get("liberi", False),
         metadata={LETTURA_PRUDENZIALE: True} if prudenziale else {})
     return {"scadenza": r["deadline"], "base": base.isoformat(), "spiegazione": r["explanation"],
             "scadenza_di_legge": r.get("legalDeadline") or "",

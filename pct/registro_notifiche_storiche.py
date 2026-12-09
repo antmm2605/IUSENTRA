@@ -21,9 +21,11 @@ import hashlib
 import json
 import re
 import sqlite3
+import uuid
+from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any, Iterable, Mapping
 
 from pct.notification_proof_matrix import REQUIRED_NOTIFICATION_EVIDENCE, validate_notification_proof_bundle
 from pct.notifiche_pec_storiche_prova import EsitoSpedizione
@@ -70,14 +72,36 @@ def _statement_tabella(sql: str, tabella: str) -> list[str]:
 
 def assicura_schema(conn: sqlite3.Connection) -> None:
     """Crea, se mancano, le tabelle del registro delle notifiche e degli esiti della verifica."""
-    presenti = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table'")}
-    if {"notification_cases", "notification_historic_checks"} <= presenti:
+    postgres = hasattr(conn, "_backend")
+    tabelle = ("SELECT table_name FROM information_schema.tables WHERE table_schema=current_schema()"
+               if postgres else "SELECT name FROM sqlite_master WHERE type='table'")
+    presenti = {r[0] for r in conn.execute(tabelle)}
+    necessarie = {*_TABELLE_BASE, "notification_cases", "notification_recipients", "notification_messages",
+                  "notification_receipts", "notification_relata", "notification_proof_bundles",
+                  "notification_evidence_links", "conformity_attestations", "notification_historic_checks"}
+    if necessarie <= presenti:
         return
     base = (_SQL / "20260520_xsd_procedure_lifecycle_knowledge.sql").read_text(encoding="utf-8")
     script = [s for tabella in _TABELLE_BASE for s in _statement_tabella(base, tabella)]
-    script.append((_SQL / "20260602_notification_proof_matrix.sql").read_text(encoding="utf-8"))
+    matrice = "20260602_notification_proof_matrix_postgres.sql" if postgres else "20260602_notification_proof_matrix.sql"
+    script.append((_SQL / matrice).read_text(encoding="utf-8"))
     script.append(_SCHEMA_ESITI)
-    conn.executescript("\n".join(script))
+    ddl = "\n".join(script)
+    if postgres:
+        ddl = ddl.replace("INTEGER PRIMARY KEY AUTOINCREMENT", "BIGSERIAL PRIMARY KEY")
+        # Lo schema dello studio è quello della connessione, anche nelle installazioni non public.
+        conn.execute(ddl.replace("'public.notification_events'", "'notification_events'"))
+    else:
+        conn.executescript(ddl)
+
+
+def concludi_transazione(conn, *, annulla=False):
+    """Chiude la transazione tramite il contratto del backend core, senza fallback di archivio."""
+    azione = getattr(conn, "rollback" if annulla else "commit", None)
+    if callable(azione):
+        azione()
+    else:
+        conn.execute("ROLLBACK" if annulla else "COMMIT")
 
 
 def _uid(fascicolo_id: str, esito: EsitoSpedizione, atto: dict) -> str:
@@ -99,21 +123,12 @@ def _audit(conn, tenant: str, entita: str, entita_id: Any, azione: str, dopo: di
     )
 
 
-def _elimina_caso(conn, caso_id: int) -> None:
-    prove = [r[0] for r in conn.execute("SELECT evidence_document_id FROM notification_evidence_links WHERE notification_case_id=?", (caso_id,))]
-    for tabella in ("notification_evidence_links", "notification_receipts", "notification_messages", "notification_relata",
-                    "conformity_attestations", "notification_proof_bundles", "notification_recipients"):
-        conn.execute(f"DELETE FROM {tabella} WHERE notification_case_id=?", (caso_id,))
-    conn.executemany("DELETE FROM evidence_documents WHERE id=?", [(p,) for p in prove])
-    conn.execute("DELETE FROM notification_cases WHERE id=?", (caso_id,))
-
-
 def _prova_documento(conn, tenant, fascicolo_id, ruolo, documento_id, impronta, nome="") -> int:
     return int(conn.execute(
         """INSERT INTO evidence_documents (tenant_id, fascicolo_id, evidence_type, document_id, hash, filename_original, legal_relevance)
-           VALUES (?, ?, ?, ?, ?, ?, ?)""",
+           VALUES (?, ?, ?, ?, ?, ?, ?) RETURNING id""",
         (tenant, fascicolo_id, ruolo, documento_id, impronta, nome, "prova della notificazione (art. 3-bis L. 53/1994)"),
-    ).lastrowid)
+    ).fetchone()[0])
 
 
 def _collega(conn, tenant, fascicolo_id, bundle_id, caso_id, prova_id, ruolo, impronta, destinatario_id=None) -> None:
@@ -130,9 +145,9 @@ def _scrivi_caso(conn, tenant: str, fascicolo_id: str, esito: EsitoSpedizione, a
     caso_id = int(conn.execute(
         """INSERT INTO notification_cases (tenant_id, fascicolo_id, notification_event_id, case_uid, case_type, status,
                act_document_id, proof_bundle_id, updated_at)
-           VALUES (?, ?, NULL, ?, 'NOTIFICA_AVVOCATO_PEC', 'PROOF_COMPLETE', ?, ?, CURRENT_TIMESTAMP)""",
+           VALUES (?, ?, NULL, ?, 'NOTIFICA_AVVOCATO_PEC', 'PROOF_COMPLETE', ?, ?, CURRENT_TIMESTAMP) RETURNING id""",
         (tenant, fascicolo_id, uid, atto["documento_id"], bundle_id),
-    ).lastrowid)
+    ).fetchone()[0])
     invio, rac, relata = esito.invio, esito.accettazione, esito.relata
     relata_id = relata.get("documento_id") or f"{invio['riferimento']}#{relata['file']}"
     conn.execute(
@@ -158,21 +173,21 @@ def _scrivi_caso(conn, tenant: str, fascicolo_id: str, esito: EsitoSpedizione, a
                  ruolo, impronta)
     for consegna in esito.consegne:
         destinatario_id = int(conn.execute(
-            """INSERT INTO notification_recipients (tenant_id, notification_case_id, fascicolo_id, recipient_name, recipient_address,
+            """INSERT INTO notification_recipients (tenant_id, notification_case_id, fascicolo_id, recipient_name, recipient_address, recipient_tax_code,
                    recipient_address_source, recipient_type, status, updated_at)
-               VALUES (?, ?, ?, ?, ?, 'relata di notifica', ?, 'DELIVERY_RECEIVED', CURRENT_TIMESTAMP)""",
-            (tenant, caso_id, fascicolo_id, consegna.get("voce_relata", ""), consegna["destinatario"],
+               VALUES (?, ?, ?, ?, ?, ?, 'relata di notifica', ?, 'DELIVERY_RECEIVED', CURRENT_TIMESTAMP) RETURNING id""",
+            (tenant, caso_id, fascicolo_id, consegna.get("voce_relata", ""), consegna["destinatario"], consegna.get("codice_fiscale") or None,
              f"RELATA_{str(consegna.get('ruolo') or 'altro').upper()}"),
-        ).lastrowid)
+        ).fetchone()[0])
         for tipo, ruolo, voce, completezza in (("ACCETTAZIONE", "RICEVUTA_ACCETTAZIONE", rac, "UNKNOWN"),
                                                ("AVVENUTA_CONSEGNA", "RICEVUTA_AVVENUTA_CONSEGNA", consegna, "COMPLETA")):
             conn.execute(
                 """INSERT INTO notification_receipts (tenant_id, fascicolo_id, notification_case_id, recipient_id,
-                       original_message_id, receipt_type, receipt_completeness, sender, recipient, event_time, provider,
+                       original_message_id, receipt_message_id, receipt_type, receipt_completeness, sender, recipient, event_time, provider,
                        raw_eml_document_id, daticert_xml_document_id, parsed_payload_json, hash, verification_status,
                        correlation_status, updated_at)
-                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'VERIFIED', 'CORRELATED', CURRENT_TIMESTAMP)""",
-                (tenant, fascicolo_id, caso_id, destinatario_id, invio["message_id"], tipo, completezza, ricevute["casella"],
+                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'VERIFIED', 'CORRELATED', CURRENT_TIMESTAMP)""",
+                (tenant, fascicolo_id, caso_id, destinatario_id, invio["message_id"], voce.get("ricevuta_message_id") or None, tipo, completezza, ricevute["casella"],
                  consegna["destinatario"], voce["data"], voce.get("gestore", ""), voce["riferimento"], f"{voce['riferimento']}#daticert.xml",
                  _json(ricevute.get(voce["riferimento"], {})), voce["sha256"]),
             )
@@ -184,7 +199,7 @@ def _scrivi_caso(conn, tenant: str, fascicolo_id: str, esito: EsitoSpedizione, a
                signed_file_document_id, signer_tax_code, signature_status, contains_conformity_attestation,
                related_act_document_id, verified_at, validation_status, updated_at)
            VALUES (?, ?, ?, 'AVVOCATO_PEC', ?, ?, ?, 'FIRMA_INTEGRA', ?, ?, ?, 'VERIFIED', CURRENT_TIMESTAMP)""",
-        (tenant, fascicolo_id, caso_id, relata_id, relata_id, relata["codice_fiscale"], int(bool(atto["copia_attestata"])),
+        (tenant, fascicolo_id, caso_id, relata_id, relata_id, relata["codice_fiscale"], bool(atto["copia_attestata"]),
          atto["documento_id"], _adesso()),
     )
     if atto["copia_attestata"]:
@@ -220,27 +235,43 @@ def registra_spedizioni(conn: sqlite3.Connection, *, tenant: str, fascicolo_id: 
             if not esito.provata:
                 continue
             for atto in esito.atti:
-                uid = _uid(fascicolo_id, esito, atto)
-                bundle_id = f"{PREFISSO_CASO}-{_impronta_prova(esito, atto)}"
-                attesi.add(uid)
+                prova = _impronta_prova(esito, atto)
+                scope = hashlib.sha256(_json([tenant, fascicolo_id, esito.msgid]).encode()).hexdigest()[:24]
+                uid = f"{_uid(fascicolo_id, esito, atto)}:{scope}:{prova}"
+                bundle_id = f"{PREFISSO_CASO}-{scope}-{prova}"
                 presente = conn.execute(
-                    """SELECT c.id, b.bundle_id, b.validation_status FROM notification_cases c
-                       LEFT JOIN notification_proof_bundles b ON b.notification_case_id=c.id WHERE c.case_uid=?""", (uid,)).fetchone()
-                if presente and presente[1] == bundle_id and presente[2] == "VERIFIED":
+                    """SELECT c.id, c.case_uid, b.bundle_id, b.validation_status FROM notification_cases c
+                       JOIN notification_proof_bundles b ON b.notification_case_id=c.id
+                       WHERE c.tenant_id=? AND c.fascicolo_id=? AND c.case_uid IN (?, ?)
+                       AND b.bundle_id IN (?, ?) AND c.status='PROOF_COMPLETE' AND b.validation_status='VERIFIED'""",
+                    (tenant, fascicolo_id, uid, _uid(fascicolo_id, esito, atto),
+                     bundle_id, f"{PREFISSO_CASO}-{prova}")).fetchone()
+                if presente:
+                    attesi.add(presente[1])
                     conteggio["invariati"] += 1
                     continue
-                if presente:
-                    _elimina_caso(conn, int(presente[0]))
+                attesi.add(uid)
+                esistente = conn.execute(
+                    "SELECT id FROM notification_cases WHERE tenant_id=? AND fascicolo_id=? AND case_uid=?",
+                    (tenant, fascicolo_id, uid)).fetchone()
                 conn.execute("SAVEPOINT caso_storico")
-                caso_id = _scrivi_caso(conn, tenant, fascicolo_id, esito, atto, uid, bundle_id, dati_ricevute)
-                fabbrica, conn.row_factory = conn.row_factory, sqlite3.Row
+                if esistente:
+                    caso_id = int(esistente[0])
+                    conn.execute("UPDATE notification_cases SET status='PROOF_COMPLETE', updated_at=CURRENT_TIMESTAMP WHERE id=?", (caso_id,))
+                    conn.execute("UPDATE notification_proof_bundles SET validation_status='VERIFIED' WHERE notification_case_id=?", (caso_id,))
+                else:
+                    caso_id = _scrivi_caso(conn, tenant, fascicolo_id, esito, atto, uid, bundle_id, dati_ricevute)
+                fabbrica = getattr(conn, "row_factory", None)
+                if isinstance(conn, sqlite3.Connection):
+                    conn.row_factory = sqlite3.Row
                 try:
                     validate_notification_proof_bundle(conn, fascicolo_id=fascicolo_id, proof_bundle_id=bundle_id)
                     errore = ""
                 except ValueError as exc:
                     errore = str(exc)
                 finally:
-                    conn.row_factory = fabbrica
+                    if isinstance(conn, sqlite3.Connection):
+                        conn.row_factory = fabbrica
                 if errore:
                     conn.execute("ROLLBACK TO caso_storico")
                     conn.execute("RELEASE caso_storico")
@@ -251,10 +282,11 @@ def registra_spedizioni(conn: sqlite3.Connection, *, tenant: str, fascicolo_id: 
                 conn.execute("RELEASE caso_storico")
                 _audit(conn, tenant, "notification_cases", caso_id, "notifica_storica_provata",
                        {"case_uid": uid, "bundle_id": bundle_id, "data_consegna": esito.data_consegna, "atto": atto["documento_id"]})
-                conteggio["creati"] += 1
-        for caso_id, uid in conn.execute(
+                conteggio["invariati" if esistente else "creati"] += 1
+        for riga in conn.execute(
                 "SELECT id, case_uid FROM notification_cases WHERE tenant_id=? AND fascicolo_id=? AND case_uid LIKE ? AND status<>'NEEDS_REVIEW'",
                 (tenant, fascicolo_id, f"{PREFISSO_CASO}:{fascicolo_id}:%")).fetchall():
+            caso_id, uid = riga[0], riga[1]
             if uid in attesi:
                 continue
             conn.execute("UPDATE notification_cases SET status='NEEDS_REVIEW', updated_at=CURRENT_TIMESTAMP WHERE id=?", (caso_id,))
@@ -269,32 +301,121 @@ def registra_spedizioni(conn: sqlite3.Connection, *, tenant: str, fascicolo_id: 
     return conteggio
 
 
+def impronta_fonti(fonti: Mapping[str, str], casella: str) -> str:
+    """Firma dei soli identificativi/impronte e della casella, mai della versione del lettore."""
+    return hashlib.sha256(_json([casella.strip().casefold(), sorted(fonti.items())]).encode()).hexdigest()
+
+
+def revisione_esiti(conn, *, tenant: str, fascicolo_id: str) -> str | None:
+    riga = conn.execute(
+        """SELECT impronta FROM notification_historic_checks
+           WHERE tenant_id=? AND fascicolo_id=? AND ambito='esecuzione' AND riferimento='fascicolo'""",
+        (tenant, fascicolo_id)).fetchone()
+    return str(riga[0]) if riga else None
+
+
+@contextmanager
+def pubblicazione_esiti(conn, *, tenant: str, fascicolo_id: str, revisione_attesa: str | None):
+    """CAS nel DB studio: un giro partito da risultati superati non sovrascrive il successivo.
+
+    Il chiamante verifica separatamente le fonti correnti nel registro delle letture.
+    Non promette una transazione distribuita fra due database.
+    """
+    conn.execute("SAVEPOINT pubblicazione_notifiche_storiche")
+    try:
+        valori = (uuid.uuid4().hex, _adesso(), tenant, fascicolo_id)
+        if revisione_attesa is None:
+            cursor = conn.execute(
+                """INSERT INTO notification_historic_checks
+                   (impronta, verificato_il, tenant_id, fascicolo_id, ambito, riferimento, esito)
+                   VALUES (?, ?, ?, ?, 'esecuzione', 'fascicolo', 'pubblicato')
+                   ON CONFLICT (tenant_id, fascicolo_id, ambito, riferimento) DO NOTHING RETURNING impronta""", valori)
+        else:
+            cursor = conn.execute(
+                """UPDATE notification_historic_checks SET impronta=?, verificato_il=?
+                   WHERE tenant_id=? AND fascicolo_id=? AND ambito='esecuzione'
+                   AND riferimento='fascicolo' AND impronta=? RETURNING impronta""", (*valori, revisione_attesa))
+        if cursor.fetchone() is None:
+            raise RuntimeError("Risultati delle notifiche storiche aggiornati da un altro lettore.")
+        yield valori[0]
+        conn.execute("RELEASE pubblicazione_notifiche_storiche")
+    except Exception:
+        conn.execute("ROLLBACK TO pubblicazione_notifiche_storiche")
+        conn.execute("RELEASE pubblicazione_notifiche_storiche")
+        raise
+
+
 def registra_esiti(conn: sqlite3.Connection, *, tenant: str, fascicolo_id: str, versione: str,
-                   ricevute: Iterable[dict], spedizioni: Iterable[EsitoSpedizione]) -> None:
-    """Gli esiti della verifica, con il motivo del dubbio: ricevute una per una e spedizioni."""
+                   ricevute: Iterable[dict], spedizioni: Iterable[EsitoSpedizione],
+                   fonti: Mapping[str, str] | None = None, casella: str = "") -> None:
+    """Aggiorna solo risultati cambiati; conserva controlli storici e timestamp degli invariati."""
     assicura_schema(conn)
     adesso = _adesso()
     righe = [("ricevuta", r["riferimento"], r["impronta"], "verificata" if r["verificata"] else "non_verificata",
               r["codice"], r["motivo"], _json(r)) for r in ricevute]
-    righe += [("spedizione", s.msgid, s.identificativo, "provata" if s.provata else "dubbio", "", s.motivo,
-               _json(s.come_dizionario())) for s in spedizioni]
-    conn.execute("DELETE FROM notification_historic_checks WHERE tenant_id=? AND fascicolo_id=?", (tenant, fascicolo_id))
-    conn.executemany(
+    for spedizione in spedizioni:
+        dettagli = spedizione.come_dizionario()
+        if fonti is not None:
+            dettagli.update(_fonti=dict(fonti), _casella=casella.strip().casefold(),
+                            _impronta_fonti=impronta_fonti(fonti, casella))
+        righe.append(("spedizione", spedizione.msgid, spedizione.identificativo,
+                      "provata" if spedizione.provata else "dubbio", "", spedizione.motivo, _json(dettagli)))
+    sql = (
         """INSERT INTO notification_historic_checks (tenant_id, fascicolo_id, ambito, riferimento, impronta, esito, codice,
-               motivo, dettagli_json, versione, verificato_il) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
-        [(tenant, fascicolo_id, *riga, versione, adesso) for riga in righe],
-    )
+               motivo, dettagli_json, versione, verificato_il) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+           ON CONFLICT (tenant_id, fascicolo_id, ambito, riferimento) DO UPDATE SET
+               impronta=excluded.impronta, esito=excluded.esito, codice=excluded.codice, motivo=excluded.motivo,
+               dettagli_json=excluded.dettagli_json, versione=excluded.versione, verificato_il=excluded.verificato_il
+           WHERE notification_historic_checks.dettagli_json<>excluded.dettagli_json
+               OR notification_historic_checks.impronta<>excluded.impronta""")
+    for riga in righe:
+        conn.execute(sql, (tenant, fascicolo_id, *riga, versione, adesso))
 
 
-def esiti_salvati(conn: sqlite3.Connection, *, tenant: str, fascicolo_id: str) -> dict[str, dict]:
-    """Le ricevute già verificate per impronta: una ricevuta invariata non si riverifica."""
-    try:
-        righe = conn.execute(
-            "SELECT impronta, dettagli_json, versione FROM notification_historic_checks WHERE tenant_id=? AND fascicolo_id=? AND ambito='ricevuta'",
-            (tenant, fascicolo_id)).fetchall()
-    except sqlite3.OperationalError:
-        return {}
+def ricevute_salvate(conn, *, tenant: str, fascicolo_id: str) -> dict[str, dict]:
+    """Riscontri per fonte, isolati nello studio/fascicolo; guasti SQL non equivalgono a cache vuota."""
+    righe = conn.execute(
+        """SELECT riferimento, dettagli_json, versione FROM notification_historic_checks
+           WHERE tenant_id=? AND fascicolo_id=? AND ambito='ricevuta'""", (tenant, fascicolo_id)).fetchall()
     return {r[0]: {**json.loads(r[1] or "{}"), "_versione": r[2]} for r in righe}
 
 
-__all__ = ["PREFISSO_CASO", "assicura_schema", "esiti_salvati", "registra_esiti", "registra_spedizioni"]
+def esiti_salvati(conn: sqlite3.Connection, *, tenant: str, fascicolo_id: str) -> dict[str, dict]:
+    """Compatibilità: riscontri per impronta. Il runtime usa ricevute_salvate per non perdere le copie."""
+    return {r["impronta"]: r for r in ricevute_salvate(conn, tenant=tenant, fascicolo_id=fascicolo_id).values()}
+
+
+def spedizioni_salvate(conn, *, tenant: str, fascicolo_id: str,
+                       impronte_correnti: Mapping[str, str], casella: str) -> list[dict]:
+    """Prove forti e dipendenze, senza DDL, file o rivalidazioni.
+
+    impronte_correnti deve contenere l'intero inventario del fascicolo e le voci
+    collegate della casella (prefisso casella:). Anche una fonte aggiunta invalida
+    la proiezione fino al ricalcolo sui dati derivati. Un record legacy privo di
+    dipendenze resta consultabile, ma questa API non lo dichiara corrente.
+    """
+    righe = conn.execute(
+        """SELECT dettagli_json, riferimento FROM notification_historic_checks
+           WHERE tenant_id=? AND fascicolo_id=? AND ambito='spedizione' ORDER BY riferimento""",
+        (tenant, fascicolo_id)).fetchall()
+    impronta = impronta_fonti(impronte_correnti, casella)
+    esiti = []
+    for riga in righe:
+        originale = str(riga[0] or "{}")
+        dati = json.loads(originale)
+        indicizzate = all(re.fullmatch(r"(?:archivio:)?[0-9a-f]{64}", str(v or "")) for v in impronte_correnti.values())
+        corrente = bool(dati.get("_fonti")) and indicizzate and dati.get("_impronta_fonti") == impronta
+        esiti.append({**{k: v for k, v in dati.items() if not k.startswith("_")},
+                      "tenant": tenant, "fascicolo_id": fascicolo_id, "riferimento": str(riga[1]),
+                      "revisione_sql": hashlib.sha256(originale.encode("utf-8")).hexdigest(),
+                      "fonti": dati.get("_fonti") or {}, "impronta_fonti": dati.get("_impronta_fonti") or "",
+                      "corrente": corrente,
+                      "motivi_non_corrente": [] if corrente else [
+                          "fonti_non_indicizzate" if not indicizzate else "fonti_cambiate" if dati.get("_fonti") else "dipendenze_legacy_assenti"],
+                      "tipo_verifica": "ricevute_gestore", "verifica_crittografica": bool(dati.get("provata")
+                          or any(c.get("prova_completa") for c in dati.get("consegne") or []))})
+    return esiti
+
+
+__all__ = ["PREFISSO_CASO", "assicura_schema", "concludi_transazione", "esiti_salvati", "impronta_fonti", "pubblicazione_esiti",
+           "registra_esiti", "registra_spedizioni", "ricevute_salvate", "revisione_esiti", "spedizioni_salvate"]

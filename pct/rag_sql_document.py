@@ -16,6 +16,10 @@ def index_sql_text(rag, *, tenant, fid, sid, title, sha256, record, extracted, b
         reason = "Estrazione SQL non riferita alla versione corrente della fonte."
     text = str(getattr(extracted, "text", "") or "").strip()
     engine = str(getattr(extracted, "extraction_engine", "") or "")
+    if not reason:
+        from pct.document_intelligence.publication import extraction_complete
+        if not extraction_complete(extracted):
+            reason = "Estrazione SQL incompleta: attesa del testo integrale verificato."
     if not reason and ("binary-best-effort" in engine or engine == "email.message"):
         reason = "Estrazione non documentale: attesa del testo verificato nel repository SQL."
     if not reason:

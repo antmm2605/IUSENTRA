@@ -22,6 +22,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 from pct.compliance.decisions import ComplianceDecisionLog
+from pct.sentenza_economic_publication import EconomicPublicationMixin, active_connection
 from pct.postgres_runtime_support import PostgresRepositoryBackend
 
 
@@ -145,7 +146,7 @@ def _sql_order_clause(order: str) -> str:
     return sql
 
 
-class SentenzaEconomicRepository:
+class SentenzaEconomicRepository(EconomicPublicationMixin):
     """Repository del controllo economico sentenze (SQLite o PostgreSQL) + registro firmato."""
 
     def __init__(self, db_path: str | Path = "", *, postgres_dsn: str = "", decisions_path: str | Path = "") -> None:
@@ -171,6 +172,9 @@ class SentenzaEconomicRepository:
             conn.executescript(schema)
 
     def connection(self):
+        active = active_connection(self)
+        if active is not None:
+            return active
         if self._pg_backend is not None:
             return self._pg_backend.connection()
         conn = sqlite3.connect(str(self.db_path))

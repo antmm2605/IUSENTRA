@@ -9,24 +9,30 @@ from types import SimpleNamespace
 
 
 def prepare_queue(registry, tenant, destination):
-    from pct.registro_letture.event_retry import ReadingEventSchemaNotPrepared, install, require_prepared
+    from pct.registro_letture import controller_schema, event_retry
     from scripts.query_index_backup import verified_backup
     from web.services.fascicoli_list_events_runtime import registry_outbox_writer
     from web.services.registro_letture_runtime import connessione_registro
     postgres = registry.backend_kind == 'postgres'
     with connessione_registro(registry) as conn:
         try:
-            require_prepared(conn, postgres=postgres)
+            event_retry.require_prepared(conn, postgres=postgres)
+            controller_schema.require_prepared(conn, postgres=postgres)
             ready = True
-        except ReadingEventSchemaNotPrepared:
+        except (event_retry.ReadingEventSchemaNotPrepared, controller_schema.ControllerSchemaNonPreparato):
             ready = False
         if not ready:
             adapter = SimpleNamespace(conn=conn, db_path=registry.db_path,
                 backend_kind='postgresql' if postgres else 'sqlite', dsn=registry.postgres_dsn)
-            verified_backup(adapter, destination)
+            # Una fotografia verificata della preparazione corrente, mai una copia
+            # della vecchia migrazione riusata per una nuova revisione.
+            verified_backup(adapter, Path(destination) / controller_schema.VERSIONE)
     if not ready:
         with registry_outbox_writer(registry) as conn:
-            install(conn, postgres=postgres)
+            if not postgres and not conn.in_transaction:
+                conn.execute("BEGIN IMMEDIATE")
+            event_retry.install(conn, postgres=postgres)
+            controller_schema.install(conn, postgres=postgres)
             conn.commit()
     return not ready
 
@@ -68,10 +74,11 @@ def main():
     if Path('/.dockerenv').exists() and os.environ.get('PCT_DATA_ROOT'):
         if not args.backup_dir.resolve().is_relative_to(Path(os.environ['PCT_DATA_ROOT']).resolve()):
             parser.error('Il backup deve rimanere nel volume dati persistente.')
-    # La procedura nativa verifica firma dello schema e backup prima del DDL.
-    subprocess.run([sys.executable, '-m', 'tools.prepare_document_ai_schema',
-        '--tenant-registry', str(registry_path), '--backup-dir', str(args.backup_dir / 'documenti')], check=True)
+    # Una copia core fresca protegge DocumentAI e prove storiche prima di create_app/worker.
+    subprocess.run([sys.executable, '-m', 'tools.prepare_core_reading_schemas',
+        '--tenant-registry', str(registry_path), '--backup-dir', str(args.backup_dir / 'core')], check=True)
     from pct.document_intelligence.repository import DocumentAIRepository
+    from tools.prepare_local_pec_snapshots import prepare_current_local_pec_snapshots
     from pct.registro_letture.event_retry import recover_prepared_schema_failures
     from pct.registro_letture.repository import _adesso
     from scripts.backfill_archivio_batches import _targets, _tenant_context
@@ -87,6 +94,11 @@ def main():
         raise RuntimeError('Registro degli studi discordante: nessuna coda modificata.')
     for slug, owner in owners.items():
         with _tenant_context(app, manager, owner, slug):
+            snapshots = _con_riprova(lambda: prepare_current_local_pec_snapshots(
+                args.backup_dir / slug / 'pec'))
+            print(json.dumps(dict(status='originali_pec_preparati',
+                schema_version=snapshots['schema_version'], migrated=snapshots['migrated'],
+                new_store=bool(snapshots.get('new_store')))), flush=True)
             try:
                 registry = registro_corrente(sola_lettura=True)
             except FileNotFoundError:

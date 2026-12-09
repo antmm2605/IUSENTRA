@@ -118,10 +118,16 @@ class LegalDocumentIngestionService:
         fascicoli_repository: Any = None,
         *,
         config: LegalDocumentIngestionConfig | None = None,
+        reading_registry: Any = None,
+        reading_tenant_id: str = "",
+        source_tenant_id: str = "",
     ) -> None:
         self.repository = repository
         self.fascicoli_repository = fascicoli_repository
         self.config = config or LegalDocumentIngestionConfig()
+        self.reading_registry = reading_registry
+        self.reading_tenant_id = str(reading_tenant_id or "")
+        self.source_tenant_id = str(source_tenant_id or "")
 
     def ingest_bytes(
         self,
@@ -341,8 +347,11 @@ class LegalDocumentIngestionService:
         return {"document": document, "children": children, "blocked": result.blocked, "warnings": result.warnings}
 
     def process_document(self, tenant_id: str, document_id: str, *, actor: str = "legal-document-understanding") -> dict[str, Any]:
+        from .reading_controller import process_document
+        return process_document(self, tenant_id, document_id, actor=actor)
+
+    def _process_saved_document(self, tenant_id: str, document_id: str, *, ocr: dict[str, Any], actor: str) -> dict[str, Any]:
         self._require_document(tenant_id, document_id)
-        ocr = self.run_ocr(tenant_id, document_id, actor=actor) if self.config.enable_forensic_ocr else self.repository.get_ocr_overlay(tenant_id, document_id)
         text = str((ocr.get("ocr_run") or {}).get("corrected_text") or (ocr.get("ocr_run") or {}).get("raw_text") or self.repository.latest_ocr_text(tenant_id, document_id))
         classification = self.classify_document(tenant_id, document_id, text=text, actor=actor)
         entities = self.extract_entities(tenant_id, document_id, text=text, actor=actor)
@@ -379,96 +388,9 @@ class LegalDocumentIngestionService:
             "lex": lex,
         }
 
-    def run_ocr(self, tenant_id: str, document_id: str, *, actor: str = "ocr-forense") -> dict[str, Any]:
-        document = self._require_document(tenant_id, document_id)
-        data = self.repository.read_file(str(document["stored_uri"]))
-        mime_type = str(document.get("mime_type") or "")
-        extension = str(document.get("extension") or "").lstrip(".")
-        started = utc_now()
-        self._audit(tenant_id, actor, "ocr.started", document_id, {"engine": "iusentra-forensic-ocr", "mime_type": mime_type})
-        if self.config.enable_forensic_ocr and _legal_ocr_supported(mime_type, extension):
-            try:
-                from legal_ocr import LegalOcrConfig, LegalOcrEvidenceStore, LegalOcrPipeline
-
-                store = LegalOcrEvidenceStore(self.repository.storage_root / "legal_ocr", tenant_id)
-                pipeline = LegalOcrPipeline(
-                    LegalOcrConfig(
-                        tenant_id=tenant_id,
-                        primary_engine=self.config.legal_ocr_primary_engine,
-                        fallback_engine=self.config.legal_ocr_fallback_engine,
-                        language=self.config.language,
-                        local_first_only=self.config.legal_ocr_local_first_only,
-                    ),
-                    store,
-                )
-                evidences = pipeline.run_bytes(data, filename=str(document.get("original_filename") or "documento"), tenant_id=tenant_id, fascicolo_id=str(document.get("fascicolo_id") or ""), document_id=document_id, source_type=str(document.get("source_type") or "documento"))
-                if evidences:
-                    evidence = evidences[0]
-                    overlay = self._persist_legal_ocr_overlay(tenant_id, document_id, evidence, started=started, actor=actor)
-                    if evidence.get("qc", {}).get("hil_required"):
-                        self.repository.create_review_task(
-                            tenant_id,
-                            document_id,
-                            task_type="ocr_hil",
-                            reason="Lettura OCR da verificare prima dell'uso probatorio pieno.",
-                            fields={"run_id": evidence.get("run_id"), "metrics": evidence.get("metrics"), "regex_summary": evidence.get("regex_summary"), "reasons": evidence.get("qc", {}).get("hil_reasons") or []},
-                            actor=actor,
-                        )
-                    return overlay
-            except Exception as exc:
-                self._audit(tenant_id, actor, "ocr.legal_grade_fallback", document_id, {"reason": str(exc)})
-        raw_text = ""
-        warnings: list[str] = []
-        errors: list[str] = []
-        engine = "iusentra-forensic-ocr"
-        page_count = 1
-        try:
-            if mime_type == "application/xml" or extension == "xml":
-                raw_text = _decode_bytes(data)
-                engine = "xml-parser"
-            elif mime_type in {"text/plain", "text/csv", "application/json", "message/rfc822"} or extension in {"txt", "csv", "json", "eml"}:
-                raw_text = _decode_bytes(data)
-                engine = "native-text"
-            elif extension in {"pdf", "docx", "doc"} or mime_type in {"application/pdf", "application/msword", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"}:
-                raw_text, page_count, engine, warnings, errors = _extract_native_document_text(data, str(document.get("original_filename") or ""), extension)
-            elif mime_type.startswith("image/"):
-                raw_text, engine, warnings, errors = _extract_image_text(data, str(document.get("original_filename") or ""), self.config.language)
-            elif extension == "p7m":
-                raw_text, page_count, engine, warnings, errors = _extract_native_document_text(data, str(document.get("original_filename") or ""), "p7m")
-            elif mime_type == "application/zip":
-                raw_text = ""
-                warnings.append("Archivio ZIP conservato come evidenza; l'OCR viene eseguito sui file interni validati.")
-            else:
-                warnings.append("Formato non leggibile dal motore OCR forense.")
-        except Exception as exc:
-            errors.append(f"OCR non completato: {exc}")
-        corrected = _correct_ocr_text(raw_text)
-        tokens = _build_tokens(corrected, self.config.token_review_threshold, base_confidence=_base_confidence(engine, corrected, errors))
-        confidence = _document_confidence(tokens, corrected, errors)
-        run = {
-            "engine": engine,
-            "engine_version": "2026.05.21",
-            "language": self.config.language,
-            "started_at": started,
-            "completed_at": utc_now(),
-            "page_count": page_count if corrected.strip() else 0,
-            "confidence_document": confidence,
-            "raw_text": raw_text,
-            "corrected_text": corrected,
-            "warnings": warnings,
-            "errors": errors,
-        }
-        overlay = self.repository.insert_ocr_run(tenant_id, document_id, run, tokens, actor=actor)
-        if confidence < self.config.document_review_threshold and mime_type != "application/zip":
-            self.repository.create_review_task(
-                tenant_id,
-                document_id,
-                task_type="ocr",
-                reason="Confidenza OCR sotto soglia o documento non leggibile.",
-                fields={"confidence_document": confidence, "warnings": warnings, "errors": errors},
-                actor=actor,
-            )
-        return overlay
+    def run_ocr(self, tenant_id: str, document_id: str, *, actor: str = "ocr-forense", retry: bool = False) -> dict[str, Any]:
+        from .reading_controller import run_ocr
+        return run_ocr(self, tenant_id, document_id, actor=actor, retry=retry)
 
     def _persist_legal_ocr_overlay(self, tenant_id: str, document_id: str, evidence: dict[str, Any], *, started: str, actor: str) -> dict[str, Any]:
         token_rows: list[dict[str, Any]] = []
@@ -704,7 +626,7 @@ class LegalDocumentIngestionService:
                 status="blocked",
                 reason="Lex indicizza solo documenti validati.",
                 chunks=[],
-                metadata={"document_id": document_id, "validation": validation.get("result") or "missing"},
+                metadata={"document_id": document_id, "reading_source_sha256": document["sha256"], "validation": validation.get("result") or "missing"},
                 actor=actor,
             )
         if document.get("security_status") != "validated" or document.get("status") in {"needs_review", "rejected"}:
@@ -714,13 +636,13 @@ class LegalDocumentIngestionService:
                 status="blocked",
                 reason="Documento non validato o non sicuro.",
                 chunks=[],
-                metadata={"document_id": document_id, "status": document.get("status"), "security_status": document.get("security_status")},
+                metadata={"document_id": document_id, "reading_source_sha256": document["sha256"], "status": document.get("status"), "security_status": document.get("security_status")},
                 actor=actor,
             )
         case_match = self.repository.latest_case_match(tenant_id, document_id) or {}
         if case_match.get("conflicts") or case_match.get("status") in {"suggested_match", "needs_manual_match"}:
-            return self.repository.create_lex_index_job(tenant_id, document_id, status="blocked", reason="Documento non indicizzato: abbinamento fascicolo-cliente da verificare.", chunks=[], metadata={"document_id": document_id, "case_match": case_match.get("status"), "conflicts": case_match.get("conflicts") or []}, actor=actor)
-        text = _latest_legal_ocr_lex_text(self.repository.storage_root, tenant_id, document_id) or self.repository.latest_ocr_text(tenant_id, document_id)
+            return self.repository.create_lex_index_job(tenant_id, document_id, status="blocked", reason="Documento non indicizzato: abbinamento fascicolo-cliente da verificare.", chunks=[], metadata={"document_id": document_id, "reading_source_sha256": document["sha256"], "case_match": case_match.get("status"), "conflicts": case_match.get("conflicts") or []}, actor=actor)
+        text = _latest_legal_ocr_lex_text(self.repository.storage_root, tenant_id, document_id, source_sha256=document["sha256"]) or self.repository.latest_ocr_text(tenant_id, document_id)
         chunks = _chunk_for_lex(text)
         metadata = _lex_metadata(document, self.repository.latest_classification(tenant_id, document_id) or {}, self.repository.list_entities(tenant_id, document_id), self.repository.get_ocr_overlay(tenant_id, document_id))
         return self.repository.create_lex_index_job(
@@ -833,7 +755,7 @@ def _read_legal_ocr_text(storage_root: str | Path, rel_path: Any) -> str:
     return ""
 
 
-def _latest_legal_ocr_lex_text(storage_root: str | Path, tenant_id: str, document_id: str) -> str:
+def _latest_legal_ocr_lex_text(storage_root: str | Path, tenant_id: str, document_id: str, *, source_sha256: str = "") -> str:
     try:
         from legal_ocr import LegalOcrEvidenceStore
 
@@ -841,6 +763,9 @@ def _latest_legal_ocr_lex_text(storage_root: str | Path, tenant_id: str, documen
     except Exception:
         evidence = None
     if not evidence:
+        return ""
+    observed = str(evidence.get("input_sha256") or (evidence.get("audit") or {}).get("checksums", {}).get("raw") or "").removeprefix("sha256:")
+    if source_sha256 and observed != source_sha256:
         return ""
     lex_export = evidence.get("lex_export") or {}
     return _read_legal_ocr_text(storage_root, lex_export.get("path") or evidence.get("ocr_text_path"))
@@ -1321,6 +1246,7 @@ def _lex_metadata(document: dict[str, Any], classification: dict[str, Any], enti
     ocr_run = (ocr or {}).get("ocr_run") or {}
     return {
         "tenant_id": document.get("tenant_id"),
+        "reading_source_sha256": document.get("sha256"),
         "fascicolo_id": document.get("fascicolo_id"),
         "cliente_id": None,
         "procedimento": classification.get("procedimento"),

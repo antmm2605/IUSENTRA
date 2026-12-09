@@ -32,6 +32,8 @@ COLONNE_FATTI: tuple[str, ...] = (
     "chiave", "letto_il", "aggiornato_il", "risolta_da", "risolta_il",
 )
 _FILTRI_FATTI = {
+    "tenant_id = ? AND fascicolo_id = ? AND tipo = ? AND oggetto_id = ? AND motore = ?": '"tenant_id" = ? AND "fascicolo_id" = ? AND "tipo" = ? AND "oggetto_id" = ? AND "motore" = ?',
+    "tenant_id = ? AND fascicolo_id = ? AND tipo = ? AND oggetto_id = ?": '"tenant_id" = ? AND "fascicolo_id" = ? AND "tipo" = ? AND "oggetto_id" = ?',
     "tenant_id = ? AND fascicolo_id = ?": '"tenant_id" = ? AND "fascicolo_id" = ?',
     "tenant_id = ? AND tipo = ? AND oggetto_id = ? AND sha256 = ? AND motore = ?": '"tenant_id" = ? AND "tipo" = ? AND "oggetto_id" = ? AND "sha256" = ? AND "motore" = ?',
     "tenant_id = ? AND tipo = ? AND oggetto_id = ? AND motore = ?": '"tenant_id" = ? AND "tipo" = ? AND "oggetto_id" = ? AND "motore" = ?',
@@ -41,6 +43,15 @@ _FILTRI_FATTI = {
     "tenant_id = ? AND fascicolo_id = ? AND categoria = ? AND verifica = ?":
         '"tenant_id" = ? AND "fascicolo_id" = ? AND "categoria" = ? AND "verifica" = ?',
 }
+
+
+_FONTE_CORRENTE = """EXISTS (
+    SELECT 1 FROM letture_oggetti o WHERE o.tenant_id=letture_fatti.tenant_id
+    AND o.fascicolo_id=letture_fatti.fascicolo_id AND o.tipo=letture_fatti.tipo
+    AND o.oggetto_id=letture_fatti.oggetto_id AND o.presente=1
+    AND letture_fatti.sha256=CASE WHEN o.sha256<>'' THEN o.sha256
+        WHEN o.sha256_archivio<>'' THEN 'archivio:' || o.sha256_archivio
+        ELSE 'dimensione:' || CAST(o.dimensione AS TEXT) END)"""
 
 
 def _testo(valore: Any) -> str:
@@ -171,17 +182,28 @@ class FattiMixin:
         tenant, fascicolo = _testo(tenant_id), _testo(fascicolo_id)
         tipo, oggetto_id, sha = _testo(oggetto.tipo), _testo(oggetto.oggetto_id), _testo(oggetto.impronta)
         adesso = self._adesso()  # type: ignore[attr-defined]
-        righe_oggetto = self._seleziona_fatti(
-            "tenant_id = ? AND tipo = ? AND oggetto_id = ? AND motore = ?",
-            (tenant, tipo, oggetto_id, motore),
-        )
-        if campo:
-            righe_oggetto = [riga for riga in righe_oggetto if riga["campo"] == campo]
-        esistenti = {riga["chiave"]: riga for riga in righe_oggetto if _testo(riga.get("sha256")) == sha}
-        obsoleti = [riga for riga in righe_oggetto if _testo(riga.get("sha256")) != sha]
-        conteggi = {"nuovi": 0, "aggiornati": 0, "conservati": 0, "rimossi": 0}
-        visti: set[str] = set()
-        with self.connection() as conn:  # type: ignore[attr-defined]
+        from . import pubblicazione
+        claim = pubblicazione.fonte_corrente(self)
+        guard = self.pubblicazione_lettura(claim) if claim else self.pubblicazione_evento()
+        with guard as conn:
+            self.verifica_evento_corrente(conn, tenant_id=tenant, fascicolo_id=fascicolo)
+            if claim and claim.chiave[:5] != (tenant, fascicolo, tipo, oggetto_id, sha):
+                from .controller_modello import FonteSuperata
+                raise FonteSuperata("Fatti riferiti a una fonte diversa dalla lettura")
+            from .controller_modello import Prenotazione
+            pubblicazione.verifica_fonte(self, conn, Prenotazione(
+                tenant, fascicolo, tipo, oggetto_id, sha,
+                "motore_documenti" if motore == "documenti" else "motore_pec", ""))
+            righe_oggetto = self._seleziona_fatti(
+                "tenant_id = ? AND fascicolo_id = ? AND tipo = ? AND oggetto_id = ? AND motore = ?",
+                (tenant, fascicolo, tipo, oggetto_id, motore),
+            )
+            if campo:
+                righe_oggetto = [riga for riga in righe_oggetto if riga["campo"] == campo]
+            esistenti = {riga["chiave"]: riga for riga in righe_oggetto if _testo(riga.get("sha256")) == sha}
+            obsoleti = [riga for riga in righe_oggetto if _testo(riga.get("sha256")) != sha]
+            conteggi = {"nuovi": 0, "aggiornati": 0, "conservati": 0, "rimossi": 0}
+            visti: set[str] = set()
             for fatto in fatti:
                 if campo and fatto.campo != campo:
                     raise ValueError("La lettura circoscritta contiene un campo diverso.")
@@ -199,6 +221,10 @@ class FattiMixin:
                     "prove_json": json.dumps(list(fatto.prove or []), ensure_ascii=False, sort_keys=True, default=str), "aggiornato_il": adesso,
                 }
                 riga = esistenti.get(chiave)
+                if riga is not None and not campo and riga.get("origine") == "ricevute_pec_gestore":
+                    # La lettura testuale generale non sostituisce la verifica crittografica.
+                    conteggi["conservati"] += 1
+                    continue
                 if riga is None:
                     conteggi["nuovi"] += 1
                     conn.execute(
@@ -216,17 +242,18 @@ class FattiMixin:
                     (*valori.values(), tenant, riga["id"]),
                 )
             for chiave, riga in esistenti.items():
+                if not campo and riga.get("origine") == "ricevute_pec_gestore":
+                    if chiave not in visti:
+                        conteggi["conservati"] += 1
+                    continue
                 if chiave in visti or str(riga.get("verifica") or "") in {"corretta", "ignorata"} or riga.get("risolta_da"):
                     continue
                 conteggi["rimossi"] += 1
                 conn.execute('DELETE FROM "letture_fatti" WHERE "tenant_id" = ? AND "id" = ?', (tenant, riga["id"]))
-            for riga in obsoleti:
-                if str(riga.get("verifica") or "") in {"corretta", "ignorata"} or riga.get("risolta_da"):
-                    conteggi["conservati"] += 1
-                    continue
-                conteggi["rimossi"] += 1
-                conn.execute('DELETE FROM "letture_fatti" WHERE "tenant_id" = ? AND "id" = ?', (tenant, riga["id"]))
-        return conteggi
+            # Le revisioni precedenti restano consultabili nello storico.
+            # Le viste operative le escludono con la fonte/impronta corrente.
+            conteggi["conservati"] += len(obsoleti)
+            return conteggi
 
     def fatti(self, tenant_id: str, fascicolo_id: str, *, categoria: str = "", campo: str = "", verifiche: Iterable[str] | None = VERIFICHE_UTILI, motore: str = "", tipo: str = "") -> list[Fatto]:
         """I fatti del fascicolo, di regola solo quelli utili (verificati, plausibili, corretti)."""
@@ -235,8 +262,8 @@ class FattiMixin:
         # per ogni voce economica della lista. SQL identico su SQLite/PostgreSQL.
         with self.connection() as conn:  # type: ignore[attr-defined]
             righe = conn.execute(
-                'SELECT * FROM "letture_fatti" WHERE "tenant_id" = ? AND "fascicolo_id" = ? '
-                "AND (? = '' OR categoria = ?) AND (? = '' OR campo = ?) "
+                'SELECT * FROM "letture_fatti" WHERE "tenant_id" = ? AND "fascicolo_id" = ? AND '
+                + _FONTE_CORRENTE + " AND (? = '' OR categoria = ?) AND (? = '' OR campo = ?) "
                 "AND (? = '' OR motore = ?) AND (? = '' OR tipo = ?) "
                 'ORDER BY "posizione", "letto_il"',
                 (_testo(tenant_id), _testo(fascicolo_id), categoria, categoria,
@@ -269,7 +296,8 @@ class FattiMixin:
                 blocco = ids[inizio:inizio + 400]
                 righe = conn.execute(
                     'SELECT * FROM "letture_fatti" WHERE "tenant_id" = ? AND "fascicolo_id" IN (' + ", ".join("?" for _ in blocco) + ") "
-                    'AND "categoria" IN (' + segnaposto_cat + ') ORDER BY "fascicolo_id", "posizione", "letto_il"',
+                    'AND "categoria" IN (' + segnaposto_cat + ') AND ' + _FONTE_CORRENTE
+                    + ' ORDER BY "fascicolo_id", "posizione", "letto_il"',
                     (_testo(tenant_id), *blocco, *cats),
                 ).fetchall()
                 for riga in righe:
@@ -281,8 +309,22 @@ class FattiMixin:
                         esito[chiave].append(self._fatto(dati))
         return esito
 
-    def fatti_oggetto(self, tenant_id: str, tipo: str, oggetto_id: str) -> list[Fatto]:
-        return [self._fatto(riga) for riga in self._seleziona_fatti("tenant_id = ? AND tipo = ? AND oggetto_id = ?", (_testo(tenant_id), _testo(tipo), _testo(oggetto_id)))]
+    def fatti_storici(self, tenant_id: str, fascicolo_id: str) -> list[Fatto]:
+        """Revisioni conservate per riconciliazione e audit, fuori dalla vista operativa."""
+        rows = self._seleziona_fatti("tenant_id = ? AND fascicolo_id = ?",
+                                    (_testo(tenant_id), _testo(fascicolo_id)))
+        return [self._fatto(row) for row in rows]
+
+    def fatti_oggetto(self, tenant_id: str, tipo: str, oggetto_id: str, *, fascicolo_id: str = "") -> list[Fatto]:
+        if fascicolo_id:
+            rows = self._seleziona_fatti("tenant_id = ? AND fascicolo_id = ? AND tipo = ? AND oggetto_id = ?",
+                                        (_testo(tenant_id), _testo(fascicolo_id), _testo(tipo), _testo(oggetto_id)))
+        else:
+            rows = self._seleziona_fatti("tenant_id = ? AND tipo = ? AND oggetto_id = ?",
+                                        (_testo(tenant_id), _testo(tipo), _testo(oggetto_id)))
+            if len({row["fascicolo_id"] for row in rows}) > 1:
+                raise ValueError("Fonte collegata a più fascicoli: specificare il fascicolo.")
+        return [self._fatto(row) for row in rows]
 
     def decidi_fatto(self, tenant_id: str, fatto_id: str, *, verifica: str, valore: str = "", utente_id: str = "", fascicolo_id: str = "") -> Fatto:
         """L'avvocato conferma (verificata), corregge (corretta, con il valore giusto) o ignora un fatto.

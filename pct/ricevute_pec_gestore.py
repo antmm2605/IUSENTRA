@@ -1,4 +1,4 @@
-"""Verifica crittografica di una ricevuta PEC del gestore (accettazione o avvenuta consegna).
+"""Verifica crittografica di ricevute e avvisi PEC del gestore, distinti dal loro esito positivo.
 
 Una ricevuta PEC vale come prova solo se è il messaggio firmato dal gestore (D.P.R. 68/2005, art. 6;
 regole tecniche D.M. 2/11/2005, §§ 7.3-7.4): la busta ``multipart/signed`` con la firma S/MIME del
@@ -18,7 +18,8 @@ il motivo preciso):
    firmate, in corso di validità); una revoca successiva alla ricevuta è ammessa solo per motivi che non
    toccano la chiave (sostituzione, cessazione, cambio di affiliazione);
 4. **daticert**: uno e uno solo, al primo livello del contenuto firmato (mai uno annidato in un allegato),
-   tipo ``accettazione`` o ``avvenuta-consegna``, senza errori; per la consegna serve la ricevuta completa;
+   tipi positivi senza errori, avvisi negativi distinti e con destinatario esplicito;
+   per una consegna positiva serve la ricevuta completa;
 5. **mittente**: il mittente certificato è la casella PEC dello studio.
 
 La correlazione con il messaggio inviato, la relata e l'atto è in ``pct/notifiche_pec_storiche_prova.py``.
@@ -31,6 +32,8 @@ import shutil
 import subprocess
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
+from email import policy
+from email.parser import BytesParser
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import Callable, Iterable
@@ -42,7 +45,7 @@ from pct.pec_contenuto_firmato import estrai_contenuto_cms
 from pct.pec_ricevute_archivio import Ricevuta, leggi_daticert_firmato, tipo_eml_storico
 from pct.sdi_pec_trust import PecTrustError
 
-VERSIONE = "ricevute_pec_gestore_v1"
+VERSIONE = "ricevute_pec_gestore_v2"
 NORMA = "D.P.R. 68/2005, artt. 6 e 9; D.M. 2/11/2005, §§ 7.3-7.4"
 LIVELLO = ("firma S/MIME del gestore verificata; certificato emesso dalla CA AgID dei gestori PEC (AgID CA1, chiave "
            "fissata; versioni precedenti della stessa CA accettate solo con la stessa chiave e firmate dalla radice) con "
@@ -84,10 +87,15 @@ class EsitoRicevuta:
     ricevuta: Ricevuta | None = None
     firmatario: dict = field(default_factory=dict)
     revoche: dict = field(default_factory=dict)
+    message_id_ricevuta: str = ""  # header esterno, non usato per la correlazione certificata
 
     @property
     def verificata(self) -> bool:
         return not self.codice and self.ricevuta is not None
+
+    @property
+    def esito_positivo(self) -> bool:
+        return bool(self.verificata and self.ricevuta.tipo in {"accettazione", "avvenuta-consegna"})
 
     @property
     def motivo(self) -> str:
@@ -105,8 +113,11 @@ class EsitoRicevuta:
             "tipo": r.tipo if r else "", "identificativo": r.identificativo if r else "",
             "msgid": r.message_id if r else "", "data": r.data.isoformat() if r else "",
             "mittenti": sorted(r.mittenti) if r else [], "destinatari": sorted(r.destinatari) if r else [],
+            "ricevuta_message_id": self.message_id_ricevuta,
             "consegna": r.consegna if r else "", "impronte_allegati": sorted(r.impronte) if r else [],
             "notifica_l53": bool(r and r.notifica_l53),
+            "esito_positivo": self.esito_positivo, "errore": r.errore if r else "",
+            "descrizione_errore": r.descrizione_errore if r else "",
             "firmatario": dict(self.firmatario), "revoche": dict(self.revoche),
         }
 
@@ -148,16 +159,18 @@ def originale_certificato(raw: bytes) -> bytes | None:
 
 
 def esito_da_dizionario(dati: dict) -> EsitoRicevuta:
-    """L'esito salvato di una ricevuta già verificata (stessa impronta e stessa versione del verificatore)."""
+    """L'esito salvato di una ricevuta: il riuso richiede la stessa fonte/impronta nel suo studio."""
     ricevuta = None
     if dati.get("verificata"):
         ricevuta = Ricevuta(
             str(dati["tipo"]), str(dati["identificativo"]), str(dati["msgid"]), datetime.fromisoformat(str(dati["data"])),
             frozenset(dati.get("mittenti") or ()), frozenset(dati.get("destinatari") or ()), str(dati.get("consegna") or ""),
             frozenset(dati.get("impronte_allegati") or ()), bool(dati.get("notifica_l53")),
+            str(dati.get("errore") or ""), str(dati.get("descrizione_errore") or ""),
         )
     return EsitoRicevuta(str(dati["riferimento"]), str(dati["impronta"]), str(dati.get("codice") or ""), ricevuta,
-                         dict(dati.get("firmatario") or {}), dict(dati.get("revoche") or {}))
+                         dict(dati.get("firmatario") or {}), dict(dati.get("revoche") or {}),
+                         str(dati.get("ricevuta_message_id") or ""))
 
 
 def fiducia_ufficiale() -> Fiducia:
@@ -306,7 +319,7 @@ def verifica_ricevuta_gestore(raw: bytes, *, riferimento: str, casella_studio: s
         certificato = certificati[0]
         descrizione = _descrivi(certificato)
         try:
-            ricevuta = leggi_daticert_firmato(contenuto.read_bytes())
+            ricevuta = leggi_daticert_firmato(contenuto.read_bytes(), includi_esiti_negativi=True)
         except ValueError as exc:
             testo = str(exc)
             codice = ("daticert_assente" if "non univoci" in testo
@@ -339,7 +352,10 @@ def verifica_ricevuta_gestore(raw: bytes, *, riferimento: str, casella_studio: s
         return esito("certificato_revocato", firmatario=descrizione, revoche=stato_revoche)
     if {_normale(m) for m in ricevuta.mittenti} != {casella}:
         return esito("mittente_diverso", ricevuta=None, firmatario=descrizione, revoche=stato_revoche)
-    return EsitoRicevuta(riferimento, impronta, "", ricevuta, descrizione, stato_revoche)
+    header = BytesParser(policy=policy.default).parsebytes(raw[:65536], headersonly=True)
+    ids = header.get_all("Message-ID", [])
+    receipt_id = str(ids[0]).strip() if len(ids) == 1 else ""
+    return EsitoRicevuta(riferimento, impronta, "", ricevuta, descrizione, stato_revoche, receipt_id)
 
 
 __all__ = ["EsitoRicevuta", "Fiducia", "LIVELLO", "MOTIVI", "NORMA", "RIPETIBILI", "VERSIONE",

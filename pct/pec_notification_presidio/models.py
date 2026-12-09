@@ -252,6 +252,31 @@ ALLOWED_TRANSITIONS: dict[PresidioStatus, frozenset[PresidioStatus]] = {
 }
 
 
+# Le prove di un invio già eseguito possono arrivare anche prima della lavorazione
+# manuale del presidio. Il repository verifica i destinatari prima della consegna completa.
+_RECEIPT_STATES = frozenset({
+    PresidioStatus.SENT_WAITING_RAC, PresidioStatus.RAC_RECEIVED,
+    PresidioStatus.PARTIAL_DELIVERY, PresidioStatus.DELIVERY_COMPLETE, PresidioStatus.DELIVERY_FAILED,
+})
+for _status in (
+    PresidioStatus.ORIGINAL_TO_ACQUIRE, PresidioStatus.ORIGINAL_ACQUIRED,
+    PresidioStatus.NOTIFICATION_CONFIRMED, PresidioStatus.RECIPIENTS_TO_VERIFY,
+    PresidioStatus.READY_FOR_RELATA, PresidioStatus.RELATA_DRAFTED, PresidioStatus.RELATA_SIGNED,
+    PresidioStatus.READY_TO_SEND, PresidioStatus.DELIVERY_FAILED,
+):
+    ALLOWED_TRANSITIONS[_status] |= _RECEIPT_STATES - {_status}
+for _status in (
+    PresidioStatus.SENT_WAITING_RAC, PresidioStatus.RAC_RECEIVED, PresidioStatus.PARTIAL_DELIVERY,
+    PresidioStatus.DELIVERY_COMPLETE, PresidioStatus.DELIVERY_FAILED, PresidioStatus.PROOF_DEPOSITED,
+):
+    ALLOWED_TRANSITIONS[_status] |= {PresidioStatus.NEEDS_REVIEW}
+# Un nuovo invio non riutilizza le ricevute del tentativo precedente.
+ALLOWED_TRANSITIONS[PresidioStatus.RAC_RECEIVED] |= {PresidioStatus.SENT_WAITING_RAC}
+ALLOWED_TRANSITIONS[PresidioStatus.PARTIAL_DELIVERY] |= {
+    PresidioStatus.SENT_WAITING_RAC, PresidioStatus.RAC_RECEIVED, PresidioStatus.DELIVERY_FAILED,
+}
+
+
 def utc_now_iso() -> str:
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 

@@ -1,3 +1,12 @@
+## 2.490.41 — Letture incrementali, prove PEC e originali notificati
+
+- Registra prenotazioni, esiti e revisioni per fonte e motore; riusa le letture positive e limita il recupero alle fonti modificate o agli esiti mancanti.
+- Consegna i dati ai destinatari SQL con ricevute persistenti, controllo di concorrenza e riferimenti alle fonti correnti.
+- Distingue invio, accettazione, consegna e deposito della prova; correla atto, tentativo e destinatario prima di completare una scadenza automatica.
+- Conserva i byte degli originali inviati e i riferimenti PEC; la ripresa di una conferma interrotta non avvia un secondo invio.
+- Lex consulta testi salvati e riferimenti degli originali notificati senza avviare OCR o riaprire gli originali.
+- Mantiene i permessi della ricerca e tutti i gate di isolamento, copertura, CI e deploy. Prove dettagliate nel rapporto di verifica.
+
 ## 2.490.40 — Permessi coerenti nella ricerca dello studio
 
 - Applica permessi di dominio, condivisioni correnti, visibilità privata e stato del documento prima della quota in ricerca, suggerimenti, ricerca rapida e recupero dati di Lex.

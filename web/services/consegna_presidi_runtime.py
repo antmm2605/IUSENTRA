@@ -34,6 +34,7 @@ from typing import Any
 
 from pct.archivio_letture.distribuzione import PRESIDI_CHE_SCRIVONO
 from pct.registro_letture import RegistroLetture
+from pct.registro_letture.controller_modello import PrenotazionePersa
 from pct.ora_italiana import oggi_roma
 
 logger = logging.getLogger(__name__)
@@ -115,8 +116,12 @@ def _consegna_scadenziario(fascicolo: Any, fatti: list[Any]) -> list[dict[str, s
     from pct.scadenziario import TipoTermine
     from web.helpers import get_scadenziario
     from pct.formatting import format_date_it
-    gestore = get_scadenziario()
+    from web.services.consegna_destinatari_sql import identita_destinazione, snapshot_destinatario
+    from web.services.registro_letture_runtime import tenant_corrente
+
     fid = _testo(fascicolo.id)
+    gestore = snapshot_destinatario(get_scadenziario(), "scadenziario", fascicolo_id=fid)
+    tenant = tenant_corrente()
     esistenti = list(gestore.tutte(id_fascicolo=fid, solo_aperte=False))
     esiti = []
     for fatto in fatti:
@@ -138,6 +143,13 @@ def _consegna_scadenziario(fascicolo: Any, fatti: list[Any]) -> list[dict[str, s
         if giorno < oggi_roma().isoformat():
             esiti.append({"fatto_id":fatto.id, "stato":"non_pertinente", "motivo":"Data storica del " + format_date_it(giorno) + ": conservata nella lettura, senza creare una nuova urgenza."})
             continue
+        destination_id = identita_destinazione(tenant, fid, "scadenziario", fatto.id)
+        precedente = next((s for s in esistenti if s.id == destination_id or
+                           "ARCHIVIO_FATTO:" + fatto.id in str(getattr(s, "note", "") or "")), None)
+        if precedente:
+            esiti.append({"fatto_id": fatto.id, "stato": "rifiutato", "riferimento": precedente.id,
+                          "motivo": "La riga già consegnata differisce dal fatto corrente: verifica la rettifica, senza creare un duplicato."})
+            continue
         modalita = _modalita_termine(fatto.etichetta + " " + fatto.contesto)
         # La parola «termine» non ne prova la natura perentoria.
         from pct.archivio_letture.adempimenti import perentorieta_documentata
@@ -147,7 +159,7 @@ def _consegna_scadenziario(fascicolo: Any, fatti: list[Any]) -> list[dict[str, s
         try:
             dati_note = _dati_note_scritte(fatto)
             nuova = gestore.nuova(
-                titolo=fatto.etichetta[:120] or "Termine letto dai documenti",
+                id=destination_id, titolo=fatto.etichetta[:120] or "Termine letto dai documenti",
                 tipo=tipo, data_scadenza=giorno, id_fascicolo=fid,
                 descrizione=fatto.contesto[:300], note=nota, perentorio=perentorio,
                 hearing_mode=dati_note.get("hearing_mode", ""),
@@ -182,10 +194,16 @@ def _consegna_agenda(fascicolo: Any, fatti: list[Any]) -> list[dict[str, str]]:
     from pct.agenda import TipoAppuntamento
     from pct.agenda_eventi_equivalenti import evento_udienza, ora_da_confermare, riunisci_fonte
     from web.helpers import get_agenda
-    gestore = get_agenda()
+    from web.services.consegna_destinatari_sql import identita_destinazione, snapshot_destinatario
+    from web.services.registro_letture_runtime import tenant_corrente
+
+    gestore = snapshot_destinatario(get_agenda(), "agenda")
+    tenant, fid = tenant_corrente(), _testo(fascicolo.id)
     procedimento = _procedimento(fascicolo)
     from pct.pec_case_identity import case_identity_evidence
-    candidati = [a for a in gestore.tutti() if _testo(a.procedimento) == procedimento and _stato(a) not in {"ANNULLATO", "CANCELLATO"}]
+    candidati = [a for a in gestore.tutti() if _testo(a.procedimento) == procedimento
+                 and (not _testo(a.id_fascicolo) or _testo(a.id_fascicolo) == fid)
+                 and _stato(a) not in {"ANNULLATO", "CANCELLATO"}]
     esistenti = []
     identita_incomplete = []
     for appuntamento in candidati:
@@ -220,8 +238,15 @@ def _consegna_agenda(fascicolo: Any, fatti: list[Any]) -> list[dict[str, str]]:
         if not ora:
             esiti.append({"fatto_id":fatto.id, "stato":"rifiutato", "motivo":"La fonte indica il giorno ma non l’orario: l’udienza resta visibile nel fascicolo con ora da acquisire."})
             continue
+        destination_id = identita_destinazione(tenant, fid, "agenda", fatto.id)
+        precedente = next((a for a in gestore.tutti() if a.id == destination_id or
+                           "ARCHIVIO_FATTO:" + fatto.id in str(getattr(a, "note", "") or "")), None)
+        if precedente:
+            esiti.append({"fatto_id": fatto.id, "stato": "rifiutato", "riferimento": precedente.id,
+                          "motivo": "L’appuntamento già consegnato differisce dal fatto corrente: verifica la rettifica, senza creare un duplicato."})
+            continue
         try:
-            nuova = gestore.aggiungi(titolo=fatto.etichetta[:120] or "Udienza letta dai documenti", tipo=TipoAppuntamento.UDIENZA, data_ora=f"{giorno}T{ora}:00", luogo=_testo(fascicolo.tribunale), allow_overlap=True, procedimento=procedimento, tribunale=_testo(fascicolo.tribunale), cliente=_testo(fascicolo.nome_cliente), id_cliente=_testo(fascicolo.id_cliente), note="Data e ora verificate nell’archivio.\nARCHIVIO_FATTO:" + fatto.id + "\nFonte: " + fatto.tipo + ":" + fatto.oggetto_id)
+            nuova = gestore.aggiungi(id=destination_id, id_fascicolo=fid, titolo=fatto.etichetta[:120] or "Udienza letta dai documenti", tipo=TipoAppuntamento.UDIENZA, data_ora=f"{giorno}T{ora}:00", luogo=_testo(fascicolo.tribunale), allow_overlap=True, procedimento=procedimento, tribunale=_testo(fascicolo.tribunale), cliente=_testo(fascicolo.nome_cliente), id_cliente=_testo(fascicolo.id_cliente), note="Data e ora verificate nell’archivio.\nARCHIVIO_FATTO:" + fatto.id + "\nFonte: " + fatto.tipo + ":" + fatto.oggetto_id)
             esistenti.append(nuova)
             esiti.append({"fatto_id":fatto.id, "stato":"consegnato", "riferimento":nuova.id})
         except Exception as exc:
@@ -264,7 +289,7 @@ def riconcilia_consegne(
     from web.helpers import get_scadenziario, get_agenda
 
     fid = _testo(getattr(fascicolo, "id", ""))
-    grezzi = registro.fatti(tenant, fid, verifiche=None)
+    grezzi = registro.fatti_storici(tenant, fid)
     canonici = fatti_canonici(grezzi)
     fatti = {f.id: f for f in [*grezzi, *canonici]}
     oggetti = {(o.tipo, o.oggetto_id): o for o in registro.oggetti(tenant, fid, solo_presenti=False)}
@@ -592,18 +617,15 @@ def riconcilia_notifiche_ordinate(fascicolo: Any, lettura: dict[str, Any]) -> li
     return completate
 
 
-def consegna_fascicolo(fascicolo: Any, *, registro: RegistroLetture | None = None, applica_riconciliazioni: bool = True) -> dict[str, Any]:
+def _consegna_prenotata(fascicolo: Any, *, registro: RegistroLetture, tenant: str, applica_riconciliazioni: bool = True) -> dict[str, Any]:
     """Consegna ai presìdi i fatti che spettano loro e non hanno ancora preso.
 
     Non rilegge nulla: prende i fatti dall'archivio, chiede al presidio di
     scriverli, registra la conferma. A consegne chiuse questa funzione non ha
     più niente da fare e il giro si ferma.
     """
-    from web.services.archivio_letture_runtime import fatti_fascicolo
-    from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
+    from pct.archivio_letture.deduplica import fatti_canonici
 
-    registro = registro or registro_corrente()
-    tenant = tenant_corrente()
     fascicolo_id = _testo(getattr(fascicolo, "id", ""))
     esito: dict[str, Any] = {"fascicolo_id": fascicolo_id, "presidi": {}, "consegnati": 0, "non_pertinenti": 0, "rifiutati": 0}
     if not fascicolo_id:
@@ -616,7 +638,7 @@ def consegna_fascicolo(fascicolo: Any, *, registro: RegistroLetture | None = Non
     from web.services.rettifiche_termini_runtime import riconcilia_termini_riletti
     esito["termini_riletti"] = riconcilia_termini_riletti(fascicolo, registro, tenant, applica=applica_riconciliazioni)
     sostituite = {(r["documento"], r["data"]) for r in esito["termini_riletti"].get("fonti_udienze_sostituite", [])}
-    tutti = fatti_fascicolo(fascicolo, verifiche=("verificata", "corretta"))
+    tutti = fatti_canonici(registro.fatti(tenant, fascicolo_id, verifiche=("verificata", "corretta")))
     for presidio in PRESIDI_CHE_SCRIVONO:
         spettanti = [fatto for fatto in tutti if presidio.gli_serve(fatto)]
         da_prendere = registro.da_consegnare(tenant, fascicolo_id, presidio.nome, spettanti)
@@ -629,8 +651,6 @@ def consegna_fascicolo(fascicolo: Any, *, registro: RegistroLetture | None = Non
             esito["presidi"][presidio.nome] = {"spettanti": len(spettanti), "consegnati": 0, "non_pertinenti": 0, "rifiutati": 0}
             continue
         consegnatario = CONSEGNATARI.get(presidio.nome)
-        if consegnatario is None:
-            continue
         storiche = []
         try:
             if presidio.nome == "agenda" and sostituite:
@@ -644,7 +664,11 @@ def consegna_fascicolo(fascicolo: Any, *, registro: RegistroLetture | None = Non
                     else:
                         da_consegnare.append(fatto)
                 da_prendere = da_consegnare
+            if consegnatario is None:
+                raise RuntimeError("Il presidio non ha un destinatario configurato.")
             risultati = storiche + (consegnatario(fascicolo, da_prendere) if da_prendere else [])
+        except PrenotazionePersa:
+            raise
         except Exception as exc:
             # Il presidio non ha potuto lavorare: i fatti restano da consegnare
             # e il motivo si registra su ciascuno, così si riprova al giro dopo.
@@ -654,17 +678,20 @@ def consegna_fascicolo(fascicolo: Any, *, registro: RegistroLetture | None = Non
                 for fatto in da_prendere
             ]
         conteggi = {"spettanti": len(spettanti), "consegnati": 0, "non_pertinenti": 0, "rifiutati": 0}
+        fatti_attesi = {f.id: f for f in spettanti if f.id in {v["fatto_id"] for v in storiche} or f in da_prendere}
+        riferiti = [str(r.get("fatto_id") or "") for r in risultati]
+        if len(riferiti) != len(set(riferiti)) or set(riferiti) != set(fatti_attesi):
+            raise RuntimeError("Il presidio non ha restituito una conferma distinta per ogni fatto.")
         for riga in risultati:
             stato = str(riga.get("stato") or "rifiutato")
-            try:
-                registro.segna_consegna(
-                    tenant, fascicolo_id, str(riga.get("fatto_id") or ""), presidio.nome,
-                    stato=stato, riferimento=str(riga.get("riferimento") or ""),
-                    motivo=str(riga.get("motivo") or ""), versione_presidio=presidio.versione,
-                )
-            except Exception as exc:
-                logger.debug("Conferma di consegna non registrata (%s): %s", presidio.nome, exc)
-                continue
+            # Un errore di conferma deve interrompere il lotto: il prossimo
+            # tentativo ritrova la destinazione, non dichiara un falso successo.
+            registro.segna_consegna(
+                tenant, fascicolo_id, str(riga.get("fatto_id") or ""), presidio.nome,
+                stato=stato, riferimento=str(riga.get("riferimento") or ""),
+                motivo=str(riga.get("motivo") or ""), versione_presidio=presidio.versione,
+                fatto=fatti_attesi[str(riga.get("fatto_id") or "")],
+            )
             chiave = {"consegnato": "consegnati", "non_pertinente": "non_pertinenti", "rifiutato": "rifiutati"}.get(stato, "rifiutati")
             conteggi[chiave] += 1
             esito[chiave] += 1
@@ -674,6 +701,31 @@ def consegna_fascicolo(fascicolo: Any, *, registro: RegistroLetture | None = Non
 
         invalida_lettura(fascicolo_id)
     return esito
+
+
+def consegna_fascicolo(fascicolo: Any, *, registro: RegistroLetture | None = None, applica_riconciliazioni: bool = True) -> dict[str, Any]:
+    """Un proprietario per il lotto, fatti correnti e ricevute persistenti."""
+    from pct.registro_letture.consegne_prenotazioni import prenota, pubblicazione, rilascia
+    from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
+
+    registro = registro or registro_corrente()
+    tenant, fid = tenant_corrente(), _testo(getattr(fascicolo, "id", ""))
+    if not fid:
+        return {"fascicolo_id": "", "presidi": {}, "consegnati": 0, "non_pertinenti": 0, "rifiutati": 0}
+    claim = prenota(registro, tenant, fid)
+    if claim is None:
+        return {"fascicolo_id": fid, "presidi": {}, "consegnati": 0, "non_pertinenti": 0,
+                "rifiutati": 0, "in_corso": True, "errore": "Consegna già in corso da un altro lavoratore."}
+    try:
+        with pubblicazione(registro, claim):
+            return _consegna_prenotata(fascicolo, registro=registro, tenant=tenant,
+                                       applica_riconciliazioni=applica_riconciliazioni)
+    except BaseException:
+        try:
+            rilascia(registro, claim)
+        except PrenotazionePersa:
+            pass
+        raise
 
 
 __all__ = ["CONSEGNATARI", "NOTA_CONSEGNA", "ORIGINE", "consegna_fascicolo", "riconcilia_modalita_note"]

@@ -140,7 +140,7 @@ CREATE TABLE IF NOT EXISTS letture_fatti (
     aggiornato_il TEXT NOT NULL,
     risolta_da TEXT NOT NULL DEFAULT '',
     risolta_il TEXT NOT NULL DEFAULT '',
-    UNIQUE (tenant_id, tipo, oggetto_id, sha256, motore, chiave)
+    UNIQUE (tenant_id, fascicolo_id, tipo, oggetto_id, sha256, motore, chiave)
 );
 
 CREATE INDEX IF NOT EXISTS idx_letture_fatti_fascicolo

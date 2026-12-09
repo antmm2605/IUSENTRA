@@ -97,7 +97,7 @@ class NotificationPresidioTransitionMixin:
         when = canonical_timestamp(occurred_at or utc_now_iso())
         evidence_json = canonical_json(dict(evidence or {}))
         with self.connection() as conn:
-            if self.backend_kind == "sqlite":
+            if self.backend_kind == "sqlite" and not conn.in_transaction:
                 conn.execute("BEGIN IMMEDIATE")
             presidio = self._presidio_row(conn, presidio_id, lock=True)
             previous = PresidioStatus(str(presidio["status"]))

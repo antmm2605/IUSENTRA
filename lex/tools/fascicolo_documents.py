@@ -14,9 +14,9 @@ from .base import BaseLexTool
 
 
 def _runtime_service():
-    from web.blueprints.api_v1_documenti_ai import build_document_ai_service
+    from web.services.document_intelligence_runtime import build_document_ai_service
 
-    return build_document_ai_service()
+    return build_document_ai_service(read_only=True)
 
 
 def _runtime_tenant_id() -> str:

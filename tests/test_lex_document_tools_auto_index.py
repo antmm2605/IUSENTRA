@@ -123,3 +123,37 @@ def test_tool_non_legge_file_direttamente():
     assert "read_bytes(" not in source
     assert "open(" not in source
     assert "Path(" not in source
+
+
+
+def test_retrieval_consultivo_non_avvia_indicizzazione_o_retry(monkeypatch):
+    import lex.retrieval.documenti as documents
+    service = FakeIndexService([])
+    starts = []
+    monkeypatch.setattr(documents, "_resolve_index_runtime",
+                        lambda context: (service, "tenant-a", {"user_id": "lex"}))
+    monkeypatch.setattr(documents, "_prepare_index_for_lex", lambda *args: starts.append(args))
+    items = search_document_sources("fas-1", "clausola", {})
+    assert any(item.source_type == "documento_indicizzato" for item in items)
+    assert starts == []
+
+
+def test_indice_indisponibile_non_riapre_originali_e_non_diventa_ricerca_vuota(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+    import lex.retrieval.documenti as documents
+    import web.helpers
+    original = tmp_path / "atto.txt"
+    original.write_text("testo da non rileggere", encoding="utf-8")
+    doc = SimpleNamespace(id="original", nome=original.name, percorso=original.name,
+                          tipo=SimpleNamespace(value="ATTO"), note="", descrizione="")
+    store = SimpleNamespace(documents_dir=tmp_path, get=lambda _: SimpleNamespace(documenti=[doc]))
+    reads = []
+    monkeypatch.setattr(documents, "_resolve_index_runtime", lambda context: None)
+    monkeypatch.setattr(documents, "_extract_docling_result", lambda *args: (None, ""))
+    monkeypatch.setattr(documents, "_extract_text", lambda *args: reads.append(args) or "testo riletto")
+    monkeypatch.setattr(web.helpers, "get_fascicoli", lambda: store)
+    items = search_document_sources("fas-1", "atto", {})
+    assert reads == []
+    assert len(items) == 1
+    assert items[0].metadata["status"] == "unavailable"
+    assert items[0].metadata["file_reads"] == 0

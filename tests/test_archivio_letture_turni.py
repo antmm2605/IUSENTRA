@@ -143,7 +143,7 @@ def test_documento_sempre_in_errore_si_chiude_e_non_blocca_il_fascicolo(lettura,
     _turno(app, fid)
 
     stato = registro.esito_evento(tenant, fid)
-    assert stato["stato"] == "idle" and not stato["last_error"], stato
+    assert stato["stato"] == "failed" and stato["last_error_code"] == "LettureIncomplete", stato
     letture = {lt.oggetto_id: lt for lt in registro.letture(tenant, fid, lettore=runtime.LETTORE_DOCUMENTI)}
     assert letture[guasto].stato == "non_leggibile"
     assert "3 volte" in letture[guasto].esito["motivo"] and "struttura del testo" in letture[guasto].esito["motivo"]

@@ -33,7 +33,29 @@ def _oggi_fisso(monkeypatch):
 
 def _app(tmp_path):
     app = _base_app(tmp_path)
+    app.config["SENTENZA_ECONOMIC_DB"] = str(tmp_path / "economico" / "sentenza_economic.db")
     _prepara_schema_documentale(app)
+    # Le nuove viste sono consultive: anche la fixture deve preparare i veri
+    # proprietari SQL, dopo backup, prima di avviare lettori e presidi.
+    from pct.registro_notifiche_storiche import assicura_schema
+    from pct.scadenziario_sql_adoption import adopt
+    from scripts.query_index_backup import verified_backup
+    from web.services.registro_letture_runtime import tenant_corrente
+    from web.services.storage_runtime import get_request_studio_db
+    with app.test_request_context("/__fixture/preparazione", method="POST"):
+        database = get_request_studio_db(app.config["FASCICOLI_DB"])
+        verified_backup(database, tmp_path / "backup" / "prove-storiche")
+        assicura_schema(database.conn)
+        database.conn.commit()
+        for domain, key in (("agenda", "AGENDA_DB"), ("scadenziario", "SCADENZIARIO_DB")):
+            source = app.config[key]
+            adopt(database, source, tenant=tenant_corrente(),
+                  destination=tmp_path / "backup" / domain, data_root=tmp_path,
+                  writers_drained=True, domain=domain)
+        mailbox = Path(app.config["EMAIL_CASELLA_DB"])
+        if not mailbox.exists():
+            mailbox.parent.mkdir(parents=True, exist_ok=True)
+            mailbox.write_text("{}", encoding="utf-8")
     return app
 
 HEADERS = {"X-API-Key": "react-test-key"}
@@ -658,7 +680,7 @@ def test_unavailable_queue_schema_cannot_confirm_saved_readings(tmp_path, monkey
 
 
 def test_rilettura_superati_dai_testi_salvati_senza_riaprire_file(monkeypatch, tmp_path: Path):
-    """Un documento letto da un motore superato si rilegge dal testo salvato; senza testo resta com'è."""
+    """Il cambio di versione conserva la ricevuta e non rilegge neppure il testo SQL."""
     from types import SimpleNamespace
 
     from pct.archivio_letture.collaudo import Contesto
@@ -688,25 +710,21 @@ def test_rilettura_superati_dai_testi_salvati_senza_riaprire_file(monkeypatch, t
         senza = runtime._leggi_documenti(fascicolo, registro, "studio", Contesto(), forza=False, limite=200)
         scaduto = runtime._leggi_documenti(fascicolo, registro, "studio", Contesto(), forza=False, limite=200,
                                           rileggi_superati=True, fine_turno=0)
-        assert scaduto["da_leggere"] == 2 and scaduto["letti"] == 0 and not chiamate
+        assert scaduto["da_leggere"] == 0 and scaduto["letti"] == 0 and not chiamate
         report = runtime._leggi_documenti(fascicolo, registro, "studio", Contesto(), forza=False, limite=200,
                                           rileggi_superati=True)
     assert senza["da_leggere"] == 0
-    assert report["da_leggere"] == 2 and report["riletti"] == 1 and report["riletture_senza_testo"] == 1
-    # nella rilettura si preferiscono i testi già salvati
-    assert chiamate and all(solo for _, solo in chiamate)
+    assert report["da_leggere"] == report["riletti"] == 0
+    assert chiamate == []
     letture = {l.oggetto_id: l for l in registro.letture("studio", fascicolo.id, lettore=runtime.LETTORE_DOCUMENTI)}
-    assert letture["DOC-T"].versione_lettore == runtime.VERSIONE_MOTORE_DOCUMENTI
-    # Senza testo salvato la lettura precedente resta valida e passa alla versione corrente: il giro non la ripropone.
-    assert letture["DOC-S"].versione_lettore == runtime.VERSIONE_MOTORE_DOCUMENTI
-    assert letture["DOC-S"].esito.get("rilettura", "").startswith("nessun testo salvato")
+    assert all(l.versione_lettore == "2026.09.16.motore-documenti.v7" for l in letture.values())
     with app.app_context():
         ancora = runtime._leggi_documenti(fascicolo, registro, "studio", Contesto(), forza=False, limite=200, rileggi_superati=True)
     assert ancora["da_leggere"] == 0
-    assert registro.superati("studio", fascicolo.id, runtime.LETTORE_DOCUMENTI, versione=runtime.VERSIONE_MOTORE_DOCUMENTI) == []
+    assert len(registro.superati("studio", fascicolo.id, runtime.LETTORE_DOCUMENTI, versione=runtime.VERSIONE_MOTORE_DOCUMENTI)) == 2
 
 
-def test_il_giro_automatico_rilegge_i_documenti_della_versione_precedente(tmp_path: Path, monkeypatch):
+def test_il_giro_automatico_conserva_i_documenti_della_versione_precedente(tmp_path: Path, monkeypatch):
     """Verifica del 01/11/2026: un fascicolo chiuso restava «da leggere» dopo il cambio di versione del motore."""
     app = _app(tmp_path)
     fid, _, _ = _seed(app)
@@ -717,17 +735,17 @@ def test_il_giro_automatico_rilegge_i_documenti_della_versione_precedente(tmp_pa
         assert primo["documenti_letti"] >= 2
         nuova = runtime.VERSIONE_MOTORE_DOCUMENTI + "-nuova"
         monkeypatch.setattr(runtime, "VERSIONE_MOTORE_DOCUMENTI", nuova)
-        # Versione nuova non dichiarata compatibile con le precedenti: le letture vecchie vanno rifatte.
+        # La versione nuova non rende di nuovo eleggibili le fonti già lette.
         monkeypatch.setattr("pct.archivio_letture.motore_documenti.VERSIONI_MOTORE_DOCUMENTI_COMPATIBILI", (nuova,))
         # Testo già salvato nell'indice: la rilettura non riapre il PDF.
         monkeypatch.setattr(runtime, "_testo_indice", lambda f, d: "Udienza del 6 ottobre 2027 alle ore 14:00.")
         monkeypatch.setattr(runtime, "_testo_nativo", lambda *a, **k: (_ for _ in ()).throw(AssertionError("PDF riaperto nella rilettura")))
         runtime.lettura_automatica_corrente(limite_oggetti=50)
-        # Dopo il giro nessuna lettura resta della versione precedente (riletta dal testo salvato o confermata)
+        # Le ricevute mantengono la versione che ha realmente eseguito la lettura.
         registro, tenant = runtime.registro_corrente(), runtime.tenant_corrente()
-        assert registro.superati(tenant, fid, runtime.LETTORE_DOCUMENTI, versione=nuova) == []
+        assert len(registro.superati(tenant, fid, runtime.LETTORE_DOCUMENTI, versione=nuova)) == 2
         letture = registro.letture(tenant, fid, lettore=runtime.LETTORE_DOCUMENTI)
-        assert letture and all(l.versione_lettore == nuova for l in letture if l.stato == "letto")
+        assert letture and all(l.versione_lettore != nuova for l in letture if l.stato == "letto")
         fermo = runtime.lettura_automatica_corrente(limite_oggetti=50)
         assert fermo["documenti_letti"] == 0
 

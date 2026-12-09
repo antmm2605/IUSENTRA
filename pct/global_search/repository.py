@@ -28,12 +28,16 @@ class GlobalSearchRepository:
         else:
             self.db_path.parent.mkdir(parents=True, exist_ok=True)
             self._conn = sqlite3.connect(str(self.db_path), check_same_thread=False)
-        self._conn.row_factory = sqlite3.Row
-        self.fts_enabled = False
-        if read_only:
-            self.fts_enabled = self._has_fts()
-        else:
-            self._ensure_schema()
+        try:
+            self._conn.row_factory = sqlite3.Row
+            self.fts_enabled = False
+            if read_only:
+                self.fts_enabled = self._has_fts()
+            else:
+                self._ensure_schema()
+        except BaseException:
+            self._conn.close()
+            raise
 
     def _has_fts(self) -> bool:
         return bool(self._conn.execute(

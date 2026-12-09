@@ -16,6 +16,7 @@ from .repository_mutations import NotificationPresidioMutationMixin
 from .repository_queries import NotificationPresidioQueryMixin
 from .repository_consultations import NotificationPresidioConsultationMixin, CONSULTATION_INDEXES
 from .repository_receipts import NotificationPresidioReceiptMixin
+from .receipt_transaction import atomic, bound_connection
 from .repository_transition_chain import NotificationPresidioTransitionChainMixin
 from .repository_transitions import NotificationPresidioTransitionMixin
 
@@ -92,8 +93,15 @@ class NotificationPresidioRepository(
                 for statement in CONSULTATION_INDEXES:
                     conn.execute(statement)
 
+    def atomic(self):
+        return atomic(self)
+
     @contextmanager
     def connection(self) -> Iterator[Any]:
+        bound = bound_connection(self)
+        if bound is not None:
+            yield bound
+            return
         if self._postgres_backend is not None:
             with self._postgres_backend.connection() as conn:
                 yield conn

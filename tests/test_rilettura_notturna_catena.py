@@ -53,9 +53,10 @@ def _invecchia(registro, tenant, fascicolo_id):
     from web.services.archivio_letture_runtime import LETTORE_DOCUMENTI
 
     letti = {(l.tipo, l.oggetto_id, l.sha256) for l in registro.letture(tenant, fascicolo_id, lettore=LETTORE_DOCUMENTI)}
-    for oggetto in registro.oggetti(tenant, fascicolo_id):
-        if (oggetto.tipo, oggetto.oggetto_id, oggetto.impronta) in letti:
-            registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE_DOCUMENTI, versione=VECCHIA)
+    # Fixture storica: l'API ordinaria conserva le ricevute positive, non ne falsifica la versione.
+    with registro.connection() as conn:
+        conn.execute("UPDATE letture SET versione_lettore=? WHERE tenant_id=? AND fascicolo_id=? AND lettore=?",
+                     (VECCHIA, tenant, fascicolo_id, LETTORE_DOCUMENTI))
     riga = next(r for r in registro.righe_fascicoli(tenant, lettore=LETTORE_DOCUMENTI) if r["fascicolo_id"] == fascicolo_id)
     registro.segna_fascicolo(tenant, fascicolo_id, LETTORE_DOCUMENTI, impronta=riga["impronta"],
                              oggetti_totali=int(riga["oggetti_totali"]), oggetti_letti=int(riga["oggetti_letti"]), versione=VECCHIA)
@@ -90,15 +91,15 @@ def test_rilettura_notturna_dell_intera_catena(tmp_path: Path):
 
         _invecchia(registro, tenant, fascicolo_id)
         riga = next(r for r in registro.righe_fascicoli(tenant, lettore=runtime.LETTORE_DOCUMENTI) if r["fascicolo_id"] == fascicolo_id)
-        assert runtime.stato_lettura_fascicolo(riga, {}) == "da_aggiornare"
-        assert runtime.accoda_riletture_notturne(registro, tenant, ora=2) == 1
+        assert runtime.stato_lettura_fascicolo(riga, {}) == "fermo"
+        assert runtime.accoda_riletture_notturne(registro, tenant, ora=2) == 0
 
         avvio = time.monotonic()
         rilettura = runtime.leggi_fascicolo(_fascicolo(app, fascicolo_id), registro=registro, recupera_metadati=True,
                                             rileggi_superati=True)
         durata = time.monotonic() - avvio
 
-        assert rilettura["documenti"]["riletti"] == 4 and rilettura["restano"] == 0 and rilettura["fermo"]
+        assert rilettura["documenti"]["letti"] == 0 and rilettura["restano"] == 0 and rilettura["fermo"]
         assert not (rilettura.get("consegne") or {}).get("errore")
         # Nessun doppione nato dalla rilettura.
         scadenze_dopo = list(get_scadenziario().tutte(id_fascicolo=fascicolo_id, solo_aperte=False))
@@ -106,7 +107,7 @@ def test_rilettura_notturna_dell_intera_catena(tmp_path: Path):
         assert len(list(get_agenda().tutti())) == len(agenda_prima)
         # La decisione dell'avvocato resta.
         assert next(f for f in registro.fatti(tenant, fascicolo_id, verifiche=None) if f.id == deciso.id).verifica == "corretta"
-        # Il fascicolo torna «fermo» con la versione corrente; un secondo giro non rilegge nulla.
+        # Il fascicolo resta fermo e conserva la versione di lettura storica.
         riga = next(r for r in registro.righe_fascicoli(tenant, lettore=runtime.LETTORE_DOCUMENTI) if r["fascicolo_id"] == fascicolo_id)
         assert runtime.stato_lettura_fascicolo(riga, {}) == "fermo"
         secondo = runtime.leggi_fascicolo(_fascicolo(app, fascicolo_id), registro=registro, rileggi_superati=True)

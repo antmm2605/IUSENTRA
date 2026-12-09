@@ -1,0 +1,1 @@
+import{en as e}from"./lettura-fascicolo-Dbb5m1pP.js";import"./app-CJK1aJVN.js";var t=e();function n({children:e,tone:n=`neutral`}){return(0,t.jsx)(`span`,{className:`iu-badge iu-badge--${n}`,children:e})}export{n as t};

@@ -68,7 +68,8 @@ def run_analysis(
 
 def _save_audit(audit: Any, *, fascicolo: Any, repo: Any, fonte: str,
                 documento_id: str, document_hash_sha256: str,
-                message_id: str = "", actor_id: str = "", tenant_id: str = "") -> dict[str, Any]:
+                message_id: str = "", actor_id: str = "", tenant_id: str = "",
+                validate_source=None) -> dict[str, Any]:
     audit_dict = audit.to_dict()
     fascicolo_id = str(getattr(fascicolo, "id", "") or "")
 
@@ -90,48 +91,10 @@ def _save_audit(audit: Any, *, fascicolo: Any, repo: Any, fonte: str,
         audit=audit_dict,
     )
 
-    eventi = []
-    for azione in audit.azioni:
-        if azione.type not in _ACTION_BENEFICIARY_EVENTS:
-            continue
-        gemello = _credito_gemello(repo, tenant_id, fascicolo_id, saved, azione)
-        if gemello is not None:
-            # Lo stesso credito arrivato da un'altra via (PEC, documento, analisi ripetuta): non nasce un doppione.
-            eventi.append({**gemello, "already_present": True, "changed": False})
-            continue
-        eventi.append(repo.add_economic_event(
-            tenant_id,
-            fascicolo_id=fascicolo_id,
-            event_type=azione.type,
-            source_type="sentenza_economic_audit",
-            source_id=saved["id"],
-            beneficiary_type=azione.beneficiary_type,
-            amount=azione.amount,
-            status="to_review",
-            priority=azione.priority,
-            evidence=[{"label": azione.label, "requires_confirmation": azione.requires_confirmation}],
-        ))
+    from web.services.sentenza_economic_delivery import consegna_audit_salvato
 
-    changed = bool(saved.get("changed", True) or any(event.get("changed", True) for event in eventi))
-    if not changed:
-        return {"ok": True, "audit": saved, "eventi": eventi, "detail": audit_dict,
-                "already_present": True, "acknowledgement": "già presente",
-                "reference": saved["id"]}
-
-    repo.record_decision(
-        tenant_id=tenant_id,
-        actor_id=actor_id,
-        kind="sentenza_economic_analyzed",
-        subject_ref=fascicolo_id,
-        decision="verificato" if audit.safe_to_attach else "da_revisionare",
-        rationale=(
-            f"RG match={audit.match.rg_match}, safe_to_attach={audit.safe_to_attach}, "
-            f"beneficiario={audit.sentenza.spese_liquidate.beneficiario_credito}, cu={audit.contributo_unificato.status}"
-        ),
-        evidence={"audit_id": saved["id"], "document_hash_sha256": document_hash_sha256, "eventi": [e["id"] for e in eventi]},
-    )
-
-    return {"ok": True, "audit": saved, "eventi": eventi, "detail": audit_dict}
+    return consegna_audit_salvato(saved, repo=repo, tenant=tenant_id, actor_id=actor_id,
+                                 validate_source=validate_source)
 
 
 def _credito_gemello(repo: Any, tenant_id: str, fascicolo_id: str, saved: dict[str, Any], azione: Any) -> dict[str, Any] | None:
@@ -171,7 +134,7 @@ def _fondi_doppioni_salvati(repo: Any, tenant_id: str, fascicolo_id: str) -> int
     except Exception:
         from flask import current_app
         current_app.logger.exception("Doppioni dei crediti da sentenza non riconvalidati")
-        return 0
+        raise
 
 
 def fonte_audit(audit: dict[str, Any], inventory: list[Any], fascicolo_id: str) -> dict[str, str] | None:
@@ -209,15 +172,25 @@ def _flag_on() -> bool:
 
 
 def _tenant_id() -> str:
-    from flask import g
+    from flask import g, has_app_context
+    from web.services.registro_letture_context import database_del_tenant, tenant_corrente
 
-    utente = g.get("utente_corrente")
-    return str(getattr(g, "tenant_context_slug", "") or getattr(utente, "tenant_slug", "") or "")
+    if not has_app_context():
+        return ""
+    # Il worker non impersona un utente. Lo studio singolo e lo slug risolto
+    # dal server hanno la stessa identità usata per i fatti del registro.
+    tenant_id = tenant_corrente()
+    tenant = getattr(g, "tenant", None)
+    if tenant is not None:
+        database_del_tenant(tenant)
+    return tenant_id
 
 
 def _repo() -> SentenzaEconomicRepository:
-    from web.services.tenant_paths import tenant_data_path
+    from web.services.tenant_paths import TenantDataPathError, CROSS_STUDIO_DATA_MESSAGE, tenant_data_path
 
+    if not _tenant_id():
+        raise TenantDataPathError(CROSS_STUDIO_DATA_MESSAGE)
     db_path = tenant_data_path("SENTENZA_ECONOMIC_DB", require_tenant=True)
     return SentenzaEconomicRepository(db_path)
 
@@ -360,7 +333,7 @@ def ensure_fascicolo_sentenza_economic_analysis(fascicolo_id: str) -> dict[str, 
 
     repo = _repo()
     audits = repo.list_sentenza_audits(tenant_id, fascicolo_id=str(getattr(fascicolo, "id", "") or ""))
-    report = {"ok": True, "analyzed": 0, "skipped": 0, "missing_text": 0, "errors": 0, "candidates": 0}
+    report = {"ok": True, "analyzed": 0, "skipped": 0, "missing_text": 0, "errors": 0, "candidates": 0, "recovered": 0}
     from web.services.archivio_letture_runtime import fatti_fascicolo
     from pct.archivio_letture.pertinenza_documentale import precedenti_del_fascicolo
 
@@ -368,16 +341,32 @@ def ensure_fascicolo_sentenza_economic_analysis(fascicolo_id: str) -> dict[str, 
     # Il motore documenti riconosce la sentenza anche dal testo: un documento con
     # il suo controllo economico è candidato qualunque tipo gli abbia dato il nome del file.
     fatti = fatti_fascicolo(fascicolo, canonico=False, verifiche=("verificata", "corretta", "plausibile"))
-    correnti = {f.oggetto_id: f for f in fatti if f.campo == "controllo_economico"}
+    correnti = {f.oggetto_id: f for f in fatti if f.campo == "controllo_economico"
+                and f.tipo == "documento" and str(f.fascicolo_id) == str(fascicolo.id)}
+    from pct.sentenza_economic_publication import revision
+    from pct.registro_letture.controller_modello import PrenotazionePersa
+    from web.services.sentenza_economic_delivery import (
+        KIND, audit_from_saved, consegna_audit_salvato, verifica_fatto_corrente,
+    )
+    from web.services.archivio_letture_controller import pubblicazione_derivata
+
     da_analizzare: list[Any] = []
     for documento in getattr(fascicolo, "documenti", []) or []:
         if _document_id(documento) in esclusi or not (_is_sentenza_candidate(documento) or _document_id(documento) in correnti):
             continue
         report["candidates"] += 1
-        if _already_analyzed([a for a in audits if a.get("fonte") == "ARCHIVIO_LETTURE"], documento):
+        digest = _document_hash(documento)
+        current_audits = [a for a in audits if a.get("fonte") == "ARCHIVIO_LETTURE"
+                          and a.get("documento_id") == _document_id(documento)
+                          and digest and a.get("document_hash_sha256") == digest]
+        if len(current_audits) > 1:
+            report["errors"] += 1  # più audit correnti: non sceglierne uno arbitrariamente
+            continue
+        saved = current_audits[0] if current_audits else None
+        if saved and repo.publication_complete(tenant_id, KIND, saved["id"], revision(saved["audit"])):
             report["skipped"] += 1
             continue
-        da_analizzare.append(documento)
+        da_analizzare.append((documento, saved))
     if not da_analizzare:
         # Tutte le sentenze candidate sono gia' state analizzate con questa impronta:
         # i testi del catalogo non si caricano nemmeno.
@@ -385,32 +374,41 @@ def ensure_fascicolo_sentenza_economic_analysis(fascicolo_id: str) -> dict[str, 
         report["riscontro_cu"] = _reconcile_archived_cu(fascicolo, repo, tenant_id)
         return report
     import json
-    from pct.sentenza_economic_audit import (
-        SentenzaEconomicAudit, SentenzaIdentityMatch, SentenzaEconomicExtraction,
-        SpeseLiquidate, ContributoUnificatoAudit, EconomicAction,
-    )
-    for documento in da_analizzare:
-        doc_id = _document_id(documento)
+    for documento, saved in da_analizzare:
+        doc_id, digest = _document_id(documento), _document_hash(documento)
         fatto = correnti.get(doc_id)
         prova = next((p for p in fatto.prove if p.get("codice") == "audit_economico"), None) if fatto else None
-        if not prova:
+        if saved is None and not prova:
             report["missing_text"] += 1
             continue
         try:
-            data = json.loads(prova["dettaglio"])
-            data["match"] = SentenzaIdentityMatch(**data["match"])
-            sentenza = data["sentenza"]
-            sentenza["spese_liquidate"] = SpeseLiquidate(**sentenza["spese_liquidate"])
-            data["sentenza"] = SentenzaEconomicExtraction(**sentenza)
-            data["contributo_unificato"] = ContributoUnificatoAudit(**data["contributo_unificato"])
-            data["azioni"] = [EconomicAction(**a) for a in data["azioni"]]
-            result = _save_audit(SentenzaEconomicAudit(**data),
-                fascicolo=fascicolo, repo=repo, fonte="ARCHIVIO_LETTURE",
-                documento_id=doc_id, document_hash_sha256=_document_hash(documento),
-                actor_id=_actor_id() or "archivio-letture", tenant_id=tenant_id)
-            if result.get("ok"):
-                report["analyzed"] += 1
-                audits.append(result["audit"])
+            def validate_source():
+                from pct.sentenza_economic_publication import SourcePublicationChanged
+                current = _resolve_fascicolo(str(fascicolo.id))
+                document = next((d for d in getattr(current, "documenti", ()) or ()
+                                 if _document_id(d) == doc_id), None)
+                if not document or not digest or _document_hash(document) != digest:
+                    raise SourcePublicationChanged("La sentenza è cambiata prima della consegna economica.")
+                if saved is None:
+                    verifica_fatto_corrente(fatto, str(fascicolo.id), digest)
+            with pubblicazione_derivata():
+                validate_source()
+                if saved is not None:
+                    result = consegna_audit_salvato(
+                        saved, repo=repo, tenant=tenant_id,
+                        actor_id=_actor_id() or "archivio-letture", validate_source=validate_source)
+                    report["recovered"] += int(bool(result.get("delivery_completed")))
+                else:
+                    result = _save_audit(audit_from_saved(json.loads(prova["dettaglio"])),
+                        fascicolo=fascicolo, repo=repo, fonte="ARCHIVIO_LETTURE",
+                        documento_id=doc_id, document_hash_sha256=digest,
+                        actor_id=_actor_id() or "archivio-letture", tenant_id=tenant_id,
+                        validate_source=validate_source)
+                    if result.get("ok"):
+                        report["analyzed"] += 1
+                        audits.append(result["audit"])
+        except PrenotazionePersa:
+            raise
         except Exception:
             from flask import current_app
             current_app.logger.exception("Consegna economica dall’archivio non riuscita")

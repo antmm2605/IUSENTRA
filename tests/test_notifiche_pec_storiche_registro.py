@@ -127,10 +127,16 @@ def test_registro_e_consegne_verificate_con_titolo_notificato(spedizione, monkey
     spedizioni = _prova(spedizione)
     assert registra_spedizioni(conn, tenant="studio", fascicolo_id="F1", casella=STUDIO, spedizioni=spedizioni)["creati"] == 1
     [(bundle,)] = conn.execute("SELECT bundle_id FROM notification_proof_bundles").fetchall()
-    assert _consegne_verificate("F1") == {"SEN": {
-        "data": "2026-04-20", "riferimento": bundle, "titolo_esecutivo": "verificato",
-        "destinatari": [{"indirizzo": A, "ruolo": "avvocatura_stato"}, {"indirizzo": B, "ruolo": "amministrazione"}],
-    }}
+    deliveries = _consegne_verificate("F1")
+    assert set(deliveries) == {"SEN"}
+    recipients = deliveries["SEN"]["destinatari"]
+    assert [{k: v for k, v in r.items() if k != "voce"} for r in recipients] == [
+        {"indirizzo": A, "ruolo": "avvocatura_stato"}, {"indirizzo": B, "ruolo": "amministrazione"}]
+    for recipient, fiscal in zip(recipients, ("92006980806", "80185250588"), strict=True):
+        assert set(recipient) == {"indirizzo", "ruolo", "voce"}
+        assert fiscal in recipient["voce"] and recipient["indirizzo"] in recipient["voce"]
+    assert {k: v for k, v in deliveries["SEN"].items() if k != "destinatari"} == {
+        "data": "2026-04-20", "riferimento": bundle, "titolo_esecutivo": "verificato"}
     # Rieseguito con le stesse prove: nulla cambia.
     assert registra_spedizioni(conn, tenant="studio", fascicolo_id="F1", casella=STUDIO, spedizioni=_prova(spedizione))["invariati"] == 1
     # La ricevuta di consegna a B sparisce: il caso torna da rivedere e la prova non vale più.
@@ -150,27 +156,8 @@ def test_copia_senza_attestazione_non_e_titolo(spedizione, monkeypatch):
     assert "titolo_esecutivo" not in _consegne_verificate("F1")["SEN"]
 
 
-class _Registro:
-    def __init__(self, oggetti):
-        self._oggetti, self.righe = oggetti, {}
-
-    def oggetti(self, _t, _f):
-        return self._oggetti
-
-    def impronta_fascicolo(self, _t, f, _l):
-        return self.righe.get(f, {})
-
-    def fascicolo_invariato(self, _t, f, _l, impronta, versione=None):
-        riga = self.righe.get(f)
-        return bool(riga) and riga["stato"] == "completa" and riga["impronta"] == impronta
-
-    def segna_fascicolo(self, _t, f, _l, *, impronta, oggetti_totali, oggetti_letti, stato, versione, esito):
-        import json
-        self.righe[f] = {"impronta": impronta, "stato": stato, "esito_json": json.dumps(esito)}
-
-
-def test_lavoro_in_sfondo_non_riverifica_cio_che_e_invariato(spedizione, monkeypatch):
-    from pct.registro_letture.modello import Oggetto
+def test_lavoro_in_sfondo_non_riverifica_cio_che_e_invariato(spedizione, monkeypatch, tmp_path):
+    from pct.registro_letture import Oggetto, RegistroLetture
     from web.services import notifiche_pec_storiche_runtime as runtime
 
     s = spedizione
@@ -179,7 +166,8 @@ def test_lavoro_in_sfondo_non_riverifica_cio_che_e_invariato(spedizione, monkeyp
     documenti = [SimpleNamespace(id=k, percorso=f"F1/{k}.{'pdf' if k == 'SEN' else 'eml'}", nome=k, hash_sha256=_sha(v))
                  for k, v in contenuti.items()]
     fascicolo = SimpleNamespace(id="F1", documenti=documenti)
-    registro = _Registro([Oggetto("documento", k, sha256=_sha(v)) for k, v in contenuti.items()])
+    registro = RegistroLetture(tmp_path / "letture.sqlite")
+    registro.registra_inventario("studio", "F1", [Oggetto("documento", k, sha256=_sha(v)) for k, v in contenuti.items()])
     chiamate = []
 
     def verifica(raw, **kw):
@@ -193,7 +181,8 @@ def test_lavoro_in_sfondo_non_riverifica_cio_che_e_invariato(spedizione, monkeyp
     assert primo["provate"] == 1 and primo["creati"] == 1 and sorted(chiamate) == ["RAC", "RDA", "RDB"]
     assert runtime.esamina_fascicolo(fascicolo, **argomenti) == {"esaminato": False, "invariato": True}
     # Un documento nuovo riapre il fascicolo, ma le ricevute con la stessa impronta non si riverificano.
-    registro._oggetti.append(Oggetto("documento", "NUOVO", sha256="1" * 64))
+    fascicolo.documenti.append(SimpleNamespace(id="NUOVO", percorso="F1/NUOVO.pdf", nome="sintetico", hash_sha256="1" * 64))
+    registro.registra_inventario("studio", "F1", [*registro.oggetti("studio", "F1"), Oggetto("documento", "NUOVO", sha256="1" * 64)])
     secondo = runtime.esamina_fascicolo(fascicolo, **argomenti)
     assert secondo["invariati"] == 1 and sorted(chiamate) == ["RAC", "RDA", "RDB"]
     motivi = conn.execute("SELECT esito FROM notification_historic_checks WHERE ambito='spedizione'").fetchall()
@@ -220,7 +209,9 @@ def test_indirizzo_ordinario_in_piu_non_e_destinatario_della_notifica(spedizione
     # dichiara; quella alle caselle consegnate resta provata (art. 3-bis, comma 3, destinatario per destinatario).
     testo = TESTO_RELATA.replace("I seguenti atti:", f"3) - TERZO mediante inoltro all'indirizzo pec: {ordinario};\nI seguenti atti:")
     [esito] = _prova(s, invii=[Invio("INV", invio)], lettore=_lettore(testo))
-    assert esito.provata and esito.relata["destinatari_non_consegnati"] == [ordinario]
+    assert not esito.provata and esito.relata["destinatari_non_consegnati"] == [ordinario]
+    assert all(c["prova_completa"] for c in esito.consegne)
+    assert next(v for v in esito.esiti_destinatari if v["pec"] == ordinario)["stato"] == "non_certificato"
     assert {c["destinatario"] for c in esito.consegne} == {A, B}
 
 
@@ -246,8 +237,8 @@ def test_senza_inviati_vale_l_originale_nella_ricevuta_completa_firmata(spedizio
     assert not parziale.provata and B in parziale.motivo
 
 
-def test_lavoro_in_sfondo_usa_l_originale_certificato_se_manca_l_invio(spedizione, monkeypatch):
-    from pct.registro_letture.modello import Oggetto
+def test_lavoro_in_sfondo_usa_l_originale_certificato_se_manca_l_invio(spedizione, monkeypatch, tmp_path):
+    from pct.registro_letture import Oggetto, RegistroLetture
     from web.services import notifiche_pec_storiche_runtime as runtime
 
     s = spedizione
@@ -255,10 +246,113 @@ def test_lavoro_in_sfondo_usa_l_originale_certificato_se_manca_l_invio(spedizion
     contenuti = {"SEN": SENTENZA, **s.ricevute}
     documenti = [SimpleNamespace(id=k, percorso=f"F1/{k}.{'pdf' if k == 'SEN' else 'eml'}", nome=k, hash_sha256=_sha(v))
                  for k, v in contenuti.items()]
-    registro = _Registro([Oggetto("documento", k, sha256=_sha(v)) for k, v in contenuti.items()])
+    registro = RegistroLetture(tmp_path / "letture.sqlite")
+    registro.registra_inventario("studio", "F1", [Oggetto("documento", k, sha256=_sha(v)) for k, v in contenuti.items()])
     esito = runtime.esamina_fascicolo(
         SimpleNamespace(id="F1", documenti=documenti), conn=sqlite3.connect(":memory:"), tenant="studio", casella=STUDIO,
         registro=registro, indice=runtime.IndiceCasella(), leggi_bytes=lambda _f, d: contenuti[d.id],
         verifica=lambda raw, **kw: verifica_ricevuta_gestore(raw, fiducia=s.p.fiducia, revoche=s.p.revoche(), **kw),
         lettore_relata=_lettore())
     assert esito["provate"] == 1 and esito["creati"] == 1
+
+
+def _negativa(s, *, destinatario=B, msgid=MSGID, tipo="errore-consegna", ora="10:17:26"):
+    xml = daticert(tipo, destinatari=[A, B], msgid=msgid, ora=ora).replace(b'errore="nessuno"', b'errore="altro"')
+    if tipo != "non-accettazione":
+        xml = xml.replace(b"</dati>", f"<consegna>{destinatario}</consegna></dati>".encode())
+    raw = ricevuta(s.p, tipo, xml, msgid=msgid)
+    return verifica_ricevuta_gestore(raw, riferimento="NEG", casella_studio=STUDIO,
+                                     fiducia=s.p.fiducia, revoche=s.p.revoche())
+
+
+def test_prova_parziale_forte_conserva_solo_destinatario_con_ancore_complete(spedizione):
+    esiti = [e for e in spedizione.esiti if e.riferimento != "RDB"]
+    [prova] = _prova(spedizione, esiti=esiti)
+    assert not prova.provata
+    assert len(prova.consegne) == 1
+    assert prova.consegne[0]["destinatario"] == A and prova.consegne[0]["prova_completa"]
+    assert {v["pec"]: v["stato"] for v in prova.esiti_destinatari} == {A: "consegnato", B: "mancante"}
+    assert prova.consegne[0]["codice_fiscale"] == "92006980806"
+    [senza_firma] = _prova(spedizione, esiti=esiti, lettore=_lettore(integra=False))
+    assert not senza_firma.provata and not senza_firma.consegne
+    assert not any(v["prova_completa"] for v in senza_firma.esiti_destinatari)
+
+
+@pytest.mark.parametrize("con_rdac", [False, True])
+def test_negativa_verificata_riguarda_solo_il_suo_destinatario(spedizione, con_rdac):
+    negativa = _negativa(spedizione)
+    assert negativa.verificata
+    esiti = [e for e in spedizione.esiti if con_rdac or e.riferimento != "RDB"] + [negativa]
+    [prova] = _prova(spedizione, esiti=esiti)
+    assert not prova.provata
+    assert [c["destinatario"] for c in prova.consegne if c["prova_completa"]] == [A]
+    stati = {v["pec"]: v for v in prova.esiti_destinatari}
+    assert stati[B]["stato"] == ("discordante" if con_rdac else "negativo")
+    assert stati[B]["ancore_verificate"] and not stati[B]["prova_completa"]
+    assert prova.esiti_negativi[0]["message_id"] == "invio-1@studio.test"
+
+
+@pytest.mark.parametrize("ora", ["10:17:12", "22:17:12"])
+def test_preavviso_non_cancella_una_consegna_verificata(spedizione, ora):
+    preavviso = _negativa(spedizione, tipo="preavviso-errore-consegna", ora=ora)
+    assert preavviso.verificata
+    [prova] = _prova(spedizione, esiti=[*spedizione.esiti, preavviso])
+    assert prova.provata and all(c["prova_completa"] for c in prova.consegne)
+
+
+def test_non_accettazione_concorrente_rende_ambigue_le_ancore_comuni(spedizione):
+    negativa = _negativa(spedizione, tipo="non-accettazione")
+    assert negativa.verificata
+    [prova] = _prova(spedizione, esiti=[*spedizione.esiti, negativa])
+    assert not prova.provata and not prova.consegne
+    assert "non accettazione" in prova.motivo
+
+
+def test_negativa_altro_tentativo_non_contamina_stessi_atti(spedizione):
+    negativa = _negativa(spedizione, msgid="<altro-tentativo@studio.test>")
+    assert negativa.verificata
+    prove = _prova(spedizione, esiti=[*spedizione.esiti, negativa])
+    assert next(s for s in prove if s.msgid == "invio-1@studio.test").provata
+    assert not next(s for s in prove if s.msgid == "altro-tentativo@studio.test").provata
+
+
+def test_duplicati_della_stessa_certificazione_non_sono_due_consegne(spedizione):
+    from dataclasses import replace
+
+    duplicato = replace(next(e for e in spedizione.esiti if e.riferimento == "RDA"), riferimento="COPIA-RDA")
+    [prima] = _prova(spedizione, esiti=[*spedizione.esiti, duplicato])
+    [dopo] = _prova(spedizione, esiti=[duplicato, *reversed(spedizione.esiti)])
+    assert prima.provata and dopo.provata
+    assert prima.come_dizionario() == dopo.come_dizionario()
+    assert len(prima.consegne) == 2
+
+
+def test_pec_condivisa_non_attribuisce_un_cf_arbitrario(spedizione):
+    testo = TESTO_RELATA.replace("I seguenti atti:", f"3) - ALTRO ENTE C.F: 00000000018 mediante inoltro all'indirizzo pec: {B};\nI seguenti atti:")
+    [prova] = _prova(spedizione, lettore=_lettore(testo))
+    assert not prova.provata
+    stati = {v["pec"]: v for v in prova.esiti_destinatari}
+    assert stati[A]["prova_completa"]
+    assert stati[B]["stato"] == "discordante" and not stati[B]["prova_completa"]
+    assert stati[B]["codice_fiscale"] == "" and not stati[B]["identita_univoca"]
+
+
+def test_message_id_con_case_distinto_sono_tentativi_indipendenti(spedizione):
+    maiuscolo = "<Invio-1@studio.test>"
+    invio = messaggio_inviato([A, B], {"Sentenza.PDF": SENTENZA, "Relata di notifica.pdf": RELATA},
+                              message_id=maiuscolo)
+    raw = [
+        ("RAC-UP", ricevuta(spedizione.p, "accettazione",
+            daticert("accettazione", destinatari=[A, B], msgid=maiuscolo), msgid=maiuscolo)),
+        ("RDA-UP", ricevuta(spedizione.p, "avvenuta-consegna",
+            daticert("avvenuta-consegna", destinatari=[A, B], msgid=maiuscolo, consegna=A, ora="10:17:24"),
+            originale=invio, msgid=maiuscolo)),
+    ]
+    esiti = [verifica_ricevuta_gestore(contenuto, riferimento=rif, casella_studio=STUDIO,
+              fiducia=spedizione.p.fiducia, revoche=spedizione.p.revoche()) for rif, contenuto in raw]
+    prove = _prova(spedizione, invii=[Invio("INV", spedizione.invio), Invio("INV-UP", invio)],
+                    esiti=[*spedizione.esiti, *esiti])
+    assert len(prove) == 2
+    assert {p.msgid: p.provata for p in prove} == {MSGID.strip("<>"): True, maiuscolo.strip("<>"): False}
+    incompleta = next(p for p in prove if p.msgid == maiuscolo.strip("<>"))
+    assert [c["destinatario"] for c in incompleta.consegne if c["prova_completa"]] == [A]

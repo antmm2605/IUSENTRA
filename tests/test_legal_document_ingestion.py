@@ -30,6 +30,8 @@ def _repo(tmp_path: Path) -> LegalDocumentRepository:
 
 def _service(tmp_path: Path, cases: list[dict] | None = None) -> tuple[LegalDocumentIngestionService, LegalDocumentRepository]:
     repository = _repo(tmp_path)
+    from pct.registro_letture import RegistroLetture
+    registry = RegistroLetture(tmp_path / "letture.db")
     service = LegalDocumentIngestionService(
         repository,
         cases
@@ -44,6 +46,7 @@ def _service(tmp_path: Path, cases: list[dict] | None = None) -> tuple[LegalDocu
             }
         ],
     )
+    service.reading_registry = registry
     return service, repository
 
 

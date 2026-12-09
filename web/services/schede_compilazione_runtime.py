@@ -21,10 +21,14 @@ def compilazione_per_modello(model_code: str, valori: dict[str, Any], fascicolo:
         return None
     try:
         from web.services.archivio_letture_runtime import fatti_fascicolo
+        from web.services.decorrenze_notifica_runtime import decorrenze_fascicolo
+        from web.services.registro_letture_runtime import registro_consultivo
 
-        fatti = fatti_fascicolo(fascicolo) if fascicolo is not None else []
+        with registro_consultivo():
+            fatti = fatti_fascicolo(fascicolo) if fascicolo is not None else []
+            decorrenze = decorrenze_fascicolo(fascicolo, fatti=fatti)
     except Exception:
-        logger.warning("Fatti letti non disponibili per la scheda %s: si usano solo i dati del gestionale", scheda["id"])
-        fatti = []
+        logger.exception("Fonti delle scadenze non disponibili per la scheda %s", scheda["id"])
+        raise
     documenti = [str(getattr(doc, "nome", "") or "") for doc in (getattr(fascicolo, "documenti", None) or [])]
-    return risolvi_scheda(scheda, valori, fatti=fatti, documenti=documenti)
+    return risolvi_scheda(scheda, valori, fatti=fatti, documenti=documenti, decorrenze_notifica=decorrenze)

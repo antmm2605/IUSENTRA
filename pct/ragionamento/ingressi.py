@@ -46,6 +46,9 @@ class FontiCausa:
     # data, testo) — per riconoscere il titolo esecutivo e il precetto citati da un fascicolo all'altro.
     collegati: list[dict[str, Any]] = field(default_factory=list)
 
+    # Decisioni professionali persistite, correlate alle prove SQL correnti per atto e destinatario.
+    decorrenze_notifica: list[dict[str, Any]] = field(default_factory=list)
+
     def impronta(self) -> str:
         """L'impronta delle fonti: se non cambia, il modello salvato resta valido."""
         dati = asdict(self)

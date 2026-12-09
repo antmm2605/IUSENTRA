@@ -282,12 +282,14 @@ def _collega_per_ruolo(repository: Any, message_id: str, fascicolo_id: str, *, f
 
 def verifica_notifiche(fascicolo_id: str) -> dict[str, Any]:
     """Riallinea i presidi notifica aperti alle prove già nel fascicolo."""
+    from pct.registro_letture.controller_modello import PrenotazionePersa
     from web.services.notification_presidia_fascicolo_reconciliation import reconcile_presidio_with_fascicolo_notification_proof
     from web.services.notification_presidia_runtime import build_notification_presidio_repository
 
     repo = build_notification_presidio_repository()
     esaminati = 0
     riallineati = 0
+    errori = []
     cursor = None
     presidi = []
     while True:
@@ -300,15 +302,20 @@ def verifica_notifiche(fascicolo_id: str) -> dict[str, Any]:
         esaminati += 1
         try:
             esito = reconcile_presidio_with_fascicolo_notification_proof(repo, voce.id, actor=ATTORE)
+            if esito.get("ok") is False:
+                errori.append({"presidio_id": voce.id, "codice": esito.get("reason") or "proof_unavailable"})
             if esito.get("changed"):
                 riallineati += 1
+        except PrenotazionePersa:
+            raise
         except Exception as exc:
+            errori.append({"presidio_id": voce.id, "codice": type(exc).__name__})
             logger.warning("Presidio notifiche: riallineamento non riuscito per %s: %s", voce.id, exc)
     if riallineati:
         from web.services.daily_plan_runtime import repository_for_current_request
 
         repository_for_current_request().mark_dirty("fascicolo", [fascicolo_id], reason="Evidenze del presidio notifiche aggiornate")
-    return {"esaminati": esaminati, "riallineati": riallineati}
+    return {"ok": not errori, "esaminati": esaminati, "riallineati": riallineati, "errori": errori}
 
 
 def _contesto_di_sistema(tenant_slug: str = "") -> dict[str, Any]:
@@ -417,6 +424,7 @@ def lacune_conoscenza_del_fascicolo(fascicolo: Any, scadenze: list[Any]) -> list
 def esegui_verifiche(app: Any, fascicolo_id: str, *, paths: dict[str, Any] | None = None, tenant_slug: str = "") -> dict[str, Any]:
     """Esegue tutte le verifiche nel contesto dell'app (e del tenant) e ne registra l'esito."""
     from flask import g
+    from pct.registro_letture.controller_modello import PrenotazionePersa, PresidiNonDisponibili
 
     fascicolo_id = _clean(fascicolo_id)
     paths = dict(paths or {})
@@ -457,7 +465,13 @@ def esegui_verifiche(app: Any, fascicolo_id: str, *, paths: dict[str, Any] | Non
         record["versione_verifiche"] = VERSIONE_VERIFICHE
         for nome, funzione in passi:
             try:
-                record["esiti"][nome] = funzione()
+                esito = funzione()
+                record["esiti"][nome] = esito
+                if isinstance(esito, dict) and (esito.get("ok") is False or esito.get("errore") or esito.get("errori")):
+                    raise PresidiNonDisponibili(f"Presidio {nome} non completato: " +
+                                                str(esito.get("errore") or esito.get("errori") or "consumer_non_disponibile")[:400])
+            except (PrenotazionePersa, PresidiNonDisponibili):
+                raise
             except Exception as exc:
                 logger.exception("Verifica automatica %s non completata per %s", nome, fascicolo_id)
                 record["errori"][nome] = str(exc)[:200]

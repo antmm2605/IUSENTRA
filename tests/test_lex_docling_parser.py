@@ -11,7 +11,7 @@ from lex.retrieval.document_parser_docling import (
     is_docling_enabled,
     parse_document_with_docling,
 )
-from lex.retrieval.documenti import search_document_sources
+from lex.retrieval.documenti import _docling_chunk_items, _extract_docling_result, _extract_text
 
 
 class FakeTable:
@@ -140,7 +140,7 @@ def test_chunking_accetta_chunk_gia_strutturati():
     assert fallback[0]["chunk_index"] == 1
 
 
-def test_documenti_source_usa_docling_quando_abilitato_e_citazioni_citabili(tmp_path, monkeypatch):
+def test_chunk_docling_gia_estratti_conservano_citazioni_pagina_sezione(tmp_path, monkeypatch):
     source = tmp_path / "atto.txt"
     source.write_text("Testo legacy", encoding="utf-8")
     doc = SimpleNamespace(
@@ -187,7 +187,8 @@ def test_documenti_source_usa_docling_quando_abilitato_e_citazioni_citabili(tmp_
     monkeypatch.setattr(web.helpers, "get_fascicoli", lambda: store)
     monkeypatch.setattr(documenti_module, "parse_document_with_docling", lambda *args, **kwargs: result)
 
-    items = search_document_sources("FASC-1", "pagamento", {})
+    items = _docling_chunk_items(doc=doc, nome=doc.nome, tipo="ATTO_GIUDIZIARIO",
+                                 result=result, pratica_id="FASC-1")
     chunk_item = next(item for item in items if item.source_type == "documento_chunk")
 
     assert chunk_item.metadata["parser"] == "docling"
@@ -201,7 +202,7 @@ def test_documenti_source_usa_docling_quando_abilitato_e_citazioni_citabili(tmp_
     assert citations[0].chunk_index == 1
 
 
-def test_documenti_source_fallback_legacy_se_docling_fallisce(tmp_path, monkeypatch):
+def test_parser_di_acquisizione_esplicito_distingue_errore_docling_e_testo_legacy(tmp_path, monkeypatch):
     source = tmp_path / "memo.txt"
     source.write_text("Testo estratto dal parser legacy.", encoding="utf-8")
     doc = SimpleNamespace(
@@ -228,13 +229,11 @@ def test_documenti_source_fallback_legacy_se_docling_fallisce(tmp_path, monkeypa
         lambda *args, **kwargs: (_ for _ in ()).throw(RuntimeError("docling non installato")),
     )
 
-    items = search_document_sources("FASC-1", "legacy", {})
-    document_item = next(item for item in items if item.source_type == "documento")
-
-    assert "Testo estratto dal parser legacy" in document_item.content
-    assert document_item.metadata["parser"] == "legacy"
-    assert document_item.metadata["docling_fallback"] is True
-    assert "docling non installato" in document_item.metadata["docling_error"]
+    # Parsing esplicito dell'acquisizione: la consultazione Lex non chiama questi lettori.
+    result, warning = _extract_docling_result(doc, tmp_path)
+    assert result is None
+    assert "docling non installato" in warning
+    assert "Testo estratto dal parser legacy" in _extract_text(doc, tmp_path)
 
 
 def test_feature_flag_docling_disattivato_di_default(monkeypatch):

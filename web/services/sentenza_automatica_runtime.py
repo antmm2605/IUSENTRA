@@ -214,31 +214,33 @@ def annulla_automatica(fascicolo: Any, proposta_id: str, *, utente: str = "") ->
     generata = next((parcelle[e] for e in automatica.get("eventi") or [] if e in parcelle), "")
     if generata:
         raise ValueError(f"Dal credito è già stata generata la parcella {generata}: annullala prima in Fatturazione.")
-    ora = _adesso()
-    economia = _economia()
-    if economia is not None:
-        repo, tenant_economia = economia
-        for evento_id in automatica.get("eventi") or []:
-            repo.aggiorna_evento_se(tenant_economia, evento_id, da_stato="confirmed", da_revisore=AUTORE, a_stato="to_review",
-                                    revisore="", nota={"kind": "annullamento_automatico", "da": utente, "il": ora})
-    ripristinato = False
-    if automatica.get("definito"):
-        gestore = get_fascicoli()
-        corrente = gestore.get(fascicolo_id)
-        if corrente is not None and _testo(getattr(corrente, "stato", "")).upper() == "DEFINITO":
-            precedente = _testo(automatica.get("stato_precedente")) or "IN_CORSO"
-            corrente.data_chiusura = _testo(automatica.get("data_chiusura_precedente"))
-            gestore.cambia_stato(fascicolo_id, StatoFascicolo(precedente), avvocato=utente or "avvocato",
-                                 note=f"Definizione automatica dalla sentenza{estremi_sentenza(lettura.esito.get('estremi') or {})} "
-                                      f"annullata dall'avvocato: ripristinato lo stato precedente. Fonte «{oggetto.nome}», SHA-256 {impronta}.")
-            ripristinato = True
-    esito = {k: v for k, v in (lettura.esito or {}).items() if k != "decisione"}
-    esito["automatica"] = {**automatica, "annullata": {"da": utente, "il": ora, "stato_ripristinato": ripristinato}}
-    registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE, versione=lettura.versione_lettore, esito=esito)
+    from web.services.sentenza_proposte_delivery import aggiorna_decisione, consegna_decisioni, decisione_in_corso
+
+    with decisione_in_corso(registro, tenant, fascicolo_id, lettura):
+        ora = _adesso()
+        economia = _economia()
+        if economia is not None:
+            repo, tenant_economia = economia
+            for evento_id in automatica.get("eventi") or []:
+                repo.aggiorna_evento_se(tenant_economia, evento_id, da_stato="confirmed", da_revisore=AUTORE, a_stato="to_review",
+                                        revisore="", nota={"kind": "annullamento_automatico", "da": utente, "il": ora})
+        ripristinato = False
+        if automatica.get("definito"):
+            gestore = get_fascicoli()
+            corrente = gestore.get(fascicolo_id)
+            if corrente is not None and _testo(getattr(corrente, "stato", "")).upper() == "DEFINITO":
+                precedente = _testo(automatica.get("stato_precedente")) or "IN_CORSO"
+                corrente.data_chiusura = _testo(automatica.get("data_chiusura_precedente"))
+                gestore.cambia_stato(fascicolo_id, StatoFascicolo(precedente), avvocato=utente or "avvocato",
+                                     note=f"Definizione automatica dalla sentenza{estremi_sentenza(lettura.esito.get('estremi') or {})} "
+                                          f"annullata dall'avvocato: ripristinato lo stato precedente. Fonte «{oggetto.nome}», SHA-256 {impronta}.")
+                ripristinato = True
+        esito = {k: v for k, v in (lettura.esito or {}).items() if k != "decisione"}
+        esito["automatica"] = {**automatica, "annullata": {"da": utente, "il": ora, "stato_ripristinato": ripristinato}}
+        aggiorna_decisione(registro, tenant, fascicolo_id, lettura, esito)
     decisione = {"esito": "annullata", "da": utente, "il": ora}
-    _dopo_decisione(fascicolo_id, registro, decisione, impronta,
-                    rationale="Annullamento dell'avvocato della registrazione automatica dalla sentenza")
-    return {"proposta": proposta_id, **decisione}
+    delivery = consegna_decisioni(registro, tenant, fascicolo_id, _dopo_decisione)
+    return {"proposta": proposta_id, **decisione, "consegna_in_attesa": bool(delivery["errori"])}
 
 
 def registrazioni_automatiche(fascicolo: Any, registro: Any, tenant: str, parcelle: dict[str, str]) -> list[dict[str, Any]]:

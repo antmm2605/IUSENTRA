@@ -220,10 +220,9 @@ def _impronta_contenuto_nota(document: Any, decrypt: Callable[[bytes], bytes] | 
     if contenuto and archivio and contenuto != archivio:
         return contenuto
     if impronte is not None and archivio:
-        try:
-            return str(impronte.nota(document) or "").strip().lower()
-        except Exception:
-            return ""
+        # Un registro indisponibile non equivale a un'impronta sconosciuta:
+        # la raccolta non può ripiegare sulla riapertura dell'originale.
+        return str(impronte.nota(document) or "").strip().lower()
     return ""
 
 
@@ -277,13 +276,15 @@ def source_from_fascicolo_document(
                 content = decrypt(content)
             size_bytes = len(content)
             sha256 = compute_sha256_bytes(content)
-            if impronte is not None and decrypt is not None:
-                try:
-                    impronte.impara(document, sha256, size_bytes)
-                except Exception:
-                    pass
-        except Exception:
+        except Exception as exc:
+            from pct.registro_letture.controller_modello import PrenotazionePersa
+            from .publication import system_failure
+            if isinstance(exc, PrenotazionePersa) or system_failure(exc):
+                raise
             content = None
+        if content is not None and impronte is not None and decrypt is not None:
+            # Il CAS del registro è esterno al fallback dei soli errori file.
+            impronte.impara(document, sha256, size_bytes)
     if not sha256 and content:
         sha256 = compute_sha256_bytes(content)
 

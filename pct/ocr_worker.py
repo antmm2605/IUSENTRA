@@ -10,10 +10,8 @@ from pathlib import Path
 from time import sleep
 from typing import Any
 
-from pct.ocr import estrai_testo as ocr_estrai_testo
-from pct.fascicoli import GestioneFascicoli
+from pct.ocr_reading import extract_complete as ocr_estrai_testo
 from pct.ocr_jobs import OCRJobStore, default_ocr_queue_db
-from pct.search_index import IndiceRicerca
 from web.services.document_crypto import decrypt_doc
 
 
@@ -26,59 +24,6 @@ def _queue_db_path(explicit: str = "") -> str:
         return explicit
     search_index = str(os.getenv("PCT_SEARCH_INDEX", "./search/index.db")).strip()
     return default_ocr_queue_db(search_index)
-
-
-def _mark_document_ocr_extracted(job) -> None:
-    db_path = str(os.getenv("PCT_FASCICOLI_DB", "")).strip()
-    if not db_path:
-        return
-    docs_dir = str(
-        os.getenv("PCT_FASCICOLI_DOCS", str(Path(db_path).resolve().parent / "documenti"))
-    ).strip()
-    archive_dir = str(
-        os.getenv("PCT_FASCICOLI_ARCH", str(Path(db_path).resolve().parent / "archivio"))
-    ).strip()
-    try:
-        GestioneFascicoli(
-            db_path=db_path,
-            documents_dir=docs_dir,
-            archive_dir=archive_dir,
-        ).segna_ocr_estratto(job.id_fasc, job.id_doc)
-    except Exception as exc:
-        logger.warning(
-            "OCR completato ma impossibile marcare il documento %s/%s sul fascicolo: %s",
-            job.id_fasc,
-            job.id_doc,
-            exc,
-        )
-
-
-def _registra_lettura_ocr(job, testo: str, *, stato: str, errore: str = "") -> None:
-    """Segna nel registro delle letture l'esito dell'OCR e verifica le date lette."""
-    registro_path = str(getattr(job, "registro_path", "") or "").strip()
-    if not registro_path:
-        return
-    try:
-        from pct.registro_letture import Oggetto, RegistroLetture
-        from pct.registro_letture.verifica import verifica_lettura
-        from pct.registro_letture.verifica_date import date_nel_testo
-
-        registro = RegistroLetture(registro_path)
-        tenant = str(getattr(job, "tenant_id", "") or "")
-        oggetto = registro.oggetto(tenant, job.id_fasc, "documento", job.id_doc)
-        if oggetto is None:
-            oggetto = Oggetto(tipo="documento", oggetto_id=job.id_doc, nome=job.nome_doc, sha256_archivio=job.hash_sha256)
-            registro.registra_inventario(tenant, job.id_fasc, [oggetto], tipi=())
-        esito = {"caratteri": len(testo), "errore": errore[:200]} if errore else {"caratteri": len(testo)}
-        if stato == "letto":
-            esito["date"] = date_nel_testo(testo)[:40]
-        registro.segna_letto(tenant, job.id_fasc, oggetto, "ocr", stato=stato, esito=esito)
-        if stato == "letto" and esito.get("date"):
-            anomalie = verifica_lettura({"date": esito["date"]}, {})
-            if anomalie:
-                registro.registra_anomalie(tenant, job.id_fasc, oggetto, "ocr", anomalie)
-    except Exception as exc:
-        logger.debug("Registro letture non aggiornato per il job OCR %s: %s", getattr(job, "id", ""), exc)
 
 
 def _alimenta_archivio(job, testo: str) -> None:
@@ -109,28 +54,22 @@ def _process_job(store: OCRJobStore, worker_id: str, stop_event: threading.Event
             stop_event.wait(1.0)
 
 
-def _lavora_un_job(store: OCRJobStore, worker_id: str) -> None:
+def _lavora_un_job(store: OCRJobStore, worker_id: str, *, app=None) -> None:
+    from pct.ocr_job_lease import fail_owned
+    from pct.ocr_reading import process
+    from web.services.ocr_job_context import job_context
+
     job = store.claim_next(worker_id=worker_id)
     if job is None:
         return
     try:
-        idx = IndiceRicerca(index_path=job.index_path)
-        testo = idx.get_ocr_cache(job.hash_sha256)
-        if testo is None:
-            raw = Path(job.percorso).read_bytes()
-            decifrato = decrypt_doc(raw)
-            testo = ocr_estrai_testo(decifrato, job.nome_doc)
-            idx.set_ocr_cache(job.hash_sha256, testo)
-        if testo:
-            idx.indicizza_documento(job.id_fasc, job.id_doc, job.nome_doc, testo, job.tipo_doc)
-            _mark_document_ocr_extracted(job)
-        _registra_lettura_ocr(job, testo or "", stato="letto" if testo else "non_leggibile")
-        _alimenta_archivio(job, testo or "")
-        store.complete(job.id)
+        with job_context(job, app=app) as source:
+            process(store, job, source, extract=ocr_estrai_testo, decrypt=decrypt_doc)
     except Exception as exc:
-        logger.warning("Errore OCR su job %s (%s/%s): %s", job.id, job.id_fasc, job.id_doc, exc)
-        _registra_lettura_ocr(job, "", stato="errore", errore=str(exc))
-        store.fail(job.id, str(exc))
+        # La coda registra l'errore soltanto se il tentativo è ancora suo.
+        # Nessuna ricevuta negativa o cache viene pubblicata dopo un token perso.
+        logger.warning("OCR non concluso per job %s: %s", job.id, type(exc).__name__)
+        fail_owned(store, job, str(exc))
 
 
 def serve_ocr_worker(*, stop_event: threading.Event | None = None, queue_db_path: str | None = None) -> int:

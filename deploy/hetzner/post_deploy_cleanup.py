@@ -20,7 +20,10 @@ from pathlib import Path
 
 SOURCE_FILES = ("pct/__init__.py", "pct/global_search/repository.py", "pct/global_search/service.py",
                 "pct/global_search/permissions.py", "lex/http_ricerca_studio.py",
-                "deploy/hetzner/post_deploy_cleanup.py", "deploy/hetzner/cleanup_build_cache.py")
+                "deploy/hetzner/post_deploy_cleanup.py", "deploy/hetzner/cleanup_build_cache.py",
+                "pct/ocr_worker.py", "pct/scheduler_worker.py", "pct/registro_letture/repository.py",
+                "web/services/archivio_letture_runtime.py")
+SERVICES = ("app", "static-assets", "scheduler-worker", "ocr-worker")
 
 
 class CleanupError(RuntimeError):
@@ -67,41 +70,56 @@ def runtime(repo, expected):
     require(command(["git", "-C", str(repo), "rev-parse", "HEAD"]) == expected,
             "repository_sha_mismatch")
     image = "iusentra-app:" + expected
-    result, refs = {}, []
+    result, refs = {}, {}
     template = ('{"image":{{json .Config.Image}},"id":{{json .Image}},'
                 '"running":{{json .State.Running}},"health":'
                 '{{if .State.Health}}{{json .State.Health.Status}}{{else}}"missing"{{end}}}')
-    for service in ("app", "static-assets"):
+    for service in SERVICES:
         ids = container_ids(service)
         require(len(ids) == 1, "container_count:" + service)
         info = json.loads(command(["docker", "inspect", ids[0], "--format", template]))
         require(isinstance(info, dict) and isinstance(info.get("id"), str)
                 and re.fullmatch(r"sha256:[0-9a-f]{64}", info["id"]), "invalid_image_id")
-        require(info["image"] in (image, "iusentra-app", "iusentra-app:latest"), "container_image_mismatch:" + service)
+        # I fallback sono quelli del Compose versionato; nessuna immagine
+        # omonima di un altro progetto o di un'altra revisione è ammessa.
+        native = "iusentra-" + service if service.endswith("-worker") else "iusentra-app"
+        require(info["image"] in (image, "iusentra-app", "iusentra-app:latest", native, native + ":latest"),
+                "container_image_mismatch:" + service)
         require(info["running"] is True and info["health"] == "healthy",
                 "container_unhealthy:" + service)
         result[service] = {"container_id": ids[0], "image_id": info["id"], "health": "healthy"}
-        refs.append(info["image"])
-    image_id = result["app"]["image_id"]
-    require(image_id == result["static-assets"]["image_id"], "container_image_id_mismatch")
-    labels = json.loads(command(["docker", "image", "inspect", image_id, "--format", "{{json .Config.Labels}}"] ))
-    require(isinstance(labels, dict) and labels.get("org.opencontainers.image.revision") in (None, "", expected),
-            "image_revision_mismatch")
-    if all(ref == image for ref in refs):
-        require(command(["docker", "image", "inspect", image, "--format", "{{.Id}}"] ) == image_id,
-                "image_tag_id_mismatch")
-        result["verification_method"] = "sha_tag"
-    else:
-        version = re.search(r'^__version__ = "([0-9.]+)"$', (repo / "pct/__init__.py").read_text(), re.MULTILINE)
-        require(version is not None and labels.get("org.opencontainers.image.version") == version[1],
-                "image_version_mismatch")
-        command(["git", "-C", str(repo), "diff", "--exit-code", "HEAD", "--", *SOURCE_FILES])
-        hashes = {name: hashlib.sha256(safe_path(repo / name).read_bytes()).hexdigest() for name in SOURCE_FILES}
+        refs[service] = info["image"]
+    require(result["app"]["image_id"] == result["static-assets"]["image_id"],
+            "container_image_id_mismatch")
+    tagged_id, hashes, version = None, None, None
+    source_services = []
+    for service in SERVICES:
+        image_id = result[service]["image_id"]
+        labels = json.loads(command(["docker", "image", "inspect", image_id, "--format", "{{json .Config.Labels}}"]))
+        require(isinstance(labels, dict) and labels.get("org.opencontainers.image.revision") in (None, "", expected),
+                "image_revision_mismatch:" + service)
+        if refs[service] == image:
+            if tagged_id is None:
+                tagged_id = command(["docker", "image", "inspect", image, "--format", "{{.Id}}"])
+            require(tagged_id == image_id, "image_tag_id_mismatch:" + service)
+            result[service]["verification_method"] = "sha_tag"
+            continue
+        if hashes is None:
+            match = re.search(r'^__version__ = "([0-9.]+)"$', (repo / "pct/__init__.py").read_text(), re.MULTILINE)
+            require(match is not None, "image_version_mismatch")
+            version = match[1]
+            command(["git", "-C", str(repo), "diff", "--exit-code", "HEAD", "--", *SOURCE_FILES])
+            hashes = {name: hashlib.sha256(safe_path(repo / name).read_bytes()).hexdigest() for name in SOURCE_FILES}
+        require(labels.get("org.opencontainers.image.version") == version, "image_version_mismatch:" + service)
         probe = ("import hashlib,json,pathlib;print(json.dumps({p:hashlib.sha256((pathlib.Path('/app')/p).read_bytes()).hexdigest() "
                  "for p in " + repr(SOURCE_FILES) + "}))")
-        observed = json.loads(command(["docker", "exec", result["app"]["container_id"], "python", "-c", probe]))
-        require(observed == hashes, "container_source_mismatch")
-        result.update(verification_method="compose_source_hashes", version=version[1], source_hashes=hashes)
+        observed = json.loads(command(["docker", "exec", result[service]["container_id"], "python", "-c", probe]))
+        require(observed == hashes, "container_source_mismatch:" + service)
+        result[service]["verification_method"] = "compose_source_hashes"
+        source_services.append(service)
+    result["verification_method"] = "compose_source_hashes" if source_services else "sha_tag"
+    if source_services:
+        result.update(version=version, source_hashes=hashes, source_services=source_services)
     return result
 
 

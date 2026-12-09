@@ -52,9 +52,14 @@ class Docker:
         self.repo = repo
         self.calls = []
         self.head = SHA
-        self.health = {"app": "healthy", "static-assets": "healthy"}
-        self.images = {"app": "iusentra-app:" + SHA, "static-assets": "iusentra-app:" + SHA}
-        self.image_ids = {"app": IMAGE_ID, "static-assets": IMAGE_ID}
+        services = ("app", "static-assets", "scheduler-worker", "ocr-worker")
+        self.health = dict.fromkeys(services, "healthy")
+        self.images = dict.fromkeys(services, "iusentra-app:" + SHA)
+        self.image_ids = dict.fromkeys(services, IMAGE_ID)
+        self.absent = set()
+        self.duplicate = set()
+        self.labels_by_image = {}
+        self.source_mismatch_services = set()
         self.running = True
         self.cache = []
         self.cache_error = False
@@ -90,11 +95,11 @@ class Docker:
             return "Cache non attribuita conservata.\nPulizia immagini IUSENTRA: rimosse=1, conservate=2"
         if args[:3] == ["docker", "image", "inspect"]:
             if args[-1] == "{{json .Config.Labels}}":
-                return json.dumps(self.labels)
+                return json.dumps(self.labels_by_image.get(args[3], self.labels))
             return IMAGE_ID
         if args[:2] == ["docker", "exec"]:
             hashes = {name: hashlib.sha256((self.repo / name).read_bytes()).hexdigest() for name in cleanup.SOURCE_FILES}
-            if self.source_mismatch:
+            if self.source_mismatch or args[2] in self.source_mismatch_services:
                 hashes[cleanup.SOURCE_FILES[0]] = "c" * 64
             return json.dumps(hashes)
         if args[:3] == ["docker", "buildx", "du"]:
@@ -105,6 +110,10 @@ class Docker:
             return "current\n" if self.removed else "current\nobsolete\n"
         if args[:2] == ["docker", "ps"]:
             service = args[-1].split("=")[-1]
+            if service in self.absent:
+                return ""
+            if service in self.duplicate:
+                return service + "\n" + service + "-duplicate"
             return "translation" if service == "translation" and self.translation else "" if service == "translation" else service
         if args[:2] == ["docker", "inspect"]:
             service = args[2]
@@ -261,7 +270,7 @@ def test_release_or_health_mismatch_never_deletes(repository, docker, problem):
 
 
 def test_compose_uses_version_and_source_provenance(repository, docker):
-    docker.images = {"app": "iusentra-app", "static-assets": "iusentra-app:latest"}
+    docker.images.update({"app": "iusentra-app", "static-assets": "iusentra-app:latest"})
     result = cleanup.cleanup(repository, SHA)
     assert result["ok"]
     assert result["runtime_before"]["verification_method"] == "compose_source_hashes"
@@ -271,7 +280,7 @@ def test_compose_uses_version_and_source_provenance(repository, docker):
 
 @pytest.mark.parametrize("problem", ["version", "revision", "source", "dirty", "malformed_labels"])
 def test_compose_mismatch_blocks_every_deletion(repository, docker, problem):
-    docker.images = {"app": "iusentra-app", "static-assets": "iusentra-app"}
+    docker.images.update({"app": "iusentra-app", "static-assets": "iusentra-app"})
     if problem == "version":
         docker.labels["org.opencontainers.image.version"] = "0.0.0"
     elif problem == "revision":
@@ -593,3 +602,72 @@ def test_deploy_preserves_unverified_snapshot_and_receipt_remains_incomplete(rep
     assert report["backup"]["temporary_snapshot"] == ("absent" if kind == "absent" else "retained_unverified")
     assert os.path.lexists(temporary) is (kind != "absent")
     assert original.read_bytes() == b"synthetic original backup"
+
+
+@pytest.mark.parametrize("service", ["scheduler-worker", "ocr-worker"])
+@pytest.mark.parametrize("problem,code", [
+    ("missing", "container_count"), ("duplicate", "container_count"),
+    ("unhealthy", "container_unhealthy"), ("starting", "container_unhealthy"),
+    ("other_sha", "container_image_mismatch"), ("same_tag_other_id", "image_tag_id_mismatch"),
+])
+def test_every_worker_must_match_the_release_before_cleanup(repository, docker, service, problem, code):
+    if problem == "missing":
+        docker.absent.add(service)
+    elif problem == "duplicate":
+        docker.duplicate.add(service)
+    elif problem in ("unhealthy", "starting"):
+        docker.health[service] = problem
+    elif problem == "other_sha":
+        docker.images[service] = "iusentra-app:" + "c" * 40
+    else:
+        docker.image_ids[service] = "sha256:" + "c" * 64
+    manifest = manifest_path(repository)
+    before = manifest.read_bytes(), manifest.stat().st_mtime_ns
+    result = cleanup.cleanup(repository, SHA)
+    assert not result["ok"] and not result["cleanup_attempted"]
+    assert result["errors"] == [code + ":" + service]
+    assert not docker.removed and not any("prune" in args for args, _ in docker.calls)
+    assert (manifest.read_bytes(), manifest.stat().st_mtime_ns) == before
+
+
+def compose_workers(docker):
+    for service, digest in (("scheduler-worker", "c"), ("ocr-worker", "d")):
+        docker.images[service] = "iusentra-" + service
+        docker.image_ids[service] = "sha256:" + digest * 64
+
+
+def test_native_compose_worker_tags_are_verified_inside_each_container(repository, docker):
+    import yaml
+
+    compose = yaml.safe_load((SOURCE.parent / "docker-compose.hetzner.yml").read_text())["services"]
+    compose_workers(docker)
+    result = cleanup.cleanup(repository, SHA)
+    assert result["ok"] and result["runtime_before"] == result["runtime_after"]
+    for service in ("app", "static-assets", "scheduler-worker", "ocr-worker"):
+        assert compose[service]["healthcheck"]["test"]
+        assert result["runtime_before"][service]["health"] == "healthy"
+    for service in ("scheduler-worker", "ocr-worker"):
+        assert compose[service]["image"] == "${IUSENTRA_APP_IMAGE:-iusentra-" + service + "}"
+        assert result["runtime_before"][service]["verification_method"] == "compose_source_hashes"
+        assert any(args[:3] == ["docker", "exec", service] for args, _ in docker.calls)
+    assert set(result["runtime_before"]["source_services"]) == {"scheduler-worker", "ocr-worker"}
+    assert {"pct/ocr_worker.py", "pct/scheduler_worker.py", "pct/registro_letture/repository.py",
+            "web/services/archivio_letture_runtime.py"} <= set(result["runtime_before"]["source_hashes"])
+
+
+@pytest.mark.parametrize("service", ["scheduler-worker", "ocr-worker"])
+@pytest.mark.parametrize("problem,code", [
+    ("source", "container_source_mismatch"), ("revision", "image_revision_mismatch"),
+    ("version", "image_version_mismatch"),
+])
+def test_native_worker_provenance_cannot_hide_behind_healthy_app(repository, docker, service, problem, code):
+    compose_workers(docker)
+    if problem == "source":
+        docker.source_mismatch_services.add(service)
+    else:
+        labels = dict(docker.labels)
+        labels["org.opencontainers.image." + problem] = "0.0.0" if problem == "version" else "c" * 40
+        docker.labels_by_image[docker.image_ids[service]] = labels
+    result = cleanup.cleanup(repository, SHA)
+    assert not result["ok"] and not result["cleanup_attempted"] and not docker.removed
+    assert result["errors"] == [code + ":" + service]

@@ -13473,6 +13473,7 @@ class _Handler(BaseHTTPRequestHandler):
             "ok": True,
             "versione":          VERSION,
             "ordinary_email": True,
+            "pec_send_evidence_v1": True,
             "piattaforma":       sys.platform,
             "libreria":          lib,
             "libreria_presente": lib is not None,

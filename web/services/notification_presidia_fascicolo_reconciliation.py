@@ -1,9 +1,11 @@
 from __future__ import annotations
 
 from hashlib import sha256
+from web.services.archivio_letture_controller import pubblicazione_derivata
 from typing import Any
 
-from pct.pec_notification_presidio.models import PresidioStatus
+from pct.pec_notification_presidio.models import PresidioStatus, ReceiptKind, canonical_json
+from pct.registro_letture.controller_modello import PrenotazionePersa
 
 
 _PROOF_RECONCILIABLE_STATUSES = {
@@ -21,6 +23,7 @@ _PROOF_RECONCILIABLE_STATUSES = {
     PresidioStatus.RAC_RECEIVED.value,
     PresidioStatus.PARTIAL_DELIVERY.value,
     PresidioStatus.DELIVERY_COMPLETE.value,
+    PresidioStatus.DELIVERY_FAILED.value,
     PresidioStatus.PROOF_TO_DEPOSIT.value,
     PresidioStatus.LEGACY_REVIEW_REQUIRED.value,
 }
@@ -104,92 +107,134 @@ def _rettifica_fonte_di_altro_ruolo(repo, audit, row, documents, recipients, act
     return bool(result.inserted)
 
 
+def _proof_audit(repo):
+    from pct.pec_pipeline import PecAuditRepository
+    from web.services.notification_presidia_runtime import _tenant_id
+    from web.services.tenant_paths import tenant_data_path
+
+    if str(repo.tenant_id) != _tenant_id():
+        raise PermissionError("Tenant del presidio diverso dal contesto corrente")
+    return PecAuditRepository(
+        repo.db_path, tenant_id=repo.tenant_id, read_only=True,
+        fascicoli_db_path=tenant_data_path("FASCICOLI_DB", require_tenant=True))
+
+
+def _append_saved_evidence(repo, presidio_id, event):
+    receipts = [("rac", event["rac"])]
+    if event["state"] == "consegnato":
+        receipts.append(("rdac", event["delivery"]))
+    else:
+        receipts.extend((str(item.get("tipo") or "receipt"), item)
+                        for item in event["delivery"].get("ricevute") or [])
+    for kind, receipt in receipts:
+        reference = str(receipt.get("riferimento") or "")
+        digest = str(receipt.get("sha256") or "")
+        if not reference or not digest:
+            continue
+        repo.append_evidence(presidio_id, {
+            "recipient_id": event["recipient_id"], "evidence_type": kind,
+            "evidence_key": f"verified:{event['original_message_id']}:{event['recipient_id']}:{kind}:{digest}",
+            "source_type": "verified_historic_receipt", "source_id": reference,
+            "message_id": str(receipt.get("ricevuta_message_id") or ""),
+            "eml_sha256": digest, "confidence": 1.0,
+            "text_excerpt": "Ricevuta del gestore verificata per questo invio e destinatario.",
+        })
+
+
 def reconcile_presidio_with_fascicolo_notification_proof(
-    repo: Any,
-    presidio_id: str,
-    *,
-    actor: str,
+    repo: Any, presidio_id: str, *, actor: str,
     idempotency_prefix: str = "fascicolo-proof-deposited",
 ) -> dict[str, Any]:
-    """Allinea il presidio avanzato alla prova notifica già presente nel fascicolo."""
-
+    """Comando di riconciliazione SQL; la consultazione non lo esegue."""
+    from pct.pec_notification_presidio.fascicolo_proof import proof_from_records
+    from pct.pec_notification_presidio.reconciler import PecNotificationReconciler
     from web.services.notification_presidia_payloads import _detail_rows
-    from web.services.pec_pipeline_runtime import repository_for_current_request
+    from web.services.notification_presidia_proof_source import saved_proof_source
+    from web.services.notification_presidia_saved_proof import proof_deposit_ids, select_saved_proof
 
     row, documents, recipients = _detail_rows(repo, presidio_id)
     current_status = str(row.get("status") or "")
-    if current_status == PresidioStatus.PROOF_DEPOSITED.value:
+    if current_status == PresidioStatus.PROOF_DEPOSITED:
         return {"ok": True, "changed": False, "status": current_status, "reason": "already_proof_deposited"}
     if current_status not in _PROOF_RECONCILIABLE_STATUSES:
         return {"ok": True, "changed": False, "status": current_status, "reason": "status_not_reconciliable"}
-
-    fascicolo_id = str(row.get("fascicolo_id") or "").strip()
+    fascicolo_id = str(row.get("fascicolo_id") or "")
     if not fascicolo_id:
         return {"ok": True, "changed": False, "status": current_status, "reason": "missing_fascicolo_id"}
-
     try:
-        audit = repository_for_current_request()
-        if _rettifica_fonte_di_altro_ruolo(repo, audit, row, documents, recipients, str(actor or "sistema")):
-            return {"ok": True, "changed": True, "status": "CANCELLED", "reason": "another_docket"}
-        proof = audit._notification_complete_proof_from_fascicolo(
-            fascicolo_id=fascicolo_id,
-            source_effective_at=row.get("source_effective_at"),
-            source_message_id=str(row.get("source_message_id") or ""),
-            candidate_documents=documents,
-            candidate_recipients=[{**recipient, "required": bool(recipient["required"])} for recipient in recipients],
-            require_deposit=True,
-        )
+        audit = _proof_audit(repo)
+        with pubblicazione_derivata():
+            if _rettifica_fonte_di_altro_ruolo(repo, audit, row, documents, recipients, actor or "sistema"):
+                return {"ok": True, "changed": True, "status": "CANCELLED", "reason": "another_docket"}
+        source = saved_proof_source(audit, fascicolo_id)
+        selected = select_saved_proof(row, documents, recipients, source["shipments"])
+    except PrenotazionePersa:
+        raise
     except Exception as exc:
-        return {
-            "ok": False,
-            "changed": False,
-            "status": current_status,
-            "reason": "fascicolo_relata_unavailable",
-            "error": str(exc),
-        }
+        return {"ok": False, "changed": False, "status": current_status,
+                "reason": getattr(exc, "codice", "fascicolo_proof_unavailable"),
+                "error": type(exc).__name__}
 
-    deposit_ids = proof.get("proof_deposit_ids") or []
-    if not proof.get("complete_proof") or not deposit_ids:
-        return {
-            "ok": True,
-            "changed": False,
-            "status": current_status,
-            "reason": "specific_notification_without_deposited_proof",
-        }
+    changed = False
+    with pubblicazione_derivata(), repo.atomic() as conn:
+        fresh = repo._presidio_row(conn, presidio_id, lock=True)
+        if str(fresh["status"]) != current_status:
+            return {"ok": True, "changed": False, "status": str(fresh["status"]),
+                    "reason": "presidio_changed_during_proof_read"}
+        # Rilegge anche i destinatari sotto il lock: un nuovo SENT non è sovrascritto.
+        _, current_documents, current_recipients = _detail_rows(repo, presidio_id)
+        if documents != current_documents:
+            return {"ok": True, "changed": False, "status": current_status, "reason": "act_changed_during_proof_read"}
+        selected = select_saved_proof(fresh, current_documents, current_recipients, source["shipments"])
+        for event in selected["events"]:
+            result = repo.apply_saved_recipient_proof(event)
+            changed = changed or bool(result.get("changed"))
+            _append_saved_evidence(repo, presidio_id, event)
+        target = PecNotificationReconciler._aggregate_target(repo.recipient_counts(presidio_id))
+        if target is not None and current_status not in {target.value, "PROOF_TO_DEPOSIT"}:
+            signature = sha256(canonical_json(selected["events"]).encode()).hexdigest()[:32]
+            transition = repo.transition(
+                presidio_id, target, actor=actor or "sistema",
+                reason="Riconciliazione delle ricevute verificate per singolo destinatario e tentativo.",
+                evidence={"source": "verified_historic_receipts", "signature": signature},
+                idempotency_key=f"historic:{signature}:{target.value}", expected_status=current_status)
+            changed = changed or transition.inserted
+            current_status = target.value
+        elif target == PresidioStatus.NEEDS_REVIEW and current_status == "PROOF_TO_DEPOSIT":
+            transition = repo.transition(
+                presidio_id, target, actor=actor or "sistema",
+                reason="Ricevute discordanti dello stesso invio: occorre verificare il singolo destinatario.",
+                evidence={"source": "verified_historic_receipts"},
+                idempotency_key="historic:conflicting-receipts", expected_status=current_status)
+            changed = changed or transition.inserted
+            current_status = target.value
+        if target != PresidioStatus.DELIVERY_COMPLETE:
+            return {"ok": True, "changed": changed, "status": current_status, "reason": selected["reason"]}
 
-    signature = sha256("|".join((str(proof["notification_id"]), *deposit_ids)).encode()).hexdigest()[:24]
-    evidence_key = f"{idempotency_prefix}:{fascicolo_id}:{signature}"
-    system_notification = "La prova della stessa notifica è già depositata nel fascicolo."
-    repo.append_evidence(
-        presidio_id,
-        {
-            "evidence_key": evidence_key,
-            "evidence_type": "document",
-            "source_type": "fascicolo",
-            "source_id": deposit_ids[0],
-            "text_excerpt": system_notification,
-            "source_locator": f"/fascicoli/{fascicolo_id}/documenti/{deposit_ids[0]}/visualizza",
-            "confidence": 1.0,
-        },
-    )
-    transition = repo.transition(
-        presidio_id,
-        PresidioStatus.PROOF_DEPOSITED,
-        actor=str(actor or "sistema"),
-        reason="Prova notifica già depositata nel fascicolo: nessuna nuova relata da preparare.",
-        evidence={
-            "source": "fascicolo_notification_relata",
-            "fascicolo_id": fascicolo_id,
-            "notification_id": proof["notification_id"],
-            "proof_deposit_document_ids": deposit_ids,
-            "act_binding": proof["act_binding"],
-        },
-        idempotency_key=evidence_key,
-        expected_status=current_status,
-    )
-    return {
-        "ok": True,
-        "changed": bool(getattr(transition, "inserted", False)),
-        "status": PresidioStatus.PROOF_DEPOSITED.value,
-        "reason": "proof_deposited_from_fascicolo",
-    }
+        deposit_ids = proof_deposit_ids(source["documents"], selected["events"]) if selected["complete"] else []
+        if not deposit_ids:
+            # Percorso nativo: ricevute già riconciliate e deposito della stessa notifica.
+            native = proof_from_records(
+                source["documents"], source["activities"],
+                source_effective_at=fresh.get("source_effective_at"),
+                source_message_id=str(fresh.get("source_message_id") or ""),
+                candidate_documents=current_documents, candidate_recipients=current_recipients,
+                require_deposit=True)
+            deposit_ids = native.get("proof_deposit_ids") or []
+        next_status = (PresidioStatus.PROOF_DEPOSITED if deposit_ids else
+                       PresidioStatus.PROOF_TO_DEPOSIT if bool(fresh.get("proof_deposit_required")) else
+                       PresidioStatus.DELIVERY_COMPLETE)
+        if current_status != next_status.value:
+            signature = sha256(canonical_json([presidio_id, deposit_ids, selected["events"]]).encode()).hexdigest()[:32]
+            transition = repo.transition(
+                presidio_id, next_status, actor=actor or "sistema",
+                reason=("Prova della stessa notifica già depositata." if deposit_ids else
+                        "Notifica eseguita: resta da depositare la prova."),
+                evidence={"source": "fascicolo_notification_relata",
+                          "proof_deposit_document_ids": deposit_ids},
+                idempotency_key=f"{idempotency_prefix}:{signature}:{next_status.value}",
+                expected_status=current_status)
+            changed = changed or transition.inserted
+            current_status = next_status.value
+    return {"ok": True, "changed": changed, "status": current_status,
+            "reason": "proof_deposited_from_fascicolo" if deposit_ids else "delivery_complete_proof_pending"}

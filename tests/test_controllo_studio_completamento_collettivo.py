@@ -383,3 +383,139 @@ def test_lex_priorita_marca_le_pec_nella_casella_primaria(monkeypatch, db, tmp_p
         assert "PEC segnata come letta" in priorita_studio_http_payload(singola)["answer"]
         assert archivio.load()["fuori"]["stato"] == "LETTA"
         assert [evento[0] for evento in audit] == ["controllo_studio.pec_lette", "pec.letta"]
+
+
+def test_scadenza_storica_ha_revisione_stabile_senza_inventare_creata_il(monkeypatch):
+    from datetime import datetime, timedelta
+
+    import pct.scadenziario as scadenziario
+    from web.services.scadenza_data_manuale import revisione_scadenza
+
+    orologio = [datetime(2026, 12, 9, 12, 0, 0)]
+    monkeypatch.setattr(scadenziario, "_adesso_roma", lambda: orologio[0])
+    payload = {"id": "storica", "data_scadenza": "2020-01-01", "stato": "APERTO"}
+    prima = scadenziario.Scadenza.from_dict(payload)
+    orologio[0] += timedelta(seconds=2)
+    seconda = scadenziario.Scadenza.from_dict(payload)
+
+    assert prima.creata_il == seconda.creata_il == ""
+    assert revisione_scadenza(prima) == revisione_scadenza(seconda)
+    assert "creata_il" not in payload
+    for registrata in ("", None, "2024-07-03T09:12:00+02:00"):
+        storica = scadenziario.Scadenza.from_dict({**payload, "creata_il": registrata})
+        assert storica.creata_il == registrata
+    nuova = scadenziario.Scadenza(id="nuova")
+    assert nuova.creata_il == "2026-12-09T12:00:02"
+
+
+def test_lex_conferma_sql_stabile_quando_cambia_il_secondo(monkeypatch, db, tmp_path):
+    from datetime import datetime, timedelta
+
+    import pct.scadenziario as scadenziario
+    from lex.http_completa_scadenze import completa_scadenze_http_payload as lex
+
+    orologio = [datetime(2026, 12, 9, 12, 0, 0)]
+    monkeypatch.setattr(scadenziario, "_adesso_roma", lambda: orologio[0])
+    mirror = str(tmp_path / "scadenze.json")
+    caricamenti = []
+
+    def gestore():
+        caricamenti.append(True)
+        return scadenziario.GestioneScadenziario(mirror, studio_db=db)
+
+    monkeypatch.setattr("web.helpers.get_scadenziario", gestore)
+    monkeypatch.setattr("web.services.registro_letture_runtime.percorso_registro",
+                        lambda: str(tmp_path / "letture.json"))
+    for sid in ("legacy-a", "legacy-b"):
+        inserisci(db, sid, "2020-01-01")
+    inserisci(db, "futura", "2099-01-01")
+
+    def righe():
+        return [dict(r) for r in db.conn.execute("SELECT * FROM scadenze ORDER BY id")]
+
+    prima = righe()
+    app = Flask(__name__)
+    app.secret_key = "solo test"
+    audit, eventi = [], []
+    app.extensions["core_runtime"] = {
+        "audit": lambda *args, **kwargs: audit.append((args, kwargs)),
+        "sync_pubblica": lambda *args: eventi.append(args),
+    }
+
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(id="test", username="operatore", ha_permesso=lambda _: True)
+        assert "non è ancora scaduta" in lex("Completa le scadenze scadute ID legacy-a, futura")["answer"]
+        proposta = lex("Completa le scadenze ID legacy-a, legacy-b; nota Adempimento verificato")
+        prompt = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
+        assert righe() == prima and not audit and not eventi
+        orologio[0] += timedelta(seconds=2)
+
+        letture_prima = len(caricamenti)
+        g.utente_corrente.ha_permesso = lambda p: p != "scadenziario.scrivi"
+        assert "non consente di completare" in lex(prompt)["answer"]
+        assert len(caricamenti) == letture_prima
+        assert righe() == prima and not audit and not eventi
+        g.utente_corrente.ha_permesso = lambda _: True
+        assert "2 scadenze segnate come completate" in lex(prompt)["answer"]
+        assert len(audit) == 2 and eventi == [("modifica", "scadenze", "bulk")]
+        confermate = righe()
+        assert "conferma non è più valida" in lex(prompt)["answer"]
+        assert righe() == confermate and len(audit) == 2 and len(eventi) == 1
+
+    risultati = {r["id"]: r for r in confermate}
+    assert {sid: r["stato"] for sid, r in risultati.items()} == {
+        "legacy-a": "COMPLETATO", "legacy-b": "COMPLETATO", "futura": "APERTO",
+    }
+    assert risultati["futura"] == next(r for r in prima if r["id"] == "futura")
+    assert all("Adempimento verificato" in risultati[sid]["note"] for sid in ("legacy-a", "legacy-b"))
+
+
+@pytest.mark.parametrize("presente,valore", [
+    (False, None), (True, None), (True, ""), (True, "2023-06-12T08:15:00+02:00"),
+], ids=["solo-colonna-sql", "json-null", "json-vuoto", "json-data"])
+def test_data_creazione_sql_preservata_se_json_omette_la_chiave(db, tmp_path, presente, valore):
+    from pct.scadenziario import GestioneScadenziario
+
+    inserisci(db, "storica", "2020-01-01")
+    riga = dict(db.conn.execute("SELECT * FROM scadenze WHERE id = 'storica'").fetchone())
+    payload = json.loads(riga["dati_json"])
+    if presente:
+        payload["creata_il"] = valore
+    data_sql = "2024-07-03T09:12:00+02:00"
+    db.conn.execute("UPDATE scadenze SET creato_il = ?, dati_json = ? WHERE id = 'storica'",
+                    (data_sql, json.dumps(payload)))
+    db.conn.execute("COMMIT")
+    scritture = db.conn.total_changes
+    gestore = GestioneScadenziario(str(tmp_path / "scadenze.json"), studio_db=db)
+    attesa = valore if presente else data_sql
+    assert gestore.get("storica").creata_il == attesa
+    assert db.conn.total_changes == scritture
+    gestore.completa_selezionate(["storica"], note="Adempimento verificato")
+    confermata = dict(db.conn.execute("SELECT * FROM scadenze WHERE id = 'storica'").fetchone())
+    assert confermata["stato"] == "COMPLETATO"
+    assert confermata["creato_il"] == attesa
+    assert json.loads(confermata["dati_json"])["creata_il"] == attesa
+
+
+def test_bozze_sql_con_data_creazione_nulla_si_ordinano_senza_modificare_le_fonti(db, tmp_path):
+    from pct.scadenziario import GestioneScadenziario
+
+    for sid in ("con-data", "senza-data"):
+        inserisci(db, sid, "2099-01-01", "BOZZA")
+    data_nota = "2024-07-03T09:12:00+02:00"
+    db.conn.execute("UPDATE scadenze SET creato_il = ? WHERE id = 'con-data'", (data_nota,))
+    db.conn.execute("COMMIT")
+
+    def righe():
+        return [dict(r) for r in db.conn.execute("SELECT * FROM scadenze ORDER BY id")]
+
+    prima = righe()
+    scritture = db.conn.total_changes
+    mirror = str(tmp_path / "scadenze.json")
+    for _ in range(2):
+        gestore = GestioneScadenziario(mirror, studio_db=db)
+        assert gestore.get("senza-data").creata_il is None
+        assert gestore.get("con-data").creata_il == data_nota
+        assert [bozza.id for bozza in gestore.bozze()] == ["senza-data", "con-data"]
+        assert righe() == prima
+        assert db.conn.total_changes == scritture

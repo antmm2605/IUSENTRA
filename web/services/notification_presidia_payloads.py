@@ -282,6 +282,8 @@ def _parte_senza_invio(row: Mapping[str, Any]) -> bool:
 def _recipient_status_label(row: Mapping[str, Any]) -> str:
     if _parte_senza_invio(row):
         return "Parte del fascicolo"
+    if str(row.get("failure_reason") or "").startswith("ricevute_discordanti:"):
+        return "Ricevute discordanti: da verificare"
     delivery = str(row.get("delivery_status") or "pending")
     if delivery == "delivered":
         return "Consegnata"

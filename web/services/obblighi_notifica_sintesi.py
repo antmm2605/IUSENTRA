@@ -13,6 +13,8 @@ from datetime import datetime, timedelta, timezone
 from typing import Any, Iterable, Mapping
 
 from flask import g, has_request_context
+from pct.registro_letture.controller_modello import PrenotazionePersa, PresidiNonDisponibili
+from pct.registro_letture.pubblicazione import ha_evento_in_corso
 
 logger = logging.getLogger(__name__)
 
@@ -77,9 +79,13 @@ def salva(fascicolo_id: str, obblighi: Iterable[Mapping[str, Any]]) -> None:
 
             riferimento = riferimento_corrente(fid)
             if not riferimento:
+                if ha_evento_in_corso():
+                    raise PresidiNonDisponibili("Revisione degli obblighi non disponibile.")
                 return
             if riferimento != valutati[1]:
                 if impronta(fid) != valutati[2] or riferimento_corrente(fid) != riferimento:
+                    if ha_evento_in_corso():
+                        raise PresidiNonDisponibili("Fonti degli obblighi cambiate durante la valutazione.")
                     return  # una fonte è cambiata durante la valutazione
             esistente = _leggi_record(fid)
             if esistente and esistente.get("riferimento") == riferimento and _dettaglio(esistente) == obblighi:
@@ -89,7 +95,11 @@ def salva(fascicolo_id: str, obblighi: Iterable[Mapping[str, Any]]) -> None:
                               "calcolata_il": datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
                               **completo}, ensure_ascii=False)
         registro_corrente().payload_cache_set(tenant_corrente(), fid, CHIAVE, payload, expires_at=scade)
-    except Exception as exc:  # la sintesi è un'accelerazione: il calcolo resta valido anche senza
+    except PrenotazionePersa:
+        raise
+    except Exception as exc:
+        if ha_evento_in_corso():
+            raise PresidiNonDisponibili("Pubblicazione degli obblighi non completata.") from exc
         logger.debug("Sintesi degli obblighi di notifica non salvata per %s: %s", fascicolo_id, exc)
 
 
@@ -145,7 +155,11 @@ def _leggi_record(fascicolo_id: str) -> dict[str, Any] | None:
         grezzo = registro_corrente().payload_cache_get(tenant_corrente(), _testo(fascicolo_id), CHIAVE)
         record = json.loads(grezzo) if grezzo else None
         return record if isinstance(record, dict) else None
+    except PrenotazionePersa:
+        raise
     except Exception as exc:
+        if ha_evento_in_corso():
+            raise PresidiNonDisponibili("Risultato degli obblighi non consultabile.") from exc
         logger.debug("Obblighi di notifica non leggibili per %s: %s", fascicolo_id, exc)
         return None
 

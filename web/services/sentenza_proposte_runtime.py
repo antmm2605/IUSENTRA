@@ -1,8 +1,8 @@
 """Dalla sentenza: definizione del fascicolo e crediti liquidati, automatici solo se certi.
 
 Il lettore «proposta_definizione» del registro delle letture esamina, in
-sfondo e solo sui testi già salvati, i documenti nuovi o letti con una regola
-superata; se il testo è una sentenza del procedimento che decide la causa nel
+sfondo e solo sui testi già salvati, i documenti nuovi o modificati e i
+recuperi esplicitamente richiesti; se il testo è una sentenza del procedimento che decide la causa nel
 grado (art. 132 c.p.c.; art. 88 c.p.a.) e il credito delle spese si legge con
 certezza (`pct.sentenza_automatica`), registra credito e definizione con autore
 «automatico dalla sentenza» (`sentenza_automatica_runtime`), annullabili
@@ -62,7 +62,7 @@ def _catalogo(fascicolo_id: str) -> dict[str, tuple[str, str]]:
     try:
         from web.services.document_intelligence_runtime import build_document_ai_service, document_ai_tenant_id
 
-        righe = build_document_ai_service().repository.list_catalog_assignments(document_ai_tenant_id(), fascicolo_id)
+        righe = build_document_ai_service(read_only=True).repository.list_catalog_assignments(document_ai_tenant_id(), fascicolo_id)
     except Exception:
         return {}
     return {_testo(getattr(r, "document_id", "")): (_testo(getattr(r, "document_label", "")), _testo(getattr(r, "document_nature", "")))
@@ -92,24 +92,9 @@ def _estremi(testo: str) -> dict[str, str]:
 
 
 def _da_esaminare(registro: Any, tenant: str, fascicolo_id: str) -> list[Any]:
-    # La sentenza arriva spesso solo come allegato della PEC di cancelleria (art. 133 c.p.c.;
-    # art. 16, c. 4, D.L. 179/2012): fermarsi ai documenti del fascicolo la lasciava fuori.
-    nuovi = registro.da_leggere(tenant, fascicolo_id, LETTORE, tipi=TIPI_FONTE)
-    superati = registro.superati(tenant, fascicolo_id, LETTORE, versione=VERSIONE_PROPOSTA, tipi=TIPI_FONTE)
-    unici = {(o.tipo, o.oggetto_id, o.impronta): o for o in [*nuovi, *superati]}
-    # Una scansione chiusa «senza testo» si riesamina quando il motore documenti la rilegge dopo l'OCR: prima la
-    # sentenza scansionata restava per sempre fuori dalla definizione (collaudo della catena del 04/11/2026).
-    senza_testo = {(r.tipo, r.oggetto_id, r.sha256): r.letto_il for r in registro.letture(tenant, fascicolo_id, lettore=LETTORE)
-                   if r.stato == "non_leggibile" and "Testo del documento non disponibile" in _testo((r.esito or {}).get("motivo"))}
-    if senza_testo:
-        riletti = {(r.tipo, r.oggetto_id, r.sha256) for r in registro.letture(tenant, fascicolo_id, lettore="motore_documenti")
-                   if r.stato == "letto" and _testo(r.letto_il) > _testo(senza_testo.get((r.tipo, r.oggetto_id, r.sha256)) or "~")}
-        if riletti:
-            for oggetto in registro.oggetti(tenant, fascicolo_id):
-                chiave = (oggetto.tipo, oggetto.oggetto_id, oggetto.impronta)
-                if oggetto.presente and chiave in riletti:
-                    unici.setdefault(chiave, oggetto)
-    return list(unici.values())
+    # Nuove revisioni e recuperi negativi espliciti del controller. La sola
+    # versione delle regole non riavvia una fonte già letta positivamente.
+    return registro.da_leggere(tenant, fascicolo_id, LETTORE, tipi=TIPI_FONTE)
 
 
 def _passaggio_dispositivo(testo: str) -> str:
@@ -186,21 +171,29 @@ def esamina_oggetto(*, fascicolo: Any, oggetto: Any, documento: Any, testo: str,
 
 
 def aggiorna_proposte_definizione(fascicolo: Any, registro: Any, tenant: str, *, limite: int = 200) -> dict[str, int]:
-    """Lavoro di sfondo: esamina solo i documenti nuovi o letti con una regola superata."""
+    """Nuove fonti in SQL; le consegne mancanti riprendono dagli esiti già positivi."""
+    from pct.registro_letture.controller_modello import PrenotazionePersa, StatoPrenotazione
+    from pct.sentenza_economic_publication import revision
     from web.services.archivio_letture_runtime import testi_indice_archivio
+    from web.services.sentenza_proposte_delivery import consegna_decisioni
 
     fascicolo_id = _testo(getattr(fascicolo, "id", ""))
-    report = {"esaminati": 0, "proposte": 0, "automatiche": 0, "in_attesa_testo": 0, "errori": 0}
+    report = {"esaminati": 0, "proposte": 0, "automatiche": 0, "in_attesa_testo": 0,
+              "errori": 0, "consegne_riprese": 0, "non_leggibili": 0}
     if not fascicolo_id:
         return report
+    replay = consegna_decisioni(registro, tenant, fascicolo_id, _dopo_decisione)
+    report["consegne_riprese"] += replay["consegnate"]
+    report["errori"] += replay["errori"]
     pendenti = _da_esaminare(registro, tenant, fascicolo_id)
-    if not pendenti and registro.fascicolo_invariato(
-            tenant, fascicolo_id, LETTORE, VERSIONE_PROPOSTA, versione=VERSIONE_PROPOSTA):
-        return report  # non riscrive il riepilogo di un lettore già completo
-    precedenti = {(r.oggetto_id, r.sha256): r for r in registro.letture(tenant, fascicolo_id, lettore=LETTORE)}
+    oggetti = [o for o in registro.oggetti(tenant, fascicolo_id) if o.presente and o.tipo in TIPI_FONTE]
+    impronta = revision(sorted((o.tipo, o.oggetto_id, o.impronta) for o in oggetti))
+    if not pendenti and not report["errori"] and registro.fascicolo_invariato(
+            tenant, fascicolo_id, LETTORE, impronta):
+        return report
+    precedenti = {(r.tipo, r.oggetto_id, r.sha256): r for r in registro.letture(tenant, fascicolo_id, lettore=LETTORE)}
     if pendenti:
         documenti = {_testo(getattr(d, "id", "")): d for d in getattr(fascicolo, "documenti", []) or []}
-        # Un fascicolo già definito si esamina ancora: il credito certo della sentenza va registrato lo stesso.
         chiuso = _stato(fascicolo) == "ARCHIVIATO"
         con_documenti = any(o.tipo == "documento" for o in pendenti)
         testi = {} if chiuso or not con_documenti else testi_indice_archivio(fascicolo)
@@ -211,65 +204,75 @@ def aggiorna_proposte_definizione(fascicolo: Any, registro: Any, tenant: str, *,
                              for lettore in ("motore_documenti", "motore_pec")
                              for r in registro.letture(tenant, fascicolo_id, lettore=lettore)
                              if r.stato in {"letto", "non_leggibile"}}
-        # Senza testo ma con l'OCR ancora da fare: si aspetta il testo, non si chiude la fonte.
-        ocr_in_attesa = {(o.tipo, o.oggetto_id, o.impronta) for o in registro.da_leggere(tenant, fascicolo_id, "ocr", tipi=("documento",))}
+        ocr_in_attesa = {(o.tipo, o.oggetto_id, o.impronta)
+                        for o in registro.da_leggere(tenant, fascicolo_id, "ocr", tipi=("documento",))}
         for oggetto in pendenti[:max(1, int(limite))]:
-            pec = oggetto.tipo == "allegato_pec"
-            documento = allegati.get(oggetto.oggetto_id) if pec else documenti.get(oggetto.oggetto_id)
+            acquired = registro.prenota_lettura(tenant, fascicolo_id, oggetto, LETTORE)
+            if acquired.stato != StatoPrenotazione.ACQUISITA:
+                continue
             try:
-                if documento is None and not chiuso:
-                    motivo = "Allegato non più presente nelle PEC collegate." if pec else "Documento non più presente nel fascicolo."
-                    registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE, versione=VERSIONE_PROPOSTA, stato="non_leggibile",
-                                         esito={"pertinente": False, "motivo": motivo})
-                    continue
-                if chiuso:
-                    esito = {"pertinente": False, "proposta": False, "motivo": "Fascicolo archiviato."}
-                elif pec and _allegato_tecnico(oggetto.nome):
-                    esito = {"pertinente": False, "proposta": False, "motivo": "Allegato tecnico della PEC: non è un provvedimento."}
-                else:
-                    testo = _testo((documento or {}).get("ocr_text")) if pec else testi.get(oggetto.oggetto_id, "")
-                    esito = esamina_oggetto(fascicolo=fascicolo, oggetto=oggetto, documento=None if pec else documento,
-                                            testo=testo, catalogo=("", "") if pec else catalogo.get(oggetto.oggetto_id, ("", "")),
-                                            cliente=cliente)
-                if esito is None:
-                    if (oggetto.tipo, oggetto.oggetto_id, oggetto.impronta) in chiusi_dal_motore and (
-                            oggetto.tipo, oggetto.oggetto_id, oggetto.impronta) not in ocr_in_attesa:
-                        # Il motore documenti ha già chiuso la fonte senza un testo salvato: non resta «da leggere» per sempre.
-                        registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE, versione=VERSIONE_PROPOSTA, stato="non_leggibile",
-                                             esito={"pertinente": False, "motivo": "Testo del documento non disponibile."})
+                with registro.lettura_in_corso(acquired.prenotazione):
+                    pec = oggetto.tipo == "allegato_pec"
+                    documento = allegati.get(oggetto.oggetto_id) if pec else documenti.get(oggetto.oggetto_id)
+                    if documento is None and not chiuso:
+                        motivo = "Allegato non più presente nelle PEC collegate." if pec else "Documento non più presente nel fascicolo."
+                        registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE, versione=VERSIONE_PROPOSTA,
+                                             stato="non_leggibile", esito={"pertinente": False, "motivo": motivo})
+                        report["non_leggibili"] += 1
+                        continue
+                    if chiuso:
+                        esito = {"pertinente": False, "proposta": False, "motivo": "Fascicolo archiviato."}
+                    elif pec and _allegato_tecnico(oggetto.nome):
+                        esito = {"pertinente": False, "proposta": False, "motivo": "Allegato tecnico della PEC: non è un provvedimento."}
                     else:
-                        report["in_attesa_testo"] += 1
-                    continue
-                vecchia = precedenti.get((oggetto.oggetto_id, oggetto.impronta))
-                for chiave in ("decisione", "automatica"):
-                    if vecchia is not None and vecchia.esito.get(chiave):
-                        # Decisione dell'avvocato e registrazione automatica (anche annullata) restano con la regola nuova.
-                        esito[chiave] = vecchia.esito[chiave]
-                if isinstance(esito.get("automatica"), dict):
-                    from web.services.sentenza_automatica_runtime import correggi_data_definizione
-
-                    corretta = correggi_data_definizione(fascicolo_id, automatica=esito["automatica"], estremi=esito.get("estremi") or {})
-                    if corretta:
-                        esito["automatica"] = corretta
-                testo_fonte = _testo((documento or {}).get("ocr_text")) if pec else testi.get(oggetto.oggetto_id, "")
-                automatica = _registra_se_certa(fascicolo, oggetto, testo_fonte, esito)
-                registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE, versione=VERSIONE_PROPOSTA, esito=esito)
-                if automatica:
-                    _dopo_decisione(fascicolo_id, registro, esito["decisione"], oggetto.impronta,
-                                    rationale="Registrazione automatica dalla sentenza: identità e dispositivo certi; credito solo se certo")
-                report["esaminati"] += 1
-                report["automatiche"] += int(automatica)
-                report["proposte"] += int(bool(esito.get("proposta")) and not esito.get("decisione"))
+                        testo = _testo((documento or {}).get("ocr_text")) if pec else testi.get(oggetto.oggetto_id, "")
+                        esito = esamina_oggetto(
+                            fascicolo=fascicolo, oggetto=oggetto, documento=None if pec else documento,
+                            testo=testo, catalogo=("", "") if pec else catalogo.get(oggetto.oggetto_id, ("", "")), cliente=cliente)
+                    if esito is None:
+                        key = (oggetto.tipo, oggetto.oggetto_id, oggetto.impronta)
+                        if key in chiusi_dal_motore and key not in ocr_in_attesa:
+                            registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE, versione=VERSIONE_PROPOSTA,
+                                                 stato="non_leggibile",
+                                                 esito={"pertinente": False, "motivo": "Testo del documento non disponibile."})
+                            report["non_leggibili"] += 1
+                        else:
+                            registro.rilascia_lettura(acquired.prenotazione)
+                            report["in_attesa_testo"] += 1
+                        continue
+                    vecchia = precedenti.get((oggetto.tipo, oggetto.oggetto_id, oggetto.impronta))
+                    for chiave in ("decisione", "automatica"):
+                        if vecchia is not None and vecchia.esito.get(chiave):
+                            esito[chiave] = vecchia.esito[chiave]
+                    with registro.pubblicazione_lettura(acquired.prenotazione):
+                        testo_fonte = _testo((documento or {}).get("ocr_text")) if pec else testi.get(oggetto.oggetto_id, "")
+                        automatica = _registra_se_certa(fascicolo, oggetto, testo_fonte, esito)
+                        registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE, versione=VERSIONE_PROPOSTA, esito=esito)
+                        if esito.get("decisione"):
+                            registro.accoda_evento(tenant, fascicolo_id, presidi=True)
+                    report["esaminati"] += 1
+                    report["automatiche"] += int(automatica)
+                    report["proposte"] += int(bool(esito.get("proposta")) and not esito.get("decisione"))
+            except PrenotazionePersa:
+                raise
             except Exception as exc:
+                registro.rilascia_lettura(acquired.prenotazione)
                 report["errori"] += 1
                 logger.warning("Proposta di definizione non esaminata per %s/%s: %s", fascicolo_id, oggetto.oggetto_id, exc)
-    restano = len(pendenti) - report["esaminati"]
-    try:
-        registro.segna_fascicolo(tenant, fascicolo_id, LETTORE, impronta=VERSIONE_PROPOSTA, oggetti_totali=len(pendenti),
-                                 oggetti_letti=report["esaminati"], stato="completa" if restano <= 0 else "parziale",
-                                 versione=VERSIONE_PROPOSTA)
-    except Exception as exc:
-        logger.debug("Riga del lettore proposte non registrata per %s: %s", fascicolo_id, exc)
+        # Il claim della lettura è concluso: questi effetti hanno un proprio ack.
+        replay = consegna_decisioni(registro, tenant, fascicolo_id, _dopo_decisione)
+        report["consegne_riprese"] += replay["consegnate"]
+        report["errori"] += replay["errori"]
+    restano = len(_da_esaminare(registro, tenant, fascicolo_id))
+    current_keys = {(o.tipo, o.oggetto_id, o.impronta) for o in oggetti}
+    receipts = [r for r in registro.letture(tenant, fascicolo_id, lettore=LETTORE)
+                if (r.tipo, r.oggetto_id, r.sha256) in current_keys]
+    failed = sum(r.stato in {"errore", "non_leggibile"} for r in receipts)
+    registro.segna_fascicolo(
+        tenant, fascicolo_id, LETTORE, impronta=impronta, oggetti_totali=len(oggetti),
+        oggetti_letti=sum(r.stato == "letto" for r in receipts),
+        stato="errore" if report["errori"] or failed else "parziale" if restano else "completa",
+        versione=VERSIONE_PROPOSTA)
     return report
 
 
@@ -459,49 +462,55 @@ def decidi_definizione(fascicolo: Any, proposta_id: str, *, esito: str, utente: 
         raise ValueError("Proposta non più valida: il documento è cambiato o è stato rimosso.")
     if lettura.esito.get("decisione"):
         raise ValueError("Proposta già decisa.")
-    if esito == "conferma":
-        estremi = lettura.esito.get("estremi") or {}
-        numero = f" n. {estremi['numero']}{'/' + estremi['anno'] if estremi.get('anno') else ''}" if estremi.get("numero") else ""
-        norma = "art. 88 c.p.a." if lettura.esito.get("grado") == "amministrativo" else "art. 132 c.p.c."
-        prova = Prova(StatoFascicolo.DEFINITO, f"Sentenza{numero} confermata dall'avvocato come decisione della causa",
-                      f"documento «{_testo(oggetto.nome)}», SHA-256 {impronta}; {norma}", data=_testo(estremi.get("data")))
-        if not ammessa(getattr(fascicolo, "stato", ""), prova):
-            raise ValueError("Il fascicolo non può passare a «definito» dallo stato attuale.")
-        get_fascicoli().cambia_stato(fascicolo_id, StatoFascicolo.DEFINITO,
-                                     note=prova.nota() + " La definizione non attesta il passaggio in giudicato.",
-                                     avvocato=utente or "avvocato")
-    decisione = {"esito": "confermata" if esito == "conferma" else "respinta", "da": utente,
-                 "il": datetime.now(ROME_TZ).isoformat(timespec="seconds")}
-    registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE, versione=lettura.versione_lettore,
-                         esito={**lettura.esito, "decisione": decisione})
-    _dopo_decisione(fascicolo_id, registro, decisione, impronta)
-    return {"proposta": proposta_id, **decisione}
+    from web.services.sentenza_proposte_delivery import aggiorna_decisione, consegna_decisioni, decisione_in_corso
+
+    with decisione_in_corso(registro, tenant, fascicolo_id, lettura):
+        if esito == "conferma":
+            estremi = lettura.esito.get("estremi") or {}
+            numero = f" n. {estremi['numero']}{'/' + estremi['anno'] if estremi.get('anno') else ''}" if estremi.get("numero") else ""
+            norma = "art. 88 c.p.a." if lettura.esito.get("grado") == "amministrativo" else "art. 132 c.p.c."
+            prova = Prova(StatoFascicolo.DEFINITO, f"Sentenza{numero} confermata dall'avvocato come decisione della causa",
+                          f"documento «{_testo(oggetto.nome)}», SHA-256 {impronta}; {norma}", data=_testo(estremi.get("data")))
+            if not ammessa(getattr(fascicolo, "stato", ""), prova):
+                raise ValueError("Il fascicolo non può passare a «definito» dallo stato attuale.")
+            get_fascicoli().cambia_stato(fascicolo_id, StatoFascicolo.DEFINITO,
+                                         note=prova.nota() + " La definizione non attesta il passaggio in giudicato.",
+                                         avvocato=utente or "avvocato")
+        decisione = {"esito": "confermata" if esito == "conferma" else "respinta", "da": utente,
+                     "il": datetime.now(ROME_TZ).isoformat(timespec="seconds")}
+        aggiorna_decisione(registro, tenant, fascicolo_id, lettura, {**lettura.esito, "decisione": decisione})
+    delivery = consegna_decisioni(registro, tenant, fascicolo_id, _dopo_decisione)
+    return {"proposta": proposta_id, **decisione, "consegna_in_attesa": bool(delivery["errori"])}
 
 
 def _dopo_decisione(fascicolo_id: str, registro: Any, decisione: dict[str, Any], impronta: str,
                     rationale: str = "Decisione dell'avvocato sulla proposta di definizione") -> None:
-    """Traccia firmata della decisione, sintesi e cache allineate: errori qui non annullano la decisione."""
-    try:
-        from web.services.sentenza_economic_runtime import _repo, _tenant_id
+    """Consegna idempotente: un errore non annulla la decisione già persistita."""
+    from pct.sentenza_economic_publication import atomic_publication, publication_key, revision
+    from web.services.sentenza_economic_runtime import _repo, _tenant_id
+    from web.helpers import get_fascicoli
+    from web.services.archivio_letture_runtime import _aggiorna_sintesi
+    from web.services.react_dashboard_cache import clear_dashboard_payload_cache
+    from web.services.react_fascicoli_cache import clear_react_fascicoli_list_cache
 
-        _repo().record_decision(tenant_id=_tenant_id(), actor_id=decisione["da"] or "avvocato", kind="definizione_da_sentenza",
-                                subject_ref=fascicolo_id, decision=decisione["esito"],
-                                rationale=rationale, evidence={"sha256": impronta})
-    except Exception:
-        logger.debug("Decisione sulla definizione non registrata nella traccia firmata", exc_info=True)
-    try:
-        from web.helpers import get_fascicoli
-        from web.services.archivio_letture_runtime import _aggiorna_sintesi
-        from web.services.react_dashboard_cache import clear_dashboard_payload_cache
-        from web.services.react_fascicoli_cache import clear_react_fascicoli_list_cache
-
+    repo, tenant = _repo(), _tenant_id()
+    kind, source = "definizione_da_sentenza", fascicolo_id + ":" + impronta
+    fingerprint = revision(decisione)
+    with atomic_publication(repo, tenant):
+        if repo.publication_complete(tenant, kind, source, fingerprint):
+            return
+        signed = repo.record_decision_once(
+            publication_id=publication_key(tenant, kind, source, fingerprint), tenant_id=tenant,
+            actor_id=decisione["da"] or "avvocato", kind=kind, subject_ref=fascicolo_id,
+            decision=decisione["esito"], rationale=rationale, evidence={"sha256": impronta})
         fascicolo = get_fascicoli().get(fascicolo_id)
-        if fascicolo is not None:
-            _aggiorna_sintesi(fascicolo, registro)
+        if fascicolo is None:
+            raise ValueError("Fascicolo della decisione non più disponibile.")
+        _aggiorna_sintesi(fascicolo, registro)
         clear_react_fascicoli_list_cache()
         clear_dashboard_payload_cache()
-    except Exception:
-        logger.debug("Sintesi o cache non aggiornate dopo la decisione", exc_info=True)
+        repo.complete_publication(tenant, kind, source, fingerprint,
+                                  details={"decision_chain_hash": signed["chain_hash"]})
 
 
 __all__ = ["LETTORE", "aggiorna_proposte_definizione", "crediti_da_sentenza", "decidi_definizione", "esamina_oggetto",

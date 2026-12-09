@@ -26,11 +26,14 @@ from zoneinfo import ZoneInfo
 from pathlib import Path
 from typing import Any, Callable, Iterable
 
-from flask import current_app, g, has_app_context
+from flask import current_app, g, has_app_context, has_request_context
 
 from pct.archivio_letture import VERSIONE_MOTORE_DOCUMENTI, VERSIONE_MOTORE_PEC, fatti_da_allegato, fatti_da_messaggio, leggi_testo, riassunto_archivio
 from pct.archivio_letture.ciclo import StatoCiclo, stato_ciclo
 from pct.archivio_letture.collaudo import Contesto, contesto_da_fascicolo
+from pct.registro_letture.controller_modello import PrenotazionePersa, LettureIncomplete, PresidiNonDisponibili
+from web.services.archivio_letture_controller import lettura_prenotata, oggetto_letto, pubblicazione_derivata
+from web.services.archivio_consegne_esiti import consegna_verificata
 from pct.registro_letture import Fatto, Lettura, Oggetto, RegistroLetture, StatoFascicolo
 from web.services.archivio_letture_tentativi import (
     OGGETTI_PER_GIRO,
@@ -56,12 +59,12 @@ BYTE_MASSIMI_PDF = 8_000_000
 BYTE_MASSIMI_EMAIL = 128 * 1024 * 1024
 VERSIONE_ESTRAZIONE_FORMATI = "2026.09.17.v4"
 _LOCK = threading.Lock()
-_IN_CORSO: set[str] = set()
+_IN_CORSO: set[tuple[str, str]] = set()
 # Letture in sfondo vive nel processo dello scheduler (thread e loro riprese a 30 secondi). Il tick di ogni minuto
 # ne avviava fino a 20 per studio senza contare quelle ancora in corso: il 02/11/2026, con 241 fascicoli rimessi in
 # coda, il processo è arrivato a 112 thread e 18 GB ed è stato chiuso tre volte dal kernel per memoria esaurita.
 LETTURE_CONCORRENTI = 2
-_ATTIVE: set[str] = set()
+_ATTIVE: set[tuple[str, str]] = set()
 _SCHEDULER_IDLE_MARKER = "archivio_letture_scheduler_idle.json"
 _SCHEDULER_IDLE_ORE_DEFAULT = 24
 ROME = ZoneInfo("Europe/Rome")
@@ -215,7 +218,22 @@ def _bytes_documento(fascicolo_id: str, documento: Any) -> bytes:
         limit = BYTE_MASSIMI_EMAIL
         if not percorso.exists() or percorso.stat().st_size > limit:
             return b""
-        return decrypt_doc(percorso.read_bytes())
+        import hashlib
+        raw = percorso.read_bytes()
+        archive = hashlib.sha256(raw).hexdigest()
+        expected = str(getattr(documento, "hash_sha256", "") or "").lower()
+        if expected and archive != expected:
+            raise PrenotazionePersa("Il file conservato è cambiato durante la lettura.")
+        data = decrypt_doc(raw)
+        registro = registro_corrente()
+        if registro.lettura_corrente() is not None:
+            registro.registra_impronta_contenuto(
+                tenant_corrente(), fascicolo_id, "documento", str(documento.id),
+                sha256=hashlib.sha256(data).hexdigest(), sha256_archivio=archive,
+                dimensione=len(data))
+        return data
+    except PrenotazionePersa:
+        raise
     except Exception:
         return b""
 
@@ -308,23 +326,29 @@ def testi_indice_archivio(fascicolo: Any, *, documento_ids: set[str] | None = No
     from web.services.registro_letture_runtime import impronte_contenuto
     fid = str(fascicolo.id)
     cache = getattr(g, "_archivio_testi_sql", {}) if has_app_context() else {}
-    if fid in cache:
-        return cache[fid] if documento_ids is None else {oid: testo for oid, testo in cache[fid].items() if oid in documento_ids}
-    repository = build_document_ai_service().repository
+    impronta = tuple((str(d.id), str(getattr(d, "hash_contenuto_sha256", "") or ""),
+                     str(getattr(d, "hash_sha256", "") or "")) for d in fascicolo.documenti)
+    chiave_cache = (tenant_corrente(), fid, impronta)
+    if chiave_cache in cache:
+        return cache[chiave_cache] if documento_ids is None else {oid: testo for oid, testo in cache[chiave_cache].items() if oid in documento_ids}
+    repository = (build_document_ai_service(read_only=True) if has_request_context()
+                  else build_document_ai_service()).repository
     tenant = document_ai_tenant_id()
     records = sorted(repository.list_documents(tenant, fid), key=lambda r: str(r.updated_at or ""), reverse=True)
     by_sha = {}
-    by_name: dict[str, list[Any]] = {}
     for record in records:
         if str(record.status) == "ready" and record.sha256:
             by_sha.setdefault(record.sha256, record)
-            by_name.setdefault(str(record.original_filename or "").casefold(), []).append(record)
     hashes = impronte_contenuto(fid)
     text_by_record: dict[str, str] = {}
 
     def _testo(record: Any) -> str:
         if record.id not in text_by_record:
             extracted = repository.get_extracted_text(tenant, fid, record.id, record.current_version_id)
+            warnings = [str(w).casefold() for w in (getattr(extracted, "warnings", None) or [])]
+            if any(any(word in w for word in ("truncat", "troncat", "partial", "parzial", "incomplet"))
+                   for w in warnings):
+                raise ValueError("Testo SQL parziale: occorre recuperare la fonte, non confermare la lettura.")
             text = str(getattr(extracted, "text", "") or "")
             # Un record letto dal file ancora cifrato («PCTENC…») non è il testo del documento.
             text_by_record[record.id] = "" if text.lstrip().startswith("PCTENC") else text
@@ -334,15 +358,13 @@ def testi_indice_archivio(fascicolo: Any, *, documento_ids: set[str] | None = No
     for doc in fascicolo.documenti:
         if documento_ids is not None and str(doc.id) not in documento_ids:
             continue
-        sha = str(getattr(doc, "hash_contenuto_sha256", "") or "") or (hashes.nota(doc) if hashes else "") or str(getattr(doc, "hash_sha256", "") or "")
+        from web.services.registro_letture_runtime import cifratura_attiva
+        archive = str(getattr(doc, "hash_sha256", "") or "")
+        declared = str(getattr(doc, "hash_contenuto_sha256", "") or "")
+        sha = (declared if declared and (declared != archive or not cifratura_attiva())
+               else (hashes.nota(doc) if hashes else "")) or (archive if not cifratura_attiva() else "")
         record = by_sha.get(sha)
         testo = _testo(record) if record is not None else ""
-        if not testo.strip() and (record is None or sha == str(getattr(doc, "hash_sha256", "") or "")):
-            # L'impronta del file cifrato non è quella del contenuto (tipico dei .pdf.p7m
-            # indicizzati prima della decifratura): vale la lettura più recente dello
-            # stesso file in questo fascicolo, se ha un testo vero.
-            nomi = {Path(str(getattr(doc, campo, "") or "")).name.casefold() for campo in ("nome", "nome_originale")} - {""}
-            testo = next((t for nome in nomi for r in by_name.get(nome, []) if (t := _testo(r)).strip()), "")
         if not testo.strip():
             # Scansione: il testo esiste solo nella cache OCR (scritta dal worker). Senza, proposta di definizione e
             # controllo economico non vedevano mai la sentenza scansionata (collaudo della catena del 04/11/2026).
@@ -350,7 +372,7 @@ def testi_indice_archivio(fascicolo: Any, *, documento_ids: set[str] | None = No
         if testo.strip():
             result[str(doc.id)] = testo
     if has_app_context() and documento_ids is None:
-        cache[fid] = result
+        cache[chiave_cache] = result
         g._archivio_testi_sql = cache
     return result
 
@@ -362,9 +384,8 @@ def _testo_indice(fascicolo: Any, documento: Any) -> str:
 def testi_documento(fascicolo: Any, documento: Any, *, preferisci_salvati: bool = False) -> list[tuple[str, str]]:
     """Le letture disponibili del documento, dalla più affidabile: (origine, testo).
 
-    Con ``preferisci_salvati`` (rilettura con il motore corrente) bastano i testi già salvati (OCR e
-    indice documentale) e il file non si riapre; solo un documento senza alcun testo salvato si legge dal
-    PDF, una volta per versione del motore, perché la lettura viene poi registrata.
+    Con ``preferisci_salvati`` si consultano soltanto testi già estratti e associati
+    all'impronta corrente. Se mancano, il chiamante riceve un elenco vuoto.
     """
     fascicolo_id = _testo(getattr(fascicolo, "id", ""))
     salvati: list[tuple[str, str]] = []
@@ -376,7 +397,7 @@ def testi_documento(fascicolo: Any, documento: Any, *, preferisci_salvati: bool 
         indice = ""  # encrypted storage is never readable evidence
     if indice.strip() and indice.strip() != ocr.strip():
         salvati.append(("indice", indice))
-    if preferisci_salvati and salvati:
+    if preferisci_salvati or salvati:
         return salvati
     nativo = _testo_nativo(fascicolo_id, documento)
     return ([("nativo", nativo)] if nativo else []) + salvati
@@ -511,34 +532,12 @@ def _leggi_documenti(fascicolo: Any, registro: RegistroLetture, tenant: str, con
     cliente = get_clienti().get(id_cliente) if id_cliente else None
     fascicolo_id = _testo(getattr(fascicolo, "id", ""))
     conteggi = {"da_leggere": 0, "letti": 0, "senza_testo": 0, "assenti": 0, "fatti": 0, "verificati": 0}
+    if forza and registro.evento_corrente() is None:
+        registro.accoda_evento(tenant, fascicolo_id, forza=True)
     da_leggere = registro.da_leggere(tenant, fascicolo_id, LETTORE_DOCUMENTI, tipi=("documento",))
     documenti = {str(getattr(d, "id", "")): d for d in list(getattr(fascicolo, "documenti", []) or [])}
-    falliti = {
-        (lettura.tipo, lettura.oggetto_id, lettura.sha256)
-        for lettura in registro.letture(tenant, fascicolo_id, lettore=LETTORE_DOCUMENTI)
-        if lettura.stato in {"errore", "non_leggibile"}
-    } if forza else set()
-    for oggetto in registro.oggetti(tenant, fascicolo_id):
-        if oggetto.tipo != "documento" or oggetto in da_leggere:
-            continue
-        # Il recupero esplicito riprova solo gli errori della fonte corrente;
-        # le letture riuscite restano valide finché il contenuto non cambia.
-        if (oggetto.tipo, oggetto.oggetto_id, oggetto.impronta) in falliti:
-            da_leggere.append(oggetto)
-    # Rilettura graduale con il motore corrente: solo dai testi già salvati, mai riaprendo i file.
-    da_rileggere = {
-        (o.tipo, o.oggetto_id, o.impronta)
-        for o in (registro.superati(tenant, fascicolo_id, LETTORE_DOCUMENTI, versione=VERSIONE_MOTORE_DOCUMENTI, tipi=("documento",))
-                  if rileggi_superati else [])
-    }
-    # Le letture riaperte dalla rilettura mirata si rifanno dal testo salvato, come le riletture di versione.
-    da_rileggere |= {
-        (lettura.tipo, lettura.oggetto_id, lettura.sha256)
-        for lettura in registro.letture(tenant, fascicolo_id, lettore=LETTORE_DOCUMENTI)
-        if lettura.stato == "in_corso" and (lettura.esito or {}).get("rilettura_mirata")
-    }
-    gia = {(o.tipo, o.oggetto_id, o.impronta) for o in da_leggere}
-    da_leggere.extend(o for o in registro.oggetti(tenant, fascicolo_id) if (o.tipo, o.oggetto_id, o.impronta) in da_rileggere - gia)
+    # Versione e regole non riaprono una ricevuta positiva della stessa fonte.
+    da_rileggere: set[tuple[str, str, str]] = set()
     conteggi["da_leggere"] = len(da_leggere)
     conteggi["riletti"] = 0
     cache: dict[str, Any] = {}
@@ -548,15 +547,12 @@ def _leggi_documenti(fascicolo: Any, registro: RegistroLetture, tenant: str, con
     for oggetto in da_leggere[:limite]:
         if fine_turno is not None and time.monotonic() >= fine_turno:
             break
-        try:
+        with lettura_prenotata(registro, tenant, fascicolo_id, oggetto, LETTORE_DOCUMENTI,
+                              VERSIONE_MOTORE_DOCUMENTI, conteggi) as acquisita:
+            if not acquisita:
+                continue
             _leggi_un_documento(fascicolo, registro, tenant, fascicolo_id, contesto, oggetto, documenti=documenti,
                                 da_rileggere=da_rileggere, cliente=cliente, conteggi=conteggi, cache=cache)
-        except Exception as exc:
-            # Il guasto resta sul documento: il fascicolo prosegue con gli altri (archivio_letture_tentativi).
-            if errore_di_sistema(exc):
-                raise
-            chiuso = lettura_non_riuscita(registro, tenant, fascicolo_id, oggetto, LETTORE_DOCUMENTI, VERSIONE_MOTORE_DOCUMENTI, exc)
-            conteggi["chiusi_per_errore" if chiuso else "errori_temporanei"] += 1
     return conteggi
 
 
@@ -574,18 +570,6 @@ def _leggi_un_documento(fascicolo: Any, registro: RegistroLetture, tenant: str, 
         return
     rilettura = (oggetto.tipo, oggetto.oggetto_id, oggetto.impronta) in da_rileggere
     letture = testi_documento(fascicolo, documento, preferisci_salvati=True) if rilettura else testi_documento(fascicolo, documento)
-    if not letture and rilettura:
-        conteggi["riletture_senza_testo"] = conteggi.get("riletture_senza_testo", 0) + 1
-        # Senza testo salvato resta la lettura precedente, nessun file riaperto; la si porta alla
-        # versione corrente con il suo esito, altrimenti il fascicolo tornerebbe «da rileggere» a ogni giro.
-        precedente = next((lt for lt in registro.letture(tenant, fascicolo_id, lettore=LETTORE_DOCUMENTI)
-                           if (lt.tipo, lt.oggetto_id, lt.sha256) == (oggetto.tipo, oggetto.oggetto_id, oggetto.impronta)), None)
-        esito_precedente = dict(precedente.esito) if precedente is not None else {}
-        esito_precedente["rilettura"] = "nessun testo salvato: confermata la lettura precedente"
-        registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE_DOCUMENTI, stato="letto", esito=esito_precedente, versione=VERSIONE_MOTORE_DOCUMENTI)
-        return
-    if (oggetto.tipo, oggetto.oggetto_id, oggetto.impronta) in da_rileggere:
-        conteggi["riletti"] += 1
     if not letture:
         from web.services.archivio_testo_contenitori import estrai_contenuto
         data = _bytes_documento(fascicolo_id, documento)
@@ -598,7 +582,7 @@ def _leggi_un_documento(fascicolo: Any, registro: RegistroLetture, tenant: str, 
             motivo = "; ".join(estratto.errori) or "Il file è leggibile ma non contiene testo estraibile."
             registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE_DOCUMENTI, stato="non_leggibile", esito={"motivo": motivo, "estrattore_versione": VERSIONE_ESTRAZIONE_FORMATI}, versione=VERSIONE_MOTORE_DOCUMENTI)
             return
-    oggetto = registro.oggetto(tenant, fascicolo_id, "documento", oggetto.oggetto_id) or oggetto
+    oggetto = oggetto_letto(registro, tenant, fascicolo_id, oggetto)
     origine, testo = letture[0]
     contesto_documento = Contesto(
         oggi=contesto.oggi,
@@ -625,8 +609,9 @@ def _leggi_un_documento(fascicolo: Any, registro: RegistroLetture, tenant: str, 
     if timbro := fatto_timbro_pubblicazione_pat(fascicolo_id, documento, testo):
         estratti.append(timbro)
     fatti = _attribuisci(estratti, oggetto, "documenti")
-    registro.registra_fatti(tenant, fascicolo_id, oggetto, "documenti", fatti, versione=VERSIONE_MOTORE_DOCUMENTI)
-    registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE_DOCUMENTI, esito={"origine": origine, "estrattore_versione": VERSIONE_ESTRAZIONE_FORMATI, "letture": [o for o, _ in letture], "fatti": len(fatti), "verificati": sum(1 for f in fatti if f.verifica == "verificata")}, versione=VERSIONE_MOTORE_DOCUMENTI)
+    with registro.pubblicazione_lettura(registro.lettura_corrente()):
+        registro.registra_fatti(tenant, fascicolo_id, oggetto, "documenti", fatti, versione=VERSIONE_MOTORE_DOCUMENTI)
+        registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE_DOCUMENTI, esito={"origine": origine, "estrattore_versione": VERSIONE_ESTRAZIONE_FORMATI, "letture": [o for o, _ in letture], "fatti": len(fatti), "verificati": sum(1 for f in fatti if f.verifica == "verificata")}, versione=VERSIONE_MOTORE_DOCUMENTI)
     conteggi["letti"] += 1
     conteggi["fatti"] += len(fatti)
     conteggi["verificati"] += sum(1 for f in fatti if f.verifica == "verificata")
@@ -702,53 +687,59 @@ def _leggi_pec(fascicolo: Any, registro: RegistroLetture, tenant: str, contesto:
     for oggetto in da_leggere[:limite]:
         if fine_turno is not None and time.monotonic() >= fine_turno:
             break
-        if oggetto.tipo == "pec":
-            messaggio = per_id.get(oggetto.oggetto_id)
-            if messaggio is None:
-                # Il messaggio non è più collegato al fascicolo: si chiude la lettura
-                # invece di lasciare l'oggetto in attesa a ogni giro.
-                conteggi["assenti"] += 1
-                registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE_PEC, stato="non_leggibile", esito={"motivo": "messaggio PEC non più collegato al fascicolo"}, versione=VERSIONE_MOTORE_PEC)
+        with lettura_prenotata(registro, tenant, fascicolo_id, oggetto, LETTORE_PEC,
+                              VERSIONE_MOTORE_PEC, conteggi) as acquisita:
+            if not acquisita:
                 continue
-            fatti = _attribuisci(fatti_da_messaggio(messaggio, contesto), oggetto, "pec")
-        else:
-            allegato = allegati.get(oggetto.oggetto_id)
-            testo = str((allegato or {}).get("ocr_text") or "")
-            if not testo.strip():
-                tecnico = _allegato_tecnico(oggetto, repository_pec, mime_cache) if allegato is not None else None
-                if tecnico:
-                    registro.registra_fatti(tenant, fascicolo_id, oggetto, "pec", [], versione=VERSIONE_MOTORE_PEC)
-                    registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE_PEC, esito=tecnico, versione=VERSIONE_MOTORE_PEC)
-                    conteggi["letti"] += 1
-                    continue
-                motivo = "Allegato non più presente nella PEC collegata."
-                if allegato is not None:
-                    from web.services.archivio_testo_contenitori import estrai_contenuto
-                    try:
-                        estratto = estrai_contenuto(_bytes_allegato_pec(oggetto, repository_pec, mime_cache), oggetto.nome)
-                        testo = estratto.testo if not estratto.errori else ""
-                        motivo = "; ".join(estratto.errori) or "Allegato privo di testo estraibile."
-                    except (ValueError, OSError) as exc:
-                        motivo = str(exc)
-                if not testo.strip():
+            if oggetto.tipo == "pec":
+                messaggio = per_id.get(oggetto.oggetto_id)
+                if messaggio is None:
+                    # Il messaggio non è più collegato al fascicolo: si chiude la lettura
+                    # invece di lasciare l'oggetto in attesa a ogni giro.
                     conteggi["assenti"] += 1
-                    registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE_PEC, stato="non_leggibile", esito={"motivo": motivo, "estrattore_versione": VERSIONE_ESTRAZIONE_FORMATI}, versione=VERSIONE_MOTORE_PEC)
+                    registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE_PEC, stato="non_leggibile", esito={"motivo": "messaggio PEC non più collegato al fascicolo"}, versione=VERSIONE_MOTORE_PEC)
                     continue
-            messaggio_fonte = per_id.get(oggetto.origine) or {}
-            primary_events = {str(e.get("primary_event") or "") for e in messaggio_fonte.get("eventi") or []}
-            tipo_documento = "SENTENZA" if primary_events & {"deposito_sentenza", "sentenza_a_verbale", "sentenza_a_verbale_429"} else ""
-            fatti = _attribuisci(fatti_da_allegato(
-                testo, nome=oggetto.nome, contesto=contesto,
-                metadata={"fascicolo": fascicolo, "fascicolo_id": fascicolo_id,
-                          "codice_fiscale_cliente": codice_fiscale_cliente,
-                          "documento_id": oggetto.oggetto_id, "document_hash_sha256": oggetto.impronta,
-                          "tipo_documento": tipo_documento},
-            ), oggetto, "pec")
-        registro.registra_fatti(tenant, fascicolo_id, oggetto, "pec", fatti, versione=VERSIONE_MOTORE_PEC)
-        registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE_PEC, esito={"estrattore_versione": VERSIONE_ESTRAZIONE_FORMATI, "fatti": len(fatti), "verificati": sum(1 for f in fatti if f.verifica == "verificata")}, versione=VERSIONE_MOTORE_PEC)
-        conteggi["letti"] += 1
-        conteggi["fatti"] += len(fatti)
-        conteggi["verificati"] += sum(1 for f in fatti if f.verifica == "verificata")
+                fatti = _attribuisci(fatti_da_messaggio(messaggio, contesto), oggetto, "pec")
+            else:
+                allegato = allegati.get(oggetto.oggetto_id)
+                testo = str((allegato or {}).get("ocr_text") or "")
+                if not testo.strip():
+                    tecnico = _allegato_tecnico(oggetto, repository_pec, mime_cache) if allegato is not None else None
+                    if tecnico:
+                        with registro.pubblicazione_lettura(registro.lettura_corrente()):
+                            registro.registra_fatti(tenant, fascicolo_id, oggetto, "pec", [], versione=VERSIONE_MOTORE_PEC)
+                            registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE_PEC, esito=tecnico, versione=VERSIONE_MOTORE_PEC)
+                        conteggi["letti"] += 1
+                        continue
+                    motivo = "Allegato non più presente nella PEC collegata."
+                    if allegato is not None:
+                        from web.services.archivio_testo_contenitori import estrai_contenuto
+                        try:
+                            estratto = estrai_contenuto(_bytes_allegato_pec(oggetto, repository_pec, mime_cache), oggetto.nome)
+                            testo = estratto.testo if not estratto.errori else ""
+                            motivo = "; ".join(estratto.errori) or "Allegato privo di testo estraibile."
+                        except (ValueError, OSError) as exc:
+                            motivo = str(exc)
+                    if not testo.strip():
+                        conteggi["assenti"] += 1
+                        registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE_PEC, stato="non_leggibile", esito={"motivo": motivo, "estrattore_versione": VERSIONE_ESTRAZIONE_FORMATI}, versione=VERSIONE_MOTORE_PEC)
+                        continue
+                messaggio_fonte = per_id.get(oggetto.origine) or {}
+                primary_events = {str(e.get("primary_event") or "") for e in messaggio_fonte.get("eventi") or []}
+                tipo_documento = "SENTENZA" if primary_events & {"deposito_sentenza", "sentenza_a_verbale", "sentenza_a_verbale_429"} else ""
+                fatti = _attribuisci(fatti_da_allegato(
+                    testo, nome=oggetto.nome, contesto=contesto,
+                    metadata={"fascicolo": fascicolo, "fascicolo_id": fascicolo_id,
+                              "codice_fiscale_cliente": codice_fiscale_cliente,
+                              "documento_id": oggetto.oggetto_id, "document_hash_sha256": oggetto.impronta,
+                              "tipo_documento": tipo_documento},
+                ), oggetto, "pec")
+            with registro.pubblicazione_lettura(registro.lettura_corrente()):
+                registro.registra_fatti(tenant, fascicolo_id, oggetto, "pec", fatti, versione=VERSIONE_MOTORE_PEC)
+                registro.segna_letto(tenant, fascicolo_id, oggetto, LETTORE_PEC, esito={"estrattore_versione": VERSIONE_ESTRAZIONE_FORMATI, "fatti": len(fatti), "verificati": sum(1 for f in fatti if f.verifica == "verificata")}, versione=VERSIONE_MOTORE_PEC)
+            conteggi["letti"] += 1
+            conteggi["fatti"] += len(fatti)
+            conteggi["verificati"] += sum(1 for f in fatti if f.verifica == "verificata")
     return conteggi
 
 
@@ -764,7 +755,7 @@ def _ricollauda_plausibili(fascicolo: Any, registro: RegistroLetture, tenant: st
             continue
         per_oggetto.setdefault((fatto.tipo, fatto.oggetto_id, fatto.sha256, fatto.motore), []).append(fatto)
     for (tipo, oggetto_id, sha, motore), plausibili in per_oggetto.items():
-        tutti = [f for f in registro.fatti_oggetto(tenant, tipo, oggetto_id) if f.sha256 == sha and f.motore == motore]
+        tutti = [f for f in registro.fatti_oggetto(tenant, tipo, oggetto_id, fascicolo_id=fascicolo_id) if f.sha256 == sha and f.motore == motore]
         cambiato = False
         for fatto in tutti:
             if any(fatto.id == p.id for p in plausibili):
@@ -787,6 +778,8 @@ def _recupera_esiti_sentenze(fascicolo: Any, registro: RegistroLetture, tenant: 
     try:
         esito = recupera_esiti(fascicolo, registro, tenant)
         esito["scadenze_superate"] = registra_scadenze_precedenti_alla_decisione(fascicolo, registro, tenant)
+    except PrenotazionePersa:
+        raise
     except Exception:
         logger.exception("Recupero dell'esito delle sentenze non riuscito per %s", getattr(fascicolo, "id", ""))
         return {"controllate": 0, "recuperate": 0}
@@ -991,16 +984,14 @@ def _mancanti_motori(registro: RegistroLetture, tenant: str, fascicolo_id: str) 
 
 
 def _segna_ciclo(registro: RegistroLetture, tenant: str, fascicolo_id: str, *, impronta: str, totali: int, letti: int, stato: str, motivo: str = "") -> None:
-    """Scrive nell'archivio dove è arrivato il ciclo: è la conferma che chiude il giro."""
-    try:
+    """La ricevuta del fascicolo è pubblicata solo dal proprietario corrente."""
+    with registro.pubblicazione_evento():
         registro.segna_fascicolo(
             tenant, fascicolo_id, LETTORE_DOCUMENTI,
             impronta=impronta, oggetti_totali=totali, oggetti_letti=letti,
             stato=stato, versione=VERSIONE_MOTORE_DOCUMENTI,
             esito={"motivo": motivo} if motivo else {},
         )
-    except Exception as exc:
-        logger.debug("Stato del ciclo non registrato per %s: %s", fascicolo_id, exc)
 
 
 def _azzera_errore_coda(registro: RegistroLetture, tenant: str, fascicolo_id: str) -> None:
@@ -1017,22 +1008,19 @@ def _aggiorna_sintesi(fascicolo: Any, registro: RegistroLetture, *, solo_se_camb
 
 
 def _segna_riga_pec(registro: RegistroLetture, tenant: str, fascicolo_id: str, *, impronta: str) -> None:
-    """La riga del motore PEC per il fascicolo: PEC e allegati presenti e quanti risultano letti (cumulativo).
-
-    Senza questa riga la panoramica delle letture mostrava sempre zero PEC lette.
-    """
-    try:
-        propri = [o for o in registro.oggetti(tenant, fascicolo_id) if o.tipo in {"pec", "allegato_pec"}]
-        if not propri:
+    """Una PEC negativa è dichiarata in errore; non si conta fra quelle lette."""
+    with registro.pubblicazione_evento():
+        stato = registro.stato_fascicolo(tenant, fascicolo_id, lettori=(LETTORE_PEC,))
+        voce = next((v for v in stato.lettori if v.lettore == LETTORE_PEC), None)
+        if voce is None or not (voce.letti + voce.da_leggere + voce.errori):
             return
-        mancanti = registro.da_leggere(tenant, fascicolo_id, LETTORE_PEC, tipi=("pec", "allegato_pec"))
         registro.segna_fascicolo(
             tenant, fascicolo_id, LETTORE_PEC, impronta=impronta,
-            oggetti_totali=len(propri), oggetti_letti=len(propri) - len(mancanti),
-            stato="completa" if not mancanti else "parziale", versione=VERSIONE_MOTORE_PEC,
+            oggetti_totali=voce.letti + voce.da_leggere + voce.errori, oggetti_letti=voce.letti,
+            stato="errore" if voce.errori else ("parziale" if voce.da_leggere else "completa"),
+            versione=VERSIONE_MOTORE_PEC,
+            esito={"errori": voce.errori, "da_leggere": voce.da_leggere},
         )
-    except Exception as exc:
-        logger.debug("Riga del motore PEC non registrata per %s: %s", fascicolo_id, exc)
 
 
 def _consegna_ai_presidi(fascicolo: Any, registro: RegistroLetture) -> dict[str, Any]:
@@ -1041,18 +1029,21 @@ def _consegna_ai_presidi(fascicolo: Any, registro: RegistroLetture) -> dict[str,
         from web.services.consegna_presidi_runtime import consegna_fascicolo
 
         return consegna_fascicolo(fascicolo, registro=registro)
+    except PrenotazionePersa:
+        raise
     except Exception as exc:
         logger.exception("Consegna ai presìdi non riuscita per il fascicolo %s", getattr(fascicolo, "id", ""))
         return {"errore": f"{type(exc).__name__}: {exc}"[:200], "consegnati": 0, "non_pertinenti": 0, "rifiutati": 0}
 
 
 def _analisi_economica_sentenze(fascicolo: Any, registro: RegistroLetture, tenant: str, fascicolo_id: str) -> dict[str, Any]:
-    """Il controllo economico delle sentenze non ferma la lettura: un errore resta nell'esito, nel log e nel registro
-    (riga «presidio_economico» in errore) e la consegna prosegue con proposte di definizione, Lettura e sintesi."""
+    """La lettura positiva resta valida; un guasto economico riprende la consegna da SQL."""
     try:
         from web.services.sentenza_economic_runtime import ensure_fascicolo_sentenza_economic_analysis
 
-        return ensure_fascicolo_sentenza_economic_analysis(fascicolo_id)
+        return consegna_verificata(ensure_fascicolo_sentenza_economic_analysis(fascicolo_id), "Economia della sentenza")
+    except (PrenotazionePersa, PresidiNonDisponibili):
+        raise
     except Exception as exc:
         motivo = f"{type(exc).__name__}: {exc}"[:200]
         logger.exception("Controllo economico delle sentenze non riuscito per il fascicolo %s", fascicolo_id)
@@ -1060,9 +1051,11 @@ def _analisi_economica_sentenze(fascicolo: Any, registro: RegistroLetture, tenan
             # Riga del lettore «presidio_economico» in errore: la vede l'inventario e il giro successivo riprova.
             registro.segna_fascicolo(tenant, fascicolo_id, "presidio_economico", impronta="", oggetti_totali=0,
                                      oggetti_letti=0, stato="errore", esito={"errore": motivo})
+        except PrenotazionePersa:
+            raise
         except Exception:
             logger.warning("Errore del controllo economico non scritto nel registro per %s", fascicolo_id)
-        return {"ok": False, "errore": motivo, "analyzed": 0}
+        raise PresidiNonDisponibili("Economia della sentenza non consegnata: " + motivo) from exc
 
 
 def _proposte_definizione(fascicolo: Any, registro: RegistroLetture, tenant: str) -> dict[str, Any]:
@@ -1070,10 +1063,12 @@ def _proposte_definizione(fascicolo: Any, registro: RegistroLetture, tenant: str
     try:
         from web.services.sentenza_proposte_runtime import aggiorna_proposte_definizione
 
-        return aggiorna_proposte_definizione(fascicolo, registro, tenant)
+        return consegna_verificata(aggiorna_proposte_definizione(fascicolo, registro, tenant), "Definizione del fascicolo")
+    except (PrenotazionePersa, PresidiNonDisponibili):
+        raise
     except Exception as exc:
         logger.warning("Proposte di definizione non aggiornate per %s: %s", getattr(fascicolo, "id", ""), exc)
-        return {"errore": type(exc).__name__}
+        raise PresidiNonDisponibili("Proposte di definizione non consegnate.") from exc
 
 
 def _allinea_obblighi_notifica(fascicolo: Any) -> tuple[dict[str, Any], list[dict[str, Any]] | None]:
@@ -1086,26 +1081,31 @@ def _allinea_obblighi_notifica(fascicolo: Any) -> tuple[dict[str, Any], list[dic
         from web.services.obblighi_notifica_runtime import allinea_scadenze
         from web.services.obblighi_notifica_sintesi import valuta
 
-        obblighi = valuta(fascicolo)
-        return allinea_scadenze(fascicolo, obblighi), obblighi
+        with pubblicazione_derivata():
+            obblighi = valuta(fascicolo)
+            return allinea_scadenze(fascicolo, obblighi), obblighi
+    except PrenotazionePersa:
+        raise
     except Exception as exc:
         logger.exception("Obblighi di notifica non allineati per il fascicolo %s", getattr(fascicolo, "id", ""))
         return {"errore": f"{type(exc).__name__}: {exc}"[:200]}, None
 
 
 def _aggiorna_rag(fascicolo: Any, registro: RegistroLetture) -> dict[str, Any]:
-    """L'indice semantico dell'AI locale: se non termina si rimanda, senza far fallire catalogo e presìdi.
+    """Consegna i frammenti salvati; un guasto riprende solo i destinatari.
 
-    I frammenti senza vettore restano in attesa e il giro successivo li riprende: l'evento del
-    documento è già consegnato (fatti, catalogo, presìdi) e non va ripetuto per colpa del RAG.
+    Le letture positive restano valide. I vettori ancora da calcolare seguono
+    la coda di manutenzione; un errore SQL conserva invece la consegna pendente.
     """
     try:
         from web.services.rag_archivio_runtime import aggiorna_rag_da_archivio
 
-        return aggiorna_rag_da_archivio(fascicolo, registro)
+        return consegna_verificata(aggiorna_rag_da_archivio(fascicolo, registro), "Indice di Lex")
+    except (PrenotazionePersa, PresidiNonDisponibili):
+        raise
     except Exception as exc:
         logger.warning("Indice semantico rimandato per il fascicolo %s: %s", getattr(fascicolo, "id", ""), exc)
-        return {"status": "rinviato", "motivo": f"{type(exc).__name__}: {exc}"[:200]}
+        raise PresidiNonDisponibili("Indice di Lex non aggiornato.") from exc
 
 
 def _aggiorna_catalogo_sql(fascicolo: Any, registro: RegistroLetture) -> dict[str, Any]:
@@ -1115,16 +1115,12 @@ def _aggiorna_catalogo_sql(fascicolo: Any, registro: RegistroLetture) -> dict[st
 
         report = aggiorna_catalogo_da_archivio(fascicolo, registro=registro)
         report["rag"] = _aggiorna_rag(fascicolo, registro)
-        return report
+        return consegna_verificata(report, "Catalogo documentale")
+    except (PrenotazionePersa, PresidiNonDisponibili):
+        raise
     except Exception as exc:
         logger.exception("Aggiornamento catalogo SQL non riuscito per il fascicolo %s", getattr(fascicolo, "id", ""))
-        return {
-            "status": "error",
-            "source_of_truth": "document_ai_sql+catalog_sql",
-            "read_mode": "sql_text_only",
-            "file_reads": 0,
-            "error": f"{type(exc).__name__}: {exc}"[:200],
-        }
+        raise PresidiNonDisponibili("Catalogo documentale non aggiornato.") from exc
 
 
 def _allinea_ocr(fascicolo: Any, registro: RegistroLetture, tenant: str) -> dict[str, int]:
@@ -1133,9 +1129,11 @@ def _allinea_ocr(fascicolo: Any, registro: RegistroLetture, tenant: str) -> dict
         from web.services.ocr_da_archivio import allinea_ocr_fascicolo
 
         return allinea_ocr_fascicolo(registro, tenant, fascicolo)
+    except (PrenotazionePersa, PresidiNonDisponibili):
+        raise
     except Exception as exc:
         logger.warning("Lettore OCR non allineato per il fascicolo %s: %s", getattr(fascicolo, "id", ""), exc)
-        return {}
+        raise PresidiNonDisponibili("Allineamento OCR non disponibile.") from exc
 
 
 def _norme_citate(fascicolo: Any, registro: RegistroLetture, tenant: str) -> dict[str, int]:
@@ -1143,10 +1141,12 @@ def _norme_citate(fascicolo: Any, registro: RegistroLetture, tenant: str) -> dic
     try:
         from web.services.notiziario_norme_runtime import aggiorna_norme_citate
 
-        return aggiorna_norme_citate(fascicolo, registro, tenant)
+        return consegna_verificata(aggiorna_norme_citate(fascicolo, registro, tenant), "Norme citate")
+    except (PrenotazionePersa, PresidiNonDisponibili):
+        raise
     except Exception as exc:
         logger.warning("Norme citate non aggiornate per il fascicolo %s: %s", getattr(fascicolo, "id", ""), exc)
-        return {}
+        raise PresidiNonDisponibili("Norme citate non aggiornate.") from exc
 
 
 def leggi_fascicolo(fascicolo: Any, *, forza: bool = False, limite: int = 200, registro: RegistroLetture | None = None, recupera_metadati: bool = False, rileggi_superati: bool = False, rinvia_derivati: bool = False, fine_turno: float | None = None) -> dict[str, Any]:
@@ -1167,9 +1167,6 @@ def leggi_fascicolo(fascicolo: Any, *, forza: bool = False, limite: int = 200, r
     fascicolo_id = _testo(getattr(fascicolo, "id", ""))
     if not fascicolo_id:
         return {"documenti": {}, "pec": {}, "promossi": 0, "ciclo": {}}
-    # Le fonti già lette che le regole correnti leggono diversamente si riaprono qui (una volta sola):
-    # il giro le rilegge dal testo salvato e la correzione arriva ai presìdi senza passaggi manuali.
-    _riapri_per_regole(fascicolo, registro, tenant)
     if not forza:
         # L'impronta si calcola dal fascicolo vivo — dai metadati dei documenti e
         # dalle PEC collegate, senza aprire alcun file — e si confronta con quella
@@ -1179,14 +1176,13 @@ def leggi_fascicolo(fascicolo: Any, *, forza: bool = False, limite: int = 200, r
         impronta_prima = _impronta_viva(fascicolo)
         prima = stato_ciclo_fascicolo(fascicolo_id, registro, tenant, impronta=impronta_prima)
         mancanti_motori, errori_motori = _mancanti_motori(registro, tenant, fascicolo_id)
-        if rileggi_superati and registro.superati(tenant, fascicolo_id, LETTORE_DOCUMENTI, versione=VERSIONE_MOTORE_DOCUMENTI, tipi=("documento",)):
-            mancanti_motori = mancanti_motori or 1
-        if impronta_prima != "impronta-non-calcolata" and not prima.da_leggere and not mancanti_motori:
+        if impronta_prima != "impronta-non-calcolata" and not prima.da_leggere and not mancanti_motori and not errori_motori:
             # Anche a ciclo fermo la regola di oggi ripassa i ruoli respinti da una regola superata (solo SQL).
             _riammetti_ruoli(fascicolo, registro, tenant)
             _concorda_instaurazione(fascicolo, registro, tenant)
             metadati = {}
             consegne = {}
+            economia = {}
             if recupera_metadati:
                 from web.services.giudice_archivio_recovery import recupera_giudice
 
@@ -1198,20 +1194,22 @@ def leggi_fascicolo(fascicolo: Any, *, forza: bool = False, limite: int = 200, r
                     )
                 consegne = _consegna_ai_presidi(fascicolo, registro)
                 consegne["proposte_definizione"] = _proposte_definizione(fascicolo, registro, tenant)
+                economia = _analisi_economica_sentenze(fascicolo, registro, tenant, fascicolo_id)
             catalogo = _aggiorna_catalogo_sql(fascicolo, registro)
             # Fascicolo fermo: la riga di sintesi si riscrive solo se è cambiata l'identità (stato, date, cliente…).
             _allinea_ocr(fascicolo, registro, tenant)
             _norme_citate(fascicolo, registro, tenant)
             _aggiorna_sintesi(fascicolo, registro, solo_se_cambiata=not bool(catalogo.get("ricevute_registro")))
-            if not int(metadati.get("restano") or 0):
+            errori_consegne = bool(consegne.get("errore") or int(consegne.get("rifiutati") or 0))
+            if not int(metadati.get("restano") or 0) and not errori_consegne:
                 _azzera_errore_coda(registro, tenant, fascicolo_id)
             return {
                 "inventario": {},
                 "documenti": {"da_leggere": 0, "letti": 0, "senza_testo": 0, "assenti": 0, "fatti": 0, "verificati": 0},
                 "pec": {"da_leggere": 0, "letti": 0, "assenti": 0, "fatti": 0, "verificati": 0},
                 "promossi": 0, "riconvalidati": {"anomalie": 0, "fatti": 0}, "restano": int(metadati.get("restano") or 0),
-                "catalogo": catalogo, "metadati": metadati, "consegne": consegne,
-                "fermo": not int(metadati.get("restano") or 0), "ciclo": prima.to_dict(),
+                "catalogo": catalogo, "metadati": metadati, "consegne": consegne, "economia": economia,
+                "fermo": not int(metadati.get("restano") or 0) and not errori_consegne, "ciclo": prima.to_dict(),
             }
         if not prima.da_leggere:
             logger.info(
@@ -1221,6 +1219,7 @@ def leggi_fascicolo(fascicolo: Any, *, forza: bool = False, limite: int = 200, r
     try:
         messaggi = _messaggi_pec(fascicolo)
         inventario = aggiorna_inventario(fascicolo, registro=registro, con_pec=messaggi is not None)
+        impronta_lavorata = _impronta_viva(fascicolo)
         # I metadati delle fonti già archiviate non devono attendere l'OCR
         # di un nuovo documento. Il recupero usa checkpoint SQL e riscontra
         # solo le fonti pertinenti; nessuna lettura viene spostata nelle GET.
@@ -1244,6 +1243,8 @@ def leggi_fascicolo(fascicolo: Any, *, forza: bool = False, limite: int = 200, r
             pec["riscontri_deposito"] = _registra_ricevute_deposito(fascicolo, registro, tenant, messaggi)
         promossi = _ricollauda_plausibili(fascicolo, registro, tenant, contesto)
         _recupera_esiti_sentenze(fascicolo, registro, tenant)
+    except PrenotazionePersa:
+        raise
     except Exception as exc:
         # Il fascicolo non esce dal ciclo: resta in errore dichiarato e si riprova.
         logger.exception("Giro del ciclo non riuscito per il fascicolo %s", fascicolo_id)
@@ -1257,8 +1258,13 @@ def leggi_fascicolo(fascicolo: Any, *, forza: bool = False, limite: int = 200, r
         metadati = recupera_giudice(fascicolo, registro, tenant, limite=limite)
     chiusi_documenti = (documenti["letti"] + documenti["senza_testo"] + documenti["assenti"]
                         + int(documenti.get("riletture_senza_testo") or 0) + int(documenti.get("chiusi_per_errore") or 0))
-    chiusi_pec = pec["letti"] + pec["assenti"]
-    restano = max(0, documenti["da_leggere"] - chiusi_documenti) + max(0, pec["da_leggere"] - chiusi_pec)
+    chiusi_pec = pec["letti"] + pec["assenti"] + int(pec.get("chiusi_per_errore") or 0)
+    restano, errori_fonti = _mancanti_motori(registro, tenant, fascicolo_id)
+    # Lo stato per oggetto comprende anche errori non eleggibili: resta visibile.
+    from pct.registro_letture.lettori import tipi_lettore
+    pendenti_effettivi = sum(len(registro.da_leggere(tenant, fascicolo_id, reader, tipi=tipi_lettore(reader)))
+                            for reader in (LETTORE_DOCUMENTI, LETTORE_PEC))
+    restano = max(restano, pendenti_effettivi)
     restano += int(metadati.get("restano") or 0)
     motivo = f"{restano} oggetti oltre il tetto di questo giro" if restano else ""
     if messaggi is None:
@@ -1279,7 +1285,8 @@ def leggi_fascicolo(fascicolo: Any, *, forza: bool = False, limite: int = 200, r
     if obblighi_calcolati is not None:
         from web.services.obblighi_notifica_sintesi import salva as salva_sintesi_obblighi
 
-        salva_sintesi_obblighi(fascicolo_id, obblighi_calcolati)
+        with pubblicazione_derivata():
+            salva_sintesi_obblighi(fascicolo_id, obblighi_calcolati)
     errore_obblighi = (consegne.get("obblighi_notifica") or {}).get("errore")
     if errore_obblighi:
         _segna_ciclo(
@@ -1287,14 +1294,20 @@ def leggi_fascicolo(fascicolo: Any, *, forza: bool = False, limite: int = 200, r
             totali=len(registro.oggetti(tenant, fascicolo_id)), letti=chiusi_documenti + chiusi_pec,
             stato="errore", motivo=f"Obblighi di notifica: {errore_obblighi}",
         )
-        raise RuntimeError(f"Obblighi di notifica non allineati: {errore_obblighi}")
-    # L'archivio conferma: il ciclo si chiude quando non resta nulla da leggere.
-    impronta = _impronta_viva(fascicolo)
+        raise PresidiNonDisponibili(f"Obblighi di notifica non allineati: {errore_obblighi}")
+    # La lettura e la consegna restano distinguibili; un rifiuto non è un ciclo completo.
+    errori_consegne = bool(consegne.get("errore") or int(consegne.get("rifiutati") or 0))
+    if errori_consegne:
+        motivo = "Consegne ai presìdi non completate."
+    impronta = impronta_lavorata
+    totali_oggetti = len(registro.oggetti(tenant, fascicolo_id))
+    riepilogo = registro.stato_fascicolo(tenant, fascicolo_id, lettori=(LETTORE_DOCUMENTI, LETTORE_PEC))
+    letti_correnti = sum(voce.letti for voce in riepilogo.lettori)
     _segna_ciclo(
         registro, tenant, fascicolo_id,
         impronta=impronta, totali=len(registro.oggetti(tenant, fascicolo_id)),
-        letti=chiusi_documenti + chiusi_pec,
-        stato=("errore" if messaggi is None else "parziale") if restano else "completa",
+        letti=letti_correnti,
+        stato="errore" if errori_fonti or errori_consegne or messaggi is None else ("parziale" if restano else "completa"),
         motivo=motivo,
     )
     if messaggi is not None:
@@ -1302,12 +1315,12 @@ def leggi_fascicolo(fascicolo: Any, *, forza: bool = False, limite: int = 200, r
     _allinea_ocr(fascicolo, registro, tenant)
     _norme_citate(fascicolo, registro, tenant)
     _aggiorna_sintesi(fascicolo, registro)
-    if restano == 0:
+    if restano == 0 and errori_fonti == 0:
         _azzera_errore_coda(registro, tenant, fascicolo_id)
     dopo = stato_ciclo_fascicolo(fascicolo_id, registro, tenant, impronta=impronta)
     return {
         "inventario": inventario, "documenti": documenti, "pec": pec, "promossi": promossi, "riconvalidati": riconvalidati,
-        "consegne": consegne, "metadati": metadati, "catalogo": catalogo, "economia": economia, "restano": restano, "fermo": restano == 0, "ciclo": dopo.to_dict(),
+        "consegne": consegne, "metadati": metadati, "catalogo": catalogo, "economia": economia, "restano": restano, "errori_fonti": errori_fonti, "fermo": restano == 0 and errori_fonti == 0 and not errori_consegne, "ciclo": dopo.to_dict(),
     }
 
 
@@ -1393,6 +1406,10 @@ def stato_archivio_payload(
     elenco_fatti = list(fatti) if fatti is not None else registro.fatti(tenant, fascicolo_id, verifiche=None)
     canonici = elenco_fatti if fatti_gia_canonici else fatti_canonici(elenco_fatti)
     riassunto = riassunto_archivio(canonici)
+    from web.services.decorrenze_qualificazione_runtime import qualificazioni_fascicolo
+
+    riassunto["decorrenze_notifica"] = qualificazioni_fascicolo(
+        fascicolo, registro=registro, fatti=elenco_fatti)
     if letture_salvate is None:
         letture_salvate = registro.letture(tenant, fascicolo_id)
     if stato is None:
@@ -1404,7 +1421,7 @@ def stato_archivio_payload(
     errori = sum(voce.errori for voce in stato.lettori)
     in_attesa = oggetti_in_attesa(stato, letture=letture_salvate)
     with _LOCK:
-        in_corso = fascicolo_id in _IN_CORSO
+        in_corso = (tenant, fascicolo_id) in _IN_CORSO
     # Il processo web non possiede il lavoro eseguito dallo scheduler.
     # La coda SQL è il riscontro condiviso, anche durante una lease attiva.
     evento = registro.esito_evento(tenant, fascicolo_id)
@@ -1433,7 +1450,7 @@ def stato_archivio_payload(
     return riassunto
 
 
-def decidi_fatto(fatto_id: str, *, esito: str, valore: str = "", registro: RegistroLetture | None = None, fascicolo_id: str = "") -> dict[str, Any]:
+def decidi_fatto(fatto_id: str, *, esito: str, valore: str = "", registro: RegistroLetture | None = None, fascicolo_id: str = "", qualificazione: dict | None = None) -> dict[str, Any]:
     """L'avvocato conferma («verificata»), corregge («corretta», con il valore giusto) o ignora un fatto dell'archivio."""
     from web.services.registro_letture_runtime import utente_corrente_id
 
@@ -1449,6 +1466,14 @@ def decidi_fatto(fatto_id: str, *, esito: str, valore: str = "", registro: Regis
         if data is None:
             raise ValueError("Per correggere serve una data nel formato gg/mm/aaaa.")
         valore_iso = data.isoformat()
+    from web.services.decorrenze_qualificazione_runtime import decidi_qualificazione
+
+    qualificato = decidi_qualificazione(
+        fatto_id, esito=verifica, valore=valore_iso, fascicolo_id=fascicolo_id,
+        registro=registro, qualificazione=qualificazione)
+    if qualificato is not None:
+        invalida_lettura(str(qualificato.get("fascicolo_id") or fascicolo_id))
+        return qualificato
     fatto = registro.decidi_fatto(tenant_corrente(), fatto_id, verifica=verifica, valore=valore_iso, utente_id=utente_corrente_id(), fascicolo_id=fascicolo_id)
     if fatto.fascicolo_id:
         invalida_lettura(fatto.fascicolo_id)
@@ -1474,31 +1499,15 @@ def percorso_collaudo() -> Path:
 # ---- la lettura in sfondo e la lettura automatica ------------------------------------
 
 def _indicizza_fonti_pendenti(fascicolo_id: str, tenant_slug: str, *, fine_turno: float | None = None) -> dict[str, Any]:
-    """Il lease SQL governa l'indicizzazione: nessun retry di fonti invariate."""
+    """La porta dell'indice decide per documento; nessun forza globale del fascicolo."""
     from web.services.document_intelligence_runtime import build_lex_indexing_summary_payload
 
-    context = {"user": None, "user_id": "archivio-letture.indice", "tenant_slug": tenant_slug, "skip_permission_check": True}
-    stato = build_lex_indexing_summary_payload(
-        fascicolo_id, process=False, user_context=context, apply_automations=False, registra_se_pronto=True,
-    )
-    mancanti = sum(int(stato.get(campo) or 0) for campo in ("not_indexed", "queued", "stale"))
-    # Le PEC di deposito lette prima del 2.47x fallivano per intero a causa della busta Atto.enc allegata;
-    # la riconvalida le ha segnate «non applicabili» ma il messaggio (intestazioni e corpo) non è mai stato
-    # letto, e senza testo il catalogo non le vede (revisione del 10/11/2026: 688 PEC «DEPOSITO TELEMATICO»).
-    # Si rileggono una volta con le regole correnti, che annotano la busta senza fallire (D.M. 44/2011,
-    # art. 14): dopo la lettura il record è pronto o ha un errore vero, e non torna qui.
-    messaggi_da_rileggere = _messaggi_falliti_per_la_busta(stato)
-    if messaggi_da_rileggere:
-        return build_lex_indexing_summary_payload(
-            fascicolo_id, process=True, retry_errors=False, forza=True,
-            user_context=context, apply_automations=False, fine_turno=fine_turno, aggiorna_catalogo=False,
-        )
-    if not mancanti:
-        return stato
+    context = {"user": None, "user_id": "archivio-letture.indice",
+               "tenant_slug": tenant_slug, "skip_permission_check": True}
     return build_lex_indexing_summary_payload(
-        fascicolo_id, process=True, retry_errors=False,
-        user_context=context, apply_automations=False, fine_turno=fine_turno, aggiorna_catalogo=False,
-    )
+        fascicolo_id, process=True, retry_errors=False, user_context=context,
+        apply_automations=False, fine_turno=fine_turno, aggiorna_catalogo=False)
+
 
 def _messaggi_falliti_per_la_busta(stato: dict[str, Any]) -> int:
     """Messaggi (non la busta stessa) annotati «non applicabili» perché la vecchia lettura falliva su Atto.enc."""
@@ -1532,7 +1541,11 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
     if not fascicolo_id:
         return False
     tenant_id = _testo(tenant_slug) or (tenant_corrente() if has_app_context() else "single-studio")
+    chiave_lavoro = (tenant_id, fascicolo_id)
     try:
+        if has_request_context() and (app.config.get("MULTI_TENANT") or getattr(g, "multi_tenant_enabled", False)):
+            if tenant_id != tenant_corrente():
+                raise RuntimeError("Studio della coda discordante con il contesto corrente.")
         registro = registro_per_percorsi(paths)
         if _accoda_evento:
             registro.accoda_evento(tenant_id, fascicolo_id, forza=forza, prioritario=prioritario)
@@ -1550,8 +1563,8 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
             logger.warning("Coda Lettura occupata per %s: il registro riprenderà il lavoro al prossimo turno.", fascicolo_id)
         finally:
             with _LOCK:
-                _ATTIVE.discard(fascicolo_id)
-                _IN_CORSO.discard(fascicolo_id)
+                _ATTIVE.discard(chiave_lavoro)
+                _IN_CORSO.discard(chiave_lavoro)
 
     def _corsa() -> None:
         worker_id = f"{os.getpid()}-{threading.get_ident()}-{uuid.uuid4().hex}"
@@ -1561,14 +1574,15 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
             if evento is None:
                 return
             with _LOCK:
-                _IN_CORSO.add(fascicolo_id)
+                _IN_CORSO.add(chiave_lavoro)
             generazione = int(evento["generation"])
             riuscito = sospeso = perso = False
             errore_evento = codice_errore = ""
             tenant_del_giro = None
             fascicolo = None
             try:
-                with app.test_request_context("/__archivio-letture/" + fascicolo_id):
+                with app.test_request_context("/__archivio-letture/" + fascicolo_id), \
+                        registro.evento_in_corso(tenant_id, fascicolo_id, worker_id, generazione):
                     g.data_paths = dict(paths or {})
                     g.tenant = None
                     g.tenant_context_slug = tenant_slug
@@ -1576,20 +1590,29 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
                     g.tenant_context_missing = False
                     g.storage_runtime = None
                     g.fascicoli_sql_puntuali = True
-                    if tenant_slug and app.config.get("MULTI_TENANT"):
-                        try:
-                            from pct.tenant import GestioneTenant
+                    g.multi_tenant_enabled = bool(app.config.get("MULTI_TENANT"))
+                    if g.multi_tenant_enabled:
+                        from pct.tenant import GestioneTenant
 
-                            tenant_del_giro = GestioneTenant(registry_path=app.config["TENANTS_REGISTRY"]).get(tenant_slug)
-                            g.tenant = tenant_del_giro
-                        except Exception:
-                            g.tenant = None
+                        if not tenant_slug:
+                            raise RuntimeError("Studio della coda non identificato.")
+                        tenant_del_giro = GestioneTenant(registry_path=app.config["TENANTS_REGISTRY"]).get(tenant_slug)
+                        if tenant_del_giro is None:
+                            raise RuntimeError("Studio della coda non disponibile.")
+                        g.tenant = tenant_del_giro
+                    if tenant_corrente() != tenant_id:
+                        raise RuntimeError("Studio della lettura discordante con la coda.")
+                    if g.multi_tenant_enabled:
+                        from .registro_letture_context import RegistroLettureContextError, postgres_dsn
+
+                        if postgres_dsn(g.data_paths) != registro.postgres_dsn:
+                            raise RegistroLettureContextError("Backend del registro cambiato dopo l'accodamento.")
                     from web.helpers import get_fascicoli
 
                     fascicolo = get_fascicoli().get(fascicolo_id)
                     if fascicolo is None:
                         raise _FascicoloInesistente(fascicolo_id)
-                    indice = _indicizza_fonti_pendenti(
+                    indice = {} if evento.get("solo_presidi") else _indicizza_fonti_pendenti(
                         fascicolo_id, tenant_slug, fine_turno=inizio_turno + SECONDI_PER_TURNO,
                     )
                     if indice.get("rinviato"):
@@ -1605,29 +1628,35 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
                         # SQL già registrati, nel fascicolo richiesto; nessuna
                         # nuova lettura o riconvalida massiva al deploy.
                         _riconvalida(fascicolo, registro, tenant_slug or tenant_id)
-                    forza_giro = bool(evento.get("forza"))
+                    # I bersagli del recupero sono già persistiti dalla prenotazione dell'evento.
+                    forza_giro = False
                     while True:
                         # A pezzi: ogni giro legge al più OGGETTI_PER_GIRO oggetti e li salva; un riavvio
                         # perde al massimo il giro in corso, mai il lavoro già registrato.
                         report = leggi_fascicolo(fascicolo, forza=forza_giro, registro=registro, recupera_metadati=True,
-                                                 rileggi_superati=True, limite=OGGETTI_PER_GIRO, rinvia_derivati=True,
+                                                 rileggi_superati=False, limite=OGGETTI_PER_GIRO, rinvia_derivati=True,
                                                  fine_turno=inizio_turno + SECONDI_PER_TURNO)
                         forza_giro = False
                         consegne = dict(report.get("consegne") or {})
                         catalogo = dict(report.get("catalogo") or {})
                         rag = dict(catalogo.get("rag") or {})
-                        if consegne.get("errore"):
-                            raise RuntimeError("Consegna ai presìdi non completata.")
+                        if consegne.get("errore") or int(consegne.get("rifiutati") or 0):
+                            raise PresidiNonDisponibili("Consegna ai presìdi non completata.")
                         if catalogo.get("status") == "error" or catalogo.get("error") or rag.get("status") == "error" or rag.get("error"):
-                            raise RuntimeError("Derivati SQL del fascicolo non aggiornati.")
+                            raise PresidiNonDisponibili("Derivati SQL del fascicolo non aggiornati.")
                         restano = int(report.get("restano") or 0)
                         if restano <= 0:
+                            if int(indice.get("errors") or 0):
+                                raise LettureIncomplete("Indice documentale con fonti non completate: recupero mirato necessario.")
+                            if int(report.get("errori_fonti") or 0):
+                                raise LettureIncomplete("Lettura terminata con fonti non leggibili: recupero mirato necessario.")
                             from web.services.discordanze_letture_runtime import StudioNonIdentificato, verifica_discordanze_fascicolo
 
                             # I passi finali (discordanze, notifiche, esiti, Lettura, verifiche) possono
                             # durare: la prenotazione si proroga prima di ognuno, il giro non scade a metà.
                             def proroga() -> None:
-                                registro.rinnova_evento(tenant_id, fascicolo_id, worker_id, generazione)
+                                if not registro.rinnova_evento(tenant_id, fascicolo_id, worker_id, generazione):
+                                    raise PrenotazionePersa("Prenotazione persa prima dei passi finali")
 
                             proroga()
                             try:
@@ -1644,7 +1673,10 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
                             proroga()
                             # Una relata o una ricevuta appena entrata può chiudere una notifica
                             # aperta: si riallineano solo i presìdi di questo fascicolo, ora.
-                            _riallinea_notifiche_del_fascicolo(fascicolo_id)
+                            notifiche = dict(_riallinea_notifiche_del_fascicolo(fascicolo_id) or {})
+                            if notifiche.get("ok") is False or notifiche.get("errore") or notifiche.get("errori"):
+                                raise PresidiNonDisponibili("Riesame notifiche non completato: " +
+                                    str(notifiche.get("errore") or notifiche.get("errori") or "consumer_non_disponibile")[:400])
                             from web.services.notifiche_storiche_archivio import registra_riscontri_notifiche
 
                             proroga()
@@ -1662,7 +1694,14 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
                                 proroga()
                                 from web.services.fascicolo_lettura_verifiche import esegui_verifiche
 
-                                esegui_verifiche(app, fascicolo_id, paths=dict(paths or {}), tenant_slug=tenant_slug)
+                                verifiche = esegui_verifiche(app, fascicolo_id, paths=dict(paths or {}), tenant_slug=tenant_slug)
+                                if verifiche.get("errori"):
+                                    raise PresidiNonDisponibili("Riesame dei presìdi non completato: " +
+                                                                str(verifiche["errori"])[:400])
+                            # Cache costruita prima di rilasciare la prenotazione, mai nel finally.
+                            proroga()
+                            with registro.pubblicazione_evento():
+                                _prepara_lettura(fascicolo_id)
                             riuscito = True
                             break
                         if time.monotonic() - inizio_turno >= SECONDI_PER_TURNO:
@@ -1675,12 +1714,18 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
                         if not registro.rinnova_evento(tenant_id, fascicolo_id, worker_id, generazione, progresso=True):
                             perso = True
                             break
+            except PrenotazionePersa:
+                perso = True
             except _FascicoloInesistente:
                 # Il fascicolo non c'è più (eliminato o di un altro studio): non c'è nulla da leggere. L'evento si chiude
                 # e gli oggetti restano nel registro come non presenti; ritentarlo produceva centinaia di errori al
                 # giorno (collaudo del 03/11/2026: 612 in 24 ore su 5 fascicoli inesistenti).
-                chiudi_oggetti_fascicolo_inesistente(registro, tenant_id, fascicolo_id)
-                riuscito = True
+                try:
+                    with registro.evento_in_corso(tenant_id, fascicolo_id, worker_id, generazione), registro.pubblicazione_evento():
+                        chiudi_oggetti_fascicolo_inesistente(registro, tenant_id, fascicolo_id)
+                    riuscito = True
+                except PrenotazionePersa:
+                    perso = True
             except Exception as exc:
                 if isinstance(exc, sqlite3.OperationalError) and _archivio_occupato(exc):
                     sospeso = True
@@ -1690,27 +1735,20 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
                     logger.exception("Lettura in sfondo del fascicolo %s interrotta", fascicolo_id)
             finally:
                 ancora_pendente = False
-                if sospeso:
-                    registro.sospendi_evento(tenant_id, fascicolo_id, worker_id, generazione)
-                elif not perso:
-                    ancora_pendente = registro.concludi_evento(
-                        tenant_id, fascicolo_id, worker_id, generazione, riuscito=riuscito,
-                        **({"errore": errore_evento, "codice_errore": codice_errore} if not riuscito else {})
-                    )
+                try:
+                    if sospeso:
+                        if not registro.sospendi_evento(tenant_id, fascicolo_id, worker_id, generazione):
+                            perso = True
+                    elif not perso:
+                        ancora_pendente = registro.concludi_evento(
+                            tenant_id, fascicolo_id, worker_id, generazione, riuscito=riuscito,
+                            terminale=codice_errore == "LettureIncomplete",
+                            **({"errore": errore_evento, "codice_errore": codice_errore} if not riuscito else {})
+                        )
+                except PrenotazionePersa:
+                    perso = True
                 with _LOCK:
-                    _IN_CORSO.discard(fascicolo_id)
-                if riuscito and fascicolo is not None and not sospeso and not perso and not ancora_pendente:
-                    # La coda e i presìdi hanno finito di scrivere: si prepara
-                    # la scheda con la revisione che troverà il browser.
-                    with app.test_request_context("/__archivio-letture/" + fascicolo_id):
-                        g.data_paths = dict(paths or {})
-                        g.tenant = tenant_del_giro
-                        g.tenant_context_slug = tenant_slug
-                        g.tenant_context_required = False
-                        g.tenant_context_missing = False
-                        g.fascicoli_sql_puntuali = True
-                        if _prepara_lettura(fascicolo_id):
-                            logger.info("Lettura %s preparata dopo l'evento %s.", fascicolo_id, generazione)
+                    _IN_CORSO.discard(chiave_lavoro)
             if sospeso or perso:
                 # Il tick riprende il fascicolo in coda, entro LETTURE_CONCORRENTI, dopo gli altri in attesa.
                 return
@@ -1722,9 +1760,9 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
                 return
 
     with _LOCK:
-        if fascicolo_id in _ATTIVE:
+        if chiave_lavoro in _ATTIVE:
             return False
-        _ATTIVE.add(fascicolo_id)
+        _ATTIVE.add(chiave_lavoro)
     try:
         from pct.semaforo_motori import PRIORITA_DIFFERIBILE, PRIORITA_URGENTE, in_turno
 
@@ -1733,7 +1771,7 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
                          name=f"archivio-letture-{fascicolo_id}", daemon=True).start()
     except Exception:
         with _LOCK:
-            _ATTIVE.discard(fascicolo_id)
+            _ATTIVE.discard(chiave_lavoro)
         raise
     return True
 
@@ -1795,10 +1833,9 @@ def fascicoli_da_aggiornare(registro: RegistroLetture, tenant_id: str, *, limite
     """Prepara le revisioni mirate, poi il recupero dei fascicoli incompleti o in errore."""
     if limite <= 0:
         return []
-    da_aggiornare = _liquidazioni_da_riallineare(registro, tenant_id, limite=limite)
+    da_aggiornare: list[str] = []
     righe = [r for r in registro.righe_fascicoli(tenant_id, lettore=LETTORE_DOCUMENTI)
-             if _testo(r.get("stato")) in {"errore", "parziale"}
-             or not _versione_documenti_aggiornata(_testo(r.get("versione_lettore")))]
+             if _testo(r.get("stato")) in {"errore", "parziale"}]
     righe.sort(key=lambda r: _testo(r.get("aggiornato_il")))
     da_aggiornare.extend(_testo(r["fascicolo_id"]) for r in righe if r.get("fascicolo_id"))
     return list(dict.fromkeys(da_aggiornare))[:limite]
@@ -1855,15 +1892,23 @@ def _prepara_lettura(fascicolo_id: str) -> bool:
             fascicolo = get_fascicoli().get(fascicolo_id)
             if fascicolo is not None:
                 salva(fascicolo_id, valuta(fascicolo))
+    except (PrenotazionePersa, PresidiNonDisponibili):
+        raise
     except Exception as exc:
         logger.warning("Obblighi di notifica del fascicolo %s non preparati in sfondo: %s", fascicolo_id, exc)
+        raise PresidiNonDisponibili("Sintesi delle notifiche non preparata.") from exc
     try:
         from web.blueprints.api_v1_react import prepara_lettura_in_cache
 
-        return prepara_lettura_in_cache(fascicolo_id)
+        prepared = prepara_lettura_in_cache(fascicolo_id)
+        if not prepared:
+            raise PresidiNonDisponibili("La scheda Lettura è ancora da preparare.")
+        return prepared
+    except (PrenotazionePersa, PresidiNonDisponibili):
+        raise
     except Exception as exc:
         logger.warning("Lettura del fascicolo %s non preparata in sfondo: %s", fascicolo_id, exc)
-        return False
+        raise PresidiNonDisponibili("Scheda Lettura non preparata.") from exc
 
 
 def _registra_esiti_udienze(fascicolo: Any) -> int:
@@ -1891,9 +1936,11 @@ def _registra_esiti_udienze(fascicolo: Any) -> int:
 
         abbina_depositi(scadenziario, fascicolo_id=fascicolo_id, depositi=depositi_da_archivio(fascicolo))
         return registrate
-    except Exception as exc:  # l'esito non deve fermare la lettura del fascicolo
+    except (PrenotazionePersa, PresidiNonDisponibili):
+        raise
+    except Exception as exc:  # conserva la lettura, riprende solo la consegna
         logger.warning("Esiti delle udienze non registrati per %s: %s", getattr(fascicolo, "id", ""), exc)
-        return 0
+        raise PresidiNonDisponibili("Esiti delle udienze o dei depositi non consegnati.") from exc
 
 
 def _riallinea_notifiche_del_fascicolo(fascicolo_id: str) -> dict[str, Any]:
@@ -1908,6 +1955,8 @@ def _riallinea_notifiche_del_fascicolo(fascicolo_id: str) -> dict[str, Any]:
         from web.services.fascicolo_lettura_verifiche import verifica_notifiche
 
         return verifica_notifiche(fascicolo_id)
+    except PrenotazionePersa:
+        raise
     except Exception as exc:  # la notifica non deve fermare la lettura del fascicolo
         logger.warning("Presìdi di notifica del fascicolo %s non riallineati: %s", fascicolo_id, exc)
         return {"esaminati": 0, "riallineati": 0, "errore": f"{type(exc).__name__}"}
@@ -1922,11 +1971,28 @@ def _studi_della_coda(app: Any) -> list[tuple[str, dict[str, Any]]]:
         for studio in manager.lista():
             if studio.stato == StatoTenant.SOSPESO:
                 continue
+            from .registro_letture_context import database_del_tenant
+
+            database = database_del_tenant(studio)
             paths = dict(manager.percorsi_dati(studio.slug, reconcile_aliases=False))
-            paths["_TENANT_DATABASE_CONFIG"] = studio.database
+            paths["_TENANT_DATABASE_CONFIG"] = database
+            paths["_TENANT_LETTURE_ID"] = _testo(studio.slug)
             targets.append((_testo(studio.slug), paths))
     else:
-        targets.append(("", {}))
+        paths = {key: app.config[key] for key in (
+            "REGISTRO_LETTURE_DB", "FASCICOLI_DB", "FASCICOLI_DB_PATH", "STUDIO_DB",
+            "IUSENTRA_REGISTRO_LETTURE_DSN",
+        ) if app.config.get(key)}
+        database = app.config.get("TENANT_DATABASE_CONFIG")
+        override = str(paths.get("IUSENTRA_REGISTRO_LETTURE_DSN") or os.getenv("IUSENTRA_REGISTRO_LETTURE_DSN") or "").strip()
+        mode = str(getattr(database, "mode", "") or "").strip().upper()
+        # L'override del solo registro rimane valido nell'installazione singola
+        # con core locale; un proprietario PostgreSQL esplicito resta prioritario.
+        if database is not None and not (override and mode in {"SQLITE", "SQLITE3", "JSON", "LOCAL", "FILESYSTEM"}):
+            paths["_TENANT_DATABASE_CONFIG"] = database
+        if override:
+            paths["IUSENTRA_REGISTRO_LETTURE_DSN"] = override
+        targets.append(("single-studio", paths))
     return targets
 
 
@@ -2099,7 +2165,7 @@ def riprendi_eventi_lettura(app: Any, *, limite_per_tenant: int = 20, solo_prior
         if liberi <= 0:
             continue
         with _LOCK:
-            attive = tuple(_ATTIVE)
+            attive = tuple(fid for owner, fid in _ATTIVE if owner == tenant_id)
         eventi = se_libero(
             lambda: registro.eventi_da_riprendere(
                 tenant_id, limite=min(limite_per_tenant, liberi), escludi=attive,
@@ -2147,8 +2213,8 @@ def lettura_dopo_evento(fascicolo_id: str) -> bool:
 def stato_lettura_fascicolo(documenti: dict[str, Any], pec: dict[str, Any], *, rilettura_mirata: bool = False) -> str:
     """mai_letto, in_errore, fermo, da_aggiornare o da_leggere, dalle righe del registro dei due motori.
 
-    Fermo solo se letto con le regole correnti: un fascicolo letto da un motore superato non ha le
-    estrazioni nuove (date, parti, importi, ricevute) e non va dichiarato in pari.
+    La versione del motore resta provenienza della ricevuta. Solo lavoro aperto,
+    fonte cambiata o recupero esplicito possono richiedere una nuova lettura.
     """
     stato_documenti, stato_pec = _testo(documenti.get("stato")), _testo(pec.get("stato"))
     if not documenti and not pec:
@@ -2156,7 +2222,7 @@ def stato_lettura_fascicolo(documenti: dict[str, Any], pec: dict[str, Any], *, r
     if "errore" in (stato_documenti, stato_pec):
         return "in_errore"
     if stato_documenti in ("", "completa") and stato_pec in ("", "completa"):
-        if rilettura_mirata or (documenti and not _versione_documenti_aggiornata(_testo(documenti.get("versione_lettore")))):
+        if rilettura_mirata:
             return "da_aggiornare"
         return "fermo"
     return "da_leggere"
@@ -2184,9 +2250,7 @@ def panoramica_letture(*, includi_fermi: bool = True, limite: int = 0) -> dict[s
         righe_pec = {
             _testo(r.get("fascicolo_id")): r for r in registro.righe_fascicoli(tenant, lettore=LETTORE_PEC)
         }
-        riletture_mirate = set(_liquidazioni_da_riallineare(
-            registro, tenant, limite=len(righe_documenti.keys() | righe_pec.keys()),
-        ))
+        riletture_mirate: set[str] = set()
         conteggi = registro.conteggi_letture(tenant)
     except Exception:
         logger.exception("Panoramica delle letture non disponibile")

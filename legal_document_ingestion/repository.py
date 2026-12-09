@@ -294,9 +294,14 @@ CREATE INDEX IF NOT EXISTS idx_lex_chunks_doc ON lex_document_chunks(tenant_id, 
 
 
 class LegalDocumentRepository:
-    def __init__(self, db_path: str | Path, storage_root: str | Path):
+    def __init__(self, db_path: str | Path, storage_root: str | Path, *, read_only: bool = False):
         self.db_path = Path(db_path)
         self.storage_root = Path(storage_root)
+        self.read_only = bool(read_only)
+        if self.read_only:
+            if not self.db_path.is_file():
+                raise FileNotFoundError("Archivio delle acquisizioni forensi non preparato")
+            return
         self.db_path.parent.mkdir(parents=True, exist_ok=True)
         self.storage_root.mkdir(parents=True, exist_ok=True)
         with self.connect() as conn:
@@ -305,7 +310,16 @@ class LegalDocumentRepository:
 
     @contextmanager
     def connect(self) -> Iterator[sqlite3.Connection]:
-        conn = sqlite3.connect(str(self.db_path))
+        from .reading_publication import active_connection
+        active = active_connection(self)
+        if active is not None and not self.read_only:
+            yield active
+            return
+        if self.read_only:
+            conn = sqlite3.connect(self.db_path.resolve().as_uri() + "?mode=ro", uri=True)
+            conn.execute("PRAGMA query_only=ON")
+        else:
+            conn = sqlite3.connect(str(self.db_path), timeout=30)
         conn.row_factory = sqlite3.Row
         conn.execute("PRAGMA foreign_keys=ON")
         try:
@@ -557,34 +571,16 @@ class LegalDocumentRepository:
         return self.get_ocr_overlay(tenant_id, document_id)
 
     def latest_ocr_text(self, tenant_id: str, document_id: str) -> str:
-        with self.connect() as conn:
-            row = conn.execute(
-                "SELECT corrected_text, raw_text FROM document_ocr_runs WHERE tenant_id=? AND document_id=? ORDER BY completed_at DESC LIMIT 1",
-                (tenant_id, document_id),
-            ).fetchone()
-            if not row:
-                return ""
-            return str(row["corrected_text"] or row["raw_text"] or "")
+        run = self.get_ocr_overlay(tenant_id, document_id).get("ocr_run") or {}
+        return str(run.get("corrected_text") or run.get("raw_text") or "")
 
     def get_ocr_overlay(self, tenant_id: str, document_id: str) -> dict[str, Any]:
-        with self.connect() as conn:
-            run = conn.execute(
-                "SELECT * FROM document_ocr_runs WHERE tenant_id=? AND document_id=? ORDER BY completed_at DESC LIMIT 1",
-                (tenant_id, document_id),
-            ).fetchone()
-            if not run:
-                return {"document_id": document_id, "ocr_run": None, "tokens": []}
-            tokens = [
-                self._row(row)
-                for row in conn.execute(
-                    "SELECT * FROM document_ocr_tokens WHERE tenant_id=? AND ocr_run_id=? ORDER BY page_number, rowid",
-                    (tenant_id, run["id"]),
-                ).fetchall()
-            ]
-            return {"document_id": document_id, "ocr_run": self._row(run), "tokens": tokens}
+        from .reading_results import overlay
+        return overlay(self, self.get_document(tenant_id, document_id))
 
     def replace_classification(self, tenant_id: str, document_id: str, classification: dict[str, Any], *, actor: str = "classifier") -> dict[str, Any]:
-        row_id = uuid.uuid4().hex
+        from .reading_results import source_id
+        row_id = source_id(self.get_document(tenant_id, document_id), "classification")
         with self.connect() as conn:
             conn.execute(
                 """
@@ -617,14 +613,12 @@ class LegalDocumentRepository:
         return self.latest_classification(tenant_id, document_id) or {}
 
     def latest_classification(self, tenant_id: str, document_id: str) -> dict[str, Any] | None:
-        with self.connect() as conn:
-            row = conn.execute(
-                "SELECT * FROM document_classifications WHERE tenant_id=? AND document_id=? ORDER BY created_at DESC LIMIT 1",
-                (tenant_id, document_id),
-            ).fetchone()
-            return self._row(row) if row else None
+        from .reading_results import current_rows
+        return current_rows(self, tenant_id, document_id, "document_classifications", one=True)
 
     def replace_entities(self, tenant_id: str, document_id: str, entities: Iterable[dict[str, Any]], *, actor: str = "entity-extractor") -> list[dict[str, Any]]:
+        from .reading_results import source_id
+        document = self.get_document(tenant_id, document_id)
         rows = list(entities or [])
         with self.connect() as conn:
             for item in rows:
@@ -633,10 +627,10 @@ class LegalDocumentRepository:
                     INSERT INTO legal_entities (
                         id, tenant_id, document_id, entity_type, value, confidence, page,
                         bbox_json, source_document_id, extraction_method, validation_status, created_at
-                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT(id) DO NOTHING
                     """,
                     (
-                        str(item.get("id") or uuid.uuid4().hex),
+                        source_id(document, "entity", key=(item.get("entity_type"), item.get("value"), item.get("source_document_id") or document_id)),
                         tenant_id,
                         document_id,
                         str(item.get("entity_type") or ""),
@@ -655,17 +649,12 @@ class LegalDocumentRepository:
         return self.list_entities(tenant_id, document_id)
 
     def list_entities(self, tenant_id: str, document_id: str) -> list[dict[str, Any]]:
-        with self.connect() as conn:
-            return [
-                self._row(row)
-                for row in conn.execute(
-                    "SELECT * FROM legal_entities WHERE tenant_id=? AND document_id=? ORDER BY entity_type, value",
-                    (tenant_id, document_id),
-                ).fetchall()
-            ]
+        from .reading_results import current_rows
+        return current_rows(self, tenant_id, document_id, "legal_entities", one=False)
 
     def replace_validation(self, tenant_id: str, document_id: str, validation: dict[str, Any], *, actor: str = "validator") -> dict[str, Any]:
-        row_id = uuid.uuid4().hex
+        from .reading_results import source_id
+        row_id = source_id(self.get_document(tenant_id, document_id), "validation")
         with self.connect() as conn:
             conn.execute(
                 """
@@ -698,15 +687,12 @@ class LegalDocumentRepository:
         return self.latest_validation(tenant_id, document_id) or {}
 
     def latest_validation(self, tenant_id: str, document_id: str) -> dict[str, Any] | None:
-        with self.connect() as conn:
-            row = conn.execute(
-                "SELECT * FROM document_validations WHERE tenant_id=? AND document_id=? ORDER BY created_at DESC LIMIT 1",
-                (tenant_id, document_id),
-            ).fetchone()
-            return self._row(row) if row else None
+        from .reading_results import current_rows
+        return current_rows(self, tenant_id, document_id, "document_validations", one=True)
 
     def replace_case_match(self, tenant_id: str, document_id: str, match: dict[str, Any], *, actor: str = "case-matcher") -> dict[str, Any]:
-        row_id = uuid.uuid4().hex
+        from .reading_results import source_id
+        row_id = source_id(self.get_document(tenant_id, document_id), "case-match")
         with self.connect() as conn:
             conn.execute(
                 """
@@ -733,14 +719,12 @@ class LegalDocumentRepository:
         return self.latest_case_match(tenant_id, document_id) or {}
 
     def latest_case_match(self, tenant_id: str, document_id: str) -> dict[str, Any] | None:
-        with self.connect() as conn:
-            row = conn.execute(
-                "SELECT * FROM document_case_matches WHERE tenant_id=? AND document_id=? ORDER BY created_at DESC LIMIT 1",
-                (tenant_id, document_id),
-            ).fetchone()
-            return self._row(row) if row else None
+        from .reading_results import current_rows
+        return current_rows(self, tenant_id, document_id, "document_case_matches", one=True)
 
     def replace_events(self, tenant_id: str, document_id: str, events: Iterable[dict[str, Any]], *, actor: str = "event-engine") -> list[dict[str, Any]]:
+        from .reading_results import source_id
+        document = self.get_document(tenant_id, document_id)
         rows = list(events or [])
         with self.connect() as conn:
             for item in rows:
@@ -749,10 +733,10 @@ class LegalDocumentRepository:
                     INSERT INTO document_events (
                         id, tenant_id, document_id, event_type, title, date_value,
                         evidence_text, confidence, status, created_at
-                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT(id) DO NOTHING
                     """,
                     (
-                        str(item.get("id") or uuid.uuid4().hex),
+                        source_id(document, "event", key=(item.get("event_type"), item.get("title"), item.get("date_value"), item.get("evidence_text"))),
                         tenant_id,
                         document_id,
                         str(item.get("event_type") or "attivita"),
@@ -769,8 +753,8 @@ class LegalDocumentRepository:
         return self.list_events(tenant_id, document_id)
 
     def list_events(self, tenant_id: str, document_id: str) -> list[dict[str, Any]]:
-        with self.connect() as conn:
-            return [self._row(row) for row in conn.execute("SELECT * FROM document_events WHERE tenant_id=? AND document_id=? ORDER BY created_at", (tenant_id, document_id)).fetchall()]
+        from .reading_results import current_rows
+        return current_rows(self, tenant_id, document_id, "document_events", one=False)
 
     def approve_events(self, tenant_id: str, document_id: str, event_ids: Iterable[str], *, actor: str) -> list[dict[str, Any]]:
         ids = [str(item) for item in event_ids if str(item or "").strip()]
@@ -824,7 +808,9 @@ class LegalDocumentRepository:
         return {"ok": True, "document_id": document_id, "decision": decision}
 
     def create_lex_index_job(self, tenant_id: str, document_id: str, *, status: str, reason: str, chunks: list[dict[str, Any]], metadata: dict[str, Any], actor: str = "lex-indexer") -> dict[str, Any]:
-        job_id = uuid.uuid4().hex
+        from .reading_results import source_id
+        document = self.get_document(tenant_id, document_id)
+        job_id = source_id(document, "lex-job")
         with self.connect() as conn:
             for index, chunk in enumerate(chunks):
                 conn.execute(
@@ -832,10 +818,10 @@ class LegalDocumentRepository:
                     INSERT INTO lex_document_chunks (
                         id, tenant_id, document_id, chunk_index, page_number, text,
                         metadata_json, created_at
-                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT(id) DO NOTHING
                     """,
                     (
-                        uuid.uuid4().hex,
+                        source_id(document, "lex-chunk", key=(index, chunk.get("text"))),
                         tenant_id,
                         document_id,
                         index,
@@ -860,13 +846,12 @@ class LegalDocumentRepository:
         return self.latest_lex_job(tenant_id, document_id) or {}
 
     def latest_lex_job(self, tenant_id: str, document_id: str) -> dict[str, Any] | None:
-        with self.connect() as conn:
-            row = conn.execute("SELECT * FROM lex_index_jobs WHERE tenant_id=? AND document_id=? ORDER BY created_at DESC LIMIT 1", (tenant_id, document_id)).fetchone()
-            return self._row(row) if row else None
+        from .reading_results import current_rows
+        return current_rows(self, tenant_id, document_id, "lex_index_jobs", one=True)
 
     def lex_chunks(self, tenant_id: str, document_id: str) -> list[dict[str, Any]]:
-        with self.connect() as conn:
-            return [self._row(row) for row in conn.execute("SELECT * FROM lex_document_chunks WHERE tenant_id=? AND document_id=? ORDER BY chunk_index", (tenant_id, document_id)).fetchall()]
+        from .reading_results import current_rows
+        return current_rows(self, tenant_id, document_id, "lex_document_chunks", one=False)
 
     def archive_tree(self, tenant_id: str, document_id: str) -> dict[str, Any]:
         root = self.get_document(tenant_id, document_id)

@@ -324,10 +324,11 @@ errore di lookup resta bloccante. La
 ha verificato Docker 29.4.1 e Buildx 0.33.0: sullo stesso record il riferimento
 completo fallisce con `no_record_found`, l'ID breve restituisce i campi
 previsti. Sul
-[runner della candidata](https://github.com/antmm2605/IUSENTRA/actions/runs/48245998643/job/148104505446)
+[runner della candidata](https://github.com/antmm2605/IUSENTRA/actions/runs/48248447947/job/148112621532)
 la regressione contro la baseline 39 fallisce per una sola asserzione;
-con la correzione, i tre moduli di manutenzione totalizzano 145 test passati
-in 19,60 secondi, compreso un builder Docker/Buildx reale, isolato e temporaneo.
+con la correzione, i tre moduli di manutenzione totalizzano 163 test passati
+in 21,41 secondi, inclusi i casi della registrazione specifica del pilot e un
+builder Docker/Buildx reale, isolato e temporaneo.
 Quel risultato riguarda questi controlli: non attesta un deploy sul server.
 
 Il pilot storico viene registrato in modo specifico, con prove ottenute

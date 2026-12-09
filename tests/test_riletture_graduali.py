@@ -47,10 +47,10 @@ def test_fascicoli_da_aggiornare_i_piu_vecchi_per_primi_e_solo_di_notte(tmp_path
                              stato="errore", versione="v7")
     elenco = runtime.fascicoli_da_aggiornare(registro, TENANT, limite=10)
     # Anche il fascicolo rimasto in errore torna in coda (01/11/2026: 99 fascicoli esclusi per sempre).
-    assert set(elenco) == {"F-VECCHIO", "F-MEDIO", "F-ROTTO"} and "F-NUOVO" not in elenco
+    assert elenco == ["F-ROTTO"], "La versione da sola non accoda i fascicoli completi"
     assert runtime.fascicoli_da_aggiornare(registro, TENANT, limite=1) == elenco[:1]
     assert runtime.accoda_riletture_notturne(registro, TENANT, ora=14) == 0
-    assert runtime.accoda_riletture_notturne(registro, TENANT, ora=2, limite=2) == 2
+    assert runtime.accoda_riletture_notturne(registro, TENANT, ora=2, limite=2) == 1
     assert {e["fascicolo_id"] for e in registro.eventi_da_riprendere(TENANT, limite=10)} == set(elenco[:2])
 
 
@@ -78,7 +78,7 @@ def test_regola_economica_accoda_solo_le_fonti_liquidate_e_correnti(tmp_path):
             registro.registra_fatti(TENANT, fid, oggetto, "documenti", [
                 Fatto(categoria="importo", campo="liquidazione_giudice", valore="500.00", verifica="verificata"),
             ], versione=precedente)
-    assert runtime.fascicoli_da_aggiornare(registro, TENANT, limite=10) == ["F-ATTO"]
+    assert runtime.fascicoli_da_aggiornare(registro, TENANT, limite=10) == []
     riga = {"stato": "completa", "versione_lettore": precedente}
     assert runtime.stato_lettura_fascicolo(riga, {}) == "fermo"
     assert runtime.stato_lettura_fascicolo(riga, {}, rilettura_mirata=True) == "da_aggiornare"
@@ -106,8 +106,8 @@ def test_recupero_completo_mette_in_coda_tutti_i_fascicoli_da_riprendere(tmp_pat
     monkeypatch.setattr(runtime, "_studi_della_coda", lambda app: [(TENANT, {})])
     monkeypatch.setattr(runtime, "registro_per_percorsi", lambda paths: registro)
     esito = runtime.accoda_recupero_completo(SimpleNamespace(config={}))
-    assert esito == {"studi": 1, "accodati": 2}
-    assert {e["fascicolo_id"] for e in registro.eventi_da_riprendere(TENANT, limite=10)} == {"F-V7", "F-ERR"}
+    assert esito == {"studi": 1, "accodati": 1}
+    assert {e["fascicolo_id"] for e in registro.eventi_da_riprendere(TENANT, limite=10)} == {"F-ERR"}
 
 
 def test_il_recupero_completo_e_una_pianificazione_della_console():

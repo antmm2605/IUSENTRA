@@ -105,3 +105,64 @@ def test_ca_dei_gestori_rinnovata_con_la_stessa_chiave():
     falsa = _certificato("CA dei gestori PEC di prova", ec.generate_private_key(ec.SECP256R1()), p.radice.subject,
                          p.chiave_radice, ca=True, seriale=30)
     assert _verifica(p, ricevuta(p, "accettazione", xml, inclusi=[falsa])).codice == "catena_non_valida"
+
+
+def _avviso(p, *, tipo="errore-consegna", destinatario=None, msgid=MSGID, ora="10:17:25",
+            mittente=STUDIO, firmatario="gestore"):
+    xml = daticert(tipo, destinatari=DEST, msgid=msgid, ora=ora, mittente=mittente)
+    xml = xml.replace(b'errore="nessuno"', b'errore="altro"')
+    if tipo != "non-accettazione":
+        indirizzo = DEST[0] if destinatario is None else destinatario
+        xml = xml.replace(b"</dati>", f"<consegna>{indirizzo}</consegna></dati>".encode())
+    xml = xml.replace(b"</dati>", b"<errore-esteso>5.1.1 - Gestore di prova - indirizzo non valido</errore-esteso></dati>")
+    return ricevuta(p, tipo, xml, firmatario=firmatario, msgid=msgid).replace(
+        b"Subject: CONSEGNA:", b"Subject: AVVISO DI MANCATA CONSEGNA:")
+
+
+@pytest.mark.parametrize("tipo", ["errore-consegna", "non-accettazione", "preavviso-errore-consegna"])
+def test_avviso_negativo_verificato_non_diventa_consegna(p, tipo):
+    esito = _verifica(p, _avviso(p, tipo=tipo))
+    assert esito.verificata, esito.codice
+    assert not esito.esito_positivo
+    assert esito.ricevuta.tipo == tipo and esito.ricevuta.message_id == "invio-1@studio.test"
+    assert esito.ricevuta.consegna == ("" if tipo == "non-accettazione" else DEST[0])
+    assert esito.ricevuta.impronte == frozenset()
+    assert esito_da_dizionario(esito.come_dizionario()).ricevuta == esito.ricevuta
+
+
+@pytest.mark.parametrize("variante,codice", [
+    ("firmatario_estraneo", "gestore_non_riconosciuto"),
+    ("firma_alterata", "firma_non_valida"),
+    ("mittente_diverso", "mittente_diverso"),
+    ("destinatario_assente", "daticert_non_valido"),
+    ("destinatario_estraneo", "daticert_non_valido"),
+    ("revocato", "certificato_revocato"),
+])
+def test_negativi_richiedono_le_stesse_ancore_crittografiche(p, variante, codice):
+    kwargs = {}
+    if variante == "firmatario_estraneo":
+        kwargs["firmatario"] = "estraneo"
+    elif variante == "mittente_diverso":
+        kwargs["mittente"] = "altro-studio@pec.test"
+    elif variante == "destinatario_assente":
+        kwargs["destinatario"] = ""
+    elif variante == "destinatario_estraneo":
+        kwargs["destinatario"] = "estraneo@pec.test"
+    raw = _avviso(p, **kwargs)
+    if variante == "firma_alterata":
+        raw = raw.replace(b"Ricevuta del gestore di prova.", b"Ricevuta del gestore di prova!")
+    revoche = p.revoche(((p.gestore.serial_number, datetime(2026, 1, 1, tzinfo=timezone.utc),
+                         x509.ReasonFlags.key_compromise),)) if variante == "revocato" else None
+    esito = _verifica(p, raw, revoche)
+    assert not esito.verificata and esito.codice == codice
+    assert esito.ricevuta is None
+
+
+def test_identita_forte_deriva_dal_daticert_non_dagli_header_esterni(p):
+    raw = _avviso(p).replace(b"X-Riferimento-Message-ID: <invio-1@studio.test>",
+                            b"X-Riferimento-Message-ID: <header-estraneo@studio.test>")
+    esito = _verifica(p, raw)
+    assert esito.verificata
+    assert esito.ricevuta.message_id == "invio-1@studio.test"
+    assert esito.message_id_ricevuta and esito.message_id_ricevuta != MSGID
+    assert esito_da_dizionario(esito.come_dizionario()).message_id_ricevuta == esito.message_id_ricevuta

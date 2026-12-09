@@ -34,7 +34,10 @@ def _voci(documenti, contesto, parti=(MINISTERO,)):
     voci = []
     for documento in documenti:
         voci.extend(o.to_dict() for o in obblighi_del_fascicolo([documento], list(parti), contesto=contesto, oggi=OGGI))
-    return una_voce_per_atto(riunisci_obblighi(voci, {}), contesto)
+    # Le due copie della fixture hanno identità testuale accertata;
+    # il nome «originale notificato» o la data da soli non dimostrano identità.
+    identities = {d.id: "impronta-ricorso-sintetico" for d in documenti if d.id in {"ric", "ric_not"}}
+    return una_voce_per_atto(riunisci_obblighi(voci, identities), contesto)
 
 
 def _due_copie():
@@ -75,7 +78,7 @@ def test_prova_verificata_in_una_copia_chiude_la_voce():
     assert voce["stato"] == STATO_NOTIFICATO
 
 
-def test_sentenza_e_ricevute_nel_fascicolo_notifica_eseguita_e_sentenza_facoltativa():
+def test_sentenza_e_ricevute_non_correlate_richiedono_verifica_della_notifica():
     documenti = [*_due_copie(), DocumentoCatalogato("sent", "sentenza.pdf", "Sentenza", data="2026-09-30")]
     contesto = {
         "notifica_estero": False, "sentenze": ["sent"], "documenti_atti": ["ric", "ric_not", "sent"],
@@ -92,7 +95,7 @@ def test_sentenza_e_ricevute_nel_fascicolo_notifica_eseguita_e_sentenza_facoltat
     voci = {v["regola"]: v for v in _voci(documenti, contesto)}
     assert set(voci) == {"lavoro_415", "sentenza_notifica_breve"}
     ricorso = voci["lavoro_415"]
-    assert ricorso["stato"] == STATO_NOTIFICATO
+    assert ricorso["stato"] == STATO_DA_VERIFICARE
     assert ricorso["dati_mancanti"] == [] and ricorso["scadenza"] == ""
     assert "consegna notificazione" in ricorso["motivo"] and "sentenza" in ricorso["motivo"]
     assert voci["sentenza_notifica_breve"]["stato"] == STATO_FACOLTATIVO

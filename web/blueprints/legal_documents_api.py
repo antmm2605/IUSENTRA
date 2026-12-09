@@ -303,8 +303,9 @@ def _emit_ocr_notifications(document_ids: list[str]) -> int:
     try:
         pending: list[tuple[str, dict[str, Any], dict[str, Any]]] = []
         store = build_legal_ocr_store(legal_document_tenant_id())
+        repository = _repo()
         for document_id in clean_ids:
-            evidence = store.find_latest_for_document(document_id)
+            evidence = _current_ocr_evidence(store, document_id, repository=repository)
             if not evidence:
                 continue
             proposals = list(evidence.get("notification_proposals") or [])
@@ -387,6 +388,18 @@ def _service():
 
 def _repo():
     return build_legal_document_repository()
+
+
+def _current_ocr_evidence(store, document_id, *, repository=None):
+    document = (repository or _repo()).get_document(legal_document_tenant_id(), document_id)
+    if not document:
+        return None
+    evidence = store.find_latest_for_document(document_id)
+    if not evidence:
+        return None
+    observed = str(evidence.get("input_sha256") or
+                   (evidence.get("audit") or {}).get("checksums", {}).get("raw") or "").removeprefix("sha256:")
+    return evidence if observed == document.get("sha256") else None
 
 
 @legal_documents_api.get("/documents")
@@ -473,7 +486,7 @@ def document_ocr(document_id: str):
     if not _feature_required("ocr_forensic"):
         return feature_disabled_response("ocr_forensic")
     try:
-        data = _service().run_ocr(legal_document_tenant_id(), document_id, actor=legal_document_actor())
+        data = _service().run_ocr(legal_document_tenant_id(), document_id, actor=legal_document_actor(), retry=True)
         _emit_ocr_notifications([document_id])
         return jsonify({"ok": True, "data": data})
     except Exception as exc:
@@ -573,7 +586,7 @@ def document_ocr_legal_review(document_id: str):
     if not _feature_required("ocr_forensic"):
         return feature_disabled_response("ocr_forensic")
     try:
-        evidence = build_legal_ocr_store(legal_document_tenant_id()).find_latest_for_document(document_id)
+        evidence = _current_ocr_evidence(build_legal_ocr_store(legal_document_tenant_id()), document_id)
         if not evidence:
             return jsonify({"ok": True, "data": {}})
         return jsonify({"ok": True, "data": _public_ocr_review(evidence)})
@@ -589,7 +602,7 @@ def document_ocr_legal_review_apply(document_id: str):
     payload = request.get_json(silent=True) or {}
     try:
         store = build_legal_ocr_store(legal_document_tenant_id())
-        evidence = store.find_latest_for_document(document_id)
+        evidence = _current_ocr_evidence(store, document_id)
         if not evidence:
             raise KeyError("Evidenza OCR non trovata.")
         fix_value = payload.get("fix") if isinstance(payload, dict) else {}

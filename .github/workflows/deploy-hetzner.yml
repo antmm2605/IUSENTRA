@@ -441,6 +441,39 @@ jobs:
                  exit 1
                fi'
 
+      - name: Riscontro ricerca installata e barriere anonime
+        id: search_runtime
+        if: ${{ steps.gate.outputs.superato != 'true' }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          mkdir -p artifacts/deploy
+          python3 deploy/hetzner/verify_search_runtime.py --build-manifest \
+            --expected-sha "$GITHUB_SHA" > "$RUNNER_TEMP/iusentra-search-manifest.json"
+          ssh -i ~/.ssh/id_deploy -o BatchMode=yes -o ConnectTimeout=15 \
+              -o ServerAliveInterval=30 -o StrictHostKeyChecking=yes \
+              -o UserKnownHostsFile=~/.ssh/known_hosts \
+              "$HETZNER_USER@$HETZNER_HOST" \
+              "cd /opt/iusentra/repo && docker compose --env-file /opt/iusentra/.env.hetzner -f deploy/hetzner/docker-compose.hetzner.yml exec -T app python -m deploy.hetzner.verify_search_runtime --expected-sha '$GITHUB_SHA' --manifest -" \
+              < "$RUNNER_TEMP/iusentra-search-manifest.json" \
+              | tee artifacts/deploy/search-runtime-verification.json
+
+      - name: Riscontro SQL dei registri letture installati
+        id: reading_registries
+        if: ${{ steps.gate.outputs.superato != 'true' }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          mkdir -p artifacts/deploy
+          source_sha="$(sha256sum deploy/hetzner/verify_reading_registries.py | cut -d ' ' -f 1)"
+          [[ "$source_sha" =~ ^[0-9a-f]{64}$ ]] || exit 1
+          ssh_args=(-i "$HOME/.ssh/id_deploy" -o BatchMode=yes -o IdentitiesOnly=yes -o ConnectTimeout=15
+                    -o ServerAliveInterval=30 -o StrictHostKeyChecking=yes
+                    -o UserKnownHostsFile="$HOME/.ssh/known_hosts" -o GlobalKnownHostsFile=/dev/null)
+          ssh "${ssh_args[@]}" "$HETZNER_USER@$HETZNER_HOST" \
+            "cd /opt/iusentra/repo && docker compose --env-file /opt/iusentra/.env.hetzner -f deploy/hetzner/docker-compose.hetzner.yml exec -T app sh -c 'exec timeout --kill-after=15 270 python -m deploy.hetzner.verify_reading_registries --tenant-registry \"\${PCT_TENANTS_REGISTRY:-/data/tenants.json}\" --expected-sha \"\$1\" --expected-source-sha \"\$2\" --page-size 100' _ '$GITHUB_SHA' '$source_sha'" \
+            | tee artifacts/deploy/reading-registries-verification.json
+
       - name: Aggiorna inventario OpenGA preservando indice e modello
         if: ${{ steps.gate.outputs.superato != 'true' }}
         run: |
@@ -710,6 +743,8 @@ jobs:
             echo "| Cache prima del backup | ${{ steps.cache_preflight.outcome || 'non eseguita' }} |"
             echo "| Cache dopo deploy | ${{ steps.cache_postdeploy.outcome || 'non eseguita' }} |"
             echo "| Ricevuta manutenzione | ${{ steps.cleanup_report.outcome || 'non eseguita' }} |"
+            echo "| Ricerca installata e barriere anonime | ${{ steps.search_runtime.outcome || 'non eseguita' }} |"
+            echo "| Registri letture (riscontro SQL) | ${{ steps.reading_registries.outcome || 'non eseguita' }} |"
             echo "| Esito | ${{ job.status }} |"
             echo
             if [ '${{ steps.https_public.outcome }}' = 'success' ]; then

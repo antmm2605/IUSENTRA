@@ -20,30 +20,37 @@ import logging
 import os
 import re
 import time
+from contextlib import nullcontext
 from dataclasses import dataclass, field
-from email import policy
-from email.parser import BytesParser
 from pathlib import Path
 from typing import Any, Callable
 
 from pct.notifica_atto_l53 import e_notificazione_l53
-from pct.notifiche_pec_storiche_prova import Invio, LetturaRelata, prova_spedizioni
-from pct.pec_ricevute_archivio import tipo_eml_storico
-from pct.registro_notifiche_storiche import assicura_schema, esiti_salvati, registra_esiti, registra_spedizioni
+from pct.notifiche_pec_storiche_prova import Invio, LetturaRelata, esamina_invio, prova_spedizioni
+from pct.pec_ricevute_archivio import message_id_indizio, tipo_eml_storico
+from pct.registro_notifiche_storiche import (
+    assicura_schema, concludi_transazione, impronta_fonti, pubblicazione_esiti, registra_esiti,
+    registra_spedizioni, ricevute_salvate, revisione_esiti,
+)
+from web.services.notifiche_pec_storiche_fonti import (
+    impronte_documenti_fascicolo, impronte_oggetti, oggetto_pec_corrispondente, riferimenti_pec_censiti,
+)
+from web.services.notifiche_pec_storiche_fatti import (
+    registra_date_ricevuta, registra_perfezionamenti, verifica_inventario,
+)
 from pct.ricevute_pec_gestore import (
     VERSIONE, EsitoRicevuta, esito_da_dizionario, originale_certificato, verifica_ricevuta_gestore,
 )
 
 logger = logging.getLogger(__name__)
 LETTORE = "ricevute_pec_gestore"
-_PARSER = BytesParser(policy=policy.default)
-_PREFISSO_RICEVUTA = re.compile(r"^\s*(ACCETTAZIONE|CONSEGNA|AVVENUTA CONSEGNA)\s*:", re.IGNORECASE)
+_PREFISSO_RICEVUTA = re.compile(r"^\s*(ACCETTAZIONE|CONSEGNA|AVVENUTA CONSEGNA|(?:AVVISO DI )?MANCATA CONSEGNA(?: PER SUP\. TEMPO MASSIMO)?|(?:AVVISO DI )?NON ACCETTAZIONE|ANOMALIA|ERRORE)\s*:", re.IGNORECASE)
 _MASSIMO_EML = 32 * 1024 * 1024
 _CACHE_CASELLA: dict[str, tuple[tuple[int, int], "IndiceCasella"]] = {}
 
 
 def _id(valore: Any) -> str:
-    return re.sub(r"[\s<>]+", "", str(valore or "")).casefold()
+    return str(valore or "").strip().strip("<>")
 
 
 @dataclass
@@ -65,24 +72,27 @@ class IndiceCasella:
         return decrypt_doc(percorso.read_bytes())
 
 
-def indice_casella(percorso_casella: str | Path | None) -> IndiceCasella:
+def indice_casella(percorso_casella: str | Path | None, *, conn: Any = None, tenant: str = "") -> IndiceCasella:
     """Indice della casella (``casella.json``), ricostruito solo quando il file cambia."""
     if not percorso_casella:
         return IndiceCasella()
     percorso = Path(percorso_casella)
-    try:
-        stato = percorso.stat()
-    except OSError:
-        return IndiceCasella()
+    stato = percorso.stat()
     firma = (int(stato.st_mtime_ns), int(stato.st_size))
-    salvato = _CACHE_CASELLA.get(str(percorso))
+    chiave_cache = f"{tenant}:{percorso.resolve()}"
+    salvato = _CACHE_CASELLA.get(chiave_cache)
     if salvato and salvato[0] == firma:
         return salvato[1]
     indice = IndiceCasella(cartella=percorso.parent)
-    try:
-        messaggi = json.loads(percorso.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return indice
+    intestazioni = {}
+    nuove_intestazioni = []
+    prefisso = hashlib.sha256(str(percorso.resolve()).encode()).hexdigest()
+    if conn is not None:
+        assicura_schema(conn)
+        intestazioni = ricevute_salvate(conn, tenant=tenant, fascicolo_id="")
+    messaggi = json.loads(percorso.read_text(encoding="utf-8"))
+    if not isinstance(messaggi, (list, dict)):
+        raise ValueError("Indice della casella PEC non valido.")
     for voce in (messaggi.values() if isinstance(messaggi, dict) else messaggi or []):
         if not isinstance(voce, dict) or not voce.get("eml_file"):
             continue
@@ -92,14 +102,25 @@ def indice_casella(percorso_casella: str | Path | None) -> IndiceCasella:
         if str(voce.get("cartella") or "").upper() == "INVIATI" and not _PREFISSO_RICEVUTA.match(oggetto):
             indice.inviati.setdefault(_id(voce.get("message_id")), []).append(voce)
         elif _PREFISSO_RICEVUTA.match(oggetto):
-            try:
-                intestazione = _PARSER.parsebytes(indice.raw(voce)[:65536], headersonly=True)
-            except Exception:
-                continue
-            riferimento = _id(intestazione["X-Riferimento-Message-ID"])
+            chiave = f"indice:{prefisso}:{voce.get('id')}"
+            noto = intestazioni.get(chiave, {})
+            sha = str(voce.get("eml_sha256") or "").lower()
+            if sha and noto.get("impronta") == sha:
+                riferimento = str(noto.get("msgid") or "")
+            else:
+                raw = indice.raw(voce)
+                if not sha or hashlib.sha256(raw).hexdigest() != sha:
+                    raise ValueError("Fonte PEC dell'indice assente o diversa dall'impronta registrata.")
+                riferimento = _id(message_id_indizio(raw))
+                nuove_intestazioni.append({"riferimento": chiave, "impronta": sha, "verificata": False,
+                                           "codice": "sola_intestazione", "motivo": "", "msgid": riferimento})
             if riferimento:
                 indice.ricevute.setdefault(riferimento, []).append(voce)
-    _CACHE_CASELLA[str(percorso)] = (firma, indice)
+    if conn is not None and nuove_intestazioni:
+        registra_esiti(conn, tenant=tenant, fascicolo_id="", versione=VERSIONE,
+                       ricevute=nuove_intestazioni, spedizioni=[])
+        concludi_transazione(conn)
+    _CACHE_CASELLA[chiave_cache] = (firma, indice)
     return indice
 
 
@@ -134,129 +155,259 @@ def _casella_studio() -> str:
 
 
 def _impronta_fascicolo(inventario: str, casella: str, voci_casella: list[dict]) -> str:
-    righe = [VERSIONE, inventario, casella.casefold(), *sorted(f"{v.get('id')}:{v.get('eml_sha256')}" for v in voci_casella)]
+    righe = [inventario, casella.casefold(), *sorted(f"{v.get('id')}:{v.get('eml_sha256')}" for v in voci_casella)]
     return hashlib.sha256("|".join(righe).encode()).hexdigest()
+
+
+def _derivazioni(salvati: dict[str, dict], lettore_relata):
+    invii, relate = {}, {}
+    for voce in salvati.values():
+        for chiave in ("analisi_invio", "analisi_originale"):
+            analisi = voce.get(chiave)
+            if not isinstance(analisi, dict):
+                continue
+            invii[analisi["sha256"]] = analisi
+            for relata in analisi.get("relate") or ():
+                if not relata.get("errore") and relata.get("lettura"):
+                    relate[(relata["sha256"], Path(relata["file"]).suffix.casefold())] = relata["lettura"]
+
+    def leggi_relata(data, nome):
+        chiave = (hashlib.sha256(data).hexdigest(), Path(nome).suffix.casefold())
+        if chiave not in relate:
+            lettura = lettore_relata(data, nome)
+            relate[chiave] = {"testo": lettura.testo, "firma_integra": lettura.firma_integra,
+                             "codice_fiscale_firmatario": lettura.codice_fiscale_firmatario}
+        return LetturaRelata(**relate[chiave])
+
+    def analizza(raw, riferimento, fonte):
+        sha = hashlib.sha256(raw).hexdigest()
+        if sha not in invii:
+            invii[sha] = esamina_invio(Invio(riferimento, raw, fonte), leggi_relata)
+        return {**invii[sha], "riferimento": riferimento, "fonte": fonte}
+
+    return analizza, invii
+
+
+def _leggi_fonte(raw, riferimento, fonte, casella, verifica, analizza):
+    tipo = tipo_eml_storico(raw)
+    if tipo == "invio":
+        analisi = analizza(raw, riferimento, fonte)
+        esito = EsitoRicevuta(riferimento, hashlib.sha256(raw).hexdigest(), "non_ricevuta",
+                              firmatario={"_tipo_eml": "invio", "_msgid": analisi["message_id"]})
+    elif tipo == "ricevuta":
+        esito = verifica(raw, riferimento=riferimento, casella_studio=casella)
+        analisi = None
+    else:
+        esito = EsitoRicevuta(riferimento, hashlib.sha256(raw).hexdigest(), "non_ricevuta")
+        analisi = None
+    voce = esito.come_dizionario()
+    voce.update(tipo_eml=tipo, msgid=voce["msgid"] or esito.firmatario.get("_msgid", ""),
+                ripetibile=esito.ripetibile, _casella=casella.strip().casefold())
+    if esito.codice == "non_ricevuta":
+        voce["motivo"] = ""
+    if analisi is not None:
+        voce["analisi_invio"] = analisi
+    if esito.verificata and esito.ricevuta.tipo == "avvenuta-consegna":
+        originale = originale_certificato(raw)
+        if originale:
+            voce["analisi_originale"] = analizza(originale, f"{riferimento}#postacert.eml", "ricevuta_completa")
+    return voce
 
 
 def esamina_fascicolo(fascicolo: Any, *, conn: Any, tenant: str, casella: str, registro: Any, indice: IndiceCasella,
                       leggi_bytes: Callable[[str, Any], bytes], verifica: Callable[..., EsitoRicevuta] = verifica_ricevuta_gestore,
-                      lettore_relata=leggi_relata_file) -> dict[str, Any]:
-    """Esamina un fascicolo; restituisce i conteggi. Scrive solo nel registro delle notifiche e negli esiti."""
+                      lettore_relata=leggi_relata_file, tenant_letture: str | None = None) -> dict[str, Any]:
+    """Legge le sole fonti nuove/cambiate, poi ricompone la prova dai riscontri SQL.
+
+    Le fonti documento hanno prenotazione nel controllore. Per quelle della casella
+    senza Oggetto censito, il vincolo è fonte/hash e CAS del DB studio: nessuna
+    transazione distribuita né ricevuta fittizia nel registro delle letture.
+    """
+    from pct.registro_letture.controller_modello import FonteSuperata, StatoPrenotazione
     from pct.registro_letture.modello import impronta_inventario
     from web.services.archivio_letture_runtime import _formato_documento
 
     fascicolo_id = str(fascicolo.id)
-    oggetti = [o for o in registro.oggetti(tenant, fascicolo_id) if o.tipo == "documento"]
-    impronte = {o.oggetto_id: str(o.sha256 or "").lower() for o in oggetti}
-    for documento in fascicolo.documenti:
-        impronte.setdefault(str(documento.id), str(getattr(documento, "hash_sha256", "") or "").lower())
+    tenant_letture = tenant_letture or tenant
+    oggetti = [o for o in registro.oggetti(tenant_letture, fascicolo_id) if o.presente]
+    per_id = {o.oggetto_id: o for o in oggetti if o.tipo == "documento"}
+    impronte = {k: str(o.sha256 or "").lower() for k, o in per_id.items()}
+    per_fonte = {}
+    if impronte_documenti_fascicolo(fascicolo, oggetti) != impronte_oggetti(oggetti):
+        raise FonteSuperata("Metadati del fascicolo non allineati all’inventario corrente.")
     eml = [d for d in fascicolo.documenti if _formato_documento(d) == ".eml"]
-    if not eml:
+    riga = registro.impronta_fascicolo(tenant_letture, fascicolo_id, LETTORE)
+    if not eml and not any(o.tipo == "pec" for o in oggetti) and not riga:
         return {"esaminato": False}
     assicura_schema(conn)
-    salvati = esiti_salvati(conn, tenant=tenant, fascicolo_id=fascicolo_id)
-    msgid_noti = {_id(d.get("msgid")) for d in salvati.values() if d.get("msgid")}
-    voci_casella = [v for m in msgid_noti for v in indice.inviati.get(m, []) + indice.ricevute.get(m, [])]
+    salvati = ricevute_salvate(conn, tenant=tenant, fascicolo_id=fascicolo_id)
+    eml_ids = {str(d.id) for d in eml}
+    noti = {_id(v.get("msgid")) for k, v in salvati.items() if k in eml_ids and v.get("msgid")}
+    noti |= riferimenti_pec_censiti(indice, oggetti)
+    voci_casella = [v for m in noti for v in indice.inviati.get(m, []) + indice.ricevute.get(m, [])]
     inventario = impronta_inventario(oggetti)
     impronta = _impronta_fascicolo(inventario, casella, voci_casella)
-    riga = registro.impronta_fascicolo(tenant, fascicolo_id, LETTORE)
-    precedente = json.loads(str((riga or {}).get("esito_json") or "{}")).get("impronta_completa") if riga else ""
-    if registro.fascicolo_invariato(tenant, fascicolo_id, LETTORE, inventario, versione=VERSIONE) and precedente == impronta:
+    checkpoint = json.loads(str((riga or {}).get("esito_json") or "{}"))
+    precedente = checkpoint.get("impronta_completa", "")
+    revisione_iniziale = revisione_esiti(conn, tenant=tenant, fascicolo_id=fascicolo_id)
+    versioni = {str(v.get("_versione") or "") for v in salvati.values()} | {VERSIONE}
+    legacy = {hashlib.sha256("|".join([v, inventario, casella.casefold(),
+              *sorted(f"{r.get('id')}:{r.get('eml_sha256')}" for r in voci_casella)]).encode()).hexdigest() for v in versioni}
+    if (riga and riga.get("stato") == "completa" and precedente in {impronta, *legacy}
+            and checkpoint.get("revisione_riscontri", revisione_iniziale) == revisione_iniziale):
         return {"esaminato": False, "invariato": True}
-    esiti: list[EsitoRicevuta] = []
-    invii: list[Invio] = []
-    da_ripetere = False
 
-    lettori: dict[str, Callable[[], bytes]] = {}
+    analizza, analisi_per_hash = _derivazioni(salvati, lettore_relata)
+    invii_noti = {_id(v.get("msgid")) for k, v in salvati.items()
+                  if k in eml_ids and v.get("impronta") == impronte.get(k) and v.get("tipo_eml") == "invio"}
+    originali_legacy = {}
+    for k, v in sorted(salvati.items()):
+        if (k in eml_ids and v.get("impronta") == impronte.get(k) and v.get("verificata")
+                and v.get("tipo") == "avvenuta-consegna" and not v.get("analisi_originale")):
+            originali_legacy.setdefault(_id(v.get("msgid")), k)
+    correnti: dict[str, dict] = {}
+    bloccati: dict[str, str] = {}
+    non_censite: set[str] = set()
+    letture_nuove = 0
+    revisione_attesa = revisione_iniziale
 
-    def esamina(riferimento: str, sha: str, leggi: Callable[[], bytes], fonte: str) -> None:
-        nonlocal da_ripetere
-        lettori[riferimento] = leggi
-        noto = salvati.get(sha) if sha else None
-        if (noto and noto.get("_versione") == VERSIONE and noto.get("riferimento") == riferimento
-                and not noto.get("ripetibile") and noto.get("tipo_eml") != "invio"):
-            # Stessa impronta, stessa versione del verificatore: l'esito vale, il file non si rilegge.
-            esiti.append(esito_da_dizionario(noto))
+    def esamina(riferimento, sha, leggi, fonte, oggetto=None):
+        nonlocal letture_nuove, revisione_attesa
+        if oggetto is not None:
+            per_fonte[riferimento] = oggetto
+        elif fonte == "casella":
+            non_censite.add(riferimento)
+        if oggetto is not None and not sha:
+            bloccati[riferimento] = "impronta_chiara_non_disponibile"
             return
-        raw = leggi()
-        tipo = tipo_eml_storico(raw)
-        if tipo == "invio":
-            invii.append(Invio(riferimento, raw, fonte))
-            messaggio = _PARSER.parsebytes(raw[:65536], headersonly=True)
-            esiti.append(EsitoRicevuta(riferimento, hashlib.sha256(raw).hexdigest(), "non_ricevuta",
-                                       firmatario={"_tipo_eml": "invio", "_msgid": str(messaggio["Message-ID"] or "")}))
+        noto = salvati.get(riferimento)
+        cache = bool(noto and sha and noto.get("impronta") == sha
+                     and (noto.get("_casella") == casella.strip().casefold()
+                          or (not noto.get("_casella") and (not noto.get("verificata")
+                              or set(noto.get("mittenti") or ()) == {casella.strip().casefold()}))))
+        prenotazione = None
+        if oggetto is not None:
+            decisione = registro.prenota_lettura(tenant_letture, fascicolo_id, oggetto, LETTORE)
+            if decisione.stato == StatoPrenotazione.OCCUPATA:
+                bloccati[riferimento] = "lettura_occupata"
+                return
+            if decisione.stato == StatoPrenotazione.ACQUISITA:
+                prenotazione = decisione.prenotazione
+            elif not cache:
+                bloccati[riferimento] = "derivazione_non_disponibile"
+                return
+        recupero = bool(prenotazione and prenotazione.recupero_generazione > 0)
+        if cache and noto.get("tipo_eml") == "invio" and not noto.get("analisi_invio") and sha in analisi_per_hash:
+            noto = {**noto, "analisi_invio": {**analisi_per_hash[sha], "riferimento": riferimento, "fonte": fonte}}
+        mancante = cache and noto.get("tipo_eml") == "invio" and not noto.get("analisi_invio")
+        if cache and originali_legacy.get(_id(noto.get("msgid"))) == riferimento:
+            pronti = {_id(v[k]["message_id"]) for v in correnti.values()
+                       for k in ("analisi_invio", "analisi_originale") if v.get(k)}
+            mancante = mancante or (_id(noto.get("msgid")) not in invii_noti | pronti)
+        if cache and not recupero and not mancante:
+            correnti[riferimento] = {k: v for k, v in noto.items() if k != "_versione"}
+            if prenotazione is None:
+                return
+        elif oggetto is None and fonte == "documento":
+            bloccati[riferimento] = "fonte_non_censita"
             return
-        if tipo != "ricevuta":
-            esiti.append(EsitoRicevuta(riferimento, hashlib.sha256(raw).hexdigest(), "non_ricevuta", firmatario={"_tipo_eml": ""}))
-            return
-        esito = verifica(raw, riferimento=riferimento, casella_studio=casella)
-        da_ripetere = da_ripetere or esito.ripetibile
-        esiti.append(esito)
+        with registro.lettura_in_corso(prenotazione) if prenotazione else nullcontext():
+            if mancante and not recupero:
+                voce = {k: v for k, v in noto.items() if k != "_versione"}
+                bloccati[riferimento] = "cache_estrazione_assente"
+            elif riferimento in correnti and not recupero:
+                voce = correnti[riferimento]
+            else:
+                raw = leggi()
+                if not sha or hashlib.sha256(raw).hexdigest() != sha:
+                    raise FonteSuperata("Impronta della fonte diversa da quella censita.")
+                voce = _leggi_fonte(raw, riferimento, fonte, casella, verifica, analizza)
+                letture_nuove += 1
+            stato = "errore" if mancante and not recupero else (
+                "letto" if voce["verificata"] or voce["codice"] == "non_ricevuta" else "errore")
+            with registro.pubblicazione_lettura(prenotazione) if prenotazione else nullcontext():
+                with pubblicazione_esiti(conn, tenant=tenant, fascicolo_id=fascicolo_id,
+                                          revisione_attesa=revisione_attesa) as revisione_pubblicata:
+                    registra_esiti(conn, tenant=tenant, fascicolo_id=fascicolo_id, versione=VERSIONE,
+                                   ricevute=[voce], spedizioni=[])
+                concludi_transazione(conn)
+                revisione_attesa = revisione_pubblicata
+                if prenotazione:
+                    registra_date_ricevuta(registro, tenant_letture, fascicolo_id, oggetto, voce)
+                    registro.segna_letto(tenant_letture, fascicolo_id, oggetto, LETTORE, versione=VERSIONE, stato=stato,
+                                        esito={"codice": bloccati.get(riferimento) or voce["codice"],
+                                               "verificata": voce["verificata"], "impronta": sha})
+            correnti[riferimento] = voce
 
-    for documento in eml:
-        esamina(str(documento.id), impronte.get(str(documento.id), ""), lambda d=documento: leggi_bytes(fascicolo_id, d), "documento")
-    msgid = {_id(e.ricevuta.message_id) for e in esiti if e.ricevuta} | {
-        _id(e.firmatario.get("_msgid")) for e in esiti if e.firmatario.get("_msgid")}
-    for m in sorted(x for x in msgid if x):
-        for voce in indice.inviati.get(m, []):
-            raw = indice.raw(voce)
-            if raw:
-                invii.append(Invio(f"casella:{voce.get('id')}", raw, "casella"))
-        for voce in indice.ricevute.get(m, []):
-            esamina(f"casella:{voce.get('id')}", str(voce.get("eml_sha256") or "").lower(), lambda v=voce: indice.raw(v), "casella")
-    spedizioni = prova_spedizioni(esiti, invii, casella_studio=casella, documenti=impronte, leggi_relata_file=lettore_relata,
-                                  originali=_originali_certificati(esiti, invii, lettori))
-    dettagli = {e.riferimento: e.come_dizionario() for e in esiti if e.ricevuta}
-    righe = []
-    for e in esiti:
-        voce = e.come_dizionario()
-        voce["tipo_eml"] = e.firmatario.get("_tipo_eml", "ricevuta")
-        voce["msgid"] = voce["msgid"] or e.firmatario.get("_msgid", "")
-        voce["ripetibile"] = e.ripetibile
-        if e.codice == "non_ricevuta":
-            voce["motivo"] = ""
-        righe.append(voce)
-    conteggio = registra_spedizioni(conn, tenant=tenant, fascicolo_id=fascicolo_id, casella=casella,
-                                    spedizioni=spedizioni, ricevute=dettagli)
-    registra_esiti(conn, tenant=tenant, fascicolo_id=fascicolo_id, versione=VERSIONE, ricevute=righe, spedizioni=spedizioni)
-    conn.commit()
-    # Le voci della casella per queste spedizioni entrano nell'impronta del giro: arrivi nuovi riaprono il fascicolo.
-    voci_casella = [v for m in msgid for v in indice.inviati.get(m, []) + indice.ricevute.get(m, [])]
-    registro.segna_fascicolo(
-        tenant, fascicolo_id, LETTORE, impronta=inventario, oggetti_totali=len(eml), oggetti_letti=len(esiti),
-        stato="parziale" if da_ripetere else "completa", versione=VERSIONE,
-        esito={"impronta_completa": "" if da_ripetere else _impronta_fascicolo(inventario, casella, voci_casella),
-               "provate": sum(1 for s in spedizioni if s.provata), "dubbi": sum(1 for s in spedizioni if not s.provata)},
-    )
-    if conteggio["creati"] or conteggio["da_rivedere"]:
+    # Prima fonti nuove e invii: una nuova copia utile può già risolvere un buco legacy.
+    for documento in sorted(eml, key=lambda d: (
+            str(d.id) in salvati, salvati.get(str(d.id), {}).get("tipo_eml") != "invio", str(d.id))):
+        riferimento = str(documento.id)
+        esamina(riferimento, impronte.get(riferimento, ""), lambda d=documento: leggi_bytes(fascicolo_id, d),
+                "documento", per_id.get(riferimento))
+    msgid = {_id(v.get("msgid")) for v in correnti.values() if v.get("msgid")} | riferimenti_pec_censiti(indice, oggetti)
+    voci_casella = []
+    for m in sorted(msgid):
+        for voce in indice.inviati.get(m, []) + indice.ricevute.get(m, []):
+            riferimento = f"casella:{voce.get('id')}"
+            if riferimento in correnti:
+                continue
+            voci_casella.append(voce)
+            esamina(riferimento, str(voce.get("eml_sha256") or "").lower(), lambda v=voce: indice.raw(v), "casella",
+                    oggetto_pec_corrispondente(oggetti, voce))
+    fonti = {**impronte_oggetti(oggetti), **{f"casella:{v.get('id')}": str(v.get("eml_sha256") or "").lower() for v in voci_casella}}
+    if impronte_oggetti(registro.oggetti(tenant_letture, fascicolo_id)) != impronte_oggetti(oggetti):
+        raise FonteSuperata("Inventario cambiato prima della pubblicazione della prova.")
+
+    if (not letture_nuove and precedente == _impronta_fascicolo(inventario, casella, voci_casella)
+            and checkpoint.get("revisione_riscontri") == revisione_esiti(conn, tenant=tenant, fascicolo_id=fascicolo_id)
+            and checkpoint.get("derivazioni_mancanti", {}) == bloccati):
+        return {"esaminato": False, "invariato": True}
+    esiti = [esito_da_dizionario(v) for v in correnti.values()]
+    preparati = [v[k] for v in correnti.values() for k in ("analisi_invio", "analisi_originale") if v.get(k)]
+    spedizioni = prova_spedizioni(esiti, [], casella_studio=casella, documenti=impronte,
+                                  leggi_relata_file=lettore_relata, invii_esaminati=preparati)
+    conteggio = {"creati": 0, "invariati": 0, "da_rivedere": 0, "respinti": 0}
+    if not bloccati:
+        with registro.pubblicazione_evento() as registro_conn:
+            verifica_inventario(registro, registro_conn, tenant_letture, fascicolo_id, oggetti)
+            with pubblicazione_esiti(conn, tenant=tenant, fascicolo_id=fascicolo_id,
+                                      revisione_attesa=revisione_attesa) as revisione_pubblicata:
+                conteggio = registra_spedizioni(conn, tenant=tenant, fascicolo_id=fascicolo_id, casella=casella,
+                                                spedizioni=spedizioni, ricevute=correnti)
+                registra_esiti(conn, tenant=tenant, fascicolo_id=fascicolo_id, versione=VERSIONE,
+                               ricevute=[], spedizioni=spedizioni, fonti=fonti, casella=casella)
+                for riferimento, oggetto in per_fonte.items():
+                    if riferimento in correnti:
+                        registra_date_ricevuta(registro, tenant_letture, fascicolo_id, oggetto, correnti[riferimento])
+                registra_perfezionamenti(registro, tenant_letture, fascicolo_id, per_fonte, spedizioni, fonti, casella)
+            concludi_transazione(conn)
+            revisione_attesa = revisione_pubblicata
+    errori = sum(bool(e.codice and e.codice != "non_ricevuta") for e in esiti)
+    dubbi = sum(not s.provata for s in spedizioni)
+    completa = not (bloccati or errori or dubbi or non_censite)
+    segnala = conteggio["creati"] or conteggio["da_rivedere"] or letture_nuove or precedente != _impronta_fascicolo(inventario, casella, voci_casella)
+    with registro.pubblicazione_evento() as registro_conn:
+        verifica_inventario(registro, registro_conn, tenant_letture, fascicolo_id, oggetti)
+        registro.segna_fascicolo(
+            tenant_letture, fascicolo_id, LETTORE, impronta=inventario, oggetti_totali=len({(o.tipo, o.oggetto_id) for o in per_fonte.values()}),
+            oggetti_letti=len({(o.tipo, o.oggetto_id) for k, o in per_fonte.items() if k in correnti and k not in bloccati
+                              and (correnti[k]["verificata"] or correnti[k]["codice"] == "non_ricevuta")}),
+            stato="completa" if completa else ("errore" if errori else "parziale"), versione=VERSIONE,
+            esito={"impronta_completa": _impronta_fascicolo(inventario, casella, voci_casella),
+                   "impronta_fonti": impronta_fonti(fonti, casella), "derivazioni_mancanti": bloccati,
+                   "revisione_riscontri": revisione_attesa, "fonti_casella_senza_prenotazione": sorted(non_censite),
+                   "provate": sum(s.provata for s in spedizioni) if not bloccati else 0, "dubbi": dubbi, "errori": errori},
+        )
+        if segnala:
+            registro.accoda_evento(tenant_letture, fascicolo_id, presidi=True)
+    if segnala:
         _ricalcola(fascicolo_id)
-    return {"esaminato": True, **conteggio,
-            "ricevute": sum(1 for e in esiti if e.codice != "non_ricevuta"),
-            "ricevute_verificate": sum(1 for e in esiti if e.verificata),
-            "provate": sum(1 for s in spedizioni if s.provata), "dubbi": sum(1 for s in spedizioni if not s.provata)}
-
-
-def _originali_certificati(esiti: list[EsitoRicevuta], invii: list[Invio],
-                            lettori: dict[str, Callable[[], bytes]]) -> dict[str, Invio]:
-    """Per le spedizioni senza copia del messaggio inviato: l'originale contenuto in una ricevuta completa verificata."""
-    inviati = set()
-    for invio in invii:
-        try:
-            inviati.add(_id(_PARSER.parsebytes(invio.raw[:65536], headersonly=True)["Message-ID"]))
-        except Exception:
-            continue
-    originali: dict[str, Invio] = {}
-    for esito in sorted((e for e in esiti if e.verificata and e.ricevuta.tipo == "avvenuta-consegna"), key=lambda e: e.riferimento):
-        msgid = _id(esito.ricevuta.message_id)
-        if not msgid or msgid in inviati or msgid in originali or esito.riferimento not in lettori:
-            continue
-        raw = lettori[esito.riferimento]()
-        if hashlib.sha256(raw).hexdigest() != esito.impronta:
-            continue  # il file non è più quello verificato
-        originale = originale_certificato(raw)
-        if originale:
-            originali[msgid] = Invio(f"{esito.riferimento}#postacert.eml", originale, "ricevuta_completa")
-    return originali
+    return {"esaminato": True, **conteggio, "letture_nuove": letture_nuove, "derivazioni_mancanti": bloccati,
+            "fonti_casella_senza_prenotazione": sorted(non_censite),
+            "ricevute": sum(e.codice != "non_ricevuta" for e in esiti),
+            "ricevute_verificate": sum(e.verificata for e in esiti),
+            "provate": sum(s.provata for s in spedizioni) if not bloccati else 0, "dubbi": dubbi, "errori": errori}
 
 
 def _ricalcola(fascicolo_id: str) -> None:
@@ -286,7 +437,7 @@ def giro(app, *, limite: int = 30, secondi: float = 240.0) -> dict[str, int]:
     from web.services.bozze_passi_runtime import _contesto_studio
     from web.services.notification_presidia_runtime import _tenant_id
     from web.services.pannelli_pronti_sfondo import studi
-    from web.services.registro_letture_runtime import registro_corrente
+    from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
 
     totale = {"fascicoli": 0, "invariati": 0, "creati": 0, "da_rivedere": 0, "provate": 0, "dubbi": 0, "errori": 0, "fermato": 0}
     inizio = time.monotonic()
@@ -298,19 +449,19 @@ def giro(app, *, limite: int = 30, secondi: float = 240.0) -> dict[str, int]:
                 continue
             tenant = _tenant_id()
             registro = registro_corrente()
-            indice = indice_casella((getattr(g, "data_paths", {}) or {}).get("EMAIL_CASELLA_DB"))
+            indice = indice_casella((getattr(g, "data_paths", {}) or {}).get("EMAIL_CASELLA_DB"), conn=db.conn, tenant=tenant)
             for fascicolo in get_fascicoli().tutti(archiviati=True):
                 if totale["fascicoli"] >= limite or time.monotonic() - inizio > secondi or _carico_alto():
                     totale["fermato"] = 1
                     return totale
                 try:
                     esito = esamina_fascicolo(fascicolo, conn=db.conn, tenant=tenant, casella=casella, registro=registro,
-                                              indice=indice, leggi_bytes=_bytes_documento)
+                                              indice=indice, leggi_bytes=_bytes_documento, tenant_letture=tenant_corrente())
                 except Exception as exc:  # un fascicolo non ferma gli altri
                     logger.warning("Notifiche PEC storiche non verificate per %s: %s", getattr(fascicolo, "id", "?"), exc)
                     totale["errori"] += 1
                     try:
-                        db.conn.rollback()
+                        concludi_transazione(db.conn, annulla=True)
                     except Exception:
                         pass
                     continue

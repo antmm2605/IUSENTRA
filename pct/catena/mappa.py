@@ -11,8 +11,9 @@ Un meccanismo è un pezzo di codice reale che rimette in moto l'anello quando ca
 - ``ciclo_letture``: ``RegistroLetture.accoda_evento`` → ``archivio_letture_runtime.leggi_fascicolo`` (consegna ai
   presìdi, rettifiche dei termini riletti, esiti delle udienze, proposte dalla sentenza, Lettura preparata e
   conferma dei termini certi). Lo accendono il documento caricato o cambiato (osservatore dei documenti), la PEC
-  collegata (``pec_fascicolo_documenti_runtime``), il testo letto dall'OCR (``_consegna_dopo_ocr``) e le riletture
-  notturne per una versione superata dei motori di lettura;
+  collegata (``pec_fascicolo_documenti_runtime``), il testo letto dall'OCR (``_consegna_dopo_ocr``) e il recupero
+  mirato delle letture incomplete. Una nuova revisione della fonte richiede il lavoro di quel documento;
+  il solo cambio della versione del lettore non riapre una lettura positiva;
 - ``impronta``: i contatori SQL delle fonti del fascicolo (trigger ``pannelli_rev_*``), le tabelle senza fascicolo,
   i file dello studio, il giorno a Roma e la versione (``pct/pannelli_pronti/impronta.py``): il calcolatore dei
   pannelli pronti ricalcola ogni pannello superato;
@@ -29,6 +30,8 @@ Un meccanismo è un pezzo di codice reale che rimette in moto l'anello quando ca
 sono riaccesi da nessun meccanismo che quella fonte mette in moto: è il punto in cui la catena si interrompe.
 I test (``tests/test_catena_mappa.py``) confrontano la mappa con il codice vero: tabelle contate dall'impronta,
 pannelli del catalogo con le loro dipendenze, chiamate presenti nel ciclo delle letture e nel calcolatore.
+La fonte ``versione`` resta una dipendenza delle proiezioni: non è un'autorizzazione a rileggere originali.
+Il censimento delle dipendenze, da solo, non certifica la consegna effettiva a tutti i pannelli.
 """
 
 from __future__ import annotations

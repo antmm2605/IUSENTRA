@@ -110,6 +110,8 @@ def _qualifica_prove_storiche(prove, fatti, documenti) -> None:
                 continue
             identita_allegate = {identita[oid] for oid, h in impronte.items() if h in allegati and oid in identita}
             for prova in prove:
+                if prova.get("tipo_verifica") == "ricevute_gestore":
+                    continue
                 atto_id = prova.get("atto_documento_id")
                 if ((impronte.get(atto_id) in allegati or identita.get(atto_id) in identita_allegate)
                         and (prova.get("documento_id") in eml or str(prova.get("data") or "")[:10] in giorni)):
@@ -125,7 +127,7 @@ def _qualifica_prove_storiche(prove, fatti, documenti) -> None:
 
 
 def raccogli(fascicolo: Any, fatti: list[Any], etichette: dict[str, str],
-             testi: dict[str, str] | None = None) -> tuple[list[DocumentoCatalogato], list[Parte], dict[str, Any]]:
+             testi: dict[str, str] | None = None, *, spedizioni_salvate: list[dict] | None = None) -> tuple[list[DocumentoCatalogato], list[Parte], dict[str, Any]]:
     """Documenti, parti e contesto per il calcolo, dai soli dati già letti.
 
     ``testi``: i testi già salvati nell'indice documentale (nessuna lettura di file). Servono a riconoscere:
@@ -244,16 +246,24 @@ def raccogli(fascicolo: Any, fatti: list[Any], etichette: dict[str, str],
             continue
         if any(f.categoria == "prova_notifica" and f.campo in {"relata", "rdac"} for f in elenco) or etichette.get(oid, "").casefold() == "relata di notifica":
             prove.append(prova_notifica(oid, elenco, etichette, data=_data(oid, "notifica", "data_atto")))
+    from web.services.obblighi_notifica_prove_sql import combina_prove, data_calcolo, prove_salvate_per_atto
+
+    proprietarie = prove_salvate_per_atto(spedizioni_salvate or (), {
+        _testo(d.id): d for d in getattr(fascicolo, "documenti", ()) or ()
+    })
+    prove = combina_prove(prove, [p for p in proprietarie if p["atto_documento_id"] not in precedenti])
     # Termine breve di impugnazione (art. 325 c.p.c.; art. 92 c.p.a.): solo se nel fascicolo c'è una sola
     # copia notificata di sentenza, con relata e consegna, e la data della notificazione è letta e univoca.
     _qualifica_prove_storiche(
         [p for p in prove if etichette.get(str(p.get("atto_documento_id")), "").casefold() == "sentenza"],
         fatti, getattr(fascicolo, "documenti", ()) or (),
     )
-    notifiche_sentenza = {str(prova.get("data") or "")[:10] or _data(prova["documento_id"], "notifica") for prova in prove
-                          if prova.get("verificata") and prova.get("atto_documento_id")
-                          and etichette.get(str(prova["atto_documento_id"]), "").casefold() == "sentenza"
-                          and prova["atto_documento_id"] not in precedenti} - {""}
+    notifiche_sentenza = {
+        data_calcolo(prova) for prova in prove
+        if prova.get("verificata") and prova.get("atto_documento_id")
+        and etichette.get(str(prova["atto_documento_id"]), "").casefold() == "sentenza"
+        and prova["atto_documento_id"] not in precedenti
+    } - {""}
     try:
         anno_ruolo = int(getattr(fascicolo, "anno_rg", 0) or 0)
     except (TypeError, ValueError):
@@ -305,9 +315,12 @@ def _testi_salvati(fascicolo: Any, *, rigoroso: bool = False) -> dict[str, str]:
 def obblighi_fascicolo(fascicolo: Any, *, rigoroso: bool = False) -> list[dict[str, Any]]:
     from web.services.archivio_letture_runtime import fatti_fascicolo
 
+    from web.services.notifiche_pec_storiche_fonti import spedizioni_fascicolo_salvate
+
     fatti = fatti_fascicolo(fascicolo, canonico=False)
     documenti, parti, contesto = raccogli(fascicolo, fatti, _catalogo(fascicolo, rigoroso=rigoroso),
-                                         _testi_salvati(fascicolo, rigoroso=rigoroso))
+                                         _testi_salvati(fascicolo, rigoroso=rigoroso),
+                                         spedizioni_salvate=spedizioni_fascicolo_salvate(fascicolo))
     from web.services.verifica_notifiche_contesto import repository
 
     verifiche = repository().elenco(str(fascicolo.id))
@@ -351,26 +364,49 @@ def obblighi_fascicolo(fascicolo: Any, *, rigoroso: bool = False) -> list[dict[s
 
 
 def allinea_scadenze(fascicolo: Any, obblighi: list[dict[str, Any]] | None = None) -> dict[str, int]:
-    """Gli obblighi da notificare con scadenza futura diventano scadenze da confermare, una volta sola."""
+    """Pubblica proposte e chiude le notifiche eseguite con prove SQL correnti."""
     from pct.scadenziario import StatoTermine, TipoTermine
     from web.helpers import get_scadenziario
 
     obblighi = obblighi if obblighi is not None else obblighi_fascicolo(fascicolo)
     gestore = get_scadenziario()
     fid = _testo(fascicolo.id)
+    if getattr(gestore, "_sql_only", False):
+        from web.services.consegna_destinatari_sql import snapshot_destinatario
+        gestore = snapshot_destinatario(gestore, "scadenziario", fascicolo_id=fid)
     esistenti = {}
     for scadenza in gestore.tutte(id_fascicolo=fid, solo_aperte=False):
         for riga in str(getattr(scadenza, "note", "") or "").splitlines():
             riga = riga.strip()
             if riga.startswith(MARCATORE):
                 esistenti.setdefault(riga, []).append(scadenza)
-    conteggi = {"creati": 0, "esistenti": 0, "aggiornati": 0, "da_verificare": 0}
+    conteggi = {"creati": 0, "esistenti": 0, "aggiornati": 0, "da_verificare": 0, "completati": 0, "riaperti": 0}
+    from web.services.obblighi_notifica_completamento import (
+        RevisioneManualeNecessaria, completa_da_prova, riesamina_completamento,
+    )
+    from web.services.obblighi_notifica_prove_sql import prova_completamento
+    for scadenza in {s.id: s for rows in esistenti.values() for s in rows}.values():
+        try:
+            conteggi["riaperti"] += int(riesamina_completamento(fascicolo, gestore, scadenza))
+        except RevisioneManualeNecessaria:
+            conteggi["da_verificare"] += 1
+    # Un eventuale riesame conserva gli ID e aggiorna solo gli oggetti modificati.
+    for marker, rows in esistenti.items():
+        esistenti[marker] = [gestore.get(row.id) for row in rows if gestore.get(row.id) is not None]
     oggi = oggi_roma().isoformat()
     for obbligo in obblighi:
-        if obbligo["stato"] != STATO_DA_NOTIFICARE or obbligo.get("dati_mancanti") or not obbligo["scadenza"] or obbligo["scadenza"] < oggi:
-            continue
         marcatore = MARCATORE + obbligo["chiave"]
         marcatori = [marcatore, *(MARCATORE + fonte["chiave"] for fonte in obbligo.get("fonti_documentali", []))]
+        trovate = {s.id: s for m in marcatori for s in esistenti.get(m, [])}
+        if prova_completamento(obbligo) is not None:
+            for scadenza in trovate.values():
+                if scadenza.titolo != f"Notificare {obbligo['atti']}"[:120]:
+                    conteggi["da_verificare"] += 1
+                    continue
+                conteggi["completati"] += int(completa_da_prova(fascicolo, obbligo, gestore, scadenza))
+            continue
+        if obbligo["stato"] != STATO_DA_NOTIFICARE or obbligo.get("dati_mancanti") or not obbligo["scadenza"] or obbligo["scadenza"] < oggi:
+            continue
         destinatari = "; ".join(f"{d['nome']} {d['presso']}" for d in obbligo["destinatari"]) or "controparte da individuare"
         nota = (f"Obbligo di notifica letto dal documento «{obbligo['documento']}». Destinatari: {destinatari}. "
                 f"Termine: {obbligo['formula']}. Fonti: {', '.join(obbligo['fonti'])}. Da confermare.\n{marcatore}")
@@ -398,7 +434,14 @@ def allinea_scadenze(fascicolo: Any, obblighi: list[dict[str, Any]] | None = Non
             gestore.aggiorna(corrente.id, **campi, note=f"{note_correnti}\n{rettifica}")
             conteggi["aggiornati"] += 1
             continue
-        nuova = gestore.nuova(**campi, id_fascicolo=fid, note=nota, stato=StatoTermine.BOZZA)
+        import hashlib
+        import json
+        identifier = "obbligo-" + hashlib.sha256(json.dumps(
+            [fid, obbligo["chiave"]], ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()[:32]
+        if gestore.get(identifier) is not None:
+            conteggi["da_verificare"] += 1
+            continue
+        nuova = gestore.nuova(**campi, id=identifier, id_fascicolo=fid, note=nota, stato=StatoTermine.BOZZA)
         esistenti[marcatore] = [nuova]
         conteggi["creati"] += 1
     return conteggi

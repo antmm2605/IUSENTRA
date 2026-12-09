@@ -31,6 +31,7 @@ class OCRJob:
     attempts: int = 0
     tenant_id: str = ""
     registro_path: str = ""
+    worker_id: str = ""
 
 
 class OCRJobStore:
@@ -140,10 +141,11 @@ class OCRJobStore:
             """
             SELECT *
             FROM ocr_jobs
-            WHERE status = 'pending'
+            WHERE status = 'pending' AND updated_at <= ?
             ORDER BY created_at ASC, id ASC
             LIMIT 1
-            """
+            """,
+            (now,),
         ).fetchone()
         if row is None:
             return None
@@ -177,6 +179,7 @@ class OCRJobStore:
             tipo_doc=str(claimed["tipo_doc"] or ""),
             index_path=str(claimed["index_path"] or ""),
             attempts=int(claimed["attempts"] or 0),
+            worker_id=str(claimed["worker_id"] or ""),
             tenant_id=str(claimed["tenant_id"] or "") if "tenant_id" in claimed.keys() else "",
             registro_path=str(claimed["registro_path"] or "") if "registro_path" in claimed.keys() else "",
         )

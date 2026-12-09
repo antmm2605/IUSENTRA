@@ -37,6 +37,18 @@ DECRETO = [
 ]
 
 
+@pytest.fixture(autouse=True)
+def _oggi_del_decreto(monkeypatch):
+    """Le prove di consegna avvengono prima dei termini fissi del PDF sintetico."""
+    from datetime import date
+    import pct.archivio_letture.presidi as presidi
+    from web.services import consegna_presidi_runtime as consegna
+
+    oggi = date(2026, 11, 1)
+    monkeypatch.setattr(presidi, "oggi_roma", lambda: oggi)
+    monkeypatch.setattr(consegna, "oggi_roma", lambda: oggi)
+
+
 def _app(tmp_path):
     """App di prova con lo schema documentale preparato nel modo governato.
 
@@ -44,9 +56,30 @@ def _app(tmp_path):
     va preparato prima (``prepare_document_ai_schema``), come in produzione.
     """
     app = _base_app(tmp_path)
+    app.config["SENTENZA_ECONOMIC_DB"] = str(tmp_path / "economico" / "sentenza_economic.db")
     _prepara_schema_documentale(app)
+    # Le nuove viste sono consultive: anche la fixture deve preparare i veri
+    # proprietari SQL, dopo backup, prima di avviare lettori e presidi.
+    from pct.registro_notifiche_storiche import assicura_schema
+    from pct.scadenziario_sql_adoption import adopt
+    from scripts.query_index_backup import verified_backup
+    from web.services.registro_letture_runtime import tenant_corrente
+    from web.services.storage_runtime import get_request_studio_db
+    with app.test_request_context("/__fixture/preparazione", method="POST"):
+        database = get_request_studio_db(app.config["FASCICOLI_DB"])
+        verified_backup(database, tmp_path / "backup" / "prove-storiche")
+        assicura_schema(database.conn)
+        database.conn.commit()
+        for domain, key in (("agenda", "AGENDA_DB"), ("scadenziario", "SCADENZIARIO_DB")):
+            source = app.config[key]
+            adopt(database, source, tenant=tenant_corrente(),
+                  destination=tmp_path / "backup" / domain, data_root=tmp_path,
+                  writers_drained=True, domain=domain)
+        mailbox = Path(app.config["EMAIL_CASELLA_DB"])
+        if not mailbox.exists():
+            mailbox.parent.mkdir(parents=True, exist_ok=True)
+            mailbox.write_text("{}", encoding="utf-8")
     return app
-
 
 def _pdf(righe: list[str]) -> bytes:
     buffer = io.BytesIO()
@@ -191,6 +224,51 @@ def test_i_fatti_diventano_una_scadenza_e_un_appuntamento(tmp_path: Path):
         assert [a.data_ora for a in appuntamenti] == ["2026-12-16T09:30:00"]
 
 
+def test_termine_storico_conserva_fatto_e_ricevuta_senza_nuova_urgenza(tmp_path, monkeypatch):
+    from datetime import date
+    import pct.archivio_letture.presidi as presidi
+    from web.helpers import get_agenda, get_scadenziario
+    from web.services import consegna_presidi_runtime as consegna
+    from web.services.archivio_letture_runtime import leggi_fascicolo
+    from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
+
+    # Lo stesso PDF: termine passato, udienza ancora futura. La fonte resta
+    # consultabile e verificata; il solo termine non produce una nuova urgenza.
+    monkeypatch.setattr(presidi, "oggi_roma", lambda: date(2026, 12, 9))
+    monkeypatch.setattr(consegna, "oggi_roma", lambda: date(2026, 12, 9))
+    app = _app(tmp_path)
+    fid = _fascicolo_con_decreto(app)
+    with app.app_context():
+        fascicolo = app.extensions["core_runtime"]["get_fascicoli"]().get(fid)
+        first = leggi_fascicolo(fascicolo)
+        registry, tenant = registro_corrente(), tenant_corrente()
+        term = next(f for f in registry.fatti(tenant, fid) if f.campo == "termine")
+        source = registry.oggetto(tenant, fid, term.tipo, term.oggetto_id)
+        assert term.valore == "2026-11-30" and term.verifica == "verificata"
+        assert source is not None and source.presente and term.sha256 == source.impronta
+        report = first["consegne"]["presidi"]["scadenziario"]
+        assert report["non_pertinenti"] == 1 and report["consegnati"] == report["rifiutati"] == 0
+        assert get_scadenziario().tutte(id_fascicolo=fid, solo_aperte=False) == []
+        receipts = registry.consegne(tenant, fid, presidio="scadenziario")
+        assert len(receipts) == 1 and receipts[0].stato == "non_pertinente" and receipts[0].chiusa
+        assert "Data storica" in receipts[0].motivo
+        assert len(get_agenda().tutti()) == 1
+        before = [r.to_dict() for r in registry.letture(tenant, fid)]
+        delivered = receipts[0].to_dict()
+
+        def vietata_rilettura(*args, **kwargs):
+            pytest.fail("Il documento invariato non deve essere riaperto.")
+
+        monkeypatch.setattr("web.services.archivio_letture_runtime._bytes_documento", vietata_rilettura)
+        second = leggi_fascicolo(fascicolo)
+        assert second["fermo"] is True and second["documenti"]["letti"] == 0
+        assert second["consegne"].get("consegnati", 0) == 0
+        assert [r.to_dict() for r in registry.letture(tenant, fid)] == before
+        assert registry.consegne(tenant, fid, presidio="scadenziario")[0].to_dict() == delivered
+        assert get_scadenziario().tutte(id_fascicolo=fid, solo_aperte=False) == []
+        assert len(get_agenda().tutti()) == 1
+
+
 def test_un_fatto_consegnato_non_viene_riconsegnato(tmp_path: Path):
     """La prova che conta: nessun doppione, nemmeno forzando la rilettura."""
     app = _app(tmp_path)
@@ -288,12 +366,12 @@ def test_una_consegna_chiusa_non_torna_mai(tmp_path: Path, stato: str):
         from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
 
         registro, tenant = registro_corrente(), tenant_corrente()
-        registro.segna_consegna(tenant, fascicolo_id, "fatto-x", "scadenziario", stato=stato, riferimento="rif-1")
+        fatto = Fatto(categoria="data", campo="termine", valore="2027-01-31",
+                      id="fatto-x", fascicolo_id=fascicolo_id, verifica="verificata")
+        registro.segna_consegna(tenant, fascicolo_id, fatto.id, "scadenziario", stato=stato,
+                                riferimento="rif-1", fatto=fatto)
 
-        class FattoFinto:
-            id = "fatto-x"
-
-        assert registro.da_consegnare(tenant, fascicolo_id, "scadenziario", [FattoFinto()]) == []
+        assert registro.da_consegnare(tenant, fascicolo_id, "scadenziario", [fatto]) == []
 
 
 def test_un_evento_letto_dalla_pec_arriva_in_cronologia():
@@ -426,3 +504,42 @@ def test_nature_documentali_uguali_di_oggetti_diversi_hanno_identita_distinte():
     assert len(canonici) == 2
     assert {fatto.oggetto_id for fatto in canonici} == {"D1", "D2"}
     assert len({fatto.id for fatto in canonici}) == 2
+
+def test_errore_nella_conferma_riprende_senza_seconda_scadenza(tmp_path, monkeypatch):
+    """Il destinatario SQL ha già scritto; la conferma fallisce: nessun duplicato al retry."""
+    from pct.registro_letture import RegistroLetture
+    from web.helpers import get_agenda, get_scadenziario
+    from web.services.archivio_letture_runtime import leggi_fascicolo
+    from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
+
+    app = _app(tmp_path)
+    fid = _fascicolo_con_decreto(app)
+    original = RegistroLetture.segna_consegna
+    attempts = []
+
+    def fail_once(self, tenant, case, fatto_id, presidio, **kwargs):
+        if presidio == "scadenziario" and not attempts:
+            assert kwargs["fatto"].id == fatto_id
+            attempts.append(fatto_id)
+            raise RuntimeError("conferma SQL temporaneamente indisponibile")
+        return original(self, tenant, case, fatto_id, presidio, **kwargs)
+
+    with app.app_context():
+        fascicolo = app.extensions["core_runtime"]["get_fascicoli"]().get(fid)
+        monkeypatch.setattr(RegistroLetture, "segna_consegna", fail_once)
+        first = leggi_fascicolo(fascicolo)
+        assert first["consegne"].get("errore")
+        assert len(attempts) == 1, "Il test deve interrompere la conferma reale, dopo la scrittura della destinazione."
+        assert "conferma SQL temporaneamente indisponibile" in first["consegne"]["errore"]
+        scadenze = get_scadenziario().tutte(id_fascicolo=fid, solo_aperte=False)
+        assert len(scadenze) == 1
+        reference = scadenze[0].id
+        assert not registro_corrente().consegne(tenant_corrente(), fid, presidio="scadenziario")
+        monkeypatch.setattr(RegistroLetture, "segna_consegna", original)
+        second = leggi_fascicolo(fascicolo, forza=True)
+        assert not second["consegne"].get("errore")
+        scadenze = get_scadenziario().tutte(id_fascicolo=fid, solo_aperte=False)
+        assert [s.id for s in scadenze] == [reference]
+        assert len(get_agenda().tutti()) == 1
+        receipt = registro_corrente().consegne(tenant_corrente(), fid, presidio="scadenziario")[0]
+        assert receipt.riferimento == reference and receipt.chiusa

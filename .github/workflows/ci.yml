@@ -134,6 +134,7 @@ jobs:
           shopt -s nullglob
           targets=(
             core
+            legal_document_ingestion
             pct
             web
             lex
@@ -182,7 +183,7 @@ jobs:
           import sys
           from pathlib import Path
 
-          directories = [Path("pct"), Path("web"), Path("lex"), Path("tests")]
+          directories = [Path("pct"), Path("web"), Path("lex"), Path("tests"), Path("legal_document_ingestion")]
           ok = True
           for directory in directories:
             if directory.exists():
@@ -214,6 +215,71 @@ jobs:
             --cov=tests.test_ci_no_regression_contract \
             --cov-report=term-missing \
             --cov-fail-under=100
+
+
+  reading-contracts:
+    name: Letture native SQLite/PostgreSQL parte ${{ matrix.shard }}/4
+    runs-on: ubuntu-26.04
+    needs: [quality, governance]
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: iusentra_test
+          POSTGRES_PASSWORD: synthetic-test-only
+          POSTGRES_DB: iusentra_reading
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U iusentra_test -d iusentra_reading"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+    env:
+      IUSENTRA_TEST_PG_DSN: "postgresql://iusentra_test:synthetic-test-only@127.0.0.1:5432/iusentra_reading"
+      CONDIVISIONI_TEST_PG_HOST: "127.0.0.1"
+      AUDIT_POSTGRES_USER: "iusentra_test"
+      AUDIT_POSTGRES_DB: "iusentra_reading"
+      AUDIT_POSTGRES_PASSWORD: "synthetic-test-only"
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Dipendenze native e client della stessa versione PostgreSQL
+        run: |
+          python -m pip install --upgrade pip wheel setuptools
+          pip install -c requirements/constraints.txt -r requirements.txt
+          pip install -c requirements/constraints.txt -r requirements-dev.txt
+          pip install -c requirements/constraints.txt psycopg2-binary
+          sudo install -d -m 0755 /usr/share/postgresql-common/pgdg
+          curl --fail --silent --show-error --location https://www.postgresql.org/media/keys/ACCC4CF8.asc -o "$RUNNER_TEMP/iusentra-pgdg.asc"
+          pgdg_fingerprint="$(gpg --show-keys --with-colons "$RUNNER_TEMP/iusentra-pgdg.asc" | awk -F: '$1 == "fpr" { print $10; exit }')"
+          test "$pgdg_fingerprint" = B97B0AFCAA1A47F044F244A07FCC7D46ACCC4CF8
+          sudo install -m 0644 "$RUNNER_TEMP/iusentra-pgdg.asc" /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc
+          . /etc/os-release
+          printf 'Types: deb\nURIs: https://apt.postgresql.org/pub/repos/apt\nSuites: %s-pgdg\nArchitectures: amd64\nComponents: main\nSigned-By: /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc\n' "$VERSION_CODENAME" | sudo tee /etc/apt/sources.list.d/iusentra-pgdg.sources > /dev/null
+          sudo apt-get update -qq
+          sudo apt-get install -y postgresql-client-16 hunspell-it
+          test -f /usr/share/hunspell/it_IT.aff && test -f /usr/share/hunspell/it_IT.dic
+          python -c "from legal_ocr.lessico.italiano import vocabolario_completo; assert vocabolario_completo(), 'Dizionario italiano non disponibile'"
+          /usr/lib/postgresql/16/bin/pg_dump --version
+          echo "/usr/lib/postgresql/16/bin" >> "$GITHUB_PATH"
+      - name: Contratti per fonte e consegna con esiti persistenti
+        run: python tools/run_reading_contracts.py --shard ${{ matrix.shard }} --total-shards 4
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: reading-contracts-${{ github.sha }}-${{ matrix.shard }}
+          path: artifacts/reading-contracts
+          retention-days: 14
+          if-no-files-found: error
 
   governance:
     name: Governance repo

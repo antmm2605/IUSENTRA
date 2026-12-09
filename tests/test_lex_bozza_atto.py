@@ -485,3 +485,114 @@ def test_la_data_di_notifica_senza_il_titolo_non_entra_nel_precetto():
     assert valori == {} and "27/05/2026" in avvisi[0] and len(avvisi) == 2
     valori = {"title_service_date": ("2026-11-10", "x"), "enforcement_title": ("sentenza n. 1/2026", "x")}
     assert scarta_date_senza_atto("CIV_PREC_001", valori) == [] and "title_service_date" in valori
+
+
+def test_f23_cosa_ho_capito_nomina_il_creditore():
+    from lex.harness.fatti import leggi_fatti
+
+    f = leggi_fatti("Preparami una bozza di ricorso per decreto ingiuntivo per un credito di 5.000 euro da fattura "
+                    "(dati fittizi: creditore Alfa srl, debitore Beta srl)")
+    assert (f.assistita.nome, f.controparte.nome) == ("Alfa srl", "Beta srl")
+    # In un'opposizione il creditore è la controparte: non diventa la parte assistita.
+    assert leggi_fatti("Opposizione a decreto ingiuntivo: creditore Alfa srl").assistita.nome == ""
+
+
+def test_controparte_pubblica_completata_dall_indice_pa():
+    """Il Ministero senza sede in anagrafica: sede, CF e PEC dall'IndicePA; difesa ex lege dell'Avvocatura."""
+    from pct.indice_pa import fonte, trova_ente
+
+    assert fonte()["url"].startswith("https://indicepa.gov.it")
+    ministero = trova_ente("Ministero dell'Istruzione e del Merito")
+    assert ministero and ministero["cf"] == "80185250588"
+    assert trova_ente("MIM") == ministero
+    fascicolo = _fascicolo(controparte="Ministero dell'Istruzione e del Merito", cf_controparte="",
+                           avvocato_controparte="Avvocatura Distrettuale dello Stato di Torino")
+    domanda, dati = CASI["CIV_RDI_001"]
+    bozza = _componi("CIV_RDI_001", domanda, dati, fascicolo=fascicolo, parti={})
+    assert "80185250588" in bozza.testo and "Viale di Trastevere" in bozza.testo and "00153 Roma (RM)" in bozza.testo
+    assert "con domicilio ex lege presso l'Avvocatura Distrettuale dello Stato di Torino (art. 11 R.D. 1611/1933)" in bozza.testo
+    assert not any("controparte" in m.etichetta for m in bozza.mancanti)
+    assert bozza.senza_provenienza == []
+    assert any("IndicePA" in d.fonte for d in bozza.compilati)
+    assert trova_ente("Società inesistente di prova") is None
+
+
+# ---------------------------------------------------------------- parti narrative per blocchi brevi
+
+FATTI_STESURA = ["Parte assistita: Alfa Costruzioni S.r.l.", "Controparte: Beta Impianti S.p.A.",
+                 "Documento nel fascicolo: Fattura n. 12/2026", "Data di deposito del ricorso: 01/06/2026"]
+NORME_STESURA = [{"citazione": "art. 633 c.p.c.",
+                  "testo": "Art. 633. (Condizione di ammissibilità). Su domanda di chi è creditore di una somma liquida "
+                           "di danaro, il giudice competente pronuncia ingiunzione di pagamento. Altro comma."}]
+
+
+def _scrivi(risposte):
+    from lex.bozza_narrativa import scrivi_blocchi_brevi
+
+    coda = list(risposte)
+    payload = {"facts": "", "legal_arguments": "", "requests_or_conclusions": ""}
+    return scrivi_blocchi_brevi(model_code="CIV_CIT_001", payload=payload,
+                                campi_modello=["facts", "legal_arguments", "requests_or_conclusions"],
+                                atto="Atto di Citazione", richiesta="citazione", fatti=FATTI_STESURA,
+                                norme=NORME_STESURA, chiama_modello=lambda s, m: (coda.pop(0), "ollama:iusentra-lex:9b"),
+                                noti=[])
+
+
+def test_stesura_per_blocchi_il_codice_inserisce_fatti_e_norme():
+    esito = _scrivi(["N1: Il credito della parte assistita è liquido ed è provato per iscritto.", "C2, C3"])
+    fatto = esito.campi["facts"]
+    assert "Parte assistita: Alfa Costruzioni S.r.l." in fatto and "01/06/2026" in fatto
+    assert "Fattura n. 12/2026" in fatto
+    diritto = esito.campi["legal_arguments"]
+    assert diritto.startswith("Ai sensi dell'art. 633 c.p.c., secondo cui «Su domanda di chi è creditore di una somma "
+                              "liquida di danaro, il giudice competente pronuncia ingiunzione di pagamento.»")
+    assert "provato per iscritto" in diritto
+    conclusioni = esito.campi["requests_or_conclusions"]
+    assert "1) condannare la controparte al pagamento" in conclusioni and "(art. 91 c.p.c.)" in conclusioni
+    assert [a for a in esito.avvertenze if not a.startswith("Fatto: riporta i soli dati verificati")] == []
+
+
+def test_stesura_scarta_i_dati_scritti_a_mano_e_segnala_cosa_manca():
+    esito = _scrivi(["N1: Il 3 marzo 2025 la controparte ha pagato 7.777 euro ai sensi dell'art. 2043 c.c.",
+                     "MANCANO: le domande da proporre e i conteggi delle somme."])
+    assert "legal_arguments" not in esito.campi and "requests_or_conclusions" not in esito.campi
+    assert any("Diritto: nessuna motivazione ha superato i controlli" in a for a in esito.avvertenze)
+    assert any("Conclusioni: da completare, mancano le domande da proporre" in a for a in esito.avvertenze)
+    assert "facts" in esito.campi  # il fatto viene dal fascicolo
+
+
+def test_stesura_ignora_norme_inesistenti_e_rigetto_per_chi_agisce():
+    esito = _scrivi(["N9: Norma inesistente.", "C2, C4"])
+    assert "legal_arguments" not in esito.campi
+    assert "rigettare" not in esito.campi["requests_or_conclusions"]
+
+
+def test_documenti_di_merito_senza_ricevute_e_file_tecnici():
+    from lex.bozza_atto_runtime import documento_di_merito
+
+    for tecnico in ("ACCETTAZIONE: Richiesta pagamento.eml", "DatiAtto.xml.p7m", "26830376s.pdf", "rt_15E000.PDF",
+                    "17_03_2026 ore_ 10_05 CONSEGNA_ Richiesta.eml", "COPIA NON CRITTOGRAFATA DEPOSITO TELEMATICO: Ricorso.EML"):
+        assert not documento_di_merito(tecnico), tecnico
+    for merito in ("Contratto 24-25.PDF", "Lettera di diffida Carta Docenti.PDF", "Sentenza Cassazione.PDF"):
+        assert documento_di_merito(merito)
+
+
+def test_diritto_dai_principi_verificati_dell_harness():
+    from lex.bozza_narrativa import scrivi_blocchi_brevi
+
+    punti = [{"testo": "La carta elettronica spetta al docente con supplenza annuale su posto vacante e disponibile.",
+              "fonti": [{"norma": "art. 1 l. 107/2015", "comma": "", "ancora": "del docente con contratto di supplenza annuale"}]}]
+    coda = ["P1: F1, F99", "C1, C3, C4"]
+    esito = scrivi_blocchi_brevi(model_code="LAV_RIC_001", payload={"legal_arguments": "", "requests_or_conclusions": ""},
+                                 campi_modello=["legal_arguments", "requests_or_conclusions"], atto="Ricorso",
+                                 richiesta="ricorso", fatti=FATTI_STESURA, norme=[], noti=[], punti=punti,
+                                 chiama_modello=lambda s, m: (coda.pop(0), "m"), dati_da_acquisire=["anni scolastici"],
+                                 rimedio="ricorso ex art. 414 c.p.c. per l'accertamento del diritto alla carta e la condanna "
+                                         "del Ministero all'attribuzione")
+    diritto = esito.campi["legal_arguments"]
+    assert "(art. 1 l. 107/2015)" in diritto and "«del docente con contratto di supplenza annuale»" in diritto
+    assert "Nel caso in esame il principio trova riscontro in: Fattura n. 12/2026." in diritto
+    conclusioni = esito.campi["requests_or_conclusions"]
+    assert "1) disporre l'accertamento del diritto alla carta e la condanna del Ministero all'attribuzione" in conclusioni
+    assert "rivalutazione monetaria" in conclusioni  # rito del lavoro: art. 429 c.p.c.
+    assert any("anni scolastici" in a for a in esito.avvertenze)

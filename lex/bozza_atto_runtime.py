@@ -82,6 +82,9 @@ def _timbro():
         return None
 
 
+from .bozza_atto import documento_di_merito  # noqa: E402 - riesportato per i test
+
+
 _CAMPI_DOCUMENTI = {"written_evidence", "documents_offered", "supporting_documents", "documents_list_detailed",
                     "admissible_evidence_or_documents", "supporting_attachments", "essential_attachments"}
 
@@ -122,9 +125,9 @@ def _dati_dal_fascicolo(model_code: str, fascicolo: Any) -> tuple[dict[str, tupl
         if voce.get("stato") == "documento_presente" and voce.get("valore"):
             # I nomi dei documenti valgono solo nei campi che elencano documenti, mai come titolo o fatto.
             elenchi = [c for c in campi if c in _CAMPI_DOCUMENTI]
-            if elenchi:
-                valori[elenchi[0]] = ([n.strip() for n in str(voce["valore"]).split(";") if n.strip()],
-                                      "documenti del fascicolo")
+            nomi = [n.strip() for n in str(voce["valore"]).split(";") if documento_di_merito(n)]
+            if elenchi and nomi:
+                valori[elenchi[0]] = (nomi, "documenti del fascicolo")
         elif voce.get("stato") == "da_confermare":
             letti = _fatti_del_campo(scheda[voce["campo"]], fatti)
             certi = [str(getattr(f, "valore", "")).strip() for f in letti
@@ -159,51 +162,185 @@ _DATE_DI_UN_ATTO = {"title_service_date": "enforcement_title", "principal_amount
                     "injunction_service_date": "injunction_number", "injunction_date": "injunction_number"}
 
 
+def fatti_per_stesura(fascicolo: Any, cliente: Any, payload: dict[str, Any]) -> list[str]:
+    """I FATTI numerati per la stesura: dati del fascicolo, fatti verificati dell'archivio delle letture e documenti.
+
+    Solo dati già presenti nel software (nessuna lettura di documenti in questa richiesta). I fatti «plausibili» o
+    respinti non entrano: un fatto non verificato non si presenta come accertato."""
+    from .bozza_atto import _attr, _data_it, _euro, _testo
+
+    fatti: list[str] = []
+
+    def aggiungi(testo: str) -> None:
+        testo = " ".join(str(testo or "").split()).strip()
+        if testo and testo not in fatti:
+            fatti.append(testo)
+
+    aggiungi(f"Parte assistita: {_testo(payload.get('client_or_sender'))}")
+    aggiungi(f"Controparte: {_testo(payload.get('counterparty_or_recipient'))}")
+    ufficio = ", ".join(x for x in (_attr(fascicolo, "tribunale"), _attr(fascicolo, "sezione")) if x)
+    if ufficio:
+        aggiungi(f"Ufficio giudiziario: {ufficio}")
+    rg = re.sub(r"^R\.?\s*G\.?\s*", "", _attr(fascicolo, "rg_completo"))
+    if rg:
+        aggiungi(f"Ruolo generale: R.G. n. {rg}")
+    if _attr(fascicolo, "giudice"):
+        aggiungi(f"Giudice: {_attr(fascicolo, 'giudice')}")
+    if _attr(fascicolo, "oggetto"):
+        aggiungi(f"Oggetto della causa: {_attr(fascicolo, 'oggetto')}")
+    try:
+        valore = float(getattr(fascicolo, "valore_causa", 0) or 0)
+    except (TypeError, ValueError):
+        valore = 0
+    if valore:
+        aggiungi(f"Valore della causa: {_euro(valore)}")
+    if _attr(fascicolo, "data_prossima_udienza"):
+        aggiungi(f"Prossima udienza: {_data_it(_attr(fascicolo, 'data_prossima_udienza'))}")
+    try:
+        from web.services.archivio_letture_runtime import fatti_fascicolo
+
+        letti = list(fatti_fascicolo(fascicolo)) if fascicolo is not None else []
+    except Exception:  # noqa: BLE001 - senza archivio restano i dati del fascicolo
+        letti = []
+    for f in letti:
+        if getattr(f, "verifica", "") not in {"verificata", "corretta"}:
+            continue
+        if getattr(f, "campo", "") in {"impronta_testo_atto", "natura_documentale"} or getattr(f, "categoria", "") == "parte":
+            continue
+        etichetta = _testo(getattr(f, "etichetta", ""))
+        valore = _testo(getattr(f, "valore", ""))
+        if not etichetta or re.fullmatch(r"[0-9a-f]{32,}|[a-z_]+", valore or "x") and not re.search(r"\d", etichetta):
+            continue
+        gia = not valore or valore in etichetta or _data_it(valore) in etichetta or re.search(r"\d", etichetta)
+        aggiungi(etichetta if gia else f"{etichetta}: {_data_it(valore)}")
+    for documento in (getattr(fascicolo, "documenti", None) or [])[:200]:
+        nome = _testo(getattr(documento, "nome", ""))
+        if not documento_di_merito(nome):
+            continue
+        aggiungi(f"Documento nel fascicolo: {nome}")
+        if len(fatti) >= 60:
+            break
+    return fatti
+
+
+def norme_per_stesura(model_code: str) -> list[dict[str, str]]:
+    """Le NORME della scheda del modello con il testo vigente della biblioteca (le stesse fonti della redazione)."""
+    from pathlib import Path
+
+    from pct.schede_compilazione import scheda_per_modello
+    from web.blueprints.api_v1_ricerca_legale import _normativa_db
+    from web.blueprints.api_v1_schede_fonti import _studio_db
+    from web.services.schede_fonti_runtime import RepositoryFontiStudio
+
+    from .procedura_atti.fonti_scheda import fonti_per_scheda
+
+    scheda = scheda_per_modello(model_code)
+    if not scheda:
+        return []
+    biblioteca = Path(_normativa_db())
+    fonti = fonti_per_scheda(scheda["id"], biblioteca, repository=RepositoryFontiStudio(biblioteca, _studio_db()))
+    norme = []
+    for ref in fonti.fonti_ref:
+        testo = fonti.fonti.get(int(ref["n"]), "")
+        if testo:
+            norme.append({"citazione": f"art. {ref['articolo']} {ref.get('sigla') or ref.get('atto', '')}".strip(),
+                          "testo": testo})
+    return norme
+
+
+_RADICI_DEL_RITO = {"ricor", "lavor", "giudi", "proce", "domand", "citaz", "istan", "atto", "civil", "ordin", "speci",
+                    "somma", "opposi", "appel", "tribu"}
+
+
+def principi_dall_harness(domanda: str, fatti: list[str]) -> tuple[list[dict[str, Any]], str, list[str]]:
+    """Principi di diritto già verificati dall'harness di Lex per la causa (richiesta, oggetto e documenti di merito).
+
+    Ogni principio ha le sue norme e le parole del testo vigente che lo fondano (controllo dell'harness): il diritto
+    dell'atto parte da qui, non da un testo libero del modello."""
+    oggetto = [f.split(":", 1)[1].strip() for f in fatti if f.startswith("Oggetto della causa:")]
+    documenti = [f.split(":", 1)[1].strip() for f in fatti if f.startswith("Documento nel fascicolo:")][:20]
+    testo = domanda + (f". Oggetto: {oggetto[0]}" if oggetto else "") + (". Documenti: " + "; ".join(documenti) if documenti else "")
+    try:
+        from lex.harness import rispondi
+
+        risposta = rispondi(testo)
+    except Exception:  # noqa: BLE001 - senza analisi il diritto si scrive dalle norme della scheda
+        _log.warning("Principi dell'harness non disponibili per la bozza", exc_info=True)
+        return [], "", []
+    if risposta is not None and (risposta.registro or {}).get("scelte"):
+        # L'harness chiede di scegliere lo strumento: decide il fascicolo, se uno solo degli strumenti proposti
+        # compare nei suoi documenti e nell'oggetto («Lettera di diffida Carta Docenti» → carta del docente).
+        contesto = " ".join(oggetto + documenti).lower()
+        punteggi = []
+        for scelta in risposta.registro["scelte"]:
+            nome = (re.search(r"\(strumento: ([^)]+)\)\s*$", scelta) or [None, ""])[1]
+            # Le parole del rito («ricorso», «lavoro», «giudizio») non distinguono lo strumento: contano quelle della materia.
+            radici = {w[:5] for w in re.findall(r"[a-zà-ù]{5,}", nome.lower())} - _RADICI_DEL_RITO
+            punteggi.append((sum(1 for r in radici if r in contesto), scelta))
+        migliori = [x for x in punteggi if x[0] == max((p for p, _ in punteggi), default=0) and x[0] > 0]
+        if len(migliori) == 1:
+            try:
+                risposta = rispondi(migliori[0][1])
+            except Exception:  # noqa: BLE001
+                risposta = None
+    if risposta is None or not risposta.registro:
+        return [], "", []
+    registro = risposta.registro
+    punti = [p for p in (registro.get("6_rimedio", {}).get("conclusione") or []) + (registro.get("11_inquadramento") or [])
+             if p.get("fonti")]
+    return punti, str(registro.get("6_rimedio", {}).get("rimedio") or ""), list(registro.get("13_dati_mancanti") or [])
+
+
+def _chiamata_breve(gateway, user_id: str, provider: str):
+    """Una chiamata per blocco, con risposta breve e il tempo massimo della stesura in sfondo."""
+    def chiama(sistema: str, messaggio: str):
+        risposta = gateway.ask(user_id=user_id, prompt=messaggio, task="redazione_atto", requested_provider=provider,
+                               allow_external=False, system_prompt=sistema, max_tokens=900,
+                               extra_body={"chat_template_kwargs": {"enable_thinking": False}})
+        return risposta.content, f"{risposta.provider}:{risposta.model}"
+    return chiama
+
+
 def _narrativa(fascicolo: Any, cliente: Any, domanda: str):
-    """Le parti narrative dal modello locale con la stesura controllata della redazione guidata."""
+    """Le parti narrative dal modello locale, per blocchi brevi, con fatti e norme inseriti dal codice."""
     if os.getenv("LEX_BOZZA_NARRATIVA", "1").strip().lower() in {"0", "no", "false", "off"}:
         return None
 
     def scrivi(model_code: str, payload: dict[str, Any]) -> dict[str, Any]:
-        from lex.gateway.service import LexGateway
-        from pct.compilatore_atti import campi_modello
-        from pct.schede_lex import decisione
-        from web.blueprints.api_v1_ricerca_legale import _normativa_db
-        from web.blueprints.api_v1_schede_fonti import _studio_db
-        from web.services import redazione_lex_runtime as runtime
-        from web.services.schede_compilazione_runtime import compilazione_per_modello
+        import dataclasses
 
-        risolta = compilazione_per_modello(model_code, payload, fascicolo)
-        if not risolta or not risolta.get("scrive_lex"):
-            return {"avvertenze": ["Per questo modello non c'è una scheda con parti narrative da far scrivere a Lex: "
-                                   "le parti narrative restano da completare."]}
-        scelta = decisione(risolta)
-        if scelta["esito"] == "astensione":
-            return {"avvertenze": [f"Parti narrative non scritte: {scelta['messaggio']}"]}
+        from lex.gateway.service import LexGateway
+        from pct.compilatore_atti import campi_modello, get_modello
+        from web.services import redazione_lex_runtime as runtime
+
+        from .bozza_narrativa import scrivi_blocchi_brevi
+
         gateway = LexGateway()
         provider = runtime.provider_locale(gateway)
         if not provider:
             return {"avvertenze": ["Nessun modello di linguaggio locale attivo: le parti narrative restano da completare."]}
-        utente = _utente()
+        # La stesura gira in sfondo: un blocco può chiedere qualche minuto al modello locale sotto carico.
+        secondi = int(os.getenv("LEX_BOZZA_NARRATIVA_TIMEOUT", "420"))
+        motore = gateway.providers.get(provider)
+        if motore is not None and dataclasses.is_dataclass(getattr(motore, "config", None)):
+            motore.config = dataclasses.replace(motore.config, timeout_seconds=max(secondi, motore.config.timeout_seconds))
+        fatti = fatti_per_stesura(fascicolo, cliente, payload)
+        norme = norme_per_stesura(model_code)
+        punti, rimedio, dati_mancanti = principi_dall_harness(domanda, fatti)
         campi = [str(c.get("name") if isinstance(c, dict) else c) for c in (campi_modello(model_code) or [])]
-        esito = runtime.stesura(model_code=model_code, risolta=risolta, fascicolo=fascicolo, cliente=cliente,
-                                oggetto=domanda, ruolo_assistito="", biblioteca=_normativa_db(),
-                                chiama_modello=runtime.chiamata_gateway(gateway, str(getattr(utente, "id", "")), provider),
-                                campi_modello=campi, studio_db=_studio_db())
-        scritti: dict[str, str] = {}
-        for blocco in esito.get("blocchi", []):
-            campo = blocco.get("campo")
-            if campo:
-                scritti[campo] = (scritti.get(campo, "") + "\n\n" + blocco["testo"]).strip()
-        stato = esito.get("statoConsegna") or {}
-        avvertenze = [f"Parti narrative scritte da Lex ({esito.get('modelloAi')}): stato «{stato.get('stato', '')}»"
-                      + (f" — {'; '.join(map(str, stato.get('motivi', [])[:4]))}" if stato.get("motivi") else "")
-                      + ". Vanno rilette dall'avvocato."]
-        gravi = (esito.get("revisione") or {}).get("gravi") or []
-        if gravi:
-            avvertenze.append("Revisione indipendente: " + "; ".join(" ".join(map(str, g)) for g in gravi[:4]) + ".")
-        return {"campi": scritti, "avvertenze": avvertenze, "modello": f"Lex, modello {esito.get('modelloAi')}",
-                "stato": stato.get("stato", "")}
+        campi += [c for c in ("facts", "requests_or_conclusions") if c in payload and c not in campi]
+        esito = scrivi_blocchi_brevi(
+            model_code=model_code, payload=payload, campi_modello=campi, atto=str(get_modello(model_code)["name"]),
+            richiesta=domanda, fatti=fatti, norme=norme,
+            chiama_modello=_chiamata_breve(gateway, str(getattr(_utente(), "id", "")), provider), noti=[domanda],
+            punti=punti, rimedio=rimedio, dati_da_acquisire=dati_mancanti)
+        avvertenze = list(esito.avvertenze)
+        if esito.campi:
+            avvertenze.insert(0, f"Parti narrative scritte da Lex ({esito.modello}) in {esito.secondi} s, con fatti e "
+                                 "norme inseriti dal software: vanno rilette dall'avvocato.")
+        fonti_principi = [p["testo"] for p in punti] + [f.get("ancora", "") for p in punti for f in p.get("fonti", [])]
+        return {"campi": esito.campi, "avvertenze": avvertenze, "modello": f"Lex, modello {esito.modello}",
+                "fonti": fatti + [n["testo"] for n in norme] + fonti_principi, "dettaglio": esito.dettaglio}
 
     return scrivi
 
@@ -362,6 +499,7 @@ def narrativa_http_payload(question: str) -> dict[str, Any] | None:
                     bozza = prepara_bozza(proposta["domanda"], fascicolo_id=proposta["fascicolo"],
                                           model_code=proposta["modello"], con_narrativa=True)
                     esito = {"bozza": bozza.to_dict() if bozza else None,
+                             "stesura": (bozza.narrativa or {}).get("dettaglio", []) if bozza else [],
                              "sezione": bozza.sezione(con_testo=False) if bozza else "",
                              "testo_da_salvare": _testo_da_salvare(bozza) if bozza else ""}
                 except Exception as exc:  # noqa: BLE001 - l'esito dice cosa non è riuscito, la bozza resta quella compilata

@@ -591,6 +591,11 @@ def componi_bozza(
     if dati.data_notifica:
         _riempi(payload, dati.data_notifica, "injunction_service_date", "title_service_date", "service_date")
 
+    # Documenti offerti o prodotti: solo quelli di merito, mai ricevute PEC, buste o file tecnici del deposito.
+    for campo in ("documents_offered", "written_evidence", "supporting_documents", "documents_list_detailed"):
+        if isinstance(payload.get(campo), list):
+            payload[campo] = [d for d in payload[campo] if documento_di_merito(d)]
+
     # 3. Dati già risolti dal fascicolo (fatti letti, documenti): campi ancora vuoti.
     for campo, (valore, fonte) in (dati_fascicolo or {}).items():
         if campo.startswith("_") and campo not in payload:
@@ -638,6 +643,10 @@ def componi_bozza(
         payload["hearing_date"] = ""
     if _attr(fascicolo, "giudice") and not getattr(fascicolo, "dalla_domanda", False):
         payload["_giudice"] = _attr(fascicolo, "giudice")
+
+    # Controparte pubblica: sede, codice fiscale e PEC dall'Indice delle Pubbliche Amministrazioni (archivio locale).
+    if not lettera_cliente:
+        _controparte_pubblica(payload, fascicolo, compilati)
 
     # 5. Rappresentante legale e foro: dati dell'anagrafica e dello studio che il compilatore non scrive da sé.
     nome_assistito = _testo(payload.get("client_or_sender"))
@@ -711,6 +720,7 @@ def componi_bozza(
                       fascicolo_id=_attr(fascicolo, "id") if not getattr(fascicolo, "dalla_domanda", False) else "")
     noti = valori_noti(domanda, payload, cliente, fascicolo, parti, config, oggi=oggi,
                        escludi=set(CAMPI_NARRATIVI) if narrativa_esito or narrativa is not None else set())
+    noti += [str(f) for f in narrativa_esito.get("fonti", []) or []]  # fatti e norme dati alla stesura
     bozza.senza_provenienza = dati_senza_provenienza(testo, noti)
     mancano_parti = parti_mancanti(testo, model_code)
     if mancano_parti:
@@ -722,6 +732,31 @@ def componi_bozza(
         if abrogate:
             bozza.avvertenze.append("Norme citate non più vigenti: " + ", ".join(abrogate) + ". Vanno sostituite.")
     return bozza
+
+
+def _controparte_pubblica(payload: dict[str, Any], fascicolo: Any, compilati: list[Dato]) -> None:
+    """Completa i dati di una controparte pubblica dall'IndicePA e, se è difesa dall'Avvocatura dello Stato, ne
+    indica il domicilio ex lege presso l'Avvocatura distrettuale (art. 11 R.D. 1611/1933)."""
+    nome = _testo(payload.get("counterparty_or_recipient"))
+    if not nome or nome.startswith("["):
+        return
+    from pct.indice_pa import fonte, sede, trova_ente
+
+    ente = trova_ente(nome, _testo(payload.get("_counterparty_tax_id")))
+    if not ente:
+        return
+    origine = f"IndicePA, {fonte().get('url', 'indicepa.gov.it')}, archivio del {_data_it(fonte().get('scaricato_il', ''))}"
+    for campo, valore, etichetta in (("_counterparty_tax_id", ente.get("cf", ""), "Codice fiscale della controparte"),
+                                     ("_counterparty_address", sede(ente), "Sede della controparte"),
+                                     ("_counterparty_pec", ente.get("pec", ""), "PEC della controparte")):
+        if valore and not _testo(payload.get(campo)):
+            payload[campo] = valore
+            compilati.append(Dato(etichetta, valore, origine))
+    avvocato = _attr(fascicolo, "avvocato_controparte")
+    if re.search(r"(?i)avvocatura", avvocato) and _testo(payload.get("_counterparty_address")):
+        payload["_counterparty_address"] = (f"{payload['_counterparty_address']}, con domicilio ex lege presso "
+                                            f"l'{avvocato} (art. 11 R.D. 1611/1933)")
+        compilati.append(Dato("Difesa della controparte", avvocato, "fascicolo"))
 
 
 def _scrive_lo_studio(payload: dict[str, Any], cliente: Any, dati: DatiDomanda, compilati: list[Dato]) -> None:
@@ -884,6 +919,19 @@ def _accorda_genere(testo: str, genere: str, nome: str) -> str:
     return testo
 
 
+_TECNICI = re.compile(r"(?i)^\s*(?:\d{1,2}_\d{2}_\d{4}\s+ore_?\s*\d{1,2}_\d{2}\s+)?(?:accettazione|consegna|posta certificata|"
+                      r"anomalia|copia non crittografata|deposito telematico|notificazione ai sensi|datiatto|"
+                      r"indicedocumentidepositati|rt_|attestazione di conformit|relata di notifica|nota d.?iscrizione|"
+                      r"decreto (?:di )?fissazione|procura\b|documenti? di identit|autocertificazione)|"
+                      r"\(originale notificato\)|\.(?:xml|p7m|eml|p7s|tsd)\s*$|^\s*\d+s?\.pdf\s*$")
+
+
+def documento_di_merito(nome: Any) -> bool:
+    """Un documento da offrire o produrre: non le ricevute PEC, le buste telematiche o i file tecnici del deposito."""
+    nome = _testo(nome)
+    return bool(nome) and not _TECNICI.search(nome)
+
+
 def _etichetta(model_code: str, campo: str) -> str:
     from pct.compilatore_atti import campi_modello
 
@@ -952,8 +1000,11 @@ def _marcatori(testo: str) -> tuple[str, list[Mancante]]:
     for i, riga in enumerate(righe):
         if riga.strip() != "-":
             continue
-        titolo = next((r.strip() for r in reversed(righe[:i]) if r.strip()), "")
-        if titolo and titolo.upper() == titolo and len(titolo) < 60:
+        # La sezione a cui appartiene la riga: il titolo in maiuscolo più vicino sopra di essa.
+        titolo = next((r.strip() for r in reversed(righe[:i])
+                       if r.strip() and r.strip().upper() == r.strip() and len(r.strip()) < 60
+                       and re.search(r"[A-Z]", r)), "")
+        if titolo:
             righe[i] = f"[da indicare: {titolo.lower().rstrip(':')}]"
     testo = "\n".join(righe)
 
@@ -1030,7 +1081,7 @@ _IMPORTO_EURO = re.compile(r"€\s?(\d{1,3}(?:\.\d{3})*,\d{2})")
 _RUOLO = re.compile(r"\b(\d{1,7})\s?/\s?(\d{4})\b")
 _SOCIETA = re.compile(r"\b((?:[A-ZÀ-Ý][\w'’&-]*[ \t]+){1,5}(?i:" + _SUFFISSO_SOCIETA + r"))(?=[\s,.;:)]|$)")
 # Le citazioni normative non sono dati del caso: «D.P.R. 115/2002», «D.Lgs. 231/2002», «Reg. UE 2016/679».
-_NORMA = re.compile(r"(?:d\.?\s?p\.?\s?r\.?|d\.?\s?lgs\.?|d\.?\s?l\.?|d\.?\s?m\.?|l\.|legge|reg\.?(?:\s?\(?ue\)?)?|"
+_NORMA = re.compile(r"(?:r\.\s?d\.|d\.?\s?p\.?\s?r\.?|d\.?\s?lgs\.?|d\.?\s?l\.?|d\.?\s?m\.?|l\.|legge|reg\.?(?:\s?\(?ue\)?)?|"
                     r"regolamento(?:\s?\(?ue\)?)?|direttiva(?:\s?\(?ue\)?)?|n\.)\s*(?:n\.\s*)?\d{1,5}\s?/\s?\d{4}", re.I)
 
 
@@ -1162,7 +1213,7 @@ _CITAZIONE = re.compile(
     r"\bart(?P<plurale>t)?\.\s*(?P<articoli>\d+(?:-[a-z]+)?(?:\s*(?:,|e)\s*\d+(?:-[a-z]+)?)*)(?:\s+e\s+ss\.)?"
     r"(?:,?\s*comma\s*(?P<comma>\d+)(?:,\s*n\.\s*[\w-]+)?)?,?\s*(?:del(?:la|l')?\s+)?"
     r"(?P<atto>disp\.\s*att\.\s*c\.p?\.?c\.|c\.p\.c\.|c\.p\.p\.|c\.c\.|c\.p\.|"
-    r"(?:d\.?\s?p\.?\s?r\.?|d\.?\s?lgs\.?|d\.?\s?l\.?|l\.|legge)\s*(?:n\.\s*)?\d{1,5}/\d{4})",
+    r"(?:d\.?\s?p\.?\s?r\.?|d\.?\s?lgs\.?|d\.?\s?l\.?|r\.\s?d\.|l\.|legge)\s*(?:n\.\s*)?\d{1,5}/\d{4})",
     re.I,
 )
 

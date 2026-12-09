@@ -1,0 +1,171 @@
+name: Prepara Local Signer 1.6.141 Windows
+
+# Preparazione temporanea: i pacchetti verificati saranno acquisiti nel commit finale.
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/prepare-local-signer-141.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: prepare-local-signer-141
+  cancel-in-progress: false
+
+jobs:
+  package:
+    name: IExpress nativo e prove Local Signer 1.6.141
+    runs-on: windows-latest
+    timeout-minutes: 30
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+      PYTHONUTF8: "1"
+      PYTHONPATH: ${{ github.workspace }}
+    defaults:
+      run:
+        shell: python
+    steps:
+      - name: Preserva i byte dei sorgenti Git
+        shell: pwsh
+        run: git config --global core.autocrlf false
+
+      - name: Checkout della sorgente immutabile
+        uses: actions/checkout@v5
+        with:
+          ref: b42edc2906a64fb296d7d3ebff3283cbc9988c73
+          persist-credentials: false
+
+      - name: Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Prepara versione e generatore verificati
+        run: |
+          import hashlib, json, os, subprocess
+          from pathlib import Path
+
+          root = Path.cwd()
+          out = root / "artifacts/local-signer-141"
+          out.mkdir(parents=True)
+          commit = "b42edc2906a64fb296d7d3ebff3283cbc9988c73"
+          assert subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip() == commit
+          builder_path = root / "tools/build_dist.py"
+          original_builder = builder_path.read_bytes()
+          assert hashlib.sha256(original_builder).hexdigest() == "8e7b54d1bcdd34649c62789b0929b58ff04a3cab3bac16f2929fe7c75b221c4e"
+          text = original_builder.decode("utf-8")
+          assert text.count("\ncurl -fsSL ") == 12
+          assert text.count('{_local_signer_mod_download_lines("$MOD_DIR")}') == 2
+          text = text.replace("\ncurl -fsSL ", "\n        curl -fsSL ")
+          text = text.replace('{_local_signer_mod_download_lines("$MOD_DIR")}',
+                              '{textwrap.indent(_local_signer_mod_download_lines("$MOD_DIR"), "        ")}')
+          prepared_builder = text.encode("utf-8")
+          assert hashlib.sha256(prepared_builder).hexdigest() == "27575e48d076883310c326073e0b2ee7bf20860c1bcf33754a77b340603990e5"
+          builder_path.write_bytes(prepared_builder)
+          from tools import build_dist as builder
+          original = builder.LS_PY.read_bytes()
+          assert original == subprocess.check_output(["git", "show", commit + ":tools/local_signer.py"])
+          old, new = b'VERSION = "1.6.140"', b'VERSION = "1.6.141"'
+          assert original.count(old) == 1 and old in original.splitlines()
+          prepared = original.replace(old, new, 1)
+          assert hashlib.sha256(prepared).hexdigest() == "946db65f36be7e8b867e6a8aea1d68f395fe6db76a3cd83d126cfb851b6bf6b2"
+          builder.LS_PY.write_bytes(prepared)
+          assert subprocess.check_output(["git", "diff", "--name-only"], text=True).splitlines() == ["tools/build_dist.py", "tools/local_signer.py"]
+          sources = [Path(builder.__file__), builder.WINDOWS_NATIVE_BUILDER, builder.LS_PY,
+              builder.FOREGROUND_HELPER_PY, builder.WINDOWS_HTTP_PS1, builder.AI_BRIDGE_PY,
+              builder.LEX_CONTEXT_PY, builder.REQS_TXT, builder.INSTALL_PS1,
+              builder.UFFICI_JSON, builder.UFFICI_PST_PUBBLICI_JSON, builder.VISIBLE_SIGNATURE_PY,
+              *builder._local_signer_mod_files()]
+          manifest = {
+              "status": "prepared", "source_commit": commit, "version": "1.6.141",
+              "source_tree": subprocess.check_output(["git", "rev-parse", "HEAD^{tree}"], text=True).strip(),
+              "workflow_commit": os.environ["GITHUB_SHA"], "run_id": os.environ["GITHUB_RUN_ID"],
+              "run_attempt": os.environ["GITHUB_RUN_ATTEMPT"],
+              "original_signer_sha256": hashlib.sha256(original).hexdigest(),
+              "original_builder_sha256": hashlib.sha256(original_builder).hexdigest(),
+              "source_files": {str(path.relative_to(root)).replace(os.sep, "/"): {
+                  "sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "bytes": path.stat().st_size
+              } for path in sources},
+          }
+          (out / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+
+      - name: Installa le dipendenze versionate per i test
+        run: |
+          import subprocess, sys
+          from pathlib import Path
+          commands = [
+              [sys.executable, "-m", "pip", "install", "--upgrade", "pip", "wheel", "setuptools"],
+              [sys.executable, "-m", "pip", "install", "-c", "requirements/constraints.txt",
+               "-r", "requirements.txt", "-r", "requirements-dev.txt", "-r", "tools/requirements_local_signer.txt"],
+          ]
+          with Path("artifacts/local-signer-141/dependencies.log").open("w", encoding="utf-8") as log:
+              for command in commands:
+                  subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, check=True, timeout=900)
+
+      - name: Genera i pacchetti con IExpress nativo
+        run: |
+          import os, subprocess, sys
+          from pathlib import Path
+          assert os.name == "nt"
+          assert (Path(os.environ["SystemRoot"]) / "System32/iexpress.exe").is_file()
+          with Path("artifacts/local-signer-141/build.log").open("w", encoding="utf-8") as log:
+              subprocess.run([sys.executable, "tools/build_dist.py", "--native-windows"],
+                             stdout=log, stderr=subprocess.STDOUT, check=True, timeout=300)
+
+      - name: Verifica pacchetti Windows e protocollo snapshot
+        run: |
+          import subprocess, sys
+          from pathlib import Path
+          tests = [
+              "tests/test_local_signer.py::test_local_signer_dist_allineato_a_sorgente_e_installer_versionati",
+              "tests/test_local_signer.py::test_local_signer_security_contract_allineato_a_moduli_distribuiti",
+              "tests/test_local_signer_deposito_regression.py::test_installer_correnti_sono_presenti_e_includono_catalogo_dispositivi",
+              "tests/test_build_dist.py::test_build_windows_exe_profile_resta_iexpress_1_6_35",
+              "tests/test_local_pec_send_evidence.py",
+              "tests/test_local_pec_snapshots.py",
+              "tests/test_local_pec_snapshot_http.py",
+              "tests/test_local_pec_snapshot_pdf.py",
+          ]
+          with Path("artifacts/local-signer-141/tests.log").open("w", encoding="utf-8") as log:
+              subprocess.run([sys.executable, "-m", "pytest", "-o", "addopts=", "-q", "-ra", "--tb=short",
+                  "--junitxml=artifacts/local-signer-141/tests.xml", *tests],
+                  stdout=log, stderr=subprocess.STDOUT, check=True, timeout=300)
+
+      - name: Verifica le impronte e prepara i due EXE
+        run: |
+          import hashlib, json, shutil
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          root = Path.cwd()
+          out = root / "artifacts/local-signer-141"
+          manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
+          for name, metadata in manifest["source_files"].items():
+              assert hashlib.sha256((root / name).read_bytes()).hexdigest() == metadata["sha256"], name
+          cases = list(ET.parse(out / "tests.xml").getroot().iter("testcase"))
+          assert cases and all(case.find(kind) is None for case in cases for kind in ("failure", "error", "skipped"))
+          dist = root / "tools/dist"
+          names = ("SetupLocalSigner-1.6.141.exe", "SetupLocalSigner.exe")
+          data = (dist / names[0]).read_bytes()
+          assert data == (dist / names[1]).read_bytes() and data.startswith(b"MZ") and len(data) < 450_000
+          assert (root / "tools/.iexpress-build/local_signer.py").read_bytes() == (root / "tools/local_signer.py").read_bytes()
+          manifest.update(status="verified", tests={"total": len(cases), "failures": 0, "errors": 0, "skipped": 0,
+              "platform": "windows", "snapshot_database": "sqlite", "smtp": "synthetic_only"},
+              outputs={name: {"sha256": hashlib.sha256((dist / name).read_bytes()).hexdigest(),
+                              "bytes": (dist / name).stat().st_size} for name in names})
+          for name in names:
+              shutil.copyfile(dist / name, out / name)
+          (out / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+          print(json.dumps({"status": manifest["status"], "source_commit": manifest["source_commit"],
+                            "tests": manifest["tests"], "outputs": manifest["outputs"]}, sort_keys=True))
+
+      - name: Conserva pacchetti verificati e ricevute
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: local-signer-1.6.141-windows-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifacts/local-signer-141/
+          if-no-files-found: error
+          retention-days: 14

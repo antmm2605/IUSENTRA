@@ -235,6 +235,7 @@ quale quali quando dove cosa chi sono stato stata essere alla allo agli alle dal
 mi ci si vi ne non anche piu molto dopo prima ancora oggi ogni tutti tutte sua suo loro questo questa quello quella
 cerca cercami trova trovami dammi dimmi mostrami elenca indica spiega serve servono vorrei voglio devo posso
 cliente clienti assistito assistita fatto fatti risponde rispondere possiamo nostro nostra mio mia suoi sue
+dell nell sull dall all tramite recente recenti
 """.split())
 
 
@@ -317,4 +318,43 @@ def per_norme(chiavi: list[str], *, tema: str = "", limite: int = 4) -> EsitoGiu
         valutabili = any(p.brano or p.massima for p in uniche)
         esito.stato = ("nessuna pronuncia pertinente al tema fra quelle che citano la norma" if valutabili else
                        "nessuna pronuncia pertinente: pertinenza non valutabile senza il passo che cita la norma")
+    return esito
+
+
+def dal_vivo_per_tema(chiave: str, tema: str, *, limite: int = 6, secondi: float = 8.0,
+                      sorgenti: Callable[[], list[tuple[str, Any]]] | None = None) -> EsitoGiurisprudenza | None:
+    """Quando l'indice precalcolato non ha pronunce pertinenti: ricerca dal vivo (tempo massimo) con le parole del tema;
+    il passo è quello intorno alla parola più distintiva del tema e l'ordinamento è lo stesso, per pertinenza."""
+    from .norme import NORME, piano
+
+    norma = NORME.get(chiave)
+    escluse = f"{norma.citazione} {norma.rubrica}" if norma else ""
+    radici = parole_del_tema(tema, escluse=escluse)
+    if not radici:
+        return None
+    parole = [w for w in re.findall(r"[a-z]+", piano(tema)) if _radice(w) in radici and len(w) >= 4]
+    esito = cerca(" ".join(parole), limite=limite * 2, secondi=secondi, sorgenti=sorgenti, grezze=True)
+    elenco = (sorgenti or archivi)()
+    distintiva = max(parole, key=len) if parole else ""
+    for p, r in zip(esito.pronunce, esito.righe):
+        testo = ""
+        for nome, corpus in elenco:
+            if nome == p.archivio:
+                try:
+                    testo = str((corpus.get_sentenza(r.get("id")) or {}).get("testo_integrale") or "")
+                except Exception:  # noqa: BLE001 - il testo che non si legge lascia la pronuncia senza passo
+                    testo = ""
+        t = piano(testo)
+        pos = t.find(distintiva[:6]) if distintiva else -1
+        if pos >= 0:
+            inizio = max(0, pos - 450)
+            p.brano = " ".join(t[inizio:inizio + 900].split())
+        p.pertinenza = _pertinenza(p, radici)
+    soglia = 1 if len(radici) <= 2 else 2
+    esito.pronunce = sorted((p for p in esito.pronunce if p.pertinenza >= soglia),
+                            key=lambda p: (p.pertinenza, p.data), reverse=True)[:limite]
+    esito.righe = []
+    esito.tema = " ".join(parole)[:80]
+    esito.stato = "ricerca dal vivo nell'archivio" if esito.pronunce else (
+        "nessuna pronuncia pertinente al tema fra quelle che citano la norma")
     return esito

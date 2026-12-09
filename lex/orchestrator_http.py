@@ -2285,6 +2285,11 @@ def chat_response(
     if not attachments and (fuori := fuori_ambito_http_payload(current_user_message)):
         return _structured_query_stream(fuori)
 
+    from .http_giurisprudenza_tema import giurisprudenza_tema_http_payload
+
+    if not attachments and (giurisprudenza_tema := giurisprudenza_tema_http_payload(current_user_message)):
+        return _structured_query_stream(giurisprudenza_tema)
+
     from .http_norma_per_rubrica import norma_per_rubrica_http_payload
 
     if not attachments and (norma_atto := norma_per_rubrica_http_payload(current_user_message)):

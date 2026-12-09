@@ -596,3 +596,20 @@ def test_diritto_dai_principi_verificati_dell_harness():
     assert "1) disporre l'accertamento del diritto alla carta e la condanna del Ministero all'attribuzione" in conclusioni
     assert "rivalutazione monetaria" in conclusioni  # rito del lavoro: art. 429 c.p.c.
     assert any("anni scolastici" in a for a in esito.avvertenze)
+
+
+def test_fatto_con_i_fatti_di_merito_e_i_documenti_numerati():
+    from lex.bozza_narrativa import scrivi_blocchi_brevi
+
+    merito = [{"data": "2026-03-17", "etichetta": "Diffida e messa in mora del 17/03/2026", "documento": "Diffida.pdf",
+               "pagina": "1"},
+              {"data": "2024-09-12", "etichetta": "Contratto di lavoro a tempo determinato dal 12/09/2024 al 30/06/2025",
+               "documento": "Contratto 24-25.PDF", "pagina": ""}]
+    fatti = FATTI_STESURA + ["Documento nel fascicolo: Contratto 24-25.PDF", "Documento nel fascicolo: Diffida.pdf"]
+    esito = scrivi_blocchi_brevi(model_code="LAV_RIC_001", payload={"facts": ""}, campi_modello=["facts"], atto="Ricorso",
+                                 richiesta="ricorso", fatti=fatti, norme=[], noti=[], chiama_modello=lambda s, m: ("", "m"),
+                                 fatti_merito=merito)
+    righe = esito.campi["facts"].splitlines()
+    assert righe[:2] == ["1. Contratto di lavoro a tempo determinato dal 12/09/2024 al 30/06/2025 (doc. 1).",
+                         "2. Diffida e messa in mora del 17/03/2026 (doc. 2, pag. 1)."]
+    assert esito.documenti[:2] == ["Contratto 24-25.PDF", "Diffida.pdf"] and "Fattura n. 12/2026" in esito.documenti

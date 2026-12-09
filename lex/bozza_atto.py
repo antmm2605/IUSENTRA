@@ -674,6 +674,11 @@ def componi_bozza(
                 compilati.append(Dato(_etichetta(model_code, campo), "scritto da Lex, da rivedere",
                                       esito.get("modello") or "modello di linguaggio locale"))
         avvertenze += list(esito.get("avvertenze") or [])
+        if esito.get("documenti"):
+            # La numerazione «doc. n» del fatto è quella dell'elenco dei documenti prodotti.
+            for campo in ("documents_offered", "written_evidence"):
+                if campo in payload:
+                    payload[campo] = list(esito["documenti"])
         narrativa_esito = {k: v for k, v in esito.items() if k != "campi"}
     else:
         narrativa_esito = {}

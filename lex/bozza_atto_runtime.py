@@ -223,6 +223,29 @@ def fatti_per_stesura(fascicolo: Any, cliente: Any, payload: dict[str, Any]) -> 
     return fatti
 
 
+def fatti_di_merito(fascicolo: Any) -> list[dict[str, str]]:
+    """I fatti di merito letti dai documenti (archivio delle letture, motore documenti): data, frase e documento.
+
+    Solo fatti verificati o corretti dall'avvocato; il documento si ricava dall'oggetto letto, la pagina dalla prova."""
+    try:
+        from web.services.archivio_letture_runtime import fatti_fascicolo
+
+        letti = list(fatti_fascicolo(fascicolo)) if fascicolo is not None else []
+    except Exception:  # noqa: BLE001 - senza archivio il fatto resta quello dei dati del fascicolo
+        return []
+    nomi = {str(getattr(d, "id", "")): str(getattr(d, "nome", "") or "") for d in (getattr(fascicolo, "documenti", None) or [])}
+    out = []
+    for f in letti:
+        if not str(getattr(f, "campo", "")).startswith("merito_") or getattr(f, "verifica", "") not in {"verificata", "corretta"}:
+            continue
+        valore = str(getattr(f, "valore", "") or "")
+        data = valore.split("|")[0] if re.match(r"\d{4}-\d{2}-\d{2}", valore) else ""
+        pagina = next((p.get("dettaglio") for p in getattr(f, "prove", []) or [] if p.get("codice") == "pagina"), "")
+        out.append({"data": data, "etichetta": str(getattr(f, "etichetta", "") or ""),
+                    "documento": nomi.get(str(getattr(f, "oggetto_id", "")), ""), "pagina": str(pagina or "")})
+    return out
+
+
 def norme_per_stesura(model_code: str) -> list[dict[str, str]]:
     """Le NORME della scheda del modello con il testo vigente della biblioteca (le stesse fonti della redazione)."""
     from pathlib import Path
@@ -325,6 +348,7 @@ def _narrativa(fascicolo: Any, cliente: Any, domanda: str):
         if motore is not None and dataclasses.is_dataclass(getattr(motore, "config", None)):
             motore.config = dataclasses.replace(motore.config, timeout_seconds=max(secondi, motore.config.timeout_seconds))
         fatti = fatti_per_stesura(fascicolo, cliente, payload)
+        merito = fatti_di_merito(fascicolo)
         norme = norme_per_stesura(model_code)
         punti, rimedio, dati_mancanti = principi_dall_harness(domanda, fatti)
         campi = [str(c.get("name") if isinstance(c, dict) else c) for c in (campi_modello(model_code) or [])]
@@ -333,14 +357,15 @@ def _narrativa(fascicolo: Any, cliente: Any, domanda: str):
             model_code=model_code, payload=payload, campi_modello=campi, atto=str(get_modello(model_code)["name"]),
             richiesta=domanda, fatti=fatti, norme=norme,
             chiama_modello=_chiamata_breve(gateway, str(getattr(_utente(), "id", "")), provider), noti=[domanda],
-            punti=punti, rimedio=rimedio, dati_da_acquisire=dati_mancanti)
+            punti=punti, rimedio=rimedio, dati_da_acquisire=dati_mancanti, fatti_merito=merito)
         avvertenze = list(esito.avvertenze)
         if esito.campi:
             avvertenze.insert(0, f"Parti narrative scritte da Lex ({esito.modello}) in {esito.secondi} s, con fatti e "
                                  "norme inseriti dal software: vanno rilette dall'avvocato.")
         fonti_principi = [p["testo"] for p in punti] + [f.get("ancora", "") for p in punti for f in p.get("fonti", [])]
         return {"campi": esito.campi, "avvertenze": avvertenze, "modello": f"Lex, modello {esito.modello}",
-                "fonti": fatti + [n["testo"] for n in norme] + fonti_principi, "dettaglio": esito.dettaglio}
+                "fonti": fatti + [n["testo"] for n in norme] + fonti_principi + [m["etichetta"] for m in merito],
+                "dettaglio": esito.dettaglio, "documenti": esito.documenti}
 
     return scrivi
 

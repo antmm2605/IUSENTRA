@@ -56,6 +56,7 @@ class EsitoBlocchi:
     modello: str = ""
     secondi: float = 0.0
     dettaglio: list[dict[str, Any]] = field(default_factory=list)
+    documenti: list[str] = field(default_factory=list)  # ordine dei «doc. n» citati nel fatto
 
 
 def citazione_letterale(testo: str, *, massimo: int = 320) -> str:
@@ -173,6 +174,26 @@ def diritto_dai_principi(punto: dict[str, Any]) -> str:
     return frase
 
 
+def racconto_di_merito(fatti_merito: list[dict[str, str]], documenti: list[str]) -> tuple[str, list[str]]:
+    """Il fatto di merito in ordine cronologico, ogni fatto con il documento che lo prova («doc. n»).
+
+    Le frasi sono le etichette dei fatti letti (parole del documento o forme fisse dell'estrattore); i documenti sono
+    numerati nell'ordine della prima citazione e la stessa numerazione va nell'elenco dei documenti prodotti."""
+    ordinati = sorted(fatti_merito, key=lambda f: (f.get("data") or "9999", f.get("etichetta", "")))
+    numerati: list[str] = []
+    righe = []
+    for n, fatto in enumerate(ordinati, 1):
+        documento = fatto.get("documento") or ""
+        rif = ""
+        if documento:
+            if documento not in numerati:
+                numerati.append(documento)
+            rif = f" (doc. {numerati.index(documento) + 1}" + (f", pag. {fatto['pagina']}" if fatto.get("pagina") else "") + ")"
+        righe.append(f"{n}. {fatto['etichetta'].rstrip('.')}{rif}.")
+    altri = [d for d in documenti if d not in numerati]
+    return "\n".join(righe), numerati + altri
+
+
 def fatto_dal_fascicolo(fatti: list[str]) -> str:
     """Il «Fatto» ricostruito dal codice con i soli fatti del software, in ordine di data: nessuna parola inventata."""
     from datetime import datetime
@@ -208,7 +229,7 @@ def scrivi_blocchi_brevi(*, model_code: str, payload: dict[str, Any], campi_mode
                          richiesta: str, fatti: list[str], norme: list[dict[str, str]],
                          chiama_modello: Callable[[str, str], tuple[str, str]], noti: list[str],
                          blocchi: tuple = BLOCCHI, punti: list[dict[str, Any]] = (), rimedio: str = "",
-                         dati_da_acquisire: list[str] = ()) -> EsitoBlocchi:
+                         dati_da_acquisire: list[str] = (), fatti_merito: list[dict[str, str]] = ()) -> EsitoBlocchi:
     """Fatto, diritto e conclusioni dei campi vuoti: il fatto dal codice, il diritto e la scelta delle conclusioni dal
     modello in risposte brevi e strutturate, con citazioni, testi di legge e dati inseriti dal codice."""
     from .bozza_atto import _testo, dati_senza_provenienza
@@ -229,8 +250,17 @@ def scrivi_blocchi_brevi(*, model_code: str, payload: dict[str, Any], campi_mode
     def elenco(etichetta: str, voci: list[str]) -> str:
         return "\n".join(f"{etichetta}{n}. {v}" for n, v in enumerate(voci, 1))
 
-    # Fatto: ricostruito dal codice con i fatti verificati.
-    if campi.get("Fatto"):
+    # Fatto: il racconto di merito dai fatti letti nei documenti (con «doc. n»), poi i dati della causa.
+    documenti_merito = [f.split(":", 1)[1].strip() for f in fatti if f.startswith("Documento nel fascicolo:")]
+    if campi.get("Fatto") and fatti_merito:
+        racconto, esito.documenti = racconto_di_merito(list(fatti_merito), documenti_merito)
+        testo = racconto + "\n" + fatto_dal_fascicolo([f for f in fatti if not f.startswith("Documento nel fascicolo:")])
+        if not dati_senza_provenienza(testo, fonti_noti + [m["etichetta"] for m in fatti_merito]):
+            esito.campi[campi["Fatto"]] = testo.strip()
+            esito.dettaglio.append({"blocco": "Fatto", "campo": campi["Fatto"], "esito": "fatti di merito letti"})
+        else:
+            esito.avvertenze.append("Fatto: il racconto di merito non ha superato il controllo di provenienza.")
+    elif campi.get("Fatto"):
         testo = fatto_dal_fascicolo(fatti)
         if testo and not dati_senza_provenienza(testo, fonti_noti):
             esito.campi[campi["Fatto"]] = testo

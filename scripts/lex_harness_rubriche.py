@@ -7,6 +7,11 @@ l'articolo dalla rubrica ufficiale («Costituzione del convenuto» → art. 166 
 Le rubriche si leggono qui una volta, dagli stessi documenti dell'istantanea ``lex/harness/dati/norme_vigenti.json``
 (versione VIGENTE dei codici), e si scrivono in ``lex/harness/dati/rubriche_codici.json``. Gli articoli abrogati
 sono esclusi: un articolo che non c'è più non si propone.
+
+Con ``--biblioteca`` (09/12/2026) si aggiungono tutti i codici e i testi unici della biblioteca di IUSENTRA
+(lex/ricerca_unica/nomi_atti.ATTI_NOTI: codice della strada, del consumo, TUB, TUIR, testo unico immigrazione…),
+letti dalla stessa biblioteca della ricerca giuridica (edizione vigente dell'atto, articoli con rubrica e testo).
+Va eseguito dove la biblioteca è leggibile (nel container dell'applicazione, con PCT_DATA_DIR).
 """
 from __future__ import annotations
 
@@ -102,7 +107,57 @@ def main() -> int:
                             "testi": testi}, ensure_ascii=False, sort_keys=True).encode("utf-8")
     file_testi.write_bytes(gzip.compress(contenuto, compresslevel=9, mtime=0))
     print({s: len(v) for s, v in risultato.items()})
+    if "--biblioteca" in sys.argv:
+        biblioteca(uscita, file_testi)
     return 0
+
+
+def biblioteca(uscita: Path, file_testi: Path) -> None:
+    """Aggiunge rubriche e testi di tutti i codici e testi unici della biblioteca (ATTI_NOTI) ai due file."""
+    import os
+
+    sys.path.insert(0, str(RADICE))
+    from lex.ricerca_unica.nomi_atti import ATTI_NOTI
+    from lex.ricerca_unica.norme import _edizioni_atto, _migliore, indice_articoli, indice_catalogo, testo_vigente
+
+    dati = json.loads(uscita.read_text(encoding="utf-8"))
+    testi = json.loads(gzip.decompress(file_testi.read_bytes()).decode("utf-8"))
+    config = {"DATA_DIR": os.environ.get("PCT_DATA_DIR", "/data")}
+    indice = indice_catalogo(config)
+    atti: dict[str, dict[str, str]] = {}
+    for noto in ATTI_NOTI:
+        if noto.chiave in CODICI or noto.tipo in {"costituzione", "cnf"}:
+            continue
+        edizioni = _edizioni_atto(indice, noto)
+        if not edizioni:
+            print(f"{noto.chiave}: atto non presente nella biblioteca")
+            continue
+        voce, _ = _migliore(edizioni)
+        voci: dict[str, str] = {}
+        corpi: dict[str, str] = {}
+        for art in indice_articoli(int(voce["id"])):
+            n = numero(f"Art. {art['numero']}")
+            r = " ".join(str(art.get("rubrica") or "").split()).strip(" .")
+            if not n or not r or n in voci or re.search(r"\babrogat", r, re.I):
+                continue
+            letto = testo_vigente(int(art["id"])) or {}
+            corpo = senza_note(letto.get("testo") or letto.get("text") or "")
+            if not corpo or abrogato(corpo):
+                continue
+            voci[n], corpi[n] = r, corpo
+        if not voci:
+            print(f"{noto.chiave}: nessun articolo con rubrica")
+            continue
+        dati["rubriche"][noto.chiave] = voci
+        testi["testi"][noto.chiave] = corpi
+        m = re.search(r"VIGENZA_(\d{4})-(\d{2})-(\d{2})", str(voce.get("xml_entry") or ""))
+        testi.setdefault("aggiornamento", {})[noto.chiave] = f"{m.group(3)}/{m.group(2)}/{m.group(1)}" if m else ""
+        atti[noto.chiave] = {"nome": noto.nome, "sigla": noto.sigla, "urn": noto.urn, "id_biblioteca": str(voce["id"])}
+        print(f"{noto.chiave}: {len(voci)} articoli")
+    dati["atti"] = atti
+    uscita.write_text(json.dumps(dati, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+    contenuto = json.dumps(testi, ensure_ascii=False, sort_keys=True).encode("utf-8")
+    file_testi.write_bytes(gzip.compress(contenuto, compresslevel=9, mtime=0))
 
 
 if __name__ == "__main__":

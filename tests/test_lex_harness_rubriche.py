@@ -69,3 +69,45 @@ def test_url_normattiva_come_nell_istantanea():
 
 def test_la_rubrica_non_rimpiazza_il_codice_del_rito():
     assert candidati("Termine di costituzione del convenuto nel processo amministrativo davanti al TAR?") == []
+
+
+# --------------------------------------------------------------- tutti i codici e testi unici (collaudo 07/12/2026)
+def test_rubriche_di_tutti_i_codici_e_testi_unici_della_biblioteca():
+    from lex.harness import rubriche
+    from lex.ricerca_unica.nomi_atti import ATTI_NOTI
+
+    indice = rubriche._indice()
+    altri = set(indice) - {"cc", "cpc", "cp", "cpp"}
+    assert {"cds", "consumo", "tub", "tuir", "tui", "cpa", "ccii", "privacy", "tue"} <= altri
+    assert altri <= {a.chiave for a in ATTI_NOTI}
+
+
+def test_atto_nominato_si_cerca_solo_in_quell_atto():
+    from lex.harness.rubriche import candidati
+
+    trovati = candidati("Quali sono i limiti di velocità nel codice della strada?")
+    assert [(c.citazione, c.rubrica) for c in trovati] == [("art. 142 d.lgs. 285/1992", "Limiti di velocita'")]
+    recesso = candidati("Nel codice del consumo quanto dura il diritto di recesso?")
+    assert recesso and all(c.sigla == "consumo" and c.citazione.endswith("d.lgs. 206/2005") for c in recesso)
+
+
+@pytest.mark.parametrize("domanda", [
+    "Scrivimi la ricetta della carbonara",
+    "Una direttiva non recepita non può mai essere invocata da un privato contro lo Stato?",
+    "Il datore di lavoro non ha versato i contributi per cinque anni: il lavoratore perde il diritto alla pensione "
+    "per quegli anni?",
+    "Il mio cliente ha comprato casa e il venditore non vuole consegnare le chiavi: cosa possiamo fare per avere "
+    "l'immobile e il risarcimento dei danni subiti nel frattempo?",
+])
+def test_sotto_la_soglia_di_pertinenza_nessun_articolo(domanda):
+    from lex.harness.rubriche import candidati
+
+    assert candidati(domanda) == []
+
+
+def test_testo_vigente_degli_altri_atti_dai_testi_archiviati():
+    from lex.harness.rubriche import candidati, testo_vigente
+
+    c = candidati("Quali sono i limiti di velocità nel codice della strada?")[0]
+    riga = testo_vigente(c)
+    assert riga and "Limiti di velocit" in riga["testo"] and riga["url"].endswith("1992-04-30;285~art142")

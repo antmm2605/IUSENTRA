@@ -1,11 +1,17 @@
 """Domande di diritto senza fatti: l'articolo si trova dalla rubrica ufficiale e si risponde con il testo vigente.
 
 «Entro quale termine deve costituirsi il convenuto nel rito ordinario?» non è una fattispecie con fatti da
-qualificare: la risposta è il testo di una norma. Le rubriche dei quattro codici (c.c., c.p.c., c.p., c.p.p.) sono
-lette una volta dall'archivio Normattiva del software (``scripts/lex_harness_rubriche.py`` →
-``dati/rubriche_codici.json``); qui si confrontano le parole della domanda con le rubriche e, se un articolo vince
-con certezza, se ne legge il testo vigente (istantanea dell'harness o archivio dal vivo). Nessuna norma a memoria:
-se l'articolo non si legge, non si risponde con quell'articolo.
+qualificare: la risposta è il testo di una norma. Le rubriche dei quattro codici (c.c., c.p.c., c.p., c.p.p.) e,
+dal 09/12/2026, di tutti i codici e testi unici della biblioteca (codice della strada, del consumo, TUB, TUIR, testo
+unico immigrazione, codice del processo amministrativo, CCII…) sono lette una volta dall'archivio Normattiva del
+software (``scripts/lex_harness_rubriche.py [--biblioteca]`` → ``dati/rubriche_codici.json``); qui si confrontano le
+parole della domanda con le rubriche e, se un articolo vince con certezza, se ne legge il testo vigente (istantanea
+dell'harness, testi archiviati o archivio dal vivo). Nessuna norma a memoria: se l'articolo non si legge, non si
+risponde con quell'articolo.
+
+Soglia di pertinenza: la rubrica deve coprire almeno metà delle parole che dicono l'istituto nella domanda
+(``SOGLIA_PERTINENZA``). Una domanda lunga con due parole in comune con una rubrica qualsiasi non riceve articoli
+estranei: sotto soglia nessun articolo.
 """
 from __future__ import annotations
 
@@ -25,6 +31,65 @@ _URN = {"cc": "urn:nir:stato:regio.decreto:1942-03-16;262", "cpc": "urn:nir:stat
 
 _ESTREMI = {"cc": "r.d. 262/1942", "cpc": "r.d. 1443/1940", "cp": "r.d. 1398/1930", "cpp": "d.p.r. 447/1988"}
 _SIGLA = {"cc": "c.c.", "cpc": "c.p.c.", "cp": "c.p.", "cpp": "c.p.p."}
+CODICI = ("cc", "cpc", "cp", "cpp")
+SOGLIA_PERTINENZA = 0.5
+# Gli altri codici e testi unici si cercano solo se la domanda nomina l'atto o la sua materia.
+_MATERIE_ATTI: tuple[tuple[str, tuple[str, ...]], ...] = (
+    (r"\btar\b|consiglio di stato|giustizia amministrativ|processo amministrativ|rito amministrativ|ricorso amministrativ",
+     ("cpa", "ricorsi_amministrativi")),
+    (r"procedimento amministrativ|accesso agli atti|silenzio|autotutela|preavviso di rigetto|annullamento d ufficio",
+     ("procedimento", "trasparenza")),
+    (r"tributar|contribuente|accertamento|cartella|imposta|irpef|\biva\b|tuir|agenzia delle entrate|riscossion",
+     ("processo_tributario", "contribuente", "adesione", "accertamento", "sanzioni_tributarie", "tuir", "iva",
+      "reati_tributari")),
+    (r"codice della strada|\bmulta\b|verbale|patente|autovelox|velocita|circolazion|veicol",
+     ("cds", "depenalizzazione", "riti")),
+    (r"consumator|garanzia legale|difetto di conformita|recesso|contratti a distanza|clausol\w* vessator",
+     ("consumo",)),
+    (r"privacy|dati personali|garante|interessato|titolare del trattamento", ("privacy",)),
+    (r"stranier|permesso di soggiorno|immigrazion|espulsion|protezione internazionale|asilo|cittadinanza",
+     ("tui", "procedure_asilo", "qualifiche", "cittadinanza")),
+    (r"liquidazione giudiziale|fallim|concordat|sovraindebit|crisi d impresa|insolvenz|esdebitazion",
+     ("ccii", "fallimentare", "sovraindebitamento")),
+    (r"ediliz|permesso di costruire|abuso edilizio|sanatoria|scia\b|condono", ("tue",)),
+    (r"\bbanca|bancari|mutuo|conto corrente|usura|interessi usurari|centrale rischi", ("tub", "usura", "tuf")),
+    (r"lavorat|licenziament|datore|dimission|contratto di lavoro|mansion|sicurezza sul lavoro|maternita|naspi",
+     ("statuto", "licenziamenti", "tutele_crescenti", "contratti_lavoro", "tusl", "maternita", "naspi")),
+    (r"locazion|locator|conduttor|canone|sfratt|inquilin", ("locazioni", "equo_canone")),
+    (r"divorzi|unione civile|unioni civili|conviven|adozion", ("divorzio", "unioni_civili", "adozione")),
+    (r"appalt|gara pubblica|contratti pubblici|stazione appaltante", ("appalti",)),
+    (r"assicura|sinistro|rc auto|risarcimento diretto", ("assicurazioni",)),
+    (r"stupefacent|droga|spaccio", ("stupefacenti",)),
+    (r"spese di giustizia|contributo unificato|patrocinio a spese dello stato|gratuito patrocinio", ("spese_giustizia",)),
+    (r"mediazione|mediator", ("mediazione",)),
+    (r"enti locali|consiglio comunale|sindaco|giunta", ("tuel",)),
+    (r"responsabilita amministrativa degli enti|modello organizzativo|231", ("enti_231",)),
+    (r"responsabilita sanitaria|medico|struttura sanitaria|malpractice", ("responsabilita_sanitaria",)),
+    (r"antiriciclaggio", ("antiriciclaggio",)),
+    (r"ambient|rifiuti|inquinament|scarichi", ("ambiente",)),
+)
+
+
+@lru_cache(maxsize=1)
+def _atti() -> dict[str, dict[str, str]]:
+    """Codici e testi unici della biblioteca nelle rubriche (sigla, URN, nome), oltre ai quattro codici."""
+    try:
+        return dict(json.loads(RUBRICHE.read_text(encoding="utf-8")).get("atti") or {})
+    except (OSError, ValueError):
+        return {}
+
+
+def _sigla_citazione(sigla: str) -> str:
+    """«D.Lgs. 285/1992» → «d.lgs. 285/1992»: la forma delle citazioni dell'harness."""
+    s = _SIGLA.get(sigla)
+    if s:
+        return s
+    breve = str((_atti().get(sigla) or {}).get("sigla") or sigla)
+    return re.sub(r"^(D\.Lgs\.|D\.P\.R\.|R\.D\.|L\.|D\.L\.|D\.M\.)", lambda m: m.group(1).lower(), breve)
+
+
+def _urn(sigla: str) -> str:
+    return _URN.get(sigla) or str((_atti().get(sigla) or {}).get("urn") or "")
 # Parole della domanda che non identificano l'istituto (forma della domanda, richiesta di citare, tempo).
 _VUOTE = set("""entro quale quali quando quanto quanti come cosa deve devono devo puo possono essere fare
 termine termini giorni giorno mesi anni norma norme articolo articoli cita citare indica indicami dimmi spiega
@@ -52,7 +117,7 @@ class Candidato:
 
     @property
     def citazione(self) -> str:
-        return f"art. {leggibile(self.numero)} {_SIGLA[self.sigla]}"
+        return f"art. {leggibile(self.numero)} {_sigla_citazione(self.sigla)}"
 
 
 def leggibile(numero: str) -> str:
@@ -78,6 +143,13 @@ def _indice() -> dict[str, dict[str, tuple[str, frozenset[str]]]]:
 
 
 def _codici_della_domanda(t: str) -> tuple[str, ...]:
+    """Gli atti in cui cercare: quelli nominati nella domanda, altrimenti quelli della materia, altrimenti i codici."""
+    from lex.ricerca_unica.nomi_atti import normalizza, trova_nomi
+
+    disponibili = _indice()
+    nominati = tuple(a.chiave for a, _ in trova_nomi(normalizza(t)) if a.chiave in disponibili)
+    if nominati:
+        return nominati
     if re.search(r"\bc\s*\.?\s*p\s*\.?\s*p\b|procedura penale", t):
         return ("cpp",)
     if re.search(r"\bc\s*\.?\s*p\s*\.?\s*c\b|procedura civile", t):
@@ -86,16 +158,19 @@ def _codici_della_domanda(t: str) -> tuple[str, ...]:
         return ("cc",)
     if re.search(r"\bc\s*\.?\s*p\b|codice penale", t):
         return ("cp",)
-    # Questo indice copre soltanto i quattro codici ordinari.
+    speciali: list[str] = []
+    for segnale, atti in _MATERIE_ATTI:
+        if re.search(segnale, t):
+            speciali += [a for a in atti if a in disponibili and a not in speciali]
     if re.search(r"\btar\b|consiglio di stato|giustizia amministrativa|rito amministrativo|processo amministrativo|"
                  r"corte di giustizia tributaria|ricorso tributario|rito tributario|accertamento fiscale", t):
-        return ()
+        return tuple(speciali)                  # processi speciali: mai gli articoli dei codici ordinari
     if re.search(r"penal|reato|imputat|indagat|querel|pubblico ministero", t):
-        return ("cpp", "cp")
+        return ("cpp", "cp", *speciali)
     if re.search(r"\b(?:rito|udienz|convenut|attor|citazion|comparsa|giudizi|processo|sentenz|appell|ricors|"
                  r"pignorament|precett|esecuzion|notific|costitu\w* in giudizio)", t):
-        return ("cpc", "cc")
-    return ("cc", "cpc", "cp", "cpp")
+        return ("cpc", "cc", *speciali)
+    return (*speciali, "cc", "cpc", "cp", "cpp")
 
 
 def candidati(domanda: str) -> list[Candidato]:
@@ -106,12 +181,20 @@ def candidati(domanda: str) -> list[Candidato]:
         return []
     indice = _indice()
     trovati: list[Candidato] = []
+    from lex.ricerca_unica.nomi_atti import normalizza, trova_nomi
+
+    # Le parole del nome dell'atto («codice della strada») non dicono l'istituto: non contano per la pertinenza.
+    nome_atto = {w[:6] for a, (i, j) in trova_nomi(normalizza(t)) for w in normalizza(t)[i:j].split()}
+    radici_tema = radici - nome_atto or radici
     for posto, sigla in enumerate(_codici_della_domanda(t)):
         for numero, (rubrica, parole) in indice.get(sigla, {}).items():
-            comuni = radici & parole
+            comuni = radici_tema & parole
             mancanti = len(parole - comuni)
             # La rubrica deve essere richiamata dalla domanda: «Costituzione del convenuto» sì, «Costituzione
             # dell'attore» no; con tre parole in comune si tollera una parola della rubrica non detta («diritto»).
+            # Soglia di pertinenza: la rubrica copre almeno metà delle parole che dicono l'istituto nella domanda.
+            if len(comuni) < SOGLIA_PERTINENZA * len(radici_tema):
+                continue
             if (len(comuni) >= 2 and not mancanti) or (len(comuni) >= 3 and mancanti <= 1):
                 trovati.append(Candidato(sigla, numero, rubrica, len(comuni) * 10 - mancanti * 5 - posto))
     if not trovati:
@@ -145,7 +228,7 @@ def url_normattiva(sigla: str, numero: str) -> str:
     """URN Normattiva dell'articolo: «473bis12» → «~art473bis.12» (come nell'istantanea dell'harness)."""
     m = re.fullmatch(r"(\d+[a-z]*)(\d*)", numero)
     articolo = (m.group(1) + (f".{m.group(2)}" if m.group(2) else "")) if m else numero
-    return f"https://www.normattiva.it/uri-res/N2Ls?{_URN[sigla]}~art{articolo}"
+    return f"https://www.normattiva.it/uri-res/N2Ls?{_urn(sigla)}~art{articolo}"
 
 
 def testo_vigente(c: Candidato) -> dict | None:
@@ -159,6 +242,8 @@ def testo_vigente(c: Candidato) -> dict | None:
     if testo:
         return {"testo": testo, "url": url_normattiva(c.sigla, c.numero), "vigente": True,
                 "aggiornamento": str((dati.get("aggiornamento") or {}).get(c.sigla) or "")}
+    if c.sigla not in _ESTREMI:
+        return None                         # altri atti: solo i testi archiviati con le rubriche
     norma = Norma(c.chiave, f"art. {leggibile(c.numero)} {_ESTREMI[c.sigla]}", c.citazione, c.rubrica)
     return _archivio_dal_vivo(norma)
 

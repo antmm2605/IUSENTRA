@@ -20,6 +20,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Dipendenze del generatore di route
+        run: pip install -c requirements/constraints.txt -r requirements.txt
       - name: Generatore canonico e verifica documenti
         run: |
           python scripts/react-migration/generate_app_v2_test_docs.py

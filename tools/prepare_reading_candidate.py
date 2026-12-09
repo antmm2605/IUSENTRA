@@ -22,6 +22,8 @@ PREPARATION_ONLY = {".github/workflows/prepare-reading-release.yml", "tools/prep
 # Patch backup verificata separatamente: 203 test, zero failure/error/skip.
 # Ricevuta: actions/runs/48275317693/artifacts/16270075380.
 VALIDATED_BASE_OVERRIDES = {
+    "docs/test-inventory.md": "a077bfdeb189a6bfbed8874fe750b61b6737f61e",
+    "docs/test-plan-app-v2.md": "f2016f6ca1cccf36519724d27958b55e562912b7",
     "deploy/hetzner/backup_runtime.py": "dc8227c355ea2806fc1812b8e371cce98c6b8923",
     "deploy/hetzner/backup_publication.py": "e8e166036c0510529e1797677ec66ec60e7c9741",
     "deploy/hetzner/backup_recovery.py": "6c2e9f9223b97f832619f7a9e72066554334c464",

@@ -274,6 +274,13 @@ def chiave_lettura(tenant_id: str, fascicolo_id: str, *, oggi: date | None = Non
         _, revisione_esito = RegistroDiscordanze(registro).esito(tenant, str(fascicolo_id or ""))
         # Prima che il worker scriva, l'esito è ancora quello del lavoro precedente.
         evento = registro.esito_evento(tenant, str(fascicolo_id or ""))
+        from pct.registro_letture.pubblicazione import evento_scheda_corrente
+
+        claim = evento_scheda_corrente(registro)
+        if claim and (claim.tenant, claim.fascicolo) == (tenant, str(fascicolo_id or "")):
+            # La scheda è consumabile soltanto dopo la conclusione reale. Una
+            # richiesta nuova ha un'altra generazione, anche se arriva ora.
+            evento = {**evento, "stato": "idle", "generation": claim.generazione, "available_at": ""}
         stato_coda = "@".join(str(evento[key]) for key in ("stato", "generation", "attempts", "available_at"))
     return ("lettura", f"{tenant_id or 'single-studio'}@{VERSIONE_LETTURA}@{giorno.isoformat()}@esiti-sql-v2@{revisione_esito}@coda-sql-v2@{stato_coda}", str(fascicolo_id or ""))
 

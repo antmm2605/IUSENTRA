@@ -64,10 +64,20 @@ def _leggi_tutto(percorso: Path) -> dict[str, Any]:
 
 def leggi_registro(fascicolo_id: str, *, paths: dict[str, Any] | None = None, config: dict[str, Any] | None = None) -> dict[str, Any]:
     from pct.discordanze_letture_repository import RegistroDiscordanze
+    from pct.registro_letture.controller_modello import PrenotazionePersa
+    from pct.registro_letture.pubblicazione import connessione_attiva, evento_corrente, ha_pubblicazione_in_corso
     from web.services.registro_letture_runtime import registro_per_percorsi, tenant_corrente
 
-    registro = registro_per_percorsi(paths)
+    # La GET non provisiona un archivio assente. Solo il proprietario della
+    # pubblicazione legge i propri esiti non ancora confermati sulla connessione prestata.
+    registro = registro_per_percorsi(paths, sola_lettura=True)
     tenant = tenant_corrente()
+    evento = evento_corrente(registro)
+    if (ha_pubblicazione_in_corso() and evento is not None
+            and (evento.tenant, evento.fascicolo) == (tenant, _clean(fascicolo_id))):
+        registro = registro_per_percorsi(paths)
+        if connessione_attiva(registro) is None:
+            raise PrenotazionePersa("Consultazione degli esiti fuori dalla pubblicazione del registro corrente")
     record, _ = RegistroDiscordanze(registro).esito(tenant,_clean(fascicolo_id))
     if record:
         record["eseguita_il_it"] = _data_it(record.get("eseguita_il", ""))

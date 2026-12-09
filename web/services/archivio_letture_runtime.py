@@ -1426,6 +1426,16 @@ def stato_archivio_payload(
     # La coda SQL è il riscontro condiviso, anche durante una lease attiva.
     evento = registro.esito_evento(tenant, fascicolo_id)
     in_corso = in_corso or evento["stato"] in {"pending", "running"}
+    from pct.registro_letture.pubblicazione import evento_scheda_corrente
+
+    claim = evento_scheda_corrente(registro)
+    if (claim and (claim.tenant, claim.fascicolo) == (tenant, fascicolo_id)
+            and int(evento["generation"]) == claim.generazione):
+        # Solo la scheda finale del nostro claim descrive l'esito atteso dopo
+        # la conclusione. I lettori esterni e le nuove richieste vedono la coda
+        # reale; fonti da leggere ed errori restano sempre nel risultato.
+        in_corso = False
+        evento = {**evento, "stato": "idle", "available_at": "", "last_error": "", "last_error_code": ""}
     riassunto.update({
         "versione": {"documenti": VERSIONE_MOTORE_DOCUMENTI, "pec": VERSIONE_MOTORE_PEC},
         "lettura_automatica": {
@@ -1705,7 +1715,10 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
                                     from pct.registro_letture.pubblicazione import completa_presidi_evento
 
                                     completa_presidi_evento(registro)
-                                _prepara_lettura(fascicolo_id)
+                                from pct.registro_letture.pubblicazione import preparazione_scheda_evento
+
+                                with preparazione_scheda_evento(registro):
+                                    _prepara_lettura(fascicolo_id)
                             riuscito = True
                             break
                         if time.monotonic() - inizio_turno >= SECONDI_PER_TURNO:

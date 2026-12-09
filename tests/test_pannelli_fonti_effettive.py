@@ -131,16 +131,55 @@ def test_each_matter_keeps_unchanged_cases_and_invalidates_only_a_new_document(s
     assert fingerprint(sources,"F2") == other
 
 
-def test_completed_proposal_reader_with_no_new_objects_keeps_its_previous_outcome(sources):
+def test_completed_proposal_reader_with_no_new_objects_keeps_its_previous_outcome(sources, monkeypatch):
+    from contextlib import closing
+    from hashlib import sha256
     from types import SimpleNamespace
 
+    from pct.registro_letture.controller_modello import StatoPrenotazione
     from web.services.sentenza_proposte_runtime import LETTORE, VERSIONE_PROPOSTA, aggiorna_proposte_definizione
+
     registro, _ = sources
-    registro.segna_fascicolo("studio-prova","F1",LETTORE,impronta=VERSIONE_PROPOSTA,
-                            oggetti_totali=17,oggetti_letti=17,versione=VERSIONE_PROPOSTA)
-    before = registro.impronta_fascicolo("studio-prova","F1",LETTORE)
+    oggetti = [
+        Oggetto(tipo="documento", oggetto_id=f"D{indice}", nome=f"documento-{indice}.pdf",
+                sha256=sha256(f"Fonte sintetica {indice}".encode()).hexdigest())
+        for indice in range(17)
+    ]
+    registro.registra_inventario("studio-prova", "F1", oggetti, tipi=("documento",))
+    # Esiti precedenti su fonti effettivamente inventariate: nessun riepilogo
+    # positivo costruito senza le ricevute e la loro identità corrente.
+    for oggetto in registro.oggetti("studio-prova", "F1"):
+        acquisita = registro.prenota_lettura("studio-prova", "F1", oggetto, LETTORE)
+        assert acquisita.stato == StatoPrenotazione.ACQUISITA
+        with registro.lettura_in_corso(acquisita.prenotazione):
+            registro.segna_letto(
+                "studio-prova", "F1", oggetto, LETTORE, versione=VERSIONE_PROPOSTA,
+                esito={"pertinente": False, "proposta": False},
+            )
+    assert len(registro.letture("studio-prova", "F1", lettore=LETTORE)) == 17
+    assert registro.da_leggere("studio-prova", "F1", LETTORE) == []
+    fascicolo = SimpleNamespace(
+        id="F1", documenti=[SimpleNamespace(id=oggetto.oggetto_id, nome=oggetto.nome) for oggetto in oggetti],
+    )
+    monkeypatch.setattr(registro_module, "_adesso", lambda: "2026-11-30T08:00:00Z")
+    assert not any(aggiorna_proposte_definizione(fascicolo, registro, "studio-prova").values())
+    before = registro.impronta_fascicolo("studio-prova", "F1", LETTORE)
+    assert before["oggetti_totali"] == before["oggetti_letti"] == 17
+    assert before["stato"] == "completa"
+    assert before["aggiornato_il"] == "2026-11-30T08:00:00Z"
     old_fingerprint = fingerprint(sources)
-    result = aggiorna_proposte_definizione(SimpleNamespace(id="F1"),registro,"studio-prova")
-    assert not any(result.values())
-    assert registro.impronta_fascicolo("studio-prova","F1",LETTORE) == before
-    assert fingerprint(sources) == old_fingerprint
+
+    def vieta_nuova_lettura(*args, **kwargs):
+        pytest.fail("Le fonti già lette e invariate non devono essere riacquisite o rianalizzate.")
+
+    monkeypatch.setattr(registro, "prenota_lettura", vieta_nuova_lettura)
+    monkeypatch.setattr("web.services.archivio_letture_runtime.testi_indice_archivio", vieta_nuova_lettura)
+    with closing(sqlite3.connect(registro.db_path)) as osservatore:
+        versione_sql = osservatore.execute("PRAGMA data_version").fetchone()[0]
+        for ora in ("2026-11-30T09:00:00Z", "2026-11-30T10:00:00Z"):
+            monkeypatch.setattr(registro_module, "_adesso", lambda ora=ora: ora)
+            result = aggiorna_proposte_definizione(fascicolo, registro, "studio-prova")
+            assert not any(result.values())
+            assert registro.impronta_fascicolo("studio-prova", "F1", LETTORE) == before
+            assert fingerprint(sources) == old_fingerprint
+            assert osservatore.execute("PRAGMA data_version").fetchone()[0] == versione_sql

@@ -9757,13 +9757,13 @@ def _lettura_cache_key(id_fasc: str) -> tuple:
     # delle fonti del fascicolo, la stessa dei pannelli pronti (documenti, letture, agenda, scadenze, giorno...).
     impronta = impronta_del_pannello("lettura", impronta_fascicolo_corrente(str(id_fasc)))
     if impronta:
-        return _chiave_lettura(f"{_tenant_runtime_label()}@{APP_VERSION}@{VERSIONE_LETTURA}@impronta:{impronta}", str(id_fasc))
+        return _chiave_lettura(f"{tenant_corrente()}@{APP_VERSION}@{VERSIONE_LETTURA}@impronta:{impronta}", str(id_fasc))
     registro = registro_corrente()
     # Il worker OCR e l'app hanno cache distinte: la revisione SQL rende
     # immediatamente visibile il completamento anche fra container diversi.
     ciclo = registro.impronta_fascicolo(tenant_corrente(), str(id_fasc), "motore_documenti")
     revisione = str(ciclo.get("aggiornato_il") or "")
-    tenant_versionato = f"{_tenant_runtime_label()}@{APP_VERSION}@{VERSIONE_LETTURA}@{VERSIONE_RAGIONAMENTO}@{revisione}"
+    tenant_versionato = f"{tenant_corrente()}@{APP_VERSION}@{VERSIONE_LETTURA}@{VERSIONE_RAGIONAMENTO}@{revisione}"
     return _chiave_lettura(tenant_versionato, str(id_fasc))
 
 

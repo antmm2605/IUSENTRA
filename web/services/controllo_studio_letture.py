@@ -4,12 +4,12 @@ from pct.controllo_studio.letture import LettureControllo
 from pct.email_sql_client import GestioneEmailSQL, MailboxMirrorError
 from web.services.registro_letture_runtime import registro_corrente, tenant_corrente, utente_corrente_id
 
-def repository():
+def repository(*, sola_lettura=False):
     from flask import current_app
     tenant = tenant_corrente()
     if tenant in {'default', 'single-studio'} and not current_app.config.get('MULTI_TENANT'):
         tenant = 'installazione-locale'
-    return LettureControllo(registro_corrente(),tenant)
+    return LettureControllo(registro_corrente(sola_lettura=sola_lettura),tenant)
 
 def marca_pec(ids):
     from web.helpers import get_email_pec

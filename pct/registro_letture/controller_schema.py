@@ -37,6 +37,11 @@ def require_prepared(conn, *, postgres=False):
     row = conn.execute("SELECT versione FROM letture_controller_versione WHERE id=1").fetchone()
     if not row or row[0] != VERSIONE or not esiste(conn, "letture_lavori", postgres=postgres):
         raise ControllerSchemaNonPreparato("Revisione dello schema letture non preparata.")
+    from pct.discordanze_letture_repository import schema_preparato as discordanze_preparate
+    from pct.controllo_studio.letture import schema_preparato as controllo_preparato
+
+    if not discordanze_preparate(conn, postgres=postgres) or not controllo_preparato(conn, postgres=postgres):
+        raise ControllerSchemaNonPreparato("Esiti, discordanze e prese visione non preparati: eseguire la preparazione dopo backup.")
 
 
 def _colonne_vincolo(definizione):
@@ -129,6 +134,11 @@ def install(conn, *, postgres=False):
     conn.execute(INDICE_SQL)
     from .consegne_prenotazioni import assicura_schema_consegne
     assicura_schema_consegne(conn, postgres=postgres)
+    from pct.discordanze_letture_repository import install_schema as install_discordanze
+    from pct.controllo_studio.letture import install_schema as install_controllo
+
+    install_discordanze(conn, postgres=postgres)
+    install_controllo(conn, postgres=postgres)
     conn.execute(VERSIONE_SQL)
     conn.execute("INSERT INTO letture_controller_versione(id,versione) VALUES(1,?) "
                  "ON CONFLICT(id) DO UPDATE SET versione=excluded.versione", (VERSIONE,))

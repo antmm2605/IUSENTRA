@@ -282,6 +282,10 @@ def test_lex_modifica_contenuti_chiede_conferma_e_controlla_la_revisione(tmp_pat
         proposta = modifica(base + '{"title": "Titolo da Lex"}')
         conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
         assert repo.get_service(sito["id"], voce["id"])["title"] == "Originale"
+        g.utente_corrente.id = "altro-amministratore"
+        assert modifica(conferma)["answer"] == "La conferma non è valida per la sessione attiva."
+        assert repo.get_service(sito["id"], voce["id"])["title"] == "Originale"
+        g.utente_corrente.id = "admin"
         repo.save_service(sito["id"], {"title": "Titolo dal gestionale"}, service_id=voce["id"])
         assert "I dati sono cambiati" in json.dumps(modifica(conferma))
         assert repo.get_service(sito["id"], voce["id"])["title"] == "Titolo dal gestionale"
@@ -761,6 +765,10 @@ def test_lex_genera_e_rilegge_lavorazione_redazionale_con_note_interne(tmp_path,
         assert chiedi(conferma)["answer"] == "La conferma non è più disponibile."
         assert repo.get_site_by_tenant_slug("altro-studio") is None
         _seleziona_studio(app, tmp_path, "studio-redazione", "Studio Redazione")
+        g.utente_corrente.id = "altro-amministratore"
+        assert chiedi(conferma)["answer"] == "La conferma non è valida per la sessione attiva."
+        assert repo.get_site_by_tenant_slug("studio-redazione") is None
+        g.utente_corrente.id = "admin"
         esito = chiedi(conferma)
         sito = repo.get_site_by_tenant_slug("studio-redazione")
         [lavorazione] = repo.list_ai_article_jobs(sito["id"])

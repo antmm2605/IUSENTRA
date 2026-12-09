@@ -5,11 +5,6 @@ from __future__ import annotations
 from typing import Any
 
 from web.helpers import get_fascicoli
-from web.services.document_crypto import decrypt_doc
-from web.services.signed_document_runtime import (
-    build_document_signed_snapshot_from_bytes,
-    build_document_version_candidates,
-)
 
 
 def _clean_spaces(value: Any) -> str:
@@ -171,26 +166,12 @@ def load_document_context(
     lex_documents = _document_ai_snapshot(target_id, process_index=process_index, apply_automations=process_index)
     rows: list[dict[str, Any]] = []
     for doc in _apply_limit(list(fascicolo.documenti or []), limit):
-        signed_snapshot = None
         document_name = str(getattr(doc, "nome", "") or "").strip().lower()
-        if document_name.endswith((".p7m", ".pm7")):
-            try:
-                percorso = gestore.percorso_documento(target_id, doc.id)
-                signed_snapshot = build_document_signed_snapshot_from_bytes(
-                    source_name=doc.nome,
-                    source_path=str(percorso),
-                    data=decrypt_doc(percorso.read_bytes()),
-                    version_candidates=build_document_version_candidates(
-                        gestore,
-                        doc,
-                        decrypt_doc=decrypt_doc,
-                    ),
-                )
-            except Exception:
-                signed_snapshot = None
         lex_payload = dict(lex_documents.get(str(getattr(doc, "id", "") or "").strip()) or {})
-        signed_payload_available = bool(((signed_snapshot or {}).get("signed_status") or {}).get("payload_available"))
-        ai_readable = bool(lex_payload.get("lex_read")) or signed_payload_available or not document_name.endswith((".p7m", ".pm7"))
+        # Per le buste firmate serve testo SQL della fonte corrente già letto.
+        # Gli altri formati conservano l'indicatore di capacità preesistente.
+        # La composizione non apre originali/versioni e non verifica firme.
+        ai_readable = bool(lex_payload.get("lex_read")) or not document_name.endswith((".p7m", ".pm7"))
         rows.append(
             {
                 "id": doc.id,
@@ -201,8 +182,8 @@ def load_document_context(
                 "data_caricamento": doc.data_caricamento,
                 "note": doc.note,
                 "id_deposito_pct": doc.id_deposito_pct,
-                "signed_status": (signed_snapshot or {}).get("signed_status"),
-                "signed_ui": (signed_snapshot or {}).get("ui_status"),
+                "signed_status": None,
+                "signed_ui": None,
                 "ai_readable": ai_readable,
                 **lex_payload,
             }

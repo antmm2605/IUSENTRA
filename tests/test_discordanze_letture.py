@@ -220,8 +220,8 @@ def test_lex_presa_visione_limitata_alle_verifiche_visibili(tmp_path, monkeypatc
         repo.riconcilia("studio-a", fid, "confronto", [{
             "chiave": "cliente", "titolo": titolo, "valoreAnagrafica": "Valore anagrafico", "valoriAtto": ["Valore letto"],
         }])
-    monkeypatch.setattr(discordanze_letture_runtime, "repository", lambda: (repo, "studio-a"))
-    monkeypatch.setattr(controllo_studio_letture, "repository", lambda: letture)
+    monkeypatch.setattr(discordanze_letture_runtime, "repository", lambda **_kwargs: (repo, "studio-a"))
+    monkeypatch.setattr(controllo_studio_letture, "repository", lambda **_kwargs: letture)
     monkeypatch.setattr(registro_letture_runtime, "utente_corrente_id", lambda: "utente-a")
     monkeypatch.setattr(registro_letture_runtime, "percorso_registro", lambda: str(tmp_path / "letture.json"))
     monkeypatch.setattr(http_discordanze_studio, "fascicolo_accessibile", lambda fid: fid == "visibile")

@@ -151,6 +151,91 @@ def test_errore_storico_scadenze_pdf_visibile_e_recuperabile_senza_riaprire_succ
     assert [row for row in saved() if preserved(row)] == [row for row in before if preserved(row)]
 
 
+@pytest.mark.parametrize("commit", [False, True])
+def test_costruttore_discordanze_e_consumer_non_confermano_la_pubblicazione(registry, tmp_path, commit):
+    import json
+    from concurrent.futures import ThreadPoolExecutor
+    from contextlib import nullcontext
+    from flask import Flask
+    from pct.discordanze_letture_repository import RegistroDiscordanze
+    from pct.registro_letture.pubblicazione import completa_presidi_evento
+    from web.services.fascicolo_lettura_verifiche import leggi_registro
+
+    r, reopen = registry
+    tenant = "single-studio"
+    old, new = {"esiti": {"prova": "precedente"}}, {"esiti": {"prova": "corrente"}}
+    RegistroDiscordanze(r).pubblica_esito(tenant, CASE, old)
+    r.accoda_evento(tenant, CASE, presidi=True)
+    event = r.reclama_evento(tenant, CASE, "writer-discordanze")
+    app = Flask("esiti-transazionali", instance_path=str(tmp_path))
+    app.config.update(MULTI_TENANT=False, REGISTRO_LETTURE_DB=str(r.db_path),
+                      IUSENTRA_REGISTRO_LETTURE_DSN=r.postgres_dsn)
+
+    def external():
+        other = reopen()
+        try:
+            with other.connection() as conn:
+                payload = conn.execute(
+                    "SELECT payload_json FROM letture_verifiche_esiti WHERE tenant_id=? AND fascicolo_id=?",
+                    (tenant, CASE),
+                ).fetchone()[0]
+            return json.loads(payload), other.presidi_in_corso(tenant, CASE)
+        finally:
+            other.close()
+
+    expected = nullcontext() if commit else pytest.raises(RuntimeError, match="prima del commit")
+    with ThreadPoolExecutor(max_workers=1) as pool, app.test_request_context("/lettura", method="GET"):
+        with expected, r.evento_in_corso(tenant, CASE, "writer-discordanze", event["generation"]):
+            with r.pubblicazione_evento():
+                completa_presidi_evento(r)
+                # Anche un costruttore writer normale deve conservare la transazione proprietaria.
+                RegistroDiscordanze(r).pubblica_esito(tenant, CASE, new)
+                assert leggi_registro(CASE)["esiti"] == new["esiti"]
+                assert pool.submit(external).result(timeout=10) == (old, True)
+                if not commit:
+                    raise RuntimeError("interruzione prima del commit")
+        assert pool.submit(external).result(timeout=10) == (new if commit else old, not commit)
+        assert leggi_registro(CASE)["esiti"] == (new if commit else old)["esiti"]
+
+
+def test_schema_discordanze_assente_richiede_prepare_con_backup_e_conserva_decisioni(registry, tmp_path):
+    import hashlib
+    import json
+    from pct.discordanze_letture_repository import RegistroDiscordanze
+    from pct.registro_letture import controller_schema
+    from tools.prepare_reading_runtime import prepare_queue
+
+    r, _ = registry
+    source = doc()
+    r.registra_inventario(TENANT, CASE, [source])
+    r.registra_fatti(TENANT, CASE, source, "documenti", [fact()])
+    first = r.fatti(TENANT, CASE)[0]
+    r.decidi_fatto(TENANT, first.id, verifica="corretta", valore="2027-01-21", utente_id="avvocato")
+    repo = RegistroDiscordanze(r)
+    repo.riconcilia(TENANT, CASE, "controllo-sintetico", [{"chiave": "prova", "motivo": "riscontro conservato"}])
+    with r.connection() as conn:
+        preserved = {table: [tuple(row[i] for i in range(len(row))) for row in conn.execute("SELECT * FROM " + table)]
+                     for table in ("letture_fatti", "letture_discordanze", "letture_discordanze_audit")}
+        conn.execute("DROP TABLE letture_verifiche_esiti")
+    with r.connection() as conn, pytest.raises(controller_schema.ControllerSchemaNonPreparato):
+        controller_schema.require_prepared(conn, postgres=r.backend_kind == "postgres")
+    with pytest.raises(controller_schema.ControllerSchemaNonPreparato):
+        RegistroDiscordanze(r)
+
+    destination = tmp_path / "backup-schema-accessorio"
+    assert prepare_queue(r, TENANT, destination)
+    manifest = json.loads((destination / controller_schema.VERSIONE / "manifest.json").read_text())
+    backup_dir = destination / controller_schema.VERSIONE
+    snapshot, = [path for path in backup_dir.iterdir() if path.name != "manifest.json"]
+    assert hashlib.sha256(snapshot.read_bytes()).hexdigest() == manifest["backup"]["sha256"]
+    with r.connection() as conn:
+        controller_schema.require_prepared(conn, postgres=r.backend_kind == "postgres")
+        for table, rows in preserved.items():
+            assert [tuple(row[i] for i in range(len(row))) for row in conn.execute("SELECT * FROM " + table)] == rows
+    assert RegistroDiscordanze(r).esito(TENANT, CASE) == ({}, "")
+    assert not prepare_queue(r, TENANT, destination)
+
+
 def test_claim_tra_istanze_ed_esito_perso_non_pubblicano_fatti_o_ricevute(registry):
     r, reopen = registry
     source = doc()

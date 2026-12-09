@@ -88,8 +88,49 @@ def test_collegamento_identita_congiunta_preserva_tenant_decisione_manuale_e_rep
         assert evidence["complete_match"]
 
 
+def test_leggi_registro_get_solo_sql_senza_ddl(tmp_path, monkeypatch):
+    import sqlite3
+    from flask import Flask
+    from pct.discordanze_letture_repository import RegistroDiscordanze
+    from web.services.registro_letture_runtime import registro_per_percorsi
+
+    paths = {"REGISTRO_LETTURE_DB": str(tmp_path / "registro.db")}
+    registro = registro_per_percorsi(paths)
+    saved = {"esiti": {"pec": {"esaminate": 2}}, "in_corso": False}
+    RegistroDiscordanze(registro).pubblica_esito("single-studio", "F1", saved)
+    statements = []
+    connect = sqlite3.connect
+
+    def traced(*args, **kwargs):
+        conn = connect(*args, **kwargs)
+        conn.set_trace_callback(statements.append)
+        return conn
+
+    monkeypatch.setattr(sqlite3, "connect", traced)
+    with Flask("registro-consultivo").test_request_context("/lettura", method="GET"):
+        for _ in range(2):
+            assert servizio.leggi_registro("F1", paths=paths)["esiti"] == saved["esiti"]
+    assert statements
+    assert not any(word in sql.upper() for sql in statements
+                   for word in ("CREATE ", "ALTER ", "DROP ", "INSERT ", "UPDATE ", "DELETE "))
+
+
+def test_leggi_registro_get_non_crea_archivio_assente(tmp_path):
+    import sqlite3
+    from flask import Flask
+
+    path = tmp_path / "non-preparato" / "registro.db"
+    with Flask("registro-assente").test_request_context("/lettura", method="GET"):
+        with pytest.raises((FileNotFoundError, sqlite3.OperationalError)):
+            servizio.leggi_registro("F1", paths={"REGISTRO_LETTURE_DB": str(path)})
+    assert not path.exists()
+
+
 def test_registro_per_fascicolo_e_necessita_delle_verifiche(tmp_path: Path):
+    from web.services.registro_letture_runtime import registro_per_percorsi
+
     paths = {"FASCICOLI_DB": str(tmp_path / "dati" / "fascicoli" / "fascicoli.json")}
+    registro_per_percorsi(paths)
     assert servizio.leggi_registro("F1", paths=paths) == {"in_corso": False}
     assert servizio.verifiche_necessarie(servizio.leggi_registro("F1", paths=paths)) is True
     adesso = datetime.now(ROME)

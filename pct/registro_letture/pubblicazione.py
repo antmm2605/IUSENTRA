@@ -15,6 +15,7 @@ from .lettori import applicabile_lettore
 _TRANSAZIONE = ContextVar("letture_transazione", default=None)
 _EVENTO = ContextVar("letture_evento", default=None)
 _FONTE = ContextVar("letture_fonte", default=None)
+_SCHEDA_FINALE = ContextVar("letture_scheda_finale", default=None)
 # L'identità serve soltanto ai contesti di questo processo, mai alla persistenza.
 # Il MAC AES-256 con chiave casuale evita un'impronta deterministica delle
 # credenziali nel DSN, senza cambiare l'identità di istanze equivalenti.
@@ -129,6 +130,34 @@ def ha_pubblicazione_in_corso():
 def evento_corrente(registro):
     current = _EVENTO.get()
     return current[1] if current and current[0] == identita(registro) else None
+
+
+@contextmanager
+def preparazione_scheda_evento(registro):
+    """Prepara il solo risultato finale del claim, prima di liberare la coda.
+
+    La transazione resta proprietaria della cache e la coda resta ``running``:
+    nessun lettore esterno può consumare la scheda della futura conclusione.
+    """
+    conn, evento = connessione_attiva(registro), evento_corrente(registro)
+    if conn is None or evento is None:
+        raise PrenotazionePersa("Preparazione della scheda fuori dalla pubblicazione prenotata")
+    verifica_evento(registro, conn, evento)
+    token = _SCHEDA_FINALE.set((identita(registro), evento, _TRANSAZIONE.get()[1]))
+    try:
+        yield evento
+    finally:
+        _SCHEDA_FINALE.reset(token)
+
+
+def evento_scheda_corrente(registro):
+    """Il claim della sola scheda finale, nella sua stessa transazione."""
+    corrente, transazione = _SCHEDA_FINALE.get(), _TRANSAZIONE.get()
+    if (corrente and transazione and corrente[0] == identita(registro)
+            and transazione[0] == corrente[0] and transazione[1] is corrente[2]
+            and evento_corrente(registro) == corrente[1] and connessione_attiva(registro) is not None):
+        return corrente[1]
+    return None
 
 
 def completa_presidi_evento(registro):

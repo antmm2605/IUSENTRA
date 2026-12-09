@@ -19,8 +19,11 @@ from tests.test_archivio_letture_runtime import _app, _fascicolo, _pdf, _seed
 @pytest.fixture
 def lettura(tmp_path, monkeypatch):
     """App con tre documenti, letture contate per documento e indicizzazione esterna neutralizzata."""
+    from tests.test_catena_notturna_fascicolo_completo import _ai_sintetica
     from web.services import archivio_letture_runtime as runtime
 
+    _ai_sintetica(monkeypatch)
+    monkeypatch.setenv("PCT_SEMAFORO_DB", str(tmp_path / "semaforo_motori.sqlite"))
     app = _app(tmp_path)
     fid, decreto, relata = _seed(app)
     with app.app_context():
@@ -48,12 +51,12 @@ def lettura(tmp_path, monkeypatch):
     return app, fid, [decreto, relata, terzo.id], letti
 
 
-def _turno(app, fid):
+def _turno(app, fid, *, paths=None):
     """Un turno della coda, come lo avvia il tick dello scheduler, atteso fino alla fine."""
     from web.services import archivio_letture_runtime as runtime
 
     with app.app_context():
-        assert runtime.avvia_lettura_in_background(app, fid, _accoda_evento=False)
+        assert runtime.avvia_lettura_in_background(app, fid, paths=paths, _accoda_evento=False)
     for thread in threading.enumerate():
         if thread.name == f"archivio-letture-{fid}":
             thread.join(timeout=120)
@@ -64,6 +67,113 @@ def _registro(app):
 
     with app.app_context():
         return registro_corrente(), tenant_corrente()
+
+
+@pytest.mark.parametrize("fonti_preparate", [False, True])
+def test_scheda_preparata_dal_worker_e_riusata_dalla_get_senza_riletture(lettura, tmp_path, monkeypatch, fonti_preparate):
+    from concurrent.futures import ThreadPoolExecutor
+    from pathlib import Path
+    from flask import g
+
+    from pct.registro_letture import RegistroLetture
+    from tests.test_archivio_letture_runtime import HEADERS
+    from tests.test_document_ai_controller41 import trace_reads
+    from web.blueprints import api_v1_react as api
+
+    app, fid, documenti, letti = lettura
+    registro, tenant = _registro(app)
+    paths = {}
+    if fonti_preparate:
+        from pct.pannelli_pronti.preparazione import prepara_database
+        from web.services.pannelli_pronti_fonti import CHIAVI_FILE, TABELLE_PEC, TABELLE_STUDIO, percorso_pec
+        from web.services.pec_pipeline_runtime import repository_from_paths
+        from web.services.storage_runtime import get_request_studio_db
+
+        with app.test_request_context("/preparazione-fonti"):
+            studio = get_request_studio_db(app.config["FASCICOLI_DB"])
+            paths = {key: app.config[key] for key in (*CHIAVI_FILE, "FASCICOLI_DB", "EMAIL_CASELLA_DB") if app.config.get(key)}
+            paths.update(STUDIO_DB=str(studio.db_path), REGISTRO_LETTURE_DB=str(registro.db_path))
+            repository_from_paths(paths)
+            for path, tabelle in ((paths["STUDIO_DB"], TABELLE_STUDIO), (str(registro.db_path), ())):
+                prepara_database(path, tabelle_senza_fascicolo=tabelle, backup_dir=tmp_path / "backup-fonti", applica=True)
+            prepara_database(percorso_pec(paths), tabelle_senza_fascicolo=TABELLE_PEC,
+                             backup_dir=tmp_path / "backup-fonti", applica=True, sole_tabelle_condivise=True)
+
+        @app.before_request
+        def fonti_della_richiesta():
+            g.data_paths = dict(paths)
+
+    with app.app_context():
+        gestore = app.extensions["core_runtime"]["get_fascicoli"]()
+        originali = [Path(gestore.documents_dir) / doc.percorso for doc in gestore.get(fid).documenti]
+    aperture = trace_reads(monkeypatch, originali)
+    prima_della_conclusione = []
+    concludi = RegistroLetture.concludi_evento
+
+    def consulta_durante_running():
+        with app.test_request_context(f"/api/v1/ui/fascicoli/{fid}/lettura", headers=HEADERS):
+            g.data_paths = dict(paths)
+            preparata = api.lettura_preparata(fid)
+        risposta = app.test_client().get(f"/api/v1/ui/fascicoli/{fid}/lettura", headers=HEADERS)
+        return preparata, risposta.status_code, risposta.get_json()
+
+    def concludi_dopo_consultazione(self, tenant_id, fascicolo_id, *args, **kwargs):
+        if (tenant_id, fascicolo_id) == (tenant, fid) and kwargs.get("riuscito"):
+            # Il payload finale è già stato confermato, ma la coda è ancora
+            # running. Un altro thread web deve vedere quel lavoro in corso.
+            aperti = len(aperture)
+            with ThreadPoolExecutor(max_workers=1) as pool:
+                risultato = pool.submit(consulta_durante_running).result(timeout=15)
+            prima_della_conclusione.append((self.esito_evento(tenant, fid)["stato"], risultato, len(aperture) - aperti))
+        return concludi(self, tenant_id, fascicolo_id, *args, **kwargs)
+
+    monkeypatch.setattr(RegistroLetture, "concludi_evento", concludi_dopo_consultazione)
+    registro.accoda_evento(tenant, fid)
+    _turno(app, fid, paths=paths)
+    assert len(prima_della_conclusione) == 1
+    stato_reale, (prematura, status, in_lavorazione), aperture_get = prima_della_conclusione[0]
+    assert stato_reale == "running" and prematura is None and status == 200 and aperture_get == 0
+    assert in_lavorazione["lettura"]["archivio"]["lettura_automatica"]["in_corso"] is True
+    assert in_lavorazione["lettura"]["archivio"]["lettura_automatica"]["completa"] is False
+    assert registro.esito_evento(tenant, fid)["stato"] == "idle"
+    assert sorted(letti) == sorted(documenti)
+    aperture.clear()
+    with app.test_request_context(f"/api/v1/ui/fascicoli/{fid}/lettura", headers=HEADERS):
+        g.data_paths = dict(paths)
+        chiave = api._lettura_cache_key(fid)
+        assert ("@impronta:" in chiave[1]) is fonti_preparate
+        assert api._LETTURA_CACHE._db_parts(chiave)[:2] == (tenant, fid)
+        preparata = api.lettura_preparata(fid)
+        assert preparata is not None, "La GET deve trovare la pubblicazione completata dal worker"
+    risposta = app.test_client().get(f"/api/v1/ui/fascicoli/{fid}/lettura", headers=HEADERS)
+    assert risposta.status_code == 200 and risposta.data == preparata
+    payload = risposta.get_json()["lettura"]
+    assert payload["archivio"]["lettura_automatica"]["in_corso"] is False
+    assert payload["archivio"]["lettura_automatica"]["completa"] is True
+    assert payload["letture_in_corso"]["totale"] == 0 and not payload["verifiche"]["in_corso"]
+    assert aperture == [] and sorted(letti) == sorted(documenti)
+    if fonti_preparate:
+        from dataclasses import replace
+        from pct.registro_letture import Fatto
+
+        with app.test_request_context("/variazione-sintetica", headers=HEADERS):
+            g.data_paths = dict(paths)
+            altra = api._lettura_cache_key("altro-fascicolo")
+            fonte = registro.oggetti(tenant, fid)[0]
+            registro.registra_fatti(tenant, fid, fonte, "documenti", [Fatto(
+                categoria="data", campo="udienza", valore="2027-02-15", valore_letto="15/02/2027",
+                etichetta="Udienza sintetica aggiornata", verifica="verificata", confidenza=1,
+            )])
+            dopo_fatti = api._lettura_cache_key(fid)
+            assert dopo_fatti != chiave and api.lettura_preparata(fid) is None
+            oggetti = registro.oggetti(tenant, fid)
+            registro.registra_inventario(tenant, fid, [
+                replace(oggetto, sha256="b" * 64, sha256_archivio="b" * 64)
+                if oggetto.oggetto_id == fonte.oggetto_id else oggetto for oggetto in oggetti
+            ])
+            assert api._lettura_cache_key(fid) != dopo_fatti
+            assert api._lettura_cache_key("altro-fascicolo") == altra
+        assert aperture == [] and sorted(letti) == sorted(documenti)
 
 
 def test_fascicolo_grande_si_completa_in_piu_turni_senza_rileggere(lettura, monkeypatch):

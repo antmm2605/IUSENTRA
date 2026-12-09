@@ -6,6 +6,32 @@ import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
+SCHEMA_TABELLE = ("letture_verifiche_esiti", "letture_discordanze", "letture_discordanze_audit")
+
+
+def install_schema(conn, *, postgres=False):
+    """Preparazione governata: il chiamante conserva backup e transazione."""
+    suffix = "_postgres" if postgres else ""
+    schema = (Path(__file__).resolve().parent / "sql" /
+              f"20261002_letture_discordanze{suffix}.sql").read_text(encoding="utf-8")
+    sql = "\n".join(line for line in schema.splitlines() if not line.lstrip().startswith("--"))
+    for statement in sql.split(";"):
+        if statement.strip():
+            conn.execute(statement)
+
+
+def schema_preparato(conn, *, postgres=False):
+    if postgres:
+        row = conn.execute(
+            "SELECT to_regclass(?) IS NOT NULL AND to_regclass(?) IS NOT NULL "
+            "AND to_regclass(?) IS NOT NULL AS prepared", SCHEMA_TABELLE,
+        ).fetchone()
+        return bool(row and row[0])
+    rows = conn.execute(
+        "SELECT name FROM sqlite_master WHERE type='table' AND name IN (?,?,?)", SCHEMA_TABELLE,
+    ).fetchall()
+    return {row[0] for row in rows} == set(SCHEMA_TABELLE)
+
 
 def _json(value):
     return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
@@ -18,9 +44,13 @@ def _revision(value):
 class RegistroDiscordanze:
     def __init__(self, registro):
         self.registro = registro
-        schema = '20261002_letture_discordanze_postgres.sql' if registro.backend_kind == 'postgres' else '20261002_letture_discordanze.sql'
         with registro.connection() as c:
-            c.executescript((Path(__file__).resolve().parent/'sql'/schema).read_text(encoding='utf-8'))
+            if not schema_preparato(c, postgres=registro.backend_kind == 'postgres'):
+                from pct.registro_letture.controller_schema import ControllerSchemaNonPreparato
+
+                raise ControllerSchemaNonPreparato(
+                    "Esiti e discordanze non preparati: eseguire la preparazione del controller letture dopo backup."
+                )
 
     def esito(self, tenant, fid):
         if not tenant or not fid:

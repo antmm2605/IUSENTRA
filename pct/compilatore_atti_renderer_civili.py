@@ -287,7 +287,7 @@ def render_precetto(model: dict[str, Any], payload: dict[str, Any]) -> str:
     for etichetta, valore in voci:
         righe.append(f"- {etichetta}: {importo(valore, etichetta)};")
     competenze = _v(payload, "_precetto_competenze")
-    righe.append("- competenze e spese del presente atto (D.M. 55/2014): " + (competenze or da_indicare("importo")) + ";")
+    righe.append("- competenze e spese del presente atto (D.M. 55/2014): " + (competenze or da_indicare("competenze del precetto (D.M. 55/2014), calcolabili quando sono note le somme intimate")) + ";")
     righe.append(
         f"per complessivi {ca._format_currency(totale)} oltre alle competenze del presente atto, agli interessi successivi fino al saldo e alle spese occorrende,"
         if tutte

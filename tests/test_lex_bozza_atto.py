@@ -475,3 +475,13 @@ def test_generico_escluso_se_l_harness_chiede_lo_strumento(app_lex, monkeypatch)
     with app_lex.test_request_context("/"):
         g.utente_corrente = _Utente()
         assert rt.aggiungi_bozza({"answer": risposta}, Q115)["answer"] == risposta
+
+
+def test_la_data_di_notifica_senza_il_titolo_non_entra_nel_precetto():
+    from lex.bozza_atto_runtime import scarta_date_senza_atto
+
+    valori = {"title_service_date": ("27/05/2026", "fatti verificati"), "principal_amount": ("500", "fatti verificati")}
+    avvisi = scarta_date_senza_atto("CIV_PREC_001", valori)
+    assert valori == {} and "27/05/2026" in avvisi[0] and len(avvisi) == 2
+    valori = {"title_service_date": ("2026-11-10", "x"), "enforcement_title": ("sentenza n. 1/2026", "x")}
+    assert scarta_date_senza_atto("CIV_PREC_001", valori) == [] and "title_service_date" in valori

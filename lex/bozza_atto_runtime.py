@@ -136,7 +136,27 @@ def _dati_dal_fascicolo(model_code: str, fascicolo: Any) -> tuple[dict[str, tupl
             else:
                 da_confermare.append(f"{voce['etichetta']}: {voce.get('valore')} (letto dai documenti, da confermare "
                                      "nel pannello «Letture e verifiche» prima di inserirlo nell'atto)")
+    da_confermare += scarta_date_senza_atto(model_code, valori)
     return valori, da_confermare
+
+
+def scarta_date_senza_atto(model_code: str, valori: dict[str, tuple[Any, str]]) -> list[str]:
+    """Una data di notifica vale per un atto preciso: senza quell'atto (titolo esecutivo, decreto ingiuntivo) la data
+    letta è di un'altra notifica del fascicolo (es. ricorso e decreto di fissazione dell'udienza) e non si usa."""
+    from .bozza_atto import _etichetta
+
+    avvisi = []
+    for data, atto in _DATE_DI_UN_ATTO.items():
+        if data in valori and atto not in valori:
+            valore, _ = valori.pop(data)
+            avvisi.append(f"{_etichetta(model_code, data)}: il dato {valore} letto nel fascicolo non risulta riferita a "
+                          f"«{_etichetta(model_code, atto)}», che manca: non è stata inserita")
+    return avvisi
+
+
+# Dati che valgono solo insieme all'atto a cui si riferiscono (le somme del precetto sono quelle del titolo).
+_DATE_DI_UN_ATTO = {"title_service_date": "enforcement_title", "principal_amount": "enforcement_title",
+                    "injunction_service_date": "injunction_number", "injunction_date": "injunction_number"}
 
 
 def _narrativa(fascicolo: Any, cliente: Any, domanda: str):

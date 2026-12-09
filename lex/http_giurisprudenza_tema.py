@@ -54,6 +54,17 @@ def istituti_del_tema(tema: str) -> list[dict]:
     return out
 
 
+def _utente_corrente() -> str:
+    """L'identificativo dell'utente della richiesta, per i posti contati della ricerca nelle sentenze."""
+    try:
+        from flask import g
+
+        utente = g.get("utente_corrente") or g.get("utente")
+        return str(getattr(utente, "id", "") or getattr(utente, "username", "") or "")
+    except Exception:  # noqa: BLE001 - fuori da una richiesta (test, script): nessun utente
+        return ""
+
+
 def giurisprudenza_tema_http_payload(question: str) -> dict | None:
     tema = tema_della_richiesta(question)
     if not tema:
@@ -73,7 +84,7 @@ def giurisprudenza_tema_http_payload(question: str) -> dict | None:
         from lex.harness.giurisprudenza import dal_vivo_per_tema
 
         try:
-            vivo = dal_vivo_per_tema(chiavi[0], tema)
+            vivo = dal_vivo_per_tema(chiavi[0], tema, utente=_utente_corrente())
         except Exception:  # noqa: BLE001 - l'archivio non leggibile non blocca la risposta
             vivo = None
         if vivo is not None and vivo.pronunce:

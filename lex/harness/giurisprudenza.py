@@ -322,30 +322,49 @@ def per_norme(chiavi: list[str], *, tema: str = "", limite: int = 4) -> EsitoGiu
 
 
 def dal_vivo_per_tema(chiave: str, tema: str, *, limite: int = 6, secondi: float = 8.0,
-                      sorgenti: Callable[[], list[tuple[str, Any]]] | None = None) -> EsitoGiurisprudenza | None:
-    """Quando l'indice precalcolato non ha pronunce pertinenti: ricerca dal vivo (tempo massimo) con le parole del tema;
-    il passo è quello intorno alla parola più distintiva del tema e l'ordinamento è lo stesso, per pertinenza."""
+                      sorgenti: Callable[[], list[tuple[str, Any]]] | None = None, utente: str = "",
+                      letture_massime: int = 4) -> EsitoGiurisprudenza | None:
+    """Quando l'indice precalcolato non ha pronunce pertinenti: ricerca dal vivo con le parole del tema; il passo è
+    quello intorno alla parola più distintiva del tema e l'ordinamento è lo stesso, per pertinenza.
+
+    Tempo massimo complessivo (``secondi``) per ricerca e letture: oltre la scadenza si risponde con ciò che si ha.
+    Il passo si prende prima dal brano restituito dalla ricerca; il testo integrale si legge solo se manca, per le
+    prime ``letture_massime`` pronunce, ciascuna entro il tempo che resta. ``utente`` va alla ricerca per i posti
+    contati per utente (lex/tempo_ricerca.EsecutoreLimitato)."""
+    import time
+
     from .norme import NORME, piano
 
+    scadenza = time.monotonic() + max(0.5, float(secondi))
     norma = NORME.get(chiave)
     escluse = f"{norma.citazione} {norma.rubrica}" if norma else ""
     radici = parole_del_tema(tema, escluse=escluse)
     if not radici:
         return None
     parole = [w for w in re.findall(r"[a-z]+", piano(tema)) if _radice(w) in radici and len(w) >= 4]
-    esito = cerca(" ".join(parole), limite=limite * 2, secondi=secondi, sorgenti=sorgenti, grezze=True)
-    elenco = (sorgenti or archivi)()
-    distintiva = max(parole, key=len) if parole else ""
+    esito = cerca(" ".join(parole), limite=limite * 2, secondi=max(0.5, scadenza - time.monotonic()),
+                  sorgenti=sorgenti, grezze=True, utente=utente)
+    elenco = dict((sorgenti or archivi)())
+    distintiva = (max(parole, key=len) if parole else "")[:6]
+    letture = 0
     for p, r in zip(esito.pronunce, esito.righe):
-        testo = ""
-        for nome, corpus in elenco:
-            if nome == p.archivio:
-                try:
-                    testo = str((corpus.get_sentenza(r.get("id")) or {}).get("testo_integrale") or "")
-                except Exception:  # noqa: BLE001 - il testo che non si legge lascia la pronuncia senza passo
-                    testo = ""
+        resta = scadenza - time.monotonic()
+        if resta <= 0:
+            break                                         # tempo massimo complessivo: si risponde con ciò che si ha
+        testo = " ".join(str(r.get(k) or "") for k in ("brano_citazione", "brano_testo", "massima_ufficiale",
+                                                         "principio_sintetico", "oggetto"))
+        if distintiva not in piano(testo) and letture < letture_massime and p.archivio in elenco:
+            letture += 1
+            futuro = _ESECUTORE.submit(elenco[p.archivio].get_sentenza, r.get("id"))
+            try:
+                testo = str((futuro.result(timeout=resta) or {}).get("testo_integrale") or "")
+            except _Scaduto:
+                futuro.cancel()
+                break
+            except Exception:  # noqa: BLE001 - il testo che non si legge lascia la pronuncia senza passo
+                testo = ""
         t = piano(testo)
-        pos = t.find(distintiva[:6]) if distintiva else -1
+        pos = t.find(distintiva) if distintiva else -1
         if pos >= 0:
             inizio = max(0, pos - 450)
             p.brano = " ".join(t[inizio:inizio + 900].split())

@@ -82,3 +82,48 @@ def test_ricerca_dal_vivo_ordina_per_pertinenza_al_tema():
     e = dal_vivo_per_tema("l604:6", "obbligo di repechage nel licenziamento per giustificato motivo oggettivo",
                           sorgenti=lambda: [("Cassazione (SentenzeWeb)", Corpus())])
     assert [p.numero for p in e.pronunce] == ["100"] and e.pronunce[0].link == "/giurisprudenza/?sentenzeweb=1"
+
+
+def test_ricerca_dal_vivo_rispetta_il_tempo_massimo_complessivo():
+    """Controllo di sicurezza (resource-cap-bypass): ricerca e letture dei testi stanno nello stesso tempo massimo."""
+    import time
+
+    from lex.harness.giurisprudenza import dal_vivo_per_tema
+
+    righe = [{"id": i, "organo_giudicante": "Corte di Cassazione — civile", "sezione": "L", "numero_sentenza": str(i),
+              "anno_sentenza": "2024", "data_deposito": "2024-01-10"} for i in range(1, 13)]
+    letti = []
+
+    class CorpusLento:
+        def cerca_sentenze(self, **kw):
+            return righe
+
+        def get_sentenza(self, ident):
+            letti.append(ident)
+            time.sleep(0.8)
+            return {"testo_integrale": "licenziamento per giustificato motivo oggettivo e repechage"}
+
+    t0 = time.monotonic()
+    dal_vivo_per_tema("l604:6", "obbligo di repechage nel licenziamento per giustificato motivo oggettivo",
+                      secondi=1.5, sorgenti=lambda: [("Cassazione (SentenzeWeb)", CorpusLento())], utente="u1")
+    assert time.monotonic() - t0 < 2.5
+    assert len(letti) <= 4                                     # tetto alle letture del testo integrale
+
+
+def test_brano_della_ricerca_evita_la_lettura_del_testo():
+    from lex.harness.giurisprudenza import dal_vivo_per_tema
+
+    righe = [{"id": 1, "organo_giudicante": "Corte di Cassazione — civile", "sezione": "L", "numero_sentenza": "1",
+              "anno_sentenza": "2024", "data_deposito": "2024-01-10",
+              "brano_testo": "obbligo di repechage nel licenziamento per giustificato motivo oggettivo"}]
+
+    class Corpus:
+        def cerca_sentenze(self, **kw):
+            return righe
+
+        def get_sentenza(self, ident):
+            raise AssertionError("il testo integrale non serve: c'è il brano della ricerca")
+
+    e = dal_vivo_per_tema("l604:6", "obbligo di repechage nel licenziamento per giustificato motivo oggettivo",
+                          sorgenti=lambda: [("Cassazione (SentenzeWeb)", Corpus())])
+    assert [p.numero for p in e.pronunce] == ["1"]

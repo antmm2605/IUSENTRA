@@ -202,7 +202,7 @@ DIFESA_CONVENUTO = SchedaDifesa(
                 "con il ricorso: annotarlo subito, perché da esso dipendono le decadenze."],
     cosa_fare=["Leggere nel decreto la data dell'udienza e il termine assegnato per la costituzione.",
                "Raccogliere redditi, patrimonio ed estratti conto degli ultimi tre anni da depositare con la comparsa.",
-               "Decidere le domande riconvenzionali (addebito, affidamento, assegnazione della casa, assegni)."],
+               "Decidere le domande riconvenzionali (affidamento, assegnazione della casa, assegni; nella separazione anche l'addebito)."],
     dati=["decreto di fissazione dell'udienza e termine assegnato", "domande proposte dalla controparte",
           "redditi e patrimonio delle due parti", "figli minori o non autosufficienti"],
 )

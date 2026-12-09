@@ -193,6 +193,11 @@ def fuori_rito(regola: str, prima: str, testo: str) -> bool:
 TIPI_CON_RISPOSTA_PRONTA = frozenset({"parere"})
 
 
+_LIMITI_DEL_PIGNORAMENTO = re.compile(
+    r"(?:stipendi|salari|pension)\w*[^?]{0,80}(?:quanto|quale parte|che parte|limit|quinto|minimo vitale|impignorab|pignorabil)|"
+    r"(?:quanto|quale parte|che parte|limit|quinto|minimo vitale|impignorab|pignorabil)\w*[^?]{0,80}(?:stipendi|salari|pension)")
+
+
 def risposta_pronta_esclusa(scelta, c, f) -> str:
     """Perché sulla prima delle scelte proposte NON si prepara la risposta; stringa vuota se si può preparare.
 
@@ -223,6 +228,11 @@ def risposta_pronta_esclusa(scelta, c, f) -> str:
     # Il lato prima di tutto: scritto nel testo e coerente con la prima scelta.
     if prima in lati_vietati(testo, _per_nome()) or fuori_lato(prima, testo):
         return "lato opposto"
+    if prima in {"pignoramento_terzi", "es_pignoramento_terzi"} and _LIMITI_DEL_PIGNORAMENTO.search(piano(testo)) \
+            and not fuori_lato(prima, testo):
+        # Quanto si può pignorare di stipendio o pensione (art. 545 c.p.c.) è lo stesso per il creditore e per il
+        # debitore: la risposta sui limiti non dipende dal lato, che può restare non scritto.
+        return ""
     if not lato_scritto(prima, testo) or scelte_sul_lato(testo, prima):
         return "lato non scritto"
     fam = famiglia(prima)

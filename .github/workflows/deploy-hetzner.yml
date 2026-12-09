@@ -265,6 +265,7 @@ jobs:
           exit "$cleanup_exit"
 
       - name: Backup preventivo
+        id: backup
         if: ${{ steps.gate.outputs.superato != 'true' && steps.current.outputs.already_deployed != 'true' && env.NO_BACKUP_REQUESTED != 'true' }}
         run: |
           set -euo pipefail
@@ -449,6 +450,7 @@ jobs:
           fi
 
       - name: Verifiche post-deploy (rotte HTTPS pubbliche)
+        id: https_public
         if: ${{ steps.gate.outputs.superato != 'true' && env.HETZNER_DOMAIN != '' }}
         run: |
           set -euo pipefail
@@ -666,14 +668,24 @@ jobs:
       - name: Summary deploy
         if: always()
         run: |
-          backup_state="eseguito"
-          if [ '${{ steps.gate.outputs.superato }}' = 'true' ]; then
-            backup_state="SALTATO: commit superato da uno piu' recente"
-          elif [ '${{ steps.current.outputs.already_deployed }}' = 'true' ]; then
-            backup_state="SALTATO: commit gia deployato"
-          elif [ "${NO_BACKUP_REQUESTED}" = 'true' ]; then
-            backup_state="SALTATO: richiesta no-backup"
-          fi
+          case '${{ steps.backup.outcome }}' in
+            success) backup_state="eseguito" ;;
+            failure) backup_state="FALLITO: backup non attestato" ;;
+            cancelled) backup_state="ANNULLATO: backup non attestato" ;;
+            skipped)
+              backup_state="SALTATO: step non eseguito"
+              if [ '${{ steps.gate.outputs.superato }}' = 'true' ]; then
+                backup_state="SALTATO: commit superato da uno piu' recente"
+              elif [ '${{ steps.current.outputs.already_deployed }}' = 'true' ]; then
+                backup_state="SALTATO: commit gia deployato"
+              elif [ "${NO_BACKUP_REQUESTED}" = 'true' ]; then
+                backup_state="SALTATO: richiesta no-backup"
+              elif [ '${{ job.status }}' = 'cancelled' ]; then
+                backup_state="SALTATO: workflow annullato prima del backup"
+              fi
+              ;;
+            *) backup_state="NON ATTESTATO: esito dello step backup non disponibile" ;;
+          esac
           {
             echo "## Deploy Hetzner CPX42"
             echo
@@ -694,8 +706,11 @@ jobs:
             echo "| Ricevuta manutenzione | ${{ steps.cleanup_report.outcome || 'non eseguita' }} |"
             echo "| Esito | ${{ job.status }} |"
             echo
-            if [ -n "${HETZNER_DOMAIN:-}" ]; then
+            if [ '${{ steps.https_public.outcome }}' = 'success' ]; then
               echo "Dominio verificato: https://${HETZNER_DOMAIN}/"
+            elif [ -n "${HETZNER_DOMAIN:-}" ]; then
+              echo "Dominio configurato: https://${HETZNER_DOMAIN}/"
+              echo "Verifiche HTTPS pubbliche: ${{ steps.https_public.outcome || 'esito non disponibile' }}."
             else
               echo "Variabile \`HETZNER_DOMAIN\` non configurata: verifiche HTTPS pubbliche saltate."
             fi

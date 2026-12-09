@@ -286,8 +286,9 @@ def test_compose_mismatch_blocks_every_deletion(repository, docker, problem):
     assert not result["ok"] and not result["cleanup_attempted"] and not docker.removed
 
 
-def test_unknown_cache_never_becomes_an_authorized_prune(repository, docker, monkeypatch):
-    docker.cache = [{"ID": "unknowncache123456", "Size": "1024", "Reclaimable": True,
+@pytest.mark.parametrize("size,estimated", [("1024", False), ("1.024kB", True)])
+def test_unknown_cache_never_becomes_an_authorized_prune(repository, docker, monkeypatch, size, estimated):
+    docker.cache = [{"ID": "unknowncache123456", "Size": size, "Reclaimable": True,
                      "Description": "private build argument must not appear"},
                     {"ID": "activecache1234567", "Size": "2048", "Reclaimable": False}]
     monkeypatch.setenv("IUSENTRA_DOCKER_CACHE_IDS", "unknowncache123456")
@@ -299,6 +300,9 @@ def test_unknown_cache_never_becomes_an_authorized_prune(repository, docker, mon
     cache = result["after"]["cache"]
     assert (cache["count"], cache["bytes"], cache["reclaimable_count"], cache["reclaimable_bytes"]) == (2, 3072, 1, 1024)
     assert cache["attributed_ids"] == [] and cache["status"] == "preserved_unattributed"
+    assert cache["bytes_estimated"] is cache["reclaimable_bytes_estimated"] is estimated
+    assert cache["records"][0]["bytes_estimated"] is estimated
+    assert isinstance(result["after"]["free_bytes"], int)
     env = next(env for args, env in docker.calls if args[0] == "bash")
     assert env["IUSENTRA_DOCKER_CACHE_IDS"] == ""
     assert "IUSENTRA_DOCKER_IMAGE_REPOSITORIES" not in env
@@ -369,7 +373,9 @@ def test_temporary_and_legacy_copies_are_reported_but_not_deleted(repository, do
 
 
 @pytest.mark.parametrize("bad_inventory", [None, [{"ID": "bad", "Size": "1", "Reclaimable": True}],
-                                             [{"ID": "unknowncache123456", "Size": "1GB", "Reclaimable": True}]])
+                                             [{"ID": "unknowncache123456", "Size": "1GiB", "Reclaimable": True}],
+                                             [{"ID": "unknowncache123456", "Size": True, "Reclaimable": True}],
+                                             [{"ID": "unknowncache123456", "Size": "1GB", "Reclaimable": "true"}]])
 def test_cache_inventory_errors_are_reported_and_do_not_delete(repository, docker, bad_inventory):
     docker.cache_error = bad_inventory is None
     docker.cache = bad_inventory or []
@@ -530,3 +536,11 @@ def test_unexpected_socket_probe_error_never_unlinks(tmp_path, monkeypatch):
     with pytest.raises(PermissionError):
         cleanup.clean_socket(path)
     assert path.exists()
+
+
+def test_missing_shared_cache_parser_blocks_cleanup(repository, docker, monkeypatch, tmp_path):
+    monkeypatch.setattr(cleanup, "__file__", str(tmp_path / "isolated" / "post_deploy_cleanup.py"))
+    result = cleanup.cleanup(repository, SHA)
+    assert not result["ok"] and not result["cleanup_attempted"] and not docker.removed
+    assert result["before"]["cache"]["error"] == "cache_parser_unavailable"
+    assert not any("prune" in args for args, _ in docker.calls)

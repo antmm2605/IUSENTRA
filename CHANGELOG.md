@@ -1,3 +1,9 @@
+## 2.490.38 — 09/12/2026
+
+- Corregge la lettura delle dimensioni della cache Buildx, distinguendo byte e rappresentazioni SI arrotondate; mantiene i controlli su identità, risorse in uso e appartenenza al progetto.
+- Condivide il parser tra verifica preventiva e ricevuta successiva; le stime restano esplicite e lo spazio libero è misurato sul filesystem.
+- Il riepilogo attesta backup e HTTPS soltanto quando gli step sono riusciti; il bundle React ricostruito in CI deve coincidere con quello versionato.
+
 ## 2.490.37 — 09/12/2026
 
 - Corregge i formati degli inventari dei container e della cronologia build usati dalla manutenzione del deploy, che nella 2.490.36 si interrompeva prima del backup. Mantiene il blocco della pulizia quando non sono verificabili identità del daemon e servizi in esecuzione.

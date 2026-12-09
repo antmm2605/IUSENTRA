@@ -44,7 +44,27 @@ jobs:
       - name: Check published React source provenance
         run: node frontend/scripts/check-published-react-sources.mjs
       - run: pnpm install --frozen-lockfile
-      - run: ${{ matrix.command }}
+      - id: frontend_command
+        run: ${{ matrix.command }}
+      - name: Verify rebuilt React bundle matches published files
+        if: matrix.label == 'build'
+        shell: bash
+        run: |
+          node frontend/scripts/check-published-react-sources.mjs
+          git diff --exit-code -- web/static/react
+          if [ -n "$(git ls-files --others -- web/static/react)" ]; then
+            echo "La build ha generato file React non presenti nel commit." >&2
+            exit 1
+          fi
+      - name: Preserve the actual rebuilt React bundle
+        if: always() && matrix.label == 'build' && steps.frontend_command.outcome == 'success'
+        uses: actions/upload-artifact@v7
+        with:
+          name: published-react-rebuilt-${{ github.sha }}
+          path: web/static/react
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 3
 
   storybook-checks:
     name: "Storybook: pagine e accessibilità"

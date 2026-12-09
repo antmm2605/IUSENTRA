@@ -160,16 +160,44 @@ def local_daemon(execute):
                     "storage_path_sha256": hashlib.sha256(os.path.normpath(info["root"]).encode()).hexdigest()}, Path(info["root"])
 
 
+def cache_size(value):
+    """Byte grezzi o stima SI di Buildx; nessuna dimensione autorizza la pulizia."""
+    # Buildx v0.28/0.29, commands/diskusage.go: Size() chiama HumanSize anche in JSON;
+    # il formatter non espone SizeBytes. go-units usa base 1000 e quattro cifre significative.
+    if type(value) is int:
+        size, estimated = value, False
+    else:
+        require(isinstance(value, str), "cache_inventory_size_invalid")
+        match = re.fullmatch(r"([0-9]{1,19})(?:\.([0-9]{1,6}))?(B|kB|MB|GB|TB|PB|EB|ZB|YB)?", value)
+        require(match is not None, "cache_inventory_size_invalid")
+        whole, fraction, unit = match.groups()
+        require(not fraction or unit is not None, "cache_inventory_size_invalid")
+        fraction = fraction or ""
+        units = ("B", "kB", "MB", "GB", "TB", "PB", "EB", "ZB", "YB")
+        scale = 1000 ** units.index(unit) if unit else 1
+        size, remainder = divmod(int(whole + fraction) * scale, 10 ** len(fraction))
+        require(remainder == 0, "cache_inventory_size_invalid")
+        estimated = unit is not None
+    require(0 <= size <= 2 ** 63 - 1, "cache_inventory_size_invalid")
+    return size, estimated
+
+
 def cache_inventory(execute, docker):
-    records = rows(execute(docker + ["buildx", "--builder", docker[-1], "du", "--format=json"]))
-    require(all(re.fullmatch(r"[A-Za-z0-9]{15,64}", str(item.get("ID", "")))
-                and str(item.get("Size", "")).isdigit() and isinstance(item.get("Reclaimable"), bool)
-                for item in records), "cache_inventory_invalid")
-    require(len({item["ID"] for item in records}) == len(records), "cache_inventory_duplicate")
-    return {"count": len(records), "bytes": sum(int(item["Size"]) for item in records),
-            "reclaimable_count": sum(item["Reclaimable"] for item in records),
-            "reclaimable_bytes": sum(int(item["Size"]) for item in records if item["Reclaimable"]),
-            "records": [{"id": item["ID"], "bytes": int(item["Size"]), "reclaimable": item["Reclaimable"]} for item in records]}
+    records = []
+    for item in rows(execute(docker + ["buildx", "--builder", docker[-1], "du", "--format=json"])):
+        require(isinstance(item.get("ID"), str) and re.fullmatch(r"[A-Za-z0-9]{15,64}", item["ID"])
+                and isinstance(item.get("Reclaimable"), bool), "cache_inventory_invalid")
+        size, estimated = cache_size(item.get("Size"))
+        records.append({"id": item["ID"], "bytes": size, "bytes_estimated": estimated,
+                        "reclaimable": item["Reclaimable"]})
+    require(len({item["id"] for item in records}) == len(records), "cache_inventory_duplicate")
+    # I conteggi decidono se resta cache; free_bytes/docker_free_bytes misurano il disco.
+    return {"count": len(records), "bytes": sum(item["bytes"] for item in records),
+            "bytes_estimated": any(item["bytes_estimated"] for item in records),
+            "reclaimable_count": sum(item["reclaimable"] for item in records),
+            "reclaimable_bytes": sum(item["bytes"] for item in records if item["reclaimable"]),
+            "reclaimable_bytes_estimated": any(item["bytes_estimated"] for item in records if item["reclaimable"]),
+            "records": records}
 
 
 def containers(execute, docker):

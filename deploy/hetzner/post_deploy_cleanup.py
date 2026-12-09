@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import fcntl
 import hashlib
+import importlib.util
 import json
 import os
 import re
@@ -19,7 +20,7 @@ from pathlib import Path
 
 SOURCE_FILES = ("pct/__init__.py", "pct/global_search/repository.py", "pct/global_search/service.py",
                 "pct/global_search/permissions.py", "lex/http_ricerca_studio.py",
-                "deploy/hetzner/post_deploy_cleanup.py")
+                "deploy/hetzner/post_deploy_cleanup.py", "deploy/hetzner/cleanup_build_cache.py")
 
 
 class CleanupError(RuntimeError):
@@ -113,23 +114,19 @@ def cache_inventory():
                                    "--format", "{{json .Endpoints.docker.Host}}"] ))
     require(endpoint in ("unix:///var/run/docker.sock", "unix:///run/docker.sock"),
             "nonlocal_docker_context")
-    docker = ["docker", "--context", context, "buildx", "--builder", context]
-    records = []
-    for line in command([*docker, "du", "--format=json"]).splitlines():
-        item = json.loads(line)
-        require(isinstance(item, dict) and re.fullmatch(r"[a-zA-Z0-9]{15,64}", item.get("ID", "")),
-                "cache_inventory_invalid")
-        size = item.get("Size")
-        require(str(size).isdigit() and isinstance(item.get("Reclaimable"), bool),
-                "cache_inventory_invalid")
-        records.append({"id": item["ID"], "bytes": int(size),
-                        "reclaimable": item["Reclaimable"]})
-    require(len({item["id"] for item in records}) == len(records), "cache_inventory_duplicate")
-    return {"status": "preserved_unattributed" if records else "empty", "records": records,
+    # Lo standalone preflight resta copiabile da solo; qui riusiamo il suo parser.
+    source = safe_path(Path(__file__).with_name("cleanup_build_cache.py"))
+    require(source.is_file(), "cache_parser_unavailable")
+    spec = importlib.util.spec_from_file_location("iusentra_cache_inventory", source)
+    require(spec is not None and spec.loader is not None, "cache_parser_unavailable")
+    helper = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(helper)
+    try:
+        inventory = helper.cache_inventory(command, ["docker", "--context", context])
+    except helper.CleanupError as exc:
+        raise CleanupError(str(exc)) from exc
+    return {**inventory, "status": "preserved_unattributed" if inventory["count"] else "empty",
             "docker_context": context, "builder": context, "endpoint": "local_unix_socket",
-            "count": len(records), "bytes": sum(item["bytes"] for item in records),
-            "reclaimable_count": sum(item["reclaimable"] for item in records),
-            "reclaimable_bytes": sum(item["bytes"] for item in records if item["reclaimable"]),
             "attributed_ids": [], "error": None}
 
 

@@ -410,3 +410,85 @@ def test_real_go_standard_template_formats_only_allowed_history_fields(standard_
     assert result.returncode == 0, result.stderr
     assert cleanup.decode_history_fields(result.stdout) == fields
     assert "must-not-appear" not in result.stdout and "BuildArgs" not in result.stdout
+
+
+@pytest.mark.parametrize("size,expected,estimated", [
+    (0, 0, False), ("0", 0, False), (1024, 1024, False), ("1024", 1024, False),
+    ("9223372036854775807", 9223372036854775807, False),
+    ("0B", 0, True), ("824B", 824, True), ("8.224kB", 8224, True),
+    ("1.653GB", 1653000000, True), ("1MB", 1000000, True), ("9.223EB", 9223000000000000000, True),
+])
+def test_buildx_json_size_supports_raw_bytes_and_si_estimates(size, expected, estimated):
+    # https://github.com/docker/buildx/blob/v0.29.1/commands/diskusage.go
+    # https://github.com/docker/go-units/blob/v0.5.0/size.go
+    payload = {"ID": "cachefixture123456", "Size": size, "Reclaimable": True}
+    result = cleanup.cache_inventory(lambda args: json.dumps(payload), ["docker", "--context", "default"])
+    assert result["bytes"] == result["reclaimable_bytes"] == expected
+    assert result["bytes_estimated"] is result["reclaimable_bytes_estimated"] is estimated
+    assert result["records"] == [{"id": payload["ID"], "bytes": expected,
+                                  "bytes_estimated": estimated, "reclaimable": True}]
+
+
+@pytest.mark.parametrize("size", [
+    True, False, None, -1, 1.5, float("nan"), float("inf"), "", "-1", "-1B",
+    "NaN", "NaNGB", "1GiB", "1XB", "1,2GB", " 1GB ", "1GB*", "1e3B", "0.1B",
+    "9.224EB", "9223372036854775808", "１２３",
+])
+def test_buildx_inventory_rejects_unknown_or_lossy_size_shapes(size):
+    payload = {"ID": "cachefixture123456", "Size": size, "Reclaimable": True}
+    with pytest.raises(cleanup.CleanupError, match="^cache_inventory_size_invalid$"):
+        cleanup.cache_inventory(lambda args: json.dumps(payload), ["docker", "--context", "default"])
+
+
+@pytest.mark.parametrize("override", [
+    {"ID": 1234567890123456}, {"ID": "cachefixture123456*"},
+    {"Reclaimable": "true"}, {"Reclaimable": "false"}, {"Reclaimable": 1},
+])
+def test_human_sizes_do_not_relax_cache_identity_or_reclaimable_types(override):
+    payload = {"ID": "cachefixture123456", "Size": "1MB", "Reclaimable": True, **override}
+    with pytest.raises(cleanup.CleanupError, match="^cache_inventory_invalid$"):
+        cleanup.cache_inventory(lambda args: json.dumps(payload), ["docker", "--context", "default"])
+
+
+def test_duplicate_cache_ids_with_different_size_formats_are_rejected():
+    records = [{"ID": "cachefixture123456", "Size": size, "Reclaimable": True} for size in ("1024", "1.024kB")]
+    with pytest.raises(cleanup.CleanupError, match="^cache_inventory_duplicate$"):
+        cleanup.cache_inventory(lambda args: "\n".join(map(json.dumps, records)), ["docker", "--context", "default"])
+
+
+@pytest.mark.parametrize("blocked", [False, True])
+def test_preflight_human_size_keeps_scope_checks_and_authoritative_disk_stats(engine, blocked):
+    if blocked:
+        engine.items.append({**engine.items[0], "id": "f" * 64, "project": "foreign", "service": "web"})
+
+    def execute(args):
+        output = engine(args)
+        if args[-2:] == ["du", "--format=json"]:
+            records = [json.loads(line) for line in output.splitlines()]
+            for item in records:
+                item["Size"] = {"1024": "1.024kB", "2048": "2.048kB"}[item["Size"]]
+            return "\n".join(map(json.dumps, records))
+        return output
+
+    report = cleanup.cleanup(engine.repo, TARGET, "preflight", execute=execute, processes=lambda: 0)
+    assert report["ok"] is (not blocked) and report["cleanup_attempted"] is (not blocked)
+    assert engine.pruned is (not blocked)
+    assert report["before"]["cache"]["bytes"] == 3072 and report["before"]["cache"]["bytes_estimated"] is True
+    assert report["before"]["cache"]["reclaimable_bytes_estimated"] is True
+    assert report["runtime_before"] == report["runtime_after"] and report["resources_preserved"]
+    assert isinstance(report["before"]["free_bytes"], int) and isinstance(report["before"]["docker_free_bytes"], int)
+    if blocked:
+        assert report["errors"] == ["foreign_or_unverified_stack"]
+        assert not any("prune" in call for call in engine.calls)
+    else:
+        assert report["after"]["cache"]["reclaimable_count"] == 0
+        assert report["after"]["cache"]["reclaimable_bytes_estimated"] is False
+
+
+def test_preflight_remains_standalone_when_copied_before_checkout(tmp_path):
+    helper = tmp_path / "standalone-cache-preflight.py"
+    helper.write_bytes(SOURCE.read_bytes())
+    result = subprocess.run([sys.executable, str(helper), "--help"], cwd=tmp_path,
+                            check=False, capture_output=True, text=True, timeout=10)
+    assert result.returncode == 0, result.stderr
+    assert "--phase" in result.stdout and "--expected-sha" in result.stdout

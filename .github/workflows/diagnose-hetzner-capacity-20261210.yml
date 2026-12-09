@@ -157,16 +157,23 @@ jobs:
 
           def directory_usage():
               # Solo byte aggregati: nessun nome privato o contenuto di file entra nel rapporto.
-              roots = ("/opt/iusentra", "/var/cache", "/tmp")
+              roots = ("/var/cache", "/tmp", "/opt/iusentra")
               public_paths = set(roots) | {"/opt/iusentra/" + name for name in
                   ("repo", "data", "backups", "import", "tmp-backup-snapshot")} | {
                   "/opt/iusentra/data/backup", "/opt/iusentra/data/tenants",
                   "/opt/iusentra/data/ollama", "/opt/iusentra/data/intelligence",
                   "/var/cache/apt"}
-              result = subprocess.run(["du", "-x", "--max-depth=2", "--block-size=1", "--null", *roots],
-                  check=True, capture_output=True, timeout=max(1, min(60, 110 - (time.monotonic() - START))))
+              excluded = "/opt/iusentra/data/tenants"
+              timed_out = False
+              try:
+                  result = subprocess.run(["du", "-x", "--max-depth=2", "--block-size=1", "--null",
+                      "--exclude=" + excluded, *roots], check=False, capture_output=True,
+                      timeout=max(1, min(60, 110 - (time.monotonic() - START))))
+                  raw, exit_code = result.stdout, result.returncode
+              except subprocess.TimeoutExpired as exc:
+                  raw, exit_code, timed_out = exc.stdout or b"", None, True
               rows = []
-              for record in result.stdout.split(b"\0"):
+              for record in raw.split(b"\0")[:-1]:
                   if not record:
                       continue
                   size, path = record.split(b"\t", 1)
@@ -175,7 +182,13 @@ jobs:
                   label = path.decode("utf-8", errors="replace")
                   append(rows, {"path": label if label in public_paths else None,
                       "path_sha256": hashlib.sha256(path).hexdigest(), "allocated_bytes": int(size)})
-              return {"rows": rows, "complete": True, "recursive_metadata_only": True,
+              complete = exit_code == 0 and not timed_out
+              if not complete:
+                  REPORT["ok"] = False
+                  REPORT["errors"].append({"section": "directory_usage", "kind": "IncompleteDirectoryScan"})
+              return {"rows": rows, "complete": complete, "exit_code": exit_code, "timed_out": timed_out,
+                      "excluded_paths": [excluded], "totals_exclude_live_tenant_tree": True,
+                      "recursive_metadata_only": True,
                       "same_filesystem_only": True, "symlinks_followed": False,
                       "private_paths_hashed": True, "deletion_authorized": False}
 

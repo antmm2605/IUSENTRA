@@ -220,7 +220,7 @@ jobs:
     if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/main'
     concurrency:
       group: prepare-reading-release
-      cancel-in-progress: false
+      cancel-in-progress: true
     runs-on: ubuntu-26.04
     timeout-minutes: 75
     services:

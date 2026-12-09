@@ -12,12 +12,12 @@ import subprocess
 import sys
 import urllib.request
 
-MANIFEST_SHA = "f4e5fad73cc546d414a920796f8a8145e20494eb"
+MANIFEST_SHA = "8d348fc41b78ab54443c38e1bac1079c8adc1302"
 BASE_SHA = "7df5f307c34fea470edafa44e182c8d2b04c9d8b"
 REPOSITORY = "antmm2605/IUSENTRA"
 ROOT = Path.cwd()
 OUT = ROOT / "artifacts/reading-release"
-ALLOWED_ROOTS = {"pct", "web", "lex", "tools", "tests", "frontend", "local_signer_mod", "deploy", "docs", ".github", "legal_document_ingestion"}
+ALLOWED_ROOTS = {"pct", "web", "lex", "tools", "tests", "frontend", "local_signer_mod", "deploy", "docs", ".github", "legal_document_ingestion", "scripts"}
 PREPARATION_ONLY = {".github/workflows/prepare-reading-release.yml", "tools/prepare_reading_candidate.py", "deploy/hetzner/diagnose_structured_backup.py"}
 # Patch backup verificata separatamente: 203 test, zero failure/error/skip.
 # Ricevuta: actions/runs/48275317693/artifacts/16270075380.

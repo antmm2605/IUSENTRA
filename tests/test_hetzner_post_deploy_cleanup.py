@@ -544,3 +544,52 @@ def test_missing_shared_cache_parser_blocks_cleanup(repository, docker, monkeypa
     assert not result["ok"] and not result["cleanup_attempted"] and not docker.removed
     assert result["before"]["cache"]["error"] == "cache_parser_unavailable"
     assert not any("prune" in args for args, _ in docker.calls)
+
+
+@pytest.mark.parametrize("kind", ["absent", "directory", "file", "directory_symlink", "dangling_symlink"])
+def test_deploy_preserves_unverified_snapshot_and_receipt_remains_incomplete(repository, docker, tmp_path, kind):
+    bash = shutil.which("bash")
+    assert bash is not None, "Bash richiesto per verificare la sezione reale del deploy"
+    temporary = repository.parent / "tmp-backup-snapshot"
+    protected = tmp_path / "independent-backup"
+    protected.mkdir()
+    original = protected / "original.bin"
+    original.write_bytes(b"synthetic original backup")
+    if kind == "directory":
+        temporary.mkdir()
+        (temporary / "unknown-copy.bin").write_bytes(b"synthetic unverified copy")
+    elif kind == "file":
+        temporary.write_bytes(b"synthetic unverified copy")
+    elif kind == "directory_symlink":
+        temporary.symlink_to(protected, target_is_directory=True)
+    elif kind == "dangling_symlink":
+        temporary.symlink_to(tmp_path / "missing-backup", target_is_directory=True)
+    before = temporary.lstat() if os.path.lexists(temporary) else None
+    image_cleanup = repository / "deploy/hetzner/cleanup_docker_images.sh"
+    image_cleanup.write_text("echo 'fixture image cleanup'\n", encoding="utf-8")
+    script = SOURCE.with_name("deploy.sh").read_text(encoding="utf-8")
+    start = script.index('echo "Pulizia immagini IUSENTRA obsolete e cache build Docker rigenerabile..."')
+    end = script.index("# 9. Cron backup automatico", start)
+    result = subprocess.run([bash, "-c", "set -euo pipefail\n" + script[start:end]],
+                            env={**os.environ, "IUSENTRA_HOME": str(repository.parent), "REPO_DIR": str(repository)},
+                            capture_output=True, text=True, check=False, timeout=10)
+    assert result.returncode == 0, result.stderr
+    assert "fixture image cleanup" in result.stdout
+    assert original.read_bytes() == b"synthetic original backup"
+    assert os.path.lexists(temporary) is (kind != "absent")
+    if before is not None:
+        after = temporary.lstat()
+        assert (before.st_ino, before.st_mtime_ns, before.st_size) == (after.st_ino, after.st_mtime_ns, after.st_size)
+        assert "Snapshot temporaneo non verificato conservato" in result.stdout
+    if kind == "directory":
+        assert (temporary / "unknown-copy.bin").read_bytes() == b"synthetic unverified copy"
+    elif kind == "file":
+        assert temporary.read_bytes() == b"synthetic unverified copy"
+    elif kind.endswith("symlink"):
+        assert temporary.is_symlink()
+    report = cleanup.cleanup(repository, SHA)
+    assert report["ok"] is True
+    assert report["cleanup_complete"] is (kind == "absent")
+    assert report["backup"]["temporary_snapshot"] == ("absent" if kind == "absent" else "retained_unverified")
+    assert os.path.lexists(temporary) is (kind != "absent")
+    assert original.read_bytes() == b"synthetic original backup"

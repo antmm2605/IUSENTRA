@@ -631,9 +631,10 @@ if [ ! -f "$REPO_DIR/deploy/hetzner/cleanup_docker_images.sh" ]; then
   exit 1
 fi
 bash "$REPO_DIR/deploy/hetzner/cleanup_docker_images.sh"
-if [ -d "$IUSENTRA_HOME/tmp-backup-snapshot" ]; then
-  echo "Pulizia snapshot temporaneo non operativo..."
-  rm -rf -- "$IUSENTRA_HOME/tmp-backup-snapshot" || echo "Attenzione: snapshot temporaneo non rimosso."
+if [ -e "$IUSENTRA_HOME/tmp-backup-snapshot" ] || [ -L "$IUSENTRA_HOME/tmp-backup-snapshot" ]; then
+  # Il nome non prova contenuto, inattivita' o copertura del backup verificato.
+  # post_deploy_cleanup.py segnala il residuo e mantiene cleanup_complete=false.
+  echo "Snapshot temporaneo non verificato conservato: la pulizia resta da completare."
 fi
 
 # ---------------------------------------------------------------------------

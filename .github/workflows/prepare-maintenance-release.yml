@@ -1,0 +1,132 @@
+name: Prepare maintenance release evidence
+
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/prepare-maintenance-release.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prepare-maintenance-release
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+      OLD_VERSION: "2.490.38"
+      NEW_VERSION: "2.490.39"
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.22.0
+          run_install: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          cache: pnpm
+          cache-dependency-path: pnpm-lock.yaml
+      - name: Verify the published baseline
+        run: node frontend/scripts/check-published-react-sources.mjs
+      - name: Prepare release metadata
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          old, new = os.environ["OLD_VERSION"], os.environ["NEW_VERSION"]
+          expected = {"pct/__init__.py": 1, "setup.py": 1, "Dockerfile": 2,
+                      "railway.toml": 1, "frontend/package.json": 1, "docs/openapi.yaml": 1}
+          for name, count in expected.items():
+              path = Path(name)
+              text = path.read_text(encoding="utf-8")
+              if text.count(old) != count:
+                  raise SystemExit("Versione di partenza inattesa: " + name)
+              path.write_text(text.replace(old, new), encoding="utf-8")
+          changelog = Path("CHANGELOG.md")
+          entry = (
+              "## 2.490.39 — Conservazione dei backup temporanei\n\n"
+              "- Conserva la cartella dei backup temporanei quando il suo contenuto e la copertura di una nuova copia non sono verificati; il deploy non la elimina ricorsivamente.\n"
+              "- Mantiene distinta la pulizia riuscita dalla pulizia completa e conserva le prove tecniche necessarie al ripristino.\n"
+              "- Aggiunge regressioni per impedire cancellazioni non attribuite durante il deploy; tutti i controlli di rilascio restano obbligatori.\n\n"
+          )
+          changelog.write_text(entry + changelog.read_text(encoding="utf-8"), encoding="utf-8")
+          PY
+      - run: pnpm install --frozen-lockfile
+      - name: Rebuild the published React bundle
+        run: pnpm --filter @iusentra/studio build:vite
+      - name: Verify the actual build and preserve Git blobs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          node frontend/scripts/check-published-react-sources.mjs
+          python - <<'PY'
+          import json
+          import os
+          import subprocess
+          import urllib.request
+          from pathlib import Path
+
+          repository = os.environ["GITHUB_REPOSITORY"]
+          if repository != "antmm2605/IUSENTRA" or os.environ["GITHUB_REF"] != "refs/heads/main":
+              raise SystemExit("Repository o branch non autorizzato")
+          files = ["pct/__init__.py", "setup.py", "Dockerfile", "railway.toml",
+                   "frontend/package.json", "docs/openapi.yaml", "CHANGELOG.md",
+                   "web/static/react/.vite/source-provenance.json"]
+          changed = set(subprocess.check_output(
+              ["git", "diff", "--name-only"], text=True).splitlines())
+          if changed != set(files):
+              raise SystemExit("La build ha modificato file inattesi o manca un aggiornamento: " +
+                               json.dumps(sorted(changed)))
+          if subprocess.check_output(
+              ["git", "ls-files", "--others", "--", "web/static/react"], text=True).strip():
+              raise SystemExit("La build ha generato asset non presenti nella base")
+          headers = {"Accept": "application/vnd.github+json", "Content-Type": "application/json",
+                     "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                     "X-GitHub-Api-Version": "2022-11-28"}
+          blobs = []
+          # Questo job carica soltanto blob: nessuna creazione di tree/commit o modifica refs.
+          for name in files:
+              content = Path(name).read_bytes()
+              expected = subprocess.check_output(
+                  ["git", "hash-object", "--stdin"], input=content).decode("ascii").strip()
+              payload = json.dumps({"content": content.decode("utf-8"), "encoding": "utf-8"}).encode("utf-8")
+              request = urllib.request.Request(
+                  "https://api.github.com/repos/" + repository + "/git/blobs",
+                  headers=headers, data=payload, method="POST")
+              with urllib.request.urlopen(request, timeout=60) as response:
+                  blob = json.load(response)
+              if blob["sha"] != expected:
+                  raise SystemExit("Impronta Git inattesa: " + name)
+              blobs.append({"path": name, "mode": "100644", "type": "blob", "sha": expected})
+          receipt = {"parent": os.environ["GITHUB_SHA"], "branch_updated": False,
+                     "version": os.environ["NEW_VERSION"], "files": blobs,
+                     "actual_frontend_build": True, "application_assets_changed": False}
+          destination = Path("artifacts/maintenance-release")
+          destination.mkdir(parents=True, exist_ok=True)
+          (destination / "candidate.json").write_text(
+              json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
+          print("MAINTENANCE_BLOBS_JSON=" + json.dumps(receipt, sort_keys=True))
+          PY
+      - name: Preserve release preparation evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: maintenance-release-preparation-${{ github.sha }}
+          path: |
+            artifacts/maintenance-release
+            web/static/react/.vite/source-provenance.json
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 14

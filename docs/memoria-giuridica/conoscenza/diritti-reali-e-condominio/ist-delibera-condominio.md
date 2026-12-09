@@ -1,7 +1,9 @@
 # Impugnazione della delibera condominiale (art. 1137)
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-delibera-condominio` · materia: diritti reali e condominio · revisione 17 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1137 c.c., art. 71-quater disp. att. c.c., art. 5 d.lgs. 28/2010.
 

@@ -1,7 +1,9 @@
 # Giudice tributario e suoi ausiliari
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-dlgs546-giudice-tributario-e-suoi-ausiliari` · materia: tributario · revisione 8 · ultimo controllo 28/11/2026 19:00
-- Stato: verificata · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 d.lgs. 546/1992, art. 2 d.lgs. 546/1992, art. 3 d.lgs. 546/1992, art. 4 d.lgs. 546/1992.
 
@@ -58,12 +60,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Va pertanto ribadito il seguente principio di diritto:«Nel processo tributario, qualora il contribuente impugni l'atto dellariscossione coattiva facendo valere - esclusivamente o anchecongiuntamente a vizi della cartella - vizi propri dell'atto presuppostoasseritamente non notificato in precedenza, ai sensi dell'art. 4, comma 1,D.Lgs. n. 546 del 1992 la competenza territoriale spetta alla CommissioneTributaria Provinciale (ovvero Corte di Giustizia Tributaria) nella cuicircoscrizione è ubicata la sede dell'agente della riscossione, pure se noncoincidente con quella dell'ufficio tributario che ha consegnato il ruolo, ameno che la riscossione riguardi tributi degli enti locali e la sededell'agente appartenga a una circoscrizione diversa da quella dell'entelocale impositore.» (cfr. Cass. n. 28064 del 31/10/2019)1.7. — _Corte di Cassazione — civile, sez. 5, n. 28475/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- 130 , con la quale la Corte costituzionale ha dichiarato “l’illegittimità costituzionale dell ’art. 2, comma 1, del decreto legislativo 31 dicembre 1992, n. 546 …, nella parte in cui attribuisce alla giurisdizione tributaria le controversie relative alle sanzio ni comunque irrogate da uffici finanziari, anche laddove esse conseguano alla violazione di disposizioni non aventi natura tributaria ”. — _Agenzia delle Entrate, circolare n. 38/E del 29/12/2015_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- Infatti, “ Certamente l’azione di accertamento negativo è estranea alla struttura del processo tributario innanzi alle commissioni tributarie, prevedendo la regola di diritto emergente dall’art. 2, comma 1, D.Lgs. n. 546 del 1992, nel testo applicabile ratione temporis (e la situazione non è oggi diversa, alla luce del combin ato disposto del novellato art. — _Agenzia delle Entrate, circolare n. 7 del 03/03/2009_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- Inoltre, l’articolo 2 del D.Lgs. n. 546 del 1992 “esprime la regola secondo cui l’oggetto della giurisdizione tributaria si identifica, in via principale, nei tri buti di ogni genere e nelle correlative sanzioni, ma anche, in via residuale, c on riferimento all’organo (Agenzia delle entrate) che irroga una sanzione ammi nistrativa in ordine ad infrazioni commesse in violazione di norme di sv ari — _Agenzia delle Entrate, circolare n. 56 del 24/09/2008_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- t rova applicazione quando la Commissione tributaria intende porre a fondamento della decisio ne una questione rilevata d’ufficio come, ad esempio, il difetto di giurisdizione ai sensi dell’art. 3, comma 1, del D. Lgs. n. 546 del 1992). 9.3 Mancanza di sottoscrizione degli atti di accertamento D: Alcune volte l’avviso di accertamento non viene sottoscritto dal Direttore dell’Ufficio ma da un funzionario, senza che sia stata allegata la delega eventualmente rilasciata dal Direttore. Secondo alcune sentenze della Suprema Corte (nn.146 26/2000 e 10513/2008) “…l’avviso di accertame — _Agenzia delle Entrate, circolare n. 12 del 12/03/2010_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno

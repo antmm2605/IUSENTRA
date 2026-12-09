@@ -1,7 +1,9 @@
 # Mobbing, straining e demansionamento
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-mobbing` · materia: lavoro · revisione 12 · ultimo controllo 28/11/2026 19:00
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. per la reintegra nelle mansioni e il risarcimento del danno alla salute e alla professionalità; Tribunale in funzione di giudice del lavoro.
 
@@ -54,12 +56,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - All'inosservanza dell'obbligo vaccinale, infatti, si attribuisce rilevanza meramente sinallagmatica, cioè solo sul piano degli obblighi e dei diritti nascenti dal contratto di lavoro, quale evento determinante la sopravvenuta e temporanea impossibilità per il dipendente di svolgere attività lavorative che comportassero il rischio di diffusione del contagio, in sintonia con l'obbligo di sicurezza imposto al datore di lavoro dall'art. 2087 cod. civ. e dall'art. 18 del d.lgs. n. 81 del 2008. — _Corte costituzionale, n. 15/2023_ (massima: fatti e motivazione della decisione non letti)
 - In effetti, la giurisprudenza di legittimità ha recentemente escluso l'applicabilità dell'art. 2103 cod. civ. ai fini del passaggio nei ruoli dirigenziali presso le Autorità portuali, in quanto l'immissione in tali ruoli, anche quando consegue ad una progressione verticale, è equiparabile al reclutamento esterno e attiene alla fase della costituzione del rapporto di lavoro, retta dai principi fissati dall'art. 97, quarto comma, Cost. — _Corte costituzionale, n. 133/2023_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- L’art. 2087 del codice civile, come noto, infatti, impegna il datore di lavoro ad adottare tutte le misure necessarie a tutelare l’integrità fisica dei prestatori di lavoro e l’art. — _INPS, circolare n. 79 del 02/05/2017_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- 33, l’interesse della parte distaccante sorge automaticamente in forza dell’operare della rete, fatte salve le norme in materia di mobilità dei lavoratori previste dall ’articolo 2103 del codice civile . — _Agenzia delle Entrate, circolare n. 5 del 16/05/2025_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- idato a diverso ufficio o a diversa funzione (per esempio di staff) con la conservazione del contratto di lavoro e della retribuzione in esso stabilita ”, sempre restando possibile “ l’adozione, nei confronti dei dipendenti interessati, delle misure disciplinari cautelari, ovvero del provvedimento di trasferimento per incompatibilità ambientale ex art. 2103 c.c. ”. 4. — _INPS, circolare n. 8 del 25/01/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- 2112, comma 4, del codice civile); - dallo spostamento del lavoratore da una sede ad un’altra, senza che sussistano le “ comprovate ragioni tecniche, organizzative e produttive ” previste dall’articolo 2103 codice civile; - dal comportamento ingiurioso posto in essere dal superiore gerarchico nei confronti del dipendente. Per quanto attiene alla risoluzione consensuale del rapporto di lavoro si precisa che essa non è ostativa al riconoscimento della prestazione di disoccupazione qualora sia intervenuta nell’ambito della procedura di conciliazione da tenersi presso — _INPS, circolare n. 91 del 27/07/2022_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «lav_mobbing_demansionamento»

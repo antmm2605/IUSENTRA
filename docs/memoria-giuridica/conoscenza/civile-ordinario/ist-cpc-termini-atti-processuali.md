@@ -1,7 +1,9 @@
 # Termini (atti processuali)
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-cpc-termini-atti-processuali` · materia: civile ordinario · revisione 8 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 152 c.p.c., art. 153 c.p.c., art. 154 c.p.c., art. 155 c.p.c..
 

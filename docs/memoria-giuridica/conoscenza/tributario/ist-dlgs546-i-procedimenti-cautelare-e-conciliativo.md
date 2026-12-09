@@ -1,7 +1,9 @@
 # I procedimenti cautelare e conciliativo
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-dlgs546-i-procedimenti-cautelare-e-conciliativo` · materia: tributario · revisione 7 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 47 d.lgs. 546/1992, art. 47-bis d.lgs. 546/1992, art. 47-ter d.lgs. 546/1992, art. 48 d.lgs. 546/1992.
 
@@ -57,14 +59,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- ito di ulteriori atti e documenti qualora intervengano fatti nuovi. A tal fine si ricorda che il collegamento telematic o con la banca dati delle Commissioni tributarie consente di rilevare tempest ivamente i depositi di ulteriori atti e documenti della controparte. Qualora il contribuente abbia richiesto la sospensi one dell’esecuzione dell’atto (art. 47 del D.Lgs. n. 546 del 1992), l’U fficio prende posizione al riguardo in sede di controdeduzioni o con separate memorie, valutando l’opportunità di chiedere che la sospensione sia su bordinata alla prestazione di idonea garanzia. Per quanto riguarda i ricorsi per cassazione notifi cati dai contribuenti si rinvia alle istruzioni di cui alle note prott. — _Agenzia delle Entrate, circolare n. 26 del 20/05/2010_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- de l’orario dei pubblici Uffici che il soggetto privat o ha l’onere di conoscere per una diligente cura dei suoi interessi”. Peraltro, valendo il principio per tutte le parti p rocessuali e quindi anche per l’Agenzia delle entrate, nessuna disparità di trattamento è riscontrabile. 40 9.5 Sospensione dell’esecuzione dell’avviso di accertamento D: L’art. 47 del D.Lgs. n. 546 del 1992 consente al co ntribuente di chiedere al giudice la sospensione dell’esecuzione dell’atto impugnato. — _Agenzia delle Entrate, circolare n. 12 del 12/03/2010_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- ntuale deposito di ulteriori atti e documenti qualora intervengano fatti nuovi. A tal fine si ricorda che il collegamen to telematico con la banca dati delle Commissioni tributarie consente di r ilevare tempestivamente i depositi di ulteriori atti della controparte. Qualora il contribuente abbia richie sto la sospensione dell’esecuzione dell’atto (art. 47 del D.Lgs. n. 546 del 1992), l’Uffi cio prende posizione al riguardo in sede di controdeduzioni o con separate memorie, valutando 8 l’opportunità di chiedere che la sospensi one sia subordinata alla prestazione di idonea garanzia. Per quanto riguarda i ricorsi per cassazione notificati dai contribuenti si rinvia alle istruzioni di cui alla nota prot. — _Agenzia delle Entrate, circolare n. 24 del 15/05/2009_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- 78 del 2010 fa all’art. 48, comma 3-bis, del d. lgs. n. 546 del 1992 deve intendersi oggi riferito al nuovo art. — _Agenzia delle Entrate, circolare n. 17/E del 29/04/2016_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- i versamenti diretti abbinati agli atti di concilia zione giudiziale ai sensi dell’art. 48 del d.lgs. n. 546 del 1992, nonché i versamenti diretti abbinati agli atti di mediazione ai sensi dell’art. — _Agenzia delle Entrate, circolare n. 25/E del 31/07/2013_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- i versamenti diretti abbinati agli atti di concilia zione giudiziale ai sensi dell’art. 48 del d.Lgs. n. 546 del 1992. Con riguardo poi alle modalità di rilevazione delle specifiche componenti che rilevano ai fini del conseguimento dell’ obiettivo monetario 2011, con apposita comunicazione di servizio saranno forniti ulteriori dettagli cont estualmente all’attivazione dell’applicazione informatica dedicata, come pe r gli anni precedenti, al m onitoraggio dello st — _Agenzia delle Entrate, circolare n. 21 del 18/05/2011_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno

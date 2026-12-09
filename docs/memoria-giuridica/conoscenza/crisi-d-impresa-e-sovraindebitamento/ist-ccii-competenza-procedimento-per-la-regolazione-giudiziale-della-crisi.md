@@ -1,7 +1,9 @@
 # Competenza (procedimento per la regolazione giudiziale della crisi e insolvenza)
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-ccii-competenza-procedimento-per-la-regolazione-giudiziale-della-crisi` · materia: crisi d'impresa e sovraindebitamento · revisione 9 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 d.lgs. 14/2019 (CCII), art. 28 d.lgs. 14/2019 (CCII), art. 29 d.lgs. 14/2019 (CCII), art. 30 d.lgs. 14/2019 (CCII).
 
@@ -45,9 +47,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno

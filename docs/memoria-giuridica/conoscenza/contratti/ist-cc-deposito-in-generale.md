@@ -1,7 +1,9 @@
 # Deposito in generale
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-cc-deposito-in-generale` · materia: contratti · revisione 11 · ultimo controllo 28/11/2026 19:00
-- Stato: verificata · fonti dirette: 32 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 32 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1766 c.c., art. 1767 c.c., art. 1768 c.c., art. 1769 c.c..
 

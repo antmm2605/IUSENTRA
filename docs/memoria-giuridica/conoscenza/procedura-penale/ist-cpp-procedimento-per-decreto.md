@@ -1,7 +1,9 @@
 # Procedimento per decreto
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-cpp-procedimento-per-decreto` · materia: procedura penale · revisione 13 · ultimo controllo 03/12/2026 18:53
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione nella cancelleria del giudice entro quindici giorni dalla notificazione del decreto.
 

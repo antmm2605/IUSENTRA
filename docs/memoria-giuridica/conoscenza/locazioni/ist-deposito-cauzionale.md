@@ -1,7 +1,9 @@
 # Restituzione del deposito cauzionale e cause di locazione
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-deposito-cauzionale` · materia: locazioni · revisione 19 · ultimo controllo 28/11/2026 19:00
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1590 c.c., art. 11 l. 392/1978, art. 447-bis c.p.c..
 

@@ -1,7 +1,9 @@
 # Opposizione alla convalida di sfratto e termine di grazia
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-opposizione-convalida` · materia: locazioni · revisione 19 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 25 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 25 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** comparsa di costituzione e opposizione alla convalida (art. 665 c.p.c.), non l'istanza di termine di grazia dell'art. 55 l. 392/1978.
 

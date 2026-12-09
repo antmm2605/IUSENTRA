@@ -1,7 +1,9 @@
 # Ricorso per decreto ingiuntivo
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-decreto-ingiuntivo` · materia: monitorio · revisione 23 · ultimo controllo 28/11/2026 19:00
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per decreto ingiuntivo al giudice competente per valore.
 
@@ -52,9 +54,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - L'art. 637, comma terzo, codice di procedura civile, che consente agli avvocati e procuratori, per il pagamento di onorari professionali, di proporre domanda di ingiunzione contro i propri clienti al giudice competente per valore del luogo dove ha sede il consiglio dell'ordine, (attribuendo in tal modo ai primi una facolta' di scelta riguardo al giudice competente per territorio) non viola l'art. 24 della Costituzione: infatti nei confronti di tutti gli esercenti la professione legale iscritti nei relativi albi si puo' e si deve presupporre una generica fiducia come riflesso delle qualita' da essi normalmente possedute con la conseguenza che la necessita' imposta al cliente dal citato art. 637, c.p.c., non incide sul criterio di scelta del difensore "intuitu personae". — _Corte costituzionale, n. 137/1975_ (massima: fatti e motivazione della decisione non letti)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- «del Codice di procedura civile», sono inserite le seguenti: «, salvo quanto previsto dal comma 1.1»; 2) dopo il comma 1, è inserito il seguente: «1.1 Per i provvedimenti dell’autorità giudiziaria recanti condanna al pagamento di somme e valori e ad altre prestazioni o alla consegna di beni di qualsiasi natura, compresi i provvedimenti di cui all’articolo 633 del Codice di procedura civile, la registrazione è eseguita, in deroga alla previsione di cui all’articolo 16, comma 1, a prescindere dal pagamento dell’imposta. — _Agenzia delle Entrate, circolare n. 2 del 14/03/2025_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «decreto_ingiuntivo»

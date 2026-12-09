@@ -1,7 +1,9 @@
 # L'esecuzione delle sentenze delle corti di giustizia tributaria di primo e secondo grado
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-dlgs546-l-esecuzione-delle-sentenze-delle-corti-di-giustizia-tributari` · materia: tributario · revisione 8 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 68 d.lgs. 546/1992, art. 69 d.lgs. 546/1992, art. 70 d.lgs. 546/1992.
 
@@ -48,10 +50,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Nella richiamata pronuncia (n. 13768/2026), la Corte ha pertantoaffermato il seguente condivisibile principio di diritto: «In materia diiscrizione a ruolo ordinaria o straordinaria ex art. 15 del d.P.R. n. 602 del1973, la cartella di pagamento emessa a seguito di controllo automatizzatodella dichiarazione, costituendo il primo ed unico atto con il quale l'enteimpositore esercita la pretesa tributaria, dev’essere motivata conriferimento alla pretesa erariale e, nel secondo caso, anche con riferimentoalla sussistenza di un fondato pericolo per la riscossione, sicché, ilcontribuente che impugna quest’ultima ha l’onere di contestare entrambi ipredetti presupposti giacché, se si limita a contestare il solo profilo relativoalla sussistenza del fondato pericolo per la riscossione, il giudice tributario,stante la natura di impugnazione-merito del processo tributario, non puòannullare in toto la cartella di pagamento, ma deve provvedere in ordinealla pretesa erariale escludendo i soli effetti dell’iscrizione a ruolostraordinaria e conservando quegli derivanti dall’iscrizione a ruolo ordinaria,riducendo quindi le sanzioni nei limiti di quanto previsto dall’art. 68 deld.lgs. n. 546 del 1992».1.6. — _Corte di Cassazione — civile, sez. 5, n. 29135/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- Se il debito risulta ancora iscritto a ruolo, è possibile eseguire la rottamazione anche se l’atto è stato annulla to dal giudice? In questo caso, quale è il comportamento processuale della parte pubblica? Se il contribuente ha definito pagando il tutto, fa venir meno la materia del contendere? Risposta Il comma 2 dell’art. 68 del d.lgs. n. 546 del 1992 prevede che “ Se il ricorso viene accolto, il tributo corrisposto in eccedenza rispetto a quanto statuito dalla sentenza della commissione tributaria provinciale, con i relativi interessi previsti dalle leggi fiscali, deve essere rimborsato d'ufficio entro novanta giorni dalla notificazione della 44 sentenza”. — _Agenzia delle Entrate, circolare n. 8 del 07/04/2017_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- 14440. 47 Misura stabilita dal combinato disposto di cui alla lettera a) del comma 1, dell’art. 68 del d.lgs. n. 546 del 1992 e dell’art. — _Agenzia delle Entrate, circolare n. 2/E del 08/03/2017_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno

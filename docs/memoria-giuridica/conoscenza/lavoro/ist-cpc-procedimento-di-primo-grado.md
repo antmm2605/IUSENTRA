@@ -1,7 +1,9 @@
 # Procedimento di primo grado
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-cpc-procedimento-di-primo-grado` · materia: lavoro · revisione 11 · ultimo controllo 28/11/2026 19:00
-- Stato: verificata · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 413 c.p.c., art. 414 c.p.c., art. 415 c.p.c., art. 416 c.p.c..
 
@@ -57,10 +59,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Tanto premesso in linea generale, va ribadito il principio,consolidato nella giurisprudenza di legittimità, secondo cui intema di competenza territoriale derogabile – per la qualesussistano più criteri concorrenti, quali quelli indicati nell'art.413, comma 2, c.p.c. – grava sul convenuto che eccepiscal'incompetenza del giudice adito (trattandosi di eccezione insenso proprio) l'onere di contestare specificamentel'applicabilità di ciascuno dei suddetti criteri e di fornire la provadelle circostanze di fatto dedotte a sostegno di talecontestazione. — _Corte di Cassazione — civile, sez. L, n. 28745/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 - La giurisprudenza di legittimità ha, tuttavia, costantemente ritenuto - come viene ulteriormente evidenziato nell'ordinanza di rimessione - che la relativa richiesta dovesse essere formulata dal convenuto, a pena di decadenza, nella memoria ex art. 416 cod. proc. civ., in virtù delle peculiari esigenze di celerità che caratterizzano il processo del lavoro. — _Corte costituzionale, n. 67/2023_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- ituto nei giudizi relativi all’invalidità pensionabile e nei giudizi di merito relativi all’invalidità civile. Nonostante la natura di procedimento sommario dell’accertamento tecnico preventivo e l’assenza di disposizioni specifiche nella norma in esame, è opportuno che l’Istituto, pur essendo sollevato dal rispetto del termine di cui al 1° comma, art. 416 c.p.c., si costituisca in giudizio comunque entro il decimo giorno antecedente l’udienza. E’, altresì, importante garantire la presenza del rappresentante processuale dell’INPS fin dalla prima udienza, affinché il medico dell’Ente possa essere immediatamente informato della data di inizio delle operazioni peritali, e, quindi, ancor prima della comunicazi — _INPS, circolare n. 168 del 30/12/2011_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- L’Istituto, infatti, a seguito della sentenza sfavorevole provvede al pagamento solo ed esclusivamente in forza della provvisoria esecutività della sentenza di primo grado ex articolo 431 c.p.c. Per effetto della sentenza di riforma l’interessato, al quale è nota la provvisorietà degli effetti della prima sentenza, non ha più titolo per trattenere le somme percepite in via provvisoria, anche in forza di quanto previsto dall’articolo 336, comma 2 c.p.c., il quale dispone che “ la riforma o la cassazione estende i suoi effetti ai provvedime — _INPS, circolare n. 47 del 16/03/2018_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno

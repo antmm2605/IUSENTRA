@@ -44,9 +44,10 @@ def _rilascio_dichiarato() -> dict[str, Any]:
 
 
 def rilascio() -> dict[str, Any]:
-    """Rilascio graduale (dati/rilascio_graduale.json): all'avvocato e a Lex si mostrano solo le schede indicate, con la
-    dicitura «Da verificare da parte dell'avvocato». ``IUSENTRA_CONOSCENZA_RILASCIO=completo`` mostra tutte le schede
-    (revisione interna e collaudo). Se il file manca o non si legge non si mostra nessuna scheda (blocco prudente)."""
+    """Rilascio graduale (dati/rilascio_graduale.json): all'avvocato e a Lex si mostrano le schede che superano i
+    controlli di qualità (lex/conoscenza/rilascio.py), con la dicitura «Da verificare da parte dell'avvocato»; le altre
+    sono elencate nel file con il motivo. ``IUSENTRA_CONOSCENZA_RILASCIO=completo`` mostra tutte le schede (revisione
+    interna e collaudo). Se il file manca o non si legge non si mostra nessuna scheda (blocco prudente)."""
     import os
 
     if os.environ.get("IUSENTRA_CONOSCENZA_RILASCIO", "graduale").strip().lower() == "completo":
@@ -59,8 +60,8 @@ def _rilasciata(s: dict[str, Any]) -> dict[str, Any] | None:
     r = rilascio()
     if not r:
         return s
-    # Solo istituti veri costruiti su regole di Lex: una pagina di norma o una scheda ritirata non si rilascia mai.
-    if s["id"] not in (r.get("schede") or {}) or s.get("tipo") == "pagina_di_norma" or not s.get("regole") or s.get("ritirata"):
+    # Solo le schede che hanno superato i controlli del rilascio (istituti e pagine di norma); mai una scheda ritirata.
+    if s["id"] not in (r.get("schede") or {}) or s.get("ritirata") or s.get("stato_ciclo") == "ritirata":
         return None
     # Nel rilascio graduale la sezione «prassi» non si mostra: i passaggi delle circolari non sono ancora selezionati.
     return {**s, "sezioni": {k: v for k, v in s["sezioni"].items() if k != "prassi"},

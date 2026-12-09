@@ -1,7 +1,9 @@
 # Estinzione del reato
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-cp-estinzione-del-reato` · materia: penale · revisione 16 · ultimo controllo 03/12/2026 18:53
-- Stato: lacune · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di oblazione prima dell'apertura del dibattimento o del decreto di condanna, con il pagamento della somma.
 

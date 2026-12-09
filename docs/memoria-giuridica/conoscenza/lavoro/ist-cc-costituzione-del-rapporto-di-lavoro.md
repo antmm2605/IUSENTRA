@@ -1,7 +1,9 @@
 # Costituzione del rapporto di lavoro
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-cc-costituzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 9 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2096 c.c., art. 2098 c.c..
 
@@ -39,10 +41,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Il divieto di proroga previsto dalla contrattazione collettiva èevidentemente funzionale a evitare che il datore di lavoro, conprovvedimento unilaterale o anche con l’assenso del lavoratore su dirittiperò non disponibili, possa allungare un periodo di prova nel quale illavoratore gode di minori garanzie (non a caso la giurisprudenza di questaCorte ritiene il divieto sotteso anche all’art. 2096 c.c. e ritiene che il pattodi proroga della prova sia affetto da nullità: v. già Cass., Sez. L, Sentenzan. 3093 del 13/03/1992). — _Corte di Cassazione — civile, sez. L, n. 28827/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 - Viene pertanto vanificata la clausola di prova in aperta contraddizione con la facolta' di stipularla attribuita all'autonomia delle parti dall'art. 2096 c.c. e, contro ogni criterio di ragionevolezza, il datore di lavoro e' messo nell'alternativa o di continuare ad accettare (salvo il periodo di interdizione dal lavoro) la prestazione a lui non conveniente di una lavoratrice dimostratasi inidonea alle mansioni di assunzione, oppure di rifiutarla, ma continuando a pagare la retribuzione pattuita. - Cfr., pure, S. nn. 204/1976 e 255/1989. red.: G. Leo — _Corte costituzionale, n. 172/1996_ (massima: fatti e motivazione della decisione non letti)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- 48/2023, si deve ritenere che anche l’interruzione del rapporto di lavoro a seguito di recesso del datore di lavoro durante il periodo di prova (art. 2096 c.c.) comporta l’obbligo a carico di quest’ultimo alla restituzione dell’incentivo fruito. La restituzione dell’incentivo fruito non opera, invece, nel caso in cui il datore di lavoro decida di risolvere il rapporto di lavoro, in applicazione di clausola contrattuale di automatica risoluzione del rapporto lavorativo prevista dal contratto collettivo, a — _INPS, circolare n. 111 del 29/12/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- 4/2019, si deve ritenere che anche l’interruzione del rapporto di lavoro a seguito di recesso del datore di lavoro durante il periodo di prova (art. 2096 c.c.) comporta l’obbligo a carico di quest’ultimo alla restituzione dell’incentivo fruito. La restituzione dell’incentivo fruito non opera, invece, nel caso in cui il datore di lavoro decida di risolvere il rapporto di lavoro, in applicazione di clausola contrattuale prevista dal contratto collettivo di automatica risoluzione del rapporto lavorativo, a — _INPS, circolare n. 104 del 19/07/2019_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno

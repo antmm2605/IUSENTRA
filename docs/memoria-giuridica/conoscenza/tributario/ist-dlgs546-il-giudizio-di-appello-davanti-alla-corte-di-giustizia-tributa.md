@@ -1,7 +1,9 @@
 # Il giudizio di appello davanti alla corte di giustizia tributaria di secondo grado
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa` · materia: tributario · revisione 10 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 52 d.lgs. 546/1992, art. 53 d.lgs. 546/1992, art. 54 d.lgs. 546/1992, art. 55 d.lgs. 546/1992.
 
@@ -53,12 +55,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - La giurisprudenza di legittimità aveva interpretato quest'ultima previsione con particolare ampiezza, indicando come unico limite alla producibilità di nuovi documenti nel giudizio di secondo grado l'essere gli stessi diretti a dimostrare la fondatezza delle domande e delle eccezioni precluse dall'art. 57 del d.lgs. n. 546 del 1992 (Corte di cassazione, sezione quinta civile, sentenze 26 giugno 2024, n. 17638 e 10 aprile 2024, n. 9635; ordinanze 25 ottobre 2024, n. 27741, 24 luglio 2024, n. 20550, 22 aprile 2024, n. 10788 e 27 febbraio 2024, n. 5199). — _Corte costituzionale, n. 36/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- 602 del 1973. In particolare, il danno grave ed irreparabile va v alutato in relazione all’ammontare ed alla scadenza delle rate in cui può essere dilazionato il debito. 9.6 Autorizzazione all’appello D: L’art. 52 comma 2 del D.Lgs. n. 546 del 1992 preved e che gli uffici devono essere previamente autorizzati alla proposizione dell’appe llo principale dal responsabile del servizio del contenzioso della competente Direzione regionale. Talvolta gli uffici citano gli estremi dell’autoriz zazione ma omettono di allegarla. — _Agenzia delle Entrate, circolare n. 12 del 12/03/2010_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- 6416 del 22 aprile 2003). Ne consegue, pertanto, l’impossibilità da parte del ricorrente di modificare la domanda mediante la proposizione di motivi integrativi di quelli già esposti nel ricorso introduttivo del giudizio. Inoltre, la deduzione in argo mento costituisce domanda nuova, improponibile nel giudizio d’appello ai sensi dell’articolo 57 del D.lgs. n. 546 del 1992. Con la sentenza n. — _Agenzia delle Entrate, circolare n. 56 del 24/09/2008_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- e consegue, pertanto, l’impossib ilità da parte del contribuente di modificare la domanda mediante la propos izione di motivi integrativi di quelli già esposti nel ricorso introduttivo del giudizio. A maggior ragione la deduzione dell’ assenza di autonoma organizzazione costituisce domanda nuova nel giudizio di appello, improponibile ai sensi dell’articolo 57 del D.lgs. n. 546 del 1992. In proposito, con la sentenza n. — _Agenzia delle Entrate, circolare n. 45 del 13/06/2008_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- 6416 del 22 aprile 2003). Ne consegue l’impossibilità da parte del contribuente di proporre motivi integrativi di quelli già esposti nel ricorso introduttivo del giudizio. A maggior ragione, la deduzione della mancata indicazione del responsabile del procedimento costituisce domanda nuova nel giudizio di appello, improponibile ai sensi dell’articolo 57 del DLGS n. 546 del 1992. In proposito, come chiarito dalla Corte di cassazione “si ha domanda nuova, improponibile nel giudizio d’appello ex art. — _Agenzia delle Entrate, circolare n. 16 del 06/03/2008_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno

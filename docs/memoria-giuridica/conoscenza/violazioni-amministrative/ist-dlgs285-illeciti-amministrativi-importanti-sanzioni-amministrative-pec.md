@@ -1,7 +1,9 @@
 # Illeciti amministrativi importanti sanzioni amministrative pecuniarie ed applicazione di queste ultime
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-dlgs285-illeciti-amministrativi-importanti-sanzioni-amministrative-pec` · materia: violazioni amministrative · revisione 9 · ultimo controllo 28/11/2026 19:00
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 194 d.lgs. 285/1992 (codice della strada), art. 195 d.lgs. 285/1992 (codice della strada), art. 196 d.lgs. 285/1992 (codice della strada), art. 197 d.lgs. 285/1992 (codice della strada).
 

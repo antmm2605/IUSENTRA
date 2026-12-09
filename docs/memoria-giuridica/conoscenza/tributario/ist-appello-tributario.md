@@ -1,7 +1,9 @@
 # Appello tributario
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-appello-tributario` · materia: tributario · revisione 10 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** appello alla Corte di giustizia tributaria di secondo grado.
 
@@ -45,9 +47,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - In tema di inidoneità della notificazione della sentenza in allegatoall’istanza di sgravio a provocare la decorrenza del termine breve diimpugnazione, si intende dare continuità all’orientamento richiamato, infunzione dell’esigenza di assicurare adeguata garanzia del diritto di difesaNumero registr o generale 2709/2018 della parte destinataria della notificazione in relazione agli effettidecadenziali derivanti dall’inosservanza del termine breve di impugnazioneed alla necessità di valutazione tecnica del comportamento processuale daassumere, resa ancor più stringente nel processo tributario dalle peculiarimodalità di notificazione diretta a mezzo posta o mediante consegna direttaall’ente impositore della sentenza di primo e secondo grado, previstedall’art. 38 d. lgs. n. 546 del 1992 attraverso il richiamo all’art. 16 d. lgs.n. 546 del 1992, che rendono allo scopo necessaria una notificazionefinalizzata, in modo univoco e percepibile dal destinatario, all’accelerazionedel termine del passaggio in giudicato.1.6. — _Corte di Cassazione — civile, sez. 5, n. 27904/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 - In proposito, questa Corte ha statuito che la sospensionestraordinaria dei termini di impugnazione, prevista dall'art. 6, comma 11,del d.l. n. 119/2018 (conv., con modif., dalla legge n. 136/2018),comporta il cumulo del termine di cui all'art. 327 c.p.c. - ove lo stessoscada, computata anche la sospensione feriale prevista dall'art. 1 dellalegge n. 742/1969, nel periodo compreso tra il 24/10/2018 e il31/07/2019 - con l'ulteriore termine di nove mesi stabilito dalla citatadisposizione, non ricorrendo in tal caso una sovrapposizione cronologicadei rispettivi periodi di sospensione (Cass. 13/02/2026, n. 3210). — _Corte di Cassazione — civile, sez. 5, n. 29351/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «appello_tributario»

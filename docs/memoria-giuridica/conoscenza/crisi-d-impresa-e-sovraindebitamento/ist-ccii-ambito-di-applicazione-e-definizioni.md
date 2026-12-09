@@ -1,7 +1,9 @@
 # Ambito di applicazione e definizioni
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-ccii-ambito-di-applicazione-e-definizioni` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 d.lgs. 14/2019 (CCII), art. 2 d.lgs. 14/2019 (CCII).
 
@@ -39,9 +41,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- 147 del 2020 reca “ Disposizioni integrative e correttive a norma dell’articolo 1, comma 1, della legge 8 marzo 2019, n. 20, al decreto legislativo 12 gennaio 2019, n. 14, recante codice della crisi d'impresa e dell'insolvenza in attuazione della legge 19 ottobre 2017, n. — _Agenzia delle Entrate, circolare n. 5 del 16/07/2026_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno

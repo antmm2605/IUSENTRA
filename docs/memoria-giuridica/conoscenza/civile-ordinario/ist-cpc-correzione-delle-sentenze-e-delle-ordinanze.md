@@ -1,7 +1,9 @@
 # Correzione delle sentenze e ordinanze
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-cpc-correzione-delle-sentenze-e-delle-ordinanze` · materia: civile ordinario · revisione 11 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 287 c.p.c., art. 288 c.p.c., art. 289 c.p.c..
 

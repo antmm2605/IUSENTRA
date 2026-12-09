@@ -1,15 +1,2862 @@
 {
- "criterio": "schede costruite su regole di Lex nelle materie dello studio (pubblico impiego, lavoro, previdenza, esecuzione contro la PA, locazioni), con voto pari o superiore a 4 nella prima revisione giuridica indipendente (25/11/2026)",
+ "criterio": "schede che superano i controlli di qualità del rilascio: scheda attiva, nessun errore della revisione giuridica aperto, almeno una norma con testo vigente verificato nella biblioteca e nessuna norma abrogata usata come riferimento, nessuna segnalazione del controllo della wiki, fonti invariate dalla generazione (decisione dell'avvocato del 09/12/2026)",
  "dicitura": "Da verificare da parte dell'avvocato",
- "revisione": "2026-11-26",
+ "revisione": "2026-12-09",
+ "stato": "784 schede esposte con la dicitura «Da verificare da parte dell'avvocato», 0 escluse con il motivo. Le dieci schede della prima revisione giuridica conservano voti e note; le altre non sono ancora state rilette da un giurista.",
+ "controlli": [
+  "scheda attiva",
+  "nessun errore della revisione aperto",
+  "norma vigente verificata",
+  "nessuna norma abrogata usata",
+  "controllo della wiki senza segnalazioni",
+  "fonti invariate"
+ ],
+ "materie": {
+  "amministrativo": {
+   "esposte": 29,
+   "escluse": 0
+  },
+  "arbitrato": {
+   "esposte": 6,
+   "escluse": 0
+  },
+  "bancario e finanziario": {
+   "esposte": 19,
+   "escluse": 0
+  },
+  "cautelare e urgenza": {
+   "esposte": 10,
+   "escluse": 0
+  },
+  "circolazione stradale": {
+   "esposte": 3,
+   "escluse": 0
+  },
+  "civile ordinario": {
+   "esposte": 39,
+   "escluse": 0
+  },
+  "consumatori": {
+   "esposte": 22,
+   "escluse": 0
+  },
+  "contratti": {
+   "esposte": 59,
+   "escluse": 0
+  },
+  "crisi d'impresa e sovraindebitamento": {
+   "esposte": 36,
+   "escluse": 0
+  },
+  "diritti reali e condominio": {
+   "esposte": 31,
+   "escluse": 0
+  },
+  "diritto dell'Unione europea": {
+   "esposte": 3,
+   "escluse": 0
+  },
+  "esecuzione": {
+   "esposte": 38,
+   "escluse": 0
+  },
+  "esecuzione contro la PA": {
+   "esposte": 2,
+   "escluse": 0
+  },
+  "famiglia e minori": {
+   "esposte": 42,
+   "escluse": 0
+  },
+  "garanzie del credito": {
+   "esposte": 15,
+   "escluse": 0
+  },
+  "immigrazione": {
+   "esposte": 8,
+   "escluse": 0
+  },
+  "impugnazioni civili": {
+   "esposte": 5,
+   "escluse": 0
+  },
+  "lavoro": {
+   "esposte": 21,
+   "escluse": 0
+  },
+  "locazioni": {
+   "esposte": 21,
+   "escluse": 0
+  },
+  "monitorio": {
+   "esposte": 5,
+   "escluse": 0
+  },
+  "obbligazioni": {
+   "esposte": 19,
+   "escluse": 0
+  },
+  "penale": {
+   "esposte": 113,
+   "escluse": 0
+  },
+  "persone ed enti": {
+   "esposte": 5,
+   "escluse": 0
+  },
+  "possessorio": {
+   "esposte": 7,
+   "escluse": 0
+  },
+  "prescrizione e decadenza": {
+   "esposte": 8,
+   "escluse": 0
+  },
+  "previdenza": {
+   "esposte": 5,
+   "escluse": 0
+  },
+  "privacy": {
+   "esposte": 10,
+   "escluse": 0
+  },
+  "procedura penale": {
+   "esposte": 60,
+   "escluse": 0
+  },
+  "prove": {
+   "esposte": 17,
+   "escluse": 0
+  },
+  "pubblico impiego": {
+   "esposte": 7,
+   "escluse": 0
+  },
+  "responsabilità civile": {
+   "esposte": 7,
+   "escluse": 0
+  },
+  "società e impresa": {
+   "esposte": 42,
+   "escluse": 0
+  },
+  "stragiudiziale": {
+   "esposte": 8,
+   "escluse": 0
+  },
+  "successioni": {
+   "esposte": 35,
+   "escluse": 0
+  },
+  "tributario": {
+   "esposte": 22,
+   "escluse": 0
+  },
+  "violazioni amministrative": {
+   "esposte": 5,
+   "escluse": 0
+  }
+ },
  "schede": {
+  "ist-abbreviato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-abf": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-abuso-termine-pa": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-accesso-atti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-acf": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-adesione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-adr-consumo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-affidamento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-aggiornamento-canone": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-anatocismo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-annullamento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-appalti-120": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-appello-civile": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-appello-lavoro": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-appello-penale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-appello-tributario": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-atp": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-atp-conciliativo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-atpo-445bis": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-attivita-pericolose": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-autotutela-tributaria": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-beneficio-inventario": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-canone-nero": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-caparra": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-carta-docente": {
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "«L'articolo non si applica» riferito all'art. 1 l. 107/2015",
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4,
+   "tipo": "istituto"
+  },
+  "ist-cassazione-civile": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-cassazione-penale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-cc-accessione-della-specificazione-dell-unione-e-della-commistione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-accettazione-dell-eredita-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-accordo-delle-parti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-adempimento-in-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-affiliazione-e-dell-affidamento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-affitto-di-fondi-rustici": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-affitto-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-alimenti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-amministrazione-della-societa-e-dei-controlli": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-amministrazione-di-sostegno": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-amministrazione-e-del-controllo-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-annullamento-e-della-rescissione-in-materia-di-divisione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-apertura-della-successione-della-delazione-e-dell-acquisto-dell-ere": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-apertura-di-credito-bancario": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-appalto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-arricchimento-senza-causa": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-assemblea": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-assicurazione-contro-i-danni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-assicurazione-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-assicurazione-sulla-vita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-associazioni-e-delle-fondazioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-associazioni-non-riconosciute-e-dei-comitati": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-atto-pubblico": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-azienda-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-azione-revocatoria": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-azione-surrogatoria": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-azioni-a-difesa-della-proprieta": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-azioni-e-di-altri-strumenti-finanziari-partecipativi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-beneficio-d-inventario": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-beni-immobili-e-mobili": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-bilancio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-capacita-di-disporre-e-di-ricevere-per-donazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-capacita-di-ricevere-per-testamento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-causa-del-contratto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-cessione-dei-beni-ai-creditori": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-cessione-dei-crediti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-cessione-del-contratto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-collaboratori-dell-imprenditore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-collazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-comodato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-compensazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-computo-dei-termini": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-comunione-in-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-comunione-legale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-concorrenza-sleale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-condizione-nel-contratto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-condizioni-necessarie-per-contrarre-matrimonio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-condominio-negli-edifici": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-conferimenti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-conferimenti-e-delle-quote": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-confessione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-conto-corrente": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-contratti-in-generale-disposizioni-preliminari": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-contratto-a-favore-di-terzi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-contratto-di-agenzia": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-contratto-per-persona-da-nominare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-costituzione-del-rapporto-di-lavoro": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-decadenza": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-decisioni-dei-soci": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-delegazione-dell-espromissione-e-dell-accollo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-depositi-bancari": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-deposito-in-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-direzione-e-coordinamento-di-societa": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-diritti-e-degli-obblighi-del-possessore-nella-restituzione-della-co": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-diritti-e-degli-obblighi-delle-parti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-diritti-e-doveri-del-figlio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-diritti-nascenti-dall-usufrutto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-diritti-riservati-ai-legittimari": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-diritto-di-accrescimento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-diritto-di-autore-sulle-opere-dell-ingegno-letterarie-e-artistiche": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-disposizioni-generali-cooperative-a-mutualita-prevalente": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-distanze-nelle-costruzioni-piantagioni-e-scavi-e-dei-muri-fossi-e-s": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-ditta-e-dell-insegna": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-divisione-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-domicilio-e-della-residenza": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-donazioni-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-eccessiva-onerosita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-effetti-del-contratto-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-effetti-del-pignoramento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-effetti-della-divisione-e-della-garanzia-delle-quote": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-effetti-della-vendita-forzata-e-dell-assegnazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-eredita-giacente": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-esecutori-testamentari": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-esecuzione-forzata-in-forma-specifica": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-esercizio-della-responsabilita-genitoriale-a-seguito-di-separazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-esercizio-della-tutela": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-esercizio-delle-servitu": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-espropriazione-di-beni-oggetto-di-vincoli-di-indisponibilita-o-di-a": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-espropriazione-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-estinzione-del-mandato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-estinzione-del-rapporto-di-lavoro": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-estinzione-della-fideiussione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-estinzione-delle-ipoteche": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-estinzione-delle-servitu": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-estinzione-e-modificazioni-dell-usufrutto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-falsita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-fatti-illeciti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-fideiussione-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-fondo-patrimoniale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-forma-del-contratto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-forma-e-degli-effetti-della-donazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-fusione-delle-societa": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-gestione-di-affari": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-giuramento-prove": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-illeciti-commessi-dagli-amministratori": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-impossibilita-sopravvenuta": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-impossibilita-sopravvenuta-per-causa-non-imputabile-al-debitore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-imprenditore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-impresa-familiare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-incapacita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-indegnita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-interdizione-della-inabilitazione-e-della-incapacita-naturale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-interpretazione-del-contratto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-interruzione-della-prescrizione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-ipoteca-giudiziale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-ipoteca-volontaria": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-ipoteche-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-iscrizione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-istituzione-di-erede-e-dei-legati-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-lavoro-autonomo-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-lavoro-domestico": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-lavoro-subordinato-in-particolari-rapporti-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-legati": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-locazione-di-fondi-urbani": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-locazione-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-luci-e-delle-vedute": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-mandato-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-marchio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-mediazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-modificazioni-dell-atto-costitutivo-societa-a-responsabilita-limita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-modificazioni-dell-atto-costitutivo-societa-cooperative": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-modificazioni-dello-statuto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-mora-del-creditore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-mutuo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-novazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-nullita-del-matrimonio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-obbligazioni-alternative": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-obbligazioni-del-compratore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-obbligazioni-del-mandante": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-obbligazioni-del-mandatario": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-obbligazioni-del-venditore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-obbligazioni-in-generale-disposizioni-preliminari": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-obbligazioni-in-solido": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-obbligazioni-pecuniarie": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-obblighi-nascenti-dall-usufrutto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-oggetto-del-contratto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-operazioni-bancarie-in-conto-corrente": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-ordine-dei-privilegi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-pagamento-con-surrogazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-pagamento-dei-debiti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-pagamento-dell-indebito": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-parentela-e-dell-affinita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-passaggio-coattivo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-patti-parasociali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-patto-di-famiglia": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-pegno-dei-beni-mobili": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-pegno-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-permuta": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-persone-fisiche": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-persone-giuridiche-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-possesso-di-buona-fede-di-beni-mobili": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-possesso-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-prescrizione-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-prescrizione-ordinaria": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-prescrizioni-brevi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-prescrizioni-presuntive": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-presunzione-di-paternita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-presunzioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-previdenza-e-dell-assistenza": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-privilegi-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-privilegi-generali-sui-mobili": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-privilegi-sopra-gli-immobili": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-professioni-intellettuali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-promessa-di-matrimonio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-promesse-unilaterali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-proprieta-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-proprieta-edilizia": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-prova-testimoniale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-prove-della-filiazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-prove-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-pubblicazione-dei-testamenti-olografi-e-dei-testamenti-segreti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-rapporti-con-i-terzi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-rapporti-tra-creditore-e-fideiussore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-rapporti-tra-fideiussore-e-debitore-principale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-rapporti-tra-i-soci": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-rapporto-di-lavoro-disposizioni-finali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-rappresentanza-contratti-in-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-rappresentanza-disposizioni-particolari-per-le-imprese-commerciali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-rappresentazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-regime-di-separazione-dei-beni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-regime-patrimoniale-della-famiglia-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-registro-delle-imprese": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-remissione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-rendita-vitalizia": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-requisiti-del-contratto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-responsabilita-patrimoniale-delle-cause-di-prelazione-e-della-conse": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-revocazione-delle-disposizioni-testamentarie": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-revocazione-delle-donazioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-rinunzia-all-eredita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-riproduzioni-meccaniche": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-scioglimento-del-matrimonio-e-della-separazione-dei-coniugi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-scioglimento-del-rapporto-sociale-limitatamente-a-un-socio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-scioglimento-della-societa": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-scioglimento-e-liquidazione-delle-societa-di-capitali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-scissione-delle-societa": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-scrittura-privata": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-scritture-contabili": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-separazione-dei-beni-del-defunto-da-quelli-dell-erede": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-sequestro-conservativo-mezzi-di-conservazione-della-garanzia-patrim": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-servitu-acquistate-per-usucapione-e-per-destinazione-del-padre-di-f": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-servitu-prediali-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-servitu-volontarie": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-simulazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-sistema-con-collegio-sindacale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-societa-a-responsabilita-limitata-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-societa-in-accomandita-per-azioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-societa-in-accomandita-semplice": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-societa-in-nome-collettivo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-societa-per-azioni-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-societa-semplice-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-somministrazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-sospensione-della-prescrizione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-successione-dei-parenti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-successione-del-coniuge": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-successioni-testamentarie-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-superficie": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-testamenti-ordinari": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-tirocinio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-titoli-all-ordine": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-titoli-di-credito-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-transazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-trascrizione-degli-atti-relativi-ai-beni-immobili": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-trasformazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-trasporto-di-cose": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-tutela-giurisdizionale-dei-diritti-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-tutore-e-del-protutore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-uso-e-dell-abitazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-usucapione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-usufrutto-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-vendita-con-riserva-della-proprieta": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-vendita-di-cose-immobili": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-vendita-di-cose-mobili-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-vendita-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cc-vizi-del-consenso": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-accertamento-del-passivo-e-dei-diritti-dei-terzi-sui-beni-compres": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-accordi-di-ristrutturazione-convenzione-di-moratoria-e-accordi-su": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-ambito-di-applicazione-e-definizioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-cessazione-della-procedura-di-liquidazione-giudiziale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-competenza-procedimento-per-la-regolazione-giudiziale-della-crisi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-composizione-negoziata-della-crisi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-concordato-minore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-concordato-semplificato-per-la-liquidazione-del-patrimonio-all-es": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-disposizioni-applicabili-nel-caso-di-concordato-preventivo-accord": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-disposizioni-generali-in-materia-di-esdebitazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-disposizioni-in-materia-di-esdebitazione-nella-liquidazione-giudi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-effetti-del-concordato-preventivo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-i-credito": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-il-debito": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-effetti-della-liquidazione-giudiziale-sugli-atti-pregiudizievoli": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-effetti-della-liquidazione-giudiziale-sui-rapporti-giuridici-pend": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-finalita-e-contenuti-del-concordato-preventivo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-garanzie-in-favore-degli-acquirenti-di-immobili-da-costruire": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-iniziativa-per-l-accesso-agli-strumenti-di-regolazione-della-cris": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-liquidazione-controllata-del-sovraindebitato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-misure-cautelari-e-protettive": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-omologazione-del-concordato-preventivo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-piano-attestato-di-risanamento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-piano-di-ristrutturazione-soggetto-a-omologazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-presupposti-della-liquidazione-giudiziale-e-organi-preposti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-principi-di-carattere-processuale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-procedimento-liquidazione-coatta-amministrativa": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-procedimento-unitario-per-l-accesso-agli-strumenti-di-regolazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-procedure-di-composizione-delle-crisi-da-sovraindebitamento-dispo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-reati-commessi-da-persone-diverse-dall-imprenditore-in-liquidazio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-reati-commessi-dall-imprenditore-in-liquidazione-giudiziale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-ripartizione-dell-attivo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-segnalazioni-per-la-anticipata-emersione-della-crisi-e-programma": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-strumenti-di-regolazione-della-crisi-e-dell-insolvenza-delle-soci": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-ccii-voto-nel-concordato-preventivo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-centrale-rischi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-citazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-clausole-vessatorie": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-comparsa": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-competenza-pagamento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-composizione-negoziata": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-conciliazione-lavoro": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-concordato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-confessoria": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-conversione-pignoramento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-cose-in-custodia": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-cp-appropriazione-indebita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-associazione-per-delinquere": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-associazioni-di-tipo-mafioso-anche-straniere": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-attivita-organizzate-per-il-traffico-illecito-di-rifiuti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-calunnia": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-circostanze-del-reato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-concorso-di-persone-nel-reato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-concorso-di-reati": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-contravvenzioni-concernenti-la-prevenzione-di-delitti-contro-la-vit": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-contravvenzioni-concernenti-la-tutela-della-riservatezza": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-corruzione-per-un-atto-contrario-ai-doveri-d-ufficio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-danneggiamento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-colposi-di-comune-pericolo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-gli-animali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-il-matrimonio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-ai-capi-precedenti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-sulla-procedibilit": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-il-patrimonio-mediante-frode": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-l-ambiente": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-l-assistenza-famigliare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-l-attivita-giudiziaria": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-l-economia-pubblica": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-l-eguaglianza": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-l-industria-e-il-commercio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-l-onore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-l-ordine-pubblico": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-la-inviolabilita-dei-segreti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-la-inviolabilita-del-domicilio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-la-liberta-morale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-la-liberta-personale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-la-persona-disposizioni-comuni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-la-personalita-individuale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-la-pubblica-amministrazione-disposizioni-comuni-ai-c": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-dei-pubblici-ufficiali-contro-la-pubblica-amministrazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-di-comune-pericolo-mediante-frode": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-delitti-di-comune-pericolo-mediante-violenza": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-detenzione-abusiva-di-armi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-estinzione-del-reato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-cp-estinzione-della-pena": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-estorsione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-evasione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-falsa-attestazione-o-dichiarazione-a-un-pubblico-ufficiale-sulla-id": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-false-dichiarazioni-sulla-identita-o-su-qualita-personali-proprie-o": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-falsita-ideologica-commessa-dal-privato-in-atto-pubblico": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-falsita-ideologica-commessa-dal-pubblico-ufficiale-in-atti-pubblici": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-falsita-in-atti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-falsita-materiale-commessa-dal-privato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-falsita-personale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-favoreggiamento-personale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-furto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-impiego-di-denaro-beni-o-utilita-di-provenienza-illecita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-imputabilita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-indebita-percezione-di-erogazioni-pubbliche": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-indebito-utilizzo-e-falsificazione-di-strumenti-di-pagamento-divers": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-induzione-indebita-a-dare-o-promettere-utilita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-invasione-di-terreni-o-edifici": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-legge-penale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-lesione-personale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-lesioni-personali-colpose": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-lesioni-personali-stradali-o-nautiche-gravi-o-gravissime": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-minaccia": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-misure-di-sicurezza-patrimoniali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-misure-di-sicurezza-personali-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-non-punibilita-per-particolare-tenuita-del-fatto-della-modificazion": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-cp-offese-al-pudore-e-all-onore-sessuale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-oltraggio-a-pubblico-ufficiale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-omicidio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-omicidio-colposo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-omicidio-stradale-o-nautico": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-peculato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-pene-accessorie-in-particolare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-possesso-e-fabbricazione-di-documenti-di-identificazione-falsi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-rapina": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-reato-consumato-e-tentato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-resistenza-a-un-pubblico-ufficiale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-ricettazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-riciclaggio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-sanzioni-civili": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-sostituzione-di-persona": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-specie-di-pene-in-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-trasferimento-fraudolento-di-valori": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-truffa": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-truffa-aggravata-per-il-conseguimento-di-erogazioni-pubbliche": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-turbata-liberta-degli-incanti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-tutela-arbitraria-delle-private-ragioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-violenza-o-minaccia-a-un-pubblico-ufficiale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cp-violenza-privata": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-abbreviazione-proroga-e-sospensione-dei-termini": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-ammissione-e-assunzione-delle-prove": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-appello-impugnazioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-azioni-di-cognizione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-competenza-principi-e-organi-della-giurisdizione-amministrativa": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-contraddittorio-e-intervento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-estinzione-e-improcedibilita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-giurisdizione-amministrativa": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-impugnazioni-in-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-opposizione-di-terzo-impugnazioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-parti-e-difensori": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-procedimento-cautelare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-procedimento-di-ingiunzione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-pronunce-giurisdizionali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-revocazione-impugnazioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-ricorso-e-costituzione-delle-parti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-ricorso-per-cassazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-riti-abbreviati-relativi-a-speciali-controversie": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-rito-in-materia-di-accesso-ai-documenti-amministrativi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-sentenza-processo-amministrativo-di-primo-grado": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-sospensione-e-interruzione-del-processo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpa-tutela-contro-l-inerzia-della-pubblica-amministrazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-appello-impugnazioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-appello-procedimento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-arbitrato-societario": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-arbitri": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-assegnazione-e-della-vendita-espropriazione-presso-terzi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-assenza-e-morte-presunta": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-assunzione-dei-mezzi-di-prova-in-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-attuazione-dei-provvedimenti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-competenza-per-materia-e-valore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-competenza-per-territorio-giudice": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-comunicazioni-e-delle-notificazioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-confessione-giudiziale-e-dell-interrogatorio-formale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-controversie-relative-ai-licenziamenti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-convenzione-d-arbitrato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-correzione-delle-sentenze-e-delle-ordinanze": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-decisione-della-causa": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-delega-delle-operazioni-di-vendita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-difensori": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-distribuzione-della-somma-ricavata-espropriazione-forzata-in-gener": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-distribuzione-della-somma-ricavata-espropriazione-immobiliare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-distribuzione-della-somma-ricavata-espropriazione-mobiliare-presso": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-esecuzione-forzata-di-obblighi-di-fare-e-di-non-fare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-esercizio-dell-azione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-esibizione-delle-prove": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-espropriazione-di-beni-indivisi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-estinzione-del-processo-sospensione-interruzione-ed-estinzione-del": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-giudizio-di-rinvio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-giuramento-istruzione-probatoria": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-giurisdizione-e-della-competenza-in-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-impugnazioni-arbitrato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-impugnazioni-in-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-impugnazioni-procedimento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-interruzione-del-processo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-intervento-dei-creditori-espropriazione-forzata-in-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-intervento-dei-creditori-espropriazione-immobiliare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-intervento-dei-creditori-espropriazione-mobiliare-presso-il-debito": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-intervento-di-terzi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-ispezioni-delle-riproduzioni-meccaniche-e-degli-esperimenti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-lodo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-misure-di-coercizione-indiretta": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-modificazioni-della-competenza-per-ragione-di-connessione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-norme-per-il-procedimento-in-materia-di-persone-minorenni-e-famigl": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-nullita-degli-atti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-opposizioni-in-materia-di-lavoro-di-previdenza-e-di-assistenza": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-ordini-di-protezione-contro-gli-abusi-familiari": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-parti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-pignoramento-espropriazione-forzata-in-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-pignoramento-espropriazione-immobiliare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-pignoramento-espropriazione-mobiliare-presso-il-debitore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-poteri-del-giudice": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-procedimenti-cautelari-in-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-procedimenti-collettivi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-procedimenti-di-denuncia-di-nuova-opera-e-di-danno-temuto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-procedimenti-di-interdizione-di-inabilitazione-e-di-nomina-di-ammi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-procedimenti-di-separazione-di-scioglimento-o-cessazione-degli-eff": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-procedimento-arbitrato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-procedimento-d-ingiunzione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-procedimento-davanti-al-giudice-di-pace": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-procedimento-davanti-al-tribunale-in-composizione-monocratica": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-procedimento-di-primo-grado": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-procedimento-disposizioni-comuni-al-giudizio-di-primo-grado": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-procedimento-e-dei-provvedimenti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-procedimento-in-contumacia": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-processo-di-liberazione-degli-immobili-dalle-ipoteche": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-prova-per-testimoni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-provvedimenti-d-urgenza": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-provvedimenti-impugnabili-e-dei-ricorsi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-querela-di-falso": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-riunione-dei-procedimenti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-scioglimento-di-comunioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-sequestro": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-sospensione-del-processo-sospensione-e-dell-estinzione-del-process": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-sospensione-del-processo-sospensione-interruzione-ed-estinzione-de": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-termini-atti-processuali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-trattazione-della-causa": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-vendita-con-incanto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-vendita-e-dell-assegnazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-vendita-senza-incanto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpc-violenza-domestica-o-di-genere": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-appello-impugnazioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-arresto-in-flagranza-e-fermo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-atti-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-atti-introduttivi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-chiusura-delle-indagini-preliminari": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-citazione-diretta-a-giudizio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-competenza-disposizione-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-competenza-per-connessione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-competenza-per-materia": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-competenza-per-territorio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-condizioni-di-procedibilita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-decisione-sulle-questioni-civili": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-dibattimento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-difensore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-documenti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-esecuzione-dei-provvedimenti-giurisdizionali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-estinzione-delle-misure": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-forma-ed-esecuzione-dei-provvedimenti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-giudicato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-giudice-dell-esecuzione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-giudizio-direttissimo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-giudizio-immediato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-impugnazioni-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-impugnazioni-misure-cautelari-reali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-imputato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-incidente-probatorio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-incompatibilita-astensione-e-ricusazione-del-giudice": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-intercettazioni-di-conversazioni-o-comunicazioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-investigazioni-difensive": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-istruzione-dibattimentale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-magistratura-di-sorveglianza": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-misure-cautelari-personali-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-misure-coercitive": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-misure-interdittive": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-notificazioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-notizia-di-reato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-nullita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-nuove-contestazioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-parte-civile-responsabile-civile-e-civilmente-obbligato-per-la-pen": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-perizia": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-perquisizioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-persona-offesa-dal-reato-soggetti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-procedimento-estradizione-per-l-estero": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-procedimento-per-decreto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-cpp-procedimento-ricorso-per-cassazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-revisione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-ricorso-per-cassazione-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-rimedi-per-l-esecuzione-delle-decisioni-della-corte-europea-dei-di": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-riparazione-per-l-ingiusta-detenzione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-sentenza-di-condanna": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-sentenza-di-proscioglimento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-sentenza-ricorso-per-cassazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-sequestri": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-sequestro-conservativo-misure-cautelari-reali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-sequestro-preventivo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-sospensione-del-procedimento-con-messa-alla-prova": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-termini-atti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-testimonianza": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-cpp-udienza-preliminare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-data-breach": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-decreto-ingiuntivo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-definizioni-agevolate": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-delibera-condominio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-deposito-cauzionale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-di-retribuzioni": {
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "giudice per valore e prescrizione senza Corte cost. 63/1966",
+   "stato": "frase inesatta fra le lacune corretta il 26/11/2026 e ricontrollata dal valutatore",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4,
+   "tipo": "istituto"
+  },
+  "ist-diffamazione-civile": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-differenze-retributive": {
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "prescrizione senza Corte cost. 63/1966",
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4,
+   "tipo": "istituto"
+  },
+  "ist-diffida-1454": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-diffida-messa-mora": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-disconoscimento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-divisione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-divorzio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs165-giurisdizione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs165-rapporto-di-lavoro": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs165-uffici-piante-organiche-mobilita-e-accessi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs206-altri-diritti-del-consumatore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs206-contratti-del-consumatore-in-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs206-contratti-di-fornitura-di-contenuto-digitale-e-di-servizi-digi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs206-contratti-di-multiproprieta-contratti-relativi-ai-prodotti-per": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs206-diritti-dei-consumatori-nei-contratti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs206-diritti-dei-consumatori-nei-contratti-disposizioni-generali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs206-informazioni-precontrattuali-per-il-consumatore-e-diritto-di-r": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs206-pratiche-commerciali-aggressive": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs206-pratiche-commerciali-ingannevoli": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs206-pratiche-commerciali-scorrette": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs206-responsabilita-per-danno-da-prodotti-difettosi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs206-riparazione-dei-beni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs206-risoluzione-extragiudiziale-delle-controversie": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs206-sicurezza-dei-prodotti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs28-disposizioni-sul-patrocinio-a-spese-dello-stato-nella-mediazion": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs28-procedimento-di-mediazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs285-guida-sotto-l-influenza-dell-alcool": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs285-illeciti-amministrativi-importanti-sanzioni-amministrative-pec": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs285-norme-di-comportamento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-amministrative-p": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-penali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs286-controllo-delle-frontiere-respingimento-ed-espulsione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs286-diritto-all-unita-familiare-e-tutela-dei-minori": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs286-disciplina-del-lavoro": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs286-disposizioni-di-carattere-umanitario": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs286-disposizioni-sull-integrazione-sociale-sulle-discriminazioni-e": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs546-forma-degli-atti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs546-giudice-tributario-e-suoi-ausiliari": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs546-i-procedimenti-cautelare-e-conciliativo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs546-il-ricorso-per-cassazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs546-introduzione-del-giudizio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs546-l-esame-preliminare-del-ricorso": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs546-l-esecuzione-delle-sentenze-delle-corti-di-giustizia-tributari": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs546-la-decisione-della-controversia": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs546-la-revocazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs546-la-trattazione-della-controversia": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs546-le-impugnazioni-in-generale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs546-parti-e-della-loro-rappresentanza-e-assistenza-in-giudizio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-dlgs546-sospensione-interruzione-ed-estinzione-del-processo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-esdebitazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-esecuzione-2932": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
   "ist-esecuzione-contro-pa": {
    "voto_prima_revisione": 4,
    "voto": 4,
    "errori_pericolosi_seconda_revisione": "giudice del pignoramento contro INPS e INAIL",
    "stato": "nessun errore pericoloso nella terza revisione",
    "voto_seconda_revisione": 2,
-   "voto_terza_revisione": 4
+   "voto_terza_revisione": 4,
+   "tipo": "istituto"
+  },
+  "ist-esecuzione-penale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-estratti-conto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-foro-consumatore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-garanzia-conformita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-giustizia-riparativa": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-impugnazione-delibere-societarie": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-ingiunzione-pagamento-europea": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-istruzione-preventiva": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-l392-disposizioni-finali-l-392-1978": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-l392-disposizioni-processuali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-diverso-da-quello-di": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-l431-contratti-di-locazione-stipulati-in-base-ad-accordi-definiti-in-s": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-l431-disposizioni-finali-l-431-1998": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-l431-esecuzione-dei-provvedimenti-di-rilascio-degli-immobili-adibiti-a": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-l431-locazione-di-immobili-adibiti-ad-uso-abitativo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
   },
   "ist-licenziamento": {
    "voto_prima_revisione": 4,
@@ -17,7 +2864,281 @@
    "errori_pericolosi_seconda_revisione": "Corte cost. 212/2020 e 111/2025 sull'art. 6 l. 604/1966",
    "stato": "nessun errore pericoloso nella terza revisione",
    "voto_seconda_revisione": 2,
-   "voto_terza_revisione": 4
+   "voto_terza_revisione": 4,
+   "tipo": "istituto"
+  },
+  "ist-liquidazione-controllata": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-lite-condominio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-mantenimento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-manutenzione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-mediazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-memorie-171ter": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-messa-alla-prova": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-mobbing": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-modifica-condizioni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-motivi-aggiunti": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-negatoria": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-negoziazione-assistita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-negoziazione-familiare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-negoziazione-sinistri": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-nullita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-nuova-opera": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-obblighi-fare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-opposizione-archiviazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-opposizione-atti-esecutivi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-opposizione-convalida": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-opposizione-di": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-opposizione-esecuzione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-opposizione-tardiva-di": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-opposizione-terzo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-opposizione-terzo-esecuzione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-ordinanza-ingiunzione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-ordini-protezione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-ottemperanza": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-parere": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-parte-civile": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-patteggiamento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-permesso-soggiorno": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-petizione-eredita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-pignoramento-immobiliare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-pignoramento-mobiliare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-pignoramento-terzi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-pratiche-scorrette": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-precetto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-privacy-controllo-a-distanza-lavoro-agile-e-telelavoro": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-privacy-disposizioni-in-materia-di-diritti-dell-interessato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-privacy-giornalismo-liberta-di-informazione-e-di-espressione-profili-g": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-privacy-illeciti-penali": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-privacy-principi": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-privacy-servizi-di-comunicazione-elettronica": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-privacy-tutela-giurisdizionale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-procedibilita-locazione": {
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "",
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 4,
+   "voto_terza_revisione": 4,
+   "tipo": "istituto"
+  },
+  "ist-protezione-internazionale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-provvisoria-esecuzione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-querela": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-rateizzazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-recesso-conduttore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-recesso-consumatore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-recesso-contratto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-recesso-socio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-reclamo-cautelare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-reclamo-garante": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-reclamo-mediazione-tributaria": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-regolamento-competenza": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-regolamento-confini": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-reintegrazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-remissione-querela": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-rescissione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-responsabilita-amministratori": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-responsabilita-medica": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-revoca-amministratore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-revocazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-ricerca-beni": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
   },
   "ist-ricorso-414": {
    "voto_prima_revisione": 4,
@@ -25,15 +3146,8 @@
    "errori_pericolosi_seconda_revisione": "art. 6 l. 604/1966 e prescrizione senza Corte cost. 63/1966",
    "stato": "nessun errore pericoloso nella terza revisione",
    "voto_seconda_revisione": 2,
-   "voto_terza_revisione": 4
-  },
-  "ist-sfratto-finita-locazione": {
-   "voto_prima_revisione": 4,
-   "voto": 4,
-   "errori_pericolosi_seconda_revisione": "disdetta di alberghi e teatri",
-   "stato": "nessun errore pericoloso nella terza revisione",
-   "voto_seconda_revisione": 2,
-   "voto_terza_revisione": 4
+   "voto_terza_revisione": 4,
+   "tipo": "istituto"
   },
   "ist-ricorso-442": {
    "voto_prima_revisione": 4,
@@ -42,15 +3156,20 @@
    "stato": "errore attenuato della terza revisione corretto il 26/11/2026 e ricontrollato dal valutatore",
    "voto_seconda_revisione": 4,
    "voto_terza_revisione": 2,
-   "voto_dopo_rilettura": 4
+   "voto_dopo_rilettura": 4,
+   "tipo": "istituto"
   },
-  "ist-carta-docente": {
-   "voto_prima_revisione": 4,
-   "voto": 4,
-   "errori_pericolosi_seconda_revisione": "«L'articolo non si applica» riferito all'art. 1 l. 107/2015",
-   "stato": "nessun errore pericoloso nella terza revisione",
-   "voto_seconda_revisione": 2,
-   "voto_terza_revisione": 4
+  "ist-ricorso-700": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-ricorso-amministrativo-inps": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-ricorso-annullamento-ue": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
   },
   "ist-ricorso-dipendente-pubblico": {
    "voto_prima_revisione": 4,
@@ -58,32 +3177,174 @@
    "errori_pericolosi_seconda_revisione": "",
    "stato": "nessun errore pericoloso nella terza revisione",
    "voto_seconda_revisione": 4,
-   "voto_terza_revisione": 4
+   "voto_terza_revisione": 4,
+   "tipo": "istituto"
   },
-  "ist-differenze-retributive": {
+  "ist-ricorso-gdp-cds": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-ricorso-giudice-privacy": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-ricorso-prefetto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-ricorso-straordinario": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-ricorso-tar": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-ricorso-tributario": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-riduzione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-riesame": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-rilascio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-rimessione-termini": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-rinuncia-eredita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-rinvio-pregiudiziale-ue": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-risarcimento-contrattuale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-risoluzione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-ristrutturazione-consumatore": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-rito-semplificato": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-separazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-sequestro": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-sequestro-ante-causam": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-sfratto-finita-locazione": {
    "voto_prima_revisione": 4,
    "voto": 4,
-   "errori_pericolosi_seconda_revisione": "prescrizione senza Corte cost. 63/1966",
+   "errori_pericolosi_seconda_revisione": "disdetta di alberghi e teatri",
    "stato": "nessun errore pericoloso nella terza revisione",
    "voto_seconda_revisione": 2,
-   "voto_terza_revisione": 4
+   "voto_terza_revisione": 4,
+   "tipo": "istituto"
   },
-  "ist-di-retribuzioni": {
-   "voto_prima_revisione": 4,
-   "voto": 4,
-   "errori_pericolosi_seconda_revisione": "giudice per valore e prescrizione senza Corte cost. 63/1966",
-   "stato": "frase inesatta fra le lacune corretta il 26/11/2026 e ricontrollata dal valutatore",
-   "voto_seconda_revisione": 2,
-   "voto_terza_revisione": 4
+  "ist-sfratto-morosita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
   },
-  "ist-procedibilita-locazione": {
-   "voto_prima_revisione": 4,
-   "voto": 4,
-   "errori_pericolosi_seconda_revisione": "",
-   "stato": "nessun errore pericoloso nella terza revisione",
-   "voto_seconda_revisione": 4,
-   "voto_terza_revisione": 4
+  "ist-silenzio": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-sinistro-stradale": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-sospensione-tributaria": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-sospensiva": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-tfr": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-transazione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-tub-assegni-circolari-e-decreto-ingiuntivo": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-tub-credito-ai-consumatori": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-tub-credito-fondiario-e-alle-opere-pubbliche": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-tub-credito-immobiliare-ai-consumatori": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-tub-operazioni-e-servizi-bancari-e-finanziari": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-tub-servizi-di-pagamento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-tuf-diritti-dei-soci": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-tuf-disciplina-dell-offerta-fuori-sede-e-della-vigilanza-sui-consulent": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-tuf-svolgimento-dei-servizi-e-delle-attivita": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-tuf-tutela-degli-investitori": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "pagina_di_norma"
+  },
+  "ist-usucapione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-usura": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-vizi-appalto": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
   }
  },
- "stato": "Rilettura del valutatore dopo la terza revisione (26/11/2026): le 10 schede sono a voto 4, senza errori pericolosi; le correzioni sono state ricontrollate. Il rilascio resta con la dicitura «Da verificare da parte dell'avvocato» e solo in locale fino al via dell'avvocato."
+ "escluse": {}
 }

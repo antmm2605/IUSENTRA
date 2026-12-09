@@ -451,27 +451,61 @@ def test_giurisprudenza_solo_principi_di_diritto_legati_all_atto(monkeypatch):
 
 
 def test_rilascio_graduale_solo_schede_indicate_con_dicitura(monkeypatch):
-    """Revisione giuridica, punto 5: all'avvocato e a Lex solo le schede del primo rilascio, con la dicitura."""
+    """Rilascio per controlli di qualità (decisione del 09/12/2026): all'avvocato e a Lex le schede che superano i
+    controlli, tutte con la dicitura; le escluse sono elencate con il motivo."""
     monkeypatch.setenv("IUSENTRA_CONOSCENZA_RILASCIO", "graduale")
-    elenco = consultazione.rilascio()["schede"]
+    r = consultazione.rilascio()
+    elenco = r["schede"]
     visibili = consultazione.visibili()
     assert visibili and {s["id"] for s in visibili} <= set(elenco)
     assert all(s["rilascio"]["dicitura"] == "Da verificare da parte dell'avvocato" for s in visibili)
-    # Solo istituti veri, costruiti su regole di Lex, con voto da 4 in su nella revisione, nelle materie dello studio.
-    assert all(s.get("tipo") != "pagina_di_norma" and s["regole"] for s in visibili)
-    assert all(v["voto_prima_revisione"] >= 4 for v in elenco.values())
-    # Il file dice il vero: voto dell'ultima revisione, errore trovato, e che le correzioni vanno ricontrollate.
-    assert all(v["voto"] == 4 for v in elenco.values()) and "senza errori pericolosi" in consultazione.rilascio()["stato"]
-    assert {s["materia"] for s in visibili} <= {"pubblico impiego", "lavoro", "previdenza", "esecuzione contro la PA", "locazioni"}
+    # Ogni scheda attiva è esposta o esclusa con il motivo: nessuna sparisce in silenzio.
+    attive = {s["id"] for s in consultazione.schede()}
+    assert attive == set(elenco) | set(r["escluse"])
+    assert all(x["motivi"] for x in r["escluse"].values())
+    # Le dieci schede della prima revisione giuridica conservano voti e note.
+    assert elenco["ist-licenziamento"]["voto"] == 4 and "senza" not in elenco["ist-licenziamento"].get("motivi", "")
     assert consultazione.scheda_visibile("ist-esecuzione-contro-pa")["rilascio"]["dicitura"]
-    fuori = next(s["id"] for s in consultazione.schede() if s["id"] not in elenco)
-    assert consultazione.scheda(fuori) and consultazione.scheda_visibile(fuori) is None
+    # Tutte le materie hanno schede visibili, comprese quelle che il collaudo in chat aveva trovato scoperte.
+    materie = {s["materia"] for s in visibili}
+    for m in ("civile ordinario", "famiglia e minori", "successioni", "diritti reali e condominio", "penale",
+              "amministrativo", "tributario", "crisi d'impresa e sovraindebitamento", "consumatori", "esecuzione",
+              "circolazione stradale", "immigrazione", "privacy", "diritto dell'Unione europea"):
+        assert m in materie, m
     catalogo = consultazione.catalogo()
-    assert catalogo["totale"] == len(visibili) and catalogo["rilascio"]["schede_in_archivio"] > catalogo["totale"]
-    assert all(r["id"] in elenco for r in consultazione.cerca("ricorso"))
-    assert consultazione.scheda_per_regola("pen_abbreviato") is None   # Lex non consulta schede fuori dal rilascio
+    assert catalogo["totale"] == len(visibili) and catalogo["rilascio"]["schede_in_archivio"] >= catalogo["totale"]
+    assert all(x["id"] in elenco for x in consultazione.cerca("ricorso"))
+    assert consultazione.scheda_per_regola("pen_abbreviato")["id"] == "ist-abbreviato"
     monkeypatch.setenv("IUSENTRA_CONOSCENZA_RILASCIO", "completo")       # revisione interna: tutte
     assert len(consultazione.visibili()) == len(consultazione.schede()) and consultazione.catalogo()["rilascio"] is None
+
+
+def test_rilascio_esclude_con_motivo_le_schede_che_non_superano_i_controlli():
+    from lex.conoscenza import rilascio
+
+    base = {"id": "ist-x", "stato_ciclo": "attiva", "errori_segnalati": [],
+            "fonti": [{"tipo": "norma", "citazione": "art. 1 c.c.", "stato": "vigente", "vigente": True}]}
+    ok = lambda s: {"stato": "verificata", "motivi": []}  # noqa: E731
+    assert rilascio.motivi_esclusione(base, segnalazioni=[], stato=ok) == []
+    senza = {**base, "fonti": [{"tipo": "norma", "citazione": "art. 2 c.c.", "stato": "abrogata", "vigente": False,
+                                "stato_biblioteca": "abrogata"}]}
+    motivi = rilascio.motivi_esclusione(senza, segnalazioni=[], stato=ok)
+    assert any("nessuna norma con testo vigente" in m for m in motivi) and any("abrogata" in m for m in motivi)
+    errore = {**base, "errori_segnalati": [{"stato": "corretto_da_ricontrollare"}]}
+    assert rilascio.motivi_esclusione(errore, segnalazioni=[], stato=ok)
+    lint = [{"categoria": "collegamento_rotto", "descrizione": "regola sparita"}]
+    assert "collegamento rotto" in rilascio.motivi_esclusione(base, segnalazioni=lint, stato=ok)[0]
+    cambiata = lambda s: {"stato": "da_riesaminare", "motivi": ["fonte cambiata dopo la revisione 3: cc:1"]}  # noqa: E731
+    assert rilascio.motivi_esclusione(base, segnalazioni=[], stato=cambiata) == ["fonte cambiata dopo la revisione 3: cc:1"]
+
+
+def test_rilascio_dichiarato_coincide_con_i_controlli_di_oggi():
+    """Il file del rilascio è aggiornato: ricalcolato oggi dà le stesse schede esposte ed escluse."""
+    from lex.conoscenza import deposito, rilascio
+
+    oggi = rilascio.calcola(precedente=deposito.rilascio_dichiarato())
+    dichiarato = deposito.rilascio_dichiarato()
+    assert set(oggi["schede"]) == set(dichiarato["schede"]) and set(oggi["escluse"]) == set(dichiarato["escluse"])
 
 
 def test_campione_pubblico_impiego_lavoro_locazioni():
@@ -799,8 +833,11 @@ def test_presentazione_delle_schede_del_rilascio(monkeypatch):
         pagina = deposito.pagina_scheda(consultazione.scheda(s["id"]))
         assert "Da verificare da parte dell'avvocato" in pagina.split("**Sintesi.**")[0] and "## Prassi" not in pagina
         assert "da completare]" not in pagina
-    fuori = deposito.pagina_scheda(consultazione.scheda("ist-tfr"))
-    assert "Da verificare da parte dell'avvocato" not in fuori
+    # Chi non è stato riletto da un giurista lo dice; le schede della revisione giuridica conservano la loro nota.
+    non_riletta = deposito.pagina_scheda(consultazione.scheda("ist-tfr"))
+    assert "non ancora riletta da un giurista" in non_riletta.split("**Sintesi.**")[0]
+    riletta = deposito.pagina_scheda(consultazione.scheda("ist-licenziamento"))
+    assert "corretta dopo la revisione giuridica" in riletta.split("**Sintesi.**")[0]
     assert not any("da completare]" in v["testo"] for s in consultazione.schede() for z in s["sezioni"].values() for v in z["voci"])
     termini = _voci("ist-ricorso-442", "termini")
     assert termini[0].startswith("Decadenza:") and not any(t.startswith("Decadenza:") for t in _voci("ist-ricorso-442", "rimedi"))

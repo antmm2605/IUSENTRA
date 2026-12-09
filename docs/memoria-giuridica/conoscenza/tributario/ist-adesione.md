@@ -1,7 +1,9 @@
 # Accertamento con adesione
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-adesione` · materia: tributario · revisione 9 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di accertamento con adesione prima dell'impugnazione.
 
@@ -42,10 +44,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- In tale ipotesi i termini per impugnare l’avviso di accertamento si calcolano comunque in 150 giorni dalla data di notifica dell’accertamento? 9   Risposta La presentazione dell’istanza ai sensi dell’art. 6 del decreto legislativo n. 218 del 1997 produce, in via preliminare, la sospensione del termine di impugnazione per un periodo di 90 giorni. Il mancato perfezionamento della definizione ai sensi dell’art. — _Agenzia delle Entrate, circolare n. 1 del 15/02/2013_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- itenga di emettere per cercare comunque la condivisione del contribue nte in sede di contraddittorio (in tal caso, infatti, la definizione può avvenire solo secondo le ordinarie modalità). Va da sé che il contribuente, qualora lo ritenga opportuno, può presentare istanza per la formulazione della proposta di accertamento con adesione ai sensi dell’art. 6, comma 1 del decreto legislativo n. 218 del 1997, secondo le ordinarie m odalità e con le agevolazioni previste dall’art. — _Agenzia delle Entrate, circolare n. 4 del 16/02/2009_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «trib_adesione»

@@ -1,7 +1,9 @@
 # Appello nel rito del lavoro (art. 434)
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-appello-lavoro` · materia: lavoro · revisione 16 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso in appello alla corte d'appello in funzione di giudice del lavoro.
 
@@ -43,9 +45,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Al riguardo, ha osservato che il d.lgs. n. 150/2011, artt. 1, 2, 6 e 7,assoggettava le opposizioni a sanzioni amministrative al rito del lavoro,senza disciplinare la competenza in appello, ed escludeva l’applicazionedell’art. 433 c.p.c.; che il foro erariale non era applicabile, poiché, nelleopposizioni a sanzioni amministrative, permaneva l’esigenza di prossimitàterritoriale, confermata dalla disciplina speciale e dalla giurisprudenza dilegittimità, come confermato da varie pronunce di questa Corte (Cass.,S.U., n. 23285/2010, Cass. n. 4426/2018, n. 5249/2018, n. 10677/2020,n. 5077/2022 e n. 16355/2025), dalle quali emergeva la competenza deltribunale del luogo in cui aveva sede il Giudice di pace che avevapronunciato la sentenza appellata; e che l’art. 341 c.p.c. configurava unacompetenza funzionale e inderogabile, rilevabile d’ufficio, anche alla lucedi Cass. n. 4875/1999 e S.U. n. 23594/2010. — _Corte di Cassazione — civile, sez. 2, n. 28409/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 - In proposito, questa Corte ha statuito che la sospensionestraordinaria dei termini di impugnazione, prevista dall'art. 6, comma 11,del d.l. n. 119/2018 (conv., con modif., dalla legge n. 136/2018),comporta il cumulo del termine di cui all'art. 327 c.p.c. - ove lo stessoscada, computata anche la sospensione feriale prevista dall'art. 1 dellalegge n. 742/1969, nel periodo compreso tra il 24/10/2018 e il31/07/2019 - con l'ulteriore termine di nove mesi stabilito dalla citatadisposizione, non ricorrendo in tal caso una sovrapposizione cronologicadei rispettivi periodi di sospensione (Cass. 13/02/2026, n. 3210). — _Corte di Cassazione — civile, sez. 5, n. 29351/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «appello_lavoro»

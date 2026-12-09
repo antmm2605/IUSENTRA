@@ -1,7 +1,9 @@
 # Previdenza e assistenza
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-cc-previdenza-e-dell-assistenza` · materia: lavoro · revisione 9 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2114 c.c., art. 2115 c.c., art. 2116 c.c., art. 2117 c.c..
 
@@ -39,14 +41,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- l’art. 2115 c.c.), nelle tempistiche previste per il personale in servizio; ai fini delle prestazioni di fine servizio, gli obblighi di iscrizione e di contribuzione dipendono non solo dalla Cassa che ha erogato il trattamento di fine servizio (Fondo Enpas, per l’indennità di buonuscita, e Fondo Inadel, per l’indennità premio di servizio), ma anche dalla circostan — _INPS, circolare n. 30 del 30/01/2025_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- l’art. 2115 c.c.), alle Casse e ai Fondi ai quali risulta iscritto lo stesso al momento del collocamento fuori ruolo, per tutto il periodo in cui il dipendente permane in tale collocamento, fermo restando l’obbligo del lavoratore al versamento della ritenuta a proprio carico al datore di lavoro. Si evidenzia che i lavoratori in regime di TFR non sono tenuti ad alc — _INPS, circolare n. 7 del 14/01/2022_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- quindi luogo ad un aumento di anzianità, ma solo ad un incremento della retribuzione pensionabile. La contribuzione aggiuntiva, sebbene normativamente disciplinata (presupposti necessari, termini entro i quali esercitare la facoltà, importo della contribuzione da versare, ecc.), non ha carattere di indisponibilità ed irrinunciabilità ai sensi dell’articolo 2115 c.c., in quanto è facoltativa ex lege e ha la sua fonte nell’accordo tra l’Organizzazione sindacale e il beneficiario della contribuzione, tra i quali sussiste un solo rapporto fiduciario e non di lavoro. — _INPS, circolare n. 129 del 04/10/2019_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- ncarico di ricerca. La denuncia è inviata tramite il flusso Uniemens; i dati del flusso telematico possono essere inviati anche tramite l’apposita funzione “Comunicazione bidirezionale” del Cassetto previdenziale per i committenti della Gestione Separata. Si ricorda che per gli iscritti alla Gestione separata non operano le disposizioni di cui all'articolo 2116 del codice civile (c.d. — _INPS, circolare n. 142 del 12/11/2025_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- 350 (che adempiono direttamente gli obblighi informativi e contributivi), si applica il principio di automaticità delle prestazioni, disciplinato dall’articolo 2116 del codice civile. L’articolo 2, comma 1, lettera d), del decreto legislativo n. — _INPS, circolare n. 101 del 13/06/2025_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- automaticità delle prestazioni ai sensi dell’articolo 2116 del codice civile. 3. — _INPS, circolare n. 69 del 25/03/2025_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno

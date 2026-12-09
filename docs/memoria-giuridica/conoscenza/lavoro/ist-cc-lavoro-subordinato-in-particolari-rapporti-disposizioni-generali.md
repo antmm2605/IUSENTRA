@@ -1,7 +1,9 @@
 # Lavoro subordinato in particolari rapporti: disposizioni generali
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-cc-lavoro-subordinato-in-particolari-rapporti-disposizioni-generali` · materia: lavoro · revisione 8 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2239 c.c..
 
@@ -36,9 +38,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Tale disciplina trova la sua integrazione negli usi e nelle convenzioni, in quanto piu' favorevoli al lavoratore (art. 2240 Codice civile), ma non esclude, il ricorso alle norme relative al rapporto di lavoro in impresa, in quanto compatibili con la specialita' del rapporto di lavoro domestico, ai sensi dell'art. 2239 del Codice civile. — _Corte costituzionale, n. 135/1969_ (massima: fatti e motivazione della decisione non letti)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno

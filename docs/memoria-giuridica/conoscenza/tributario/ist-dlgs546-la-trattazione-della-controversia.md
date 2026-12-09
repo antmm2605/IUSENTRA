@@ -1,7 +1,9 @@
 # La trattazione della controversia
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-dlgs546-la-trattazione-della-controversia` · materia: tributario · revisione 8 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 30 d.lgs. 546/1992, art. 31 d.lgs. 546/1992, art. 32 d.lgs. 546/1992, art. 33 d.lgs. 546/1992.
 
@@ -52,9 +54,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Secondo la giurisprudenza di questa Corte «Nel processotributario, la comunicazione della data di udienza, ai sensi dell'art.31 del d.lgs n. 546 del 1992, applicabile anche ai giudizi di appelloin relazione al richiamo operato dall'art. 61 del medesimo decreto,adempie ad un'essenziale funzione di garanzia del diritto di difesa e4 di 6 del principio del contraddittorio, sicché l'omessa comDautan ipcuabzbiolincaez aiolnlee 06/11/2026parti, almeno trenta giorni prima, dell'avviso di fissazionedell'udienza di discussione, determina la nullità della decisionecomunque pronunciata» (Cass. n. 13837 del 2020; Cass. n. 18279del 11/07/2018; Cass. n. 1786 del 29/01/2016; Cass. n. 11487 del14/05/2013). — _Corte di Cassazione — civile, sez. 5, n. 28561/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 - In ragione dell’equivalenza posta dalla norma emergenziale tra udienza didiscussione e trattazione scritta, deve essere richiamato l’orientamentodella prevalente giurisprudenza di questa Corte secondo cui, in tema dicontenzioso tributario, la trattazione del ricorso in camera di consiglioinvece che alla pubblica udienza, in presenza di un'istanza di una delle partiai sensi dell'art. 33 del d.lgs. n. 546 del 1992, integra una nullitàprocessuale che travolge la successiva sentenza per violazione del diritto didifesa (Cass. n. 19579 del 2018; Cass. n. 3559 del 2010; Cass. n. 10678 del 2009; Cass. n. 14380 del 2007; Cass. n. 20852 del 2005; Cass. n.10099 del 2001; Cass. n. 5643 del 2001; Cass. n. 5986 del 2001).5.3. — _Corte di Cassazione — civile, sez. 5, n. 25199/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 - E' manifestamente infondata, con riferimento agli artt. 24, comma secondo, 53, comma primo, e 101, comma primo, Cost., la questione di legittimita' costituzionale dell'art. 33, comma 1, d.lgs. 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. 30 della legge 30 dicembre 1991, n. 413), "laddove subordina la pubblicita' dell'udienza in cui si svolge la trattazione della causa alla previa tempestiva istanza di almeno una delle parti", in quanto identica questione e' stata gia' dichiarata non fondata con sentenza n. 141 del 1998 e non sono stati dedotti profili nuovi o diversi che possano indurre la Corte ad un riesame della medesima. - S. n. 141/1998. red.: S. Di Palma — _Corte costituzionale, n. 260/1998_ (massima: fatti e motivazione della decisione non letti)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno

@@ -65231,3 +65231,24 @@ rinominate: 0
 invariate: 776
 ritirate: 0
 schede: 781
+
+## [2026-12-09T11:16:50+01:00] generazione | Rinvio pregiudiziale alla Corte di giustizia dell'Unione europea
+event_id: a33474fd17561bddd8e3
+scheda: ist-rinvio-pregiudiziale-ue
+status: completato
+revision: 1
+fonti: 1
+
+## [2026-12-09T11:16:50+01:00] generazione | Ricorso di annullamento di un atto dell'Unione (art. 263 TFUE)
+event_id: 89c2ab12e49eb2a95552
+scheda: ist-ricorso-annullamento-ue
+status: completato
+revision: 1
+fonti: 4
+
+## [2026-12-09T11:16:50+01:00] generazione | Ingiunzione di pagamento europea (reg. CE 1896/2006)
+event_id: c7e549cca75eff3efe2d
+scheda: ist-ingiunzione-pagamento-europea
+status: completato
+revision: 1
+fonti: 3

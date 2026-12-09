@@ -1,7 +1,9 @@
 # TFR (trattamento di fine rapporto)
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-tfr` · materia: lavoro · revisione 29 · ultimo controllo 28/11/2026 19:00
-- Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida, poi decreto ingiuntivo o ricorso al giudice del lavoro; con datore insolvente domanda al Fondo di garanzia INPS; Tribunale in funzione di giudice del lavoro.
 
@@ -67,12 +69,6 @@
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- 252/2005, con particolare riferimento alla facoltà di rinunciare all'adesione automatica alla previdenza complementare, di individuare una diversa forma pensionistica complementare cui conferire il TFR maturando o di mantenere il TFR secondo il regime di cui all'articolo 2120 del codice civile, nonché di acquisire le dichiarazioni dei lavoratori non di prima assunzione in ordine alle pregresse scelte di previdenza complementare e all'eventuale individuazione della forma pensionistica complementare cui destinare il TFR maturando. Tale modulo costituisce inoltre lo strumento mediante il quale il datore di lavoro assolve gli obblighi infor — _INPS, messaggio n. 3021 del 29/09/2026_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- zione, alla contribuzione datoriale che può esserne effettivamente oggetto. Si ricorda, in particolare, che non sono oggetto di sgravio le seguenti contribuzioni: - i premi e i contributi dovuti all’INAIL; - il contributo, ove dovuto, al Fondo per l’erogazione ai lavoratori dipendenti del settore privato dei trattamenti di fine rapporto di cui all’articolo 2120 del codice civile di cui all’articolo 1, comma 755, della legge 27 dicembre 2006, n. — _INPS, circolare n. 82 del 29/07/2026_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- 9 del 19 gennaio 2017). Si rammenta altresì che per i datori di lavoro tenuti al versamento al “Fondo per l'erogazione ai lavoratori dipendenti del settore privato dei trattamenti di fine rapporto di cui all'articolo 2120 del codice civile” di cui all’articolo 1, commi 755 e 756, della legge 27 dicembre 2006, n. — _INPS, messaggio n. 2418 del 20/07/2026_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- della prestazione, su richiesta del datore di lavoro, il Fondo di Tesoreria provvede all’erogazione diretta ai lavoratori della quota di TFR di sua competenza. Il diritto al TFR matura anno per anno, ma è esigibile solo al termine del rapporto di lavoro[31]. In via generale, il diritto al TFR è assoggettato al termine di prescrizione quinquennale (art. 2948 c.c.) che decorre dalla data di cessazione del rapporto di lavoro; quando è riconosciuto da provvedimento giurisdizionale passato in giudicato, invece, si prescrive in dieci anni (art 2953 c.c.). Quanto ai crediti di lavoro, si rinvia al successivo paragrafo 9 per l’individuazione delle retribuzioni che possono essere corrisposte dal Fondo di garanzia. — _INPS, circolare n. 70 del 26/07/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «crediti_lavoro»

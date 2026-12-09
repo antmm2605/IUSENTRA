@@ -1,7 +1,9 @@
 # Lavoro autonomo: disposizioni generali
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-cc-lavoro-autonomo-disposizioni-generali` · materia: lavoro · revisione 9 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2222 c.c., art. 2223 c.c., art. 2224 c.c., art. 2225 c.c..
 
@@ -44,11 +46,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Esso costituisce, infatti, un'area residuale del lavoro autonomo, riconducibile alla definizione contenuta nell'art. 2222 cod. civ. — _Corte costituzionale, n. 234/2022_ (massima: fatti e motivazione della decisione non letti)
 - Tale condotta ha impedito alprestatore d’opera di completare i lavori pattuiti o di cor- reggere eventuali difformità, conformemente all’art. 2224 c.c. e alla costante giurisprudenza di legittimità e merito, che impone al com- mittente di attendere l’ultimazione dell’opera per avanzare contesta- zioni. — _Corte di Cassazione — civile, sez. 2, n. 33649/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- l titolare di APE sociale, il cui accesso al beneficio viene certificato nel 2024, decade dall’indennità ove: - svolga attività di lavoro dipendente o autonomo; - svolga lavoro autonomo occasionale da cui derivino redditi superiori al limite di 5.000 euro lordi annui. Si specifica, al riguardo, che il lavoratore autonomo occasionale, ai sensi dell’articolo 2222 del codice civile, è colui il quale si obbliga a compiere verso un corrispettivo un’opera o un servizio, con lavoro prevalentemente proprio, senza vincolo di subordinazione e senza alcun coordinamento con il committente; l’esercizio dell’attività, peraltro, deve essere del tutto occasionale, senza i requisiti dell’abitualità e della professionalità (cfr. — _INPS, circolare n. 35 del 20/02/2024_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- 36/2021 in materia di tutele previdenziali, la normativa si riferisce sia ai soggetti di cui all’articolo 2222 del codice civile, per i quali è possibile attivare un rapporto di lavoro autonomo occasionale, sia al Contratto di prestazioni occasionali di cui all’articolo 54-bis del decreto-legge 24 aprile 2017, n. — _INPS, circolare n. 88 del 31/10/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- avorativa per almeno trenta giornate nel periodo compreso tra il 1° gennaio 2019 e il 31 dicembre 2022; 3) lavoratori autonomi non iscritti ad altre forme previdenziali obbligatorie che nel periodo compreso tra il 1° gennaio 2019 e il 31 dicembre 2022 siano stati titolari di contratti autonomi occasionali riconducibili alle disposizioni di cui all'articolo 2222 del codice civile. I lavoratori sopra elencati, per accedere all’indennità onnicomprensiva in oggetto, devono essere stati impiegati dai soggetti di cui all’articolo 1, comma 4, del decreto-legge n. — _INPS, circolare n. 83 del 03/10/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno

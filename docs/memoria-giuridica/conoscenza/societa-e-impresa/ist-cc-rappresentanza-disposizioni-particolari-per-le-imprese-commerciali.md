@@ -1,7 +1,9 @@
 # Rappresentanza (disposizioni particolari per le imprese commerciali)
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-cc-rappresentanza-disposizioni-particolari-per-le-imprese-commerciali` · materia: società e impresa · revisione 7 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2203 c.c., art. 2204 c.c., art. 2205 c.c., art. 2206 c.c..
 

@@ -1,7 +1,9 @@
 # La revocazione
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-dlgs546-la-revocazione` · materia: tributario · revisione 6 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 64 d.lgs. 546/1992, art. 65 d.lgs. 546/1992, art. 66 d.lgs. 546/1992, art. 67 d.lgs. 546/1992.
 
@@ -46,9 +48,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Al riguardo, va ribadito che, nel processo tributario,l'impugnazione per revocazione per i motivi previsti dai nn. 4 e 5dell'art. 395 c.p.c. - anche nel regime anteriore all'entrata in vigoredell'art. 9, comma 1, lett. cc), del d.lgs. n. 156 del 2015, che hamodificato l'art. 64, comma 1, del d.lgs. n. 546 del 1992 - èammissibile nei confronti delle sentenze d'appello avverso le qualisia stato già proposto ricorso per cassazione o sia pendente iltermine per proporlo, poiché nel giudizio di cassazione non sonoammessi nuovi accertamenti di fatto, né rivalutazioni del giudiziosul fatto compiuto dal giudice d'appello (Cass. n. 14893/2022). — _Corte di Cassazione — civile, sez. 5, n. 28911/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 - L'art. 66 dispone che davanti alla Commissione tributaria adita per la revocazione si osservano le norme stabilite per il procedimento davanti ad essa, salvo che non siano derogate dalle norme della Sezione IV dello stesso d.lgs. n. 546 del 1992, che disciplina il giudizio di revocazione (art. 66 d.lgs. n. 546/1992); pertanto, analogamente a quanto è previsto per il * giudizio in appello, deve ritenersi che la segreteria debba acquisire d'ufficio il fascicolo della Commissione tributaria contenente la copia autentica della sentenza di cui si chiede la revocazione. — _Corte di Cassazione — civile, sez. 6, n. 32494/2021_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno

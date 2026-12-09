@@ -1,7 +1,9 @@
 # Lavoro domestico
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-cc-lavoro-domestico` · materia: lavoro · revisione 9 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2240 c.c., art. 2241 c.c., art. 2242 c.c., art. 2243 c.c..
 
@@ -46,9 +48,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - All’interno del codice civile, invero, l'espressione «prestazione di servizi»,si rinviene ad esempio nella disciplina del lavoro domestico (art. 2240 cod. civ.) ed è altresì richiamata nella definizione del contratto d'opera (compimento di un servizio, art. 2222 cod. civ.), in alternativa al compimento di un'opera; ugualmente, nella definizione dell'appalto (art. 1655 cod. civ.), l'oggetto del contratto è descritto come compimento di un'opera o di un servizio, ma deve ritenersi, in adesione alla prevalente dottrina, che l'espressione prestazione di servizi nella norma in esame sia stata usata dal legislatore in senso non tecnico e stia ad indicare tutte le prestazioni di fare (e, quindi, anche di non fare) che trovano il loro corrispettivo in un pagamento, così che nella stessa espressione va compresa la generalità dei contratti (tra "imprese") caratterizzati da un pagamento in denaro quale corrispettivo di prestazioni della più varia natura (di dare, di consegnare, di fare, di non fare, etc.). — _Corte di Cassazione — civile, sez. 2, n. 1265/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 - Tale disciplina trova la sua integrazione negli usi e nelle convenzioni, in quanto piu' favorevoli al lavoratore (art. 2240 Codice civile), ma non esclude, il ricorso alle norme relative al rapporto di lavoro in impresa, in quanto compatibili con la specialita' del rapporto di lavoro domestico, ai sensi dell'art. 2239 del Codice civile. — _Corte costituzionale, n. 135/1969_ (massima: fatti e motivazione della decisione non letti)
 - Anche quando venga dichiarata l'illegittimita' costituzionale di una disposizione di legge che enuncia un dato principio in linea generale, non si puo' non provvedere separatamente in ordine alle altre disposizioni di legge che, pur se applicative di quel principio, abbiano nel sistema una propria individualita' ed una propria giuridica esistenza (applicazione in tema di questione concernente l'art. 2243 c.c. in relazione alla gia' risolta questione in tema di art. 2109 c.c.). — _Corte costituzionale, n. 16/1969_ (massima: fatti e motivazione della decisione non letti)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- successive modificazioni; ai contratti di lavoro domestico. Detta esclusione non riguarda i rapporti di lavoro domestico a tempo determinato in somministrazione, essendo tali fattispecie disciplinate dalle norme sulla somministrazione di lavoro e non da quelle relative ai rapporti di lavoro domestico stipulato in modo diretto dal datore di lavoro (art. 2240 c.c.). Sono altresì esclusi dall’obbligo contributivo in argomento: i rapporti a tempo determinato degli operai agricoli, per effetto delle previsioni dell’articolo 2, comma 3, della legge n. — _INPS, circolare n. 91 del 04/08/2020_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno

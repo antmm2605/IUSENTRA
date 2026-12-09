@@ -1,7 +1,9 @@
 # Definizioni agevolate (rottamazione)
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-definizioni-agevolate` · materia: tributario · revisione 12 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di adesione all'agente della riscossione e pagamento in unica soluzione o a rate.
 
@@ -43,14 +45,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- Si applicano, in quanto compatibili, le disposizioni di cui all’articolo 19 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602. — _Agenzia delle Entrate, circolare n. 5 del 16/07/2026_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- 6 in commento e quella della dilazione di cui all’art. 19 del D. P.R. n. 602 del 1973 si rinvia alle indicazioni contenute nel paragrafo 5. 14 Fatti salvi i fermi amministrativi di beni mobili registrati e le ipoteche già iscritti alla data di presentazione della dichiarazione. 15 Fanno eccezione le procedure nelle qual i è stato già tenuto il primo incanto con esito positivo ovvero è stata già presentata istanza di assegnazione de — _Agenzia delle Entrate, circolare n. 2/E del 08/03/2017_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- te in tempo utile per il versamento della rata successiva. 2.3 Sospensione dei carichi eventualmente iscritti a ruolo Ricevuta la quietanza di versamento , l’Ufficio prende atto della volontà del contribuente di proseguire nel pagamento rateale e procede alla “sospensione dei carichi eventualmente iscritti a ruolo ancorché rateizzati ai sensi dell’art. 19 del decreto del Presidente della Repubblica 29 settembre 1973,n. 602 ” (art. — _Agenzia delle Entrate, circolare n. 13/E del 22/04/2016_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- L’Acquiescenza all’avviso di accertamento L’art. 15 del D.lgs. n. 218/1997 ha disciplinato l’istituto dell’acquiescenza, avente natura premiale, nelle ipotesi in cui il contribuente abbia ricevuto un avviso di accertamento e rinunci ad impugnare l’atto: a seguito di tale rinuncia corrisponde la riduzione a un terzo delle sanzioni. E’ stata data, infatti, la possibilità di ottenere una riduzione delle sanzioni irrogate co — _INPS, circolare n. 140 del 02/08/2016_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- 218 del 1997 rimand a al contempo all’adozione di un decreto del Ministro dell’Economia e delle Finanze la possibilità di prevedere ulteriori modalità di versamento. 2.2 Acquiescenza agli avvisi di accertamento o di liquidazione L’art. 15 del d. lgs. n. 218 del 1997 prevede un trattamento agevolato - ossia la riduzione ad un terzo delle sanzioni irrogate6 - a favore del contribue nte che rinunci sia ad impugnare l’avviso di accertamento o di liquidazione sia a formulare istanza di accertamento con adesion e, a condizione che paghi le somme dovute entro il termine per la proposizione del ricorso. 4 Nell’esempi — _Agenzia delle Entrate, circolare n. 17/E del 29/04/2016_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- di chia rimenti in merito alle conseguenze derivanti nell’ipotesi di versamenti es eguiti dal contribuente per un ammontare inferiore a quello dovuto a titolo di def inizione della pretesa tributaria. 11 In particolare, la questione è sorta con riferiment o all’applicazione dell’istituto dell’acquiescenza all’avviso di accer tamento, ai sensi dell’art. 15 d.lgs. 19 giugno 1997, n. 218 e all’ipotesi di vers amenti eseguiti dal contribuente per un ammontare inferiore a quello dovuto, a front e dei quali l’acquiescenza non si ritiene validamente perfezionata, con la con seguente iscrizione a ruolo (o l’affidamento del carico all’Agente della riscossio ne, in caso di accertamento esecutivo ai sensi dell’art. — _Agenzia delle Entrate, circolare n. 27/E del 02/08/2013_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «trib_definizione_agevolata»

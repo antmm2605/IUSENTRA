@@ -36,7 +36,8 @@
   "impugnazioni civili",
   "arbitrato",
   "procedura penale",
-  "circolazione stradale"
+  "circolazione stradale",
+  "diritto dell'Unione europea"
  ],
  "istituti": [
   {
@@ -56804,6 +56805,112 @@
     "Pago un affitto più alto di quello scritto sul contratto registrato: posso riavere la differenza?",
     "Il proprietario non ha mai registrato il contratto e mi chiede soldi in contanti.",
     "Mi hanno fatto firmare un contratto con un canone e poi un accordo a parte con un importo maggiore."
+   ]
+  },
+  {
+   "id": "rinvio_pregiudiziale_ue",
+   "materia": "diritto dell'Unione europea",
+   "nome": "Rinvio pregiudiziale alla Corte di giustizia dell'Unione europea",
+   "regole": [],
+   "norme": [
+    {
+     "chiave": "tfue:267",
+     "citazione": "art. 267 TFUE",
+     "rubrica": "Rinvio pregiudiziale",
+     "stato_biblioteca": "vigente"
+    }
+   ],
+   "frase_esempio": "Nella causa davanti al tribunale vogliamo chiedere al giudice di rimettere la questione alla Corte di giustizia: quando è obbligato a farlo?",
+   "origine": "istituto aggiunto su richiesta del 09/12/2026 (collaudo in chat: materia senza scheda; norme dalla biblioteca vigente)",
+   "sinonimi": [
+    "rinvio pregiudiziale",
+    "questione pregiudiziale alla Corte di giustizia",
+    "rimessione alla CGUE",
+    "interpretazione del diritto dell'Unione"
+   ],
+   "situazioni": [
+    "Il giudice italiano deve applicare una direttiva e non è chiaro come interpretarla.",
+    "Contro la sentenza della Cassazione non c'è ricorso e la questione riguarda un regolamento UE."
+   ]
+  },
+  {
+   "id": "ricorso_annullamento_ue",
+   "materia": "diritto dell'Unione europea",
+   "nome": "Ricorso di annullamento di un atto dell'Unione (art. 263 TFUE)",
+   "regole": [],
+   "norme": [
+    {
+     "chiave": "tfue:263",
+     "citazione": "art. 263 TFUE",
+     "rubrica": "Ricorso di annullamento",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "rptue:58",
+     "citazione": "art. 58 regolamento di procedura del Tribunale dell'Unione europea",
+     "rubrica": "Computo dei termini",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "rptue:59",
+     "citazione": "art. 59 regolamento di procedura del Tribunale dell'Unione europea",
+     "rubrica": "Ricorso contro un atto pubblicato nella Gazzetta ufficiale dell'Unione europea",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "rptue:60",
+     "citazione": "art. 60 regolamento di procedura del Tribunale dell'Unione europea",
+     "rubrica": "Termine in ragione della distanza",
+     "stato_biblioteca": "vigente"
+    }
+   ],
+   "frase_esempio": "La Commissione europea ha adottato una decisione che riguarda direttamente la nostra società: entro quando possiamo impugnarla?",
+   "origine": "istituto aggiunto su richiesta del 09/12/2026 (collaudo in chat: materia senza scheda; norme dalla biblioteca vigente)",
+   "sinonimi": [
+    "ricorso di annullamento",
+    "impugnare una decisione della Commissione europea",
+    "ricorso al Tribunale dell'Unione europea"
+   ],
+   "situazioni": [
+    "La Commissione ha dichiarato illegittimo un aiuto di Stato ricevuto dalla società.",
+    "Un regolamento dell'Unione ci riguarda direttamente e vogliamo contestarlo."
+   ]
+  },
+  {
+   "id": "ingiunzione_pagamento_europea",
+   "materia": "diritto dell'Unione europea",
+   "nome": "Ingiunzione di pagamento europea (reg. CE 1896/2006)",
+   "regole": [],
+   "norme": [
+    {
+     "chiave": "reg1896:16",
+     "citazione": "art. 16 Reg. CE 1896/2006",
+     "rubrica": "Opposizione all'ingiunzione di pagamento europea",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "reg1896:17",
+     "citazione": "art. 17 Reg. CE 1896/2006",
+     "rubrica": "Effetti della presentazione di un'opposizione",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "reg1896:20",
+     "citazione": "art. 20 Reg. CE 1896/2006",
+     "rubrica": "Riesame in casi eccezionali",
+     "stato_biblioteca": "vigente"
+    }
+   ],
+   "frase_esempio": "Ci è stata notificata un'ingiunzione di pagamento europea emessa in Germania: in quanti giorni dobbiamo opporci?",
+   "origine": "istituto aggiunto su richiesta del 09/12/2026 (collaudo in chat: materia senza scheda; norme dalla biblioteca vigente)",
+   "sinonimi": [
+    "ingiunzione di pagamento europea",
+    "decreto ingiuntivo europeo",
+    "opposizione all'ingiunzione europea"
+   ],
+   "situazioni": [
+    "Un fornitore tedesco ci ha notificato un'ingiunzione di pagamento europea.",
+    "Vogliamo recuperare un credito verso un cliente francese senza una causa ordinaria."
    ]
   }
  ],

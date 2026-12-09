@@ -1,7 +1,9 @@
 # Locazione di immobili urbani adibiti ad uso di abitazione
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione` · materia: locazioni · revisione 13 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Locazioni abitative: durata, rinnovo e canone seguono la l. 431/1998. Della l. 392/1978 restano in vigore gli artt. 2 e da 4 a 11 (sublocazione, recesso del conduttore, morosità, successione nel contratto, oneri accessori, deposito cauzionale); gli artt. 1, 3 e da 12 a 26 sono abrogati per le locazioni abitative.
 

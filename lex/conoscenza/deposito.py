@@ -154,6 +154,38 @@ def aggiorna(nuove: list[dict[str, Any]], *, ora: str | None = None, archivio: P
     return {"conteggi": conteggi, "eventi": len(nuovi_eventi)}
 
 
+def aggiungi_nuove(nuove: list[dict[str, Any]], *, ora: str | None = None, archivio: Path | None = None,
+                   registro: Path | None = None) -> dict[str, Any]:
+    """Pubblica solo le schede di istituti nuovi del catalogo, senza rigenerare né toccare le altre.
+
+    Serve quando si aggiunge un istituto (es. una materia senza scheda): la generazione completa ricalcolerebbe tutte
+    le schede con le regole di quel momento. Una scheda già presente non si sovrascrive mai (resta ad «aggiorna»).
+    """
+    ora = ora or adesso()
+    dati = leggi_archivio(archivio)
+    schede: dict[str, Any] = dict(dati.get("schede", {}))
+    eventi: list[dict[str, Any]] = []
+    aggiunte = []
+    for s in nuove:
+        if s["id"] in schede:
+            continue
+        rec = dict(s)
+        rec.update(revisione=1, generata_il=ora, ultimo_controllo=ora, stato_ciclo="attiva", storia=[
+            {"revisione": 1, "data": ora, "impronta": s["impronta"][:16], "motivo": "prima generazione"}])
+        schede[s["id"]] = rec
+        eventi.append(_evento("generazione", rec, ora, fonti=len(s["dipendenze"])))
+        aggiunte.append(s["id"])
+    if not aggiunte:
+        return {"aggiunte": []}
+    nuovo = {**dati, "aggiornato_il": ora, "schede": dict(sorted(schede.items()))}
+    _scrivi_atomico(archivio or ARCHIVIO, json.dumps(nuovo, ensure_ascii=False, indent=1) + "\n")
+    p_reg = registro or REGISTRO
+    with p_reg.open("a", encoding="utf-8") as f:
+        for e in eventi:
+            f.write(json.dumps(e, ensure_ascii=False, sort_keys=True) + "\n")
+    return {"aggiunte": aggiunte}
+
+
 # --------------------------------------------------------------------------------------------- viste Markdown
 _STATI = {"verificata": "verificata", "completa_norme_generali": "completa con norme generali", "lacune": "lacune",
           "da_riesaminare": "da riesaminare"}
@@ -212,8 +244,11 @@ def pagina_scheda(s: dict[str, Any]) -> str:
             r.append("- Si dice anche: " + " · ".join(d["sinonimi"]))
         r += [f"- «{x}»" for x in d.get("situazioni", [])] + [""]
     if _dicitura(s):
-        r[2:2] = [f"> **{_dicitura(s)}.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione "
-                  f"giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.", ""]
+        rivista = "voto" in ((rilascio_dichiarato().get("schede") or {}).get(s["id"]) or {})
+        origine = ("Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica"
+                   if rivista else "Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; "
+                   "non ancora riletta da un giurista")
+        r[2:2] = [f"> **{_dicitura(s)}.** {origine}; prima di usarla in un atto va letta e confermata dall'avvocato.", ""]
     for chiave, titolo in SEZIONI:
         sez = s["sezioni"].get(chiave)
         if sez is None or (chiave == "prassi" and _dicitura(s)):

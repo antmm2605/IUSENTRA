@@ -1,7 +1,9 @@
 # Rateizzazione delle cartelle
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-rateizzazione` · materia: tributario · revisione 12 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di dilazione all'Agenzia delle entrate-Riscossione.
 
@@ -42,11 +44,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- Si applicano, in quanto compatibili, le disposizioni di cui all’articolo 19 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602. — _Agenzia delle Entrate, circolare n. 5 del 16/07/2026_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- 6 in commento e quella della dilazione di cui all’art. 19 del D. P.R. n. 602 del 1973 si rinvia alle indicazioni contenute nel paragrafo 5. 14 Fatti salvi i fermi amministrativi di beni mobili registrati e le ipoteche già iscritti alla data di presentazione della dichiarazione. 15 Fanno eccezione le procedure nelle qual i è stato già tenuto il primo incanto con esito positivo ovvero è stata già presentata istanza di assegnazione de — _Agenzia delle Entrate, circolare n. 2/E del 08/03/2017_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- te in tempo utile per il versamento della rata successiva. 2.3 Sospensione dei carichi eventualmente iscritti a ruolo Ricevuta la quietanza di versamento , l’Ufficio prende atto della volontà del contribuente di proseguire nel pagamento rateale e procede alla “sospensione dei carichi eventualmente iscritti a ruolo ancorché rateizzati ai sensi dell’art. 19 del decreto del Presidente della Repubblica 29 settembre 1973,n. 602 ” (art. — _Agenzia delle Entrate, circolare n. 13/E del 22/04/2016_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «trib_rateizzazione»

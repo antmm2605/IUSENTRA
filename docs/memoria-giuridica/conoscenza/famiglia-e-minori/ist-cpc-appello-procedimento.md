@@ -1,7 +1,9 @@
 # Appello (procedimento)
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-cpc-appello-procedimento` · materia: famiglia e minori · revisione 7 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.30 c.p.c., art. 473-bis.31 c.p.c., art. 473-bis.32 c.p.c., art. 473-bis.33 c.p.c..
 

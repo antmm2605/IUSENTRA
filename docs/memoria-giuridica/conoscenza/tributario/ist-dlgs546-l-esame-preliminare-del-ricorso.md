@@ -1,7 +1,9 @@
 # L'esame preliminare del ricorso
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-dlgs546-l-esame-preliminare-del-ricorso` · materia: tributario · revisione 7 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 d.lgs. 546/1992, art. 28 d.lgs. 546/1992, art. 29 d.lgs. 546/1992.
 
@@ -44,11 +46,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- Per i ricorsi per ca ssazione proposti dal contribuente il predetto termine è di 15 giorni (99%); /head2right acquisizione al sistema informativo delle decisioni 26 di CTP, CTR e CTC entro 30 giorni dalla data di ricevimento della com unicazione del dispositivo (99%); /head2right acquisizione al sistema informativo dei decreti di cui all’art. 27 del d.lgs. n. 546 del 1992 entro 20 giorni dalla data di ricevimento (99%); /head2right acquisizione al sistema informativo della data e de l numero di protocollo degli atti di acquiescenza 27 relativi a sentenze di CTP, CTR e CTC totalmente o parzialmente sfavorevoli all’Agenzia; tale adempimento va espletato entro 30 giorni dalla data di protocollaz ione dell’atto di acqu — _Agenzia delle Entrate, circolare n. 22 del 11/06/2012_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- Per i decreti di cui all’art. 27 d el D.lgs. n. 546 del 1992, il predetto termine è di 20 giorni dalla data di ricevimento (99%). /head2right Acquisizione al sistema informativo della data e de l numero di protocollo degli atti di acquiescenza 17 relativi a sentenze di CTP, CTR e CTC 18 totalmente o parzialmente sfavorevoli all’Agenzia; tale 14 A decorrere dalle udienze successive al 30 giugno 2010. 15 Incl — _Agenzia delle Entrate, circolare n. 26 del 20/05/2010_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- Per i decreti di cui all’art. 27 del D.lgs. n. 546 del 1992 il predetto termine è di 20 giorni dalla data di ricevimento; ¾ acquisizione al sistema della data e del numero di protocollo del 100% degli atti di acquiescenza (ovviamente protocollati e sottoscritti prima della scadenza del termine di impugnazione) relativi a sentenze di CTP e CTR totalmente o parzialmente sfavorevoli all’Agenzia; tale adempime — _Agenzia delle Entrate, circolare n. 24 del 15/05/2009_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno

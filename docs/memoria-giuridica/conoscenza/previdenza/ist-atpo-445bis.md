@@ -1,7 +1,9 @@
 # Accertamento tecnico preventivo obbligatorio (art. 445-bis)
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-atpo-445bis` · materia: previdenza · revisione 10 · ultimo controllo 28/11/2026 19:00
-- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per accertamento tecnico preventivo obbligatorio al tribunale (giudice del lavoro) del luogo di residenza.
 
@@ -44,11 +46,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- 98/2011, che, all’articolo 38, ha previsto l’accertamento tecnico preventivo obbligatorio con l’introduzione dell’articolo 445-bis del codice di procedura civile. Inoltre, oltre ai citati interventi legislativi succedutisi nel tempo, sul procedimento inizialmente delineato con la citata circolare n. — _INPS, circolare n. 42 del 17/02/2025_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- ità di accompagnamento, in fase di domanda, il cittadino deve dichiarare, inoltre, se la titolarità di tale indennità sia stata riconosciuta a seguito di: verbale sanitario ante 2010 non in possesso dell’Istituto; decreto di omologa, emesso dal giudice, a seguito dell’accertamento sanitario per mezzo del consulente tecnico d’ufficio, ai sensi dell’articolo 445-bis del codice di procedura civile; verbale sanitario di riconoscimento dell’indennità di accompagnamento rilasciato dalle Province autonome di Trento e Bolzano-Alto Adige o dalla Regione Valle d’Aosta; verbale con le risultanze della valutazione multidimensionale unificata di cui all’articolo 27, comma 11, del decreto legislativo n. — _INPS, messaggio n. 4490 del 30/12/2024_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- 104/1992, o in caso di sentenza o riconoscimento a seguito di omologa conseguente ad accertamento tecnico preventivo di cui all’articolo 445-bis c.p.c., dalla data della sentenza o dalla data del decreto di omologa, salvo che nel provvedimento non si faccia decorrere lo status di disabilità grave da una data anteriore. Nel caso di assistenza di un parente o un affine entro il secondo grado è prevista l’ulteriore condizione che i genitori, il coniuge o l’unito civilmente della persona con handicap — _INPS, circolare n. 25 del 06/03/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «prev_atp_obbligatorio»

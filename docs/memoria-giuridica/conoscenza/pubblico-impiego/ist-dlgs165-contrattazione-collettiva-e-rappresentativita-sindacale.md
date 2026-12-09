@@ -1,7 +1,9 @@
 # Contrattazione collettiva e rappresentatività sindacale
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale` · materia: pubblico impiego · revisione 10 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 40 d.lgs. 165/2001, art. 40-bis d.lgs. 165/2001, art. 41 d.lgs. 165/2001, art. 42 d.lgs. 165/2001.
 
@@ -49,10 +51,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - In materia di rapporto tra i diversi livelli di negoziazione collettiva (nazionale, regionale e aziendale) assume particolare rilievo il richiamo, ad opera dall'articolo 4 della legge n. 412 del 1991, all'articolo 40 ("Contratti collettivi nazionali e integrativi") del d.lgs. n. 165 del 2001». — _Corte costituzionale, n. 26/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- 252; Visto l'Accordo quadro nazionale in materia di trattamento di fine rapporto e di previdenza complementare per i dipendenti pubblici, sottoscritto dall'ARAN e dalle organizzazioni sindacali il 29 luglio 1999; Visti gli atti di indirizzo emanati dall'Organismo di coordinamento dei comitati di settore ai sensi dell'art. 41, comma 6, del decreto legislativo n. 165/2001, per la definizione degli accordi collettivi in materia di trattamento di fine rapporto e di previdenza complementare per i pubblici dipendenti e, in particolare, gli atti di indirizzo del 27 ottobre 1999 e del 18 gennaio 2007, con i quali si da' mandato all'ARAN di procedere alla definizione degli accordi sui fondi pensione relativamente ad aggre — _INPS, delibera n. 0 del 29/10/2008_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- ne individuale di anzianità ove acquisita, eventuali assegni ad personam e analoghe voci per il personale dirigenziale appartenente ad altre aree. Per la qualificazione delle voci retributive, le amministrazioni dovranno comunque far riferimento alle eventuali definizioni fornite dai contratti collettivi per ciascun comparto o area di riferimento (art. 45 del d.lgs. n. 165 del 2001: “ Il trattamento economico fondamentale ed accessorio è definito dai contratti collettivi ”). La disciplina in esame, a mente dell’ultimo comma dell’art. — _INPS, messaggio n. 16603 del 21/07/2008_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno

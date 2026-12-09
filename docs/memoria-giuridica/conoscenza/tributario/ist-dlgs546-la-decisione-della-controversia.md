@@ -1,7 +1,9 @@
 # La decisione della controversia
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-dlgs546-la-decisione-della-controversia` · materia: tributario · revisione 11 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 36 d.lgs. 546/1992, art. 37 d.lgs. 546/1992, art. 38 d.lgs. 546/1992.
 
@@ -41,9 +43,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - In tema di inidoneità della notificazione della sentenza in allegatoall’istanza di sgravio a provocare la decorrenza del termine breve diimpugnazione, si intende dare continuità all’orientamento richiamato, infunzione dell’esigenza di assicurare adeguata garanzia del diritto di difesaNumero registr o generale 2709/2018 della parte destinataria della notificazione in relazione agli effettidecadenziali derivanti dall’inosservanza del termine breve di impugnazioneed alla necessità di valutazione tecnica del comportamento processuale daassumere, resa ancor più stringente nel processo tributario dalle peculiarimodalità di notificazione diretta a mezzo posta o mediante consegna direttaall’ente impositore della sentenza di primo e secondo grado, previstedall’art. 38 d. lgs. n. 546 del 1992 attraverso il richiamo all’art. 16 d. lgs.n. 546 del 1992, che rendono allo scopo necessaria una notificazionefinalizzata, in modo univoco e percepibile dal destinatario, all’accelerazionedel termine del passaggio in giudicato.1.6. — _Corte di Cassazione — civile, sez. 5, n. 27904/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno

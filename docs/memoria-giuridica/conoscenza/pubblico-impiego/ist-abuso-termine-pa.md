@@ -1,7 +1,9 @@
 # Abuso dei contratti a termine nella PA (art. 36 d.lgs. 165/2001)
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-abuso-termine-pa` · materia: pubblico impiego · revisione 20 · ultimo controllo 28/11/2026 19:00
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro per il risarcimento del danno da abuso (non per la conversione); Tribunale in funzione di giudice del lavoro del luogo dell'ufficio al quale il dipendente è addetto.
 
@@ -55,9 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Per quanto sinora osservato, va accolto il primo motivo,nei termini dianzi chiariti, dovendosi affermare, in relazionealle questioni sollevate con l’ordinanza interlocutoria, iseguenti principi di diritto:a) l’art. 36, comma 5, del d.lgs. n. 165 del 2001, siccomemodificato dall’art. 12 del d.l. n. 131 del 2024, conv. conmodif. dalla legge n. 166 del 2024, si applica, quale iussuperveniens, alle controversie pendenti ed anche nelgiudizio di rinvio, ancorché la relativa disciplina sia destinataad incidere sul principio di diritto pronunciato nella decisionerescindente, salvo il giudicato interno;b) a seguito della modifica dell’art. 36, comma 5, del d.lgs.n. 165 del 2001, disposta con l’art. 12 del d.l. n. 131 del2024, conv. con modif. dalla legge n. 166 del 2024, nellaspecifica ipotesi di danno conseguente all’abuso nell’utilizzodi una successione di contratti o rapporti di lavoro a tempodeterminato, l’eventuale misura della conversione delrapporto a tempo indeterminato si affianca ma nonsostituisce la misura risarcitoria, da liquidare in base alleprevisioni contenute nella nuova disposizione, tenuto conto,ove del caso, dell’eventuale sopravvenuta stabilizzazione, sedirettamente ricollegata all’abuso.14. — _Corte di Cassazione — civile, sez. L, n. 28820/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «pi_abuso_termine»

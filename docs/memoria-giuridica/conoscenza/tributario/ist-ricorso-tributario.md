@@ -1,7 +1,9 @@
 # Ricorso tributario di primo grado
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-ricorso-tributario` · materia: tributario · revisione 14 · ultimo controllo 28/11/2026 19:00
-- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 d.lgs. 546/1992, art. 21 d.lgs. 546/1992, art. 67 d.lgs. 175/2024 (TU giustizia tributaria).
 
@@ -44,9 +46,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- 37 del 1997. In quest’ultimo caso, l’atto di autotutela parziale non si configura come un nuovo atto, sostitutivo del precedente annullato, bensì come una rettifica dell’originaria pretesa impositiva; di conseguenza i termini per la presentazione del ricorso decorrono ai sensi dell’art. 21 del decreto legislativo 31 dicembre 1992, n. 546, dalla data di notifica dell’atto originario. 2.5 Avviso di accertamento per adesione – Termini per l’impugnativa Domanda Se a seguito di avviso di accertamento e di sottoscrizione dell’adesione, il contribuente non provvede al pagamento nei 20 giorni successivi della somma prevista (o della prima rata) l’adesione non si intende perfezionata. — _Agenzia delle Entrate, circolare n. 1 del 15/02/2013_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «ricorso_tributario»

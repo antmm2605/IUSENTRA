@@ -1,7 +1,9 @@
 # Imprenditore (c.c., artt. 2082-2093)
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-cc-imprenditore` · materia: società e impresa · revisione 8 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2082 c.c., art. 2083 c.c., art. 2084 c.c., art. 2085 c.c..
 
@@ -43,9 +45,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Ai sensi dell'art. 20 della legge n. 1 del 1956, solo l'effettivo abituale esercizio di attivita` commerciali - ancorche` non organizzate nella forma civilistica dell'impresa (ex art. 2082 cod. civ.) - che, per presunzione legislativa, perseguono fini di lucro, realizza il "reddito d'impresa" valido ai fini dell'assoggettabilita` delle plusvalenze all'imposta di ricchezza mobile. — _Corte costituzionale, n. 200/1987_ (massima: fatti e motivazione della decisione non letti)
 - Del resto, come si legge, affatto condivisibilmente, nella motivazione diCass. n. 4760 del 2018 (cfr. pag. 9), «sebbene, […], alla stregua dellemodificazioni introdotte dal d.lgs. n. 385 del 1993, e prima ancora di quelleapportate alla disciplina previgente in attuazione delle norme comunitarie(che avevano indotto, tra l'altro, ad escludere il carattere discrezionaledell'autorizzazione all'esercizio del credito), l'attività bancaria non possa piùesser qualificata come una «pubblica funzione che persegue fini d'interessegenerale», configurandosi piuttosto come una manifestazione della libertàd'iniziativa economica privata, deve ritenersi ancora valida l'affermazione diquesta Corte, secondo cui «il principio della libertà professionale, cui pure èinformato l'esercizio dell'attività bancaria, incontra limiti, che sonorappresentati da un controllo preventivo, che lo Stato esercita nel momentocostitutivo dell'impresa (art. 2084 cod. civ.), e da quello di caratterepermanente, che lo Stato esercita nello svolgimento della gestionedell'impresa (art. 2085 cod. civ.)» (cfr. Cass., Sez. Un., 13/03/ 1965, n. 425). — _Corte di Cassazione — civile, sez. 1, n. 26054/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 - All'inosservanza dell'obbligo vaccinale, infatti, si attribuisce rilevanza meramente sinallagmatica, cioè solo sul piano degli obblighi e dei diritti nascenti dal contratto di lavoro, quale evento determinante la sopravvenuta e temporanea impossibilità per il dipendente di svolgere attività lavorative che comportassero il rischio di diffusione del contagio, in sintonia con l'obbligo di sicurezza imposto al datore di lavoro dall'art. 2087 cod. civ. e dall'art. 18 del d.lgs. n. 81 del 2008. — _Corte costituzionale, n. 15/2023_ (massima: fatti e motivazione della decisione non letti)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- L’art. 2087 del codice civile, come noto, infatti, impegna il datore di lavoro ad adottare tutte le misure necessarie a tutelare l’integrità fisica dei prestatori di lavoro e l’art. — _INPS, circolare n. 79 del 02/05/2017_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno

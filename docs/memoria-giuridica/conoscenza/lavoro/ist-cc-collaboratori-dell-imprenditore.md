@@ -1,7 +1,9 @@
 # Collaboratori dell'imprenditore
 
+> **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
+
 - ID: `ist-cc-collaboratori-dell-imprenditore` · materia: lavoro · revisione 7 · ultimo controllo 28/11/2026 19:00
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2094 c.c., art. 2095 c.c..
 
@@ -37,12 +39,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Ciò, del resto, è coerente con il costante orientamento della stessa giurisprudenza di legittimità, secondo il quale il rapporto di lavoro del dirigente non è assoggettato alle norme limitative dei licenziamenti individuali di cui agli artt. 1 e 3 della legge n. 604 del 1966, come deriva dalla previsione dell'art. 10 della medesima legge che ne delimita l'ambito di applicazione soggettivo nei confronti dei lavoratori aventi la qualifica di impiegato e di operaio, ai sensi dell'art. 2095 cod. civ. — _Corte costituzionale, n. 141/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- 12630/2008). Con particolare riferimento al requisito del vincolo di subordinazione, quale elemento tipico qualificante del rapporto di lavoro ex art. 2094 c.c., la Corte ha sottolineato che chi intende farlo valere ha l’onere di provare in modo certo l’assoggettamento – nonostante le suddette cariche sociali – al potere direttivo, di controllo e disciplinare dell’organo di amministrazione della società nel suo complesso, il quale, inevitabilmente, limita la libertà di azione e di scelta nell’esercizio de — _INPS, messaggio n. 3359 del 17/09/2019_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- zioni. Da quanto sopra emerge che accertamenti di natura induttiva, come anche confermato da recenti pronunce di giudici di merito, appaiono difficilmente sostenibili soprattutto con riferimento al singolo rapporto di lavoro il cui annullamento deve essere debitamente motivato, sia in fatto che in diritto, relativamente agli elementi essenziali ex articolo 2094 del codice civile che lo caratterizzano. In relazione al fabbisogno di manodopera, qualunque criterio, anche se presuntivo o indiziario, deve in ogni caso essere suscettibile di applicazione rispetto alle singole aziende, considerate nella loro peculiare struttura ed organizzazione. 3 - Diverso inquadramento aziendale dal settore agricoltura ad altro settore Partic — _INPS, circolare n. 126 del 16/12/2009_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- mente e discrezionalmente, determini, senza necessità di preventiva autorizzazione o successiva giustificazione, la quantità di prestazione da eseguire e la collocazione temporale della stessa. Costituiranno, invece, esclusivamente indizi ed elementi meramente presuntivi ai fini della riconduzione del rapporto di lavoro alla fattispecie di cui all’articolo 2094 c.c., gli elementi di seguito indicati: 1. — _INPS, circolare n. 111 del 17/12/2008_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- Il riferimento ad una specifica categoria di lavoratori subordinati, tra quelle menzionate dall’art. 2095 c.c. che indica accanto ai dirigenti, i quadri, gli impiegati e gli operai comporta che il requisito di appartenenza alla categoria, il cui ruolo in linea generale è caratterizzato da un elevato grado di professionali tà, autonomia e potere decisionale, non essendo oggetto di specifica previsione normati va, è demandato al contratto di lavoro. La dispo — _Agenzia delle Entrate, circolare n. 4 del 15/02/2011_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - nessuno

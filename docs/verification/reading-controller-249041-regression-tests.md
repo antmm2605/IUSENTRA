@@ -77,3 +77,78 @@ e resta fallita. Non si considera dimostrata una semplice instabilità:
 limiti. Nessun sorgente produttivo o gate viene modificato da questo ulteriore
 allineamento delle fixture. Il nuovo SHA deve superare la CI completa prima
 del rilascio; i risultati precedenti non sostituiscono tale requisito.
+
+## Verifica successiva delle fixture
+
+La CI completa del commit `6c70bdae80a90e315dc5251f66a4cf654dde2b7a`
+ha concluso positivamente tutti i 136 job. I quattro gruppi delle letture
+hanno eseguito 1.596 casi distinti senza fallimenti, errori o skip,
+compresi 278 casi PostgreSQL con database di prova reale. Tutti i 91 gruppi
+applicativi, firma Linux/Windows, frontend, end-to-end e gate separati
+hanno avuto esito positivo sullo stesso commit.
+
+La misura storica della copertura è stata ripetuta sullo stesso commit di
+baseline e con lo stesso limite di 600 secondi: la parte precedentemente
+interrotta è terminata regolarmente in 386,4 secondi. La copertura degli
+statement è 90,6601% per la candidata e 90,6524% per la baseline. Il
+comparatore ha accettato il solo ampliamento di perimetro già dichiarato,
+senza rimozione di file né perdita di linee coperte negli 863 sorgenti
+invariati. I nove sorgenti modificati sono inclusi nei confronti delle
+percentuali, non nel confronto delle linee per numero. Anche i due casi
+delle fixture corrette sono stati effettivamente eseguiti nelle rispettive
+parti della misura.
+
+Questa verifica attesta la CI di quel commit; non certifica la migrazione
+di ogni schema storico, il rilascio o l'osservazione dei pannelli reali.
+
+## Migrazioni SQLite con dipendenze e riprova del backup
+
+Due prove causali su schemi storici diversi hanno riprodotto l'errore del
+trigger nativo dell'archivio ricevute: il trigger appartiene a
+`letture_oggetti` e consulta `letture_fatti`, che manca nell'intervallo
+fra eliminazione della vecchia tabella e rinomina della nuova. Conservare
+soltanto i trigger appartenenti alla tabella ricostruita non copriva questa
+dipendenza.
+
+I tre percorsi di ricostruzione, categorie dei fatti, identità delle
+ricevute e identità dei fatti, condividono ora la sostituzione atomica.
+La definizione SQL esatta delle viste e dei trigger viene conservata e
+ripristinata nella stessa transazione, insieme agli indici del target.
+Le viste precedono i trigger nel ripristino, compresi quelli `INSTEAD OF`;
+l'ordine relativo originario dei trigger viene mantenuto. I controlli
+sulle chiavi esterne restano attivi, e un errore nel ripristino si propaga
+con rollback. Non si disattivano le verifiche SQLite e non si usa
+`executescript` nella migrazione. La conferma della transazione resta al
+preparatore anche dopo il completamento dei singoli passaggi.
+
+Le prove usano `ricevute_query.install()` e il suo trigger reale, viste
+concatenate, trigger sulla vista e sulle tabelle, indici, ricevute positive,
+fatti corretti dall'avvocato, audit, outbox e prenotazioni attive. Verificano
+la conservazione dei dati, il funzionamento dei trigger dopo la migrazione,
+l'idempotenza, `integrity_check` e `foreign_key_check`. Le interruzioni
+forzate durante il ripristino e dopo la ricostruzione, prima della versione,
+devono ripristinare lo stato completo precedente senza attestare lo schema.
+
+Una seconda regressione riproduce il riuso di un backup della stessa
+revisione dopo un tentativo fallito e un successivo aggiornamento del
+registro. Ogni tentativo necessario acquisisce ora una fotografia verificata
+in una directory distinta, preservando le copie precedenti. Lo schema già
+pronto non crea ulteriori backup. Un errore del nuovo backup impedisce
+l'apertura del writer e qualsiasi migrazione. La prova confronta i dati
+delle due fotografie e i rispettivi digest, senza archivi reali.
+
+La suite collegata comprende sette file e ha ottenuto 113 casi passati,
+nessun fallimento o errore e 30 varianti PostgreSQL non eseguite localmente
+per assenza del database di prova. Nessun caso SQLite è stato saltato.
+I casi PostgreSQL restano obbligatori nella CI del nuovo commit. Le prove
+causali registrano due fallimenti del trigger originale, un caso di FK
+entrante nascosta da una tabella temporanea omonima e due fallimenti del
+contratto di backup prima delle rispettive correzioni. La revisione
+indipendente ha controllato anche l'helper reale con lettori concorrenti
+in WAL e il rollback completo dopo il suo ritorno.
+
+Questa procedura conserva le dipendenze dello schema; non costituisce un
+controllo semantico generale di viste già invalide prima della migrazione.
+Il successivo commit richiede nuovamente la CI completa e la verifica del
+rilascio: i risultati del commit precedente non vengono riutilizzati come
+certificazione della nuova patch.

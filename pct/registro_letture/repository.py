@@ -170,11 +170,11 @@ def _lettore(valore: str) -> str:
 def _vecchio_vincolo_ricevute(conn: sqlite3.Connection) -> bool:
     """Lettura senza blocco: esiste ancora l'indice univoco delle ricevute senza il fascicolo?"""
     vecchie = {"tenant_id", "tipo", "oggetto_id", "sha256", "lettore"}
-    for index in conn.execute("PRAGMA index_list(letture)").fetchall():
+    for index in conn.execute("PRAGMA main.index_list(letture)").fetchall():
         if not index[2]:
             continue
         escaped = str(index[1]).replace('"', '""')
-        colonne = [entry[2] for entry in conn.execute(f'PRAGMA index_info("{escaped}")')]
+        colonne = [entry[2] for entry in conn.execute(f'PRAGMA main.index_info("{escaped}")')]
         if len(colonne) == len(vecchie) and set(colonne) == vecchie:
             return True
     return False
@@ -187,11 +187,60 @@ ATTESA_SCRITTURA_MS = 120_000
 
 def _verifica_assenza_riferimenti_esterni(conn: sqlite3.Connection, tabella: str) -> None:
     """Ogni ricostruzione deve precedere DROP con questa verifica, anche a FK disattivate."""
+    if conn.execute("SELECT 1 FROM sqlite_temp_master WHERE type IN ('view','trigger') OR lower(name) IN "
+                    "('letture','letture_fatti','letture_identita_nuova',"
+                    "'letture_fatti_categorie_nuove','letture_fatti_scope_tmp') LIMIT 1").fetchone():
+        raise RegistroLettureError("Viste, trigger o nomi temporanei presenti: migrazione dedicata necessaria.")
     for table in conn.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall():
         escaped = str(table[0]).replace('"', '""')
         if any(str(fk[2]).casefold() == tabella.casefold()
-               for fk in conn.execute(f'PRAGMA foreign_key_list("{escaped}")')):
+               for fk in conn.execute(f'PRAGMA main.foreign_key_list("{escaped}")')):
             raise RegistroLettureError("Tabella con riferimenti esterni: migrazione dedicata necessaria.")
+
+
+def _sostituisci_tabella_sqlite(conn: sqlite3.Connection, tabella: str, temporanea: str,
+                               indici: Iterable[str]) -> None:
+    """Swap dopo copia verificata; DDL dipendente conservato nella transazione del chiamante."""
+    consentite = {
+        ("letture", "letture_identita_nuova"),
+        ("letture_fatti", "letture_fatti_categorie_nuove"),
+        ("letture_fatti", "letture_fatti_scope_tmp"),
+    }
+    if (tabella, temporanea) not in consentite:
+        raise RegistroLettureError("Ricostruzione della tabella non autorizzata.")
+    if not conn.in_transaction:
+        raise RegistroLettureError("Ricostruzione senza transazione: nessuna sostituzione.")
+    _verifica_assenza_riferimenti_esterni(conn, tabella)
+    riferimenti = [tuple(row) for row in conn.execute(f'PRAGMA main.foreign_key_list("{tabella}")')]
+    nuovi_riferimenti = [tuple(row) for row in conn.execute(f'PRAGMA main.foreign_key_list("{temporanea}")')]
+    if riferimenti != nuovi_riferimenti:
+        raise RegistroLettureError("Relazioni della tabella non conservate: migrazione dedicata necessaria.")
+    # Un trigger di un'altra tabella o una vista può leggere il target: durante
+    # DROP/RENAME SQLite lo vedrebbe assente. Si sospende il DDL, senza riscriverlo
+    # né cercare dipendenze con un parser parziale. Nessuna DML in questa finestra.
+    dipendenze = conn.execute("SELECT type,name,sql FROM main.sqlite_master "
+                             "WHERE type IN ('trigger','view') AND sql IS NOT NULL ORDER BY rowid").fetchall()
+    conn.execute("SAVEPOINT letture_schema_swap")
+    try:
+        for tipo in ("trigger", "view"):
+            for oggetto in dipendenze:
+                if oggetto[0] == tipo:
+                    nome = str(oggetto[1]).replace('"', '""')
+                    conn.execute('DROP ' + tipo.upper() + ' main."' + nome + '"')
+        conn.execute('DROP TABLE "' + tabella + '"')
+        conn.execute('ALTER TABLE "' + temporanea + '" RENAME TO "' + tabella + '"')
+        for statement in indici:
+            conn.execute(statement)
+        # Tutte le viste precedono i trigger, compresi gli INSTEAD OF sulle viste.
+        for tipo in ("view", "trigger"):
+            for oggetto in dipendenze:
+                if oggetto[0] == tipo:
+                    conn.execute(oggetto[2])
+    except BaseException:
+        conn.execute("ROLLBACK TO SAVEPOINT letture_schema_swap")
+        conn.execute("RELEASE SAVEPOINT letture_schema_swap")
+        raise
+    conn.execute("RELEASE SAVEPOINT letture_schema_swap")
 
 
 def _allinea_identita_ricevute(conn: sqlite3.Connection, schema: str) -> None:
@@ -204,16 +253,16 @@ def _allinea_identita_ricevute(conn: sqlite3.Connection, schema: str) -> None:
     try:
         old_columns = ("tenant_id", "tipo", "oggetto_id", "sha256", "lettore")
         old_indexes = {}
-        for index in conn.execute("PRAGMA index_list(letture)").fetchall():
+        for index in conn.execute("PRAGMA main.index_list(letture)").fetchall():
             if not index[2]:
                 continue
             escaped = str(index[1]).replace('"', '""')
-            columns = tuple(entry[2] for entry in conn.execute(f'PRAGMA index_info("{escaped}")'))
+            columns = tuple(entry[2] for entry in conn.execute(f'PRAGMA main.index_info("{escaped}")'))
             if len(columns) == len(old_columns) and set(columns) == set(old_columns):
                 if index[4]:
                     raise RegistroLettureError("Indice univoco parziale delle ricevute: migrazione dedicata necessaria.")
                 terms = []
-                for entry in conn.execute(f'PRAGMA index_xinfo("{escaped}")'):
+                for entry in conn.execute(f'PRAGMA main.index_xinfo("{escaped}")'):
                     if not entry[5]:
                         continue
                     name = str(entry[2]).replace('"', '""')
@@ -231,7 +280,7 @@ def _allinea_identita_ricevute(conn: sqlite3.Connection, schema: str) -> None:
         if create is None:
             raise RegistroLettureError("Schema delle ricevute non disponibile per la migrazione.")
         _verifica_assenza_riferimenti_esterni(conn, "letture")
-        auxiliaries = [old_indexes.get(r[0], r[1]) for r in conn.execute("SELECT name, sql FROM sqlite_master WHERE tbl_name='letture' AND type IN ('index','trigger') AND sql IS NOT NULL")]
+        auxiliaries = [old_indexes.get(r[0], r[1]) for r in conn.execute("SELECT name, sql FROM sqlite_master WHERE tbl_name='letture' AND type='index' AND sql IS NOT NULL")]
         conn.execute(create.group(0).replace('IF NOT EXISTS letture (', 'letture_identita_nuova (', 1))
         columns = [entry[1] for entry in conn.execute("PRAGMA table_info(letture)")]
         new_columns = {entry[1] for entry in conn.execute("PRAGMA table_info(letture_identita_nuova)")}
@@ -241,10 +290,7 @@ def _allinea_identita_ricevute(conn: sqlite3.Connection, schema: str) -> None:
         conn.execute(f"INSERT INTO letture_identita_nuova ({names}) SELECT {names} FROM letture")
         if conn.execute(f"SELECT {names} FROM letture EXCEPT SELECT {names} FROM letture_identita_nuova").fetchone() or conn.execute(f"SELECT {names} FROM letture_identita_nuova EXCEPT SELECT {names} FROM letture").fetchone():
             raise RegistroLettureError("Confronto delle ricevute non riuscito: migrazione annullata.")
-        conn.execute("DROP TABLE letture")
-        conn.execute("ALTER TABLE letture_identita_nuova RENAME TO letture")
-        for statement in auxiliaries:
-            conn.execute(statement)
+        _sostituisci_tabella_sqlite(conn, "letture", "letture_identita_nuova", auxiliaries)
         if propria:
             conn.commit()
     except Exception:
@@ -271,7 +317,7 @@ def _allinea_vincolo_categorie(conn: sqlite3.Connection, schema: str) -> None:
     columns = [r[1] for r in conn.execute("PRAGMA table_info(letture_fatti)").fetchall()]
     colonne = ", ".join('"' + str(name).replace('"', '""') + '"' for name in columns)
     auxiliaries = [r[0] for r in conn.execute(
-        "SELECT sql FROM sqlite_master WHERE tbl_name='letture_fatti' AND type IN ('index','trigger') AND sql IS NOT NULL"
+        "SELECT sql FROM sqlite_master WHERE tbl_name='letture_fatti' AND type='index' AND sql IS NOT NULL"
     ).fetchall()]
     propria = not conn.in_transaction
     if propria:
@@ -284,10 +330,7 @@ def _allinea_vincolo_categorie(conn: sqlite3.Connection, schema: str) -> None:
         conn.execute(f"INSERT INTO letture_fatti_categorie_nuove ({colonne}) SELECT {colonne} FROM letture_fatti")
         if conn.execute(f"SELECT {colonne} FROM letture_fatti EXCEPT SELECT {colonne} FROM letture_fatti_categorie_nuove").fetchone() or conn.execute(f"SELECT {colonne} FROM letture_fatti_categorie_nuove EXCEPT SELECT {colonne} FROM letture_fatti").fetchone():
             raise RegistroLettureError("Confronto dei fatti non riuscito: migrazione annullata.")
-        conn.execute("DROP TABLE letture_fatti")
-        conn.execute("ALTER TABLE letture_fatti_categorie_nuove RENAME TO letture_fatti")
-        for statement in auxiliaries:
-            conn.execute(statement)
+        _sostituisci_tabella_sqlite(conn, "letture_fatti", "letture_fatti_categorie_nuove", auxiliaries)
         if propria:
             conn.commit()
     except Exception:

@@ -81,15 +81,15 @@ def _vincoli_postgres(conn):
 
 def _fatti_sqlite(conn):
     legacy = False
-    for index in conn.execute("PRAGMA index_list(letture_fatti)").fetchall():
+    for index in conn.execute("PRAGMA main.index_list(letture_fatti)").fetchall():
         if not index[2]:
             continue
         name = str(index[1]).replace('"', '""')
-        columns = tuple(row[2] for row in conn.execute('PRAGMA index_info("' + name + '")').fetchall())
+        columns = tuple(row[2] for row in conn.execute('PRAGMA main.index_info("' + name + '")').fetchall())
         legacy |= columns == PRECEDENTE
     if not legacy:
         return
-    from .repository import _verifica_assenza_riferimenti_esterni
+    from .repository import _sostituisci_tabella_sqlite, _verifica_assenza_riferimenti_esterni
 
     _verifica_assenza_riferimenti_esterni(conn, "letture_fatti")
     row = conn.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name='letture_fatti'").fetchone()
@@ -101,13 +101,15 @@ def _fatti_sqlite(conn):
         raise ControllerSchemaNonPreparato("Vincolo storico dei fatti non riconosciuto: nessuna conversione.")
     names = ",".join('"' + row[1].replace('"', '""') + '"' for row in conn.execute("PRAGMA table_info(letture_fatti)"))
     objects = conn.execute("SELECT sql FROM sqlite_master WHERE tbl_name='letture_fatti' "
-                           "AND type IN ('index','trigger') AND sql IS NOT NULL").fetchall()
+                           "AND type='index' AND sql IS NOT NULL").fetchall()
     conn.execute(sql)
     conn.execute("INSERT INTO letture_fatti_scope_tmp (" + names + ") SELECT " + names + " FROM letture_fatti")
-    conn.execute("DROP TABLE letture_fatti")
-    conn.execute("ALTER TABLE letture_fatti_scope_tmp RENAME TO letture_fatti")
-    for obj in objects:
-        conn.execute(obj[0])
+    if conn.execute("SELECT " + names + " FROM letture_fatti EXCEPT SELECT " + names +
+                    " FROM letture_fatti_scope_tmp").fetchone() or conn.execute(
+            "SELECT " + names + " FROM letture_fatti_scope_tmp EXCEPT SELECT " + names +
+            " FROM letture_fatti").fetchone():
+        raise ControllerSchemaNonPreparato("Confronto dei fatti non riuscito: migrazione annullata.")
+    _sostituisci_tabella_sqlite(conn, "letture_fatti", "letture_fatti_scope_tmp", [obj[0] for obj in objects])
 
 
 def install(conn, *, postgres=False):
@@ -119,6 +121,8 @@ def install(conn, *, postgres=False):
     else:
         from .repository import SCHEMA_SQLITE, _allinea_identita_ricevute, _allinea_vincolo_categorie
 
+        if not conn.in_transaction:
+            conn.execute("BEGIN IMMEDIATE")
         schema = SCHEMA_SQLITE.read_text(encoding="utf-8")
         _allinea_vincolo_categorie(conn, schema)
         _allinea_identita_ricevute(conn, schema)

@@ -4,6 +4,7 @@ import json
 import os
 import subprocess
 import sys
+import uuid
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -24,9 +25,10 @@ def prepare_queue(registry, tenant, destination):
         if not ready:
             adapter = SimpleNamespace(conn=conn, db_path=registry.db_path,
                 backend_kind='postgresql' if postgres else 'sqlite', dsn=registry.postgres_dsn)
-            # Una fotografia verificata della preparazione corrente, mai una copia
-            # della vecchia migrazione riusata per una nuova revisione.
-            verified_backup(adapter, Path(destination) / controller_schema.VERSIONE)
+            # Anche una riprova della stessa revisione richiede una fotografia
+            # corrente: il vecchio writer può aver aggiornato il registro.
+            backup_dir = Path(destination) / controller_schema.VERSIONE / uuid.uuid4().hex
+            verified_backup(adapter, backup_dir)
     if not ready:
         with registry_outbox_writer(registry) as conn:
             if not postgres and not conn.in_transaction:

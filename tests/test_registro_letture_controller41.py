@@ -224,8 +224,9 @@ def test_schema_discordanze_assente_richiede_prepare_con_backup_e_conserva_decis
 
     destination = tmp_path / "backup-schema-accessorio"
     assert prepare_queue(r, TENANT, destination)
-    manifest = json.loads((destination / controller_schema.VERSIONE / "manifest.json").read_text())
-    backup_dir = destination / controller_schema.VERSIONE
+    backup_dir, = [path for path in (destination / controller_schema.VERSIONE).iterdir() if path.is_dir()]
+    assert uuid.UUID(backup_dir.name).hex == backup_dir.name
+    manifest = json.loads((backup_dir / "manifest.json").read_text())
     snapshot, = [path for path in backup_dir.iterdir() if path.name != "manifest.json"]
     assert hashlib.sha256(snapshot.read_bytes()).hexdigest() == manifest["backup"]["sha256"]
     with r.connection() as conn:

@@ -136,11 +136,11 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
     indicata = strumento_indicato(domanda)
     dal_classificatore, scelta = False, None
     if not indicata and c.tipo == "parere":
-        import re
+        # Nessuna importazione di «re» o «piano» qui dentro: renderebbe locali i due nomi in tutta la funzione e chi li usa
+        # più sotto senza passare da questo ramo (le bozze) si fermerebbe con UnboundLocalError (collaudo 06/12/2026).
+        from .significato import piano as _piano_significato
 
-        from .significato import piano
-
-        quesito = piano(domanda)
+        quesito = _piano_significato(domanda)
         if re.search(r"\be (?:obbligatori[ao]|necessari[ao]) (?:la )?mediazione\b|"
                      r"\bla mediazione e (?:obbligatoria|necessaria)\b", quesito):
             indicata = "mediazione_obbligatoria"

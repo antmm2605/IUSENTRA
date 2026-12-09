@@ -1,15 +1,5 @@
 # Verifica Ricerca Studio — 8 dicembre 2026
 
-Verifica integrata locale della candidata 2.490.36 (9 dicembre, Europe/Rome):
-**132 test superati in 30,53 secondi**, su cache, manutenzione, retention,
-rollback, backup strutturati, sincronizzazione del deploy, packaging e API.
-Il numero dei casi locali è distinto dai 132 check richiesti su GitHub.
-Sono inclusi 27 nuovi casi dell'helper cache e sette casi aggiuntivi di
-integrazione/contesto nella suite post-deploy. Ruff e pre-push superati;
-nessuna prova Docker reale locale disponibile. Il riscontro sul daemon e
-lo spazio effettivamente recuperabile devono ancora essere osservati nel
-workflow della nuova revisione, prima di dichiarare riuscito il rilascio.
-
 ## Perimetro e stato della candidata
 
 Base della correzione iniziale: `main`, commit
@@ -17,8 +7,9 @@ Base della correzione iniziale: `main`, commit
 Correzione iniziale pubblicata: commit
 `753bd0cc5e4a27b9ba64f3f465498fcd2be64426`, versione **2.490.34**.
 Base del seguito corrente: `main`, commit
-`299abe14d4d000c6afd6dfd6afe8e19c7d7fd92c`, versione **2.490.35**.
-Versione candidata attuale: **2.490.36**.
+`f3600ede360ddf8a3ff5d7aa19fe3fced65f39c4`, versione **2.490.36**,
+pubblicata sopra `299abe14d4d000c6afd6dfd6afe8e19c7d7fd92c` (**2.490.35**).
+Versione candidata attuale: **2.490.37**.
 
 La richiesta riguarda il limite applicato prima dei permessi nella ricerca
 SQLite, i filtri aggiuntivi di Lex e le regressioni su FTS, LIKE, paginazione
@@ -26,10 +17,11 @@ e visibilità. Sono stati usati soltanto dati sintetici in directory temporanee.
 Nessun archivio reale è stato consultato, modificato o reindicizzato durante
 lo sviluppo. La patch non introduce migrazioni né modifica le regole RBAC.
 
-La CI completa della 2.490.35 è passata; il deploy si è fermato prima della
-build perché lo spazio libero non soddisfaceva il requisito del backup.
-Il seguito 2.490.36 è ancora da verificare in CI e sul server, come descritto
-in fondo al verbale. **Non verificato su macchina reale**: questa sessione
+La CI completa della 2.490.36 è passata; il deploy si è fermato durante
+l'inventario Docker, prima del backup, senza tentare la pulizia della cache.
+La candidata 2.490.37 è dedicata alla correzione di questo controllo; CI e
+distribuzione del nuovo SHA restano da verificare, come descritto in fondo
+al verbale. **Non verificato su macchina reale**: questa sessione
 non dispone della copia Docker dell'utente
 su `127.0.0.1:8080`. Le prove sotto non costituiscono accettazione visiva su
 quella macchina. Il workflow esistente distribuisce solo dopo i gate dello
@@ -265,9 +257,9 @@ effettiva della release in esecuzione rimane aperta. Il controllo immagini
 sempre eseguito ha conservato tre immagini e non ne ha rimosse; lo step
 della ricevuta di manutenzione dopo il deploy è stato saltato.
 
-## 9 dicembre 2026 — Recupero dello spazio: candidata 2.490.36
+## 9 dicembre 2026 — Recupero dello spazio: 2.490.36
 
-La candidata predispone il recupero della sola cache di build Docker
+La 2.490.36 predispone il recupero della sola cache di build Docker
 inutilizzata, prima del backup e dopo il deploy, subordinato all'identificazione
 del daemon IUSENTRA. Mantiene il requisito di spazio libero del backup,
 senza usare archivi, volumi o immagini come fonte di spazio da eliminare.
@@ -285,6 +277,101 @@ identici, cambia soltanto l'impronta di `frontend/package.json` nel manifesto.
 Resta l'avviso Vite preesistente sull'import statico e dinamico di
 `RiscontriProcessuali.tsx`; la build si conclude correttamente.
 
-La nuova candidata richiede il completamento dei controlli sulla manutenzione,
-CI completa sul nuovo SHA, deploy e controllo reale della release prima di
-poter attestare la manutenzione finale del server.
+La verifica integrata locale della 2.490.36 comprende **132 test superati in
+30,53 secondi**, su cache, manutenzione, retention, rollback, backup
+strutturati, sincronizzazione del deploy, packaging e API. Il numero dei casi
+locali è distinto dai 132 check richiesti su GitHub. Include 27 nuovi casi
+dell'helper cache e sette casi aggiuntivi di integrazione/contesto nella suite
+post-deploy. Ruff e pre-push erano superati; al momento di queste prove non
+era disponibile una verifica Docker reale locale. Queste prove non
+attestavano il funzionamento del formatter sul daemon di produzione.
+
+## CI accettata e arresto prima del backup della 2.490.36
+
+Il commit `f3600ede360ddf8a3ff5d7aa19fe3fced65f39c4` ha superato i
+**132 controlli richiesti e il gate finale**: [CI](https://github.com/antmm2605/IUSENTRA/actions/runs/48192067720)
+e [Required Gates](https://github.com/antmm2605/IUSENTRA/actions/runs/48192067810).
+Sono riusciti anche [Frontend React CI](https://github.com/antmm2605/IUSENTRA/actions/runs/48192067772),
+[CI Quality Overlay](https://github.com/antmm2605/IUSENTRA/actions/runs/48192067716),
+[Security Supply Chain](https://github.com/antmm2605/IUSENTRA/actions/runs/48192067727)
+e [CodeQL](https://github.com/antmm2605/IUSENTRA/actions/runs/48192067876):
+sei workflow di qualità complessivamente conclusi con successo.
+
+Il gate della copertura critica riporta `status: accepted`, `blocking: false`
+e **zero righe precedentemente coperte perse**. La candidata misura
+**90,67144%** (78.458 statement coperti su 86.530), uguale alla 2.490.35;
+la baseline rimisurata resta **90,65239%** (78.398 su 86.482). Soglie e regole
+restano invariate. SHA-256 dell'archivio del confronto:
+`aa4d72109dd05c6c4e51675c662a2e92cedf6854094a77cb5b551dd37ae388ac`.
+
+Il [deploy](https://github.com/antmm2605/IUSENTRA/actions/runs/48192067819/job/147922202511)
+è fallito nello step «Verifica e pulisci cache build prima del backup»:
+il formato usato per `docker inspect` non era compatibile con il formatter
+della CLI. Backup, build, distribuzione e manutenzione successiva sono stati
+saltati. La ricevuta del preflight registra `cleanup_attempted: false`,
+`cleanup_complete: false`, `decision: cleanup_blocked` e
+`command_failed:docker:exit_1`. Non è stata tentata la pulizia della cache.
+Il controllo immagini sempre eseguito riporta **0 immagini rimosse e 3
+conservate**. Questo tentativo non costituisce un rilascio della 2.490.36.
+
+La ricevuta è nell'artefatto Actions `16232744263`, archivio SHA-256
+`fda8d59d596caf9807a093cfe66a4db4aa4a438e61f92f6c0599e508421bab45`.
+Le prove automatiche avevano verificato la logica della manutenzione senza
+intercettare questa incompatibilità del comando Docker; il seguito aggiunge
+una prova sul formatter reale con dati sintetici.
+
+## 9 dicembre 2026 — Formatter Docker: candidata 2.490.37
+
+La candidata corregge l'inventario dei container usato dal controllo della
+cache: `.ID` mantiene `docker inspect` sul percorso tipizzato; il confronto
+JSON esatto dell'entrypoint elimina il `join` incompatibile con la risposta
+del percorso generico. La prova copre anche salute assente, etichette nulle,
+entrypoint vuoto o nullo e caratteri da proteggere nella codifica.
+
+La revisione ha individuato e corretto anche la funzione `json` usata nel
+template della cronologia Buildx: non è disponibile nel motore standard
+`text/template`. Il nuovo formato usa soltanto `printf` incorporato e
+codifica esadecimale dei quattro campi ammessi; la decodifica UTF-8 è
+controllata prima della pulizia. Gli altri dati del record non entrano
+nell'inventario.
+
+La suite `tests/test_hetzner_cleanup_build_cache.py` passa con **41 casi e
+zero skip**, usando **Docker CLI 28.5.2** e **Go 1.23.12** reali, con
+`GITHUB_ACTIONS=true`. Il test
+`test_real_docker_cli_formats_synthetic_container_metadata` esegue quattro
+varianti contro una API HTTP locale sintetica; il test
+`test_real_go_standard_template_formats_only_allowed_history_fields` esegue
+il motore standard Go. I due formati precedenti sono stati riprodotti in
+errore, rispettivamente per il tipo dell'entrypoint e per `function json not
+defined`; quelli corretti passano. Sei casi di cronologia malformata
+confermano il blocco prima della pulizia. Ruff è superato.
+
+La verifica integrata dei sei moduli di manutenzione comprende **126 test
+superati in 10,63 secondi**, inclusa questa suite; la compilazione del
+programma Go del controllo richiede 4,29 secondi. I contratti CI superano
+**21 test in 6,86 secondi**, con **146 statement coperti al 100%** nel loro
+perimetro. Questo valore riguarda i contratti CI; la copertura critica
+aggregata del progetto è riportata separatamente nelle sezioni dei run.
+Lo step CI «Formatter Docker e Buildx per deploy», dopo le dipendenze di
+sviluppo, controlla `docker --version` e `go version` ed esegue il modulo
+di test con limite di due minuti. In CI l'assenza degli strumenti è un
+errore, senza saltare la prova.
+
+Queste prove usano eseguibili reali con metadati sintetici: non sono un
+collaudo del daemon di produzione. La pulizia resta subordinata all'identità
+verificata del daemon e dei servizi; un errore dell'inventario continua a
+bloccare le rimozioni. Non cambiano il requisito di spazio del backup, la
+protezione degli archivi e dei volumi o le dipendenze applicative.
+
+Versione e OpenAPI sono allineati: **20 test packaging/OpenAPI superati in
+27,38 secondi** e controllo del generatore in modalità `--check` riuscito.
+La build Vite si conclude in 3,22 secondi e la provenienza conferma **905
+sorgenti e 330 asset**. Gli asset restano identici; cambia soltanto l'impronta
+di `frontend/package.json` nel manifesto. È ancora presente l'avviso Vite
+preesistente sull'import statico e dinamico di `RiscontriProcessuali.tsx`.
+
+Inventario e piano test sono stati rigenerati dal proprietario, senza
+variazioni, e il controllo `--check` è superato: i nuovi casi appartengono
+alla suite già registrata. Restano necessari CI sul nuovo SHA, backup e
+deploy riusciti, verifica reale della release sul server e ricevuta della
+manutenzione finale; nessun esito della 2.490.36 sostituisce questi controlli.

@@ -21,19 +21,21 @@ NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,63}")
 SHA = re.compile(r"[0-9a-f]{40}")
 SOCKETS = {"unix:///var/run/docker.sock", "unix:///run/docker.sock"}
 PROJECTS = {"iusentra", "iusentra-management"}
+# ID è il campo Go: Id forza il fallback JSON, che cambia i tipi e i campi null.
 CONTAINER_FORMAT = ('{{$data := ""}}{{$socket := ""}}{{range .Mounts}}'
                     '{{if eq .Destination "/data"}}{{$data = .Source}}{{end}}'
                     '{{if eq .Destination "/run/translation"}}{{$socket = .Source}}{{end}}{{end}}'
-                    '{"id":{{json .Id}},"image_id":{{json .Image}},"image":{{json .Config.Image}},'
+                    '{"id":{{json .ID}},"image_id":{{json .Image}},"image":{{json .Config.Image}},'
                     '"name":{{json .Name}},"running":{{json .State.Running}},"health":'
                     '{{if .State.Health}}{{json .State.Health.Status}}{{else}}"missing"{{end}},'
                     '"project":{{json (index .Config.Labels "com.docker.compose.project")}},'
                     '"service":{{json (index .Config.Labels "com.docker.compose.service")}},'
                     '"component":{{json (index .Config.Labels "io.iusentra.component")}},'
-                    '"translation":{{json (eq (join .Config.Entrypoint " ") "python /app/deploy/translation/run_verified_worker.py")}},'
+                    '"translation":{{json (eq (json .Config.Entrypoint) `["python","/app/deploy/translation/run_verified_worker.py"]`)}},'
                     '"data":{{json $data}},"socket_dir":{{json $socket}}}')
-HISTORY_FORMAT = ('{"context":{{json .Context}},"repository":{{json .VCSRepository}},'
-                  '"revision":{{json .VCSRevision}},"status":{{json .Status}}}')
+# Buildx history usa text/template senza FuncMap Docker: solo builtin, quattro stringhe.
+HISTORY_FORMAT = ('{"context":"{{printf "%x" .Context}}","repository":"{{printf "%x" .VCSRepository}}",'
+                  '"revision":"{{printf "%x" .VCSRevision}}","status":"{{printf "%x" .Status}}"}')
 
 
 class CleanupError(RuntimeError):
@@ -56,6 +58,22 @@ def require(value, code):
         raise CleanupError(code)
 
 
+def operation(args):
+    """Nome tecnico in allowlist: nessun ID, template, percorso o argomento utente."""
+    if args[0] != "docker":
+        return Path(args[0]).name
+    parts = args[3:] if args[1:2] == ["--context"] else args[1:]
+    if parts[:2] == ["buildx", "--builder"]:
+        parts = ["buildx", *parts[3:]]
+    for prefix in (("ps",), ("info",), ("context", "show"), ("context", "inspect"),
+                   ("container", "inspect"), ("image", "ls"), ("volume", "ls"),
+                   ("buildx", "du"), ("buildx", "prune"),
+                   ("buildx", "history", "ls"), ("buildx", "history", "inspect")):
+        if parts[:len(prefix)] == list(prefix):
+            return "docker." + ".".join(prefix)
+    return "docker"
+
+
 def command(args):
     try:
         env = dict(os.environ)
@@ -70,9 +88,9 @@ def command(args):
                 r'history[^\n]*not supported|unknown (?:method|service)[^\n]*(?:BuildHistory|History)|'
                 r'Unimplemented[^\n]*[Hh]istory', exc.stderr or "", re.IGNORECASE):
             raise HistoryUnavailable("build_history_unsupported") from exc
-        raise CleanupError("command_failed:" + Path(args[0]).name + ":exit_" + str(exc.returncode)) from exc
+        raise CleanupError("command_failed:" + operation(args) + ":exit_" + str(exc.returncode)) from exc
     except (OSError, subprocess.SubprocessError) as exc:
-        raise CleanupError("command_failed:" + Path(args[0]).name) from exc
+        raise CleanupError("command_failed:" + operation(args)) from exc
 
 
 def safe_path(path):
@@ -103,6 +121,17 @@ def project_repository(value):
         value = "https://github.com/" + value.removeprefix("git@github.com:")
     parsed = urlsplit(value)
     return parsed.hostname == "github.com" and parsed.path.rstrip("/").removesuffix(".git").lower() == "/antmm2605/iusentra"
+
+
+def decode_history_fields(payload):
+    value = json.loads(payload)
+    require(isinstance(value, dict) and set(value) == {"context", "repository", "revision", "status"}
+            and all(isinstance(item, str) for item in value.values()), "history_shape_invalid")
+    require(all(re.fullmatch(r"(?:[0-9a-f]{2})*", item) for item in value.values()), "history_hex_invalid")
+    try:
+        return {key: bytes.fromhex(item).decode("utf-8") for key, item in value.items()}
+    except UnicodeDecodeError as exc:
+        raise CleanupError("history_utf8_invalid") from exc
 
 
 def local_daemon(execute):
@@ -207,7 +236,7 @@ def history_scope(repo, execute, docker):
         require(len(parts) == 3 and parts[0] == docker[-1] and NAME.fullmatch(parts[1])
                 and re.fullmatch(r"[A-Za-z0-9]{15,64}", parts[2]), "history_ref_invalid")
         try:
-            item = json.loads(execute(prefix + ["inspect", ref, "--format", HISTORY_FORMAT]))
+            item = decode_history_fields(execute(prefix + ["inspect", ref, "--format", HISTORY_FORMAT]))
         except HistoryUnavailable:
             result["details_unsupported"] = result.get("details_unsupported", 0) + 1
             continue

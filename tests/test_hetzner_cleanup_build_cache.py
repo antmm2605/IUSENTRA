@@ -8,7 +8,10 @@ import os
 import shutil
 import subprocess
 import sys
+import time
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from threading import Thread
 
 import pytest
 
@@ -81,7 +84,9 @@ class Docker:
             result = self.history_details[sub[2]]
             if isinstance(result, Exception):
                 raise result
-            return json.dumps(result)
+            if isinstance(result, str):
+                return result
+            return json.dumps({key: value.encode("utf-8").hex() for key, value in result.items()})
         if sub == ["prune", "--all", "--force"]:
             self.pruned = True
             if self.prune_error:
@@ -91,8 +96,9 @@ class Docker:
 
     def add_history(self, **fields):
         ref = "default/default/historyrecord12345"
-        self.history = [{"ref": ref, "status": fields.pop("status", "completed")}]
-        self.history_details[ref] = {"context": str(self.repo), "repository": self.origin, "revision": CURRENT, **fields}
+        status = fields.pop("status", "completed")
+        self.history = [{"ref": ref, "status": status}]
+        self.history_details[ref] = {"context": str(self.repo), "repository": self.origin, "revision": CURRENT, "status": status, **fields}
 
 
 @pytest.fixture
@@ -181,6 +187,23 @@ def test_history_unsupported_is_explicit_but_real_errors_block(engine, where, un
         assert report["history"].get("error") == "build_history_unsupported" or report["history"].get("details_unsupported") == 1
 
 
+@pytest.mark.parametrize("payload,code", [
+    ([], "history_shape_invalid"),
+    ({"context": ""}, "history_shape_invalid"),
+    ({"context": None, "repository": "", "revision": "", "status": ""}, "history_shape_invalid"),
+    ({"context": "z1", "repository": "", "revision": "", "status": ""}, "history_hex_invalid"),
+    ({"context": "1", "repository": "", "revision": "", "status": ""}, "history_hex_invalid"),
+    ({"context": "ff", "repository": "", "revision": "", "status": ""}, "history_utf8_invalid"),
+])
+def test_malformed_history_blocks_before_prune(engine, payload, code):
+    engine.add_history()
+    engine.history_details[engine.history[0]["ref"]] = json.dumps(payload)
+    report = perform(engine)
+    assert not report["ok"] and not report["cleanup_attempted"] and not engine.pruned
+    assert report["errors"] == [code]
+    assert report["runtime_after"] == report["runtime_before"]
+
+
 @pytest.mark.parametrize("failure", ["prune_error", "cache_error_after", "runtime_change", "remove_image"])
 def test_failures_preserve_receipt_and_independent_after_checks(engine, failure):
     setattr(engine, failure, True)
@@ -238,6 +261,21 @@ def test_command_sanitizes_env_and_classifies_only_unsupported_history(monkeypat
     assert stderr not in str(caught.value)
 
 
+@pytest.mark.parametrize("arguments,expected", [
+    (["ps", "-aq", "--no-trunc"], "docker.ps"),
+    (["--context", "private-context", "container", "inspect", "private-id", "--format", "private-template"], "docker.container.inspect"),
+    (["--context", "private-context", "buildx", "--builder", "private-builder", "history", "inspect", "private-ref"], "docker.buildx.history.inspect"),
+])
+def test_command_error_identifies_operation_without_exposing_arguments(monkeypatch, arguments, expected):
+    def failed(args, **_kwargs):
+        raise subprocess.CalledProcessError(17, args, output="private-stdout", stderr="private-stderr")
+    monkeypatch.setattr(cleanup.subprocess, "run", failed)
+    with pytest.raises(cleanup.CleanupError) as caught:
+        cleanup.command(["docker", *arguments])
+    assert str(caught.value) == "command_failed:" + expected + ":exit_17"
+    assert "private" not in str(caught.value)
+
+
 def test_copied_standalone_cli_runs_outside_checkout_without_imports(tmp_path):
     path = tmp_path / "cache-cleanup.py"
     shutil.copyfile(SOURCE, path)
@@ -254,3 +292,121 @@ def test_cli_writes_atomic_private_json_for_guard_failure(engine, monkeypatch, c
     assert result == 1 and not report["ok"] and report["errors"] == ["repository_sha_mismatch"]
     assert report == json.loads(capsys.readouterr().out)
     assert report_path.stat().st_mode & 0o777 == 0o600
+
+
+@pytest.mark.parametrize("entrypoint,health,labels", [
+    (["/docker-entrypoint.sh"], {"Status": "healthy"}, {"com.docker.compose.project": "iusentra"}),
+    (None, None, None),
+    ([], None, {}),
+    (["python", "/app/deploy/translation/run_verified_worker.py"], {"Status": "healthy"}, None),
+])
+def test_real_docker_cli_formats_synthetic_container_metadata(tmp_path, entrypoint, health, labels):
+    """Formatter Docker vero; unico endpoint un'API HTTP locale con dati sintetici."""
+    docker = shutil.which("docker")
+    if docker is None:
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            pytest.fail("Docker CLI obbligatorio per verificare il formatter nella CI")
+        pytest.skip("Docker CLI assente nell'ambiente locale")
+    container_id = "d" * 64
+    name = '/iusentra-"quoted"\\worker\nline'
+    data = '/synthetic/"quoted"\\directory\nline'
+    state = {"Running": True, "Status": "running"}
+    if health is not None:
+        state["Health"] = health
+    body = {"Id": container_id, "Name": name, "Image": IMAGE, "State": state,
+            "Config": {"Image": "iusentra-app:" + CURRENT, "Entrypoint": entrypoint, "Labels": labels,
+                       "Env": ["SYNTHETIC_SECRET=must-not-appear"], "Cmd": ["must-not-appear"]},
+            "Mounts": [{"Type": "bind", "Source": data, "Destination": "/data"}]}
+    requests = []
+
+    class Handler(BaseHTTPRequestHandler):
+        def do_HEAD(self):
+            self.do_GET()
+
+        def do_GET(self):
+            requests.append((self.command, self.path))
+            if self.path == "/_ping":
+                payload = b"OK"
+            elif self.path == "/v1.47/containers/" + container_id + "/json":
+                payload = json.dumps(body).encode()
+            else:
+                self.send_error(404)
+                return
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Api-Version", "1.47")
+            self.send_header("Content-Length", str(len(payload)))
+            self.end_headers()
+            if self.command != "HEAD":
+                self.wfile.write(payload)
+
+        def log_message(self, *_args):
+            pass
+
+    server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+    thread = Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    env = {key: value for key, value in os.environ.items()
+           if key not in ("DOCKER_HOST", "DOCKER_CONTEXT", "DOCKER_TLS_VERIFY", "DOCKER_CERT_PATH", "BUILDX_BUILDER")}
+    env.update(DOCKER_API_VERSION="1.47", DOCKER_CONFIG=str(tmp_path / "docker-config"))
+    try:
+        result = subprocess.run([docker, "--host", "tcp://127.0.0.1:" + str(server.server_port),
+                                 "container", "inspect", container_id, "--format", cleanup.CONTAINER_FORMAT],
+                                check=False, capture_output=True, text=True, timeout=15, env=env)
+    finally:
+        server.shutdown()
+        thread.join(timeout=5)
+        server.server_close()
+    assert result.returncode == 0, result.stderr
+    value = json.loads(result.stdout)
+    assert value["id"] == container_id and value["name"] == name and value["data"] == data
+    assert value["health"] == ("healthy" if health else "missing")
+    assert value["project"] == (labels or {}).get("com.docker.compose.project", "")
+    assert value["translation"] is (entrypoint == ["python", "/app/deploy/translation/run_verified_worker.py"])
+    assert "must-not-appear" not in result.stdout and "Env" not in result.stdout and "Cmd" not in result.stdout
+    assert requests and all(method in ("GET", "HEAD") for method, _ in requests)
+
+
+@pytest.fixture(scope="module")
+def standard_go_template(tmp_path_factory):
+    go = os.environ.get("IUSENTRA_TEST_GO")
+    if not go and os.environ.get("GITHUB_ACTIONS") == "true":
+        go = shutil.which("go")
+    if not go:
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            pytest.fail("Compilatore Go obbligatorio per verificare il template history nella CI")
+        pytest.skip("Impostare IUSENTRA_TEST_GO al compilatore Go locale per questa prova")
+    root = tmp_path_factory.mktemp("standard-go-template")
+    source = root / "main.go"
+    source.write_text('''package main
+import ("encoding/json"; "os"; "text/template")
+type Record struct { Context, VCSRepository, VCSRevision, Status string; BuildArgs map[string]string }
+func main() {
+    var input struct { Format string; Record Record }
+    if err := json.NewDecoder(os.Stdin).Decode(&input); err != nil { panic(err) }
+    compiled, err := template.New("inspect").Parse(input.Format)
+    if err != nil { panic(err) }
+    if err := compiled.Execute(os.Stdout, input.Record); err != nil { panic(err) }
+}
+''')
+    executable = root / "template-probe"
+    env = dict(os.environ, GOTOOLCHAIN="local", GO111MODULE="off", GOPROXY="off", GOSUMDB="off",
+               GOENV="off", GOWORK="off", GOPATH=str(root / "gopath"), GOCACHE=str(root / "cache"))
+    started = time.monotonic()
+    result = subprocess.run([go, "build", "-o", str(executable), str(source)], check=False,
+                            capture_output=True, text=True, timeout=90, cwd=root, env=env)
+    assert result.returncode == 0, result.stderr
+    print("Compilazione probe Go standard (secondi):", round(time.monotonic() - started, 3))
+    return executable
+
+
+def test_real_go_standard_template_formats_only_allowed_history_fields(standard_go_template):
+    fields = {"context": '/synthetic/"quote"\\dir\nrow\x00/π',
+              "repository": "https://github.com/antmm2605/IUSENTRA", "revision": CURRENT, "status": "completed"}
+    record = dict(zip(("Context", "VCSRepository", "VCSRevision", "Status"), fields.values()))
+    record["BuildArgs"] = {"SYNTHETIC_SECRET": "must-not-appear"}
+    result = subprocess.run([str(standard_go_template)], check=False, capture_output=True, text=True, timeout=10,
+                            input=json.dumps({"Format": cleanup.HISTORY_FORMAT, "Record": record}))
+    assert result.returncode == 0, result.stderr
+    assert cleanup.decode_history_fields(result.stdout) == fields
+    assert "must-not-appear" not in result.stdout and "BuildArgs" not in result.stdout

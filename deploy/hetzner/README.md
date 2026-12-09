@@ -305,6 +305,16 @@ lo esegue e rimuove quella copia. Il rapporto distingue SHA candidato e
 stato realmente in esecuzione. La stessa verifica viene ripetuta dopo il
 deploy, prima della ricevuta complessiva della manutenzione.
 
+Dalla 2.490.37 il template dei container usa il campo Go `ID` e confronta
+l'entrypoint come lista JSON esatta. Il formato della cronologia Buildx usa
+soltanto funzioni Go standard e trasporta in esadecimale i quattro campi
+tecnici selezionati, poi decodificati e validati dall'helper. Non richiede
+le funzioni aggiuntive disponibili soltanto nel formatter Docker.
+Il gate iniziale della CI esegue il client Docker reale contro un'API HTTP
+locale sintetica e il motore Go `text/template` usato da Buildx. Verifica
+anche campi facoltativi assenti e caratteri speciali; in GitHub Actions
+l'assenza degli strumenti richiesti fa fallire il controllo.
+
 L'helper identifica il daemon Unix locale e fissa esplicitamente contesto e
 builder negli inventari. Esamina lo stack e i metadati disponibili della
 build, rifiutando indicatori di progetti estranei, build attive o runtime

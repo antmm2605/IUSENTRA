@@ -1,3 +1,8 @@
+## 2.490.37 — 09/12/2026
+
+- Corregge i formati degli inventari dei container e della cronologia build usati dalla manutenzione del deploy, che nella 2.490.36 si interrompeva prima del backup. Mantiene il blocco della pulizia quando non sono verificabili identità del daemon e servizi in esecuzione.
+- Verifica i formatter con la CLI Docker reale, il motore standard dei template Go e dati sintetici. Le risposte della cronologia non valide bloccano la pulizia; restano invariati soglie del backup, archivi, volumi e immagini protette.
+
 ## 2.490.36 — 09/12/2026
 
 - Predispone il recupero della sola cache di build Docker inutilizzata prima del backup e dopo il deploy, previa identificazione del daemon IUSENTRA. La verifica dello spazio richiesto per il backup resta invariata.

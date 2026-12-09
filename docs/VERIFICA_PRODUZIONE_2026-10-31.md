@@ -13,6 +13,34 @@ distribuite (deploy del 29/10 fermo su un turno CI oltre il tempo).
 
 ## Registro dei punti
 
+### 9 dicembre 2026 — Inventario Docker del deploy, candidata 2.490.37
+
+La 2.490.36, commit `f3600ede360ddf8a3ff5d7aa19fe3fced65f39c4`, ha
+superato i 132 controlli richiesti, il gate finale e i sei workflow di qualità.
+Prove: [CI](https://github.com/antmm2605/IUSENTRA/actions/runs/48192067720)
+e [Required Gates](https://github.com/antmm2605/IUSENTRA/actions/runs/48192067810).
+Copertura critica accettata al 90,67144%, uguale alla 2.490.35, con baseline
+rimisurata del 90,65239% e nessuna riga coperta persa.
+
+Il [deploy](https://github.com/antmm2605/IUSENTRA/actions/runs/48192067819/job/147922202511)
+si è fermato sull'inventario Docker prima del backup: il template di
+`docker inspect` non era compatibile con il formatter della CLI. La ricevuta
+attesta `cleanup_attempted: false`; la pulizia della cache non è stata tentata.
+Il controllo immagini ha rimosso zero immagini e ne ha conservate tre.
+Backup, build e distribuzione sono stati saltati: nessun rilascio della 2.490.36.
+
+La candidata 2.490.37 corregge l'inventario dei container e il template della
+cronologia Buildx. La suite dedicata supera 41 casi senza skip, con CLI
+Docker e motore standard Go reali su dati sintetici; i formati precedenti
+sono stati riprodotti in errore. Restano invariati i controlli preventivi
+della manutenzione e le soglie del backup. L'integrata di manutenzione passa
+126 test; i contratti CI ne passano 21, con i loro 146 statement coperti al
+100%. Un nuovo step CI esegue la prova dei formatter con Docker e Go,
+senza skip se gli strumenti mancano. Stato: correzione verificata localmente;
+nuova CI, distribuzione e verifica sul daemon di produzione ancora da
+riscontrare. Il verbale `VERIFICA_RICERCA_STUDIO_2026-12-08.md` conserva
+ricevute, riferimenti e limiti.
+
 ### 9 dicembre 2026 — CI accettata, deploy fermo sullo spazio; candidata 2.490.36
 
 Il commit `299abe14d4d000c6afd6dfd6afe8e19c7d7fd92c` (2.490.35) ha

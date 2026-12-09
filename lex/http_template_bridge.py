@@ -183,10 +183,21 @@ def template_http_payload(*, user, studio, data: dict[str, Any], question: str, 
         if procura_attiva:
             active["model_code"] = "CIV_PROC_001"
         data = {**data, "active_context": active}
-    return build_bounded_http_payload(
+    payload = build_bounded_http_payload(
         user=user, studio=studio, data=data, current_user_message=question,
         resolved_effective_question=question, attachments=[],
         studio_context={"effective_question": question, "focus_topic": "template_act",
                         "focus_label": "Template atti", "active_context": active,
                         "request_profile": {"intent": "template_act_prefill", "source_mode": "internal"}},
     )
+    risposta = str((payload or {}).get("answer") or "")
+    # Con più clienti o fascicoli compatibili, con un cliente non trovato o con riferimenti discordanti la scelta resta
+    # all'avvocato: nessuna bozza su un'ipotesi. Con più
+    # modelli possibili la bozza si compila solo se il catalogo ne indica uno certo (lex/bozza_atto.scegli_modello).
+    rifiuti = ("non scelgo al posto tuo", "Non ho trovato un cliente visibile", "non coincide", "Non posso usare il fascicolo",
+               "Non ho trovato un fascicolo visibile", "Il tuo profilo non consente")
+    if not any(frase in risposta for frase in rifiuti):
+        from .bozza_atto_runtime import aggiungi_bozza
+
+        payload = aggiungi_bozza(payload, question, fascicolo_id=str(active.get("case_id") or ""))
+    return payload

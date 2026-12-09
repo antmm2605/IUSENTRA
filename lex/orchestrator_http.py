@@ -1090,6 +1090,14 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
     if modifica_soggetto := modifica_soggetto_http_payload(question):
         return modifica_soggetto
 
+    from .bozza_atto_runtime import conferma_salvataggio_http_payload, narrativa_http_payload
+
+    if salvataggio_bozza := conferma_salvataggio_http_payload(question):
+        return salvataggio_bozza
+
+    if narrativa_bozza := narrativa_http_payload(question):
+        return narrativa_bozza
+
     from .http_elenco_soggetti import elenco_soggetti_http_payload
 
     if elenco_soggetti := elenco_soggetti_http_payload(question):
@@ -1563,20 +1571,24 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
         return None
     payload = payload_harness(question, risposta_certa=_risposta_certa_http, fascicolo_id=fascicolo_id)
     dettaglio = (payload or {}).get("lex_harness") or {}
-    if fascicolo_id and dettaglio.get("kind") == "redazione" and dettaglio.get("draft"):
-        payload["answer"] += _salva_bozza_nel_fascicolo(fascicolo_id, dettaglio)
+    if payload is not None and (dettaglio.get("kind") == "redazione" or _richiesta_di_redazione(question)):
+        # La bozza è il modello del catalogo compilato con i dati del software; nel fascicolo si salva solo
+        # su conferma esplicita dell'avvocato (lex/bozza_atto_runtime.py).
+        from .bozza_atto_runtime import aggiungi_bozza
+
+        payload = aggiungi_bozza(payload, question, fascicolo_id=fascicolo_id,
+                                 bozza_della_regola=str(dettaglio.get("draft") or ""))
     return payload
 
 
-def _salva_bozza_nel_fascicolo(fascicolo_id: str, dettaglio: dict[str, Any]) -> str:
-    """La bozza chiesta dentro un fascicolo diventa un PDF tra le bozze del fascicolo (mai firmato né inviato)."""
-    from web.services.lex_bozza_fascicolo import nota_nella_risposta, salva_bozza
+def _richiesta_di_redazione(question: str) -> bool:
+    """La domanda chiede di preparare un atto (anche quando l'harness chiede prima di scegliere lo strumento)."""
+    try:
+        from .harness.comprensione import comprendi
 
-    righe = [r.strip() for r in str(dettaglio.get("draft") or "").splitlines() if r.strip()]
-    titolo = (righe[1] if len(righe) > 1 else (righe[0] if righe else "Bozza")).capitalize()
-    scheda = ((dettaglio.get("registro") or {}).get("14_modello_atto") or {}).get("scheda") or ""
-    esito = salva_bozza(fascicolo_id, titolo=titolo, testo=str(dettaglio.get("draft")), modello=scheda)
-    return nota_nella_risposta(esito)
+        return comprendi(question).tipo == "redazione"
+    except Exception:  # noqa: BLE001 - nel dubbio la risposta resta quella dell'harness
+        return False
 
 
 def _structured_query_stream(payload):

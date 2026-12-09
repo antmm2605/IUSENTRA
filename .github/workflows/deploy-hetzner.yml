@@ -269,29 +269,35 @@ jobs:
         if: ${{ steps.gate.outputs.superato != 'true' && steps.current.outputs.already_deployed != 'true' && env.NO_BACKUP_REQUESTED != 'true' }}
         run: |
           set -euo pipefail
-          scp -i ~/.ssh/id_deploy \
-              -o BatchMode=yes \
-              -o ConnectTimeout=15 \
-              -o StrictHostKeyChecking=yes \
-              -o UserKnownHostsFile=~/.ssh/known_hosts \
-              deploy/hetzner/backup_structured.py \
-              "${HETZNER_USER}@${HETZNER_HOST}:/tmp/iusentra-backup-structured.py"
-          ssh -i ~/.ssh/id_deploy \
-              -o BatchMode=yes \
-              -o ConnectTimeout=15 \
-              -o ServerAliveInterval=30 \
-              -o ServerAliveCountMax=20 \
-              -o StrictHostKeyChecking=yes \
-              -o UserKnownHostsFile=~/.ssh/known_hosts \
-              "${HETZNER_USER}@${HETZNER_HOST}" \
-              'set -euo pipefail
-               trap "rm -f /tmp/iusentra-backup-structured.py" EXIT
-               timeout 290 python3 /tmp/iusentra-backup-structured.py \
-                 --source-root /opt/iusentra/data/tenants \
-                 --backup-dir /opt/iusentra/backups \
-                 --retention-count 1 \
-                 --min-free-gib 2 \
-                 --prune-legacy-single-db'
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          [[ "$GITHUB_RUN_ID" =~ ^[0-9]+$ && "$GITHUB_RUN_ATTEMPT" =~ ^[1-9][0-9]*$ ]] || exit 1
+          mkdir -p artifacts/deploy
+          runner="$RUNNER_TEMP/iusentra-backup-structured-${GITHUB_SHA}.pyz"
+          # Include deploy/hetzner/backup_structured.py e helper dal solo checkout verificato.
+          python3 deploy/hetzner/build_backup_runner.py "$runner"
+          digest="$(sha256sum "$runner" | cut -d ' ' -f 1)"
+          [[ "$digest" =~ ^[0-9a-f]{64}$ ]] || exit 1
+          ssh_args=(-i "$HOME/.ssh/id_deploy" -o BatchMode=yes -o IdentitiesOnly=yes -o ConnectTimeout=15
+                    -o ServerAliveInterval=30 -o ServerAliveCountMax=20 -o StrictHostKeyChecking=yes
+                    -o UserKnownHostsFile="$HOME/.ssh/known_hosts" -o GlobalKnownHostsFile=/dev/null)
+          target="${HETZNER_USER}@${HETZNER_HOST}"
+          remote_dir="$(ssh "${ssh_args[@]}" "$target" 'umask 077; mktemp -d /tmp/iusentra-backup-runner.XXXXXXXX')"
+          [[ "$remote_dir" =~ ^/tmp/iusentra-backup-runner\.[A-Za-z0-9]{8}$ ]] || exit 1
+          remote="$remote_dir/backup.pyz"
+          cleanup_runner() {
+            ssh "${ssh_args[@]}" "$target" "rm -f '$remote'; rmdir '$remote_dir'" || true
+          }
+          trap cleanup_runner EXIT
+          scp "${ssh_args[@]}" "$runner" "$target:$remote"
+          ssh "${ssh_args[@]}" "$target" \
+            "set -euo pipefail; \
+             printf '%s  %s\n' '$digest' '$remote' | sha256sum -c - >/dev/null; \
+             timeout --kill-after=60 3660 python3 '$remote' \
+               --source-root /opt/iusentra/data/tenants --backup-dir /opt/iusentra/backups \
+               --retention-count 1 --min-free-gib 2 --prune-legacy-single-db \
+               --attempt-id '${GITHUB_RUN_ID}:${GITHUB_RUN_ATTEMPT}' --recover-interrupted" \
+            2> >(tee artifacts/deploy/backup-progress.log >&2) \
+            | tee artifacts/deploy/backup-result.json
 
       - name: Installa e configura il modello Lex (deploy/hetzner/lex_modello.json)
         if: ${{ steps.gate.outputs.superato != 'true' }}

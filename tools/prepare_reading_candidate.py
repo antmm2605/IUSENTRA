@@ -17,8 +17,21 @@ BASE_SHA = "7df5f307c34fea470edafa44e182c8d2b04c9d8b"
 REPOSITORY = "antmm2605/IUSENTRA"
 ROOT = Path.cwd()
 OUT = ROOT / "artifacts/reading-release"
-ALLOWED_ROOTS = {"pct", "web", "lex", "tools", "tests", "frontend", "local_signer_mod", "deploy", "docs", ".github"}
+ALLOWED_ROOTS = {"pct", "web", "lex", "tools", "tests", "frontend", "local_signer_mod", "deploy", "docs", ".github", "legal_document_ingestion"}
 PREPARATION_ONLY = {".github/workflows/prepare-reading-release.yml", "tools/prepare_reading_candidate.py", "deploy/hetzner/diagnose_structured_backup.py"}
+# Patch backup verificata separatamente: 203 test, zero failure/error/skip.
+# Ricevuta: actions/runs/48275317693/artifacts/16270075380.
+VALIDATED_BASE_OVERRIDES = {
+    "deploy/hetzner/backup_runtime.py": "dc8227c355ea2806fc1812b8e371cce98c6b8923",
+    "deploy/hetzner/backup_publication.py": "e8e166036c0510529e1797677ec66ec60e7c9741",
+    "deploy/hetzner/backup_recovery.py": "6c2e9f9223b97f832619f7a9e72066554334c464",
+    "deploy/hetzner/backup_structured.py": "44d6af88a7adbd9d3149d2263600d407bff1ece1",
+    "deploy/hetzner/build_backup_runner.py": "b9f2aafec5eeec2a780f4ac0dcb0cd15ffced7d5",
+    "tests/test_hetzner_structured_backup.py": "5a965aaa32cbf1d154d0c85bd65ac94ac0021536",
+    ".github/workflows/deploy-hetzner.yml": "e591683f9d8b7d5a238f8be957b6414a8b7875b8",
+    "tests/test_hetzner_backup_publication.py": "2f568df558a36ff2e92ce10b3eae25f93b1ecc25",
+    ".github/workflows/ci.yml": "7826d88b0ebf1f00e5af7a7b560ae3557a39bdfc"
+}
 
 
 def git_sha(content):
@@ -62,8 +75,14 @@ def main():
     subprocess.run(["git","merge-base","--is-ancestor",BASE_SHA,"HEAD"],check=True)
     changed = set(subprocess.check_output(
         ["git","diff","--name-only",BASE_SHA,"HEAD"]).decode().splitlines())
-    if not changed.issubset(PREPARATION_ONLY):
-        raise SystemExit("La base contiene altre modifiche: " + json.dumps(sorted(changed-PREPARATION_ONLY)))
+    unreviewed = changed - PREPARATION_ONLY - set(VALIDATED_BASE_OVERRIDES)
+    if unreviewed:
+        raise SystemExit("La base contiene altre modifiche: " + json.dumps(sorted(unreviewed)))
+    for name in changed & set(VALIDATED_BASE_OVERRIDES):
+        expected = VALIDATED_BASE_OVERRIDES[name]
+        actual = subprocess.check_output(["git", "rev-parse", "HEAD:" + name]).decode().strip()
+        if actual != expected:
+            raise SystemExit("Patch di base non corrispondente alla prova: " + name)
     manifest = json.loads(read_blob(MANIFEST_SHA))
     if manifest.get("base_sha") != BASE_SHA:
         raise SystemExit("Baseline diversa.")

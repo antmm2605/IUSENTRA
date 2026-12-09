@@ -126,6 +126,8 @@ def test_ocr_not_promoted_and_changed_sql_version_resumes(tmp_path):
 
 
 def test_category_upgrade_preserves_decisions_deliveries_and_auxiliary_objects(tmp_path):
+    from uuid import UUID
+
     from pct.registro_letture.controller_schema import VERSIONE
     from pct.registro_letture.repository import SCHEMA_SQLITE
     from tools.prepare_reading_runtime import prepare_queue
@@ -141,7 +143,13 @@ def test_category_upgrade_preserves_decisions_deliveries_and_auxiliary_objects(t
         conn.execute("INSERT INTO letture_consegne (id,tenant_id,fascicolo_id,fatto_id,presidio,stato,riferimento,aggiornato_il) VALUES ('receipt','tenant','case','old','agenda','consegnato','existing-appointment','date')")
     readonly = RegistroLetture(path, read_only=True)
     assert prepare_queue(readonly, "tenant", tmp_path / "backups")
-    with sqlite3.connect(tmp_path / "backups" / VERSIONE / "studio.db") as backup:
+    backups = list((tmp_path / "backups" / VERSIONE).iterdir())
+    assert len(backups) == 1
+    backup_dir = backups[0]
+    assert backup_dir.is_dir() and UUID(backup_dir.name).hex == backup_dir.name
+    snapshot = backup_dir / "studio.db"
+    assert snapshot.is_file()
+    with sqlite3.connect(snapshot) as backup:
         assert backup.execute("SELECT * FROM letture_fatti").fetchall() == before
         assert "'metadato_fascicolo'" not in backup.execute(
             "SELECT sql FROM sqlite_master WHERE name='letture_fatti'").fetchone()[0]

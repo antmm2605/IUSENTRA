@@ -189,6 +189,7 @@ def test_queue_preparation_backs_up_legacy_sqlite_before_ddl(tmp_path):
     import hashlib
     import json
     import sqlite3
+    from uuid import UUID
 
     from pct.registro_letture import RegistroLetture
     from pct.registro_letture.controller_schema import VERSIONE
@@ -205,7 +206,10 @@ def test_queue_preparation_backs_up_legacy_sqlite_before_ddl(tmp_path):
     destination = tmp_path / 'verified-backup'
     assert prepare_queue(readonly,'study-a',destination)
     assert not prepare_queue(readonly,'study-a',destination)
-    backup_dir = destination / VERSIONE
+    backups = list((destination / VERSIONE).iterdir())
+    assert len(backups) == 1
+    backup_dir = backups[0]
+    assert backup_dir.is_dir() and UUID(backup_dir.name).hex == backup_dir.name
     manifest = json.loads((backup_dir/'manifest.json').read_text())
     snapshot = backup_dir/'studio.db'
     assert hashlib.sha256(snapshot.read_bytes()).hexdigest() == manifest['backup']['sha256']

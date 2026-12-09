@@ -58,14 +58,26 @@ def test_senza_richiesta_di_calcolo_non_si_sceglie_un_calcolatore(domanda):
     assert scegli_strumento(domanda, titoli) == ""
 
 
-def test_scelte_non_indicate_sono_dichiarate_come_ipotesi():
+def test_il_regime_degli_interessi_non_indicato_si_chiede_non_si_suppone():
+    """Collaudo in chat del 06/12/2026: il regime non riconosciuto ricadeva sulla prima opzione (interessi legali) anche
+    quando la domanda chiedeva gli interessi del d.lgs. 231/2002. Ora il regime è una scelta decisiva: senza un nome o un
+    sinonimo univoco resta fra le incerte e Lex lo chiede."""
     campi = schema_calcolatore("interessi")["campi"]
     dati = estrai("calcola gli interessi su 1.000 euro dal 01/01/2025 al 31/12/2025", campi)
-    assert dati.valori["int_tipo"] == "legali" and dati.valori["int_capitale"] == "1000"
+    assert "int_tipo" not in dati.valori and dati.incerte and dati.incerte[0][0] == "int_tipo"
+    assert dati.valori["int_capitale"] == "1000"
     assert dati.valori["int_data_inizio"] == "2025-01-01" and dati.valori["int_data_fine"] == "2025-12-31"
-    assert dati.ipotesi and "Regime" in dati.ipotesi[0]
+    assert not any("Regime" in i for i in dati.ipotesi)
     mora = estrai("calcola gli interessi di mora commerciale su 1.000 euro dal 01/01/2025 al 31/12/2025", campi)
-    assert mora.valori["int_tipo"] == "mora_commerciale" and not mora.ipotesi
+    assert mora.valori["int_tipo"] == "mora_commerciale" and not mora.ipotesi and not mora.incerte
+    legali = estrai("calcola gli interessi legali su 1.000 euro dal 01/01/2025 al 31/12/2025", campi)
+    assert legali.valori["int_tipo"] == "legali" and not legali.incerte
+
+
+def test_le_altre_scelte_non_indicate_restano_ipotesi_dichiarate():
+    campi = schema_calcolatore("contributo_unificato")["campi"]
+    dati = estrai("calcola il contributo unificato per una causa di valore 30.000 euro", campi)
+    assert dati.valori["cu_grado"] == "primo_grado" and any("Grado" in i for i in dati.ipotesi) and not dati.incerte
 
 
 def test_valori_in_formato_italiano():

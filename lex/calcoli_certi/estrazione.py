@@ -4,8 +4,11 @@
   altre nell'ordine in cui compaiono, ai campi data rimasti nell'ordine del modulo;
 - importi in euro: al primo campo numerico che parla di somme (capitale, valore,
   importo, canone, retribuzione…), poi ai successivi;
-- scelte: l'opzione il cui nome compare nella domanda; se non compare si usa la
-  prima del modulo e la risposta lo dichiara come ipotesi da correggere;
+- scelte: l'opzione il cui nome o un suo sinonimo dichiarato compare nella domanda;
+  se non compare si usa la prima del modulo e la risposta lo dichiara come ipotesi
+  da correggere; per le scelte che cambiano il regime giuridico del calcolo
+  (``SCELTE_DECISIVE``: interessi legali o di mora commerciale) non si prende mai
+  la prima: la scelta resta fra le ``incerte`` e Lex la chiede;
 - mesi: «da gennaio 2024 a marzo 2025» (o 01/2024 e 03/2025) vanno ai campi
   anno/mese iniziali e finali, solo se nella domanda ci sono esattamente due mesi;
 - età, punti di invalidità e giorni: solo se la domanda li nomina in modo univoco
@@ -52,6 +55,38 @@ def _numero(grezzo: str) -> str:
 class DatiEstratti:
     valori: dict[str, str] = field(default_factory=dict)
     ipotesi: list[str] = field(default_factory=list)
+    # Scelte decisive che la domanda non indica in modo univoco: (campo, etichetta, opzioni). Lex le chiede.
+    incerte: list[tuple[str, str, list[str]]] = field(default_factory=list)
+
+
+# Regime degli interessi (testo senza accenti). Art. 2, lett. e), d.lgs. 231/2002: gli «interessi legali di mora» delle
+# transazioni commerciali sono al tasso di riferimento BCE maggiorato di otto punti, non al saggio dell'art. 1284, c. 1, c.c.
+_MORA_COMMERCIALE = (r"transazion\w* commercial|mora commercial|commercial\w* di mora|interess\w*(?: di mora| moratori)? commercial|"
+                     r"moratori\w* commercial|231\s*/\s*(?:20)?02|d\.?\s?lgs\.?\s*(?:n\.?\s*)?231\b|decreto legislativo (?:n\.?\s*)?231\b|"
+                     r"\bbce\b|banca centrale europea|tasso di riferimento|maggiorat\w* di (?:8|otto|7|sette) punti|"
+                     r"(?:8|otto) punti percentuali|\b(?:tra|fra) imprese\b|interessi legali di mora|ritard\w* di pagamento")
+_REGIME_INTERESSI = (
+    ("legali_1284_4", r"1284[^.;]{0,30}(?:quarto comma|comma 4\b|c\.?\s?4\b|co\.?\s?4\b)|dalla domanda giudiziale"),
+    ("mora_commerciale", _MORA_COMMERCIALE),
+    ("convenzionale", r"convenzional|pattuit|tasso (?:concordato|contrattuale|di contratto)"),
+    ("manuale", r"tasso (?:manuale|indicato a mano)"),
+    ("legali", r"interess\w* legali?\b(?! di mora)|tasso legale|saggio legale|saggio degli interessi legali|\b1284\b"),
+)
+SINONIMI_SCELTE: dict[str, tuple[tuple[str, str], ...]] = {
+    "int_tipo": _REGIME_INTERESSI, "acc_tipo": _REGIME_INTERESSI, "note_interessi_tipo": _REGIME_INTERESSI,
+}
+# Scelte in cui la prima opzione del modulo darebbe un risultato di un altro regime: mai scelte per ripiego.
+SCELTE_DECISIVE = frozenset(SINONIMI_SCELTE)
+
+
+def _scelta_dai_sinonimi(nome: str, opzioni: list[dict[str, Any]], testo: str) -> str | None:
+    """Il valore indicato dai sinonimi, solo se univoco. La combinazione dell'art. 1284, c. 4, prevale perché nomina
+    insieme il saggio legale e quello del d.lgs. 231/2002; due regimi diversi nella stessa domanda restano incerti."""
+    ammessi = {str(o.get("value", "")) for o in opzioni}
+    trovati = [valore for valore, schema in SINONIMI_SCELTE.get(nome, ()) if valore in ammessi and re.search(schema, testo)]
+    if "legali_1284_4" in trovati:
+        return "legali_1284_4"
+    return trovati[0] if len(trovati) == 1 else None
 
 
 def _visibile(campo: dict[str, Any], valori: dict[str, str], campi: list[dict[str, Any]]) -> bool:
@@ -83,6 +118,13 @@ def estrai(domanda: str, campi: list[dict[str, Any]]) -> DatiEstratti:
             etichetta = _norm(campo.get("label", "")).strip()
             risposte = set(re.findall(rf"\b{re.escape(etichetta)}\s*[:=]\s*(si|no)\b", testo)) if etichetta else set()
             trovata = next((o for o in opzioni if risposte == {_norm(o["label"])}), None)
+        elif campo["name"] in SINONIMI_SCELTE:
+            valore = _scelta_dai_sinonimi(campo["name"], opzioni, testo)
+            trovata = next((o for o in opzioni if str(o.get("value", "")) == valore), None)
+            if trovata is None and campo["name"] in SCELTE_DECISIVE:
+                esito.incerte.append((campo["name"], str(campo.get("label", campo["name"])),
+                                      [str(o.get("label", o.get("value", ""))) for o in opzioni]))
+                continue
         else:
             trovata = next((o for o in opzioni if _norm(o.get("label", "")) and _norm(o.get("label", "")) in testo), None)
             if trovata is None:

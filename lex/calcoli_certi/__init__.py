@@ -920,6 +920,15 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nu
             dati.ipotesi.append("Nessun rimborso o anticipazione indicato")
     else:
         dati = estrai(domanda, campi)
+    if dati.incerte:
+        # Regime non indicato o indicato in due modi: si chiede, non si calcola con la prima opzione del modulo.
+        _nome, etichetta, opzioni = dati.incerte[0]
+        return RispostaCerta(
+            f"Per il calcolo «{titolo}» devo sapere quale {etichetta.lower()} applicare: "
+            + "; ".join(opzioni) + ". Il risultato cambia con il regime: indicalo e rifaccio il calcolo "
+            f"(oppure compila il calcolatore: {_collegamento(tool)}).",
+            [], f"calcolatore_dati_mancanti:{tool}",
+        )
     if tool == "reversibilita":
         if not nuovo and ("mensile" in testo_calcolo or "rev_reddito_beneficiario" not in dati.valori):
             return RispostaCerta(

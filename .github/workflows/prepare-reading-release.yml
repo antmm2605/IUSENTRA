@@ -54,6 +54,102 @@ jobs:
         if: always()
         run: rm -f "$RUNNER_TEMP/backup-diagnosis-ssh/identity" "$RUNNER_TEMP/backup-diagnosis-ssh/known_hosts"
 
+  backup_contracts:
+    name: Backup e pulizia su archivi sintetici
+    runs-on: ubuntu-26.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    env:
+      PYTHONPATH: ${{ github.workspace }}
+      PYTHONUNBUFFERED: "1"
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 32
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Dipendenze bloccate del progetto
+        run: |
+          python -m pip install --upgrade pip wheel setuptools
+          pip install -c requirements/constraints.txt -r requirements.txt
+          pip install -c requirements/constraints.txt -r requirements-dev.txt
+          docker --version
+          go version
+      - name: Applica solo la patch backup nel runner isolato
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import importlib.util
+          import json
+          import py_compile
+          import subprocess
+          from pathlib import Path
+          spec = importlib.util.spec_from_file_location("candidate_loader", "tools/prepare_reading_candidate.py")
+          loader = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(loader)
+          manifest_sha = "8d437ddc2c2655a5e800c13560284770dc508d8a"
+          manifest = json.loads(loader.read_blob(manifest_sha))
+          assert manifest["product_base"] == "7df5f307c34fea470edafa44e182c8d2b04c9d8b"
+          allowed = {
+              "deploy/hetzner/backup_runtime.py",
+              "deploy/hetzner/backup_publication.py",
+              "deploy/hetzner/backup_recovery.py",
+              "deploy/hetzner/backup_structured.py",
+              "deploy/hetzner/build_backup_runner.py",
+              "tests/test_hetzner_structured_backup.py",
+              "tests/test_hetzner_backup_publication.py",
+              ".github/workflows/deploy-hetzner.yml",
+          }
+          assert {entry["path"] for entry in manifest["files"]} == allowed
+          assert len(manifest["files"]) == len(allowed)
+          out = Path("artifacts/backup-contracts")
+          out.mkdir(parents=True, exist_ok=True)
+          (out / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+          for entry in manifest["files"]:
+              assert entry.get("mode", "100644") == "100644"
+              target = loader.target_path(entry["path"])
+              target.write_bytes(loader.read_blob(entry["sha"]))
+              if target.suffix == ".py":
+                  py_compile.compile(str(target), doraise=True)
+          changed = set(subprocess.check_output(["git", "diff", "--name-only"]).decode().splitlines())
+          assert changed.issubset(allowed), sorted(changed - allowed)
+          print(json.dumps({"manifest_sha": manifest_sha, "files": len(allowed), "server_access": False}))
+          PY
+      - name: Interruzioni ripresa conservazione e formatter Docker
+        run: |
+          timeout 300 python -m pytest -o addopts= -q --tb=short \
+            --junitxml=artifacts/backup-contracts/results.xml \
+            tests/test_hetzner_structured_backup.py \
+            tests/test_hetzner_backup_publication.py \
+            tests/test_hetzner_backup_retention.py \
+            tests/test_hetzner_post_deploy_cleanup.py \
+            tests/test_hetzner_cleanup_build_cache.py
+          python - <<'PY'
+          import json
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          root = ET.parse("artifacts/backup-contracts/results.xml").getroot()
+          suites = list(root.iter("testsuite"))
+          totals = {key: sum(int(suite.get(key, 0)) for suite in suites) for key in ("tests", "failures", "errors", "skipped")}
+          assert totals["tests"] > 109 and not any(totals[key] for key in ("failures", "errors", "skipped")), totals
+          Path("artifacts/backup-contracts/result.json").write_text(json.dumps(totals, indent=2) + "\n", encoding="utf-8")
+          print(json.dumps(totals))
+          PY
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: backup-contracts-${{ github.sha }}
+          path: artifacts/backup-contracts
+          retention-days: 14
+          if-no-files-found: error
+
   prepare:
     if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/main'
     concurrency:

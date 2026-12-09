@@ -534,3 +534,11 @@ for (const href of [
   assert.ok(pulsante < risposta && risposta < fonti, 'pulsante sopra, fonti sotto')
   assert.equal(html.split('data-lex-action=').length - 1, 1)
 }
+
+// Collaudo chat 07/12/2026: «(/strumenti-legali/?tool=garanzia_vizi_vendita)» diventava «tool=garanziavizivendita»
+// perché i trattini bassi dell'indirizzo erano letti come corsivo.
+const calcolatore = hooks.renderInlineMarkdown('compilarli in Strumenti legali (/strumenti-legali/?tool=garanzia_vizi_vendita).')
+assert.match(calcolatore, /href="\/strumenti-legali\/\?tool=garanzia_vizi_vendita"/)
+assert.doesNotMatch(calcolatore, /<em>/)
+assert.match(hooks.renderInlineMarkdown('una parola _in corsivo_ resta corsiva'), /<em>in corsivo<\/em>/)
+assert.doesNotMatch(hooks.renderInlineMarkdown('codice cau_reclamo_cautelare nel testo'), /<em>/)

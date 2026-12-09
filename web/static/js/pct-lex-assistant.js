@@ -172,11 +172,16 @@
     raw = raw.replace(/(^|[\s(])((?:https?:\/\/)[^\s<)]+?)([.,;:!?)]?)(?=$|\s)/g, function (_match, prefix, url, suffix) {
       return prefix + tokenFor(tokens, linkHtml(url, url)) + (suffix || '');
     });
+    // Collegamenti interni scritti tra parentesi («(/strumenti-legali/?tool=garanzia_vizi_vendita)»): diventano
+    // collegamenti interi, così i trattini bassi dell'indirizzo non si leggono come corsivo (collaudo 07/12/2026).
+    raw = raw.replace(/\((\/(?![\/\\])[A-Za-z0-9_\-\/?=&%.#]+)\)/g, function (_match, url) {
+      return '(' + tokenFor(tokens, linkHtml(url, url)) + ')';
+    });
     var html = escapeHtml(raw)
       .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
       .replace(/__([^_]+)__/g, '<strong>$1</strong>')
       .replace(/\*([^*\n]+)\*/g, '<em>$1</em>')
-      .replace(/_([^_\n]+)_/g, '<em>$1</em>');
+      .replace(/(^|[^A-Za-z0-9])_([^_\n]+)_(?![A-Za-z0-9])/g, '$1<em>$2</em>');
     return restoreTokens(html, tokens);
   }
 

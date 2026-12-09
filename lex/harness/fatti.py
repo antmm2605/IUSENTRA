@@ -235,6 +235,9 @@ def leggi_fatti(testo: str, *, oggi: date | None = None) -> Fatti:
                          r"assistito|assistita|il mio cliente|la mia cliente|mio cliente|mia cliente|ricorrente)", grezzo)
     if f.assistita.nome and re.fullmatch(r"(?i)(?:il|la|lo|l|un|una|e|è)", f.assistita.nome.split()[0]):
         f.assistita = Parte()
+    if not f.assistita.nome and not re.search(r"opposizion|mi oppongo|opporsi|difendere il debitore", t):
+        # «creditore Alfa srl, debitore Beta srl» in una richiesta di pagamento: chi chiede è il creditore (F23).
+        f.assistita = _parte(r"(?i:creditore|creditrice)", grezzo)
     f.controparte = _parte(r"(?i:controparte|convenuto|resistente|debitore|conduttore moroso)", grezzo)
     if not f.controparte.nome:
         f.controparte = _parte(r"(?i:verso|contro|nei confronti di|dipendente di|alle dipendenze di|commissionat\w* a|affidat\w* a|"

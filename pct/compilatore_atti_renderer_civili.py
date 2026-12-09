@@ -51,7 +51,13 @@ def identificativo_fiscale(valore: str) -> str:
     testo = str(valore or "").strip()
     if not testo:
         return ""
+    if testo.startswith("["):
+        # Dato mancante segnalato («[codice fiscale della controparte: non presente in anagrafica]»): resta leggibile.
+        return testo
     compatto = testo.replace(" ", "").upper()
+    if re.fullmatch(r"[89]\d{10}", compatto):
+        # Codice fiscale numerico di un ente senza partita IVA (amministrazioni, associazioni): inizia per 8 o 9.
+        return f"C.F. {compatto}"
     if re.fullmatch(r"\d{11}", compatto):
         return f"P.IVA {compatto}"
     return f"C.F. {compatto}"
@@ -74,6 +80,20 @@ def blocco_parte(nome: str, fiscale: Any = "", indirizzo: Any = "", *, pec: Any 
     return testo.rstrip(".") + "."
 
 
+def rappresentanza(payload: dict[str, Any], assistito: str) -> str:
+    """«in persona del legale rappresentante pro tempore, Mario Rossi (C.F. …), » per l'ente assistito.
+
+    Il nome del legale rappresentante viene dall'anagrafica del cliente (``_client_representative``): senza,
+    resta la formula generica, come prima."""
+    if not e_ente(assistito):
+        return ""
+    nome = _v(payload, "_client_representative")
+    if not nome:
+        return "in persona del legale rappresentante pro tempore, "
+    cf = identificativo_fiscale(_v(payload, "_client_representative_cf"))
+    return f"in persona del legale rappresentante pro tempore {nome}{f' ({cf})' if cf else ''}, "
+
+
 def blocco_difensore(payload: dict[str, Any], assistito: str) -> str:
     ca = _ca()
     avvocato = ca._normalize_lawyer_name(payload.get("lawyer") or payload.get("signature"))
@@ -81,7 +101,10 @@ def blocco_difensore(payload: dict[str, Any], assistito: str) -> str:
     pec = _v(payload, "lawyer_pec", "_lawyer_pec")
     studio = _v(payload, "_studio_address")
     genere = "rappresentata e difesa" if e_ente(assistito) else "rappresentato e difeso"
-    testo = f"{'in persona del legale rappresentante pro tempore, ' if e_ente(assistito) else ''}{genere} dall'{avvocato}"
+    testo = f"{rappresentanza(payload, assistito)}{genere} dall'{avvocato}"
+    foro = _v(payload, "_lawyer_bar")
+    if foro:
+        testo += f" del {foro}" if foro.lower().startswith("foro") else f", {foro}"
     if cf:
         testo += f" (C.F. {cf})"
     testo += ", in forza di procura alle liti allegata al presente atto"
@@ -263,7 +286,8 @@ def render_precetto(model: dict[str, Any], payload: dict[str, Any]) -> str:
     ]
     for etichetta, valore in voci:
         righe.append(f"- {etichetta}: {importo(valore, etichetta)};")
-    righe.append("- competenze e spese del presente atto (D.M. 55/2014): " + da_indicare("importo") + ";")
+    competenze = _v(payload, "_precetto_competenze")
+    righe.append("- competenze e spese del presente atto (D.M. 55/2014): " + (competenze or da_indicare("importo")) + ";")
     righe.append(
         f"per complessivi {ca._format_currency(totale)} oltre alle competenze del presente atto, agli interessi successivi fino al saldo e alle spese occorrende,"
         if tutte
@@ -283,7 +307,7 @@ def render_precetto(model: dict[str, Any], payload: dict[str, Any]) -> str:
             "Il creditore dichiara di eleggere domicilio presso lo studio del difensore"
             f"{studio_in}; "
             "ove lo studio non si trovi nel comune in cui ha sede il giudice competente per l'esecuzione, "
-            f"elegge domicilio in {da_indicare('domicilio nel comune del giudice dell’esecuzione')} (art. 480, comma 3, c.p.c.)."
+            f"elegge domicilio in {_v(payload, '_domicilio_esecuzione') or da_indicare('domicilio nel comune del giudice dell’esecuzione')} (art. 480, comma 3, c.p.c.)."
         ),
         "",
         "Il precetto diventa inefficace se nel termine di novanta giorni dalla sua notificazione non è iniziata l'esecuzione (art. 481 c.p.c.).",
@@ -471,9 +495,10 @@ def render_comparsa(model: dict[str, Any], payload: dict[str, Any]) -> str:
     avversario = _v(payload, "appellant" if appello else "plaintiff", "counterparty_or_recipient")
     rg = riferimento_rg(payload) or da_indicare("numero di ruolo generale")
     udienza = _v(payload, "hearing_date")
+    giudice = _v(payload, "_giudice")
     righe: list[str] = [
         intestazione(payload),
-        rg,
+        rg + (f" — G.I. {giudice}" if giudice else ""),
         "",
         "COMPARSA DI COSTITUZIONE E RISPOSTA" + (" IN APPELLO" if appello else ""),
         "(artt. 166 e 167 c.p.c.)" if not appello else "(art. 347 c.p.c.)",
@@ -643,3 +668,34 @@ def renderer_dedicato(model: dict[str, Any]) -> Callable[[dict[str, Any], dict[s
     if {"documents_list_detailed", "purpose_of_filing"} <= campi and model.get("area") == "CIVILE":
         return render_deposito
     return None
+
+
+# ---------------------------------------------------------------- lettera al cliente
+
+def render_lettera_cliente(model: dict[str, Any], payload: dict[str, Any]) -> str:
+    """Lettera dell'avvocato al proprio assistito (dovere di informazione, art. 27 Codice deontologico forense):
+    destinatario, oggetto, testo e chiusura; nessuna intestazione ripetuta oltre al timbro dello studio."""
+    ca = _ca()
+    destinatario = _v(payload, "recipient", "client_or_sender") or da_indicare("cliente destinatario")
+    oggetto = _v(payload, "subject")
+    corpo = [r for r in ca._render_text_block_lines(payload.get("communication_body")) if r != "-"]
+    chiusura_lettera = [r for r in ca._render_text_block_lines(payload.get("final_request")) if r != "-"]
+    avvocato = ca._normalize_lawyer_name(payload.get("signature") or payload.get("lawyer"))
+    indirizzo = _v(payload, "_client_address")
+    righe: list[str] = [f"Alla cortese attenzione di {destinatario}"]
+    if indirizzo:
+        righe.append(indirizzo)
+    pec = _v(payload, "_client_pec")
+    righe.append("")
+    if pec:
+        righe.extend([f"Trasmessa a mezzo PEC all'indirizzo {pec}", ""])
+    if oggetto:
+        righe.extend([f"Oggetto: {oggetto}", ""])
+    saluto = "Spettabile" if e_ente(destinatario) else "Gentile"
+    righe.extend([f"{saluto} {_v(payload, '_client_salutation') or destinatario},", ""])
+    righe.extend(corpo or [da_indicare("testo della comunicazione")])
+    if chiusura_lettera:
+        righe.extend(["", *chiusura_lettera])
+    righe.extend(["", "Cordiali saluti.", "", ca._render_footer_line(payload), "", avvocato])
+    return ca._clean_rendered_lines(righe)
+

@@ -2297,6 +2297,9 @@ def _render_field_value(value: Any) -> list[str]:
         return [f"- {item}" for item in value] if value else ["-"]
     if _is_empty_value(value):
         return ["-"]
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(value).strip()):
+        # Nell'atto le date si scrivono gg/mm/aaaa, mai nel formato tecnico ISO.
+        return [_format_italian_date(value)]
     return str(value).splitlines() or ["-"]
 
 
@@ -2428,6 +2431,7 @@ def _render_civ_cit_001(model: dict[str, Any], payload: dict[str, Any]) -> str:
         lawyer_cf,
         lawyer_pec,
         _first_non_empty(payload.get("_studio_address"), payload.get("place")),
+        payload,
     )
     defendant_text = _render_citation_defendant_block(
         defendant,
@@ -2462,7 +2466,8 @@ def _render_civ_cit_001(model: dict[str, Any], payload: dict[str, Any]) -> str:
     _append_section(lines, "DIRITTO", diritto or ["[da indicare: ragioni di diritto della domanda (art. 163, comma 3, n. 4, c.p.c.)]"])
     lines.extend([
         "",
-        "[da indicare: se la domanda è soggetta a condizione di procedibilità (mediazione o negoziazione assistita), "
+        _first_non_empty(payload.get("_procedibilita"))
+        or "[da indicare: se la domanda è soggetta a condizione di procedibilità (mediazione o negoziazione assistita), "
         "l'indicazione del suo assolvimento (art. 163, comma 3, n. 3-bis, c.p.c.)]",
     ])
     udienza = payload.get("hearing_date")
@@ -2529,7 +2534,9 @@ def _render_str_diff_001(model: dict[str, Any], payload: dict[str, Any]) -> str:
     lines.extend(
         [
             "",
-            f"Il sottoscritto {lawyer}, nell'interesse di {sender}, espone quanto segue.",
+            (f"Il sottoscritto {lawyer}, in proprio, quale creditore del compenso professionale, espone quanto segue."
+             if payload.get("_in_proprio")
+             else f"Il sottoscritto {lawyer}, nell'interesse di {_assistito_identificato(payload, sender)}, espone quanto segue."),
         ]
     )
     premessa = [r for r in _render_text_block_lines(payload.get("breach_description") or payload.get("facts")) if r != "-"]
@@ -2548,7 +2555,8 @@ def _render_str_diff_001(model: dict[str, Any], payload: dict[str, Any]) -> str:
     _append_section(
         lines,
         "AVVERTIMENTO FINALE",
-        avvertimento or ["In difetto, il mio assistito agirà nelle sedi competenti senza ulteriore avviso, con aggravio di spese a carico del destinatario."],
+        avvertimento or [("In difetto, agirò" if payload.get("_in_proprio") else "In difetto, il mio assistito agirà")
+                         + " nelle sedi competenti senza ulteriore avviso, con aggravio di spese a carico del destinatario."],
     )
     if payload.get("attachments_list"):
         _append_section(lines, "ALLEGATI RICHIAMATI", _render_numbered_list(_to_string_list(payload.get("attachments_list"))))
@@ -2556,7 +2564,22 @@ def _render_str_diff_001(model: dict[str, Any], payload: dict[str, Any]) -> str:
     return _clean_rendered_lines(lines)
 
 
+def _assistito_identificato(payload: dict[str, Any], nome: str) -> str:
+    """Il nome dell'assistito con codice fiscale, sede e legale rappresentante quando l'anagrafica li fornisce."""
+    from pct.compilatore_atti_renderer_civili import blocco_parte, rappresentanza
+
+    if not (payload.get("_client_tax_id") or payload.get("_client_address") or payload.get("_client_representative")):
+        return nome
+    testo = blocco_parte(nome, payload.get("_client_tax_id"), payload.get("_client_address")).rstrip(".")
+    persona = rappresentanza(payload, nome).rstrip(", ")
+    return f"{testo}, {persona}" if persona and payload.get("_client_representative") else testo
+
+
 def _render_extrajudicial_professional_act(model: dict[str, Any], payload: dict[str, Any]) -> str:
+    if payload.get("_lettera_cliente"):
+        from pct.compilatore_atti_renderer_civili import render_lettera_cliente
+
+        return render_lettera_cliente(model, payload)
     sender = _first_non_empty(
         payload.get("sender"),
         payload.get("creditor"),
@@ -2777,12 +2800,15 @@ def _render_civil_judicial_act(model: dict[str, Any], payload: dict[str, Any]) -
             _first_non_empty(payload.get("lawyer_tax_code"), payload.get("_lawyer_tax_id")),
             _first_non_empty(payload.get("lawyer_pec"), payload.get("_lawyer_pec")),
             _first_non_empty(payload.get("_studio_address"), payload.get("place")),
+            payload,
         ),
     ]
     if counterpart:
         lines.extend(["", "Contro:", _render_citation_defendant_block(counterpart, payload.get("_counterparty_tax_id"), payload.get("_counterparty_address"))])
     if payload.get("case_reference_display"):
         lines.extend(["", f"Riferimento procedimento: {payload.get('case_reference_display')}"])
+        if _first_non_empty(payload.get("_giudice")):
+            lines.append(f"Giudice: {payload.get('_giudice')}")
     _append_section(lines, "IN FATTO", facts_lines)
     _append_section(lines, "IN DIRITTO", law_lines)
     _append_section(lines, "RICHIESTE E CONCLUSIONI", request_lines)
@@ -3109,15 +3135,20 @@ def _render_citation_actor_block(
     lawyer_cf: str,
     lawyer_pec: str,
     studio_address: str,
+    payload: dict[str, Any] | None = None,
 ) -> str:
-    from pct.compilatore_atti_renderer_civili import blocco_parte, e_ente
+    from pct.compilatore_atti_renderer_civili import blocco_parte, e_ente, rappresentanza
 
+    payload = payload or {}
     base = blocco_parte(plaintiff, plaintiff_tax_id, plaintiff_address).rstrip(".")
     difesa = (
-        f"in persona del legale rappresentante pro tempore, rappresentata e difesa da {lawyer}"
+        f"{rappresentanza(payload, plaintiff)}rappresentata e difesa da {lawyer}"
         if e_ente(plaintiff)
         else f"rappresentato e difeso da {lawyer}"
     )
+    foro = _first_non_empty(payload.get("_lawyer_bar"))
+    if foro:
+        difesa += f" del {foro}" if foro.lower().startswith("foro") else f", {foro}"
     if lawyer_cf:
         difesa += f" (C.F. {lawyer_cf})"
     if studio_address:

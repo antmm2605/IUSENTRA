@@ -1,3 +1,9 @@
+## 2.490.39 — Conservazione dei backup temporanei
+
+- Conserva la cartella dei backup temporanei quando il suo contenuto e la copertura di una nuova copia non sono verificati; il deploy non la elimina ricorsivamente.
+- Mantiene distinta la pulizia riuscita dalla pulizia completa e conserva le prove tecniche necessarie al ripristino.
+- Aggiunge regressioni per impedire cancellazioni non attribuite durante il deploy; tutti i controlli di rilascio restano obbligatori.
+
 ## 2.490.38 — 09/12/2026
 
 - Corregge la lettura delle dimensioni della cache Buildx, distinguendo byte e rappresentazioni SI arrotondate; mantiene i controlli su identità, risorse in uso e appartenenza al progetto.

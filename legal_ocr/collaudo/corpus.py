@@ -206,6 +206,26 @@ CASI: tuple[Caso, ...] = (
         attesi=(("ruolo", "numero_ruolo", "4202/2024"), ("data", "notifica", "2024-12-23"), ("data", "data_atto", "2025-03-10")),
         vietati_fatti=(("data", "udienza", "2024-12-20"), ("data", "udienza", "2025-03-10")),
     ),
+    # Fatti di merito (estrazione_merito, 10/12/2026): il contratto di supplenza con il suo periodo e la diffida con
+    # la sua data. Le date del contratto non sono termini processuali.
+    Caso(
+        id="merito_contratto_supplenza",
+        titolo="Contratto di supplenza con anno scolastico e periodo",
+        righe=("ISTITUTO COMPRENSIVO STATALE DI NOVARA", "CONTRATTO INDIVIDUALE DI LAVORO A TEMPO DETERMINATO",
+               "Anno scolastico 2024/25", "Supplenza fino al termine delle attivita didattiche",
+               "dal 12/09/2024 al 30/06/2025"),
+        attesi=(("evento", "merito_contratto", "2024-09-12|2025-06-30"),),
+        vietati_fatti=(("data", "udienza", "2025-06-30"), ("data", "termine", "2025-06-30")),
+    ),
+    Caso(
+        id="merito_diffida",
+        titolo="Diffida con oggetto e termine",
+        righe=("Al Ministero dell'Istruzione e del Merito", "Torino, 17/03/2026",
+               "Oggetto: Richiesta pagamento annualita Carta del docente",
+               "Il sottoscritto difensore diffida e mette in mora codesta Amministrazione",
+               "ad attribuire la carta entro e non oltre trenta giorni."),
+        attesi=(("evento", "merito_diffida", "2026-03-17"),),
+    ),
 )
 
 

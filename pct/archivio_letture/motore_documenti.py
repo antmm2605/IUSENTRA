@@ -25,7 +25,7 @@ from .estrazione_notifiche import VERSIONE_PROVE_NOTIFICA, estrai_prove_notifica
 from .estrazione_parti import VERSIONE_ESTRAZIONE_PARTI, VERSIONE_ESTRAZIONE_PARTI_PRE_ENTI
 from .estrazione_ruolo import estrai_ruoli
 from .estrazione_tabelle import VERSIONE_ESTRAZIONE_TABELLE
-from .riletture_mirate import REGOLA_RICEVUTA_XML
+from .riletture_mirate import REGOLA_MERITO, REGOLA_RICEVUTA_XML
 from .riletture_mirate import (
     REGOLA_ATTO_INTRODUTTIVO, REGOLA_IDENTITA_LIQUIDAZIONE, REGOLA_NOTE_ANTECEDENTI, REGOLA_PREMESSE_127_TER, REGOLA_RUOLO_ALLEGATO,
     REGOLE_TERMINE_SCRITTO,
@@ -125,6 +125,13 @@ VERSIONI_MOTORE_DOCUMENTI_COMPATIBILI += (VERSIONE_MOTORE_DOCUMENTI,)
 VERSIONE_MOTORE_DOCUMENTI += "+" + REGOLA_RICEVUTA_XML
 VERSIONI_MOTORE_DOCUMENTI_COMPATIBILI += tuple(
     versione + "+" + REGOLA_RICEVUTA_XML for versione in VERSIONI_MOTORE_DOCUMENTI_COMPATIBILI
+)
+# Fatti di merito (contratti, lettere e diffide, provvedimenti, verbali, fatture): nessuna rilettura generale; le fonti
+# che li contengono si rileggono una volta dal testo salvato (`riletture_mirate`, regola «merito»).
+VERSIONI_MOTORE_DOCUMENTI_COMPATIBILI += (VERSIONE_MOTORE_DOCUMENTI,)
+VERSIONE_MOTORE_DOCUMENTI += "+" + REGOLA_MERITO
+VERSIONI_MOTORE_DOCUMENTI_COMPATIBILI += tuple(
+    versione + "+" + REGOLA_MERITO for versione in VERSIONI_MOTORE_DOCUMENTI_COMPATIBILI
 )
 FATTI_MASSIMI = 80
 ORDINE_VERIFICA = {"verificata": 0, "corretta": 0, "plausibile": 1, "respinta": 2, "ignorata": 3}
@@ -236,6 +243,12 @@ def leggi_testo(
             testo, fascicolo=dati.get("fascicolo"), origine=origine,
             codice_fiscale_cliente=str(dati.get("codice_fiscale_cliente") or ""),
         ))
+    # I fatti di merito del documento (contratti, lettere e diffide, provvedimenti, verbali, fatture), ancorati al testo.
+    from .estrazione_merito import estrai_merito
+
+    nature = {str(f.valore) for f in collaudati if f.campo == "natura_documentale"}
+    collaudati.extend(estrai_merito(testo, origine=origine, nome=nome, testo_secondario=contesto.testo_secondario,
+                                    nature=nature))
     collaudati.sort(key=lambda fatto: (ORDINE_VERIFICA.get(fatto.verifica, 9), fatto.posizione))
     return collaudati
 

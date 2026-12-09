@@ -247,8 +247,9 @@ def _seed_search_index(app):
     from pct.global_search.indexer import GlobalSearchIndexer
     from pct.global_search.repository import GlobalSearchRepository
     from web.helpers import get_clienti, get_fascicoli
+    from web.services.global_search_context import percorso_indice_ricerca_studio
 
-    with app.app_context(), closing(GlobalSearchRepository(app.config["GLOBAL_SEARCH_INDEX"])) as repository:
+    with app.app_context(), closing(GlobalSearchRepository(percorso_indice_ricerca_studio())) as repository:
         report = GlobalSearchIndexer(
             repository, adapters=[ClientiSearchAdapter(), FascicoliSearchAdapter()],
         ).reindex_all({

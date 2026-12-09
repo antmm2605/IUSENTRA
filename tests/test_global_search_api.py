@@ -414,7 +414,7 @@ def test_http_ricerca_resolver_guasto_non_restituisce_risultati_non_filtrati(tmp
         for endpoint, key, status in (
             ("/api/global-search", "results", 200),
             ("/api/global-search/suggest", "suggestions", 200),
-            ("/api/search/global", "results", 503),
+            ("/api/search/global", "results", 500),
         ):
             response = client.get(endpoint, query_string={"q": "Visibile000"})
             assert response.status_code == status

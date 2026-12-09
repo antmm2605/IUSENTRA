@@ -81,6 +81,8 @@ class Docker:
                 raise self.history_error
             return json.dumps(self.history)
         if sub[:2] == ["history", "inspect"]:
+            if "/" in sub[2]:
+                raise cleanup.CleanupError("command_failed:docker.buildx.history.inspect:exit_1")
             result = self.history_details[sub[2]]
             if isinstance(result, Exception):
                 raise result
@@ -98,7 +100,7 @@ class Docker:
         ref = "default/default/historyrecord12345"
         status = fields.pop("status", "completed")
         self.history = [{"ref": ref, "status": status}]
-        self.history_details[ref] = {"context": str(self.repo), "repository": self.origin, "revision": CURRENT, "status": status, **fields}
+        self.history_details[ref.rsplit("/", 1)[1]] = {"context": str(self.repo), "repository": self.origin, "revision": CURRENT, "status": status, **fields}
 
 
 @pytest.fixture
@@ -180,7 +182,7 @@ def test_history_unsupported_is_explicit_but_real_errors_block(engine, where, un
         engine.history_error = error
     else:
         engine.add_history()
-        engine.history_details[engine.history[0]["ref"]] = error
+        engine.history_details[engine.history[0]["ref"].rsplit("/", 1)[1]] = error
     report = perform(engine)
     assert report["ok"] is unsupported and engine.pruned is unsupported
     if unsupported:
@@ -197,7 +199,7 @@ def test_history_unsupported_is_explicit_but_real_errors_block(engine, where, un
 ])
 def test_malformed_history_blocks_before_prune(engine, payload, code):
     engine.add_history()
-    engine.history_details[engine.history[0]["ref"]] = json.dumps(payload)
+    engine.history_details[engine.history[0]["ref"].rsplit("/", 1)[1]] = json.dumps(payload)
     report = perform(engine)
     assert not report["ok"] and not report["cleanup_attempted"] and not engine.pruned
     assert report["errors"] == [code]
@@ -492,3 +494,28 @@ def test_preflight_remains_standalone_when_copied_before_checkout(tmp_path):
                             check=False, capture_output=True, text=True, timeout=10)
     assert result.returncode == 0, result.stderr
     assert "--phase" in result.stdout and "--expected-sha" in result.stdout
+
+
+def test_history_inspection_uses_record_id_with_original_builder_scope(engine):
+    """The daemon fixture rejects FullRef exactly like BuildKit's record lookup."""
+    engine.add_history()
+    report = perform(engine)
+    assert report["ok"] and report["history"]["inspected_count"] == 1
+    assert report["history"]["foreign_count"] == 0
+    calls = [call for call in engine.calls if "inspect" in call and "history" in call]
+    assert calls and all(call[:8] == ["docker", "--context", "default", "buildx",
+                                    "--builder", "default", "history", "inspect"] for call in calls)
+    assert all(call[8] == "historyrecord12345" for call in calls)
+
+
+@pytest.mark.parametrize("ref", [
+    "other/default/historyrecord12345", "default//historyrecord12345",
+    "default/default/historyrecord12345/extra", "default/default/--unsafe",
+])
+def test_invalid_full_history_reference_blocks_before_inspection_and_prune(engine, ref):
+    engine.add_history()
+    engine.history[0]["ref"] = ref
+    report = perform(engine)
+    assert not report["ok"] and report["errors"] == ["history_ref_invalid"]
+    assert not report["cleanup_attempted"] and not engine.pruned
+    assert not any("history" in call and "inspect" in call for call in engine.calls)

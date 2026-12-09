@@ -264,7 +264,9 @@ def history_scope(repo, execute, docker):
         require(len(parts) == 3 and parts[0] == docker[-1] and NAME.fullmatch(parts[1])
                 and re.fullmatch(r"[A-Za-z0-9]{15,64}", parts[2]), "history_ref_invalid")
         try:
-            item = decode_history_fields(execute(prefix + ["inspect", ref, "--format", HISTORY_FORMAT]))
+            # `history ls` exposes builder/node/id; inspect queries the record ID.
+            # Keep the full reference validation above and the explicit builder scope.
+            item = decode_history_fields(execute(prefix + ["inspect", parts[2], "--format", HISTORY_FORMAT]))
         except HistoryUnavailable:
             result["details_unsupported"] = result.get("details_unsupported", 0) + 1
             continue

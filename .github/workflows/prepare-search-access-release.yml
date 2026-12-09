@@ -8,10 +8,6 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: prepare-search-access-release
-  cancel-in-progress: false
-
 jobs:
   diagnose_preflight:
     name: Diagnosi Hetzner in sola lettura
@@ -24,7 +20,7 @@ jobs:
       HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
       HETZNER_USER: ${{ vars.HETZNER_USER || 'root' }}
     steps:
-      - name: Leggi versioni, diagnostica history e container non attribuiti
+      - name: Verifica provenienza dei container pilot senza modifiche
         env:
           GH_TOKEN: ${{ github.token }}
           HETZNER_SSH_PRIVATE_KEY: ${{ secrets.HETZNER_SSH_PRIVATE_KEY }}
@@ -41,7 +37,7 @@ jobs:
           printf '%s\n' "$HETZNER_SSH_PRIVATE_KEY" > "$diagnostic_tmp/key"
           printf '%s\n' "$HETZNER_SSH_KNOWN_HOSTS" > "$diagnostic_tmp/known_hosts"
           ssh-keygen -y -f "$diagnostic_tmp/key" >/dev/null 2>"$diagnostic_tmp/ssh.stderr"
-          helper_sha=2b7b976f5923670d63e956f22f3da74fb631c9a4
+          helper_sha=b13038a0236dcd95b8e33032d4ab5c38a315fe49
           gh api "repos/antmm2605/IUSENTRA/git/blobs/$helper_sha" --jq '.content' | base64 --decode > "$diagnostic_tmp/helper.py"
           [[ "$(git hash-object "$diagnostic_tmp/helper.py")" == "$helper_sha" ]]
           python3 -c 'import ast,sys; ast.parse(open(sys.argv[1], encoding="utf-8").read())' "$diagnostic_tmp/helper.py"
@@ -80,6 +76,9 @@ jobs:
           retention-days: 3
 
   prepare:
+    concurrency:
+      group: prepare-search-access-release
+      cancel-in-progress: false
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-26.04
     timeout-minutes: 35
@@ -169,6 +168,47 @@ jobs:
           finally:
               subprocess.run(["git", "worktree", "remove", "--force", str(baseline)], check=True)
           PY
+      - name: Reproduce the Buildx reference failure on the unchanged baseline
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import shutil
+          import subprocess
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          root = Path.cwd()
+          baseline = Path(os.environ["RUNNER_TEMP"]) / "buildx-history-baseline"
+          evidence = root / "artifacts/search-access"
+          subprocess.run(["git", "worktree", "add", "--detach", str(baseline), os.environ["BASE_SHA"]], check=True)
+          try:
+              name = "tests/test_hetzner_cleanup_build_cache.py"
+              shutil.copy2(root / name, baseline / name)
+              case = name + "::test_history_inspection_uses_record_id_with_original_builder_scope"
+              result = subprocess.run(
+                  ["python", "-m", "pytest", "-o", "addopts=", "-q", "--tb=short",
+                   "--junitxml=" + str(evidence / "history-baseline-red.xml"), case],
+                  cwd=baseline, env=dict(os.environ, PYTHONPATH=str(baseline)),
+                  stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, timeout=120,
+              )
+              print(result.stdout)
+              (evidence / "history-baseline-red.log").write_text(result.stdout, encoding="utf-8")
+              testcases = list(ET.parse(evidence / "history-baseline-red.xml").getroot().iter("testcase"))
+              if (result.returncode != 1 or len(testcases) != 1
+                      or testcases[0].find("error") is not None
+                      or testcases[0].attrib["name"] != case.split("::", 1)[1]
+                      or testcases[0].find("failure") is None
+                      or "assert" not in (testcases[0].find("failure").text or "").lower()):
+                  raise SystemExit("Il difetto di riferimento Buildx non è riprodotto da una verifica funzionale.")
+              (evidence / "history-baseline-red.json").write_text(json.dumps({
+                  "sha": os.environ["BASE_SHA"], "tests": 1, "errors": 0,
+                  "expected_assertion_failure": case, "returncode": result.returncode,
+              }, indent=2) + "\n", encoding="utf-8")
+          finally:
+              subprocess.run(["git", "worktree", "remove", "--force", str(baseline)], check=True)
+          PY
       - name: Prepare release metadata and regenerate owned contracts
         shell: bash
         run: |
@@ -191,6 +231,7 @@ jobs:
               "- Risolve identità, studio e archivio delle richieste Lex dal contesto autenticato; non accetta un percorso alternativo proposto dalla domanda.\n"
               "- Le GET interrogano l'indice in sola lettura; statistiche e ricostruzione dell'indice richiedono il permesso amministrativo. L'interfaccia distingue indice da preparare e ricerca senza corrispondenze.\n"
               "- Aggiunge regressioni FTS/LIKE e HTTP con apertura e scaricamento dei documenti sintetici, oltre a un collaudo browser della pagina e della ricerca rapida.\n"
+              "- Corregge il riferimento passato a Docker Buildx history inspect, con regressione riprodotta e prova sul daemon sintetico del runner. Mantiene i controlli di provenienza prima della pulizia.\n"
               "- Conserva tutti i gate di CI, copertura, isolamento e deploy. Le prove sintetiche non costituiscono conferma del contenuto degli archivi di produzione.\n\n"
           )
           changelog.write_text(entry + changelog.read_text(encoding="utf-8"), encoding="utf-8")
@@ -211,6 +252,7 @@ jobs:
           python -m pytest -o addopts= -q --tb=short \
             tests/test_hetzner_cleanup_build_cache.py \
             tests/test_hetzner_post_deploy_cleanup.py \
+            tests/test_hetzner_buildx_history_contract.py \
             --junitxml=artifacts/search-access/maintenance-green.xml
       - name: Exercise the search regressions on the candidate
         timeout-minutes: 12
@@ -278,6 +320,7 @@ jobs:
               + "- Candidata: " + str(len(testcases)) + " casi selezionati, "
               + str(counts["failure"]) + " failure, " + str(counts["error"]) + " errori, "
               + str(counts["skipped"]) + " skip; dettagli nel JUnit allegato all'esecuzione.\n"
+              + "- Buildx: errore del riferimento riprodotto sulla baseline; test di manutenzione e contratto reale del comando eseguiti sul daemon sintetico del runner. Nessun prune nel test del contratto.\n"
               + "- Contratti frontend, typecheck, build Vite e controllo della provenienza degli asset eseguiti nello stesso job.\n"
               + "- Collaudo Chromium su Flask reale e dati sintetici: pagina Ricerca Studio e ricerca rapida, lettore/amministratore, desktop/mobile, indice popolato/vuoto. Report, DOM e schermate allegati all'esecuzione.\n\n"
               + "## Collegamenti verificati nel codice (EXTRACTED)\n\n"

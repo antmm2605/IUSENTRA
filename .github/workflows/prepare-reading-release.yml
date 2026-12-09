@@ -63,7 +63,7 @@ jobs:
     timeout-minutes: 75
     services:
       postgres:
-        image: postgres:18
+        image: postgres:16
         env:
           POSTGRES_USER: iusentra_test
           POSTGRES_PASSWORD: synthetic-test-only
@@ -81,6 +81,10 @@ jobs:
       PIP_DISABLE_PIP_VERSION_CHECK: "1"
       PLAYWRIGHT_DOWNLOAD_CONNECTION_TIMEOUT: "90000"
       IUSENTRA_TEST_PG_DSN: "postgresql://iusentra_test:synthetic-test-only@127.0.0.1:5432/iusentra_reading"
+      CONDIVISIONI_TEST_PG_HOST: "127.0.0.1"
+      AUDIT_POSTGRES_USER: "iusentra_test"
+      AUDIT_POSTGRES_DB: "iusentra_reading"
+      AUDIT_POSTGRES_PASSWORD: "synthetic-test-only"
       BASE_SHA: "7df5f307c34fea470edafa44e182c8d2b04c9d8b"
       OLD_VERSION: "2.490.40"
       NEW_VERSION: "2.490.41"
@@ -110,9 +114,9 @@ jobs:
           pip install -c requirements/constraints.txt -r requirements-dev.txt
           pip install -c requirements/constraints.txt psycopg2-binary
           sudo apt-get update -qq
-          sudo apt-get install -y postgresql-client-18
-          /usr/lib/postgresql/18/bin/pg_dump --version
-          echo "/usr/lib/postgresql/18/bin" >> "$GITHUB_PATH"
+          sudo apt-get install -y postgresql-client-16
+          /usr/lib/postgresql/16/bin/pg_dump --version
+          echo "/usr/lib/postgresql/16/bin" >> "$GITHUB_PATH"
           pnpm install --frozen-lockfile
           python - <<'PY'
           import os
@@ -149,6 +153,8 @@ jobs:
         if: ${{ !cancelled() && steps.apply.outcome == 'success' && steps.syntax.outcome == 'success' }}
         run: python artifacts/reading-release/run_tests.py green
       - name: Prepare release metadata and regenerate owned contracts
+        id: metadata
+        if: ${{ !cancelled() && steps.apply.outcome == 'success' && steps.syntax.outcome == 'success' }}
         shell: bash
         run: |
           python - <<'PY'
@@ -179,6 +185,8 @@ jobs:
           python scripts/react-migration/generate_api_contracts.py
           python scripts/react-migration/generate_app_v2_test_docs.py
       - name: Verify the generated contracts and packaging
+        id: contracts
+        if: ${{ !cancelled() && steps.metadata.outcome == 'success' }}
         run: |
           python tools/sync_packaging_files.py --check
           python scripts/react-migration/generate_api_contracts.py --check
@@ -188,14 +196,20 @@ jobs:
           python scripts/react-migration/generate_app_v2_test_docs.py --check
           python scripts/react-migration/generate_app_v2_area_requirements.py --check
       - name: Exercise frontend contracts and types
+        id: frontend
+        if: ${{ !cancelled() && steps.metadata.outcome == 'success' }}
         run: |
           pnpm --filter @iusentra/studio test
           pnpm --filter @iusentra/studio typecheck
       - name: Rebuild and verify the published React bundle
+        id: bundle
+        if: ${{ !cancelled() && steps.frontend.outcome == 'success' }}
         run: |
           pnpm --filter @iusentra/studio build:vite
           node frontend/scripts/check-published-react-sources.mjs
       - name: Exercise the real synthetic application in Chromium
+        id: browser
+        if: ${{ !cancelled() && steps.bundle.outcome == 'success' }}
         run: |
           pnpm --dir frontend exec playwright install --with-deps chromium
           python tools/check_search_access_browser.py --output-dir artifacts/reading-release/search

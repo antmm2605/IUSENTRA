@@ -721,6 +721,49 @@ def _extract_entity_hint_from_question(question: str) -> dict[str, str]:
     return extract_entity_hint(question)
 
 
+_CLIENTE_CONTESTO_RE = re.compile(
+    r"\b(?:client[ei]|assistit[oaie]|sig(?:\.|nor[aei]?)?|sig\.ra|dott(?:\.|or[e]?)?|avv\.|fascicol[oi]|pratic[ah]e?|anagrafic[ah]e?)\b",
+    re.IGNORECASE,
+)
+_RAGIONE_SOCIALE_GENERICHE = frozenset(
+    {"srl", "s.r.l.", "spa", "s.p.a.", "snc", "s.n.c.", "sas", "s.a.s.", "srls", "societa", "società",
+     "di", "e", "&", "il", "la", "lo", "le", "gli", "i", "del", "della", "dei", "degli", "studio", "ditta"}
+)
+
+
+def _parole_normalizzate(testo: Any) -> list[str]:
+    return re.findall(r"[a-zà-ÿ0-9']+", _clean_spaces(testo).lower())
+
+
+def _clienti_nominati(question: str, rows: list[Any]) -> list[Any]:
+    """Clienti il cui nome è scritto nella domanda (cognome e nome, o ragione sociale).
+
+    Il solo cognome basta quando la domanda parla espressamente di un cliente,
+    di un fascicolo o di una pratica e il cognome non è una parola corta.
+    """
+    parole = set(_parole_normalizzate(question))
+    if not parole:
+        return []
+    contesto_cliente = bool(_CLIENTE_CONTESTO_RE.search(question or ""))
+    trovati: list[Any] = []
+    for row in rows:
+        ragione = _parole_normalizzate(getattr(row, "ragione_sociale", ""))
+        cognome = _parole_normalizzate(getattr(row, "cognome", ""))
+        nome = _parole_normalizzate(getattr(row, "nome", ""))
+        if ragione and not cognome:
+            distintive = [w for w in ragione if w not in _RAGIONE_SOCIALE_GENERICHE and len(w) >= 3]
+            if distintive and all(w in parole for w in distintive):
+                trovati.append(row)
+            continue
+        if not cognome or not all(w in parole for w in cognome):
+            continue
+        if nome and nome[0] in parole:
+            trovati.append(row)
+        elif contesto_cliente and len("".join(cognome)) >= 4:
+            trovati.append(row)
+    return trovati
+
+
 def _clienti_lines(question: str) -> tuple[list[str], list[dict[str, Any]]]:
     gestore = get_clienti()
     all_rows = gestore.tutti()
@@ -740,11 +783,15 @@ def _clienti_lines(question: str) -> tuple[list[str], list[dict[str, Any]]]:
             or hints["email"] in (getattr(getattr(r, "recapiti", None), "pec", "") or "").lower()
         ]
 
+    # Riservatezza: i dati anagrafici entrano nel contesto solo se la domanda
+    # riguarda quel cliente (CF, P.IVA, email, nome scritto). Nessun ripiego
+    # sui primi clienti dell'anagrafica: una domanda generica non deve mai
+    # mostrare nomi o codici fiscali di clienti estranei.
     if matched_by_entity:
         selected = matched_by_entity[:8]
     else:
         text_matches = gestore.cerca(question) if _clean_spaces(question) else []
-        selected = text_matches[:8] if text_matches else all_rows[:8]
+        selected = text_matches[:8] if text_matches else _clienti_nominati(question, all_rows)[:8]
 
     lines = [
         f"Anagrafica clienti: {stats.get('totale', len(all_rows))} soggetti censiti, {stats.get('con_procedimenti_attivi', 0)} con procedimenti attivi.",
@@ -864,7 +911,7 @@ def _agenda_lines(question: str) -> tuple[list[str], list[dict[str, Any]]]:
 def _soggetti_lines(question: str) -> tuple[list[str], list[dict[str, Any]]]:
     gestore = get_soggetti()
     all_rows = gestore.tutti()
-    selected = gestore.cerca(q=question)[:4] if _clean_spaces(question) else all_rows[:4]
+    selected = gestore.cerca(q=question)[:4] if _clean_spaces(question) else []
     lines = [f"Soggetti e parti del procedimento: {len(all_rows)} anagrafiche disponibili."]
     if selected:
         lines.append(

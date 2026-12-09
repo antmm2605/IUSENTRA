@@ -83,6 +83,11 @@ def load_anagrafica_context(*, pratica_id: str = "", limit: int = 5) -> dict[str
             "soggetti": soggetti_rows[: max(int(limit or 0), 1)],
         }
 
+    if not target:
+        # Riservatezza: senza un fascicolo o un cliente indicato non si
+        # caricano anagrafiche. Mai i «primi clienti» come contesto generico.
+        return {"clienti": [], "soggetti": []}
+
     for row in get_clienti().tutti()[:100]:
         haystack = " ".join(
             _clean_spaces(part).lower()

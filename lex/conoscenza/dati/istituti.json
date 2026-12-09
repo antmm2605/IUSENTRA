@@ -56918,6 +56918,391 @@
     "Un fornitore tedesco ci ha notificato un'ingiunzione di pagamento europea.",
     "Vogliamo recuperare un credito verso un cliente francese senza una causa ordinaria."
    ]
+  },
+  {
+   "id": "costituzione_resistente_tar",
+   "materia": "amministrativo",
+   "nome": "Costituzione dell'amministrazione resistente o del controinteressato davanti al TAR (art. 46 c.p.a.)",
+   "regole": [
+    "amm_costituzione_resistente"
+   ],
+   "norme": [
+    {
+     "chiave": "cpa:46",
+     "citazione": "art. 46 c.p.a.",
+     "rubrica": "Costituzione delle parti intimate",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpa:41",
+     "citazione": "art. 41 c.p.a.",
+     "rubrica": "Notificazione del ricorso e suoi destinatari",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpa:119",
+     "citazione": "art. 119 c.p.a.",
+     "rubrica": "Materie di rito abbreviato",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpa:55",
+     "citazione": "art. 55 c.p.a.",
+     "rubrica": "Misure cautelari collegiali",
+     "stato_biblioteca": "vigente"
+    }
+   ],
+   "frase_esempio": "Rappresento il Comune resistente in un ricorso al TAR notificato il 10/11/2026: entro quando mi costituisco?",
+   "sinonimi": [
+    "costituzione del resistente al TAR",
+    "difesa dell'amministrazione",
+    "controinteressato",
+    "memoria di costituzione"
+   ],
+   "situazioni": [
+    "Al Comune è stato notificato un ricorso al TAR contro un diniego.",
+    "Siamo controinteressati in un ricorso contro l'aggiudicazione di una gara."
+   ],
+   "origine": "istituto aggiunto il 09/12/2026 per una regola di Lex senza scheda (norme dalla biblioteca vigente)"
+  },
+  {
+   "id": "difesa_inadempimento",
+   "materia": "contratti",
+   "nome": "Difesa del convenuto nell'azione di risoluzione o di adempimento: eccezione di inadempimento (art. 1460 c.c.)",
+   "regole": [
+    "con_difesa_inadempimento"
+   ],
+   "norme": [
+    {
+     "chiave": "cc:1460",
+     "citazione": "art. 1460 c.c.",
+     "rubrica": "Eccezione d'inadempimento",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cc:1455",
+     "citazione": "art. 1455 c.c.",
+     "rubrica": "Importanza dell'inadempimento",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cc:1453",
+     "citazione": "art. 1453 c.c.",
+     "rubrica": "Risolubilità del contratto per inadempimento",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpc:167",
+     "citazione": "art. 167 c.p.c.",
+     "rubrica": "Comparsa di risposta",
+     "stato_biblioteca": "vigente"
+    }
+   ],
+   "frase_esempio": "Assisto il convenuto in un'azione di risoluzione per inadempimento di un contratto di fornitura: come eccepisco l'inadempimento della controparte?",
+   "sinonimi": [
+    "eccezione di inadempimento",
+    "inadimplenti non est adimplendum",
+    "difesa nella risoluzione"
+   ],
+   "situazioni": [
+    "Il fornitore mi chiede il prezzo ma non ha consegnato tutta la merce.",
+    "Mi citano per la risoluzione del contratto ma l'inadempimento grave è il loro."
+   ],
+   "origine": "istituto aggiunto il 09/12/2026 per una regola di Lex senza scheda (norme dalla biblioteca vigente)"
+  },
+  {
+   "id": "appello_famiglia",
+   "materia": "famiglia e minori",
+   "nome": "Appello nel rito della famiglia (artt. 473-bis.30 ss. c.p.c.)",
+   "regole": [
+    "fam_appello"
+   ],
+   "norme": [
+    {
+     "chiave": "cpc:473bis30",
+     "citazione": "art. 473-bis.30 c.p.c.",
+     "rubrica": "Forma dell'appello",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpc:473bis31",
+     "citazione": "art. 473-bis.31 c.p.c.",
+     "rubrica": "Decreto del presidente",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpc:473bis32",
+     "citazione": "art. 473-bis.32 c.p.c.",
+     "rubrica": "Costituzione dell'appellato e appello incidentale",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpc:325",
+     "citazione": "art. 325 c.p.c.",
+     "rubrica": "Termini per le impugnazioni",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpc:327",
+     "citazione": "art. 327 c.p.c.",
+     "rubrica": "Decadenza dall'impugnazione",
+     "stato_biblioteca": "vigente"
+    }
+   ],
+   "frase_esempio": "Sentenza di divorzio notificata il 10/11/2026: entro quando posso proporre appello?",
+   "sinonimi": [
+    "appello della sentenza di separazione",
+    "appello del divorzio",
+    "ricorso in appello famiglia"
+   ],
+   "situazioni": [
+    "La sentenza di separazione ha negato l'assegno alla mia cliente.",
+    "Il tribunale ha deciso l'affidamento esclusivo al padre e vogliamo impugnare."
+   ],
+   "origine": "istituto aggiunto il 09/12/2026 per una regola di Lex senza scheda (norme dalla biblioteca vigente)"
+  },
+  {
+   "id": "difesa_convenuto_famiglia",
+   "materia": "famiglia e minori",
+   "nome": "Difesa del coniuge o del genitore convenuto nel rito della famiglia (art. 473-bis.16 c.p.c.)",
+   "regole": [
+    "fam_difesa_convenuto"
+   ],
+   "norme": [
+    {
+     "chiave": "cpc:473bis16",
+     "citazione": "art. 473-bis.16 c.p.c.",
+     "rubrica": "Costituzione del convenuto",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpc:473bis17",
+     "citazione": "art. 473-bis.17 c.p.c.",
+     "rubrica": "Ulteriori difese",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpc:473bis14",
+     "citazione": "art. 473-bis.14 c.p.c.",
+     "rubrica": "Deposito del ricorso e decreto di fissazione dell'udienza",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpc:473bis12",
+     "citazione": "art. 473-bis.12 c.p.c.",
+     "rubrica": "Forma della domanda",
+     "stato_biblioteca": "vigente"
+    }
+   ],
+   "frase_esempio": "Rappresento il marito convenuto nella separazione giudiziale: entro quando si costituisce e cosa deve depositare?",
+   "sinonimi": [
+    "costituzione del convenuto nella separazione",
+    "comparsa del resistente famiglia",
+    "difesa nel divorzio"
+   ],
+   "situazioni": [
+    "La moglie ha depositato ricorso per separazione giudiziale e chiede l'assegno.",
+    "Mi è stato notificato il ricorso per l'affidamento dei figli."
+   ],
+   "origine": "istituto aggiunto il 09/12/2026 per una regola di Lex senza scheda (norme dalla biblioteca vigente)"
+  },
+  {
+   "id": "memorie_473bis17",
+   "materia": "famiglia e minori",
+   "nome": "Memorie prima dell'udienza nel rito della famiglia (art. 473-bis.17 c.p.c.)",
+   "regole": [
+    "fam_memorie_473bis17"
+   ],
+   "norme": [
+    {
+     "chiave": "cpc:473bis17",
+     "citazione": "art. 473-bis.17 c.p.c.",
+     "rubrica": "Ulteriori difese",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpc:473bis14",
+     "citazione": "art. 473-bis.14 c.p.c.",
+     "rubrica": "Deposito del ricorso e decreto di fissazione dell'udienza",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpc:473bis16",
+     "citazione": "art. 473-bis.16 c.p.c.",
+     "rubrica": "Costituzione del convenuto",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpc:473bis12",
+     "citazione": "art. 473-bis.12 c.p.c.",
+     "rubrica": "Forma della domanda",
+     "stato_biblioteca": "vigente"
+    }
+   ],
+   "frase_esempio": "Udienza di comparizione nel divorzio fissata al 20/03/2027: entro quando vanno depositate le memorie dell'art. 473-bis.17?",
+   "sinonimi": [
+    "memorie integrative famiglia",
+    "note prima dell'udienza nella separazione",
+    "473-bis.17"
+   ],
+   "situazioni": [
+    "Dopo la costituzione del convenuto dobbiamo modificare le domande.",
+    "Il convenuto ha proposto domanda riconvenzionale e dobbiamo replicare."
+   ],
+   "origine": "istituto aggiunto il 09/12/2026 per una regola di Lex senza scheda (norme dalla biblioteca vigente)"
+  },
+  {
+   "id": "reclamo_provvedimenti_famiglia",
+   "materia": "famiglia e minori",
+   "nome": "Reclamo dei provvedimenti temporanei e urgenti nel rito della famiglia (art. 473-bis.24 c.p.c.)",
+   "regole": [
+    "fam_reclamo_provvedimenti"
+   ],
+   "norme": [
+    {
+     "chiave": "cpc:473bis24",
+     "citazione": "art. 473-bis.24 c.p.c.",
+     "rubrica": "Reclamo dei provvedimenti temporanei e urgenti",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpc:473bis22",
+     "citazione": "art. 473-bis.22 c.p.c.",
+     "rubrica": "Provvedimenti del giudice",
+     "stato_biblioteca": "vigente"
+    }
+   ],
+   "frase_esempio": "Il giudice ha fissato provvisoriamente un assegno di 800 euro alla prima udienza della separazione: possiamo reclamarlo ed entro quando?",
+   "sinonimi": [
+    "reclamo dei provvedimenti provvisori",
+    "reclamo in corte d'appello famiglia",
+    "provvedimenti temporanei"
+   ],
+   "situazioni": [
+    "All'udienza il giudice ha deciso il collocamento provvisorio dei figli presso la madre.",
+    "L'assegno provvisorio è sproporzionato ai redditi del mio cliente."
+   ],
+   "origine": "istituto aggiunto il 09/12/2026 per una regola di Lex senza scheda (norme dalla biblioteca vigente)"
+  },
+  {
+   "id": "omicidio_stradale_difesa",
+   "materia": "penale",
+   "nome": "Difesa nell'omicidio stradale: pena, concorso di colpa della vittima e fuga (artt. 589-bis e 589-ter c.p.)",
+   "regole": [
+    "pen_omicidio_stradale"
+   ],
+   "norme": [
+    {
+     "chiave": "cp:589bis",
+     "citazione": "art. 589-bis c.p.",
+     "rubrica": "Omicidio stradale o nautico",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cp:589ter",
+     "citazione": "art. 589-ter c.p.",
+     "rubrica": "Fuga del conducente in caso di omicidio stradale e nautico",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cp:41",
+     "citazione": "art. 41 c.p.",
+     "rubrica": "Concorso di cause",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cp:590quater",
+     "citazione": "art. 590-quater c.p.",
+     "rubrica": "Computo delle circostanze",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cp:157",
+     "citazione": "art. 157 c.p.",
+     "rubrica": "Prescrizione. Tempo necessario a prescrivere",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "dlgs285:222",
+     "citazione": "art. 222 d.lgs. 285/1992",
+     "rubrica": "Sanzioni amministrative accessorie all'accertamento di reati",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cpp:380",
+     "citazione": "art. 380 c.p.p.",
+     "rubrica": "Arresto obbligatorio in flagranza",
+     "stato_biblioteca": "vigente"
+    }
+   ],
+   "frase_esempio": "Difendo il conducente imputato di omicidio stradale: il concorso di colpa della vittima riduce la pena?",
+   "sinonimi": [
+    "omicidio stradale",
+    "concorso di colpa del pedone",
+    "difesa del conducente"
+   ],
+   "situazioni": [
+    "Il pedone ha attraversato fuori dalle strisce di notte ed è morto.",
+    "Il mio cliente guidava a velocità superiore al limite e ha investito un ciclista."
+   ],
+   "origine": "istituto aggiunto il 09/12/2026 per una regola di Lex senza scheda (norme dalla biblioteca vigente)"
+  },
+  {
+   "id": "difesa_azione_riduzione",
+   "materia": "successioni",
+   "nome": "Difesa del donatario o del beneficiario convenuto nell'azione di riduzione",
+   "regole": [
+    "suc_difesa_riduzione"
+   ],
+   "norme": [
+    {
+     "chiave": "cc:564",
+     "citazione": "art. 564 c.c.",
+     "rubrica": "Condizioni per l'esercizio dell'azione di riduzione",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cc:555",
+     "citazione": "art. 555 c.c.",
+     "rubrica": "Riduzione delle donazioni",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cc:559",
+     "citazione": "art. 559 c.c.",
+     "rubrica": "Modo di ridurre le donazioni",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cc:557",
+     "citazione": "art. 557 c.c.",
+     "rubrica": "Soggetti che possono chiedere la riduzione",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cc:2946",
+     "citazione": "art. 2946 c.c.",
+     "rubrica": "Prescrizione ordinaria",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "dlgs28:5",
+     "citazione": "art. 5 d.lgs. 28/2010",
+     "rubrica": "Condizione di procedibilità e rapporti con il processo",
+     "stato_biblioteca": "vigente"
+    }
+   ],
+   "frase_esempio": "Mio fratello mi cita in riduzione per la donazione della casa ricevuta da nostro padre: come mi difendo?",
+   "sinonimi": [
+    "difesa nell'azione di riduzione",
+    "convenuto in riduzione",
+    "difesa del donatario"
+   ],
+   "situazioni": [
+    "Mia sorella dice che la donazione dei genitori lede la sua legittima.",
+    "Sono stato citato dagli altri eredi per ridurre il legato che ho ricevuto."
+   ],
+   "origine": "istituto aggiunto il 09/12/2026 per una regola di Lex senza scheda (norme dalla biblioteca vigente)"
   }
  ],
  "origine_struttura": "istituti ricavati dall'albero ufficiale di Normattiva (lex/conoscenza/dati/struttura_atti.json) con scripts/conoscenza_istituti_struttura.py: nome dalla rubrica della partizione, norme dalla biblioteca vigente"

@@ -65273,3 +65273,67 @@ scheda: ist-ingiunzione-pagamento-europea
 status: completato
 revision: 1 -> 2
 motivo: istituto del catalogo cambiato (regole o norme collegate)
+
+## [2026-12-09T16:02:43+01:00] generazione | Costituzione dell'amministrazione resistente o del controinteressato davanti al TAR (art. 46 c.p.a.)
+event_id: 132d5961ebf9d3e7cc88
+scheda: ist-costituzione-resistente-tar
+status: completato
+revision: 1
+fonti: 4
+
+## [2026-12-09T16:02:43+01:00] generazione | Difesa del convenuto nell'azione di risoluzione o di adempimento: eccezione di inadempimento (art. 1460 c.c.)
+event_id: 9d26b4d886283c739a44
+scheda: ist-difesa-inadempimento
+status: completato
+revision: 1
+fonti: 22
+
+## [2026-12-09T16:02:43+01:00] generazione | Appello nel rito della famiglia (artt. 473-bis.30 ss. c.p.c.)
+event_id: 57d7b5ee50deb54d5cb6
+scheda: ist-appello-famiglia
+status: completato
+revision: 1
+fonti: 11
+
+## [2026-12-09T16:02:43+01:00] generazione | Difesa del coniuge o del genitore convenuto nel rito della famiglia (art. 473-bis.16 c.p.c.)
+event_id: 7814d0be4b35e085c3d9
+scheda: ist-difesa-convenuto-famiglia
+status: completato
+revision: 1
+fonti: 4
+
+## [2026-12-09T16:02:43+01:00] generazione | Memorie prima dell'udienza nel rito della famiglia (art. 473-bis.17 c.p.c.)
+event_id: 9dd0ce51a8b2e9addb67
+scheda: ist-memorie-473bis17
+status: completato
+revision: 1
+fonti: 4
+
+## [2026-12-09T16:02:43+01:00] generazione | Reclamo dei provvedimenti temporanei e urgenti nel rito della famiglia (art. 473-bis.24 c.p.c.)
+event_id: 131d2f6af6b085139951
+scheda: ist-reclamo-provvedimenti-famiglia
+status: completato
+revision: 1
+fonti: 2
+
+## [2026-12-09T16:02:43+01:00] generazione | Difesa nell'omicidio stradale: pena, concorso di colpa della vittima e fuga (artt. 589-bis e 589-ter c.p.)
+event_id: 99a7fdb7ec73da395637
+scheda: ist-omicidio-stradale-difesa
+status: completato
+revision: 1
+fonti: 3
+
+## [2026-12-09T16:02:43+01:00] generazione | Difesa del donatario o del beneficiario convenuto nell'azione di riduzione
+event_id: 71345c131bf5adc83c82
+scheda: ist-difesa-azione-riduzione
+status: completato
+revision: 1
+fonti: 9
+
+## [2026-12-09T16:02:56+01:00] aggiornamento | Difesa nell'omicidio stradale: pena, concorso di colpa della vittima e fuga (artt. 589-bis e 589-ter c.p.)
+event_id: 2a3caf3437a3c5b7da8d
+scheda: ist-omicidio-stradale-difesa
+status: completato
+revision: 1 -> 2
+motivo: istituto del catalogo cambiato (regole o norme collegate)
+fonti_aggiunte: norma:cp:157, norma:cp:590quater, norma:cpp:380, norma:dlgs285:222

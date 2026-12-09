@@ -2,7 +2,7 @@
  "criterio": "schede che superano i controlli di qualità del rilascio: scheda attiva, nessun errore della revisione giuridica aperto, almeno una norma con testo vigente verificato nella biblioteca e nessuna norma abrogata usata come riferimento, nessuna segnalazione del controllo della wiki, fonti invariate dalla generazione (decisione dell'avvocato del 09/12/2026)",
  "dicitura": "Da verificare da parte dell'avvocato",
  "revisione": "2026-12-09",
- "stato": "784 schede esposte con la dicitura «Da verificare da parte dell'avvocato», 0 escluse con il motivo. Le dieci schede della prima revisione giuridica conservano voti e note; le altre non sono ancora state rilette da un giurista.",
+ "stato": "792 schede esposte con la dicitura «Da verificare da parte dell'avvocato», 0 escluse con il motivo. Le dieci schede della prima revisione giuridica conservano voti e note; le altre non sono ancora state rilette da un giurista.",
  "controlli": [
   "scheda attiva",
   "nessun errore della revisione aperto",
@@ -13,7 +13,7 @@
  ],
  "materie": {
   "amministrativo": {
-   "esposte": 29,
+   "esposte": 30,
    "escluse": 0
   },
   "arbitrato": {
@@ -41,7 +41,7 @@
    "escluse": 0
   },
   "contratti": {
-   "esposte": 59,
+   "esposte": 60,
    "escluse": 0
   },
   "crisi d'impresa e sovraindebitamento": {
@@ -65,7 +65,7 @@
    "escluse": 0
   },
   "famiglia e minori": {
-   "esposte": 42,
+   "esposte": 46,
    "escluse": 0
   },
   "garanzie del credito": {
@@ -97,7 +97,7 @@
    "escluse": 0
   },
   "penale": {
-   "esposte": 113,
+   "esposte": 114,
    "escluse": 0
   },
   "persone ed enti": {
@@ -145,7 +145,7 @@
    "escluse": 0
   },
   "successioni": {
-   "esposte": 35,
+   "esposte": 36,
    "escluse": 0
   },
   "tributario": {
@@ -207,6 +207,10 @@
    "tipo": "istituto"
   },
   "ist-appello-civile": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-appello-famiglia": {
    "stato": "controlli di qualità superati; revisione giuridica da fare",
    "tipo": "istituto"
   },
@@ -1451,6 +1455,10 @@
    "stato": "controlli di qualità superati; revisione giuridica da fare",
    "tipo": "istituto"
   },
+  "ist-costituzione-resistente-tar": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
   "ist-cp-appropriazione-indebita": {
    "stato": "controlli di qualità superati; revisione giuridica da fare",
    "tipo": "pagina_di_norma"
@@ -2556,6 +2564,18 @@
    "voto_terza_revisione": 4,
    "tipo": "istituto"
   },
+  "ist-difesa-azione-riduzione": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-difesa-convenuto-famiglia": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-difesa-inadempimento": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
   "ist-diffamazione-civile": {
    "stato": "controlli di qualità superati; revisione giuridica da fare",
    "tipo": "istituto"
@@ -2891,6 +2911,10 @@
    "stato": "controlli di qualità superati; revisione giuridica da fare",
    "tipo": "istituto"
   },
+  "ist-memorie-473bis17": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
   "ist-messa-alla-prova": {
    "stato": "controlli di qualità superati; revisione giuridica da fare",
    "tipo": "istituto"
@@ -2932,6 +2956,10 @@
    "tipo": "istituto"
   },
   "ist-obblighi-fare": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-omicidio-stradale-difesa": {
    "stato": "controlli di qualità superati; revisione giuridica da fare",
    "tipo": "istituto"
   },
@@ -3097,6 +3125,10 @@
    "tipo": "istituto"
   },
   "ist-reclamo-mediazione-tributaria": {
+   "stato": "controlli di qualità superati; revisione giuridica da fare",
+   "tipo": "istituto"
+  },
+  "ist-reclamo-provvedimenti-famiglia": {
    "stato": "controlli di qualità superati; revisione giuridica da fare",
    "tipo": "istituto"
   },

@@ -174,9 +174,36 @@ def test_endpoint_lettura_cache_key_isola_versione_applicativa(tmp_path):
     # invalida la cache anche fra container diversi. Si verifica la proprieta',
     # non la posizione: la chiave puo' crescere di segmenti senza perderla.
     segmenti = chiave[1].split("@")
-    assert segmenti[0] == "default"
+    assert segmenti[0] == "single-studio"
     assert segmenti[1] == api_v1_react.APP_VERSION
     assert chiave[2] == "FX"
+
+
+def test_endpoint_lettura_cache_key_isola_studi_reali(tmp_path):
+    from flask import g
+
+    from tests.test_tenant_isolation_runtime import _app as app_multi_tenant, _tenant
+    from web.blueprints import api_v1_react
+    from web.services.registro_letture_runtime import registro_per_percorsi
+
+    app = app_multi_tenant(tmp_path, multi_tenant=True)
+    studi = [
+        _tenant(app, "Studio uno", "studio-uno", "synthetic-one"),
+        _tenant(app, "Studio due", "studio-due", "synthetic-two"),
+    ]
+    chiavi = []
+    for studio, percorsi in studi:
+        with app.test_request_context("/", method="POST"):
+            g.tenant, g.tenant_context_slug, g.data_paths = studio, studio.slug, percorsi
+            registro_per_percorsi(percorsi).close()
+            chiave = api_v1_react._lettura_cache_key("FX")
+            assert chiave[0] == "lettura"
+            assert chiave[1].split("@")[1] == api_v1_react.APP_VERSION
+            assert chiave[2] == "FX"
+            chiavi.append(chiave)
+
+    assert [chiave[1].split("@")[0] for chiave in chiavi] == ["studio-uno", "studio-due"]
+    assert chiavi[0] != chiavi[1]
 
 
 def test_context_archivio_completo_non_ricostruisce_catalogo_pesante(monkeypatch):

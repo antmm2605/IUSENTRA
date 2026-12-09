@@ -46,3 +46,34 @@ documenti generati hanno avuto esito positivo. Soglie, comparatore della
 copertura e prove obbligatorie non sono stati attenuati. Questi risultati
 sono distinti dalla verifica completa dello SHA finale e dall'osservazione
 delle viste effettivamente utilizzate.
+
+## Verifica completa e allineamento delle fixture
+
+La CI del commit `9ef373f6db3f9924c4b8c7a894799325cadbcaa6` ha completato
+positivamente tutti i 91 gruppi applicativi e i quattro gruppi delle letture:
+779 contratti nativi e 817 regressioni, per 1.596 casi passati senza errori,
+fallimenti o skip. Fra questi, 278 casi esplicitamente PostgreSQL sono stati
+eseguiti con il database reale di prova. Anche firma Linux/Windows, frontend,
+end-to-end e controlli di sicurezza hanno avuto esito positivo.
+
+La misura della copertura ha rilevato due fixture residue da allineare:
+
+- `test_lex_lettura_fascicolo.py` attendeva ancora il vecchio identificativo
+  `default`. Ora richiede quello canonico `single-studio` e verifica inoltre
+  che due studi creati dal gestore nativo abbiano chiavi distinte a parità
+  di fascicolo e versione. Il caso originario è stato riprodotto fallente;
+  l'intero file corretto ha 13 test passati, senza skip o errori.
+- La prova della presa visione in `test_lex_assistente_context_real_requests.py`
+  sostituiva il registro con due callback prive del parametro di sola lettura.
+  Usa ora il percorso nativo del tenant, senza quelle sostituzioni. Il caso
+  originario è stato riprodotto fallente, poi è passato; tre casi direttamente
+  analoghi sono passati. Le asserzioni su revisione, studio e fonte restano
+  identiche.
+
+La parte 4 della misura storica ha superato il limite di 600 secondi dopo
+che pytest aveva mostrato il 100%; non ha completato regolarmente il processo
+e resta fallita. Non si considera dimostrata una semplice instabilità:
+è richiesta una nuova esecuzione verde della stessa baseline, con gli stessi
+limiti. Nessun sorgente produttivo o gate viene modificato da questo ulteriore
+allineamento delle fixture. Il nuovo SHA deve superare la CI completa prima
+del rilascio; i risultati precedenti non sostituiscono tale requisito.

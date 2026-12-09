@@ -37,8 +37,10 @@ def answer(tenant, phrase, active_case):
     norm = unicodedata.normalize("NFKD", phrase.lower())
     norm = "".join(c for c in norm if not unicodedata.combining(c))
     norm = re.sub(r"\bfascicolo\s+ha\s+(?=\d|diciassette)", "fascicolo a ", norm)
+    norm = re.sub(r"\balfa[\s,:-]+(?=\d|diciassette)", "a ", norm)
+    norm = re.sub(r"\bbravo[\s,:-]+(?=\d|ventiquattro|venticinque)", "b ", norm)
     ids = re.findall(r"\b([a-z])[\s-]*(\d+)\b", norm)
-    for letter, word, number in (("a", "diciassette", "17"), ("b", "ventiquattro", "24")):
+    for letter, word, number in (("a", "diciassette", "17"), ("b", "ventiquattro", "24"), ("b", "venticinque", "25")):
         m = re.search(rf"\b{letter}[\s-]+{word}\b", norm)
         if m:
             ids.append((letter, number))
@@ -65,18 +67,33 @@ def answer(tenant, phrase, active_case):
     return "Vedo la ricevuta di accettazione, ma non quella di consegna. Per ora non posso confermare che la PEC sia stata consegnata.", target
 
 
-class Speech:
+class Synthesis:
+    def __init__(self):
+        from piper import PiperVoice
+        from piper import SynthesisConfig
+        tts = pathlib.Path(os.environ["LEX_VOICE_TTS_ONNX"])
+        if not tts.is_file():
+            raise RuntimeError("Provision the local voice before startup.")
+        self.tts = PiperVoice.load(tts.resolve())
+        self.fixed = SynthesisConfig(noise_scale=0, noise_w_scale=0)
+
+    def synth(self, text, *, fixture=False):
+        output = io.BytesIO()
+        with wave.open(output, "wb") as file:
+            self.tts.synthesize_wav(text, file, syn_config=self.fixed if fixture else None)
+        return output.getvalue()
+
+
+class Speech(Synthesis):
     def __init__(self):
         from faster_whisper import WhisperModel
-        from piper import PiperVoice
+        super().__init__()
         stt = pathlib.Path(os.environ["LEX_VOICE_STT_DIR"])
-        tts = pathlib.Path(os.environ["LEX_VOICE_TTS_ONNX"])
-        if not stt.is_dir() or not tts.is_file():
-            raise RuntimeError("Provision local voice models before startup.")
+        if not stt.is_dir():
+            raise RuntimeError("Provision the local speech model before startup.")
         threads = int(os.environ.get("LEX_VOICE_THREADS", "2"))
         self.stt = WhisperModel(str(stt.resolve()), device="cpu", compute_type="int8",
                                 cpu_threads=threads, local_files_only=True)
-        self.tts = PiperVoice.load(tts.resolve())
 
     def transcribe(self, audio):
         import numpy as np
@@ -84,16 +101,10 @@ class Speech:
             if file.getframerate() != 16000:
                 raise ValueError("Expected 16 kHz PCM.")
             pcm = np.frombuffer(file.readframes(file.getnframes()), dtype="<i2").astype(np.float32) / 32768
-        parts, _ = self.stt.transcribe(pcm, language="it", beam_size=2,
+        parts, _ = self.stt.transcribe(pcm, language="it", beam_size=3,
                                       condition_on_previous_text=False, vad_filter=True, temperature=0,
-                                      initial_prompt="Lessico italiano: fascicolo, udienza, PEC, ricevuta di consegna.")
+                                      hotwords="fascicolo, udienza, PEC, ricevuta di consegna")
         return " ".join(p.text.strip() for p in parts).strip()
-
-    def synth(self, text):
-        output = io.BytesIO()
-        with wave.open(output, "wb") as file:
-            self.tts.synthesize_wav(text, file)
-        return output.getvalue()
 
 
 def generation(tenant, client, number):

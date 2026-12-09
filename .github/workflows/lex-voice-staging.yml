@@ -30,7 +30,7 @@ jobs:
           REQUIRE_UNIX_TEST=1 python3 -m unittest -v
           node --test turns.test.mjs
           mkdir -p models/stt models/tts
-          stt=https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66
+          stt=https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120
           tts=https://huggingface.co/rhasspy/piper-voices/resolve/3aa81dc90fa03bbac332095ba85e1f705d495d13/it/it_IT/paola/medium
           for f in config.json model.bin tokenizer.json vocabulary.txt; do
             curl -fsSL --retry 3 --max-time 150 "$stt/$f" -o "models/stt/$f"
@@ -38,6 +38,14 @@ jobs:
           for f in it_IT-paola-medium.onnx it_IT-paola-medium.onnx.json; do
             curl -fsSL --retry 3 --max-time 150 "$tts/$f" -o "models/tts/$f"
           done
+          sha256sum --check <<'MODEL_HASHES'
+          b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828  models/stt/config.json
+          3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671  models/stt/model.bin
+          fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab  models/stt/tokenizer.json
+          34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913  models/stt/vocabulary.txt
+          f9b8658aa8c01f8280aa88488f6e7643a639b6225a81514c40440a01f6364a20  models/tts/it_IT-paola-medium.onnx
+          10e46e8534dd2d4051f1534ba6542f189f854454acea44a6d45ff464a83260fa  models/tts/it_IT-paola-medium.onnx.json
+          MODEL_HASHES
           docker build --label io.iusentra.purpose=voice-pilot -t "iusentra-lex-voice-pilot:$GITHUB_SHA" .
           docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,size=64m \
             --cap-drop ALL --security-opt no-new-privileges \

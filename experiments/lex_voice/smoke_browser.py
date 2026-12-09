@@ -31,11 +31,11 @@ def main():
     server = make_server(speech, {"A": "pilot-synthetic-A", "B": "pilot-synthetic-B"}, port=0)
     threading.Thread(target=server.serve_forever, daemon=True).start()
     cases = (
-        "Quando ho la prossima udienza del fascicolo A diciassette?",
+        "Quando ho la prossima udienza del fascicolo Alfa diciassette?",
         "La PEC è stata consegnata?",
-        "Quando ho l'udienza del fascicolo B ventiquattro?",
+        "Quando ho l'udienza del fascicolo Bravo ventiquattro?",
     )
-    inputs = [base64.b64encode(speech.synth(q)).decode() for q in cases]
+    inputs = [base64.b64encode(speech.synth(q, fixture=True)).decode() for q in cases]
     try:
         with sync_playwright() as pw:
             browser = pw.chromium.launch(executable_path=os.environ.get("CHROMIUM", "/usr/bin/chromium"),

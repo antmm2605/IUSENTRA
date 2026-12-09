@@ -6,7 +6,7 @@ import os
 import socket
 import subprocess
 import uuid
-from server import Speech, NO_ACCESS
+from server import Synthesis, NO_ACCESS
 
 
 class UnixConnection(http.client.HTTPConnection):
@@ -17,7 +17,7 @@ class UnixConnection(http.client.HTTPConnection):
 
 
 def main():
-    speech = Speech()
+    speech = Synthesis()
     c = UnixConnection("localhost", timeout=35)
     auth = base64.b64encode(("A:" + os.environ["LEX_VOICE_KEY_A"]).encode()).decode()
     client = str(uuid.uuid4())
@@ -27,13 +27,13 @@ def main():
     r.read()
     ref = ""
     for seq, (question, want) in enumerate((
-        ("Quando ho la prossima udienza del fascicolo A diciassette?", "18 gennaio"),
+        ("Quando ho la prossima udienza del fascicolo Alfa diciassette?", "18 gennaio"),
         ("La PEC è stata consegnata?", "non posso confermare"),
-        ("Quando ho l'udienza del fascicolo B ventiquattro?", NO_ACCESS),
-        ("Quando ho l'udienza del fascicolo B venticinque?", NO_ACCESS),
+        ("Quando ho l'udienza del fascicolo Bravo ventiquattro?", NO_ACCESS),
+        ("Quando ho l'udienza del fascicolo Bravo venticinque?", NO_ACCESS),
     ), 1):
         a = subprocess.check_output(["ffmpeg","-v","error","-i","pipe:0","-ac","1","-ar","16000","-f","wav","pipe:1"],
-                                    input=speech.synth(question))
+                                    input=speech.synth(question, fixture=True))
         # ffmpeg emits streaming placeholder lengths on pipes; canonicalize the WAV header.
         import io, wave
         with wave.open(io.BytesIO(a), "rb") as source:

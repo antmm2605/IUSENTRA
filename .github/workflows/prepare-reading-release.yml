@@ -6,6 +6,70 @@ on:
 permissions:
   contents: write
 jobs:
+  inventory40:
+    name: Rigenera inventario dei test della patch backup
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generatore canonico e verifica documenti
+        run: |
+          python scripts/react-migration/generate_app_v2_test_docs.py
+          python scripts/react-migration/generate_app_v2_test_docs.py --check
+      - name: Conserva soltanto i blob dei documenti generati
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64
+          import json
+          import os
+          from pathlib import Path
+          import subprocess
+          import urllib.request
+          assert os.environ["GITHUB_REPOSITORY"] == "antmm2605/IUSENTRA"
+          assert os.environ["GITHUB_REF"] == "refs/heads/main"
+          assert '"2.490.40"' in Path("pct/__init__.py").read_text(encoding="utf-8")
+          allowed = {"docs/test-inventory.md", "docs/test-plan-app-v2.md", "docs/test-matrix-app-v2.md"}
+          changed = set(subprocess.check_output(["git", "diff", "--name-only"]).decode().splitlines())
+          assert changed.issubset(allowed), sorted(changed - allowed)
+          files = []
+          for name in sorted(changed):
+              content = Path(name).read_bytes()
+              expected = subprocess.check_output(["git", "hash-object", "--stdin"], input=content).decode().strip()
+              request = urllib.request.Request(
+                  "https://api.github.com/repos/antmm2605/IUSENTRA/git/blobs",
+                  headers={"Accept": "application/vnd.github+json", "Content-Type": "application/json",
+                           "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                           "X-GitHub-Api-Version": "2022-11-28"},
+                  data=json.dumps({"content": base64.b64encode(content).decode(), "encoding": "base64"}).encode(),
+                  method="POST")
+              with urllib.request.urlopen(request, timeout=60) as response:
+                  result = json.load(response)
+              assert result["sha"] == expected
+              files.append({"path": name, "sha": expected, "mode": "100644", "type": "blob"})
+          receipt = {"parent": os.environ["GITHUB_SHA"], "product_version": "2.490.40",
+                     "generator_check": True, "branch_updated": False, "files": files}
+          out = Path("artifacts/backup-inventory")
+          out.mkdir(parents=True, exist_ok=True)
+          (out / "candidate.json").write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
+          print("BACKUP_INVENTORY_BLOBS_JSON=" + json.dumps(receipt, sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v7
+        with:
+          name: backup-inventory-${{ github.sha }}
+          path: artifacts/backup-inventory
+          retention-days: 14
+          if-no-files-found: error
+
   diagnose_backup:
     name: Diagnosi backup interrotto (sola lettura)
     runs-on: ubuntu-26.04

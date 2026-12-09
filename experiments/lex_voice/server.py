@@ -8,6 +8,9 @@ import os
 import pathlib
 import re
 import secrets
+import socket
+import socketserver
+import stat
 import threading
 import time
 import unicodedata
@@ -215,8 +218,34 @@ class Handler(BaseHTTPRequestHandler):
         self.send(200, body)
 
 
-def make_server(speech, credentials, port=8788):
-    server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+class IsolatedVoiceServer(socketserver.ThreadingUnixStreamServer):
+    daemon_threads = True
+
+
+def make_server(speech, credentials, port=8788, unix_path=None):
+    if unix_path:
+        path = pathlib.Path(unix_path)
+        try:
+            mode = path.lstat().st_mode
+        except FileNotFoundError:
+            pass
+        else:
+            if not stat.S_ISSOCK(mode):
+                raise RuntimeError("The voice socket path is not a socket.")
+            with socket.socket(socket.AF_UNIX) as probe:
+                try:
+                    probe.connect(str(path))
+                except ConnectionRefusedError:
+                    path.unlink()
+                else:
+                    raise RuntimeError("The voice socket is already active.")
+        old_umask = os.umask(0o077)
+        try:
+            server = IsolatedVoiceServer(str(path), Handler)
+        finally:
+            os.umask(old_umask)
+    else:
+        server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
     server.speech, server.credentials = speech, credentials
     return server
 
@@ -226,4 +255,5 @@ if __name__ == "__main__":
     if any(len(v) < 24 for v in credentials.values()) or secrets.compare_digest(
             credentials["A"].encode(), credentials["B"].encode()):
         raise RuntimeError("Use separate random keys of at least 24 characters.")
-    make_server(Speech(), credentials, int(os.environ.get("LEX_VOICE_PORT", "8788"))).serve_forever()
+    make_server(Speech(), credentials, int(os.environ.get("LEX_VOICE_PORT", "8788")),
+                os.environ.get("LEX_VOICE_SOCKET")).serve_forever()

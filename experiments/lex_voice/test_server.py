@@ -77,6 +77,37 @@ class Tests(unittest.TestCase):
         self.assertIn("18 gennaio", answer("A","Prima dimmi la PEC, anzi no: l'udienza del fascicolo A diciassette",None)[0])
         self.assertEqual(answer("A","udienza dell'altro studio","A17"), (NO_ACCESS, None))
 
+class UnixSocketTests(unittest.TestCase):
+    def test_listener_is_private_and_refuses_unsafe_reuse(self):
+        import pathlib, socket, stat, tempfile
+        with tempfile.TemporaryDirectory() as td:
+            p = pathlib.Path(td) / "lex.sock"
+            p.write_text("must not delete")
+            with self.assertRaises(RuntimeError):
+                make_server(FakeSpeech(), {"A": "a"}, unix_path=p)
+            self.assertEqual(p.read_text(), "must not delete")
+            p.unlink()
+            try:
+                server = make_server(FakeSpeech(), {"A": "a"}, unix_path=p)
+            except PermissionError:
+                import os
+                if os.environ.get("REQUIRE_UNIX_TEST") == "1":
+                    raise
+                self.skipTest("Unix sockets not permitted in this local test environment")
+            thread = threading.Thread(target=server.serve_forever)
+            thread.start()
+            try:
+                self.assertEqual(stat.S_IMODE(p.stat().st_mode), 0o700)
+                with socket.socket(socket.AF_UNIX) as c:
+                    c.settimeout(2)
+                    c.connect(str(p))
+                    c.sendall(b"GET / HTTP/1.1\r\nHost: localhost\r\n\r\n")
+                    self.assertIn(b"401 Unauthorized", c.recv(4096))
+            finally:
+                server.shutdown()
+                server.server_close()
+                thread.join()
+
 
 if __name__ == "__main__":
     unittest.main()

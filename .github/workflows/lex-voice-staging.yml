@@ -1,0 +1,86 @@
+name: Lex Voice - isolated Hetzner pilot
+on:
+  push:
+    branches: [dot/lex-voice-pilot]
+    paths: ['.github/workflows/lex-voice-staging.yml', 'experiments/lex_voice/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: lex-voice-isolated-hetzner
+  cancel-in-progress: false
+
+jobs:
+  stage:
+    if: github.ref == 'refs/heads/dot/lex-voice-pilot' && github.repository == 'antmm2605/IUSENTRA'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
+      HETZNER_USER: ${{ vars.HETZNER_USER || 'root' }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Test and build only the synthetic pilot
+        working-directory: experiments/lex_voice
+        run: |
+          set -euo pipefail
+          REQUIRE_UNIX_TEST=1 python3 -m unittest -v
+          node --test turns.test.mjs
+          mkdir -p models/stt models/tts
+          stt=https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66
+          tts=https://huggingface.co/rhasspy/piper-voices/resolve/3aa81dc90fa03bbac332095ba85e1f705d495d13/it/it_IT/paola/medium
+          for f in config.json model.bin tokenizer.json vocabulary.txt; do
+            curl -fsSL --retry 3 --max-time 150 "$stt/$f" -o "models/stt/$f"
+          done
+          for f in it_IT-paola-medium.onnx it_IT-paola-medium.onnx.json; do
+            curl -fsSL --retry 3 --max-time 150 "$tts/$f" -o "models/tts/$f"
+          done
+          docker build --label io.iusentra.purpose=voice-pilot -t "iusentra-lex-voice-pilot:$GITHUB_SHA" .
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,size=64m \
+            --cap-drop ALL --security-opt no-new-privileges \
+            "iusentra-lex-voice-pilot:$GITHUB_SHA" python smoke_audio.py
+      - name: Wait for unrelated production deployment to finish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 36); do
+            active=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/workflows/deploy-hetzner.yml/runs?per_page=25" \
+              --jq '.workflow_runs[] | select(.status != "completed") | .id' | head -100)
+            if [ -z "$active" ]; then exit 0; fi
+            sleep 35
+          done
+          echo "No pilot mutation: production deployment still active."
+          exit 1
+      - name: Start private voice pilot without production mounts, ports or network
+        env:
+          SSH_KEY: ${{ secrets.HETZNER_SSH_PRIVATE_KEY }}
+          SSH_HOSTS: ${{ secrets.HETZNER_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          umask 077
+          sshdir=$(mktemp -d)
+          trap 'rm -rf "$sshdir"' EXIT
+          test -n "$SSH_KEY" && test -n "$SSH_HOSTS"
+          printf '%s\n' "$SSH_KEY" > "$sshdir/id"
+          printf '%s\n' "$SSH_HOSTS" > "$sshdir/known_hosts"
+          unset SSH_KEY SSH_HOSTS
+          target="$HETZNER_USER@$HETZNER_HOST"
+          remote=(ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=15 -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" "$target")
+          # Abort rather than replacing any object on the host. A retry can
+          # verify an existing matching pilot without removing it.
+          state=$("${remote[@]}" 'if docker container inspect iusentra-lex-voice-pilot >/dev/null 2>&1; then docker inspect -f "{{.Config.Image}} {{.State.Running}}" iusentra-lex-voice-pilot; else echo absent; fi')
+          image="iusentra-lex-voice-pilot:$GITHUB_SHA"
+          if [ "$state" = absent ]; then
+            "${remote[@]}" 'set -eu; df -Pk /var/lib/docker | awk "END {exit !(\$4 >= 12582912)}"; awk "/^MemAvailable:/ {exit !(\$2 >= 3145728)}" /proc/meminfo; test ! -e /var/lib/iusentra-lex-voice-pilot'
+            docker save "$image" | gzip -1 | "${remote[@]}" 'gzip -dc | docker load'
+            "${remote[@]}" "bash -s -- '$image'" < experiments/lex_voice/install-stage.sh
+          elif [ "$state" = "$image true" ]; then
+            "${remote[@]}" 'docker exec iusentra-lex-voice-pilot python stage_probe.py'
+          else
+            echo "Existing pilot differs or is stopped. No container was removed."
+            exit 1
+          fi

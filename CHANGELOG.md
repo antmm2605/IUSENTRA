@@ -1,3 +1,13 @@
+## 2.490.40 — Permessi coerenti nella ricerca dello studio
+
+- Applica permessi di dominio, condivisioni correnti, visibilità privata e stato del documento prima della quota in ricerca, suggerimenti, ricerca rapida e recupero dati di Lex.
+- Allinea anche il bootstrap React ai permessi amministrativi e serve localmente gli stessi CSS e font Bootstrap, con impronte verificate sulle release ufficiali. Evita chiamate a statistiche e verifiche documentali prive dei rispettivi permessi.
+- Risolve identità, studio e archivio delle richieste Lex dal contesto autenticato; non accetta un percorso alternativo proposto dalla domanda.
+- Le GET interrogano l'indice in sola lettura; statistiche e ricostruzione dell'indice richiedono il permesso amministrativo. L'interfaccia distingue indice da preparare e ricerca senza corrispondenze.
+- Aggiunge regressioni FTS/LIKE e HTTP con apertura e scaricamento dei documenti sintetici, oltre a un collaudo browser della pagina e della ricerca rapida.
+- Corregge il riferimento passato a Docker Buildx history inspect, con regressione riprodotta e prova sul daemon sintetico del runner. Mantiene i controlli di provenienza prima della pulizia.
+- Conserva tutti i gate di CI, copertura, isolamento e deploy. Le prove sintetiche non costituiscono conferma del contenuto degli archivi di produzione.
+
 ## 2.490.39 — Conservazione dei backup temporanei
 
 - Conserva la cartella dei backup temporanei quando il suo contenuto e la copertura di una nuova copia non sono verificati; il deploy non la elimina ricorsivamente.

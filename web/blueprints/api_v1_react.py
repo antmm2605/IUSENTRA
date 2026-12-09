@@ -2882,26 +2882,9 @@ def workflow_agents_metrics():
 @api_v1_react.get("/global-search")
 @_richiedi_auth
 def global_search_react_bootstrap():
-    from web.blueprints.global_search import _service as global_search_service, _tenant_id as global_search_tenant_id
+    from web.services.global_search_bootstrap import risposta_bootstrap_ricerca
 
-    service = global_search_service()
-    try:
-        stats = service.stats({"tenant_id": global_search_tenant_id()})
-        return jsonify(
-            {
-                "ok": True,
-                "source": "repository_reali",
-                "generated_at": _iso_now(),
-                "stats": stats,
-                "actions": {
-                    "search": "/api/global-search",
-                    "stats": "/api/global-search/stats",
-                    "reindex": "/api/global-search/reindex",
-                },
-            }
-        )
-    finally:
-        service.repository.close()
+    return risposta_bootstrap_ricerca()
 
 
 @api_v1_react.get("/clienti")

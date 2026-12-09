@@ -29,6 +29,7 @@ Railway puo' restare fase transitoria, ambiente di fallback o riferimento durant
 - `deploy/hetzner/backup.sh`: crea l'archivio completo dei dati e il relativo checksum quando lo storage di destinazione ha capacità sufficiente.
 - `deploy/hetzner/cleanup_build_cache.py`: dalla 2.490.36 verifica il daemon locale del deploy, lo stack e i metadati delle build, quindi rimuove soltanto cache inutilizzata nel perimetro accertato. Il workflow lo esegue prima del backup e dopo i controlli reali della release, con ricevute distinte e confronto del runtime prima/dopo. La soglia di spazio del backup rimane invariata; nessuna immagine, volume, copia di backup o dato applicativo viene cancellato dal comando.
 - Dalla 2.490.37 la CI iniziale verifica i formatter con il client Docker reale su API sintetica e con Go `text/template` per Buildx. L'inventario usa campi tipizzati e un entrypoint confrontato come lista; la cronologia seleziona soltanto quattro campi tecnici, con trasporto esadecimale e validazione UTF-8. Gli errori identificano l'operazione senza esporre output, argomenti o configurazioni sensibili.
+- La candidata 2.490.40 distingue il riferimento completo della history (`builder/nodo/id`) dall'ID accettato da `history inspect`, mantenendo la convalida del builder e gli errori bloccanti. La diagnosi sul server Docker 29.4.1 / Buildx 0.33.0 e la prova con un builder reale sul runner sono documentate in `deploy/hetzner/README.md`. Il pilot storico è registrato mediante le sole due combinazioni esatte di progetto/nome/ruolo, impronte Compose, ID immutabile dell'immagine e metadati OCI coerenti con la revisione IUSENTRA verificata. Non è una regola per prefissi né una dichiarazione di Compose versionato; qualunque discordanza resta bloccante. Nessun servizio del pilot viene fermato o modificato.
 - `deploy/hetzner/post_deploy_cleanup.py`: ricontrolla lo SHA e i servizi dopo il deploy, esegue la pulizia attribuita e registra inventari, backup, cache, socket ed errori in una ricevuta JSON tecnica. Il workflow conserva la ricevuta e il log delle immagini nell'artifact `post-deploy-cleanup-<SHA>-<run>-<tentativo>`, con percorso remoto distinto per ogni tentativo.
 - `deploy/hetzner/restore_data.sh`: verifica checksum se presente, ferma i servizi e ripristina i dati.
 
@@ -42,7 +43,7 @@ Per verificare una copia esistente usare accesso in sola lettura: non invocare u
 
 ## Verifica del bundle React pubblicato
 
-Il runtime usa gli asset verificati e versionati in `web/static/react`; il builder Vite di Docker resta un guardrail. Prima del commit eseguire `npm --prefix frontend run build:vite` nel percorso predefinito e `node frontend/scripts/check-published-react-sources.mjs`. Una compilazione in una cartella esterna non aggiorna gli asset distribuiti.
+Il bundle versionato in `web/static/react` deve corrispondere ai sorgenti e al lockfile del commit. Prima del commit eseguire `pnpm --filter @iusentra/studio build:vite` nel percorso predefinito e `node frontend/scripts/check-published-react-sources.mjs`. Una compilazione in una cartella esterna non aggiorna il bundle versionato. Il Dockerfile ricompila inoltre il frontend dello stesso commit e copia l'output nell'immagine finale, come descritto sotto.
 
 La build operativa registra in `.vite/source-provenance.json` le impronte degli input effettivi, della configurazione e del lockfile, insieme alle impronte degli asset emessi e del manifest. Il pre-push e la CI controllano questa provenienza prima di qualsiasi nuova compilazione: sorgenti cambiate, file mancanti o asset alterati fanno fallire il gate. Il controllo non viene eseguito nelle richieste dell'applicazione. Storybook e build isolate non modificano la provenienza operativa.
 
@@ -56,10 +57,12 @@ L'immagine production e' costruita in 4 stage indipendenti:
 |---|---|---|---|
 | `builder` | python:3.12-slim | venv Python con dipendenze pip | se cambiano `setup.py`/`pyproject.toml`/`requirements/*` |
 | `sass-builder` | debian:bookworm-slim | CSS in `/out/` | se cambiano file in `web/static/scss/` |
-| `frontend-builder` | node:22-slim | bundle Vite in `/build/web/static/react/` | se cambiano `package.json`, `pnpm-lock.yaml`, `frontend/package.json`, `frontend/src/**` o `frontend/vite.config.ts` |
+| `frontend-builder` | node:24-slim | bundle Vite in `/build/web/static/react/` | se cambiano manifest, lockfile, sorgenti copiati di frontend/packages, dati condivisi o bundle precedente |
 | runtime | python:3.12-slim | immagine finale | sempre |
 
-Lo stage `frontend-builder` esegue `pnpm install --frozen-lockfile` + `pnpm --filter @iusentra/studio build:vite`. Il bundle generato sovrascrive `web/static/react/` nello stage runtime, garantendo che il JavaScript servito al browser sia sempre allineato ai sorgenti TSX del commit deployato. Prima di v2.243.0 il bundle era pre-compilato in locale e committato come fonte di verita': adesso il commit puo' contenere un bundle stale, il Dockerfile lo rigenera.
+Lo stage `frontend-builder` usa Node 24 e attiva pnpm 11.1.2 con Corepack. Esegue `pnpm install --frozen-lockfile --prod=false` per includere gli strumenti di build, quindi `pnpm --filter @iusentra/studio build:vite` sui sorgenti del commit. L'output viene copiato in `web/static/react/` nello stage runtime; Node e gli strumenti di compilazione restano nello stage di build.
+
+Anche il bundle precedente viene copiato nel builder, perché il plugin Vite conserva i chunk ancora necessari alle sessioni aperte. La ricompilazione Docker non consente di committare asset obsoleti: pre-push e CI verificano la provenienza del bundle versionato prima di una nuova build e bloccano una discordanza. Preparazione della release, verifica della provenienza, build dell'immagine e collaudo del browser sono controlli distinti; la riuscita di uno non sostituisce gli altri.
 
 ## Profili Docker Compose
 
@@ -224,7 +227,7 @@ Lo script applica anche la retention: conserva al massimo 3 backup applicativi, 
 
 I backup .tar.zst usano zstd a budget server e vengono avviati con priorità bassa. Prima della compressione lo script verifica lo spazio libero richiesto; se il margine non basta, fallisce chiuso. Ollama, modelli locali e download rigenerabili sono esclusi e verificati.
 
-Dopo ogni deploy Hetzner il deploy elimina le immagini IUSENTRA obsolete non usate dai container attivi, la cache build Docker rigenerabile e l'eventuale /opt/iusentra/tmp-backup-snapshot non operativo. In multi-studio la sincronizzazione PEC/email ordinaria deve fallire chiusa se non risolve un path tenant sotto /data/tenants/<studio>/email; /data/email non va popolato da scheduler o route operative.
+Dopo un deploy Hetzner verificato, la manutenzione rimuove le immagini IUSENTRA obsolete attribuite e non protette, e la cache di build inutilizzata soltanto dopo la verifica del perimetro del daemon. I container attivi, le loro immagini, i volumi e gli originali sono preservati. Il percorso temporaneo `tmp-backup-snapshot` resta conservato se la sua provenienza non è verificata: la ricevuta lo dichiara come `retained_unverified`, senza affermare `cleanup_complete=true`. In multi-studio la sincronizzazione PEC/email ordinaria deve fallire chiusa se non risolve un path tenant sotto /data/tenants/<studio>/email; /data/email non va popolato da scheduler o route operative.
 
 ### Compattazione dello storage live
 
@@ -269,7 +272,7 @@ Il workflow `.github/workflows/deploy-hetzner.yml` esegue il deploy sul server H
 7. Stampa un summary GitHub Actions con commit, host, esito.
 8. Cancella la chiave SSH dal runner (`shred`).
 
-`concurrency: deploy-hetzner-production` con `cancel-in-progress: false` garantisce che due push ravvicinati producano deploy in coda, mai paralleli. Se il nuovo push a main trova gia' lo stesso commit su `/opt/iusentra/repo`, il workflow salta backup e rebuild, mantiene le verifiche post-deploy ed esegue comunque `deploy/hetzner/cleanup_docker_images.sh`, cioe' pulizia delle immagini IUSENTRA vecchie non attive, `docker builder prune --all --force` e rimozione di `/opt/iusentra/tmp-backup-snapshot`.
+`concurrency: deploy-hetzner-production` con `cancel-in-progress: false` mette in coda i deploy ed evita esecuzioni parallele. Se il server ha già il commit atteso e il tag della stessa immagine, il workflow salta backup e rebuild, mantenendo le verifiche post-deploy. La coincidenza del commit non autorizza una pulizia indiscriminata: il percorso post-deploy della cache e la ricevuta richiedono esito positivo dei controlli, salute del runtime e corrispondenza della release. `cleanup_docker_images.sh` conserva le immagini usate dai container e i riferimenti protetti; `cleanup_build_cache.py` richiede l'attribuzione del daemon e dello stack, assenza di build attive e confronto del runtime prima e dopo. Non è un `docker builder prune` incondizionato. Il temporaneo `tmp-backup-snapshot` non attribuito resta conservato e viene dichiarato `retained_unverified` nella ricevuta, con `cleanup_complete=false`.
 
 ### Setup una tantum
 

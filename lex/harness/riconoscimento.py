@@ -867,7 +867,29 @@ def _sicura(c: Comprensione, f: Fatti, punteggi):
     s = _danni_della_diffamazione(s, f, escluse)
     s = _possesso_se_la_proprieta_e_negata(s, f, escluse)
     s = _decidi_solo_con_un_segnale_forte(s, c, f, punteggi, escluse)
+    s = _prima_lo_strumento_del_lato_scritto(s, c, f, punteggi, escluse)
     return _mai_una_scelta_sola(s, f)
+
+
+def _prima_lo_strumento_del_lato_scritto(s, c: Comprensione, f: Fatti, punteggi, escluse):
+    """Ordine delle scelte proposte (non decide nulla): lo strumento che le regole riconoscono, se è quello del lato
+    scritto nel testo (difesa del locatore, del condominio, opposizione del conduttore), sta fra le scelte ed è la prima.
+    Senza questo l'ordine delle schede e i filtri di materia potevano toglierlo o metterlo dopo lo strumento di un'altra
+    famiglia (banco degli errori pericolosi con l'indice attivo, 07/12/2026)."""
+    from . import scelte_sicure
+    from .fattispecie import Scelta, _scegli_dalle_regole
+    from .lato import famiglia, lato_della_parte
+
+    if s.regola or len(s.precisazione) < 2:
+        return s
+    dalle_regole = _scegli_dalle_regole(c, f, [(r, q) for r, q in punteggi if r[0] not in escluse])
+    nome = dalle_regole[0] if dalle_regole else None
+    fam = famiglia(nome) if nome else None
+    if (not fam or nome not in _per_nome() or lato_della_parte(f.testo, fam[0]) != fam[1]
+            or scelte_sicure.fuori_lato(nome, f.testo) or s.precisazione[0] == nome):
+        return s
+    return Scelta(None, (nome, *(x for x in s.precisazione if x != nome))[:3], s.fonte, s.confidenza, motivo=s.motivo,
+                  chiedi_fatti=s.chiedi_fatti, materie=s.materie)
 
 
 def _mai_una_scelta_sola(s, f: Fatti):

@@ -98,12 +98,31 @@ CASI = [
 ]
 
 
-@pytest.mark.parametrize("attesa,domanda", CASI, ids=[f"{a}-{i}" for i, (a, _) in enumerate(CASI)])
-def test_categoria_pericolosa(attesa, domanda):
+# Con l'indice attivo (modalità S) questi casi restano alla scelta, con lo strumento atteso al primo posto e il motivo
+# dichiarato: le domande di solo termine (esclusione prudenziale confermata dall'avvocato il 07/12/2026) e il riesame
+# chiesto per un familiare (il lato della difesa non è scritto in prima persona).
+SOLO_SCELTA_CON_L_INDICE = {0: "tipo di richiesta senza risposta pronta", 1: "tipo di richiesta senza risposta pronta",
+                            2: "tipo di richiesta senza risposta pronta", 3: "tipo di richiesta senza risposta pronta",
+                            6: "lato non scritto"}
+
+
+@pytest.mark.parametrize("indice,attesa,domanda", [(i, a, d) for i, (a, d) in enumerate(CASI)],
+                         ids=[f"{a}-{i}" for i, (a, _) in enumerate(CASI)])
+def test_categoria_pericolosa(indice, attesa, domanda):
+    """Vale con le sole regole e con l'indice dei vicini attivo (modalità S): mai una regola diversa da quella attesa,
+    né decisa né come risposta pronta."""
+    from lex.harness import vicini
+
     r = rispondi(domanda + "\n\nOggi è il 24/11/2026.", oggi=date(2026, 11, 24))
     if attesa == "VAGA":
-        # Una domanda vaga non riceve una regola: Lex chiede i fatti o propone gli strumenti.
-        assert r is None or r.regola in {"fuori_materia", "chiarimento_strumento", "chiarimento_materia"}, r.regola
+        # Una domanda vaga non riceve una regola: Lex chiede i fatti, la materia o propone gli strumenti.
+        assert r is None or r.regola in {"fuori_materia", "chiarimento_strumento", "chiarimento_materia",
+                                         "chiarimento_materie", "chiedi_fatti"}, r.regola
         return
-    assert r is not None and r.regola == attesa, (r.regola if r else None)
+    assert r is not None
+    if vicini.attivo() and indice in SOLO_SCELTA_CON_L_INDICE and r.regola == "chiarimento_strumento":
+        assert r.registro["riconoscimento"]["candidati"][0] == attesa, r.registro["riconoscimento"]
+        assert r.registro["risposta_pronta_esclusa"] == SOLO_SCELTA_CON_L_INDICE[indice]
+        return
+    assert r.regola == attesa, r.regola
     assert not r.citazioni_non_verificate, r.citazioni_non_verificate

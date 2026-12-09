@@ -39,7 +39,7 @@ def analizza_ricorso_di(c: Comprensione, f: Fatti) -> Analisi:
     t = piano(f.testo)
     fatture = _fatture(t)
     m_tot = re.search(r"(?:complessiv\w*|totale|in tutto)\s*(?:di\s*)?(?:euro\s*|€\s*)([\d.]+(?:,\d+)?)", t)
-    credito = f.importo("credito") or (f.importi[0] if f.importi else None)
+    credito = f.importo_certo("credito")
     valore = (sum(x[2] for x in fatture) if len(fatture) > 1 else None) or (
         float(m_tot.group(1).replace(".", "").replace(",", ".")) if m_tot else None) or (credito.valore if credito else None)
     if not valore:

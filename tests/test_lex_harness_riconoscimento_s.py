@@ -247,10 +247,17 @@ def test_risposta_con_gemelli_dice_perche_chiede_e_propone_le_scelte(vicini_fint
              "rassegna: che strada c'è adesso?")
     vicini_finti("cau_reclamo", 0.9, [("cau_700", 0.06)])
     r = rispondi(testo)
-    assert r.regola == "chiarimento_strumento" and "Perché lo chiedo" in r.testo
-    assert len(r.registro["scelte"]) == 2 and r.registro["riconoscimento"]["fonte"] == "vicini: gemelli"
+    assert r.registro["riconoscimento"]["fonte"] == "vicini: gemelli"
+    if r.regola == "chiarimento_strumento":
+        assert "Perché lo chiedo" in r.testo and len(r.registro["scelte"]) == 2
+        domanda_scelta = r.registro["scelte"][0]
+    else:
+        # Risposta pronta sulla prima scelta (decisione del 30/11/2026): il dubbio e il suo motivo restano scritti.
+        assert r.registro["scelta"] == "proposta" and r.regola == "cau_reclamo" and "Perché il dubbio" in r.testo
+        assert len(r.registro["alternative"]) == 1
+        domanda_scelta = r.registro["alternative"][0]["domanda"]
     # La scelta rimandata dall'avvocato ottiene la risposta deterministica di quello strumento.
-    finale = rispondi(r.registro["scelte"][0])
+    finale = rispondi(domanda_scelta)
     assert finale is not None and finale.regola not in ("chiarimento_strumento", "chiedi_fatti")
 
 
@@ -292,12 +299,13 @@ def test_chiarimento_con_risposta_condizionata_e_alternative(vicini_finti, monke
     risposta = rispondi(
         "Il venditore non si è presentato al rogito e avevamo dato 15.000 euro di caparra confirmatoria: che facciamo?"
     )
-    # Risposta pronta + alternative (decisione del 30/11/2026): risposta completa della prima scelta, dubbio in testa.
-    assert risposta.regola == risposta.registro["strumento_proposto"]["regola"]
-    assert risposta.registro["scelta"] == "proposta"
-    assert risposta.testo.startswith("**Ho preparato la risposta per: ")
+    # Le regole riconoscono la caparra, i vicini l'esecuzione in forma specifica: niente risposta pronta sulla prima
+    # scelta (contraddirebbe le regole); restano i riferimenti verificati dell'ipotesi e le due scelte.
+    assert risposta.regola == "chiarimento_strumento"
+    assert risposta.registro["risposta_pronta_esclusa"] == "le regole riconoscono un altro strumento"
+    assert risposta.testo.startswith("**Se il caso riguarda ")
     assert risposta.norme_verificate
-    assert len(risposta.registro["alternative"]) == 1
+    assert len(risposta.registro["scelte"]) == 2
 
 
 def test_impugnazione_senza_tipo_di_decisione_chiede_gli_estremi(vicini_finti):

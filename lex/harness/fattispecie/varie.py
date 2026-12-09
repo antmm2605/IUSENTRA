@@ -263,7 +263,7 @@ def riconosci_sequestro_ante_causam(c: Comprensione, f: Fatti) -> int:
 def analizza_sequestro_ante_causam(c: Comprensione, f: Fatti) -> Analisi:
     a = Analisi("sequestro_ante_causam", "cautelare", modello="CAU_005", forma=forma(c))
     t = piano(f.testo)
-    valore = max((i.valore for i in f.importi), default=None)
+    valore = x.valore if (x := f.importo_certo("credito")) else None
     a.valore = valore
     pericolo = frase(f, _PERICOLO)
     a.capito = ["Credito" + (f" di {euro(valore)}" if valore else " [importo da completare]") + " da tutelare prima della "

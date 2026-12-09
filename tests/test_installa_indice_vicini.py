@@ -86,3 +86,53 @@ def test_lex_legge_l_indice_installato(installa, sorgenti, monkeypatch):
     monkeypatch.delenv("LEX_VICINI_INDICE", raising=False)
     monkeypatch.setattr(v, "CARTELLE_PREDEFINITE", (dati / "lex" / "indice_vicini",))
     assert v.attivo() and v.cartella_indice() == str(dati / "lex" / "indice_vicini")
+
+
+def test_stato_dice_se_gli_indici_installati_sono_integri(installa, sorgenti, capsys):
+    """--stato non usa la sorgente: prima dell'installazione segnala che la modalità S è spenta (uscita 1)."""
+    _vicini, _schede, dati = sorgenti
+    assert installa.main(["--dati", str(dati), "--stato"]) == 1
+    assert "la modalità S di Lex è spenta" in capsys.readouterr().out
+    assert _lancia(installa, sorgenti) == 0
+    capsys.readouterr()
+    assert installa.main(["--dati", str(dati), "--stato"]) == 0
+    assert "indice «vicini»: integro" in capsys.readouterr().out
+    # un file cambiato dopo l'installazione non corrisponde più alla versione dichiarata
+    (dati / "lex" / "indice_vicini" / "etichette.json").write_text("{}")
+    assert installa.main(["--dati", str(dati), "--stato"]) == 1
+
+
+def test_lo_stato_di_lex_dichiara_l_indice_mancante(installa, sorgenti, monkeypatch):
+    from lex.harness.stato_indici import stato_riconoscimento
+
+    _vicini, _schede, dati = sorgenti
+    monkeypatch.delenv("LEX_RICONOSCIMENTO", raising=False)
+    monkeypatch.setenv("LEX_VICINI_INDICE", "")
+    monkeypatch.setenv("LEX_WIKI_INDICE", "")
+    senza = stato_riconoscimento()
+    assert senza["pronto"] is False and senza["modalita_richiesta"] == "S" and senza["modalita_effettiva"] == "R"
+    assert "Indice dei vicini non installato" in senza["messaggio"] and not senza["indice_vicini"]["presente"]
+    assert _lancia(installa, sorgenti) == 0
+    monkeypatch.setenv("LEX_VICINI_INDICE", str(dati / "lex" / "indice_vicini"))
+    monkeypatch.setenv("LEX_WIKI_INDICE", str(dati / "lex" / "indice_schede"))
+    con = stato_riconoscimento()
+    assert con["pronto"] is True and con["modalita_effettiva"] == "S"
+    assert con["indice_vicini"]["presente"] and con["indice_vicini"]["vettori"] == 3 and con["indice_vicini"]["impronta"]
+
+
+def test_senza_git_l_installazione_prosegue_e_dichiara_il_commit(installa, sorgenti, monkeypatch):
+    """Nel container git non c'è: il commit viene da IUSENTRA_COMMIT, altrimenti «sconosciuto»; l'indice si installa."""
+    _vicini, _schede, dati = sorgenti
+
+    def senza_git(*_a, **_k):
+        raise FileNotFoundError("git")
+
+    monkeypatch.setattr(installa.subprocess, "run", senza_git)
+    monkeypatch.delenv("IUSENTRA_COMMIT", raising=False)
+    assert installa.commit_del_codice() == "sconosciuto"
+    monkeypatch.setenv("IUSENTRA_COMMIT", "abc1234")
+    assert installa.commit_del_codice() == "abc1234"
+    assert _lancia(installa, sorgenti) == 0
+    versione = json.loads((dati / "lex" / "indice_vicini" / "versione.json").read_text(encoding="utf-8"))
+    assert versione["codice"] == "abc1234"
+    assert installa.main(["--dati", str(dati), "--stato"]) == 0

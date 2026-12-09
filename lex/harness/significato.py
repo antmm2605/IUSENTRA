@@ -168,7 +168,8 @@ def cerca(domanda: str, k: int = 4) -> list[tuple[Voce, float]]:
     return punteggi[:k]
 
 
-_STRUMENTO = re.compile(r"\(strumento:\s*([^)]+)\)\s*$")
+# Il nome può contenere una parentesi («opposizione di terzo all'esecuzione (art. 619)»).
+_STRUMENTO = re.compile(r"\(strumento:\s*((?:[^()]|\([^()]*\))+)\)\s*$")
 
 
 def strumento_indicato(domanda: str) -> str | None:

@@ -247,3 +247,60 @@ def test_solo_la_modalita_s_prepara_la_risposta(monkeypatch):
     assert _esclusa(APPELLO, scelta) == ""
     monkeypatch.setenv("LEX_RICONOSCIMENTO", "C")
     assert _esclusa(APPELLO, scelta) == "le scelte non vengono dalla struttura sicura"
+
+
+# ------------------------------------------------------- correzioni dal banco degli errori pericolosi con l'indice
+def test_il_nome_dello_strumento_puo_contenere_una_parentesi():
+    from lex.harness.significato import strumento_indicato
+
+    assert strumento_indicato("Come li salvo? (strumento: opposizione di terzo all'esecuzione (art. 619))") == "es_opposizione_terzo"
+    assert strumento_indicato("Posso pagare a rate? (strumento: conversione del pignoramento (art. 495))") == "es_conversione_pignoramento"
+    assert strumento_indicato("Che fare? (strumento: appello civile)") == "civ_appello"
+
+
+def test_lo_strumento_del_lato_scritto_fra_le_alternative_ferma_la_risposta_pronta():
+    domanda = ("Amministro un condominio a Padova e ho ricevuto la citazione di una condomina che contesta la ripartizione "
+               "delle spese del 12/10/2026. Cosa faccio?")
+    confondibili = "strumenti che gli esempi indicano come facili da confondere"
+    assert _esclusa(domanda, _scelta("lite_condominio", "difesa_condominio", motivo=confondibili)) == "lato non scritto"
+    assert _esclusa(domanda, _scelta("difesa_condominio", "lite_condominio", motivo=confondibili)) == ""
+
+
+def test_se_il_dubbio_e_il_lato_di_una_famiglia_la_prima_scelta_deve_essere_di_quella_famiglia():
+    domanda = ("Assisto la proprietaria di un monolocale: la ex conduttrice le ha mandato una diffida per riavere le somme "
+               "pagate oltre il canone registrato, ha lasciato l'immobile il 30/04/2026.")
+    lato = "chi agisce o chi subisce (canone): il rimedio cambia con la parte assistita"
+    assert _esclusa(domanda, _scelta("sfratto_finita_locazione", "causa_locazione", motivo=lato)) == "lato non scritto"
+    assert _esclusa(domanda, _scelta("locatore_canone_nero", "sfratto_finita_locazione", motivo=lato)) == ""
+
+
+def test_fra_le_scelte_lo_strumento_del_lato_scritto_e_il_primo():
+    from lex.harness.fattispecie import REGOLE
+    from lex.harness.riconoscimento import _prima_lo_strumento_del_lato_scritto
+
+    domanda = ("Il padrone di casa mi ha notificato un'intimazione di licenza per finita locazione, ma il contratto non "
+               "è scaduto. Cosa posso fare all'udienza?")
+    c, f = comprendi(domanda), leggi_fatti(normalizza_richiesta(domanda))
+    punteggi = [(regola, regola[1](c, f)) for regola in REGOLE]
+    ordinata = _prima_lo_strumento_del_lato_scritto(_scelta("loc_disdetta", "opposizione_convalida"), c, f, punteggi, frozenset())
+    assert ordinata.precisazione == ("opposizione_convalida", "loc_disdetta") and ordinata.regola is None
+    # Non decide e non tocca una scelta già ordinata o una decisione.
+    gia = _scelta("opposizione_convalida", "loc_disdetta")
+    assert _prima_lo_strumento_del_lato_scritto(gia, c, f, punteggi, frozenset()) is gia
+
+
+def test_la_citazione_notificata_al_cliente_non_apre_la_risposta_dell_attore(incerta):
+    domanda = ("Atto di citazione notificato alla mia cliente da un'impresa di pulizie che chiede 12.000 euro: prima "
+               "udienza a giugno. Che cosa devo depositare e quando?")
+    assert _esclusa(domanda, _scelta("civ_citazione", "comparsa_risposta")) == "lato opposto"
+    assert _esclusa(domanda, _scelta("comparsa_risposta", "civ_citazione")) != "lato opposto"
+
+
+def test_se_le_regole_riconoscono_un_altro_strumento_restano_le_scelte():
+    # Sinistro stradale: le regole riconoscono la competenza per la domanda di pagamento; una prima scelta diversa
+    # (vicini e regole in disaccordo) non diventa risposta pronta.
+    domanda = ("Risarcimento dei danni da incidente stradale per 22.000 euro: quale giudice è competente e quale "
+               "condizione di procedibilità serve?")
+    disaccordo = _scelta("negoziazione_obbligatoria", "competenza_pagamento", fonte="vicini: disaccordo con le regole",
+                         motivo="i vicini e le regole indicano strumenti diversi")
+    assert _esclusa(domanda, disaccordo) == "le regole riconoscono un altro strumento"

@@ -35,24 +35,53 @@ def riconosci_sfratto(c: Comprensione, f: Fatti) -> int:
     return 0
 
 
-def analizza_sfratto(c: Comprensione, f: Fatti) -> Analisi:
+_MOROSITA = r"(?:non pagat\w*|arretrat\w*|scadut\w*|insolut\w*|di morosita|di affitto|di canone|di pigione)"
+
+
+def mesi_di_morosita(t: str) -> int | None:
+    """Le mensilità non pagate, solo se il testo le lega alla morosità («non paga da quattro mesi», «tre canoni
+    arretrati»): «il contratto scade fra dodici mesi» è una durata di altro."""
+    n = r"(\d+|" + "|".join(_NUM) + r")"
+    m = (re.search(n + r"\s+(?:mensilita|canoni)\b", t)
+         or re.search(r"(?:non (?:mi |ci |gli |le )?(?:paga\w*|versa\w*|ha pagato|hanno pagato)|moros\w+|morosita|in ritardo|"
+                      r"indietro)[^.;:]{0,40}?\b(?:da|di|per) " + n + r"\s+mes[ei]\b", t)
+         or re.search(n + r"\s+mes[ei]\s+" + _MOROSITA, t))
+    if not m:
+        return None
+    return int(m.group(1)) if m.group(1).isdigit() else _NUM[m.group(1)]
+
+
+def analizza_sfratto(c: Comprensione, f: Fatti, *, importo_necessario: bool = True) -> Analisi:
     a = Analisi("sfratto_morosita", "locazione", modello="LOC_001")
     t = piano(f.testo)
-    canone = f.importo("canone")
+    from ..fatti import DatoIncerto, Importo
+
+    # Canone e totale si leggono solo dal loro segnale («al mese», «mensile», «di canone»; «sono», «in tutto»,
+    # «complessivi», «totale»): un importo senza segnale accanto ai mesi di morosità non si moltiplica, si chiede.
+    della_locazione = [i for i in f.importi if i.qualifica in {"canone", "credito", "altro"}]
+    canone = next((i for i in della_locazione if i.misura == "periodico"), None)
     m_can = re.search(r"canone mensile (?:di )?(?:euro\s*)?([\d.]+)", t)
     if m_can:
-        from ..fatti import Importo
-
-        canone = Importo(float(m_can.group(1).replace(".", "")), "canone", m_can.group(0))
-    m = re.search(r"(\d+|" + "|".join(_NUM) + r")\s+(?:mensilit|canoni|mesi)", t)
-    mesi = (int(m.group(1)) if m.group(1).isdigit() else _NUM[m.group(1)]) if m else None
+        canone = Importo(float(m_can.group(1).replace(".", "")), "canone", m_can.group(0), "periodico")
+    totale = next((i for i in della_locazione if i.misura == "totale"), None)
+    mesi = mesi_di_morosita(t)
+    incerto = next((i for i in della_locazione if not i.misura), None)
+    # Si chiede solo dove l'importo conta (sfratto con ingiunzione): la procedibilità non dipende dal valore.
+    if importo_necessario and incerto and not canone and not totale and mesi:
+        raise DatoIncerto(f"{euro(incerto.valore)} è il canone mensile oppure il totale dei canoni non pagati per le "
+                          f"{mesi} mensilità? Scrivi «al mese» oppure «in tutto».")
     luogo = f.luogo_immobile
     a.capito = [f"Locazione {'abitativa' if f.ha('abitativo') else '[uso da completare]'}"
                 + (f" di un immobile in {luogo}" if luogo else "") + "; conduttore moroso"
-                + (f" per {mesi} mensilità" if mesi else "") + (f" da {euro(canone.valore)}" if canone else "") + "."]
-    if canone and mesi:
+                + (f" per {mesi} mensilità" if mesi else "") + (f"; canone {euro(canone.valore)} al mese" if canone else "") + "."]
+    if totale:
+        a.valore = totale.valore
+        a.capito.append(f"Canoni scaduti: {euro(a.valore)} in tutto (importo indicato come totale).")
+    elif canone and mesi:
         a.valore = canone.valore * mesi
-        a.capito.append(f"Canoni scaduti: {euro(a.valore)}.")
+        a.capito.append(f"Canoni scaduti: {euro(a.valore)} ({mesi} mensilità da {euro(canone.valore)}).")
+    elif incerto:
+        a.dati_mancanti.append(f"se {euro(incerto.valore)} è il canone mensile o il totale non pagato")
     a.inquadramento = [
         Punto("Il locatore può intimare lo sfratto per mancato pagamento del canone alle scadenze e citare il conduttore "
               "per la convalida; con lo stesso atto può chiedere l'ingiunzione per i canoni scaduti.",
@@ -122,7 +151,7 @@ def riconosci_cause_locazione(c: Comprensione, f: Fatti) -> int:
 
 def analizza_cause_locazione(c: Comprensione, f: Fatti) -> Analisi:
     a = Analisi("causa_locazione", "locazione")
-    a.capito = ["Controversia in materia di locazione" + (f" per {euro(f.importi[0].valore)}" if f.importi else "") + "."]
+    a.capito = ["Controversia in materia di locazione" + (f" per {euro(x.valore)}" if (x := f.importo_certo("credito", "canone")) else "") + "."]
     a.procedibilita = [Punto("Mediazione obbligatoria: la locazione è fra le materie dell'art. 5, comma 1, d.lgs. 28/2010; "
                              "per questo la negoziazione assistita non è condizione di procedibilità.",
                              [Rif("dlgs28:5", "locazione"), Rif("dl132:3", "articolo 5, comma 1-bis")])]
@@ -264,7 +293,8 @@ def riconosci_procedibilita_locazione(c: Comprensione, f: Fatti) -> int:
 
 
 def analizza_procedibilita_locazione(c: Comprensione, f: Fatti) -> Analisi:
-    a = analizza_sfratto(Comprensione(c.tipo, "intimazione di sfratto" if c.tipo == "redazione" else c.atto, c.racconto, True), f)
+    a = analizza_sfratto(Comprensione(c.tipo, "intimazione di sfratto" if c.tipo == "redazione" else c.atto, c.racconto, True), f,
+                         importo_necessario=c.tipo == "redazione")
     a.regola = "procedibilita_locazione"
     a.forma = "atto" if c.tipo == "redazione" else "parere (consulenza)"
     a.rimedio = ("intimazione di sfratto per morosità con citazione per la convalida, senza mediazione preventiva; mediazione "

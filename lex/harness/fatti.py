@@ -39,8 +39,11 @@ def data_it(d: date | None) -> str:
 @dataclass
 class Importo:
     valore: float
-    qualifica: str      # caparra | prezzo | canone | credito | retribuzione | danno | altro
+    qualifica: str      # caparra | prezzo | canone | credito | retribuzione | danno | interessi | altro
     contesto: str
+    # Grandezza dell'importo, solo se il testo la dice: «periodico» (al mese, mensile, di canone, a rata), «totale»
+    # (sono, in tutto, complessivi, totale); vuota se il segnale manca. Senza segnale non si moltiplica e non si somma.
+    misura: str = ""
 
 
 @dataclass
@@ -54,6 +57,14 @@ class Parte:
 class Evento:
     data: date
     testo: str
+
+
+class DatoIncerto(ValueError):
+    """Un importo, una data o una durata non si lega con certezza a una grandezza: Lex chiede quale è, non sceglie."""
+
+    def __init__(self, domanda: str):
+        super().__init__(domanda)
+        self.domanda = domanda
 
 
 @dataclass
@@ -74,6 +85,17 @@ class Fatti:
 
     def importo(self, qualifica: str) -> Importo | None:
         return next((i for i in self.importi if i.qualifica == qualifica), None)
+
+    def importo_certo(self, *qualifiche: str) -> Importo | None:
+        """L'importo che il testo lega a una delle qualifiche; senza qualifica, l'unico importo del testo. Fra più
+        importi non qualificati non si sceglie «il primo» né «il più alto»: il dato resta da completare."""
+        for q in qualifiche:
+            trovato = self.importo(q)
+            if trovato:
+                return trovato
+        # Una somma che il testo qualifica come interessi è un accessorio: non diventa il capitale, il prezzo o il credito.
+        altri = [i for i in self.importi if i.qualifica != "interessi"]
+        return altri[0] if len({i.valore for i in altri}) == 1 else None
 
     def valore_domanda(self) -> float | None:
         """Importo associato alla domanda o al credito, solo se univoco."""
@@ -146,6 +168,34 @@ def _parte(etichetta: str, testo: str) -> Parte:
     return Parte(nome, ruolo, pg)
 
 
+# Segnali espliciti della grandezza, letti accanto all'importo (testo senza accenti): mai dedotti dal resto del racconto.
+_PERIODICO_DOPO = re.compile(r"^\s*(?:nett[oi] |lord[oi] |circa )?(?:al mese|mensil\w+|ogni mese|/ ?mese|a mese|al trimestre|"
+                             r"trimestral\w+|all anno|annu\w+|l anno|a rata|per rata|ciascun\w+|cadaun\w+|l un[oa]\b|"
+                             r"di (?:canone|affitto|pigione|rata)\b)")
+_PERIODICO_PRIMA = re.compile(r"(?:canone(?: mensile| annuo| di locazione)?|pigione|affitto(?: mensile)?|rat[ae](?: mensil[ei])?|"
+                              r"mensilita|assegno mensile|retribuzione mensile|stipendio mensile)"
+                              r"(?: (?:e|era|pari a|di|da|e di|era di))?(?: circa)?(?: (?:euro|€))?\s*$|"
+                              # «quattro canoni non pagati da 550 euro», «tre rate scadute da 300 euro»: importo di ciascuno
+                              r"(?:canoni|mensilita|rate)(?: [a-z ]{0,25})? da(?: circa)?(?: (?:euro|€))?\s*$")
+_TOTALE_PRIMA = re.compile(r"(?:\bsono|\bin tutto|\bin totale|complessiv\w+|\btotale|per un totale|ammonta\w*|"
+                           r"arretrat\w+|morosita|debito|scopert\w+)"
+                           r"(?: (?:e|di|a|per|pari a|e di|e pari a|accumulat\w+ di|maturat\w+ di))?(?: circa)?(?: (?:euro|€))?\s*$")
+_TOTALE_DOPO = re.compile(r"^\s*(?:in tutto|in totale|complessiv\w+|total[ei]\b|di (?:arretrat\w+|morosita|debito|"
+                          r"canoni (?:non pagati|arretrati|scaduti|insoluti)))")
+_INTERESSI_DOPO = re.compile(r"^\s*(?:di|per|a titolo di) interess")
+_INTERESSI_PRIMA = re.compile(r"interess\w+(?: (?:moratori|legali|maturati|di mora))?(?: (?:di|per|pari a|e di))?(?: (?:euro|€))?\s*$")
+
+
+def _misura(prima: str, dopo: str) -> str:
+    """«periodico», «totale» o vuota: decide solo un segnale scritto accanto all'importo."""
+    prima, dopo = piano(prima), piano(dopo)
+    if _PERIODICO_DOPO.search(dopo):
+        return "periodico"
+    if _TOTALE_DOPO.search(dopo) or _TOTALE_PRIMA.search(prima):
+        return "totale"
+    return "periodico" if _PERIODICO_PRIMA.search(prima) else ""
+
+
 def _qualifica(contesto: str) -> str:
     c = piano(contesto)
     for nome, espr in _QUALIFICHE:
@@ -216,12 +266,19 @@ def leggi_fatti(testo: str, *, oggi: date | None = None) -> Fatti:
         contesto = grezzo[max(0, m.start() - 70): m.end() + 40]
         # La qualifica più vicina vince: prima le parole che seguono l'importo («25.000 euro a titolo di caparra»),
         # poi quelle immediatamente prima («canone di 700 euro»), poi il contesto più ampio.
-        qualifica = _qualifica(grezzo[m.end(): m.end() + 45])
+        # Le parole di un'altra proposizione non qualificano l'importo: «reddito di 75.000 euro; fattura di 9.000 euro»
+        # non fa del reddito un credito. Si legge fino al punto, al punto e virgola o ai due punti più vicini.
+        prima = re.split(r"[.;:](?=\s)", grezzo[max(0, m.start() - 70): m.start()])[-1]
+        dopo = re.split(r"[.;:](?=\s|$)", grezzo[m.end(): m.end() + 45])[0]
+        qualifica = _qualifica(dopo)
         if qualifica == "altro":
-            qualifica = _qualifica(grezzo[max(0, m.start() - 30): m.start()])
+            qualifica = _qualifica(prima[-30:])
         if qualifica == "altro":
-            qualifica = _qualifica(grezzo[max(0, m.start() - 70): m.end() + 15])
-        f.importi.append(Importo(valore, qualifica, contesto))
+            qualifica = _qualifica(prima + " " + dopo[:15])
+        prima = prima[-45:]
+        if _INTERESSI_DOPO.search(piano(dopo)) or _INTERESSI_PRIMA.search(piano(prima)):
+            qualifica = "interessi"      # una somma di interessi non è il capitale né il canone
+        f.importi.append(Importo(valore, qualifica, contesto, _misura(prima, dopo)))
     # Frasi: con l'elenco dei «Fatti:» ogni voce è una frase; altrimenti si separa solo davanti a una maiuscola,
     # così «ex art. 1454» resta nella stessa frase.
     i_fatti = next((i for i, r in enumerate(f.righe) if re.match(r"(?i)(?:fatti del fascicolo|fatti|i fatti)\s*:?\s*$", r)), None)

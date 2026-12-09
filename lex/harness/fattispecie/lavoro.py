@@ -48,7 +48,7 @@ def riconosci_crediti(c: Comprensione, f: Fatti) -> int:
 
 def analizza_crediti(c: Comprensione, f: Fatti) -> Analisi:
     a = Analisi("crediti_lavoro", "lavoro", modello="LAV_005")
-    credito = f.importo("retribuzione") or (f.importi[0] if f.importi else None)
+    credito = f.importo_certo("retribuzione", "credito")
     a.capito = [f"Lavoratore {f.assistita.nome or '[da completare]'} contro il datore {f.controparte.nome or '[da completare]'}"
                 + (f"; credito indicato {euro(credito.valore)}" if credito else "; importo del credito [da completare]") + "."]
     _comuni(a, f)

@@ -47,7 +47,10 @@ _PROCESSO_APERTO = re.compile(
 # Convenuto in una causa civile, attore che vuole farla.
 _CONVENUTO = re.compile(r"(?:mi|ci) (?:hanno|ha) (?:citat|fatto causa)|(?:sono|siamo) stat[oaie] citat|"
                         r"(?:ho|abbiamo|ha) ricevut\w*[^.]{0,20}(?:un |l |la )?(?:atto di )?citazione|"
-                        r"(?:sono|siamo) (?:il |la |i )?convenut|assisto (?:il|la) convenut|(?:mio|mia) client\w* (?:e )?convenut")
+                        r"(?:sono|siamo) (?:il |la |i )?convenut|assisto (?:il|la) convenut|(?:mio|mia) client\w* (?:e )?convenut|"
+                        # «atto di citazione notificato alla mia cliente», «ci è stata notificata una citazione»
+                        r"citazione[^.]{0,30}notificat\w* (?:a me|a noi|al(?:la|lo|l)? (?:mi[oa] |nostr[oa] )?(?:client|assistit|"
+                        r"societa)\w*)|(?:mi|ci|gli|le) e stat[oa] notificat\w* (?:un |una |l )?(?:atto di )?citazione")
 _ATTORE = re.compile(r"(?:voglio|vogliamo|vorrei|devo|dobbiamo) (?:fare causa|citare|agire in giudizio|portarl\w* in tribunale)")
 # Spoliatore: chi è accusato di avere tolto il possesso.
 _SPOLIATORE = re.compile(r"(?:mi|ci) (?:accusa|accusano|hanno citat\w*|ha citat\w*|chiede|chiedono|ha fatto causa|"
@@ -221,8 +224,17 @@ def risposta_pronta_esclusa(scelta, c, f) -> str:
         return "lato non scritto"
     fam = famiglia(prima)
     # Il dubbio dichiarato dalla modalità S è proprio il lato: la prima scelta deve essere lo strumento del lato scritto.
-    if scelta.motivo.startswith("chi agisce o chi subisce") and not (fam and lato_della_parte(testo, fam[0]) == fam[1]):
-        return "lato non scritto"
+    if scelta.motivo.startswith("chi agisce o chi subisce"):
+        del_dubbio = re.match(r"chi agisce o chi subisce \(([a-z]+)\)", scelta.motivo)
+        if not (fam and lato_della_parte(testo, fam[0]) == fam[1] and (not del_dubbio or del_dubbio.group(1) == fam[0])):
+            return "lato non scritto"
+    # Fra le alternative c'è lo strumento proprio del lato scritto (la difesa del condominio per l'amministratore
+    # citato): la prima scelta, che non è di quel lato, non si prepara.
+    prima_del_lato_scritto = bool(fam) and lato_della_parte(testo, fam[0]) == fam[1]
+    for x in scelta.precisazione[1:]:
+        fx = famiglia(x)
+        if fx and not prima_del_lato_scritto and (not fam or fam[0] != fx[0]) and lato_della_parte(testo, fx[0]) == fx[1]:
+            return "lato non scritto"
     if fam and any((altra := famiglia(x)) and altra[0] == fam[0] and altra[1] != fam[1] for x in scelta.precisazione[1:]):
         return "lato non scritto"
     vittima = si_presenta_vittima(testo)
@@ -240,4 +252,12 @@ def risposta_pronta_esclusa(scelta, c, f) -> str:
     agisce = bool(vittima or (_ATTORE.search(t) and not _CONVENUTO.search(t)))
     if (subisce and not agisce and lato_prima == "attivo") or (agisce and not subisce and lato_prima == "passivo"):
         return "lato opposto"
+    # Le regole riconoscono con i loro fatti uno strumento diverso dalla prima scelta (vicini e regole in disaccordo,
+    # gemelli): la risposta su quella prima scelta contraddirebbe le regole. Restano le scelte.
+    from .classificatore import equivalenti
+    from .fattispecie import REGOLE, _scegli_dalle_regole
+
+    riconosciuta = _scegli_dalle_regole(c, f, [(r, r[1](c, f)) for r in REGOLE if r[0] in _per_nome()])
+    if riconosciuta and not equivalenti(riconosciuta[0], prima):
+        return "le regole riconoscono un altro strumento"
     return ""

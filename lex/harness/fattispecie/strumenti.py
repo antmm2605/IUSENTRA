@@ -59,11 +59,32 @@ def evento(f: Fatti, espr: str) -> Evento | None:
     return next((e for e in f.eventi if re.search(espr, piano(e.testo))), None)
 
 
+def _piu_vicino(testo: str, espr: str, trovati: list[tuple[int, int, object]]):
+    """Fra più date o importi della frase, quello scritto più vicino all'espressione (senza un punto e virgola in mezzo);
+    a pari distanza fra due valori diversi nessuno: il legame non è certo."""
+    m = re.search(espr, piano(testo))
+    if not m or not trovati:
+        return None
+    def distanza(inizio: int, fine: int) -> int:
+        return inizio - m.end() if inizio >= m.end() else (m.start() - fine if fine <= m.start() else 0)
+    ordinati = sorted((distanza(i, j), k) for k, (i, j, _v) in enumerate(trovati))
+    if len(ordinati) > 1 and ordinati[0][0] == ordinati[1][0] and trovati[ordinati[0][1]][2] != trovati[ordinati[1][1]][2]:
+        return None
+    return trovati[ordinati[0][1]][2]
+
+
 def data_di(f: Fatti, espr: str, *, ultima: bool = False) -> date | None:
-    """Data della frase che contiene l'espressione; ``ultima`` per la data più a destra («datata 01/09, ricevuta il 02/09»)."""
+    """Data della frase che contiene l'espressione; ``ultima`` per la data più a destra («datata 01/09, ricevuta il 02/09»).
+    Se la frase ha più date diverse vale quella scritta più vicino all'espressione, non la prima del racconto."""
     x = frase(f, espr)
     d = date_in(x)
-    return (d[-1] if ultima else d[0]) if d else None
+    if not d:
+        return None
+    if ultima or len(set(d)) == 1:
+        return d[-1] if ultima else d[0]
+    trovate = [(m.start(), m.end(), date_in(m.group(0))[0]) for m in re.finditer(r"\d{1,2}/\d{1,2}/\d{4}", piano(x))
+               if date_in(m.group(0))]
+    return _piu_vicino(x, espr, trovate)
 
 
 def data_dopo(f: Fatti, espr: str) -> date | None:
@@ -95,9 +116,14 @@ def data_evento(f: Fatti, espr: str) -> date | None:
 
 
 def importo_di(f: Fatti, espr: str) -> float | None:
+    """Importo della frase che contiene l'espressione; fra più importi diversi quello scritto più vicino a essa."""
     x = frase(f, espr)
     v = importi_in(x)
-    return v[0] if v else None
+    if not v or len(set(v)) == 1:
+        return v[0] if v else None
+    t = piano(x)
+    trovati = [(m.start(), m.end(), y) for m in _IMPORTO.finditer(t) for y in importi_in(m.group(0))]
+    return _piu_vicino(x, espr, trovati)
 
 
 def mesi_fra(dal: date, al: date) -> int:

@@ -16,6 +16,10 @@ Uso:
   python scripts/installa_indice_vicini.py                      installa in ~/iusentra-local-2440/data (l'8080 del PC)
   python scripts/installa_indice_vicini.py --dati /percorso/data
   python scripts/installa_indice_vicini.py --controlla           non copia: dice se l'installato coincide con la sorgente
+  python scripts/installa_indice_vicini.py --stato [--dati …]    non serve la sorgente: indici installati integri? (uscita 1
+                                                                 se manca l'indice dei vicini). Produzione, dopo aver copiato
+                                                                 le due cartelle sorgente sul server:
+                                                                 --dati /opt/iusentra/data --vicini <cartella> --schede <cartella>
 Uscita 0 = installato o già aggiornato; 1 = sorgente non valida o, con --controlla, indice assente o diverso.
 """
 from __future__ import annotations
@@ -84,11 +88,22 @@ def controlla_sorgente(nome: str, cartella: Path, file: tuple[str, ...]) -> dict
     return dati
 
 
+def commit_del_codice() -> str:
+    """Il commit del codice per versione.json: da git se c'è, altrimenti da IUSENTRA_COMMIT, altrimenti «sconosciuto».
+    Nel container git non è installato: l'installazione non deve fermarsi per questo."""
+    try:
+        esito = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=RADICE, capture_output=True, text=True, timeout=10)
+        commit = esito.stdout.strip() if esito.returncode == 0 else ""
+    except (OSError, subprocess.SubprocessError):
+        commit = ""
+    return commit or os.environ.get("IUSENTRA_COMMIT", "").strip() or "sconosciuto"
+
+
 def versione_della_sorgente(nome: str, cartella: Path, file: tuple[str, ...]) -> dict:
     dati = controlla_sorgente(nome, cartella, file)
     impronte = {f: impronta(cartella / f) for f in file}
     totale = hashlib.sha256("".join(f"{f}:{impronte[f]}\n" for f in sorted(impronte)).encode()).hexdigest()
-    commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=RADICE, capture_output=True, text=True).stdout.strip()
+    commit = commit_del_codice()
     return {"formato": FORMATO, "indice": nome, "impronta": totale, "file": impronte, **dati,
             "modello_embedding": os.environ.get("LEX_VICINI_MODELLO", "embeddinggemma:300m"),
             "sorgente": str(cartella), "sorgente_del": datetime.fromtimestamp(max((cartella / f).stat().st_mtime for f in file)).strftime("%d/%m/%Y %H:%M"),
@@ -141,13 +156,33 @@ def installa(nome: str, sorgente: Path, destinazione: Path, file: tuple[str, ...
     return True
 
 
+def stato(dati: Path) -> int:
+    """Controllo dopo l'installazione o il rilascio, senza la sorgente: file presenti e impronte uguali a versione.json."""
+    esito = 0
+    for nome, _predefinita, cartella, file in INDICI:
+        destinazione = dati / "lex" / cartella
+        versione = installata(destinazione, file)
+        if versione is None:
+            print(f"indice «{nome}»: ASSENTE o rovinato in {destinazione}"
+                  + (" — la modalità S di Lex è spenta (sole regole)" if nome == "vicini" else ""))
+            esito = 1 if nome == "vicini" else esito
+        else:
+            print(f"indice «{nome}»: integro in {destinazione} ({versione.get('vettori')} vettori, impronta "
+                  f"{str(versione.get('impronta'))[:12]}, installato il {versione.get('installato_il', '?')})")
+    return esito
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description="Installa gli indici del riconoscimento di Lex nella cartella dati.")
     p.add_argument("--dati", type=Path, default=DATI, help=f"cartella dati dell'applicazione (predefinita {DATI})")
     p.add_argument("--vicini", type=Path, default=INDICI[0][1], help="sorgente dell'indice dei vicini")
     p.add_argument("--schede", type=Path, default=INDICI[1][1], help="sorgente dell'indice delle schede")
     p.add_argument("--controlla", action="store_true", help="non copia: confronta l'installato con la sorgente")
+    p.add_argument("--stato", action="store_true", help="non copia e non serve la sorgente: dice se gli indici installati "
+                   "sono integri (uscita 1 se manca l'indice dei vicini: la modalità S è spenta)")
     a = p.parse_args(argv)
+    if a.stato:
+        return stato(a.dati)
     if not a.dati.is_dir():
         print(f"la cartella dati {a.dati} non esiste", file=sys.stderr)
         return 1

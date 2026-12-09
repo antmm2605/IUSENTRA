@@ -49,7 +49,7 @@ def analizza_garanzia_consumo(c: Comprensione, f: Fatti) -> Analisi:
     consegna = _consegna(f)
     successive = [d for d in date_in(frase(f, _DIFETTO)) if not consegna or d > consegna]
     manifestato = successive[0] if successive else None
-    prezzo = max((i.valore for i in f.importi), default=None)
+    prezzo = x.valore if (x := f.importo_certo("prezzo")) else None
     a.valore = prezzo
     usato = bool(re.search(r"\busat[oaie]\b|di seconda mano|ricondizionat", t))
     a.capito = ["Vendita di un bene " + ("usato " if usato else "") + "da un venditore professionale a un consumatore"

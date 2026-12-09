@@ -263,8 +263,15 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
                                registro={"rule": "chiarimento_dati", "regola_scelta": regola[0]})
     # Prima la scheda di istituto (conoscenza già verificata dalle stesse fonti), poi la verifica delle fonti.
     scheda = _scheda_istituto(regola[0])
+    from .fatti import DatoIncerto
+
     try:
         analisi = regola[2](c, f)
+    except DatoIncerto as incerto:
+        # Un importo, una data o una durata senza il segnale che li lega alla grandezza: si chiede, non si sceglie.
+        return RispostaHarness(testo_dati_mancanti(_nome_regola(regola[0]), [incerto.domanda]), "chiarimento",
+                               "chiarimento_dati", 1.0, registro={"rule": "chiarimento_dati", "regola_scelta": regola[0],
+                                                                  "dato_incerto": incerto.domanda})
     except (ValueError, KeyError, IndexError, TypeError, AttributeError):
         if not indicata and not dal_classificatore:
             raise
@@ -423,7 +430,7 @@ def registro(c: Comprensione, f, a, esito: EsitoControllo) -> dict[str, Any]:
         "2_fatti": {"data_di_oggi": f.oggi.strftime("%d/%m/%Y"), "parte_assistita": vars(f.assistita),
                     "controparte": vars(f.controparte), "residenza_o_sede_controparte": f.residenza_convenuto,
                     "luogo_immobile": f.luogo_immobile, "luogo_lavoro": f.luogo_lavoro,
-                    "importi": [{"valore": i.valore, "qualifica": i.qualifica} for i in f.importi],
+                    "importi": [{"valore": i.valore, "qualifica": i.qualifica, "misura": i.misura} for i in f.importi],
                     "eventi": [{"data": e.data.strftime("%d/%m/%Y"), "testo": e.testo[:200]} for e in f.eventi],
                     "segnali": sorted(f.segnali), "fonte": "testo della richiesta"},
         "3_qualificazione": {"regola": a.regola, "materia": a.materia},

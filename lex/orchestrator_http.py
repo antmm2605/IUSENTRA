@@ -1758,7 +1758,25 @@ _FONTI_CERTE = {
 }
 
 
+def _stato_riconoscimento() -> dict[str, Any]:
+    """Indici del riconoscimento dello strumento: se mancano, lo stato di Lex lo dice (la modalità S è spenta)."""
+    try:
+        from .harness.stato_indici import segnala_se_manca
+
+        return {"riconoscimento_strumento": segnala_se_manca()}
+    except Exception:  # noqa: BLE001 - la diagnostica non blocca lo stato di Lex
+        import logging
+
+        logging.getLogger(__name__).exception("stato del riconoscimento dello strumento non leggibile")
+        return {}
+
+
 def status_payload(orchestrator) -> tuple[dict[str, Any], int]:
+    payload, codice = _status_payload(orchestrator)
+    return {**payload, **_stato_riconoscimento()}, codice
+
+
+def _status_payload(orchestrator) -> tuple[dict[str, Any], int]:
     runtime = orchestrator.dependencies.resolved_runtime()
     api_base_url = str(runtime.get("api_base_url") or "").rstrip("/")
     base_url = str(runtime.get("base_url") or "").rstrip("/")

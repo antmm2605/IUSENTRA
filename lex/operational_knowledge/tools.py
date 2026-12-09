@@ -154,7 +154,12 @@ class OperationalKnowledgeTools(ArchiviToolsMixin):
         if manager is None:
             return self._unavailable(source_id, "Repository fascicoli non disponibile.")
         try:
-            if clean_spaces(query) and hasattr(manager, "cerca"):
+            from lex.fascicolo_accesso import chiede_il_piu_recente, piu_recenti
+
+            if chiede_il_piu_recente(query) and hasattr(manager, "tutti"):
+                # «Il fascicolo più recente dello studio»: quello aperto per ultimo, non una ricerca per parole.
+                rows = piu_recenti(list(manager.tutti()))[:1]
+            elif clean_spaces(query) and hasattr(manager, "cerca"):
                 rows = list(manager.cerca(query))
                 if not rows:
                     try:

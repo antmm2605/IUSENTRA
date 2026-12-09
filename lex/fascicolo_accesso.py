@@ -52,6 +52,36 @@ def fascicolo_accessibile(fascicolo_id: Any, *, carica: Callable[[str], Any] | N
         return ""
 
 
+_PIU_RECENTE = re.compile(
+    r"^(?:il |l |la )?(?:(?:fascicolo|pratica|causa) )?(?:piu recente|piu nuov[oa]|ultim[oa](?: (?:fascicolo|pratica|causa))?"
+    r"(?: (?:aperto|aperta|creato|creata|inserito|inserita|arrivato|arrivata))?|(?:aperto|aperta|creato|creata) per ultim[oa])"
+    r"(?: (?:fascicolo|pratica|causa))?(?: (?:dello|del|in) studio| (?:aperto|aperta|creato|creata))?$")
+
+
+def e_il_piu_recente(chiave: str) -> bool:
+    """Il riferimento indica il fascicolo più recente invece di un titolo, un numero o un RG."""
+    return bool(chiave) and _PIU_RECENTE.fullmatch(" ".join(str(chiave).split())) is not None
+
+
+_CHIEDE_PIU_RECENTE = re.compile(r"\b(?:fascicol\w*|pratic\w*|caus\w*)\b[^.?]{0,20}\b(?:piu recente|piu nuov[oa]|"
+                                 r"aperto per ultimo|aperta per ultima|creato per ultimo)\b|\bultim[oa] "
+                                 r"(?:fascicolo|pratica|causa)\b")
+
+
+def chiede_il_piu_recente(domanda: str) -> bool:
+    """La domanda chiede il fascicolo più recente («cerca il fascicolo più recente dello studio»)."""
+    from pct.template_atti_lex_service import normalize_text
+
+    t = normalize_text(domanda or "")
+    return _CHIEDE_PIU_RECENTE.search(t) is not None or e_il_piu_recente(t)
+
+
+def piu_recenti(fascicoli: list[Any]) -> list[Any]:
+    """Fascicoli dal più recente: data di apertura, poi data di inserimento nel software."""
+    return sorted(fascicoli, key=lambda f: (str(getattr(f, "data_apertura", "") or "")[:10],
+                                            str(getattr(f, "creato_il", "") or "")), reverse=True)
+
+
 def fascicoli_per_riferimento(
     gestore: Any, riferimento: str, fascicolo_id: str = "", *, visibilita: Callable[[Any], bool] | None = None,
 ) -> list[Any]:
@@ -61,6 +91,12 @@ def fascicoli_per_riferimento(
 
     chiave = normalize_text(riferimento)
     id_esplicito = re.fullmatch(r"id\s+([a-z0-9_-]+)", riferimento.strip(), re.I)
+    if e_il_piu_recente(chiave):
+        # «Il fascicolo più recente», «l'ultimo fascicolo»: quello aperto per ultimo fra i visibili (collaudo 07/12).
+        visibili = [voce for voce in gestore.tutti()
+                    if (visibilita(voce) if visibilita is not None
+                        else not voce.id_cliente or cliente_visibile(voce.id_cliente))]
+        return piu_recenti(visibili)[:1]
     if id_esplicito:
         richiesto = id_esplicito[1].casefold()
         candidati = [voce for voce in gestore.tutti(archiviati=True) if str(voce.id).casefold() == richiesto]

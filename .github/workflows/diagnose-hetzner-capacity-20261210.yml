@@ -258,8 +258,12 @@ jobs:
                                         if re.fullmatch(r".+-[0-9a-f]{16}", part)]}
 
           def manifest(fd, name, role, parts, output):
+              # Gli indici storici conservati negli objects sono prove, non nuovi indici da espandere.
+              structured_root = (role == "structured" and parts and
+                  parts[0].startswith(("iusentra-structured-", ".iusentra-structured-")))
               known = (role == "migration" and parts and parts[0] in CATEGORIES) or (
-                  role == "structured" and parts and parts[0].startswith(("iusentra-structured-", ".iusentra-structured-")))
+                  structured_root and ((len(parts) == 1 and name == "manifest.json") or
+                  (len(parts) == 2 and parts[1] == "supplemental-technical" and name == "preservation-index.json")))
               if not known or name not in {"manifest.json", "preservation-index.json"}:
                   return False
               opened = os.open(name, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK, dir_fd=fd)

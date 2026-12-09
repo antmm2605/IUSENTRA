@@ -224,7 +224,69 @@ def analizza_pignoramento_terzi(c: Comprensione, f: Fatti) -> Analisi:
               "dieci giorni.", [Rif("cpc:479", "notificazione del titolo esecutivo"), Rif("cpc:480", "non minore di dieci giorni")]),
     ]
     a.dati_mancanti.append("datore di lavoro o banca del debitore (terzo pignorato)")
+    limiti_pensione(a, f)
     return a
+
+
+def limiti_pensione(a: Analisi, f: Fatti) -> None:
+    """Pensione: prima il minimo impignorabile dell'art. 545, settimo comma, c.p.c. (doppio dell'assegno sociale, con un
+    minimo di 1.000 euro), poi il quinto sulla sola eccedenza. L'importo viene dal simulatore di Strumenti legali
+    (``simula_pignoramento``), che usa la tabella dell'assegno sociale con la sua fonte: qui non si fanno conti a mano.
+    Collaudo in chat del 06/12/2026: alla pensione era applicato il quinto degli stipendi senza il minimo vitale."""
+    t = piano(f.testo)
+    if not re.search(r"pension|assegn\w* di quiescenza|indennita che tien\w* luogo di pensione", t):
+        return
+    a.capito = ["Pignoramento presso terzi di una pensione: vale il minimo impignorabile dell'art. 545, settimo comma, c.p.c."]
+    minimo = Punto("Le somme dovute a titolo di pensione non possono essere pignorate per un ammontare pari al doppio della "
+                   "misura massima mensile dell'assegno sociale, con un minimo di 1.000 euro; solo la parte eccedente è "
+                   "pignorabile, nei limiti del quinto previsti per stipendi e salari.",
+                   [Rif("cpc:545", "al doppio della misura massima mensile dell'assegno sociale, con un minimo di 1.000 euro"),
+                    Rif("cpc:545", "La parte eccedente tale ammontare e' pignorabile nei limiti previsti dal terzo, dal quarto e dal quinto comma")])
+    # La regola della pensione viene prima di quella degli stipendi: è quella che decide il caso.
+    a.conclusione.insert(1 if a.conclusione else 0, minimo)
+    a.inquadramento.append(Punto(
+        "Se la pensione è accreditata sul conto prima del pignoramento, le somme sul conto sono pignorabili solo per la "
+        "parte che eccede il triplo dell'assegno sociale; per gli accrediti successivi valgono i limiti appena detti. Il "
+        "pignoramento oltre i limiti è parzialmente inefficace e il giudice lo rileva anche d'ufficio.",
+        [Rif("cpc:545", "per l'importo eccedente il triplo dell'assegno sociale"),
+         Rif("cpc:545", "e' parzialmente inefficace")]))
+    if re.search(r"alimentar|mantenimento|assegno divorzil", t):
+        a.dubbi.append("Credito alimentare: la misura del pignoramento è quella autorizzata dal presidente del tribunale "
+                       "(art. 545, terzo comma, c.p.c.), non il quinto: il calcolo qui sotto non si applica.")
+        return
+    if re.search(r"agenzia delle entrate|riscossione|esattorial|cartell\w* (?:di pagamento|esattorial)|tribut", t):
+        a.dubbi.append("Credito dell'agente della riscossione: le quote sono quelle dell'art. 72-ter d.P.R. 602/1973 "
+                       "(simulatore «Pignoramento» in Strumenti legali, tipo di credito «esattoriale»).")
+        return
+    importi = {i.valore for i in f.importi if re.search(r"pension|nett[oa]|al mese|mensil", piano(i.contesto))}
+    if len(importi) != 1:
+        a.dati_mancanti.append("importo netto mensile della pensione (per calcolare la quota pignorabile)")
+        return
+    try:
+        from pct.strumenti_legali import GestioneStrumentiLegali
+
+        esito = GestioneStrumentiLegali().simula_pignoramento({"pig_tipo_reddito": "pensione", "pig_tipo_credito": "ordinario",
+                                                              "pig_importo_netto": next(iter(importi))})
+    except Exception:  # noqa: BLE001 - senza il simulatore resta la regola verificata, senza numeri
+        a.dati_mancanti.append("quota pignorabile: calcolarla con il simulatore «Pignoramento» di Strumenti legali")
+        return
+    def euro2(v: float) -> str:
+        return "€ " + f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+    if esito["base_pignorabile"] <= 0:
+        frase = (f"Pensione netta di {euro2(esito['importo'])} al mese: non supera il minimo impignorabile di "
+                 f"{euro2(esito['minimo_protetto'])}, quindi per un credito ordinario non è pignorabile.")
+    else:
+        frase = (f"Pensione netta di {euro2(esito['importo'])} al mese: minimo impignorabile {euro2(esito['minimo_protetto'])}; "
+                 f"parte eccedente {euro2(esito['base_pignorabile'])}; per un credito ordinario è pignorabile un quinto "
+                 f"dell'eccedenza, cioè {euro2(esito['quota_massima'])} al mese (al pensionato restano "
+                 f"{euro2(esito['residuo'])}).")
+    a.conclusione.insert(2, Punto(
+        frase + " Calcolo del simulatore di IUSENTRA con l'assegno sociale dell'anno in corso.",
+        [Rif("cpc:545", "al doppio della misura massima mensile dell'assegno sociale, con un minimo di 1.000 euro"),
+         Rif("cpc:545", "possono essere pignorate nella misura di un quinto")]))
+    a.valore = None
+    a.avvertenze.append("Consiglio operativo: il calcolo non considera cessioni del quinto, delegazioni di pagamento o altri "
+                        "pignoramenti già in corso sulla stessa pensione (concorso di cause: limite della metà).")
 
 
 # ------------------------------------------------------------------- ricerca telematica dei beni

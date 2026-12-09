@@ -23,6 +23,14 @@ _NON_ESEC = (r"\bministero|pubblica amministrazione|\bcomune di|azienda sanitari
 def _giudice_esecuzione(a: Analisi, c: Comprensione, f: Fatti) -> None:
     luogo = f.residenza_convenuto or ""
     a.giudice = "Tribunale" + (f" di {luogo}" if luogo else "") + " — giudice dell'esecuzione"
+    if a.regola == "es_opposizione_esecuzione":
+        # Pensione pignorata oltre i limiti: il debitore che si oppone riceve il minimo impignorabile dell'art. 545,
+        # settimo comma, c.p.c. e la quota calcolata; la descrizione dell'opposizione resta la sua.
+        from .esecuzione import limiti_pensione
+
+        capito = list(a.capito)
+        limiti_pensione(a, f)
+        a.capito = capito
 
 
 PIGNORAMENTO_MOBILIARE = Scheda(
@@ -85,6 +93,9 @@ PIGNORAMENTO_IMMOBILIARE = Scheda(
 def _extra_terzi(a: Analisi, c: Comprensione, f: Fatti) -> None:
     luogo = f.residenza_convenuto or ""
     a.giudice = "Tribunale del luogo di residenza, domicilio, dimora o sede del debitore" + (f" ({luogo})" if luogo else "")
+    from .esecuzione import limiti_pensione
+
+    limiti_pensione(a, f)      # pensione: minimo impignorabile e quota calcolata dal simulatore (art. 545, c. 7, c.p.c.)
 
 
 PIGNORAMENTO_TERZI = Scheda(

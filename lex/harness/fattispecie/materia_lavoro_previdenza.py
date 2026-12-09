@@ -6,9 +6,12 @@ artt. 442, 443, 444, 445-bis c.p.c.; art. 46 l. 88/1989; art. 47 d.P.R. 639/1970
 """
 from __future__ import annotations
 
+import re
+
 from ..comprensione import Comprensione
 from ..fatti import Fatti
 from ..modello import Analisi
+from ..norme import piano
 from .schede import Bozza, R, Scadenza, Scheda, p
 
 LAV = r"rapporto (?:di lavoro|cessat)|lavor|dipendent|datore|azienda|impiegat|operai|\bcapo\b|superior|colleg|mansion|vertenza|sindacal|ispettorato"
@@ -161,6 +164,62 @@ PREV_GIUDIZIALE = Scheda(
     extra=_extra_prev,
 )
 
+_COMUNICAZIONE_CTU = (r"(?:deposito della (?:ctu|consulenza|relazione)|(?:ctu|consulenza|relazione)(?: tecnica)?(?: d ?ufficio)?"
+                      r"(?: del ctu| del consulente)?[^0-9.;]{0,40}(?:depositat\w*|comunicat\w*))(?: il| in data)?")
+# Provvedimento dell'ente comunicato all'interessato: da qui decorre la decadenza dall'azione giudiziaria.
+_PROVVEDIMENTO_COMUNICATO = (r"(?:provvedimento|verbale|rigetto|diniego|reiezione|decisione|lettera|respint\w*|rigettat\w*|negat\w*)"
+                             r"[^0-9.;]{0,60}(?:comunicat\w*|notificat\w*|ricevut\w*)(?: il| in data)?")
+# Prestazioni previdenziali della l. 222/1984 (assegno ordinario di invalidità, pensione di inabilità): decadenza
+# triennale dell'art. 47 d.P.R. 639/1970; l'invalidità civile e le altre prestazioni assistenziali: sei mesi.
+_PREVIDENZIALE_222 = r"assegno ordinario di invalidita|pensione di inabilita|222\s*/\s*1984|\baoi\b"
+_ASSISTENZIALE = (r"invalidita civile|cecita civile|sordita civile|sordomut|handicap|\b104\b|accompagnament|disabilita|"
+                  r"assegno mensile di assistenza|pensione di invalidita civile")
+
+
+def _extra_atp(a: Analisi, c: Comprensione, f: Fatti) -> None:
+    """Decadenza dall'azione: sei mesi per l'invalidità civile (art. 42, c. 3, d.l. 269/2003), tre anni per le
+    prestazioni pensionistiche previdenziali (art. 47 d.P.R. 639/1970). Si calcola dalla comunicazione del provvedimento."""
+    from ..termini import data_breve, termine_anni, termine_mesi
+    from .strumenti import data_evento
+
+    _extra_prev(a, c, f)
+    t = piano(f.testo)
+    assistenziale, previdenziale = bool(re.search(_ASSISTENZIALE, t)), bool(re.search(_PREVIDENZIALE_222, t))
+    sei_mesi = p("Invalidità civile, cecità, sordità, handicap e disabilità: non c'è ricorso amministrativo e la domanda "
+                 "giudiziale (che comincia con il ricorso per accertamento tecnico preventivo) va proposta, a pena di "
+                 "decadenza, entro sei mesi dalla comunicazione all'interessato del provvedimento amministrativo.",
+                 R("dl269:42", "entro e non oltre sei mesi dalla data di comunicazione all'interessato del provvedimento"),
+                 R("dl269:42", "non trovano applicazione le disposizioni in materia di ricorso amministrativo"))
+    tre_anni = p("Assegno ordinario di invalidità e pensione di inabilità (prestazioni pensionistiche previdenziali): "
+                 "l'azione giudiziaria va proposta, a pena di decadenza, entro tre anni dalla comunicazione della decisione "
+                 "del ricorso amministrativo o dalla scadenza del termine per la decisione.",
+                 R("dpr639:47", "a pena di decadenza, entro il termine di tre anni"))
+    dal = data_evento(f, _PROVVEDIMENTO_COMUNICATO)
+    if assistenziale and not previdenziale:
+        a.termini.append(sei_mesi)
+        if dal:
+            al = termine_mesi(dal, 6, sostanziale=True)
+            a.termini.append(p(f"Provvedimento comunicato il {data_breve(dal)}: ricorso per accertamento tecnico preventivo "
+                               f"da depositare entro {data_breve(al)} (sei mesi, termine di decadenza senza sospensione "
+                               "feriale).",
+                               R("dl269:42", "entro e non oltre sei mesi dalla data di comunicazione all'interessato del provvedimento")))
+    elif previdenziale and not assistenziale:
+        a.termini.append(tre_anni)
+        if dal:
+            al = termine_anni(dal, 3)
+            a.termini.append(p(f"Decisione comunicata il {data_breve(dal)}: azione giudiziaria entro {data_breve(al)} (tre "
+                               "anni, termine di decadenza); se manca la decisione, il termine decorre dalla scadenza di "
+                               "quello previsto per pronunciarla.",
+                               R("dpr639:47", "a pena di decadenza, entro il termine di tre anni")))
+    else:
+        a.termini += [sei_mesi, tre_anni]
+        a.dubbi.append("Decadenza: precisare se la prestazione è assistenziale (invalidità civile, handicap: sei mesi) o "
+                       "previdenziale (assegno ordinario di invalidità, pensione di inabilità: tre anni).")
+    a.avvertenze.append(p("I trenta giorni per la dichiarazione di dissenso decorrono dalla comunicazione del deposito della "
+                          "consulenza tecnica d'ufficio, non dal provvedimento dell'INPS.",
+                          R("cpc:445bis", "Il deposito della consulenza tecnica di ufficio")))
+
+
 ATPO = Scheda(
     regola="prev_atp_obbligatorio", materia="previdenza", nome="accertamento tecnico preventivo obbligatorio (art. 445-bis c.p.c.)",
     segnali=(_INVALIDITA,), alcuni=(ENTE, r"commissione medica|verbale (?:sanitario|di visita)|ricors|causa|giudice"),
@@ -180,14 +239,16 @@ ATPO = Scheda(
           R("cpc:445bis", "entro il termine perentorio di trenta giorni dalla comunicazione"),
           R("cpc:445bis", "entro il termine perentorio di trenta giorni dalla formulazione della dichiarazione di dissenso")),
     ],
-    scadenze=[Scadenza("dichiarazione di dissenso entro", 30, "giorni", r"(?:deposito della (?:ctu|consulenza)|comunicat\w*)(?: il)?",
+    # I trenta giorni del dissenso partono dalla comunicazione del deposito della consulenza del CTU, mai dal
+    # provvedimento dell'INPS: l'evento deve nominare la consulenza (collaudo in chat del 06/12/2026).
+    scadenze=[Scadenza("dichiarazione di dissenso entro", 30, "giorni", _COMUNICAZIONE_CTU,
                        (R("cpc:445bis", "entro il termine perentorio di trenta giorni dalla comunicazione"),),
                        sospensione_feriale=False)],
     cosa_fare=["Raccogliere il verbale della commissione medica e la documentazione sanitaria aggiornata.",
-               "Depositare il ricorso per ATP con i quesiti e la documentazione.",
+               "Depositare il ricorso per ATP con i quesiti e la documentazione, prima che scada la decadenza.",
                "Dopo la CTU: se sfavorevole, dissenso entro 30 giorni e ricorso di merito entro i 30 giorni successivi."],
     dati=["prestazione richiesta", "verbale sanitario e data", "residenza del ricorrente", "requisiti reddituali"],
-    extra=_extra_prev,
+    extra=_extra_atp,
 )
 
 # Ricorso amministrativo e causa previdenziale hanno anche ricorso_amministrativo_inps e ricorso_442 (pubblico.py), che

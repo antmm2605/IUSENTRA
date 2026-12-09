@@ -126,15 +126,20 @@ def attivo() -> bool:
 
 @lru_cache(maxsize=512)
 def _cerca(testo: str, cartella: str, timeout: float) -> EsitoWiki | None:
+    import time
+
     from .attesa import EMBEDDING
     from .vicini import embed
 
+    inizio = time.monotonic()
+    limite = EMBEDDING.limite(timeout)
     try:
         indice = _indice(cartella)
-        v = embed([testo], timeout=EMBEDDING.limite(timeout))[0]
+        v = embed([testo], timeout=limite, priorita="chat")[0]
     except (OSError, ValueError, KeyError) as exc:
         EMBEDDING.fallita(exc)
-        _log.info("schede di istituto non disponibili per il riconoscimento (%s): restano le sole regole", exc)
+        _log.warning("schede di istituto non disponibili dopo %.1f s (limite %.1f s, LEX_VICINI_TIMEOUT): %s; "
+                     "restano le sole regole", time.monotonic() - inizio, limite, exc)
         return None
     EMBEDDING.riuscita()
     return classifica_vettore(testo, v, indice)
@@ -145,7 +150,9 @@ def cerca(testo: str) -> EsitoWiki | None:
 
     if not attivo() or not testo or not testo.strip() or EMBEDDING.in_pausa():
         return None
-    esito = _cerca(testo.strip(), cartella_indice(), float(os.environ.get("LEX_VICINI_TIMEOUT", "2")))
+    from .vicini import limite_chat
+
+    esito = _cerca(testo.strip(), cartella_indice(), limite_chat())
     if esito is None:
         _cerca.cache_clear()
     return esito

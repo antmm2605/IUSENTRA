@@ -4,7 +4,7 @@ L'indice contiene gli esempi etichettati del classificatore (regole.jsonl + mate
 filtrati dai nomi dello studio e dai banchi del valutatore; si costruisce con
 ~/iusentra-controlli/lex/classificatore/vicini/costruisci_indice.py e si indica con LEX_VICINI_INDICE (cartella con
 vettori.npy ed etichette.json). Senza indice, o senza risposta dal servizio di embedding entro LEX_VICINI_TIMEOUT
-(predefinito 2 s), la variante non risponde e decidono le regole. Non può inventare: propone solo regole degli esempi.
+(predefinito LIMITE_CHAT, misurato sotto carico), la variante non risponde e decidono le regole, e il log lo dice. Non può inventare: propone solo regole degli esempi.
 
 Voto: i K vicini più simili (coseno) votano con peso sim**P; la confidenza è la quota del voto della prima regola, ma
 vale zero se il vicino migliore è sotto SOGLIA_SIMILITUDINE (domanda lontana da ogni esempio). I negativi degli esempi
@@ -17,6 +17,8 @@ from __future__ import annotations
 import json
 import logging
 import os
+import time
+import urllib.error
 import urllib.request
 
 from collections import defaultdict
@@ -31,6 +33,12 @@ K = int(os.environ.get("LEX_VICINI_K", "12"))
 P = float(os.environ.get("LEX_VICINI_POTENZA", "8"))
 SOGLIA_SIMILITUDINE = float(os.environ.get("LEX_VICINI_SOGLIA_SIM", "0.55"))
 SOGLIA_ALTA = float(os.environ.get("LEX_VICINI_SOGLIA", "0.50"))
+#: Limite della chiamata di embedding per una domanda in chat, servizio caldo (LEX_VICINI_TIMEOUT lo cambia).
+#: Misura del 09/12/2026 sull'8080 (RTX 3060, embeddinggemma:300m e iusentra-lex:9b caricati, OLLAMA_NUM_PARALLEL=2,
+#: gateway Docker con 2 posti): a GPU libera 30-100 ms; con il 9B che scrive e lotti di embedding in corso fino a 6 s,
+#: per cui il vecchio limite di 2 s faceva tornare Lex alle sole regole. Il gateway risponde 503 quando i posti sono
+#: occupati: si ritenta entro lo stesso limite invece di rinunciare (e un 503 non mette il servizio in pausa).
+LIMITE_CHAT = 10.0
 from .attesa import EMBEDDING as _SERVIZIO  # noqa: E402  (avvio a freddo, ritardi e pausa del servizio di embedding)
 
 
@@ -53,17 +61,42 @@ def url() -> str:
     return (os.environ.get("LEX_VICINI_URL") or os.environ.get("LEX_EMBED_URL") or "http://127.0.0.1:11434").rstrip("/")
 
 
-def embed(testi: list[str], timeout: float = 30.0):
+def limite_chat() -> float:
+    """Secondi per l'embedding di una domanda in chat: LEX_VICINI_TIMEOUT, altrimenti LIMITE_CHAT."""
+    try:
+        return float(os.environ.get("LEX_VICINI_TIMEOUT", "") or LIMITE_CHAT)
+    except ValueError:
+        return LIMITE_CHAT
+
+
+def embed(testi: list[str], timeout: float = 30.0, *, priorita: str = ""):
+    """Vettori normalizzati dei testi. ``timeout`` vale per tutta la chiamata; se il servizio risponde «occupato» (503)
+    si ritenta entro lo stesso tempo. ``priorita="chat"`` chiede al gateway di passare davanti ai lotti in sfondo."""
     import numpy as np
 
     vettori = []
+    fine = time.monotonic() + timeout
+    intestazioni = {"Content-Type": "application/json"}
+    if priorita:
+        intestazioni["X-Iusentra-Priorita"] = priorita
     for i in range(0, len(testi), 32):
         corpo = {"model": os.environ.get("LEX_VICINI_MODELLO", "embeddinggemma:300m"),
                  "input": [PREFISSO + t.strip() for t in testi[i:i + 32]]}
-        req = urllib.request.Request(url() + "/api/embed", data=json.dumps(corpo).encode("utf-8"),
-                                     headers={"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            vettori += json.loads(r.read())["embeddings"]
+        dati = json.dumps(corpo).encode("utf-8")
+        while True:
+            resto = fine - time.monotonic()
+            if resto <= 0:
+                raise TimeoutError(f"embedding non arrivato entro {timeout:g} s")
+            req = urllib.request.Request(url() + "/api/embed", data=dati, headers=intestazioni)
+            try:
+                with urllib.request.urlopen(req, timeout=resto) as r:
+                    vettori += json.loads(r.read())["embeddings"]
+                break
+            except urllib.error.HTTPError as exc:
+                if exc.code != 503:
+                    raise
+                exc.close()
+                time.sleep(min(0.2, max(fine - time.monotonic(), 0.0)))
     m = np.asarray(vettori, dtype=np.float32)
     return m / np.maximum(np.linalg.norm(m, axis=1, keepdims=True), 1e-9)
 
@@ -124,12 +157,15 @@ def vota(vettore, vettori, regole, lati, validi: frozenset[str] | None = None) -
 def _riconosci(testo: str, cartella: str, timeout: float) -> EsitoVicini | None:
     from .classificatore import _id_validi
 
+    inizio = time.monotonic()
+    limite = _SERVIZIO.limite(timeout)
     try:
         vettori, regole, lati = _indice(cartella)
-        v = embed([testo], timeout=_SERVIZIO.limite(timeout))[0]
+        v = embed([testo], timeout=limite, priorita="chat")[0]
     except (OSError, ValueError, KeyError) as exc:
         _SERVIZIO.fallita(exc)
-        _log.info("vicini più prossimi non disponibili (%s): restano le sole regole", exc)
+        _log.warning("vicini più prossimi non disponibili dopo %.1f s (limite %.1f s, LEX_VICINI_TIMEOUT): %s; "
+                     "restano le sole regole", time.monotonic() - inizio, limite, exc)
         return None
     _SERVIZIO.riuscita()
     return vota(v, vettori, regole, lati, _id_validi())
@@ -139,8 +175,7 @@ def riconosci(testo: str) -> EsitoVicini | None:
     """L'esito dei vicini più prossimi, o None se l'indice o il servizio di embedding non ci sono."""
     if not attivo() or not testo or not testo.strip() or _SERVIZIO.in_pausa():
         return None
-    esito = _riconosci(testo.strip(), cartella_indice(),
-                       float(os.environ.get("LEX_VICINI_TIMEOUT", "2")))
+    esito = _riconosci(testo.strip(), cartella_indice(), limite_chat())
     if esito is None:
         _riconosci.cache_clear()
     return esito

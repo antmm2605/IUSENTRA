@@ -134,12 +134,19 @@ def controlla(schema: str, stesura: str) -> str:
     return ""
 
 
+def _num_ctx() -> int:
+    """Lo stesso contesto di tutto Lex (LEX_NUM_CTX): un contesto diverso fa ricaricare il modello a Ollama."""
+    from lex.settings import lex_generation_settings
+
+    return lex_generation_settings().num_ctx
+
+
 def _chiama(scrittore: str, testo: str, timeout: float, istruzioni: str | None = None) -> str:
     istruzioni = istruzioni or ISTRUZIONI
     tipo, _, resto = scrittore.partition(":")
     if tipo == "ollama":
         corpo = {"model": resto, "stream": False, "think": False, "keep_alive": os.environ.get("LEX_HARNESS_KEEP_ALIVE", "10m"),
-                 "options": {"temperature": 0.1, "num_ctx": 8192, "num_predict": 1400},
+                 "options": {"temperature": 0.1, "num_ctx": _num_ctx(), "num_predict": 1400},
                  "messages": [{"role": "system", "content": istruzioni}, {"role": "user", "content": testo}]}
         url = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434").rstrip("/") + "/api/chat"
         richiesta = urllib.request.Request(url, json.dumps(corpo).encode(), {"Content-Type": "application/json"})

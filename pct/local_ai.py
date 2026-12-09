@@ -586,7 +586,8 @@ class OllamaHttpClient:
         return self._request(
             "POST",
             "/generate",
-            payload={"model": model_name, "prompt": "ok", "stream": False, "keep_alive": keep_alive},
+            payload={"model": model_name, "prompt": "ok", "stream": False, "keep_alive": keep_alive,
+                     "options": _opzioni_con_contesto(None)},
             timeout=240,
         )
 
@@ -632,8 +633,7 @@ class OllamaHttpClient:
         }
         if response_format:
             payload["format"] = response_format
-        if options:
-            payload["options"] = dict(options)
+        payload["options"] = _opzioni_con_contesto(options)
         if think is not None:
             payload["think"] = bool(think)
         return self._request(
@@ -660,11 +660,23 @@ class OllamaHttpClient:
             "stream": False,
             "keep_alive": keep_alive,
         }
-        if options:
-            payload["options"] = dict(options)
+        payload["options"] = _opzioni_con_contesto(options)
         if think is not None:
             payload["think"] = bool(think)
         return self._request("POST", "/chat", payload=payload, timeout=timeout)
+
+
+def _opzioni_con_contesto(options: dict[str, Any] | None) -> dict[str, Any]:
+    """Le opzioni di generazione con il contesto di Lex (LEX_NUM_CTX) se il chiamante non lo indica.
+
+    Ollama ricarica il modello quando cambia ``num_ctx``: il riscaldamento del widget senza contesto caricava il 9B a
+    4096 token e la prima bozza (16384) lo ricaricava, poi la chat successiva di nuovo (misura del 09/12/2026 sull'8080).
+    Un solo contesto per chat, riscaldamento e stesura: nessun ricaricamento fra una domanda e una bozza."""
+    from lex.settings import lex_generation_settings
+
+    opzioni = dict(options or {})
+    opzioni.setdefault("num_ctx", lex_generation_settings().num_ctx)
+    return opzioni
 
 
 def _think_non_supportato(exc: Exception) -> bool:

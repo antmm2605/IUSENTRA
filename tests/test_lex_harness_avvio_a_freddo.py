@@ -160,3 +160,71 @@ def test_embedding_in_ritardo_una_volta_la_domanda_successiva_usa_di_nuovo_i_vic
     assert vicini.riconosci("Prima domanda, in ritardo.") is None and not attesa.EMBEDDING.in_pausa()
     esito = vicini.riconosci("Seconda domanda.")
     assert esito is not None and esito.regola == "lav_appello"
+
+
+@pytest.fixture
+def gateway_occupato():
+    """Gateway finto che risponde 503 («occupato», come il gateway Docker con i posti pieni) alle prime stato["occupate"]
+    chiamate, poi l'embedding; registra l'intestazione di priorità ricevuta."""
+    stato = {"occupate": 0, "chiamate": 0, "priorita": []}
+
+    class Gestore(BaseHTTPRequestHandler):
+        def do_POST(self):  # noqa: N802
+            corpo = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+            stato["chiamate"] += 1
+            stato["priorita"].append(self.headers.get("X-Iusentra-Priorita"))
+            if stato["occupate"] > 0:
+                stato["occupate"] -= 1
+                codice, risposta = 503, {"error": "Embedding locale occupato"}
+            else:
+                codice, risposta = 200, {"embeddings": [[1.0, 0.0] for _ in corpo["input"]]}
+            dati = json.dumps(risposta).encode()
+            self.send_response(codice)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(dati)))
+            self.end_headers()
+            self.wfile.write(dati)
+
+        def log_message(self, *_a):
+            pass
+
+    s = ThreadingHTTPServer(("127.0.0.1", 0), Gestore)
+    threading.Thread(target=s.serve_forever, daemon=True).start()
+    stato["url"] = f"http://127.0.0.1:{s.server_address[1]}"
+    yield stato
+    s.shutdown()
+    s.server_close()
+
+
+def test_gateway_occupato_si_ritenta_entro_il_limite_e_i_vicini_rispondono(monkeypatch, gateway_occupato, tmp_path):
+    """09/12/2026: con i lotti della ricerca semantica il gateway rispondeva 503 e Lex tornava alle sole regole (e un 503
+    metteva il servizio in pausa per un minuto). Ora si ritenta entro LEX_VICINI_TIMEOUT, con la priorità della chat."""
+    monkeypatch.setenv("LEX_VICINI_INDICE", _indice(tmp_path, "lav_appello"))
+    monkeypatch.setenv("LEX_VICINI_URL", gateway_occupato["url"])
+    monkeypatch.setenv("LEX_VICINI_TIMEOUT", "3")
+    gateway_occupato["occupate"] = 4
+    esito = vicini.riconosci("Devo impugnare la sentenza del giudice del lavoro.")
+    assert esito is not None and esito.regola == "lav_appello"
+    assert gateway_occupato["chiamate"] == 5 and set(gateway_occupato["priorita"]) == {"chat"}
+    assert not attesa.EMBEDDING.in_pausa()
+
+
+def test_gateway_sempre_occupato_scade_come_ritardo_senza_pausa_e_lo_scrive_nel_log(monkeypatch, gateway_occupato, tmp_path,
+                                                                                     caplog):
+    monkeypatch.setenv("LEX_VICINI_INDICE", _indice(tmp_path, "lav_appello"))
+    monkeypatch.setenv("LEX_VICINI_URL", gateway_occupato["url"])
+    monkeypatch.setenv("LEX_VICINI_TIMEOUT", "0.5")
+    monkeypatch.setenv("LEX_SERVIZI_LIMITE_FREDDO", "0.5")
+    gateway_occupato["occupate"] = 10_000
+    with caplog.at_level("WARNING", logger="lex.harness.vicini"):
+        assert vicini.riconosci("Domanda con il gateway pieno.") is None
+    assert not attesa.EMBEDDING.in_pausa()
+    assert any("vicini più prossimi non disponibili dopo" in r.getMessage() and "LEX_VICINI_TIMEOUT" in r.getMessage()
+               for r in caplog.records)
+
+
+def test_limite_predefinito_dei_vicini_e_quello_misurato(monkeypatch):
+    monkeypatch.delenv("LEX_VICINI_TIMEOUT", raising=False)
+    assert vicini.limite_chat() == vicini.LIMITE_CHAT == 10.0
+    monkeypatch.setenv("LEX_VICINI_TIMEOUT", "4")
+    assert vicini.limite_chat() == 4.0

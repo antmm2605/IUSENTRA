@@ -1302,7 +1302,7 @@
     {
      "riferimento": "lex.harness.giurisprudenza:per_norme",
      "esiste": true,
-     "firma": "(chiavi: 'list[str]') -> 'EsitoGiurisprudenza | None'",
+     "firma": "(chiavi: 'list[str]', *, tema: 'str' = '', limite: 'int' = 4) -> 'EsitoGiurisprudenza | None'",
      "descrizione": "Pronunce precalcolate per norma (``scripts/lex_harness_giurisprudenza.py``): lettura istantanea, senza archivio."
     }
    ],
@@ -1368,7 +1368,7 @@
     {
      "riferimento": "lex.harness.giurisprudenza:cerca",
      "esiste": true,
-     "firma": "(domanda: 'str', *, limite: 'int' = 3, secondi: 'float | None' = None, sorgenti: 'Callable[[], list[tuple[str, Any]]] | None' = None, utente: 'str' = '') -> 'EsitoGiurisprudenza'",
+     "firma": "(domanda: 'str', *, limite: 'int' = 3, secondi: 'float | None' = None, sorgenti: 'Callable[[], list[tuple[str, Any]]] | None' = None, utente: 'str' = '', grezze: 'bool' = False) -> 'EsitoGiurisprudenza'",
      "descrizione": "Pronunce per la domanda (testo o estremi «9449/2016») in tutti gli archivi, entro un tempo massimo."
     },
     {

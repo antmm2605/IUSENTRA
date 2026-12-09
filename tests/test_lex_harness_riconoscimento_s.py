@@ -173,9 +173,14 @@ def test_gemello_sciolto_dal_testo_si_risponde(vicini_finti, monkeypatch):
     vicini_finti("opposizione_verbale_cds", 0.8, [("cds_prefetto", 0.2)])
     s = _scelta(testo)
     assert s.regola[0] == "opposizione_verbale_cds" and s.fonte == "vicini+regole"
-    # Con vicini incerti il testo non basta: si chiede.
+    # Con vicini incerti decide il nome scritto dall'avvocato («ricorso al giudice di pace»), non la vicinanza
+    # (collaudo in chat del 07/12/2026: lo strumento scritto nella domanda scioglie il dubbio fra gemelli).
     vicini_finti("opposizione_verbale_cds", 0.45, [("cds_prefetto", 0.4)])
-    assert set(_scelta(testo).precisazione) == {"opposizione_verbale_cds", "cds_prefetto"}
+    s = _scelta(testo)
+    assert s.regola[0] == "opposizione_verbale_cds" and s.fonte == "vicini+nome scritto"
+    # Senza il giudice scritto il dubbio resta e si chiede.
+    vago = "Verbale per eccesso di velocità notificato il 02/11/2026: voglio fare ricorso, entro quando?"
+    assert set(_scelta(vago).precisazione) == {"opposizione_verbale_cds", "cds_prefetto"}
     # Interruttore prudente: con LEX_SICURA_GEMELLI=sempre si chiede comunque.
     monkeypatch.setenv("LEX_SICURA_GEMELLI", "sempre")
     vicini_finti("opposizione_verbale_cds", 0.8, [("cds_prefetto", 0.2)])

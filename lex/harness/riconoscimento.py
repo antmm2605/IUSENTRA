@@ -799,12 +799,26 @@ def _sicura_vicini(c: Comprensione, f: Fatti, punteggi):
         voto = classificatore.classifica(f.testo)
         return voto is not None and voto.regola is None and voto.confidenza >= SOGLIA_VAGA_CLASSIFICATORE
 
+    def dal_nome_scritto(candidati) -> Scelta | None:
+        """1-ter. Il nome esplicito dello strumento, con rito e parte coerenti, scioglie il dubbio fra gemelli
+        (nomi_espliciti.py): «proporre appello» in una causa civile, «ricorso al TAR», «ritirare la querela»."""
+        if sempre or os.environ.get("LEX_SICURA_NOME_SCRITTO", "1").strip() == "0":
+            return None
+        from .nomi_espliciti import scelta_dal_nome
+
+        x = scelta_dal_nome([c for c in candidati if c], f.testo)
+        if x is None or esclusa_dal_testo(x, f.testo):
+            return None
+        if dalle_regole and equivalenti(dalle_regole[0], x):
+            return Scelta(dalle_regole, (), "vicini+nome scritto", conf)
+        return Scelta(per_nome[x], (), "vicini+nome scritto", conf) if x in per_nome else None
+
     if d_accordo:
         # 1 e 3. Vicini e regole indicano lo stesso strumento: si risponde, salvo un gemello che il testo non scioglie.
         aperti = gemelli_aperti(r_nome, primi, stretto=False)
         if aperti:
-            return chiedi([primo, *(x for x, _ in aperti), *primi], f.testo, "vicini: gemelli", conf, aperti[0][1],
-                      fisse=2)
+            return dal_nome_scritto([r_nome, *(x for x, _ in aperti)]) or chiedi(
+                [primo, *(x for x, _ in aperti), *primi], f.testo, "vicini: gemelli", conf, aperti[0][1], fisse=2)
         return Scelta(dalle_regole, (), "vicini+regole", conf)
     if r_nome:
         # 3. Regole e primo vicino diversi.
@@ -818,12 +832,17 @@ def _sicura_vicini(c: Comprensione, f: Fatti, punteggi):
         if (not gemello and not any(gemelli(primo, x) for x in primi) and parte_opposta() is None
                 and confermata_dal_classificatore()):
             return Scelta(per_nome[primo], (), "vicini+classificatore", conf)
+        # Vicini e regole in disaccordo (gemelli o no): decide lo strumento scritto dall'avvocato, se è uno solo.
+        dal_nome = dal_nome_scritto([primo, r_nome, *primi])
+        if dal_nome is not None:
+            return dal_nome
         return chiedi([primo, r_nome, *primi], f.testo, "vicini: gemelli" if gemello else "vicini: disaccordo con le regole",
                            conf, gemello or "i vicini e le regole indicano strumenti diversi", fisse=2)
     # Le regole tacciono: decidono i vicini solo se sicuri, senza gemelli fra i primi e senza la parte opposta nel testo.
     aperti = [(x, gemelli(primo, x)) for x in primi if gemelli(primo, x)]
     if aperti:
-        return chiedi([primo, *(x for x, _ in aperti), *primi], f.testo, "vicini: gemelli", conf, aperti[0][1], fisse=2)
+        return dal_nome_scritto([primo, *(x for x, _ in aperti)]) or chiedi(
+            [primo, *(x for x, _ in aperti), *primi], f.testo, "vicini: gemelli", conf, aperti[0][1], fisse=2)
     altro = parte_opposta()
     if altro is not None:
         return chiedi([primo, altro if altro != primo else None, *primi], f.testo, "vicini: gemelli", conf,
@@ -841,7 +860,8 @@ def _sicura_vicini(c: Comprensione, f: Fatti, punteggi):
                 return nominato
         if generica or vaga_per_il_classificatore():
             return di_che_si_tratta("la domanda non dice di che cosa si tratta")
-    return chiedi([primo, *primi, *esito.candidati], f.testo, "vicini", conf, "più strumenti vicini, nessuno prevale")
+    return dal_nome_scritto([primo, *primi, *esito.candidati]) or chiedi(
+        [primo, *primi, *esito.candidati], f.testo, "vicini", conf, "più strumenti vicini, nessuno prevale")
 
 
 @variante("S")
@@ -973,6 +993,13 @@ def _decidi_solo_con_un_segnale_forte(s, c: Comprensione, f: Fatti, punteggi, es
                 return Scelta(None, (), "senza segnale forte: si chiedono i fatti", s.confidenza, chiedi_fatti=True,
                               motivo="i fatti non bastano a scegliere lo strumento con certezza",
                               materie=materie_possibili(testo, [decisa]))
+        from .nomi_espliciti import scelta_dal_nome
+
+        if (os.environ.get("LEX_SICURA_NOME_SCRITTO", "1").strip() != "0"
+                and os.environ.get("LEX_SICURA_GEMELLI", "").strip().lower() != "sempre"
+                and scelta_dal_nome(distinti, testo) == decisa):
+            # Lo strumento deciso dalle regole è quello scritto dall'avvocato e nessun altro candidato è nominato.
+            return Scelta(s.regola, (), "regole+nome scritto", s.confidenza)
         s = _chiedi_fra(distinti, testo, "senza segnale forte: scelte", s.confidenza,
                         "i fatti indicano più strumenti possibili: scegli quello giusto", fisse=1)
         if not s.precisazione:

@@ -152,3 +152,15 @@ controllo semantico generale di viste già invalide prima della migrazione.
 Il successivo commit richiede nuovamente la CI completa e la verifica del
 rilascio: i risultati del commit precedente non vengono riutilizzati come
 certificazione della nuova patch.
+
+## Selezione obbligatoria delle regressioni del backup
+
+Il controllo dell'inventario eseguito dai job ha rilevato che
+`test_prepare_reading_runtime_riprova.py` apparteneva soltanto alla suite
+complementare. Il file è stato aggiunto alla suite `reading-native`, già
+obbligatoria per il deploy. Un nuovo contratto richiede che i tre file di
+preparazione, backup e controller siano selezionati una sola volta nel
+gruppo nativo: fallisce prima dell'aggiunta e passa dopo. Il file dei gate
+completo e le regressioni del backup hanno ottenuto 33 casi passati, senza
+skip, fallimenti o errori. Runner, limiti, soglie e controlli richiesti
+restano invariati; viene ampliata la selezione delle prove eseguite.

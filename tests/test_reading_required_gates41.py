@@ -24,6 +24,18 @@ def reading_names():
             for shard in job["strategy"]["matrix"]["shard"]}
 
 
+def test_migration_and_retry_backups_are_executed_in_the_required_native_gate():
+    from tools.run_reading_contracts import NATIVE_CONTRACTS, TEST_FILES
+
+    required = {
+        "tests/test_prepare_reading_controller41.py",
+        "tests/test_prepare_reading_runtime_riprova.py",
+        "tests/test_registro_letture_controller41.py",
+    }
+    assert required <= NATIVE_CONTRACTS
+    assert all(TEST_FILES.count(path) == 1 for path in required)
+
+
 @pytest.mark.parametrize("event", ["push", "pull_request", "workflow_dispatch"])
 def test_every_native_shard_is_required_by_the_deployment_checker(event):
     names = reading_names()

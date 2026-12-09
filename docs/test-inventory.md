@@ -50,7 +50,7 @@ Inventario generato da `scripts/react-migration/generate_app_v2_test_docs.py`. N
 | mailbox-storage | 14 | tests/test_email_mailbox_sql_repository.py, tests/test_email_mailbox_core_schema.py, tests/test_email_sql_client.py, tests/test_email_storage_runtime.py, tests/test_email_storage_errors.py ... |
 | quality-overlay | 9 | tests/test_lex_quality_gates.py, tests/test_performance_budget.py, tests/test_local_signer_ai_cache.py, tests/test_estrazione_parti.py, tests/test_archivio_letture.py ... |
 | react-shell | 1 | tests/test_react_shell.py |
-| reading-native | 41 | tests/test_archivio_letture_controller41.py, tests/test_consegne_controller41.py, tests/test_decorrenze_notifica41.py, tests/test_decorrenze_notifica_runtime41.py, tests/test_decorrenze_qualificazione_http41.py ... |
+| reading-native | 42 | tests/test_archivio_letture_controller41.py, tests/test_consegne_controller41.py, tests/test_decorrenze_notifica41.py, tests/test_decorrenze_notifica_runtime41.py, tests/test_decorrenze_qualificazione_http41.py ... |
 | reading-regressions | 41 | tests/test_archivio_letture_runtime.py, tests/test_archivio_letture_turni.py, tests/test_ci_cd_gates_phase11.py, tests/test_ci_no_regression_contract.py, tests/test_consegna_presidi.py ... |
 | release-readiness | 1 | tests/test_release_readiness.py |
 | signer | 3 | tests/test_local_signer.py, tests/test_build_dist.py, tests/test_visible_signature.py |

@@ -154,6 +154,7 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         REPO_ROOT / "tests/test_prepare_historic_notification_schema.py",
         REPO_ROOT / "tests/test_prepare_local_pec_snapshots.py",
         REPO_ROOT / "tests/test_prepare_reading_controller41.py",
+        REPO_ROOT / "tests/test_prepare_reading_runtime_riprova.py",
         REPO_ROOT / "tests/test_pubblicazioni_letture41.py",
         REPO_ROOT / "tests/test_rag_controller41.py",
         REPO_ROOT / "tests/test_reading_required_gates41.py",

@@ -51,7 +51,12 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
             }]},
         )
         return payload
-    if risposta_certa is not None and not fascicolo_id:
+    # Chi dichiara di assistere la parte che subisce passa dal controllo del lato dell'harness: i calcolatori di chi
+    # agisce non rispondono prima (collaudo in chat del 06/12/2026: al datore di lavoro arrivava il termine del lavoratore).
+    from .lato import difesa_dichiarata
+
+    difesa = difesa_dichiarata(domanda)
+    if risposta_certa is not None and not fascicolo_id and not difesa:
         from lex.calcoli_certi.riconoscimento import titolo_di_calcolo_richiesto
 
         if titolo_di_calcolo_richiesto(domanda) and (risposta := risposta_certa(domanda)):
@@ -112,21 +117,21 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
         if confronto is not None:
             return _payload(domanda, confronto.testo, 0.9, "Confronto tramite il calcolatore del contributo unificato.",
                             confronto.fonti, confronto.tipo)
-    if not fascicolo_id and c.tipo != "redazione":
+    if not fascicolo_id and c.tipo != "redazione" and not difesa:
         from lex.risposte_certe import risposta_termine_opposizione
 
         opposizione = risposta_termine_opposizione(domanda)
         if opposizione:
             return _payload(domanda, opposizione.testo, 0.9, "Termine tratto dall’archivio IUSENTRA.",
                             opposizione.fonti, opposizione.tipo)
-    if not fascicolo_id and c.tipo in {"termine", "calcolo", "parere"}:
+    if not fascicolo_id and c.tipo in {"termine", "calcolo", "parere"} and not difesa:
         from lex.strumenti.calcolatori_mancanti import spiegazione_senza_termine
 
         spiegazione = spiegazione_senza_termine(domanda)
         if spiegazione:
             return _payload(domanda, spiegazione, 0.9, "Regola sul termine tratta dalla norma vigente.",
                             [], "istituto_senza_termine")
-    if risposta_certa is not None and not fascicolo_id and c.tipo in {"termine", "calcolo", "parere", "altro"}:
+    if risposta_certa is not None and not fascicolo_id and c.tipo in {"termine", "calcolo", "parere", "altro"} and not difesa:
         from lex.calcoli_certi import nuovo_calcolo_richiesto
 
         if nuovo_calcolo_richiesto(domanda):
@@ -160,6 +165,9 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
     if esito is None:
         if c.tipo not in {"termine", "norma", "parere", "calcolo"} or risposta_certa is None:
             return None
+        if difesa:
+            # Nessuna regola per la difesa richiesta: la norma dalla rubrica ufficiale, non il calcolatore di chi agisce.
+            return _risposta_da_rubrica(domanda, c)
         testo = risposta_certa(domanda)
         if not testo:
             return _risposta_da_rubrica(domanda, c)

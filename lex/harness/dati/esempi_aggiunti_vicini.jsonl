@@ -211,6 +211,60 @@
 {"testo": "Il cliente è accusato di aver preso un monopattino lasciato in strada, l'ha restituito subito: la cosa è così lieve che il PM potrebbe chiedere di archiviare?", "regola": "pen_tenuita"}
 {"testo": "Ho litigato con la mia vicina, lei mi ha denunciata e ora io sono indagata: non voglio denunciarla a mia volta, voglio solo difendermi.", "regola": "pen_difesa_querelato"}
 {"testo": "Mi hanno contestato il reato e il PM mi ha mandato a casa una condanna con l'ammenda: è un decreto, devo opporlo?", "regola": "pen_opposizione_decreto_penale"}
+{"testo": "Il nostro fornitore ci ha citati in giudizio per la risoluzione del contratto e i danni, ma è stato lui a consegnare in ritardo: assisto la società convenuta, quali difese propongo?", "regola": "con_difesa_inadempimento"}
+{"testo": "Assisto il committente convenuto dall'impresa che chiede il saldo: i lavori non sono mai stati finiti. Posso rifiutare il pagamento opponendo il suo inadempimento?", "regola": "con_difesa_inadempimento"}
+{"testo": "Atto di citazione notificato alla mia cliente per l'adempimento di un contratto di distribuzione: la controparte non ha mai rispettato l'esclusiva. Come imposto la comparsa di risposta?", "regola": "con_difesa_inadempimento"}
+{"testo": "Difendo il compratore convenuto per il pagamento del prezzo di un macchinario consegnato difettoso: posso sollevare l'eccezione dell'art. 1460 c.c.?", "regola": "con_difesa_inadempimento"}
+{"testo": "Siamo stati convenuti in una causa di risoluzione per un ritardo di pochi giorni nel pagamento di una rata: il nostro inadempimento è di scarsa importanza, come lo faccio valere?", "regola": "con_difesa_inadempimento"}
+{"testo": "Assisto la convenuta in un giudizio di risoluzione del contratto di fornitura: l'attrice aveva sospeso le consegne prima del nostro mancato pagamento. Che eccezioni sollevo e in che termine?", "regola": "con_difesa_inadempimento"}
+{"testo": "Il locatore del macchinario ci ha fatto causa per inadempimento, ma il bene non ha mai funzionato: rappresento la società convenuta, come resisto alla domanda?", "regola": "con_difesa_inadempimento"}
+{"testo": "Mia sorella mi ha citato chiedendo la riduzione della donazione dell'appartamento che nostro padre mi fece vent'anni fa: assisto il donatario, come mi difendo?", "regola": "suc_difesa_riduzione"}
+{"testo": "Assisto la nipote beneficiaria del testamento, convenuta dai figli del defunto che agiscono in riduzione: quali difese ho?", "regola": "suc_difesa_riduzione"}
+{"testo": "Il legittimario che ci ha citato non ha accettato l'eredità con beneficio d'inventario e la mia cliente, donataria, non è coerede: posso eccepirlo?", "regola": "suc_difesa_riduzione"}
+{"testo": "Rappresento il donatario convenuto: il fratello che chiede la riduzione ha ricevuto a sua volta denaro e un terreno dal padre. Deve imputarli alla sua quota?", "regola": "suc_difesa_riduzione"}
+{"testo": "Azione di riduzione notificata al mio assistito per una donazione del 1998, il de cuius è morto nel 2012: posso eccepire la prescrizione?", "regola": "suc_difesa_riduzione"}
+{"testo": "Difendo la seconda moglie, erede universale per testamento, citata dai figli di primo letto per lesione di legittima: che eccezioni propongo nella comparsa?", "regola": "suc_difesa_riduzione"}
+{"testo": "Sono stato convenuto in riduzione per una donazione ricevuta prima di quelle fatte agli altri fratelli: la mia va ridotta per ultima?", "regola": "suc_difesa_riduzione"}
+{"testo": "Assisto il Comune al quale è stato notificato un ricorso al TAR contro il diniego di un permesso di costruire: entro quando devo depositare la memoria e i documenti?", "regola": "amm_costituzione_resistente"}
+{"testo": "Rappresento l'azienda sanitaria intimata in un ricorso al TAR contro l'aggiudicazione di una gara: quali termini ho per costituirmi?", "regola": "amm_costituzione_resistente"}
+{"testo": "Difendo la società aggiudicataria, controinteressata nel ricorso al TAR proposto dalla seconda classificata: come e quando mi costituisco?", "regola": "amm_costituzione_resistente"}
+{"testo": "Il ricorso al TAR contro l'ordinanza di demolizione è stato notificato al Comune che assisto: cosa deve produrre l'amministrazione e in che termine?", "regola": "amm_costituzione_resistente"}
+{"testo": "Sono l'avvocato della Regione resistente in un giudizio davanti al TAR sull'autorizzazione ambientale: entro quanti giorni dalla notifica deposito gli atti del procedimento?", "regola": "amm_costituzione_resistente"}
+{"testo": "Rappresento l'università resistente: il ricorso al TAR di un candidato escluso dal concorso contiene anche l'istanza cautelare. Quando mi costituisco?", "regola": "amm_costituzione_resistente"}
+{"testo": "Al Comune mio cliente è arrivato un ricorso al tribunale amministrativo regionale contro la variante urbanistica: termini della costituzione dell'ente?", "regola": "amm_costituzione_resistente"}
+{"testo": "Assisto un automobilista indagato per omicidio stradale: il pedone ha attraversato con il rosso. Questo incide sulla pena?", "regola": "pen_omicidio_stradale"}
+{"testo": "Il mio cliente è imputato ex art. 589-bis c.p. per un incidente mortale: la moto della vittima viaggiava a velocità molto alta, la pena può essere ridotta?", "regola": "pen_omicidio_stradale"}
+{"testo": "Difendo il camionista rinviato a giudizio per omicidio stradale: anche un altro veicolo ha contribuito all'incidente. Come imposto la difesa?", "regola": "pen_omicidio_stradale"}
+{"testo": "Omicidio stradale senza aggravanti contestato al mio assistito: che pena rischia e che peso ha la colpa della persona deceduta?", "regola": "pen_omicidio_stradale"}
+{"testo": "Sono il difensore di un ragazzo indagato per la morte di un ciclista investito di notte senza luci: quali elementi servono per la diminuzione di pena?", "regola": "pen_omicidio_stradale"}
+{"testo": "Imputato di omicidio stradale: la vittima non indossava la cintura di sicurezza. La circostanza rileva per la pena?", "regola": "pen_omicidio_stradale"}
+{"testo": "Difendo una conducente accusata di omicidio stradale dopo un tamponamento a catena: l'evento non dipende solo da lei, cosa prevede la norma?", "regola": "pen_omicidio_stradale"}
+{"testo": "Mia moglie ha depositato il ricorso per il divorzio e chiede un assegno di 900 euro al mese: assisto il marito, cosa devo depositare e quando?", "regola": "fam_difesa_convenuto"}
+{"testo": "Rappresento la madre convenuta nel ricorso del padre per la modifica dell'affidamento dei figli: come mi costituisco?", "regola": "fam_difesa_convenuto"}
+{"testo": "Al mio cliente è stato notificato il ricorso per separazione giudiziale con richiesta di addebito e di mantenimento: come ci difendiamo?", "regola": "fam_difesa_convenuto"}
+{"testo": "Assisto il marito al quale l'ex moglie chiede l'assegno divorzile dopo otto anni di matrimonio: lei lavora e ha una casa di proprietà. Su cosa imposto la difesa?", "regola": "fam_difesa_convenuto"}
+{"testo": "Ho ricevuto il decreto di fissazione dell'udienza nel giudizio di divorzio promosso da mia moglie: entro quando devo costituirmi e con quali documenti?", "regola": "fam_difesa_convenuto"}
+{"testo": "Difendo il padre convenuto nel procedimento per il mantenimento del figlio nato fuori dal matrimonio: quali redditi e documenti devo produrre?", "regola": "fam_difesa_convenuto"}
+{"testo": "La controparte ha chiesto la casa coniugale e un assegno per sé nella separazione: rappresento il coniuge convenuto, quali domande riconvenzionali posso proporre?", "regola": "fam_difesa_convenuto"}
+{"testo": "Il tribunale ha pronunciato il divorzio e ha negato l'assegno alla mia cliente: vogliamo impugnare la sentenza, con che atto e in che termine?", "regola": "fam_appello"}
+{"testo": "Sentenza di separazione con addebito a carico del mio assistito, pubblicata il mese scorso e non notificata: come propongo appello?", "regola": "fam_appello"}
+{"testo": "Voglio appellare la sentenza del tribunale che ha collocato i figli presso la madre e fissato il mantenimento: l'appello si fa con citazione o con ricorso?", "regola": "fam_appello"}
+{"testo": "Appello contro la sentenza di divorzio sul capo dell'assegno divorzile: quali termini ho e dove deposito l'atto?", "regola": "fam_appello"}
+{"testo": "La sentenza che ha deciso sull'affidamento dei minori mi è stata notificata dieci giorni fa: quanto tempo ho per l'appello?", "regola": "fam_appello"}
+{"testo": "Sono l'appellato in un giudizio d'appello contro la sentenza di separazione: entro quando mi costituisco e posso proporre appello incidentale?", "regola": "fam_appello"}
+{"testo": "Il tribunale ha deciso solo lo stato, con sentenza non definitiva di divorzio, e la causa prosegue per gli assegni: devo impugnare subito?", "regola": "fam_appello"}
+{"testo": "Alla prima udienza della separazione il giudice ha fissato un assegno provvisorio di 1.200 euro che il mio cliente non può sostenere: come lo contesto?", "regola": "fam_reclamo_provvedimenti"}
+{"testo": "Ordinanza con i provvedimenti temporanei e urgenti nel divorzio comunicata ieri: posso reclamarla e davanti a chi?", "regola": "fam_reclamo_provvedimenti"}
+{"testo": "In corso di causa il giudice ha collocato i bambini presso il padre modificando l'affidamento: che rimedio ho contro questo provvedimento provvisorio?", "regola": "fam_reclamo_provvedimenti"}
+{"testo": "Voglio impugnare i provvedimenti provvisori sul mantenimento dei figli dati dal giudice della separazione: quanti giorni ho?", "regola": "fam_reclamo_provvedimenti"}
+{"testo": "Il giudice del procedimento sui figli ha sospeso la responsabilità genitoriale della mia assistita con ordinanza: è reclamabile?", "regola": "fam_reclamo_provvedimenti"}
+{"testo": "Reclamo contro l'ordinanza che ha assegnato la casa familiare in via provvisoria nella separazione: termine e giudice competente?", "regola": "fam_reclamo_provvedimenti"}
+{"testo": "Nella causa di divorzio il convenuto si è costituito: entro quando l'attore deposita la memoria di replica prima dell'udienza?", "regola": "fam_memorie_473bis17"}
+{"testo": "Rito della famiglia: quali memorie posso depositare prima della prima udienza e con quali termini?", "regola": "fam_memorie_473bis17"}
+{"testo": "Assisto il convenuto nella separazione giudiziale: dopo la comparsa posso depositare un'altra memoria e fino a quando?", "regola": "fam_memorie_473bis17"}
+{"testo": "Giudizio sull'affidamento dei figli: entro quanti giorni prima dell'udienza indico la prova contraria?", "regola": "fam_memorie_473bis17"}
+{"testo": "Devo modificare le conclusioni e chiedere prove nel procedimento di divorzio: qual è l'ultimo termine prima dell'udienza?", "regola": "fam_memorie_473bis17"}
+{"testo": "Memorie dell'art. 473-bis.17 nella causa di separazione con udienza fissata a marzo: come calcolo le scadenze?", "regola": "fam_memorie_473bis17"}
 {"testo": "La Commissione europea ha inflitto un'ammenda alla società che assisto per un'intesa: come e in che termine impugno la decisione?", "regola": "ue_ricorso_annullamento"}
 {"testo": "Un regolamento di esecuzione della Commissione pubblicato in Gazzetta ufficiale dell'Unione danneggia direttamente la mia cliente: possiamo chiederne l'annullamento?", "regola": "ue_ricorso_annullamento"}
 {"testo": "Decisione dell'Unione che dichiara un aiuto di Stato incompatibile e ne ordina il recupero dalla nostra impresa: termini del ricorso al Tribunale dell'Unione?", "regola": "ue_ricorso_annullamento"}
@@ -231,8 +285,18 @@
 {"testo": "Il termine per opporsi all'ingiunzione di pagamento europea è scaduto perché la notifica è arrivata a un vecchio indirizzo: c'è un rimedio?", "regola": "ue_opposizione_ingiunzione_europea"}
 {"testo": "Decreto ingiuntivo europeo arrivato da un tribunale francese per una fornitura contestata: quanti giorni ho per l'opposizione?", "regola": "ue_opposizione_ingiunzione_europea"}
 {"testo": "Un creditore olandese ha ottenuto contro il mio assistito un'ingiunzione di pagamento europea: termini e forma dell'opposizione?", "regola": "ue_opposizione_ingiunzione_europea"}
+{"testo": "Sentenza di divorzio pubblicata il 03/09/2026 e non notificata: fino a quando posso appellarla?", "regola": "fam_appello"}
+{"testo": "Mi hanno notificato il 20/10/2026 la sentenza di separazione giudiziale: qual è l'ultimo giorno per l'appello?", "regola": "fam_appello"}
+{"testo": "Termine per appellare la sentenza di divorzio che ha respinto la domanda di assegno, notificata il 05/10/2026?", "regola": "fam_appello"}
+{"testo": "Sentenza del tribunale sul mantenimento dei figli notificata ieri: entro quale data deposito l'appello?", "regola": "fam_appello"}
+{"testo": "Divorzio: entro quando si impugna in appello la sentenza di scioglimento del matrimonio, se nessuno la notifica?", "regola": "fam_appello"}
 {"testo": "Decisione della Commissione europea pubblicata nella Gazzetta ufficiale dell'Unione il 02/09/2026: qual è l'ultimo giorno per il ricorso di annullamento?", "regola": "ue_ricorso_annullamento"}
 {"testo": "Atto del Consiglio dell'Unione pubblicato in GUUE il 15/10/2026: entro quale data si propone il ricorso ex art. 263 TFUE?", "regola": "ue_ricorso_annullamento"}
 {"testo": "Entro quando si impugna davanti al Tribunale dell'Unione una decisione della Commissione notificata all'impresa il 07/10/2026?", "regola": "ue_ricorso_annullamento"}
 {"testo": "Termine del ricorso di annullamento contro un regolamento della Commissione pubblicato nella Gazzetta ufficiale dell'Unione europea?", "regola": "ue_ricorso_annullamento"}
 {"testo": "Decisione di un'istituzione dell'Unione europea pubblicata in GUUE: come calcolo la scadenza del ricorso al giudice dell'Unione?", "regola": "ue_ricorso_annullamento"}
+{"testo": "Sentenza del tribunale su una compravendita pubblicata il 03/09/2026 e non notificata: fino a quando posso appellarla?", "regola": "civ_appello"}
+{"testo": "Sentenza civile del Tribunale di Verona depositata il 18/09/2026, nessuna notifica: qual è l'ultimo giorno per l'appello?", "regola": "civ_appello"}
+{"testo": "Il Tribunale di Lecce ha pubblicato la sentenza sul risarcimento il 06/10/2026 e la controparte non l'ha notificata: entro quale data propongo appello?", "regola": "civ_appello"}
+{"testo": "Sentenza del giudice di pace notificata il 20/10/2026 in una causa di pagamento: termine per l'appello?", "regola": "civ_appello"}
+{"testo": "Entro quando si appella una sentenza civile del tribunale mai notificata, pubblicata il 14/09/2026?", "regola": "civ_appello"}

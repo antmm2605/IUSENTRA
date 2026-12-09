@@ -250,6 +250,13 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
         scelte = [f"{base} (strumento: {v.nome})" for v in proposte[:4]]
         return RispostaHarness(testo_chiarimento_strumento(scelte, [v.nome for v in proposte[:4]]), "chiarimento",
                                "chiarimento_strumento", 1.0, registro={"rule": "chiarimento_strumento", "scelte": scelte})
+    if not indicata:
+        # Controllo finale del lato, per qualunque strada sia stata scelta la regola: lo strumento di chi agisce non va
+        # a chi subisce (convenuto, resistente, datore, amministrazione, donatario, imputato) e viceversa.
+        regola, lato_opposto = _regola_del_lato_scritto(regola, c, f)
+        if regola is None:
+            return RispostaHarness(testo_lato_opposto(_nome_regola(lato_opposto)), "chiarimento", "chiarimento_lato_opposto",
+                                   1.0, registro={"rule": "chiarimento_lato_opposto", "strumento_escluso": lato_opposto})
     from .lato import scelte_sul_lato
 
     scelte_lato = (scelte_sul_lato(domanda, regola[0]) if c.tipo in {"parere", "termine"} and not indicata else None)
@@ -315,6 +322,46 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
                            {**registro(c, f, analisi, esito),
                             **({"0_scelta_strumento": {"fonte": scelta.fonte, "confidenza": scelta.confidenza}}
                                if dal_classificatore else {})})
+
+
+def testo_lato_opposto(nome: str) -> str:
+    return ("**Serve una precisazione**\n"
+            f"- Lo strumento che riconosco dai fatti («{nome}») è quello della parte che propone l'azione, ma dalla domanda "
+            "risulta che assisti la parte contro cui è proposta. Non ti do lo strumento della controparte.\n"
+            "- Per la difesa mi servono: l'atto ricevuto (citazione, ricorso, decreto, avviso), la data di notificazione, il "
+            "giudice e la data dell'udienza, e che cosa la controparte chiede. Con questi dati indico come e entro quando "
+            "costituirsi e quali eccezioni valutare, con le norme vigenti.")
+
+
+def _regola_del_lato_scritto(regola, c: Comprensione, f):
+    """Se la regola scelta è lo strumento del lato opposto a quello scritto nel testo, la regola di difesa della stessa
+    famiglia processuale: quella che si riconosce dai fatti, altrimenti quella del rito. Senza una regola di difesa
+    restituisce (None, nome dello strumento escluso): Lex lo dichiara e chiede i dati, non risponde con lo strumento
+    della controparte."""
+    from .fattispecie import REGOLE
+    from .lato import DIFESA_DEL_RITO, FAMIGLIE, PASSIVO, RUOLI, difese_del_processo, processo, strumento_della_controparte
+
+    if not strumento_della_controparte(regola[0], f.testo):
+        return regola, ""
+    fam = processo(regola[0])
+    if fam is not None and fam[0] in FAMIGLIE and fam[0] not in RUOLI:
+        # Decreto ingiuntivo, precetto, pignoramento, sfratto: il lato è già deciso dalle regole, con le loro eccezioni
+        # (il debitore che chiede i limiti del pignoramento di stipendio o pensione riceve l'art. 545 c.p.c.).
+        return regola, ""
+    if fam is None or fam[1] == PASSIVO:
+        # Regola di difesa riconosciuta per chi dichiara di agire: resta alla scelta delle regole (i segnali della difesa
+        # sono già scritti nel testo); il controllo protegge il verso pericoloso, chi subisce.
+        return regola, ""
+    per_nome = {r[0]: r for r in REGOLE}
+    candidate = [(per_nome[n], per_nome[n][1](c, f)) for n in difese_del_processo(regola[0]) if n in per_nome]
+    riconosciute = [(r, punti) for r, punti in candidate if punti > 0]
+    if riconosciute:
+        return max(riconosciute, key=lambda rp: rp[1])[0], regola[0]
+    del_rito = per_nome.get(DIFESA_DEL_RITO.get(fam[0], ""))
+    if del_rito is not None and fam[0] in {"civile", "lavoro_rito", "lavoro"}:
+        # La difesa del rito vale per ogni domanda di quel rito (comparsa di risposta, memoria dell'art. 416 c.p.c.).
+        return del_rito, regola[0]
+    return None, regola[0]
 
 
 def _scheda_istituto(regola: str) -> dict[str, Any] | None:

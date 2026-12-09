@@ -2,6 +2,147 @@
  "formato": "regola, materia, nome, lato, sinonimi, situazioni",
  "regole": [
   {
+   "regola": "suc_difesa_riduzione",
+   "materia": "successioni — difesa del convenuto",
+   "nome": "difesa del donatario o del beneficiario convenuto nell'azione di riduzione",
+   "lato": "passivo",
+   "sinonimi": [
+    "difesa del donatario",
+    "convenuto in riduzione",
+    "eccezioni all'azione di riduzione",
+    "imputazione ex se",
+    "difesa del beneficiario del testamento"
+   ],
+   "situazioni": [
+    "mio fratello mi ha citato per ridurre la donazione che mi fece nostro padre",
+    "assisto il donatario convenuto da un legittimario",
+    "gli altri eredi vogliono indietro la casa che la mamma mi ha donato"
+   ]
+  },
+  {
+   "regola": "con_difesa_inadempimento",
+   "materia": "contratti — difesa del convenuto",
+   "nome": "difesa del convenuto nell'azione di risoluzione o di adempimento (eccezione di inadempimento)",
+   "lato": "passivo",
+   "sinonimi": [
+    "eccezione di inadempimento",
+    "difesa del convenuto nella risoluzione",
+    "art. 1460",
+    "inadimplenti non est adimplendum",
+    "comparsa contro la domanda di risoluzione"
+   ],
+   "situazioni": [
+    "mi hanno citato per la risoluzione del contratto ma è la controparte che non ha adempiuto",
+    "assisto il convenuto in una causa di inadempimento contrattuale",
+    "il fornitore ci fa causa ma la merce era difettosa e non abbiamo pagato per questo"
+   ]
+  },
+  {
+   "regola": "amm_costituzione_resistente",
+   "materia": "amministrativo — difesa dell'amministrazione o del controinteressato",
+   "nome": "costituzione dell'amministrazione resistente o del controinteressato davanti al TAR (art. 46 c.p.a.)",
+   "lato": "passivo",
+   "sinonimi": [
+    "costituzione dell'amministrazione resistente",
+    "difesa del Comune al TAR",
+    "memoria dell'ente resistente",
+    "controinteressato",
+    "art. 46 c.p.a."
+   ],
+   "situazioni": [
+    "rappresento il Comune in un ricorso al TAR appena notificato",
+    "difendo l'ente contro il ricorso di un'impresa esclusa dalla gara",
+    "sono il controinteressato in un ricorso al TAR: entro quando mi costituisco"
+   ]
+  },
+  {
+   "regola": "pen_omicidio_stradale",
+   "materia": "penale — difesa dell'imputato",
+   "nome": "difesa nell'omicidio stradale: pena e concorso di colpa della vittima (art. 589-bis c.p.)",
+   "lato": "passivo",
+   "sinonimi": [
+    "omicidio stradale",
+    "art. 589-bis",
+    "concorso di colpa della vittima",
+    "difesa del conducente"
+   ],
+   "situazioni": [
+    "difendo un automobilista imputato per un incidente mortale",
+    "il pedone attraversava fuori dalle strisce: la pena del conducente si riduce?",
+    "il mio cliente è indagato per omicidio stradale"
+   ]
+  },
+  {
+   "regola": "fam_difesa_convenuto",
+   "materia": "famiglia — difesa del convenuto",
+   "nome": "difesa del coniuge o del genitore convenuto nel rito della famiglia (art. 473-bis.16 c.p.c.)",
+   "lato": "passivo",
+   "sinonimi": [
+    "difesa del coniuge convenuto",
+    "comparsa di risposta nel divorzio",
+    "opposizione all'assegno divorzile",
+    "difesa nella separazione",
+    "art. 473-bis.16"
+   ],
+   "situazioni": [
+    "mia moglie ha chiesto il divorzio e un assegno: come mi difendo",
+    "rappresento il marito a cui viene chiesto il mantenimento",
+    "ho ricevuto il ricorso per separazione con addebito"
+   ]
+  },
+  {
+   "regola": "fam_reclamo_provvedimenti",
+   "materia": "famiglia",
+   "nome": "reclamo dei provvedimenti temporanei e urgenti nel rito della famiglia (art. 473-bis.24 c.p.c.)",
+   "lato": null,
+   "sinonimi": [
+    "reclamo dei provvedimenti temporanei",
+    "reclamo dell'ordinanza presidenziale",
+    "art. 473-bis.24",
+    "reclamo alla corte d'appello nella separazione"
+   ],
+   "situazioni": [
+    "alla prima udienza il giudice ha fissato un assegno provvisorio che non posso pagare",
+    "voglio contestare i provvedimenti provvisori sui figli",
+    "il giudice ha cambiato il collocamento dei bambini in corso di causa"
+   ]
+  },
+  {
+   "regola": "fam_appello",
+   "materia": "famiglia",
+   "nome": "appello nel rito della famiglia (art. 473-bis.30 c.p.c.)",
+   "lato": null,
+   "sinonimi": [
+    "appello della sentenza di divorzio",
+    "appello della sentenza di separazione",
+    "appello in materia di famiglia",
+    "ricorso in appello art. 473-bis.30",
+    "impugnare la sentenza sull'affidamento"
+   ],
+   "situazioni": [
+    "la sentenza di divorzio mi dà un assegno troppo basso: voglio fare appello",
+    "il tribunale ha affidato i figli all'altro genitore, impugno la sentenza",
+    "entro quando appello la sentenza di separazione"
+   ]
+  },
+  {
+   "regola": "fam_memorie_473bis17",
+   "materia": "famiglia",
+   "nome": "memorie prima dell'udienza nel rito della famiglia (art. 473-bis.17 c.p.c.)",
+   "lato": null,
+   "sinonimi": [
+    "memorie nel rito della famiglia",
+    "ulteriori difese",
+    "art. 473-bis.17",
+    "memorie prima dell'udienza di separazione"
+   ],
+   "situazioni": [
+    "entro quando deposito le memorie nella causa di divorzio",
+    "quali termini ho prima dell'udienza nel giudizio sui figli",
+    "il convenuto ha depositato la comparsa nel divorzio: quando replico"
+   ]
+  },
+  {
    "regola": "pi_carta_docente",
    "materia": "pubblico impiego",
    "nome": "carta del docente",

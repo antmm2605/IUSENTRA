@@ -206,6 +206,165 @@ def famiglia(regola: str) -> tuple[str, str] | None:
     return _FAMIGLIA_DI.get(regola)
 
 
+# ------------------------------------------------------------------------------------------------------------------
+# Lato in ogni processo a due parti (collaudo in chat del 06/12/2026).
+#
+# Le nove famiglie di sopra coprono gli strumenti in cui lo stesso oggetto ha due rimedi. Ma ogni azione ha una parte che
+# la propone e una che la subisce: il convenuto in un'azione di risoluzione, il coniuge a cui è chiesto l'assegno, il
+# donatario convenuto in riduzione, il Comune resistente al TAR, l'imputato non devono ricevere lo strumento della
+# controparte. Qui ogni regola «di chi agisce» sta in una famiglia processuale con la regola di difesa di quel rito; il
+# lato si legge solo da formule scritte del processo (convenuto, resistente, imputato, «mi costituisco», «eccepisco»):
+# «ho ricevuto il diniego» è ancora chi deve agire.
+PROCESSI: dict[str, dict[str, tuple[str, ...]]] = {
+    # Rito ordinario di cognizione: difesa con comparsa di risposta (artt. 166 e 167 c.p.c.).
+    "civile": {ATTIVO: ("civ_citazione", "con_risoluzione", "con_risarcimento_inadempimento", "con_annullamento", "con_nullita",
+                        "con_rescissione", "con_esecuzione_2932", "con_recesso", "caparra_confirmatoria", "recesso_contratto",
+                        "diffida_1454", "vizi_appalto", "rc_responsabilita_sanitaria", "rc_cose_in_custodia", "rc_diffamazione",
+                        "rc_attivita_pericolose", "suc_riduzione", "suc_petizione_eredita", "suc_divisione", "dr_negatoria",
+                        "dr_confessoria", "dr_usucapione", "dr_regolamento_confini", "soc_impugnazione_delibere",
+                        "soc_responsabilita_amministratori", "ban_usura", "ban_anatocismo", "pos_reintegrazione",
+                        "pos_manutenzione", "pos_nuova_opera_danno_temuto", "cau_700", "cau_sequestro",
+                        "sequestro_conservativo", "sequestro_ante_causam", "rito_semplificato", "lite_condominio",
+                        "consumatore", "cons_clausole_vessatorie", "cons_pratiche_scorrette"),
+               PASSIVO: ("con_difesa_inadempimento", "suc_difesa_riduzione", "comparsa_risposta")},
+    # Rito unificato delle persone, dei minorenni e delle famiglie: comparsa del convenuto (art. 473-bis.16 c.p.c.).
+    "famiglia": {ATTIVO: ("separazione_giudiziale", "fam_separazione", "fam_divorzio_immediato", "divorzio_tempi",
+                          "fam_mantenimento", "modifica_condizioni", "fam_modifica_condizioni", "fam_affidamento_figli",
+                          "figlio_maggiorenne"),
+                 PASSIVO: ("fam_difesa_convenuto",)},
+    # Rito del lavoro per il pubblico impiego e le altre azioni del lavoratore: memoria dell'art. 416 c.p.c.
+    "lavoro_rito": {ATTIVO: ("ricorso_dipendente_pubblico", "pi_carta_docente", "pi_abuso_termine", "pi_ricostruzione_carriera",
+                             "pi_differenze_retributive", "lav_decreto_ingiuntivo", "lav_conciliazione_rinunce"),
+                    PASSIVO: ("difesa_datore_lavoro",)},
+    # Processo amministrativo: costituzione delle parti intimate (art. 46 c.p.a.).
+    "amministrativo": {ATTIVO: ("ricorso_tar", "appalti_120", "accesso_atti", "silenzio", "motivi_aggiunti", "amm_sospensiva",
+                                "ottemperanza", "permesso_soggiorno", "ricorso_straordinario"),
+                       PASSIVO: ("amm_costituzione_resistente",)},
+    # Processo penale: gli strumenti della persona offesa non sono quelli dell'indagato o dell'imputato.
+    "penale": {ATTIVO: ("pen_parte_civile", "pen_querela", "termine_querela", "pen_opposizione_archiviazione"),
+               PASSIVO: ("pen_omicidio_stradale", "pen_difesa_querelato", "pen_riesame", "pen_messa_alla_prova",
+                         "pen_patteggiamento", "pen_abbreviato", "pen_oblazione", "pen_tenuita", "pen_condotte_riparatorie",
+                         "pen_opposizione_decreto_penale")},
+    # Previdenza e tributario: chi agisce è il privato; l'ente resistente non ha una regola di difesa (si dichiara).
+    "previdenza": {ATTIVO: ("prev_atp_obbligatorio", "prev_ricorso_amministrativo", "prev_ricorso_giudiziale"), PASSIVO: ()},
+    "tributario": {ATTIVO: ("ricorso_tributario", "sospensione_tributaria", "reclamo_mediazione_tributaria"), PASSIVO: ()},
+}
+_PROCESSO_DI = {r: (fam, lato) for fam, lati in PROCESSI.items() for lato, regole in lati.items() for r in regole}
+# Le famiglie a ruoli hanno già la loro difesa: valgono anche per il controllo finale del lato.
+DIFESA_DEL_RITO = {"civile": "comparsa_risposta", "famiglia": "fam_difesa_convenuto", "lavoro_rito": "difesa_datore_lavoro",
+                   "amministrativo": "amm_costituzione_resistente", "lavoro": "difesa_datore_lavoro",
+                   "condominio": "difesa_condominio", "sinistro": "sinistro_responsabile", "garanzia": "garanzia_venditore",
+                   "canone": "locatore_canone_nero"}
+
+_ASSISTE = r"(?:assisto|assistiamo|rappresento|rappresentiamo|difendo|difendiamo|tutelo|seguo|patrocino)"
+_ART = r"(?:il |la |lo |l |i |gli |le |un |una |uno )?(?:mio |mia |nostro |nostra |miei |nostri )?"
+# Parole del processo che dicono, da sole, che la parte assistita è quella contro cui l'azione è proposta.
+_SUBISCE_IL_PROCESSO = (
+    _ASSISTE + r" " + _ART + r"(?:[a-z]+ ){0,3}?(?:convenut|resistent|intimat|appellat|controricorrent|controinteressat|"
+    r"chiamat\w* in causa|chiamat\w* in giudizio)|"
+    r"\b(?:sono|siamo|e|era|risulta) (?:il |la |i |stat[oaie] )?(?:convenut|resistent|citat\w* in giudizio|chiamat\w* in causa)|"
+    r"\bcome (?:convenut|resistent|intimat|appellat)|\bparte (?:convenuta|resistente|intimata|appellata)|"
+    r"(?:mi|ci|gli|le) (?:e stat[oa]|hanno|ha) notificat\w* (?:un |una |l |il |la )?(?:atto di citazione|citazione|ricorso)|"
+    r"(?:citazione|ricorso)[^.]{0,40}notificat\w* (?:a me|a noi|al(?:la|lo|l)? (?:mi[oa] |nostr[oa] )?(?:client|assistit|societa|ente|"
+    r"comune)\w*)|(?:per )?oppor(?:mi|ci|si) (?:alla domanda|alla richiesta|al ricorso) (?:dell |della |del |di )?(?:attor|attric|"
+    r"ricorrent|controparte|legittimari|mogli|marit|ex )|come (?:mi|ci) (?:difendo|difendiamo) (?:in giudizio|dalla domanda|dal ricorso|"
+    r"dalla citazione)|come (?:eccepisco|eccepiamo|resisto|resistiamo)|(?:quali|che) eccezioni (?:posso|possiamo|devo|"
+    r"dobbiamo|sollev)|entro quando (?:mi|ci) (?:costituisco|costituiamo)(?! (?:come )?parte civile)|"
+    r"(?:devo|dobbiamo|voglio) costituir(?:mi|ci)(?! (?:come )?parte civile)|"
+    r"comparsa di (?:costituzione|risposta)|memoria difensiva|\bin (?:mia|nostra|sua) difesa\b|strategia difensiva")
+_AGISCE_NEL_PROCESSO = (
+    _ASSISTE + r" " + _ART + r"(?:[a-z]+ ){0,2}?(?:attor[ei]\b|attric|ricorrent|appellant|istant|legittimari\w* (?:les|pretermess)|"
+    r"persona offesa|parte civile|danneggiat)|\b(?:sono|siamo) (?:l |il |la |i |gli )?(?:attor[ei]\b|attric|ricorrent|appellant)|"
+    r"(?:voglio|vogliamo|vorrei|devo|dobbiamo|intendo|intendiamo) (?:fare causa|citare|agire in giudizio|proporre (?:ricorso|"
+    r"la domanda|l azione)|impugnare|chiedere (?:la risoluzione|la riduzione|il divorzio|la separazione|l assegno))")
+# Ruoli propri di ciascun processo: (chi agisce, chi subisce), dopo «assisto/rappresento/difendo» o in prima persona.
+_RUOLI_PROCESSO: dict[str, tuple[str, str]] = {
+    "civile": (r"legittimari|creditor|compratore che|acquirente che",
+               r"donatari\w* convenut|beneficiari\w* convenut|ered\w* convenut|venditor\w* convenut|debitor\w* convenut"),
+    "famiglia": (
+        r"(?:la moglie|il marito|il coniuge|la madre|il padre) che (?:chiede|vuole chiedere|vuole ottenere)|"
+        r"(?:voglio|vuole|vogliamo) (?:chiedere|ottenere) (?:l assegno|il mantenimento|il divorzio|la separazione|l affidamento)",
+        r"\ba cui (?:la moglie|il marito|l ex|la ex|il coniuge|l altro genitore|la madre|il padre)[^.]{0,30}(?:chiede|ha chiesto|"
+        r"pretende)|(?:la moglie|il marito|l ex moglie|l ex marito|il coniuge|l altro genitore|la madre|il padre|la controparte)"
+        r"[^.]{0,40}(?:mi|ci|gli|le) (?:chiede|ha chiesto|pretende|ha notificato|ha depositato)|ha ricevuto il ricorso (?:per|di) "
+        r"(?:separazione|divorzio|modifica)|(?:ricorso|domanda) (?:per|di) (?:separazione|divorzio|modifica)[^.]{0,40}"
+        r"(?:della moglie|del marito|dell ex|della controparte|dell altro coniuge)"),
+    "lavoro_rito": (r"lavorat|dipendent|docent|insegnant|impiegat",
+                    r"dator|datric|aziend|amministrazione (?:convenuta|resistente|scolastica)|ministero|ente (?:convenuto|"
+                    r"resistente)|societa (?:convenuta|resistente)"),
+    "amministrativo": (r"ricorrent|privato che|impresa (?:esclusa|ricorrente)|cittadin\w* che",
+                       r"(?:comune|provincia|regione|ministero|ente|amministrazione|asl|azienda sanitaria|universita|"
+                       r"stazione appaltante|prefettura|questura|agenzia)(?: [a-z]+){0,3}? (?:resistent|intimat|convenut)|"
+                       r"controinteressat|aggiudicatari\w* (?:controinteressat|intimat)"),
+    "penale": (r"persona offesa|parte civile|vittima|querelant|danneggiat\w* dal reato",
+               r"imputat|indagat|accusat|arrestat|querelat|condannat"),
+    "previdenza": (r"assicurat|pensionat|invalid|lavorat", r"\binps\b|\binail\b|ente previdenziale"),
+    "tributario": (r"contribuent", r"agenzia delle entrate|ufficio|ente impositore|comune"),
+}
+# L'amministrazione o l'ente assistito e detto resistente: «rappresento il Comune resistente», «difendo l'imputato».
+_RUOLO_ASSISTITO = re.compile(_ASSISTE + r" " + _ART + r"((?:[a-z]+ ?){1,5})")
+
+
+def processo(regola: str) -> tuple[str, str] | None:
+    """La famiglia processuale della regola e il suo lato; le nove famiglie storiche valgono anche qui."""
+    return _PROCESSO_DI.get(regola) or _FAMIGLIA_DI.get(regola)
+
+
+def lato_nel_processo(testo: str, fam: str) -> str | None:
+    """Lato scritto nel testo per una famiglia processuale: solo formule del processo e ruoli dichiarati; se il testo
+    dice entrambe le cose, o nessuna, il lato non è scritto."""
+    if fam in FAMIGLIE:
+        return lato_della_parte(testo, fam)
+    t = piano(testo)
+    ruoli = _RUOLI_PROCESSO.get(fam, (r"$^", r"$^"))
+    dichiarati = {x for m in _RUOLO_ASSISTITO.finditer(t) if (x := _ruolo(m.group(1), *ruoli)) is not None}
+    if len(dichiarati) == 1:
+        return next(iter(dichiarati))
+    attivo = re.search(_AGISCE_NEL_PROCESSO, t) is not None or re.search(ruoli[0], t) is not None and fam == "famiglia"
+    passivo = re.search(_SUBISCE_IL_PROCESSO, t) is not None or (fam in {"famiglia", "civile", "amministrativo"}
+                                                                and re.search(ruoli[1], t) is not None)
+    if passivo and not attivo:
+        return PASSIVO
+    if attivo and not passivo:
+        return ATTIVO
+    return None
+
+
+def strumento_della_controparte(regola: str, testo: str) -> bool:
+    """La regola è lo strumento di un lato del processo e il testo scrive il lato opposto."""
+    fam = processo(regola)
+    if fam is None:
+        return False
+    lato = lato_nel_processo(testo, fam[0])
+    return lato is not None and lato != fam[1]
+
+
+def difese_del_processo(regola: str) -> tuple[str, ...]:
+    """Le regole di chi subisce nella famiglia processuale della regola (prima le specifiche, poi quella del rito)."""
+    fam = processo(regola)
+    if fam is None:
+        return ()
+    nomi = (PROCESSI.get(fam[0]) or FAMIGLIE[fam[0]])[PASSIVO]
+    rito = DIFESA_DEL_RITO.get(fam[0])
+    return tuple(dict.fromkeys([*nomi, *([rito] if rito else [])]))
+
+
+def subisce_il_processo(testo: str, fam: str) -> bool:
+    return lato_nel_processo(testo, fam) == PASSIVO
+
+
+_CALCOLO_ESPLICITO = re.compile(r"^\s*(?:calcola\w*|simula\w*|quanto fa|quanto fanno|fammi il (?:calcolo|conto))\b")
+
+
+def difesa_dichiarata(testo: str) -> bool:
+    """Chi scrive dichiara di assistere la parte che subisce (datore convenuto, amministrazione resistente, convenuto,
+    imputato, condominio, venditore, responsabile) e non chiede un conteggio esplicito: i calcolatori dei termini di chi
+    agisce (impugnazione del licenziamento, termine per ricorrere) non devono rispondere prima del controllo del lato."""
+    if _CALCOLO_ESPLICITO.search(piano(testo)):
+        return False
+    return any(lato_nel_processo(testo, fam) == PASSIVO for fam in (*RUOLI, *PROCESSI))
+
+
 def regole_del_lato(fam: str, lato: str) -> tuple[str, ...]:
     return FAMIGLIE[fam][lato]
 

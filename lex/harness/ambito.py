@@ -160,12 +160,22 @@ _VERBI_DELL_ACCUSA = re.compile(r"^(?:denunciat|querelat|accusat|fermat|beccat|a
 _PROCESSO_ALTRUI = re.compile(r"\bimputat|\bindagat|processo|udienza|procura|\bpm\b|giudice penale")
 
 
+# Chi scrive dichiara di assistere l'accusato: «difendo l'imputato», «assisto il conducente indagato».
+_DIFENSORE_DELL_ACCUSATO = re.compile(
+    r"\b(?:difendo|difendiamo|assisto|assistiamo|rappresento|tutelo) (?:il |la |lo |l |un |una |i |gli )?(?:mio |mia )?"
+    r"(?:[a-z]+ ){0,3}?(?:imputat|indagat|accusat\w* di|arrestat|querelat[oa]\b|condannat)")
+
+
 def si_presenta_vittima(testo: str) -> bool:
     """Chi scrive (o il cliente) è vittima, danneggiato o persona offesa: il lato della difesa non prevale, anche se il
     testo nomina l'imputato o l'indagato, salvo un'accusa rivolta a chi scrive."""
     if accusato_in_prima_persona(testo):
         return False
     t = piano(testo)
+    if _DIFENSORE_DELL_ACCUSATO.search(t):
+        # «Difendo il conducente imputato: il concorso di colpa della vittima riduce la pena?»: la vittima è un terzo,
+        # chi scrive assiste l'accusato (collaudo in chat del 06/12/2026).
+        return False
     if _VITTIMA.search(t) or _QUERELANTE.search(t):
         return True
     if _PROCESSO_ALTRUI.search(t):

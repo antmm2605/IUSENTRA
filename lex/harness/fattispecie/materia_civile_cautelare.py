@@ -13,6 +13,7 @@ from datetime import date
 
 from ..norme import piano
 from ..termini import calcolo_termine, data_breve
+from .materia_famiglia_rito import FAMIGLIA as _FAMIGLIA
 from .schede import R, Scadenza, Scheda, p
 
 _NON_CIVILE = r"lavorator|\blavoro\b|licenzia|contro la condanna|sentenza di condanna|per saltum|condannat\w* (?:penal|per )|penal|imputat|reato|reclusion|\bindagat|pubblico ministero|custodia cautelare|\bassolt|tributar|\btar\b|amministrativ|cartella|agenzia delle entrate|\binps\b"
@@ -107,7 +108,7 @@ def _scadenze_memorie(a, _c, f):
 MEMORIE = Scheda(
     regola="civ_memorie_171ter", materia="civile ordinario", nome="memorie integrative (art. 171-ter c.p.c.)",
     segnali=(r"171-?ter|memorie integrative|prima memoria|seconda memoria|terza memoria|tre memorie",),
-    esclusi=(_NON_CIVILE,), punteggio=6,
+    esclusi=(_NON_CIVILE, _FAMIGLIA), punteggio=6,    # rito della famiglia: memorie dell'art. 473-bis.17 (fam_memorie_473bis17)
     # Il calcolo delle date delle memorie resta al calcolatore dei termini (motori certi).
     tipi=frozenset({"parere", "redazione", "termine"}),
     capito="Termini e contenuto delle tre memorie integrative del rito ordinario.",
@@ -130,7 +131,10 @@ APPELLO = Scheda(
              r"sentenz|tribunale|giudice di pace|corte|motivi|inammissibil|atto di appello"),
     esclusi=(_NON_CIVILE, r"cassazion|revocazion|passat\w* in giudicato|passaggio in giudicato|non era parte|opposizione di terzo|"
              r"delibera|licenziament|verbale|multa|ordinanza|decreto ingiuntiv|lodo|testament",
-             r"\blavoro\b|lavorator|licenzia|retribu|giudice del lavoro"),
+             r"\blavoro\b|lavorator|licenzia|retribu|giudice del lavoro",
+             # Rito delle persone, dei minorenni e delle famiglie: l'appello si propone con ricorso (art. 473-bis.30
+             # c.p.c.), non con citazione: risponde fam_appello (collaudo in chat del 06/12/2026).
+             _FAMIGLIA),
     punteggio=4,
     capito="Impugnazione con appello di una sentenza civile di primo grado.",
     rimedio="atto di citazione in appello con motivi specifici per capo",
@@ -145,14 +149,28 @@ APPELLO = Scheda(
     ],
     termini=[p("Termine breve: trenta giorni dalla notificazione della sentenza; senza notificazione, sei mesi dalla "
                "pubblicazione.", R("cpc:325", "e' di trenta giorni"), R("cpc:326", "decorrono dalla notificazione della sentenza"),
-               R("cpc:327", "dalla pubblicazione della sentenza")), _FERIALE],
+               R("cpc:327", "dalla pubblicazione della sentenza")),
+             # Il termine a comparire in appello è nell'art. 342, secondo comma (novanta giorni), non nell'art. 163-bis
+             # (centoventi, primo grado): affermazione con la sua norma, non più una riga libera fra le cose da fare.
+             p("Termine a comparire in appello: fra il giorno della citazione e la prima udienza di trattazione devono "
+               "intercorrere termini liberi non minori di novanta giorni (centocinquanta se la notificazione è all'estero); "
+               "non valgono i centoventi giorni del primo grado.",
+               R("cpc:342", "termini liberi non minori di novanta giorni"),
+               R("cpc:163bis", "termini liberi non minori di centoventi giorni")),
+             p("L'appellato si costituisce almeno venti giorni prima dell'udienza indicata nella citazione; nella stessa "
+               "comparsa propone, a pena di decadenza, l'appello incidentale.",
+               R("cpc:347", "almeno venti giorni prima dell'udienza indicata nell'atto di citazione"),
+               R("cpc:343", "a pena di decadenza, nella comparsa di risposta")), _FERIALE],
     scadenze=[Scadenza("appello entro", 30, "giorni", _NOTIFICA, (R("cpc:325", "e' di trenta giorni"),), modello="CIV_APPELLO_BREVE"),
               Scadenza("appello (termine lungo) entro", 6, "mesi", _PUBBLICAZIONE, (R("cpc:327", "dalla pubblicazione della sentenza"),),
                        modello="CIV_APPELLO_LUNGO")],
-    avvertenze=["Nel rito del lavoro l'appello si propone con ricorso entro trenta giorni senza sospensione feriale (art. 434 c.p.c.)."],
+    avvertenze=[p("Nel rito del lavoro l'appello si propone con ricorso, da depositare entro trenta giorni dalla "
+                  "notificazione della sentenza.", R("cpc:434", "entro trenta giorni dalla notificazione della sentenza")),
+                p("Nel rito delle persone, dei minorenni e delle famiglie (separazione, divorzio, figli) l'appello si propone "
+                  "con ricorso.", R("cpc:473bis30", "L'appello si propone con ricorso"))],
     cosa_fare=["Verificare data di pubblicazione e di notificazione della sentenza.",
                "Individuare i capi da impugnare e per ciascuno le censure in fatto e in diritto.",
-               "Termine a comparire in appello: novanta giorni liberi."],
+               "Fissare l'udienza nella citazione rispettando il termine a comparire dell'appello."],
     dati=["sentenza, data di pubblicazione e di notificazione", "capi impugnati", "rito (ordinario, lavoro, locazione)"],
 )
 
@@ -334,7 +352,9 @@ ISTRUZIONE_PREVENTIVA = Scheda(
 RECLAMO_CAUTELARE = Scheda(
     regola="cau_reclamo", materia="cautelare e urgenza", nome="reclamo cautelare (art. 669-terdecies)",
     segnali=(r"reclam", r"cautelar|(?:\b(?:art\w*\.?|ex)\s*700\b|\b700\s*(?:c\.?\s?p\.?\s?c\b|c\.?\s?p\.?\s?p\b|c\.?\s?c\b|c\.?\s?p\b|cpc\b|cpp\b))|sequestr|ordinanza|urgenza|possessori|669"),
-    esclusi=(_NON_CIVILE, r"garante|consumator|condomin|reclamo (?:al|alla) (?:banca|compagnia)"), punteggio=6,
+    # I provvedimenti temporanei e urgenti del rito della famiglia hanno il loro reclamo (dieci giorni, corte d'appello:
+    # art. 473-bis.24 c.p.c., fam_reclamo_provvedimenti), non quello dell'art. 669-terdecies.
+    esclusi=(_NON_CIVILE, r"garante|consumator|condomin|reclamo (?:al|alla) (?:banca|compagnia)", _FAMIGLIA), punteggio=6,
     capito="Impugnazione dell'ordinanza che ha concesso o negato una misura cautelare.",
     rimedio="reclamo al collegio del tribunale (o ad altra sezione della corte d'appello)",
     conclusione=[

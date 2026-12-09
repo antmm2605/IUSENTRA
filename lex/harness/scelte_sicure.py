@@ -90,7 +90,10 @@ def fuori_lato(regola: str, testo: str) -> bool:
 
     fam = famiglia(regola)
     if not fam:
-        return False
+        # Ogni altro processo a due parti (convenuto, resistente, imputato): lato.PROCESSI.
+        from .lato import strumento_della_controparte
+
+        return strumento_della_controparte(regola, testo)
     lato = lato_della_parte(testo, fam[0])
     return lato is not None and lato != fam[1]
 

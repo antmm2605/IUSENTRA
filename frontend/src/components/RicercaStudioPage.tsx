@@ -79,9 +79,10 @@ const suggestions = ['N.RG 139/2023', 'fattura proforma', 'deposito memoria', 'P
 
 type RicercaStudioPageProps = {
   initialQuery?: string
+  canManageIndex?: boolean
 }
 
-export function RicercaStudioPage({ initialQuery = '' }: RicercaStudioPageProps) {
+export function RicercaStudioPage({ initialQuery = '', canManageIndex = false }: RicercaStudioPageProps) {
   const [query, setQuery] = useState(initialQuery)
   const [initialFilters] = useState(() => new URLSearchParams(window.location.search))
   const initialType = initialFilters.get('type') || 'all'
@@ -111,6 +112,7 @@ export function RicercaStudioPage({ initialQuery = '' }: RicercaStudioPageProps)
   }, [results, selectedId])
 
   useEffect(() => {
+    if (!canManageIndex) { setStats(null); return }
     let alive = true
     loadStudioSearchStats().then((nextStats) => {
       if (alive) setStats(nextStats)
@@ -118,7 +120,7 @@ export function RicercaStudioPage({ initialQuery = '' }: RicercaStudioPageProps)
     return () => {
       alive = false
     }
-  }, [])
+  }, [canManageIndex])
 
   useEffect(() => {
     const value = query.trim()

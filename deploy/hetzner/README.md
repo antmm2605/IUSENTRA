@@ -315,6 +315,46 @@ locale sintetica e il motore Go `text/template` usato da Buildx. Verifica
 anche campi facoltativi assenti e caratteri speciali; in GitHub Actions
 l'assenza degli strumenti richiesti fa fallire il controllo.
 
+La candidata 2.490.40 corregge anche il riferimento della cronologia:
+`history ls --format=json` restituisce `builder/nodo/id`, mentre
+`history inspect` interroga BuildKit con il solo ID del record. L'helper
+convalida prima tutte e tre le parti e conserva il builder esplicito; un
+errore di lookup resta bloccante. La
+[diagnosi in sola lettura del server](https://github.com/antmm2605/IUSENTRA/actions/runs/48244359804/job/148099029090)
+ha verificato Docker 29.4.1 e Buildx 0.33.0: sullo stesso record il riferimento
+completo fallisce con `no_record_found`, l'ID breve restituisce i campi
+previsti. Sul
+[runner della candidata](https://github.com/antmm2605/IUSENTRA/actions/runs/48245998643/job/148104505446)
+la regressione contro la baseline 39 fallisce per una sola asserzione;
+con la correzione, i tre moduli di manutenzione totalizzano 145 test passati
+in 19,60 secondi, compreso un builder Docker/Buildx reale, isolato e temporaneo.
+Quel risultato riguarda questi controlli: non attesta un deploy sul server.
+
+Il pilot storico viene registrato in modo specifico, con prove ottenute
+dalla
+[seconda diagnosi in sola lettura](https://github.com/antmm2605/IUSENTRA/actions/runs/48245998643/job/148104504923).
+Sono riconosciuti esclusivamente il progetto `iusentra-offline-pilot`,
+i due container `iusentra-offline-pilot` e `iusentra-offline-pilot-worker`,
+i ruoli `web` e `worker`, e le rispettive impronte Compose registrate
+nell'helper. Devono coincidere anche il tag
+`iusentra-app:offline-pilot-integrated-20261116-r6`,
+l'ID immutabile
+`sha256:c04880779022c733c1f098d7d58ab76e13ad7545c46b72e7fbf6993fa846d70f`
+e i metadati OCI titolo IUSENTRA, versione 2.489.31 e revisione
+`3568b13b1c22ca5329a67e1433aee1ac03bcceb3`.
+Il commit e il Dockerfile di quella revisione sono presenti nel repository.
+Il campo OCI source è assente e la configurazione Compose non è risultata
+una fonte versionata verificabile: la registrazione non afferma il contrario.
+Un terzo servizio, lo stesso tag con un altro ID, un metadato assente o una
+qualunque discordanza lasciano il container non attribuito e bloccano la
+pulizia. Il controllo legge soltanto i metadati selezionati dell'immagine;
+non contatta GitHub dal server e non ferma né modifica il pilot.
+
+Il valore Size di Buildx può essere una stima SI già arrotondata:
+`bytes_estimated` e `reclaimable_bytes_estimated` lo dichiarano.
+Non confondere tali somme con lo spazio effettivamente liberato, che va
+riscontrato confrontando i byte liberi prima e dopo.
+
 L'helper identifica il daemon Unix locale e fissa esplicitamente contesto e
 builder negli inventari. Esamina lo stack e i metadati disponibili della
 build, rifiutando indicatori di progetti estranei, build attive o runtime

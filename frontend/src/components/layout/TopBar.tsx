@@ -25,6 +25,7 @@ type IdleHandleWindow = Window & {
   cancelIdleCallback?: (handle: number) => void
 }
 type SupportBootstrap = {
+  permissions?: string[]
   user?: {
     displayName?: string
     username?: string
@@ -200,7 +201,7 @@ export function TopBar({
       ) : null}
       <TopBarMobileMenu onSelect={panel => setOpenPanels(current => new Set(current).add(panel))} onSupport={supportEnabled ? () => { void requestSupport() } : undefined} supportOpening={supportOpening} supportError={supportError}/>
       <div className="iu-topbar__actions iu-topbar-op__actions">
-        <Suspense fallback={null}><DiscordanzeAccesso sessionKey={`${bootstrap?.tenant?.slug || ''}:${bootstrap?.user?.username || ''}`} /></Suspense>
+        {['fascicoli.leggi', 'clienti.leggi'].every(permission => bootstrap?.permissions?.includes(permission)) ? <Suspense fallback={null}><DiscordanzeAccesso sessionKey={`${bootstrap?.tenant?.slug || ''}:${bootstrap?.user?.username || ''}`} /></Suspense> : null}
         <TopBarTimeTracker
           open={openPanels.has('timer')}
           onToggle={() => togglePanel('timer')}

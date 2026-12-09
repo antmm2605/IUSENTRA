@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "path": "web/static/vendor/bootstrap-5.3.3/bootstrap.min.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39934146ffdc3af1e17b83657576b2d21f3cbecd",
+      "source": "https://github.com/twbs/bootstrap/tree/v5.3.3"
+    },
+    {
+      "path": "web/static/vendor/bootstrap-5.3.3/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a703f5192fe16aeaa55d716ae75fc4978570b5d",
+      "source": "https://github.com/twbs/bootstrap/tree/v5.3.3"
+    },
+    {
+      "path": "web/static/vendor/bootstrap-icons-1.11.3/bootstrap-icons.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc84a5fe32367db6c34ea8a0ec2273fdfa1e9747",
+      "source": "https://github.com/twbs/icons/tree/v1.11.3"
+    },
+    {
+      "path": "web/static/vendor/bootstrap-icons-1.11.3/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f95243911022df8e34bb8c73c87ef491ee1696cf",
+      "source": "https://github.com/twbs/icons/tree/v1.11.3"
+    },
+    {
+      "path": "web/static/vendor/bootstrap-icons-1.11.3/fonts/bootstrap-icons.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92c4830216044ba21db9f4294b887312e80da38e",
+      "source": "https://github.com/twbs/icons/tree/v1.11.3"
+    },
+    {
+      "path": "web/static/vendor/bootstrap-icons-1.11.3/fonts/bootstrap-icons.woff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51204d27de92c7bb0f8bed6165b9dc888f38ff38",
+      "source": "https://github.com/twbs/icons/tree/v1.11.3"
+    }
+  ]
+}

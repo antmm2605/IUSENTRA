@@ -33,7 +33,7 @@ async function save(page, name, emit = false) {
 async function check(role, viewportName, viewport) {
   const context = await browser.newContext({ viewport, locale: 'it-IT', timezoneId: 'Europe/Rome' })
   context.setDefaultTimeout(15000)
-  const errors = [], consoles = [], assets = [], external = []
+  const errors = [], consoles = [], assets = [], external = [], statsRequests = []
   await context.route('**/*', async route => {
     const url = new URL(route.request().url())
     if (url.origin === base.origin || ['data:', 'blob:'].includes(url.protocol)) await route.continue()
@@ -49,11 +49,10 @@ async function check(role, viewportName, viewport) {
   page.on('pageerror', error => errors.push(error.message))
   page.on('console', message => {
     if (message.type() !== 'error') return
-    const location = message.location().url || ''
-    if (location.includes('/api/global-search/stats') && message.text().includes('403')) return
-    consoles.push(message.text())
+    consoles.push({ message: message.text(), url: message.location().url || '' })
   })
   page.on('response', response => {
+    if (new URL(response.url()).pathname === '/api/global-search/stats') statsRequests.push(response.status())
     if (response.url().includes('/static/react/') && response.status() >= 400) {
       assets.push({ status: response.status(), path: new URL(response.url()).pathname })
     }
@@ -66,7 +65,9 @@ async function check(role, viewportName, viewport) {
     const location = login.headers().location || '/'
     assert.equal(new URL(location, base).origin, base.origin, 'Redirect fuori dal server isolato')
     const searchWait = page.waitForResponse(r => new URL(r.url()).pathname === '/api/global-search')
-    const statsWait = page.waitForResponse(r => new URL(r.url()).pathname === '/api/global-search/stats')
+    const statsWait = role === 'admin'
+      ? page.waitForResponse(r => new URL(r.url()).pathname === '/api/global-search/stats')
+      : Promise.resolve(null)
     const [, search, stats] = await Promise.all([
       page.goto(base.href + 'global-search?q=' + query, { waitUntil: 'domcontentloaded' }),
       searchWait, statsWait,
@@ -74,7 +75,8 @@ async function check(role, viewportName, viewport) {
     assert.equal(search.status(), 200)
     const payload = await search.json()
     assert.equal(payload.ok, true)
-    assert.equal(stats.status(), role === 'admin' ? 200 : 403)
+    if (stats) assert.equal(stats.status(), 200)
+    else assert.equal(role, 'reader')
     const main = page.locator('main.iu-search-page')
     await main.waitFor({ state: 'visible' })
     if (fixture.phase === 'populated') {
@@ -158,6 +160,7 @@ async function check(role, viewportName, viewport) {
       result.no_match_distinct_from_missing_index = true
       await save(page, name + '-no-match')
     }
+    if (role === 'reader') assert.deepEqual(statsRequests, [], 'Statistiche richieste senza permesso amministrativo')
     assert.deepEqual(errors, [], 'Eccezioni JavaScript')
     assert.deepEqual(consoles, [], 'Errori inattesi nella console')
     assert.deepEqual(assets, [], 'Asset React non disponibili')

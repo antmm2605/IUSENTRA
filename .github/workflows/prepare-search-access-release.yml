@@ -137,11 +137,12 @@ jobs:
           subprocess.run(["git", "worktree", "add", "--detach", str(baseline), os.environ["BASE_SHA"]], check=True)
           try:
               subprocess.run(["node", "frontend/scripts/check-published-react-sources.mjs"], cwd=baseline, check=True)
-              for name in ("tests/test_global_search_api.py", "tests/test_lex_studio_database_source.py"):
+              for name in ("tests/test_global_search_api.py", "tests/test_lex_studio_database_source.py", "tests/test_global_search_stats.py"):
                   shutil.copy2(root / name, baseline / name)
               cases = [
                   "tests/test_global_search_api.py::test_http_ricerca_dominio_economico_non_permesso_non_compare",
                   "tests/test_lex_studio_database_source.py::test_http_studio_source_uses_current_permissions_and_tenant_path_before_quota[fts]",
+                  "tests/test_global_search_stats.py::test_react_search_bootstrap_does_not_expose_studio_counts",
               ]
               environment = dict(os.environ, PYTHONPATH=str(baseline))
               result = subprocess.run(
@@ -157,8 +158,8 @@ jobs:
               errors = [case for case in testcases if case.find("error") is not None]
               expected_names = {case.split("::", 1)[1] for case in cases}
               actual_names = {case.attrib["name"] for case in failures}
-              if result.returncode != 1 or len(testcases) != 2 or errors or actual_names != expected_names:
-                  raise SystemExit("La baseline non riproduce i due difetti attesi: verificare il log, non accettare errori di fixture.")
+              if result.returncode != 1 or len(testcases) != 3 or errors or actual_names != expected_names:
+                  raise SystemExit("La baseline non riproduce i tre difetti attesi: verificare il log, non accettare errori di fixture.")
               if any("assert" not in (case.find("failure").text or "").lower() for case in failures):
                   raise SystemExit("Fallimento baseline diverso da una verifica funzionale.")
               (evidence / "baseline-red.json").write_text(json.dumps({
@@ -209,6 +210,8 @@ jobs:
           finally:
               subprocess.run(["git", "worktree", "remove", "--force", str(baseline)], check=True)
           PY
+      - name: Apply the reviewed delegation to the React bootstrap
+        run: python tools/prepare_search_bootstrap_release.py
       - name: Prepare release metadata and regenerate owned contracts
         shell: bash
         run: |
@@ -228,6 +231,7 @@ jobs:
           entry = (
               "## 2.490.40 — Permessi coerenti nella ricerca dello studio\n\n"
               "- Applica permessi di dominio, condivisioni correnti, visibilità privata e stato del documento prima della quota in ricerca, suggerimenti, ricerca rapida e recupero dati di Lex.\n"
+              "- Allinea anche il bootstrap React ai permessi amministrativi e serve localmente gli stessi CSS e font Bootstrap, con impronte verificate sulle release ufficiali. Evita chiamate a statistiche e verifiche documentali prive dei rispettivi permessi.\n"
               "- Risolve identità, studio e archivio delle richieste Lex dal contesto autenticato; non accetta un percorso alternativo proposto dalla domanda.\n"
               "- Le GET interrogano l'indice in sola lettura; statistiche e ricostruzione dell'indice richiedono il permesso amministrativo. L'interfaccia distingue indice da preparare e ricerca senza corrispondenze.\n"
               "- Aggiunge regressioni FTS/LIKE e HTTP con apertura e scaricamento dei documenti sintetici, oltre a un collaudo browser della pagina e della ricerca rapida.\n"
@@ -242,7 +246,7 @@ jobs:
       - name: Verify Python syntax and governed retrieval
         run: |
           python -m ruff check --config pyproject.toml lex/retrieval/sources/studio_database.py
-          python -m compileall -q pct/global_search lex/http_ricerca_studio.py lex/retrieval/sources/studio_database.py web/services/global_search_access.py web/services/topbar_operational.py web/blueprints/global_search.py
+          python -m compileall -q pct/global_search lex/http_ricerca_studio.py lex/retrieval/sources/studio_database.py web/services/global_search_access.py web/services/global_search_bootstrap.py web/services/topbar_operational.py web/blueprints/global_search.py web/blueprints/api_v1_react.py
       - name: Verify Docker maintenance regressions
         timeout-minutes: 8
         run: |
@@ -263,6 +267,7 @@ jobs:
             tests/test_global_search_stats.py \
             tests/test_topbar_operational_api.py \
             tests/test_lex_studio_database_source.py \
+            tests/test_search_bootstrap_assets.py \
             --junitxml=artifacts/search-access/candidate-green.xml
       - name: Verify the generated contracts and packaging
         run: |
@@ -316,7 +321,7 @@ jobs:
               "## Riscontro eseguito\n\n"
               + "- Esecuzione: " + run_url + "\n"
               + "- Commit di preparazione: " + os.environ["GITHUB_SHA"] + "\n"
-              + "- Baseline: " + os.environ["BASE_SHA"] + "; due regressioni riprodotte con asserzioni fallite, zero errori di avvio.\n"
+              + "- Baseline: " + os.environ["BASE_SHA"] + "; tre regressioni riprodotte con asserzioni fallite, zero errori di avvio.\n"
               + "- Candidata: " + str(len(testcases)) + " casi selezionati, "
               + str(counts["failure"]) + " failure, " + str(counts["error"]) + " errori, "
               + str(counts["skipped"]) + " skip; dettagli nel JUnit allegato all'esecuzione.\n"
@@ -354,7 +359,7 @@ jobs:
               "docs/openapi.yaml", "CHANGELOG.md", "docs/api-endpoint-contract-map.md", "docs/api-contracts.md",
               "docs/app-v2-page-registry.md", "docs/frontend-app-v2-pages.md", "docs/legacy-to-app-v2-routing-map.md",
               "docs/test-plan-app-v2.md", "docs/test-inventory.md", "docs/test-matrix-app-v2.md",
-              "docs/AGENT_KNOWLEDGE.md", str(report),
+              "docs/AGENT_KNOWLEDGE.md", str(report), "web/blueprints/api_v1_react.py",
           }
           changed = subprocess.check_output(["git", "diff", "--name-only", "-z"]).decode().split("\0")
           untracked = subprocess.check_output(["git", "ls-files", "--others", "--exclude-standard", "-z"]).decode().split("\0")
@@ -363,7 +368,7 @@ jobs:
           unexpected = [name for name in files if name not in allowed and not name.startswith("web/static/react/")]
           required = {"pct/__init__.py", "setup.py", "Dockerfile", "railway.toml", "frontend/package.json",
                       "docs/openapi.yaml", "CHANGELOG.md", "web/static/react/.vite/source-provenance.json",
-                      "docs/AGENT_KNOWLEDGE.md", str(report)}
+                      "docs/AGENT_KNOWLEDGE.md", str(report), "web/blueprints/api_v1_react.py"}
           if unexpected or not required.issubset(files):
               raise SystemExit("File generati inattesi o mancanti: " + json.dumps({
                   "unexpected": unexpected, "missing": sorted(required.difference(files)), "files": files}))

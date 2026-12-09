@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import pytest
+
 from tests.test_global_search_api import _cfg_web, _crea_utente
 from web.app import create_app
 
@@ -12,7 +14,8 @@ def _login(client):
     )
 
 
-def test_global_search_stats_endpoint_non_costruisce_context_completo(tmp_path, monkeypatch):
+@pytest.mark.parametrize("endpoint", ["/api/global-search/stats", "/api/v1/ui/global-search"])
+def test_global_search_stats_endpoint_non_costruisce_context_completo(tmp_path, monkeypatch, endpoint):
     import web.blueprints.global_search as routes
 
     app = create_app(_cfg_web(tmp_path))
@@ -21,7 +24,7 @@ def test_global_search_stats_endpoint_non_costruisce_context_completo(tmp_path, 
 
     with app.test_client() as client:
         _login(client)
-        response = client.get("/api/global-search/stats")
+        response = client.get(endpoint)
 
     assert response.status_code == 200
     payload = response.get_json()
@@ -92,3 +95,39 @@ def test_global_search_stats_riservate_a_chi_configura_lo_studio(tmp_path, monke
     assert response.get_json()["ok"] is False
     assert "stats" not in response.get_json()
     assert chiamate == []
+
+def test_react_search_bootstrap_does_not_expose_studio_counts(tmp_path):
+    app = create_app(_cfg_web(tmp_path))
+    _crea_utente(app, permessi={"fascicoli.leggi"})
+    with app.test_client() as client:
+        _login(client)
+        response = client.get("/api/v1/ui/global-search")
+    assert response.status_code == 403
+    assert response.get_json()["ok"] is False
+    assert "stats" not in response.get_json()
+
+
+def test_react_search_bootstrap_is_read_only_on_existing_index(tmp_path, monkeypatch):
+    import web.blueprints.global_search as routes
+    from tests.test_global_search_api import _indice_documenti_vivi
+
+    app = create_app(_cfg_web(tmp_path))
+    admin = _crea_utente(app)
+    _indice_documenti_vivi(app, admin, negati=0, visibili=1)
+    original = routes._service
+    calls = []
+
+    def readonly(*, read_only=False):
+        calls.append(read_only)
+        assert read_only, "Il bootstrap non deve creare o migrare l'indice."
+        return original(read_only=read_only)
+
+    monkeypatch.setattr(routes, "_service", readonly)
+    with app.test_client() as client:
+        _login(client)
+        response = client.get("/api/v1/ui/global-search")
+    assert response.status_code == 200
+    payload = response.get_json()
+    assert payload["ok"] is True and payload["stats"]["total"] > 0
+    assert payload["actions"]["search"] == "/api/global-search"
+    assert calls == [True]

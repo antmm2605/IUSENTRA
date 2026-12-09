@@ -35,6 +35,9 @@ class Docker:
         self.prune_error = False
         self.cache_error_after = False
         self.runtime_change = False
+        self.pilot_metadata = {"id": "sha256:c04880779022c733c1f098d7d58ab76e13ad7545c46b72e7fbf6993fa846d70f",
+                               "revision": "3568b13b1c22ca5329a67e1433aee1ac03bcceb3",
+                               "version": "2.489.31", "title": "IUSENTRA"}
         self.remove_image = False
         self.items = [{"id": character * 64, "image_id": IMAGE, "image": "iusentra-app:" + CURRENT,
                        "name": "iusentra-" + service, "project": "iusentra", "service": service,
@@ -63,8 +66,11 @@ class Docker:
             if self.pruned and self.runtime_change:
                 items[0]["health"] = "unhealthy"
             return "\n".join(json.dumps(item) for item in items if item["id"] in tail)
+        if tail[:2] == ["image", "inspect"]:
+            assert tail[2] == cleanup.OFFLINE_PILOT_IMAGE_ID and tail[-1] == cleanup.PILOT_IMAGE_FORMAT
+            return json.dumps(self.pilot_metadata)
         if tail == ["image", "ls", "-aq", "--no-trunc"]:
-            return IMAGE if not (self.pruned and self.remove_image) else ""
+            return "\n".join(sorted({item["image_id"] for item in self.items})) if not (self.pruned and self.remove_image) else ""
         if tail == ["volume", "ls", "-q"]:
             return "iusentra_data\niusentra_cache"
         assert tail[:3] == ["buildx", "--builder", "default"], tail
@@ -266,6 +272,7 @@ def test_command_sanitizes_env_and_classifies_only_unsupported_history(monkeypat
 @pytest.mark.parametrize("arguments,expected", [
     (["ps", "-aq", "--no-trunc"], "docker.ps"),
     (["--context", "private-context", "container", "inspect", "private-id", "--format", "private-template"], "docker.container.inspect"),
+    (["--context", "private-context", "image", "inspect", "private-id", "--format", "private-template"], "docker.image.inspect"),
     (["--context", "private-context", "buildx", "--builder", "private-builder", "history", "inspect", "private-ref"], "docker.buildx.history.inspect"),
 ])
 def test_command_error_identifies_operation_without_exposing_arguments(monkeypatch, arguments, expected):
@@ -297,7 +304,8 @@ def test_cli_writes_atomic_private_json_for_guard_failure(engine, monkeypatch, c
 
 
 @pytest.mark.parametrize("entrypoint,health,labels", [
-    (["/docker-entrypoint.sh"], {"Status": "healthy"}, {"com.docker.compose.project": "iusentra"}),
+    (["/docker-entrypoint.sh"], {"Status": "healthy"}, {"com.docker.compose.project": "iusentra",
+                                                      "com.docker.compose.config-hash": "c" * 64}),
     (None, None, None),
     ([], None, {}),
     (["python", "/app/deploy/translation/run_verified_worker.py"], {"Status": "healthy"}, None),
@@ -364,6 +372,7 @@ def test_real_docker_cli_formats_synthetic_container_metadata(tmp_path, entrypoi
     assert value["id"] == container_id and value["name"] == name and value["data"] == data
     assert value["health"] == ("healthy" if health else "missing")
     assert value["project"] == (labels or {}).get("com.docker.compose.project", "")
+    assert value["compose_hash"] == (labels or {}).get("com.docker.compose.config-hash", "")
     assert value["translation"] is (entrypoint == ["python", "/app/deploy/translation/run_verified_worker.py"])
     assert "must-not-appear" not in result.stdout and "Env" not in result.stdout and "Cmd" not in result.stdout
     assert requests and all(method in ("GET", "HEAD") for method, _ in requests)
@@ -519,3 +528,72 @@ def test_invalid_full_history_reference_blocks_before_inspection_and_prune(engin
     assert not report["ok"] and report["errors"] == ["history_ref_invalid"]
     assert not report["cleanup_attempted"] and not engine.pruned
     assert not any("history" in call and "inspect" in call for call in engine.calls)
+
+
+def add_observed_offline_pilot(engine):
+    for index, (name, (service, config_hash)) in enumerate(cleanup.OFFLINE_PILOT_ROLES.items(), 1):
+        engine.items.append({**engine.items[0], "id": str(index) * 64, "name": name, "service": service,
+                             "project": "iusentra-offline-pilot", "image": cleanup.OFFLINE_PILOT_IMAGE,
+                             "image_id": cleanup.OFFLINE_PILOT_IMAGE_ID, "compose_hash": config_hash})
+    return engine.items[-2:]
+
+
+def test_observed_offline_pilot_uses_exact_image_revision_roles_and_config(engine):
+    pilots = add_observed_offline_pilot(engine)
+    before = copy.deepcopy(pilots)
+    report = perform(engine)
+    assert report["ok"] and report["stack"]["categories"]["iusentra-offline-pilot"] == 2
+    assert report["stack"]["foreign_or_unverified_count"] == 0
+    assert report["resources_preserved"] and report["runtime_before"] == report["runtime_after"]
+    assert engine.items[-2:] == before
+    inspections = [call for call in engine.calls if call[3:5] == ["image", "inspect"]]
+    assert len(inspections) == 2  # One immutable image, once per inventory snapshot.
+
+
+@pytest.mark.parametrize("field,value", [
+    ("project", "iusentra-offline-pilot-foreign"),
+    ("name", "iusentra-offline-pilot-extra"),
+    ("service", "other"),
+    ("image", "iusentra-app:offline-pilot-integrated-20261116-r7"),
+    ("image_id", "sha256:" + "f" * 64),  # Same tag, different immutable content.
+    ("compose_hash", "f" * 64),
+    ("compose_hash", None),
+])
+def test_changed_pilot_tuple_remains_unverified_and_blocks_cleanup(engine, field, value):
+    pilots = add_observed_offline_pilot(engine)
+    pilots[0][field] = value
+    report = perform(engine)
+    assert not report["ok"] and report["errors"] == ["foreign_or_unverified_stack"]
+    assert not report["cleanup_attempted"] and not engine.pruned
+    assert report["resources_preserved"] and report["stack"]["foreign_or_unverified_count"] == 1
+
+
+@pytest.mark.parametrize("field,value", [
+    ("revision", "f" * 40), ("revision", None), ("version", "2.490.39"), ("version", None),
+    ("title", "Other"), ("title", None),
+])
+def test_pilot_oci_metadata_is_required_in_addition_to_immutable_image_and_names(engine, field, value):
+    add_observed_offline_pilot(engine)
+    engine.pilot_metadata[field] = value
+    report = perform(engine)
+    assert not report["ok"] and report["errors"] == ["foreign_or_unverified_stack"]
+    assert not report["cleanup_attempted"] and not engine.pruned
+    assert report["stack"]["foreign_or_unverified_count"] == 2
+
+
+def test_unexpected_pilot_service_is_not_authorized_by_project_or_image(engine):
+    pilots = add_observed_offline_pilot(engine)
+    engine.items.append({**pilots[0], "id": "3" * 64, "name": "iusentra-offline-pilot-third", "service": "third"})
+    report = perform(engine)
+    assert not report["ok"] and report["errors"] == ["foreign_or_unverified_stack"]
+    assert report["stack"]["categories"]["iusentra-offline-pilot"] == 2
+    assert report["stack"]["foreign_or_unverified_count"] == 1 and not engine.pruned
+
+
+@pytest.mark.parametrize("metadata", [{}, {"id": "sha256:" + "f" * 64}])
+def test_missing_or_mismatched_pilot_image_identity_fails_closed(engine, metadata):
+    add_observed_offline_pilot(engine)
+    engine.pilot_metadata = metadata
+    report = perform(engine)
+    assert not report["ok"] and "pilot_image_identity_invalid" in report["errors"]
+    assert not report["cleanup_attempted"] and not engine.pruned

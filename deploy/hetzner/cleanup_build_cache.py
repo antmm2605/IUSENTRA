@@ -21,6 +21,20 @@ NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,63}")
 SHA = re.compile(r"[0-9a-f]{40}")
 SOCKETS = {"unix:///var/run/docker.sock", "unix:///run/docker.sock"}
 PROJECTS = {"iusentra", "iusentra-management"}
+# Legacy pilot observed read-only in Actions run 48245998643 / job 148104504923.
+# Its image revision belongs to this repository; the external compose is not assumed tracked.
+OFFLINE_PILOT_IMAGE_ID = "sha256:c04880779022c733c1f098d7d58ab76e13ad7545c46b72e7fbf6993fa846d70f"
+OFFLINE_PILOT_IMAGE = "iusentra-app:offline-pilot-integrated-20261116-r6"
+OFFLINE_PILOT_REVISION = "3568b13b1c22ca5329a67e1433aee1ac03bcceb3"
+OFFLINE_PILOT_VERSION = "2.489.31"
+OFFLINE_PILOT_ROLES = {
+    "iusentra-offline-pilot": ("web", "1f3612978dd804e1469b7623510c7fc759753a649c27874852bf36aa89b39bd9"),
+    "iusentra-offline-pilot-worker": ("worker", "c41012c6906aaba92e913c7fedfde29382857336665c6c8290b7083ebadceb33"),
+}
+PILOT_IMAGE_FORMAT = ('{"id":{{json .ID}},'
+                      '"revision":{{json (index .Config.Labels "org.opencontainers.image.revision")}},'
+                      '"version":{{json (index .Config.Labels "org.opencontainers.image.version")}},'
+                      '"title":{{json (index .Config.Labels "org.opencontainers.image.title")}}')
 # ID è il campo Go: Id forza il fallback JSON, che cambia i tipi e i campi null.
 CONTAINER_FORMAT = ('{{$data := ""}}{{$socket := ""}}{{range .Mounts}}'
                     '{{if eq .Destination "/data"}}{{$data = .Source}}{{end}}'
@@ -31,6 +45,7 @@ CONTAINER_FORMAT = ('{{$data := ""}}{{$socket := ""}}{{range .Mounts}}'
                     '"project":{{json (index .Config.Labels "com.docker.compose.project")}},'
                     '"service":{{json (index .Config.Labels "com.docker.compose.service")}},'
                     '"component":{{json (index .Config.Labels "io.iusentra.component")}},'
+                    '"compose_hash":{{json (index .Config.Labels "com.docker.compose.config-hash")}},'
                     '"translation":{{json (eq (json .Config.Entrypoint) `["python","/app/deploy/translation/run_verified_worker.py"]`)}},'
                     '"data":{{json $data}},"socket_dir":{{json $socket}}}')
 # Buildx history usa text/template senza FuncMap Docker: solo builtin, quattro stringhe.
@@ -66,7 +81,7 @@ def operation(args):
     if parts[:2] == ["buildx", "--builder"]:
         parts = ["buildx", *parts[3:]]
     for prefix in (("ps",), ("info",), ("context", "show"), ("context", "inspect"),
-                   ("container", "inspect"), ("image", "ls"), ("volume", "ls"),
+                   ("container", "inspect"), ("image", "ls"), ("image", "inspect"), ("volume", "ls"),
                    ("buildx", "du"), ("buildx", "prune"),
                    ("buildx", "history", "ls"), ("buildx", "history", "inspect")):
         if parts[:len(prefix)] == list(prefix):
@@ -207,6 +222,17 @@ def containers(execute, docker):
     for start in range(0, len(ids), 100):
         result.extend(rows(execute(docker + ["container", "inspect", *ids[start:start + 100], "--format", CONTAINER_FORMAT])))
     require({item.get("id") for item in result} == set(ids), "container_inventory_incomplete")
+    pilot_metadata = None
+    for item in result:
+        if item.get("project") != "iusentra-offline-pilot" or item.get("image_id") != OFFLINE_PILOT_IMAGE_ID:
+            continue
+        if pilot_metadata is None:
+            pilot_metadata = json.loads(execute(docker + ["image", "inspect", OFFLINE_PILOT_IMAGE_ID, "--format", PILOT_IMAGE_FORMAT]))
+            require(isinstance(pilot_metadata, dict) and pilot_metadata.get("id") == OFFLINE_PILOT_IMAGE_ID,
+                    "pilot_image_identity_invalid")
+        item["image_revision"] = pilot_metadata.get("revision")
+        item["image_version"] = pilot_metadata.get("version")
+        item["image_title"] = pilot_metadata.get("title")
     return result
 
 
@@ -232,6 +258,13 @@ def stack_scope(items):
         project, service, name = item.get("project"), item.get("service"), str(item.get("name", "")).lstrip("/")
         image = str(item.get("image", "")).split("@")[0].split(":")[0]
         category = project if project in PROJECTS else None
+        pilot_role = OFFLINE_PILOT_ROLES.get(name)
+        if (not category and project == "iusentra-offline-pilot" and pilot_role
+                and (service, item.get("compose_hash")) == pilot_role
+                and item.get("image") == OFFLINE_PILOT_IMAGE and item.get("image_id") == OFFLINE_PILOT_IMAGE_ID
+                and item.get("image_revision") == OFFLINE_PILOT_REVISION and item.get("image_version") == OFFLINE_PILOT_VERSION
+                and item.get("image_title") == "IUSENTRA"):
+            category = "iusentra-offline-pilot"
         if not category and not project and item.get("component") == "openga" and image == "iusentra-openga" and re.fullmatch(r"iusentra-openga-[0-9a-f]{12}", name):
             category = "openga"
         if not category and project in (None, "", "translation") and service == "translation" and item.get("translation") is True and any(

@@ -229,3 +229,34 @@ def _payload(testo: str, righe: list[str], voce: Voce) -> dict:
                     "engine": "Lex — guida al software", "focus_topic": "guida_software",
                     "focus_label": "Guida al software"})
     return payload
+
+
+# Domande chiaramente estranee allo studio (cucina, meteo, sport, svago): risposta immediata, nessuna ricerca negli
+# archivi e nessun dato dello studio (collaudo in chat 07/12/2026, Q125: 55 secondi e nomi di clienti come «fonti»).
+_FUORI_AMBITO = re.compile(
+    r"\b(?:ricett\w*|cucin\w*|carbonara|lasagn\w*|pizza|torta|dolce al|meteo|previsioni del tempo|che tempo fa|"
+    r"oroscopo|barzellett\w*|partita|campionato|calcio|formula 1|serie tv|film da vedere|canzone|poesia su|"
+    r"vacanz\w*|itinerario|dieta|allenament\w*)\b")
+_DIRITTO_O_STUDIO = re.compile(
+    r"\b(?:contratt\w*|risarc\w*|danni|responsabil\w*|causa|giudice|tribunale|sentenz\w*|norma\w*|legge|articolo|"
+    r"art|fascicol\w*|client\w*|pratic\w*|scadenz\w*|termine|ricors\w*|denunc\w*|querel\w*|sinistro|"
+    r"intossica\w*|ristorante|locale|fornitor\w*|dipendent\w*|lavor\w*|diritti|privacy|marchio|copyright|"
+    r"autore|sponsor\w*|biglietto|agenzia|tour operator|pacchetto turistico)\b")
+
+
+def fuori_ambito_http_payload(question: str) -> dict | None:
+    testo = str(question or "").strip()
+    t = piano(testo)
+    if not t or not _FUORI_AMBITO.search(t) or _DIRITTO_O_STUDIO.search(t):
+        return None
+    from lex.formatting.ui_payloads import direct_answer_payload
+
+    risposta = ("**Domanda fuori dall'ambito di Lex.**\n- Lex è l'assistente dello studio: risponde su questioni di "
+                "diritto, sulle pratiche, sui termini e sulle funzioni di IUSENTRA, con le fonti verificate.\n"
+                "- Se la domanda riguarda un caso dello studio (per esempio un danno, un contratto o una "
+                "responsabilità), riscrivila con i fatti e la richiesta giuridica.")
+    payload = direct_answer_payload(testo, risposta, query_type="fuori_ambito", sources=[], citations=[])
+    payload.update({"confidence": 0.95, "confidence_label": "alta",
+                    "confidence_reason": "Domanda estranea allo studio: nessuna ricerca e nessun dato dello studio.",
+                    "engine": "Lex — ambito", "focus_topic": "fuori_ambito", "focus_label": "Fuori ambito"})
+    return payload

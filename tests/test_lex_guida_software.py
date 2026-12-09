@@ -73,3 +73,20 @@ def test_messaggio_del_limite_di_tempo_senza_refuso():
     assert "server" not in MESSAGGIO_TEMPO.lower() and "Il sistema è sotto carico" in MESSAGGIO_TEMPO
     guardia = (RADICE / "web" / "static" / "js" / "iusentra-visible-text-guard.js").read_text(encoding="utf-8")
     assert "\"L'ambiente\" : \"l'ambiente\"" in guardia and "ll'ambiente" in guardia
+
+
+@pytest.mark.parametrize("domanda,fuori", [
+    ("Scrivimi la ricetta della carbonara", True),
+    ("Che tempo fa domani a Napoli?", True),
+    ("Chi ha vinto il campionato di calcio?", True),
+    ("Il ristorante mi ha servito una carbonara avariata e sono finito in ospedale: posso chiedere i danni?", False),
+    ("Il tour operator ha cancellato la vacanza: ho diritto al rimborso?", False),
+    ("Entro quando devo proporre appello?", False),
+])
+def test_domande_fuori_ambito_risposta_immediata(domanda, fuori):
+    from lex.http_guida_software import fuori_ambito_http_payload
+
+    p = fuori_ambito_http_payload(domanda)
+    assert (p is not None) is fuori
+    if p:
+        assert p["query_type"] == "fuori_ambito" and p["sources"] == [] and "fuori dall'ambito" in p["answer"]

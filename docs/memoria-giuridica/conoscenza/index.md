@@ -2,7 +2,7 @@
 
 Catalogo generato dai record di `lex/conoscenza/dati/schede_istituto.json` (vista ricostruibile, non fonte). Il numero di fonti non misura la correttezza giuridica.
 
-Schede: 784 in 36 materie. Ultimo aggiornamento: 09/12/2026 11:16.
+Schede: 784 in 36 materie. Ultimo aggiornamento: 09/12/2026 11:58.
 
 ## [Pubblico impiego](pubblico-impiego/index.md)
 
@@ -964,7 +964,7 @@ Schede: 784 in 36 materie. Ultimo aggiornamento: 09/12/2026 11:16.
 
 | ID | Istituto | Sintesi | Fonti dirette | Stato | Sezioni | Revisione | Ultimo controllo |
 |---|---|---|---:|---|---:|---:|---|
-| `ist-ingiunzione-pagamento-europea` | [Ingiunzione di pagamento europea (reg. CE 1896/2006)](diritto-dell-unione-europea/ist-ingiunzione-pagamento-europea.md) | Norme di riferimento: art. 16 Reg. CE 1896/2006, art. 17 Reg. CE 1896/2006, art. 20 Reg. CE 1896/2006. | 3 | **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) | 4/9 | r1 | 09/12/2026 11:16 |
-| `ist-ricorso-annullamento-ue` | [Ricorso di annullamento di un atto dell'Unione (art. 263 TFUE)](diritto-dell-unione-europea/ist-ricorso-annullamento-ue.md) | Norme di riferimento: art. 263 TFUE, art. 58 regolamento di procedura del Tribunale dell'Unione europea, art. 59 regolamento di procedura del Tribunale dell'Unione europea, art. 60 regolamento di procedura del Tribunale dell'Unione europea. | 4 | **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) | 3/9 | r1 | 09/12/2026 11:16 |
-| `ist-rinvio-pregiudiziale-ue` | [Rinvio pregiudiziale alla Corte di giustizia dell'Unione europea](diritto-dell-unione-europea/ist-rinvio-pregiudiziale-ue.md) | Norme di riferimento: art. 267 TFUE. | 1 | **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) | 1/9 | r1 | 09/12/2026 11:16 |
+| `ist-ingiunzione-pagamento-europea` | [Ingiunzione di pagamento europea (reg. CE 1896/2006)](diritto-dell-unione-europea/ist-ingiunzione-pagamento-europea.md) | opposizione con il modulo standard F inviata al giudice d'origine che ha emesso l'ingiunzione. | 3 | **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) | 5/9 | r2 | 09/12/2026 11:58 |
+| `ist-ricorso-annullamento-ue` | [Ricorso di annullamento di un atto dell'Unione (art. 263 TFUE)](diritto-dell-unione-europea/ist-ricorso-annullamento-ue.md) | ricorso di annullamento davanti al giudice dell'Unione europea (art. 263 TFUE). | 4 | **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) | 4/9 | r2 | 09/12/2026 11:58 |
+| `ist-rinvio-pregiudiziale-ue` | [Rinvio pregiudiziale alla Corte di giustizia dell'Unione europea](diritto-dell-unione-europea/ist-rinvio-pregiudiziale-ue.md) | istanza al giudice della causa perché disponga il rinvio pregiudiziale alla Corte di giustizia (art. 267 TFUE). | 1 | **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) | 3/9 | r2 | 09/12/2026 11:58 |
 

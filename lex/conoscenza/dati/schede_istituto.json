@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "pipeline": "schede-istituto/1",
- "aggiornato_il": "2026-12-09T11:16:50+01:00",
+ "aggiornato_il": "2026-12-09T11:58:12+01:00",
  "schede": {
   "ist-abbreviato": {
    "id": "ist-abbreviato",
@@ -462120,7 +462120,9 @@
    "materia": "diritto dell'Unione europea",
    "titolo": "Ingiunzione di pagamento europea (reg. CE 1896/2006)",
    "tipo": "istituto",
-   "regole": [],
+   "regole": [
+    "ue_opposizione_ingiunzione_europea"
+   ],
    "pipeline": "schede-istituto/1",
    "sezioni": {
     "presupposti": {
@@ -462183,27 +462185,26 @@
      "stato": "compilata",
      "voci": [
       {
-       "testo": "Il termine per l'invio dell'opposizione è di 30 giorni che decorrono dal momento in cui l'ingiunzione è stata notificata al convenuto.",
+       "testo": "Scaduto il termine, il riesame dell'ingiunzione si può chiedere solo nei casi eccezionali previsti.",
        "fonti": [
         {
          "tipo": "norma",
-         "chiave": "reg1896:16",
-         "citazione": "art. 16 Reg. CE 1896/2006",
-         "rubrica": "Opposizione all'ingiunzione di pagamento europea",
+         "chiave": "reg1896:20",
+         "citazione": "art. 20 Reg. CE 1896/2006",
+         "rubrica": "Riesame in casi eccezionali",
          "comma": "",
-         "ancora": "Il termine per l'invio dell'opposizione è di 30 giorni che decorrono dal momento in cui l'ingiunzione è stata notificata al convenuto",
+         "ancora": "Scaduto il termine di cui all'articolo 16, paragrafo 2",
          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32006R1896",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "a6a0dacfddda807c"
+         "versione": "6d941c7109c73b3f"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 16 Reg. CE 1896/2006 (norma di riferimento dell'istituto)",
-       "etichetta": "Termine nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola ue_opposizione_ingiunzione_europea"
       }
      ]
     },
@@ -462211,7 +462212,7 @@
      "stato": "compilata",
      "voci": [
       {
-       "testo": "Il convenuto può presentare opposizione all'ingiunzione di pagamento europea dinanzi al giudice d'origine utilizzando il modulo standard F riprodotto nell'Allegato VI, che gli viene consegnato unitamente all'ingiunzione di pagamento europea.",
+       "testo": "Il convenuto può presentare opposizione all'ingiunzione di pagamento europea davanti al giudice d'origine con il modulo standard F; il termine per l'invio è di trenta giorni dalla notificazione dell'ingiunzione al convenuto.",
        "fonti": [
         {
          "tipo": "norma",
@@ -462219,7 +462220,7 @@
          "citazione": "art. 16 Reg. CE 1896/2006",
          "rubrica": "Opposizione all'ingiunzione di pagamento europea",
          "comma": "",
-         "ancora": "Il convenuto può presentare opposizione all'ingiunzione di pagamento europea dinanzi al giudice d'origine utilizzando il modulo standard F riprodotto nell'Allegato VI, che gli viene consegnato unitamente all'ingiunzione di pagamento europea",
+         "ancora": "dinanzi al giudice d'origine utilizzando il modulo standard F",
          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32006R1896",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
@@ -462229,12 +462230,11 @@
          "versione": "a6a0dacfddda807c"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 16 Reg. CE 1896/2006 (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola ue_opposizione_ingiunzione_europea"
       },
       {
-       "testo": "Il convenuto indica nell'opposizione che contesta il credito senza essere tenuto a precisarne le ragioni.",
+       "testo": "Nell'opposizione il convenuto indica che contesta il credito, senza essere tenuto a precisarne le ragioni.",
        "fonti": [
         {
          "tipo": "norma",
@@ -462242,7 +462242,7 @@
          "citazione": "art. 16 Reg. CE 1896/2006",
          "rubrica": "Opposizione all'ingiunzione di pagamento europea",
          "comma": "",
-         "ancora": "Il convenuto indica nell'opposizione che contesta il credito senza essere tenuto a precisarne le ragioni",
+         "ancora": "senza essere tenuto a precisarne le ragioni",
          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32006R1896",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
@@ -462252,78 +462252,30 @@
          "versione": "a6a0dacfddda807c"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 16 Reg. CE 1896/2006 (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola ue_opposizione_ingiunzione_europea"
       },
       {
-       "testo": "L'opposizione è presentata mediante i mezzi di comunicazione elettronica previsti all'articolo 4 del regolamento (UE) 2023/2844, su supporto cartaceo o tramite qualsiasi altro mezzo di comunicazione, anche elettronico, accettato dallo Stato membro d'origine e di cui dispone il giudice d'origine.",
+       "testo": "Se l'opposizione è presentata nel termine, il procedimento prosegue davanti ai giudici competenti dello Stato membro d'origine, salvo che il ricorrente abbia chiesto l'estinzione in tale caso.",
        "fonti": [
         {
          "tipo": "norma",
-         "chiave": "reg1896:16",
-         "citazione": "art. 16 Reg. CE 1896/2006",
-         "rubrica": "Opposizione all'ingiunzione di pagamento europea",
+         "chiave": "reg1896:17",
+         "citazione": "art. 17 Reg. CE 1896/2006",
+         "rubrica": "Effetti della presentazione di un'opposizione",
          "comma": "",
-         "ancora": "L'opposizione è presentata mediante i mezzi di comunicazione elettronica previsti all'articolo 4 del regolamento (UE) 2023/2844, su supporto cartaceo o tramite qualsiasi altro mezzo di comunicazione, anche elettronico, accettato dallo Stato membro d'origine e di cui dispone il giudice d'origine",
+         "ancora": "il procedimento prosegue dinanzi ai giudici competenti dello Stato membro d'origine",
          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32006R1896",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "a6a0dacfddda807c"
+         "versione": "3235dd166cf74538"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 16 Reg. CE 1896/2006 (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
-      },
-      {
-       "testo": "L'opposizione reca la firma del convenuto o, se del caso, del rappresentante del convenuto.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "reg1896:16",
-         "citazione": "art. 16 Reg. CE 1896/2006",
-         "rubrica": "Opposizione all'ingiunzione di pagamento europea",
-         "comma": "",
-         "ancora": "L'opposizione reca la firma del convenuto o, se del caso, del rappresentante del convenuto",
-         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32006R1896",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "a6a0dacfddda807c"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 16 Reg. CE 1896/2006 (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
-      },
-      {
-       "testo": "Quando l'opposizione è presentata in forma elettronica conformemente al paragrafo 4, l'obbligo di firmare l'opposizione è soddisfatto a norma dell'articolo 7, paragrafo 3, del regolamento (UE) 2023/2844.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "reg1896:16",
-         "citazione": "art. 16 Reg. CE 1896/2006",
-         "rubrica": "Opposizione all'ingiunzione di pagamento europea",
-         "comma": "",
-         "ancora": "Quando l'opposizione è presentata in forma elettronica conformemente al paragrafo 4, l'obbligo di firmare l'opposizione è soddisfatto a norma dell'articolo 7, paragrafo 3, del regolamento (UE) 2023/2844",
-         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32006R1896",
-         "aggiornamento": "",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "a6a0dacfddda807c"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 16 Reg. CE 1896/2006 (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola ue_opposizione_ingiunzione_europea"
       }
      ]
     },
@@ -462384,9 +462336,27 @@
      "motivo": "nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto"
     },
     "documenti": {
-     "stato": "mancante",
-     "voci": [],
-     "motivo": "nessun dato da raccogliere indicato dalle regole"
+     "stato": "compilata",
+     "voci": [
+      {
+       "testo": "data della notificazione dell'ingiunzione al convenuto",
+       "fonti": [],
+       "provenienza": "regola ue_opposizione_ingiunzione_europea",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "giudice d'origine e Stato membro",
+       "fonti": [],
+       "provenienza": "regola ue_opposizione_ingiunzione_europea",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "importo richiesto e ragioni della contestazione",
+       "fonti": [],
+       "provenienza": "regola ue_opposizione_ingiunzione_europea",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      }
+     ]
     },
     "questioni": {
      "stato": "mancante",
@@ -462443,13 +462413,25 @@
      "stato_biblioteca": "vigente"
     }
    ],
-   "strumenti": [],
+   "strumenti": [
+    {
+     "tipo": "regola_lex",
+     "id": "ue_opposizione_ingiunzione_europea",
+     "titolo": "Regola di Lex «ue_opposizione_ingiunzione_europea»",
+     "collegamento": ""
+    },
+    {
+     "tipo": "calcolatore",
+     "id": "calcola-termini",
+     "titolo": "Calcolo dei termini processuali",
+     "collegamento": "/scadenziario/calcola-termini"
+    }
+   ],
    "lacune": [
-    "Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.",
-    "Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).",
+    "Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).",
     "Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti."
    ],
-   "sintesi": "Norme di riferimento: art. 16 Reg. CE 1896/2006, art. 17 Reg. CE 1896/2006, art. 20 Reg. CE 1896/2006.",
+   "sintesi": "opposizione con il modulo standard F inviata al giudice d'origine che ha emesso l'ingiunzione.",
    "norme_abrogate": [],
    "ricerca_speciale": {},
    "descrizione": {
@@ -462465,11 +462447,10 @@
     ]
    },
    "fonti_dirette": 3,
-   "sezioni_compilate": 4,
+   "sezioni_compilate": 5,
    "sezioni_mancanti": [
     "Eccezioni e tranelli",
     "Prove e oneri",
-    "Documenti e dati da verificare",
     "Questioni interpretative",
     "Giurisprudenza che cita le norme (orientamenti da valutare)"
    ],
@@ -462480,10 +462461,10 @@
     "norma:reg1896:17": "3235dd166cf74538",
     "norma:reg1896:20": "6d941c7109c73b3f"
    },
-   "impronta": "f0c2afe22f6716a87e5017f8b2f587f4c0e5432877a7eceb16782756b951c489",
-   "revisione": 1,
-   "generata_il": "2026-12-09T11:16:50+01:00",
-   "ultimo_controllo": "2026-12-09T11:16:50+01:00",
+   "impronta": "c39a3f25ebaac3215a72fdda05e0d6a031361a4c8c37a10694c18d9d90e3299d",
+   "revisione": 2,
+   "generata_il": "2026-12-09T11:58:12+01:00",
+   "ultimo_controllo": "2026-12-09T11:58:12+01:00",
    "stato_ciclo": "attiva",
    "storia": [
     {
@@ -462491,6 +462472,12 @@
      "data": "2026-12-09T11:16:50+01:00",
      "impronta": "f0c2afe22f6716a8",
      "motivo": "prima generazione"
+    },
+    {
+     "revisione": 2,
+     "data": "2026-12-09T11:58:12+01:00",
+     "impronta": "c39a3f25ebaac321",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
    ]
   },
@@ -514234,12 +514221,37 @@
    "materia": "diritto dell'Unione europea",
    "titolo": "Ricorso di annullamento di un atto dell'Unione (art. 263 TFUE)",
    "tipo": "istituto",
-   "regole": [],
+   "regole": [
+    "ue_ricorso_annullamento"
+   ],
    "pipeline": "schede-istituto/1",
    "sezioni": {
     "presupposti": {
      "stato": "compilata",
      "voci": [
+      {
+       "testo": "Qualsiasi persona fisica o giuridica può proporre‚ alle condizioni previste al primo e secondo comma, un ricorso contro gli atti adottati nei suoi confronti o che la riguardano direttamente e individualmente, e contro gli atti regolamentari che la riguardano direttamente e che non comportano alcuna misura d'esecuzione.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "tfue:263",
+         "citazione": "art. 263 TFUE",
+         "rubrica": "Ricorso di annullamento",
+         "comma": "",
+         "ancora": "Qualsiasi persona fisica o giuridica può proporre‚ alle condizioni previste al primo e secondo comma, un ricorso contro gli atti adottati nei suoi confronti o che la riguardano direttamente e individualmente, e contro gli atti regolamentari che la riguardano direttamente e che non comportano alcuna misura d'esecuzione",
+         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:12016E263",
+         "aggiornamento": "09/12/2026",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "8cb31a442325c8a5"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "nozione nel testo di art. 263 TFUE",
+       "etichetta": "Nozione o fattispecie nel testo della norma"
+      },
       {
        "testo": "Articolo 263 (ex articolo 230 del TCE) La Corte di giustizia dell'Unione europea esercita un controllo di legittimità sugli atti legislativi, sugli atti del Consiglio, della Commissione e della Banca centrale europea che non siano raccomandazioni o pareri, nonché sugli atti del Parlamento europeo e del Consiglio europeo destinati a produrre effetti giuridici nei confronti di terzi.",
        "fonti": [
@@ -514285,29 +514297,6 @@
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
        "provenienza": "frase di art. 58 regolamento di procedura del Tribunale dell'Unione europea (norma di riferimento dell'istituto)",
        "etichetta": "Testo della norma, non sintesi dei presupposti"
-      },
-      {
-       "testo": "Articolo 60 Termine in ragione della distanza I termini processuali sono aumentati di un termine forfettario in ragione della distanza di dieci giorni.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "rptue:60",
-         "citazione": "art. 60 regolamento di procedura del Tribunale dell'Unione europea",
-         "rubrica": "Termine in ragione della distanza",
-         "comma": "",
-         "ancora": "Articolo 60 Termine in ragione della distanza I termini processuali sono aumentati di un termine forfettario in ragione della distanza di dieci giorni",
-         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32015Q0423(01)",
-         "aggiornamento": "09/12/2026",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "c3ea8011d32c166e"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 60 regolamento di procedura del Tribunale dell'Unione europea (norma di riferimento dell'istituto)",
-       "etichetta": "Testo della norma, non sintesi dei presupposti"
       }
      ]
     },
@@ -514320,53 +514309,7 @@
      "stato": "compilata",
      "voci": [
       {
-       "testo": "I ricorsi previsti dal presente articolo devono essere proposti nel termine di due mesi a decorrere, secondo i casi, dalla pubblicazione dell'atto, dalla sua notificazione al ricorrente ovvero, in mancanza, dal giorno in cui il ricorrente ne ha avuto conoscenza.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "tfue:263",
-         "citazione": "art. 263 TFUE",
-         "rubrica": "Ricorso di annullamento",
-         "comma": "",
-         "ancora": "I ricorsi previsti dal presente articolo devono essere proposti nel termine di due mesi a decorrere, secondo i casi, dalla pubblicazione dell'atto, dalla sua notificazione al ricorrente ovvero, in mancanza, dal giorno in cui il ricorrente ne ha avuto conoscenza",
-         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:12016E263",
-         "aggiornamento": "09/12/2026",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "8cb31a442325c8a5"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 263 TFUE (norma di riferimento dell'istituto)",
-       "etichetta": "Termine nel testo della norma"
-      },
-      {
-       "testo": "I termini processuali previsti dai trattati, dallo statuto e dal presente regolamento si computano nel modo seguente: a) se un termine espresso in giorni, in settimane, in mesi o in anni è calcolato dal momento in cui si verifica un evento o si compie un atto, il giorno nel quale si verifica tale evento o si compie tale atto non è incluso nel termine; b) un termine espresso in settimane, in mesi o in anni scade con lo spirare del giorno che, nell'ultima settimana, nell'ultimo mese o nell'ultimo anno, ha lo stesso nome o lo stesso numero del giorno in cui si è verificato l'evento o è stato compiuto l'atto a partire da cui il termine dev'essere calcolato; se, in un termine espresso in mesi o in anni, il giorno determinato per la sua scadenza manca nell'ultimo mese, il termine scade con lo spirare dell'ultimo giorno di detto mese; c) quando un termine è espresso in mesi e in giorni, si tiene conto dapprima dei mesi interi e poi dei giorni; d) i termini comprendono i sabati, le domeniche e le festività legalmente riconosciute; e) i termini non sono sospesi durante le ferie giudiziarie.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "rptue:58",
-         "citazione": "art. 58 regolamento di procedura del Tribunale dell'Unione europea",
-         "rubrica": "Computo dei termini",
-         "comma": "",
-         "ancora": "I termini processuali previsti dai trattati, dallo statuto e dal presente regolamento si computano nel modo seguente: a) se un termine espresso in giorni, in settimane, in mesi o in anni è calcolato dal momento in cui si verifica un evento o si compie un atto, il giorno nel quale si verifica tale evento o si compie tale atto non è incluso nel termine; b) un termine espresso in settimane, in mesi o",
-         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32015Q0423(01)",
-         "aggiornamento": "09/12/2026",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "1a8154f5ad9e3ee3"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 58 regolamento di procedura del Tribunale dell'Unione europea (norma di riferimento dell'istituto)",
-       "etichetta": "Termine nel testo della norma"
-      },
-      {
-       "testo": "Articolo 59 Ricorso contro un atto di un'istituzione pubblicato nella Gazzetta ufficiale dell'Unione europea Quando un termine per l'impugnazione di un atto di un'istituzione decorre dalla pubblicazione di detto atto nella Gazzetta ufficiale dell'Unione europea , tale termine dev'essere calcolato, ai sensi dell'articolo 58, paragrafo 1, lettera a), a partire dalla fine del quattordicesimo giorno successivo alla data di tale pubblicazione.",
+       "testo": "Se il termine decorre dalla pubblicazione nella Gazzetta ufficiale dell'Unione europea, si calcola dalla fine del quattordicesimo giorno successivo alla pubblicazione.",
        "fonti": [
         {
          "tipo": "norma",
@@ -514374,7 +514317,7 @@
          "citazione": "art. 59 regolamento di procedura del Tribunale dell'Unione europea",
          "rubrica": "Ricorso contro un atto pubblicato nella Gazzetta ufficiale dell'Unione europea",
          "comma": "",
-         "ancora": "Articolo 59 Ricorso contro un atto di un'istituzione pubblicato nella Gazzetta ufficiale dell'Unione europea Quando un termine per l'impugnazione di un atto di un'istituzione decorre dalla pubblicazione di detto atto nella Gazzetta ufficiale dell'Unione europea , tale termine dev'essere calcolato, ai sensi dell'articolo 58, paragrafo 1, lettera a), a partire dalla fine del quattordicesimo giorno s",
+         "ancora": "quattordicesimo giorno successivo",
          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32015Q0423(01)",
          "aggiornamento": "09/12/2026",
          "origine": "istantanea dell'archivio",
@@ -514384,9 +514327,52 @@
          "versione": "d18f697522d6d27c"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 59 regolamento di procedura del Tribunale dell'Unione europea (norma di riferimento dell'istituto)",
-       "etichetta": "Termine nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola ue_ricorso_annullamento"
+      },
+      {
+       "testo": "I termini processuali sono aumentati di un termine forfettario di dieci giorni in ragione della distanza.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "rptue:60",
+         "citazione": "art. 60 regolamento di procedura del Tribunale dell'Unione europea",
+         "rubrica": "Termine in ragione della distanza",
+         "comma": "",
+         "ancora": "termine forfettario in ragione della distanza di dieci giorni",
+         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32015Q0423(01)",
+         "aggiornamento": "09/12/2026",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "c3ea8011d32c166e"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola ue_ricorso_annullamento"
+      },
+      {
+       "testo": "Il giorno dell'evento non si conta; il termine in mesi scade il giorno con lo stesso numero; i termini comprendono sabati, domeniche e festività e non sono sospesi durante le ferie giudiziarie; se l'ultimo giorno è sabato, domenica o festività riconosciuta, la scadenza è prorogata alla fine del successivo giorno non festivo.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "rptue:58",
+         "citazione": "art. 58 regolamento di procedura del Tribunale dell'Unione europea",
+         "rubrica": "Computo dei termini",
+         "comma": "",
+         "ancora": "non è incluso nel termine",
+         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32015Q0423(01)",
+         "aggiornamento": "09/12/2026",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "1a8154f5ad9e3ee3"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola ue_ricorso_annullamento"
       }
      ]
     },
@@ -514394,7 +514380,7 @@
      "stato": "compilata",
      "voci": [
       {
-       "testo": "Qualsiasi persona fisica o giuridica può proporre‚ alle condizioni previste al primo e secondo comma, un ricorso contro gli atti adottati nei suoi confronti o che la riguardano direttamente e individualmente, e contro gli atti regolamentari che la riguardano direttamente e che non comportano alcuna misura d'esecuzione.",
+       "testo": "Qualsiasi persona fisica o giuridica può proporre ricorso contro gli atti adottati nei suoi confronti o che la riguardano direttamente e individualmente, e contro gli atti regolamentari che la riguardano direttamente e che non comportano misure d'esecuzione; i motivi sono incompetenza, violazione delle forme sostanziali, violazione dei trattati o delle regole relative alla loro applicazione, sviamento di potere.",
        "fonti": [
         {
          "tipo": "norma",
@@ -514402,7 +514388,7 @@
          "citazione": "art. 263 TFUE",
          "rubrica": "Ricorso di annullamento",
          "comma": "",
-         "ancora": "Qualsiasi persona fisica o giuridica può proporre‚ alle condizioni previste al primo e secondo comma, un ricorso contro gli atti adottati nei suoi confronti o che la riguardano direttamente e individualmente, e contro gli atti regolamentari che la riguardano direttamente e che non comportano alcuna misura d'esecuzione",
+         "ancora": "che la riguardano direttamente e individualmente",
          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:12016E263",
          "aggiornamento": "09/12/2026",
          "origine": "istantanea dell'archivio",
@@ -514412,9 +514398,30 @@
          "versione": "8cb31a442325c8a5"
         }
        ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 263 TFUE (norma di riferimento dell'istituto)",
-       "etichetta": "Rimedio nel testo della norma"
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola ue_ricorso_annullamento"
+      },
+      {
+       "testo": "Il ricorso va proposto nel termine di due mesi che decorre, secondo i casi, dalla pubblicazione dell'atto, dalla sua notificazione al ricorrente o, in mancanza, dal giorno in cui il ricorrente ne ha avuto conoscenza.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "tfue:263",
+         "citazione": "art. 263 TFUE",
+         "rubrica": "Ricorso di annullamento",
+         "comma": "",
+         "ancora": "nel termine di due mesi",
+         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:12016E263",
+         "aggiornamento": "09/12/2026",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "8cb31a442325c8a5"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola ue_ricorso_annullamento"
       }
      ]
     },
@@ -514429,9 +514436,27 @@
      "motivo": "nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto"
     },
     "documenti": {
-     "stato": "mancante",
-     "voci": [],
-     "motivo": "nessun dato da raccogliere indicato dalle regole"
+     "stato": "compilata",
+     "voci": [
+      {
+       "testo": "data di pubblicazione nella GUUE oppure di notificazione dell'atto",
+       "fonti": [],
+       "provenienza": "regola ue_ricorso_annullamento",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "istituzione che ha adottato l'atto",
+       "fonti": [],
+       "provenienza": "regola ue_ricorso_annullamento",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "posizione del ricorrente rispetto all'atto (destinatario o terzo)",
+       "fonti": [],
+       "provenienza": "regola ue_ricorso_annullamento",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      }
+     ]
     },
     "questioni": {
      "stato": "mancante",
@@ -514502,13 +514527,24 @@
      "stato_biblioteca": "vigente"
     }
    ],
-   "strumenti": [],
-   "lacune": [
-    "Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.",
-    "Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).",
-    "Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti."
+   "strumenti": [
+    {
+     "tipo": "regola_lex",
+     "id": "ue_ricorso_annullamento",
+     "titolo": "Regola di Lex «ue_ricorso_annullamento»",
+     "collegamento": ""
+    },
+    {
+     "tipo": "calcolatore",
+     "id": "calcola-termini",
+     "titolo": "Calcolo dei termini processuali",
+     "collegamento": "/scadenziario/calcola-termini"
+    }
    ],
-   "sintesi": "Norme di riferimento: art. 263 TFUE, art. 58 regolamento di procedura del Tribunale dell'Unione europea, art. 59 regolamento di procedura del Tribunale dell'Unione europea, art. 60 regolamento di procedura del Tribunale dell'Unione europea.",
+   "lacune": [
+    "Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare)."
+   ],
+   "sintesi": "ricorso di annullamento davanti al giudice dell'Unione europea (art. 263 TFUE).",
    "norme_abrogate": [],
    "ricerca_speciale": {
     "giudice_rito": {
@@ -514530,12 +514566,11 @@
     ]
    },
    "fonti_dirette": 4,
-   "sezioni_compilate": 3,
+   "sezioni_compilate": 4,
    "sezioni_mancanti": [
     "Eccezioni e tranelli",
     "Giudice e rito",
     "Prove e oneri",
-    "Documenti e dati da verificare",
     "Questioni interpretative",
     "Giurisprudenza che cita le norme (orientamenti da valutare)"
    ],
@@ -514547,10 +514582,10 @@
     "norma:rptue:59": "d18f697522d6d27c",
     "norma:rptue:60": "c3ea8011d32c166e"
    },
-   "impronta": "71814f92812e627326f301a42db7c5459cbca8d4a8df7d63a7a3e8e6f6e3c1e7",
-   "revisione": 1,
-   "generata_il": "2026-12-09T11:16:50+01:00",
-   "ultimo_controllo": "2026-12-09T11:16:50+01:00",
+   "impronta": "cdc6842e7efa6645b92cb10a7393bdcbb8b0d040e4a9e617e3d33737cebec9b7",
+   "revisione": 2,
+   "generata_il": "2026-12-09T11:58:12+01:00",
+   "ultimo_controllo": "2026-12-09T11:58:12+01:00",
    "stato_ciclo": "attiva",
    "storia": [
     {
@@ -514558,6 +514593,12 @@
      "data": "2026-12-09T11:16:50+01:00",
      "impronta": "71814f92812e6273",
      "motivo": "prima generazione"
+    },
+    {
+     "revisione": 2,
+     "data": "2026-12-09T11:58:12+01:00",
+     "impronta": "cdc6842e7efa6645",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
    ]
   },
@@ -522828,7 +522869,9 @@
    "materia": "diritto dell'Unione europea",
    "titolo": "Rinvio pregiudiziale alla Corte di giustizia dell'Unione europea",
    "tipo": "istituto",
-   "regole": [],
+   "regole": [
+    "ue_rinvio_pregiudiziale"
+   ],
    "pipeline": "schede-istituto/1",
    "sezioni": {
     "presupposti": {
@@ -522879,52 +522922,6 @@
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
        "provenienza": "frase di art. 267 TFUE (norma di riferimento dell'istituto)",
        "etichetta": "Testo della norma, non sintesi dei presupposti"
-      },
-      {
-       "testo": "Quando una questione del genere è sollevata in un giudizio pendente davanti a una giurisdizione nazionale, avverso le cui decisioni non possa proporsi un ricorso giurisdizionale di diritto interno, tale giurisdizione è tenuta a rivolgersi alla Corte.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "tfue:267",
-         "citazione": "art. 267 TFUE",
-         "rubrica": "Rinvio pregiudiziale",
-         "comma": "",
-         "ancora": "Quando una questione del genere è sollevata in un giudizio pendente davanti a una giurisdizione nazionale, avverso le cui decisioni non possa proporsi un ricorso giurisdizionale di diritto interno, tale giurisdizione è tenuta a rivolgersi alla Corte",
-         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:12016E267",
-         "aggiornamento": "09/12/2026",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "6d620cd84eddfbcd"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 267 TFUE (norma di riferimento dell'istituto)",
-       "etichetta": "Testo della norma, non sintesi dei presupposti"
-      },
-      {
-       "testo": "Quando una questione del genere è sollevata in un giudizio pendente davanti a una giurisdizione nazionale e riguardante una persona in stato di detenzione, la Corte statuisce il più rapidamente possibile.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "tfue:267",
-         "citazione": "art. 267 TFUE",
-         "rubrica": "Rinvio pregiudiziale",
-         "comma": "",
-         "ancora": "Quando una questione del genere è sollevata in un giudizio pendente davanti a una giurisdizione nazionale e riguardante una persona in stato di detenzione, la Corte statuisce il più rapidamente possibile",
-         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:12016E267",
-         "aggiornamento": "09/12/2026",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "6d620cd84eddfbcd"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 267 TFUE (norma di riferimento dell'istituto)",
-       "etichetta": "Testo della norma, non sintesi dei presupposti"
       }
      ]
     },
@@ -522939,9 +522936,53 @@
      "motivo": "da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)"
     },
     "rimedi": {
-     "stato": "mancante",
-     "voci": [],
-     "motivo": "nessuna conclusione verificata nelle regole dell'istituto"
+     "stato": "compilata",
+     "voci": [
+      {
+       "testo": "La Corte di giustizia è competente a pronunciarsi in via pregiudiziale sull'interpretazione dei trattati e sulla validità e l'interpretazione degli atti delle istituzioni, degli organi e degli organismi dell'Unione.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "tfue:267",
+         "citazione": "art. 267 TFUE",
+         "rubrica": "Rinvio pregiudiziale",
+         "comma": "",
+         "ancora": "in via pregiudiziale",
+         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:12016E267",
+         "aggiornamento": "09/12/2026",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "6d620cd84eddfbcd"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola ue_rinvio_pregiudiziale"
+      },
+      {
+       "testo": "Il giudice nazionale può rivolgersi alla Corte quando reputa la decisione sul punto necessaria per emanare la sua sentenza; il giudice contro le cui decisioni non è ammesso ricorso giurisdizionale di diritto interno è tenuto a farlo.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "tfue:267",
+         "citazione": "art. 267 TFUE",
+         "rubrica": "Rinvio pregiudiziale",
+         "comma": "",
+         "ancora": "qualora reputi necessaria per emanare la sua sentenza",
+         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:12016E267",
+         "aggiornamento": "09/12/2026",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "6d620cd84eddfbcd"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola ue_rinvio_pregiudiziale"
+      }
+     ]
     },
     "giudice_rito": {
      "stato": "mancante",
@@ -522954,9 +522995,33 @@
      "motivo": "nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto"
     },
     "documenti": {
-     "stato": "mancante",
-     "voci": [],
-     "motivo": "nessun dato da raccogliere indicato dalle regole"
+     "stato": "compilata",
+     "voci": [
+      {
+       "testo": "giudice e numero di ruolo della causa pendente",
+       "fonti": [],
+       "provenienza": "regola ue_rinvio_pregiudiziale",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "disposizione dell'Unione da interpretare",
+       "fonti": [],
+       "provenienza": "regola ue_rinvio_pregiudiziale",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "norma o clausola nazionale di cui si discute",
+       "fonti": [],
+       "provenienza": "regola ue_rinvio_pregiudiziale",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "quesito da proporre alla Corte",
+       "fonti": [],
+       "provenienza": "regola ue_rinvio_pregiudiziale",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      }
+     ]
     },
     "questioni": {
      "stato": "mancante",
@@ -522985,20 +523050,21 @@
      "stato_biblioteca": "vigente"
     }
    ],
-   "strumenti": [],
+   "strumenti": [
+    {
+     "tipo": "regola_lex",
+     "id": "ue_rinvio_pregiudiziale",
+     "titolo": "Regola di Lex «ue_rinvio_pregiudiziale»",
+     "collegamento": ""
+    }
+   ],
    "lacune": [
-    "Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.",
-    "Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).",
+    "Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).",
     "Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti."
    ],
-   "sintesi": "Norme di riferimento: art. 267 TFUE.",
+   "sintesi": "istanza al giudice della causa perché disponga il rinvio pregiudiziale alla Corte di giustizia (art. 267 TFUE).",
    "norme_abrogate": [],
    "ricerca_speciale": {
-    "rimedi": {
-     "esito": "nessuna",
-     "norme": [],
-     "cercato": "ricerca automatica per parole del nome dell'istituto spenta dopo la seconda revisione giuridica: la norma entra solo da una regola di Lex o dalla revisione"
-    },
     "giudice_rito": {
      "esito": "nessuna",
      "norme": [],
@@ -523024,14 +523090,12 @@
     ]
    },
    "fonti_dirette": 1,
-   "sezioni_compilate": 1,
+   "sezioni_compilate": 3,
    "sezioni_mancanti": [
     "Eccezioni e tranelli",
     "Termini",
-    "Rimedi e forme",
     "Giudice e rito",
     "Prove e oneri",
-    "Documenti e dati da verificare",
     "Questioni interpretative",
     "Giurisprudenza che cita le norme (orientamenti da valutare)"
    ],
@@ -523040,10 +523104,10 @@
    "dipendenze": {
     "norma:tfue:267": "6d620cd84eddfbcd"
    },
-   "impronta": "62a1b57ffba0e9092ed7a1d56136019799697077dd430a5e67887eddae48fa30",
-   "revisione": 1,
-   "generata_il": "2026-12-09T11:16:50+01:00",
-   "ultimo_controllo": "2026-12-09T11:16:50+01:00",
+   "impronta": "19867bfcdcc1d4f8e381d3993cbd846e424b0178599293cb1439ec80279115dd",
+   "revisione": 2,
+   "generata_il": "2026-12-09T11:58:12+01:00",
+   "ultimo_controllo": "2026-12-09T11:58:12+01:00",
    "stato_ciclo": "attiva",
    "storia": [
     {
@@ -523051,6 +523115,12 @@
      "data": "2026-12-09T11:16:50+01:00",
      "impronta": "62a1b57ffba0e909",
      "motivo": "prima generazione"
+    },
+    {
+     "revisione": 2,
+     "data": "2026-12-09T11:58:12+01:00",
+     "impronta": "19867bfcdcc1d4f8",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
    ]
   },

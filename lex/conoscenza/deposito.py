@@ -155,11 +155,13 @@ def aggiorna(nuove: list[dict[str, Any]], *, ora: str | None = None, archivio: P
 
 
 def aggiungi_nuove(nuove: list[dict[str, Any]], *, ora: str | None = None, archivio: Path | None = None,
-                   registro: Path | None = None) -> dict[str, Any]:
+                   registro: Path | None = None, rigenerate: list[dict[str, Any]] | None = None) -> dict[str, Any]:
     """Pubblica solo le schede di istituti nuovi del catalogo, senza rigenerare né toccare le altre.
 
     Serve quando si aggiunge un istituto (es. una materia senza scheda): la generazione completa ricalcolerebbe tutte
-    le schede con le regole di quel momento. Una scheda già presente non si sovrascrive mai (resta ad «aggiorna»).
+    le schede con le regole di quel momento. Una scheda già presente non si sovrascrive mai, salvo quelle passate in
+    ``rigenerate`` (istituto del catalogo cambiato, es. regole collegate): nuova revisione con lo storico, come in
+    ``aggiorna``.
     """
     ora = ora or adesso()
     dati = leggi_archivio(archivio)
@@ -175,7 +177,22 @@ def aggiungi_nuove(nuove: list[dict[str, Any]], *, ora: str | None = None, archi
         schede[s["id"]] = rec
         eventi.append(_evento("generazione", rec, ora, fonti=len(s["dipendenze"])))
         aggiunte.append(s["id"])
-    if not aggiunte:
+    aggiornate = []
+    for s in rigenerate or []:
+        p = schede.get(s["id"])
+        if p is None or p.get("impronta") == s["impronta"]:
+            continue
+        rev = int(p.get("revisione", 0)) + 1
+        motivo = "istituto del catalogo cambiato (regole o norme collegate)"
+        rec = dict(s)
+        rec.update(revisione=rev, generata_il=ora, ultimo_controllo=ora, stato_ciclo="attiva",
+                   storia=(p.get("storia", []) + [{"revisione": rev, "data": ora, "impronta": s["impronta"][:16],
+                                                    "motivo": motivo}])[-STORIA_MASSIMA:])
+        schede[s["id"]] = rec
+        eventi.append(_evento("aggiornamento", rec, ora, revisione_precedente=p.get("revisione"), motivo=motivo,
+                              **_differenze(p.get("dipendenze", {}), s["dipendenze"])))
+        aggiornate.append(s["id"])
+    if not aggiunte and not aggiornate:
         return {"aggiunte": []}
     nuovo = {**dati, "aggiornato_il": ora, "schede": dict(sorted(schede.items()))}
     _scrivi_atomico(archivio or ARCHIVIO, json.dumps(nuovo, ensure_ascii=False, indent=1) + "\n")
@@ -183,7 +200,7 @@ def aggiungi_nuove(nuove: list[dict[str, Any]], *, ora: str | None = None, archi
     with p_reg.open("a", encoding="utf-8") as f:
         for e in eventi:
             f.write(json.dumps(e, ensure_ascii=False, sort_keys=True) + "\n")
-    return {"aggiunte": aggiunte}
+    return {"aggiunte": aggiunte, "aggiornate": aggiornate}
 
 
 # --------------------------------------------------------------------------------------------- viste Markdown

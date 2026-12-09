@@ -65252,3 +65252,24 @@ scheda: ist-ingiunzione-pagamento-europea
 status: completato
 revision: 1
 fonti: 3
+
+## [2026-12-09T11:58:12+01:00] aggiornamento | Rinvio pregiudiziale alla Corte di giustizia dell'Unione europea
+event_id: 45818788fa86dacac71b
+scheda: ist-rinvio-pregiudiziale-ue
+status: completato
+revision: 1 -> 2
+motivo: istituto del catalogo cambiato (regole o norme collegate)
+
+## [2026-12-09T11:58:12+01:00] aggiornamento | Ricorso di annullamento di un atto dell'Unione (art. 263 TFUE)
+event_id: 9315aaa0ce03bfb015b4
+scheda: ist-ricorso-annullamento-ue
+status: completato
+revision: 1 -> 2
+motivo: istituto del catalogo cambiato (regole o norme collegate)
+
+## [2026-12-09T11:58:12+01:00] aggiornamento | Ingiunzione di pagamento europea (reg. CE 1896/2006)
+event_id: 0c3b2eed750fa674ccf5
+scheda: ist-ingiunzione-pagamento-europea
+status: completato
+revision: 1 -> 2
+motivo: istituto del catalogo cambiato (regole o norme collegate)

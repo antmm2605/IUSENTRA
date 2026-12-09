@@ -1,7 +1,7 @@
 """Rilascio delle schede di istituto: quali si mostrano all'avvocato e a Lex (lex/conoscenza/rilascio.py).
 
 Uso:
-  python scripts/conoscenza_rilascio.py nuove     # genera le schede dei soli istituti nuovi del catalogo
+  python scripts/conoscenza_rilascio.py nuove [ist-a,ist-b]  # schede dei soli istituti nuovi (e quelle indicate)
   python scripts/conoscenza_rilascio.py calcola   # ricalcola dati/rilascio_graduale.json (esposte ed escluse con motivo)
   python scripts/conoscenza_rilascio.py escluse   # elenca le schede escluse con il motivo
 
@@ -32,7 +32,10 @@ def main(argv: list[str]) -> int:
         _, istituti = carica()
         presenti = set(deposito.leggi_archivio().get("schede", {}))
         nuove = [genera_scheda(i) for i in istituti if i.id_scheda not in presenti]
-        print(json.dumps(deposito.aggiungi_nuove(nuove), ensure_ascii=False))
+        # «nuove ist-a,ist-b»: rigenera anche quelle schede (istituto del catalogo cambiato), senza toccare le altre.
+        chieste = set(argv[2].split(",")) if len(argv) > 2 else set()
+        rigenerate = [genera_scheda(i) for i in istituti if i.id_scheda in chieste and i.id_scheda in presenti]
+        print(json.dumps(deposito.aggiungi_nuove(nuove, rigenerate=rigenerate), ensure_ascii=False))
         return 0
     if passo == "calcola":
         r = rilascio.calcola(precedente=deposito.rilascio_dichiarato())

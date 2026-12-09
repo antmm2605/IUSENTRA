@@ -56811,7 +56811,9 @@
    "id": "rinvio_pregiudiziale_ue",
    "materia": "diritto dell'Unione europea",
    "nome": "Rinvio pregiudiziale alla Corte di giustizia dell'Unione europea",
-   "regole": [],
+   "regole": [
+    "ue_rinvio_pregiudiziale"
+   ],
    "norme": [
     {
      "chiave": "tfue:267",
@@ -56837,7 +56839,9 @@
    "id": "ricorso_annullamento_ue",
    "materia": "diritto dell'Unione europea",
    "nome": "Ricorso di annullamento di un atto dell'Unione (art. 263 TFUE)",
-   "regole": [],
+   "regole": [
+    "ue_ricorso_annullamento"
+   ],
    "norme": [
     {
      "chiave": "tfue:263",
@@ -56880,7 +56884,9 @@
    "id": "ingiunzione_pagamento_europea",
    "materia": "diritto dell'Unione europea",
    "nome": "Ingiunzione di pagamento europea (reg. CE 1896/2006)",
-   "regole": [],
+   "regole": [
+    "ue_opposizione_ingiunzione_europea"
+   ],
    "norme": [
     {
      "chiave": "reg1896:16",

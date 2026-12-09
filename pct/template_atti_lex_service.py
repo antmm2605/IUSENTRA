@@ -196,6 +196,9 @@ def riferimenti_anagrafici_atto(query: str) -> tuple[str, str]:
     if riferimento.startswith(("fascicolo ", "rg ", "r g ")):
         return "", ""
     cliente = re.sub(r"^(?:codice fiscale|c f|cf|partita iva|p iva)\s+", "", riferimento)
+    if cliente in {"cliente", "il cliente", "la cliente", "assistito", "assistita", "mio cliente", "mia cliente"}:
+        # «la procura alle liti per il cliente di questo fascicolo»: nessun nominativo, vale il cliente del fascicolo.
+        return "", ""
     fascicolo = re.split(r"\s+contro\s+", fascicoli[0], maxsplit=1)[0].strip() if fascicoli else ""
     return cliente, fascicolo
 

@@ -155,9 +155,119 @@ jobs:
                          r"postgres|redis|portainer|traefik|nginx|caddy|ollama)(?:[-_][0-9a-f]+)*")
               return value if re.fullmatch(pattern, value) else None
 
-          def directory_usage():
+          def technical_classification(name):
+              words = {"iusentra", "backup", "backups", "archive", "archives", "source", "sources",
+                       "preserved", "venv", "tmp", "temp", "release", "releases", "data", "staging", "old",
+                       "training", "lex", "model", "models", "cache", "downloads", "ollama", "intelligence"}
+              tokens = re.split(r"[-_.]+", name.lower().strip("."))
+              technical = sorted(set(tokens) & words)
+              safe = bool(technical) and len(name) <= 160 and all(token in words or re.fullmatch(
+                  r"(?:[0-9a-f]{8,64}|[12][0-9]{3}|[0-9]{2}|[12][0-9]{7}|v[0-9]{1,3})", token) for token in tokens)
+              return {"technical_category_tokens": technical, "technical_basename": name if safe else None,
+                      "classification_basis": "name_tokens_only_not_content_or_removal_proof"}
+
+          def suffix_category(name):
+              lower = name.lower()
+              for suffix in (".tar.gz", ".tar", ".zip", ".gz", ".xz", ".bz2", ".zst", ".sqlite", ".db", ".sql", ".bin", ".gguf"):
+                  if lower.endswith(suffix):
+                      return suffix
+              return ".tar.partNN" if re.search(r"\.tar\.part[0-9]{2}$", lower) else None
+
+          def metadata_kind(name):
+              lower = name.lower()
+              for suffixes, kind in (((".log", ".log.gz", ".log.zst"), "log"),
+                  ((".tar", ".zip", ".7z", ".gz", ".zst", ".xz", ".bz2"), "archive"),
+                  ((".py", ".pyc", ".js", ".ts", ".so", ".whl"), "code-or-package"),
+                  ((".bin", ".gguf", ".safetensors", ".pt"), "model-or-binary"),
+                  ((".pdf", ".eml", ".msg", ".doc", ".docx", ".p7m"), "document-format")):
+                  if lower.endswith(suffixes):
+                      return kind
+              return object_type(name)
+
+          def targeted_tree(path):
+              output = {"root_path_sha256": digest(path), **technical_classification(path.rsplit("/", 1)[-1]),
+                        "complete": False, "files": 0, "logical_bytes": 0, "allocated_bytes_sum": 0,
+                        "extension_classes": {}, "largest_files": [], "skipped": 0, "contents_read": False}
+              fd = open_directory(path)
+              device = os.fstat(fd).st_dev
+              def scan(current, relative):
+                  budget()
+                  require(len(relative) <= LIMITS["depth"])
+                  with os.scandir(current) as iterator:
+                      for entry in iterator:
+                          budget()
+                          COUNTS["entries"] += 1
+                          if COUNTS["entries"] > LIMITS["entries"]:
+                              raise BudgetExceeded()
+                          info = entry.stat(follow_symlinks=False)
+                          if info.st_dev != device or stat.S_ISLNK(info.st_mode):
+                              output["skipped"] += 1
+                              continue
+                          parts = relative + [entry.name]
+                          if stat.S_ISDIR(info.st_mode):
+                              child = os.open(entry.name, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW, dir_fd=current)
+                              try:
+                                  require((os.fstat(child).st_dev, os.fstat(child).st_ino) == (info.st_dev, info.st_ino))
+                                  scan(child, parts)
+                              finally:
+                                  os.close(child)
+                          elif stat.S_ISREG(info.st_mode):
+                              kind = metadata_kind(entry.name)
+                              output["files"] += 1
+                              output["logical_bytes"] += info.st_size
+                              output["allocated_bytes_sum"] += info.st_blocks * 512
+                              group = output["extension_classes"].setdefault(kind, {"files": 0, "bytes": 0})
+                              group["files"] += 1
+                              group["bytes"] += info.st_size
+                              output["largest_files"].append({"path_sha256": digest(path + "/" + "/".join(parts)),
+                                  "extension_class": kind, "suffix_cat": suffix_category(entry.name), "bytes": info.st_size, "allocated_bytes": info.st_blocks * 512,
+                                  "mtime": timestamp(info.st_mtime), "hardlinks": info.st_nlink,
+                                  "technical_category_tokens": technical_classification(entry.name)["technical_category_tokens"]})
+                              output["largest_files"] = sorted(output["largest_files"], key=lambda row: row["bytes"], reverse=True)[:12]
+                          else:
+                              output["skipped"] += 1
+              try:
+                  scan(fd, [])
+                  output["complete"] = output["skipped"] == 0
+              except Exception as exc:
+                  error("targeted_tree", exc)
+              finally:
+                  os.close(fd)
+              output["max_file_bytes"] = max((row["bytes"] for row in output["largest_files"]), default=0)
+              require(COUNTS["output_rows"] + len(output["largest_files"]) <= LIMITS["output_rows"])
+              COUNTS["output_rows"] += len(output["largest_files"])
+              return output
+
+          def selected_technical_trees():
+              targets = (("/opt/iusentra", "99c16a995e99aab2d160bb39695205f9aa676027b6cc4ad4ad8d5fccdd762460", "path"),
+                         ("/opt/iusentra/backups", "4805c95b157625267e88ae622f0dbfd4a10bb1b0475d6a41a4d492f406b2d426", "category"))
+              rows = []
+              output = {"rows": rows, "selection": "two_previously_observed_directory_hashes", "recursive_other_roots": False}
+              REPORT["selected_technical_trees"] = output
+              for parent, expected, mode in targets:
+                  fd = open_directory(parent)
+                  try:
+                      with os.scandir(fd) as iterator:
+                          for entry in iterator:
+                              budget()
+                              COUNTS["entries"] += 1
+                              if COUNTS["entries"] > LIMITS["entries"]:
+                                  raise BudgetExceeded()
+                              path = parent + "/" + entry.name
+                              observed = digest(path if mode == "path" else "structured:" + entry.name)
+                              if observed != expected:
+                                  continue
+                              info = entry.stat(follow_symlinks=False)
+                              require(stat.S_ISDIR(info.st_mode) and info.st_dev == os.fstat(fd).st_dev)
+                              append(rows, {"selected_id": expected, **targeted_tree(path)})
+                  finally:
+                      os.close(fd)
+              return output
+
+          def directory_usage(technical=False):
               # Solo byte aggregati: nessun nome privato o contenuto di file entra nel rapporto.
-              roots = ("/var/cache", "/tmp", "/opt/iusentra")
+              roots = (("/opt/iusentra/data/intelligence",) if technical else
+                       ("/var/log", "/var/lib/docker/containers", "/var/cache", "/tmp", "/opt/iusentra"))
               public_paths = set(roots) | {"/opt/iusentra/" + name for name in
                   ("repo", "data", "backups", "import", "tmp-backup-snapshot")} | {
                   "/opt/iusentra/data/backup", "/opt/iusentra/data/tenants",
@@ -166,7 +276,7 @@ jobs:
               excluded = "/opt/iusentra/data/tenants"
               timed_out = False
               try:
-                  result = subprocess.run(["du", "-x", "--max-depth=2", "--block-size=1", "--null",
+                  result = subprocess.run(["du", "-x", "--max-depth=" + ("3" if technical else "2"), "--block-size=1", "--null",
                       "--exclude=" + excluded, *roots], check=False, capture_output=True,
                       timeout=max(1, min(60, 110 - (time.monotonic() - START))))
                   raw, exit_code = result.stdout, result.returncode
@@ -180,7 +290,10 @@ jobs:
                   require(size.isdigit() and any(path == root.encode() or path.startswith(root.encode() + b"/") for root in roots))
                   require(len(rows) < 1024)
                   label = path.decode("utf-8", errors="replace")
-                  append(rows, {"path": label if label in public_paths else None,
+                  suffix = label.removeprefix("/opt/iusentra/data/intelligence/").split("/")
+                  public = label in public_paths or (technical and label.startswith("/opt/iusentra/data/intelligence/")
+                      and all(part in {"cache", "downloads", "ollama", "models"} for part in suffix))
+                  append(rows, {"path": label if public else None,
                       "path_sha256": hashlib.sha256(path).hexdigest(), "allocated_bytes": int(size)})
               complete = exit_code == 0 and not timed_out
               if not complete:
@@ -191,6 +304,101 @@ jobs:
                       "recursive_metadata_only": True,
                       "same_filesystem_only": True, "symlinks_followed": False,
                       "private_paths_hashed": True, "deletion_authorized": False}
+
+          def container_logs(item, docker_root):
+              row = {"container_id": item["id"], "driver": item["log_driver"] if item["log_driver"] in
+                     {"local", "json-file", "journald", "syslog", "none"} else None,
+                     "driver_sha256": digest(str(item["log_driver"] or "")), "contents_read": False,
+                     "files": 0, "logical_bytes": 0, "allocated_bytes_sum": 0, "max_file_bytes": 0,
+                     "rotated_files": 0, "symlinks_skipped": 0}
+              path = item["log_path"]
+              if not path:
+                  return {**row, "status": "driver_has_no_file_path"}
+              require(isinstance(path, str) and len(path) <= 4096 and os.path.normpath(path) == path
+                      and path.startswith(docker_root.rstrip("/") + "/containers/" + item["id"] + "/"))
+              parent, basename = path.rsplit("/", 1)
+              fd = open_directory(parent)
+              try:
+                  device = os.fstat(fd).st_dev
+                  with os.scandir(fd) as iterator:
+                      for entry in iterator:
+                          budget()
+                          COUNTS["entries"] += 1
+                          if COUNTS["entries"] > LIMITS["entries"]:
+                              raise BudgetExceeded()
+                          if entry.name != basename and not entry.name.startswith(basename + "."):
+                              continue
+                          info = entry.stat(follow_symlinks=False)
+                          if not stat.S_ISREG(info.st_mode) or info.st_dev != device:
+                              row["symlinks_skipped"] += 1
+                              continue
+                          row["files"] += 1
+                          row["rotated_files"] += entry.name != basename
+                          row["logical_bytes"] += info.st_size
+                          row["allocated_bytes_sum"] += info.st_blocks * 512
+                          row["max_file_bytes"] = max(row["max_file_bytes"], info.st_size)
+              finally:
+                  os.close(fd)
+              return {**row, "status": "measured", "path_sha256": digest(path)}
+
+          def rollback_metadata():
+              output = {"references": [], "contents_scope": "validated_image_references_only"}
+              parent = open_directory("/opt/iusentra")
+              try:
+                  try:
+                      fd = os.open(".iusentra-rollback-image", os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK, dir_fd=parent)
+                  except FileNotFoundError:
+                      return {**output, "present": False}
+                  try:
+                      info = os.fstat(fd)
+                      require(stat.S_ISREG(info.st_mode) and info.st_size <= 4096)
+                      payload = os.read(fd, 4097)
+                      after = os.fstat(fd)
+                      require(len(payload) == info.st_size and (info.st_dev, info.st_ino, info.st_mtime_ns, info.st_size) ==
+                              (after.st_dev, after.st_ino, after.st_mtime_ns, after.st_size))
+                  finally:
+                      os.close(fd)
+              finally:
+                  os.close(parent)
+              references = payload.decode("ascii").splitlines()
+              require(len(references) <= 32 and all(re.fullmatch(
+                  r"iusentra-(?:app|scheduler-worker|ocr-worker|frontend|presidi-frontend|frontend-audit):[0-9a-f]{10,40}", ref)
+                  for ref in references))
+              return {**output, "present": True, "references": references, "bytes": len(payload),
+                      "sha256": hashlib.sha256(payload).hexdigest(), "mtime": timestamp(info.st_mtime)}
+
+          def filesystem_types():
+              result = {}
+              for path in ("/", "/opt/iusentra/backups"):
+                  fd = open_directory(path) if path != "/" else os.open("/", os.O_RDONLY | os.O_DIRECTORY)
+                  try:
+                      kind = command(["findmnt", "-n", "-o", "FSTYPE", "--target", path])
+                      require(re.fullmatch(r"[A-Za-z0-9_.-]{1,32}", kind))
+                      result[path] = kind
+                  finally:
+                      os.close(fd)
+              return {"types": result, "write_probe_performed": False, "reflink_support_tested": False}
+
+          def image_usage_detail(docker):
+              rows, header = [], None
+              for line in command(docker + ["system", "df", "-v"]).splitlines():
+                  if line.startswith("REPOSITORY"):
+                      header = re.split(r"\s{2,}", line.strip())
+                      require(all(key in header for key in ("IMAGE ID", "SIZE", "SHARED SIZE", "UNIQUE SIZE", "CONTAINERS")))
+                      continue
+                  if header is None:
+                      continue
+                  if not line.strip():
+                      break
+                  values = re.split(r"\s{2,}", line.strip())
+                  require(len(values) == len(header) and len(rows) < LIMITS["docker_objects"])
+                  fields = dict(zip(header, values))
+                  require(re.fullmatch(r"[0-9a-f]{12,64}", fields["IMAGE ID"]) and fields["CONTAINERS"].isdigit())
+                  sizes = {key.lower().replace(" ", "_"): fields[key] for key in ("SIZE", "SHARED SIZE", "UNIQUE SIZE")}
+                  require(all(re.fullmatch(r"[0-9]+(?:\.[0-9]+)?(?:[kMGTPE]?B)", value) for value in sizes.values()))
+                  append(rows, {"image_id_prefix": fields["IMAGE ID"], "containers": int(fields["CONTAINERS"]), **sizes})
+              require(header is not None)
+              return {"images": rows, "unknown_repository_names_emitted": False, "sizes_are_cli_estimates": True}
 
           def docker_inventory():
               context = command(["docker", "context", "show"])
@@ -215,6 +423,7 @@ jobs:
                       and all(re.fullmatch(r"[0-9a-f]{64}", item) for item in ids))
               form = ('{"id":{{json .Id}},"name":{{json .Name}},"image_id":{{json .Image}},'
                       '"status":{{json .State.Status}},"running":{{json .State.Running}},'
+                      '"log_path":{{json .LogPath}},"log_driver":{{json .HostConfig.LogConfig.Type}},'
                       '"project":{{json (index .Config.Labels "com.docker.compose.project")}},'
                       '"service":{{json (index .Config.Labels "com.docker.compose.service")}}}')
               containers = []
@@ -222,11 +431,15 @@ jobs:
                   containers.extend(json.loads(line) for line in command(docker + [
                       "container", "inspect", *ids[start:start + 100], "--format", form]).splitlines())
               require({item["id"] for item in containers} == set(ids))
-              stopped, references = [], {}
+              stopped, references, logs = [], {}, []
               for item in containers:
                   require(re.fullmatch(r"sha256:[0-9a-f]{64}", item["image_id"]))
                   references.setdefault(item["image_id"], {"running": 0, "stopped": 0})
                   references[item["image_id"]]["running" if item["running"] else "stopped"] += 1
+                  try:
+                      append(logs, container_logs(item, daemon["root"]))
+                  except Exception as exc:
+                      error("container_log_metadata", exc)
                   if item["running"]:
                       continue
                   require(item["status"] in {"created", "restarting", "paused", "exited", "dead", "removing"})
@@ -237,24 +450,39 @@ jobs:
                               "compose_service_sha256": digest(str(item["service"] or ""))})
                   project = str(item["project"] or "")
                   row["compose_project"] = project if re.fullmatch(r"iusentra(?:[-_](?:prod|production|hetzner|local))?", project) else None
-                  stopped.append(row)
+                  append(stopped, row)
               image_ids = sorted(set(command(docker + ["image", "ls", "-aq", "--no-trunc"]).split()))
               require(len(image_ids) <= LIMITS["docker_objects"]
                       and all(re.fullmatch(r"sha256:[0-9a-f]{64}", item) for item in image_ids))
               images = []
+              rollback = rollback_metadata()
+              repo_head = command(["git", "-C", "/opt/iusentra/repo", "rev-parse", "HEAD"])
+              require(re.fullmatch(r"[0-9a-f]{40}", repo_head))
               for start in range(0, len(image_ids), 100):
                   for line in command(docker + ["image", "inspect", *image_ids[start:start + 100],
-                          "--format", '{"id":{{json .Id}},"tags":{{json .RepoTags}},"bytes":{{json .Size}}}']).splitlines():
+                          "--format", '{"id":{{json .Id}},"tags":{{json .RepoTags}},"bytes":{{json .Size}},'
+                          '"revision":{{json (index .Config.Labels "org.opencontainers.image.revision")}},'
+                          '"version":{{json (index .Config.Labels "org.opencontainers.image.version")}},'
+                          '"title":{{json (index .Config.Labels "org.opencontainers.image.title")}}}']).splitlines():
                       item = json.loads(line)
                       tags = item.pop("tags") or []
+                      title, version, revision = item.pop("title"), item.pop("version"), item.pop("revision")
+                      item["oci_title_iusentra"] = title == "IUSENTRA"
+                      item["oci_revision"] = revision if re.fullmatch(r"[0-9a-f]{40}", str(revision or "")) else None
+                      item["oci_version"] = version if re.fullmatch(r"[0-9]+(?:\.[0-9]+){1,3}", str(version or "")) else None
                       item["iusentra_tags"] = [tag for tag in tags if re.fullmatch(
                           r"iusentra-(?:app|scheduler-worker|ocr-worker|frontend|presidi-frontend|frontend-audit):[A-Za-z0-9_.-]+", tag)]
                       item["other_tag_sha256"] = [digest(tag) for tag in tags if tag not in item["iusentra_tags"]]
                       item["container_references"] = references.get(item["id"], {"running": 0, "stopped": 0})
-                      images.append(item)
+                      item["protected_by_container_reference"] = any(item["container_references"].values())
+                      item["protected_by_rollback_reference"] = bool(set(tags) & set(rollback["references"]))
+                      item["matches_repository_head_tag"] = any(tag.rsplit(":", 1)[-1] == repo_head for tag in item["iusentra_tags"])
+                      append(images, item)
+              capture("docker_image_usage_detail", lambda: image_usage_detail(docker))
               return {"system_df": usage, "containers_total": len(containers),
                       "running_count": sum(bool(item["running"]) for item in containers),
-                      "stopped": stopped, "images": images,
+                      "stopped": stopped, "images": images, "container_logs": logs,
+                      "repository_head": repo_head, "rollback": rollback,
                       "unrecognized_names_and_labels_hashed": True,
                       "reclaimable_is_not_cleanup_authorization": True}
 
@@ -416,7 +644,7 @@ jobs:
                           has_database = has_database or is_database
                           row = {"file_id": digest(role + ":" + "/".join(parts + [entry.name])),
                                  "snapshot_id": digest(role + ":" + "/".join(parts)), **category(role, parts), **versions(parts),
-                                 "type": kind, "bytes": info.st_size, "allocated_bytes": info.st_blocks * 512,
+                                 "type": kind, "suffix_cat": suffix_category(entry.name), "bytes": info.st_size, "allocated_bytes": info.st_blocks * 512,
                                  "mtime": timestamp(info.st_mtime), "hardlinks": info.st_nlink}
                           if "supplemental-technical" in parts:
                               row["content_address_sha256"] = next((part for part in reversed(parts) if re.fullmatch(r"[0-9a-f]{64}", part)), None)
@@ -460,9 +688,12 @@ jobs:
 
           try:
               capture("filesystem_root", lambda: filesystem("/"))
+              capture("filesystem_types", filesystem_types)
               capture("docker", docker_inventory)
               for role, path in ROOTS.items():
                   capture("backups_" + role, lambda role=role, path=path: backup_inventory(role, path))
+              capture("selected_technical_trees", selected_technical_trees)
+              capture("intelligence_usage", lambda: directory_usage(technical=True))
               capture("directory_usage", directory_usage)
           except Exception as exc:
               error("observation_budget", exc)

@@ -1058,6 +1058,10 @@ def _compilati(payload: dict[str, Any], cliente: Any, fascicolo: Any, gia: list[
         valore = _testo(payload.get(campo))
         if not valore or valore.startswith("["):
             continue
+        # Un dato preso dall'IndicePA si elenca una volta sola, con la sua fonte (non come «anagrafica»).
+        if campo.startswith("_counterparty") and any(d.fonte.startswith("IndicePA") and d.valore and valore.startswith(d.valore)
+                                                     for d in gia):
+            continue
         if campo in {"recipient_or_court", "case_reference_display"} and dalla_domanda_fascicolo:
             continue
         out.append(Dato(etichetta, valore, fonte))

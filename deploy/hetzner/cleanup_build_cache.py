@@ -34,7 +34,7 @@ OFFLINE_PILOT_ROLES = {
 PILOT_IMAGE_FORMAT = ('{"id":{{json .ID}},'
                       '"revision":{{json (index .Config.Labels "org.opencontainers.image.revision")}},'
                       '"version":{{json (index .Config.Labels "org.opencontainers.image.version")}},'
-                      '"title":{{json (index .Config.Labels "org.opencontainers.image.title")}}')
+                      '"title":{{json (index .Config.Labels "org.opencontainers.image.title")}}}')
 # ID è il campo Go: Id forza il fallback JSON, che cambia i tipi e i campi null.
 CONTAINER_FORMAT = ('{{$data := ""}}{{$socket := ""}}{{range .Mounts}}'
                     '{{if eq .Destination "/data"}}{{$data = .Source}}{{end}}'

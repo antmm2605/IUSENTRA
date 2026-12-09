@@ -12,6 +12,7 @@ import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
+from urllib.parse import unquote
 
 import pytest
 
@@ -597,3 +598,73 @@ def test_missing_or_mismatched_pilot_image_identity_fails_closed(engine, metadat
     report = perform(engine)
     assert not report["ok"] and "pilot_image_identity_invalid" in report["errors"]
     assert not report["cleanup_attempted"] and not engine.pruned
+
+
+@pytest.mark.parametrize("labels", [
+    {"org.opencontainers.image.title": "IUSENTRA",
+     "org.opencontainers.image.version": "2.489.31",
+     "org.opencontainers.image.revision": "a" * 40},
+    {"org.opencontainers.image.title": 'IUSENTRA "quoted"\\title\nline',
+     "org.opencontainers.image.version": "synthetic\\version",
+     "org.opencontainers.image.revision": "not-a-revision"},
+    None,
+])
+def test_real_docker_image_inspect_renders_complete_selected_json(tmp_path, labels):
+    docker = shutil.which("docker")
+    if docker is None:
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            pytest.fail("Docker CLI obbligatorio per il formatter image-inspect in CI")
+        pytest.skip("Docker CLI non disponibile nell'ambiente locale")
+    image_id = "sha256:" + "d" * 64
+    body = {"Id": image_id, "Config": {
+        "Labels": labels, "Env": ["SYNTHETIC_SECRET=must-not-appear"],
+        "Cmd": ["must-not-appear"], "Entrypoint": ["must-not-appear"]}}
+    requests = []
+
+    class Handler(BaseHTTPRequestHandler):
+        def do_HEAD(self):
+            self.do_GET()
+
+        def do_GET(self):
+            requests.append((self.command, self.path))
+            if self.path == "/_ping":
+                payload = b"OK"
+            elif unquote(self.path) == "/v1.47/images/" + image_id + "/json":
+                payload = json.dumps(body).encode()
+            else:
+                self.send_error(404)
+                return
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Api-Version", "1.47")
+            self.send_header("Content-Length", str(len(payload)))
+            self.end_headers()
+            if self.command != "HEAD":
+                self.wfile.write(payload)
+
+        def log_message(self, *_):
+            pass
+
+    server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+    thread = Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    env = {key: value for key, value in os.environ.items() if key not in {
+        "DOCKER_HOST", "DOCKER_CONTEXT", "DOCKER_TLS_VERIFY", "DOCKER_CERT_PATH", "BUILDX_BUILDER"}}
+    env.update(DOCKER_API_VERSION="1.47", DOCKER_CONFIG=str(tmp_path / "docker-config"))
+    try:
+        result = subprocess.run(
+            [docker, "--host", f"tcp://127.0.0.1:{server.server_port}", "image", "inspect",
+             image_id, "--format", cleanup.PILOT_IMAGE_FORMAT],
+            check=False, capture_output=True, text=True, timeout=15, env=env)
+    finally:
+        server.shutdown()
+        thread.join(timeout=5)
+        server.server_close()
+    assert result.returncode == 0, result.stderr
+    actual = json.loads(result.stdout)
+    assert actual == {"id": image_id,
+                      "title": (labels or {}).get("org.opencontainers.image.title", ""),
+                      "revision": (labels or {}).get("org.opencontainers.image.revision", ""),
+                      "version": (labels or {}).get("org.opencontainers.image.version", "")}
+    assert "must-not-appear" not in result.stdout
+    assert requests and all(method in ("GET", "HEAD") for method, _ in requests)

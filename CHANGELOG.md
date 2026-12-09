@@ -1,3 +1,8 @@
+## 2.490.36 — 09/12/2026
+
+- Predispone il recupero della sola cache di build Docker inutilizzata prima del backup e dopo il deploy, previa identificazione del daemon IUSENTRA. La verifica dello spazio richiesto per il backup resta invariata.
+- Conserva le protezioni di archivi, volumi, immagini in uso e di ripristino; il recupero dello spazio produce una ricevuta verificabile, distinta dall'esito della distribuzione.
+
 ## 2.490.35 — 08/12/2026
 
 - Allinea gli override delle dipendenze frontend alle correzioni di sicurezza di glob, hono, minimatch, ws e cross-spawn, rimuovendo i vincoli che impedivano l'aggiornamento automatico.

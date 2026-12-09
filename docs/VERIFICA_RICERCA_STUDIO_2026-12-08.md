@@ -1,9 +1,24 @@
 # Verifica Ricerca Studio — 8 dicembre 2026
 
+Verifica integrata locale della candidata 2.490.36 (9 dicembre, Europe/Rome):
+**132 test superati in 30,53 secondi**, su cache, manutenzione, retention,
+rollback, backup strutturati, sincronizzazione del deploy, packaging e API.
+Il numero dei casi locali è distinto dai 132 check richiesti su GitHub.
+Sono inclusi 27 nuovi casi dell'helper cache e sette casi aggiuntivi di
+integrazione/contesto nella suite post-deploy. Ruff e pre-push superati;
+nessuna prova Docker reale locale disponibile. Il riscontro sul daemon e
+lo spazio effettivamente recuperabile devono ancora essere osservati nel
+workflow della nuova revisione, prima di dichiarare riuscito il rilascio.
+
 ## Perimetro e stato della candidata
 
-Base: `main`, commit `e553eac7504ac6ec86c2c8f66e9b30bcbbc1d1b8`.
-Versione candidata: **2.490.34**.
+Base della correzione iniziale: `main`, commit
+`e553eac7504ac6ec86c2c8f66e9b30bcbbc1d1b8`, versione **2.490.33**.
+Correzione iniziale pubblicata: commit
+`753bd0cc5e4a27b9ba64f3f465498fcd2be64426`, versione **2.490.34**.
+Base del seguito corrente: `main`, commit
+`299abe14d4d000c6afd6dfd6afe8e19c7d7fd92c`, versione **2.490.35**.
+Versione candidata attuale: **2.490.36**.
 
 La richiesta riguarda il limite applicato prima dei permessi nella ricerca
 SQLite, i filtri aggiuntivi di Lex e le regressioni su FTS, LIKE, paginazione
@@ -11,9 +26,11 @@ e visibilità. Sono stati usati soltanto dati sintetici in directory temporanee.
 Nessun archivio reale è stato consultato, modificato o reindicizzato durante
 lo sviluppo. La patch non introduce migrazioni né modifica le regole RBAC.
 
-Stato alla preparazione del commit: controlli automatici locali superati;
-CI del nuovo SHA e relativo deploy da riscontrare. **Non verificato su
-macchina reale**: questa sessione non dispone della copia Docker dell'utente
+La CI completa della 2.490.35 è passata; il deploy si è fermato prima della
+build perché lo spazio libero non soddisfaceva il requisito del backup.
+Il seguito 2.490.36 è ancora da verificare in CI e sul server, come descritto
+in fondo al verbale. **Non verificato su macchina reale**: questa sessione
+non dispone della copia Docker dell'utente
 su `127.0.0.1:8080`. Le prove sotto non costituiscono accettazione visiva su
 quella macchina. Il workflow esistente distribuisce solo dopo i gate dello
 stesso commit; il suo esito va verificato separatamente.
@@ -85,7 +102,7 @@ la nuova callback fallivano inizialmente anche perché il parametro non era
 ancora presente; questa distinzione evita di attribuire tutti i fallimenti
 alla sola prova dei 300 privati.
 
-## Controlli eseguiti
+## Controlli della correzione iniziale 2.490.34
 
 Ambiente isolato: Python 3.12.16; dipendenze di test installate rispettando
 `requirements/constraints.txt`, senza modificare dipendenze del progetto.
@@ -180,7 +197,7 @@ In caso di errore, fermarsi al gate che lo segnala; il ripristino del codice
 segue la procedura del profilo `deploy/hetzner`, senza ripristinare database
 per una modifica che non ne cambia schema o contenuti.
 
-## Seguito della pubblicazione: candidata 2.490.35
+## Seguito della pubblicazione: 2.490.35
 
 La 2.490.34 è stata pubblicata su `main` nel commit
 `753bd0cc5e4a27b9ba64f3f465498fcd2be64426`, con albero identico a quello
@@ -208,9 +225,9 @@ e socket non dimostrati orfani restano conservati e dichiarati.
 I collegamenti fra workflow, script di pulizia, backup e servizi sono stati
 ricostruiti dai sorgenti (**INFERRED**); Graphify non è disponibile in questa
 sessione. La suite aggiuntiva è registrata nel core (fase 10) e nella
-copertura critica. Il nuovo commit richiede nuovamente CI completa,
-verifica della release realmente in esecuzione e ricevuta della manutenzione;
-nessuno di questi esiti remoti è sostituito dalle prove locali.
+copertura critica. La CI completa, la verifica della release realmente in
+esecuzione e la ricevuta della manutenzione costituiscono controlli distinti;
+nessuno degli esiti remoti è sostituito dalle prove locali.
 
 La verifica integrata della 2.490.35 comprende **98 test Python superati in
 31,09 secondi**, su manutenzione, protezione del rollback, retention,
@@ -222,3 +239,52 @@ della provenienza, il typecheck e la build Vite. I 905 sorgenti e 330 asset
 risultano concordanti: nessun asset pubblicato cambia, soltanto il manifesto
 dei tre input aggiornati. I test usano dati sintetici e non attestano una
 prova sulla macchina Windows/Docker reale dell'utente.
+
+## CI accettata e ostacolo al deploy della 2.490.35
+
+Il commit `299abe14d4d000c6afd6dfd6afe8e19c7d7fd92c` ha superato tutti
+i **132 controlli richiesti e il gate finale**: [run CI](https://github.com/antmm2605/IUSENTRA/actions/runs/48180978472)
+e [Required Gates](https://github.com/antmm2605/IUSENTRA/actions/runs/48180978570).
+La copertura critica è
+stata accettata al **90,67144%**, rispetto al **90,65239%** della baseline,
+con **zero righe precedentemente coperte perse**. Non sono state modificate
+soglie o regole per ottenere l'accettazione. Il gate ha rimisurato la
+baseline, confermando i suoi 78.398 statement coperti su 86.482; la candidata
+ne copre 78.458 su 86.530. Il
+[confronto della copertura](https://github.com/antmm2605/IUSENTRA/actions/runs/48180978472/job/147904776258)
+riporta `status: accepted`, `blocking: false` e nessuna riga coperta persa.
+SHA-256 dell'archivio della ricevuta:
+`2b2f087420d786e15b862755b14b36b76a542a35512180f88b3a0e44f1b57ac1`.
+
+Il [successivo tentativo di deploy](https://github.com/antmm2605/IUSENTRA/actions/runs/48180978639/job/147883774693)
+si è fermato **prima della build**:
+il controllo preventivo del backup ha rilevato **20,455 GB liberi** contro
+**31,675 GB richiesti**. Questo esito non attesta una distribuzione della
+2.490.35 né l'esecuzione della manutenzione successiva al deploy. La verifica
+effettiva della release in esecuzione rimane aperta. Il controllo immagini
+sempre eseguito ha conservato tre immagini e non ne ha rimosse; lo step
+della ricevuta di manutenzione dopo il deploy è stato saltato.
+
+## 9 dicembre 2026 — Recupero dello spazio: candidata 2.490.36
+
+La candidata predispone il recupero della sola cache di build Docker
+inutilizzata, prima del backup e dopo il deploy, subordinato all'identificazione
+del daemon IUSENTRA. Mantiene il requisito di spazio libero del backup,
+senza usare archivi, volumi o immagini come fonte di spazio da eliminare.
+Le operazioni e i relativi esiti devono risultare in una ricevuta.
+
+La versione è allineata nelle fonti di packaging e nel contratto OpenAPI
+generato. Le dipendenze restano quelle della 2.490.35, con audit completo
+già a zero; questo seguito non introduce ulteriori aggiornamenti.
+
+Verifiche locali della versione e del bundle: **20 test packaging/OpenAPI
+superati in 27,43 secondi**, generatore dei contratti in modalità `--check`
+concordante e build Vite completata in 3,29 secondi. Il controllo della
+provenienza conferma **905 sorgenti e 330 asset**: tutti gli asset restano
+identici, cambia soltanto l'impronta di `frontend/package.json` nel manifesto.
+Resta l'avviso Vite preesistente sull'import statico e dinamico di
+`RiscontriProcessuali.tsx`; la build si conclude correttamente.
+
+La nuova candidata richiede il completamento dei controlli sulla manutenzione,
+CI completa sul nuovo SHA, deploy e controllo reale della release prima di
+poter attestare la manutenzione finale del server.

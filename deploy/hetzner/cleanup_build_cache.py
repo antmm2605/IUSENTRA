@@ -1,0 +1,356 @@
+#!/usr/bin/env python3
+"""Cache rigenerabile del daemon locale IUSENTRA; nessuna pulizia di dati o immagini."""
+from __future__ import annotations
+
+import argparse
+import fcntl
+import hashlib
+import json
+import os
+import re
+import shutil
+import stat
+import subprocess
+import tempfile
+import time
+from contextlib import contextmanager, suppress
+from pathlib import Path
+from urllib.parse import urlsplit
+
+NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,63}")
+SHA = re.compile(r"[0-9a-f]{40}")
+SOCKETS = {"unix:///var/run/docker.sock", "unix:///run/docker.sock"}
+PROJECTS = {"iusentra", "iusentra-management"}
+CONTAINER_FORMAT = ('{{$data := ""}}{{$socket := ""}}{{range .Mounts}}'
+                    '{{if eq .Destination "/data"}}{{$data = .Source}}{{end}}'
+                    '{{if eq .Destination "/run/translation"}}{{$socket = .Source}}{{end}}{{end}}'
+                    '{"id":{{json .Id}},"image_id":{{json .Image}},"image":{{json .Config.Image}},'
+                    '"name":{{json .Name}},"running":{{json .State.Running}},"health":'
+                    '{{if .State.Health}}{{json .State.Health.Status}}{{else}}"missing"{{end}},'
+                    '"project":{{json (index .Config.Labels "com.docker.compose.project")}},'
+                    '"service":{{json (index .Config.Labels "com.docker.compose.service")}},'
+                    '"component":{{json (index .Config.Labels "io.iusentra.component")}},'
+                    '"translation":{{json (eq (join .Config.Entrypoint " ") "python /app/deploy/translation/run_verified_worker.py")}},'
+                    '"data":{{json $data}},"socket_dir":{{json $socket}}}')
+HISTORY_FORMAT = ('{"context":{{json .Context}},"repository":{{json .VCSRepository}},'
+                  '"revision":{{json .VCSRevision}},"status":{{json .Status}}}')
+
+
+class CleanupError(RuntimeError):
+    """Errore tecnico senza output, credenziali o argomenti dei sottoprocessi."""
+
+
+class HistoryUnavailable(CleanupError):
+    """La versione installata non implementa il comando/API della history."""
+
+
+ERRORS = (CleanupError, OSError, ValueError, TypeError, KeyError, IndexError, AttributeError)
+
+
+def error_code(exc):
+    return str(exc) if isinstance(exc, CleanupError) else type(exc).__name__
+
+
+def require(value, code):
+    if not value:
+        raise CleanupError(code)
+
+
+def command(args):
+    try:
+        env = dict(os.environ)
+        if args[0] == "docker":
+            env.pop("BUILDX_BUILDER", None)
+        value = subprocess.run(args, check=True, capture_output=True, text=True, timeout=300, env=env).stdout.strip()
+        require(len(value) <= 8 * 1024 * 1024, "command_output_limit")
+        return value
+    except subprocess.CalledProcessError as exc:
+        if "history" in args and re.search(
+                r'unknown command [^\n]*history|unknown command [^\n]*(?:ls|inspect)[^\n]*history|'
+                r'history[^\n]*not supported|unknown (?:method|service)[^\n]*(?:BuildHistory|History)|'
+                r'Unimplemented[^\n]*[Hh]istory', exc.stderr or "", re.IGNORECASE):
+            raise HistoryUnavailable("build_history_unsupported") from exc
+        raise CleanupError("command_failed:" + Path(args[0]).name + ":exit_" + str(exc.returncode)) from exc
+    except (OSError, subprocess.SubprocessError) as exc:
+        raise CleanupError("command_failed:" + Path(args[0]).name) from exc
+
+
+def safe_path(path):
+    require(not any(item.is_symlink() for item in (path, *path.parents)), "symlink_rejected")
+    return path
+
+
+@contextmanager
+def locked(path):
+    descriptor = os.open(safe_path(path), os.O_CREAT | os.O_RDWR | os.O_NOFOLLOW, 0o600)
+    try:
+        require(stat.S_ISREG(os.fstat(descriptor).st_mode), "lock_not_regular")
+        fcntl.flock(descriptor, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        yield
+    finally:
+        os.close(descriptor)
+
+
+def rows(value):
+    result = json.loads(value) if value.startswith("[") else [json.loads(line) for line in value.splitlines()]
+    require(isinstance(result, list) and all(isinstance(item, dict) for item in result), "invalid_json_shape")
+    return result
+
+
+def project_repository(value):
+    value = str(value or "")
+    if value.startswith("git@github.com:"):
+        value = "https://github.com/" + value.removeprefix("git@github.com:")
+    parsed = urlsplit(value)
+    return parsed.hostname == "github.com" and parsed.path.rstrip("/").removesuffix(".git").lower() == "/antmm2605/iusentra"
+
+
+def local_daemon(execute):
+    context = execute(["docker", "context", "show"])
+    require(NAME.fullmatch(context), "invalid_docker_context")
+    host = json.loads(execute(["docker", "context", "inspect", context, "--format", "{{json .Endpoints.docker.Host}}"] ))
+    require(host in SOCKETS, "docker_daemon_not_local")
+    require(not os.environ.get("DOCKER_HOST") or os.environ.get("DOCKER_CONTEXT")
+            or os.environ["DOCKER_HOST"] in SOCKETS, "docker_host_not_local")
+    config = Path(os.environ.get("BUILDX_CONFIG") or (Path(os.environ.get("DOCKER_CONFIG", str(Path.home() / ".docker"))) / "buildx"))
+    descriptor = safe_path(config / "instances" / context)
+    if descriptor.exists():
+        require(descriptor.is_file() and descriptor.stat().st_size <= 262144, "builder_descriptor_invalid")
+        item = json.loads(descriptor.read_text())
+        require(isinstance(item, dict) and item.get("Name") == context and item.get("Driver") == "docker"
+                and isinstance(item.get("Nodes"), list) and item["Nodes"]
+                and all(isinstance(node, dict) and node.get("Endpoint") in SOCKETS | {context}
+                        for node in item["Nodes"]), "builder_does_not_match_daemon")
+    docker = ["docker", "--context", context]
+    info = json.loads(execute(docker + ["info", "--format", '{"id":{{json .ID}},"root":{{json .DockerRootDir}}}']))
+    require(isinstance(info, dict) and isinstance(info.get("id"), str)
+            and re.fullmatch(r"[A-Za-z0-9:-]{1,128}", info["id"])
+            and isinstance(info.get("root"), str) and Path(info["root"]).is_absolute(), "daemon_identity_invalid")
+    require(execute(["docker", "info", "--format", "{{.ID}}"] ) == info["id"], "deploy_daemon_mismatch")
+    return docker, {"context": context, "id": info["id"], "endpoint": "local_unix_socket",
+                    "storage_path_sha256": hashlib.sha256(os.path.normpath(info["root"]).encode()).hexdigest()}, Path(info["root"])
+
+
+def cache_inventory(execute, docker):
+    records = rows(execute(docker + ["buildx", "--builder", docker[-1], "du", "--format=json"]))
+    require(all(re.fullmatch(r"[A-Za-z0-9]{15,64}", str(item.get("ID", "")))
+                and str(item.get("Size", "")).isdigit() and isinstance(item.get("Reclaimable"), bool)
+                for item in records), "cache_inventory_invalid")
+    require(len({item["ID"] for item in records}) == len(records), "cache_inventory_duplicate")
+    return {"count": len(records), "bytes": sum(int(item["Size"]) for item in records),
+            "reclaimable_count": sum(item["Reclaimable"] for item in records),
+            "reclaimable_bytes": sum(int(item["Size"]) for item in records if item["Reclaimable"]),
+            "records": [{"id": item["ID"], "bytes": int(item["Size"]), "reclaimable": item["Reclaimable"]} for item in records]}
+
+
+def containers(execute, docker):
+    ids = execute(docker + ["ps", "-aq", "--no-trunc"]).split()
+    require(all(re.fullmatch(r"[0-9a-f]{64}", item) for item in ids), "container_ids_invalid")
+    result = []
+    for start in range(0, len(ids), 100):
+        result.extend(rows(execute(docker + ["container", "inspect", *ids[start:start + 100], "--format", CONTAINER_FORMAT])))
+    require({item.get("id") for item in result} == set(ids), "container_inventory_incomplete")
+    return result
+
+
+def runtime(repo, execute, items):
+    result = {"git_head": execute(["git", "-C", str(repo), "rev-parse", "HEAD"])}
+    require(SHA.fullmatch(result["git_head"]), "repository_sha_invalid")
+    for service in ("app", "static-assets"):
+        matches = [item for item in items if item.get("project") == "iusentra" and item.get("service") == service]
+        require(len(matches) == 1, "container_count:" + service)
+        item = matches[0]
+        require(item.get("running") is True and item.get("health") == "healthy", "container_unhealthy:" + service)
+        require(isinstance(item.get("image_id"), str) and re.fullmatch(r"sha256:[0-9a-f]{64}", item["image_id"])
+                and str(item.get("image", "")).split(":")[0] == "iusentra-app", "runtime_image_invalid")
+        result[service] = {"container_id": item["id"], "image_id": item["image_id"], "health": "healthy"}
+    require(result["app"]["image_id"] == result["static-assets"]["image_id"], "runtime_images_differ")
+    return result
+
+
+def stack_scope(items):
+    data_roots = [item.get("data") for item in items if item.get("project") == "iusentra" and item.get("service") == "app"]
+    foreign, classified = 0, {}
+    for item in items:
+        project, service, name = item.get("project"), item.get("service"), str(item.get("name", "")).lstrip("/")
+        image = str(item.get("image", "")).split("@")[0].split(":")[0]
+        category = project if project in PROJECTS else None
+        if not category and not project and item.get("component") == "openga" and image == "iusentra-openga" and re.fullmatch(r"iusentra-openga-[0-9a-f]{12}", name):
+            category = "openga"
+        if not category and project in (None, "", "translation") and service == "translation" and item.get("translation") is True and any(
+                root and item.get("socket_dir") == str(Path(root) / "runtime/traduzione") for root in data_roots):
+            category = "translation"
+        if not category and not project and name == "iusentra-portainer" and image == "portainer/portainer-ce":
+            category = "iusentra-management"
+        if not category and not project and name.startswith("buildx_buildkit_") and image in ("moby/buildkit", "docker.io/moby/buildkit"):
+            category = "buildkit_infrastructure"
+        category = category or "other_or_unverified"
+        foreign += category == "other_or_unverified"
+        classified[category] = classified.get(category, 0) + 1
+    return {"categories": classified, "foreign_or_unverified_count": foreign}
+
+
+def history_scope(repo, execute, docker):
+    prefix = docker + ["buildx", "--builder", docker[-1], "history"]
+    result = {"available": False, "inspected_count": 0, "foreign_count": 0, "active_count": 0, "revisions": []}
+    try:
+        history = rows(execute(prefix + ["ls", "--format=json", "--no-trunc"]))
+    except HistoryUnavailable as exc:
+        result["error"] = str(exc)
+        return result  # Versioni senza history: nessun requisito di ledger storico.
+    result["available"] = True
+    result["active_count"] = sum(str(item.get("status", "")).lower() in ("running", "in_progress") for item in history)
+    result["record_count"], result["truncated"] = len(history), len(history) > 100
+    for entry in history[:100]:
+        ref = str(entry.get("ref", ""))
+        parts = ref.split("/")
+        require(len(parts) == 3 and parts[0] == docker[-1] and NAME.fullmatch(parts[1])
+                and re.fullmatch(r"[A-Za-z0-9]{15,64}", parts[2]), "history_ref_invalid")
+        try:
+            item = json.loads(execute(prefix + ["inspect", ref, "--format", HISTORY_FORMAT]))
+        except HistoryUnavailable:
+            result["details_unsupported"] = result.get("details_unsupported", 0) + 1
+            continue
+        require(isinstance(item, dict), "history_shape_invalid")
+        source, directory = str(item.get("repository") or ""), str(item.get("context") or "")
+        known = project_repository(source)
+        # Un URL VCS diverso è prova concreta; una history assente o incompleta non lo è.
+        foreign = bool(source) and not known
+        if directory and Path(directory).is_absolute() and not known:
+            normalized = Path(os.path.normpath(directory))
+            foreign |= normalized != repo and repo.parent not in normalized.parents and not any(
+                part.lower() == "iusentra" or part.lower().startswith("iusentra-") for part in normalized.parts)
+        result["foreign_count"] += foreign
+        result["inspected_count"] += 1
+        revision = item.get("revision")
+        if isinstance(revision, str) and SHA.fullmatch(revision) and revision not in result["revisions"]:
+            result["revisions"].append(revision)
+    return result
+
+
+def active_clients():
+    """Solo comm, mai cmdline/argomenti o ambiente dei processi."""
+    clients = 0
+    for path in Path("/proc").iterdir():
+        if not path.name.isdigit():
+            continue
+        try:
+            name = (path / "comm").read_text().strip()
+        except FileNotFoundError:
+            continue
+        if name in ("docker", "docker-buildx", "docker-compose", "buildctl", "buildctl-daemon"):
+            clients += 1
+    return clients
+
+
+def resources(execute, docker, items):
+    return {"containers": {item["id"] for item in items},
+            "images": set(execute(docker + ["image", "ls", "-aq", "--no-trunc"]).split()),
+            "volumes": set(execute(docker + ["volume", "ls", "-q"]).split())}
+
+
+def snapshot(repo, storage, execute, docker, items):
+    sets = resources(execute, docker, items)
+    return {"cache": cache_inventory(execute, docker), "free_bytes": shutil.disk_usage(repo.parent).free,
+            "docker_free_bytes": shutil.disk_usage(storage).free,
+            "resources": {key: {"count": len(values), "ids_sha256": hashlib.sha256("\n".join(sorted(values)).encode()).hexdigest()}
+                          for key, values in sets.items()}}, sets
+
+
+def cleanup(repo, expected, phase, *, execute=None, processes=None):
+    execute, processes = execute or command, processes or active_clients
+    report = {"schema_version": 1, "phase": phase, "target_sha": expected, "ok": False,
+              "scope": "local_deploy_daemon_unused_build_cache", "cleanup_complete": False,
+              "cleanup_attempted": False, "errors": [], "started_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    try:
+        require(SHA.fullmatch(expected) and phase in ("preflight", "postdeploy"), "invalid_arguments")
+        repo = safe_path(repo.absolute())
+        with locked(repo.parent / "deploy.lock"):
+            require(project_repository(execute(["git", "-C", str(repo), "remote", "get-url", "origin"])), "repository_origin_mismatch")
+            docker, report["daemon"], storage = local_daemon(execute)
+            items = containers(execute, docker)
+            report["runtime_before"] = runtime(repo, execute, items)
+            require(phase == "preflight" or report["runtime_before"]["git_head"] == expected, "repository_sha_mismatch")
+            report["before"], prior = snapshot(repo, storage, execute, docker, items)
+            try:
+                report["stack"] = stack_scope(items)
+                report["history"] = history_scope(repo, execute, docker)
+                report["active_client_count"] = processes()
+                if report["before"]["cache"]["reclaimable_count"]:
+                    require(report["stack"]["foreign_or_unverified_count"] == 0, "foreign_or_unverified_stack")
+                    require(report["history"]["foreign_count"] == 0, "foreign_build_history")
+                    require(report["history"]["active_count"] == 0 and report["active_client_count"] == 0, "build_or_docker_client_active")
+                    report["command"] = docker + ["buildx", "--builder", docker[-1], "prune", "--all", "--force"]
+                    report["cleanup_attempted"] = True
+                    output = execute(report["command"])
+                    report["command_result"] = {"exit_code": 0, "output_sha256": hashlib.sha256(output.encode()).hexdigest()}
+                    report["decision"] = "pruned_unused_daemon_cache"
+                else:
+                    report["decision"] = "no_reclaimable_cache"
+            except ERRORS as exc:
+                report["errors"].append(error_code(exc))
+                if report["cleanup_attempted"]:
+                    report["command_result"] = {"exit_code": getattr(exc.__cause__, "returncode", None), "error": error_code(exc)}
+            finally:
+                try:
+                    after_items = containers(execute, docker)
+                except ERRORS as exc:
+                    after_items = None
+                    report["errors"].append("after_containers:" + error_code(exc))
+                if after_items is not None:
+                    try:
+                        report["after"], following = snapshot(repo, storage, execute, docker, after_items)
+                        report["resources_preserved"] = all(prior[key] <= following[key] for key in prior)
+                        require(report["resources_preserved"], "docker_resource_inventory_changed")
+                    except ERRORS as exc:
+                        report["errors"].append("after_inventory:" + error_code(exc))
+                    try:
+                        report["runtime_after"] = runtime(repo, execute, after_items)
+                        require(report["runtime_after"] == report["runtime_before"], "runtime_changed")
+                    except ERRORS as exc:
+                        report["errors"].append("after_runtime:" + error_code(exc))
+                try:
+                    require(execute(docker + ["info", "--format", "{{.ID}}"] ) == report["daemon"]["id"], "daemon_changed")
+                except ERRORS as exc:
+                    report["errors"].append("after_daemon:" + error_code(exc))
+            if not report["errors"]:
+                report["cleanup_complete"] = report["after"]["cache"]["reclaimable_count"] == 0
+                require(report["cleanup_complete"], "reclaimable_cache_remaining")
+                report["ok"] = True
+    except ERRORS as exc:
+        report["errors"].append(error_code(exc))
+    report.setdefault("decision", "cleanup_failed" if report["cleanup_attempted"] else "cleanup_blocked")
+    report["finished_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    return report
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--phase", required=True, choices=("preflight", "postdeploy"))
+    parser.add_argument("--expected-sha", required=True)
+    parser.add_argument("--repo", type=Path, default=Path("/opt/iusentra/repo"))
+    parser.add_argument("--report", type=Path, required=True)
+    args = parser.parse_args(argv)
+    report = cleanup(args.repo, args.expected_sha, args.phase)
+    temporary = None
+    try:
+        safe_path(args.report)
+        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=args.report.parent, prefix=".cache-cleanup-", delete=False) as handle:
+            temporary = Path(handle.name)
+            json.dump(report, handle, sort_keys=True)
+            handle.flush()
+            os.fsync(handle.fileno())
+        temporary.replace(args.report)
+    except (OSError, CleanupError):
+        report["ok"] = False
+        report["errors"].append("report_write_failed")
+    finally:
+        if temporary is not None:
+            with suppress(OSError):
+                temporary.unlink(missing_ok=True)
+    print(json.dumps(report, sort_keys=True))
+    return 0 if report["ok"] else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

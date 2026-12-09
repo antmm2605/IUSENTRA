@@ -240,6 +240,30 @@ jobs:
             echo "Commit remoto attuale: ${remote_head:-n/d}; atteso: ${GITHUB_SHA}."
           fi
 
+      - name: Verifica e pulisci cache build prima del backup
+        id: cache_preflight
+        if: ${{ steps.gate.outputs.superato != 'true' && steps.current.outputs.already_deployed != 'true' }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          [[ "$GITHUB_RUN_ID" =~ ^[0-9]+$ && "$GITHUB_RUN_ATTEMPT" =~ ^[1-9][0-9]*$ ]] || exit 1
+          mkdir -p artifacts/deploy
+          ssh_args=(-i ~/.ssh/id_deploy -o BatchMode=yes -o ConnectTimeout=15
+                    -o ServerAliveInterval=30 -o ServerAliveCountMax=20
+                    -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts)
+          target="${HETZNER_USER}@${HETZNER_HOST}"
+          helper="/tmp/iusentra-cache-cleanup-${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.py"
+          report="/opt/iusentra/build-cache-preflight-${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          # Il checkout sul server precede ancora il rilascio candidato.
+          # Copiare soltanto l'helper verificato dalla CI, senza aggiornare il repository.
+          scp "${ssh_args[@]}" deploy/hetzner/cleanup_build_cache.py "${target}:${helper}"
+          cleanup_exit=0
+          ssh "${ssh_args[@]}" "$target" \
+            "trap 'rm -f ${helper}' EXIT; python3 '${helper}' --phase preflight --expected-sha '${GITHUB_SHA}' --repo /opt/iusentra/repo --report '${report}'" \
+            || cleanup_exit=$?
+          scp "${ssh_args[@]}" "${target}:${report}" artifacts/deploy/build-cache-preflight.json
+          exit "$cleanup_exit"
+
       - name: Backup preventivo
         if: ${{ steps.gate.outputs.superato != 'true' && steps.current.outputs.already_deployed != 'true' && env.NO_BACKUP_REQUESTED != 'true' }}
         run: |
@@ -591,6 +615,26 @@ jobs:
               'set -e; cd /opt/iusentra/repo; if [ -f deploy/hetzner/cleanup_docker_images.sh ]; then bash deploy/hetzner/cleanup_docker_images.sh; else echo "Pulizia non eseguita: script attribuito assente; cache e backup conservati."; fi' \
               | tee artifacts/deploy/image-cleanup.txt
 
+      - name: Verifica e pulisci cache build dopo deploy
+        id: cache_postdeploy
+        if: ${{ success() && steps.gate.outputs.superato != 'true' }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          [[ "$GITHUB_RUN_ID" =~ ^[0-9]+$ && "$GITHUB_RUN_ATTEMPT" =~ ^[1-9][0-9]*$ ]] || exit 1
+          mkdir -p artifacts/deploy
+          ssh_args=(-i ~/.ssh/id_deploy -o BatchMode=yes -o ConnectTimeout=15
+                    -o ServerAliveInterval=30 -o ServerAliveCountMax=20
+                    -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts)
+          target="${HETZNER_USER}@${HETZNER_HOST}"
+          report="/opt/iusentra/build-cache-postdeploy-${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          cleanup_exit=0
+          ssh "${ssh_args[@]}" "$target" \
+            "cd /opt/iusentra/repo && python3 deploy/hetzner/cleanup_build_cache.py --phase postdeploy --expected-sha '${GITHUB_SHA}' --report '${report}'" \
+            || cleanup_exit=$?
+          scp "${ssh_args[@]}" "${target}:${report}" artifacts/deploy/build-cache-postdeploy.json
+          exit "$cleanup_exit"
+
       - name: Verifica e ricevuta manutenzione dopo deploy
         id: cleanup_report
         if: ${{ success() && steps.gate.outputs.superato != 'true' }}
@@ -645,6 +689,8 @@ jobs:
             echo "| Commit remoto | \`${{ steps.state.outputs.remote_head || 'n/d' }}\` |"
             echo "| Gia deployato | \`${{ steps.current.outputs.already_deployed || 'n/d' }}\` |"
             echo "| Backup preventivo | ${backup_state} |"
+            echo "| Cache prima del backup | ${{ steps.cache_preflight.outcome || 'non eseguita' }} |"
+            echo "| Cache dopo deploy | ${{ steps.cache_postdeploy.outcome || 'non eseguita' }} |"
             echo "| Ricevuta manutenzione | ${{ steps.cleanup_report.outcome || 'non eseguita' }} |"
             echo "| Esito | ${{ job.status }} |"
             echo

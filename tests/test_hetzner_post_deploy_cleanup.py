@@ -5,6 +5,7 @@ import hashlib
 import importlib.util
 import json
 import os
+import shutil
 import sqlite3
 import stat
 import subprocess
@@ -57,6 +58,8 @@ class Docker:
         self.running = True
         self.cache = []
         self.cache_error = False
+        self.docker_context = "default"
+        self.docker_endpoint = "unix:///var/run/docker.sock"
         self.cleanup_error = False
         self.removed = False
         self.translation = None
@@ -67,6 +70,13 @@ class Docker:
 
     def __call__(self, args, *, env=None):
         self.calls.append((args, env))
+        if args == ["docker", "context", "show"]:
+            return self.docker_context
+        if args[:3] == ["docker", "context", "inspect"]:
+            return json.dumps(self.docker_endpoint)
+        if args[:3] == ["docker", "--context", self.docker_context]:
+            assert args[3:6] == ["buildx", "--builder", self.docker_context]
+            args = ["docker", "buildx", *args[6:]]
         if args[0] == "git":
             if "diff" in args:
                 if self.dirty:
@@ -132,6 +142,103 @@ def test_success_verifies_same_release_and_existing_backup(repository, docker):
     assert result["before"]["cache"]["status"] == "empty"
     assert (database.read_bytes(), database.stat().st_mtime_ns) == before
     assert "synthetic-study" not in json.dumps(result)
+    assert result["after"]["cache"]["builder"] == "default"
+    assert any(args[:6] == ["docker", "--context", "default", "buildx", "--builder", "default"]
+               for args, _ in docker.calls)
+
+
+@pytest.mark.parametrize("problem", ["invalid_context", "remote_endpoint"])
+def test_cache_inventory_rejects_an_unverified_daemon(repository, docker, problem):
+    if problem == "invalid_context":
+        docker.docker_context = "untrusted context"
+    else:
+        docker.docker_endpoint = "ssh://different-server"
+    result = cleanup.cleanup(repository, SHA)
+    assert not result["ok"] and not result["cleanup_attempted"]
+    assert result["before"]["cache"]["status"] == "error"
+    assert not any("du" in args or args[0] == "bash" for args, _ in docker.calls)
+
+
+@pytest.mark.parametrize("phase", ["preflight", "postdeploy"])
+@pytest.mark.parametrize("remote_exit", [0, 17])
+def test_cache_workflow_keeps_the_receipt_and_remote_exit(tmp_path, phase, remote_exit):
+    import yaml
+
+    if not shutil.which("bash"):
+        pytest.skip("bash non disponibile")
+    root = Path(__file__).resolve().parents[1]
+    workflow = yaml.safe_load((root / ".github/workflows/deploy-hetzner.yml").read_text())
+    steps = next(iter(workflow["jobs"].values()))["steps"]
+    by_id = {step.get("id"): step for step in steps}
+    step = by_id["cache_" + phase]
+    assert "steps.gate.outputs.superato != 'true'" in step["if"]
+    assert steps.index(by_id["current"]) < steps.index(by_id["cache_preflight"])
+    assert steps.index(by_id["cache_preflight"]) < next(i for i, item in enumerate(steps)
+                                                       if item.get("name") == "Backup preventivo")
+    assert steps.index(by_id["cache_postdeploy"]) < steps.index(by_id["cleanup_report"])
+    assert "success()" in by_id["cache_postdeploy"]["if"]
+
+    runner, server, remote, binaries = (tmp_path / name for name in ("runner", "server", "remote", "bin"))
+    for path in (runner, server / "repo", remote, binaries):
+        path.mkdir(parents=True)
+    untouched = server / "backups" / "keep.db"
+    untouched.parent.mkdir()
+    untouched.write_bytes(b"synthetic existing backup")
+    helper_source = '''import argparse, json, os
+from pathlib import Path
+p = argparse.ArgumentParser()
+p.add_argument("--phase", required=True)
+p.add_argument("--expected-sha", required=True)
+p.add_argument("--repo")
+p.add_argument("--report", required=True)
+a = p.parse_args()
+Path(a.report).write_text(json.dumps({"phase": a.phase, "expected_sha": a.expected_sha}))
+raise SystemExit(int(os.environ["TEST_REMOTE_EXIT"]))
+'''
+    for base in (runner, server / "repo"):
+        helper = base / "deploy/hetzner/cleanup_build_cache.py"
+        helper.parent.mkdir(parents=True)
+        helper.write_text(helper_source)
+    ssh = binaries / "ssh"
+    ssh.write_text('#!/bin/sh\nfor remote_command; do :; done\nexec bash -c "$remote_command"\n')
+    ssh.chmod(0o700)
+    scp = binaries / "scp"
+    scp.write_text('''#!/usr/bin/env python3
+import shutil, sys
+def local(value):
+    return value.split(":", 1)[1] if value.startswith("tester@synthetic:") else value
+shutil.copyfile(local(sys.argv[-2]), local(sys.argv[-1]))
+''')
+    scp.chmod(0o700)
+    command = step["run"].replace("/opt/iusentra", str(server))
+    command = command.replace("/tmp/iusentra-cache-cleanup-", str(remote / "iusentra-cache-cleanup-"))
+    env = dict(os.environ, PATH=str(binaries) + os.pathsep + os.environ["PATH"],
+               GITHUB_SHA=SHA, GITHUB_RUN_ID="123", GITHUB_RUN_ATTEMPT="2",
+               HETZNER_USER="tester", HETZNER_HOST="synthetic", TEST_REMOTE_EXIT=str(remote_exit))
+    result = subprocess.run(["bash", "-c", command], cwd=runner, env=env,
+                            text=True, capture_output=True, check=False)
+    assert result.returncode == remote_exit, result.stderr
+    receipt = json.loads((runner / "artifacts/deploy" / f"build-cache-{phase}.json").read_text())
+    assert receipt == {"phase": phase, "expected_sha": SHA}
+    assert (server / f"build-cache-{phase}-{SHA}-123-2.json").exists()
+    assert not list(remote.iterdir())
+    assert untouched.read_bytes() == b"synthetic existing backup"
+
+
+def test_cache_workflow_rejects_bad_revision_before_ssh(tmp_path):
+    import yaml
+
+    if not shutil.which("bash"):
+        pytest.skip("bash non disponibile")
+    root = Path(__file__).resolve().parents[1]
+    workflow = yaml.safe_load((root / ".github/workflows/deploy-hetzner.yml").read_text())
+    step = next(step for job in workflow["jobs"].values() for step in job["steps"]
+                if step.get("id") == "cache_preflight")
+    result = subprocess.run(["bash", "-c", step["run"]], cwd=tmp_path,
+                            env=dict(os.environ, GITHUB_SHA="not-a-revision"),
+                            text=True, capture_output=True, check=False)
+    assert result.returncode != 0
+    assert not list(tmp_path.iterdir())
 
 
 @pytest.mark.parametrize("problem", ["head", "app_health", "static_health", "tag", "image_id", "stopped"])

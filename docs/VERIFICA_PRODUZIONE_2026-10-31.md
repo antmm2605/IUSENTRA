@@ -13,6 +13,25 @@ distribuite (deploy del 29/10 fermo su un turno CI oltre il tempo).
 
 ## Registro dei punti
 
+### 9 dicembre 2026 — CI accettata, deploy fermo sullo spazio; candidata 2.490.36
+
+Il commit `299abe14d4d000c6afd6dfd6afe8e19c7d7fd92c` (2.490.35) ha
+superato i 132 controlli richiesti e il gate finale. Copertura critica
+accettata: 90,67144%, baseline 90,65239%, zero righe coperte perse.
+Prove: [CI](https://github.com/antmm2605/IUSENTRA/actions/runs/48180978472)
+e [Required Gates](https://github.com/antmm2605/IUSENTRA/actions/runs/48180978570).
+Il [deploy](https://github.com/antmm2605/IUSENTRA/actions/runs/48180978639/job/147883774693)
+si è fermato prima della build per spazio insufficiente al backup:
+20,455 GB liberi contro 31,675 GB richiesti. La distribuzione della nuova
+release e la manutenzione successiva restano da verificare sul server.
+
+La candidata 2.490.36 predispone il recupero della sola cache di build
+inutilizzata sul daemon IUSENTRA identificato, prima del backup e dopo il
+deploy. Restano invariati i requisiti del backup; archivi, volumi e immagini
+non vengono usati da questa operazione per recuperare spazio. Nessun nuovo
+aggiornamento delle dipendenze. Stato: nuova candidata da validare e
+distribuire; dettagli nel verbale `VERIFICA_RICERCA_STUDIO_2026-12-08.md`.
+
 ### 8 dicembre 2026 — Completamento rilascio ricerca e manutenzione, candidata 2.490.35
 
 La correzione di Ricerca Studio 2.490.34 è pubblicata su `main` nel commit

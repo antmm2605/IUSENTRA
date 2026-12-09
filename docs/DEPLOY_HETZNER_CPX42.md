@@ -27,6 +27,7 @@ Railway puo' restare fase transitoria, ambiente di fallback o riferimento durant
 - `deploy/hetzner/deploy.sh`: sincronizza il branch, legge `COMPOSE_PROFILES` da `.env.hetzner`, avvia i servizi con i profili corretti, scarica il modello Ollama solo se il sidecar è attivo, imposta il cron backup.
 - `deploy/hetzner/backup_structured.py`: crea il backup preventivo coerente dei database SQLite tenant, con manifest, hash e retention a una copia.
 - `deploy/hetzner/backup.sh`: crea l'archivio completo dei dati e il relativo checksum quando lo storage di destinazione ha capacità sufficiente.
+- `deploy/hetzner/cleanup_build_cache.py`: dalla 2.490.36 verifica il daemon locale del deploy, lo stack e i metadati delle build, quindi rimuove soltanto cache inutilizzata nel perimetro accertato. Il workflow lo esegue prima del backup e dopo i controlli reali della release, con ricevute distinte e confronto del runtime prima/dopo. La soglia di spazio del backup rimane invariata; nessuna immagine, volume, copia di backup o dato applicativo viene cancellato dal comando.
 - `deploy/hetzner/post_deploy_cleanup.py`: ricontrolla lo SHA e i servizi dopo il deploy, esegue la pulizia attribuita e registra inventari, backup, cache, socket ed errori in una ricevuta JSON tecnica. Il workflow conserva la ricevuta e il log delle immagini nell'artifact `post-deploy-cleanup-<SHA>-<run>-<tentativo>`, con percorso remoto distinto per ogni tentativo.
 - `deploy/hetzner/restore_data.sh`: verifica checksum se presente, ferma i servizi e ripristina i dati.
 

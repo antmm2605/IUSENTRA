@@ -105,8 +105,17 @@ def runtime(repo, expected):
 
 
 def cache_inventory():
+    # La selezione implicita di Buildx può puntare a un builder diverso da
+    # quello del Docker Engine usato dal deploy e dalla pulizia della cache.
+    context = command(["docker", "context", "show"])
+    require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,63}", context), "invalid_docker_context")
+    endpoint = json.loads(command(["docker", "context", "inspect", context,
+                                   "--format", "{{json .Endpoints.docker.Host}}"] ))
+    require(endpoint in ("unix:///var/run/docker.sock", "unix:///run/docker.sock"),
+            "nonlocal_docker_context")
+    docker = ["docker", "--context", context, "buildx", "--builder", context]
     records = []
-    for line in command(["docker", "buildx", "du", "--format=json"]).splitlines():
+    for line in command([*docker, "du", "--format=json"]).splitlines():
         item = json.loads(line)
         require(isinstance(item, dict) and re.fullmatch(r"[a-zA-Z0-9]{15,64}", item.get("ID", "")),
                 "cache_inventory_invalid")
@@ -117,6 +126,7 @@ def cache_inventory():
                         "reclaimable": item["Reclaimable"]})
     require(len({item["id"] for item in records}) == len(records), "cache_inventory_duplicate")
     return {"status": "preserved_unattributed" if records else "empty", "records": records,
+            "docker_context": context, "builder": context, "endpoint": "local_unix_socket",
             "count": len(records), "bytes": sum(item["bytes"] for item in records),
             "reclaimable_count": sum(item["reclaimable"] for item in records),
             "reclaimable_bytes": sum(item["bytes"] for item in records if item["reclaimable"]),

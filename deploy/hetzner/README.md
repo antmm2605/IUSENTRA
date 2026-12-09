@@ -295,6 +295,35 @@ l'inventario, conservare le parti richieste dalle immagini e registrare
 spazio, elementi protetti ed eventuali problemi prima di chiudere il lavoro.
 Volumi, database, dati e progetti estranei restano esclusi.
 
+### Cache del daemon del deploy prima del backup e dopo il rilascio
+
+Dalla 2.490.36 il workflow esegue `cleanup_build_cache.py` dopo il controllo
+della CI, la protezione degli hotfix e la lettura del runtime, prima del
+backup preventivo. Il checkout remoto può ancora essere quello precedente:
+il workflow copia in `/tmp` soltanto l'helper della candidata verificata,
+lo esegue e rimuove quella copia. Il rapporto distingue SHA candidato e
+stato realmente in esecuzione. La stessa verifica viene ripetuta dopo il
+deploy, prima della ricevuta complessiva della manutenzione.
+
+L'helper identifica il daemon Unix locale e fissa esplicitamente contesto e
+builder negli inventari. Esamina lo stack e i metadati disponibili della
+build, rifiutando indicatori di progetti estranei, build attive o runtime
+discordanti. Sotto il lock del deploy rimuove soltanto la cache di build
+inutilizzata del daemon verificato. Non richiede una provenienza storica
+per ogni record per riconoscere il perimetro del server IUSENTRA, ma non
+scambia una semplice lista di ID per una prova di tale perimetro.
+
+La ricevuta registra inventari, byte della cache, spazio libero, decisioni,
+errori e confronto del runtime prima e dopo. Il prune non rimuove immagini,
+container, volumi, backup o dati applicativi. I record condivisi con immagini
+possono liberare meno spazio del loro totale nominale; la futura build può
+richiedere di rigenerare la cache eliminata.
+
+La verifica di capacità del backup resta invariata. Se la cache recuperata
+non basta, il backup continua a fermare il rilascio prima della sostituzione
+dei servizi: non si riducono margini, non si saltano le copie preventive e
+non si cancellano backup per ottenere spazio senza una verifica pertinente.
+
 ### Ricevuta dopo il deploy
 
 Dalla 2.490.35 il workflow richiama `post_deploy_cleanup.py` dopo i controlli
@@ -309,13 +338,16 @@ Le copie dei database operativi e gli archivi dei tenant non vengono letti
 o modificati dalla manutenzione. La retention dei backup rimane quella del
 backup preventivo verificato, senza cancellazioni aggiuntive per supposizione.
 
-Un inventario della cache non costituisce prova di appartenenza: i record
-senza provenienza restano nel rapporto fra le risorse conservate. Un socket
-attivo, un collegamento simbolico o un percorso non riconosciuto non viene
-rimosso. Un errore produce una ricevuta con esito non positivo.
+Il solo inventario finale non autorizza un prune aggiuntivo: la cache è
+governata dal controllo del daemon descritto sopra. Eventuali residui
+reclaimable rimangono espliciti e impediscono di dichiarare completa la
+pulizia. Un socket attivo, un collegamento simbolico o un percorso non
+riconosciuto non viene rimosso. Un errore produce una ricevuta con esito non
+positivo.
 
 GitHub conserva `post-deploy-cleanup-<SHA>-<run>-<tentativo>` per 14 giorni,
-con il rapporto JSON e il log della pulizia delle immagini. Ogni tentativo
+con i rapporti JSON della cache prima/dopo il rilascio, il rapporto complessivo
+e il log della pulizia delle immagini. Ogni tentativo
 usa un percorso remoto distinto, evitando ricevute vecchie nei rerun.
 Per attestare la manutenzione leggere
 le rimozioni e le risorse conservate del rapporto, oltre all'esito del job.

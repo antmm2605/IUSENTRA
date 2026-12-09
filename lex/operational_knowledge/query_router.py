@@ -444,7 +444,7 @@ class OperationalQueryRouter:
         if any(token in text for token in ("soggett", "parte", "parti", "controparte", "controparti", "assistito")):
             return OperationalRoute("soggetti_lookup", "soggetti_lookup", ("soggetti", "fascicoli"), entity_query)
 
-        if any(token in text for token in ("scadenz", "termine", "urgenti", "questa settimana", "oggi", "domani")):
+        if any(token in text for token in ("scadenz", "termine", "urgenti", "questa settimana", "oggi", "domani", "scadono", "scade ")):
             sources = ("scadenziario", "agenda")
             if "fascicolo" in text:
                 sources = ("fascicoli", "scadenziario", "agenda")

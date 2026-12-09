@@ -183,4 +183,11 @@ def resolve_query_selection(question: str, *, today: date) -> QuerySelection | N
         elif re.search(r"\b(?:apert[aeio]|da fare)\b", text):
             states += ("APERTO",)
     kinds = ('UDIENZA',) if domain == 'agenda' and re.search(r'\budienze\b', text) else ()
+    if domain == "deadlines":
+        # Scadenziario: senza uno stato chiesto si elencano solo i termini
+        # aperti; «questa settimana» parte da oggi, mai da giorni già passati.
+        if not states:
+            states = ("APERTO",)
+        if dates.ranges and re.search(r"\bquesta settimana\b", text):
+            dates = QueryDates(ranges=tuple((max(start, today), end) for start, end in dates.ranges), error=dates.error)
     return QuerySelection(domain, dates, states, direction, folder, axis, error, kinds)

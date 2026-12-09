@@ -670,7 +670,8 @@ def test_scadenziario_non_filtra_studio_id_tecnico_come_tenant(monkeypatch):
             SimpleNamespace(
                 id="sca-pec-1",
                 titolo="Udienza da PEC",
-                data_scadenza="2026-07-09",
+                # Dentro la settimana della data di riferimento (20/05/2026).
+                data_scadenza="2026-05-22",
                 note="PEC_AUDIT:pec-test",
                 studio_id="default-studio",
             )

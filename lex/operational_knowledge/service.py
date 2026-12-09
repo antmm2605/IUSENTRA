@@ -211,17 +211,14 @@ class OperationalKnowledgeService:
                     results.append(self.tools.get_scadenze_by_cliente(cliente_id, context))
                     results.append(self.tools.get_agenda_range(context, cliente_id=cliente_id, limit=20))
                 return results
+            from .intervallo_scadenze import intervallo_dalla_domanda
+
             today = current_reference_date()
-            if re.search(r"\bpriorit[àa] di oggi\b", question.casefold()):
-                return [
-                    self.tools.get_agenda_range(context, start=today, end=today, limit=30),
-                    self._all_scadenze(context, due_on=today.isoformat()),
-                ]
-            start, end = current_week_range() if "settimana" in question.lower() else (today, today + timedelta(days=14))
-            return [
-                self.tools.get_agenda_range(context, start=start, end=end, limit=30),
-                self._all_scadenze(context),
-            ]
+            intervallo = intervallo_dalla_domanda(question, today=today)
+            results = [self._all_scadenze(context, intervallo=intervallo)]
+            if not intervallo.scadute:
+                results.insert(0, self.tools.get_agenda_range(context, start=intervallo.inizio, end=intervallo.fine, limit=30))
+            return results
 
         if route.intent == "agenda_overview":
             lowered = question.lower()
@@ -522,7 +519,7 @@ class OperationalKnowledgeService:
                 return str((result.data or [{}])[0].get("id") or "")
         return ""
 
-    def _all_scadenze(self, context, *, due_on: str = "") -> OperationalToolResult:
+    def _all_scadenze(self, context, *, due_on: str = "", intervallo=None) -> OperationalToolResult:
         source_id = "scadenziario"
         decision = self.tools._decision(source_id, context)
         if not decision.allowed:
@@ -534,10 +531,27 @@ class OperationalKnowledgeService:
             rows = manager.tutte(solo_aperte=True)
             if due_on:
                 rows = [row for row in rows if str(getattr(row, "data_scadenza", "") or "")[:10] == due_on]
-            rows = list(rows)[: self.settings.max_results]
+            if intervallo is not None:
+                # Solo i termini aperti dentro il periodo chiesto: mai termini
+                # già passati in un elenco di «prossimi giorni».
+                rows = [row for row in rows if intervallo.contiene(getattr(row, "data_scadenza", ""))]
+                limite = max(self.settings.max_results, 60)
+            else:
+                limite = self.settings.max_results
+            totale = len(rows)
+            rows = list(rows)[:limite]
         except Exception as exc:
             return self.tools._unavailable(source_id, f"Scadenziario non interrogabile: {exc}")
-        return self.tools._rows_result(source_id, context, rows, serialize_generic, "scadenza", decision)
+        result = self.tools._rows_result(source_id, context, rows, serialize_generic, "scadenza", decision)
+        if intervallo is not None:
+            # Un periodo senza termini è una risposta valida, non un dato mancante.
+            if not rows and not result.blocked_reason:
+                result.ok = True
+                result.coverage_gaps = [g for g in result.coverage_gaps if "Nessun dato reale" not in g]
+            result.query_metadata["intervallo"] = intervallo.etichetta
+            result.query_metadata["intervallo_scadute"] = intervallo.scadute
+            result.query_metadata["totale_nel_periodo"] = totale
+        return result
 
     def _audit(self, context, question: str, route: OperationalRoute, answer: OperationalAnswer, *, outcome: str) -> str:
         return self.audit.record(

@@ -98,6 +98,10 @@ _OGGETTI_GIURIDICI = (r"appell|cassazione|opposizion|ricors|querel|impugn|licenz
 _OPERATIVA = (r"\b(?:cosa|che cosa|quali|quante|mostra\w*|elenc\w*|dammi|dimmi)\b.{0,40}\b(?:scad\w*|pec|udienz\w*|appuntament\w*|"
               r"agenda|email|messagg\w*|notific\w*|fascicol\w*|client\w*|fattur\w*|preventiv\w*|depositi|ricevut\w*)|"
               r"^(?:pec|scadenze|udienze|agenda|notifiche|email|depositi)\b|"
+              # Scadenziario e agenda per periodo («che scadenze ho oggi?», «termini in scadenza questa settimana»).
+              r"\bche (?:scadenz\w*|udienz\w*|appuntament\w*|impegni|termini)\b.{0,30}\b(?:ho|abbiamo|ci sono|oggi|domani|"
+              r"settiman\w*|mese|prossim\w*)\b|"
+              r"\b(?:termini|scadenze|adempimenti)\b.{0,25}\b(?:in scadenza|che scadono|scadono|scadenti)\b|"
               # Controlli sui dati dello studio («mi controlli preventivi, fatturazione e pagamenti») e il prossimo passo
               # del fascicolo aperto («qual e il prossimo adempimento?»), anche senza le parole della domanda.
               r"\b(?:controll\w*|verific\w*)\b.{0,40}\b(?:preventiv\w*|fatturazion\w*|ricevut\w*|depositi)|"

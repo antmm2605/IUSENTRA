@@ -487,6 +487,32 @@ class OperationalResponseComposer:
     def _calendar_lines(self, route: OperationalRoute, results: list[OperationalToolResult], gaps: list[str]) -> list[str]:
         scadenze = _data_for(results, "scadenziario")
         agenda = _data_for(results, "agenda")
+        periodo = next(
+            (r.query_metadata for r in results if r.source_id == "scadenziario" and r.query_metadata.get("intervallo")),
+            None,
+        )
+        if periodo is not None:
+            # Elenco completo del periodo chiesto, in ordine di data: i termini
+            # sono già filtrati (solo aperti, solo nel periodo).
+            totale = int(periodo.get("totale_nel_periodo") or len(scadenze))
+            titolo = "termini aperti già scaduti" if periodo.get("intervallo_scadute") else "termini aperti nel periodo"
+            lines = [
+                f"Periodo: {periodo['intervallo']}.",
+                f"Scadenze consultabili: {totale} ({titolo}).",
+                f"Impegni agenda consultabili: {len(agenda)}.",
+            ]
+            for row in scadenze:
+                lines.append(f"- Scadenza: {_dated_label(row)}")
+            if totale > len(scadenze):
+                lines.append(f"Altri {totale - len(scadenze)} termini nel periodo: apri lo scadenziario per l'elenco completo.")
+            if not scadenze:
+                lines.append("Nessun termine aperto nello scadenziario per questo periodo.")
+            for row in agenda[:10]:
+                lines.append(f"- Agenda: {_dated_label(row)}")
+            if gaps:
+                lines.append("Limiti: " + "; ".join(g for g in gaps[:3] if "sorgente scadenziario" not in g) + ".")
+            lines.append("Fonti interne: agenda e scadenziario del tenant corrente.")
+            return [line for line in lines if line != "Limiti: ."]
         lines = [f"Scadenze consultabili: {len(scadenze)}.", f"Impegni agenda consultabili: {len(agenda)}."]
         for row in scadenze[:5]:
             lines.append(f"- Scadenza: {_dated_label(row)}")

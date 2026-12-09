@@ -39,6 +39,34 @@ def _database_sizes(root):
             "wal_bytes": sum(item["wal_bytes"] for item in items), "databases": items}
 
 
+
+def _technical_metadata(root):
+    """Dimensioni delle sole copie tecniche attribuite; nessun nome o contenuto."""
+    directory = root / "supplemental-technical"
+    if not directory.exists():
+        return {"files": 0, "bytes": 0, "max_file_bytes": 0, "scan_complete": True}
+    if directory.is_symlink():
+        return {"files": 0, "bytes": 0, "max_file_bytes": 0, "scan_complete": False}
+    sizes = []
+    complete = True
+    visited = 0
+    for current, directories, filenames in os.walk(directory, followlinks=False):
+        parent = Path(current)
+        directories[:] = [name for name in directories if not (parent / name).is_symlink()]
+        for name in filenames:
+            visited += 1
+            if visited > 10000:
+                complete = False
+                break
+            path = parent / name
+            if _regular(path):
+                sizes.append(path.stat().st_size)
+        if not complete:
+            break
+    return {"files": len(sizes), "bytes": sum(sizes), "max_file_bytes": max(sizes, default=0),
+            "scan_complete": complete}
+
+
 def _snapshot_metadata(root):
     completed, staging = [], []
     for path in sorted(root.iterdir()):
@@ -50,7 +78,8 @@ def _snapshot_metadata(root):
         files = [p for p in path.glob("*/studio.db") if not p.parent.is_symlink() and _regular(p)]
         row = {"database_files": len(files), "bytes": sum(p.stat().st_size for p in files),
                "mtime_age_seconds": max(0, round(time.time() - path.stat().st_mtime)),
-               "manifest_present": False}
+               "manifest_present": False,
+               "technical": _technical_metadata(path)}
         manifest = path / "manifest.json"
         if _regular(manifest):
             row["manifest_present"] = True

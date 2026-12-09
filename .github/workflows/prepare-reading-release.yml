@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   diagnose_backup:
     name: Diagnosi backup interrotto (sola lettura)
@@ -33,7 +33,7 @@ jobs:
       - name: Metadati backup e processi attribuiti
         run: |
           set -euo pipefail
-          test "$(git hash-object deploy/hetzner/diagnose_structured_backup.py)" = 944c4e3bca18d483a6554d47786e01103bd0067b
+          test "$(git hash-object deploy/hetzner/diagnose_structured_backup.py)" = 9615d8fe59337e51412aa1007e635fedb45dcfc6
           ssh -i "$RUNNER_TEMP/backup-diagnosis-ssh/identity" \
             -o IdentitiesOnly=yes -o GlobalKnownHostsFile=/dev/null -o BatchMode=yes -o ConnectTimeout=15 -o ServerAliveInterval=10 -o ServerAliveCountMax=3 \
             -o StrictHostKeyChecking=yes \
@@ -53,3 +53,165 @@ jobs:
       - name: Elimina identita temporanea del runner
         if: always()
         run: rm -f "$RUNNER_TEMP/backup-diagnosis-ssh/identity" "$RUNNER_TEMP/backup-diagnosis-ssh/known_hosts"
+
+  prepare:
+    if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/main'
+    concurrency:
+      group: prepare-reading-release
+      cancel-in-progress: false
+    runs-on: ubuntu-26.04
+    timeout-minutes: 75
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_USER: iusentra_test
+          POSTGRES_PASSWORD: synthetic-test-only
+          POSTGRES_DB: iusentra_reading
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U iusentra_test -d iusentra_reading"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+      PYTHONUNBUFFERED: "1"
+      PYTHONUTF8: "1"
+      PYTHONPATH: ${{ github.workspace }}
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+      PLAYWRIGHT_DOWNLOAD_CONNECTION_TIMEOUT: "90000"
+      IUSENTRA_TEST_PG_DSN: "postgresql://iusentra_test:synthetic-test-only@127.0.0.1:5432/iusentra_reading"
+      BASE_SHA: "7df5f307c34fea470edafa44e182c8d2b04c9d8b"
+      OLD_VERSION: "2.490.40"
+      NEW_VERSION: "2.490.41"
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 32
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.22.0
+          run_install: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          cache: pnpm
+          cache-dependency-path: pnpm-lock.yaml
+      - name: Install the existing locked dependencies and native PostgreSQL client
+        run: |
+          python -m pip install --upgrade pip wheel setuptools
+          pip install -c requirements/constraints.txt -r requirements.txt
+          pip install -c requirements/constraints.txt -r requirements-dev.txt
+          pip install -c requirements/constraints.txt psycopg2-binary
+          sudo apt-get update -qq
+          sudo apt-get install -y postgresql-client-18
+          /usr/lib/postgresql/18/bin/pg_dump --version
+          echo "/usr/lib/postgresql/18/bin" >> "$GITHUB_PATH"
+          pnpm install --frozen-lockfile
+          python - <<'PY'
+          import os
+          import psycopg2
+          assert psycopg2.__file__ and callable(psycopg2.connect)
+          with psycopg2.connect(os.environ["IUSENTRA_TEST_PG_DSN"]) as conn:
+              with conn.cursor() as cursor:
+                  cursor.execute("SELECT version()")
+                  print(cursor.fetchone()[0])
+          PY
+      - name: Apply the immutable reviewed candidate without changing main
+        id: apply
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/prepare_reading_candidate.py
+      - name: Verify syntax and the existing governed lint rules
+        id: syntax
+        run: |
+          python - <<'PY'
+          import json, py_compile, subprocess
+          from pathlib import Path
+          paths=[row["path"] for row in json.loads(Path("artifacts/reading-release/overlay.json").read_text())["files"]
+                 if row["path"].endswith(".py")]
+          for name in paths:
+              py_compile.compile(name,doraise=True)
+          subprocess.run(["python","-m","ruff","check","--select","E9,F63,F7,F82",*paths],check=True)
+          subprocess.run(["python","-m","flake8",*paths],check=True)
+          PY
+          python -m ruff check --config pyproject.toml --fix lex/retrieval/documenti.py lex/retrieval/originali_notificati.py
+          python -m ruff check --config pyproject.toml lex/retrieval
+      - name: Reproduce causal failures on the unchanged release
+        run: python artifacts/reading-release/run_tests.py red
+      - name: Exercise native SQLite and PostgreSQL contracts
+        if: ${{ !cancelled() && steps.apply.outcome == 'success' && steps.syntax.outcome == 'success' }}
+        run: python artifacts/reading-release/run_tests.py green
+      - name: Prepare release metadata and regenerate owned contracts
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          old, new = os.environ["OLD_VERSION"], os.environ["NEW_VERSION"]
+          expected = {"pct/__init__.py": 1, "setup.py": 1, "Dockerfile": 2,
+                      "railway.toml": 1, "frontend/package.json": 1, "docs/openapi.yaml": 1}
+          for name, count in expected.items():
+              path = Path(name)
+              text = path.read_text(encoding="utf-8")
+              if text.count(old) != count:
+                  raise SystemExit("Versione di partenza inattesa: " + name)
+              path.write_text(text.replace(old, new), encoding="utf-8")
+          changelog = Path("CHANGELOG.md")
+          entry = (
+              "## 2.490.41 — Letture incrementali, prove PEC e originali notificati\n\n"
+              "- Registra prenotazioni, esiti e revisioni per fonte e motore; riusa le letture positive e limita il recupero alle fonti modificate o agli esiti mancanti.\n"
+              "- Consegna i dati ai destinatari SQL con ricevute persistenti, controllo di concorrenza e riferimenti alle fonti correnti.\n"
+              "- Distingue invio, accettazione, consegna e deposito della prova; correla atto, tentativo e destinatario prima di completare una scadenza automatica.\n"
+              "- Conserva i byte degli originali inviati e i riferimenti PEC; la ripresa di una conferma interrotta non avvia un secondo invio.\n"
+              "- Lex consulta testi salvati e riferimenti degli originali notificati senza avviare OCR o riaprire gli originali.\n"
+              "- Mantiene i permessi della ricerca e tutti i gate di isolamento, copertura, CI e deploy. Prove dettagliate nel rapporto di verifica.\n\n"
+          )
+          changelog.write_text(entry + changelog.read_text(encoding="utf-8"), encoding="utf-8")
+          PY
+          python scripts/react-migration/generate_app_v2_page_registry.py
+          python scripts/react-migration/generate_api_contracts.py
+          python scripts/react-migration/generate_app_v2_test_docs.py
+      - name: Verify the generated contracts and packaging
+        run: |
+          python tools/sync_packaging_files.py --check
+          python scripts/react-migration/generate_api_contracts.py --check
+          python scripts/validate_openapi.py docs/openapi.yaml
+          python scripts/verify_openapi_provider.py
+          python scripts/react-migration/generate_app_v2_page_registry.py --check
+          python scripts/react-migration/generate_app_v2_test_docs.py --check
+          python scripts/react-migration/generate_app_v2_area_requirements.py --check
+      - name: Exercise frontend contracts and types
+        run: |
+          pnpm --filter @iusentra/studio test
+          pnpm --filter @iusentra/studio typecheck
+      - name: Rebuild and verify the published React bundle
+        run: |
+          pnpm --filter @iusentra/studio build:vite
+          node frontend/scripts/check-published-react-sources.mjs
+      - name: Exercise the real synthetic application in Chromium
+        run: |
+          pnpm --dir frontend exec playwright install --with-deps chromium
+          python tools/check_search_access_browser.py --output-dir artifacts/reading-release/search
+          python tools/check_reading_release_browser.py --output-dir artifacts/reading-release/browser
+      - name: Preserve the verified candidate as immutable Git blobs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python artifacts/reading-release/publish.py
+      - name: Preserve test and browser evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: reading-release-preparation-${{ github.sha }}-${{ github.run_attempt }}
+          path: |
+            artifacts/reading-release
+            web/static/react
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 14

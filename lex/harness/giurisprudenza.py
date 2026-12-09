@@ -308,7 +308,9 @@ def per_norme(chiavi: list[str], *, tema: str = "", limite: int = 4) -> EsitoGiu
     from .norme import piano
 
     esito.tema = " ".join(w for w in re.findall(r"[a-z]+", piano(tema)) if _radice(w) in radici and len(w) >= 4)[:80] or tema[:80]
-    citazione = NORME[chiavi[0]].citazione if chiavi and chiavi[0] in NORME else ""
+    # La ricerca completa parte dalla norma che ha dato più candidati (la norma del tema, non la prescrizione).
+    principale = max(chiavi, key=lambda k: len(voci.get(k, [])), default="")
+    citazione = NORME[principale].citazione if principale in NORME else ""
     esito.ricerca = "/giurisprudenza/?" + urlencode({"q": f"{citazione} {esito.tema}".strip()})
     esito.pronunce = pertinenti[:limite]
     if not esito.pronunce and trovate:

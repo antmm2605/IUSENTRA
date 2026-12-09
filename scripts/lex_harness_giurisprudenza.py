@@ -29,7 +29,7 @@ sys.path.insert(0, str(RADICE))
 from lex.harness.giurisprudenza import _PRECALCOLATE, _riga, archivi, cerca  # noqa: E402
 from lex.harness.norme import NORME  # noqa: E402
 
-LUNGHEZZA_BRANO = 320
+LUNGHEZZA_BRANO = int(__import__("os").environ.get("LEX_BRANO_CARATTERI", "900"))
 
 
 def brano_che_cita(testo: str, citazione: str) -> str:
@@ -42,7 +42,13 @@ def brano_che_cita(testo: str, citazione: str) -> str:
     if not trovato:
         return ""
     inizio = max(0, trovato.start() - LUNGHEZZA_BRANO // 2)
-    return " ".join(testo[inizio:inizio + LUNGHEZZA_BRANO].split())
+    fine = inizio + LUNGHEZZA_BRANO
+    # Parole intere ai bordi: «ondominio» non trova «condominio».
+    while inizio > 0 and testo[inizio - 1].isalnum():
+        inizio -= 1
+    while fine < len(testo) and testo[fine].isalnum():
+        fine += 1
+    return " ".join(testo[inizio:fine].split())
 
 
 def _testo(corpus, ident) -> str:

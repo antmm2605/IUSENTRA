@@ -33,6 +33,7 @@ export type GlobalSearchPayload = {
   total: number
   results: GlobalSearchResult[]
   groups?: Array<{ type: TopbarEntityType; items: GlobalSearchResult[] }>
+  indexing_required?: boolean
 }
 
 export type TopbarTodayItem = {

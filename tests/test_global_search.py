@@ -273,9 +273,16 @@ def test_lex_aggiorna_indice_solo_dopo_conferma_dello_stesso_studio(tmp_path, mo
         session["tenant_slug"] = "studio-a"
         g.utente_corrente = SimpleNamespace(id="operatore", ha_permesso=lambda _: False)
         domanda = "Aggiorna l’indice di Cerca nello studio"
-        assert "non consente" in aggiorna_ricerca_studio_http_payload(domanda)["answer"]
+        assert "richiede il permesso" in aggiorna_ricerca_studio_http_payload(domanda)["answer"]
 
         g.utente_corrente.ha_permesso = lambda p: p == "fascicoli.leggi"
+        prima = dict(session)
+        negato = aggiorna_ricerca_studio_http_payload(domanda)
+        assert "richiede il permesso" in negato["answer"]
+        assert "requires_confirmation" not in str(negato)
+        assert dict(session) == prima and chiamate == []
+
+        g.utente_corrente.ha_permesso = lambda p: p in {"fascicoli.leggi", "admin.configura"}
         proposta = aggiorna_ricerca_studio_http_payload(domanda)
         azione, = proposta["lex_unified_chat"]["renderer_blocks"][0]["items"]
         assert azione["requires_confirmation"]
@@ -332,7 +339,7 @@ def test_lex_reindicizza_la_scheda_scelta_e_ricontrolla_i_permessi(tmp_path, mon
         assert "Cliente collaudo" in proposta["answer"]
         conferma = proposta["lex_unified_chat"]["renderer_blocks"][0]["items"][0]["prompt"]
         permessi.remove("admin.configura")
-        assert "non è consultabile" in aggiorna_ricerca_studio_http_payload(conferma)["answer"]
+        assert "richiede il permesso" in aggiorna_ricerca_studio_http_payload(conferma)["answer"]
         assert chiamate == []
 
         permessi.add("admin.configura")

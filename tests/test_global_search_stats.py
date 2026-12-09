@@ -71,3 +71,24 @@ def test_global_search_reindex_esplicito_resta_operativo(tmp_path, monkeypatch):
     assert response.status_code == 200
     assert called["value"] is True
     assert response.get_json()["ok"] is True
+
+
+def test_global_search_stats_riservate_a_chi_configura_lo_studio(tmp_path, monkeypatch):
+    import web.blueprints.global_search as routes
+
+    app = create_app(_cfg_web(tmp_path))
+    _crea_utente(app, permessi={"fascicoli.leggi"})
+    chiamate = []
+
+    def vietato(*args, **kwargs):
+        chiamate.append(True)
+        raise AssertionError("Il lettore non deve aprire le statistiche dello studio.")
+
+    monkeypatch.setattr(routes, "_service", vietato)
+    with app.test_client() as client:
+        _login(client)
+        response = client.get("/api/global-search/stats")
+    assert response.status_code == 403
+    assert response.get_json()["ok"] is False
+    assert "stats" not in response.get_json()
+    assert chiamate == []

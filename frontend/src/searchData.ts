@@ -42,7 +42,8 @@ export type StudioSearchPayload = {
   tookMs: number
   total: number
   results: StudioSearchResult[]
-  stats: StudioSearchStats
+  stats: StudioSearchStats | null
+  indexingRequired: boolean
   error?: string
 }
 
@@ -52,20 +53,14 @@ export type StudioSearchFilter = {
   icon: ReactNode
 }
 
-const emptyStats: StudioSearchStats = {
-  total: 0,
-  perType: {},
-  ftsEnabled: false,
-  lastIndexedAt: '',
-}
-
 export const emptyStudioSearchPayload: StudioSearchPayload = {
   ok: true,
   query: '',
   tookMs: 0,
   total: 0,
   results: [],
-  stats: emptyStats,
+  stats: null,
+  indexingRequired: false,
 }
 
 const typeMap: Record<string, Exclude<SearchType, 'all'>> = {
@@ -201,7 +196,8 @@ export function mapStudioSearchPayload(value: unknown): StudioSearchPayload {
     tookMs: asNumber(payload.took_ms),
     total: asNumber(payload.total ?? results.length),
     results,
-    stats: mapStats(payload.stats),
+    stats: payload.stats ? mapStats(payload.stats) : null,
+    indexingRequired: payload.indexing_required === true,
     error: asString(payload.error),
   }
 }
@@ -220,14 +216,14 @@ export async function searchStudio(query: string, type: string, limit = 40, fasc
   return mapStudioSearchPayload(await response.json())
 }
 
-export async function loadStudioSearchStats(): Promise<StudioSearchStats> {
+export async function loadStudioSearchStats(): Promise<StudioSearchStats | null> {
   const response = await fetch('/api/global-search/stats', {
     credentials: 'same-origin',
     headers: { Accept: 'application/json' },
   })
-  if (!response.ok) return emptyStats
+  if (!response.ok) return null
   const payload = asRecord(await response.json())
-  return mapStats(payload.stats)
+  return payload.ok !== false && payload.stats ? mapStats(payload.stats) : null
 }
 
 export class ReindexNonEseguito extends Error {}
@@ -239,10 +235,9 @@ export async function reindexStudioSearch(): Promise<StudioSearchStats> {
     headers: { Accept: 'application/json' },
   })
   const payload = asRecord(await response.json().catch(() => ({})))
-  if (!response.ok) {
-    const message = typeof payload.message === 'string' && payload.message
-      ? payload.message
-      : 'Aggiornamento della ricerca non riuscito: riprova tra qualche istante.'
+  if (!response.ok || payload.ok === false) {
+    const message = asString(payload.message || payload.error)
+      || 'Aggiornamento della ricerca non riuscito: riprova tra qualche istante.'
     throw new ReindexNonEseguito(message)
   }
   return mapStats(payload.stats)

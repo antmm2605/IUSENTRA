@@ -237,6 +237,26 @@ def _seed_persistent_topbar_notifications(app, user_id: str) -> None:
         )
 
 
+
+
+def _seed_search_index(app):
+    """Il worker prepara l'indice: una richiesta GET non deve ricostruirlo."""
+    from contextlib import closing
+
+    from pct.global_search.adapters import ClientiSearchAdapter, FascicoliSearchAdapter
+    from pct.global_search.indexer import GlobalSearchIndexer
+    from pct.global_search.repository import GlobalSearchRepository
+    from web.helpers import get_clienti, get_fascicoli
+
+    with app.app_context(), closing(GlobalSearchRepository(app.config["GLOBAL_SEARCH_INDEX"])) as repository:
+        report = GlobalSearchIndexer(
+            repository, adapters=[ClientiSearchAdapter(), FascicoliSearchAdapter()],
+        ).reindex_all({
+            "tenant_id": "default", "clienti": get_clienti(), "fascicoli": get_fascicoli(),
+        })
+    assert report.indexed >= 2
+
+
 def test_topbar_search_valida_query_auth_e_permessi(tmp_path: Path):
     app = create_app(_cfg_web(tmp_path))
     assert app.config['PCT_DATA_ROOT'] == str(tmp_path)
@@ -256,6 +276,7 @@ def test_topbar_search_valida_query_auth_e_permessi(tmp_path: Path):
         ],
     )
     _seed_domain(app)
+    _seed_search_index(app)
 
     with app.test_client() as client:
         assert client.get("/api/search/global?q=Recupero").status_code == 401
@@ -280,10 +301,11 @@ def test_topbar_search_non_riapre_i_repository_con_indice_pronto(tmp_path: Path,
     app = create_app(_cfg_web(tmp_path))
     _create_user(app, "operatore", "Operatore123!")
     _seed_domain(app)
+    _seed_search_index(app)
 
     with app.test_client() as client:
         _login(client)
-        # Il primo accesso mantiene il bootstrap automatico dell'indice vuoto.
+        # L'indice è già pronto prima della prima richiesta.
         assert client.get("/api/search/global?q=Recupero").status_code == 200
 
         def _contesto_completo_non_atteso():

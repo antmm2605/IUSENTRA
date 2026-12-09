@@ -1,5 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { loadStudioSearchStats, mapStudioSearchPayload, reindexStudioSearch, searchStudio } from '../../frontend/src/searchData.ts'
 import { filtraArticoli, normalizza, statoDaIndirizzo, unisciGruppi } from '../../frontend/src/components/ricercaUnica/ricercaUnicaDati.ts'
 import { isRicercaUnicaRoute } from '../../frontend/src/components/ricercaUnica/rotta.ts'
 
@@ -91,4 +92,51 @@ test('«Cita» copia la citazione nell’uso forense, con la data in gg/mm/aaaa'
     dettagli: { organo: 'Corte di Cassazione — penale', sezione: 'U', tipo_provvedimento: 'sentenza' } }), 'Cass. pen., sez. un., sent. 05/02/2024, n. 12')
   assert.equal(citazioneSentenza({ ...base, titolo: 'Corte cost., sentenza n. 135/2024', data: '18/07/2024', anno: '2024', corte: 'consulta',
     dettagli: { tipo_provvedimento: 'sentenza' } }), 'Corte cost., sent. 18/07/2024, n. 135')
+})
+
+test('Ricerca Studio: statistiche riservate assenti, risultati autorizzati conservati', () => {
+  const payload = mapStudioSearchPayload({ ok: true, query: 'riscontro', total: 1,
+    results: [{ entity_type: 'appuntamento', entity_id: 'A1', title: 'Riscontro', source_url: '/agenda/A1' }] })
+  assert.equal(payload.stats, null)
+  assert.equal(payload.total, 1)
+  assert.equal(payload.results[0].title, 'Riscontro')
+  assert.equal(payload.indexingRequired, false)
+})
+
+test('Ricerca Studio: indice da preparare distinto da ricerca senza corrispondenze', () => {
+  const empty = { ok: true, query: 'riscontro', results: [], total: 0 }
+  assert.equal(mapStudioSearchPayload(empty).indexingRequired, false)
+  assert.equal(mapStudioSearchPayload({ ...empty, indexing_required: true }).indexingRequired, true)
+  assert.equal(mapStudioSearchPayload({ ...empty, stats: { total: 0, per_type: {} } }).stats.total, 0)
+})
+
+test('Ricerca Studio: stats403 non impedisce la ricerca e non inventa un indice vuoto', async (t) => {
+  const calls = []
+  t.mock.method(globalThis, 'fetch', async (url) => {
+    calls.push(String(url))
+    return String(url).endsWith('/stats')
+      ? new Response(JSON.stringify({ ok: false, error: 'Permesso richiesto.' }), { status: 403 })
+      : new Response(JSON.stringify({ ok: true, total: 1,
+        results: [{ entity_type: 'cliente', entity_id: 'C1', title: 'Cliente condiviso', source_url: '/clienti/C1' }] }))
+  })
+  const [stats, payload] = await Promise.all([loadStudioSearchStats(), searchStudio('cliente', 'all')])
+  assert.equal(stats, null)
+  assert.equal(payload.ok, true)
+  assert.equal(payload.stats, null)
+  assert.equal(payload.results[0].title, 'Cliente condiviso')
+  assert.equal(calls.length, 2)
+})
+
+test('Ricerca Studio: statistiche amministrative realmente vuote restano distinguibili', async (t) => {
+  t.mock.method(globalThis, 'fetch', async () => new Response(JSON.stringify({
+    ok: true, indexing_required: true, stats: { total: 0, per_type: {}, fts_enabled: false, last_indexed_at: '' },
+  })))
+  assert.deepEqual(await loadStudioSearchStats(), { total: 0, perType: {}, ftsEnabled: false, lastIndexedAt: '' })
+})
+
+test('Ricerca Studio: il diniego di manutenzione spiega il permesso richiesto', async (t) => {
+  t.mock.method(globalThis, 'fetch', async () => new Response(JSON.stringify({
+    ok: false, error: 'Permesso di configurazione dello studio richiesto.',
+  }), { status: 403 }))
+  await assert.rejects(reindexStudioSearch(), /Permesso di configurazione dello studio richiesto/)
 })

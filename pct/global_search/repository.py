@@ -302,7 +302,16 @@ class GlobalSearchRepository:
                         break
         return results
 
-    def suggest(self, *, tenant_id: str, query: str, limit: int = 8) -> list[dict[str, Any]]:
+    def suggest(
+        self,
+        *,
+        tenant_id: str,
+        query: str,
+        limit: int = 8,
+        user: Any = None,
+        entity_types: list[str] | None = None,
+        result_filter: Callable[[dict[str, Any]], bool] | None = None,
+    ) -> list[dict[str, Any]]:
         return [
             {
                 "label": result.title,
@@ -310,8 +319,19 @@ class GlobalSearchRepository:
                 "url": result.source_url,
                 "subtitle": result.subtitle,
             }
-            for result in self.search(tenant_id=tenant_id, query=query, limit=limit)
+            for result in self.search(
+                tenant_id=tenant_id, query=query, limit=limit, user=user,
+                entity_types=entity_types, result_filter=result_filter,
+            )
         ]
+
+    def has_documents(self, tenant_id: str) -> bool:
+        """Esistenza dell'indice dello studio, senza conteggi o dati di righe."""
+        with closing(self._conn.execute(
+            "SELECT 1 FROM global_search_index WHERE tenant_id = ? LIMIT 1",
+            (tenant_id,),
+        )) as cursor:
+            return cursor.fetchone() is not None
 
     def stats(self, tenant_id: str) -> dict[str, Any]:
         rows = self._conn.execute(

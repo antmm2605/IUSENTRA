@@ -6,8 +6,10 @@ import logging
 import re
 import secrets
 import time
-from functools import lru_cache
-from urllib.parse import quote, urlencode
+from urllib.parse import urlencode
+
+from web.services.global_search_access import CATEGORIE_RICERCA as _CATEGORIE
+from web.services.global_search_access import criteri_ricerca_studio
 
 from .conferme_operazioni import TTL, crea_conferma, percorso_conferma
 from .fascicolo_accesso import fascicoli_per_riferimento
@@ -23,25 +25,6 @@ _SUGGERIMENTI = re.compile(
     re.I,
 )
 
-_CATEGORIE = {
-    "fascicolo": ("Fascicolo", "fascicoli.leggi"),
-    "documento": ("Documento", "fascicoli.leggi"),
-    "deposito": ("Deposito", "fascicoli.leggi"),
-    "cliente": ("Cliente", "clienti.leggi"),
-    "soggetto": ("Soggetto", "clienti.leggi"),
-    "scadenza": ("Scadenza", "scadenziario.leggi"),
-    "appuntamento": ("Appuntamento", "agenda.leggi"),
-    "udienza": ("Udienza", "agenda.leggi"),
-    "preventivo": ("Preventivo", "fatturazione.leggi"),
-    "conferimento": ("Conferimento", "fatturazione.leggi"),
-    "fattura": ("Fattura", "fatturazione.leggi"),
-    "pagamento": ("Pagamento", "fatturazione.leggi"),
-    "comunicazione": ("Comunicazione", "messaggi.leggi"),
-    "pec": ("PEC", "messaggi.leggi"),
-    "email": ("Email ordinaria", "messaggi.leggi"),
-    "template_atto": ("Modello di atto", "fascicoli.leggi"),
-    "legal_intelligence": ("Legal Intelligence", "fascicoli.leggi"),
-}
 _PER_PAGINA = 8
 _MAX_RISULTATI = 100
 
@@ -138,8 +121,8 @@ def aggiorna_ricerca_studio_http_payload(question: str) -> dict | None:
         return payload
 
     utente = g.get("utente_corrente")
-    if not utente or not any(utente.ha_permesso(permesso) for _, permesso in _CATEGORIE.values()):
-        return risposta("Il profilo attivo non consente di aggiornare l’indice di Ricerca Studio.")
+    if not utente or not utente.ha_permesso("admin.configura"):
+        return risposta("L’aggiornamento dell’indice richiede il permesso di configurare lo studio.")
     def leggi_voce(tipo: str, identificativo: str) -> tuple[str, str] | None:
         if tipo == "cliente":
             from web.helpers import get_clienti
@@ -231,8 +214,7 @@ def ricerca_studio_http_payload(question: str) -> dict | None:
     from pct.global_search.repository import GlobalSearchRepository
     from pct.global_search.service import GlobalSearchService
     from web.blueprints.global_search import _tenant_id, tipi_ricerca
-    from web.helpers import get_fascicoli, get_soggetti
-    from web.services.clienti_visibilita import accesso_globale_clienti, clienti_condivisi_con_utente
+    from web.helpers import get_fascicoli
     from web.services.global_search_context import percorso_indice_ricerca_studio
 
     def risposta(testo: str, blocchi: list[dict] | None = None) -> dict:
@@ -244,11 +226,7 @@ def ricerca_studio_http_payload(question: str) -> dict | None:
     utente = g.get("utente_corrente")
     if not utente:
         return risposta("Accedi allo studio per consultare i risultati.")
-    tipi = [tipo for tipo, (_, permesso) in _CATEGORIE.items() if utente.ha_permesso(permesso)]
-    globale = accesso_globale_clienti()
-    condivisi = set() if globale else clienti_condivisi_con_utente()
-    if condivisi and "cliente" not in tipi:
-        tipi.append("cliente")
+    tipi, consultabile = criteri_ricerca_studio(utente)
     if not tipi:
         return risposta("Il profilo attivo non consente di consultare gli archivi di Ricerca Studio.")
 
@@ -286,51 +264,6 @@ def ricerca_studio_http_payload(question: str) -> dict | None:
     fonte = {"type": "actions", "title": "Fonte", "items": [{
         "label": "Apri Cerca nello studio", "href": "/global-search?" + urlencode(parametri),
     }]}
-
-    # I controlli sul dominio partecipano alla selezione prima del tetto di
-    # risultati. Le cache vivono nella richiesta e hanno dimensione limitata.
-    @lru_cache(maxsize=1)
-    def gestore_fascicoli():
-        return get_fascicoli()
-
-    @lru_cache(maxsize=1)
-    def gestore_soggetti():
-        return get_soggetti()
-
-    @lru_cache(maxsize=128)
-    def documenti_consultabili(fid):
-        fascicolo = gestore_fascicoli().get(fid)
-        if not fascicolo or (fascicolo.id_cliente and not globale and fascicolo.id_cliente not in condivisi):
-            return None
-        return frozenset(doc.id for doc in fascicolo.documenti if not doc.eliminato_il)
-
-    @lru_cache(maxsize=128)
-    def soggetto_consultabile(identificativo):
-        soggetto = gestore_soggetti().get(identificativo)
-        return bool(soggetto and (not soggetto.id_cliente or globale or soggetto.id_cliente in condivisi))
-
-    def consultabile(riga):
-        if riga["client_id"] and not globale and riga["client_id"] not in condivisi:
-            return False
-        if riga["entity_type"] == "soggetto" and not soggetto_consultabile(riga["entity_id"]):
-            return False
-        url = riga["source_url"]
-        fid = riga["fascicolo_id"]
-        if fid:
-            if not utente.ha_permesso("fascicoli.leggi"):
-                return False
-            documenti = documenti_consultabili(fid)
-            if documenti is None:
-                return False
-            if riga["entity_type"] == "documento":
-                prefisso, _, id_doc = riga["entity_id"].partition(":")
-                if prefisso != fid or id_doc not in documenti:
-                    return False
-                url = f"/fascicoli/{quote(fid, safe='')}/documenti/{quote(id_doc, safe='')}/visualizza"
-        if not re.match(r"^/(?!/)[^\\\r\n]*$", url):
-            return False
-        riga["source_url"] = url
-        return True
 
     try:
         path = percorso_indice_ricerca_studio()

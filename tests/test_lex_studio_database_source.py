@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import pytest
+
 from lex.contracts import LexRequest
 from lex.retrieval.source_router import SourceRouter
 from lex.retrieval.sources.studio_database import StudioDatabaseSource
@@ -164,3 +166,127 @@ def test_studio_database_source_filtra_fonti_legali_e_mantiene_identita(tmp_path
     assert items[0].source_id == "C1"
     assert items[0].metadata["source_url"] == "/clienti/C1"
     assert items[0].verified_reference is True
+
+
+def _http_source_context(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask
+    from lex.http_bounded_bridge import _user_id
+    import web.helpers as helpers
+    import web.services.clienti_visibilita as visibility
+    import web.services.global_search_context as paths
+
+    app = Flask(__name__)
+    app.config["TESTING"] = True
+    actor = SimpleNamespace(id="u1", username="operatore", ha_permesso=lambda name: name == "agenda.leggi")
+    tenant = SimpleNamespace(id="tenant-a", slug="studio-a")
+    db_path = tmp_path / "authoritative.db"
+    foreign_path = tmp_path / "different.db"
+    for path, entity in ((db_path, "allowed"), (foreign_path, "foreign-path")):
+        repository = GlobalSearchRepository(path)
+        try:
+            assert repository.fts_enabled
+            repository.upsert_document(GlobalSearchDocument(
+                tenant_id="tenant-a", entity_type="appuntamento", entity_id=entity,
+                title="Riscontro", body="Contenuto sintetico", client_id="C-ok",
+                source_module="agenda", source_url="/agenda/" + entity,
+            ))
+        finally:
+            repository.close()
+    monkeypatch.setattr(helpers, "tenant_corrente", lambda: tenant)
+    monkeypatch.setattr(paths, "percorso_indice_ricerca_studio", lambda: db_path)
+    monkeypatch.setattr(visibility, "accesso_globale_clienti", lambda: False)
+    monkeypatch.setattr(visibility, "clienti_condivisi_con_utente", lambda: {"C-ok"})
+    request = LexRequest(
+        tenant_id="tenant-a", user_id=_user_id(actor), session_id="http-source", query="Riscontro",
+    )
+    return app, actor, request, db_path, foreign_path
+
+
+@pytest.mark.parametrize("fts", [True, False], ids=["fts", "like"])
+def test_http_studio_source_uses_current_permissions_and_tenant_path_before_quota(tmp_path, monkeypatch, fts):
+    from flask import g
+
+    app, actor, request, db_path, foreign_path = _http_source_context(tmp_path, monkeypatch)
+    repository = GlobalSearchRepository(db_path)
+    try:
+        repository.remove_entity("tenant-a", "appuntamento", "allowed")
+        for index in range(310):
+            repository.upsert_document(GlobalSearchDocument(
+                tenant_id="tenant-a", entity_type="appuntamento", entity_id=f"hidden-{index}",
+                title="Riscontro", body="Riscontro non condiviso", client_id="C-hidden",
+                source_module="agenda", source_url=f"/agenda/hidden-{index}",
+            ))
+        for kind, owner, entity in (
+            ("fattura", "", "no-domain"), ("appuntamento", "other", "other-owner"),
+            ("appuntamento", "u1", "mine"), ("appuntamento", "", "allowed"),
+        ):
+            repository.upsert_document(GlobalSearchDocument(
+                tenant_id="tenant-a", entity_type=kind, entity_id=entity,
+                title="Riscontro", body="Riscontro sintetico", client_id="C-ok",
+                source_module="agenda", source_url="/agenda/" + entity,
+                visibility="privato" if owner else "studio",
+                metadata={"owner_id": owner} if owner else {},
+            ))
+        repository.upsert_document(GlobalSearchDocument(
+            tenant_id="tenant-b", entity_type="appuntamento", entity_id="other-tenant",
+            title="Riscontro", source_url="/agenda/other-tenant",
+        ))
+        if not fts:
+            with repository._conn:
+                repository._conn.execute("DROP TABLE global_search_index_fts")
+    finally:
+        repository.close()
+
+    before = {path: (path.read_bytes(), path.stat().st_mtime_ns) for path in (db_path, foreign_path)}
+    with app.test_request_context("/api/lex"):
+        g.utente_corrente = actor
+        # Il contesto fornito al retrieval non può selezionare un altro archivio.
+        items = StudioDatabaseSource(limit=2).search(
+            ["Riscontro"], request=request,
+            context={"tenant_id": "tenant-a", "global_search_db_path": str(foreign_path)},
+        )
+    assert {item.source_id for item in items} == {"mine", "allowed"}
+    assert all(item.source_type == "studio_db:appuntamento" for item in items)
+    assert all(item.metadata["source_url"] in {"/agenda/mine", "/agenda/allowed"} for item in items)
+    assert {path: (path.read_bytes(), path.stat().st_mtime_ns) for path in before} == before
+
+
+@pytest.mark.parametrize("problem", [
+    "no_actor", "actor_mismatch", "request_tenant", "context_tenant", "path_failure", "no_permissions",
+])
+def test_http_studio_source_never_falls_back_to_unscoped_search(tmp_path, monkeypatch, problem):
+    from dataclasses import replace
+
+    from flask import g
+    import pct.global_search.service as service
+    import web.services.clienti_visibilita as visibility
+    import web.services.global_search_context as paths
+
+    app, actor, request, db_path, _ = _http_source_context(tmp_path, monkeypatch)
+    context = {"tenant_id": "tenant-a", "global_search_db_path": str(db_path)}
+    called = []
+
+    def unscoped(*args, **kwargs):
+        called.append(True)
+        return []
+
+    monkeypatch.setattr(service, "search_for_lex", unscoped)
+    if problem == "actor_mismatch":
+        request = replace(request, user_id="another-user")
+    elif problem == "request_tenant":
+        request = replace(request, tenant_id="tenant-b")
+    elif problem == "context_tenant":
+        context["tenant_id"] = "tenant-b"
+    elif problem == "path_failure":
+        def unavailable():
+            raise OSError("synthetic resolver failure")
+        monkeypatch.setattr(paths, "percorso_indice_ricerca_studio", unavailable)
+    elif problem == "no_permissions":
+        actor.ha_permesso = lambda name: False
+        monkeypatch.setattr(visibility, "clienti_condivisi_con_utente", lambda: set())
+    with app.test_request_context("/api/lex"):
+        g.utente_corrente = None if problem == "no_actor" else actor
+        assert StudioDatabaseSource().search(["Riscontro"], request=request, context=context) == []
+    assert called == []

@@ -185,7 +185,7 @@ def sezione(esito: EsitoGiurisprudenza) -> str:
                      "- Le pronunce dell'indice per questa norma non hanno il passo che la cita: non posso dire quali "
                      f"riguardano il tema «{esito.tema}», quindi non le cito."]
             if esito.ricerca:
-                righe.append(f"- Ricerca completa nell'archivio delle sentenze: {esito.ricerca}")
+                righe.append(f"- [Ricerca completa nell'archivio delle sentenze]({esito.ricerca})")
             return "\n".join(righe)
         return ""
     titolo = ("**Giurisprudenza negli archivi di IUSENTRA** (pertinenti al tema «" + esito.tema + "»; leggere la "
@@ -196,9 +196,9 @@ def sezione(esito: EsitoGiurisprudenza) -> str:
         # La massima resta nel registro: nel testo solo gli estremi, perché il controllo delle citazioni non può
         # verificare le norme richiamate dentro una massima. Il collegamento apre la pagina leggibile della sentenza.
         link = collegamento_leggibile(p)
-        righe.append(f"- {p.estremi}" + (f" — {link}" if link else ""))
+        righe.append(f"- [{p.estremi}]({link})" if link else f"- {p.estremi}")
     if esito.ricerca:
-        righe.append(f"- Altre pronunce sul tema: {esito.ricerca}")
+        righe.append(f"- [Altre pronunce sul tema]({esito.ricerca})")
     return "\n".join(righe)
 
 
@@ -287,7 +287,9 @@ def per_norme(chiavi: list[str], *, tema: str = "", limite: int = 4) -> EsitoGiu
     note = [indice.get("senza_pronunce", {}).get(k, {}).get("esito", "") for k in chiavi] if not trovate else []
     stato = f"indice precalcolato del {indice.get('generato_il', '')}"
     citazioni = " ".join(f"{NORME[k].citazione} {NORME[k].rubrica}" for k in chiavi if k in NORME)
-    radici = parole_del_tema(tema, escluse=citazioni) if tema else []
+    # La scelta dello strumento aggiunta alla domanda («(strumento: …)») non è il tema.
+    tema = re.sub(r"\(\s*strumento\s*:[^)]*\)", " ", tema or "")
+    radici = parole_del_tema(tema, escluse=citazioni) if tema.strip() else []
     esito = EsitoGiurisprudenza(stato, archivi=list(indice.get("archivi", [])), errori=[n for n in note if n])
     if not radici:
         esito.pronunce = trovate[:limite]          # senza tema: l'ordine dell'indice, come prima

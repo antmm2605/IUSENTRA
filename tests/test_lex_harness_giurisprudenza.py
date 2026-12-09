@@ -105,8 +105,10 @@ def test_pronunce_ordinate_per_pertinenza_al_tema(tmp_path, monkeypatch):
     numeri = [p.numero for p in e.pronunce]
     assert numeri[0] == "29634" and "28768" not in numeri      # la somministrazione cita l'articolo ma è fuori tema
     blocco = G.sezione(e)
-    assert "/giurisprudenza/?sentenzeweb=2" in blocco and "wt=json" not in blocco
-    assert "/giurisprudenza/?q=" in blocco                      # ricerca completa sul tema
+    assert "](/giurisprudenza/?sentenzeweb=2)" in blocco and "wt=json" not in blocco
+    assert "](/giurisprudenza/?q=" in blocco                    # ricerca completa sul tema, cliccabile
+    e2 = G.per_norme(["cc:2051"], tema="caso fortuito nella custodia (strumento: danno da cose in custodia e insidia)")
+    assert "strumento" not in e2.tema
 
 
 def test_nessuna_pronuncia_pertinente_lo_dice_senza_citarne_di_estranee(tmp_path, monkeypatch):

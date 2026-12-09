@@ -196,8 +196,11 @@ def test_verifica_pec_collega_rg_da_profilo_ufficio_anche_con_mittente_legalmail
 
 def test_esegui_verifiche_registra_gli_esiti_e_le_lacune(tmp_path: Path, monkeypatch):
     from pct.fascicoli import TipoFascicolo
+    from tests.test_archivio_letture_runtime import _app as app_con_archivi_nativi
+    from tests.test_catena_notturna_fascicolo_completo import _ai_sintetica
 
-    app = _app(tmp_path)
+    _ai_sintetica(monkeypatch)
+    app = app_con_archivi_nativi(tmp_path)
     with app.app_context():
         fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
         fascicolo = fascicoli.nuovo("Rossi / Verdi", TipoFascicolo.ALTRO, nome_cliente="Mario Rossi", tipo_procedimento="Arbitrato rituale", numero_rg="1", anno_rg=2026)

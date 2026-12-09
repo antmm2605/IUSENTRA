@@ -46,6 +46,7 @@ from .modello import (
     Oggetto,
     StatoFascicolo,
     StatoLettore,
+    errore_storico_scadenze_pdf,
     impronta_inventario,
     impronta_oggetto,
 )
@@ -184,11 +185,22 @@ def _vecchio_vincolo_ricevute(conn: sqlite3.Connection) -> bool:
 ATTESA_SCRITTURA_MS = 120_000
 
 
+def _verifica_assenza_riferimenti_esterni(conn: sqlite3.Connection, tabella: str) -> None:
+    """Ogni ricostruzione deve precedere DROP con questa verifica, anche a FK disattivate."""
+    for table in conn.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall():
+        escaped = str(table[0]).replace('"', '""')
+        if any(str(fk[2]).casefold() == tabella.casefold()
+               for fk in conn.execute(f'PRAGMA foreign_key_list("{escaped}")')):
+            raise RegistroLettureError("Tabella con riferimenti esterni: migrazione dedicata necessaria.")
+
+
 def _allinea_identita_ricevute(conn: sqlite3.Connection, schema: str) -> None:
-    """Migra il vecchio vincolo conservando ricevute, identificativi e indici."""
+    """Migra il vecchio vincolo senza confermare la transazione del preparatore."""
     if not _vecchio_vincolo_ricevute(conn):
         return  # migrazione già fatta: nessun blocco in scrittura all'apertura del registro
-    conn.execute("BEGIN IMMEDIATE")
+    propria = not conn.in_transaction
+    if propria:
+        conn.execute("BEGIN IMMEDIATE")
     try:
         old_columns = ("tenant_id", "tipo", "oggetto_id", "sha256", "lettore")
         old_indexes = {}
@@ -212,16 +224,13 @@ def _allinea_identita_ricevute(conn: sqlite3.Connection, schema: str) -> None:
                         terms.append('"fascicolo_id"')
                 old_indexes[str(index[1])] = f'CREATE UNIQUE INDEX "{escaped}" ON letture (' + ", ".join(terms) + ")"
         if not old_indexes:
-            conn.commit()
+            if propria:
+                conn.commit()
             return
         create = re.search(r"CREATE TABLE IF NOT EXISTS letture \(.*?\n\);", schema, re.S)
         if create is None:
             raise RegistroLettureError("Schema delle ricevute non disponibile per la migrazione.")
-        # A rebuild must not cascade into externally linked records.
-        for table in conn.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall():
-            escaped = str(table[0]).replace('"', '""')
-            if any(fk[2] == "letture" for fk in conn.execute(f'PRAGMA foreign_key_list("{escaped}")')):
-                raise RegistroLettureError("Ricevute con riferimenti esterni: migrazione dedicata necessaria.")
+        _verifica_assenza_riferimenti_esterni(conn, "letture")
         auxiliaries = [old_indexes.get(r[0], r[1]) for r in conn.execute("SELECT name, sql FROM sqlite_master WHERE tbl_name='letture' AND type IN ('index','trigger') AND sql IS NOT NULL")]
         conn.execute(create.group(0).replace('IF NOT EXISTS letture (', 'letture_identita_nuova (', 1))
         columns = [entry[1] for entry in conn.execute("PRAGMA table_info(letture)")]
@@ -236,9 +245,11 @@ def _allinea_identita_ricevute(conn: sqlite3.Connection, schema: str) -> None:
         conn.execute("ALTER TABLE letture_identita_nuova RENAME TO letture")
         for statement in auxiliaries:
             conn.execute(statement)
-        conn.commit()
+        if propria:
+            conn.commit()
     except Exception:
-        conn.rollback()
+        if propria:
+            conn.rollback()
         raise
 
 
@@ -256,23 +267,33 @@ def _allinea_vincolo_categorie(conn: sqlite3.Connection, schema: str) -> None:
     crea = re.search(r"CREATE TABLE IF NOT EXISTS letture_fatti \(.*?\n\);", schema, re.S)
     if not crea:
         return
-    colonne = ", ".join(r[1] for r in conn.execute("PRAGMA table_info(letture_fatti)").fetchall())
+    _verifica_assenza_riferimenti_esterni(conn, "letture_fatti")
+    columns = [r[1] for r in conn.execute("PRAGMA table_info(letture_fatti)").fetchall()]
+    colonne = ", ".join('"' + str(name).replace('"', '""') + '"' for name in columns)
     auxiliaries = [r[0] for r in conn.execute(
         "SELECT sql FROM sqlite_master WHERE tbl_name='letture_fatti' AND type IN ('index','trigger') AND sql IS NOT NULL"
     ).fetchall()]
-    conn.execute("BEGIN")
+    propria = not conn.in_transaction
+    if propria:
+        conn.execute("BEGIN IMMEDIATE")
     try:
-        conn.execute("ALTER TABLE letture_fatti RENAME TO letture_fatti_vincolo_precedente")
-        conn.execute(crea.group(0))
-        conn.execute(f"INSERT INTO letture_fatti ({colonne}) SELECT {colonne} FROM letture_fatti_vincolo_precedente")
-        conn.execute("DROP TABLE letture_fatti_vincolo_precedente")
+        conn.execute(crea.group(0).replace("IF NOT EXISTS letture_fatti (", "letture_fatti_categorie_nuove (", 1))
+        new_columns = {r[1] for r in conn.execute("PRAGMA table_info(letture_fatti_categorie_nuove)").fetchall()}
+        if set(columns) != new_columns:
+            raise RegistroLettureError("Colonne dei fatti non compatibili: migrazione annullata.")
+        conn.execute(f"INSERT INTO letture_fatti_categorie_nuove ({colonne}) SELECT {colonne} FROM letture_fatti")
+        if conn.execute(f"SELECT {colonne} FROM letture_fatti EXCEPT SELECT {colonne} FROM letture_fatti_categorie_nuove").fetchone() or conn.execute(f"SELECT {colonne} FROM letture_fatti_categorie_nuove EXCEPT SELECT {colonne} FROM letture_fatti").fetchone():
+            raise RegistroLettureError("Confronto dei fatti non riuscito: migrazione annullata.")
+        conn.execute("DROP TABLE letture_fatti")
+        conn.execute("ALTER TABLE letture_fatti_categorie_nuove RENAME TO letture_fatti")
         for statement in auxiliaries:
             conn.execute(statement)
-        conn.execute("COMMIT")
+        if propria:
+            conn.commit()
     except Exception:
-        conn.execute("ROLLBACK")
+        if propria:
+            conn.rollback()
         raise
-    conn.executescript(schema)
 
 
 class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
@@ -679,10 +700,14 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
 
     @staticmethod
     def _lettura(riga: dict[str, Any]) -> Lettura:
+        esito = _carica_json(riga.get("esito_json"), {})
+        stato = str(riga.get("stato") or "")
+        if errore_storico_scadenze_pdf(riga.get("lettore"), stato, esito):
+            stato = "errore"  # Proiezione consultiva; persistenza solo al recupero esplicito.
         return Lettura(
             tipo=str(riga.get("tipo") or ""), oggetto_id=str(riga.get("oggetto_id") or ""), sha256=str(riga.get("sha256") or ""),
             lettore=str(riga.get("lettore") or ""), versione_lettore=str(riga.get("versione_lettore") or ""),
-            stato=str(riga.get("stato") or ""), esito=_carica_json(riga.get("esito_json"), {}),
+            stato=stato, esito=esito,
             durata_ms=int(riga.get("durata_ms") or 0), letto_il=str(riga.get("letto_il") or ""),
         )
 
@@ -869,6 +894,8 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         for riga in self._seleziona("letture", filtro, parametri):
             per_fascicolo = esito.setdefault(_testo(riga.get("fascicolo_id")), {})
             stato = _testo(riga.get("stato")) or "letto"
+            if errore_storico_scadenze_pdf(riga.get("lettore"), stato, riga.get("esito_json")):
+                stato = "errore"
             per_fascicolo[stato] = per_fascicolo.get(stato, 0) + 1
         return esito
 

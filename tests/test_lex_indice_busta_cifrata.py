@@ -62,6 +62,7 @@ def _registra(service, registro, summary, sources):
     from web.services.document_intelligence_runtime import _registra_indice_documentale
 
     oggetti = [Oggetto(tipo="documento", oggetto_id=s.source_id, nome=s.filename, sha256=s.sha256) for s in sources]
+    registro.registra_inventario("tenant-a", "fas-1", oggetti)
     with Flask(__name__).app_context():
         _registra_indice_documentale({"registro": registro, "tenant": "tenant-a", "oggetti": oggetti, "impronta": "inv"},
                                      summary, sources, service=service, tenant_id="tenant-a", fascicolo_id="fas-1",

@@ -59,10 +59,10 @@ def _document_ai_snapshot(
         from web.services.document_intelligence_runtime import (
             build_document_ai_service,
             build_lex_indexing_summary_payload,
-            collect_document_ai_sources_for_fascicolo,
             document_ai_tenant_id,
             document_ai_user_context,
         )
+        from web.services.document_intelligence_readonly import collect_readonly_sources
 
         tenant_id = document_ai_tenant_id()
         user_context = document_ai_user_context()
@@ -73,8 +73,8 @@ def _document_ai_snapshot(
             user_context=user_context,
             apply_automations=apply_automations,
         )
-        service = build_document_ai_service()
-        sources = collect_document_ai_sources_for_fascicolo(target_id, tenant_id=tenant_id)
+        service = build_document_ai_service(read_only=True)
+        sources = collect_readonly_sources(service, tenant_id, target_id)
         records = list(service.list_fascicolo_documents(tenant_id, target_id, user_context) or [])
     except Exception:
         return {}

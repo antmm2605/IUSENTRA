@@ -147,11 +147,12 @@ def test_full_refusal_has_no_successful_send_evidence():
 
 
 @pytest.mark.parametrize("light", [False, True])
-def test_ping_advertises_snapshot_protocol_without_accessing_signature_devices(monkeypatch, light):
+@pytest.mark.parametrize("source_path", ["tools/local_signer.py", "tools/dist/local_signer.py"])
+def test_ping_advertises_snapshot_protocol_without_accessing_signature_devices(monkeypatch, light, source_path):
     import importlib.util
     from pathlib import Path
     from types import SimpleNamespace
-    source = Path(__file__).resolve().parents[1] / "tools" / "local_signer.py"
+    source = Path(__file__).resolve().parents[1] / source_path
     spec = importlib.util.spec_from_file_location("snapshot_local_signer_test", source)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
@@ -170,6 +171,55 @@ def test_ping_advertises_snapshot_protocol_without_accessing_signature_devices(m
     module._Handler._ping(handler)
     assert captured[0]["ok"] is True
     assert captured[0]["pec_send_evidence_v1"] is True
+
+
+def test_upgrade_from_140_installs_snapshot_protocol_from_real_download_routes(monkeypatch, tmp_path):
+    import importlib.util
+    from pathlib import Path
+    from urllib.parse import urlsplit
+
+    from tests.test_local_signer import _cfg_web
+    from tools import local_signer as signer
+    from web.app import create_app
+
+    published_version = signer.VERSION
+    assert signer._versione_tuple(published_version) > signer._versione_tuple("1.6.140")
+    root = Path(__file__).resolve().parents[1]
+    install = tmp_path / "LocalSigner"
+    install.mkdir()
+    (install / "local_signer.py").write_text('VERSION = "1.6.140"\n', encoding="utf-8")
+    restarted = []
+    app = create_app(_cfg_web(tmp_path / "app"))
+    monkeypatch.setattr(signer, "VERSION", "1.6.140")
+    monkeypatch.setattr(signer, "_local_signer_install_dir", lambda: install)
+    monkeypatch.setattr(signer, "_programma_riavvio_local_signer", lambda: restarted.append(True))
+
+    with app.test_client() as client:
+        def download(url):
+            response = client.get(urlsplit(url).path)
+            assert response.status_code == 200
+            return response.data
+        monkeypatch.setattr(signer, "_scarica_sorgente", download)
+        result = signer._aggiorna_sorgenti_local_signer("http://127.0.0.1:8080")
+
+    assert result["versione_precedente"] == "1.6.140"
+    assert result["versione_destinazione"] == published_version
+    assert restarted == [True]
+    for name, _ in signer._LOCAL_SIGNER_SOURCE_FILES:
+        assert (install / name).read_bytes() == (root / "tools/dist" / name).read_bytes()
+    for name in signer._LOCAL_SIGNER_SOURCE_MOD_FILES:
+        assert (install / "local_signer_mod" / name).read_bytes() == (
+            root / "tools/dist/local_signer_mod" / name
+        ).read_bytes()
+
+    spec = importlib.util.spec_from_file_location("installed_snapshot_bridge", install / "local_signer_mod/pec_bridge.py")
+    bridge = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(bridge)
+    sent = bridge.send_pec_local(payload(), smtp_ssl_factory=SyntheticSMTP)
+    assert sent["ok"] is True
+    assert sent["send_evidence"]["attachments"][0]["sha256"] == hashlib.sha256(b"firma\x00immutabile\xff").hexdigest()
+    assert len(SyntheticSMTP.instances) == 1
+    assert len(SyntheticSMTP.instances[0].wire) == 1
 
 
 def test_snapshot_envelope_uses_exact_addresses_and_keeps_identity_comments():

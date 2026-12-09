@@ -86,8 +86,35 @@ class _LettureInSfondo:
         return eseguite
 
 
+def _ai_sintetica(monkeypatch):
+    """SQL e consumatori reali, solo il trasporto del modello è sintetico e senza rete."""
+    from pct.local_ai import LocalAIService, OllamaHttpClient
+
+    monkeypatch.setenv("PCT_LOCAL_AI_AUTO_BOOTSTRAP", "0")
+    monkeypatch.setenv("PCT_LOCAL_AI_CHAT_MODEL", "test-chat")
+    monkeypatch.setenv("PCT_LOCAL_AI_EMBED_MODEL", "test-embed")
+    monkeypatch.setenv("IUSENTRA_EMBEDDING_PROVIDER", "local")
+
+    def request(_client, method, path, payload=None, **_kwargs):
+        if path == "/version":
+            return {"version": "0.99.0"}
+        if path in {"/tags", "/ps"}:
+            return {"models": [{"name": name} for name in ("test-chat", "test-embed")]}
+        if path == "/embed":
+            return {"embeddings": [[1.0, 0.0, 0.0] for _ in payload["input"]]}
+        if path == "/generate":
+            return {"response": "{}", "done": True}
+        if path == "/chat":
+            return {"message": {"role": "assistant", "content": "{}"}, "done": True}
+        pytest.fail(f"Richiesta AI non prevista nel collaudo: {method} {path}")
+
+    monkeypatch.setattr(OllamaHttpClient, "_request", request)
+    monkeypatch.setattr(LocalAIService, "_start_managed_ollama", lambda *a, **k: pytest.fail("Il collaudo non avvia o scarica Ollama"))
+
+
 @pytest.fixture()
 def ambiente(tmp_path, monkeypatch):
+    _ai_sintetica(monkeypatch)
     monkeypatch.setenv("PCT_SEMAFORO_DB", str(tmp_path / "semaforo_motori.sqlite"))
     monkeypatch.setenv("PCT_SEMAFORO_MOTORI", "1")
     import pct.archivio_letture.presidi as presidi
@@ -237,6 +264,9 @@ def test_pec_con_sentenza_in_zip_completa_il_fascicolo_in_una_notte(ambiente, mo
 
     # Il presidio economico (fase 5) chiede una verifica del contributo unificato: l'evento lo legge il primo giro
     # della coda (alle 07:33 di giorno, o la fase 4 della notte dopo). Dopo quel giro la coda è vuota.
+    from tests.test_document_ai_controller41 import trace_reads
+
+    nuove_aperture = trace_reads(monkeypatch, [Path(app.config["FASCICOLI_DOCS"]) / d.percorso for d in fascicolo.documenti])
     with app.app_context():
         from web.services.archivio_letture_runtime import lettura_automatica_per_tutti
 
@@ -244,6 +274,7 @@ def test_pec_con_sentenza_in_zip_completa_il_fascicolo_in_una_notte(ambiente, mo
     sfondo.esegui()
     with app.app_context():
         assert registro_corrente().eventi_da_riprendere(tenant_corrente()) == []
+    assert nuove_aperture == []
 
     # L'avvocato può annullare la definizione automatica: il fascicolo torna in corso.
     with app.test_request_context("/"):
@@ -389,10 +420,16 @@ def test_recupero_pec_con_due_studi_scrive_gli_eventi_nel_registro_di_ciascuno(t
 
     import web.services.pec_fascicolo_documenti_runtime as runtime
     from pct.registro_letture import RegistroLetture
+    from pct.tenant import DatabaseConfig
 
     app = _app(tmp_path)
     app.config.update(MULTI_TENANT=True)
-    percorsi = {slug: {"FASCICOLI_DB": str(tmp_path / slug / "fascicoli" / "fascicoli.json")} for slug in ("alfa", "beta", "guasto")}
+    percorsi = {slug: {
+        "FASCICOLI_DB": str(tmp_path / slug / "fascicoli" / "fascicoli.json"),
+        "STUDIO_DB": str(tmp_path / slug / "studio.db"),
+        "_TENANT_DATABASE_CONFIG": DatabaseConfig(mode="SQLITE"),
+        "_TENANT_LETTURE_ID": slug,
+    } for slug in ("alfa", "beta", "guasto")}
     contesti: list[bool] = []
 
     def recupera(repo, *, limite, eventi=None):
@@ -440,63 +477,55 @@ def _pdf_senza_testo() -> bytes:
     return buffer.getvalue()
 
 
-class _OcrSimulato:
-    """Coda OCR finta con lo stesso contratto del worker: testo in cache dell'indice e consegna all'archivio."""
-
-    def __init__(self, app, testo: str):
-        self.app, self.testo, self.coda, self.letti = app, testo, [], 0
-
-    def enqueue(self, **kwargs):
-        from web.services.registro_letture_runtime import percorso_registro, tenant_corrente
-
-        self.coda.append(SimpleNamespace(registro_path=percorso_registro(), tenant_id=tenant_corrente(), **kwargs))
-        return True
-
-    def lavora(self) -> None:
-        from web.helpers import get_indice
-        from web.services.archivio_letture_runtime import registra_lettura_ocr_nell_archivio
-
-        while self.coda:
-            job = self.coda.pop(0)
-            with self.app.test_request_context("/__ocr-worker"):
-                get_indice().set_ocr_cache(job.hash_sha256, self.testo)
-                registra_lettura_ocr_nell_archivio(SimpleNamespace(id=job.id_doc, **vars(job)), self.testo)
-            self.letti += 1
-
-
 def test_sentenza_scansionata_arrivata_stanotte_e_letta_nella_stessa_notte(ambiente, monkeypatch):
+    import pct.ocr_worker as worker
     import web.services.archivio_letture_runtime as archivio
     from pct.scheduler_notturno import catena
     from pct.scheduler_notturno.registro import RegistroNotte
+    from web.services.ocr_runtime import OCRRuntime
 
     app, fascicolo_id = ambiente.app, ambiente.fascicolo_id
-    ocr = _OcrSimulato(app, "\n".join(RIGHE_SENTENZA))
+    ocr = OCRRuntime(queue_db_path=str(ambiente.tmp / "ocr_jobs.db"))
     app.extensions["ocr_runtime"] = ocr
+    letture_ocr = []
+
+    def estrai_testo(*args):
+        letture_ocr.append(args)
+        return "\n".join(RIGHE_SENTENZA)
+
+    monkeypatch.setattr(worker, "ocr_estrai_testo", estrai_testo)
     sfondo = _LettureInSfondo()
     monkeypatch.setattr(archivio, "threading", SimpleNamespace(Thread=sfondo.Thread, Lock=threading.Lock, get_ident=threading.get_ident))
     _ingesta_e_collega(app, fascicolo_id, sentenza=_pdf_senza_testo())
 
     def ocr_in_coda() -> int:
-        in_coda = len(ocr.coda)
-        ocr.lavora()  # il worker OCR lavora mentre la catena aspetta
+        in_coda = ocr.store.pending_count()
+        for _ in range(in_coda):  # worker, claim e pubblicazione reali; solo l'estrazione è sintetica
+            worker._lavora_un_job(ocr.store, "prova-notte", app=app)
         return in_coda
 
     esiti = _esegui_notte(RegistroNotte(ambiente.tmp / "scheduler_registry.sqlite"), _lavori(app), sfondo, ocr_in_coda=ocr_in_coda)
     passi = [e.get("lavoro") for e in esiti if e.get("lavoro")]
     assert passi.index("archivio_letture_automatico") < passi.index("__attesa_ocr_letture") < passi.index("archivio_letture_dopo_ocr")
-    assert ocr.letti == 1, "la scansione va all'OCR dopo la prima lettura e prima della seconda"
+    assert len(letture_ocr) == 1, "la scansione va all'OCR dopo la prima lettura e prima della seconda"
+    assert ocr.store.status_snapshot()["errori"] == 0
+    assert ocr.store.pending_count() == 0
     with app.app_context():
         fascicolo = app.extensions["core_runtime"]["get_fascicoli"]().get(fascicolo_id)
         assert fascicolo.stato == StatoFascicolo.DEFINITO, fascicolo.stato
 
 
 def test_errore_del_controllo_economico_non_ferma_la_lettura(tmp_path, monkeypatch):
-    """L'errore va nell'esito e nel registro (lettore «presidio_economico»), la lettura si chiude lo stesso."""
+    """Il guard conserva le letture positive; riparte solo la consegna economica fallita."""
     import web.services.sentenza_economic_runtime as economia
+    from pct.registro_letture.controller_modello import PresidiNonDisponibili
     from tests.test_archivio_letture_runtime import _seed
+    from tests.test_document_ai_controller41 import trace_reads
 
+    _ai_sintetica(monkeypatch)
     app = _app(tmp_path)
     fascicolo_id, _d, _r = _seed(app)
+    analisi_reale = economia.ensure_fascicolo_sentenza_economic_analysis
 
     def guasto(_fid):
         raise OSError("archivio economico non leggibile")
@@ -507,8 +536,315 @@ def test_errore_del_controllo_economico_non_ferma_la_lettura(tmp_path, monkeypat
         from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
 
         fascicolo = app.extensions["core_runtime"]["get_fascicoli"]().get(fascicolo_id)
-        esito = leggi_fascicolo(fascicolo)
-        assert esito["documenti"]["letti"] >= 2 and esito["fermo"]
-        assert esito["economia"]["ok"] is False and "OSError" in esito["economia"]["errore"]
+        reads = trace_reads(monkeypatch, [Path(app.config["FASCICOLI_DOCS"]) / d.percorso for d in fascicolo.documenti])
+        with pytest.raises(PresidiNonDisponibili, match="archivio economico non leggibile"):
+            leggi_fascicolo(fascicolo, recupera_metadati=True)
+        registro, tenant = registro_corrente(), tenant_corrente()
+        prima = registro.letture(tenant, fascicolo_id, lettore="motore_documenti")
+        assert len(prima) == 2 and all(r.stato == "letto" for r in prima)
         righe = registro_corrente().righe_fascicoli(tenant_corrente(), lettore="presidio_economico")
         assert any(r.get("stato") == "errore" and r.get("fascicolo_id") == fascicolo_id for r in righe), righe
+        reads.clear()
+        monkeypatch.setattr(economia, "ensure_fascicolo_sentenza_economic_analysis", analisi_reale)
+        esito = leggi_fascicolo(fascicolo, recupera_metadati=True)
+        assert esito["documenti"]["letti"] == 0 and esito["fermo"]
+        assert reads == [] and registro.letture(tenant, fascicolo_id, lettore="motore_documenti") == prima
+        assert not esito["economia"].get("errore")
+
+
+@pytest.mark.parametrize("formato", [".eml", ".msg"])
+def test_comunicazione_con_sentenza_allegata_non_definisce_il_fascicolo(ambiente, formato):
+    from web.services.sentenza_proposte_runtime import esamina_oggetto
+
+    with ambiente.app.app_context():
+        fascicolo = ambiente.app.extensions["core_runtime"]["get_fascicoli"]().get(ambiente.fascicolo_id)
+    fonte = SimpleNamespace(nome="comunicazione" + formato, sha256="a" * 64, tipo="documento", oggetto_id="fonte")
+    documento = SimpleNamespace(tipo=TipoDocumento.COMUNICAZIONE)
+    testo = "\n".join(RIGHE_SENTENZA)
+    esito = esamina_oggetto(fascicolo=fascicolo, oggetto=fonte, documento=documento,
+                           testo=testo, catalogo=("Sentenza", "sentenza"))
+    assert esito["pertinente"] is False and esito["proposta"] is False
+    fonte.nome = "sentenza.pdf"
+    allegato = esamina_oggetto(fascicolo=fascicolo, oggetto=fonte, documento=documento,
+                              testo=testo, catalogo=("Sentenza", "sentenza"))
+    assert allegato["pertinente"] and allegato["proposta"]
+    assert allegato["estremi"] == {"numero": "321", "anno": "2026", "data": "2026-10-15"}
+
+
+def _presidi_prenotati(tmp_path):
+    from pct.registro_letture import RegistroLetture
+
+    registro = RegistroLetture(tmp_path / "presidi.db")
+    registro.accoda_evento("studio-a", "fascicolo", presidi=True)
+    evento = registro.reclama_evento("studio-a", "fascicolo", "worker-a")
+    assert evento and evento["presidi"]
+    return registro, evento["generation"]
+
+
+def test_presidi_completati_e_cache_si_pubblicano_insieme_nello_studio_proprietario(tmp_path):
+    import sqlite3
+
+    from pct.registro_letture.pubblicazione import completa_presidi_evento
+
+    registro, generazione = _presidi_prenotati(tmp_path)
+    registro.accoda_evento("studio-b", "fascicolo", presidi=True)
+    registro.accoda_evento("studio-a", "altro-fascicolo", presidi=True)
+    assert registro.presidi_in_corso("studio-a", "fascicolo")
+    with registro.evento_in_corso("studio-a", "fascicolo", "worker-a", generazione):
+        with registro.pubblicazione_evento():
+            completa_presidi_evento(registro)
+            assert not registro.presidi_in_corso("studio-a", "fascicolo")
+            assert registro.presidi_in_corso("studio-b", "fascicolo")
+            assert registro.presidi_in_corso("studio-a", "altro-fascicolo")
+            # La consultazione esterna non vede un positivo prima della cache.
+            with sqlite3.connect(f"file:{registro.db_path}?mode=ro", uri=True) as esterno:
+                assert esterno.execute(
+                    "SELECT claimed_presidi FROM letture_eventi WHERE tenant_id=? AND fascicolo_id=?",
+                    ("studio-a", "fascicolo"),
+                ).fetchone()[0] == 1
+            registro.payload_cache_set("studio-a", "fascicolo", "scheda", '{"pronta":true}', expires_at="2099-01-01")
+    assert not registro.presidi_in_corso("studio-a", "fascicolo")
+    assert registro.payload_cache_get("studio-a", "fascicolo", "scheda") == '{"pronta":true}'
+
+
+def test_cache_rifiutata_ripristina_i_presidi_da_concludere(tmp_path, monkeypatch):
+    from pct.registro_letture.controller_modello import PresidiNonDisponibili
+    from pct.registro_letture.pubblicazione import completa_presidi_evento
+    from web.blueprints import api_v1_react as api
+    from web.services import archivio_letture_runtime as runtime, obblighi_notifica_sintesi
+
+    registro, generazione = _presidi_prenotati(tmp_path)
+    monkeypatch.setattr(obblighi_notifica_sintesi, "leggi_completi", lambda fid: [])
+    monkeypatch.setattr(api, "prepara_lettura_in_cache", lambda fid: False)
+    with registro.evento_in_corso("studio-a", "fascicolo", "worker-a", generazione):
+        with pytest.raises(PresidiNonDisponibili, match="ancora da preparare"):
+            with registro.pubblicazione_evento():
+                completa_presidi_evento(registro)
+                runtime._prepara_lettura("fascicolo")
+    assert registro.presidi_in_corso("studio-a", "fascicolo")
+    assert registro.esito_evento("studio-a", "fascicolo")["stato"] == "running"
+
+
+def test_presidi_conclusi_non_cancellano_la_richiesta_successiva(tmp_path):
+    from pct.registro_letture.pubblicazione import completa_presidi_evento
+
+    registro, generazione = _presidi_prenotati(tmp_path)
+    registro.accoda_evento("studio-a", "fascicolo", presidi=True)
+    with registro.evento_in_corso("studio-a", "fascicolo", "worker-a", generazione):
+        with registro.pubblicazione_evento():
+            completa_presidi_evento(registro)
+            assert registro.presidi_in_corso("studio-a", "fascicolo")
+    assert registro.concludi_evento("studio-a", "fascicolo", "worker-a", generazione, riuscito=True)
+    successivo = registro.reclama_evento("studio-a", "fascicolo", "worker-b")
+    assert successivo["generation"] > generazione and successivo["presidi"]
+
+
+def test_prenotazione_persa_non_conferma_i_presidi_del_nuovo_worker(tmp_path):
+    from pct.registro_letture.controller_modello import PrenotazionePersa
+    from pct.registro_letture.pubblicazione import completa_presidi_evento
+
+    registro, generazione = _presidi_prenotati(tmp_path)
+    with pytest.raises(PrenotazionePersa, match="fuori dalla pubblicazione"):
+        completa_presidi_evento(registro)
+    with registro.connection() as conn:
+        conn.execute("UPDATE letture_eventi SET lease_until='2000-01-01T00:00:00Z'")
+    nuovo = registro.reclama_evento("studio-a", "fascicolo", "worker-b")
+    assert nuovo and nuovo["presidi"]
+    with registro.evento_in_corso("studio-a", "fascicolo", "worker-a", generazione):
+        with pytest.raises(PrenotazionePersa), registro.pubblicazione_evento():
+            completa_presidi_evento(registro)
+    assert registro.presidi_in_corso("studio-a", "fascicolo")
+    with registro.connection() as conn:
+        assert conn.execute("SELECT worker_id FROM letture_eventi").fetchone()[0] == "worker-b"
+
+
+def test_lease_scaduta_durante_la_conferma_non_azzera_il_claim(tmp_path, monkeypatch):
+    from pct.registro_letture.controller_modello import PrenotazionePersa
+    from pct.registro_letture.pubblicazione import completa_presidi_evento
+
+    registro, generazione = _presidi_prenotati(tmp_path)
+    with registro.evento_in_corso("studio-a", "fascicolo", "worker-a", generazione):
+        with pytest.raises(PrenotazionePersa, match="prima della conferma"), registro.pubblicazione_evento():
+            orologio = iter([registro._adesso(), "2099-01-01T00:00:00Z"])
+            monkeypatch.setattr(registro, "_adesso", lambda: next(orologio))
+            completa_presidi_evento(registro)
+    assert registro.presidi_in_corso("studio-a", "fascicolo")
+
+
+@pytest.mark.parametrize("conferma", [True, False])
+def test_cache_reale_non_espone_payload_prima_del_commit_o_dopo_lease_persa(ambiente, monkeypatch, conferma):
+    import sqlite3
+    from contextlib import nullcontext
+
+    from pct.registro_letture.controller_modello import PrenotazionePersa
+    from pct.registro_letture.pubblicazione import completa_presidi_evento
+    from web.services.lettura_cache import LetturaPayloadCache, chiave_lettura
+    from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
+
+    cache = LetturaPayloadCache()
+    app, fid = ambiente.app, ambiente.fascicolo_id
+    directory = ambiente.tmp / "cache-transazione"
+    app.config["LETTURA_FASCICOLO_CACHE_DIR"] = str(directory)
+    with app.test_request_context("/"):
+        registro, tenant = registro_corrente(), tenant_corrente()
+        registro.accoda_evento(tenant, fid, presidi=True)
+        evento = registro.reclama_evento(tenant, fid, "worker-cache")
+        key = chiave_lettura(tenant, fid)
+        outcome = nullcontext() if conferma else pytest.raises(PrenotazionePersa)
+        with outcome, monkeypatch.context() as patch:
+            with registro.evento_in_corso(tenant, fid, "worker-cache", evento["generation"]), registro.pubblicazione_evento():
+                completa_presidi_evento(registro)
+                cache.set(key, b'{"pronta":true}')
+                assert cache.get(key) == b'{"pronta":true}'
+                assert cache._memory.get(key) is None
+                assert not list(directory.glob("*.json"))
+                with sqlite3.connect(f"file:{registro.db_path}?mode=ro", uri=True) as esterno:
+                    assert esterno.execute("SELECT COUNT(*) FROM letture_payload_cache").fetchone()[0] == 0
+                if not conferma:
+                    patch.setattr(registro, "_adesso", lambda: "2099-01-01T00:00:00Z")
+        assert cache.get(key) == (b'{"pronta":true}' if conferma else None)
+        assert registro.presidi_in_corso(tenant, fid) is not conferma
+        assert not list(directory.glob("*.json"))
+
+
+def test_errore_sql_nella_pubblicazione_non_crea_ripieghi_in_memoria_o_su_file(ambiente, monkeypatch):
+    from pct.registro_letture import RegistroLetture
+    from pct.registro_letture.pubblicazione import completa_presidi_evento
+    from web.services.lettura_cache import LetturaPayloadCache, chiave_lettura
+    from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
+
+    cache = LetturaPayloadCache()
+    app, fid = ambiente.app, ambiente.fascicolo_id
+    directory = ambiente.tmp / "cache-sql-guasto"
+    app.config["LETTURA_FASCICOLO_CACHE_DIR"] = str(directory)
+    with app.test_request_context("/"):
+        registro, tenant = registro_corrente(), tenant_corrente()
+        registro.accoda_evento(tenant, fid, presidi=True)
+        evento = registro.reclama_evento(tenant, fid, "worker-cache")
+        key = chiave_lettura(tenant, fid)
+
+        def non_disponibile(*args, **kwargs):
+            raise OSError("cache SQL non disponibile")
+
+        monkeypatch.setattr(RegistroLetture, "payload_cache_set", non_disponibile)
+        with registro.evento_in_corso(tenant, fid, "worker-cache", evento["generation"]):
+            with pytest.raises(OSError, match="cache SQL non disponibile"), registro.pubblicazione_evento():
+                completa_presidi_evento(registro)
+                cache.set(key, b'{"pronta":true}')
+        assert cache._memory.get(key) is None
+        assert not list(directory.glob("*.json"))
+        assert registro.presidi_in_corso(tenant, fid)
+
+
+def test_pubblicazione_sostituisce_cache_precedente_con_stessa_chiave(ambiente, monkeypatch):
+    import json
+    import time
+
+    from pct.registro_letture.pubblicazione import completa_presidi_evento
+    from web.services.lettura_cache import LetturaPayloadCache, chiave_lettura
+    from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
+
+    cache = LetturaPayloadCache()
+    app, fid = ambiente.app, ambiente.fascicolo_id
+    app.config["LETTURA_FASCICOLO_CACHE_DIR"] = str(ambiente.tmp / "cache-precedente")
+    with app.test_request_context("/"):
+        registro, tenant = registro_corrente(), tenant_corrente()
+        registro.accoda_evento(tenant, fid, presidi=True)
+        evento = registro.reclama_evento(tenant, fid, "worker-cache")
+        key = chiave_lettura(tenant, fid)
+        cache.set(key, b'{"revisione":"precedente"}')
+        assert cache.get(key) == b'{"revisione":"precedente"}'
+        # Copia locale preesistente, prodotta dal precedente ripiego su file.
+        data, meta = cache._paths(key)
+        data.write_bytes(b'{"revisione":"precedente"}')
+        meta.write_text(json.dumps({"key": key, "expires_at": time.time() + 3600}))
+        with registro.evento_in_corso(tenant, fid, "worker-cache", evento["generation"]), registro.pubblicazione_evento():
+            completa_presidi_evento(registro)
+            cache.set(key, b'{"revisione":"corrente"}')
+        assert cache.get(key) == b'{"revisione":"corrente"}'
+        assert not data.exists() and not meta.exists()
+        cache._memory.clear()
+        monkeypatch.setattr(cache, "_db_get", lambda key, **kwargs: None)
+        assert cache.get(key) is None  # SQL indisponibile non risuscita la copia precedente.
+
+
+@pytest.mark.parametrize("discordanza", ["studio", "fascicolo", "registro"])
+def test_cache_rifiuta_ambito_diverso_dalla_transazione_prenotata(ambiente, monkeypatch, discordanza):
+    from pct.registro_letture import RegistroLetture
+    from pct.registro_letture.controller_modello import PrenotazionePersa
+    from web.services.lettura_cache import LetturaPayloadCache, chiave_lettura
+    from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
+
+    cache = LetturaPayloadCache()
+    app, fid = ambiente.app, ambiente.fascicolo_id
+    estraneo = RegistroLetture(ambiente.tmp / "registro-estraneo.db")
+    with app.test_request_context("/"):
+        registro, tenant = registro_corrente(), tenant_corrente()
+        registro.accoda_evento(tenant, fid, presidi=True)
+        evento = registro.reclama_evento(tenant, fid, "worker-cache")
+        key = list(chiave_lettura(tenant, fid))
+        if discordanza == "studio":
+            key[1] = "studio-estraneo@versione"
+        elif discordanza == "fascicolo":
+            key[2] = "fascicolo-estraneo"
+        else:
+            monkeypatch.setitem(app.config, "REGISTRO_LETTURE_DB", str(estraneo.db_path))
+        with registro.evento_in_corso(tenant, fid, "worker-cache", evento["generation"]):
+            with pytest.raises(PrenotazionePersa, match="Cache Lettura"), registro.pubblicazione_evento():
+                cache.set(tuple(key), b'{"pronta":true}')
+        assert cache._memory.get(tuple(key)) is None
+        for owner in (registro, estraneo):
+            with owner.connection() as conn:
+                assert conn.execute("SELECT COUNT(*) FROM letture_payload_cache").fetchone()[0] == 0
+
+
+@pytest.mark.parametrize("lettore_in_ritardo", [False, True])
+def test_lettore_concorrente_non_ripopola_cache_vecchia_dopo_commit(tmp_path, monkeypatch, lettore_in_ritardo):
+    from concurrent.futures import ThreadPoolExecutor
+    from flask import Flask
+
+    from pct.registro_letture.pubblicazione import completa_presidi_evento
+    from web.services.lettura_cache import LetturaPayloadCache, chiave_lettura
+    from web.services.registro_letture_runtime import registro_corrente
+
+    app = Flask("cache-concorrente")
+    app.config.update(MULTI_TENANT=False, REGISTRO_LETTURE_DB=str(tmp_path / "registro.db"),
+                      LETTURA_FASCICOLO_CACHE_DIR=str(tmp_path / "cache"))
+    cache, letto, rilascia = LetturaPayloadCache(), threading.Event(), threading.Event()
+    main_thread = threading.get_ident()
+    get_sql = cache._db_get
+
+    def sql_con_barriera(key, **kwargs):
+        value = get_sql(key, **kwargs)
+        if threading.get_ident() != main_thread:
+            letto.set()
+            if lettore_in_ritardo:
+                assert rilascia.wait(10)
+        return value
+
+    monkeypatch.setattr(cache, "_db_get", sql_con_barriera)
+    with app.test_request_context("/"):
+        registro = registro_corrente()
+        registro.accoda_evento("single-studio", "fascicolo", presidi=True)
+        evento = registro.reclama_evento("single-studio", "fascicolo", "worker-cache")
+        key = chiave_lettura("single-studio", "fascicolo")
+        cache.set(key, b'{"versione":"precedente"}')
+
+        def consultazione():
+            with app.test_request_context("/consultazione"):
+                return cache.get(key)
+
+        with ThreadPoolExecutor(max_workers=1) as pool:
+            try:
+                with registro.evento_in_corso("single-studio", "fascicolo", "worker-cache", evento["generation"]), registro.pubblicazione_evento():
+                    completa_presidi_evento(registro)
+                    cache.set(key, b'{"versione":"corrente"}')
+                    futuro = pool.submit(consultazione)
+                    assert letto.wait(10)
+                    if not lettore_in_ritardo:
+                        assert futuro.result(timeout=10) == b'{"versione":"precedente"}'
+            finally:
+                rilascia.set()
+            assert futuro.result(timeout=10) == b'{"versione":"precedente"}'
+        assert cache.get(key) == b'{"versione":"corrente"}'
+        assert cache._memory.get(key) is None

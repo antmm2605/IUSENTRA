@@ -16,7 +16,7 @@ from web.services.preparazione_udienza_sql_runtime import GestionePreparazioniSq
 
 
 @pytest.fixture
-def http(context, monkeypatch):
+def http(context, monkeypatch, tmp_path):
     from web import helpers
     db, repo, item = context
     db.conn.execute("UPDATE fascicoli SET documenti_json='[]'")
@@ -31,6 +31,7 @@ def http(context, monkeypatch):
     monkeypatch.setattr(helpers, "get_agenda", agenda)
     monkeypatch.setattr(helpers, "get_scadenziario", lambda: _ScadenzeSnapshot({}))
     app = Flask(__name__)
+    app.config["REGISTRO_LETTURE_DB"] = str(tmp_path / "intelligence" / "registro_letture.db")
     permissions = {"agenda.leggi", "agenda.scrivi", "scadenziario.scrivi", "fascicoli.scrivi"}
     @app.before_request
     def user():

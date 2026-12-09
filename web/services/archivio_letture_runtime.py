@@ -1701,6 +1701,10 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
                             # Cache costruita prima di rilasciare la prenotazione, mai nel finally.
                             proroga()
                             with registro.pubblicazione_evento():
+                                if evento.get("presidi"):
+                                    from pct.registro_letture.pubblicazione import completa_presidi_evento
+
+                                    completa_presidi_evento(registro)
                                 _prepara_lettura(fascicolo_id)
                             riuscito = True
                             break

@@ -9,6 +9,7 @@ from tests.test_archivio_letture_turni import _registro, _turno
 from tests.test_document_ai_controller41 import trace_reads
 from tests.test_document_ai_worker41 import _solo_consumer_isolati
 from tests.test_rag_controller41 import native_rag
+from tests.test_registro_letture_controller41 import registry as registry  # noqa: F401
 
 
 def test_errore_rag_riprende_solo_destinatario_dopo_lettura_nativa(tmp_path, monkeypatch):
@@ -76,3 +77,25 @@ def test_cache_non_preparata_non_diventa_consegna_riuscita(monkeypatch):
     monkeypatch.setattr(api, "prepara_lettura_in_cache", lambda *args: False)
     with pytest.raises(PresidiNonDisponibili, match="ancora da preparare"):
         runtime._prepara_lettura("fascicolo-sintetico")
+
+
+def test_conferma_presidi_commit_rollback_e_nuova_richiesta_sui_backend_nativi(registry):
+    from pct.registro_letture.pubblicazione import completa_presidi_evento
+
+    r, reopen = registry
+    tenant, fid, worker = "studio-sintetico", "fascicolo-sintetico", "worker-sintetico"
+    r.accoda_evento(tenant, fid, presidi=True)
+    evento = r.reclama_evento(tenant, fid, worker)
+    with r.evento_in_corso(tenant, fid, worker, evento["generation"]):
+        with pytest.raises(PresidiNonDisponibili), r.pubblicazione_evento():
+            completa_presidi_evento(r)
+            assert not r.presidi_in_corso(tenant, fid)
+            raise PresidiNonDisponibili("Cache non confermata")
+    assert reopen().presidi_in_corso(tenant, fid)
+    with r.evento_in_corso(tenant, fid, worker, evento["generation"]), r.pubblicazione_evento():
+        completa_presidi_evento(r)
+    assert not reopen().presidi_in_corso(tenant, fid)
+    r.accoda_evento(tenant, fid, presidi=True)
+    with r.evento_in_corso(tenant, fid, worker, evento["generation"]), r.pubblicazione_evento():
+        completa_presidi_evento(r)
+        assert r.presidi_in_corso(tenant, fid)

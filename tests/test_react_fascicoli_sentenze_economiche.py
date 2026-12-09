@@ -7,6 +7,7 @@ import pytest
 import web.services.react_fascicoli_bridge as bridge
 import web.services.sentenza_economic_runtime as runtime
 from pct.sentenza_economic_repository import SentenzaEconomicRepository
+from tests.test_fascicolo_sentenza_economica import studio_letture as studio_letture
 
 
 SENT_DISTRAZIONE = """TRIBUNALE ORDINARIO DI MILANO - R.G. 1234/2025
@@ -156,12 +157,11 @@ def test_importi_repository_non_confermati_restano_evidenze(monkeypatch, tmp_pat
     assert block["totals"]["spese_liquidate_totale"] == 0.0
 
 
-def test_payload_get_non_avvia_analisi_documenti_sentenza(monkeypatch, tmp_path):
+def test_payload_get_non_avvia_analisi_documenti_sentenza(monkeypatch, tmp_path, studio_letture):
     repo = SentenzaEconomicRepository(tmp_path / "se.db")
     fascicolo = _fasc()
     fascicolo.documenti = [_sentenza_doc()]
     monkeypatch.setattr(runtime, "_flag_on", lambda: True)
-    monkeypatch.setattr(runtime, "_tenant_id", lambda: "studio-a")
     monkeypatch.setattr(runtime, "_repo", lambda: repo)
     monkeypatch.setattr(runtime, "_resolve_fascicolo", lambda fid: fascicolo if fid == "F1" else None)
     monkeypatch.setattr(runtime, "_document_texts_for_fascicolo", lambda _fascicolo, _tenant_id: {"D1": SENT_DISTRAZIONE})
@@ -176,7 +176,7 @@ def test_payload_get_non_avvia_analisi_documenti_sentenza(monkeypatch, tmp_path)
     assert second["summary"]["totals"]["sentenze_lette"] == 0
 
 
-def test_payload_get_non_analizza_le_sentenze_candidate(monkeypatch, tmp_path):
+def test_payload_get_non_analizza_le_sentenze_candidate(monkeypatch, tmp_path, studio_letture):
     repo = SentenzaEconomicRepository(tmp_path / "se.db")
     fascicolo = _fasc()
     fascicolo.documenti = [
@@ -184,7 +184,6 @@ def test_payload_get_non_analizza_le_sentenze_candidate(monkeypatch, tmp_path):
         for index in range(10)
     ]
     monkeypatch.setattr(runtime, "_flag_on", lambda: True)
-    monkeypatch.setattr(runtime, "_tenant_id", lambda: "studio-a")
     monkeypatch.setattr(runtime, "_repo", lambda: repo)
     monkeypatch.setattr(runtime, "_resolve_fascicolo", lambda fid: fascicolo if fid == "F1" else None)
     monkeypatch.setattr(
@@ -300,7 +299,7 @@ def test_parcella_assente_e_rinuncia_registrata_restano_distinte():
     assert bridge._proforma_presidio_for_fascicolo(case, items=items)["status"] == "non_previsto"
 
 
-def test_genera_proforma_persiste_la_base_economica_del_pannello_e_restituisce_apertura(monkeypatch):
+def test_genera_proforma_persiste_la_base_economica_del_pannello_e_restituisce_apertura(monkeypatch, studio_letture):
     import web.services.react_fatturazione_bridge as fatturazione_bridge
 
     fascicolo = _economic_fascicolo()
@@ -350,7 +349,7 @@ def test_genera_proforma_persiste_la_base_economica_del_pannello_e_restituisce_a
     assert fascicolo.pagamenti["parcella"]["proforma_id"] == "P-1"
 
 
-def test_genera_proforma_blocca_un_importo_ui_diverso_da_quello_salvato():
+def test_genera_proforma_blocca_un_importo_ui_diverso_da_quello_salvato(studio_letture):
     fascicolo = _economic_fascicolo({
         "parcella": {"status": "da_emettere", "importo": 296.7},
     })
@@ -371,7 +370,7 @@ def test_genera_proforma_blocca_un_importo_ui_diverso_da_quello_salvato():
     assert status == 409
     assert result["ok"] is False
     assert "cambiati" in result["message"]
-def test_presidio_economico_puntuale_non_enumera_archivio_ne_crea_proforme(monkeypatch):
+def test_presidio_economico_puntuale_non_enumera_archivio_ne_crea_proforme(monkeypatch, studio_letture):
     case = _economic_fascicolo()
     seen = []
     repo = _EconomicFascicoliRepo(case)

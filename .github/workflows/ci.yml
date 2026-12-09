@@ -266,7 +266,7 @@ jobs:
           . /etc/os-release
           printf 'Types: deb\nURIs: https://apt.postgresql.org/pub/repos/apt\nSuites: %s-pgdg\nArchitectures: amd64\nComponents: main\nSigned-By: /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc\n' "$VERSION_CODENAME" | sudo tee /etc/apt/sources.list.d/iusentra-pgdg.sources > /dev/null
           sudo apt-get update -qq
-          sudo apt-get install -y postgresql-client-16 hunspell-it
+          sudo apt-get install -y postgresql-client-16 hunspell-it tesseract-ocr tesseract-ocr-eng tesseract-ocr-osd tesseract-ocr-ita
           test -f /usr/share/hunspell/it_IT.aff && test -f /usr/share/hunspell/it_IT.dic
           python -c "from legal_ocr.lessico.italiano import vocabolario_completo; assert vocabolario_completo(), 'Dizionario italiano non disponibile'"
           /usr/lib/postgresql/16/bin/pg_dump --version
@@ -940,7 +940,7 @@ jobs:
         run: |
           for tentativo in 1 2 3; do
             sudo apt-get -o Acquire::Retries=3 update -qq \
-              && sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends hunspell-it && break
+              && sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends hunspell-it tesseract-ocr tesseract-ocr-eng tesseract-ocr-osd tesseract-ocr-ita && break
             echo "apt-get non riuscito (tentativo $tentativo di 3): nuovo tentativo fra 20 secondi"
             sleep 20
           done
@@ -1077,7 +1077,7 @@ jobs:
         run: |
           for tentativo in 1 2 3; do
             sudo apt-get -o Acquire::Retries=3 update -qq \
-              && sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends hunspell-it && break
+              && sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends hunspell-it tesseract-ocr tesseract-ocr-eng tesseract-ocr-osd tesseract-ocr-ita && break
             echo "apt-get non riuscito (tentativo $tentativo di 3): nuovo tentativo fra 20 secondi"
             sleep 20
           done
@@ -1164,7 +1164,7 @@ jobs:
         run: |
           for tentativo in 1 2 3; do
             sudo apt-get -o Acquire::Retries=3 update -qq \
-              && sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends hunspell-it && break
+              && sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends hunspell-it tesseract-ocr tesseract-ocr-eng tesseract-ocr-osd tesseract-ocr-ita && break
             echo "apt-get non riuscito (tentativo $tentativo di 3): nuovo tentativo fra 20 secondi"
             sleep 20
           done

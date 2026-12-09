@@ -121,9 +121,35 @@ def evento_in_corso(registro, tenant, fascicolo, worker, generazione):
 def ha_evento_in_corso():
     return _EVENTO.get() is not None
 
+
+def ha_pubblicazione_in_corso():
+    return _TRANSAZIONE.get() is not None
+
+
 def evento_corrente(registro):
     current = _EVENTO.get()
     return current[1] if current and current[0] == identita(registro) else None
+
+
+def completa_presidi_evento(registro):
+    """Conferma i presidi già eseguiti insieme alla pubblicazione della scheda.
+
+    Il chiamante deve avere completato le verifiche e aperto la transazione di
+    pubblicazione. Un errore successivo della cache ripristina anche il claim;
+    le richieste arrivate dopo la prenotazione rimangono in pending_presidi.
+    """
+    conn, evento = connessione_attiva(registro), evento_corrente(registro)
+    if conn is None or evento is None:
+        raise PrenotazionePersa("Conferma dei presidi fuori dalla pubblicazione prenotata")
+    verifica_evento(registro, conn, evento)
+    updated = conn.execute(
+        "UPDATE letture_eventi SET claimed_presidi=0 "
+        "WHERE tenant_id=? AND fascicolo_id=? AND worker_id=? AND claimed_generation=? "
+        "AND stato='running' AND lease_until>? RETURNING tenant_id",
+        (evento.tenant, evento.fascicolo, evento.worker, evento.generazione, registro._adesso()),
+    )
+    if updated.fetchone() is None:
+        raise PrenotazionePersa("Prenotazione persa prima della conferma dei presidi")
 
 
 def verifica_evento(registro, conn, evento):

@@ -148,6 +148,12 @@ def _allegato_tecnico(nome: str) -> bool:
 def esamina_oggetto(*, fascicolo: Any, oggetto: Any, documento: Any, testo: str, catalogo: tuple[str, str] = ("", ""),
                     cliente: dict[str, Any] | None = None) -> dict[str, Any] | None:
     """L'esito del lettore per un documento o un allegato PEC; None se il testo non c'è ancora e serve per decidere."""
+    # Il testo SQL di una e-mail include gli allegati per renderli ricercabili.
+    # La busta non diventa la sentenza: la decisione richiede il suo originale,
+    # inventariato ed esaminato separatamente dal messaggio che lo trasporta.
+    if _testo(getattr(oggetto, "nome", "")).casefold().endswith((".eml", ".msg")):
+        return {"pertinente": False, "proposta": False,
+                "motivo": "La comunicazione contiene il provvedimento come allegato, da riscontrare nella sua fonte originale."}
     tipo = tipo_normalizzato(getattr(documento, "tipo", "") if documento is not None else "")
     etichetta, natura = catalogo
     if not testo.strip():

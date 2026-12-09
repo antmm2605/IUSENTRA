@@ -76,7 +76,14 @@ def test_lettura_reale_indice_locale_rispetta_tenant_permessi_e_fascicolo(tmp_pa
     assert metadata["tenant_id"] == "studio-a" and metadata["fascicolo_id"] == "fas-1"
     assert metadata["evidence_scope"] == "private_fascicolo"
     assert metadata["href"].startswith("/fascicoli/fas-1/documenti/")
-    assert search_document_sources("fas-1", "precedente", {**context, "document_ai_tenant_id": "studio-b"}) == []
+    altre = search_document_sources("fas-1", "precedente", {**context, "document_ai_tenant_id": "studio-b"})
+    assert len(altre) == 1
+    assert altre[0].source_type == "documento_indice_stato"
+    assert altre[0].metadata["status"] == "no_saved_text"
+    assert altre[0].metadata["read_mode"] == "sql_only" and altre[0].metadata["file_reads"] == 0
+    assert "motivazione" not in altre[0].content and "precedente.txt" not in altre[0].content
+    assert "tenant_id" not in altre[0].metadata and "document_id" not in altre[0].metadata
+    assert service.repository.list_documents("studio-b", "fas-1") == []
     monkeypatch.setattr(
         "web.helpers.get_fascicoli", lambda: pytest.fail("Accesso negato non deve attivare il percorso precedente")
     )

@@ -20,6 +20,30 @@ from pct.fatturazione import GestioneFatturazione, StatoParcella, VoceParcella
 from web.services.react_fascicoli_bridge import payment_summary_for_fascicolo, update_react_fascicolo_payment
 
 
+@pytest.fixture
+def studio_letture(tmp_path):
+    from tests.test_web_bootstrap import _cfg_web, _write_studio_config
+    from web.app import create_app
+    from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
+
+    _write_studio_config(tmp_path / "config" / "studio.json")
+    app = create_app({
+        **_cfg_web(tmp_path),
+        "MULTI_TENANT": False,
+        "REGISTRO_LETTURE_DB": str(tmp_path / "intelligence" / "registro_letture.db"),
+        "SENTENZA_ECONOMIC_DB": str(tmp_path / "economico" / "sentenza_economic.db"),
+    })
+    # I consumer economici consultano il registro dello studio, già inizializzato.
+    with app.app_context():
+        registro = registro_corrente()
+        try:
+            assert tenant_corrente() == "single-studio"
+        finally:
+            registro.close()
+    with app.test_request_context(method="POST"):
+        yield
+
+
 @pytest.mark.parametrize("kind", ["fondo_spese", "spese_esborsi", "contributo_unificato", "liquidazione_giudice"])
 def test_impronta_discordanza_seleziona_solo_campi_pertinenti_senza_cambiare_prove(monkeypatch, kind):
     import hashlib
@@ -259,6 +283,7 @@ def test_fondo_ed_esborsi_conservano_natura_e_importi(esborsi, fondo):
 
 
 @pytest.mark.parametrize("fondo", [21.50, 250.00])
+@pytest.mark.usefixtures("studio_letture")
 def test_fondo_distinto_applicazione_proforma_e_replay(tmp_path, fondo):
     fascicoli = FakeFascicoliRepository()
     fascicolo = fascicoli.fascicolo
@@ -352,6 +377,7 @@ def test_archivio_fondo_non_univoco_conserva_evento_verifica():
     assert "250" in pending.contesto and "300" in pending.contesto
 
 
+@pytest.mark.usefixtures("studio_letture")
 def test_decisione_importo_esplicita_conserva_audit_e_rifiuta_fonti_cambiate():
     fascicoli = FakeFascicoliRepository()
     fascicolo = fascicoli.fascicolo
@@ -993,6 +1019,7 @@ def test_pdf_contributo_discordante_non_sovrascrive_la_lettura_precedente():
     assert extraction.discordanze == before
 
 
+@pytest.mark.usefixtures("studio_letture")
 def test_ambiguita_cu_esborsi_non_genera_proforma_ne_somma(tmp_path):
     fascicoli = FakeFascicoliRepository()
     fascicolo = fascicoli.fascicolo
@@ -1149,6 +1176,7 @@ def test_voce_unica_apre_originale_documentale_e_copia_pec(monkeypatch):
     assert "fonteImportoVerificata" not in scaduta and scaduta["verificheMancanti"]
 
 
+@pytest.mark.usefixtures("studio_letture")
 def test_liquidazione_sentenza_automatica_senza_parcella_imposta(tmp_path: Path):
     fascicoli = FakeFascicoliRepository()
     fatturazione = GestioneFatturazione(str(tmp_path / "parcelle.json"))
@@ -1286,6 +1314,7 @@ def test_rilettura_sentenza_conserva_stato_pagamento_lex_preesistente(tmp_path: 
 
 
 @pytest.mark.parametrize('source_changed,manual_amount', [(False, None), (True, None), (False, 333.0)])
+@pytest.mark.usefixtures("studio_letture")
 def test_rilettura_non_somma_due_liquidazioni_nella_stessa_proforma(tmp_path: Path, source_changed, manual_amount):
     fascicoli = FakeFascicoliRepository()
     fatturazione = GestioneFatturazione(str(tmp_path/'parcelle.json'))
@@ -1411,6 +1440,7 @@ def test_documento_duplicato_stessa_sentenza_riusa_proforma_esistente(tmp_path: 
     assert automation["proforme"]["document_id:DOC-2"] == first.proforma_id
 
 
+@pytest.mark.usefixtures("studio_letture")
 def test_sentenza_gia_processata_completa_esborsi_e_importo_parcella(tmp_path: Path):
     fascicoli = FakeFascicoliRepository()
     fascicoli.fascicolo.titolo = "Montagnese Roberta c. MIM"
@@ -1488,6 +1518,7 @@ def test_sentenza_gia_processata_completa_esborsi_e_importo_parcella(tmp_path: P
     assert updated_proforma.dati_personalizzati["lex_sentenza"]["extraction"]["spese_esborsi_importo"] == 21.50
 
 
+@pytest.mark.usefixtures("studio_letture")
 def test_fondo_spese_preesistente_conserva_natura_senza_doppio_totale():
     fascicolo = SimpleNamespace(
         id="FASC-LEGACY-FONDO",
@@ -1511,6 +1542,7 @@ def test_fondo_spese_preesistente_conserva_natura_senza_doppio_totale():
     assert summary["items"]["fondo_spese"]["status"] == "pagato"
 
 
+@pytest.mark.usefixtures("studio_letture")
 def test_pagamento_fondo_spese_salva_la_voce_distinta():
     fascicoli = FakeFascicoliRepository()
 
@@ -1634,6 +1666,7 @@ def test_numerazione_configurata_e_conversione_proforma(tmp_path: Path):
     assert converted.dati_personalizzati["document"]["tipo_documento_label"] == "Fattura"
 
 
+@pytest.mark.usefixtures("studio_letture")
 def test_pagamento_parcella_fascicolo_marca_proforma_collegata_pagata(tmp_path: Path):
     fascicoli = FakeFascicoliRepository()
     fatturazione = GestioneFatturazione(str(tmp_path / "parcelle.json"))

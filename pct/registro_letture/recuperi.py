@@ -1,8 +1,21 @@
 """Bersagli persistenti di un recupero esplicito, senza rianalizzare i successi."""
 from .controller_schema import require_prepared
-from .modello import impronta_oggetto
+from .modello import errore_storico_scadenze_pdf, impronta_oggetto
 
 from .lettori import LETTORI, applicabile_lettore
+
+
+def _normalizza_errore_storico(registro, conn, chiave, esito_json, adesso):
+    """Solo nel recupero: corregge la ricevuta certa insieme alla richiesta, con CAS."""
+    from .controller_modello import Prenotazione
+    from .pubblicazione import verifica_fonte
+
+    verifica_fonte(registro, conn, Prenotazione(*chiave, token=""))
+    return conn.execute(
+        "UPDATE letture SET stato='errore',aggiornato_il=? WHERE tenant_id=? AND fascicolo_id=? "
+        "AND tipo=? AND oggetto_id=? AND sha256=? AND lettore=? AND stato='letto' AND esito_json=? RETURNING id",
+        (adesso, *chiave, esito_json),
+    ).fetchone() is not None
 
 
 def prepara_conn(registro, conn, tenant, fascicolo, generazione):
@@ -11,17 +24,25 @@ def prepara_conn(registro, conn, tenant, fascicolo, generazione):
         raise ValueError("Generazione del recupero assente")
     now = registro._adesso()
     rows = conn.execute(
-        "SELECT l.tipo,l.oggetto_id,l.sha256 AS letta,l.lettore,o.sha256,o.sha256_archivio,o.dimensione,o.origine "
+        "SELECT l.tipo,l.oggetto_id,l.sha256 AS letta,l.lettore,l.stato,l.esito_json,"
+        "o.sha256,o.sha256_archivio,o.dimensione,o.origine "
         "FROM letture l JOIN letture_oggetti o ON o.tenant_id=l.tenant_id AND o.fascicolo_id=l.fascicolo_id "
         "AND o.tipo=l.tipo AND o.oggetto_id=l.oggetto_id "
         "WHERE l.tenant_id=? AND l.fascicolo_id=? AND o.presente=1 "
-        "AND l.stato IN ('errore','non_leggibile','in_corso') AND l.lettore IN ("
+        "AND (l.stato IN ('errore','non_leggibile','in_corso') "
+        "OR (l.lettore='scadenze_pdf' AND l.stato='letto')) AND l.lettore IN ("
         + ",".join("?" for _ in LETTORI) + ")",
         (str(tenant),str(fascicolo),*LETTORI)).fetchall()
     count = 0
     for row in rows:
         if row["letta"] != impronta_oggetto(dict(row)) or not applicabile_lettore(row["lettore"], row["origine"]):
             continue
+        if row["stato"] == "letto":
+            if not errore_storico_scadenze_pdf(row["lettore"], row["stato"], row["esito_json"]):
+                continue
+            key = (str(tenant), str(fascicolo), row["tipo"], row["oggetto_id"], row["letta"], row["lettore"])
+            if not _normalizza_errore_storico(registro, conn, key, row["esito_json"], now):
+                continue
         result = conn.execute(
             "INSERT INTO letture_lavori (tenant_id,fascicolo_id,tipo,oggetto_id,sha256,lettore,stato,"
             "recovery_generation,aggiornato_il) VALUES(?,?,?,?,?,?,'pending',?,?) "
@@ -52,13 +73,16 @@ def richiedi_fonte(registro, tenant, fascicolo, oggetto, lettore):
         verifica_evento(registro, conn, event)
         verifica_fonte(registro, conn, claim)
         where = "tenant_id=? AND fascicolo_id=? AND tipo=? AND oggetto_id=? AND sha256=? AND lettore=?"
-        receipt = conn.execute("SELECT stato FROM letture WHERE " + where, claim.chiave).fetchone()
-        if receipt and receipt["stato"] == "letto":
+        receipt = conn.execute("SELECT stato,esito_json FROM letture WHERE " + where, claim.chiave).fetchone()
+        storico = bool(receipt and errore_storico_scadenze_pdf(reader, receipt["stato"], receipt["esito_json"]))
+        if receipt and receipt["stato"] == "letto" and not storico:
             return 0
         suffix = " FOR UPDATE" if registro.backend_kind == "postgres" else ""
         work = conn.execute("SELECT * FROM letture_lavori WHERE " + where + suffix, claim.chiave).fetchone()
         now = registro._adesso()
         if work and work["stato"] == "running" and work["lease_until"] > now:
+            return 0
+        if storico and not _normalizza_errore_storico(registro, conn, claim.chiave, receipt["esito_json"], now):
             return 0
         generation = int(work["recovery_generation"] if work else 0) + 1
         conn.execute("INSERT INTO letture_lavori "

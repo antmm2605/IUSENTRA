@@ -1,9 +1,9 @@
 """La cache della Lettura del fascicolo, invalidabile per fascicolo.
 
 La lettura completa attraversa documenti, PEC, agenda, presìdi e archivio. I
-worker condividono il risultato nel registro SQL. I file locali restano
-disponibili come riserva quando il registro non risponde e per leggere
-risultati salvati dalle versioni precedenti.
+worker condividono il risultato nel registro SQL, unica cache autorevole per
+le chiavi native tenant/fascicolo. La cache locale resta per gli usi generici
+fuori dal contesto applicativo.
 """
 
 from __future__ import annotations
@@ -60,29 +60,42 @@ class LetturaPayloadCache:
             return None
         return tenant, fascicolo_id, cache_key
 
-    def _db_get(self, key: tuple) -> bytes | None:
+    def _db_registry(self, parts: tuple[str, str, str], *, strict: bool):
+        from web.services.registro_letture_runtime import registro_corrente
+
+        registro = registro_corrente()
+        if strict:
+            from pct.registro_letture.controller_modello import PrenotazionePersa
+            from pct.registro_letture.pubblicazione import connessione_attiva, evento_corrente, fonte_corrente
+
+            owner = evento_corrente(registro) or fonte_corrente(registro)
+            if connessione_attiva(registro) is None or owner is None or parts[:2] != (owner.tenant, owner.fascicolo):
+                raise PrenotazionePersa("Cache Lettura fuori dal registro o dall'ambito della pubblicazione prenotata")
+        return registro
+
+    def _db_get(self, key: tuple, *, strict: bool = False) -> bytes | None:
         parts = self._db_parts(key)
         if parts is None or not has_app_context():
             return None
         try:
-            from web.services.registro_letture_runtime import registro_corrente
-
-            payload = registro_corrente().payload_cache_get(*parts)
+            payload = self._db_registry(parts, strict=strict).payload_cache_get(*parts)
             return payload.encode("utf-8") if payload else None
         except Exception:
+            if strict:
+                raise
             return None
 
-    def _db_set(self, key: tuple, payload: bytes) -> bool:
+    def _db_set(self, key: tuple, payload: bytes, *, strict: bool = False) -> bool:
         parts = self._db_parts(key)
         if parts is None or not has_app_context():
             return False
         try:
-            from web.services.registro_letture_runtime import registro_corrente
-
             expires = datetime.fromtimestamp(time.time() + self.ttl_seconds, tz=timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
-            registro_corrente().payload_cache_set(*parts, payload.decode("utf-8"), expires_at=expires)
+            self._db_registry(parts, strict=strict).payload_cache_set(*parts, payload.decode("utf-8"), expires_at=expires)
             return True
         except Exception:
+            if strict:
+                raise
             return False
 
     def _db_delete_key(self, key: tuple) -> None:
@@ -117,6 +130,13 @@ class LetturaPayloadCache:
     def get(self, key: tuple) -> bytes | None:
         if not self.enabled:
             return None
+        from pct.registro_letture.pubblicazione import ha_pubblicazione_in_corso
+
+        publication = ha_pubblicazione_in_corso()
+        if publication or (has_app_context() and self._db_parts(key) is not None):
+            # SQL autorevole anche negli altri thread/processi: un lettore
+            # precedente al commit non può ripopolare una replica obsoleta.
+            return self._db_get(key, strict=publication)
         cached = self._memory.get(key)
         if cached is not None:
             return cached
@@ -141,6 +161,20 @@ class LetturaPayloadCache:
         return payload
 
     def set(self, key: tuple, payload: bytes) -> None:
+        from pct.registro_letture.pubblicazione import ha_pubblicazione_in_corso
+
+        publication = ha_pubblicazione_in_corso()
+        if publication or (has_app_context() and self._db_parts(key) is not None):
+            if not self.enabled or not isinstance(payload, (bytes, bytearray)):
+                return
+            persisted = self._db_set(key, bytes(payload), strict=publication)
+            if publication and not persisted:
+                raise RuntimeError("Cache Lettura SQL non disponibile nella pubblicazione")
+            # Una copia già in memoria o su file con la stessa chiave non
+            # deve prevalere sul nuovo SQL dopo il commit. È solo cache:
+            # in caso di rollback resta disponibile il precedente SQL.
+            self._invalidate_local(key)
+            return
         self._memory.set(key, payload)
         if not self.enabled or not isinstance(payload, (bytes, bytearray)):
             return
@@ -177,9 +211,8 @@ class LetturaPayloadCache:
             except OSError:
                 pass
 
-    def invalidate(self, key: tuple) -> None:
+    def _invalidate_local(self, key: tuple) -> None:
         self._memory.invalidate(key)
-        self._db_delete_key(key)
         paths = self._paths(key)
         if paths is None:
             return
@@ -188,6 +221,10 @@ class LetturaPayloadCache:
                 path.unlink(missing_ok=True)
             except OSError:
                 pass
+
+    def invalidate(self, key: tuple) -> None:
+        self._invalidate_local(key)
+        self._db_delete_key(key)
 
     def invalidate_where(self, predicate: Callable[[tuple], bool]) -> int:
         removed = self._memory.invalidate_where(predicate)

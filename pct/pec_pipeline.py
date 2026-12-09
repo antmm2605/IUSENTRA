@@ -8676,6 +8676,30 @@ class PecAuditRepository:
         understanding: dict[str, Any],
         candidate: dict[str, Any],
     ) -> list[dict[str, Any]]:
+        from collections import Counter
+        from pct.notifiche_obblighi.catalogo import OBBLIGHI
+
+        policies = [OBBLIGHI[item["code"]] for item in list(candidate.get("recipient_policies") or [])
+                    if isinstance(item, dict) and item.get("code") in OBBLIGHI
+                    and item.get("source_file") == candidate.get("source_file")
+                    and item.get("source_locator") == candidate.get("source_locator")]
+        recipient_roles = {item.destinatari.casefold() for item in policies}
+        claimant_roles = {item.a_cura_di.casefold() for item in policies}
+
+        def _role_key(role: str) -> str:
+            value = role.casefold().removesuffix(" principale")
+            return {"resist.": "resistente", "ricorr.": "ricorrente", "attrice": "attore",
+                    "convenuta": "convenuto", "appellata": "appellato"}.get(value, value)
+
+        def _source_name(item: dict[str, Any]) -> str:
+            return clean_text(item.get("name") or item.get("nome") or item.get("denominazione") or item.get("label"))
+
+        def _counterparty_role(role: str) -> bool:
+            return _role_key(role) in {"resistente", "convenuto", "controparte", "debitore", "ingiunto"} | recipient_roles
+
+        def _claimant_role(role: str) -> bool:
+            return _role_key(role) in {"attore", "ricorrente"} | claimant_roles
+
         def _recipient_name(value: Any) -> str:
             name = clean_text(value, 220)
             lowered = name.casefold()
@@ -8696,14 +8720,25 @@ class PecAuditRepository:
                 name = name[: min(cut_points)].strip(" -;,.:")
             return clean_text(name, 180)
 
+        def _recipient_fields(item: dict[str, Any]) -> dict[str, Any]:
+            row = dict(item)
+            row["name"] = _recipient_name(_source_name(item))
+            row["role"] = clean_text(item.get("role") or item.get("ruolo") or item.get("qualifica"), 80)
+            # Solo campi già associati alla parte: nessuna identità dedotta
+            # dal nome, dal mittente della cancelleria o dagli header PEC.
+            row["pec_address"] = clean_text(item.get("pec_address") or item.get("pec")
+                                             or item.get("recipient_pec") or item.get("destinatario_pec"), 320)
+            row["fiscal_id"] = clean_text(item.get("fiscal_id") or item.get("codice_fiscale")
+                                           or item.get("recipient_fiscal_id") or item.get("codice_fiscale_destinatario"), 80)
+            return row
+
         raw_recipients = candidate.get("recipients")
         if isinstance(raw_recipients, list) and raw_recipients:
             cleaned: list[dict[str, Any]] = []
             for item in raw_recipients:
                 if not isinstance(item, dict):
                     continue
-                row = dict(item)
-                row["name"] = _recipient_name(row.get("name") or row.get("nome"))
+                row = _recipient_fields(item)
                 if row["name"]:
                     cleaned.append(row)
             return cleaned or [
@@ -8711,28 +8746,48 @@ class PecAuditRepository:
             ]
         recipients: list[dict[str, Any]] = []
         procedimento = understanding.get("procedimento") if isinstance(understanding.get("procedimento"), dict) else {}
-        for item in list(procedimento.get("parti") or []):
-            name = ""
-            role = ""
+        parties = [item for item in list(procedimento.get("soggetti_parti") or []) if isinstance(item, dict)]
+        projection = list(procedimento.get("parti") or [])
+        named_counts = Counter(clean_text(item).casefold() for item in projection if isinstance(item, str))
+        structured_counts = Counter(_source_name(item).casefold() for item in parties)
+        exact_projection = (bool(named_counts) and named_counts == structured_counts
+                            and all(count == 1 for count in structured_counts.values())
+                            and all(_counterparty_role(_recipient_fields(item)["role"])
+                                    or _claimant_role(_recipient_fields(item)["role"]) for item in parties))
+        projected_names = set(named_counts) if exact_projection else set()
+        structured_records = {canonical_json(item) for item in parties}
+        # Si omette soltanto una proiezione completa, esatta e univoca.
+        # Nomi omonimi, elenchi parziali o ruoli incerti non ereditano identità.
+        for item in projection:
             if isinstance(item, dict):
-                name = clean_text(item.get("name") or item.get("nome") or item.get("denominazione") or item.get("label"), 180)
-                role = clean_text(item.get("role") or item.get("ruolo") or item.get("qualifica"), 80)
+                record_key = canonical_json(item)
+                if record_key not in structured_records:
+                    parties.append(item)
+                    structured_records.add(record_key)
+            elif clean_text(item).casefold() not in projected_names:
+                parties.append(item)
+        unresolved_roles: set[str] = set()
+        for item in parties:
+            if isinstance(item, dict):
+                row = _recipient_fields(item)
             else:
-                text = clean_text(item, 220)
-                role = "parte"
-                name = text
-            name = _recipient_name(name)
-            role_key = role.casefold()
-            name_key = name.casefold()
+                row = {"name": _recipient_name(item), "role": "parte"}
+            name, role = row["name"], row["role"]
             if not name:
                 continue
-            if any(token in role_key for token in ("resistente", "convenuto", "controparte", "debitore", "ingiunto")) or any(
-                token in name_key for token in ("ministero", "m.i.m", "mim", "avvocatura")
-            ):
-                recipients.append({"name": name, "role": role or "controparte", "required": True})
+            if _claimant_role(role) and not _counterparty_role(role):
+                continue
+            recipients.append({**row, "role": role or "parte da verificare", "required": True})
+            if not _counterparty_role(role) and (row.get("pec_address") or row.get("fiscal_id")):
+                unresolved_roles.add(role or "ruolo non indicato")
+        if unresolved_roles:
+            # La verifica resta anche nel registro destinatari e nei replay
+            # delle ricevute; una prova d'invio non risolve il ruolo processuale.
+            recipients.append({"name": "Destinatari con ruolo da verificare: " + ", ".join(sorted(unresolved_roles)),
+                               "role": "verifica destinatari", "required": True})
         if not recipients:
             recipients.append({"name": "Destinatario da verificare", "role": "controparte", "required": True})
-        return recipients[:12]
+        return recipients
 
     def _notification_candidate_case(self, candidate: dict[str, Any]) -> str:
         notification_case = clean_text(candidate.get("notification_case"), 120)

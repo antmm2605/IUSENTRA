@@ -80,9 +80,9 @@ def test_read_does_not_migrate_or_include_cache(tmp_path):
 def test_sync_api_reads_vertical_counters_without_cross_tenant_data(tmp_path, monkeypatch):
     from types import SimpleNamespace
     from flask import Flask, g
+    from pct.tenant import StudioLegale
     from web.bootstrap.sync_runtime_routes import register_sync_runtime_routes
     import web.services.storage_runtime as storage_runtime
-    import web.services.registro_letture_runtime as registry_runtime
 
     from lex.retrieval import normativa_catalog
     public_catalog = tmp_path / "public-catalog.sqlite"
@@ -107,16 +107,17 @@ def test_sync_api_reads_vertical_counters_without_cross_tenant_data(tmp_path, mo
         paths[key] = str(target)
     app = Flask(__name__)
     app.config.update(paths, CLIENTI_DB=str(tmp_path / "clienti.json"), SQLITE_MODE=True)
+    studio = StudioLegale(slug="studio-a", nome="Studio sintetico A", db_config={"mode": "SQLITE"})
     @app.before_request
     def context():
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda permission: permission == "fascicoli.leggi")
-        g.tenant_context_slug = "studio-a"
+        g.tenant = studio
+        g.tenant_context_slug = studio.slug
+        g.data_paths = paths
     def forbidden_initialization(*_args, **_kwargs):
         raise AssertionError("Il polling non prepara il database in scrittura")
 
     monkeypatch.setattr(storage_runtime, "_ensure_sqlite_runtime_from_json", forbidden_initialization)
-    monkeypatch.setattr(registry_runtime, "tenant_corrente", lambda: "studio-a")
-    monkeypatch.setattr(registry_runtime, "_dsn_postgres", lambda paths=None: "")
     register_sync_runtime_routes(app, sync_manager=SimpleNamespace(), get_fascicoli=lambda: None, get_utenti=lambda: None, audit=lambda *args, **kwargs: None)
     try:
         response = app.test_client().get("/api/v1/ui/sync/revisions")

@@ -1,7 +1,7 @@
 """Schema del controller: aggiornamenti solo nella preparazione dopo backup."""
 import re
 
-VERSIONE = "letture-controller-1"
+VERSIONE = "letture-controller-2"
 IDENTITA = ("tenant_id", "fascicolo_id", "tipo", "oggetto_id", "sha256", "motore", "chiave")
 PRECEDENTE = tuple(c for c in IDENTITA if c != "fascicolo_id")
 LAVORI_SQL = """CREATE TABLE IF NOT EXISTS letture_lavori (
@@ -44,20 +44,34 @@ def _colonne_vincolo(definizione):
     return tuple(c.strip().strip('"') for c in match[1].split(",")) if match else ()
 
 
-def _fatti_postgres(conn):
+def _unique_postgres(conn, tabella, identita):
     rows = conn.execute("SELECT conname,pg_get_constraintdef(oid) AS definition FROM pg_constraint "
-                        "WHERE conrelid='letture_fatti'::regclass AND contype='u'").fetchall()
+                        "WHERE conrelid=?::regclass AND contype='u'", (tabella,)).fetchall()
+    precedente = tuple(c for c in identita if c != "fascicolo_id")
     scoped = False
     for row in rows:
         columns = _colonne_vincolo(row["definition"])
-        if columns == IDENTITA:
+        if columns == identita:
             scoped = True
-        elif columns == PRECEDENTE:
+        elif columns == precedente:
             name = str(row["conname"]).replace('"', '""')
-            conn.execute('ALTER TABLE letture_fatti DROP CONSTRAINT "' + name + '"')
+            conn.execute('ALTER TABLE ' + tabella + ' DROP CONSTRAINT "' + name + '"')
     if not scoped:
-        conn.execute("ALTER TABLE letture_fatti ADD CONSTRAINT letture_fatti_fascicolo_unica "
-                     "UNIQUE(tenant_id,fascicolo_id,tipo,oggetto_id,sha256,motore,chiave)")
+        conn.execute("ALTER TABLE " + tabella + " ADD CONSTRAINT " + tabella + "_fascicolo_unica "
+                     "UNIQUE(" + ",".join(identita) + ")")
+
+
+def _vincoli_postgres(conn):
+    from .fatti_repository import CATEGORIE
+
+    _unique_postgres(conn, "letture_fatti", IDENTITA)
+    _unique_postgres(conn, "letture", ("tenant_id", "fascicolo_id", "tipo", "oggetto_id", "sha256", "lettore"))
+    row = conn.execute("SELECT pg_get_constraintdef(oid) FROM pg_constraint "
+                       "WHERE conrelid='letture_fatti'::regclass AND conname='letture_fatti_categoria_check'").fetchone()
+    if not row or not all("'" + categoria + "'" in row[0] for categoria in CATEGORIE):
+        conn.execute("ALTER TABLE letture_fatti DROP CONSTRAINT IF EXISTS letture_fatti_categoria_check")
+        conn.execute("ALTER TABLE letture_fatti ADD CONSTRAINT letture_fatti_categoria_check "
+                     "CHECK(categoria IN (" + ",".join("'" + categoria + "'" for categoria in CATEGORIE) + "))")
 
 
 def _fatti_sqlite(conn):
@@ -70,6 +84,9 @@ def _fatti_sqlite(conn):
         legacy |= columns == PRECEDENTE
     if not legacy:
         return
+    from .repository import _verifica_assenza_riferimenti_esterni
+
+    _verifica_assenza_riferimenti_esterni(conn, "letture_fatti")
     row = conn.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name='letture_fatti'").fetchone()
     sql = re.sub(r'CREATE TABLE(?: IF NOT EXISTS)?\s+["\[]?letture_fatti["\]]?',
                  "CREATE TABLE letture_fatti_scope_tmp", row[0], count=1, flags=re.I)
@@ -77,8 +94,7 @@ def _fatti_sqlite(conn):
     sql, count = re.subn(pattern, "UNIQUE(" + ",".join(IDENTITA) + ")", sql, flags=re.I)
     if count != 1:
         raise ControllerSchemaNonPreparato("Vincolo storico dei fatti non riconosciuto: nessuna conversione.")
-    from .fatti_repository import COLONNE_FATTI
-    names = ",".join('"' + name + '"' for name in COLONNE_FATTI)
+    names = ",".join('"' + row[1].replace('"', '""') + '"' for row in conn.execute("PRAGMA table_info(letture_fatti)"))
     objects = conn.execute("SELECT sql FROM sqlite_master WHERE tbl_name='letture_fatti' "
                            "AND type IN ('index','trigger') AND sql IS NOT NULL").fetchall()
     conn.execute(sql)
@@ -93,7 +109,15 @@ def install(conn, *, postgres=False):
     """Il chiamante possiede backup verificato e transazione; nessun commit qui."""
     if not esiste(conn, "letture_oggetti", postgres=postgres):
         raise ControllerSchemaNonPreparato("Registro non provisionato")
-    (_fatti_postgres if postgres else _fatti_sqlite)(conn)
+    if postgres:
+        _vincoli_postgres(conn)
+    else:
+        from .repository import SCHEMA_SQLITE, _allinea_identita_ricevute, _allinea_vincolo_categorie
+
+        schema = SCHEMA_SQLITE.read_text(encoding="utf-8")
+        _allinea_vincolo_categorie(conn, schema)
+        _allinea_identita_ricevute(conn, schema)
+        _fatti_sqlite(conn)
     # Compatibilità delle code precedenti: migrazione qui, dopo backup,
     # mai nel costruttore chiamato dal worker o da una consultazione.
     from .event_retry import columns

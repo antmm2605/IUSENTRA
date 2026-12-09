@@ -14,6 +14,20 @@ HTML = {"Accept": "text/html"}
 BASE = "/api/v1/ui/sito-studio/contenuti"
 
 
+def _seleziona_studio(app, tmp_path, slug, nome):
+    """Anche le conferme Lex usano il proprietario e i percorsi nativi."""
+    from flask import g
+
+    from pct.tenant import GestioneTenant
+
+    registry = app.config.setdefault("TENANTS_REGISTRY", str(tmp_path / "tenants.json"))
+    manager = GestioneTenant(registry)
+    studio = manager.get(slug) or manager.crea(nome=nome, slug=slug, db_config={"mode": "SQLITE"})
+    g.tenant = studio
+    g.tenant_context_slug = studio.slug
+    g.data_paths = manager.percorsi_dati(studio.slug, reconcile_aliases=False)
+
+
 def test_pagine_del_sito_nella_shell_react():
     from web.blueprints import react_shell
     from web.bootstrap.react_route_gate import _excluded, _is_react_route, _sito_studio_react_allowed
@@ -114,15 +128,15 @@ def test_lex_legge_richieste_sito_senza_bootstrap_e_solo_dello_studio_attivo(tmp
     with app.test_request_context():
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "admin.configura")
         assert "non consente" in json.dumps(richieste_sito_studio_http_payload(domanda))
-        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        _seleziona_studio(app, tmp_path, "studio-a", "Studio A")
         assert "non ha ancora" in json.dumps(richieste_sito_studio_http_payload(domanda))
         repo = studio_site_repository()
         assert repo.get_site_by_tenant_slug("studio-a") is None
         sito_a = ensure_current_studio_site()
-        g.tenant = SimpleNamespace(slug="studio-b", nome="Studio B")
+        _seleziona_studio(app, tmp_path, "studio-b", "Studio B")
         sito_b = ensure_current_studio_site()
         esterna = repo.create_contact_submission(sito_b["id"], {"full_name": "ESTERNA-RISERVATA"})
-        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        _seleziona_studio(app, tmp_path, "studio-a", "Studio A")
         messaggio = "a" * 800 + " TESTO-INTEGRALE"
         locale = repo.create_contact_submission(sito_a["id"], {"full_name": "Contatto A", "message": messaggio})
         for i in range(20):
@@ -165,7 +179,7 @@ def test_lex_prenotazione_rifiuta_conferma_di_altro_utente_o_su_dati_cambiati(tm
     with app.test_request_context():
         utente = SimpleNamespace(id="admin-1", ha_permesso=lambda permesso: permesso == "admin.configura")
         g.utente_corrente = utente
-        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        _seleziona_studio(app, tmp_path, "studio-a", "Studio A")
         sito = ensure_current_studio_site()
         repo = studio_site_repository()
         prenotazione = repo.create_booking_request(sito["id"], {"customer_name": "Richiedente A"})
@@ -222,7 +236,7 @@ def test_lex_contenuti_sito_include_bozze_e_non_legge_altri_studi(tmp_path):
     app.config.update(SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"))
     with app.test_request_context():
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "admin.configura")
-        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        _seleziona_studio(app, tmp_path, "studio-a", "Studio A")
         sito = ensure_current_studio_site()
         repo = studio_site_repository()
         pagina = repo.save_page(sito["id"], {
@@ -232,11 +246,11 @@ def test_lex_contenuti_sito_include_bozze_e_non_legge_altri_studi(tmp_path):
         dettaglio = json.dumps(consulta(domanda + str(pagina["id"])))
         assert "Bozza locale" in dettaglio and "Testo riservato della bozza" in dettaglio
 
-        g.tenant = SimpleNamespace(slug="studio-b", nome="Studio B")
+        _seleziona_studio(app, tmp_path, "studio-b", "Studio B")
         ensure_current_studio_site()
         dettaglio = json.dumps(consulta(domanda + str(pagina["id"])))
         assert "assente" in dettaglio and "Testo riservato della bozza" not in dettaglio
-        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        _seleziona_studio(app, tmp_path, "studio-a", "Studio A")
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda _: False)
         dettaglio = json.dumps(consulta(domanda + str(pagina["id"])))
         assert "non consente" in dettaglio and "Testo riservato della bozza" not in dettaglio
@@ -260,7 +274,7 @@ def test_lex_modifica_contenuti_chiede_conferma_e_controlla_la_revisione(tmp_pat
     )
     with app.test_request_context():
         g.utente_corrente = SimpleNamespace(id="admin", ha_permesso=lambda permesso: permesso == "admin.configura")
-        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        _seleziona_studio(app, tmp_path, "studio-a", "Studio A")
         sito = ensure_current_studio_site()
         repo = studio_site_repository()
         voce = repo.save_service(sito["id"], {"title": "Originale", "long_description": "Testo da mantenere"})
@@ -325,11 +339,12 @@ def test_lex_modifica_contenuti_chiede_conferma_e_controlla_la_revisione(tmp_pat
         assert salvata["status"] == "draft" and salvata["body_json"][0]["text"] == "Testo di prova Lex"
         assert repo.get_page(sito["id"], pagina["id"]) is not None
         duplica = conferma_pagina("Duplica " + riferimento)
-        g.tenant = SimpleNamespace(slug="studio-b", nome="Studio B")
+        _seleziona_studio(app, tmp_path, "studio-b", "Studio B")
         secondo_sito = ensure_current_studio_site()
-        assert "non è valida per la sessione attiva" in modifica(duplica)["answer"]
+        # Le conferme sono conservate nella root dello studio: l'altro non le trova.
+        assert modifica(duplica)["answer"] == "La conferma non è più disponibile."
         assert repo.get_page(secondo_sito["id"], pagina["id"]) is None
-        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        _seleziona_studio(app, tmp_path, "studio-a", "Studio A")
         pagine_prima = {p["id"] for p in repo.list_pages(sito["id"])}
         assert "duplicata" in modifica(duplica)["answer"].lower()
         assert "non è più disponibile" in modifica(duplica)["answer"]
@@ -424,7 +439,7 @@ def test_lex_revisioni_sito_legge_la_fotografia_storica_e_rispetta_lo_studio(tmp
     app.config.update(SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"))
     with app.test_request_context():
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "admin.configura")
-        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        _seleziona_studio(app, tmp_path, "studio-a", "Studio A")
         site_id = ensure_current_studio_site()["id"]
         repo = studio_site_repository()
         pagina = repo.save_page(site_id, {"title": "Pagina storica", "body_json": [{"text": "Testo storico"}]})
@@ -444,7 +459,7 @@ def test_lex_revisioni_sito_legge_la_fotografia_storica_e_rispetta_lo_studio(tmp
         assert "La pagina non è presente" in leggi(versione + " pagina id 99999")["answer"]
         dettaglio = json.dumps(leggi(domanda))
         assert "Testo storico" in dettaglio and "Testo attuale" not in dettaglio
-        g.tenant = SimpleNamespace(slug="studio-b", nome="Studio B")
+        _seleziona_studio(app, tmp_path, "studio-b", "Studio B")
         ensure_current_studio_site()
         dettaglio = json.dumps(leggi(domanda))
         assert "non è disponibile" in json.dumps(leggi(domanda), ensure_ascii=False)
@@ -454,8 +469,7 @@ def test_lex_revisioni_sito_legge_la_fotografia_storica_e_rispetta_lo_studio(tmp
         g.utente_corrente.id = "admin-a"
         comando = f"Ripristina la revisione del sito dello studio id {revisione['id']}"
         assert "non è disponibile" in json.dumps(ripristina(comando), ensure_ascii=False)
-        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
-        g.data_paths = {"FASCICOLI_DB": str(tmp_path / "fascicoli" / "fascicoli.json")}
+        _seleziona_studio(app, tmp_path, "studio-a", "Studio A")
         proposta = ripristina(comando)
         conferma = proposta["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["prompt"]
         assert repo.get_page(site_id, pagina["id"])["body_json"][0]["text"] == "Testo attuale"
@@ -496,7 +510,7 @@ def test_lex_controlli_sito_mostra_gli_errori_nativi_e_rispetta_i_permessi(tmp_p
     app = Flask(__name__)
     app.config.update(SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"))
     with app.test_request_context():
-        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        _seleziona_studio(app, tmp_path, "studio-a", "Studio A")
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "admin.configura")
         repo = studio_site_repository()
         assert "non ha ancora un sito configurato" in controlla("Controlla il sito dello studio")["answer"]
@@ -534,7 +548,7 @@ def test_lex_tema_sito_rifiuta_codici_inesistenti_e_proposte_superate(tmp_path):
         FASCICOLI_DB=str(tmp_path / "fascicoli" / "fascicoli.json"),
     )
     with app.test_request_context():
-        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        _seleziona_studio(app, tmp_path, "studio-a", "Studio A")
         g.utente_corrente = SimpleNamespace(id="admin", ha_permesso=lambda permesso: permesso == "admin.configura")
         sito = ensure_current_studio_site()
         repo = studio_site_repository()
@@ -590,7 +604,7 @@ def test_lex_redazione_sito_legge_solo_le_lavorazioni_dello_studio_attivo(tmp_pa
     app.config.update(SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"))
     with app.test_request_context():
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "admin.configura")
-        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        _seleziona_studio(app, tmp_path, "studio-a", "Studio A")
         sito = ensure_current_studio_site()
         repo = studio_site_repository()
         lavoro = repo.create_ai_article_job(sito["id"], {
@@ -605,16 +619,15 @@ def test_lex_redazione_sito_legge_solo_le_lavorazioni_dello_studio_attivo(tmp_pa
         elenco = "Mostra le lavorazioni redazionali del sito dello studio"
         assert "Pagina successiva" in json.dumps(leggi(elenco))
         assert "Argomento storico" in json.dumps(leggi(elenco + " pagina 2"))
-        g.tenant = SimpleNamespace(slug="studio-b", nome="Studio B")
+        _seleziona_studio(app, tmp_path, "studio-b", "Studio B")
         ensure_current_studio_site()
         assert "non è disponibile" in json.dumps(leggi(domanda), ensure_ascii=False)
         assert "Testo riservato" not in json.dumps(leggi(domanda))
 
         from web.services.studio_site_ai_runtime import create_article_draft_from_job
 
-        g.tenant = SimpleNamespace(slug="studio-a", nome="Studio A")
+        _seleziona_studio(app, tmp_path, "studio-a", "Studio A")
         g.utente_corrente.id = "admin-a"
-        g.data_paths = {"FASCICOLI_DB": str(tmp_path / "fascicoli" / "fascicoli.json")}
         lavoro = repo.update_ai_article_job(sito["id"], lavoro["id"], {
             "result_json": {"title": "Articolo", "body_json": [{"text": "Testo riservato"}]},
         })
@@ -652,7 +665,7 @@ def test_lex_esegue_gli_esempi_del_menu_sito_studio(tmp_path):
     }
     with app.test_request_context():
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "admin.configura")
-        g.tenant = SimpleNamespace(slug="studio-menu", nome="Studio Menu")
+        _seleziona_studio(app, tmp_path, "studio-menu", "Studio Menu")
         ensure_current_studio_site()
         for domanda, tipo in domande.items():
             esito = _harness_http_payload(domanda, attachments=[], data={})
@@ -678,8 +691,7 @@ def test_lex_crea_e_collega_la_bozza_redazionale_in_una_transazione(tmp_path):
     app.config.update(SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(db))
     with app.test_request_context():
         g.utente_corrente = SimpleNamespace(id="admin", ha_permesso=lambda permesso: permesso == "admin.configura")
-        g.tenant = SimpleNamespace(slug="studio-menu", nome="Studio Menu")
-        g.data_paths = {"FASCICOLI_DB": str(tmp_path / "fascicoli.json")}
+        _seleziona_studio(app, tmp_path, "studio-menu", "Studio Menu")
         sito = ensure_current_studio_site()
         repo = studio_site_repository()
         articoli_precedenti = {riga["id"] for riga in repo.list_articles(sito["id"])}
@@ -731,8 +743,7 @@ def test_lex_genera_e_rilegge_lavorazione_redazionale_con_note_interne(tmp_path,
     app.config.update(SECRET_KEY="test", MULTI_TENANT=True, SITE_STUDIO_DB=str(tmp_path / "sito.db"))
     with app.test_request_context():
         g.utente_corrente = SimpleNamespace(id="admin", ha_permesso=lambda permesso: permesso == "admin.configura")
-        g.tenant = SimpleNamespace(slug="studio-redazione", nome="Studio Redazione")
-        g.data_paths = {"FASCICOLI_DB": str(tmp_path / "fascicoli.json")}
+        _seleziona_studio(app, tmp_path, "studio-redazione", "Studio Redazione")
         repo = studio_site_repository()
 
         def chiedi(domanda):
@@ -746,10 +757,10 @@ def test_lex_genera_e_rilegge_lavorazione_redazionale_con_note_interne(tmp_path,
         assert {"label": "Note interne", "value": "Nota di collaudo privata"} in blocchi[0]["fields"]
         conferma = blocchi[-1]["items"][0]["prompt"]
         assert repo.get_site_by_tenant_slug("studio-redazione") is None
-        g.tenant = SimpleNamespace(slug="altro-studio", nome="Altro Studio")
-        assert "non è valida" in chiedi(conferma)["answer"]
+        _seleziona_studio(app, tmp_path, "altro-studio", "Altro Studio")
+        assert chiedi(conferma)["answer"] == "La conferma non è più disponibile."
         assert repo.get_site_by_tenant_slug("altro-studio") is None
-        g.tenant = SimpleNamespace(slug="studio-redazione", nome="Studio Redazione")
+        _seleziona_studio(app, tmp_path, "studio-redazione", "Studio Redazione")
         esito = chiedi(conferma)
         sito = repo.get_site_by_tenant_slug("studio-redazione")
         [lavorazione] = repo.list_ai_article_jobs(sito["id"])
@@ -892,7 +903,6 @@ def test_lex_carica_nella_libreria_sito_solo_l_immagine_originale_confermata(tmp
 
 def test_lex_collega_contatto_e_crea_cliente_potenziale_nello_studio_attivo(tmp_path, monkeypatch):
     import json
-    from types import SimpleNamespace
 
     from flask import g
 
@@ -917,7 +927,7 @@ def test_lex_collega_contatto_e_crea_cliente_potenziale_nello_studio_attivo(tmp_
         base = {"full_name": "Elena Verdi", "email": "elena@example.invalid", "phone": "3330000000",
                 "subject": "Richiesta di collaudo", "message": "Testo integrale prova contatto"}
         da_collegare, da_creare, concorrente = (repo.create_contact_submission(sito, base)["id"] for _ in range(3))
-        g.tenant = SimpleNamespace(slug="secondo-studio", nome="Secondo Studio")
+        _seleziona_studio(app, tmp_path, "secondo-studio", "Secondo Studio")
         altro_sito = ensure_current_studio_site()["id"]
         esterno = repo.create_contact_submission(altro_sito, {**base, "subject": "RISERVATO ALTRO STUDIO"})["id"]
 
@@ -997,8 +1007,7 @@ def test_lex_redazione_vincola_copertina_e_pubblicazione_a_conferme_distinte(tmp
     )
     with app.test_request_context():
         g.utente_corrente = SimpleNamespace(id="admin", ha_permesso=lambda permesso: permesso == "admin.configura")
-        g.tenant = SimpleNamespace(slug="studio-redazione", nome="Studio Redazione")
-        g.data_paths = {"FASCICOLI_DB": str(tmp_path / "fascicoli.json")}
+        _seleziona_studio(app, tmp_path, "studio-redazione", "Studio Redazione")
         sito = ensure_current_studio_site()
         repo = studio_site_repository()
         articolo = repo.save_article(sito["id"], {"title": "Articolo di collaudo", "status": "draft"})

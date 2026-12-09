@@ -65,17 +65,18 @@ def _app(tmp_path: Path, *, sql_fascicoli_list: bool = False):
 
 
 def _prepara_schema_documentale(app) -> None:
-    """Predispone il repository SQL prima di seminare le fonti controllate."""
-    from pct.document_intelligence.preparation import prepare_document_ai_schema
+    """Predispone DocumentAI e prove PEC prima del ciclo reale delle letture."""
+    from tools.prepare_core_reading_schemas import prepare_core_reading_schemas
     from web.services.storage_runtime import get_request_studio_db
 
     with app.app_context():
         backend = get_request_studio_db(app.config["FASCICOLI_DB"])
         assert backend is not None
-        prepare_document_ai_schema(
+        result = prepare_core_reading_schemas(
             backend, app.config["FASCICOLI_DB"],
-            backup_dir=Path(app.config["FASCICOLI_DB"]).parent / "backup" / "document-ai-schema",
+            Path(app.config["FASCICOLI_DB"]).parent / "backup" / "core-letture",
         )
+        assert result["prepared"] is True
 
 
 def _fascicoli_repository(app) -> GestioneFascicoli:
@@ -121,13 +122,20 @@ def _semina_archivio(app, fascicolo_id: str, documento, fatti) -> None:
         from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
 
         registro, tenant = registro_corrente(), tenant_corrente()
+        # L'inventario è una fotografia completa: il secondo documento non
+        # deve far risultare rimossa la fonte del fatto seminato in precedenza.
+        fascicolo = _fascicoli_repository(app).get(fascicolo_id)
         oggetto = Oggetto(
-            tipo="documento",
-            oggetto_id=str(getattr(documento, "id", documento)),
+            tipo="documento", oggetto_id=str(getattr(documento, "id", documento)),
             nome=str(getattr(documento, "nome", "documento.pdf")),
             sha256=str(getattr(documento, "hash_sha256", "") or "a" * 64),
         )
-        registro.registra_inventario(tenant, fascicolo_id, [oggetto])
+        oggetti = [Oggetto(
+            tipo="documento", oggetto_id=str(doc.id), nome=str(doc.nome),
+            sha256=str(doc.hash_sha256 or "a" * 64),
+        ) for doc in fascicolo.documenti if str(doc.id) != oggetto.oggetto_id]
+        oggetti.append(oggetto)  # La fonte esplicita può appartenere soltanto al catalogo DocumentAI.
+        registro.registra_inventario(tenant, fascicolo_id, oggetti, tipi=("documento",))
         registro.registra_fatti(tenant, fascicolo_id, oggetto, "documenti", fatti)
 
 
@@ -7824,9 +7832,10 @@ def test_react_fascicoli_economia_usa_candidati_documentali_senza_fallback_total
     assert {doc.id for doc in deadline_candidates} == {decreto.id}
 
 
-def test_presidio_scadenze_non_avvia_lettura_sincrona_fuori_dalla_sezione_documenti(monkeypatch):
+def test_presidio_scadenze_non_avvia_lettura_sincrona_fuori_dalla_sezione_documenti(monkeypatch, tmp_path):
     from web.services import react_fascicoli_bridge as bridge
 
+    app = _app(tmp_path)
     document = SimpleNamespace(
         id="DOC-DECRETO",
         nome="Decreto fissazione udienza.pdf",
@@ -7852,9 +7861,10 @@ def test_presidio_scadenze_non_avvia_lettura_sincrona_fuori_dalla_sezione_docume
 
     monkeypatch.setattr(bridge, "_ensure_deadline_document_ai_texts_for_fascicolo", fake_ensure)
 
-    base = bridge._document_presidio_for_fascicolo(fascicolo)
-    automatic = bridge._automatic_next_deadline_from_documents(fascicolo)
-    detailed = bridge._document_presidio_for_fascicolo(fascicolo, ensure_missing=True)
+    with app.test_request_context("/"):
+        base = bridge._document_presidio_for_fascicolo(fascicolo)
+        automatic = bridge._automatic_next_deadline_from_documents(fascicolo)
+        detailed = bridge._document_presidio_for_fascicolo(fascicolo, ensure_missing=True)
 
     assert base["actions"] == []
     assert automatic is None
@@ -7862,40 +7872,26 @@ def test_presidio_scadenze_non_avvia_lettura_sincrona_fuori_dalla_sezione_docume
     assert ensure_calls == [["DOC-DECRETO"]]
 
 
-def test_prossima_scadenza_documentale_non_espone_un_termine_gia_trascorso(monkeypatch):
+def test_prossima_scadenza_documentale_non_espone_un_termine_gia_trascorso(tmp_path):
+    from pct.archivio_letture.presidi import udienze_e_termini
     from web.services import react_fascicoli_bridge as bridge
 
-    document = SimpleNamespace(
-        id="DOC-MONEA",
-        nome="Decreto fissazione udienza (originale notificato).pdf",
-        nome_originale="Decreto fissazione udienza (originale notificato).pdf",
-        nome_portale="Decreto fissazione udienza (originale notificato).pdf",
-        tipo=SimpleNamespace(value="DECRETO"),
-        percorso="MONEA/decreto.pdf",
-        hash_sha256="b" * 64,
-        hash_contenuto_sha256="",
-        data_caricamento="2026-07-04T10:00:00",
-        data_documento="2026-07-02",
-        note="",
-        tags=[],
+    app = _app(tmp_path)
+    repository = _fascicoli_repository(app)
+    fascicolo = repository.nuovo(
+        "Termine documentale trascorso", TipoFascicolo.CIVILE,
+        numero_rg="1394", anno_rg=2026,
     )
-    fascicolo = SimpleNamespace(id="MONEA", numero_rg="1394", anno_rg=2026, documenti=[document])
-    text = "FISSA il termine del 02/07/2026 per il deposito di note scritte."
-    monkeypatch.setattr(
-        bridge,
-        "_document_ai_texts_for_fascicolo",
-        lambda item, documents=None: {"DOC-MONEA": text},
+    content = b"N. R.G. 1394/2026\nFISSA il termine del 02/07/2026 per il deposito di note scritte."
+    documento = repository.aggiungi_documento(
+        fascicolo.id, "Decreto fissazione udienza.txt", TipoDocumento.DECRETO, content,
     )
-    monkeypatch.setattr(
-        bridge,
-        "analyze_fascicolo_document_texts",
-        # Il presidio riceve anche le correzioni dell'avvocato e i fatti
-        # dell'archivio: lo stub li accetta senza usarli.
-        lambda item, texts, metadata, **altri: {"actions": []},
-    )
-    monkeypatch.setattr(bridge, "_document_text_matches_fascicolo", lambda item, value: True)
-
-    assert bridge._automatic_next_deadline_from_documents(fascicolo) is None
+    fascicolo = repository.get(fascicolo.id)
+    _semina_leggendo_il_documento(app, fascicolo, documento, content)
+    with app.test_request_context("/"):
+        fatti = bridge._fatti_archivio(fascicolo, categoria="data")
+        assert any(a["dateIso"] == "2026-07-02" and a["historical"] for a in udienze_e_termini(fatti))
+        assert bridge._automatic_next_deadline_from_documents(fascicolo) is None
 
 
 def test_fascicolo_e_notifiche_mostrano_data_rilascio_portale_in_formato_italiano():

@@ -121,7 +121,7 @@ from local_signer_mod.support_agent import SupportAgentFacade  # noqa: E402
 
 # ── Configurazione ─────────────────────────────────────────────────────────────
 PORT = int(os.getenv("HACS_SIGNER_PORT", "27272"))
-VERSION = "1.6.140"
+VERSION = "1.6.141"
 LOG_LEVEL = os.getenv("HACS_SIGNER_LOG", "INFO")
 PST_SOAP_MAX_TIME = int(os.getenv("HACS_SIGNER_PST_MAX_TIME", "90"))
 PST_SOAP_CONNECT_TIMEOUT = int(os.getenv("HACS_SIGNER_PST_CONNECT_TIMEOUT", "15"))
@@ -13473,6 +13473,7 @@ class _Handler(BaseHTTPRequestHandler):
             "ok": True,
             "versione":          VERSION,
             "ordinary_email": True,
+            "pec_send_evidence_v1": True,
             "piattaforma":       sys.platform,
             "libreria":          lib,
             "libreria_presente": lib is not None,

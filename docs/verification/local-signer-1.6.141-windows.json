@@ -1,0 +1,125 @@
+{
+  "status": "verified",
+  "source_commit": "b42edc2906a64fb296d7d3ebff3283cbc9988c73",
+  "version": "1.6.141",
+  "source_tree": "21dd833e6bde616ac427b2423641175d239e69f7",
+  "workflow_commit": "b9f25eebc07c038053f5a9d15b36bdf31fa7f2bc",
+  "run_id": "48339031108",
+  "run_attempt": "1",
+  "original_signer_sha256": "b1282698c61d1ed11a7d3c959ded4c5f9869702c2d9a88d326cb9671d4443b56",
+  "original_builder_sha256": "8e7b54d1bcdd34649c62789b0929b58ff04a3cab3bac16f2929fe7c75b221c4e",
+  "source_files": {
+    "tools/build_dist.py": {
+      "sha256": "27575e48d076883310c326073e0b2ee7bf20860c1bcf33754a77b340603990e5",
+      "bytes": 26051
+    },
+    "tools/build_local_signer_windows_exe.ps1": {
+      "sha256": "6921ff8f8023a8e4cd3749f52a74ee3097a4e6bd78147a65045d20b64803c34a",
+      "bytes": 17999
+    },
+    "tools/local_signer.py": {
+      "sha256": "946db65f36be7e8b867e6a8aea1d68f395fe6db76a3cd83d126cfb851b6bf6b2",
+      "bytes": 689887
+    },
+    "tools/local_signer_foreground_helper.py": {
+      "sha256": "cfe7b49ac450cf79e73ef8eee87d6964ac72dfed729731c05653be15f9a47236",
+      "bytes": 3822
+    },
+    "tools/local_signer_windows_http.ps1": {
+      "sha256": "3e94505d1ae13ddb816eaf7967f6a549c5b6ffc1c2a0fc292bd0aa058d21a1fc",
+      "bytes": 5962
+    },
+    "tools/local_ai_host_bridge.py": {
+      "sha256": "c2116909699b0c6e1b60d40ebd69fa359e66c3b34b923e5769673e523ceea0c7",
+      "bytes": 48291
+    },
+    "tools/lex_document_context.py": {
+      "sha256": "c2bb63ba961d5297eb9bb23c07c3436fe6f1f8892dc7d700da65e062087be829",
+      "bytes": 7413
+    },
+    "tools/requirements_local_signer.txt": {
+      "sha256": "d39e2dcb9fc869850bb2b0fef316ea931144234ea64505c1f430626e5b5da182",
+      "bytes": 300
+    },
+    "tools/installa_local_signer_locale.ps1": {
+      "sha256": "f0e7ab0dd392055f60227f520b0a2f5446a0523e0ee8bfa261b634483a6ed948",
+      "bytes": 59946
+    },
+    "pct/data/uffici_ministero.json": {
+      "sha256": "9d07049c20d79866f80e5389a773d441ed42bf6c5dfeddcc5eb43001b78fc397",
+      "bytes": 409824
+    },
+    "pct/data/uffici_pst_pubblici.json": {
+      "sha256": "e30ca75bf8c5cc82c720bb4fdbe7aea7ca5a266aa50af09d57c28c602b47123d",
+      "bytes": 1418605
+    },
+    "visible_signature.py": {
+      "sha256": "fce810a5a103b1cc2aa2c45b425322c9cc7bddbdd4b9203c18c1dd315ed1b9b3",
+      "bytes": 64978
+    },
+    "local_signer_mod/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "local_signer_mod/ai_cache.py": {
+      "sha256": "52f95f8a52e5f0d1129067a69f9266daaaeaecfa995e55ddbd18be30f09d5a0a",
+      "bytes": 1628
+    },
+    "local_signer_mod/ai_handlers.py": {
+      "sha256": "54212af2b63dccf9bcfc0bef9207847362150b09d654215449591c4a5006f15a",
+      "bytes": 6826
+    },
+    "local_signer_mod/dispositivi_firma.py": {
+      "sha256": "72a8c8334ebeb7b343b7b898d6a1dbecd2b8dec28f16a1afde5f72f0963d0653",
+      "bytes": 5259
+    },
+    "local_signer_mod/firma_pkcs11.py": {
+      "sha256": "2ca1e7d3fcbdda7c7215b8c70f603acd2834ee9b4e8752374afc3729bf24fd01",
+      "bytes": 41889
+    },
+    "local_signer_mod/pec_bridge.py": {
+      "sha256": "5f44f487492256e9cdd5eae003b3e2ed273200728a61aabc93b8f1805ff61272",
+      "bytes": 19122
+    },
+    "local_signer_mod/security.py": {
+      "sha256": "cd45423c4d3afdd43437181570f280e87ad8c163967a0a35d5be5b255e07801d",
+      "bytes": 2250
+    },
+    "local_signer_mod/server_bootstrap.py": {
+      "sha256": "87f8cb8678b3d02ea25132535c22ac99b90783ae0adb45099553ef06800111b9",
+      "bytes": 1965
+    },
+    "local_signer_mod/support_agent.py": {
+      "sha256": "d3fa83d4f74caec8ea49037742f92bfe46738eee162142798b2730bbf795232c",
+      "bytes": 14268
+    },
+    "local_signer_mod/windows_signing_session.py": {
+      "sha256": "351fb8877db6cd13b0eba7df1d7168fa47be41752fad65e7b80c984048ca692e",
+      "bytes": 5613
+    }
+  },
+  "tests": {
+    "total": 80,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "platform": "windows",
+    "snapshot_database": "sqlite",
+    "smtp": "synthetic_only"
+  },
+  "outputs": {
+    "SetupLocalSigner-1.6.141.exe": {
+      "sha256": "c0969c8bfb7048b37c4d13026d6bf437dcb3951f7c35070361be358e0809e291",
+      "bytes": 434176
+    },
+    "SetupLocalSigner.exe": {
+      "sha256": "c0969c8bfb7048b37c4d13026d6bf437dcb3951f7c35070361be358e0809e291",
+      "bytes": 434176
+    }
+  },
+  "artifact": {
+    "id": 16303810295,
+    "sha256": "80491cfd6d258fd21f7ce958b940c674abcc9af73eba20a7ca5ce87e98fabec1",
+    "run_url": "https://github.com/antmm2605/IUSENTRA/actions/runs/48339031108"
+  }
+}

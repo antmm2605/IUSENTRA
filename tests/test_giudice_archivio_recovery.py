@@ -58,11 +58,11 @@ def test_native_economic_recovery_updates_existing_sql_audit_without_invoice_or_
         assert "parcella" not in case_record.pagamenti
 
 
-def setup_source(tmp_path, *, engine="pdfplumber", record_hash="a" * 64):
+def setup_source(tmp_path, *, engine="pdfplumber", record_hash="a" * 64, reading_origin="nativo"):
     registry = RegistroLetture(tmp_path / "registro.db")
     source = Oggetto(tipo="documento", oggetto_id="source", sha256="a" * 64, nome="atto.pdf")
     registry.registra_inventario("tenant", "case", [source])
-    registry.segna_letto("tenant", "case", source, "motore_documenti", versione="preserved-version", esito={"origine": "nativo", "fatti": 1}, durata_ms=57)
+    registry.segna_letto("tenant", "case", source, "motore_documenti", versione="preserved-version", esito={"origine": reading_origin, "fatti": 1}, durata_ms=57)
     registry.registra_fatti("tenant", "case", source, "documenti", [Fatto(categoria="data", campo="udienza", valore="2026-03-12", verifica="corretta")])
     record = SimpleNamespace(id="sql-source", sha256=record_hash, current_version_id="v1", updated_at="fixed", status="ready")
     calls = []
@@ -99,16 +99,20 @@ def test_wrong_hash_and_other_tenant_never_extract_or_write(tmp_path):
 
 
 def test_mixed_engine_can_recover_native_source_after_previous_ocr(tmp_path):
-    registry, repository, _, _ = setup_source(tmp_path, engine='pdf-inspector:1.17.0:mixed')
-    obj = registry.oggetti('tenant', 'case')[0]
-    registry.segna_letto('tenant', 'case', obj, 'motore_documenti', esito={'origine': 'ocr'})
+    registry, repository, _, _ = setup_source(
+        tmp_path, engine='pdf-inspector:1.17.0:mixed', reading_origin='ocr')
+    before = registry.letture('tenant', 'case')[0]
+    assert before.esito['origine'] == 'ocr'
     checked = []
     def native_check(obj, record):
         checked.append(obj.oggetto_id)
         return TEXT
     result = recupera_da_testi_sql(case(id='case'), registry, 'tenant', repository, riscontro_nativo=native_check)
     assert result['fatti'] == 1 and checked == ['source']
-    assert registry.letture('tenant', 'case')[0].esito['origine'] == 'ocr'
+    after = registry.letture('tenant', 'case')[0]
+    assert after.esito['origine'] == 'ocr'
+    assert (after.letto_il, after.versione_lettore, after.durata_ms) == (
+        before.letto_il, before.versione_lettore, before.durata_ms)
 
 
 def test_ocr_not_promoted_and_changed_sql_version_resumes(tmp_path):
@@ -122,7 +126,9 @@ def test_ocr_not_promoted_and_changed_sql_version_resumes(tmp_path):
 
 
 def test_category_upgrade_preserves_decisions_deliveries_and_auxiliary_objects(tmp_path):
+    from pct.registro_letture.controller_schema import VERSIONE
     from pct.registro_letture.repository import SCHEMA_SQLITE
+    from tools.prepare_reading_runtime import prepare_queue
 
     path = tmp_path / "legacy.db"
     with sqlite3.connect(path) as conn:
@@ -130,18 +136,35 @@ def test_category_upgrade_preserves_decisions_deliveries_and_auxiliary_objects(t
         conn.execute("CREATE INDEX retained_fact_index ON letture_fatti(oggetto_id)")
         conn.execute("CREATE TABLE retained_trigger_events (value TEXT)")
         conn.execute("CREATE TRIGGER retained_fact_trigger AFTER INSERT ON letture_fatti BEGIN INSERT INTO retained_trigger_events VALUES (NEW.id); END")
-        conn.execute("INSERT INTO letture_fatti (id,tenant_id,fascicolo_id,tipo,oggetto_id,sha256,motore,chiave,letto_il,aggiornato_il,categoria,campo,valore,verifica,risolta_da) VALUES ('old','tenant','case','documento','source','hash','documenti','key','date','date','data','udienza','2026-03-12','corretta','avvocato')")
+        conn.execute("INSERT INTO letture_fatti (id,tenant_id,fascicolo_id,tipo,oggetto_id,sha256,motore,chiave,letto_il,aggiornato_il,categoria,campo,valore,verifica,risolta_da) VALUES ('old','tenant','case','documento','source',?,'documenti','key','date','date','data','udienza','2026-03-12','corretta','avvocato')", ("a" * 64,))
         before = conn.execute("SELECT * FROM letture_fatti").fetchall()
         conn.execute("INSERT INTO letture_consegne (id,tenant_id,fascicolo_id,fatto_id,presidio,stato,riferimento,aggiornato_il) VALUES ('receipt','tenant','case','old','agenda','consegnato','existing-appointment','date')")
+    readonly = RegistroLetture(path, read_only=True)
+    assert prepare_queue(readonly, "tenant", tmp_path / "backups")
+    with sqlite3.connect(tmp_path / "backups" / VERSIONE / "studio.db") as backup:
+        assert backup.execute("SELECT * FROM letture_fatti").fetchall() == before
+        assert "'metadato_fascicolo'" not in backup.execute(
+            "SELECT sql FROM sqlite_master WHERE name='letture_fatti'").fetchone()[0]
     registry = RegistroLetture(path)
     with registry.connection() as conn:
         assert [tuple(r) for r in conn.execute("SELECT * FROM letture_fatti")] == before
         assert conn.execute("SELECT COUNT(*) FROM retained_trigger_events").fetchone()[0] == 1
         assert {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE name IN ('retained_fact_index','retained_fact_trigger')")} == {'retained_fact_index', 'retained_fact_trigger'}
         assert conn.execute("SELECT riferimento FROM letture_consegne WHERE fatto_id='old'").fetchone()[0] == 'existing-appointment'
+    source = Oggetto(tipo="documento", oggetto_id="metadata", sha256="b" * 64)
+    registry.registra_inventario("tenant", "case", [
+        Oggetto(tipo="documento", oggetto_id="source", sha256="a" * 64), source])
+    registry.registra_fatti("tenant", "case", source, "documenti", [
+        Fatto(categoria="metadato_fascicolo", campo="giudice", valore="Giudice sintetico", verifica="verificata")])
+    with registry.connection() as conn:
+        assert conn.execute("SELECT COUNT(*) FROM retained_trigger_events").fetchone()[0] == 2
+    assert registry.fatti("tenant", "case", categoria="metadato_fascicolo")[0].valore == "Giudice sintetico"
     # Un secondo avvio non ricostruisce né duplica fatti o effetti.
+    assert prepare_queue(readonly, "tenant", tmp_path / "backups") is False
     RegistroLetture(path)
-    assert registry.fatti("tenant", "case")[0].verifica == "corretta"
+    assert registry.fatti("tenant", "case", campo="udienza")[0].verifica == "corretta"
+    with registry.connection() as conn:
+        assert conn.execute("SELECT COUNT(*) FROM retained_trigger_events").fetchone()[0] == 2
 
 
 def test_mixed_pdf_engine_requires_independent_native_source_before_writing(tmp_path):

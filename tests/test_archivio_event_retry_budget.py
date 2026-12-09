@@ -191,6 +191,7 @@ def test_queue_preparation_backs_up_legacy_sqlite_before_ddl(tmp_path):
     import sqlite3
 
     from pct.registro_letture import RegistroLetture
+    from pct.registro_letture.controller_schema import VERSIONE
     from pct.registro_letture.event_retry import FIELDS, columns
     from tools.prepare_reading_runtime import prepare_queue
     path = tmp_path / 'legacy.db'
@@ -204,8 +205,9 @@ def test_queue_preparation_backs_up_legacy_sqlite_before_ddl(tmp_path):
     destination = tmp_path / 'verified-backup'
     assert prepare_queue(readonly,'study-a',destination)
     assert not prepare_queue(readonly,'study-a',destination)
-    manifest = json.loads((destination/'manifest.json').read_text())
-    snapshot = destination/'studio.db'
+    backup_dir = destination / VERSIONE
+    manifest = json.loads((backup_dir/'manifest.json').read_text())
+    snapshot = backup_dir/'studio.db'
     assert hashlib.sha256(snapshot.read_bytes()).hexdigest() == manifest['backup']['sha256']
     with sqlite3.connect(snapshot) as conn:
         assert conn.execute('PRAGMA integrity_check').fetchone()[0] == 'ok'

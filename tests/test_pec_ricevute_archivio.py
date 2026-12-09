@@ -3,7 +3,11 @@ from datetime import datetime, timedelta, timezone
 from email.message import EmailMessage
 import hashlib
 
+import pytest
+
 from pct.pec_ricevute_archivio import Ricevuta, riscontra_invio_storico
+from tests.test_notifiche_pec_storiche_incrementali import scenario as scenario  # noqa: F401
+from tests.test_notifiche_pec_storiche_registro import spedizione as spedizione  # noqa: F401
 
 
 def test_riscontro_storico_richiede_stesso_invio_e_allegato_per_ogni_destinatario():
@@ -39,51 +43,74 @@ def test_riscontro_storico_richiede_stesso_invio_e_allegato_per_ogni_destinatari
         assert not riscontra_invio_storico(raw, [("RAC", rac), ("A", rdac_a), ("B", errata)])
 
 
-def test_il_reimport_delle_stesse_ricevute_conserva_il_riscontro_sql(tmp_path, monkeypatch):
-    from types import SimpleNamespace
+def _fonti_sql_native(monkeypatch, scenario):
+    from contextlib import contextmanager
+    from tests.pec_ricevute_ca_di_prova import STUDIO
+    from web import helpers
+    from web.services import notifiche_pec_storiche_fonti as fonti
+    from web.services import notification_presidia_runtime, registro_letture_runtime
+    from web.services import archivio_letture_runtime
 
-    from pct.registro_letture import Oggetto, RegistroLetture
-    from web.services import archivio_letture_runtime, notifiche_storiche_archivio
+    @contextmanager
+    def connessione():
+        class SolaLettura:
+            def execute(self, sql, args=()):
+                assert sql.lstrip().upper().startswith("SELECT")
+                return scenario.conn.execute(sql, args)
+        yield SolaLettura(), False
 
-    mittente, destinatario = "studio@example.test", "destinatario@example.test"
-    allegato = b"sentenza"
-    messaggio = EmailMessage()
-    messaggio["From"] = mittente
-    messaggio["To"] = destinatario
-    messaggio["Message-ID"] = "<invio@example.test>"
-    messaggio["Subject"] = "Notificazione ai sensi della legge n. 53/1994"
-    messaggio.set_content("Notificazione")
-    messaggio.add_attachment(allegato, maintype="application", subtype="pdf", filename="sentenza.pdf")
-    rac_bytes = b"Content-Type: multipart/signed\r\nX-Ricevuta: accettazione\r\n\r\n"
-    rdac_bytes = b"Content-Type: multipart/signed\r\nX-Ricevuta: avvenuta-consegna\r\n\r\n"
-    rac = Ricevuta("accettazione", "gestore@example.test", "invio@example.test",
-                   datetime(2026, 4, 20, 8, 17, tzinfo=timezone.utc),
-                   frozenset({mittente}), frozenset({destinatario}), "", frozenset())
-    rdac = replace(rac, tipo="avvenuta-consegna", consegna=destinatario,
-                   impronte=frozenset({hashlib.sha256(allegato).hexdigest()}))
-    contenuti = {"invio": messaggio.as_bytes(), "rac": rac_bytes, "rdac": rdac_bytes}
-    fascicolo = SimpleNamespace(id="F", documenti=[])
-    registro = RegistroLetture(tmp_path / "letture.sqlite")
-    monkeypatch.setattr(archivio_letture_runtime, "_bytes_documento", lambda _, doc: contenuti[doc.id])
-    monkeypatch.setattr(archivio_letture_runtime, "_formato_documento", lambda _: ".eml")
-    monkeypatch.setattr(notifiche_storiche_archivio, "verifica_ricevuta_storica",
-                        {rac_bytes: rac, rdac_bytes: rdac}.__getitem__)
+    monkeypatch.setattr(fonti, "connessione_prove_storiche", connessione)
+    monkeypatch.setattr(registro_letture_runtime, "registro_corrente", lambda **kw: scenario.registro)
+    monkeypatch.setattr(registro_letture_runtime, "tenant_corrente", lambda: scenario.tenant)
+    monkeypatch.setattr(notification_presidia_runtime, "_tenant_id", lambda: scenario.tenant)
+    monkeypatch.setattr(scenario.runtime, "_casella_studio", lambda: STUDIO)
+    monkeypatch.setattr(helpers, "_cfg", lambda key, *args, **kw: None)
+    monkeypatch.setattr(archivio_letture_runtime, "_bytes_documento",
+                        lambda *args: pytest.fail("Il consumatore delle prove SQL ha riaperto un EML"))
 
-    def aggiorna_inventario():
-        fascicolo.documenti = [SimpleNamespace(id=oid) for oid in reversed(contenuti)]
-        registro.registra_inventario("studio", fascicolo.id, [
-            Oggetto("documento", oid, sha256=hashlib.sha256(raw).hexdigest())
-            for oid, raw in contenuti.items()
-        ])
 
-    aggiorna_inventario()
-    assert notifiche_storiche_archivio.registra_riscontri_notifiche(fascicolo, registro, "studio") == 1
+def test_il_reimport_delle_stesse_ricevute_conserva_il_riscontro_sql(scenario, monkeypatch):
+    from tests.test_notifiche_pec_storiche_incrementali import _azzerati
+    from web.services.notifiche_storiche_archivio import registra_riscontri_notifiche
 
-    contenuti.update({"rac-copia": rac_bytes, "rdac-copia": rdac_bytes, "invio-copia": messaggio.as_bytes()})
-    aggiorna_inventario()
-    assert notifiche_storiche_archivio.registra_riscontri_notifiche(fascicolo, registro, "studio") == 0
-    [fatto] = registro.fatti("studio", fascicolo.id, campo="riscontro_notifica_pec_storica")
-    assert set(fatto.prove[0]["impronte_eml"]) == {"invio", "rac", "rdac"}
+    s = scenario
+    assert s.esamina()["provate"] == 1  # Produttore nativo e firme della CA di prova.
+    _fonti_sql_native(monkeypatch, s)
+    _azzerati(s)
+    prima = s.registro.fatti(s.tenant, s.fid)
+    assert registra_riscontri_notifiche(s.fascicolo, s.registro, s.tenant) == 1
+    assert registra_riscontri_notifiche(s.fascicolo, s.registro, s.tenant) == 0
+    assert not s.aperture and not s.verifiche and not s.relate
+    assert [f for f in s.registro.fatti(s.tenant, s.fid) if f.campo != "riscontro_notifica_pec_storica"] == prima
+    s.contenuti.update({f"{oid}-copia": s.contenuti[oid] for oid in ("INV", "RAC", "RDA", "RDB")})
+    s.inventario()
+    assert s.esamina()["provate"] == 1
+    _azzerati(s)
+    assert registra_riscontri_notifiche(s.fascicolo, s.registro, s.tenant) == 0
+    assert not s.aperture and not s.verifiche and not s.relate
+    [fatto] = s.registro.fatti(s.tenant, s.fid, campo="riscontro_notifica_pec_storica")
+    assert set(fatto.prove[0]["impronte_eml"]) == {"INV", "RAC", "RDA", "RDB"}
+
+
+@pytest.mark.parametrize("variante", ["assente", "obsoleta"])
+def test_prova_sql_assente_o_superata_non_mantiene_un_riscontro_positivo(scenario, monkeypatch, variante):
+    from tests.test_notifiche_pec_storiche_incrementali import _azzerati
+    from web.services.notifiche_storiche_archivio import registra_riscontri_notifiche
+
+    s = scenario
+    assert s.esamina()["provate"] == 1
+    _fonti_sql_native(monkeypatch, s)
+    assert registra_riscontri_notifiche(s.fascicolo, s.registro, s.tenant) == 1
+    if variante == "assente":
+        s.conn.execute("DELETE FROM notification_historic_checks WHERE ambito='spedizione'")
+        s.conn.commit()
+    else:
+        s.contenuti["RDB"] += b"\r\nrevisione diversa"
+        s.inventario()
+    _azzerati(s)
+    assert registra_riscontri_notifiche(s.fascicolo, s.registro, s.tenant) == 1
+    assert s.registro.fatti(s.tenant, s.fid, campo="riscontro_notifica_pec_storica") == []
+    assert not s.aperture and not s.verifiche and not s.relate
 
 
 def test_ricevute_firmate_correlano_originale_incluso_nella_consegna():

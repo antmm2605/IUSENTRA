@@ -86,6 +86,71 @@ def test_successo_immutato_versione_nuova_e_modifica_solo_un_documento(registry)
     assert old.versione_lettore == "storica"
 
 
+@pytest.mark.parametrize("recupero", ["fonte", "fascicolo"])
+def test_errore_storico_scadenze_pdf_visibile_e_recuperabile_senza_riaprire_successi(registry, recupero):
+    from pct.registro_letture.recuperi import richiedi_fonte
+
+    r, _ = registry
+    reader = "scadenze_pdf"
+    failed, valid = doc("errore-storico"), doc("positivo", b"positivo senza scadenze")
+    legacy_error = {"candidati": [], "errore": "documento non leggibile"}
+    for tenant, case in [(TENANT, CASE), ("altro-studio", CASE), (TENANT, "altro-fascicolo")]:
+        r.registra_inventario(tenant, case, [failed, valid])
+        # Esatto esito prodotto dal vecchio catch del worker, senza mock del registro.
+        r.segna_letto(tenant, case, failed, reader, versione="scadenze-pdf.v1", esito=legacy_error)
+        r.segna_letto(tenant, case, valid, reader, versione="storica", esito={"candidati": []})
+    r.segna_letto(TENANT, CASE, failed, READER, esito=legacy_error)
+
+    def saved():
+        with r.connection() as conn:
+            return [dict(row) for row in conn.execute(
+                "SELECT * FROM letture ORDER BY tenant_id,fascicolo_id,oggetto_id,lettore"
+            ).fetchall()]
+
+    before = saved()
+    for _ in range(2):
+        state = r.stato_fascicolo(TENANT, CASE, lettori=(reader,))
+        status, = state.lettori
+        assert (status.letti, status.errori, status.da_leggere) == (1, 1, 0)
+        assert not status.completa and not state.tutto_letto
+        assert r.conteggi_letture(TENANT, lettore=reader)[CASE] == {"errore": 1, "letto": 1}
+        assert r.da_leggere(TENANT, CASE, reader) == []
+    assert saved() == before  # Classificazione consultiva: non riscrive la ricevuta storica.
+    assert r.letture(TENANT, CASE, lettore=READER)[0].stato == "letto"
+    assert richiedi_fonte(r, TENANT, CASE, valid, reader) == 0
+
+    def request():
+        if recupero == "fonte":
+            return richiedi_fonte(r, TENANT, CASE, failed, reader)
+        return r.prepara_recupero(TENANT, CASE, 1)
+
+    # Ricevuta corretta e lavoro sono nella stessa transazione anche in caso di rollback.
+    with pytest.raises(RuntimeError, match="prima del commit"):
+        with r.transazione_pubblicazione():
+            assert request() == 1
+            raise RuntimeError("interruzione prima del commit")
+    assert saved() == before
+    assert r.da_leggere(TENANT, CASE, reader) == []
+
+    assert request() == 1
+    assert r.da_leggere(TENANT, CASE, reader) == [failed]
+    acquired = r.prenota_lettura(TENANT, CASE, failed, reader)
+    assert acquired.stato == StatoPrenotazione.ACQUISITA
+    with r.lettura_in_corso(acquired.prenotazione):
+        r.segna_letto(TENANT, CASE, failed, reader, esito={"candidati": []})
+    assert r.da_leggere(TENANT, CASE, reader) == []
+    assert r.prenota_lettura(TENANT, CASE, failed, reader).stato == StatoPrenotazione.GIA_LETTO
+    assert richiedi_fonte(r, TENANT, CASE, failed, reader) == 0
+    assert r.prepara_recupero(TENANT, CASE, 2) == 0
+    assert r.stato_fascicolo(TENANT, CASE, lettori=(reader,)).tutto_letto
+
+    def preserved(row):
+        return not (row["tenant_id"] == TENANT and row["fascicolo_id"] == CASE
+                    and row["oggetto_id"] == failed.oggetto_id and row["lettore"] == reader)
+
+    assert [row for row in saved() if preserved(row)] == [row for row in before if preserved(row)]
+
+
 def test_claim_tra_istanze_ed_esito_perso_non_pubblicano_fatti_o_ricevute(registry):
     r, reopen = registry
     source = doc()

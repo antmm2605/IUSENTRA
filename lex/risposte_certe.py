@@ -506,6 +506,65 @@ def _risposta_contributo(testo: str, _date: list[date], strumenti: Callable[[], 
     return RispostaCerta("\n".join(righe), [{"title": "D.P.R. 115/2002, art. 13", "url": "https://www.normattiva.it/eli/id/2002/06/15/002G0139/CONSOLIDATED"}], "contributo_unificato")
 
 
+_TERMINE_GIORNI = re.compile(
+    r"\b(?:calcol\w*|qual e|quando scade|scadenza|dimmi|indica\w*)?[^.?]{0,40}\btermine (?:di |libero di )?(\d{1,4}) "
+    r"(giorni|mesi)\b[^.?]{0,30}?\b(dal|a decorrere dal|decorrente dal|prima del|anteriore al)\s+"
+    r"(\d{1,2}[./-]\d{1,2}[./-]\d{2,4})")
+_TERMINE_GIORNI_ALTRO = re.compile(
+    r"\bcalcol\w*[^.?]{0,30}\b(\d{1,4}) (giorni|mesi)\b[^.?]{0,30}?\b(dal|prima del)\s+(\d{1,2}[./-]\d{1,2}[./-]\d{2,4})")
+
+
+def risposta_termine_generico(domanda: str) -> RispostaCerta | None:
+    """«Calcola il termine di 30 giorni dal 15/12/2026»: computo con l'art. 155 c.p.c., senza ricerche.
+
+    Il giorno iniziale non si computa; se la scadenza cade di sabato o in un giorno festivo è prorogata al primo
+    giorno non festivo (art. 155, commi 4 e 5, c.p.c.). Se il periodo tocca agosto si danno i due risultati: con la
+    sospensione feriale (l. 742/1969, termini processuali) e senza (termini sostanziali e materie escluse dall'art. 3).
+    """
+    testo = _norm(domanda)
+    m = _TERMINE_GIORNI.search(testo) or _TERMINE_GIORNI_ALTRO.search(testo)
+    if not m:
+        return None
+    quanti, unita, verso, data_testo = int(m.group(1)), m.group(2), m.group(3), m.group(4)
+    date_ = date_nella_domanda(data_testo)
+    if not date_ or quanti <= 0:
+        return None
+    dal = date_[0]
+    indietro = verso in {"prima del", "anteriore al"}
+    from pct.termini_processuali import ItalianDeadlineCalculator
+
+    calc = ItalianDeadlineCalculator()
+    direzione = "backward" if indietro else "forward"
+    opzioni = {"period_type": "months" if unita == "mesi" else "days"}
+    senza = calc.calculate(dal, quanti, direzione, **opzioni)
+    con = calc.calculate(dal, quanti, direzione, suspend_august=True, **opzioni)
+    scad_senza = date.fromisoformat(str(senza["deadline"])[:10])
+    scad_con = date.fromisoformat(str(con["deadline"])[:10])
+    verso_testo = "prima del" if indietro else "dal"
+    righe = [f"**Termine di {quanti} {unita} {verso_testo} {_it(dal)}** — calcolo del software (art. 155 c.p.c.).", ""]
+    if scad_con == scad_senza:
+        righe.append(f"- Scadenza: **{_it(scad_senza)}**.")
+    else:
+        righe += [f"- Termine processuale, con la sospensione feriale dal 1° al 31 agosto (l. 742/1969): **{_it(scad_con)}**.",
+                  f"- Termine non soggetto alla sospensione (termini sostanziali, materie escluse dall'art. 3 l. "
+                  f"742/1969, come lavoro e procedimenti cautelari): **{_it(scad_senza)}**."]
+    righe += ["", "Come si conta:"]
+    if indietro:
+        righe.append("- per un termine «prima del» si conta a ritroso dal giorno indicato, che non si computa; se la "
+                     "scadenza cade di sabato o in un giorno festivo si anticipa al giorno non festivo precedente, "
+                     "perché la proroga dell'art. 155 c.p.c. accorcerebbe il termine a ritroso.")
+    else:
+        righe.append("- il giorno iniziale non si computa; se la scadenza cade di sabato o in un giorno festivo è "
+                     "prorogata al primo giorno seguente non festivo (art. 155, commi 4 e 5, c.p.c.).")
+    righe += ["", "Per un termine collegato a un atto preciso (appello, opposizione, costituzione) indica l'atto: "
+              "alcune norme prevedono termini liberi o decorrenze diverse."]
+    fonti = [{"title": "Art. 155 c.p.c.",
+              "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art155"},
+             {"title": "L. 742/1969 (sospensione feriale)",
+              "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742"}]
+    return RispostaCerta("\n".join(righe), fonti, "termine_generico")
+
+
 def _gestore_strumenti() -> Any:
     from pct.strumenti_legali import GestioneStrumentiLegali
 
@@ -538,6 +597,9 @@ def risposta_certa(
     nuovo = nuovo_calcolo_richiesto(domanda)
     if nuovo and nuovo != "impugnazioni":
         return risposta_calcolatore(domanda, strumenti or _gestore_strumenti, nuovo=nuovo)
+    generico = risposta_termine_generico(domanda)
+    if generico is not None:
+        return generico
     opposizione = risposta_termine_opposizione(domanda)
     if opposizione is not None:
         return opposizione

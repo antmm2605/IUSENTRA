@@ -2261,6 +2261,13 @@ def chat_response(
     ):
         return _structured_query_stream(archiviazione)
 
+    # Domande sul menu e sulle pagine del software: risposta immediata con il collegamento, mai la ricerca generica
+    # (collaudo in chat 07/12/2026: «Verifica la connessione a SIGIT», «Apri il registro di cancelleria» a 60 s).
+    from .http_guida_software import guida_software_http_payload
+
+    if not attachments and (guida := guida_software_http_payload(current_user_message)):
+        return _structured_query_stream(guida)
+
     giuridica = _harness_http_payload(current_user_message, attachments=attachments, data=data, precedente=previous_user_text)
     if giuridica is not None:
         return _structured_query_stream(giuridica)

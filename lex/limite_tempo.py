@@ -36,7 +36,7 @@ _ATTESA = float(os.environ.get("LEX_ATTESA_POSTO", "20"))
 _UTENTI: dict[str, int] = {}
 _BLOCCO_UTENTI = threading.Condition()
 
-MESSAGGIO_TEMPO = ("**Lex non ha completato la risposta entro {secondi} secondi.**\n- Il server è sotto carico o un archivio "
+MESSAGGIO_TEMPO = ("**Lex non ha completato la risposta entro {secondi} secondi.**\n- Il sistema è sotto carico o un archivio "
                    "consultato non risponde. La richiesta è stata interrotta per non bloccare l'applicazione: riprova fra "
                    "qualche minuto. Nessun atto è stato salvato, firmato o inviato.")
 MESSAGGIO_PIENO = ("**Lex è occupato da altre richieste.**\n- Riprova fra qualche istante. Nessun atto è stato salvato, firmato "

@@ -62,6 +62,9 @@
       .replace(/\bbackend\b/gi, 'controlli operativi')
       .replace(/\bfrontend\b/gi, 'pagina')
       .replace(/\bserver-side\b/gi, 'lato applicazione')
+      // Collaudo chat 07/12/2026: «Il server» diventava «Il ambiente». Articoli e preposizioni come in displayText.ts.
+      .replace(/\b(il|lo)\s+server\b/gi, function (_m, art) { return art[0] === art[0].toUpperCase() ? "L'ambiente" : "l'ambiente"; })
+      .replace(/\b(da|a|de|ne|su)l\s+server\b/gi, function (_m, prep) { return prep + "ll'ambiente"; })
       .replace(/\bserver\b/gi, 'ambiente')
       .replace(/\bjson_api\b/gi, 'azioni protette')
       .replace(/\bpayload\b/gi, 'dati')

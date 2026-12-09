@@ -1,0 +1,298 @@
+name: Prepara oggetti Git del rilascio letture 2.490.41
+
+# Crea soltanto oggetti Git non referenziati e ricevute. La promozione di main
+# resta al chiamante; CI e deploy ordinari partiranno da quella promozione.
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/prepare-reading-release-249041.yml]
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: prepare-reading-release-249041
+  cancel-in-progress: false
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+
+jobs:
+  prepare:
+    name: Prepara commit senza aggiornare riferimenti
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+          persist-credentials: false
+
+      - name: Verifica payload e installer e prepara oggetti Git
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64
+          import hashlib
+          import io
+          import json
+          import os
+          import subprocess
+          import time
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          import zipfile
+          import zlib
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          REPO = "antmm2605/IUSENTRA"
+          BASELINE = "b42edc2906a64fb296d7d3ebff3283cbc9988c73"
+          PARENT = "165b8eeef49c48eadfba322cef7fe23358c4b6db"
+          PARENT_TREE = "2375e05eeadbf245d0f38b10a1343d4904138af5"
+          EXPECTED_TREE = "acd2cbc5941021460a16dc3d101bdb134f65b6d0"
+          PATCH_SHA = "74779a09166e625aa5fb5b9c29266d50e24779a5211bdea46d9ceef279032eec"
+          PARTS = (
+              ("ad3ef7d8573bf1c7bc720882791bcf24d2ceb505", 24576),
+              ("bb6ebdbeb51aa24280fdd797ac20c3c194934e64", 24576),
+              ("09f11cfd80a9be93b9d806ade73bbba7bfc8aed1", 24576),
+              ("eecc62236e6b77ff39e34b25617f066491d59df0", 24576),
+              ("a2eafc58cafd8fadd89fc7dd760e5825a5f81087", 24576),
+              ("edb965e0c5b1a261861a99c32c28504975dae6b1", 392),
+          )
+          ARTIFACT_ID, WINDOWS_RUN = 16303810295, 48339031108
+          WINDOWS_SHA = "b9f25eebc07c038053f5a9d15b36bdf31fa7f2bc"
+          ZIP_SHA = "80491cfd6d258fd21f7ce958b940c674abcc9af73eba20a7ca5ce87e98fabec1"
+          WINDOWS_MANIFEST_SHA = "d897870b924cbf2531a2e5ee17d8b58038493874a4b3c5b98bcd248fbf9965e2"
+          XML_SHA = "338b8179eb86cec2965cad094db9fc3f2c9832e0d80a558c346b9ea81a482b4a"
+          EXE_SHA = "c0969c8bfb7048b37c4d13026d6bf437dcb3951f7c35070361be358e0809e291"
+          SELF = ".github/workflows/prepare-reading-release-249041.yml"
+          DIAGNOSIS = ".github/workflows/diagnose-hetzner-capacity-20261209.yml"
+          OUTPUT = Path("artifacts/prepared-reading-release")
+          OUTPUT.mkdir(parents=True, exist_ok=True)
+          receipt = {"status": "started", "source_baseline": BASELINE,
+              "parent_before_preparer": PARENT, "preparer_commit": os.environ["GITHUB_SHA"],
+              "expected_tree": EXPECTED_TREE, "patch_sha256": PATCH_SHA,
+              "run_id": os.environ["GITHUB_RUN_ID"], "attempt": os.environ["GITHUB_RUN_ATTEMPT"],
+              "started_at": datetime.now(timezone.utc).isoformat(),
+              "ref_updated": False, "ci_dispatched": False, "deploy_dispatched": False}
+
+          class PreparationError(RuntimeError):
+              pass
+
+          def require(condition, code):
+              if not condition:
+                  raise PreparationError(code)
+
+          def save(name, value):
+              (OUTPUT / name).write_text(json.dumps(value, indent=2, sort_keys=True) + "\n")
+
+          def git(*args, data=None):
+              result = subprocess.run(["git", *args], input=data, capture_output=True, timeout=60)
+              require(result.returncode == 0, "git_operation_failed:" + args[0])
+              return result.stdout
+
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, request, fp, code, message, headers, new_url):
+                  return None
+
+          api_opener = urllib.request.build_opener(NoRedirect())
+
+          def api(path, payload=None, *, redirect=False):
+              method = "GET" if payload is None else "POST"
+              require(payload is None or path in ("/git/blobs", "/git/trees", "/git/commits"),
+                      "git_mutation_outside_object_database")
+              body = None if payload is None else json.dumps(payload).encode()
+              for attempt in range(4):
+                  request = urllib.request.Request("https://api.github.com/repos/" + REPO + path,
+                      data=body, method=method, headers={"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
+                      "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",
+                      "Content-Type": "application/json", "User-Agent": "iusentra-release-preparer"})
+                  try:
+                      with api_opener.open(request, timeout=40) as response:
+                          return json.load(response)
+                  except urllib.error.HTTPError as error:
+                      if redirect and error.code == 302:
+                          return error.headers["Location"]
+                      if not (500 <= error.code < 600 and attempt < 3):
+                          raise PreparationError("github_api_http_" + str(error.code) + ":" + path) from None
+                  except (urllib.error.URLError, TimeoutError, OSError):
+                      if attempt == 3:
+                          raise PreparationError("github_api_transport_error:" + path) from None
+                  time.sleep(2 ** attempt)
+              raise PreparationError("github_api_retry_exhausted")
+
+          def download_archive():
+              location = api("/actions/artifacts/" + str(ARTIFACT_ID) + "/zip", redirect=True)
+              parsed = urllib.parse.urlsplit(location)
+              require(parsed.scheme == "https" and parsed.hostname and not parsed.username and not parsed.password,
+                      "artifact_redirect_invalid")
+              # Il token e gli header API non sono mai passati all'URL firmato.
+              for attempt in range(4):
+                  try:
+                      with urllib.request.urlopen(location, timeout=40) as response:
+                          raw = response.read(2 * 1024 * 1024)
+                      require(len(raw) == 709551 and hashlib.sha256(raw).hexdigest() == ZIP_SHA,
+                              "artifact_zip_hash_mismatch")
+                      return raw
+                  except urllib.error.HTTPError as error:
+                      if not (500 <= error.code < 600 and attempt < 3):
+                          raise PreparationError("artifact_download_http_" + str(error.code)) from None
+                  except (urllib.error.URLError, TimeoutError, OSError):
+                      if attempt == 3:
+                          raise PreparationError("artifact_download_transport_error") from None
+                  time.sleep(2 ** attempt)
+              raise PreparationError("artifact_download_retry_exhausted")
+
+          try:
+              head = os.environ["GITHUB_SHA"]
+              require(os.environ["GITHUB_REPOSITORY"] == REPO and os.environ["GITHUB_REF"] == "refs/heads/main",
+                      "repository_or_branch_mismatch")
+              require(git("rev-parse", "HEAD").decode().strip() == head, "checkout_sha_mismatch")
+              require(git("rev-list", "--parents", "-n", "1", head).decode().split() == [head, PARENT],
+                      "preparer_parent_mismatch")
+              require(git("rev-parse", PARENT + "^{tree}").decode().strip() == PARENT_TREE, "parent_tree_mismatch")
+              require(git("diff-tree", "--no-commit-id", "--name-status", "-r", PARENT, head).decode().strip()
+                      == "A\t" + SELF, "preparer_changed_other_files")
+              require(api("/git/ref/heads/main")["object"]["sha"] == head, "main_advanced_before_preparation")
+              require(api("/git/commits/" + BASELINE)["tree"]["sha"] == "21dd833e6bde616ac427b2423641175d239e69f7",
+                      "source_baseline_tree_mismatch")
+
+              chunks = []
+              for sha, length in PARTS:
+                  blob = api("/git/blobs/" + sha)
+                  require(blob["sha"] == sha and blob["encoding"] == "base64", "payload_blob_metadata_mismatch")
+                  raw = base64.b64decode("".join(blob["content"].splitlines()), validate=True)
+                  require(len(raw) == length and git("hash-object", "--stdin", data=raw).decode().strip() == sha,
+                          "payload_blob_hash_mismatch")
+                  raw.decode("ascii")
+                  chunks.append(raw)
+              encoded = b"".join(chunks)
+              require(len(encoded) == 123272, "payload_length_mismatch")
+              inflater = zlib.decompressobj()
+              patch = inflater.decompress(base64.b64decode(encoded, validate=True), 381443)
+              require(inflater.eof and not inflater.unused_data and not inflater.unconsumed_tail
+                      and len(patch) == 381442 and hashlib.sha256(patch).hexdigest() == PATCH_SHA,
+                      "patch_hash_or_size_mismatch")
+              git("apply", "--index", "--whitespace=nowarn", "-", data=patch)
+
+              artifact = api("/actions/artifacts/" + str(ARTIFACT_ID))
+              run = api("/actions/runs/" + str(WINDOWS_RUN))
+              require(artifact["id"] == ARTIFACT_ID and not artifact["expired"]
+                      and artifact["workflow_run"]["id"] == WINDOWS_RUN
+                      and artifact["workflow_run"]["head_sha"] == WINDOWS_SHA, "artifact_provenance_mismatch")
+              require(run["id"] == WINDOWS_RUN and run["head_sha"] == WINDOWS_SHA
+                      and run["status"] == "completed" and run["conclusion"] == "success"
+                      and run["run_attempt"] == 1, "windows_run_not_verified")
+              require(artifact.get("digest") in (None, "sha256:" + ZIP_SHA), "artifact_digest_mismatch")
+              archive_bytes = download_archive()
+              with zipfile.ZipFile(io.BytesIO(archive_bytes)) as archive:
+                  require(len(archive.namelist()) == len(set(archive.namelist())), "duplicate_archive_entry")
+                  proof_raw, xml_raw = archive.read("manifest.json"), archive.read("tests.xml")
+                  require(hashlib.sha256(proof_raw).hexdigest() == WINDOWS_MANIFEST_SHA
+                          and hashlib.sha256(xml_raw).hexdigest() == XML_SHA, "windows_proof_hash_mismatch")
+                  proof = json.loads(proof_raw)
+                  require(proof["status"] == "verified" and proof["source_commit"] == BASELINE
+                          and proof["workflow_commit"] == WINDOWS_SHA and proof["run_id"] == str(WINDOWS_RUN)
+                          and proof["version"] == "1.6.141", "windows_manifest_mismatch")
+                  suites = list(ET.fromstring(xml_raw).iter("testsuite"))
+                  counts = {key: sum(int(s.get(key, 0)) for s in suites)
+                            for key in ("tests", "errors", "failures", "skipped")}
+                  require(counts == {"tests": 80, "errors": 0, "failures": 0, "skipped": 0}, "windows_tests_not_green")
+                  exe_paths = []
+                  for name in ("SetupLocalSigner-1.6.141.exe", "SetupLocalSigner.exe"):
+                      exe = archive.read(name)
+                      require(len(exe) == 434176 and exe[:2] == b"MZ"
+                              and hashlib.sha256(exe).hexdigest() == EXE_SHA, "windows_exe_hash_mismatch")
+                      path = Path("tools/dist") / name
+                      path.write_bytes(exe)
+                      exe_paths.append(str(path))
+                  git("add", "--", *exe_paths)
+                  (OUTPUT / "windows-tests.xml").write_bytes(xml_raw)
+                  (OUTPUT / "windows-build-manifest.json").write_bytes(proof_raw)
+              git("rm", "--", SELF, DIAGNOSIS)
+              tree = git("write-tree").decode().strip()
+              require(tree == EXPECTED_TREE, "prepared_tree_mismatch")
+              base_tree = git("rev-parse", "HEAD^{tree}").decode().strip()
+              changes = git("diff", "--cached", "--name-status", "--no-renames", "-z", "HEAD").decode().split("\0")[:-1]
+              require(len(changes) % 2 == 0, "index_changes_invalid")
+              elements, files, deletions = [], [], []
+              for status, path in zip(changes[::2], changes[1::2]):
+                  require(status in ("A", "M", "D"), "unsupported_index_change")
+                  if status == "D":
+                      require(path in (SELF, DIAGNOSIS), "unexpected_deleted_path")
+                      elements.append({"path": path, "mode": "100644", "type": "blob", "sha": None})
+                      deletions.append(path)
+                      continue
+                  entry = git("ls-files", "--stage", "--", path).decode().strip().split("\t", 1)
+                  mode, sha, stage = entry[0].split()
+                  require(entry[1] == path and stage == "0" and mode in ("100644", "100755"), "index_entry_invalid")
+                  raw = git("cat-file", "blob", sha)
+                  files.append({"path": path, "mode": mode, "sha": sha, "bytes": len(raw),
+                                "sha256": hashlib.sha256(raw).hexdigest()})
+                  elements.append({"path": path, "mode": mode, "type": "blob", "sha": sha})
+              require(len(files) == 59 and set(deletions) == {SELF, DIAGNOSIS}, "prepared_file_inventory_mismatch")
+              (OUTPUT / "diff-stat.txt").write_bytes(git("diff", "--cached", "--stat", "HEAD"))
+              save("index-manifest.json", {"expected_tree": EXPECTED_TREE, "files": files, "deleted": deletions})
+              save("payload-manifest.json", {"source_baseline": BASELINE, "patch_sha256": PATCH_SHA,
+                  "patch_bytes": len(patch), "parts": [{"sha": sha, "bytes": length} for sha, length in PARTS],
+                  "windows_artifact_id": ARTIFACT_ID, "windows_run_id": WINDOWS_RUN,
+                  "zip_sha256": ZIP_SHA, "xml_sha256": XML_SHA, "exe_sha256": EXE_SHA, "windows_tests": counts})
+              tree_request = {"base_tree": base_tree, "tree": elements}
+              save("tree-request.json", tree_request)
+              identity = {"name": "github-actions[bot]", "email": "41898282+github-actions[bot]@users.noreply.github.com",
+                          "date": datetime.now(timezone.utc).isoformat()}
+              commit_request = {"message": "Corregge letture incrementali e completa gli artefatti del rilascio 2.490.41",
+                  "tree": EXPECTED_TREE, "parents": [head], "author": identity, "committer": identity}
+              save("commit-request.json", commit_request)
+              receipt.update(status="verified_locally", tree=tree, base_tree=base_tree,
+                             file_count=len(files), deleted=deletions)
+              save("prepared-commit.json", receipt)
+              require(api("/git/ref/heads/main")["object"]["sha"] == head, "main_advanced_before_git_objects")
+              uploaded = []
+              seen = set()
+              save("blobs-created.json", uploaded)
+              for item in files:
+                  if item["sha"] not in seen:
+                      raw = git("cat-file", "blob", item["sha"])
+                      created = api("/git/blobs", {"content": base64.b64encode(raw).decode("ascii"), "encoding": "base64"})
+                      require(created["sha"] == item["sha"], "created_blob_hash_mismatch")
+                      seen.add(item["sha"])
+                  uploaded.append({"path": item["path"], "sha": item["sha"]})
+                  save("blobs-created.json", uploaded)
+                  print(item["path"], item["sha"], flush=True)
+              receipt["status"] = "blobs_created"
+              save("prepared-commit.json", receipt)
+              created_tree = api("/git/trees", tree_request)
+              require(created_tree["sha"] == EXPECTED_TREE, "remote_tree_mismatch")
+              receipt["status"] = "tree_created"
+              save("prepared-commit.json", receipt)
+              require(api("/git/ref/heads/main")["object"]["sha"] == head, "main_advanced_before_unreferenced_commit")
+              commit = api("/git/commits", commit_request)
+              require(commit["tree"]["sha"] == EXPECTED_TREE and [p["sha"] for p in commit["parents"]] == [head],
+                      "prepared_commit_metadata_mismatch")
+              receipt.update(status="prepared_unreferenced", commit=commit["sha"],
+                             finished_at=datetime.now(timezone.utc).isoformat())
+              save("prepared-commit.json", receipt)
+              print("prepared-commit.json", commit["sha"], flush=True)
+          except Exception as error:
+              receipt["error"] = str(error) if isinstance(error, PreparationError) else type(error).__name__
+              receipt["finished_at"] = datetime.now(timezone.utc).isoformat()
+              save("prepared-commit.json", receipt)
+              raise RuntimeError("Preparazione interrotta; ricevute e piano GitDB nell'artefatto") from None
+          PY
+
+      - name: Conserva ricevute e piano senza promuovere main
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: prepared-reading-release-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifacts/prepared-reading-release/
+          if-no-files-found: error
+          retention-days: 7

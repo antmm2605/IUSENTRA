@@ -1,9 +1,12 @@
 """Transazioni brevi e prenotazioni contestuali del registro."""
 from contextlib import contextmanager
 from contextvars import ContextVar
-import hashlib
+import secrets
 import threading
 from pathlib import Path
+
+from cryptography.hazmat.primitives.ciphers import algorithms
+from cryptography.hazmat.primitives.cmac import CMAC
 
 from .controller_modello import EventoLettura, FonteSuperata, PrenotazionePersa
 from .modello import impronta_oggetto
@@ -12,6 +15,10 @@ from .lettori import applicabile_lettore
 _TRANSAZIONE = ContextVar("letture_transazione", default=None)
 _EVENTO = ContextVar("letture_evento", default=None)
 _FONTE = ContextVar("letture_fonte", default=None)
+# L'identità serve soltanto ai contesti di questo processo, mai alla persistenza.
+# Il MAC AES-256 con chiave casuale evita un'impronta deterministica delle
+# credenziali nel DSN, senza cambiare l'identità di istanze equivalenti.
+_CHIAVE_IDENTITA = secrets.token_bytes(32)
 
 
 class ConnessioneControllata:
@@ -58,8 +65,12 @@ class ConnessionePrestita:
 
 
 def identita(registro):
-    source = (hashlib.sha256(registro.postgres_dsn.encode()).hexdigest()
-              if registro.backend_kind == "postgres" else str(Path(registro.db_path).resolve()))
+    if registro.backend_kind == "postgres":
+        mac = CMAC(algorithms.AES256(_CHIAVE_IDENTITA))
+        mac.update(registro.postgres_dsn.encode())
+        source = mac.finalize().hex()
+    else:
+        source = str(Path(registro.db_path).resolve())
     return registro.backend_kind, source, threading.get_ident()
 
 

@@ -273,3 +273,58 @@ def test_revisione_storica_preservata_ma_non_consegnata_come_corrente(registry):
     history = r.fatti_oggetto(TENANT, "documento", old.oggetto_id, fascicolo_id=CASE)
     assert len(history) == 2
     assert next(f for f in history if f.id == first.id).verifica == "corretta"
+
+
+def test_identita_postgres_stabile_nel_processo_ma_non_riutilizzabile_tra_processi():
+    import json
+    import subprocess
+    import sys
+
+    script = """
+import json
+from types import SimpleNamespace
+from pct.registro_letture.pubblicazione import identita
+dsn = 'host=localhost dbname=sintetico user=lettore password=synthetic-only-A'
+def registro():
+    return SimpleNamespace(backend_kind='postgres', postgres_dsn=dsn)
+print(json.dumps([identita(registro())[1], identita(registro())[1]]))
+"""
+    first, second = [json.loads(subprocess.check_output(
+        [sys.executable, "-c", script], text=True, timeout=15,
+    )) for _ in range(2)]
+    assert first[0] == first[1]
+    assert second[0] == second[1]
+    assert first[0] != second[0]
+    assert "synthetic-only-A" not in repr((first, second))
+
+
+def test_identita_postgres_isola_credenziali_opzioni_thread_e_contesti():
+    from concurrent.futures import ThreadPoolExecutor
+    from contextvars import copy_context
+    from types import SimpleNamespace
+
+    from pct.registro_letture import pubblicazione
+    from pct.registro_letture.controller_modello import Prenotazione
+
+    dsn = "host=localhost dbname=sintetico user=lettore password=synthetic-only-A"
+    def registro(value):
+        return SimpleNamespace(backend_kind="postgres", postgres_dsn=value)
+    owner, same = registro(dsn), registro(dsn)
+    others = [registro(dsn.replace("synthetic-only-A", "synthetic-only-B")),
+              registro(dsn.replace("user=lettore", "user=collaboratore")),
+              registro(dsn + " options='-c search_path=altro_studio'")]
+    claim = Prenotazione(TENANT, CASE, "documento", "d1", "a" * 64, READER, "token")
+    with pubblicazione.evento_in_corso(owner, TENANT, CASE, "worker", 1) as event:
+        with pubblicazione.lettura_in_corso(owner, claim):
+            assert pubblicazione.evento_corrente(same) == event
+            assert pubblicazione.fonte_corrente(same) == claim
+            for other in others:
+                assert pubblicazione.evento_corrente(other) is None
+                assert pubblicazione.fonte_corrente(other) is None
+            copied = copy_context()
+            def other_thread():
+                return (pubblicazione.evento_corrente(same), pubblicazione.fonte_corrente(same))
+            with ThreadPoolExecutor(max_workers=1) as pool:
+                assert pool.submit(copied.run, other_thread).result(timeout=10) == (None, None)
+    assert pubblicazione.evento_corrente(owner) is None
+    assert pubblicazione.fonte_corrente(owner) is None

@@ -155,6 +155,30 @@ jobs:
                          r"postgres|redis|portainer|traefik|nginx|caddy|ollama)(?:[-_][0-9a-f]+)*")
               return value if re.fullmatch(pattern, value) else None
 
+          def directory_usage():
+              # Solo byte aggregati: nessun nome privato o contenuto di file entra nel rapporto.
+              roots = ("/opt/iusentra", "/var/cache", "/tmp")
+              public_paths = set(roots) | {"/opt/iusentra/" + name for name in
+                  ("repo", "data", "backups", "import", "tmp-backup-snapshot")} | {
+                  "/opt/iusentra/data/backup", "/opt/iusentra/data/tenants",
+                  "/opt/iusentra/data/ollama", "/opt/iusentra/data/intelligence",
+                  "/var/cache/apt"}
+              result = subprocess.run(["du", "-x", "--max-depth=2", "--block-size=1", "--null", *roots],
+                  check=True, capture_output=True, timeout=max(1, min(60, 110 - (time.monotonic() - START))))
+              rows = []
+              for record in result.stdout.split(b"\0"):
+                  if not record:
+                      continue
+                  size, path = record.split(b"\t", 1)
+                  require(size.isdigit() and any(path == root.encode() or path.startswith(root.encode() + b"/") for root in roots))
+                  require(len(rows) < 1024)
+                  label = path.decode("utf-8", errors="replace")
+                  append(rows, {"path": label if label in public_paths else None,
+                      "path_sha256": hashlib.sha256(path).hexdigest(), "allocated_bytes": int(size)})
+              return {"rows": rows, "complete": True, "recursive_metadata_only": True,
+                      "same_filesystem_only": True, "symlinks_followed": False,
+                      "private_paths_hashed": True, "deletion_authorized": False}
+
           def docker_inventory():
               context = command(["docker", "context", "show"])
               require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,127}", context))
@@ -385,7 +409,7 @@ jobs:
                               row["content_address_sha256"] = next((part for part in reversed(parts) if re.fullmatch(r"[0-9a-f]{64}", part)), None)
                               row["content_address_verified"] = False
                               append(output["technical_objects"], row)
-                          elif is_database or kind == "archive":
+                          elif role == "structured" or is_database or kind == "archive":
                               append(output["backup_files"], row)
                           if entry.name in {"manifest.json", "preservation-index.json"}:
                               try:
@@ -426,6 +450,7 @@ jobs:
               capture("docker", docker_inventory)
               for role, path in ROOTS.items():
                   capture("backups_" + role, lambda role=role, path=path: backup_inventory(role, path))
+              capture("directory_usage", directory_usage)
           except Exception as exc:
               error("observation_budget", exc)
           finally:

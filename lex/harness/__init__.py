@@ -306,7 +306,7 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
         analisi.rimedio = ""
         analisi.dubbi.append("Per indicare un rimedio servono fatti sufficienti e una base normativa verificata.")
     _vigenza_alla_data_dei_fatti(analisi, f, esito)
-    analisi.giurisprudenza = _giurisprudenza(c, analisi)
+    analisi.giurisprudenza = _giurisprudenza(c, analisi, domanda)
     testo = componi(c.tipo, analisi, esito, domanda)
     verifica_citazioni(testo, esito)
     if esito.citazioni_non_verificate:
@@ -388,8 +388,9 @@ def _scheda_istituto(regola: str) -> dict[str, Any] | None:
         return None
 
 
-def _giurisprudenza(c: Comprensione, a):
-    """Fase 5: pronunce negli archivi (Cassazione SentenzeWeb e archivio dello studio) per le norme della conclusione."""
+def _giurisprudenza(c: Comprensione, a, domanda: str = ""):
+    """Fase 5: pronunce negli archivi (Cassazione SentenzeWeb e archivio dello studio) per le norme della conclusione,
+    ordinate per pertinenza al tema della domanda (giurisprudenza.per_norme)."""
     import os
 
     if os.environ.get("LEX_HARNESS_GIURISPRUDENZA", "1") == "0" or c.tipo not in {"parere", "redazione"}:
@@ -403,7 +404,7 @@ def _giurisprudenza(c: Comprensione, a):
     # con il suo tempo massimo, solo se la norma non è nell'indice precalcolato.
     from .giurisprudenza import per_norme
 
-    esito = per_norme(chiavi)
+    esito = per_norme(chiavi, tema=domanda)
     if esito is not None:
         return esito
     domanda = " ".join(NORME[k].citazione for k in chiavi)

@@ -48,6 +48,9 @@ class Pronuncia:
     data: str = ""
     url: str = ""
     massima: str = ""
+    link: str = ""        # pagina leggibile nel lettore di IUSENTRA (mai la risposta JSON del motore Italgiure)
+    brano: str = ""       # il passo della sentenza che cita la norma: serve a ordinare per pertinenza al tema
+    pertinenza: int = 0
 
     @property
     def estremi(self) -> str:
@@ -61,17 +64,44 @@ class EsitoGiurisprudenza:
     pronunce: list[Pronuncia] = field(default_factory=list)
     archivi: list[str] = field(default_factory=list)
     errori: list[str] = field(default_factory=list)
+    righe: list[dict[str, Any]] = field(default_factory=list, repr=False)   # righe grezze (solo per il precalcolo)
+    tema: str = ""                      # il tema della domanda usato per ordinare (vuoto: nessun tema riconosciuto)
+    ricerca: str = ""                   # collegamento alla ricerca completa nell'archivio delle sentenze
 
     def to_dict(self) -> dict[str, Any]:
-        return {"stato": self.stato, "archivi": self.archivi, "errori": self.errori,
-                "pronunce": [dict(vars(p), estremi=p.estremi) for p in self.pronunce]}
+        return {"stato": self.stato, "archivi": self.archivi, "errori": self.errori, "tema": self.tema,
+                "ricerca": self.ricerca,
+                "pronunce": [dict(vars(p), estremi=p.estremi, collegamento=collegamento_leggibile(p))
+                             for p in self.pronunce]}
+
+
+def _url_leggibile(url: str) -> str:
+    """L'URL ufficiale solo se è una pagina da leggere: la risposta JSON del motore Italgiure («select?…wt=json») no."""
+    u = str(url or "")
+    return "" if ("wt=json" in u or "/select?" in u or "sn.solr" in u) else u
+
+
+def lettore_interno(archivio: str, ident: Any) -> str:
+    """La pagina leggibile della sentenza nel lettore di IUSENTRA (stesso lettore della ricerca giuridica)."""
+    if ident in (None, ""):
+        return ""
+    if "SentenzeWeb" in archivio:
+        return f"/giurisprudenza/?sentenzeweb={ident}"
+    if archivio.startswith("archivio dello studio"):
+        return f"/giurisprudenza/{ident}"
+    return ""
+
+
+def collegamento_leggibile(p: Pronuncia) -> str:
+    return p.link or _url_leggibile(p.url)
 
 
 def _riga(archivio: str, r: dict[str, Any]) -> Pronuncia:
     return Pronuncia(archivio, str(r.get("organo_giudicante") or ""), str(r.get("sezione") or ""),
                      str(r.get("numero_sentenza") or ""), str(r.get("anno_sentenza") or ""), str(r.get("data_deposito") or ""),
-                     str(r.get("url_pagina_ufficiale") or r.get("url_pdf_ufficiale") or ""),
-                     " ".join(str(r.get("massima_ufficiale") or r.get("principio_sintetico") or "").split())[:400])
+                     _url_leggibile(str(r.get("url_pagina_ufficiale") or r.get("url_html_ufficiale") or r.get("url_pdf_ufficiale") or "")),
+                     " ".join(str(r.get("massima_ufficiale") or r.get("principio_sintetico") or "").split())[:400],
+                     lettore_interno(archivio, r.get("id")))
 
 
 def archivi() -> list[tuple[str, Any]]:
@@ -95,7 +125,8 @@ def archivi() -> list[tuple[str, Any]]:
 
 
 def cerca(domanda: str, *, limite: int = 3, secondi: float | None = None,
-          sorgenti: Callable[[], list[tuple[str, Any]]] | None = None, utente: str = "") -> EsitoGiurisprudenza:
+          sorgenti: Callable[[], list[tuple[str, Any]]] | None = None, utente: str = "",
+          grezze: bool = False) -> EsitoGiurisprudenza:
     """Pronunce per la domanda (testo o estremi «9449/2016») in tutti gli archivi, entro un tempo massimo."""
     secondi = float(os.environ.get("LEX_HARNESS_GIURISPRUDENZA_SECONDI", "6")) if secondi is None else secondi
     elenco = (sorgenti or archivi)()
@@ -121,7 +152,10 @@ def cerca(domanda: str, *, limite: int = 3, secondi: float | None = None,
             esito.errori.append(f"{nome}: archivio già occupato da altre ricerche, riprova fra poco")
     for nome, futuro in futuri.items():
         try:
-            esito.pronunce += [_riga(nome, r) for r in EsecutoreLimitato.attendi(futuro, secondi)]
+            righe = list(EsecutoreLimitato.attendi(futuro, secondi))
+            esito.pronunce += [_riga(nome, r) for r in righe]
+            if grezze:
+                esito.righe += righe
         except (_Scaduto, RicercaTroppoLunga):
             esito.errori.append(f"{nome}: nessuna risposta entro {secondi:.0f} s (archivio lento o disco saturo)")
         except Exception as exc:
@@ -144,37 +178,139 @@ def per_estremi(numero: str, anno: str, **kw) -> EsitoGiurisprudenza:
 
 def sezione(esito: EsitoGiurisprudenza) -> str:
     if not esito.pronunce:
+        if esito.tema and esito.stato.startswith("nessuna pronuncia pertinente"):
+            righe = ["**Giurisprudenza negli archivi di IUSENTRA**",
+                     f"- Fra le pronunce che citano la norma nessuna riguarda il tema «{esito.tema}»: non ne cito di "
+                     "estranee." if "non valutabile" not in esito.stato else
+                     "- Le pronunce dell'indice per questa norma non hanno il passo che la cita: non posso dire quali "
+                     f"riguardano il tema «{esito.tema}», quindi non le cito."]
+            if esito.ricerca:
+                righe.append(f"- Ricerca completa nell'archivio delle sentenze: {esito.ricerca}")
+            return "\n".join(righe)
         return ""
-    righe = ["**Giurisprudenza negli archivi di IUSENTRA** (estremi trovati; leggere la pronuncia prima di citarla)"]
+    titolo = ("**Giurisprudenza negli archivi di IUSENTRA** (pertinenti al tema «" + esito.tema + "»; leggere la "
+              "pronuncia prima di citarla)") if esito.tema else (
+        "**Giurisprudenza negli archivi di IUSENTRA** (estremi trovati; leggere la pronuncia prima di citarla)")
+    righe = [titolo]
     for p in esito.pronunce:
         # La massima resta nel registro: nel testo solo gli estremi, perché il controllo delle citazioni non può
-        # verificare le norme richiamate dentro una massima.
-        righe.append(f"- {p.estremi}" + (f" — {p.url}" if p.url else ""))
+        # verificare le norme richiamate dentro una massima. Il collegamento apre la pagina leggibile della sentenza.
+        link = collegamento_leggibile(p)
+        righe.append(f"- {p.estremi}" + (f" — {link}" if link else ""))
+    if esito.ricerca:
+        righe.append(f"- Altre pronunce sul tema: {esito.ricerca}")
     return "\n".join(righe)
 
 
-_PRECALCOLATE = __import__("pathlib").Path(__file__).with_name("dati") / "giurisprudenza_per_norma.json"
+_DATI = __import__("pathlib").Path(__file__).with_name("dati")
+_PRECALCOLATE = _DATI / "giurisprudenza_per_norma.json.gz"
+_PRECALCOLATE_VECCHIE = _DATI / "giurisprudenza_per_norma.json"
+
+
+@__import__("functools").lru_cache(maxsize=2)
+def _indice_da(percorso: str, mtime: float) -> dict[str, Any]:
+    import gzip
+    import json
+
+    p = __import__("pathlib").Path(percorso)
+    dati = p.read_bytes()
+    return json.loads((gzip.decompress(dati) if p.suffix == ".gz" else dati).decode("utf-8"))
 
 
 def _indice() -> dict[str, Any]:
-    import json
+    for p in (_PRECALCOLATE, _PRECALCOLATE_VECCHIE):
+        try:
+            return _indice_da(str(p), p.stat().st_mtime)
+        except (OSError, ValueError):
+            continue
+    return {}
 
-    try:
-        return json.loads(_PRECALCOLATE.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return {}
+
+# Parole che non dicono il tema: richiesta di giurisprudenza, organi, tempi, riferimenti alla norma.
+_NON_TEMA = frozenset("""giurisprudenza sentenza sentenze pronuncia pronunce ordinanza ordinanze cassazione corte sezioni
+unite sezione recente recenti ultima ultime orientamento orientamenti massima massime principio diritto caso tema
+articolo art artt comma codice civile penale procedura c.c c.p.c c.p c.p.p cod civ legge decreto d.lgs dlgs d.l l
+sul sulla sullo sui sugli sulle della dello degli delle del dei nel nella nei negli nelle con per tra fra che come
+quale quali quando dove cosa chi sono stato stata essere alla allo agli alle dal dalla dagli dalle una uno gli
+mi ci si vi ne non anche piu molto dopo prima ancora oggi ogni tutti tutte sua suo loro questo questa quello quella
+cerca cercami trova trovami dammi dimmi mostrami elenca indica spiega serve servono vorrei voglio devo posso
+cliente clienti assistito assistita fatto fatti risponde rispondere possiamo nostro nostra mio mia suoi sue
+""".split())
 
 
-def per_norme(chiavi: list[str]) -> EsitoGiurisprudenza | None:
+def _radice(parola: str) -> str:
+    """Radice per il confronto: sei lettere; le parole corte senza la vocale finale («danno» e «danni» → «dann»)."""
+    return parola[:-1] if len(parola) <= 6 else parola[:6]
+
+
+def parole_del_tema(domanda: str, *, escluse: str = "") -> list[str]:
+    """Le radici delle parole che dicono il tema della domanda, senza quelle della norma citata."""
+    from .norme import piano
+
+    via = {_radice(p) for p in re.findall(r"[a-z]+", piano(escluse))}
+    out = []
+    for p in re.findall(r"[a-z]+", piano(domanda)):
+        if len(p) < 4 or p in _NON_TEMA or _radice(p) in via:
+            continue
+        if _radice(p) not in out:
+            out.append(_radice(p))
+    return out
+
+
+def _pertinenza(p: Pronuncia, radici: list[str]) -> int:
+    from .norme import piano
+
+    testo = {_radice(w) for w in re.findall(r"[a-z]+", piano(" ".join((p.brano, p.massima))))}
+    return sum(1 for r in radici if r in testo)
+
+
+def per_norme(chiavi: list[str], *, tema: str = "", limite: int = 4) -> EsitoGiurisprudenza | None:
     """Pronunce precalcolate per norma (``scripts/lex_harness_giurisprudenza.py``): lettura istantanea, senza archivio.
+
+    Con un ``tema`` (la domanda dell'avvocato) i candidati si ordinano per pertinenza: contano le parole del tema che
+    compaiono nel passo della sentenza che cita la norma o nella massima. Una pronuncia che cita la norma ma parla
+    d'altro (art. 2051 c.c. citato in una causa di somministrazione) non si propone; se nessuna è pertinente lo si
+    dice, con il collegamento alla ricerca completa. Senza tema: le pronunce più recenti, come prima.
     None se nessuna delle norme è nell'indice."""
+    from urllib.parse import urlencode
+
+    from .norme import NORME
+
     indice = _indice()
     voci = indice.get("norme", {})
-    trovate = [Pronuncia(**p) for k in chiavi for p in voci.get(k, [])]
     if not any(k in voci for k in chiavi):
         return None
+    campi = set(Pronuncia.__dataclass_fields__)
+    trovate = [Pronuncia(**{c: v for c, v in p.items() if c in campi}) for k in chiavi for p in voci.get(k, [])]
     # Norme per cui nessuna pronuncia è stata trovata dopo la ricerca anche sulle fonti ufficiali: lo si dice, con
     # le fonti consultate e la data, invece di lasciare un elenco vuoto.
     note = [indice.get("senza_pronunce", {}).get(k, {}).get("esito", "") for k in chiavi] if not trovate else []
-    return EsitoGiurisprudenza(f"indice precalcolato del {indice.get('generato_il', '')}", trovate[:4],
-                               archivi=list(indice.get("archivi", [])), errori=[n for n in note if n])
+    stato = f"indice precalcolato del {indice.get('generato_il', '')}"
+    citazioni = " ".join(f"{NORME[k].citazione} {NORME[k].rubrica}" for k in chiavi if k in NORME)
+    radici = parole_del_tema(tema, escluse=citazioni) if tema else []
+    esito = EsitoGiurisprudenza(stato, archivi=list(indice.get("archivi", [])), errori=[n for n in note if n])
+    if not radici:
+        esito.pronunce = trovate[:limite]          # senza tema: l'ordine dell'indice, come prima
+        return esito
+    visti, uniche = set(), []
+    for p in trovate:
+        chiave = (p.organo, p.numero.lstrip("0"), p.anno)
+        if chiave in visti:
+            continue
+        visti.add(chiave)
+        p.pertinenza = _pertinenza(p, radici)
+        uniche.append(p)
+    # Con un tema di tre o più parole servono almeno due parole in comune: una sola («danni») non dice il tema.
+    soglia = 1 if len(radici) <= 2 else 2
+    pertinenti = sorted((p for p in uniche if p.pertinenza >= soglia), key=lambda p: (p.pertinenza, p.data), reverse=True)
+    from .norme import piano
+
+    esito.tema = " ".join(w for w in re.findall(r"[a-z]+", piano(tema)) if _radice(w) in radici and len(w) >= 4)[:80] or tema[:80]
+    citazione = NORME[chiavi[0]].citazione if chiavi and chiavi[0] in NORME else ""
+    esito.ricerca = "/giurisprudenza/?" + urlencode({"q": f"{citazione} {esito.tema}".strip()})
+    esito.pronunce = pertinenti[:limite]
+    if not esito.pronunce and trovate:
+        valutabili = any(p.brano or p.massima for p in uniche)
+        esito.stato = ("nessuna pronuncia pertinente al tema fra quelle che citano la norma" if valutabili else
+                       "nessuna pronuncia pertinente: pertinenza non valutabile senza il passo che cita la norma")
+    return esito

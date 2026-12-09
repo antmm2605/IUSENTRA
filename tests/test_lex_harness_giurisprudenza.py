@@ -69,3 +69,72 @@ def test_le_quattro_norme_senza_sentenze_ora_hanno_le_pronunce_verificate():
     assert {("Corte costituzionale", "", "146", "2025"), ("Corte costituzionale", "", "194", "2026")} <= estremi("cpc:473bis49")
     senza = per_norme(["dlgs206:135bis"])
     assert senza.pronunce == [] and "Nessuna pronuncia" in senza.errori[0] and "SentenzeWeb" in senza.errori[0]
+
+
+# ------------------------------------------------- pertinenza al tema e pagina leggibile (collaudo in chat 07/12/2026)
+def _indice_2051(tmp_path, monkeypatch):
+    import gzip
+    import json
+
+    import lex.harness.giurisprudenza as G
+
+    voci = [
+        {"archivio": "Cassazione (SentenzeWeb)", "organo": "Corte di Cassazione — civile", "sezione": "3", "numero": "28768",
+         "anno": "2026", "data": "2026-11-10", "url": "https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/"
+         "sn-collection/select?q=id%3Asnciv2026328768O&rows=1&wt=json", "massima": "", "link": "/giurisprudenza/?sentenzeweb=1",
+         "brano": "contratto di somministrazione di energia elettrica, il ricorrente richiama anche l'art. 2051 c.c."},
+        {"archivio": "Cassazione (SentenzeWeb)", "organo": "Corte di Cassazione — civile", "sezione": "3", "numero": "29634",
+         "anno": "2023", "data": "2023-10-25", "url": "", "massima": "", "link": "/giurisprudenza/?sentenzeweb=2",
+         "brano": "la responsabilità da cose in custodia ex art. 2051 c.c. è esclusa dal caso fortuito, anche per la "
+                  "condotta imprevedibile del danneggiato"},
+        {"archivio": "Cassazione (SentenzeWeb)", "organo": "Corte di Cassazione — civile", "sezione": "3", "numero": "12624",
+         "anno": "2024", "data": "2024-05-08", "url": "", "massima": "", "link": "/giurisprudenza/?sentenzeweb=3",
+         "brano": "responsabilità civile per danni cagionati da cose in custodia del condominio (art. 2051 c.c.)"},
+    ]
+    f = tmp_path / "g.json.gz"
+    f.write_bytes(gzip.compress(json.dumps({"generato_il": "09/12/2026", "archivi": ["Cassazione (SentenzeWeb)"],
+                                            "norme": {"cc:2051": voci}}).encode("utf-8")))
+    monkeypatch.setattr(G, "_PRECALCOLATE", f)
+    return G
+
+
+def test_pronunce_ordinate_per_pertinenza_al_tema(tmp_path, monkeypatch):
+    G = _indice_2051(tmp_path, monkeypatch)
+    e = G.per_norme(["cc:2051"], tema="Giurisprudenza recente della Cassazione sul caso fortuito nella responsabilità "
+                                       "da cose in custodia")
+    numeri = [p.numero for p in e.pronunce]
+    assert numeri[0] == "29634" and "28768" not in numeri      # la somministrazione cita l'articolo ma è fuori tema
+    blocco = G.sezione(e)
+    assert "/giurisprudenza/?sentenzeweb=2" in blocco and "wt=json" not in blocco
+    assert "/giurisprudenza/?q=" in blocco                      # ricerca completa sul tema
+
+
+def test_nessuna_pronuncia_pertinente_lo_dice_senza_citarne_di_estranee(tmp_path, monkeypatch):
+    G = _indice_2051(tmp_path, monkeypatch)
+    e = G.per_norme(["cc:2051"], tema="danni da animali selvatici sulla strada provinciale")
+    assert e.pronunce == [] and e.stato.startswith("nessuna pronuncia pertinente")
+    blocco = G.sezione(e)
+    assert "nessuna riguarda il tema" in blocco and "28768" not in blocco
+
+
+def test_mai_il_json_grezzo_di_italgiure():
+    from lex.harness.giurisprudenza import Pronuncia, collegamento_leggibile
+
+    grezzo = Pronuncia("Cassazione (SentenzeWeb)", "Corte di Cassazione — civile", "3", "1", "2026",
+                       url="https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Ax&wt=json")
+    assert collegamento_leggibile(grezzo) == ""
+    grezzo.link = "/giurisprudenza/?sentenzeweb=7"
+    assert collegamento_leggibile(grezzo) == "/giurisprudenza/?sentenzeweb=7"
+
+
+def test_passo_che_cita_l_articolo():
+    import importlib.util
+    from pathlib import Path
+
+    spec = importlib.util.spec_from_file_location("lhg", Path(__file__).resolve().parents[1] / "scripts" / "lex_harness_giurisprudenza.py")
+    modulo = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(modulo)
+    testo = "Premesso che. " * 40 + "La Corte ritiene che l'art. 2051 c.c. imponga al custode la prova del caso fortuito."
+    brano = modulo.brano_che_cita(testo, "art. 2051 c.c.")
+    assert "2051" in brano and "caso fortuito" in brano
+    assert modulo.brano_che_cita("nessuna citazione qui", "art. 2051 c.c.") == ""

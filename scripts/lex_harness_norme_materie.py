@@ -1,6 +1,12 @@
 """Istantanea delle norme delle fattispecie per materia dalla biblioteca di consultazione (testo vigente Normattiva).
 
 Uso: python scripts/lex_harness_norme_materie.py <codici_leggi.sqlite>
+     python scripts/lex_harness_norme_materie.py <codici_leggi.sqlite> --solo chiave,chiave   (aggiunge o aggiorna solo
+                                                  quelle voci nell'istantanea esistente, senza rileggere le altre)
+
+I testi ufficiali dell'Unione che la biblioteca non contiene (trattati, regolamento di procedura del Tribunale) stanno in
+``lex/harness/dati/testi_ufficiali_ue.json``, scaricati dall'Ufficio delle pubblicazioni dell'Unione con indirizzo, data
+di consultazione e impronta: entrano nell'istantanea con la loro fonte, senza passare dalla biblioteca.
 
 Per ogni voce di ``lex/harness/norme_materie.py`` legge, in sola lettura, l'edizione più recente dell'atto (prima le
 edizioni «VIGENTE_AL:<data>» acquisite con ``scripts/biblioteca_vigente.py aggiorna``, poi quella con più articoli) e
@@ -45,6 +51,8 @@ _FONTI_NON_NORMATTIVA = {
 def _url(urn: str, numero: str) -> str:
     if urn in _FONTI_NON_NORMATTIVA:
         return _FONTI_NON_NORMATTIVA[urn]
+    if urn == "unione.europea:regolamento:2006-12-12;1896":
+        return "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32006R1896"
     if urn.startswith("unione"):
         return ""
     return f"https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:{urn}~art{numero}"
@@ -59,8 +67,27 @@ def main() -> int:
     norme, mancanti = {}, {}
     anteriori_file = Path(__file__).resolve().parents[1] / "lex" / "harness" / "dati" / "testi_anteriori_materie.json"
     anteriori = json.loads(anteriori_file.read_text(encoding="utf-8"))["norme"] if anteriori_file.is_file() else {}
+    ue_file = anteriori_file.with_name("testi_ufficiali_ue.json")
+    ufficiali_ue = json.loads(ue_file.read_text(encoding="utf-8"))["norme"] if ue_file.is_file() else {}
+    solo = set(sys.argv[sys.argv.index("--solo") + 1].split(",")) if "--solo" in sys.argv else set()
+    if solo:
+        precedente = json.loads(ISTANTANEA_MATERIE.read_text(encoding="utf-8"))
+        norme, mancanti = dict(precedente.get("norme", {})), dict(precedente.get("mancanti", {}))
     for voce in NORME_MATERIE:
         chiave, _estremi, citazione, _rubrica, urn, numero = voce[:6]
+        if solo and chiave not in solo:
+            continue
+        mancanti.pop(chiave, None)
+        if chiave in ufficiali_ue:   # testo della Gazzetta ufficiale dell'Unione, con fonte e data di consultazione
+            u = ufficiali_ue[chiave]
+            if hashlib.sha256(u["testo"].encode()).hexdigest() != u["sha256"]:
+                mancanti[chiave] = "testo ufficiale dell'Unione con impronta diversa da quella registrata"
+                continue
+            norme[chiave] = {"citazione": citazione, "testo": u["testo"], "url": u["url"], "titolo_atto": u["fonte"],
+                             "aggiornamento": u["consultato_il"], "vigente": True,
+                             "origine": f"Gazzetta ufficiale dell'Unione europea ({u['fonte']}; consultato il {u['consultato_il']})",
+                             "sha256": u["sha256"]}
+            continue
         if chiave in anteriori:   # testo anteriore a una riforma, scaricato da Normattiva in multivigenza
             a = anteriori[chiave]
             if a.get("stato") != "testo anteriore":
@@ -98,7 +125,10 @@ def main() -> int:
                          "titolo_atto": titolo, "aggiornamento": agg, "vigente": True, "document_id": str(doc[0]),
                          "article_id": str(r[0]), "origine": "biblioteca di consultazione (testo vigente Normattiva)",
                          "sha256": hashlib.sha256(testo.encode()).hexdigest()}
-    uscita = {"generata_il": date.today().isoformat(), "archivio": str(db), "norme": norme, "mancanti": mancanti}
+    if solo:
+        uscita = {**precedente, "norme": norme, "mancanti": mancanti}
+    else:
+        uscita = {"generata_il": date.today().isoformat(), "archivio": str(db), "norme": norme, "mancanti": mancanti}
     ISTANTANEA_MATERIE.write_text(json.dumps(uscita, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{len(norme)} norme, {len(mancanti)} mancanti")
     for k, v in mancanti.items():

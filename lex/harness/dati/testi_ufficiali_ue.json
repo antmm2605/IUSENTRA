@@ -1,0 +1,45 @@
+{
+ "descrizione": "Testi ufficiali dell'Unione europea non presenti nella biblioteca di consultazione: scaricati dall'Ufficio delle pubblicazioni dell'Unione (Gazzetta ufficiale), con indirizzo, data di consultazione e impronta. Li unisce all'istantanea scripts/lex_harness_norme_materie.py.",
+ "norme": {
+  "tfue:263": {
+   "testo": "Articolo 263 (ex articolo 230 del TCE) La Corte di giustizia dell'Unione europea esercita un controllo di legittimità sugli atti legislativi, sugli atti del Consiglio, della Commissione e della Banca centrale europea che non siano raccomandazioni o pareri, nonché sugli atti del Parlamento europeo e del Consiglio europeo destinati a produrre effetti giuridici nei confronti di terzi. Esercita inoltre un controllo di legittimità sugli atti degli organi o organismi dell'Unione destinati a produrre effetti giuridici nei confronti di terzi. A tal fine, la Corte è competente a pronunciarsi sui ricorsi per incompetenza, violazione delle forme sostanziali, violazione dei trattati o di qualsiasi regola di diritto relativa alla loro applicazione, ovvero per sviamento di potere, proposti da uno Stato membro, dal Parlamento europeo, dal Consiglio o dalla Commissione. La Corte è competente, alle stesse condizioni, a pronunciarsi sui ricorsi che la Corte dei conti, la Banca centrale europea ed il Comitato delle regioni propongono per salvaguardare le proprie prerogative. Qualsiasi persona fisica o giuridica può proporre‚ alle condizioni previste al primo e secondo comma, un ricorso contro gli atti adottati nei suoi confronti o che la riguardano direttamente e individualmente, e contro gli atti regolamentari che la riguardano direttamente e che non comportano alcuna misura d'esecuzione. Gli atti che istituiscono gli organi e organismi dell'Unione possono prevedere condizioni e modalità specifiche relative ai ricorsi proposti da persone fisiche o giuridiche contro atti di detti organi o organismi destinati a produrre effetti giuridici nei loro confronti. I ricorsi previsti dal presente articolo devono essere proposti nel termine di due mesi a decorrere, secondo i casi, dalla pubblicazione dell'atto, dalla sua notificazione al ricorrente ovvero, in mancanza, dal giorno in cui il ricorrente ne ha avuto conoscenza.",
+   "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:12016E263",
+   "fonte": "Trattato sul funzionamento dell'Unione europea, versione consolidata — GU C 202 del 7.6.2016",
+   "scaricato_da": "http://publications.europa.eu/resource/celex/12016E263",
+   "consultato_il": "09/12/2026",
+   "sha256": "8cb31a442325c8a54dd4fb82f8a1bec0c3c92a0c99e24a54f74efa9b74f7cdff"
+  },
+  "tfue:267": {
+   "testo": "Articolo 267 (ex articolo 234 del TCE) La Corte di giustizia dell'Unione europea è competente a pronunciarsi, in via pregiudiziale: a) sull'interpretazione dei trattati; b) sulla validità e l'interpretazione degli atti compiuti dalle istituzioni, dagli organi o dagli organismi dell'Unione. Quando una questione del genere è sollevata dinanzi ad una giurisdizione di uno degli Stati membri, tale giurisdizione può, qualora reputi necessaria per emanare la sua sentenza una decisione su questo punto, domandare alla Corte di pronunciarsi sulla questione. Quando una questione del genere è sollevata in un giudizio pendente davanti a una giurisdizione nazionale, avverso le cui decisioni non possa proporsi un ricorso giurisdizionale di diritto interno, tale giurisdizione è tenuta a rivolgersi alla Corte. Quando una questione del genere è sollevata in un giudizio pendente davanti a una giurisdizione nazionale e riguardante una persona in stato di detenzione, la Corte statuisce il più rapidamente possibile.",
+   "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:12016E267",
+   "fonte": "Trattato sul funzionamento dell'Unione europea, versione consolidata — GU C 202 del 7.6.2016",
+   "scaricato_da": "http://publications.europa.eu/resource/celex/12016E267",
+   "consultato_il": "09/12/2026",
+   "sha256": "6d620cd84eddfbcda244d81b0237175ddd62f7b2270e6d39231a663a7c1f0dff"
+  },
+  "rptue:58": {
+   "testo": "Articolo 58 Computo dei termini 1. I termini processuali previsti dai trattati, dallo statuto e dal presente regolamento si computano nel modo seguente: a) se un termine espresso in giorni, in settimane, in mesi o in anni è calcolato dal momento in cui si verifica un evento o si compie un atto, il giorno nel quale si verifica tale evento o si compie tale atto non è incluso nel termine; b) un termine espresso in settimane, in mesi o in anni scade con lo spirare del giorno che, nell'ultima settimana, nell'ultimo mese o nell'ultimo anno, ha lo stesso nome o lo stesso numero del giorno in cui si è verificato l'evento o è stato compiuto l'atto a partire da cui il termine dev'essere calcolato; se, in un termine espresso in mesi o in anni, il giorno determinato per la sua scadenza manca nell'ultimo mese, il termine scade con lo spirare dell'ultimo giorno di detto mese; c) quando un termine è espresso in mesi e in giorni, si tiene conto dapprima dei mesi interi e poi dei giorni; d) i termini comprendono i sabati, le domeniche e le festività legalmente riconosciute; e) i termini non sono sospesi durante le ferie giudiziarie. 2. Se il giorno di scadenza del termine è un sabato, una domenica o una festività legalmente riconosciuta, la scadenza è prorogata sino alla fine del successivo giorno non festivo. 3. L'elenco delle festività legalmente riconosciute, stabilito dalla Corte di giustizia e pubblicato nella Gazzetta ufficiale dell'Unione europea, vale anche per il Tribunale.",
+   "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32015Q0423(01)",
+   "fonte": "Regolamento di procedura del Tribunale — GU L 105 del 23.4.2015 (testo pubblicato; verificare le modifiche successive sulla versione consolidata)",
+   "scaricato_da": "http://publications.europa.eu/resource/celex/32015Q0423(01)",
+   "consultato_il": "09/12/2026",
+   "sha256": "1a8154f5ad9e3ee3435ee1d4d9274e9e00f42b42f9d0fa140d197046d1c88edc"
+  },
+  "rptue:59": {
+   "testo": "Articolo 59 Ricorso contro un atto di un'istituzione pubblicato nella Gazzetta ufficiale dell'Unione europea Quando un termine per l'impugnazione di un atto di un'istituzione decorre dalla pubblicazione di detto atto nella Gazzetta ufficiale dell'Unione europea , tale termine dev'essere calcolato, ai sensi dell'articolo 58, paragrafo 1, lettera a), a partire dalla fine del quattordicesimo giorno successivo alla data di tale pubblicazione.",
+   "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32015Q0423(01)",
+   "fonte": "Regolamento di procedura del Tribunale — GU L 105 del 23.4.2015 (testo pubblicato; verificare le modifiche successive sulla versione consolidata)",
+   "scaricato_da": "http://publications.europa.eu/resource/celex/32015Q0423(01)",
+   "consultato_il": "09/12/2026",
+   "sha256": "d18f697522d6d27cae44561ac9e57b314cd90bc092321dfd0bb69bb9e35696d7"
+  },
+  "rptue:60": {
+   "testo": "Articolo 60 Termine in ragione della distanza I termini processuali sono aumentati di un termine forfettario in ragione della distanza di dieci giorni.",
+   "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32015Q0423(01)",
+   "fonte": "Regolamento di procedura del Tribunale — GU L 105 del 23.4.2015 (testo pubblicato; verificare le modifiche successive sulla versione consolidata)",
+   "scaricato_da": "http://publications.europa.eu/resource/celex/32015Q0423(01)",
+   "consultato_il": "09/12/2026",
+   "sha256": "c3ea8011d32c166e3ed40503f1292218596b19de6dd9325a6208ce1bd71ec7fc"
+  }
+ }
+}

@@ -245,9 +245,16 @@ def _extra_protezione(a, c, f) -> None:
                           "quelli vigenti, prima quelli della disciplina anteriore (entrambi riportati sopra).")
 
 
+from .materia_unione_europea import UNIONE as _UNIONE  # noqa: E402
+
 PROTEZIONE_INTERNAZIONALE = Scheda(
     regola="imm_protezione_internazionale", materia="immigrazione", nome="ricorso contro le decisioni della Commissione territoriale",
-    segnali=(r"commissione territoriale|asilo|protezione (?:internazionale|sussidiaria|speciale)|rifugiat|sezione immigrazione|decisione della commissione|manifestamente infondata",), punteggio=7,
+    # «decisione della Commissione» da sola non basta: è anche la Commissione europea (art. 263 TFUE). Serve un segnale
+    # della protezione internazionale; gli atti dell'Unione sono esclusi (collaudo in chat del 06/12/2026).
+    segnali=(r"commissione territoriale|commissione nazionale per il diritto di asilo|\basilo\b|richiedent\w* asilo|"
+             r"protezione (?:internazionale|sussidiaria|speciale)|rifugiat|sezione (?:specializzata )?immigrazione|"
+             r"decisione della commissione[^.]{0,80}(?:asilo|protezione|rifugiat|diniego dello status)|manifestamente infondata",),
+    esclusi=(_UNIONE,), punteggio=7,
     capito="Richiedente protezione internazionale che impugna il diniego della Commissione territoriale.",
     rimedio="ricorso alla sezione specializzata immigrazione del tribunale ordinario",
     conclusione=[

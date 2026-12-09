@@ -211,3 +211,28 @@
 {"testo": "Il cliente è accusato di aver preso un monopattino lasciato in strada, l'ha restituito subito: la cosa è così lieve che il PM potrebbe chiedere di archiviare?", "regola": "pen_tenuita"}
 {"testo": "Ho litigato con la mia vicina, lei mi ha denunciata e ora io sono indagata: non voglio denunciarla a mia volta, voglio solo difendermi.", "regola": "pen_difesa_querelato"}
 {"testo": "Mi hanno contestato il reato e il PM mi ha mandato a casa una condanna con l'ammenda: è un decreto, devo opporlo?", "regola": "pen_opposizione_decreto_penale"}
+{"testo": "La Commissione europea ha inflitto un'ammenda alla società che assisto per un'intesa: come e in che termine impugno la decisione?", "regola": "ue_ricorso_annullamento"}
+{"testo": "Un regolamento di esecuzione della Commissione pubblicato in Gazzetta ufficiale dell'Unione danneggia direttamente la mia cliente: possiamo chiederne l'annullamento?", "regola": "ue_ricorso_annullamento"}
+{"testo": "Decisione dell'Unione che dichiara un aiuto di Stato incompatibile e ne ordina il recupero dalla nostra impresa: termini del ricorso al Tribunale dell'Unione?", "regola": "ue_ricorso_annullamento"}
+{"testo": "La BCE ha revocato l'autorizzazione bancaria con decisione notificata la settimana scorsa: quale ricorso e quale termine davanti al giudice dell'Unione?", "regola": "ue_ricorso_annullamento"}
+{"testo": "Ricorso ex art. 263 TFUE contro una decisione di un'agenzia europea notificata alla mia cliente: da quando decorrono i due mesi?", "regola": "ue_ricorso_annullamento"}
+{"testo": "Da quale giorno si contano i due mesi per impugnare un atto delle istituzioni europee pubblicato nella GUUE, e c'è un termine per la distanza?", "regola": "ue_ricorso_annullamento"}
+{"testo": "Una persona giuridica può impugnare davanti al Tribunale dell'Unione una decisione della Commissione rivolta a un altro soggetto?", "regola": "ue_ricorso_annullamento"}
+{"testo": "Nella causa pendente davanti al tribunale la clausola del mutuo dipende dall'interpretazione di una direttiva: voglio chiedere al giudice di rimettere la questione alla Corte di giustizia.", "regola": "ue_rinvio_pregiudiziale"}
+{"testo": "Redigi un'istanza perché la corte d'appello sollevi una questione pregiudiziale di interpretazione del regolamento UE sulla competenza giurisdizionale.", "regola": "ue_rinvio_pregiudiziale"}
+{"testo": "Il giudice di ultima istanza è obbligato a rivolgersi alla Corte di giustizia dell'Unione se glielo chiedo?", "regola": "ue_rinvio_pregiudiziale"}
+{"testo": "Come chiedo al giudice del lavoro di sottoporre alla CGUE la compatibilità della norma italiana sui contratti a termine con la direttiva europea?", "regola": "ue_rinvio_pregiudiziale"}
+{"testo": "Dubbio sulla validità di un regolamento dell'Unione rilevante nella mia causa: posso sollecitare il rinvio alla Corte di giustizia ex art. 267 TFUE?", "regola": "ue_rinvio_pregiudiziale"}
+{"testo": "Bozza di istanza di rinvio pregiudiziale alla Corte di giustizia sull'interpretazione della direttiva sui diritti dei consumatori.", "regola": "ue_rinvio_pregiudiziale"}
+{"testo": "Alla società che assisto è stata notificata un'ingiunzione di pagamento europea emessa da un tribunale di Monaco di Baviera: come mi oppongo e in quanto tempo?", "regola": "ue_opposizione_ingiunzione_europea"}
+{"testo": "Ho ricevuto il modulo E di un procedimento europeo d'ingiunzione di pagamento da un giudice spagnolo: il credito non è dovuto, cosa faccio?", "regola": "ue_opposizione_ingiunzione_europea"}
+{"testo": "Ingiunzione europea ex regolamento 1896/2006 notificata al mio cliente: l'opposizione va fatta davanti al giudice italiano o a quello che l'ha emessa?", "regola": "ue_opposizione_ingiunzione_europea"}
+{"testo": "Devo motivare l'opposizione a un'ingiunzione di pagamento europea o basta contestare il credito con il modulo F?", "regola": "ue_opposizione_ingiunzione_europea"}
+{"testo": "Il termine per opporsi all'ingiunzione di pagamento europea è scaduto perché la notifica è arrivata a un vecchio indirizzo: c'è un rimedio?", "regola": "ue_opposizione_ingiunzione_europea"}
+{"testo": "Decreto ingiuntivo europeo arrivato da un tribunale francese per una fornitura contestata: quanti giorni ho per l'opposizione?", "regola": "ue_opposizione_ingiunzione_europea"}
+{"testo": "Un creditore olandese ha ottenuto contro il mio assistito un'ingiunzione di pagamento europea: termini e forma dell'opposizione?", "regola": "ue_opposizione_ingiunzione_europea"}
+{"testo": "Decisione della Commissione europea pubblicata nella Gazzetta ufficiale dell'Unione il 02/09/2026: qual è l'ultimo giorno per il ricorso di annullamento?", "regola": "ue_ricorso_annullamento"}
+{"testo": "Atto del Consiglio dell'Unione pubblicato in GUUE il 15/10/2026: entro quale data si propone il ricorso ex art. 263 TFUE?", "regola": "ue_ricorso_annullamento"}
+{"testo": "Entro quando si impugna davanti al Tribunale dell'Unione una decisione della Commissione notificata all'impresa il 07/10/2026?", "regola": "ue_ricorso_annullamento"}
+{"testo": "Termine del ricorso di annullamento contro un regolamento della Commissione pubblicato nella Gazzetta ufficiale dell'Unione europea?", "regola": "ue_ricorso_annullamento"}
+{"testo": "Decisione di un'istituzione dell'Unione europea pubblicata in GUUE: come calcolo la scadenza del ricorso al giudice dell'Unione?", "regola": "ue_ricorso_annullamento"}

@@ -730,6 +730,87 @@
    ]
   },
   {
+   "regola": "pen_oblazione",
+   "materia": "penale",
+   "nome": "oblazione nelle contravvenzioni",
+   "lato": "passivo",
+   "sinonimi": [
+    "oblazione",
+    "contravvenzione",
+    "pagare per estinguere il reato",
+    "ammenda"
+   ],
+   "situazioni": [
+    "mi hanno contestato una contravvenzione, posso pagare e chiudere?",
+    "pago una somma e il reato si cancella?",
+    "per i rifiuti abbandonati mi hanno denunciato, si può chiudere pagando?"
+   ]
+  },
+  {
+   "regola": "pen_tenuita",
+   "materia": "penale",
+   "nome": "particolare tenuità del fatto",
+   "lato": "passivo",
+   "sinonimi": [
+    "particolare tenuità del fatto",
+    "fatto di lieve entità",
+    "non punibilità"
+   ],
+   "situazioni": [
+    "mi accusano di un furto da pochi euro, rischio davvero?",
+    "è una cosa da niente, possono non punirmi?",
+    "il danno è minimo, si chiude senza condanna?"
+   ]
+  },
+  {
+   "regola": "pen_condotte_riparatorie",
+   "materia": "penale",
+   "nome": "estinzione del reato per condotte riparatorie",
+   "lato": "passivo",
+   "sinonimi": [
+    "condotte riparatorie",
+    "risarcire per estinguere il reato",
+    "riparazione del danno"
+   ],
+   "situazioni": [
+    "se pago il danno alla persona che mi ha denunciato il processo si chiude?",
+    "voglio rimborsare la vittima e chiudere la faccenda",
+    "ho già risarcito, il reato si estingue?"
+   ]
+  },
+  {
+   "regola": "pen_difesa_querelato",
+   "materia": "penale",
+   "nome": "difesa della persona querelata",
+   "lato": "passivo",
+   "sinonimi": [
+    "difesa del querelato",
+    "persona querelata",
+    "mi hanno querelato"
+   ],
+   "situazioni": [
+    "mi hanno querelato, come mi difendo?",
+    "mi è arrivato un avviso di garanzia",
+    "il vicino mi ha denunciato per una lite"
+   ]
+  },
+  {
+   "regola": "pen_opposizione_decreto_penale",
+   "materia": "penale",
+   "nome": "opposizione al decreto penale di condanna",
+   "lato": "passivo",
+   "sinonimi": [
+    "decreto penale di condanna",
+    "opposizione al decreto penale",
+    "condanna senza processo"
+   ],
+   "situazioni": [
+    "mi è arrivata una condanna a pagare senza processo",
+    "decreto penale notificato ieri, che faccio?",
+    "mi hanno condannato a una multa senza sentirmi"
+   ]
+  },
+  {
    "regola": "ban_usura",
    "materia": "bancario e finanziario",
    "nome": "usura bancaria",
@@ -986,6 +1067,21 @@
     "hanno pubblicato i miei dati sanitari",
     "il garante ha respinto il mio reclamo",
     "voglio i danni per i miei dati diffusi"
+   ]
+  },
+  {
+   "regola": "data_breach",
+   "materia": "privacy",
+   "nome": "notifica di una violazione dei dati personali",
+   "lato": null,
+   "sinonimi": [
+    "violazione dei dati personali",
+    "notifica di data breach"
+   ],
+   "situazioni": [
+    "Il titolare scopre un accesso non autorizzato a dati personali e chiede se deve notificare la violazione.",
+    "Il responsabile scopre una perdita di dati personali e chiede quando avvisare il titolare.",
+    "Una violazione presenta un rischio elevato e il titolare chiede se deve informare gli interessati."
    ]
   },
   {
@@ -1554,6 +1650,57 @@
     "mio marito è in carcere per una condanna lunga, posso divorziare subito?",
     "è stato condannato due volte per maltrattamenti contro di me",
     "ha tentato di uccidermi"
+   ]
+  },
+  {
+   "regola": "ue_ricorso_annullamento",
+   "materia": "diritto dell'Unione europea",
+   "nome": "ricorso di annullamento di un atto dell'Unione (art. 263 TFUE)",
+   "lato": "attivo",
+   "sinonimi": [
+    "ricorso di annullamento",
+    "art. 263 TFUE",
+    "impugnare una decisione della Commissione europea",
+    "ricorso al Tribunale dell'Unione"
+   ],
+   "situazioni": [
+    "la Commissione europea ha adottato una decisione contro la mia cliente",
+    "entro quando impugno un atto pubblicato nella Gazzetta ufficiale dell'Unione",
+    "la società è destinataria di una decisione sugli aiuti di Stato e vuole farla annullare"
+   ]
+  },
+  {
+   "regola": "ue_rinvio_pregiudiziale",
+   "materia": "diritto dell'Unione europea",
+   "nome": "istanza al giudice per il rinvio pregiudiziale alla Corte di giustizia (art. 267 TFUE)",
+   "lato": null,
+   "sinonimi": [
+    "rinvio pregiudiziale",
+    "art. 267 TFUE",
+    "questione pregiudiziale alla Corte di giustizia",
+    "istanza di rinvio alla CGUE"
+   ],
+   "situazioni": [
+    "voglio chiedere al giudice di rivolgersi alla Corte di giustizia",
+    "la norma italiana mi sembra contraria a una direttiva: come sollevo la questione",
+    "il giudice deve chiedere alla Corte europea come si interpreta il regolamento"
+   ]
+  },
+  {
+   "regola": "ue_opposizione_ingiunzione_europea",
+   "materia": "diritto dell'Unione europea",
+   "nome": "opposizione all'ingiunzione di pagamento europea (Reg. CE 1896/2006)",
+   "lato": "passivo",
+   "sinonimi": [
+    "ingiunzione di pagamento europea",
+    "opposizione modulo F",
+    "Reg. CE 1896/2006",
+    "decreto ingiuntivo europeo"
+   ],
+   "situazioni": [
+    "mi è arrivata un'ingiunzione di pagamento da un tribunale tedesco",
+    "un giudice estero mi ha notificato un'ingiunzione europea: quanto tempo ho",
+    "ho ricevuto il modulo E da un tribunale francese e non devo quei soldi"
    ]
   },
   {

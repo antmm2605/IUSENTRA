@@ -44,6 +44,12 @@ ATTI = {
                         "decreto.legislativo:2008-01-28;25"),
     "dl100_2026": ("d.l. 100/2026", "d.l. 100/2026", "decreto.legge:2026-06-12;100"),
     "gdpr": ("Reg. UE 2016/679", "Reg. UE 2016/679", "unione.europea:regolamento:2016-04-27;679"),
+    # Diritto dell'Unione (collaudo in chat del 06/12/2026): ingiunzione di pagamento europea dalla biblioteca; trattato e
+    # regolamento di procedura del Tribunale dai testi ufficiali della Gazzetta dell'Unione (dati/testi_ufficiali_ue.json).
+    "reg1896": ("Reg. CE 1896/2006", "Reg. CE 1896/2006", "unione.europea:regolamento:2006-12-12;1896"),
+    "tfue": ("TFUE", "TFUE", "unione.europea:trattato:2016-06-07;tfue"),
+    "rptue": ("Reg. proc. Trib. UE", "regolamento di procedura del Tribunale dell'Unione europea",
+              "unione.europea:regolamento.procedura.tribunale:2015-03-04"),
     "dlgs150": ("d.lgs. 150/2011", "d.lgs. 150/2011", "decreto.legislativo:2011-09-01;150"),
     "l24": ("l. 24/2017", "l. 24/2017", "legge:2017-03-08;24"),
     "l392": ("l. 392/1978", "l. 392/1978", "legge:1978-07-27;392"),
@@ -508,4 +514,13 @@ NORME_MATERIE: tuple[tuple[str, str, str, str, str, str], ...] = (
     _v("dl100_2026", "17", "Disposizioni transitorie e applicazione"),
     _v("dlgs25_ante2026", "35-bis", "Controversie in materia di protezione internazionale (testo all'11/06/2026)"),
     _v("dlgs25_ante2026", "35-ter", "Procedura in frontiera (testo all'11/06/2026)"),
+    # Diritto dell'Unione (collaudo in chat del 06/12/2026)
+    _v("reg1896", "16", "Opposizione all'ingiunzione di pagamento europea"),
+    _v("reg1896", "17", "Effetti della presentazione di un'opposizione"),
+    _v("reg1896", "20", "Riesame in casi eccezionali"),
+    _v("tfue", "263", "Ricorso di annullamento"),
+    _v("tfue", "267", "Rinvio pregiudiziale"),
+    _v("rptue", "58", "Computo dei termini"),
+    _v("rptue", "59", "Ricorso contro un atto pubblicato nella Gazzetta ufficiale dell'Unione europea"),
+    _v("rptue", "60", "Termine in ragione della distanza"),
 )

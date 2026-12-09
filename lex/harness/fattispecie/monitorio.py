@@ -172,7 +172,10 @@ _TERMINE_DI_OPPOSIZIONE = re.compile(
 )
 _ATTO_CONCORRENTE = re.compile(
     r"\b(?:precetto|esecuzione forzata|pignoramento|opposizione all esecuzione|"
-    r"opposizione agli atti esecutivi|ingiunzione europea|decreto penale(?: di condanna)?|"
+    # L'ingiunzione di pagamento europea ha il suo termine (trenta giorni, art. 16 Reg. CE 1896/2006), non quello
+    # dell'art. 641 c.p.c.: tutte le forme del nome, non la sola «ingiunzione europea» (collaudo in chat del 06/12/2026).
+    r"opposizione agli atti esecutivi|ingiunzion\w* (?:di pagamento )?europe\w*|decreto ingiuntivo europeo|"
+    r"1896 ?/ ?2006|procedimento europeo d ?ingiunzione|european order for payment|decreto penale(?: di condanna)?|"
     r"ordinanza[ -]ingiunzione|ingiunzione (?:fiscale|amministrativa)|decreto cautelare|cartella di pagamento|revocazione|appello)\b"
 )
 _MONITORIO_NEGATO = re.compile(

@@ -1,0 +1,55 @@
+name: Prepare reading release evidence
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnose_backup:
+    name: Diagnosi backup interrotto (sola lettura)
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    env:
+      HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
+      HETZNER_USER: ${{ vars.HETZNER_USER || 'root' }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+      - name: Identita SSH e host atteso
+        env:
+          DEPLOY_KEY: ${{ secrets.HETZNER_SSH_PRIVATE_KEY }}
+          DEPLOY_HOSTS: ${{ secrets.HETZNER_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          test -n "$DEPLOY_KEY" && test -n "$DEPLOY_HOSTS"
+          umask 077
+          mkdir -p "$RUNNER_TEMP/backup-diagnosis-ssh" artifacts/deploy
+          printf '%s\n' "$DEPLOY_KEY" > "$RUNNER_TEMP/backup-diagnosis-ssh/identity"
+          printf '%s\n' "$DEPLOY_HOSTS" > "$RUNNER_TEMP/backup-diagnosis-ssh/known_hosts"
+      - name: Metadati backup e processi attribuiti
+        run: |
+          set -euo pipefail
+          test "$(git hash-object deploy/hetzner/diagnose_structured_backup.py)" = 944c4e3bca18d483a6554d47786e01103bd0067b
+          ssh -i "$RUNNER_TEMP/backup-diagnosis-ssh/identity" \
+            -o IdentitiesOnly=yes -o GlobalKnownHostsFile=/dev/null -o BatchMode=yes -o ConnectTimeout=15 -o ServerAliveInterval=10 -o ServerAliveCountMax=3 \
+            -o StrictHostKeyChecking=yes \
+            -o UserKnownHostsFile="$RUNNER_TEMP/backup-diagnosis-ssh/known_hosts" \
+            "$HETZNER_USER@$HETZNER_HOST" \
+            'timeout 45 python3 - --source-root /opt/iusentra/data/tenants --backup-dir /opt/iusentra/backups' \
+            < deploy/hetzner/diagnose_structured_backup.py \
+            | tee artifacts/deploy/backup-diagnosis.json
+          python3 -c 'import json; p=json.load(open("artifacts/deploy/backup-diagnosis.json")); assert p.get("diagnosis_completed") is True and p.get("read_only") is True'
+      - uses: actions/upload-artifact@v7
+        if: ${{ always() && hashFiles('artifacts/deploy/backup-diagnosis.json') != '' }}
+        with:
+          name: backup-diagnosis-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifacts/deploy/backup-diagnosis.json
+          retention-days: 14
+          if-no-files-found: error
+      - name: Elimina identita temporanea del runner
+        if: always()
+        run: rm -f "$RUNNER_TEMP/backup-diagnosis-ssh/identity" "$RUNNER_TEMP/backup-diagnosis-ssh/known_hosts"

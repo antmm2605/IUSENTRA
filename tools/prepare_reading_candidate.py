@@ -12,7 +12,7 @@ import subprocess
 import sys
 import urllib.request
 
-MANIFEST_SHA = "af9ed83a81a830a168ca11d964bbd091a110e40b"
+MANIFEST_SHA = "9520c1c075973c173d0d7a73128dc7d34065c498"
 BASE_SHA = "7df5f307c34fea470edafa44e182c8d2b04c9d8b"
 REPOSITORY = "antmm2605/IUSENTRA"
 ROOT = Path.cwd()

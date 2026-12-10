@@ -40,6 +40,10 @@ const turns = new VoiceTurns({
     lastPlayback = performance.now();
     metrics.textContent = 'Da fine turno rilevata a riproduzione: ' +
       Math.round(lastPlayback - speechEnded) + ' ms. Elaborazione server: ' + result.server_ms + ' ms.';
+    const phases = result.phases_ms;
+    if (phases) metrics.textContent += ' Coda STT: ' + phases.stt_queue + ' ms; trascrizione: ' +
+      phases.stt + ' ms; consultazione: ' + phases.lex + ' ms; coda voce: ' + phases.tts_queue +
+      ' ms; sintesi: ' + phases.tts + ' ms.';
     status('Lex sta parlando. Puoi interromperlo.');
     const node = source;
     await new Promise(resolve => {

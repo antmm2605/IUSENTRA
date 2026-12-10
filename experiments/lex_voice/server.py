@@ -17,6 +17,8 @@ import unicodedata
 import wave
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
+from turn_pipeline import AudioBusy, StaleTurn, TurnPipeline
+
 DATA = {
     "A": {"A17": {"hearing": "18 gennaio alle 10 e 30", "delivery": False}},
     "B": {"B24": {"hearing": "25 gennaio alle 9", "delivery": True}},
@@ -27,7 +29,7 @@ STATIC = {"/": ("index.html", "text/html; charset=utf-8")}
 for name in ("client", "turns", "worklet"):
     STATIC[f"/{name}.mjs"] = (f"{name}.mjs", "text/javascript; charset=utf-8")
 BASE = pathlib.Path(__file__).parent
-LOCK = threading.Lock()
+PIPELINE = TurnPipeline()
 CANCEL_LOCK = threading.Lock()
 ACTIVE = collections.OrderedDict()
 MAX_AUDIO = 1_800_000
@@ -118,6 +120,11 @@ def generation(tenant, client, number):
         return ACTIVE[k]
 
 
+def generation_is_current(tenant, client, number):
+    with CANCEL_LOCK:
+        return ACTIVE.get((tenant, client)) == number
+
+
 class Handler(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
 
@@ -203,31 +210,32 @@ class Handler(BaseHTTPRequestHandler):
         except (OSError, EOFError, wave.Error):
             self.close_connection = True
             return self.send(400)
-        current = lambda: seq == generation(tenant, client, seq)
+        generation(tenant, client, seq)
+        current = lambda: generation_is_current(tenant, client, seq)
         if not current():
             return self.send(409)
         begin = time.monotonic()
-        if not LOCK.acquire(timeout=10):
-            return self.send(503)
         try:
-            if not current():
-                return self.send(409)
-            transcript = self.server.speech.transcribe(wav)
-            if not current():
-                return self.send(409)
-            answer_text, case = answer(tenant, transcript, self.headers.get("X-Voice-Case", ""))
-            response_wav = self.server.speech.synth(answer_text)
-            if not current():
-                return self.send(409)
+            turn = PIPELINE.process(
+                current=current,
+                transcribe=lambda: self.server.speech.transcribe(wav),
+                resolve=lambda transcript: answer(tenant, transcript, self.headers.get("X-Voice-Case", "")),
+                synthesize=self.server.speech.synth,
+            )
             body = json.dumps({
-                "text": answer_text, "case": case,
-                "audio": base64.b64encode(response_wav).decode("ascii"),
-                "server_ms": round((time.monotonic() - begin) * 1000)
+                "text": turn.answer, "case": turn.case,
+                "audio": base64.b64encode(turn.audio).decode("ascii"),
+                "server_ms": round((time.monotonic() - begin) * 1000),
+                "phases_ms": turn.timings_ms,
             }, ensure_ascii=False).encode()
+            if not current():
+                return self.send(409)
+        except StaleTurn:
+            return self.send(409)
+        except AudioBusy:
+            return self.send(503)
         except Exception:
             return self.send(503)
-        finally:
-            LOCK.release()
         self.send(200, body)
 
 

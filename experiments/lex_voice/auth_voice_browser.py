@@ -3,7 +3,9 @@ from __future__ import annotations
 
 import base64
 import os
-from datetime import datetime, timedelta
+import hashlib
+import ipaddress
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import subprocess
 import secrets
@@ -76,12 +78,21 @@ def login_case(context, page, url, record):
     # The supported app login API runs actual credentials/tenant logic and
     # sets its own session cookie. No identity injection or forged cookie.
     credentials = {k:record[k] for k in ("username","password","studio_slug")}
-    result = context.request.post(url + "/api/v1/pubblico/accesso/login",
-        data=credentials, headers={"X-CSRF-Token":csrf, "Origin":url})
-    if not result.ok:
-        raise AssertionError(f"Native login failed: {result.status}")
-    assert result.json().get("esito") == "accesso"
-    page.goto(url + "/fascicoli/" + record["case"], wait_until="domcontentloaded")
+    result = page.evaluate("""async ({credentials, csrf}) => {
+        const response = await fetch('/api/v1/pubblico/accesso/login', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json', 'X-CSRF-Token': csrf},
+            body: JSON.stringify(credentials),
+            cache: 'no-store'
+        });
+        return {status: response.status, esito: response.ok ? (await response.json()).esito : null};
+    }""", {"credentials": credentials, "csrf": csrf})
+    assert result["esito"] == "accesso", f"Native login failed: {result['status']}"
+    response = page.goto(url + "/fascicoli/" + record["case"], wait_until="domcontentloaded")
+    assert response and response.ok
+    if url.startswith("https:"):
+        assert response.security_details(), "No TLS connection metadata"
+        assert "microphone=(self)" in response.headers.get("permissions-policy", "")
     expect(page.locator(MARKER)).to_have_attribute("content","1", timeout=25000)
     assert page.evaluate("window.isSecureContext && Boolean(navigator.mediaDevices?.getUserMedia)")
 
@@ -127,21 +138,50 @@ def verify(url, first, second, waves):
         browser.close()
 
 
-def verify_native_capture(url, first, fixture_file):
-    """Use Chromium's actual getUserMedia path with fake capture hardware."""
+def create_test_tls(root):
+    """Ephemeral cert trusted by Chromium by exact public-key hash, not globally."""
+    from cryptography import x509
+    from cryptography.hazmat.primitives import hashes, serialization
+    from cryptography.hazmat.primitives.asymmetric import rsa
+    from cryptography.x509.oid import NameOID
+
+    cert, key = root / "lex-uat.crt", root / "lex-uat.key"
+    private = rsa.generate_private_key(public_exponent=65537, key_size=2048)
+    public = private.public_key()
+    address = ipaddress.IPv4Address("127.0.0.1")
+    name = x509.Name([x509.NameAttribute(NameOID.COMMON_NAME, str(address))])
+    now = datetime.now(timezone.utc)
+    certificate = (x509.CertificateBuilder().subject_name(name).issuer_name(name)
+        .public_key(public).serial_number(x509.random_serial_number())
+        .not_valid_before(now - timedelta(minutes=1)).not_valid_after(now + timedelta(hours=1))
+        .add_extension(x509.SubjectAlternativeName([x509.IPAddress(address)]), critical=False)
+        .sign(private, hashes.SHA256()))
+    cert.write_bytes(certificate.public_bytes(serialization.Encoding.PEM))
+    with open(key, "xb", opener=lambda path, flags: os.open(path, flags, 0o600)) as stream:
+        stream.write(private.private_bytes(serialization.Encoding.PEM,
+            serialization.PrivateFormat.PKCS8, serialization.NoEncryption()))
+    der = public.public_bytes(serialization.Encoding.DER, serialization.PublicFormat.SubjectPublicKeyInfo)
+    pin = base64.b64encode(hashlib.sha256(der).digest()).decode("ascii")
+    return (str(cert), str(key)), pin
+
+
+def verify_native_capture(url, first, fixture_file, tls_pin):
+    """Use Chromium's actual getUserMedia over TLS with fake capture hardware."""
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path="/usr/bin/chromium", args=[
             "--no-sandbox", "--disable-dev-shm-usage", "--use-fake-device-for-media-stream",
             f"--use-file-for-fake-audio-capture={fixture_file}%noloop",
+            f"--ignore-certificate-errors-spki-list={tls_pin}",
         ])
         context = browser.new_context()
         context.grant_permissions(["microphone"], origin=url)
         context.add_init_script("""
-          window.uatNativeMicStops = 0;
-          const originalStop = MediaStreamTrack.prototype.stop;
-          MediaStreamTrack.prototype.stop = function () {
-            originalStop.call(this);
-            if (this.kind === 'audio' && this.readyState === 'ended') window.uatNativeMicStops++;
+          window.uatNativeMicTracks = [];
+          const capture = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+          navigator.mediaDevices.getUserMedia = async (...args) => {
+            const stream = await capture(...args);
+            window.uatNativeMicTracks.push(...stream.getAudioTracks());
+            return stream;
           };
         """)
         page = context.new_page()
@@ -153,8 +193,9 @@ def verify_native_capture(url, first, fixture_file):
         expect(region.get_by_text("alle 10:30", exact=False)).to_be_visible(timeout=25000)
         region.get_by_role("button", name="Termina colloquio").click()
         expect(region.get_by_role("status")).to_have_text("Microfono spento")
-        assert page.evaluate("window.uatNativeMicStops") >= 1
-        print("AUTH_VOICE_CAPTURE Chromium native capture with synthetic device, playback and mic release", flush=True)
+        assert page.evaluate("""() => window.uatNativeMicTracks.length > 0 &&
+          window.uatNativeMicTracks.every(track => track.readyState === 'ended')""")
+        print("AUTH_VOICE_CAPTURE Chromium HTTPS, synthetic device, playback, all native tracks ended", flush=True)
         browser.close()
 
 
@@ -178,6 +219,7 @@ def main():
             worker = Thread(target=daemon.serve_forever)
             worker.start()
             web = None
+            tls_web = None
             try:
                 app, first, second = make_fixtures(root, AudioClient(root / "speech.sock"))
                 web = make_server("127.0.0.1", 0, app, threaded=True, request_handler=Silent)
@@ -185,8 +227,17 @@ def main():
                 web_thread.start()
                 origin = f"http://127.0.0.1:{web.server_port}"
                 verify(origin, first, second, waves)
-                verify_native_capture(origin, first, device_wav)
+                tls, pin = create_test_tls(root)
+                tls_web = make_server("127.0.0.1", 0, app, threaded=True,
+                                      request_handler=Silent, ssl_context=tls)
+                tls_thread = Thread(target=tls_web.serve_forever)
+                tls_thread.start()
+                verify_native_capture(f"https://127.0.0.1:{tls_web.server_port}", first, device_wav, pin)
             finally:
+                if tls_web is not None:
+                    tls_web.shutdown()
+                    tls_web.server_close()
+                    tls_thread.join(3)
                 if web is not None:
                     web.shutdown()
                     web.server_close()
@@ -196,3 +247,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

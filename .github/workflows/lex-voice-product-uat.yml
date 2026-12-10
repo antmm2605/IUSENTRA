@@ -1,0 +1,62 @@
+name: Lex voice - product UAT
+on:
+  push:
+    branches: [dot/lex-voice-uat-wiring]
+    paths:
+      - '.github/workflows/lex-voice-product-uat.yml'
+      - 'lex/voice*.py'
+      - 'experiments/lex_voice/**'
+      - 'frontend/src/features/lex/**'
+      - 'frontend/src/components/FascicoliPage.tsx'
+      - 'web/bootstrap/flask_app_factory.py'
+      - 'web/blueprints/react_shell.py'
+      - 'web/templates/react_shell.html'
+permissions:
+  contents: read
+jobs:
+  product:
+    if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/dot/lex-voice-uat-wiring'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Bundle the real React feature for isolated acceptance
+        working-directory: frontend
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-audit --no-fund
+          node_modules/.bin/esbuild src/features/lex/voicePilotTestEntry.tsx --bundle --jsx=automatic \
+            --define:process.env.NODE_ENV='"production"' --outfile=../lex-voice-uat.js
+      - name: Build offline speech and Chromium
+        working-directory: experiments/lex_voice
+        run: |
+          set -euo pipefail
+          mkdir -p models/stt models/tts
+          stt=https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120
+          tts=https://huggingface.co/rhasspy/piper-voices/resolve/3aa81dc90fa03bbac332095ba85e1f705d495d13/it/it_IT/paola/medium
+          for f in config.json model.bin tokenizer.json vocabulary.txt; do
+            curl -fsSL --retry 3 --max-time 150 "$stt/$f" -o "models/stt/$f"
+          done
+          for f in it_IT-paola-medium.onnx it_IT-paola-medium.onnx.json; do
+            curl -fsSL --retry 3 --max-time 150 "$tts/$f" -o "models/tts/$f"
+          done
+          docker build -t lex-voice-app-uat-base .
+          docker build -f - -t lex-voice-app-uat . <<'DOCKER'
+          FROM lex-voice-app-uat-base
+          USER root
+          RUN apt-get update && apt-get install -y --no-install-recommends chromium fonts-liberation \
+              && rm -rf /var/lib/apt/lists/* \
+              && pip install --no-cache-dir Flask==3.1.2 playwright==1.51.0
+          USER 26518:26518
+          DOCKER
+      - name: Test private gateway and browser with no network
+        run: |
+          set -euo pipefail
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,size=256m \
+            --cap-drop ALL --security-opt no-new-privileges \
+            --env HOME=/tmp --env PYTHONDONTWRITEBYTECODE=1 --env PYTHONPATH=/repo:/repo/tests:/app \
+            --env REQUIRE_REAL_LEX_VOICE=1 --env LEX_VOICE_UAT_BUNDLE=/repo/lex-voice-uat.js \
+            --mount "type=bind,source=$PWD,target=/repo,readonly" \
+            -w /repo lex-voice-app-uat sh -ec 'python -m unittest discover -s tests -p test_voice_consultazione.py -v && python /repo/experiments/lex_voice/product_voice_browser.py'

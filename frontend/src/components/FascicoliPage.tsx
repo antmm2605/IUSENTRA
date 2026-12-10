@@ -217,6 +217,7 @@ import { prossimaScadenza } from './fascicoli/agendaFascicoloVoci'
 import { AgendaFascicoloCompatta } from './fascicoli/AgendaFascicoloCompatta'
 import { QuadroFascicolo, useQuadroFascicolo } from './fascicoli/QuadroFascicolo'
 import { SezioneFascicolo, SEZIONI_FASCICOLO, apriContenitoriDi } from './fascicoli/SezioneFascicolo'
+import { LexVoicePilot } from '../features/lex/LexVoicePilot'
 import { TestataFascicolo } from './fascicoli/TestataFascicolo'
 import { usePresenzaCtuMediazione } from './fascicoli/usePresenzaCtuMediazione'
 import './FascicoliPage.css'
@@ -4248,6 +4249,7 @@ function FascicoliListPage() {
         {selectedVisible ? <small className="iu-fas-selected">{selectedVisible} selezionati</small> : null}
       </section>
 
+      <LexVoicePilot caseId={f.id || id}/>
       {toast ? <section className={`iu-fas-toast iu-fas-toast--${toast.tone}`}><span>{toast.message}</span><button type="button" onClick={() => setToast(null)}>Chiudi</button></section> : null}
 
           {selectedVisible ? (

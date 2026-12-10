@@ -4,11 +4,12 @@ from dataclasses import dataclass
 import base64
 import hmac
 import re
+from pathlib import Path
 import secrets
 from threading import BoundedSemaphore, Lock
 from time import monotonic
 
-from flask import abort, jsonify, request, session
+from flask import abort, jsonify, request, send_from_directory, session
 
 from .fascicolo_accesso import fascicolo_accessibile
 from .voice_audio_pilot import audio_to_lex, PilotUnavailable, Superseded
@@ -40,6 +41,7 @@ def register_voice_pilot_routes(app, *, worker=None):
             or worker is None):
         return False
 
+    app.extensions['lex_voice_private_uat'] = True
     views = OrderedDict()
     lock = Lock()
     slots = BoundedSemaphore(2)
@@ -66,6 +68,14 @@ def register_voice_pilot_routes(app, *, worker=None):
             abort(404)
         return safe({"available":True})
 
+    @app.get("/api/assistente/voce/assets/<name>")
+    def lex_voice_pilot_asset(name):
+        user, _ = _scope()
+        if user is None or name not in {"turns.mjs", "worklet.mjs"}:
+            abort(404)
+        root = Path(__file__).resolve().parents[1] / "experiments" / "lex_voice"
+        return send_from_directory(root, name, mimetype="text/javascript", max_age=0)
+
     @app.post("/api/assistente/voce/vista")
     def lex_voice_pilot_view():
         owner = authorize()
@@ -86,6 +96,22 @@ def register_voice_pilot_routes(app, *, worker=None):
         from web.helpers import get_fascicoli
         if not fascicolo_accessibile(case, carica=lambda candidate:get_fascicoli().get(candidate)):
             abort(404)
+        # Select a PEC automatically only when the authorized case has one
+        # and only one suitable dispatch; otherwise ask instead of guessing.
+        if not notice:
+            user, tenant = _scope()
+            if user is not None and user.ha_permesso("messaggi.leggi"):
+                try:
+                    from web.services.notification_presidia_runtime import build_notification_presidio_repository
+
+                    repo = build_notification_presidio_repository(read_only=True)
+                    if repo.tenant_id == tenant:
+                        page = repo.list_presidia(fascicolo_id=case, channel="pec", limit=2)
+                        items = page.items
+                        if len(items) == 1 and not page.next_cursor and _KEY.fullmatch(items[0].id):
+                            notice = items[0].id
+                except (AttributeError, ImportError, OSError, RuntimeError, TypeError):
+                    pass
         with lock:
             token = secrets.token_urlsafe(27)
             views[token] = _View(owner, case, notice, monotonic() + 900)

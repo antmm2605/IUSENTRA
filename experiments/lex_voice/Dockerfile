@@ -8,7 +8,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 ffmpeg
 WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
-COPY server.py turn_pipeline.py index.html client.mjs turns.mjs worklet.mjs smoke_audio.py stage_probe.py ./
+COPY server.py turn_pipeline.py audio_ipc.py index.html client.mjs turns.mjs worklet.mjs smoke_audio.py stage_probe.py ./
 COPY models/stt /models/stt
 COPY models/tts /models/tts
 USER 26518:26518

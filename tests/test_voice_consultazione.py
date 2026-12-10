@@ -103,6 +103,116 @@ class VoiceConsultazioneTests(unittest.TestCase):
                     self.assertEqual(turn(phrase), canonical)
             self.assertIn("alle 10:30", turn("Scusi, invece quando c’è la prossima udienza?").text)
 
+    def test_audio_bridge_rejects_case_switch_before_synthesis_or_delivery(self):
+        from lex.voice_audio_pilot import audio_to_lex, PilotUnavailable, Superseded
+        selection = ["A17", "n-good"]
+        worker = Mock()
+        worker.transcribe.return_value = "No, aspetti… per la PEC, è stata consegnata?"
+        worker.synthesize.return_value = b"fixture-wav"
+        earlier = True
+        def call():
+            return audio_to_lex(wav=b"x" * 100, worker=worker,
+                                selection=lambda:tuple(selection), current=lambda:earlier)
+        with self.app.test_request_context("/synthetic"):
+            g.tenant = SimpleNamespace(slug="demo-a")
+            with self.assertRaises(PilotUnavailable):
+                call()
+            worker.transcribe.assert_not_called()
+            g.utente_corrente = SimpleNamespace(id="u1", ha_permesso=self.permissions.__contains__)
+            reply = call()
+            self.assertIn("non posso confermare", reply.answer.text.casefold())
+            self.assertEqual(reply.wave, b"fixture-wav")
+            self.assertGreaterEqual(reply.elapsed_ms["total"], 0)
+
+            def switched_before_answer(audio):
+                selection[0] = "B24"
+                return worker.transcribe.return_value
+
+            worker.synthesize.reset_mock()
+            worker.transcribe.side_effect = switched_before_answer
+            self.alfa.reset_mock()
+            with self.assertRaises(Superseded):
+                call()
+            self.alfa.assert_not_called()
+            worker.synthesize.assert_not_called()
+
+            selection[0] = "A17"
+            worker.transcribe.side_effect = None
+            def switched_after_synthesis(text):
+                selection[0] = "B24"
+                return b"stale-wav"
+            worker.synthesize.side_effect = switched_after_synthesis
+            with self.assertRaises(Superseded):
+                call()
+
+            earlier = False
+            worker.transcribe.reset_mock()
+            with self.assertRaises(Superseded):
+                call()
+            worker.transcribe.assert_not_called()
+
+    def test_offline_audio_smoke_when_enabled(self):
+        import io
+        import os
+        from pathlib import Path
+        import subprocess
+        import tempfile
+        from threading import Thread
+        import wave
+
+        if os.environ.get("REQUIRE_REAL_LEX_VOICE") != "1":
+            self.skipTest("Offline model smoke runs only in the isolated model container")
+        from audio_ipc import AudioClient, AudioServer
+        from lex.voice_audio_pilot import audio_to_lex
+        from server import Speech
+
+        speech = Speech()
+        speakers = [
+            ("Quando ho la prossima udienza?", "A17", "alle 10:30"),
+            ("La PEC è stata consegnata?", "A17", "non posso confermare"),
+            ("No, aspetti. Per la PEC, è stata consegnata?", "A17", "non posso confermare"),
+            ("Quando ho la prossima udienza?", "B24", "Non trovo un fascicolo consultabile"),
+            ("Quando ho la prossima udienza?", "MISSING", "Non trovo un fascicolo consultabile"),
+        ]
+        # Produce fixture WAVs first: the timed worker only handles test turns.
+        fixtures = []
+        for spoken, case, expected in speakers:
+            raw = subprocess.check_output(
+                ["ffmpeg", "-v", "error", "-i", "pipe:0", "-ac", "1",
+                 "-ar", "16000", "-f", "s16le", "pipe:1"],
+                input=speech.synth(spoken, fixture=True),
+            )
+            buf = io.BytesIO()
+            with wave.open(buf, "wb") as file:
+                file.setparams((1, 2, 16000, 0, "NONE", "not compressed"))
+                file.writeframes(raw)
+            fixtures.append((buf.getvalue(), spoken, case, expected))
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "audio.sock"
+            with AudioServer(path, speech) as service:
+                thread = Thread(target=service.serve_forever)
+                thread.start()
+                worker = AudioClient(path)
+                try:
+                    denied = []
+                    for audio, spoken, case, expected in fixtures:
+                        with self.subTest(question=spoken, case=case), self.app.test_request_context("/synthetic"):
+                            g.tenant = SimpleNamespace(slug="demo-a")
+                            g.utente_corrente = SimpleNamespace(id="u1", ha_permesso=self.permissions.__contains__)
+                            reply = audio_to_lex(wav=audio, worker=worker,
+                                      selection=lambda:(case, "n-good"), current=lambda:True)
+                            self.assertIn(expected, reply.answer.text)
+                            self.assertTrue(reply.wave.startswith(b"RIFF"))
+                            if case != "A17":
+                                denied.append(reply.answer)
+                            print(f"synthetic {case} {spoken!r}: {reply.elapsed_ms}", flush=True)
+                    self.assertEqual(len(denied), 2)
+                    self.assertEqual(*denied)
+                finally:
+                    service.shutdown()
+                    thread.join(3)
+
     def test_denies_before_any_lookup(self):
         self.assertEqual(self.call("prossima_udienza",login=False).status,"disabled")
         self.assertEqual(self.call("prossima_udienza",tenant="real-looking-tenant").status,"disabled")

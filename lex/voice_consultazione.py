@@ -20,7 +20,7 @@ _PILOT_ONLY = "La consultazione vocale non è disponibile con questo profilo."
 # Only discard these conversational openers. In particular, never strip a bare
 # "no" from the actual question or match an authorized phrase inside a command.
 _VOICE_OPENERS = re.compile(
-    r"^(?:no (?:aspetti?|un attimo)|aspetti?|senti|senta|scusa|scusi|e invece|invece) "
+    r"^(?:no (?:aspetti?|un attimo)|aspetti?|senti|senta|scusa|scusi|e invece|invece|mi dici(?: se)?|mi dice(?: se)?|mi può dire(?: se)?) "
 )
 _VOICE_INCOMPLETE = re.compile(r"(?:e )?(?:la pec|per la pec|l[’']udienza|è stata consegnata)")
 # The offline Italian engine sometimes spells this acronym as the homophone
@@ -105,6 +105,10 @@ def consulta_trascrizione_voce(
     for _ in range(3):
         question = _VOICE_OPENERS.sub("", question, count=1)
     question = re.sub(r"\s+(?:(?:nel|del) fascicolo aperto|per favore)$", "", question)
+    # Observed after a natural pause: only normalize the complete hearing
+    # question; never replace the word "là" elsewhere in a transcript.
+    if question == "quando là prossima udienza":
+        question = "quando la prossima udienza"
     if re.fullmatch(r"(?:quando (?:ho|c[’']è|è|sarà) l[’']udienza|quando (?:ho|c[’']è|è|sarà) la prossima udienza|quando la prossima udienza|qual è la prossima udienza|prossima udienza)", question):
         intent = "prossima_udienza"
     elif _VOICE_PEC.fullmatch(question):

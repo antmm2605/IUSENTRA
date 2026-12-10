@@ -70,10 +70,10 @@ def answer(tenant, phrase, active_case):
 
 
 class Synthesis:
-    def __init__(self):
+    def __init__(self, *, voice_path=None):
         from piper import PiperVoice
         from piper import SynthesisConfig
-        tts = pathlib.Path(os.environ["LEX_VOICE_TTS_ONNX"])
+        tts = pathlib.Path(voice_path or os.environ["LEX_VOICE_TTS_ONNX"])
         if not tts.is_file():
             raise RuntimeError("Provision the local voice before startup.")
         self.tts = PiperVoice.load(tts.resolve())
@@ -99,6 +99,9 @@ class Speech(Synthesis):
                                 cpu_threads=threads, local_files_only=True)
 
     def transcribe(self, audio):
+        return self.recognize(audio)[0]
+
+    def recognize(self, audio):
         import numpy as np
         with wave.open(io.BytesIO(audio), "rb") as file:
             if file.getframerate() != 16000:
@@ -107,7 +110,12 @@ class Speech(Synthesis):
         parts, _ = self.stt.transcribe(pcm, language="it", beam_size=self.beam_size,
                                       condition_on_previous_text=False, vad_filter=True, temperature=0,
                                       hotwords="fascicolo, udienza, PEC, ricevuta di consegna")
-        return " ".join(p.text.strip() for p in parts).strip()
+        parts = [p for p in parts if p.text.strip()]
+        return (
+            " ".join(p.text.strip() for p in parts).strip(),
+            min((p.avg_logprob for p in parts), default=float("-inf")),
+            max((p.no_speech_prob for p in parts), default=1.0),
+        )
 
 
 def generation(tenant, client, number):

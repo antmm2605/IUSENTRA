@@ -87,7 +87,7 @@ jobs:
             -w /repo lex-voice-private-chromium \
             python /repo/experiments/lex_voice/preview_browser.py
 
-      - name: Compare warm ASR variants with the same guardrails and runner
+      - name: Compare a guarded fast path against small with two synthetic voices
         working-directory: experiments/lex_voice
         run: |
           set -euo pipefail
@@ -96,11 +96,17 @@ jobs:
           for f in config.json model.bin tokenizer.json vocabulary.txt; do
             curl -fsSL --retry 3 --max-time 150 "$base/$f" -o "models/base/$f"
           done
+          mkdir -p models/fixture-voice
+          alt=https://huggingface.co/rhasspy/piper-voices/resolve/d910c813dd90ec65ac86edb163368c9c3b68c570/it/it_IT/riccardo/x_low
+          for f in it_IT-riccardo-x_low.onnx it_IT-riccardo-x_low.onnx.json; do
+            curl -fsSL --retry 3 --max-time 120 "$alt/$f" -o "models/fixture-voice/$f"
+          done
           checkout=$(realpath ../..)
           docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,size=128m \
             --cap-drop ALL --security-opt no-new-privileges \
             --env PYTHONDONTWRITEBYTECODE=1 --env PYTHONPATH=/repo:/repo/tests:/app \
+            --env LEX_VOICE_ALT_VOICE=/repo/experiments/lex_voice/models/fixture-voice/it_IT-riccardo-x_low.onnx \
             --env LEX_VOICE_BASE_DIR=/repo/experiments/lex_voice/models/base \
             --mount "type=bind,source=$checkout,target=/repo,readonly" \
             -w /repo lex-voice-private-test \
-            python /repo/experiments/lex_voice/bench_asr.py
+            python /repo/experiments/lex_voice/bench_hybrid.py

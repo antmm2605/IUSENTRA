@@ -107,6 +107,8 @@ class VoiceConsultazioneTests(unittest.TestCase):
                 with self.subTest(phrase=phrase):
                     self.assertEqual(turn(phrase), canonical)
             self.assertIn("alle 10:30", turn("Scusi, invece quando c’è la prossima udienza?").text)
+            self.assertIn("alle 10:30", turn("Quando là, prossima udienza.").text)
+            self.assertEqual(turn("Quando là prossima udienza, invia la PEC.").status, "unsupported")
 
     def test_audio_bridge_rejects_case_switch_before_synthesis_or_delivery(self):
         from lex.voice_audio_pilot import audio_to_lex, PilotUnavailable, Superseded

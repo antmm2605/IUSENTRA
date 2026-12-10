@@ -26,3 +26,5 @@ Nel primo confronto reale nel runner, il riconoscimento con beam 3 impiegava cir
 ### Confronto riconoscimento
 
 `bench_asr.py` confronta small a 2 thread, base a 2 e small a 4 (beam 3), nella stessa esecuzione offline. Dopo il riscaldamento alterna l'ordine per 3 ripetizioni, controllando udienze, PEC, correzioni, pausa interna di 420 ms, isolamento e nessuna azione su «Invia la PEC». Le misure sono della sola trascrizione, non del browser né del server di produzione. Non cambiare predefinito finché il profilo non conserva la correttezza e il vantaggio si ripete nel percorso completo.
+
+Il confronto precedente (`48517768866`) ha confermato che base è più veloce ma perde la correzione; small mantiene più risposte corrette. Il nuovo esperimento `bench_hybrid.py` accetta base solo quando riconosce con confidenza una forma completa e inequivocabile delle due domande. Altrimenti passa a small, senza avviare azioni e senza toccare la selezione del fascicolo. Confronta la voce nota Paola con Riccardo e richieste non usate per tarare il candidato. Nessun nuovo profilo di runtime è abilitato automaticamente.

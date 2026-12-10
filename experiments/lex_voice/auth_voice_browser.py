@@ -5,6 +5,7 @@ import base64
 import os
 from datetime import datetime, timedelta
 from pathlib import Path
+import subprocess
 import secrets
 from tempfile import TemporaryDirectory
 from threading import Thread
@@ -67,6 +68,24 @@ def make_fixtures(root, worker):
         "voce-demo-b", "avvocato-uat-b", "Fascicolo di un altro studio", 12)
 
 
+def login_case(context, page, url, record):
+    page.goto(url + "/login")
+    expect(page.locator(MARKER)).to_have_count(0)
+    csrf = page.locator('meta[name="csrf-token"]').get_attribute("content")
+    assert csrf
+    # The supported app login API runs actual credentials/tenant logic and
+    # sets its own session cookie. No identity injection or forged cookie.
+    credentials = {k:record[k] for k in ("username","password","studio_slug")}
+    result = context.request.post(url + "/api/v1/pubblico/accesso/login",
+        data=credentials, headers={"X-CSRF-Token":csrf, "Origin":url})
+    if not result.ok:
+        raise AssertionError(f"Native login failed: {result.status}")
+    assert result.json().get("esito") == "accesso"
+    page.goto(url + "/fascicoli/" + record["case"], wait_until="domcontentloaded")
+    expect(page.locator(MARKER)).to_have_attribute("content","1", timeout=25000)
+    assert page.evaluate("window.isSecureContext && Boolean(navigator.mediaDevices?.getUserMedia)")
+
+
 def verify(url, first, second, waves):
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path="/usr/bin/chromium",
@@ -76,21 +95,7 @@ def verify(url, first, second, waves):
         context.add_init_script(MIC)
         page = context.new_page()
         page.on("pageerror", lambda exc: print("AUTH_UAT_BROWSER_ERROR", exc, flush=True))
-        page.goto(url + "/login")
-        expect(page.locator(MARKER)).to_have_count(0)
-        csrf = page.locator('meta[name="csrf-token"]').get_attribute("content")
-        assert csrf
-        # The supported app login API runs actual credentials/tenant logic and
-        # sets its own session cookie. No identity injection or forged cookie.
-        credentials = {k:first[k] for k in ("username","password","studio_slug")}
-        result = context.request.post(url + "/api/v1/pubblico/accesso/login",
-            data=credentials, headers={"X-CSRF-Token":csrf, "Origin":url})
-        if not result.ok:
-            raise AssertionError(f"Native login failed: {result.status}")
-        assert result.json().get("esito") == "accesso"
-        page.goto(url + "/fascicoli/" + first["case"], wait_until="domcontentloaded")
-        expect(page.locator(MARKER)).to_have_attribute("content","1", timeout=25000)
-        assert page.evaluate("window.isSecureContext && Boolean(navigator.mediaDevices?.getUserMedia)")
+        login_case(context, page, url, first)
         for module in ("turns.mjs", "worklet.mjs"):
             asset = context.request.get(url + "/api/assistente/voce/assets/" + module, max_redirects=0)
             assert asset.status == 200 and "javascript" in asset.headers.get("content-type", ""), module
@@ -122,6 +127,37 @@ def verify(url, first, second, waves):
         browser.close()
 
 
+def verify_native_capture(url, first, fixture_file):
+    """Use Chromium's actual getUserMedia path with fake capture hardware."""
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(executable_path="/usr/bin/chromium", args=[
+            "--no-sandbox", "--disable-dev-shm-usage", "--use-fake-device-for-media-stream",
+            f"--use-file-for-fake-audio-capture={fixture_file}%noloop",
+        ])
+        context = browser.new_context()
+        context.grant_permissions(["microphone"], origin=url)
+        context.add_init_script("""
+          window.uatNativeMicStops = 0;
+          const originalStop = MediaStreamTrack.prototype.stop;
+          MediaStreamTrack.prototype.stop = function () {
+            originalStop.call(this);
+            if (this.kind === 'audio' && this.readyState === 'ended') window.uatNativeMicStops++;
+          };
+        """)
+        page = context.new_page()
+        login_case(context, page, url, first)
+        assert page.evaluate("async () => (await navigator.permissions.query({name:'microphone'})).state") == "granted"
+        region = page.get_by_role("region", name="Colloquio vocale di prova")
+        region.get_by_role("button", name="Parla con Lex").click()
+        expect(region.get_by_role("status")).to_have_text("Ti ascolto…")
+        expect(region.get_by_text("alle 10:30", exact=False)).to_be_visible(timeout=25000)
+        region.get_by_role("button", name="Termina colloquio").click()
+        expect(region.get_by_role("status")).to_have_text("Microfono spento")
+        assert page.evaluate("window.uatNativeMicStops") >= 1
+        print("AUTH_VOICE_CAPTURE Chromium native capture with synthetic device, playback and mic release", flush=True)
+        browser.close()
+
+
 def main():
     with TemporaryDirectory(prefix="iusentra-voice-private-") as tmp:
         os.environ["PCT_DATA_ROOT"] = tmp
@@ -134,6 +170,10 @@ def main():
         waves = {k:base64.b64encode(speech.synth(v, fixture=True)).decode("ascii") for k,v in (
             ("hearing", HEARING_QUESTION), ("pec", PEC_QUESTION))}
         root = Path(tmp)
+        device_wav = root / "virtual-device-speech.wav"
+        subprocess.run(["ffmpeg","-v","error","-i","pipe:0","-af","adelay=350,apad=pad_dur=1",
+                        "-ac","1","-ar","48000","-acodec","pcm_s16le",str(device_wav)],
+                       input=base64.b64decode(waves["hearing"]),check=True)
         with AudioServer(root / "speech.sock", speech) as daemon:
             worker = Thread(target=daemon.serve_forever)
             worker.start()
@@ -143,7 +183,9 @@ def main():
                 web = make_server("127.0.0.1", 0, app, threaded=True, request_handler=Silent)
                 web_thread = Thread(target=web.serve_forever)
                 web_thread.start()
-                verify(f"http://127.0.0.1:{web.server_port}", first, second, waves)
+                origin = f"http://127.0.0.1:{web.server_port}"
+                verify(origin, first, second, waves)
+                verify_native_capture(origin, first, device_wav)
             finally:
                 if web is not None:
                     web.shutdown()

@@ -1,0 +1,49 @@
+name: Lex voice - private access discovery
+on:
+  push:
+    branches: [dot/lex-voice-access-discovery]
+    paths: ['.github/workflows/lex-voice-access-discovery.yml', 'experiments/lex_voice/private_access_readonly.sh']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: lex-voice-access-discovery
+  cancel-in-progress: false
+jobs:
+  timing:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    if: github.repository == 'antmm2605/IUSENTRA'
+    env:
+      HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
+      HETZNER_USER: ${{ vars.HETZNER_USER || 'root' }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Inspect host readiness and private-network capability without changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SSH_KEY: ${{ secrets.HETZNER_SSH_PRIVATE_KEY }}
+          SSH_HOSTS: ${{ secrets.HETZNER_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          bash -n experiments/lex_voice/private_access_readonly.sh
+          for state in queued in_progress waiting pending requested; do
+            count=$(timeout 10 gh api "repos/$GITHUB_REPOSITORY/actions/workflows/deploy-hetzner.yml/runs?status=$state&per_page=1" --jq .total_count)
+            [[ "$count" =~ ^[0-9]+$ ]]
+            if (( count > 0 )); then
+              echo "SKIP: production deployment $state"
+              exit 0
+            fi
+          done
+          umask 077
+          sshdir=$(mktemp -d)
+          trap 'rm -rf -- "$sshdir"' EXIT
+          test -n "$SSH_KEY" && test -n "$SSH_HOSTS"
+          printf '%s\n' "$SSH_KEY" > "$sshdir/id"
+          printf '%s\n' "$SSH_HOSTS" > "$sshdir/known_hosts"
+          unset SSH_KEY SSH_HOSTS GH_TOKEN
+          timeout 25 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 \
+            -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" \
+            "$HETZNER_USER@$HETZNER_HOST" 'bash -s' < experiments/lex_voice/private_access_readonly.sh

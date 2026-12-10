@@ -122,6 +122,10 @@ def main():
     with TemporaryDirectory(prefix="iusentra-voice-private-") as tmp:
         os.environ["PCT_DATA_ROOT"] = tmp
         os.environ["IUSENTRA_DATA_DIR"] = tmp
+        # Some legacy domains still use relative defaults. Keep relative writes
+        # inside this ephemeral filesystem too; Flask resolves Python, assets
+        # and templates from the actual application module, not this cwd.
+        os.chdir(tmp)
         speech = Speech()
         waves = {k:base64.b64encode(speech.synth(v, fixture=True)).decode("ascii") for k,v in (
             ("hearing", HEARING_QUESTION), ("pec", PEC_QUESTION))}

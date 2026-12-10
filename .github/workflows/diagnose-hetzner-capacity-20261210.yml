@@ -144,10 +144,18 @@ jobs:
               finally:
                   os.close(fd)
 
-          def command(args):
+          def command(args, *, stage=None):
+              progress = REPORT.get("docker") if stage is not None else None
+              if isinstance(progress, dict):
+                  progress["stage"] = stage
               budget()
-              return subprocess.run(args, check=True, capture_output=True, text=True,
-                                    timeout=max(1, min(20, 115 - (time.monotonic() - START)))).stdout.strip()
+              try:
+                  return subprocess.run(args, check=True, capture_output=True, text=True,
+                                        timeout=max(1, min(20, 115 - (time.monotonic() - START)))).stdout.strip()
+              except subprocess.CalledProcessError as exc:
+                  if isinstance(progress, dict):
+                      progress.setdefault("command_failures", []).append({"stage": stage, "exit_code": exc.returncode})
+                  raise
 
           def technical_name(value):
               value = str(value or "").lstrip("/")
@@ -158,31 +166,41 @@ jobs:
           def technical_classification(name):
               words = {"iusentra", "backup", "backups", "archive", "archives", "source", "sources",
                        "preserved", "venv", "tmp", "temp", "release", "releases", "data", "staging", "old",
-                       "training", "lex", "model", "models", "cache", "downloads", "ollama", "intelligence"}
+                       "training", "lex", "model", "models", "cache", "downloads", "ollama", "intelligence",
+                       "artifacts", "snapshots", "exports", "packages", "transfers", "incoming", "recovery",
+                       "rollback", "builds", "spool", "diagnostics", "images", "containers", "bundles", "delivery",
+                       "outgoing", "preservation", "hotfixes", "quarantine", "server", "initial", "preflight",
+                       "predeploy", "restore", "migration", "migrations", "copies", "copy", "technical",
+                       "structured", "previous", "staged"}
               tokens = re.split(r"[-_.]+", name.lower().strip("."))
               technical = sorted(set(tokens) & words)
               safe = bool(technical) and len(name) <= 160 and all(token in words or re.fullmatch(
-                  r"(?:[0-9a-f]{8,64}|[12][0-9]{3}|[0-9]{2}|[12][0-9]{7}|v[0-9]{1,3})", token) for token in tokens)
+                  r"(?:[0-9a-f]{8,64}|[12][0-9]{3}|[0-9]{2}|[12][0-9]{7}|v[0-9]{1,3}|"
+                  r"tar|tgz|zip|gz|zstd|zst|xz|bz2|oci|image|save|partial|part(?:[a-z]{2,8}|[0-9]{2}))", token) for token in tokens)
               return {"technical_category_tokens": technical, "technical_basename": name if safe else None,
                       "classification_basis": "name_tokens_only_not_content_or_removal_proof"}
 
           def suffix_category(name):
               lower = name.lower()
-              for suffix in (".tar.gz", ".tar", ".zip", ".gz", ".xz", ".bz2", ".zst", ".sqlite", ".db", ".sql", ".bin", ".gguf"):
+              for suffix in (".tar.zstd", ".tar.gz", ".tar", ".tgz", ".zip", ".gz", ".xz", ".bz2", ".zst",
+                             ".oci", ".image", ".save", ".partial", ".sqlite", ".db", ".sql", ".bin", ".gguf"):
                   if lower.endswith(suffix):
                       return suffix
+              if re.search(r"\.part[a-z]{2,8}$", lower):
+                  return ".partAA"
               return ".tar.partNN" if re.search(r"\.tar\.part[0-9]{2}$", lower) else None
 
           def metadata_kind(name):
               lower = name.lower()
               for suffixes, kind in (((".log", ".log.gz", ".log.zst"), "log"),
-                  ((".tar", ".zip", ".7z", ".gz", ".zst", ".xz", ".bz2"), "archive"),
+                  ((".tar", ".tgz", ".tar.zstd", ".zip", ".7z", ".gz", ".zst", ".xz", ".bz2",
+                    ".oci", ".image", ".save", ".partial"), "archive"),
                   ((".py", ".pyc", ".js", ".ts", ".so", ".whl"), "code-or-package"),
                   ((".bin", ".gguf", ".safetensors", ".pt"), "model-or-binary"),
                   ((".pdf", ".eml", ".msg", ".doc", ".docx", ".p7m"), "document-format")):
                   if lower.endswith(suffixes):
                       return kind
-              return object_type(name)
+              return "archive" if re.search(r"\.part(?:[a-z]{2,8}|[0-9]{2})$", lower) else object_type(name)
 
           def targeted_tree(path):
               output = {"root_path_sha256": digest(path), **technical_classification(path.rsplit("/", 1)[-1]),
@@ -222,7 +240,7 @@ jobs:
                               output["largest_files"].append({"path_sha256": digest(path + "/" + "/".join(parts)),
                                   "extension_class": kind, "suffix_cat": suffix_category(entry.name), "bytes": info.st_size, "allocated_bytes": info.st_blocks * 512,
                                   "mtime": timestamp(info.st_mtime), "hardlinks": info.st_nlink,
-                                  "technical_category_tokens": technical_classification(entry.name)["technical_category_tokens"]})
+                                  **technical_classification(entry.name)})
                               output["largest_files"] = sorted(output["largest_files"], key=lambda row: row["bytes"], reverse=True)[:12]
                           else:
                               output["skipped"] += 1
@@ -381,7 +399,10 @@ jobs:
 
           def image_usage_detail(docker):
               rows, header = [], None
-              for line in command(docker + ["system", "df", "-v"]).splitlines():
+              output = {"images": rows, "complete": False, "unknown_repository_names_emitted": False,
+                        "sizes_are_cli_estimates": True}
+              REPORT["docker_image_usage_detail"] = output
+              for line in command(docker + ["system", "df", "-v"], stage="image_usage_detail").splitlines():
                   if line.startswith("REPOSITORY"):
                       header = re.split(r"\s{2,}", line.strip())
                       require(all(key in header for key in ("IMAGE ID", "SIZE", "SHARED SIZE", "UNIQUE SIZE", "CONTAINERS")))
@@ -398,27 +419,36 @@ jobs:
                   require(all(re.fullmatch(r"[0-9]+(?:\.[0-9]+)?(?:[kMGTPE]?B)", value) for value in sizes.values()))
                   append(rows, {"image_id_prefix": fields["IMAGE ID"], "containers": int(fields["CONTAINERS"]), **sizes})
               require(header is not None)
-              return {"images": rows, "unknown_repository_names_emitted": False, "sizes_are_cli_estimates": True}
+              output["complete"] = True
+              return output
 
           def docker_inventory():
-              context = command(["docker", "context", "show"])
+              errors_before = len(REPORT["errors"])
+              output = {"complete": False, "stage": "context_show", "stopped": [], "images": [], "container_logs": [],
+                        "container_inventory_complete": False, "image_inventory_complete": False,
+                        "unrecognized_names_and_labels_hashed": True,
+                        "reclaimable_is_not_cleanup_authorization": True}
+              REPORT["docker"] = output
+              context = command(["docker", "context", "show"], stage="context_show")
               require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,127}", context))
               endpoint = json.loads(command(["docker", "context", "inspect", context,
-                                              "--format", "{{json .Endpoints.docker.Host}}"]))
+                                              "--format", "{{json .Endpoints.docker.Host}}"], stage="context_inspect"))
               sockets = {"unix:///var/run/docker.sock", "unix:///run/docker.sock"}
               require(endpoint in sockets)
               require(not os.environ.get("DOCKER_HOST") or os.environ.get("DOCKER_CONTEXT")
                       or os.environ["DOCKER_HOST"] in sockets)
               docker = ["docker", "--context", context]
               daemon = json.loads(command(docker + ["info", "--format",
-                                  '{"id":{{json .ID}},"root":{{json .DockerRootDir}}}']))
-              require(command(["docker", "info", "--format", "{{.ID}}"]) == daemon["id"])
+                                  '{"id":{{json .ID}},"root":{{json .DockerRootDir}}}'], stage="daemon_info"))
+              require(command(["docker", "info", "--format", "{{.ID}}"], stage="default_daemon_info") == daemon["id"])
               REPORT["filesystem_docker"] = filesystem(daemon["root"])
               usage = [json.loads(line) for line in command(docker + ["system", "df", "--format",
-                                                                        "{{json .}}"]).splitlines()]
+                                                                        "{{json .}}"], stage="system_df").splitlines()]
               usage = [{key: item.get(key) for key in ("Type", "TotalCount", "Active", "Size", "Reclaimable")}
                        for item in usage]
-              ids = command(docker + ["ps", "-aq", "--no-trunc"]).split()
+              output["system_df"] = usage
+              capture("docker_image_usage_detail", lambda: image_usage_detail(docker))
+              ids = command(docker + ["ps", "-aq", "--no-trunc"], stage="container_list").split()
               require(len(ids) <= LIMITS["docker_objects"]
                       and all(re.fullmatch(r"[0-9a-f]{64}", item) for item in ids))
               form = ('{"id":{{json .Id}},"name":{{json .Name}},"image_id":{{json .Image}},'
@@ -429,9 +459,12 @@ jobs:
               containers = []
               for start in range(0, len(ids), 100):
                   containers.extend(json.loads(line) for line in command(docker + [
-                      "container", "inspect", *ids[start:start + 100], "--format", form]).splitlines())
+                      "container", "inspect", *ids[start:start + 100], "--format", form], stage="container_inspect").splitlines())
               require({item["id"] for item in containers} == set(ids))
-              stopped, references, logs = [], {}, []
+              output.update(containers_total=len(containers), running_count=sum(bool(item["running"]) for item in containers),
+                            container_inventory_complete=True)
+              stopped, references, logs = output["stopped"], {}, output["container_logs"]
+              output["stage"] = "container_log_metadata"
               for item in containers:
                   require(re.fullmatch(r"sha256:[0-9a-f]{64}", item["image_id"]))
                   references.setdefault(item["image_id"], {"running": 0, "stopped": 0})
@@ -451,19 +484,23 @@ jobs:
                   project = str(item["project"] or "")
                   row["compose_project"] = project if re.fullmatch(r"iusentra(?:[-_](?:prod|production|hetzner|local))?", project) else None
                   append(stopped, row)
-              image_ids = sorted(set(command(docker + ["image", "ls", "-aq", "--no-trunc"]).split()))
+              image_ids = sorted(set(command(docker + ["image", "ls", "-aq", "--no-trunc"], stage="image_list").split()))
               require(len(image_ids) <= LIMITS["docker_objects"]
                       and all(re.fullmatch(r"sha256:[0-9a-f]{64}", item) for item in image_ids))
-              images = []
+              images = output["images"]
+              output["stage"] = "rollback_metadata"
               rollback = rollback_metadata()
-              repo_head = command(["git", "-C", "/opt/iusentra/repo", "rev-parse", "HEAD"])
+              output["rollback"] = rollback
+              repo_head = command(["git", "-C", "/opt/iusentra/repo", "rev-parse", "HEAD"], stage="repository_head")
               require(re.fullmatch(r"[0-9a-f]{40}", repo_head))
+              output["repository_head"] = repo_head
               for start in range(0, len(image_ids), 100):
                   for line in command(docker + ["image", "inspect", *image_ids[start:start + 100],
                           "--format", '{"id":{{json .Id}},"tags":{{json .RepoTags}},"bytes":{{json .Size}},'
-                          '"revision":{{json (index .Config.Labels "org.opencontainers.image.revision")}},'
-                          '"version":{{json (index .Config.Labels "org.opencontainers.image.version")}},'
-                          '"title":{{json (index .Config.Labels "org.opencontainers.image.title")}}}']).splitlines():
+                          '"revision":{{with .Config}}{{with .Labels}}{{json (index . "org.opencontainers.image.revision")}}{{else}}null{{end}}{{else}}null{{end}},'
+                          '"version":{{with .Config}}{{with .Labels}}{{json (index . "org.opencontainers.image.version")}}{{else}}null{{end}}{{else}}null{{end}},'
+                          '"title":{{with .Config}}{{with .Labels}}{{json (index . "org.opencontainers.image.title")}}{{else}}null{{end}}{{else}}null{{end}}}'],
+                          stage="image_inspect").splitlines():
                       item = json.loads(line)
                       tags = item.pop("tags") or []
                       title, version, revision = item.pop("title"), item.pop("version"), item.pop("revision")
@@ -478,13 +515,11 @@ jobs:
                       item["protected_by_rollback_reference"] = bool(set(tags) & set(rollback["references"]))
                       item["matches_repository_head_tag"] = any(tag.rsplit(":", 1)[-1] == repo_head for tag in item["iusentra_tags"])
                       append(images, item)
-              capture("docker_image_usage_detail", lambda: image_usage_detail(docker))
-              return {"system_df": usage, "containers_total": len(containers),
-                      "running_count": sum(bool(item["running"]) for item in containers),
-                      "stopped": stopped, "images": images, "container_logs": logs,
-                      "repository_head": repo_head, "rollback": rollback,
-                      "unrecognized_names_and_labels_hashed": True,
-                      "reclaimable_is_not_cleanup_authorization": True}
+              require(len(images) == len(image_ids) and {item["id"] for item in images} == set(image_ids))
+              output["image_inventory_complete"] = True
+              output["complete"] = len(REPORT["errors"]) == errors_before
+              output["stage"] = "complete" if output["complete"] else "incomplete"
+              return output
 
           def source_metadata(source):
               require(isinstance(source, str) and len(source) <= 4096)

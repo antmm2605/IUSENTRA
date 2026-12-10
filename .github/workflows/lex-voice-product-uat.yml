@@ -22,13 +22,19 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           persist-credentials: false
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.22.0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          cache: pnpm
+          cache-dependency-path: pnpm-lock.yaml
       - name: Bundle the real React feature for isolated acceptance
-        working-directory: frontend
         run: |
           set -euo pipefail
-          npm ci --ignore-scripts --no-audit --no-fund
-          node_modules/.bin/esbuild src/features/lex/voicePilotTestEntry.tsx --bundle --jsx=automatic \
-            --define:process.env.NODE_ENV='"production"' --outfile=../lex-voice-uat.js
+          pnpm install --frozen-lockfile
+          pnpm --filter @iusentra/studio exec vite build --config vite.voice-uat.config.ts
       - name: Build offline speech and Chromium
         working-directory: experiments/lex_voice
         run: |
@@ -57,6 +63,6 @@ jobs:
           docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,size=256m \
             --cap-drop ALL --security-opt no-new-privileges \
             --env HOME=/tmp --env PYTHONDONTWRITEBYTECODE=1 --env PYTHONPATH=/repo:/repo/tests:/app \
-            --env REQUIRE_REAL_LEX_VOICE=1 --env LEX_VOICE_UAT_BUNDLE=/repo/lex-voice-uat.js \
+            --env REQUIRE_REAL_LEX_VOICE=1 --env LEX_VOICE_UAT_BUNDLE=/repo/lex-voice-uat-dist/lex-voice-uat.js \
             --mount "type=bind,source=$PWD,target=/repo,readonly" \
             -w /repo lex-voice-app-uat sh -ec 'python -m unittest discover -s tests -p test_voice_consultazione.py -v && python /repo/experiments/lex_voice/product_voice_browser.py'

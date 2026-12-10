@@ -140,9 +140,23 @@ jobs:
                   return {"path": path, "device": info.st_dev,
                           "total_bytes": value.f_blocks * value.f_frsize,
                           "available_bytes": value.f_bavail * value.f_frsize,
+                          "free_bytes_including_reserved": value.f_bfree * value.f_frsize,
+                          "fragment_size_bytes": value.f_frsize,
                           "available_inodes": value.f_favail, "total_inodes": value.f_files}
               finally:
                   os.close(fd)
+
+          def command_error_code(stderr):
+              message = stderr[:8192].lower() if isinstance(stderr, str) else ""
+              for code, patterns in (
+                  ("image_not_found", ("no such image", "no such object", "image not found")),
+                  ("missing_field", ("can't evaluate field", "cannot evaluate field", "map has no entry for key", "missing field", "unknown column")),
+                  ("nil_value", ("nil pointer", "index of untyped nil", "nil value")),
+                  ("template_error", ("template:", "template parsing", "parsing template", "template parse")),
+              ):
+                  if any(pattern in message for pattern in patterns):
+                      return code
+              return "unavailable"
 
           def command(args, *, stage=None):
               progress = REPORT.get("docker") if stage is not None else None
@@ -154,7 +168,8 @@ jobs:
                                         timeout=max(1, min(20, 115 - (time.monotonic() - START)))).stdout.strip()
               except subprocess.CalledProcessError as exc:
                   if isinstance(progress, dict):
-                      progress.setdefault("command_failures", []).append({"stage": stage, "exit_code": exc.returncode})
+                      progress.setdefault("command_failures", []).append({
+                          "stage": stage, "exit_code": exc.returncode, "error_code": command_error_code(exc.stderr)})
                   raise
 
           def technical_name(value):
@@ -171,19 +186,20 @@ jobs:
                        "rollback", "builds", "spool", "diagnostics", "images", "containers", "bundles", "delivery",
                        "outgoing", "preservation", "hotfixes", "quarantine", "server", "initial", "preflight",
                        "predeploy", "restore", "migration", "migrations", "copies", "copy", "technical",
-                       "structured", "previous", "staged"}
+                       "structured", "previous", "staged", "db", "pg", "postgres", "postgresql", "sql"}
               tokens = re.split(r"[-_.]+", name.lower().strip("."))
               technical = sorted(set(tokens) & words)
               safe = bool(technical) and len(name) <= 160 and all(token in words or re.fullmatch(
                   r"(?:[0-9a-f]{8,64}|[12][0-9]{3}|[0-9]{2}|[12][0-9]{7}|v[0-9]{1,3}|"
-                  r"tar|tgz|zip|gz|zstd|zst|xz|bz2|oci|image|save|partial|part(?:[a-z]{2,8}|[0-9]{2}))", token) for token in tokens)
+                  r"tar|tgz|zip|gz|zstd|zst|xz|bz2|oci|image|save|dump|pgdump|partial|part(?:[a-z]{2,8}|[0-9]{2}))", token) for token in tokens)
               return {"technical_category_tokens": technical, "technical_basename": name if safe else None,
                       "classification_basis": "name_tokens_only_not_content_or_removal_proof"}
 
           def suffix_category(name):
               lower = name.lower()
               for suffix in (".tar.zstd", ".tar.gz", ".tar", ".tgz", ".zip", ".gz", ".xz", ".bz2", ".zst",
-                             ".oci", ".image", ".save", ".partial", ".sqlite", ".db", ".sql", ".bin", ".gguf"):
+                             ".oci", ".image", ".save", ".partial", ".dump", ".pgdump", ".pg_dump",
+                             ".sqlite", ".db", ".sql", ".bin", ".gguf"):
                   if lower.endswith(suffix):
                       return suffix
               if re.search(r"\.part[a-z]{2,8}$", lower):
@@ -193,6 +209,7 @@ jobs:
           def metadata_kind(name):
               lower = name.lower()
               for suffixes, kind in (((".log", ".log.gz", ".log.zst"), "log"),
+                  ((".dump", ".pgdump", ".pg_dump"), "postgres-dump"),
                   ((".tar", ".tgz", ".tar.zstd", ".zip", ".7z", ".gz", ".zst", ".xz", ".bz2",
                     ".oci", ".image", ".save", ".partial"), "archive"),
                   ((".py", ".pyc", ".js", ".ts", ".so", ".whl"), "code-or-package"),
@@ -397,6 +414,80 @@ jobs:
                       os.close(fd)
               return {"types": result, "write_probe_performed": False, "reflink_support_tested": False}
 
+          def block_device_inventory():
+              output = {"complete": False, "devices": [], "root_device": None,
+                        "root_device_verified": False, "start_units": "as_reported_by_lsblk",
+                        "write_probe_performed": False}
+              REPORT["block_device_inventory"] = output
+              kernel = re.compile(r"(?:(?:sd|vd|xvd)[a-z]{1,3}[0-9]{0,4}|nvme[0-9]{1,4}n[0-9]{1,4}(?:p[0-9]{1,4})?|dm-[0-9]{1,6})")
+              output["stage"] = "root_source"
+              source = command(["findmnt", "-n", "-o", "SOURCE", "--target", "/"])
+              require(isinstance(source, str) and 0 < len(source) <= 4096)
+              output["root_source_sha256"] = digest(source)
+              if source.startswith("/dev/") and kernel.fullmatch(source[5:]):
+                  output.update(root_device=source, root_device_verified=True)
+              output["stage"] = "lsblk"
+              try:
+                  value = json.loads(command(["lsblk", "--json", "--bytes", "--output", "KNAME,TYPE,SIZE,START,FSTYPE"]))
+              except subprocess.CalledProcessError as exc:
+                  output["command_error"] = {"stage": "lsblk", "exit_code": exc.returncode,
+                                             "error_code": command_error_code(exc.stderr)}
+                  raise
+              require(isinstance(value, dict) and isinstance(value.get("blockdevices"), list))
+              def number(value, optional=False):
+                  if value is None and optional:
+                      return None
+                  require(type(value) is int or isinstance(value, str) and re.fullmatch(r"[0-9]{1,20}", value))
+                  value = int(value)
+                  require(0 <= value < 2 ** 64)
+                  return value
+              def visit(items, parent=None, depth=0):
+                  require(depth <= LIMITS["depth"] and isinstance(items, list))
+                  for item in items:
+                      budget()
+                      require(isinstance(item, dict) and len(output["devices"]) < LIMITS["docker_objects"])
+                      name, kind, fstype = item.get("kname"), item.get("type"), item.get("fstype")
+                      require(isinstance(name, str) and 0 < len(name) <= 128)
+                      require(isinstance(kind, str) and re.fullmatch(r"[a-z][a-z0-9_+-]{0,31}", kind))
+                      require(fstype is None or isinstance(fstype, str) and re.fullmatch(r"[A-Za-z0-9_+.-]{0,40}", fstype))
+                      identity = digest(name)
+                      append(output["devices"], {"kernel_name": name if kernel.fullmatch(name) else None,
+                          "kernel_name_sha256": identity, "parent_id": parent, "type": kind,
+                          "size_bytes": number(item.get("size")), "start": number(item.get("start"), optional=True),
+                          "filesystem_type": fstype})
+                      visit(item.get("children", []), identity, depth + 1)
+              visit(value["blockdevices"])
+              output.update(complete=True, stage="complete")
+              return output
+
+          def ext4_block_inventory():
+              output = {"complete": False, "performed": False, "read_only": True}
+              REPORT["ext4_block_inventory"] = output
+              device = REPORT.get("block_device_inventory", {}).get("root_device")
+              types = REPORT.get("filesystem_types", {}).get("types", {})
+              if not device or types.get("/") != "ext4":
+                  return {**output, "reason": "technical_root_device_or_ext4_not_verified"}
+              info = os.lstat(device)
+              require(stat.S_ISBLK(info.st_mode) and info.st_rdev == REPORT.get("filesystem_root", {}).get("device"))
+              try:
+                  content = command(["tune2fs", "-l", device])
+              except subprocess.CalledProcessError as exc:
+                  output["command_error"] = {"stage": "ext4_header", "exit_code": exc.returncode,
+                                             "error_code": command_error_code(exc.stderr)}
+                  raise
+              allowed = {"Block count": "block_count", "Reserved block count": "reserved_block_count",
+                         "Free blocks": "free_blocks", "Block size": "block_size"}
+              numbers = {}
+              for line in content.splitlines():
+                  key, separator, value = line.partition(":")
+                  if separator and key.strip() in allowed:
+                      key, value = allowed[key.strip()], value.strip()
+                      require(key not in numbers and re.fullmatch(r"[0-9]{1,20}", value))
+                      numbers[key] = int(value)
+              require(numbers.keys() == set(allowed.values()))
+              output.update(numbers, complete=True, performed=True)
+              return output
+
           def image_usage_detail(docker):
               rows, header = [], None
               output = {"images": rows, "complete": False, "unknown_repository_names_emitted": False,
@@ -426,6 +517,7 @@ jobs:
               errors_before = len(REPORT["errors"])
               output = {"complete": False, "stage": "context_show", "stopped": [], "images": [], "container_logs": [],
                         "container_inventory_complete": False, "image_inventory_complete": False,
+                        "image_metadata_complete": False,
                         "unrecognized_names_and_labels_hashed": True,
                         "reclaimable_is_not_cleanup_authorization": True}
               REPORT["docker"] = output
@@ -496,17 +588,12 @@ jobs:
               output["repository_head"] = repo_head
               for start in range(0, len(image_ids), 100):
                   for line in command(docker + ["image", "inspect", *image_ids[start:start + 100],
-                          "--format", '{"id":{{json .Id}},"tags":{{json .RepoTags}},"bytes":{{json .Size}},'
-                          '"revision":{{with .Config}}{{with .Labels}}{{json (index . "org.opencontainers.image.revision")}}{{else}}null{{end}}{{else}}null{{end}},'
-                          '"version":{{with .Config}}{{with .Labels}}{{json (index . "org.opencontainers.image.version")}}{{else}}null{{end}}{{else}}null{{end}},'
-                          '"title":{{with .Config}}{{with .Labels}}{{json (index . "org.opencontainers.image.title")}}{{else}}null{{end}}{{else}}null{{end}}}'],
+                          "--format", '{"id":{{json .Id}},"tags":{{json .RepoTags}},"bytes":{{json .Size}}}'],
                           stage="image_inspect").splitlines():
                       item = json.loads(line)
                       tags = item.pop("tags") or []
-                      title, version, revision = item.pop("title"), item.pop("version"), item.pop("revision")
-                      item["oci_title_iusentra"] = title == "IUSENTRA"
-                      item["oci_revision"] = revision if re.fullmatch(r"[0-9a-f]{40}", str(revision or "")) else None
-                      item["oci_version"] = version if re.fullmatch(r"[0-9]+(?:\.[0-9]+){1,3}", str(version or "")) else None
+                      item.update(complete=False, labels_available=False, oci_title_iusentra=None,
+                                  oci_revision=None, oci_version=None)
                       item["iusentra_tags"] = [tag for tag in tags if re.fullmatch(
                           r"iusentra-(?:app|scheduler-worker|ocr-worker|frontend|presidi-frontend|frontend-audit):[A-Za-z0-9_.-]+", tag)]
                       item["other_tag_sha256"] = [digest(tag) for tag in tags if tag not in item["iusentra_tags"]]
@@ -517,6 +604,26 @@ jobs:
                       append(images, item)
               require(len(images) == len(image_ids) and {item["id"] for item in images} == set(image_ids))
               output["image_inventory_complete"] = True
+              # The proven base inventory is retained even if one optional OCI lookup fails.
+              label_format = ('{"id":{{json .Id}},'
+                  '"revision":{{with .Config}}{{with .Labels}}{{json (index . "org.opencontainers.image.revision")}}{{else}}null{{end}}{{else}}null{{end}},'
+                  '"version":{{with .Config}}{{with .Labels}}{{json (index . "org.opencontainers.image.version")}}{{else}}null{{end}}{{else}}null{{end}},'
+                  '"title":{{with .Config}}{{with .Labels}}{{json (index . "org.opencontainers.image.title")}}{{else}}null{{end}}{{else}}null{{end}}}')
+              for item in images:
+                  try:
+                      labels = json.loads(command(docker + ["image", "inspect", item["id"], "--format", label_format],
+                                                  stage="image_label_metadata"))
+                      require(isinstance(labels, dict) and labels.get("id") == item["id"])
+                      revision, version, title = labels["revision"], labels["version"], labels["title"]
+                      item.update(complete=True, labels_available=True, oci_title_iusentra=title == "IUSENTRA",
+                          oci_revision=revision if re.fullmatch(r"[0-9a-f]{40}", str(revision or "")) else None,
+                          oci_version=version if re.fullmatch(r"[0-9]+(?:\.[0-9]+){1,3}", str(version or "")) else None)
+                  except Exception as exc:
+                      item["label_error"] = {"stage": "image_label_metadata", "kind": type(exc).__name__}
+                      if isinstance(exc, subprocess.CalledProcessError):
+                          item["label_error"].update(exit_code=exc.returncode, error_code=command_error_code(exc.stderr))
+                      error("image_label_metadata", exc)
+              output["image_metadata_complete"] = all(item["labels_available"] for item in images)
               output["complete"] = len(REPORT["errors"]) == errors_before
               output["stage"] = "complete" if output["complete"] else "incomplete"
               return output
@@ -724,6 +831,8 @@ jobs:
           try:
               capture("filesystem_root", lambda: filesystem("/"))
               capture("filesystem_types", filesystem_types)
+              capture("block_device_inventory", block_device_inventory)
+              capture("ext4_block_inventory", ext4_block_inventory)
               capture("docker", docker_inventory)
               for role, path in ROOTS.items():
                   capture("backups_" + role, lambda role=role, path=path: backup_inventory(role, path))

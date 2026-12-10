@@ -60,7 +60,7 @@ def make_fixtures(root, worker):
         assert agenda_path
         agenda = Agenda(db_path=agenda_path, studio_db=db)
         agenda.aggiungi("Udienza di prova", TipoAppuntamento.UDIENZA, future.isoformat(),
-                       fascicolo_id=case.id)
+                       id_fascicolo=case.id)
         return {"case":case.id, "username":user.username, "password":password, "studio_slug":record.slug}
 
     return app, tenant("voce-demo-a", "avvocato-uat-a", "Fascicolo dimostrativo Lex", 10), tenant(
@@ -90,6 +90,10 @@ def verify(url, first, second, waves):
         assert result.json().get("esito") == "accesso"
         page.goto(url + "/fascicoli/" + first["case"], wait_until="domcontentloaded")
         expect(page.locator(MARKER)).to_have_attribute("content","1", timeout=25000)
+        assert page.evaluate("window.isSecureContext && Boolean(navigator.mediaDevices?.getUserMedia)")
+        for module in ("turns.mjs", "worklet.mjs"):
+            asset = context.request.get(url + "/api/assistente/voce/assets/" + module, max_redirects=0)
+            assert asset.status == 200 and "javascript" in asset.headers.get("content-type", ""), module
         csrf = page.locator('meta[name="csrf-token"]').get_attribute("content")
         assert csrf
         for forbidden in (second["case"], "FASCICOLO-UAT-INESISTENTE"):

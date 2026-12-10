@@ -52,5 +52,24 @@ jobs:
           if len(output.encode("utf-8")) > 128 * 1024:
               raise SystemExit("Report CI oltre il budget di visualizzazione")
           print("COVERAGE_DIAGNOSIS " + output)
+          changed = ("lex/context/document_context.py", "lex/harness/__init__.py",
+                     "lex/http_ricerca_studio.py", "lex/retrieval/documenti.py")
+          if sorted(report.get("changed_sources", [])) != sorted(changed):
+              raise SystemExit("Perimetro sorgenti modificati discordante")
+          measurements = {}
+          for name in ("baseline-measurement.json", "candidate-measurement.json"):
+              matches = list(root.rglob(name))
+              if len(matches) != 1:
+                  raise SystemExit("Numero inatteso di misure CI")
+              measured = matches[0]
+              if (measured.is_symlink() or not measured.resolve().is_relative_to(root)
+                      or measured.stat().st_size > 32 * 1024**2):
+                  raise SystemExit("Misura CI fuori perimetro")
+              data = json.loads(measured.read_text(encoding="utf-8"))
+              measurements[name] = {name: data["files"][name] for name in changed}
+          details = json.dumps(measurements, ensure_ascii=True, sort_keys=True)
+          if len(details.encode("utf-8")) > 128 * 1024:
+              raise SystemExit("Dettaglio sorgenti oltre il budget di visualizzazione")
+          print("COVERAGE_SOURCE_MEASUREMENTS " + details)
           print("Diagnosi in sola lettura: nessun gate modificato o sostituito.")
           PY

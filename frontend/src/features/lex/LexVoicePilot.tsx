@@ -10,8 +10,14 @@ function Colloquio({caseId}: {caseId: string}) {
   useEffect(() => {
     const close = () => { controller.current?.stop(); controller.current = null }
     const hide = () => { close(); setPhase('idle'); setStatus('Microfono spento'); setReply('') }
+    const visibility = () => { if (document.visibilityState === 'hidden') hide() }
     window.addEventListener('pagehide', hide)
-    return () => { window.removeEventListener('pagehide', hide); close() }
+    document.addEventListener('visibilitychange', visibility)
+    return () => {
+      window.removeEventListener('pagehide', hide)
+      document.removeEventListener('visibilitychange', visibility)
+      close()
+    }
   }, [])
 
   async function toggle() {

@@ -27,6 +27,12 @@ MIC = """
     destination = context.createMediaStreamDestination();
     return destination.stream;
   };
+  window.uatMicTrackStates = () => destination?.stream.getAudioTracks().map(t => t.readyState) ?? [];
+  window.hideSyntheticDocument = () => {
+    Object.defineProperty(document, 'visibilityState', { configurable:true, value:'hidden' });
+    document.dispatchEvent(new Event('visibilitychange'));
+    delete document.visibilityState;
+  };
   window.supplyMicrophoneAudio = async b64 => {
     const bytes = Uint8Array.from(atob(b64), x => x.charCodeAt(0));
     const input = context.createBufferSource();
@@ -111,13 +117,22 @@ def verify(url, cookie, waves):
             expect(status).to_have_text("Ti ascolto…", timeout=1400)
         assert interruption.value.status == 204
         expect(region.get_by_text("Non posso confermare", exact=False)).to_be_visible(timeout=25000)
+        assert page.evaluate("window.uatMicTrackStates()") == ["live"]
+        page.evaluate("window.hideSyntheticDocument()")
+        expect(status).to_have_text("Microfono spento")
+        assert region.get_by_text("Non posso confermare", exact=False).count() == 0
+        assert page.evaluate("window.uatMicTrackStates()") == ["ended"]
+        # Returning to the document must not start recording again.
+        expect(region.get_by_role("button", name="Parla con Lex")).to_be_visible()
+        region.get_by_role("button", name="Parla con Lex").click()
+        expect(status).to_have_text("Ti ascolto…")
         page.get_by_role("button", name="Fascicolo non consultabile").click()
         expect(status).to_have_text("Microfono spento")
         assert region.get_by_text("Non posso confermare", exact=False).count() == 0
         region.get_by_role("button", name="Parla con Lex").click()
         expect(status).to_have_text("Colloquio di prova non disponibile.")
         assert region.get_by_text("alle 10:30", exact=False).count() == 0
-        print("PRODUCT_UAT React panel + authorized gateway: hearing, voice interrupt (gateway 204), PEC, navigation, denial", flush=True)
+        print("PRODUCT_UAT React panel + authorized gateway: hearing, voice interrupt (gateway 204), PEC, hidden-tab release, navigation, denial", flush=True)
         browser.close()
 
 

@@ -1,0 +1,232 @@
+name: Attribuzione completa spazio server in sola lettura
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/diagnose-full-disk-20261210.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: diagnose-full-disk-readonly
+  cancel-in-progress: false
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+  HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
+  HETZNER_USER: ${{ vars.HETZNER_USER || 'root' }}
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 7
+    steps:
+      - name: Misura tutto il filesystem e i file eliminati ancora aperti
+        env:
+          SSH_KEY: ${{ secrets.HETZNER_SSH_PRIVATE_KEY }}
+          KNOWN_HOSTS: ${{ secrets.HETZNER_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          umask 077
+          test -n "$SSH_KEY"
+          test -n "$KNOWN_HOSTS"
+          mkdir -p "$HOME/.ssh" artifacts/full-disk
+          printf '%s\n' "$SSH_KEY" > "$HOME/.ssh/id_deploy"
+          printf '%s\n' "$KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
+          trap 'rm -f "$HOME/.ssh/id_deploy" "$HOME/.ssh/known_hosts"' EXIT
+          ssh-keygen -y -f "$HOME/.ssh/id_deploy" >/dev/null
+          ssh -i "$HOME/.ssh/id_deploy" -o BatchMode=yes -o IdentitiesOnly=yes \
+            -o ConnectTimeout=15 -o ServerAliveInterval=20 -o ServerAliveCountMax=3 \
+            -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+            -o GlobalKnownHostsFile=/dev/null "$HETZNER_USER@$HETZNER_HOST" \
+            'python3 -I -B -' > artifacts/full-disk/report.json <<'PY'
+          import hashlib
+          import json
+          import os
+          import signal
+          import stat
+          import subprocess
+          import time
+          from datetime import datetime, timezone
+
+          START = time.monotonic()
+          MAX_SECONDS = 300
+          KNOWN = {
+              '/', '/opt', '/var', '/usr', '/home', '/root', '/tmp', '/etc', '/srv', '/boot',
+              '/var/lib', '/var/cache', '/var/log', '/var/tmp', '/var/backups',
+              '/var/lib/docker', '/var/lib/docker/containers', '/var/lib/docker/overlay2',
+              '/var/lib/docker/image', '/var/lib/docker/buildkit', '/var/lib/docker/volumes',
+              '/var/lib/containerd', '/var/lib/containerd/io.containerd.content.v1.content',
+              '/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs',
+              '/root/.cache', '/root/.cache/pip', '/root/.cache/huggingface', '/root/.ollama',
+              '/opt/iusentra', '/opt/iusentra/repo', '/opt/iusentra/backups',
+              '/opt/iusentra/data', '/opt/iusentra/data/tenants', '/opt/iusentra/data/backup',
+              '/opt/iusentra/data/intelligence', '/opt/iusentra/data/ollama',
+              '/opt/iusentra/data/normativa', '/opt/iusentra/data/fonti_ufficiali',
+              '/opt/iusentra/tmp-backup-snapshot', '/opt/iusentra/openga',
+              '/opt/iusentra/portainer', '/opt/iusentra/caddy_config', '/opt/iusentra/caddy_data',
+          }
+          MODULES = {
+              'backup', 'backups', 'cache', 'tmp', 'temp', 'ollama', 'models', 'downloads',
+              'intelligence', 'documenti_ai', 'documenti', 'fascicoli', 'email', 'pec',
+              'allegati', 'archivio', 'normativa', 'fonti_ufficiali', 'output', 'uploads',
+              'studio.db', 'studio.db-wal', 'studio.db-shm', 'data', 'ocr', 'rag',
+          }
+          report = {'schema_version': 1, 'mode': 'read_only_full_disk_metadata',
+              'started_at': datetime.now(timezone.utc).isoformat(), 'ok': True, 'errors': [],
+              'cleanup_performed': False, 'file_contents_read': False,
+              'database_opened': False, 'application_code_executed': False,
+              'private_paths_exported': False, 'atomic_snapshot': False,
+              'directory_totals_overlap': True, 'deletion_authorized_by_report': False}
+
+          def expired(signum, frame):
+              raise TimeoutError('observation_budget')
+
+          signal.signal(signal.SIGALRM, expired)
+          signal.alarm(MAX_SECONDS)
+
+          def digest(value):
+              return hashlib.sha256(os.fsencode(value)).hexdigest()
+
+          def space():
+              s = os.statvfs('/')
+              return {'total_bytes': s.f_blocks * s.f_frsize,
+                  'used_bytes': (s.f_blocks - s.f_bfree) * s.f_frsize,
+                  'available_bytes': s.f_bavail * s.f_frsize,
+                  'reserved_free_bytes': (s.f_bfree - s.f_bavail) * s.f_frsize}
+
+          def label(path):
+              return {'path': path if path in KNOWN else None,
+                  'path_sha256': digest(path),
+                  'parent_sha256': digest(os.path.dirname(path.rstrip('/')) or '/')}
+
+          def du(root, depth, seconds):
+              # GNU du uses allocated blocks, does not follow symlinks, and counts hard links once.
+              command = ['du', '-x', '-a', '--max-depth=' + str(depth), '--block-size=1', '--null', root]
+              remaining = MAX_SECONDS - (time.monotonic() - START) - 5
+              if remaining <= 0:
+                  raise TimeoutError('observation_budget')
+              try:
+                  result = subprocess.run(command, capture_output=True, timeout=min(seconds, remaining), check=False)
+                  raw_output, raw_error, exit_code, timed_out = result.stdout, result.stderr, result.returncode, False
+              except subprocess.TimeoutExpired as exc:
+                  raw_output, raw_error, exit_code, timed_out = exc.stdout or b'', exc.stderr or b'', None, True
+              rows = []
+              for raw in raw_output.split(b'\0')[:-1]:
+                  if not raw:
+                      continue
+                  size, raw_path = raw.split(b'\t', 1)
+                  path = os.fsdecode(raw_path)
+                  if not size.isdigit() or not (path == root or path.startswith(root.rstrip('/') + '/')):
+                      raise ValueError('invalid_du_row')
+                  rows.append((path, int(size)))
+              rows.sort(key=lambda row: row[1], reverse=True)
+              selected = [(path, size) for path, size in rows if path in KNOWN]
+              selected += [(path, size) for path, size in rows if path not in KNOWN][:250]
+              return {'complete': exit_code == 0 and not timed_out, 'exit_code': exit_code,
+                  'timed_out': timed_out, 'stderr_sha256': hashlib.sha256(raw_error).hexdigest(),
+                  'root': root, 'max_depth': depth, 'metadata_only': True,
+                  'same_filesystem': True, 'symlinks_followed': False,
+                  'all_rows': len(rows), 'omitted_rows': len(rows) - len(selected),
+                  'rows': [{**label(path), 'allocated_bytes': size} for path, size in selected]}, rows
+
+          def open_deleted():
+              objects = {}
+              seen_fds = 0
+              unavailable = 0
+              for pid in os.listdir('/proc'):
+                  if time.monotonic() - START >= MAX_SECONDS - 5:
+                      raise TimeoutError('observation_budget')
+                  if not pid.isdigit():
+                      continue
+                  try:
+                      fds = os.listdir('/proc/' + pid + '/fd')
+                  except (FileNotFoundError, PermissionError):
+                      unavailable += 1
+                      continue
+                  for number in fds:
+                      seen_fds += 1
+                      if seen_fds > 150000:
+                          raise TimeoutError('fd_budget')
+                      fdpath = '/proc/' + pid + '/fd/' + number
+                      try:
+                          info = os.stat(fdpath)
+                          if not stat.S_ISREG(info.st_mode) or info.st_nlink != 0 or info.st_blocks == 0:
+                              continue
+                          key = (info.st_dev, info.st_ino)
+                          item = objects.setdefault(key, {'device': info.st_dev, 'inode': info.st_ino,
+                              'allocated_bytes': info.st_blocks * 512, 'logical_bytes': info.st_size,
+                              'process_ids': [], 'root_device': info.st_dev == os.stat('/').st_dev})
+                          if int(pid) not in item['process_ids']:
+                              item['process_ids'].append(int(pid))
+                      except (FileNotFoundError, PermissionError):
+                          unavailable += 1
+              return {'complete': True, 'fd_count': seen_fds, 'unavailable': unavailable,
+                  'unique_objects': len(objects), 'allocated_bytes': sum(x['allocated_bytes'] for x in objects.values()),
+                  'root_device_allocated_bytes': sum(x['allocated_bytes'] for x in objects.values() if x['root_device']),
+                  'rows': sorted(objects.values(), key=lambda x: x['allocated_bytes'], reverse=True)[:50],
+                  'scope': 'regular_unlinked_files_with_open_fds_on_all_devices',
+                  'memory_mappings_without_open_fds_measured': False}
+
+          def observe(name, action):
+              try:
+                  report[name] = action()
+                  if isinstance(report[name], dict) and report[name].get('complete') is False:
+                      report['ok'] = False
+              except Exception as exc:
+                  report['ok'] = False
+                  report['errors'].append({'section': name, 'kind': type(exc).__name__})
+
+          try:
+              report['filesystem_before'] = space()
+              observe('whole_filesystem', lambda: du('/', 4, 140)[0])
+              def tenant_usage():
+                  metadata, rows = du('/opt/iusentra/data/tenants', 2, 70)
+                  totals = {}
+                  top_level_entries = 0
+                  for path, size in rows:
+                      relative = path.removeprefix('/opt/iusentra/data/tenants').strip('/')
+                      parts = relative.split('/') if relative else []
+                      if len(parts) == 1:
+                          top_level_entries += 1
+                      elif len(parts) == 2:
+                          name = parts[1] if parts[1] in MODULES else 'other'
+                          totals[name] = totals.get(name, 0) + size
+                  return {**metadata, 'top_level_entries': top_level_entries,
+                      'module_aggregate_bytes': totals, 'tenant_names_exported': False}
+              observe('tenant_modules', tenant_usage)
+              observe('open_deleted_files', open_deleted)
+              report['filesystem_after'] = space()
+          finally:
+              signal.alarm(0)
+              report['elapsed_seconds'] = round(time.monotonic() - START, 3)
+              report['finished_at'] = datetime.now(timezone.utc).isoformat()
+              print(json.dumps(report, ensure_ascii=True, indent=2))
+          PY
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          path = Path('artifacts/full-disk/report.json')
+          report = json.loads(path.read_text())
+          report['workflow'] = {key: os.environ[key] for key in ('GITHUB_SHA', 'GITHUB_RUN_ID', 'GITHUB_RUN_ATTEMPT')}
+          path.write_text(json.dumps(report, ensure_ascii=True, indent=2) + '\n')
+          print('FULL_DISK_DIAGNOSIS ' + json.dumps({
+              'ok': report['ok'], 'errors': report['errors'],
+              'filesystem': report.get('filesystem_after'),
+              'known_roots': [row for row in report.get('whole_filesystem', {}).get('rows', []) if row['path']],
+              'tenant_modules': report.get('tenant_modules', {}).get('module_aggregate_bytes'),
+              'open_deleted_root_bytes': report.get('open_deleted_files', {}).get('root_device_allocated_bytes'),
+              'open_deleted_all_devices_bytes': report.get('open_deleted_files', {}).get('allocated_bytes'),
+          }, sort_keys=True))
+          raise SystemExit(0 if report['ok'] else 1)
+          PY
+      - name: Conserva sole misure tecniche
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: full-disk-readonly-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifacts/full-disk/report.json
+          if-no-files-found: error
+          retention-days: 7

@@ -45,7 +45,7 @@ jobs:
           done
           curl -fsSL --proto '=https' --retry 2 --max-time 90 --max-filesize 65000000 \
             https://alphacephei.com/vosk/models/vosk-model-small-it-0.22.zip -o models/streaming/vosk.zip
-          sha256sum models/streaming/vosk.zip
+          echo '9ec65e75861d1c6c2e457cccd932705340dcdf233f5b239f00733b4de0bf3267  models/streaming/vosk.zip' | sha256sum --check
           python3 - <<'PY'
           from pathlib import PurePosixPath
           from zipfile import ZipFile
@@ -66,7 +66,7 @@ jobs:
         run: |
           set -euo pipefail
           checkout=$(realpath ../..)
-          for profile in whisper vosk; do
+          for profile in whisper vosk guarded; do
             docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,size=128m \
               --cpus 2 --memory 2g --pids-limit 96 --cap-drop ALL --security-opt no-new-privileges \
               --env PYTHONDONTWRITEBYTECODE=1 --env PYTHONPATH=/repo:/repo/tests:/app \

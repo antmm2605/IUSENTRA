@@ -492,6 +492,8 @@ compose_up_with_cleanup() { printf 'rollout\n' >> "$TRACE"; }
     (None, None, None),
     ([], None, {}),
     (["python", "/app/deploy/translation/run_verified_worker.py"], {"Status": "healthy"}, None),
+    (None, None, {"io.iusentra.purpose": "voice-pilot"}),
+    (["other-entrypoint"], None, {"io.iusentra.purpose": "voice-pilot"}),
 ])
 def test_real_docker_cli_formats_synthetic_container_metadata(tmp_path, entrypoint, health, labels):
     """Formatter Docker vero; unico endpoint un'API HTTP locale con dati sintetici."""
@@ -510,6 +512,12 @@ def test_real_docker_cli_formats_synthetic_container_metadata(tmp_path, entrypoi
             "Config": {"Image": "iusentra-app:" + CURRENT, "Entrypoint": entrypoint, "Labels": labels,
                        "Env": ["SYNTHETIC_SECRET=must-not-appear"], "Cmd": ["must-not-appear"]},
             "Mounts": [{"Type": "bind", "Source": data, "Destination": "/data"}]}
+    voice = (labels or {}).get("io.iusentra.purpose") == "voice-pilot"
+    if voice:
+        body["Config"]["Cmd"] = ["python", "server.py"]
+        body["HostConfig"] = {"NetworkMode": "none"}
+        body["Mounts"].append({"Type": "bind", "Source": "/var/lib/iusentra-lex-voice-pilot",
+                               "Destination": "/run/voice", "RW": True})
     requests = []
 
     class Handler(BaseHTTPRequestHandler):
@@ -557,6 +565,8 @@ def test_real_docker_cli_formats_synthetic_container_metadata(tmp_path, entrypoi
     assert value["project"] == (labels or {}).get("com.docker.compose.project", "")
     assert value["compose_hash"] == (labels or {}).get("com.docker.compose.config-hash", "")
     assert value["translation"] is (entrypoint == ["python", "/app/deploy/translation/run_verified_worker.py"])
+    assert value["voice_pilot"] is (voice and entrypoint is None)
+    assert value["voice_socket_dir"] == ("/var/lib/iusentra-lex-voice-pilot" if voice else "")
     assert "must-not-appear" not in result.stdout and "Env" not in result.stdout and "Cmd" not in result.stdout
     assert requests and all(method in ("GET", "HEAD") for method, _ in requests)
 
@@ -850,3 +860,35 @@ def test_real_docker_image_inspect_renders_complete_selected_json(tmp_path, labe
                       "version": (labels or {}).get("org.opencontainers.image.version", "")}
     assert "must-not-appear" not in result.stdout
     assert requests and all(method in ("GET", "HEAD") for method, _ in requests)
+
+
+def add_observed_voice_pilot(engine):
+    item = {**engine.items[0], "id": "4" * 64, "name": "iusentra-lex-voice-pilot",
+            "project": None, "service": None,
+            "image": "iusentra-lex-voice-pilot:29bd68f49035236f6bf25c20e273da3d36cf4119",
+            "image_id": "sha256:c1bc9c11dc837e81d9ff0556cdc6b020adb747f57c06f491dc89bc9b08ad1d4e",
+            "voice_pilot": True, "voice_socket_dir": "/var/lib/iusentra-lex-voice-pilot"}
+    engine.items.append(item)
+    return item
+
+
+def test_observed_voice_pilot_is_preserved_during_project_cache_cleanup(engine):
+    pilot = add_observed_voice_pilot(engine)
+    before = copy.deepcopy(pilot)
+    report = perform(engine)
+    assert report["ok"] and report["stack"]["categories"]["iusentra-lex-voice-pilot"] == 1
+    assert report["resources_preserved"] and report["runtime_before"] == report["runtime_after"]
+    assert pilot == before
+
+
+@pytest.mark.parametrize("field,value", [
+    ("name", "iusentra-lex-voice-pilot-other"), ("project", "foreign"),
+    ("image", "iusentra-lex-voice-pilot:other"), ("image_id", "sha256:" + "f" * 64),
+    ("voice_pilot", False), ("voice_socket_dir", "/another-project/socket"),
+])
+def test_voice_name_or_purpose_alone_does_not_authorize_cache_cleanup(engine, field, value):
+    pilot = add_observed_voice_pilot(engine)
+    pilot[field] = value
+    report = perform(engine)
+    assert not report["ok"] and report["errors"] == ["foreign_or_unverified_stack"]
+    assert report["resources_preserved"] and not engine.pruned

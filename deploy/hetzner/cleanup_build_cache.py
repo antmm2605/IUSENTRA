@@ -31,14 +31,21 @@ OFFLINE_PILOT_ROLES = {
     "iusentra-offline-pilot": ("web", "1f3612978dd804e1469b7623510c7fc759753a649c27874852bf36aa89b39bd9"),
     "iusentra-offline-pilot-worker": ("worker", "c41012c6906aaba92e913c7fedfde29382857336665c6c8290b7083ebadceb33"),
 }
+# Pilota legacy verificato: server.py coincide con il commit 29bd68f49035236f6bf25c20e273da3d36cf4119.
+# shortcut: solo questa immagine legacy, aggiornare la prova quando il pilota viene sostituito.
+VOICE_PILOT_IMAGE = "iusentra-lex-voice-pilot:29bd68f49035236f6bf25c20e273da3d36cf4119"
+VOICE_PILOT_IMAGE_ID = "sha256:c1bc9c11dc837e81d9ff0556cdc6b020adb747f57c06f491dc89bc9b08ad1d4e"
 PILOT_IMAGE_FORMAT = ('{"id":{{json .ID}},'
                       '"revision":{{json (index .Config.Labels "org.opencontainers.image.revision")}},'
                       '"version":{{json (index .Config.Labels "org.opencontainers.image.version")}},'
                       '"title":{{json (index .Config.Labels "org.opencontainers.image.title")}}}')
 # ID è il campo Go: Id forza il fallback JSON, che cambia i tipi e i campi null.
-CONTAINER_FORMAT = ('{{$data := ""}}{{$socket := ""}}{{range .Mounts}}'
+CONTAINER_FORMAT = ('{{$data := ""}}{{$socket := ""}}{{$voice := ""}}{{$isolated := false}}'
+                    '{{if .HostConfig}}{{if eq .HostConfig.NetworkMode "none"}}{{$isolated = true}}{{end}}{{end}}'
+                    '{{range .Mounts}}'
                     '{{if eq .Destination "/data"}}{{$data = .Source}}{{end}}'
-                    '{{if eq .Destination "/run/translation"}}{{$socket = .Source}}{{end}}{{end}}'
+                    '{{if eq .Destination "/run/translation"}}{{$socket = .Source}}{{end}}'
+                    '{{if and (eq .Destination "/run/voice") (eq .Type "bind") .RW}}{{$voice = .Source}}{{end}}{{end}}'
                     '{"id":{{json .ID}},"image_id":{{json .Image}},"image":{{json .Config.Image}},'
                     '"name":{{json .Name}},"running":{{json .State.Running}},"health":'
                     '{{if .State.Health}}{{json .State.Health.Status}}{{else}}"missing"{{end}},'
@@ -47,6 +54,10 @@ CONTAINER_FORMAT = ('{{$data := ""}}{{$socket := ""}}{{range .Mounts}}'
                     '"component":{{json (index .Config.Labels "io.iusentra.component")}},'
                     '"compose_hash":{{json (index .Config.Labels "com.docker.compose.config-hash")}},'
                     '"translation":{{json (eq (json .Config.Entrypoint) `["python","/app/deploy/translation/run_verified_worker.py"]`)}},'
+                    '"voice_pilot":{{json (and $isolated (eq (json .Config.Cmd) `["python","server.py"]`) '
+                    '(eq (json .Config.Entrypoint) `null`) '
+                    '(eq (json (index .Config.Labels "io.iusentra.purpose")) `"voice-pilot"`))}},'
+                    '"voice_socket_dir":{{json $voice}},'
                     '"data":{{json $data}},"socket_dir":{{json $socket}}}')
 # Buildx history usa text/template senza FuncMap Docker: solo builtin, quattro stringhe.
 HISTORY_FORMAT = ('{"context":"{{printf "%x" .Context}}","repository":"{{printf "%x" .VCSRepository}}",'
@@ -281,6 +292,11 @@ def stack_scope(items):
                 and item.get("image_revision") == OFFLINE_PILOT_REVISION and item.get("image_version") == OFFLINE_PILOT_VERSION
                 and item.get("image_title") == "IUSENTRA"):
             category = "iusentra-offline-pilot"
+        if (not category and not project and not service and name == "iusentra-lex-voice-pilot"
+                and item.get("image") == VOICE_PILOT_IMAGE and item.get("image_id") == VOICE_PILOT_IMAGE_ID
+                and item.get("voice_pilot") is True
+                and item.get("voice_socket_dir") == "/var/lib/iusentra-lex-voice-pilot"):
+            category = "iusentra-lex-voice-pilot"
         if not category and not project and item.get("component") == "openga" and image == "iusentra-openga" and re.fullmatch(r"iusentra-openga-[0-9a-f]{12}", name):
             category = "openga"
         if not category and project in (None, "", "translation") and service == "translation" and item.get("translation") is True and any(

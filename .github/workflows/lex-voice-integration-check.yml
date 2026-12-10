@@ -68,3 +68,21 @@ jobs:
             --mount "type=bind,source=$PWD,target=/repo,readonly" \
             -w /repo lex-voice-private-test \
             python -m unittest discover -s tests -p test_voice_consultazione.py -k offline_audio -v
+
+      - name: Run private Chromium preview with a virtual microphone
+        run: |
+          set -euo pipefail
+          docker build -f - -t lex-voice-private-chromium . <<'DOCKER'
+          FROM lex-voice-private-test
+          USER root
+          RUN apt-get update && apt-get install -y --no-install-recommends chromium fonts-liberation \
+              && rm -rf /var/lib/apt/lists/* \
+              && pip install --no-cache-dir playwright==1.51.0
+          USER 26518:26518
+          DOCKER
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,size=256m \
+            --cap-drop ALL --security-opt no-new-privileges \
+            --env HOME=/tmp --env PYTHONDONTWRITEBYTECODE=1 --env PYTHONPATH=/repo:/repo/tests:/app \
+            --mount "type=bind,source=$PWD,target=/repo,readonly" \
+            -w /repo lex-voice-private-chromium \
+            python /repo/experiments/lex_voice/preview_browser.py

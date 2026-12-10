@@ -3,6 +3,9 @@ import {VoiceTurns, SpeechGate, asWav} from '/turns.mjs';
 const toggle = document.querySelector('#toggle');
 const status = s => document.querySelector('#status').textContent = s;
 const metrics = document.querySelector('#metrics');
+const view = document.querySelector('#voice-view');
+let gate, changingView = false;
+const answer = document.querySelector('#answer');
 let stream, context, tap, source, opening = false, playing = false, activeCase = '';
 let client, seq = 0, speechEnded, lastPlayback, vadWaitMs = 0;
 const headers = () => ({'X-Voice-Client':client, 'X-Voice-Seq':String(seq)});
@@ -19,7 +22,7 @@ const turns = new VoiceTurns({
   status, stopAudio,
   async submit(wav, signal) {
     const response = await fetch('/api/turn', {
-      method:'POST', headers:{...headers(), 'Content-Type':'audio/wav', 'X-Voice-Case':activeCase},
+      method:'POST', headers:{...headers(), 'Content-Type':'audio/wav', ...(view ? {} : {'X-Voice-Case':activeCase})},
       body:wav, signal,
     });
     if (!response.ok) throw new Error('Voice turn unavailable');
@@ -31,7 +34,7 @@ const turns = new VoiceTurns({
     const buffer = await currentContext.decodeAudioData(bytes.buffer);
     if (signal.aborted || currentContext !== context) return;
     activeCase = result.case || '';
-    document.querySelector('#answer').textContent = result.text;
+    answer.textContent = result.text;
     source = currentContext.createBufferSource();
     source.buffer = buffer;
     source.connect(currentContext.destination);
@@ -73,6 +76,7 @@ async function end() {
   activeCase = '';
   if (current?.state !== 'closed') await current?.close();
   toggle.textContent = 'Inizia colloquio';
+  if (view) view.disabled = true;
   status('Microfono spento');
 }
 toggle.addEventListener('click', async () => {
@@ -86,8 +90,8 @@ toggle.addEventListener('click', async () => {
     context = new AudioContext({sampleRate:16000});
     await context.resume();
     await context.audioWorklet.addModule('/worklet.mjs');
-    client = crypto.randomUUID(); seq = 0;
-    const gate = new SpeechGate({
+    client ||= crypto.randomUUID();
+    const localGate = gate = new SpeechGate({
       rate:context.sampleRate,
       onStart() {
         seq++;
@@ -102,11 +106,12 @@ toggle.addEventListener('click', async () => {
     });
     tap = new AudioWorkletNode(context, 'microphone-tap');
     const localTap = tap;
-    tap.port.onmessage = ({data}) => { if (tap === localTap) gate.push(data, playing); };
+    tap.port.onmessage = ({data}) => { if (tap === localTap && !changingView) localGate.push(data, playing); };
     const silence = context.createGain();
     silence.gain.value = 0;
     context.createMediaStreamSource(stream).connect(tap).connect(silence).connect(context.destination);
     toggle.textContent = 'Termina colloquio';
+    if (view) view.disabled = false;
     status('Ti ascolto…');
   } catch {
     await end();
@@ -116,3 +121,30 @@ toggle.addEventListener('click', async () => {
   }
 });
 window.addEventListener('pagehide', () => { if (context) void end(); });
+
+view?.addEventListener('change', async () => {
+  if (!context || changingView) return;
+  changingView = true;
+  view.disabled = true;
+  seq++;
+  turns.setViewRevision(seq);
+  gate?.reset();
+  answer.textContent = '';
+  metrics.textContent = '';
+  status('Cambio fascicolo…');
+  try {
+    const response = await fetch('/api/view', {
+      method:'POST',
+      headers:{...headers(), 'Content-Type':'application/json'},
+      body:JSON.stringify({view:view.value}),
+    });
+    if (!response.ok) throw new Error('View unavailable');
+    status('Ti ascolto…');
+  } catch {
+    await end();
+    status('Fascicolo non disponibile.');
+  } finally {
+    view.disabled = !context;
+    changingView = false;
+  }
+});

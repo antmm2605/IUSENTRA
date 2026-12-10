@@ -42,6 +42,9 @@ export class VoiceTurns {
 export class SpeechGate {
   constructor({rate, onStart, onEnd}) {
     Object.assign(this, {rate, onStart, onEnd});
+    this.reset();
+  }
+  reset() {
     this.pre = []; this.voice = []; this.loud = 0; this.quiet = 0;
     this.total = 0; this.preSamples = 0; this.noise = 0.003;
   }

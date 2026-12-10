@@ -18,3 +18,7 @@ Ramo separato dal pilota già installato su Hetzner. Nessun aggiornamento dello 
 ### Riconoscimento italiano e misure
 
 Nel primo confronto reale nel runner, il riconoscimento con beam 3 impiegava circa 1,15–1,31 s sulle battute di prova, con 0,10–0,22 s per sintesi e trasporto. Il confronto con beam 1 non è risultato più veloce in quel campione e ha perso una domanda sull'udienza; resta un'alternativa di benchmark, non la scelta predefinita. Il runner non riproduce le prestazioni di Hetzner. Il browser ora include una stima separata dell'attesa di fine frase, che non era contata nella vecchia metrica, e dispone di un controllo per annullare una richiesta o riproduzione quando cambia il contesto della pagina. L'app web deve collegare quel controllo all'effettiva navigazione.
+
+### Collaudo nel browser
+
+`preview_browser.py` riusa Whisper/Piper e l'adattatore governato con fascicoli finti, su Chromium all'interno di un container senza rete esterna. Il listener di test è solo loopback; una sessione Flask firmata viene installata dal test e le viste sono scelte sul server da un insieme di fixture. Non è il login del prodotto e non pubblica un URL. Il test chiede l'udienza, interrompe Lex senza click con la domanda sulla PEC, cambia fascicolo durante una richiesta e confronta i riferimenti non consultabile e mancante. Registra stop e inizio del nuovo audio; non misura acustica reale del microfono o tempi di Hetzner.

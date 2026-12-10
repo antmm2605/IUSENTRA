@@ -36,6 +36,8 @@ jobs:
           set -euo pipefail
           pnpm install --frozen-lockfile
           pnpm --filter @iusentra/studio exec vite build --config vite.voice-uat.config.ts
+      - name: Build native IUSENTRA pages for the real-login test
+        run: pnpm --filter @iusentra/studio run build:vite
       - name: Build offline speech and Chromium
         working-directory: experiments/lex_voice
         run: |
@@ -67,3 +69,27 @@ jobs:
             --env REQUIRE_REAL_LEX_VOICE=1 --env LEX_VOICE_UAT_BUNDLE=/repo/lex-voice-uat-dist/lex-voice-uat.js \
             --mount "type=bind,source=$PWD,target=/repo,readonly" \
             -w /repo lex-voice-app-uat sh -ec 'python -m unittest discover -s tests -p test_voice_consultazione.py -v && python /repo/experiments/lex_voice/product_voice_browser.py'
+
+      - name: Build the real application test image
+        working-directory: experiments/lex_voice
+        run: |
+          set -euo pipefail
+          context=$(mktemp -d)
+          trap 'rm -rf -- "$context"' EXIT
+          cp ../../requirements.txt "$context/iusentra-requirements.txt"
+          docker build -f - -t lex-voice-app-uat-auth "$context" <<'DOCKER'
+          FROM lex-voice-app-uat
+          USER root
+          COPY iusentra-requirements.txt /tmp/iusentra-requirements.txt
+          RUN pip install --no-cache-dir -r /tmp/iusentra-requirements.txt 'pytest>=8,<9'
+          USER 26518:26518
+          DOCKER
+
+      - name: Sign into the private native application and use Parla con Lex
+        run: |
+          set -euo pipefail
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,size=512m \
+            --cpus 3 --memory 3g --pids-limit 180 --cap-drop ALL --security-opt no-new-privileges \
+            --env HOME=/tmp --env PYTHONDONTWRITEBYTECODE=1 --env PYTHONPATH=/repo:/repo/tests:/app \
+            --mount "type=bind,source=$PWD,target=/repo,readonly" \
+            -w /repo lex-voice-app-uat-auth python /repo/experiments/lex_voice/auth_voice_browser.py

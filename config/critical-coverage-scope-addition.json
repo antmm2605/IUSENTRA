@@ -1,6 +1,6 @@
 {
-  "baseline_sha": "94d23106fd982937fffcb0c5a8db9c6a450afb76",
-  "reason": "Estensione puntuale del perimetro critico per la consultazione Lex degli originali notificati già archiviati, con provenienza e controllo della visibilità. La baseline è quella selezionata dalla CI 48357636324. L'unico modulo aggiunto è dichiarato con l'impronta del sorgente; restano obbligatori assenza di righe precedentemente coperte perse, copertura non inferiore alla baseline nel perimetro comune, nel nuovo modulo e nel totale, misurati con dodici parti per revisione nello stesso ambiente.",
+  "baseline_sha": "453008868500b5ee0f388255e6f78b0c5130972c",
+  "reason": "Estensione puntuale del perimetro critico per la consultazione Lex degli originali notificati già archiviati, con provenienza e controllo della visibilità. La baseline è quella selezionata dalla CI 48447241954. L'unico modulo aggiunto è dichiarato con l'impronta del sorgente; restano obbligatori assenza di righe precedentemente coperte perse, copertura non inferiore alla baseline nel perimetro comune, nel nuovo modulo e nel totale, misurati con dodici parti per revisione nello stesso ambiente.",
   "files": {
     "lex/retrieval/originali_notificati.py": "6eb1ee42b065fc094d23d1d402c075bc27430a7bee705970a9aff77432dde61d"
   }

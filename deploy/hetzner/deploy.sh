@@ -483,10 +483,16 @@ if [ "${IUSENTRA_DEPLOY_DRIVER:-compose}" = "portainer" ]; then
   prepare_tracking_proposals_before_start
   python3 deploy/hetzner/portainer_deploy.py
 else
+  RELEASE_SHA="$(git rev-parse HEAD)"
   check_build_capacity
   docker compose --env-file "$ENV_FILE" -f "$COMPOSE_FILE" "${PROFILE_ARGS[@]}" build
   test -z "$(git status --porcelain)"
-  python3 deploy/hetzner/check_runtime_sources.py --repo "$REPO_DIR" --target "$(git rev-parse HEAD)"
+  python3 deploy/hetzner/check_runtime_sources.py --repo "$REPO_DIR" --target "$RELEASE_SHA"
+  test "$(git rev-parse HEAD)" = "$RELEASE_SHA"
+  # Libera la cache della build prima dei backup di migrazione con il lock attivo.
+  python3 deploy/hetzner/cleanup_build_cache.py --phase preflight \
+    --expected-sha "$RELEASE_SHA" --repo "$REPO_DIR" --deploy-lock-fd 9 \
+    --report "$IUSENTRA_HOME/build-cache-after-image-${RELEASE_SHA}-$$.json"
   prepare_release_registry
   adopt_termini_before_start
   prepare_scadenziario_before_start agenda

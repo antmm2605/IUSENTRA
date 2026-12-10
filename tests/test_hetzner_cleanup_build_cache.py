@@ -404,20 +404,29 @@ def test_same_inode_separate_open_cannot_bypass_parent_lock(engine):
         os.close(owner)
 
 
-@pytest.mark.parametrize("case,exit_code", [
-    ("build", 0), ("load", 0), ("reuse", 0), ("build_failure", 41), ("cleanup_failure", 42),
+@pytest.mark.parametrize("driver,case,exit_code", [
+    ("portainer", "build", 0), ("portainer", "load", 0), ("portainer", "reuse", 0),
+    ("portainer", "build_failure", 41), ("portainer", "cleanup_failure", 42),
+    ("compose", "build", 0), ("compose", "build_failure", 41), ("compose", "cleanup_failure", 42),
 ])
-def test_portainer_cleans_completed_image_before_any_preparation(tmp_path, case, exit_code):
+def test_completed_image_is_cleaned_before_any_preparation(tmp_path, driver, case, exit_code):
     source = SOURCE.with_name("deploy.sh").read_text()
     start = source.index('if [ "${IUSENTRA_DEPLOY_DRIVER:-compose}" = "portainer" ]; then')
-    end = source.index("\nelse\n  check_build_capacity", start)
-    branch = source[start:end] + "\nfi\n"
+    end = source.index("\nelse\n", start)
+    if driver == "compose":
+        start = end + len("\nelse\n")
+        end = source.index('\n  echo "Attendo health app..."', start)
+        branch = source[start:end]
+    else:
+        branch = source[start:end] + "\nfi\n"
     preamble = r"""
 set -euo pipefail
+PROFILE_ARGS=()
+CORE_BOOT_SERVICES=(redis app)
 git() { case "$*" in 'rev-parse HEAD') printf '%s\n' "$EXPECTED_SHA" ;; 'status --porcelain') : ;; *) return 90 ;; esac; }
 docker() {
   if [ "$1 $2" = 'image inspect' ]; then [ "$CASE" = reuse ]; return; fi
-  if [ "$1" = build ]; then
+  if [ "$1" = build ] || { [ "$1" = compose ] && [ "${!#}" = build ]; }; then
     printf 'build\n' >> "$TRACE"
     [ "$CASE" != build_failure ] || return 41
     return 0
@@ -430,6 +439,7 @@ python3() {
     */check_runtime_sources.py) printf 'sources\n' >> "$TRACE" ;;
     */cleanup_build_cache.py)
       printf 'cleanup %s\n' "$*" >> "$TRACE"
+      printf 'protected %s\n' "$IUSENTRA_DOCKER_KEEP_REFS" >> "$TRACE"
       [ "$CASE" != cleanup_failure ] || return 42 ;;
     */portainer_deploy.py) printf 'rollout\n' >> "$TRACE" ;;
     *) return 92 ;;
@@ -437,15 +447,21 @@ python3() {
 }
 check_build_capacity() { printf 'capacity\n' >> "$TRACE"; }
 prepare_release_registry() { printf 'registry\n' >> "$TRACE"; }
+adopt_termini_before_start() { printf 'writer-preparation\n' >> "$TRACE"; }
 prepare_scadenziario_before_start() { printf 'writer-preparation\n' >> "$TRACE"; }
 prepare_client_case_index_before_start() { printf 'indexes\n' >> "$TRACE"; }
 prepare_template_catalog_before_start() { printf 'templates\n' >> "$TRACE"; }
 prepare_tracking_proposals_before_start() { printf 'tracking\n' >> "$TRACE"; }
+cleanup_compose_conflict_containers() { printf 'conflicts\n' >> "$TRACE"; }
+compose_up_with_cleanup() { printf 'rollout\n' >> "$TRACE"; }
 """
     trace = tmp_path / "trace"
+    protected_refs = f"iusentra-app:{CURRENT} iusentra-app:{TARGET}"
     env = dict(os.environ, CASE=case, TRACE=str(trace), EXPECTED_SHA=TARGET,
                IUSENTRA_HOME=str(tmp_path), REPO_DIR=str(tmp_path / "repo"),
-               IUSENTRA_DEPLOY_DRIVER="portainer", IUSENTRA_DEPLOY_ADOPT_TERMINI="0",
+               ENV_FILE=str(tmp_path / "synthetic.env"), COMPOSE_FILE="synthetic-compose.yml",
+               IUSENTRA_DOCKER_KEEP_REFS=protected_refs,
+               IUSENTRA_DEPLOY_DRIVER=driver, IUSENTRA_DEPLOY_ADOPT_TERMINI="0",
                IUSENTRA_PREBUILT_IMAGE_URL="synthetic-image" if case == "load" else "")
     result = subprocess.run(["bash", "-c", preamble + branch], env=env,
                             capture_output=True, text=True, check=False, timeout=10)
@@ -463,6 +479,7 @@ prepare_tracking_proposals_before_start() { printf 'tracking\n' >> "$TRACE"; }
         assert "--phase preflight" in command and "--deploy-lock-fd 9" in command
         assert "--expected-sha " + TARGET in command
         assert "--report " + str(tmp_path / ("build-cache-after-image-" + TARGET + "-")) in command
+        assert "protected " + protected_refs in rows
     if case == "load":
         assert events.index("load") < events.index("cleanup") and "build" not in events and "capacity" not in events
     if case == "reuse":

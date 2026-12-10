@@ -321,7 +321,7 @@ def main(argv=None):
             with suppress(OSError):
                 temporary.unlink(missing_ok=True)
     print(json.dumps(report, sort_keys=True))
-    return 0 if report["ok"] else 1
+    return 0 if report["ok"] and report["cleanup_complete"] else 1
 
 
 if __name__ == "__main__":

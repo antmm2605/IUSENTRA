@@ -9,6 +9,7 @@ import shutil
 import sqlite3
 import stat
 import subprocess
+import sys
 from pathlib import Path
 
 import pytest
@@ -504,6 +505,52 @@ def test_failure_still_writes_private_json_receipt(repository, docker, tmp_path,
     assert saved == json.loads(capsys.readouterr().out)
     assert saved["errors"] == ["repository_sha_mismatch"]
     assert report.stat().st_mode & 0o777 == 0o600
+
+
+@pytest.mark.parametrize("residual", ["none", "cache", "temporary", "legacy"])
+def test_cli_pipeline_reports_incomplete_cleanup_without_removing_residuals(repository, tmp_path, residual):
+    preserved = [manifest_path(repository), manifest_path(repository).parent / "synthetic-study/studio.db"]
+    if residual == "temporary":
+        candidate = repository.parent / "tmp-backup-snapshot/unknown-copy.bin"
+        candidate.parent.mkdir()
+        candidate.write_bytes(b"synthetic unverified backup")
+        preserved.append(candidate)
+    elif residual == "legacy":
+        candidate = repository.parent / "backups/studio-legale-synthetic-studio-old.db"
+        candidate.write_bytes(b"synthetic legacy backup")
+        preserved.append(candidate)
+    before = {path: (path.read_bytes(), path.stat().st_ino, path.stat().st_mtime_ns) for path in preserved}
+    runner = tmp_path / "cleanup_cli_fixture.py"
+    runner.write_text("""
+import importlib.util
+import sys
+from pathlib import Path
+
+spec = importlib.util.spec_from_file_location("cleanup_cli_fixture", sys.argv[1])
+fixture = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(fixture)
+docker = fixture.Docker(Path(sys.argv[2]))
+if sys.argv[3] == "cache":
+    docker.cache = [{"ID": "unattributedcache123", "Size": 1024, "Reclaimable": True}]
+fixture.cleanup.command = docker
+raise SystemExit(fixture.cleanup.main(sys.argv[4:]))
+""", encoding="utf-8")
+    report = tmp_path / "receipt.json"
+    captured = tmp_path / "pipeline.json"
+    result = subprocess.run(
+        ["bash", "-o", "pipefail", "-c", '"$@" | tee "$CAPTURE"', "cleanup-cli",
+         sys.executable, str(runner), str(Path(__file__)), str(repository), residual,
+         "--repo", str(repository), "--expected-sha", SHA, "--report", str(report)],
+        env=dict(os.environ, CAPTURE=str(captured)), capture_output=True, text=True, check=False, timeout=15,
+    )
+    assert result.returncode == (0 if residual == "none" else 1), result.stderr
+    saved = json.loads(report.read_text())
+    assert saved == json.loads(captured.read_text()) == json.loads(result.stdout)
+    assert saved["ok"] is True and saved["errors"] == []
+    assert saved["cleanup_complete"] is (residual == "none")
+    assert saved["runtime_before"] == saved["runtime_after"]
+    assert report.stat().st_mode & 0o777 == 0o600
+    assert {path: (path.read_bytes(), path.stat().st_ino, path.stat().st_mtime_ns) for path in preserved} == before
 
 
 def test_command_error_does_not_disclose_output(monkeypatch):

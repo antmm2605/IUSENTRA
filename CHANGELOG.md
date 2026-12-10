@@ -1,5 +1,7 @@
 ## 2.490.42 — Crescita degli archivi e copie di sicurezza
 
+- Riconosce il pilota vocale verificato durante la manutenzione delle cache Docker e conserva contenitori, immagini e volumi.
+
 - Elimina le chiavi scadute della cache quando pubblica una nuova lettura dello stesso fascicolo, senza toccare altri studi o fascicoli.
 - Riusa la versione documentale corrente quando testo, pagine, provenienza del motore e avvisi non sono cambiati.
 - Applica anche dal rilascio la conservazione del solo ultimo backup dei contatori, dopo il commit e la verifica della copia corrente.

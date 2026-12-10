@@ -11,7 +11,8 @@
     "web/services/pannelli_pronti_contatori.py": "f4ee2594b2e3221cf1554e167723d34c238b5863996b924ee756edb94674fa2a",
     "scripts/pannelli_pronti_prepara.py": "e44f1a46905a01f6279ac3ef840b0fedc1d5555d842b8850854c04c9b80847ca",
     "scripts/query_index_backup.py": "c9d03422f1aeb0322522b38afe6e7bd1422546299f062a1d63902281d6d46147",
-    "deploy/hetzner/deploy.sh": "ca0ee9e1e6e42a938ee88fb2973e093ec31134170347b06c937672201f0330a0"
+    "deploy/hetzner/deploy.sh": "ca0ee9e1e6e42a938ee88fb2973e093ec31134170347b06c937672201f0330a0",
+    "deploy/hetzner/cleanup_build_cache.py": "f1e763b39b230b357248bf7eaa211eeb881eccd7f9086db0c7d27a8ba776f581"
   },
   "edges": [
     {
@@ -38,6 +39,12 @@
       "from": "pct.pannelli_pronti.preparazione.prepara_database",
       "to": "pct.sync.FileLock",
       "effect": "serializes backup installation and retention for CLI/runtime contenders"
+    },
+    {
+      "from": "deploy.hetzner.cleanup_build_cache.CONTAINER_FORMAT",
+      "to": "deploy.hetzner.cleanup_build_cache.stack_scope",
+      "effect": "strict immutable voice-pilot identity with command/network/purpose masked to boolean; resource preservation unchanged",
+      "proof": "CI deploy 48580779491 attempt 3 and read-only Docker inspect on 2026-12-10"
     }
   ]
 }

@@ -268,7 +268,7 @@ def main():
         for k, v in (("hearing", "Quando ho la prossima udienza?"),
                      ("correction", "No, aspetti. Per la PEC, è stata consegnata?"))
     }
-    paused = wav_input(speech, ("Quando ho la", "prossima udienza?"), pause_ms=550)
+    paused = wav_input(speech, ("Scusi,", "Quando è la prossima udienza?"), pause_ms=550)
     waves["paused"] = base64.b64encode(paused).decode("ascii")
     # Warm codecs and offline inference before the comparisons.
     speech.transcribe(paused)
@@ -279,7 +279,12 @@ def main():
             audio_thread.start()
             results = {"control":[], "early":[]}
             try:
-                worker = AudioClient(path)
+                class SyntheticTrace(AudioClient):
+                    def transcribe(self, audio):
+                        transcript = super().transcribe(audio)
+                        print("SYNTHETIC_BROWSER_ASR", repr(transcript), flush=True)
+                        return transcript
+                worker = SyntheticTrace(path)
                 for overlap in (False, True, True, False):
                     label = "early" if overlap else "control"
                     print("BROWSER_PROFILE", label, flush=True)

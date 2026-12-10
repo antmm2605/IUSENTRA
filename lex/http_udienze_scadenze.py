@@ -7,7 +7,6 @@ from datetime import date
 from urllib.parse import quote
 
 from .fascicolo_accesso import agenda_visibile_del_fascicolo, fascicoli_per_riferimento
-from .formatting.ui_payloads import direct_answer_payload
 
 _RICHIESTA = re.compile(
     r"\s*(?:elenca(?:mi)?|mostra(?:mi)?|leggi|quali sono)\s+(?:(?:le|gli|i)\s+|l['’])?"
@@ -84,6 +83,8 @@ def udienze_scadenze_http_payload(question: str, fascicolo_id: str = "") -> dict
                 return None
         except ValueError:
             return None
+
+    from .formatting.ui_payloads import direct_answer_payload
 
     def risposta(testo: str, blocchi: list[dict] | None = None) -> dict:
         payload = direct_answer_payload(question, testo, query_type="udienze_scadenze_fascicolo")

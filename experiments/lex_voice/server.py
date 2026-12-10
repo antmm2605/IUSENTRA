@@ -94,6 +94,7 @@ class Speech(Synthesis):
         if not stt.is_dir():
             raise RuntimeError("Provision the local speech model before startup.")
         threads = int(os.environ.get("LEX_VOICE_THREADS", "2"))
+        self.beam_size = 1 if os.environ.get("LEX_VOICE_BEAM_SIZE") == "1" else 3
         self.stt = WhisperModel(str(stt.resolve()), device="cpu", compute_type="int8",
                                 cpu_threads=threads, local_files_only=True)
 
@@ -103,7 +104,7 @@ class Speech(Synthesis):
             if file.getframerate() != 16000:
                 raise ValueError("Expected 16 kHz PCM.")
             pcm = np.frombuffer(file.readframes(file.getnframes()), dtype="<i2").astype(np.float32) / 32768
-        parts, _ = self.stt.transcribe(pcm, language="it", beam_size=3,
+        parts, _ = self.stt.transcribe(pcm, language="it", beam_size=self.beam_size,
                                       condition_on_previous_text=False, vad_filter=True, temperature=0,
                                       hotwords="fascicolo, udienza, PEC, ricevuta di consegna")
         return " ".join(p.text.strip() for p in parts).strip()

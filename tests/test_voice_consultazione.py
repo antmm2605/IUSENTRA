@@ -98,6 +98,9 @@ class VoiceConsultazioneTests(unittest.TestCase):
             for phrase in (
                 "No, aspetti… per la PEC, è stata consegnata?",
                 "Senti, invece è stata consegnata la PEC?",
+                "La piaccia è stata consegnata",
+                "No, aspetti. Per la pecca, è stata consegnata?",
+                "La P.E.C. è stata consegnata?",
             ):
                 with self.subTest(phrase=phrase):
                     self.assertEqual(turn(phrase), canonical)
@@ -171,6 +174,7 @@ class VoiceConsultazioneTests(unittest.TestCase):
             ("Quando ho la prossima udienza?", "A17", "alle 10:30"),
             ("La PEC è stata consegnata?", "A17", "non posso confermare"),
             ("No, aspetti. Per la PEC, è stata consegnata?", "A17", "non posso confermare"),
+            ("La posta elettronica certificata è stata consegnata?", "A17", "non posso confermare"),
             ("Quando ho la prossima udienza?", "B24", "Non trovo un fascicolo consultabile"),
             ("Quando ho la prossima udienza?", "MISSING", "Non trovo un fascicolo consultabile"),
         ]
@@ -193,7 +197,11 @@ class VoiceConsultazioneTests(unittest.TestCase):
             with AudioServer(path, speech) as service:
                 thread = Thread(target=service.serve_forever)
                 thread.start()
-                worker = AudioClient(path)
+                class Probe(AudioClient):
+                    def transcribe(self, audio):
+                        self.last = super().transcribe(audio)
+                        return self.last
+                worker = Probe(path)
                 try:
                     denied = []
                     for audio, spoken, case, expected in fixtures:
@@ -202,11 +210,12 @@ class VoiceConsultazioneTests(unittest.TestCase):
                             g.utente_corrente = SimpleNamespace(id="u1", ha_permesso=self.permissions.__contains__)
                             reply = audio_to_lex(wav=audio, worker=worker,
                                       selection=lambda:(case, "n-good"), current=lambda:True)
+                            beam = speech.beam_size
+                            print(f"synthetic beam={beam} {case} {spoken!r}: {reply.elapsed_ms}; transcript={worker.last!r}", flush=True)
                             self.assertIn(expected, reply.answer.text)
                             self.assertTrue(reply.wave.startswith(b"RIFF"))
                             if case != "A17":
                                 denied.append(reply.answer)
-                            print(f"synthetic {case} {spoken!r}: {reply.elapsed_ms}", flush=True)
                     self.assertEqual(len(denied), 2)
                     self.assertEqual(*denied)
                 finally:

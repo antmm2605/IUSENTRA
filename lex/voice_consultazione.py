@@ -23,10 +23,14 @@ _VOICE_OPENERS = re.compile(
     r"^(?:no (?:aspetti?|un attimo)|aspetti?|senti|senta|scusa|scusi|e invece|invece) "
 )
 _VOICE_INCOMPLETE = re.compile(r"(?:e )?(?:la pec|per la pec|l[’']udienza|è stata consegnata)")
+# The offline Italian engine sometimes spells this acronym as the homophone
+# "piaccia". Accept it only in a complete delivery question on the selected
+# notice, never as a topic/identifier or as part of a write command.
+_PEC_VOCALE = r"(?:pec|p e c|piaccia|pecca|posta elettronica certificata)"
 _VOICE_PEC = re.compile(
-    r"(?:la )?(?:pec|posta elettronica certificata) (?:è stata |risulta )?consegnata"
-    r"|(?:è stata |risulta )?consegnata la pec"
-    r"|(?:per|quanto a) la pec (?:è stata |risulta )?consegnata"
+    rf"(?:la )?{_PEC_VOCALE} (?:è stata |risulta )?consegnata"
+    rf"|(?:è stata |risulta )?consegnata la {_PEC_VOCALE}"
+    rf"|(?:per|quanto a) la {_PEC_VOCALE} (?:è stata |risulta )?consegnata"
 )
 _ID = re.compile(r"[A-Za-z0-9_-]{1,120}")
 _ORA = re.compile(r"(?:[01]?\d|2[0-3]):[0-5]\d")

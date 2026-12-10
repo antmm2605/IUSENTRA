@@ -6,6 +6,7 @@ on:
       - '.github/workflows/lex-voice-integration-check.yml'
       - 'experiments/lex_voice/**'
       - 'lex/voice*.py'
+      - 'lex/http_udienze_scadenze.py'
       - 'tests/test_voice_consultazione.py'
 permissions:
   contents: read
@@ -55,3 +56,15 @@ jobs:
             --env PYTHONPATH=/repo:/app --mount "type=bind,source=$PWD,target=/repo,readonly" \
             -w /repo lex-voice-private-test \
             python -m unittest discover -s tests -p test_voice_consultazione.py -v
+
+      - name: Compare greedy recognition without changing the baseline
+        if: always() && !cancelled()
+        continue-on-error: true
+        run: |
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,size=64m \
+            --cap-drop ALL --security-opt no-new-privileges \
+            --env REQUIRE_REAL_LEX_VOICE=1 --env PYTHONDONTWRITEBYTECODE=1 \
+            --env LEX_VOICE_BEAM_SIZE=1 --env PYTHONPATH=/repo:/app \
+            --mount "type=bind,source=$PWD,target=/repo,readonly" \
+            -w /repo lex-voice-private-test \
+            python -m unittest discover -s tests -p test_voice_consultazione.py -k offline_audio -v

@@ -58,7 +58,10 @@ jobs:
           START = time.monotonic()
           LIMITS = {"seconds": 120, "entries": 20000, "depth": 12,
                     "manifest_bytes_each": 262144, "manifest_bytes_total": 4194304,
-                    "manifest_rows": 1024, "output_rows": 4000, "docker_objects": 500}
+                    "manifest_rows": 1024, "output_rows": 4000, "docker_objects": 500,
+                    "header_files": 3, "signature_bytes_each": 512,
+                    "tar_headers_total": 3000, "header_seconds": 20}
+          HEADER_ROOT = "99c16a995e99aab2d160bb39695205f9aa676027b6cc4ad4ad8d5fccdd762460"
           COUNTS = {"entries": 0, "manifest_bytes": 0, "output_rows": 0}
           ROOTS = {"migration": "/opt/iusentra/data/backup", "structured": "/opt/iusentra/backups"}
           CATEGORIES = {
@@ -74,6 +77,7 @@ jobs:
                     "errors": [], "atomic_snapshot": False, "cleanup_performed": False,
                     "deletion_authorized_by_report": False, "database_contents_read": False,
                     "document_contents_read": False, "environment_file_read": False,
+                    "technical_file_headers_read": False, "archive_payloads_read": False,
                     "server_application_code_executed": False, "deploy_gate_replaced": False,
                     "database_content_hashes_recomputed": False,
                     "allocated_bytes_are_not_a_reclaimable_space_estimate": True}
@@ -119,13 +123,16 @@ jobs:
               COUNTS["output_rows"] += 1
               rows.append(value)
 
-          def open_directory(path):
+          def open_directory(path, *, noatime=False):
               # Ogni componente e aperto con O_NOFOLLOW, anche in caso di rinomina concorrente.
-              fd = os.open("/", os.O_RDONLY | os.O_DIRECTORY)
+              flags = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW
+              if noatime:
+                  flags |= os.O_NOATIME
+              fd = os.open("/", flags)
               try:
                   for part in path.strip("/").split("/"):
                       require(part not in ("", ".", ".."))
-                      new = os.open(part, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW, dir_fd=fd)
+                      new = os.open(part, flags, dir_fd=fd)
                       os.close(fd)
                       fd = new
                   return fd
@@ -186,12 +193,14 @@ jobs:
                        "rollback", "builds", "spool", "diagnostics", "images", "containers", "bundles", "delivery",
                        "outgoing", "preservation", "hotfixes", "quarantine", "server", "initial", "preflight",
                        "predeploy", "restore", "migration", "migrations", "copies", "copy", "technical",
-                       "structured", "previous", "staged", "db", "pg", "postgres", "postgresql", "sql"}
+                       "structured", "previous", "staged", "db", "pg", "postgres", "postgresql", "sql",
+                       "docker", "containerd", "snapshot", "export", "container", "image", "artifact", "git",
+                       "bundle", "package", "transfer", "build", "diagnostic"}
               tokens = re.split(r"[-_.]+", name.lower().strip("."))
               technical = sorted(set(tokens) & words)
               safe = bool(technical) and len(name) <= 160 and all(token in words or re.fullmatch(
-                  r"(?:[0-9a-f]{8,64}|[12][0-9]{3}|[0-9]{2}|[12][0-9]{7}|v[0-9]{1,3}|"
-                  r"tar|tgz|zip|gz|zstd|zst|xz|bz2|oci|image|save|dump|pgdump|partial|part(?:[a-z]{2,8}|[0-9]{2}))", token) for token in tokens)
+                  r"(?:[0-9a-f]{8,64}|[0-9]{1,6}|[12][0-9]{7}|v[0-9]{1,3}|"
+                  r"tar|tgz|zip|gz|zstd|zst|xz|bz2|oci|image|save|dump|pgdump|bak|backup|sqlite3|partial|part(?:[a-z]{2,8}|[0-9]{2}))", token) for token in tokens)
               return {"technical_category_tokens": technical, "technical_basename": name if safe else None,
                       "classification_basis": "name_tokens_only_not_content_or_removal_proof"}
 
@@ -199,7 +208,7 @@ jobs:
               lower = name.lower()
               for suffix in (".tar.zstd", ".tar.gz", ".tar", ".tgz", ".zip", ".gz", ".xz", ".bz2", ".zst",
                              ".oci", ".image", ".save", ".partial", ".dump", ".pgdump", ".pg_dump",
-                             ".sqlite", ".db", ".sql", ".bin", ".gguf"):
+                             ".sqlite", ".sqlite3", ".db", ".sql", ".bin", ".gguf", ".bak", ".backup"):
                   if lower.endswith(suffix):
                       return suffix
               if re.search(r"\.part[a-z]{2,8}$", lower):
@@ -219,11 +228,181 @@ jobs:
                       return kind
               return "archive" if re.search(r"\.part(?:[a-z]{2,8}|[0-9]{2})$", lower) else object_type(name)
 
+          def header_identity(info):
+              return (info.st_dev, info.st_ino, info.st_mode, info.st_nlink, info.st_size,
+                      info.st_atime_ns, info.st_mtime_ns, info.st_ctime_ns)
+
+          def tar_header_valid(block):
+              if len(block) != 512 or block[257:263] not in (b"ustar\0", b"ustar "):
+                  return False
+              value = block[148:156].strip(b"\0 ")
+              return bool(re.fullmatch(b"[0-7]+", value)) and int(value, 8) == sum(block[:148]) + 256 + sum(block[156:])
+
+          def header_signature(block):
+              for signature, prefix in (("SQLite", b"SQLite format 3\0"), ("PGDMP", b"PGDMP"), ("ELF", b"\x7fELF"),
+                                        ("git_bundle_v2", b"# v2 git bundle\n"), ("git_bundle_v3", b"# v3 git bundle\n")):
+                  if block.startswith(prefix):
+                      return signature
+              if block.startswith((b"\x1f\x8b", b"BZh", b"\xfd7zXZ\0", b"\x28\xb5\x2f\xfd", b"PK\x03\x04", b"7z\xbc\xaf\x27\x1c")):
+                  return "compressed"
+              return "TAR_ustar" if tar_header_valid(block) else "unknown"
+
+          def header_budget(state):
+              budget()
+              if time.monotonic() >= state["deadline"] or state["headers_read"] >= LIMITS["tar_headers_total"]:
+                  raise BudgetExceeded()
+
+          def tar_header_outline(fd, first, size, state, output):
+              # Solo blocchi header. Nessun tarfile, decompressione, payload PAX o configurazione.
+              roots = {b"app", b"usr", b"etc", b"bin", b"sbin", b"lib", b"lib64", b"opt", b"var",
+                       b"run", b"tmp", b"proc", b"sys", b"dev", b"blobs", b"manifest.json", b"index.json",
+                       b"oci-layout", b"repositories", b"toc.dat", b"PG_VERSION", b"base", b"global", b"pg_wal",
+                       b"pct", b"web", b"lex", b"frontend", b"deploy", b"docs", b"tests", b"tools", b"scripts",
+                       b".git", b".github", b"Dockerfile", b"AGENTS.md", b"README.md", b"pyproject.toml",
+                       b"requirements.txt", b"package.json"}
+              offset, block, zeros = 0, first, 0
+              while True:
+                  header_budget(state)
+                  state["headers_read"] += 1
+                  if block == b"\0" * 512:
+                      zeros += 1
+                      if zeros == 2:
+                          output["complete"] = not output["extended_metadata_skipped"]
+                          output["header_walk_reached_end_markers"] = True
+                          output["trailing_bytes_not_inspected"] = size - offset - 512
+                          return
+                      next_offset = offset + 512
+                  else:
+                      require(zeros == 0 and tar_header_valid(block))
+                      amount = block[124:136].strip(b"\0 ")
+                      require(bool(re.fullmatch(b"[0-7]+", amount)))
+                      payload_size = int(amount, 8)
+                      output["entries"] += 1
+                      name = block[:100].split(b"\0", 1)[0]
+                      prefix = block[345:500].split(b"\0", 1)[0] if block[257:263] == b"ustar\0" else b""
+                      member = (prefix + b"/" if prefix else b"") + name
+                      while member.startswith(b"./"):
+                          member = member[2:]
+                      parts = member.rstrip(b"/").split(b"/")
+                      safe = bool(member) and not member.startswith(b"/") and all(part not in (b"", b".", b"..") for part in parts)
+                      root = parts[0] if safe else b""
+                      if root in roots:
+                          key = root.decode("ascii")
+                          output["technical_root_counts"][key] = output["technical_root_counts"].get(key, 0) + 1
+                      else:
+                          output["private_or_unknown_root_entries"] += 1
+                      kind = block[156:157]
+                      if kind == b"S":
+                          output["stop_reason"] = "sparse_payload_not_read"
+                          return
+                      if kind in (b"x", b"g"):
+                          output["stop_reason"] = "pax_size_override_not_decoded"
+                          return
+                      if kind in (b"L", b"K"):
+                          output["extended_metadata_skipped"] = True
+                          output["extended_header_count"] += 1
+                          output["effective_paths_verified"] = False
+                          output["effective_sizes_verified"] = False
+                      require(kind in (b"\0", b"0", b"1", b"2", b"3", b"4", b"5", b"6", b"7", b"L", b"K"))
+                      next_offset = offset + 512 + ((payload_size + 511) // 512) * 512
+                      output["payload_bytes_skipped"] += payload_size
+                  require(next_offset + 512 <= size)
+                  header_budget(state)
+                  os.lseek(fd, next_offset, os.SEEK_SET)
+                  block = os.read(fd, 512)
+                  state["bytes_read"] += len(block)
+                  require(len(block) == 512)
+                  offset = next_offset
+
+          def technical_header_inventory(root_fd, path, candidates):
+              started = time.monotonic()
+              previous = signal.getitimer(signal.ITIMER_REAL)
+              signal.setitimer(signal.ITIMER_REAL, min(LIMITS["header_seconds"], previous[0] or LIMITS["header_seconds"]))
+              try:
+                  return read_technical_header_inventory(root_fd, path, candidates)
+              finally:
+                  remaining = max(0.001, previous[0] - (time.monotonic() - started)) if previous[0] else 0
+                  signal.setitimer(signal.ITIMER_REAL, remaining, previous[1])
+
+          def read_technical_header_inventory(root_fd, path, candidates):
+              require(digest(path) == HEADER_ROOT and len(candidates) <= LIMITS["header_files"])
+              output = {"root_path_sha256": HEADER_ROOT, "complete": False, "files": [],
+                        "selection": "three_largest_other_files_with_iusentra_name_token",
+                        "noatime_required": True, "payloads_read": False, "integrity_verified": False,
+                        "names_and_signatures_are_not_cleanup_authorization": True}
+              REPORT["technical_file_headers"] = output
+              state = {"deadline": time.monotonic() + LIMITS["header_seconds"], "headers_read": 0, "bytes_read": 0}
+              root_before = header_identity(os.fstat(root_fd))
+              for parts, expected in candidates:
+                  row = {"path_sha256": digest(path + "/" + "/".join(parts)), "complete": False,
+                         "signature": None, "metadata_unchanged": False, "payloads_read": False}
+                  output["files"].append(row)
+                  bindings, opened, current = [], [], root_fd
+                  try:
+                      header_budget(state)
+                      require(expected.st_nlink == 1 and all(part not in ("", ".", "..") and "/" not in part for part in parts))
+                      for part in parts[:-1]:
+                          child = os.open(part, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW | os.O_NOATIME | os.O_NONBLOCK, dir_fd=current)
+                          opened.append(child)
+                          info = os.fstat(child)
+                          require(info.st_dev == expected.st_dev and header_identity(info) == header_identity(os.stat(part, dir_fd=current, follow_symlinks=False)))
+                          bindings.append((current, part, child, header_identity(info)))
+                          current = child
+                      fd = os.open(parts[-1], os.O_RDONLY | os.O_NOFOLLOW | os.O_NOATIME | os.O_NONBLOCK, dir_fd=current)
+                      opened.append(fd)
+                      before = os.fstat(fd)
+                      require(stat.S_ISREG(before.st_mode) and before.st_nlink == 1 and before.st_dev == os.fstat(root_fd).st_dev
+                              and header_identity(before) == header_identity(expected))
+                      first = os.read(fd, LIMITS["signature_bytes_each"])
+                      state["bytes_read"] += len(first)
+                      REPORT["technical_file_headers_read"] = REPORT["technical_file_headers_read"] or bool(first)
+                      row["signature"] = header_signature(first)
+                      row["signature_bytes_read"] = len(first)
+                      if row["signature"] == "TAR_ustar":
+                          outline = {"complete": False, "entries": 0, "technical_root_counts": {},
+                                     "private_or_unknown_root_entries": 0, "payload_bytes_skipped": 0,
+                                     "classification_basis": "header_names_only_not_archive_integrity",
+                                     "offset_basis": "physical_header_size_fields_without_extended_metadata",
+                                     "extended_metadata_skipped": False, "extended_header_count": 0,
+                                     "effective_paths_verified": False, "effective_sizes_verified": False,
+                                     "payloads_read": False}
+                          row["tar_outline"] = outline
+                          tar_header_outline(fd, first, before.st_size, state, outline)
+                      require(header_identity(before) == header_identity(os.fstat(fd)) == header_identity(os.stat(parts[-1], dir_fd=current, follow_symlinks=False)))
+                      for parent, name, child, identity in bindings:
+                          require(identity == header_identity(os.fstat(child)) == header_identity(os.stat(name, dir_fd=parent, follow_symlinks=False)))
+                      row["metadata_unchanged"] = True
+                      row["complete"] = row.get("tar_outline", {}).get("complete", True)
+                      if not row["complete"]:
+                          error("technical_file_headers", ValueError())
+                  except Exception as exc:
+                      row["error_kind"] = type(exc).__name__
+                      error("technical_file_headers", exc)
+                  finally:
+                      for fd in reversed(opened):
+                          os.close(fd)
+                      output["bytes_read"] = state["bytes_read"]
+                      output["tar_header_blocks_read"] = state["headers_read"]
+              budget()
+              if time.monotonic() >= state["deadline"]:
+                  raise BudgetExceeded()
+              check = open_directory(path, noatime=True)
+              try:
+                  require(root_before == header_identity(os.fstat(root_fd)) == header_identity(os.fstat(check)))
+              finally:
+                  os.close(check)
+              output["bytes_read"] = state["bytes_read"]
+              output["tar_header_blocks_read"] = state["headers_read"]
+              output["complete"] = all(row["complete"] for row in output["files"])
+              return output
+
           def targeted_tree(path):
               output = {"root_path_sha256": digest(path), **technical_classification(path.rsplit("/", 1)[-1]),
                         "complete": False, "files": 0, "logical_bytes": 0, "allocated_bytes_sum": 0,
                         "extension_classes": {}, "largest_files": [], "skipped": 0, "contents_read": False}
-              fd = open_directory(path)
+              probe_headers = digest(path) == HEADER_ROOT
+              candidates = []
+              fd = open_directory(path, noatime=probe_headers)
               device = os.fstat(fd).st_dev
               def scan(current, relative):
                   budget()
@@ -240,7 +419,8 @@ jobs:
                               continue
                           parts = relative + [entry.name]
                           if stat.S_ISDIR(info.st_mode):
-                              child = os.open(entry.name, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW, dir_fd=current)
+                              flags = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW | (os.O_NOATIME if probe_headers else 0)
+                              child = os.open(entry.name, flags, dir_fd=current)
                               try:
                                   require((os.fstat(child).st_dev, os.fstat(child).st_ino) == (info.st_dev, info.st_ino))
                                   scan(child, parts)
@@ -248,6 +428,10 @@ jobs:
                                   os.close(child)
                           elif stat.S_ISREG(info.st_mode):
                               kind = metadata_kind(entry.name)
+                              if probe_headers and kind == "other" and "iusentra" in technical_classification(entry.name)["technical_category_tokens"]:
+                                  candidates.append((parts, info))
+                                  candidates.sort(key=lambda value: value[1].st_size, reverse=True)
+                                  del candidates[LIMITS["header_files"]:]
                               output["files"] += 1
                               output["logical_bytes"] += info.st_size
                               output["allocated_bytes_sum"] += info.st_blocks * 512
@@ -264,6 +448,8 @@ jobs:
               try:
                   scan(fd, [])
                   output["complete"] = output["skipped"] == 0
+                  if probe_headers and output["complete"]:
+                      technical_header_inventory(fd, path, candidates)
               except Exception as exc:
                   error("targeted_tree", exc)
               finally:
@@ -606,9 +792,9 @@ jobs:
               output["image_inventory_complete"] = True
               # The proven base inventory is retained even if one optional OCI lookup fails.
               label_format = ('{"id":{{json .Id}},'
-                  '"revision":{{with .Config}}{{with .Labels}}{{json (index . "org.opencontainers.image.revision")}}{{else}}null{{end}}{{else}}null{{end}},'
-                  '"version":{{with .Config}}{{with .Labels}}{{json (index . "org.opencontainers.image.version")}}{{else}}null{{end}}{{else}}null{{end}},'
-                  '"title":{{with .Config}}{{with .Labels}}{{json (index . "org.opencontainers.image.title")}}{{else}}null{{end}}{{else}}null{{end}}}')
+                  '"revision":{{with index . "Config"}}{{with index . "Labels"}}{{json (index . "org.opencontainers.image.revision")}}{{else}}null{{end}}{{else}}null{{end}},'
+                  '"version":{{with index . "Config"}}{{with index . "Labels"}}{{json (index . "org.opencontainers.image.version")}}{{else}}null{{end}}{{else}}null{{end}},'
+                  '"title":{{with index . "Config"}}{{with index . "Labels"}}{{json (index . "org.opencontainers.image.title")}}{{else}}null{{end}}{{else}}null{{end}}}')
               for item in images:
                   try:
                       labels = json.loads(command(docker + ["image", "inspect", item["id"], "--format", label_format],

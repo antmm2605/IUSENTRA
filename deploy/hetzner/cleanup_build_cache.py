@@ -114,10 +114,26 @@ def safe_path(path):
 
 
 @contextmanager
-def locked(path):
-    descriptor = os.open(safe_path(path), os.O_CREAT | os.O_RDWR | os.O_NOFOLLOW, 0o600)
+def locked(path, inherited_fd=None):
+    path = safe_path(path)
+    if inherited_fd is None:
+        descriptor = os.open(path, os.O_CREAT | os.O_RDWR | os.O_NOFOLLOW, 0o600)
+    else:
+        require(isinstance(inherited_fd, int) and not isinstance(inherited_fd, bool)
+                and inherited_fd >= 3, "deploy_lock_fd_invalid")
+        try:
+            descriptor = os.dup(inherited_fd)
+        except OSError as exc:
+            raise CleanupError("deploy_lock_fd_invalid") from exc
     try:
-        require(stat.S_ISREG(os.fstat(descriptor).st_mode), "lock_not_regular")
+        info = os.fstat(descriptor)
+        require(stat.S_ISREG(info.st_mode), "lock_not_regular")
+        if inherited_fd is not None:
+            expected = path.lstat()
+            require(stat.S_ISREG(expected.st_mode), "lock_not_regular")
+            require((info.st_dev, info.st_ino) == (expected.st_dev, expected.st_ino), "deploy_lock_fd_mismatch")
+        # Il dup condivide il lock del parent; il flock resta obbligatorio anche
+        # su un fd ereditato. La chiusura non deve sbloccare il deploy chiamante.
         fcntl.flock(descriptor, fcntl.LOCK_EX | fcntl.LOCK_NB)
         yield
     finally:
@@ -349,7 +365,7 @@ def snapshot(repo, storage, execute, docker, items):
                           for key, values in sets.items()}}, sets
 
 
-def cleanup(repo, expected, phase, *, execute=None, processes=None):
+def cleanup(repo, expected, phase, *, execute=None, processes=None, deploy_lock_fd=None):
     execute, processes = execute or command, processes or active_clients
     report = {"schema_version": 1, "phase": phase, "target_sha": expected, "ok": False,
               "scope": "local_deploy_daemon_unused_build_cache", "cleanup_complete": False,
@@ -357,7 +373,7 @@ def cleanup(repo, expected, phase, *, execute=None, processes=None):
     try:
         require(SHA.fullmatch(expected) and phase in ("preflight", "postdeploy"), "invalid_arguments")
         repo = safe_path(repo.absolute())
-        with locked(repo.parent / "deploy.lock"):
+        with locked(repo.parent / "deploy.lock", inherited_fd=deploy_lock_fd):
             require(project_repository(execute(["git", "-C", str(repo), "remote", "get-url", "origin"])), "repository_origin_mismatch")
             docker, report["daemon"], storage = local_daemon(execute)
             items = containers(execute, docker)
@@ -422,8 +438,10 @@ def main(argv=None):
     parser.add_argument("--expected-sha", required=True)
     parser.add_argument("--repo", type=Path, default=Path("/opt/iusentra/repo"))
     parser.add_argument("--report", type=Path, required=True)
+    parser.add_argument("--deploy-lock-fd", type=int,
+                        help="Descrittore del lock deploy ereditato e verificato, senza rilasciare il lock del chiamante")
     args = parser.parse_args(argv)
-    report = cleanup(args.repo, args.expected_sha, args.phase)
+    report = cleanup(args.repo, args.expected_sha, args.phase, deploy_lock_fd=args.deploy_lock_fd)
     temporary = None
     try:
         safe_path(args.report)

@@ -77,6 +77,8 @@ jobs:
           go version
           python -m pytest -q --tb=short \
             tests/test_hetzner_cleanup_build_cache.py \
+            tests/test_hetzner_deploy_sync.py \
+            tests/test_hetzner_prebackup_images.py \
             tests/test_hetzner_structured_backup.py \
             tests/test_hetzner_backup_publication.py \
             tests/test_hetzner_backup_retention.py \

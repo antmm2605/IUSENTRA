@@ -304,6 +304,171 @@ def test_cli_writes_atomic_private_json_for_guard_failure(engine, monkeypatch, c
     assert report_path.stat().st_mode & 0o777 == 0o600
 
 
+def assert_lock_still_held(path):
+    contender = os.open(path, os.O_RDWR | os.O_NOFOLLOW)
+    try:
+        with pytest.raises(BlockingIOError):
+            cleanup.fcntl.flock(contender, cleanup.fcntl.LOCK_EX | cleanup.fcntl.LOCK_NB)
+    finally:
+        os.close(contender)
+
+
+@pytest.mark.parametrize("prune_fails", [False, True])
+def test_child_adopts_real_parent_lock_and_never_releases_it(engine, prune_fails):
+    lock_path = engine.repo.parent / "deploy.lock"
+    owner = os.open(lock_path, os.O_CREAT | os.O_RDWR, 0o600)
+    cleanup.fcntl.flock(owner, cleanup.fcntl.LOCK_EX | cleanup.fcntl.LOCK_NB)
+    program = """
+import importlib.util, json, sys
+from pathlib import Path
+spec = importlib.util.spec_from_file_location("cache_test_fixture", sys.argv[1])
+fixture = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(fixture)
+engine = fixture.Docker(Path(sys.argv[2]))
+engine.head = fixture.TARGET
+engine.prune_error = json.loads(sys.argv[4])
+def execute(args):
+    if args[3:] == ["image", "ls", "-aq", "--no-trunc"]:
+        return fixture.IMAGE + "\\nsha256:" + "1" * 64
+    return engine(args)
+fixture.cleanup.command = execute
+fixture.cleanup.active_clients = lambda: 0
+raise SystemExit(fixture.cleanup.main([
+    "--phase", "preflight", "--expected-sha", fixture.TARGET,
+    "--repo", sys.argv[2], "--deploy-lock-fd", sys.argv[3],
+    "--report", str(Path(sys.argv[2]).parent / "child-receipt.json")]))
+"""
+    try:
+        assert_lock_still_held(lock_path)
+        result = subprocess.run(
+            [sys.executable, "-I", "-B", "-c", program, str(Path(__file__).resolve()),
+             str(engine.repo), str(owner), json.dumps(prune_fails)],
+            pass_fds=(owner,), capture_output=True, text=True, timeout=20, check=False,
+        )
+        assert result.returncode == int(prune_fails), result.stderr
+        report = json.loads(result.stdout)
+        assert report["ok"] is not prune_fails and report["cleanup_attempted"]
+        assert report["runtime_before"]["git_head"] == TARGET
+        assert report["runtime_before"]["app"]["image_id"] == IMAGE
+        assert report["runtime_before"] == report["runtime_after"]
+        assert report["resources_preserved"]
+        assert report["before"]["resources"]["images"]["count"] == 2
+        assert report["before"]["resources"] == report["after"]["resources"]
+        assert_lock_still_held(lock_path)
+    finally:
+        os.close(owner)
+
+
+@pytest.mark.parametrize("kind", ["negative", "closed", "different_inode", "directory", "symlink"])
+def test_invalid_inherited_lock_is_rejected_before_docker(engine, kind):
+    lock_path = engine.repo.parent / "deploy.lock"
+    lock_path.write_text("")
+    other = engine.repo.parent / "other.lock"
+    descriptor = -1
+    owned = False
+    try:
+        if kind in {"closed", "different_inode", "symlink"}:
+            descriptor = os.open(other, os.O_CREAT | os.O_RDWR, 0o600)
+            owned = True
+        if kind == "closed":
+            os.close(descriptor)
+            owned = False
+        if kind == "directory":
+            descriptor = os.open(engine.repo.parent, os.O_RDONLY | os.O_DIRECTORY)
+            owned = True
+        if kind == "symlink":
+            lock_path.unlink()
+            lock_path.symlink_to(other)
+        report = cleanup.cleanup(engine.repo, TARGET, "preflight", execute=engine,
+                                 processes=lambda: 0, deploy_lock_fd=descriptor)
+        assert not report["ok"] and not report["cleanup_attempted"]
+        assert report["errors"] and engine.calls == []
+    finally:
+        if owned:
+            os.close(descriptor)
+
+
+def test_same_inode_separate_open_cannot_bypass_parent_lock(engine):
+    lock_path = engine.repo.parent / "deploy.lock"
+    owner = os.open(lock_path, os.O_CREAT | os.O_RDWR, 0o600)
+    contender = os.open(lock_path, os.O_RDWR)
+    try:
+        cleanup.fcntl.flock(owner, cleanup.fcntl.LOCK_EX | cleanup.fcntl.LOCK_NB)
+        report = cleanup.cleanup(engine.repo, TARGET, "preflight", execute=engine,
+                                 processes=lambda: 0, deploy_lock_fd=contender)
+        assert not report["ok"] and not report["cleanup_attempted"]
+        assert report["errors"] == ["BlockingIOError"] and engine.calls == []
+        assert_lock_still_held(lock_path)
+    finally:
+        os.close(contender)
+        os.close(owner)
+
+
+@pytest.mark.parametrize("case,exit_code", [
+    ("build", 0), ("load", 0), ("reuse", 0), ("build_failure", 41), ("cleanup_failure", 42),
+])
+def test_portainer_cleans_completed_image_before_any_preparation(tmp_path, case, exit_code):
+    source = SOURCE.with_name("deploy.sh").read_text()
+    start = source.index('if [ "${IUSENTRA_DEPLOY_DRIVER:-compose}" = "portainer" ]; then')
+    end = source.index("\nelse\n  check_build_capacity", start)
+    branch = source[start:end] + "\nfi\n"
+    preamble = r"""
+set -euo pipefail
+git() { case "$*" in 'rev-parse HEAD') printf '%s\n' "$EXPECTED_SHA" ;; 'status --porcelain') : ;; *) return 90 ;; esac; }
+docker() {
+  if [ "$1 $2" = 'image inspect' ]; then [ "$CASE" = reuse ]; return; fi
+  if [ "$1" = build ]; then
+    printf 'build\n' >> "$TRACE"
+    [ "$CASE" != build_failure ] || return 41
+    return 0
+  fi
+  return 91
+}
+python3() {
+  case "$1" in
+    */load_verified_release_image.py) printf 'load\n' >> "$TRACE" ;;
+    */check_runtime_sources.py) printf 'sources\n' >> "$TRACE" ;;
+    */cleanup_build_cache.py)
+      printf 'cleanup %s\n' "$*" >> "$TRACE"
+      [ "$CASE" != cleanup_failure ] || return 42 ;;
+    */portainer_deploy.py) printf 'rollout\n' >> "$TRACE" ;;
+    *) return 92 ;;
+  esac
+}
+check_build_capacity() { printf 'capacity\n' >> "$TRACE"; }
+prepare_release_registry() { printf 'registry\n' >> "$TRACE"; }
+prepare_scadenziario_before_start() { printf 'writer-preparation\n' >> "$TRACE"; }
+prepare_client_case_index_before_start() { printf 'indexes\n' >> "$TRACE"; }
+prepare_template_catalog_before_start() { printf 'templates\n' >> "$TRACE"; }
+prepare_tracking_proposals_before_start() { printf 'tracking\n' >> "$TRACE"; }
+"""
+    trace = tmp_path / "trace"
+    env = dict(os.environ, CASE=case, TRACE=str(trace), EXPECTED_SHA=TARGET,
+               IUSENTRA_HOME=str(tmp_path), REPO_DIR=str(tmp_path / "repo"),
+               IUSENTRA_DEPLOY_DRIVER="portainer", IUSENTRA_DEPLOY_ADOPT_TERMINI="0",
+               IUSENTRA_PREBUILT_IMAGE_URL="synthetic-image" if case == "load" else "")
+    result = subprocess.run(["bash", "-c", preamble + branch], env=env,
+                            capture_output=True, text=True, check=False, timeout=10)
+    assert result.returncode == exit_code, result.stderr
+    rows = trace.read_text().splitlines()
+    events = [row.split()[0] for row in rows]
+    if exit_code:
+        assert not {"registry", "writer-preparation", "indexes", "templates", "tracking", "rollout"} & set(events)
+    else:
+        assert events.index("cleanup") < events.index("registry") < events.index("writer-preparation") < events.index("rollout")
+    if case == "build_failure":
+        assert "cleanup" not in events
+    else:
+        command = next(row for row in rows if row.startswith("cleanup "))
+        assert "--phase preflight" in command and "--deploy-lock-fd 9" in command
+        assert "--expected-sha " + TARGET in command
+        assert "--report " + str(tmp_path / ("build-cache-after-image-" + TARGET + "-")) in command
+    if case == "load":
+        assert events.index("load") < events.index("cleanup") and "build" not in events and "capacity" not in events
+    if case == "reuse":
+        assert "build" not in events and "capacity" not in events
+
+
 @pytest.mark.parametrize("entrypoint,health,labels", [
     (["/docker-entrypoint.sh"], {"Status": "healthy"}, {"com.docker.compose.project": "iusentra",
                                                       "com.docker.compose.config-hash": "c" * 64}),

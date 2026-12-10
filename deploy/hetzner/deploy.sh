@@ -3,6 +3,15 @@
 # Eseguire come root in /opt/iusentra/repo o da qualsiasi path tramite REPO_DIR.
 set -euo pipefail
 
+if [ "$#" -gt 1 ]; then
+  echo "Un solo modo di deploy e consentito." >&2
+  exit 2
+fi
+case "${1:-}" in
+  ""|--check-only|--sync-only) ;;
+  *) echo "Modo di deploy non riconosciuto." >&2; exit 2 ;;
+esac
+
 IUSENTRA_HOME="${IUSENTRA_HOME:-/opt/iusentra}"
 REPO_DIR="${REPO_DIR:-${IUSENTRA_HOME}/repo}"
 REPO_URL="${REPO_URL:-https://github.com/antmm2605/IUSENTRA.git}"
@@ -13,6 +22,17 @@ EXPECTED_SHA="${EXPECTED_SHA:-}"
 if [ -n "$EXPECTED_SHA" ] && ! [[ "$EXPECTED_SHA" =~ ^[0-9a-f]{40}$ ]]; then
   echo "EXPECTED_SHA non valido" >&2
   exit 1
+fi
+if [ "${1:-}" = "--sync-only" ]; then
+  if [ -z "$EXPECTED_SHA" ]; then
+    echo "EXPECTED_SHA obbligatorio per sincronizzare la release verificata." >&2
+    exit 1
+  fi
+  if [ ! -d "$REPO_DIR/.git" ]; then
+    echo "Repository mancante: sincronizzazione senza deploy interrotta." >&2
+    exit 1
+  fi
+  readonly IUSENTRA_SYNC_VERIFIED_SHA="$EXPECTED_SHA"
 fi
 
 # ---------------------------------------------------------------------------
@@ -28,6 +48,10 @@ set -a
 # shellcheck source=/dev/null
 source "$ENV_FILE"
 set +a
+if [ "${1:-}" = "--sync-only" ] && [ "${EXPECTED_SHA:-}" != "$IUSENTRA_SYNC_VERIFIED_SHA" ]; then
+  echo "EXPECTED_SHA modificato dal file ambiente: sincronizzazione interrotta." >&2
+  exit 1
+fi
 
 : "${IUSENTRA_DOMAIN:?Impostare IUSENTRA_DOMAIN in $ENV_FILE}"
 : "${ACME_EMAIL:?Impostare ACME_EMAIL in $ENV_FILE}"
@@ -57,7 +81,7 @@ chmod 750 \
 exec 9>"$IUSENTRA_HOME/deploy.lock"
 flock -n 9 || { echo "Deploy già in corso sul server." >&2; exit 1; }
 if [ ! -d "$REPO_DIR/.git" ]; then
-  if [ "${1:-}" = "--check-only" ]; then
+  if [ "${1:-}" = "--check-only" ] || [ "${1:-}" = "--sync-only" ]; then
     echo "Repository mancante: verificare il primo impianto prima del deploy." >&2
     exit 1
   fi
@@ -127,6 +151,10 @@ cd "$REPO_DIR"
 if [ -n "$EXPECTED_SHA" ] && [ "$(git rev-parse HEAD)" != "$EXPECTED_SHA" ]; then
   echo "Commit diverso da quello verificato dalla CI" >&2
   exit 1
+fi
+if [ "${1:-}" = "--sync-only" ]; then
+  echo "Sorgenti sincronizzati al commit verificato; runtime e migrazioni non avviati."
+  exit 0
 fi
 
 # ---------------------------------------------------------------------------
@@ -435,6 +463,12 @@ if [ "${IUSENTRA_DEPLOY_DRIVER:-compose}" = "portainer" ]; then
   # Anche un hotfix arrivato durante la build deve fermare il rimpiazzo.
   test -z "$(git status --porcelain)"
   python3 deploy/hetzner/check_runtime_sources.py --repo "$REPO_DIR" --target "$RELEASE_SHA"
+  test "$(git rev-parse HEAD)" = "$RELEASE_SHA"
+  # La build/caricamento e conclusa: libera la sola cache attribuita prima dei
+  # backup di migrazione, mantenendo il runtime sano e il lock del deploy.
+  python3 deploy/hetzner/cleanup_build_cache.py --phase preflight \
+    --expected-sha "$RELEASE_SHA" --repo "$REPO_DIR" --deploy-lock-fd 9 \
+    --report "$IUSENTRA_HOME/build-cache-after-image-${RELEASE_SHA}-$$.json"
   export IUSENTRA_APP_IMAGE="iusentra-app:${RELEASE_SHA}"
   prepare_release_registry
   if [ "${IUSENTRA_DEPLOY_ADOPT_TERMINI:-0}" = "1" ]; then

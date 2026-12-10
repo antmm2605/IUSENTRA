@@ -205,7 +205,8 @@ jobs:
           scp "${ssh_args[@]}" deploy/hetzner/reconcile_reviewed_sources.py "$target:/tmp/iusentra-reconcile-reviewed-sources.py"
           ssh "${ssh_args[@]}" "$target" "trap 'rm -f /tmp/iusentra-reviewed-sources.tar.gz /tmp/iusentra-reconcile-reviewed-sources.py' EXIT; python3 /tmp/iusentra-reconcile-reviewed-sources.py '${GITHUB_SHA}' '${DEPLOY_BRANCH}' /tmp/iusentra-reviewed-sources.tar.gz"
 
-      - name: Proteggi sorgenti e hotfix prima di ogni percorso di deploy
+      - name: Proteggi e sincronizza i sorgenti verificati prima del backup
+        id: source_sync
         if: ${{ steps.gate.outputs.superato != 'true' }}
         run: |
           set -euo pipefail
@@ -214,7 +215,7 @@ jobs:
             "${HETZNER_USER}@${HETZNER_HOST}:/tmp/iusentra-preflight-${GITHUB_SHA}.sh"
           ssh -i ~/.ssh/id_deploy -o BatchMode=yes -o StrictHostKeyChecking=yes \
             "${HETZNER_USER}@${HETZNER_HOST}" \
-            "trap 'rm -f /tmp/iusentra-preflight-${GITHUB_SHA}.sh' EXIT; EXPECTED_SHA='${GITHUB_SHA}' BRANCH='${DEPLOY_BRANCH}' bash /tmp/iusentra-preflight-${GITHUB_SHA}.sh --check-only"
+            "trap 'rm -f /tmp/iusentra-preflight-${GITHUB_SHA}.sh' EXIT; EXPECTED_SHA='${GITHUB_SHA}' BRANCH='${DEPLOY_BRANCH}' bash /tmp/iusentra-preflight-${GITHUB_SHA}.sh --sync-only"
 
       - name: Controlla commit gia deployato
         id: current
@@ -254,14 +255,34 @@ jobs:
           target="${HETZNER_USER}@${HETZNER_HOST}"
           helper="/tmp/iusentra-cache-cleanup-${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.py"
           report="/opt/iusentra/build-cache-preflight-${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
-          # Il checkout sul server precede ancora il rilascio candidato.
-          # Copiare soltanto l'helper verificato dalla CI, senza aggiornare il repository.
+          # I sorgenti sono allineati, il runtime resta quello precedente.
+          # Copiare soltanto l'helper verificato dalla CI.
           scp "${ssh_args[@]}" deploy/hetzner/cleanup_build_cache.py "${target}:${helper}"
           cleanup_exit=0
           ssh "${ssh_args[@]}" "$target" \
             "trap 'rm -f ${helper}' EXIT; python3 '${helper}' --phase preflight --expected-sha '${GITHUB_SHA}' --repo /opt/iusentra/repo --report '${report}'" \
             || cleanup_exit=$?
           scp "${ssh_args[@]}" "${target}:${report}" artifacts/deploy/build-cache-preflight.json
+          exit "$cleanup_exit"
+
+      - name: Conserva runtime e rollback e ritira le immagini superate
+        id: images_preflight
+        if: ${{ steps.gate.outputs.superato != 'true' && steps.current.outputs.already_deployed != 'true' }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          [[ "$GITHUB_RUN_ID" =~ ^[0-9]+$ && "$GITHUB_RUN_ATTEMPT" =~ ^[1-9][0-9]*$ ]] || exit 1
+          mkdir -p artifacts/deploy
+          ssh_args=(-i ~/.ssh/id_deploy -o BatchMode=yes -o ConnectTimeout=15
+                    -o ServerAliveInterval=30 -o ServerAliveCountMax=20
+                    -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts)
+          target="${HETZNER_USER}@${HETZNER_HOST}"
+          report="/opt/iusentra/images-preflight-${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          cleanup_exit=0
+          ssh "${ssh_args[@]}" "$target" \
+            "cd /opt/iusentra/repo && python3 -m deploy.hetzner.cleanup_superseded_images --expected-sha '${GITHUB_SHA}' --repo /opt/iusentra/repo --report '${report}'" \
+            || cleanup_exit=$?
+          scp "${ssh_args[@]}" "${target}:${report}" artifacts/deploy/images-preflight.json
           exit "$cleanup_exit"
 
       - name: Backup preventivo

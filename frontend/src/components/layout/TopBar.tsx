@@ -13,6 +13,7 @@ import { IusTopBar } from '../iusentra'
 import { trackRecentItem } from '../../services/topbarApi'
 import type { TopbarCreateContext } from '../../types/topbar'
 import { useStudioToday } from '../../hooks/useStudioToday'
+import { vozUatEnabled } from '../../features/lex/voicePilot'
 
 const StudioVoiceAssistant = lazy(() => import('../StudioVoiceAssistant'))
 const DiscordanzeAccesso = lazy(() => import('./DiscordanzeAccesso'))
@@ -175,7 +176,7 @@ export function TopBar({
         <PanelLeftOpen size={18} />
       </button>
       <TopBarSearch />
-      {voiceAssistantReady ? (
+      {vozUatEnabled() ? null : voiceAssistantReady ? (
         <Suspense fallback={<div className="iu-voice-assistant__fallback" aria-hidden="true" />}>
           <StudioVoiceAssistant activePath={activePath} />
         </Suspense>

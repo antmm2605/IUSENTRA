@@ -8,6 +8,7 @@ on:
       - 'experiments/lex_voice/**'
       - 'frontend/src/features/lex/**'
       - 'frontend/src/components/FascicoliPage.tsx'
+      - 'frontend/src/components/layout/TopBar.tsx'
       - 'web/bootstrap/flask_app_factory.py'
       - 'web/blueprints/react_shell.py'
       - 'web/templates/react_shell.html'

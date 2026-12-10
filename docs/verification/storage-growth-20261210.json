@@ -1,0 +1,43 @@
+{
+  "status": "EXTRACTED",
+  "scope": "storage-growth-20261210",
+  "files": {
+    "pct/document_intelligence/service.py": "a5562edbf59affe7002ce2e3b6a196b6bb53d879e59ef77c05e60b712a1f218f",
+    "pct/document_intelligence/index_retry.py": "6570d261870869e216c62d781ad6414a6aaa2b73ab4f80c049ed5dbfe8499f01",
+    "pct/document_intelligence/repository.py": "4295f2df8780c0df66245eacaa43874760dcae87298227415f6ee0e4f6174ff9",
+    "pct/registro_letture/repository.py": "546e5a7255426fefc48de593147f03d471c3e3bb1535bda95e2a373bfefe1d27",
+    "web/services/lettura_cache.py": "5243c9cdf12ddf2619a6ae9bb20a9edb243434c78779b7d7da6a9526a2b30845",
+    "pct/pannelli_pronti/preparazione.py": "7a489ccb1d5d53dca3de68041df541d143277bcc73fe412ce5fe9960c99c0b60",
+    "web/services/pannelli_pronti_contatori.py": "f4ee2594b2e3221cf1554e167723d34c238b5863996b924ee756edb94674fa2a",
+    "scripts/pannelli_pronti_prepara.py": "e44f1a46905a01f6279ac3ef840b0fedc1d5555d842b8850854c04c9b80847ca",
+    "scripts/query_index_backup.py": "c9d03422f1aeb0322522b38afe6e7bd1422546299f062a1d63902281d6d46147",
+    "deploy/hetzner/deploy.sh": "ca0ee9e1e6e42a938ee88fb2973e093ec31134170347b06c937672201f0330a0"
+  },
+  "edges": [
+    {
+      "from": "web.services.lettura_cache.LetturaPayloadCache._db_set",
+      "to": "pct.registro_letture.repository.RegistroLetture.payload_cache_set",
+      "effect": "expires old keys only in the same tenant/case write transaction"
+    },
+    {
+      "from": "pct.document_intelligence.index_retry._index_source_locked",
+      "to": "pct.document_intelligence.service.DocumentAIService.reacquire_existing_version",
+      "effect": "same complete extraction returns current version without new SQL/blob writes"
+    },
+    {
+      "from": "scripts.pannelli_pronti_prepara",
+      "to": "pct.pannelli_pronti.preparazione.prepara_database",
+      "effect": "retention is shared with runtime and runs only after successful installation or explicit retry"
+    },
+    {
+      "from": "pct.pannelli_pronti.preparazione.tieni_ultimo_backup",
+      "to": "scripts.query_index_backup.verified_backup",
+      "effect": "source manifest and current snapshot digest gate deletion of prior plans"
+    },
+    {
+      "from": "pct.pannelli_pronti.preparazione.prepara_database",
+      "to": "pct.sync.FileLock",
+      "effect": "serializes backup installation and retention for CLI/runtime contenders"
+    }
+  ]
+}

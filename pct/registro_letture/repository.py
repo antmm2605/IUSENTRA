@@ -1064,6 +1064,12 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
             "aggiornato_il": adesso,
         }
         with self.connection() as conn:
+            # Le chiavi includono la revisione: quelle scadute non verranno più richieste.
+            conn.execute(
+                f"DELETE FROM {self._tabella('letture_payload_cache')} "
+                "WHERE tenant_id = ? AND fascicolo_id = ? AND expires_at <> '' AND expires_at < ?",
+                (tenant, fascicolo, adesso),
+            )
             esistente = conn.execute(
                 f"SELECT id FROM {self._tabella('letture_payload_cache')} WHERE {self._filtro('tenant_id = ? AND fascicolo_id = ? AND cache_key = ?')}",
                 (tenant, fascicolo, key),

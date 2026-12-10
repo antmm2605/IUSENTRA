@@ -1,3 +1,9 @@
+## 2.490.42 — Crescita degli archivi e copie di sicurezza
+
+- Elimina le chiavi scadute della cache quando pubblica una nuova lettura dello stesso fascicolo, senza toccare altri studi o fascicoli.
+- Riusa la versione documentale corrente quando testo, pagine, provenienza del motore e avvisi non sono cambiati.
+- Applica anche dal rilascio la conservazione del solo ultimo backup dei contatori, dopo il commit e la verifica della copia corrente.
+
 ## 2.490.41 — Letture incrementali, prove PEC e originali notificati
 
 - Registra prenotazioni, esiti e revisioni per fonte e motore; riusa le letture positive e limita il recupero alle fonti modificate o agli esiti mancanti.

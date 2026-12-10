@@ -446,6 +446,13 @@ class DocumentAIService:
             extraction = _preserve_identity_archive(archived, extraction, RECUPERO_IDENTITA_VERSIONE)
         if not extraction.ok or not extraction_complete(extraction):
             raise DocumentAIValidationError("Riacquisizione non adottabile: testo affidabile assente.")
+        pages = _pages_with_identity_sources(extraction.pages, extraction.identity_sources)
+        archived = self.repository.get_extracted_text(tenant_id, fascicolo_id, document_id, record.current_version_id)
+        if (previous is not None and previous.id == record.current_version_id and record.status == "ready"
+                and archived is not None and archived.text == extraction.text and archived.pages == pages
+                and archived.extraction_engine == extraction.extraction_engine
+                and archived.warnings == list(extraction.warnings)):
+            return archived
         number = next_version_number(versions)
         storage_path = previous.storage_path if previous else build_document_storage_relative_path(
             tenant_id, fascicolo_id, document_id, number, record.safe_filename)
@@ -461,7 +468,7 @@ class DocumentAIService:
             self.repository.create_version(version)
             text = DocumentAIText(document_id=document_id, version_id=version.id, tenant_id=tenant_id,
                 fascicolo_id=fascicolo_id, text=extraction.text,
-                pages=_pages_with_identity_sources(extraction.pages, extraction.identity_sources),
+                pages=pages,
                 extraction_engine=extraction.extraction_engine, created_at=utc_now(), warnings=list(extraction.warnings))
             text_path = build_extracted_text_relative_path(tenant_id, fascicolo_id, document_id, number)
             self.repository.write_text_blob(text_path, json.dumps(text.to_dict(), ensure_ascii=False, indent=2))

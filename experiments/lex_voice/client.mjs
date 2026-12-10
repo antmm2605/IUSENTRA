@@ -4,7 +4,7 @@ const toggle = document.querySelector('#toggle');
 const status = s => document.querySelector('#status').textContent = s;
 const metrics = document.querySelector('#metrics');
 let stream, context, tap, source, opening = false, playing = false, activeCase = '';
-let client, seq = 0, speechEnded, lastPlayback;
+let client, seq = 0, speechEnded, lastPlayback, vadWaitMs = 0;
 const headers = () => ({'X-Voice-Client':client, 'X-Voice-Seq':String(seq)});
 function stopAudio() {
   playing = false;
@@ -38,8 +38,9 @@ const turns = new VoiceTurns({
     playing = true;
     source.start();
     lastPlayback = performance.now();
-    metrics.textContent = 'Da fine turno rilevata a riproduzione: ' +
-      Math.round(lastPlayback - speechEnded) + ' ms. Elaborazione server: ' + result.server_ms + ' ms.';
+    metrics.textContent = 'Da ultima voce rilevata a inizio audio (stima): ' +
+      Math.round(lastPlayback - speechEnded + vadWaitMs) + ' ms. Attesa fine frase: ' +
+      Math.round(vadWaitMs) + ' ms. Elaborazione server: ' + result.server_ms + ' ms.';
     const phases = result.phases_ms;
     if (phases) metrics.textContent += ' Coda STT: ' + phases.stt_queue + ' ms; trascrizione: ' +
       phases.stt + ' ms; consultazione: ' + phases.lex + ' ms; coda voce: ' + phases.tts_queue +
@@ -93,7 +94,8 @@ toggle.addEventListener('click', async () => {
         turns.speechStart();
         fetch('/api/cancel', {method:'POST', headers:headers()}).catch(() => {});
       },
-      onEnd(frames) {
+      onEnd(frames, {trailingMs}) {
+        vadWaitMs = trailingMs;
         speechEnded = performance.now();
         turns.speechEnd(asWav(frames, context.sampleRate));
       },

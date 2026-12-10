@@ -37,8 +37,9 @@ test('open microphone interrupts audio already playing', async () => {
 });
 
 test('short pause keeps one turn, low echo-level frames do not open a turn', () => {
-  let starts = 0, ends = 0;
-  const gate = new SpeechGate({rate: 16000, onStart: () => starts++, onEnd: () => ends++});
+  let starts = 0, ends = 0, pause;
+  const gate = new SpeechGate({rate: 16000, onStart: () => starts++,
+    onEnd: (_, stats) => { ends++; pause = stats.trailingMs; }});
   const feed = (frames, level, playing) => {
     for (let i=0;i<frames;i++) gate.push(new Float32Array(160).fill(level), playing);
   };
@@ -48,6 +49,7 @@ test('short pause keeps one turn, low echo-level frames do not open a turn', () 
   assert.deepEqual([starts,ends],[1,0]);
   feed(73,0,false);
   assert.deepEqual([starts,ends],[1,1]);
+  assert.equal(pause, 720);
 });
 
 test('audio is transmitted as bounded mono PCM WAV', () => {
@@ -55,4 +57,45 @@ test('audio is transmitted as bounded mono PCM WAV', () => {
   assert.equal(wave.byteLength, 50);
   assert.equal(wave.getUint32(24,true), 16000);
   assert.equal(wave.getInt16(48,true), -32767);
+});
+
+
+test('changing page context invalidates old playback; returning is still a new turn', async () => {
+  const submitted = [], played = [];
+  const turns = new VoiceTurns({
+    stopAudio: () => {},
+    submit: (wav, signal) => new Promise(resolve => submitted.push({wav, signal, resolve})),
+    play: result => played.push(result),
+  });
+  turns.setViewRevision('A');
+  const first = turns.speechEnd('first');
+  turns.setViewRevision('B');
+  assert.equal(submitted[0].signal.aborted, true);
+  turns.setViewRevision('A');
+  const second = turns.speechEnd('second');
+  submitted[0].resolve('old case A');
+  submitted[1].resolve('new case A');
+  await Promise.all([first, second]);
+  assert.deepEqual(played, ['new case A']);
+});
+
+test('changing context interrupts audio already in playback', async () => {
+  let stopped = 0, audioSignal;
+  const turns = new VoiceTurns({
+    stopAudio: () => { stopped++; },
+    submit: async () => 'audio',
+    play: (_, signal) => {
+      audioSignal = signal;
+      return new Promise(resolve => signal.addEventListener('abort', resolve, {once:true}));
+    },
+  });
+  turns.setViewRevision('A');
+  const turn = turns.speechEnd('wav');
+  await Promise.resolve();
+  turns.setViewRevision('A');
+  assert.equal(audioSignal.aborted, false);
+  turns.setViewRevision('B');
+  assert.equal(audioSignal.aborted, true);
+  assert.equal(stopped, 2);
+  await turn;
 });

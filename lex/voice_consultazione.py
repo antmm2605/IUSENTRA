@@ -26,11 +26,11 @@ _VOICE_INCOMPLETE = re.compile(r"(?:e )?(?:la pec|per la pec|l[’']udienza|è s
 # The offline Italian engine sometimes spells this acronym as the homophone
 # "piaccia". Accept it only in a complete delivery question on the selected
 # notice, never as a topic/identifier or as part of a write command.
-_PEC_VOCALE = r"(?:pec|p e c|piaccia|pecca|posta elettronica certificata)"
+_PEC_VOCALE = r"(?:pec|p e c|piaccia|pecca|pieci|posta elettronica certificata)"
 _VOICE_PEC = re.compile(
-    rf"(?:la )?{_PEC_VOCALE} (?:è stata |risulta )?consegnata"
-    rf"|(?:è stata |risulta )?consegnata la {_PEC_VOCALE}"
-    rf"|(?:per|quanto a) la {_PEC_VOCALE} (?:è stata |risulta )?consegnata"
+    rf"(?:la )?{_PEC_VOCALE} (?:è stata |risulta )?(?:consegnata|consennata)"
+    rf"|(?:è stata |risulta )?(?:consegnata|consennata) la {_PEC_VOCALE}"
+    rf"|(?:per|quanto a) la {_PEC_VOCALE} (?:è stata |risulta )?(?:consegnata|consennata)"
 )
 _ID = re.compile(r"[A-Za-z0-9_-]{1,120}")
 _ORA = re.compile(r"(?:[01]?\d|2[0-3]):[0-5]\d")
@@ -105,7 +105,7 @@ def consulta_trascrizione_voce(
     for _ in range(3):
         question = _VOICE_OPENERS.sub("", question, count=1)
     question = re.sub(r"\s+(?:(?:nel|del) fascicolo aperto|per favore)$", "", question)
-    if re.fullmatch(r"(?:quando (?:ho|c[’']è|è|sarà) l[’']udienza|quando (?:ho|c[’']è|è|sarà) la prossima udienza|qual è la prossima udienza|prossima udienza)", question):
+    if re.fullmatch(r"(?:quando (?:ho|c[’']è|è|sarà) l[’']udienza|quando (?:ho|c[’']è|è|sarà) la prossima udienza|quando la prossima udienza|qual è la prossima udienza|prossima udienza)", question):
         intent = "prossima_udienza"
     elif _VOICE_PEC.fullmatch(question):
         intent = "consegna_pec"

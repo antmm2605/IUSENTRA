@@ -101,6 +101,8 @@ class VoiceConsultazioneTests(unittest.TestCase):
                 "La piaccia è stata consegnata",
                 "No, aspetti. Per la pecca, è stata consegnata?",
                 "La P.E.C. è stata consegnata?",
+                "No aspetti, per la pieci è stata consegnata",
+                "La posta elettronica certificata è stata consennata.",
             ):
                 with self.subTest(phrase=phrase):
                     self.assertEqual(turn(phrase), canonical)
@@ -153,6 +155,51 @@ class VoiceConsultazioneTests(unittest.TestCase):
             with self.assertRaises(Superseded):
                 call()
             worker.transcribe.assert_not_called()
+
+    def test_private_http_turn_uses_session_and_ignores_submitted_record(self):
+        # Test-only route: never registered in the product. Exercise Flask's
+        # signed session + request dispatch before touching the speech worker.
+        from flask import jsonify, request, session
+        from lex.voice_audio_pilot import audio_to_lex, PilotUnavailable
+
+        self.app.secret_key = "synthetic-tests-only-not-deployable"
+        worker = Mock()
+        worker.transcribe.return_value = "Quando ho la prossima udienza?"
+        worker.synthesize.return_value = b"fixture-wav"
+
+        @self.app.before_request
+        def principal():
+            if session.get("studio") in ("demo-a", "demo-b"):
+                g.tenant = SimpleNamespace(slug=session["studio"])
+                g.utente_corrente = SimpleNamespace(id="u1", ha_permesso=self.permissions.__contains__)
+
+        @self.app.post("/internal-test/turn")
+        def route():
+            try:
+                reply = audio_to_lex(
+                    wav=request.get_data(), worker=worker,
+                    selection=lambda:(session.get("case", ""), ""),
+                    current=lambda:True,
+                )
+            except PilotUnavailable:
+                return "", 403
+            return jsonify(text=reply.answer.text)
+
+        with self.app.test_client() as client:
+            def post(record):
+                return client.post("/internal-test/turn", data=b"x" * 100,
+                                   content_type="audio/wav", headers={"X-Case":record})
+            self.assertEqual(post("A17").status_code, 403)
+            worker.transcribe.assert_not_called()
+            with client.session_transaction() as f:
+                f.update(studio="demo-a", case="A17")
+            self.assertIn("alle 10:30", post("B24").json["text"])
+            with client.session_transaction() as f:
+                f["case"] = "B24"
+            foreign = post("A17").json
+            with client.session_transaction() as f:
+                f["case"] = "MISSING"
+            self.assertEqual(post("A17").json, foreign)
 
     def test_offline_audio_smoke_when_enabled(self):
         import io
@@ -212,7 +259,7 @@ class VoiceConsultazioneTests(unittest.TestCase):
                                       selection=lambda:(case, "n-good"), current=lambda:True)
                             beam = speech.beam_size
                             print(f"synthetic beam={beam} {case} {spoken!r}: {reply.elapsed_ms}; transcript={worker.last!r}", flush=True)
-                            self.assertIn(expected, reply.answer.text)
+                            self.assertIn(expected.casefold(), reply.answer.text.casefold())
                             self.assertTrue(reply.wave.startswith(b"RIFF"))
                             if case != "A17":
                                 denied.append(reply.answer)

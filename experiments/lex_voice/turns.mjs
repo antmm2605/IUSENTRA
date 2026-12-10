@@ -2,6 +2,7 @@ export class VoiceTurns {
   constructor({stopAudio, submit, play, status = () => {}}) {
     Object.assign(this, {stopAudio, submit, play, status});
     this.generation = 0;
+    this.viewRevision = null;
   }
   interrupt() {
     this.generation++;
@@ -9,15 +10,22 @@ export class VoiceTurns {
     this.pending?.abort();
     this.pending = null;
   }
+  setViewRevision(revision) {
+    if (revision === this.viewRevision) return;
+    this.viewRevision = revision;
+    // Invalidate decoding and pending playback on SPA-style navigation too.
+    this.interrupt();
+  }
   speechStart() {
     this.interrupt();
     this.status('Ti ascolto…');
   }
   async speechEnd(wav) {
-    const id = this.generation;
+    const id = this.generation, revision = this.viewRevision;
+    this.pending?.abort();
     const pending = new AbortController();
     this.pending = pending;
-    const current = () => id === this.generation && !pending.signal.aborted;
+    const current = () => id === this.generation && revision === this.viewRevision && !pending.signal.aborted;
     this.status('Sto controllando…');
     try {
       const result = await this.submit(wav, pending.signal);
@@ -57,8 +65,9 @@ export class SpeechGate {
     this.quiet = loud ? 0 : this.quiet + n;
     if (this.quiet >= this.rate * .72 || this.total >= this.rate * 18) {
       const frames = this.voice;
+      const trailingMs = 1000 * this.quiet / this.rate;
       this.voice = []; this.total = 0; this.quiet = 0; this.loud = 0;
-      this.onEnd(frames);
+      this.onEnd(frames, {trailingMs});
     }
   }
 }

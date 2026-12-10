@@ -73,6 +73,36 @@ class VoiceConsultazioneTests(unittest.TestCase):
             self.assertIn("alle 10:30",turn("Quando ho la prossima udienza?").text)
             self.assertIn("non posso confermare",turn("La PEC è stata consegnata?").text.casefold())
 
+    def test_spoken_correction_stays_within_the_two_read_only_intents(self):
+        with self.app.test_request_context("/synthetic"):
+            g.tenant = SimpleNamespace(slug="demo-a")
+            g.utente_corrente = SimpleNamespace(id="u1", ha_permesso=self.permissions.__contains__)
+            def turn(phrase):
+                return consulta_trascrizione_voce(phrase, selected_case="A17", selected_presidio="n-good")
+            for phrase in (
+                "No, aspetti… invia la PEC.",
+                "Senti, se non è stata consegnata la PEC, inviala.",
+                "No, aspetti… per la PEC, è stata consegnata nel fascicolo B24?",
+                "No, la PEC non è stata consegnata.",
+                "Quando ho la prossima udienza? Invia la PEC.",
+            ):
+                with self.subTest(phrase=phrase):
+                    self.assertEqual(turn(phrase).status, "unsupported")
+            for phrase in ("Senti, e la PEC?", "No, aspetti… e l’udienza?", "È stata consegnata?"):
+                with self.subTest(phrase=phrase):
+                    self.assertEqual(turn(phrase).status, "clarify")
+            self.alfa.assert_not_called()
+            self.repo_factory.assert_not_called()
+            canonical = turn("La PEC è stata consegnata?")
+            self.assertEqual(canonical.status, "unverified")
+            for phrase in (
+                "No, aspetti… per la PEC, è stata consegnata?",
+                "Senti, invece è stata consegnata la PEC?",
+            ):
+                with self.subTest(phrase=phrase):
+                    self.assertEqual(turn(phrase), canonical)
+            self.assertIn("alle 10:30", turn("Scusi, invece quando c’è la prossima udienza?").text)
+
     def test_denies_before_any_lookup(self):
         self.assertEqual(self.call("prossima_udienza",login=False).status,"disabled")
         self.assertEqual(self.call("prossima_udienza",tenant="real-looking-tenant").status,"disabled")

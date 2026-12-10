@@ -17,6 +17,17 @@ from zoneinfo import ZoneInfo
 _NOT_AVAILABLE = "Non trovo un fascicolo consultabile con questo riferimento."
 _NOT_VERIFIED = "Non ho elementi per confermare la consegna. Controlla le ricevute nel presidio di notifica."
 _PILOT_ONLY = "La consultazione vocale non è disponibile con questo profilo."
+# Only discard these conversational openers. In particular, never strip a bare
+# "no" from the actual question or match an authorized phrase inside a command.
+_VOICE_OPENERS = re.compile(
+    r"^(?:no (?:aspetti?|un attimo)|aspetti?|senti|senta|scusa|scusi|e invece|invece) "
+)
+_VOICE_INCOMPLETE = re.compile(r"(?:e )?(?:la pec|per la pec|l[’']udienza|è stata consegnata)")
+_VOICE_PEC = re.compile(
+    r"(?:la )?(?:pec|posta elettronica certificata) (?:è stata |risulta )?consegnata"
+    r"|(?:è stata |risulta )?consegnata la pec"
+    r"|(?:per|quanto a) la pec (?:è stata |risulta )?consegnata"
+)
 _ID = re.compile(r"[A-Za-z0-9_-]{1,120}")
 _ORA = re.compile(r"(?:[01]?\d|2[0-3]):[0-5]\d")
 _MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
@@ -54,6 +65,8 @@ def consulta_voce(*, intent: str, selected_case: str, selected_presidio: str = "
         user, tenant = _scope()
         if user is None:
             return VoiceAnswer(_PILOT_ONLY, status="disabled")
+        if intent == "voice_incomplete":
+            return VoiceAnswer("Vuoi sapere quando c’è la prossima udienza o se la PEC è stata consegnata?", status="clarify")
         if intent not in {"prossima_udienza", "consegna_pec"}:
             return VoiceAnswer("Per ora posso consultare l’udienza o le ricevute PEC del fascicolo aperto.", status="unsupported")
         permission = "agenda.leggi" if intent == "prossima_udienza" else "messaggi.leggi"
@@ -83,13 +96,17 @@ def consulta_trascrizione_voce(
     """Map two read-only requests without accepting a case/notification from audio."""
     if not isinstance(transcript, str) or not 1 <= len(transcript) <= 480:
         return VoiceAnswer("Non ho capito bene. Puoi ripetere?", status="clarify")
-    question = re.sub(r"[.!?,;:]+", " ", transcript.casefold()).strip()
+    question = re.sub(r"[.!?,;:…]+", " ", transcript.casefold()).strip()
     question = " ".join(question.split())
+    for _ in range(3):
+        question = _VOICE_OPENERS.sub("", question, count=1)
     question = re.sub(r"\s+(?:(?:nel|del) fascicolo aperto|per favore)$", "", question)
     if re.fullmatch(r"(?:quando (?:ho|c[’']è|è|sarà) l[’']udienza|quando (?:ho|c[’']è|è|sarà) la prossima udienza|qual è la prossima udienza|prossima udienza)", question):
         intent = "prossima_udienza"
-    elif re.fullmatch(r"(?:la )?(?:pec|posta elettronica certificata) (?:è stata |risulta )?consegnata|(?:è stata |risulta )?consegnata la pec", question):
+    elif _VOICE_PEC.fullmatch(question):
         intent = "consegna_pec"
+    elif _VOICE_INCOMPLETE.fullmatch(question):
+        intent = "voice_incomplete"
     else:
         intent = "voice_unsupported"
     return consulta_voce(intent=intent, selected_case=selected_case, selected_presidio=selected_presidio)

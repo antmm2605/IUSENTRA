@@ -1145,3 +1145,190 @@ def test_lex_compliance_source_e_provider_usano_dati_reali_del_fascicolo(tmp_pat
     assert "Responsabile di conformita'" in draft.text
     assert "Pre-deposito" in draft.text
     assert "procura" in draft.text.lower() or "notifica" in draft.text.lower()
+
+
+def test_lex_errore_testo_non_perde_gli_altri_documenti(
+    tmp_path: Path, monkeypatch,
+):
+    from contextlib import closing
+    from hashlib import sha256
+    import sqlite3
+
+    from flask import g
+
+    from pct.document_crypto import encrypt_doc
+    from pct.document_intelligence.service import DocumentAIService
+    from web.services import document_intelligence_runtime as runtime
+    from web.services.registro_letture_runtime import aggiorna_inventario
+    from web.services.storage_runtime import get_request_studio_db
+
+    monkeypatch.setenv("PCT_DOC_KEY", "chiave-sintetica-guasto-testo-lex")
+    app = _app_lex_sql(tmp_path)
+    utente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda _: True)
+    testo_guasto = (
+        b"Memoria corrente: domanda di accertamento e conclusioni della parte."
+    )
+    testo_sano = (
+        b"Documento consultabile: termini concordati e richiesta di pagamento."
+    )
+
+    with app.test_request_context("/fascicoli/lettura", method="POST"):
+        g.utente_corrente = utente
+        fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
+        fascicolo = fascicoli.nuovo(
+            "Contesto con errore di lettura isolato", TipoFascicolo.CIVILE,
+        )
+        guasto = fascicoli.aggiungi_documento(
+            fascicolo.id,
+            "memoria.txt",
+            TipoDocumento.ATTO_GIUDIZIARIO,
+            encrypt_doc(b"Versione precedente da non recuperare implicitamente."),
+            caricato_da="admin",
+        )
+        fascicoli.sostituisci_documento(
+            fascicolo.id,
+            guasto.id,
+            guasto.nome,
+            encrypt_doc(testo_guasto),
+            caricato_da="admin",
+        )
+        sano = fascicoli.aggiungi_documento(
+            fascicolo.id,
+            "documento-consultabile.txt",
+            TipoDocumento.ATTO_GIUDIZIARIO,
+            encrypt_doc(testo_sano),
+            caricato_da="admin",
+        )
+        corrente = fascicoli.get(fascicolo.id)
+        assert next(doc for doc in corrente.documenti if doc.id == guasto.id).versioni
+        aggiorna_inventario(corrente, con_pec=False)
+
+        esito = runtime.build_lex_indexing_summary_payload(
+            fascicolo.id,
+            process=True,
+            apply_automations=False,
+            aggiorna_catalogo=False,
+        )
+        assert esito["ready"] == 2, esito
+
+        tenant = runtime.document_ai_tenant_id()
+        contesto_utente = runtime.document_ai_user_context()
+        service = runtime.build_document_ai_service(read_only=True)
+        records = service.list_fascicolo_documents(
+            tenant, fascicolo.id, contesto_utente,
+        )
+        per_sha = {record.sha256: record for record in records}
+        record_guasto = per_sha[sha256(testo_guasto).hexdigest()]
+        record_sano = per_sha[sha256(testo_sano).hexdigest()]
+        assert record_guasto.status == record_sano.status == "ready"
+
+        estratto_guasto = service.get_fascicolo_document_text(
+            tenant, fascicolo.id, record_guasto.id, contesto_utente,
+        )
+        estratto_sano = service.get_fascicolo_document_text(
+            tenant, fascicolo.id, record_sano.id, contesto_utente,
+        )
+        assert estratto_guasto.text == testo_guasto.decode()
+        assert estratto_sano.text == testo_sano.decode()
+        assert estratto_sano.version_id
+
+        corrente = fascicoli.get(fascicolo.id)
+        originali = {
+            fascicoli.percorso_documento(fascicolo.id, doc.id).resolve()
+            for doc in corrente.documenti
+        }
+        originali.update(
+            (Path(fascicoli.documents_dir) / versione.percorso).resolve()
+            for doc in corrente.documenti
+            for versione in doc.versioni
+        )
+        studio_path = Path(
+            get_request_studio_db(app.config["FASCICOLI_DB"]).db_path
+        )
+
+    registro_path = Path(app.config["REGISTRO_LETTURE_DB"])
+    letture = []
+    aperture = []
+    get_text_nativo = DocumentAIService.get_fascicolo_document_text
+    open_nativo = Path.open
+    bersaglio = (tenant, fascicolo.id, record_guasto.id)
+
+    def leggi_con_guasto(
+        self, tenant_id, fascicolo_id, document_id, user_context,
+    ):
+        identita = (tenant_id, fascicolo_id, document_id)
+        letture.append(
+            (*identita, bool(getattr(self.repository, "read_only", False)))
+        )
+        if identita == bersaglio:
+            raise sqlite3.OperationalError("lettura SQL sintetica non disponibile")
+        return get_text_nativo(
+            self, tenant_id, fascicolo_id, document_id, user_context,
+        )
+
+    def osserva_apertura(path, *args, **kwargs):
+        if path.resolve() in originali:
+            aperture.append(path)
+        return open_nativo(path, *args, **kwargs)
+
+    monkeypatch.setattr(
+        DocumentAIService, "get_fascicolo_document_text", leggi_con_guasto,
+    )
+    monkeypatch.setattr(Path, "open", osserva_apertura)
+
+    with closing(
+        sqlite3.connect(studio_path.resolve().as_uri() + "?mode=ro", uri=True)
+    ) as studio_db, closing(
+        sqlite3.connect(registro_path.resolve().as_uri() + "?mode=ro", uri=True)
+    ) as registro_db:
+        connessioni = (studio_db, registro_db)
+        prima = [
+            conn.execute("PRAGMA data_version").fetchone()[0]
+            for conn in connessioni
+        ]
+        for _ in range(2):
+            with app.test_request_context("/api/assistente/context", method="POST"):
+                g.utente_corrente = utente
+                righe = load_document_context(fascicolo_id=fascicolo.id)
+
+            per_id = {riga["id"]: riga for riga in righe}
+            assert set(per_id) == {guasto.id, sano.id}
+
+            errore = per_id[guasto.id]
+            assert errore["lex_index_document_id"] == record_guasto.id
+            assert errore["lex_index_status"] == "error"
+            assert errore["lex_read"] is False
+            assert errore["lex_text_excerpt"] == ""
+            assert errore["lex_text_chars"] == 0
+            assert errore["lex_extraction_engine"] == ""
+            assert errore["lex_version_id"] == ""
+            assert any(
+                "lettura SQL sintetica non disponibile" in avviso
+                for avviso in errore["lex_index_warnings"]
+            )
+
+            consultabile = per_id[sano.id]
+            assert consultabile["lex_index_document_id"] == record_sano.id
+            assert consultabile["lex_index_status"] == "ready"
+            assert consultabile["lex_read"] is True
+            assert consultabile["lex_text_excerpt"] == testo_sano.decode()
+            assert consultabile["lex_text_chars"] == len(testo_sano.decode())
+            assert consultabile["lex_version_id"] == estratto_sano.version_id
+
+        dopo = [
+            conn.execute("PRAGMA data_version").fetchone()[0]
+            for conn in connessioni
+        ]
+
+    assert dopo == prima
+    assert aperture == []
+    assert len(letture) == 4
+    assert all(sola_lettura for *_, sola_lettura in letture)
+    assert [
+        (tenant_id, fascicolo_id, document_id)
+        for tenant_id, fascicolo_id, document_id, _ in letture
+    ].count(bersaglio) == 2
+    assert [
+        (tenant_id, fascicolo_id, document_id)
+        for tenant_id, fascicolo_id, document_id, _ in letture
+    ].count((tenant, fascicolo.id, record_sano.id)) == 2

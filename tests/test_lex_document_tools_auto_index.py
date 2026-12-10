@@ -157,3 +157,96 @@ def test_indice_indisponibile_non_riapre_originali_e_non_diventa_ricerca_vuota(t
     assert len(items) == 1
     assert items[0].metadata["status"] == "unavailable"
     assert items[0].metadata["file_reads"] == 0
+
+
+@pytest.mark.parametrize(
+    "errore_sql",
+    [False, True],
+    ids=["letture-pendenti", "archivio-sql-indisponibile"],
+)
+def test_consultazione_sql_distingue_letture_pendenti_e_archivio_indisponibile(
+    monkeypatch, errore_sql
+):
+    import sqlite3
+
+    from flask import Flask
+
+    import lex.retrieval.documenti as documents
+    from web.services import document_intelligence_runtime as runtime
+
+    user_context = {"user_id": "avvocato-a"}
+    factory_calls = []
+    forbidden_calls = []
+
+    class EmptyOrUnavailableIndex(FakeIndexService):
+        def list_fascicolo_documents(self, tenant_id, fascicolo_id, user_context):
+            self.calls.append(("list", tenant_id, fascicolo_id, user_context))
+            if errore_sql:
+                raise sqlite3.OperationalError(
+                    "SQL_PRIVATE_SENTINEL: database temporaneamente indisponibile"
+                )
+            return []
+
+    service = EmptyOrUnavailableIndex([])
+
+    def build_service(*, read_only=False):
+        factory_calls.append(read_only)
+        return service
+
+    def forbidden_operation(*args, **kwargs):
+        forbidden_calls.append((args, kwargs))
+        raise AssertionError(
+            "La consultazione non deve indicizzare o leggere gli originali"
+        )
+
+    monkeypatch.setattr(runtime, "build_document_ai_service", build_service)
+    monkeypatch.setattr(runtime, "document_ai_tenant_id", lambda: "tenant-a")
+    monkeypatch.setattr(runtime, "document_ai_user_context", lambda: user_context)
+    monkeypatch.setattr(
+        runtime, "build_lex_indexing_summary_payload", forbidden_operation
+    )
+    monkeypatch.setattr(
+        documents, "_prepare_index_for_lex", forbidden_operation
+    )
+    monkeypatch.setattr(documents, "_extract_text", forbidden_operation)
+    monkeypatch.setattr(
+        documents, "_extract_docling_result", forbidden_operation
+    )
+
+    app = Flask(__name__)
+    with app.test_request_context("/assistente"):
+        items = search_document_sources(
+            "fas-1",
+            "clausola",
+            {"lex_indexing": {"total_documents": 3, "ready": 0}},
+        )
+
+    assert factory_calls == [True]
+    assert service.calls == [
+        ("list", "tenant-a", "fas-1", user_context),
+    ]
+    assert service.calls[0][3] is user_context
+    assert forbidden_calls == []
+    assert len(items) == 1
+
+    item = items[0]
+    assert item.source_type == "documento_indice_stato"
+    assert item.metadata["authority"] == "internal_document_intelligence_index"
+    assert "SQL_PRIVATE_SENTINEL" not in (
+        f"{item.title} {item.content} {item.metadata!r}"
+    )
+
+    if errore_sql:
+        assert item.source_id == "fas-1:documenti-ai:unavailable"
+        assert item.metadata["status"] == "unavailable"
+        assert item.metadata["read_mode"] == "sql_only"
+        assert item.metadata["file_reads"] == 0
+        assert "not_ready_count" not in item.metadata
+    else:
+        assert item.source_id == "fas-1:documenti-ai:not-ready"
+        assert item.metadata["not_ready_count"] == 3
+        assert "3 documenti non ancora indicizzati o non pronti" in item.content
+        assert item.metadata.get("status") not in {
+            "unavailable",
+            "no_saved_text",
+        }

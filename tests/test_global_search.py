@@ -656,3 +656,104 @@ def test_lex_non_si_ferma_a_soggetti_non_piu_esistenti(tmp_path, monkeypatch, mo
         g.utente_corrente = SimpleNamespace(id="utente", ha_permesso=lambda permesso: permesso == "clienti.leggi")
         risposta = ricerca_studio_http_payload("Cerca nello studio Campione solo in soggetto")
     assert [r["url"] for r in risposta["lex_unified_chat"]["renderer_blocks"] if r["type"] == "client_card"] == ["/soggetti/presente"]
+
+
+def test_lex_guasto_indice_espone_avviso_senza_modificare_db(
+    tmp_path, monkeypatch, caplog,
+):
+    from urllib.parse import parse_qs, urlsplit
+
+    from flask import Flask, g
+
+    from lex.http_ricerca_studio import ricerca_studio_http_payload
+    from web.blueprints import global_search
+
+    path = tmp_path / "global_search.db"
+    with closing(sqlite3.connect(path)) as conn:
+        conn.execute("CREATE TABLE sentinella (valore TEXT NOT NULL)")
+        conn.execute("INSERT INTO sentinella (valore) VALUES (?)", ("intatto",))
+        conn.commit()
+        schema_prima = conn.execute(
+            "SELECT type, name, tbl_name, sql FROM sqlite_master ORDER BY type, name"
+        ).fetchall()
+
+    bytes_prima = path.read_bytes()
+    nomi_prima = {item.name for item in tmp_path.iterdir()}
+    schemi_richiesti = []
+    connessioni_chiuse = []
+    ensure_schema_nativo = GlobalSearchRepository._ensure_schema
+    close_nativo = GlobalSearchRepository.close
+
+    def osserva_schema(self):
+        schemi_richiesti.append(self.db_path)
+        return ensure_schema_nativo(self)
+
+    def osserva_chiusura(self):
+        close_nativo(self)
+        connessioni_chiuse.append(self._conn)
+
+    monkeypatch.setattr(GlobalSearchRepository, "_ensure_schema", osserva_schema)
+    monkeypatch.setattr(GlobalSearchRepository, "close", osserva_chiusura)
+    monkeypatch.setattr(
+        "web.services.global_search_context.percorso_indice_ricerca_studio",
+        lambda: path,
+    )
+    monkeypatch.setattr(global_search, "_tenant_id", lambda: "tenant-a")
+
+    domanda = "Cerca nello studio Campione solo in fascicoli"
+    with Flask(__name__).test_request_context():
+        g.utente_corrente = SimpleNamespace(
+            id="qa",
+            ha_permesso=lambda permesso: permesso in {
+                "fascicoli.leggi", "clienti.leggi",
+            },
+        )
+        for _ in range(2):
+            risposta = ricerca_studio_http_payload(domanda)
+            assert risposta["answer"] == (
+                "Ricerca Studio non è disponibile in questo momento."
+            )
+            blocchi = risposta["lex_unified_chat"]["renderer_blocks"]
+            avvisi = [blocco for blocco in blocchi if blocco["type"] == "warning"]
+            assert len(avvisi) == 1
+            assert avvisi[0]["items"] == risposta["warnings"]
+            assert len(risposta["warnings"]) == 1
+            assert "Non è stato possibile consultare" in risposta["warnings"][0]
+            assert not any(blocco["type"] == "client_card" for blocco in blocchi)
+
+            collegamenti = [
+                item
+                for blocco in blocchi
+                if blocco["type"] == "actions"
+                for item in blocco["items"]
+            ]
+            assert len(collegamenti) == 1
+            destinazione = urlsplit(collegamenti[0]["href"])
+            assert destinazione.path == "/global-search"
+            assert parse_qs(destinazione.query) == {
+                "q": ["Campione"], "type": ["fascicoli"],
+            }
+
+    assert any(
+        record.exc_info
+        and isinstance(record.exc_info[1], sqlite3.OperationalError)
+        and "no such table: global_search_index" in str(record.exc_info[1])
+        for record in caplog.records
+    )
+    assert schemi_richiesti == []
+    assert len(connessioni_chiuse) == 2
+    for conn in connessioni_chiuse:
+        with pytest.raises(sqlite3.ProgrammingError, match="closed"):
+            conn.execute("SELECT 1")
+
+    assert path.read_bytes() == bytes_prima
+    assert {item.name for item in tmp_path.iterdir()} == nomi_prima
+    with closing(
+        sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)
+    ) as conn:
+        assert conn.execute(
+            "SELECT type, name, tbl_name, sql FROM sqlite_master ORDER BY type, name"
+        ).fetchall() == schema_prima
+        assert conn.execute("SELECT valore FROM sentinella").fetchall() == [
+            ("intatto",),
+        ]

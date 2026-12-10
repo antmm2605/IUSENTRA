@@ -22,3 +22,7 @@ Nel primo confronto reale nel runner, il riconoscimento con beam 3 impiegava cir
 ### Collaudo nel browser
 
 `preview_browser.py` riusa Whisper/Piper e l'adattatore governato con fascicoli finti, su Chromium all'interno di un container senza rete esterna. Il listener di test è solo loopback; una sessione Flask firmata viene installata dal test e le viste sono scelte sul server da un insieme di fixture. Non è il login del prodotto e non pubblica un URL. Il test chiede l'udienza, interrompe Lex senza click con la domanda sulla PEC, cambia fascicolo durante una richiesta e confronta i riferimenti non consultabile e mancante. Registra stop e inizio del nuovo audio; non misura acustica reale del microfono o tempi di Hetzner.
+
+### Confronto riconoscimento
+
+`bench_asr.py` confronta small a 2 thread, base a 2 e small a 4 (beam 3), nella stessa esecuzione offline. Dopo il riscaldamento alterna l'ordine per 3 ripetizioni, controllando udienze, PEC, correzioni, pausa interna di 420 ms, isolamento e nessuna azione su «Invia la PEC». Le misure sono della sola trascrizione, non del browser né del server di produzione. Non cambiare predefinito finché il profilo non conserva la correttezza e il vantaggio si ripete nel percorso completo.

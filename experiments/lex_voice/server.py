@@ -87,14 +87,14 @@ class Synthesis:
 
 
 class Speech(Synthesis):
-    def __init__(self):
+    def __init__(self, *, model_dir=None, threads=None, beam_size=None):
         from faster_whisper import WhisperModel
         super().__init__()
-        stt = pathlib.Path(os.environ["LEX_VOICE_STT_DIR"])
+        stt = pathlib.Path(model_dir or os.environ["LEX_VOICE_STT_DIR"])
         if not stt.is_dir():
             raise RuntimeError("Provision the local speech model before startup.")
-        threads = int(os.environ.get("LEX_VOICE_THREADS", "2"))
-        self.beam_size = 1 if os.environ.get("LEX_VOICE_BEAM_SIZE") == "1" else 3
+        threads = threads if threads is not None else int(os.environ.get("LEX_VOICE_THREADS", "2"))
+        self.beam_size = beam_size if beam_size is not None else (1 if os.environ.get("LEX_VOICE_BEAM_SIZE") == "1" else 3)
         self.stt = WhisperModel(str(stt.resolve()), device="cpu", compute_type="int8",
                                 cpu_threads=threads, local_files_only=True)
 

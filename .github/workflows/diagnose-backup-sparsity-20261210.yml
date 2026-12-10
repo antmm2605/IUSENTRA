@@ -1,0 +1,333 @@
+name: Misura blocchi nulli dei backup senza modificarli
+
+# Temporaneo: sola osservazione; nessuna decisione o operazione di cancellazione.
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/diagnose-backup-sparsity-20261210.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: diagnose-backup-sparsity-readonly
+  cancel-in-progress: false
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+  HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
+  HETZNER_USER: ${{ vars.HETZNER_USER || 'root' }}
+
+jobs:
+  diagnose:
+    name: Misura fisica dei soli backup SQLite gia manifestati
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - name: Calcola impronte e blocchi nulli senza esportare contenuti
+        env:
+          SSH_KEY: ${{ secrets.HETZNER_SSH_PRIVATE_KEY }}
+          KNOWN_HOSTS: ${{ secrets.HETZNER_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          umask 077
+          test -n "$SSH_KEY"
+          test -n "$KNOWN_HOSTS"
+          mkdir -p "$HOME/.ssh" artifacts/backup-sparsity-readonly
+          printf '%s\n' "$SSH_KEY" > "$HOME/.ssh/id_deploy"
+          printf '%s\n' "$KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
+          trap 'rm -f "$HOME/.ssh/id_deploy" "$HOME/.ssh/known_hosts"' EXIT
+          ssh-keygen -y -f "$HOME/.ssh/id_deploy" >/dev/null
+          ssh_status=0
+          # Nessun checkout, SCP, file temporaneo o import applicativo sul server.
+          ssh -i "$HOME/.ssh/id_deploy" -o BatchMode=yes -o IdentitiesOnly=yes \
+            -o ConnectTimeout=15 -o ServerAliveInterval=20 -o ServerAliveCountMax=3 \
+            -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+            -o GlobalKnownHostsFile=/dev/null "$HETZNER_USER@$HETZNER_HOST" \
+            'python3 -I -B -' > artifacts/backup-sparsity-readonly/backup-sparsity.json <<'PY' || ssh_status=$?
+          import errno
+          import fcntl
+          import hashlib
+          import json
+          import os
+          import re
+          import signal
+          import stat
+          import time
+          from datetime import datetime, timezone
+          
+          START = time.monotonic()
+          LIMIT_SECONDS = 210
+          LIMIT_BYTES = 48 * 1024**3
+          LIMIT_FILES = 64
+          BLOCK = 4096
+          ZERO = b"\0" * BLOCK
+          ROOTS = {"migration": "/opt/iusentra/data/backup", "structured": "/opt/iusentra/backups"}
+          CATEGORIES = {
+              "termini-sql-20261012", "fascicoli-clienti-index-20261014",
+              "reading-runtime-20261020", "operational-query-index-20261016",
+              "fascicoli-list-query-20261016", "pannelli-pronti",
+              "receipt-query-index-20261017", "template-catalog-20261017",
+              "incassi-sql-20261020", "agenda-sql-20261019", "scadenziario-sql-20261019",
+              "tracking-proposals-sql-20261017",
+          }
+          REPORT = {
+              "schema_version": 1, "mode": "backup_zero_blocks_read_only", "ok": False,
+              "scope": "manifest_attributed_sqlite_backup_files",
+              "started_at": datetime.now(timezone.utc).isoformat(),
+              "files": [], "errors": [], "database_opened_by_sqlite": False,
+              "database_bytes_scanned_on_server": True, "content_exported": False,
+              "paths_exported": False, "cleanup_performed": False,
+              "savings_are_upper_bounds_not_reclaimed_bytes": True,
+          }
+          TARGETS = []
+          COUNTS = {"directory_entries": 0, "scanned_bytes": 0}
+          LOCKS = []
+          
+          class ScopeError(Exception):
+              pass
+          
+          def require(value):
+              if not value:
+                  raise ScopeError("unexpected_metadata")
+          
+          def budget(signum=None, frame=None):
+              if signum is not None or time.monotonic() - START > LIMIT_SECONDS:
+                  raise TimeoutError("observation_budget")
+          
+          def identity(info):
+              return (info.st_dev, info.st_ino, info.st_mode, info.st_size,
+                      info.st_mtime_ns, info.st_ctime_ns, info.st_nlink)
+          
+          def path_id(role, parts):
+              return hashlib.sha256((role + ":" + "/".join(parts)).encode()).hexdigest()
+          
+          def open_dir(path):
+              descriptor = os.open("/", os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW | os.O_NOATIME)
+              try:
+                  for part in path.strip("/").split("/"):
+                      require(part not in ("", ".", ".."))
+                      child = os.open(part, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW | os.O_NOATIME,
+                                      dir_fd=descriptor)
+                      os.close(descriptor)
+                      descriptor = child
+                  return descriptor
+              except BaseException:
+                  os.close(descriptor)
+                  raise
+          
+          def read_manifest(directory):
+              descriptor = os.open("manifest.json", os.O_RDONLY | os.O_NOFOLLOW | os.O_NOATIME | os.O_NONBLOCK,
+                                   dir_fd=directory)
+              try:
+                  before = os.fstat(descriptor)
+                  require(stat.S_ISREG(before.st_mode) and before.st_nlink == 1 and before.st_size <= 262144)
+                  with os.fdopen(os.dup(descriptor), "rb") as handle:
+                      payload = handle.read(262145)
+                  require(len(payload) == before.st_size and identity(before) == identity(os.fstat(descriptor)))
+                  return json.loads(payload), hashlib.sha256(payload).hexdigest()
+              finally:
+                  os.close(descriptor)
+          
+          def add_target(role, parts, expected, manifest_parts, manifest_sha):
+              require(isinstance(expected, dict) and expected.get("quick_check") == "ok")
+              require(expected.get("destination") == "studio.db")
+              require(re.fullmatch(r"[0-9a-f]{64}", str(expected.get("sha256", ""))))
+              size = expected.get("backup_bytes")
+              require(isinstance(size, int) and not isinstance(size, bool) and size > 0)
+              require(len(TARGETS) < LIMIT_FILES)
+              TARGETS.append((role, list(parts), size, expected["sha256"],
+                              list(manifest_parts), manifest_sha))
+          
+          def inventory(role, root):
+              fd = open_dir(root)
+              device = os.fstat(fd).st_dev
+              def walk(current, parts):
+                  budget()
+                  require(len(parts) <= 12)
+                  with os.scandir(current) as iterator:
+                      entries = list(iterator)
+                  COUNTS["directory_entries"] += len(entries)
+                  require(COUNTS["directory_entries"] <= 20000)
+                  names = {entry.name for entry in entries}
+                  known = (role == "migration" and parts and parts[0] in CATEGORIES) or (
+                      role == "structured" and len(parts) == 1
+                      and parts[0].startswith("iusentra-structured-"))
+                  if known and "manifest.json" in names:
+                      value, manifest_sha = read_manifest(current)
+                      if role == "migration":
+                          if isinstance(value, dict) and value.get("postgres") is False and isinstance(value.get("source"), str):
+                              add_target(role, parts + ["studio.db"], value.get("backup"), parts, manifest_sha)
+                      elif (value.get("schema_version") == 1 and value.get("scope") == "tenant_studio_databases"
+                            and value.get("source_of_truth") == "sqlite"):
+                          rows = value.get("entries")
+                          require(isinstance(rows, list) and 0 < len(rows) <= LIMIT_FILES)
+                          for item in rows:
+                              tenant = item.get("tenant_id")
+                              require(isinstance(tenant, str) and tenant not in ("", ".", "..")
+                                      and "/" not in tenant and "\\" not in tenant and "\0" not in tenant)
+                              add_target(role, parts + [tenant, "studio.db"], item, parts, manifest_sha)
+                  for entry in entries:
+                      info = entry.stat(follow_symlinks=False)
+                      if not stat.S_ISDIR(info.st_mode) or info.st_dev != device:
+                          continue
+                      if not parts:
+                          if role == "migration" and entry.name not in CATEGORIES:
+                              continue
+                          if role == "structured" and not entry.name.startswith("iusentra-structured-"):
+                              continue
+                      if role == "structured" and parts:
+                          continue
+                      child = os.open(entry.name, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW | os.O_NOATIME,
+                                      dir_fd=current)
+                      try:
+                          require((os.fstat(child).st_dev, os.fstat(child).st_ino) == (info.st_dev, info.st_ino))
+                          walk(child, parts + [entry.name])
+                      finally:
+                          os.close(child)
+              try:
+                  walk(fd, [])
+              finally:
+                  os.close(fd)
+          
+          def observe(target):
+              role, parts, size, expected_sha, manifest_parts, manifest_sha = target
+              root = ROOTS[role]
+              directory = open_dir(root + "/" + "/".join(parts[:-1]))
+              descriptor = None
+              try:
+                  for suffix in ("-wal", "-journal"):
+                      try:
+                          sidecar = os.stat(parts[-1] + suffix, dir_fd=directory, follow_symlinks=False)
+                      except FileNotFoundError:
+                          continue
+                      require(stat.S_ISREG(sidecar.st_mode) and sidecar.st_size == 0)
+                  descriptor = os.open(parts[-1], os.O_RDONLY | os.O_NOFOLLOW | os.O_NOATIME | os.O_NONBLOCK,
+                                       dir_fd=directory)
+                  before = os.fstat(descriptor)
+                  require(stat.S_ISREG(before.st_mode) and before.st_nlink == 1 and before.st_size == size)
+                  require(os.fstatvfs(descriptor).f_frsize == BLOCK)
+                  header = os.read(descriptor, 100)
+                  require(len(header) == 100 and header[:16] == b"SQLite format 3\0")
+                  page_size = int.from_bytes(header[16:18], "big")
+                  page_size = 65536 if page_size == 1 else page_size
+                  os.lseek(descriptor, 0, os.SEEK_SET)
+                  digest = hashlib.sha256()
+                  scanned = zero_bytes = 0
+                  remainder = b""
+                  while True:
+                      budget()
+                      chunk = os.read(descriptor, 4 * 1024**2)
+                      if not chunk:
+                          break
+                      require(COUNTS["scanned_bytes"] + len(chunk) <= LIMIT_BYTES)
+                      digest.update(chunk)
+                      aligned = remainder + chunk
+                      full = len(aligned) - len(aligned) % BLOCK
+                      zero_bytes += sum(aligned[offset:offset + BLOCK] == ZERO
+                                        for offset in range(0, full, BLOCK)) * BLOCK
+                      remainder = aligned[full:]
+                      scanned += len(chunk)
+                      COUNTS["scanned_bytes"] += len(chunk)
+                  after = os.fstat(descriptor)
+                  path_after = os.stat(parts[-1], dir_fd=directory, follow_symlinks=False)
+                  actual_sha = digest.hexdigest()
+                  require(identity(before) == identity(after) == identity(path_after))
+                  require(scanned == size and actual_sha == expected_sha)
+                  manifest_dir = open_dir(root + "/" + "/".join(manifest_parts))
+                  try:
+                      _, after_manifest_sha = read_manifest(manifest_dir)
+                      require(after_manifest_sha == manifest_sha)
+                  finally:
+                      os.close(manifest_dir)
+                  allocated = before.st_blocks * 512
+                  dense_blocks = ((size + BLOCK - 1) // BLOCK) * BLOCK
+                  # This remains an upper bound: existing holes and extent metadata
+                  # must not be claimed as newly freed space.
+                  return {
+                      "file_id": path_id(role, parts), "kind": role,
+                      "manifest_sha256": manifest_sha, "recorded_sha256": expected_sha,
+                      "measured_sha256": actual_sha, "manifest_matches": True,
+                      "bytes": size, "allocated_bytes": allocated,
+                      "sqlite_page_size": page_size,
+                      "sqlite_header_page_count": int.from_bytes(header[28:32], "big"),
+                      "sqlite_header_freelist_pages": int.from_bytes(header[36:40], "big"),
+                      "zero_aligned_bytes": zero_bytes,
+                      "nonzero_block_bytes": dense_blocks - zero_bytes,
+                      "possible_savings_upper_bound_bytes": min(zero_bytes, allocated),
+                      "stable_during_observation": True, "hardlinks": before.st_nlink,
+                  }
+              finally:
+                  if descriptor is not None:
+                      os.close(descriptor)
+                  os.close(directory)
+          
+          signal.signal(signal.SIGALRM, budget)
+          signal.alarm(LIMIT_SECONDS)
+          try:
+              os.nice(10)
+              for lock_path in ("/opt/iusentra/deploy.lock",
+                                "/opt/iusentra/backups/.iusentra-backup-maintenance.lock"):
+                  parent, name = lock_path.rsplit("/", 1)
+                  directory = open_dir(parent)
+                  try:
+                      descriptor = os.open(name, os.O_RDONLY | os.O_NOFOLLOW | os.O_NOATIME | os.O_NONBLOCK,
+                                           dir_fd=directory)
+                  finally:
+                      os.close(directory)
+                  LOCKS.append(descriptor)
+                  require(stat.S_ISREG(os.fstat(descriptor).st_mode))
+                  fcntl.flock(descriptor, fcntl.LOCK_SH | fcntl.LOCK_NB)
+              REPORT["deployment_and_backup_shared_locks"] = True
+              for role, root in ROOTS.items():
+                  inventory(role, root)
+              require(TARGETS and sum(item[2] for item in TARGETS) <= LIMIT_BYTES)
+              require(len({(item[0], tuple(item[1])) for item in TARGETS}) == len(TARGETS))
+              for target in sorted(TARGETS, key=lambda item: item[2]):
+                  REPORT["files"].append(observe(target))
+              REPORT["ok"] = True
+          except Exception as exc:
+              REPORT["errors"].append({"kind": type(exc).__name__})
+          finally:
+              signal.alarm(0)
+              for descriptor in reversed(LOCKS):
+                  os.close(descriptor)
+              REPORT["totals"] = {
+                  "files": len(REPORT["files"]),
+                  "logical_bytes": sum(row["bytes"] for row in REPORT["files"]),
+                  "allocated_bytes": sum(row["allocated_bytes"] for row in REPORT["files"]),
+                  "zero_aligned_bytes": sum(row["zero_aligned_bytes"] for row in REPORT["files"]),
+                  "possible_savings_upper_bound_bytes": sum(row["possible_savings_upper_bound_bytes"]
+                                                           for row in REPORT["files"]),
+                  "largest_temporary_copy_bound_bytes": max((row["bytes"] for row in REPORT["files"]), default=0),
+              }
+              REPORT["counters"] = COUNTS
+              REPORT["elapsed_seconds"] = round(time.monotonic() - START, 3)
+              REPORT["finished_at"] = datetime.now(timezone.utc).isoformat()
+              print(json.dumps(REPORT, ensure_ascii=True, sort_keys=True))
+          raise SystemExit(0 if REPORT["ok"] else 1)
+          PY
+          SPARSITY_SSH_STATUS="$ssh_status" python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          path = Path("artifacts/backup-sparsity-readonly/backup-sparsity.json")
+          try:
+              report = json.loads(path.read_text())
+          except (OSError, ValueError):
+              report = {"ok": False, "error": "remote_receipt_unavailable"}
+          report["workflow"] = {"sha": os.environ["GITHUB_SHA"], "run_id": os.environ["GITHUB_RUN_ID"],
+                               "attempt": os.environ["GITHUB_RUN_ATTEMPT"],
+                               "ssh_exit_code": int(os.environ["SPARSITY_SSH_STATUS"])}
+          path.write_text(json.dumps(report, ensure_ascii=True, indent=2) + "\n")
+          print("BACKUP_SPARSITY " + json.dumps(report, ensure_ascii=True, sort_keys=True))
+          raise SystemExit(0 if report.get("ok") and report["workflow"]["ssh_exit_code"] == 0 else 1)
+          PY
+      - name: Conserva sole misure tecniche senza contenuti
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: backup-sparsity-readonly-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifacts/backup-sparsity-readonly/backup-sparsity.json
+          if-no-files-found: error
+          retention-days: 7

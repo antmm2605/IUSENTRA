@@ -9,6 +9,7 @@ export class VoiceTurns {
     this.stopAudio();
     this.pending?.abort();
     this.pending = null;
+    this.prepared = null;
   }
   setViewRevision(revision) {
     if (revision === this.viewRevision) return;
@@ -20,15 +21,37 @@ export class VoiceTurns {
     this.interrupt();
     this.status('Ti ascolto…');
   }
+  prepare(wav) {
+    if (this.pending || this.prepared) return;
+    const pending = new AbortController();
+    const id = this.generation, revision = this.viewRevision;
+    // Attach rejection handlers immediately. A prepared result stays private
+    // and silent until speechEnd confirms the end of the utterance.
+    const result = Promise.resolve().then(() => {
+      if (pending.signal.aborted) return {ok:false};
+      return this.submit(wav, pending.signal);
+    }).then(value => ({ok:true, value}), () => ({ok:false}));
+    this.prepared = {pending, id, revision, result};
+    this.pending = pending;
+  }
   async speechEnd(wav) {
     const id = this.generation, revision = this.viewRevision;
-    this.pending?.abort();
-    const pending = new AbortController();
+    const reused = this.prepared?.id === id && this.prepared?.revision === revision ? this.prepared : null;
+    this.prepared = null;
+    if (!reused) this.pending?.abort();
+    const pending = reused?.pending || new AbortController();
     this.pending = pending;
     const current = () => id === this.generation && revision === this.viewRevision && !pending.signal.aborted;
     this.status('Sto controllando…');
     try {
-      const result = await this.submit(wav, pending.signal);
+      let result;
+      if (reused) {
+        const preparedResult = await reused.result;
+        if (!current()) return;
+        result = preparedResult.ok ? preparedResult.value : await this.submit(wav, pending.signal);
+      } else {
+        result = await this.submit(wav, pending.signal);
+      }
       if (current()) await this.play(result, pending.signal);
       if (current()) this.status('Ti ascolto…');
     } catch (e) {
@@ -40,13 +63,14 @@ export class VoiceTurns {
 }
 
 export class SpeechGate {
-  constructor({rate, onStart, onEnd}) {
-    Object.assign(this, {rate, onStart, onEnd});
+  constructor({rate, onStart, onEnd, onEarly, onResume}) {
+    Object.assign(this, {rate, onStart, onEnd, onEarly, onResume});
     this.reset();
   }
   reset() {
     this.pre = []; this.voice = []; this.loud = 0; this.quiet = 0;
     this.total = 0; this.preSamples = 0; this.noise = 0.003;
+    this.early = 'idle';
   }
   push(frame, playing = false) {
     const n = frame.length;
@@ -66,10 +90,18 @@ export class SpeechGate {
     }
     this.voice.push(frame); this.total += n;
     this.quiet = loud ? 0 : this.quiet + n;
+    if (loud && this.early === 'prepared') {
+      this.early = 'discarded';
+      this.onResume?.();
+    }
+    if (this.onEarly && this.early === 'idle' && this.quiet >= this.rate * .48 && this.total >= this.rate * .75) {
+      this.early = 'prepared';
+      this.onEarly(this.voice.slice());
+    }
     if (this.quiet >= this.rate * .72 || this.total >= this.rate * 18) {
       const frames = this.voice;
       const trailingMs = 1000 * this.quiet / this.rate;
-      this.voice = []; this.total = 0; this.quiet = 0; this.loud = 0;
+      this.voice = []; this.total = 0; this.quiet = 0; this.loud = 0; this.early = 'idle';
       this.onEnd(frames, {trailingMs});
     }
   }

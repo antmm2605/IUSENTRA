@@ -4,11 +4,17 @@ const toggle = document.querySelector('#toggle');
 const status = s => document.querySelector('#status').textContent = s;
 const metrics = document.querySelector('#metrics');
 const view = document.querySelector('#voice-view');
+const overlap = view && view.dataset.early === 'yes';
 let gate, changingView = false;
 const answer = document.querySelector('#answer');
 let stream, context, tap, source, opening = false, playing = false, activeCase = '';
 let client, seq = 0, speechEnded, lastPlayback, vadWaitMs = 0;
 const headers = () => ({'X-Voice-Client':client, 'X-Voice-Seq':String(seq)});
+function cancelTurn() {
+  seq++;
+  turns.speechStart();
+  fetch('/api/cancel', {method:'POST', headers:headers()}).catch(() => {});
+}
 function stopAudio() {
   playing = false;
   if (source) {
@@ -93,11 +99,9 @@ toggle.addEventListener('click', async () => {
     client ||= crypto.randomUUID();
     const localGate = gate = new SpeechGate({
       rate:context.sampleRate,
-      onStart() {
-        seq++;
-        turns.speechStart();
-        fetch('/api/cancel', {method:'POST', headers:headers()}).catch(() => {});
-      },
+      onStart:cancelTurn,
+      onEarly:overlap ? frames => turns.prepare(asWav(frames, context.sampleRate)) : undefined,
+      onResume:overlap ? cancelTurn : undefined,
       onEnd(frames, {trailingMs}) {
         vadWaitMs = trailingMs;
         speechEnded = performance.now();

@@ -5,6 +5,9 @@ No registration in IUSENTRA, public listener, real credential or data mount.
 from __future__ import annotations
 
 import base64
+import re
+import json
+from statistics import median
 from pathlib import Path
 import secrets
 from tempfile import TemporaryDirectory
@@ -28,7 +31,7 @@ class Silent(WSGIRequestHandler):
         pass
 
 
-def private_routes(app, worker, fixture):
+def private_routes(app, worker, fixture, *, overlap=False):
     app.secret_key = secrets.token_bytes(32)
     app.config.update(MAX_CONTENT_LENGTH=1_800_000, SESSION_COOKIE_HTTPONLY=True, SESSION_COOKIE_SAMESITE="Strict")
     state = {"view": "a", "seq": 0}
@@ -63,7 +66,8 @@ def private_routes(app, worker, fixture):
             for value, name in (("a", "Fascicolo Alfa"), ("b", "Riferimento non consultabile"),
                                 ("empty", "Riferimento inesistente"))
         )
-        view = f'<label for="voice-view">Fascicolo di prova</label><select id="voice-view" disabled>{options}</select>'
+        mode = "yes" if overlap else "no"
+        view = f'<label for="voice-view">Fascicolo di prova</label><select id="voice-view" data-early="{mode}" disabled>{options}</select>'
         html = html.replace('<p id="status"', view + '<p id="status"')
         html = html.replace('Quando ho l’udienza del fascicolo Alfa diciassette?', 'Quando ho la prossima udienza?')
         return Response(html, content_type="text/html; charset=utf-8")
@@ -169,7 +173,7 @@ VIRTUAL_MIC = """
 """
 
 
-def walk_browser(origin, cookie, waves):
+def walk_browser(origin, cookie, waves, *, overlap=False):
     from playwright.sync_api import sync_playwright, expect
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path="/usr/bin/chromium",
@@ -188,6 +192,9 @@ def walk_browser(origin, cookie, waves):
         speak("hearing")
         expect(status).to_contain_text("Lex sta parlando", timeout=25000)
         expect(answer).to_contain_text("alle 10:30")
+        def start_ms():
+            return int(re.search(r": (\d+) ms", page.locator("#metrics").text_content())[1])
+        measured = {"hearing_ms":start_ms()}
         print("hearing:", page.locator("#metrics").text_content(), flush=True)
 
         # No control interaction here: speech alone must stop the reply.
@@ -196,7 +203,18 @@ def walk_browser(origin, cookie, waves):
         stopped = page.evaluate("window.pilotWaitStop")
         assert 0 < stopped < 800, stopped
         expect(answer).to_contain_text("Non posso confermare", timeout=25000)
+        measured.update(stop_ms=stopped, correction_ms=start_ms())
         print(f"virtual barge-in: {stopped} ms; correction:", page.locator("#metrics").text_content(), flush=True)
+        expect(status).to_have_text("Ti ascolto…", timeout=25000)
+
+        # 550 ms is long enough to trigger the optional early snapshot but
+        # shorter than the end-of-utterance threshold. Only the complete
+        # question may produce visible or audible output.
+        page.evaluate("window.pilotAnswers.length = 0")
+        speak("paused")
+        expect(answer).to_contain_text("alle 10:30", timeout=25000)
+        measured["pause_ms"] = start_ms()
+        assert len(page.evaluate("window.pilotAnswers")) == 1
         expect(status).to_have_text("Ti ascolto…", timeout=25000)
 
         # Switch during a pending turn, not after its text/audio already arrived.
@@ -219,41 +237,61 @@ def walk_browser(origin, cookie, waves):
         page.get_by_role("button", name="Termina colloquio").click()
         expect(status).to_have_text("Microfono spento")
         browser.close()
+        return measured
+
+
+def start_preview(fixture_type, worker, waves, overlap):
+    fixture = fixture_type()
+    fixture.setUp()
+    try:
+        cookie = private_routes(fixture.app, worker, fixture, overlap=overlap)
+        web = make_server("127.0.0.1", 0, fixture.app, threaded=True, request_handler=Silent)
+        web_thread = Thread(target=web.serve_forever)
+        web_thread.start()
+        try:
+            return walk_browser(f"http://127.0.0.1:{web.server_port}", cookie, waves, overlap=overlap)
+        finally:
+            web.shutdown()
+            web.server_close()
+            web_thread.join(3)
+    finally:
+        fixture.doCleanups()
 
 
 def main():
     from test_voice_consultazione import VoiceConsultazioneTests
+    from bench_asr import wav_input
 
-    fixture = VoiceConsultazioneTests()
-    fixture.setUp()
-    try:
-        speech = Speech()
-        waves = {
-            k:base64.b64encode(speech.synth(v, fixture=True)).decode("ascii")
-            for k, v in (("hearing", "Quando ho la prossima udienza?"),
-                         ("correction", "No, aspetti. Per la PEC, è stata consegnata?"))
-        }
-        with TemporaryDirectory() as tmp:
-            path = Path(tmp) / "audio.sock"
-            with AudioServer(path, speech) as daemon:
-                audio_thread = Thread(target=daemon.serve_forever)
-                audio_thread.start()
-                try:
-                    cookie = private_routes(fixture.app, AudioClient(path), fixture)
-                    web = make_server("127.0.0.1", 0, fixture.app, threaded=True, request_handler=Silent)
-                    web_thread = Thread(target=web.serve_forever)
-                    web_thread.start()
-                    try:
-                        walk_browser(f"http://127.0.0.1:{web.server_port}", cookie, waves)
-                    finally:
-                        web.shutdown()
-                        web.server_close()
-                        web_thread.join(3)
-                finally:
-                    daemon.shutdown()
-                    audio_thread.join(3)
-    finally:
-        fixture.doCleanups()
+    speech = Speech()
+    waves = {
+        k:base64.b64encode(speech.synth(v, fixture=True)).decode("ascii")
+        for k, v in (("hearing", "Quando ho la prossima udienza?"),
+                     ("correction", "No, aspetti. Per la PEC, è stata consegnata?"))
+    }
+    paused = wav_input(speech, ("Quando ho la", "prossima udienza?"), pause_ms=550)
+    waves["paused"] = base64.b64encode(paused).decode("ascii")
+    # Warm codecs and offline inference before the comparisons.
+    speech.transcribe(paused)
+    with TemporaryDirectory() as tmp:
+        path = Path(tmp) / "audio.sock"
+        with AudioServer(path, speech) as daemon:
+            audio_thread = Thread(target=daemon.serve_forever)
+            audio_thread.start()
+            results = {"control":[], "early":[]}
+            try:
+                worker = AudioClient(path)
+                for overlap in (False, True, True, False):
+                    label = "early" if overlap else "control"
+                    print("BROWSER_PROFILE", label, flush=True)
+                    result = start_preview(VoiceConsultazioneTests, worker, waves, overlap)
+                    print("BROWSER_SAMPLE", label, json.dumps(result), flush=True)
+                    results[label].append(result)
+                totals = {name:{k:median(r[k] for r in rows) for k in rows[0]} for name, rows in results.items()}
+                totals["small_pause_penalty_ms"] = totals["early"]["pause_ms"] - totals["control"]["pause_ms"]
+                print("BROWSER_COMPARISON", json.dumps(totals), flush=True)
+            finally:
+                daemon.shutdown()
+                audio_thread.join(3)
 
 
 if __name__ == "__main__":

@@ -26,7 +26,7 @@ CASES = (
 )
 
 
-def wav_input(tts, phrases):
+def wav_input(tts, phrases, *, pause_ms=420):
     pcm = []
     for phrase in phrases:
         raw = subprocess.check_output(
@@ -46,7 +46,7 @@ def wav_input(tts, phrases):
     out = io.BytesIO()
     with wave.open(out, "wb") as file:
         file.setparams((1, 2, 16000, 0, "NONE", "not compressed"))
-        file.writeframes((b"\x00" * (2 * 6720)).join(pcm))
+        file.writeframes((b"\x00" * (2 * int(16 * pause_ms))).join(pcm))
     return out.getvalue()
 
 

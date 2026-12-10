@@ -99,3 +99,47 @@ test('changing context interrupts audio already in playback', async () => {
   assert.equal(stopped, 2);
   await turn;
 });
+
+test('prepared audio remains silent until the end of the question and is used once', async () => {
+  const submitted = [], played = [];
+  const turns = new VoiceTurns({stopAudio() {}, submit:async wav => submitted.push(wav),
+                                play:async result => played.push(result)});
+  turns.speechStart();
+  turns.prepare('partial');
+  await Promise.resolve();
+  await Promise.resolve();
+  assert.deepEqual(submitted, ['partial']);
+  assert.deepEqual(played, []);
+  await turns.speechEnd('full with more silence');
+  assert.deepEqual(submitted, ['partial']);
+  assert.deepEqual(played, [1]);
+});
+
+test('resumed voice and a later end invalidate obsolete prepared work', async () => {
+  const requests = [], played = [];
+  const turns = new VoiceTurns({stopAudio() {},
+    submit:(wav, signal) => new Promise(resolve => requests.push({wav, signal, resolve})),
+    play:async result => played.push(result)});
+  turns.prepare('incomplete');
+  await Promise.resolve();
+  turns.speechStart();
+  assert.equal(requests[0].signal.aborted, true);
+  requests[0].resolve('stale');
+  const end = turns.speechEnd('complete');
+  requests[1].resolve('fresh');
+  await end;
+  assert.deepEqual(played,['fresh']);
+});
+
+test('only one early snapshot per utterance; voiced continuation retracts it', () => {
+  const events = [];
+  const gate = new SpeechGate({
+    rate:16000, onStart:() => events.push('start'), onEarly:() => events.push('prepare'),
+    onResume:() => events.push('resume'), onEnd:() => events.push('end'),
+  });
+  const feed = (n, v) => { for (let i=0;i<n;++i) gate.push(new Float32Array(160).fill(v)); };
+  feed(50,.04); feed(55,0);
+  assert.deepEqual(events,['start','prepare']);
+  feed(20,.04); feed(73,0);
+  assert.deepEqual(events,['start','prepare','resume','end']);
+});

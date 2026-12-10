@@ -65,4 +65,16 @@ def create_flask_app(config: dict[str, Any] | None = None) -> tuple[Flask, dict[
         app.logger.warning(
             "PCT_SECRET_KEY non configurata o insicura: uso una chiave effimera valida solo per questo avvio."
         )
+    # Voice UAT is never registered by the production WSGI entry point.
+    # Only an isolated synthetic app may supply the already-private worker.
+    if app.testing and cfg.get("LEX_VOICE_PRIVATE_UAT") is True:
+        from lex.voice_routes import register_voice_pilot_routes
+
+        app.config.update(
+            LEX_VOICE_PRIVATE_UAT=True,
+            LEX_VOICE_READONLY_PILOT=True,
+            LEX_VOICE_SYNTHETIC_TENANTS=cfg.get("LEX_VOICE_SYNTHETIC_TENANTS", ()),
+            LEX_VOICE_UAT_WORKERS=cfg.get("LEX_VOICE_UAT_WORKERS"),
+        )
+        register_voice_pilot_routes(app, worker=cfg.get("LEX_VOICE_UAT_WORKER"))
     return app, cfg

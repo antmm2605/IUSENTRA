@@ -32,3 +32,7 @@ Il confronto precedente (`48517768866`) ha confermato che base è più veloce ma
 ### Anticipo durante la pausa (solo prova)
 
 La vista privata può avviare l'elaborazione dopo 480 ms di silenzio, ma non mostra né riproduce il risultato fino alla chiusura del turno a 720 ms. Se ricompare voce o cambia il fascicolo, abbandona la generazione precedente e non usa quel risultato. Non attivato di default. Chromium confronta le due configurazioni sullo stesso runner in ordine alternato ABBA; controlla una pausa interna di 550 ms, una correzione durante l'audio, il cambio di fascicolo e i rifiuti. La prova non include un microfono fisico o il server Hetzner.
+
+### Innesto IUSENTRA (ramo di collaudo)
+
+Il gateway `lex/voice_routes.py` non è disponibile con la configurazione ordinaria. La factory lo registra solo con una app di test, configurazione UAT esplicita, uno worker Flask, tenant sintetici e worker audio privato iniettato dall'ambiente di prova. Usa l'utente di IUSENTRA e ripete i controlli di autorizzazione, origine e token CSRF. Una vista ha un identificatore opaco, legato a sessione e studio, creato dal backend dopo aver verificato il fascicolo. Il WAV non può selezionare un altro fascicolo. Aprire una nuova vista rimuove il riferimento precedente; la cancellazione della generazione blocca il riutilizzo di una risposta. Mancano ancora il collegamento al frontend IUSENTRA e il collaudo nel suo ambiente isolato completo.

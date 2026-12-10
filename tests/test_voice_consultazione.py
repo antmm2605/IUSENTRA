@@ -271,6 +271,59 @@ class VoiceConsultazioneTests(unittest.TestCase):
                     service.shutdown()
                     thread.join(3)
 
+    def test_product_voice_gateway_off_unless_private_explicit_mode(self):
+        from lex.voice_routes import register_voice_pilot_routes
+
+        self.assertFalse(register_voice_pilot_routes(self.app, worker=Mock()))
+        self.assertEqual(self.app.test_client().get("/api/assistente/voce/stato").status_code, 404)
+        other = Flask("not-private-single-worker")
+        other.config.update(LEX_VOICE_READONLY_PILOT=True, LEX_VOICE_PRIVATE_UAT=True, LEX_VOICE_UAT_WORKERS=2)
+        self.assertFalse(register_voice_pilot_routes(other, worker=Mock()))
+
+    def test_private_product_gateway_checks_permissions_csrf_and_navigation(self):
+        from flask import session
+        from lex.voice_routes import register_voice_pilot_routes
+
+        self.app.secret_key = "isolated-gateway-acceptance"
+        self.app.config.update(LEX_VOICE_PRIVATE_UAT=True, LEX_VOICE_UAT_WORKERS=1)
+        worker = Mock()
+        worker.transcribe.return_value = "Quando ho la prossima udienza?"
+        worker.synthesize.return_value = b"fixture-wav"
+
+        @self.app.before_request
+        def principal():
+            tenant = session.get("synthetic-studio")
+            if tenant:
+                g.tenant = SimpleNamespace(slug=tenant)
+                g.utente_corrente = SimpleNamespace(id="u1", ha_permesso=self.permissions.__contains__)
+
+        self.assertTrue(register_voice_pilot_routes(self.app, worker=worker))
+        with self.app.test_client() as client:
+            def post(path, *, token=None, seq="1", csrf="synthetic-csrf", origin="http://localhost", **kwargs):
+                return client.post("/api/assistente/voce/" + path,
+                                  headers={"Origin":origin,"X-CSRF-Token":csrf,"X-Lex-View":token or "",
+                                           "X-Voice-Seq":seq,"X-Voice-Case":"B24"}, **kwargs)
+
+            self.assertEqual(post("vista", json={"case":"A17"}).status_code, 404)
+            with client.session_transaction() as f:
+                f.update({"synthetic-studio":"demo-a", "_csrf_token":"synthetic-csrf"})
+            self.assertEqual(post("vista", json={"case":"A17"}, csrf="wrong").status_code, 403)
+            self.assertEqual(post("vista", json={"case":"A17"}, origin="https://outside.invalid").status_code, 403)
+            token = post("vista", json={"case":"A17","notice":"n-good"}).json["view"]
+            self.assertEqual(post("annulla", token=token, seq="3").status_code, 204)
+            self.assertEqual(post("turno", token=token, seq="2", data=b"x"*100, content_type="audio/wav").status_code, 409)
+            worker.transcribe.assert_not_called()
+            self.assertIn("alle 10:30", post("turno", token=token, seq="3", data=b"x"*100,
+                                           content_type="audio/wav").json["text"])
+            self.assertEqual(post("vista", token=token, json={"case":"B24"}).status_code,
+                             post("vista", json={"case":"MISSING"}).status_code)
+            self.assertEqual(post("turno", token=token, seq="4", data=b"x"*100, content_type="audio/wav").status_code, 404)
+            token = post("vista", json={"case":"A17"}).json["view"]
+            with client.session_transaction() as f:
+                f["synthetic-studio"] = "demo-b"
+            self.assertEqual(post("turno", token=token, seq="1", data=b"x"*100, content_type="audio/wav").status_code, 404)
+            self.assertEqual(worker.transcribe.call_count, 1)
+
     def test_denies_before_any_lookup(self):
         self.assertEqual(self.call("prossima_udienza",login=False).status,"disabled")
         self.assertEqual(self.call("prossima_udienza",tenant="real-looking-tenant").status,"disabled")

@@ -1,0 +1,56 @@
+name: Diagnosi confronto copertura critica
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/diagnose-critical-coverage-20261210.yml
+
+permissions:
+  actions: read
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+
+jobs:
+  diagnose:
+    name: Leggi il report CI esistente senza cambiare i gate
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: 48453616795
+          artifact-ids: 16359108575
+          path: .ci-coverage-diagnosis
+      - name: Mostra soltanto statistiche e percorsi sorgente della CI
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path(".ci-coverage-diagnosis").resolve()
+          matches = list(root.rglob("report.json"))
+          if len(matches) != 1:
+              raise SystemExit("Numero inatteso di report CI")
+          path = matches[0]
+          if path.is_symlink() or not path.resolve().is_relative_to(root) or path.stat().st_size > 1024**2:
+              raise SystemExit("Report CI fuori perimetro")
+          report = json.loads(path.read_text(encoding="utf-8"))
+          if (report.get("baseline_sha") != "453008868500b5ee0f388255e6f78b0c5130972c"
+                  or report.get("candidate_sha") != "c54e99163f892351d8301fc6c1ad6e1a70ed98f5"
+                  or str(report.get("measurement_ci_run")) != "48453616795"):
+              raise SystemExit("Provenienza del report CI discordante")
+          fields = ("status", "blocking", "reason", "baseline_sha", "candidate_sha",
+                    "environment_changes", "added_files", "removed_files", "changed_sources",
+                    "baseline", "candidate", "common_candidate", "original_baseline",
+                    "previously_covered_lines_lost", "added_measurements")
+          selected = {key: report[key] for key in fields if key in report}
+          output = json.dumps(selected, ensure_ascii=True, sort_keys=True)
+          if len(output.encode("utf-8")) > 128 * 1024:
+              raise SystemExit("Report CI oltre il budget di visualizzazione")
+          print("COVERAGE_DIAGNOSIS " + output)
+          print("Diagnosi in sola lettura: nessun gate modificato o sostituito.")
+          PY

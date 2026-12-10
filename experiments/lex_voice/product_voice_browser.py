@@ -100,8 +100,16 @@ def verify(url, cookie, waves):
         speak("hearing")
         expect(region.get_by_text("alle 10:30", exact=False)).to_be_visible(timeout=25000)
         expect(status).to_contain_text("Lex sta parlando")
-        speak("pec")
-        expect(status).to_have_text("Ti ascolto…", timeout=1400)
+        # In addition to quieting playback, the actual browser must tell the
+        # IUSENTRA gateway to supersede the prior voice turn.
+        with page.expect_response(
+            lambda reply: reply.url.endswith("/api/assistente/voce/annulla")
+            and reply.request.headers.get("x-voice-seq") == "2",
+            timeout=4000,
+        ) as interruption:
+            speak("pec")
+            expect(status).to_have_text("Ti ascolto…", timeout=1400)
+        assert interruption.value.status == 204
         expect(region.get_by_text("Non posso confermare", exact=False)).to_be_visible(timeout=25000)
         page.get_by_role("button", name="Fascicolo non consultabile").click()
         expect(status).to_have_text("Microfono spento")
@@ -109,7 +117,7 @@ def verify(url, cookie, waves):
         region.get_by_role("button", name="Parla con Lex").click()
         expect(status).to_have_text("Colloquio di prova non disponibile.")
         assert region.get_by_text("alle 10:30", exact=False).count() == 0
-        print("PRODUCT_UAT React panel + authorized gateway: hearing, voice interrupt, PEC, navigation, denial", flush=True)
+        print("PRODUCT_UAT React panel + authorized gateway: hearing, voice interrupt (gateway 204), PEC, navigation, denial", flush=True)
         browser.close()
 
 

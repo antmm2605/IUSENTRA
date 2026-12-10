@@ -87,7 +87,10 @@ def verify(url, cookie, waves):
         browser_ctx.add_cookies([{"name":"session","value":cookie,"url":url,"sameSite":"Strict","httpOnly":True}])
         browser_ctx.add_init_script(MIC)
         page = browser_ctx.new_page()
+        page.on("pageerror", lambda exc: print("PRODUCT_UAT_BROWSER_ERROR", exc, flush=True))
+        page.on("requestfailed", lambda req: print("PRODUCT_UAT_REQUEST_FAILED", req.url.split("/")[-1], req.failure, flush=True))
         page.goto(url)
+        assert browser_ctx.request.get(url + "/uat.js").status == 200
         region = page.get_by_role("region", name="Colloquio vocale di prova")
         status = region.get_by_role("status")
         def speak(name):

@@ -34,7 +34,9 @@ jobs:
           done
           test "$(gh api "repos/$GITHUB_REPOSITORY/actions/jobs/150293520901" --jq .conclusion)" = success
           proof=$(gh run view 48872805556 --job 150293520901 --log)
-          grep -E 'LEX_PUBLIC_LIBRARY_SNAPSHOT_STAGED_EXACT_MODELS_AND_SEMANTIC_PASSED_NO_CUTOVER[[:space:]]*          umask 077
+          grep -Fq LEX_PUBLIC_LIBRARY_SNAPSHOT_STAGED_EXACT_MODELS_AND_SEMANTIC_PASSED_NO_CUTOVER <<< "$proof"
+          unset proof
+          umask 077
           sshdir=$(mktemp -d)
           trap 'rm -rf -- "$sshdir"' EXIT
           test -n "$SSH_KEY" && test -n "$SSH_HOSTS"

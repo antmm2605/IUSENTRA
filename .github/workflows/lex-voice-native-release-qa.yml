@@ -1,0 +1,70 @@
+name: Lex voice - native release acceptance
+on:
+  push:
+    branches: [dot/lex-voice-private-release-qa]
+    paths:
+      - 'experiments/lex_voice/release_browser.py'
+      - '.github/workflows/lex-voice-native-release-qa.yml'
+permissions:
+  contents: read
+jobs:
+  native-release:
+    if: github.repository == 'antmm2605/IUSENTRA'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.22.0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          cache: pnpm
+      - name: Regenerate and verify the native React bundle
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm --filter @iusentra/studio build:vite
+          node frontend/scripts/check-published-react-sources.mjs
+      - name: Build the isolated speech and native app test image
+        working-directory: experiments/lex_voice
+        run: |
+          set -euo pipefail
+          mkdir -p models/stt models/tts
+          stt=https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120
+          tts=https://huggingface.co/rhasspy/piper-voices/resolve/3aa81dc90fa03bbac332095ba85e1f705d495d13/it/it_IT/paola/medium
+          for f in config.json model.bin tokenizer.json vocabulary.txt; do
+            curl -fsSL --retry 3 --max-time 150 "$stt/$f" -o "models/stt/$f"
+          done
+          for f in it_IT-paola-medium.onnx it_IT-paola-medium.onnx.json; do
+            curl -fsSL --retry 3 --max-time 150 "$tts/$f" -o "models/tts/$f"
+          done
+          docker build -t lex-private-audio-ci .
+          context=$(mktemp -d)
+          trap 'rm -rf -- "$context"' EXIT
+          cp ../../requirements.txt "$context/iusentra-requirements.txt"
+          docker build -f - -t lex-private-release-qa "$context" <<'DOCKER'
+          FROM lex-private-audio-ci
+          USER root
+          RUN apt-get update && apt-get install -y --no-install-recommends chromium ffmpeg fonts-liberation \
+              && rm -rf /var/lib/apt/lists/*
+          COPY iusentra-requirements.txt /tmp/iusentra-requirements.txt
+          RUN pip install --no-cache-dir -r /tmp/iusentra-requirements.txt 'pytest>=8,<9' \
+              Flask==3.1.2 playwright==1.51.0 'fakeredis[lua]==2.41.0' lupa==2.8
+          USER 26518:26518
+          DOCKER
+      - name: Native login, reserved Lex, speech interruption and microphone teardown
+        run: |
+          set -euo pipefail
+          failed=0
+          for mode in dialogue mic; do
+            docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,size=2048m \
+              --cpus 3 --memory 4g --pids-limit 320 --cap-drop ALL --security-opt no-new-privileges \
+              --env HOME=/tmp --env PYTHONDONTWRITEBYTECODE=1 --env PYTHONPATH=/repo:/repo/tests:/app \
+              --env OPENBLAS_NUM_THREADS=1 --env OMP_NUM_THREADS=2 --env MKL_NUM_THREADS=1 \
+              --mount "type=bind,source=$PWD,target=/repo,readonly" \
+              -w /repo lex-private-release-qa python /repo/experiments/lex_voice/release_browser.py "$mode" || failed=1
+          done
+          exit "$failed"

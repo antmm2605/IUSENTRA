@@ -95,6 +95,12 @@ if fallback=$(timeout 8 docker logs --since "$started" "$app" 2>&1 | awk '
   esac
   case "$fallback" in
     /data|/data/*)
+      declared_mount=$(timeout 5 docker inspect -f '{{range .Mounts}}{{println .Destination .RW}}{{end}}' "$app" |
+        awk -v p="$fallback" '$1==p && $2=="true"{print "read-write"} $1==p && $2=="false"{print "read-only"}')
+      case "$declared_mount" in
+        read-write|read-only) printf 'APP_FALLBACK_EXACT_MOUNT %s\n' "$declared_mount" ;;
+        *) echo 'APP_FALLBACK_EXACT_MOUNT none' ;;
+      esac
       timeout 8 docker exec --user 100:101 "$app" python -c '
 import os, stat, sys
 from pathlib import PurePosixPath, Path
@@ -118,6 +124,16 @@ print("APP_PRIVILEGE_ALLOWED_CATEGORY", root if root in known else "redacted",
       "top-level" if len(candidate.parts) == 3 else "nested")
 print("APP_PRIVILEGE_DIR_METADATA", "root-owned" if info.st_uid == 0 else "non-root-owner",
       "mode=" + oct(stat.S_IMODE(info.st_mode)))
+selected = ("PCT_DATA_ROOT", "PCT_AGENDA_DB", "PCT_CLIENTS_DB", "PCT_CLIENTI_DB",
+            "PCT_FASCICOLI_DB", "PCT_DOCUMENTI_DIR", "PCT_TENANTS_REGISTRY", "PCT_NOTIFICHE_DB",
+            "PCT_TEMPLATE_DIR", "PCT_BACKUP_DIR", "PCT_ATTACHMENTS_DIR",
+            "PCT_NORMATIVA_DIR", "PCT_REGISTRO_NOTIFICHE_DB", "PCT_DATA_DIR")
+settings = []
+for key in selected:
+    value = os.getenv(key, "")
+    if value.startswith("/data/") and PurePosixPath(value).is_relative_to(candidate):
+        settings.append(key)
+print("APP_FALLBACK_STORAGE_SETTING", ",".join(settings) or "none-in-allowlist")
 if not stat.S_ISDIR(info.st_mode):
     print("APP_PRIVILEGE_DIR_READONLY non-directory-or-symlink")
 else:

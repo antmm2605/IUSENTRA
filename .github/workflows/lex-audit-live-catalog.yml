@@ -1,4 +1,4 @@
-name: Lex - audit live normative catalogue readiness
+name: Lex - trace SQLite public catalogue sidecars
 on:
   push:
     branches: [dot/lex-startup-lock-owner]
@@ -7,7 +7,7 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: lex-audit-exact-deploy-artifacts
+  group: lex-trace-readonly-sqlite-catalogue
   cancel-in-progress: false
 jobs:
   read-only:
@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           persist-credentials: false
-      - name: Audit current live release and exact catalogue metadata only
+      - name: Trace exact public SQLite sidecars without recovery or writes
         env:
           GH_TOKEN: ${{ github.token }}
           HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}

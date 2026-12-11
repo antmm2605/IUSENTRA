@@ -45,6 +45,72 @@ for label,db in (("normattiva",general),("biblioteca",library_path(general))):
     check(db.parent,label+"/parent")
     for ending in ("","-wal","-shm"):
         check(db.with_name(db.name+ending),label+(ending or "/db"),True)
-print('LEX_DEPLOYED_ROOTLESS_AND_CATALOG_METADATA_ONLY_DONE',flush=True)
+import sqlite3
+import time
+from urllib.parse import quote
+
+def sqlite_identity(path,label):
+    path = path.resolve(strict=True)
+    if not path.is_relative_to(Path("/data")) or not path.is_file():
+        raise ValueError("unexpected-public-catalog-path")
+    fd = os.open(path, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK)
+    try:
+        info = os.fstat(fd)
+        head = os.read(fd, 100)
+    finally:
+        os.close(fd)
+    if not stat.S_ISREG(info.st_mode) or info.st_nlink != 1 or head[:16] != b"SQLite format 3\x00":
+        raise ValueError("invalid-database-header")
+    print("LEX_SQLITE_MAIN_HEADER", label, "version_write_read",head[18],head[19],
+          "mtime",int(info.st_mtime),"ctime",int(info.st_ctime))
+    sidecars=[path.with_name(path.name+ext) for ext in ("-wal","-shm","-journal")]
+    if not any(os.access(p,os.W_OK) for p in (path.parent,path,*sidecars)):
+        try:
+            with __import__("contextlib").closing(sqlite3.connect(path.as_uri()+"?mode=ro",uri=True,timeout=2)) as conn:
+                conn.execute("PRAGMA cache_size=-32768")
+                conn.execute("SELECT id FROM normative_documents LIMIT 1").fetchone()
+            print("LEX_SQLITE_EXACT_READ",label,"ok")
+        except sqlite3.Error as exc:
+            print("LEX_SQLITE_EXACT_READ",label,getattr(exc,"sqlite_errorname","SQLITE_ERROR"))
+    else:
+        print("LEX_SQLITE_EXACT_READ",label,"unexpected-write-access-not-probed")
+    if label!="biblioteca":
+        return
+    matches={key:0 for key in ("same-directory","backup-root","normativa-backups")}
+    uncertain={key:False for key in matches}
+    target=tuple(path.name+ext for ext in ("-wal","-shm"))
+    deadline=time.monotonic()+8
+    for cat,directory,maxdepth,allowbase in [
+        ("same-directory",path.parent,0,False),
+        ("backup-root",Path("/opt/iusentra/backups"),4,True),
+        ("normativa-backups",Path("/data/normativa/backups"),2,True)]:
+        queue=[(directory,0)]; examined=0
+        while queue:
+            if time.monotonic()>deadline or examined>2500:
+                uncertain[cat]=True
+                break
+            current,depth=queue.pop()
+            try:
+                if current.is_symlink(): continue
+                with os.scandir(current) as walk:
+                    for entry in walk:
+                        examined+=1
+                        if time.monotonic()>deadline or examined>2500:
+                            uncertain[cat]=True
+                            break
+                        if entry.is_file(follow_symlinks=False) and any(
+                            (allowbase and entry.name==stem) or entry.name.startswith(stem+".") or entry.name.startswith(stem+"-")
+                            for stem in target):
+                            matches[cat]+=1
+                        elif depth<maxdepth and entry.is_dir(follow_symlinks=False):
+                            queue.append((Path(entry.path),depth+1))
+            except FileNotFoundError:
+                if depth!=0: uncertain[cat]=True
+            except PermissionError:
+                uncertain[cat]=True
+        print("LEX_SQLITE_SIDECAR_SEARCH",cat,"matches",matches[cat],"coverage_partial",uncertain[cat])
+for label,db in (("normattiva",general),("biblioteca",library_path(general))):
+    sqlite_identity(db,label)
+print('LEX_PUBLIC_CATALOG_SIDECAR_TRACE_COMPLETE_NO_WRITES',flush=True)
 PY
 [[ "$(docker inspect -f '{{.State.Health.Status}}' "$app")" == healthy ]]

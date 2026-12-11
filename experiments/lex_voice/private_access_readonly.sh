@@ -77,11 +77,45 @@ else
 fi
 started=$(timeout 5 docker inspect -f '{{.State.StartedAt}}' "$app")
 if fallback=$(timeout 8 docker logs --since "$started" "$app" 2>&1 | awk '
-  index($0, "Volume host non compatibile con scrittura come iusentra") &&
-  index($0, "continuo come root") { found=1 }
-  END { print found ? "logged" : "not-observed" }'
-); then
-  printf 'APP_PRIVILEGE_FALLBACK %s\n' "$fallback"
+  match($0, /Volume host non compatibile con scrittura come iusentra su [^;]+;.*continuo come root/) {
+    path = substr($0, RSTART, RLENGTH)
+    sub(/^.*come iusentra su /, "", path)
+    sub(/;.*$/, "", path)
+    last = path
+  }
+  END { print last }
+'); then
+  case "$fallback" in
+    '') echo 'APP_PRIVILEGE_FALLBACK not-observed' ;;
+    /data|/data/search|/data/system/installation|/data/system/installation/keys)
+      printf 'APP_PRIVILEGE_FALLBACK_DIR %s\n' "$fallback" ;;
+    /data/tenants|/data/tenants/*) echo 'APP_PRIVILEGE_FALLBACK_DIR tenant-tree-redacted' ;;
+    /data/*) echo 'APP_PRIVILEGE_FALLBACK_DIR data-child-redacted' ;;
+    *) echo 'APP_PRIVILEGE_FALLBACK_DIR unexpected-redacted' ;;
+  esac
+  case "$fallback" in
+    /data|/data/*)
+      timeout 8 docker exec --user 100:101 "$app" python -c '
+import os, stat, sys
+from pathlib import PurePosixPath, Path
+raw = sys.argv[1]
+candidate = PurePosixPath(raw)
+if len(raw) > 1024 or not candidate.is_relative_to("/data") or ".." in candidate.parts:
+    print("APP_PRIVILEGE_DIR_READONLY invalid")
+    raise SystemExit(0)
+try:
+    info = Path(raw).lstat()
+except OSError:
+    print("APP_PRIVILEGE_DIR_READONLY missing-or-inaccessible")
+    raise SystemExit(0)
+if not stat.S_ISDIR(info.st_mode):
+    print("APP_PRIVILEGE_DIR_READONLY non-directory-or-symlink")
+else:
+    print("APP_PRIVILEGE_DIR_READONLY", "owner-match" if info.st_uid == os.geteuid() else "owner-other",
+          "group-match" if info.st_gid == os.getegid() else "group-other",
+          "writable-now" if os.access(raw, os.W_OK | os.X_OK) else "not-writable-now")
+' "$fallback" ;;
+  esac
 else
   echo 'APP_PRIVILEGE_FALLBACK unreadable'
 fi

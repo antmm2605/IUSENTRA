@@ -256,3 +256,86 @@ except (OSError, ValueError, TypeError, AttributeError):
     result = "index-unavailable"
 print("LEX_PILOT_BOOTSTRAP_ACCOUNT", result)
 PY
+
+
+# Rehearse the deployed entrypoint's exact path selection without making its write probes.
+timeout 12 docker exec -i "$app" python - <<'PY'
+import os
+import runpy
+import stat
+
+scope = runpy.run_path("/app/docker/entrypoint.py", run_name="lex_permission_preflight")
+uid, gid = scope["_resolve_identity"]()
+paths = scope["_candidate_write_roots"]()
+if (uid, gid) != (100, 101) or not paths or len(paths) > 20 or any(
+    not p.is_relative_to("/data") or p.resolve() != p for p in paths
+):
+    print("APP_STARTUP_PERMISSION_REHEARSAL unverified-paths")
+    raise SystemExit(0)
+
+os.setgroups([])
+os.setgid(gid)
+os.setuid(uid)
+writable = missing = blocked = 0
+for path in paths:
+    try:
+        info = path.lstat()
+        if stat.S_ISDIR(info.st_mode) and os.access(path, os.W_OK | os.X_OK):
+            writable += 1
+        else:
+            blocked += 1
+    except FileNotFoundError:
+        missing += 1
+    except OSError:
+        blocked += 1
+print("APP_STARTUP_PERMISSION_REHEARSAL", f"dirs={len(paths)} writable={writable} missing={missing} blocked={blocked}")
+PY
+
+# Corroborate only the nominated bootstrap actor with current authoritative metadata.
+# No password hashes, personal/user/tenant IDs, or paths are sent back.
+timeout 10 docker exec -i "$app" python - <<'PY'
+import contextlib
+import json
+import os
+import re
+import sqlite3
+from pathlib import Path
+
+def safe_id(value):
+    return isinstance(value, str) and re.fullmatch(r"[A-Za-z0-9_-]{1,120}", value) is not None
+
+try:
+    root = Path(os.environ.get("PCT_DATA_ROOT") or "/data").resolve(strict=True)
+    tenants = Path(os.environ.get("PCT_TENANTS_REGISTRY") or root / "tenants.json")
+    index = (tenants.parent / "tenant_user_directory.json").resolve(strict=True)
+    if not index.is_relative_to(root) or index.stat().st_size > 4_000_000:
+        raise ValueError()
+    snapshot = json.loads(index.read_text(encoding="utf-8"))
+    conflicts = snapshot.get("conflicts", [])
+    user = snapshot.get("users", {}).get("admin")
+    if not isinstance(conflicts, list) or not isinstance(user, dict):
+        raise ValueError()
+    if any(isinstance(c, dict) and c.get("key") == "admin" for c in conflicts):
+        print("LEX_PILOT_NATIVE_ACCOUNT ambiguous")
+        raise SystemExit(0)
+    slug, user_id = user.get("tenant_slug"), user.get("user_id")
+    key = user.get("tenant_storage_key") or slug
+    role = user.get("ruolo")
+    if not all(safe_id(x) for x in (slug, user_id, key)) or user.get("attivo") is not True or role not in {"AMMINISTRATORE", "AVVOCATO"}:
+        raise ValueError()
+    base = (tenants.parent / "tenants" / key).resolve(strict=True)
+    if not base.is_relative_to(root / "tenants"):
+        raise ValueError()
+    auth_file = (base / "auth/utenti.json").resolve(strict=True)
+    if not auth_file.is_relative_to(base) or Path(str(user.get("auth_db") or "")).resolve(strict=True) != auth_file:
+        raise ValueError()
+    db = (base / "studio.db").resolve(strict=True)
+    if not db.is_relative_to(base):
+        raise ValueError()
+    with contextlib.closing(sqlite3.connect(db.as_uri() + "?mode=ro", uri=True, timeout=1)) as conn:
+        rows = conn.execute("SELECT id, username, ruolo, attivo, tenant_slug FROM utenti WHERE username = ? COLLATE NOCASE LIMIT 2", ("admin",)).fetchall()
+    result = "one-corroborated-eligible" if rows == [(user_id, "admin", role, 1, slug)] else "not-corroborated"
+except (OSError, sqlite3.Error, TypeError, ValueError, AttributeError):
+    result = "read-only-verification-unavailable"
+print("LEX_PILOT_NATIVE_ACCOUNT", result)
+PY

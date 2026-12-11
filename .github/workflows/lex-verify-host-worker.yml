@@ -1,0 +1,48 @@
+name: Lex - verify the staged host worker content
+on:
+  push:
+    branches: [dot/lex-voice-worker-build]
+    paths: ['.github/workflows/lex-verify-host-worker.yml', 'deploy/hetzner/verify_loaded_lex_worker.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify-only:
+    if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/dot/lex-voice-worker-build'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v7
+        with:
+          name: lex-voice-private-worker
+          path: ${{ runner.temp }}/lex-worker
+          run-id: 48729286941
+          github-token: ${{ github.token }}
+      - name: Compare exact exported filesystem and process metadata without changing the host
+        env:
+          HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
+          HETZNER_USER: ${{ vars.HETZNER_USER || 'root' }}
+          SSH_KEY: ${{ secrets.HETZNER_SSH_PRIVATE_KEY }}
+          SSH_HOSTS: ${{ secrets.HETZNER_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          artifact="$RUNNER_TEMP/lex-worker"
+          (cd "$artifact"; sha256sum --strict -c lex-worker.tar.gz.sha256)
+          docker load -i "$artifact/lex-worker.tar.gz" >/dev/null
+          script="$GITHUB_WORKSPACE/deploy/hetzner/verify_loaded_lex_worker.py"
+          values=$(python3 "$script" runner)
+          [[ "$values" =~ ^[a-f0-9]{64}\ [a-f0-9]{64}$ ]]
+          umask 077
+          sshdir=$(mktemp -d)
+          trap 'rm -rf -- "$sshdir"' EXIT
+          test -n "$SSH_KEY" && test -n "$SSH_HOSTS"
+          printf '%s\n' "$SSH_KEY" > "$sshdir/id"
+          printf '%s\n' "$SSH_HOSTS" > "$sshdir/known_hosts"
+          unset SSH_KEY SSH_HOSTS
+          timeout 25 ssh -i "$sshdir/id" -T -o BatchMode=yes -o ConnectTimeout=10 \
+            -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" \
+            "$HETZNER_USER@$HETZNER_HOST" \
+            "exec 9</opt/iusentra/deploy.lock; flock -sn 9 && python3 - $values" < "$script"

@@ -1,0 +1,66 @@
+name: Lex - stage the verified speech image on Hetzner
+on:
+  push:
+    branches: [dot/lex-voice-worker-build]
+    paths: ['.github/workflows/lex-voice-worker-host-stage.yml', 'deploy/hetzner/stage_lex_worker_image.sh']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: lex-worker-host-stage
+  cancel-in-progress: false
+jobs:
+  import-only:
+    if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/dot/lex-voice-worker-build'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Require exact numeric-UID worker smoke and idle release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          verdict=$(gh api "repos/$GITHUB_REPOSITORY/actions/jobs/149868531279" --jq .conclusion)
+          [[ "$verdict" == success ]]
+          for state in queued in_progress waiting pending requested; do
+            count=$(timeout 10 gh api "repos/$GITHUB_REPOSITORY/actions/workflows/deploy-hetzner.yml/runs?status=$state&per_page=1" --jq .total_count)
+            [[ "$count" =~ ^[0-9]+$ ]]
+            if (( count > 0 )); then echo 'SKIP: production deployment underway'; exit 75; fi
+          done
+      - uses: actions/download-artifact@v7
+        with:
+          name: lex-voice-private-worker
+          path: ${{ runner.temp }}/lex-worker
+          run-id: 48729286941
+          github-token: ${{ github.token }}
+      - name: Import only the authenticated worker image, no service changes
+        env:
+          HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
+          HETZNER_USER: ${{ vars.HETZNER_USER || 'root' }}
+          SSH_KEY: ${{ secrets.HETZNER_SSH_PRIVATE_KEY }}
+          SSH_HOSTS: ${{ secrets.HETZNER_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          umask 077
+          sshdir=$(mktemp -d)
+          trap 'rm -rf -- "$sshdir"' EXIT
+          test -n "$SSH_KEY" && test -n "$SSH_HOSTS"
+          printf '%s\n' "$SSH_KEY" > "$sshdir/id"
+          printf '%s\n' "$SSH_HOSTS" > "$sshdir/known_hosts"
+          unset SSH_KEY SSH_HOSTS
+          script="$GITHUB_WORKSPACE/deploy/hetzner/stage_lex_worker_image.sh"
+          artifact="$RUNNER_TEMP/lex-worker/lex-worker.tar.gz"
+          sha=$(cut -d' ' -f1 "$artifact.sha256")
+          [[ "$sha" =~ ^[a-f0-9]{64}$ ]]
+          sbytes=$(wc -c < "$script")
+          abytes=$(wc -c < "$artifact")
+          [[ "$sbytes" =~ ^[0-9]{3,5}$ && "$abytes" =~ ^[1-9][0-9]{8,9}$ ]]
+          printf '%s  %s\n' "$sha" "$artifact" | sha256sum --strict -c --status -
+          bash -n "$script"
+          cat "$script" "$artifact" | timeout 280 ssh -i "$sshdir/id" -T \
+            -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=yes \
+            -o "UserKnownHostsFile=$sshdir/known_hosts" "$HETZNER_USER@$HETZNER_HOST" \
+            "exec bash -c \"\$(head -c $sbytes)\" _ stage '$sha' '$abytes'"

@@ -1,4 +1,4 @@
-name: Lex - verify Normattiva application reads after scoped repair
+name: Lex - prove live Normattiva semantic ranks
 on:
   push:
     branches: [dot/lex-startup-lock-owner]
@@ -7,7 +7,7 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: lex-normattiva-scoped-current-2100
+  group: lex-normattiva-semantic-current-2100
   cancel-in-progress: false
 jobs:
   read-only:
@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           persist-credentials: false
-      - name: Check Linux ACL behaviour, then verify only the two approved Normattiva companions
+      - name: Query real Normattiva ranks with the existing application identity
         env:
           GH_TOKEN: ${{ github.token }}
           HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
@@ -32,11 +32,11 @@ jobs:
             [[ "$count" =~ ^[0-9]+$ ]]
             if (( count > 0 )); then echo 'SKIP: production deployment underway'; exit 75; fi
           done
-          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/jobs/150296974940" --jq .conclusion)" = success
-          proof=$(gh run view 48873785878 --job 150296974940 --log)
-          grep -Fq LEX_PUBLIC_LIBRARY_CANONICAL_APP_UID_VERIFIED_ORIGINAL_RETAINED <<< "$proof"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/jobs/150298887600" --jq .conclusion)" = success
+          proof=$(gh run view 48874326290 --job 150298887600 --log)
+          grep -Fq LEX_NORMATTIVA_CONTAINMENT_EXACT_CURRENT_INODES_AND_OFFICIAL_CATALOG_VERIFIED <<< "$proof"
           unset proof
-          sudo -n python3 deploy/hetzner/public-catalog-stage/normattiva_exact_companions.py --fixture
+
           umask 077
           sshdir=$(mktemp -d)
           trap 'rm -rf -- "$sshdir"' EXIT
@@ -44,4 +44,4 @@ jobs:
           printf '%s\n' "$SSH_KEY" > "$sshdir/id"
           printf '%s\n' "$SSH_HOSTS" > "$sshdir/known_hosts"
           unset SSH_KEY SSH_HOSTS GH_TOKEN
-          timeout 800 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" "$HETZNER_USER@$HETZNER_HOST" 'flock -n /opt/iusentra/deploy.lock python3 -' < deploy/hetzner/public-catalog-stage/normattiva_exact_companions.py
+          timeout 800 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" "$HETZNER_USER@$HETZNER_HOST" 'flock -n /opt/iusentra/deploy.lock python3 -' < deploy/hetzner/public-catalog-stage/normattiva_semantic_read_proof.py

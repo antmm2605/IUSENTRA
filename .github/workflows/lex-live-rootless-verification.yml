@@ -27,10 +27,10 @@ jobs:
           deadline=$((SECONDS+6900))
           while (( SECONDS < deadline )); do
             run=$(timeout 15 gh api "repos/$GITHUB_REPOSITORY/actions/runs/48798178628")
-            jq -e --arg rev "$revision" '.head_sha == $rev and .head_branch == "main" and .run_attempt == 4' <<< "$run" >/dev/null
+            jq -e --arg rev "$revision" '.head_sha == $rev and .head_branch == "main" and .run_attempt == 5' <<< "$run" >/dev/null
             if [[ "$(jq -r '.status' <<< "$run")" == completed ]]; then
               jq -e '.conclusion == "success"' <<< "$run" >/dev/null
-              jobs=$(timeout 15 gh api "repos/$GITHUB_REPOSITORY/actions/runs/48798178628/attempts/4/jobs?per_page=30")
+              jobs=$(timeout 15 gh api "repos/$GITHUB_REPOSITORY/actions/runs/48798178628/attempts/5/jobs?per_page=30")
               jq -e 'any(.jobs[]; .conclusion == "success" and
                 any(.steps[]; .name == "Backup preventivo" and .conclusion == "success") and
                 any(.steps[]; .name == "Esegui deploy" and .conclusion == "success"))' <<< "$jobs" >/dev/null

@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
-          ref: d51a3421ed42467d51b8ba8875f65b05941cedfd
+          ref: d77c812004698e4aa134627e25af295e6ee19f6b
           persist-credentials: false
       - run: |
           bash -n deploy/hetzner/deploy.sh

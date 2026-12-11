@@ -1,0 +1,25 @@
+name: Lex staging - exact worker identity and socket
+on:
+  push:
+    branches: [dot/lex-voice-worker-build]
+    paths: ['.github/workflows/lex-voice-worker-uid.yml', 'deploy/hetzner/check_lex_worker_uid.sh']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify-worker:
+    if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/dot/lex-voice-worker-build'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v7
+        with:
+          name: lex-voice-private-worker
+          path: ${{ runner.temp }}/lex-worker
+          run-id: 48729286941
+          github-token: ${{ github.token }}
+      - name: Verify the staged image and speech over the exact private bind
+        run: bash deploy/hetzner/check_lex_worker_uid.sh "$RUNNER_TEMP/lex-worker"

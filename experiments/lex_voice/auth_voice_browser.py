@@ -64,10 +64,14 @@ def make_fixtures(root, worker):
         agenda = Agenda(db_path=agenda_path, studio_db=db)
         agenda.aggiungi("Udienza di prova", TipoAppuntamento.UDIENZA, future.isoformat(),
                        id_fascicolo=case.id)
-        return {"case":case.id, "username":user.username, "password":password, "studio_slug":record.slug}
+        return {"case":case.id, "username":user.username, "password":password,
+                "studio_slug":record.slug, "user_id":str(user.id)}
 
-    return app, tenant("voce-demo-a", "avvocato-uat-a", "Fascicolo dimostrativo Lex", 10), tenant(
-        "voce-demo-b", "avvocato-uat-b", "Fascicolo di un altro studio", 12)
+    first = tenant("voce-demo-a", "avvocato-uat-a", "Fascicolo dimostrativo Lex", 10)
+    second = tenant("voce-demo-b", "avvocato-uat-b", "Fascicolo di un altro studio", 12)
+    app.config.update(LEX_VOICE_REQUIRE_DEMO_CASES=True,
+                     LEX_VOICE_DEMO_CASES={(first["studio_slug"], first["user_id"]): first["case"]})
+    return app, first, second
 
 
 def login_case(context, page, url, record):
@@ -134,7 +138,19 @@ def verify(url, first, second, waves):
         expect(region.get_by_text("seleziona il presidio", exact=False)).to_be_visible(timeout=25000)
         # No delivery receipt is seeded in this SQLite fixture. The app must not
         # invent a confirmed delivery; prior component UAT covers acceptance.
-        print("AUTH_VOICE_UAT native login, case, hearing, interruption, PEC clarification, foreign denial", flush=True)
+        for unrelated in (second["case"], "FASCICOLO-UAT-INESISTENTE"):
+            result = context.request.get(url + "/api/assistente/voce/stato", params={"case":unrelated})
+            assert result.status == 404
+        other = browser.new_context()
+        other_page = other.new_page()
+        login_case(other, other_page, url, second)
+        for endpoint in ("/api/assistente/voce/stato?case=" + second["case"],
+                         "/api/assistente/voce/assets/turns.mjs"):
+            assert other.request.get(url + endpoint, max_redirects=0).status == 404
+        # The second real login still reaches the case, but is not in this audience.
+        other_page.wait_for_load_state("networkidle")
+        expect(other_page.get_by_role("button", name="Parla con Lex")).to_have_count(0)
+        print("AUTH_VOICE_UAT native login, case, hearing, interruption, PEC clarification, foreign denial; enrolled account only", flush=True)
         browser.close()
 
 

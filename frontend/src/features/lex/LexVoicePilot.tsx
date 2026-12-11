@@ -49,5 +49,19 @@ function Colloquio({caseId}: {caseId: string}) {
 }
 
 export function LexVoicePilot({caseId}: {caseId: string}) {
-  return caseId && vozUatEnabled() ? <Colloquio key={caseId} caseId={caseId}/> : null
+  const [availableCase, setAvailableCase] = useState('')
+  useEffect(() => {
+    setAvailableCase('')
+    if (!caseId || !vozUatEnabled()) return
+    const attempt = new AbortController()
+    void fetch('/api/assistente/voce/stato?case=' + encodeURIComponent(caseId), {
+      cache: 'no-store', credentials: 'same-origin', signal: attempt.signal
+    }).then(async (response) => {
+      if (!response.ok) return
+      const result = await response.json()
+      if (!attempt.signal.aborted && result?.available === true) setAvailableCase(caseId)
+    }).catch(() => {})
+    return () => attempt.abort()
+  }, [caseId])
+  return caseId && availableCase === caseId ? <Colloquio key={caseId} caseId={caseId}/> : null
 }

@@ -46,46 +46,60 @@ def register_voice_pilot_routes(app, *, worker=None):
     lock = Lock()
     slots = BoundedSemaphore(2)
 
-    def authorize():
+    def participant():
         user, tenant = _scope()
         if user is None:
             abort(404)
+        # Exact native tenant and user ID, not a role or a whole studio.
+        grants = app.config.get("LEX_VOICE_DEMO_CASES")
+        if grants is None and not app.config.get("LEX_VOICE_REQUIRE_DEMO_CASES"):
+            return user, tenant, None   # isolated legacy fixture only
+        selected = grants.get((tenant, str(user.id))) if isinstance(grants, dict) else None
+        if not isinstance(selected, str) or not _KEY.fullmatch(selected):
+            abort(404)
+        return user, tenant, selected
+
+    def authorize():
+        user, tenant, allowed_case = participant()
         supplied = request.headers.get("X-CSRF-Token", "")
         expected = session.get("_csrf_token")
         if (not isinstance(expected, str) or not expected or not supplied.isascii()
                 or not hmac.compare_digest(supplied.encode(), expected.encode())
                 or request.headers.get("Origin") != request.host_url.rstrip("/")):
             abort(403)
-        return tenant, str(user.id), expected
+        return (tenant, str(user.id), expected), allowed_case
 
     def safe(data, status=200):
         return jsonify(data), status, {"Cache-Control":"no-store", "X-Content-Type-Options":"nosniff"}
 
     @app.get("/api/assistente/voce/stato")
     def lex_voice_pilot_status():
-        user, _ = _scope()
-        if user is None:
+        _, _, allowed_case = participant()
+        if allowed_case is not None and request.args.get("case") != allowed_case:
             abort(404)
         return safe({"available":True})
 
     @app.get("/api/assistente/voce/assets/<name>")
     def lex_voice_pilot_asset(name):
-        user, _ = _scope()
-        if user is None or name not in {"turns.mjs", "worklet.mjs"}:
+        participant()
+        if name not in {"turns.mjs", "worklet.mjs"}:
             abort(404)
         root = Path(__file__).resolve().parents[1] / "experiments" / "lex_voice"
-        return send_from_directory(root, name, mimetype="text/javascript", max_age=0)
+        response = send_from_directory(root, name, mimetype="text/javascript", max_age=0)
+        response.headers["Cache-Control"] = "private, no-store"
+        return response
 
     @app.post("/api/assistente/voce/vista")
     def lex_voice_pilot_view():
-        owner = authorize()
+        owner, allowed_case = authorize()
         if request.content_length is None or request.content_length > 2048:
             abort(413)
         body = request.get_json(silent=True)
         if not isinstance(body, dict):
             abort(400)
         case, notice = body.get("case", ""), body.get("notice", "")
-        if not isinstance(case, str) or not _KEY.fullmatch(case):
+        if (not isinstance(case, str) or not _KEY.fullmatch(case)
+                or allowed_case is not None and case != allowed_case):
             abort(404)
         if not isinstance(notice, str) or (notice and not _KEY.fullmatch(notice)):
             abort(400)
@@ -119,14 +133,16 @@ def register_voice_pilot_routes(app, *, worker=None):
                 views.popitem(last=False)
         return safe({"view":token}, 201)
 
-    def identify(owner):
+    def identify(authorization):
+        owner, allowed_case = authorization
         token = request.headers.get("X-Lex-View", "")
         sequence = request.headers.get("X-Voice-Seq", "")
         if not _TOKEN.fullmatch(token) or not _SEQ.fullmatch(sequence):
             abort(404)
         with lock:
             view = views.get(token)
-            if view is None or view.owner != owner or view.expires <= monotonic():
+            if (view is None or view.owner != owner or view.expires <= monotonic()
+                    or allowed_case is not None and view.case != allowed_case):
                 abort(404)
             return token, view, int(sequence)
 

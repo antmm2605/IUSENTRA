@@ -2,7 +2,7 @@ name: Lex - check the actual public catalogue refresh schedule
 on:
   push:
     branches: [dot/lex-startup-lock-owner]
-    paths: ['deploy/hetzner/lex_audit_live_catalog.sh', '.github/workflows/lex-audit-live-catalog.yml']
+    paths: ['deploy/hetzner/lex_audit_live_catalog.sh', '.github/workflows/lex-audit-live-catalog.yml', 'deploy/hetzner/public-catalog-stage/public_catalogue_refresh_schedule.py']
 permissions:
   contents: read
   actions: read

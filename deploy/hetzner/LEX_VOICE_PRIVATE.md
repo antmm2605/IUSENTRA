@@ -17,7 +17,7 @@ Togliere il flag del demo e riavviare/rilasciare solo il servizio applicativo co
 
 ## Portainer: trasporto sul bind esistente, senza modifica della definizione dello stack
 
-Quando il preflight conferma che il processo applicativo non è root e che `/opt/iusentra` è già montato **in sola lettura** su `/host/opt/iusentra`, si può scegliere `IUSENTRA_LEX_PRIVATE_DEMO_TRANSPORT=portainer-bind` insieme al flag di abilitazione. Se manca un controllo, il demo resta spento.
+Quando il preflight conferma che il processo applicativo non è root e che `/opt/iusentra` è già montato **in sola lettura** su `/host/opt/iusentra`, per lo stack Git usare solo i due parametri Compose del servizio app: `IUSENTRA_WEB_LEX_PRIVATE_DEMO=1` e `IUSENTRA_WEB_LEX_PRIVATE_DEMO_TRANSPORT=portainer-bind`. Non inserire i corrispondenti flag runtime o il grant nel file di ambiente condiviso dai worker. Il valore predefinito resta disattivato. Se manca un controllo, il demo resta spento.
 
 - Preparare sul server due nuove directory **separate**, `/opt/iusentra/lex-voice-private/control` e `/opt/iusentra/lex-voice-private/socket`, ciascuna 0700 e di proprietà dell'UID applicativo verificato. L'enrollment JSON va solo in `control/enrollment.json`, file regolare 0600, proprietario l'UID applicativo, nessun link, stessi quattro campi descritti sopra. Il file non deve entrare in Git, GitHub Actions o in un'immagine.
 - Avviare il worker come utente privo di privilegi, con il solo bind della directory `socket`, senza rete né altri volumi. Nel worker la destinazione rimane `/run/iusentra-lex-voice`; l'app vede il medesimo socket dal bind in sola lettura esistente. Non dare al worker accesso a `control`, archivi o credenziali.

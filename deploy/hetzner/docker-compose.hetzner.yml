@@ -248,6 +248,9 @@ services:
       - ${IUSENTRA_ENV_FILE:-/opt/iusentra/.env.hetzner}
     environment:
       <<: *iusentra-env
+      # These opt-ins apply to this web service only, never the shared worker environment.
+      IUSENTRA_LEX_PRIVATE_DEMO: "${IUSENTRA_WEB_LEX_PRIVATE_DEMO:-0}"
+      IUSENTRA_LEX_PRIVATE_DEMO_TRANSPORT: "${IUSENTRA_WEB_LEX_PRIVATE_DEMO_TRANSPORT:-portainer-bind}"
     volumes:
       - ${IUSENTRA_DATA_DIR:-/opt/iusentra/data}:/data
       - ${IUSENTRA_PUBLIC_FONTI_DIR:-/opt/iusentra/data/normativa}:/opt/iusentra-fonti-24540:ro

@@ -31,7 +31,13 @@ def stack_environment(compose_text, environment, repo, sha):
     """Only forward variables referenced by Compose, never the full shell."""
     names = set(re.findall(r"(?<!\$)\$\{([A-Za-z_][A-Za-z0-9_]*)", compose_text))
     values = {name: environment[name] for name in names if name in environment}
-    expected_web_user(environment)
+    web_user = expected_web_user(environment)
+    voice = environment.get("IUSENTRA_WEB_LEX_PRIVATE_DEMO") or "0"
+    transport = environment.get("IUSENTRA_WEB_LEX_PRIVATE_DEMO_TRANSPORT") or "portainer-bind"
+    if voice not in {"0", "1"} or transport != "portainer-bind":
+        raise ValueError("Configurazione della prova vocale non valida")
+    if voice == "1" and web_user != "100:101":
+        raise ValueError("La prova vocale è riservata al servizio web senza privilegi")
     values.update({
         "COMPOSE_PROFILES": environment.get("COMPOSE_PROFILES", ""),
         "IUSENTRA_APP_IMAGE": f"iusentra-app:{sha}",

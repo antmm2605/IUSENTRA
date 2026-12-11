@@ -272,3 +272,31 @@ def test_unprivileged_web_readiness_requires_effective_identity(monkeypatch, web
     else:
         with pytest.raises(RuntimeError, match="identità|utente applicativo"):
             deploy.verify_release_containers({"Id": "sha"})
+
+def test_lex_pilot_flags_only_reach_native_web_service():
+    compose = (Path(__file__).parents[1] / deploy.COMPOSE).read_text()
+    prefix, services = compose.split("\n  app:\n", 1)
+    app, suffix = services.split("\n  scheduler-worker:\n", 1)
+    for name in ("IUSENTRA_LEX_PRIVATE_DEMO", "IUSENTRA_LEX_PRIVATE_DEMO_TRANSPORT"):
+        assert name + ":" in app
+        assert name not in prefix + suffix
+    assert 'IUSENTRA_LEX_PRIVATE_DEMO: "${IUSENTRA_WEB_LEX_PRIVATE_DEMO:-0}"' in app
+    assert "IUSENTRA_LEX_PRIVATE_DEMO_GRANT" not in compose
+
+    def values(env):
+        return {p["name"]: p["value"] for p in deploy.stack_environment(compose, env, Path("/repo"), "a" * 40)}
+
+    assert "IUSENTRA_WEB_LEX_PRIVATE_DEMO" not in values({})
+    active = {
+        "IUSENTRA_WEB_UID_GID": "100:101", "IUSENTRA_WEB_LEX_PRIVATE_DEMO": "1",
+        "IUSENTRA_WEB_LEX_PRIVATE_DEMO_TRANSPORT": "portainer-bind",
+        "IUSENTRA_LEX_PRIVATE_DEMO_GRANT": "external-value-not-forwarded",
+    }
+    assert values(active)["IUSENTRA_WEB_LEX_PRIVATE_DEMO"] == "'1'"
+    assert "IUSENTRA_LEX_PRIVATE_DEMO_GRANT" not in values(active)
+    with pytest.raises(ValueError, match="senza privilegi"):
+        values(dict(active, IUSENTRA_WEB_UID_GID="0:0"))
+    for override in (dict(IUSENTRA_WEB_LEX_PRIVATE_DEMO="yes"),
+                     dict(IUSENTRA_WEB_LEX_PRIVATE_DEMO_TRANSPORT="overlay")):
+        with pytest.raises(ValueError, match="non valida"):
+            values(active | override)

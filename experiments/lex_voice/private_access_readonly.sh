@@ -102,7 +102,7 @@ if fallback=$(timeout 8 docker logs --since "$started" "$app" 2>&1 | awk '
       # Only report whether deployed source has a literal reference; never print names or matching lines.
       if [[ "$fallback" =~ ^/data/[A-Za-z0-9._-]{3,100}$ ]] && git -C /opt/iusentra/repo rev-parse --verify HEAD >/dev/null 2>&1; then
         set +e
-        timeout 8 git -C /opt/iusentra/repo grep -q -I -F -e "$fallback" HEAD -- docker deploy pct web lex 2>/dev/null
+        timeout 8 git -C /opt/iusentra/repo grep -q -I -F -e "$fallback" -e "\"${fallback##*/}\"" HEAD -- docker deploy pct web lex 2>/dev/null
         hit=$?
         set -e
         case "$hit" in
@@ -140,16 +140,67 @@ print("APP_PRIVILEGE_ALLOWED_CATEGORY", root if root in known else "redacted",
       "top-level" if len(candidate.parts) == 3 else "nested")
 print("APP_PRIVILEGE_DIR_METADATA", "root-owned" if info.st_uid == 0 else "non-root-owner",
       "mode=" + oct(stat.S_IMODE(info.st_mode)))
-selected = ("PCT_DATA_ROOT", "PCT_AGENDA_DB", "PCT_CLIENTS_DB", "PCT_CLIENTI_DB",
-            "PCT_FASCICOLI_DB", "PCT_DOCUMENTI_DIR", "PCT_TENANTS_REGISTRY", "PCT_NOTIFICHE_DB",
-            "PCT_TEMPLATE_DIR", "PCT_BACKUP_DIR", "PCT_ATTACHMENTS_DIR",
-            "PCT_NORMATIVA_DIR", "PCT_REGISTRO_NOTIFICHE_DB", "PCT_DATA_DIR")
+selected = (
+    "PCT_AGENDA_DB",
+    "PCT_AUDIT_DB",
+    "PCT_AUTH_DB",
+    "PCT_BACKUP_DIR",
+    "PCT_CALENDAR_SYNC_DB",
+    "PCT_CLIENTI_DB",
+    "PCT_CONDIVISIONI_DB",
+    "PCT_EMAIL_DB",
+    "PCT_EMAIL_ORDINARIA_DB",
+    "PCT_FASCICOLI_ARCH",
+    "PCT_FASCICOLI_DB",
+    "PCT_FASCICOLI_DOCS",
+    "PCT_FATTURAZIONE_DB",
+    "PCT_GIURISPRUDENZA_DB",
+    "PCT_LEGAL_INTELLIGENCE_DB",
+    "PCT_LEGAL_SKILLS_PROFILE_DB",
+    "PCT_LEGAL_SKILLS_RUNS_DB",
+    "PCT_LEGAL_SKILLS_SCHEDULED_DB",
+    "PCT_LEX_OFFICIAL_DB",
+    "PCT_LEX_OFFICIAL_JSONL",
+    "PCT_MESSAGGI_DB",
+    "PCT_NORMATIVE_TABLES_DB",
+    "PCT_NORMATTIVA_DB",
+    "PCT_NORMATTIVA_JSONL",
+    "PCT_NOTE_FALDONE_DB",
+    "PCT_NOTIFICATIONS_DB",
+    "PCT_NOTIFICHE_LOG",
+    "PCT_OCR_QUEUE_DB",
+    "PCT_PAGAMENTI_DIR",
+    "PCT_PORTALE_DB",
+    "PCT_PORTALE_IMPORT_LOG_DB",
+    "PCT_PORTALE_UPLOADS",
+    "PCT_PRACTICE_ENGINE_DB",
+    "PCT_PREVENTIVI_DB",
+    "PCT_PRIVACY_DB",
+    "PCT_REDACTION_ASSISTANT_DB",
+    "PCT_SCADENZIARIO_DB",
+    "PCT_SEARCH_INDEX",
+    "PCT_SOGGETTI_DB",
+    "PCT_SOGGETTI_PARTI_DB",
+    "PCT_STUDIO_CONFIG",
+    "PCT_SUPPORT_DB",
+    "PCT_TELEMATICO_DB",
+    "PCT_TEMPLATE_ATTI_DB",
+    "PCT_TEMPLATE_ATTI_PREFS_DB",
+    "PCT_TENANTS_REGISTRY",
+    "PCT_TIMESHEET_DB",
+    "PCT_TIME_TRACKING_DB",
+    "PCT_UFFICI_DB",
+    "PCT_VALIDATION_RUNS_DB",
+    "PCT_WIZARD_PRO_DB",
+    "PCT_WORKSPACE_INTELLIGENCE_DB",
+)
 settings = []
 for key in selected:
     value = os.getenv(key, "")
     if value.startswith("/data/") and PurePosixPath(value).is_relative_to(candidate):
         settings.append(key)
 print("APP_FALLBACK_STORAGE_SETTING", ",".join(settings) or "none-in-allowlist")
+print("APP_FALLBACK_HIDDEN", "yes" if candidate.name.startswith(".") else "no")
 if not stat.S_ISDIR(info.st_mode):
     print("APP_PRIVILEGE_DIR_READONLY non-directory-or-symlink")
 else:

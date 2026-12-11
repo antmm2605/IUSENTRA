@@ -145,6 +145,11 @@ def verify(url, first, second, waves):
         browser.close()
         browser = pw.chromium.launch(executable_path="/usr/bin/chromium",
             args=["--no-sandbox", "--disable-dev-shm-usage"])
+        # Release the active AudioWorklet, renderer and polling requests before
+        # starting the negative account check in the bounded CI container.
+        region.get_by_role("button", name="Termina colloquio").click()
+        expect(status).to_have_text("Microfono spento")
+        context.close()
         other = browser.new_context()
         other_page = other.new_page()
         login_case(other, other_page, url, second)
@@ -152,7 +157,9 @@ def verify(url, first, second, waves):
                          "/api/assistente/voce/assets/turns.mjs"):
             assert other.request.get(url + endpoint, max_redirects=0).status == 404
         # The second real login still reaches the case, but is not in this audience.
-        other_page.wait_for_load_state("networkidle")
+        # Expect the actual case shell and check the voice gate; the app polls
+        # for revisions, so global network idleness is not a useful condition.
+        expect(other_page.locator(MARKER)).to_have_count(0)
         expect(other_page.get_by_role("button", name="Parla con Lex")).to_have_count(0)
         print("AUTH_VOICE_UAT native login, case, hearing, interruption, PEC clarification, foreign denial; enrolled account only", flush=True)
         browser.close()
@@ -247,6 +254,10 @@ def main():
                 web_thread.start()
                 origin = f"http://127.0.0.1:{web.server_port}"
                 verify(origin, first, second, waves)
+                web.shutdown()
+                web.server_close()
+                web_thread.join(3)
+                web = None
                 tls, pin = create_test_tls(root)
                 tls_web = make_server("127.0.0.1", 0, app, threaded=True,
                                       request_handler=Silent, ssl_context=tls)

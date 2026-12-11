@@ -6,7 +6,11 @@ base=Path('/data/normativa')
 db=base/'normattiva.sqlite'
 lib=library_path(db)
 paths=[cartella_vettori_predefinita(db),cartella_vettori_predefinita(lib)]
-assert paths[0]==base/'vettori_normattiva' and lib.parent==base and paths[1].parent==base and paths[1].name in {'vettori_codici_leggi','vettori_biblioteca'}
+assert paths[0]==base/'vettori_normattiva'
+if not (lib.is_relative_to(base) and paths[1].is_relative_to(base)
+        and '..' not in paths[1].parts and paths[1].name in {'vettori_codici_leggi','vettori_biblioteca','vettori_normattiva'}):
+    paths=paths[:1]
+    print('LEX_VECTOR_LIBRARY_OUTSIDE_KNOWN_PUBLIC_SCOPE')
 result=[]
 for index, d in enumerate(paths):
     for name in ('', 'meta.json','vettori.i8','scale.f32','ids.i64','impronte.u64'):

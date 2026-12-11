@@ -2,7 +2,7 @@ name: Lex staging - exact app image as unprivileged user
 on:
   push:
     branches: [dot/lex-startup-lock-owner]
-    paths: ['deploy/hetzner/check_lex_rootless_image.sh', '.github/workflows/lex-rootless-image.yml']
+    paths: ['deploy/hetzner/check_lex_rootless_image.sh', '.github/workflows/lex-rootless-image.yml', 'deploy/hetzner/check_authenticated_lex_fixture.py']
 permissions:
   contents: read
 jobs:

@@ -95,6 +95,22 @@ if fallback=$(timeout 8 docker logs --since "$started" "$app" 2>&1 | awk '
   esac
   case "$fallback" in
     /data|/data/*)
+      parent_mount=$(timeout 5 docker inspect -f '{{range .Mounts}}{{println .Destination .RW}}{{end}}' "$app" |
+        awk -v p="$fallback" '($1==p || index(p,$1"/")==1) && length($1)>n { n=length($1); mode=$2; base=$1 }
+          END { if(n) print (base=="/data" ? "data-root" : "another-ancestor"), (mode=="true" ? "read-write" : "read-only"); else print "none" }')
+      printf 'APP_FALLBACK_PARENT_MOUNT %s\n' "$parent_mount"
+      # Only report whether deployed source has a literal reference; never print names or matching lines.
+      if [[ "$fallback" =~ ^/data/[A-Za-z0-9._-]{3,100}$ ]] && git -C /opt/iusentra/repo rev-parse --verify HEAD >/dev/null 2>&1; then
+        set +e
+        timeout 8 git -C /opt/iusentra/repo grep -q -I -F -e "$fallback" HEAD -- docker deploy pct web lex 2>/dev/null
+        hit=$?
+        set -e
+        case "$hit" in
+          0) echo 'APP_FALLBACK_LITERAL_SOURCE reference-found' ;;
+          1) echo 'APP_FALLBACK_LITERAL_SOURCE none-observed' ;;
+          *) echo 'APP_FALLBACK_LITERAL_SOURCE unavailable' ;;
+        esac
+      fi
       declared_mount=$(timeout 5 docker inspect -f '{{range .Mounts}}{{println .Destination .RW}}{{end}}' "$app" |
         awk -v p="$fallback" '$1==p && $2=="true"{print "read-write"} $1==p && $2=="false"{print "read-only"}')
       case "$declared_mount" in
@@ -145,3 +161,39 @@ else:
 else
   echo 'APP_PRIVILEGE_FALLBACK unreadable'
 fi
+
+# Read only the existing tenant directory index, not authentication records/password hashes.
+# Return one aggregate status for the repository's conventional "admin" login, no identity fields.
+timeout 5 docker exec -i "$app" python - <<'PY'
+import json
+import os
+import re
+from pathlib import Path
+
+root = Path(os.environ.get("PCT_DATA_ROOT") or "/data")
+registry = Path(os.environ.get("PCT_TENANTS_REGISTRY") or root / "tenants.json")
+index = registry.parent / "tenant_user_directory.json"
+try:
+    if not index.resolve().is_relative_to(root.resolve()) or index.stat().st_size > 4_000_000:
+        raise ValueError()
+    snapshot = json.loads(index.read_text(encoding="utf-8"))
+    user = snapshot.get("users", {}).get("admin")
+    conflicts = snapshot.get("conflicts", [])
+    if not isinstance(conflicts, list):
+        raise ValueError()
+    conflict = any(isinstance(c, dict) and c.get("key") == "admin" for c in conflicts)
+    if conflict:
+        result = "ambiguous"
+    elif not isinstance(user, dict):
+        result = "not-in-index"
+    elif (user.get("attivo") is not True
+          or user.get("ruolo") not in {"AMMINISTRATORE", "AVVOCATO"}
+          or not re.fullmatch(r"[A-Za-z0-9_-]{1,120}", str(user.get("user_id") or ""))
+          or not re.fullmatch(r"[A-Za-z0-9_-]{1,120}", str(user.get("tenant_slug") or ""))):
+        result = "not-eligible"
+    else:
+        result = "one-indexed-eligible"
+except (OSError, ValueError, TypeError, AttributeError):
+    result = "index-unavailable"
+print("LEX_PILOT_BOOTSTRAP_ACCOUNT", result)
+PY

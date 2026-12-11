@@ -75,3 +75,18 @@ demo=$(curl -sS --max-time 10 --proto '=https' -D "$scratch/demo.headers" -o /de
 [[ "$demo" == 404 ]] || require_login_redirect "$scratch/demo.headers" "$demo" ||
   { echo LEX_LIVE_DEMO_OFF_UNVERIFIED; exit 1; }
 echo LEX_LIVE_ROOTLESS_HTTPS_LOGIN_BASELINE_VERIFIED_DEMO_OFF
+
+# Resume the exact official catalog gate skipped by the earlier permission error.
+repo=/opt/iusentra/repo
+[[ "$(git -C "$repo" rev-parse HEAD)" == "$revision" ]]
+[[ "$(git -C "$repo" status --porcelain -- deploy/hetzner/verifica_fonti_lex.py)" == "" ]]
+if ! git -C "$repo" show "$revision:deploy/hetzner/verifica_fonti_lex.py" |
+  timeout 480 docker exec -i iusentra-app python - > "$scratch/catalog"; then
+  grep -E '^KO |^conteggi:|^ricerca |^semantica:' "$scratch/catalog" | head -15 || true
+  exit 1
+fi
+grep -q '^BIBLIOTECA_SCHEDE_SERVER_JSON=' "$scratch/catalog"
+grep -q '^BIBLIOTECA_SEMANTICA_SERVER_JSON=' "$scratch/catalog"
+grep -qx 'OK archivio Normattiva verificato' "$scratch/catalog"
+[[ "$(docker inspect -f '{{.State.Health.Status}}' "$app")" == healthy ]]
+echo LEX_EXACT_OFFICIAL_CATALOG_CHECK_PASSED

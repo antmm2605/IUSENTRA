@@ -13,40 +13,37 @@ jobs:
   read-only:
     if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/dot/lex-startup-lock-owner'
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 14
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           persist-credentials: false
-      - name: Wait for the exact official release and mandatory backup
+      - name: Verify the exact official installed release and other required gates
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           revision=2100ef3bff8393406fb67fe429301a804c4467de
-          deadline=$((SECONDS+6900))
-          while (( SECONDS < deadline )); do
-            run=$(timeout 15 gh api "repos/$GITHUB_REPOSITORY/actions/runs/48798178628")
-            jq -e --arg rev "$revision" '.head_sha == $rev and .head_branch == "main" and .run_attempt == 9' <<< "$run" >/dev/null
-            if [[ "$(jq -r '.status' <<< "$run")" == completed ]]; then
-              jq -e '.conclusion == "success"' <<< "$run" >/dev/null
-              installed=$(timeout 15 gh api "repos/$GITHUB_REPOSITORY/actions/runs/48798178628/attempts/6/jobs?per_page=30")
-              jq -e 'any(.jobs[]; .id == 150161682812 and
-                any(.steps[]; .name == "Backup preventivo" and .conclusion == "success") and
-                any(.steps[]; .name == "Esegui deploy" and .conclusion == "success"))' <<< "$installed" >/dev/null
-              jobs=$(timeout 15 gh api "repos/$GITHUB_REPOSITORY/actions/runs/48798178628/attempts/9/jobs?per_page=30")
-              jq -e 'any(.jobs[]; .conclusion == "success" and
-                any(.steps[]; .name == "Backup preventivo" and (.conclusion == "success" or .conclusion == "skipped")) and
-                any(.steps[]; .name == "Esegui deploy" and .conclusion == "success") and
-                any(.steps[]; .name == "Verifica cataloghi normativi effettivi della release Lex" and .conclusion == "success"))' <<< "$jobs" >/dev/null
-              echo LEX_EXACT_OFFICIAL_RELEASE_BACKUP_GATE_VERIFIED
-              exit 0
-            fi
-            sleep 25
-          done
-          echo LEX_OFFICIAL_RELEASE_GATE_TIMEOUT
-          exit 75
-      - name: Check healthy web worker identity and public boundaries in read-only mode
+          repo="repos/$GITHUB_REPOSITORY"
+          head=$(timeout 15 gh api "$repo/git/ref/heads/main")
+          jq -e --arg rev "$revision" '.object.sha == $rev' <<< "$head" >/dev/null
+          run=$(timeout 15 gh api "$repo/actions/runs/48798178628")
+          jq -e --arg rev "$revision" '.head_sha == $rev and .head_branch == "main" and .run_attempt == 9 and .status == "completed"' <<< "$run" >/dev/null
+          old=$(timeout 15 gh api "$repo/actions/runs/48798178628/attempts/6/jobs?per_page=30")
+          jq -e '[.jobs[] | select(.id==150161682812) | .steps[] | select(.conclusion=="success") | .name]
+                 | index("Backup preventivo") != null and index("Esegui deploy") != null' <<< "$old" >/dev/null
+          job=$(timeout 15 gh api "$repo/actions/jobs/150212285803")
+          jq -e '(.steps | map(select(.conclusion=="success").name)) as $good |
+                 .run_id==48798178628 and .head_sha=="2100ef3bff8393406fb67fe429301a804c4467de" and
+                 (["Attendi CI richiesta dello SHA corrente","Esito CI richiesta","Esegui deploy",
+                   "Recupera commit deployato","Verifiche post-deploy (container + health)",
+                   "Riscontro ricerca installata e barriere anonime","Riscontro SQL dei registri letture installati",
+                   "Aggiorna inventario OpenGA preservando indice e modello","Verifiche post-deploy (rotte HTTPS pubbliche)",
+                   "Importa e verifica biblioteca pubblica 2.440.0","Verifica reale del modello Lex dopo il deploy",
+                   "Verifica norme dei modelli nel container applicativo","Verifica fonti della release sul server"]
+                    - $good | length) == 0' <<< "$job" >/dev/null
+          echo LEX_EXACT_OFFICIAL_RELEASE_BACKUP_GATE_VERIFIED
+      - name: Verify installed rootless web and rerun the exact official catalogue gate
         env:
           GH_TOKEN: ${{ github.token }}
           HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
@@ -67,6 +64,6 @@ jobs:
           printf '%s\n' "$SSH_KEY" > "$sshdir/id"
           printf '%s\n' "$SSH_HOSTS" > "$sshdir/known_hosts"
           unset SSH_KEY SSH_HOSTS GH_TOKEN
-          timeout 80 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 \
+          timeout 550 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 \
             -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" \
             "$HETZNER_USER@$HETZNER_HOST" 'bash -s' < deploy/hetzner/lex_verify_live_web.sh

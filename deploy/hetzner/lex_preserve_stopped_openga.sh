@@ -7,10 +7,10 @@ import json
 import re
 import subprocess
 from urllib.parse import urlparse
-CID="d4a35ed1515d380e960d8b9e8f1614b9fb02c6031ac1ea43e8aa3197dd569489"
+CID="a787daa2df81984a89a1f97c201ffc4e8a6eefa44116db50ebf0c2aa5ce1033e"
 REV="2100ef3bff8393406fb67fe429301a804c4467de"
 RELEASE_NAME="iusentra-openga-"+REV[:12]
-CANDIDATE=RELEASE_NAME+"-preserved-attempt6"
+CANDIDATE=RELEASE_NAME
 # Keep a unique Docker name and satisfy the stock inventory grammar; image and revision stay original.
 PRESERVED="iusentra-openga-"+CID[:12]
 assert PRESERVED != RELEASE_NAME and re.fullmatch(r"iusentra-openga-[0-9a-f]{12}",PRESERVED)
@@ -33,7 +33,7 @@ def proof():
     q="import json,urllib.request; x=json.load(urllib.request.urlopen('http://openga-search:8092/inventory',timeout=5)); assert x.get('ok') is True and x.get('evidence_scope')=='metadata_only'; print('LEX_OPENGA_ACTIVE_INVENTORY_OK')"
     if docker(["exec","iusentra-app","python","-c",q]).strip()!="LEX_OPENGA_ACTIVE_INVENTORY_OK":
         raise ValueError("inventory-not-healthy")
-    return old["Id"],view
+    return app["Id"],old["Id"],view
 def inspect_stopped(name):
     item=one(CID)
     labels=item["Config"].get("Labels",{})
@@ -48,7 +48,14 @@ def inspect_stopped(name):
     return item["Image"],item["Mounts"]
 try:
     before=proof()
-    candidate=inspect_stopped(CANDIDATE)
+    try:
+        candidate=inspect_stopped(CANDIDATE)
+    except ValueError:
+        candidate=inspect_stopped(PRESERVED)
+        if proof()!=before:
+            raise ValueError('live-state-changed')
+        print('LEX_STOPPED_OPENGA_PRESERVED_STOCK_INVENTORY_NAME_ACTIVE_UNCHANGED')
+        raise SystemExit(0)
     # Docker rename fails without changing source if the destination already exists.
     docker(["rename",CID,PRESERVED])
     try:

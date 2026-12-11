@@ -7,10 +7,10 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: lex-audit-exact-deploy-artifacts
+  group: lex-preserve-stopped-openga-exact
   cancel-in-progress: false
 jobs:
-  read-only:
+  preserve-confirmed-stopped-candidate:
     if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/dot/lex-startup-lock-owner'
     runs-on: ubuntu-24.04
     timeout-minutes: 5

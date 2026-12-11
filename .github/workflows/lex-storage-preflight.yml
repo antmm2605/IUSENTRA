@@ -18,6 +18,8 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           persist-credentials: false
+      - name: Rehearse JSON replacement as exact application user on synthetic files
+        run: bash deploy/hetzner/lex_atomic_snapshot_fixture.sh
       - name: Check exact live writers without production changes
         env:
           GH_TOKEN: ${{ github.token }}

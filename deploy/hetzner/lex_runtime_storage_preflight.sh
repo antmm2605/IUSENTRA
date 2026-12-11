@@ -11,6 +11,8 @@ app=${ids[0]}
 mount=$(docker inspect -f '{{range .Mounts}}{{if eq .Destination "/data"}}{{.Type}}|{{.Source}}|{{.RW}}{{end}}{{end}}' "$app")
 [[ "$mount" == 'bind|/opt/iusentra/data|true' ]] || { echo LEX_PREFLIGHT_UNEXPECTED_MOUNT; exit 1; }
 [[ "$(docker exec "$app" id -u iusentra):$(docker exec "$app" id -g iusentra)" == 100:101 ]] || { echo LEX_PREFLIGHT_UNEXPECTED_RUNTIME_ID; exit 1; }
+docker exec "$app" grep -Fq 'os.replace(tmp, p)' /app/pct/cache.py ||
+  { echo LEX_PREFLIGHT_SNAPSHOT_WRITER_NOT_VERIFIED; exit 1; }
 timeout 12 docker exec -i "$app" python - <<'PY_APP'
 import json
 import os
@@ -90,8 +92,8 @@ try:
         ("tenant-db-parent", checked(db.parent), "directory"),
         ("tenant-db", db, "read-write"),
         ("tenant-auth-parent", checked(auth.parent), "directory"),
-        ("tenant-user-fallback", auth, "read-write"),
-        ("tenant-audit-fallback", checked(auth.parent / "audit.json"), "read-write"),
+        ("tenant-user-snapshot-source", auth, "read-only"),
+        ("tenant-audit-snapshot-source", checked(auth.parent / "audit.json"), "read-only"),
         ("startup-locks", checked(root / ".startup-locks"), "directory"),
         ("directory-index", index, "read-only"),
     ]
@@ -110,13 +112,19 @@ try:
             ("app-backup-parent", backup, "directory"),
             ("app-backup-register", checked(backup / "registro.json"), "read-write"),
         ))
+    meta = auth.parent.lstat()
+    if not stat.S_ISDIR(meta.st_mode):
+        raise ValueError()
+    snapshot_policy = ("sticky-needs-owner-review" if meta.st_mode & stat.S_ISVTX
+                       and meta.st_uid != APP_USER[0] else "parent-replace-permitted-by-mode")
     os.setgroups([])
     os.setgid(APP_USER[1])
     os.setuid(APP_USER[0])
     if (os.geteuid(), os.getegid()) != APP_USER:
         raise ValueError()
     print("LEX_SCOPED_PREFLIGHT", "journal=wal" if journal == "wal" else "journal=rollback",
-          "app-backup-env=enabled" if active else "app-backup-env=disabled")
+          "app-backup-env=enabled" if active else "app-backup-env=disabled",
+          "auth-snapshots=" + snapshot_policy)
     for label, path, operation in checks:
         print("LEX_SCOPED_ACCESS", label, file_status(path, operation))
 except (OSError, ValueError, TypeError, AttributeError):

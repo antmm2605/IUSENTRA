@@ -22,8 +22,8 @@ jobs:
           set -euo pipefail
           deadline=$((SECONDS+2900))
           while (( SECONDS < deadline )); do
-            run=$(timeout 15 gh api "repos/$GITHUB_REPOSITORY/actions/runs/48784926903")
-            jq -e '.head_sha == "c5b5ee118643531ea3389e0fca6be171170ce0de" and
+            run=$(timeout 15 gh api "repos/$GITHUB_REPOSITORY/actions/runs/48852121591")
+            jq -e '.head_sha == "c7c10a2e46ada1e52bf0a43dc6edadfc3a260a39" and
               .head_branch == "dot/lex-startup-lock-owner" and .run_attempt == 1' <<< "$run" >/dev/null
             if [[ "$(jq -r '.status' <<< "$run")" == completed ]]; then
               jq -e '.conclusion == "success"' <<< "$run" >/dev/null

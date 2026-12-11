@@ -11,7 +11,7 @@ import time
 
 BASE = Path("/opt/iusentra")
 ROOT = BASE / "lex-voice-private"
-WEB = "a14449054b3de2de6140e100be7d57556b620afb"
+WEB = "2100ef3bff8393406fb67fe429301a804c4467de"
 
 def verify(condition):
     if not condition:

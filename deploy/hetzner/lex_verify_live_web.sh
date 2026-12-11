@@ -4,7 +4,7 @@ set -euo pipefail
 export LC_ALL=C
 exec 9</opt/iusentra/deploy.lock
 flock -sn 9 || { echo LEX_LIVE_DEPLOY_LOCK_BUSY; exit 75; }
-revision=2100ef3bff8393406fb67fe429301a804c4467de
+revision=84a3e5c878d7f4a08d10abec2b827acd8cab4ca8
 mapfile -t ids < <(docker ps -q --filter label=com.docker.compose.project=iusentra --filter label=com.docker.compose.service=app)
 [[ "${#ids[@]}" == 1 ]] || { echo LEX_LIVE_NO_UNIQUE_APP; exit 1; }
 app=${ids[0]}
@@ -76,17 +76,17 @@ demo=$(curl -sS --max-time 10 --proto '=https' -D "$scratch/demo.headers" -o /de
   { echo LEX_LIVE_DEMO_OFF_UNVERIFIED; exit 1; }
 echo LEX_LIVE_ROOTLESS_HTTPS_LOGIN_BASELINE_VERIFIED_DEMO_OFF
 
-# Resume the exact official catalog gate skipped by the earlier permission error.
-repo=/opt/iusentra/repo
-[[ "$(git -C "$repo" rev-parse HEAD)" == "$revision" ]]
-[[ "$(git -C "$repo" status --porcelain -- deploy/hetzner/verifica_fonti_lex.py)" == "" ]]
-if ! git -C "$repo" show "$revision:deploy/hetzner/verifica_fonti_lex.py" |
-  timeout 480 docker exec -i iusentra-app python - > "$scratch/catalog"; then
-  grep -E '^KO |^conteggi:|^ricerca |^semantica:' "$scratch/catalog" | head -15 || true
-  exit 1
-fi
-grep -q '^BIBLIOTECA_SCHEDE_SERVER_JSON=' "$scratch/catalog"
-grep -q '^BIBLIOTECA_SEMANTICA_SERVER_JSON=' "$scratch/catalog"
-grep -qx 'OK archivio Normattiva verificato' "$scratch/catalog"
-[[ "$(docker inspect -f '{{.State.Health.Status}}' "$app")" == healthy ]]
-echo LEX_EXACT_OFFICIAL_CATALOG_CHECK_PASSED
+docker exec -i "$app" python - <<'PY_APP'
+import errno,os,stat
+from pathlib import Path
+assert (os.geteuid(), os.getegid())==(100,101)
+assert not os.access('/host/opt/iusentra',os.X_OK)
+base=Path('/run/iusentra-lex-voice-private')
+for name in ('control','socket'):
+    d=base/name
+    info=d.lstat()
+    assert stat.S_ISDIR(info.st_mode) and info.st_uid==100 and info.st_gid==101
+    assert stat.S_IMODE(info.st_mode)==0o700 and os.access(d,os.X_OK)
+    assert os.statvfs(d).f_flag & os.ST_RDONLY and not any(d.iterdir())
+print('LEX_DEDICATED_READ_ONLY_APP_BINDS_VERIFIED_NO_GRANT')
+PY_APP

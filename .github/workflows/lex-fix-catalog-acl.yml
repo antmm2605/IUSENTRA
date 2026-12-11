@@ -1,0 +1,47 @@
+name: Lex - grant catalogue read only to the live web identity
+on:
+  push:
+    branches: [dot/lex-startup-lock-owner]
+    paths: ['deploy/hetzner/lex_fix_catalog_acl.py', '.github/workflows/lex-fix-catalog-acl.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: lex-audit-exact-deploy-artifacts
+  cancel-in-progress: false
+jobs:
+  read-only:
+    if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/dot/lex-startup-lock-owner'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Synthetic rollback and no-content-change fixture
+        run: sudo python3 deploy/hetzner/lex_fix_catalog_acl.py --fixture
+      - name: Permit only UID100 to read the three verified catalogue files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
+          HETZNER_USER: ${{ vars.HETZNER_USER || 'root' }}
+          SSH_KEY: ${{ secrets.HETZNER_SSH_PRIVATE_KEY }}
+          SSH_HOSTS: ${{ secrets.HETZNER_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          for state in queued in_progress waiting pending requested; do
+            count=$(timeout 10 gh api "repos/$GITHUB_REPOSITORY/actions/workflows/deploy-hetzner.yml/runs?status=$state&per_page=1" --jq .total_count)
+            [[ "$count" =~ ^[0-9]+$ ]]
+            if (( count > 0 )); then echo 'SKIP: production deployment underway'; exit 75; fi
+          done
+          umask 077
+          sshdir=$(mktemp -d)
+          trap 'rm -rf -- "$sshdir"' EXIT
+          test -n "$SSH_KEY" && test -n "$SSH_HOSTS"
+          printf '%s\n' "$SSH_KEY" > "$sshdir/id"
+          printf '%s\n' "$SSH_HOSTS" > "$sshdir/known_hosts"
+          unset SSH_KEY SSH_HOSTS GH_TOKEN
+          remote=$(printf 'bash -c %q' "$(cat deploy/hetzner/lex_fix_catalog_acl.sh)")
+          timeout 80 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 \
+            -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" \
+            "$HETZNER_USER@$HETZNER_HOST" "$remote" < deploy/hetzner/lex_fix_catalog_acl.py

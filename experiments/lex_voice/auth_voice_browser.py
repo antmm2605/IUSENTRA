@@ -254,6 +254,15 @@ def main(mode):
             serve(app, lambda url: verify_denied(url, second))
             return
         speech = Speech()
+        transcribe_fixture = speech.transcribe
+
+        def transcribe_with_fixture_diagnostics(audio):
+            transcript = transcribe_fixture(audio)
+            print(f"AUTH_VOICE_FIXTURE_TRANSCRIPT {mode}: {transcript!r}", flush=True)
+            return transcript
+
+        # This isolated runner only feeds the prerecorded, invented questions.
+        speech.transcribe = transcribe_with_fixture_diagnostics
         waves = {k:base64.b64encode(speech.synth(v, fixture=True)).decode("ascii") for k,v in (
             ("hearing", HEARING_QUESTION), ("pec", PEC_QUESTION))}
         with AudioServer(root / "speech.sock", speech) as daemon:

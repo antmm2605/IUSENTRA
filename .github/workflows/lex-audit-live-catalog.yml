@@ -1,4 +1,4 @@
-name: Lex - check the actual public catalogue refresh schedule
+name: Lex - trace public catalogue generation before or after actual refresh
 on:
   push:
     branches: [dot/lex-startup-lock-owner]
@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           persist-credentials: false
-      - name: Read only the configured official archive schedule and latest run metadata
+      - name: Read archive completion plus the real web database and vector generation
         env:
           GH_TOKEN: ${{ github.token }}
           HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}

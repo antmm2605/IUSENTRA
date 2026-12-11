@@ -47,6 +47,19 @@ with tempfile.TemporaryDirectory(dir="/tmp") as name:
     with lock.open("rb") as held:
         fcntl.flock(held, fcntl.LOCK_EX | fcntl.LOCK_NB)
         assert run().returncode != 0
+    (tech / "unexpected-confidential-name").unlink()
+    unregistered.write_bytes(b"fixture nonempty WAL")
+    shm = shot / "fictional/studio.db-shm"
+    shm.write_bytes(bytes(32768))
+    data = json.loads(manifest.read_text())
+    data["publication"]["snapshots"] = [{"name": "fixture"}]
+    manifest.write_text(json.dumps(data))
+    result = run()
+    assert result.returncode == 0 and '"companion_pair": 1' in result.stdout
+    assert "wal_zero_and_shm_32k" not in result.stdout
+    unregistered.write_bytes(b"")
+    result = run()
+    assert result.returncode == 0 and '"wal_zero_and_shm_32k": 1' in result.stdout
     (shot / "bad-link").symlink_to(unregistered)
     result = run()
     assert result.returncode != 0 and "bad-link" not in result.stdout

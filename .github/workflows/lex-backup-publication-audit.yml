@@ -1,4 +1,4 @@
-name: IUSENTRA - audit unfinished backup publication for Lex
+name: IUSENTRA - verify empty backup SQLite companions for Lex
 on:
   push:
     branches: [dot/lex-startup-lock-owner]
@@ -44,6 +44,6 @@ jobs:
           timeout 35 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 \
             -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" \
             "$HETZNER_USER@$HETZNER_HOST" 'bash -s' < deploy/hetzner/lex_portainer_release_baseline.sh
-          timeout 90 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 \
+          timeout 170 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 \
             -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" \
             "$HETZNER_USER@$HETZNER_HOST" 'python3 -' < deploy/hetzner/lex_backup_publication_audit.py

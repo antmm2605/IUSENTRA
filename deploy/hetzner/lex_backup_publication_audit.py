@@ -2,12 +2,14 @@
 """Read only the structured backup's metadata and emit counts, never names."""
 import argparse
 import collections
+from contextlib import closing
 import fcntl
 import hashlib
 import json
 import os
 from pathlib import Path
 import stat
+import sqlite3
 
 PREFIX = "iusentra-structured-"
 RECEIPT = "retention-completed.json"
@@ -45,6 +47,76 @@ def kind(name, expected):
     if name.endswith(".tmp"):
         return "temporary"
     return "other"
+
+def sidecar_checks(snapshot, paths, entries, plan):
+    checks = collections.Counter()
+    if len(paths) != 2 or len(plan["snapshots"]) != 1:
+        return checks
+    wal = [p for p in paths if p.endswith('/studio.db-wal')]
+    if len(wal) != 1:
+        return checks
+    db_name = wal[0].removesuffix("-wal")
+    if set(paths) != {db_name + "-wal", db_name + "-shm"}:
+        return checks
+    checks["companion_pair"] = 1
+    db = snapshot / db_name
+    files = [db, snapshot / wal[0], snapshot / (db_name + "-shm")]
+    infos = [p.lstat() for p in files]
+    ensure(all(stat.S_ISREG(s.st_mode) and s.st_nlink == 1 for s in infos))
+    if infos[1].st_size != 0 or infos[2].st_size != 32768:
+        return checks
+    checks["wal_zero_and_shm_32k"] = 1
+    if not production:
+        return checks
+    entry = next(e for e in entries if db_name == e["tenant_id"] + "/studio.db")
+    ensure(infos[0].st_size == entry["backup_bytes"])
+    targets = {(s.st_dev, s.st_ino) for s in infos}
+    busy = False
+    for proc in Path("/proc").iterdir():
+        if not proc.name.isdecimal():
+            continue
+        try:
+            for fd in (proc / "fd").iterdir():
+                try:
+                    record = fd.stat()
+                except FileNotFoundError:
+                    continue
+                if (record.st_dev, record.st_ino) in targets:
+                    busy = True
+                    break
+            if busy:
+                break
+            with (proc / "maps").open() as mapped:
+                for line in mapped:
+                    fields = line.split(maxsplit=5)
+                    if len(fields) < 5 or fields[4] == "0":
+                        continue
+                    major, minor = (int(x, 16) for x in fields[3].split(":"))
+                    if (os.makedev(major, minor), int(fields[4])) in targets:
+                        busy = True
+                        break
+        except (FileNotFoundError, ProcessLookupError):
+            continue
+        if busy:
+            break
+    if busy:
+        checks["active_backup_handles"] = 1
+        return checks
+    checks["no_backup_handles_seen"] = 1
+    digest = hashlib.sha256()
+    with os.fdopen(os.open(db, os.O_RDONLY | os.O_NOFOLLOW), "rb") as conn:
+        for chunk in iter(lambda: conn.read(1024 * 1024), b""):
+            digest.update(chunk)
+    ensure(digest.hexdigest() == entry["sha256"])
+    with closing(sqlite3.connect(db.resolve(strict=True).as_uri() + "?mode=ro&immutable=1", uri=True)) as conn:
+        ensure(conn.execute("PRAGMA quick_check(1)").fetchone() == ("ok",))
+    def identity(s):
+        return s.st_dev, s.st_ino, s.st_size, s.st_mtime_ns, s.st_ctime_ns
+    ensure([identity(p.lstat()) for p in files] == [identity(s) for s in infos])
+    checks["base_copy_verified"] = 1
+    return checks
+
+production = False
 
 def audit(root, source):
     ensure(root.is_dir() and not root.is_symlink() and root.resolve() == root)
@@ -88,7 +160,7 @@ def audit(root, source):
                 target = plain_tree(snapshot / row["stored"], snapshot)
                 required.add(str(target.relative_to(snapshot)))
         expected.update(required)
-        observed = set()
+        observed, extras = set(), []
         def rethrow(exc):
             raise exc
         for directory, subdirs, names in os.walk(snapshot, followlinks=False, onerror=rethrow):
@@ -101,16 +173,20 @@ def audit(root, source):
                 ensure(stat.S_ISREG(info.st_mode) and info.st_nlink == 1)
                 observed.add(rel)
                 if rel not in expected:
+                    extras.append(rel)
                     summary["extra_" + kind(rel, expected)] += 1
                     summary["extra_bytes"] += info.st_size
         summary["missing_required"] += len(required - observed)
         summary["planned_retirements"] += len(plan["snapshots"])
+        summary.update(sidecar_checks(snapshot, extras, entries, plan))
     return dict(sorted(summary.items()))
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--fixture", type=Path)
     args = parser.parse_args()
+    global production
+    production = not args.fixture
     base = args.fixture.resolve(strict=True) if args.fixture else Path("/opt/iusentra")
     if args.fixture:
         ensure(base.is_relative_to(Path("/tmp")))

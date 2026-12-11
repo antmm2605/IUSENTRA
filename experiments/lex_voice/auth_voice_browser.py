@@ -141,6 +141,10 @@ def verify(url, first, second, waves):
         for unrelated in (second["case"], "FASCICOLO-UAT-INESISTENTE"):
             result = context.request.get(url + "/api/assistente/voce/stato", params={"case":unrelated})
             assert result.status == 404
+        # Do not keep two Chromium process trees active under the UAT PID cap.
+        browser.close()
+        browser = pw.chromium.launch(executable_path="/usr/bin/chromium",
+            args=["--no-sandbox", "--disable-dev-shm-usage"])
         other = browser.new_context()
         other_page = other.new_page()
         login_case(other, other_page, url, second)

@@ -61,3 +61,27 @@ if timeout 5 docker inspect -f '{{range .Mounts}}{{println .Destination}}{{end}}
 else
   echo 'DEMO_SOCKET_MOUNT absent'
 fi
+
+mount=$(timeout 5 docker inspect -f '{{range .Mounts}}{{if eq .Destination "/host/opt/iusentra"}}{{.Source}}|{{.RW}}{{end}}{{end}}' "$app")
+if [[ "$mount" == '/opt/iusentra|false' ]]; then
+  echo 'APP_EXISTING_HOST_BIND readonly-verified'
+else
+  echo 'APP_EXISTING_HOST_BIND not-confirmed'
+fi
+# Do not emit any other environment entries, credentials, or log lines.
+driver=$(awk -F= '$1=="IUSENTRA_DEPLOY_DRIVER" && ($2=="portainer" || $2=="compose"){print $2}' /opt/iusentra/.env.hetzner | tail -1)
+if [[ "$driver" == portainer || "$driver" == compose ]]; then
+  printf 'APP_DEPLOY_DRIVER %s\n' "$driver"
+else
+  echo 'APP_DEPLOY_DRIVER not-confirmed'
+fi
+started=$(timeout 5 docker inspect -f '{{.State.StartedAt}}' "$app")
+if fallback=$(timeout 8 docker logs --since "$started" "$app" 2>&1 | awk '
+  index($0, "Volume host non compatibile con scrittura come iusentra") &&
+  index($0, "continuo come root") { found=1 }
+  END { print found ? "logged" : "not-observed" }'
+); then
+  printf 'APP_PRIVILEGE_FALLBACK %s\n' "$fallback"
+else
+  echo 'APP_PRIVILEGE_FALLBACK unreadable'
+fi

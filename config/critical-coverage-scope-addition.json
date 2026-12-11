@@ -3,7 +3,7 @@
   "reason": "Aggiunta esplicita dei sei moduli del pilota vocale Lex riservato. La copertura critica misura i nuovi test e mantiene la soglia anche su ciascun modulo aggiunto.",
   "files": {
     "lex/voice_demo_classifier.py": "b47d3ac8e6bc189af4d22e077b6acfc551a2aa1a5ee4bb23cd9e739d93d84a48",
-    "lex/voice_demo_host.py": "515241de228691c7b6c4a55d880717efe846c876261bc995ab1f0e79bc26dc3f",
+    "lex/voice_demo_host.py": "98747c5e11e9837a22447ee4dd77614e9fb8ac6263230b5b5cdab7e98ada8ae6",
     "lex/voice_demo_identity.py": "053fecb49ff7d659fda7f6aea8659940dc4134cade9d429d2082a78e82e90b76",
     "lex/voice_demo_release.py": "d82bc9e77afb649430c5675017387c51eac45a97bdee91faf39beeb5a6dcc582",
     "lex/voice_demo_routes.py": "7996a5b57dcd6d5eee05eb8dfb1e1612c110cfe094cc8b4ed373d976e7e14adc",

@@ -1,0 +1,83 @@
+name: Lex - prove narrow voice mounts on Linux
+on:
+  push:
+    branches: [dot/lex-startup-lock-owner]
+    paths: ['.github/workflows/lex-prove-dedicated-bind.yml']
+permissions:
+  contents: read
+jobs:
+  fixture:
+    if: github.repository == 'antmm2605/IUSENTRA'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: 84a3e5c878d7f4a08d10abec2b827acd8cab4ca8
+          persist-credentials: false
+      - run: |
+          bash -n deploy/hetzner/deploy.sh
+          python3 -m py_compile deploy/hetzner/prepare_lex_private_mounts.py lex/voice_demo_host.py
+          sudo unshare --mount --propagation private python3 - <<'PY'
+          import errno, importlib.util, os, socket, stat, subprocess, tempfile
+          from pathlib import Path
+          spec=importlib.util.spec_from_file_location('prepare', 'deploy/hetzner/prepare_lex_private_mounts.py')
+          pre=importlib.util.module_from_spec(spec); spec.loader.exec_module(pre)
+          with tempfile.TemporaryDirectory() as work:
+              w=Path(work); w.chmod(0o755)
+              host=w/'host'; host.mkdir(mode=0o750)
+              view=w/'web'; view.mkdir()
+              worker=w/'worker'; worker.mkdir()
+              pre.prepare(host); pre.prepare(host)
+              private=host/'lex-voice-private'
+              grant=private/'control'/'enrollment.json'; grant.write_text('fictional only')
+              os.chown(grant,100,101); grant.chmod(0o600)
+              sibling=host/'protected-sibling'; sibling.write_text('not visible')
+              sources={'control':view/'control','socket':view/'socket'}
+              for leaf,target in sources.items():
+                  target.mkdir()
+                  subprocess.run(['mount','--bind',str(private/leaf),str(target)],check=True)
+                  subprocess.run(['mount','-o','remount,bind,ro',str(target)],check=True)
+              subprocess.run(['mount','--bind',str(private/'socket'),str(worker)],check=True)
+              r,wfd=os.pipe()
+              kid=os.fork()
+              if kid==0:
+                  try:
+                      os.close(r); os.setgroups([]); os.setgid(101); os.setuid(100)
+                      s=socket.socket(socket.AF_UNIX,socket.SOCK_STREAM); s.settimeout(8)
+                      s.bind(str(worker/'speech.sock')); os.chmod(worker/'speech.sock',0o600)
+                      s.listen(1); os.write(wfd,b'ok')
+                      c,_=s.accept()
+                      assert c.recv(16)==b'fictional'
+                      c.sendall(b'verified'); c.close(); s.close()
+                  except BaseException: os._exit(1)
+                  os._exit(0)
+              os.close(wfd); assert os.read(r,2)==b'ok'; os.close(r)
+              web=os.fork()
+              if web==0:
+                  try:
+                      os.setgroups([]); os.setgid(101); os.setuid(100)
+                      assert (view/'control'/'enrollment.json').read_text()=='fictional only'
+                      try: (view/'control'/'write').touch()
+                      except OSError as e: assert e.errno==errno.EROFS
+                      else: raise AssertionError('bind must be read only')
+                      try: sibling.read_text()
+                      except PermissionError: pass
+                      else: raise AssertionError('unexpected broad root traversal')
+                      s=socket.socket(socket.AF_UNIX,socket.SOCK_STREAM); s.settimeout(5)
+                      s.connect(str(view/'socket'/'speech.sock')); s.sendall(b'fictional')
+                      assert s.recv(16)==b'verified'; s.close()
+                  except BaseException as e:
+                      print('LEX_DEDICATED_FIXTURE_REFUSED',repr(e),flush=True); os._exit(1)
+                  os._exit(0)
+              actual=[os.waitpid(p,0)[1] for p in (web,kid)]
+              for target in [*sources.values(),worker]: subprocess.run(['umount',str(target)],check=True)
+              assert actual==[0,0]
+              leaf=private/'control'
+              leaf.joinpath('enrollment.json').unlink(); leaf.rmdir()
+              leaf.symlink_to(w/'outside',target_is_directory=True)
+              try: pre.prepare(host)
+              except OSError: pass
+              else: raise AssertionError('symlink not rejected')
+          print('LEX_DEDICATED_BINDS_SOCKET_READ_ONLY_SIBLING_DENIED')
+          PY

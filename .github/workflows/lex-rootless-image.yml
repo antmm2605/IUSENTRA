@@ -1,0 +1,26 @@
+name: Lex staging - exact app image as unprivileged user
+on:
+  push:
+    branches: [dot/lex-startup-lock-owner]
+    paths: ['deploy/hetzner/check_lex_rootless_image.sh', '.github/workflows/lex-rootless-image.yml']
+permissions:
+  contents: read
+jobs:
+  isolated-app:
+    if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/dot/lex-startup-lock-owner'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          sparse-checkout: deploy/hetzner/check_lex_rootless_image.sh
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+          path: staging
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: ad0649294e74cb3e6b46885577d574464cd7151a
+          persist-credentials: false
+          path: candidate
+      - name: Build and verify the production image on clean synthetic storage
+        run: bash staging/deploy/hetzner/check_lex_rootless_image.sh "$GITHUB_WORKSPACE/candidate"

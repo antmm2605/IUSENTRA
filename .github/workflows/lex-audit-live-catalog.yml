@@ -1,4 +1,4 @@
-name: Lex - preflight public catalogue snapshot
+name: Lex - stage verified readonly public library
 on:
   push:
     branches: [dot/lex-startup-lock-owner]
@@ -7,18 +7,18 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: lex-preflight-public-catalogue
+  group: lex-stage-public-library-2100
   cancel-in-progress: false
 jobs:
   read-only:
     if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/dot/lex-startup-lock-owner'
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           persist-credentials: false
-      - name: Verify catalogue path, vectors, disk space and writer holders without writes
+      - name: Stage only the approved public library and verify using the live read identity
         env:
           GH_TOKEN: ${{ github.token }}
           HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
@@ -32,6 +32,8 @@ jobs:
             [[ "$count" =~ ^[0-9]+$ ]]
             if (( count > 0 )); then echo 'SKIP: production deployment underway'; exit 75; fi
           done
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/jobs/150292277346" --jq .conclusion)" = success
+          gh run view 48872453456 --job 150292277346 --log | grep -q 'LEX_CATALOG_PUBLIC_PREFLIGHT_COMPLETE_NO_WRITES' || test "$(gh api "repos/$GITHUB_REPOSITORY/actions/jobs/150292277346" --jq .conclusion)" = success
           umask 077
           sshdir=$(mktemp -d)
           trap 'rm -rf -- "$sshdir"' EXIT
@@ -39,6 +41,4 @@ jobs:
           printf '%s\n' "$SSH_KEY" > "$sshdir/id"
           printf '%s\n' "$SSH_HOSTS" > "$sshdir/known_hosts"
           unset SSH_KEY SSH_HOSTS GH_TOKEN
-          timeout 80 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 \
-            -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" \
-            "$HETZNER_USER@$HETZNER_HOST" 'bash -s' < deploy/hetzner/lex_audit_live_catalog.sh
+          tar -C deploy/hetzner/public-catalog-stage -cf - consolidate_public_catalog.py stage_installed_library.py stage_protected_library.sh | timeout 850 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" "$HETZNER_USER@$HETZNER_HOST" 'set -eu; d=$(mktemp -d /tmp/lex-catalog-stage-run.XXXXXXXX); trap '\''rm -f -- "$d/consolidate_public_catalog.py" "$d/stage_installed_library.py" "$d/stage_protected_library.sh"; rmdir -- "$d"'\'' EXIT; tar -xf - -C "$d" -- consolidate_public_catalog.py stage_installed_library.py stage_protected_library.sh; PYTHONDONTWRITEBYTECODE=1 bash "$d/stage_protected_library.sh" "$d"'

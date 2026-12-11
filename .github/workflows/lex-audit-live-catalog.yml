@@ -1,4 +1,4 @@
-name: Lex - prove live Normattiva semantic ranks
+name: Lex - check the actual public catalogue refresh schedule
 on:
   push:
     branches: [dot/lex-startup-lock-owner]
@@ -7,7 +7,7 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: lex-normattiva-semantic-current-2100
+  group: lex-catalogue-scheduler-read-only
   cancel-in-progress: false
 jobs:
   read-only:
@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           persist-credentials: false
-      - name: Query real Normattiva ranks with the existing application identity
+      - name: Read only the configured official archive schedule and latest run metadata
         env:
           GH_TOKEN: ${{ github.token }}
           HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
@@ -32,9 +32,9 @@ jobs:
             [[ "$count" =~ ^[0-9]+$ ]]
             if (( count > 0 )); then echo 'SKIP: production deployment underway'; exit 75; fi
           done
-          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/jobs/150298887600" --jq .conclusion)" = success
-          proof=$(gh run view 48874326290 --job 150298887600 --log)
-          grep -Fq LEX_NORMATTIVA_CONTAINMENT_EXACT_CURRENT_INODES_AND_OFFICIAL_CATALOG_VERIFIED <<< "$proof"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/jobs/150301970459" --jq .conclusion)" = success
+          proof=$(gh run view 48875211547 --job 150301970459 --log)
+          grep -Fq LEX_NORMATTIVA_REAL_APP_SEMANTIC_QUERY_VERIFIED_NO_WRITES <<< "$proof"
           unset proof
 
           umask 077
@@ -44,4 +44,4 @@ jobs:
           printf '%s\n' "$SSH_KEY" > "$sshdir/id"
           printf '%s\n' "$SSH_HOSTS" > "$sshdir/known_hosts"
           unset SSH_KEY SSH_HOSTS GH_TOKEN
-          timeout 800 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" "$HETZNER_USER@$HETZNER_HOST" 'flock -n /opt/iusentra/deploy.lock python3 -' < deploy/hetzner/public-catalog-stage/normattiva_semantic_read_proof.py
+          timeout 800 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" "$HETZNER_USER@$HETZNER_HOST" 'flock -n /opt/iusentra/deploy.lock python3 -' < deploy/hetzner/public-catalog-stage/public_catalogue_refresh_schedule.py

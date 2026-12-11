@@ -18,7 +18,29 @@ def verify(condition):
         raise ValueError("isolated_worker_guard_failed")
 
 def docker(args, timeout=10):
-    return subprocess.check_output(["docker", *args], timeout=timeout, stderr=subprocess.DEVNULL, text=True).strip()
+    try:
+        return subprocess.check_output(["docker", *args], timeout=timeout, stderr=subprocess.PIPE, text=True).strip()
+    except subprocess.CalledProcessError as e:
+        msg = (e.stderr or "").lower()
+        reason = next((name for name, tokens in {
+            "unknown-flag": ("unknown flag", "unknown shorthand"),
+            "image-not-found": ("no such image", "unable to find image", "image not found"),
+            "container-name-in-use": ("already in use", "is already used"),
+            "container-not-found": ("no such container", "is not running"),
+            "socket-connection": ("connectionrefusederror", "socket", "brokenpipeerror"),
+            "permission": ("permission denied", "permissionerror", "operation not permitted"),
+            "audio-timeout": ("timeouterror", "timeout"),
+            "audio-fixture-assertion": ("assertionerror",),
+            "module-import": ("modulenotfounderror", "importerror"),
+            "runtime-resource": ("no space left", "memory", "oom"),
+            "oci-runtime": ("oci runtime", "failed to create task"),
+            "command-usage": ("usage:",),
+        }.items() if any(t in msg for t in tokens)), "unclassified")
+        verb = args[0]
+        if verb == "image":
+            verb = "image-" + args[1]
+        print("LEX_WORKER_DOCKER_FAILURE", verb, e.returncode, reason, flush=True)
+        raise
 
 def mode(path, owner, perms, *, is_dir=True):
     info = path.lstat()

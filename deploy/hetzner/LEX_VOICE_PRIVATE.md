@@ -14,3 +14,12 @@ Questa prova mostra un solo colloquio in **Lex Operativo**. Il fascicolo è fitt
 ## Disattivazione
 
 Togliere il flag del demo e riavviare/rilasciare solo il servizio applicativo con la procedura ordinaria e il controllo salute. Verificare che scompaiano percorso API e pulsante per l’account già ammesso. Poi fermare **solo** il container `lex-voice-private`; non effettuare cleanup globale né toccare i fascicoli o il vecchio pilota. Non trasferire su questo servizio i dati del gestionale.
+
+## Portainer: trasporto sul bind esistente, senza modifica della definizione dello stack
+
+Quando il preflight conferma che il processo applicativo non è root e che `/opt/iusentra` è già montato **in sola lettura** su `/host/opt/iusentra`, si può scegliere `IUSENTRA_LEX_PRIVATE_DEMO_TRANSPORT=portainer-bind` insieme al flag di abilitazione. Se manca un controllo, il demo resta spento.
+
+- Preparare sul server due nuove directory **separate**, `/opt/iusentra/lex-voice-private/control` e `/opt/iusentra/lex-voice-private/socket`, ciascuna 0700 e di proprietà dell'UID applicativo verificato. L'enrollment JSON va solo in `control/enrollment.json`, file regolare 0600, proprietario l'UID applicativo, nessun link, stessi quattro campi descritti sopra. Il file non deve entrare in Git, GitHub Actions o in un'immagine.
+- Avviare il worker come utente privo di privilegi, con il solo bind della directory `socket`, senza rete né altri volumi. Nel worker la destinazione rimane `/run/iusentra-lex-voice`; l'app vede il medesimo socket dal bind in sola lettura esistente. Non dare al worker accesso a `control`, archivi o credenziali.
+- Consegnare l'app solo con il normale deploy Portainer e la versione verificata. Non ricreare manualmente il servizio `app` fuori da Portainer.
+- Per chiudere l'accesso, togliere il file di enrollment: le richieste successive e i risultati ancora in lavorazione si bloccano senza riavviare il gestionale. Fermare quindi soltanto il worker Lex. Il ripristino del flag o l'enrollment di un altro account richiede una nuova attivazione verificata, non la sostituzione a caldo del file.

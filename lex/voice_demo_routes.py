@@ -14,6 +14,7 @@ from threading import BoundedSemaphore
 from flask import Blueprint, abort, current_app, jsonify, request, send_from_directory, session
 
 from .voice_demo_identity import authenticated_demo_owner
+from .voice_demo_host import ENROLLMENT_FILE, WORKER_SOCKET, private_socket_ready, read_enrollment
 from .voice_demo_release import DEMO_CASE, load_demo_grant
 from .voice_demo_turn import DemoTurnUnavailable, MAX_WAV_BYTES, run_demo_turn
 
@@ -53,10 +54,16 @@ return 1
 def register_voice_demo_from_env(app):
     """Opt in via explicit release configuration; default runtime does nothing."""
     if (app.testing or app.config.get("PCT_SCHEDULER_WORKER")
-            or os.getenv("IUSENTRA_LEX_PRIVATE_DEMO") != "1"):
+            or os.getenv("IUSENTRA_LEX_PRIVATE_DEMO") != "1" or os.geteuid() <= 0):
         return False
+    runtime_uid = os.geteuid()
+    transport = os.getenv("IUSENTRA_LEX_PRIVATE_DEMO_TRANSPORT", "overlay")
+    if transport not in {"overlay", "portainer-bind"}:
+        return False
+    managed = transport == "portainer-bind"
+    socket_path = WORKER_SOCKET if managed else _SOCKET
+    grant_json = read_enrollment(ENROLLMENT_FILE, runtime_uid) if managed else os.getenv("IUSENTRA_LEX_PRIVATE_DEMO_GRANT", "")
     try:
-        grant_json = os.environ.get("IUSENTRA_LEX_PRIVATE_DEMO_GRANT", "")
         if not grant_json or len(grant_json) > 1024:
             return False
         grant = load_demo_grant(enabled=True, entry=json.loads(grant_json))
@@ -76,12 +83,15 @@ def register_voice_demo_from_env(app):
 
     return register_voice_demo(
         app, grant=grant, store=store,
-        worker=AudioClient(_SOCKET), classify=classify_voice_intent,
-        expected_origin="https://app.iusentra.it", worker_ready=_SOCKET.is_socket,
+        worker=AudioClient(socket_path), classify=classify_voice_intent,
+        expected_origin="https://app.iusentra.it",
+        worker_ready=lambda: private_socket_ready(socket_path, runtime_uid),
+        grant_current=lambda: not managed or read_enrollment(ENROLLMENT_FILE, runtime_uid) == grant_json,
     )
 
 
-def register_voice_demo(app, *, grant, store, worker, classify, expected_origin, worker_ready):
+def register_voice_demo(app, *, grant, store, worker, classify, expected_origin, worker_ready,
+                        grant_current=lambda: True):
     """Register only after explicit enrollment; isolated tests inject local dependencies."""
     if grant is None or not expected_origin.startswith("https://"):
         return False
@@ -90,7 +100,7 @@ def register_voice_demo(app, *, grant, store, worker, classify, expected_origin,
 
     def admitted():
         owner = authenticated_demo_owner(grant)
-        if not owner or request.host_url.rstrip("/") != expected_origin:
+        if not owner or request.host_url.rstrip("/") != expected_origin or not grant_current():
             abort(404)
         return owner
 
@@ -178,7 +188,7 @@ def register_voice_demo(app, *, grant, store, worker, classify, expected_origin,
                 abort(409)
 
             def still_current():
-                return bool(authenticated_demo_owner(grant)) and transition(*view, "check")
+                return bool(authenticated_demo_owner(grant)) and grant_current() and transition(*view, "check")
 
             try:
                 text, wav = run_demo_turn(
@@ -192,7 +202,7 @@ def register_voice_demo(app, *, grant, store, worker, classify, expected_origin,
             slots.release()
 
     app.register_blueprint(demo)
-    app.extensions["lex_voice_demo"] = (grant, expected_origin)
+    app.extensions["lex_voice_demo"] = (grant, expected_origin, grant_current)
     return True
 
 
@@ -200,7 +210,7 @@ def active_demo_case():
     entry = current_app.extensions.get("lex_voice_demo")
     if entry is None:
         return ""
-    grant, expected_origin = entry
+    grant, expected_origin, grant_current = entry
     if request.host_url.rstrip("/") != expected_origin:
         return ""
-    return DEMO_CASE if authenticated_demo_owner(grant) else ""
+    return DEMO_CASE if authenticated_demo_owner(grant) and grant_current() else ""

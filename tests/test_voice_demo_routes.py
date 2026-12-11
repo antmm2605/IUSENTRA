@@ -1,4 +1,9 @@
 from io import BytesIO
+import os
+from pathlib import Path
+import socket
+from tempfile import TemporaryDirectory
+from lex.voice_demo_host import private_socket_ready, read_enrollment
 import unittest
 from unittest.mock import patch
 import wave
@@ -48,6 +53,7 @@ class DemoRouteTests(unittest.TestCase):
         self.db = fakeredis.FakeRedis()
         self.audio = Audio()
         self.ready = True
+        self.granted = True
         gate = patch("lex.voice_demo_routes.authenticated_demo_owner", self._actor)
         gate.start()
         self.addCleanup(gate.stop)
@@ -67,7 +73,7 @@ class DemoRouteTests(unittest.TestCase):
 
         register_voice_demo(app, grant=object(), store=self.db, worker=self.audio,
                             classify=lambda _: "consegna_pec",
-                            expected_origin=ORIGIN, worker_ready=lambda: self.ready)
+                            expected_origin=ORIGIN, worker_ready=lambda: self.ready, grant_current=lambda: self.granted)
         return app
 
     def request(self, client, method, path, *, actor="owner", base=ORIGIN, origin=ORIGIN,
@@ -124,3 +130,61 @@ class DemoRouteTests(unittest.TestCase):
         self.audio.before_answer = lambda: self.request(self.client_a, "POST", "/annulla", token=view, seq=2)
         self.assertEqual(self.turn(view, 1).status_code, 503)
         self.assertEqual(self.audio.answers, [])
+
+    def test_control_revocation_cancels_pending_audio(self):
+        view = self.open()
+        self.audio.before_answer = lambda: setattr(self, "granted", False)
+        self.assertEqual(self.turn(view, 1).status_code, 503)
+        self.assertEqual(self.audio.answers, [])
+        self.assertEqual(self.request(self.client_a, "GET", "/stato?case=" + DEMO_CASE).status_code, 404)
+
+
+@unittest.skipIf(os.geteuid() == 0, "positive owner test requires unprivileged runtime")
+class HostEnrollmentTests(unittest.TestCase):
+    def setUp(self):
+        work = TemporaryDirectory()
+        self.addCleanup(work.cleanup)
+        self.root = Path(work.name)
+        self.uid = os.geteuid()
+        self.control = self.root / "control"
+        self.control.mkdir(mode=0o700)
+        self.grant = self.control / "enrollment.json"
+        self.grant.write_text('{"user":"fixture"}')
+        self.grant.chmod(0o600)
+
+    def test_owner_only_regular_file_and_immediate_removal(self):
+        ok = '{"user":"fixture"}'
+        self.assertEqual(read_enrollment(self.grant, self.uid), ok)
+        self.assertEqual(read_enrollment(self.grant, 0), "")
+        self.assertEqual(read_enrollment(self.grant, self.uid + 1), "")
+        self.grant.unlink()
+        self.assertEqual(read_enrollment(self.grant, self.uid), "")
+
+    def test_symlink_hardlink_and_overbroad_modes_rejected(self):
+        link = self.control / "link"
+        link.symlink_to(self.grant)
+        self.assertEqual(read_enrollment(link, self.uid), "")
+        link.unlink()
+        os.link(self.grant, link)
+        self.assertEqual(read_enrollment(self.grant, self.uid), "")
+        link.unlink()
+        self.grant.chmod(0o640)
+        self.assertEqual(read_enrollment(self.grant, self.uid), "")
+        self.grant.chmod(0o600)
+        self.control.chmod(0o750)
+        self.assertEqual(read_enrollment(self.grant, self.uid), "")
+
+    def test_socket_must_be_private_and_have_expected_type(self):
+        link = self.root / "speech.sock"
+        try:
+            candidate = socket.socket(socket.AF_UNIX)
+        except PermissionError:
+            self.skipTest("local sandbox does not allow Unix socket creation")
+        with candidate as sock:
+            sock.bind(str(link))
+            link.chmod(0o600)
+            self.assertTrue(private_socket_ready(link, self.uid))
+            self.assertFalse(private_socket_ready(link, 0))
+            link.chmod(0o660)
+            self.assertFalse(private_socket_ready(link, self.uid))
+        self.assertFalse(private_socket_ready(self.grant, self.uid))

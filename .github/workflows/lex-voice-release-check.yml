@@ -1,7 +1,7 @@
 name: Lex voice - gated release checks
 on:
   push:
-    branches: [dot/lex-voice-private-release]
+    branches: [dot/lex-voice-private-release, dot/lex-voice-portainer-bind]
 permissions:
   contents: read
 jobs:

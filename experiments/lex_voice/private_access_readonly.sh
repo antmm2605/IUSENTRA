@@ -108,6 +108,16 @@ try:
 except OSError:
     print("APP_PRIVILEGE_DIR_READONLY missing-or-inaccessible")
     raise SystemExit(0)
+known = {"agenda", "backups", "backup", "cache", "clienti", "collaboration", "ctu",
+         "diagnostics", "email", "fascicoli", "firma", "giurisprudenza", "intelligence",
+         "normativa", "notifiche", "ocr", "pat", "pct", "pdp", "portale", "presidio",
+         "ptt", "scanner", "scadenziario", "scheduler", "search", "system", "tenants", "tmp",
+         "uploads", "workflow", "lex", "logs", "temp", "lost+found"}
+root = candidate.parts[2] if len(candidate.parts) >= 3 else ""
+print("APP_PRIVILEGE_ALLOWED_CATEGORY", root if root in known else "redacted",
+      "top-level" if len(candidate.parts) == 3 else "nested")
+print("APP_PRIVILEGE_DIR_METADATA", "root-owned" if info.st_uid == 0 else "non-root-owner",
+      "mode=" + oct(stat.S_IMODE(info.st_mode)))
 if not stat.S_ISDIR(info.st_mode):
     print("APP_PRIVILEGE_DIR_READONLY non-directory-or-symlink")
 else:

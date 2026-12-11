@@ -455,7 +455,13 @@ def _react_runtime_flags() -> dict[str, bool]:
         "/sincronizzazione-calendari",
     }
     signer_surface = settings_surface or lower.startswith("/app-v2/polisweb") or lower.startswith("/app-v2/pdp") or lower.startswith("/app-v2/pat") or lower.startswith("/app-v2/ptt")
+    voice_demo = False
+    if current_app.extensions.get("lex_voice_demo"):
+        from lex.voice_demo_routes import active_demo_case
+
+        voice_demo = bool(active_demo_case())
     return {
+        "voice_demo": voice_demo,
         "settings_guards": settings_surface,
         "local_signer_monitor": signer_surface,
     }

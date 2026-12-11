@@ -1,0 +1,42 @@
+# Optional overlay. Not loaded by the normal production deployment.
+services:
+  app:
+    volumes:
+      - type: bind
+        source: ${IUSENTRA_LEX_VOICE_SOCKET_DIR:?private socket directory required}
+        target: /run/iusentra-lex-voice
+        read_only: true
+        bind:
+          create_host_path: false
+
+  lex-voice-private:
+    image: ${IUSENTRA_LEX_VOICE_IMAGE:?pinned speech image required}
+    user: ${IUSENTRA_LEX_VOICE_UID:?verified app UID required}:${IUSENTRA_LEX_VOICE_GID:?verified app GID required}
+    command: ["python", "/app/audio_ipc.py"]
+    network_mode: none
+    init: true
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: "no"
+    cpus: 2
+    mem_limit: 2g
+    pids_limit: 192
+    environment:
+      HOME: /tmp
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "1"
+      LEX_VOICE_AUDIO_SOCKET: /run/iusentra-lex-voice/speech.sock
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    volumes:
+      - type: bind
+        source: ${IUSENTRA_LEX_VOICE_SOCKET_DIR:?private socket directory required}
+        target: /run/iusentra-lex-voice
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD", "test", "-S", "/run/iusentra-lex-voice/speech.sock"]
+      interval: 15s
+      timeout: 3s
+      retries: 3

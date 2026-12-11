@@ -339,3 +339,214 @@ except (OSError, sqlite3.Error, TypeError, ValueError, AttributeError):
     result = "read-only-verification-unavailable"
 print("LEX_PILOT_NATIVE_ACCOUNT", result)
 PY
+
+# Read-only classification of required storage versus the entrypoint's broad tree scan.
+timeout 15 docker exec -i "$app" python - <<'PY_APP_WRITE_CONTRACT'
+"""Read-only rehearsal of app storage permissions under the intended runtime UID."""
+from __future__ import annotations
+
+import json
+import os
+from collections.abc import Callable, Mapping
+from pathlib import Path
+import stat
+
+PATH_KEYS = (
+    "PCT_AGENDA_DB",
+    "PCT_AUDIT_DB",
+    "PCT_AUTH_DB",
+    "PCT_BACKUP_DIR",
+    "PCT_CALENDAR_SYNC_DB",
+    "PCT_CLIENTI_DB",
+    "PCT_CONDIVISIONI_DB",
+    "PCT_EMAIL_DB",
+    "PCT_EMAIL_ORDINARIA_DB",
+    "PCT_FASCICOLI_ARCH",
+    "PCT_FASCICOLI_DB",
+    "PCT_FASCICOLI_DOCS",
+    "PCT_FATTURAZIONE_DB",
+    "PCT_GIURISPRUDENZA_DB",
+    "PCT_LEGAL_INTELLIGENCE_DB",
+    "PCT_LEGAL_SKILLS_PROFILE_DB",
+    "PCT_LEGAL_SKILLS_RUNS_DB",
+    "PCT_LEGAL_SKILLS_SCHEDULED_DB",
+    "PCT_LEX_OFFICIAL_DB",
+    "PCT_LEX_OFFICIAL_JSONL",
+    "PCT_MESSAGGI_DB",
+    "PCT_NORMATIVE_TABLES_DB",
+    "PCT_NORMATTIVA_DB",
+    "PCT_NORMATTIVA_JSONL",
+    "PCT_NOTE_FALDONE_DB",
+    "PCT_NOTIFICATIONS_DB",
+    "PCT_NOTIFICHE_LOG",
+    "PCT_OCR_QUEUE_DB",
+    "PCT_PAGAMENTI_DIR",
+    "PCT_PORTALE_DB",
+    "PCT_PORTALE_IMPORT_LOG_DB",
+    "PCT_PORTALE_UPLOADS",
+    "PCT_PRACTICE_ENGINE_DB",
+    "PCT_PREVENTIVI_DB",
+    "PCT_PRIVACY_DB",
+    "PCT_REDACTION_ASSISTANT_DB",
+    "PCT_SCADENZIARIO_DB",
+    "PCT_SEARCH_INDEX",
+    "PCT_SOGGETTI_DB",
+    "PCT_SOGGETTI_PARTI_DB",
+    "PCT_STUDIO_CONFIG",
+    "PCT_SUPPORT_DB",
+    "PCT_TELEMATICO_DB",
+    "PCT_TEMPLATE_ATTI_DB",
+    "PCT_TEMPLATE_ATTI_PREFS_DB",
+    "PCT_TENANTS_REGISTRY",
+    "PCT_TIMESHEET_DB",
+    "PCT_TIME_TRACKING_DB",
+    "PCT_UFFICI_DB",
+    "PCT_VALIDATION_RUNS_DB",
+    "PCT_WIZARD_PRO_DB",
+    "PCT_WORKSPACE_INTELLIGENCE_DB",
+)
+DIRECTORY_KEYS = frozenset({"PCT_BACKUP_DIR", "PCT_FASCICOLI_DOCS", "PCT_FASCICOLI_ARCH",
+                            "PCT_PORTALE_UPLOADS", "PCT_PAGAMENTI_DIR"})
+TENANT_DIRS = (
+    "auth", "clienti", "fascicoli", "fascicoli/documenti", "fascicoli/archivio",
+    "fascicoli/practice_engine", "fascicoli/practice_engine/receipts",
+    "fascicoli/practice_engine/evidence_packs", "agenda", "scadenziario", "timesheet",
+    "fatturazione", "messaggi", "backup", "notifiche", "notifications", "pagamenti",
+    "portale", "portale/uploads", "penale", "telematico", "privacy", "condivisioni",
+    "template_atti", "wizard_pro", "intelligence", "search", "config", "preventivi",
+    "email", "soggetti", "studio_data", "studio_data/db", "studio_data/vectors",
+    "studio_data/memory", "studio_data/memory/facts", "studio_data/memory/timeline",
+    "studio_data/memory/profiles", "studio_data/memory/economic", "studio_data/documents",
+    "studio_data/attachments", "studio_data/cache", "studio_data/jobs", "studio_data/backups",
+    "studio_data/audit", "studio_data/keys",
+)
+TENANT_FILES = ("studio.db", "auth/utenti.json", "config/studio.json")
+
+
+class ContractUnknown(ValueError):
+    """Report a safe status, not a path."""
+
+
+def storage_contract(root: Path, settings: Mapping[str, str]) -> dict[Path, bool]:
+    """Declared paths, with True for directories and False for files. Never create them."""
+    root = root.resolve(strict=True)
+    entries = {root: True, root / "search": True, root / "system/installation": True,
+               root / "system/installation/keys": True}
+
+    def add(raw: Path, directory: bool, *, permit_external: bool = False):
+        if not raw.is_absolute():
+            raise ContractUnknown("relative-storage-setting")
+        path = raw.resolve(strict=False)
+        if not path.is_relative_to(root):
+            if permit_external:
+                # A separately managed path must be assessed before claiming readiness.
+                raise ContractUnknown("external-storage-setting-needs-review")
+            raise ContractUnknown("tenant-storage-outside-root")
+        previous = entries.get(path)
+        if previous is not None and previous != directory:
+            raise ContractUnknown("path-kind-conflict")
+        entries[path] = directory
+
+    for key in PATH_KEYS:
+        value = settings.get(key)
+        if value:
+            add(Path(value), key in DIRECTORY_KEYS or key.endswith(("_DIR", "_UPLOADS")),
+                permit_external=True)
+    db = settings.get("DATABASE_URL", "")
+    if db.startswith("sqlite:////"):
+        add(Path(db.removeprefix("sqlite:///")), False, permit_external=True)
+
+    registry = Path(settings.get("PCT_TENANTS_REGISTRY") or root / "tenants.json")
+    add(registry, False)
+    if not registry.is_file() or registry.stat().st_size > 4_000_000:
+        raise ContractUnknown("tenant-registry-unavailable")
+    rows = json.loads(registry.read_text(encoding="utf-8"))
+    if not isinstance(rows, dict) or not rows or len(rows) > 250:
+        raise ContractUnknown("tenant-registry-shape")
+    for slug, tenant in rows.items():
+        if not isinstance(tenant, dict):
+            raise ContractUnknown("tenant-registry-entry")
+        storage_key = str(tenant.get("storage_key") or "").strip()
+        cfg = tenant.get("db_config") or {}
+        if not isinstance(cfg, dict):
+            raise ContractUnknown("tenant-config-shape")
+        if storage_key:
+            location = Path(storage_key)
+            base = location if location.is_absolute() else registry.parent / "tenants" / location
+        else:
+            legacy = str(cfg.get("directory_dati") or "").strip()
+            base = Path(legacy) if legacy else registry.parent / "tenants" / slug
+        add(base, True)
+        for directory in TENANT_DIRS:
+            add(base / directory, True)
+        for file in TENANT_FILES:
+            add(base / file, False)
+    return entries
+
+
+def writable(path: Path, directory: bool, access: Callable = os.access) -> bool:
+    """Check current identity's effective access; no file probe or chown."""
+    candidate, expect_dir = path, directory
+    while True:
+        try:
+            mode = candidate.stat().st_mode
+            expected = stat.S_ISDIR(mode) if expect_dir else stat.S_ISREG(mode)
+            if not expected or not access(candidate, os.W_OK | (os.X_OK if expect_dir else 0)):
+                return False
+            # Replacing a JSON snapshot also needs a writable parent directory.
+            return expect_dir or access(candidate.parent, os.W_OK | os.X_OK)
+        except FileNotFoundError:
+            parent = candidate.parent
+            if parent == candidate:
+                return False
+            candidate, expect_dir = parent, True
+        except OSError:
+            return False
+
+
+def assess(root: Path, settings: Mapping[str, str], fallback: Path | None, access: Callable = os.access):
+    contract = storage_contract(root, settings)
+    related = False
+    if fallback is not None:
+        bad_root = fallback.resolve(strict=True)
+        related = any(p.is_relative_to(bad_root) for p in contract)
+    blocked = sum(not writable(path, is_dir, access) for path, is_dir in contract.items())
+    return len(contract), blocked, related
+
+
+import runpy
+from collections import Counter
+
+try:
+    scope = runpy.run_path("/app/docker/entrypoint.py", run_name="lex_permission_classify")
+    uid, gid = scope["_resolve_identity"]()
+    root = Path("/data").resolve(strict=True)
+    candidates = scope["_candidate_write_roots"]()
+    if (uid, gid) != (100, 101) or not candidates or len(candidates) > 20 or any(
+        not p.is_relative_to(root) or p.resolve() != p for p in candidates
+    ):
+        raise ContractUnknown("entrypoint-selection-not-verified")
+    os.setgroups([])
+    os.setgid(gid)
+    os.setuid(uid)
+    settings = {key: os.getenv(key, "") for key in (*PATH_KEYS, "DATABASE_URL", "PCT_TENANTS_REGISTRY")}
+    declared = storage_contract(root, settings)
+    blocked = [p for p, is_dir in declared.items() if not writable(p, is_dir)]
+    counters = Counter()
+    for path in candidates:
+        if writable(path, True):
+            continue
+        required = any(p.is_relative_to(path) for p in declared)
+        if os.statvfs(path).f_flag & os.ST_RDONLY:
+            counters["read-only-required" if required else "read-only-not-declared"] += 1
+        else:
+            counters["read-write-required" if required else "read-write-not-declared"] += 1
+    print("APP_WRITE_CONTRACT", f"declared={len(declared)} blocked={len(blocked)}")
+    for kind in ("read-write-required", "read-write-not-declared", "read-only-required", "read-only-not-declared"):
+        print("APP_ENTRYPOINT_PERM_CLASS", kind, counters[kind])
+    print("APP_WRITE_CONTRACT_RELEASE", "metadata-writable" if not blocked else "not-ready")
+except ContractUnknown as exc:
+    print("APP_WRITE_CONTRACT_RELEASE inconclusive", str(exc))
+except (OSError, ValueError, TypeError):
+    print("APP_WRITE_CONTRACT_RELEASE inconclusive metadata-unavailable")
+PY_APP_WRITE_CONTRACT

@@ -25,20 +25,37 @@ if ! [[ "$app" =~ ^[0-9a-f]{12}$ ]]; then
   echo 'APP_SOCKET_IDENTITY not-confirmed'
   exit 0
 fi
-if timeout 5 docker info --format '{{json .SecurityOptions}}' | grep -qi 'name=userns'; then
+if timeout 5 docker info --format '{{json .SecurityOptions}}' | grep -Eqi 'name=(userns|rootless)'; then
   echo 'APP_SOCKET_IDENTITY userns-mapping-needs-review'
   exit 0
 fi
-wanted_uid=$(timeout 5 docker exec "$app" id -u iusentra)
-wanted_gid=$(timeout 5 docker exec "$app" id -g iusentra)
-effective=$(timeout 5 docker top "$app" -eo pid,uid,gid,args | awk '
-  tolower($0) ~ /gunicorn/ && $1 ~ /^[0-9]+$/ && $2 ~ /^[0-9]+$/ && $3 ~ /^[0-9]+$/ { print $2 ":" $3 }
-' | sort -u)
-if [[ "$wanted_uid" =~ ^[1-9][0-9]*$ && "$wanted_gid" =~ ^[1-9][0-9]*$ && "$effective" == "$wanted_uid:$wanted_gid" ]]; then
-  printf 'APP_SOCKET_IDENTITY verified uid=%s gid=%s\n' "$wanted_uid" "$wanted_gid"
-else
-  echo 'APP_SOCKET_IDENTITY not-confirmed'
-fi
+# Read effective IDs inside the PID namespace. Never print process arguments.
+timeout 5 docker exec -i "$app" python - <<'PY'
+from pathlib import Path
+import pwd
+
+runtime = pwd.getpwnam("iusentra")
+expected = (runtime.pw_uid, runtime.pw_gid)
+print(f"APP_SOCKET_EXPECTED uid={expected[0]} gid={expected[1]}")
+found = set()
+for process in Path("/proc").iterdir():
+    if not process.name.isdecimal():
+        continue
+    try:
+        labels = (process / "cmdline").read_bytes().split(b"\0")[:4]
+        if not any(b"gunicorn" in part.rsplit(b"/", 1)[-1].lower().split(b" ", 1)[0] for part in labels):
+            continue
+        status = {line.split(":", 1)[0]: line.split(":", 1)[1].split()
+                  for line in (process / "status").read_text().splitlines() if ":" in line}
+        found.add((int(status["Uid"][1]), int(status["Gid"][1])))
+    except (OSError, KeyError, ValueError, IndexError):
+        continue
+print("APP_SOCKET_OBSERVED", ",".join(f"{uid}:{gid}" for uid, gid in sorted(found)) or "not-seen")
+if expected[0] > 0 and expected[1] > 0 and found == {expected}:
+    print(f"APP_SOCKET_IDENTITY verified uid={expected[0]} gid={expected[1]}")
+else:
+    print("APP_SOCKET_IDENTITY not-confirmed")
+PY
 if timeout 5 docker inspect -f '{{range .Mounts}}{{println .Destination}}{{end}}' "$app" | grep -Fxq /run/iusentra-lex-voice; then
   echo 'DEMO_SOCKET_MOUNT configured'
 else

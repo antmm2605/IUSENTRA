@@ -19,13 +19,15 @@ if registry.resolve(strict=True) != registry or not stat.S_ISREG(info.st_mode) o
     raise SystemExit('unexpected-tenant-registry')
 with registry.open('r', encoding='utf-8') as f:
     rows = json.load(f)
+if not isinstance(rows, dict) or not 1 <= len(rows) <= 64:
+    raise SystemExit('unexpected-tenant-registry-shape')
 selected = {slug for slug,row in rows.items() if row.get('stato') != 'SOSPESO'}
 if selected != set(studios):
     raise SystemExit('unexpected-release-studio-set')
 storage = {}
 for studio in studios:
     row = rows[studio]
-    key = row.get('storage_key') or (row.get('config') or {}).get('directory_dati') or studio
+    key = row.get('storage_key') or (row.get('db_config') or {}).get('directory_dati') or studio
     if not isinstance(key, str):
         raise SystemExit('unexpected-storage-key')
     path = base/'tenants'/key if re.fullmatch(r'[A-Za-z0-9_-]{1,120}',key) else Path(key)

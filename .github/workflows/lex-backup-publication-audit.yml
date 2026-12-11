@@ -1,4 +1,4 @@
-name: IUSENTRA - verify empty backup SQLite companions for Lex
+name: IUSENTRA - preserve the verified empty backup companions for Lex
 on:
   push:
     branches: [dot/lex-startup-lock-owner]
@@ -13,14 +13,14 @@ jobs:
   read-only:
     if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/dot/lex-startup-lock-owner'
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           persist-credentials: false
       - name: Verify metadata-only inventory on synthetic files
         run: python3 deploy/hetzner/check_lex_backup_publication_audit.py
-      - name: Check live readiness and inventory without production changes
+      - name: Preserve only the two verified companion files
         env:
           GH_TOKEN: ${{ github.token }}
           HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
@@ -44,6 +44,6 @@ jobs:
           timeout 35 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 \
             -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" \
             "$HETZNER_USER@$HETZNER_HOST" 'bash -s' < deploy/hetzner/lex_portainer_release_baseline.sh
-          timeout 170 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 \
+          timeout 400 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 \
             -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" \
-            "$HETZNER_USER@$HETZNER_HOST" 'python3 -' < deploy/hetzner/lex_backup_publication_audit.py
+            "$HETZNER_USER@$HETZNER_HOST" 'python3 - --quarantine-exact' < deploy/hetzner/lex_backup_publication_audit.py

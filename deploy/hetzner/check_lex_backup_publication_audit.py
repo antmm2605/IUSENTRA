@@ -64,3 +64,47 @@ with tempfile.TemporaryDirectory(dir="/tmp") as name:
     result = run()
     assert result.returncode != 0 and "bad-link" not in result.stdout
 print("LEX_BACKUP_AUDIT_FIXTURE_OK")
+
+from unittest import mock
+import os
+from lex_backup_publication_audit import move_empty_pair
+
+for fail in (True, False):
+    with tempfile.TemporaryDirectory(dir="/tmp") as name:
+        root = Path(name)
+        snapshot = root / "iusentra-structured-fixture-restore"
+        dbdir = snapshot / "fictional"
+        dbdir.mkdir(parents=True)
+        wal = dbdir / "studio.db-wal"
+        shm = dbdir / "studio.db-shm"
+        primary = dbdir / "studio.db"
+        primary.write_bytes(b"fixture database")
+        wal.touch()
+        shm.write_bytes(bytes(32768))
+        identities = [p.stat().st_ino for p in (wal, shm)]
+        fsync = os.fsync
+        fired = False
+        def once_after_move(fd):
+            global fired
+            if fail and not fired and not wal.exists() and not shm.exists():
+                fired = True
+                raise OSError("fixture forced sync failure")
+            return fsync(fd)
+        moved = False
+        try:
+            with mock.patch("os.fsync", once_after_move):
+                move_empty_pair(root, snapshot, ["fictional/studio.db-wal", "fictional/studio.db-shm"])
+            moved = True
+        except OSError:
+            assert fail and fired
+        assert moved != fail
+        assert primary.read_bytes() == b"fixture database"
+        (hold,) = tuple(root.glob(".iusentra-backup-companions-*"))
+        assert (hold / "journal.json").is_file()
+        if fail:
+            assert [p.stat().st_ino for p in (wal, shm)] == identities
+        else:
+            assert not wal.exists() and not shm.exists()
+            assert [(hold/p.name).stat().st_ino for p in (wal, shm)] == identities
+            assert [(hold/p.name).stat().st_size for p in (wal, shm)] == [0,32768]
+print("LEX_EMPTY_COMPANIONS_QUARANTINE_FIXTURE_AND_ROLLBACK_OK")

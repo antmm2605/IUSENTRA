@@ -118,9 +118,73 @@ def sidecar_checks(snapshot, paths, entries, plan):
 
 production = False
 
-def audit(root, source):
+def move_empty_pair(root, snapshot, paths):
+    import ctypes
+    import tempfile
+    libc = ctypes.CDLL(None, use_errno=True)
+    rename = libc.renameat2
+    rename.argtypes = [ctypes.c_int, ctypes.c_char_p, ctypes.c_int, ctypes.c_char_p, ctypes.c_uint]
+    rename.restype = ctypes.c_int
+
+    def inside_rename(fromdir, name, todir, target):
+        if rename(fromdir, os.fsencode(name), todir, os.fsencode(target), 1) != 0:
+            failure = ctypes.get_errno()
+            raise OSError(failure, os.strerror(failure))
+
+    def identity(info):
+        return [info.st_dev, info.st_ino, info.st_size, info.st_mtime_ns, info.st_uid, info.st_gid, info.st_mode]
+
+    def sync(path):
+        fd = os.open(path, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
+        try:
+            os.fsync(fd)
+        finally:
+            os.close(fd)
+
+    ensure(os.geteuid() == 0 or root.is_relative_to(Path("/tmp")))
+    files = [plain_tree(snapshot / name, snapshot) for name in sorted(paths)]
+    ensure(len(files) == 2 and files[0].parent == files[1].parent)
+    recorded = {p.name: identity(p.lstat()) for p in files}
+    ensure({p.suffix: p.stat().st_size for p in files} == {".db-shm":32768, ".db-wal":0})
+    for path in (root, snapshot, files[0].parent):
+        p = path.lstat()
+        ensure(stat.S_ISDIR(p.st_mode) and not p.st_mode & 0o022 and p.st_uid == os.geteuid())
+    hold = Path(tempfile.mkdtemp(prefix=".iusentra-backup-companions-", dir=root))
+    info = hold.lstat()
+    ensure(stat.S_IMODE(info.st_mode) == 0o700 and info.st_uid == os.geteuid())
+    with (hold / "journal.json").open("x", encoding="utf-8") as journal:
+        json.dump({"snapshot": snapshot.name, "entries": {str(p.relative_to(snapshot)): recorded[p.name] for p in files}}, journal)
+        journal.flush()
+        os.fsync(journal.fileno())
+    sync(hold)
+    sync(root)
+    src = os.open(files[0].parent, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
+    dst = os.open(hold, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
+    changed = []
+    try:
+        try:
+            for path in files:
+                name = path.name
+                ensure(identity(os.stat(name, dir_fd=src, follow_symlinks=False)) == recorded[name])
+                inside_rename(src, name, dst, name)
+                changed.append(name)
+                ensure(identity(os.stat(name, dir_fd=dst, follow_symlinks=False)) == recorded[name])
+            os.fsync(src)
+            os.fsync(dst)
+        except BaseException:
+            for name in reversed(changed):
+                inside_rename(dst, name, src, name)
+            os.fsync(src)
+            os.fsync(dst)
+            raise
+    finally:
+        os.close(src)
+        os.close(dst)
+
+def audit(root, source, *, quarantine=False):
     ensure(root.is_dir() and not root.is_symlink() and root.resolve() == root)
     summary = collections.Counter()
+    ready = []
     scope = hashlib.sha256(str(source).encode()).hexdigest()
     for snapshot in sorted(root.glob(PREFIX + "*")):
         ensure(not snapshot.is_symlink())
@@ -178,15 +242,27 @@ def audit(root, source):
                     summary["extra_bytes"] += info.st_size
         summary["missing_required"] += len(required - observed)
         summary["planned_retirements"] += len(plan["snapshots"])
-        summary.update(sidecar_checks(snapshot, extras, entries, plan))
+        verification = sidecar_checks(snapshot, extras, entries, plan)
+        summary.update(verification)
+        if verification.get("base_copy_verified"):
+            ready.append((snapshot, extras))
+    if quarantine:
+        ensure(len(ready) == 1 and summary["unfinished_publications"] == 1
+               and summary["missing_required"] == 0 and summary["extra_sidecar_wal"] == 1
+               and summary["extra_sidecar_shm"] == 1 and summary["extra_bytes"] == 32768
+               and sum(count for key, count in summary.items() if key.startswith("extra_") and key != "extra_bytes") == 2)
+        move_empty_pair(root, *ready[0])
+        summary["quarantined_preserved"] = 2
     return dict(sorted(summary.items()))
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--fixture", type=Path)
+    parser.add_argument("--quarantine-exact", action="store_true")
     args = parser.parse_args()
     global production
     production = not args.fixture
+    ensure(not args.fixture or not args.quarantine_exact)
     base = args.fixture.resolve(strict=True) if args.fixture else Path("/opt/iusentra")
     if args.fixture:
         ensure(base.is_relative_to(Path("/tmp")))
@@ -197,8 +273,8 @@ def main():
         for fd in (dep, bak):
             info = os.fstat(fd.fileno())
             ensure(stat.S_ISREG(info.st_mode) and info.st_nlink == 1)
-            fcntl.flock(fd, fcntl.LOCK_SH | fcntl.LOCK_NB)
-        print("LEX_BACKUP_METADATA_ONLY", json.dumps(audit(root, source), sort_keys=True))
+            fcntl.flock(fd, (fcntl.LOCK_EX if args.quarantine_exact else fcntl.LOCK_SH) | fcntl.LOCK_NB)
+        print("LEX_BACKUP_METADATA_ONLY", json.dumps(audit(root, source, quarantine=args.quarantine_exact), sort_keys=True))
 
 if __name__ == "__main__":
     try:

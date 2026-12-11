@@ -127,8 +127,32 @@ with wave.open(output, 'wb') as wav:
 assert 'udienza' in client.transcribe(output.getvalue()).casefold()
 print('LEX_STAGED_NATIVE_APP_SOCKET_FIXTURE_OK')
 """
-            verify(docker(["exec", ids[0], "python", "-c", probe], timeout=85)
-                   == "LEX_STAGED_NATIVE_APP_SOCKET_FIXTURE_OK")
+            try:
+                verify(docker(["exec", ids[0], "python", "-c", probe], timeout=85)
+                       == "LEX_STAGED_NATIVE_APP_SOCKET_FIXTURE_OK")
+            except subprocess.CalledProcessError:
+                diag = """import errno,os,socket,stat
+from pathlib import Path
+paths=['/host','/host/opt','/host/opt/iusentra','/host/opt/iusentra/lex-voice-private',
+       '/host/opt/iusentra/lex-voice-private/socket','/host/opt/iusentra/lex-voice-private/socket/speech.sock']
+print('LEX_SOCKET_PROBE_RUNTIME_UID',os.geteuid(),os.getegid())
+for i,p in enumerate(paths):
+    try:
+        info=Path(p).lstat()
+        print('LEX_SOCKET_PATH_METADATA',i,oct(stat.S_IMODE(info.st_mode)),info.st_uid,info.st_gid,
+              os.access(p,os.X_OK if i<5 else os.W_OK))
+    except OSError as e: print('LEX_SOCKET_PATH_REFUSED',i,errno.errorcode.get(e.errno,'unknown'))
+s=socket.socket(socket.AF_UNIX,socket.SOCK_STREAM)
+s.settimeout(2)
+try:
+    s.connect(paths[-1])
+    print('LEX_SOCKET_CONNECT_OK')
+except OSError as e:
+    print('LEX_SOCKET_CONNECT_REFUSED',errno.errorcode.get(e.errno,'unknown'))
+finally: s.close()
+"""
+                print(docker(["exec",ids[0],"python","-c",diag],timeout=12),flush=True)
+                raise
             print("LEX_HOST_ISOLATED_WORKER_SOCKET_READY_NO_ENROLLMENT", flush=True)
         except BaseException:
             try:

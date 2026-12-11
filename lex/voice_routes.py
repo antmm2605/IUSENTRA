@@ -29,6 +29,22 @@ class _View:
     sequence: int = 0
 
 
+def voice_pilot_participant(app):
+    """Return the single enrolled actor and demo case, or None."""
+    if not app.extensions.get("lex_voice_private_uat"):
+        return None
+    user, tenant = _scope()
+    if user is None:
+        return None
+    grants = app.config.get("LEX_VOICE_DEMO_CASES")
+    if grants is None and not app.config.get("LEX_VOICE_REQUIRE_DEMO_CASES"):
+        return user, tenant, None   # isolated legacy fixture only
+    selected = grants.get((tenant, str(user.id))) if isinstance(grants, dict) else None
+    if not isinstance(selected, str) or not _KEY.fullmatch(selected):
+        return None
+    return user, tenant, selected
+
+
 def register_voice_pilot_routes(app, *, worker=None):
     """Treat missing configuration as off; do not allow a production toggle.
 
@@ -47,17 +63,10 @@ def register_voice_pilot_routes(app, *, worker=None):
     slots = BoundedSemaphore(2)
 
     def participant():
-        user, tenant = _scope()
-        if user is None:
+        granted = voice_pilot_participant(app)
+        if granted is None:
             abort(404)
-        # Exact native tenant and user ID, not a role or a whole studio.
-        grants = app.config.get("LEX_VOICE_DEMO_CASES")
-        if grants is None and not app.config.get("LEX_VOICE_REQUIRE_DEMO_CASES"):
-            return user, tenant, None   # isolated legacy fixture only
-        selected = grants.get((tenant, str(user.id))) if isinstance(grants, dict) else None
-        if not isinstance(selected, str) or not _KEY.fullmatch(selected):
-            abort(404)
-        return user, tenant, selected
+        return granted
 
     def authorize():
         user, tenant, allowed_case = participant()

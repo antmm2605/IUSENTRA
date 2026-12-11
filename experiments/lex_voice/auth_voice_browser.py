@@ -74,7 +74,7 @@ def make_fixtures(root, worker):
     return app, first, second
 
 
-def login_case(context, page, url, record):
+def login_case(context, page, url, record, *, enrolled=True):
     page.goto(url + "/login")
     expect(page.locator(MARKER)).to_have_count(0)
     csrf = page.locator('meta[name="csrf-token"]').get_attribute("content")
@@ -97,7 +97,10 @@ def login_case(context, page, url, record):
     if url.startswith("https:"):
         assert response.security_details(), "No TLS connection metadata"
         assert "microphone=(self)" in response.headers.get("permissions-policy", "")
-    expect(page.locator(MARKER)).to_have_attribute("content","1", timeout=25000)
+    if enrolled:
+        expect(page.locator(MARKER)).to_have_attribute("content", "1", timeout=25000)
+    else:
+        expect(page.locator(MARKER)).to_have_count(0)
     assert page.evaluate("window.isSecureContext && Boolean(navigator.mediaDevices?.getUserMedia)")
 
 
@@ -152,7 +155,7 @@ def verify(url, first, second, waves):
         context.close()
         other = browser.new_context()
         other_page = other.new_page()
-        login_case(other, other_page, url, second)
+        login_case(other, other_page, url, second, enrolled=False)
         for endpoint in ("/api/assistente/voce/stato?case=" + second["case"],
                          "/api/assistente/voce/assets/turns.mjs"):
             assert other.request.get(url + endpoint, max_redirects=0).status == 404

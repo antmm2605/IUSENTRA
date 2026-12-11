@@ -88,8 +88,9 @@ jobs:
       - name: Sign into the private native application and use Parla con Lex
         run: |
           set -euo pipefail
+          # Chromium and the two local speech engines use native threads.
           docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,size=2048m \
-            --cpus 3 --memory 3g --pids-limit 180 --cap-drop ALL --security-opt no-new-privileges \
+            --cpus 3 --memory 3g --pids-limit 256 --cap-drop ALL --security-opt no-new-privileges \
             --env HOME=/tmp --env PYTHONDONTWRITEBYTECODE=1 --env PYTHONPATH=/repo:/repo/tests:/app \
             --mount "type=bind,source=$PWD,target=/repo,readonly" \
             -w /repo lex-voice-app-uat-auth python /repo/experiments/lex_voice/auth_voice_browser.py

@@ -457,9 +457,9 @@ def _react_runtime_flags() -> dict[str, bool]:
     signer_surface = settings_surface or lower.startswith("/app-v2/polisweb") or lower.startswith("/app-v2/pdp") or lower.startswith("/app-v2/pat") or lower.startswith("/app-v2/ptt")
     voice_uat = False
     if current_app.extensions.get("lex_voice_private_uat"):
-        from lex.voice_consultazione import _scope
+        from lex.voice_routes import voice_pilot_participant
 
-        voice_uat = _scope()[0] is not None
+        voice_uat = voice_pilot_participant(current_app) is not None
     return {
         "voice_uat": voice_uat,
         "settings_guards": settings_surface,

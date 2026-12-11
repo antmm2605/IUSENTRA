@@ -236,6 +236,8 @@ services:
     # tini come processo 1: raccoglie i sottoprocessi orfani al posto di gunicorn.
     init: true
     container_name: iusentra-app
+    # Opt-in, web only. The image's normal entrypoint remains the default.
+    user: "${IUSENTRA_WEB_UID_GID:-0:0}"
     image: ${IUSENTRA_APP_IMAGE:-iusentra-app}
     build:
       context: ../..

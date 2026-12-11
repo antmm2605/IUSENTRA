@@ -231,3 +231,44 @@ def test_impostazioni_recupero_notturno_arrivano_al_git_stack(name, value):
     )}
     assert values[name] == "'" + value + "'"
     assert "UNRELATED_PRIVATE_VALUE" not in values
+
+
+def test_unprivileged_web_is_opt_in_for_app_only(monkeypatch):
+    compose = (Path(__file__).parents[1] / deploy.COMPOSE).read_text()
+    assert compose.count("IUSENTRA_WEB_UID_GID") == 1
+    assert 'user: "${IUSENTRA_WEB_UID_GID:-0:0}"' in (
+        compose.split("\n  app:", 1)[1].split("\n  scheduler-worker:", 1)[0])
+    assert deploy.expected_web_user({}) == "0:0"
+    env = {"IUSENTRA_WEB_UID_GID": "100:101"}
+    values = {row["name"]: row["value"] for row in deploy.stack_environment(
+        compose, env, Path("/repo"), "a" * 40)}
+    assert values["IUSENTRA_WEB_UID_GID"] == "'100:101'"
+    with pytest.raises(RuntimeError, match="non supportata"):
+        deploy.stack_environment(compose, {"IUSENTRA_WEB_UID_GID": "0:101"}, Path("/repo"), "a" * 40)
+
+
+@pytest.mark.parametrize(("web_config", "ids", "accepted"), [
+    ("0:0", ("100", "101"), False),
+    ("100:101", ("100", "0"), False),
+    ("100:101", ("100", "101"), True),
+])
+def test_unprivileged_web_readiness_requires_effective_identity(monkeypatch, web_config, ids, accepted):
+    monkeypatch.setenv("IUSENTRA_WEB_UID_GID", "100:101")
+
+    def docker(args, text):
+        if args[1] == "ps":
+            return args[-1].split("=")[-1]
+        if args[1] == "exec":
+            assert args[2:4] == ["app", "id"]
+            return ids[0] if args[-1] == "-u" else ids[1]
+        service = args[-1]
+        return json.dumps([{"Name": "/iusentra-app", "Image": "sha",
+                            "Config": {"User": web_config if service == "app" else "0:0"},
+                            "State": {"Health": {"Status": "healthy"}}}])
+
+    monkeypatch.setattr(deploy.subprocess, "check_output", docker)
+    if accepted:
+        assert deploy.verify_release_containers({"Id": "sha"})
+    else:
+        with pytest.raises(RuntimeError, match="identità|utente applicativo"):
+            deploy.verify_release_containers({"Id": "sha"})

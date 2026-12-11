@@ -31,8 +31,8 @@ if timeout 5 docker info --format '{{json .SecurityOptions}}' | grep -qi 'name=u
 fi
 wanted_uid=$(timeout 5 docker exec "$app" id -u iusentra)
 wanted_gid=$(timeout 5 docker exec "$app" id -g iusentra)
-effective=$(timeout 5 docker top "$app" -eo uid,gid,args | awk '
-  tolower($0) ~ /gunicorn/ && $1 ~ /^[0-9]+$/ && $2 ~ /^[0-9]+$/ { print $1 ":" $2 }
+effective=$(timeout 5 docker top "$app" -eo pid,uid,gid,args | awk '
+  tolower($0) ~ /gunicorn/ && $1 ~ /^[0-9]+$/ && $2 ~ /^[0-9]+$/ && $3 ~ /^[0-9]+$/ { print $2 ":" $3 }
 ' | sort -u)
 if [[ "$wanted_uid" =~ ^[1-9][0-9]*$ && "$wanted_gid" =~ ^[1-9][0-9]*$ && "$effective" == "$wanted_uid:$wanted_gid" ]]; then
   printf 'APP_SOCKET_IDENTITY verified uid=%s gid=%s\n' "$wanted_uid" "$wanted_gid"

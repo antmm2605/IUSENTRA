@@ -7,7 +7,7 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: lex-live-rootless-verification
+  group: lex-live-rootless-narrow-d51a3421
   cancel-in-progress: false
 jobs:
   read-only:
@@ -24,7 +24,7 @@ jobs:
         run: |
           set -euo pipefail
           repo="repos/$GITHUB_REPOSITORY"
-          revision=84a3e5c878d7f4a08d10abec2b827acd8cab4ca8
+          revision=d51a3421ed42467d51b8ba8875f65b05941cedfd
           deadline=$((SECONDS+6750))
           while (( SECONDS < deadline )); do
             result=$(timeout 15 gh api "$repo/actions/workflows/deploy-hetzner.yml/runs?head_sha=$revision&branch=main&event=push&per_page=5")

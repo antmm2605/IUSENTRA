@@ -1,7 +1,12 @@
 #!/usr/bin/env bash
 # Readiness only: do not mutate a service, endpoint, Docker object or network.
 set -euo pipefail
-if ! (flock -sn 9) 9</opt/iusentra/deploy.lock; then
+if [[ ! -r /opt/iusentra/deploy.lock ]]; then
+  echo 'SKIP: release lock unavailable'
+  exit 0
+fi
+exec 9</opt/iusentra/deploy.lock
+if ! flock -sn 9; then
   echo 'SKIP: release lock unavailable'
   exit 0
 fi
@@ -15,32 +20,27 @@ fi
 awk '/^MemAvailable:/ {good=($2 >= 6291456)} END {print "RAM_GUARD", good ? "pass" : "fail"}' /proc/meminfo
 df -Pk /var/lib/docker | awk 'END {print "DISK_GUARD", (NR == 2 && $4 >= 12582912) ? "pass" : "fail"}'
 awk -v n="$(getconf _NPROCESSORS_ONLN)" '{ok=(n >= 4 && $1 < n * 0.40 && $2 < n * 0.50)} END{print "LOAD_GUARD", ok ? "pass" : "fail"}' /proc/loadavg
-if ! command -v tailscale >/dev/null 2>&1; then
-  echo 'TAILNET_CLIENT absent'
+
+if ! [[ "$app" =~ ^[0-9a-f]{12}$ ]]; then
+  echo 'APP_SOCKET_IDENTITY not-confirmed'
   exit 0
 fi
-timeout 6 tailscale status --json 2>/dev/null | python3 -c '
-import json,sys
-try:
-    d=json.load(sys.stdin)
-except (ValueError,TypeError):
-    print("TAILNET_STATE unavailable")
-    sys.exit(0)
-print("TAILNET_RUNNING", "yes" if d.get("BackendState")=="Running" else "no")
-net=d.get("CurrentTailnet") or {}
-print("TAILNET_MAGIC_DNS", "yes" if net.get("MagicDNSEnabled") is True else "not-confirmed")
-peers=d.get("Peer") or {}
-print("TAILNET_ANDROID_PEER_ONLINE", "yes" if any(
-    isinstance(p,dict) and p.get("Online") is True and str(p.get("OS","")).lower()=="android"
-    for p in peers.values()) else "not-seen")
-' || true
-timeout 6 tailscale serve status --json 2>/dev/null | python3 -c '
-import json,sys
-try:
-    d=json.load(sys.stdin) or {}
-except (ValueError,TypeError):
-    print("TAILNET_SERVE_STATUS unavailable")
-    sys.exit(0)
-print("TAILNET_SERVE_EXISTING", "yes" if any(d.get(x) for x in ("TCP","Web","Foreground","Services")) else "none-observed")
-print("TAILNET_FUNNEL_EXISTING", "yes" if any((d.get("AllowFunnel") or {}).values()) else "none-observed")
-' || true
+if timeout 5 docker info --format '{{json .SecurityOptions}}' | grep -qi 'name=userns'; then
+  echo 'APP_SOCKET_IDENTITY userns-mapping-needs-review'
+  exit 0
+fi
+wanted_uid=$(timeout 5 docker exec "$app" id -u iusentra)
+wanted_gid=$(timeout 5 docker exec "$app" id -g iusentra)
+effective=$(timeout 5 docker top "$app" -eo uid,gid,args | awk '
+  tolower($0) ~ /gunicorn/ && $1 ~ /^[0-9]+$/ && $2 ~ /^[0-9]+$/ { print $1 ":" $2 }
+' | sort -u)
+if [[ "$wanted_uid" =~ ^[1-9][0-9]*$ && "$wanted_gid" =~ ^[1-9][0-9]*$ && "$effective" == "$wanted_uid:$wanted_gid" ]]; then
+  printf 'APP_SOCKET_IDENTITY verified uid=%s gid=%s\n' "$wanted_uid" "$wanted_gid"
+else
+  echo 'APP_SOCKET_IDENTITY not-confirmed'
+fi
+if timeout 5 docker inspect -f '{{range .Mounts}}{{println .Destination}}{{end}}' "$app" | grep -Fxq /run/iusentra-lex-voice; then
+  echo 'DEMO_SOCKET_MOUNT configured'
+else
+  echo 'DEMO_SOCKET_MOUNT absent'
+fi

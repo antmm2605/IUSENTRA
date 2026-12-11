@@ -154,14 +154,14 @@ def browser_check(origin, first, second, pin, waveforms):
         denied = browser.new_context()
         page = denied.new_page()
         login_lex(denied, page, origin, second, enrolled=False)
-        assert denied.request.get(origin + API + "/stato?case=" + DEMO).status == 404
+        assert page.evaluate("url => fetch(url, {cache: 'no-store'}).then(r => r.status)", API + "/stato?case=" + DEMO) == 404
         expect(page.get_by_role("button", name="Parla con Lex")).to_have_count(0)
         denied.close()
         context = browser.new_context(viewport={"width":390, "height":844}, is_mobile=True, has_touch=True)
         context.add_init_script(MIC)
         page = context.new_page()
         login_lex(context, page, origin, first)
-        assert context.request.get(origin + API + "/stato?case=real-case").status == 404
+        assert page.evaluate("url => fetch(url, {cache: 'no-store'}).then(r => r.status)", API + "/stato?case=real-case") == 404
         region = page.get_by_role("region", name="Colloquio vocale di prova")
         region.get_by_role("button", name="Parla con Lex").click()
         status = region.get_by_role("status")

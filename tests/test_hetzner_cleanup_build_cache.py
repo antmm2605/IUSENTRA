@@ -407,6 +407,7 @@ def test_same_inode_separate_open_cannot_bypass_parent_lock(engine):
 @pytest.mark.parametrize("driver,case,exit_code", [
     ("portainer", "build", 0), ("portainer", "load", 0), ("portainer", "reuse", 0),
     ("portainer", "build_failure", 41), ("portainer", "cleanup_failure", 42),
+    ("portainer", "voice_mount_failure", 43),
     ("compose", "build", 0), ("compose", "build_failure", 41), ("compose", "cleanup_failure", 42),
 ])
 def test_completed_image_is_cleaned_before_any_preparation(tmp_path, driver, case, exit_code):
@@ -441,6 +442,9 @@ python3() {
       printf 'cleanup %s\n' "$*" >> "$TRACE"
       printf 'protected %s\n' "$IUSENTRA_DOCKER_KEEP_REFS" >> "$TRACE"
       [ "$CASE" != cleanup_failure ] || return 42 ;;
+    */prepare_lex_private_mounts.py)
+      printf 'voice-mount-scope\n' >> "$TRACE"
+      [ "$CASE" != voice_mount_failure ] || return 43 ;;
     */portainer_deploy.py) printf 'rollout\n' >> "$TRACE" ;;
     *) return 92 ;;
   esac
@@ -468,10 +472,17 @@ compose_up_with_cleanup() { printf 'rollout\n' >> "$TRACE"; }
     assert result.returncode == exit_code, result.stderr
     rows = trace.read_text().splitlines()
     events = [row.split()[0] for row in rows]
-    if exit_code:
-        assert not {"registry", "writer-preparation", "indexes", "templates", "tracking", "rollout"} & set(events)
+    if case == "voice_mount_failure":
+        assert events.index("cleanup") < events.index("tracking") < events.index("voice-mount-scope")
+        assert "rollout" not in events
+    elif exit_code:
+        assert not {"registry", "writer-preparation", "indexes", "templates", "tracking", "voice-mount-scope", "rollout"} & set(events)
     else:
         assert events.index("cleanup") < events.index("registry") < events.index("writer-preparation") < events.index("rollout")
+        if driver == "portainer":
+            assert events.index("tracking") < events.index("voice-mount-scope") < events.index("rollout")
+        else:
+            assert "voice-mount-scope" not in events
     if case == "build_failure":
         assert "cleanup" not in events
     else:

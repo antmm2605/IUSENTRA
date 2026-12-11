@@ -1,0 +1,66 @@
+name: Lex - stage isolated worker after verified rootless release
+on:
+  push:
+    branches: [dot/lex-startup-lock-owner]
+    paths: ['.github/workflows/lex-stage-live-private-worker.yml', 'deploy/hetzner/lex_stage_live_private_worker.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify-only:
+    if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/dot/lex-startup-lock-owner'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Require only the exact rootless web verification
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          deadline=$((SECONDS+2900))
+          while (( SECONDS < deadline )); do
+            run=$(timeout 15 gh api "repos/$GITHUB_REPOSITORY/actions/runs/48784926903")
+            jq -e '.head_sha == "c5b5ee118643531ea3389e0fca6be171170ce0de" and
+              .head_branch == "dot/lex-startup-lock-owner" and .run_attempt == 1' <<< "$run" >/dev/null
+            if [[ "$(jq -r '.status' <<< "$run")" == completed ]]; then
+              jq -e '.conclusion == "success"' <<< "$run" >/dev/null
+              echo LEX_EXACT_ROOTLESS_VERIFICATION_GATE_PASSED
+              exit 0
+            fi
+            sleep 25
+          done
+          exit 75
+      - uses: actions/download-artifact@v7
+        with:
+          name: lex-voice-private-worker
+          path: ${{ runner.temp }}/lex-worker
+          run-id: 48729286941
+          github-token: ${{ github.token }}
+      - name: Stage only the isolated worker and verify its synthetic audio
+        env:
+          HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
+          HETZNER_USER: ${{ vars.HETZNER_USER || 'root' }}
+          SSH_KEY: ${{ secrets.HETZNER_SSH_PRIVATE_KEY }}
+          SSH_HOSTS: ${{ secrets.HETZNER_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          artifact="$RUNNER_TEMP/lex-worker"
+          (cd "$artifact"; sha256sum --strict -c lex-worker.tar.gz.sha256)
+          docker load -i "$artifact/lex-worker.tar.gz" >/dev/null
+          script="$GITHUB_WORKSPACE/deploy/hetzner/verify_loaded_lex_worker.py"
+          values=$(python3 "$script" runner)
+          [[ "$values" =~ ^[a-f0-9]{64}\ [a-f0-9]{64}$ ]]
+          umask 077
+          sshdir=$(mktemp -d)
+          trap 'rm -rf -- "$sshdir"' EXIT
+          test -n "$SSH_KEY" && test -n "$SSH_HOSTS"
+          printf '%s\n' "$SSH_KEY" > "$sshdir/id"
+          printf '%s\n' "$SSH_HOSTS" > "$sshdir/known_hosts"
+          unset SSH_KEY SSH_HOSTS
+          timeout 230 ssh -i "$sshdir/id" -T -o BatchMode=yes -o ConnectTimeout=10 \
+            -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" \
+            "$HETZNER_USER@$HETZNER_HOST" \
+            "python3 - $values" < <(cat "$script" "$GITHUB_WORKSPACE/deploy/hetzner/lex_private_worker_plan.py" "$GITHUB_WORKSPACE/deploy/hetzner/lex_stage_live_private_worker.py")

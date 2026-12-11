@@ -9,8 +9,11 @@ import subprocess
 from urllib.parse import urlparse
 CID="d4a35ed1515d380e960d8b9e8f1614b9fb02c6031ac1ea43e8aa3197dd569489"
 REV="2100ef3bff8393406fb67fe429301a804c4467de"
-CANDIDATE="iusentra-openga-"+REV[:12]
-PRESERVED=CANDIDATE+"-preserved-attempt6"
+RELEASE_NAME="iusentra-openga-"+REV[:12]
+CANDIDATE=RELEASE_NAME+"-preserved-attempt6"
+# Keep a unique Docker name and satisfy the stock inventory grammar; image and revision stay original.
+PRESERVED="iusentra-openga-"+CID[:12]
+assert PRESERVED != RELEASE_NAME and re.fullmatch(r"iusentra-openga-[0-9a-f]{12}",PRESERVED)
 ACTIVE="iusentra-openga-e7ae75e4de70"
 def docker(args):
     return subprocess.check_output(["docker",*args],text=True,timeout=12,stderr=subprocess.DEVNULL)
@@ -36,6 +39,8 @@ def inspect_stopped(name):
     labels=item["Config"].get("Labels",{})
     if (item["Id"]!=CID or item["Name"]!="/"+name or item["State"]["Status"]!="exited"
             or item["State"]["Running"] is not False or item["State"].get("Restarting")
+            or item["Config"]["Image"]!="iusentra-openga:"+REV
+            or labels.get("com.docker.compose.project")
             or labels.get("io.iusentra.component")!="openga"
             or labels.get("org.opencontainers.image.revision")!=REV
             or any("openga-search" in (n.get("Aliases") or []) for n in item["NetworkSettings"]["Networks"].values())):
@@ -52,7 +57,7 @@ try:
     except BaseException:
         docker(["rename",CID,CANDIDATE])
         raise
-    print("LEX_STOPPED_OPENGA_CANDIDATE_RENAMED_NOT_DELETED_ACTIVE_UNCHANGED")
+    print("LEX_STOPPED_OPENGA_PRESERVED_STOCK_INVENTORY_NAME_ACTIVE_UNCHANGED")
 except Exception as e:
     print("LEX_OPENGA_RESERVATION_REPAIR_REFUSED",type(e).__name__)
     raise SystemExit(1) from None

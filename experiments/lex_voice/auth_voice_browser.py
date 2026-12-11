@@ -148,23 +148,26 @@ def verify(url, first, second, waves):
         browser.close()
         browser = pw.chromium.launch(executable_path="/usr/bin/chromium",
             args=["--no-sandbox", "--disable-dev-shm-usage"])
-        # Release the active AudioWorklet, renderer and polling requests before
-        # starting the negative account check in the bounded CI container.
-        region.get_by_role("button", name="Termina colloquio").click()
-        expect(status).to_have_text("Microfono spento")
+        print("AUTH_VOICE_UAT allowed login, case, hearing, interruption and PEC clarification", flush=True)
         context.close()
-        other = browser.new_context()
-        other_page = other.new_page()
-        login_case(other, other_page, url, second, enrolled=False)
+        browser.close()
+
+
+def verify_denied(url, second):
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(executable_path="/usr/bin/chromium",
+            args=["--no-sandbox", "--disable-dev-shm-usage", "--renderer-process-limit=3"])
+        context = browser.new_context()
+        assert not context.request.get(url + "/api/assistente/voce/stato", max_redirects=0).ok
+        page = context.new_page()
+        login_case(context, page, url, second, enrolled=False)
         for endpoint in ("/api/assistente/voce/stato?case=" + second["case"],
                          "/api/assistente/voce/assets/turns.mjs"):
-            assert other.request.get(url + endpoint, max_redirects=0).status == 404
-        # The second real login still reaches the case, but is not in this audience.
-        # Wait for the real React case to mount. The voice shell marker alone
-        # is not an entitlement and the app continuously polls revisions.
-        expect(other_page.get_by_text(second["title"], exact=True).first).to_be_visible(timeout=25000)
-        expect(other_page.get_by_role("button", name="Parla con Lex")).to_have_count(0)
-        print("AUTH_VOICE_UAT native login, case, hearing, interruption, PEC clarification, foreign denial; enrolled account only", flush=True)
+            assert context.request.get(url + endpoint, max_redirects=0).status == 404
+        expect(page.get_by_text(second["title"], exact=True).first).to_be_visible(timeout=25000)
+        expect(page.get_by_role("button", name="Parla con Lex")).to_have_count(0)
+        print("AUTH_VOICE_UAT enrolled account only: second native login denied", flush=True)
+        context.close()
         browser.close()
 
 
@@ -229,56 +232,53 @@ def verify_native_capture(url, first, fixture_file, tls_pin):
         browser.close()
 
 
-def main():
+def serve(app, run, *, tls=None):
+    web = make_server("127.0.0.1", 0, app, threaded=True,
+                      request_handler=Silent, ssl_context=tls)
+    thread = Thread(target=web.serve_forever)
+    thread.start()
+    try:
+        run(f"{'https' if tls else 'http'}://127.0.0.1:{web.server_port}")
+    finally:
+        web.shutdown()
+        web.server_close()
+        thread.join(3)
+
+
+def main(mode):
     with TemporaryDirectory(prefix="iusentra-voice-private-") as tmp:
         os.environ["PCT_DATA_ROOT"] = tmp
         os.environ["IUSENTRA_DATA_DIR"] = tmp
-        # Some legacy domains still use relative defaults. Keep relative writes
-        # inside this ephemeral filesystem too; Flask resolves Python, assets
-        # and templates from the actual application module, not this cwd.
         os.chdir(tmp)
+        root = Path(tmp)
+        app, first, second = make_fixtures(root, AudioClient(root / "speech.sock"))
+        if mode == "denied":
+            # A denied request never needs to touch the speech worker.
+            serve(app, lambda url: verify_denied(url, second))
+            return
         speech = Speech()
         waves = {k:base64.b64encode(speech.synth(v, fixture=True)).decode("ascii") for k,v in (
             ("hearing", HEARING_QUESTION), ("pec", PEC_QUESTION))}
-        root = Path(tmp)
-        device_wav = root / "virtual-device-speech.wav"
-        subprocess.run(["ffmpeg","-v","error","-i","pipe:0","-af","adelay=350,apad=pad_dur=1",
-                        "-ac","1","-ar","48000","-acodec","pcm_s16le",str(device_wav)],
-                       input=base64.b64decode(waves["hearing"]),check=True)
         with AudioServer(root / "speech.sock", speech) as daemon:
             worker = Thread(target=daemon.serve_forever)
             worker.start()
-            web = None
-            tls_web = None
             try:
-                app, first, second = make_fixtures(root, AudioClient(root / "speech.sock"))
-                web = make_server("127.0.0.1", 0, app, threaded=True, request_handler=Silent)
-                web_thread = Thread(target=web.serve_forever)
-                web_thread.start()
-                origin = f"http://127.0.0.1:{web.server_port}"
-                verify(origin, first, second, waves)
-                web.shutdown()
-                web.server_close()
-                web_thread.join(3)
-                web = None
-                tls, pin = create_test_tls(root)
-                tls_web = make_server("127.0.0.1", 0, app, threaded=True,
-                                      request_handler=Silent, ssl_context=tls)
-                tls_thread = Thread(target=tls_web.serve_forever)
-                tls_thread.start()
-                verify_native_capture(f"https://127.0.0.1:{tls_web.server_port}", first, device_wav, pin)
+                if mode == "allowed":
+                    serve(app, lambda url: verify(url, first, second, waves))
+                else:
+                    device_wav = root / "virtual-device-speech.wav"
+                    subprocess.run(["ffmpeg","-v","error","-i","pipe:0","-af","adelay=350,apad=pad_dur=1",
+                                    "-ac","1","-ar","48000","-acodec","pcm_s16le",str(device_wav)],
+                                   input=base64.b64decode(waves["hearing"]),check=True)
+                    tls, pin = create_test_tls(root)
+                    serve(app, lambda url: verify_native_capture(url, first, device_wav, pin), tls=tls)
             finally:
-                if tls_web is not None:
-                    tls_web.shutdown()
-                    tls_web.server_close()
-                    tls_thread.join(3)
-                if web is not None:
-                    web.shutdown()
-                    web.server_close()
-                    web_thread.join(3)
                 daemon.shutdown()
                 worker.join(3)
 
-if __name__ == "__main__":
-    main()
 
+if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("mode", choices=("allowed", "denied", "https"))
+    main(parser.parse_args().mode)

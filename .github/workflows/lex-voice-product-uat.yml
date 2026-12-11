@@ -88,9 +88,20 @@ jobs:
       - name: Sign into the private native application and use Parla con Lex
         run: |
           set -euo pipefail
-          # Chromium and the two local speech engines use native threads.
-          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,size=2048m \
-            --cpus 3 --memory 3g --pids-limit 256 --cap-drop ALL --security-opt no-new-privileges \
-            --env HOME=/tmp --env PYTHONDONTWRITEBYTECODE=1 --env PYTHONPATH=/repo:/repo/tests:/app \
-            --mount "type=bind,source=$PWD,target=/repo,readonly" \
-            -w /repo lex-voice-app-uat-auth python /repo/experiments/lex_voice/auth_voice_browser.py
+          for mode in allowed denied https; do
+            echo "::group::Native Lex test: $mode"
+            docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,size=2048m \
+              --cpus 3 --memory 4g --pids-limit 320 --cap-drop ALL --security-opt no-new-privileges \
+              --env HOME=/tmp --env PYTHONDONTWRITEBYTECODE=1 --env PYTHONPATH=/repo:/repo/tests:/app \
+              --env OPENBLAS_NUM_THREADS=1 --env OMP_NUM_THREADS=2 --env MKL_NUM_THREADS=1 \
+              --mount "type=bind,source=$PWD,target=/repo,readonly" \
+              -w /repo lex-voice-app-uat-auth sh -c '
+                rc=0
+                python /repo/experiments/lex_voice/auth_voice_browser.py "$1" || rc=$?
+                for name in pids.events memory.events; do
+                  if test -r "/sys/fs/cgroup/$name"; then cat "/sys/fs/cgroup/$name"; fi
+                done
+                exit "$rc"
+              ' sh "$mode"
+            echo "::endgroup::"
+          done

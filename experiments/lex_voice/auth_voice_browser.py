@@ -106,7 +106,7 @@ def login_case(context, page, url, record, *, enrolled=True):
 
 def verify(url, first, second, waves):
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(executable_path="/usr/bin/chromium",
+        browser = pw.chromium.launch(
             args=["--no-sandbox", "--disable-dev-shm-usage"])
         context = browser.new_context(viewport={"width":390, "height":844}, is_mobile=True, has_touch=True)
         assert not context.request.get(url + "/api/assistente/voce/stato", max_redirects=0).ok
@@ -146,7 +146,7 @@ def verify(url, first, second, waves):
             assert result.status == 404
         # Do not keep two Chromium process trees active under the UAT PID cap.
         browser.close()
-        browser = pw.chromium.launch(executable_path="/usr/bin/chromium",
+        browser = pw.chromium.launch(
             args=["--no-sandbox", "--disable-dev-shm-usage"])
         print("AUTH_VOICE_UAT allowed login, case, hearing, interruption and PEC clarification", flush=True)
         context.close()
@@ -155,7 +155,7 @@ def verify(url, first, second, waves):
 
 def verify_denied(url, second):
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(executable_path="/usr/bin/chromium",
+        browser = pw.chromium.launch(
             args=["--no-sandbox", "--disable-dev-shm-usage", "--renderer-process-limit=3"])
         context = browser.new_context()
         assert not context.request.get(url + "/api/assistente/voce/stato", max_redirects=0).ok
@@ -201,7 +201,7 @@ def create_test_tls(root):
 def verify_native_capture(url, first, fixture_file, tls_pin):
     """Use Chromium's actual getUserMedia over TLS with fake capture hardware."""
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(executable_path="/usr/bin/chromium", args=[
+        browser = pw.chromium.launch( args=[
             "--no-sandbox", "--disable-dev-shm-usage", "--use-fake-device-for-media-stream",
             f"--use-file-for-fake-audio-capture={fixture_file}%noloop",
             f"--ignore-certificate-errors-spki-list={tls_pin}",

@@ -81,19 +81,23 @@ jobs:
           FROM lex-voice-app-uat
           USER root
           COPY iusentra-requirements.txt /tmp/iusentra-requirements.txt
-          RUN pip install --no-cache-dir -r /tmp/iusentra-requirements.txt 'pytest>=8,<9'
+          ENV PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+          RUN pip install --no-cache-dir -r /tmp/iusentra-requirements.txt 'pytest>=8,<9' \
+              && python -m playwright install chromium --only-shell \
+              && chmod -R a+rX /ms-playwright
           USER 26518:26518
           DOCKER
 
       - name: Sign into the private native application and use Parla con Lex
         run: |
           set -euo pipefail
+          failed=0
           for mode in allowed denied https; do
             echo "::group::Native Lex test: $mode"
             docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,size=2048m \
               --cpus 3 --memory 4g --pids-limit 320 --cap-drop ALL --security-opt no-new-privileges \
               --env HOME=/tmp --env PYTHONDONTWRITEBYTECODE=1 --env PYTHONPATH=/repo:/repo/tests:/app \
-              --env OPENBLAS_NUM_THREADS=1 --env OMP_NUM_THREADS=2 --env MKL_NUM_THREADS=1 \
+              --env OPENBLAS_NUM_THREADS=1 --env OMP_NUM_THREADS=2 --env MKL_NUM_THREADS=1 --env DEBUG=pw:browser \
               --mount "type=bind,source=$PWD,target=/repo,readonly" \
               -w /repo lex-voice-app-uat-auth sh -c '
                 rc=0
@@ -102,6 +106,7 @@ jobs:
                   if test -r "/sys/fs/cgroup/$name"; then cat "/sys/fs/cgroup/$name"; fi
                 done
                 exit "$rc"
-              ' sh "$mode"
+              ' sh "$mode" || failed=1
             echo "::endgroup::"
           done
+          exit "$failed"

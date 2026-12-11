@@ -144,13 +144,9 @@ def verify(url, first, second, waves):
         for unrelated in (second["case"], "FASCICOLO-UAT-INESISTENTE"):
             result = context.request.get(url + "/api/assistente/voce/stato", params={"case":unrelated})
             assert result.status == 404
-        # Do not keep two Chromium process trees active under the UAT PID cap.
-        browser.close()
-        browser = pw.chromium.launch(
-            args=["--no-sandbox", "--disable-dev-shm-usage"])
-        print("AUTH_VOICE_UAT allowed login, case, hearing, interruption and PEC clarification", flush=True)
         context.close()
         browser.close()
+        print("AUTH_VOICE_UAT allowed login, case, hearing, interruption and PEC clarification", flush=True)
 
 
 def verify_denied(url, second):
@@ -201,7 +197,8 @@ def create_test_tls(root):
 def verify_native_capture(url, first, fixture_file, tls_pin):
     """Use Chromium's actual getUserMedia over TLS with fake capture hardware."""
     with sync_playwright() as pw:
-        browser = pw.chromium.launch( args=[
+        # The reduced headless shell does not implement native microphone grants.
+        browser = pw.chromium.launch(executable_path="/usr/bin/chromium", args=[
             "--no-sandbox", "--disable-dev-shm-usage", "--use-fake-device-for-media-stream",
             f"--use-file-for-fake-audio-capture={fixture_file}%noloop",
             f"--ignore-certificate-errors-spki-list={tls_pin}",

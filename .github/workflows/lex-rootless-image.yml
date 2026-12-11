@@ -13,13 +13,17 @@ jobs:
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
-          sparse-checkout: deploy/hetzner/check_lex_rootless_image.sh
+          sparse-checkout: |
+            deploy/hetzner/check_lex_rootless_image.sh
+            deploy/hetzner/verify_lex_gunicorn.py
+            deploy/hetzner/seed_lex_rootless_fixture.py
+            deploy/hetzner/check_authenticated_lex_fixture.py
           sparse-checkout-cone-mode: false
           persist-credentials: false
           path: staging
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
-          ref: ad0649294e74cb3e6b46885577d574464cd7151a
+          ref: a14449054b3de2de6140e100be7d57556b620afb
           persist-credentials: false
           path: candidate
       - name: Build and verify the production image on clean synthetic storage

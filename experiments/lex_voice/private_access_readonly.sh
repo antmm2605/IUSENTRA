@@ -106,7 +106,15 @@ if fallback=$(timeout 8 docker logs --since "$started" "$app" 2>&1 | awk '
         hit=$?
         set -e
         case "$hit" in
-          0) echo 'APP_FALLBACK_LITERAL_SOURCE reference-found' ;;
+          0)
+            echo 'APP_FALLBACK_LITERAL_SOURCE reference-found'
+            # Only relative, tracked source filenames (already public); never print matching contents.
+            (
+              timeout 8 git -C /opt/iusentra/repo grep -l -I -F -e "$fallback" -e "\"${fallback##*/}\"" HEAD -- docker deploy pct web lex 2>/dev/null || true
+            ) | awk '/^HEAD:(docker|deploy|pct|web|lex)\/[A-Za-z0-9_.\/-]+\.(py|sh|yml|yaml|toml|json)$/ && count++ < 10 {
+              sub(/^HEAD:/, ""); print "APP_FALLBACK_PUBLIC_CODE_FILE", $0
+            }'
+            ;;
           1) echo 'APP_FALLBACK_LITERAL_SOURCE none-observed' ;;
           *) echo 'APP_FALLBACK_LITERAL_SOURCE unavailable' ;;
         esac

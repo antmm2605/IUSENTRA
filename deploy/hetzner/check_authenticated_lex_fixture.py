@@ -1,11 +1,10 @@
-"""Exercise the actual isolated Gunicorn login and check committed SQLite state."""
-import contextlib
+"""Exercise the actual isolated Gunicorn login and check its on-disk tenant auth write."""
+from datetime import datetime
 from html.parser import HTMLParser
 import http.cookiejar
 import json
 import os
 from pathlib import Path
-import sqlite3
 import urllib.request
 
 
@@ -27,8 +26,22 @@ class ShellMeta(HTMLParser):
             self.shell = True
 
 
+def fixture_last_login(path):
+    users = json.loads(path.read_text(encoding="utf-8"))
+    matches = [u for u in users.values() if u.get("username") == "lex-qa-owner"]
+    assert len(matches) == 1, "Expected exactly one synthetic owner"
+    assert matches[0].get("tenant_slug") == "lex-rootless-qa"
+    return matches[0].get("ultimo_accesso")
+
+
 assert (os.geteuid(), os.getegid()) == (100, 101)
 assert os.environ["IUSENTRA_ROOTLESS_QA_FIXTURE"] == "1"
+# The native tenant login intentionally passes include_studio_db=False in
+# auth_runtime: it atomically replaces the tenant JSON snapshot.
+auth_manifest = Path("/data/.lex-rootless-fixture-auth")
+auth_path = Path(auth_manifest.read_text(encoding="utf-8")).resolve(strict=True)
+assert auth_path.is_relative_to(Path("/data/tenants"))
+assert not fixture_last_login(auth_path), "Synthetic auth fixture is not fresh"
 origin = "http://127.0.0.1:8080"
 jar = http.cookiejar.CookieJar()
 client = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
@@ -51,9 +64,7 @@ with client.open(origin + "/lex-operativo", timeout=12) as response:
     assert protected_shell.shell, "Expected authenticated React shell"
     assert not protected_shell.private_demo, "Private demo unexpectedly enabled for fixture"
 print("LEX_ROOTLESS_NATIVE_FIXTURE_LOGIN_OK")
-path = Path(Path("/data/.lex-rootless-fixture-db").read_text(encoding="utf-8")).resolve(strict=True)
-assert path.is_relative_to(Path("/data/tenants"))
-with contextlib.closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True, timeout=5)) as db:
-    when = db.execute("SELECT ultimo_accesso FROM utenti WHERE username=?", ("lex-qa-owner",)).fetchone()
-assert when and when[0], "Login timestamp not persisted to fixture SQLite"
-print("LEX_ROOTLESS_NATIVE_FIXTURE_LOGIN_AND_COMMITTED_DB_WRITE_OK")
+when = fixture_last_login(auth_path)
+assert when, "Login timestamp not persisted to fixture tenant auth JSON"
+datetime.fromisoformat(when)
+print("LEX_ROOTLESS_NATIVE_FIXTURE_LOGIN_AND_COMMITTED_AUTH_JSON_WRITE_OK")

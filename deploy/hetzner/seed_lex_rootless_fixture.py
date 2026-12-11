@@ -31,6 +31,6 @@ auth = GestioneUtenti(db_path=paths["AUTH_DB"], audit_path=paths["AUDIT_DB"],
 user = auth.crea(username="lex-qa-owner", password=pwd, ruolo=RuoloUtente.AMMINISTRATORE,
                  tenant_slug=studio.slug, must_change_password=False)
 assert not user.ultimo_accesso
-resolved = Path(paths["STUDIO_DB"]).resolve(strict=True)
+resolved = Path(paths["AUTH_DB"]).resolve(strict=True)
 assert resolved.is_relative_to(base / "tenants")
-(base / ".lex-rootless-fixture-db").write_text(str(resolved), encoding="utf-8")
+(base / ".lex-rootless-fixture-auth").write_text(str(resolved), encoding="utf-8")

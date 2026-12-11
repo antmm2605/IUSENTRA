@@ -100,6 +100,14 @@ def consulta_trascrizione_voce(
     """Map two read-only requests without accepting a case/notification from audio."""
     if not isinstance(transcript, str) or not 1 <= len(transcript) <= 480:
         return VoiceAnswer("Non ho capito bene. Puoi ripetere?", status="clarify")
+    return consulta_voce(intent=classify_voice_intent(transcript), selected_case=selected_case,
+                         selected_presidio=selected_presidio)
+
+
+def classify_voice_intent(transcript: str) -> str:
+    """Recognize only the pilot intents; this does not read any record."""
+    if not isinstance(transcript, str) or not 1 <= len(transcript) <= 480:
+        return "voice_incomplete"
     question = re.sub(r"[.!?,;:…]+", " ", transcript.casefold()).strip()
     question = " ".join(question.split())
     for _ in range(3):
@@ -117,7 +125,7 @@ def consulta_trascrizione_voce(
         intent = "voice_incomplete"
     else:
         intent = "voice_unsupported"
-    return consulta_voce(intent=intent, selected_case=selected_case, selected_presidio=selected_presidio)
+    return intent
 
 
 def _now_rome() -> datetime:

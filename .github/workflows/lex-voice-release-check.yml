@@ -1,0 +1,22 @@
+name: Lex voice - gated release checks
+on:
+  push:
+    branches: [dot/lex-voice-release-gate]
+permissions:
+  contents: read
+jobs:
+  release-gate:
+    if: github.repository == 'antmm2605/IUSENTRA'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Check the dormant gateway and shared turn state
+        env:
+          PYTHONPATH: .
+        run: |
+          python3 -m venv "$RUNNER_TEMP/lex-release"
+          "$RUNNER_TEMP/lex-release/bin/pip" install Flask==3.1.2 redis==6.4.0 'fakeredis[lua]==2.41.0' lupa==2.8
+          "$RUNNER_TEMP/lex-release/bin/python" -m unittest discover -s tests -p 'test_voice_demo_*.py' -v

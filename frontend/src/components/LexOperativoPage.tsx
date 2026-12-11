@@ -1,4 +1,5 @@
 import { beginActivity } from '../ui/activity'
+import { LexVoicePilot } from '../features/lex/LexVoicePilot'
 import { useEffect, useRef, useState } from 'react'
 import { useOperationalRefresh } from '../hooks/useOperationalRefresh'
 import { CalendarClock, FolderOpen, Gavel, RefreshCw, Send } from 'lucide-react'
@@ -111,6 +112,7 @@ export function LexOperativoPage() {
         </>
       }
     >
+      <LexVoicePilot caseId="demo-lex-voce" demo />
       {refreshing ? <p role="status">Aggiornamento dei dati in corso. I filtri restano conservati.</p> : null}
       {loading ? <LoadingState title="Lettura in corso" message="Lex legge fascicoli, udienze, telematico e scadenze dello studio." /> : null}
       {error ? <div role="alert">{error}<Button type="button" tone="neutral" onClick={() => { void refresh() }}>Riprova aggiornamento</Button></div> : null}

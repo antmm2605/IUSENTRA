@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
-import { preparaColloquio, vozUatEnabled } from './voicePilot'
+import { preparaColloquio, voceDemoEnabled, voiceDemoBase, voiceUatBase, vozUatEnabled, type VoiceBase } from './voicePilot'
 
-function Colloquio({caseId}: {caseId: string}) {
+function Colloquio({caseId, base}: {caseId: string; base: VoiceBase}) {
   const [status, setStatus] = useState('Microfono spento')
   const [reply, setReply] = useState('')
   const [phase, setPhase] = useState<'idle'|'opening'|'listening'>('idle')
@@ -29,7 +29,7 @@ function Colloquio({caseId}: {caseId: string}) {
       setReply('')
       return
     }
-    const next = preparaColloquio(caseId, {status:setStatus,answer:setReply})
+    const next = preparaColloquio(caseId, {status:setStatus,answer:setReply}, base)
     controller.current = next
     setPhase('opening')
     setStatus('Apro il microfono…')
@@ -40,6 +40,7 @@ function Colloquio({caseId}: {caseId: string}) {
   }
 
   return <section aria-label="Colloquio vocale di prova">
+    {base === voiceDemoBase ? <p>Prova riservata con un fascicolo dimostrativo. Puoi chiedere dell’udienza o della PEC.</p> : null}
     <button type="button" className="iu-button iu-button--secondary" onClick={() => { void toggle() }}>
       {phase === 'idle' ? 'Parla con Lex' : 'Termina colloquio'}
     </button>
@@ -48,13 +49,14 @@ function Colloquio({caseId}: {caseId: string}) {
   </section>
 }
 
-export function LexVoicePilot({caseId}: {caseId: string}) {
+export function LexVoicePilot({caseId, demo = false}: {caseId: string; demo?: boolean}) {
+  const base = demo ? voiceDemoBase : voiceUatBase
   const [availableCase, setAvailableCase] = useState('')
   useEffect(() => {
     setAvailableCase('')
-    if (!caseId || !vozUatEnabled()) return
+    if (!caseId || !(demo ? voceDemoEnabled() : vozUatEnabled())) return
     const attempt = new AbortController()
-    void fetch('/api/assistente/voce/stato?case=' + encodeURIComponent(caseId), {
+    void fetch(base + '/stato?case=' + encodeURIComponent(caseId), {
       cache: 'no-store', credentials: 'same-origin', signal: attempt.signal
     }).then(async (response) => {
       if (!response.ok) return
@@ -62,6 +64,6 @@ export function LexVoicePilot({caseId}: {caseId: string}) {
       if (!attempt.signal.aborted && result?.available === true) setAvailableCase(caseId)
     }).catch(() => {})
     return () => attempt.abort()
-  }, [caseId])
-  return caseId && availableCase === caseId ? <Colloquio key={caseId} caseId={caseId}/> : null
+  }, [base, caseId, demo])
+  return caseId && availableCase === caseId ? <Colloquio key={caseId} caseId={caseId} base={base}/> : null
 }

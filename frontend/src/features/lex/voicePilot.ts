@@ -1,7 +1,13 @@
 import { csrfHeader } from '../../api/csrf'
 
-const base = '/api/assistente/voce'
-const modulesUrl = base + '/assets/turns.mjs'
+export const voiceUatBase = '/api/assistente/voce'
+export const voiceDemoBase = '/api/assistente/voce-demo'
+export type VoiceBase = typeof voiceUatBase | typeof voiceDemoBase
+
+export function voceDemoEnabled(): boolean {
+  return typeof document !== 'undefined' &&
+    document.querySelector('meta[name="iusentra-lex-voice-demo"]')?.getAttribute('content') === '1'
+}
 
 type Reply = { text: string; audio: string }
 type Turns = {
@@ -28,7 +34,9 @@ export function vozUatEnabled(): boolean {
 export function preparaColloquio(
   caseId: string,
   report: { status(s: string): void; answer(s: string): void },
+  base: VoiceBase = voiceUatBase,
 ) {
+  const modulesUrl = base + '/assets/turns.mjs'
   const life = new AbortController()
   let stream: MediaStream | undefined
   let context: AudioContext | undefined

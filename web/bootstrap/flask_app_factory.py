@@ -77,4 +77,8 @@ def create_flask_app(config: dict[str, Any] | None = None) -> tuple[Flask, dict[
             LEX_VOICE_UAT_WORKERS=cfg.get("LEX_VOICE_UAT_WORKERS"),
         )
         register_voice_pilot_routes(app, worker=cfg.get("LEX_VOICE_UAT_WORKER"))
+    if not app.testing and os.getenv("IUSENTRA_LEX_PRIVATE_DEMO") == "1":
+        from lex.voice_demo_routes import register_voice_demo_from_env
+
+        register_voice_demo_from_env(app)
     return app, cfg

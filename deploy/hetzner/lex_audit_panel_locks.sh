@@ -3,15 +3,40 @@ set -euo pipefail
 app=$(docker ps --filter label=com.docker.compose.project=iusentra --filter label=com.docker.compose.service=app -q)
 [[ "$app" =~ ^[a-f0-9]{12,64}$ ]]
 [[ "$(docker inspect -f '{{.State.Health.Status}}' "$app")" == healthy ]]
-docker exec -i --user 100:101 "$app" python - <<'PY'
+docker exec -i --user 0:0 "$app" python - <<'PY'
 import os
+import json
+import re
 import stat
 from pathlib import Path
-assert (os.geteuid(), os.getegid()) == (100, 101)
 base = Path('/data')
 if base.resolve(strict=True) != base:
     raise SystemExit('unexpected-data-root')
 studios = ['collaudo-replica', 'antonella-mammola', 'studio-legale-giuseppe-montagnese']
+registry = base/'tenants.json'
+info = registry.lstat()
+if registry.resolve(strict=True) != registry or not stat.S_ISREG(info.st_mode) or info.st_size > 4_000_000:
+    raise SystemExit('unexpected-tenant-registry')
+with registry.open('r', encoding='utf-8') as f:
+    rows = json.load(f)
+selected = {slug for slug,row in rows.items() if row.get('stato') != 'SOSPESO'}
+if selected != set(studios):
+    raise SystemExit('unexpected-release-studio-set')
+storage = {}
+for studio in studios:
+    row = rows[studio]
+    key = row.get('storage_key') or (row.get('config') or {}).get('directory_dati') or studio
+    if not isinstance(key, str):
+        raise SystemExit('unexpected-storage-key')
+    path = base/'tenants'/key if re.fullmatch(r'[A-Za-z0-9_-]{1,120}',key) else Path(key)
+    if path.parent != base/'tenants' or path.resolve(strict=True) != path or not path.is_dir() or path in storage.values():
+        raise SystemExit('unexpected-storage-root')
+    storage[studio] = path
+del rows
+os.setgroups([])
+os.setgid(101)
+os.setuid(100)
+assert (os.geteuid(), os.getegid()) == (100, 101)
 paths = [('core', 'studio.db'), ('letture', 'intelligence/registro_letture.db'),
          ('pec', 'email/pec_audit.sqlite')]
 def meta(p, label):
@@ -33,7 +58,7 @@ def meta(p, label):
     return f or (d and os.access(p, os.X_OK))
 for i, studio in enumerate(studios, 1):
     for kind, fragment in paths:
-        db = base/'tenants'/studio/fragment
+        db = storage[studio]/fragment
         label = f'studio-{i}/{kind}'
         if meta(db.parent, label+'/parent') and meta(db, label+'/db'):
             meta(db.with_name(db.name+'.pannelli-pronti.lock'), label+'/lock')
@@ -44,6 +69,6 @@ for i, studio in enumerate(studios, 1):
             if meta(study, f'{folder}/studio-{i}') and folder.startswith('receipt'):
                 for suffix in ('letture','pec'):
                     meta(study/suffix, f'{folder}/studio-{i}/{suffix}')
-print('LEX_PANEL_AND_RECEIPT_EXACT_METADATA_ONLY_DONE', flush=True)
+print('LEX_PANEL_AUTHORITATIVE_STORAGE_METADATA_ONLY_DONE', flush=True)
 PY
 [[ "$(docker inspect -f '{{.State.Health.Status}}' "$app")" == healthy ]]

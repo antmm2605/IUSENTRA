@@ -1,4 +1,4 @@
-"""Read the Portainer pilot control from the existing read-only host bind."""
+"""Read the Portainer pilot control from two dedicated read-only binds."""
 
 from __future__ import annotations
 
@@ -6,7 +6,7 @@ import os
 from pathlib import Path
 import stat
 
-HOST_DEMO_ROOT = Path("/host/opt/iusentra/lex-voice-private")
+HOST_DEMO_ROOT = Path("/run/iusentra-lex-voice-private")
 ENROLLMENT_FILE = HOST_DEMO_ROOT / "control" / "enrollment.json"
 WORKER_SOCKET = HOST_DEMO_ROOT / "socket" / "speech.sock"
 

@@ -4,6 +4,19 @@ services:
   app:
     build: !reset null
     pull_policy: never
+    volumes:
+      - type: bind
+        source: /opt/iusentra/lex-voice-private/control
+        target: /run/iusentra-lex-voice-private/control
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: /opt/iusentra/lex-voice-private/socket
+        target: /run/iusentra-lex-voice-private/socket
+        read_only: true
+        bind:
+          create_host_path: false
   scheduler-worker:
     build: !reset null
     pull_policy: never

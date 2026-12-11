@@ -481,6 +481,7 @@ if [ "${IUSENTRA_DEPLOY_DRIVER:-compose}" = "portainer" ]; then
   prepare_scadenziario_before_start incassi
   prepare_template_catalog_before_start
   prepare_tracking_proposals_before_start
+  python3 deploy/hetzner/prepare_lex_private_mounts.py
   python3 deploy/hetzner/portainer_deploy.py
 else
   RELEASE_SHA="$(git rev-parse HEAD)"

@@ -541,6 +541,64 @@ try:
             counters["read-only-required" if required else "read-only-not-declared"] += 1
         else:
             counters["read-write-required" if required else "read-write-not-declared"] += 1
+    # Deduplicate the nearest real filesystem barriers: many missing paths may share one denominator.
+    # Report only ordinary runtime role categories, never any path, file data or tenant name.
+    barriers = {}
+    def category(path):
+        rel = path.relative_to(root).parts
+        name = rel[0] if rel else ""
+        if name == "tenants":
+            tenant_area = rel[2] if len(rel) > 2 else ""
+            if tenant_area in {"auth", "config", "search", "studio.db", "studio_data"}:
+                return "tenant-runtime"
+            if tenant_area in {"fascicoli", "clienti", "soggetti", "portale", "email",
+                               "notifiche", "fatturazione", "telematico", "agenda", "scadenziario",
+                               "messaggi", "notifications", "preventivi", "pagamenti", "penale"}:
+                return "tenant-business"
+            return "tenant-other"
+        if name in {"auth", "config", "search", "system", ".startup-locks", "tenants.json"}:
+            return "central-runtime"
+        if name in {"backup", "normativa", "fonti_ufficiali"}:
+            return "central-source-or-backup"
+        return "central-other"
+
+    for requested in blocked:
+        existing = requested
+        missing = False
+        while not existing.exists() and existing != root:
+            missing = True
+            existing = existing.parent
+        try:
+            st = existing.lstat()
+            owner = "root" if st.st_uid == 0 else "app" if st.st_uid == uid else "other"
+            perm = "%03o" % stat.S_IMODE(st.st_mode)
+            mount_mode = "ro" if os.statvfs(existing).f_flag & os.ST_RDONLY else "rw"
+            if missing:
+                barriers[existing] = (category(existing), "missing-under", owner, perm, mount_mode)
+            elif stat.S_ISDIR(st.st_mode):
+                barriers[existing] = (category(existing), "directory", owner, perm, mount_mode)
+            elif not os.access(existing.parent, os.W_OK | os.X_OK):
+                par = existing.parent
+                pst = par.lstat()
+                powner = "root" if pst.st_uid == 0 else "app" if pst.st_uid == uid else "other"
+                barriers[par] = (category(par), "parent", powner, "%03o" % stat.S_IMODE(pst.st_mode), mount_mode)
+            else:
+                barriers[existing] = (category(existing), "file", owner, perm, mount_mode)
+        except OSError:
+            barriers[existing] = (category(existing), "inaccessible", "unknown", "unknown", "unknown")
+    print("APP_CONTRACT_BARRIERS", len(barriers))
+    for labels, count in sorted(Counter(barriers.values()).items()):
+        print("APP_CONTRACT_BARRIER_CLASS", *labels, count)
+    for path in candidates:
+        if writable(path, True) or not any(p.is_relative_to(path) for p in declared):
+            continue
+        rel = path.relative_to(root).parts
+        name = rel[0] if len(rel) == 1 else ""
+        if name in {"auth", "config", "search", "system", ".startup-locks", "backup", "tenants", "normativa", "fonti_ufficiali"}:
+            print("APP_DECLARED_STARTUP_ROOT", name)
+        else:
+            print("APP_DECLARED_STARTUP_ROOT", "other")
+
     print("APP_WRITE_CONTRACT", f"declared={len(declared)} blocked={len(blocked)}")
     for kind in ("read-write-required", "read-write-not-declared", "read-only-required", "read-only-not-declared"):
         print("APP_ENTRYPOINT_PERM_CLASS", kind, counters[kind])

@@ -4,7 +4,7 @@ set -euo pipefail
 export LC_ALL=C
 exec 9</opt/iusentra/deploy.lock
 flock -sn 9 || { echo LEX_LIVE_DEPLOY_LOCK_BUSY; exit 75; }
-revision=a14449054b3de2de6140e100be7d57556b620afb
+revision=2100ef3bff8393406fb67fe429301a804c4467de
 mapfile -t ids < <(docker ps -q --filter label=com.docker.compose.project=iusentra --filter label=com.docker.compose.service=app)
 [[ "${#ids[@]}" == 1 ]] || { echo LEX_LIVE_NO_UNIQUE_APP; exit 1; }
 app=${ids[0]}

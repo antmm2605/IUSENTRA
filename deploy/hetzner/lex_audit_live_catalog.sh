@@ -5,112 +5,67 @@ app=$(docker ps --filter label=com.docker.compose.project=iusentra --filter labe
 [[ "$app" =~ ^[a-f0-9]{12,64}$ ]]
 [[ "$(docker inspect -f '{{.State.Health.Status}}' "$app")" == healthy ]]
 [[ "$(docker inspect -f '{{.Config.Image}}' "$app")" == "iusentra-app:$version" ]]
-[[ "$(docker image inspect -f '{{index .Config.Labels "org.opencontainers.image.revision"}}' "iusentra-app:$version")" == "$version" ]]
 [[ "$(docker inspect -f '{{.Config.User}}' "$app")" == "100:101" ]]
-docker exec -i "$app" python - <<'PY'
-import os
-import stat
+python3 - "$app" <<'PY'
+import os,json,re,stat,subprocess,sys
 from pathlib import Path
-assert (os.geteuid(), os.getegid()) == (100,101)
+app=sys.argv[1]
+src=r'''
+import json,os
+from pathlib import Path
 from lex.retrieval.normativa_catalog import library_path
-general=Path(os.environ.get("PCT_NORMATTIVA_DB") or "/data/normativa/normattiva.sqlite")
-def check(path,label,require_file=False):
-    try:
-        s=path.lstat()
-        if path.resolve(strict=True)!=path or not path.is_relative_to(Path("/data")):
-            print(label,'outside-canonical-or-link')
-            return
-        d,f=stat.S_ISDIR(s.st_mode),stat.S_ISREG(s.st_mode)
-        opened=False
-        if f and require_file:
-            try:
-                fd=os.open(path,os.O_RDONLY|os.O_NOFOLLOW|os.O_NONBLOCK)
-                opened=(os.fstat(fd).st_ino==s.st_ino)
-                os.close(fd)
-            except PermissionError:
-                pass
-        print(label,'dir' if d else 'file' if f else 'unexpected','uid',s.st_uid,'gid',s.st_gid,
-              'mode',oct(stat.S_IMODE(s.st_mode)),'nlink',s.st_nlink if f else '-',
-              'readable',os.access(path,os.R_OK),'write',os.access(path,os.W_OK),
-              'traverse',d and os.access(path,os.X_OK),'open',opened)
-    except FileNotFoundError:
-        print(label,'absent')
-    except PermissionError:
-        print(label,'not-traversable')
-for label,db in (("normattiva",general),("biblioteca",library_path(general))):
-    if not db.is_absolute() or not db.is_relative_to(Path("/data")):
-        print(label,'unexpected-config-path')
-        continue
-    print(label,'canonical-default',db in (Path("/data/normativa/normattiva.sqlite"),Path("/data/normativa/codici_leggi.sqlite")))
-    check(db.parent,label+"/parent")
-    for ending in ("","-wal","-shm"):
-        check(db.with_name(db.name+ending),label+(ending or "/db"),True)
-import sqlite3
-import time
-from urllib.parse import quote
-
-def sqlite_identity(path,label):
-    path = path.resolve(strict=True)
-    if not path.is_relative_to(Path("/data")) or not path.is_file():
-        raise ValueError("unexpected-public-catalog-path")
-    fd = os.open(path, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK)
-    try:
-        info = os.fstat(fd)
-        head = os.read(fd, 100)
-    finally:
-        os.close(fd)
-    if not stat.S_ISREG(info.st_mode) or info.st_nlink != 1 or head[:16] != b"SQLite format 3\x00":
-        raise ValueError("invalid-database-header")
-    print("LEX_SQLITE_MAIN_HEADER", label, "version_write_read",head[18],head[19],
-          "mtime",int(info.st_mtime),"ctime",int(info.st_ctime))
-    sidecars=[path.with_name(path.name+ext) for ext in ("-wal","-shm","-journal")]
-    if not any(os.access(p,os.W_OK) for p in (path.parent,path,*sidecars)):
+assert (os.geteuid(),os.getegid())==(100,101)
+g=Path(os.environ.get("PCT_NORMATTIVA_DB") or "/data/normativa/normattiva.sqlite").resolve(strict=True)
+b=library_path(g).resolve(strict=True)
+out={"normattiva":str(g),"library":str(b),"library_explicit":bool(os.getenv("PCT_CODICI_LEGGI_DB")),
+"library_vector_explicit":bool(os.getenv("LEX_CODICI_LEGGI_VETTORI_DIR") or os.getenv("LEX_BIBLIOTECA_VETTORI_DIR"))}
+print(json.dumps(out))
+'''
+def command(*args,input=None):
+    return subprocess.check_output(args,input=input,text=True,timeout=14)
+runtime=json.loads(command("docker","exec","-i",app,"python","-",input=src))
+meta=json.loads(command("docker","inspect",app))[0]
+links={}
+for label in ("normattiva","library"):
+    p=Path(runtime[label])
+    if not p.is_relative_to(Path("/data")) or not re.fullmatch(r"[a-zA-Z0-9_.\-/]+",str(p)):
+        raise ValueError("unexpected-catalogue-runtime-path")
+    mount=max((m for m in meta["Mounts"] if p.is_relative_to(Path(m["Destination"]))),key=lambda m:len(m["Destination"]))
+    if mount["Type"]!="bind":
+        raise ValueError("unexpected-catalogue-mount")
+    host=Path(mount["Source"])/p.relative_to(Path(mount["Destination"]))
+    if host.resolve(strict=True)!=host or not host.is_relative_to(Path("/opt/iusentra")):
+        raise ValueError("unexpected-catalogue-host-path")
+    facts=[]
+    for suffix in ("","-wal","-shm"):
+        f=Path(str(host)+suffix)
         try:
-            with __import__("contextlib").closing(sqlite3.connect(path.as_uri()+"?mode=ro",uri=True,timeout=2)) as conn:
-                conn.execute("PRAGMA cache_size=-32768")
-                conn.execute("SELECT id FROM normative_documents LIMIT 1").fetchone()
-            print("LEX_SQLITE_EXACT_READ",label,"ok")
-        except sqlite3.Error as exc:
-            print("LEX_SQLITE_EXACT_READ",label,getattr(exc,"sqlite_errorname","SQLITE_ERROR"))
-    else:
-        print("LEX_SQLITE_EXACT_READ",label,"unexpected-write-access-not-probed")
-    if label!="biblioteca":
-        return
-    matches={key:0 for key in ("same-directory","backup-root","normativa-backups")}
-    uncertain={key:False for key in matches}
-    target=tuple(path.name+ext for ext in ("-wal","-shm"))
-    deadline=time.monotonic()+8
-    for cat,directory,maxdepth,allowbase in [
-        ("same-directory",path.parent,0,False),
-        ("backup-root",Path("/opt/iusentra/backups"),4,True),
-        ("normativa-backups",Path("/data/normativa/backups"),2,True)]:
-        queue=[(directory,0)]; examined=0
-        while queue:
-            if time.monotonic()>deadline or examined>2500:
-                uncertain[cat]=True
-                break
-            current,depth=queue.pop()
+            s=f.lstat()
+        except FileNotFoundError:
+            facts.append([suffix,"absent"])
+            continue
+        if not stat.S_ISREG(s.st_mode) or s.st_nlink!=1:
+            raise ValueError("unexpected-catalogue-object")
+        facts.append([suffix,s.st_size,s.st_uid,s.st_gid,s.st_ino,s.st_mtime_ns,s.st_ctime_ns])
+        links[str(f)]=(label,suffix)
+    fs=os.statvfs(host.parent)
+    print("LEX_CATALOG_PUBLIC_PREFLIGHT",label,str(p),str(host),"bytes_free",fs.f_bavail*fs.f_frsize,"facts",json.dumps(facts))
+holds={}
+for proc in Path("/proc").iterdir():
+    if not proc.name.isdecimal(): continue
+    try:
+        uid=proc.stat().st_uid
+        for fd in (proc/"fd").iterdir():
             try:
-                if current.is_symlink(): continue
-                with os.scandir(current) as walk:
-                    for entry in walk:
-                        examined+=1
-                        if time.monotonic()>deadline or examined>2500:
-                            uncertain[cat]=True
-                            break
-                        if entry.is_file(follow_symlinks=False) and any(
-                            (allowbase and entry.name==stem) or entry.name.startswith(stem+".") or entry.name.startswith(stem+"-")
-                            for stem in target):
-                            matches[cat]+=1
-                        elif depth<maxdepth and entry.is_dir(follow_symlinks=False):
-                            queue.append((Path(entry.path),depth+1))
-            except FileNotFoundError:
-                if depth!=0: uncertain[cat]=True
-            except PermissionError:
-                uncertain[cat]=True
-        print("LEX_SQLITE_SIDECAR_SEARCH",cat,"matches",matches[cat],"coverage_partial",uncertain[cat])
-for label,db in (("normattiva",general),("biblioteca",library_path(general))):
-    sqlite_identity(db,label)
-print('LEX_PUBLIC_CATALOG_SIDECAR_TRACE_COMPLETE_NO_WRITES',flush=True)
+                link=os.readlink(fd)
+                if link not in links: continue
+                packed=(proc/"fdinfo"/fd.name).read_text().splitlines()
+                flag=next(l.split()[1] for l in packed if l.startswith("flags:"))
+                key=(*links[link],uid,int(flag,8)&os.O_ACCMODE)
+                holds[str(key)]=holds.get(str(key),0)+1
+            except (FileNotFoundError,PermissionError,StopIteration,ProcessLookupError): continue
+    except (FileNotFoundError,PermissionError,ProcessLookupError): continue
+print("LEX_CATALOG_PUBLIC_HOLDERS_SNAPSHOT",json.dumps(holds))
+print("LEX_CATALOG_PUBLIC_LIBRARY_OVERRIDES",runtime["library_explicit"],runtime["library_vector_explicit"])
+print("LEX_CATALOG_PUBLIC_PREFLIGHT_COMPLETE_NO_WRITES")
 PY
-[[ "$(docker inspect -f '{{.State.Health.Status}}' "$app")" == healthy ]]

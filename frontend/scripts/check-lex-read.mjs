@@ -50,12 +50,32 @@ try {
     }
     await open.click()
     await page.locator('input').fill('Scadenze')
-    await page.getByText('Chiedi').click()
+    await page.getByRole('button', {name:'Chiedi',exact:true}).click()
     await page.getByText(/Posso solo leggere/).waitFor()
     assert.doesNotMatch(await page.locator('dialog').innerText(),/Riservato/)
+    const outsideScope = portal ? ['Quali fascicoli ho oggi?'] : [
+      'Qual è la prossima udienza?', 'Che udienze ho lunedì?', 'Che udienze ho il 18 gennaio?',
+      'È stata consegnata la PEC per l’udienza?', 'Quali udienze ho domani?', 'Udienze e scadenze',
+    ]
+    for (const q of outsideScope) {
+      await page.locator('input').fill(q)
+      await page.getByRole('button', {name:'Chiedi',exact:true}).click()
+      await page.getByText(/Posso solo leggere/).waitFor()
+      assert.doesNotMatch(await page.locator('[data-risposta]').innerText(),/Udienza A|Caso A/)
+    }
+    if (!portal) {
+      await page.locator('input').fill('Che udienze ci sono oggi?')
+      await page.getByRole('button', {name:'Chiedi',exact:true}).click()
+      await page.getByText(/Udienza A/).waitFor()
+    }
     await page.getByText('Avvia voce').click()
     await page.waitForFunction(()=>window.mic)
     const speak=()=>page.evaluate(transcript=>window.mic.onresult({results:[[{transcript}]]}),portal?'fascicolo':'udienze')
+    if (!portal) {
+      await page.evaluate(()=>window.mic.onresult({results:[[{transcript:'Qual è la prossima udienza?'}]]}))
+      await page.waitForFunction(()=>window.spoken?.includes('Posso solo leggere') && window.mic)
+      assert.doesNotMatch(await page.locator('[data-risposta]').innerText(),/Udienza A/)
+    }
     await speak()
     await page.waitForFunction(text=>window.spoken?.includes(text)&&window.mic,portal?'Caso A':'Udienza A')
     revoked=true

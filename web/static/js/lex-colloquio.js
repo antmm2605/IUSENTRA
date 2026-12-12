@@ -52,15 +52,22 @@ function describe(keys) {
   root.hidden = !keys.length
 }
 
-function answer(raw,data) {
-  const q = raw.trim().toLowerCase()
+function answer(raw, data) {
+  const q = raw.trim().toLocaleLowerCase('it-IT').replace(/[.!?]+$/, '').trim().replace(/\s+/gu, ' ')
   const keys = Object.keys(data)
-  const next = last?.more && /^continua[.!?]?$/.test(q)
-  const topic = next ? last.topic : keys.find(t=>new RegExp('\\b'+t.slice(0,-1)+'[aeio]\\b').test(q))
+  const next = last?.more && q === 'continua'
+  // Only accept an explicit request for one displayed category, not any
+  // sentence that happens to contain its name. For example, PEC delivery
+  // and a future hearing are not answered by today's rows.
+  const aliases = {udienze:'udienz[ae]', appuntamenti:'appuntament[oi]',
+    scadenze:'scadenz[ae]', fascicoli:'fascicol[oi]'}
+  const topic = next ? last.topic : keys.find(key => aliases[key] && new RegExp(
+    '^(?:(?:quali?|che|mostra(?:mi)?|leggi(?:mi)?|elenca(?:mi)?|dimmi) )?(?:(?:il|i|la|le|gli) )?' +
+    aliases[key] + (portal ? '(?: (?:ho|ci sono))?$' : '(?: (?:ho|ci sono|di oggi|oggi|ho oggi|ci sono oggi))?$'),
+    'u').test(q))
   const offset = next ? last.offset + 3 : 0
   last = null
-  if (!topic || !keys.includes(topic) || /\b(domani|ieri|settimana|mese|cancella|crea|sposta|invia|modifica)\b/.test(q))
-    return 'Posso solo leggere il riepilogo disponibile. Chiedimi di ' + keys.join(', ') + '.'
+  if (!topic || !keys.includes(topic)) return 'Posso solo leggere il riepilogo disponibile. Chiedimi di ' + keys.join(', ') + '.'
   const rows = data[topic]
   const more = rows.length > offset + 3
   last = {topic,offset,more}
@@ -122,6 +129,7 @@ async function capture(signal) {
   let stream, source, tap, finished = false
   const frames = []
   function release() {
+    if (finished) return
     finished = true
     if (tap) {
       tap.port.onmessage = null

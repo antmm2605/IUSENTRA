@@ -77,6 +77,8 @@ def period(q, today, kind):
             start = date(int(match[3] or today.year), month, int(match[1]))
         except ValueError:
             raise Clarify("La data non è valida. Puoi indicarmi giorno, mese e anno?") from None
+        if match[3] is None and start < today:
+            raise Clarify("Di quale anno parli? Ripeti giorno, mese e anno.")
     elif "scadut" in q and kind == "scadenze":
         return date.min, today - timedelta(days=1)
     elif kind == "pec":

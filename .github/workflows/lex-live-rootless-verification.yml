@@ -7,7 +7,7 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: lex-live-rootless-narrow-d51a3421
+  group: lex-live-rootless-verification
   cancel-in-progress: false
 jobs:
   read-only:
@@ -18,36 +18,34 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           persist-credentials: false
-      - name: Require actual protected backup and deployment of the dedicated binds
+      - name: Wait for the exact official release and mandatory backup
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          repo="repos/$GITHUB_REPOSITORY"
-          revision=d51a3421ed42467d51b8ba8875f65b05941cedfd
-          deadline=$((SECONDS+6750))
+          revision=1e73d207feb40579a6df6452645cd84103567164
+          deadline=$((SECONDS+6900))
           while (( SECONDS < deadline )); do
-            result=$(timeout 15 gh api "$repo/actions/workflows/deploy-hetzner.yml/runs?head_sha=$revision&branch=main&event=push&per_page=5")
-            run=$(jq -er --arg rev "$revision" '[.workflow_runs[] | select(.head_sha==$rev and .head_branch=="main")][0].id // 0' <<< "$result")
-            if [[ "$run" != 0 ]]; then
-              phase=$(timeout 15 gh api "$repo/actions/runs/$run")
-              if [[ "$(jq -r '.status' <<< "$phase")" == completed ]]; then
-                jq -e --arg rev "$revision" '.head_sha==$rev and .conclusion=="success"' <<< "$phase" >/dev/null
-                jobs=$(timeout 15 gh api "$repo/actions/runs/$run/jobs?filter=latest&per_page=30")
-                jq -e 'any(.jobs[]; .conclusion=="success" and
-                  any(.steps[]; .name=="Backup preventivo" and .conclusion=="success") and
-                  any(.steps[]; .name=="Esegui deploy" and .conclusion=="success") and
-                  any(.steps[]; .name=="Verifica cataloghi normativi effettivi della release Lex" and .conclusion=="success"))' <<< "$jobs" >/dev/null
-                head=$(timeout 15 gh api "$repo/git/ref/heads/main")
-                jq -e --arg rev "$revision" '.object.sha==$rev' <<< "$head" >/dev/null
-                echo LEX_EXACT_NARROW_RELEASE_BACKUP_CATALOG_GATED
-                exit 0
-              fi
+            result=$(timeout 15 gh api --method GET "repos/$GITHUB_REPOSITORY/actions/workflows/deploy-hetzner.yml/runs" -f branch=main -f head_sha="$revision" -f per_page=20)
+            run=$(jq -rc --arg rev "$revision" '[.workflow_runs[] | select(.head_sha==$rev and .head_branch=="main" and (.event=="push" or .event=="workflow_dispatch"))] | sort_by(.id) | last // empty' <<< "$result")
+            if [[ -n "$run" ]] && [[ "$(jq -r '.status' <<< "$run")" == completed ]]; then
+              jq -e '.conclusion == "success"' <<< "$run" >/dev/null
+              run_id=$(jq -er '.id | numbers' <<< "$run")
+              attempt=$(jq -er '.run_attempt | numbers' <<< "$run")
+              jobs=$(timeout 15 gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id/attempts/$attempt/jobs?per_page=30")
+              jq -e 'any(.jobs[]; .conclusion == "success" and
+                any(.steps[]; .name == "Backup preventivo" and .conclusion == "success") and
+                any(.steps[]; .name == "Esegui deploy" and .conclusion == "success") and
+                any(.steps[]; .name == "Verifica cataloghi normativi effettivi della release Lex" and .conclusion == "success"))' <<< "$jobs" >/dev/null
+              test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$revision"
+              echo "LEX_EXACT_OFFICIAL_RELEASE_BACKUP_GATE_VERIFIED run=$run_id attempt=$attempt"
+              exit 0
             fi
-            sleep 35
+            sleep 25
           done
+          echo LEX_OFFICIAL_RELEASE_GATE_TIMEOUT
           exit 75
-      - name: Verify installed rootless web and scope of dedicated voice mounts
+      - name: Check healthy web worker identity and public boundaries in read-only mode
         env:
           GH_TOKEN: ${{ github.token }}
           HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
@@ -68,6 +66,6 @@ jobs:
           printf '%s\n' "$SSH_KEY" > "$sshdir/id"
           printf '%s\n' "$SSH_HOSTS" > "$sshdir/known_hosts"
           unset SSH_KEY SSH_HOSTS GH_TOKEN
-          timeout 90 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 \
+          timeout 360 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 \
             -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" \
             "$HETZNER_USER@$HETZNER_HOST" 'bash -s' < deploy/hetzner/lex_verify_live_web.sh

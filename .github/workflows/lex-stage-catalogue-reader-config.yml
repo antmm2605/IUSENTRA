@@ -1,0 +1,73 @@
+name: Lex - stage exact verified web catalogue configuration
+on:
+  push:
+    branches: [dot/lex-startup-lock-owner]
+    paths: ['.github/workflows/lex-stage-catalogue-reader-config.yml','deploy/hetzner/public-catalog-stage/stage_web_normattiva_config.py']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: lex-catalogue-scheduler-read-only
+  cancel-in-progress: false
+jobs:
+  stage-config:
+    if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/dot/lex-startup-lock-owner'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Stage two verified web catalogue settings without restarting
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
+          HETZNER_USER: ${{ vars.HETZNER_USER || 'root' }}
+          SSH_KEY: ${{ secrets.HETZNER_SSH_PRIVATE_KEY }}
+          SSH_HOSTS: ${{ secrets.HETZNER_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          for state in queued in_progress waiting pending requested; do
+            count=$(timeout 10 gh api "repos/$GITHUB_REPOSITORY/actions/workflows/deploy-hetzner.yml/runs?status=$state&per_page=1" --jq .total_count)
+            [[ "$count" =~ ^[0-9]+$ ]]
+            if (( count > 0 )); then echo 'SKIP: production deployment underway'; exit 75; fi
+          done
+          candidate=1e73d207feb40579a6df6452645cd84103567164
+          baseline=2100ef3bff8393406fb67fe429301a804c4467de
+          for run_id in 48914625925 48914625945 48914625967 48914625998 48914626071 48914625939; do
+            timeout 15 gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" | jq -e --arg rev "$candidate" '
+              .head_sha==$rev and .head_branch=="dot/lex-narrow-portainer-binds" and
+              .status=="completed" and .conclusion=="success"
+            ' >/dev/null
+          done
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$baseline"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/dot/lex-narrow-portainer-binds" --jq .object.sha)" = "$candidate"
+          for entry in 48912615566:150431563110 48916776779:150445613309 48916776864:150445613800; do
+            run_id=${entry%:*}
+            job_id=${entry#*:}
+            test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" --jq .conclusion)" = success
+            test "$(gh api "repos/$GITHUB_REPOSITORY/actions/jobs/$job_id" --jq .conclusion)" = success
+            proof=$(gh run view "$run_id" --job "$job_id" --log)
+            case "$run_id" in
+              48912615566)
+                grep -Fq 'LEX_NORMATTIVA_GENERATION_VERIFIED_WITHOUT_ACTIVATION gen-1b15bba9e900938972cc 1b15bba9e900938972cc9efe48e533c2e70245e57af98f808175f79b629f5a1d' <<< "$proof";;
+              48916776779)
+                grep -Eq 'Z LEX_ACTUAL_COMPOSE_READ_PAIR_WEB_ONLY_WORKERS_UNCHANGED$' <<< "$proof";;
+              48916776864)
+                payload=$(sed -n 's/^.*Z LEX_WEB_PAIR_SWITCH_PRECONDITIONS //p' <<< "$proof")
+                jq -e --arg rev "$candidate" '.exact_candidate==$rev and .sealed_generation and
+                  .library_config_is_exact and .library_runtime_is_exact and .stock_portainer and
+                  .rootless_web and (.any_web_pair_override_present|not)' <<< "$payload" >/dev/null;;
+            esac
+          done
+          unset proof
+
+          umask 077
+          sshdir=$(mktemp -d)
+          trap 'rm -rf -- "$sshdir"' EXIT
+          test -n "$SSH_KEY" && test -n "$SSH_HOSTS"
+          printf '%s\n' "$SSH_KEY" > "$sshdir/id"
+          printf '%s\n' "$SSH_HOSTS" > "$sshdir/known_hosts"
+          unset SSH_KEY SSH_HOSTS GH_TOKEN
+          timeout 800 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" "$HETZNER_USER@$HETZNER_HOST" 'flock -n /opt/iusentra/deploy.lock python3 -' < deploy/hetzner/public-catalog-stage/stage_web_normattiva_config.py
+

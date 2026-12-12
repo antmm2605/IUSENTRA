@@ -27,12 +27,12 @@ jobs:
           SSH_HOSTS: ${{ secrets.HETZNER_SSH_KNOWN_HOSTS }}
         run: |
           set -euo pipefail
-          candidate=6c7aeef441a4db63ef69f07733d6465f96b04431
+          candidate=23c5183b63e2893fd085254939541b9d54af09bd
           baseline=1e73d207feb40579a6df6452645cd84103567164
           deadline=$((SECONDS+3600))
           while :; do
             all_pass=true
-            for run_id in 48932371389 48932371398 48932371401 48932371384 48932371383 48932371369; do
+            for run_id in 48937867699 48937867715 48937867712 48937867710 48937867729 48937867686; do
               report=$(timeout 15 gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id")
               jq -e --arg rev "$candidate" '.head_sha==$rev and .head_branch=="dot/lex-narrow-portainer-binds"' <<< "$report" >/dev/null
               if jq -e '.status == "completed"' <<< "$report" >/dev/null; then
@@ -53,6 +53,11 @@ jobs:
           done
           test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$baseline"
           test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/dot/lex-narrow-portainer-binds" --jq .object.sha)" = "$candidate"
+          # Reuse the Compose proof only when the direct successor changed tests and nothing else.
+          timeout 15 gh api "repos/$GITHUB_REPOSITORY/compare/6c7aeef441a4db63ef69f07733d6465f96b04431...$candidate" | jq -e '
+            .status=="ahead" and .ahead_by==1 and .behind_by==0 and
+            ([.files[].filename] | sort) == ["tests/test_voice_demo_critical.py","tests/test_voice_demo_routes.py"]
+          ' >/dev/null
           for entry in "48932419124 b4066a077b8d56fcc8b93cea3bc5a6b88770e0fe LEX_DEFERRED_COMPOSE_ONLY_TWO_WEB_FLAGS_NO_ENROLLMENT" "48930652066 8d815647cf7a52c91fd2da36bb5d08457e3655e1 LEX_ACTIVATION_ROLLBACK_AUDIT"; do
             read -r run_id sha marker <<< "$entry"
             timeout 15 gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" | jq -e --arg sha "$sha" '

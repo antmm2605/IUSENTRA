@@ -1,0 +1,60 @@
+name: Lex - prove web-only deferred enrollment with actual Compose
+on:
+  push:
+    branches: [dot/lex-startup-lock-owner]
+    paths: ['.github/workflows/lex-prove-deferred-enrollment.yml']
+permissions:
+  contents: read
+jobs:
+  fixture:
+    if: github.repository == 'antmm2605/IUSENTRA'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: 6c7aeef441a4db63ef69f07733d6465f96b04431
+          persist-credentials: false
+      - name: Verify the actual Compose merge keeps the catalogue reader web-only
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os, re, subprocess, tempfile
+          from pathlib import Path
+          deploy=Path("deploy/hetzner")
+          compose=deploy/"docker-compose.hetzner.yml"
+          release=deploy/"docker-compose.portainer-release.yml"
+          generation="/data/normativa/.lex-read-catalogue/gen-1b15bba9e900938972cc"
+          with tempfile.TemporaryDirectory() as work:
+              blank=Path(work)/"blank.env"
+              blank.write_text("")
+              env={"PATH":os.environ["PATH"],"HOME":os.environ["HOME"],"IUSENTRA_ENV_FILE":str(blank),
+                   "IUSENTRA_APP_IMAGE":"iusentra-app:lex-verify-fixture",
+                   "IUSENTRA_WEB_UID_GID":"100:101",
+                   "PCT_CODICI_LEGGI_DB":"/data/normativa/biblioteca-fixture/codici_leggi.sqlite"}
+              for key in re.findall(r"\$\{([A-Za-z_][A-Za-z0-9_]*):?\?",compose.read_text()+release.read_text()):
+                  env.setdefault(key,"synthetic_test_value")
+              command=["docker","compose","--env-file",str(blank),"-f",str(compose),"-f",str(release),"config","--format","json"]
+              def config(added):
+                  result=subprocess.run(command,env={**env,**added},check=True,capture_output=True,text=True,timeout=40)
+                  return json.loads(result.stdout)["services"]
+              current={"IUSENTRA_WEB_NORMATTIVA_DB":generation+"/normattiva.sqlite",
+                       "IUSENTRA_WEB_NORMATTIVA_VETTORI_DIR":generation+"/vettori_normattiva"}
+              base=config(current)
+              armed=config({**current, "IUSENTRA_WEB_LEX_PRIVATE_DEMO":"1",
+                            "IUSENTRA_WEB_LEX_PRIVATE_DEMO_DEFERRED":"1"})
+              old_app=base["app"]["environment"]
+              env=armed["app"]["environment"]
+              assert old_app["IUSENTRA_LEX_PRIVATE_DEMO"] == "0"
+              assert old_app["IUSENTRA_LEX_PRIVATE_DEMO_DEFERRED"] == "0"
+              assert armed.keys()==base.keys()
+              assert env["IUSENTRA_LEX_PRIVATE_DEMO_TRANSPORT"] == "portainer-bind"
+              assert env["PCT_NORMATTIVA_DB"]==current["IUSENTRA_WEB_NORMATTIVA_DB"]
+              assert env["LEX_NORMATTIVA_VETTORI_DIR"]==current["IUSENTRA_WEB_NORMATTIVA_VETTORI_DIR"]
+              for key in ("IUSENTRA_LEX_PRIVATE_DEMO","IUSENTRA_LEX_PRIVATE_DEMO_DEFERRED"):
+                  assert env[key]=="1"
+                  env[key]=old_app[key]
+              assert "IUSENTRA_LEX_PRIVATE_DEMO_GRANT" not in env
+              assert armed==base, "configuration outside the two app voice flags changed"
+          print("LEX_DEFERRED_COMPOSE_ONLY_TWO_WEB_FLAGS_NO_ENROLLMENT")
+          PY

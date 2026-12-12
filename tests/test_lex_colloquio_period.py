@@ -2,7 +2,7 @@ from datetime import date
 
 import pytest
 
-from web.services.lex_colloquio_studio import Clarify, period, topic
+from web.services.lex_colloquio_studio import Clarify, norm, period, topic
 
 
 @pytest.mark.parametrize(
@@ -33,4 +33,10 @@ def test_invalid_date_asks_for_clarification():
 def test_incoming_pec_is_not_delivery_evidence():
     assert topic("quali pec sono arrivate", None) == "pec"
     with pytest.raises(Clarify, match="Non posso confermare la consegna"):
-        topic("la pec è stata consegnata".replace("è", "e"), None)
+        topic(norm("La PEC è stata consegnata?"), None)
+
+
+def test_yearless_date_stays_valid_in_january():
+    today = date(2027, 1, 3)
+    expected = date(2027, 1, 18)
+    assert period("che udienze ho il 18 gennaio", today, "udienze") == (expected, expected)

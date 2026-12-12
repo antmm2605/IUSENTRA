@@ -1,4 +1,6 @@
 """Letture dello studio corrente. Nessun recupero IMAP o mutamento dello stato di lettura."""
+
+from web.services.agenda_note_sostitutive import agenda_readings
 from datetime import datetime
 import json
 from pathlib import Path
@@ -62,11 +64,13 @@ class TooMany(Exception):
 
 def appointments(start, end, hearing):
     g.fascicoli_sql_puntuali = True
+    visible = []
     for row in helpers.get_agenda().cerca(da=start, a=end):
         if row.stato in {"ANNULLATO", "RINVIATO", "COMPLETATO"} or is_legacy_pec_agenda_item(row):
             continue
         if (row.tipo == "UDIENZA") == hearing and appuntamento_visibile(row):
-            yield row
+            visible.append(row)
+    yield from agenda_readings(visible, keep_kind=True)
 
 
 def deadlines(start, end, case_id, client_id):

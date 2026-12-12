@@ -8,8 +8,7 @@ import unicodedata
 from flask import current_app, g
 from itsdangerous import BadData, URLSafeTimedSerializer
 
-from pct.agenda_linguaggio import modalita_legale
-from pct.note_127_ter.comunicazione import e_termine_note_127_ter
+from web.services.agenda_note_sostitutive import written_hearing
 from web import helpers
 from web.services import lex_colloquio_fonti as db
 
@@ -351,8 +350,6 @@ def events(kind, q, question, state, now, offset, case, client):
         if written_only:
             title = f"Termini per note sostitutive in agenda {interval}"
         schedule = sorted(db.appointments(start, end, kind == "udienze"), key=lambda e: e.data_ora_dt)
-        replacements = {hearing_key(row) for row in schedule if written_hearing(row) and hearing_key(row)}
-        seen = set()
         notes = []
         for event in schedule:
             dt = event.data_ora_dt
@@ -369,12 +366,7 @@ def events(kind, q, question, state, now, offset, case, client):
                 extra = "Coincidenza di RG, collegamento da verificare"
             ref = rg(event.procedimento)
             if kind == "udienze":
-                key = hearing_key(event)
-                written = written_hearing(event)
-                if written or key in replacements:
-                    if not written or (key and key in seen):
-                        continue
-                    seen.add(key)
+                if written_hearing(event):
                     if not written_only:
                         notes.append((dt, ref))
                         continue
@@ -467,18 +459,3 @@ def hearing_slot(slots, offset, prefix, state, question):
         state.update(more=question, offset=following)
         text += " Di’ “continua” per le altre udienze."
     return prefix + text, "Agenda", state
-
-def written_hearing(row):
-    return (modalita_legale(row.hearing_mode) == modalita_legale("note_scritte")
-            or e_termine_note_127_ter(row.titolo)
-            or bool(re.search(r"\b(?:deposito|termine per) note scritte (?:ex )?art 127 ter\b", norm(row.titolo))))
-
-
-def hearing_key(row):
-    moment = row.data_ora_dt.replace(second=0, microsecond=0)
-    ref = rg(row.procedimento)
-    if row.id_fascicolo:
-        return moment, "case", row.id_fascicolo
-    if ref and norm(row.tribunale):
-        return moment, "rg", ref, norm(row.tribunale)
-    return None

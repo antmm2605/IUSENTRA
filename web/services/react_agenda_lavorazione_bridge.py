@@ -242,6 +242,12 @@ def build_agenda_lavorazione_payload(
     impegno, genere = _impegno(event_id, agenda, scadenziario)
     if impegno is None:
         return {"ok": False, "message": "Impegno non trovato: potrebbe essere stato spostato o eliminato."}
+    if genere == "appuntamento":
+        from web.services.agenda_note_sostitutive import agenda_readings
+        from web.services.pec_source_links import latest_pec_profiles
+
+        profiles = latest_pec_profiles([impegno], pec_audit_db=pec_audit_db, tenant_id=tenant_id)
+        impegno = agenda_readings([impegno], profiles=profiles, keep_kind=True)[0]
     note = str(getattr(impegno, "note", "") or "")
     descrizione = str(getattr(impegno, "descrizione", "") or "")
     scadenze = list(scadenziario.tutte(solo_aperte=False))

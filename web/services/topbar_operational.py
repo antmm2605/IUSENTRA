@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from web.services.agenda_note_sostitutive import agenda_readings, written_hearing
+
 import re
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
@@ -572,14 +574,14 @@ def today_payload(user: Any, date_value: str | None = None) -> dict[str, Any]:
 
     if _has_perm(user, "agenda.leggi"):
         try:
-            for appointment in get_agenda().per_giorno(day):
+            for appointment in agenda_readings(get_agenda().per_giorno(day)):
                 if is_legacy_pec_agenda_item(appointment):
                     continue
                 if _enum_value(getattr(appointment, "tipo", "")) == TipoAppuntamento.UDIENZA.value:
                     summary["hearingsToday"] += 1
                     item_type = "hearing"
                 else:
-                    item_type = "appointment"
+                    item_type = "deadline" if written_hearing(appointment) else "appointment"
                 dt = _parse_iso(getattr(appointment, "data_ora", ""))
                 items.append(
                     {
@@ -944,7 +946,7 @@ def agenda_scadenziario_notification_items(
     upcoming_appointments: list[Any] = []
     if include_agenda:
         try:
-            for appointment in agenda.tutti():
+            for appointment in agenda_readings(agenda.tutti()):
                 if is_legacy_pec_agenda_item(appointment):
                     continue
                 if _enum_value(getattr(appointment, "stato", "")) not in {"PROGRAMMATO", "CONFERMATO"}:

@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from web.services.agenda_note_sostitutive import agenda_readings
+
 import re
 from datetime import date, datetime, time, timedelta, timezone
 from typing import Any, Callable, Iterable, Mapping
@@ -943,7 +945,7 @@ def _decorate_event(row: dict[str, Any]) -> dict[str, Any]:
         or remote_candidate
         or row.get("remoteHearingPdfRequired")
     )
-    row["remoteHearingMode"] = remote_mode
+    row["remoteHearingMode"] = "" if label == "Trattazione scritta" else remote_mode
     row["completed"] = status_value in {"COMPLETATO", "COMPLETATA", "ESEGUITO", "ESEGUITA", "FATTO", "CHIUSO", "CHIUSA"}
     return row
 
@@ -1609,6 +1611,14 @@ def build_react_agenda_payload(
         tenant_id=tenant_id,
     )
 
+    if not stato_storico:
+        aliases = {}
+        appointments = agenda_readings(appointments, profiles=pec_profiles, keep_kind=True, aliases=aliases)
+        context_appointments = agenda_readings(context_appointments, profiles=pec_profiles, keep_kind=True)
+        if selected is not None:
+            selected_id = aliases.get(selected_id, selected_id)
+            selected = next((a for a in appointments + context_appointments
+                             if str(getattr(a, "id", "")) == selected_id), selected)
     events: list[dict[str, Any]] = []
     for item in appointments:
         event = prepared_event(item, pec_profile=pec_profile_for_item(item, pec_profiles), includi_storici=bool(stato_storico))

@@ -7,6 +7,8 @@ truth frontend.
 
 from __future__ import annotations
 
+from web.services.agenda_note_sostitutive import agenda_readings
+
 
 import base64
 import mimetypes
@@ -1918,7 +1920,7 @@ def _euro(value: float) -> str:
 
 def _count_agenda_oggi() -> int:
     today = oggi_rome()
-    appuntamenti = _safe("agenda", lambda: gestore_panoramica(get_agenda).tutti(), [])
+    appuntamenti = _safe("agenda", lambda: agenda_readings(gestore_panoramica(get_agenda).tutti()), [])
     count = 0
     for item in appuntamenti:
         raw = getattr(item, "data_ora_dt", None) or getattr(item, "data_ora", "")
@@ -2147,7 +2149,7 @@ def _agenda_rows(limit: int = 6) -> list[dict[str, Any]]:
     """
     today = oggi_rome()
     until = today + timedelta(days=14)
-    appuntamenti = _safe("agenda", lambda: gestore_panoramica(get_agenda).tutti(), [])
+    appuntamenti = _safe("agenda", lambda: agenda_readings(gestore_panoramica(get_agenda).tutti()), [])
     datati: list[tuple[datetime, Any]] = []
     for item in appuntamenti:
         parsed = _parse_datetime(getattr(item, "data_ora", ""))

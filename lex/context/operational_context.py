@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from web.services.agenda_note_sostitutive import agenda_readings
+
 from typing import Any, Callable
 
 from flask import current_app, g
@@ -215,7 +217,7 @@ def _fascicolo_appointment_rows(fascicolo: Any) -> list[Any]:
     if not candidates:
         return []
     rows = []
-    for item in get_agenda().tutti():
+    for item in agenda_readings(get_agenda().tutti()):
         if _clean(getattr(item, "id_cliente", "")).lower() in candidates:
             rows.append(item)
             continue

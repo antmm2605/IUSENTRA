@@ -176,8 +176,16 @@ class CriticalVoiceTests(unittest.TestCase):
         assert client.post(PREFIX + "/turno", headers=headers, base_url=ORIGIN, data=payload,
                            content_type="audio/wav").status_code == 503
 
+    def test_deferred_grant_exercises_native_boot_and_scoped_access(self):
+        # Keep this unittest class collected as a complete file in the CI manifest.
+        from pytest import MonkeyPatch
+        with MonkeyPatch.context() as monkeypatch:
+            _managed_deferred_requires_explicit_opt_in(monkeypatch)
+        _deferred_enrollment_binds_new_views_and_denies_removed_existing_sessions()
 
-def test_deferred_enrollment_binds_new_views_and_denies_removed_existing_sessions():
+
+
+def _deferred_enrollment_binds_new_views_and_denies_removed_existing_sessions():
     from datetime import datetime, timedelta, timezone
     from flask import request, session
     from lex.voice_demo_release import DemoGrant
@@ -268,7 +276,7 @@ def test_deferred_enrollment_binds_new_views_and_denies_removed_existing_session
         assert get(status).status_code == 404
 
 
-def test_managed_deferred_requires_explicit_opt_in_and_does_not_read_grant_at_boot(monkeypatch):
+def _managed_deferred_requires_explicit_opt_in(monkeypatch):
     from unittest.mock import Mock
     from lex import voice_demo_routes as routes
 

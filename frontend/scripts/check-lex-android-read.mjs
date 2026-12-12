@@ -15,10 +15,9 @@ try {
       'data-server-audio="'+(enabled?'enabled':'disabled')+'"')
     const html = '<meta name="csrf-token" content="synthetic-csrf">'+context+template
     const audioPath = portal ? '/api/v1/pubblico/portale/test/lex-audio' : '/api/dashboard/lex-audio'
-    const summaryPath = portal ? '/api/v1/pubblico/portale/test' : '/api/dashboard/today'
+    const summaryPath = portal ? '/api/v1/pubblico/portale/test' : '/api/dashboard/lex-colloquio'
     const questions = portal ? ['Quali fascicoli ho oggi?', 'Fascicoli'] : ['Qual è la prossima udienza?', 'Udienze di oggi']
     const expected = portal ? 'Caso A' : 'Udienza A'
-    const date = '2026-12-12'
     let denied = false
     const requests = []
     const spoken = []
@@ -31,11 +30,11 @@ try {
       })
       if (path === '/favicon.ico') return route.fulfill({status:404})
       if (path === summaryPath) {
-        assert.equal(req.method(),'GET')
+        assert.equal(req.method(),portal?'GET':'POST')
         return route.fulfill({json:portal
           ? {ok:true,sezione:'home',permessi:{vedi_fascicoli:true},fascicoli:[{titolo:expected,stato:'aperto'}]}
-          : {ok:true,username:'utente',tenant:'studio',date,permissions:account.permissions,
-            items:[{date,type:'hearing',title:expected}]}})
+          : {ok:true,text:/^(Che udienze ci sono oggi[?]|udienze|udienze di oggi)$/i.test(req.postDataJSON().question)
+            ? 'Udienza A' : 'Posso solo leggere il riepilogo'}})
       }
       assert.equal(path,audioPath)
       assert.equal(req.method(),'POST')

@@ -13,19 +13,18 @@ try {
     const context = portal ? '<div id="portale-token-react-root" data-token="test"></div>' :
       '<script type="application/json" id="iusentra-react-bootstrap">'+JSON.stringify(account)+'</script>'
     const html = '<meta name="viewport" content="width=device-width"><style>'+web('static/lex-colloquio.css')+'</style>'+context+web('templates/_lex_colloquio.html')
-    const date='2026-12-12'
     let revoked = role==='scaduto'
     await page.route('**/*',route=>{
       const url = new URL(route.request().url())
       if (url.pathname==='/') return route.fulfill({contentType:'text/html',body:html})
       if (url.pathname==='/static/js/lex-colloquio.js') return route.fulfill({contentType:'text/javascript',body:web('static/js/lex-colloquio.js')})
-      assert.equal(route.request().method(),'GET')
-      assert.equal(url.pathname,portal?'/api/v1/pubblico/portale/test':'/api/dashboard/today')
+      assert.equal(route.request().method(),portal?'GET':'POST')
+      assert.equal(url.pathname,portal?'/api/v1/pubblico/portale/test':'/api/dashboard/lex-colloquio')
       if (revoked) return route.fulfill({status:portal?410:403,body:'{}'})
       return route.fulfill({json:portal?
         {ok:true,sezione:'home',permessi:{vedi_fascicoli:true},fascicoli:[{titolo:'Caso A',stato:'aperto'}],scadenze:[{titolo:'Riservato'}]}:
-        {ok:true,username:'utente',tenant:'studio',date,permissions:account.permissions,
-          items:[{date,type:'hearing',title:'Udienza A'},{date,type:'deadline',title:'Riservato'}]}})
+        {ok:true,text:/^(Che udienze ci sono oggi[?]|udienze|udienze di oggi)$/i.test(route.request().postDataJSON().question)
+            ? 'Udienza A' : 'Posso solo leggere il riepilogo'}})
     })
     await page.addInitScript(()=>{
       window.SpeechRecognition=class {

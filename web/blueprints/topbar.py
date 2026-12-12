@@ -105,13 +105,50 @@ def api_global_search():
     )
 
 
+@topbar.post("/api/dashboard/lex-colloquio")
+@_require_auth
+def api_studio_lex_colloquio():
+    import hmac
+    from flask import session
+    from web.services.lex_colloquio_fonti import PERMISSIONS, allowed
+    from web.services.lex_colloquio_studio import dialogue
+
+    csrf = session.get("_csrf_token")
+    supplied = request.headers.get("X-CSRF-Token", "")
+    if (not csrf or not supplied.isascii() or not hmac.compare_digest(csrf, supplied)
+            or request.headers.get("Sec-Fetch-Site", "same-origin") != "same-origin"):
+        return _json_error("Sessione non valida.", 403)
+    if not any(allowed(p) for p in PERMISSIONS):
+        return _json_error("Permesso insufficiente.", 403)
+    if not request.content_length or request.content_length > 8192:
+        return _json_error("Dimensione della domanda non valida.", 413)
+    data = _json_payload()
+    question, token, opened = (data.get(key, "") for key in ("question", "context", "opened"))
+    if not all(isinstance(v, str) for v in (question, token, opened)) or not 0 < len(question.strip()) <= 300:
+        return _json_error("Domanda non valida.", 400)
+    username = str(getattr(g.utente_corrente, "username", "") or "").strip()
+    tenant = str(getattr(g.get("tenant"), "slug", "") or "").strip()
+    if not username or data.get("username") != username or data.get("tenant") != tenant:
+        return _json_error("Sessione cambiata.", 403)
+    try:
+        answer = dialogue(question, token, opened)
+    except Exception as exc:
+        current_app.logger.warning("Fonte del colloquio non disponibile (%s)", type(exc).__name__)
+        answer = {"text": "Non riesco a verificare la fonte in questo momento. Riprova tra poco.",
+                  "context": "", "source": "Verifica non riuscita"}
+    response = jsonify(ok=True, **answer)
+    response.headers["Cache-Control"] = "private, no-store"
+    return response
+
+
 @topbar.post("/api/dashboard/lex-audio")
 @_require_auth
 def api_studio_lex_audio():
     from web.services.lex_colloquio_audio import audio_response
 
-    check = getattr(g.utente_corrente, "ha_permesso", None)
-    if not callable(check) or not any(check(p) for p in ("agenda.leggi", "scadenziario.leggi")):
+    from web.services.lex_colloquio_fonti import PERMISSIONS, allowed
+
+    if not any(allowed(p) for p in PERMISSIONS):
         return _json_error("Permesso insufficiente.", 403)
     return audio_response()
 

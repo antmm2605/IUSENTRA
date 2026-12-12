@@ -9,46 +9,40 @@ const reply = root.querySelector('[data-risposta]')
 const input = root.querySelector('input')
 const scope = root.querySelector('[data-ambito]')
 let active, last, timer
+let conversation = ''
+const transcript = root.querySelector('[data-domanda]')
+const citation = root.querySelector('[data-fonte]')
 
 function topics(permissions = []) {
   const result = []
   if (permissions.includes('agenda.leggi')) result.push('udienze','appuntamenti')
   if (permissions.includes('scadenziario.leggi')) result.push('scadenze')
+  if (permissions.includes('clienti.leggi')) result.push('clienti')
+  if (permissions.includes('fascicoli.leggi')) result.push('fascicoli')
+  if (permissions.includes('messaggi.leggi')) result.push('PEC')
   return result
 }
 
 async function summary(signal) {
-  const url = portal ? '/api/v1/pubblico/portale/' + encodeURIComponent(portal.dataset.token)
-    : '/api/dashboard/today?voice=1'
+  const url = '/api/v1/pubblico/portale/' + encodeURIComponent(portal.dataset.token)
   const response = await fetch(url,{signal, credentials:'same-origin', cache:'no-store', redirect:'error',
     headers:{Accept:'application/json'}})
   if (!response.ok) throw Error()
   const data = await response.json()
   if (data.ok !== true) throw Error()
   const result = {}
-  if (portal) {
-    if (data.sezione !== 'home') throw Error()
-    const p = data.permessi
-    if (p.vedi_fascicoli === true) result.fascicoli = data.fascicoli.map(i=>[i.titolo,i.stato].join(' '))
-    if (p.vedi_scadenze === true) result.scadenze = data.scadenze.map(i=>[i.data,i.titolo].join(' '))
-    if (p.vedi_appuntamenti === true) result.appuntamenti = data.appuntamenti.map(i=>
-      [i.giorno,i.mese,i.ora,i.titolo].join(' '))
-  } else {
-    if (!account.user?.username || data.username !== account.user.username ||
-        data.tenant !== (account.tenant?.slug || '')) throw Error()
-    const types = {udienze:'hearing',scadenze:'deadline',appuntamenti:'appointment'}
-    for (const topic of topics(data.permissions)) {
-      if (!topics(account.permissions).includes(topic)) continue
-      result[topic] = data.items.filter(i=>i.type===types[topic] && i.date.slice(0,10)===data.date)
-        .map(i=>[i.time,i.title].filter(Boolean).join(' '))
-    }
-  }
+  if (data.sezione !== 'home') throw Error()
+  const p = data.permessi
+  if (p.vedi_fascicoli === true) result.fascicoli = data.fascicoli.map(i=>[i.titolo,i.stato].join(' '))
+  if (p.vedi_scadenze === true) result.scadenze = data.scadenze.map(i=>[i.data,i.titolo].join(' '))
+  if (p.vedi_appuntamenti === true) result.appuntamenti = data.appuntamenti.map(i=>
+    [i.giorno,i.mese,i.ora,i.titolo].join(' '))
   if (!Object.keys(result).length) throw Error()
   return result
 }
 
 function describe(keys) {
-  scope.textContent = (portal ? 'Nel tuo portale' : 'Oggi nel riepilogo dello studio') + ': ' + keys.join(', ') + '.'
+  scope.textContent = (portal ? 'Nel tuo portale' : 'Consulta lo studio') + ': ' + keys.join(', ') + '.'
   root.hidden = !keys.length
 }
 
@@ -237,6 +231,7 @@ function close() {
   stop()
   last = null
   reply.textContent = input.value = ''
+  conversation = transcript.textContent = citation.textContent = ''
   dialog.close()
 }
 
@@ -253,17 +248,38 @@ function begin(message) {
 async function ask(raw,spoken) {
   const signal = begin('Verifico i permessi…')
   reply.textContent = input.value = ''
+  transcript.textContent = 'Tu: ' + raw
+  citation.textContent = ''
   try {
-    const data = await summary(signal)
-    if (signal.aborted) return
-    describe(Object.keys(data))
-    reply.textContent = answer(raw,data)
+    if (portal) {
+      const data = await summary(signal)
+      if (signal.aborted) return
+      describe(Object.keys(data))
+      reply.textContent = answer(raw,data)
+      citation.textContent = 'Fonte: portale cliente'
+    } else {
+      const opened = location.pathname.match(/^\/fascicoli\/([^/]+)/)?.[1] || ''
+      const response = await fetch('/api/dashboard/lex-colloquio',{
+        method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',signal,
+        headers:{'Content-Type':'application/json','X-CSRF-Token':document.querySelector('meta[name="csrf-token"]')?.content || ''},
+        body: JSON.stringify({question:raw,context:conversation,opened,
+          username:account.user.username,tenant:account.tenant?.slug || ''})
+      })
+      if (!response.ok) throw Error()
+      const result = await response.json()
+      if (signal.aborted) return
+      if (!result.ok || !result.text) throw Error()
+      conversation = result.context || ''
+      reply.textContent = result.text
+      citation.textContent = result.source ? 'Fonte: ' + result.source : ''
+    }
   } catch {
     if (!signal.aborted) {
       last = null
+      conversation = transcript.textContent = citation.textContent = ''
       scope.textContent = ''
       stop('Riepilogo non disponibile. Verifica accesso e permessi.')
-      root.querySelector(".lex-apri").hidden = true
+      root.querySelector('.lex-apri').hidden = true
     }
     return
   }

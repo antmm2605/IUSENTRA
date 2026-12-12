@@ -593,7 +593,8 @@ def test_lex_microfono_accesso_audio_e_permessi(tmp_path, monkeypatch):
     app = create_app(_cfg_web(tmp_path))
     _create_user(app, "operatore", "Operatore123!", ruolo=RuoloUtente.AVVOCATO)
     _create_user(app, "negato", "Negato123!", ruolo=RuoloUtente.AVVOCATO,
-                 permessi_negati=["agenda.leggi", "scadenziario.leggi"])
+                 permessi_negati=["agenda.leggi", "scadenziario.leggi", "fascicoli.leggi",
+                                  "clienti.leggi", "messaggi.leggi"])
     mario, _ = _cliente_e_fascicolo(app, "Mario")
     token, _ = _portale(app, mario.id, vedi_fascicoli=True)
     altro, _ = _cliente_e_fascicolo(app, "Luigi")

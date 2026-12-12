@@ -14,12 +14,15 @@ try {
       '<script type="application/json" id="iusentra-react-bootstrap">'+JSON.stringify(account)+'</script>'
     const html = '<meta name="viewport" content="width=device-width"><style>'+web('static/lex-colloquio.css')+'</style>'+context+web('templates/_lex_colloquio.html')
     let revoked = role==='scaduto'
-    await page.route('**/*',route=>{
+    await page.route('**/*',async route=>{
       const url = new URL(route.request().url())
       if (url.pathname==='/') return route.fulfill({contentType:'text/html',body:html})
       if (url.pathname==='/static/js/lex-colloquio.js') return route.fulfill({contentType:'text/javascript',body:web('static/js/lex-colloquio.js')})
       assert.equal(route.request().method(),portal?'GET':'POST')
       assert.equal(url.pathname,portal?'/api/v1/pubblico/portale/test':'/api/dashboard/lex-colloquio')
+      if (!portal && route.request().postDataJSON().question === 'Controlla la pratica') {
+        await new Promise(resolve=>setTimeout(resolve,1900))
+      }
       if (revoked) return route.fulfill({status:portal?410:403,body:'{}'})
       return route.fulfill({json:portal?
         {ok:true,sezione:'home',permessi:{vedi_fascicoli:true},fascicoli:[{titolo:'Caso A',stato:'aperto'}],scadenze:[{titolo:'Riservato'}]}:
@@ -93,6 +96,19 @@ try {
     }
     await page.getByText('Avvia voce').click()
     await page.waitForFunction(()=>window.mic)
+    if (!portal) {
+      await page.evaluate(()=>window.mic.onresult({results:[[{transcript:'Controlla la pratica'}]]}))
+      await page.waitForFunction(()=>window.spoken?.includes('consulto la pratica'))
+      assert.equal(await page.evaluate(()=>window.mic),null)
+      await page.waitForFunction(()=>window.spoken?.includes('Posso solo leggere') && window.mic)
+      await page.evaluate(()=>window.mic.onresult({results:[[{transcript:'Controlla la pratica'}]]}))
+      await page.getByText('Interrompi',{exact:true}).click()
+      await page.waitForTimeout(1500)
+      assert.equal(await page.evaluate(()=>window.mic),null)
+      assert.doesNotMatch(await page.locator('[role=status]').innerText(),/consulto/)
+      await page.getByText('Avvia voce').click()
+      await page.waitForFunction(()=>window.mic)
+    }
     const speak=()=>page.evaluate(transcript=>window.mic.onresult({results:[[{transcript}]]}),portal?'fascicolo':'udienze')
     if (!portal) {
       await page.evaluate(()=>window.mic.onresult({results:[[{transcript:'Qual è la prossima udienza?'}]]}))

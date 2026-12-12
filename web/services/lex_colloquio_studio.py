@@ -189,6 +189,8 @@ def context_signer():
 
 
 def dialogue(question, token, opened=""):
+    from web.services.lex_dialogo_professionale import colloquio
+
     signer = context_signer()
     state = {}
     if token:
@@ -197,7 +199,7 @@ def dialogue(question, token, opened=""):
         except BadData:
             return {"text": "Il contesto è scaduto. Indica di nuovo il cliente o il fascicolo.", "context": "", "source": ""}
     try:
-        text, source, state = resolve(question, state, opened)
+        text, source, state = colloquio(question, state, opened)
     except db.TooMany:
         text, source, state = "Ci sono molti risultati. Puoi precisare il numero di ruolo e l’anno?", "", {}
     except PermissionError:

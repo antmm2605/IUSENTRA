@@ -129,3 +129,35 @@ def inbox():
             partial = True
     ordered.sort(key=lambda pair: pair[0], reverse=True)
     return ordered[:100], partial or len(ordered) > 100
+
+
+def case_page(offset):
+    """Advance a signed cursor through visible cases, rechecking access each turn."""
+    if not allowed("fascicoli.leggi"):
+        raise PermissionError
+    g.fascicoli_sql_puntuali = True
+    repo = helpers.get_fascicoli()
+    rows = []
+    if getattr(repo, "_studio_db", None) is None:
+        items = [item for item in repo.tutti() if (not item.id_cliente or cliente_visibile(item.id_cliente))
+                 and fascicolo_accessibile(item.id, carica=lambda _, current=item: current)]
+        return items[offset:offset+3], offset+3 if len(items) > offset+3 else None
+    from web.services.fascicoli_list_runtime import build_fascicoli_list_request
+
+    access = None if allowed("clienti.leggi") else clienti_condivisi_con_utente()
+    # Do not materialize an entire large practice archive for each spoken turn.
+    for _ in range(4):
+        page, index = divmod(offset, 100)
+        payload = build_fascicoli_list_request(pagina_lex=True, query="", page=page+1,
+                                              page_size=100, client_keys=access)
+        for row in payload["items"][index:]:
+            item = case_by_id(row["id"])
+            if item and (not item.id_cliente or cliente_visibile(item.id_cliente)):
+                if len(rows) == 3:
+                    return rows, offset
+                rows.append(item)
+            offset += 1
+        if page+1 >= payload["pagination"]["pages"]:
+            return rows, None
+        offset = (page+1)*100
+    return rows, offset

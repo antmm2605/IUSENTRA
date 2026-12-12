@@ -245,6 +245,54 @@ function begin(message) {
   return active.signal
 }
 
+function waitingForAnswer(raw, spoken, signal) {
+  const wait = new AbortController()
+  const cancel = ()=>wait.abort()
+  signal.addEventListener('abort',cancel,{once:true})
+  const message = /\b(?:articolo|art|norma|codice)\b/i.test(raw) ? 'Un attimo, controllo il riferimento normativo.'
+    : /\b(?:fascicolo|pratica|causa|rg)\b/i.test(raw) ? 'Un attimo, avvocato, consulto la pratica.'
+    : /\b(?:udienze?|udienza|agenda|appuntamenti|riunioni)\b/i.test(raw) ? 'Un momento, controllo l’agenda.'
+    : /\bpec\b/i.test(raw) ? 'Un attimo, verifico la posta certificata.'
+    : 'Un momento, avvocato, sto controllando.'
+  const show = setTimeout(()=>{
+    status.textContent = message
+    if (spoken) void waitingVoice(message,wait.signal).catch(()=>{})
+  },1300)
+  const longer = setTimeout(()=>{
+    status.textContent = 'La verifica richiede ancora qualche secondo. Può interromperla in qualsiasi momento.'
+  },8500)
+  wait.signal.addEventListener('abort',()=>{
+    clearTimeout(show)
+    clearTimeout(longer)
+    signal.removeEventListener('abort',cancel)
+  },{once:true})
+  return cancel
+}
+
+async function waitingVoice(message,signal) {
+  const synth = window.speechSynthesis
+  const local = synth?.getVoices().find(v=>v.localService && /^it(-|$)/i.test(v.lang))
+  if (local) {
+    const speech = new SpeechSynthesisUtterance(message)
+    speech.voice = local
+    speech.lang = local.lang
+    const cancel = ()=>synth.cancel()
+    speech.onend = speech.onerror = ()=>signal.removeEventListener('abort',cancel)
+    signal.addEventListener('abort',cancel,{once:true})
+    synth.speak(speech)
+  } else if (serverAudio) {
+    const ctx = audioContext()
+    const response = await audioRequest(message,'text/plain',signal)
+    const audio = await ctx.decodeAudioData(await response.arrayBuffer())
+    if (signal.aborted || ctx.state !== 'running') return
+    const player = ctx.createBufferSource()
+    player.buffer = audio
+    player.connect(ctx.destination)
+    signal.addEventListener('abort',()=>player.stop(),{once:true})
+    player.start()
+  }
+}
+
 async function ask(raw,spoken) {
   const suggestion = suggerimento(raw)
   if (suggestion) {
@@ -256,6 +304,7 @@ async function ask(raw,spoken) {
     return
   }
   const signal = begin('Verifico i permessi…')
+  const finishWaiting = portal ? ()=>{} : waitingForAnswer(raw,spoken,signal)
   reply.textContent = input.value = ''
   transcript.textContent = 'Tu: ' + raw
   citation.textContent = ''
@@ -291,6 +340,8 @@ async function ask(raw,spoken) {
       root.querySelector('.lex-apri').hidden = true
     }
     return
+  } finally {
+    finishWaiting()
   }
   if (!spoken) return stop()
   if (android && serverAudio) return readOnServer(signal)

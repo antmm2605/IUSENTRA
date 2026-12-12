@@ -32,7 +32,10 @@ def _source_revision(db):
             if not suffix:
                 raise
             s = None
-        result.append((s.st_dev,s.st_ino,s.st_size,s.st_mtime_ns,s.st_ctime_ns)
+        # SQLite may reapply the sidecar mode while opening a read-only WAL.
+        # Its ctime is not a content revision. Keep inode/bytes/mtime and
+        # separately require an unchanged SQLite data_version.
+        result.append((s.st_dev,s.st_ino,s.st_size,s.st_mtime_ns,s.st_ctime_ns if not suffix else None)
                       if s is not None and (not suffix or s.st_size) else None)
     return tuple(result)
 
@@ -66,11 +69,26 @@ def prepare(db: Path, vectors: Path, private_root: Path, *, disk_reserve: int = 
     stage=Path(tempfile.mkdtemp(prefix=".normattiva-",dir=private_root))
     try:
         with closing(sqlite3.connect(db.resolve(strict=True).as_uri()+"?mode=ro",uri=True,timeout=5)) as reader:
+            reader.execute("PRAGMA query_only=ON")
+            # Establish the native WAL read connection before taking the
+            # revision; opening SQLite itself can initialize coordination.
+            reader.execute("SELECT name FROM sqlite_schema LIMIT 1").fetchone()
             version=reader.execute("PRAGMA data_version").fetchone()[0]
+            opened=_source_revision(db)
+            if opened[0]!=before[0]:
+                raise ValueError("public SQL main changed while opening")
+            opened_sidecar_bytes=sum(x[2] for x in opened[1:] if x is not None)
+            old_wal_bytes=before[1][2] if before[1] else 0
+            if shutil.disk_usage(private_root).free < size-old_wal_bytes+opened_sidecar_bytes+disk_reserve:
+                raise OSError("insufficient free disk after opening catalogue")
             stage_catalogue(reader,stage/DB_NAME,seconds=900)
             vector_hashes=stage_vector_generation(vectors,stage/VECTOR_DIR)
-            if _source_revision(db) != before or reader.execute("PRAGMA data_version").fetchone()[0] != version:
-                raise ValueError("public SQL source changed during collection")
+            after=_source_revision(db)
+            changed=[part for part,old,new in zip(("main","wal","journal"),opened,after,strict=True) if old!=new]
+            if reader.execute("PRAGMA data_version").fetchone()[0] != version:
+                changed.append("data_version")
+            if changed:
+                raise ValueError("public SQL source changed during collection: "+",".join(changed))
         proof=attest_pair(stage/DB_NAME,stage/VECTOR_DIR,verify=verify)
         with (stage/DB_NAME).open("rb") as f:
             sql_hash=file_digest(f,"sha256").hexdigest()

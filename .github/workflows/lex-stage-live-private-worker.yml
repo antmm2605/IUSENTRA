@@ -22,11 +22,17 @@ jobs:
           set -euo pipefail
           deadline=$((SECONDS+2900))
           while (( SECONDS < deadline )); do
-            run=$(timeout 15 gh api "repos/$GITHUB_REPOSITORY/actions/runs/48852121591")
-            jq -e '.head_sha == "c7c10a2e46ada1e52bf0a43dc6edadfc3a260a39" and
+            run=$(timeout 15 gh api "repos/$GITHUB_REPOSITORY/actions/runs/48920888094")
+            jq -e '.head_sha == "dbbd48a30d0edebbd55a5d8824132de37f962e93" and
               .head_branch == "dot/lex-startup-lock-owner" and .run_attempt == 1' <<< "$run" >/dev/null
             if [[ "$(jq -r '.status' <<< "$run")" == completed ]]; then
               jq -e '.conclusion == "success"' <<< "$run" >/dev/null
+              test "$(gh api "repos/$GITHUB_REPOSITORY/actions/jobs/150459529281" --jq .conclusion)" = success
+              proof=$(gh run view 48920888094 --job 150459529281 --log)
+              grep -Eq 'Z LEX_DEDICATED_READ_ONLY_APP_BINDS_VERIFIED_NO_GRANT$' <<< "$proof"
+              grep -Eq 'Z LEX_NORMATTIVA_RANKS_ACTUAL ' <<< "$proof"
+              test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = 1e73d207feb40579a6df6452645cd84103567164
+              unset proof
               echo LEX_EXACT_ROOTLESS_VERIFICATION_GATE_PASSED
               exit 0
             fi

@@ -11,7 +11,7 @@ import time
 
 BASE = Path("/opt/iusentra")
 ROOT = BASE / "lex-voice-private"
-WEB = "2100ef3bff8393406fb67fe429301a804c4467de"
+WEB = "1e73d207feb40579a6df6452645cd84103567164"
 
 def verify(condition):
     if not condition:
@@ -59,10 +59,12 @@ def stage(expected_fs, expected_process):
         verify(app["State"]["Health"]["Status"] == "healthy" and app["Config"]["User"] == "100:101"
                and app["Config"]["Image"] == "iusentra-app:" + WEB
                and "IUSENTRA_LEX_PRIVATE_DEMO=1" not in app["Config"].get("Env", [])
-               and any(m["Source"] == str(BASE) and m["Destination"] == "/host/opt/iusentra"
-                   and m["Type"] == "bind" and not m["RW"] for m in app["Mounts"]))
+               and all(sum(m["Source"] == str(ROOT / leaf)
+                   and m["Destination"] == "/run/iusentra-lex-voice-private/" + leaf
+                   and m["Type"] == "bind" and not m["RW"] for m in app["Mounts"]) == 1
+                   for leaf in ("control", "socket")))
         verify(not docker(["ps","-aq","--filter","name=^/lex-voice-private$"]))
-        verify(not os.path.lexists(ROOT))
+        mode(ROOT, (0,0), 0o711)
         # The same verifier used by the exact worker artifact gate is inlined.
         verify(src_match and fs == expected_fs and config == expected_process)
         verify(docker(["image","inspect","-f","{{.Id}}",image_id]) == image_id)
@@ -70,18 +72,10 @@ def stage(expected_fs, expected_process):
                         if line.startswith("MemAvailable:"))) >= 5 * 1024 * 1024)
         control, sockdir = ROOT / "control", ROOT / "socket"
         marker = secrets.token_hex(16)
-        owned = []
+        for path in (control, sockdir):
+            mode(path, (100,101), 0o700)
+            verify(not any(path.iterdir()))
         try:
-            ROOT.mkdir(mode=0o711)
-            owned.append(ROOT)
-            # Apply the exact mode only to the directory just created.
-            ROOT.chmod(0o711)
-            mode(ROOT, (0,0), 0o711)
-            for path in (control, sockdir):
-                path.mkdir(mode=0o700)
-                owned.append(path)
-                os.chown(path, 100,101)
-                mode(path, (100,101), 0o700)
             args = build_worker_args(image_id, sockdir)
             args[2:2] = ["--label","it.iusentra.lex.private_stage=" + marker, "--env","PYTHONPATH=/app"]
             cid = docker(args[1:], timeout=30)
@@ -111,7 +105,7 @@ import numpy as np
 from experiments.lex_voice.audio_ipc import AudioClient
 from pathlib import Path
 assert (os.geteuid(), os.getegid()) == (100, 101)
-client = AudioClient(Path('/host/opt/iusentra/lex-voice-private/socket/speech.sock'))
+client = AudioClient(Path('/run/iusentra-lex-voice-private/socket/speech.sock'))
 audio = client.synthesize('Quando ho la prossima udienza?')
 assert audio[:4] == b'RIFF' and len(audio) > 1024
 with wave.open(io.BytesIO(audio), 'rb') as wav:
@@ -133,14 +127,14 @@ print('LEX_STAGED_NATIVE_APP_SOCKET_FIXTURE_OK')
             except subprocess.CalledProcessError:
                 diag = """import errno,os,socket,stat
 from pathlib import Path
-paths=['/host','/host/opt','/host/opt/iusentra','/host/opt/iusentra/lex-voice-private',
-       '/host/opt/iusentra/lex-voice-private/socket','/host/opt/iusentra/lex-voice-private/socket/speech.sock']
+paths=['/run','/run/iusentra-lex-voice-private','/run/iusentra-lex-voice-private/socket',
+       '/run/iusentra-lex-voice-private/socket/speech.sock']
 print('LEX_SOCKET_PROBE_RUNTIME_UID',os.geteuid(),os.getegid())
 for i,p in enumerate(paths):
     try:
         info=Path(p).lstat()
         print('LEX_SOCKET_PATH_METADATA',i,oct(stat.S_IMODE(info.st_mode)),info.st_uid,info.st_gid,
-              os.access(p,os.X_OK if i<5 else os.W_OK))
+              os.access(p,os.X_OK if i<len(paths)-1 else os.W_OK))
     except OSError as e: print('LEX_SOCKET_PATH_REFUSED',i,errno.errorcode.get(e.errno,'unknown'))
 s=socket.socket(socket.AF_UNIX,socket.SOCK_STREAM)
 s.settimeout(2)
@@ -160,13 +154,13 @@ finally: s.close()
                                 "--filter","label=it.iusentra.lex.private_stage=" + marker])
                 if re.fullmatch(r"[a-f0-9]{12,64}", own_id):
                     docker(["rm","-f",own_id])
-                if sockdir in owned:
+                # The official release owns both persistent source directories.
+                # Remove only the new socket if this transaction proved ownership of the worker.
+                if re.fullmatch(r"[a-f0-9]{12,64}", own_id):
                     socket = sockdir / "speech.sock"
                     if os.path.lexists(socket):
                         mode(socket, (100,101), 0o600, is_dir=False)
                         socket.unlink()
-                for path in reversed(owned):
-                    path.rmdir()
             except Exception:
                 print("LEX_WORKER_STAGING_CLEANUP_NEEDS_REVIEW", flush=True)
             raise

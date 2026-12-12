@@ -623,6 +623,9 @@ def test_lex_microfono_accesso_audio_e_permessi(tmp_path, monkeypatch):
             with client.session_transaction() as state:
                 headers = {"X-CSRF-Token": state["_csrf_token"]}
             assert client.post(url, data=audio, content_type="audio/wav").status_code == 403
+            assert client.post(url, data=audio, content_type="audio/wav", headers=headers).status_code == 503
+            assert worker.transcribe.call_count == int(portal)
+            app.config["LEX_GENERAL_SERVER_AUDIO_ENABLED"] = True
             assert client.post(url, data=b"bad", content_type="audio/wav", headers=headers).status_code == 400
             assert client.post(url, data=bytes(480045), content_type="audio/wav", headers=headers).status_code == 413
             if portal:
@@ -633,4 +636,5 @@ def test_lex_microfono_accesso_audio_e_permessi(tmp_path, monkeypatch):
             assert "no-store" in res.headers["Cache-Control"]
             res = client.post(url, data="udienze", content_type="text/plain", headers=headers)
             assert res.data == audio and res.mimetype == "audio/wav"
+            app.config.pop("LEX_GENERAL_SERVER_AUDIO_ENABLED", None)
     assert worker.transcribe.call_count == worker.synthesize.call_count == 2

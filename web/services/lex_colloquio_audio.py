@@ -6,7 +6,7 @@ import os
 import struct
 from threading import BoundedSemaphore
 
-from flask import Response, jsonify, request, session
+from flask import Response, current_app, jsonify, request, session
 
 from lex.voice_demo_host import WORKER_SOCKET, private_socket_ready
 
@@ -40,6 +40,10 @@ def audio_response():
         return error(403)
     if request.headers.get("Sec-Fetch-Site", "same-origin") != "same-origin":
         return error(403)
+    # The fictional pilot has its own authorization and never uses this endpoint.
+    # A wider rollout needs explicit app configuration, not just a live worker.
+    if current_app.config.get("LEX_GENERAL_SERVER_AUDIO_ENABLED") is not True:
+        return error(503)
     limits = {"audio/wav": 480044, "text/plain": 1200}
     if request.mimetype not in limits:
         return error(415)

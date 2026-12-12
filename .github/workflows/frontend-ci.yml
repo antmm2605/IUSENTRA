@@ -110,6 +110,10 @@ jobs:
             echo "Download di Chromium non riuscito (tentativo $attempt)."
           done
           exit 1
+      - name: Test Lex read-only in browser and simulated Android
+        run: |
+          node frontend/scripts/check-lex-read.mjs
+          node frontend/scripts/check-lex-android-read.mjs
       - name: Test stories and accessibility
         run: pnpm --filter @iusentra/studio test:storybook
       - name: Build static Storybook

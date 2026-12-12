@@ -1482,11 +1482,12 @@ paths:
       tags:
       - Portale Cliente
       summary: 'Portale cliente con link personale: POST /api/v1/pubblico/portale/{token}/lex-audio'
-      description: Trascrizione italiana di audio WAV PCM mono a 16 kHz o lettura di testo in memoria. Richiede link cliente
-        valido, permesso di lettura e conferma CSRF.
+      description: Trascrizione italiana di audio WAV PCM mono a 16 kHz o lettura di testo in memoria. Richiede abilitazione
+        esplicita, sessione del portale, link cliente valido, permesso di lettura e conferma CSRF.
       operationId: reactUi_portale_lex_audio_post
       security:
       - clientPortalToken: []
+        cookieSession: []
       parameters:
       - name: token
         in: path
@@ -1539,7 +1540,7 @@ paths:
         '415':
           $ref: '#/components/responses/UnsupportedMediaType'
         '503':
-          description: Motore vocale non disponibile.
+          description: Audio server non abilitato oppure motore vocale non disponibile.
       x-priority: P1
       x-rbac-permission: token del link valido (410 se scaduto) + permessi della scheda portale
       x-feature-flag: non applicabile o governato dalla route collegata

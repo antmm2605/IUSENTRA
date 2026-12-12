@@ -1,0 +1,130 @@
+import {chromium, devices} from 'playwright'
+import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+
+const web = name=>readFileSync(new URL('../../web/'+name,import.meta.url),'utf8')
+const browser = await chromium.launch({executablePath:process.env.CHROMIUM_PATH})
+try {
+  for (const [portal, enabled] of [[false,false],[false,true],[true,true]]) {
+    const page = await browser.newPage({...devices['Pixel 7']})
+    page.setDefaultTimeout(5000)
+    const account = {user:{username:'utente'},tenant:{slug:'studio'},permissions:['agenda.leggi']}
+    const context = portal ? '<div id="portale-token-react-root" data-token="test"></div>' :
+      '<script type="application/json" id="iusentra-react-bootstrap">'+JSON.stringify(account)+'</script>'
+    const template = web('templates/_lex_colloquio.html').replace(/data-server-audio="[^"]+"/,
+      'data-server-audio="'+(enabled?'enabled':'disabled')+'"')
+    const html = '<meta name="csrf-token" content="synthetic-csrf">'+context+template
+    const audioPath = portal ? '/api/v1/pubblico/portale/test/lex-audio' : '/api/dashboard/lex-audio'
+    const summaryPath = portal ? '/api/v1/pubblico/portale/test' : '/api/dashboard/today'
+    const questions = portal ? ['Quali fascicoli ho oggi?', 'Fascicoli'] : ['Qual è la prossima udienza?', 'Udienze di oggi']
+    const expected = portal ? 'Caso A' : 'Udienza A'
+    const date = '2026-12-12'
+    let denied = false
+    const requests = []
+    const spoken = []
+    await page.route('https://lex.test/**',async route=>{
+      const req = route.request()
+      const path = new URL(req.url()).pathname
+      if (path === '/') return route.fulfill({contentType:'text/html; charset=utf-8',body:html})
+      if (path === '/static/js/lex-colloquio.js') return route.fulfill({
+        contentType:'text/javascript',body:web('static/js/lex-colloquio.js'),
+      })
+      if (path === '/favicon.ico') return route.fulfill({status:404})
+      if (path === summaryPath) {
+        assert.equal(req.method(),'GET')
+        return route.fulfill({json:portal
+          ? {ok:true,sezione:'home',permessi:{vedi_fascicoli:true},fascicoli:[{titolo:expected,stato:'aperto'}]}
+          : {ok:true,username:'utente',tenant:'studio',date,permissions:account.permissions,
+            items:[{date,type:'hearing',title:expected}]}})
+      }
+      assert.equal(path,audioPath)
+      assert.equal(req.method(),'POST')
+      assert.equal(req.headers()['x-csrf-token'],'synthetic-csrf')
+      const media = req.headers()['content-type']
+      if (media === 'audio/wav') {
+        const wav = req.postDataBuffer()
+        assert.equal(wav.toString('ascii',0,4),'RIFF')
+        assert.equal(wav.toString('ascii',8,12),'WAVE')
+        assert.equal(wav.readUInt32LE(24),16000)
+        assert.equal(wav.readUInt16LE(22),1)
+        assert.equal(wav.readUInt16LE(34),16)
+        assert.equal(wav.readUInt32LE(40),wav.length-44)
+        requests.push(media)
+        if (denied) return route.fulfill({status:portal?410:403,body:''})
+        return route.fulfill({json:{text:questions.shift()}})
+      }
+      assert.equal(media,'text/plain')
+      spoken.push(req.postData())
+      return route.fulfill({contentType:'audio/wav',body:Buffer.from('synthetic')})
+    })
+    await page.addInitScript(()=>{
+      Object.defineProperty(window,'SpeechRecognition',{value:undefined})
+      Object.defineProperty(window,'webkitSpeechRecognition',{value:undefined})
+      window.audioCaptures = window.audioReleases = window.audioPlays = 0
+      window.denyMic = true
+      Object.defineProperty(navigator.mediaDevices,'getUserMedia',{value:async()=>{
+        if(window.denyMic) throw new DOMException('Denied','NotAllowedError')
+        window.audioCaptures++
+        return {getTracks:()=>[{stop:()=>window.audioReleases++}]}
+      }})
+      window.AudioContext = class {
+        sampleRate=16000
+        state='running'
+        audioWorklet={addModule:async url=>{
+          if (!url.startsWith('/static/js/lex-microfono.js')) throw Error('audio worklet mancante')
+        }}
+        createMediaStreamSource(){return {connect(){},disconnect(){}}}
+        decodeAudioData(data){return Promise.resolve(data)}
+        close(){this.state='closed';return Promise.resolve()}
+        createBufferSource(){return {connect(){},start(){
+          window.audioPlays++
+          this.timer=setTimeout(()=>this.onended(),30)
+        },stop(){clearTimeout(this.timer)}}}
+      }
+      window.AudioWorkletNode=class {
+        port={close(){}}
+        connect(){window.sampleTap=this.port}
+        disconnect(){window.sampleTap=null}
+      }
+    })
+    await page.goto('https://lex.test/')
+    await page.getByRole('button',{name:'Parla con Lex · riepilogo',exact:true}).click()
+    await page.getByRole('button',{name:'Avvia voce',exact:true}).click()
+    if (!enabled) {
+      await page.getByText(/Riconoscimento italiano locale non disponibile/).waitFor()
+      assert.equal(await page.evaluate(()=>window.audioCaptures),0)
+      assert.equal(requests.length,0)
+      await page.close()
+      continue
+    }
+    await page.getByText('Microfono negato.',{exact:false}).waitFor()
+    assert.equal(requests.length,0)
+    await page.evaluate(()=>window.denyMic=false)
+    await page.getByRole('button',{name:'Avvia voce',exact:true}).click()
+    const turn = async n=>{
+      await page.waitForFunction(count=>window.sampleTap?.onmessage && window.audioCaptures===count,n)
+      await page.evaluate(()=>{
+        const tap=window.sampleTap.onmessage
+        for(let i=0;i<6;i++) tap({data:new Float32Array(640).fill(.04)})
+        for(let i=0;i<23;i++) tap({data:new Float32Array(640)})
+      })
+    }
+    await turn(1)
+    await page.waitForFunction(()=>window.audioPlays===1)
+    assert.match(spoken[0],/Posso solo leggere il riepilogo/)
+    assert.doesNotMatch(spoken[0],new RegExp(expected))
+    await turn(2)
+    await page.waitForFunction(()=>window.audioPlays===2)
+    assert.match(spoken[1],new RegExp(expected))
+    denied=true
+    await turn(3)
+    await page.getByText(/Accesso scaduto o permessi modificati/).waitFor()
+    assert.equal(requests.length,3)
+    assert.equal(spoken.length,2)
+    assert.equal(await page.evaluate(()=>window.audioReleases),3)
+    await page.getByRole('button',{name:'Termina colloquio'}).click()
+    assert.equal(await page.getByRole('dialog').isVisible(),false)
+    await page.close()
+  }
+  console.log('OK Chrome Android simulato: studio e portale, audio nei due sensi, ripresa, revoca e arresto')
+} finally { await browser.close() }

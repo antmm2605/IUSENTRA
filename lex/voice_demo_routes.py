@@ -62,15 +62,24 @@ def register_voice_demo_from_env(app):
         return False
     managed = transport == "portainer-bind"
     socket_path = WORKER_SOCKET if managed else _SOCKET
-    grant_json = read_enrollment(ENROLLMENT_FILE, runtime_uid) if managed else os.getenv("IUSENTRA_LEX_PRIVATE_DEMO_GRANT", "")
-    try:
-        if not grant_json or len(grant_json) > 1024:
-            return False
-        grant = load_demo_grant(enabled=True, entry=json.loads(grant_json))
-    except ValueError:
-        return False
+    deferred = managed and os.getenv("IUSENTRA_LEX_PRIVATE_DEMO_DEFERRED") == "1"
+
+    def decode_grant(raw):
+        try:
+            if not raw or len(raw) > 1024:
+                return None
+            return load_demo_grant(enabled=True, entry=json.loads(raw))
+        except ValueError:
+            return None
+
+    def managed_grant():
+        return decode_grant(read_enrollment(ENROLLMENT_FILE, runtime_uid))
+
+    grant_json = "" if deferred else (read_enrollment(ENROLLMENT_FILE, runtime_uid)
+                 if managed else os.getenv("IUSENTRA_LEX_PRIVATE_DEMO_GRANT", ""))
+    grant = decode_grant(grant_json)
     redis_url = app.config.get("REDIS_URL")
-    if grant is None or not redis_url:
+    if (grant is None and not deferred) or not redis_url:
         return False
     try:
         from redis import Redis
@@ -86,34 +95,47 @@ def register_voice_demo_from_env(app):
         worker=AudioClient(socket_path), classify=classify_voice_intent,
         expected_origin="https://app.iusentra.it",
         worker_ready=lambda: private_socket_ready(socket_path, runtime_uid),
-        grant_current=lambda: not managed or read_enrollment(ENROLLMENT_FILE, runtime_uid) == grant_json,
+        grant_current=lambda: deferred or not managed or read_enrollment(ENROLLMENT_FILE, runtime_uid) == grant_json,
+        grant_provider=managed_grant if deferred else None,
     )
 
 
 def register_voice_demo(app, *, grant, store, worker, classify, expected_origin, worker_ready,
-                        grant_current=lambda: True):
+                        grant_current=lambda: True, grant_provider=None):
     """Register only after explicit enrollment; isolated tests inject local dependencies."""
-    if grant is None or not expected_origin.startswith("https://"):
+    if (grant is None and grant_provider is None) or not expected_origin.startswith("https://"):
         return False
     demo = Blueprint("lex_voice_demo", __name__, url_prefix=_PREFIX)
     slots = BoundedSemaphore(1)
 
+    def current_access(required=None):
+        if request.host_url.rstrip("/") != expected_origin or not grant_current():
+            return None
+        active = grant if grant_provider is None else grant_provider()
+        if active is None or (required is not None and active != required):
+            return None
+        owner = authenticated_demo_owner(active)
+        return (owner, active) if owner else None
+
     def admitted():
-        owner = authenticated_demo_owner(grant)
-        if not owner or request.host_url.rstrip("/") != expected_origin or not grant_current():
+        identity = current_access()
+        if identity is None:
             abort(404)
-        return owner
+        return identity
 
     def authorize():
-        tenant, user_id = admitted()
+        (tenant, user_id), active = admitted()
         supplied = request.headers.get("X-CSRF-Token", "")
         csrf = session.get("_csrf_token")
         if (request.headers.get("Origin") != expected_origin or not isinstance(csrf, str)
                 or not 16 <= len(csrf) <= 256 or not csrf.isascii() or not supplied.isascii()
                 or not hmac.compare_digest(csrf, supplied)):
             abort(403)
-        raw = json.dumps([tenant, user_id, csrf], separators=(",", ":")).encode()
-        return "iusentra:lex:private-demo:v1:" + hashlib.sha256(raw).hexdigest()
+        components = [tenant, user_id, csrf]
+        if grant_provider is not None:
+            components += [active.starts_at.isoformat(), active.expires_at.isoformat()]
+        raw = json.dumps(components, separators=(",", ":")).encode()
+        return "iusentra:lex:private-demo:v1:" + hashlib.sha256(raw).hexdigest(), active
 
     @demo.after_request
     def no_cache(response):
@@ -128,11 +150,11 @@ def register_voice_demo(app, *, grant, store, worker, classify, expected_origin,
             return False
 
     def view_request():
-        key = authorize()
+        key, active = authorize()
         token, seq = request.headers.get("X-Lex-View", ""), request.headers.get("X-Voice-Seq", "")
         if not _TOKEN.fullmatch(token) or not _SEQ.fullmatch(seq):
             abort(404)
-        return key, token, int(seq)
+        return (key, token, int(seq)), active
 
     @demo.get("/stato")
     def status():
@@ -154,7 +176,7 @@ def register_voice_demo(app, *, grant, store, worker, classify, expected_origin,
 
     @demo.post("/vista")
     def open_view():
-        key = authorize()
+        key, _active = authorize()
         if request.content_length is None or not 0 < request.content_length <= 256:
             abort(413)
         if request.get_json(silent=True) != {"case": DEMO_CASE}:
@@ -170,14 +192,14 @@ def register_voice_demo(app, *, grant, store, worker, classify, expected_origin,
 
     @demo.post("/annulla")
     def cancel():
-        view = view_request()
+        view, _active = view_request()
         if not transition(*view, "cancel"):
             abort(404)
         return "", 204
 
     @demo.post("/turno")
     def turn():
-        view = view_request()
+        view, active = view_request()
         if (request.mimetype != "audio/wav" or request.content_length is None
                 or not 44 < request.content_length <= MAX_WAV_BYTES):
             abort(415)
@@ -188,7 +210,7 @@ def register_voice_demo(app, *, grant, store, worker, classify, expected_origin,
                 abort(409)
 
             def still_current():
-                return bool(authenticated_demo_owner(grant)) and grant_current() and transition(*view, "check")
+                return current_access(required=active) is not None and transition(*view, "check")
 
             try:
                 text, wav = run_demo_turn(
@@ -202,15 +224,12 @@ def register_voice_demo(app, *, grant, store, worker, classify, expected_origin,
             slots.release()
 
     app.register_blueprint(demo)
-    app.extensions["lex_voice_demo"] = (grant, expected_origin, grant_current)
+    app.extensions["lex_voice_demo"] = current_access
     return True
 
 
 def active_demo_case():
     entry = current_app.extensions.get("lex_voice_demo")
-    if entry is None:
+    if not callable(entry):
         return ""
-    grant, expected_origin, grant_current = entry
-    if request.host_url.rstrip("/") != expected_origin:
-        return ""
-    return DEMO_CASE if authenticated_demo_owner(grant) and grant_current() else ""
+    return DEMO_CASE if entry() is not None else ""

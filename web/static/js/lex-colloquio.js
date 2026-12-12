@@ -52,15 +52,22 @@ function describe(keys) {
   root.hidden = !keys.length
 }
 
-function answer(raw,data) {
-  const q = raw.trim().toLowerCase()
+function answer(raw, data) {
+  const q = raw.trim().toLocaleLowerCase('it-IT').replace(/[.!?]+$/, '').trim().replace(/\s+/gu, ' ')
   const keys = Object.keys(data)
-  const next = last?.more && /^continua[.!?]?$/.test(q)
-  const topic = next ? last.topic : keys.find(t=>new RegExp('\\b'+t.slice(0,-1)+'[aeio]\\b').test(q))
+  const next = last?.more && q === 'continua'
+  // Only accept an explicit request for one displayed category, not any
+  // sentence that happens to contain its name. For example, PEC delivery
+  // and a future hearing are not answered by today's rows.
+  const aliases = {udienze:'udienz[ae]', appuntamenti:'appuntament[oi]',
+    scadenze:'scadenz[ae]', fascicoli:'fascicol[oi]'}
+  const topic = next ? last.topic : keys.find(key => aliases[key] && new RegExp(
+    '^(?:(?:quali?|che|mostra(?:mi)?|leggi(?:mi)?|elenca(?:mi)?|dimmi) )?(?:(?:il|i|la|le|gli) )?' +
+    aliases[key] + (portal ? '(?: (?:ho|ci sono))?$' : '(?: (?:ho|ci sono|di oggi|oggi|ho oggi|ci sono oggi))?$'),
+    'u').test(q))
   const offset = next ? last.offset + 3 : 0
   last = null
-  if (!topic || !keys.includes(topic) || /\b(domani|ieri|settimana|mese|cancella|crea|sposta|invia|modifica)\b/.test(q))
-    return 'Posso solo leggere il riepilogo disponibile. Chiedimi di ' + keys.join(', ') + '.'
+  if (!topic || !keys.includes(topic)) return 'Posso solo leggere il riepilogo disponibile. Chiedimi di ' + keys.join(', ') + '.'
   const rows = data[topic]
   const more = rows.length > offset + 3
   last = {topic,offset,more}
@@ -70,6 +77,7 @@ function answer(raw,data) {
 
 const send = root.querySelector('[data-invia]')
 const android = /Android/i.test(navigator.userAgent)
+const serverAudio = root.dataset.serverAudio === 'enabled'
 let context, moduleReady
 function audioContext() {
   if (!context || context.state === 'closed') {
@@ -122,6 +130,7 @@ async function capture(signal) {
   let stream, source, tap, finished = false
   const frames = []
   function release() {
+    if (finished) return
     finished = true
     if (tap) {
       tap.port.onmessage = null
@@ -183,6 +192,7 @@ async function capture(signal) {
 }
 
 async function readOnServer(signal, remaining = reply.textContent) {
+  if (!serverAudio) return stop('Voce italiana locale non disponibile. Leggi la risposta.')
   try {
     const ctx = audioContext()
     const characters = [...remaining]
@@ -258,7 +268,7 @@ async function ask(raw,spoken) {
     return
   }
   if (!spoken) return stop()
-  if (android) return readOnServer(signal)
+  if (android && serverAudio) return readOnServer(signal)
   const synth = window.speechSynthesis
   const local = synth?.getVoices().find(v=>v.localService && /^it(-|$)/i.test(v.lang))
   if (!local) return readOnServer(signal)
@@ -280,7 +290,7 @@ async function listen() {
   const signal = begin('Verifico il riconoscimento locale…')
   const Engine = window.SpeechRecognition || window.webkitSpeechRecognition
   try {
-    if (android && navigator.mediaDevices?.getUserMedia) return capture(signal)
+    if (android && serverAudio && navigator.mediaDevices?.getUserMedia) return capture(signal)
     window.speechSynthesis?.getVoices()
     if (!Engine?.available || await Engine.available({langs:['it-IT'],processLocally:true}) !== 'available') throw Error()
     if (signal.aborted) return
@@ -303,7 +313,9 @@ async function listen() {
     engine.start()
     status.textContent = 'In ascolto.'
   } catch {
-    if (!signal.aborted) return capture(signal)
+    if (signal.aborted) return
+    if (serverAudio) return capture(signal)
+    stop('Riconoscimento italiano locale non disponibile. Puoi scrivere la domanda.')
   }
 }
 

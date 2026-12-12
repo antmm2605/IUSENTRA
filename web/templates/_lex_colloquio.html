@@ -1,9 +1,9 @@
-<div id="lex-colloquio" hidden>
-  <button type="button" class="lex-apri" aria-haspopup="dialog">Parla con Lex</button>
+<div id="lex-colloquio" data-server-audio="{{ 'enabled' if config.get('LEX_GENERAL_SERVER_AUDIO_ENABLED') is sameas true else 'disabled' }}" hidden>
+  <button type="button" class="lex-apri" aria-haspopup="dialog">Parla con Lex · riepilogo</button>
   <dialog aria-labelledby="lex-colloquio-titolo">
     <h2 id="lex-colloquio-titolo">Parla con Lex</h2>
     <p data-ambito></p>
-    <p>Solo lettura. Su Android e sui dispositivi senza riconoscimento locale, l’audio viene elaborato dal server IUSENTRA. Il microfono si riattiva dopo ogni risposta vocale. Di’ “termina” per chiudere.</p>
+    <p>Solo lettura. {% if config.get('LEX_GENERAL_SERVER_AUDIO_ENABLED') is sameas true %}Se il riconoscimento locale non è disponibile, l’audio viene elaborato dal server IUSENTRA.{% else %}La voce del riepilogo richiede il riconoscimento italiano sul dispositivo.{% endif %} Il microfono si riattiva dopo ogni risposta vocale. Di’ “termina” per chiudere.</p>
     <button type="button" data-voce>Avvia voce</button>
     <button type="button" data-invia hidden>Invia ora</button>
     <p role="status"></p>

@@ -490,10 +490,11 @@ def _operation(endpoint: Endpoint, frontend_links: dict[str, tuple[str, str]]) -
             operation["responses"]["413"] = _response_ref("PayloadTooLarge")
             operation["responses"]["415"] = _response_ref("UnsupportedMediaType")
     if endpoint.function == "portale_lex_audio":
+        operation["security"] = [{"clientPortalToken": [], "cookieSession": []}]
         binary = {"schema": {"type": "string", "format": "binary"}}
         operation["description"] = (
             "Trascrizione italiana di audio WAV PCM mono a 16 kHz o lettura di testo in memoria. "
-            "Richiede link cliente valido, permesso di lettura e conferma CSRF."
+            "Richiede abilitazione esplicita, sessione del portale, link cliente valido, permesso di lettura e conferma CSRF."
         )
         operation.setdefault("parameters", []).append({
             "name": "X-CSRF-Token", "in": "header", "required": True, "schema": {"type": "string"},
@@ -510,7 +511,7 @@ def _operation(endpoint: Endpoint, frontend_links: dict[str, tuple[str, str]]) -
         operation["responses"]["410"] = {"description": "Link scaduto o revocato."}
         operation["responses"]["413"] = _response_ref("PayloadTooLarge")
         operation["responses"]["415"] = _response_ref("UnsupportedMediaType")
-        operation["responses"]["503"] = {"description": "Motore vocale non disponibile."}
+        operation["responses"]["503"] = {"description": "Audio server non abilitato oppure motore vocale non disponibile."}
     if endpoint.function == "mediazione_organismo_sedi":
         operation["description"] = (
             "Consultazione autenticata dell'inventario SQL pubblico delle sedi ministeriali. "

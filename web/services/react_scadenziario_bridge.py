@@ -1231,6 +1231,11 @@ def _row(
     elif status == "ANNULLATO" and MARCATORE_SUPERATA in str(getattr(scadenza, "note", "") or ""):
         status_label = "Proposta superata"
     display_legal_label = _visible_legal_text((display_event or {}).get("detailTitle"), 112) if context_matched else ""
+    if (display_event or {}).get("writtenSubstitution"):
+        title = TITOLO_NOTE_127_TER
+        source_event_label = "Trattazione scritta"
+        remote_payload = {key: False if isinstance(value, bool) else "" for key, value in remote_payload.items()}
+        remote_payload.update(hearingMode="Trattazione scritta", hearingTime=display_event.get("timeLabel", ""))
     if display_legal_label and title.startswith(("Comunicazione", "Udienza da PEC")):
         title = display_legal_label
     if display_legal_label and title == display_legal_label:

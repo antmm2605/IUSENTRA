@@ -1370,6 +1370,48 @@ def _agenda_context_for_deadline(
     return None
 
 
+def _substitution(event, candidates):
+    """Solo stesso minuto e procedimento. Mai associare due impegni per il solo giorno."""
+    if event.get("legalLabel") == "Trattazione scritta":
+        return None
+    if event.get("kind") != "UDIENZA" and event.get("legalLabel") not in {"Udienza", "Fissazione udienza"}:
+        return None
+    moment = str(event.get("start") or "")[:16]
+    if len(moment) != 16 or moment.endswith("T00:00"):
+        return None
+    for other in candidates:
+        if other.get("legalLabel") != "Trattazione scritta" or str(other.get("start") or "")[:16] != moment:
+            continue
+        if other.get("status") in {"BOZZA", "ANNULLATO", "COMPLETATO"}:
+            continue
+        left = [_normal_context_key(event.get(k)) for k in ("matterId", "matterNumber", "matter", "court", "client")]
+        right = [_normal_context_key(other.get(k)) for k in ("matterId", "matterNumber", "matter", "court", "client")]
+        if any(a and b and a != b for a, b in zip(left[:2], right[:2])):
+            continue
+        if left[2] and right[2] and left[2].removeprefix("rg") != right[2].removeprefix("rg"):
+            continue
+        if any(left[i] and left[i] == right[i] for i in (0, 1)) or (
+            all(left[2:]) and left[2:] == right[2:]
+        ):
+            return other
+    return None
+
+
+def _resolve_written_events(events, selected):
+    written = {}
+    for item in events:
+        if item.get("legalLabel") == "Trattazione scritta":
+            written.setdefault(str(item.get("start") or "")[:16], []).append(item)
+    visible = []
+    for item in events:
+        match = _substitution(item, written.get(str(item.get("start") or "")[:16], ()))
+        if not match:
+            visible.append(item)
+        elif item.get("id") == selected:
+            selected = match["id"]
+    return visible, selected
+
+
 def _enrich_deadline_from_agenda(
     event: dict[str, Any],
     agenda_contexts: Iterable[dict[str, Any]],
@@ -1394,7 +1436,7 @@ def build_agenda_display_contexts(items: Iterable[Any]) -> list[dict[str, Any]]:
     """Normalizza una sola volta gli appuntamenti usati come contesto visibile."""
 
     contexts: list[dict[str, Any]] = []
-    for item in items:
+    for item in agenda_readings(items, keep_kind=True):
         event = _agenda_event(item)
         if event:
             contexts.append(event)
@@ -1419,7 +1461,12 @@ def build_deadline_display_event(
     )
     if event is None:
         return None
-    return _enrich_deadline_from_agenda(event, agenda_contexts)
+    contexts = list(agenda_contexts)
+    enriched = _enrich_deadline_from_agenda(event, contexts)
+    written = _substitution(enriched, contexts)
+    if written:
+        return dict(written, agendaContextMatched=True, writtenSubstitution=True, id=event["id"])
+    return enriched
 
 
 def _deadline_context_text(item: Any) -> str:
@@ -1687,6 +1734,8 @@ def build_react_agenda_payload(
                 event = _enrich_deadline_from_agenda(event, agenda_contexts)
                 events.append(event)
 
+    if not stato_storico:
+        events, selected_id = _resolve_written_events(events, selected_id)
     events = _dedupe_events(events)
     evento_selezionato = next((event for event in events if selected_id and event["id"] == selected_id), None)
     if evento_selezionato:

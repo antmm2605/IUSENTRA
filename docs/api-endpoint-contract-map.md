@@ -8,12 +8,12 @@ La mappa collega endpoint Flask reali, pagine App V2 e contratti OpenAPI. Gli en
 
 ## Sommario
 
-- Endpoint React API contrattualizzati: 485.
-- Endpoint P0/P1 contrattualizzati: 413.
+- Endpoint React API contrattualizzati: 486.
+- Endpoint P0/P1 contrattualizzati: 414.
 - Endpoint con provider verification 200 rappresentativa: 31.
 - Endpoint con provider verification auth-error: 442.
 - Endpoint pubblici della pagina di accesso (stato 200, scritture in errore sicuro senza credenziali): 3.
-- Endpoint pubblici Portale Cliente verificati con errore sicuro senza token valido: 40.
+- Endpoint pubblici Portale Cliente verificati con errore sicuro senza token valido: 41.
 - Endpoint P2/P3: mappati e completi per autenticazione/errori; success-body da raffinare quando la pagina passa a priorita superiore.
 
 | Area | Endpoint | Metodo | Pagina | Priorita | OpenAPI | Provider Test | RBAC | Flag | Tenant | Stato |
@@ -38,6 +38,7 @@ La mappa collega endpoint Flask reali, pagine App V2 e contratti OpenAPI. Gli en
 | Portale cliente con link personale | `/api/v1/pubblico/portale/{token}/documenti` | `GET` | Portale cliente con link personale | P1 | complete | client-token-error | `token del link valido (410 se scaduto) + permessi della scheda portale` | `n/a` | current_tenant | complete-client-token-error |
 | Portale cliente con link personale | `/api/v1/pubblico/portale/{token}/documenti/upload` | `POST` | Portale cliente con link personale | P1 | complete | client-token-error | `token del link valido (410 se scaduto) + permessi della scheda portale` | `n/a` | current_tenant | complete-client-token-error |
 | Portale cliente con link personale | `/api/v1/pubblico/portale/{token}/economici` | `GET` | Portale cliente con link personale | P1 | complete | client-token-error | `token del link valido (410 se scaduto) + permessi della scheda portale` | `n/a` | current_tenant | complete-client-token-error |
+| Portale cliente con link personale | `/api/v1/pubblico/portale/{token}/lex-audio` | `POST` | Portale cliente con link personale | P1 | complete | client-token-error | `token del link valido (410 se scaduto) + permessi della scheda portale` | `n/a` | current_tenant | complete-client-token-error |
 | Portale cliente con link personale | `/api/v1/pubblico/portale/{token}/preventivi/{id_preventivo}/accetta` | `POST` | Portale cliente con link personale | P1 | complete | client-token-error | `token del link valido (410 se scaduto) + permessi della scheda portale` | `n/a` | current_tenant | complete-client-token-error |
 | Portale cliente con link personale | `/api/v1/pubblico/portale/{token}/privacy` | `GET` | Portale cliente con link personale | P1 | complete | client-token-error | `token del link valido (410 se scaduto) + permessi della scheda portale` | `n/a` | current_tenant | complete-client-token-error |
 | Portale cliente con link personale | `/api/v1/pubblico/portale/{token}/privacy` | `POST` | Portale cliente con link personale | P1 | complete | client-token-error | `token del link valido (410 se scaduto) + permessi della scheda portale` | `n/a` | current_tenant | complete-client-token-error |

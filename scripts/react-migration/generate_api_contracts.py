@@ -517,6 +517,47 @@ def _operation(endpoint: Endpoint, frontend_links: dict[str, tuple[str, str]]) -
             }}},
         }
         operation["responses"]["503"] = {"description": "Archivio temporaneamente non leggibile; messaggio senza dettagli interni."}
+    if endpoint.function == "portale_lex_audio":
+        operation["description"] = (
+            "Trascrive una registrazione o sintetizza testo in sola memoria. "
+            "Richiede sessione del portale, link in corso di validità, permesso di lettura e CSRF same-origin. "
+            "Non restituisce dati del fascicolo e non conserva l'audio."
+        )
+        operation["security"] = [{"clientPortalToken": [], "cookieSession": []}]
+        operation["parameters"].append({
+            "name": "X-CSRF-Token", "in": "header", "required": True, "schema": {"type": "string"},
+        })
+        operation["x-rbac-permission"] = (
+            "Accesso home del portale e almeno uno tra vedi_fascicoli, vedi_appuntamenti e vedi_scadenze"
+        )
+        audio = {"type": "string", "format": "binary"}
+        operation["requestBody"] = {
+            "required": True,
+            "content": {
+                "audio/wav": {"schema": {**audio, "description": "PCM16 mono 16 kHz, massimo 480044 byte."}},
+                "text/plain": {"schema": {
+                    "type": "string", "minLength": 1, "maxLength": 400,
+                    "description": "Testo UTF-8 da leggere, massimo 1200 byte.",
+                }},
+            },
+        }
+        operation["responses"]["200"] = {
+            "description": "Trascrizione JSON per audio/wav; audio WAV per text/plain. Nessuna cache.",
+            "content": {
+                "application/json": {"schema": {
+                    "type": "object", "required": ["text"], "properties": {
+                        "text": {"type": "string", "maxLength": 300},
+                    },
+                }},
+                "audio/wav": {"schema": audio},
+            },
+        }
+        operation["responses"].update({
+            "410": {"description": "Link del portale scaduto o revocato."},
+            "413": {"description": "Corpo assente o oltre il limite consentito."},
+            "415": {"description": "Formato del corpo non supportato."},
+            "503": {"description": "Servizio audio temporaneamente indisponibile."},
+        })
     if endpoint.full_path.startswith('/api/fatturazione/'):
         from tools.invoice_receipts_contract import apply_receipt_contract
         apply_receipt_contract(operation, endpoint.method)

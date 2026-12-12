@@ -944,7 +944,7 @@ paths:
       tags:
       - Mandato
       summary: 'Link di pagamento cliente: GET /api/v1/pubblico/pagamenti/{token}'
-      description: 'Contratto fase 6 derivato da `pagamento_checkout` in `web/blueprints/api_v1_portale_token.py:228`. Pagina/area
+      description: 'Contratto fase 6 derivato da `pagamento_checkout` in `web/blueprints/api_v1_portale_token.py:240`. Pagina/area
         collegata: Link di pagamento cliente. I dati sono sempre nel tenant corrente; il client non puo'' forzare tenant/studio/user.'
       operationId: reactUi_pagamento_checkout_get
       security:
@@ -995,7 +995,7 @@ paths:
       tags:
       - Mandato
       summary: 'Link di pagamento cliente: POST /api/v1/pubblico/pagamenti/{token}/avvia'
-      description: 'Contratto fase 6 derivato da `pagamento_avvia` in `web/blueprints/api_v1_portale_token.py:240`. Pagina/area
+      description: 'Contratto fase 6 derivato da `pagamento_avvia` in `web/blueprints/api_v1_portale_token.py:252`. Pagina/area
         collegata: Link di pagamento cliente. I dati sono sempre nel tenant corrente; il client non puo'' forzare tenant/studio/user.'
       operationId: reactUi_pagamento_avvia_post
       security:
@@ -1049,7 +1049,7 @@ paths:
       tags:
       - Mandato
       summary: 'Link di pagamento cliente: GET /api/v1/pubblico/pagamenti/{token}/esito'
-      description: 'Contratto fase 6 derivato da `pagamento_esito` in `web/blueprints/api_v1_portale_token.py:271`. Pagina/area
+      description: 'Contratto fase 6 derivato da `pagamento_esito` in `web/blueprints/api_v1_portale_token.py:283`. Pagina/area
         collegata: Link di pagamento cliente. I dati sono sempre nel tenant corrente; il client non puo'' forzare tenant/studio/user.'
       operationId: reactUi_pagamento_esito_get
       security:
@@ -1100,7 +1100,7 @@ paths:
       tags:
       - Portale Cliente
       summary: 'Portale cliente con link personale: GET /api/v1/pubblico/portale/{token}'
-      description: 'Contratto fase 6 derivato da `portale_home` in `web/blueprints/api_v1_portale_token.py:137`. Pagina/area
+      description: 'Contratto fase 6 derivato da `portale_home` in `web/blueprints/api_v1_portale_token.py:149`. Pagina/area
         collegata: Portale cliente con link personale. I dati sono sempre nel tenant corrente; il client non puo'' forzare
         tenant/studio/user.'
       operationId: reactUi_portale_home_get
@@ -1152,7 +1152,7 @@ paths:
       tags:
       - Portale Cliente
       summary: 'Portale cliente con link personale: GET /api/v1/pubblico/portale/{token}/anagrafica'
-      description: 'Contratto fase 6 derivato da `portale_anagrafica` in `web/blueprints/api_v1_portale_token.py:209`. Pagina/area
+      description: 'Contratto fase 6 derivato da `portale_anagrafica` in `web/blueprints/api_v1_portale_token.py:221`. Pagina/area
         collegata: Portale cliente con link personale. I dati sono sempre nel tenant corrente; il client non puo'' forzare
         tenant/studio/user.'
       operationId: reactUi_portale_anagrafica_get
@@ -1203,7 +1203,7 @@ paths:
       tags:
       - Portale Cliente
       summary: 'Portale cliente con link personale: POST /api/v1/pubblico/portale/{token}/anagrafica'
-      description: 'Contratto fase 6 derivato da `portale_anagrafica_aggiorna` in `web/blueprints/api_v1_portale_token.py:215`.
+      description: 'Contratto fase 6 derivato da `portale_anagrafica_aggiorna` in `web/blueprints/api_v1_portale_token.py:227`.
         Pagina/area collegata: Portale cliente con link personale. I dati sono sempre nel tenant corrente; il client non puo''
         forzare tenant/studio/user.'
       operationId: reactUi_portale_anagrafica_aggiorna_post
@@ -1258,7 +1258,7 @@ paths:
       tags:
       - Portale Cliente
       summary: 'Portale cliente con link personale: POST /api/v1/pubblico/portale/{token}/conferimenti/{id_conferimento}/firma'
-      description: 'Contratto fase 6 derivato da `portale_conferimento_firma` in `web/blueprints/api_v1_portale_token.py:201`.
+      description: 'Contratto fase 6 derivato da `portale_conferimento_firma` in `web/blueprints/api_v1_portale_token.py:213`.
         Pagina/area collegata: Portale cliente con link personale. I dati sono sempre nel tenant corrente; il client non puo''
         forzare tenant/studio/user.'
       operationId: reactUi_portale_conferimento_firma_post
@@ -1319,7 +1319,7 @@ paths:
       tags:
       - Portale Cliente
       summary: 'Portale cliente con link personale: GET /api/v1/pubblico/portale/{token}/documenti'
-      description: 'Contratto fase 6 derivato da `portale_documenti` in `web/blueprints/api_v1_portale_token.py:161`. Pagina/area
+      description: 'Contratto fase 6 derivato da `portale_documenti` in `web/blueprints/api_v1_portale_token.py:173`. Pagina/area
         collegata: Portale cliente con link personale. I dati sono sempre nel tenant corrente; il client non puo'' forzare
         tenant/studio/user.'
       operationId: reactUi_portale_documenti_get
@@ -1371,7 +1371,7 @@ paths:
       tags:
       - Portale Cliente
       summary: 'Portale cliente con link personale: POST /api/v1/pubblico/portale/{token}/documenti/upload'
-      description: 'Contratto fase 6 derivato da `portale_documenti_upload` in `web/blueprints/api_v1_portale_token.py:168`.
+      description: 'Contratto fase 6 derivato da `portale_documenti_upload` in `web/blueprints/api_v1_portale_token.py:180`.
         Pagina/area collegata: Portale cliente con link personale. I dati sono sempre nel tenant corrente; il client non puo''
         forzare tenant/studio/user.'
       operationId: reactUi_portale_documenti_upload_post
@@ -1430,7 +1430,7 @@ paths:
       tags:
       - Portale Cliente
       summary: 'Portale cliente con link personale: GET /api/v1/pubblico/portale/{token}/economici'
-      description: 'Contratto fase 6 derivato da `portale_economici` in `web/blueprints/api_v1_portale_token.py:184`. Pagina/area
+      description: 'Contratto fase 6 derivato da `portale_economici` in `web/blueprints/api_v1_portale_token.py:196`. Pagina/area
         collegata: Portale cliente con link personale. I dati sono sempre nel tenant corrente; il client non puo'' forzare
         tenant/studio/user.'
       operationId: reactUi_portale_economici_get
@@ -1477,12 +1477,98 @@ paths:
       x-pii-policy: no tenant_id/studio_id, token, secret o path filesystem in chiaro salvo campo funzionale redatto.
       x-provider-verification: client-token-error
       x-contract-status: complete
+  /api/v1/pubblico/portale/{token}/lex-audio:
+    post:
+      tags:
+      - Portale Cliente
+      summary: 'Portale cliente con link personale: POST /api/v1/pubblico/portale/{token}/lex-audio'
+      description: "Trascrive una registrazione o sintetizza testo in sola memoria. Richiede sessione del portale, link in\
+        \ corso di validit\xE0, permesso di lettura e CSRF same-origin. Non restituisce dati del fascicolo e non conserva\
+        \ l'audio."
+      operationId: reactUi_portale_lex_audio_post
+      security:
+      - clientPortalToken: []
+        cookieSession: []
+      parameters:
+      - name: token
+        in: path
+        required: true
+        schema:
+          type: string
+        description: Parametro interno della risorsa, risolto nel tenant corrente.
+      - name: X-CSRF-Token
+        in: header
+        required: true
+        schema:
+          type: string
+      responses:
+        '200':
+          description: Trascrizione JSON per audio/wav; audio WAV per text/plain. Nessuna cache.
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                - text
+                properties:
+                  text:
+                    type: string
+                    maxLength: 300
+            audio/wav:
+              schema:
+                type: string
+                format: binary
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+        '422':
+          $ref: '#/components/responses/ValidationError'
+        '429':
+          $ref: '#/components/responses/RateLimited'
+        '500':
+          $ref: '#/components/responses/ServerError'
+        '410':
+          description: Link del portale scaduto o revocato.
+        '413':
+          description: Corpo assente o oltre il limite consentito.
+        '415':
+          description: Formato del corpo non supportato.
+        '503':
+          description: Servizio audio temporaneamente indisponibile.
+      x-priority: P1
+      x-rbac-permission: Accesso home del portale e almeno uno tra vedi_fascicoli, vedi_appuntamenti e vedi_scadenze
+      x-feature-flag: non applicabile o governato dalla route collegata
+      x-tenant-scope: current_tenant
+      x-pii-policy: no tenant_id/studio_id, token, secret o path filesystem in chiaro salvo campo funzionale redatto.
+      x-provider-verification: client-token-error
+      x-contract-status: complete
+      requestBody:
+        required: true
+        content:
+          audio/wav:
+            schema:
+              type: string
+              format: binary
+              description: PCM16 mono 16 kHz, massimo 480044 byte.
+          text/plain:
+            schema:
+              type: string
+              minLength: 1
+              maxLength: 400
+              description: Testo UTF-8 da leggere, massimo 1200 byte.
   /api/v1/pubblico/portale/{token}/preventivi/{id_preventivo}/accetta:
     post:
       tags:
       - Portale Cliente
       summary: 'Portale cliente con link personale: POST /api/v1/pubblico/portale/{token}/preventivi/{id_preventivo}/accetta'
-      description: 'Contratto fase 6 derivato da `portale_preventivo_accetta` in `web/blueprints/api_v1_portale_token.py:193`.
+      description: 'Contratto fase 6 derivato da `portale_preventivo_accetta` in `web/blueprints/api_v1_portale_token.py:205`.
         Pagina/area collegata: Portale cliente con link personale. I dati sono sempre nel tenant corrente; il client non puo''
         forzare tenant/studio/user.'
       operationId: reactUi_portale_preventivo_accetta_post
@@ -1543,7 +1629,7 @@ paths:
       tags:
       - Portale Cliente
       summary: 'Portale cliente con link personale: GET /api/v1/pubblico/portale/{token}/privacy'
-      description: 'Contratto fase 6 derivato da `portale_privacy` in `web/blueprints/api_v1_portale_token.py:144`. Pagina/area
+      description: 'Contratto fase 6 derivato da `portale_privacy` in `web/blueprints/api_v1_portale_token.py:156`. Pagina/area
         collegata: Portale cliente con link personale. I dati sono sempre nel tenant corrente; il client non puo'' forzare
         tenant/studio/user.'
       operationId: reactUi_portale_privacy_get
@@ -1594,7 +1680,7 @@ paths:
       tags:
       - Portale Cliente
       summary: 'Portale cliente con link personale: POST /api/v1/pubblico/portale/{token}/privacy'
-      description: 'Contratto fase 6 derivato da `portale_privacy_consenso` in `web/blueprints/api_v1_portale_token.py:150`.
+      description: 'Contratto fase 6 derivato da `portale_privacy_consenso` in `web/blueprints/api_v1_portale_token.py:162`.
         Pagina/area collegata: Portale cliente con link personale. I dati sono sempre nel tenant corrente; il client non puo''
         forzare tenant/studio/user.'
       operationId: reactUi_portale_privacy_consenso_post

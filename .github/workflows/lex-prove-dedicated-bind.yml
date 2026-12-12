@@ -9,11 +9,11 @@ jobs:
   fixture:
     if: github.repository == 'antmm2605/IUSENTRA'
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
-          ref: d77c812004698e4aa134627e25af295e6ee19f6b
+          ref: 1e73d207feb40579a6df6452645cd84103567164
           persist-credentials: false
       - run: |
           bash -n deploy/hetzner/deploy.sh
@@ -80,4 +80,40 @@ jobs:
               except OSError: pass
               else: raise AssertionError('symlink not rejected')
           print('LEX_DEDICATED_BINDS_SOCKET_READ_ONLY_SIBLING_DENIED')
+          PY
+      - name: Verify the actual Compose merge keeps the catalogue reader web-only
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os, re, subprocess, tempfile
+          from pathlib import Path
+          deploy=Path("deploy/hetzner")
+          compose=deploy/"docker-compose.hetzner.yml"
+          release=deploy/"docker-compose.portainer-release.yml"
+          generation="/data/normativa/.lex-read-catalogue/gen-1b15bba9e900938972cc9"
+          with tempfile.TemporaryDirectory() as work:
+              blank=Path(work)/"blank.env"
+              blank.write_text("")
+              env={"PATH":os.environ["PATH"],"HOME":os.environ["HOME"],"IUSENTRA_ENV_FILE":str(blank),
+                   "IUSENTRA_APP_IMAGE":"iusentra-app:lex-verify-fixture",
+                   "IUSENTRA_WEB_UID_GID":"100:101",
+                   "PCT_CODICI_LEGGI_DB":"/data/normativa/biblioteca-fixture/codici_leggi.sqlite"}
+              for key in re.findall(r"\$\{([A-Za-z_][A-Za-z0-9_]*):?\?",compose.read_text()+release.read_text()):
+                  env.setdefault(key,"synthetic_test_value")
+              command=["docker","compose","--env-file",str(blank),"-f",str(compose),"-f",str(release),"config","--format","json"]
+              def config(added):
+                  result=subprocess.run(command,env={**env,**added},check=True,capture_output=True,text=True,timeout=40)
+                  return json.loads(result.stdout)["services"]
+              namespaces=("app","scheduler-worker","ocr-worker")
+              base=config({})
+              switched=config({"IUSENTRA_WEB_NORMATTIVA_DB":generation+"/normattiva.sqlite",
+                               "IUSENTRA_WEB_NORMATTIVA_VETTORI_DIR":generation+"/vettori_normattiva"})
+              for service in namespaces:
+                  assert base[service]["environment"]["PCT_NORMATTIVA_DB"]=="/data/normativa/normattiva.sqlite"
+                  assert switched[service]["environment"]["PCT_CODICI_LEGGI_DB"]==env["PCT_CODICI_LEGGI_DB"]
+              assert switched["app"]["environment"]["PCT_NORMATTIVA_DB"]==generation+"/normattiva.sqlite"
+              assert switched["app"]["environment"]["LEX_NORMATTIVA_VETTORI_DIR"]==generation+"/vettori_normattiva"
+              for service in namespaces[1:]:
+                  assert switched[service]["environment"]==base[service]["environment"]
+          print("LEX_ACTUAL_COMPOSE_READ_PAIR_WEB_ONLY_WORKERS_UNCHANGED")
           PY

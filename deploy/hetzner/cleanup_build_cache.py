@@ -35,6 +35,20 @@ OFFLINE_PILOT_ROLES = {
 # shortcut: solo questa immagine legacy, aggiornare la prova quando il pilota viene sostituito.
 VOICE_PILOT_IMAGE = "iusentra-lex-voice-pilot:29bd68f49035236f6bf25c20e273da3d36cf4119"
 VOICE_PILOT_IMAGE_ID = "sha256:c1bc9c11dc837e81d9ff0556cdc6b020adb747f57c06f491dc89bc9b08ad1d4e"
+# Run 48928586130 verified the local tag against the CI layers and process.
+# Docker load on this host uses a different image ID from the OCI archive.
+PRIVATE_REVISION = "40df13b0f955b35ac64868152d3a5b764c857ead"
+PRIVATE_TAG = "iusentra-lex-voice-private:" + PRIVATE_REVISION[:12]
+PRIVATE_FORMAT = (
+    '{"id":{{json .ID}},"image":{{json .Image}},'
+    '"stage":{{json (index .Config.Labels "it.iusentra.lex.private_stage")}},'
+    '"user":{{json .Config.User}},"cmd":{{json .Config.Cmd}},'
+    '"network":{{json .HostConfig.NetworkMode}},"readonly":{{json .HostConfig.ReadonlyRootfs}},'
+    '"privileged":{{json .HostConfig.Privileged}},"drop":{{json .HostConfig.CapDrop}},'
+    '"security":{{json .HostConfig.SecurityOpt}},"ports":{{json .HostConfig.PortBindings}},'
+    '"memory":{{json .HostConfig.Memory}},"tmpfs":{{json .HostConfig.Tmpfs}},'
+    '"mounts":{{json .Mounts}}}'
+)
 PILOT_IMAGE_FORMAT = ('{"id":{{json .ID}},'
                       '"revision":{{json (index .Config.Labels "org.opencontainers.image.revision")}},'
                       '"version":{{json (index .Config.Labels "org.opencontainers.image.version")}},'
@@ -242,6 +256,28 @@ def cache_inventory(execute, docker):
             "records": records}
 
 
+def verified_private_worker(item, execute, docker):
+    # Only the read-only worker with the dedicated socket may be attributed.
+    image_id = item.get("image_id") or ""
+    if not re.fullmatch(r"sha256:[a-f0-9]{64}", image_id) or item.get("image") != image_id:
+        return False
+    image = json.loads(execute(docker + ["image", "inspect", PRIVATE_TAG, "--format", PILOT_IMAGE_FORMAT]))
+    if image.get("id") != image_id or image.get("revision") != PRIVATE_REVISION:
+        return False
+    row = json.loads(execute(docker + ["container", "inspect", item["id"], "--format", PRIVATE_FORMAT]))
+    mounts = [m for m in row["mounts"] if not (m.get("Type") == "tmpfs" and m.get("Destination") == "/tmp")]
+    return bool(row.get("id") == item["id"] and row.get("image") == image_id
+                and re.fullmatch(r"[a-f0-9]{32}", row.get("stage") or "")
+                and row.get("user") == "100:101" and row.get("cmd") == ["python", "/app/audio_ipc.py"]
+                and row.get("network") == "none" and row.get("readonly") is True
+                and row.get("privileged") is False and row.get("drop") == ["ALL"]
+                and row.get("security") == ["no-new-privileges:true"] and not row["ports"]
+                and row.get("memory") == 2 * 1024**3 and set(row["tmpfs"]) == {"/tmp"}
+                and len(mounts) == 1 and mounts[0].get("Type") == "bind" and mounts[0].get("RW") is True
+                and mounts[0].get("Source") == "/opt/iusentra/lex-voice-private/socket"
+                and mounts[0].get("Destination") == "/run/iusentra-lex-voice")
+
+
 def containers(execute, docker):
     ids = execute(docker + ["ps", "-aq", "--no-trunc"]).split()
     require(all(re.fullmatch(r"[0-9a-f]{64}", item) for item in ids), "container_ids_invalid")
@@ -251,6 +287,8 @@ def containers(execute, docker):
     require({item.get("id") for item in result} == set(ids), "container_inventory_incomplete")
     pilot_metadata = None
     for item in result:
+        if str(item.get("name", "")).lstrip("/") == "lex-voice-private":
+            item["private_worker_verified"] = verified_private_worker(item, execute, docker)
         if item.get("project") != "iusentra-offline-pilot" or item.get("image_id") != OFFLINE_PILOT_IMAGE_ID:
             continue
         if pilot_metadata is None:
@@ -285,6 +323,9 @@ def stack_scope(items):
         project, service, name = item.get("project"), item.get("service"), str(item.get("name", "")).lstrip("/")
         image = str(item.get("image", "")).split("@")[0].split(":")[0]
         category = project if project in PROJECTS else None
+        if (not project and not service and name == "lex-voice-private"
+                and item.get("private_worker_verified") is True):
+            category = "lex-voice-private"
         pilot_role = OFFLINE_PILOT_ROLES.get(name)
         if (not category and project == "iusentra-offline-pilot" and pilot_role
                 and (service, item.get("compose_hash")) == pilot_role

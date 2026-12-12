@@ -903,3 +903,48 @@ def test_voice_name_or_purpose_alone_does_not_authorize_cache_cleanup(engine, fi
     report = perform(engine)
     assert not report["ok"] and report["errors"] == ["foreign_or_unverified_stack"]
     assert report["resources_preserved"] and not engine.pruned
+
+
+@pytest.mark.parametrize("change", ["none", "revision", "tag", "network", "privileged", "extra_mount", "stage", "command"])
+def test_private_voice_worker_requires_staged_image_and_isolation(engine, change):
+    image_id = "sha256:" + "d" * 64
+    worker = {**engine.items[0], "id": "5" * 64, "name": "/lex-voice-private", "project": "", "service": "",
+              "image": image_id, "image_id": image_id}
+    engine.items.append(worker)
+    image = {"id": image_id, "revision": cleanup.PRIVATE_REVISION}
+    row = {"id": worker["id"], "image": image_id, "stage": "f" * 32, "user": "100:101",
+           "cmd": ["python", "/app/audio_ipc.py"], "network": "none", "readonly": True, "privileged": False,
+           "drop": ["ALL"], "security": ["no-new-privileges:true"], "ports": {}, "memory": 2 * 1024**3,
+           "tmpfs": {"/tmp": "rw,noexec,nosuid,size=64m"},
+           "mounts": [{"Source": "/opt/iusentra/lex-voice-private/socket", "Destination": "/run/iusentra-lex-voice",
+                       "Type": "bind", "RW": True}]}
+    if change == "revision":
+        image["revision"] = "0" * 40
+    elif change == "tag":
+        image["id"] = "sha256:" + "e" * 64
+    elif change == "network":
+        row["network"] = "bridge"
+    elif change == "privileged":
+        row["privileged"] = True
+    elif change == "extra_mount":
+        row["mounts"].append({"Type": "bind", "Destination": "/data"})
+    elif change == "stage":
+        row["stage"] = ""
+    elif change == "command":
+        row["cmd"] = ["other"]
+
+    def execute(args):
+        if args[3:6] == ["image", "inspect", cleanup.PRIVATE_TAG]:
+            return json.dumps(image)
+        if args[-1] == cleanup.PRIVATE_FORMAT:
+            assert args[3:6] == ["container", "inspect", worker["id"]]
+            return json.dumps(row)
+        return engine(args)
+
+    report = cleanup.cleanup(engine.repo, TARGET, "preflight", execute=execute, processes=lambda: 0)
+    assert report["resources_preserved"]
+    assert report["ok"] is engine.pruned is (change == "none")
+    if change == "none":
+        assert report["stack"]["categories"]["lex-voice-private"] == 1
+    else:
+        assert report["errors"] == ["foreign_or_unverified_stack"]

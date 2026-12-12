@@ -1,0 +1,49 @@
+name: Lex - seal and prove exact Normattiva generation without activation
+on:
+  push:
+    branches: [dot/lex-startup-lock-owner]
+    paths: ['.github/workflows/lex-seal-public-normattiva.yml', 'deploy/hetzner/public-catalog-stage/seal/**']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: lex-catalogue-scheduler-read-only
+  cancel-in-progress: false
+jobs:
+  read-only:
+    if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/dot/lex-startup-lock-owner'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Verify and seal one public catalogue generation, leaving the live reader unchanged
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
+          HETZNER_USER: ${{ vars.HETZNER_USER || 'root' }}
+          SSH_KEY: ${{ secrets.HETZNER_SSH_PRIVATE_KEY }}
+          SSH_HOSTS: ${{ secrets.HETZNER_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          for state in queued in_progress waiting pending requested; do
+            count=$(timeout 10 gh api "repos/$GITHUB_REPOSITORY/actions/workflows/deploy-hetzner.yml/runs?status=$state&per_page=1" --jq .total_count)
+            [[ "$count" =~ ^[0-9]+$ ]]
+            if (( count > 0 )); then echo 'SKIP: production deployment underway'; exit 75; fi
+          done
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/jobs/150424099219" --jq .conclusion)" = success
+          proof=$(gh run view 48910339872 --job 150424099219 --log)
+          grep -Fq 'LEX_NORMATTIVA_STAGED_NOT_ACTIVATED' <<< "$proof"
+          grep -Fq '1b15bba9e900938972cc9efe48e533c2e70245e57af98f808175f79b629f5a1d' <<< "$proof"
+          unset proof
+
+          umask 077
+          sshdir=$(mktemp -d)
+          trap 'rm -rf -- "$sshdir"' EXIT
+          test -n "$SSH_KEY" && test -n "$SSH_HOSTS"
+          printf '%s\n' "$SSH_KEY" > "$sshdir/id"
+          printf '%s\n' "$SSH_HOSTS" > "$sshdir/known_hosts"
+          unset SSH_KEY SSH_HOSTS GH_TOKEN
+          { cat deploy/hetzner/public-catalog-stage/seal/seal_normattiva_generation.py; printf '\n'; cat deploy/hetzner/public-catalog-stage/seal/verify_sealed_normattiva.py; } > "$sshdir/request.py"
+          timeout 800 ssh -i "$sshdir/id" -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$sshdir/known_hosts" "$HETZNER_USER@$HETZNER_HOST" 'flock -n /opt/iusentra/deploy.lock python3 -' < "$sshdir/request.py"

@@ -1,0 +1,72 @@
+"""Trascrizione e lettura in memoria tramite il processo audio isolato di IUSENTRA."""
+from __future__ import annotations
+
+import hmac
+import os
+import struct
+from threading import BoundedSemaphore
+
+from flask import Response, jsonify, request, session
+
+from lex.voice_demo_host import WORKER_SOCKET, private_socket_ready
+
+_SLOTS = BoundedSemaphore(2)
+
+
+def _client():
+    from experiments.lex_voice.audio_ipc import AudioClient
+
+    if not private_socket_ready(WORKER_SOCKET, os.geteuid()):
+        raise OSError("audio unavailable")
+    return AudioClient(WORKER_SOCKET)
+
+
+def _pcm16(data: bytes) -> bool:
+    if len(data) < 44 + 3200 or len(data) % 2:
+        return False
+    return struct.unpack_from("<4sI4s4sIHHIIHH4sI", data) == (
+        b"RIFF", len(data) - 8, b"WAVE", b"fmt ", 16, 1, 1, 16000, 32000, 2, 16, b"data", len(data) - 44,
+    )
+
+
+def audio_response():
+    """The calling route must verify the live account or portal grant first."""
+    def error(code):
+        return Response(status=code, headers={"Cache-Control": "private, no-store"})
+
+    csrf = session.get("_csrf_token")
+    supplied = request.headers.get("X-CSRF-Token", "")
+    if not csrf or not supplied.isascii() or not hmac.compare_digest(csrf, supplied):
+        return error(403)
+    if request.headers.get("Sec-Fetch-Site", "same-origin") != "same-origin":
+        return error(403)
+    limits = {"audio/wav": 480044, "text/plain": 1200}
+    if request.mimetype not in limits:
+        return error(415)
+    if not request.content_length or request.content_length > limits[request.mimetype]:
+        return error(413)
+    raw = request.get_data(cache=False)
+    if request.mimetype == "audio/wav":
+        if not _pcm16(raw):
+            return error(400)
+    else:
+        try:
+            text = raw.decode("utf-8").strip()
+        except UnicodeDecodeError:
+            return error(400)
+        if not text or len(text) > 400:
+            return error(400)
+    if not _SLOTS.acquire(blocking=False):
+        return error(429)
+    try:
+        worker = _client()
+        if request.mimetype == "audio/wav":
+            response = jsonify(text=worker.transcribe(raw).strip()[:300])
+        else:
+            response = Response(worker.synthesize(text), mimetype="audio/wav")
+        response.headers["Cache-Control"] = "private, no-store"
+        return response
+    except (ImportError, OSError, RuntimeError, ValueError):
+        return error(503)
+    finally:
+        _SLOTS.release()

@@ -105,6 +105,17 @@ def api_global_search():
     )
 
 
+@topbar.post("/api/dashboard/lex-audio")
+@_require_auth
+def api_studio_lex_audio():
+    from web.services.lex_colloquio_audio import audio_response
+
+    check = getattr(g.utente_corrente, "ha_permesso", None)
+    if not callable(check) or not any(check(p) for p in ("agenda.leggi", "scadenziario.leggi")):
+        return _json_error("Permesso insufficiente.", 403)
+    return audio_response()
+
+
 @topbar.get("/api/dashboard/today")
 @_require_auth
 def api_today():

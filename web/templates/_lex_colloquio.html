@@ -3,8 +3,9 @@
   <dialog aria-labelledby="lex-colloquio-titolo">
     <h2 id="lex-colloquio-titolo">Parla con Lex</h2>
     <p data-ambito></p>
-    <p>Solo lettura. Il microfono si riattiva dopo ogni risposta vocale. Di’ “termina” per chiudere.</p>
+    <p>Solo lettura. Su Android e sui dispositivi senza riconoscimento locale, l’audio viene elaborato dal server IUSENTRA. Il microfono si riattiva dopo ogni risposta vocale. Di’ “termina” per chiudere.</p>
     <button type="button" data-voce>Avvia voce</button>
+    <button type="button" data-invia hidden>Invia ora</button>
     <p role="status"></p>
     <p data-risposta aria-live="polite"></p>
     <form>
@@ -14,4 +15,4 @@
     <button type="button" data-fine>Termina colloquio</button>
   </dialog>
 </div>
-<script type="module" src="/static/js/lex-colloquio.js?v={{ app_version }}"></script>
+<script type="module" src="/static/js/lex-colloquio.js?v={{ app_version }}-audio2"></script>

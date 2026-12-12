@@ -580,3 +580,57 @@ def test_recent_tracking_and_timer_links_setup_a_targeted_case_reader(monkeypatc
         assert client.get("/timer/links").status_code == 204
 
     assert constructed == [False, False]
+
+
+def test_lex_microfono_accesso_audio_e_permessi(tmp_path, monkeypatch):
+    import io
+    import wave
+    from unittest.mock import Mock
+
+    from tests.test_migrazione_react_portale_pagamenti import _cliente_e_fascicolo, _portale
+    from web.services import lex_colloquio_audio
+
+    app = create_app(_cfg_web(tmp_path))
+    _create_user(app, "operatore", "Operatore123!", ruolo=RuoloUtente.AVVOCATO)
+    _create_user(app, "negato", "Negato123!", ruolo=RuoloUtente.AVVOCATO,
+                 permessi_negati=["agenda.leggi", "scadenziario.leggi"])
+    mario, _ = _cliente_e_fascicolo(app, "Mario")
+    token, _ = _portale(app, mario.id, vedi_fascicoli=True)
+    altro, _ = _cliente_e_fascicolo(app, "Luigi")
+    denied, _ = _portale(app, altro.id, vedi_fascicoli=False, vedi_appuntamenti=False, vedi_scadenze=False)
+    buffer = io.BytesIO()
+    with wave.open(buffer, "wb") as file:
+        file.setparams((1, 2, 16000, 0, "NONE", "NONE"))
+        file.writeframes(bytes(16000))
+    audio = buffer.getvalue()
+    worker = Mock()
+    worker.transcribe.return_value = "udienze"
+    worker.synthesize.return_value = audio
+    monkeypatch.setattr(lex_colloquio_audio, "_client", lambda: worker)
+    studio = "/api/dashboard/lex-audio"
+    with app.test_client() as client:
+        assert client.post(studio).status_code in (401, 403)
+        _login(client, "negato", "Negato123!")
+        assert client.post(studio).status_code == 403
+    for portal in (False, True):
+        with app.test_client() as client:
+            url = studio
+            if portal:
+                client.get(f"/portale/{token}")
+                url = f"/api/v1/pubblico/portale/{token}/lex-audio"
+            else:
+                _login(client)
+            with client.session_transaction() as state:
+                headers = {"X-CSRF-Token": state["_csrf_token"]}
+            assert client.post(url, data=audio, content_type="audio/wav").status_code == 403
+            assert client.post(url, data=b"bad", content_type="audio/wav", headers=headers).status_code == 400
+            assert client.post(url, data=bytes(480045), content_type="audio/wav", headers=headers).status_code == 413
+            if portal:
+                assert client.post(url.replace(token, denied), headers=headers).status_code == 403
+                assert client.post(url.replace(token, "expired"), headers=headers).status_code == 410
+            res = client.post(url, data=audio, content_type="audio/wav", headers=headers)
+            assert res.get_json() == {"text": "udienze"}
+            assert "no-store" in res.headers["Cache-Control"]
+            res = client.post(url, data="udienze", content_type="text/plain", headers=headers)
+            assert res.data == audio and res.mimetype == "audio/wav"
+    assert worker.transcribe.call_count == worker.synthesize.call_count == 2

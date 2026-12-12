@@ -115,6 +115,8 @@ _CSRF_PROTECTED_ENDPOINTS = {
     "api_v1_client_portal.public_questionnaire_submit",
     "api_v1_client_portal.public_survey_submit",
     "api_v1_portale_token.portale_privacy_consenso",
+    "api_v1_portale_token.portale_lex_audio",
+    "api_topbar.api_studio_lex_audio",
     "api_v1_portale_token.portale_documenti_upload",
     "api_v1_portale_token.portale_preventivo_accetta",
     "api_v1_portale_token.portale_conferimento_firma",

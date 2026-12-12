@@ -43,6 +43,7 @@ API_PUBBLICHE = frozenset({
     # Link personali del cliente (portale storico e link di pagamento): l'accesso è
     # il token nell'indirizzo, verificato da ogni endpoint (410 se non valido).
     "api_v1_portale_token.portale_home",
+    "api_v1_portale_token.portale_lex_audio",
     "api_v1_portale_token.portale_privacy",
     "api_v1_portale_token.portale_privacy_consenso",
     "api_v1_portale_token.portale_documenti",

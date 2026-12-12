@@ -1,4 +1,4 @@
-// Nessuna registrazione o trascrizione viene inviata a un servizio esterno.
+// Audio elaborato sul dispositivo o dal servizio privato IUSENTRA.
 const root = document.getElementById('lex-colloquio')
 const portal = document.getElementById('portale-token-react-root')
 const account = JSON.parse(document.getElementById('iusentra-react-bootstrap')?.textContent || '{}')
@@ -68,10 +68,157 @@ function answer(raw,data) {
   return topic + ' nel riepilogo: ' + text + (more ? '. Di’ “continua” per le altre voci.' : '.')
 }
 
+const send = root.querySelector('[data-invia]')
+const android = /Android/i.test(navigator.userAgent)
+let context, moduleReady
+function audioContext() {
+  if (!context || context.state === 'closed') {
+    context = new AudioContext({sampleRate:16000})
+    moduleReady = null
+  }
+  if (context.state === 'suspended') context.resume().catch(()=>{})
+  return context
+}
+
+async function audioRequest(body,type,signal) {
+  const url = portal ? '/api/v1/pubblico/portale/' + encodeURIComponent(portal.dataset.token) + '/lex-audio'
+    : '/api/dashboard/lex-audio'
+  const response = await fetch(url,{
+    method:'POST', credentials:'same-origin', cache:'no-store', redirect:'error', signal, body,
+    headers:{'Content-Type':type, 'X-CSRF-Token':document.querySelector('meta[name="csrf-token"]')?.content || ''}
+  })
+  if (!response.ok) throw new Error([401,403,410].includes(response.status)
+    ? 'Accesso scaduto o permessi modificati. Riapri la pagina.'
+    : 'Servizio vocale temporaneamente non disponibile. Riprova.')
+  return response
+}
+
+function wav(frames) {
+  const length = frames.length * 640 * 2
+  const buffer = new ArrayBuffer(44 + length)
+  const view = new DataView(buffer)
+  const label = (offset,text)=>[...text].forEach((ch,i)=>view.setUint8(offset+i,ch.charCodeAt(0)))
+  label(0,'RIFF')
+  label(8,'WAVEfmt ')
+  label(36,'data')
+  for (const [pos,value] of [[4,length+36],[16,16],[24,16000],[28,32000],[40,length]]) view.setUint32(pos,value,true)
+  for (const [pos,value] of [[20,1],[22,1],[32,2],[34,16]]) view.setUint16(pos,value,true)
+  let pos = 44
+  for (const frame of frames) for (const sample of frame) {
+    view.setInt16(pos, Math.max(-1,Math.min(1,sample))*32767,true)
+    pos += 2
+  }
+  return buffer
+}
+
+function recognized(q,signal) {
+  if (signal.aborted) return
+  if (!q) return stop('Non ho capito. Avvia la voce e ripeti la domanda.')
+  if (/^(stop|basta|termina|chiudi)[.!?]?$/i.test(q)) return close()
+  ask(q,true)
+}
+
+async function capture(signal) {
+  let stream, source, tap, finished = false
+  const frames = []
+  function release() {
+    finished = true
+    if (tap) {
+      tap.port.onmessage = null
+      tap.disconnect()
+      tap.port.close()
+    }
+    source?.disconnect()
+    stream?.getTracks().forEach(t=>t.stop())
+    send.hidden = true
+    send.onclick = null
+  }
+  signal.addEventListener('abort',release,{once:true})
+  async function submit() {
+    if (finished || signal.aborted) return
+    release()
+    if (frames.length < 5) return stop('Domanda troppo breve. Riprova.')
+    status.textContent = 'Trascrivo la domanda…'
+    try {
+      const response = await audioRequest(wav(frames),'audio/wav',signal)
+      recognized((await response.json()).text?.trim(),signal)
+    } catch (e) {
+      if (!signal.aborted) stop(e.message)
+    }
+  }
+  try {
+    status.textContent = 'Attendo il microfono…'
+    const ctx = audioContext()
+    if (!navigator.mediaDevices?.getUserMedia || !ctx.audioWorklet || ctx.sampleRate !== 16000) throw Error()
+    stream = await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true}})
+    if (signal.aborted) return stream.getTracks().forEach(t=>t.stop())
+    if (!moduleReady) moduleReady = ctx.audioWorklet.addModule('/static/js/lex-microfono.js?v=1')
+    await moduleReady
+    if (signal.aborted) return
+    source = ctx.createMediaStreamSource(stream)
+    tap = new AudioWorkletNode(ctx,'lex-microfono')
+    let voiced = 0, quiet = 0
+    tap.port.onmessage = ({data})=>{
+      if (finished || signal.aborted) return
+      frames.push(data)
+      const energy = data.reduce((sum,v)=>sum+v*v,0)/data.length
+      if (energy > 0.000144) { voiced++; quiet=0 } else quiet++
+      if (voiced >= 3 && quiet >= 23) void submit()
+      else if (frames.length >= 350) {
+        if (voiced >= 3) void submit()
+        else stop('Non ho sentito la domanda. Riprova.')
+      }
+    }
+    source.connect(tap)
+    tap.connect(ctx.destination)
+    send.hidden = false
+    send.onclick = submit
+    status.textContent = 'In ascolto. Parla, poi fai una pausa o premi “Invia ora”.'
+  } catch (e) {
+    if (signal.aborted) return
+    moduleReady = null
+    stop(e.name === 'NotAllowedError' ? 'Microfono negato. Consenti il microfono nelle impostazioni del sito e riprova.'
+      : 'Microfono non disponibile. Verifica che sia libero e riprova.')
+  }
+}
+
+async function readOnServer(signal, remaining = reply.textContent) {
+  try {
+    const ctx = audioContext()
+    const characters = [...remaining]
+    let end = Math.min(characters.length,300)
+    if (characters.length > end) {
+      const boundary = characters.slice(0,end).lastIndexOf(' ')
+      if (boundary > 150) end = boundary
+    }
+    const text = characters.slice(0,end).join('')
+    const rest = characters.slice(end).join('').trim()
+    status.textContent = 'Preparo la voce…'
+    const response = await audioRequest(text,'text/plain',signal)
+    const audio = await ctx.decodeAudioData(await response.arrayBuffer())
+    if (signal.aborted) return
+    if (ctx.state !== 'running') return stop('Tocca Avvia voce per riattivare l’audio.')
+    const player = ctx.createBufferSource()
+    player.buffer = audio
+    player.connect(ctx.destination)
+    signal.addEventListener('abort',()=>player.stop(),{once:true})
+    player.onended = ()=>{
+      if (signal.aborted) return
+      if (rest) void readOnServer(signal,rest)
+      else void listen()
+    }
+    status.textContent = 'Lex sta parlando…'
+    player.start()
+  } catch {
+    if (!signal.aborted) stop('Lettura vocale non disponibile. Puoi leggere la risposta.')
+  }
+}
+
 function stop(message='') {
   clearTimeout(timer)
   active?.abort()
   active = null
+  if (context) { context.close().catch(()=>{}); context = moduleReady = null }
   voice.textContent = 'Avvia voce'
   status.textContent = message
 }
@@ -84,7 +231,9 @@ function close() {
 }
 
 function begin(message) {
-  stop(message)
+  clearTimeout(timer)
+  active?.abort()
+  status.textContent = message
   active = new AbortController()
   voice.textContent = 'Interrompi'
   timer = setTimeout(()=>stop('Tempo scaduto. Puoi riprovare.'),60000)
@@ -109,9 +258,10 @@ async function ask(raw,spoken) {
     return
   }
   if (!spoken) return stop()
+  if (android) return readOnServer(signal)
   const synth = window.speechSynthesis
   const local = synth?.getVoices().find(v=>v.localService && /^it(-|$)/i.test(v.lang))
-  if (!local) return stop('Voce italiana locale non disponibile. Leggi la risposta.')
+  if (!local) return readOnServer(signal)
   const speech = new SpeechSynthesisUtterance(reply.textContent)
   speech.voice = local
   speech.lang = local.lang
@@ -121,7 +271,7 @@ async function ask(raw,spoken) {
     signal.removeEventListener('abort',cancel)
     if (!signal.aborted) listen()
   }
-  speech.onerror = ()=>{ if (!signal.aborted) stop('Lettura interrotta. Puoi riprovare.') }
+  speech.onerror = ()=>{ if (!signal.aborted) readOnServer(signal) }
   status.textContent = 'Lex sta parlando…'
   synth.speak(speech)
 }
@@ -130,6 +280,7 @@ async function listen() {
   const signal = begin('Verifico il riconoscimento locale…')
   const Engine = window.SpeechRecognition || window.webkitSpeechRecognition
   try {
+    if (android && navigator.mediaDevices?.getUserMedia) return capture(signal)
     window.speechSynthesis?.getVoices()
     if (!Engine?.available || await Engine.available({langs:['it-IT'],processLocally:true}) !== 'available') throw Error()
     if (signal.aborted) return
@@ -152,14 +303,18 @@ async function listen() {
     engine.start()
     status.textContent = 'In ascolto.'
   } catch {
-    if (!signal.aborted) stop('Riconoscimento italiano locale non disponibile. Puoi scrivere la domanda.')
+    if (!signal.aborted) return capture(signal)
   }
 }
 
 root.querySelector('.lex-apri').onclick = ()=>dialog.showModal()
 root.querySelector('[data-fine]').onclick = close
 dialog.oncancel = close
-voice.onclick = ()=>active ? stop() : listen()
+voice.onclick = ()=>{
+  if (active) return stop()
+  if (window.AudioContext) { try { audioContext() } catch { /* Sintesi nativa disponibile separatamente. */ } }
+  listen()
+}
 root.querySelector('form').onsubmit = e=>{
   e.preventDefault()
   if (input.value.trim()) ask(input.value,false)

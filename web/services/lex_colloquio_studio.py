@@ -8,6 +8,8 @@ import unicodedata
 from flask import current_app, g
 from itsdangerous import BadData, URLSafeTimedSerializer
 
+from pct.agenda_linguaggio import modalita_legale
+from pct.note_127_ter.comunicazione import e_termine_note_127_ter
 from web import helpers
 from web.services import lex_colloquio_fonti as db
 
@@ -95,7 +97,7 @@ def topic(q, previous):
         return "recapiti"
     if re.search(r"\b(pec|p e c|posta certificata|posta in arrivo|messaggi certificati|posta elettronica certificata)\b", q):
         return "pec"
-    if re.search(r"\b(udienz\w*|in aula|comparire|comparizione|torniamo in tribunale)\b", q):
+    if re.search(r"\b(note scritte|note sostitutive|trattazione scritta|cartolare|udienz\w*|in aula|comparire|comparizione|torniamo in tribunale)\b", q):
         return "udienze"
     if re.search(r"\b(appuntament\w*|incontr\w*|riunion\w*)\b", q):
         return "appuntamenti"
@@ -114,7 +116,7 @@ def topic(q, previous):
     return ""
 
 
-IGNORED = set("""assistiamo collegata collegati registrato registrata risulta assegnato assegnata risulta indicato indicata notizia darmi suo suoi sua sue trovi aggiornare chi qual sai dici dai puoi potresti dirmi raccontami quante ricevuto arrivato ricevuta
+IGNORED = set("""scritte note sostitutive trattazione cartolare sostituzione assistiamo collegata collegati registrato registrata risulta assegnato assegnata risulta indicato indicata notizia darmi suo suoi sua sue trovi aggiornare chi qual sai dici dai puoi potresti dirmi raccontami quante ricevuto arrivato ricevuta
 ci oggi orario ora ore dove fissata sara prossimamente novita mittente posta elettronica certificata messaggi certificati
 magistrato oggetto generalita collegati collegato relative relativi scadute aperte da leggere dopodomani scorsa successiva
 lunedi martedi mercoledi giovedi venerdi sabato domenica gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre
@@ -343,7 +345,16 @@ def events(kind, q, question, state, now, offset, case, client):
         source, title = "Depositi del fascicolo", "Depositi registrati, dal più recente"
     elif kind in {"udienze", "appuntamenti"}:
         source, title = "Agenda", f"{kind.capitalize()} in agenda {interval}"
-        for event in sorted(db.appointments(start, end, kind == "udienze"), key=lambda e: e.data_ora_dt):
+        if kind == "udienze":
+            title = f"Udienze in agenda {interval}, escluse le trattazioni scritte"
+        written_only = kind == "udienze" and bool(re.search(r"\b(note scritte|note sostitutive|trattazione scritta|cartolare)\b", q))
+        if written_only:
+            title = f"Termini per note sostitutive in agenda {interval}"
+        schedule = sorted(db.appointments(start, end, kind == "udienze"), key=lambda e: e.data_ora_dt)
+        replacements = {hearing_key(row) for row in schedule if written_hearing(row) and hearing_key(row)}
+        seen = set()
+        notes = []
+        for event in schedule:
             dt = event.data_ora_dt
             if dt < now and end >= now.date() and (start != end or "prossim" in q):
                 continue
@@ -358,14 +369,34 @@ def events(kind, q, question, state, now, offset, case, client):
                 extra = "Coincidenza di RG, collegamento da verificare"
             ref = rg(event.procedimento)
             if kind == "udienze":
+                key = hearing_key(event)
+                written = written_hearing(event)
+                if written or key in replacements:
+                    if not written or (key and key in seen):
+                        continue
+                    seen.add(key)
+                    if not written_only:
+                        notes.append((dt, ref))
+                        continue
+                elif written_only:
+                    continue
                 fields = [short(event.procedimento) or short(event.titolo, 90),
-                          short(event.tribunale, 75), short(event.luogo, 60), extra]
+                          short(event.tribunale, 75), extra]
             else:
                 fields = [short(event.titolo), short(event.luogo), short(event.procedimento), extra]
             detail = ", ".join(dict.fromkeys(filter(None, fields)))
             slots.append((dt.replace(second=0, microsecond=0), detail, ref))
             items.append(f"{dt:%d/%m/%Y alle %H:%M}, {detail}")
-        if slots and kind == "udienze" and re.search(r"\b(prossima|prima)\b", q):
+        if notes and not offset:
+            earlier = [n for n in notes if not slots or n[0] <= slots[0][0]]
+            if earlier:
+                moment = earlier[0][0]
+                group = [n for n in earlier if n[0] == moment]
+                refs = ", ".join(dict.fromkeys("RG " + n[1] for n in group[:3] if n[1]))
+                prefix += (f"Il {moment:%d/%m/%Y alle %H:%M} risultano in agenda termini per note "
+                           f"in sostituzione dell’udienza{': ' + refs if refs else ''}. "
+                           "Verifica i provvedimenti prima di organizzare la comparizione. ")
+        if slots and kind == "udienze" and not written_only and re.search(r"\b(prossima|prima)\b", q):
             return hearing_slot(slots, offset, prefix, state, question)
         if slots and kind == "udienze":
             state["hearing_refs"] = [row[2] for row in slots[offset:offset+3]]
@@ -400,6 +431,8 @@ def events(kind, q, question, state, now, offset, case, client):
                 link = "Possibile corrispondenza per RG. "
             sender = short(row.get("mittente_nome") or row.get("mittente"), 80) or "mittente non indicato"
             items.append(f"{link}{received:%d/%m/%Y alle %H:%M}, da {sender}. Oggetto: {short(subject) or 'assente'}")
+    if not items and kind == "udienze" and notes:
+        return prefix + f"Non trovo altre udienze {interval}.", source, state
     if not items:
         return prefix + "Non trovo riscontri per questa richiesta. " + title + "." + warning, source, state
     size = 1 if re.search(r"\b(prossima|prossimo|ultima|ultimo|prima|primo)\b", q) else 3
@@ -424,7 +457,7 @@ def hearing_slot(slots, offset, prefix, state, question):
     page = slots[offset:min(end, offset + 3)]
     date_time = f"il {when:%d/%m/%Y} alle {when:%H:%M}"
     if count == 1:
-        text = f"La prossima udienza è {date_time}. {page[0][1]}."
+        text = f"La prossima udienza in agenda, escluse le trattazioni scritte, è {date_time}. {page[0][1]}."
     else:
         text = f"Ci sono {count} udienze in contemporanea {date_time}. "
         text += " ".join(f"{i}. {item[1]}." for i, item in enumerate(page, 1))
@@ -434,3 +467,18 @@ def hearing_slot(slots, offset, prefix, state, question):
         state.update(more=question, offset=following)
         text += " Di’ “continua” per le altre udienze."
     return prefix + text, "Agenda", state
+
+def written_hearing(row):
+    return (modalita_legale(row.hearing_mode) == modalita_legale("note_scritte")
+            or e_termine_note_127_ter(row.titolo)
+            or bool(re.search(r"\b(?:deposito|termine per) note scritte (?:ex )?art 127 ter\b", norm(row.titolo))))
+
+
+def hearing_key(row):
+    moment = row.data_ora_dt.replace(second=0, microsecond=0)
+    ref = rg(row.procedimento)
+    if row.id_fascicolo:
+        return moment, "case", row.id_fascicolo
+    if ref and norm(row.tribunale):
+        return moment, "rg", ref, norm(row.tribunale)
+    return None

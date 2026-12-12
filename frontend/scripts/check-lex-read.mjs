@@ -1,0 +1,71 @@
+import {chromium} from 'playwright'
+import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+
+const web = name=>readFileSync(new URL('../../web/'+name,import.meta.url),'utf8')
+const browser = await chromium.launch({executablePath:process.env.CHROMIUM_PATH})
+try {
+  for (const role of ['studio','cliente','negato','scaduto']) {
+    const page = await browser.newPage({viewport:{width:375,height:720}})
+    page.setDefaultTimeout(4000)
+    const portal = role==='cliente' || role==='scaduto'
+    const account = {user:{username:'utente'},tenant:{slug:'studio'},permissions:role==='negato'?[]:['agenda.leggi']}
+    const context = portal ? '<div id="portale-token-react-root" data-token="test"></div>' :
+      '<script type="application/json" id="iusentra-react-bootstrap">'+JSON.stringify(account)+'</script>'
+    const html = '<meta name="viewport" content="width=device-width"><style>'+web('static/lex-colloquio.css')+'</style>'+context+web('templates/_lex_colloquio.html')
+    const date='2026-12-12'
+    let revoked = role==='scaduto'
+    await page.route('**/*',route=>{
+      const url = new URL(route.request().url())
+      if (url.pathname==='/') return route.fulfill({contentType:'text/html',body:html})
+      if (url.pathname==='/static/js/lex-colloquio.js') return route.fulfill({contentType:'text/javascript',body:web('static/js/lex-colloquio.js')})
+      assert.equal(route.request().method(),'GET')
+      assert.equal(url.pathname,portal?'/api/v1/pubblico/portale/test':'/api/dashboard/today')
+      if (revoked) return route.fulfill({status:portal?410:403,body:'{}'})
+      return route.fulfill({json:portal?
+        {ok:true,sezione:'home',permessi:{vedi_fascicoli:true},fascicoli:[{titolo:'Caso A',stato:'aperto'}],scadenze:[{titolo:'Riservato'}]}:
+        {ok:true,username:'utente',tenant:'studio',date,permissions:account.permissions,
+          items:[{date,type:'hearing',title:'Udienza A'},{date,type:'deadline',title:'Riservato'}]}})
+    })
+    await page.addInitScript(()=>{
+      window.SpeechRecognition=class {
+        static async available(){return 'available'}
+        processLocally=false
+        start(){if(!this.processLocally)throw Error();window.mic=this}
+        abort(){window.mic=null}
+      }
+      Object.defineProperty(window,'speechSynthesis',{value:{
+        getVoices:()=>[{lang:'it-IT',localService:true}],
+        speak:s=>{window.spoken=s.text;setTimeout(()=>s.onend(),50)},cancel:()=>{}
+      }})
+      window.SpeechSynthesisUtterance=class {constructor(text){this.text=text}}
+    })
+    await page.goto('https://lex.test/')
+    await page.waitForLoadState('networkidle')
+    const open=page.locator('.lex-apri')
+    if (role==='negato'||revoked) {
+      assert.equal(await open.isVisible(),false)
+      await page.close()
+      continue
+    }
+    await open.click()
+    await page.locator('input').fill('Scadenze')
+    await page.getByText('Chiedi').click()
+    await page.getByText(/Posso solo leggere/).waitFor()
+    assert.doesNotMatch(await page.locator('dialog').innerText(),/Riservato/)
+    await page.getByText('Avvia voce').click()
+    await page.waitForFunction(()=>window.mic)
+    const speak=()=>page.evaluate(transcript=>window.mic.onresult({results:[[{transcript}]]}),portal?'fascicolo':'udienze')
+    await speak()
+    await page.waitForFunction(text=>window.spoken?.includes(text)&&window.mic,portal?'Caso A':'Udienza A')
+    revoked=true
+    await speak()
+    await page.getByText(/Verifica accesso/).waitFor()
+    assert.equal(await page.locator('[data-risposta]').innerText(),'')
+    assert.equal(await page.evaluate(()=>window.mic),null)
+    await page.getByText('Termina colloquio').click()
+    assert.equal(await open.isVisible(),false)
+    await page.close()
+  }
+  console.log('OK studio, cliente, permessi, scadenza, revoca, voce simulata e arresto')
+} finally { await browser.close() }

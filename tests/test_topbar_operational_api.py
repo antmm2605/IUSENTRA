@@ -336,6 +336,17 @@ def test_topbar_today_notifications_deadlines_recent_and_timer(tmp_path: Path):
         assert today["summary"]["deadlinesToday"] == 1
         assert today["summary"]["unreadCommunications"] == 1
 
+        voice = client.get("/api/dashboard/today?voice=1")
+        assert voice.status_code == 200
+        assert "no-store" in voice.headers["Cache-Control"]
+        payload = voice.get_json()
+        assert payload["date"] == today["date"]
+        assert {"hearing", "deadline"} <= {item["type"] for item in payload["items"]}
+        for item in payload["items"]:
+            assert set(item) == {"type", "date", "time", "title"}
+            assert item["type"] in {"hearing", "appointment", "deadline"}
+            assert item["date"][:10] == today["date"]
+
         deadlines = client.get("/api/deadlines/quick-summary").get_json()
         assert deadlines["summary"]["today"] == 1
         assert deadlines["summary"]["urgent"] >= 1

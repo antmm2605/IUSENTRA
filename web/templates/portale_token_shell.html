@@ -17,6 +17,7 @@
   {% for preload_file in react_assets.preload_js %}
   <link rel="modulepreload" href="{{ preload_file }}">
   {% endfor %}
+  <link rel="stylesheet" href="/static/lex-colloquio.css?v={{ app_version }}">
 </head>
 <body class="portale-token-react-page">
   <div id="portale-token-react-root"
@@ -39,5 +40,6 @@
   {# Il parametro di versione avvia il modulo (main.tsx) e rinnova la cache a ogni rilascio. #}
   <script type="module" src="{{ js_file }}?v={{ app_version }}"></script>
   {% endfor %}
+  {% if stato != "scaduto" %}{% include "_lex_colloquio.html" %}{% endif %}
 </body>
 </html>

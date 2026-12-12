@@ -108,6 +108,38 @@ def api_global_search():
 @topbar.get("/api/dashboard/today")
 @_require_auth
 def api_today():
+    if request.args.get("voice") == "1":
+        user = g.utente_corrente
+        check = getattr(user, "ha_permesso", None)
+        allowed = {
+            "hearing": "agenda.leggi",
+            "appointment": "agenda.leggi",
+            "deadline": "scadenziario.leggi",
+        }
+        permissions = sorted({p for p in allowed.values() if callable(check) and check(p)})
+        if not permissions:
+            return _json_error("Permesso insufficiente.", 403)
+
+        def voice_summary():
+            data = core_service.today_payload(user, request.args.get("date"))
+            return {
+                "ok": data["ok"],
+                "date": data["date"],
+                "permissions": permissions,
+                "username": str(getattr(user, "username", "") or "").strip(),
+                "tenant": str(getattr(g.get("tenant"), "slug", "") or "").strip(),
+                "items": [
+                    {k: item.get(k) for k in ("type", "date", "time", "title")}
+                    for item in data["items"]
+                    if allowed.get(item["type"]) in permissions
+                    and str(item["date"])[:10] == data["date"]
+                ],
+            }
+
+        response = current_app.make_response(_handle(voice_summary))
+        response.headers["Cache-Control"] = "private, no-store"
+        return response
+
     cache_key = _topbar_cache_key("today", request.args.get("date") or "oggi")
     return _handle(
         lambda: get_dashboard_payload_cached(

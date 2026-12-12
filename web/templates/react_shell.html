@@ -39,6 +39,7 @@
   {% if react_assets.inline_entry_code %}
   <link rel="modulepreload" href="{{ react_assets.entry_file }}">
   {% endif %}
+  <link rel="stylesheet" href="/static/lex-colloquio.css?v={{ app_version }}">
 </head>
 <body class="react-shell-page {{ react_body_class if react_body_class is defined else '' }}">
   {% if not react_assets.ready %}
@@ -198,5 +199,6 @@ document.documentElement.dataset.iusentraEntryScript='loaded';
   {% endif %}
   {% endif %}
   <script src="/static/js/iusentra-visible-text-guard.js?v={{ app_version }}" defer></script>
+  {% if react_bootstrap.user and not react_runtime_flags.voice_demo %}{% include "_lex_colloquio.html" %}{% endif %}
 </body>
 </html>

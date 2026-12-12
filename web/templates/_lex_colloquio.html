@@ -1,0 +1,17 @@
+<div id="lex-colloquio" hidden>
+  <button type="button" class="lex-apri" aria-haspopup="dialog">Parla con Lex</button>
+  <dialog aria-labelledby="lex-colloquio-titolo">
+    <h2 id="lex-colloquio-titolo">Parla con Lex</h2>
+    <p data-ambito></p>
+    <p>Solo lettura. Il microfono si riattiva dopo ogni risposta vocale. Di’ “termina” per chiudere.</p>
+    <button type="button" data-voce>Avvia voce</button>
+    <p role="status"></p>
+    <p data-risposta aria-live="polite"></p>
+    <form>
+      <input aria-label="Domanda a Lex" placeholder="Scrivi una domanda" maxlength="300" autocomplete="off" required>
+      <button type="submit">Chiedi</button>
+    </form>
+    <button type="button" data-fine>Termina colloquio</button>
+  </dialog>
+</div>
+<script type="module" src="/static/js/lex-colloquio.js?v={{ app_version }}"></script>

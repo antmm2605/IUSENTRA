@@ -1,0 +1,30 @@
+"""Verifiche tecniche sul testo effettivo della biblioteca Normattiva."""
+import json
+
+import pytest
+
+from web.services.lex_colloquio_studio import Clarify, norm, rg
+from web.services.lex_lettura_norme import ARCHIVE, archived, reference
+
+
+@pytest.mark.parametrize("atto,key", [
+    ("D.Lgs. n. 24/2023", "dlgs_24_2023"),
+    ("D.P.R. 62/2013", "dpr_62_2013"),
+    ("legge 40 del 2004", "legge_40_2004"),
+    ("decreto legge 179 barra 2012", "dl_179_2012"),
+])
+def test_riferimenti_biblioteca(atto, key):
+    _, actual, article = reference(norm(f"Leggi l’articolo 1 del {atto}"))
+    assert actual == key and article == "1"
+    with (ARCHIVE / f"{key}.jsonl").open(encoding="utf-8") as stream:
+        original = next(row for row in map(json.loads, stream) if row["articolo"] == article)
+    assert archived(actual, article) == original
+
+
+def test_sigla_non_univoca():
+    with pytest.raises(Clarify):
+        reference(norm("Leggi l’articolo 1 del D.P.M. 24/2023"))
+
+
+def test_data_non_e_ruolo():
+    assert not rg("14/09/2027")

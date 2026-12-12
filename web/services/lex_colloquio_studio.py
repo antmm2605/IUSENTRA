@@ -8,6 +8,7 @@ import unicodedata
 from flask import current_app, g
 from itsdangerous import BadData, URLSafeTimedSerializer
 
+from pct.cronologia_processuale import estremi
 from web.services.agenda_note_sostitutive import written_hearing
 from web import helpers
 from web.services import lex_colloquio_fonti as db
@@ -25,6 +26,7 @@ def short(value, length=125):
 
 def rg(value):
     value = re.sub(r"\b\d{1,2}[/.-]\d{1,2}[/.-]\d{4}\b", "", str(value))
+    value = re.sub(r"\b(?:r\.?\s*g\.?|registro generale)\s+(?:(?:numero|n\.?)\s+)?(\d{1,8})\s+((?:19|20)\d\d)\b", r"RG \1/\2", value, flags=re.IGNORECASE)
     match = re.search(r"\b(\d{1,8})\s*(?:/|del|barra|-)\s*((?:19|20)\d\d)\b", str(value), re.I)
     return f"{int(match[1])}/{match[2]}" if match else ""
 
@@ -115,7 +117,7 @@ def topic(q, previous):
     return ""
 
 
-IGNORED = set("""termine termini depositare previsti previste fissati fissate scadono dobbiamo sostituiscono scritte note sostitutive trattazione cartolare sostituzione assistiamo collegata collegati registrato registrata risulta assegnato assegnata risulta indicato indicata notizia darmi suo suoi sua sue trovi aggiornare chi qual sai dici dai puoi potresti dirmi raccontami quante ricevuto arrivato ricevuta
+IGNORED = set("""analizza analisi esamina inquadramento quadro termine termini depositare previsti previste fissati fissate scadono dobbiamo sostituiscono scritte note sostitutive trattazione cartolare sostituzione assistiamo collegata collegati registrato registrata risulta assegnato assegnata risulta indicato indicata notizia darmi suo suoi sua sue trovi aggiornare chi qual sai dici dai puoi potresti dirmi raccontami quante ricevuto arrivato ricevuta
 ci oggi orario ora ore dove fissata sara prossimamente novita mittente posta elettronica certificata messaggi certificati
 magistrato oggetto generalita collegati collegato relative relativi scadute aperte da leggere dopodomani scorsa successiva
 lunedi martedi mercoledi giovedi venerdi sabato domenica gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre
@@ -145,7 +147,7 @@ def dated(value):
     return dt.strftime("%d/%m/%Y") if dt else "data non indicata"
 
 
-def describe_case(f, q):
+def describe_case(f, q, today=None):
     if "giudice" in q or "magistrato" in q:
         return "Giudice indicato: " + (short(f.giudice) or "dato non disponibile") + "."
     if "controparte" in q:
@@ -157,11 +159,13 @@ def describe_case(f, q):
         parts.append("Oggetto: " + short(f.oggetto))
     if f.giudice:
         parts.append("Giudice: " + short(f.giudice))
-    activity = f.ultima_attivita
-    if activity:
-        parts.append(f"Ultima attività registrata il {dated(activity.data)}: {short(activity.titolo)}")
-    elif "attivita" in q:
-        parts.append("Non trovo attività registrate")
+    past, future = estremi(getattr(f, "attivita", ()), today)
+    if past:
+        parts.append(f"Ultima attività registrata al {past[0]:%d/%m/%Y}: {short(past[1].titolo)}")
+    elif future or "attivita" in q:
+        parts.append("Non trovo attività datate fino a oggi")
+    if future:
+        parts.append(f"Annotazione futura del {future[0]:%d/%m/%Y}, da verificare in agenda: {short(future[1].titolo)}")
     return ". ".join(parts) + "."
 
 

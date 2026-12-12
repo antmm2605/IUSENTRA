@@ -43,6 +43,9 @@ def storico(kind, state, opened, offset=0):
     documents = kind == "documenti"
     rows = case.documenti if documents else case.attivita
     dated_rows = [(db.instant(row.data_caricamento if documents else row.data), row) for row in rows]
+    if not documents:
+        today = datetime.now(db.ROME).date()
+        dated_rows = [(moment, row) for moment, row in dated_rows if moment and moment.date() <= today]
     ordered = sorted(dated_rows, key=lambda pair: pair[0] or datetime.min, reverse=True)
     lines = []
     for moment, row in ordered[offset:offset+3]:
@@ -81,23 +84,23 @@ def colloquio(question, state, opened):
     if q in {"aiuto", "cosa puoi fare", "come puoi aiutarmi"}:
         return ("Posso consultare le pratiche e i dati a cui ha accesso, controllare agenda e PEC "
                 "o cercare un articolo nell’archivio normativo. Da dove partiamo?"), "", state
+    if q in {"continua", "avanti", "prosegui"} and state.get("lettura"):
+        from web.services.lex_lettura_norme import leggi
+        return leggi(state["lettura"][0], state, prefix)
     if re.search(r"\b(?:articolo|art) \d+", q):
-        if not re.fullmatch(r"(?:(?:mi )?(?:leggi|cerca|dimmi|cosa dice|cosa prevede|che cosa prevede) )?"
-                            r"(?:l )?(?:articolo|art) \d+(?: (?:bis|ter|quater))? (?:del |della )?"
-                            r"(?:c c|cc|c p|cp|c p c|cpc|c p p|cpp|codice (?:civile|penale|di procedura "
-                            r"civile|di procedura penale)|costituzione|cost|legge \d+ \d{4})", q):
-            raise Clarify("Mi indichi un solo articolo e il codice o la legge di riferimento?")
-        from lex.retrieval.normativa import search_normativa_sources
-
-        query = re.search(r"\b(?:articolo|art) \d+.*", q).group()
-        query = re.sub(r"\bc (p |c )?([pc])$", lambda m: m[0].replace(" ", ".") + ".", query)
-        sources = search_normativa_sources(query, exact_reference_only=True)
-        if len(sources) != 1 or not sources[0].excerpt.strip():
-            raise Clarify("Non ho un riscontro univoco nell’archivio. Verifichiamo il riferimento in Lex Normativa.")
-        source = sources[0]
-        return (prefix + "Le leggo un estratto di " + short(source.title) + ". " + short(source.excerpt, 480)
-                + " La vigenza alla data di interesse va verificata.",
-                str(source.metadata.get("authority") or "Archivio normativo") + " · " + short(source.title), state)
+        from web.services.lex_lettura_norme import leggi
+        return leggi(q, {k: v for k, v in state.items() if k != "lettura"}, prefix)
+    state = {k: v for k, v in state.items() if k != "lettura"}
+    if q in {"analizzalo", "analizza il fascicolo", "analizza la pratica", "fammi un quadro", "esamina la pratica"}:
+        q = "analizza questo fascicolo" if opened and not state.get("case") else "analizza fascicolo"
+    if q in {"chi rappresentiamo", "chi e il nostro assistito", "chi difendiamo"}:
+        q = "chi assistiamo"
+    if q in {"chi giudica", "a chi e assegnata la causa", "chi e il giudice designato"}:
+        q = "giudice"
+    if q in {"qual e l oggetto", "di cosa si tratta", "qual e la materia del contendere"}:
+        q = "oggetto"
+    if q in {"davanti a quale tribunale", "presso quale ufficio giudiziario"}:
+        q = "tribunale"
     if q in {"continua", "avanti", "gli altri", "le altre"} and state.get("history"):
         return storico(state["history"], state, "", state["offset"])
     if q in {"documenti", "gli ultimi documenti", "ultimi documenti", "e i documenti",
@@ -171,10 +174,21 @@ def colloquio(question, state, opened):
 
 
 def situazione(case, q, today):
-    text = "Ho consultato il fascicolo " + describe_case(case, q).replace(". Stato: ", ". Lo stato registrato è ", 1)
+    text = "Ho consultato il fascicolo " + describe_case(case, q, today).replace(". Stato: ", ". Lo stato registrato è ", 1)
     sources = ["Fascicolo"]
+    if re.search(r"\b(analizza|analisi|esamina|inquadramento|quadro)\b", q):
+        documents = getattr(case, "documenti", ())
+        text += f" Nel fascicolo risultano {len(documents)} documenti."
+        if documents:
+            latest = max(documents, key=lambda row: db.instant(row.data_caricamento) or datetime.min)
+            if db.instant(latest.data_caricamento):
+                text += f" Ultimo file caricato, {short(latest.nome)}."
+            text += " Ho verificato i dati di registrazione, senza esaminare il contenuto degli atti."
+        if getattr(case, "controparte", ""):
+            text += f" La controparte indicata è {short(case.controparte)}."
+
     deposits = [(db.instant(row.timestamp), row) for row in case.depositi_pct]
-    last = max((item for item in deposits if item[0]), key=lambda item: item[0], default=None)
+    last = max((item for item in deposits if item[0] and item[0].date() <= today), key=lambda item: item[0], default=None)
     if last:
         when, row = last
         text += (f" L’ultimo deposito registrato è del {when:%d/%m/%Y}, {short(row.tipo_atto)}. "

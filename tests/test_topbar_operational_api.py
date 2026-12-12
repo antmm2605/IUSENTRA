@@ -639,3 +639,58 @@ def test_lex_microfono_accesso_audio_e_permessi(tmp_path, monkeypatch):
             assert res.data == audio and res.mimetype == "audio/wav"
             app.config.pop("LEX_GENERAL_SERVER_AUDIO_ENABLED", None)
     assert worker.transcribe.call_count == worker.synthesize.call_count == 2
+
+
+def test_lex_named_date_preserves_explicit_year():
+    from datetime import date
+
+    from web.services.lex_colloquio_studio import period
+
+    for question, expected in (
+        ("che udienze ho il 18 gennaio 2027", date(2027, 1, 18)),
+        ("che udienze ho il 18 gennaio 2026", date(2026, 1, 18)),
+        ("che udienze ho il 18 dicembre", date(2026, 12, 18)),
+        ("che udienze ho il 12 dicembre", date(2026, 12, 12)),
+        ("che udienze ho il 18 01 2027", date(2027, 1, 18)),
+        ("che udienze ho domani", date(2026, 12, 13)),
+    ):
+        assert period(question, date(2026, 12, 12), "udienze") == (expected, expected)
+
+
+def test_yearless_past_date_asks_for_year_before_querying_agenda():
+    from datetime import date
+    from unittest import TestCase
+
+    from web.services.lex_colloquio_studio import Clarify, period
+
+    with TestCase().assertRaisesRegex(Clarify, "Di quale anno"):
+        period("che udienze ho il 18 gennaio", date(2026, 12, 12), "udienze")
+
+
+def test_invalid_date_asks_for_clarification():
+    from datetime import date
+    from unittest import TestCase
+
+    from web.services.lex_colloquio_studio import Clarify, period
+
+    with TestCase().assertRaisesRegex(Clarify, "non è valida"):
+        period("che udienze ho il 31 febbraio", date(2026, 12, 12), "udienze")
+
+
+def test_incoming_pec_is_not_delivery_evidence():
+    from unittest import TestCase
+
+    from web.services.lex_colloquio_studio import Clarify, norm, topic
+
+    assert topic("quali pec sono arrivate", None) == "pec"
+    with TestCase().assertRaisesRegex(Clarify, "Non posso confermare la consegna"):
+        topic(norm("La PEC è stata consegnata?"), None)
+
+
+def test_yearless_date_stays_valid_in_january():
+    from datetime import date
+    from web.services.lex_colloquio_studio import period
+
+    today = date(2027, 1, 3)
+    expected = date(2027, 1, 18)
+    assert period("che udienze ho il 18 gennaio", today, "udienze") == (expected, expected)

@@ -6,7 +6,7 @@
     "lex/voice_demo_host.py": "98747c5e11e9837a22447ee4dd77614e9fb8ac6263230b5b5cdab7e98ada8ae6",
     "lex/voice_demo_identity.py": "053fecb49ff7d659fda7f6aea8659940dc4134cade9d429d2082a78e82e90b76",
     "lex/voice_demo_release.py": "d82bc9e77afb649430c5675017387c51eac45a97bdee91faf39beeb5a6dcc582",
-    "lex/voice_demo_routes.py": "7996a5b57dcd6d5eee05eb8dfb1e1612c110cfe094cc8b4ed373d976e7e14adc",
+    "lex/voice_demo_routes.py": "cf329e572a8f28f6c17673835b7c0f1552d38a92f4b0e16b3c92df2d78255b17",
     "lex/voice_demo_turn.py": "37955c56d873cb8ccbfbbb277ed218b4424b19bcf15c454a04b5bf746d9b6255"
   }
 }

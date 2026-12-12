@@ -23,7 +23,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          revision=9d06525a9f910d68d4e925fc80025d69a0b991b6
+          revision=e3f040de7ea385cf797272a83fa071121ea3779f
           deadline=$((SECONDS+9300))
           while (( SECONDS < deadline )); do
             result=$(timeout 15 gh api --method GET "repos/$GITHUB_REPOSITORY/actions/workflows/deploy-hetzner.yml/runs" -f branch=main -f head_sha="$revision" -f per_page=20)

@@ -6,7 +6,7 @@ import stat
 import subprocess
 
 BASE = "af6d62bd6ee2d35d9cc45f84576627a42ab2b2a3"
-CANDIDATE = "9d06525a9f910d68d4e925fc80025d69a0b991b6"
+CANDIDATE = "e3f040de7ea385cf797272a83fa071121ea3779f"
 SEAL = "1b15bba9e900938972cc9efe48e533c2e70245e57af98f808175f79b629f5a1d"
 GEN = "/data/normativa/.lex-read-catalogue/gen-" + SEAL[:20]
 LIB = "/data/normativa/biblioteca-20261030-1cd5fa4a/codici_leggi.sqlite"

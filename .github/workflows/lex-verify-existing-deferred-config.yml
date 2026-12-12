@@ -22,7 +22,7 @@ jobs:
           set -euo pipefail
           repo="repos/$GITHUB_REPOSITORY"
           baseline=af6d62bd6ee2d35d9cc45f84576627a42ab2b2a3
-          candidate=9d06525a9f910d68d4e925fc80025d69a0b991b6
+          candidate=e3f040de7ea385cf797272a83fa071121ea3779f
           test "$(gh api "$repo/git/ref/heads/main" --jq .object.sha)" = "$baseline"
           test "$(gh api "$repo/git/ref/heads/dot/lex-narrow-portainer-binds" --jq .object.sha)" = "$candidate"
           gh api "$repo/actions/runs/48953169255" | jq -e --arg baseline "$baseline" '

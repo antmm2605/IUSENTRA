@@ -1,0 +1,49 @@
+name: Lex - verify rollback and trace pilot container changes
+on:
+  push:
+    branches: [dot/lex-startup-lock-owner]
+    paths: ['.github/workflows/lex-audit-failed-private-activation.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: lex-live-private-activation
+  cancel-in-progress: false
+jobs:
+  read-only:
+    if: github.repository == 'antmm2605/IUSENTRA' && github.ref == 'refs/heads/dot/lex-startup-lock-owner'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Confirm exact failed private pilot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo="repos/$GITHUB_REPOSITORY"
+          timeout 15 gh api "$repo/actions/runs/48928789337" | jq -e '
+            .head_sha=="8542c1460148b5e2ff409b6d0b7e98ff8b3bbea4" and .status=="completed" and .conclusion=="failure"
+          ' >/dev/null
+      - name: Read current health and scoped container event counts without altering services
+        env:
+          HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
+          HETZNER_USER: ${{ vars.HETZNER_USER || 'root' }}
+          SSH_KEY: ${{ secrets.HETZNER_SSH_PRIVATE_KEY }}
+          SSH_HOSTS: ${{ secrets.HETZNER_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          umask 077
+          sshdir=$(mktemp -d)
+          trap 'rm -rf -- "$sshdir"' EXIT
+          test -n "$SSH_KEY" && test -n "$SSH_HOSTS"
+          printf '%s\n' "$SSH_KEY" > "$sshdir/id"
+          printf '%s\n' "$SSH_HOSTS" > "$sshdir/known_hosts"
+          unset SSH_KEY SSH_HOSTS
+          remote='umask 077; set -eu; tmp=$(mktemp -d /tmp/lex-private-audit.XXXXXXXX); trap '"'"'rm -rf -- "$tmp"'"'"' EXIT; tar -xf - -C "$tmp" --no-same-owner --no-same-permissions; flock -s -w 8 /opt/iusentra/deploy.lock python3 "$tmp/lex_private_post_failure_audit.py"'
+          a=deploy/hetzner/lex-private-activation
+          tar -C "$a" -cf - lex_private_activate_host.py lex_private_activation_gate.py lex_private_portainer_transaction.py lex_private_revoke.py lex_private_stack_env.py prepare_enrollment.py -C "$GITHUB_WORKSPACE/deploy/hetzner/lex-private-audit" lex_private_post_failure_audit.py |
+            timeout 100 ssh -i "$sshdir/id" -T -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=yes \
+              -o "UserKnownHostsFile=$sshdir/known_hosts" "$HETZNER_USER@$HETZNER_HOST" "$remote"

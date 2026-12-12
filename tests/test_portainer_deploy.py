@@ -300,3 +300,30 @@ def test_lex_pilot_flags_only_reach_native_web_service():
                      dict(IUSENTRA_WEB_LEX_PRIVATE_DEMO_TRANSPORT="overlay")):
         with pytest.raises(ValueError, match="non valida"):
             values(active | override)
+
+
+def test_web_normattiva_paths_do_not_replace_worker_catalogue():
+    compose = (Path(__file__).parents[1] / "deploy/hetzner/docker-compose.hetzner.yml").read_text()
+    web, worker = compose.split("  app:\n", 1)[1].split("  scheduler-worker:\n", 1)
+    assert "IUSENTRA_WEB_NORMATTIVA_DB" in web
+    assert "IUSENTRA_WEB_NORMATTIVA_VETTORI_DIR" in web
+    assert "IUSENTRA_WEB_NORMATTIVA_DB" not in worker
+    assert "IUSENTRA_WEB_NORMATTIVA_VETTORI_DIR" not in worker
+    generation = "/data/normativa/.lex-read-catalogue/gen-" + "c"*20
+    env = {"IUSENTRA_WEB_UID_GID": "100:101",
+           "IUSENTRA_WEB_NORMATTIVA_DB": generation + "/normattiva.sqlite",
+           "IUSENTRA_WEB_NORMATTIVA_VETTORI_DIR": generation + "/vettori_normattiva",
+           "PCT_CODICI_LEGGI_DB": "/data/normativa/biblioteca/codici_leggi.sqlite",
+           "PCT_NORMATTIVA_DB": "/data/normativa/normattiva.sqlite"}
+    values = {x["name"]: x["value"] for x in deploy.stack_environment(compose, env, Path("/repo"), "a"*40)}
+    assert values["IUSENTRA_WEB_NORMATTIVA_DB"] == "'" + generation + "/normattiva.sqlite'"
+    assert values["PCT_NORMATTIVA_DB"] == "'/data/normativa/normattiva.sqlite'"
+    for key, bad in [
+        ("IUSENTRA_WEB_UID_GID", "0:0"),
+        ("IUSENTRA_WEB_NORMATTIVA_DB", "/data/private/normattiva.sqlite"),
+        ("IUSENTRA_WEB_NORMATTIVA_VETTORI_DIR", "/data/normativa/.lex-read-catalogue/gen-"+"e"*20+"/vettori_normattiva"),
+        ("PCT_CODICI_LEGGI_DB", ""),
+        ("PCT_CODICI_LEGGI_DB", "/data/normativa/../codici_leggi.sqlite"),
+    ]:
+        with pytest.raises(ValueError):
+            deploy.stack_environment(compose, {**env, key: bad}, Path("/repo"), "a"*40)

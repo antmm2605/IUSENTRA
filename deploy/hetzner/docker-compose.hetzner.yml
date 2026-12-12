@@ -249,6 +249,9 @@ services:
     environment:
       <<: *iusentra-env
       # These opt-ins apply to this web service only, never the shared worker environment.
+      # The web reader may use a sealed SQL/vector generation; updaters keep the shared source.
+      PCT_NORMATTIVA_DB: "${IUSENTRA_WEB_NORMATTIVA_DB:-${PCT_NORMATTIVA_DB:-/data/normativa/normattiva.sqlite}}"
+      LEX_NORMATTIVA_VETTORI_DIR: "${IUSENTRA_WEB_NORMATTIVA_VETTORI_DIR:-${LEX_NORMATTIVA_VETTORI_DIR:-}}"
       IUSENTRA_LEX_PRIVATE_DEMO: "${IUSENTRA_WEB_LEX_PRIVATE_DEMO:-0}"
       IUSENTRA_LEX_PRIVATE_DEMO_TRANSPORT: "${IUSENTRA_WEB_LEX_PRIVATE_DEMO_TRANSPORT:-portainer-bind}"
     volumes:

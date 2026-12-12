@@ -32,6 +32,15 @@ def stack_environment(compose_text, environment, repo, sha):
     names = set(re.findall(r"(?<!\$)\$\{([A-Za-z_][A-Za-z0-9_]*)", compose_text))
     values = {name: environment[name] for name in names if name in environment}
     web_user = expected_web_user(environment)
+    web_db = environment.get("IUSENTRA_WEB_NORMATTIVA_DB", "")
+    web_index = environment.get("IUSENTRA_WEB_NORMATTIVA_VETTORI_DIR", "")
+    if web_db or web_index:
+        match = re.fullmatch(r"(/data/normativa/\.lex-read-catalogue/gen-[0-9a-f]{20})/normattiva\.sqlite", web_db)
+        if web_user != "100:101" or not match or web_index != match[1] + "/vettori_normattiva":
+            raise ValueError("Il web richiede una coppia Normattiva verificata nella stessa generazione")
+        library = environment.get("PCT_CODICI_LEGGI_DB", "")
+        if not re.fullmatch(r"/data/normativa/(?:[A-Za-z0-9_.-]+/)*(?:codici_leggi|biblioteca-storica)\.sqlite", library) or ".." in Path(library).parts:
+            raise ValueError("Specificare il percorso canonico indipendente della Biblioteca")
     voice = environment.get("IUSENTRA_WEB_LEX_PRIVATE_DEMO") or "0"
     transport = environment.get("IUSENTRA_WEB_LEX_PRIVATE_DEMO_TRANSPORT") or "portainer-bind"
     if voice not in {"0", "1"} or transport != "portainer-bind":

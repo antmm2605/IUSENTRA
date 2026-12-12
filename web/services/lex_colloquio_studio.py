@@ -348,12 +348,15 @@ def events(kind, q, question, state, now, offset, case, client):
             title = f"Udienze in agenda {interval}, escluse le trattazioni scritte"
         written_only = kind == "udienze" and bool(re.search(r"\b(note scritte|note sostitutive|trattazione scritta|cartolare)\b", q))
         if written_only:
-            title = f"Termini per note sostitutive in agenda {interval}"
+            title = f"Trattazioni scritte in agenda {interval}"
         schedule = sorted(db.appointments(start, end, kind == "udienze"), key=lambda e: e.data_ora_dt)
         notes = []
         for event in schedule:
             dt = event.data_ora_dt
-            if dt < now and end >= now.date() and (start != end or "prossim" in q):
+            written = kind == "udienze" and written_hearing(event)
+            # L'ora dello slot non può far risultare scaduta una trattazione scritta.
+            past = dt.date() < now.date() if written else dt < now
+            if past and end >= now.date() and (start != end or "prossim" in q):
                 continue
             if client and event.id_cliente != client.id:
                 continue
@@ -366,9 +369,9 @@ def events(kind, q, question, state, now, offset, case, client):
                 extra = "Coincidenza di RG, collegamento da verificare"
             ref = rg(event.procedimento)
             if kind == "udienze":
-                if written_hearing(event):
+                if written:
                     if not written_only:
-                        notes.append((dt, ref))
+                        notes.append((dt.date(), ref))
                         continue
                 elif written_only:
                     continue
@@ -377,16 +380,22 @@ def events(kind, q, question, state, now, offset, case, client):
             else:
                 fields = [short(event.titolo), short(event.luogo), short(event.procedimento), extra]
             detail = ", ".join(dict.fromkeys(filter(None, fields)))
+            if written_only:
+                items.append(
+                    f"{dt:%d/%m/%Y} (data in Agenda), {detail}. "
+                    "Orario di deposito non verificato: consulta il provvedimento"
+                )
+                continue
             slots.append((dt.replace(second=0, microsecond=0), detail, ref))
             items.append(f"{dt:%d/%m/%Y alle %H:%M}, {detail}")
         if notes and not offset:
-            earlier = [n for n in notes if not slots or n[0] <= slots[0][0]]
+            earlier = [n for n in notes if not slots or n[0] <= slots[0][0].date()]
             if earlier:
                 moment = earlier[0][0]
                 group = [n for n in earlier if n[0] == moment]
                 refs = ", ".join(dict.fromkeys("RG " + n[1] for n in group[:3] if n[1]))
-                prefix += (f"Il {moment:%d/%m/%Y alle %H:%M} risultano in agenda termini per note "
-                           f"in sostituzione dell’udienza{': ' + refs if refs else ''}. "
+                prefix += (f"Il {moment:%d/%m/%Y} risultano in Agenda trattazioni scritte "
+                           f"in sostituzione dell’udienza{': ' + refs if refs else ''}. Orario di deposito non verificato. "
                            "Verifica i provvedimenti prima di organizzare la comparizione. ")
         if slots and kind == "udienze" and not written_only and re.search(r"\b(prossima|prima)\b", q):
             return hearing_slot(slots, offset, prefix, state, question)

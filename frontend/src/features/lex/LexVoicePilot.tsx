@@ -42,7 +42,7 @@ function Colloquio({caseId, base}: {caseId: string; base: VoiceBase}) {
   return <section aria-label="Colloquio vocale di prova">
     {base === voiceDemoBase ? <p>Prova riservata con un fascicolo dimostrativo. Puoi chiedere dell’udienza o della PEC.</p> : null}
     <button type="button" className="iu-button iu-button--secondary" onClick={() => { void toggle() }}>
-      {phase === 'idle' ? (base === voiceDemoBase ? 'Prova vocale riservata' : 'Parla con Lex') : 'Termina colloquio'}
+      {phase === 'idle' ? 'Parla con Lex' : 'Termina colloquio'}
     </button>
     <p role="status">{status}</p>
     {reply ? <p>{reply}</p> : null}

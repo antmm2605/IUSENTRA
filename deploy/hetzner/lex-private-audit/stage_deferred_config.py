@@ -7,7 +7,7 @@ import subprocess
 import tempfile
 
 BASE = "1e73d207feb40579a6df6452645cd84103567164"
-CANDIDATE = "23c5183b63e2893fd085254939541b9d54af09bd"
+CANDIDATE = "8705144ea592603ced92695c9288ec990bb08058"
 SEAL = "1b15bba9e900938972cc9efe48e533c2e70245e57af98f808175f79b629f5a1d"
 GEN = "/data/normativa/.lex-read-catalogue/gen-" + SEAL[:20]
 LIB = "/data/normativa/biblioteca-20261030-1cd5fa4a/codici_leggi.sqlite"

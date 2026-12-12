@@ -103,6 +103,8 @@ def topic(q, previous):
         return "scadenze"
     if re.search(r"\b(depositi|deposito|depositato|depositata)\b", q):
         return "depositi"
+    if re.search(r"\b(chi e il cliente|cliente del fascicolo|cliente della pratica|chi assistiamo|chi e l assistito)\b", q):
+        return "clienti"
     if re.search(r"\b(fascicol\w*|pratic\w*|causa|procediment\w*|giudice|magistrato|tribunale|controparte|sezione|oggetto|novita|aggiornamenti|attivita|stato|rg|r g)\b", q):
         return "fascicoli"
     if re.search(r"\b(client\w*|assistit\w*|anagrafica)\b", q):
@@ -112,7 +114,7 @@ def topic(q, previous):
     return ""
 
 
-IGNORED = set("""chi qual sai dici dai puoi potresti dirmi raccontami quante ricevuto arrivato ricevuta
+IGNORED = set("""assistiamo collegata collegati registrato registrata risulta assegnato assegnata risulta indicato indicata notizia darmi suo suoi sua sue trovi aggiornare chi qual sai dici dai puoi potresti dirmi raccontami quante ricevuto arrivato ricevuta
 ci oggi orario ora ore dove fissata sara prossimamente novita mittente posta elettronica certificata messaggi certificati
 magistrato oggetto generalita collegati collegato relative relativi scadute aperte da leggere dopodomani scorsa successiva
 lunedi martedi mercoledi giovedi venerdi sabato domenica gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre
@@ -214,6 +216,15 @@ def resolve(question, state, opened):
         return "Posso consultare lo studio in sola lettura. Indicami una pratica, un cliente o un periodo per agenda e PEC.", "", state
     offset = 0
     choice = re.fullmatch(r"(?:(?:il|la|numero) )?(prim[oa]|second[oa]|terz[oa]|[123])", q)
+    if state.get("hearing_refs") and (choice or re.search(r"\b(?:del|della|sul|sulla|dell|per la|per il) (prim[oa]|second[oa]|terz[oa])\b", q)) and not rg(question):
+        ordinal = choice[1] if choice else re.search(r"\b(prim[oa]|second[oa]|terz[oa])\b", q)[1]
+        idx = "pst".index(ordinal[0]) if ordinal.isalpha() else int(ordinal) - 1
+        refs = state["hearing_refs"]
+        if idx >= len(refs) or not refs[idx]:
+            raise Clarify("Mi indichi il numero di ruolo e l’anno del fascicolo?")
+        question = ("fascicolo" if choice else question) + " RG " + refs[idx]
+        q = norm(question)
+        state = {}
     if choice and state.get("choices"):
         index = {"p": 0, "s": 1, "t": 2}.get(choice[1][0], int(choice[1]) - 1 if choice[1].isdigit() else 0)
         if index >= len(state["choices"]):
@@ -245,7 +256,7 @@ def resolve(question, state, opened):
     explicit = bool(number or words and re.search(r"\b(fascicolo|pratica|causa|cliente|assistito|assistita|per|di|del|della)\b", q))
     case = client = None
     cid, fid = state.get("client", ""), state.get("case", "")
-    if kind == "pec" and not explicit and not offset and re.search(r"\b(in arrivo|in studio|dello studio)\b", q):
+    if not explicit and (re.search(r"\b(in studio|dello studio)\b", q) or (kind == "pec" and "in arrivo" in q)):
         fid = cid = ""
     if (explicit and words) or number or (words and kind in {"clienti", "recapiti", "fascicoli"}):
         fid = cid = ""
@@ -324,6 +335,7 @@ def events(kind, q, question, state, now, offset, case, client):
     prefix = f"Per {label(case)}. " if case else (f"Per {short(client.nome_completo)}. " if client else "")
     items = []
     warning = ""
+    slots = []
     if kind == "depositi":
         rows = sorted(case.depositi_pct, key=lambda x: db.instant(x.timestamp) or datetime.min, reverse=True)
         for row in rows:
@@ -344,8 +356,19 @@ def events(kind, q, question, state, now, offset, case, client):
                 if event.id_cliente and event.id_cliente != case.id_cliente:
                     continue
                 extra = "Coincidenza di RG, collegamento da verificare"
-            items.append(", ".join(filter(None, [dt.strftime("%d/%m/%Y alle %H:%M"), short(event.titolo),
-                                                short(event.luogo), short(event.procedimento), extra])))
+            ref = rg(event.procedimento)
+            if kind == "udienze":
+                fields = [short(event.procedimento) or short(event.titolo, 90),
+                          short(event.tribunale, 75), short(event.luogo, 60), extra]
+            else:
+                fields = [short(event.titolo), short(event.luogo), short(event.procedimento), extra]
+            detail = ", ".join(dict.fromkeys(filter(None, fields)))
+            slots.append((dt.replace(second=0, microsecond=0), detail, ref))
+            items.append(f"{dt:%d/%m/%Y alle %H:%M}, {detail}")
+        if slots and kind == "udienze" and re.search(r"\b(prossima|prima)\b", q):
+            return hearing_slot(slots, offset, prefix, state, question)
+        if slots and kind == "udienze":
+            state["hearing_refs"] = [row[2] for row in slots[offset:offset+3]]
     elif kind == "scadenze":
         source, title = "Scadenziario", f"Scadenze aperte {interval}"
         for due, item in db.deadlines(start, end, case.id if case else "", client.id if client else ""):
@@ -388,3 +411,26 @@ def events(kind, q, question, state, now, offset, case, client):
         state.update(more=question, offset=offset+size)
     return (prefix + title + f": {len(items)}. " + ". ".join(page) + "." + warning
             + (" Di’ “continua” per proseguire." if more else "")), source, state
+
+def hearing_slot(slots, offset, prefix, state, question):
+    """Mantiene insieme le udienze simultanee quando si chiede la prossima."""
+    if offset >= len(slots):
+        return "Non risultano altre udienze nel periodo richiesto.", "Agenda", state
+    when = slots[offset][0]
+    end = offset + 1
+    while end < len(slots) and slots[end][0] == when:
+        end += 1
+    count = end - offset
+    page = slots[offset:min(end, offset + 3)]
+    date_time = f"il {when:%d/%m/%Y} alle {when:%H:%M}"
+    if count == 1:
+        text = f"La prossima udienza è {date_time}. {page[0][1]}."
+    else:
+        text = f"Ci sono {count} udienze in contemporanea {date_time}. "
+        text += " ".join(f"{i}. {item[1]}." for i, item in enumerate(page, 1))
+    state["hearing_refs"] = [item[2] for item in page]
+    following = offset + len(page)
+    if following < len(slots):
+        state.update(more=question, offset=following)
+        text += " Di’ “continua” per le altre udienze."
+    return prefix + text, "Agenda", state

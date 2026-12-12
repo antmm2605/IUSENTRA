@@ -4,7 +4,7 @@ set -euo pipefail
 export LC_ALL=C
 exec 9</opt/iusentra/deploy.lock
 flock -sn 9 || { echo LEX_LIVE_DEPLOY_LOCK_BUSY; exit 75; }
-revision=e3f040de7ea385cf797272a83fa071121ea3779f
+revision=e40fcd295f0775fe46ccd782bba1b6c923d1b5fb
 mapfile -t ids < <(docker ps -q --filter label=com.docker.compose.project=iusentra --filter label=com.docker.compose.service=app)
 [[ "${#ids[@]}" == 1 ]] || { echo LEX_LIVE_NO_UNIQUE_APP; exit 1; }
 app=${ids[0]}
@@ -75,6 +75,9 @@ demo=$(curl -sS --max-time 10 --proto '=https' -D "$scratch/demo.headers" -o /de
 [[ "$demo" == 404 ]] || require_login_redirect "$scratch/demo.headers" "$demo" ||
   { echo LEX_LIVE_DEMO_OFF_UNVERIFIED; exit 1; }
 echo LEX_LIVE_ROOTLESS_HTTPS_LOGIN_VERIFIED_NO_GRANT
+curl -fsS --max-time 10 --proto '=https' "$base/static/js/lex-colloquio.js" -o "$scratch/lex-colloquio.js"
+printf '%s  %s\n' edd16729c8190cea2bf7f91a623743b79827b21f7cd47845e620a09fa74c89e6 "$scratch/lex-colloquio.js" | sha256sum --check --status
+echo LEX_BROWSER_ASSET_SERVED_FOR_EXACT_REVISION
 docker exec -i --user 100:101 "$app" python - <<'PY_CATALOGUE'
 import os
 from pathlib import Path

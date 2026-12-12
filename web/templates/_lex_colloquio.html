@@ -14,7 +14,15 @@
       <input aria-label="Domanda a Lex" placeholder="Scrivi una domanda" maxlength="300" autocomplete="off" required>
       <button type="submit">Chiedi</button>
     </form>
+    <details data-calibrazione hidden>
+      <summary>Lessico facoltativo per Lex AI e voce</summary>
+      <p>Scarica il notebook e aprilo in Google Colab con CPU o T4 gratuita. Usa solo frasi sintetiche. Importa il risultato per suggerire correzioni in questa scheda. Nessun dato dello studio viene inviato a Google.</p>
+      <a href="/static/lex-calibrazione.ipynb" download>Scarica notebook</a>
+      <button type="button" data-importa>Importa lessico JSON</button>
+      <button type="button" data-reset>Ripristina lessico locale</button>
+      <p data-esito aria-live="polite"></p>
+    </details>
     <button type="button" data-fine>Termina colloquio</button>
   </dialog>
 </div>
-<script type="module" src="/static/js/lex-colloquio.js?v={{ app_version }}-dialogo3"></script>
+<script type="module" src="/static/js/lex-colloquio.js?v={{ app_version }}-dialogo4"></script>

@@ -3383,6 +3383,17 @@
       return;
     }
 
+    if (typeof window.lexSuggerimentoLocale === 'function') {
+      var suggestion = window.lexSuggerimentoLocale(text);
+      if (suggestion) {
+        input.value = suggestion;
+        autoResize();
+        setStatus('Verifica la domanda proposta e premi invio per confermare.');
+        input.focus();
+        return;
+      }
+    }
+
     input.value = '';
     autoResize();
     if (voiceHelper()) {

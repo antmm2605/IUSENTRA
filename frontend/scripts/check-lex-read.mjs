@@ -48,6 +48,30 @@ try {
       continue
     }
     await open.click()
+    const panel = page.locator('[data-calibrazione]')
+    assert.equal(await panel.isVisible(), !portal)
+    if (!portal) {
+      await panel.locator('summary').click()
+      const upload = async pairs=>{
+        const ready = page.waitForEvent('filechooser')
+        await panel.locator('[data-importa]').click()
+        await (await ready).setFiles({name:'lessico.json',mimeType:'application/json',
+          buffer:Buffer.from(JSON.stringify({version:1,pairs}))})
+      }
+      const suggest = ()=>page.evaluate(()=>window.lexSuggerimentoLocale('Quali sono le udienxe di oggi?'))
+      assert.equal(await suggest(),'')
+      await upload([['udienxe','udienze']])
+      await panel.getByText(/Varianti aggiunte.*1/).waitFor()
+      assert.equal(await suggest(),'Quali sono le udienze di oggi?')
+      await page.locator('input').fill('Quali sono le udienxe di oggi?')
+      await page.locator('form button').click()
+      assert.equal(await page.locator('input').inputValue(),'Quali sono le udienze di oggi?')
+      await upload([['udienze','riunioni']])
+      await panel.getByText(/File non valido/).waitFor()
+      assert.equal(await suggest(),'')
+      await panel.locator('[data-reset]').click()
+      await panel.locator('summary').click()
+    }
     await page.locator('input').fill('Scadenze')
     await page.getByRole('button', {name:'Chiedi',exact:true}).click()
     await page.getByText(/Posso solo leggere/).waitFor()

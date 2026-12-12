@@ -246,6 +246,15 @@ function begin(message) {
 }
 
 async function ask(raw,spoken) {
+  const suggestion = suggerimento(raw)
+  if (suggestion) {
+    stop('Verifica la domanda proposta e premi Chiedi per confermare.')
+    transcript.textContent = 'Tu: ' + raw
+    reply.textContent = citation.textContent = ''
+    input.value = suggestion
+    input.focus()
+    return
+  }
   const signal = begin('Verifico i permessi…')
   reply.textContent = input.value = ''
   transcript.textContent = 'Tu: ' + raw
@@ -352,3 +361,58 @@ document.addEventListener('visibilitychange',()=>{if (document.hidden) close()})
 if (portal) {
   summary().then(data=>describe(Object.keys(data))).catch(()=>{root.hidden=true})
 } else if (account.user?.username) describe(topics(account.permissions))
+
+// Solo lessico in memoria. Nessun accesso a Google durante il colloquio.
+const base = new Map([['indienze','udienze']])
+let lessico = base
+function suggerimento(raw) {
+  if (portal || !account.user?.username) return ''
+  const match = /^quali sono le ([a-z]{5,14}) di (oggi|domani|dopodomani)[?.!]?$/i.exec(raw.trim())
+  const term = match && lessico.get(match[1].toLowerCase())
+  return term ? 'Quali sono le ' + term + ' di ' + match[2].toLowerCase() + '?' : ''
+}
+
+const panel = root.querySelector('[data-calibrazione]')
+if (panel && !portal && account.user?.username) {
+  window.lexSuggerimentoLocale = suggerimento
+  panel.hidden = false
+  const result = panel.querySelector('[data-esito]')
+  let revision = 0
+  panel.querySelector('[data-reset]').onclick = ()=>{
+    revision++
+    lessico = base
+    result.textContent = 'Lessico locale attivo.'
+  }
+  panel.querySelector('[data-importa]').onclick = ()=>{
+    const file = document.createElement('input')
+    file.type = 'file'
+    file.accept = '.json'
+    const current = ++revision
+    file.onchange = async ()=>{
+      try {
+        const source = file.files[0]
+        if (!source || source.size > 2048) throw Error()
+        const data = JSON.parse(await source.text())
+        if (current !== revision) return
+        if (data.version !== 1 || !Array.isArray(data.pairs) || data.pairs.length > 12) throw Error()
+        const updated = new Map(base)
+        const terms = ['udienze','scadenze','riunioni']
+        for (const pair of data.pairs) {
+          if (!Array.isArray(pair) || pair.length !== 2) throw Error()
+          const [word,term] = pair
+          if (typeof word !== 'string' || !/^[a-z]{5,14}$/.test(word) ||
+              terms.includes(word) || !terms.includes(term) ||
+              (updated.has(word) && updated.get(word) !== term)) throw Error()
+          updated.set(word,term)
+        }
+        lessico = updated
+        result.textContent = 'Varianti aggiunte in questa scheda: ' + (updated.size - base.size)
+      } catch {
+        if (current !== revision) return
+        lessico = base
+        result.textContent = 'File non valido. Lessico locale attivo.'
+      }
+    }
+    file.click()
+  }
+}

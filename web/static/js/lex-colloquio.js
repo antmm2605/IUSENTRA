@@ -218,6 +218,10 @@ function voceGiuridica(text) {
     'dpm':'di pi emme', 'l':'legge', 'rg':'registro generale'
   }
   return text
+    .replace(/\bP\.\s*Q\.\s*M\b\.?/gi,'per questi motivi')
+    .replace(/\bC\.\s*T\.\s*U\b\.?/gi,'ci ti u')
+    .replace(/\bP\.?\s*E\.?\s*C\b\.?/g,'posta elettronica certificata')
+    .replace(/\bdisp\.\s*att\./gi,'disposizioni di attuazione')
     .replace(/\bR\.?\s*G\.?\s*(?:n\.?\s*)?(\d{1,8})\s*\/\s*((?:19|20)\d\d)\b/gi,
       (_,numero,anno) => 'registro generale numero '+numeroInLettere(numero)+' dell’anno '+numeroInLettere(anno))
     .replace(/\b(?:d\.?\s*(?:p\.?\s*c\.?\s*m|p\.?\s*[rm]|lgs|[lm])|l)\.?(?=\s*(?:n\.\s*)?\d)/gi,

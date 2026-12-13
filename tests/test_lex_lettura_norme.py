@@ -83,3 +83,20 @@ def test_nome_visualizzato_e_selezione_numerica():
     assert nome_richiesto("Leggi il documento chiamato «Memoria.pdf.p7m»") == "Memoria.pdf.p7m"
     assert nome_richiesto("Analizza il documento Note scritte") == "Note scritte"
     assert nome_richiesto("Leggi il file denominato Ricorso.pdf") == "Ricorso.pdf"
+
+
+def test_separazione_dispositivo_e_istanze():
+    from web.services.lex_lettura_atti import passaggio, tema_domanda
+
+    richiesta = "La parte chiede un termine di trenta giorni per le note scritte."
+    for tema in ("decisione", "termini", "udienza"):
+        assert not passaggio(richiesta, tema)
+        assert not passaggio("Ricorso. Si cita «P.Q.M. assegna trenta giorni».", tema)
+    atto = richiesta + " P.Q.M. rigetta l’istanza."
+    assert "rigetta" in passaggio(atto, "decisione")
+    assert not passaggio(atto, "termini")
+    assert not passaggio(atto, "udienza")
+    assert "rigetta" not in passaggio(atto, "domande")
+    assert "dieci" in passaggio(atto + " Assegna invece dieci giorni.", "termini")
+    assert tema_domanda("che termine ha chiesto") == "domande"
+    assert tema_domanda("che termine ha disposto il giudice") == "termini"

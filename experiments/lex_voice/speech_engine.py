@@ -45,7 +45,9 @@ class Speech(Synthesis):
             pcm = np.frombuffer(file.readframes(file.getnframes()), dtype="<i2").astype(np.float32) / 32768
         parts, _ = self.stt.transcribe(pcm, language="it", beam_size=self.beam_size,
                                       condition_on_previous_text=False, vad_filter=True, temperature=0,
-                                      hotwords="fascicolo, udienza, PEC, ricevuta di consegna")
+                                      hotwords=("fascicolo, udienza, PEC, ricevuta di consegna, RG, registro generale, "
+                                                "relata di notifica, attestazione di conformità, decreto ingiuntivo, "
+                                                "ordinanza, dispositivo, termini perentori, note scritte, scadenze"))
         parts = [p for p in parts if p.text.strip()]
         return (
             " ".join(p.text.strip() for p in parts).strip(),

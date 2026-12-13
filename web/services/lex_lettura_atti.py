@@ -1,6 +1,5 @@
 """Lettura estrattiva degli atti accessibili, senza generare decisioni o termini."""
 import re
-from collections import Counter
 from datetime import datetime
 from hashlib import sha256
 
@@ -18,10 +17,10 @@ TEMI = {
 }
 TIPI = r"decreto|ordinanza|sentenza|ricorso|memoria|verbale|provvedimento|citazione|comparsa"
 TEMI_DOMANDA = {
-    "decisione": r"decis\w*|dispositivo|dispo\w+|ordinato|stabilito|p q m",
-    "termini": r"termin\w*|scadenz\w*|entro quando",
+    "decisione": r"decis\w*|deciso|pronunciato|accolto|rigettato|stabilisce|dispositivo|dispo\w+|ordinato|stabilito|p q m",
+    "termini": r"termin\w*|scad\w*|entro quando|quanto tempo|quanti giorni|fino a quando",
     "udienza": r"udienz\w*|note scritte|trattazione",
-    "domande": r"domand\w*|conclusioni|chiede|richieste",
+    "domande": r"domand\w*|conclusioni|chiede|chiesto|richiest[eo]|domandato",
     "motivazione": r"motiv\w*|perche|ragioni",
     "importi": r"import\w+|somme|spese|quanto|euro",
     "norme": r"articoli|norme|riferimenti normativi",
@@ -29,6 +28,10 @@ TEMI_DOMANDA = {
 
 
 def tema_domanda(q):
+    if re.search(r"\b(?:chiesto|chiede|domandato|richiesto)\b", q):
+        return "domande"
+    if re.search(r"\b(?:scad\w*|termin[ei]|entro quando|quanti giorni)\b", q):
+        return "termini"
     return next((k for k, v in TEMI_DOMANDA.items() if re.search(rf"\b(?:{v})\b", q)), "")
 
 
@@ -49,19 +52,8 @@ def richiesta(q, state):
 
 
 def nomi_visibili(case):
-    """Stessi nomi, ordine e contatori della sezione Documenti prima del riordino per data."""
-    from web.services.react_fascicoli_bridge import (
-        _clean_document_filename,
-        _document_name_with_signature_suffix,
-        _professional_document_name,
-    )
-
-    counters = Counter()
-    return {id(d): _document_name_with_signature_suffix(
-        d, _professional_document_name(d, counters),
-        _clean_document_filename(getattr(d, "nome", "")), getattr(d, "nome_originale", ""),
-        getattr(d, "nome_portale", ""), getattr(d, "percorso", ""),
-    ) or "Documento" for d in case.documenti}
+    from web.services.preparazione_udienza_documenti import nomi_per_oggetto
+    return nomi_per_oggetto(case)
 
 
 def per_nome(docs, names, query):
@@ -89,22 +81,25 @@ def per_nome(docs, names, query):
 
 
 def nome_richiesto(question):
-    match = re.fullmatch(
-        r"(?:(?:lex|per favore|mi|puoi)\s+)*(?:leggi(?:mi)?|analizza|riassumi|esamina|cosa dice)\s+"
-        r"(?:(?:il |l[’'])?(?:documento|file|atto)\s+(?:(?:dal nome|chiamato|intitolato|denominato)\s+)?)?"
-        r"[«“\"](.+?)[»”\"][?.!]?", question.strip(), re.IGNORECASE)
-    if not match:
-        match = re.fullmatch(
-            r".*?\b(?:documento|file|atto)\s+(?:dal nome|chiamato|intitolato|denominato)\s+(.+?)[?!]?",
-            question.strip(), re.IGNORECASE)
-    if not match:
-        match = re.fullmatch(
-            r"(?:(?:lex|per favore|mi|puoi)\s+)*(?:leggi(?:mi)?|analizza|riassumi|esamina|cosa dice)\s+"
-            r"(?:il |l[’'])?(?:documento|file|atto)\s+(.+?)[?!]?", question.strip(), re.IGNORECASE)
-        if match and re.fullmatch(r"(?:numero )?(?:\d+|uno|due|tre|quattro|cinque|sei|sette|otto|nove|dieci)"
-                                  r"(?: .*)?|(?:del |nel |di |rg |r g ).*", norm(match[1])):
-            return ""
-    return match[1].strip() if match else ""
+    text = question.strip().rstrip("?!")
+    verb = re.match(r"(?:(?:lex|per favore|mi|puoi)\s+){0,4}(?:leggi(?:mi)?|analizza|riassumi|esamina|cosa dice)\s+", text, re.I)
+    rest = text[verb.end():] if verb else text
+    doc = re.search(r"\b(?:documento|file|atto)\s+", rest, re.I)
+    if doc:
+        rest = rest[doc.end():]
+    explicit = re.match(r"(?:dal nome|chiamato|intitolato|denominato)\s+", rest, re.I)
+    if explicit and doc:
+        rest = rest[explicit.end():]
+    elif not verb:
+        return ""
+    if rest.startswith(("«", "“", '"')) and rest.rstrip(".").endswith(("»", "”", '"')):
+        return rest.rstrip(".")[1:-1].strip()
+    if not doc:
+        return ""
+    if not explicit and re.fullmatch(r"(?:numero )?(?:\d+|uno|due|tre|quattro|cinque|sei|sette|otto|nove|dieci)"
+                                     r"(?: .*)?|(?:del |nel |di |rg |r g ).*", norm(rest)):
+        return ""
+    return rest.strip()
 
 
 def documenti(case):
@@ -132,23 +127,61 @@ def testo(case, doc, name):
     raise Clarify(f"Non ho testo leggibile e verificabile per {name}. Controlli il file o l’OCR.")
 
 
+_PARTE = re.compile(
+    r"\b(?:chiede(?:va)?|richiede(?:va)?|conclude(?:va)?|istanza di|voglia|si domanda|"
+    r"si richiede|si chiede|conclusioni delle parti|ha chiesto|propone di)\b", re.I)
+_ORDINE = r"dispone|ordina|decide|condanna|dichiara|accoglie|rigetta|revoca|fissa|rinvia|sostituisce|assegna|concede|decreta"
+_DISPOSITIVO = re.compile(
+    rf"(?i:\b(?:p\W*q\W*m\b\.?|per questi motivi|(?:il giudice|il tribunale|la corte)\s+(?:{_ORDINE})\b))"
+    rf"|(?<!\w)(?:{_ORDINE.upper()})\b")
+
+
+def dispositivo(body):
+    # Un atto di parte può anche citare integralmente un provvedimento precedente.
+    heading = re.search(r"\b(?:ricorso|memoria|comparsa|citazione|istanza|sentenza|decreto|ordinanza|verbale|p\W*q\W*m|per questi motivi|il giudice|il tribunale|la corte)\b", body[:500], re.I)
+    if heading and heading[0].lower() in {"ricorso", "memoria", "comparsa", "citazione", "istanza"}:
+        return ""
+    markers = list(_DISPOSITIVO.finditer(body))
+    for marker in sorted(markers, key=lambda m: not re.match(r"p\W*q\W*m|per questi motivi", m[0], re.I)):
+        prefix = body[:marker.start()]
+        if prefix.count("«") > prefix.count("»") or prefix.count("“") > prefix.count("”") or prefix.count('"') % 2:
+            continue
+        if re.search(r"\b(?:citato|riporta|testualmente|così recita|precedente|ai sensi|come segue)\b[^.]{0,100}$", prefix, re.I):
+            continue
+        if _PARTE.search(prefix) and not re.match(r"p\W*q\W*m|per questi motivi|(?:il giudice|il tribunale|la corte) ", marker[0], re.I):
+            if not re.search(r"\b(?:ritenuto|considerato|rilevato|osserva|visti?|esaminati?|sciogliendo)\b", _PARTE.split(prefix)[-1], re.I):
+                continue
+        if re.search(r"\b(?:chiede|richiede|voglia|istanza|si domanda)\b[^.]{0,80}$", prefix, re.I):
+            continue
+        section = _PARTE.split(body[marker.start():], 1)[0]
+        if re.search(rf"\b(?:{_ORDINE})\b", section, re.I):
+            return section
+    return ""
+
+
 def passaggio(body, tema):
+    if tema == "domande":
+        order = dispositivo(body)
+        if order:
+            body = body[:body.rfind(order)]
+    if tema in {"udienza", "termini", "decisione"}:
+        body = dispositivo(body)
+        if not body:
+            return ""
+        if tema == "decisione":
+            return short(body, 520)
     matches = list(re.finditer(TEMI[tema], body, re.IGNORECASE))
     if not matches:
         return ""
-    match = matches[-1] if tema in {"decisione", "domande", "importi"} else matches[0]
-    if tema in {"udienza", "termini", "decisione"}:
-        # Privilegiare la disposizione rispetto all’intestazione e ai richiami di legge.
-        dispositivo = re.search(r"\b(?:dispone|ordina|p\W*q\W*m|per questi motivi)\b", body, re.IGNORECASE)
-        if dispositivo:
-            match = next((m for m in matches if m.start() >= dispositivo.start()), match)
-
+    match = matches[-1] if tema in {"domande", "importi"} else matches[0]
     start = max(0, body.rfind(". ", 0, match.start()) + 2 if ". " in body[:match.start()] else 0)
     if match.start() - start > 100:
         start = body.rfind(" ", match.start() - 90, match.start()) + 1 or match.start()
     end = body.find(". ", match.end())
     sample = body[start:end+1 if end >= 0 else None]
-    return ("… " if start else "") + short(sample, 330)
+    if tema in {"termini", "udienza"} and len(sample) > 700:
+        return ""
+    return ("… " if start else "") + (sample if tema in {"termini", "udienza"} else short(sample, 330))
 
 
 def seleziona(case, docs, pattern, letture, names):
@@ -238,6 +271,10 @@ def leggi_atto(question, q, state, opened):
                 r"\b(?:gia|già) fissata|predetta udienza|suddetta udienza", body, re.IGNORECASE):
             intro += "L’atto richiama un’udienza già fissata. Per la data verifichi il provvedimento di fissazione e l’agenda. "
 
+        if tema in {"decisione", "termini", "udienza"} and not sample:
+            return intro + "Non posso confermarlo dal dispositivo. Verifichi il provvedimento originale.", source, after
+        if tema == "termini":
+            intro += "Riporto il testo, senza calcolare la scadenza. "
         return intro + (f"Passaggio su {tema}: «{sample}»." if sample else
                         f"Non trovo un passaggio esplicito su {tema}. Verifichi l’originale."), source, after
     if re.search(r"\b(?:analizz\w*|esamina|riassum\w*|dice|contenuto|prevede)\b", q):

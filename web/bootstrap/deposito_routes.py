@@ -509,7 +509,7 @@ def register_deposito_routes(
                 note=("[SIMULAZIONE DEMO SIGIT] " + note).strip() if modalita_demo else note,
                 registrato_da=utente.username if utente else "",
                 documenti_ids=tutti_ids,
-                nome_atto_principale=atto_doc.nome if atto_doc else "",
+                nome_atto_principale=_nome_documento_deposito(fascicolo, atto_id) if atto_doc else "",
             )
             fascicolo.depositi_pct.append(esito)
             for documento in fascicolo.documenti:
@@ -930,7 +930,7 @@ def register_deposito_routes(
                 note=note,
                 registrato_da=utente.username if utente else "",
                 documenti_ids=tutti_ids,
-                nome_atto_principale=atto_doc.nome if atto_doc else "",
+                nome_atto_principale=_nome_documento_deposito(fascicolo, atto_id) if atto_doc else "",
             )
             fascicolo.depositi_pct.append(esito)
             for documento in fascicolo.documenti:

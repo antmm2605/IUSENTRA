@@ -3581,8 +3581,8 @@ def test_payload_react_notifiche_legali_precompila_da_dati_iusentra():
     assert destinatario["fontePecSuggerita"] == "ini_pec"
     assert destinatario["parteRappresentata"] == "Alfa S.p.A."
     assert documento_payload["nomeFile"] == "Ordinanza udienza 10 maggio 2026.pdf"
-    assert documento_payload["label"].startswith("Ordinanza udienza 10 maggio 2026.pdf")
-    assert "20260510185021337.PDF" not in documento_payload["label"]
+    assert documento_payload["titoloContenuto"].startswith("Ordinanza udienza 10 maggio 2026.pdf")
+    assert "20260510185021337.PDF" not in documento_payload["titoloContenuto"]
     assert documento_payload["casoNotificaSuggerito"] == "provvedimento_giudice"
     assert documento_payload["modelloRelataSuggerito"] == "relata_provvedimento_giudice"
     assert documento_payload["provvedimentoTipo"] == "Ordinanza"
@@ -3978,8 +3978,9 @@ def test_payload_react_notifiche_legali_deriva_parti_rg_destinatari_e_nomi_impor
     assert "dgosv@postcert.istruzione.it" in recipient_pecs
     assert all(item["pec"] for item in pratica["destinatari"])
     assert documento_payload["nomeFile"] == "Ricorso Lisciotto.pdf"
-    assert documento_payload["label"] == "Ricorso Lisciotto.pdf"
-    assert "QuickOrganizer" not in documento_payload["label"]
+    assert documento_payload["label"] == documento_payload["nomeFile"]
+    assert documento_payload["titoloContenuto"] == "Ricorso Lisciotto.pdf"
+    assert "QuickOrganizer" not in documento_payload["titoloContenuto"]
     serialized_payload = json.dumps(practice_payload, ensure_ascii=False)
     assert "QuickOrganizer" not in serialized_payload
     assert "DatiAtto.xml" not in serialized_payload
@@ -4055,8 +4056,10 @@ def test_payload_documenti_pratica_idrata_nome_timestamp_da_contenuto(monkeypatc
     documento_payload = payload["documenti"][0]
 
     assert payload["ok"] is True
-    assert documento_payload["label"] == "Contratto individuale di lavoro a tempo determinato"
-    assert documento_payload["nomeFile"] == "20260510185021337.PDF"
+    assert documento_payload["label"] == documento_payload["nomeFile"]
+    assert documento_payload["titoloContenuto"] == "Contratto individuale di lavoro a tempo determinato"
+    from web.services.preparazione_udienza_documenti import nomi_documenti
+    assert documento_payload["nomeFile"] == nomi_documenti(fascicolo)[documento.id] == "Documento"
     assert documento_payload["nomeOriginale"] == "20260510185021337.PDF"
 
 
@@ -4093,7 +4096,7 @@ def test_payload_documenti_pratica_rispetta_selezione_esplicita_oltre_primo_bloc
         get_fascicoli=lambda: repo,
     )
 
-    assert len(default_payload["documenti"]) == 40
+    assert len(default_payload["documenti"]) == 55
     assert [item["id"] for item in selected_payload["documenti"]] == ["doc-45", "doc-55"]
 
 
@@ -4596,3 +4599,27 @@ def _prepare_snapshot_test_app(app):
                 install(conn)
         finally:
             repository.close()
+
+
+def test_nome_fascicolo_condiviso_deposito_notifica_attestazione():
+    from pct.notifiche_legali import render_relata
+    from web.services.deposito_route_helpers import nome_documento_deposito
+    from web.services.lex_lettura_atti import nomi_visibili
+    from web.services.preparazione_udienza_documenti import nomi_documenti
+
+    nome = "Ricorso per la fissazione.pdf"
+    doc = SimpleNamespace(id="doc", nome=nome, nome_originale="20260510185021337.PDF",
+                          nome_portale="Nome precedente.pdf", tags=["iusentra:nome-personalizzato"])
+    fascicolo = SimpleNamespace(id="pratica", documenti=[doc])
+    assert nome_documento_deposito(fascicolo, doc.id) == nomi_visibili(fascicolo)[id(doc)] == nome
+    row = react_notifiche_legali_bridge.build_react_notifiche_legali_practice_documents_payload(
+        fascicolo.id, get_fascicoli=lambda: SimpleNamespace(get=lambda _: fascicolo),
+        selected_document_ids=[nome],
+    )["documenti"][0]
+    assert row["nomeFile"] == nomi_documenti(fascicolo)[doc.id] == nome
+    payload = _legal_payload()
+    payload["documenti"] = [{"nome_file": row["nomeFile"], "nome_fascicolo": nome,
+                             "descrizione": "Ricorso", "origine": "copia_fascicolo_informatico",
+                             "hash_sha256": "a" * 64}]
+    assert nome in build_attestazione_conformita_payload(payload)["text"]
+    assert nome in render_relata(payload)

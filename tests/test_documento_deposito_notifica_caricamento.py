@@ -72,5 +72,5 @@ def test_caricamento_mostra_avanzamento_e_aggiorna_solo_i_documenti():
     assert "Invio a IUSENTRA in corso…" in carica
     assert "File ricevuti: registrazione nel fascicolo…" in carica
     pagina = _sorgente("frontend/src/components/FascicoliPage.tsx")
-    assert "<DocumentUploadWorkspace data={data} onDone={refreshDocuments} onError={failDetail}/>" in pagina
+    assert "<DocumentUploadWorkspace data={data} documentoOcr={documentoOcr} acquisizioneAperta={acquisizioneAperta} onDone={refreshDocuments} onError={failDetail}/>" in pagina
     assert "<AvanzamentoCaricamento stato={stato}/>" in pagina

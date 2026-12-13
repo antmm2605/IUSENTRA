@@ -4204,6 +4204,8 @@ def _slug_relata_template(value: str) -> str:
 
 
 def _augment_custom_relata_payload(payload: dict[str, Any]) -> dict[str, Any]:
+    from web.services.preparazione_udienza_documenti import nomi_notifica
+    payload = nomi_notifica(payload, _notifiche_fascicolo_id(payload), _notifiche_document_id)
     template_id = str(payload.get("template_id") or payload.get("modello_relata") or "").strip()
     if not template_id:
         return payload
@@ -4361,7 +4363,9 @@ def _notifiche_read_fascicolo_attachment(
             f"File documento non trovato nel fascicolo: {document_id}.",
             blockers=[f"File documento non trovato nel fascicolo: {document_id}."],
         ) from exc
-    filename = _notifiche_document_display_name(doc, fallback=label or "allegato.bin")
+    from web.services.preparazione_udienza_documenti import nome_allegato, nomi_documenti
+    visible = nomi_documenti(fascicolo).get(document_id)
+    filename = _notifiche_safe_filename(nome_allegato(visible, doc) if visible else _notifiche_document_display_name(doc, fallback=label or "allegato.bin"))
     actual_sha256 = hashlib.sha256(content).hexdigest()
     mime_type = mimetypes.guess_type(filename)[0] or "application/octet-stream"
     attachment = {

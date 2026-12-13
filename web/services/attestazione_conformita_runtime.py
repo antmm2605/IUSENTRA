@@ -55,9 +55,9 @@ def pagine_url(id_fasc: str, id_doc: str) -> dict[str, str]:
     return {"meta": f"{base}/pdf-meta", "pagina": f"{base}/pdf-pagina/{{n}}.png"}
 
 
-def opzioni(documento: Any, id_fasc: str = "") -> dict[str, Any]:
+def opzioni(documento: Any, id_fasc: str = "", nome_visibile: str = "") -> dict[str, Any]:
     studio = dati_studio()
-    return {"ok": True, "documento": {"id": documento.id, "nome": documento.nome}, **att.opzioni(),
+    return {"ok": True, "documento": {"id": documento.id, "nome": nome_visibile or documento.nome}, **att.opzioni(),
             "firmato": gia_firmato(documento),
             "pagine": pagine_url(id_fasc, str(documento.id)),
             "predefiniti": {**studio, "firma": att.cognome_nome(studio["avvocato"]), "testoFirma": studio["avvocato"],
@@ -132,8 +132,10 @@ def risposta_rotta(
     documento = next((doc for doc in getattr(fascicolo, "documenti", []) or [] if doc.id == id_doc), None)
     if fascicolo is None or documento is None:
         return jsonify({"ok": False, "messaggio": "Documento non trovato."}), 404
+    from web.services.preparazione_udienza_documenti import nomi_documenti
+    nome_visibile = nomi_documenti(fascicolo).get(str(id_doc), documento.nome)
     if request.method == "GET" and "impronta" not in request.args:
-        return jsonify(opzioni(documento, id_fasc))
+        return jsonify(opzioni(documento, id_fasc, nome_visibile))
     if not documento.nome.lower().endswith(".pdf"):
         return jsonify({"ok": False, "messaggio": "L'attestazione si scrive su un PDF: converti prima il documento."}), 400
     if gia_firmato(documento):
@@ -147,8 +149,13 @@ def risposta_rotta(
         if attesa is not None and impronta != attesa.casefold():
             return jsonify(ok=False, messaggio="Il PDF è cambiato. Riapri l’attestazione dal fascicolo."), 409
         if request.method == "GET":
-            return jsonify(opzioni(documento, id_fasc))
-        esito = prepara(originale, dati)
+            return jsonify(opzioni(documento, id_fasc, nome_visibile))
+        formula = str(dati.get("testo") or "").strip() or att.FORMULA
+        if nome_visibile not in formula:
+            formula += f" Documento: «{nome_visibile}»."
+        if len(formula) > 1200:
+            raise ValueError("Riduci il testo per includere il nome del documento senza troncarlo.")
+        esito = prepara(originale, {**dati, "testo": formula})
     except ValueError as exc:
         return jsonify({"ok": False, "messaggio": str(exc)}), 400
     except Exception as exc:
@@ -166,9 +173,9 @@ def risposta_rotta(
     firma_url = url_firma(id_fasc, id_doc, luogo)
     if attesa is not None:
         firma_url += "&" + urlencode({"impronta": hashlib.sha256(esito.pdf).hexdigest()})
-    return jsonify({"ok": True, "documento": {"id": documento.id, "nome": documento.nome},
+    return jsonify({"ok": True, "documento": {"id": documento.id, "nome": nome_visibile or documento.nome},
                     "firmaUrl": firma_url,
-                    "messaggio": f"{esito.descrizione()} Ora firma digitalmente «{documento.nome}» per sottoscrivere l'attestazione."})
+                    "messaggio": f"{esito.descrizione()} Ora firma digitalmente «{nome_visibile}» per sottoscrivere l'attestazione."})
 
 
 __all__ = ["anteprima_pagine", "applica", "dati_studio", "gia_firmato", "opzioni", "prepara", "risposta_rotta", "url_firma"]

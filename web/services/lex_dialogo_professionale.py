@@ -136,8 +136,26 @@ def _turno(question, state, opened):
     if q in {"una pratica", "sulla pratica", "su una pratica", "una singola pratica"}:
         return "Quale pratica, avvocato? Mi basta il cognome del cliente oppure RG e anno.", "", {"pending": "fascicoli"}
     if state.get("atto") and re.fullmatch(
+            r"(?:e )?(?:a che ora|l orario|la data|a quale data|quando(?: esattamente)?)", q):
+        # A time question without a subject inherits only a verified timing topic.
+        # A general discussion of the order can contain both an udienza and a termine.
+        last_topic = state.get("tema_atto")
+        if last_topic == "udienza":
+            q = "udienza"
+        elif last_topic == "termini":
+            q = "quale termine ha assegnato il giudice"
+        else:
+            return ("Intende la data o l’orario dell’udienza, oppure il termine per il deposito?",
+                    "", state)
+    if state.get("atto") and re.fullmatch(
+            r"(?:e )?(?:a che ora|quando) (?:e |si tiene |e fissata |sara )?(?:l )?udienza", q):
+        q = "udienza"
+    if state.get("atto") and re.fullmatch(
+            r"(?:e )?entro (?:che ora|che data|quale data) (?:dobbiamo|devo|si deve) depositare", q):
+        q = "quale termine ha assegnato il giudice"
+    if state.get("atto") and re.fullmatch(
             r"(?:e )?(?:quando (?:dobbiamo|devo|si deve) (?:tornare|comparire|presentarci)|a quando "
-            r"(?:ha rinviato|e stata rinviata)|a quale data|quando si discute|quando si torna in aula)", q):
+            r"(?:ha rinviato|e stata rinviata)|quando si discute|quando si torna in aula)", q):
         q = "udienza"
     if q in {"la decisione", "il dispositivo", "e il giudice", "il giudice", "e invece il giudice", "cosa ha stabilito"}:
         q = "cosa ha deciso il giudice"
@@ -146,8 +164,8 @@ def _turno(question, state, opened):
     if q in {"la fonte", "fonte", "dove sta scritto", "come fai a saperlo", "da dove lo ricavi", "dove l hai letto"}:
         q = "qual e la fonte"
     if q in {"il termine", "e il termine", "per quando", "entro che ora", "entro che data", "entro quale data",
-             "e per le note", "quando dobbiamo depositare", "quando devo depositare", "e l orario"} or (
-            state.get("atto") and re.search(r"\b(?:tassativ\w*|perentori\w*|a che ora|entro le ore)\b", q)):
+             "e per le note", "quando dobbiamo depositare", "quando devo depositare"} or (
+            state.get("atto") and re.search(r"\b(?:tassativ\w*|perentori\w*|entro le ore)\b", q)):
         q = "quale termine ha assegnato il giudice"
     ordinal = re.fullmatch(r"(?:(?:leggi|apri|scelgo|intendo|no|quello|quella) )?(?:(?:il|la) )?(prim[oa]|second[oa]|terz[oa]|[123])", q)
     if ordinal and state.get("opzioni_atto"):
@@ -167,8 +185,6 @@ def _turno(question, state, opened):
         return leggi_atto(question, q, state, opened)
     if ordinal and state.get("choices"):
         q = ordinal[1]
-    if q in {"e la data", "la data", "quando esattamente", "e quando"} and state.get("atto"):
-        q = "che termine ha fissato il giudice"
     if q in {"confronta", "confrontali", "qual e la differenza", "mettili a confronto"} and state.get("atto"):
         q = "confronta quanto chiesto e quanto deciso dal giudice"
     if re.search(r"\b(?:giudice|tribunale|corte)\b", q) and re.search(
@@ -177,7 +193,7 @@ def _turno(question, state, opened):
     else:
         judicial = bool(re.search(r"\b(?:chiesto|chiedeva|richiesto|entro quando|quando scade|confronta|dispositivo)\b", q))
     if state.get("disputed") and not rg(question) and re.search(
-            r"\b(?:termine|termini|scade|scadenze|quando|udienza|tassativo|orario|perentorio)\b", q
+            r"\b(?:termine|termini|scade|scadenze|quando|udienza|tassativo|orario|perentorio|che ora|quale data)\b", q
             ) and not re.search(r"\b(?:leggi|documento|atto|file|studio)\b", q):
         if not db.case_by_id(state["case"]):
             raise PermissionError

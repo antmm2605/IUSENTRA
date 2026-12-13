@@ -379,3 +379,37 @@ def test_decreto_anticipazione_data_ora():
         assert "ANTICIPA" in passaggio(testo, tema)
         assert "22/02/2030 ore 10:15" in passaggio(testo, tema)
     assert not passaggio("Ricorso. La parte chiede che il giudice anticipi l’udienza.", "decisione")
+
+
+def _decreto_due_orari(fixture):
+    ask, current, other, _ = fixture
+    current.body = ("Decreto. P.Q.M. Il giudice FISSA l’udienza al 22/02/2030 ore 10:15. "
+                    "ASSEGNA alle parti termine perentorio per il deposito sino al 19/02/2030 ore 09:30.")
+    initial = ask("Leggi documento due")
+    assert current.nome_portale in initial["source"]
+    return ask, initial["context"], current.nome_portale
+
+
+@pytest.mark.parametrize("short", ["E a che ora?", "E quando?", "E l’orario?", "A quale data?"])
+@pytest.mark.parametrize(("topic", "wanted", "unrelated"), [
+    ("Quando dobbiamo tornare?", "10:15", "09:30"),
+    ("Entro quando dobbiamo depositare?", "09:30", "10:15"),
+])
+def test_orario_breve_resta_sul_tema(colloquio_atti, short, topic, wanted, unrelated):
+    ask, context, name = _decreto_due_orari(colloquio_atti)
+    turn = ask(topic, context)
+    assert wanted in turn["text"] and unrelated not in turn["text"]
+    follow = ask(short, turn["context"])
+    assert wanted in follow["text"] and unrelated not in follow["text"], follow["text"]
+    assert follow["source"] == turn["source"] and name in follow["source"]
+
+
+def test_orario_breve_con_tema_incerto_chiede(colloquio_atti):
+    ask, context, name = _decreto_due_orari(colloquio_atti)
+    turn = ask("E a che ora?", context)
+    assert "udienza" in turn["text"] and "deposito" in turn["text"]
+    assert "09:30" not in turn["text"] and "10:15" not in turn["text"]
+    filing = ask("Entro che ora dobbiamo depositare?", turn["context"])
+    assert "09:30" in filing["text"] and "10:15" not in filing["text"] and name in filing["source"]
+    hearing = ask("A che ora è l’udienza?", filing["context"])
+    assert "10:15" in hearing["text"] and "09:30" not in hearing["text"] and name in hearing["source"]

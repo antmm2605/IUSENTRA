@@ -62,10 +62,11 @@ def leggi(q, state, prefix):
         body = full or source.excerpt
         citation = str(meta.get("authority") or "Archivio normativo") + " · " + short(source.title)
         intro = ("Le leggo " if full else "Le leggo un estratto di ") + short(source.title)
-    elif not sources and key and (row := archived(key, article)):
+    elif key and (row := archived(key, article)):
         body = row["testo"]
         citation = f"Normattiva · {query} · {row['consolidato_al']}"
-        intro = f"Le leggo {query}, testo consolidato al {row['consolidato_al']}"
+        notice = "L’indice restituisce più risultati. " if sources else ""
+        intro = notice + f"Le leggo {query}, testo consolidato al {row['consolidato_al']}"
     else:
         raise Clarify("Non ho un riscontro univoco nell’archivio. Verifichiamo il riferimento in Lex Normativa.")
     body = " ".join((body or "").split())

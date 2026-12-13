@@ -28,3 +28,24 @@ def test_sigla_non_univoca():
 
 def test_data_non_e_ruolo():
     assert not rg("14/09/2027")
+
+
+def test_piu_risultati_lettura_della_sola_edizione_datata(monkeypatch):
+    from lex.retrieval import normativa
+    from web.services.lex_lettura_norme import leggi
+
+    row = archived("dlgs_24_2023", "1")
+    monkeypatch.setattr(normativa, "search_normativa_sources", lambda *args, **kwargs: [row, row])
+    q = norm("Leggi l’articolo 1 del D.Lgs. 24/2023?")
+    state = {}
+    chunks = []
+    for _ in range(20):
+        answer, citation, state = leggi(q, state, "")
+        assert row["consolidato_al"] in citation
+        if not chunks:
+            assert "più risultati" in answer and row["consolidato_al"] in answer
+        part = answer.split("va verificata. ")[-1].removeprefix("Proseguo. ")
+        chunks.append(part.removesuffix(" Mi dica continua per il seguito."))
+        if "lettura" not in state:
+            break
+    assert " ".join(chunks) == " ".join(row["testo"].split())

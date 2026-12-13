@@ -55,6 +55,12 @@ def tema_domanda(q):
     return next((k for k, v in TEMI_DOMANDA.items() if re.search(rf"\b(?:{v})\b", q)), "")
 
 
+_RILEGGI = re.compile(
+    rf"(?:(?:puoi|potresti|mi|per favore) ){{0,3}}rilegg(?:i|imi|ere|ermi|ilo|ila)"
+    rf"(?: (?:il |la |l |questo |questa )?(?:{TIPI}|atto|documento|testo))?"
+    r"(?: (?:da capo|dall inizio|per favore))?")
+
+
 def richiesta(q, state):
     if re.search(r"\b(?:invia|firma|deposita|cancella|crea|modifica|elimina|scrivi|redigi)\b", q):
         return False
@@ -63,6 +69,8 @@ def richiesta(q, state):
     if "analizza a fondo" in q and ("fascicolo" in q or "pratica" in q):
         return True
     if state.get("atto"):
+        if _RILEGGI.fullmatch(q):
+            return True
         if q in {"leggi tutto", "leggi il testo", "leggilo", "riassumilo"} | _DOMANDA_FONTE:
             return True
         if q in _CONTINUA_ATTO:
@@ -263,8 +271,35 @@ def _avviso_data(sample):
     return ""
 
 
+_FIRMA = re.compile(r"\b(?:firmato da\s*:|serial#\s*:|firma digitale di\s*:)", re.I)
+_TESTATA_PAGINA = re.compile(
+    r"^(?:verbale(?: di prima udienza| di udienza)?|ordinanza|sentenza|decreto) "
+    r"n\. cronol\. \d{1,10}/\d{4} del \d{1,2}/\d{1,2}/\d{4} RG n\. \d{1,8}/\d{4}\b", re.I)
+_FIRMA_PAGINA = re.compile(
+    r"firmato da\s*:[^:]{1,160}\bemesso da\s*:[^:]{1,190}\bserial#\s*:\s*[a-f0-9]{1,128}\s+", re.I)
+
+
+def _testo_prima_della_firma(body):
+    """Prosegue solo con identica testata giudiziaria dopo la firma di pagina."""
+    body = body.strip()
+    header = _TESTATA_PAGINA.match(body)
+    parts = []
+    pos = 0
+    while firma := _FIRMA.search(body, pos):
+        parts.append(body[pos:firma.start()].strip())
+        block = _FIRMA_PAGINA.match(body, firma.start())
+        if not header or not block or not body.startswith(header[0], block.end()):
+            break
+        pos = block.end() + header.end()
+        if pos == len(body) or not body[pos].isspace():
+            break
+    else:
+        parts.append(body[pos:].strip())
+    return " ".join(parts).strip()
+
+
 def passaggio(body, tema):
-    body = re.split(r"\b(?:firmato da\s*:|serial#\s*:|firma digitale di\s*:)", body, 1, flags=re.I)[0].strip()
+    body = _testo_prima_della_firma(body)
     body = re.sub(r"\s+Il giudice (?:dr\.|dott\.)[^.;]{1,90}$", "", body, flags=re.I).strip()
 
     if tema == "domande":
@@ -437,6 +472,9 @@ def leggi_atto(question, q, state, opened):
     docs = documenti(case)
     names = nomi_visibili(case)
     letture = {}
+    reread = re.search(rf"\b({TIPI})\b", q) if _RILEGGI.fullmatch(q) else None
+    if state.get("atto") and _RILEGGI.fullmatch(q):
+        q = "leggi tutto"
     kind = re.search(rf"\b({TIPI})\b", q)
     for i, word in enumerate(("uno", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci"), 1):
         q = re.sub(rf"\b(documento|atto) (?:numero )?{word}\b", rf"\g<1> {i}", q)
@@ -476,6 +514,8 @@ def leggi_atto(question, q, state, opened):
     doc = docs[0]
     name = names[id(doc)]
     origine, body = letture.get(doc.id) or testo(case, doc, names[id(doc)])
+    if reread and not re.search(rf"\b{reread[1]}\b", body[:500], re.I) and not name.lower().startswith(reread[1]):
+        raise Clarify(f"È aperto «{name}». Quale documento desidera rileggere? Mi indichi il nome o il numero.")
     digest = sha256(body.encode()).hexdigest()
     after = {"case": case.id, "atto": doc.id, "impronta": digest}
     source = f"{label(case)} · {name} · {origine.upper()}"

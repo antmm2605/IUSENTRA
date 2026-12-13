@@ -410,3 +410,27 @@ def test_dialogo_naturale_baseline_5baa(colloquio_atti):
     print("RISULTATI:", results, "RECUPERO:", recovery)
     assert all(ok is not False for _,ok,_ in results)
     assert all(a != b for a,b in zip(recovery,recovery[1:]))
+
+
+def test_firma_intermedia_solo_stesso_verbale():
+    from web.services.lex_lettura_atti import passaggio
+
+    header = "Verbale di prima udienza n. cronol. 1/2026 del 01/01/2026 RG n. 2/2026"
+    footer = " Firmato Da: Firma Emesso Da: Certificatore Serial#: abc123 "
+    first = header + " La parte chiede. Il giudice RILEVATO quanto sopra." + footer
+    order = " DISPONE la rinnovazione entro il termine perentorio; RINVIA all’udienza."
+    doc = first + header + order + footer + "RINVIA altrove."
+    assert "RINVIA all’udienza" in passaggio(doc, "udienza")
+    assert "termine perentorio" in passaggio(doc, "termini")
+    assert "altrove" not in passaggio(doc, "decisione")
+    for different in ("", header + "1", header.replace("2/", "3/"), header.replace("1/", "4/"),
+                      header.replace("01/01", "02/01"), "Allegato " + header):
+        assert not passaggio(first + different + order, "decisione")
+
+
+def test_rilettura_richiede_atto_aperto():
+    from web.services.lex_lettura_atti import richiesta
+    for phrase in ("puoi rileggermi il verbale", "rileggilo da capo", "mi rileggi il testo"):
+        assert richiesta(phrase, {"atto": "current"})
+        assert not richiesta(phrase, {})
+    assert not richiesta("firma e rileggi il verbale", {"atto": "current"})

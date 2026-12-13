@@ -1,0 +1,195 @@
+"""Lettura estrattiva degli atti accessibili, senza generare decisioni o termini."""
+import re
+from datetime import datetime
+from hashlib import sha256
+
+from web.services import lex_colloquio_fonti as db
+from web.services.lex_colloquio_studio import Clarify, label, reference, resolve, rg, short
+
+TEMI = {
+    "decisione": r"\bp\W*q\W*m\b|\b(?:dispone|ordina|decide|condanna|dichiara|accoglie|rigetta|revoca|fissa|rinvia|sostituisce)\b",
+    "termini": r"\b(?:entro|termine|termini|perentori\w*|non oltre|a pena di|giorni|scadenza)\b",
+    "udienza": r"\b(?:udienz\w*|comparizione|trattazione|note scritte|rinvia|anticipa)\b",
+    "domande": r"\b(?:chiede|conclusioni|domanda|voglia|istanze|ricorre|richiede)\b",
+    "motivazione": r"\b(?:motivi|motivazione|in diritto|ritenuto|considerato|osserva|rilevato)\b",
+    "importi": r"€|\b(?:euro|spese|compens\w+|liquida|interessi|somma)\b",
+    "norme": r"\b(?:artt?\.|articol[oi]|legge|decreto legislativo|d\.lgs\.)",
+}
+TIPI = r"decreto|ordinanza|sentenza|ricorso|memoria|verbale|provvedimento|citazione|comparsa"
+TEMI_DOMANDA = {
+    "decisione": r"decis\w*|dispositivo|dispo\w+|ordinato|stabilito|p q m",
+    "termini": r"termin\w*|scadenz\w*|entro quando",
+    "udienza": r"udienz\w*|note scritte|trattazione",
+    "domande": r"domand\w*|conclusioni|chiede|richieste",
+    "motivazione": r"motiv\w*|perche|ragioni",
+    "importi": r"import\w+|somme|spese|quanto|euro",
+    "norme": r"articoli|norme|riferimenti normativi",
+}
+
+
+def tema_domanda(q):
+    return next((k for k, v in TEMI_DOMANDA.items() if re.search(rf"\b(?:{v})\b", q)), "")
+
+
+def richiesta(q, state):
+    if re.search(r"\b(?:invia|firma|deposita|cancella|crea|modifica|elimina|scrivi|redigi)\b", q):
+        return False
+    if state.get("atti_offset") and q in {"continua", "avanti", "prosegui"}:
+        return True
+    if "analizza a fondo" in q and ("fascicolo" in q or "pratica" in q):
+        return True
+    if state.get("atto") and (q in {"leggi tutto", "leggi il testo", "leggilo", "riassumilo"} or
+                              (state.get("pos") and q in {"continua", "prosegui", "avanti"}) or
+                              (tema_domanda(q) and not re.search(r"\b(?:agenda|studio|prossim\w+|fascicolo|pec|rg|cliente)\b", q))):
+        return True
+    return bool(re.search(rf"\b(?:{TIPI}|atto|documento)\b", q) and
+                re.search(r"\b(?:legg\w*|analizz\w*|esamina|riassum\w*|dice|prevede|stabilisce|dispone|contenuto|scritto|risulta|chiede)\b", q)
+                and not re.search(r"\b(?:decreto legge|decreto legislativo|decreto ministeriale|articolo \d+|art \d+)\b", q))
+
+
+def documenti(case):
+    return sorted((d for d in case.documenti if not getattr(d, "eliminato_il", "")),
+                  key=lambda d: db.instant(d.data_caricamento) or datetime.min, reverse=True)
+
+
+def testo(case, doc):
+    from web.services.archivio_letture_runtime import _testo_nativo, _testo_ocr, testi_indice_archivio
+
+    try:
+        body = _testo_ocr(doc) if doc.hash_sha256 else ""
+        origine = "ocr"
+        if not body.strip():
+            origine = "indice"
+            body = testi_indice_archivio(case, documento_ids={str(doc.id)}).get(str(doc.id), "")
+        if not body.strip() and 0 < doc.dimensione_bytes <= 4_000_000 and doc.nome.lower().endswith(".pdf"):
+            origine = "pdf"
+            body = _testo_nativo(case.id, doc)
+        clean = " ".join(body.split())
+        if len(clean) >= 30 and not clean.startswith(("PCTENC", "%PDF")):
+            return origine, clean
+    except (OSError, ValueError, LookupError):
+        pass
+    raise Clarify(f"Non ho testo leggibile e verificabile per {short(doc.nome)}. Controlli il file o l’OCR.")
+
+
+def passaggio(body, tema):
+    matches = list(re.finditer(TEMI[tema], body, re.IGNORECASE))
+    if not matches:
+        return ""
+    match = matches[-1] if tema in {"decisione", "domande", "importi"} else matches[0]
+    start = max(0, body.rfind(". ", 0, match.start()) + 2 if ". " in body[:match.start()] else 0)
+    if match.start() - start > 100:
+        start = body.rfind(" ", match.start() - 90, match.start()) + 1 or match.start()
+    end = body.find(". ", match.end())
+    sample = body[start:end+1 if end >= 0 else None]
+    return ("… " if start else "") + short(sample, 330)
+
+
+def leggi_atto(question, q, state, opened):
+    if not db.allowed("fascicoli.leggi"):
+        raise PermissionError
+    number = rg(question)
+    if number:
+        answer, source, after = resolve("fascicolo RG " + number, {}, "")
+        if not after.get("case"):
+            return answer, source, after
+        key = after["case"]
+    else:
+        key = state.get("case") or opened
+        if not key or re.search(r"\b(?:rg|r g|cliente|assistito|pratica di|fascicolo di)\b", q):
+            raise Clarify("Mi indica il numero di ruolo e l’anno del fascicolo?")
+    case = db.case_by_id(key)
+    if not case or (number and reference(case) != number):
+        raise PermissionError
+    offset = state.get("atti_offset", 0) if q in {"continua", "avanti", "prosegui"} else 0
+    if offset:
+        q = "analizza a fondo il fascicolo"
+    docs = documenti(case)
+    kind = re.search(rf"\b({TIPI})\b", q)
+    for i, word in enumerate(("uno", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci"), 1):
+        q = re.sub(rf"\b(documento|atto) (?:numero )?{word}\b", rf"\g<1> {i}", q)
+    choice = re.search(r"\b(?:documento|atto) (?:numero )?(\d+)\b", q)
+    previous = state.get("atto") if "analizza a fondo" not in q and not number and not kind and not choice and "ultim" not in q else None
+    if previous:
+        docs = [d for d in docs if d.id == previous]
+    elif choice:
+        index = int(choice[1]) - 1
+        docs = docs[index:index+1] if index >= 0 else []
+    elif kind or "analizza a fondo" in q:
+        pattern = TIPI if not kind else ("decreto|ordinanza|sentenza|provvedimento" if kind[1] == "provvedimento" else kind[1])
+        docs = [d for d in docs if re.search(pattern, " ".join(str(getattr(d, k, "")) for k in
+                ("nome", "tipo", "nome_originale", "tipo_atto_portale", "classificazione_portale")), re.IGNORECASE)]
+    if not docs:
+        raise Clarify("Non individuo l’atto richiesto. Dica «documenti» e poi «leggi documento» con il numero.")
+    if "analizza a fondo" in q:
+        if offset and state["elenco"] != sha256(str([d.id for d in docs]).encode()).hexdigest():
+            raise Clarify("L’elenco è cambiato. Ripeta la richiesta di analisi.")
+        return quadro_atti(case, docs, offset)
+    doc = docs[0]
+    origine, body = testo(case, doc)
+    digest = sha256(body.encode()).hexdigest()
+    after = {"case": case.id, "atto": doc.id, "impronta": digest}
+    source = f"{label(case)} · {short(doc.nome)} · {origine.upper()}"
+    intro = f"Per {label(case)}, consulto {short(doc.nome)}. "
+    if len(docs) > 1:
+        intro += f"Fra {len(docs)} corrispondenze ho scelto il caricamento più recente. "
+    if origine == "ocr":
+        intro += "Testo OCR da confrontare con l’originale. "
+    tema = tema_domanda(q)
+    if previous and state.get("impronta") != digest:
+        raise Clarify("Il testo è cambiato. Selezioni di nuovo il documento.")
+    if tema:
+        sample = passaggio(body, tema)
+        return intro + (f"Passaggio su {tema}: «{sample}»." if sample else
+                        f"Non trovo un passaggio esplicito su {tema}. Verifichi l’originale."), source, after
+    if re.search(r"\b(?:analizz\w*|esamina|riassum\w*|dice|contenuto|prevede)\b", q):
+        samples = []
+        for tag in TEMI:
+            sample = passaggio(body, tag)
+            if sample and not any(sample in s for s in samples):
+                samples.append(f"{tag.capitalize()}: «{sample}»")
+            if len(samples) == 3:
+                break
+        if samples:
+            return intro + "Passaggi da verificare. " + " ".join(samples) + " Posso leggere il testo.", source, after
+    start = state.get("pos", 0) if previous and q in {"continua", "avanti", "prosegui"} else 0
+    end = min(start + 490, len(body))
+    if end < len(body):
+        cut = body.rfind(" ", start, end + 1)
+        if cut > start:
+            end = cut
+        after["pos"] = end
+    answer = ("Proseguo. " if start else intro) + body[start:end].strip()
+    return answer + (" Mi dica continua per il seguito." if end < len(body) else " Fine del testo disponibile."), source, after
+
+
+def quadro_atti(case, docs, offset=0):
+    """Gruppi limitati e ripetibili, senza confondere le richieste con la decisione."""
+    lines = []
+    ids = {doc.id: n for n, doc in enumerate(documenti(case), 1)}
+    sources = []
+    for doc in docs[offset:offset+3]:
+        title = f"Documento {ids[doc.id]}, {short(doc.nome, 70)}"
+        try:
+            origin, body = testo(case, doc)
+        except Clarify:
+            lines.append(title + ". Testo non disponibile.")
+            continue
+        sources.append(f"{ids[doc.id]} ({origin.upper()})")
+        samples = []
+        for tag in ("decisione", "termini", "domande", "udienza", "motivazione", "importi"):
+            sample = passaggio(body, tag)
+            if sample and sample not in samples:
+                samples.append(sample)
+            if len(samples) == 2:
+                break
+        if not samples:
+            samples.append(short(body, 250))
+        lines.append(title + ". " + " ".join(f"«{s}»" for s in samples))
+    after = {"case": case.id}
+    if offset + 3 < len(docs):
+        after.update(atti_offset=offset+3, elenco=sha256(str([d.id for d in docs]).encode()).hexdigest())
+        lines.append("Dica continua per gli altri atti.")
+    intro = f"Per {label(case)}, estratti in ordine di caricamento, dal più recente. "
+    intro += "Verifichi gli originali, in particolare le date e le citazioni di altri atti. "
+    return intro + " ".join(lines), "Fascicolo · " + (", ".join(sources) or "nessun testo leggibile"), after

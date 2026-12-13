@@ -96,7 +96,7 @@ async function audioRequest(body,type,signal) {
 }
 
 function wav(frames) {
-  const length = frames.length * 640 * 2
+  const length = frames.reduce((n,f)=>n+f.length,0) * 2
   const buffer = new ArrayBuffer(44 + length)
   const view = new DataView(buffer)
   const label = (offset,text)=>[...text].forEach((ch,i)=>view.setUint8(offset+i,ch.charCodeAt(0)))
@@ -234,10 +234,12 @@ function voceGiuridica(text) {
     .replace(/\s+/g,' ').trim()
 }
 
-async function readOnServer(signal, remaining = voceGiuridica(reply.textContent)) {
+async function readOnServer(signal, remaining = voceGiuridica(reply.textContent), done = listen) {
   if (!serverAudio) return stop('Voce italiana locale non disponibile. Leggi la risposta.')
   try {
     const ctx = audioContext()
+    clearTimeout(timer)
+    timer = setTimeout(()=>stop('Lettura interrotta. Tocca Ascolta risposta per riprovare.'),90000)
     const characters = [...remaining]
     let end = Math.min(characters.length,300)
     if (characters.length > end) {
@@ -257,8 +259,8 @@ async function readOnServer(signal, remaining = voceGiuridica(reply.textContent)
     signal.addEventListener('abort',()=>player.stop(),{once:true})
     player.onended = ()=>{
       if (signal.aborted) return
-      if (rest) void readOnServer(signal,rest)
-      else void listen()
+      if (rest) void readOnServer(signal,rest,done)
+      else void done()
     }
     status.textContent = 'Lex sta parlando…'
     player.start()
@@ -267,11 +269,61 @@ async function readOnServer(signal, remaining = voceGiuridica(reply.textContent)
   }
 }
 
+const checkVoice = root.querySelector('[data-prova-voce]')
+const replay = root.querySelector('[data-rileggi]')
+const report = root.querySelector('[data-verifica]')
+checkVoice.hidden = portal || !serverAudio
+replay.hidden = !serverAudio
+replay.onclick = ()=>{
+  if (active || !reply.textContent) return
+  const signal = begin('Preparo la lettura…')
+  void readOnServer(signal,voceGiuridica(reply.textContent),()=>stop('Lettura completata.'))
+}
+
+// Diagnostica esplicita, senza aprire il microfono o modificare la conversazione.
+checkVoice.onclick = async ()=>{
+  if (active || portal || !serverAudio) return
+  const signal = begin('Verifico la voce di IUSENTRA…')
+  report.textContent = ''
+  try {
+    const ctx = audioContext()
+    const question = 'Come puoi aiutarmi?'
+    const response = await audioRequest(question,'text/plain',signal)
+    const decoded = await ctx.decodeAudioData(await response.arrayBuffer())
+    if (signal.aborted) return
+    const samples = decoded.getChannelData(0)
+    if (decoded.sampleRate !== 16000 || decoded.duration > 13 || !samples.some(v=>Math.abs(v)>0.01)) throw Error()
+    const frames = [new Float32Array(6400),samples,new Float32Array(9600)]
+    const result = await audioRequest(wav(frames),'audio/wav',signal)
+    const heard = (await result.json()).text || ''
+    if (signal.aborted) return
+    report.textContent = 'Voce sintetica riconosciuta come «'+heard+'». '
+    if (heard.toLowerCase().replace(/[^a-z]/g,'') !== 'comepuoiaiutarmi') return stop('Trascrizione diversa dalla domanda. Riprova.')
+    const answer = await fetch('/api/dashboard/lex-colloquio',{
+      method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',signal,
+      headers:{'Content-Type':'application/json','X-CSRF-Token':document.querySelector('meta[name="csrf-token"]')?.content || ''},
+      body: JSON.stringify({question:heard,context:'',opened:'',username:account.user.username,tenant:account.tenant?.slug || ''})
+    })
+    if (!answer.ok) throw Error()
+    const data = await answer.json()
+    if (signal.aborted) return
+    if (!data.ok || !data.text?.includes('PEC') || !data.text.includes('agenda')) throw Error()
+    report.textContent += 'Risposta ricevuta. '
+    await readOnServer(signal,data.text,()=>{
+      report.textContent += 'Riproduzione completata. Per provare il microfono usa Avvia voce.'
+      stop()
+    })
+  } catch {
+    if (!signal.aborted) stop('Verifica vocale incompleta. Controlla la connessione e riprova.')
+  }
+}
+
 function stop(message='') {
   clearTimeout(timer)
   active?.abort()
   active = null
   if (context) { context.close().catch(()=>{}); context = moduleReady = null }
+  replay.disabled = !reply.textContent
   voice.textContent = 'Avvia voce'
   status.textContent = message
 }
@@ -279,6 +331,8 @@ function stop(message='') {
 function close() {
   stop()
   last = null
+  report.textContent = ''
+  replay.disabled = true
   reply.textContent = input.value = ''
   conversation = transcript.textContent = citation.textContent = ''
   dialog.close()
@@ -288,6 +342,7 @@ function begin(message) {
   clearTimeout(timer)
   active?.abort()
   status.textContent = message
+  replay.disabled = true
   active = new AbortController()
   voice.textContent = 'Interrompi'
   timer = setTimeout(()=>stop('Tempo scaduto. Puoi riprovare.'),60000)
@@ -393,10 +448,12 @@ async function ask(raw,spoken) {
     finishWaiting()
   }
   if (!spoken) return stop()
-  if (android && serverAudio) return readOnServer(signal)
+  if (serverAudio && (android || reply.textContent.length > 240)) return readOnServer(signal)
   const synth = window.speechSynthesis
   const local = synth?.getVoices().find(v=>v.localService && /^it(-|$)/i.test(v.lang))
   if (!local) return readOnServer(signal)
+  clearTimeout(timer)
+  timer = setTimeout(()=>stop('Lettura interrotta. Riprova.'),Math.max(90000,reply.textContent.length*200))
   const speech = new SpeechSynthesisUtterance(voceGiuridica(reply.textContent))
   speech.voice = local
   speech.lang = local.lang

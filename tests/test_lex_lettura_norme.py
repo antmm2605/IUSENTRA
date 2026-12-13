@@ -49,3 +49,27 @@ def test_piu_risultati_lettura_della_sola_edizione_datata(monkeypatch):
         if "lettura" not in state:
             break
     assert " ".join(chunks) == " ".join(row["testo"].split())
+
+
+def test_intenti_atto_e_contesto():
+    from web.services.lex_lettura_atti import richiesta, tema_domanda
+
+    assert richiesta("analizza a fondo il fascicolo", {})
+    assert richiesta("leggi il documento numero due", {})
+    assert richiesta("cosa dispone il decreto", {})
+    assert not richiesta("leggi il decreto legge 179 del 2012", {})
+    assert not richiesta("firma il documento", {})
+    assert not richiesta("prossime udienze dello studio", {"atto": True})
+    assert not richiesta("continua", {"atto": True})
+    assert richiesta("continua", {"atto": True, "pos": 490})
+    assert tema_domanda("quali sono i termini") == "termini"
+    assert tema_domanda("quanto ha liquidato") == "importi"
+
+
+def test_accesso_atto_senza_sessione():
+    from flask import Flask
+
+    from web.services.lex_lettura_atti import leggi_atto
+
+    with Flask(__name__).test_request_context(), pytest.raises(PermissionError):
+        leggi_atto("leggi documento uno", "leggi documento uno", {}, "")

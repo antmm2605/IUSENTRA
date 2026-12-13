@@ -41,7 +41,8 @@ def storico(kind, state, opened, offset=0):
     if not case:
         raise PermissionError
     documents = kind == "documenti"
-    rows = case.documenti if documents else case.attivita
+    from web.services.lex_lettura_atti import documenti
+    rows = documenti(case) if documents else case.attivita
     dated_rows = [(db.instant(row.data_caricamento if documents else row.data), row) for row in rows]
     if not documents:
         today = datetime.now(db.ROME).date()
@@ -51,7 +52,7 @@ def storico(kind, state, opened, offset=0):
     for moment, row in ordered[offset:offset+3]:
         date_label = moment.strftime("%d/%m/%Y") if moment else "data non indicata"
         if documents:
-            lines.append(f"{short(row.nome)}, caricamento: {date_label}.")
+            lines.append(f"Numero {offset + len(lines) + 1}. {short(row.nome)}, caricamento: {date_label}.")
         else:
             lines.append(f"{date_label}, {short(row.titolo)}.")
     after = {"case": case.id}
@@ -91,6 +92,9 @@ def colloquio(question, state, opened):
         from web.services.lex_lettura_norme import leggi
         return leggi(q, {k: v for k, v in state.items() if k != "lettura"}, prefix)
     state = {k: v for k, v in state.items() if k != "lettura"}
+    from web.services.lex_lettura_atti import leggi_atto, richiesta
+    if richiesta(q, state):
+        return leggi_atto(question, q, state, opened)
     if q in {"analizzalo", "analizza il fascicolo", "analizza la pratica", "fammi un quadro", "esamina la pratica"}:
         q = "analizza questo fascicolo" if opened and not state.get("case") else "analizza fascicolo"
     if q in {"chi rappresentiamo", "chi e il nostro assistito", "chi difendiamo"}:
@@ -183,7 +187,7 @@ def situazione(case, q, today):
             latest = max(documents, key=lambda row: db.instant(row.data_caricamento) or datetime.min)
             if db.instant(latest.data_caricamento):
                 text += f" Ultimo file caricato, {short(latest.nome)}."
-            text += " Ho verificato i dati di registrazione, senza esaminare il contenuto degli atti."
+            text += " Per esaminare il contenuto dica «analizza documento uno» oppure indichi il tipo di atto."
         if getattr(case, "controparte", ""):
             text += f" La controparte indicata è {short(case.controparte)}."
 

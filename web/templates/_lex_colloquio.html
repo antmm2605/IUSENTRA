@@ -6,9 +6,12 @@
     <p>Solo lettura. {% if config.get('LEX_GENERAL_SERVER_AUDIO_ENABLED') is sameas true %}Se il riconoscimento locale non è disponibile, l’audio viene elaborato da IUSENTRA.{% else %}La voce del riepilogo richiede il riconoscimento italiano sul dispositivo.{% endif %} Il microfono si riattiva dopo ogni risposta vocale. Di’ “termina” per chiudere.</p>
     <button type="button" data-voce>Avvia voce</button>
     <button type="button" data-invia hidden>Invia ora</button>
+    <button type="button" data-prova-voce hidden>Verifica voce senza microfono</button>
+    <p data-verifica aria-live="polite"></p>
     <p role="status"></p>
     <p data-domanda></p>
     <p data-risposta aria-live="polite"></p>
+    <button type="button" data-rileggi hidden disabled>Ascolta risposta</button>
     <small data-fonte></small>
     <form>
       <input aria-label="Domanda a Lex" placeholder="Scrivi una domanda" maxlength="300" autocomplete="off" required>
@@ -25,4 +28,4 @@
     <button type="button" data-fine>Termina colloquio</button>
   </dialog>
 </div>
-<script type="module" src="/static/js/lex-colloquio.js?v={{ app_version }}-dialogo6"></script>
+<script type="module" src="/static/js/lex-colloquio.js?v={{ app_version }}-dialogo7"></script>

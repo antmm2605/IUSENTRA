@@ -77,12 +77,40 @@ def passaggio(body, tema):
     if not matches:
         return ""
     match = matches[-1] if tema in {"decisione", "domande", "importi"} else matches[0]
+    if tema in {"udienza", "termini", "decisione"}:
+        # Privilegiare la disposizione rispetto all’intestazione e ai richiami di legge.
+        dispositivo = re.search(r"\b(?:dispone|ordina|p\W*q\W*m|per questi motivi)\b", body, re.IGNORECASE)
+        if dispositivo:
+            match = next((m for m in matches if m.start() >= dispositivo.start()), match)
+
     start = max(0, body.rfind(". ", 0, match.start()) + 2 if ". " in body[:match.start()] else 0)
     if match.start() - start > 100:
         start = body.rfind(" ", match.start() - 90, match.start()) + 1 or match.start()
     end = body.find(". ", match.end())
     sample = body[start:end+1 if end >= 0 else None]
     return ("… " if start else "") + short(sample, 330)
+
+
+def seleziona(case, docs, pattern, letture):
+    """Verifica anche le intestazioni recenti di PDF con nome opaco."""
+    selected = []
+    budget = 4
+    for doc in docs:
+        meta = " ".join(str(getattr(doc, k, "")) for k in
+                        ("nome", "tipo", "nome_originale", "tipo_atto_portale", "classificazione_portale"))
+        if re.search(pattern, meta, re.IGNORECASE):
+            selected.append(doc)
+        elif budget and doc.nome.lower().endswith(".pdf") and not re.search(TIPI, meta, re.IGNORECASE):
+            budget -= 1
+            try:
+                origin, body = testo(case, doc)
+            except Clarify:
+                continue
+            heading = re.search(rf"\b({TIPI})\b", body[:500], re.IGNORECASE)
+            if heading and re.fullmatch(pattern, heading[1], re.IGNORECASE):
+                selected.append(doc)
+                letture[doc.id] = (origin, body)
+    return selected
 
 
 def leggi_atto(question, q, state, opened):
@@ -105,6 +133,7 @@ def leggi_atto(question, q, state, opened):
     if offset:
         q = "analizza a fondo il fascicolo"
     docs = documenti(case)
+    letture = {}
     kind = re.search(rf"\b({TIPI})\b", q)
     for i, word in enumerate(("uno", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci"), 1):
         q = re.sub(rf"\b(documento|atto) (?:numero )?{word}\b", rf"\g<1> {i}", q)
@@ -117,16 +146,15 @@ def leggi_atto(question, q, state, opened):
         docs = docs[index:index+1] if index >= 0 else []
     elif kind or "analizza a fondo" in q:
         pattern = TIPI if not kind else ("decreto|ordinanza|sentenza|provvedimento" if kind[1] == "provvedimento" else kind[1])
-        docs = [d for d in docs if re.search(pattern, " ".join(str(getattr(d, k, "")) for k in
-                ("nome", "tipo", "nome_originale", "tipo_atto_portale", "classificazione_portale")), re.IGNORECASE)]
+        docs = seleziona(case, docs, pattern, letture)
     if not docs:
         raise Clarify("Non individuo l’atto richiesto. Dica «documenti» e poi «leggi documento» con il numero.")
     if "analizza a fondo" in q:
         if offset and state["elenco"] != sha256(str([d.id for d in docs]).encode()).hexdigest():
             raise Clarify("L’elenco è cambiato. Ripeta la richiesta di analisi.")
-        return quadro_atti(case, docs, offset)
+        return quadro_atti(case, docs, letture, offset)
     doc = docs[0]
-    origine, body = testo(case, doc)
+    origine, body = letture.get(doc.id) or testo(case, doc)
     digest = sha256(body.encode()).hexdigest()
     after = {"case": case.id, "atto": doc.id, "impronta": digest}
     source = f"{label(case)} · {short(doc.nome)} · {origine.upper()}"
@@ -140,6 +168,10 @@ def leggi_atto(question, q, state, opened):
         raise Clarify("Il testo è cambiato. Selezioni di nuovo il documento.")
     if tema:
         sample = passaggio(body, tema)
+        if sample and tema in {"udienza", "termini", "decisione"} and re.search(
+                r"\b(?:gia|già) fissata|predetta udienza|suddetta udienza", body, re.IGNORECASE):
+            intro += "L’atto richiama un’udienza già fissata. Per la data verifichi il provvedimento di fissazione e l’agenda. "
+
         return intro + (f"Passaggio su {tema}: «{sample}»." if sample else
                         f"Non trovo un passaggio esplicito su {tema}. Verifichi l’originale."), source, after
     if re.search(r"\b(?:analizz\w*|esamina|riassum\w*|dice|contenuto|prevede)\b", q):
@@ -163,7 +195,7 @@ def leggi_atto(question, q, state, opened):
     return answer + (" Mi dica continua per il seguito." if end < len(body) else " Fine del testo disponibile."), source, after
 
 
-def quadro_atti(case, docs, offset=0):
+def quadro_atti(case, docs, letture, offset=0):
     """Gruppi limitati e ripetibili, senza confondere le richieste con la decisione."""
     lines = []
     ids = {doc.id: n for n, doc in enumerate(documenti(case), 1)}
@@ -171,7 +203,7 @@ def quadro_atti(case, docs, offset=0):
     for doc in docs[offset:offset+3]:
         title = f"Documento {ids[doc.id]}, {short(doc.nome, 70)}"
         try:
-            origin, body = testo(case, doc)
+            origin, body = letture.get(doc.id) or testo(case, doc)
         except Clarify:
             lines.append(title + ". Testo non disponibile.")
             continue

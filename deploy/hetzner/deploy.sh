@@ -327,6 +327,29 @@ prepare_client_case_index_before_start() {
     --backup-dir /data/backup/reading-runtime-20261020
   preparation_python -m tools.prepare_operational_query_indexes --tenant-registry "$PREPARATION_REGISTRY" \
     --backup-dir /data/backup/operational-query-index-20261016
+  # L'indice scrive il rapporto anche quando non ci sono righe da migrare.
+  # Preparare esclusivamente questa directory, senza cambiare il padre o i backup.
+  local index_uid
+  index_uid="$(preparation_python -c 'import os; print(os.geteuid())')"
+  [[ "$index_uid" =~ ^[0-9]+$ ]] || return 1
+  docker compose --env-file "$ENV_FILE" -f "$COMPOSE_FILE" "${PROFILE_ARGS[@]}" \
+    run --no-deps --rm --user 0:0 --entrypoint python app -c '
+import os, sys
+uid = int(sys.argv[1])
+flags = os.O_DIRECTORY | os.O_NOFOLLOW | os.O_RDONLY
+base = os.open("/data", flags)
+for name in ("backup", "fascicoli-list-query-20261016"):
+    try:
+        os.mkdir(name, 0o700 if name != "backup" else 0o711, dir_fd=base)
+    except FileExistsError:
+        pass
+    child = os.open(name, flags, dir_fd=base)
+    os.close(base)
+    base = child
+if uid and os.fstat(base).st_uid != uid:
+    os.fchown(base, uid, -1)
+os.close(base)
+' "$index_uid"
   preparation_python -m scripts.fascicoli_list_query_index --tenant all --apply \
     --backup-dir /data/backup/fascicoli-list-query-20261016 \
     --report /data/backup/fascicoli-list-query-20261016/deploy-report.jsonl

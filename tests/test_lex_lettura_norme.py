@@ -113,6 +113,145 @@ def test_dispositivo_con_elenco_lungo():
     assert termine in passaggio(body, "decisione")
 
 
+@pytest.fixture
+def colloquio_atti(monkeypatch):
+    from types import SimpleNamespace
+    from flask import Flask, g
+    from web.blueprints.topbar import topbar
+    from web.services import lex_colloquio_fonti as fonti
+    from web.services import lex_lettura_atti as atti
+
+    body = ("Ordinanza. Il ricorrente chiede un termine di trenta giorni per le note. "
+            "P.Q.M. Il giudice rigetta la richiesta. Assegna invece un termine di dieci giorni.")
+    current = SimpleNamespace(
+        id="atto-corrente", nome="stored-1.pdf", nome_portale="Ordinanza note scritte.pdf.p7m",
+        data_caricamento="2026-01-02", body=body,
+    )
+    other = SimpleNamespace(
+        id="altro-atto", nome="stored-2.pdf", nome_portale="Altro provvedimento.pdf",
+        data_caricamento="2026-01-03", body="Ordinanza. Il Giudice assegna un termine di venti giorni.",
+    )
+    case = SimpleNamespace(id="caso-fittizio", titolo="Pratica di collaudo", numero_rg="", anno_rg=0,
+                           numero="001", tribunale="", documenti=[current, other])
+    access = {"atto": True, "fascicolo": True, "utente": "operatore", "studio": "test"}
+    # Dati e ACL di fixture. Restano reali i controlli HTTP, il selettore
+    # degli atti, la firma del contesto, la risoluzione dei nomi e gli estratti.
+    monkeypatch.setattr(fonti.helpers, "get_fascicoli", lambda: {case.id: case})
+    monkeypatch.setattr(fonti, "fascicolo_accessibile", lambda key, **_: key == case.id and access["fascicolo"])
+    monkeypatch.setattr(atti, "testo", lambda _case, doc, name: ("pdf", doc.body))
+
+    app = Flask(__name__)
+    app.secret_key = "solo-collaudo"
+    app.config["TESTING"] = True
+    app.register_blueprint(topbar)
+
+    @app.before_request
+    def _identity():
+        g.utente_corrente = SimpleNamespace(
+            id=access["utente"], username=access["utente"],
+            ha_permesso=lambda perm: perm == "agenda.leggi" or (access["atto"] and perm == "fascicoli.leggi"),
+        )
+        g.tenant = SimpleNamespace(id=access["studio"], slug=access["studio"])
+
+    with app.test_client() as client:
+        with client.session_transaction() as session:
+            session["_csrf_token"] = "fixture"
+        def ask(question, context="", **extras):
+            response = client.post("/api/dashboard/lex-colloquio", headers={"X-CSRF-Token": "fixture"},
+                                   json={**{"question": question, "context": context, "opened": case.id,
+                                            "username": access["utente"], "tenant": access["studio"]}, **extras})
+            assert response.status_code == 200 and response.headers["Cache-Control"] == "private, no-store"
+            payload = response.get_json()
+            assert payload["ok"]
+            assert payload["source"] != "Verifica non riuscita"
+            return payload
+        yield ask, current, other, access
+
+
+@pytest.mark.parametrize(("question", "expected", "forbidden"), [
+    ("Che termine ha chiesto la parte?", "trenta", "dieci"),
+    ("Che termine ha disposto il giudice?", "dieci", "trenta"),
+    ("Il giudice ha accolto il termine chiesto dalla parte?", "rigetta", "trenta"),
+    ("Quale termine ha deciso il giudice rispetto a quello chiesto dalla parte?", "dieci", "trenta"),
+    ("La parte aveva chiesto trenta giorni ma il giudice quanti giorni ha dato?", "dieci", "trenta"),
+])
+def test_colloquio_separa_intento_e_parlante(colloquio_atti, question, expected, forbidden):
+    ask, current, other, _ = colloquio_atti
+    selection = ask(f"Leggi il documento chiamato «{current.nome_portale}»")
+    answer = ask(question, selection["context"])
+    assert expected in answer["text"] and forbidden not in answer["text"]
+    assert current.nome_portale in answer["source"] and other.nome_portale not in answer["source"]
+    assert current.nome not in answer["source"]
+
+
+def test_colloquio_confronto_e_fonte_stesso_atto(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    selection = ask("Leggi documento due")
+    answer = ask("Confronta il termine chiesto dalla parte e quello fissato dal giudice", selection["context"])
+    party, court = answer["text"].split("Dispositivo:")
+    assert "Richiesta della parte" in party and "trenta" in party and "dieci" not in party
+    assert "dieci" in court and "trenta" not in court
+    source = ask("Dove lo leggi?", answer["context"])
+    assert source["source"] == answer["source"] == selection["source"]
+    assert current.nome_portale in source["text"]
+    assert "trenta" in source["text"] and "dieci" in source["text"]
+    assert "pagina" not in source["text"].casefold()
+    assert "senza calcolare" in answer["text"]
+
+
+def test_colloquio_fonte_e_continua_rispettano_posizione(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    current.body += " " + "Premessa per il collaudo del testo. " * 18 + " Chiusura del documento simulato."
+    first = ask("Leggi documento due")
+    source = ask("Da quale documento?", first["context"])
+    assert "Mi dica continua" in first["text"] and current.nome_portale in source["text"]
+    after = ask("Continua", source["context"])
+    assert "Proseguo." in after["text"] and "Chiusura del documento simulato." in after["text"]
+    assert "trenta" not in after["text"] and after["source"] == first["source"]
+    end = ask("Continua", after["context"])
+    assert "Ho letto tutto" in end["text"] and end["source"] == first["source"]
+
+
+@pytest.mark.parametrize("change", ["testo", "revoca", "cambio-studio", "eliminato", "non-visibile"])
+def test_colloquio_fonte_non_riusa_contesto_non_valido(colloquio_atti, change):
+    ask, current, _, access = colloquio_atti
+    first = ask("Leggi documento due")
+    if change == "testo":
+        current.body += " Testo aggiornato dopo la prima lettura."
+    elif change == "revoca":
+        access["atto"] = False
+    elif change == "cambio-studio":
+        access["studio"] = "altro-studio"
+    elif change == "eliminato":
+        current.eliminato_il = "2026-12-13"
+    else:
+        access["fascicolo"] = False
+    for question in ("Dove lo leggi?", "Continua"):
+        reply = ask(question, first["context"])
+        assert reply["source"] == "" and reply["context"] == ""
+        assert current.nome_portale not in reply["text"]
+        assert "trenta" not in reply["text"] and "dieci" not in reply["text"]
+
+
+@pytest.mark.parametrize(("body", "question", "expected", "forbidden"), [
+    ("P.Q.M. Il giudice rigetta il ricorso. Si allega il precedente provvedimento che accoglie il ricorso.",
+     "Cosa ha deciso il giudice?", "rigetta", "accoglie"),
+    ("P.Q.M. Il giudice rigetta il ricorso. Si richiama il termine scaduto il 10 gennaio nell'altro procedimento.",
+     "Che termine ha disposto il giudice?", "Non posso confermarlo", "10 gennaio"),
+    ("P.Q.M. Si allega il precedente provvedimento che accoglie il ricorso.",
+     "Cosa ha deciso il giudice?", "Non posso confermarlo", "accoglie"),
+    ("P.Q.M. ASSEGNA alle parti termine perentorio sino alla data della predetta udienza.",
+     "Che termine ha disposto il giudice?", "sino alla data della predetta udienza", "alle 00:00"),
+])
+def test_colloquio_non_attribuisce_richiami_a_un_nuovo_dispositivo(colloquio_atti, body, question, expected, forbidden):
+    ask, current, _, _ = colloquio_atti
+    current.body = body
+    selection = ask("Leggi documento due")
+    result = ask(question, selection["context"])
+    assert expected in result["text"] and forbidden not in result["text"]
+    assert current.nome_portale in result["source"]
+
+
 @pytest.mark.parametrize("autorita", ["Il GdL", "Il G.d.L.", "Il G. d. L.", "Il giudice del lavoro"])
 def test_rinvio_in_verbale_dopo_istanze(autorita):
     from web.services.lex_lettura_atti import passaggio
@@ -123,3 +262,48 @@ def test_rinvio_in_verbale_dopo_istanze(autorita):
     assert passaggio(testo, "udienza") == ordine
     assert not passaggio("Ricorso. Si richiama «" + ordine + "»", "decisione")
     assert not passaggio(testo, "termini")
+
+
+def test_colloquio_revoca_distinta_da_termine(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    current.body = ("Ordinanza. P.Q.M. REVOCA il precedente decreto del 10 gennaio; "
+                    "ASSEGNA termine per il deposito sino al 24 gennaio.")
+    reading = ask("Leggi documento due")
+    decision = ask("Cosa ha deciso il giudice?", reading["context"])
+    assert "REVOCA" in decision["text"]
+    assert current.nome_portale in decision["source"]
+    deadline = ask("Che termine ha disposto il giudice?", decision["context"])
+    assert "24 gennaio" in deadline["text"]
+    assert "10 gennaio" not in deadline["text"]
+    assert deadline["source"] == decision["source"]
+
+
+@pytest.mark.parametrize("verbo", ["differisce", "rinvia"])
+def test_colloquio_verbale_non_ripete_rinvio_storico(colloquio_atti, verbo):
+    ask, current, _, _ = colloquio_atti
+    current.body = ("Verbale. Con decreto del 3 dicembre il GdL rinvia all’udienza del 18 gennaio 2027. "
+                    f"Oggi il GdL, sentite le parti, {verbo} la discussione al 25 gennaio 2027.")
+    reading = ask("Leggi documento due")
+    answer = ask("A quando è stata rinviata l’udienza in questo verbale?", reading["context"])
+    assert "25 gennaio" in answer["text"] and "18 gennaio" not in answer["text"]
+    source = ask("Dove lo leggi?", answer["context"])
+    assert source["source"] == answer["source"]
+    assert current.nome_portale in source["text"]
+    assert "25 gennaio" in source["text"] and "18 gennaio" not in source["text"]
+
+
+def test_colloquio_verbale_solo_richiamo_o_frase_citata(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    current.body = ("Verbale. Con decreto del 3 dicembre il GdL rinvia all’udienza del 18 gennaio 2027. "
+                    "Il difensore legge: «Oggi il GdL, sentite le parti, differisce la discussione al 25 gennaio 2027.»")
+    reading = ask("Leggi documento due")
+    answer = ask("A quando è stata rinviata l’udienza in questo verbale?", reading["context"])
+    assert "Non posso confermarlo" in answer["text"]
+    assert "18 gennaio" not in answer["text"] and "25 gennaio" not in answer["text"]
+
+
+def test_colloquio_tematico_con_documento_intitolato(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    answer = ask(f"Che termine dispone il giudice nell’atto intitolato «{current.nome_portale}»?")
+    assert "dieci" in answer["text"] and "trenta" not in answer["text"]
+    assert "senza calcolare" in answer["text"] and current.nome_portale in answer["source"]

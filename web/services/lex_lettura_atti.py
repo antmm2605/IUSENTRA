@@ -9,7 +9,7 @@ from web.services.lex_colloquio_studio import Clarify, label, norm, reference, r
 TEMI = {
     "decisione": r"\bp\W*q\W*m\b|\b(?:dispone|ordina|decide|condanna|dichiara|accoglie|rigetta|revoca|fissa|rinvia|sostituisce)\b",
     "termini": r"\b(?:entro|termine|termini|perentori\w*|non oltre|a pena di|giorni|scadenza)\b",
-    "udienza": r"\b(?:udienz\w*|comparizione|trattazione|note scritte|rinvia|anticipa)\b",
+    "udienza": r"\b(?:udienz\w*|comparizione|trattazione|note scritte|rinvia|anticipa|differisce|discussione)\b",
     "domande": r"\b(?:chiede|conclusioni|domanda|voglia|istanze|ricorre|richiede)\b",
     "motivazione": r"\b(?:motivi|motivazione|in diritto|ritenuto|considerato|osserva|rilevato)\b",
     "importi": r"€|\b(?:euro|spese|compens\w+|liquida|interessi|somma)\b",
@@ -27,7 +27,27 @@ TEMI_DOMANDA = {
 }
 
 
+_DOMANDA_FONTE = {
+    "dove lo leggi", "dove lo legge", "in quale passaggio", "da quale passaggio",
+    "qual e la fonte", "da quale documento", "mi indica la fonte",
+}
+_CONTINUA_ATTO = {"continua", "avanti", "prosegui"}
+
+
 def tema_domanda(q):
+    richiesta_parte = re.search(r"\b(?:chiesto|chiede|domandato|richiesto)\b", q)
+    autorita = re.search(r"\b(?:giudice|tribunale|corte|dispositivo)\b", q)
+    esito = re.search(r"\b(?:accolt[oa]|rigettat[oa]|respint[oa]|accoglie|rigetta)\b", q)
+    comando = re.search(r"\b(?:dispost[oa]|fissat[oa]|decis[oa]|assegnat[oa]|concess[oa]|ha dato)\b", q)
+    if richiesta_parte and autorita:
+        if re.search(r"\b(?:confronta|confronti|differenza|paragona|paragoni)\b", q):
+            return "confronto"
+        if esito:
+            return "decisione"
+        if comando and re.search(r"\b(?:termin[ei]|giorni|scad\w*)\b", q):
+            return "termini"
+        if comando:
+            return "decisione"
     if re.search(r"\b(?:chiesto|chiede|domandato|richiesto)\b", q):
         return "domande"
     if re.search(r"\b(?:scad\w*|termin[ei]|entro quando|quanti giorni)\b", q):
@@ -42,10 +62,13 @@ def richiesta(q, state):
         return True
     if "analizza a fondo" in q and ("fascicolo" in q or "pratica" in q):
         return True
-    if state.get("atto") and (q in {"leggi tutto", "leggi il testo", "leggilo", "riassumilo"} or
-                              (state.get("pos") and q in {"continua", "prosegui", "avanti"}) or
-                              (tema_domanda(q) and not re.search(r"\b(?:agenda|studio|prossim\w+|fascicolo|pec|rg|cliente)\b", q))):
-        return True
+    if state.get("atto"):
+        if q in {"leggi tutto", "leggi il testo", "leggilo", "riassumilo"} | _DOMANDA_FONTE:
+            return True
+        if q in _CONTINUA_ATTO:
+            return "pos" in state or "tema_atto" in state
+        if tema_domanda(q) and not re.search(r"\b(?:agenda|studio|prossim\w+|fascicolo|pec|rg|cliente)\b", q):
+            return True
     return bool(re.search(rf"\b(?:{TIPI}|atto|documento)\b", q) and
                 re.search(r"\b(?:legg\w*|analizz\w*|esamina|riassum\w*|dice|prevede|stabilisce|dispone|contenuto|scritto|risulta|chiede)\b", q)
                 and not re.search(r"\b(?:decreto legge|decreto legislativo|decreto ministeriale|articolo \d+|art \d+)\b", q))
@@ -130,11 +153,36 @@ def testo(case, doc, name):
 _PARTE = re.compile(
     r"\b(?:chiede(?:va)?|richiede(?:va)?|conclude(?:va)?|istanza di|voglia|si domanda|"
     r"si richiede|si chiede|conclusioni delle parti|ha chiesto|propone di)\b", re.I)
-_ORDINE = r"dispone|ordina|decide|condanna|dichiara|accoglie|rigetta|revoca|fissa|rinvia|sostituisce|assegna|concede|decreta"
+_ORDINE = r"dispone|ordina|decide|condanna|dichiara|accoglie|rigetta|revoca|fissa|rinvia|differisce|sostituisce|assegna|concede|decreta"
 _AUTORITA = r"(?:il giudice(?: del lavoro)?|il tribunale|la corte|il g\.?\s?d\.?\s?l\.?)"
 _DISPOSITIVO = re.compile(
     rf"(?i:\b(?:p\W*q\W*m\b\.?|per questi motivi|{_AUTORITA}\s+(?:{_ORDINE})\b))"
     rf"|(?<!\w)(?:{_ORDINE.upper()})\b")
+
+
+# Solo un dispositivo del verbale con ancoraggio esplicito alla seduta
+# corrente prevale su un provvedimento precedente richiamato nel testo.
+_VERBALE_PRECEDENTE = re.compile(
+    r"(?:^|[.!?;]\s+)con\s+(?:precedente\s+)?(?:decreto|ordinanza|sentenza|provvedimento)\s+del\b", re.I)
+_VERBALE_ATTUALE = re.compile(
+    rf"(?:^|[.!?;]\s+)((?:oggi|all[’']odierna udienza)\s+{_AUTORITA}"
+    rf"(?:\s*,\s*(?:sentit[ei] le parti|udite le parti|sentiti i difensori)\s*,)?"
+    rf"\s+(?:{_ORDINE})\b)", re.I)
+
+
+def _dispositivo_verbale_richiamo(body):
+    if not re.match(r"\s*verbale\b", body, re.I) or not _VERBALE_PRECEDENTE.search(body):
+        return None
+    markers = []
+    for match in _VERBALE_ATTUALE.finditer(body):
+        prefix = body[:match.start(1)]
+        if (prefix.count("«") > prefix.count("»") or prefix.count("“") > prefix.count("”")
+                or prefix.count('"') % 2):
+            continue
+        markers.append(match.start(1))
+    if len(markers) != 1:
+        return ""
+    return _PARTE.split(body[markers[0]:], 1)[0]
 
 
 def dispositivo(body):
@@ -142,6 +190,9 @@ def dispositivo(body):
     heading = re.search(r"\b(?:ricorso|memoria|comparsa|citazione|istanza|sentenza|decreto|ordinanza|verbale|p\W*q\W*m|per questi motivi|il giudice|il tribunale|la corte)\b", body[:500], re.I)
     if heading and heading[0].lower() in {"ricorso", "memoria", "comparsa", "citazione", "istanza"}:
         return ""
+    verbale = _dispositivo_verbale_richiamo(body)
+    if verbale is not None:
+        return verbale
     markers = list(_DISPOSITIVO.finditer(body))
     for marker in sorted(markers, key=lambda m: not re.match(r"p\W*q\W*m|per questi motivi", m[0], re.I)):
         prefix = body[:marker.start()]
@@ -160,13 +211,49 @@ def dispositivo(body):
     return ""
 
 
+_CONFINE_DISPOSITIVO = re.compile(
+    r"(?<=;)\s+|(?<!L\.)(?<!l\.)(?<=[.!?])\s+(?=[A-ZÀ-Ü][a-zà-ù]{2,}\b|[A-ZÀ-Ü]{3,}\b|Si\s)")
+_RICHIAMO_STORICO = re.compile(
+    r"\b(?:precedent[ei]\s+(?:provvediment[oi]|decret[oi]|ordinanz[ae]|sentenz[ae])|"
+    r"(?:provvediment[oi]|decret[oi]|ordinanz[ae]|sentenz[ae])\s+precedent[ei]|"
+    r"altr[oa]\s+(?:procedimento|fascicolo|causa)|"
+    r"termine\s+(?:già\s+)?scaduto|"
+    r"si\s+(?:cita|richiama|allega|riporta)\b)", re.I)
+_ORDINE_INIZIALE = re.compile(rf"^(?:{_AUTORITA}\s+)?(?:{_ORDINE})\b", re.I)
+
+_REVOCA_PRECEDENTE = re.compile(
+    rf"^(?:(?:p\W*q\W*m\.?|per questi motivi)\s+)?(?:{_AUTORITA}\s+)?revoca\s+"
+    r"(?:il|la)\s+precedente\s+(?:provvedimento|ordinanza|decreto|sentenza)\b"
+    r"(?:(?![«“\"']).)*[.;]?$", re.I)
+
+
+def _clausole_correnti(order, tema):
+    clausole = []
+    richiamo = False
+    for clause in _CONFINE_DISPOSITIVO.split(order):
+        if _RICHIAMO_STORICO.search(clause):
+            # La revoca è una disposizione attuale; le date del provvedimento
+            # revocato non sono però termini del nuovo atto.
+            if tema == "decisione" and _REVOCA_PRECEDENTE.fullmatch(clause):
+                clausole.append(clause)
+                continue
+            richiamo = True
+            continue
+        if not richiamo or _ORDINE_INIZIALE.match(clause):
+            clausole.append(clause)
+    if not any(re.search(rf"\b(?:{_ORDINE})\b", c, re.I) for c in clausole):
+        return []
+    return clausole
+
+
 def passaggio(body, tema):
     if tema == "domande":
         order = dispositivo(body)
         if order:
             body = body[:body.rfind(order)]
     if tema in {"udienza", "termini", "decisione"}:
-        body = dispositivo(body)
+        clauses = _clausole_correnti(dispositivo(body), tema)
+        body = " ".join(clauses).strip()
         if not body:
             return ""
         if tema == "decisione":
@@ -175,7 +262,6 @@ def passaggio(body, tema):
             stop = body.rfind(";", 0, 520)
             return body[:stop+1] + " …" if stop > 30 else short(body, 520)
         # I dispositivi spesso elencano più prescrizioni prima del primo punto.
-        clauses = re.split(r"(?<=;)\s+|(?<!L\.)(?<!l\.)(?<=[.!?])\s+(?=[A-ZÀ-Ü][a-zà-ù]{2,}\b|[A-ZÀ-Ü]{3,}\b)", body)
         hits = [c for c in clauses if re.search(TEMI[tema], c, re.I)]
         if tema == "termini":
             specific = [c for c in hits if re.search(r"\b(?:assegna|concede|entro|sino a\w*|fino a\w*|non oltre|giorni)\b", c, re.I)]
@@ -248,11 +334,14 @@ def leggi_atto(question, q, state, opened):
     for i, word in enumerate(("uno", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci"), 1):
         q = re.sub(rf"\b(documento|atto) (?:numero )?{word}\b", rf"\g<1> {i}", q)
     choice = re.search(r"\b(?:documento|atto) (?:numero )?(\d+)\b", q)
-    previous = state.get("atto") if "analizza a fondo" not in q and not number and not kind and not choice and "ultim" not in q else None
+    same_act = re.search(rf"\bquest[oa] (?:{TIPI}|atto|documento)\b", q)
+    previous = (state.get("atto") if "analizza a fondo" not in q and not number
+                and (not kind or same_act) and not choice and "ultim" not in q else None)
     if requested:
         docs = per_nome(docs, names, requested)
         previous = None
-        q = "leggi" if re.search(r"\bleggi(?:mi)?\b", q) else "analizza"
+        prefix = norm(question.split(requested, 1)[0])
+        q = prefix if tema_domanda(prefix) else ("leggi" if re.search(r"\bleggi(?:mi)?\b", q) else "analizza")
     elif previous:
         docs = [d for d in docs if d.id == previous]
     elif choice:
@@ -262,6 +351,8 @@ def leggi_atto(question, q, state, opened):
         pattern = TIPI if not kind else ("decreto|ordinanza|sentenza|provvedimento" if kind[1] == "provvedimento" else kind[1])
         docs = seleziona(case, docs, pattern, letture, names)
     if not docs:
+        if previous:
+            return "Il documento di prima non è più disponibile. Selezioni di nuovo l’atto.", "", {}
         raise Clarify("Non individuo l’atto richiesto. Dica «documenti» e poi «leggi documento» con il numero.")
     if "analizza a fondo" in q:
         if offset and state["elenco"] != sha256(str([d.id for d in docs]).encode()).hexdigest():
@@ -280,9 +371,34 @@ def leggi_atto(question, q, state, opened):
         intro += "Testo OCR da confrontare con l’originale. "
     tema = tema_domanda(q)
     if previous and state.get("impronta") != digest:
-        raise Clarify("Il testo è cambiato. Selezioni di nuovo il documento.")
+        return "Il testo è cambiato. Selezioni di nuovo il documento.", "", {}
+    if previous and q in _DOMANDA_FONTE:
+        last_topic = state.get("tema_atto")
+        passage = passaggio(body, last_topic) if last_topic in TEMI else ""
+        if last_topic == "confronto":
+            party, judge = passaggio(body, "domande"), passaggio(body, "termini")
+            if party and judge:
+                passage = f"Richiesta: {party} / Dispositivo: {judge}"
+        answer = f"La fonte è «{name}», nello stesso fascicolo."
+        if passage:
+            answer += f" Il passaggio estratto è: «{passage}»."
+        if "pos" in state:
+            after["pos"] = state["pos"]
+        if passage:
+            after["tema_atto"] = last_topic
+        return answer, source, after
+    if tema == "confronto":
+        party, judge = passaggio(body, "domande"), passaggio(body, "termini")
+        if party and judge:
+            after["tema_atto"] = "confronto"
+            return (intro + f"Richiesta della parte: «{party}». Dispositivo: «{judge}». "
+                    "Riporto i passaggi senza calcolare la scadenza.", source, after)
+        return (intro + "Non posso verificare entrambi i passaggi nello stesso atto. "
+                "Quale vuole verificare per primo?", source, after)
     if tema:
         sample = passaggio(body, tema)
+        if sample:
+            after["tema_atto"] = tema
         if sample and tema in {"udienza", "termini", "decisione"} and re.search(
                 r"\b(?:gia|già) fissata|predetta udienza|suddetta udienza", body, re.IGNORECASE):
             intro += "L’atto richiama un’udienza già fissata. Per la data verifichi il provvedimento di fissazione e l’agenda. "
@@ -303,13 +419,16 @@ def leggi_atto(question, q, state, opened):
                 break
         if samples:
             return intro + "Passaggi da verificare. " + " ".join(samples) + " Posso leggere il testo.", source, after
-    start = state.get("pos", 0) if previous and q in {"continua", "avanti", "prosegui"} else 0
+    start = state.get("pos", 0) if previous and q in _CONTINUA_ATTO else 0
+    if start >= len(body):
+        after["pos"] = len(body)
+        return "Ho letto tutto il testo disponibile dello stesso documento.", source, after
     end = min(start + 490, len(body))
     if end < len(body):
         cut = body.rfind(" ", start, end + 1)
         if cut > start:
             end = cut
-        after["pos"] = end
+    after["pos"] = end
     answer = ("Proseguo. " if start else intro) + body[start:end].strip()
     return answer + (" Mi dica continua per il seguito." if end < len(body) else " Fine del testo disponibile."), source, after
 

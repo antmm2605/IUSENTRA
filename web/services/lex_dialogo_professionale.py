@@ -41,7 +41,8 @@ def storico(kind, state, opened, offset=0):
     if not case:
         raise PermissionError
     documents = kind == "documenti"
-    from web.services.lex_lettura_atti import documenti
+    from web.services.lex_lettura_atti import documenti, nomi_visibili
+    names = nomi_visibili(case) if documents else {}
     rows = documenti(case) if documents else case.attivita
     dated_rows = [(db.instant(row.data_caricamento if documents else row.data), row) for row in rows]
     if not documents:
@@ -52,7 +53,7 @@ def storico(kind, state, opened, offset=0):
     for moment, row in ordered[offset:offset+3]:
         date_label = moment.strftime("%d/%m/%Y") if moment else "data non indicata"
         if documents:
-            lines.append(f"Numero {offset + len(lines) + 1}. {short(row.nome)}, caricamento: {date_label}.")
+            lines.append(f"Numero {offset + len(lines) + 1}. {names[id(row)]}, caricamento: {date_label}.")
         else:
             lines.append(f"{date_label}, {short(row.titolo)}.")
     after = {"case": case.id}
@@ -88,11 +89,13 @@ def colloquio(question, state, opened):
     if q in {"continua", "avanti", "prosegui"} and state.get("lettura"):
         from web.services.lex_lettura_norme import leggi
         return leggi(state["lettura"][0], state, prefix)
+    from web.services.lex_lettura_atti import leggi_atto, nome_richiesto, richiesta
+    if nome_richiesto(question) and not re.search(r"\b(?:invia|firma|deposita|cancella|crea|modifica|elimina|scrivi|redigi)\b", q):
+        return leggi_atto(question, q, state, opened)
     if re.search(r"\b(?:articolo|art) \d+", q):
         from web.services.lex_lettura_norme import leggi
         return leggi(q, {k: v for k, v in state.items() if k != "lettura"}, prefix)
     state = {k: v for k, v in state.items() if k != "lettura"}
-    from web.services.lex_lettura_atti import leggi_atto, richiesta
     if richiesta(q, state):
         return leggi_atto(question, q, state, opened)
     if q in {"analizzalo", "analizza il fascicolo", "analizza la pratica", "fammi un quadro", "esamina la pratica"}:
@@ -181,13 +184,14 @@ def situazione(case, q, today):
     text = "Ho consultato il fascicolo " + describe_case(case, q, today).replace(". Stato: ", ". Lo stato registrato è ", 1)
     sources = ["Fascicolo"]
     if re.search(r"\b(analizza|analisi|esamina|inquadramento|quadro)\b", q):
-        documents = getattr(case, "documenti", ())
+        from web.services.lex_lettura_atti import documenti, nomi_visibili
+        documents = documenti(case) if getattr(case, "documenti", None) else []
         text += f" Nel fascicolo risultano {len(documents)} documenti."
         if documents:
             latest = max(documents, key=lambda row: db.instant(row.data_caricamento) or datetime.min)
             if db.instant(latest.data_caricamento):
-                text += f" Ultimo file caricato, {short(latest.nome)}."
-            text += " Per esaminare il contenuto dica «analizza documento uno» oppure indichi il tipo di atto."
+                text += f" Ultimo file caricato, {nomi_visibili(case)[id(latest)]}."
+            text += " Per esaminare il contenuto dica «analizza documento uno» oppure «leggi il documento chiamato» seguito dal nome visualizzato."
         if getattr(case, "controparte", ""):
             text += f" La controparte indicata è {short(case.controparte)}."
 

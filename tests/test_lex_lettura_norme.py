@@ -73,3 +73,13 @@ def test_accesso_atto_senza_sessione():
 
     with Flask(__name__).test_request_context(), pytest.raises(PermissionError):
         leggi_atto("leggi documento uno", "leggi documento uno", {}, "")
+
+
+def test_nome_visualizzato_e_selezione_numerica():
+    from web.services.lex_lettura_atti import nome_richiesto
+
+    assert nome_richiesto("Leggi documento due") == ""
+    assert nome_richiesto("Leggi il documento numero 3") == ""
+    assert nome_richiesto("Leggi il documento chiamato «Memoria.pdf.p7m»") == "Memoria.pdf.p7m"
+    assert nome_richiesto("Analizza il documento Note scritte") == "Note scritte"
+    assert nome_richiesto("Leggi il file denominato Ricorso.pdf") == "Ricorso.pdf"

@@ -1,10 +1,11 @@
 """Lettura estrattiva degli atti accessibili, senza generare decisioni o termini."""
 import re
+from collections import Counter
 from datetime import datetime
 from hashlib import sha256
 
 from web.services import lex_colloquio_fonti as db
-from web.services.lex_colloquio_studio import Clarify, label, reference, resolve, rg, short
+from web.services.lex_colloquio_studio import Clarify, label, norm, reference, resolve, rg, short
 
 TEMI = {
     "decisione": r"\bp\W*q\W*m\b|\b(?:dispone|ordina|decide|condanna|dichiara|accoglie|rigetta|revoca|fissa|rinvia|sostituisce)\b",
@@ -47,12 +48,71 @@ def richiesta(q, state):
                 and not re.search(r"\b(?:decreto legge|decreto legislativo|decreto ministeriale|articolo \d+|art \d+)\b", q))
 
 
+def nomi_visibili(case):
+    """Stessi nomi, ordine e contatori della sezione Documenti prima del riordino per data."""
+    from web.services.react_fascicoli_bridge import (
+        _clean_document_filename,
+        _document_name_with_signature_suffix,
+        _professional_document_name,
+    )
+
+    counters = Counter()
+    return {id(d): _document_name_with_signature_suffix(
+        d, _professional_document_name(d, counters),
+        _clean_document_filename(getattr(d, "nome", "")), getattr(d, "nome_originale", ""),
+        getattr(d, "nome_portale", ""), getattr(d, "percorso", ""),
+    ) or "Documento" for d in case.documenti}
+
+
+def per_nome(docs, names, query):
+    wanted = norm(query)
+    if not wanted:
+        raise Clarify("Mi indica il nome mostrato nella sezione Documenti?")
+    exact = [d for d in docs if names[id(d)] == query]
+    if not exact:
+        exact = [d for d in docs if norm(names[id(d)]) == wanted]
+    matches = exact or [d for d in docs if f" {wanted} " in f" {norm(names[id(d)])} "]
+    if not matches:
+        raise Clarify("Non trovo questo nome tra i documenti del fascicolo. Dica «documenti» per l’elenco.")
+    if len(matches) > 1:
+        options = []
+        for n, doc in enumerate(docs, 1):
+            if doc in matches:
+                when = db.instant(doc.data_caricamento)
+                date = when.strftime("%d/%m/%Y") if when else "data non indicata"
+                options.append(f"Numero {n}, {names[id(doc)]}, {date}.")
+                if len(options) == 3:
+                    break
+        raise Clarify(f"Trovo {len(matches)} corrispondenze. " + " ".join(options) +
+                      " Quale leggo? Dica «leggi documento» e il numero.")
+    return matches
+
+
+def nome_richiesto(question):
+    match = re.fullmatch(
+        r"(?:(?:lex|per favore|mi|puoi)\s+)*(?:leggi(?:mi)?|analizza|riassumi|esamina|cosa dice)\s+"
+        r"(?:(?:il |l[’'])?(?:documento|file|atto)\s+(?:(?:dal nome|chiamato|intitolato|denominato)\s+)?)?"
+        r"[«“\"](.+?)[»”\"][?.!]?", question.strip(), re.IGNORECASE)
+    if not match:
+        match = re.fullmatch(
+            r".*?\b(?:documento|file|atto)\s+(?:dal nome|chiamato|intitolato|denominato)\s+(.+?)[?!]?",
+            question.strip(), re.IGNORECASE)
+    if not match:
+        match = re.fullmatch(
+            r"(?:(?:lex|per favore|mi|puoi)\s+)*(?:leggi(?:mi)?|analizza|riassumi|esamina|cosa dice)\s+"
+            r"(?:il |l[’'])?(?:documento|file|atto)\s+(.+?)[?!]?", question.strip(), re.IGNORECASE)
+        if match and re.fullmatch(r"(?:numero )?(?:\d+|uno|due|tre|quattro|cinque|sei|sette|otto|nove|dieci)"
+                                  r"(?: .*)?|(?:del |nel |di |rg |r g ).*", norm(match[1])):
+            return ""
+    return match[1].strip() if match else ""
+
+
 def documenti(case):
     return sorted((d for d in case.documenti if not getattr(d, "eliminato_il", "")),
                   key=lambda d: db.instant(d.data_caricamento) or datetime.min, reverse=True)
 
 
-def testo(case, doc):
+def testo(case, doc, name):
     from web.services.archivio_letture_runtime import _testo_nativo, _testo_ocr, testi_indice_archivio
 
     try:
@@ -69,7 +129,7 @@ def testo(case, doc):
             return origine, clean
     except (OSError, ValueError, LookupError):
         pass
-    raise Clarify(f"Non ho testo leggibile e verificabile per {short(doc.nome)}. Controlli il file o l’OCR.")
+    raise Clarify(f"Non ho testo leggibile e verificabile per {name}. Controlli il file o l’OCR.")
 
 
 def passaggio(body, tema):
@@ -91,19 +151,18 @@ def passaggio(body, tema):
     return ("… " if start else "") + short(sample, 330)
 
 
-def seleziona(case, docs, pattern, letture):
+def seleziona(case, docs, pattern, letture, names):
     """Verifica anche le intestazioni recenti di PDF con nome opaco."""
     selected = []
     budget = 4
     for doc in docs:
-        meta = " ".join(str(getattr(doc, k, "")) for k in
-                        ("nome", "tipo", "nome_originale", "tipo_atto_portale", "classificazione_portale"))
+        meta = names[id(doc)]
         if re.search(pattern, meta, re.IGNORECASE):
             selected.append(doc)
         elif budget and doc.nome.lower().endswith(".pdf") and not re.search(TIPI, meta, re.IGNORECASE):
             budget -= 1
             try:
-                origin, body = testo(case, doc)
+                origin, body = testo(case, doc, names[id(doc)])
             except Clarify:
                 continue
             heading = re.search(rf"\b({TIPI})\b", body[:500], re.IGNORECASE)
@@ -116,7 +175,8 @@ def seleziona(case, docs, pattern, letture):
 def leggi_atto(question, q, state, opened):
     if not db.allowed("fascicoli.leggi"):
         raise PermissionError
-    number = rg(question)
+    requested = nome_richiesto(question)
+    number = rg(question.split(requested, 1)[0]) if requested else rg(question)
     if number:
         answer, source, after = resolve("fascicolo RG " + number, {}, "")
         if not after.get("case"):
@@ -124,7 +184,7 @@ def leggi_atto(question, q, state, opened):
         key = after["case"]
     else:
         key = state.get("case") or opened
-        if not key or re.search(r"\b(?:rg|r g|cliente|assistito|pratica di|fascicolo di)\b", q):
+        if not key or (not requested and re.search(r"\b(?:rg|r g|cliente|assistito|pratica di|fascicolo di)\b", q)):
             raise Clarify("Mi indica il numero di ruolo e l’anno del fascicolo?")
     case = db.case_by_id(key)
     if not case or (number and reference(case) != number):
@@ -133,32 +193,38 @@ def leggi_atto(question, q, state, opened):
     if offset:
         q = "analizza a fondo il fascicolo"
     docs = documenti(case)
+    names = nomi_visibili(case)
     letture = {}
     kind = re.search(rf"\b({TIPI})\b", q)
     for i, word in enumerate(("uno", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci"), 1):
         q = re.sub(rf"\b(documento|atto) (?:numero )?{word}\b", rf"\g<1> {i}", q)
     choice = re.search(r"\b(?:documento|atto) (?:numero )?(\d+)\b", q)
     previous = state.get("atto") if "analizza a fondo" not in q and not number and not kind and not choice and "ultim" not in q else None
-    if previous:
+    if requested:
+        docs = per_nome(docs, names, requested)
+        previous = None
+        q = "leggi" if re.search(r"\bleggi(?:mi)?\b", q) else "analizza"
+    elif previous:
         docs = [d for d in docs if d.id == previous]
     elif choice:
         index = int(choice[1]) - 1
         docs = docs[index:index+1] if index >= 0 else []
     elif kind or "analizza a fondo" in q:
         pattern = TIPI if not kind else ("decreto|ordinanza|sentenza|provvedimento" if kind[1] == "provvedimento" else kind[1])
-        docs = seleziona(case, docs, pattern, letture)
+        docs = seleziona(case, docs, pattern, letture, names)
     if not docs:
         raise Clarify("Non individuo l’atto richiesto. Dica «documenti» e poi «leggi documento» con il numero.")
     if "analizza a fondo" in q:
         if offset and state["elenco"] != sha256(str([d.id for d in docs]).encode()).hexdigest():
             raise Clarify("L’elenco è cambiato. Ripeta la richiesta di analisi.")
-        return quadro_atti(case, docs, letture, offset)
+        return quadro_atti(case, docs, letture, names, offset)
     doc = docs[0]
-    origine, body = letture.get(doc.id) or testo(case, doc)
+    name = names[id(doc)]
+    origine, body = letture.get(doc.id) or testo(case, doc, names[id(doc)])
     digest = sha256(body.encode()).hexdigest()
     after = {"case": case.id, "atto": doc.id, "impronta": digest}
-    source = f"{label(case)} · {short(doc.nome)} · {origine.upper()}"
-    intro = f"Per {label(case)}, consulto {short(doc.nome)}. "
+    source = f"{label(case)} · {name} · {origine.upper()}"
+    intro = f"Per {label(case)}, consulto {name}. "
     if len(docs) > 1:
         intro += f"Fra {len(docs)} corrispondenze ho scelto il caricamento più recente. "
     if origine == "ocr":
@@ -195,15 +261,15 @@ def leggi_atto(question, q, state, opened):
     return answer + (" Mi dica continua per il seguito." if end < len(body) else " Fine del testo disponibile."), source, after
 
 
-def quadro_atti(case, docs, letture, offset=0):
+def quadro_atti(case, docs, letture, names, offset=0):
     """Gruppi limitati e ripetibili, senza confondere le richieste con la decisione."""
     lines = []
     ids = {doc.id: n for n, doc in enumerate(documenti(case), 1)}
     sources = []
     for doc in docs[offset:offset+3]:
-        title = f"Documento {ids[doc.id]}, {short(doc.nome, 70)}"
+        title = f"Documento {ids[doc.id]}, {names[id(doc)]}"
         try:
-            origin, body = letture.get(doc.id) or testo(case, doc)
+            origin, body = letture.get(doc.id) or testo(case, doc, names[id(doc)])
         except Clarify:
             lines.append(title + ". Testo non disponibile.")
             continue

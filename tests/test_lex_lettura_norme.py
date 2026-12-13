@@ -100,3 +100,14 @@ def test_separazione_dispositivo_e_istanze():
     assert "dieci" in passaggio(atto + " Assegna invece dieci giorni.", "termini")
     assert tema_domanda("che termine ha chiesto") == "domande"
     assert tema_domanda("che termine ha disposto il giudice") == "termini"
+
+
+def test_dispositivo_con_elenco_lungo():
+    from web.services.lex_lettura_atti import passaggio
+
+    ordine = "DISPONE la sostituzione dell’udienza con note scritte;"
+    termine = "ASSEGNA alle parti termine perentorio sino alla data della predetta udienza;"
+    body = ordine + " " + termine + " AVVISA " + "altri avvertimenti " * 60
+    assert passaggio(body, "termini") == termine
+    assert ordine in passaggio(body, "udienza")
+    assert termine in passaggio(body, "decisione")

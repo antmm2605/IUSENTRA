@@ -169,7 +169,24 @@ def passaggio(body, tema):
         if not body:
             return ""
         if tema == "decisione":
-            return short(body, 520)
+            if len(body) <= 520:
+                return body
+            stop = body.rfind(";", 0, 520)
+            return body[:stop+1] + " …" if stop > 30 else short(body, 520)
+        # I dispositivi spesso elencano più prescrizioni prima del primo punto.
+        clauses = re.split(r"(?<=;)\s+|(?<=[.!?])\s+(?=[A-ZÀ-Ü][a-zà-ù]{2,}\b|[A-ZÀ-Ü]{3,}\b)", body)
+        hits = [c for c in clauses if re.search(TEMI[tema], c, re.I)]
+        if tema == "termini":
+            specific = [c for c in hits if re.search(r"\b(?:assegna|concede|entro|sino a\w*|fino a\w*|non oltre|giorni)\b", c, re.I)]
+            hits = specific or hits
+        if not hits or len(hits[0]) > 700:
+            return ""
+        result = hits[0]
+        for clause in hits[1:]:
+            if len(result) + len(clause) > 690:
+                return result + " …"
+            result += " … " + clause
+        return result
     matches = list(re.finditer(TEMI[tema], body, re.IGNORECASE))
     if not matches:
         return ""
@@ -179,9 +196,7 @@ def passaggio(body, tema):
         start = body.rfind(" ", match.start() - 90, match.start()) + 1 or match.start()
     end = body.find(". ", match.end())
     sample = body[start:end+1 if end >= 0 else None]
-    if tema in {"termini", "udienza"} and len(sample) > 700:
-        return ""
-    return ("… " if start else "") + (sample if tema in {"termini", "udienza"} else short(sample, 330))
+    return ("… " if start else "") + short(sample, 330)
 
 
 def seleziona(case, docs, pattern, letture, names):

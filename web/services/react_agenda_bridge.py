@@ -188,9 +188,10 @@ def _source_evidence(
                 f"/fascicoli/{quote(source_fascicolo_id, safe='')}/documenti/"
                 f"{quote(document_id, safe='')}/visualizza"
             ),
-            "sourceLabel": label or "Documento del fascicolo",
+            "sourceLabel": (label or "Documento del fascicolo") + " · confrontare RG e orario con l’originale",
             "sourceKind": "documento",
-            "sourceVerified": True,
+            # A document id in imported notes proves a link, not the contents.
+            "sourceVerified": False,
         }
 
     event_source_name = resolve_pec_source_name(source_name, notes, limit=140)

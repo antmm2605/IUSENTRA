@@ -307,3 +307,75 @@ def test_colloquio_tematico_con_documento_intitolato(colloquio_atti):
     answer = ask(f"Che termine dispone il giudice nell’atto intitolato «{current.nome_portale}»?")
     assert "dieci" in answer["text"] and "trenta" not in answer["text"]
     assert "senza calcolare" in answer["text"] and current.nome_portale in answer["source"]
+
+
+def test_turni_correzione_e_confronto(colloquio_atti):
+    ask, current, other, _ = colloquio_atti
+    selection = ask("Che cosa ha disposto il giudice?")
+    assert "Quale controlliamo" in selection["text"]
+    answer = ask("Il secondo", selection["context"])
+    assert "rigetta" in answer["text"] and "trenta" not in answer["text"]
+    correction = ask("Non hai capito", answer["context"])
+    assert "documento" in correction["text"]
+    party = ask("E le parti?", correction["context"])
+    assert "trenta" in party["text"] and "dieci" not in party["text"]
+    due = ask("Entro quando dobbiamo depositare?", party["context"])
+    assert "dieci" in due["text"] and "trenta" not in due["text"]
+    assert current.nome_portale in due["source"]
+
+
+def test_invito_non_equivale_al_termine(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    current.body = ("Decreto. Il giudice DISPONE la sostituzione con note scritte; "
+                    "ASSEGNA alle parti termine perentorio sino alla data della predetta udienza; "
+                    "AVVISA che il giudice provvederà entro trenta giorni. "
+                    "INVITA i difensori al deposito entro le ore 9.30 del giorno di scadenza.")
+    start = ask("Leggi Ordinanza note scritte.pdf.p7m")
+    answer = ask("E le 9 e 30 sono tassative?", start["context"])
+    assert "09:30" in answer["text"] and "invito" in answer["text"]
+    assert "perentorio" in answer["text"] and "trenta giorni" not in answer["text"]
+
+
+def test_discordanza_rg_anche_se_omessa_dall_indice(monkeypatch):
+    from types import SimpleNamespace
+    from web.services import lex_lettura_atti as atti
+    case = SimpleNamespace(numero_rg="125/2026")
+    doc = SimpleNamespace(dimensione_bytes=1200)
+    monkeypatch.setattr(atti, "_prima_pagina", lambda *_: "N. R.G. 00412/2026 TRIBUNALE")
+    msg = atti.controllo_ruolo(case, doc, "Decreto.pdf.p7m", "FISSA udienza il 15/01/2027")
+    assert "discordante" in msg and "412/2026" in msg and "125/2026" in msg
+    assert not atti._rg_intestazione("Il 15/01/2027 FISSA in relazione al RG 123/2020")
+
+
+def test_correzione_non_insiste_sulla_pratica(colloquio_atti):
+    ask, _, _, _ = colloquio_atti
+    first = ask("Senti, mi aiuti a fare il punto?", opened="")
+    assert "settimana" in first["text"]
+    second = ask("Non hai capito", first["context"], opened="")
+    third = ask("Te lo spiego meglio", second["context"], opened="")
+    assert "ascolto" in third["text"]
+    assert len({first["text"], second["text"], third["text"]}) == 3
+
+
+def test_verbale_insistenza_non_e_accoglimento(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    current.body = ("Verbale. Il difensore insiste per l’accoglimento delle domande, con vittoria di spese. "
+                    "Il GdL Rinvia per la discussione all’udienza del 7 maggio 2020. Firmato Da: Firma Serial#: 123")
+    start = ask("Leggi documento due")
+    party = ask("Cosa ha chiesto la parte?", start["context"])
+    assert "insiste per l’accoglimento" in party["text"] and "Rinvia" not in party["text"]
+    judge = ask("E il giudice?", party["context"])
+    assert "Rinvia" in judge["text"] and "accoglimento" not in judge["text"]
+    assert "Serial" not in judge["text"] and "Firmato" not in judge["text"]
+    date = ask("E quando dobbiamo tornare?", judge["context"])
+    assert "7 maggio 2020" in date["text"] and "già trascorsa" in date["text"]
+
+
+def test_decreto_anticipazione_data_ora():
+    from web.services.lex_lettura_atti import passaggio
+
+    testo = "Decreto. Il giudice, per esigenze di calendario, ANTICIPA l’udienza al 22/02/2030 ore 10:15."
+    for tema in ("decisione", "udienza"):
+        assert "ANTICIPA" in passaggio(testo, tema)
+        assert "22/02/2030 ore 10:15" in passaggio(testo, tema)
+    assert not passaggio("Ricorso. La parte chiede che il giudice anticipi l’udienza.", "decisione")

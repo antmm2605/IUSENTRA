@@ -7,7 +7,7 @@ from web.services import lex_colloquio_fonti as db
 from web.services.lex_colloquio_studio import Clarify, label, norm, reference, resolve, rg, short
 
 TEMI = {
-    "decisione": r"\bp\W*q\W*m\b|\b(?:dispone|ordina|decide|condanna|dichiara|accoglie|rigetta|revoca|fissa|rinvia|sostituisce)\b",
+    "decisione": r"\bp\W*q\W*m\b|\b(?:dispone|ordina|decide|condanna|dichiara|accoglie|rigetta|revoca|fissa|anticipa|rinvia|sostituisce)\b",
     "termini": r"\b(?:entro|termine|termini|perentori\w*|non oltre|a pena di|giorni|scadenza)\b",
     "udienza": r"\b(?:udienz\w*|comparizione|trattazione|note scritte|rinvia|anticipa|differisce|discussione)\b",
     "domande": r"\b(?:chiede|conclusioni|domanda|voglia|istanze|ricorre|richiede)\b",
@@ -118,6 +118,8 @@ def nome_richiesto(question):
     if rest.startswith(("«", "“", '"')) and rest.rstrip(".").endswith(("»", "”", '"')):
         return rest.rstrip(".")[1:-1].strip()
     if not doc:
+        if verb and re.fullmatch(r"[^/\\]{1,180}\.(?:pdf|docx|p7m|eml)(?:\.p7m)?", rest, re.I):
+            return rest
         return ""
     if not explicit and re.fullmatch(r"(?:numero )?(?:\d+|uno|due|tre|quattro|cinque|sei|sette|otto|nove|dieci)"
                                      r"(?: .*)?|(?:del |nel |di |rg |r g ).*", norm(rest)):
@@ -153,7 +155,7 @@ def testo(case, doc, name):
 _PARTE = re.compile(
     r"\b(?:chiede(?:va)?|richiede(?:va)?|conclude(?:va)?|istanza di|voglia|si domanda|"
     r"si richiede|si chiede|conclusioni delle parti|ha chiesto|propone di)\b", re.I)
-_ORDINE = r"dispone|ordina|decide|condanna|dichiara|accoglie|rigetta|revoca|fissa|rinvia|differisce|sostituisce|assegna|concede|decreta"
+_ORDINE = r"dispone|ordina|decide|condanna|dichiara|accoglie|rigetta|revoca|fissa|anticipa|rinvia|differisce|sostituisce|assegna|concede|decreta"
 _AUTORITA = r"(?:il giudice(?: del lavoro)?|il tribunale|la corte|il g\.?\s?d\.?\s?l\.?)"
 _DISPOSITIVO = re.compile(
     rf"(?i:\b(?:p\W*q\W*m\b\.?|per questi motivi|{_AUTORITA}\s+(?:{_ORDINE})\b))"
@@ -246,11 +248,37 @@ def _clausole_correnti(order, tema):
     return clausole
 
 
+def _avviso_data(sample):
+    """Distinguere una data storica da una futura senza generare scadenze."""
+    months = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
+    dates = []
+    for day, month, year in re.findall(
+            r"\b(\d{1,2})[./ -]+(\d{1,2}|" + "|".join(months) + r")[./ -]+(20\d\d)\b", sample.lower()):
+        try:
+            dates.append(datetime(int(year), int(month) if month.isdigit() else months.index(month)+1, int(day)).date())
+        except ValueError:
+            continue
+    if dates and max(dates) < datetime.now(db.ROME).date():
+        return "La data citata è già trascorsa. Per la prossima udienza occorre controllare gli atti successivi e l’agenda. "
+    return ""
+
+
 def passaggio(body, tema):
+    body = re.split(r"\b(?:firmato da\s*:|serial#\s*:|firma digitale di\s*:)", body, 1, flags=re.I)[0].strip()
+    body = re.sub(r"\s+Il giudice (?:dr\.|dott\.)[^.;]{1,90}$", "", body, flags=re.I).strip()
+
     if tema == "domande":
         order = dispositivo(body)
         if order:
             body = body[:body.rfind(order)]
+        requests = list(re.finditer(r"\b(?:insist(?:e|ono)|chied(?:e|ono|eva)|richied(?:e|ono)|"
+                                    r"conclud(?:e|ono)|voglia|ha chiesto|si chiede)\b", body, re.I))
+        if requests:
+            start = requests[-1].start()
+            stop = re.search(r"[.;](?=\s+[A-ZÀ-Ü]|$)", body[start:])
+            return short(body[start:start+stop.end() if stop else None], 400)
+        if not re.search(r"\b(?:istanza di|la parte domanda|il ricorrente domanda|conclusioni delle parti)\b", body, re.I):
+            return ""
     if tema in {"udienza", "termini", "decisione"}:
         clauses = _clausole_correnti(dispositivo(body), tema)
         body = " ".join(clauses).strip()
@@ -263,6 +291,11 @@ def passaggio(body, tema):
             return body[:stop+1] + " …" if stop > 30 else short(body, 520)
         # I dispositivi spesso elencano più prescrizioni prima del primo punto.
         hits = [c for c in clauses if re.search(TEMI[tema], c, re.I)]
+        if tema == "termini" and _invito_orario(body):
+            before = re.split(r"\binvita\b", body, maxsplit=1, flags=re.I)[0]
+            assigned = re.search(r"\b(?:assegna|concede)\b[^;]{1,550}(?:;|$)", before, re.I)
+            if assigned and re.search(TEMI[tema], assigned[0], re.I):
+                return assigned[0]
         if tema == "termini":
             specific = [c for c in hits if re.search(r"\b(?:assegna|concede|entro|sino a\w*|fino a\w*|non oltre|giorni)\b", c, re.I)]
             hits = specific or hits
@@ -305,6 +338,80 @@ def seleziona(case, docs, pattern, letture, names):
                 selected.append(doc)
                 letture[doc.id] = (origin, body)
     return selected
+
+
+def _rg_intestazione(text):
+    # Solo RG espliciti in intestazione. Escludere date, norme e citazioni successive.
+    header = re.split(r"\b(?:P\W*Q\W*M|dispone|fissa|assegna|ordina|premesso|ritenuto|letto|rilevato)\b",
+                      text[:550], maxsplit=1, flags=re.I)[0]
+    return {f"{int(m[1])}/{m[2]}" for m in re.finditer(
+        r"\b(?:r\s*\.?\s*g\s*\.?|registro generale)\s*(?:(?:n(?:umero)?\.?|[°º:])\s*)*"
+        r"(\d{1,8})\s*[/\-]\s*((?:19|20)\d\d)\b", header, re.I)}
+
+
+def _prima_pagina(case, doc):
+    from web.services.archivio_letture_runtime import _bytes_documento
+    import fitz
+
+    data = _bytes_documento(case.id, doc)
+    if not data:
+        return ""
+    if not data.startswith(b"%PDF"):
+        from pct.firme_cades import extract_signed_payload
+        data = extract_signed_payload(data)
+    if not data or not data.startswith(b"%PDF"):
+        return ""
+    with fitz.open(stream=data, filetype="pdf") as pdf:
+        return pdf[0].get_text("text")[:1000] if len(pdf) else ""
+
+
+def _ruoli_originale(case, doc):
+    # Keep only the detected references. No PDF text or identifiers in the cache key.
+    from flask import g, has_request_context
+
+    digest = str(getattr(doc, "hash_sha256", "") or "")
+    tenant = getattr(g.get("tenant"), "id", None) if has_request_context() else None
+    if not tenant or not re.fullmatch(r"[a-fA-F0-9]{64}", digest):
+        return _rg_intestazione(_prima_pagina(case, doc))
+    key = sha256(f"{tenant}:{case.id}:{doc.id}:{digest}".encode()).digest()
+    records = _ruoli_cache.get(key)
+    if records is None:
+        records = frozenset(_rg_intestazione(_prima_pagina(case, doc)))
+        if len(_ruoli_cache) >= 512:
+            _ruoli_cache.clear()
+        _ruoli_cache[key] = records
+    return records
+
+
+_ruoli_cache = {}
+
+
+def controllo_ruolo(case, doc, name, body):
+    if not getattr(case, "numero_rg", "") and not getattr(case, "anno_rg", None):
+        return ""
+    expected = reference(case)
+    if not expected:
+        return "Numero di ruolo non disponibile per il confronto."
+    found = _rg_intestazione(body)
+    if getattr(doc, "dimensione_bytes", 0) and name.lower().endswith((".pdf", ".p7m")):
+        try:
+            found.update(_ruoli_originale(case, doc))
+        except Exception:
+            if not found:
+                return "Non ho potuto verificare l’intestazione dell’originale. Controlli il documento prima di usare i termini."
+    if found - {expected}:
+        return (f"Attenzione, numero di ruolo discordante. Il fascicolo è RG {expected}, ma nell’intestazione di «{name}» "
+                f"leggo RG {', '.join(sorted(found))}. Non attribuisco decisioni o scadenze a questa pratica. "
+                "Verifichi l’originale e il collegamento in agenda.")
+    if not found:
+        return "Non ho riscontrato il numero di ruolo nell’intestazione. Verifichi l’abbinamento all’originale."
+    return ""
+
+
+def _invito_orario(order):
+    match = re.search(r"\binvita\b(?:(?!\b(?:assegna|ordina|dispone|fissa|manda)\b).){0,2300}?"
+                      r"\bentro\s+le\s+ore\s+([012]?\d[.:][0-5]\d)\b", order, re.I)
+    return match[1].replace(".", ":").zfill(5) if match else ""
 
 
 def leggi_atto(question, q, state, opened):
@@ -358,13 +465,24 @@ def leggi_atto(question, q, state, opened):
         if offset and state["elenco"] != sha256(str([d.id for d in docs]).encode()).hexdigest():
             raise Clarify("L’elenco è cambiato. Ripeta la richiesta di analisi.")
         return quadro_atti(case, docs, letture, names, offset)
+    if len(docs) > 1 and kind and "ultim" not in q and tema_domanda(q) and not requested and not previous:
+        topics = {"termini": "termini", "decisione": "dispositivo", "domande": "richieste",
+                  "confronto": "confronta quanto chiesto e quanto deciso dal giudice"}
+        topic = topics.get(tema_domanda(q), tema_domanda(q))
+        options = " ".join(f"{i}. {short(names[id(item)], 95)}." for i, item in enumerate(docs[:3], 1))
+        return ("Ci sono più atti. Quale controlliamo? " + options + " Mi basta il numero.",
+                "Documenti del fascicolo", {"case": case.id, "opzioni_atto": [item.id for item in docs[:3]],
+                                            "richiesta_atto": topic})
     doc = docs[0]
     name = names[id(doc)]
     origine, body = letture.get(doc.id) or testo(case, doc, names[id(doc)])
     digest = sha256(body.encode()).hexdigest()
     after = {"case": case.id, "atto": doc.id, "impronta": digest}
     source = f"{label(case)} · {name} · {origine.upper()}"
-    intro = f"Per {label(case)}, consulto {name}. "
+    warning = controllo_ruolo(case, doc, name, body)
+    if warning.startswith("Attenzione"):
+        return warning, source, {"case": case.id, "disputed": doc.id}
+    intro = (warning + " " if warning else "") + f"Per {label(case)}, consulto {name}. "
     if len(docs) > 1:
         intro += f"Fra {len(docs)} corrispondenze ho scelto il caricamento più recente. "
     if origine == "ocr":
@@ -391,14 +509,24 @@ def leggi_atto(question, q, state, opened):
         party, judge = passaggio(body, "domande"), passaggio(body, "termini")
         if party and judge:
             after["tema_atto"] = "confronto"
-            return (intro + f"Richiesta della parte: «{party}». Dispositivo: «{judge}». "
+            return (intro + _avviso_data(judge) + f"Richiesta della parte: «{party}». Dispositivo: «{judge}». "
                     "Riporto i passaggi senza calcolare la scadenza.", source, after)
         return (intro + "Non posso verificare entrambi i passaggi nello stesso atto. "
                 "Quale vuole verificare per primo?", source, after)
     if tema:
         sample = passaggio(body, tema)
+        if tema in {"decisione", "termini", "udienza"} and sample:
+            hour = _invito_orario(dispositivo(body))
+            if hour:
+                intro += (f"Le {hour} sono indicate nell’invito ai difensori. "
+                          "Distinguo l’invito dal termine assegnato. ")
+        if tema == "domande" and not sample:
+            return (intro + "Non trovo una richiesta esplicita di parte in questo testo. "
+                    "Possiamo controllare il ricorso o la memoria.", source, after)
         if sample:
             after["tema_atto"] = tema
+        if sample and tema in {"udienza", "termini", "decisione"}:
+            intro += _avviso_data(sample)
         if sample and tema in {"udienza", "termini", "decisione"} and re.search(
                 r"\b(?:gia|già) fissata|predetta udienza|suddetta udienza", body, re.IGNORECASE):
             intro += "L’atto richiama un’udienza già fissata. Per la data verifichi il provvedimento di fissazione e l’agenda. "
@@ -445,6 +573,12 @@ def quadro_atti(case, docs, letture, names, offset=0):
         except Clarify:
             lines.append(title + ". Testo non disponibile.")
             continue
+        warning = controllo_ruolo(case, doc, names[id(doc)], body)
+        if warning.startswith("Attenzione"):
+            lines.append(warning)
+            continue
+        if warning:
+            title += ". " + warning
         sources.append(f"{ids[doc.id]} ({origin.upper()})")
         samples = []
         for tag in ("decisione", "termini", "domande", "udienza", "motivazione", "importi"):

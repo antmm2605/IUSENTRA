@@ -14,7 +14,7 @@ def giornata(day):
     sources = []
     for permission, kind in (("agenda.leggi", "udienze"), ("agenda.leggi", "appuntamenti"),
                              ("scadenziario.leggi", "scadenze"), ("messaggi.leggi", "pec")):
-        if kind == "pec" and day == "domani":
+        if kind == "pec" and day not in {"oggi", "questa settimana"}:
             continue
         if not db.allowed(permission):
             continue
@@ -53,10 +53,12 @@ def storico(kind, state, opened, offset=0):
     for moment, row in ordered[offset:offset+3]:
         date_label = moment.strftime("%d/%m/%Y") if moment else "data non indicata"
         if documents:
-            lines.append(f"Numero {offset + len(lines) + 1}. {names[id(row)]}, caricamento: {date_label}.")
+            lines.append(f"Numero {len(lines) + 1}. {names[id(row)]}, caricamento: {date_label}.")
         else:
             lines.append(f"{date_label}, {short(row.titolo)}.")
     after = {"case": case.id}
+    if documents and lines:
+        after["opzioni_atto"] = [getattr(row, "id", "") for _, row in ordered[offset:offset+3]]
     if not lines:
         lines.append(f"Non trovo altre voci in {kind}.")
     if len(ordered) > offset+3:
@@ -65,8 +67,131 @@ def storico(kind, state, opened, offset=0):
     return f"Per {label(case)}. " + " ".join(lines), "Fascicolo · " + kind, after
 
 
+def _riparti(state, opened):
+    # Preserve only the last unambiguous selection and no pending name search.
+    kept = {k: state[k] for k in ("case", "atto", "impronta", "tema_atto", "client", "disputed") if k in state}
+    if kept.get("disputed"):
+        return "Il documento ha un RG discordante. Vuole cercare un altro atto o vedere le scadenze registrate?", "", kept
+    if kept.get("atto"):
+        return "Restiamo sul documento aperto. Le interessa la richiesta della parte, la decisione o il termine?", "", kept
+    if kept.get("case") or opened:
+        return "Restiamo sulla pratica. Vuole verificare un atto, le udienze o le scadenze?", "", kept
+    return "Ripartiamo. Le interessa il lavoro dello studio o una singola pratica?", "", kept
+
+
 def colloquio(question, state, opened):
+    from hashlib import sha256
+
     q = norm(question)
+    prior = state.get("clarified")
+    state = {k: v for k, v in state.items() if k != "clarified"}
+    if q in {"non hai capito", "non mi hai capito", "non ci siamo", "non e quello che ho chiesto",
+             "hai frainteso", "mi sono spiegato male", "non intendevo questo", "no non e questo",
+             "non e questo", "non era questo", "non ho capito", "cosa intendi", "riproviamo"}:
+        text, source, after = _riparti(state, opened)
+    elif q in {"ti spiego", "un attimo", "aspetta", "te lo spiego meglio", "lasciami spiegare", "senti",
+               "ora ti spiego", "ti spiego meglio", "ascolta", "ascoltami"}:
+        text, source, after = "Certo, la ascolto.", "", {k: v for k, v in state.items() if k != "pending"}
+    else:
+        try:
+            text, source, after = _turno(question, state, opened)
+        except Clarify as exc:
+            if "univoco" in str(exc):
+                raise
+            text, source, after = str(exc), "", state
+            if text.startswith("Puoi precisare se"):
+                text, source, after = _riparti(state, opened)
+    if text.startswith("Non trovo una pratica visibile") and not rg(question) and state.get("pending"):
+        return _riparti({}, opened)
+    if q in {"a che punto siamo", "grazie", "grazie mille", "arrivederci"} or text.startswith(("Buongiorno", "Buonasera", "Prego")):
+        return text, source, after
+    if not source or after.get("pending"):
+        fingerprint = sha256(text.encode()).hexdigest()[:16]
+        if prior == fingerprint:
+            if after.get("pending"):
+                return "Non ho identificato la pratica. Può aprirla dalla scheda e chiedermi di fare il punto.", "", {}
+            if text.startswith(("Non ", "Il documento", "Mi indica", "Mi indichi", "Verifichi")):
+                return "Non ho nuovi elementi per confermarlo. Proviamo a individuare la fonte insieme.", "", after
+            if "?" in text:
+                return "Proviamo con una domanda concreta. Per esempio, «quali scadenze abbiamo questa settimana?»", "", after
+        after = dict(after, clarified=fingerprint) if after or "?" in text else after
+    return text, source, after
+
+
+def _turno(question, state, opened):
+    q = norm(question)
+    q = re.sub(r"^(?:(?:senti|allora|scusa|per favore|gentilmente|lex|no intendevo|volevo dire|"
+               r"mi riferivo a|no mi riferivo a|mi puoi dire|mi sai dire|puoi dirmi|mi aiuti a) )+", "", q)
+    if re.fullmatch(r"(?:fare il punto|facciamo il punto|mi fai il punto|fammi il punto)(?: della situazione)?", q):
+        if not (opened or state.get("case")):
+            return "Facciamo il punto sulla giornata, sulla settimana o su una pratica?", "", {"focus": "quadro"}
+        q = "a che punto siamo"
+    if re.fullmatch(r"(?:(?:vorrei capire |dimmi )?(?:cosa (?:dobbiamo|devo|c e da) fare|quali impegni abbiamo|"
+                    r"cosa abbiamo|fammi il punto|impegni|scadenze e udienze|udienze e scadenze) )?"
+                    r"(?:questa settimana|la settimana prossima|la prossima settimana|settimana prossima|"
+                    r"sulla settimana|la settimana)", q):
+        return giornata("settimana prossima" if "prossima" in q else "questa settimana")
+    if q in {"sulla giornata", "la giornata", "lo studio", "cosa dobbiamo fare oggi", "cosa devo fare oggi"}:
+        return giornata("oggi")
+    if q in {"una pratica", "sulla pratica", "su una pratica", "una singola pratica"}:
+        return "Quale pratica, avvocato? Mi basta il cognome del cliente oppure RG e anno.", "", {"pending": "fascicoli"}
+    if state.get("atto") and re.fullmatch(
+            r"(?:e )?(?:quando (?:dobbiamo|devo|si deve) (?:tornare|comparire|presentarci)|a quando "
+            r"(?:ha rinviato|e stata rinviata)|a quale data|quando si discute|quando si torna in aula)", q):
+        q = "udienza"
+    if q in {"la decisione", "il dispositivo", "e il giudice", "il giudice", "e invece il giudice", "cosa ha stabilito"}:
+        q = "cosa ha deciso il giudice"
+    if q in {"la richiesta della parte", "e le parti", "le parti", "e la controparte", "le loro richieste"}:
+        q = "cosa ha chiesto la parte"
+    if q in {"la fonte", "fonte", "dove sta scritto", "come fai a saperlo", "da dove lo ricavi", "dove l hai letto"}:
+        q = "qual e la fonte"
+    if q in {"il termine", "e il termine", "per quando", "entro che ora", "entro che data", "entro quale data",
+             "e per le note", "quando dobbiamo depositare", "quando devo depositare", "e l orario"} or (
+            state.get("atto") and re.search(r"\b(?:tassativ\w*|perentori\w*|a che ora|entro le ore)\b", q)):
+        q = "quale termine ha assegnato il giudice"
+    ordinal = re.fullmatch(r"(?:(?:leggi|apri|scelgo|intendo|no|quello|quella) )?(?:(?:il|la) )?(prim[oa]|second[oa]|terz[oa]|[123])", q)
+    if ordinal and state.get("opzioni_atto"):
+        from web.services.lex_lettura_atti import leggi_atto, documenti
+        index = int(ordinal[1])-1 if ordinal[1].isdigit() else "pst".index(ordinal[1][0])
+        if index >= len(state["opzioni_atto"]):
+            raise Clarify("Mi indichi uno dei numeri appena elencati.")
+        item = db.case_by_id(state["case"])
+        if not item:
+            raise PermissionError
+        selected = state["opzioni_atto"][index]
+        position = next((i for i, d in enumerate(documenti(item), 1) if d.id == selected), None)
+        if not selected or not position:
+            raise Clarify("L’elenco è cambiato. Mi chieda di nuovo i documenti.")
+        topic = state.get("richiesta_atto", "")
+        question = q = f"leggi documento {position} {topic}".strip()
+        return leggi_atto(question, q, state, opened)
+    if ordinal and state.get("choices"):
+        q = ordinal[1]
+    if q in {"e la data", "la data", "quando esattamente", "e quando"} and state.get("atto"):
+        q = "che termine ha fissato il giudice"
+    if q in {"confronta", "confrontali", "qual e la differenza", "mettili a confronto"} and state.get("atto"):
+        q = "confronta quanto chiesto e quanto deciso dal giudice"
+    if re.search(r"\b(?:giudice|tribunale|corte)\b", q) and re.search(
+            r"\b(?:disposto|deciso|ordinato|stabilito|fissato|assegnato|pronunciato|rigettato|accolto)\b", q):
+        judicial = True
+    else:
+        judicial = bool(re.search(r"\b(?:chiesto|chiedeva|richiesto|entro quando|quando scade|confronta|dispositivo)\b", q))
+    if state.get("disputed") and not rg(question) and re.search(
+            r"\b(?:termine|termini|scade|scadenze|quando|udienza|tassativo|orario|perentorio)\b", q
+            ) and not re.search(r"\b(?:leggi|documento|atto|file|studio)\b", q):
+        if not db.case_by_id(state["case"]):
+            raise PermissionError
+        return "Il documento ha un RG discordante. Non confermo la data o l’ora. Controlliamo un’altra fonte?", "", state
+    if judicial and not re.search(r"\b(?:invia|firma|deposita|cancella|crea|sposta|scrivi|modifica|elimina|redigi|agenda|studio)\b", q):
+        from web.services.lex_lettura_atti import leggi_atto, tema_domanda, TIPI
+        if state.get("disputed") and not rg(question) and not re.search(r"\b(?:documento|atto|file)\b", q):
+            return "Il numero di ruolo del documento è discordante. Prima di usare un termine, scelga un altro documento.", "", state
+        if (not state.get("atto") or rg(question)) and not re.search(rf"\b(?:{TIPI}|documento|atto|file)\b", q):
+            if not (state.get("case") or opened or rg(question)):
+                return "Per quale pratica devo leggere il provvedimento? Mi indichi RG e anno.", "", {"pending": "fascicoli"}
+            q += " provvedimento"
+        if tema_domanda(q):
+            return leggi_atto(question, q, state, opened)
     if q in {"grazie", "grazie mille", "grazie lex", "ti ringrazio", "perfetto grazie"}:
         return "È un piacere, avvocato. Sono qui se serve altro.", "", state
     if q in {"arrivederci", "a presto", "buon lavoro", "grazie arrivederci"}:

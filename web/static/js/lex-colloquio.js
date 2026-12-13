@@ -151,11 +151,12 @@ correct.onclick = ()=>{
   input.focus()
 }
 
-function played() {
-  completed++
+function played(microphoneTurn, pauseVoice, resume = listen) {
+  if (microphoneTurn) completed++
   progress.textContent = 'Risposte vocali riprodotte dopo una domanda al microfono: '+completed+
     '. Correzioni apprese in questo colloquio: '+learned.size+'.'
-  return listen()
+  if (pauseVoice) return stop('Ascolto in pausa. Può scrivere o avviare di nuovo la voce.')
+  return resume()
 }
 
 function recognized(q,signal) {
@@ -170,9 +171,18 @@ function recognized(q,signal) {
   ask(q,true)
 }
 
-async function capture(signal) {
+async function capture(signal, overlap) {
   let stream, source, tap, finished = false
   const frames = []
+  let listening = !overlap, captured = 0, recent = [], consecutive = 0, sawPlayback = false
+  function ready() {
+    listening = true
+    if (!finished && !signal.aborted) {
+      send.hidden = false
+      send.onclick = submit
+      status.textContent = 'In ascolto. Parla, poi fai una pausa o premi “Invia ora”.'
+    }
+  }
   function release() {
     if (finished) return
     finished = true
@@ -188,7 +198,7 @@ async function capture(signal) {
   }
   signal.addEventListener('abort',release,{once:true})
   async function submit() {
-    if (finished || signal.aborted) return
+    if (finished || signal.aborted || !listening) return
     release()
     if (frames.length < 5) return stop('Domanda troppo breve. Riprova.')
     status.textContent = 'Trascrivo la domanda…'
@@ -200,11 +210,15 @@ async function capture(signal) {
     }
   }
   try {
-    status.textContent = 'Attendo il microfono…'
+    if (!overlap) status.textContent = 'Attendo il microfono…'
     const ctx = audioContext()
     if (!navigator.mediaDevices?.getUserMedia || !ctx.audioWorklet || ctx.sampleRate !== 16000) throw Error()
     stream = await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true}})
     if (signal.aborted) return stream.getTracks().forEach(t=>t.stop())
+    if (overlap && stream.getTracks()[0]?.getSettings?.().echoCancellation !== true) {
+      release()
+      return null // Non ascoltare sopra l'altoparlante senza cancellazione eco verificabile.
+    }
     if (!moduleReady) moduleReady = ctx.audioWorklet.addModule('/static/js/lex-microfono.js?v=1')
     await moduleReady
     if (signal.aborted) return
@@ -213,23 +227,44 @@ async function capture(signal) {
     let voiced = 0, quiet = 0
     tap.port.onmessage = ({data})=>{
       if (finished || signal.aborted) return
-      frames.push(data)
       const energy = data.reduce((sum,v)=>sum+v*v,0)/data.length
+      if (!listening) {
+        const playing = overlap.playing()
+        if (playing) sawPlayback = true
+        if (!sawPlayback) return
+        // Disattiva l'interruzione tra due frammenti, ma conserva il breve
+        // pre-roll: una correzione può cominciare proprio tra i frammenti.
+        recent.push(data)
+        if (recent.length > 10) recent.shift()
+        consecutive = energy > 0.0009 ? consecutive + 1 : 0
+        // La soglia è prudenziale, non una garanzia contro l'eco acustica.
+        if (playing && consecutive >= 6) {
+          frames.push(...recent)
+          recent = []
+          voiced = consecutive
+          overlap.interrupt()
+          ready()
+        }
+        return
+      }
+      frames.push(data)
+      captured++
       if (energy > 0.000144) { voiced++; quiet=0 } else quiet++
       if (voiced >= 3 && quiet >= 23) void submit()
-      else if (frames.length >= 350) {
+      else if (captured >= 350) {
         if (voiced >= 3) void submit()
         else stop('Non ho sentito la domanda. Riprova.')
       }
     }
     source.connect(tap)
     tap.connect(ctx.destination)
-    send.hidden = false
-    send.onclick = submit
-    status.textContent = 'In ascolto. Parla, poi fai una pausa o premi “Invia ora”.'
+    if (!overlap) ready()
+    return {ready}
   } catch (e) {
-    if (signal.aborted) return
+    if (signal.aborted) return null
     moduleReady = null
+    release()
+    if (overlap) return null
     stop(e.name === 'NotAllowedError' ? 'Microfono negato. Consenti il microfono nelle impostazioni del sito e riprova.'
       : 'Microfono non disponibile. Verifica che sia libero e riprova.')
   }
@@ -288,7 +323,7 @@ function voceGiuridica(text) {
     .replace(/\s+/g,' ').trim()
 }
 
-async function readOnServer(signal, remaining = voceGiuridica(reply.textContent), done = played) {
+async function readOnServer(signal, remaining = voceGiuridica(reply.textContent), done, onPlaying = ()=>{}) {
   if (!serverAudio) return stop('Voce italiana locale non disponibile. Leggi la risposta.')
   try {
     const ctx = audioContext()
@@ -310,14 +345,18 @@ async function readOnServer(signal, remaining = voceGiuridica(reply.textContent)
     const player = ctx.createBufferSource()
     player.buffer = audio
     player.connect(ctx.destination)
-    signal.addEventListener('abort',()=>player.stop(),{once:true})
+    const cancel = ()=>player.stop()
+    signal.addEventListener('abort',cancel,{once:true})
     player.onended = ()=>{
+      signal.removeEventListener('abort',cancel)
+      onPlaying(false)
       if (signal.aborted) return
-      if (rest) void readOnServer(signal,rest,done)
+      if (rest) void readOnServer(signal,rest,done,onPlaying)
       else void done()
     }
     status.textContent = 'Lex sta parlando…'
     player.start()
+    onPlaying(true)
   } catch {
     if (!signal.aborted) stop('Lettura vocale non disponibile. Puoi leggere la risposta.')
   }
@@ -456,6 +495,32 @@ async function waitingVoice(message,signal) {
   }
 }
 
+function speakWithInterrupt(signal) {
+  const playback = new AbortController()
+  let mic = null, playing = false
+  const stopPlayback = ()=>playback.abort()
+  const listenTimeout = ()=>{
+    clearTimeout(timer)
+    timer = setTimeout(()=>stop('Tempo scaduto. Puoi riprovare.'),60000)
+  }
+  signal.addEventListener('abort',stopPlayback,{once:true})
+  // Microphone permissions must never stall playback; late streams are released by capture().
+  void capture(signal,{
+    playing:()=>playing && !playback.signal.aborted,
+    interrupt:()=>{
+      stopPlayback()
+      listenTimeout()
+    },
+  }).then(value=>{mic=value})
+  const resume = ()=>{
+    if (!mic) return listen()
+    listenTimeout()
+    mic.ready()
+  }
+  const done = ()=>played(true,false,resume)
+  return readOnServer(playback.signal,voceGiuridica(reply.textContent),done,value=>{playing=value})
+}
+
 async function ask(raw,spoken,confirmed=false) {
   const suggestion = confirmed ? '' : (spoken && proposed(raw)) || suggerimento(raw)
   if (suggestion) {
@@ -476,6 +541,7 @@ async function ask(raw,spoken,confirmed=false) {
   reply.textContent = input.value = ''
   transcript.textContent = 'Tu: ' + raw
   citation.textContent = ''
+  let pauseVoice = false
   try {
     if (portal) {
       const data = await summary(signal)
@@ -496,6 +562,7 @@ async function ask(raw,spoken,confirmed=false) {
       if (signal.aborted) return
       if (!result.ok || !result.text) throw Error()
       conversation = result.context || ''
+      pauseVoice = result.pause_voice === true
       reply.textContent = result.text
       citation.textContent = result.source ? 'Fonte: ' + result.source : ''
     }
@@ -512,10 +579,14 @@ async function ask(raw,spoken,confirmed=false) {
     finishWaiting()
   }
   if (!spoken) return stop()
-  if (serverAudio && (android || reply.textContent.length > 240)) return readOnServer(signal)
+  const finish = ()=>played(!confirmed, pauseVoice)
+  const read = ()=>readOnServer(signal,voceGiuridica(reply.textContent),finish)
+  if (!portal && android && serverAudio && !confirmed && !pauseVoice && navigator.mediaDevices?.getUserMedia)
+    return speakWithInterrupt(signal)
+  if (serverAudio && (android || reply.textContent.length > 240)) return read()
   const synth = window.speechSynthesis
   const local = synth?.getVoices().find(v=>v.localService && /^it(-|$)/i.test(v.lang))
-  if (!local) return readOnServer(signal)
+  if (!local) return read()
   clearTimeout(timer)
   timer = setTimeout(()=>stop('Lettura interrotta. Riprova.'),Math.max(90000,reply.textContent.length*200))
   const speech = new SpeechSynthesisUtterance(voceGiuridica(reply.textContent))
@@ -525,9 +596,9 @@ async function ask(raw,spoken,confirmed=false) {
   signal.addEventListener('abort',cancel,{once:true})
   speech.onend = ()=>{
     signal.removeEventListener('abort',cancel)
-    if (!signal.aborted) played()
+    if (!signal.aborted) finish()
   }
-  speech.onerror = ()=>{ if (!signal.aborted) readOnServer(signal) }
+  speech.onerror = ()=>{ if (!signal.aborted) read() }
   status.textContent = 'Lex sta parlando…'
   synth.speak(speech)
 }

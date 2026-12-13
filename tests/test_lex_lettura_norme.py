@@ -379,3 +379,34 @@ def test_decreto_anticipazione_data_ora():
         assert "ANTICIPA" in passaggio(testo, tema)
         assert "22/02/2030 ore 10:15" in passaggio(testo, tema)
     assert not passaggio("Ricorso. La parte chiede che il giudice anticipi l’udienza.", "decisione")
+
+
+def test_dialogo_naturale_baseline_5baa(colloquio_atti):
+    ask, current, other, _ = colloquio_atti
+    current.body = ("Decreto. Il ricorrente chiede un termine di trenta giorni per le note. "
+                    "P.Q.M. Il giudice FISSA l’udienza al 22/02/2030 ore 10:15. "
+                    "ASSEGNA alle parti termine perentorio per il deposito sino al 19/02/2030 ore 09:30.")
+    turns = [
+        ("Leggi documento due", None),
+        ("Che cosa ha chiesto la parte?", "trenta"),
+        ("Quando dobbiamo tornare?", "10:15"),
+        ("E a che ora?", "10:15"),
+        ("No, intendevo: entro quando dobbiamo depositare?", "09:30"),
+        ("Dove lo leggi?", "09:30"),
+        ("Non hai capito", None),
+        ("Te lo spiego meglio", "ascolto"),
+    ]
+    ctx=""; results=[]
+    for q, expected in turns:
+        ans=ask(q, ctx); ctx=ans["context"]
+        results.append((q, None if expected is None else expected in ans["text"], ans["text"]))
+    ctx = ""
+    recovery = []
+    for _ in range(4):
+        ans = ask("Il frullatore è il mio avvocato?", ctx, opened="")
+        ctx = ans["context"]
+        recovery.append(ans["text"])
+        assert bool(ans.get("pause_voice")) == (len(recovery) == 3)
+    print("RISULTATI:", results, "RECUPERO:", recovery)
+    assert all(ok is not False for _,ok,_ in results)
+    assert all(a != b for a,b in zip(recovery,recovery[1:]))

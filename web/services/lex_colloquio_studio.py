@@ -41,7 +41,39 @@ def label(case):
 
 
 class Clarify(Exception):
-    pass
+    def __init__(self, message, repair=None):
+        super().__init__(message)
+        self.repair = repair
+
+
+def _repair_prompt(kind, attempt, opened):
+    case_access = db.allowed("fascicoli.leggi")
+    agenda_access = db.allowed("agenda.leggi")
+    if attempt == 1:
+        intro = ("Non avevamo ancora scelto cosa controllare."
+                 if kind == "unbound_reply" else "Mi manca un riferimento per capire la richiesta.")
+        if case_access and agenda_access:
+            return intro + (" Vuole verificare il fascicolo aperto o l’agenda?"
+                            if opened else " Vuole consultare una pratica o l’agenda?")
+        if case_access:
+            return intro + " Vuole consultare una pratica?"
+        if agenda_access:
+            return intro + " Vuole consultare l’agenda?"
+        if db.allowed("messaggi.leggi"):
+            return intro + " Vuole consultare le PEC in arrivo?"
+        return intro + " Mi dica quale dato cerca."
+    if attempt == 2:
+        if opened and case_access:
+            return ("Partiamo da una cosa sola. Per vedere gli atti della pratica aperta "
+                    "dica «Documenti». Altrimenti mi dica il numero di ruolo e l’anno.")
+        if agenda_access:
+            return "Partiamo da una cosa sola. Per esempio, dica «Quali udienze ho oggi?»."
+        if case_access:
+            return "Mi basta il numero di ruolo e l’anno della pratica, senza ripetere tutta la domanda."
+        if db.allowed("messaggi.leggi"):
+            return "Per esempio, può chiedermi «Quali PEC sono in arrivo?»."
+        return "Mi dica soltanto il dato che cerca. Può anche scrivere la domanda."
+    return "Non sono riuscito a capire con certezza. Mi fermo qui: può scrivere la domanda o avviare un nuovo ascolto."
 
 
 def period(q, today, kind):
@@ -202,6 +234,8 @@ def dialogue(question, token, opened=""):
             state = signer.loads(token, max_age=900)
         except BadData:
             return {"text": "Il contesto è scaduto. Indica di nuovo il cliente o il fascicolo.", "context": "", "source": ""}
+    repair = state.pop("repair", None)
+    pause_voice = False
     try:
         text, source, state = colloquio(question, state, opened)
     except db.TooMany:
@@ -210,7 +244,17 @@ def dialogue(question, token, opened=""):
         text, source, state = "Questi dati non sono disponibili con i permessi attuali.", "", {}
     except Clarify as exc:
         text, source = str(exc), ""
-    return {"text": text, "source": source, "context": signer.dumps(state) if state else ""}
+        if exc.repair in {"topic", "unbound_reply"}:
+            last = repair["attempt"] if repair and repair["kind"] == exc.repair else 0
+            attempt = min(3, last + 1)
+            text = _repair_prompt(exc.repair, attempt, opened or state.get("case"))
+            pause_voice = attempt == 3
+            if not pause_voice:
+                state["repair"] = {"kind": exc.repair, "attempt": attempt}
+    result = {"text": text, "source": source, "context": signer.dumps(state) if state else ""}
+    if pause_voice:
+        result["pause_voice"] = True
+    return result
 
 
 def resolve(question, state, opened):
@@ -254,7 +298,7 @@ def resolve(question, state, opened):
     if not kind and state.get("pending"):
         kind = state["pending"]
     if not kind:
-        raise Clarify("Puoi precisare se ti interessa un fascicolo, un cliente, un’udienza, una scadenza o la posta PEC?")
+        raise Clarify("Può precisare che cosa vuole consultare?", repair="topic")
     permission = {"pec": "messaggi", "recapiti": "clienti", "depositi": "fascicoli",
                   "udienze": "agenda", "appuntamenti": "agenda", "scadenze": "scadenziario"}.get(kind, kind)
     if not db.allowed(permission + ".leggi"):

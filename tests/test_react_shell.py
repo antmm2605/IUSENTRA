@@ -5917,7 +5917,9 @@ def test_react_agenda_bridge_presidio_documentale_lex_non_confonde_deposito_note
     assert "Fissazione udienza" not in event["legalLabel"]
     assert event["sourceHref"] == "/fascicoli/FASC/documenti/DOC/visualizza"
     assert event["sourceKind"] == "documento"
-    assert event["sourceVerified"] is True
+    # The reference in the notes is navigable, not proof of the document's contents.
+    assert event["sourceLabel"] == "Documento del fascicolo · confrontare RG e orario con l’originale"
+    assert event["sourceVerified"] is False
 
 
 def test_react_agenda_presidio_documentale_generico_mostra_azione_non_titolo_grezzo(tmp_path: Path):
@@ -6011,8 +6013,10 @@ def test_react_agenda_bridge_presidio_documentale_lex_mostra_link_udienza_da_rem
     assert any("Allegato udienza: Decreto fissazione udienza 8960334s.pdf.zip" in line for line in event["detailLines"])
     assert any("Link udienza verificato sull'allegato." in line for line in event["detailLines"])
     assert event["sourceHref"] == "/fascicoli/FASC/documenti/DOC/visualizza"
-    assert event["sourceLabel"] == "Documento del fascicolo"
-    assert event["sourceVerified"] is True
+    # Matching an extracted videoconference link does not verify the hearing itself.
+    assert event["sourceKind"] == "documento"
+    assert event["sourceLabel"] == "Documento del fascicolo · confrontare RG e orario con l’originale"
+    assert event["sourceVerified"] is False
 
 
 def test_react_agenda_bridge_presidio_documentale_lex_link_storico_da_controllare(tmp_path: Path):

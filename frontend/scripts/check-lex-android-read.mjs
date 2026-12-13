@@ -5,7 +5,7 @@ import {readFileSync} from 'node:fs'
 const web = name=>readFileSync(new URL('../../web/'+name,import.meta.url),'utf8')
 const browser = await chromium.launch({executablePath:process.env.CHROMIUM_PATH})
 try {
-  for (const [portal, enabled] of [[false,false],[false,true],[true,true]]) {
+  for (const [portal, enabled, echo] of [[false,false,false],[false,true,false],[true,true,false],[false,true,true]]) {
     const page = await browser.newPage({...devices['Pixel 7']})
     page.setDefaultTimeout(5000)
     const account = {user:{username:'utente'},tenant:{slug:'studio'},permissions:['agenda.leggi']}
@@ -56,7 +56,7 @@ try {
       spoken.push(req.postData())
       return route.fulfill({contentType:'audio/wav',body:Buffer.from('synthetic')})
     })
-    await page.addInitScript(()=>{
+    await page.addInitScript(echo=>{
       Object.defineProperty(window,'SpeechRecognition',{value:undefined})
       Object.defineProperty(window,'webkitSpeechRecognition',{value:undefined})
       window.audioCaptures = window.audioReleases = window.audioPlays = 0
@@ -64,7 +64,7 @@ try {
       Object.defineProperty(navigator.mediaDevices,'getUserMedia',{value:async()=>{
         if(window.denyMic) throw new DOMException('Denied','NotAllowedError')
         window.audioCaptures++
-        return {getTracks:()=>[{stop:()=>window.audioReleases++}]}
+        return {getTracks:()=>[{getSettings:echo ? ()=>({echoCancellation:true}) : undefined,stop:()=>window.audioReleases++}]}
       }})
       window.AudioContext = class {
         sampleRate=16000
@@ -85,7 +85,7 @@ try {
         connect(){window.sampleTap=this.port}
         disconnect(){window.sampleTap=null}
       }
-    })
+    },echo)
     await page.goto('https://lex.test/')
     await page.getByRole('button',{name:'Parla con Lex · riepilogo',exact:true}).click()
     await page.getByRole('button',{name:'Avvia voce',exact:true}).click()
@@ -102,6 +102,7 @@ try {
     await page.getByRole('button',{name:'Avvia voce',exact:true}).click()
     const turn = async n=>{
       await page.waitForFunction(count=>window.sampleTap?.onmessage && window.audioCaptures===count,n)
+      if (echo) await page.getByText(/^In ascolto/).waitFor()
       await page.evaluate(()=>{
         const tap=window.sampleTap.onmessage
         for(let i=0;i<6;i++) tap({data:new Float32Array(640).fill(.04)})

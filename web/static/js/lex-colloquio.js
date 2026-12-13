@@ -171,6 +171,7 @@ function recognized(q,signal) {
   ask(q,true)
 }
 
+let echoVerified = false
 async function capture(signal, overlap) {
   let stream, source, tap, finished = false
   const frames = []
@@ -215,7 +216,8 @@ async function capture(signal, overlap) {
     if (!navigator.mediaDevices?.getUserMedia || !ctx.audioWorklet || ctx.sampleRate !== 16000) throw Error()
     stream = await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true}})
     if (signal.aborted) return stream.getTracks().forEach(t=>t.stop())
-    if (overlap && stream.getTracks()[0]?.getSettings?.().echoCancellation !== true) {
+    echoVerified = stream.getTracks()[0]?.getSettings?.().echoCancellation === true
+    if (overlap && !echoVerified) {
       release()
       return null // Non ascoltare sopra l'altoparlante senza cancellazione eco verificabile.
     }
@@ -429,6 +431,7 @@ function close() {
   reply.textContent = input.value = ''
   conversation = transcript.textContent = citation.textContent = ''
   learned.clear()
+  echoVerified = false
   lastVoice = editing = null
   completed = 0
   progress.textContent = ''
@@ -581,7 +584,7 @@ async function ask(raw,spoken,confirmed=false) {
   if (!spoken) return stop()
   const finish = ()=>played(!confirmed, pauseVoice)
   const read = ()=>readOnServer(signal,voceGiuridica(reply.textContent),finish)
-  if (!portal && android && serverAudio && !confirmed && !pauseVoice && navigator.mediaDevices?.getUserMedia)
+  if (!portal && android && serverAudio && echoVerified && !confirmed && !pauseVoice && navigator.mediaDevices?.getUserMedia)
     return speakWithInterrupt(signal)
   if (serverAudio && (android || reply.textContent.length > 240)) return read()
   const synth = window.speechSynthesis

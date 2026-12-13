@@ -131,8 +131,9 @@ _PARTE = re.compile(
     r"\b(?:chiede(?:va)?|richiede(?:va)?|conclude(?:va)?|istanza di|voglia|si domanda|"
     r"si richiede|si chiede|conclusioni delle parti|ha chiesto|propone di)\b", re.I)
 _ORDINE = r"dispone|ordina|decide|condanna|dichiara|accoglie|rigetta|revoca|fissa|rinvia|sostituisce|assegna|concede|decreta"
+_AUTORITA = r"(?:il giudice(?: del lavoro)?|il tribunale|la corte|il g\.?\s?d\.?\s?l\.?)"
 _DISPOSITIVO = re.compile(
-    rf"(?i:\b(?:p\W*q\W*m\b\.?|per questi motivi|(?:il giudice|il tribunale|la corte)\s+(?:{_ORDINE})\b))"
+    rf"(?i:\b(?:p\W*q\W*m\b\.?|per questi motivi|{_AUTORITA}\s+(?:{_ORDINE})\b))"
     rf"|(?<!\w)(?:{_ORDINE.upper()})\b")
 
 
@@ -148,7 +149,7 @@ def dispositivo(body):
             continue
         if re.search(r"\b(?:citato|riporta|testualmente|così recita|precedente|ai sensi|come segue)\b[^.]{0,100}$", prefix, re.I):
             continue
-        if _PARTE.search(prefix) and not re.match(r"p\W*q\W*m|per questi motivi|(?:il giudice|il tribunale|la corte) ", marker[0], re.I):
+        if _PARTE.search(prefix) and not re.match(rf"p\W*q\W*m|per questi motivi|{_AUTORITA}\s", marker[0], re.I):
             if not re.search(r"\b(?:ritenuto|considerato|rilevato|osserva|visti?|esaminati?|sciogliendo)\b", _PARTE.split(prefix)[-1], re.I):
                 continue
         if re.search(r"\b(?:chiede|richiede|voglia|istanza|si domanda)\b[^.]{0,80}$", prefix, re.I):
@@ -174,7 +175,7 @@ def passaggio(body, tema):
             stop = body.rfind(";", 0, 520)
             return body[:stop+1] + " …" if stop > 30 else short(body, 520)
         # I dispositivi spesso elencano più prescrizioni prima del primo punto.
-        clauses = re.split(r"(?<=;)\s+|(?<=[.!?])\s+(?=[A-ZÀ-Ü][a-zà-ù]{2,}\b|[A-ZÀ-Ü]{3,}\b)", body)
+        clauses = re.split(r"(?<=;)\s+|(?<!L\.)(?<!l\.)(?<=[.!?])\s+(?=[A-ZÀ-Ü][a-zà-ù]{2,}\b|[A-ZÀ-Ü]{3,}\b)", body)
         hits = [c for c in clauses if re.search(TEMI[tema], c, re.I)]
         if tema == "termini":
             specific = [c for c in hits if re.search(r"\b(?:assegna|concede|entro|sino a\w*|fino a\w*|non oltre|giorni)\b", c, re.I)]

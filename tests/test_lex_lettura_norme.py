@@ -111,3 +111,15 @@ def test_dispositivo_con_elenco_lungo():
     assert passaggio(body, "termini") == termine
     assert ordine in passaggio(body, "udienza")
     assert termine in passaggio(body, "decisione")
+
+
+@pytest.mark.parametrize("autorita", ["Il GdL", "Il G.d.L.", "Il G. d. L.", "Il giudice del lavoro"])
+def test_rinvio_in_verbale_dopo_istanze(autorita):
+    from web.services.lex_lettura_atti import passaggio
+
+    ordine = f"{autorita} Rinvia per la discussione all’udienza."
+    testo = "Verbale. La parte chiede l’accoglimento. " + ordine
+    assert passaggio(testo, "decisione") == ordine
+    assert passaggio(testo, "udienza") == ordine
+    assert not passaggio("Ricorso. Si richiama «" + ordine + "»", "decisione")
+    assert not passaggio(testo, "termini")

@@ -321,14 +321,7 @@ adopt_termini_before_start() {
 prepare_client_case_index_before_start() {
   # Catalogo derivato: preparazione esplicita della release, mai nella GET.
   # SQLite conserva un backup coerente; PostgreSQL usa DDL/transazione nativi.
-  preparation_python -m tools.prepare_fascicoli_client_index --tenant-registry "$PREPARATION_REGISTRY" \
-    --backup-dir /data/backup/fascicoli-clienti-index-20261014
-  preparation_python -m tools.prepare_reading_runtime --tenant-registry "$PREPARATION_REGISTRY" \
-    --backup-dir /data/backup/reading-runtime-20261020
-  preparation_python -m tools.prepare_operational_query_indexes --tenant-registry "$PREPARATION_REGISTRY" \
-    --backup-dir /data/backup/operational-query-index-20261016
-  # L'indice scrive il rapporto anche quando non ci sono righe da migrare.
-  # Preparare esclusivamente questa directory, senza cambiare il padre o i backup.
+  # Solo directory di lavoro degli indici, senza modificare il padre o i file di backup.
   local index_uid
   index_uid="$(preparation_python -c 'import os; print(os.geteuid())')"
   [[ "$index_uid" =~ ^[0-9]+$ ]] || return 1
@@ -338,18 +331,31 @@ import os, sys
 uid = int(sys.argv[1])
 flags = os.O_DIRECTORY | os.O_NOFOLLOW | os.O_RDONLY
 base = os.open("/data", flags)
-for name in ("backup", "fascicoli-list-query-20261016"):
+try:
+    os.mkdir("backup", 0o711, dir_fd=base)
+except FileExistsError:
+    pass
+backup = os.open("backup", flags, dir_fd=base)
+for name in ("fascicoli-list-query-20261016", "receipt-query-index-20261017",
+             "fascicoli-clienti-index-20261014", "reading-runtime-20261020",
+             "operational-query-index-20261016", "pannelli-pronti"):
     try:
-        os.mkdir(name, 0o700 if name != "backup" else 0o711, dir_fd=base)
+        os.mkdir(name, 0o700, dir_fd=backup)
     except FileExistsError:
         pass
-    child = os.open(name, flags, dir_fd=base)
-    os.close(base)
-    base = child
-if uid and os.fstat(base).st_uid != uid:
-    os.fchown(base, uid, -1)
+    child = os.open(name, flags, dir_fd=backup)
+    if uid and os.fstat(child).st_uid != uid:
+        os.fchown(child, uid, -1)
+    os.close(child)
+os.close(backup)
 os.close(base)
 ' "$index_uid"
+  preparation_python -m tools.prepare_fascicoli_client_index --tenant-registry "$PREPARATION_REGISTRY" \
+    --backup-dir /data/backup/fascicoli-clienti-index-20261014
+  preparation_python -m tools.prepare_reading_runtime --tenant-registry "$PREPARATION_REGISTRY" \
+    --backup-dir /data/backup/reading-runtime-20261020
+  preparation_python -m tools.prepare_operational_query_indexes --tenant-registry "$PREPARATION_REGISTRY" \
+    --backup-dir /data/backup/operational-query-index-20261016
   preparation_python -m scripts.fascicoli_list_query_index --tenant all --apply \
     --backup-dir /data/backup/fascicoli-list-query-20261016 \
     --report /data/backup/fascicoli-list-query-20261016/deploy-report.jsonl

@@ -9,7 +9,9 @@
     <button type="button" data-prova-voce hidden>Verifica voce senza microfono</button>
     <p data-verifica aria-live="polite"></p>
     <p role="status"></p>
+    <small data-turni aria-live="polite"></small>
     <p data-domanda></p>
+    <button type="button" data-correggi hidden>Correggi trascrizione</button>
     <p data-risposta aria-live="polite"></p>
     <button type="button" data-rileggi hidden disabled>Ascolta risposta</button>
     <small data-fonte></small>
@@ -19,7 +21,7 @@
     </form>
     <details data-calibrazione hidden>
       <summary>Lessico facoltativo per Lex AI e voce</summary>
-      <p>Scarica il notebook e aprilo in Google Colab con CPU o T4 gratuita. Usa solo frasi sintetiche. Importa il risultato per suggerire correzioni in questa scheda. Nessun dato dello studio viene inviato a Google.</p>
+      <p>Correggi trascrizione permette di apprendere singole varianti del lessico giuridico fino alla chiusura del colloquio. Ogni proposta richiede conferma. Scarica il notebook e aprilo in Google Colab con CPU o T4 gratuita. Usa solo frasi sintetiche. Importa il risultato per suggerire correzioni in questa scheda. Nessun dato dello studio viene inviato a Google.</p>
       <a href="/static/lex-calibrazione.ipynb" download>Scarica notebook</a>
       <button type="button" data-importa>Importa lessico JSON</button>
       <button type="button" data-reset>Ripristina lessico locale</button>
@@ -28,4 +30,4 @@
     <button type="button" data-fine>Termina colloquio</button>
   </dialog>
 </div>
-<script type="module" src="/static/js/lex-colloquio.js?v={{ app_version }}-dialogo8"></script>
+<script type="module" src="/static/js/lex-colloquio.js?v={{ app_version }}-dialogo9"></script>

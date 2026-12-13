@@ -113,10 +113,60 @@ function wav(frames) {
   return buffer
 }
 
+// Apprendimento limitato alle rettifiche confermate durante il colloquio.
+const correct = root.querySelector('[data-correggi]')
+const progress = root.querySelector('[data-turni]')
+const learned = new Map()
+const vocabulary = new Set(('udienze udienza scadenze scadenza fascicolo fascicoli decreto decreti ordinanza ordinanze sentenza sentenze verbale verbali ricorso memoria memorie dispositivo giudice giudiziario cancelleria notifica notifiche relata relate conformità attestazione termine termini perentorio perentori deposito depositi trattazione scritte conclusioni procura ricevuta ricevute consegna').split(' '))
+let lastVoice, editing, completed = 0
+
+function remember(original, fixed) {
+  const tokens = s=>s.toLocaleLowerCase('it-IT').match(/[\p{L}\p{N}]+/gu) || []
+  const a = tokens(original), b = tokens(fixed)
+  if (a.length !== b.length || learned.size >= 24) return
+  const changes = a.map((v,i)=>v===b[i] ? -1 : i).filter(i=>i>=0)
+  if (changes.length !== 1) return
+  const i = changes[0], from = a[i], to = b[i]
+  if (!vocabulary.has(to) || vocabulary.has(from) || !/^[a-zàèéìòù]{5,22}$/u.test(from)) return
+  // Una sola differenza ortografica. Mai apprendere numeri, nomi come destinazioni o frasi.
+  const [shorter,longer] = from.length <= to.length ? [from,to] : [to,from]
+  let j = 0
+  while (j < shorter.length && shorter[j] === longer[j]) j++
+  if (longer.length - shorter.length > 1 ||
+      shorter.slice(j + Number(shorter.length === longer.length)) !== longer.slice(j+1)) return
+  learned.set(from,to)
+}
+
+function proposed(raw) {
+  const text = raw.replace(/[\p{L}\p{N}]+/gu,w=>learned.get(w.toLocaleLowerCase('it-IT')) || w)
+  return text === raw ? '' : text
+}
+
+correct.onclick = ()=>{
+  if (!lastVoice) return
+  stop('Correggi la trascrizione e premi Chiedi. Riparto dal contesto precedente.')
+  editing = lastVoice
+  input.value = editing.raw
+  correct.hidden = true
+  input.focus()
+}
+
+function played() {
+  completed++
+  progress.textContent = 'Risposte vocali riprodotte dopo una domanda al microfono: '+completed+
+    '. Correzioni apprese in questo colloquio: '+learned.size+'.'
+  return listen()
+}
+
 function recognized(q,signal) {
   if (signal.aborted) return
   if (!q) return stop('Non ho capito. Avvia la voce e ripeti la domanda.')
   if (/^(stop|basta|termina|chiudi)[.!?]?$/i.test(q)) return close()
+  editing = null
+  if (!portal) {
+    lastVoice = {raw:q, context:conversation}
+    correct.hidden = false
+  }
   ask(q,true)
 }
 
@@ -238,7 +288,7 @@ function voceGiuridica(text) {
     .replace(/\s+/g,' ').trim()
 }
 
-async function readOnServer(signal, remaining = voceGiuridica(reply.textContent), done = listen) {
+async function readOnServer(signal, remaining = voceGiuridica(reply.textContent), done = played) {
   if (!serverAudio) return stop('Voce italiana locale non disponibile. Leggi la risposta.')
   try {
     const ctx = audioContext()
@@ -339,6 +389,11 @@ function close() {
   replay.disabled = true
   reply.textContent = input.value = ''
   conversation = transcript.textContent = citation.textContent = ''
+  learned.clear()
+  lastVoice = editing = null
+  completed = 0
+  progress.textContent = ''
+  correct.hidden = true
   dialog.close()
 }
 
@@ -401,15 +456,20 @@ async function waitingVoice(message,signal) {
   }
 }
 
-async function ask(raw,spoken) {
-  const suggestion = suggerimento(raw)
+async function ask(raw,spoken,confirmed=false) {
+  const suggestion = confirmed ? '' : (spoken && proposed(raw)) || suggerimento(raw)
   if (suggestion) {
     stop('Verifica la domanda proposta e premi Chiedi per confermare.')
     transcript.textContent = 'Tu: ' + raw
     reply.textContent = citation.textContent = ''
+    if (spoken && lastVoice) editing = lastVoice
     input.value = suggestion
     input.focus()
     return
+  }
+  if (!spoken || confirmed) {
+    lastVoice = null
+    correct.hidden = true
   }
   const signal = begin('Verifico i permessi…')
   const finishWaiting = portal ? ()=>{} : waitingForAnswer(raw,spoken,signal)
@@ -465,7 +525,7 @@ async function ask(raw,spoken) {
   signal.addEventListener('abort',cancel,{once:true})
   speech.onend = ()=>{
     signal.removeEventListener('abort',cancel)
-    if (!signal.aborted) listen()
+    if (!signal.aborted) played()
   }
   speech.onerror = ()=>{ if (!signal.aborted) readOnServer(signal) }
   status.textContent = 'Lex sta parlando…'
@@ -490,7 +550,7 @@ async function listen() {
       const q = e.results[0]?.[0]?.transcript.trim()
       if (!q) return
       if (/^(stop|basta|termina|chiudi)[.!?]?$/i.test(q)) return close()
-      ask(q,true)
+      recognized(q,signal)
     }
     engine.onerror = e=>{
       if (!signal.aborted) stop(e.error === 'not-allowed' ? 'Microfono negato. Abilitalo nel browser e riprova.' : 'Ascolto interrotto. Riprova o scrivi.')
@@ -515,7 +575,16 @@ voice.onclick = ()=>{
 }
 root.querySelector('form').onsubmit = e=>{
   e.preventDefault()
-  if (input.value.trim()) ask(input.value,false)
+  const raw = input.value.trim()
+  if (!raw) return
+  if (editing) {
+    remember(editing.raw,raw)
+    conversation = editing.context
+    editing = null
+    if (window.AudioContext) { try { audioContext() } catch { /* Sintesi locale */ } }
+    return ask(raw,true,true)
+  }
+  ask(raw,false)
 }
 window.addEventListener('pagehide',close)
 document.addEventListener('visibilitychange',()=>{if (document.hidden) close()})
@@ -542,6 +611,8 @@ if (panel && !portal && account.user?.username) {
   panel.querySelector('[data-reset]').onclick = ()=>{
     revision++
     lessico = base
+    learned.clear()
+    progress.textContent = ''
     result.textContent = 'Lessico locale attivo.'
   }
   panel.querySelector('[data-importa]').onclick = ()=>{

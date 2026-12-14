@@ -16,7 +16,7 @@ _TOPICS = {
 }
 _MODALITA = re.compile(
     r"(?:(?:e|ma|quindi|in pratica|allora|scusa|senti|lex|alla fine|dimmi|mi dici) )*"
-    r"(?:(?:devo|dobbiamo|bisogna|occorre|serve) (?:andare|venire|presentarci|presentarmi|comparire|esserci)"
+    r"(?:(?:devo|dobbiamo|bisogna|occorre|serve) (?:ancora )?(?:andare|venire|presentarci|presentarmi|comparire|esserci)"
     r"(?: di persona)?(?: in (?:aula|tribunale|presenza|udienza))?(?: di persona)?"
     r"(?: (?:o|oppure) (?:bastano |basta |ci sono |depositare |depositiamo )?(?:le )?note(?: scritte)?)?"
     r"|(?:l udienza |la discussione )?(?:e |sara |si tiene |si terra )?(?:in presenza|da remoto|a distanza|cartolare)"
@@ -40,6 +40,47 @@ _DAY = re.compile(r"(?:(?:e|invece|poi|no|allora|scusa|intendevo|per|passiamo a|
                   r"(?: in agenda| invece| come siamo messi| che impegni ho| cosa abbiamo)?")
 _ACTION = re.compile(r"\b(?:invia|manda|cancella|crea|sposta|modifica|elimina|segna|deposita|scrivi|"
                      r"firma|notifica|aggiungi|redigi|inoltra|salva|prepara)\b")
+
+
+_CONGEDO = re.compile(
+    r"(?:(?:ok|bene|va bene|perfetto|grazie(?: mille)?|ti ringrazio|lex) )*"
+    r"(?:buon lavoro|arrivederci|a presto|buona giornata|buona serata)"
+    r"(?: (?:e |anche a te )?(?:grazie(?: mille)?|lex|buon lavoro|a presto))*")
+_DEPOSITO = re.compile(
+    r"(?:(?:e|ma|quindi|allora|scusa|mi dici|mi ricordi) )*"
+    r"(?:a che ora|entro che ora|entro quale ora|fino a che ora|quando|entro quando) "
+    r"si deposita(?:no)?(?: (?:le note(?: scritte)?|l atto|la memoria))?(?: per favore)?")
+_CONFERMA = re.compile(
+    r"(?:(?:e|ma|quindi|allora|mi confermi|confermi) )*(?:la data|l orario|il termine|la scadenza)"
+    r"(?: (?:e |resta )?(?:confermat[ao]|sicura|definitiv[ao]|corrett[ao]))?")
+_FONTE = re.compile(
+    r"(?:(?:e|ma|quindi|mi dai|mi dici|mi indichi|qual e|puoi indicarmi) )*la fonte(?: per favore)?"
+    r"|da quale documento|dove (?:lo leggi|sta scritto|l hai letto)")
+
+
+def _discordanza(state, fonte, deposito):
+    from web.services import lex_colloquio_fonti as db
+    from web.services.lex_lettura_atti import controllo_ruolo, documenti, nomi_visibili, testo
+
+    if not db.allowed("fascicoli.leggi"):
+        raise PermissionError
+    case = db.case_by_id(state["case"])
+    if not case:
+        raise PermissionError
+    doc = next((d for d in documenti(case) if d.id == state["disputed"]), None)
+    if not doc:
+        return "L’atto non è più disponibile. Selezioni un altro documento.", "", {}
+    name = nomi_visibili(case)[id(doc)]
+    _, body = testo(case, doc, name)
+    if not controllo_ruolo(case, doc, name, body).startswith("Attenzione"):
+        return "Il confronto è cambiato. Riapra l’atto prima di verificare la data.", "", {"case": case.id}
+    if fonte:
+        answer = f"Il documento è «{name}». Il suo RG è discordante con quello della pratica."
+    elif deposito:
+        answer = "Non posso ricavare l’orario di deposito da questo atto perché il suo RG è discordante."
+    else:
+        answer = "La data non è confermata. L’atto ha un RG discordante. Controlliamo un’altra fonte?"
+    return answer, name, state
 
 
 def _bookmark(state):
@@ -88,6 +129,17 @@ def dialoga(question, state, opened, turno, giornata):
         return f"{greeting}, avvocato. {focus}", "", after
     if q in {"una singola pratica grazie", "una pratica grazie", "una pratica in particolare", "di una pratica"}:
         return turno("una singola pratica", {}, opened)
+    if _CONGEDO.fullmatch(q):
+        return "A presto, avvocato. Buon lavoro!", "", {}
+    if state.get("disputed") and (_DEPOSITO.fullmatch(q) or _CONFERMA.fullmatch(q)
+                                  or _FONTE.fullmatch(q) or _MODALITA.fullmatch(q)):
+        return _discordanza(state, _FONTE.fullmatch(q), _DEPOSITO.fullmatch(q))
+    if _DEPOSITO.fullmatch(q):
+        if state.get("atto"):
+            return _read("termini", state)
+        return turno("Entro quando dobbiamo depositare?", state, opened)
+    if state.get("atto") and _FONTE.fullmatch(q):
+        return _read("fonte", state)
     if q in _RESET:
         return turno(question, {}, opened)
     if _ACTION.search(q) and not re.match(r"^(?:leggi|analizza|esamina) .+ (?:pdf|p7m)$", q):

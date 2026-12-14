@@ -557,3 +557,53 @@ def test_modalita_non_dedotta_da_richiesta(colloquio_atti):
     current.body = "Ricorso. La parte chiede che l’udienza sia sostituita dal deposito di note scritte."
     ctx = ask("Leggi documento due")["context"]
     assert "non riesco" in ask("Serve andare in aula?", ctx)["text"]
+
+
+@pytest.mark.parametrize("saluto", ["Grazie, buon lavoro", "Grazie mille, arrivederci"])
+def test_congedo_dopo_lettura_chiude_contesto(colloquio_atti, saluto):
+    ask, *_ = colloquio_atti
+    answer = ask(saluto, ask("Leggi documento due")["context"])
+    assert "A presto" in answer["text"]
+    assert not answer["context"]
+
+
+@pytest.mark.parametrize("anno", ["2020", "2098"])
+def test_comparizione_su_rinvio(colloquio_atti, anno):
+    ask, current, *_ = colloquio_atti
+    current.body = f"Verbale. Il giudice RINVIA per la discussione all’udienza del 10 marzo {anno}."
+    answer = ask("Dobbiamo ancora presentarci?", ask("Leggi documento due")["context"])
+    assert anno in answer["text"]
+    assert ("trascorsa" in answer["text"]) == (anno == "2020")
+
+
+@pytest.mark.parametrize("q", ["A che ora si deposita?", "Quindi la data è confermata?", "Mi dai la fonte?"])
+def test_chiarimento_dopo_discordanza(colloquio_atti, monkeypatch, q):
+    from web.services import lex_lettura_atti as atti
+    ask, current, _, access = colloquio_atti
+    monkeypatch.setattr(atti, "controllo_ruolo", lambda *args: "Attenzione, numero di ruolo discordante.")
+    ctx = ask("Leggi documento due")["context"]
+    answer = ask(q, ctx)
+    assert "discordante" in answer["text"] and "dieci" not in answer["text"]
+    if "fonte" in q:
+        assert current.nome_portale in answer["source"]
+    access["fascicolo"] = False
+    assert "permessi" in ask(q, ctx)["text"]
+
+
+def test_deposito_impersonale_e_comando(colloquio_atti):
+    ask, *_ = colloquio_atti
+    ctx = ask("Leggi documento due")["context"]
+    assert "dieci" in ask("A che ora si deposita?", ctx)["text"]
+    assert "Non ho modificato" in ask("Deposita le note", ctx)["text"]
+
+
+def test_ricontrolla_discordanza_dopo_rettifica(colloquio_atti, monkeypatch):
+    from web.services import lex_lettura_atti as atti
+    ask, current, *_ = colloquio_atti
+    monkeypatch.setattr(atti, "controllo_ruolo", lambda *args: "Attenzione, numero di ruolo discordante.")
+    ctx = ask("Leggi documento due")["context"]
+    monkeypatch.setattr(atti, "controllo_ruolo", lambda *args: "")
+    answer = ask("Mi dai la fonte?", ctx)
+    assert "Riapra" in answer["text"] and not answer["source"]
+    current.eliminato_il = "2026-03-01"
+    assert "disponibile" in ask("La data è confermata?", ctx)["text"]

@@ -451,6 +451,9 @@ def _invito_orario(order):
 
 def _modalita_udienza(body, simple):
     passo = passaggio(body, "udienza")
+    historical = _avviso_data(passo) if passo else ""
+    if historical:
+        return historical + f"Il dispositivo riporta «{passo}»."
     if not passo:
         return "Da questo atto non riesco a stabilire come si svolge l’udienza. Controlliamo l’ultimo provvedimento?"
     # Non dedurre la sostituzione da una mera facoltà o da un termine per note.

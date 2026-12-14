@@ -434,3 +434,49 @@ def test_rilettura_richiede_atto_aperto():
         assert richiesta(phrase, {"atto": "current"})
         assert not richiesta(phrase, {})
     assert not richiesta("firma e rileggi il verbale", {"atto": "current"})
+
+
+def test_colloquio_cambio_tema_correzione_e_fonte(colloquio_atti):
+    ask, current, _, access = colloquio_atti
+    current.body = ("Decreto. Il ricorrente chiede un termine di trenta giorni per le note. "
+                    "P.Q.M. Il giudice FISSA l’udienza al 22/02/2030 ore 10:15. "
+                    "ASSEGNA alle parti termine perentorio per il deposito sino al 19/02/2030 ore 09:30.")
+    ctx = ask("Leggi documento due")["context"]
+    for question, wanted, excluded in (
+        ("In due parole che cosa ha chiesto la controparte?", "trenta", "10:15"),
+        ("E il giudice invece?", "10:15", "trenta"),
+        ("Quindi abbiamo trenta giorni?", "Dispositivo:", "Sì,"),
+        ("Mi interessa il deposito", "09:30", "10:15"),
+        ("E l’udienza?", "10:15", "09:30"),
+        ("Scusa, intendevo il termine per le note", "09:30", "10:15"),
+        ("Ma da dove viene questa data?", "09:30", "10:15"),
+    ):
+        result = ask(question, ctx)
+        assert wanted in result["text"] and excluded not in result["text"]
+        assert current.nome_portale in result["source"]
+        ctx = result["context"]
+    summary = ask("Fammi un riepilogo di quello che abbiamo detto", ctx)
+    assert all(x in summary["text"] for x in ("trenta", "10:15", "09:30"))
+    access["fascicolo"] = False
+    assert "permessi" in ask("Ricapitoliamo", ctx)["text"]
+
+
+def test_colloquio_riparazione_documento_e_ripresa(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    ctx = ask("Leggi documento due")["context"]
+    replies = set()
+    for i in range(3):
+        response = ask("Non era quello che ti avevo chiesto", ctx)
+        replies.add(response["text"])
+        assert bool(response.get("pause_voice")) == (i == 2)
+        ctx = response["context"]
+    assert len(replies) == 3
+    assert "dieci" in ask("Mi interessa il deposito", ctx)["text"]
+    current.body += " Rettifica."
+    assert "cambiato" in ask("Ricapitoliamo", ctx)["text"]
+
+
+def test_seguito_non_assorbe_altra_pratica_o_azione():
+    from web.services.lex_dialogo_professionale import _seguito_atto
+    for q in ("firma il deposito", "e l udienza del cliente alfa", "riepilogo rg 11 2030", "invia la decisione"):
+        assert not _seguito_atto(q)

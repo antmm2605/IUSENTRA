@@ -79,15 +79,52 @@ def _riparti(state, opened):
     return "Ripartiamo. Le interessa il lavoro dello studio o una singola pratica?", "", kept
 
 
+def _seguito_atto(q):
+    """Solo riferimenti impliciti completi. Non perdere mai un nuovo RG o un nome."""
+    q = re.sub(r"^(?:(?:ma|e|no|invece|quindi|scusa|allora|lex|per favore|non hai capito|"
+               r"intendevo|volevo sapere|mi interessa|parlavo di|parlavo del|mi riferivo a|"
+               r"mi riferivo al|dimmi|in breve|in due parole) )+", "", q)
+    q = re.sub(r" (?:invece|per favore|in breve|in due parole)$", "", q)
+    if re.fullmatch(r"(?:(?:il|la) )?(?:giudice|decisione|dispositivo|tribunale|corte)|"
+                    r"(?:cosa|che cosa|cos) ha (?:deciso|stabilito|disposto|ordinato)(?: il giudice)?", q):
+        return "cosa ha deciso il giudice"
+    if re.fullmatch(r"(?:(?:la|le) )?(?:richiest[ae] (?:della parte|di parte|delle parti)|controparte|parti)|"
+                    r"(?:cosa|che cosa|cos) (?:voleva|chiedeva|ha chiesto) (?:la parte|la controparte|il ricorrente)", q):
+        return "cosa ha chiesto la parte"
+    if re.fullmatch(r"(?:(?:l |la |dell )?udienza|quando (?:si torna|torniamo|dobbiamo tornare)"
+                    r"(?: in aula| davanti al giudice| in tribunale)?|a quando e rinviata)", q):
+        return "udienza"
+    if re.fullmatch(r"(?:(?:il |la |del )?(?:deposito|termine|scadenza)(?: (?:per le note|delle note|per il deposito))?|"
+                    r"entro quando(?: dobbiamo depositare(?: le note)?)?|quanto tempo abbiamo|quanti giorni abbiamo)", q):
+        return "quale termine ha assegnato il giudice"
+    if re.fullmatch(r"(?:da dove (?:viene|risulta|hai preso|ricavi) (?:questa data|questo orario|questo termine)|"
+                    r"dove (?:lo leggi|sta scritto|l hai letto)|qual e la fonte|sei sicur[oa]|me lo confermi)", q):
+        return "qual e la fonte"
+    if re.fullmatch(r"(?:abbiamo|ci sono stati concessi|sono|il giudice ha concesso) (?:[a-z]+|[0-9]+) giorni"
+                    r"(?: per (?:il deposito|le note))?", q):
+        return "confronta quanto chiesto e quanto deciso dal giudice"
+    if re.fullmatch(r"(?:(?:fammi|mi fai) (?:un |il )?riepilogo|ricapitoliamo|riassumi|tirando le somme)"
+                    r"(?: di quello che abbiamo detto| del documento| di tutto| in breve)?", q):
+        return "riepilogo atto corrente"
+    return ""
+
+
 def colloquio(question, state, opened):
     from hashlib import sha256
 
     q = norm(question)
+    if state.get("atto") and not state.get("disputed") and not rg(question):
+        follow = _seguito_atto(q)
+        if follow:
+            from web.services.lex_lettura_atti import leggi_atto
+            return leggi_atto(question, follow, state, opened)
     prior = state.get("clarified")
     state = {k: v for k, v in state.items() if k != "clarified"}
-    if q in {"non hai capito", "non mi hai capito", "non ci siamo", "non e quello che ho chiesto",
+    if q in {"non era quello che ti avevo chiesto", "non e quello che volevo sapere", "non hai capito", "non mi hai capito", "non ci siamo", "non e quello che ho chiesto",
              "hai frainteso", "mi sono spiegato male", "non intendevo questo", "no non e questo",
              "non e questo", "non era questo", "non ho capito", "cosa intendi", "riproviamo"}:
+        if state.get("atto"):
+            raise Clarify("Riformuliamo la domanda sul documento.", repair="document")
         text, source, after = _riparti(state, opened)
     elif q in {"ti spiego", "un attimo", "aspetta", "te lo spiego meglio", "lasciami spiegare", "senti",
                "ora ti spiego", "ti spiego meglio", "ascolta", "ascoltami"}:

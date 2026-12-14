@@ -49,6 +49,12 @@ class Clarify(Exception):
 def _repair_prompt(kind, attempt, opened):
     case_access = db.allowed("fascicoli.leggi")
     agenda_access = db.allowed("agenda.leggi")
+    if kind == "document" and case_access:
+        if attempt == 1:
+            return "Restiamo sul documento. Le interessa cosa chiedeva la parte o cosa ha deciso il giudice?"
+        if attempt == 2:
+            return "Mi aiuti a restringere il punto. Cerca un termine di deposito, una data d’udienza o un altro atto?"
+        return "Mi fermo per non ripetermi. Quando vuole, riprendiamo dal documento o ne scegliamo un altro."
     if attempt == 1:
         intro = ("Non avevamo ancora scelto cosa controllare."
                  if kind == "unbound_reply" else "Mi manca un riferimento per capire la richiesta.")
@@ -244,13 +250,14 @@ def dialogue(question, token, opened=""):
         text, source, state = "Questi dati non sono disponibili con i permessi attuali.", "", {}
     except Clarify as exc:
         text, source = str(exc), ""
-        if exc.repair in {"topic", "unbound_reply"}:
-            last = repair["attempt"] if repair and repair["kind"] == exc.repair else 0
+        if exc.repair in {"topic", "unbound_reply", "document"}:
+            kind = "document" if state.get("atto") else exc.repair
+            last = repair["attempt"] if repair and repair["kind"] == kind else 0
             attempt = min(3, last + 1)
-            text = _repair_prompt(exc.repair, attempt, opened or state.get("case"))
+            text = _repair_prompt(kind, attempt, opened or state.get("case"))
             pause_voice = attempt == 3
             if not pause_voice:
-                state["repair"] = {"kind": exc.repair, "attempt": attempt}
+                state["repair"] = {"kind": kind, "attempt": attempt}
     result = {"text": text, "source": source, "context": signer.dumps(state) if state else ""}
     if pause_voice:
         result["pause_voice"] = True

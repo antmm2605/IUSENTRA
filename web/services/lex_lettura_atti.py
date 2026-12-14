@@ -523,6 +523,8 @@ def leggi_atto(question, q, state, opened):
     if warning.startswith("Attenzione"):
         return warning, source, {"case": case.id, "disputed": doc.id}
     intro = (warning + " " if warning else "") + f"Per {label(case)}, consulto {name}. "
+    if previous and (tema_domanda(q) or q == "riepilogo atto corrente"):
+        intro = warning + " " if warning else ""
     if len(docs) > 1:
         intro += f"Fra {len(docs)} corrispondenze ho scelto il caricamento più recente. "
     if origine == "ocr":
@@ -530,6 +532,22 @@ def leggi_atto(question, q, state, opened):
     tema = tema_domanda(q)
     if previous and state.get("impronta") != digest:
         return "Il testo è cambiato. Selezioni di nuovo il documento.", "", {}
+    if previous and q == "riepilogo atto corrente":
+        parts = []
+        seen = set()
+        for topic, title in (("domande", "La parte ha chiesto"), ("decisione", "Il giudice ha disposto"),
+                             ("udienza", "Udienza"), ("termini", "Termine")):
+            excerpt = passaggio(body, topic)
+            if excerpt and not any(excerpt in item for item in seen):
+                seen.add(excerpt)
+                alert = "" if topic == "domande" else _avviso_data(excerpt)
+                parts.append(f"{alert}{title}: «{excerpt}»")
+        if not parts:
+            return intro + "Non trovo passaggi sufficienti per un riepilogo affidabile.", source, after
+        hour = _invito_orario(dispositivo(body))
+        if hour:
+            parts.append(f"Le {hour} figurano nell’invito ai difensori.")
+        return intro + " ".join(parts), source, after
     if previous and q in _DOMANDA_FONTE:
         last_topic = state.get("tema_atto")
         passage = passaggio(body, last_topic) if last_topic in TEMI else ""
@@ -575,7 +593,9 @@ def leggi_atto(question, q, state, opened):
             return intro + "Non posso confermarlo dal dispositivo. Verifichi il provvedimento originale.", source, after
         if tema == "termini":
             intro += "Riporto il testo, senza calcolare la scadenza. "
-        return intro + (f"Passaggio su {tema}: «{sample}»." if sample else
+        title = {"domande": "La richiesta di parte", "decisione": "La decisione del giudice",
+                 "udienza": "Per l’udienza", "termini": "Il termine indicato"}.get(tema, tema)
+        return intro + (f"{title}: «{sample}»" if sample else
                         f"Non trovo un passaggio esplicito su {tema}. Verifichi l’originale."), source, after
     if re.search(r"\b(?:analizz\w*|esamina|riassum\w*|dice|contenuto|prevede)\b", q):
         samples = []

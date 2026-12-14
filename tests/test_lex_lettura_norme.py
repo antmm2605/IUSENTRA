@@ -531,3 +531,29 @@ def test_modello_suggerisce_soltanto_e_chiede_conferma(colloquio_atti, monkeypat
     monkeypatch.setattr(filo, "_proposta", offline)
     result = ask(phrase, ctx)
     assert "dieci" in ask("Il termine", result["context"])["text"]
+
+
+def test_colloquio_modalita_e_scadenza(colloquio_atti):
+    ask, current, _, access = colloquio_atti
+    current.body = ("Decreto. DISPONE che l’udienza già fissata sia sostituita dal deposito di note scritte; "
+                    "ASSEGNA alle parti termine perentorio sino alla data della predetta udienza.")
+    assert "Buongiorno" in ask("Buongiorno Lex, mi dai una mano?", opened="")["text"]
+    assert "cognome" in ask("Una singola pratica, grazie", opened="")["text"]
+    ctx = ask("Leggi documento due")["context"]
+    answer = ask("Quindi dobbiamo andare in tribunale o bastano le note?", ctx)
+    assert "sostituito" in answer["text"] and current.nome_portale in answer["source"]
+    for q in ("Sì, grazie", "E per quando dobbiamo depositarle?"):
+        due = ask(q, answer["context"])
+        assert "termine perentorio" in due["text"]
+    simple = ask("In parole semplici?", answer["context"])
+    assert "al posto della comparizione" in simple["text"]
+    assert current.nome_portale in ask("Qual è la fonte?", simple["context"])["source"]
+    access["fascicolo"] = False
+    assert "permessi" in ask("Sì", answer["context"])["text"]
+
+
+def test_modalita_non_dedotta_da_richiesta(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    current.body = "Ricorso. La parte chiede che l’udienza sia sostituita dal deposito di note scritte."
+    ctx = ask("Leggi documento due")["context"]
+    assert "non riesco" in ask("Serve andare in aula?", ctx)["text"]

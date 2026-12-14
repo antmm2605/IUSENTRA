@@ -19,3 +19,27 @@ test('Correzioni vocali limitate alla sessione e al lessico consentito',()=>{
   learned.clear()
   assert.equal(proposed('udienxe'),'')
 })
+
+test('La voce prepara il seguito durante la lettura e si ferma dopo una interruzione',async()=>{
+  const text = 'Parola '.repeat(12)+'fine. '+'Testo '.repeat(95)
+  const chunks = [], players = []
+  const ctx = {state:'running',decodeAudioData:data=>data,createBufferSource(){
+    const player = {connect(){},start(){players.push(this)},stop(){this.stopped=true}}
+    return player
+  }}
+  const {readOnServer} = runInNewContext(
+    code.slice(code.indexOf('function speechChunk'),code.indexOf('const checkVoice ='))+
+    '\n;({readOnServer})',{serverAudio:true,audioContext:()=>ctx,status:{},timer:null,
+    setTimeout:()=>0,clearTimeout(){},stop:assert.fail,
+    audioRequest:async s=>{chunks.push(s);return {arrayBuffer:()=>s}}})
+  const signal = new AbortController()
+  await readOnServer(signal.signal,text,assert.fail)
+  assert.equal(players.length,1)
+  assert.equal(chunks.length,2)
+  assert.ok(chunks[0].endsWith('fine.'))
+  assert.ok(chunks.every(s=>s.length<=300))
+  signal.abort()
+  players[0].onended()
+  assert.equal(players.length,1)
+  assert.ok(players[0].stopped)
+})

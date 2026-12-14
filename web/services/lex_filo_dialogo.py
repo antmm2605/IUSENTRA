@@ -14,6 +14,19 @@ _TOPICS = {
     "riepilogo": ("il riepilogo del documento", "riepilogo atto corrente"),
     "fonte": ("il passaggio originale", "qual e la fonte"),
 }
+_MODALITA = re.compile(
+    r"(?:(?:e|ma|quindi|in pratica|allora|scusa|senti|lex|alla fine|dimmi|mi dici) )*"
+    r"(?:(?:devo|dobbiamo|bisogna|occorre|serve) (?:andare|venire|presentarci|presentarmi|comparire|esserci)"
+    r"(?: di persona)?(?: in (?:aula|tribunale|presenza|udienza))?(?: di persona)?"
+    r"(?: (?:o|oppure) (?:bastano |basta |ci sono |depositare |depositiamo )?(?:le )?note(?: scritte)?)?"
+    r"|(?:l udienza |la discussione )?(?:e |sara |si tiene |si terra )?(?:in presenza|da remoto|a distanza|cartolare)"
+    r"(?: o (?:da remoto|in presenza|cartolare|con (?:le )?note(?: scritte)?))?"
+    r"|(?:bastano|sono sufficienti|servono|dobbiamo depositare) (?:le )?note(?: scritte)?"
+    r"|come si (?:svolge|svolgera|tiene) l udienza)(?: per favore)?")
+_SCADENZA_NOTE = re.compile(
+    r"(?:(?:e|ma|quindi|allora|scusa|invece) )*(?:entro quando|fino a quando|per quando|quanti giorni)"
+    r"(?: (?:dobbiamo|devo|abbiamo|possiamo|vanno|si possono|le|per|ho|tempo|depositare|depositarle|"
+    r"depositate|presentare|presentarle|queste|note|scritte|il|deposito|delle|farlo|mandarle)){0,12}")
 _YES = {"si", "esatto", "proprio cosi", "esattamente", "si grazie", "vai", "va bene", "certo", "proprio quello"}
 _NO = {"no", "no grazie", "non proprio", "non e questo", "lascia stare"}
 _RESET = {"azzera", "ripartiamo", "ricomincia", "cambia argomento", "nuova ricerca",
@@ -68,6 +81,13 @@ def dialoga(question, state, opened, turno, giornata):
     from web.services.lex_colloquio_studio import Clarify
 
     q = norm(question)
+    if re.fullmatch(r"(?:(?:ciao|buongiorno|buonasera|salve|lex|senti|scusa) )*(?:mi dai una mano|mi aiuti|puoi aiutarmi|mi puoi aiutare)(?: per favore)?", q):
+        greeting = q.split()[0].capitalize() if q.split()[0] in {"ciao", "buongiorno", "buonasera", "salve"} else "Certo"
+        focus = "Riprendiamo dall’atto aperto?" if state.get("atto") else "Parliamo di una pratica o degli impegni dello studio?"
+        after = dict(state, offer="ripresa_atto") if state.get("atto") else state
+        return f"{greeting}, avvocato. {focus}", "", after
+    if q in {"una singola pratica grazie", "una pratica grazie", "una pratica in particolare", "di una pratica"}:
+        return turno("una singola pratica", {}, opened)
     if q in _RESET:
         return turno(question, {}, opened)
     if _ACTION.search(q) and not re.match(r"^(?:leggi|analizza|esamina) .+ (?:pdf|p7m)$", q):
@@ -99,6 +119,15 @@ def dialoga(question, state, opened, turno, giornata):
         return text, source, after
     if not state.get("atto") or not book:
         return turno(question, state, opened)
+    if state.get("offer") == "termine_note":
+        if q in _YES:
+            return _read("termini", book)
+        if q in _NO:
+            return "Va bene. Restiamo sullo stesso documento.", "", book
+    if _MODALITA.fullmatch(q):
+        return leggi_atto(question, "modalita udienza", book, "")
+    if _SCADENZA_NOTE.fullmatch(q):
+        return _read("termini", book)
     if q in {"me lo ripeti", "ripeti", "non ho sentito", "puoi ripetere", "puoi ripeterlo", "come dicevi"}:
         previous = book.get("tema_atto")
         return _read(previous if previous in _TOPICS else "riepilogo", book)
@@ -121,6 +150,8 @@ def dialoga(question, state, opened, turno, giornata):
         return _read(topic, book)
     if q in {"non ho capito", "puoi spiegarti meglio", "me lo spieghi meglio", "in parole semplici",
              "in pratica", "cosa significa in concreto", "fammi capire meglio"}:
+        if book.get("tema_atto") == "udienza":
+            return leggi_atto(question, "modalita udienza semplice", book, "")
         return _read("riepilogo", book)
     if re.fullmatch(r"(?:quindi |allora )?(?:cosa |che cosa )?(?:ha chiesto|chiedeva) (?:la parte|la controparte) e (?:invece )?(?:cosa |che cosa )?ha (?:deciso|disposto) il giudice", q):
         return _read("riepilogo", book)

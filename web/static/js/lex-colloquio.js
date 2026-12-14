@@ -325,40 +325,58 @@ function voceGiuridica(text) {
     .replace(/\s+/g,' ').trim()
 }
 
-async function readOnServer(signal, remaining = voceGiuridica(reply.textContent), done, onPlaying = ()=>{}) {
+function speechChunk(remaining, first) {
+  const characters = [...remaining]
+  let end = Math.min(characters.length,300)
+  if (first && characters.length > 155) {
+    // Avvia la voce alla prima pausa naturale, senza spezzare numeri o sigle.
+    const pause = characters.findIndex((c,i)=>i>=60 && i<180 && '.?!;'.includes(c) && characters[i+1]===' ')
+    if (pause >= 0) end = pause+1
+  }
+  if (characters.length > end && end===300) {
+    const boundary = characters.slice(0,end).lastIndexOf(' ')
+    if (boundary > 150) end = boundary
+  }
+  return [characters.slice(0,end).join(''),characters.slice(end).join('').trim()]
+}
+
+async function prepareSpeech(ctx,remaining,signal,first) {
+  const [text,rest] = speechChunk(remaining,first)
+  const response = await audioRequest(text,'text/plain',signal)
+  const audio = await ctx.decodeAudioData(await response.arrayBuffer())
+  return {audio,rest}
+}
+
+async function readOnServer(signal, remaining = voceGiuridica(reply.textContent), done, onPlaying = ()=>{}, prepared=null) {
   if (!serverAudio) return stop('Voce italiana locale non disponibile. Leggi la risposta.')
   try {
     const ctx = audioContext()
     clearTimeout(timer)
     timer = setTimeout(()=>stop('Lettura interrotta. Tocca Ascolta risposta per riprovare.'),90000)
-    const characters = [...remaining]
-    let end = Math.min(characters.length,300)
-    if (characters.length > end) {
-      const boundary = characters.slice(0,end).lastIndexOf(' ')
-      if (boundary > 150) end = boundary
-    }
-    const text = characters.slice(0,end).join('')
-    const rest = characters.slice(end).join('').trim()
     status.textContent = 'Preparo la voce…'
-    const response = await audioRequest(text,'text/plain',signal)
-    const audio = await ctx.decodeAudioData(await response.arrayBuffer())
+    const {audio,rest} = await (prepared || prepareSpeech(ctx,remaining,signal,true))
     if (signal.aborted) return
     if (ctx.state !== 'running') return stop('Tocca Avvia voce per riattivare l’audio.')
     const player = ctx.createBufferSource()
     player.buffer = audio
     player.connect(ctx.destination)
+    let next = null
     const cancel = ()=>player.stop()
     signal.addEventListener('abort',cancel,{once:true})
     player.onended = ()=>{
       signal.removeEventListener('abort',cancel)
       onPlaying(false)
       if (signal.aborted) return
-      if (rest) void readOnServer(signal,rest,done,onPlaying)
+      if (rest) void readOnServer(signal,rest,done,onPlaying,next)
       else void done()
     }
     status.textContent = 'Lex sta parlando…'
     player.start()
     onPlaying(true)
+    if (rest && !signal.aborted) {
+      // Una sola porzione in anticipo, annullata con la risposta in corso.
+      next = prepareSpeech(ctx,rest,signal,false).catch(()=>null)
+    }
   } catch {
     if (!signal.aborted) stop('Lettura vocale non disponibile. Puoi leggere la risposta.')
   }

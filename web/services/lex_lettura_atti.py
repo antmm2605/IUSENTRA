@@ -449,6 +449,27 @@ def _invito_orario(order):
     return match[1].replace(".", ":").zfill(5) if match else ""
 
 
+def _modalita_udienza(body, simple):
+    passo = passaggio(body, "udienza")
+    if not passo:
+        return "Da questo atto non riesco a stabilire come si svolge l’udienza. Controlliamo l’ultimo provvedimento?"
+    # Non dedurre la sostituzione da una mera facoltà o da un termine per note.
+    match = re.search(
+        r"\bdispone (?:che )?(?:l[’']|la )udienza (?:già fissata )?(?:sia|venga|è) sostituita "
+        r"(?:dal|con il|mediante il) deposito (?:di |delle )?note scritte\b", passo, re.I)
+    clause = passo.split(";", 1)[0]
+    if (match and match.end() <= len(clause)
+            and not re.search(r"\b(?:salvo|condizion\w*|qualora|se|ove|in presenza)\b", clause, re.I)
+            and not re.search(r"\b(?:revoca|rettifica|annulla|in presenza|comparizione personale)\b", dispositivo(body), re.I)):
+        if simple:
+            return ("Per quella specifica udienza il giudice prevede il deposito delle note al posto della comparizione. "
+                    "Il termine va verificato separatamente.")
+        return ("Il giudice ha sostituito l’udienza già fissata con il deposito di note scritte. "
+                "Vuole che controlli anche il termine?" if "già fissata" in match[0].lower() else
+                "Il giudice ha sostituito l’udienza con il deposito di note scritte. Vuole che controlli anche il termine?")
+    return "Per la modalità dell’udienza posso riportarle questo passaggio del dispositivo: «" + passo + "»."
+
+
 def leggi_atto(question, q, state, opened):
     if not db.allowed("fascicoli.leggi"):
         raise PermissionError
@@ -532,6 +553,12 @@ def leggi_atto(question, q, state, opened):
     tema = tema_domanda(q)
     if previous and state.get("impronta") != digest:
         return "Il testo è cambiato. Selezioni di nuovo il documento.", "", {}
+    if previous and q in {"modalita udienza", "modalita udienza semplice"}:
+        answer = _modalita_udienza(body, q.endswith("semplice"))
+        after["tema_atto"] = "udienza"
+        if answer.endswith("anche il termine?"):
+            after["offer"] = "termine_note"
+        return intro + answer, source, after
     if previous and q == "riepilogo atto corrente":
         parts = []
         seen = set()

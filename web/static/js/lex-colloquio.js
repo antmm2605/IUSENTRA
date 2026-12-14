@@ -175,7 +175,7 @@ let echoVerified = false
 async function capture(signal, overlap) {
   let stream, source, tap, finished = false
   const frames = []
-  let listening = !overlap, captured = 0, recent = [], consecutive = 0, sawPlayback = false
+  let listening = !overlap, waiting = 0, recent = [], consecutive = 0, sawPlayback = false
   function ready() {
     listening = true
     if (!finished && !signal.aborted) {
@@ -249,13 +249,24 @@ async function capture(signal, overlap) {
         }
         return
       }
+      // Ogni blocco dura 40 ms. Il silenzio iniziale non consuma il
+      // limite audio. Conserva l'attacco anche per risposte come “sì”.
+      if (voiced < 3) {
+        if (++waiting > 350 && (!voiced || waiting > 360)) return stop('Non ho sentito la domanda. Riprova.')
+        if (frames.length >= 10) frames.shift()
+        if (energy > 0.000144) { voiced++; quiet=0 }
+        else if (++quiet >= 3) voiced = 0
+        frames.push(data)
+        return
+      }
       frames.push(data)
-      captured++
       if (energy > 0.000144) { voiced++; quiet=0 } else quiet++
-      if (voiced >= 3 && quiet >= 23) void submit()
-      else if (captured >= 350) {
-        if (voiced >= 3) void submit()
-        else stop('Non ho sentito la domanda. Riprova.')
+      // Una domanda articolata può contenere una pausa prima di RG e anno.
+      const endPause = voiced >= 35 ? 32 : 23
+      if (quiet >= endPause || frames.length >= 350) {
+        // Lascia 200 ms di coda senza mandare tutto il silenzio al server.
+        frames.length -= Math.max(0, quiet - 5)
+        void submit()
       }
     }
     source.connect(tap)

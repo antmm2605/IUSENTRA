@@ -455,6 +455,8 @@ function waitingForAnswer(raw, spoken, signal) {
   const cancel = ()=>wait.abort()
   signal.addEventListener('abort',cancel,{once:true})
   const message = /\b(?:articolo|art|norma|codice)\b/i.test(raw) ? 'Un attimo, controllo il riferimento normativo.'
+    : /\b(?:giudice|dispositivo|ordinanza|verbale|provvedimento|documento|sentenza|decreto)\b/i.test(raw) ? 'Un momento, controllo il passaggio nell’atto.'
+    : /\b(?:termine|termini|scadenze|scadenza|deposito)\b/i.test(raw) ? 'Mi dia un momento per controllare le date.'
     : /\b(?:fascicolo|pratica|causa|rg)\b/i.test(raw) ? 'Un attimo, avvocato, consulto la pratica.'
     : /\b(?:udienze?|udienza|agenda|appuntamenti|riunioni)\b/i.test(raw) ? 'Un momento, controllo l’agenda.'
     : /\bpec\b/i.test(raw) ? 'Un attimo, verifico la posta certificata.'

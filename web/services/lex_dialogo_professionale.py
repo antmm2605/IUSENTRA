@@ -110,6 +110,11 @@ def _seguito_atto(q):
 
 
 def colloquio(question, state, opened):
+    from web.services.lex_filo_dialogo import dialoga
+    return dialoga(question, state, opened, _colloquio, giornata)
+
+
+def _colloquio(question, state, opened):
     from hashlib import sha256
 
     q = norm(question)

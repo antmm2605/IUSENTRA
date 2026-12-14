@@ -1,0 +1,144 @@
+"""Memoria breve nel contesto firmato. Le risposte rileggono sempre la fonte."""
+import re
+
+from web.services.lex_colloquio_studio import norm, rg
+from web.services.lex_lettura_atti import leggi_atto
+
+
+_TOPICS = {
+    "domande": ("la richiesta della parte", "cosa ha chiesto la parte"),
+    "decisione": ("la decisione del giudice", "cosa ha deciso il giudice"),
+    "termini": ("il termine per il deposito", "quale termine ha assegnato il giudice"),
+    "udienza": ("la data dell’udienza", "udienza"),
+    "confronto": ("la differenza fra richiesta e decisione", "confronta quanto chiesto e quanto deciso dal giudice"),
+    "riepilogo": ("il riepilogo del documento", "riepilogo atto corrente"),
+    "fonte": ("il passaggio originale", "qual e la fonte"),
+}
+_YES = {"si", "esatto", "proprio cosi", "esattamente", "si grazie", "vai", "va bene", "certo", "proprio quello"}
+_NO = {"no", "no grazie", "non proprio", "non e questo", "lascia stare"}
+_RESET = {"azzera", "ripartiamo", "ricomincia", "cambia argomento", "nuova ricerca",
+          "arrivederci", "a presto", "buon lavoro", "grazie arrivederci"}
+_BACK = re.compile(r"^(?:torniamo|torna|ritorniamo|riprendiamo|riprendi)(?: a prima| da dove eravamo rimasti|"
+                   r" il discorso| (?:al|il|dal) (?:documento|verbale|provvedimento)(?: di prima)?| all atto)(?: |$)")
+_DAY = re.compile(r"(?:(?:e|invece|poi|no|allora|scusa|intendevo|per|passiamo a|guarda|controlla|"
+                  r"cosa abbiamo|cosa c e|che impegni ho|come sono messo|come siamo messi|"
+                  r"che cosa abbiamo|fammi il punto|mi fai il punto|in agenda|l agenda di) )*"
+                  r"(oggi|domani|questa settimana|la prossima settimana|settimana prossima)"
+                  r"(?: in agenda| invece| come siamo messi| che impegni ho| cosa abbiamo)?")
+_ACTION = re.compile(r"\b(?:invia|manda|cancella|crea|sposta|modifica|elimina|segna|deposita|scrivi|"
+                     r"firma|notifica|aggiungi|redigi|inoltra|salva|prepara)\b")
+
+
+def _bookmark(state):
+    if state.get("atto") and not state.get("disputed"):
+        return {k: state[k] for k in ("case", "atto", "impronta", "tema_atto") if k in state}
+    return state.get("sospeso")
+
+
+def _proposta(q, topic):
+    """Il modello locale può suggerire solo una domanda, mai fornire i dati."""
+    from urllib.parse import urlsplit
+    from lex.providers.ollama_runtime import resolved_ollama_runtime
+    from lex.providers.ollama_provider import _call_ollama
+
+    runtime = resolved_ollama_runtime()
+    url = runtime["api_base_url"]
+    parsed = urlsplit(url)
+    if parsed.hostname not in {"localhost", "127.0.0.1", "::1", "ollama"} or parsed.scheme not in {"http", "https"}:
+        return ""
+    payload = {
+        "model": runtime["chat_model"], "think": False,
+        "options": {"temperature": 0, "num_predict": 8},
+        "messages": [
+            {"role": "system", "content": "Classifica solo l'intenzione sul documento aperto. "
+             "Restituisci una sola etichetta tra " + ", ".join(_TOPICS) +
+             ", altro. domande = istanze delle parti. Se incerto, altro. Tema precedente: " + topic},
+            {"role": "user", "content": q},
+        ],
+    }
+    return str(_call_ollama(payload, url, timeout=3)).strip().lower()
+
+
+def _read(topic, book):
+    command = _TOPICS[topic][1]
+    return leggi_atto(command, command, book, "")
+
+
+def dialoga(question, state, opened, turno, giornata):
+    from web.services.lex_colloquio_studio import Clarify
+
+    q = norm(question)
+    if q in _RESET:
+        return turno(question, {}, opened)
+    if _ACTION.search(q) and not re.match(r"^(?:leggi|analizza|esamina) .+ (?:pdf|p7m)$", q):
+        return "Posso consultare i dati, ma non eseguire operazioni. Non ho modificato nulla.", "", state
+    if rg(question):
+        return turno(question, state, opened)
+    book = _bookmark(state)
+    pending = state.get("proposta_atto")
+    if pending and book and q in _YES:
+        return _read(pending, book)
+    state = {k: v for k, v in state.items() if k != "proposta_atto"}
+    if pending and q in _NO:
+        return "D’accordo. Quale punto vuole approfondire?", "", state
+    back = _BACK.match(q)
+    if back:
+        if not book:
+            return "Da quale documento riprendiamo?", "", state
+        rest = q[back.end():].strip()
+        if not rest:
+            previous = book.get("tema_atto")
+            return _read(previous if previous in _TOPICS else "riepilogo", book)
+        return turno(rest, book, "")
+    day = _DAY.fullmatch(q)
+    if day and not state.get("disputed") and (state.get("agenda_turno") or re.search(r"\b(?:agenda|impegni|abbiamo|messo|messi|punto)\b", q)):
+        text, source, after = giornata(day[1].removeprefix("la ").replace("prossima settimana", "settimana prossima"))
+        after = dict(after, agenda_turno=True)
+        if book:
+            after["sospeso"] = book
+        return text, source, after
+    if not state.get("atto") or not book:
+        return turno(question, state, opened)
+    if q in {"me lo ripeti", "ripeti", "non ho sentito", "puoi ripetere", "puoi ripeterlo", "come dicevi"}:
+        previous = book.get("tema_atto")
+        return _read(previous if previous in _TOPICS else "riepilogo", book)
+    if q in {"ciao", "buongiorno", "buonasera", "salve", "buongiorno lex", "ciao lex"}:
+        return q.split()[0].capitalize() + ", avvocato. Riprendiamo dal documento di prima?", "", dict(book, offer="ripresa_atto")
+    if state.get("offer") == "ripresa_atto":
+        if q in _NO:
+            return "Va bene. Da dove partiamo?", "", {}
+        if q in _YES:
+            return _read("riepilogo", book)
+        state = book
+    change = re.fullmatch(
+        r"(?:(?:no|aspetta|scusa) )?(?:non |lascia perdere )"
+        r"(?:il termine|il deposito|la scadenza|l udienza|la decisione|le richieste|la richiesta) "
+        r"(?:(?:ma|volevo|intendevo|mi interessa|parlavo di) )*"
+        r"(il termine|il deposito|la scadenza|l udienza|la decisione|le richieste|la richiesta)", q)
+    if change:
+        topic = {"l udienza": "udienza", "la decisione": "decisione",
+                 "le richieste": "domande", "la richiesta": "domande"}.get(change[1], "termini")
+        return _read(topic, book)
+    if q in {"non ho capito", "puoi spiegarti meglio", "me lo spieghi meglio", "in parole semplici",
+             "in pratica", "cosa significa in concreto", "fammi capire meglio"}:
+        return _read("riepilogo", book)
+    if re.fullmatch(r"(?:quindi |allora )?(?:cosa |che cosa )?(?:ha chiesto|chiedeva) (?:la parte|la controparte) e (?:invece )?(?:cosa |che cosa )?ha (?:deciso|disposto) il giudice", q):
+        return _read("riepilogo", book)
+    try:
+        return turno(question, state, opened)
+    except Clarify as exc:
+        if exc.repair != "topic" or not 4 <= len(q.split()) <= 36 or len(q) > 220:
+            raise
+        if re.search(r"\b(?:cliente|causa|pratica|fascicolo|altro|altra|rg|studio|agenda|pec|\d+)\b", q):
+            raise
+        from web.services import lex_colloquio_fonti as db
+        if not db.allowed("fascicoli.leggi") or not db.case_by_id(book["case"]):
+            raise PermissionError from None
+        try:
+            suggestion = _proposta(q, book.get("tema_atto", ""))
+        except Exception:
+            suggestion = ""
+        if suggestion not in _TOPICS or suggestion == state.get("ultima_proposta"):
+            raise
+        return ("Vuole che controlli " + _TOPICS[suggestion][0] + "?", "",
+                dict(book, proposta_atto=suggestion, ultima_proposta=suggestion))

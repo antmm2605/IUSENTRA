@@ -480,3 +480,54 @@ def test_seguito_non_assorbe_altra_pratica_o_azione():
     from web.services.lex_dialogo_professionale import _seguito_atto
     for q in ("firma il deposito", "e l udienza del cliente alfa", "riepilogo rg 11 2030", "invia la decisione"):
         assert not _seguito_atto(q)
+
+
+def test_interruzione_agenda_ripresa_e_revoca(colloquio_atti, monkeypatch):
+    from web.services import lex_dialogo_professionale as lex
+    ask, current, _, access = colloquio_atti
+    monkeypatch.setattr(lex, "giornata", lambda day: ("Agenda di " + day, "Agenda", {}))
+    ctx = ask("Leggi documento due")["context"]
+    ctx = ask("E il giudice?", ctx)["context"]
+    for q, expected in (("Come siamo messi domani?", "domani"), ("E oggi invece?", "oggi")):
+        result = ask(q, ctx)
+        assert expected in result["text"] and "dieci" not in result["text"]
+        ctx = result["context"]
+    result = ask("Torniamo a prima", ctx)
+    assert "dieci" in result["text"] and current.nome_portale in result["source"]
+    assert "trenta" in ask("Torniamo al documento, e la controparte?", ctx)["text"]
+    access["fascicolo"] = False
+    assert "permessi" in ask("Riprendiamo da dove eravamo rimasti", ctx)["text"]
+
+
+def test_correzione_contrasto_ripetizione_e_fonte(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    ctx = ask("Leggi documento due")["context"]
+    ctx = ask("Buongiorno Lex", ctx)["context"]
+    result = ask("Sì grazie", ctx)
+    assert "trenta" in result["text"] and "dieci" in result["text"]
+    result = ask("No, non l’udienza, intendevo il deposito", result["context"])
+    assert "dieci" in result["text"] and "trenta" not in result["text"]
+    assert "dieci" in ask("Non ho sentito", result["context"])["text"]
+    current.body += " Nuova versione."
+    assert "cambiato" in ask("Me lo ripeti?", result["context"])["text"]
+
+
+def test_modello_suggerisce_soltanto_e_chiede_conferma(colloquio_atti, monkeypatch):
+    from web.services import lex_filo_dialogo as filo
+    ask, _, _, _ = colloquio_atti
+    ctx = ask("Leggi documento due")["context"]
+    phrase = "Mi sfugge il margine che abbiamo per muoverci"
+    monkeypatch.setattr(filo, "_proposta", lambda *args: "termini")
+    prompt = ask(phrase, ctx)
+    assert "termine" in prompt["text"] and "dieci" not in prompt["text"]
+    assert "dieci" in ask("Esatto", prompt["context"])["text"]
+    assert "dieci" not in ask("No", prompt["context"])["text"]
+    monkeypatch.setattr(filo, "_proposta", lambda *args: "Scade venerdì")
+    assert "venerdì" not in ask(phrase, ctx)["text"]
+
+    def offline(*args):
+        raise TimeoutError
+
+    monkeypatch.setattr(filo, "_proposta", offline)
+    result = ask(phrase, ctx)
+    assert "dieci" in ask("Il termine", result["context"])["text"]

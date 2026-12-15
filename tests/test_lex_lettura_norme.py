@@ -730,3 +730,43 @@ def test_elenco_non_assorbe_un_riferimento_esplicito(colloquio_atti, monkeypatch
     monkeypatch.setattr(dialogo, "resolve", lambda q, *_: (q, "Altra ricerca", {}))
     other = ask("Quali documenti ci sono nel fascicolo RG 98765/2090?", start["context"])
     assert other["source"] == "Altra ricerca"
+
+
+@pytest.mark.parametrize("choice", [
+    "La seconda, per favore", "Scelgo la seconda", "Quella con RG 502/2092",
+    "La numero due, grazie", "Direi la seconda, se possibile", "revoca",
+])
+def test_scelta_tra_pratiche_omonime(colloquio_atti, monkeypatch, choice):
+    from types import SimpleNamespace
+    from web.services import lex_colloquio_fonti as db
+
+    ask, _, _, access = colloquio_atti
+    cases = {
+        str(i): SimpleNamespace(
+            id=str(i), titolo="Collaudo Alfa", numero_rg=f"50{i}/2092", anno_rg=2092,
+            nome_cliente="Alfa", controparte="", numero=str(i), tribunale="Ufficio di prova",
+            stato=SimpleNamespace(value="ATTIVO"), oggetto=f"oggetto{i}", giudice="",
+            depositi_pct=[], attivita=[],
+        ) for i in (1, 2)
+    }
+    monkeypatch.setattr(db.helpers, "get_fascicoli", lambda: cases)
+    monkeypatch.setattr(db, "cases", lambda *_: list(cases.values()))
+    monkeypatch.setattr(db, "fascicolo_accessibile", lambda key, **_: key in cases and access["fascicolo"])
+    listing = ask("Fascicolo Alfa", opened="")
+    assert "501/2092" in listing["text"] and "502/2092" in listing["text"]
+    assert "oggetto" not in listing["text"]
+    if choice == "revoca":
+        access["fascicolo"] = False
+        denied = ask("La seconda, per favore", listing["context"], opened="")
+        assert "permessi" in denied["text"] and not denied["source"] and not denied["context"]
+    else:
+        selected = ask(choice, listing["context"], opened="")
+        assert "oggetto2" in selected["text"] and "oggetto1" not in selected["text"]
+
+
+def test_scelta_cortese_fra_documenti(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    listing = ask("Ultimi documenti")
+    for question in ("Il secondo grazie", "Leggi il documento due per cortesia", "Il numero due, per favore"):
+        result = ask(question, listing["context"])
+        assert current.nome_portale in result["source"]

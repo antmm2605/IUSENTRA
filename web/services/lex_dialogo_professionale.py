@@ -227,15 +227,22 @@ def _turno(question, state, opened):
              "e per le note", "quando dobbiamo depositare", "quando devo depositare"} or (
             state.get("atto") and re.search(r"\b(?:tassativ\w*|perentori\w*|entro le ore)\b", q)):
         q = "quale termine ha assegnato il giudice"
-    ordinal = re.fullmatch(r"(?:(?:leggi|apri|scelgo|intendo|no|quello|quella) )?(?:(?:il|la) )?(prim[oa]|second[oa]|terz[oa]|[123])", q)
-    if state.get("opzioni_atto") and not ordinal:
+    # Solo una scelta completa fra le opzioni mostrate. Non troncare una nuova ricerca.
+    selection = ""
+    if state.get("opzioni_atto") or state.get("choices"):
+        phrase = re.sub(r" (?:per favore|per cortesia|grazie|se possibile)$", "", q)
         ordinal = re.fullmatch(
-            r"(?:leggi|apri|scelgo|intendo) (?:il |l )?(?:documento|atto|file) "
-            r"(?:numero )?(uno|due|tre|[123])", q)
-    if ordinal and state.get("opzioni_atto"):
+            r"(?:(?:leggi|apri|scelgo|intendo|no|quello|quella|direi) )?"
+            r"(?:(?:il|la) )?(?:numero )?(prim[oa]|second[oa]|terz[oa]|uno|due|tre|[123])", phrase)
+        if state.get("opzioni_atto") and not ordinal:
+            ordinal = re.fullmatch(
+                r"(?:leggi|apri|scelgo|intendo) (?:il |l )?(?:documento|atto|file) "
+                r"(?:numero )?(uno|due|tre|[123])", phrase)
+        if ordinal:
+            selection = {"uno": "1", "due": "2", "tre": "3"}.get(ordinal[1], ordinal[1])
+    if selection and state.get("opzioni_atto"):
         from web.services.lex_lettura_atti import leggi_atto, documenti
-        token = {"uno": "1", "due": "2", "tre": "3"}.get(ordinal[1], ordinal[1])
-        index = int(token)-1 if token.isdigit() else "pst".index(token[0])
+        index = int(selection)-1 if selection.isdigit() else "pst".index(selection[0])
         if index >= len(state["opzioni_atto"]):
             raise Clarify("Mi indichi uno dei numeri appena elencati.")
         item = db.case_by_id(state["case"])
@@ -248,8 +255,8 @@ def _turno(question, state, opened):
         topic = state.get("richiesta_atto", "")
         question = q = f"leggi documento {position} {topic}".strip()
         return leggi_atto(question, q, state, opened)
-    if ordinal and state.get("choices"):
-        q = ordinal[1]
+    if selection and state.get("choices"):
+        q = selection
     if q in {"confronta", "confrontali", "qual e la differenza", "mettili a confronto"} and state.get("atto"):
         q = "confronta quanto chiesto e quanto deciso dal giudice"
     if re.search(r"\b(?:giudice|tribunale|corte)\b", q) and re.search(

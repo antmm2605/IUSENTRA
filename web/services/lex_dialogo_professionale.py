@@ -217,6 +217,15 @@ def _colloquio(question, state, opened):
 
 def _turno(question, state, opened):
     q = norm(question)
+    if state.get("atto_non_trovato") and not rg(question):
+        from web.services.lex_lettura_atti import nome_richiesto, tema_domanda
+
+        if (not nome_richiesto(question)
+                and not re.search(r"\b(?:documento|atto|file) (?:numero )?(?:\d+|uno|due|tre|quattro|cinque|sei|sette|otto|nove|dieci)\b", q)
+                and not re.search(r"\b(?:agenda|studio|pec|scadenze|prossima udienza)\b", q)
+                and (tema_domanda(q) or re.search(r"\b(?:fonte|quando|giudice|parte|orario|depositare)\b", q))):
+            return ("Mi manca il documento da controllare. Mi dica «documenti» per vedere "
+                    "l’elenco o mi indichi il nome esatto.", "", state)
     q = re.sub(r"^(?:(?:senti|allora|scusa|per favore|gentilmente|lex|no intendevo|volevo dire|"
                r"mi riferivo a|no mi riferivo a|mi puoi dire|mi sai dire|puoi dirmi|mi aiuti a) )+", "", q)
     if re.fullmatch(r"(?:fare il punto|facciamo il punto|mi fai il punto|fammi il punto)(?: della situazione)?", q):
@@ -362,7 +371,7 @@ def _turno(question, state, opened):
             # Una nuova selezione non riuscita non conferma il documento precedente.
             if exc.repair:
                 raise
-            return prefix + str(exc), "", {}
+            return prefix + str(exc), "", {"atto_non_trovato": True}
         return prefix + text, source, after
     if re.search(r"\b(?:articolo|art) \d+", q):
         from web.services.lex_lettura_norme import leggi

@@ -613,13 +613,45 @@ def leggi_atto(question, q, state, opened):
                         source, after)
             if tema == "confronto":
                 intro += "Questo passaggio riguarda il rinvio. Non lo uso per ricostruire la richiesta di parte. "
+            plain = norm(question)
+            if q in _DOMANDA_FONTE and re.search(r"\b(?:sicuro|sicura|confermi)\b", plain):
+                after["tema_atto"] = state.get("tema_atto", "udienza")
+                past = " La data è già trascorsa." if _avviso_data(group) else ""
+                return ("Ho ricontrollato l’elenco dei procedimenti. Il nostro RG compare in un solo "
+                        f"gruppo, quello con questa indicazione «{group}»." + past, source, after)
+            explain = q in {"riepilogo atto corrente", "modalita udienza semplice"}
+            if explain or (tema == "udienza" and state.get("tema_atto") == "udienza"
+                           and re.search(r"\b(?:presenza|note scritte|modalita)\b", plain)):
+                after["tema_atto"] = "udienza"
+                notice = _avviso_data(group)
+                in_person = "in presenza" in group.lower()
+                if in_person:
+                    if explain:
+                        summary = ("L’atto divide le cause in gruppi. Il nostro è quello in presenza. "
+                                   "Il passaggio sulle note scritte non appartiene a questo gruppo."
+                                   if "note scritte" in body.lower() else
+                                   "L’atto divide le cause in gruppi. Il nostro è quello in presenza.")
+                    else:
+                        summary = ("Era prevista la presenza in aula." if notice else
+                                   "Il provvedimento indica la presenza in aula.")
+                else:
+                    summary = ("Il giudice ha indicato le note scritte per il nostro gruppo. "
+                               "La data del rinvio e il termine per depositare sono indicati separatamente."
+                               if explain else
+                               "Per la nostra causa il giudice sostituisce l’udienza con il deposito di note scritte.")
+                if notice and (explain or not in_person):
+                    summary += " Si tratta di un rinvio passato."
+                return summary, source, after
             if q in _DOMANDA_FONTE:
-                intro += f"Nel documento «{name}», subito dopo l’elenco che comprende il nostro RG, leggo "
+                intro = f"Nel documento «{name}», subito dopo l’elenco che comprende il nostro RG, leggo "
             else:
-                intro += _avviso_data(group)
                 if tema == "termini" and "note scritte" not in group.lower():
                     intro += ("Il termine per le note non compare nel nostro gruppo. "
                               "Non estendo alla pratica le indicazioni di un altro gruppo. ")
+                    if _avviso_data(group):
+                        intro += "La data del rinvio è già trascorsa. "
+                else:
+                    intro += _avviso_data(group)
                 intro += "Per il nostro RG leggo "
             if q in _DOMANDA_FONTE:
                 tema = state.get("tema_atto")

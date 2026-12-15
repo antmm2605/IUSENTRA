@@ -290,6 +290,11 @@ def test_scheda_saluto_e_rettifica_rispettano_il_nome(colloquio_atti, filename):
     assert not missing["source"] and "Non trovo" in missing["text"]
     followup = ask("E il termine?", missing["context"], opened="")
     assert other.nome_portale not in followup["source"] and "venti giorni" not in followup["text"]
+    still_open = ask("E il termine?", missing["context"])
+    assert not still_open["source"] and "venti giorni" not in still_open["text"]
+    assert "documento" in still_open["text"].lower()
+    retry = ask("Leggi documento uno", still_open["context"])
+    assert other.nome_portale in retry["source"]
 
 
 def test_scheda_formula_finale_non_tronca_il_nome():
@@ -326,6 +331,24 @@ def test_scheda_rinvio_cumulativo_non_importa_il_termine_altrui(colloquio_atti):
     source = ask("Dove lo leggi?", notes["context"])
     assert current.nome_portale in source["source"] and "03.02.2002" in source["text"]
     assert "05.03.2002" not in source["text"]
+
+
+def test_scheda_rinvio_cumulativo_spiega_e_motiva_senza_ripetere(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    _rinvio_di_prova(current, 1)
+    state = ask("Leggi documento due")["context"]
+    replies = []
+    for q in ("Quando si torna in aula?", "Quindi in presenza o con le note scritte?",
+              "E il termine?", "Sei sicuro?", "Dove lo leggi?", "Non ho capito"):
+        answer = ask(q, state)
+        assert current.nome_portale in answer["source"]
+        assert "05.03.2002" not in answer["text"]
+        replies.append(answer["text"])
+        state = answer["context"]
+    assert len(set(replies)) == len(replies)
+    assert "presenza" in replies[1] and "altro gruppo" in replies[2]
+    assert "elenco" in replies[3] and current.nome_portale in replies[4]
+    assert "presenza" in replies[5] and "«" not in replies[5]
 
 
 def test_scheda_rinvio_cumulativo_distingue_udienza_e_termine(colloquio_atti):

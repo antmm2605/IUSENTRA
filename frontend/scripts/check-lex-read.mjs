@@ -87,6 +87,18 @@ try {
       await page.locator('input').fill('Qual è lo stato della pratica che sto consultando?')
       await page.getByRole('button', {name:'Chiedi',exact:true}).click()
       await page.getByText(/Posso solo leggere/).waitFor()
+      await page.locator('.iu-ruolo-scheda__piede').evaluate(el=>{
+        el.className='iu-ag-focus__actions'
+        el.querySelector('a').href='/fascicoli/seconda-scheda?tab=atti'
+      })
+      for (const [path,expected] of [['/agenda','seconda-scheda'],['/','']]) {
+        await page.evaluate(url=>history.replaceState(null,'',url),path)
+        const reply = page.waitForResponse('**/api/dashboard/lex-colloquio')
+        await page.locator('input').fill('Quali documenti ci sono nella pratica che sto consultando?')
+        await page.getByRole('button', {name:'Chiedi',exact:true}).click()
+        assert.equal((await reply).request().postDataJSON().opened,expected)
+        await page.getByText(/Posso solo leggere/).waitFor()
+      }
     }
     const outsideScope = portal ? ['Quali fascicoli ho oggi?'] : [
       'Qual è la prossima udienza?', 'Che udienze ho lunedì?', 'Che udienze ho il 18 gennaio?',

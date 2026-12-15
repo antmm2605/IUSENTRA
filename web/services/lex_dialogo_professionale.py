@@ -2,6 +2,7 @@
 from datetime import datetime, timedelta
 import re
 
+from lex.consultazione_pratica import area_pratica
 from web.services import lex_colloquio_fonti as db
 from web.services.lex_colloquio_studio import (
     Clarify, describe_case, label, norm, resolve, rg, short,
@@ -73,6 +74,42 @@ def storico(kind, state, opened, offset=0):
         after.update(history=kind, offset=offset+3)
         lines.append("Posso proseguire se mi dice continua.")
     return f"Per {label(case)}. " + " ".join(lines), "Fascicolo · " + kind, after
+
+
+def _scheda(area, key):
+    """Rilegge solo la fonte richiesta, dopo il controllo di visibilità a ogni turno."""
+    state = {"case": key}
+    if area in {"documenti", "attivita"}:
+        return storico("documenti" if area == "documenti" else "attività", state, "")
+    if area == "depositi":
+        return resolve("depositi", state, "")
+    case = db.case_by_id(key)
+    if not case:
+        raise PermissionError
+    intro = f"Per {label(case)}. "
+    if area == "telematico":
+        status = short(getattr(case, "sync_status", "")).replace("_", " ").lower()
+        when = db.instant(getattr(case, "last_sync_at", ""))
+        if not when and not status:
+            text = "Non risulta un allineamento telematico registrato."
+        else:
+            text = f"Stato registrato del collegamento telematico: {status or 'non indicato'}."
+            text += f" Ultimo allineamento il {when:%d/%m/%Y}." if when else " Data non indicata."
+        return intro + text, "Fascicolo · allineamento telematico", state
+
+    from web.services.riscontri_processuali_runtime import risultato_materializzato
+
+    conto = risultato_materializzato(case.id, "conto-economico")
+    if not conto or not conto.get("ok") or conto.get("fascicoloId", case.id) != case.id:
+        return intro + "Il conto economico aggiornato non è disponibile. Non posso confermare gli importi.", "", state
+    rows = []
+    for row in conto.get("righe") or []:
+        values = [str(row[k]) for k in ("importoLabel", "stato") if row.get(k)]
+        if row.get("etichetta") and values:
+            rows.append(f"{row['etichetta']}: {', '.join(values)}.")
+    if conto.get("aggiornamentoPendente"):
+        intro += "Le fonti sono in aggiornamento. Le leggo l’ultimo conto disponibile. "
+    return intro + (" ".join(rows) or "Nel conto non trovo voci valorizzate."), "Conto economico", state
 
 
 def _riparti(state, opened):
@@ -299,6 +336,21 @@ def _turno(question, state, opened):
     if q in {"aiuto", "cosa puoi fare", "come puoi aiutarmi"}:
         return ("Posso consultare le pratiche e i dati a cui ha accesso, controllare agenda e PEC "
                 "o cercare un articolo nell’archivio normativo. Da dove partiamo?"), "", state
+    area, screen = area_pratica(q)
+    if area:
+        # "Questa pratica" può riferirsi al dialogo anche a scheda chiusa.
+        # "Che sto consultando" richiede invece una selezione attuale.
+        if screen:
+            key = opened
+            if not key and re.search(r"\b(?:questa pratica|questa causa|questo fascicolo)\b", q):
+                key = state.get("case")
+        else:
+            key = state.get("case") or opened
+        if key:
+            text, source, after = _scheda(area, key)
+            return prefix + text, source, after
+        if screen or area in {"economia", "telematico"}:
+            return prefix + "Quale pratica consultiamo? Mi indica il numero di ruolo e l’anno?", "", {"pending": "fascicoli"}
     if q in {"continua", "avanti", "prosegui"} and state.get("lettura"):
         from web.services.lex_lettura_norme import leggi
         return leggi(state["lettura"][0], state, prefix)

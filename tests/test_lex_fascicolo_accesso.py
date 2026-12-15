@@ -75,3 +75,63 @@ def test_orchestratore_toglie_il_fascicolo_negato_e_lo_dichiara(app, monkeypatch
         assert ammesso["fascicolo_id"] == "F-CONDIVISO" and "_fascicolo_negato" not in ammesso
         g.utente_corrente = _utente("clienti.leggi")
         assert O._con_fascicolo_controllato({"fascicolo_id": "F-ALTRUI"})["fascicolo_id"] == "F-ALTRUI"
+
+
+@pytest.mark.parametrize(("question", "expected"), [
+    ("Quali documenti ci sono nella pratica che sto consultando?", "inventario_documenti"),
+    ("Quali sono le ultime attività della pratica che sto consultando?", "cronologia_fascicolo"),
+    ("Quali depositi risultano per la pratica che sto consultando?", "depositi_registrati"),
+    ("Qual è lo stato telematico della pratica che sto consultando?", "registro_cancelleria"),
+])
+def test_scheda_lex_agenda_lettori_nativi(app, monkeypatch, question, expected):
+    from lex.orchestrator_http import _harness_http_payload
+    from pct.fascicoli import Fascicolo, TipoFascicolo
+
+    case = Fascicolo("id-scheda", "123", "Scheda di prova", TipoFascicolo.CIVILE)
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: {case.id: case})
+    data = {"active_context": {"linked_case_id": case.id}}
+    with app.test_request_context():
+        g.utente_corrente = _utente("fascicoli.leggi")
+        payload = _harness_http_payload(question, attachments=[], data=data)
+        assert payload["question"] == question and payload["query_type"] == expected
+        assert "non " in payload["answer"].lower()
+        g.utente_corrente = _utente()
+        denied = _harness_http_payload(question, attachments=[], data=data)
+        assert "profilo" in denied["answer"] and "lex_unified_chat" not in denied
+
+
+def test_scheda_lex_non_intercetta_altro_riferimento_o_operazione():
+    from lex.consultazione_pratica import area_pratica
+
+    for question in ("E i depositi del fascicolo RG di prova?", "Registra un deposito nella causa aperta",
+                     "Elimina i documenti della pratica aperta", "Che termine ha assegnato il giudice?"):
+        assert area_pratica(question) == ("", False)
+
+
+def test_scheda_brief_lex_agenda_conto_solo_del_caso_visibile(app, monkeypatch):
+    from lex.orchestrator_http import _harness_http_payload
+    from web.services import riscontri_processuali_runtime as runtime
+
+    case = SimpleNamespace(id="scheda-test", titolo="Caso di prova", id_cliente="")
+    data = {"active_context": {"case_id": case.id, "linked_case_id": case.id}, "fascicolo_id": ""}
+    question = "Qual è la situazione economica della pratica che sto consultando?"
+    calls = []
+
+    def summary(key, **kwargs):
+        calls.append(key)
+        return {"ok": True, "righe": [{"etichetta": "Esborsi", "importoLabel": "€ 42,50"}]}
+
+    monkeypatch.setattr("web.helpers.get_fascicoli", lambda: {case.id: case})
+    monkeypatch.setattr("web.services.fascicolo_conto_economico_runtime.conto_economico_con_riscontri", summary)
+    monkeypatch.setattr(runtime, "lettura_materializzata", lambda _: {})
+    with app.test_request_context():
+        g.utente_corrente = _utente("fascicoli.leggi")
+        payload = _harness_http_payload(question, attachments=[], data=data)
+        assert payload["question"] == question
+        assert payload["query_type"] == "conto_economico_fascicolo"
+        assert payload["lex_unified_chat"]["renderer_blocks"][0]["fields"][0]["value"] == "€ 42,50"
+        for extra in ({"fascicolo_id": "altro"}, {"_fascicolo_negato": True},
+                      {"active_context": {"case_id": "non-visibile"}}):
+            rejected = _harness_http_payload(question, attachments=[], data={**data, **extra})
+            assert "lex_unified_chat" not in rejected
+        assert calls == [case.id]

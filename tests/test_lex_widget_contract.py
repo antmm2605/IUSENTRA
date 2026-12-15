@@ -3,6 +3,10 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
+import pytest
+
+from tests.test_lex_lettura_norme import colloquio_atti as colloquio_atti
+
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -179,3 +183,93 @@ def test_widget_status_uses_same_backend_as_chat_on_remote_desktop():
     assert "widget.dataset.statusUrl" in body
     assert "data.modello_attivo" in body
     assert "checkRemoteStatus();" not in body
+
+
+# Scheda Agenda e dialogo rapido. Tutte le fonti sono fixture sintetiche.
+@pytest.mark.parametrize("question", [
+    "Quali documenti ci sono nella pratica che sto consultando?",
+    "Buongiorno, mi fai vedere gli atti della causa aperta?",
+    "Mostrami i documenti del fascicolo che abbiamo qui davanti, per favore",
+])
+def test_scheda_elenco_e_scelta_atto(colloquio_atti, question):
+    ask, _, _, _ = colloquio_atti
+    result = ask(question)
+    assert result["source"] == "Fascicolo · documenti"
+    assert "Numero 2" in result["text"]
+    if question.startswith("Buongiorno"):
+        assert result["text"].startswith("Buongiorno")
+    selected = ask("Il secondo, grazie", result["context"])
+    assert "Ordinanza note scritte" in selected["source"]
+
+
+def test_scheda_attraversa_fonti_e_riverifica_accesso(colloquio_atti, monkeypatch):
+    from web.services import riscontri_processuali_runtime as runtime
+
+    ask, _, _, access = colloquio_atti
+    calls = []
+
+    def panel(key, name):
+        calls.append((key, name))
+        return {"ok": True, "aggiornamentoPendente": True, "righe": [
+            {"etichetta": "Esborsi", "importoLabel": "€ 42,50", "stato": "Documentati"}]}
+
+    monkeypatch.setattr(runtime, "risultato_materializzato", panel)
+    result = ask("Qual è la situazione economica della pratica che sto consultando?")
+    assert result["source"] == "Conto economico"
+    assert all(v in result["text"] for v in ("Esborsi", "42,50", "Documentati", "aggiornamento"))
+    assert calls == [("caso-fittizio", "conto-economico")]
+    for question, source in [
+        ("E le ultime attività?", "Fascicolo · attività"),
+        ("E i depositi?", "Depositi del fascicolo"),
+        ("E lo stato telematico?", "Fascicolo · allineamento telematico"),
+    ]:
+        result = ask(question, result["context"], opened="")
+        assert result["source"] == source
+    assert "non risulta" in result["text"].lower()
+    access["fascicolo"] = False
+    denied = ask("E il conto economico?", result["context"], opened="")
+    assert not denied["context"] and not denied["source"]
+    assert len(calls) == 1
+
+
+@pytest.mark.parametrize(("question", "expected"), [
+    ("Quali sono le ultime attività della pratica che sto consultando?", "Fascicolo · attività"),
+    ("E i depositi?", "Depositi del fascicolo"),
+    ("Qual è lo stato telematico della pratica che sto consultando?", "Fascicolo · allineamento telematico"),
+])
+def test_scheda_fonte_specifica(colloquio_atti, question, expected):
+    ask, _, _, _ = colloquio_atti
+    assert ask(question)["source"] == expected
+
+
+def test_scheda_non_riusa_pratica_precedente_ne_fonte_assente(colloquio_atti, monkeypatch):
+    from web.services import riscontri_processuali_runtime as runtime
+    ask, _, _, _ = colloquio_atti
+    monkeypatch.setattr(runtime, "risultato_materializzato", lambda *_: None)
+    first = ask("Qual è lo stato della causa aperta?")
+    denied = ask("Mostrami gli atti della pratica che sto consultando", first["context"], opened="invisibile")
+    assert not denied["source"] and not denied["context"]
+    assert "Numero 1" not in denied["text"]
+    missing = ask("E la situazione economica?", first["context"])
+    assert "disponibile" in missing["text"] and "€" not in missing["text"]
+    assert not missing["source"]
+    assert "Non ho modificato" in ask("Modifica il conto economico della pratica aperta")["text"]
+    closed = ask("Mostrami gli atti della pratica che sto consultando", first["context"], opened="")
+    assert not closed["source"] and "Quale pratica" in closed["text"]
+    monkeypatch.setattr(runtime, "risultato_materializzato", lambda *_: {
+        "ok": True, "fascicoloId": "altro", "righe": [{"etichetta": "Esborsi", "importoLabel": "€ 99"}]})
+    wrong = ask("E il conto economico?", first["context"])
+    assert not wrong["source"] and "99" not in wrong["text"]
+
+
+def test_scheda_correzione_e_stato_registrato(colloquio_atti):
+    from web.services import lex_colloquio_fonti as fonti
+    ask, _, _, _ = colloquio_atti
+    case = fonti.helpers.get_fascicoli()["caso-fittizio"]
+    case.sync_status = "IN_ATTESA"
+    case.last_sync_at = "2026-02-02T10:00:00"
+    first = ask("Quali documenti ci sono nella pratica che sto consultando?")
+    corrected = ask("No, intendevo lo stato telematico", first["context"], opened="")
+    assert corrected["source"] == "Fascicolo · allineamento telematico"
+    assert "02/02/2026" in corrected["text"] and "in attesa" in corrected["text"]
+    assert "Numero 1" not in corrected["text"]

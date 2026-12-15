@@ -558,7 +558,10 @@ function speakWithInterrupt(signal) {
 function openedCase() {
   const path = location.pathname.match(/^\/fascicoli\/([^/?#]+)/)
   if (path) return path[1]
-  const link = document.querySelector('.iu-ruolo-scheda__piede a[href^="/fascicoli/"]')
+  if (!/^\/agenda(?:\/|$)/.test(location.pathname)) return ''
+  const link = document.querySelector(
+    '.iu-ag-focus__actions a[href^="/fascicoli/"], .iu-ruolo-scheda__piede a[href^="/fascicoli/"]'
+  )
   return link?.getAttribute('href')?.match(/^\/fascicoli\/([^/?#]+)/)?.[1] || ''
 }
 

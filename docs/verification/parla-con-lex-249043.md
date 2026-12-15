@@ -30,6 +30,22 @@ Nessun dato, documento o riferimento dello studio è riportato in questo file.
 - chiave cache dello script Lex allineata alla sua impronta in entrambe le
   shell, dopo la regressione rilevata dallo shard core remoto.
 
+## Seconda verifica locale sulla base facc652
+
+La selezione da sola non bastava. Le domande sulla pratica aperta potevano
+ricevere il quadro generale anche quando indicavano una sezione precisa.
+Con dati sintetici abbiamo provato i percorsi documenti, attività, depositi,
+conto economico e stato telematico nel colloquio rapido e in Lex AI.
+Il colloquio rapido usa il conto già disponibile per il profilo e distingue
+un aggiornamento in corso. Lo stato telematico si riferisce ai riscontri
+registrati. La prova non effettua consultazioni esterne.
+
+Sono passati 172 test Python nei moduli test_lex_lettura_norme,
+test_lex_colloquio_orario_note, test_lex_widget_contract, test_lex_fascicolo_accesso,
+test_lex_lettura_email e test_lex_lettura_fascicolo. Sono passati anche
+i 12 test Node sulle correzioni e il controllo locale di rendering.
+La verifica Playwright delle due viste Agenda è affidata alla CI.
+
 ## Stato e limiti
 
 CI completa, deploy dello stesso SHA e accettazione sulla versione installata

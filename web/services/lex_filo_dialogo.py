@@ -146,6 +146,12 @@ def dialoga(question, state, opened, turno, giornata):
         return turno("una singola pratica", {}, opened)
     if _CONGEDO.fullmatch(q):
         return "A presto, avvocato. Buon lavoro!", "", {}
+    if state.get("hearing_documents"):
+        state = {k: v for k, v in state.items() if k != "hearing_documents"}
+        if q in _YES | {"mostrameli", "si mostrameli", "si per favore", "elencameli"}:
+            return turno("documenti", {"case": state["case"]}, "")
+        if q in _NO:
+            return "Va bene, restiamo sull’udienza in agenda.", "", state
     if state.get("disputed") and (_DEPOSITO.fullmatch(q) or _CONFERMA.fullmatch(q)
                                   or _FONTE.fullmatch(q) or _MODALITA.fullmatch(q)):
         return _discordanza(state, _FONTE.fullmatch(q), _DEPOSITO.fullmatch(q))

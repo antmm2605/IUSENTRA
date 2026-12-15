@@ -578,25 +578,38 @@ def hearing_detail(state, *, source=False):
     when = event.data_ora_dt
     date_time = f"{when:%d/%m/%Y} alle {when:%H:%M}"
     past = " La data è già trascorsa." if when < datetime.now(db.ROME).replace(tzinfo=None) else ""
-    mode = "source" if source else "kind"
-    last = state.get("hearing_detail")
-    if last == mode or (last == "source" and not source and kind):
-        mode = "detail"
-    if mode == "source":
+    # Una domanda sulla fonte può interrompere due richieste di conferma.
+    # Contare gli intenti separatamente, senza conservare risposte o annotazioni.
+    counter = "hearing_sources" if source else "hearing_checks"
+    count = state.get(counter, 0)
+    after = dict(state)
+    after[counter] = (count + 1) % 3
+    if count == 2:
+        detail = f" indica «{kind}»" if kind else " riporta solo la data e l’ora"
+        text = f"Per il {date_time} l’agenda{detail}.{past} "
+        if not case:
+            return text + "Per verificare l’atto, mi indica il fascicolo?", "Agenda", after
+        text += "Per verificare il provvedimento, vuole che le elenchi i documenti del fascicolo?"
+        return text, "Agenda", dict(after, hearing_documents=True)
+    if source and count == 1:
+        detail = f" La dicitura è «{kind}»." if kind else ""
+        text = (f"La fonte è l’agenda dello studio, alla voce del {date_time}.{detail} "
+                "Non ho ancora un riscontro sul provvedimento.")
+    elif source:
         text = f"Ho letto la voce del {date_time} in agenda."
         if kind:
             text += f" La nota riporta «{kind}»."
         text += " Per verificare la decisione del giudice occorre il provvedimento."
-    elif not kind and mode == "kind":
+    elif not kind and not count:
         text = (f"Per il {date_time} l’agenda non distingue tra rinvio e prima fissazione. "
                 "Per chiarirlo serve il provvedimento.")
     elif not kind:
         text = "Dall’agenda ricavo solo la data e l’ora. Mi indica quale documento leggere?"
-    elif mode == "detail":
+    elif count:
         text = f"La nota in agenda riporta «{kind}» per il {date_time}. Per confermarlo serve l’atto."
     else:
         text = f"In agenda l’udienza del {date_time} risulta come {kind}. Resta da verificare il provvedimento."
-    return text + past, "Agenda", dict(state, hearing_detail=mode)
+    return text + past, "Agenda", after
 
 
 def hearing_slot(slots, offset, prefix, state, question):

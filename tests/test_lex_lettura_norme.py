@@ -920,3 +920,30 @@ def test_rinvio_note_discordanti(udienza_lex, extra):
     first = ask("Prossima udienza di questa pratica")
     follow = ask("È un rinvio?", first["context"])
     assert "non distingue" in follow["text"] and "d’ufficio" not in follow["text"]
+
+
+@pytest.mark.parametrize("reply", ["Sì, grazie", "No, grazie", "revoca"])
+def test_rinvio_riconferme_alternate_e_proposta_documenti(udienza_lex, reply):
+    ask, _, _, access = udienza_lex
+    first = ask("Prossima udienza di questa pratica")
+    result = first
+    texts = []
+    for q in ("È un rinvio o una prima fissazione?", "Da dove ricavi questa data?",
+              "L’udienza è stata rinviata?", "Mi dai la fonte?", "Quindi è un rinvio d’ufficio?"):
+        result = ask(q, result["context"])
+        assert "rinvio d’ufficio" in result["text"] and "11:45" in result["text"]
+        texts.append(result["text"])
+    assert len(set(texts)) == len(texts)
+    assert "documenti" in texts[-1] and "agenda" in texts[-1].lower()
+    if reply == "revoca":
+        access["fascicolo"] = False
+        denied = ask("Sì", result["context"])
+        assert "permessi" in denied["text"] and "Numero 1." not in denied["text"]
+    elif reply.startswith("No"):
+        declined = ask(reply, result["context"])
+        assert "Numero 1." not in declined["text"] and "agenda" in declined["text"]
+        assert "rinvio d’ufficio" in ask("È stata rinviata?", declined["context"])["text"]
+    else:
+        docs = ask(reply, result["context"])
+        assert "Numero 1." in docs["text"] and "documenti" in docs["source"]
+        assert "Altro provvedimento" in ask("Il primo", docs["context"])["source"]

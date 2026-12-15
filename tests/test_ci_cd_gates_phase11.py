@@ -145,8 +145,9 @@ def test_ci_required_gates_blocks_missing_skipped_and_external_drift() -> None:
     contexts = module.branch_protection_contexts(config)
     assert "CI reale eseguita sul commit corrente" in contexts
     assert "Lint + syntax" in contexts
-    # CodeQL e' richiesto solo su pull_request (l'ombrello Code Scanning non e'
-    # prodotto sui push): non entra nei branch-protection contexts, che sono push-only.
+    # Il workflow si chiama CodeQL, ma il check-run realmente prodotto e'
+    # "Analyze (python)". Un required check "CodeQL" resterebbe missing anche
+    # sulle PR e terrebbe il gate in attesa fino al timeout.
     assert "CodeQL" not in contexts
     assert "Analyze (python)" in contexts
     assert "Review dipendenze in ingresso" not in contexts
@@ -165,27 +166,26 @@ def test_ci_required_gates_blocks_missing_skipped_and_external_drift() -> None:
     assert "Review dipendenze in ingresso" in pull_request_checks
     assert "Review dipendenze in ingresso" not in push_checks
 
-    codeql = [check for check in module.expand_required_checks(config) if check.name == "CodeQL"][0]
-    assert codeql.accepted_conclusions == ("success", "neutral")
-
-    # CodeQL e' in scope solo su pull_request, dove neutral->ok. Su push NON e'
-    # richiesto: il context-umbrella "CodeQL" non viene prodotto sui push (solo il
-    # job "Analyze (python)"), quindi richiederlo lo renderebbe eternamente "missing".
+    # La scansione CodeQL resta obbligatoria tramite il job che GitHub espone
+    # davvero come check-run: "Analyze (python)".
     assert "CodeQL" not in push_checks
-    assert "CodeQL" in pull_request_checks
+    assert "CodeQL" not in pull_request_checks
+    assert "Analyze (python)" in push_checks
+    assert "Analyze (python)" in pull_request_checks
     rows = module.evaluate_required_checks(
         config,
         [
             {"name": "Lint + syntax", "status": "completed", "conclusion": "success"},
             {"name": "Governance repo", "status": "completed", "conclusion": "skipped"},
-            {"name": "CodeQL", "status": "completed", "conclusion": "neutral"},
+            {"name": "Analyze (python)", "status": "completed", "conclusion": "success"},
         ],
         "pull_request",
     )
     by_name = {row.name: row for row in rows}
     assert by_name["Lint + syntax"].state == "ok"
     assert by_name["Governance repo"].state == "failed"
-    assert by_name["CodeQL"].state == "ok"
+    assert "CodeQL" not in by_name
+    assert by_name["Analyze (python)"].state == "ok"
     assert by_name["Smoke test Flask"].state == "missing"
 
     # Su push, CodeQL NON e' richiesto: la scansione e' coperta dal job required
@@ -261,10 +261,10 @@ def test_phase11_test_plan_mentions_ci_workflows() -> None:
     assert "GitHub Actions" in test_plan
 
 
-def test_every_push_required_check_has_a_producing_job() -> None:
-    """Salvaguardia anti check-fantasma: ogni check richiesto su push DEVE essere
-    prodotto da un job dei workflow. Un check richiesto ma mai prodotto resta
-    eternamente 'missing', blocca il wait-gate e quindi il deploy.
+def test_every_required_check_has_a_producing_job() -> None:
+    """Salvaguardia anti check-fantasma: ogni check richiesto DEVE essere
+    prodotto da un job dei workflow, sia su push sia su pull request. Un check
+    richiesto ma mai prodotto resta eternamente 'missing' e blocca il gate.
     Eccezioni note: provider esterni (Vercel) non sono job di Actions.
     """
     import re
@@ -273,13 +273,10 @@ def test_every_push_required_check_has_a_producing_job() -> None:
 
     module = _load_required_gates_module()
     config = json.loads(_read(".github/required-checks.json"))
-    push_required = {check.name for check in module.expand_required_checks(config, event="push")}
-
     external_providers = {"Vercel", "Vercel Preview Comments"}
-    # NB: nessuna esenzione per check "github-generated" come CodeQL. L'ombrello
-    # Code Scanning non e' prodotto sui push, quindi CodeQL e' richiesto solo su
-    # pull_request: se qualcuno lo rimettesse fra i required su push (recidiva
-    # della regressione "check fantasma"), questo test lo cattura come orfano.
+    # Nessuna esenzione per il nome del workflow "CodeQL": il check-run
+    # realmente prodotto si chiama "Analyze (python)". Se il nome fantasma
+    # tornasse fra i required, questo test deve intercettarlo anche sulle PR.
     # Il job-orchestratore che ATTENDE i gate non puo' attendere se stesso.
     waiter_jobs = {"CI reale eseguita sul commit corrente"}
 
@@ -293,17 +290,19 @@ def test_every_push_required_check_has_a_producing_job() -> None:
             if prefix:
                 produced_prefixes.add(prefix)
 
-    orphans = sorted(
-        name
-        for name in push_required
-        if name not in external_providers
-        and name not in waiter_jobs
-        and not any(name == prefix or name.startswith(prefix) for prefix in produced_prefixes)
-    )
-    assert not orphans, (
-        "Check richiesti su push senza job che li produce (resterebbero 'missing' e "
-        f"bloccherebbero il deploy): {orphans}"
-    )
+    for event in ("push", "pull_request"):
+        required = {check.name for check in module.expand_required_checks(config, event=event)}
+        orphans = sorted(
+            name
+            for name in required
+            if name not in external_providers
+            and name not in waiter_jobs
+            and not any(name == prefix or name.startswith(prefix) for prefix in produced_prefixes)
+        )
+        assert not orphans, (
+            f"Check richiesti su {event} senza job che li produce (resterebbero "
+            f"'missing' e bloccherebbero il deploy): {orphans}"
+        )
 
 
 def test_errore_di_trasporto_http2_e_considerato_transitorio() -> None:

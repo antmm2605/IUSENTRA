@@ -496,3 +496,70 @@ def test_scheda_rinvio_cumulativo_estrazione_incerta(colloquio_atti, monkeypatch
     first = ask("Leggi documento due")
     result = ask("Quando si torna in aula?", first["context"])
     assert "Non posso confermare" in result["text"] and ".2002" not in result["text"]
+
+
+def test_conversazione_apertura_pausa_e_congedo(colloquio_atti):
+    ask, *_ = colloquio_atti
+    context = ""
+    responses = []
+    for question, expected in (
+        ("Buonasera", "buonasera"),
+        ("Buonasera Lex, hai un momento per me?", "buonasera"),
+        ("Volevo solo salutarti, come va?", "grazie"),
+        ("Prima di iniziare, posso farti una domanda?", "domanda"),
+        ("No, un attimo, fammi finire.", "ascolto"),
+        ("Eccomi, riprendiamo.", "riprendiamo"),
+        ("Ti ringrazio, a domani.", "a domani"),
+    ):
+        reply = ask(question, context, opened="")
+        responses.append((expected, reply["text"].lower()))
+        assert not reply["source"] and not reply.get("pause_voice")
+        context = reply["context"]
+    assert all(expected in text for expected, text in responses), responses
+    assert len(set(text for _, text in responses)) == len(responses)
+    assert not context
+
+
+def test_pausa_e_ripresa_non_sostituiscono_le_fonti(colloquio_atti):
+    ask, current, _, access = colloquio_atti
+    state = ask("Leggi documento due")["context"]
+    for question in ("Lex mi dedichi un minuto?", "Scusami, lasciami finire", "Eccomi, possiamo riprendere?"):
+        reply = ask(question, state)
+        assert not reply["source"] and current.nome_portale not in reply["text"]
+        assert not reply.get("pause_voice")
+        state = reply["context"]
+    assert "documento" in reply["text"].lower()
+    answer = ask("Sì, grazie", state)
+    assert current.nome_portale in answer["source"]
+    assert "dieci" in answer["text"] and "trenta" in answer["text"]
+    assert not ask("Grazie Lex, ci sentiamo domani", state)["context"]
+    access["fascicolo"] = False
+    denied = ask("Sì", state)
+    assert "permessi" in denied["text"] and not denied["source"]
+
+
+def test_saluto_non_assorbe_la_domanda_operativa(colloquio_atti):
+    ask, current, *_ = colloquio_atti
+    state = ask("Leggi documento due")["context"]
+    answer = ask("Buonasera Lex, cosa ha deciso il giudice?", state)
+    assert current.nome_portale in answer["source"]
+    assert "dieci" in answer["text"] and "trenta" not in answer["text"]
+    blocked = ask("Lex, hai un momento? Sposta la scadenza a domani", state)
+    assert "non ho modificato" in blocked["text"].lower() and not blocked["source"]
+
+
+def test_ripresa_dopo_due_interruzioni(colloquio_atti):
+    ask, current, _, access = colloquio_atti
+    state = ask("Leggi documento due")["context"]
+    first = ask("Un attimo", state)
+    second = ask("Dammi ancora un momento", first["context"])
+    assert first["text"] != second["text"]
+    assert "tempo" in second["text"] and not second["source"]
+    resumed = ask("Eccomi", second["context"])
+    assert "documento" in resumed["text"] and not resumed["source"]
+    order = ask("La decisione", resumed["context"])
+    assert "dieci" in order["text"] and "trenta" not in order["text"]
+    assert current.nome_portale in order["source"]
+    access["atto"] = False
+    denied = ask("Eccomi", second["context"])
+    assert "permessi" in denied["text"] and not denied["context"]

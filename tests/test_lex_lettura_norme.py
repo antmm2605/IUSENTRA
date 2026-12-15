@@ -963,3 +963,282 @@ def test_rinvio_riconferme_alternate_e_proposta_documenti(udienza_lex, reply):
         docs = ask(reply, result["context"])
         assert "Numero 1." in docs["text"] and "documenti" in docs["source"]
         assert "Altro provvedimento" in ask("Il primo", docs["context"])["source"]
+
+
+def _signed_dialogue_state(answer):
+    from web.services.lex_colloquio_studio import context_signer
+
+    return context_signer().loads(answer["context"]) if answer["context"] else {}
+
+
+def _hearing_documents_offer(ask):
+    """Arriva alla proposta tramite gli stessi turni HTTP dell'avvocato."""
+    result = ask("Prossima udienza di questa pratica")
+    for question in ("È un rinvio o una prima fissazione?", "Da dove ricavi questa data?",
+                     "L’udienza è stata rinviata?", "Mi dai la fonte?", "Quindi è un rinvio d’ufficio?"):
+        result = ask(question, result["context"])
+    assert result["source"] == "Agenda" and "documenti" in result["text"]
+    assert _signed_dialogue_state(result).get("hearing_documents") is True
+    return result
+
+
+@pytest.mark.parametrize("pause", [
+    "Un attimo", "Aspetta", "Un momento", "Dammi un secondo", "Sì, ma aspetta",
+    "Non ora", "Ne parliamo dopo", "Te lo spiego meglio",
+    "Scusami, un attimo", "Un attimo, torno subito", "Torno subito",
+    "Non ora, ne parliamo dopo", "Ok, dammi un attimo, per favore",
+    "Per favore, aspetta un momento", "No, non adesso", "Sì, ma prima aspetta un momento",
+])
+def test_hearing_documents_pausa_conferma_e_lettura(udienza_lex, pause):
+    ask, _, _, _ = udienza_lex
+    offer = _hearing_documents_offer(ask)
+    before = _signed_dialogue_state(offer)
+    paused = ask(pause, offer["context"])
+    after = _signed_dialogue_state(paused)
+    assert after.get("hearing_documents") is True
+    assert after["case"] == before["case"] and after["hearing_key"] == before["hearing_key"]
+    assert "repair" not in after and not paused.get("pause_voice")
+    assert paused["source"] == "" and "Numero 1." not in paused["text"]
+    assert "Altro provvedimento" not in paused["text"] and "11:45" not in paused["text"]
+    listing = ask("Sì", paused["context"], opened="")
+    assert listing["source"] == "Fascicolo · documenti" and "Numero 1." in listing["text"]
+    assert not _signed_dialogue_state(listing).get("hearing_documents")
+    reading = ask("Il primo", listing["context"], opened="")
+    assert "Altro provvedimento" in reading["source"] and "venti giorni" in reading["text"]
+
+
+@pytest.mark.parametrize("resume", [
+    "Eccomi", "Riprendiamo", "Riprendiamo da dove eravamo rimasti", "Continuiamo",
+    "Eccomi, continuiamo", "Sì, riprendiamo", "Riprendiamo il discorso",
+])
+def test_hearing_documents_ripresa_richiede_ancora_conferma(udienza_lex, resume):
+    ask, _, _, _ = udienza_lex
+    offer = _hearing_documents_offer(ask)
+    paused = ask("Un attimo", offer["context"])
+    resumed = ask(resume, paused["context"], opened="")
+    state = _signed_dialogue_state(resumed)
+    assert state.get("hearing_documents") is True and "repair" not in state
+    assert "documenti" in resumed["text"] and "?" in resumed["text"]
+    assert resumed["source"] == "" and "Numero 1." not in resumed["text"]
+    listing = ask("Sì, grazie", resumed["context"], opened="")
+    assert listing["source"] == "Fascicolo · documenti" and "Numero 1." in listing["text"]
+
+
+def test_hearing_documents_pause_ripetute_non_eseguono_o_ripetono_elenco(udienza_lex, monkeypatch):
+    from web.services import lex_dialogo_professionale as dialogo
+
+    ask, _, _, _ = udienza_lex
+    history = dialogo.storico
+    calls = []
+
+    def tracked_history(kind, state, opened, offset=0):
+        calls.append((kind, state.get("case")))
+        return history(kind, state, opened, offset)
+
+    monkeypatch.setattr(dialogo, "storico", tracked_history)
+    result = _hearing_documents_offer(ask)
+    for question in ("Un attimo", "Un attimo", "Aspetta", "Eccomi", "Riprendiamo"):
+        result = ask(question, result["context"])
+        state = _signed_dialogue_state(result)
+        assert state.get("hearing_documents") is True and "repair" not in state
+        assert not calls and "Numero 1." not in result["text"]
+    listing = ask("Sì", result["context"])
+    assert calls == [("documenti", "caso-fittizio")]
+    repeated = ask("Sì", listing["context"])
+    assert calls == [("documenti", "caso-fittizio")]
+    assert "Numero 1." not in repeated["text"]
+    assert not _signed_dialogue_state(repeated).get("hearing_documents")
+
+
+@pytest.mark.parametrize("decline", ["No", "No, grazie", "Lascia stare"])
+def test_hearing_documents_rifiuto_dopo_pausa_chiude_solo_proposta(udienza_lex, decline):
+    ask, _, _, _ = udienza_lex
+    offer = _hearing_documents_offer(ask)
+    paused = ask("Un attimo", offer["context"])
+    refused = ask(decline, paused["context"])
+    assert "agenda" in refused["text"] and "Numero 1." not in refused["text"]
+    state = _signed_dialogue_state(refused)
+    assert not state.get("hearing_documents") and "repair" not in state
+    late = ask("Sì", refused["context"])
+    assert "Numero 1." not in late["text"] and late["source"] == ""
+    hearing = ask("È stata rinviata?", refused["context"])
+    assert hearing["source"] == "Agenda" and "rinvio d’ufficio" in hearing["text"]
+
+
+@pytest.mark.parametrize("question", ["Cambia argomento", "Ripartiamo", "Arrivederci"])
+def test_hearing_documents_reset_e_congedo_non_sono_riprese(udienza_lex, question):
+    ask, _, _, _ = udienza_lex
+    offer = _hearing_documents_offer(ask)
+    paused = ask("Un attimo", offer["context"])
+    closed = ask(question, paused["context"])
+    state = _signed_dialogue_state(closed)
+    assert not any(key in state for key in ("hearing_documents", "case", "hearing_key", "atto"))
+    assert closed["source"] == ""
+    late = ask("Sì", closed["context"])
+    assert "Numero 1." not in late["text"] and late["source"] == ""
+
+
+def test_hearing_documents_cambio_argomento_conserva_il_nuovo_tema(udienza_lex):
+    ask, _, _, _ = udienza_lex
+    offer = _hearing_documents_offer(ask)
+    paused = ask("Un attimo", offer["context"])
+    changed = ask("Prossimi appuntamenti dello studio", paused["context"])
+    state = _signed_dialogue_state(changed)
+    assert changed["source"] == "Agenda" and state["topic"] == "appuntamenti"
+    assert not state.get("hearing_documents")
+    late = ask("Sì", changed["context"])
+    assert "Numero 1." not in late["text"] and late["source"] == ""
+
+
+@pytest.mark.parametrize("question", [
+    "Parliamo invece di prestazioni", "Un attimo fa pensavo ad altro",
+])
+def test_hearing_documents_chiarimento_non_riattiva_vecchia_proposta(udienza_lex, question):
+    ask, _, _, _ = udienza_lex
+    offer = _hearing_documents_offer(ask)
+    # Il cambio non riconosciuto attraversa davvero Clarify e il gestore HTTP.
+    # La pulizia di una sola copia locale del dict non basta in questo percorso.
+    changed = ask(question, offer["context"])
+    state = _signed_dialogue_state(changed)
+    assert state.get("repair", {}).get("kind") == "topic"
+    assert not state.get("hearing_documents")
+    late = ask("Sì", changed["context"])
+    assert "Numero 1." not in late["text"] and late["source"] == ""
+
+
+@pytest.mark.parametrize("question", [
+    "Un attimo, parliamo invece delle scadenze", "Sospensione dei termini",
+])
+def test_hearing_documents_frase_mista_e_termini_non_sono_pause(udienza_lex, question):
+    ask, _, _, _ = udienza_lex
+    offer = _hearing_documents_offer(ask)
+    changed = ask(question, offer["context"])
+    # La fixture non consente scadenziario. Una pausa erronea aggirerebbe il
+    # normale controllo del nuovo argomento, lasciando viva la vecchia proposta.
+    assert "permessi" in changed["text"] and changed["context"] == ""
+    assert changed["source"] == "" and "Numero 1." not in changed["text"]
+    assert "Numero 1." not in ask("Sì", changed["context"])["text"]
+
+
+def test_hearing_documents_nuovo_rg_non_e_conferma(udienza_lex, monkeypatch):
+    from web.services import lex_colloquio_fonti as db
+
+    ask, _, _, _ = udienza_lex
+    offer = _hearing_documents_offer(ask)
+    queries = []
+
+    def no_visible_cases(query="", client_id=""):
+        queries.append((query, client_id))
+        return []
+
+    monkeypatch.setattr(db, "cases", no_visible_cases)
+    changed = ask("Sì, però controlla il fascicolo RG 98765/2090", offer["context"])
+    assert queries == [("98765", "")]
+    assert "Non trovo una pratica visibile" in changed["text"]
+    assert "Numero 1." not in changed["text"]
+    assert not _signed_dialogue_state(changed).get("hearing_documents")
+    assert "Numero 1." not in ask("Sì", changed["context"])["text"]
+
+
+@pytest.mark.parametrize("permission", ["atto", "fascicolo"])
+@pytest.mark.parametrize("reply", ["Sì", "Riprendiamo"])
+def test_hearing_documents_revoca_durante_pausa(udienza_lex, permission, reply):
+    ask, _, _, access = udienza_lex
+    offer = _hearing_documents_offer(ask)
+    paused = ask("Un attimo", offer["context"])
+    access[permission] = False
+    denied = ask(reply, paused["context"])
+    assert "permessi" in denied["text"] and denied["source"] == "" and denied["context"] == ""
+    assert "Altro provvedimento" not in denied["text"] and "11:45" not in denied["text"]
+    assert "Numero 1." not in denied["text"]
+
+
+def test_hearing_documents_revoca_agenda_preserva_accesso_documenti(udienza_lex, monkeypatch):
+    from web.services import lex_colloquio_fonti as db
+
+    ask, _, _, _ = udienza_lex
+    offer = _hearing_documents_offer(ask)
+    paused = ask("Un attimo", offer["context"])
+    allowed = db.allowed
+    monkeypatch.setattr(db, "allowed", lambda permission: permission != "agenda.leggi" and allowed(permission))
+    resumed = ask("Riprendiamo", paused["context"])
+    assert _signed_dialogue_state(resumed).get("hearing_documents") is True
+    assert "11:45" not in resumed["text"] and resumed["source"] == ""
+    listing = ask("Sì", resumed["context"])
+    assert listing["source"] == "Fascicolo · documenti" and "Numero 1." in listing["text"]
+
+
+@pytest.mark.parametrize("identity", ["utente", "studio"])
+@pytest.mark.parametrize("reply", ["Sì", "Riprendiamo"])
+def test_hearing_documents_contesto_non_trasferibile(udienza_lex, identity, reply):
+    ask, _, _, access = udienza_lex
+    offer = _hearing_documents_offer(ask)
+    paused = ask("Un attimo", offer["context"])
+    access[identity] = "altro"
+    rejected = ask(reply, paused["context"])
+    assert "contesto è scaduto" in rejected["text"]
+    assert rejected["source"] == "" and rejected["context"] == ""
+    assert "Numero 1." not in rejected["text"] and "Altro provvedimento" not in rejected["text"]
+
+
+@pytest.mark.parametrize("invalid", ["firma", "scadenza"])
+def test_hearing_documents_token_alterato_o_scaduto(udienza_lex, monkeypatch, invalid):
+    from time import time
+
+    from itsdangerous.timed import TimestampSigner
+
+    ask, _, _, _ = udienza_lex
+    clock = [int(time())]
+    monkeypatch.setattr(TimestampSigner, "get_timestamp", lambda self: clock[0])
+    offer = _hearing_documents_offer(ask)
+    paused = ask("Un attimo", offer["context"])
+    token = paused["context"]
+    if invalid == "firma":
+        payload, signature = token.rsplit(".", 1)
+        token = payload + "." + ("A" if signature[0] != "A" else "B") + signature[1:]
+    else:
+        clock[0] += 901
+    rejected = ask("Sì", token)
+    assert "contesto è scaduto" in rejected["text"]
+    assert rejected["source"] == "" and rejected["context"] == ""
+    assert "Numero 1." not in rejected["text"]
+
+
+@pytest.mark.parametrize("change", ["testo", "nome", "ordine", "rimosso"])
+def test_hearing_documents_rilegge_fonti_correnti_dopo_pausa(udienza_lex, colloquio_atti, change):
+    ask, _, _, _ = udienza_lex
+    _, current, other, _ = colloquio_atti
+    offer = _hearing_documents_offer(ask)
+    paused = ask("Un attimo", offer["context"])
+    old_name = other.nome_portale
+    expected = other
+    if change == "testo":
+        other.body += " Aggiornamento di collaudo dopo la pausa."
+    elif change == "nome":
+        other.nome_portale = "Provvedimento aggiornato.pdf"
+    elif change == "ordine":
+        current.data_caricamento = "2026-01-05"
+        expected = current
+    else:
+        other.eliminato_il = "2026-12-15"
+        expected = current
+    listing = ask("Sì", paused["context"], opened="")
+    assert listing["source"] == "Fascicolo · documenti"
+    assert f"Numero 1. {expected.nome_portale}" in listing["text"]
+    if change in {"nome", "rimosso"}:
+        assert old_name not in listing["text"]
+    reading = ask("Il primo", listing["context"], opened="")
+    assert expected.nome_portale in reading["source"]
+    if change == "testo":
+        assert "Aggiornamento di collaudo dopo la pausa" in reading["text"]
+    elif change in {"ordine", "rimosso"}:
+        assert "dieci giorni" in reading["text"] and "venti giorni" not in reading["text"]
+
+
+def test_hearing_documents_pausa_senza_proposta_non_crea_consenso(colloquio_atti):
+    ask, _, _, _ = colloquio_atti
+    result = {"context": ""}
+    for question in ("Un attimo", "Eccomi", "Sì"):
+        result = ask(question, result["context"])
+        assert not _signed_dialogue_state(result).get("hearing_documents")
+        assert "Numero 1." not in result["text"] and result["source"] == ""

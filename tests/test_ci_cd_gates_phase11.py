@@ -305,6 +305,26 @@ def test_every_required_check_has_a_producing_job() -> None:
         )
 
 
+def test_ci_disabilita_il_feed_microsoft_estraneo_prima_di_apt_update() -> None:
+    """Il feed preinstallato Microsoft non serve alla CI e su Ubuntu 26.04
+    restituisce 403: non deve poter fermare OCR, coverage o compilazione prima
+    che i test vengano eseguiti.
+    """
+
+    workflow = _read(".github/workflows/ci.yml")
+    updates = [index for index in range(len(workflow)) if workflow.startswith("sudo apt-get", index)]
+    guarded_updates = 0
+    for index in updates:
+        line = workflow[index : workflow.find("\n", index)]
+        if " update -qq" not in line:
+            continue
+        previous = workflow[max(0, index - 500) : index]
+        assert "packages.microsoft.com" in previous
+        guarded_updates += 1
+
+    assert guarded_updates == 5
+
+
 def test_errore_di_trasporto_http2_e_considerato_transitorio() -> None:
     """Run 30841471702: il gate moriva su "stream error ... CANCEL" a check quasi verdi."""
 

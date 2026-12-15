@@ -313,13 +313,18 @@ def test_ci_disabilita_il_feed_microsoft_estraneo_prima_di_apt_update() -> None:
 
     workflow = _read(".github/workflows/ci.yml")
     updates = [index for index in range(len(workflow)) if workflow.startswith("sudo apt-get", index)]
+    expected_guard = (
+        "sudo sed -i '\\|packages.microsoft.com|d' "
+        "/etc/apt/sources.list.d/*.list /etc/apt/sources.list.d/*.sources "
+        "2>/dev/null || true"
+    )
     guarded_updates = 0
     for index in updates:
         line = workflow[index : workflow.find("\n", index)]
         if " update -qq" not in line:
             continue
         previous = workflow[max(0, index - 500) : index]
-        assert "packages.microsoft.com" in previous
+        assert any(candidate.strip() == expected_guard for candidate in previous.splitlines())
         guarded_updates += 1
 
     assert guarded_updates == 5

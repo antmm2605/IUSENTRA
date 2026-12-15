@@ -33,6 +33,9 @@ _DOMANDA_FONTE = {
     "qual e la fonte", "da quale documento", "mi indica la fonte",
 }
 _CONTINUA_ATTO = {"continua", "avanti", "prosegui"}
+NUMERO_GIORNI = (r"(?:[1-9][0-9]{0,3}|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici|"
+                 r"tredici|quattordici|quindici|sedici|diciassette|diciotto|diciannove|venti|trenta|"
+                 r"quaranta|quarantacinque|cinquanta|sessanta|novanta|centoventi)")
 
 
 def tema_domanda(q):
@@ -309,18 +312,36 @@ def _testo_prima_della_firma(body):
     return " ".join(parts).strip()
 
 
+_RICHIESTA = re.compile(r"\b(?:insist(?:e|ono)|chied(?:e|ono|eva)|richied(?:e|ono)|"
+                        r"conclud(?:e|ono)|voglia|ha chiesto|si chiede)\b", re.I)
+_SOGGETTO = re.compile(
+    r"(?:^|[.;:]\s+)((?:il|la) (?:ricorrente|resistente)|il convenuto|la convenuta|la parte(?: (?:attrice|convenuta))?"
+    r"|l[’'](?:attore|attrice|appellante))\s+$", re.I)
+_TERMINE_SEMPLICE = re.compile(
+    r"(?:P\.Q\.M\. )?(?:Il giudice )?(?:(?:rigetta|respinge) la richiesta\. )?"
+    r"(?:assegna|concede) (?:invece )?(?:un )?termine (?:di )?"
+    rf"({NUMERO_GIORNI}) giorni\.?", re.I)
+
+
 def passaggio(body, tema):
     body = _testo_prima_della_firma(body)
     body = re.sub(r"\s+Il giudice (?:dr\.|dott\.)[^.;]{1,90}$", "", body, flags=re.I).strip()
 
-    if tema == "domande":
+    if tema in {"domande", "autore"}:
         order = dispositivo(body)
         if order:
             body = body[:body.rfind(order)]
-        requests = list(re.finditer(r"\b(?:insist(?:e|ono)|chied(?:e|ono|eva)|richied(?:e|ono)|"
-                                    r"conclud(?:e|ono)|voglia|ha chiesto|si chiede)\b", body, re.I))
-        if requests:
+        requests = list(_RICHIESTA.finditer(body))
+        if tema == "autore":
+            if len(requests) != 1 or requests[0][0].lower() not in {"chiede", "richiede", "chiedeva", "ha chiesto"}:
+                return ""
+            subject = _SOGGETTO.search(body[:requests[0].start()])
+            if not subject or re.search(r"[«»“”\"]", body):
+                return ""
+            start = subject.start(1)
+        elif requests:
             start = requests[-1].start()
+        if requests:
             stop = re.search(r"[.;](?=\s+[A-ZÀ-Ü]|$)", body[start:])
             return short(body[start:start+stop.end() if stop else None], 400)
         if not re.search(r"\b(?:istanza di|la parte domanda|il ricorrente domanda|conclusioni delle parti)\b", body, re.I):
@@ -588,12 +609,16 @@ def leggi_atto(question, q, state, opened):
     if warning.startswith("Attenzione"):
         return warning, source, {"case": case.id, "disputed": doc.id}
     intro = (warning + " " if warning else "") + f"Per {label(case)}, consulto {name}. "
-    if previous and (tema_domanda(q) or q == "riepilogo atto corrente"):
+    if previous and (tema_domanda(q) or q in {
+            "riepilogo atto corrente", "sintesi atto corrente", "autore della richiesta"}):
         intro = warning + " " if warning else ""
     if len(docs) > 1:
         intro += f"Fra {len(docs)} corrispondenze ho scelto il caricamento più recente. "
     if origine == "ocr":
         intro += "Testo OCR da confrontare con l’originale. "
+    breve = q == "sintesi atto corrente"
+    if breve:
+        q = "riepilogo atto corrente"
     tema = tema_domanda(q)
     if previous and state.get("impronta") != digest:
         return "Il testo è cambiato. Selezioni di nuovo il documento.", "", {}
@@ -663,7 +688,37 @@ def leggi_atto(question, q, state, opened):
         if answer.endswith("anche il termine?"):
             after["offer"] = "termine_note"
         return intro + answer, source, after
+    if previous and q == "autore della richiesta":
+        excerpt = passaggio(body, "autore") if origine != "ocr" else ""
+        if not excerpt:
+            return ("Non posso attribuire con certezza la richiesta a una sola parte. "
+                    "Quale passaggio dell’atto vuole verificare?", source, after)
+        after["tema_atto"] = "autore"
+        return intro + f"Il passaggio è questo. «{excerpt}»", source, after
     if previous and q == "riepilogo atto corrente":
+        topic = state.get("tema_atto")
+        if not breve and origine != "ocr" and topic in {"decisione", "confronto", "termini"}:
+            requested_days = re.fullmatch(
+                rf"(.{{2,24}}) chiede (?:un )?termine di ({NUMERO_GIORNI}) giorni(?: per le note)?\.?",
+                passaggio(body, "autore"), re.I)
+            assigned_days = _TERMINE_SEMPLICE.fullmatch(passaggio(body, "decisione"))
+            if requested_days and assigned_days:
+                after["tema_atto"] = "decisione"
+                return (intro + f"{requested_days[1]} ha chiesto {requested_days[2]} giorni. "
+                        f"Il giudice ne ha assegnati {assigned_days[1]}.", source, after)
+        if breve and topic in {"decisione", "termini", "domande", "autore"}:
+            excerpt = passaggio(body, topic)
+            if excerpt:
+                after["tema_atto"] = topic
+                if topic in {"domande", "autore"}:
+                    return intro + f"La richiesta è questa. «{excerpt}»", source, after
+                if origine != "ocr" and topic == "decisione":
+                    duration = _TERMINE_SEMPLICE.fullmatch(excerpt)
+                    if duration:
+                        return intro + f"Il giudice ha assegnato {duration[1]} giorni.", source, after
+                return intro + _avviso_data(excerpt) + f"Nel dispositivo leggo «{excerpt}»", source, after
+        if topic:
+            after["tema_atto"] = topic
         parts = []
         seen = set()
         for topic, title in (("domande", "La parte ha chiesto"), ("decisione", "Il giudice ha disposto"),
@@ -681,7 +736,7 @@ def leggi_atto(question, q, state, opened):
         return intro + " ".join(parts), source, after
     if previous and q in _DOMANDA_FONTE:
         last_topic = state.get("tema_atto")
-        passage = passaggio(body, last_topic) if last_topic in TEMI else ""
+        passage = passaggio(body, last_topic) if last_topic in TEMI or last_topic == "autore" else ""
         if last_topic == "invito":
             passage = short(_passaggio_invito(body), 700)
         if last_topic == "confronto":

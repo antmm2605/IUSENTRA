@@ -305,6 +305,95 @@ def test_scheda_formula_finale_non_tronca_il_nome():
     assert nome_richiesto("Leggi il documento Grazie.pdf") == "Grazie.pdf"
 
 
+@pytest.mark.parametrize("alternativa", [
+    "Erano trenta giorni o dieci?", "Quindi sono 10 o 30 giorni?", "Dieci giorni oppure trenta giorni?",
+    "Allora erano 15 o 40 giorni?",
+])
+def test_dialogo_durate_in_alternativa(colloquio_atti, alternativa):
+    ask, current, _, _ = colloquio_atti
+    state = ask("Leggi documento due")["context"]
+    answer = ask(alternativa, state)
+    assert current.nome_portale in answer["source"]
+    assert "trenta" in answer["text"].split("Dispositivo")[0]
+    assert "dieci" in answer["text"].split("Dispositivo")[1]
+    assert "15" not in answer["text"] and "40" not in answer["text"]
+
+
+def test_dialogo_autore_e_riformulazioni(colloquio_atti):
+    ask, current, _, access = colloquio_atti
+    state = ask("Leggi documento due")["context"]
+    author = ask("Di chi è la richiesta?", state)
+    assert "il ricorrente chiede" in author["text"].lower() and "dieci" not in author["text"]
+    order = ask("E cosa ha deciso il giudice?", author["context"])
+    explain = ask("Scusa, non ho capito", order["context"])
+    short = ask("Spiegamelo in due parole", explain["context"])
+    source = ask("Mi dici dove sta scritto?", short["context"])
+    assert len({a["text"] for a in (order, explain, short, source)}) == 4
+    assert explain["text"] == "Il ricorrente ha chiesto trenta giorni. Il giudice ne ha assegnati dieci."
+    assert short["text"] == "Il giudice ha assegnato dieci giorni."
+    for reply in (explain, short, source):
+        assert current.nome_portale in reply["source"]
+        assert "dieci" in reply["text"]
+    assert current.nome_portale in source["text"]
+    access["fascicolo"] = False
+    assert "dieci" not in ask("Mi puoi dire dove lo leggi?", short["context"])["text"]
+
+
+@pytest.mark.parametrize("qualifica", ["salvo proroga", "se sarà depositata la relazione", "dalla notifica"])
+def test_dialogo_sintesi_non_omette_condizioni(colloquio_atti, qualifica):
+    ask, current, _, _ = colloquio_atti
+    current.body = current.body.replace("dieci giorni.", f"dieci giorni {qualifica}.")
+    start = ask("Leggi documento due")
+    order = ask("Cosa ha deciso il giudice?", start["context"])
+    short = ask("In breve?", order["context"])
+    assert qualifica in short["text"] and "trenta" not in short["text"]
+
+
+@pytest.mark.parametrize("subject", ["Si chiede", "La parte chiede un rinvio. Il ricorrente chiede"])
+def test_dialogo_autore_incerto(colloquio_atti, subject):
+    ask, current, _, _ = colloquio_atti
+    current.body = current.body.replace("Il ricorrente chiede", subject)
+    start = ask("Leggi documento due")
+    answer = ask("Chi lo ha chiesto?", start["context"])
+    assert "Non posso attribuire" in answer["text"] and "ricorrente" not in answer["text"]
+
+
+def test_dialogo_chiarimenti_successivi_e_congedo(colloquio_atti):
+    ask, current, _, access = colloquio_atti
+    state = ask("Leggi documento due")["context"]
+    state = ask("Che cosa ha deciso il giudice?", state)["context"]
+    replies = []
+    for q in ("Non ho capito", "Non ho capito", "Non mi è chiaro"):
+        answer = ask(q, state)
+        assert current.nome_portale in answer["source"]
+        replies.append(answer["text"])
+        state = answer["context"]
+        if len(replies) == 2:
+            party = ask("La richiesta", state)
+            assert "trenta" in party["text"] and "dieci" not in party["text"]
+            court = ask("La decisione", state)
+            assert "dieci" in court["text"] and "trenta" not in court["text"]
+    assert len(set(replies)) == 3 and "?" in replies[1]
+    assert "dieci" in ask("Sì, grazie", state)["text"]
+    source = ask("Mi dici dove sta scritto?", state)
+    assert "dieci" in source["text"]
+    assert not ask("Ciao, grazie", source["context"])["context"]
+    access["fascicolo"] = False
+    denied = ask("Non ho capito", state)
+    assert "permessi" in denied["text"] and not denied["source"]
+
+
+def test_dialogo_nessuna_attribuzione_su_ocr(colloquio_atti, monkeypatch):
+    from web.services import lex_lettura_atti as atti
+    ask, _, _, _ = colloquio_atti
+    monkeypatch.setattr(atti, "testo", lambda _case, doc, name: ("ocr", doc.body))
+    start = ask("Leggi documento due")
+    assert "Non posso attribuire" in ask("Chi lo ha chiesto?", start["context"])["text"]
+    order = ask("Cosa ha deciso il giudice?", start["context"])
+    short = ask("In breve?", order["context"])
+    assert "OCR" in short["text"] and "ha assegnato" not in short["text"]
+
+
 def _rinvio_di_prova(current, numero):
     from web.services import lex_colloquio_fonti as fonti
     case = fonti.helpers.get_fascicoli()["caso-fittizio"]

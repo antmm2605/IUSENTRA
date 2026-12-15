@@ -134,14 +134,27 @@ _RIFERIMENTO_VAGO = re.compile(
 
 def _seguito_atto(q):
     """Solo riferimenti impliciti completi. Non perdere mai un nuovo RG o un nome."""
+    from web.services.lex_lettura_atti import NUMERO_GIORNI
+
     q = re.sub(r"^(?:(?:ma|e|no|invece|quindi|scusa|allora|lex|per favore|non hai capito|"
                r"intendevo|volevo sapere|mi interessa|parlavo di|parlavo del|mi riferivo a|"
-               r"mi riferivo al|dimmi|in breve|in due parole) )+", "", q)
+               r"mi riferivo al|dimmi|mi dici|mi puoi dire|puoi dirmi|in breve|in due parole) )+", "", q)
     q = re.sub(r" (?:invece|per favore|in breve|in due parole)$", "", q)
+    if re.fullmatch(r"di chi (?:e|era) (?:la|questa) (?:richiesta|istanza)|"
+                    r"chi (?:lo |l )?ha (?:chiesto|formulato la richiesta|presentato l istanza)", q):
+        return "autore della richiesta"
+    if q in {"non ho capito", "non mi e chiaro", "puoi spiegarmi meglio", "me lo rispieghi"}:
+        return "riepilogo atto corrente"
+    if q in {"spiegamelo", "me lo spieghi", "puoi riassumere", "in due parole", "in breve"}:
+        return "sintesi atto corrente"
+    if "giorni" in q and re.fullmatch(
+            rf"(?:(?:sono|erano|abbiamo|abbiamo avuto) )?{NUMERO_GIORNI}(?: giorni)? "
+            rf"(?:o|oppure) {NUMERO_GIORNI}(?: giorni)?", q):
+        return "confronta quanto chiesto e quanto deciso dal giudice"
     if re.fullmatch(r"(?:(?:il|la) )?(?:giudice|decisione|dispositivo|tribunale|corte)|"
                     r"(?:cosa|che cosa|cos) ha (?:deciso|stabilito|disposto|ordinato)(?: il giudice)?", q):
         return "cosa ha deciso il giudice"
-    if re.fullmatch(r"(?:(?:la|le) )?(?:richiest[ae] (?:della parte|di parte|delle parti)|controparte|parti)|"
+    if re.fullmatch(r"(?:(?:la|le) )?(?:richiest[ae](?: (?:della parte|di parte|delle parti))?|controparte|parti)|"
                     r"(?:cosa|che cosa|cos) (?:voleva|chiedeva|ha chiesto) (?:la parte|la controparte|il ricorrente)", q):
         return "cosa ha chiesto la parte"
     if re.fullmatch(r"(?:(?:l |la |dell )?udienza|quando (?:si torna|torniamo|dobbiamo tornare)"
@@ -163,8 +176,34 @@ def _seguito_atto(q):
 
 
 def colloquio(question, state, opened):
+    from hashlib import sha256
     from web.services.lex_filo_dialogo import dialoga
-    return dialoga(question, state, opened, _colloquio, giornata)
+
+    q = norm(question)
+    if q in {"ciao grazie", "grazie ciao", "grazie mille ciao", "ciao grazie mille"}:
+        return "A presto, avvocato. Buon lavoro!", "", {}
+    text, source, after = dialoga(question, state, opened, _colloquio, giornata)
+    # Intervenire solo dopo che la lettura ha riconfermato identità, accesso e testo.
+    if (source and after.get("atto") and after["atto"] == state.get("atto")
+            and after.get("impronta") == state.get("impronta") and after.get("tema_atto")
+            and q in {"non ho capito", "scusa non ho capito", "non mi e chiaro", "me lo rispieghi",
+                      "puoi spiegarti meglio", "me lo spieghi meglio", "in parole semplici",
+                      "spiegamelo in due parole", "in breve", "in pratica", "fammi capire meglio"}):
+        digest = sha256(text.encode()).hexdigest()[:16]
+        attempt = state.get("tentativo_spiegazione", 0) + 1 if state.get("spiegazione") == digest else 1
+        after = dict(after, spiegazione=digest, tentativo_spiegazione=attempt)
+        if attempt == 2:
+            if after["tema_atto"] == "udienza":
+                text = "Il dubbio riguarda la data o il modo in cui si svolge l’udienza?"
+            else:
+                text = "Quale punto resta poco chiaro, la richiesta della parte o la decisione del giudice?"
+        elif attempt == 3:
+            text = "Prendiamo una frase alla volta. Le leggo il passaggio originale?"
+            after["proposta_atto"] = "fonte"
+        elif attempt > 3:
+            text = "Ripartiamo dal testo. " + text
+            after.pop("spiegazione")
+    return text, source, after
 
 
 def _colloquio(question, state, opened):

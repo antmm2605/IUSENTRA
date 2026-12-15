@@ -332,7 +332,8 @@ def passaggio(body, tema):
             if assigned and re.search(TEMI[tema], assigned[0], re.I):
                 return assigned[0]
             # L'invito da solo non prova che sia stato assegnato un termine.
-            hits = [c for c in hits if not _invito_orario(c)]
+            residual = _INVITO_CON_ORA.sub(" ", body)
+            hits = [c for c in _CONFINE_DISPOSITIVO.split(residual) if re.search(TEMI[tema], c, re.I)]
         if tema == "termini":
             specific = [c for c in hits if re.search(r"\b(?:assegna|concede|entro|sino a\w*|fino a\w*|non oltre|giorni)\b", c, re.I)]
             hits = specific or hits
@@ -445,15 +446,33 @@ def controllo_ruolo(case, doc, name, body):
     return ""
 
 
+# Un invito può contenere un elenco separato da punti e virgola. Non oltrepassare
+# un nuovo invito o una prescrizione autonoma per attribuirgli l'orario.
+_INVITO_CON_ORA = re.compile(
+    r"\binvita\b(?:(?!\b(?:invita|assegna|concede|ordina|dispone|fissa|manda|rinvia|revoca|avvisa)\b).){0,2300}?"
+    r"\bentro\s+le\s+ore\s+((?:[01]?\d|2[0-3])[.:][0-5]\d)\b"
+    r"(?:\s+del\s+giorno\s+di\s+scadenza)?", re.I | re.S)
+
+
 def _invito_orario(order):
-    match = re.search(r"\binvita\b(?:(?!\b(?:assegna|ordina|dispone|fissa|manda)\b).){0,2300}?"
-                      r"\bentro\s+le\s+ore\s+([012]?\d[.:][0-5]\d)\b", order, re.I)
+    match = _INVITO_CON_ORA.search(order)
     return match[1].replace(".", ":").zfill(5) if match else ""
 
 
 def _passaggio_invito(body):
     clauses = _clausole_correnti(dispositivo(_testo_prima_della_firma(body)), "termini")
-    return next((c for c in clauses if _invito_orario(c)), "")
+    order = " ".join(clauses)
+    match = _INVITO_CON_ORA.search(order)
+    if not match:
+        return ""
+    end = re.search(r"[.;](?=\s|$)", order[match.end():])
+    excerpt = order[match.start():match.end() + (end.end() if end else 0)]
+    if len(excerpt) <= 700:
+        return excerpt
+    # Una citazione abbreviata deve comunque mostrare il verbo e l'ora.
+    if len(match[0]) <= 650:
+        return match[0] + " …"
+    return match[0][:140].rsplit(" ", 1)[0] + " … " + match[0][-420:].partition(" ")[2]
 
 
 def _modalita_udienza(body, simple):

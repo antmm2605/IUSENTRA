@@ -770,3 +770,31 @@ def test_scelta_cortese_fra_documenti(colloquio_atti):
     for question in ("Il secondo grazie", "Leggi il documento due per cortesia", "Il numero due, per favore"):
         result = ask(question, listing["context"])
         assert current.nome_portale in result["source"]
+
+
+@pytest.mark.parametrize("separate", [True, False])
+def test_invito_a_piu_punti_cita_anche_orario(colloquio_atti, separate):
+    ask, current, _, _ = colloquio_atti
+    assignment = "ASSEGNA termine perentorio per le note sino alla data della predetta udienza; "
+    current.body = ("P.Q.M. DISPONE la sostituzione con note scritte; "
+                    + (assignment if separate else "")
+                    + "INVITA le parti a collaborare; INVITA i difensori a seguire queste indicazioni; "
+                    + "usare un indice; " * 50
+                    + "curare il deposito entro le ore 11.30 del giorno di scadenza.")
+    start = ask("Leggi documento due")
+    due = ask("Entro quando dobbiamo depositare le note?", start["context"])
+    hour = ask("Le undici e trenta sono tassative?", due["context"])
+    assert "11:30" in hour["text"] and "invito" in hour["text"]
+    if separate:
+        assert "perentorio" in hour["text"] and hour["text"] != due["text"]
+    else:
+        assert "non posso" in hour["text"].lower() and "termine assegnato" not in hour["text"]
+    source = ask("Mi dai la fonte?", hour["context"])
+    assert "INVITA i difensori" in source["text"] and "11.30" in source["text"]
+    assert "INVITA le parti" not in source["text"]
+
+
+def test_invito_non_assorbe_ordine_successivo():
+    from web.services.lex_lettura_atti import _passaggio_invito
+
+    assert not _passaggio_invito("P.Q.M. INVITA le parti a conciliare; ORDINA il deposito entro le ore 13.00.")

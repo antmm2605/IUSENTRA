@@ -310,7 +310,12 @@ def resolve(question, state, opened):
                   "udienze": "agenda", "appuntamenti": "agenda", "scadenze": "scadenziario"}.get(kind, kind)
     if not db.allowed(permission + ".leggi"):
         raise PermissionError
-    words = search_terms(q) if not number else []
+    opened_reference = bool(opened and not number and re.search(
+        r"\b(?:quest[oa] (?:fascicolo|pratica|causa)|"
+        r"(?:fascicolo|pratica|causa)(?: che (?:sto|stiamo|abbiamo) )?"
+        r"(?:consultando|guardando|esaminando|apert[oa]|qui davanti|in questa schermata))\b", q
+    ))
+    words = [] if opened_reference else (search_terms(q) if not number else [])
     explicit = bool(number or words and re.search(r"\b(fascicolo|pratica|causa|cliente|assistito|assistita|per|di|del|della)\b", q))
     case = client = None
     cid, fid = state.get("client", ""), state.get("case", "")
@@ -318,7 +323,7 @@ def resolve(question, state, opened):
         fid = cid = ""
     if (explicit and words) or number or (words and kind in {"clienti", "recapiti", "fascicoli"}):
         fid = cid = ""
-    if opened and not number and not words and ("questo fascicolo" in q or "questa pratica" in q):
+    if opened_reference:
         fid, cid = opened, ""
     if fid:
         case = db.case_by_id(fid)

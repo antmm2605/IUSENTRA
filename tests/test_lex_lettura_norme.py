@@ -168,6 +168,19 @@ def colloquio_atti(monkeypatch):
         yield ask, current, other, access
 
 
+@pytest.mark.parametrize("question", [
+    "A che punto è la pratica che sto consultando?",
+    "Fammi il quadro del fascicolo che abbiamo qui davanti",
+    "Qual è lo stato della causa aperta?",
+])
+def test_riferimenti_naturali_alla_pratica_aperta(colloquio_atti, question):
+    ask, _, _, _ = colloquio_atti
+    answer = ask(question)
+    assert answer["source"] == "Fascicolo"
+    assert "Non trovo una pratica" not in answer["text"]
+    assert answer["context"]
+
+
 @pytest.mark.parametrize(("question", "expected", "forbidden"), [
     ("Che termine ha chiesto la parte?", "trenta", "dieci"),
     ("Che termine ha disposto il giudice?", "dieci", "trenta"),

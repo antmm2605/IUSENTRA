@@ -555,6 +555,13 @@ function speakWithInterrupt(signal) {
   return readOnServer(playback.signal,voceGiuridica(reply.textContent),done,value=>{playing=value})
 }
 
+function openedCase() {
+  const path = location.pathname.match(/^\/fascicoli\/([^/?#]+)/)
+  if (path) return path[1]
+  const link = document.querySelector('.iu-ruolo-scheda__piede a[href^="/fascicoli/"]')
+  return link?.getAttribute('href')?.match(/^\/fascicoli\/([^/?#]+)/)?.[1] || ''
+}
+
 async function ask(raw,spoken,confirmed=false) {
   const suggestion = confirmed ? '' : (spoken && proposed(raw)) || suggerimento(raw)
   if (suggestion) {
@@ -584,7 +591,7 @@ async function ask(raw,spoken,confirmed=false) {
       reply.textContent = answer(raw,data)
       citation.textContent = 'Fonte: portale cliente'
     } else {
-      const opened = location.pathname.match(/^\/fascicoli\/([^/]+)/)?.[1] || ''
+      const opened = openedCase()
       const response = await fetch('/api/dashboard/lex-colloquio',{
         method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',signal,
         headers:{'Content-Type':'application/json','X-CSRF-Token':document.querySelector('meta[name="csrf-token"]')?.content || ''},

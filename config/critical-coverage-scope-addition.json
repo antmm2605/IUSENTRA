@@ -1,5 +1,5 @@
 {
-  "baseline_sha": "ec22748e698813602f04b60b83db7b7af6a8a331",
+  "baseline_sha": "2f3aac86e501293047692d7a4ae0a088d21d2150",
   "reason": "La consultazione della pratica aperta introduce un modulo Lex che seleziona i lettori della scheda e verifica accesso e coerenza del fascicolo. Misurare il modulo anche separatamente, mantenendo la copertura dei sorgenti comuni.",
   "files": {
     "lex/consultazione_pratica.py": "2fe55016ed1584ae457d7e41438a5ef9738983ae05fa12dd519ada4e32b54b60"

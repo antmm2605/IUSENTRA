@@ -21,6 +21,7 @@ from pct.pec_profilo_ufficio import ufficio_generico
 from web.services.pec_source_links import (
     control_tower_source_key,
     extract_pec_attachment_source,
+    is_communication_profile,
     is_generic_pec_source_label,
     latest_control_tower_sources,
     latest_pec_profiles,
@@ -162,6 +163,9 @@ def _extract_pec_attachment_source(notes: str) -> str:
     return extract_pec_attachment_source(notes)
 
 
+_PROVVEDIMENTO_NON_IDENTIFICATO = "Provvedimento da individuare nella PEC"
+
+
 def _source_evidence(
     notes: str,
     *,
@@ -195,6 +199,9 @@ def _source_evidence(
         }
 
     event_source_name = resolve_pec_source_name(source_name, notes, limit=140)
+    profile_only = is_communication_profile(event_source_name) or (
+        not event_source_name and is_communication_profile(indexed_source_name)
+    )
     if resolved_source_profile and resolved_source_profile.get("_source_multiple"):
         source_name = resolve_pec_source_name(indexed_source_name, limit=140)
     elif event_source_name and not is_generic_pec_source_label(event_source_name):
@@ -205,6 +212,18 @@ def _source_evidence(
     if resolved_source_profile and resolved_source_profile.get("_source_resolution") == "ambiguous":
         return {"sourceHref": "", "sourceLabel": "Più fonti PEC: collegamento da verificare", "sourceKind": "pec", "sourceVerified": False, "sourceCandidates": resolved_source_profile.get("_source_candidates", [])}
     message_id = str((resolved_source_profile or {}).get("_source_message_id") or pec_audit_message_id("\n".join(part for part in (notes, external_uid) if part)))
+    if profile_only:
+        profile = resolved_source_profile or {}
+        candidate = profile.get("_single_indexed_document") if (
+            message_id and profile.get("_source_resolution") == "resolved"
+            and profile.get("_source_message_id") == message_id
+        ) else ""
+        return {
+            "sourceHref": _pec_source_href(message_id, candidate) if candidate else "",
+            "sourceLabel": "Allegato PEC da verificare" if candidate else _PROVVEDIMENTO_NON_IDENTIFICATO,
+            "sourceKind": "pec",
+            "sourceVerified": False,
+        }
     if message_id:
         source_label = _clean_text(source_name, limit=120)
         return {
@@ -1256,6 +1275,7 @@ def _deadline_event(
     if (
         not source_payload.get("sourceHref")
         and not source_payload.get("sourceCandidates")
+        and source_payload.get("sourceLabel") != _PROVVEDIMENTO_NON_IDENTIFICATO
         and control_tower_source
         and control_tower_source.get("sourceHref")
     ):

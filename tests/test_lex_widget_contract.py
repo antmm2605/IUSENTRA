@@ -3,6 +3,10 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
+import pytest
+
+from tests.test_lex_lettura_norme import colloquio_atti as colloquio_atti
+
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -112,6 +116,17 @@ def test_legacy_lex_links_open_floating_widget_without_navigation():
     assert "lexDocumentId" in widget_js
 
 
+def test_agenda_selected_case_is_added_to_floating_lex_context():
+    widget_js = _widget_js()
+
+    assert "function agendaCaseContext(detail)" in widget_js
+    assert '.iu-ag-focus a[href^="/fascicoli/"]' in widget_js
+    assert '.iu-ruolo-scheda__piede a[href^="/fascicoli/"]' in widget_js
+    assert "detail.contextType = 'fascicolo'" in widget_js
+    assert "detail.caseId = caseId" in widget_js
+    assert "applyLexPageContext(agendaCaseContext(" in widget_js
+
+
 def test_lex_unified_chat_renderer_and_public_api_are_registered():
     widget_js = _widget_js()
     widget_scss = _lex_widget_scss()
@@ -168,3 +183,316 @@ def test_widget_status_uses_same_backend_as_chat_on_remote_desktop():
     assert "widget.dataset.statusUrl" in body
     assert "data.modello_attivo" in body
     assert "checkRemoteStatus();" not in body
+
+
+# Scheda Agenda e dialogo rapido. Tutte le fonti sono fixture sintetiche.
+@pytest.mark.parametrize("question", [
+    "Quali documenti ci sono nella pratica che sto consultando?",
+    "Buongiorno, mi fai vedere gli atti della causa aperta?",
+    "Mostrami i documenti del fascicolo che abbiamo qui davanti, per favore",
+])
+def test_scheda_elenco_e_scelta_atto(colloquio_atti, question):
+    ask, _, _, _ = colloquio_atti
+    result = ask(question)
+    assert result["source"] == "Fascicolo · documenti"
+    assert "Numero 2" in result["text"]
+    if question.startswith("Buongiorno"):
+        assert result["text"].startswith("Buongiorno")
+    selected = ask("Il secondo, grazie", result["context"])
+    assert "Ordinanza note scritte" in selected["source"]
+
+
+def test_scheda_attraversa_fonti_e_riverifica_accesso(colloquio_atti, monkeypatch):
+    from web.services import riscontri_processuali_runtime as runtime
+
+    ask, _, _, access = colloquio_atti
+    calls = []
+
+    def panel(key, name):
+        calls.append((key, name))
+        return {"ok": True, "aggiornamentoPendente": True, "righe": [
+            {"etichetta": "Esborsi", "importoLabel": "€ 42,50", "stato": "Documentati"}]}
+
+    monkeypatch.setattr(runtime, "risultato_materializzato", panel)
+    result = ask("Qual è la situazione economica della pratica che sto consultando?")
+    assert result["source"] == "Conto economico"
+    assert all(v in result["text"] for v in ("Esborsi", "42,50", "Documentati", "aggiornamento"))
+    assert calls == [("caso-fittizio", "conto-economico")]
+    for question, source in [
+        ("E le ultime attività?", "Fascicolo · attività"),
+        ("E i depositi?", "Depositi del fascicolo"),
+        ("E lo stato telematico?", "Fascicolo · allineamento telematico"),
+    ]:
+        result = ask(question, result["context"], opened="")
+        assert result["source"] == source
+    assert "non risulta" in result["text"].lower()
+    access["fascicolo"] = False
+    denied = ask("E il conto economico?", result["context"], opened="")
+    assert not denied["context"] and not denied["source"]
+    assert len(calls) == 1
+
+
+@pytest.mark.parametrize(("question", "expected"), [
+    ("Quali sono le ultime attività della pratica che sto consultando?", "Fascicolo · attività"),
+    ("E i depositi?", "Depositi del fascicolo"),
+    ("Qual è lo stato telematico della pratica che sto consultando?", "Fascicolo · allineamento telematico"),
+])
+def test_scheda_fonte_specifica(colloquio_atti, question, expected):
+    ask, _, _, _ = colloquio_atti
+    assert ask(question)["source"] == expected
+
+
+def test_scheda_non_riusa_pratica_precedente_ne_fonte_assente(colloquio_atti, monkeypatch):
+    from web.services import riscontri_processuali_runtime as runtime
+    ask, _, _, _ = colloquio_atti
+    monkeypatch.setattr(runtime, "risultato_materializzato", lambda *_: None)
+    first = ask("Qual è lo stato della causa aperta?")
+    denied = ask("Mostrami gli atti della pratica che sto consultando", first["context"], opened="invisibile")
+    assert not denied["source"] and not denied["context"]
+    assert "Numero 1" not in denied["text"]
+    missing = ask("E la situazione economica?", first["context"])
+    assert "disponibile" in missing["text"] and "€" not in missing["text"]
+    assert not missing["source"]
+    assert "Non ho modificato" in ask("Modifica il conto economico della pratica aperta")["text"]
+    closed = ask("Mostrami gli atti della pratica che sto consultando", first["context"], opened="")
+    assert not closed["source"] and "Quale pratica" in closed["text"]
+    monkeypatch.setattr(runtime, "risultato_materializzato", lambda *_: {
+        "ok": True, "fascicoloId": "altro", "righe": [{"etichetta": "Esborsi", "importoLabel": "€ 99"}]})
+    wrong = ask("E il conto economico?", first["context"])
+    assert not wrong["source"] and "99" not in wrong["text"]
+
+
+def test_scheda_correzione_e_stato_registrato(colloquio_atti):
+    from web.services import lex_colloquio_fonti as fonti
+    ask, _, _, _ = colloquio_atti
+    case = fonti.helpers.get_fascicoli()["caso-fittizio"]
+    case.sync_status = "IN_ATTESA"
+    case.last_sync_at = "2026-02-02T10:00:00"
+    first = ask("Quali documenti ci sono nella pratica che sto consultando?")
+    corrected = ask("No, intendevo lo stato telematico", first["context"], opened="")
+    assert corrected["source"] == "Fascicolo · allineamento telematico"
+    assert "02/02/2026" in corrected["text"] and "in attesa" in corrected["text"]
+    assert "Numero 1" not in corrected["text"]
+
+
+@pytest.mark.parametrize("filename", ["Verbale di prova.pdf", "00001.pdf", "Esempio.pdf.p7m"])
+def test_scheda_saluto_e_rettifica_rispettano_il_nome(colloquio_atti, filename):
+    ask, current, other, _ = colloquio_atti
+    current.nome_portale = filename
+    answer = ask(f"Buonasera Lex, leggi il documento {filename}")
+    assert filename in answer["source"] and other.nome_portale not in answer["source"]
+    assert answer["text"].startswith("Buonasera")
+    first = ask("Leggi documento uno")
+    correction = ask(f"No, mi riferivo al documento {filename}. Qual è la fonte?", first["context"])
+    assert filename in correction["source"] and other.nome_portale not in correction["source"]
+    assert "La fonte è" in correction["text"] and "venti giorni" not in correction["text"]
+    missing = ask("Ciao Lex, leggi il documento Assente.pdf", first["context"])
+    assert not missing["source"] and "Non trovo" in missing["text"]
+    followup = ask("E il termine?", missing["context"], opened="")
+    assert other.nome_portale not in followup["source"] and "venti giorni" not in followup["text"]
+    still_open = ask("E il termine?", missing["context"])
+    assert not still_open["source"] and "venti giorni" not in still_open["text"]
+    assert "documento" in still_open["text"].lower()
+    retry = ask("Leggi documento uno", still_open["context"])
+    assert other.nome_portale in retry["source"]
+
+
+def test_scheda_formula_finale_non_tronca_il_nome():
+    from web.services.lex_lettura_atti import nome_richiesto
+    for suffix in ("... Qual è la fonte?", ", per favore", " " * 256 + "GRAZIE!"):
+        assert nome_richiesto("Leggi il documento prova.pdf" + suffix) == "prova.pdf"
+    assert nome_richiesto("Leggi il documento Ringrazie") == "Ringrazie"
+    assert nome_richiesto("Leggi il documento Grazie.pdf") == "Grazie.pdf"
+
+
+@pytest.mark.parametrize("alternativa", [
+    "Erano trenta giorni o dieci?", "Quindi sono 10 o 30 giorni?", "Dieci giorni oppure trenta giorni?",
+    "Allora erano 15 o 40 giorni?",
+])
+def test_dialogo_durate_in_alternativa(colloquio_atti, alternativa):
+    ask, current, _, _ = colloquio_atti
+    state = ask("Leggi documento due")["context"]
+    answer = ask(alternativa, state)
+    assert current.nome_portale in answer["source"]
+    assert "trenta" in answer["text"].split("Dispositivo")[0]
+    assert "dieci" in answer["text"].split("Dispositivo")[1]
+    assert "15" not in answer["text"] and "40" not in answer["text"]
+
+
+def test_dialogo_autore_e_riformulazioni(colloquio_atti):
+    ask, current, _, access = colloquio_atti
+    state = ask("Leggi documento due")["context"]
+    author = ask("Di chi è la richiesta?", state)
+    assert "il ricorrente chiede" in author["text"].lower() and "dieci" not in author["text"]
+    order = ask("E cosa ha deciso il giudice?", author["context"])
+    explain = ask("Scusa, non ho capito", order["context"])
+    short = ask("Spiegamelo in due parole", explain["context"])
+    source = ask("Mi dici dove sta scritto?", short["context"])
+    assert len({a["text"] for a in (order, explain, short, source)}) == 4
+    assert explain["text"] == "Il ricorrente ha chiesto trenta giorni. Il giudice ne ha assegnati dieci."
+    assert short["text"] == "Il giudice ha assegnato dieci giorni."
+    for reply in (explain, short, source):
+        assert current.nome_portale in reply["source"]
+        assert "dieci" in reply["text"]
+    assert current.nome_portale in source["text"]
+    access["fascicolo"] = False
+    assert "dieci" not in ask("Mi puoi dire dove lo leggi?", short["context"])["text"]
+
+
+@pytest.mark.parametrize("qualifica", ["salvo proroga", "se sarà depositata la relazione", "dalla notifica"])
+def test_dialogo_sintesi_non_omette_condizioni(colloquio_atti, qualifica):
+    ask, current, _, _ = colloquio_atti
+    current.body = current.body.replace("dieci giorni.", f"dieci giorni {qualifica}.")
+    start = ask("Leggi documento due")
+    order = ask("Cosa ha deciso il giudice?", start["context"])
+    short = ask("In breve?", order["context"])
+    assert qualifica in short["text"] and "trenta" not in short["text"]
+
+
+@pytest.mark.parametrize("subject", ["Si chiede", "La parte chiede un rinvio. Il ricorrente chiede"])
+def test_dialogo_autore_incerto(colloquio_atti, subject):
+    ask, current, _, _ = colloquio_atti
+    current.body = current.body.replace("Il ricorrente chiede", subject)
+    start = ask("Leggi documento due")
+    answer = ask("Chi lo ha chiesto?", start["context"])
+    assert "Non posso attribuire" in answer["text"] and "ricorrente" not in answer["text"]
+
+
+def test_dialogo_chiarimenti_successivi_e_congedo(colloquio_atti):
+    ask, current, _, access = colloquio_atti
+    state = ask("Leggi documento due")["context"]
+    state = ask("Che cosa ha deciso il giudice?", state)["context"]
+    replies = []
+    for q in ("Non ho capito", "Non ho capito", "Non mi è chiaro"):
+        answer = ask(q, state)
+        assert current.nome_portale in answer["source"]
+        replies.append(answer["text"])
+        state = answer["context"]
+        if len(replies) == 2:
+            party = ask("La richiesta", state)
+            assert "trenta" in party["text"] and "dieci" not in party["text"]
+            court = ask("La decisione", state)
+            assert "dieci" in court["text"] and "trenta" not in court["text"]
+    assert len(set(replies)) == 3 and "?" in replies[1]
+    assert "dieci" in ask("Sì, grazie", state)["text"]
+    source = ask("Mi dici dove sta scritto?", state)
+    assert "dieci" in source["text"]
+    assert not ask("Ciao, grazie", source["context"])["context"]
+    access["fascicolo"] = False
+    denied = ask("Non ho capito", state)
+    assert "permessi" in denied["text"] and not denied["source"]
+
+
+def test_dialogo_nessuna_attribuzione_su_ocr(colloquio_atti, monkeypatch):
+    from web.services import lex_lettura_atti as atti
+    ask, _, _, _ = colloquio_atti
+    monkeypatch.setattr(atti, "testo", lambda _case, doc, name: ("ocr", doc.body))
+    start = ask("Leggi documento due")
+    assert "Non posso attribuire" in ask("Chi lo ha chiesto?", start["context"])["text"]
+    order = ask("Cosa ha deciso il giudice?", start["context"])
+    short = ask("In breve?", order["context"])
+    assert "OCR" in short["text"] and "ha assegnato" not in short["text"]
+
+
+def _rinvio_di_prova(current, numero):
+    from web.services import lex_colloquio_fonti as fonti
+    case = fonti.helpers.get_fascicoli()["caso-fittizio"]
+    case.numero_rg = f"{numero}/2001"
+    current.body = (
+        f"R.G. {numero}/2001. Il giudice dispone il rinvio delle cause come segue. "
+        "I procedimenti nn. 001/2001; 2/2001 sono rinviati all’udienza del 03.02.2002 "
+        "che si terrà in presenza. I procedimenti n. 11/2001; 12/2001 sono rinviati "
+        "all’udienza del 07.03.2002 che sostituisce con il deposito di note scritte "
+        "entro il termine perentorio del 05.03.2002.")
+
+
+def test_scheda_rinvio_cumulativo_non_importa_il_termine_altrui(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    _rinvio_di_prova(current, 1)
+    start = ask("Leggi documento due")
+    hearing = ask("A quale udienza ha rinviato il giudice per questa pratica? In presenza o con note scritte?",
+                  start["context"])
+    assert "03.02.2002" in hearing["text"] and "presenza" in hearing["text"]
+    assert "trascorsa" in hearing["text"] and "05.03.2002" not in hearing["text"]
+    notes = ask("Il termine perentorio per le note scritte riguarda anche il nostro numero di ruolo?",
+                hearing["context"])
+    assert "altro gruppo" in notes["text"] and "05.03.2002" not in notes["text"]
+    source = ask("Dove lo leggi?", notes["context"])
+    assert current.nome_portale in source["source"] and "03.02.2002" in source["text"]
+    assert "05.03.2002" not in source["text"]
+
+
+def test_scheda_rinvio_cumulativo_spiega_e_motiva_senza_ripetere(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    _rinvio_di_prova(current, 1)
+    state = ask("Leggi documento due")["context"]
+    replies = []
+    for q in ("Quando si torna in aula?", "Quindi in presenza o con le note scritte?",
+              "E il termine?", "Sei sicuro?", "Dove lo leggi?", "Non ho capito"):
+        answer = ask(q, state)
+        assert current.nome_portale in answer["source"]
+        assert "05.03.2002" not in answer["text"]
+        replies.append(answer["text"])
+        state = answer["context"]
+    assert len(set(replies)) == len(replies)
+    assert "presenza" in replies[1] and "altro gruppo" in replies[2]
+    assert "elenco" in replies[3] and current.nome_portale in replies[4]
+    assert "presenza" in replies[5] and "«" not in replies[5]
+
+
+def test_scheda_rinvio_cumulativo_distingue_udienza_e_termine(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    _rinvio_di_prova(current, 11)
+    start = ask("Leggi documento due")
+    notes = ask("Quale termine ha assegnato il giudice?", start["context"])
+    assert "05.03.2002" in notes["text"] and "perentorio" in notes["text"]
+    assert "03.02.2002" not in notes["text"] and "presenza" not in notes["text"]
+
+
+@pytest.mark.parametrize("numero", [9, 11])
+def test_scheda_rinvio_cumulativo_senza_gruppo_univoco(colloquio_atti, numero):
+    ask, current, _, _ = colloquio_atti
+    _rinvio_di_prova(current, numero)
+    current.body = current.body.replace("001/2001", "11/2001")
+    start = ask("Leggi documento due")
+    notes = ask("Quale termine ha assegnato il giudice?", start["context"])
+    assert "gruppo" in notes["text"] and "05.03.2002" not in notes["text"]
+
+
+@pytest.mark.parametrize("header,valid", [
+    ("Proc. n. 1/2001 R.G.L.", True),
+    ("Proc. n. 11/2001 R.G.L.", False),
+    ("Decreto", False),
+])
+def test_scheda_anno_breve_richiede_intestazione_concorde(colloquio_atti, header, valid):
+    ask, current, _, _ = colloquio_atti
+    _rinvio_di_prova(current, 1)
+    current.body = (current.body.replace("R.G. 1/2001.", header)
+                    .replace("nn. 001/2001; 2/2001", "recanti n. 001/01; 2/01 + sub.1")
+                    .replace("n. 11/2001; 12/2001", "recanti n .11/01; 12/01 + sub.2"))
+    start = ask("Leggi documento due")
+    answer = ask("Quando si torna in aula?", start["context"])
+    assert ("03.02.2002" in answer["text"]) is valid
+    assert "05.03.2002" not in answer["text"]
+    if not valid:
+        assert "gruppo" in answer["text"] or "discordante" in answer["text"]
+    else:
+        assert "presenza" in answer["text"] and "Non ho riscontrato" not in answer["text"]
+
+
+@pytest.mark.parametrize("problem", ["ocr", "esclusione", "richiesta", "data"])
+def test_scheda_rinvio_cumulativo_estrazione_incerta(colloquio_atti, monkeypatch, problem):
+    from web.services import lex_lettura_atti as atti
+    ask, current, _, _ = colloquio_atti
+    _rinvio_di_prova(current, 1)
+    if problem == "ocr":
+        monkeypatch.setattr(atti, "testo", lambda _case, doc, name: ("ocr", doc.body))
+    if problem == "esclusione":
+        current.body = current.body.replace("in presenza", "in presenza salvo diversa comunicazione")
+    if problem == "richiesta":
+        current.body = current.body.replace("Il giudice dispone", "La parte chiede")
+    if problem == "data":
+        current.body = current.body.replace("03.02.2002", "31.02.2002")
+    first = ask("Leggi documento due")
+    result = ask("Quando si torna in aula?", first["context"])
+    assert "Non posso confermare" in result["text"] and ".2002" not in result["text"]

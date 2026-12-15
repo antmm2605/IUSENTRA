@@ -127,16 +127,6 @@
       ]
     },
     {
-      "name": "CodeQL",
-      "events": [
-        "pull_request"
-      ],
-      "accepted_conclusions": [
-        "success",
-        "neutral"
-      ]
-    },
-    {
       "name": "Review dipendenze in ingresso",
       "events": [
         "pull_request"

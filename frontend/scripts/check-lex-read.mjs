@@ -12,14 +12,18 @@ try {
     const account = {user:{username:'utente'},tenant:{slug:'studio'},permissions:role==='negato'?[]:['agenda.leggi']}
     const context = portal ? '<div id="portale-token-react-root" data-token="test"></div>' :
       '<script type="application/json" id="iusentra-react-bootstrap">'+JSON.stringify(account)+'</script>'
-    const html = '<meta name="viewport" content="width=device-width"><style>'+web('static/lex-colloquio.css')+'</style>'+context+web('templates/_lex_colloquio.html')
+    const selectedCase = role==='studio' ? '<div class="iu-ruolo-scheda__piede"><a href="/fascicoli/case-fixture">Apri il fascicolo</a></div>' : ''
+    const html = '<meta name="viewport" content="width=device-width"><style>'+web('static/lex-colloquio.css')+'</style>'+context+selectedCase+web('templates/_lex_colloquio.html')
     let revoked = role==='scaduto'
     await page.route('**/*',async route=>{
       const url = new URL(route.request().url())
-      if (url.pathname==='/') return route.fulfill({contentType:'text/html',body:html})
+      if (url.pathname==='/' || url.pathname==='/agenda/collaudo') return route.fulfill({contentType:'text/html',body:html})
       if (url.pathname==='/static/js/lex-colloquio.js') return route.fulfill({contentType:'text/javascript',body:web('static/js/lex-colloquio.js')})
       assert.equal(route.request().method(),portal?'GET':'POST')
       assert.equal(url.pathname,portal?'/api/v1/pubblico/portale/test':'/api/dashboard/lex-colloquio')
+      if (!portal && route.request().postDataJSON().question === 'Qual è lo stato della pratica che sto consultando?') {
+        assert.equal(route.request().postDataJSON().opened,'case-fixture')
+      }
       if (!portal && route.request().postDataJSON().question === 'Controlla la pratica') {
         await new Promise(resolve=>setTimeout(resolve,1900))
       }
@@ -42,7 +46,7 @@ try {
       }})
       window.SpeechSynthesisUtterance=class {constructor(text){this.text=text}}
     })
-    await page.goto('https://lex.test/')
+    await page.goto(role==='studio'?'https://lex.test/agenda/collaudo':'https://lex.test/')
     await page.waitForLoadState('networkidle')
     const open=page.locator('.lex-apri')
     if (role==='negato'||revoked) {
@@ -79,6 +83,23 @@ try {
     await page.getByRole('button', {name:'Chiedi',exact:true}).click()
     await page.getByText(/Posso solo leggere/).waitFor()
     assert.doesNotMatch(await page.locator('dialog').innerText(),/Riservato/)
+    if (role==='studio') {
+      await page.locator('input').fill('Qual è lo stato della pratica che sto consultando?')
+      await page.getByRole('button', {name:'Chiedi',exact:true}).click()
+      await page.getByText(/Posso solo leggere/).waitFor()
+      await page.locator('.iu-ruolo-scheda__piede').evaluate(el=>{
+        el.className='iu-ag-focus__actions'
+        el.querySelector('a').href='/fascicoli/seconda-scheda?tab=atti'
+      })
+      for (const [path,expected] of [['/agenda','seconda-scheda'],['/','']]) {
+        await page.evaluate(url=>history.replaceState(null,'',url),path)
+        const reply = page.waitForResponse('**/api/dashboard/lex-colloquio')
+        await page.locator('input').fill('Quali documenti ci sono nella pratica che sto consultando?')
+        await page.getByRole('button', {name:'Chiedi',exact:true}).click()
+        assert.equal((await reply).request().postDataJSON().opened,expected)
+        await page.getByText(/Posso solo leggere/).waitFor()
+      }
+    }
     const outsideScope = portal ? ['Quali fascicoli ho oggi?'] : [
       'Qual è la prossima udienza?', 'Che udienze ho lunedì?', 'Che udienze ho il 18 gennaio?',
       'È stata consegnata la PEC per l’udienza?', 'Quali udienze ho domani?', 'Udienze e scadenze',

@@ -2,6 +2,7 @@
 from datetime import datetime, timedelta
 import re
 
+from lex.consultazione_pratica import area_pratica
 from web.services import lex_colloquio_fonti as db
 from web.services.lex_colloquio_studio import (
     Clarify, describe_case, label, norm, resolve, rg, short,
@@ -75,6 +76,42 @@ def storico(kind, state, opened, offset=0):
     return f"Per {label(case)}. " + " ".join(lines), "Fascicolo · " + kind, after
 
 
+def _scheda(area, key):
+    """Rilegge solo la fonte richiesta, dopo il controllo di visibilità a ogni turno."""
+    state = {"case": key}
+    if area in {"documenti", "attivita"}:
+        return storico("documenti" if area == "documenti" else "attività", state, "")
+    if area == "depositi":
+        return resolve("depositi", state, "")
+    case = db.case_by_id(key)
+    if not case:
+        raise PermissionError
+    intro = f"Per {label(case)}. "
+    if area == "telematico":
+        status = short(getattr(case, "sync_status", "")).replace("_", " ").lower()
+        when = db.instant(getattr(case, "last_sync_at", ""))
+        if not when and not status:
+            text = "Non risulta un allineamento telematico registrato."
+        else:
+            text = f"Stato registrato del collegamento telematico: {status or 'non indicato'}."
+            text += f" Ultimo allineamento il {when:%d/%m/%Y}." if when else " Data non indicata."
+        return intro + text, "Fascicolo · allineamento telematico", state
+
+    from web.services.riscontri_processuali_runtime import risultato_materializzato
+
+    conto = risultato_materializzato(case.id, "conto-economico")
+    if not conto or not conto.get("ok") or conto.get("fascicoloId", case.id) != case.id:
+        return intro + "Il conto economico aggiornato non è disponibile. Non posso confermare gli importi.", "", state
+    rows = []
+    for row in conto.get("righe") or []:
+        values = [str(row[k]) for k in ("importoLabel", "stato") if row.get(k)]
+        if row.get("etichetta") and values:
+            rows.append(f"{row['etichetta']}: {', '.join(values)}.")
+    if conto.get("aggiornamentoPendente"):
+        intro += "Le fonti sono in aggiornamento. Le leggo l’ultimo conto disponibile. "
+    return intro + (" ".join(rows) or "Nel conto non trovo voci valorizzate."), "Conto economico", state
+
+
 def _riparti(state, opened):
     # Preserve only the last unambiguous selection and no pending name search.
     kept = {k: state[k] for k in ("case", "atto", "impronta", "tema_atto", "client", "disputed") if k in state}
@@ -97,14 +134,27 @@ _RIFERIMENTO_VAGO = re.compile(
 
 def _seguito_atto(q):
     """Solo riferimenti impliciti completi. Non perdere mai un nuovo RG o un nome."""
+    from web.services.lex_lettura_atti import NUMERO_GIORNI
+
     q = re.sub(r"^(?:(?:ma|e|no|invece|quindi|scusa|allora|lex|per favore|non hai capito|"
                r"intendevo|volevo sapere|mi interessa|parlavo di|parlavo del|mi riferivo a|"
-               r"mi riferivo al|dimmi|in breve|in due parole) )+", "", q)
+               r"mi riferivo al|dimmi|mi dici|mi puoi dire|puoi dirmi|in breve|in due parole) )+", "", q)
     q = re.sub(r" (?:invece|per favore|in breve|in due parole)$", "", q)
+    if re.fullmatch(r"di chi (?:e|era) (?:la|questa) (?:richiesta|istanza)|"
+                    r"chi (?:lo |l )?ha (?:chiesto|formulato la richiesta|presentato l istanza)", q):
+        return "autore della richiesta"
+    if q in {"non ho capito", "non mi e chiaro", "puoi spiegarmi meglio", "me lo rispieghi"}:
+        return "riepilogo atto corrente"
+    if q in {"spiegamelo", "me lo spieghi", "puoi riassumere", "in due parole", "in breve"}:
+        return "sintesi atto corrente"
+    if "giorni" in q and re.fullmatch(
+            rf"(?:(?:sono|erano|abbiamo|abbiamo avuto) )?{NUMERO_GIORNI}(?: giorni)? "
+            rf"(?:o|oppure) {NUMERO_GIORNI}(?: giorni)?", q):
+        return "confronta quanto chiesto e quanto deciso dal giudice"
     if re.fullmatch(r"(?:(?:il|la) )?(?:giudice|decisione|dispositivo|tribunale|corte)|"
                     r"(?:cosa|che cosa|cos) ha (?:deciso|stabilito|disposto|ordinato)(?: il giudice)?", q):
         return "cosa ha deciso il giudice"
-    if re.fullmatch(r"(?:(?:la|le) )?(?:richiest[ae] (?:della parte|di parte|delle parti)|controparte|parti)|"
+    if re.fullmatch(r"(?:(?:la|le) )?(?:richiest[ae](?: (?:della parte|di parte|delle parti))?|controparte|parti)|"
                     r"(?:cosa|che cosa|cos) (?:voleva|chiedeva|ha chiesto) (?:la parte|la controparte|il ricorrente)", q):
         return "cosa ha chiesto la parte"
     if re.fullmatch(r"(?:(?:l |la |dell )?udienza|quando (?:si torna|torniamo|dobbiamo tornare)"
@@ -126,8 +176,34 @@ def _seguito_atto(q):
 
 
 def colloquio(question, state, opened):
+    from hashlib import sha256
     from web.services.lex_filo_dialogo import dialoga
-    return dialoga(question, state, opened, _colloquio, giornata)
+
+    q = norm(question)
+    if q in {"ciao grazie", "grazie ciao", "grazie mille ciao", "ciao grazie mille"}:
+        return "A presto, avvocato. Buon lavoro!", "", {}
+    text, source, after = dialoga(question, state, opened, _colloquio, giornata)
+    # Intervenire solo dopo che la lettura ha riconfermato identità, accesso e testo.
+    if (source and after.get("atto") and after["atto"] == state.get("atto")
+            and after.get("impronta") == state.get("impronta") and after.get("tema_atto")
+            and q in {"non ho capito", "scusa non ho capito", "non mi e chiaro", "me lo rispieghi",
+                      "puoi spiegarti meglio", "me lo spieghi meglio", "in parole semplici",
+                      "spiegamelo in due parole", "in breve", "in pratica", "fammi capire meglio"}):
+        digest = sha256(text.encode()).hexdigest()[:16]
+        attempt = state.get("tentativo_spiegazione", 0) + 1 if state.get("spiegazione") == digest else 1
+        after = dict(after, spiegazione=digest, tentativo_spiegazione=attempt)
+        if attempt == 2:
+            if after["tema_atto"] == "udienza":
+                text = "Il dubbio riguarda la data o il modo in cui si svolge l’udienza?"
+            else:
+                text = "Quale punto resta poco chiaro, la richiesta della parte o la decisione del giudice?"
+        elif attempt == 3:
+            text = "Prendiamo una frase alla volta. Le leggo il passaggio originale?"
+            after["proposta_atto"] = "fonte"
+        elif attempt > 3:
+            text = "Ripartiamo dal testo. " + text
+            after.pop("spiegazione")
+    return text, source, after
 
 
 def _colloquio(question, state, opened):
@@ -180,6 +256,15 @@ def _colloquio(question, state, opened):
 
 def _turno(question, state, opened):
     q = norm(question)
+    if state.get("atto_non_trovato") and not rg(question):
+        from web.services.lex_lettura_atti import nome_richiesto, tema_domanda
+
+        if (not nome_richiesto(question)
+                and not re.search(r"\b(?:documento|atto|file) (?:numero )?(?:\d+|uno|due|tre|quattro|cinque|sei|sette|otto|nove|dieci)\b", q)
+                and not re.search(r"\b(?:agenda|studio|pec|scadenze|prossima udienza)\b", q)
+                and (tema_domanda(q) or re.search(r"\b(?:fonte|quando|giudice|parte|orario|depositare)\b", q))):
+            return ("Mi manca il documento da controllare. Mi dica «documenti» per vedere "
+                    "l’elenco o mi indichi il nome esatto.", "", state)
     q = re.sub(r"^(?:(?:senti|allora|scusa|per favore|gentilmente|lex|no intendevo|volevo dire|"
                r"mi riferivo a|no mi riferivo a|mi puoi dire|mi sai dire|puoi dirmi|mi aiuti a) )+", "", q)
     if re.fullmatch(r"(?:fare il punto|facciamo il punto|mi fai il punto|fammi il punto)(?: della situazione)?", q):
@@ -299,12 +384,34 @@ def _turno(question, state, opened):
     if q in {"aiuto", "cosa puoi fare", "come puoi aiutarmi"}:
         return ("Posso consultare le pratiche e i dati a cui ha accesso, controllare agenda e PEC "
                 "o cercare un articolo nell’archivio normativo. Da dove partiamo?"), "", state
+    area, screen = area_pratica(q)
+    if area:
+        # "Questa pratica" può riferirsi al dialogo anche a scheda chiusa.
+        # "Che sto consultando" richiede invece una selezione attuale.
+        if screen:
+            key = opened
+            if not key and re.search(r"\b(?:questa pratica|questa causa|questo fascicolo)\b", q):
+                key = state.get("case")
+        else:
+            key = state.get("case") or opened
+        if key:
+            text, source, after = _scheda(area, key)
+            return prefix + text, source, after
+        if screen or area in {"economia", "telematico"}:
+            return prefix + "Quale pratica consultiamo? Mi indica il numero di ruolo e l’anno?", "", {"pending": "fascicoli"}
     if q in {"continua", "avanti", "prosegui"} and state.get("lettura"):
         from web.services.lex_lettura_norme import leggi
         return leggi(state["lettura"][0], state, prefix)
     from web.services.lex_lettura_atti import leggi_atto, nome_richiesto, richiesta
     if nome_richiesto(question) and not re.search(r"\b(?:invia|firma|deposita|cancella|crea|modifica|elimina|scrivi|redigi)\b", q):
-        return leggi_atto(question, q, state, opened)
+        try:
+            text, source, after = leggi_atto(question, q, state, opened)
+        except Clarify as exc:
+            # Una nuova selezione non riuscita non conferma il documento precedente.
+            if exc.repair:
+                raise
+            return prefix + str(exc), "", {"atto_non_trovato": True}
+        return prefix + text, source, after
     if re.search(r"\b(?:articolo|art) \d+", q):
         from web.services.lex_lettura_norme import leggi
         return leggi(q, {k: v for k, v in state.items() if k != "lettura"}, prefix)

@@ -67,4 +67,40 @@ class SourceTests(unittest.TestCase):
         check_manual_appointment_does_not_gain_an_inferred_source(case())
 
 
+class ProfileSourceTests(unittest.TestCase):
+    """Il profilo generato dalla pipeline PEC non è il nome di un allegato."""
+
+    def evidence(self, filenames, *, document="", ambiguous=False):
+        from web.services.pec_source_links import _single_indexed_document, pec_profile_source_name
+        from web.services.react_agenda_bridge import _source_evidence
+
+        profile = {
+            "_source_resolution": "ambiguous" if ambiguous else "resolved",
+            "_source_message_id": "pec-test",
+            "_single_indexed_document": _single_indexed_document(filenames),
+            "_indexed_source_name": filenames[0] if filenames else "",
+        }
+        return _source_evidence("", source_name=document or "Profilo Comunicazione.xml",
+                                indexed_source_name=pec_profile_source_name(profile), resolved_source_profile=profile)
+
+    def test_only_one_candidate_is_offered_without_certifying_its_contents(self):
+        result = self.evidence(["Comunicazione.xml", "prova.pdf.zip", "daticert.xml"])
+        self.assertEqual(result["sourceHref"], "/api/v1/ui/email/source/pec-test?name=prova.pdf.zip")
+        self.assertFalse(result["sourceVerified"])
+
+    def test_never_select_a_technical_name_or_break_a_tie_by_extension(self):
+        for names in ([], ["Comunicazione.xml"], ["a.pdf", "b.pdf.zip"], ["a.pdf", "a.pdf"],
+                      ["a.pdf", "b.pdf.p7m"], ["a.pdf", "b.tiff"], ["a.pdf", "A.PDF"],
+                      ["b.zip"], ["cartella/a.pdf"], ["a.pdf", "allegato"]):
+            with self.subTest(names=names):
+                result = self.evidence(names)
+                self.assertFalse(result["sourceHref"])
+                self.assertFalse(result["sourceVerified"])
+
+    def test_real_document_reference_and_ambiguous_message_are_preserved(self):
+        result = self.evidence(["a.pdf", "b.pdf.zip"], document="a.pdf")
+        self.assertTrue(result["sourceHref"].endswith("?name=a.pdf"))
+        self.assertFalse(self.evidence(["a.pdf"], ambiguous=True)["sourceHref"])
+
+
 if __name__=='__main__':unittest.main()

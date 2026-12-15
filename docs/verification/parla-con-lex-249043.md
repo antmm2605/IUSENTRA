@@ -27,6 +27,8 @@ Nessun dato, documento o riferimento dello studio è riportato in questo file.
 - sintassi JavaScript e controllo delle differenze: positivi;
 - impronta SHA-256 di `AgendaPage.tsx` concordante con la provenienza del
   bundle remoto.
+- chiave cache dello script Lex allineata alla sua impronta in entrambe le
+  shell, dopo la regressione rilevata dallo shard core remoto.
 
 ## Stato e limiti
 

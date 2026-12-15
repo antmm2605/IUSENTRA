@@ -443,7 +443,7 @@ def events(kind, q, question, state, now, offset, case, client):
                     "Orario di deposito non verificato: consulta il provvedimento"
                 )
                 continue
-            slots.append((dt.replace(second=0, microsecond=0), detail, ref))
+            slots.append((dt.replace(second=0, microsecond=0), detail, ref, event))
             items.append(f"{dt:%d/%m/%Y alle %H:%M}, {detail}")
         if notes and not offset:
             earlier = [n for n in notes if not slots or n[0] <= slots[0][0].date()]
@@ -503,6 +503,73 @@ def events(kind, q, question, state, now, offset, case, client):
     return (prefix + title + f": {len(items)}. " + ". ".join(page) + "." + warning
             + (" Di’ “continua” per proseguire." if more else "")), source, state
 
+def _hearing_key(event):
+    """Nel contesto firmato solo il giorno e un'impronta, mai il testo delle note."""
+    from hashlib import sha256
+
+    if not getattr(event, "id", ""):
+        return None
+    identity = (event.id, event.data_ora_dt.isoformat(), getattr(event, "id_fascicolo", ""),
+                getattr(event, "id_cliente", ""), rg(event.procedimento), event.tribunale)
+    return [event.data_ora_dt.date().isoformat(), sha256(repr(identity).encode()).hexdigest()]
+
+
+def _hearing_kind(event):
+    # Una domanda di parte o una fissazione generica non provano il tipo di udienza.
+    when = event.data_ora_dt
+    note = norm(getattr(event, "note", ""))
+    match = re.fullmatch(
+        r"(rinvio(?: d ufficio)?|prima fissazione)"
+        r"(?: (?:decorrenza|data) (\d{1,2}) (\d{1,2}) (\d{4}) ore (\d{1,2}) (\d{2}))?", note)
+    if not match or (match[2] and tuple(map(int, match.groups()[1:])) != (
+            when.day, when.month, when.year, when.hour, when.minute)):
+        return ""
+    return match[1].replace("d ufficio", "d’ufficio")
+
+
+def hearing_detail(state, *, source=False):
+    if not db.allowed("agenda.leggi"):
+        raise PermissionError
+    case = db.case_by_id(state["case"]) if state.get("case") else None
+    if state.get("case") and not case:
+        raise PermissionError
+    key = state.get("hearing_key")
+    if not key:
+        raise Clarify("Di quale udienza parliamo? Mi indichi il fascicolo e la data.")
+    day = date.fromisoformat(key[0])
+    rows = [e for e in db.appointments(day, day, True) if _hearing_key(e) == key and not written_hearing(e)]
+    if case:
+        ref = reference(case)
+        rows = [e for e in rows if e.id_fascicolo == case.id and
+                (not ref or not rg(e.procedimento) or rg(e.procedimento) == ref)]
+    if len(rows) != 1:
+        return "Non ritrovo la stessa voce. Devo ricontrollare la prossima udienza.", "Agenda", {}
+    event = rows[0]
+    kind = _hearing_kind(event)
+    when = event.data_ora_dt
+    date_time = f"{when:%d/%m/%Y} alle {when:%H:%M}"
+    past = " La data è già trascorsa." if when < datetime.now(db.ROME).replace(tzinfo=None) else ""
+    mode = "source" if source else "kind"
+    last = state.get("hearing_detail")
+    if last == mode or (last == "source" and not source and kind):
+        mode = "detail"
+    if mode == "source":
+        text = f"Ho letto la voce del {date_time} in agenda."
+        if kind:
+            text += f" La nota riporta «{kind}»."
+        text += " Per verificare la decisione del giudice occorre il provvedimento."
+    elif not kind and mode == "kind":
+        text = (f"Per il {date_time} l’agenda non distingue tra rinvio e prima fissazione. "
+                "Per chiarirlo serve il provvedimento.")
+    elif not kind:
+        text = "Dall’agenda ricavo solo la data e l’ora. Mi indica quale documento leggere?"
+    elif mode == "detail":
+        text = f"La nota in agenda riporta «{kind}» per il {date_time}. Per confermarlo serve l’atto."
+    else:
+        text = f"In agenda l’udienza del {date_time} risulta come {kind}. Resta da verificare il provvedimento."
+    return text + past, "Agenda", dict(state, hearing_detail=mode)
+
+
 def hearing_slot(slots, offset, prefix, state, question):
     """Mantiene insieme le udienze simultanee quando si chiede la prossima."""
     if offset >= len(slots):
@@ -515,6 +582,8 @@ def hearing_slot(slots, offset, prefix, state, question):
     page = slots[offset:min(end, offset + 3)]
     date_time = f"il {when:%d/%m/%Y} alle {when:%H:%M}"
     if count == 1:
+        if not state.get("client"):
+            state["hearing_key"] = _hearing_key(page[0][3])
         text = f"La prossima udienza in agenda, escluse le trattazioni scritte, è {date_time}. {page[0][1]}."
     else:
         text = f"Ci sono {count} udienze in contemporanea {date_time}. "

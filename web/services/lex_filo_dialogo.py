@@ -65,6 +65,12 @@ _CONFERMA = re.compile(
 _FONTE = re.compile(
     r"(?:(?:e|ma|quindi|mi dai|mi dici|mi indichi|qual e|puoi indicarmi) )*la fonte(?: per favore)?"
     r"|da quale documento|dove (?:lo leggi|sta scritto|l hai letto)")
+_RINVIO = re.compile(
+    r"(?:(?:ma|quindi|allora|mi confermi che|mi dici se|l udienza|questa udienza) )*"
+    r"(?:(?:e |si tratta di )?(?:un |una )?(?:rinvio|prima fissazione)"
+    r"(?: (?:o|oppure) (?:un |una )?(?:rinvio|prima fissazione))?"
+    r"|(?:e |e stata |l hanno |hanno )?(?:rinviata|spostata|differita|rinviato l udienza))"
+    r"(?: d ufficio)?")
 
 
 def _discordanza(state, fonte, deposito):
@@ -155,6 +161,12 @@ def dialoga(question, state, opened, turno, giornata):
         return "Posso consultare i dati, ma non eseguire operazioni. Non ho modificato nulla.", "", state
     if rg(question):
         return turno(question, state, opened)
+    if state.get("topic") == "udienze" and state.get("hearing_refs") and not state.get("atto"):
+        source = bool(_FONTE.fullmatch(q) or q in {"da dove ricavi questa data", "da dove lo ricavi",
+                                                 "da dove viene questa data", "dove hai letto questa data"})
+        if source or _RINVIO.fullmatch(q):
+            from web.services.lex_colloquio_studio import hearing_detail
+            return hearing_detail(state, source=source)
     book = _bookmark(state)
     pending = state.get("proposta_atto")
     if pending and book and q in _YES:

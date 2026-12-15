@@ -798,3 +798,97 @@ def test_invito_non_assorbe_ordine_successivo():
     from web.services.lex_lettura_atti import _passaggio_invito
 
     assert not _passaggio_invito("P.Q.M. INVITA le parti a conciliare; ORDINA il deposito entro le ore 13.00.")
+
+
+@pytest.fixture
+def udienza_lex(colloquio_atti, monkeypatch):
+    from datetime import datetime, timedelta
+    from types import SimpleNamespace
+    from web.services import lex_colloquio_studio as studio
+
+    ask, _, _, access = colloquio_atti
+    when = (datetime.now(studio.db.ROME) + timedelta(days=14)).replace(
+        hour=11, minute=45, second=0, microsecond=0, tzinfo=None)
+    event = SimpleNamespace(id="udienza-fittizia", id_fascicolo="caso-fittizio", id_cliente="",
+                            procedimento="RG 42/2031", tribunale="Tribunale di prova", titolo="Udienza",
+                            data_ora_dt=when, note=f"Rinvio d’ufficio. Decorrenza: {when:%d/%m/%Y ore %H:%M}.")
+    rows = [event]
+    monkeypatch.setattr(studio.db, "appointments", lambda start, end, hearing: list(rows) if hearing else [])
+    monkeypatch.setattr(studio, "written_hearing", lambda e: getattr(e, "written", False))
+    return ask, event, rows, access
+
+
+def test_rinvio_agenda_e_fonte(udienza_lex):
+    ask, event, _, _ = udienza_lex
+    first = ask("Prossima udienza di questa pratica")
+    assert "11:45" in first["text"]
+    detail = ask("È un rinvio o una prima fissazione?", first["context"])
+    assert "rinvio d’ufficio" in detail["text"] and detail["source"] == "Agenda"
+    source = ask("Da dove ricavi questa data?", detail["context"])
+    assert "agenda" in source["text"].lower() and "provvedimento" in source["text"]
+    again = ask("L’udienza è stata rinviata?", source["context"])
+    assert "rinvio" in again["text"] and len({detail["text"], source["text"], again["text"]}) == 3
+    event.note = "Prima fissazione"
+    changed = ask("È un rinvio?", again["context"])
+    assert "prima fissazione" in changed["text"] and "d’ufficio" not in changed["text"]
+
+
+@pytest.mark.parametrize("note", ["Istanza di rinvio", "Nessun rinvio", "Fissazione udienza",
+                                  "Rinvio d’ufficio. Decorrenza: 01/01/2001 ore 11:45.",
+                                  "Rinvio richiesto ma respinto", "Rinvio d’ufficio revocato"])
+def test_rinvio_non_deducibile(udienza_lex, note):
+    ask, event, _, _ = udienza_lex
+    event.note = note
+    first = ask("Quando è la prossima udienza?")
+    answer = ask("È stata rinviata?", first["context"])
+    assert "non distingue" in answer["text"] and answer["source"] == "Agenda"
+
+
+@pytest.mark.parametrize("change", ["id", "fascicolo", "accesso", "note_scritte", "simultanee", "orario"])
+def test_rinvio_ricontrolla_evento_e_accesso(udienza_lex, change):
+    from copy import copy
+    from datetime import timedelta
+
+    ask, event, rows, access = udienza_lex
+    if change == "simultanee":
+        rows.append(copy(event))
+        rows[-1].id = "seconda"
+    first = ask("Prossima udienza di questa pratica")
+    assert "11:45" in first["text"]
+    if change == "id":
+        event.id = "nuova"
+    elif change == "fascicolo":
+        event.id_fascicolo = "altro"
+    elif change == "accesso":
+        access["fascicolo"] = False
+    elif change == "note_scritte":
+        event.written = True
+    elif change == "orario":
+        event.data_ora_dt += timedelta(hours=1)
+    result = ask("È un rinvio?", first["context"])
+    assert "rinvio d’ufficio" not in result["text"] and "11:45" not in result["text"]
+    assert any(word in result["text"] for word in ("permessi", "quale udienza", "ricontrollare"))
+
+
+def test_rinvio_revoca_agenda_e_richiesta_di_modifica(udienza_lex, monkeypatch):
+    from web.services import lex_colloquio_studio as studio
+
+    ask, event, _, _ = udienza_lex
+    first = ask("Quando è la prossima udienza?")
+    change = ask("Sposta l’udienza", first["context"])
+    assert "Non ho modificato nulla" in change["text"]
+    monkeypatch.setattr(studio.db, "allowed", lambda permission: permission != "agenda.leggi")
+    denied = ask("Da dove ricavi questa data?", first["context"])
+    assert "permessi" in denied["text"] and "11:45" not in denied["text"]
+
+
+def test_rinvio_non_ripete_dubbio_e_rilegge_nota(udienza_lex):
+    ask, event, _, _ = udienza_lex
+    event.note = "Richiesta di rinvio"
+    first = ask("Quando è la prossima udienza?")
+    detail = ask("È un rinvio?", first["context"])
+    again = ask("È stata spostata?", detail["context"])
+    assert detail["text"] != again["text"] and "solo la data" in again["text"]
+    event.note = f"RINVIO D'UFFICIO. Decorrenza: {event.data_ora_dt:%d/%m/%Y ore %H:%M}."
+    source = ask("Mi dai la fonte?", again["context"])
+    assert "rinvio d’ufficio" in source["text"] and source["source"] == "Agenda"

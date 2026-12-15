@@ -331,6 +331,8 @@ def passaggio(body, tema):
             assigned = re.search(r"\b(?:assegna|concede)\b[^;]{1,550}(?:;|$)", before, re.I)
             if assigned and re.search(TEMI[tema], assigned[0], re.I):
                 return assigned[0]
+            # L'invito da solo non prova che sia stato assegnato un termine.
+            hits = [c for c in hits if not _invito_orario(c)]
         if tema == "termini":
             specific = [c for c in hits if re.search(r"\b(?:assegna|concede|entro|sino a\w*|fino a\w*|non oltre|giorni)\b", c, re.I)]
             hits = specific or hits
@@ -447,6 +449,11 @@ def _invito_orario(order):
     match = re.search(r"\binvita\b(?:(?!\b(?:assegna|ordina|dispone|fissa|manda)\b).){0,2300}?"
                       r"\bentro\s+le\s+ore\s+([012]?\d[.:][0-5]\d)\b", order, re.I)
     return match[1].replace(".", ":").zfill(5) if match else ""
+
+
+def _passaggio_invito(body):
+    clauses = _clausole_correnti(dispositivo(_testo_prima_della_firma(body)), "termini")
+    return next((c for c in clauses if _invito_orario(c)), "")
 
 
 def _modalita_udienza(body, simple):
@@ -574,13 +581,15 @@ def leggi_atto(question, q, state, opened):
                 parts.append(f"{alert}{title}: «{excerpt}»")
         if not parts:
             return intro + "Non trovo passaggi sufficienti per un riepilogo affidabile.", source, after
-        hour = _invito_orario(dispositivo(body))
+        hour = _invito_orario(_passaggio_invito(body))
         if hour:
             parts.append(f"Le {hour} figurano nell’invito ai difensori.")
         return intro + " ".join(parts), source, after
     if previous and q in _DOMANDA_FONTE:
         last_topic = state.get("tema_atto")
         passage = passaggio(body, last_topic) if last_topic in TEMI else ""
+        if last_topic == "invito":
+            passage = short(_passaggio_invito(body), 700)
         if last_topic == "confronto":
             party, judge = passaggio(body, "domande"), passaggio(body, "termini")
             if party and judge:
@@ -603,9 +612,20 @@ def leggi_atto(question, q, state, opened):
                 "Quale vuole verificare per primo?", source, after)
     if tema:
         sample = passaggio(body, tema)
-        if tema in {"decisione", "termini", "udienza"} and sample:
-            hour = _invito_orario(dispositivo(body))
-            if hour:
+        if tema in {"decisione", "termini", "udienza"}:
+            hour = _invito_orario(_passaggio_invito(body))
+            if hour and tema == "termini" and not sample:
+                after["tema_atto"] = "invito"
+                return (intro + f"Trovo le {hour} nell’invito ai difensori. "
+                        "Da questo passaggio non posso confermare una scadenza vincolante.", source, after)
+            if (hour and tema == "termini" and previous and q == "termine orario invito"
+                    and re.match(r"(?:assegna|concede)\b", sample, re.I)
+                    and not re.search(r"\b(?:or[ae]|entro le|\d{1,2}[:.]\d{2})\b", sample, re.I)):
+                after["tema_atto"] = "invito"
+                return (intro + _avviso_data(sample) + f"Le {hour} compaiono nell’invito ai difensori. "
+                        f"Non posso confermare che quell’orario sia tassativo. Il giudice scrive «{sample}».",
+                        source, after)
+            if hour and sample and q != "termine rettifica":
                 intro += (f"Le {hour} sono indicate nell’invito ai difensori. "
                           "Distinguo l’invito dal termine assegnato. ")
         if tema == "domande" and not sample:
@@ -621,6 +641,8 @@ def leggi_atto(question, q, state, opened):
 
         if tema in {"decisione", "termini", "udienza"} and not sample:
             return intro + "Non posso confermarlo dal dispositivo. Verifichi il provvedimento originale.", source, after
+        if tema == "termini" and q == "termine rettifica":
+            return intro + f"Per il termine, il giudice scrive «{sample}».", source, after
         if tema == "termini":
             intro += "Riporto il testo, senza calcolare la scadenza. "
         title = {"domande": "La richiesta di parte", "decisione": "La decisione del giudice",

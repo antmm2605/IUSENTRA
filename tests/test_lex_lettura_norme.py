@@ -607,3 +607,68 @@ def test_ricontrolla_discordanza_dopo_rettifica(colloquio_atti, monkeypatch):
     assert "Riapra" in answer["text"] and not answer["source"]
     current.eliminato_il = "2026-03-01"
     assert "disponibile" in ask("La data è confermata?", ctx)["text"]
+
+
+# Processo civile, trattazione scritta e fissazione di udienza, art. 127-ter c.p.c.
+# Formula di riferimento, G.U. consultata il 15/12/2026
+# https://www.gazzettaufficiale.it/eli/gu/2026/12/05/141/p2/pdf#page=46
+# Gli orari, gli inviti e le date sono varianti sintetiche per distinguere le clausole.
+@pytest.mark.parametrize("orario", [
+    "Le undici e trenta sono tassative?", "Ma le 11:30 sono vincolanti?",
+    "È un orario obbligatorio?", "È solo un invito?",
+])
+def test_orario_e_rettifica_non_ripetono_il_termine(colloquio_atti, orario):
+    ask, current, _, _ = colloquio_atti
+    current.body = ("Decreto. Il giudice DISPONE la sostituzione con note scritte; "
+                    "ASSEGNA alle parti termine perentorio sino alla data della predetta udienza; "
+                    "INVITA i difensori al deposito entro le ore 11.30 del giorno di scadenza.")
+    start = ask("Leggi Ordinanza note scritte.pdf.p7m")
+    due = ask("Entro quando dobbiamo depositare le note?", start["context"])
+    hour = ask(orario, due["context"])
+    assert "perentorio" in due["text"]
+    assert hour["text"] != due["text"] and "11:30" in hour["text"]
+    assert "invito" in hour["text"] and "perentorio" in hour["text"]
+    assert "INVITA i difensori" in ask("Mi dai la fonte?", hour["context"])["text"]
+    correction = ask("No, intendevo il termine per le note", hour["context"])
+    assert "perentorio" in correction["text"] and "11:30" not in correction["text"]
+    assert "fissazione" in correction["text"]
+    assert "ASSEGNA" in ask("Dove sta scritto?", correction["context"])["text"]
+
+
+def test_orario_anche_nel_termine_non_ridotto_a_invito(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    current.body = ("P.Q.M. ASSEGNA termine perentorio entro le ore 15:00 del 23/05/2032; "
+                    "INVITA i difensori al deposito entro le ore 11.30.")
+    start = ask("Leggi Ordinanza note scritte.pdf.p7m")
+    hour = ask("Le quindici sono tassative?", start["context"])
+    assert "15:00" in hour["text"] and "perentorio" in hour["text"]
+
+
+def test_domanda_orario_senza_termine_assegnato(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    current.body = "P.Q.M. DISPONE lo scambio di note; INVITA i difensori al deposito entro le ore 11.30."
+    start = ask("Leggi Ordinanza note scritte.pdf.p7m")
+    hour = ask("Le 11:30 sono tassative?", start["context"])
+    assert "invito" in hour["text"] and "termine assegnato" not in hour["text"]
+    assert "non posso" in hour["text"].lower()
+
+
+def test_fonte_invito_ricontrolla_il_documento(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    current.body = "P.Q.M. DISPONE lo scambio di note; INVITA i difensori al deposito entro le ore 11.30."
+    start = ask("Leggi Ordinanza note scritte.pdf.p7m")
+    hour = ask("È solo un invito?", start["context"])
+    current.body = "P.Q.M. Il giudice revoca il provvedimento."
+    source = ask("Dove sta scritto?", hour["context"])
+    assert "cambiato" in source["text"] and not source["source"] and not source["context"]
+
+
+def test_rinvio_futuro_non_e_un_termine_di_deposito(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    current.body = ("Verbale. La parte chiede un termine di quaranta giorni. "
+                    "P.Q.M. Il giudice RINVIA l’udienza al 12/04/2094 ore 12:45.")
+    start = ask("Leggi Ordinanza note scritte.pdf.p7m")
+    hearing = ask("Quando si torna davanti al giudice?", start["context"])
+    assert "12/04/2094" in hearing["text"] and "trascorsa" not in hearing["text"]
+    due = ask("Entro quando dobbiamo depositare?", hearing["context"])
+    assert "12/04/2094" not in due["text"] and "quaranta" not in due["text"]

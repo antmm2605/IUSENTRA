@@ -8,6 +8,7 @@ from web.services.lex_lettura_atti import leggi_atto
 _TOPICS = {
     "domande": ("la richiesta della parte", "cosa ha chiesto la parte"),
     "decisione": ("la decisione del giudice", "cosa ha deciso il giudice"),
+    "invito": ("l’orario nell’invito", "termine orario invito"),
     "termini": ("il termine per il deposito", "quale termine ha assegnato il giudice"),
     "udienza": ("la data dell’udienza", "udienza"),
     "confronto": ("la differenza fra richiesta e decisione", "confronta quanto chiesto e quanto deciso dal giudice"),
@@ -23,6 +24,14 @@ _MODALITA = re.compile(
     r"(?: o (?:da remoto|in presenza|cartolare|con (?:le )?note(?: scritte)?))?"
     r"|(?:bastano|sono sufficienti|servono|dobbiamo depositare) (?:le )?note(?: scritte)?"
     r"|come si (?:svolge|svolgera|tiene) l udienza)(?: per favore)?")
+_ORARIO_INVITO = re.compile(
+    r"(?:(?:e|ma|quindi|allora|invece|scusa) )*"
+    r"(?:(?:le (?:ore )?[a-z0-9]+(?: (?:e )?[a-z0-9]+)?|l orario|quell orario|questo orario) "
+    r"(?:sono |e )?(?:davvero |proprio )?(?:tassativ[oe]|vincolant[ei]|obbligator(?:io|ie)|perentori[oe])"
+    r"|(?:e |sono )?(?:solo )?un invito|(?:e |un |e un )?orario (?:tassativo|vincolante|obbligatorio))")
+_RETTIFICA_TERMINE = re.compile(
+    r"(?:no |scusa )?(?:intendevo|volevo sapere|mi riferivo a) (?:il|al|la|alla) "
+    r"(?:termine|scadenza)(?: (?:per le note|delle note|per il deposito|del deposito)(?: scritte)?)?")
 _SCADENZA_NOTE = re.compile(
     r"(?:(?:e|ma|quindi|allora|scusa|invece) )*(?:entro quando|fino a quando|per quando|quanti giorni)"
     r"(?: (?:dobbiamo|devo|abbiamo|possiamo|vanno|si possono|le|per|ho|tempo|depositare|depositarle|"
@@ -178,6 +187,10 @@ def dialoga(question, state, opened, turno, giornata):
             return "Va bene. Restiamo sullo stesso documento.", "", book
     if _MODALITA.fullmatch(q):
         return leggi_atto(question, "modalita udienza", book, "")
+    if _ORARIO_INVITO.fullmatch(q):
+        return _read("invito", book)
+    if _RETTIFICA_TERMINE.fullmatch(q):
+        return leggi_atto(question, "termine rettifica", book, "")
     if _SCADENZA_NOTE.fullmatch(q):
         return _read("termini", book)
     if q in {"me lo ripeti", "ripeti", "non ho sentito", "puoi ripetere", "puoi ripeterlo", "come dicevi"}:

@@ -517,7 +517,36 @@ def _hearing_key(event):
 def _hearing_kind(event):
     # Una domanda di parte o una fissazione generica non provano il tipo di udienza.
     when = event.data_ora_dt
-    note = norm(getattr(event, "note", ""))
+    raw = str(getattr(event, "note", "") or "")
+    # Agenda mostra le righe di arrivo come un'unica frase. Leggere i campi
+    # originali senza troncarli e rifiutare descrizioni o decorrenze discordanti.
+    labels = set()
+    dates = set()
+    for line in raw.splitlines():
+        key, sep, value = line.strip().partition(":")
+        if not sep:
+            continue
+        field = norm(key)
+        if field in {"evento", "descrizione evento"}:
+            labels.add(norm(value))
+        elif field == "decorrenza letta":
+            dates.add(value.strip().rstrip("."))
+        elif field == "termine proposto":
+            return ""
+    if labels or dates:
+        if len(labels) != 1 or len(dates) != 1:
+            return ""
+        if re.search(r"\b(?:revocat\w*|annullat\w*|respint\w*|rettific\w*|istanza|richiest\w*)\b", norm(raw)):
+            return ""
+        stamp = dates.pop()
+        if not re.fullmatch(r"\d{4}-\d\d-\d\d[T ]\d\d:\d\d(?::\d\d(?:\.\d+)?)?(?:Z|[+-]\d\d:\d\d)?", stamp):
+            return ""
+        if db.instant(stamp) != when:
+            return ""
+        label = labels.pop()
+        return {"rinvio d ufficio": "rinvio d’ufficio", "rinvio": "rinvio",
+                "prima fissazione": "prima fissazione"}.get(label, "")
+    note = norm(raw)
     match = re.fullmatch(
         r"(rinvio(?: d ufficio)?|prima fissazione)"
         r"(?: (?:decorrenza|data) (\d{1,2}) (\d{1,2}) (\d{4}) ore (\d{1,2}) (\d{2}))?", note)

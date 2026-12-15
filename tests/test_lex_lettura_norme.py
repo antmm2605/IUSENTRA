@@ -892,3 +892,31 @@ def test_rinvio_non_ripete_dubbio_e_rilegge_nota(udienza_lex):
     event.note = f"RINVIO D'UFFICIO. Decorrenza: {event.data_ora_dt:%d/%m/%Y ore %H:%M}."
     source = ask("Mi dai la fonte?", again["context"])
     assert "rinvio d’ufficio" in source["text"] and source["source"] == "Agenda"
+
+
+@pytest.mark.parametrize("label", ["Evento", "Descrizione evento", "Evento e descrizione"])
+def test_rinvio_campi_originali_agenda(udienza_lex, label):
+    ask, event, _, _ = udienza_lex
+    note = "Evento: RINVIO D'UFFICIO\nDescrizione evento: Rinvio d’ufficio." if label == "Evento e descrizione" else (
+        f"{label}: RINVIO D'UFFICIO")
+    event.note = f"Fonte: test interno\n{note}\nDecorrenza letta: {event.data_ora_dt.isoformat()}\nHash: fittizio"
+    first = ask("Prossima udienza di questa pratica")
+    follow = ask("È un rinvio o una prima fissazione?", first["context"])
+    source = ask("Da dove ricavi questa data?", follow["context"])
+    confirm = ask("L’udienza è stata rinviata?", source["context"])
+    for result in (follow, source, confirm):
+        assert result["source"] == "Agenda" and "rinvio d’ufficio" in result["text"]
+        assert "11:45" in result["text"] and "fittizio" not in result["text"] and "test interno" not in result["text"]
+    assert "provvedimento" in source["text"]
+    assert len({result["text"] for result in (follow, source, confirm)}) == 3
+
+
+@pytest.mark.parametrize("extra", ["Evento: Prima fissazione", "Descrizione evento: Richiesta di rinvio",
+                                    "Decorrenza letta: 2001-01-01T11:45:00", "Decorrenza letta: ignota",
+                                    "Rinvio revocato", "Termine proposto: deposito note"])
+def test_rinvio_note_discordanti(udienza_lex, extra):
+    ask, event, _, _ = udienza_lex
+    event.note = f"Evento: RINVIO D'UFFICIO\nDecorrenza letta: {event.data_ora_dt.isoformat()}\n{extra}"
+    first = ask("Prossima udienza di questa pratica")
+    follow = ask("È un rinvio?", first["context"])
+    assert "non distingue" in follow["text"] and "d’ufficio" not in follow["text"]

@@ -33,6 +33,14 @@ def giornata(day):
     return " ".join(sections), " · ".join(sources), {}
 
 
+_ELENCO_DOCUMENTI = re.compile(
+    r"(?:(?:quali|che) (?:documenti|atti|file)(?: abbiamo| ci sono| risultano| sono presenti)?"
+    r"|(?:mostrami|mi mostri|mi fai vedere|fammi vedere|elenca|elencami|posso vedere) "
+    r"(?:i documenti|gli atti|i file)|(?:che )?cosa c e tra (?:gli atti|i documenti))"
+    r"(?: (?:nel|del|in questo|di questo) fascicolo| (?:nella|della|in questa|di questa) pratica)?"
+    r"(?: per favore)?")
+
+
 def storico(kind, state, opened, offset=0):
     key = state.get("case") or opened
     if not key:
@@ -220,9 +228,14 @@ def _turno(question, state, opened):
             state.get("atto") and re.search(r"\b(?:tassativ\w*|perentori\w*|entro le ore)\b", q)):
         q = "quale termine ha assegnato il giudice"
     ordinal = re.fullmatch(r"(?:(?:leggi|apri|scelgo|intendo|no|quello|quella) )?(?:(?:il|la) )?(prim[oa]|second[oa]|terz[oa]|[123])", q)
+    if state.get("opzioni_atto") and not ordinal:
+        ordinal = re.fullmatch(
+            r"(?:leggi|apri|scelgo|intendo) (?:il |l )?(?:documento|atto|file) "
+            r"(?:numero )?(uno|due|tre|[123])", q)
     if ordinal and state.get("opzioni_atto"):
         from web.services.lex_lettura_atti import leggi_atto, documenti
-        index = int(ordinal[1])-1 if ordinal[1].isdigit() else "pst".index(ordinal[1][0])
+        token = {"uno": "1", "due": "2", "tre": "3"}.get(ordinal[1], ordinal[1])
+        index = int(token)-1 if token.isdigit() else "pst".index(token[0])
         if index >= len(state["opzioni_atto"]):
             raise Clarify("Mi indichi uno dei numeri appena elencati.")
         item = db.case_by_id(state["case"])
@@ -303,8 +316,9 @@ def _turno(question, state, opened):
         q = "tribunale"
     if q in {"continua", "avanti", "gli altri", "le altre"} and state.get("history"):
         return storico(state["history"], state, "", state["offset"])
-    if q in {"documenti", "gli ultimi documenti", "ultimi documenti", "e i documenti",
-             "quali documenti sono stati caricati", "quali sono gli ultimi documenti", "mostrami i documenti"}:
+    if _ELENCO_DOCUMENTI.fullmatch(q) or q in {
+            "documenti", "gli ultimi documenti", "ultimi documenti", "e i documenti",
+            "quali documenti sono stati caricati", "quali sono gli ultimi documenti"}:
         return storico("documenti", state, opened)
     if q in {"ultime attivita", "cronologia", "le ultime attivita", "cosa e successo di recente",
              "ricostruiamo la pratica", "quali sono le ultime attivita", "storico della pratica"}:

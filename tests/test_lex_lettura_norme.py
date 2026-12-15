@@ -703,3 +703,30 @@ def test_punto_esplicito_cambia_argomento(colloquio_atti, monkeypatch):
     monkeypatch.setattr(dialogo, "resolve", lambda q, *_: (q, "Quadro di prova", {}))
     for question in ("A che punto siamo?", "A che punto è questa pratica?", "Facciamo il punto sul fascicolo"):
         assert ask(question, start["context"])["source"] == "Quadro di prova"
+
+
+@pytest.mark.parametrize("question", [
+    "Quali documenti ci sono nel fascicolo?", "Che atti abbiamo in questa pratica?",
+    "Mi fai vedere i documenti del fascicolo?", "Cosa c’è tra gli atti?",
+])
+def test_elenco_naturale_e_scelta_stabile(colloquio_atti, question):
+    ask, current, other, access = colloquio_atti
+    start = ask("Leggi documento due")
+    listing = ask(question, start["context"], opened="")
+    assert listing["source"] == "Fascicolo · documenti"
+    assert current.nome_portale in listing["text"] and other.nome_portale in listing["text"]
+    current.data_caricamento = "2026-01-05"
+    selected = ask("Leggi documento due", listing["context"], opened="")
+    assert current.nome_portale in selected["source"] and "dieci" in selected["text"]
+    access["fascicolo"] = False
+    assert "permessi" in ask(question, start["context"], opened="")["text"]
+
+
+def test_elenco_non_assorbe_un_riferimento_esplicito(colloquio_atti, monkeypatch):
+    from web.services import lex_dialogo_professionale as dialogo
+
+    ask, _, _, _ = colloquio_atti
+    start = ask("Leggi documento due")
+    monkeypatch.setattr(dialogo, "resolve", lambda q, *_: (q, "Altra ricerca", {}))
+    other = ask("Quali documenti ci sono nel fascicolo RG 98765/2090?", start["context"])
+    assert other["source"] == "Altra ricerca"

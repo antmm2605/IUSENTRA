@@ -46,6 +46,16 @@ test_lex_lettura_email e test_lex_lettura_fascicolo. Sono passati anche
 i 12 test Node sulle correzioni e il controllo locale di rendering.
 La verifica Playwright delle due viste Agenda è affidata alla CI.
 
+## Verifica dei rinvii cumulativi sulla base 325f469
+
+I test sintetici coprono il nome esatto dopo il saluto e la rettifica, la
+selezione di un file inesistente e il rischio di riutilizzare la fonte precedente.
+Per i rinvii con più elenchi di procedimenti il controllo richiede un RG
+completo in testata, un solo gruppo corrispondente e una clausola leggibile.
+Con OCR, richieste di parte o gruppi ambigui Lex deve astenersi dall'attribuire
+date. Il controllo riguarda le formulazioni coperte dai test. Restano necessari
+il confronto con l'originale e il collaudo dopo il deploy.
+
 ## Stato e limiti
 
 CI completa, deploy dello stesso SHA e accettazione sulla versione installata

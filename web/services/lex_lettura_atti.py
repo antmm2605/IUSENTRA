@@ -5,6 +5,7 @@ from hashlib import sha256
 
 from web.services import lex_colloquio_fonti as db
 from web.services.lex_colloquio_studio import Clarify, label, norm, reference, resolve, rg, short
+from web.services.lex_rinvii_cumulativi import gruppo_rinvio
 
 TEMI = {
     "decisione": r"\bp\W*q\W*m\b|\b(?:dispone|ordina|decide|condanna|dichiara|accoglie|rigetta|revoca|fissa|anticipa|rinvia|sostituisce)\b",
@@ -113,6 +114,11 @@ def per_nome(docs, names, query):
 
 def nome_richiesto(question):
     text = question.strip().rstrip("?!")
+    text = re.sub(r"^(?:(?:buon ?giorno|buona ?sera|ciao|salve|lex|senti|per favore)[, !]+){1,4}",
+                  "", text, flags=re.I)
+    text = re.sub(r"^(?:no[, ]+)?(?:mi riferivo al|intendevo il|volevo dire il)\s+"
+                  r"(?=(?:file|documento|atto)\s+)", "leggi il ", text, flags=re.I)
+    text = re.sub(r"[., ]+(?:qual [èe] la fonte|per favore|grazie)$", "", text, flags=re.I)
     verb = re.match(r"(?:(?:lex|per favore|mi|puoi)\s+){0,4}(?:leggi(?:mi)?|analizza|riassumi|esamina|cosa dice)\s+", text, re.I)
     rest = text[verb.end():] if verb else text
     doc = re.search(r"\b(?:documento|file|atto)\s+", rest, re.I)
@@ -125,9 +131,9 @@ def nome_richiesto(question):
         return ""
     if rest.startswith(("«", "“", '"')) and rest.rstrip(".").endswith(("»", "”", '"')):
         return rest.rstrip(".")[1:-1].strip()
+    if re.fullmatch(r"[^/\\]{1,180}\.(?:pdf|docx|p7m|eml)(?:\.p7m)?\.?", rest, re.I):
+        return rest.rstrip(".")
     if not doc:
-        if verb and re.fullmatch(r"[^/\\]{1,180}\.(?:pdf|docx|p7m|eml)(?:\.p7m)?", rest, re.I):
-            return rest
         return ""
     if not explicit and re.fullmatch(r"(?:numero )?(?:\d+|uno|due|tre|quattro|cinque|sei|sette|otto|nove|dieci)"
                                      r"(?: .*)?|(?:del |nel |di |rg |r g ).*", norm(rest)):
@@ -382,9 +388,13 @@ def _rg_intestazione(text):
     # Solo RG espliciti in intestazione. Escludere date, norme e citazioni successive.
     header = re.split(r"\b(?:P\W*Q\W*M|dispone|fissa|assegna|ordina|premesso|ritenuto|letto|rilevato)\b",
                       text[:550], maxsplit=1, flags=re.I)[0]
-    return {f"{int(m[1])}/{m[2]}" for m in re.finditer(
+    found = {f"{int(m[1])}/{m[2]}" for m in re.finditer(
         r"\b(?:r\s*\.?\s*g\s*\.?|registro generale)\s*(?:(?:n(?:umero)?\.?|[°º:])\s*)*"
         r"(\d{1,8})\s*[/\-]\s*((?:19|20)\d\d)\b", header, re.I)}
+    found.update(f"{int(m[1])}/{m[2]}" for m in re.finditer(
+        r"\bproc(?:edimento|\.)\s*n\s*[.°º:]?\s*(\d{1,8})\s*/\s*((?:19|20)\d\d)\s+"
+        r"r\.?\s*g\.?(?:[a-z]{1,3})?\b", header, re.I))
+    return found
 
 
 def _prima_pagina(case, doc):
@@ -582,6 +592,34 @@ def leggi_atto(question, q, state, opened):
     tema = tema_domanda(q)
     if previous and state.get("impronta") != digest:
         return "Il testo è cambiato. Selezioni di nuovo il documento.", "", {}
+    if requested and re.search(r"\bqual e la fonte$", norm(question)):
+        return (warning + " " if warning else "") + f"La fonte è «{name}», nel fascicolo {label(case)}.", source, after
+    if (tema in {"udienza", "termini", "decisione", "confronto"} or q in _DOMANDA_FONTE
+            or q == "riepilogo atto corrente" or re.search(r"\b(?:riassum\w*|analizz\w*|esamina|dice|prevede)\b", q)):
+        group = gruppo_rinvio(body, reference(case) if not warning else "")
+        if group is not None:
+            if not group or origine == "ocr":
+                if q in _DOMANDA_FONTE:
+                    return (f"La fonte è «{name}». Controlli dove compare il nostro RG negli elenchi "
+                            "che precedono ciascun rinvio.", source, after)
+                subject = "il termine per le note" if tema == "termini" else "la data del rinvio"
+                return (intro + f"Non posso confermare {subject}. Il provvedimento riguarda più cause "
+                        "e non riesco a verificare il gruppo del nostro RG. Controlliamo l’elenco nell’originale?",
+                        source, after)
+            if tema == "confronto":
+                intro += "Questo passaggio riguarda il rinvio. Non lo uso per ricostruire la richiesta di parte. "
+            if q in _DOMANDA_FONTE:
+                intro += f"Nel documento «{name}», subito dopo l’elenco che comprende il nostro RG, leggo "
+            else:
+                intro += _avviso_data(group)
+                if tema == "termini" and "note scritte" not in group.lower():
+                    intro += ("Il termine per le note non compare nel nostro gruppo. "
+                              "Non estendo alla pratica le indicazioni di un altro gruppo. ")
+                intro += "Per il nostro RG leggo "
+            if q in _DOMANDA_FONTE:
+                tema = state.get("tema_atto")
+            after["tema_atto"] = tema if tema in {"udienza", "termini"} else "udienza"
+            return intro + f"«sono rinviati {group}».", source, after
     if previous and q in {"modalita udienza", "modalita udienza semplice"}:
         answer = _modalita_udienza(body, q.endswith("semplice"))
         after["tema_atto"] = "udienza"
@@ -711,6 +749,13 @@ def quadro_atti(case, docs, letture, names, offset=0):
         if warning:
             title += ". " + warning
         sources.append(f"{ids[doc.id]} ({origin.upper()})")
+        group = gruppo_rinvio(body, reference(case) if not warning else "")
+        if group is not None:
+            if not group or origin == "ocr":
+                lines.append(title + ". Più gruppi di cause. Verifichi il gruppo del nostro RG nell’originale.")
+            else:
+                lines.append(title + ". " + _avviso_data(group) + f"Per il nostro RG leggo «sono rinviati {group}».")
+            continue
         samples = []
         for tag in ("decisione", "termini", "domande", "udienza", "motivazione", "importi"):
             sample = passaggio(body, tag)

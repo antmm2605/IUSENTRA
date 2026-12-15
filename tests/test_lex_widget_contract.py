@@ -273,3 +273,106 @@ def test_scheda_correzione_e_stato_registrato(colloquio_atti):
     assert corrected["source"] == "Fascicolo · allineamento telematico"
     assert "02/02/2026" in corrected["text"] and "in attesa" in corrected["text"]
     assert "Numero 1" not in corrected["text"]
+
+
+@pytest.mark.parametrize("filename", ["Verbale di prova.pdf", "00001.pdf", "Esempio.pdf.p7m"])
+def test_scheda_saluto_e_rettifica_rispettano_il_nome(colloquio_atti, filename):
+    ask, current, other, _ = colloquio_atti
+    current.nome_portale = filename
+    answer = ask(f"Buonasera Lex, leggi il documento {filename}")
+    assert filename in answer["source"] and other.nome_portale not in answer["source"]
+    assert answer["text"].startswith("Buonasera")
+    first = ask("Leggi documento uno")
+    correction = ask(f"No, mi riferivo al documento {filename}. Qual è la fonte?", first["context"])
+    assert filename in correction["source"] and other.nome_portale not in correction["source"]
+    assert "La fonte è" in correction["text"] and "venti giorni" not in correction["text"]
+    missing = ask("Ciao Lex, leggi il documento Assente.pdf", first["context"])
+    assert not missing["source"] and "Non trovo" in missing["text"]
+    followup = ask("E il termine?", missing["context"], opened="")
+    assert other.nome_portale not in followup["source"] and "venti giorni" not in followup["text"]
+
+
+def _rinvio_di_prova(current, numero):
+    from web.services import lex_colloquio_fonti as fonti
+    case = fonti.helpers.get_fascicoli()["caso-fittizio"]
+    case.numero_rg = f"{numero}/2001"
+    current.body = (
+        f"R.G. {numero}/2001. Il giudice dispone il rinvio delle cause come segue. "
+        "I procedimenti nn. 001/2001; 2/2001 sono rinviati all’udienza del 03.02.2002 "
+        "che si terrà in presenza. I procedimenti n. 11/2001; 12/2001 sono rinviati "
+        "all’udienza del 07.03.2002 che sostituisce con il deposito di note scritte "
+        "entro il termine perentorio del 05.03.2002.")
+
+
+def test_scheda_rinvio_cumulativo_non_importa_il_termine_altrui(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    _rinvio_di_prova(current, 1)
+    start = ask("Leggi documento due")
+    hearing = ask("A quale udienza ha rinviato il giudice per questa pratica? In presenza o con note scritte?",
+                  start["context"])
+    assert "03.02.2002" in hearing["text"] and "presenza" in hearing["text"]
+    assert "trascorsa" in hearing["text"] and "05.03.2002" not in hearing["text"]
+    notes = ask("Il termine perentorio per le note scritte riguarda anche il nostro numero di ruolo?",
+                hearing["context"])
+    assert "altro gruppo" in notes["text"] and "05.03.2002" not in notes["text"]
+    source = ask("Dove lo leggi?", notes["context"])
+    assert current.nome_portale in source["source"] and "03.02.2002" in source["text"]
+    assert "05.03.2002" not in source["text"]
+
+
+def test_scheda_rinvio_cumulativo_distingue_udienza_e_termine(colloquio_atti):
+    ask, current, _, _ = colloquio_atti
+    _rinvio_di_prova(current, 11)
+    start = ask("Leggi documento due")
+    notes = ask("Quale termine ha assegnato il giudice?", start["context"])
+    assert "05.03.2002" in notes["text"] and "perentorio" in notes["text"]
+    assert "03.02.2002" not in notes["text"] and "presenza" not in notes["text"]
+
+
+@pytest.mark.parametrize("numero", [9, 11])
+def test_scheda_rinvio_cumulativo_senza_gruppo_univoco(colloquio_atti, numero):
+    ask, current, _, _ = colloquio_atti
+    _rinvio_di_prova(current, numero)
+    current.body = current.body.replace("001/2001", "11/2001")
+    start = ask("Leggi documento due")
+    notes = ask("Quale termine ha assegnato il giudice?", start["context"])
+    assert "gruppo" in notes["text"] and "05.03.2002" not in notes["text"]
+
+
+@pytest.mark.parametrize("header,valid", [
+    ("Proc. n. 1/2001 R.G.L.", True),
+    ("Proc. n. 11/2001 R.G.L.", False),
+    ("Decreto", False),
+])
+def test_scheda_anno_breve_richiede_intestazione_concorde(colloquio_atti, header, valid):
+    ask, current, _, _ = colloquio_atti
+    _rinvio_di_prova(current, 1)
+    current.body = (current.body.replace("R.G. 1/2001.", header)
+                    .replace("nn. 001/2001; 2/2001", "recanti n. 001/01; 2/01 + sub.1")
+                    .replace("n. 11/2001; 12/2001", "recanti n .11/01; 12/01 + sub.2"))
+    start = ask("Leggi documento due")
+    answer = ask("Quando si torna in aula?", start["context"])
+    assert ("03.02.2002" in answer["text"]) is valid
+    assert "05.03.2002" not in answer["text"]
+    if not valid:
+        assert "gruppo" in answer["text"] or "discordante" in answer["text"]
+    else:
+        assert "presenza" in answer["text"] and "Non ho riscontrato" not in answer["text"]
+
+
+@pytest.mark.parametrize("problem", ["ocr", "esclusione", "richiesta", "data"])
+def test_scheda_rinvio_cumulativo_estrazione_incerta(colloquio_atti, monkeypatch, problem):
+    from web.services import lex_lettura_atti as atti
+    ask, current, _, _ = colloquio_atti
+    _rinvio_di_prova(current, 1)
+    if problem == "ocr":
+        monkeypatch.setattr(atti, "testo", lambda _case, doc, name: ("ocr", doc.body))
+    if problem == "esclusione":
+        current.body = current.body.replace("in presenza", "in presenza salvo diversa comunicazione")
+    if problem == "richiesta":
+        current.body = current.body.replace("Il giudice dispone", "La parte chiede")
+    if problem == "data":
+        current.body = current.body.replace("03.02.2002", "31.02.2002")
+    first = ask("Leggi documento due")
+    result = ask("Quando si torna in aula?", first["context"])
+    assert "Non posso confermare" in result["text"] and ".2002" not in result["text"]

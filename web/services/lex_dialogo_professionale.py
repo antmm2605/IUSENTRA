@@ -356,7 +356,14 @@ def _turno(question, state, opened):
         return leggi(state["lettura"][0], state, prefix)
     from web.services.lex_lettura_atti import leggi_atto, nome_richiesto, richiesta
     if nome_richiesto(question) and not re.search(r"\b(?:invia|firma|deposita|cancella|crea|modifica|elimina|scrivi|redigi)\b", q):
-        return leggi_atto(question, q, state, opened)
+        try:
+            text, source, after = leggi_atto(question, q, state, opened)
+        except Clarify as exc:
+            # Una nuova selezione non riuscita non conferma il documento precedente.
+            if exc.repair:
+                raise
+            return prefix + str(exc), "", {}
+        return prefix + text, source, after
     if re.search(r"\b(?:articolo|art) \d+", q):
         from web.services.lex_lettura_norme import leggi
         return leggi(q, {k: v for k, v in state.items() if k != "lettura"}, prefix)

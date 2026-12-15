@@ -326,7 +326,7 @@ Inventario generato da `scripts/react-migration/generate_app_v2_test_docs.py`. N
 | Backend domain | E2E | tests/e2e/test_studio_reale_flow.py | happy/edge path dominio | richiede ambiente/credenziali quando esce dal test client | censito |
 | Backend domain | E2E | tests/test_cassazione_atti_v21_predisposti.py | contratto, audit | richiede ambiente/credenziali quando esce dal test client | censito |
 | Backend domain | E2E | tests/test_cassazione_datiatto_schemi_esercizio.py | contratto, audit | richiede ambiente/credenziali quando esce dal test client | censito |
-| Backend domain | E2E | tests/test_ci_cd_gates_phase11.py | 401 anonimo, tenant, feature flag, contratto, file, audit | richiede ambiente/credenziali quando esce dal test client | censito |
+| Backend domain | E2E | tests/test_ci_cd_gates_phase11.py | 401 anonimo, 403/RBAC, tenant, feature flag, contratto, file, audit | richiede ambiente/credenziali quando esce dal test client | censito |
 | Backend domain | E2E | tests/test_end_to_end_studio.py | tenant | richiede ambiente/credenziali quando esce dal test client | censito |
 | Backend domain | E2E | tests/test_golden_paths.py | tenant | richiede ambiente/credenziali quando esce dal test client | censito |
 | Backend domain | E2E | tests/test_pec_ocr_pipeline.py | tenant | richiede ambiente/credenziali quando esce dal test client | censito |

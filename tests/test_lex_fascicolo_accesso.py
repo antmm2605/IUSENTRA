@@ -135,3 +135,24 @@ def test_scheda_brief_lex_agenda_conto_solo_del_caso_visibile(app, monkeypatch):
             rejected = _harness_http_payload(question, attachments=[], data={**data, **extra})
             assert "lex_unified_chat" not in rejected
         assert calls == [case.id]
+
+
+def test_scheda_lettore_indisponibile_non_cambia_pratica(app, monkeypatch):
+    from lex.orchestrator_http import _harness_http_payload
+
+    calls = []
+
+    def unavailable(prompt, key):
+        calls.append(key)
+        return None
+
+    monkeypatch.setattr("lex.fascicolo_accesso._carica_fascicolo", FASC.get)
+    monkeypatch.setattr("lex.http_depositi.depositi_http_payload", unavailable)
+    with app.test_request_context():
+        g.utente_corrente = _utente("fascicoli.leggi")
+        question = "Quali depositi risultano nella pratica aperta?"
+        data = {"active_context": {"case_id": "F-CONDIVISO"}}
+        result = _harness_http_payload(question, attachments=[], data=data)
+        assert calls == ["F-CONDIVISO"]
+        assert "Non riesco a consultare questa sezione" in result["answer"]
+        assert "lex_unified_chat" not in result

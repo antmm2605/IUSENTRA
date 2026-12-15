@@ -89,3 +89,37 @@ test('Interruzione durante la risposta conserva l’inizio e rispetta il limite 
   assert.equal(sent[0].length,350)
   assert.equal(sent[0][0],.05)
 })
+
+function waitingHarness(){
+  const status={}, timers=new Map, spoken=[],cancelled=[]
+  const api=runInNewContext(code.slice(code.indexOf('function waitingForAnswer'),code.indexOf('function speakWithInterrupt'))+
+  '\n;({waitingForAnswer})',{status,AbortController,setTimeout:(f,n)=>{timers.set(n,f);return n},
+  clearTimeout:n=>timers.delete(n),window:{speechSynthesis:{getVoices:()=>[{localService:true,lang:'it-IT'}],
+      speak:s=>spoken.push(s.text),cancel:()=>cancelled.push(1)}},SpeechSynthesisUtterance:class{constructor(m){this.text=m}}})
+  return {status,timers,spoken,cancelled,...api}
+}
+for(const [q,token] of [['Consulta la pratica','pratica'],['Leggi il verbale','atto'],['Il termine','date'],['La PEC','posta certificata'],['Leggi la norma','normativo'],['Agenda','agenda']]){
+  test("Attesa per " + q,()=>{
+    const {status,timers,spoken,cancelled,waitingForAnswer}=waitingHarness()
+    const c=new AbortController()
+    const done=waitingForAnswer(q,true,c.signal)
+    assert.equal(spoken.length,0)
+    timers.get(1300)()
+    assert.ok(status.textContent.includes(token))
+    assert.deepEqual(spoken,[status.textContent])
+    timers.get(8500)()
+    assert.ok(status.textContent.includes('interromperla'))
+    assert.equal(spoken.length,1)
+    done()
+    c.abort()
+    assert.equal(timers.size,0)
+    assert.equal(cancelled.length,1)
+  })
+}
+test('Annullamento anticipato senza messaggio tardivo',()=>{
+  const {timers,spoken,cancelled,waitingForAnswer}=waitingHarness()
+  const c=new AbortController()
+  waitingForAnswer('agenda',true,c.signal)
+  c.abort()
+  assert.equal(timers.size+spoken.length+cancelled.length,0)
+})

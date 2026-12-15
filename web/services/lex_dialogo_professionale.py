@@ -79,6 +79,14 @@ def _riparti(state, opened):
     return "Ripartiamo. Le interessa il lavoro dello studio o una singola pratica?", "", kept
 
 
+# Un riferimento deittico non è una richiesta di fare il punto sulla pratica.
+_RIFERIMENTO_VAGO = re.compile(
+    r"(?:(?:no|ma|e|scusa|aspetta|intendevo|volevo dire|dicevo|mi riferivo a) )*"
+    r"(?:(?:quel|questo|quell altro|l altro|il) (?:punto|passaggio|pezzo)"
+    r"|(?:quello|questo|quell altro|l altro)(?: li| la| di prima| di cui parlavo| che dicevo))"
+    r"(?: li| la| qui| di prima| di cui parlavo| che dicevo| del documento| dell atto)?")
+
+
 def _seguito_atto(q):
     """Solo riferimenti impliciti completi. Non perdere mai un nuovo RG o un nome."""
     q = re.sub(r"^(?:(?:ma|e|no|invece|quindi|scusa|allora|lex|per favore|non hai capito|"
@@ -119,6 +127,8 @@ def _colloquio(question, state, opened):
 
     q = norm(question)
     if state.get("atto") and not state.get("disputed") and not rg(question):
+        if _RIFERIMENTO_VAGO.fullmatch(q):
+            raise Clarify("Quale passaggio del documento?", repair="document")
         follow = _seguito_atto(q)
         if follow:
             from web.services.lex_lettura_atti import leggi_atto

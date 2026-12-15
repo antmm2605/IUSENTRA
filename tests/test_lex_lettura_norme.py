@@ -672,3 +672,34 @@ def test_rinvio_futuro_non_e_un_termine_di_deposito(colloquio_atti):
     assert "12/04/2094" in hearing["text"] and "trascorsa" not in hearing["text"]
     due = ask("Entro quando dobbiamo depositare?", hearing["context"])
     assert "12/04/2094" not in due["text"] and "quaranta" not in due["text"]
+
+
+def test_punto_vago_non_sostituisce_il_documento_con_la_pratica(colloquio_atti, monkeypatch):
+    from web.services import lex_dialogo_professionale as dialogo
+
+    ask, current, _, _ = colloquio_atti
+    start = ask("Leggi documento due")
+    decision = ask("E il giudice?", start["context"], opened="")
+    assert "rigetta" in decision["text"]
+    monkeypatch.setattr(dialogo, "resolve", lambda *_: ("Quadro pratica", "Fascicolo", {}))
+    ctx = decision["context"]
+    answers = set()
+    for i, question in enumerate(("Quel punto là", "Quello di cui parlavo", "No, quell’altro punto")):
+        reply = ask(question, ctx, opened="")
+        assert not reply["source"] and reply["context"]
+        assert bool(reply.get("pause_voice")) == (i == 2)
+        answers.add(reply["text"])
+        ctx = reply["context"]
+    assert len(answers) == 3
+    again = ask("Cosa ha deciso il giudice?", ctx, opened="")
+    assert "rigetta" in again["text"] and current.nome_portale in again["source"]
+
+
+def test_punto_esplicito_cambia_argomento(colloquio_atti, monkeypatch):
+    from web.services import lex_dialogo_professionale as dialogo
+
+    ask, _, _, _ = colloquio_atti
+    start = ask("Leggi documento due")
+    monkeypatch.setattr(dialogo, "resolve", lambda q, *_: (q, "Quadro di prova", {}))
+    for question in ("A che punto siamo?", "A che punto è questa pratica?", "Facciamo il punto sul fascicolo"):
+        assert ask(question, start["context"])["source"] == "Quadro di prova"

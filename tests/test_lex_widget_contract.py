@@ -292,6 +292,14 @@ def test_scheda_saluto_e_rettifica_rispettano_il_nome(colloquio_atti, filename):
     assert other.nome_portale not in followup["source"] and "venti giorni" not in followup["text"]
 
 
+def test_scheda_formula_finale_non_tronca_il_nome():
+    from web.services.lex_lettura_atti import nome_richiesto
+    for suffix in ("... Qual è la fonte?", ", per favore", " " * 256 + "GRAZIE!"):
+        assert nome_richiesto("Leggi il documento prova.pdf" + suffix) == "prova.pdf"
+    assert nome_richiesto("Leggi il documento Ringrazie") == "Ringrazie"
+    assert nome_richiesto("Leggi il documento Grazie.pdf") == "Grazie.pdf"
+
+
 def _rinvio_di_prova(current, numero):
     from web.services import lex_colloquio_fonti as fonti
     case = fonti.helpers.get_fascicoli()["caso-fittizio"]

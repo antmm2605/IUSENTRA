@@ -19,6 +19,7 @@ from pct.scadenze_stato import data_termine_corrente
 
 
 GENERIC_PEC_SOURCE_LABELS = {
+    "profilo comunicazione.xml",
     "corpo",
     "corpo pec",
     "email pec",
@@ -87,6 +88,24 @@ def pec_original_label(source_name: str) -> str:
     if clean and not is_generic_pec_source_label(clean):
         return _short_text(f"PEC originale - {clean}", 140)
     return "PEC originale"
+
+
+def is_communication_profile(value: Any) -> bool:
+    """Etichetta interna di build_remote_hearing_profile, distinta da Comunicazione.xml."""
+    return clean_pec_source_name(value).casefold() == "profilo comunicazione.xml"
+
+
+def _single_indexed_document(names: list[str]) -> str:
+    # Non scegliere fra più atti e non usare la posizione o il formato per dirimere omonimie.
+    documents = [n for n in names if n.strip().casefold() not in {
+        "comunicazione.xml", "daticert.xml", "indicebusta.xml", "smime.p7s"
+    }]
+    if len(documents) != 1:
+        return ""
+    name = documents[0]
+    if clean_pec_source_name(name) != name or not name.lower().endswith((".pdf", ".pdf.p7m", ".pdf.zip")):
+        return ""
+    return name
 
 
 def pec_source_href(message_id: str, source_name: str) -> str:
@@ -455,6 +474,7 @@ def latest_pec_profiles(
                     report = json.loads(str(row["report_json"] or "{}"))
                     profile = report.get("procedural_profile") if isinstance(report, dict) else None
                     if isinstance(profile, dict):
+                        profile.pop("_single_indexed_document", None)
                         profiles[str(row["message_id"])] = dict(profile)
 
                 try:
@@ -517,6 +537,7 @@ def latest_pec_profiles(
                     attachment_candidates.setdefault(str(row["message_id"]), []).append(str(row["filename"] or ""))
                 for message_id, filenames in attachment_candidates.items():
                     profile = profiles.setdefault(message_id, {})
+                    profile["_single_indexed_document"] = _single_indexed_document(filenames)
                     indexed_source = _best_pec_source_name(
                         [
                             profile.get("_indexed_source_name"),

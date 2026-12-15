@@ -118,7 +118,12 @@ def nome_richiesto(question):
                   "", text, flags=re.I)
     text = re.sub(r"^(?:no[, ]+)?(?:mi riferivo al|intendevo il|volevo dire il)\s+"
                   r"(?=(?:file|documento|atto)\s+)", "leggi il ", text, flags=re.I)
-    text = re.sub(r"[., ]+(?:qual [èe] la fonte|per favore|grazie)$", "", text, flags=re.I)
+    for ending in ("qual è la fonte", "qual e la fonte", "per favore", "grazie"):
+        if len(text) > len(ending) and text[-len(ending):].lower() == ending:
+            prefix = text[:-len(ending)]
+            if prefix[-1] in "., ":
+                text = prefix.rstrip("., ")
+            break
     verb = re.match(r"(?:(?:lex|per favore|mi|puoi)\s+){0,4}(?:leggi(?:mi)?|analizza|riassumi|esamina|cosa dice)\s+", text, re.I)
     rest = text[verb.end():] if verb else text
     doc = re.search(r"\b(?:documento|file|atto)\s+", rest, re.I)

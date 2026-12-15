@@ -293,23 +293,6 @@ function AgendaProposedActions({ event, steps, onOpenSource }:{event:AgendaEvent
   )
 }
 
-function openLexForAgendaEvent(event: AgendaEvent) {
-  if (!event.matterId) return
-  const detail = {
-    context: 'fascicolo',
-    contextType: 'fascicolo',
-    caseId: event.matterId,
-    clientId: event.clientId,
-    linkedCaseId: event.matterId,
-    linkedClientId: event.clientId,
-    title: 'Lex sul fascicolo',
-    body: 'Consulta in sola lettura la pratica selezionata dalla scheda Agenda.',
-    pagePath: window.location.pathname,
-  }
-  window.dispatchEvent(new CustomEvent('iusentra:lex-context', { detail }))
-  window.dispatchEvent(new CustomEvent('iusentra:open-floating-lex', { detail }))
-}
-
 function AzioniImpegno({ event, onPrepare }: { event: AgendaEvent; onPrepare: (event: AgendaEvent) => void }) {
   return (
     <div className="iu-ruolo-azioni" aria-label="Azioni sull'impegno">
@@ -332,7 +315,7 @@ function AzioniImpegno({ event, onPrepare }: { event: AgendaEvent; onPrepare: (e
         null
       )}
       <a href={linkedDeadlineHref(event)}>Genera scadenza collegata</a>
-      {event.matterId ? <button type="button" onClick={() => openLexForAgendaEvent(event)}>Brief Lex sul fascicolo</button> : null}
+      <button type="button" onClick={() => window.dispatchEvent(new CustomEvent('iusentra:open-floating-lex'))}>Brief Lex sul fascicolo</button>
     </div>
   )
 }

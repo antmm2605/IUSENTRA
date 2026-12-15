@@ -131,8 +131,11 @@ def colloquio_atti(monkeypatch):
         id="altro-atto", nome="stored-2.pdf", nome_portale="Altro provvedimento.pdf",
         data_caricamento="2026-01-03", body="Ordinanza. Il Giudice assegna un termine di venti giorni.",
     )
-    case = SimpleNamespace(id="caso-fittizio", titolo="Pratica di collaudo", numero_rg="", anno_rg=0,
-                           numero="001", tribunale="", documenti=[current, other])
+    case = SimpleNamespace(
+        id="caso-fittizio", titolo="Pratica di collaudo", numero_rg="", anno_rg=0,
+        numero="001", tribunale="", stato=SimpleNamespace(value="aperto"), oggetto="",
+        giudice="", attivita=[], depositi_pct=[], documenti=[current, other],
+    )
     access = {"atto": True, "fascicolo": True, "utente": "operatore", "studio": "test"}
     # Dati e ACL di fixture. Restano reali i controlli HTTP, il selettore
     # degli atti, la firma del contesto, la risoluzione dei nomi e gli estratti.

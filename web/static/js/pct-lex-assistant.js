@@ -4012,6 +4012,27 @@
     return null;
   }
 
+  function agendaCaseContext(detail) {
+    detail = Object.assign({}, detail || {});
+    if (detail.caseId || window.location.pathname !== '/agenda') {
+      return detail;
+    }
+    var link = document.querySelector(
+      '.iu-ag-focus a[href^="/fascicoli/"], .iu-ruolo-scheda__piede a[href^="/fascicoli/"]'
+    );
+    var match = link && String(link.getAttribute('href') || '').match(/^\/fascicoli\/([^/?#]+)/);
+    var caseId = match && match[1] ? match[1] : '';
+    if (!caseId) {
+      return detail;
+    }
+    detail.context = 'fascicolo';
+    detail.contextType = 'fascicolo';
+    detail.caseId = caseId;
+    detail.linkedCaseId = detail.linkedCaseId || caseId;
+    detail.pagePath = window.location.pathname;
+    return detail;
+  }
+
   function contextDetailFromLegacyLink(trigger, href) {
     var detail = Object.assign({}, readExternalLexContext() || {});
     var dataset = trigger.dataset || {};
@@ -4065,7 +4086,7 @@
         detail.pagePath = window.location.pathname || detail.pagePath || '/';
       }
     }
-    return detail;
+    return agendaCaseContext(detail);
   }
 
   function openFloatingLexFromLegacyLink(event) {
@@ -4107,7 +4128,9 @@
       applyLexPageContext(event && event.detail ? event.detail : {}, { open: false });
     });
     window.addEventListener('iusentra:open-floating-lex', function (event) {
-      applyLexPageContext(event && event.detail ? event.detail : readExternalLexContext() || {}, { open: true });
+      applyLexPageContext(agendaCaseContext(
+        event && event.detail ? event.detail : readExternalLexContext() || {}
+      ), { open: true });
     });
     window.addEventListener('iusentra:lex-voice-status', updateVoiceUi);
     document.addEventListener('click', openFloatingLexFromLegacyLink);
@@ -4426,6 +4449,7 @@
       normalizeLexActiveContext: normalizeLexActiveContext,
       currentActiveContextPayload: currentActiveContextPayload,
       resolveConversationFocus: resolveConversationFocus,
+      agendaCaseContext: agendaCaseContext,
       setFreeWebEnabled: setFreeWebEnabled,
       sendLocalForTest: sendLocal,
       renderThinkingForTest: function () {

@@ -112,6 +112,17 @@ def test_legacy_lex_links_open_floating_widget_without_navigation():
     assert "lexDocumentId" in widget_js
 
 
+def test_agenda_selected_case_is_added_to_floating_lex_context():
+    widget_js = _widget_js()
+
+    assert "function agendaCaseContext(detail)" in widget_js
+    assert '.iu-ag-focus a[href^="/fascicoli/"]' in widget_js
+    assert '.iu-ruolo-scheda__piede a[href^="/fascicoli/"]' in widget_js
+    assert "detail.contextType = 'fascicolo'" in widget_js
+    assert "detail.caseId = caseId" in widget_js
+    assert "applyLexPageContext(agendaCaseContext(" in widget_js
+
+
 def test_lex_unified_chat_renderer_and_public_api_are_registered():
     widget_js = _widget_js()
     widget_scss = _lex_widget_scss()

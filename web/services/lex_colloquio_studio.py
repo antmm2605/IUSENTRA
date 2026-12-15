@@ -312,7 +312,7 @@ def resolve(question, state, opened):
         raise PermissionError
     opened_reference = bool(opened and not number and re.search(
         r"\b(?:quest[oa] (?:fascicolo|pratica|causa)|"
-        r"(?:fascicolo|pratica|causa)(?: che (?:sto|stiamo|abbiamo) )?"
+        r"(?:fascicolo|pratica|causa)(?: che (?:sto|stiamo|abbiamo))? "
         r"(?:consultando|guardando|esaminando|apert[oa]|qui davanti|in questa schermata))\b", q
     ))
     words = [] if opened_reference else (search_terms(q) if not number else [])

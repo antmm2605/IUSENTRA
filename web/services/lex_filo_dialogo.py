@@ -263,12 +263,15 @@ def dialoga(question, state, opened, turno, giornata):
         return "Posso consultare i dati, ma non eseguire operazioni. Non ho modificato nulla.", "", state
     if proposta_agenda and q in _NO:
         return "Va bene, restiamo sul documento.", "", state
-    if (state.get("case") and (state.get("atto") or state.get("rinvio_incerto"))
-            and (_PRESENTARSI.fullmatch(q) or (proposta_agenda and q in _YES | {"controlla pure", "verifica pure"}))):
+    quando = _PRESENTARSI.fullmatch(q) or _ORA_UDIENZA.fullmatch(q)
+    if (state.get("case") and not state.get("disputed")
+            and (quando or (proposta_agenda and q in _YES | {"controlla pure", "verifica pure"}))):
         key = state["case"]
-        text, source, after = turno("Prossima udienza di questa pratica", {"case": key}, key)
-        if source == "Agenda" and state.get("atto"):
-            after = dict(after, sospeso=_bookmark(state))
+        domanda = "Quando è la prossima udienza di questa pratica?" if quando else "Prossima udienza di questa pratica"
+        text, source, after = turno(domanda, {"case": key}, key)
+        book = _bookmark(state)
+        if source == "Agenda" and book and book.get("case") == key:
+            after = dict(after, sospeso=book)
             confronto = confronto_ora_agenda(after)
             if confronto:
                 return confronto

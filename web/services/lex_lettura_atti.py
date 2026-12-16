@@ -231,7 +231,10 @@ def dispositivo(body):
         match = _FISSA_DISCORSIVO.search(body, 0, 700)
         if match:
             lead = body[:match.start()]
-            if (_PREMESSA_DECRETO.search(lead) and not _PARTE.search(lead)
+            # Appiattire solo i separatori fra le voci della premessa.
+            # Usare gli offset originali per l'estratto e i controlli sulle citazioni.
+            premessa = re.sub(r"[,;]\s*[-–—•−]?\s*(?=visti gli\b|$)", " ", lead, flags=re.I)
+            if (_PREMESSA_DECRETO.search(premessa) and not _PARTE.search(lead)
                     and not _RINVIO_RIFERITO.search(lead)
                     and not re.search(r"\b(?:non|precedente|citato|allegato|riproduce|secondo|riportato|"
                                       r"legge|citazione|richiamato|chiedono|chiedeva|difesa|sostiene|riferito|"
@@ -352,7 +355,7 @@ _TERMINE_SEMPLICE = re.compile(
     rf"({NUMERO_GIORNI}) giorni\.?", re.I)
 
 
-def passaggio(body, tema):
+def passaggio(body, tema, *, pagina=0):
     body = _testo_prima_della_firma(body)
     body = re.sub(r"\s+Il giudice (?:dr\.|dott\.)[^.;]{1,90}$", "", body, flags=re.I).strip()
 
@@ -403,12 +406,21 @@ def passaggio(body, tema):
             hits = specific or hits
         if not hits or len(hits[0]) > 700:
             return ""
+        # Conservare nel contesto solo il numero del gruppo. Ad ogni turno
+        # si ricontrollano permessi e impronta prima di rileggere le clausole.
+        gruppo = 0
         result = hits[0]
         for clause in hits[1:]:
             if len(result) + len(clause) > 690:
-                return result + " …"
-            result += " … " + clause
-        return result
+                if gruppo == pagina:
+                    return result + " …"
+                gruppo += 1
+                if len(clause) > 700:
+                    return ""
+                result = clause
+            else:
+                result += " … " + clause
+        return result if gruppo == pagina else ""
     matches = list(re.finditer(TEMI[tema], body, re.IGNORECASE))
     if not matches:
         return ""
@@ -714,6 +726,23 @@ def _cerca_rinvio(case, docs, names, letture):
              "tema_atto": "udienza", "verifica_agenda": True})
 
 
+def _pagina_termini(sample, pagina, after, source, intro, name=""):
+    altri = sample.endswith(" …")
+    after.update(tema_atto="termini", pagina_termini=pagina, altri_termini=altri)
+    if name:
+        title = f"In «{name}» leggo"
+    elif re.match(r"avverte\b", sample, re.I):
+        title = "Nelle avvertenze alle parti leggo"
+    else:
+        title = "Sul termine leggo" if not pagina else "Il passaggio successivo è"
+    if pagina or name:
+        intro += _avviso_data(sample)
+    text = f"{intro}{title} «{sample.removesuffix(' …')}». Non ho calcolato una scadenza."
+    if altri:
+        text += " Ci sono altri passaggi sui termini. Dica «continua» per ascoltarli."
+    return text, source, after
+
+
 def leggi_atto(question, q, state, opened):
     if not db.allowed("fascicoli.leggi"):
         raise PermissionError
@@ -807,6 +836,16 @@ def leggi_atto(question, q, state, opened):
     tema = tema_domanda(q)
     if previous and state.get("impronta") != digest:
         return "Il testo è cambiato. Selezioni di nuovo il documento.", "", {}
+    if previous and "pagina_termini" in state and q in _CONTINUA_ATTO | _DOMANDA_FONTE:
+        pagina = state["pagina_termini"]
+        if q in _CONTINUA_ATTO:
+            if not state.get("altri_termini"):
+                return "Ho finito i passaggi sui termini. Vuole rileggere il dispositivo?", source, after
+            pagina += 1
+        sample = passaggio(body, "termini", pagina=pagina)
+        if not sample:
+            return "Non riesco a isolare il passaggio successivo. Verifichiamo il testo integrale?", source, after
+        return _pagina_termini(sample, pagina, after, source, intro, name if q in _DOMANDA_FONTE else "")
     if previous and (q == "ora udienza mirata" or (state.get("tema_atto") == "ora_udienza"
                      and (q in _DOMANDA_FONTE or q == "riepilogo atto corrente"))):
         hour, excerpt = "", ""
@@ -1009,6 +1048,8 @@ def leggi_atto(question, q, state, opened):
                 return (intro + "Non posso confermarlo. Nel dispositivo non individuo un termine certo. "
                         "Vuole controllare il passaggio sul deposito o quello sulla notifica?", source, after)
             return intro + "Non posso confermarlo dal dispositivo. Verifichi il provvedimento originale.", source, after
+        if tema == "termini" and sample.endswith(" …"):
+            return _pagina_termini(sample, 0, after, source, intro)
         if tema == "termini" and q == "termine rettifica":
             return intro + f"Per il termine, il giudice scrive «{sample}».", source, after
         if tema == "termini" and re.match(r"avverte\b", sample, re.I):

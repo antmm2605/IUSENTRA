@@ -21,6 +21,7 @@ try {
     let denied = false
     const requests = []
     const spoken = []
+    const dialogue = []
     await page.route('https://lex.test/**',async route=>{
       const req = route.request()
       const path = new URL(req.url()).pathname
@@ -31,6 +32,7 @@ try {
       if (path === '/favicon.ico') return route.fulfill({status:404})
       if (path === summaryPath) {
         assert.equal(req.method(),portal?'GET':'POST')
+        if (!portal) dialogue.push(req.postDataJSON())
         return route.fulfill({json:portal
           ? {ok:true,sezione:'home',permessi:{vedi_fascicoli:true},fascicoli:[{titolo:expected,stato:'aperto'}]}
           : {ok:true,text:/^(Che udienze ci sono oggi[?]|udienze|udienze di oggi)$/i.test(req.postDataJSON().question)
@@ -156,6 +158,9 @@ try {
       await page.getByText(/Tu: No, intendevo l’udienza/).waitFor()
       await page.getByText(/^In ascolto/).waitFor()
       assert.equal(await page.evaluate(()=>window.firstAborted),true)
+      assert.equal(dialogue.at(-1).interrupted,'Consulta la pratica')
+      assert.equal(dialogue.at(-1).context,'')
+      assert.equal(dialogue.at(-1).opened,'')
       assert.equal(requests.length,5)
       assert.ok(!spoken.some(text=>text.includes('Risposta superata')))
       await page.getByRole('button',{name:'Termina colloquio'}).click()

@@ -931,3 +931,45 @@ def test_orario_nel_decreto_finalita_non_univoca(colloquio_atti, order):
     current.body = "Decreto. FISSA " + order + "."
     state = ask("Leggi documento due")["context"]
     assert "Non riesco" in ask("A che ora è l’udienza?", state)["text"]
+
+
+@pytest.mark.parametrize("issue", ["univoco", "revocato", "assente", "omonimo", "doppio", "senza_rg", "negato"])
+def test_rettifica_in_attesa_non_eredita_il_fascicolo(udienza_lex, monkeypatch, issue):
+    from copy import copy
+    from datetime import timedelta
+    from web.services import lex_colloquio_studio as studio
+
+    ask, event, rows, access = udienza_lex
+    old = ask("Prossima udienza di questa pratica")
+    assert "11:45" in old["text"]
+    cases = studio.db.helpers.get_fascicoli()
+    other = copy(cases["caso-fittizio"])
+    other.id, other.numero_rg, other.titolo = "altro", "73/2096", "Secondo caso"
+    cases[other.id] = other
+    monkeypatch.setattr(studio.db.helpers, "get_fascicoli", lambda: cases)
+    later = copy(event)
+    later.id, later.id_fascicolo, later.procedimento = "seconda", other.id, "RG 73/2096"
+    later.data_ora_dt += timedelta(hours=2)
+    later.note = ""
+    rows.append(later)
+    monkeypatch.setattr(studio.db, "fascicolo_accessibile",
+                        lambda key, **_: key != other.id or issue != "revocato")
+    choices = [] if issue == "assente" else [other] * (2 if issue == "omonimo" else 1)
+    monkeypatch.setattr(studio.db, "cases", lambda query: choices if query == "73" else [])
+    first = {"doppio": "Confronta RG 73/2096 e RG 74/2096", "senza_rg": "Consulta la pratica",
+             "negato": "Non è la pratica RG 73/2096"}.get(issue, "Consulta la pratica RG 73/2096")
+    result = ask("No, intendevo la prossima udienza", old["context"], interrupted=first)
+    assert "11:45" not in result["text"] and "Pratica di collaudo" not in result["text"]
+    if issue == "univoco":
+        assert "13:45" in result["text"] and result["source"] == "Agenda"
+    else:
+        assert "13:45" not in result["text"] and "Secondo caso" not in result["text"]
+        assert not result["source"] and "numero di ruolo" in result["text"]
+        if issue == "senza_rg":
+            confirm = ask("Sì", result["context"])
+            assert "numero di ruolo" in confirm["text"] and not confirm["source"]
+            again = ask("Esatto", confirm["context"])
+            assert again["pause_voice"] and not again["source"]
+            assert len({result["text"], confirm["text"], again["text"]}) == 3
+            fixed = ask("RG 73/2096", again["context"])
+            assert "13:45" in fixed["text"] and "11:45" not in fixed["text"]

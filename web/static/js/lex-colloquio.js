@@ -165,13 +165,14 @@ function recognized(q,signal) {
   if (/^(stop|basta|termina|chiudi)[.!?]?$/i.test(q)) return close()
   editing = null
   if (!portal) {
-    lastVoice = {raw:q, context:conversation}
+    lastVoice = {raw:q, context:conversation, interrupted:interruptedQuestion}
     correct.hidden = false
   }
   ask(q,true)
 }
 
 let echoVerified = false
+let interruptedQuestion = ''
 async function capture(signal, overlap) {
   let stream, source, tap, finished = false
   const frames = []
@@ -462,6 +463,7 @@ function close() {
   conversation = transcript.textContent = citation.textContent = ''
   learned.clear()
   echoVerified = false
+  interruptedQuestion = ''
   lastVoice = editing = null
   completed = 0
   progress.textContent = ''
@@ -532,7 +534,7 @@ async function waitingVoice(message,signal) {
   }
 }
 
-function speakWithInterrupt(signal) {
+function speakWithInterrupt(signal, onInterrupt) {
   const playback = new AbortController()
   const microphone = new AbortController()
   let mic = null, playing = false, pending = 0
@@ -550,6 +552,7 @@ function speakWithInterrupt(signal) {
     playing:()=>playing && !playback.signal.aborted,
     pending:n=>{pending=n},
     interrupt:()=>{
+      onInterrupt()
       stopPlayback()
       listenTimeout()
     },
@@ -600,8 +603,17 @@ async function ask(raw,spoken,confirmed=false) {
     correct.hidden = true
   }
   const signal = begin('Verifico i permessi…')
+  let awaitingAnswer = true
+  const interrupt = ()=>{
+    // Prima della risposta non abbiamo ancora il nuovo contesto firmato.
+    if (!awaitingAnswer) return
+    conversation = ''
+    interruptedQuestion = raw
+    lastVoice = null
+    correct.hidden = true
+  }
   const turn = spoken && !portal && android && serverAudio && echoVerified && !confirmed
-    && navigator.mediaDevices?.getUserMedia && !document.hidden ? speakWithInterrupt(signal) : null
+    && navigator.mediaDevices?.getUserMedia && !document.hidden ? speakWithInterrupt(signal,interrupt) : null
   // L'interruzione annulla richiesta e voce, ma il microfono resta attivo
   // per completare la correzione. Chiudere il dialogo annulla tutto.
   const request = turn?.signal || signal
@@ -618,11 +630,11 @@ async function ask(raw,spoken,confirmed=false) {
       reply.textContent = answer(raw,data)
       citation.textContent = 'Fonte: portale cliente'
     } else {
-      const opened = openedCase()
+      const opened = interruptedQuestion ? '' : openedCase()
       const response = await fetch('/api/dashboard/lex-colloquio',{
         method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',signal:request,
         headers:{'Content-Type':'application/json','X-CSRF-Token':document.querySelector('meta[name="csrf-token"]')?.content || ''},
-        body: JSON.stringify({question:raw,context:conversation,opened,
+        body: JSON.stringify({question:raw,context:conversation,opened,interrupted:interruptedQuestion,
           username:account.user.username,tenant:account.tenant?.slug || ''})
       })
       if (!response.ok) throw Error()
@@ -630,6 +642,8 @@ async function ask(raw,spoken,confirmed=false) {
       await turn?.settle()
       if (request.aborted) return
       if (!result.ok || !result.text) throw Error()
+      awaitingAnswer = false
+      interruptedQuestion = ''
       conversation = result.context || ''
       pauseVoice = result.pause_voice === true
       reply.textContent = result.text
@@ -720,6 +734,7 @@ root.querySelector('form').onsubmit = e=>{
   if (editing) {
     remember(editing.raw,raw)
     conversation = editing.context
+    interruptedQuestion = editing.interrupted
     editing = null
     if (window.AudioContext) { try { audioContext() } catch { /* Sintesi locale */ } }
     return ask(raw,true,true)

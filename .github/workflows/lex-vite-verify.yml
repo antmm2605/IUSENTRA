@@ -26,6 +26,7 @@ jobs:
           sed -i 's/"vite": "8\.2\.4"/"vite": "8.2.6"/g' frontend/package.json packages/ui/package.json
           sed -i 's/^  vite: 8\.2\.4$/  vite: 8.2.6/' pnpm-workspace.yaml
           pnpm install --lockfile-only --ignore-scripts --no-frozen-lockfile
+          echo '495d2af9ff0cd2405f30b28525c85f371ae2cdf26cfdcf0df457e058e03510b3  pnpm-lock.yaml' | sha256sum -c -
           git diff --stat
       - run: pnpm install --frozen-lockfile
       - run: pnpm --filter @iusentra/studio audit --audit-level=critical --prod
@@ -42,4 +43,4 @@ jobs:
           if-no-files-found: error
           path: |
             pnpm-lock.yaml
-            web/static/react/.vite/source-provenance.json
+            web/static/react

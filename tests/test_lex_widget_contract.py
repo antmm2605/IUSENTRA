@@ -895,3 +895,39 @@ def test_orario_nel_decreto_con_fonte_incerta(colloquio_atti, monkeypatch, issue
         access["atto"] = False
     result = ask("A che ora è l’udienza?", state)
     assert "14:35" not in result["text"]
+
+
+@pytest.mark.parametrize("purpose", [
+    "per la comparizione personale dei difensori",
+    "per la comparizione delle parti e per la discussione della controversia",
+    "per la discussione del ricorso",
+    "per il tentativo di conciliazione",
+    "per la trattazione della causa",
+])
+def test_orario_nel_decreto_con_finalita_prima_della_data(colloquio_atti, purpose):
+    ask, current, _, _ = colloquio_atti
+    current.body = (f"Decreto. FISSA {purpose} l’udienza del 18 maggio 2096, ore 16.45, "
+                    "con avviso alle parti che a tale udienza dovranno comparire munite di delega. "
+                    "INVITA i difensori a presentare le proposte entro cinque giorni prima dell’udienza.")
+    state = ask("Leggi documento due")["context"]
+    result = ask("A che ora è l’udienza?", state)
+    assert "16:45" in result["text"] and len(result["text"]) < 100
+    source = ask("Dove lo leggi?", result["context"])
+    assert "16.45" in source["text"] and "cinque" not in source["text"]
+    assert current.nome_portale in source["source"]
+
+
+@pytest.mark.parametrize("order", [
+    "per la comparizione delle parti, se disponibili, l’udienza alle ore 16.45",
+    "per la comparizione dei difensori l’udienza alle ore 16.45, o il giorno dopo",
+    "per la comparizione l’udienza alle ore 16.45, altra udienza il giorno seguente",
+    "per la comparizione l’udienza alle ore 16.45, seconda udienza alle ore 17.15",
+    "per il deposito dei documenti prima dell’udienza le ore 16.45",
+    "per la comparizione l’udienza senza indicazione di ora, deposito alle ore 16.45",
+    "per la comparizione delle parti il 22/03/2096. L’udienza precedente era alle ore 16.45",
+])
+def test_orario_nel_decreto_finalita_non_univoca(colloquio_atti, order):
+    ask, current, _, _ = colloquio_atti
+    current.body = "Decreto. FISSA " + order + "."
+    state = ask("Leggi documento due")["context"]
+    assert "Non riesco" in ask("A che ora è l’udienza?", state)["text"]

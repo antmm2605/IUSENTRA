@@ -3,7 +3,7 @@
   <dialog aria-labelledby="lex-colloquio-titolo">
     <h2 id="lex-colloquio-titolo">Parla con Lex</h2>
     <p data-ambito></p>
-    <p>Solo lettura. {% if config.get('LEX_GENERAL_SERVER_AUDIO_ENABLED') is sameas true %}Se il riconoscimento locale non è disponibile, l’audio viene elaborato da IUSENTRA.{% else %}La voce del riepilogo richiede il riconoscimento italiano sul dispositivo.{% endif %} Dopo “Avvia voce”, il microfono può restare attivo anche durante l’attesa e la risposta per consentire le interruzioni. Di’ “termina” per chiudere.</p>
+    <p>Solo lettura. {% if config.get('LEX_GENERAL_SERVER_AUDIO_ENABLED') is sameas true %}Se il riconoscimento locale non è disponibile, l’audio viene elaborato da IUSENTRA.{% else %}La voce del riepilogo richiede il riconoscimento italiano sul dispositivo.{% endif %} In modalità vocale il microfono può restare attivo anche durante l’attesa e la risposta per consentire le interruzioni. Di’ “termina” per chiudere.</p>
     <button type="button" data-voce>Avvia voce</button>
     <button type="button" data-invia hidden>Invia ora</button>
     <button type="button" data-prova-voce hidden>Verifica voce senza microfono</button>

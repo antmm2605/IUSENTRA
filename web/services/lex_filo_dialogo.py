@@ -2,7 +2,7 @@
 import re
 
 from web.services.lex_colloquio_studio import norm, rg
-from web.services.lex_lettura_atti import leggi_atto
+from web.services.lex_lettura_atti import confronto_ora_agenda, leggi_atto
 
 
 _TOPICS = {
@@ -269,6 +269,9 @@ def dialoga(question, state, opened, turno, giornata):
         text, source, after = turno("Prossima udienza di questa pratica", {"case": key}, key)
         if source == "Agenda" and state.get("atto"):
             after = dict(after, sospeso=_bookmark(state))
+            confronto = confronto_ora_agenda(after)
+            if confronto:
+                return confronto
         return text, source, after
     if state.get("rinvio_incerto"):
         if _MODALITA.fullmatch(q):
@@ -288,6 +291,11 @@ def dialoga(question, state, opened, turno, giornata):
                                                  "da dove viene questa data", "dove hai letto questa data"})
         if source or _RINVIO.fullmatch(q):
             from web.services.lex_colloquio_studio import hearing_detail
+            if source and state.pop("orari_diversi", False):
+                confronto = confronto_ora_agenda(state, fonte=True)
+                if confronto:
+                    return confronto
+                return "Non riesco a riconfermare entrambe le fonti. Ricontrolliamo l’udienza?", "", {}
             return hearing_detail(state, source=source)
         modo = _MODALITA.fullmatch(q)
         if state.get("case") and (modo or re.fullmatch(

@@ -973,3 +973,47 @@ def test_rettifica_in_attesa_non_eredita_il_fascicolo(udienza_lex, monkeypatch, 
             assert len({result["text"], confirm["text"], again["text"]}) == 3
             fixed = ask("RG 73/2096", again["context"])
             assert "13:45" in fixed["text"] and "11:45" not in fixed["text"]
+
+
+@pytest.mark.parametrize(("question", "expected"), [
+    ("No, intendevo a che ora dobbiamo presentarci", "13:45"),
+    ("No, intendevo la prossima udienza del fascicolo RG 74/2096", "15:45"),
+    ("No, a che ora dobbiamo presentarci per la pratica R.G. 74 barra 2096?", "15:45"),
+    ("No, intendevo l’udienza del fascicolo RG 75/2096", ""),
+    ("No, l’udienza di RG 73/2096 oppure RG 74/2096", ""),
+    ("No, non quella del fascicolo RG 74/2096", ""),
+    ("No, intendevo l’ora del deposito delle note", ""),
+    ("No, entro che ora dobbiamo depositare per l’udienza?", ""),
+])
+def test_rettifica_scelta_esplicita_in_attesa(udienza_lex, monkeypatch, question, expected):
+    from copy import copy
+    from datetime import timedelta
+    from web.services import lex_colloquio_studio as studio
+
+    ask, event, rows, _ = udienza_lex
+    old = ask("Prossima udienza di questa pratica")
+    cases = studio.db.helpers.get_fascicoli()
+    for key, delta in [("73", 2), ("74", 4)]:
+        other = copy(cases["caso-fittizio"])
+        other.id, other.numero_rg, other.titolo = key, key + "/2096", "Pratica " + key
+        cases[key] = other
+        later = copy(event)
+        later.id, later.id_fascicolo, later.procedimento = "ud-" + key, key, "RG " + other.numero_rg
+        later.data_ora_dt += timedelta(hours=delta)
+        later.note = "Termine per il deposito delle note alle ore 09:30."
+        rows.append(later)
+    searches = []
+    def lookup(query):
+        searches.append(query)
+        return [cases[query]] if query in cases else []
+    monkeypatch.setattr(studio.db.helpers, "get_fascicoli", lambda: cases)
+    monkeypatch.setattr(studio.db, "fascicolo_accessibile", lambda key, **_: key in cases)
+    monkeypatch.setattr(studio.db, "cases", lookup)
+    result = ask(question, old["context"], interrupted="Consulta la pratica RG 73/2096")
+    assert all(t not in result["text"] for t in {"09:30", "11:45", "13:45", "15:45"} - {expected})
+    if expected:
+        assert expected in result["text"] and result["source"] == "Agenda"
+        assert searches == (["73"] if expected == "13:45" else ["74"])
+    else:
+        assert not result["source"] and "numero di ruolo" in result["text"]
+        assert searches == (["75"] if "75/" in question else [])

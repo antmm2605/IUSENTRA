@@ -230,19 +230,31 @@ def context_signer():
     return URLSafeTimedSerializer(current_app.secret_key, salt=f"lex-read-v1:{getattr(tenant, 'id', '')}:{getattr(tenant, 'slug', '')}:{user.id}")
 
 
+_RG_RETTIFICA = r"(?:rg|r g|registro generale) (?:n |numero )?\d{1,8} (?:del |barra )?(?:19|20)\d\d"
+_DOMANDA_RETTIFICA = re.compile(
+    r"(?:no )?(?:(?:intendevo|volevo sapere) )?"
+    r"(?:(?:la |l )?(?:prossima )?udienza|(?:a che ora|quando) (?:dobbiamo presentarci|ci presentiamo))"
+    r"(?: (?:(?:del fascicolo|della pratica|per il fascicolo|per la pratica|di|per) )?"
+    rf"(?P<rg>{_RG_RETTIFICA}))?"
+)
+
+
 def _rettifica_udienza(question, interrupted, retry):
     """Una domanda annullata non è un contesto firmato. Non eseguirla di nuovo."""
     prompt = "Intende la pratica che ha appena nominato? Mi indica il numero di ruolo e l’anno?"
-    hearing = re.fullmatch(r"(?:no )?(?:(?:intendevo|volevo sapere) )?(?:la |l )?(?:prossima )?udienza",
-                           norm(question))
+    hearing = _DOMANDA_RETTIFICA.fullmatch(norm(question))
     if not retry and not hearing:
         return None, ("Ho interrotto la verifica. Mi ripete la domanda indicando anche il numero di ruolo "
                       "e l’anno?", "", {})
-    value = question if retry else interrupted
-    if re.fullmatch(r"(?:(?:consulta|apri|controlla|verifica|cerca|mostrami) )?"
-                    r"(?:(?:la |il )?(?:pratica|fascicolo|causa) )?"
-                    r"(?:(?:rg|r g|registro generale) (?:n |numero )?)?"
-                    r"\d{1,8} (?:del |barra )?(?:19|20)\d\d", norm(value)):
+    # Un RG esplicito nella correzione sostituisce interamente quello
+    # interrotto, anche se non viene trovato o non è più accessibile.
+    explicit = retry or (hearing and hearing["rg"])
+    value = question if explicit else interrupted
+    if explicit or re.fullmatch(
+            r"(?:(?:consulta|apri|controlla|verifica|cerca|mostrami) )?"
+            r"(?:(?:la |il )?(?:pratica|fascicolo|causa) )?"
+            r"(?:(?:rg|r g|registro generale) (?:n |numero )?)?"
+            r"\d{1,8} (?:del |barra )?(?:19|20)\d\d", norm(value)):
         number = rg(value)
         if number and db.allowed("fascicoli.leggi") and db.allowed("agenda.leggi"):
             matches = [case for case in db.cases(number.split("/")[0]) if reference(case) == number]

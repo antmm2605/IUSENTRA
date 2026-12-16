@@ -30,6 +30,15 @@ _ORARIO_INVITO = re.compile(
     r"(?:(?:le (?:ore )?[a-z0-9]+(?: (?:e )?[a-z0-9]+)?|l orario|quell orario|questo orario) "
     r"(?:sono |e )?(?:davvero |proprio )?(?:tassativ[oe]|vincolant[ei]|obbligator(?:io|ie)|perentori[oe])"
     r"|(?:e |sono )?(?:solo )?un invito|(?:e |un |e un )?orario (?:tassativo|vincolante|obbligatorio))")
+_VALORE_INVITO = re.compile(
+    r"(?:(?:e|ma|quindi|allora|in pratica|invece|questo|l invito) )*"
+    r"(?:(?:solo |soltanto )?(?:un )?(?:invito|obbligo|termine(?: perentorio)?)"
+    r"(?: (?:o|oppure) (?:e )?(?:un )?(?:invito|obbligo|termine(?: perentorio)?|vincolante))?"
+    r"|tassativo|vincolante|perentorio|obbligatorio|dobbiamo farlo per forza)")
+_ORA_UDIENZA = re.compile(
+    r"(?:(?:e|ma|quindi|allora|mi ricordi|mi dici|scusa) )*"
+    r"(?:(?:a che ora|a che orario) (?:e |si tiene |e fissata |sara )?l udienza"
+    r"|l orario dell udienza|a che ora (?:dobbiamo presentarci|devo presentarmi|ci dobbiamo presentare))")
 _RETTIFICA_TERMINE = re.compile(
     r"(?:no |scusa )?(?:intendevo|volevo sapere|mi riferivo a) (?:il|al|la|alla) "
     r"(?:termine|scadenza)(?: (?:per le note|delle note|per il deposito|del deposito)(?: scritte)?)?")
@@ -210,6 +219,10 @@ def dialoga(question, state, opened, turno, giornata):
     q = norm(question)
     proposta_rinvio = state.pop("offerta_rinvio", False)
     proposta_agenda = state.pop("verifica_agenda", False)
+    if state.get("atto") and _ORA_UDIENZA.fullmatch(q):
+        return leggi_atto(question, "ora udienza mirata", state, "")
+    if state.get("atto") and state.get("tema_atto") == "contenuto_invito" and _VALORE_INVITO.fullmatch(q):
+        return leggi_atto(question, "valore invito", state, "")
     scambio = _scambio_breve(q, state)
     if scambio:
         return scambio

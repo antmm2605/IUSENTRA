@@ -22,7 +22,7 @@ _MODALITA = re.compile(
     r"(?: di persona)?(?: in (?:aula|tribunale|presenza|udienza))?(?: di persona)?"
     r"(?: (?:o|oppure) (?:bastano |basta |ci sono |depositare |depositiamo )?(?:le )?note(?: scritte)?)?"
     r"|(?:l udienza |la discussione )?(?:e |sara |si tiene |si terra )?(?:in presenza|da remoto|a distanza|cartolare)"
-    r"(?: o (?:da remoto|in presenza|cartolare|con (?:le )?note(?: scritte)?))?"
+    r"(?: o (?:da remoto|in presenza|cartolare|(?:bastano |con )?(?:le )?note(?: scritte)?))?"
     r"|(?:bastano|sono sufficienti|servono|dobbiamo depositare) (?:le )?note(?: scritte)?"
     r"|come si (?:svolge|svolgera|tiene) l udienza)(?: per favore)?")
 _ORARIO_INVITO = re.compile(
@@ -80,7 +80,12 @@ _CONFERMA = re.compile(
     r"(?: (?:e |resta )?(?:confermat[ao]|sicura|definitiv[ao]|corrett[ao]))?")
 _FONTE = re.compile(
     r"(?:(?:e|ma|quindi|mi dai|mi dici|mi indichi|qual e|puoi indicarmi) )*la fonte(?: per favore)?"
-    r"|da quale documento|dove (?:lo leggi|sta scritto|l hai letto)")
+    r"|da quale documento|dove (?:lo leggi|sta scritto|l hai letto)"
+    r"|(?:e |ma |quindi )?(?:come lo sai|da dove lo sai|su cosa ti basi|da dove lo ricavi)")
+_PRESENTARSI = re.compile(
+    r"(?:(?:e|ma|quindi|allora|in pratica) )*(?:quando|a che ora|che giorno|in che data) "
+    r"(?:(?:ci dobbiamo|mi devo) presentare|dobbiamo presentarci|devo presentarmi|"
+    r"(?:dobbiamo|devo) (?:andare|tornare) in (?:aula|tribunale))")
 _RINVIO = re.compile(
     r"(?:(?:ma|quindi|allora|mi confermi che|mi dici se|l udienza|questa udienza) )*"
     r"(?:(?:e |si tratta di )?(?:un |una )?(?:rinvio|prima fissazione)"
@@ -203,6 +208,8 @@ def dialoga(question, state, opened, turno, giornata):
     from web.services.lex_colloquio_studio import Clarify
 
     q = norm(question)
+    proposta_rinvio = state.pop("offerta_rinvio", False)
+    proposta_agenda = state.pop("verifica_agenda", False)
     scambio = _scambio_breve(q, state)
     if scambio:
         return scambio
@@ -241,6 +248,26 @@ def dialoga(question, state, opened, turno, giornata):
         return turno(question, {}, opened)
     if _ACTION.search(q) and not re.match(r"^(?:leggi|analizza|esamina) .+ (?:pdf|p7m)$", q):
         return "Posso consultare i dati, ma non eseguire operazioni. Non ho modificato nulla.", "", state
+    if proposta_agenda and q in _NO:
+        return "Va bene, restiamo sul documento.", "", state
+    if (state.get("case") and (state.get("atto") or state.get("rinvio_incerto"))
+            and (_PRESENTARSI.fullmatch(q) or (proposta_agenda and q in _YES | {"controlla pure", "verifica pure"}))):
+        key = state["case"]
+        text, source, after = turno("Prossima udienza di questa pratica", {"case": key}, key)
+        if source == "Agenda" and state.get("atto"):
+            after = dict(after, sospeso=_bookmark(state))
+        return text, source, after
+    if state.get("rinvio_incerto"):
+        if _MODALITA.fullmatch(q):
+            return ("Senza il provvedimento di rinvio non posso confermare né la presenza in aula "
+                    "né la sostituzione con note scritte. Vuole consultare i documenti?", "",
+                    dict(state, offerta_rinvio=True))
+        if _FONTE.fullmatch(q):
+            return "Non ho identificato un atto che provi il rinvio per questo RG.", "", state
+        if proposta_rinvio and q in _NO:
+            return "Va bene, lasciamo in sospeso la verifica del rinvio.", "", state
+        if proposta_rinvio and q in _YES:
+            return turno("documenti", {"case": state["case"]}, "")
     if rg(question):
         return turno(question, state, opened)
     if state.get("topic") == "udienze" and state.get("hearing_refs") and not state.get("atto"):
@@ -249,6 +276,22 @@ def dialoga(question, state, opened, turno, giornata):
         if source or _RINVIO.fullmatch(q):
             from web.services.lex_colloquio_studio import hearing_detail
             return hearing_detail(state, source=source)
+        modo = _MODALITA.fullmatch(q)
+        if state.get("case") and (modo or re.fullmatch(
+                r"(?:(?:e|ma|allora|quindi) )*(?:che cosa|che|cosa) ha (?:disposto|deciso|stabilito) il giudice", q)):
+            from web.services.lex_colloquio_studio import hearing_detail
+            # Ricontrollare voce e permessi. Un atto lasciato in sospeso
+            # può riguardare un'udienza diversa da quella appena trovata.
+            text, source, after = hearing_detail(state)
+            if not after:
+                return text, source, after
+            if modo:
+                text = ("La voce in agenda non basta a stabilire se occorra presentarsi "
+                        "o bastino le note scritte. Vuole vedere i documenti della pratica?")
+            else:
+                text = ("Abbiamo la data in agenda. Per dirle che cosa ha disposto il giudice "
+                        "devo leggere il provvedimento relativo a questa udienza. Le elenco gli atti?")
+            return text, source, dict(state, hearing_documents=True)
     book = _bookmark(state)
     pending = state.get("proposta_atto")
     if pending and book and q in _YES:

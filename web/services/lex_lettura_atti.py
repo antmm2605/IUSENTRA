@@ -188,6 +188,9 @@ _DISPOSITIVO = re.compile(
 # corrente prevale su un provvedimento precedente richiamato nel testo.
 _VERBALE_PRECEDENTE = re.compile(
     r"(?:^|[.!?;]\s+)con\s+(?:precedente\s+)?(?:decreto|ordinanza|sentenza|provvedimento)\s+del\b", re.I)
+_RINVIO_RIFERITO = re.compile(
+    r"\b(?:riferisce|riporta|ricorda|afferma|sostiene|richiama|precisa che|secondo la difesa|"
+    r"se|ove|qualora|purché|a condizione|con (?:precedente )?(?:decreto|ordinanza|provvedimento) del)\b", re.I)
 _VERBALE_ATTUALE = re.compile(
     rf"(?:^|[.!?;]\s+)((?:oggi|all[’']odierna udienza)\s+{_AUTORITA}"
     rf"(?:\s*,\s*(?:sentit[ei] le parti|udite le parti|sentiti i difensori)\s*,)?"
@@ -220,6 +223,11 @@ def dispositivo(body):
     markers = list(_DISPOSITIVO.finditer(body))
     for marker in sorted(markers, key=lambda m: not re.match(r"p\W*q\W*m|per questi motivi", m[0], re.I)):
         prefix = body[:marker.start()]
+        if re.search(r"\b(?:rinvia|differisce|dispone)\b", marker[0], re.I):
+            # Il punto interno a una data non separa il richiamo dal verbo.
+            lead = re.split(r"[.!?;]\s+", prefix[-500:])[-1]
+            if _RINVIO_RIFERITO.search(lead):
+                continue
         if prefix.count("«") > prefix.count("»") or prefix.count("“") > prefix.count("”") or prefix.count('"') % 2:
             continue
         if re.search(r"\b(?:citato|riporta|testualmente|così recita|precedente|ai sensi|come segue)\b[^.]{0,100}$", prefix, re.I):
@@ -552,6 +560,63 @@ def _modalita_udienza(body, simple):
     return "Per la modalità dell’udienza posso riportarle questo passaggio del dispositivo: «" + passo + "»."
 
 
+_RICHIESTA_RINVIO = re.compile(
+    r"\b(?:provvedimento|ordinanza|decreto|verbale|atto) "
+    r"(?:(?:di|del|sul|per il) (?:rinvio|differimento)\b|"
+    r"(?:con cui |che )(?:il giudice )?(?:ha )?(?:rinvia|differisce|rinviato|differito)\b)")
+
+
+def _disposizione_rinvio(case, doc, name, origin, body):
+    """Non basta la parola rinvio nella motivazione o nel nome del documento."""
+    expected = reference(case)
+    if not expected or origin == "ocr" or controllo_ruolo(case, doc, name, body):
+        return ""
+    body = _testo_prima_della_firma(body)
+    if re.search(r"\b(?:revoca|annulla|rettifica|sostituisce il precedente)\b", body, re.I):
+        return ""
+    group = gruppo_rinvio(body, expected)
+    if group is not None:
+        return "sono rinviati " + group if group else ""
+    clauses = _clausole_correnti(dispositivo(body), "udienza")
+    candidates = [c for c in clauses if re.match(
+        rf"^(?:p\W*q\W*m\.?\s+|per questi motivi\s+)?(?:{_AUTORITA}\s+)?"
+        r"(?:(?:rinvia|differisce)\s+(?:(?:la |l[’']?)?udienza\s+)?(?:al\b|alla\b|all[’'])"
+        r"|dispone\s+il\s+(?:rinvio|differimento)\s+dell[’']udienza\b)", c, re.I)]
+    if len(candidates) != 1 or len(candidates[0]) > 550:
+        return ""
+    if re.search(r"\b(?:salvo|se|ove|qualora|purché|a condizione|eventuale|subordinat\w*)\b", " ".join(clauses), re.I):
+        return ""
+    return candidates[0]
+
+
+def _cerca_rinvio(case, docs, names, letture):
+    # Limite esplicito per non avviare una lettura integrale dell'archivio.
+    found = []
+    for doc in docs[:5]:
+        name = names[id(doc)]
+        try:
+            origin, body = letture.get(doc.id) or testo(case, doc, name)
+        except Clarify:
+            continue
+        quote = _disposizione_rinvio(case, doc, name, origin, body)
+        if quote:
+            found.append((doc, name, origin, body, quote))
+    if len(found) != 1:
+        reason = ("Trovo più provvedimenti di rinvio." if found else
+                  "Non ho potuto verificare il rinvio. Un decreto di fissazione da solo non lo dimostra.")
+        if len(docs) > 5:
+            reason += " Ho esaminato solo i cinque candidati più recenti."
+        return reason + " Mi indica il nome del documento da controllare?", "", {
+            "case": case.id, "atto_non_trovato": True, "rinvio_incerto": True}
+    doc, name, origin, body, quote = found[0]
+    avviso = "La data citata è già trascorsa. " if _avviso_data(quote) else ""
+    return (f"In «{name}» leggo «{quote.rstrip('.')}». " + avviso
+            + "Vuole che controlli la prossima udienza in agenda?",
+            f"{label(case)} · {name} · {origin.upper()}",
+            {"case": case.id, "atto": doc.id, "impronta": sha256(body.encode()).hexdigest(),
+             "tema_atto": "udienza", "verifica_agenda": True})
+
+
 def leggi_atto(question, q, state, opened):
     if not db.allowed("fascicoli.leggi"):
         raise PermissionError
@@ -585,19 +650,24 @@ def leggi_atto(question, q, state, opened):
     same_act = re.search(rf"\bquest[oa] (?:{TIPI}|atto|documento)\b", q)
     previous = (state.get("atto") if "analizza a fondo" not in q and not number
                 and (not kind or same_act) and not choice and "ultim" not in q else None)
+    cerca_rinvio = not requested and not choice and _RICHIESTA_RINVIO.search(q)
     if requested:
         docs = per_nome(docs, names, requested)
         previous = None
         prefix = norm(question.split(requested, 1)[0])
         q = prefix if tema_domanda(prefix) else ("leggi" if re.search(r"\bleggi(?:mi)?\b", q) else "analizza")
-    elif previous:
+    elif previous and not cerca_rinvio:
         docs = [d for d in docs if d.id == previous]
     elif choice:
         index = int(choice[1]) - 1
         docs = docs[index:index+1] if index >= 0 else []
-    elif kind or "analizza a fondo" in q:
+    elif kind or cerca_rinvio or "analizza a fondo" in q:
         pattern = TIPI if not kind else ("decreto|ordinanza|sentenza|provvedimento" if kind[1] == "provvedimento" else kind[1])
+        if cerca_rinvio and (not kind or kind[1] == "provvedimento"):
+            pattern = "decreto|ordinanza|sentenza|provvedimento|verbale"
         docs = seleziona(case, docs, pattern, letture, names)
+    if cerca_rinvio:
+        return _cerca_rinvio(case, docs, names, letture)
     if not docs:
         if previous:
             return "Il documento di prima non è più disponibile. Selezioni di nuovo l’atto.", "", {}

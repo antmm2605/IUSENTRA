@@ -56,7 +56,10 @@ def gruppo_rinvio(body, expected):
         return ""
     lead = body[:orders[0].start()]
     if not re.search(r"\b(?:giudice|tribunale|corte)\b", lead, re.I) or re.search(
-            r"\b(?:chiede|richiede|domanda|voglia|istanza|conclusioni|propone|richiesta)\b", lead, re.I):
+            r"\b(?:chiede|richiede|domanda|voglia|istanza|conclusioni|propone|richiesta|"
+            r"memoria|comparsa|ricorso|citazione|richiama|riferisce|riporta|qualora|se)\b", lead, re.I):
+        return ""
+    if lead.count("«") > lead.count("»") or lead.count("“") > lead.count("”") or lead.count('"') % 2:
         return ""
     # L'anno breve è utilizzabile solo dopo il confronto dell'intero RG in testata.
     abbreviated = expected.split("/")[0] + "/" + expected[-2:]

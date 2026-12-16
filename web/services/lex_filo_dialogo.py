@@ -9,6 +9,7 @@ _TOPICS = {
     "domande": ("la richiesta della parte", "cosa ha chiesto la parte"),
     "decisione": ("la decisione del giudice", "cosa ha deciso il giudice"),
     "invito": ("l’orario nell’invito", "termine orario invito"),
+    "contenuto_invito": ("il contenuto dell’invito", "contenuto invito"),
     "termini": ("il termine per il deposito", "quale termine ha assegnato il giudice"),
     "udienza": ("la data dell’udienza", "udienza"),
     "confronto": ("la differenza fra richiesta e decisione", "confronta quanto chiesto e quanto deciso dal giudice"),
@@ -280,6 +281,11 @@ def dialoga(question, state, opened, turno, giornata):
             return "Va bene. Restiamo sullo stesso documento.", "", book
     if _MODALITA.fullmatch(q):
         return leggi_atto(question, "modalita udienza", book, "")
+    if re.fullmatch(r"(?:(?:e|ma|invece|quindi|allora) )*(?:l invito|cosa dice l invito|"
+                    r"(?:che cosa|cosa|che) (?:ci |mi )?invita a fare(?: il giudice)?|"
+                    r"a (?:che cosa|cosa) (?:ci |mi )?invita(?: il giudice)?|"
+                    r"qual e l invito(?: del giudice)?)", q):
+        return _read("contenuto_invito", book)
     if _ORARIO_INVITO.fullmatch(q):
         return _read("invito", book)
     if _RETTIFICA_TERMINE.fullmatch(q):

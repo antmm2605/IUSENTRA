@@ -563,3 +563,67 @@ def test_ripresa_dopo_due_interruzioni(colloquio_atti):
     access["atto"] = False
     denied = ask("Eccomi", second["context"])
     assert "permessi" in denied["text"] and not denied["context"]
+
+
+@pytest.mark.parametrize("question", ["Che cosa ci invita a fare?", "E l’invito?", "A cosa ci invita il giudice?"])
+def test_invito_senza_orario_separato_dal_termine(colloquio_atti, question):
+    ask, current, _, access = colloquio_atti
+    current.body = ("Ordinanza. P.Q.M. FISSA l’udienza per il 30/04/2090. "
+                    "ASSEGNA alle parti un termine di venti giorni per le note. "
+                    "INVITA i difensori a comunicare la disponibilità entro cinque giorni. "
+                    "ORDINA il deposito della relazione entro trenta giorni.")
+    start = ask("Leggi documento due")
+    deadline = ask("E il termine?", start["context"])
+    assert "venti" in deadline["text"] and "cinque" not in deadline["text"]
+    invitation = ask(question, deadline["context"])
+    source = ask("Dove sta scritto?", invitation["context"])
+    simple = ask("In parole semplici", source["context"])
+    for reply in (invitation, source, simple):
+        assert current.nome_portale in reply["source"]
+        assert "cinque giorni" in reply["text"] and "disponibilità" in reply["text"]
+        assert "venti" not in reply["text"] and "trenta" not in reply["text"]
+    assert "INVITA i difensori" in source["text"]
+    assert len(simple["text"]) < len(invitation["text"])
+    assert "perentorio" not in simple["text"]
+    access["fascicolo"] = False
+    assert not ask(question, invitation["context"])["source"]
+
+
+@pytest.mark.parametrize("body", [
+    "Ricorso. Il ricorrente invita la controparte a rispondere entro cinque giorni.",
+    "Ordinanza. P.Q.M. DISPONE il rinvio. Si richiama il precedente decreto che invita al deposito entro cinque giorni.",
+    "P.Q.M. DISPONE il rinvio. INVITA le parti a rispondere entro cinque giorni. INVITA il consulente a comparire.",
+    "P.Q.M. DISPONE il rinvio. La parte invita a rispondere entro cinque giorni.",
+])
+def test_invito_non_attribuibile_non_diventa_ordine(colloquio_atti, body):
+    ask, current, *_ = colloquio_atti
+    current.body = body
+    answer = ask("Cosa ci invita a fare?", ask("Leggi documento due")["context"])
+    assert "cinque" not in answer["text"] and "non" in answer["text"].lower()
+    assert "invito" in answer["text"].lower()
+
+
+@pytest.mark.parametrize("problem", ["ocr", "cumulativo", "cambiato", "revoca", "elenco"])
+def test_invito_con_fonte_incerta(colloquio_atti, monkeypatch, problem):
+    from web.services import lex_lettura_atti as atti
+
+    ask, current, _, access = colloquio_atti
+    current.body = "P.Q.M. DISPONE la trattazione scritta. INVITA le parti a rispondere entro cinque giorni."
+    if problem == "ocr":
+        monkeypatch.setattr(atti, "testo", lambda _case, doc, name: ("ocr", doc.body))
+    elif problem == "cumulativo":
+        _rinvio_di_prova(current, 1)
+        current.body += " INVITA le parti a rispondere entro cinque giorni."
+    elif problem == "elenco":
+        current.body = current.body[:-1] + "; salvo proroga."
+    start = ask("Leggi documento due")
+    if problem == "cambiato":
+        current.body += " Documento aggiornato."
+    if problem == "revoca":
+        access["atto"] = False
+    reply = ask("Cosa ci invita a fare?", start["context"])
+    assert "cinque giorni" not in reply["text"]
+    if problem in {"revoca", "cambiato"}:
+        assert not reply["source"] and not reply["context"]
+    else:
+        assert "Non riesco" in reply["text"]

@@ -367,6 +367,9 @@ def passaggio(body, tema):
             residual = _INVITO_CON_ORA.sub(" ", body)
             hits = [c for c in _CONFINE_DISPOSITIVO.split(residual) if re.search(TEMI[tema], c, re.I)]
         if tema == "termini":
+            # Un invito può indicare una durata anche senza menzionare un'ora.
+            # Non presentarla come termine assegnato, neppure in una frase mista.
+            hits = [c for c in hits if not re.search(r"\binvita\b", c, re.I)]
             specific = [c for c in hits if re.search(r"\b(?:assegna|concede|entro|sino a\w*|fino a\w*|non oltre|giorni)\b", c, re.I)]
             hits = specific or hits
         if not hits or len(hits[0]) > 700:
@@ -511,6 +514,20 @@ def _passaggio_invito(body):
     return match[0][:140].rsplit(" ", 1)[0] + " … " + match[0][-420:].partition(" ")[2]
 
 
+def _contenuto_invito(body):
+    """Una sola disposizione autonoma, senza integrare inviti ambigui o troncati."""
+    order = dispositivo(_testo_prima_della_firma(body))
+    if len(re.findall(r"\binvita\b", order, re.I)) != 1:
+        return ""
+    for clause in _clausole_correnti(order, "decisione"):
+        if re.match(rf"^(?:{_AUTORITA}\s+)?invita\s+", clause, re.I):
+            if (len(clause) > 420 or re.search(rf"\b(?:{_ORDINE})\b", clause, re.I)
+                    or clause.endswith((":", ";", "…"))):
+                return ""
+            return clause
+    return ""
+
+
 def _modalita_udienza(body, simple):
     passo = passaggio(body, "udienza")
     historical = _avviso_data(passo) if passo else ""
@@ -610,7 +627,7 @@ def leggi_atto(question, q, state, opened):
         return warning, source, {"case": case.id, "disputed": doc.id}
     intro = (warning + " " if warning else "") + f"Per {label(case)}, consulto {name}. "
     if previous and (tema_domanda(q) or q in {
-            "riepilogo atto corrente", "sintesi atto corrente", "autore della richiesta"}):
+            "riepilogo atto corrente", "sintesi atto corrente", "autore della richiesta", "contenuto invito"}):
         intro = warning + " " if warning else ""
     if len(docs) > 1:
         intro += f"Fra {len(docs)} corrispondenze ho scelto il caricamento più recente. "
@@ -622,6 +639,21 @@ def leggi_atto(question, q, state, opened):
     tema = tema_domanda(q)
     if previous and state.get("impronta") != digest:
         return "Il testo è cambiato. Selezioni di nuovo il documento.", "", {}
+    if previous and (q == "contenuto invito" or (state.get("tema_atto") == "contenuto_invito"
+                     and (q == "riepilogo atto corrente" or q in _DOMANDA_FONTE))):
+        passage = ""
+        if origine != "ocr" and gruppo_rinvio(body, reference(case)) is None:
+            passage = _contenuto_invito(body)
+        if not passage:
+            return (intro + "Non riesco a isolare un invito univoco del giudice. "
+                    "Controlliamo insieme il dispositivo?", source, after)
+        after["tema_atto"] = "contenuto_invito"
+        if q in _DOMANDA_FONTE:
+            return intro + f"Nel documento «{name}» leggo «{passage}».", source, after
+        if q == "riepilogo atto corrente":
+            return intro + _avviso_data(passage) + f"È un invito. «{passage}»", source, after
+        return (intro + _avviso_data(passage) + f"Il giudice scrive «{passage}» "
+                "Da questo invito, da solo, non ricavo una scadenza vincolante.", source, after)
     if requested and re.search(r"\bqual e la fonte$", norm(question)):
         return (warning + " " if warning else "") + f"La fonte è «{name}», nel fascicolo {label(case)}.", source, after
     if (tema in {"udienza", "termini", "decisione", "confronto"} or q in _DOMANDA_FONTE

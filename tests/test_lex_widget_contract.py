@@ -1171,3 +1171,99 @@ def test_decreto_avvertenze_lunghe(colloquio_atti, change):
     quote = ask("Dove lo leggi?", more["context"])
     assert "undici giorni" in quote["text"] and "otto giorni" not in quote["text"]
     assert "collaborare" in ask("Che cosa ci invita a fare?", quote["context"])["text"]
+
+
+@pytest.mark.parametrize("variante", [
+    "coerente", "memoria", "citazione", "ipotesi", "titolo", "solo_nome", "ocr", "rg", "richiamo",
+])
+def test_decreto_con_titolo_solo_nel_nome(colloquio_atti, monkeypatch, variante):
+    from web.services import lex_lettura_atti as atti
+
+    ask, doc, _, _ = colloquio_atti
+    case = atti.db.helpers.get_fascicoli()["caso-fittizio"]
+    case.numero_rg = "93/2098"
+    doc.nome_portale = "Decreto di fissazione udienza.pdf.p7m"
+    header = "R.G. 93/2098 Tribunale di Esempio Sezione civile "
+    if variante == "memoria":
+        header = "Memoria di parte. " + header
+    if variante == "citazione":
+        header += "«"
+    if variante == "ipotesi":
+        header += "Qualora "
+    if variante == "titolo":
+        doc.nome_portale = "Osservazioni sul decreto di fissazione.pdf"
+    if variante == "solo_nome":
+        header = "R.G. 93/2098 "
+    if variante == "ocr":
+        monkeypatch.setattr(atti, "testo", lambda *args: ("ocr", doc.body))
+    if variante == "rg":
+        header = header.replace("93/", "94/")
+    if variante == "richiamo":
+        header += "La difesa riporta il passo seguente. "
+    doc.body = (header + "Il giudice, - letto il ricorso depositato ieri; - visti gli artt. 1 e 2; - "
+                "fissa udienza il 21/08/2098 ore 15:25, disponendo che l’udienza si tenga in presenza. "
+                "Dispone la comunicazione. Avverte le parti che hanno sei giorni per rispondere. "
+                "Invita i difensori a collaborare.")
+    start = ask("Leggi documento due")
+    if variante == "rg":
+        assert "discordante" in start["text"] and "15:25" not in start["text"]
+        return
+    party = ask("Che cosa ha chiesto la parte?", start["context"])
+    order = ask("E il giudice che cosa ha disposto?", party["context"])
+    terms = ask("Quali termini ha assegnato?", order["context"])
+    invite = ask("Che cosa ci invita a fare?", terms["context"])
+    hour = ask("E a che ora dobbiamo presentarci?", invite["context"])
+    if variante == "coerente":
+        assert "non trovo" in party["text"].lower()
+        assert "fissa udienza" in order["text"] and "15:25" in order["text"]
+        assert "sei giorni" in terms["text"] and "avvertenze" in terms["text"]
+        assert "collaborare" in invite["text"] and "15:25" in hour["text"]
+        assert "15:25" in ask("Come lo sai?", hour["context"])["text"]
+    else:
+        for reply in (order, terms, invite, hour):
+            assert all(word not in reply["text"] for word in ("15:25", "sei giorni", "collaborare"))
+
+
+@pytest.mark.parametrize("index", [0, 1, 2])
+def test_clausola_estesa_non_nasconde_i_termini(colloquio_atti, index):
+    ask, doc, _, _ = colloquio_atti
+    clauses = ["Avverte le parti del termine di nove giorni per la prima risposta.",
+               "Avverte il difensore del termine di dodici giorni per il deposito.",
+               "Avverte il consulente del termine di trenta giorni per il riscontro."]
+    clauses[index] = clauses[index][:-1] + " su " + "questioni distinte " * 77 + "ancora aperte."
+    doc.body = "Decreto. P.Q.M. FISSA udienza. " + " ".join(clauses) + " Invita le parti a collaborare."
+    answer = ask("Quali termini ha assegnato?", ask("Leggi documento due")["context"])
+    parts = []
+    for _ in range(7):
+        text = answer["text"]
+        assert "collaborare" not in text and ("termine" in text.lower() or "segue" in text.lower())
+        fragment = text.split("«", 1)[1].split("»", 1)[0]
+        assert len(fragment) <= 700
+        parts.append(fragment)
+        source = ask("Dove lo leggi?", answer["context"])
+        assert fragment in source["text"]
+        if "continua" not in text.lower():
+            break
+        answer = ask("Continua", source["context"])
+    assert " ".join(" ".join(parts).replace("…", "").split()) == " ".join(clauses)
+    assert "finito" in ask("Continua", answer["context"])["text"]
+
+
+@pytest.mark.parametrize("reply", ["E poi?", "Vai avanti", "Sì, continua pure", "Quali altri termini?", "pausa"])
+def test_prosegue_avvertenze_con_domande_spontanee(colloquio_atti, reply):
+    ask, doc, *_ = colloquio_atti
+    doc.body = ("Ordinanza. P.Q.M. Assegna alle parti un termine di nove giorni per "
+                + "la verifica delle risultanze " * 21 + "documentali. "
+                "Avverte il consulente che restano venti giorni per depositare la relazione.")
+    start = ask("Leggi documento due")
+    terms = ask("Quali termini ha assegnato?", start["context"])
+    assert "continua" in terms["text"] and "venti giorni" not in terms["text"]
+    if reply == "pausa":
+        pause = ask("Un attimo", terms["context"])
+        terms = ask("Eccomi, riprendiamo", pause["context"])
+        assert "seguito" in terms["text"]
+        reply = "Sì grazie"
+    result = ask(reply, terms["context"])
+    repeated = ask("Non ho sentito", result["context"])
+    for turn in (result, repeated):
+        assert "venti giorni" in turn["text"] and "nove giorni" not in turn["text"]

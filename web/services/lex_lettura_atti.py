@@ -182,6 +182,11 @@ _AUTORITA = r"(?:il giudice(?: del lavoro)?|il tribunale|la corte|il g\.?\s?d\.?
 _DISPOSITIVO = re.compile(
     rf"(?i:\b(?:p\W*q\W*m\b\.?|per questi motivi|{_AUTORITA}\s+(?:{_ORDINE})\b))"
     rf"|(?<!\w)(?:{_ORDINE.upper()})\b")
+_FISSA_DISCORSIVO = re.compile(r"\bfissa(?=\s+(?:l[’'])?udienza\b)", re.I)
+_PREMESSA_DECRETO = re.compile(
+    rf"\b{_AUTORITA}\b[^;!?«»]{{0,110}}\b(?:letto|esaminato|visto) il ricorso"
+    r"(?: introduttivo)?(?: depositato\b[^;!?«»]{0,90}?)?"
+    r"(?:,\s*|\s+)(?:visti gli (?:artt?\.|articoli)\s+[\w., ()-]{1,90}\s+)?$", re.I)
 
 
 # Solo un dispositivo del verbale con ancoraggio esplicito alla seduta
@@ -221,12 +226,23 @@ def dispositivo(body):
     if verbale is not None:
         return verbale
     markers = list(_DISPOSITIVO.finditer(body))
+    # Un verbo minuscolo isolato non basta a identificare una decisione.
+    if not markers and re.search(r"\bdecreto\b", body[:300], re.I):
+        match = _FISSA_DISCORSIVO.search(body, 0, 700)
+        if match:
+            lead = body[:match.start()]
+            if (_PREMESSA_DECRETO.search(lead) and not _PARTE.search(lead)
+                    and not _RINVIO_RIFERITO.search(lead)
+                    and not re.search(r"\b(?:non|precedente|citato|allegato|riproduce|secondo|riportato|"
+                                      r"legge|citazione|richiamato|chiedono|chiedeva|difesa|sostiene|riferito|"
+                                      r"riportano|ipotizza|proposta|istanza|domanda|quando|qualora|già)\b", lead, re.I)):
+                markers.append(match)
     for marker in sorted(markers, key=lambda m: not re.match(r"p\W*q\W*m|per questi motivi", m[0], re.I)):
         prefix = body[:marker.start()]
-        if re.search(r"\b(?:rinvia|differisce|dispone)\b", marker[0], re.I):
+        if re.search(r"\b(?:rinvia|differisce|dispone|fissa)\b", marker[0], re.I):
             # Il punto interno a una data non separa il richiamo dal verbo.
             lead = re.split(r"[.!?;]\s+", prefix[-500:])[-1]
-            if _RINVIO_RIFERITO.search(lead):
+            if _RINVIO_RIFERITO.search(lead) or re.search(r"\bsi legge che\b", lead, re.I):
                 continue
         if prefix.count("«") > prefix.count("»") or prefix.count("“") > prefix.count("”") or prefix.count('"') % 2:
             continue
@@ -244,7 +260,7 @@ def dispositivo(body):
 
 
 _CONFINE_DISPOSITIVO = re.compile(
-    r"(?<=;)\s+|(?<!L\.)(?<!l\.)(?<=[.!?])\s+(?=[A-ZÀ-Ü][a-zà-ù]{2,}\b|[A-ZÀ-Ü]{3,}\b|Si\s)")
+    r"(?<=;)\s+|(?<!L\.)(?<!l\.)(?<=[.!?])\s+(?=[A-ZÀ-Ü][a-zà-ù]{2,}\b|[A-ZÀ-Ü]{3,}\b|Si\s|(?:avverte|dispone|invita)\b)")
 _RICHIAMO_STORICO = re.compile(
     r"\b(?:precedent[ei]\s+(?:provvediment[oi]|decret[oi]|ordinanz[ae]|sentenz[ae])|"
     r"(?:provvediment[oi]|decret[oi]|ordinanz[ae]|sentenz[ae])\s+precedent[ei]|"
@@ -278,8 +294,7 @@ def _clausole_correnti(order, tema):
     return clausole
 
 
-def _avviso_data(sample):
-    """Distinguere una data storica da una futura senza generare scadenze."""
+def _date_nel_passaggio(sample):
     months = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
     dates = []
     for day, month, year in re.findall(
@@ -288,6 +303,12 @@ def _avviso_data(sample):
             dates.append(datetime(int(year), int(month) if month.isdigit() else months.index(month)+1, int(day)).date())
         except ValueError:
             continue
+    return dates
+
+
+def _avviso_data(sample):
+    """Distinguere una data storica da una futura senza generare scadenze."""
+    dates = _date_nel_passaggio(sample)
     if dates and max(dates) < datetime.now(db.ROME).date():
         return "La data citata è già trascorsa. Per la prossima udienza occorre controllare gli atti successivi e l’agenda. "
     return ""
@@ -561,9 +582,55 @@ def _ora_udienza(body):
     tail = re.sub(r"\b(?:(?:all|dell|dall)[’']|(?:detta|predetta|suddetta|medesima|stessa|questa|tale) )"
                   r"udienza\b(?!\s+(?:del|di|successiva|seguente)\b)",
                   "", clause[match.end():], flags=re.I)
+    tail = re.sub(r"\bdisponendo che l[’']udienza si (?=svolg\w*|terrà|tenga)", "", tail, flags=re.I)
     if re.search(r"\b(?:ore|alle(?! parti\b)|o|oppure|rettifica|udienza)\b|\b\d\d?[:.,/]\d\d\b", tail, re.I):
         return "", ""
     return f"{int(match[1]):02d}:{match[2]}", match[0]
+
+
+def confronto_ora_agenda(state, *, fonte=False):
+    """Confrontare solo l'atto appena letto e un'unica udienza dello stesso giorno."""
+    from web.services.lex_colloquio_studio import _hearing_key, written_hearing
+
+    book = state.get("sospeso") or {}
+    key = state.get("hearing_key")
+    if not key or not book.get("atto") or book.get("case") != state.get("case"):
+        return None
+    if not db.allowed("agenda.leggi") or not db.allowed("fascicoli.leggi"):
+        raise PermissionError
+    case = db.case_by_id(book["case"])
+    if not case:
+        raise PermissionError
+    ref = reference(case)
+    if not ref or state.get("hearing_refs") != [ref]:
+        return None
+    day = datetime.fromisoformat(key[0]).date()
+    rows = [e for e in db.appointments(day, day, True)
+            if e.data_ora_dt.date() == day and (e.id_fascicolo == case.id or rg(e.procedimento) == ref)]
+    if len(rows) != 1:
+        return None
+    event = rows[0]
+    if (event.id_fascicolo != case.id or rg(event.procedimento) != ref
+            or _hearing_key(event) != key or written_hearing(event)):
+        return None
+    doc = next((d for d in documenti(case) if d.id == book["atto"]), None)
+    if not doc:
+        return None
+    name = nomi_visibili(case)[id(doc)]
+    origin, body = testo(case, doc, name)
+    if (origin == "ocr" or sha256(body.encode()).hexdigest() != book.get("impronta")
+            or controllo_ruolo(case, doc, name, body) or gruppo_rinvio(body, ref) is not None):
+        return None
+    hour, excerpt = _ora_udienza(body)
+    slot = event.data_ora_dt.strftime("%H:%M")
+    if not hour or slot == hour or _date_nel_passaggio(excerpt) != [day]:
+        return None
+    if fonte:
+        text = f"Per il {day:%d/%m/%Y} l’agenda indica le {slot}. In «{name}» leggo «{excerpt}»."
+    else:
+        text = (f"Gli orari del {day:%d/%m/%Y} non coincidono. In agenda risultano le {slot}, "
+                f"nel provvedimento le {hour}. Prima di confermare l’ora verifichiamo eventuali atti successivi.")
+    return text, f"Agenda e {name}", dict(state, orari_diversi=True)
 
 
 def _modalita_udienza(body, simple):
@@ -938,10 +1005,16 @@ def leggi_atto(question, q, state, opened):
             intro += "L’atto richiama un’udienza già fissata. Per la data verifichi il provvedimento di fissazione e l’agenda. "
 
         if tema in {"decisione", "termini", "udienza"} and not sample:
+            if tema == "termini":
+                return (intro + "Non posso confermarlo. Nel dispositivo non individuo un termine certo. "
+                        "Vuole controllare il passaggio sul deposito o quello sulla notifica?", source, after)
             return intro + "Non posso confermarlo dal dispositivo. Verifichi il provvedimento originale.", source, after
         if tema == "termini" and q == "termine rettifica":
             return intro + f"Per il termine, il giudice scrive «{sample}».", source, after
-        if tema == "termini":
+        if tema == "termini" and re.match(r"avverte\b", sample, re.I):
+            return (intro + f"Nelle avvertenze alle parti leggo «{sample}». "
+                    "Non ho calcolato una scadenza.", source, after)
+        elif tema == "termini":
             intro += "Riporto il testo, senza calcolare la scadenza. "
         title = {"domande": "La richiesta di parte", "decisione": "La decisione del giudice",
                  "udienza": "Per l’udienza", "termini": "Il termine indicato"}.get(tema, tema)

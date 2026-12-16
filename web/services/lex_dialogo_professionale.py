@@ -154,6 +154,9 @@ def _seguito_atto(q):
     if re.fullmatch(r"(?:(?:il|la) )?(?:giudice|decisione|dispositivo|tribunale|corte)|"
                     r"(?:cosa|che cosa|cos) ha (?:deciso|stabilito|disposto|ordinato)(?: il giudice)?", q):
         return "cosa ha deciso il giudice"
+    if re.fullmatch(r"(?:(?:il|la|l|parte|della|del) )?(?:parte )?"
+                    r"(?:ricorrente|resistente|attore|attrice|convenuto|convenuta|appellante)", q):
+        return "cosa ha chiesto " + q
     if re.fullmatch(r"(?:(?:la|le) )?(?:richiest[ae](?: (?:della parte|di parte|delle parti))?|controparte|parti)|"
                     r"(?:cosa|che cosa|cos) (?:voleva|chiedeva|ha chiesto) (?:la parte|la controparte|il ricorrente)", q):
         return "cosa ha chiesto la parte"

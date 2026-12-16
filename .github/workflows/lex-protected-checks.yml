@@ -13,6 +13,7 @@ on:
       - codex/lex-pausa-voce-20261216
       - codex/lex-decreto-elenco-20261216
       - codex/lex-clausole-estese-20261216
+      - codex/lex-vite-825-20261216
 
 permissions:
   contents: read

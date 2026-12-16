@@ -38,13 +38,17 @@ NUMERO_GIORNI = (r"(?:[1-9][0-9]{0,3}|due|tre|quattro|cinque|sei|sette|otto|nove
                  r"quaranta|quarantacinque|cinquanta|sessanta|novanta|centoventi)")
 
 
+_DOMANDA_DOPPIA = re.compile(r"\be (?:invece )?(?:che cosa |cosa )?ha (?:disposto|deciso|stabilito)\b")
+
+
 def tema_domanda(q):
     richiesta_parte = re.search(r"\b(?:chiesto|chiede|domandato|richiesto)\b", q)
     autorita = re.search(r"\b(?:giudice|tribunale|corte|dispositivo)\b", q)
     esito = re.search(r"\b(?:accolt[oa]|rigettat[oa]|respint[oa]|accoglie|rigetta)\b", q)
     comando = re.search(r"\b(?:dispost[oa]|fissat[oa]|decis[oa]|assegnat[oa]|concess[oa]|ha dato)\b", q)
     if richiesta_parte and autorita:
-        if re.search(r"\b(?:confronta|confronti|differenza|paragona|paragoni)\b", q):
+        if re.search(r"\b(?:confronta|confronti|differenza|paragona|paragoni)\b", q) or (
+                _DOMANDA_DOPPIA.search(q)):
             return "confronto"
         if esito:
             return "decisione"
@@ -360,8 +364,9 @@ def _testo_prima_della_firma(body):
 
 _RICHIESTA = re.compile(r"\b(?:insist(?:e|ono)|chied(?:e|ono|eva)|richied(?:e|ono)|"
                         r"conclud(?:e|ono)|voglia|ha chiesto|si chiede)\b", re.I)
+_RUOLO_PARTE = re.compile(r"\b(?:ricorrente|resistente|attore|attrice|convenuto|convenuta|appellante)\b", re.I)
 _SOGGETTO = re.compile(
-    r"(?:^|[.;:]\s+)((?:il|la) (?:ricorrente|resistente)|il convenuto|la convenuta|la parte(?: (?:attrice|convenuta))?"
+    r"(?:^|[.;:]\s+)((?:il|la) (?:ricorrente|resistente)|il convenuto|la convenuta|la parte(?: (?:attrice|convenuta|ricorrente|resistente))?"
     r"|l[’'](?:attore|attrice|appellante))\s+$", re.I)
 _TERMINE_SEMPLICE = re.compile(
     r"(?:P\.Q\.M\. )?(?:Il giudice )?(?:(?:rigetta|respinge) la richiesta\. )?"
@@ -396,15 +401,39 @@ def _pagina_clausole(clauses, pagina):
     return result if gruppo == pagina else ""
 
 
-def passaggio(body, tema, *, pagina=0, fissazione=False):
+def _premessa_istanze(body, fissazione):
+    order = dispositivo(body, fissazione=fissazione)
+    return body[:body.rfind(order)] if order else body
+
+
+def passaggio(body, tema, *, pagina=0, fissazione=False, parte=""):
     body = _testo_prima_della_firma(body)
     body = re.sub(r"\s+Il giudice (?:dr\.|dott\.)[^.;]{1,90}$", "", body, flags=re.I).strip()
 
     if tema in {"domande", "autore"}:
-        order = dispositivo(body, fissazione=fissazione)
-        if order:
-            body = body[:body.rfind(order)]
+        body = _premessa_istanze(body, fissazione)
         requests = list(_RICHIESTA.finditer(body))
+        if parte:
+            # Non scegliere l'ultima istanza né dedurre il ruolo dall'ordine delle parti.
+            if re.search(r"[«»“”\"]", body):
+                return ""
+            starts = []
+            offset = 0
+            for request in requests:
+                subject = _SOGGETTO.search(body, offset, request.start())
+                offset = request.end()
+                if subject and _RUOLO_PARTE.findall(subject[1].lower()) == [parte]:
+                    starts.append(subject.start(1))
+            if len(starts) != 1:
+                return ""
+            start = starts[0]
+            stop = re.search(r";|[.](?=\s+[A-ZÀ-Ü]|$)", body[start:])
+            excerpt = body[start:start+stop.end() if stop else None]
+            if len(_RICHIESTA.findall(excerpt)) != 1 or len(excerpt) > 400:
+                return ""
+            return excerpt
+        if len(requests) > 1:
+            return ""
         if tema == "autore":
             if len(requests) != 1 or requests[0][0].lower() not in {"chiede", "richiede", "chiedeva", "ha chiesto"}:
                 return ""
@@ -874,8 +903,23 @@ def leggi_atto(question, q, state, opened):
         return "Il testo è cambiato. Selezioni di nuovo il documento.", "", {}
     fissazione = _titolo_fissazione(name, origine, warning, body)
 
+    parte = state.get("parte_atto", "") if previous else ""
+    if tema in {"domande", "confronto"} and q != "autore della richiesta":
+        domanda = norm(question.split(requested, 1)[0] if requested else question)
+        roles = set(_RUOLO_PARTE.findall(domanda))
+        if len(roles) > 1:
+            return "Quale parte controlliamo per prima?", source, after
+        if roles:
+            parte = roles.pop()
+        elif re.search(r"\b(?:controparte|parti)\b", domanda):
+            parte = ""
+    if parte:
+        after["parte_atto"] = parte
+
     def estrai(tema, *, pagina=0):
-        return passaggio(body, tema, pagina=pagina, fissazione=fissazione)
+        if tema in {"domande", "autore"} and parte and origine == "ocr":
+            return ""
+        return passaggio(body, tema, pagina=pagina, fissazione=fissazione, parte=parte)
 
     if previous and "pagina_termini" in state and q in _CONTINUA_ATTO | _DOMANDA_FONTE:
         pagina = state["pagina_termini"]
@@ -1035,10 +1079,12 @@ def leggi_atto(question, q, state, opened):
         passage = estrai(last_topic) if last_topic in TEMI or last_topic == "autore" else ""
         if last_topic == "invito":
             passage = short(_passaggio_invito(body, fissazione=fissazione), 700)
-        if last_topic == "confronto":
-            party, judge = estrai("domande"), estrai("termini")
+        if last_topic in {"confronto", "confronto_esito"}:
+            party, judge = estrai("domande"), estrai("decisione" if last_topic == "confronto_esito" else "termini")
             if party and judge:
-                passage = f"Richiesta: {party} / Dispositivo: {judge}"
+                after["tema_atto"] = last_topic
+                return (f"La fonte è «{name}». Per la richiesta leggo «{party}» e per il dispositivo «{judge}».",
+                        source, after)
         answer = f"La fonte è «{name}», nello stesso fascicolo."
         if passage:
             answer += f" Il passaggio estratto è: «{passage}»."
@@ -1048,8 +1094,13 @@ def leggi_atto(question, q, state, opened):
             after["tema_atto"] = last_topic
         return answer, source, after
     if tema == "confronto":
-        party, judge = estrai("domande"), estrai("termini")
+        esito = bool(_DOMANDA_DOPPIA.search(q))
+        party, judge = estrai("domande"), estrai("decisione" if esito else "termini")
         if party and judge:
+            if esito:
+                after["tema_atto"] = "confronto_esito"
+                return (intro + _avviso_data(judge) + f"Per la richiesta leggo «{party}» Nel dispositivo trovo «{judge}»",
+                        source, after)
             after["tema_atto"] = "confronto"
             return (intro + _avviso_data(judge) + f"Richiesta della parte: «{party}». Dispositivo: «{judge}». "
                     "Riporto i passaggi senza calcolare la scadenza.", source, after)
@@ -1074,6 +1125,11 @@ def leggi_atto(question, q, state, opened):
                 intro += (f"Le {hour} sono indicate nell’invito ai difensori. "
                           "Distinguo l’invito dal termine assegnato. ")
         if tema == "domande" and not sample:
+            if parte:
+                return (intro + f"Non trovo una richiesta che possa attribuire con certezza alla parte {parte}. "
+                        "Quale passaggio dell’atto vuole controllare?", source, after)
+            if len(_RICHIESTA.findall(_premessa_istanze(_testo_prima_della_firma(body), fissazione))) > 1:
+                return (intro + "Trovo più richieste. Di quale parte parliamo?", source, after)
             return (intro + "Non trovo una richiesta esplicita di parte in questo testo. "
                     "Possiamo controllare il ricorso o la memoria.", source, after)
         if sample:

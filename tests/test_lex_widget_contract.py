@@ -1267,3 +1267,67 @@ def test_prosegue_avvertenze_con_domande_spontanee(colloquio_atti, reply):
     repeated = ask("Non ho sentito", result["context"])
     for turn in (result, repeated):
         assert "venti giorni" in turn["text"] and "nove giorni" not in turn["text"]
+
+
+@pytest.mark.parametrize("inverti", [True, False])
+def test_istanze_distinte_con_rettifica_e_fonte(colloquio_atti, inverti):
+    ask, doc, _, access = colloquio_atti
+    parti = ["Il ricorrente chiede trenta giorni.", "La resistente chiede cinque giorni."]
+    if inverti:
+        parti.reverse()
+    doc.body = "Verbale. " + " ".join(parti) + " Il giudice assegna dieci giorni."
+    start = ask("Leggi documento due")
+    ambiguous = ask("Cosa ha chiesto la parte?", start["context"])
+    assert "quale parte" in ambiguous["text"].lower()
+    assert "giorni" not in ambiguous["text"]
+    first = ask("Il ricorrente", ambiguous["context"])
+    assert "ricorrente chiede trenta" in first["text"] and "cinque" not in first["text"]
+    other = ask("E la resistente invece?", first["context"])
+    assert "resistente chiede cinque" in other["text"] and "trenta" not in other["text"]
+    again = ask("No, intendevo il ricorrente", other["context"])
+    for question in ["Dove lo leggi?", "Me lo ripeti?", "Chi lo ha chiesto?", "In breve?"]:
+        again = ask(question, again["context"])
+        assert "ricorrente chiede trenta" in again["text"] and "cinque" not in again["text"]
+        assert doc.nome_portale in again["source"]
+    judge = ask("E il giudice?", again["context"])
+    assert "dieci" in judge["text"] and "trenta" not in judge["text"]
+    short = ask("In parole semplici", judge["context"])
+    assert "trenta" in short["text"] and "dieci" in short["text"] and "cinque" not in short["text"]
+    access["fascicolo"] = False
+    assert "trenta" not in ask("Dove lo leggi?", first["context"])["text"]
+
+
+@pytest.mark.parametrize("variante", ["assente", "doppia", "citata", "ocr", "cambiato"])
+def test_richiesta_nominata_richiede_soggetto_univoco(colloquio_atti, variante, monkeypatch):
+    from web.services import lex_lettura_atti as atti
+
+    ask, doc, _, _ = colloquio_atti
+    request = "Il ricorrente chiede trenta giorni. "
+    lead = {"assente": "", "doppia": request + request,
+            "citata": "«" + request + "» "}.get(variante, request)
+    doc.body = "Verbale. " + lead + "La resistente chiede cinque giorni. Il giudice assegna dieci giorni."
+    if variante == "ocr":
+        monkeypatch.setattr(atti, "testo", lambda *args: ("ocr", doc.body))
+    start = ask("Leggi documento due")
+    if variante == "cambiato":
+        doc.body += " Segue."
+    answer = ask("Cosa ha chiesto il ricorrente?", start["context"])
+    assert "giorni" not in answer["text"]
+    assert "?" in answer["text"] or "cambiato" in answer["text"]
+
+
+def test_domanda_doppia_e_ripresa_sulla_stessa_parte(colloquio_atti):
+    ask, doc, _, _ = colloquio_atti
+    doc.body = ("Verbale. Il ricorrente chiede un rinvio. La resistente chiede la sospensione. "
+                "Il giudice rigetta entrambe le richieste.")
+    start = ask("Leggi documento due")
+    question = "Cosa ha chiesto il ricorrente e cosa ha deciso il giudice?"
+    answer = ask(question, start["context"])
+    for q in ("Dove lo leggi?", "Un attimo", "Eccomi, riprendiamo", "Sì grazie"):
+        if q in ("Dove lo leggi?", "Un attimo"):
+            assert "ricorrente chiede un rinvio" in answer["text"]
+            assert "rigetta" in answer["text"] and "sospensione" not in answer["text"]
+        answer = ask(q, answer["context"])
+    assert "rinvio" in answer["text"] and "rigetta" in answer["text"] and "sospensione" not in answer["text"]
+    changed = ask("E la resistente?", answer["context"])
+    assert "sospensione" in changed["text"] and "rinvio" not in changed["text"]

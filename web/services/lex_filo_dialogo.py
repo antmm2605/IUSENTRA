@@ -130,7 +130,7 @@ def _discordanza(state, fonte, deposito):
 
 def _bookmark(state):
     if state.get("atto") and not state.get("disputed"):
-        keys = ("case", "atto", "impronta", "tema_atto", "pagina_termini", "altri_termini")
+        keys = ("case", "atto", "impronta", "tema_atto", "parte_atto", "pagina_termini", "altri_termini")
         return {k: state[k] for k in keys if k in state}
     return state.get("sospeso")
 

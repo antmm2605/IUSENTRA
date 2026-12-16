@@ -165,13 +165,14 @@ function recognized(q,signal) {
   if (/^(stop|basta|termina|chiudi)[.!?]?$/i.test(q)) return close()
   editing = null
   if (!portal) {
-    lastVoice = {raw:q, context:conversation}
+    lastVoice = {raw:q, context:conversation, interrupted:interruptedQuestion}
     correct.hidden = false
   }
   ask(q,true)
 }
 
 let echoVerified = false
+let interruptedQuestion = ''
 async function capture(signal, overlap) {
   let stream, source, tap, finished = false
   const frames = []
@@ -239,6 +240,7 @@ async function capture(signal, overlap) {
         recent.push(data)
         if (recent.length > 10) recent.shift()
         consecutive = energy > 0.0009 ? consecutive + 1 : 0
+        overlap.pending?.(consecutive)
         // La soglia è prudenziale, non una garanzia contro l'eco acustica.
         if (playing && consecutive >= 6) {
           frames.push(...recent)
@@ -461,6 +463,7 @@ function close() {
   conversation = transcript.textContent = citation.textContent = ''
   learned.clear()
   echoVerified = false
+  interruptedQuestion = ''
   lastVoice = editing = null
   completed = 0
   progress.textContent = ''
@@ -479,7 +482,7 @@ function begin(message) {
   return active.signal
 }
 
-function waitingForAnswer(raw, spoken, signal) {
+function waitingForAnswer(raw, spoken, signal, onWait) {
   const wait = new AbortController()
   const cancel = ()=>wait.abort()
   signal.addEventListener('abort',cancel,{once:true})
@@ -491,6 +494,8 @@ function waitingForAnswer(raw, spoken, signal) {
     : /\bpec\b/i.test(raw) ? 'Un attimo, verifico la posta certificata.'
     : 'Un momento, avvocato, sto controllando.'
   const show = setTimeout(()=>{
+    if (wait.signal.aborted) return
+    onWait?.()
     status.textContent = message
     if (spoken) void waitingVoice(message,wait.signal).catch(()=>{})
   },1300)
@@ -529,19 +534,25 @@ async function waitingVoice(message,signal) {
   }
 }
 
-function speakWithInterrupt(signal) {
+function speakWithInterrupt(signal, onInterrupt) {
   const playback = new AbortController()
-  let mic = null, playing = false
+  const microphone = new AbortController()
+  let mic = null, playing = false, pending = 0
   const stopPlayback = ()=>playback.abort()
   const listenTimeout = ()=>{
     clearTimeout(timer)
     timer = setTimeout(()=>stop('Tempo scaduto. Puoi riprovare.'),60000)
   }
-  signal.addEventListener('abort',stopPlayback,{once:true})
+  signal.addEventListener('abort',()=>{
+    stopPlayback()
+    microphone.abort()
+  },{once:true})
   // Microphone permissions must never stall playback; late streams are released by capture().
-  void capture(signal,{
+  void capture(microphone.signal,{
     playing:()=>playing && !playback.signal.aborted,
+    pending:n=>{pending=n},
     interrupt:()=>{
+      onInterrupt()
       stopPlayback()
       listenTimeout()
     },
@@ -552,7 +563,18 @@ function speakWithInterrupt(signal) {
     mic.ready()
   }
   const done = ()=>played(true,false,resume)
-  return readOnServer(playback.signal,voceGiuridica(reply.textContent),done,value=>{playing=value})
+  return {
+    signal:playback.signal,
+    onWait:()=>{playing=true},
+    release:()=>microphone.abort(),
+    async settle() {
+      // Se è già iniziata una parola, lascia arrivare i sei blocchi da 40 ms
+      // prima di sostituire il contesto. Una risposta rapida non attende.
+      if (playing && pending && !playback.signal.aborted)
+        await new Promise(resolve=>setTimeout(resolve,260))
+    },
+    speak:()=>readOnServer(playback.signal,voceGiuridica(reply.textContent),done,value=>{playing=value}),
+  }
 }
 
 function openedCase() {
@@ -581,7 +603,21 @@ async function ask(raw,spoken,confirmed=false) {
     correct.hidden = true
   }
   const signal = begin('Verifico i permessi…')
-  const finishWaiting = portal ? ()=>{} : waitingForAnswer(raw,spoken,signal)
+  let awaitingAnswer = true
+  const interrupt = ()=>{
+    // Prima della risposta non abbiamo ancora il nuovo contesto firmato.
+    if (!awaitingAnswer) return
+    conversation = ''
+    interruptedQuestion = raw
+    lastVoice = null
+    correct.hidden = true
+  }
+  const turn = spoken && !portal && android && serverAudio && echoVerified && !confirmed
+    && navigator.mediaDevices?.getUserMedia && !document.hidden ? speakWithInterrupt(signal,interrupt) : null
+  // L'interruzione annulla richiesta e voce, ma il microfono resta attivo
+  // per completare la correzione. Chiudere il dialogo annulla tutto.
+  const request = turn?.signal || signal
+  const finishWaiting = portal ? ()=>{} : waitingForAnswer(raw,spoken,request,turn?.onWait)
   reply.textContent = input.value = ''
   transcript.textContent = 'Tu: ' + raw
   citation.textContent = ''
@@ -594,24 +630,27 @@ async function ask(raw,spoken,confirmed=false) {
       reply.textContent = answer(raw,data)
       citation.textContent = 'Fonte: portale cliente'
     } else {
-      const opened = openedCase()
+      const opened = interruptedQuestion ? '' : openedCase()
       const response = await fetch('/api/dashboard/lex-colloquio',{
-        method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',signal,
+        method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',signal:request,
         headers:{'Content-Type':'application/json','X-CSRF-Token':document.querySelector('meta[name="csrf-token"]')?.content || ''},
-        body: JSON.stringify({question:raw,context:conversation,opened,
+        body: JSON.stringify({question:raw,context:conversation,opened,interrupted:interruptedQuestion,
           username:account.user.username,tenant:account.tenant?.slug || ''})
       })
       if (!response.ok) throw Error()
       const result = await response.json()
-      if (signal.aborted) return
+      await turn?.settle()
+      if (request.aborted) return
       if (!result.ok || !result.text) throw Error()
+      awaitingAnswer = false
+      interruptedQuestion = ''
       conversation = result.context || ''
       pauseVoice = result.pause_voice === true
       reply.textContent = result.text
       citation.textContent = result.source ? 'Fonte: ' + result.source : ''
     }
   } catch {
-    if (!signal.aborted) {
+    if (!request.aborted) {
       last = null
       conversation = transcript.textContent = citation.textContent = ''
       scope.textContent = ''
@@ -625,8 +664,8 @@ async function ask(raw,spoken,confirmed=false) {
   if (!spoken) return stop()
   const finish = ()=>played(!confirmed, pauseVoice)
   const read = ()=>readOnServer(signal,voceGiuridica(reply.textContent),finish)
-  if (!portal && android && serverAudio && echoVerified && !confirmed && !pauseVoice && navigator.mediaDevices?.getUserMedia)
-    return speakWithInterrupt(signal)
+  if (turn && !pauseVoice) return turn.speak()
+  turn?.release()
   if (serverAudio && (android || reply.textContent.length > 240)) return read()
   const synth = window.speechSynthesis
   const local = synth?.getVoices().find(v=>v.localService && /^it(-|$)/i.test(v.lang))
@@ -695,6 +734,7 @@ root.querySelector('form').onsubmit = e=>{
   if (editing) {
     remember(editing.raw,raw)
     conversation = editing.context
+    interruptedQuestion = editing.interrupted
     editing = null
     if (window.AudioContext) { try { audioContext() } catch { /* Sintesi locale */ } }
     return ask(raw,true,true)

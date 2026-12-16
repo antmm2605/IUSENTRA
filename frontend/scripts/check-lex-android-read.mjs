@@ -21,6 +21,7 @@ try {
     let denied = false
     const requests = []
     const spoken = []
+    const dialogue = []
     await page.route('https://lex.test/**',async route=>{
       const req = route.request()
       const path = new URL(req.url()).pathname
@@ -31,6 +32,7 @@ try {
       if (path === '/favicon.ico') return route.fulfill({status:404})
       if (path === summaryPath) {
         assert.equal(req.method(),portal?'GET':'POST')
+        if (!portal) dialogue.push(req.postDataJSON())
         return route.fulfill({json:portal
           ? {ok:true,sezione:'home',permessi:{vedi_fascicoli:true},fascicoli:[{titolo:expected,stato:'aperto'}]}
           : {ok:true,text:/^(Che udienze ci sono oggi[?]|udienze|udienze di oggi)$/i.test(req.postDataJSON().question)
@@ -124,6 +126,47 @@ try {
     assert.equal(await page.evaluate(()=>window.audioReleases),3)
     await page.getByRole('button',{name:'Termina colloquio'}).click()
     assert.equal(await page.getByRole('dialog').isVisible(),false)
+    if (echo && !portal) {
+      denied=false
+      questions.push('Consulta la pratica', 'No, intendevo l’udienza')
+      // Tenere in sospeso solo il primo turno sintetico. Il secondo deve
+      // arrivare anche se il primo non ha ancora ricevuto risposta.
+      await page.evaluate(()=>{
+        const request=window.fetch.bind(window)
+        window.fetch=(url,opts)=>{
+          if (url.endsWith('/lex-colloquio') && JSON.parse(opts.body).question==='Consulta la pratica') {
+            return new Promise(resolve=>{
+              opts.signal.addEventListener('abort',()=>{
+                window.firstAborted=true
+                resolve(new Response(JSON.stringify({ok:true,text:'Risposta superata'})))
+              })
+            })
+          }
+          return request(url,opts)
+        }
+      })
+      await page.getByRole('button',{name:'Parla con Lex · riepilogo',exact:true}).click()
+      await page.getByRole('button',{name:'Avvia voce',exact:true}).click()
+      await turn(4)
+      await page.getByText(/Un attimo, avvocato, consulto la pratica/).waitFor()
+      await page.waitForFunction(()=>window.sampleTap?.onmessage && window.audioCaptures===5)
+      await page.evaluate(()=>{
+        const tap=window.sampleTap.onmessage
+        for(let i=0;i<8;i++) tap({data:new Float32Array(640).fill(.055)})
+        for(let i=0;i<25;i++) tap({data:new Float32Array(640)})
+      })
+      await page.getByText(/Tu: No, intendevo l’udienza/).waitFor()
+      await page.getByText(/^In ascolto/).waitFor()
+      assert.equal(await page.evaluate(()=>window.firstAborted),true)
+      assert.equal(dialogue.at(-1).interrupted,'Consulta la pratica')
+      assert.equal(dialogue.at(-1).context,'')
+      assert.equal(dialogue.at(-1).opened,'')
+      assert.equal(requests.length,5)
+      assert.ok(!spoken.some(text=>text.includes('Risposta superata')))
+      await page.getByRole('button',{name:'Termina colloquio'}).click()
+      assert.equal(await page.evaluate(()=>window.audioReleases),6)
+      console.log('OK rettifica durante attesa, risposta superata annullata e microfono rilasciato')
+    }
     await page.close()
   }
   console.log('OK Chrome Android simulato: studio e portale, audio nei due sensi, ripresa, revoca e arresto')

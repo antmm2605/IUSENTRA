@@ -548,12 +548,20 @@ def _ora_udienza(body):
     clause = hearings[0]
     match = re.match(
         rf"^(?:p\W*q\W*m\.?\s+|per questi motivi\s+)?(?:{_AUTORITA}\s+)?"
-        r"(?:fissa|anticipa|differisce|rinvia)\s+(?:(?:la |l[’']?)?udienza|all[’']udienza)\b"
+        r"(?:fissa|anticipa|differisce|rinvia)\s+"
+        r"(?:per (?:la (?:comparizione|discussione|trattazione)|il tentativo di conciliazione)"
+        r"\b(?:(?!\budienza\b)[^\d.;!?]){0,100}?\s+)?"
+        r"(?:(?:la |l[’']?)?udienza|all[’']udienza)\b"
         r".{0,120}?\b(?:ore|alle)\s+([01]?\d|2[0-3])[:.,]([0-5]\d)\b", clause, re.I)
     if not match or re.search(
             r"\b(?:entro|termine|note|deposit\w*|invita|non|precedente|istanza|chiede|richiede)\b", match[0], re.I):
         return "", ""
-    if re.search(r"\b(?:ore|alle|o|oppure|rettifica|udienza)\b|\b\d\d?[:.,]\d\d\b", clause[match.end():], re.I):
+    # Un richiamo alla stessa udienza nelle istruzioni alle parti non
+    # costituisce una seconda convocazione. Non ammettere nuove date o ore.
+    tail = re.sub(r"\b(?:(?:all|dell|dall)[’']|(?:detta|predetta|suddetta|medesima|stessa|questa|tale) )"
+                  r"udienza\b(?!\s+(?:del|di|successiva|seguente)\b)",
+                  "", clause[match.end():], flags=re.I)
+    if re.search(r"\b(?:ore|alle(?! parti\b)|o|oppure|rettifica|udienza)\b|\b\d\d?[:.,/]\d\d\b", tail, re.I):
         return "", ""
     return f"{int(match[1]):02d}:{match[2]}", match[0]
 

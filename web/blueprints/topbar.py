@@ -124,6 +124,9 @@ def api_studio_lex_colloquio():
         return _json_error("Dimensione della domanda non valida.", 413)
     data = _json_payload()
     question, token, opened = (data.get(key, "") for key in ("question", "context", "opened"))
+    interrupted = data.get("interrupted", "")
+    if not isinstance(interrupted, str) or len(interrupted) > 300:
+        return _json_error("Rettifica non valida.", 400)
     if not all(isinstance(v, str) for v in (question, token, opened)) or not 0 < len(question.strip()) <= 300:
         return _json_error("Domanda non valida.", 400)
     username = str(getattr(g.utente_corrente, "username", "") or "").strip()
@@ -131,7 +134,7 @@ def api_studio_lex_colloquio():
     if not username or data.get("username") != username or data.get("tenant") != tenant:
         return _json_error("Sessione cambiata.", 403)
     try:
-        answer = dialogue(question, token, opened)
+        answer = dialogue(question, token, opened, interrupted)
     except Exception as exc:
         current_app.logger.warning("Fonte del colloquio non disponibile (%s)", type(exc).__name__)
         answer = {"text": "Non riesco a verificare la fonte in questo momento. Riprova tra poco.",

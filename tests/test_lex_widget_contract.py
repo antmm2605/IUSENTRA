@@ -895,3 +895,125 @@ def test_orario_nel_decreto_con_fonte_incerta(colloquio_atti, monkeypatch, issue
         access["atto"] = False
     result = ask("A che ora è l’udienza?", state)
     assert "14:35" not in result["text"]
+
+
+@pytest.mark.parametrize("purpose", [
+    "per la comparizione personale dei difensori",
+    "per la comparizione delle parti e per la discussione della controversia",
+    "per la discussione del ricorso",
+    "per il tentativo di conciliazione",
+    "per la trattazione della causa",
+])
+def test_orario_nel_decreto_con_finalita_prima_della_data(colloquio_atti, purpose):
+    ask, current, _, _ = colloquio_atti
+    current.body = (f"Decreto. FISSA {purpose} l’udienza del 18 maggio 2096, ore 16.45, "
+                    "con avviso alle parti che a tale udienza dovranno comparire munite di delega. "
+                    "INVITA i difensori a presentare le proposte entro cinque giorni prima dell’udienza.")
+    state = ask("Leggi documento due")["context"]
+    result = ask("A che ora è l’udienza?", state)
+    assert "16:45" in result["text"] and len(result["text"]) < 100
+    source = ask("Dove lo leggi?", result["context"])
+    assert "16.45" in source["text"] and "cinque" not in source["text"]
+    assert current.nome_portale in source["source"]
+
+
+@pytest.mark.parametrize("order", [
+    "per la comparizione delle parti, se disponibili, l’udienza alle ore 16.45",
+    "per la comparizione dei difensori l’udienza alle ore 16.45, o il giorno dopo",
+    "per la comparizione l’udienza alle ore 16.45, altra udienza il giorno seguente",
+    "per la comparizione l’udienza alle ore 16.45, seconda udienza alle ore 17.15",
+    "per il deposito dei documenti prima dell’udienza le ore 16.45",
+    "per la comparizione l’udienza senza indicazione di ora, deposito alle ore 16.45",
+    "per la comparizione delle parti il 22/03/2096. L’udienza precedente era alle ore 16.45",
+])
+def test_orario_nel_decreto_finalita_non_univoca(colloquio_atti, order):
+    ask, current, _, _ = colloquio_atti
+    current.body = "Decreto. FISSA " + order + "."
+    state = ask("Leggi documento due")["context"]
+    assert "Non riesco" in ask("A che ora è l’udienza?", state)["text"]
+
+
+@pytest.mark.parametrize("issue", ["univoco", "revocato", "assente", "omonimo", "doppio", "senza_rg", "negato"])
+def test_rettifica_in_attesa_non_eredita_il_fascicolo(udienza_lex, monkeypatch, issue):
+    from copy import copy
+    from datetime import timedelta
+    from web.services import lex_colloquio_studio as studio
+
+    ask, event, rows, access = udienza_lex
+    old = ask("Prossima udienza di questa pratica")
+    assert "11:45" in old["text"]
+    cases = studio.db.helpers.get_fascicoli()
+    other = copy(cases["caso-fittizio"])
+    other.id, other.numero_rg, other.titolo = "altro", "73/2096", "Secondo caso"
+    cases[other.id] = other
+    monkeypatch.setattr(studio.db.helpers, "get_fascicoli", lambda: cases)
+    later = copy(event)
+    later.id, later.id_fascicolo, later.procedimento = "seconda", other.id, "RG 73/2096"
+    later.data_ora_dt += timedelta(hours=2)
+    later.note = ""
+    rows.append(later)
+    monkeypatch.setattr(studio.db, "fascicolo_accessibile",
+                        lambda key, **_: key != other.id or issue != "revocato")
+    choices = [] if issue == "assente" else [other] * (2 if issue == "omonimo" else 1)
+    monkeypatch.setattr(studio.db, "cases", lambda query: choices if query == "73" else [])
+    first = {"doppio": "Confronta RG 73/2096 e RG 74/2096", "senza_rg": "Consulta la pratica",
+             "negato": "Non è la pratica RG 73/2096"}.get(issue, "Consulta la pratica RG 73/2096")
+    result = ask("No, intendevo la prossima udienza", old["context"], interrupted=first)
+    assert "11:45" not in result["text"] and "Pratica di collaudo" not in result["text"]
+    if issue == "univoco":
+        assert "13:45" in result["text"] and result["source"] == "Agenda"
+    else:
+        assert "13:45" not in result["text"] and "Secondo caso" not in result["text"]
+        assert not result["source"] and "numero di ruolo" in result["text"]
+        if issue == "senza_rg":
+            confirm = ask("Sì", result["context"])
+            assert "numero di ruolo" in confirm["text"] and not confirm["source"]
+            again = ask("Esatto", confirm["context"])
+            assert again["pause_voice"] and not again["source"]
+            assert len({result["text"], confirm["text"], again["text"]}) == 3
+            fixed = ask("RG 73/2096", again["context"])
+            assert "13:45" in fixed["text"] and "11:45" not in fixed["text"]
+
+
+@pytest.mark.parametrize(("question", "expected"), [
+    ("No, intendevo a che ora dobbiamo presentarci", "13:45"),
+    ("No, intendevo la prossima udienza del fascicolo RG 74/2096", "15:45"),
+    ("No, a che ora dobbiamo presentarci per la pratica R.G. 74 barra 2096?", "15:45"),
+    ("No, intendevo l’udienza del fascicolo RG 75/2096", ""),
+    ("No, l’udienza di RG 73/2096 oppure RG 74/2096", ""),
+    ("No, non quella del fascicolo RG 74/2096", ""),
+    ("No, intendevo l’ora del deposito delle note", ""),
+    ("No, entro che ora dobbiamo depositare per l’udienza?", ""),
+])
+def test_rettifica_scelta_esplicita_in_attesa(udienza_lex, monkeypatch, question, expected):
+    from copy import copy
+    from datetime import timedelta
+    from web.services import lex_colloquio_studio as studio
+
+    ask, event, rows, _ = udienza_lex
+    old = ask("Prossima udienza di questa pratica")
+    cases = studio.db.helpers.get_fascicoli()
+    for key, delta in [("73", 2), ("74", 4)]:
+        other = copy(cases["caso-fittizio"])
+        other.id, other.numero_rg, other.titolo = key, key + "/2096", "Pratica " + key
+        cases[key] = other
+        later = copy(event)
+        later.id, later.id_fascicolo, later.procedimento = "ud-" + key, key, "RG " + other.numero_rg
+        later.data_ora_dt += timedelta(hours=delta)
+        later.note = "Termine per il deposito delle note alle ore 09:30."
+        rows.append(later)
+    searches = []
+    def lookup(query):
+        searches.append(query)
+        return [cases[query]] if query in cases else []
+    monkeypatch.setattr(studio.db.helpers, "get_fascicoli", lambda: cases)
+    monkeypatch.setattr(studio.db, "fascicolo_accessibile", lambda key, **_: key in cases)
+    monkeypatch.setattr(studio.db, "cases", lookup)
+    result = ask(question, old["context"], interrupted="Consulta la pratica RG 73/2096")
+    assert all(t not in result["text"] for t in {"09:30", "11:45", "13:45", "15:45"} - {expected})
+    if expected:
+        assert expected in result["text"] and result["source"] == "Agenda"
+        assert searches == (["73"] if expected == "13:45" else ["74"])
+    else:
+        assert not result["source"] and "numero di ruolo" in result["text"]
+        assert searches == (["75"] if "75/" in question else [])

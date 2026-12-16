@@ -230,7 +230,45 @@ def context_signer():
     return URLSafeTimedSerializer(current_app.secret_key, salt=f"lex-read-v1:{getattr(tenant, 'id', '')}:{getattr(tenant, 'slug', '')}:{user.id}")
 
 
-def dialogue(question, token, opened=""):
+_RG_RETTIFICA = r"(?:rg|r g|registro generale) (?:n |numero )?\d{1,8} (?:del |barra )?(?:19|20)\d\d"
+_DOMANDA_RETTIFICA = re.compile(
+    r"(?:no )?(?:(?:intendevo|volevo sapere) )?"
+    r"(?:(?:la |l )?(?:prossima )?udienza|(?:a che ora|quando) (?:dobbiamo presentarci|ci presentiamo))"
+    r"(?: (?:(?:del fascicolo|della pratica|per il fascicolo|per la pratica|di|per) )?"
+    rf"(?P<rg>{_RG_RETTIFICA}))?"
+)
+
+
+def _rettifica_udienza(question, interrupted, retry):
+    """Una domanda annullata non è un contesto firmato. Non eseguirla di nuovo."""
+    prompt = "Intende la pratica che ha appena nominato? Mi indica il numero di ruolo e l’anno?"
+    hearing = _DOMANDA_RETTIFICA.fullmatch(norm(question))
+    if not retry and not hearing:
+        return None, ("Ho interrotto la verifica. Mi ripete la domanda indicando anche il numero di ruolo "
+                      "e l’anno?", "", {})
+    # Un RG esplicito nella correzione sostituisce interamente quello
+    # interrotto, anche se non viene trovato o non è più accessibile.
+    explicit = retry or (hearing and hearing["rg"])
+    value = question if explicit else interrupted
+    if explicit or re.fullmatch(
+            r"(?:(?:consulta|apri|controlla|verifica|cerca|mostrami) )?"
+            r"(?:(?:la |il )?(?:pratica|fascicolo|causa) )?"
+            r"(?:(?:rg|r g|registro generale) (?:n |numero )?)?"
+            r"\d{1,8} (?:del |barra )?(?:19|20)\d\d", norm(value)):
+        number = rg(value)
+        if number and db.allowed("fascicoli.leggi") and db.allowed("agenda.leggi"):
+            matches = [case for case in db.cases(number.split("/")[0]) if reference(case) == number]
+            if len(matches) == 1:
+                case = db.case_by_id(matches[0].id)
+                if case and reference(case) == number:
+                    return case.id, None
+    if retry:
+        return None, ("Non riesco a individuare una sola pratica. Può aprire il fascicolo "
+                      "e chiedermi la prossima udienza di questa pratica?", "", {})
+    return None, (prompt, "", {"rettifica_udienza": 1})
+
+
+def dialogue(question, token, opened="", interrupted=""):
     from web.services.lex_dialogo_professionale import colloquio
 
     signer = context_signer()
@@ -243,7 +281,26 @@ def dialogue(question, token, opened=""):
     repair = state.pop("repair", None)
     pause_voice = False
     try:
-        text, source, state = colloquio(question, state, opened)
+        retry = 0 if interrupted else state.pop("rettifica_udienza", 0)
+        if interrupted or retry:
+            opened, state = "", {}
+        if retry and norm(question) in {"si", "esatto", "si grazie", "quella", "proprio quella", "confermo"}:
+            text, source = "Per trovare l’udienza mi servono ancora il numero di ruolo e l’anno.", ""
+            if retry == 1:
+                state = {"rettifica_udienza": 2}
+            else:
+                text = "Lasciamo in sospeso l’udienza. Può scrivermi l’RG completo quando lo ha davanti."
+                pause_voice = True
+                state = {"rettifica_udienza": 3}
+        elif interrupted or (retry and re.fullmatch(r"(?:rg |r g |registro generale )?(?:n |numero )?"
+                                                   r"\d{1,8} (?:del |barra )?(?:19|20)\d\d", norm(question))):
+            key, clarification = _rettifica_udienza(question, interrupted, retry)
+            if clarification:
+                text, source, state = clarification
+            else:
+                text, source, state = colloquio("Prossima udienza di questa pratica", {"case": key}, key)
+        else:
+            text, source, state = colloquio(question, state, opened)
     except db.TooMany:
         text, source, state = "Ci sono molti risultati. Puoi precisare il numero di ruolo e l’anno?", "", {}
     except PermissionError:

@@ -10,6 +10,7 @@ on:
       - codex/lex-invito-orario-20261216
       - codex/lex-voce-attesa-20261216
       - codex/lex-orari-fonti-20261216
+      - codex/lex-pausa-voce-20261216
 
 permissions:
   contents: read

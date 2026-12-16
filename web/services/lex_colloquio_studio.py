@@ -688,7 +688,11 @@ def hearing_slot(slots, offset, prefix, state, question):
     if count == 1:
         if not state.get("client"):
             state["hearing_key"] = _hearing_key(page[0][3])
-        text = f"La prossima udienza in agenda, escluse le trattazioni scritte, è {date_time}. {page[0][1]}."
+        if state.get("case") and norm(question) == "quando e la prossima udienza di questa pratica":
+            text = (f"In agenda risulta {date_time}. {page[0][1]}. "
+                    "Per confermare la presenza in aula serve il provvedimento.")
+        else:
+            text = f"La prossima udienza in agenda, escluse le trattazioni scritte, è {date_time}. {page[0][1]}."
     else:
         text = f"Ci sono {count} udienze in contemporanea {date_time}. "
         text += " ".join(f"{i}. {item[1]}." for i, item in enumerate(page, 1))

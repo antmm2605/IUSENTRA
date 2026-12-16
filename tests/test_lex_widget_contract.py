@@ -1056,6 +1056,8 @@ def test_confronto_ora_tra_atto_e_agenda(udienza_lex, monkeypatch, issue):
         event.id = "altra"
     source = ask("Dove lo leggi?", result["context"])
     if issue == "diversi":
+        again = ask("A che ora dobbiamo presentarci?", source["context"])
+        assert "non coincidono" in again["text"] and "14:35" in again["text"] and "11:45" in again["text"]
         assert "agenda" in source["text"].lower() and "14.35" in source["text"] and "11:45" in source["text"]
         assert doc.nome_portale in source["source"] and "08:30" not in source["text"]
     else:
@@ -1065,6 +1067,9 @@ def test_confronto_ora_tra_atto_e_agenda(udienza_lex, monkeypatch, issue):
 
 @pytest.mark.parametrize("intro", [
     "DECRETO di fissazione. Il giudice, letto il ricorso,",
+    "Decreto. Il giudice, - letto il ricorso depositato ieri; - visti gli artt. 3 e 4 c.p.c.; -",
+    "Decreto. Il giudice, • letto il ricorso; • visti gli articoli 5 e 6; •",
+    "Decreto. Il tribunale, – esaminato il ricorso introduttivo; –",
     "Decreto. Il giudice del lavoro, esaminato il ricorso introduttivo,",
     "Decreto di udienza. Il giudice, visto il ricorso",
     "Decreto di fissazione. Il giudice, letto il ricorso depositato il 02/04/2098, visti gli artt. 1 e 2,",
@@ -1094,6 +1099,9 @@ def test_decreto_discorsivo_senza_pqm(colloquio_atti, intro):
     "Decreto. La parte chiede che il giudice, letto il ricorso,",
     "Decreto. Il giudice, se ammissibile il ricorso,",
     "Decreto. Il giudice, letto il ricorso, non",
+    "Decreto. Il giudice, - letto il ricorso; - la parte chiede che si",
+    "Decreto. Il giudice, - letto il ricorso; - visti gli artt. 1 e 2; - non",
+    "Decreto. Il giudice, - letto il ricorso; - secondo la difesa",
     "Decreto. Il giudice riferisce che il precedente decreto",
     "Decreto. Il giudice, letto il ricorso, riporta «",
     "Decreto. Il ricorrente nel ricorso",
@@ -1108,3 +1116,58 @@ def test_non_confondere_con_decreto_discorsivo(colloquio_atti, intro):
     terms = ask("Quali termini ha assegnato?", result["context"])
     assert "16:40" not in result["text"] and "16:40" not in terms["text"]
     assert result["text"] != terms["text"]
+
+
+@pytest.mark.parametrize("question", [
+    "Quando dobbiamo presentarci?", "Quindi a che ora ci dobbiamo presentare?",
+    "In che data devo tornare in tribunale?", "E a che ora è l’udienza?",
+])
+def test_orario_dopo_punto_pratica(udienza_lex, question):
+    ask, event, _, access = udienza_lex
+    state = ask("Vorrei fare il punto su questa pratica")["context"]
+    reply = ask(question, state)
+    assert reply["source"] == "Agenda" and "11:45" in reply["text"]
+    assert "presenza" in reply["text"] and "provvedimento" in reply["text"]
+    assert reply["text"] != ask("Prossima udienza di questa pratica", state)["text"]
+    assert "11:45" in ask("Dove lo leggi?", reply["context"])["text"]
+    event.written = True
+    assert "11:45" not in ask(question, state)["text"]
+    event.written = False
+    access["fascicolo"] = False
+    assert "11:45" not in ask(question, state)["text"]
+
+
+def test_orario_dopo_rinvio_incerto(udienza_lex):
+    ask, *_ = udienza_lex
+    first = ask("Prossima udienza di questa pratica")
+    result = ask("Leggi il provvedimento di rinvio", first["context"])
+    assert "non ho potuto" in result["text"].lower()
+    answer = ask("Quindi quando ci dobbiamo presentare?", result["context"])
+    assert answer["text"] != first["text"] and "11:45" in answer["text"]
+    assert "presenza" in answer["text"] and "provvedimento" in answer["text"]
+
+
+@pytest.mark.parametrize("change", ["nessuno", "revoca", "testo"])
+def test_decreto_avvertenze_lunghe(colloquio_atti, change):
+    ask, doc, _, access = colloquio_atti
+    doc.body = ("Decreto. Il giudice, letto il ricorso, fissa udienza il 17/06/2098 ore 16:40. "
+                "Avverte le parti del termine di otto giorni per fornire " + "ulteriori dettagli " * 24
+                + "sulla prova. Avverte la resistente che può replicare entro undici giorni "
+                + "sulle questioni " * 16 + "ancora aperte. Invita i difensori a collaborare.")
+    state = ask("Leggi documento due")["context"]
+    first = ask("Quali termini ha assegnato?", state)
+    assert "otto giorni" in first["text"] and "undici" not in first["text"]
+    assert "continua" in first["text"].lower()
+    if change == "revoca":
+        access["fascicolo"] = False
+    if change == "testo":
+        doc.body += " Rettifica."
+    more = ask("Continua", first["context"])
+    if change != "nessuno":
+        assert not more["context"] and "undici" not in more["text"]
+        return
+    assert "undici giorni" in more["text"] and "otto giorni" not in more["text"]
+    assert "collaborare" not in more["text"] and "16:40" not in more["text"]
+    quote = ask("Dove lo leggi?", more["context"])
+    assert "undici giorni" in quote["text"] and "otto giorni" not in quote["text"]
+    assert "collaborare" in ask("Che cosa ci invita a fare?", quote["context"])["text"]

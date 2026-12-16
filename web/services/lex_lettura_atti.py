@@ -188,6 +188,9 @@ _DISPOSITIVO = re.compile(
 # corrente prevale su un provvedimento precedente richiamato nel testo.
 _VERBALE_PRECEDENTE = re.compile(
     r"(?:^|[.!?;]\s+)con\s+(?:precedente\s+)?(?:decreto|ordinanza|sentenza|provvedimento)\s+del\b", re.I)
+_RINVIO_RIFERITO = re.compile(
+    r"\b(?:riferisce|riporta|ricorda|afferma|sostiene|richiama|precisa che|secondo la difesa|"
+    r"se|ove|qualora|purché|a condizione|con (?:precedente )?(?:decreto|ordinanza|provvedimento) del)\b", re.I)
 _VERBALE_ATTUALE = re.compile(
     rf"(?:^|[.!?;]\s+)((?:oggi|all[’']odierna udienza)\s+{_AUTORITA}"
     rf"(?:\s*,\s*(?:sentit[ei] le parti|udite le parti|sentiti i difensori)\s*,)?"
@@ -220,6 +223,11 @@ def dispositivo(body):
     markers = list(_DISPOSITIVO.finditer(body))
     for marker in sorted(markers, key=lambda m: not re.match(r"p\W*q\W*m|per questi motivi", m[0], re.I)):
         prefix = body[:marker.start()]
+        if re.search(r"\b(?:rinvia|differisce|dispone)\b", marker[0], re.I):
+            # Il punto interno a una data non separa il richiamo dal verbo.
+            lead = re.split(r"[.!?;]\s+", prefix[-500:])[-1]
+            if _RINVIO_RIFERITO.search(lead):
+                continue
         if prefix.count("«") > prefix.count("»") or prefix.count("“") > prefix.count("”") or prefix.count('"') % 2:
             continue
         if re.search(r"\b(?:citato|riporta|testualmente|così recita|precedente|ai sensi|come segue)\b[^.]{0,100}$", prefix, re.I):
@@ -367,6 +375,9 @@ def passaggio(body, tema):
             residual = _INVITO_CON_ORA.sub(" ", body)
             hits = [c for c in _CONFINE_DISPOSITIVO.split(residual) if re.search(TEMI[tema], c, re.I)]
         if tema == "termini":
+            # Un invito può indicare una durata anche senza menzionare un'ora.
+            # Non presentarla come termine assegnato, neppure in una frase mista.
+            hits = [c for c in hits if not re.search(r"\binvita\b", c, re.I)]
             specific = [c for c in hits if re.search(r"\b(?:assegna|concede|entro|sino a\w*|fino a\w*|non oltre|giorni)\b", c, re.I)]
             hits = specific or hits
         if not hits or len(hits[0]) > 700:
@@ -511,6 +522,20 @@ def _passaggio_invito(body):
     return match[0][:140].rsplit(" ", 1)[0] + " … " + match[0][-420:].partition(" ")[2]
 
 
+def _contenuto_invito(body):
+    """Una sola disposizione autonoma, senza integrare inviti ambigui o troncati."""
+    order = dispositivo(_testo_prima_della_firma(body))
+    if len(re.findall(r"\binvita\b", order, re.I)) != 1:
+        return ""
+    for clause in _clausole_correnti(order, "decisione"):
+        if re.match(rf"^(?:{_AUTORITA}\s+)?invita\s+", clause, re.I):
+            if (len(clause) > 420 or re.search(rf"\b(?:{_ORDINE})\b", clause, re.I)
+                    or clause.endswith((":", ";", "…"))):
+                return ""
+            return clause
+    return ""
+
+
 def _modalita_udienza(body, simple):
     passo = passaggio(body, "udienza")
     historical = _avviso_data(passo) if passo else ""
@@ -533,6 +558,63 @@ def _modalita_udienza(body, simple):
                 "Vuole che controlli anche il termine?" if "già fissata" in match[0].lower() else
                 "Il giudice ha sostituito l’udienza con il deposito di note scritte. Vuole che controlli anche il termine?")
     return "Per la modalità dell’udienza posso riportarle questo passaggio del dispositivo: «" + passo + "»."
+
+
+_RICHIESTA_RINVIO = re.compile(
+    r"\b(?:provvedimento|ordinanza|decreto|verbale|atto) "
+    r"(?:(?:di|del|sul|per il) (?:rinvio|differimento)\b|"
+    r"(?:con cui |che )(?:il giudice )?(?:ha )?(?:rinvia|differisce|rinviato|differito)\b)")
+
+
+def _disposizione_rinvio(case, doc, name, origin, body):
+    """Non basta la parola rinvio nella motivazione o nel nome del documento."""
+    expected = reference(case)
+    if not expected or origin == "ocr" or controllo_ruolo(case, doc, name, body):
+        return ""
+    body = _testo_prima_della_firma(body)
+    if re.search(r"\b(?:revoca|annulla|rettifica|sostituisce il precedente)\b", body, re.I):
+        return ""
+    group = gruppo_rinvio(body, expected)
+    if group is not None:
+        return "sono rinviati " + group if group else ""
+    clauses = _clausole_correnti(dispositivo(body), "udienza")
+    candidates = [c for c in clauses if re.match(
+        rf"^(?:p\W*q\W*m\.?\s+|per questi motivi\s+)?(?:{_AUTORITA}\s+)?"
+        r"(?:(?:rinvia|differisce)\s+(?:(?:la |l[’']?)?udienza\s+)?(?:al\b|alla\b|all[’'])"
+        r"|dispone\s+il\s+(?:rinvio|differimento)\s+dell[’']udienza\b)", c, re.I)]
+    if len(candidates) != 1 or len(candidates[0]) > 550:
+        return ""
+    if re.search(r"\b(?:salvo|se|ove|qualora|purché|a condizione|eventuale|subordinat\w*)\b", " ".join(clauses), re.I):
+        return ""
+    return candidates[0]
+
+
+def _cerca_rinvio(case, docs, names, letture):
+    # Limite esplicito per non avviare una lettura integrale dell'archivio.
+    found = []
+    for doc in docs[:5]:
+        name = names[id(doc)]
+        try:
+            origin, body = letture.get(doc.id) or testo(case, doc, name)
+        except Clarify:
+            continue
+        quote = _disposizione_rinvio(case, doc, name, origin, body)
+        if quote:
+            found.append((doc, name, origin, body, quote))
+    if len(found) != 1:
+        reason = ("Trovo più provvedimenti di rinvio." if found else
+                  "Non ho potuto verificare il rinvio. Un decreto di fissazione da solo non lo dimostra.")
+        if len(docs) > 5:
+            reason += " Ho esaminato solo i cinque candidati più recenti."
+        return reason + " Mi indica il nome del documento da controllare?", "", {
+            "case": case.id, "atto_non_trovato": True, "rinvio_incerto": True}
+    doc, name, origin, body, quote = found[0]
+    avviso = "La data citata è già trascorsa. " if _avviso_data(quote) else ""
+    return (f"In «{name}» leggo «{quote.rstrip('.')}». " + avviso
+            + "Vuole che controlli la prossima udienza in agenda?",
+            f"{label(case)} · {name} · {origin.upper()}",
+            {"case": case.id, "atto": doc.id, "impronta": sha256(body.encode()).hexdigest(),
+             "tema_atto": "udienza", "verifica_agenda": True})
 
 
 def leggi_atto(question, q, state, opened):
@@ -568,19 +650,24 @@ def leggi_atto(question, q, state, opened):
     same_act = re.search(rf"\bquest[oa] (?:{TIPI}|atto|documento)\b", q)
     previous = (state.get("atto") if "analizza a fondo" not in q and not number
                 and (not kind or same_act) and not choice and "ultim" not in q else None)
+    cerca_rinvio = not requested and not choice and _RICHIESTA_RINVIO.search(q)
     if requested:
         docs = per_nome(docs, names, requested)
         previous = None
         prefix = norm(question.split(requested, 1)[0])
         q = prefix if tema_domanda(prefix) else ("leggi" if re.search(r"\bleggi(?:mi)?\b", q) else "analizza")
-    elif previous:
+    elif previous and not cerca_rinvio:
         docs = [d for d in docs if d.id == previous]
     elif choice:
         index = int(choice[1]) - 1
         docs = docs[index:index+1] if index >= 0 else []
-    elif kind or "analizza a fondo" in q:
+    elif kind or cerca_rinvio or "analizza a fondo" in q:
         pattern = TIPI if not kind else ("decreto|ordinanza|sentenza|provvedimento" if kind[1] == "provvedimento" else kind[1])
+        if cerca_rinvio and (not kind or kind[1] == "provvedimento"):
+            pattern = "decreto|ordinanza|sentenza|provvedimento|verbale"
         docs = seleziona(case, docs, pattern, letture, names)
+    if cerca_rinvio:
+        return _cerca_rinvio(case, docs, names, letture)
     if not docs:
         if previous:
             return "Il documento di prima non è più disponibile. Selezioni di nuovo l’atto.", "", {}
@@ -610,7 +697,7 @@ def leggi_atto(question, q, state, opened):
         return warning, source, {"case": case.id, "disputed": doc.id}
     intro = (warning + " " if warning else "") + f"Per {label(case)}, consulto {name}. "
     if previous and (tema_domanda(q) or q in {
-            "riepilogo atto corrente", "sintesi atto corrente", "autore della richiesta"}):
+            "riepilogo atto corrente", "sintesi atto corrente", "autore della richiesta", "contenuto invito"}):
         intro = warning + " " if warning else ""
     if len(docs) > 1:
         intro += f"Fra {len(docs)} corrispondenze ho scelto il caricamento più recente. "
@@ -622,6 +709,21 @@ def leggi_atto(question, q, state, opened):
     tema = tema_domanda(q)
     if previous and state.get("impronta") != digest:
         return "Il testo è cambiato. Selezioni di nuovo il documento.", "", {}
+    if previous and (q == "contenuto invito" or (state.get("tema_atto") == "contenuto_invito"
+                     and (q == "riepilogo atto corrente" or q in _DOMANDA_FONTE))):
+        passage = ""
+        if origine != "ocr" and gruppo_rinvio(body, reference(case)) is None:
+            passage = _contenuto_invito(body)
+        if not passage:
+            return (intro + "Non riesco a isolare un invito univoco del giudice. "
+                    "Controlliamo insieme il dispositivo?", source, after)
+        after["tema_atto"] = "contenuto_invito"
+        if q in _DOMANDA_FONTE:
+            return intro + f"Nel documento «{name}» leggo «{passage}».", source, after
+        if q == "riepilogo atto corrente":
+            return intro + _avviso_data(passage) + f"È un invito. «{passage}»", source, after
+        return (intro + _avviso_data(passage) + f"Il giudice scrive «{passage}» "
+                "Da questo invito, da solo, non ricavo una scadenza vincolante.", source, after)
     if requested and re.search(r"\bqual e la fonte$", norm(question)):
         return (warning + " " if warning else "") + f"La fonte è «{name}», nel fascicolo {label(case)}.", source, after
     if (tema in {"udienza", "termini", "decisione", "confronto"} or q in _DOMANDA_FONTE

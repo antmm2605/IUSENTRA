@@ -1,4 +1,4 @@
-# Solo per il ramo di integrazione Lex. La protezione di main richiede ancora
+# Solo per i rami di integrazione Lex. La protezione di main richiede ancora
 # le suddivisioni di 4aba8e6, oltre ai controlli correnti che restano in ci.yml.
 # Eseguire i test su questo SHA, senza pubblicare stati tramite API.
 name: Lex - verifiche aggiuntive richieste da main
@@ -6,6 +6,7 @@ on:
   push:
     branches:
       - codex/lex-contesto-schermata-20261215
+      - codex/lex-pausa-ripresa-20261216
 
 permissions:
   contents: read

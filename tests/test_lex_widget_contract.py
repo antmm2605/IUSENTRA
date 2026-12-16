@@ -6,6 +6,7 @@ from pathlib import Path
 import pytest
 
 from tests.test_lex_lettura_norme import colloquio_atti as colloquio_atti
+from tests.test_lex_lettura_norme import udienza_lex as udienza_lex
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -496,3 +497,318 @@ def test_scheda_rinvio_cumulativo_estrazione_incerta(colloquio_atti, monkeypatch
     first = ask("Leggi documento due")
     result = ask("Quando si torna in aula?", first["context"])
     assert "Non posso confermare" in result["text"] and ".2002" not in result["text"]
+
+
+def test_conversazione_apertura_pausa_e_congedo(colloquio_atti):
+    ask, *_ = colloquio_atti
+    context = ""
+    responses = []
+    for question, expected in (
+        ("Buonasera", "buonasera"),
+        ("Buonasera Lex, hai un momento per me?", "buonasera"),
+        ("Volevo solo salutarti, come va?", "grazie"),
+        ("Prima di iniziare, posso farti una domanda?", "domanda"),
+        ("No, un attimo, fammi finire.", "ascolto"),
+        ("Eccomi, riprendiamo.", "riprendiamo"),
+        ("Ti ringrazio, a domani.", "a domani"),
+    ):
+        reply = ask(question, context, opened="")
+        responses.append((expected, reply["text"].lower()))
+        assert not reply["source"] and not reply.get("pause_voice")
+        context = reply["context"]
+    assert all(expected in text for expected, text in responses), responses
+    assert len(set(text for _, text in responses)) == len(responses)
+    assert not context
+
+
+def test_pausa_e_ripresa_non_sostituiscono_le_fonti(colloquio_atti):
+    ask, current, _, access = colloquio_atti
+    state = ask("Leggi documento due")["context"]
+    for question in ("Lex mi dedichi un minuto?", "Scusami, lasciami finire", "Eccomi, possiamo riprendere?"):
+        reply = ask(question, state)
+        assert not reply["source"] and current.nome_portale not in reply["text"]
+        assert not reply.get("pause_voice")
+        state = reply["context"]
+    assert "documento" in reply["text"].lower()
+    answer = ask("Sì, grazie", state)
+    assert current.nome_portale in answer["source"]
+    assert "dieci" in answer["text"] and "trenta" in answer["text"]
+    assert not ask("Grazie Lex, ci sentiamo domani", state)["context"]
+    access["fascicolo"] = False
+    denied = ask("Sì", state)
+    assert "permessi" in denied["text"] and not denied["source"]
+
+
+def test_saluto_non_assorbe_la_domanda_operativa(colloquio_atti):
+    ask, current, *_ = colloquio_atti
+    state = ask("Leggi documento due")["context"]
+    answer = ask("Buonasera Lex, cosa ha deciso il giudice?", state)
+    assert current.nome_portale in answer["source"]
+    assert "dieci" in answer["text"] and "trenta" not in answer["text"]
+    blocked = ask("Lex, hai un momento? Sposta la scadenza a domani", state)
+    assert "non ho modificato" in blocked["text"].lower() and not blocked["source"]
+
+
+def test_ripresa_dopo_due_interruzioni(colloquio_atti):
+    ask, current, _, access = colloquio_atti
+    state = ask("Leggi documento due")["context"]
+    first = ask("Un attimo", state)
+    second = ask("Dammi ancora un momento", first["context"])
+    assert first["text"] != second["text"]
+    assert "tempo" in second["text"] and not second["source"]
+    resumed = ask("Eccomi", second["context"])
+    assert "documento" in resumed["text"] and not resumed["source"]
+    order = ask("La decisione", resumed["context"])
+    assert "dieci" in order["text"] and "trenta" not in order["text"]
+    assert current.nome_portale in order["source"]
+    access["atto"] = False
+    denied = ask("Eccomi", second["context"])
+    assert "permessi" in denied["text"] and not denied["context"]
+
+
+@pytest.mark.parametrize("question", ["Che cosa ci invita a fare?", "E l’invito?", "A cosa ci invita il giudice?"])
+def test_invito_senza_orario_separato_dal_termine(colloquio_atti, question):
+    ask, current, _, access = colloquio_atti
+    current.body = ("Ordinanza. P.Q.M. FISSA l’udienza per il 30/04/2090. "
+                    "ASSEGNA alle parti un termine di venti giorni per le note. "
+                    "INVITA i difensori a comunicare la disponibilità entro cinque giorni. "
+                    "ORDINA il deposito della relazione entro trenta giorni.")
+    start = ask("Leggi documento due")
+    deadline = ask("E il termine?", start["context"])
+    assert "venti" in deadline["text"] and "cinque" not in deadline["text"]
+    invitation = ask(question, deadline["context"])
+    source = ask("Dove sta scritto?", invitation["context"])
+    simple = ask("In parole semplici", source["context"])
+    for reply in (invitation, source, simple):
+        assert current.nome_portale in reply["source"]
+        assert "cinque giorni" in reply["text"] and "disponibilità" in reply["text"]
+        assert "venti" not in reply["text"] and "trenta" not in reply["text"]
+    assert "INVITA i difensori" in source["text"]
+    assert len(simple["text"]) < len(invitation["text"])
+    assert "perentorio" not in simple["text"]
+    access["fascicolo"] = False
+    assert not ask(question, invitation["context"])["source"]
+
+
+@pytest.mark.parametrize("body", [
+    "Ricorso. Il ricorrente invita la controparte a rispondere entro cinque giorni.",
+    "Ordinanza. P.Q.M. DISPONE il rinvio. Si richiama il precedente decreto che invita al deposito entro cinque giorni.",
+    "P.Q.M. DISPONE il rinvio. INVITA le parti a rispondere entro cinque giorni. INVITA il consulente a comparire.",
+    "P.Q.M. DISPONE il rinvio. La parte invita a rispondere entro cinque giorni.",
+])
+def test_invito_non_attribuibile_non_diventa_ordine(colloquio_atti, body):
+    ask, current, *_ = colloquio_atti
+    current.body = body
+    answer = ask("Cosa ci invita a fare?", ask("Leggi documento due")["context"])
+    assert "cinque" not in answer["text"] and "non" in answer["text"].lower()
+    assert "invito" in answer["text"].lower()
+
+
+@pytest.mark.parametrize("problem", ["ocr", "cumulativo", "cambiato", "revoca", "elenco"])
+def test_invito_con_fonte_incerta(colloquio_atti, monkeypatch, problem):
+    from web.services import lex_lettura_atti as atti
+
+    ask, current, _, access = colloquio_atti
+    current.body = "P.Q.M. DISPONE la trattazione scritta. INVITA le parti a rispondere entro cinque giorni."
+    if problem == "ocr":
+        monkeypatch.setattr(atti, "testo", lambda _case, doc, name: ("ocr", doc.body))
+    elif problem == "cumulativo":
+        _rinvio_di_prova(current, 1)
+        current.body += " INVITA le parti a rispondere entro cinque giorni."
+    elif problem == "elenco":
+        current.body = current.body[:-1] + "; salvo proroga."
+    start = ask("Leggi documento due")
+    if problem == "cambiato":
+        current.body += " Documento aggiornato."
+    if problem == "revoca":
+        access["atto"] = False
+    reply = ask("Cosa ci invita a fare?", start["context"])
+    assert "cinque giorni" not in reply["text"]
+    if problem in {"revoca", "cambiato"}:
+        assert not reply["source"] and not reply["context"]
+    else:
+        assert "Non riesco" in reply["text"]
+
+
+def _atti_rinvio_corrente(current, other):
+    from web.services import lex_colloquio_fonti as fonti
+
+    case = fonti.helpers.get_fascicoli()["caso-fittizio"]
+    case.numero_rg = "7/2001"
+    current.body = "R.G. 7/2001. Ordinanza. Il giudice rinvia l’udienza al 03.02.2002 in presenza."
+    other.nome_portale = "Decreto fissazione udienza.pdf"
+    other.body = "R.G. 7/2001. Decreto. Il giudice fissa l’udienza per il 02.02.2002."
+
+
+@pytest.mark.parametrize("question", ["Leggi il provvedimento di rinvio", "Mi leggi il provvedimento di rinvio?",
+                                      "Buongiorno Lex, cosa dice il provvedimento che ha rinviato l’udienza?"])
+def test_provvedimento_rinvio_non_seleziona_fissazione_recente(colloquio_atti, question):
+    ask, current, other, access = colloquio_atti
+    _atti_rinvio_corrente(current, other)
+    first = ask("Leggi documento uno")
+    result = ask(question, first["context"])
+    assert current.nome_portale in result["source"] and other.nome_portale not in result["source"]
+    assert "03.02.2002" in result["text"] and "02.02.2002" not in result["text"]
+    assert "trascorsa" in result["text"] and "rinvia" in result["text"]
+    assert current.nome_portale in ask("Dove lo leggi?", result["context"])["source"]
+    access["atto"] = False
+    assert not ask(question, result["context"])["source"]
+
+
+@pytest.mark.parametrize("failure", ["fissazione", "istanza", "discordanza", "negazione", "condizione",
+                                     "ocr", "revocato", "oscurato", "incerto", "duplicato"])
+def test_provvedimento_rinvio_non_verificato_non_lascia_fonte_attiva(colloquio_atti, monkeypatch, failure):
+    from web.services import lex_lettura_atti as atti
+
+    ask, current, other, _ = colloquio_atti
+    _atti_rinvio_corrente(current, other)
+    if failure == "fissazione":
+        current.body = other.body
+    elif failure == "istanza":
+        current.body = "R.G. 7/2001. Ricorso. Si chiede il rinvio. Il giudice rinvia l’udienza al 03.02.2002."
+    elif failure == "discordanza":
+        current.body = current.body.replace("7/2001", "71/2001")
+    elif failure == "negazione":
+        current.body = current.body.replace("rinvia", "non rinvia")
+    elif failure == "condizione":
+        current.body = current.body.replace("in presenza", "se le parti sono d’accordo")
+    elif failure == "ocr":
+        monkeypatch.setattr(atti, "testo", lambda _case, doc, name: ("ocr", doc.body))
+    elif failure == "revocato":
+        current.body += " Revoca il precedente provvedimento."
+    elif failure == "oscurato":
+        current.eliminato_il = "2001-12-20"
+    elif failure == "incerto":
+        current.body = current.body.replace("R.G. 7/2001.", "")
+    else:
+        other.body = current.body
+    start = ask("Leggi documento uno")
+    result = ask("Leggi il provvedimento di rinvio", start["context"])
+    assert "rinvio" in result["text"] and not result["source"]
+    follow = ask("È in presenza o bastano le note scritte?", result["context"])
+    assert "presenza" in follow["text"] and not follow["source"]
+    assert result["text"] != follow["text"]
+    for reply in (result, follow, ask("Qual è la fonte?", follow["context"])):
+        assert "02.02.2002" not in reply["text"] and "03.02.2002" not in reply["text"]
+
+
+def test_provvedimento_rinvio_in_verbale_cumulativo(colloquio_atti):
+    ask, current, other, _ = colloquio_atti
+    _atti_rinvio_corrente(current, other)
+    _rinvio_di_prova(current, 1)
+    current.nome_portale = "Verbale della seduta.pdf"
+    result = ask("Leggi il provvedimento di rinvio")
+    assert current.nome_portale in result["source"] and "03.02.2002" in result["text"]
+    assert "05.03.2002" not in result["text"] and "07.03.2002" not in result["text"]
+    notes = ask("Il termine perentorio per le note scritte riguarda anche il nostro numero di ruolo?",
+                result["context"])
+    assert "altro gruppo" in notes["text"] and "05.03.2002" not in notes["text"]
+
+
+def test_provvedimento_rinvio_consenso_solo_dopo_offerta(colloquio_atti):
+    ask, current, other, _ = colloquio_atti
+    _atti_rinvio_corrente(current, other)
+    current.body = other.body
+    failed = ask("Leggi il provvedimento di rinvio")
+    assert ask("Sì", failed["context"])["source"] != "Fascicolo · documenti"
+    pending = ask("È in presenza o bastano le note scritte?", failed["context"])
+    assert ask("Sì grazie", pending["context"])["source"] == "Fascicolo · documenti"
+    for q in ("No grazie", "Qual è la fonte?"):
+        answer = ask(q, pending["context"])
+        assert not answer["source"]
+        assert ask("Sì", answer["context"])["source"] != "Fascicolo · documenti"
+
+
+@pytest.mark.parametrize("lead", [
+    "La difesa riferisce che il giudice rinvia l’udienza al 03.02.2002.",
+    "Se la controparte accetta, il giudice rinvia l’udienza al 03.02.2002.",
+    "Con precedente ordinanza del 02.01.2002 il giudice rinvia l’udienza al 03.02.2002.",
+    "La parte cita «Il giudice rinvia l’udienza al 03.02.2002».",
+    "La parte chiede che il giudice rinvia l’udienza al 03.02.2002.",
+])
+def test_provvedimento_rinvio_richiamo_non_dispositivo(colloquio_atti, lead):
+    ask, current, other, _ = colloquio_atti
+    _atti_rinvio_corrente(current, other)
+    current.body = "R.G. 7/2001. Verbale. " + lead
+    answer = ask("Leggi il provvedimento di rinvio")
+    assert not answer["source"] and "03.02.2002" not in answer["text"]
+
+
+def test_provvedimento_rinvio_cumulativo_citato_in_memoria(colloquio_atti):
+    ask, current, other, _ = colloquio_atti
+    _atti_rinvio_corrente(current, other)
+    _rinvio_di_prova(current, 1)
+    current.body = "Memoria di parte. Si richiama il provvedimento «" + current.body + "»"
+    answer = ask("Leggi il provvedimento di rinvio")
+    assert not answer["source"] and "03.02.2002" not in answer["text"]
+
+
+@pytest.mark.parametrize("reply", ["Sì grazie", "Controlla pure", "Quindi quando ci dobbiamo presentare?"])
+def test_provvedimento_rinvio_controllo_agenda_e_ritorno(colloquio_atti, udienza_lex, reply):
+    ask, current, other, _ = colloquio_atti
+    _atti_rinvio_corrente(current, other)
+    event = udienza_lex[1]
+    event.procedimento = "RG 7/2001"
+    result = ask("Leggi il provvedimento di rinvio")
+    answer = ask(reply, result["context"])
+    assert answer["source"] == "Agenda" and "11:45" in answer["text"]
+    assert "03.02.2002" not in answer["text"] and "7/2001" in answer["text"]
+    back = ask("Torniamo al provvedimento", answer["context"])
+    assert current.nome_portale in back["source"] and "03.02.2002" in back["text"]
+    assert "trascorsa" in back["text"] and "11:45" not in back["text"]
+
+
+def test_provvedimento_rinvio_chiarimento_fonte_e_rifiuto(colloquio_atti):
+    ask, current, other, _ = colloquio_atti
+    _atti_rinvio_corrente(current, other)
+    result = ask("Leggi il provvedimento di rinvio")
+    refusal = ask("No grazie", result["context"])
+    assert "documento" in refusal["text"] and not refusal["source"]
+    source = ask("Come lo sai?", refusal["context"])
+    assert current.nome_portale in source["source"]
+    assert ask("Sì", source["context"])["source"] != "Agenda"
+
+
+@pytest.mark.parametrize("change", ["agenda", "fascicolo", "altro", "pausa", "scritte"])
+def test_provvedimento_rinvio_nessuna_conferma_automatica(colloquio_atti, udienza_lex, monkeypatch, change):
+    from web.services import lex_colloquio_studio as studio
+
+    ask, current, other, access = colloquio_atti
+    _atti_rinvio_corrente(current, other)
+    event = udienza_lex[1]
+    event.procedimento = "RG 7/2001"
+    state = ask("Leggi il provvedimento di rinvio")["context"]
+    if change == "agenda":
+        monkeypatch.setattr(studio.db, "allowed", lambda p: p != "agenda.leggi")
+    elif change == "fascicolo":
+        access["fascicolo"] = False
+    elif change == "altro":
+        event.id_fascicolo = "pratica-diversa"
+    elif change == "scritte":
+        event.written = True
+    else:
+        state = ask("Un attimo", state)["context"]
+    answer = ask("Sì", state)
+    assert "11:45" not in answer["text"] and "03.02.2002" not in answer["text"]
+
+
+def test_provvedimento_rinvio_conversazione_fra_atto_e_agenda(colloquio_atti, udienza_lex):
+    ask, current, other, _ = colloquio_atti
+    _atti_rinvio_corrente(current, other)
+    udienza_lex[1].procedimento = "RG 7/2001"
+    state = ask("Leggi il provvedimento di rinvio")["context"]
+    replies = []
+    for question in ("Sì grazie", "Che cosa ha disposto il giudice?",
+                     "È in presenza o bastano le note scritte?", "Come lo sai?"):
+        answer = ask(question, state)
+        assert answer["source"] == "Agenda" and "03.02.2002" not in answer["text"]
+        replies.append(answer["text"])
+        state = answer["context"]
+    assert len(set(replies)) == 4
+    assert "provvedimento" in replies[1] and "note scritte" in replies[2]
+    back = ask("Torniamo al documento", state)
+    assert "03.02.2002" in back["text"] and "11:45" not in back["text"]
+    source = ask("Come lo sai?", back["context"])
+    assert current.nome_portale in source["source"]
+    again = ask("Quindi quando ci dobbiamo presentare?", source["context"])
+    assert "11:45" in again["text"] and "03.02.2002" not in again["text"]

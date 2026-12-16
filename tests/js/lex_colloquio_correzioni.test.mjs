@@ -290,3 +290,30 @@ test('Chiusura durante l’attesa, anche con permesso microfono in ritardo',asyn
     assert.equal(t.context(),'prima')
   }
 })
+
+for(const pause of [20,25,33]) {
+  test('Rettifica vocale con pausa di '+pause*40+' ms prima del numero di ruolo',async()=>{
+    let count=0
+    const {feed,sent}=await microphone({playing:()=>true,interrupt:()=>count++})
+    feed(16,.05)
+    feed(pause)
+    assert.equal(sent.length,0)
+    feed(32,.06)
+    feed(40)
+    assert.equal(count,1)
+    assert.equal(sent.length,1)
+    assert.equal(sent[0].filter(v=>v===.06).length,32)
+    assert.equal(sent[0].length,16+pause+32+5)
+  })
+}
+
+test('Un sì senza interruzione e uno stop breve mantengono la risposta rapida',async()=>{
+  for(const overlap of [undefined,{playing:()=>true,interrupt(){}}]){
+    const {feed,sent}=await microphone(overlap)
+    feed(8,.05)
+    feed(22)
+    assert.equal(sent.length,0)
+    feed(1)
+    assert.equal(sent.length,1)
+  }
+})

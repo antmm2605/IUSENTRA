@@ -1108,7 +1108,7 @@ jobs:
             --suite-shard ${{ matrix.shard }} \
             --suite-total-shards 12 \
             --suite-subdivide-items \
-            --timeout-minutes 10 \
+            --timeout-minutes 12 \
             -- \
             --cov=lex \
             --cov=pct.auth \
@@ -1192,10 +1192,11 @@ jobs:
           COVERAGE_FILE="$GITHUB_WORKSPACE/.coverage.critical.${{ matrix.shard }}" \
           # La versione già accettata si rimisura con i suoi test e la sua divisione in parti:
           # il suo tempo non dipende dalla candidata. Con 5 minuti la parte 6 della 2.461.1
-          # (oltre 300 s) bloccava ogni deploy dal 29/10. Anche le parti della candidata hanno lo stesso limite di 10 minuti.
+          # (oltre 300 s) bloccava ogni deploy dal 29/10. Il 16/12 le parti 5 e 7 hanno superato anche i 600 s.
+          # Stesso limite di 12 minuti per entrambe le misure, senza cambiare i test o il confronto.
           PYTHONPATH="$PWD" python scripts/run_pytest_phases.py \
             --suite coverage-critical --suite-shard ${{ matrix.shard }} --suite-total-shards 12 \
-            --suite-subdivide-items --timeout-minutes 10 -- \
+            --suite-subdivide-items --timeout-minutes 12 -- \
             --cov=lex --cov=pct.auth --cov=pct.storage --cov=pct.storage_postgres \
             --cov=pct.telematico_repository --cov=pct.telematico_workflow \
             --cov-config=config/coverage-critical.ini --cov-report=

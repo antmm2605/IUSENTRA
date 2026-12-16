@@ -177,6 +177,7 @@ async function capture(signal, overlap) {
   let stream, source, tap, finished = false
   const frames = []
   let listening = !overlap, waiting = 0, recent = [], consecutive = 0, sawPlayback = false
+  let interrupted = false
   function ready() {
     listening = true
     if (!finished && !signal.aborted) {
@@ -246,6 +247,7 @@ async function capture(signal, overlap) {
           frames.push(...recent)
           recent = []
           voiced = consecutive
+          interrupted = true
           overlap.interrupt()
           ready()
         }
@@ -264,7 +266,9 @@ async function capture(signal, overlap) {
       frames.push(data)
       if (energy > 0.000144) { voiced++; quiet=0 } else quiet++
       // Una domanda articolata può contenere una pausa prima di RG e anno.
-      const endPause = voiced >= 35 ? 32 : 23
+      // Una rettifica articolata può fermarsi prima del nuovo RG. Non
+      // rallentare conferme brevi o domande successive senza interruzione.
+      const endPause = interrupted && voiced >= 12 ? 36 : voiced >= 35 ? 32 : 23
       if (quiet >= endPause || frames.length >= 350) {
         // Lascia 200 ms di coda senza mandare tutto il silenzio al server.
         frames.length -= Math.max(0, quiet - 5)

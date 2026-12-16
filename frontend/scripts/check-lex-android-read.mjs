@@ -21,6 +21,7 @@ try {
     let denied = false
     const requests = []
     const spoken = []
+    const samples = []
     const dialogue = []
     await page.route('https://lex.test/**',async route=>{
       const req = route.request()
@@ -50,6 +51,7 @@ try {
         assert.equal(wav.readUInt16LE(22),1)
         assert.equal(wav.readUInt16LE(34),16)
         assert.equal(wav.readUInt32LE(40),wav.length-44)
+        samples.push(wav)
         requests.push(media)
         if (denied) return route.fulfill({status:portal?410:403,body:''})
         return route.fulfill({json:{text:questions.shift()}})
@@ -166,6 +168,30 @@ try {
       await page.getByRole('button',{name:'Termina colloquio'}).click()
       assert.equal(await page.evaluate(()=>window.audioReleases),6)
       console.log('OK rettifica durante attesa, risposta superata annullata e microfono rilasciato')
+      questions.push('Consulta la pratica', 'No, intendevo la prossima udienza del fascicolo RG 73/2096')
+      await page.getByRole('button',{name:'Parla con Lex · riepilogo',exact:true}).click()
+      await page.getByRole('button',{name:'Avvia voce',exact:true}).click()
+      await turn(7)
+      await page.getByText(/Un attimo, avvocato, consulto la pratica/).waitFor()
+      await page.waitForFunction(()=>window.sampleTap?.onmessage && window.audioCaptures===8)
+      await page.evaluate(()=>{
+        const tap=window.sampleTap.onmessage
+        for(const [n,level] of [[16,.055],[33,0],[32,.075],[40,0]]){
+          for(let i=0;i<n;i++) tap({data:new Float32Array(640).fill(level)})
+        }
+      })
+      await page.getByText(/Tu: No, intendevo la prossima udienza del fascicolo RG/).waitFor()
+      await page.getByText(/^In ascolto/).waitFor()
+      assert.equal(requests.length,7)
+      const correction=samples.at(-1)
+      assert.equal(correction.length,44+640*2*(16+33+32+5))
+      assert.equal(correction.readInt16LE(44+640*2*24),0)
+      assert.ok(correction.readInt16LE(44+640*2*49)>2300)
+      assert.equal(dialogue.at(-1).interrupted,'Consulta la pratica')
+      assert.ok(!spoken.some(text=>text.includes('Risposta superata')))
+      await page.getByRole('button',{name:'Termina colloquio'}).click()
+      assert.equal(await page.evaluate(()=>window.audioReleases),9)
+      console.log('OK audio sintetico completo dopo pausa di 1320 ms nella rettifica')
     }
     await page.close()
   }

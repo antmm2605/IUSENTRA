@@ -15,6 +15,16 @@ const globRequire = createRequire(shadcnRequire.resolve('fast-glob'));
 const matchRequire = createRequire(globRequire.resolve('micromatch'));
 const braces = matchRequire('braces');
 
+test('both workspace importers resolve Vite patched for GHSA-p4f5-76q4-ffq7', () => {
+  const uiRequire = createRequire(new URL('../../packages/ui/package.json', import.meta.url));
+  for (const resolve of [frontendRequire, uiRequire]) {
+    const { version } = resolve('vite/package.json');
+    const match = /^8\.(\d+)\.(\d+)$/.exec(version);
+    assert.ok(match && (+match[1] > 2 || (+match[1] === 2 && +match[2] >= 5)),
+      `vite@${version}: verify GHSA-p4f5-76q4-ffq7 before changing the supported release line`);
+  }
+});
+
 test('Storybook development preview rejects foreign origins and preserves local messages', () => {
   const output = execFileSync(process.execPath,
     [fileURLToPath(new URL('./support/storybook_origin_probe.mjs', import.meta.url))],

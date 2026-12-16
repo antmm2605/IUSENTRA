@@ -123,3 +123,136 @@ test('Annullamento anticipato senza messaggio tardivo',()=>{
   c.abort()
   assert.equal(timers.size+spoken.length+cancelled.length,0)
 })
+
+async function attesaVocale({eco=true,voce=true,verificato=true,ritardo=false}={}) {
+  const timers=new Map(), status={}, reply={}, port={close(){}}
+  const spoken=[], sent=[], heard=[], played=[]
+  const state={aborts:0, releases:0, captures:0, cancels:0}
+  let finish, grant
+  const turn=new AbortController()
+  const stream={getTracks:()=>[{getSettings:()=>({echoCancellation:eco}),stop:()=>state.releases++}]}
+  const env={
+    window:{speechSynthesis:{getVoices:()=>[{localService:true,lang:'it-IT'}],
+      speak:s=>spoken.push(s.text),cancel:()=>state.cancels++}},
+    SpeechSynthesisUtterance:class{constructor(text){this.text=text}},
+    setTimeout:(f,n)=>{timers.set(n,f);return n},clearTimeout:n=>timers.delete(n),AbortController,
+    android:true,serverAudio:true,portal:null,account:{user:{username:'test'}},conversation:'prima',
+    document:{querySelector:()=>null,hidden:false},location:{pathname:'/'},send:{},status,reply,
+    input:{},citation:{},transcript:{},correct:{},moduleReady:true,timer:null,lastVoice:null,
+    navigator:{mediaDevices:{getUserMedia:async()=>{
+      state.captures++
+      return ritardo?new Promise(resolve=>{grant=()=>resolve(stream)}):stream
+    }}},
+    audioContext:()=>({sampleRate:16000,audioWorklet:{},createMediaStreamSource:()=>({connect(){},disconnect(){}})}),
+    AudioWorkletNode:class {constructor(){this.port=port}connect(){}disconnect(){}},
+    begin:()=>turn.signal,proposed:()=>'',suggerimento:()=>'',stop:()=>turn.abort(),
+    wav:frames=>frames.map(x=>x[0]),audioRequest:async data=>{
+      sent.push(data)
+      return {json:async()=>({text:'No, intendevo l’udienza'})}
+    },
+    recognized:q=>heard.push(q),voceGiuridica:x=>x,played(){},listen(){},
+    readOnServer:async(signal,txt,done,onPlaying)=>{
+      if(!signal.aborted){played.push(txt);onPlaying?.(true)}
+    },
+    fetch:(_url,{signal})=>new Promise(resolve=>{
+      signal.addEventListener('abort',()=>state.aborts++)
+      // Il trasporto può consegnare comunque una risposta che era già in arrivo.
+      finish=()=>resolve({ok:true,json:async()=>({ok:true,text:'risposta precedente',context:'superato'})})
+    }),
+  }
+  const api=runInNewContext(code.slice(code.indexOf('let echoVerified'),code.indexOf('function numeroInLettere'))+
+    code.slice(code.indexOf('function waitingForAnswer'),code.indexOf('async function listen()'))+
+    '\nechoVerified='+verificato+';({ask,context:()=>conversation})',env)
+  const pending=api.ask('Consulta la pratica',voce)
+  const flush=()=>new Promise(resolve=>setImmediate(resolve))
+  await flush()
+  return {status,reply,spoken,sent,heard,played,state,turn,timers,pending,flush,context:api.context,
+    wait:()=>timers.get(1300)?.(),finish:()=>finish(),grant:()=>grant?.(),
+    feed(n,level=0){for(let i=0;i<n;i++)port.onmessage?.({data:[level]})}}
+}
+
+test('Android simulato, rettifica mentre Lex annuncia la verifica',async()=>{
+  const t=await attesaVocale()
+  t.wait()
+  assert.equal(t.spoken.length,1)
+  t.feed(2,.05);t.feed(8,.06)
+  t.finish()
+  await t.pending
+  t.feed(25)
+  await t.flush()
+  assert.equal(t.state.aborts,1)
+  assert.equal(t.state.cancels,1)
+  assert.equal(t.context(),'prima')
+  assert.equal(t.reply.textContent,'')
+  assert.deepEqual(t.played,[])
+  assert.equal(t.sent.length,1)
+  assert.equal(t.sent[0][0],.05)
+  assert.deepEqual(t.heard,['No, intendevo l’udienza'])
+  assert.equal(t.state.releases,1)
+})
+
+test('Rettifica a cavallo della risposta, senza perdere la prima sillaba',async()=>{
+  const t=await attesaVocale()
+  t.wait()
+  t.feed(3,.045)
+  t.finish()
+  await t.flush()
+  assert.deepEqual(t.played,[])
+  t.feed(6,.055)
+  t.timers.get(260)()
+  await t.pending
+  t.feed(25)
+  await t.flush()
+  assert.equal(t.sent[0][0],.045)
+  assert.equal(t.state.captures,1)
+  assert.equal(t.state.aborts,1)
+  assert.equal(t.context(),'prima')
+  assert.deepEqual(t.played,[])
+})
+
+test('Rumore breve durante l’attesa, poi interruzione della voce finale sullo stesso microfono',async()=>{
+  const t=await attesaVocale()
+  t.wait()
+  t.feed(4,.05);t.feed(12,.005)
+  t.finish()
+  await t.pending
+  assert.equal(t.state.aborts,0)
+  assert.deepEqual(t.played,['risposta precedente'])
+  t.feed(8,.06);t.feed(24)
+  await t.flush()
+  assert.equal(t.state.captures,1)
+  assert.equal(t.state.releases,1)
+  assert.equal(t.sent.length,1)
+  assert.equal(t.sent[0].includes(.05),false)
+})
+
+test('Modalità testo ed eco non verificata non attivano la cattura simultanea',async()=>{
+  for(const config of [{voce:false},{verificato:false},{eco:false}]){
+    const t=await attesaVocale(config)
+    t.wait()
+    t.feed(9,.05);t.feed(25)
+    t.finish()
+    await t.pending
+    assert.equal(t.state.captures,config.eco===false?1:0)
+    assert.equal(t.state.captures,t.state.releases)
+    assert.equal(t.sent.length,0)
+    assert.equal(t.played.length,config.voce===false?0:1)
+  }
+})
+
+test('Chiusura durante l’attesa, anche con permesso microfono in ritardo',async()=>{
+  for(const ritardo of [true,false]){
+    const t=await attesaVocale({ritardo})
+    t.wait()
+    t.turn.abort()
+    t.grant()
+    t.feed(10,.07);t.feed(25)
+    t.finish()
+    await t.pending
+    await t.flush()
+    assert.equal(t.state.releases,1)
+    assert.equal(t.state.cancels,1)
+    assert.equal(t.sent.length+t.played.length,0)
+    assert.equal(t.context(),'prima')
+  }
+})

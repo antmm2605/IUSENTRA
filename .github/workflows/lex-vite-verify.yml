@@ -21,9 +21,10 @@ jobs:
           node-version: '24'
       - name: Verifica versione e aggiorna il lockfile
         run: |
-          pnpm view vite@8.2.5 dist.integrity
-          sed -i 's/"vite": "8\.2\.4"/"vite": "8.2.5"/g' frontend/package.json packages/ui/package.json
-          sed -i 's/^  vite: 8\.2\.4$/  vite: 8.2.5/' pnpm-workspace.yaml
+          npm view vite versions --json | node -e 'console.log(JSON.parse(require("node:fs").readFileSync(0, "utf8")).filter(v => /^8\.2\.\d+$/.test(v)))'
+          npm view vite@8.2.6 dist.integrity
+          sed -i 's/"vite": "8\.2\.4"/"vite": "8.2.6"/g' frontend/package.json packages/ui/package.json
+          sed -i 's/^  vite: 8\.2\.4$/  vite: 8.2.6/' pnpm-workspace.yaml
           pnpm install --lockfile-only --ignore-scripts --no-frozen-lockfile
           git diff --stat
       - run: pnpm install --frozen-lockfile

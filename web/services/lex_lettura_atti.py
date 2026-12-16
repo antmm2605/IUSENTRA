@@ -217,7 +217,21 @@ def _dispositivo_verbale_richiamo(body):
     return _PARTE.split(body[markers[0]:], 1)[0]
 
 
-def dispositivo(body):
+def _titolo_fissazione(name, origin, warning, body):
+    """Il nome integra la testata soltanto se il testo conferma l'origine giudiziaria."""
+    if warning or origin == "ocr" or not re.match(r"^decreto (?:di )?fissazione\b", norm(name)):
+        return False
+    lead = re.split(r"\bil giudice\b", body[:350], maxsplit=1, flags=re.I)
+    if len(lead) != 2 or not re.search(
+            r"\btribunale\b[^;!?«»]{0,170}\b(?:sezione|sez|lavoro)\b", lead[0], re.I):
+        return False
+    return not re.search(
+        r"\b(?:verbale|ordinanza|sentenza|ricorso|memoria|istanza|comparsa|citazione|bozza|"
+        r"fac simile|schema|parte|difesa|allega|richiama|riporta|citato|riferisce|si legge)\b|[«»“”\"]",
+        lead[0], re.I)
+
+
+def dispositivo(body, *, fissazione=False):
     # Un atto di parte può anche citare integralmente un provvedimento precedente.
     heading = re.search(r"\b(?:ricorso|memoria|comparsa|citazione|istanza|sentenza|decreto|ordinanza|verbale|p\W*q\W*m|per questi motivi|il giudice|il tribunale|la corte)\b", body[:500], re.I)
     if heading and heading[0].lower() in {"ricorso", "memoria", "comparsa", "citazione", "istanza"}:
@@ -227,7 +241,7 @@ def dispositivo(body):
         return verbale
     markers = list(_DISPOSITIVO.finditer(body))
     # Un verbo minuscolo isolato non basta a identificare una decisione.
-    if not markers and re.search(r"\bdecreto\b", body[:300], re.I):
+    if not markers and (fissazione or re.search(r"\bdecreto\b", body[:300], re.I)):
         match = _FISSA_DISCORSIVO.search(body, 0, 700)
         if match:
             lead = body[:match.start()]
@@ -355,12 +369,39 @@ _TERMINE_SEMPLICE = re.compile(
     rf"({NUMERO_GIORNI}) giorni\.?", re.I)
 
 
-def passaggio(body, tema, *, pagina=0):
+def _pagina_clausole(clauses, pagina):
+    # Gli estratti lunghi restano contigui. Il segno iniziale distingue
+    # il seguito di una frase da una nuova prescrizione autonoma.
+    gruppo = 0
+    result = ""
+    for clause in clauses:
+        if result and len(result) + len(clause) + 3 <= 690:
+            result += " … " + clause
+            continue
+        if result:
+            if gruppo == pagina:
+                return result + " …"
+            gruppo += 1
+        start = 0
+        while len(clause) - start > 690:
+            end = clause.rfind(" ", start, start + 690)
+            if end <= start:
+                # Nessun punto di separazione sicuro (ad esempio testo OCR corrotto).
+                return ""
+            if gruppo == pagina:
+                return ("… " if start else "") + clause[start:end] + " …"
+            gruppo += 1
+            start = end + 1
+        result = ("… " if start else "") + clause[start:]
+    return result if gruppo == pagina else ""
+
+
+def passaggio(body, tema, *, pagina=0, fissazione=False):
     body = _testo_prima_della_firma(body)
     body = re.sub(r"\s+Il giudice (?:dr\.|dott\.)[^.;]{1,90}$", "", body, flags=re.I).strip()
 
     if tema in {"domande", "autore"}:
-        order = dispositivo(body)
+        order = dispositivo(body, fissazione=fissazione)
         if order:
             body = body[:body.rfind(order)]
         requests = list(_RICHIESTA.finditer(body))
@@ -379,7 +420,7 @@ def passaggio(body, tema, *, pagina=0):
         if not re.search(r"\b(?:istanza di|la parte domanda|il ricorrente domanda|conclusioni delle parti)\b", body, re.I):
             return ""
     if tema in {"udienza", "termini", "decisione"}:
-        clauses = _clausole_correnti(dispositivo(body), tema)
+        clauses = _clausole_correnti(dispositivo(body, fissazione=fissazione), tema)
         body = " ".join(clauses).strip()
         if not body:
             return ""
@@ -404,23 +445,16 @@ def passaggio(body, tema, *, pagina=0):
             hits = [c for c in hits if not re.search(r"\binvita\b", c, re.I)]
             specific = [c for c in hits if re.search(r"\b(?:assegna|concede|entro|sino a\w*|fino a\w*|non oltre|giorni)\b", c, re.I)]
             hits = specific or hits
+        if tema == "termini":
+            return _pagina_clausole(hits, pagina)
         if not hits or len(hits[0]) > 700:
             return ""
-        # Conservare nel contesto solo il numero del gruppo. Ad ogni turno
-        # si ricontrollano permessi e impronta prima di rileggere le clausole.
-        gruppo = 0
         result = hits[0]
         for clause in hits[1:]:
             if len(result) + len(clause) > 690:
-                if gruppo == pagina:
-                    return result + " …"
-                gruppo += 1
-                if len(clause) > 700:
-                    return ""
-                result = clause
-            else:
-                result += " … " + clause
-        return result if gruppo == pagina else ""
+                return result + " …"
+            result += " … " + clause
+        return result
     matches = list(re.finditer(TEMI[tema], body, re.IGNORECASE))
     if not matches:
         return ""
@@ -539,8 +573,8 @@ def _invito_orario(order):
     return match[1].replace(".", ":").zfill(5) if match else ""
 
 
-def _passaggio_invito(body):
-    clauses = _clausole_correnti(dispositivo(_testo_prima_della_firma(body)), "termini")
+def _passaggio_invito(body, *, fissazione=False):
+    clauses = _clausole_correnti(dispositivo(_testo_prima_della_firma(body), fissazione=fissazione), "termini")
     order = " ".join(clauses)
     match = _INVITO_CON_ORA.search(order)
     if not match:
@@ -555,9 +589,9 @@ def _passaggio_invito(body):
     return match[0][:140].rsplit(" ", 1)[0] + " … " + match[0][-420:].partition(" ")[2]
 
 
-def _contenuto_invito(body):
+def _contenuto_invito(body, *, fissazione=False):
     """Una sola disposizione autonoma, senza integrare inviti ambigui o troncati."""
-    order = dispositivo(_testo_prima_della_firma(body))
+    order = dispositivo(_testo_prima_della_firma(body), fissazione=fissazione)
     if len(re.findall(r"\binvita\b", order, re.I)) != 1:
         return ""
     for clause in _clausole_correnti(order, "decisione"):
@@ -569,9 +603,9 @@ def _contenuto_invito(body):
     return ""
 
 
-def _ora_udienza(body):
+def _ora_udienza(body, *, fissazione=False):
     """Accetta solo l'ora legata direttamente all'unica udienza disposta."""
-    order = dispositivo(_testo_prima_della_firma(body))
+    order = dispositivo(_testo_prima_della_firma(body), fissazione=fissazione)
     if re.search(r"\b(?:revoca|rettifica|salvo|qualora|annulla|sostituisce|se)\b", order, re.I):
         return "", ""
     clauses = _clausole_correnti(order, "udienza")
@@ -633,7 +667,7 @@ def confronto_ora_agenda(state, *, fonte=False):
     if (origin == "ocr" or sha256(body.encode()).hexdigest() != book.get("impronta")
             or controllo_ruolo(case, doc, name, body) or gruppo_rinvio(body, ref) is not None):
         return None
-    hour, excerpt = _ora_udienza(body)
+    hour, excerpt = _ora_udienza(body, fissazione=_titolo_fissazione(name, origin, "", body))
     slot = event.data_ora_dt.strftime("%H:%M")
     if not hour or slot == hour or _date_nel_passaggio(excerpt) != [day]:
         return None
@@ -645,8 +679,8 @@ def confronto_ora_agenda(state, *, fonte=False):
     return text, f"Agenda e {name}", dict(state, orari_diversi=True)
 
 
-def _modalita_udienza(body, simple):
-    passo = passaggio(body, "udienza")
+def _modalita_udienza(body, simple, *, fissazione=False):
+    passo = passaggio(body, "udienza", fissazione=fissazione)
     historical = _avviso_data(passo) if passo else ""
     if historical:
         return historical + f"Il dispositivo riporta «{passo}»."
@@ -659,7 +693,7 @@ def _modalita_udienza(body, simple):
     clause = passo.split(";", 1)[0]
     if (match and match.end() <= len(clause)
             and not re.search(r"\b(?:salvo|condizion\w*|qualora|se|ove|in presenza)\b", clause, re.I)
-            and not re.search(r"\b(?:revoca|rettifica|annulla|in presenza|comparizione personale)\b", dispositivo(body), re.I)):
+            and not re.search(r"\b(?:revoca|rettifica|annulla|in presenza|comparizione personale)\b", dispositivo(body, fissazione=fissazione), re.I)):
         if simple:
             return ("Per quella specifica udienza il giudice prevede il deposito delle note al posto della comparizione. "
                     "Il termine va verificato separatamente.")
@@ -731,13 +765,15 @@ def _pagina_termini(sample, pagina, after, source, intro, name=""):
     after.update(tema_atto="termini", pagina_termini=pagina, altri_termini=altri)
     if name:
         title = f"In «{name}» leggo"
+    elif sample.startswith("… "):
+        title = "La frase prosegue così"
     elif re.match(r"avverte\b", sample, re.I):
         title = "Nelle avvertenze alle parti leggo"
     else:
         title = "Sul termine leggo" if not pagina else "Il passaggio successivo è"
     if pagina or name:
         intro += _avviso_data(sample)
-    text = f"{intro}{title} «{sample.removesuffix(' …')}». Non ho calcolato una scadenza."
+    text = f"{intro}{title} «{sample}». Non ho calcolato una scadenza."
     if altri:
         text += " Ci sono altri passaggi sui termini. Dica «continua» per ascoltarli."
     return text, source, after
@@ -822,7 +858,7 @@ def leggi_atto(question, q, state, opened):
     if warning.startswith("Attenzione"):
         return warning, source, {"case": case.id, "disputed": doc.id}
     intro = (warning + " " if warning else "") + f"Per {label(case)}, consulto {name}. "
-    if previous and (tema_domanda(q) or q in {
+    if previous and (tema_domanda(q) or ("pagina_termini" in state and q in _CONTINUA_ATTO | _DOMANDA_FONTE) or q in {
             "riepilogo atto corrente", "sintesi atto corrente", "autore della richiesta", "contenuto invito",
             "valore invito", "ora udienza mirata"}):
         intro = warning + " " if warning else ""
@@ -836,13 +872,18 @@ def leggi_atto(question, q, state, opened):
     tema = tema_domanda(q)
     if previous and state.get("impronta") != digest:
         return "Il testo è cambiato. Selezioni di nuovo il documento.", "", {}
+    fissazione = _titolo_fissazione(name, origine, warning, body)
+
+    def estrai(tema, *, pagina=0):
+        return passaggio(body, tema, pagina=pagina, fissazione=fissazione)
+
     if previous and "pagina_termini" in state and q in _CONTINUA_ATTO | _DOMANDA_FONTE:
         pagina = state["pagina_termini"]
         if q in _CONTINUA_ATTO:
             if not state.get("altri_termini"):
-                return "Ho finito i passaggi sui termini. Vuole rileggere il dispositivo?", source, after
+                return "Ho finito i passaggi sui termini. Posso rileggere il dispositivo.", source, after
             pagina += 1
-        sample = passaggio(body, "termini", pagina=pagina)
+        sample = estrai("termini", pagina=pagina)
         if not sample:
             return "Non riesco a isolare il passaggio successivo. Verifichiamo il testo integrale?", source, after
         return _pagina_termini(sample, pagina, after, source, intro, name if q in _DOMANDA_FONTE else "")
@@ -850,7 +891,7 @@ def leggi_atto(question, q, state, opened):
                      and (q in _DOMANDA_FONTE or q == "riepilogo atto corrente"))):
         hour, excerpt = "", ""
         if not warning and origine != "ocr" and gruppo_rinvio(body, reference(case)) is None:
-            hour, excerpt = _ora_udienza(body)
+            hour, excerpt = _ora_udienza(body, fissazione=fissazione)
         if not hour:
             return (intro + "Non riesco a isolare un orario certo dell’udienza. "
                     "Quale data vuole verificare?", source, after)
@@ -863,7 +904,7 @@ def leggi_atto(question, q, state, opened):
                      and (q == "riepilogo atto corrente" or q in _DOMANDA_FONTE))):
         passage = ""
         if origine != "ocr" and gruppo_rinvio(body, reference(case)) is None:
-            passage = _contenuto_invito(body)
+            passage = _contenuto_invito(body, fissazione=fissazione)
         if not passage:
             return (intro + "Non riesco a isolare un invito univoco del giudice. "
                     "Controlliamo insieme il dispositivo?", source, after)
@@ -938,13 +979,13 @@ def leggi_atto(question, q, state, opened):
             after["tema_atto"] = tema if tema in {"udienza", "termini"} else "udienza"
             return intro + f"«sono rinviati {group}».", source, after
     if previous and q in {"modalita udienza", "modalita udienza semplice"}:
-        answer = _modalita_udienza(body, q.endswith("semplice"))
+        answer = _modalita_udienza(body, q.endswith("semplice"), fissazione=fissazione)
         after["tema_atto"] = "udienza"
         if answer.endswith("anche il termine?"):
             after["offer"] = "termine_note"
         return intro + answer, source, after
     if previous and q == "autore della richiesta":
-        excerpt = passaggio(body, "autore") if origine != "ocr" else ""
+        excerpt = estrai("autore") if origine != "ocr" else ""
         if not excerpt:
             return ("Non posso attribuire con certezza la richiesta a una sola parte. "
                     "Quale passaggio dell’atto vuole verificare?", source, after)
@@ -955,14 +996,14 @@ def leggi_atto(question, q, state, opened):
         if not breve and origine != "ocr" and topic in {"decisione", "confronto", "termini"}:
             requested_days = re.fullmatch(
                 rf"(.{{2,24}}) chiede (?:un )?termine di ({NUMERO_GIORNI}) giorni(?: per le note)?\.?",
-                passaggio(body, "autore"), re.I)
-            assigned_days = _TERMINE_SEMPLICE.fullmatch(passaggio(body, "decisione"))
+                estrai("autore"), re.I)
+            assigned_days = _TERMINE_SEMPLICE.fullmatch(estrai("decisione"))
             if requested_days and assigned_days:
                 after["tema_atto"] = "decisione"
                 return (intro + f"{requested_days[1]} ha chiesto {requested_days[2]} giorni. "
                         f"Il giudice ne ha assegnati {assigned_days[1]}.", source, after)
         if breve and topic in {"decisione", "termini", "domande", "autore"}:
-            excerpt = passaggio(body, topic)
+            excerpt = estrai(topic)
             if excerpt:
                 after["tema_atto"] = topic
                 if topic in {"domande", "autore"}:
@@ -978,24 +1019,24 @@ def leggi_atto(question, q, state, opened):
         seen = set()
         for topic, title in (("domande", "La parte ha chiesto"), ("decisione", "Il giudice ha disposto"),
                              ("udienza", "Udienza"), ("termini", "Termine")):
-            excerpt = passaggio(body, topic)
+            excerpt = estrai(topic)
             if excerpt and not any(excerpt in item for item in seen):
                 seen.add(excerpt)
                 alert = "" if topic == "domande" else _avviso_data(excerpt)
                 parts.append(f"{alert}{title}: «{excerpt}»")
         if not parts:
             return intro + "Non trovo passaggi sufficienti per un riepilogo affidabile.", source, after
-        hour = _invito_orario(_passaggio_invito(body))
+        hour = _invito_orario(_passaggio_invito(body, fissazione=fissazione))
         if hour:
             parts.append(f"Le {hour} figurano nell’invito ai difensori.")
         return intro + " ".join(parts), source, after
     if previous and q in _DOMANDA_FONTE:
         last_topic = state.get("tema_atto")
-        passage = passaggio(body, last_topic) if last_topic in TEMI or last_topic == "autore" else ""
+        passage = estrai(last_topic) if last_topic in TEMI or last_topic == "autore" else ""
         if last_topic == "invito":
-            passage = short(_passaggio_invito(body), 700)
+            passage = short(_passaggio_invito(body, fissazione=fissazione), 700)
         if last_topic == "confronto":
-            party, judge = passaggio(body, "domande"), passaggio(body, "termini")
+            party, judge = estrai("domande"), estrai("termini")
             if party and judge:
                 passage = f"Richiesta: {party} / Dispositivo: {judge}"
         answer = f"La fonte è «{name}», nello stesso fascicolo."
@@ -1007,7 +1048,7 @@ def leggi_atto(question, q, state, opened):
             after["tema_atto"] = last_topic
         return answer, source, after
     if tema == "confronto":
-        party, judge = passaggio(body, "domande"), passaggio(body, "termini")
+        party, judge = estrai("domande"), estrai("termini")
         if party and judge:
             after["tema_atto"] = "confronto"
             return (intro + _avviso_data(judge) + f"Richiesta della parte: «{party}». Dispositivo: «{judge}». "
@@ -1015,9 +1056,9 @@ def leggi_atto(question, q, state, opened):
         return (intro + "Non posso verificare entrambi i passaggi nello stesso atto. "
                 "Quale vuole verificare per primo?", source, after)
     if tema:
-        sample = passaggio(body, tema)
+        sample = estrai(tema)
         if tema in {"decisione", "termini", "udienza"}:
-            hour = _invito_orario(_passaggio_invito(body))
+            hour = _invito_orario(_passaggio_invito(body, fissazione=fissazione))
             if hour and tema == "termini" and not sample:
                 after["tema_atto"] = "invito"
                 return (intro + f"Trovo le {hour} nell’invito ai difensori. "
@@ -1064,7 +1105,7 @@ def leggi_atto(question, q, state, opened):
     if re.search(r"\b(?:analizz\w*|esamina|riassum\w*|dice|contenuto|prevede)\b", q):
         samples = []
         for tag in TEMI:
-            sample = passaggio(body, tag)
+            sample = estrai(tag)
             if sample and not any(sample in s for s in samples):
                 samples.append(f"{tag.capitalize()}: «{sample}»")
             if len(samples) == 3:
@@ -1111,9 +1152,10 @@ def quadro_atti(case, docs, letture, names, offset=0):
             else:
                 lines.append(title + ". " + _avviso_data(group) + f"Per il nostro RG leggo «sono rinviati {group}».")
             continue
+        fissazione = _titolo_fissazione(names[id(doc)], origin, warning, body)
         samples = []
         for tag in ("decisione", "termini", "domande", "udienza", "motivazione", "importi"):
-            sample = passaggio(body, tag)
+            sample = passaggio(body, tag, fissazione=fissazione)
             if sample and sample not in samples:
                 samples.append(sample)
             if len(samples) == 2:

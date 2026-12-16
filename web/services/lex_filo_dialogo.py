@@ -130,7 +130,8 @@ def _discordanza(state, fonte, deposito):
 
 def _bookmark(state):
     if state.get("atto") and not state.get("disputed"):
-        return {k: state[k] for k in ("case", "atto", "impronta", "tema_atto") if k in state}
+        keys = ("case", "atto", "impronta", "tema_atto", "pagina_termini", "altri_termini")
+        return {k: state[k] for k in keys if k in state}
     return state.get("sospeso")
 
 
@@ -204,6 +205,8 @@ def _scambio_breve(q, state):
             return ("Riprendiamo dalla verifica del provvedimento. "
                     "Vuole che le elenchi i documenti del fascicolo?"), "", state
         if state.get("atto") and not state.get("disputed"):
+            if state.get("altri_termini"):
+                return "Eravamo ai termini. Le leggo il seguito?", "", dict(_bookmark(state), offer="seguito_termini")
             return "Riprendiamo dal documento di prima?", "", dict(_bookmark(state), offer="ripresa_atto")
         if state.get("agenda_turno") or state.get("topic") == "udienze":
             return "Riprendiamo dall’agenda. Che cosa vuole controllare?", "", state
@@ -341,6 +344,15 @@ def dialoga(question, state, opened, turno, giornata):
         return text, source, after
     if not state.get("atto") or not book:
         return turno(question, state, opened)
+    if "pagina_termini" in book:
+        if state.get("offer") == "seguito_termini" and q in _NO:
+            return "Va bene. Quale punto dell’atto vuole verificare?", "", book
+        if ((state.get("offer") == "seguito_termini" and q in _YES)
+                or q in {"e poi", "vai avanti", "continua pure", "si continua pure", "prosegui pure",
+                         "quali altri termini", "quali sono gli altri termini", "leggimi il seguito"}):
+            return leggi_atto("continua", "continua", book, "")
+        if q in {"me lo ripeti", "ripeti", "non ho sentito", "puoi ripetere", "puoi ripeterlo", "come dicevi"}:
+            return _read("fonte", book)
     if state.get("offer") == "termine_note":
         if q in _YES:
             return _read("termini", book)

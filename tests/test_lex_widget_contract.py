@@ -812,3 +812,86 @@ def test_provvedimento_rinvio_conversazione_fra_atto_e_agenda(colloquio_atti, ud
     assert current.nome_portale in source["source"]
     again = ask("Quindi quando ci dobbiamo presentare?", source["context"])
     assert "11:45" in again["text"] and "03.02.2002" not in again["text"]
+
+
+@pytest.mark.parametrize("question", [
+    "È un invito o un termine perentorio?", "Quindi è solo un invito?",
+    "Ma è tassativo?", "È vincolante?", "È un obbligo o un invito?", "Dobbiamo farlo per forza?",
+])
+def test_valore_invito_non_perde_il_passaggio(colloquio_atti, question):
+    ask, current, _, access = colloquio_atti
+    current.body = ("Decreto. P.Q.M. FISSA l’udienza per il 30/04/2090 alle ore 14:35. "
+                    "ASSEGNA un termine perentorio di venti giorni per le note. "
+                    "INVITA i difensori a comunicare la disponibilità entro cinque giorni.")
+    start = ask("Leggi documento due")
+    invitation = ask("Che cosa ci invita a fare?", start["context"])
+    contrast = ask(question, invitation["context"])
+    source = ask("Dove lo leggi?", contrast["context"])
+    short = ask("In parole semplici", source["context"])
+    for reply in (contrast, source, short):
+        assert current.nome_portale in reply["source"]
+        assert "cinque giorni" in reply["text"] and "venti" not in reply["text"]
+        assert "14:35" not in reply["text"]
+    assert "non" in contrast["text"].lower() and "perentorio" in contrast["text"]
+    assert len({invitation["text"], contrast["text"], source["text"], short["text"]}) == 4
+    assert len(short["text"]) < 140
+    term = ask("E il termine per le note?", short["context"])
+    assert "venti" in term["text"] and "cinque" not in term["text"]
+    access["fascicolo"] = False
+    assert not ask(question, invitation["context"])["source"]
+
+
+@pytest.mark.parametrize("q", ["A che ora è l’udienza?", "E a che ora dobbiamo presentarci?",
+                                "Mi ricordi l’orario dell’udienza?"])
+def test_orario_nel_decreto_non_mescola_orari(colloquio_atti, q):
+    ask, current, _, _ = colloquio_atti
+    current.body = ("Decreto. P.Q.M. FISSA l’udienza per il 30 aprile 2090 alle ore 14.35 "
+                    "per la discussione della causa davanti al giudice designato presso il tribunale. "
+                    "ASSEGNA termine per il deposito entro le ore 08:30 del 18/04/2090. "
+                    "INVITA i difensori a trasmettere copia entro le ore 10:00.")
+    result = ask(q, ask("Leggi documento due")["context"])
+    assert "14:35" in result["text"] and len(result["text"]) < 125
+    assert "08:30" not in result["text"] and "10:00" not in result["text"]
+    source = ask("Come lo sai?", result["context"])
+    assert "14.35" in source["text"] and "08:30" not in source["text"] and "10:00" not in source["text"]
+
+
+@pytest.mark.parametrize("body", [
+    "FISSA l’udienza. INVITA i difensori al deposito entro le ore 08:30.",
+    "FISSA l’udienza alle ore 14:35 oppure alle ore 15:30.",
+    "FISSA l’udienza alle ore 14:35. RINVIA l’udienza alle ore 15:30.",
+    "FISSA l’udienza alle ore 14:35. RETTIFICA l’orario.",
+    "FISSA l’udienza alle ore 14:35 se accettano le parti.",
+    "FISSA l’udienza alle ore 14.35. La seconda udienza è alle ore 15:30.",
+    "FISSA l’udienza per la discussione. Le note vanno depositate alle ore 14:35.",
+    "FISSA l’udienza alle ore 14:35 salvo diversa comunicazione.",
+    "FISSA l’udienza alle ore 14:35 per la prima causa, alle 15:30 per la seconda.",
+])
+def test_orario_nel_decreto_non_certo(colloquio_atti, body):
+    ask, current, _, _ = colloquio_atti
+    current.body = "Decreto. P.Q.M. " + body
+    result = ask("A che ora è l’udienza?", ask("Leggi documento due")["context"])
+    assert "Non riesco" in result["text"] and not re.search(r"\d+:\d+", result["text"])
+
+
+@pytest.mark.parametrize("issue", ["ocr", "mutato", "revoca", "altra pratica", "cumulativo", "memoria"])
+def test_orario_nel_decreto_con_fonte_incerta(colloquio_atti, monkeypatch, issue):
+    from web.services import lex_lettura_atti as atti
+    ask, current, _, access = colloquio_atti
+    current.body = "Decreto. Il giudice fissa l’udienza per il 03/02/2002 alle ore 14:35."
+    if issue == "ocr":
+        monkeypatch.setattr(atti, "testo", lambda case, doc, name: ("ocr", doc.body))
+    elif issue == "altra pratica":
+        _rinvio_di_prova(current, 1)
+        current.body = "R.G. 2/2001. Decreto. Il giudice fissa l’udienza alle ore 14:35."
+    elif issue == "cumulativo":
+        _rinvio_di_prova(current, 1)
+    elif issue == "memoria":
+        current.body = "Memoria. " + current.body
+    state = ask("Leggi documento due")["context"]
+    if issue == "mutato":
+        current.body += " Nuova versione."
+    elif issue == "revoca":
+        access["atto"] = False
+    result = ask("A che ora è l’udienza?", state)
+    assert "14:35" not in result["text"]

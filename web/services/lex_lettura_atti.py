@@ -536,6 +536,28 @@ def _contenuto_invito(body):
     return ""
 
 
+def _ora_udienza(body):
+    """Accetta solo l'ora legata direttamente all'unica udienza disposta."""
+    order = dispositivo(_testo_prima_della_firma(body))
+    if re.search(r"\b(?:revoca|rettifica|salvo|qualora|annulla|sostituisce|se)\b", order, re.I):
+        return "", ""
+    clauses = _clausole_correnti(order, "udienza")
+    hearings = [c for c in clauses if re.search(r"\b(?:fissa|anticipa|differisce|rinvia)\b", c, re.I)]
+    if len(hearings) != 1:
+        return "", ""
+    clause = hearings[0]
+    match = re.match(
+        rf"^(?:p\W*q\W*m\.?\s+|per questi motivi\s+)?(?:{_AUTORITA}\s+)?"
+        r"(?:fissa|anticipa|differisce|rinvia)\s+(?:(?:la |l[’']?)?udienza|all[’']udienza)\b"
+        r".{0,120}?\b(?:ore|alle)\s+([01]?\d|2[0-3])[:.,]([0-5]\d)\b", clause, re.I)
+    if not match or re.search(
+            r"\b(?:entro|termine|note|deposit\w*|invita|non|precedente|istanza|chiede|richiede)\b", match[0], re.I):
+        return "", ""
+    if re.search(r"\b(?:ore|alle|o|oppure|rettifica|udienza)\b|\b\d\d?[:.,]\d\d\b", clause[match.end():], re.I):
+        return "", ""
+    return f"{int(match[1]):02d}:{match[2]}", match[0]
+
+
 def _modalita_udienza(body, simple):
     passo = passaggio(body, "udienza")
     historical = _avviso_data(passo) if passo else ""
@@ -697,7 +719,8 @@ def leggi_atto(question, q, state, opened):
         return warning, source, {"case": case.id, "disputed": doc.id}
     intro = (warning + " " if warning else "") + f"Per {label(case)}, consulto {name}. "
     if previous and (tema_domanda(q) or q in {
-            "riepilogo atto corrente", "sintesi atto corrente", "autore della richiesta", "contenuto invito"}):
+            "riepilogo atto corrente", "sintesi atto corrente", "autore della richiesta", "contenuto invito",
+            "valore invito", "ora udienza mirata"}):
         intro = warning + " " if warning else ""
     if len(docs) > 1:
         intro += f"Fra {len(docs)} corrispondenze ho scelto il caricamento più recente. "
@@ -709,7 +732,20 @@ def leggi_atto(question, q, state, opened):
     tema = tema_domanda(q)
     if previous and state.get("impronta") != digest:
         return "Il testo è cambiato. Selezioni di nuovo il documento.", "", {}
-    if previous and (q == "contenuto invito" or (state.get("tema_atto") == "contenuto_invito"
+    if previous and (q == "ora udienza mirata" or (state.get("tema_atto") == "ora_udienza"
+                     and (q in _DOMANDA_FONTE or q == "riepilogo atto corrente"))):
+        hour, excerpt = "", ""
+        if not warning and origine != "ocr" and gruppo_rinvio(body, reference(case)) is None:
+            hour, excerpt = _ora_udienza(body)
+        if not hour:
+            return (intro + "Non riesco a isolare un orario certo dell’udienza. "
+                    "Quale data vuole verificare?", source, after)
+        after["tema_atto"] = "ora_udienza"
+        if q in _DOMANDA_FONTE:
+            return f"In «{name}» leggo «{excerpt}».", source, after
+        past = " Questa data è già trascorsa." if _avviso_data(excerpt) else ""
+        return f"Il provvedimento indica le {hour} per l’udienza.{past}", source, after
+    if previous and (q in {"contenuto invito", "valore invito"} or (state.get("tema_atto") == "contenuto_invito"
                      and (q == "riepilogo atto corrente" or q in _DOMANDA_FONTE))):
         passage = ""
         if origine != "ocr" and gruppo_rinvio(body, reference(case)) is None:
@@ -722,6 +758,9 @@ def leggi_atto(question, q, state, opened):
             return intro + f"Nel documento «{name}» leggo «{passage}».", source, after
         if q == "riepilogo atto corrente":
             return intro + _avviso_data(passage) + f"È un invito. «{passage}»", source, after
+        if q == "valore invito":
+            return (intro + _avviso_data(passage) + f"Il giudice scrive «{passage}» "
+                    "Da questa frase non posso stabilire se il termine sia perentorio.", source, after)
         return (intro + _avviso_data(passage) + f"Il giudice scrive «{passage}» "
                 "Da questo invito, da solo, non ricavo una scadenza vincolante.", source, after)
     if requested and re.search(r"\bqual e la fonte$", norm(question)):

@@ -7,6 +7,7 @@ on:
     branches:
       - codex/lex-contesto-schermata-20261215
       - codex/lex-pausa-ripresa-20261216
+      - codex/lex-invito-orario-20261216
 
 permissions:
   contents: read

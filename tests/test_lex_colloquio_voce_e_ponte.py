@@ -21,7 +21,7 @@ OGGI = date(2026, 12, 17)  # giovedì
     ("Non trovo riscontri per questa richiesta. Udienze in agenda il 24/12/2026, escluse le trattazioni scritte.",
      "Giovedì 24 dicembre non ha udienze in agenda, esclusi i procedimenti a trattazione scritta."),
     ("Non trovo riscontri per questa richiesta. Appuntamenti in agenda dal 21/12/2026 al 27/12/2026.",
-     "Da lunedì 21 a domenica 27 dicembre non ha appuntamenti in agenda."),
+     "La prossima settimana non ha appuntamenti in agenda."),
     ("Non trovo riscontri per questa richiesta. Scadenze aperte fino al 16/12/2026.",
      "Non ha scadenze scadute ancora aperte."),
     ("La prossima udienza in agenda, escluse le trattazioni scritte, è 18/12/2026 alle 10:00. RG 5/2025.",
@@ -36,8 +36,8 @@ def test_elenco_udienze_parlato_con_conteggio_e_orari():
                "15/12/2026 alle 09:30, RG 123/2024, Tribunale di Bari. 17/12/2026 alle 11:00, Rossi c. Bianchi. "
                "Di’ “continua” per proseguire.")
     assert colloquio_parlato(scritto, OGGI) == (
-        "Da lunedì 14 a domenica 20 dicembre ha due udienze in agenda, esclusi i procedimenti a trattazione scritta. "
-        "Martedì 15 dicembre alle 9 e 30, RG 123/2024, Tribunale di Bari. Oggi alle 11, Rossi c. Bianchi. "
+        "Questa settimana ha due udienze in agenda, esclusi i procedimenti a trattazione scritta. "
+        "Martedì 15 dicembre alle 9 e 30, RG 123/2024, Tribunale di Bari. Oggi alle 11, Rossi contro Bianchi. "
         "Se vuole, dica «continua» e proseguo.")
 
 
@@ -174,8 +174,8 @@ def test_importi_con_euro_davanti():
 
 def test_telefono_email_e_titoli_detti_a_voce():
     assert colloquio_parlato("Rossi Mario. Telefono: 080 5551234. PEC: mario.rossi@pec.it.", OGGI) == (
-        "Rossi Mario: telefono zero otto zero cinque cinque cinque uno due tre quattro, "
-        "posta mario punto rossi chiocciola pec punto it.")
+        "Rossi Mario: il telefono è zero otto zero cinque cinque cinque uno due tre quattro; "
+        "l’indirizzo di posta certificata è mario punto rossi chiocciola pec punto it.")
     assert colloquio_parlato("Il giudice è la dott.ssa Laura Neri.", OGGI) == "Il giudice è la dottoressa Laura Neri."
 
 
@@ -249,3 +249,79 @@ def test_scelta_della_pec_per_mittente_o_posizione():
     assert _scegli_pec("leggimi quella di rossi", refs) == 2
     assert _scegli_pec("e la seconda", refs) == 1
     assert _scegli_pec("cosa dice quella del tribunale", refs) is None
+
+
+def test_pec_dette_come_messaggi_di_posta_certificata():
+    assert colloquio_parlato("PEC non lette, dalla più recente: 2. 17/12/2026 alle 19:39, da Tribunale di Trani. "
+                             "Oggetto: Decreto ingiuntivo emesso. 17/12/2026 alle 15:00, da Mario Rossi. Oggetto: Documenti.", OGGI) == (
+        "Ha due messaggi di posta certificata da leggere. Il più recente: oggi alle 19 e 39, dal Tribunale di Trani: "
+        "Decreto ingiuntivo emesso. Poi uno da Mario Rossi.")
+    assert colloquio_parlato("PEC ricevute il 17/12/2026, dalla più recente: 1. 17/12/2026 alle 15:00, da Mario Rossi. "
+                             "Oggetto: Documenti.", OGGI) == (
+        "Oggi è arrivato un messaggio di posta certificata: alle 15, da Mario Rossi: Documenti.")
+    assert colloquio_parlato("Quale PEC le leggo? Quella del Tribunale di Trani, quella di Mario Rossi.", OGGI) == (
+        "Quale vuole che le legga? Quello del Tribunale di Trani, quello di Mario Rossi.")
+
+
+# ---------------------------------------------------------------- comandi detti a voce (scadenze, spostamenti, attività, messaggi)
+@pytest.mark.parametrize("detto, comando", [
+    ("crea una scadenza deposito note scritte per lunedì", "crea una scadenza “Deposito note scritte” per il 21/12/2026"),
+    ("sposta l'appuntamento incontro con Mario Rossi a lunedì alle 10",
+     "sposta l’appuntamento incontro con Mario Rossi al 21/12/2026 alle 10:00"),
+    ("sposta la scadenza deposito comparsa conclusionale al 22/12/2026",
+     "sposta la scadenza Deposito comparsa conclusionale al 22/12/2026"),
+    ("prepara una pec a Mario Rossi con oggetto documenti mancanti dicendo di inviare il certificato medico",
+     "prepara una bozza pec al cliente Mario Rossi oggetto “Documenti mancanti” testo “Di inviare il certificato medico”"),
+    ("mandami un whatsapp a Mario Rossi dicendo che l'udienza è confermata",
+     "prepara una bozza whatsapp al cliente Mario Rossi testo “L'udienza è confermata”"),
+])
+def test_comandi_parlati_diventano_comandi_di_lex_ai(detto, comando):
+    from web.services.lex_colloquio_comandi import comando_parlato
+
+    assert comando_parlato(detto, OGGI) == (comando, "")
+
+
+@pytest.mark.parametrize("detto, domanda", [
+    ("crea una scadenza deposito note", "Per quale data la segno?"),
+    ("manda un sms a Mario Rossi", "Cosa scrivo nel messaggio?"),
+    ("prepara una pec a Mario Rossi", "Che oggetto metto?"),
+])
+def test_comandi_incompleti_chiedono_il_dato_mancante(detto, domanda):
+    from web.services.lex_colloquio_comandi import comando_parlato
+
+    assert comando_parlato(detto, OGGI) == ("", domanda)
+
+
+def test_data_senza_anno_gia_passata_e_quella_del_prossimo_anno(monkeypatch):
+    from web.services import lex_colloquio_comandi as comandi
+
+    monkeypatch.setattr(comandi, "fascicolo_unico", lambda nome: ("F4", ""))
+    assert comandi.comando_parlato("segna una scadenza per il deposito della memoria entro il 15 gennaio nella pratica Edilsud",
+                                   OGGI) == ("crea una scadenza “Deposito della memoria” per il 15/01/2027; fascicolo F4", "")
+
+
+def test_il_deposito_telematico_resta_all_avvocato():
+    from web.services.lex_colloquio_comandi import deposito_a_voce
+
+    assert "firmato digitalmente da lei" in deposito_a_voce("fai il deposito della comparsa conclusionale")
+    assert deposito_a_voce("quali depositi ho fatto?") == ""
+
+
+def test_proposte_di_spostamento_e_completamento_dette_in_breve():
+    from web.services.lex_colloquio_operazioni import proposta
+
+    def blocchi(etichetta, campi):
+        return [{"type": "client_card", "title": "Incontro con Mario Rossi", "fields": [{"label": k, "value": v} for k, v in campi]},
+                {"type": "actions", "items": [{"label": etichetta, "requires_confirmation": True, "prompt": "Conferma x"}]}]
+
+    assert proposta(blocchi("Conferma spostamento appuntamento", [("Data e ora proposte", "21/12/2026 10:00")]))[1] == (
+        "Sposto «Incontro con Mario Rossi» a il 21/12/2026 alle 10:00. Confermo?")
+    assert proposta(blocchi("Conferma completamento scadenza", [("Fascicolo", "RG 567/2026")]))[1] == (
+        "Segno come completata «Incontro con Mario Rossi», per RG 567/2026. Confermo?")
+
+
+def test_sezione_della_risposta_scelta_dalla_domanda():
+    risposta = ("**Cosa ho capito**\n- Impugnazione con appello.\n\n**Conclusione**\n- L'appello si propone alla corte d'appello.\n\n"
+                "**Termini**\n- Trenta giorni dalla notificazione della sentenza.\n\n**Norme applicate**\n- art. 325 c.p.c.")
+    assert lex_parlato(risposta, OGGI, domanda="entro quanto si appella?").startswith("Trenta giorni dalla notificazione")
+    assert lex_parlato(risposta, OGGI, domanda="a chi si propone?").startswith("L'appello si propone alla corte d'appello.")

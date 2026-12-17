@@ -18,9 +18,20 @@ Interfaccia: `web/templates/_lex_colloquio.html`, `web/static/js/lex-colloquio.j
    agenda, udienze, PEC, scadenze, depositi, fascicoli, clienti e atti, in sola lettura.
 5. **Ponte verso Lex AI** (`web/services/lex_colloquio_ponte.py`): ogni altro argomento passa al motore completo
    della chat, con gli stessi permessi, guardie e limiti; i seguiti restano a Lex AI.
+2-bis. **Comandi detti a voce** (`web/services/lex_colloquio_comandi.py`): scadenze, spostamenti, attività, bozze di
+   PEC/email/SMS/WhatsApp tradotte nei comandi di Lex AI, con la scelta della pratica quando il nome è ambiguo; il
+   deposito telematico resta all'avvocato (firma digitale).
 6. **Voce** (`web/services/lex_voce_naturale.py`): accanto al testo scritto, preciso, il campo `voice` dice la
    risposta come al telefono (date «oggi»/«giovedì 24 dicembre», orari, importi, telefoni, uffici).
 
 Ponte, seguiti, operazioni e compensi sono attivi in esercizio e spenti nei test unitari del colloquio
 (`LEX_COLLOQUIO_PONTE_LEX_AI`), che verificano le risposte del colloquio da sole.
 Test: `tests/test_lex_colloquio_voce_e_ponte.py`.
+
+## Verifica all'ascolto
+
+La voce si verifica con la sintesi di produzione (Piper, `it_IT-paola-medium`) e un riconoscitore indipendente
+(faster-whisper `medium`): ogni risposta parlata viene pronunciata, trascritta e confrontata con il testo voluto.
+Le parole che la voce rende incomprensibili si correggono nello strato voce, mai nella risposta scritta.
+Esempi verificati: «PEC» si dice «messaggi di posta certificata», un intervallo settimanale «questa settimana», e «Da
+lunedì» (che la voce rende «dal lune di») si evita.

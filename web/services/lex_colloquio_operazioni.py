@@ -98,6 +98,14 @@ def _valore_parlabile(valore: str) -> str:
     return f"il {quando:%d/%m/%Y alle %H:%M}" if "T" in valore else f"il {quando:%d/%m/%Y}"
 
 
+def _iso(valore: str) -> str:
+    """«21/12/2026 10:00» → «2026-12-21T10:00»; i valori già ISO o non data restano come sono."""
+    m = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{4})(?:[ T](\d{1,2}:\d{2}))?", valore.strip())
+    if not m:
+        return valore
+    return f"{m[3]}-{int(m[2]):02d}-{int(m[1]):02d}" + (f"T{m[4]}" if m[4] else "")
+
+
 def proposta(blocchi: list) -> tuple[str, str, str]:
     """(riepilogo scritto, domanda parlata, comando di conferma) di una proposta di Lex AI, o tre vuoti."""
     comando, etichetta = "", ""
@@ -114,15 +122,24 @@ def proposta(blocchi: list) -> tuple[str, str, str]:
     righe = [f"{k}: {_valore_parlabile(v) if k.startswith('Data') else v}" for k, v in campi.items()]
     scritto = (f"Proposta: {titolo}. " if titolo else "Proposta pronta. ") + "; ".join(righe) + \
         f". Per procedere dica «sì, confermo»."
+    azione = etichetta.lower().replace("conferma ", "")
+    nuova = next((v for k, v in campi.items() if "propost" in k.lower() or k.lower().startswith("nuova data")), "")
+    quando = campi.get("Data e ora") or campi.get("Scadenza") or ""
     dettagli = []
-    if quando := campi.get("Data e ora"):
-        dettagli.append(_valore_parlabile(quando))
     for chiave in ("Cliente", "Fascicolo", "Luogo"):
         if campi.get(chiave):
             dettagli.append(("con " if chiave == "Cliente" else ("per " if chiave == "Fascicolo" else "presso ")) + campi[chiave])
-    azione = etichetta.lower().replace("conferma ", "") or "operazione"
-    parlato = (f"Ho preparato {('«' + titolo + '»') if titolo else 'la proposta'}"
-               + (", " + ", ".join(dettagli) if dettagli else "") + f". Confermo la {azione}?")
+    nome = f"«{titolo}»" if titolo else "l’operazione"
+    if "spostamento" in azione and nuova:
+        parlato = f"Sposto {nome} a {_valore_parlabile(_iso(nuova))}"
+    elif "completamento" in azione:
+        parlato = f"Segno come completata {nome}" + (f", {', '.join(dettagli[1:2] or dettagli[:1])}" if dettagli else "")
+    elif "eliminazione" in azione or "annullamento" in azione:
+        parlato = f"Elimino {nome}"
+    else:
+        parlato = f"Ho preparato {nome}" + (f", {_valore_parlabile(_iso(quando))}" if quando else "") + \
+            (", " + ", ".join(dettagli) if dettagli else "")
+    parlato += ". Confermo?"
     return scritto, parlato, comando
 
 

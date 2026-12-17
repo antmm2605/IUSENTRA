@@ -159,7 +159,7 @@ def topic(q, previous):
     return ""
 
 
-IGNORED = set("""contro versus confronti nei analizza analisi esamina inquadramento quadro termine termini depositare previsti previste fissati fissate scadono dobbiamo sostituiscono scritte note sostitutive trattazione cartolare sostituzione assistiamo collegata collegati registrato registrata risulta assegnato assegnata risulta indicato indicata notizia darmi suo suoi sua sue trovi aggiornare chi qual sai dici dai puoi potresti dirmi raccontami quante ricevuto arrivato ricevuta
+IGNORED = set("""riassumimi riepilogami spiegami ricordami raccontami aggiornami contro versus confronti nei analizza analisi esamina inquadramento quadro termine termini depositare previsti previste fissati fissate scadono dobbiamo sostituiscono scritte note sostitutive trattazione cartolare sostituzione assistiamo collegata collegati registrato registrata risulta assegnato assegnata risulta indicato indicata notizia darmi suo suoi sua sue trovi aggiornare chi qual sai dici dai puoi potresti dirmi raccontami quante ricevuto arrivato ricevuta
 ci oggi orario ora ore dove fissata sara prossimamente novita mittente posta elettronica certificata messaggi certificati
 magistrato oggetto generalita collegati collegato relative relativi scadute aperte da leggere dopodomani scorsa successiva
 lunedi martedi mercoledi giovedi venerdi sabato domenica gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre
@@ -276,7 +276,9 @@ _OPERAZIONE = "Posso consultare i dati, ma non eseguire operazioni"
 # Materie che il colloquio non tratta e che Lex AI risolve con i suoi strumenti dedicati
 # (calcolatori, tariffe, economia dello studio, ricerca giuridica, redazione).
 _MATERIE_LEX_AI = re.compile(
-    r"\b(?:quanto (?:mi|ci|gli|le) spetta|quanto (?:posso|possiamo|devo) chiedere|quanto (?:chiedo|prendo|fatturo)|"
+    r"\b(?:consigli\w*|suggeri\w*|cosa (?:devo|dovrei|posso) (?:fare|preparare)|come (?:mi )?prepar\w*|strategi\w*|"
+    r"cosa ne pensi|differenza tra|che differenza|entro quan\w*|come si (?:calcol|propon|notific|deposit)\w*|"
+    r"quanto (?:mi|ci|gli|le) spetta|quanto (?:posso|possiamo|devo) chiedere|quanto (?:chiedo|prendo|fatturo)|"
     r"costo della (?:causa|difesa)|contributo unificato|marca da bollo|spese di giustizia|compens\w*|parcell\w*|onorar\w*|parametri forensi|"
     r"preventiv\w*|fattur\w*|incass\w*|pagament\w*|prima nota|timesheet|ore lavorate|calcol\w*|"
     r"interessi legali|rivalutazion\w*|quanto costa|quanto si paga|giurisprudenz\w*|cassazione|massim\w*|"
@@ -346,11 +348,20 @@ def _turno_operazione(question, state, storia, opened):
             esito = chiedi_a_lex(in_attesa, dict(state, storia=storia), opened)
             parlato = esito_parlato(esito[0])
             return esito[0], esito[2], _stato_dopo_lex_ai(state, esito), (esito[0], parlato, esito[2], esito[3])
+    if risposta_conferma(q) and state.get("via_lex") and not state.get("operazione"):
+        return "Non ho operazioni in sospeso da confermare. Mi dica pure cosa devo fare.", "", {}, None
+    from web.services.lex_colloquio_comandi import comando_parlato, deposito_a_voce
+
+    if deposito := deposito_a_voce(question):
+        return deposito, "", {}, None
     sospesa = state.pop("operazione", "")
     richiesta = f"{sospesa} {question}" if sospesa else question
     if not (_OPERAZIONI_LEX_AI.search(q) or sospesa):
         return None
-    comando, chiarimento = comando_appuntamento(operazione_per_lex_ai(richiesta), datetime.now(db.ROME).date())
+    oggi = datetime.now(db.ROME).date()
+    comando, chiarimento = comando_appuntamento(operazione_per_lex_ai(richiesta), oggi)
+    if not (comando or chiarimento):
+        comando, chiarimento = comando_parlato(operazione_per_lex_ai(richiesta), oggi)
     if chiarimento:
         return chiarimento, "", {"operazione": richiesta[:240]}, None
     esito = chiedi_a_lex(comando or operazione_per_lex_ai(richiesta), dict(state, storia=storia), opened)

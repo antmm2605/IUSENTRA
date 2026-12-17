@@ -1,3 +1,10 @@
+## 2.494.0 — Colloquio con Lex: voce verificata all’ascolto, risposte aperte e operazioni a voce
+
+- Voce verificata all’ascolto: banco con la voce di produzione (Piper it_IT-paola-medium) e un riconoscitore indipendente (faster-whisper); comprensibilità media 90% su 32 risposte reali. Correzioni emerse: le PEC si dicono «messaggi di posta certificata», le settimane «questa settimana» / «la prossima settimana», «c.» nei titoli delle pratiche «contro», «la controparte è il Comune di Bari», «che scade lunedì 21 dicembre», recapiti in frase completa, elenchi di PEC brevi (il più recente per esteso, degli altri il mittente).
+- Risposte aperte di Lex AI (provate con il modello di produzione gemma3:1b): a voce la sezione che risponde alla domanda (Termini per «entro quanto», Cosa fare per «cosa devo fare», altrimenti la Conclusione); niente intestazioni, note di metodo, percorsi o doppia punteggiatura; il fascicolo dell’udienza citata o dell’unica udienza del giorno passa a Lex AI.
+- Operazioni a voce (`lex_colloquio_comandi`): crea e sposta scadenze, sposta appuntamenti, registra attività, prepara bozze di PEC, email, SMS e WhatsApp, con date dette a voce («entro il 15 gennaio», «martedì alle 12»), scelta della pratica quando il nome è ambiguo e conferma esplicita; il deposito telematico resta all’avvocato perché richiede la firma digitale.
+- «sì, confermo» senza operazioni in sospeso riceve una risposta chiara; consigli, differenze, termini e «come si calcola» passano a Lex AI.
+
 ## 2.493.1 — Bundle React allineato alla versione
 
 - Ricompilato il bundle pubblicato dopo l’aggiornamento della versione in `frontend/package.json` (provenienza del bundle verificata dalla CI).

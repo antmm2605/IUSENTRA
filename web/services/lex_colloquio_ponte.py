@@ -14,6 +14,8 @@ Base normativa: nessuna funzione nuova; il ponte espone a voce le funzioni già 
 from __future__ import annotations
 
 import json
+import re
+from datetime import datetime
 from typing import Any
 
 from flask import current_app, g, has_request_context
@@ -104,11 +106,38 @@ def leggi_risposta_completa(corpo: str) -> tuple[str, list]:
     return finale or testo, blocchi
 
 
+_UDIENZA_DEL_GIORNO = re.compile(r"\budienz\w* (?:di |del |per )?(oggi|domani|dopodomani|lunedi|martedi|mercoledi|giovedi|"
+                                 r"venerdi|sabato|domenica)\b")
+
+
+def fascicolo_della_domanda(domanda: str, stato: dict[str, Any]) -> str:
+    """Il fascicolo di cui si parla: quello del contesto, dell'udienza appena citata o dell'unica udienza del giorno detto."""
+    from web.services import lex_colloquio_fonti as db
+    from web.services.lex_colloquio_studio import norm, period
+
+    if stato.get("case"):
+        return str(stato["case"])
+    udienza = stato.get("udienza")
+    if isinstance(udienza, dict) and udienza.get("case"):
+        return str(udienza["case"])
+    giorno = _UDIENZA_DEL_GIORNO.search(norm(domanda))
+    if not giorno or not db.allowed("agenda.leggi"):
+        return ""
+    try:
+        inizio, fine = period(giorno[1], datetime.now(db.ROME).date(), "udienze")
+        udienze = [u for u in db.appointments(inizio, fine, True) if getattr(u, "id_fascicolo", "")]
+    except Exception:  # agenda non leggibile: si chiede a Lex AI senza fascicolo
+        return ""
+    fascicoli = {u.id_fascicolo for u in udienze}
+    return fascicoli.pop() if len(fascicoli) == 1 else ""
+
+
 def chiedi_a_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tuple[str, str, str, str]:
     """Pone la domanda a Lex AI. Restituisce (testo scritto, testo parlato, fonte, comando di conferma in attesa)."""
     from lex.limite_tempo import con_limite, limita_cronologia_chat
 
     utente, studio = g.get("utente_corrente"), g.get("studio_corrente")
+    aperto = aperto or fascicolo_della_domanda(domanda, stato)
     dati = limita_cronologia_chat({
         "question": domanda,
         "messages": _messaggi(stato.get("storia") or [], domanda),
@@ -148,4 +177,4 @@ def chiedi_a_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tuple
             return scritto, lex_parlato(parlato_risultato, massimo=600), "Lex AI", ""
     if len(scritto) > RISPOSTA_SCRITTA_MASSIMA:
         scritto = scritto[:RISPOSTA_SCRITTA_MASSIMA].rsplit(" ", 1)[0] + "… (risposta completa in Lex AI)"
-    return scritto, lex_parlato(grezzo), "Lex AI", ""
+    return scritto, lex_parlato(grezzo, domanda=domanda), "Lex AI", ""

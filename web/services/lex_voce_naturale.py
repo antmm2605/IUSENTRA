@@ -69,10 +69,16 @@ def date_parlate(testo: str, rif: date | None = None) -> str:
             d2 = date(int(m[6]), int(m[5]), int(m[4]))
         except ValueError:
             return m[0]
+        if d1.weekday() == 0 and (d2 - d1).days == 6:
+            lunedi = rif - timedelta(days=rif.weekday())
+            settimana = {0: "questa settimana", 7: "la prossima settimana", -7: "la settimana scorsa"}.get((d1 - lunedi).days)
+            if settimana:
+                return settimana[:1].upper() + settimana[1:] if m[0][0] == "D" else settimana
         g1, g2 = _giorno(d1, rif), _giorno(d2, rif)
         if d1.year == d2.year and d1.month == d2.month and g1 not in _VICINI:
             g1 = g1.rsplit(" ", 2 if d1.year != rif.year else 1)[0]
-        return f"{m[0][0]}a {g1} a {g2}"
+        # «Da lunedì…» con la voce di sintesi si sente «dal lune di»: «tra lunedì 14 e domenica 20» si capisce sempre.
+        return f"{'T' if m[0][0] == 'D' else 't'}ra {g1} e {g2}"
 
     testo = re.sub(r"\b[dD]al " + _DATA + r" al " + _DATA, intervallo, testo)
     testo = re.sub(r"\bfino al " + _DATA, lambda m: "fino a " + _data(m, rif), testo)
@@ -100,12 +106,12 @@ def _quanti(numero: int, singolare: str, plurale: str) -> str:
     return f"{_QUANTI.get(numero, str(numero))} {plurale}"
 
 
-_MASCHILI = {"appuntamento", "deposito"}
+_MASCHILI = {"appuntamento", "deposito", "messaggio"}
 
 
 # Riformulazioni dei modelli del colloquio (web/services/lex_colloquio_studio.events), già con date parlate.
-_INTERVALLO = (r"(oggi|domani|ieri|dopodomani|il [^.:,]+?|(?:lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica) [^.:,]+?|"
-               r"da [^.:]+? a [^.:,]+?|fino a [^.:,]+?)")
+_INTERVALLO = (r"(oggi|domani|ieri|dopodomani|questa settimana|la prossima settimana|la settimana scorsa|il [^.:,]+?|(?:lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica) [^.:,]+?|"
+               r"tra [^.:]+? e [^.:,]+?|fino a [^.:,]+?)")
 _VUOTI = [
     (re.compile(r"Non trovo riscontri per questa richiesta\. Udienze in agenda " + _INTERVALLO
                 + r", escluse le trattazioni scritte\."),
@@ -119,9 +125,9 @@ _VUOTI = [
     (re.compile(r"Non trovo riscontri per questa richiesta\. Scadenze aperte " + _INTERVALLO + r"\."),
      lambda m: f"{_quando(m[1])} non ha scadenze aperte."),
     (re.compile(r"Non trovo riscontri per questa richiesta\. PEC non lette(?: " + _INTERVALLO + r")?, dalla più recente\."),
-     lambda m: (f"{_quando(m[1])} non ha" if m[1] else "Non ha") + " PEC da leggere."),
+     lambda m: (f"{_quando(m[1])} non ha" if m[1] else "Non ha") + " messaggi di posta certificata da leggere."),
     (re.compile(r"Non trovo riscontri per questa richiesta\. PEC ricevute(?: " + _INTERVALLO + r")?, dalla più recente\."),
-     lambda m: (f"{_quando(m[1])} non sono arrivate" if m[1] else "Non risultano") + " PEC."),
+     lambda m: (f"{_quando(m[1])} non sono arrivati" if m[1] else "Non risultano") + " messaggi di posta certificata."),
     (re.compile(r"Non trovo riscontri per questa richiesta\. Depositi registrati, dal più recente\."),
      lambda m: "Per questa pratica non risultano depositi registrati."),
     (re.compile(r"Non trovo riscontri per questa richiesta\."), lambda m: "Non ho trovato nulla."),
@@ -137,10 +143,13 @@ _ELENCHI = [
     (re.compile(r"Scadenze aperte " + _INTERVALLO + r": (\d+)\. "),
      lambda m: f"{_quando(m[1])} ha {_quanti(int(m[2]), 'scadenza aperta', 'scadenze aperte')}. "),
     (re.compile(r"PEC non lette(?: " + _INTERVALLO + r")?, dalla più recente: (\d+)\. "),
-     lambda m: f"Ha {_quanti(int(m[2]), 'PEC da leggere', 'PEC da leggere')}. La più recente: "),
+     lambda m: f"Ha {_quanti(int(m[2]), 'messaggio di posta certificata', 'messaggi di posta certificata')} da leggere. "
+               + ("" if m[2] == "1" else "Il più recente: ")),
     (re.compile(r"PEC ricevute(?: " + _INTERVALLO + r")?, dalla più recente: (\d+)\. "),
-     lambda m: f"{(_quando(m[1]) + ' sono arrivate') if m[1] else 'Risultano'} "
-               f"{_quanti(int(m[2]), 'PEC', 'PEC')}. La più recente: "),
+     lambda m: (f"{_quando(m[1])} " if m[1] else "")
+               + ("è arrivato" if m[2] == "1" else ("sono arrivati" if m[1] else "Risultano"))
+               + f" {_quanti(int(m[2]), 'messaggio di posta certificata', 'messaggi di posta certificata')}. "
+               + ("" if m[2] == "1" else "Il più recente: ")),
     (re.compile(r"Depositi registrati, dal più recente: (\d+)\. "),
      lambda m: f"Risultano {_quanti(int(m[1]), 'deposito', 'depositi')}. Il più recente: "),
 ]
@@ -158,6 +167,20 @@ _RITOCCHI = [
     (re.compile(r"^Posso consultare lo studio in sola lettura\. Indicami una pratica, un cliente o un periodo per agenda e PEC\."),
      "Mi chieda pure: agenda, udienze, PEC, scadenze, pratiche e clienti, ma anche calcoli, compensi, "
      "preventivi, fatture e ricerche giuridiche."),
+    (re.compile(r"(, da [^.]+)\. Oggetto: "), r"\1: "),
+    (re.compile(r"(?:(?<=^)|(?<=\. ))Controparte registrata: "), "La controparte è "),
+    (re.compile(r"(?:(?<=^)|(?<=\. ))Giudice: (?=dott\.ssa|dottoressa)"), "Il giudice è la "),
+    (re.compile(r"(?:(?<=^)|(?<=\. ))Giudice: (?=dott\.|dottor)"), "Il giudice è il "),
+    (re.compile(r"(?:(?<=^)|(?<=\. ))Giudice: "), "Il giudice è "),
+    (re.compile(r"\bè (Comune|Tribunale|Ministero|Consiglio) "), r"è il \1 "),
+    (re.compile(r"\bè (Regione|Provincia|Agenzia|Procura|Corte) "), r"è la \1 "),
+    (re.compile(r"(?:(?<=^)|(?<=\. ))Oggetto: "), "L’oggetto è: "),
+    (re.compile(r"\bscadenza (?=(?:oggi|domani|dopodomani|lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)\b)"),
+     "che scade "),
+    (re.compile(r"^La PEC (del|della|dell’|di|dal) "), r"Il messaggio \1 "),
+    (re.compile(r"\barrivata (oggi|ieri|il|lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica|\d)"), r"arrivato \1"),
+    (re.compile(r"^Quale PEC le leggo\? (.*)$"), lambda m: "Quale vuole che le legga? " + m[1].replace("quella", "quello").replace("Quella", "Quello")),
+    (re.compile(r"\bPEC\b(?! (?:da|del|della|di) )"), "posta certificata"),
     (re.compile(r"\s{2,}"), " "),
 ]
 
@@ -179,6 +202,7 @@ def _indirizzo(m: re.Match) -> str:
 
 def dettagli_parlati(testo: str) -> str:
     """Titoli, preposizioni con gli uffici, telefoni e indirizzi email come si dicono a voce."""
+    testo = re.sub(r"(?<=\w) c\. (?=[A-ZÀ-Ú])", " contro ", testo)
     testo = re.sub(r"\bdott\.ssa\b", "dottoressa", testo)
     testo = re.sub(r"\b[dD]ott\.(?=\s)", "dottor", testo)
     testo = re.sub(r"\bavv\.(?=\s)", "avvocato", testo)
@@ -190,8 +214,23 @@ def dettagli_parlati(testo: str) -> str:
     return re.sub(r"\s+-\s+", ", ", testo)
 
 
+_VOCE_PEC = re.compile(r"(\d\d/\d\d/\d{4} alle \d\d:\d\d), da (.+?)\. Oggetto: (.+?)\.(?= \d\d/\d\d/\d{4} alle| Di’|$)")
+
+
+def _elenco_pec_breve(testo: str) -> str:
+    """Al telefono: il messaggio più recente per esteso, degli altri solo il mittente."""
+    voci = list(_VOCE_PEC.finditer(testo))
+    if len(voci) < 2:
+        return testo
+    altri = [f"uno da {v[2]}" for v in voci[1:]]
+    coda = " Poi " + (", ".join(altri[:-1]) + " e " + altri[-1] if len(altri) > 1 else altri[0]) + "."
+    return testo[:voci[0].end()] + coda + testo[voci[-1].end():]
+
+
 def colloquio_parlato(testo: str, rif: date | None = None) -> str:
     """Versione parlata di una risposta del colloquio: stessi fatti, forma da telefonata."""
+    if testo.startswith("PEC "):
+        testo = _elenco_pec_breve(testo)
     parlato = importi_parlati(date_parlate(testo, rif))
     for regola, sostituto in _VUOTI:
         if regola.search(parlato):
@@ -200,13 +239,13 @@ def colloquio_parlato(testo: str, rif: date | None = None) -> str:
     for regola, sostituto in _ELENCHI:
         parlato = regola.sub(sostituto, parlato, count=1)
     # Un solo impegno: «Domani ha un’udienza… Domani alle 10, …» diventa «…: alle 10, …».
-    parlato = re.sub(r"^(\w+) ha (un’|un |una )([^.]+)\. \1 (alle [^,.]+)", r"\1 ha \2\3: \4", parlato, flags=re.IGNORECASE)
+    parlato = re.sub(r"^(\w+) (ha|è arrivato) (un’|un |una )([^.]+)\. \1 (alle [^,.]+)", r"\1 \2 \3\4: \5", parlato, flags=re.IGNORECASE)
     # Un solo elemento: «…ha una scadenza aperta. Domenica 20 dicembre, …» diventa «…aperta: domenica 20 dicembre, …».
     parlato = re.sub(r"^([^.]* ha (?:un|una|un’)[ ’]?[^.]+)\. (?!\1)([^.]+\.)$",
                      lambda m: f"{m[1]}: {m[2][:1].lower() + m[2][1:]}", parlato)
+    parlato = re.sub(r"^(.+?)\. Telefono: ([^.]+?)\. (?:PEC|Email): (\S+?)\.$", r"\1: il telefono è \2; l’indirizzo di posta certificata è \3.", parlato)
     for regola, sostituto in _RITOCCHI:
         parlato = regola.sub(sostituto, parlato)
-    parlato = re.sub(r"^(.+?)\. Telefono: ([^.]+?)\. (?:PEC|Email): (\S+?)\.$", r"\1: telefono \2, posta \3.", parlato)
     return _maiuscole(dettagli_parlati(parlato.strip()))
 
 
@@ -249,14 +288,46 @@ def testo_pulito(risposta: str) -> str:
     return re.sub(r"[ \t]+", " ", testo).strip()
 
 
-def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420) -> str:
+_SEZIONE = re.compile(r"^\s*\*\*([^*\n]{3,60})\*\*[^\n]*$", re.MULTILINE)
+
+
+def _sezioni(risposta: str) -> dict[str, str]:
+    """Sezioni della risposta di Lex AI con lo schema dell'avvocato (lex/harness/composizione.py)."""
+    titoli = list(_SEZIONE.finditer(risposta))
+    return {t[1].strip().lower(): risposta[t.end(): (titoli[i + 1].start() if i + 1 < len(titoli) else len(risposta))].strip()
+            for i, t in enumerate(titoli)}
+
+
+def _sezione_per_la_domanda(risposta: str, domanda: str) -> str:
+    """La sezione che risponde alla domanda: Termini per «entro quando», Cosa fare per «cosa devo fare», poi Conclusione."""
+    sezioni = _sezioni(risposta)
+    if not sezioni:
+        return ""
+    d = domanda.lower()
+    ordine = (["termini"] if re.search(r"entro quan|termin|quando (?:si|devo|scade)|scadenz|quanto tempo", d) else []) + \
+             (["cosa fare"] if re.search(r"cosa (?:devo|dovrei|posso) fare|come (?:procedo|faccio|mi muovo)|"
+                                          r"cosa (?:mi )?consigli|prepar", d) else []) + ["conclusione", "cosa fare", "termini"]
+    for nome in ordine:
+        if sezioni.get(nome):
+            righe = [re.sub(r"^\s*(?:[-*•]|\d+\.)\s*", "", r) for r in sezioni[nome].splitlines() if r.strip()]
+            return " ".join(r if r.rstrip().endswith((".", "!", "?")) else r.rstrip() + "." for r in righe)
+    return ""
+
+
+def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, domanda: str = "") -> str:
     """Parte discorsiva di una risposta di Lex AI, breve e con le date dette a voce."""
-    testo = risposta
+    mirata = _sezione_per_la_domanda(risposta, domanda)
+    testo = mirata or risposta
     sezione = _SEZIONI_TECNICHE.search(testo)
     tecnica = bool(sezione)
     if sezione:
         testo = testo[:sezione.start()]
     testo = _INTESTAZIONI.sub("", testo)
+    testo = _SEZIONE.sub("", testo)
+    # Note di metodo e di provenienza: restano scritte, al telefono non si dicono.
+    testo = re.sub(r"(?m)^\s*_?Fonte:.*$", "", testo)
+    testo = re.sub(r"(?m)^\s*-?\s*Domanda sul fascicolo aperto:[^\n]*?\.\s*$", "", testo)
+    testo = re.sub(r"(?<![*\w])[*_]([^*_\n]{2,60})[*_](?![*\w])", r"\1:", testo)
     testo = testo_pulito(testo)
     testo = re.sub(r"https?://\S+", "", testo)
     testo = re.sub(r"\s*\n+\s*", " ", testo).strip()
@@ -276,8 +347,11 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420) -> s
             troncato = True
             break
         parlato = f"{parlato} {frase}".strip()
-    parlato = re.sub(r"\s*\([^)]*(?:IUSENTRA|tabelle|catalogo|fonte interna)[^)]*\)", "", parlato)
+    parlato = re.sub(r"\s*\((?:[^)]*(?:IUSENTRA|tabelle|catalogo|fonte interna)[^)]*|\s*/[^)]*)\)", "", parlato)
+    parlato = re.sub(r"\s/[a-z0-9_-]+(?:/[a-z0-9_?=&-]*)*", "", parlato)
+    parlato = re.sub(r"\.\s*(\((?:art|artt)\.[^)]*\))\.", r" \1.", parlato)
+    parlato = re.sub(r"\.{2,}", ".", parlato)
     parlato = _maiuscole(dettagli_parlati(date_parlate(parlato, rif)))
-    if troncato or tecnica:
+    if troncato or tecnica or mirata:
         parlato += " Il dettaglio completo glielo lascio scritto qui sotto."
     return parlato

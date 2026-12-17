@@ -1,3 +1,7 @@
+## 2.493.1 — Bundle React allineato alla versione
+
+- Ricompilato il bundle pubblicato dopo l’aggiornamento della versione in `frontend/package.json` (provenienza del bundle verificata dalla CI).
+
 ## 2.493.0 — Colloquio con Lex: conversazione da telefonata, PEC, operazioni confermate a voce e compensi
 
 - Seguiti naturali (`lex_colloquio_seguiti`): dopo un’udienza «a che ora?», «chi è il giudice?», «il cliente come lo chiamo?»; dopo le PEC «cosa dice quella del tribunale di Trani?» (oggetto, testo e allegati, senza segnarla come letta); «la conclusionale è perentoria?».

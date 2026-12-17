@@ -14,6 +14,7 @@ on:
       - codex/lex-decreto-elenco-20261216
       - codex/lex-clausole-estese-20261216
       - codex/lex-vite-825-20261216
+      - codex/lex-rettifica-parti-20261217
 
 permissions:
   contents: read

@@ -38,15 +38,17 @@ NUMERO_GIORNI = (r"(?:[1-9][0-9]{0,3}|due|tre|quattro|cinque|sei|sette|otto|nove
                  r"quaranta|quarantacinque|cinquanta|sessanta|novanta|centoventi)")
 
 
-_DOMANDA_DOPPIA = re.compile(r"\be (?:invece )?(?:che cosa |cosa )?ha (?:disposto|deciso|stabilito)\b")
+_DOMANDA_DOPPIA = re.compile(
+    r"\be (?:invece )?(?:(?:il giudice|il tribunale|la corte) )?(?:che cosa |cosa )?"
+    r"ha (?:disposto|deciso|stabilito)\b|\be (?:la decisione|il dispositivo) del giudice\b")
 
 
 def tema_domanda(q):
-    richiesta_parte = re.search(r"\b(?:chiesto|chiede|domandato|richiesto)\b", q)
+    richiesta_parte = re.search(r"\b(?:chiesto|chiede|chiedeva|domandato|richiesto)\b", q)
     autorita = re.search(r"\b(?:giudice|tribunale|corte|dispositivo)\b", q)
     esito = re.search(r"\b(?:accolt[oa]|rigettat[oa]|respint[oa]|accoglie|rigetta)\b", q)
     comando = re.search(r"\b(?:dispost[oa]|fissat[oa]|decis[oa]|assegnat[oa]|concess[oa]|ha dato)\b", q)
-    if richiesta_parte and autorita:
+    if autorita and (richiesta_parte or re.search(r"\b(?:richiesta|istanza)\b", q)):
         if re.search(r"\b(?:confronta|confronti|differenza|paragona|paragoni)\b", q) or (
                 _DOMANDA_DOPPIA.search(q)):
             return "confronto"
@@ -56,7 +58,7 @@ def tema_domanda(q):
             return "termini"
         if comando:
             return "decisione"
-    if re.search(r"\b(?:chiesto|chiede|domandato|richiesto)\b", q):
+    if richiesta_parte:
         return "domande"
     if re.search(r"\b(?:scad\w*|termin[ei]|entro quando|quanti giorni)\b", q):
         return "termini"
@@ -365,6 +367,23 @@ def _testo_prima_della_firma(body):
 _RICHIESTA = re.compile(r"\b(?:insist(?:e|ono)|chied(?:e|ono|eva)|richied(?:e|ono)|"
                         r"conclud(?:e|ono)|voglia|ha chiesto|si chiede)\b", re.I)
 _RUOLO_PARTE = re.compile(r"\b(?:ricorrente|resistente|attore|attrice|convenuto|convenuta|appellante)\b", re.I)
+_PARTE_NOMINATA = rf"(?:(?:il|la|l|alla|al|all|della|del|dell) )?(?:parte )?({_RUOLO_PARTE.pattern})"
+_RETTIFICA_PARTE = re.compile(
+    rf"non (?:intendevo )?{_PARTE_NOMINATA} (?:(?:ma|invece) )?(?:(?:intendevo|mi riferivo|volevo dire) )?{_PARTE_NOMINATA}")
+
+
+def seguito_parte(q):
+    cambio = _RETTIFICA_PARTE.fullmatch(q)
+    if cambio and cambio[1] != cambio[2]:
+        return "cosa ha chiesto " + cambio[2]
+    domanda = r"(?:che cosa|cosa|cos) (?:voleva|chiedeva|ha chiesto)"
+    chi = rf"(?:{_PARTE_NOMINATA}|l altra parte)"
+    if re.fullmatch(rf"(?:{domanda} )?{chi}|{chi} {domanda}|(?:la )?(?:richiesta|istanza) {_PARTE_NOMINATA}", q):
+        ruolo = _RUOLO_PARTE.search(q)
+        return "cosa ha chiesto " + (ruolo[0] if ruolo else "l altra parte")
+    return ""
+
+
 _SOGGETTO = re.compile(
     r"(?:^|[.;:]\s+)((?:il|la) (?:ricorrente|resistente)|il convenuto|la convenuta|la parte(?: (?:attrice|convenuta|ricorrente|resistente))?"
     r"|l[’'](?:attore|attrice|appellante))\s+$", re.I)
@@ -406,6 +425,22 @@ def _premessa_istanze(body, fissazione):
     return body[:body.rfind(order)] if order else body
 
 
+def _altra_parte(body, fissazione, precedente):
+    """Solo due istanze esplicite, una per ciascun ruolo contrapposto."""
+    premessa = _premessa_istanze(_testo_prima_della_firma(body), fissazione)
+    if not precedente or len(_RICHIESTA.findall(premessa)) != 2:
+        return ""
+    ruoli = set(_RUOLO_PARTE.findall(premessa.lower()))
+    if len(ruoli) != 2 or precedente not in ruoli:
+        return ""
+    if ruoli != {"ricorrente", "resistente"} and not (
+            ruoli & {"attore", "attrice"} and ruoli & {"convenuto", "convenuta"}):
+        return ""
+    if all(passaggio(body, "domande", fissazione=fissazione, parte=r) for r in ruoli):
+        return (ruoli - {precedente}).pop()
+    return ""
+
+
 def passaggio(body, tema, *, pagina=0, fissazione=False, parte=""):
     body = _testo_prima_della_firma(body)
     body = re.sub(r"\s+Il giudice (?:dr\.|dott\.)[^.;]{1,90}$", "", body, flags=re.I).strip()
@@ -431,7 +466,7 @@ def passaggio(body, tema, *, pagina=0, fissazione=False, parte=""):
             excerpt = body[start:start+stop.end() if stop else None]
             if len(_RICHIESTA.findall(excerpt)) != 1 or len(excerpt) > 400:
                 return ""
-            return excerpt
+            return excerpt.strip()
         if len(requests) > 1:
             return ""
         if tema == "autore":
@@ -907,9 +942,15 @@ def leggi_atto(question, q, state, opened):
     if tema in {"domande", "confronto"} and q != "autore della richiesta":
         domanda = norm(question.split(requested, 1)[0] if requested else question)
         roles = set(_RUOLO_PARTE.findall(domanda))
-        if len(roles) > 1:
+        if re.search(r"\bnon (?:voglio sapere|mi interessa|intendevo)\b", domanda):
+            return "Va bene, lascio da parte quella richiesta. Quale punto controlliamo?", source, after
+        if re.search(r"\baltra parte\b", domanda):
+            parte = _altra_parte(body, fissazione, parte) if origine != "ocr" and not roles else ""
+            if not parte:
+                return "Per evitare equivoci, mi indica il ruolo dell’altra parte?", source, after
+        elif len(roles) > 1:
             return "Quale parte controlliamo per prima?", source, after
-        if roles:
+        elif roles:
             parte = roles.pop()
         elif re.search(r"\b(?:controparte|parti)\b", domanda):
             parte = ""
@@ -1037,6 +1078,16 @@ def leggi_atto(question, q, state, opened):
         return intro + f"Il passaggio è questo. «{excerpt}»", source, after
     if previous and q == "riepilogo atto corrente":
         topic = state.get("tema_atto")
+        if breve and topic == "confronto_esito":
+            # Accorciare la cornice, mai le condizioni dell'istanza o del dispositivo.
+            istanza, esito = estrai("domande"), estrai("decisione")
+            if not istanza or not esito:
+                return (intro + "Non riesco a riconfermare entrambi i passaggi. Quale rileggiamo?",
+                        source, after)
+            after["tema_atto"] = topic
+            if parte and re.match(r"^(?:il giudice|il tribunale|la corte)\b", esito, re.I):
+                return intro + _avviso_data(esito) + f"«{istanza}» «{esito}»", source, after
+            return intro + _avviso_data(esito) + f"Richiesta «{istanza}» Decisione «{esito}»", source, after
         if not breve and origine != "ocr" and topic in {"decisione", "confronto", "termini"}:
             requested_days = re.fullmatch(
                 rf"(.{{2,24}}) chiede (?:un )?termine di ({NUMERO_GIORNI}) giorni(?: per le note)?\.?",

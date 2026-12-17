@@ -4365,6 +4365,7 @@
   }
 
   var avviato = false;
+  var osservatoreWidget = null;
 
   function init() {
     // Una sola volta: il widget React (LexWidget) può arrivare dopo il DOMContentLoaded.
@@ -4433,6 +4434,29 @@
     }
   }
 
+  function initQuandoWidgetDisponibile() {
+    init();
+    if (avviato && osservatoreWidget) {
+      osservatoreWidget.disconnect();
+      osservatoreWidget = null;
+      return;
+    }
+    if (avviato || osservatoreWidget || typeof MutationObserver === 'undefined') {
+      return;
+    }
+    // Nelle pagine React il componente può essere montato dopo il caricamento del
+    // controllore. L'osservatore rende l'avvio indipendente dall'ordine fra script,
+    // import dinamico ed effetto React; viene rimosso appena il widget è pronto.
+    osservatoreWidget = new MutationObserver(function () {
+      init();
+      if (avviato && osservatoreWidget) {
+        osservatoreWidget.disconnect();
+        osservatoreWidget = null;
+      }
+    });
+    osservatoreWidget.observe(document.documentElement, { childList: true, subtree: true });
+  }
+
   if (window.__IUSENTRA_LEX_TEST_HOOKS__) {
     window.IusentraLexAssistantTestHooks = {
       renderMarkdown: renderMarkdown,
@@ -4498,8 +4522,9 @@
     toggleFullscreen: toggleFullscreen,
   };
 
-  document.addEventListener('DOMContentLoaded', init);
+  document.addEventListener('DOMContentLoaded', initQuandoWidgetDisponibile);
   // Widget montato da React (pagine dello studio): avvio anche dopo il caricamento del documento.
-  window.addEventListener('iusentra:lex-widget-montato', init);
-  if (document.readyState !== 'loading') init();
+  window.addEventListener('iusentra:lex-widget-montato', initQuandoWidgetDisponibile);
+  if (document.readyState !== 'loading') initQuandoWidgetDisponibile();
 })();
+

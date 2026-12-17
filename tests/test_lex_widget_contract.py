@@ -1331,3 +1331,88 @@ def test_domanda_doppia_e_ripresa_sulla_stessa_parte(colloquio_atti):
     assert "rinvio" in answer["text"] and "rigetta" in answer["text"] and "sospensione" not in answer["text"]
     changed = ask("E la resistente?", answer["context"])
     assert "sospensione" in changed["text"] and "rinvio" not in changed["text"]
+
+
+@pytest.mark.parametrize("domanda", [
+    "No, non il ricorrente ma la resistente",
+    "Non intendevo il ricorrente, mi riferivo alla resistente",
+    "E la resistente cosa chiedeva?",
+    "E cosa voleva la resistente?",
+    "E la richiesta della resistente?",
+    "Cosa ha chiesto l’altra parte?",
+    "E l’altra parte?",
+])
+def test_rettifica_soggetto_e_ritorno(colloquio_atti, domanda):
+    ask, doc, _, access = colloquio_atti
+    doc.body = ("Verbale. La resistente chiede cinque giorni. Il ricorrente chiede trenta giorni. "
+                "Il giudice assegna dieci giorni.")
+    start = ask("Leggi documento due")
+    first = ask("Cosa ha chiesto il ricorrente?", start["context"])
+    assert "trenta" in first["text"]
+    reply = ask(domanda, first["context"])
+    for q in ("Dove lo leggi?", "Me lo ripeti?", "E l'altra parte?"):
+        assert "resistente chiede cinque" in reply["text"] and "trenta" not in reply["text"]
+        assert doc.nome_portale in reply["source"]
+        reply = ask(q, reply["context"])
+    assert "trenta" in reply["text"] and "cinque" not in reply["text"]
+    access["fascicolo"] = False
+    assert "cinque" not in ask(domanda, first["context"])["text"]
+
+
+@pytest.mark.parametrize("domanda", [
+    "Cosa ha chiesto la resistente e il giudice che cosa ha deciso?",
+    "Vorrei capire la differenza fra la richiesta della resistente e la decisione del giudice",
+    "Cosa chiedeva la resistente e invece il giudice cosa ha disposto?",
+])
+def test_confronto_soggetto_anteposto(colloquio_atti, domanda):
+    ask, doc, *_ = colloquio_atti
+    doc.body = ("Verbale. Il ricorrente chiede un rinvio. La resistente chiede la sospensione. "
+                "Il giudice rigetta entrambe le richieste.")
+    start = ask("Leggi documento due")
+    reply = ask("Il ricorrente", start["context"])
+    for q in (domanda, "Dove lo leggi?"):
+        reply = ask(q, reply["context"])
+        assert "resistente chiede la sospensione" in reply["text"]
+        assert "rigetta" in reply["text"] and "rinvio" not in reply["text"]
+
+
+@pytest.mark.parametrize("variante", ["senza ruolo", "unica", "terza", "citata", "ocr", "mutata", "negata"])
+def test_altra_parte_senza_conferma_non_ripete_la_precedente(colloquio_atti, variante, monkeypatch):
+    from web.services import lex_lettura_atti as atti
+
+    ask, doc, *_ = colloquio_atti
+    altra = {"unica": "", "terza": "La resistente chiede cinque giorni. Si chiede un rinvio. ",
+             "citata": "«La resistente chiede cinque giorni.» "}.get(variante, "La resistente chiede cinque giorni. ")
+    doc.body = "Verbale. Il ricorrente chiede trenta giorni. " + altra + "Il giudice assegna dieci giorni."
+    start = ask("Leggi documento due")
+    if variante != "senza ruolo":
+        start = ask("Il ricorrente", start["context"])
+    if variante == "ocr":
+        monkeypatch.setattr(atti, "testo", lambda *args: ("ocr", doc.body))
+    if variante == "mutata":
+        doc.body += " Segue."
+    q = "Non voglio sapere cosa ha chiesto il ricorrente" if variante == "negata" else "E l’altra parte?"
+    answer = ask(q, start["context"])
+    assert "giorni" not in answer["text"]
+    assert "?" in answer["text"] or "cambiato" in answer["text"]
+
+
+@pytest.mark.parametrize("istanza, esito", [
+    ("La convenuta chiede la sospensione.", "Il giudice rigetta entrambe le richieste."),
+    ("La convenuta chiede cinque giorni.", "Il giudice assegna dieci giorni dalla notifica."),
+    ("La convenuta chiede un rinvio.", "Il giudice concede il rinvio salvo revoca."),
+])
+def test_confronto_in_breve_dopo_ripetizione(colloquio_atti, istanza, esito):
+    ask, doc, _, access = colloquio_atti
+    doc.body = f"Verbale. L’attore chiede la revoca. {istanza} {esito}"
+    start = ask("Leggi documento due")
+    first = ask("Cosa ha chiesto la convenuta e il giudice cosa ha deciso?", start["context"])
+    repeated = ask("Me lo ripeti?", first["context"])
+    short = ask("In breve?", repeated["context"])
+    assert len(short["text"]) < len(repeated["text"])
+    source = ask("Dove lo leggi?", short["context"])
+    for turn in (first, repeated, short, source):
+        assert istanza in turn["text"] and esito in turn["text"]
+        assert "attore" not in turn["text"] and doc.nome_portale in turn["source"]
+    access["fascicolo"] = False
+    assert istanza not in ask("In breve?", repeated["context"])["text"]

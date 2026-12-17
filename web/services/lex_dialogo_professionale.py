@@ -134,7 +134,7 @@ _RIFERIMENTO_VAGO = re.compile(
 
 def _seguito_atto(q):
     """Solo riferimenti impliciti completi. Non perdere mai un nuovo RG o un nome."""
-    from web.services.lex_lettura_atti import NUMERO_GIORNI
+    from web.services.lex_lettura_atti import NUMERO_GIORNI, seguito_parte
 
     q = re.sub(r"^(?:(?:ma|e|no|invece|quindi|scusa|allora|lex|per favore|non hai capito|"
                r"intendevo|volevo sapere|mi interessa|parlavo di|parlavo del|mi riferivo a|"
@@ -154,9 +154,9 @@ def _seguito_atto(q):
     if re.fullmatch(r"(?:(?:il|la) )?(?:giudice|decisione|dispositivo|tribunale|corte)|"
                     r"(?:cosa|che cosa|cos) ha (?:deciso|stabilito|disposto|ordinato)(?: il giudice)?", q):
         return "cosa ha deciso il giudice"
-    if re.fullmatch(r"(?:(?:il|la|l|parte|della|del) )?(?:parte )?"
-                    r"(?:ricorrente|resistente|attore|attrice|convenuto|convenuta|appellante)", q):
-        return "cosa ha chiesto " + q
+    parte = seguito_parte(q)
+    if parte:
+        return parte
     if re.fullmatch(r"(?:(?:la|le) )?(?:richiest[ae](?: (?:della parte|di parte|delle parti))?|controparte|parti)|"
                     r"(?:cosa|che cosa|cos) (?:voleva|chiedeva|ha chiesto) (?:la parte|la controparte|il ricorrente)", q):
         return "cosa ha chiesto la parte"
@@ -219,6 +219,9 @@ def _colloquio(question, state, opened):
         follow = _seguito_atto(q)
         if follow:
             from web.services.lex_lettura_atti import leggi_atto
+            # Solo una rettifica completa sostituisce i due ruoli con quello richiesto.
+            if follow.startswith("cosa ha chiesto ") and follow != "cosa ha chiesto la parte":
+                question = follow
             return leggi_atto(question, follow, state, opened)
     prior = state.get("clarified")
     state = {k: v for k, v in state.items() if k != "clarified"}

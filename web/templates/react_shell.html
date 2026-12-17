@@ -202,6 +202,6 @@ document.documentElement.dataset.iusentraEntryScript='loaded';
   <script src="/static/js/iusentra-visible-text-guard.js?v={{ app_version }}" defer></script>
   {# Colloquio vocale di Lex con il suo motore (/api/dashboard/lex-colloquio) e la sua sintesi vocale:
      nella shell dello studio si apre dall'icona telefono della top bar (frontend/src/features/lex/LexColloquioSheet.tsx). #}
-  {% if react_bootstrap.user and not react_runtime_flags.voice_demo %}{% include "_lex_colloquio.html" %}{% endif %}
+  {% if react_bootstrap.user and not react_runtime_flags.voice_demo %}{% include "_lex_colloquio.html" %}<script type="module" src="/static/js/lex-chiamata.js?v={{ app_version }}"></script>{% endif %}
 </body>
 </html>

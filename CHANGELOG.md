@@ -1,3 +1,7 @@
+## 2.494.1 — Di nuovo la schermata di chiamata con il motore originale di Lex
+
+- Sul telefono il colloquio con Lex torna una chiamata a schermo intero (`web/static/js/lex-chiamata.js`): avatar, durata, stato («Ti ascolto…», «Lex sta parlando»), sottotitoli con la frase detta, tasti Muto e Testo e tasto rosso per riagganciare. Il motore resta quello originale (`lex-colloquio.js`, voce e interruzioni comprese): la schermata ne comanda i pulsanti.
+
 ## 2.494.0 — Colloquio con Lex: voce verificata all’ascolto, risposte aperte e operazioni a voce
 
 - Voce verificata all’ascolto: banco con la voce di produzione (Piper it_IT-paola-medium) e un riconoscitore indipendente (faster-whisper); comprensibilità media 90% su 32 risposte reali. Correzioni emerse: le PEC si dicono «messaggi di posta certificata», le settimane «questa settimana» / «la prossima settimana», «c.» nei titoli delle pratiche «contro», «la controparte è il Comune di Bari», «che scade lunedì 21 dicembre», recapiti in frase completa, elenchi di PEC brevi (il più recente per esteso, degli altri il mittente).

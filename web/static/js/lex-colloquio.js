@@ -659,6 +659,7 @@ async function ask(raw,spoken,confirmed=false) {
       pauseVoice = result.pause_voice === true
       reply.textContent = result.text
       fraseParlata = typeof result.voice === 'string' ? result.voice : ''
+      if (reply.dataset) reply.dataset.voce = fraseParlata
       citation.textContent = result.source ? 'Fonte: ' + result.source : ''
     }
   } catch {

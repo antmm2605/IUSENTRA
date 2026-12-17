@@ -1,3 +1,9 @@
+## 2.492.0 — Colloquio vocale con Lex: conversazione naturale e accesso a tutto il gestionale
+
+- Voce naturale (`web/services/lex_voce_naturale.py`): accanto alla risposta scritta, precisa, il colloquio restituisce la versione parlata (`voice`) con «oggi», «domani», «giovedì 24 dicembre», orari e importi detti a voce e frasi da telefonata («Oggi non ha udienze in agenda, esclusi i procedimenti a trattazione scritta»).
+- Ponte verso Lex AI (`web/services/lex_colloquio_ponte.py`): le domande che il colloquio non tratta (calcoli, contributo unificato, compensi, preventivi, fatture, giurisprudenza, redazione e ogni altra funzione) passano al motore completo di Lex AI con gli stessi permessi, guardie e limiti della chat; i seguiti restano a Lex AI e la cronologia dei turni viaggia nel contesto firmato.
+- Delle risposte di Lex AI si dice solo la parte discorsiva; dettagli e fonti restano scritti. Frase d’attesa «Un attimo, faccio il calcolo» per i calcoli.
+
 ## 2.491.1 — Ripristino del colloquio vocale di Lex
 
 - L'icona telefono della top bar apre il colloquio vocale originale di Lex (motore /api/dashboard/lex-colloquio, sintesi vocale propria, pronuncia giuridica, interruzioni e contesto tra i turni), ripristinato nella shell dello studio dopo la sostituzione della 2.491.0.

@@ -407,7 +407,7 @@ replay.hidden = !serverAudio
 replay.onclick = ()=>{
   if (active || !reply.textContent) return
   const signal = begin('Preparo la lettura…')
-  void readOnServer(signal,voceGiuridica(reply.textContent),()=>stop('Lettura completata.'))
+  void readOnServer(signal,voceGiuridica(parlato()),()=>stop('Lettura completata.'))
 }
 
 // Diagnostica esplicita, senza aprire il microfono o modificare la conversazione.
@@ -464,6 +464,7 @@ function close() {
   report.textContent = ''
   replay.disabled = true
   reply.textContent = input.value = ''
+  fraseParlata = ''
   conversation = transcript.textContent = citation.textContent = ''
   learned.clear()
   echoVerified = false
@@ -490,7 +491,8 @@ function waitingForAnswer(raw, spoken, signal, onWait) {
   const wait = new AbortController()
   const cancel = ()=>wait.abort()
   signal.addEventListener('abort',cancel,{once:true})
-  const message = /\b(?:articolo|art|norma|codice)\b/i.test(raw) ? 'Un attimo, controllo il riferimento normativo.'
+  const message = /\b(?:contribut\w*|calcol\w*|compens\w*|onorar\w*|preventiv\w*|interessi|quanto costa|quanto si paga)\b/i.test(raw) ? 'Un attimo, faccio il calcolo.'
+    : /\b(?:articolo|art|norma|codice)\b/i.test(raw) ? 'Un attimo, controllo il riferimento normativo.'
     : /\b(?:giudice|dispositivo|ordinanza|verbale|provvedimento|documento|sentenza|decreto)\b/i.test(raw) ? 'Un momento, controllo il passaggio nell’atto.'
     : /\b(?:termine|termini|scadenze|scadenza|deposito)\b/i.test(raw) ? 'Mi dia un momento per controllare le date.'
     : /\b(?:fascicolo|pratica|causa|rg)\b/i.test(raw) ? 'Un attimo, avvocato, consulto la pratica.'
@@ -538,6 +540,10 @@ async function waitingVoice(message,signal) {
   }
 }
 
+// Testo da dire a voce: la versione parlata del server (date «oggi», frasi da telefonata), altrimenti quello scritto.
+let fraseParlata = ''
+function parlato() { return fraseParlata || reply.textContent }
+
 function speakWithInterrupt(signal, onInterrupt) {
   const playback = new AbortController()
   const microphone = new AbortController()
@@ -577,7 +583,7 @@ function speakWithInterrupt(signal, onInterrupt) {
       if (playing && pending && !playback.signal.aborted)
         await new Promise(resolve=>setTimeout(resolve,260))
     },
-    speak:()=>readOnServer(playback.signal,voceGiuridica(reply.textContent),done,value=>{playing=value}),
+    speak:()=>readOnServer(playback.signal,voceGiuridica(parlato()),done,value=>{playing=value}),
   }
 }
 
@@ -623,6 +629,7 @@ async function ask(raw,spoken,confirmed=false) {
   const request = turn?.signal || signal
   const finishWaiting = portal ? ()=>{} : waitingForAnswer(raw,spoken,request,turn?.onWait)
   reply.textContent = input.value = ''
+  fraseParlata = ''
   transcript.textContent = 'Tu: ' + raw
   citation.textContent = ''
   let pauseVoice = false
@@ -651,6 +658,7 @@ async function ask(raw,spoken,confirmed=false) {
       conversation = result.context || ''
       pauseVoice = result.pause_voice === true
       reply.textContent = result.text
+      fraseParlata = typeof result.voice === 'string' ? result.voice : ''
       citation.textContent = result.source ? 'Fonte: ' + result.source : ''
     }
   } catch {
@@ -667,16 +675,16 @@ async function ask(raw,spoken,confirmed=false) {
   }
   if (!spoken) return stop()
   const finish = ()=>played(!confirmed, pauseVoice)
-  const read = ()=>readOnServer(signal,voceGiuridica(reply.textContent),finish)
+  const read = ()=>readOnServer(signal,voceGiuridica(parlato()),finish)
   if (turn && !pauseVoice) return turn.speak()
   turn?.release()
-  if (serverAudio && (android || reply.textContent.length > 240)) return read()
+  if (serverAudio && (android || parlato().length > 240)) return read()
   const synth = window.speechSynthesis
   const local = synth?.getVoices().find(v=>v.localService && /^it(-|$)/i.test(v.lang))
   if (!local) return read()
   clearTimeout(timer)
-  timer = setTimeout(()=>stop('Lettura interrotta. Riprova.'),Math.max(90000,reply.textContent.length*200))
-  const speech = new SpeechSynthesisUtterance(voceGiuridica(reply.textContent))
+  timer = setTimeout(()=>stop('Lettura interrotta. Riprova.'),Math.max(90000,parlato().length*200))
+  const speech = new SpeechSynthesisUtterance(voceGiuridica(parlato()))
   speech.voice = local
   speech.lang = local.lang
   const cancel = ()=>synth.cancel()

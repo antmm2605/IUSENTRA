@@ -12,6 +12,8 @@ from pct.cronologia_processuale import estremi
 from web.services.agenda_note_sostitutive import written_hearing
 from web import helpers
 from web.services import lex_colloquio_fonti as db
+from web.services.lex_colloquio_ponte import aggiorna_storia, attivo as ponte_attivo
+from web.services.lex_voce_naturale import colloquio_parlato
 
 
 def norm(value):
@@ -268,6 +270,44 @@ def _rettifica_udienza(question, interrupted, retry):
     return None, (prompt, "", {"rettifica_udienza": 1})
 
 
+_OPERAZIONE = "Posso consultare i dati, ma non eseguire operazioni"
+# Materie che il colloquio non tratta e che Lex AI risolve con i suoi strumenti dedicati
+# (calcolatori, tariffe, economia dello studio, ricerca giuridica, redazione).
+_MATERIE_LEX_AI = re.compile(
+    r"\b(?:contributo unificato|marca da bollo|spese di giustizia|compens\w*|parcell\w*|onorar\w*|parametri forensi|"
+    r"preventiv\w*|fattur\w*|incass\w*|pagament\w*|prima nota|timesheet|ore lavorate|calcol\w*|"
+    r"interessi legali|rivalutazion\w*|quanto costa|quanto si paga|giurisprudenz\w*|cassazione|massim\w*|"
+    r"sentenz\w* (?:della|di) cassazione|redig\w*|bozza|modello di|template|statistich\w*|privacy|antiriciclaggio|"
+    r"impostazion\w*|firma digitale|local signer)\b")
+
+
+def _materia_per_lex_ai(question, state):
+    """Materia di Lex AI, oppure seguito di un turno a cui ha già risposto Lex AI («e se il valore fosse…»)."""
+    if not ponte_attivo() or state.get("atto"):
+        return False
+    q = norm(question)
+    if _MATERIE_LEX_AI.search(q):
+        return True
+    if not state.get("via_lex"):
+        return False
+    try:
+        return not topic(q, None) and not rg(question)
+    except Clarify:
+        return True
+
+
+def _domanda_per_lex_ai(exc, question, state, opened):
+    """Argomento fuori dal colloquio od operazione richiesta: risponde il motore completo di Lex AI."""
+    from web.services.lex_colloquio_ponte import chiedi_a_lex
+
+    if not ponte_attivo():
+        return None
+    fuori_tema = exc.repair == "topic" and not state.get("atto")
+    if not fuori_tema and not str(exc).startswith(_OPERAZIONE):
+        return None
+    return chiedi_a_lex(question, state, opened)
+
+
 def dialogue(question, token, opened="", interrupted=""):
     from web.services.lex_dialogo_professionale import colloquio
 
@@ -279,7 +319,9 @@ def dialogue(question, token, opened="", interrupted=""):
         except BadData:
             return {"text": "Il contesto è scaduto. Indica di nuovo il cliente o il fascicolo.", "context": "", "source": ""}
     repair = state.pop("repair", None)
+    storia = state.pop("storia", None) or []
     pause_voice = False
+    lex_ai = None
     try:
         retry = 0 if interrupted else state.pop("rettifica_udienza", 0)
         if interrupted or retry:
@@ -299,6 +341,13 @@ def dialogue(question, token, opened="", interrupted=""):
                 text, source, state = clarification
             else:
                 text, source, state = colloquio("Prossima udienza di questa pratica", {"case": key}, key)
+        elif _materia_per_lex_ai(question, state):
+            from web.services.lex_colloquio_ponte import chiedi_a_lex
+
+            lex_ai = chiedi_a_lex(question, dict(state, storia=storia), opened)
+            text, source = lex_ai[0], lex_ai[2]
+            state = {k: v for k, v in state.items() if k in {"case", "client"}}
+            state["via_lex"] = True
         else:
             text, source, state = colloquio(question, state, opened)
     except db.TooMany:
@@ -307,6 +356,12 @@ def dialogue(question, token, opened="", interrupted=""):
         text, source, state = "Questi dati non sono disponibili con i permessi attuali.", "", {}
     except Clarify as exc:
         text, source = str(exc), ""
+        lex_ai = _domanda_per_lex_ai(exc, question, dict(state, storia=storia), opened)
+        if lex_ai:
+            text, source = lex_ai[0], lex_ai[2]
+            state = {k: v for k, v in state.items() if k in {"case", "client"}}
+            state["via_lex"] = True
+            exc.repair = None
         if exc.repair in {"topic", "unbound_reply", "document"}:
             kind = "document" if state.get("atto") else exc.repair
             last = repair["attempt"] if repair and repair["kind"] == kind else 0
@@ -315,7 +370,11 @@ def dialogue(question, token, opened="", interrupted=""):
             pause_voice = attempt == 3
             if not pause_voice:
                 state["repair"] = {"kind": kind, "attempt": attempt}
-    result = {"text": text, "source": source, "context": signer.dumps(state) if state else ""}
+    voice = lex_ai[1] if lex_ai else colloquio_parlato(text)
+    if ponte_attivo() and not interrupted:
+        state["storia"] = storia
+        aggiorna_storia(state, question, voice)
+    result = {"text": text, "voice": voice, "source": source, "context": signer.dumps(state) if state else ""}
     if pause_voice:
         result["pause_voice"] = True
     return result

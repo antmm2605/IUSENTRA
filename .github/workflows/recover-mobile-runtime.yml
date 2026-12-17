@@ -1,0 +1,61 @@
+name: Recupero cifrato sorgenti mobile
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/recover-mobile-runtime.yml']
+permissions:
+  contents: read
+jobs:
+  recover:
+    if: github.event.before == '9c7db0b83fa7197b1c77f7ef6fdfe85d75d9e827' && github.repository == 'antmm2605/IUSENTRA'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 8
+    steps:
+      - name: Leggi e cifra solo i tre file del container
+        env:
+          SSH_KEY: ${{ secrets.HETZNER_SSH_PRIVATE_KEY }}
+          HOST_KEYS: ${{ secrets.HETZNER_SSH_KNOWN_HOSTS }}
+          SERVER: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
+          ACCOUNT: ${{ vars.HETZNER_USER || 'root' }}
+        run: |
+          set -euo pipefail
+          umask 077
+          cd "$RUNNER_TEMP"
+          trap 'rm -f identity known_hosts recipient.pem' EXIT
+          printf '%s\n' "$SSH_KEY" > identity
+          printf '%s\n' "$HOST_KEYS" > known_hosts
+          unset SSH_KEY HOST_KEYS
+          cat > recipient.pem <<'CERT'
+          -----BEGIN CERTIFICATE-----
+          MIIEKzCCApOgAwIBAgIURLiyjdmT7q3yWbwwPqsi9gMEfJUwDQYJKoZIhvcNAQEL
+          BQAwJTEjMCEGA1UEAwwaSXVzZW50cmEgcmVjb3ZlcnkgMjAyNjEyMTcwHhcNMjYx
+          MjE3MTIzNTA1WhcNMjYxMjIwMTIzNTA1WjAlMSMwIQYDVQQDDBpJdXNlbnRyYSBy
+          ZWNvdmVyeSAyMDI2MTIxNzCCAaIwDQYJKoZIhvcNAQEBBQADggGPADCCAYoCggGB
+          ALY8HxUZn67JOtVog+/C5NjgN7g5YEkw45zvpK9thk3KRhkZ5WHjIhuW1kHvTRUN
+          4G174PnM30mBj1c8//FsUn7/wgwLMjg7Z0EtN6tnnJcmJW/oG2SZMuaCX0UYW3TZ
+          XramG1590MvCGbIdkTAMnEztgyNtYBCIDSioyph0/MOGpD3HSXwLcE1GZiIUqkZl
+          WYD6HA7U16TGVQ0Ada0BvtIvhnNxCRSaaNklHtxoym+uUEIoIMslK/zirhYQWxcG
+          /p6+53NuQmpFLZE1slzaD4E5H4tT/Qw9zmdZaswJT2SsH4YTORmE1CFW+DQKEc0x
+          Tpx1dNyZ5pfWTHpg6Xl6iMiw3/izswovp3V2O5Dvkx7RrozAFflzskTicyqTtxnG
+          XGETRVSXxsCRzLjOkZwHus94YobcK2fPGX/J/vDviNfbHN8QIREZYkvLrlj9DQxL
+          TCNjzv1fT4il5whchL+SX0rkCshJ3Usi0caKdGQbfSL9/ej8JI7x9icq9bhGm9Ro
+          FwIDAQABo1MwUTAdBgNVHQ4EFgQUguEFka5GrVuB3tAPe+UTxnMUFPMwHwYDVR0j
+          BBgwFoAUguEFka5GrVuB3tAPe+UTxnMUFPMwDwYDVR0TAQH/BAUwAwEB/zANBgkq
+          hkiG9w0BAQsFAAOCAYEApx1n+AnCGV4D2VCFpvkHmS2NgEQU0mhMVV6OBi8uM/bE
+          U+p3w+EUbBlVo70y3gWnh3LtuEJ6iK1LuULGLAirsr4P4t1CBR2jh5sLtnzC4pHk
+          KHQ1bSB9nLSf8jE//0YihkVgrGnU2XVz/7pGZJqe6qP2h4YL22O3+gdsH+qQC5UW
+          iDLC06PNR+u+k57Vpu2aPOSIrD+QY5ClRerPDido5+bFxMH2Z7Vo0H99yRIy4usS
+          BIpn4wpvKZDuSF0lo/2B+6YwREsn7fi4IGvgPU13qC9faZiLdVmhMsRW5C3NPU7b
+          n2V32XKvrquEKMsKMjiSiNe7VZRiH6jJcNhqxGAkBr1HBxwOEfjrBzOQrmPhgtBL
+          RPSwztHMnHvq9cm4XRZZPK2yOXQU90G/8DlHk2DSxA8rEFupC4TC5NPzlirwRqkf
+          rb91wyu49v4gflRgU2Ng8TMz5HroyI+03hjSXy2pBqTHcqIppj03X16cPA20QD0Y
+          XQJO4AHY1NlMzGOAMwYe
+          -----END CERTIFICATE-----
+          CERT
+          ssh -i identity -o UserKnownHostsFile="$PWD/known_hosts" -o StrictHostKeyChecking=yes -o BatchMode=yes "$ACCOUNT@$SERVER" 'docker exec -w /app iusentra-app sh -ec "sha256sum gunicorn.conf.py web/blueprints/api_v1_client_portal.py web/services/portal_windows_sync.py >&2; tar -czf - gunicorn.conf.py web/blueprints/api_v1_client_portal.py web/services/portal_windows_sync.py"' | openssl cms -encrypt -binary -aes-256-cbc -outform DER -out mobile.cms recipient.pem
+      - uses: actions/upload-artifact@v7
+        with:
+          name: mobile-runtime-encrypted
+          path: ${{ runner.temp }}/mobile.cms
+          retention-days: 2
+          if-no-files-found: error

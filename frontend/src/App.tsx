@@ -1066,7 +1066,7 @@ function SidebarUser({ bootstrap }: { bootstrap: ShellBootstrap }) {
       {logoutAction ? (
         <form className="iu-sidebar__logout-form" method="post" action={logoutAction}>
           <input type="hidden" name="_csrf_token" value={csrfToken()}/>
-          <button type="submit" aria-label="Esci" title="Esci"><LogOut size={16}/></button>
+          <button type="submit" aria-label="Esci" title="Esci"><LogOut size={16}/><span className="iu-logout-label">Esci</span></button>
         </form>
       ) : null}
     </div>
@@ -1149,6 +1149,7 @@ function Sidebar({ collapsed, mobileOpen, activePath, onToggle, onCloseMobile, b
         <div><strong>IUSENTRA</strong><span>Lo studio legale, in un unico sistema</span></div>
         <button className="iu-sidebar__toggle" type="button" onClick={handleToggle} aria-label={toggleLabel} title={toggleLabel}><ToggleIcon size={18}/></button>
       </div>
+      {mobileOpen && <SidebarUser bootstrap={bootstrap}/>}
       <nav className="iu-sidebar__nav" aria-label="Navigazione principale">
         {(!collapsed || mobileOpen) ? <div className="iu-studio-nav__search">
           <Search size={15} aria-hidden="true" />
@@ -1179,7 +1180,7 @@ function Sidebar({ collapsed, mobileOpen, activePath, onToggle, onCloseMobile, b
           )
         })}
       </nav>
-      <SidebarUser bootstrap={bootstrap}/>
+      {!mobileOpen && <SidebarUser bootstrap={bootstrap}/>}
     </IusAppSidebar>
   )
 }

@@ -81,7 +81,8 @@ def date_parlate(testo: str, rif: date | None = None) -> str:
                                                     else "il " + g)(_data(m, rif)), testo)
     testo = re.sub(_DATA, lambda m: _data(m, rif), testo)
     testo = re.sub(r"\balle (\d{1,2}):(\d{2})\b", lambda m: "alle " + _ora(m[1], m[2]), testo)
-    return testo
+    # A voce si dice «è mercoledì 23 dicembre», non «è il mercoledì 23 dicembre».
+    return re.sub(r"\bil (oggi|domani|ieri|dopodomani|lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)\b", r"\1", testo)
 
 
 def _quando(intervallo: str) -> str:
@@ -93,11 +94,18 @@ def _quando(intervallo: str) -> str:
 
 
 def _quanti(numero: int, singolare: str, plurale: str) -> str:
-    return f"{_QUANTI.get(numero, str(numero))} {singolare if numero == 1 else plurale}"
+    if numero == 1:
+        articolo = "un" if singolare.split()[0] in _MASCHILI else ("un’" if singolare[:1] in "aeiouàèéìòù" else "una")
+        return f"{articolo}{'' if articolo.endswith('’') else ' '}{singolare}"
+    return f"{_QUANTI.get(numero, str(numero))} {plurale}"
+
+
+_MASCHILI = {"appuntamento", "deposito"}
 
 
 # Riformulazioni dei modelli del colloquio (web/services/lex_colloquio_studio.events), già con date parlate.
-_INTERVALLO = r"(oggi|domani|ieri|dopodomani|il [^.:,]+?|da [^.:]+? a [^.:,]+?|fino a [^.:,]+?)"
+_INTERVALLO = (r"(oggi|domani|ieri|dopodomani|il [^.:,]+?|(?:lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica) [^.:,]+?|"
+               r"da [^.:]+? a [^.:,]+?|fino a [^.:,]+?)")
 _VUOTI = [
     (re.compile(r"Non trovo riscontri per questa richiesta\. Udienze in agenda " + _INTERVALLO
                 + r", escluse le trattazioni scritte\."),
@@ -154,6 +162,34 @@ _RITOCCHI = [
 ]
 
 
+_CIFRE = "zero uno due tre quattro cinque sei sette otto nove".split()
+_PREPOSIZIONI = [(re.compile(r"\b(di|da) (Tribunale|TAR|Giudice|Consiglio|Garante)\b"), {"di": "del", "da": "dal"}),
+                 (re.compile(r"\b(di|da) (Corte|Procura|Cancelleria|Segreteria|Commissione|Agenzia)\b"), {"di": "della", "da": "dalla"}),
+                 (re.compile(r"\b(di|da) (Ufficio|Ordine|INPS|INAIL)\b"), {"di": "dell’", "da": "dall’"})]
+
+
+def _telefono(m: re.Match) -> str:
+    cifre = re.sub(r"\D", "", m[0])
+    return " ".join(_CIFRE[int(c)] for c in cifre)
+
+
+def _indirizzo(m: re.Match) -> str:
+    return m[0].replace("@", " chiocciola ").replace(".", " punto ").replace("-", " trattino ").replace("_", " trattino basso ")
+
+
+def dettagli_parlati(testo: str) -> str:
+    """Titoli, preposizioni con gli uffici, telefoni e indirizzi email come si dicono a voce."""
+    testo = re.sub(r"\bdott\.ssa\b", "dottoressa", testo)
+    testo = re.sub(r"\b[dD]ott\.(?=\s)", "dottor", testo)
+    testo = re.sub(r"\bavv\.(?=\s)", "avvocato", testo)
+    testo = re.sub(r"\b[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}\b", _indirizzo, testo)
+    testo = re.sub(r"(?<![\d/.,])(?:\+39\s?)?(?:0\d{1,3}|3\d{2})[\s.-]?\d{3,4}[\s.-]?\d{3,4}(?![\d/]|[.,]\d)", _telefono, testo)
+    for regola, sostituti in _PREPOSIZIONI:
+        testo = regola.sub(lambda m: sostituti[m[1]] + ("" if sostituti[m[1]].endswith("’") else " ") + m[2], testo)
+    testo = re.sub(r"\s+/\s+", " o ", testo)
+    return re.sub(r"\s+-\s+", ", ", testo)
+
+
 def colloquio_parlato(testo: str, rif: date | None = None) -> str:
     """Versione parlata di una risposta del colloquio: stessi fatti, forma da telefonata."""
     parlato = importi_parlati(date_parlate(testo, rif))
@@ -163,9 +199,15 @@ def colloquio_parlato(testo: str, rif: date | None = None) -> str:
             break
     for regola, sostituto in _ELENCHI:
         parlato = regola.sub(sostituto, parlato, count=1)
+    # Un solo impegno: «Domani ha un’udienza… Domani alle 10, …» diventa «…: alle 10, …».
+    parlato = re.sub(r"^(\w+) ha (un’|un |una )([^.]+)\. \1 (alle [^,.]+)", r"\1 ha \2\3: \4", parlato, flags=re.IGNORECASE)
+    # Un solo elemento: «…ha una scadenza aperta. Domenica 20 dicembre, …» diventa «…aperta: domenica 20 dicembre, …».
+    parlato = re.sub(r"^([^.]* ha (?:un|una|un’)[ ’]?[^.]+)\. (?!\1)([^.]+\.)$",
+                     lambda m: f"{m[1]}: {m[2][:1].lower() + m[2][1:]}", parlato)
     for regola, sostituto in _RITOCCHI:
         parlato = regola.sub(sostituto, parlato)
-    return _maiuscole(parlato.strip())
+    parlato = re.sub(r"^(.+?)\. Telefono: ([^.]+?)\. (?:PEC|Email): (\S+?)\.$", r"\1: telefono \2, posta \3.", parlato)
+    return _maiuscole(dettagli_parlati(parlato.strip()))
 
 
 def _maiuscole(testo: str) -> str:
@@ -179,7 +221,7 @@ _SEZIONI_TECNICHE = re.compile(
     r"^\s*(?:#+\s*)?\**\s*(?:quadro verificato|dato certo|ragionamento|qualità della risposta|fonti(?: [a-zà]+)?|"
     r"evidenze(?: [a-zà]+)?|contesto fonte|riferimenti|citazioni|avvertenze|dettaglio tecnico|metadati|"
     r"livello di affidabilit\w*|attendibilit\w*)\b", re.IGNORECASE | re.MULTILINE)
-_INTESTAZIONI = re.compile(r"^\s*(?:#+\s*)?\**\s*(?:sintesi operativa|in sintesi|risposta|sintesi)\s*\**\s*:?\s*$",
+_INTESTAZIONI = re.compile(r"^\s*(?:#+\s*)?\**\s*(?:sintesi operativa|in sintesi|risposta|sintesi|serve una precisazione)\s*\**\s*:?\s*$",
                            re.IGNORECASE | re.MULTILINE)
 
 
@@ -193,6 +235,7 @@ def importi_parlati(testo: str) -> str:
         return f"{interi} euro" + ("" if cent == "00" else f" e {int(cent)} centesimi")
 
     testo = re.sub(r"€\s?(\d{1,3}(?:\.\d{3})*|\d+)(?:,(\d{2}))?", euro, testo)
+    testo = re.sub(r"\beuro\s?(\d{1,3}(?:\.\d{3})*|\d+)(?:,(\d{2}))?", euro, testo)
     return re.sub(r"(\d{1,3}(?:\.\d{3})*|\d+),(\d{2}) euro", lambda m: euro(m), testo)
 
 
@@ -233,7 +276,8 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420) -> s
             troncato = True
             break
         parlato = f"{parlato} {frase}".strip()
-    parlato = _maiuscole(date_parlate(parlato, rif))
+    parlato = re.sub(r"\s*\([^)]*(?:IUSENTRA|tabelle|catalogo|fonte interna)[^)]*\)", "", parlato)
+    parlato = _maiuscole(dettagli_parlati(date_parlate(parlato, rif)))
     if troncato or tecnica:
         parlato += " Il dettaglio completo glielo lascio scritto qui sotto."
     return parlato

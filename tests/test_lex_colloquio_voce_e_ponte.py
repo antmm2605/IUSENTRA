@@ -42,7 +42,7 @@ def test_elenco_udienze_parlato_con_conteggio_e_orari():
 
 
 def test_date_di_altri_anni_e_date_non_valide():
-    assert date_parlate("il 05/01/2027", OGGI) == "il martedì 5 gennaio 2027"
+    assert date_parlate("è il 05/01/2027", OGGI) == "è martedì 5 gennaio 2027"
     assert date_parlate("31/02/2026", OGGI) == "31/02/2026"
 
 
@@ -98,9 +98,9 @@ def test_domanda_fuori_dal_colloquio_passa_a_lex_ai_con_la_cronologia(app, monke
     monkeypatch.setattr(ponte, "_lex", lambda: LexFinto())
     with app.test_request_context():
         g.utente_corrente = type("U", (), {"id": "u1"})()
-        scritto, parlato, fonte = ponte.chiedi_a_lex(
+        scritto, parlato, fonte, conferma = ponte.chiedi_a_lex(
             "il preventivo del cliente Rossi è pronto?", {"storia": [["udienze di oggi?", "Oggi non ha udienze."]]})
-    assert fonte == "Lex AI"
+    assert fonte == "Lex AI" and conferma == ""
     assert scritto == "Sintesi operativa\nSì, il preventivo è pronto."
     assert parlato == "Sì, il preventivo è pronto."
     assert ricevuto["messages"][0] == {"role": "user", "content": "udienze di oggi?"}
@@ -111,7 +111,7 @@ def test_dialogo_usa_lex_ai_solo_per_argomenti_fuori_dal_colloquio(app, monkeypa
     from web.services import lex_colloquio_studio as studio
 
     app.config["LEX_COLLOQUIO_PONTE_LEX_AI"] = True
-    monkeypatch.setattr(ponte, "chiedi_a_lex", lambda q, s, o: ("Scritto.", "Parlato.", "Lex AI"))
+    monkeypatch.setattr(ponte, "chiedi_a_lex", lambda q, s, o: ("Scritto.", "Parlato.", "Lex AI", ""))
     with app.test_request_context():
         assert studio._domanda_per_lex_ai(studio.Clarify("Può precisare?", repair="topic"), "calcola il contributo", {}, "")
         assert studio._domanda_per_lex_ai(studio.Clarify(studio._OPERAZIONE + ". Non ho modificato nulla."),
@@ -155,3 +155,97 @@ def test_cosa_puoi_fare_presenta_anche_le_funzioni_di_lex_ai():
     parlato = colloquio_parlato("Posso consultare le pratiche e i dati a cui ha accesso, controllare agenda e posta "
                                 "elettronica certificata o cercare un articolo nell’archivio normativo. Da dove partiamo?", OGGI)
     assert "contributo unificato" in parlato and parlato.endswith("Da dove partiamo?")
+
+
+def test_un_solo_impegno_senza_ripetere_il_giorno():
+    assert colloquio_parlato("Udienze in agenda il 18/12/2026, escluse le trattazioni scritte: 1. "
+                             "18/12/2026 alle 10:00, RG 1234/2025, Tribunale di Bari.", OGGI) == (
+        "Domani ha un’udienza in agenda, esclusi i procedimenti a trattazione scritta: alle 10, RG 1234/2025, Tribunale di Bari.")
+    assert colloquio_parlato("Appuntamenti in agenda il 17/12/2026: 1. 17/12/2026 alle 17:00, Incontro, Studio.", OGGI) == (
+        "Oggi ha un appuntamento: alle 17, Incontro, Studio.")
+
+
+# ---------------------------------------------------------------- seguiti, operazioni e compensi detti a voce
+def test_importi_con_euro_davanti():
+    from web.services.lex_voce_naturale import importi_parlati
+
+    assert importi_parlati("per la somma di euro 48.300,00 oltre interessi") == "per la somma di 48.300 euro oltre interessi"
+
+
+def test_telefono_email_e_titoli_detti_a_voce():
+    assert colloquio_parlato("Rossi Mario. Telefono: 080 5551234. PEC: mario.rossi@pec.it.", OGGI) == (
+        "Rossi Mario: telefono zero otto zero cinque cinque cinque uno due tre quattro, "
+        "posta mario punto rossi chiocciola pec punto it.")
+    assert colloquio_parlato("Il giudice è la dott.ssa Laura Neri.", OGGI) == "Il giudice è la dottoressa Laura Neri."
+
+
+def test_comando_appuntamento_da_richiesta_parlata(monkeypatch):
+    from web.services import lex_colloquio_operazioni as op
+
+    monkeypatch.setattr(op, "_cliente_unico", lambda persona: "CLI1" if "rossi" in persona.lower() else "")
+    assert op.comando_appuntamento("fissa un appuntamento con Mario Rossi domani alle 16", OGGI) == (
+        "crea un appuntamento “Incontro con Mario Rossi” il 18/12/2026 alle 16:00; cliente CLI1", "")
+    assert op.comando_appuntamento("prenota una riunione con Edilsud lunedì alle 11 e 30", OGGI) == (
+        "crea un appuntamento “Riunione con Edilsud” il 21/12/2026 alle 11:30", "")
+    assert op.comando_appuntamento("fissa un appuntamento con Mario Rossi", OGGI) == ("", "Per quale giorno lo fisso?")
+    assert op.comando_appuntamento("fissa un appuntamento con Mario Rossi domani", OGGI) == ("", "A che ora?")
+    assert op.comando_appuntamento("che appuntamenti ho domani?", OGGI) == ("", "")
+
+
+def test_proposta_di_lex_ai_diventa_domanda_di_conferma():
+    from web.services.lex_colloquio_operazioni import proposta, risposta_conferma
+
+    blocchi = [{"type": "client_card", "title": "Incontro con Mario Rossi", "fields": [
+                   {"label": "Data e ora", "value": "2026-12-18T16:00:00"}, {"label": "Cliente", "value": "Mario Rossi"}]},
+               {"type": "actions", "items": [{"label": "Conferma creazione appuntamento", "requires_confirmation": True,
+                                              "prompt": "Conferma creazione appuntamento abc123"}]}]
+    scritto, parlato, comando = proposta(blocchi)
+    assert comando == "Conferma creazione appuntamento abc123"
+    assert "sì, confermo" in scritto
+    assert parlato.startswith("Ho preparato «Incontro con Mario Rossi», il 18/12/2026 alle 16:00, con Mario Rossi.")
+    assert proposta([{"type": "actions", "items": [{"label": "Apri", "href": "/agenda"}]}]) == ("", "", "")
+    assert risposta_conferma("si confermo") == "si" and risposta_conferma("no lascia stare") == "no"
+    assert risposta_conferma("che udienze ho domani") == ""
+
+
+@pytest.mark.parametrize("domanda, procedimento, valore", [
+    ("quanto mi spetta per una causa da 50.000 euro?", "civile_cognizione_primo_grado", 50000),
+    ("compenso per un decreto ingiuntivo da cinquantamila euro", "civile_monitorio", 50000),
+    ("quanto chiedo per un ricorso al TAR di 20 mila euro", "amministrativo_tar", 20000),
+    ("parcella per un licenziamento di 15.000 euro", "lavoro_licenziamento", 15000),
+])
+def test_compenso_parlato_diventa_comando_del_calcolatore(domanda, procedimento, valore):
+    from web.services.lex_colloquio_operazioni import comando_compensi
+
+    comando, chiarimento = comando_compensi(domanda)
+    assert not chiarimento
+    assert f"procedimento={procedimento}" in comando and comando.endswith(f"valore={valore}")
+
+
+def test_compenso_senza_valore_chiede_il_valore():
+    from web.services.lex_colloquio_operazioni import comando_compensi
+
+    assert comando_compensi("quanto mi spetta per una causa?") == ("", "Qual è il valore della causa?")
+    assert comando_compensi("che udienze ho domani?") == ("", "")
+
+
+def test_risultato_dei_compensi_detto_in_breve():
+    from web.services.lex_colloquio_operazioni import risultato
+
+    scritto, parlato = risultato([{"type": "client_card", "title": "Calcolo dei compensi forensi", "fields": [
+        {"label": "Grado", "value": "Tribunale"}, {"label": "Regola", "value": "Cognizione ordinaria di primo grado"},
+        {"label": "Scaglione", "value": "Da € 26.000 a € 52.000"}, {"label": "Complessità", "value": "Media"},
+        {"label": "Imponibile complessivo", "value": "€ 8.758,40"}, {"label": "Totale fattura teorica", "value": "€ 11.112,66"}]}])
+    assert "Imponibile complessivo: € 8.758,40" in scritto
+    assert parlato.startswith("Secondo i parametri forensi, per cognizione ordinaria di primo grado davanti al Tribunale")
+    assert "il compenso è di € 8.758,40; con CPA e IVA il totale è € 11.112,66. Sono i valori medi" in parlato
+
+
+def test_scelta_della_pec_per_mittente_o_posizione():
+    from web.services.lex_colloquio_seguiti import _scegli_pec
+
+    refs = [["p1", "Tribunale di Trani"], ["p2", "Tribunale di Bari"], ["p3", "Mario Rossi"]]
+    assert _scegli_pec("cosa dice quella del tribunale di trani", refs) == 0
+    assert _scegli_pec("leggimi quella di rossi", refs) == 2
+    assert _scegli_pec("e la seconda", refs) == 1
+    assert _scegli_pec("cosa dice quella del tribunale", refs) is None

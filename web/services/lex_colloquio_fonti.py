@@ -99,6 +99,22 @@ def instant(value):
         return None
 
 
+def pec_ricevuta(key):
+    """Una PEC ricevuta della casella dello studio, in sola lettura (permesso messaggi.leggi)."""
+    if not allowed("messaggi.leggi"):
+        raise PermissionError
+    path = tenant_data_path("EMAIL_CASELLA_DB", "./email/casella.json", require_tenant=True)
+    tenant = getattr(g.get("tenant"), "slug", "") or "single-tenant"
+    with dashboard_mailbox_reader(path, expected_tenant=tenant) as reader:
+        if reader is not None:
+            record = reader.load(update_original=False, message_keys=[key]).get(key)
+        else:
+            record = json.loads(Path(path).read_text(encoding="utf-8")).get(key)
+    if not record or record.get("cartella") != "INBOX" or record.get("origine") in {"INVIATA", "BOZZA"}:
+        return None
+    return record
+
+
 def inbox():
     path = tenant_data_path("EMAIL_CASELLA_DB", "./email/casella.json", require_tenant=True)
     tenant = getattr(g.get("tenant"), "slug", "") or "single-tenant"

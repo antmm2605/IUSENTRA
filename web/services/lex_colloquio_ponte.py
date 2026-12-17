@@ -61,14 +61,27 @@ def _messaggi(storia: list, domanda: str) -> list[dict[str, str]]:
 
 def leggi_risposta(corpo: str) -> str:
     """Testo finale di una risposta della chat di Lex (flusso SSE o JSON)."""
+    return leggi_risposta_completa(corpo)[0]
+
+
+def _blocchi(payload) -> list:
+    unificata = payload.get("lex_unified_chat") if isinstance(payload, dict) else None
+    blocchi = unificata.get("renderer_blocks") if isinstance(unificata, dict) else None
+    return blocchi if isinstance(blocchi, list) else []
+
+
+def leggi_risposta_completa(corpo: str) -> tuple[str, list]:
+    """(testo finale, blocchi strutturati della risposta: schede e azioni da confermare)."""
     corpo = corpo or ""
     if "data:" not in corpo:
         try:
             dati = json.loads(corpo)
         except ValueError:
-            return ""
-        return str(dati.get("answer") or dati.get("risposta") or "") if isinstance(dati, dict) else ""
-    testo, finale = "", ""
+            return "", []
+        if not isinstance(dati, dict):
+            return "", []
+        return str(dati.get("answer") or dati.get("risposta") or ""), _blocchi(dati)
+    testo, finale, blocchi = "", "", []
     for riga in corpo.splitlines():
         if not riga.startswith("data: "):
             continue
@@ -85,13 +98,14 @@ def leggi_risposta(corpo: str) -> str:
             testo += str(dato["token"])
         elif isinstance(dato.get("payload"), dict) and dato["payload"].get("answer"):
             finale = str(dato["payload"]["answer"])
+            blocchi = _blocchi(dato["payload"]) or blocchi
         elif dato.get("errore"):
             finale = finale or "Non sono riuscito a completare la richiesta: " + str(dato["errore"])
-    return finale or testo
+    return finale or testo, blocchi
 
 
-def chiedi_a_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tuple[str, str, str]:
-    """Pone la domanda a Lex AI. Restituisce (testo scritto, testo parlato, fonte)."""
+def chiedi_a_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tuple[str, str, str, str]:
+    """Pone la domanda a Lex AI. Restituisce (testo scritto, testo parlato, fonte, comando di conferma in attesa)."""
     from lex.limite_tempo import con_limite, limita_cronologia_chat
 
     utente, studio = g.get("utente_corrente"), g.get("studio_corrente")
@@ -106,13 +120,32 @@ def chiedi_a_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tuple
         "page_section": "colloquio vocale",
     })
     chiave = str(getattr(utente, "id", "") or "colloquio")
-    risposta = con_limite(lambda: _lex().chat(user=utente, studio=studio, data=dati), chiave=chiave, dati=dati)
+    try:
+        risposta = con_limite(lambda: _lex().chat(user=utente, studio=studio, data=dati), chiave=chiave, dati=dati)
+    except Exception as exc:  # guardie di Lex, permessi o motore non disponibile: mai un errore tecnico a voce
+        current_app.logger.warning("Ponte del colloquio verso Lex AI non riuscito (%s)", type(exc).__name__)
+        testo = ("Su questo non riesco a darle adesso una risposta verificata. "
+                 "Può riformularla o aprire Lex AI per vedere i dettagli?")
+        return testo, testo, "Lex AI", ""
     corpo = risposta.get_data(as_text=True) if hasattr(risposta, "get_data") else str(risposta or "")
-    grezzo = leggi_risposta(corpo).strip()
+    grezzo, blocchi = leggi_risposta_completa(corpo)
+    grezzo = grezzo.strip()
     if not grezzo:
-        return ("Non sono riuscito a ottenere una risposta. Può riformulare la domanda?",
-                "Non sono riuscito a ottenere una risposta. Può riformulare la domanda?", "")
+        testo = "Non sono riuscito a ottenere una risposta. Può riformulare la domanda?"
+        return testo, testo, "", ""
+    from web.services.lex_colloquio_operazioni import proposta
+
+    scritto_proposta, parlato_proposta, conferma = proposta(blocchi)
+    if conferma:
+        return scritto_proposta, lex_parlato(parlato_proposta), "Lex AI", conferma
     scritto = testo_pulito(grezzo)
+    from web.services.lex_colloquio_operazioni import risultato
+
+    scritto_risultato, parlato_risultato = risultato(blocchi)
+    if scritto_risultato:
+        scritto = f"{scritto} {scritto_risultato}".strip()
+        if parlato_risultato:
+            return scritto, lex_parlato(parlato_risultato, massimo=600), "Lex AI", ""
     if len(scritto) > RISPOSTA_SCRITTA_MASSIMA:
         scritto = scritto[:RISPOSTA_SCRITTA_MASSIMA].rsplit(" ", 1)[0] + "… (risposta completa in Lex AI)"
-    return scritto, lex_parlato(grezzo), "Lex AI"
+    return scritto, lex_parlato(grezzo), "Lex AI", ""

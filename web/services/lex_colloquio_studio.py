@@ -14,6 +14,7 @@ from web import helpers
 from web.services import lex_colloquio_fonti as db
 from web.services.lex_colloquio_ponte import aggiorna_storia, attivo as ponte_attivo
 from web.services.lex_voce_naturale import colloquio_parlato
+from web.services.lex_colloquio_seguiti import seguito
 
 
 def norm(value):
@@ -152,12 +153,13 @@ def topic(q, previous):
         return "fascicoli"
     if re.search(r"\b(client\w*|assistit\w*|anagrafica)\b", q):
         return "clienti"
-    if previous and re.search(r"\b(domani|oggi|settimana|prossima|ieri|dove|che ora|quando|non lette|mittente|da chi|quante|orario)\b", q):
+    if previous and re.search(r"\b(domani|dopodomani|oggi|stamattina|stasera|settimana|prossima|ieri|lunedi|martedi|mercoledi|"
+                              r"giovedi|venerdi|sabato|domenica|intendevo|dove|che ora|quando|non lette|mittente|da chi|quante|orario)\b", q):
         return previous
     return ""
 
 
-IGNORED = set("""analizza analisi esamina inquadramento quadro termine termini depositare previsti previste fissati fissate scadono dobbiamo sostituiscono scritte note sostitutive trattazione cartolare sostituzione assistiamo collegata collegati registrato registrata risulta assegnato assegnata risulta indicato indicata notizia darmi suo suoi sua sue trovi aggiornare chi qual sai dici dai puoi potresti dirmi raccontami quante ricevuto arrivato ricevuta
+IGNORED = set("""contro versus confronti nei analizza analisi esamina inquadramento quadro termine termini depositare previsti previste fissati fissate scadono dobbiamo sostituiscono scritte note sostitutive trattazione cartolare sostituzione assistiamo collegata collegati registrato registrata risulta assegnato assegnata risulta indicato indicata notizia darmi suo suoi sua sue trovi aggiornare chi qual sai dici dai puoi potresti dirmi raccontami quante ricevuto arrivato ricevuta
 ci oggi orario ora ore dove fissata sara prossimamente novita mittente posta elettronica certificata messaggi certificati
 magistrato oggetto generalita collegati collegato relative relativi scadute aperte da leggere dopodomani scorsa successiva
 lunedi martedi mercoledi giovedi venerdi sabato domenica gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre
@@ -274,11 +276,114 @@ _OPERAZIONE = "Posso consultare i dati, ma non eseguire operazioni"
 # Materie che il colloquio non tratta e che Lex AI risolve con i suoi strumenti dedicati
 # (calcolatori, tariffe, economia dello studio, ricerca giuridica, redazione).
 _MATERIE_LEX_AI = re.compile(
-    r"\b(?:contributo unificato|marca da bollo|spese di giustizia|compens\w*|parcell\w*|onorar\w*|parametri forensi|"
+    r"\b(?:quanto (?:mi|ci|gli|le) spetta|quanto (?:posso|possiamo|devo) chiedere|quanto (?:chiedo|prendo|fatturo)|"
+    r"costo della (?:causa|difesa)|contributo unificato|marca da bollo|spese di giustizia|compens\w*|parcell\w*|onorar\w*|parametri forensi|"
     r"preventiv\w*|fattur\w*|incass\w*|pagament\w*|prima nota|timesheet|ore lavorate|calcol\w*|"
     r"interessi legali|rivalutazion\w*|quanto costa|quanto si paga|giurisprudenz\w*|cassazione|massim\w*|"
     r"sentenz\w* (?:della|di) cassazione|redig\w*|bozza|modello di|template|statistich\w*|privacy|antiriciclaggio|"
     r"impostazion\w*|firma digitale|local signer)\b")
+
+
+_CORTESIA = re.compile(r"(?:(?:grazie|ok|va bene|perfetto|ciao|buongiorno|buonasera|arrivederci|a dopo|a domani|a presto|lex|"
+                       r"mille|tante|molte|gentilissimo|gentile|ottimo|benissimo|d accordo|buona serata|buona giornata|"
+                       r"buon lavoro|avvocato)\s*)+")
+
+
+# Richieste di operazione dette a voce («fissami», «mettimi in agenda»): le esegue solo Lex AI, con le sue conferme.
+_OPERAZIONI_LEX_AI = re.compile(
+    r"^(?:(?:ok|allora|senti|lex|per favore|puoi|potresti|mi)\s+)*(?:crea|fissa\w*|prenota\w*|sposta\w*|rinvia\w*|"
+    r"annulla\w*|modifica\w*|elimina\w*|cancella\w*|invia\w*|manda\w*|registra(?:mi|re)?|segna(?:mi|re)?|aggiungi\w*|"
+    r"inserisci\w*|metti(?:mi)?|programma(?:mi)?|ricordami|deposita\w*|scrivi\w*|prepara\w*|redigi|completa\w*|"
+    r"archivia\w*)\b")
+_DESINENZE_VOCALI = re.compile(r"\b(fissa|prenota|sposta|crea|registra|segna|aggiungi|inserisci|metti|programma|prepara|scrivi|"
+                               r"manda|invia)(?:mi|ci|melo|mela|gli|le)\b")
+
+
+_CONGEDO_FINALE = re.compile(r".*\b(?:a dopo|a domani|a presto|ciao|arrivederci|buona serata|buona giornata|buon lavoro)$")
+
+
+def _cortesia(question):
+    """Ringraziamenti e saluti finali: una risposta da persona, mai una ricerca."""
+    if not ponte_attivo():
+        return None
+    q = norm(question)
+    if not _CORTESIA.fullmatch(q) or q in {"lex", "ok"}:
+        return None
+    if _CONGEDO_FINALE.fullmatch(q):
+        return ("A domani, avvocato." if "domani" in q else "A dopo, avvocato. Buon lavoro."), "", {}
+    if "grazie" in q:
+        return "È un piacere, avvocato. Sono qui se serve altro.", "", {}
+    if re.fullmatch(r"(?:(?:buongiorno|buonasera|ciao|lex)\s*)+", q):
+        return None
+    return "Bene. Mi dica pure.", "", {}
+
+
+def _stato_dopo_lex_ai(state, lex_ai):
+    after = {k: v for k, v in state.items() if k in {"case", "client", "ultimo_compenso"}}
+    after["via_lex"] = True
+    if lex_ai[3]:
+        after["conferma_lex"] = lex_ai[3]
+    return after
+
+
+def _turno_operazione(question, state, storia, opened):
+    """Conferma a voce di un'operazione proposta da Lex AI, oppure nuova richiesta di operazione.
+
+    Restituisce (testo, fonte, stato, risposta di Lex AI) o None se il turno non riguarda un'operazione.
+    """
+    from web.services.lex_colloquio_operazioni import comando_appuntamento, esito_parlato, risposta_conferma
+    from web.services.lex_colloquio_ponte import chiedi_a_lex
+
+    if not ponte_attivo():
+        return None
+    q = norm(question)
+    in_attesa = state.pop("conferma_lex", "")
+    if in_attesa:
+        scelta = risposta_conferma(q)
+        if scelta == "no":
+            return "Va bene, non ho fatto nulla.", "", {}, None
+        if scelta == "si":
+            esito = chiedi_a_lex(in_attesa, dict(state, storia=storia), opened)
+            parlato = esito_parlato(esito[0])
+            return esito[0], esito[2], _stato_dopo_lex_ai(state, esito), (esito[0], parlato, esito[2], esito[3])
+    sospesa = state.pop("operazione", "")
+    richiesta = f"{sospesa} {question}" if sospesa else question
+    if not (_OPERAZIONI_LEX_AI.search(q) or sospesa):
+        return None
+    comando, chiarimento = comando_appuntamento(operazione_per_lex_ai(richiesta), datetime.now(db.ROME).date())
+    if chiarimento:
+        return chiarimento, "", {"operazione": richiesta[:240]}, None
+    esito = chiedi_a_lex(comando or operazione_per_lex_ai(richiesta), dict(state, storia=storia), opened)
+    return esito[0], esito[2], _stato_dopo_lex_ai(state, esito), esito
+
+
+def _turno_compensi(question, state, storia, opened):
+    """Compenso dell'avvocato chiesto a voce: calcolatore nativo dei compensi (D.M. 55/2014) tramite Lex AI."""
+    from web.services.lex_colloquio_operazioni import comando_compensi
+    from web.services.lex_colloquio_ponte import chiedi_a_lex
+
+    if not ponte_attivo():
+        return None
+    sospesa = state.pop("compensi", "")
+    seguito_calcolo = state.get("via_compensi") and re.search(r"\d|mila|milion|decreto|appello|tar|lavoro|penale|"
+                                                              r"precetto|giudice di pace|cassazione|complessita", norm(question))
+    richiesta = f"{sospesa} {question}" if sospesa else (f"compenso {question}" if seguito_calcolo else question)
+    comando, chiarimento = comando_compensi(richiesta)
+    ultimo = state.get("ultimo_compenso", "")
+    complessita = re.search(r"\bcomplessita (molto alta|alta|media|bassa)\b", norm(question))
+    if ultimo and complessita and not re.search(r"\d|mila|milion", norm(question)):
+        comando, chiarimento = re.sub(r"; complessità=[^;]+", "", ultimo) + f"; complessità={complessita[1]}", ""
+    if not (comando or chiarimento):
+        return None
+    if chiarimento:
+        return chiarimento, "", {"compensi": question[:240]}, None
+    esito = chiedi_a_lex(comando, dict(state, storia=storia), opened)
+    return esito[0], esito[2], dict(_stato_dopo_lex_ai(state, esito), via_compensi=True, ultimo_compenso=comando), esito
+
+
+def operazione_per_lex_ai(question):
+    """«fissami un appuntamento…» → «fissa un appuntamento…», la forma che i comandi di Lex AI riconoscono."""
+    return _DESINENZE_VOCALI.sub(r"\1", question.strip())
 
 
 def _materia_per_lex_ai(question, state):
@@ -286,6 +391,8 @@ def _materia_per_lex_ai(question, state):
     if not ponte_attivo() or state.get("atto"):
         return False
     q = norm(question)
+    if _CORTESIA.fullmatch(q):
+        return False
     if _MATERIE_LEX_AI.search(q):
         return True
     if not state.get("via_lex"):
@@ -326,7 +433,13 @@ def dialogue(question, token, opened="", interrupted=""):
         retry = 0 if interrupted else state.pop("rettifica_udienza", 0)
         if interrupted or retry:
             opened, state = "", {}
-        if retry and norm(question) in {"si", "esatto", "si grazie", "quella", "proprio quella", "confermo"}:
+        operazione = _turno_operazione(question, state, storia, opened)
+        cortesia = _cortesia(question) if not operazione else None
+        if cortesia:
+            text, source, state = cortesia
+        elif operazione:
+            text, source, state, lex_ai = operazione
+        elif retry and norm(question) in {"si", "esatto", "si grazie", "quella", "proprio quella", "confermo"}:
             text, source = "Per trovare l’udienza mi servono ancora il numero di ruolo e l’anno.", ""
             if retry == 1:
                 state = {"rettifica_udienza": 2}
@@ -341,13 +454,16 @@ def dialogue(question, token, opened="", interrupted=""):
                 text, source, state = clarification
             else:
                 text, source, state = colloquio("Prossima udienza di questa pratica", {"case": key}, key)
+        elif ponte_attivo() and (risposta_seguito := seguito(question, state)) is not None:
+            text, source, state = risposta_seguito
+        elif (compensi := _turno_compensi(question, state, storia, opened)) is not None:
+            text, source, state, lex_ai = compensi
         elif _materia_per_lex_ai(question, state):
             from web.services.lex_colloquio_ponte import chiedi_a_lex
 
             lex_ai = chiedi_a_lex(question, dict(state, storia=storia), opened)
             text, source = lex_ai[0], lex_ai[2]
-            state = {k: v for k, v in state.items() if k in {"case", "client"}}
-            state["via_lex"] = True
+            state = _stato_dopo_lex_ai(state, lex_ai)
         else:
             text, source, state = colloquio(question, state, opened)
     except db.TooMany:
@@ -359,8 +475,7 @@ def dialogue(question, token, opened="", interrupted=""):
         lex_ai = _domanda_per_lex_ai(exc, question, dict(state, storia=storia), opened)
         if lex_ai:
             text, source = lex_ai[0], lex_ai[2]
-            state = {k: v for k, v in state.items() if k in {"case", "client"}}
-            state["via_lex"] = True
+            state = _stato_dopo_lex_ai(state, lex_ai)
             exc.repair = None
         if exc.repair in {"topic", "unbound_reply", "document"}:
             kind = "document" if state.get("atto") else exc.repair
@@ -575,7 +690,8 @@ def events(kind, q, question, state, now, offset, case, client):
                 prefix += (f"Il {moment:%d/%m/%Y} risultano in Agenda trattazioni scritte "
                            f"in sostituzione dell’udienza{': ' + refs if refs else ''}. Orario di deposito non verificato. "
                            "Verifica i provvedimenti prima di organizzare la comparizione. ")
-        if slots and kind == "udienze" and not written_only and re.search(r"\b(prossima|prima)\b", q):
+        if slots and kind == "udienze" and not written_only and re.search(r"\b(prossima|prima)\b", q) \
+                and not re.search(r"\b(?:prossima settimana|settimana prossima)\b", q):
             return hearing_slot(slots, offset, prefix, state, question)
         if slots and kind == "udienze":
             state["hearing_refs"] = [row[2] for row in slots[offset:offset+3]]
@@ -586,7 +702,7 @@ def events(kind, q, question, state, now, offset, case, client):
     else:
         source = "PEC ricevute"
         rows, partial = db.inbox()
-        unread = "non lett" in q or "da leggere" in q
+        unread = bool(re.search(r"non lett|da leggere|ancora (?:da )?leggere|devo (?:ancora )?leggere|non ho (?:ancora )?letto|da aprire", q))
         title = ("PEC non lette" if unread else "PEC ricevute") + (" " + interval if start != date.min else "") + ", dalla più recente"
         if partial:
             warning = " Verifica limitata alle ultime 100 PEC indicizzate con data disponibile."
@@ -597,6 +713,7 @@ def events(kind, q, question, state, now, offset, case, client):
             title += " dal domicilio PEC registrato"
         if case:
             deposits = {d.id for d in case.depositi_pct if d.id}
+        pec_refs = []
         for received, row in rows:
             if not start <= received.date() <= end or (unread and row.get("stato") != "NON_LETTA"):
                 continue
@@ -609,6 +726,7 @@ def events(kind, q, question, state, now, offset, case, client):
                     continue
                 link = "Possibile corrispondenza per RG. "
             sender = short(row.get("mittente_nome") or row.get("mittente"), 80) or "mittente non indicato"
+            pec_refs.append([str(row.get("id") or ""), sender])
             items.append(f"{link}{received:%d/%m/%Y alle %H:%M}, da {sender}. Oggetto: {short(subject) or 'assente'}")
     if not items and kind == "udienze" and notes:
         return prefix + f"Non trovo altre udienze {interval}.", source, state
@@ -619,10 +737,22 @@ def events(kind, q, question, state, now, offset, case, client):
         items.reverse()
     page = items[offset:offset+size]
     more = offset + size < len(items)
+    # Contesto minimo per i seguiti («cosa dice quella del tribunale?», «a che ora è?»): lex_colloquio_seguiti.
+    if kind == "pec":
+        state["pec_refs"] = pec_refs[offset:offset+size]
+    elif kind == "udienze" and len(slots) == 1 and len(page) == 1:
+        state["udienza"] = udienza_in_focus(slots[0][3])
     if more:
         state.update(more=question, offset=offset+size)
     return (prefix + title + f": {len(items)}. " + ". ".join(page) + "." + warning
             + (" Di’ “continua” per proseguire." if more else "")), source, state
+
+def udienza_in_focus(event):
+    """Dati essenziali dell'udienza appena citata, firmati nel contesto del colloquio."""
+    return {"quando": event.data_ora_dt.strftime("%d/%m/%Y alle %H:%M"), "luogo": short(getattr(event, "luogo", ""), 90),
+            "ufficio": short(getattr(event, "tribunale", ""), 75), "rg": rg(getattr(event, "procedimento", "")) or "",
+            "case": str(getattr(event, "id_fascicolo", "") or "")}
+
 
 def _hearing_key(event):
     """Nel contesto firmato solo il giorno e un'impronta, mai il testo delle note."""

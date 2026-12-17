@@ -1,3 +1,13 @@
+## 2.493.0 — Colloquio con Lex: conversazione da telefonata, PEC, operazioni confermate a voce e compensi
+
+- Seguiti naturali (`lex_colloquio_seguiti`): dopo un’udienza «a che ora?», «chi è il giudice?», «il cliente come lo chiamo?»; dopo le PEC «cosa dice quella del tribunale di Trani?» (oggetto, testo e allegati, senza segnarla come letta); «la conclusionale è perentoria?».
+- PEC: riconosce «quante PEC devo ancora leggere?»; «la prossima settimana» non è più scambiata per «la prossima udienza»; «no, intendevo dopodomani» e i giorni della settimana restano sull’argomento; «Edilsud contro il Comune» trova la pratica.
+- Operazioni a voce (`lex_colloquio_operazioni`): «fissami un appuntamento con Mario Rossi domani alle 16» diventa il comando governato di Lex AI; Lex riepiloga e chiede «Confermo?», e la conferma monouso parte solo dopo un «sì» esplicito; chiede giorno e ora se mancano.
+- Compensi a voce: calcolatore nativo D.M. 55/2014 con procedimento e valore riconosciuti dalla frase e ricalcolo per complessità.
+- Voce: «un’udienza», «è mercoledì 23 dicembre», un solo impegno senza ripetere il giorno, «dal Tribunale di Bari», «dottoressa», telefoni cifra per cifra, indirizzi PEC leggibili, importi «euro 48.300,00»; congedi e ringraziamenti da persona.
+- Ponte: un rifiuto delle guardie di Lex AI diventa una frase cortese, mai un errore tecnico.
+- Documentazione: `docs/LEX_COLLOQUIO_VOCALE.md`.
+
 ## 2.492.0 — Colloquio vocale con Lex: conversazione naturale e accesso a tutto il gestionale
 
 - Voce naturale (`web/services/lex_voce_naturale.py`): accanto alla risposta scritta, precisa, il colloquio restituisce la versione parlata (`voice`) con «oggi», «domani», «giovedì 24 dicembre», orari e importi detti a voce e frasi da telefonata («Oggi non ha udienze in agenda, esclusi i procedimenti a trattazione scritta»).

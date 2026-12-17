@@ -469,3 +469,10 @@ def public_signing_receipt():
 @_studio_auth_required
 def studio_document_review(document_id: str):
     return _json(studio_review_document(document_id, _json_body()))
+
+
+@api_v1_client_portal.route("/studio/windows", methods=["GET", "POST"])
+@_studio_auth_required
+def studio_windows():
+    from web.services.portal_windows_sync import sync_selection
+    return _json(sync_selection(None if request.method == "GET" else _json_body()))

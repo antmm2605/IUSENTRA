@@ -8,6 +8,8 @@ import { useEffect } from 'react'
  */
 export const EVENTO_LEX_WIDGET_MONTATO = 'iusentra:lex-widget-montato'
 
+type FinestraConLex = Window & { pctAI?: { init?: () => void } }
+
 const URL_ASSISTENTE = {
   chat: '/api/assistente/chat',
   stato: '/api/assistente/stato',
@@ -24,7 +26,10 @@ function modalitaAi(): 'local' | 'remote' {
 export function LexWidget({ versione = '' }: { versione?: string }) {
   const icona = `/static/img/lex-mark.png?v=${encodeURIComponent(versione)}`
   useEffect(() => {
-    // Il controllore si avvia al DOMContentLoaded; se il widget arriva dopo, lo avvia questo evento.
+    // Il controllore può essere già caricato quando React monta il widget. L'avvio diretto
+    // evita di dipendere dall'ordine fra useEffect e il listener dell'evento, che può variare
+    // fra la shell React e le pagine classiche. init() è idempotente.
+    ;(window as FinestraConLex).pctAI?.init?.()
     window.dispatchEvent(new CustomEvent(EVENTO_LEX_WIDGET_MONTATO))
   }, [])
   return (
@@ -148,3 +153,4 @@ export function LexWidget({ versione = '' }: { versione?: string }) {
 }
 
 export default LexWidget
+

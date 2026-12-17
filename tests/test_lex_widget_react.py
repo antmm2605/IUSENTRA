@@ -40,7 +40,9 @@ def test_shell_react_monta_il_widget_e_il_controllore_si_avvia_anche_dopo_il_car
     assert "import('./components/lex/LexWidget')" in entry
     assert "window.addEventListener('iusentra:lex-widget-montato', init);" in controllore
     assert "if (avviato) return;" in controllore
-    assert "iusentra:lex-widget-montato" in COMPONENTE.read_text(encoding="utf-8")
+    componente = COMPONENTE.read_text(encoding="utf-8")
+    assert "iusentra:lex-widget-montato" in componente
+    assert ".pctAI?.init?.()" in componente
 
 
 def test_shell_react_senza_widget_nelle_viste_incorporate_e_senza_utente(tmp_path):
@@ -67,3 +69,4 @@ def test_finestra_di_lex_senza_diciture_tecniche_e_mai_offline_senza_modello():
     for testo in ("Web libero", "Lex Operativo", "Motore AI non disponibile", "updateBadge(false, 'Offline')"):
         assert testo not in controllore
     assert "motore delle fonti certe" in controllore
+

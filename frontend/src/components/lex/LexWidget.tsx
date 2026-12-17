@@ -148,4 +148,3 @@ export function LexWidget({ versione = '' }: { versione?: string }) {
 }
 
 export default LexWidget
-

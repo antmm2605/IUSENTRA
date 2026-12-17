@@ -1,0 +1,1 @@
+import{WizardProStepPage as e}from"./WizardProStepPage-CN3a6VwU.js";import{en as t}from"./lettura-fascicolo-BImvSqdu.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as WizardProCompletePage,r as default};

@@ -1,3 +1,10 @@
+## 2.491.0 — Esci su mobile e chiamata con Lex
+
+- Esci funziona anche su mobile: il token di sicurezza si legge al momento del tocco e un token scaduto non blocca più l'uscita (resta il controllo d'origine). Nel menu mobile profilo ed Esci stanno subito sotto il marchio.
+- Nuova chiamata con Lex: icona telefono nella top bar (desktop e mobile). Su telefono si apre una schermata di chiamata a schermo intero con durata, muto, interrompi, testo e riaggancia; su desktop un pannello.
+- Dialogo a turni con il vero motore di Lex e la cronologia: Lex saluta, risponde a voce frase per frase, legge solo la parte discorsiva (dettagli e fonti restano scritti), riapre il microfono da solo e chiude quando saluti.
+- Sostituisce nella shell dello studio il vecchio «Parla con Lex · riepilogo», che leggeva solo il riepilogo.
+
 ## 2.490.42 — Crescita degli archivi e copie di sicurezza
 
 - Riconosce il pilota vocale verificato durante la manutenzione delle cache Docker e conserva contenitori, immagini e volumi.

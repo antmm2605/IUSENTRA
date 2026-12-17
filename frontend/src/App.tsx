@@ -77,6 +77,7 @@ import { FloatingLex } from './components/FloatingLex'
 import { IusAppSidebar, IusentraRoutePresetFrame } from './components/iusentra'
 import { NotiziarioPanel } from './components/NotiziarioPanel'
 import { TopBar } from './components/layout/TopBar'
+import { LexColloquioSheet } from './features/lex/LexColloquioSheet'
 import { sanitizeDisplayText } from './displayText'
 import { appV2FeatureFlagForPath, isFeatureFlagEnabledSync, type FeatureFlagKey } from './lib/featureFlags'
 import { findStudioModule, isStudioModuleRoute } from './studioModuleData'
@@ -1064,9 +1065,15 @@ function SidebarUser({ bootstrap }: { bootstrap: ShellBootstrap }) {
       </div>
       {bootstrap.actions.profile ? <a href={bootstrap.actions.profile} aria-label="Profilo" title="Profilo"><UserRound size={16}/></a> : null}
       {logoutAction ? (
-        <form className="iu-sidebar__logout-form" method="post" action={logoutAction}>
-          <input type="hidden" name="_csrf_token" value={csrfToken()}/>
-          <button type="submit" aria-label="Esci" title="Esci"><LogOut size={16}/></button>
+        <form className="iu-sidebar__logout-form" method="post" action={logoutAction} onSubmit={event => {
+          // Token letto al momento del tocco: su mobile la shell può essere ripristinata dalla cache
+          // con un token vecchio, e il valore fissato al primo render faceva fallire il logout.
+          const campo = event.currentTarget.elements.namedItem('_csrf_token') as HTMLInputElement | null
+          if (campo) campo.value = csrfToken()
+          document.body.classList.remove('iu-mobile-menu-open')
+        }}>
+          <input type="hidden" name="_csrf_token" defaultValue={csrfToken()}/>
+          <button type="submit" className="iu-sidebar__logout" aria-label="Esci" title="Esci"><LogOut size={16}/></button>
         </form>
       ) : null}
     </div>
@@ -1627,6 +1634,7 @@ function AppStudio() {
         </nav>:null}
         <OperationalRefreshBridge/><OperationalLiveSync enabled={Boolean(shellBootstrap.user) && !embeddedViewer} sessionKey={`${shellBootstrap.tenant?.slug || ''}:${shellBootstrap.user?.username || ''}`}/><ManagedWindowDock/><SourceWorkWindows sessionKey={`${shellBootstrap.tenant?.slug || ''}:${shellBootstrap.user?.username || ''}`}/><ContextWorkWindows embedded={embeddedViewer}/><ExistingWorkWindows/>
         {!embeddedViewer&&needsShellLexContext ? <FloatingLex {...lexConfig} /> : null}
+        {!embeddedViewer ? <LexColloquioSheet/> : null}
       </div>
     </AppErrorBoundary>
   )

@@ -1,4 +1,6 @@
 import { beginActivity } from '../../ui/activity'
+import { Phone } from 'lucide-react'
+import { apriColloquioLex } from '../../features/lex/LexColloquioSheet'
 import { Bell, CalendarClock, Clock3, FolderClock, Headphones, PanelLeftOpen, Plus, Settings2, TriangleAlert } from 'lucide-react'
 import { Suspense, lazy, useEffect, useMemo, useRef, useState } from 'react'
 import { TopBarCreateMenu } from './TopBarCreateMenu'
@@ -184,6 +186,9 @@ export function TopBar({
       ) : (
         <div className="iu-voice-assistant__fallback" aria-hidden="true" />
       )}
+      <button className="iu-icon iu-topbar-voce" type="button" onClick={apriColloquioLex} aria-label="Parla con Lex" title="Parla con Lex">
+        <Phone size={18} />
+      </button>
       {supportEnabled ? (
         <div className="iu-support-request-wrap">
           <button

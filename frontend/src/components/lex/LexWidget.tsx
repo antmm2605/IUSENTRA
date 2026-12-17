@@ -24,6 +24,7 @@ function modalitaAi(): 'local' | 'remote' {
 export function LexWidget({ versione = '' }: { versione?: string }) {
   const icona = `/static/img/lex-mark.png?v=${encodeURIComponent(versione)}`
   useEffect(() => {
+    // Il controllore si avvia al DOMContentLoaded; se il widget arriva dopo, lo avvia questo evento.
     window.dispatchEvent(new CustomEvent(EVENTO_LEX_WIDGET_MONTATO))
   }, [])
   return (

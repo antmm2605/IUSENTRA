@@ -3390,26 +3390,3 @@ span.iu-campo-data.iu-campo-data span.iu-campo-data__errore {
     display: none;
   }
 }
-
-.iu-logout-label{display:none}
-@media(max-width:820px){
-  .iu-shell .iu-sidebar.iu-sidebar--mobile-open{
-    height:100dvh;
-    padding-top:max(12px,env(safe-area-inset-top));
-    padding-bottom:max(12px,env(safe-area-inset-bottom));
-  }
-  .iu-sidebar.iu-sidebar--mobile-open .iu-sidebar__user{
-    flex:none;
-    margin:0 0 10px;
-    padding-top:8px;
-  }
-  .iu-sidebar.iu-sidebar--mobile-open .iu-sidebar__user button{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    gap:6px;
-    width:76px;
-    touch-action:manipulation;
-  }
-  .iu-sidebar--mobile-open .iu-logout-label{display:inline}
-}

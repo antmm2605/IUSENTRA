@@ -1,3 +1,8 @@
+## 2.491.1 — Ripristino del colloquio vocale di Lex
+
+- L'icona telefono della top bar apre il colloquio vocale originale di Lex (motore /api/dashboard/lex-colloquio, sintesi vocale propria, pronuncia giuridica, interruzioni e contesto tra i turni), ripristinato nella shell dello studio dopo la sostituzione della 2.491.0.
+- Senza il pulsante flottante «Parla con Lex · riepilogo»; sul telefono il colloquio si apre a schermo intero come una chiamata.
+
 ## 2.491.0 — Esci su mobile e chiamata con Lex
 
 - Esci funziona anche su mobile: il token di sicurezza si legge al momento del tocco e un token scaduto non blocca più l'uscita (resta il controllo d'origine). Nel menu mobile profilo ed Esci stanno subito sotto il marchio.

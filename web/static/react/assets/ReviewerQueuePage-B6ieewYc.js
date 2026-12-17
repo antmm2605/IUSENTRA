@@ -1,0 +1,1 @@
+import{t as e}from"./LegalSkillsReviewPage-Dyr__gZ2.js";import{en as t}from"./lettura-fascicolo-Cl-98EVT.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as ReviewerQueuePage};

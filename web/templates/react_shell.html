@@ -200,7 +200,8 @@ document.documentElement.dataset.iusentraEntryScript='loaded';
   {% endif %}
   {% endif %}
   <script src="/static/js/iusentra-visible-text-guard.js?v={{ app_version }}" defer></script>
-  {# Il vecchio «Parla con Lex · riepilogo» (solo lettura del riepilogo) è sostituito nella shell dello studio
-     dalla chiamata con Lex (icona telefono nella top bar, frontend/src/features/lex/LexChiamata.tsx). #}
+  {# Colloquio vocale di Lex con il suo motore (/api/dashboard/lex-colloquio) e la sua sintesi vocale:
+     nella shell dello studio si apre dall'icona telefono della top bar (frontend/src/features/lex/LexColloquioSheet.tsx). #}
+  {% if react_bootstrap.user and not react_runtime_flags.voice_demo %}{% include "_lex_colloquio.html" %}{% endif %}
 </body>
 </html>

@@ -8,6 +8,15 @@ const schermoTelefono = () => window.matchMedia('(max-width: 920px), (pointer: c
 export const EVENTO_APRI_COLLOQUIO = 'iusentra:apri-colloquio-lex'
 
 export function apriColloquioLex() {
+  // Colloquio originale di Lex (motore e voce propri): si apre quello e parte subito l'ascolto.
+  const radice = document.getElementById('lex-colloquio')
+  const dialogo = radice?.querySelector('dialog')
+  if (radice && !radice.hidden && dialogo instanceof HTMLDialogElement) {
+    if (!dialogo.open) dialogo.showModal()
+    const voce = radice.querySelector<HTMLButtonElement>('[data-voce]')
+    if (voce && voce.textContent?.trim() === 'Avvia voce') voce.click()
+    return
+  }
   // Sblocca la sintesi vocale dentro il tocco dell'utente (richiesto da iOS e Android).
   try { window.speechSynthesis?.speak(new SpeechSynthesisUtterance('')) } catch { /* nessuna sintesi */ }
   window.dispatchEvent(new CustomEvent(EVENTO_APRI_COLLOQUIO))

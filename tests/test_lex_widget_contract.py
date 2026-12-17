@@ -1395,3 +1395,24 @@ def test_altra_parte_senza_conferma_non_ripete_la_precedente(colloquio_atti, var
     answer = ask(q, start["context"])
     assert "giorni" not in answer["text"]
     assert "?" in answer["text"] or "cambiato" in answer["text"]
+
+
+@pytest.mark.parametrize("istanza, esito", [
+    ("La convenuta chiede la sospensione.", "Il giudice rigetta entrambe le richieste."),
+    ("La convenuta chiede cinque giorni.", "Il giudice assegna dieci giorni dalla notifica."),
+    ("La convenuta chiede un rinvio.", "Il giudice concede il rinvio salvo revoca."),
+])
+def test_confronto_in_breve_dopo_ripetizione(colloquio_atti, istanza, esito):
+    ask, doc, _, access = colloquio_atti
+    doc.body = f"Verbale. L’attore chiede la revoca. {istanza} {esito}"
+    start = ask("Leggi documento due")
+    first = ask("Cosa ha chiesto la convenuta e il giudice cosa ha deciso?", start["context"])
+    repeated = ask("Me lo ripeti?", first["context"])
+    short = ask("In breve?", repeated["context"])
+    assert len(short["text"]) < len(repeated["text"])
+    source = ask("Dove lo leggi?", short["context"])
+    for turn in (first, repeated, short, source):
+        assert istanza in turn["text"] and esito in turn["text"]
+        assert "attore" not in turn["text"] and doc.nome_portale in turn["source"]
+    access["fascicolo"] = False
+    assert istanza not in ask("In breve?", repeated["context"])["text"]

@@ -1078,6 +1078,16 @@ def leggi_atto(question, q, state, opened):
         return intro + f"Il passaggio è questo. «{excerpt}»", source, after
     if previous and q == "riepilogo atto corrente":
         topic = state.get("tema_atto")
+        if breve and topic == "confronto_esito":
+            # Accorciare la cornice, mai le condizioni dell'istanza o del dispositivo.
+            istanza, esito = estrai("domande"), estrai("decisione")
+            if not istanza or not esito:
+                return (intro + "Non riesco a riconfermare entrambi i passaggi. Quale rileggiamo?",
+                        source, after)
+            after["tema_atto"] = topic
+            if parte and re.match(r"^(?:il giudice|il tribunale|la corte)\b", esito, re.I):
+                return intro + _avviso_data(esito) + f"«{istanza}» «{esito}»", source, after
+            return intro + _avviso_data(esito) + f"Richiesta «{istanza}» Decisione «{esito}»", source, after
         if not breve and origine != "ocr" and topic in {"decisione", "confronto", "termini"}:
             requested_days = re.fullmatch(
                 rf"(.{{2,24}}) chiede (?:un )?termine di ({NUMERO_GIORNI}) giorni(?: per le note)?\.?",

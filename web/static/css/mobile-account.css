@@ -1,0 +1,28 @@
+/* Keep the mobile account controls clear of the browser and gesture bars. */
+@media (max-width: 820px) {
+  body.react-shell-page .iu-shell .iu-sidebar.iu-sidebar--mobile-open {
+    height: 100dvh;
+    padding-top: max(12px, env(safe-area-inset-top));
+    padding-bottom: max(12px, env(safe-area-inset-bottom));
+  }
+  .iu-sidebar.iu-sidebar--mobile-open > .iu-sidebar__nav {
+    order: 1;
+  }
+  .iu-sidebar.iu-sidebar--mobile-open > .iu-sidebar__user {
+    flex: none;
+    margin: 0 0 10px;
+    padding-top: 8px;
+  }
+  .iu-sidebar.iu-sidebar--mobile-open .iu-sidebar__user .iu-sidebar__logout-form button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 76px;
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+  .iu-sidebar--mobile-open .iu-sidebar__logout-form button::after {
+    content: attr(aria-label);
+  }
+}

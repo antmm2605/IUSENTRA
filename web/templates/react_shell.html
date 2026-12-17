@@ -39,6 +39,7 @@
   {% if react_assets.inline_entry_code %}
   <link rel="modulepreload" href="{{ react_assets.entry_file }}">
   {% endif %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/mobile-account.css') }}?v={{ app_version }}" media="(max-width: 820px)">
   <link rel="stylesheet" href="/static/lex-colloquio.css?v={{ app_version }}">
 </head>
 <body class="react-shell-page {{ react_body_class if react_body_class is defined else '' }}">

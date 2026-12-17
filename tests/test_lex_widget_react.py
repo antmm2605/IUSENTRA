@@ -38,11 +38,12 @@ def test_shell_react_monta_il_widget_e_il_controllore_si_avvia_anche_dopo_il_car
     assert '<div id="lex-widget-root" data-versione="{{ app_version }}"></div>' in shell
     assert "{% if not iusentra_embedded_source_view and g.utente_corrente %}" in shell
     assert "import('./components/lex/LexWidget')" in entry
-    assert "window.addEventListener('iusentra:lex-widget-montato', init);" in controllore
+    assert "window.addEventListener('iusentra:lex-widget-montato', initQuandoWidgetDisponibile);" in controllore
+    assert "new MutationObserver(function ()" in controllore
+    assert "osservatoreWidget.observe(document.documentElement, { childList: true, subtree: true });" in controllore
     assert "if (avviato) return;" in controllore
     componente = COMPONENTE.read_text(encoding="utf-8")
     assert "iusentra:lex-widget-montato" in componente
-    assert ".pctAI?.init?.()" in componente
 
 
 def test_shell_react_senza_widget_nelle_viste_incorporate_e_senza_utente(tmp_path):

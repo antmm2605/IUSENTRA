@@ -338,7 +338,8 @@ except FileExistsError:
 backup = os.open("backup", flags, dir_fd=base)
 for name in ("fascicoli-list-query-20261016", "receipt-query-index-20261017",
              "fascicoli-clienti-index-20261014", "reading-runtime-20261020",
-             "operational-query-index-20261016", "pannelli-pronti"):
+             "operational-query-index-20261016", "pannelli-pronti",
+             "tracking-proposals-sql-20261017"):
     try:
         os.mkdir(name, 0o700, dir_fd=backup)
     except FileExistsError:
@@ -423,6 +424,18 @@ prepare_tracking_proposals_before_start() {
   preparation_python -m tools.migrate_tracking_passivo_sql --tenant-registry "$PREPARATION_REGISTRY" --tenant all --check || result=$?
   [ "$result" = "0" ] && return 0
   [ "$result" = "2" ] || return "$result"
+  # Verifica con lo stesso utente della migrazione prima di fermare i servizi.
+  preparation_python -c '
+import os, tempfile
+directory = "/data/backup/tracking-proposals-sql-20261017"
+if os.path.islink(directory):
+    raise RuntimeError("Directory backup Timesheet non valida")
+with tempfile.TemporaryDirectory(dir=directory, prefix=".preflight-") as work:
+    with tempfile.TemporaryFile(dir=work) as probe:
+        probe.write(b"ok")
+        probe.flush()
+        os.fsync(probe.fileno())
+'
   echo "Preparazione proposte Timesheet: arresto degli scrittori prima del backup e dell'adozione SQL."
   "${compose[@]}" stop app scheduler-worker ocr-worker
   for service in app scheduler-worker ocr-worker; do

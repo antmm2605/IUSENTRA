@@ -1,3 +1,8 @@
+## 2.499.0 — Lex parla: turni di parola come in una telefonata
+
+- Fine del turno più naturale: dopo una risposta breve («sì», «domani») Lex risponde dopo 0,7 secondi di pausa (prima 0,9); una domanda articolata può ancora contenere una pausa di un secondo prima di RG e anno (attesa 1,1 secondi, prima 1,3); invariata la rettifica che interrompe Lex per dettare il numero di ruolo (fino a 1,4 secondi).
+- Soglia della voce adattata al rumore della stanza: il fondo si stima nei primi 320 ms e segue i minimi del segnale. Con la soglia fissa un rumore costante (traffico, ventola, aula) sembrava parlato e Lex aspettava fino a 14 secondi prima di rispondere.
+
 ## 2.498.0 — Lex parla: costi della mediazione e Guida pratica solo se davvero pertinente
 
 - «Quanto costa una mediazione da 50.000 euro?»: Lex calcola le spese dell’organismo con `pct/mediazione_dm150.py` (D.M. 150/2023, artt. 28, 30 e 31) e le dice per ciascuna parte: spese di avvio, primo incontro, totale senza accordo e caso più oneroso con l’accordo, oltre IVA; riconosce la mediazione obbligatoria o demandata (importi ridotti di un quinto) e chiede il valore della lite se manca.

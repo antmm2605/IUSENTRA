@@ -228,10 +228,19 @@ async function capture(signal, overlap) {
     if (signal.aborted) return
     source = ctx.createMediaStreamSource(stream)
     tap = new AudioWorkletNode(ctx,'lex-microfono')
-    let voiced = 0, quiet = 0
+    let voiced = 0, quiet = 0, fondo = 0, taratura = 0
     tap.port.onmessage = ({data})=>{
       if (finished || signal.aborted) return
       const energy = data.reduce((sum,v)=>sum+v*v,0)/data.length
+      // Soglia della voce adattata al rumore della stanza (traffico, ventola, tribunale): con una soglia
+      // fissa il rumore di fondo sembrava parlato e Lex aspettava molti secondi prima di rispondere.
+      // Il fondo segue subito i minimi e sale piano: il parlato ha pause tra le sillabe, il rumore no.
+      if (listening) {
+        if (taratura < 8) { fondo = taratura++ ? Math.min(fondo, energy) : energy }
+        else fondo = energy < fondo ? energy : fondo*0.99 + energy*0.01
+      }
+      // Il tetto evita che una voce bassa e uniforme venga scambiata per fondo.
+      const voce = Math.min(0.0008, Math.max(0.000144, fondo*3.5))
       if (!listening) {
         const playing = overlap.playing()
         if (playing) sawPlayback = true
@@ -258,17 +267,17 @@ async function capture(signal, overlap) {
       if (voiced < 3) {
         if (++waiting > 350 && (!voiced || waiting > 360)) return stop('Non ho sentito la domanda. Riprova.')
         if (frames.length >= 10) frames.shift()
-        if (energy > 0.000144) { voiced++; quiet=0 }
+        if (energy > voce) { voiced++; quiet=0 }
         else if (++quiet >= 3) voiced = 0
         frames.push(data)
         return
       }
       frames.push(data)
-      if (energy > 0.000144) { voiced++; quiet=0 } else quiet++
-      // Una domanda articolata può contenere una pausa prima di RG e anno.
-      // Una rettifica articolata può fermarsi prima del nuovo RG. Non
-      // rallentare conferme brevi o domande successive senza interruzione.
-      const endPause = interrupted && voiced >= 12 ? 36 : voiced >= 35 ? 32 : 23
+      if (energy > voce) { voiced++; quiet=0 } else quiet++
+      // Fine del turno come in una telefonata: dopo una risposta breve («sì», «domani») basta una pausa di
+      // 0,7 secondi; una domanda articolata può contenere una pausa di un secondo prima di RG e anno, quindi
+      // si attende poco più di un secondo; una rettifica che interrompe Lex per dettare il numero di ruolo può fermarsi fino a 1,4 secondi.
+      const endPause = interrupted && voiced >= 12 ? 36 : voiced >= 35 ? 27 : 18
       if (quiet >= endPause || frames.length >= 350) {
         // Lascia 200 ms di coda senza mandare tutto il silenzio al server.
         frames.length -= Math.max(0, quiet - 5)

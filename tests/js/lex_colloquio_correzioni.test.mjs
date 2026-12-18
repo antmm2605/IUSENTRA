@@ -311,7 +311,7 @@ test('Un sì senza interruzione e uno stop breve mantengono la risposta rapida',
   for(const overlap of [undefined,{playing:()=>true,interrupt(){}}]){
     const {feed,sent}=await microphone(overlap)
     feed(8,.05)
-    feed(22)
+    feed(17)
     assert.equal(sent.length,0)
     feed(1)
     assert.equal(sent.length,1)
@@ -329,4 +329,12 @@ test('La prima porzione della risposta parte dopo un attacco di silenzio, le suc
   assert.equal(buffer.len,7)
   assert.deepEqual([...buffer.dati],[0,0,0,0,0.5,0.25,-0.5])
   assert.equal(conAttacco({},audio),audio)
+})
+
+test('Il rumore costante della stanza non trattiene il turno: la pausa si riconosce sopra il fondo',async()=>{
+  const {feed,sent}=await microphone()
+  feed(60,.016)            // ventola o traffico: energia costante sopra la vecchia soglia fissa
+  feed(30,.06)             // la domanda
+  feed(19,.016)            // pausa naturale con lo stesso rumore di fondo
+  assert.equal(sent.length,1)
 })

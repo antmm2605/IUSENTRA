@@ -456,6 +456,7 @@ prepare_scadenziario_before_start() { printf 'writer-preparation\n' >> "$TRACE";
 prepare_client_case_index_before_start() { printf 'indexes\n' >> "$TRACE"; }
 prepare_template_catalog_before_start() { printf 'templates\n' >> "$TRACE"; }
 prepare_tracking_proposals_before_start() { printf 'tracking\n' >> "$TRACE"; }
+install_lex_indexes_before_start() { printf 'lex-indexes\n' >> "$TRACE"; }
 cleanup_compose_conflict_containers() { printf 'conflicts\n' >> "$TRACE"; }
 compose_up_with_cleanup() { printf 'rollout\n' >> "$TRACE"; }
 """
@@ -476,9 +477,12 @@ compose_up_with_cleanup() { printf 'rollout\n' >> "$TRACE"; }
         assert events.index("cleanup") < events.index("tracking") < events.index("voice-mount-scope")
         assert "rollout" not in events
     elif exit_code:
-        assert not {"registry", "writer-preparation", "indexes", "templates", "tracking", "voice-mount-scope", "rollout"} & set(events)
+        assert not {"registry", "writer-preparation", "indexes", "templates", "tracking", "lex-indexes", "voice-mount-scope",
+                    "rollout"} & set(events)
     else:
         assert events.index("cleanup") < events.index("registry") < events.index("writer-preparation") < events.index("rollout")
+        # Gli indici di Lex si installano dopo le preparazioni e prima dell'avvio dei servizi.
+        assert events.index("tracking") < events.index("lex-indexes") < events.index("rollout")
         if driver == "portainer":
             assert events.index("tracking") < events.index("voice-mount-scope") < events.index("rollout")
         else:

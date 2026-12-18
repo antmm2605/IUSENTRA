@@ -359,6 +359,27 @@ def _testo_indice(fascicolo: Any, documento: Any) -> str:
     return testi_indice_archivio(fascicolo).get(str(documento.id), "")
 
 
+def pagine_documento(fascicolo: Any, documento: Any) -> list[str]:
+    """Il testo di ogni pagina come lo ha salvato il motore OCR/PDF (indice documentale): dice in che pagina sta un
+    fatto. Solo il testo già salvato, nessun file riaperto; lista vuota se le pagine non ci sono."""
+    try:
+        from web.services.document_intelligence_runtime import build_document_ai_service, document_ai_tenant_id
+
+        repository = build_document_ai_service().repository
+        tenant = document_ai_tenant_id()
+        fid = _testo(getattr(fascicolo, "id", ""))
+        sha = {_testo(getattr(documento, c, "")) for c in ("hash_contenuto_sha256", "hash_sha256")} - {""}
+        record = next((r for r in sorted(repository.list_documents(tenant, fid), key=lambda r: str(r.updated_at or ""), reverse=True)
+                       if str(r.status) == "ready" and r.sha256 in sha), None)
+        if record is None:
+            return []
+        estratto = repository.get_extracted_text(tenant, fid, record.id, record.current_version_id)
+        return [str(getattr(p, "text", "") or (p.get("text", "") if isinstance(p, dict) else "")) for p in (getattr(estratto, "pages", None) or [])]
+    except Exception:  # noqa: BLE001 - senza pagine il fatto resta senza numero di pagina
+        logger.debug("Pagine salvate non disponibili per il documento %s", getattr(documento, "id", ""), exc_info=True)
+        return []
+
+
 def testi_documento(fascicolo: Any, documento: Any, *, preferisci_salvati: bool = False) -> list[tuple[str, str]]:
     """Le letture disponibili del documento, dalla più affidabile: (origine, testo).
 
@@ -620,7 +641,8 @@ def _leggi_un_documento(fascicolo: Any, registro: RegistroLetture, tenant: str, 
         from web.services.sentenza_economic_runtime import _cu_tiers
         cache["scaglioni_cu"] = _cu_tiers()
     metadata.update(codice_fiscale_cliente=getattr(cliente, "codice_fiscale", ""), fascicolo=fascicolo, documento_id=documento.id,
-                    document_hash_sha256=_testo(getattr(documento, "hash_sha256", "")), cu_tiers=cache["scaglioni_cu"])
+                    document_hash_sha256=_testo(getattr(documento, "hash_sha256", "")), cu_tiers=cache["scaglioni_cu"],
+                    pagine=pagine_documento(fascicolo, documento))
     estratti = leggi_testo(testo, origine=origine, contesto=contesto_documento, nome=oggetto.nome, metadata=metadata)
     if timbro := fatto_timbro_pubblicazione_pat(fascicolo_id, documento, testo):
         estratti.append(timbro)
@@ -823,6 +845,8 @@ def _riapri_per_regole(fascicolo: Any, registro: RegistroLetture, tenant: str) -
         fatti = [f for f in (
                      *registro.fatti(tenant, fascicolo_id, categoria="data", verifiche=None),
                      *registro.fatti(tenant, fascicolo_id, categoria="importo", campo="liquidazione_giudice"),
+                     # La regola dei fatti di merito parte dalla natura del documento e dai fatti di merito già letti.
+                     *registro.fatti(tenant, fascicolo_id, categoria="evento", verifiche=None),
                  )
                  if (f.tipo, f.oggetto_id) in oggetti and f.sha256 == oggetti[(f.tipo, f.oggetto_id)].impronta]
         riaperti = 0
@@ -832,7 +856,8 @@ def _riapri_per_regole(fascicolo: Any, registro: RegistroLetture, tenant: str) -
             if f.valore == "messaggio_pec" and (f.tipo, f.oggetto_id) in oggetti
             and f.sha256 == oggetti[(f.tipo, f.oggetto_id)].impronta
         }
-        for (tipo, oggetto_id), motivo in oggetti_da_rileggere(fatti, versioni, buste_email=buste_email).items():
+        nomi = {chiave: str(getattr(o, "nome", "") or "") for chiave, o in oggetti.items()}
+        for (tipo, oggetto_id), motivo in oggetti_da_rileggere(fatti, versioni, buste_email=buste_email, nomi=nomi).items():
             lettore = LETTORE_DOCUMENTI if tipo == "documento" else LETTORE_PEC
             if registro.riapri_lettura(tenant, fascicolo_id, oggetti[(tipo, oggetto_id)], lettore, motivo=motivo):
                 riaperti += 1

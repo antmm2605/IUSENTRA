@@ -193,7 +193,8 @@ class FattiMixin:
                 visti.add(chiave)
                 valori = {
                     "fascicolo_id": fascicolo, "versione_motore": _testo(versione), "categoria": fatto.categoria, "campo": _testo(fatto.campo),
-                    "valore_letto": _testo(fatto.valore_letto)[:1200 if fatto.campo == "domanda_atto" else 120], "valore": _testo(fatto.valore)[:1200 if fatto.campo == "domanda_atto" else 120], "etichetta": _testo(fatto.etichetta)[:120],
+                    # La domanda dell'atto e i fatti di merito portano una frase intera: non si tronca a 120 caratteri.
+                    "valore_letto": _testo(fatto.valore_letto)[:1200 if _frase_intera(fatto.campo) else 120], "valore": _testo(fatto.valore)[:1200 if _frase_intera(fatto.campo) else 120], "etichetta": _testo(fatto.etichetta)[:120],
                     "contesto": _testo(fatto.contesto)[:300], "posizione": int(fatto.posizione or 0), "origine": _testo(fatto.origine)[:40],
                     "confidenza": round(float(fatto.confidenza or 0), 3), "verifica": fatto.verifica,
                     "prove_json": json.dumps(list(fatto.prove or []), ensure_ascii=False, sort_keys=True, default=str), "aggiornato_il": adesso,
@@ -493,6 +494,10 @@ class FattiMixin:
                 per_campo[fatto.campo] = per_campo.get(fatto.campo, 0) + 1
             ultima = max(ultima, fatto.letto_il)
         return {"per_verifica": per_verifica, "per_categoria": per_categoria, "per_campo": per_campo, "totale": sum(per_verifica.values()), "ultima_lettura": ultima}
+
+
+def _frase_intera(campo: str) -> bool:
+    return campo == "domanda_atto" or str(campo or "").startswith("merito_")
 
 
 __all__ = ["CATEGORIE", "COLONNE_FATTI", "Fatto", "FattiMixin", "MOTORI", "VERIFICHE", "VERIFICHE_UTILI", "chiave_fatto", "ruolo_che_e_norma"]

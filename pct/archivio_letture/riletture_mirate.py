@@ -34,7 +34,9 @@ REGOLA_IDENTITA_LIQUIDAZIONE = "identita-liquidazione:v1"
 REGOLA_ATTO_INTRODUTTIVO = "atto-introduttivo:v1"
 REGOLA_RICEVUTA_XML = "ricevuta-xml:v1"
 #: i fatti di merito dei documenti (estrazione_merito, 10/12/2026): contratti, lettere e diffide, provvedimenti
-REGOLA_MERITO = "merito:v1"
+REGOLA_MERITO = "merito:v2"
+#: la prima versione (09/12/2026): frasi tronche, precedenti e ricevute PEC; le sue letture si rifanno
+REGOLA_MERITO_V1 = "merito:v1"
 
 _RE_127_TER = re.compile(r"127\W{0,3}ter|trattazione\s+scritta|note\s+(?:scritte|in\s+sost)", re.I)
 _RE_ELENCO_RUOLI = re.compile(r"\d{1,6}\s*/\s*\d{2,4}(?:\s*\+\s*sub\.?\s*\d+)?\s*[;,]\s*(?:n\.?\s*)?\d{1,6}\s*/\s*\d{2,4}", re.I)
@@ -57,9 +59,14 @@ def motivo_rilettura(fatti_oggetto: Iterable[Any]) -> str:
     return ""
 
 
+_RE_NOME_MERITO = re.compile(r"(?i)contratt|diffid|lettera|messa in mora|risposta|riscontro|sentenz|decreto|ordinanz|verbale|"
+                             r"fattur|nota\b|comunicazion|supplenz|nomina|incaric")
+_MOTIVO_MERITO = "fatti di merito: contratti, lettere e diffide, provvedimenti si leggono per l'esposizione dei fatti"
+
+
 def oggetti_da_rileggere(
     fatti: Iterable[Any], versioni_lette: dict[tuple[str, str], str], *,
-    buste_email: set[tuple[str, str]] | None = None,
+    buste_email: set[tuple[str, str]] | None = None, nomi: dict[tuple[str, str], str] | None = None,
 ) -> dict[tuple[str, str], str]:
     """Le fonti (tipo, oggetto) lette prima delle regole correnti e toccate da esse, con il motivo.
 
@@ -114,12 +121,20 @@ def oggetti_da_rileggere(
             (f.campo == "natura_documentale" and f.valore in {"contratto_lavoro", "contratto_prestazione_opera"})
             or (f.categoria == "evento" and f.campo in {"esito_sentenza", "data_decisione_sentenza"})
             or (f.categoria == "data" and f.campo == "provvedimento")
+            or str(f.campo or "").startswith("merito_")
             or re.search(r"(?i)\b(?:diffid|messa in mora|in riscontro|fattura n|verbale)", str(f.contesto or ""))
             for f in elenco
         ):
-            motivo = "fatti di merito: contratti, lettere e diffide, provvedimenti si leggono per l'esposizione dei fatti"
+            motivo = _MOTIVO_MERITO
         if motivo:
             esito[chiave] = motivo
+    # Le fonti di merito senza fatti di data o importo (un contratto, una diffida scansionata) si riconoscono dal nome.
+    for chiave, nome in (nomi or {}).items():
+        versione = versioni_lette.get(chiave)
+        if chiave in esito or versione is None or REGOLA_MERITO in versione or chiave[0] not in {"documento", "allegato_pec"}:
+            continue
+        if _RE_NOME_MERITO.search(str(nome or "")):
+            esito[chiave] = _MOTIVO_MERITO
     return esito
 
 

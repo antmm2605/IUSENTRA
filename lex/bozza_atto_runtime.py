@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import json
 import logging
+from datetime import date
 import os
 import re
 import secrets
@@ -177,7 +178,7 @@ def fatti_per_stesura(fascicolo: Any, cliente: Any, payload: dict[str, Any]) -> 
             fatti.append(testo)
 
     aggiungi(f"Parte assistita: {_testo(payload.get('client_or_sender'))}")
-    aggiungi(f"Controparte: {_testo(payload.get('counterparty_or_recipient'))}")
+    aggiungi(f"Controparte: {_testo(payload.get('counterparty_or_recipient'))}")  # già estesa dall'IndicePA
     ufficio = ", ".join(x for x in (_attr(fascicolo, "tribunale"), _attr(fascicolo, "sezione")) if x)
     if ufficio:
         aggiungi(f"Ufficio giudiziario: {ufficio}")
@@ -202,9 +203,19 @@ def fatti_per_stesura(fascicolo: Any, cliente: Any, payload: dict[str, Any]) -> 
         letti = list(fatti_fascicolo(fascicolo)) if fascicolo is not None else []
     except Exception:  # noqa: BLE001 - senza archivio restano i dati del fascicolo
         letti = []
+    precedenti = documenti_precedenti(letti)
+    oggi = date.today().isoformat()
     for f in letti:
-        if getattr(f, "verifica", "") not in {"verificata", "corretta"}:
+        if getattr(f, "verifica", "") not in {"verificata", "corretta"} or str(getattr(f, "oggetto_id", "")) in precedenti:
             continue
+        if str(getattr(f, "campo", "")).startswith("merito_") or getattr(f, "campo", "") in {
+                "data_decisione_sentenza", "esito_sentenza", "spese_sentenza", "esito_controllato", "controllo_economico"}:
+            continue  # il merito si racconta a parte; le decisioni lette possono essere di precedenti allegati
+        valore_data = str(getattr(f, "valore", "") or "")[:10]
+        if getattr(f, "categoria", "") == "data" and re.fullmatch(r"\d{4}-\d{2}-\d{2}", valore_data) and valore_data > oggi:
+            continue  # un termine o un'udienza futuri non sono fatti accaduti
+        if re.match(r"(?i)termine del\b", str(getattr(f, "etichetta", "") or "")):
+            continue  # un termine senza il suo istituto non spiega nulla
         if getattr(f, "campo", "") in {"impronta_testo_atto", "natura_documentale"} or getattr(f, "categoria", "") == "parte":
             continue
         etichetta = _testo(getattr(f, "etichetta", ""))
@@ -223,10 +234,45 @@ def fatti_per_stesura(fascicolo: Any, cliente: Any, payload: dict[str, Any]) -> 
     return fatti
 
 
-def fatti_di_merito(fascicolo: Any) -> list[dict[str, str]]:
-    """I fatti di merito letti dai documenti (archivio delle letture, motore documenti): data, frase e documento.
+def documenti_precedenti(letti: list[Any]) -> set[str]:
+    """Gli oggetti che sono precedenti giurisprudenziali allegati: le loro date e decisioni non sono della causa."""
+    return {str(getattr(f, "oggetto_id", "")) for f in letti
+            if getattr(f, "campo", "") == "natura_documentale" and getattr(f, "valore", "") == "precedente_giurisprudenziale"}
 
-    Solo fatti verificati o corretti dall'avvocato; il documento si ricava dall'oggetto letto, la pagina dalla prova."""
+
+def merito_da_fatti(letti: list[Any], nomi: dict[str, str]) -> list[dict[str, str]]:
+    """I fatti di merito per il racconto: frase intera, data, documento, pagina e segnale «da controllare».
+
+    Verificati e corretti dall'avvocato entrano come accertati; i plausibili entrano con «da controllare» (l'avvocato
+    ha comunque il racconto); respinti e ignorati no. Esclusi i precedenti allegati e le PEC; un fatto ripetuto in più
+    documenti (la stessa diffida in PDF e in copia) compare una volta, dalla fonte migliore."""
+    precedenti = documenti_precedenti(letti)
+    candidati = []
+    for f in letti:
+        campo = str(getattr(f, "campo", ""))
+        verifica = getattr(f, "verifica", "")
+        oggetto = str(getattr(f, "oggetto_id", ""))
+        if not campo.startswith("merito_") or verifica not in {"verificata", "corretta", "plausibile"} or oggetto in precedenti:
+            continue
+        documento = nomi.get(oggetto, "")
+        if re.search(r"(?i)\.(?:eml|msg)$|^(?:consegna|accettazione|posta certificata|deposito telematico)", documento):
+            continue
+        prove = {p.get("codice"): p.get("dettaglio") for p in getattr(f, "prove", []) or [] if isinstance(p, dict)}
+        frase = str(getattr(f, "valore_letto", "") or "")
+        if not frase.endswith("."):
+            continue  # letture della prima versione (frasi tronche): si rileggono con la regola corrente
+        candidati.append({"data": str(prove.get("data_fatto") or ""), "frase": frase, "documento": documento,
+                          "pagina": str(prove.get("pagina") or ""), "campo": campo,
+                          "da_controllare": verifica == "plausibile"})
+    migliori: dict[tuple[str, str], dict[str, str]] = {}
+    for c in sorted(candidati, key=lambda c: (c["da_controllare"], not c["pagina"])):
+        chiave = (c["campo"], c["data"] or c["frase"][:80])
+        migliori.setdefault(chiave, c)
+    return list(migliori.values())
+
+
+def fatti_di_merito(fascicolo: Any) -> list[dict[str, str]]:
+    """I fatti di merito letti dai documenti (archivio delle letture, motore documenti), mai riletti nella richiesta."""
     try:
         from web.services.archivio_letture_runtime import fatti_fascicolo
 
@@ -234,16 +280,7 @@ def fatti_di_merito(fascicolo: Any) -> list[dict[str, str]]:
     except Exception:  # noqa: BLE001 - senza archivio il fatto resta quello dei dati del fascicolo
         return []
     nomi = {str(getattr(d, "id", "")): str(getattr(d, "nome", "") or "") for d in (getattr(fascicolo, "documenti", None) or [])}
-    out = []
-    for f in letti:
-        if not str(getattr(f, "campo", "")).startswith("merito_") or getattr(f, "verifica", "") not in {"verificata", "corretta"}:
-            continue
-        valore = str(getattr(f, "valore", "") or "")
-        data = valore.split("|")[0] if re.match(r"\d{4}-\d{2}-\d{2}", valore) else ""
-        pagina = next((p.get("dettaglio") for p in getattr(f, "prove", []) or [] if p.get("codice") == "pagina"), "")
-        out.append({"data": data, "etichetta": str(getattr(f, "etichetta", "") or ""),
-                    "documento": nomi.get(str(getattr(f, "oggetto_id", "")), ""), "pagina": str(pagina or "")})
-    return out
+    return merito_da_fatti(letti, nomi)
 
 
 def norme_per_stesura(model_code: str) -> list[dict[str, str]]:
@@ -364,7 +401,7 @@ def _narrativa(fascicolo: Any, cliente: Any, domanda: str):
                                  "norme inseriti dal software: vanno rilette dall'avvocato.")
         fonti_principi = [p["testo"] for p in punti] + [f.get("ancora", "") for p in punti for f in p.get("fonti", [])]
         return {"campi": esito.campi, "avvertenze": avvertenze, "modello": f"Lex, modello {esito.modello}",
-                "fonti": fatti + [n["testo"] for n in norme] + fonti_principi + [m["etichetta"] for m in merito],
+                "fonti": fatti + [n["testo"] for n in norme] + fonti_principi + [m.get("frase", "") for m in merito],
                 "dettaglio": esito.dettaglio, "documenti": esito.documenti}
 
     return scrivi

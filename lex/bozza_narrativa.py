@@ -179,7 +179,7 @@ def racconto_di_merito(fatti_merito: list[dict[str, str]], documenti: list[str])
 
     Le frasi sono le etichette dei fatti letti (parole del documento o forme fisse dell'estrattore); i documenti sono
     numerati nell'ordine della prima citazione e la stessa numerazione va nell'elenco dei documenti prodotti."""
-    ordinati = sorted(fatti_merito, key=lambda f: (f.get("data") or "9999", f.get("etichetta", "")))
+    ordinati = sorted(fatti_merito, key=lambda f: (f.get("data") or "9999", f.get("frase") or f.get("etichetta", "")))
     numerati: list[str] = []
     righe = []
     for n, fatto in enumerate(ordinati, 1):
@@ -189,7 +189,9 @@ def racconto_di_merito(fatti_merito: list[dict[str, str]], documenti: list[str])
             if documento not in numerati:
                 numerati.append(documento)
             rif = f" (doc. {numerati.index(documento) + 1}" + (f", pag. {fatto['pagina']}" if fatto.get("pagina") else "") + ")"
-        righe.append(f"{n}. {fatto['etichetta'].rstrip('.')}{rif}.")
+        frase = (fatto.get("frase") or fatto.get("etichetta") or "").rstrip(".")
+        controllo = " [da controllare: letto con una sola lettura OCR]" if fatto.get("da_controllare") else ""
+        righe.append(f"{n}. {frase}{rif}{controllo}.")
     altri = [d for d in documenti if d not in numerati]
     return "\n".join(righe), numerati + altri
 
@@ -255,7 +257,7 @@ def scrivi_blocchi_brevi(*, model_code: str, payload: dict[str, Any], campi_mode
     if campi.get("Fatto") and fatti_merito:
         racconto, esito.documenti = racconto_di_merito(list(fatti_merito), documenti_merito)
         testo = racconto + "\n" + fatto_dal_fascicolo([f for f in fatti if not f.startswith("Documento nel fascicolo:")])
-        if not dati_senza_provenienza(testo, fonti_noti + [m["etichetta"] for m in fatti_merito]):
+        if not dati_senza_provenienza(testo, fonti_noti + [m.get("frase") or m.get("etichetta", "") for m in fatti_merito]):
             esito.campi[campi["Fatto"]] = testo.strip()
             esito.dettaglio.append({"blocco": "Fatto", "campo": campi["Fatto"], "esito": "fatti di merito letti"})
         else:

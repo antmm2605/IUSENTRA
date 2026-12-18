@@ -751,6 +751,14 @@ def _controparte_pubblica(payload: dict[str, Any], fascicolo: Any, compilati: li
     if not ente:
         return
     origine = f"IndicePA, {fonte().get('url', 'indicepa.gov.it')}, archivio del {_data_it(fonte().get('scaricato_il', ''))}"
+    if re.fullmatch(r"[A-Z]{2,10}", nome) and ente.get("nome"):
+        # «MIM» nel fascicolo: nell'atto la denominazione completa dell'ente, con la sigla.
+        completo = f"{ente['nome'][0].upper()}{ente['nome'][1:]} ({nome})"
+        for campo in ("counterparty_or_recipient", "recipient", "debtor", "defendant", "respondent", "opposed_party",
+                      "employer", "respondent_administration", "appellee", "enforced_debtor"):
+            if _testo(payload.get(campo)) == nome:
+                payload[campo] = completo
+        compilati.append(Dato("Denominazione della controparte", completo, origine))
     for campo, valore, etichetta in (("_counterparty_tax_id", ente.get("cf", ""), "Codice fiscale della controparte"),
                                      ("_counterparty_address", sede(ente), "Sede della controparte"),
                                      ("_counterparty_pec", ente.get("pec", ""), "PEC della controparte")):

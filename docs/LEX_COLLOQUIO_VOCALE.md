@@ -35,3 +35,7 @@ La voce si verifica con la sintesi di produzione (Piper, `it_IT-paola-medium`) e
 Le parole che la voce rende incomprensibili si correggono nello strato voce, mai nella risposta scritta.
 Esempi verificati: «PEC» si dice «messaggi di posta certificata», un intervallo settimanale «questa settimana», e «Da
 lunedì» (che la voce rende «dal lune di») si evita.
+
+## Panoramica dello studio (2.495.0)
+
+`web/services/lex_colloquio_panoramica.py` risponde in sola lettura alle domande d'insieme: clienti, pratiche aperte e di un cliente, documenti del fascicolo in discorso, agenda del giorno e disponibilità per fascia (mattina 8-13, pomeriggio 13-19), scadenze perentorie, fatturato e fatture da incassare (fatturazione.leggi), ore e attività del solo utente che parla, ultimo deposito telematico (`deposito_reale`). Le ore si registrano a voce solo dopo la conferma (`ore_a_voce` → comando governato di `lex/http_ore_lavorate.py`).

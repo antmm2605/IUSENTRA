@@ -1,3 +1,11 @@
+## 2.495.0 — Lex parla: panoramica dello studio e conversazione professionale
+
+- Nuovo `web/services/lex_colloquio_panoramica.py` (sola lettura, stessi permessi del colloquio): numero di clienti, pratiche aperte, pratiche di un cliente con seguito «e Laura Bianchi?», documenti del fascicolo di cui si parla, agenda del giorno e «sono libero martedì pomeriggio?», scadenze perentorie, fatturato del periodo, fatture da incassare, ore lavorate e attività registrate (solo dell'utente che parla), stato dell'ultimo deposito telematico.
+- Ore a voce: «registra due ore di studio sulla pratica Rossi» propone la registrazione e la esegue solo dopo il «sì» dell'avvocato, tramite il comando governato del timesheet di Lex AI.
+- «Prepara un preventivo per una causa da …» va al calcolatore dei compensi (D.M. 55/2014); il seguito sul contributo unificato non viene più scambiato per un compenso.
+- Voce: si dà sempre del Lei, le scelte numerate diventano una domanda breve («Intende procedimento civile o penale?»), niente ripetizioni in coda, «oggi»/«domani» detti per esteso, citazioni e «Fonte ufficiale» non lette; «come notifico…» è posto a Lex AI in forma impersonale.
+- Il deposito a voce scatta solo sull'ordine («deposita la memoria»), non sulle domande («cosa manca per depositare?»).
+
 ## 2.494.1 — Di nuovo la schermata di chiamata con il motore originale di Lex
 
 - Sul telefono il colloquio con Lex torna una chiamata a schermo intero (`web/static/js/lex-chiamata.js`): avatar, durata, stato («Ti ascolto…», «Lex sta parlando»), sottotitoli con la frase detta, tasti Muto e Testo e tasto rosso per riagganciare. Il motore resta quello originale (`lex-colloquio.js`, voce e interruzioni comprese): la schermata ne comanda i pulsanti.

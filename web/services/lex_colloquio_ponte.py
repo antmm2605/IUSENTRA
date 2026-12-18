@@ -132,10 +132,22 @@ def fascicolo_della_domanda(domanda: str, stato: dict[str, Any]) -> str:
     return fascicoli.pop() if len(fascicoli) == 1 else ""
 
 
+_IMPERSONALE = {"notifico": "si notifica", "deposito": "si deposita", "calcolo": "si calcola", "propongo": "si propone",
+                "impugno": "si impugna", "iscrivo": "si iscrive", "nomino": "si nomina", "redigo": "si redige",
+                "faccio": "si fa", "chiedo": "si chiede", "introduco": "si introduce"}
+
+
+def forma_impersonale(domanda: str) -> str:
+    """«Come notifico un atto via PEC?» → «Come si notifica un atto via PEC?»: Lex AI riconosce la procedura, non chi la fa."""
+    return re.sub(r"\b([Cc]ome) (?:lo |la |li )?(" + "|".join(_IMPERSONALE) + r")\b",
+                  lambda m: f"{m[1]} {_IMPERSONALE[m[2]]}", domanda)
+
+
 def chiedi_a_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tuple[str, str, str, str]:
     """Pone la domanda a Lex AI. Restituisce (testo scritto, testo parlato, fonte, comando di conferma in attesa)."""
     from lex.limite_tempo import con_limite, limita_cronologia_chat
 
+    domanda = forma_impersonale(domanda)
     utente, studio = g.get("utente_corrente"), g.get("studio_corrente")
     aperto = aperto or fascicolo_della_domanda(domanda, stato)
     dati = limita_cronologia_chat({

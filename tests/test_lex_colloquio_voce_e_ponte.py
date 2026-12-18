@@ -325,3 +325,59 @@ def test_sezione_della_risposta_scelta_dalla_domanda():
                 "**Termini**\n- Trenta giorni dalla notificazione della sentenza.\n\n**Norme applicate**\n- art. 325 c.p.c.")
     assert lex_parlato(risposta, OGGI, domanda="entro quanto si appella?").startswith("Trenta giorni dalla notificazione")
     assert lex_parlato(risposta, OGGI, domanda="a chi si propone?").startswith("L'appello si propone alla corte d'appello.")
+
+
+# --- 2.495.0: panoramica dello studio, del Lei, scelte parlate, ore a voce ---------------------------------
+
+def test_del_lei_e_scelta_parlata():
+    from web.services.lex_voce_naturale import del_lei, lex_parlato
+
+    assert del_lei("Quale vuoi approfondire? Dimmi il numero") == "Quale vuole approfondire? Mi dica il numero"
+    voce = lex_parlato("La domanda non dice se il procedimento è civile o penale. Per non darti un termine "
+                       "sbagliato, le chiedo di scegliere. 1. Appello? (procedimento civile) 2. Appello? (procedimento penale)")
+    assert voce.endswith("Intende procedimento civile o procedimento penale?")
+    assert "1." not in voce and "darti" not in voce
+
+
+def test_voce_senza_citazione_e_senza_ripetizioni():
+    from web.services.lex_voce_naturale import lex_parlato, senza_ripetizioni
+
+    assert lex_parlato("> Art. 2043. Qualunque fatto.\nFonte ufficiale: https://normattiva.it").startswith("Art. 2043")
+    assert senza_ripetizioni("La prossima udienza è il oggi alle 10. RG 1234/2025, Tribunale di Bari. RG 1234/2025, Tribunale di Bari.") \
+        == "La prossima udienza è oggi alle 10. RG 1234/2025, Tribunale di Bari."
+
+
+def test_forma_impersonale_e_deposito_solo_su_ordine():
+    from web.services.lex_colloquio_comandi import deposito_a_voce
+    from web.services.lex_colloquio_ponte import forma_impersonale
+
+    assert forma_impersonale("come notifico un atto via pec?") == "come si notifica un atto via pec?"
+    assert deposito_a_voce("deposita la memoria") and deposito_a_voce("lex deposita la conclusionale")
+    assert not deposito_a_voce("cosa manca per depositare la conclusionale?")
+
+
+def test_preventivo_va_ai_compensi_e_esito_ore():
+    from web.services.lex_colloquio_operazioni import comando_compensi, esito_parlato
+
+    assert "valore=30000" in comando_compensi("prepara un preventivo per una causa civile da 30.000 euro")[0]
+    assert esito_parlato("Ho registrato 2 h in Ore lavorate. Data: 18/12/2026") == "Fatto, ho registrato 2 ore nel timesheet."
+    assert esito_parlato("Ho registrato 1 h 30 min in Ore lavorate.") == "Fatto, ho registrato 1 ora e 30 minuti nel timesheet."
+
+
+def test_ore_a_voce_chiede_conferma_senza_scrivere():
+    from web.services.lex_colloquio_comandi import ore_a_voce
+
+    domanda, comando = ore_a_voce("registra due ore e mezza di studio")
+    assert domanda == "Registro 2 ore e 30 minuti di studio, con data oggi. Confermo?"
+    assert comando == "registra 150 minuti per «Studio» oggi"
+    assert ore_a_voce("quante ore ho lavorato?") is None
+
+
+def test_periodi_della_panoramica():
+    from datetime import date
+    from web.services.lex_colloquio_panoramica import periodo
+
+    oggi = date(2026, 12, 18)
+    assert periodo("questa settimana", oggi) == (date(2026, 12, 14), date(2026, 12, 20), "questa settimana")
+    assert periodo("questo mese", oggi)[:2] == (date(2026, 12, 1), date(2026, 12, 31))
+    assert periodo("il mese scorso", oggi)[:2] == (date(2026, 11, 1), date(2026, 11, 30))

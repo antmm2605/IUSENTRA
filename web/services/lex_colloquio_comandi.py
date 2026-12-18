@@ -19,7 +19,9 @@ _GIORNO = (r"(?:oggi|domani|dopodomani|(?:luned|marted|mercoled|gioved|venerd)[i
 _ORA = re.compile(r"\b(?:alle|ore)\s+(\d{1,2})(?:(?:[:.]|\s+e\s+)(\d{1,2}))?\b", re.IGNORECASE)
 _PRATICA = r"(?:(?:per|nella|nel|della|del|sulla|sul)\s+(?:la\s+|il\s+)?(?:pratica|fascicolo|causa)\s+)"
 _VERBO_SCADENZA = r"(?:crea|aggiungi|registra|segna|metti|inserisci|annota)\w*"
-_DEPOSITO = re.compile(r"\b(?:deposita\w*|fai il deposito|invia il deposito|manda il deposito|deposito telematico)\b",
+# Solo l'ordine di depositare («deposita la memoria»), non le domande («cosa manca per depositare?»).
+_DEPOSITO = re.compile(r"^(?:(?:ok|allora|lex|per favore|puoi|potresti)\s+)*(?:deposita(?:mi|lo|la|li)?|fai il deposito|"
+                       r"invia il deposito|manda il deposito|procedi (?:con|al) (?:il )?deposito)\b",
                        re.IGNORECASE)
 
 
@@ -196,3 +198,45 @@ def comando_parlato(question: str, oggi: date) -> tuple[str, str]:
         if esito is not None:
             return esito
     return "", ""
+
+
+_QUANTITA = {"un": 1, "una": 1, "mezz": 0.5, "due": 2, "tre": 3, "quattro": 4, "cinque": 5, "sei": 6, "sette": 7, "otto": 8,
+             "dieci": 10, "quindici": 15, "venti": 20, "trenta": 30, "quaranta": 40, "quarantacinque": 45}
+
+
+def ore_a_voce(question: str) -> tuple[str, str] | None:
+    """«Registra due ore di studio sulla pratica Rossi» → (domanda di conferma, comando del timesheet di Lex AI).
+
+    Base: il timesheet dello studio (pct/timesheet.py) e il comando governato di Lex AI
+    (lex/http_ore_lavorate.registra_ore_lavorate_http_payload). Nulla si scrive senza il «sì» dell'avvocato.
+    """
+    from web.services.lex_colloquio_studio import label, norm, short
+
+    q = norm(question)
+    m = re.search(r"\b(?:registra\w*|segna\w*|aggiungi\w*|metti\w*)\s+(\d+|[a-z]+)\s*(?:ora|ore|minuti)?\s*"
+                  r"(?:e (?:mezza|mezzo))?\s*(ora|ore|minuti)\b(?: e (mezza|mezzo))?\s*(?:di |per )?(.*)$", q)
+    if not m:
+        return None
+    numero = float(m[1]) if m[1].isdigit() else _QUANTITA.get(m[1])
+    if numero is None:
+        return "Quante ore devo registrare?", ""
+    minuti = int(numero * (60 if m[2].startswith("or") else 1) + (30 if m[3] else 0))
+    resto = m[4]
+    pratica = re.search(r"\b(?:sulla|sul|nella|nel|per la|per il) (?:pratica|fascicolo|causa) (.+)$", resto)
+    descrizione = (resto[:pratica.start()] if pratica else resto).strip() or "attività"
+    giorno = "ieri" if re.search(r"\bieri\b", descrizione) else "oggi"
+    descrizione = re.sub(r"\b(?:oggi|ieri)\b", "", descrizione).strip(" ,") or "attività"
+    comando = f"registra {minuti} minuti per «{descrizione[:1].upper() + descrizione[1:]}» {giorno}"
+    dove = ""
+    if pratica:
+        chiave, domanda = fascicolo_unico(pratica[1])
+        if domanda:
+            return domanda, ""
+        from web.services import lex_colloquio_fonti as db
+
+        fascicolo = db.case_by_id(chiave)
+        comando += f" nel fascicolo {chiave}"
+        dove = f" sulla pratica {short(label(fascicolo), 90)}" if fascicolo else ""
+    durata = (f"{minuti // 60} {'ora' if minuti // 60 == 1 else 'ore'}" if minuti >= 60 else "") + \
+        (f"{' e ' if minuti >= 60 else ''}{minuti % 60} minuti" if minuti % 60 else "")
+    return f"Registro {durata} di {descrizione}{dove}, con data {giorno}. Confermo?", comando

@@ -168,6 +168,10 @@ _RITOCCHI = [
      "Mi chieda pure: agenda, udienze, PEC, scadenze, pratiche e clienti, ma anche calcoli, compensi, "
      "preventivi, fatture e ricerche giuridiche."),
     (re.compile(r"(, da [^.]+)\. Oggetto: "), r"\1: "),
+    (re.compile(r"^Giudice indicato: (?=dott\.ssa|dottoressa)"), "Il giudice è la "),
+    (re.compile(r"^Giudice indicato: "), "Il giudice è "),
+    (re.compile(r"^Fascicoli: \d+\. (.+?)\. \d+\. (.+?)\. Quale vuoi approfondire\?$"),
+     r"Ho trovato due pratiche: \1; e \2. Quale vuole approfondire?"),
     (re.compile(r"(?:(?<=^)|(?<=\. ))Controparte registrata: "), "La controparte è "),
     (re.compile(r"(?:(?<=^)|(?<=\. ))Giudice: (?=dott\.ssa|dottoressa)"), "Il giudice è la "),
     (re.compile(r"(?:(?<=^)|(?<=\. ))Giudice: (?=dott\.|dottor)"), "Il giudice è il "),
@@ -200,6 +204,45 @@ def _indirizzo(m: re.Match) -> str:
     return m[0].replace("@", " chiocciola ").replace(".", " punto ").replace("-", " trattino ").replace("_", " trattino basso ")
 
 
+# Al telefono con l'avvocato si dà del Lei: forme della seconda persona che compaiono nei testi scritti.
+_LEI = [(r"\bvuoi\b", "vuole"), (r"\bpuoi\b", "può"), (r"\bPuoi\b", "Può"), (r"\bDimmi\b", "Mi dica"),
+        (r"\bdimmi\b", "mi dica"), (r"\bIndicami\b", "Mi indichi"), (r"\bindicami\b", "mi indichi"),
+        (r"\bIndica\b", "Indichi"), (r"\bScegli\b", "Scelga"), (r"\bApri\b", "Apra"), (r"\bapri\b", "apra"),
+        (r"\bRiprova\b", "Riprovi"), (r"\briprova\b", "riprovi"), (r"\bti chiedo\b", "le chiedo"),
+        (r"\bTi chiedo\b", "Le chiedo"), (r"\bti restituisco\b", "le restituisco"), (r"\bper aiutarti\b", "per aiutarla"),
+        (r"\bPer aiutarti\b", "Per aiutarla"), (r"\bassisti\b", "assiste"), (r"\bhai ricevuto\b", "ha ricevuto"),
+        (r"\bAttendi\b", "Attenda"), (r"\bscrivili\b", "li scriva"), (r"\bcompilali\b", "li compili"),
+        (r"\bti serve\b", "le serve"), (r"\bdarti\b", "darle"), (r"\bdirti\b", "dirle"), (r"\bscegli\b", "scelga"), (r"\bti servono\b", "le servono"), (r"\bvuoi\b", "vuole")]
+
+
+def scelta_parlata(testo: str) -> str:
+    """Le scelte numerate scritte («1. … (procedimento civile) 2. … (procedimento penale)») diventano una domanda breve."""
+    m = re.search(r"\s1\.\s", testo)
+    if not m:
+        return testo
+    opzioni = re.findall(r"\((?:strumento: )?([^()]{2,60})\)", testo[m.start():])
+    if not opzioni:
+        return testo
+    premessa = re.split(r"(?<=[.!?])\s+", testo[:m.start()].strip(), maxsplit=1)[0]
+    domanda = " o ".join(dict.fromkeys(opzioni[:3]))
+    return f"{premessa} Intende {domanda}?".strip() if len(opzioni) > 1 else f"{premessa} Intende {domanda}?".strip()
+
+
+def senza_ripetizioni(testo: str) -> str:
+    """Al telefono non si ripete in coda un riferimento già detto («… alle 10. RG 1234/2025, Tribunale di Bari.»)."""
+    frasi = re.split(r"(?<=[.!?])\s+", testo.strip())
+    while len(frasi) > 1 and len(frasi[-1]) < 80 and frasi[-1].rstrip(".") in " ".join(frasi[:-1]):
+        frasi.pop()
+    testo = " ".join(frasi)
+    return re.sub(r"\b([Ii])l (oggi|domani|dopodomani)\b", lambda m: m[2] if m[1] == "i" else m[2].capitalize(), testo)
+
+
+def del_lei(testo: str) -> str:
+    for forma, sostituto in _LEI:
+        testo = re.sub(forma, sostituto, testo)
+    return testo
+
+
 def dettagli_parlati(testo: str) -> str:
     """Titoli, preposizioni con gli uffici, telefoni e indirizzi email come si dicono a voce."""
     testo = re.sub(r"(?<=\w) c\. (?=[A-ZÀ-Ú])", " contro ", testo)
@@ -211,7 +254,7 @@ def dettagli_parlati(testo: str) -> str:
     for regola, sostituti in _PREPOSIZIONI:
         testo = regola.sub(lambda m: sostituti[m[1]] + ("" if sostituti[m[1]].endswith("’") else " ") + m[2], testo)
     testo = re.sub(r"\s+/\s+", " o ", testo)
-    return re.sub(r"\s+-\s+", ", ", testo)
+    return senza_ripetizioni(del_lei(re.sub(r"\s+-\s+", ", ", testo)))
 
 
 _VOCE_PEC = re.compile(r"(\d\d/\d\d/\d{4} alle \d\d:\d\d), da (.+?)\. Oggetto: (.+?)\.(?= \d\d/\d\d/\d{4} alle| Di’|$)")
@@ -244,6 +287,7 @@ def colloquio_parlato(testo: str, rif: date | None = None) -> str:
     parlato = re.sub(r"^([^.]* ha (?:un|una|un’)[ ’]?[^.]+)\. (?!\1)([^.]+\.)$",
                      lambda m: f"{m[1]}: {m[2][:1].lower() + m[2][1:]}", parlato)
     parlato = re.sub(r"^(.+?)\. Telefono: ([^.]+?)\. (?:PEC|Email): (\S+?)\.$", r"\1: il telefono è \2; l’indirizzo di posta certificata è \3.", parlato)
+    parlato = re.sub(r"^([^.:]+?)\. Telefono: ([^.]+?)\.$", r"Il telefono di \1 è \2.", parlato)
     for regola, sostituto in _RITOCCHI:
         parlato = regola.sub(sostituto, parlato)
     return _maiuscole(dettagli_parlati(parlato.strip()))
@@ -264,6 +308,8 @@ _INTESTAZIONI = re.compile(r"^\s*(?:#+\s*)?\**\s*(?:sintesi operativa|in sintesi
                            re.IGNORECASE | re.MULTILINE)
 
 
+_OCCUPATO = re.compile(r"Hai già altre richieste a Lex in corso|Attendi che finiscano prima di inviarne")
+_SOVRACCARICO = re.compile(r"Il server è sotto carico|La richiesta è stata interrotta per non bloccare")
 _ASTENSIONE = re.compile(r"^(?:Le fonti disponibili non bastano|La richiesta richiede una verifica aggiuntiva)")
 
 
@@ -325,7 +371,8 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, doma
     testo = _INTESTAZIONI.sub("", testo)
     testo = _SEZIONE.sub("", testo)
     # Note di metodo e di provenienza: restano scritte, al telefono non si dicono.
-    testo = re.sub(r"(?m)^\s*_?Fonte:.*$", "", testo)
+    testo = re.sub(r"(?m)^\s*_?Fonte(?: ufficiale)?:.*$", "", testo)
+    testo = re.sub(r"(?m)^\s*>\s*", "", testo)
     testo = re.sub(r"(?m)^\s*-?\s*Domanda sul fascicolo aperto:[^\n]*?\.\s*$", "", testo)
     testo = re.sub(r"(?<![*\w])[*_]([^*_\n]{2,60})[*_](?![*\w])", r"\1:", testo)
     testo = testo_pulito(testo)
@@ -333,10 +380,16 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, doma
     testo = re.sub(r"\s*\n+\s*", " ", testo).strip()
     if not testo:
         testo = testo_pulito(risposta).split("\n", 1)[0]
+    if _OCCUPATO.search(risposta):
+        return "Sto ancora finendo la ricerca di prima. Mi dia un attimo e me lo richieda."
+    if _SOVRACCARICO.search(risposta):
+        return "In questo momento la ricerca è lenta e l’ho interrotta. Me lo richiede tra un minuto?"
     if _ASTENSIONE.search(testo):
         return ("Su questo non ho fonti abbastanza sicure per risponderle a voce. "
                 "Le ho lasciato scritto che cosa manca.")
-    testo = importi_parlati(testo)
+    testo = importi_parlati(scelta_parlata(testo))
+    if re.search(r"\bIntende [^?]+\?$", testo):
+        return _maiuscole(dettagli_parlati(testo))
     frasi = [f for f in re.split(r"(?<![A-Z]\.)(?<=[.!?])\s+(?=[A-ZÀÈÉÌÒÙ«\"(])", testo) if f]
     parlato, troncato = "", False
     for frase in frasi:
@@ -352,6 +405,8 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, doma
     parlato = re.sub(r"\.\s*(\((?:art|artt)\.[^)]*\))\.", r" \1.", parlato)
     parlato = re.sub(r"\.{2,}", ".", parlato)
     parlato = _maiuscole(dettagli_parlati(date_parlate(parlato, rif)))
+    if m := re.match(r"Fonti operative pertinenti trovate: (\d+)\.?$", parlato):
+        return f"Ho trovato {m[1]} fonti pertinenti: le ho messe per iscritto qui sotto, con i punti principali."
     if troncato or tecnica or mirata:
         parlato += " Il dettaglio completo glielo lascio scritto qui sotto."
     return parlato

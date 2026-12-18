@@ -147,13 +147,18 @@ def esito_parlato(testo: str) -> str:
     """Esito di un'operazione confermata, detto in breve."""
     if re.search(r"aggiunto all’Agenda|aggiunto all'Agenda", testo):
         return "Fatto, l’ho inserito in agenda."
+    if m := re.search(r"Ho registrato (?:(\d+) h)?\s*(?:(\d+) min)? in Ore lavorate", testo):
+        ore, minuti = int(m[1] or 0), int(m[2] or 0)
+        durata = " e ".join(x for x in ((f"{ore} {'ora' if ore == 1 else 'ore'}" if ore else ""),
+                                         (f"{minuti} minuti" if minuti else "")) if x)
+        return f"Fatto, ho registrato {durata} nel timesheet."
     return testo
 
 
 # ---------------------------------------------------------------- compensi forensi (D.M. 55/2014, D.M. 147/2022)
 # Domanda parlata → comando del calcolatore nativo di Lex AI (lex/http_compensi_forensi.py), che applica i parametri.
 _COMPENSI = re.compile(r"\b(?:quanto (?:mi|ci|gli|le) spetta|quanto (?:posso|possiamo|devo) chiedere|quanto (?:chiedo|prendo|fatturo)|"
-                       r"compens\w*|parcella|notula|onorari\w*|parametri forensi)\b")
+                       r"compens\w*|preventiv\w* (?:per|di) (?:una|un) (?:causa|giudizio|ricorso|decreto|procediment\w*|appello|separazione|divorzio)|parcella|notula|onorari\w*|parametri forensi)\b")
 _PROCEDIMENTI = [  # (parole dette, codice del catalogo, area del catalogo) — dal più specifico al più generico
     (r"opposizione (?:a|al) decreto ingiuntivo.*giudice di pace", "civile_opposizione_monitorio_gdp", "Civile di cognizione"),
     (r"opposizione (?:a|al) decreto ingiuntivo", "civile_opposizione_monitorio", "Civile di cognizione"),

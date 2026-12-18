@@ -15,6 +15,7 @@ from web.services import lex_colloquio_fonti as db
 from web.services.lex_colloquio_ponte import aggiorna_storia, attivo as ponte_attivo
 from web.services.lex_voce_naturale import colloquio_parlato
 from web.services.lex_colloquio_seguiti import seguito
+from web.services.lex_colloquio_panoramica import panoramica
 
 
 def norm(value):
@@ -277,7 +278,7 @@ _OPERAZIONE = "Posso consultare i dati, ma non eseguire operazioni"
 # (calcolatori, tariffe, economia dello studio, ricerca giuridica, redazione).
 _MATERIE_LEX_AI = re.compile(
     r"\b(?:consigli\w*|suggeri\w*|cosa (?:devo|dovrei|posso) (?:fare|preparare)|come (?:mi )?prepar\w*|strategi\w*|"
-    r"cosa ne pensi|differenza tra|che differenza|entro quan\w*|come si (?:calcol|propon|notific|deposit)\w*|"
+    r"cosa ne pensi|differenza tra|che differenza|entro quan\w*|come (?:si )?(?:calcol|propon|notific|deposit|nomin|impugn|redig|iscriv|introduc|instaur)\w*|cosa cambia|riforma \w+|cosa prevede|cosa dice (?:la legge|il codice|l art\w*)|"
     r"quanto (?:mi|ci|gli|le) spetta|quanto (?:posso|possiamo|devo) chiedere|quanto (?:chiedo|prendo|fatturo)|"
     r"costo della (?:causa|difesa)|contributo unificato|marca da bollo|spese di giustizia|compens\w*|parcell\w*|onorar\w*|parametri forensi|"
     r"preventiv\w*|fattur\w*|incass\w*|pagament\w*|prima nota|timesheet|ore lavorate|calcol\w*|"
@@ -354,9 +355,16 @@ def _turno_operazione(question, state, storia, opened):
 
     if deposito := deposito_a_voce(question):
         return deposito, "", {}, None
+    from web.services.lex_colloquio_comandi import ore_a_voce
+
+    if ore := ore_a_voce(question):
+        domanda, comando = ore
+        return domanda, "Timesheet", ({"conferma_lex": comando} if comando else {}), None
     sospesa = state.pop("operazione", "")
     richiesta = f"{sospesa} {question}" if sospesa else question
-    if not (_OPERAZIONI_LEX_AI.search(q) or sospesa):
+    from web.services.lex_colloquio_operazioni import comando_compensi
+
+    if not (_OPERAZIONI_LEX_AI.search(q) or sospesa) or (not sospesa and any(comando_compensi(question))):
         return None
     oggi = datetime.now(db.ROME).date()
     comando, chiarimento = comando_appuntamento(operazione_per_lex_ai(richiesta), oggi)
@@ -376,7 +384,8 @@ def _turno_compensi(question, state, storia, opened):
     if not ponte_attivo():
         return None
     sospesa = state.pop("compensi", "")
-    seguito_calcolo = state.get("via_compensi") and re.search(r"\d|mila|milion|decreto|appello|tar|lavoro|penale|"
+    seguito_calcolo = state.get("via_compensi") and not re.search(r"contribut|spese|bollo|marca", norm(question)) \
+        and re.search(r"\d|mila|milion|decreto|appello|tar|lavoro|penale|"
                                                               r"precetto|giudice di pace|cassazione|complessita", norm(question))
     richiesta = f"{sospesa} {question}" if sospesa else (f"compenso {question}" if seguito_calcolo else question)
     comando, chiarimento = comando_compensi(richiesta)
@@ -438,6 +447,7 @@ def dialogue(question, token, opened="", interrupted=""):
             return {"text": "Il contesto è scaduto. Indica di nuovo il cliente o il fascicolo.", "context": "", "source": ""}
     repair = state.pop("repair", None)
     storia = state.pop("storia", None) or []
+    ultimo = state.pop("ultimo_fascicolo", "") or state.get("case", "")
     pause_voice = False
     lex_ai = None
     try:
@@ -465,6 +475,8 @@ def dialogue(question, token, opened="", interrupted=""):
                 text, source, state = clarification
             else:
                 text, source, state = colloquio("Prossima udienza di questa pratica", {"case": key}, key)
+        elif ponte_attivo() and (risposta_panoramica := panoramica(question, dict(state, ultimo_fascicolo=ultimo))) is not None:
+            text, source, state = risposta_panoramica
         elif ponte_attivo() and (risposta_seguito := seguito(question, state)) is not None:
             text, source, state = risposta_seguito
         elif (compensi := _turno_compensi(question, state, storia, opened)) is not None:
@@ -499,6 +511,9 @@ def dialogue(question, token, opened="", interrupted=""):
     voice = lex_ai[1] if lex_ai else colloquio_parlato(text)
     if ponte_attivo() and not interrupted:
         state["storia"] = storia
+        # La pratica di cui si sta parlando resta il riferimento dei seguiti («ci sono documenti?»).
+        if state.get("case") or ultimo:
+            state["ultimo_fascicolo"] = state.get("case") or ultimo
         aggiorna_storia(state, question, voice)
     result = {"text": text, "voice": voice, "source": source, "context": signer.dumps(state) if state else ""}
     if pause_voice:

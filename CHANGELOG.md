@@ -53,6 +53,11 @@ Unisce alla 2.499.0 in produzione il lavoro fatto sul PC dello studio dal 30/11 
 - A voce si possono prendere note su una pratica, preparare un atto con l'anagrafica (letto in sintesi e salvato solo con «sì, salva»), rileggere una bozza di email o PEC e chiederne l'invio, correggere un passaggio di una bozza conservando la versione precedente, leggere un articolo o un comma dal testo ufficiale, calcolare un termine dicendo la data.
 - Conferme più sicure: un «ok» non conferma più nulla; invii ed eliminazioni partono solo con «confermo l'invio» o «confermo l'eliminazione», dopo che Lex ha ripetuto che cosa farà. Ogni pulsante di conferma di Lex AI, anche dentro le schede, diventa una domanda a voce.
 - Corretto il salvataggio della bozza di un atto composta in chat, che rispondeva sempre «La conferma non è più valida»; l'elenco dei documenti detto a voce usa i nomi veri.
+- «Le mie note»: raccolta personale delle note dell'avvocato, dettate a Lex («prendi nota», «leggimi le mie note», «elimina la nota…») o scritte dalla nuova pagina dell'Agenda; ogni utente vede solo le proprie e ogni salvataggio o eliminazione a voce chiede la conferma.
+- «Riassumilo» dà un riassunto da avvocato del documento (parti e oggetto dal fascicolo, richieste, motivi, decisione, udienza, termini e importi citati dal testo, con la pagina quando c'è) e dice quando il testo non dà nulla di certo; i nomi dei documenti si dicono senza estensione e senza codici del deposito.
+- Dentro una pratica Lex non chiede più «civile o penale?»: usa la materia del fascicolo.
+- Correzione a voce e in chat dei documenti Word e di testo caricati: proposta riletta, applicata solo con «sì, applica», sempre su una nuova versione con l'originale conservato; documenti firmati e PDF non si modificano.
+- Sicurezza: i comandi della segretaria verificano l'accesso al fascicolo prima di leggere, elencare o nominare qualcosa.
 
 **Unione e controlli**
 - Unione con GitHub main senza perdite: bundle React ricompilato, OpenAPI e inventari dei test rigenerati, impronta dello script di Lex ricalcolata.

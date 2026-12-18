@@ -1,0 +1,1 @@
+import{t as e}from"./LegalSkillsReviewPage-_6W6tuWj.js";import{en as t}from"./lettura-fascicolo-DGBQVqF6.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as ReviewerQueuePage};

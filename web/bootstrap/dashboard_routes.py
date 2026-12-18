@@ -44,6 +44,13 @@ def register_dashboard_routes(
     @app.route("/agenda")
     def agenda_view():
         return render_react_shell_response("agenda")
+    @app.route("/agenda/note")
+    def note_avvocato_view():
+        # Raccolta personale delle note (web/blueprints/api_v1_note_avvocato.py): stessi permessi di lettura dell'Agenda.
+        if (negato := _agenda_non_autorizzato("agenda.leggi")) is not None:
+            return negato
+        return render_react_shell_response("agenda/note")
+
     @app.route("/agenda/nuovo", methods=["GET", "POST"])
     def nuovo_appuntamento():
         if request.method == "GET":

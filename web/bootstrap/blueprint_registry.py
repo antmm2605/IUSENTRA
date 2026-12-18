@@ -68,6 +68,12 @@ BLUEPRINT_REGISTRY: tuple[BlueprintRegistration, ...] = (
         "/api/v1/ui/schede-fonti",
     ),
     BlueprintRegistration(
+        "api_v1_note_avvocato",
+        "web.blueprints.api_v1_note_avvocato",
+        "api_v1_note_avvocato",
+        "/api/v1/ui/note-avvocato",
+    ),
+    BlueprintRegistration(
         "api_v1_conoscenza",
         "web.blueprints.api_v1_conoscenza",
         "api_v1_conoscenza",

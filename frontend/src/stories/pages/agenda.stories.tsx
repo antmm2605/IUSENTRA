@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
 
 import { AgendaImportPage } from '../../components/AgendaImportPage'
+import { NoteAvvocatoPage } from '../../components/NoteAvvocatoPage'
 import ControlloStudioPage from '../../components/ControlloStudioPage'
 import { AgendaPage } from '../../components/AgendaPage'
 import { NuovaScadenzaPage } from '../../components/NuovaScadenzaPage'
@@ -24,6 +25,7 @@ type Story = StoryObj<typeof meta>
 export const PianoGiornaliero: Story = createPageStory({ sourcePath: 'src/pages/daily-plan/OggiPage.tsx', title: 'Oggi – piano giornaliero', render: () => <OggiPage /> })
 export const Calendario: Story = createPageStory({ sourcePath: 'src/components/AgendaPage.tsx', title: 'Agenda', render: () => <AgendaPage /> })
 export const ImportazioneCalendario: Story = createPageStory({ sourcePath: 'src/components/AgendaImportPage.tsx', title: 'Importa calendario', render: () => <AgendaImportPage /> })
+export const NoteDellAvvocato: Story = createPageStory({ sourcePath: 'src/components/NoteAvvocatoPage.tsx', title: 'Le mie note', render: () => <NoteAvvocatoPage /> })
 export const NuovoAppuntamento: Story = createPageStory({ sourcePath: 'src/components/NuovoAppuntamentoPage.tsx', title: 'Nuovo appuntamento', render: () => <NuovoAppuntamentoPage /> })
 export const Scadenziario: Story = createPageStory({ sourcePath: 'src/components/ScadenziarioPage.tsx', title: 'Scadenziario', render: () => <ScadenziarioPage /> })
 export const NuovaScadenza: Story = createPageStory({ sourcePath: 'src/components/NuovaScadenzaPage.tsx', title: 'Nuova scadenza', render: () => <NuovaScadenzaPage /> })

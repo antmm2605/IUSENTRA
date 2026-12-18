@@ -163,10 +163,19 @@ def proposta(blocchi: list) -> tuple[str, str, str]:
         for chiave, intro in (("oggetto", "oggetto"), ("testo", "testo"), ("messaggio", "testo")):
             if (valore := campo(chiave)) and valore not in parlato:
                 parlato += f"; {intro}: {valore}"
+    elif nota and titolo == "Le mie note":
+        parlato = f"Aggiungo alle sue note: «{nota}»"
+    elif campo("nota da eliminare"):
+        parlato = f"Elimino dalle sue note: «{campo('nota da eliminare')}»"
     elif nota:
         parlato = f"Aggiungo alle note della pratica {titolo}: «{nota}»"
     elif campo("nuove note"):
         parlato = f"Sostituisco le note della pratica {titolo} con: «{campo('nuove note')}»"
+    elif attuale and proposto and "correzione documento" in azione:
+        from web.services.lex_segretaria_documenti import nome_umano
+
+        parlato = (f"Nel documento «{nome_umano(titolo)}» sostituisco «{attuale}» con «{proposto}». "
+                   "Salvo una nuova versione: l’originale resta nello storico del documento")
     elif attuale and proposto:
         parlato = (f"Nella bozza {nome} sostituisco «{attuale}» con «{proposto}». "
                    "La versione precedente resta nello storico del documento")

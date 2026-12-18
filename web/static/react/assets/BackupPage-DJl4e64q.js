@@ -1,0 +1,1 @@
+import{t as e}from"./ImpostazioniPage-CZ-I_WdC.js";import{en as t}from"./lettura-fascicolo-DGBQVqF6.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as BackupPage};

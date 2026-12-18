@@ -305,7 +305,7 @@ _DESINENZE_VOCALI = re.compile(r"\b(fissa|prenota|sposta|crea|registra|segna|agg
 
 
 # Chiavi del contesto che indicano una richiesta lasciata a metà (conferma, dato mancante, offerta).
-_IN_SOSPESO = ("conferma_lex", "operazione", "nota_generale", "atto_in_sospeso", "offer", "offerta", "compensi", "pending")
+_IN_SOSPESO = ("conferma_lex", "operazione", "atto_in_sospeso", "offer", "offerta", "compensi", "pending")
 
 
 _CONGEDO_FINALE = re.compile(r".*\b(?:a dopo|a domani|a presto|ciao|arrivederci|buona serata|buona giornata|buon lavoro)$")
@@ -482,6 +482,9 @@ def _turno_norma(question, state, storia, opened):
     if norm(question) in {"continua", "avanti", "prosegui", "vai avanti"} and not any(
             state.get(k) for k in ("norma", "lettura", "more", "history", "resto", "hearing_refs", "pec_refs", "choices")):
         return "Non ho una lettura in corso. Mi dica che cosa vuole che le legga.", "", state
+    if re.fullmatch(r"(?:riassumi(?:lo|la|melo|mela)?|fammi (?:un|il) riassunto|in breve|sintesi)", norm(question)):
+        # «Riassumilo» senza un documento aperto non è una domanda di diritto: si chiede quale documento.
+        return "Non ho un documento aperto da riassumere. Mi dica quale documento vuole che le legga.", "", state
     return turno_norma(question, state, storia, opened)
 
 
@@ -657,6 +660,11 @@ def dialogue(question, token, opened="", interrupted=""):
 
         if chiede_lettura_per_esteso(question):
             voice = codici_riservati(voice, per_esteso=True)
+    if ponte_attivo():
+        # I nomi dei documenti si dicono senza estensione e senza codici del deposito.
+        from web.services.lex_segretaria_documenti import voce_documenti
+
+        voice = voce_documenti(voice)
     if ponte_attivo() and not interrupted:
         state["storia"] = storia
         # La pratica di cui si sta parlando resta il riferimento dei seguiti («ci sono documenti?»).

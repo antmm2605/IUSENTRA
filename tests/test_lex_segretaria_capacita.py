@@ -50,6 +50,16 @@ class LexFinto:
         if d.startswith("crea una scadenza"):
             return self._proposta(re.search(r"“(.+?)”", domanda)[1], {"Scadenza": "2027-01-15"},
                                   "Conferma creazione scadenza", "Conferma creazione scadenza")
+        if d.startswith("aggiungi alle mie note"):
+            return self._proposta("Le mie note", {"Nota da aggiungere": re.search(r"“(.+?)”", domanda)[1]},
+                                  "Conferma nuova nota", "Conferma nuova nota")
+        if d.startswith("elimina la mia nota id"):
+            return self._proposta("Le mie note", {"Nota da eliminare": "Comprare le marche da bollo"},
+                                  "Conferma eliminazione nota", "Conferma eliminazione nota")
+        if d.startswith("correggi nel documento id"):
+            prima, dopo = re.search(r"il testo «(.+?)» con «(.+?)»", domanda).groups()
+            return self._proposta("Diffida Rossi.docx", {"Fascicolo": "Rossi c. Beta", "Testo attuale": prima, "Testo proposto": dopo},
+                                  "Conferma correzione documento", "Conferma correzione documento", nella_scheda=True)
         if d.startswith("aggiungi in chat la nota"):
             # Come lex/http_modifica_dati_fascicolo.py: pulsante con il codice ma senza «requires_confirmation».
             return self._proposta("Rossi c. Beta", {"Nota da aggiungere": re.search(r"“(.+?)”", domanda)[1]},
@@ -107,7 +117,7 @@ class LexFinto:
 
 
 @pytest.fixture
-def chiamata(monkeypatch):
+def chiamata(monkeypatch, tmp_path):
     from flask import Flask, g
 
     from web.blueprints.topbar import topbar
@@ -134,6 +144,7 @@ def chiamata(monkeypatch):
         g.utente_corrente = SimpleNamespace(id="avv", username="avv", nome_completo="Mario Bianchi", ruolo="AVVOCATO",
                                             ha_permesso=lambda permesso: True)
         g.tenant = SimpleNamespace(id="studio", slug="studio")
+        g.data_paths = {"STUDIO_DB": str(tmp_path / "studio" / "studio.db")}
 
     with app.test_client() as client:
         with client.session_transaction() as sessione:
@@ -157,7 +168,8 @@ def chiamata(monkeypatch):
                 _identita()
                 return context_signer().loads(contesto["valore"]) if contesto["valore"] else {}
 
-        yield SimpleNamespace(dico=dico, lex=lex, stato=stato, app=app, nuova=lambda: contesto.update(valore=""))
+        yield SimpleNamespace(dico=dico, lex=lex, stato=stato, app=app, nuova=lambda: contesto.update(valore=""),
+                              pratica=pratica, identita=_identita)
 
 
 # ---------------------------------------------------------------- apertura
@@ -200,7 +212,7 @@ SCRITTURE = [
     ("eliminazione appuntamento", "Elimina l'appuntamento con Rossi di domani", "",
      r"[Ee]limina l'appuntamento con Rossi di domani", "eliminazione", "confermo l'eliminazione", "Elimino «Incontro con Rossi»"),
     ("cestino documenti", "Sposta nel cestino il documento ricorso.pdf del fascicolo Rossi", "",
-     r"[Ss]posta nel cestino il documento ricorso\.pdf del fascicolo Rossi", "eliminazione", "sì, elimina", "Sposto nel cestino «ricorso.pdf»"),
+     r"[Ss]posta nel cestino il documento ricorso\.pdf del fascicolo Rossi", "eliminazione", "sì, elimina", "Sposto nel cestino «ricorso"),
 ]
 
 
@@ -242,15 +254,13 @@ def test_annulla_non_scrive(chiamata, frase, aperto):
     assert chiamata.lex.scritture == []
 
 
-def test_nota_generale_diventa_promemoria_con_giorno_ora_e_conferma(chiamata):
-    assert "promemoria in agenda" in chiamata.dico("Prendi nota: comprare le marche da bollo")["text"]
-    assert chiamata.lex.comandi == []
-    assert chiamata.dico("domani")["text"] == "A che ora?"
-    proposta = chiamata.dico("alle 9")
-    assert re.fullmatch(r"crea un promemoria “Nota: Comprare le marche da bollo” il \d\d/\d\d/\d{4} alle 09:00", chiamata.lex.comandi[-1])
-    assert "Nota: Comprare le marche da bollo" in proposta["voice"] and chiamata.lex.scritture == []
-    chiamata.dico("sì, confermo")
-    assert len(chiamata.lex.scritture) == 1
+def test_nota_generale_va_nella_raccolta_delle_note_con_conferma(chiamata):
+    proposta = chiamata.dico("Prendi nota: comprare le marche da bollo")
+    assert chiamata.lex.comandi == ["aggiungi alle mie note “Comprare le marche da bollo”"]
+    assert "Aggiungo alle sue note: «Comprare le marche da bollo». Confermo?" in proposta["voice"] and chiamata.lex.scritture == []
+    assert "conferma esplicita" in chiamata.dico("ok")["text"] and chiamata.lex.scritture == []
+    chiamata.dico("sì, salva")
+    assert chiamata.lex.scritture == [f"Conferma nuova nota {NONCE}"]
 
 
 def test_bozza_di_atto_con_anagrafica_letta_in_sintesi_e_salvata_solo_con_conferma(chiamata):
@@ -323,8 +333,9 @@ def test_correzione_di_una_bozza_con_conferma_e_versione_precedente(chiamata, mo
 
 def test_correzione_senza_bozze_lo_dice_e_non_inventa(chiamata, monkeypatch):
     monkeypatch.setattr("web.services.bozze_passi_runtime.payload_bozze", lambda fid: {"bozze": []})
+    monkeypatch.setattr("web.services.lex_lettura_atti.nomi_visibili", lambda pratica: {})
     risposta = chiamata.dico("Correggi il documento: sostituisci dieci giorni con quindici giorni", "F1")
-    assert "non ci sono bozze che posso correggere a voce" in risposta["text"] and chiamata.lex.comandi == []
+    assert "non ci sono documenti Word o di testo né bozze che posso correggere" in risposta["text"] and chiamata.lex.comandi == []
 
 
 def test_ore_lavorate_con_conferma(chiamata):

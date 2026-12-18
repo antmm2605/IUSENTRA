@@ -155,6 +155,10 @@ def nome_richiesto(question):
     return rest.strip()
 
 
+_BUSTA_O_RICEVUTA = re.compile(r"\s*(?:COPIA NON CRITTOGRAFATA\b|DEPOSITO TELEMATICO\b|ACCETTAZIONE\s*:|CONSEGNA\s*:|"
+                               r"AVVISO DI (?:NON |MANCATA )?\w+\s*:|POSTA CERTIFICATA\b)", re.IGNORECASE)
+
+
 def documenti(case):
     return sorted((d for d in case.documenti if not getattr(d, "eliminato_il", "")),
                   key=lambda d: db.instant(d.data_caricamento) or datetime.min, reverse=True)
@@ -892,6 +896,12 @@ def leggi_atto(question, q, state, opened):
         if cerca_rinvio and (not kind or kind[1] == "provvedimento"):
             pattern = "decreto|ordinanza|sentenza|provvedimento|verbale"
         docs = seleziona(case, docs, pattern, letture, names)
+        # «Leggimi il ricorso» è l'atto, non il messaggio di posta con cui è stato depositato o notificato: buste e
+        # ricevute si scelgono solo se con quel nome non c'è altro.
+        atti = [d for d in docs if not _BUSTA_O_RICEVUTA.match(str(names.get(id(d)) or getattr(d, "nome", "")))
+                and not str(getattr(d, "nome", "")).lower().endswith((".eml", ".msg"))]
+        if atti and not cerca_rinvio:
+            docs = atti
     if cerca_rinvio:
         return _cerca_rinvio(case, docs, names, letture)
     if not docs:
@@ -1209,6 +1219,13 @@ def leggi_atto(question, q, state, opened):
                  "udienza": "Per l’udienza", "termini": "Il termine indicato"}.get(tema, tema)
         return intro + (f"{title}: «{sample}»" if sample else
                         f"Non trovo un passaggio esplicito su {tema}. Verifichi l’originale."), source, after
+    if re.search(r"\b(?:riassum\w*|riassunto|sintesi|in breve|di cosa parla)\b", q):
+        # Riassunto da avvocato: dati del fascicolo, fatti ancorati e passaggi letterali (lex_segretaria_documenti).
+        from web.services.lex_segretaria_documenti import riassunto
+
+        composto = riassunto(case, doc, name, body, origine, estrai)
+        if composto:
+            return composto, source, after
     if re.search(r"\b(?:analizz\w*|esamina|riassum\w*|dice|contenuto|prevede)\b", q):
         samples = []
         for tag in TEMI:

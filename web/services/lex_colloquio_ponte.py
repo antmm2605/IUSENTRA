@@ -181,6 +181,35 @@ def risposta_di_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tu
     return grezzo.strip(), blocchi
 
 
+_CHIEDE_LA_MATERIA = re.compile(r"non dice se il procedimento è (?:civile|penale)|Intende (?:il )?(?:procedimento|processo) "
+                                r"(?:civile|penale|amministrativo|tributario) o (?:il )?(?:procedimento|processo) "
+                                r"(?:civile|penale|amministrativo|tributario)", re.IGNORECASE)
+
+
+def _con_la_materia_della_pratica(domanda: str, grezzo: str, stato: dict[str, Any], aperto: str) -> tuple[str, list] | None:
+    """Se Lex AI chiede «civile o penale?» e la chiamata è dentro una pratica, vale la materia della pratica.
+
+    Chiedere è l'ultima risorsa: la domanda viene riproposta con la materia che il fascicolo dichiara (tipo di
+    procedimento, area, ufficio). Se il fascicolo non lo dice con sicurezza, resta la domanda di Lex AI.
+    """
+    if not _CHIEDE_LA_MATERIA.search(grezzo or ""):
+        return None
+    from web.services import lex_colloquio_fonti as db
+    from web.services.lex_segretaria_documenti import materia_del_fascicolo
+
+    chiave = aperto or fascicolo_della_domanda(domanda, stato)
+    try:
+        materia = materia_del_fascicolo(db.case_by_id(chiave)) if chiave else ""
+    except Exception:  # fascicolo non leggibile: si lascia la domanda di chiarimento
+        materia = ""
+    if not materia:
+        return None
+    seconda = risposta_di_lex(f"{domanda.rstrip(' ?.!')} nel procedimento {materia}?", stato, aperto)
+    if not seconda or not seconda[0] or _CHIEDE_LA_MATERIA.search(seconda[0]):
+        return None
+    return f"Per questa pratica, che è un procedimento {materia}: {seconda[0]}", seconda[1]
+
+
 def chiedi_a_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tuple[str, str, str, str]:
     """Pone la domanda a Lex AI. Restituisce (testo scritto, testo parlato, fonte, comando di conferma in attesa)."""
     domanda = forma_impersonale(domanda)
@@ -193,6 +222,8 @@ def chiedi_a_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tuple
     if not grezzo:
         testo = "Non sono riuscito a ottenere una risposta. Può riformulare la domanda?"
         return testo, testo, "", ""
+    if precisata := _con_la_materia_della_pratica(domanda, grezzo, stato, aperto):
+        grezzo, blocchi = precisata
     from web.services.lex_colloquio_operazioni import proposta
 
     scritto_proposta, parlato_proposta, conferma = proposta(blocchi)

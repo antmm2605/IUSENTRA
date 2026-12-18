@@ -141,44 +141,51 @@ def _nota(question: str, state: dict, opened: str, oggi: date) -> dict | None:
                       stato={"operazione": question[:240]})
     if chiave:
         return _esito(f"aggiungi in chat la nota “{testo}” al fascicolo id {chiave}", aperto=chiave)
-    return _esito(chiarimento=("La nota non è legata a una pratica: gliela segno come promemoria in agenda. "
-                               "Per quale giorno e a che ora?"), stato={"nota_generale": testo[:200]})
+    # Nota non legata a una pratica: va nella raccolta personale dell'avvocato (lex/http_note_avvocato.py).
+    return _esito(f"aggiungi alle mie note “{testo}”")
 
 
-def nota_generale_in_sospeso(question: str, state: dict, oggi: date) -> dict | None:
-    """Giorno e ora del promemoria per una nota generale già dettata («domani alle 9»)."""
-    from web.services.lex_colloquio_comandi import _data, _ora
+_LEGGI_NOTE = re.compile(r"(?:(?:mi )?(?:leggi\w*|mostra\w*|dimmi|dica|elenca\w*|rileggi\w*|quali sono|che|quali|quante) )?(?:le |sono le )?"
+                         r"(?:mie |sue )?note(?: personali| generali)?(?: ho| ho preso| ci sono| che ho preso)?")
+_ELIMINA_NOTA = re.compile(r"(?:elimina\w*|cancella\w*|togli\w*) (?:la |quella )?(?:mia )?(?:nota|appunto)(?: (?:sulle|sulla|sugli|sul|sui|su|della|delle|del|di|"
+                           r"che dice|con scritto|numero)\b)? ?(.*)")
+
+
+def _note_personali(question: str, state: dict, opened: str, oggi: date) -> dict | None:
+    """«Leggimi le mie note» ed «elimina la nota sulle marche»: la raccolta personale dell'avvocato."""
+    from web.services import note_avvocato_runtime as note
     from web.services.lex_colloquio_studio import norm
 
-    testo = state.get("nota_generale")
-    if not testo:
+    q = norm(question)
+    leggi = _LEGGI_NOTE.fullmatch(q) and ("mie" in q.split() or q.startswith(("leggi", "rileggi", "mostra", "elenca")) or q == "note")
+    elimina = _ELIMINA_NOTA.fullmatch(q) if not re.search(r"\b(?:pratica|fascicolo|causa)\b", q) else None
+    if not (leggi or elimina):
         return None
-    if norm(question) in _NEGAZIONE:
-        return _esito(chiarimento="Va bene, non ho segnato nulla.")
-    giorno, ora = _data(question, oggi), _ora(question)
-    if not giorno:
-        return _esito(chiarimento="Per quale giorno le segno il promemoria?", stato={"nota_generale": testo})
-    if giorno < oggi:
-        return _esito(chiarimento="Quel giorno è già passato. Per quale giorno lo segno?", stato={"nota_generale": testo})
-    if not ora:
-        return _esito(chiarimento="A che ora?", stato={"nota_generale": testo, "nota_giorno": giorno.isoformat()})
-    return _esito(f"crea un promemoria “Nota: {testo}” il {giorno:%d/%m/%Y} alle {ora}")
+    try:
+        tutte = note.note_dell_utente(limite=200)
+    except PermissionError:
+        return _esito(chiarimento="Con il suo profilo non posso consultare le note.")
+    except Exception:  # archivio non raggiungibile: lo si dice, senza inventare un elenco
+        return _esito(chiarimento="In questo momento non riesco a leggere le sue note. Può riprovare tra poco.")
+    if not tutte:
+        return _esito(chiarimento="Non ha ancora note. Se vuole, mi dica «prendi nota» e il testo.")
+    if leggi:
+        from web.services.lex_segretaria import _quanti
 
-
-def nota_generale_ora(question: str, state: dict) -> dict | None:
-    """Solo l'ora, quando il giorno è già stato detto."""
-    from web.services.lex_colloquio_comandi import _ora
-    from web.services.lex_colloquio_studio import norm
-
-    testo, giorno = state.get("nota_generale"), state.get("nota_giorno")
-    if not (testo and giorno):
-        return None
-    if norm(question) in _NEGAZIONE:
-        return _esito(chiarimento="Va bene, non ho segnato nulla.")
-    ora = _ora(question) or _ora("alle " + question.strip())
-    if not ora:
-        return _esito(chiarimento="Mi dice l’ora, per esempio «alle 9»?", stato={"nota_generale": testo, "nota_giorno": giorno})
-    return _esito(f"crea un promemoria “Nota: {testo}” il {date.fromisoformat(giorno):%d/%m/%Y} alle {ora}")
+        dette = tutte[:5]
+        elenco = " ".join(f"{i}. {n.testo.rstrip('.')}, del {note.data_it(n.creata_il)[:10]}." for i, n in enumerate(dette, 1))
+        resto = f" Le altre {len(tutte) - len(dette)} le trova nella pagina Le mie note dell’Agenda." if len(tutte) > len(dette) else ""
+        return _esito(chiarimento=f"Ha {_quanti(len(tutte), 'nota', 'note')}. {elenco}{resto}", tipo="lettura")
+    ordinali = {"prima": 0, "seconda": 1, "terza": 2, "quarta": 3, "quinta": 4, "ultima": 0, "1": 0, "2": 1, "3": 2, "4": 3, "5": 4}
+    parole = [w for w in elimina[1].split() if len(w) > 2]
+    if len(parole) == 1 and parole[0] in ordinali and len(tutte) > ordinali[parole[0]]:
+        scelte = [tutte[ordinali[parole[0]]]]
+    else:
+        scelte = [n for n in tutte if parole and all(w in norm(n.testo).split() for w in parole)]
+    if len(scelte) != 1:
+        return _esito(chiarimento=("Quale nota elimino? Mi dica qualche parola del testo, oppure «la prima» dopo averle fatte leggere."
+                                   if not scelte else f"Ci sono {len(scelte)} note con queste parole. Mi dica qualche parola in più."))
+    return _esito(f"elimina la mia nota id {scelte[0].id}")
 
 
 # ---------------------------------------------------------------- atti
@@ -274,11 +281,12 @@ def _correzione(question: str, state: dict, opened: str, oggi: date) -> dict | N
     if not _accessibile(chiave):  # nessun elenco e nessun titolo di bozza senza accesso al fascicolo
         return _esito(chiarimento=NON_ACCESSIBILE)
     bozze = payload_bozze(chiave).get("bozze") or []
-    if not bozze:
-        return _esito(chiarimento=("In questa pratica non ci sono bozze che posso correggere a voce. Posso correggere le bozze "
-                                   "preparate dal software; gli altri documenti si modificano dall’editor del fascicolo, dove "
-                                   "resta lo storico delle versioni. Vuole che le prepari una bozza?"), stato={"case": chiave})
     q = norm(question)
+    if not bozze or not re.search(r"\bbozz[ae]\b", q):
+        # Documento caricato (Word o testo) oppure nessuna bozza del software: correzione su una nuova versione.
+        caricato = _correzione_documento(question, q, sostituzione, chiave, state, ci_sono_bozze=bool(bozze))
+        if caricato is not None:
+            return caricato
     scelte = [b for b in bozze if any(w in q.split() for w in norm(b["titolo"]).split() if len(w) > 4)] or bozze
     if len(scelte) > 1:
         elenco = "; ".join(f"{i}. {b['titolo']}" for i, b in enumerate(scelte[:4], 1))
@@ -311,6 +319,93 @@ def _correzione(question: str, state: dict, opened: str, oggi: date) -> dict | N
         return _esito(chiarimento="Mi ripete il testo corretto?", stato={"case": chiave})
     return _esito(f"sostituisci nella bozza dei prossimi passi id {bozza['documentoId']} del fascicolo id {chiave} "
                   f"il testo «{prima}» con «{nuovo}»", aperto=chiave, stato={"case": chiave})
+
+
+_PAROLE_VUOTE = {"correggi", "corregga", "correggere", "sostituisci", "sostituire", "modifica", "cambia", "rettifica", "documento",
+                 "documenti", "atto", "testo", "file", "nella", "nello", "nel", "della", "dello", "del", "questa", "questo", "pratica",
+                 "fascicolo", "causa", "word", "parola", "parole", "frase", "favore", "puoi", "potresti", "caricato", "quello",
+                 "quella", "bozza", "bozze"}
+
+
+def _correzione_documento(question: str, q: str, sostituzione, chiave: str, state: dict, *, ci_sono_bozze: bool) -> dict | None:
+    """Correzione di un documento caricato: sceglie il documento, verifica che si possa modificare, trova il passaggio."""
+    from lex.http_correggi_documento import TESTO, WORD, e_firmato, testo_modificabile
+    from web.services import lex_colloquio_fonti as db
+    from web.services.archivio_letture_runtime import _bytes_documento
+    from web.services.lex_colloquio_studio import norm
+    from web.services.lex_lettura_atti import documenti, nomi_visibili
+    from web.services.lex_segretaria_documenti import nome_umano
+
+    pratica = db.case_by_id(chiave)
+    if pratica is None:
+        return _esito(chiarimento=NON_ACCESSIBILE)
+    presenti = documenti(pratica)
+    nomi = nomi_visibili(pratica)
+
+    def nome(d) -> str:
+        return str(nomi.get(id(d)) or getattr(d, "nome", "") or "")
+
+    prima_del_verbo = q[:q.find(norm(sostituzione[0]).split(" ")[0])] if sostituzione else q
+    parole = [w for w in prima_del_verbo.split() if len(w) > 3 and w not in _PAROLE_VUOTE]
+    scelti = [d for d in presenti if parole and all(w in norm(nome(d)).split() for w in parole)]
+    if not scelti and state.get("atto"):
+        scelti = [d for d in presenti if str(d.id) == str(state["atto"])]
+    correggibili = [d for d in presenti if str(getattr(d, "nome", "")).casefold().endswith(WORD + TESTO) and not e_firmato(d)]
+    if not scelti:
+        if parole and not ci_sono_bozze:
+            return _esito(chiarimento="Non trovo un documento con questo nome nella pratica. Me lo dice come compare nella sezione "
+                                      "Documenti?", stato={"case": chiave})
+        if parole or (not correggibili and ci_sono_bozze):
+            return None  # si parla di una bozza del software: prosegue la correzione delle bozze
+        if not correggibili:
+            return _esito(chiarimento=("In questa pratica non ci sono documenti Word o di testo né bozze che posso correggere. "
+                                       "I PDF e gli atti firmati non si modificano: posso prepararle una bozza corretta da "
+                                       "rivedere. Vuole?"), stato={"case": chiave})
+        scelti = correggibili
+    modificabili = [d for d in scelti if d in correggibili]
+    if len(scelti) > 1 and not modificabili:
+        firmati = any(e_firmato(d) for d in scelti)
+        return _esito(chiarimento=("I documenti con questo nome sono " + ("atti firmati digitalmente o PDF" if firmati else "PDF") +
+                                   ": non li modifico. Posso prepararle una bozza corretta da rivedere. Vuole?"), stato={"case": chiave})
+    if modificabili:
+        scelti = modificabili
+    if len(scelti) > 1:
+        elenco = "; ".join(f"{i}. {nome_umano(nome(d))}" for i, d in enumerate(scelti[:4], 1))
+        return _esito(chiarimento=f"Quale documento correggo? {elenco}.", stato={"operazione": question[:240], "case": chiave})
+    documento = scelti[0]
+    detto_nome = nome_umano(nome(documento))
+    if e_firmato(documento):
+        return _esito(chiarimento=(f"«{detto_nome}» è firmato digitalmente: la firma attesta quel contenuto e non lo modifico. "
+                                   "Posso prepararle una bozza corretta da rivedere e firmare di nuovo. Vuole?"), stato={"case": chiave})
+    if not str(documento.nome).casefold().endswith(WORD + TESTO):
+        return _esito(chiarimento=(f"«{detto_nome}» non è un documento Word o di testo: non lo modifico. "
+                                   "Posso prepararle una bozza corretta da rivedere. Vuole?"), stato={"case": chiave})
+    if not sostituzione:
+        return _esito(chiarimento=f"In «{detto_nome}» che cosa sostituisco, e con che cosa? Per esempio: «sostituisci dieci giorni "
+                                  "con quindici giorni».", stato={"operazione": question[:240], "case": chiave})
+    dati = _bytes_documento(chiave, documento)
+    if not dati or e_firmato(documento, dati):
+        return _esito(chiarimento=f"Non posso modificare «{detto_nome}»: il file non è leggibile oppure è firmato.", stato={"case": chiave})
+    try:
+        testo = testo_modificabile(dati, documento.nome) or ""
+    except Exception:  # file Word danneggiato o non leggibile: nessuna proposta
+        testo = ""
+    detto, nuovo = sostituzione[1].strip(" ,;:"), _pulito(sostituzione[2], 1000)
+    nuovo = re.sub(r"\s+(?:nella|nel|della|del|sulla|sul)\s+(?:bozza|documento|atto|pratica|fascicolo)\b.*$", "", nuovo,
+                   flags=re.IGNORECASE).strip()
+    trovati = _passaggio(testo, detto)
+    if not trovati:
+        return _esito(chiarimento=f"In «{detto_nome}» non trovo «{detto}». Me lo ripete come è scritto nel testo?", stato={"case": chiave})
+    if len(trovati) > 1:
+        return _esito(chiarimento=f"«{detto}» compare {len(trovati)} volte nel documento. Mi dica qualche parola in più del "
+                                  "passaggio da correggere.", stato={"case": chiave})
+    prima = trovati[0]
+    if prima[:1].islower():
+        nuovo = nuovo[:1].lower() + nuovo[1:]
+    if not nuovo or "»" in prima or "»" in nuovo:
+        return _esito(chiarimento="Mi ripete il testo corretto?", stato={"case": chiave})
+    return _esito(f"correggi nel documento id {documento.id} del fascicolo id {chiave} il testo «{prima}» con «{nuovo}»",
+                  aperto=chiave, stato={"case": chiave})
 
 
 # ---------------------------------------------------------------- consultazioni del fascicolo
@@ -365,8 +460,8 @@ def _termine(question: str, state: dict, opened: str, oggi: date) -> dict | None
 
 def comando_segretaria(question: str, state: dict, opened: str, oggi: date) -> dict | None:
     """Traduce la richiesta; None se non è una di queste. Il risultato ha comando, chiarimento, aperto, stato."""
-    for traduttore in (lambda: nota_generale_ora(question, state), lambda: nota_generale_in_sospeso(question, state, oggi),
-                       lambda: atto_in_sospeso(question, state, opened, oggi), lambda: invio_della_bozza(question, state),
+    for traduttore in (lambda: atto_in_sospeso(question, state, opened, oggi), lambda: invio_della_bozza(question, state),
+                       lambda: _note_personali(question, state, opened, oggi),
                        lambda: _correzione(question, state, opened, oggi), lambda: _nota(question, state, opened, oggi),
                        lambda: _atto(question, state, opened, oggi), lambda: _consultazione(question, state, opened, oggi),
                        lambda: _termine(question, state, opened, oggi)):

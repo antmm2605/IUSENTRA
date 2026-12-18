@@ -870,6 +870,17 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
     if rotazione := rotazione_documento_http_payload(question, clean_spaces(data.get("fascicolo_id"))):
         return rotazione
 
+    from .http_note_avvocato import note_avvocato_http_payload
+
+    if note_avvocato := note_avvocato_http_payload(
+            question, "voce" if "colloquio" in str(data.get("page_context") or "") else "chat"):
+        return note_avvocato
+
+    from .http_correggi_documento import correggi_documento_http_payload
+
+    if correzione_documento := correggi_documento_http_payload(question, clean_spaces(data.get("fascicolo_id"))):
+        return correzione_documento
+
     from .http_metadati_documento import metadati_documento_http_payload
 
     if metadati := metadati_documento_http_payload(question, clean_spaces(data.get("fascicolo_id"))):

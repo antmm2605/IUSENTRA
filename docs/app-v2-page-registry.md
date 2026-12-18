@@ -12,7 +12,7 @@ Questo registro è generato da `scripts/react-migration/generate_app_v2_page_reg
 - Route legacy operative: 0.
 - Route App V2 dichiarate in frontend: 16.
 - Alias legacy verso App V2 in frontend: 32.
-- Route Flask GET candidate rilevate fuori manifest: 348.
+- Route Flask GET candidate rilevate fuori manifest: 349.
 
 ### Distribuzione rischio
 
@@ -732,6 +732,7 @@ Queste route non vengono promosse dalla fase 3. Sono censite per impedire che re
 | /admin/system-health | GET | web/blueprints/admin.py | non rilevato |
 | /admin/utenti-piattaforma | GET | web/blueprints/admin.py | non rilevato |
 | /agenda/export.ics | GET | web/bootstrap/calendar_routes.py | non rilevato |
+| /agenda/note | GET | web/bootstrap/dashboard_routes.py | importa_calendario.html |
 | /agenda/{id_app} | GET | web/bootstrap/dashboard_routes.py | importa_calendario.html |
 | /agenda/{id_app}/modifica | GET,POST | web/bootstrap/dashboard_routes.py | importa_calendario.html |
 | /aggiornamenti/{update_id} | GET | web/blueprints/api_v1_ricerca_legale.py | non rilevato |
@@ -833,7 +834,6 @@ Queste route non vengono promosse dalla fase 3. Sono censite per impedire che re
 | /fascicoli/{id_fasc}/quadro | GET | web/bootstrap/fascicoli_management_routes.py | non rilevato |
 | /fascicoli/{id_fasc}/wizard/{id_template} | GET | web/bootstrap/checklist_routes.py | non rilevato |
 | /fascicoli/{id_fasc}/wizard/{id_template}/completa | GET | web/bootstrap/checklist_routes.py | non rilevato |
-| /fascicoli/{id_fasc}/wizard/{id_template}/step/{int:n} | GET,POST | web/bootstrap/checklist_routes.py | non rilevato |
 
 ## Regola operativa fase 4
 

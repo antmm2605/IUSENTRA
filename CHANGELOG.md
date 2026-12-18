@@ -45,8 +45,8 @@ Unisce alla 2.499.0 in produzione il lavoro fatto sul PC dello studio dal 30/11 
 - Archivio e cestino dello studio consultabili in chat con gli stessi permessi della pagina Documenti; azioni native con conferma; originali preselezionati per l'esportazione.
 
 **Deploy: indici di Lex installati in produzione**
-- Gli indici del riconoscimento (9.669 esempi dei vicini, 1.390 vettori delle schede) viaggiano con la versione in `deploy/hetzner/lex_indici/`, con il manifesto delle impronte. Il deploy li installa in `/opt/iusentra/data/lex` prima dell'avvio con `scripts/installa_indice_vicini.py --rilascio`, consegna i file all'utente dell'applicazione e dopo l'avvio verifica che siano integri: se mancano, il deploy fallisce. Prima, in produzione, modalità S, risposta pronta e wiki restavano spente.
-- Lex in chat: il cliente nominato per intero nella domanda entra nel contesto anche senza fascicolo aperto; nessun ripiego sui primi clienti dell'anagrafica.
+- Gli indici del riconoscimento (9.669 esempi dei vicini, 1.390 vettori delle schede) viaggiano con la versione in `deploy/hetzner/lex_indici/`, con il manifesto delle impronte. Il deploy li installa in `/opt/iusentra/data/lex` prima dell'avvio con `scripts/installa_indice_vicini.py --rilascio`, eseguito con l'utente dell'applicazione (mai come root; un collegamento simbolico nel percorso ferma l'installazione), e dopo l'avvio verifica che siano integri: se mancano, il deploy fallisce. Prima, in produzione, modalità S, risposta pronta e wiki restavano spente.
+- Lex in chat: il cliente nominato per intero nella domanda entra nel contesto anche senza fascicolo aperto; nessun ripiego sui primi clienti dell'anagrafica, e solo i clienti che l'utente può vedere (permesso o cartella condivisa).
 
 **Unione e controlli**
 - Unione con GitHub main senza perdite: bundle React ricompilato, OpenAPI e inventari dei test rigenerati, impronta dello script di Lex ricalcolata.

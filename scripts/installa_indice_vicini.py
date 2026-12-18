@@ -23,8 +23,7 @@ Uso:
   python scripts/installa_indice_vicini.py --rilascio            sorgente = gli indici distribuiti con la versione
                                                                  (deploy/hetzner/lex_indici, con manifesto.json delle
                                                                  impronte): è il passaggio del deploy di produzione
-  --proprietario iusentra                                        dopo l'installazione le cartelle passano a quell'utente
-                                                                 (nel deploy lo script gira come root nel container)
+                                                                 (gira con l'utente dell'applicazione, mai come root)
   --stato --tutti                                                uscita 1 anche se manca l'indice delle schede
 Uscita 0 = installato o già aggiornato; 1 = sorgente non valida o, con --controlla, indice assente o diverso.
 """
@@ -148,7 +147,7 @@ def installa(nome: str, sorgente: Path, destinazione: Path, file: tuple[str, ...
             shutil.rmtree(cartella)
     provvisoria.mkdir()
     for f in file:
-        shutil.copy2(sorgente / f, provvisoria / f)
+        shutil.copy2(sorgente / f, provvisoria / f, follow_symlinks=False)
         if impronta(provvisoria / f) != nuova["file"][f]:
             shutil.rmtree(provvisoria)
             raise ValueError(f"indice «{nome}»: la copia di {f} non coincide con la sorgente")
@@ -180,14 +179,17 @@ def controlla_manifesto(cartella: Path) -> None:
                 raise ValueError(f"indici della versione: {percorso} non ha l'impronta dichiarata in manifesto.json")
 
 
-def assegna_proprietario(destinazione: Path, utente: str) -> None:
-    """Cartella e file dell'indice all'utente dell'applicazione. Mai seguendo collegamenti simbolici."""
-    import pwd
-
-    voce = pwd.getpwnam(utente)
-    for percorso in (destinazione, *sorted(destinazione.iterdir())):
-        if not percorso.is_symlink():
-            os.chown(percorso, voce.pw_uid, voce.pw_gid, follow_symlinks=False)
+def rifiuta_collegamenti(dati: Path, destinazione: Path) -> None:
+    """La cartella dati è scrivibile dall'applicazione: nessun pezzo del percorso su cui si cancella, si copia e si
+    rinomina può essere un collegamento simbolico (finirebbe fuori dalla cartella dati). Solleva ValueError."""
+    for percorso in (dati, dati / "lex", destinazione, destinazione.with_name(destinazione.name + ".nuovo"),
+                     destinazione.with_name(destinazione.name + ".vecchio")):
+        if percorso.is_symlink():
+            raise ValueError(f"{percorso} è un collegamento simbolico: installazione rifiutata")
+    if destinazione.is_dir():
+        for percorso in destinazione.iterdir():
+            if percorso.is_symlink():
+                raise ValueError(f"{percorso} è un collegamento simbolico: installazione rifiutata")
 
 
 def stato(dati: Path, *, tutti: bool = False) -> int:
@@ -218,7 +220,6 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--tutti", action="store_true", help="con --stato: uscita 1 anche se manca l'indice delle schede")
     p.add_argument("--rilascio", action="store_true", help=f"sorgente = gli indici distribuiti con la versione ({RILASCIO}), "
                    "controllati con il loro manifesto delle impronte")
-    p.add_argument("--proprietario", default="", help="utente a cui assegnare le cartelle installate (serve root)")
     a = p.parse_args(argv)
     if a.stato:
         return stato(a.dati, tutti=a.tutti)
@@ -236,10 +237,8 @@ def main(argv: list[str] | None = None) -> int:
     esito = True
     for nome, _predefinita, cartella, file in INDICI:
         try:
-            fatto = installa(nome, sorgenti[nome], a.dati / "lex" / cartella, file, solo_controllo=a.controlla)
-            if fatto and a.proprietario and not a.controlla:
-                assegna_proprietario(a.dati / "lex" / cartella, a.proprietario)
-            esito = fatto and esito
+            rifiuta_collegamenti(a.dati, a.dati / "lex" / cartella)
+            esito = installa(nome, sorgenti[nome], a.dati / "lex" / cartella, file, solo_controllo=a.controlla) and esito
         except (ValueError, OSError, KeyError) as exc:
             print(f"ERRORE: {exc}", file=sys.stderr)
             esito = False

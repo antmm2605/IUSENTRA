@@ -181,26 +181,44 @@ def test_stato_tutti_fallisce_se_manca_l_indice_delle_schede(installa, sorgenti)
     assert installa.main(["--dati", str(dati), "--stato", "--tutti"]) == 1  # il deploy: deve fallire in modo visibile
 
 
-def test_proprietario_delle_cartelle_installate(installa, sorgenti, monkeypatch):
-    """Nel deploy lo script gira come root: cartella e file passano all'utente dell'applicazione, mai seguendo collegamenti."""
-    import pwd
-    from types import SimpleNamespace
-
+def test_collegamento_simbolico_nel_percorso_ferma_l_installazione(installa, sorgenti, tmp_path, capsys):
+    """La cartella dati è scrivibile dall'applicazione: un collegamento al posto di lex, dell'indice o di un suo file
+    porterebbe cancellazioni e copie fuori dalla cartella dati. L'installatore si rifiuta e non tocca il bersaglio."""
     _vicini, _schede, dati = sorgenti
-    chiamate = []
-    monkeypatch.setattr(pwd, "getpwnam", lambda nome: SimpleNamespace(pw_uid=4242, pw_gid=4343))
-    monkeypatch.setattr(installa.os, "chown", lambda percorso, uid, gid, follow_symlinks=True: chiamate.append((Path(percorso), uid, gid, follow_symlinks)))
-    assert _lancia(installa, sorgenti, "--proprietario", "iusentra") == 0
-    toccati = {p.relative_to(dati / "lex").as_posix() for p, *_ in chiamate}
-    assert {"indice_vicini", "indice_vicini/vettori.npy", "indice_vicini/etichette.json", "indice_vicini/versione.json",
-            "indice_schede", "indice_schede/schede.json"} <= toccati
-    assert all((uid, gid, segue) == (4242, 4343, False) for _p, uid, gid, segue in chiamate)
+    bersaglio = tmp_path / "bersaglio"
+    bersaglio.mkdir()
+    (bersaglio / "prezioso.txt").write_text("non toccare")
+
+    (dati / "lex").symlink_to(bersaglio, target_is_directory=True)
+    assert _lancia(installa, sorgenti) == 1
+    assert "collegamento simbolico" in capsys.readouterr().err
+    assert sorted(p.name for p in bersaglio.iterdir()) == ["prezioso.txt"]
+    (dati / "lex").unlink()
+
+    (dati / "lex").mkdir()
+    for nome in ("indice_vicini", "indice_vicini.nuovo", "indice_vicini.vecchio"):
+        (dati / "lex" / nome).symlink_to(bersaglio, target_is_directory=True)
+        assert _lancia(installa, sorgenti) == 1
+        assert sorted(p.name for p in bersaglio.iterdir()) == ["prezioso.txt"]
+        (dati / "lex" / nome).unlink()
+
+    assert _lancia(installa, sorgenti) == 0
+    file_indice = dati / "lex" / "indice_vicini" / "etichette.json"
+    file_indice.unlink()
+    file_indice.symlink_to(bersaglio / "prezioso.txt")
+    assert _lancia(installa, sorgenti) == 1 and (bersaglio / "prezioso.txt").read_text() == "non toccare"
 
 
 def test_il_deploy_installa_gli_indici_prima_dell_avvio_e_li_verifica_dopo():
     testo = (RADICE / "deploy" / "hetzner" / "deploy.sh").read_text(encoding="utf-8")
     corpo = testo.split("install_lex_indexes_before_start() {", 1)[1].split("\n}\n", 1)[0]
-    assert "--user 0:0" in corpo and "installa_indice_vicini.py --rilascio --dati /data --proprietario iusentra" in corpo
+    # come root si prepara soltanto la cartella, senza seguire collegamenti; l'installatore gira con l'utente dell'applicazione
+    riga_root = next(r for r in corpo.splitlines() if "--user 0:0" in r)
+    assert "--entrypoint sh" in riga_root and "installa_indice_vicini" not in riga_root and corpo.count("--user 0:0") == 1
+    assert '[ -L "$d" ]' in corpo and "chown -h iusentra" in corpo and "chown -R" not in corpo
+    riga_installa = next(i for i, r in enumerate(corpo.splitlines()) if "installa_indice_vicini.py --rilascio --dati /data" in r)
+    assert "--user" not in corpo.splitlines()[riga_installa] and "--user" not in corpo.splitlines()[riga_installa - 1]
+    assert "--proprietario" not in testo
     assert "installa_indice_vicini.py --stato --tutti --dati /data" in corpo
     # in entrambi i percorsi del deploy, dopo le preparazioni e prima dell'avvio dei servizi
     righe = [r.strip() for r in testo.splitlines()]

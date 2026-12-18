@@ -55,12 +55,20 @@ _SOCIETARIE = frozenset({"srl", "spa", "snc", "sas", "srls", "societa", "societ�
 def _clienti_scritti_nella_domanda(question: str, limit: int) -> list[dict[str, Any]]:
     """I clienti che la domanda nomina per intero: cognome e nome, ragione sociale, codice fiscale o partita IVA.
 
-    Riservatezza: il solo cognome o una parola comune non bastano; nessun ripiego sui primi dell'anagrafica."""
+    Riservatezza: il solo cognome o una parola comune non bastano; nessun ripiego sui primi dell'anagrafica.
+    Accesso (art. 32 GDPR, art. 13 L. 247/2012): si cercano solo i clienti che l'utente della richiesta può vedere
+    (permesso ``clienti.leggi`` o cartella condivisa con lui); senza un utente nella richiesta non si carica nulla."""
     parole = set(re.findall(r"[a-zà-ÿ0-9']+", _clean_spaces(question).lower()))
     if not parole:
         return []
+    from flask import g, has_request_context
+
+    if not has_request_context() or g.get("utente_corrente") is None:
+        return []
+    from web.services.clienti_visibilita import loader_clienti_visibili
+
     trovati: list[dict[str, Any]] = []
-    for row in get_clienti().tutti():
+    for row in loader_clienti_visibili(get_clienti)().tutti():
         codici = {str(getattr(row, c, "") or "").lower() for c in ("codice_fiscale", "partita_iva")} - {""}
         cognome = re.findall(r"[a-zà-ÿ0-9']+", str(getattr(row, "cognome", "") or "").lower())
         nome = re.findall(r"[a-zà-ÿ0-9']+", str(getattr(row, "nome", "") or "").lower())

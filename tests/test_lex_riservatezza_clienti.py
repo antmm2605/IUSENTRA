@@ -121,3 +121,56 @@ def test_contesto_lex_senza_fascicolo_non_carica_anagrafiche(monkeypatch):
         lambda: SimpleNamespace(tutti=lambda: list(_CLIENTI)),
     )
     assert anagrafica_context.load_anagrafica_context(pratica_id="") == {"clienti": [], "soggetti": []}
+
+
+# --- Contesto Lex senza fascicolo: solo il cliente nominato per intero e solo se l'utente può vederlo (18/12/2026) ---
+
+def _richiesta(monkeypatch, utente, condivisi=()):
+    from flask import Flask, g
+
+    from lex.context import anagrafica_context as anagrafica
+
+    monkeypatch.setattr(anagrafica, "get_clienti", lambda: _GestoreClienti())
+    app = Flask(__name__)
+    app.extensions["core_runtime"] = {
+        "get_condivisioni": lambda: SimpleNamespace(ids_clienti_accessibili=lambda _id: set(condivisi))}
+    contesto = app.test_request_context("/api/assistente/chat")
+    contesto.push()
+    g.utente_corrente = utente
+    return anagrafica, contesto
+
+
+def _utente(*permessi):
+    return SimpleNamespace(id="u1", ha_permesso=lambda nome: nome in permessi)
+
+
+def test_cliente_nominato_per_intero_entra_nel_contesto_di_chi_puo_vederlo(monkeypatch):
+    anagrafica, contesto = _richiesta(monkeypatch, _utente("clienti.leggi"))
+    try:
+        esito = anagrafica.load_anagrafica_context(question="mi dai i dati del cliente Giovanna Alessi")
+        assert [c["id"] for c in esito["clienti"]] == ["c2"] and esito["soggetti"] == []
+        # il solo cognome, una domanda generica o una domanda vuota non caricano nessuno
+        for domanda in ("pratica Alessi", "come si calcola il contributo unificato?", ""):
+            assert anagrafica.load_anagrafica_context(question=domanda)["clienti"] == []
+    finally:
+        contesto.pop()
+
+
+def test_utente_senza_visibilita_che_nomina_un_cliente_non_riceve_nulla(monkeypatch):
+    anagrafica, contesto = _richiesta(monkeypatch, _utente(), condivisi={"c1"})
+    try:
+        assert anagrafica.load_anagrafica_context(question="dati del cliente Giovanna Alessi")["clienti"] == []
+        assert anagrafica.load_anagrafica_context(question="codice fiscale LSSGNN90E70L063G")["clienti"] == []
+        # la cartella condivisa con lui resta consultabile
+        assert [c["id"] for c in anagrafica.load_anagrafica_context(question="cliente Antonio Affinito")["clienti"]] == ["c1"]
+    finally:
+        contesto.pop()
+
+
+def test_senza_utente_o_fuori_da_una_richiesta_nessun_cliente(monkeypatch):
+    anagrafica, contesto = _richiesta(monkeypatch, None)
+    try:
+        assert anagrafica.load_anagrafica_context(question="dati del cliente Giovanna Alessi")["clienti"] == []
+    finally:
+        contesto.pop()
+    assert anagrafica.load_anagrafica_context(question="dati del cliente Giovanna Alessi")["clienti"] == []

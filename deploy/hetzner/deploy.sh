@@ -422,13 +422,18 @@ install_lex_indexes_before_start() {
   # Indici del riconoscimento di Lex (vicini e schede): senza, in produzione la modalità S, la risposta pronta e la
   # wiki restano spente. Viaggiano con la versione (deploy/hetzner/lex_indici, impronte in manifesto.json) e si
   # installano in /data/lex con lo stesso installatore dell'8080, dall'immagine nuova e prima dell'avvio: i processi
-  # leggono l'indice alla prima domanda. L'installatore gira come root (deve poter sostituire la cartella) e poi
-  # consegna i file all'utente dell'applicazione. Un errore ferma il deploy.
+  # leggono l'indice alla prima domanda. Un errore ferma il deploy.
+  local compose=(docker compose --env-file "$ENV_FILE" -f "$COMPOSE_FILE" "${PROFILE_ARGS[@]}")
   echo "Indici di Lex: installazione in /data/lex dagli indici della versione..."
-  docker compose --env-file "$ENV_FILE" -f "$COMPOSE_FILE" "${PROFILE_ARGS[@]}" \
-    run --no-deps --rm --user 0:0 --entrypoint python -e "IUSENTRA_COMMIT=$(git rev-parse --short HEAD)" app \
-    scripts/installa_indice_vicini.py --rilascio --dati /data --proprietario iusentra
-  # Controllo con l'utente dell'applicazione: gli indici devono essere integri e leggibili da chi li usa.
+  # Come root si prepara soltanto la cartella: /data è scrivibile dall'applicazione, quindi un collegamento simbolico
+  # al posto di /data/lex ferma il deploy e «chown -h» non segue mai i collegamenti. Nessun file viene copiato,
+  # cancellato o rinominato come root.
+  "${compose[@]}" run --no-deps --rm --user 0:0 --entrypoint sh app -c \
+    'd=/data/lex; if [ -L "$d" ]; then echo "ERRORE: $d è un collegamento simbolico" >&2; exit 1; fi; mkdir -p "$d"; [ -d "$d" ] && [ ! -L "$d" ] && chown -h iusentra "$d"'
+  # L'installazione gira con l'utente dell'applicazione (quello dell'immagine): i file nascono già suoi e
+  # l'installatore rifiuta qualsiasi collegamento simbolico nel percorso.
+  "${compose[@]}" run --no-deps --rm --entrypoint python -e "IUSENTRA_COMMIT=$(git rev-parse --short HEAD)" app \
+    scripts/installa_indice_vicini.py --rilascio --dati /data
   preparation_python scripts/installa_indice_vicini.py --stato --tutti --dati /data
 }
 

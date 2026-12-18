@@ -132,7 +132,9 @@ def period(q, today, kind):
 
 
 def topic(q, previous):
-    if re.search(r"\b(invia|manda|cancella|crea|sposta|modifica|elimina|segna|deposita|scrivi|firma|notifica|aggiungi)\b", q):
+    # Ordine solo se il verbo apre la frase («notifica l'atto»), non quando è un nome («come si fa la notifica?»).
+    if re.search(r"^(?:(?:ok|allora|senti|lex|per favore|puoi|potresti|mi)\s+)*"
+                 r"(invia|manda|cancella|crea|sposta|modifica|elimina|segna|deposita|scrivi|firma|notifica|aggiungi)\b", q):
         raise Clarify("Posso consultare i dati, ma non eseguire operazioni. Non ho modificato nulla.")
     if "pec" in q and re.search(r"\b(consegnata|consegna|inviata|inviate|accettazione)\b", q):
         raise Clarify("Posso consultare le PEC in arrivo. Non posso confermare la consegna da questo elenco.")
@@ -278,7 +280,7 @@ _OPERAZIONE = "Posso consultare i dati, ma non eseguire operazioni"
 # (calcolatori, tariffe, economia dello studio, ricerca giuridica, redazione).
 _MATERIE_LEX_AI = re.compile(
     r"\b(?:consigli\w*|suggeri\w*|cosa (?:devo|dovrei|posso) (?:fare|preparare)|come (?:mi )?prepar\w*|strategi\w*|"
-    r"cosa ne pensi|differenza tra|che differenza|entro quan\w*|come (?:si )?(?:calcol|propon|notific|deposit|nomin|impugn|redig|iscriv|introduc|instaur)\w*|cosa cambia|riforma \w+|cosa prevede|cosa dice (?:la legge|il codice|l art\w*)|"
+    r"cosa ne pensi|differenza tra|che differenza|entro quan\w*|requisit\w*|qual e la procedura|che procedura|in che modo|cosa serve per|che cosa serve per|come si \w+|come (?:si )?(?:calcol|propon|notific|deposit|nomin|impugn|redig|iscriv|introduc|instaur)\w*|cosa cambia|riforma \w+|cosa prevede|cosa dice (?:la legge|il codice|l art\w*)|"
     r"quanto (?:mi|ci|gli|le) spetta|quanto (?:posso|possiamo|devo) chiedere|quanto (?:chiedo|prendo|fatturo)|"
     r"costo della (?:causa|difesa)|contributo unificato|marca da bollo|spese di giustizia|compens\w*|parcell\w*|onorar\w*|parametri forensi|"
     r"preventiv\w*|fattur\w*|incass\w*|pagament\w*|prima nota|timesheet|ore lavorate|calcol\w*|"
@@ -374,6 +376,23 @@ def _turno_operazione(question, state, storia, opened):
         return chiarimento, "", {"operazione": richiesta[:240]}, None
     esito = chiedi_a_lex(comando or operazione_per_lex_ai(richiesta), dict(state, storia=storia), opened)
     return esito[0], esito[2], _stato_dopo_lex_ai(state, esito), esito
+
+
+def _turno_consultazione(question, state, storia, opened):
+    """Domanda parlata sulla pratica tradotta nel comando deterministico di Lex AI (controlli, notifiche, parti)."""
+    from web.services.lex_colloquio_consultazioni import comando_consultazione
+    from web.services.lex_colloquio_ponte import chiedi_a_lex
+
+    if not ponte_attivo():
+        return None
+    tradotta = comando_consultazione(question, state)
+    if tradotta is None:
+        return None
+    comando, chiarimento = tradotta
+    if chiarimento:
+        return chiarimento, "", {k: v for k, v in state.items() if k in {"ultimo_fascicolo"}}, None
+    esito = chiedi_a_lex(comando, dict(state, storia=storia), opened)
+    return esito[0], esito[2], dict(_stato_dopo_lex_ai(state, esito), case=comando.rsplit(" ", 1)[-1]), esito
 
 
 def _turno_compensi(question, state, storia, opened):
@@ -479,6 +498,8 @@ def dialogue(question, token, opened="", interrupted=""):
             text, source, state = risposta_panoramica
         elif ponte_attivo() and (risposta_seguito := seguito(question, state)) is not None:
             text, source, state = risposta_seguito
+        elif (consultazione := _turno_consultazione(question, state, storia, opened)) is not None:
+            text, source, state, lex_ai = consultazione
         elif (compensi := _turno_compensi(question, state, storia, opened)) is not None:
             text, source, state, lex_ai = compensi
         elif _materia_per_lex_ai(question, state):

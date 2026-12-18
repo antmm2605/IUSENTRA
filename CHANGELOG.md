@@ -1,3 +1,11 @@
+## 2.496.0 — Lex parla: consultazioni della pratica e linguaggio forense
+
+- Nuovo `web/services/lex_colloquio_consultazioni.py`: le domande parlate sulla pratica diventano i comandi deterministici di Lex AI, con il fascicolo di cui si parla. «Cosa manca per depositare?» legge la checklist di deposito (D.M. 44/2011 artt. 12 e 14), «ci sono notifiche da fare?» il presidio delle notifiche (L. 53/1994), «ricevute del deposito» le ricevute PEC.
+- Panoramica: parti della causa (assistito, controparte e difensore, giudice, consulente d’ufficio) e singoli ruoli («chi è l’avvocato di controparte?», «chi è il CTU?») dal fascicolo; modelli di atto per materia dal catalogo dei modelli; preventivi in attesa e accettati.
+- Linguaggio forense a voce (`lessico_forense`): Cassazione civile/penale e Sezioni Unite, sezioni in numero romano, sentenza/ordinanza «numero … del …», lettera, «e seguenti», cosiddetto, testo unico, giudice di pace, consulente di parte, contributo unificato, cassa forense, forme societarie, avvocato e dottor, «la dottoressa».
+- Esiti tecnici detti come da un collaboratore: controlli prima del deposito (blocchi, avvisi, profilo da confermare), assenza di dati o di notifiche, profilo non abilitato, archivio delle norme non raggiungibile; se Lex AI non ha una risposta verificata lo dice invece di leggere il quadro dello studio.
+- Il colloquio riconosce l’ordine solo quando il verbo apre la frase: «come si fa la notifica?» è una domanda, non un’operazione.
+
 ## 2.495.0 — Lex parla: panoramica dello studio e conversazione professionale
 
 - Nuovo `web/services/lex_colloquio_panoramica.py` (sola lettura, stessi permessi del colloquio): numero di clienti, pratiche aperte, pratiche di un cliente con seguito «e Laura Bianchi?», documenti del fascicolo di cui si parla, agenda del giorno e «sono libero martedì pomeriggio?», scadenze perentorie, fatturato del periodo, fatture da incassare, ore lavorate e attività registrate (solo dell'utente che parla), stato dell'ultimo deposito telematico.

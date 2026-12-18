@@ -172,6 +172,45 @@ def _documenti(q, state):
             "Fascicolo", {"case": pratica.id})
 
 
+_RUOLI = [("avvocato_controparte", r"avvocato (?:di |della )?controparte|difensore (?:di |della )?controparte|legale (?:avversario|di controparte)|difensore avversario",
+            "il difensore di controparte"),
+           ("ctu", r"ctu|consulente tecnico (?:d ufficio)?|perito", "il consulente tecnico d’ufficio"),
+           ("ctp", r"ctp|consulente di parte", "il nostro consulente di parte"),
+           ("cancelliere", r"cancelliere", "il cancelliere"),
+           ("istruttore_pm_gip", r"pubblico ministero|pm|gip|istruttore", "il magistrato indicato")]
+
+
+def _parti(q, state):
+    """Parti e soggetti del processo dal fascicolo di cui si parla (attore, convenuto, difensori, ausiliari)."""
+    tutte = re.search(r"\b(?:chi sono le|quali sono le|mi dica le|dimmi le) parti\b|\bparti (?:processuali|della causa|del giudizio)", q)
+    ruolo = next((r for r in _RUOLI if re.search(rf"\bchi (?:e|è) (?:il |l |lo )?(?:{r[1]})\b", q)), None)
+    if not (tutte or ruolo):
+        return None
+    chiave = state.get("case") or (state.get("udienza") or {}).get("case") or state.get("ultimo_fascicolo")
+    pratica = db.case_by_id(chiave) if chiave else None
+    if pratica is None:
+        return "Di quale pratica parliamo? Mi dica il cliente o il numero di ruolo.", "Fascicoli", {}
+    if ruolo:
+        valore = str(getattr(pratica, ruolo[0], "") or "").strip()
+        if not valore:
+            return f"Nel fascicolo non è indicato {ruolo[2]}.", "Fascicolo", {"case": pratica.id}
+        return f"{ruolo[2][:1].upper() + ruolo[2][1:]} è {valore}.", "Fascicolo", {"case": pratica.id}
+    righe = []
+    if pratica.nome_cliente:
+        righe.append(f"assistiamo {pratica.nome_cliente}")
+    if pratica.controparte:
+        righe.append(f"la controparte è {pratica.controparte}"
+                     + (f", difesa da {pratica.avvocato_controparte}" if pratica.avvocato_controparte else ""))
+    if pratica.giudice:
+        righe.append(f"il giudice è {pratica.giudice}")
+    if pratica.ctu:
+        righe.append(f"il consulente d’ufficio è {pratica.ctu}")
+    if not righe:
+        return "Nel fascicolo le parti non sono ancora indicate.", "Fascicolo", {"case": pratica.id}
+    testo = "; ".join(righe)
+    return f"Nella causa {_etichetta(pratica)}: {testo}.", "Fascicolo", {"case": pratica.id}
+
+
 # ------------------------------------------------------------------ agenda e scadenze
 _GIORNO = r"(?:oggi|domani|dopodomani|lunedi|martedi|mercoledi|giovedi|venerdi|sabato|domenica|\d{1,2} \w+)"
 
@@ -304,6 +343,8 @@ def _ore(q, state):
     ore, resto = divmod(minuti, 60)
     durata = f"{ore} ore" + (f" e {resto} minuti" if resto else "")
     fatturabili = sum(int(v.minuti or 0) for v in voci if v.fatturabile)
+    if fatturabili == minuti:
+        return f"{etichetta[:1].upper() + etichetta[1:]} ha registrato {durata}, tutte fatturabili.", "Timesheet", {}
     return (f"{etichetta[:1].upper() + etichetta[1:]} ha registrato {durata}, di cui "
             f"{fatturabili // 60} ore{f' e {fatturabili % 60} minuti' if fatturabili % 60 else ''} fatturabili.",
             "Timesheet", {})
@@ -351,11 +392,62 @@ def _depositi(q, state):
     return testo, "Depositi", {"case": pratica.id}
 
 
+# ------------------------------------------------------------------ modelli di atto e preventivi
+def _modelli(q, state, question):
+    m = re.search(r"\b(?:che|quali) (?:modelli|schemi|template|formulari)(?: di atto| di atti)? (?:abbiamo|ho|ci sono|esistono)"
+                  r"(?: (?:per|sul|sulla|sui|sulle|di|del|della) (.+))?$|\bc e un (?:modello|template) (?:per|di) (.+)$", q)
+    if not m:
+        return None
+    if not db.allowed("fascicoli.leggi"):
+        raise PermissionError
+    from flask import current_app
+    from pct.template_atti import GestioneTemplateAtti
+
+    tema = (m[1] or m[2] or "").strip()
+    percorso = str((getattr(g, "data_paths", {}) or {}).get("TEMPLATE_ATTI_DB") or current_app.config.get("TEMPLATE_ATTI_DB") or "")
+    gestore = GestioneTemplateAtti(percorso or "./template_atti/templates.json")
+    if not tema:
+        return (f"Nel catalogo ci sono {len(gestore.tutti())} modelli di atto. Mi dica la materia o l’atto e le "
+                "indico i più adatti.", "Modelli di atto", {})
+    scelta = gestore.select_best_templates(tema, limit=3)
+    modelli = [x for x in [scelta.get("best_template")] + list(scelta.get("alternatives") or []) if x]
+    titoli = [str(x.get("titolo") or x.get("title") or "").strip() for x in modelli]
+    titoli = [t for t in dict.fromkeys(titoli) if t][:3]
+    if not titoli:
+        return f"Non ho un modello per {tema}. Posso cercare fra le altre materie se me la descrive meglio.", "Modelli di atto", {}
+    return (f"Per {tema} il modello più adatto è «{titoli[0]}»" +
+            (f"; in alternativa {' e '.join('«' + t + '»' for t in titoli[1:])}" if len(titoli) > 1 else "") +
+            ". Lo trova nei Modelli di atto, già collegato ai dati del fascicolo.", "Modelli di atto", {})
+
+
+def _preventivi(q, state):
+    if not re.search(r"\b(?:che|quali|quanti) preventivi|\bpreventivi (?:in attesa|aperti|inviati|accettati|da inviare)|"
+                     r"\b(?:e|è) stato accettato (?:il )?preventivo", q):
+        return None
+    if not db.allowed("fatturazione.leggi"):
+        raise PermissionError
+    tutti = helpers.get_preventivi_readonly().tutti_preventivi()
+    stato = lambda p: str(getattr(p.stato, "value", p.stato))
+    attesa = [p for p in tutti if stato(p) in {"INVIATO", "APERTO", "VERIFICATO", "GENERATO"}]
+    accettati = [p for p in tutti if stato(p) in {"ACCETTATO", "CONVERTITO"}]
+    if not tutti:
+        return "Non ci sono preventivi registrati.", "Preventivi", {}
+    testo = (f"Ha {_quanti(len(tutti), 'preventivo', 'preventivi')}: {_quanti(len(attesa), 'in attesa', 'in attesa')} "
+             f"di risposta del cliente e {_quanti(len(accettati), 'accettato', 'accettati')}.")
+    if attesa:
+        clienti = helpers.get_clienti()
+        p = attesa[0]
+        nome = getattr(clienti.get(p.id_cliente), "nome_completo", "") if db.allowed("clienti.leggi") else ""
+        testo += f" Il più recente in attesa è il numero {p.numero}" + (f" per {nome}" if nome else "") + \
+            (f", «{p.oggetto.strip()}»." if p.oggetto.strip() else ".")
+    return testo, "Preventivi", {}
+
+
 def panoramica(question, state):
     """Risposta a una domanda d'insieme sullo studio, oppure None."""
     q = _norm(question)
     for gestore in (_clienti_conteggio, _pratiche_aperte, lambda q, s: _pratiche_cliente(q, s, question), _documenti,
-                    _agenda, _perentorie, _depositi, _fatturato, _insoluti, _ore, _attivita):
+                    _parti, lambda q, s: _modelli(q, s, question), _preventivi, _agenda, _perentorie, _depositi, _fatturato, _insoluti, _ore, _attivita):
         risposta = gestore(q, state)
         if risposta is not None:
             return risposta

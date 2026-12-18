@@ -237,6 +237,78 @@ def senza_ripetizioni(testo: str) -> str:
     return re.sub(r"\b([Ii])l (oggi|domani|dopodomani)\b", lambda m: m[2] if m[1] == "i" else m[2].capitalize(), testo)
 
 
+_ROMANI = {"I": "prima", "II": "seconda", "III": "terza", "IV": "quarta", "V": "quinta", "VI": "sesta", "L": "lavoro",
+           "U": "unite", "T": "tributaria"}
+_LESSICO = [
+    (r"\bSez(?:ioni)?\.?\s*Un(?:ite)?\.", "Sezioni Unite"),
+    (r"\bCass(?:azione)?\.\s*(?:civ\.|civile)", "Cassazione civile"), (r"\bCass(?:azione)?\.\s*(?:pen\.|penale)", "Cassazione penale"),
+    (r"\bCass\.", "Cassazione"), (r"\bCorte\s+[Cc]ost\.", "Corte costituzionale"), (r"\bCons\.\s*St(?:ato)?\.", "Consiglio di Stato"),
+    (r"\b[Ss]ez\.\s*(VI|IV|V|III|II|I|L|U|T)\b", lambda m: "sezione " + _ROMANI[m[1]]),
+    (r"\b[Ss]ent\.\s*(?=n\.|\d)", "sentenza "), (r"\b[Oo]rd\.\s*(?=n\.|\d)", "ordinanza "),
+    (r"\b(sentenza|ordinanza|decreto(?: ingiuntivo)?|Sezioni Unite|Cassazione(?: civile| penale)?)\s*(?:n\.\s*)?(\d{1,6})/((?:19|20)\d\d)\b",
+     r"\1 numero \2 del \3"),
+    (r"\blett\.\s*([a-z])\)", r"lettera \1"), (r"\blett\.", "lettera"),
+    (r"\b(?:ss|segg)\.", "e seguenti"), (r"\bc\.d\.", "cosiddetto"), (r"\bcfr\.", "si veda"), (r"\becc\.", "eccetera"),
+    (r"\b[Tt]\.\s?[Uu]\.", "testo unico"), (r"\bG\.?d\.?P\.?(?=\s|$|,)", "giudice di pace"), (r"\bC\.?T\.?P\b\.?", "consulente di parte"),
+    (r"\bc\.u\.", "contributo unificato"), (r"\bCPA(?= e IVA|,? IVA)", "cassa forense"),
+    (r"\b[Ss]\.?\s?[Rr]\.?\s?[Ll]\b\.?", "esse erre elle"), (r"\b[Ss]\.?\s?[Pp]\.?\s?[Aa]\b\.?", "esse pi a"),
+    (r"\bS\.?n\.?c\b\.?", "esse enne ci"), (r"\bS\.?a\.?s\b\.?", "esse a esse"),
+    (r"€\s*", "euro "), (r"\bp\.\s?es\.", "per esempio"), (r"\bu\.s\.", "ultimo scorso"), (r"\bc\.m\.", "corrente mese"),
+    (r"\bavv\.", "avvocato"), (r"\bAvv\.", "Avvocato"), (r"\bdott\.(?!ssa)", "dottor"), (r"\bDott\.(?!ssa)", "Dottor"),
+    (r"\bproc\.\s*civ\.", "procedura civile"), (r"\bdisp\.\s*trans\.", "disposizioni transitorie"),
+    (r"\bReg\.\s*(?:UE|CE)\b", "regolamento europeo"), (r"\bGDPR\b", "regolamento europeo sulla protezione dei dati"),
+]
+
+
+# Risposte di sistema di Lex AI che al telefono vanno dette come le direbbe un collaboratore dello studio.
+_FRASI_DI_SISTEMA = [
+    (r"^Non ho trovato dati reali sufficienti", "Su questo nel gestionale non trovo dati registrati. Vuole che glielo annoti per verificarlo?"),
+    (r"^Non risultano presìdi di notifica registrati", "Per questa pratica non risultano notifiche in corso o da completare."),
+    (r"^Cabina operativa dello studio aggiornata",
+     "Su questa domanda non ho una risposta verificata da darle a voce. Le lascio scritto il quadro dello studio; "
+     "se vuole, me la riformuli citando la norma o l’istituto."),
+    (r"^Indice Normattiva non disponibile", "In questo momento l’archivio delle norme non è consultabile. Riprovo tra poco, oppure apra Lex Normativa."),
+    (r"^Il profilo attivo non consente", "Il suo profilo non è abilitato a questa consultazione: serve l’autorizzazione dell’amministratore dello studio."),
+    (r"^Indica un solo fascicolo visibile", "Non ho capito di quale pratica si tratta. Mi dica il cliente o il numero di ruolo."),
+]
+
+
+def _predeposito_parlato(risposta: str) -> str:
+    """Esito dei controlli prima del deposito (D.M. 44/2011 artt. 12 e 14) detto come lo riferirebbe un collaboratore."""
+    m = re.search(r"Blocchi: (\d+); Avvisi: (\d+)", risposta)
+    if not m:
+        return ""
+    blocchi, avvisi = int(m[1]), int(m[2])
+    profilo = "Profilo pratica non determinato" in risposta or "profilo del fascicolo richiede conferma" in risposta
+    parti = []
+    if profilo:
+        parti.append("Prima del deposito va confermato nel gestionale il profilo della pratica: senza quello non posso "
+                     "verificare l’atto, la busta e gli allegati richiesti")
+    if blocchi:
+        parti.append(f"ci sono {blocchi} controlli bloccanti da risolvere" if blocchi > 1 else "c’è un controllo bloccante da risolvere")
+    if avvisi:
+        parti.append(f"e {avvisi} avvisi da guardare" if avvisi > 1 else "e un avviso da guardare")
+    if not parti:
+        return "I controlli prima del deposito sono superati: non ci sono blocchi né avvisi. Può procedere con firma e invio."
+    if not blocchi and not avvisi:
+        parti.append("per il resto non risultano blocchi né avvisi")
+    testo = "; ".join(parti).replace("; e ", " e ")
+    return testo[:1].upper() + testo[1:] + ". Il dettaglio dei controlli glielo lascio scritto."
+
+
+def lessico_forense(testo: str) -> str:
+    testo = re.sub(r"\b(è|sono) (dott\.ssa|dottoressa) ", r"\1 la dottoressa ", testo)
+    testo = re.sub(r"\b(è) (dott\.|dottor) (?=[A-Z])", r"\1 il dottor ", testo)
+    return _lessico(testo)
+
+
+def _lessico(testo: str) -> str:
+    """Abbreviazioni del linguaggio forense dette per intero (la sintesi vocale le leggerebbe lettera per lettera)."""
+    for forma, sostituto in _LESSICO:
+        testo = re.sub(forma, sostituto, testo)
+    return testo
+
+
 def del_lei(testo: str) -> str:
     for forma, sostituto in _LEI:
         testo = re.sub(forma, sostituto, testo)
@@ -254,7 +326,7 @@ def dettagli_parlati(testo: str) -> str:
     for regola, sostituti in _PREPOSIZIONI:
         testo = regola.sub(lambda m: sostituti[m[1]] + ("" if sostituti[m[1]].endswith("’") else " ") + m[2], testo)
     testo = re.sub(r"\s+/\s+", " o ", testo)
-    return senza_ripetizioni(del_lei(re.sub(r"\s+-\s+", ", ", testo)))
+    return senza_ripetizioni(del_lei(lessico_forense(re.sub(r"\s+-\s+", ", ", testo))))
 
 
 _VOCE_PEC = re.compile(r"(\d\d/\d\d/\d{4} alle \d\d:\d\d), da (.+?)\. Oggetto: (.+?)\.(?= \d\d/\d\d/\d{4} alle| Di’|$)")
@@ -362,6 +434,8 @@ def _sezione_per_la_domanda(risposta: str, domanda: str) -> str:
 
 def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, domanda: str = "") -> str:
     """Parte discorsiva di una risposta di Lex AI, breve e con le date dette a voce."""
+    if controlli := _predeposito_parlato(risposta):
+        return controlli
     mirata = _sezione_per_la_domanda(risposta, domanda)
     testo = mirata or risposta
     sezione = _SEZIONI_TECNICHE.search(testo)
@@ -405,6 +479,9 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, doma
     parlato = re.sub(r"\.\s*(\((?:art|artt)\.[^)]*\))\.", r" \1.", parlato)
     parlato = re.sub(r"\.{2,}", ".", parlato)
     parlato = _maiuscole(dettagli_parlati(date_parlate(parlato, rif)))
+    for scritto, detto in _FRASI_DI_SISTEMA:
+        if re.search(scritto, parlato):
+            return detto
     if m := re.match(r"Fonti operative pertinenti trovate: (\d+)\.?$", parlato):
         return f"Ho trovato {m[1]} fonti pertinenti: le ho messe per iscritto qui sotto, con i punti principali."
     if troncato or tecnica or mirata:

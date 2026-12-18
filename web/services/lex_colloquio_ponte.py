@@ -187,6 +187,10 @@ def chiedi_a_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tuple
         scritto = f"{scritto} {scritto_risultato}".strip()
         if parlato_risultato:
             return scritto, lex_parlato(parlato_risultato, massimo=600), "Lex AI", ""
+    from web.services.lex_voce_naturale import _predeposito_parlato
+
+    if controlli := _predeposito_parlato(scritto):
+        return scritto, controlli, "Lex AI", ""
     if len(scritto) > RISPOSTA_SCRITTA_MASSIMA:
         scritto = scritto[:RISPOSTA_SCRITTA_MASSIMA].rsplit(" ", 1)[0] + "… (risposta completa in Lex AI)"
     return scritto, lex_parlato(grezzo, domanda=domanda), "Lex AI", ""

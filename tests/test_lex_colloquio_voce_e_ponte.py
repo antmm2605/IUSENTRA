@@ -381,3 +381,41 @@ def test_periodi_della_panoramica():
     assert periodo("questa settimana", oggi) == (date(2026, 12, 14), date(2026, 12, 20), "questa settimana")
     assert periodo("questo mese", oggi)[:2] == (date(2026, 12, 1), date(2026, 12, 31))
     assert periodo("il mese scorso", oggi)[:2] == (date(2026, 11, 1), date(2026, 11, 30))
+
+
+# --- 2.496.0: lessico forense, consultazioni della pratica, controlli predeposito a voce ----------------------
+
+def test_lessico_forense_detto_per_intero():
+    from web.services.lex_voce_naturale import lessico_forense
+
+    detto = lessico_forense("Cass. civ., Sez. III, ord. n. 1234/2024; art. 5, lett. a), artt. 2043 ss.; Alfa Srl; con CPA e IVA; "
+                            "il giudice è dott.ssa Neri")
+    assert "Cassazione civile, sezione terza, ordinanza numero 1234 del 2024" in detto
+    assert "lettera a" in detto and "e seguenti" in detto and "esse erre elle" in detto
+    assert "cassa forense e IVA" in detto and "è la dottoressa Neri" in detto
+
+
+def test_controlli_predeposito_detti_come_un_collaboratore():
+    from web.services.lex_voce_naturale import lex_parlato
+
+    assert lex_parlato("Controlli. Blocchi: 0; Avvisi: 0;").startswith("I controlli prima del deposito sono superati")
+    assert lex_parlato("Esito. Blocchi: 2; Avvisi: 1;").startswith("Ci sono 2 controlli bloccanti da risolvere e un avviso")
+
+
+def test_frasi_di_sistema_rese_professionali():
+    from web.services.lex_voce_naturale import lex_parlato
+
+    assert lex_parlato("Non risultano presìdi di notifica registrati per il fascicolo.") == \
+        "Per questa pratica non risultano notifiche in corso o da completare."
+    assert lex_parlato("Cabina operativa dello studio aggiornata. Oggi abbiamo…").startswith("Su questa domanda non ho")
+
+
+def test_consultazioni_tradotte_nei_comandi_di_lex_ai():
+    from web.services.lex_colloquio_consultazioni import comando_consultazione
+
+    assert comando_consultazione("cosa manca per depositare la conclusionale?", {"case": "F1"}) == \
+        ("mostra la checklist di deposito del fascicolo F1", "")
+    assert comando_consultazione("ci sono notifiche da fare sulla pratica?", {"ultimo_fascicolo": "F2"}) == \
+        ("mostra lo stato delle notifiche del fascicolo F2", "")
+    assert comando_consultazione("cosa manca per depositare?", {})[1].startswith("Di quale pratica parliamo?")
+    assert comando_consultazione("che tempo fa?", {}) is None

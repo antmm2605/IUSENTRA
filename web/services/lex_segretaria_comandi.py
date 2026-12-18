@@ -68,17 +68,41 @@ def fascicolo_del_discorso(state: dict, opened: str = "") -> str:
     return str(opened or state.get("case") or (state.get("udienza") or {}).get("case") or state.get("ultimo_fascicolo") or "")
 
 
+NON_ACCESSIBILE = "Non trovo questa pratica fra quelle a cui ha accesso. Mi dice il cliente o il numero di ruolo?"
+
+
+def _accessibile(chiave: str) -> bool:
+    """Il fascicolo esiste ed è visibile all'utente (permesso «fascicoli.leggi» e visibilità del cliente)."""
+    from web.services import lex_colloquio_fonti as db
+
+    if not chiave:
+        return False
+    try:
+        return db.case_by_id(chiave) is not None
+    except Exception:  # archivio non leggibile: senza certezza sull'accesso la pratica non si usa
+        return False
+
+
 def _fascicolo(testo: str, state: dict, opened: str) -> tuple[str, str, str, bool]:
-    """(ID del fascicolo, domanda di chiarimento, testo senza il riferimento alla pratica, pratica detta espressamente)."""
+    """(ID del fascicolo, domanda di chiarimento, testo senza il riferimento alla pratica, pratica detta espressamente).
+
+    L'ID arriva dalla pagina aperta (dato del browser), dal contesto o dal nome detto: prima di usarlo per leggere,
+    elencare o nominare qualunque cosa si verifica che l'utente possa accedere al fascicolo (art. 32 Reg. UE
+    2016/679; segreto professionale, art. 13 L. 247/2012). Se non può, la risposta è generica e senza nomi.
+    """
     from web.services.lex_colloquio_comandi import fascicolo_unico
 
+    chiave, domanda, resto, detta = fascicolo_del_discorso(state, opened), "", testo, False
     if m := re.search(r"\s*" + _QUESTA, testo, re.IGNORECASE):
-        return fascicolo_del_discorso(state, opened), "", (testo[:m.start()] + " " + testo[m.end():]).strip(), True
-    m = re.search(r"\s*" + _PRATICA + r"(.+?)" + _FINE_NOME, testo, re.IGNORECASE)
-    if m and m[1].strip():
-        chiave, domanda = fascicolo_unico(m[1].strip())
-        return chiave, domanda, (testo[:m.start()] + " " + testo[m.end():]).strip(), True
-    return fascicolo_del_discorso(state, opened), "", testo, False
+        resto, detta = (testo[:m.start()] + " " + testo[m.end():]).strip(), True
+    else:
+        m = re.search(r"\s*" + _PRATICA + r"(.+?)" + _FINE_NOME, testo, re.IGNORECASE)
+        if m and m[1].strip():
+            chiave, domanda = fascicolo_unico(m[1].strip())
+            resto, detta = (testo[:m.start()] + " " + testo[m.end():]).strip(), True
+    if chiave and not _accessibile(chiave):
+        return "", NON_ACCESSIBILE, resto, detta
+    return chiave, domanda, resto, detta
 
 
 def _etichetta(chiave: str) -> str:
@@ -247,6 +271,8 @@ def _correzione(question: str, state: dict, opened: str, oggi: date) -> dict | N
     from web.services.bozze_passi_runtime import payload_bozze
     from web.services.lex_colloquio_studio import norm
 
+    if not _accessibile(chiave):  # nessun elenco e nessun titolo di bozza senza accesso al fascicolo
+        return _esito(chiarimento=NON_ACCESSIBILE)
     bozze = payload_bozze(chiave).get("bozze") or []
     if not bozze:
         return _esito(chiarimento=("In questa pratica non ci sono bozze che posso correggere a voce. Posso correggere le bozze "

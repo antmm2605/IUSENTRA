@@ -599,3 +599,45 @@ def test_richiesta_a_meta_si_chiude_con_annulla_e_destinatario_con_ad(chiamata):
     assert chiamata.lex.comandi == []
     chiamata.dico("Scrivi una PEC ad Mario Rossi con oggetto aggiornamento pratica dicendo che la richiamo domani")
     assert chiamata.lex.comandi[-1].startswith("prepara una bozza pec al cliente Rossi Mario oggetto “Aggiornamento pratica”")
+
+
+# ---------------------------------------------------------------- accesso al fascicolo (nessun elenco senza permesso)
+@pytest.mark.parametrize("frase", [
+    "Correggi la bozza: sostituisci dieci giorni con quindici giorni",
+    "Correggi la bozza di questa pratica",
+    "Prendi nota su questa pratica: sentire la cliente",
+    "Preparami una diffida per questa pratica",
+    "Leggimi le PEC di questa pratica",
+    "Com'è il conto economico di questa pratica?",
+])
+def test_fascicolo_non_accessibile_nessun_elenco_e_messaggio_generico(chiamata, monkeypatch, frase):
+    """L'ID della pratica aperta arriva dal browser: senza accesso non si elenca, non si nomina e non si interroga nulla."""
+    from web.services.lex_segretaria_comandi import NON_ACCESSIBILE
+
+    elencate = []
+    monkeypatch.setattr("web.services.bozze_passi_runtime.payload_bozze",
+                        lambda fid: elencate.append(fid) or {"bozze": [{"titolo": "Diffida riservata Verdi", "documentoId": "D9"}]})
+    monkeypatch.setattr("web.blueprints.api_v1_passaggi._bozza_accessibile",
+                        lambda fid, did, scrittura: SimpleNamespace(testo_html="<p>dieci giorni</p>", titolo="Diffida riservata Verdi"))
+    risposta = chiamata.dico(frase, "F-ALTRUI")
+    assert risposta["text"] == NON_ACCESSIBILE, risposta
+    assert "Verdi" not in risposta["text"] + risposta["voice"] and "F-ALTRUI" not in risposta["text"] + risposta["voice"]
+    assert elencate == [] and chiamata.lex.comandi == [] and chiamata.lex.scritture == []
+
+
+def test_fascicolo_del_contesto_firmato_riverificato_a_ogni_turno(chiamata, monkeypatch):
+    """Anche la pratica rimasta nel contesto viene riverificata: se l'accesso è stato tolto, non si elenca più nulla."""
+    from web.services import lex_colloquio_fonti as fonti
+    from web.services.lex_segretaria_comandi import NON_ACCESSIBILE, _fascicolo
+
+    with chiamata.app.test_request_context():
+        assert _fascicolo("su questa pratica", {"case": "F1"}, "")[0] == "F1"
+        monkeypatch.setattr(fonti, "case_by_id", lambda chiave: None)
+        assert _fascicolo("su questa pratica", {"case": "F1"}, "")[:2] == ("", NON_ACCESSIBILE)
+        assert _fascicolo("sulla pratica Rossi: testo", {}, "")[:2] == ("", NON_ACCESSIBILE)
+
+        def rotto(chiave):
+            raise RuntimeError("archivio non leggibile")
+
+        monkeypatch.setattr(fonti, "case_by_id", rotto)
+        assert _fascicolo("su questa pratica", {}, "F1")[:2] == ("", NON_ACCESSIBILE)

@@ -1,0 +1,1 @@
+export{t as ImpostazioniPage}from"./ImpostazioniPage-DY-WwF46.js";

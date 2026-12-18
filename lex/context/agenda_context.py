@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from web.services.agenda_note_sostitutive import agenda_readings
+
 from typing import Any
 
 from web.helpers import get_agenda, get_fascicoli
@@ -38,7 +40,7 @@ def _agenda_target_ids(pratica_id: str) -> set[str]:
 def load_agenda_context(*, pratica_id: str = "", limit: int = 6) -> list[dict[str, Any]]:
     target_ids = _agenda_target_ids(pratica_id)
     rows: list[dict[str, Any]] = []
-    for appuntamento in get_agenda().tutti()[:100]:
+    for appuntamento in agenda_readings(get_agenda().tutti())[:100]:
         appointment_keys = {
             _clean_spaces(getattr(appuntamento, "procedimento", "")).lower(),
             _clean_spaces(getattr(appuntamento, "id_cliente", "")).lower(),

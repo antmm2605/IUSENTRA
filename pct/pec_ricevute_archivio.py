@@ -59,9 +59,11 @@ class Ricevuta:
     consegna: str
     impronte: frozenset[str]
     notifica_l53: bool = False
+    errore: str = ""
+    descrizione_errore: str = ""
 
 
-def leggi_daticert_firmato(contenuto: bytes) -> Ricevuta:
+def leggi_daticert_firmato(contenuto: bytes, *, includi_esiti_negativi: bool = False) -> Ricevuta:
     """Interpreta solo il daticert al primo livello del contenuto verificato."""
     mime = _PARSER.parsebytes(contenuto)
     parti = tuple(mime.iter_parts())
@@ -73,8 +75,14 @@ def leggi_daticert_firmato(contenuto: bytes) -> Ricevuta:
         raise ValueError("Dati di certificazione troppo grandi.")
     root = ElementTree.fromstring(raw, forbid_dtd=True)
     tipo = root.get("tipo", "")
-    if root.tag != "postacert" or root.get("errore") != "nessuno" or tipo not in {"accettazione", "avvenuta-consegna"}:
-        raise ValueError("La ricevuta non attesta accettazione o consegna.")
+    positivi = {"accettazione", "avvenuta-consegna"}
+    negativi = {"non-accettazione", "errore-consegna", "preavviso-errore-consegna"}
+    errore = str(root.get("errore") or "nessuno")
+    ammessi = positivi | negativi if includi_esiti_negativi else positivi
+    if (root.tag != "postacert" or tipo not in ammessi
+            or errore not in {"nessuno", "no-dest", "no-dominio", "virus", "altro"}
+            or tipo in positivi and errore != "nessuno"):
+        raise ValueError("Tipo o esito dei dati di certificazione non valido.")
     mittenti = _indirizzi([root.findtext("./intestazione/mittente", "")])
     destinatari = _indirizzi([n.text or "" for n in root.findall("./intestazione/destinatari")
                              if n.get("tipo") == "certificato"])
@@ -103,7 +111,13 @@ def leggi_daticert_firmato(contenuto: bytes) -> Ricevuta:
             raise ValueError("Il messaggio incapsulato non coincide con il daticert.")
         consegna, impronte = next(iter(recapito)), _impronte(originale)
         notifica_l53 = notifica_l53 and bool(_NOTIFICA.search(str(originale["Subject"] or "")))
-    return Ricevuta(tipo, provider_id, message_id, istante, mittenti, destinatari, consegna, impronte, notifica_l53)
+    elif tipo in {"errore-consegna", "preavviso-errore-consegna"}:
+        recapito = _indirizzi([root.findtext("./dati/consegna", "")])
+        if len(recapito) != 1 or not recapito <= destinatari:
+            raise ValueError("Destinatario dell'esito negativo assente o non univoco.")
+        consegna = next(iter(recapito))
+    return Ricevuta(tipo, provider_id, message_id, istante, mittenti, destinatari, consegna, impronte,
+                    notifica_l53, errore, root.findtext("./dati/errore-esteso", "").strip())
 
 
 def verifica_ricevuta_storica(raw: bytes) -> Ricevuta:
@@ -119,7 +133,7 @@ def verifica_ricevuta_storica(raw: bytes) -> Ricevuta:
         estrai_contenuto_cms(executable, eml, content, signer)
         if len(x509.load_pem_x509_certificates(signer.read_bytes())) != 1:
             raise ValueError("Firmatario della ricevuta non univoco.")
-        ricevuta = leggi_daticert_firmato(content.read_bytes())
+        ricevuta = leggi_daticert_firmato(content.read_bytes(), includi_esiti_negativi=True)
         ca_path, root_path = folder / "agid.pem", folder / "root.pem"
         ca_path.write_bytes(ca)
         root_path.write_bytes(radice)
@@ -149,6 +163,8 @@ def riscontra_invio_storico(invio: bytes, ricevute: list[tuple[str, Ricevuta]]) 
     if len(accettazioni) != 1:
         return {}
     id_rac, rac = accettazioni[0]
+    if any(r.tipo in {"non-accettazione", "errore-consegna"} for _, r in correlate):
+        return {}
     consegne = [(oid, r) for oid, r in correlate if r.tipo == "avvenuta-consegna"
                 and r.identificativo == rac.identificativo and r.data >= rac.data and r.impronte == impronte]
     if len(consegne) != len(destinatari) or {r.consegna for _, r in consegne} != destinatari:
@@ -177,6 +193,8 @@ def riscontri_da_ricevute_storiche(ricevute: list[tuple[str, Ricevuta]]) -> dict
         if len(accettazioni) != 1:
             continue
         id_rac, rac = accettazioni[0]
+        if any(r.tipo in {"non-accettazione", "errore-consegna"} for _, r in spedizione):
+            continue
         # Un gestore può inserire spazi di formattazione nel proprio daticert.
         # Il confronto si applica solo a ricevute già firmate con lo stesso identificativo PEC.
         message_id = re.sub(r"[ \t\r\n]+", "", rac.message_id)
@@ -193,6 +211,29 @@ def riscontri_da_ricevute_storiche(ricevute: list[tuple[str, Ricevuta]]) -> dict
     return riscontri
 
 
+def message_id_indizio(raw: bytes) -> str:
+    """Indizio per la coda, mai prova: daticert di primo livello, altrimenti header esterno.
+
+    Il chiamante deve ancora verificare firma, catena e dati certificati.
+    L'header della ricevuta non può nascondere un tentativo indicato nel corpo.
+    """
+    messaggio = _PARSER.parsebytes(raw)
+    if messaggio.get_content_type() == "multipart/signed":
+        parti = list(messaggio.iter_parts())
+        xml = [p for p in (parti[0].iter_parts() if parti else ())
+               if (p.get_filename() or "").casefold() == "daticert.xml"]
+        if len(xml) == 1:
+            dati = xml[0].get_payload(decode=True) or b""
+            if len(dati) <= 128 * 1024:
+                try:
+                    root = ElementTree.fromstring(dati, forbid_dtd=True)
+                    originale = _id(root.findtext("./dati/msgid", ""))
+                    if root.tag == "postacert" and originale:
+                        return originale
+                except Exception:
+                    pass
+    return _id(messaggio.get("X-Riferimento-Message-ID", ""))
+
 def tipo_eml_storico(raw: bytes) -> str:
     """Preselezione economica. Gli header esterni non valgono come prova."""
     if not raw or len(raw) > _MASSIMO_EML:
@@ -200,5 +241,6 @@ def tipo_eml_storico(raw: bytes) -> str:
     header = _PARSER.parsebytes(raw[:65536], headersonly=True)
     if header.get_content_type() == "multipart/signed":
         tipo = str(header["X-Ricevuta"] or "").casefold()
-        return "ricevuta" if tipo in {"accettazione", "avvenuta-consegna"} else ""
+        return "ricevuta" if tipo in {"accettazione", "avvenuta-consegna", "non-accettazione",
+                                     "errore-consegna", "preavviso-errore-consegna"} else ""
     return "invio" if _NOTIFICA.search(str(header["Subject"] or "")) else ""

@@ -20,6 +20,9 @@ from pct.postgres_runtime_support import PostgresRepositoryBackend
 from pct.sqlite_connection import ClosingSQLiteConnection
 
 from .consegne import COLONNE_CONSEGNE, ConsegneMixin
+from .controller_modello import FonteSuperata, PrenotazionePersa
+from . import pubblicazione as _pubblicazione
+from . import prenotazioni as _prenotazioni
 from .event_retry import (
     ERRORE_SOSPESA,
     ERRORE_TEMPO_STORICO,
@@ -32,7 +35,7 @@ from .event_retry import (
 )
 from .fatti_repository import CATEGORIE, COLONNE_FATTI, FattiMixin
 from .sintesi import COLONNE_SINTESI, SintesiMixin
-from .lettori import LETTORI, etichetta_lettore, livello_lettore, su_richiesta_lettore, tipi_lettore, versione_lettore
+from .lettori import LETTORI, applicabile_lettore, etichetta_lettore, livello_lettore, su_richiesta_lettore, tipi_lettore, versione_lettore
 from .modello import (
     GRAVITA,
     STATI_ANOMALIA,
@@ -43,6 +46,7 @@ from .modello import (
     Oggetto,
     StatoFascicolo,
     StatoLettore,
+    errore_storico_scadenze_pdf,
     impronta_inventario,
     impronta_oggetto,
 )
@@ -166,11 +170,11 @@ def _lettore(valore: str) -> str:
 def _vecchio_vincolo_ricevute(conn: sqlite3.Connection) -> bool:
     """Lettura senza blocco: esiste ancora l'indice univoco delle ricevute senza il fascicolo?"""
     vecchie = {"tenant_id", "tipo", "oggetto_id", "sha256", "lettore"}
-    for index in conn.execute("PRAGMA index_list(letture)").fetchall():
+    for index in conn.execute("PRAGMA main.index_list(letture)").fetchall():
         if not index[2]:
             continue
         escaped = str(index[1]).replace('"', '""')
-        colonne = [entry[2] for entry in conn.execute(f'PRAGMA index_info("{escaped}")')]
+        colonne = [entry[2] for entry in conn.execute(f'PRAGMA main.index_info("{escaped}")')]
         if len(colonne) == len(vecchie) and set(colonne) == vecchie:
             return True
     return False
@@ -181,24 +185,84 @@ def _vecchio_vincolo_ricevute(conn: sqlite3.Connection) -> bool:
 ATTESA_SCRITTURA_MS = 120_000
 
 
+def _verifica_assenza_riferimenti_esterni(conn: sqlite3.Connection, tabella: str) -> None:
+    """Ogni ricostruzione deve precedere DROP con questa verifica, anche a FK disattivate."""
+    if conn.execute("SELECT 1 FROM sqlite_temp_master WHERE type IN ('view','trigger') OR lower(name) IN "
+                    "('letture','letture_fatti','letture_identita_nuova',"
+                    "'letture_fatti_categorie_nuove','letture_fatti_scope_tmp') LIMIT 1").fetchone():
+        raise RegistroLettureError("Viste, trigger o nomi temporanei presenti: migrazione dedicata necessaria.")
+    for table in conn.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall():
+        escaped = str(table[0]).replace('"', '""')
+        if any(str(fk[2]).casefold() == tabella.casefold()
+               for fk in conn.execute(f'PRAGMA main.foreign_key_list("{escaped}")')):
+            raise RegistroLettureError("Tabella con riferimenti esterni: migrazione dedicata necessaria.")
+
+
+def _sostituisci_tabella_sqlite(conn: sqlite3.Connection, tabella: str, temporanea: str,
+                               indici: Iterable[str]) -> None:
+    """Swap dopo copia verificata; DDL dipendente conservato nella transazione del chiamante."""
+    consentite = {
+        ("letture", "letture_identita_nuova"),
+        ("letture_fatti", "letture_fatti_categorie_nuove"),
+        ("letture_fatti", "letture_fatti_scope_tmp"),
+    }
+    if (tabella, temporanea) not in consentite:
+        raise RegistroLettureError("Ricostruzione della tabella non autorizzata.")
+    if not conn.in_transaction:
+        raise RegistroLettureError("Ricostruzione senza transazione: nessuna sostituzione.")
+    _verifica_assenza_riferimenti_esterni(conn, tabella)
+    riferimenti = [tuple(row) for row in conn.execute(f'PRAGMA main.foreign_key_list("{tabella}")')]
+    nuovi_riferimenti = [tuple(row) for row in conn.execute(f'PRAGMA main.foreign_key_list("{temporanea}")')]
+    if riferimenti != nuovi_riferimenti:
+        raise RegistroLettureError("Relazioni della tabella non conservate: migrazione dedicata necessaria.")
+    # Un trigger di un'altra tabella o una vista può leggere il target: durante
+    # DROP/RENAME SQLite lo vedrebbe assente. Si sospende il DDL, senza riscriverlo
+    # né cercare dipendenze con un parser parziale. Nessuna DML in questa finestra.
+    dipendenze = conn.execute("SELECT type,name,sql FROM main.sqlite_master "
+                             "WHERE type IN ('trigger','view') AND sql IS NOT NULL ORDER BY rowid").fetchall()
+    conn.execute("SAVEPOINT letture_schema_swap")
+    try:
+        for tipo in ("trigger", "view"):
+            for oggetto in dipendenze:
+                if oggetto[0] == tipo:
+                    nome = str(oggetto[1]).replace('"', '""')
+                    conn.execute('DROP ' + tipo.upper() + ' main."' + nome + '"')
+        conn.execute('DROP TABLE "' + tabella + '"')
+        conn.execute('ALTER TABLE "' + temporanea + '" RENAME TO "' + tabella + '"')
+        for statement in indici:
+            conn.execute(statement)
+        # Tutte le viste precedono i trigger, compresi gli INSTEAD OF sulle viste.
+        for tipo in ("view", "trigger"):
+            for oggetto in dipendenze:
+                if oggetto[0] == tipo:
+                    conn.execute(oggetto[2])
+    except BaseException:
+        conn.execute("ROLLBACK TO SAVEPOINT letture_schema_swap")
+        conn.execute("RELEASE SAVEPOINT letture_schema_swap")
+        raise
+    conn.execute("RELEASE SAVEPOINT letture_schema_swap")
+
+
 def _allinea_identita_ricevute(conn: sqlite3.Connection, schema: str) -> None:
-    """Migra il vecchio vincolo conservando ricevute, identificativi e indici."""
+    """Migra il vecchio vincolo senza confermare la transazione del preparatore."""
     if not _vecchio_vincolo_ricevute(conn):
         return  # migrazione già fatta: nessun blocco in scrittura all'apertura del registro
-    conn.execute("BEGIN IMMEDIATE")
+    propria = not conn.in_transaction
+    if propria:
+        conn.execute("BEGIN IMMEDIATE")
     try:
         old_columns = ("tenant_id", "tipo", "oggetto_id", "sha256", "lettore")
         old_indexes = {}
-        for index in conn.execute("PRAGMA index_list(letture)").fetchall():
+        for index in conn.execute("PRAGMA main.index_list(letture)").fetchall():
             if not index[2]:
                 continue
             escaped = str(index[1]).replace('"', '""')
-            columns = tuple(entry[2] for entry in conn.execute(f'PRAGMA index_info("{escaped}")'))
+            columns = tuple(entry[2] for entry in conn.execute(f'PRAGMA main.index_info("{escaped}")'))
             if len(columns) == len(old_columns) and set(columns) == set(old_columns):
                 if index[4]:
                     raise RegistroLettureError("Indice univoco parziale delle ricevute: migrazione dedicata necessaria.")
                 terms = []
-                for entry in conn.execute(f'PRAGMA index_xinfo("{escaped}")'):
+                for entry in conn.execute(f'PRAGMA main.index_xinfo("{escaped}")'):
                     if not entry[5]:
                         continue
                     name = str(entry[2]).replace('"', '""')
@@ -209,17 +273,14 @@ def _allinea_identita_ricevute(conn: sqlite3.Connection, schema: str) -> None:
                         terms.append('"fascicolo_id"')
                 old_indexes[str(index[1])] = f'CREATE UNIQUE INDEX "{escaped}" ON letture (' + ", ".join(terms) + ")"
         if not old_indexes:
-            conn.commit()
+            if propria:
+                conn.commit()
             return
         create = re.search(r"CREATE TABLE IF NOT EXISTS letture \(.*?\n\);", schema, re.S)
         if create is None:
             raise RegistroLettureError("Schema delle ricevute non disponibile per la migrazione.")
-        # A rebuild must not cascade into externally linked records.
-        for table in conn.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall():
-            escaped = str(table[0]).replace('"', '""')
-            if any(fk[2] == "letture" for fk in conn.execute(f'PRAGMA foreign_key_list("{escaped}")')):
-                raise RegistroLettureError("Ricevute con riferimenti esterni: migrazione dedicata necessaria.")
-        auxiliaries = [old_indexes.get(r[0], r[1]) for r in conn.execute("SELECT name, sql FROM sqlite_master WHERE tbl_name='letture' AND type IN ('index','trigger') AND sql IS NOT NULL")]
+        _verifica_assenza_riferimenti_esterni(conn, "letture")
+        auxiliaries = [old_indexes.get(r[0], r[1]) for r in conn.execute("SELECT name, sql FROM sqlite_master WHERE tbl_name='letture' AND type='index' AND sql IS NOT NULL")]
         conn.execute(create.group(0).replace('IF NOT EXISTS letture (', 'letture_identita_nuova (', 1))
         columns = [entry[1] for entry in conn.execute("PRAGMA table_info(letture)")]
         new_columns = {entry[1] for entry in conn.execute("PRAGMA table_info(letture_identita_nuova)")}
@@ -229,13 +290,12 @@ def _allinea_identita_ricevute(conn: sqlite3.Connection, schema: str) -> None:
         conn.execute(f"INSERT INTO letture_identita_nuova ({names}) SELECT {names} FROM letture")
         if conn.execute(f"SELECT {names} FROM letture EXCEPT SELECT {names} FROM letture_identita_nuova").fetchone() or conn.execute(f"SELECT {names} FROM letture_identita_nuova EXCEPT SELECT {names} FROM letture").fetchone():
             raise RegistroLettureError("Confronto delle ricevute non riuscito: migrazione annullata.")
-        conn.execute("DROP TABLE letture")
-        conn.execute("ALTER TABLE letture_identita_nuova RENAME TO letture")
-        for statement in auxiliaries:
-            conn.execute(statement)
-        conn.commit()
+        _sostituisci_tabella_sqlite(conn, "letture", "letture_identita_nuova", auxiliaries)
+        if propria:
+            conn.commit()
     except Exception:
-        conn.rollback()
+        if propria:
+            conn.rollback()
         raise
 
 
@@ -253,23 +313,30 @@ def _allinea_vincolo_categorie(conn: sqlite3.Connection, schema: str) -> None:
     crea = re.search(r"CREATE TABLE IF NOT EXISTS letture_fatti \(.*?\n\);", schema, re.S)
     if not crea:
         return
-    colonne = ", ".join(r[1] for r in conn.execute("PRAGMA table_info(letture_fatti)").fetchall())
+    _verifica_assenza_riferimenti_esterni(conn, "letture_fatti")
+    columns = [r[1] for r in conn.execute("PRAGMA table_info(letture_fatti)").fetchall()]
+    colonne = ", ".join('"' + str(name).replace('"', '""') + '"' for name in columns)
     auxiliaries = [r[0] for r in conn.execute(
-        "SELECT sql FROM sqlite_master WHERE tbl_name='letture_fatti' AND type IN ('index','trigger') AND sql IS NOT NULL"
+        "SELECT sql FROM sqlite_master WHERE tbl_name='letture_fatti' AND type='index' AND sql IS NOT NULL"
     ).fetchall()]
-    conn.execute("BEGIN")
+    propria = not conn.in_transaction
+    if propria:
+        conn.execute("BEGIN IMMEDIATE")
     try:
-        conn.execute("ALTER TABLE letture_fatti RENAME TO letture_fatti_vincolo_precedente")
-        conn.execute(crea.group(0))
-        conn.execute(f"INSERT INTO letture_fatti ({colonne}) SELECT {colonne} FROM letture_fatti_vincolo_precedente")
-        conn.execute("DROP TABLE letture_fatti_vincolo_precedente")
-        for statement in auxiliaries:
-            conn.execute(statement)
-        conn.execute("COMMIT")
+        conn.execute(crea.group(0).replace("IF NOT EXISTS letture_fatti (", "letture_fatti_categorie_nuove (", 1))
+        new_columns = {r[1] for r in conn.execute("PRAGMA table_info(letture_fatti_categorie_nuove)").fetchall()}
+        if set(columns) != new_columns:
+            raise RegistroLettureError("Colonne dei fatti non compatibili: migrazione annullata.")
+        conn.execute(f"INSERT INTO letture_fatti_categorie_nuove ({colonne}) SELECT {colonne} FROM letture_fatti")
+        if conn.execute(f"SELECT {colonne} FROM letture_fatti EXCEPT SELECT {colonne} FROM letture_fatti_categorie_nuove").fetchone() or conn.execute(f"SELECT {colonne} FROM letture_fatti_categorie_nuove EXCEPT SELECT {colonne} FROM letture_fatti").fetchone():
+            raise RegistroLettureError("Confronto dei fatti non riuscito: migrazione annullata.")
+        _sostituisci_tabella_sqlite(conn, "letture_fatti", "letture_fatti_categorie_nuove", auxiliaries)
+        if propria:
+            conn.commit()
     except Exception:
-        conn.execute("ROLLBACK")
+        if propria:
+            conn.rollback()
         raise
-    conn.executescript(schema)
 
 
 class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
@@ -282,8 +349,16 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         self.db_path = Path(db_path or "./data/intelligence/registro_letture.db")
         self._pg: PostgresRepositoryBackend | None = None
         if self.postgres_dsn:
-            options = {"initialize_schema": False, "read_only": True} if self.read_only else {}
-            self._pg = PostgresRepositoryBackend(self.postgres_dsn, SCHEMA_POSTGRES, **options)
+            from .controller_schema import esiste, install, require_prepared
+            self._pg = PostgresRepositoryBackend(
+                self.postgres_dsn, SCHEMA_POSTGRES, initialize_schema=False, read_only=self.read_only)
+            if not self.read_only:
+                with self.connection() as conn:
+                    if esiste(conn, "letture_oggetti", postgres=True):
+                        require_prepared(conn, postgres=True)
+                    else:
+                        conn.executescript(SCHEMA_POSTGRES.read_text(encoding="utf-8"))
+                        install(conn, postgres=True)
         elif self.read_only:
             if not self.db_path.is_file():
                 raise FileNotFoundError(self.db_path)
@@ -305,6 +380,12 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         schema = SCHEMA_SQLITE.read_text(encoding="utf-8")
         conn = sqlite3.connect(str(self.db_path), timeout=30)
         try:
+            from .controller_schema import esiste, install, require_prepared
+            existed = esiste(conn, "letture_oggetti")
+            if existed:
+                require_prepared(conn)
+                _SQLITE_PRONTI.add(chiave)
+                return
             conn.execute("PRAGMA busy_timeout = 30000")
             try:
                 conn.execute("PRAGMA journal_mode = WAL")
@@ -322,6 +403,8 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
                                 raise
                 _allinea_vincolo_categorie(conn, schema)
                 _allinea_identita_ricevute(conn, schema)
+                if not existed:
+                    install(conn)
         finally:
             conn.close()
         _SQLITE_PRONTI.add(chiave)
@@ -337,8 +420,11 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         return _nuovo_id(prefisso)
 
     def connection(self):
+        shared = _pubblicazione.connessione_attiva(self)
+        if shared is not None:
+            return shared
         if self._pg is not None:
-            return self._pg.connection()
+            return _pubblicazione.controlla_connessione(self, self._pg.connection())
         timeout = 30 if self.read_only else ATTESA_SCRITTURA_MS / 1000
         path = self.db_path.resolve().as_uri() + "?mode=ro" if self.read_only else str(self.db_path)
         conn = sqlite3.connect(path, uri=self.read_only, timeout=timeout, factory=ClosingSQLiteConnection)
@@ -349,11 +435,54 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         except BaseException:
             conn.close()
             raise
-        return conn
+        return _pubblicazione.controlla_connessione(self, conn)
 
     def close(self) -> None:
-        if self._pg is not None:
+        if _pubblicazione.connessione_attiva(self) is None and self._pg is not None:
             self._pg.close()
+
+    def transazione_pubblicazione(self):
+        return _pubblicazione.transazione(self)
+
+    def pubblicazione_lettura(self, prenotazione):
+        return _pubblicazione.pubblicazione_lettura(self, prenotazione)
+
+    def pubblicazione_evento(self):
+        return _pubblicazione.pubblicazione_evento(self)
+
+    def evento_in_corso(self, tenant, fascicolo, worker, generazione):
+        return _pubblicazione.evento_in_corso(self, tenant, fascicolo, worker, generazione)
+
+    def evento_corrente(self):
+        return _pubblicazione.evento_corrente(self)
+
+    def verifica_evento_corrente(self, conn, *, tenant_id=None, fascicolo_id=None):
+        evento = self.evento_corrente()
+        if evento and ((tenant_id is not None and str(tenant_id) != evento.tenant)
+                       or (fascicolo_id is not None and str(fascicolo_id) != evento.fascicolo)):
+            raise PrenotazionePersa("Ambito della pubblicazione diverso dall'evento")
+        _pubblicazione.verifica_evento(self, conn, evento)
+
+    def lettura_in_corso(self, prenotazione):
+        return _pubblicazione.lettura_in_corso(self, prenotazione)
+
+    def lettura_corrente(self):
+        return _pubblicazione.fonte_corrente(self)
+
+    def prenota_lettura(self, tenant, fascicolo, oggetto, lettore):
+        return _prenotazioni.prenota(self, tenant, fascicolo, oggetto, lettore)
+
+    def rinnova_lettura(self, prenotazione):
+        return _prenotazioni.rinnova(self, prenotazione)
+
+    def rilascia_lettura(self, prenotazione):
+        return _prenotazioni.chiudi_interrotto(self, prenotazione)
+
+    def prepara_recupero(self, tenant, fascicolo, generazione):
+        from .recuperi import prepara_conn
+        with self.transazione_pubblicazione() as conn:
+            self.verifica_evento_corrente(conn, tenant_id=tenant, fascicolo_id=fascicolo)
+            return prepara_conn(self, conn, tenant, fascicolo, generazione)
 
     @staticmethod
     def _tabella(tabella: str) -> str:
@@ -431,13 +560,14 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         adesso = _adesso()
         elenco = list(oggetti)
         tipi_gestiti = set(_tipo(tipo) for tipo in (tipi if tipi is not None else {o.tipo for o in elenco}))
-        esistenti = {
-            (riga["tipo"], riga["oggetto_id"]): riga
-            for riga in self._seleziona("letture_oggetti", "tenant_id = ? AND fascicolo_id = ?", (tenant, fascicolo))
-        }
         conteggi = {"nuovi": 0, "cambiati": 0, "invariati": 0, "rimossi": 0, "ripristinati": 0}
         visti: set[tuple[str, str]] = set()
-        with self.connection() as conn:
+        with self.transazione_pubblicazione() as conn:
+            self.verifica_evento_corrente(conn, tenant_id=tenant, fascicolo_id=fascicolo)
+            lock = " FOR UPDATE" if self.backend_kind == "postgres" else ""
+            esistenti = {(r["tipo"], r["oggetto_id"]): dict(r) for r in conn.execute(
+                "SELECT * FROM letture_oggetti WHERE tenant_id=? AND fascicolo_id=?" + lock,
+                (tenant, fascicolo)).fetchall()}
             for oggetto in elenco:
                 tipo = _tipo(oggetto.tipo)
                 chiave = (tipo, _testo(oggetto.oggetto_id))
@@ -570,13 +700,37 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         return result
 
     def registra_impronta_contenuto(self, tenant_id: str, fascicolo_id: str, tipo: str, oggetto_id: str, *, sha256: str, sha256_archivio: str, dimensione: int = 0) -> None:
-        adesso = _adesso()
-        valori = {"sha256": _testo(sha256).lower(), "sha256_archivio": _testo(sha256_archivio).lower(), "aggiornato_il": adesso}
-        if dimensione:
-            valori["dimensione"] = int(dimensione)
-        with self.connection() as conn:
-            self._aggiorna(conn, "letture_oggetti", valori, "tenant_id = ? AND fascicolo_id = ? AND tipo = ? AND oggetto_id = ?",
-                           (_testo(tenant_id), _testo(fascicolo_id), _tipo(tipo), _testo(oggetto_id)))
+        """Associa il chiaro solo al file conservato realmente letto, con CAS."""
+        from dataclasses import replace
+        tenant, fascicolo = _testo(tenant_id), _testo(fascicolo_id)
+        digest, archive = _testo(sha256).lower(), _testo(sha256_archivio).lower()
+        if not all(len(h) == 64 and all(c in "0123456789abcdef" for c in h) for h in (digest, archive)):
+            raise RegistroLettureError("Impronta del contenuto o dell'archivio non valida.")
+        key = (tenant, fascicolo, _tipo(tipo), _testo(oggetto_id))
+        claim = self.lettura_corrente()
+        with self.transazione_pubblicazione() as conn:
+            self.verifica_evento_corrente(conn, tenant_id=tenant, fascicolo_id=fascicolo)
+            lock = " FOR UPDATE" if self.backend_kind == "postgres" else ""
+            row = conn.execute("SELECT * FROM letture_oggetti WHERE tenant_id=? AND fascicolo_id=? "
+                               "AND tipo=? AND oggetto_id=?" + lock, key).fetchone()
+            if not row or not row["presente"] or str(row["sha256_archivio"] or "") != archive:
+                raise FonteSuperata("Il file conservato è cambiato: impronta in chiaro non associata.")
+            known = str(row["sha256"] or "")
+            if known and known not in {archive, digest}:
+                raise FonteSuperata("La stessa fonte conservata ha un'impronta in chiaro diversa.")
+            if claim:
+                if claim.chiave[:4] != key:
+                    raise FonteSuperata("L'impronta appartiene a un'altra fonte.")
+                _pubblicazione.verifica_prenotazione(self, conn, claim)
+            values = {"sha256": digest, "aggiornato_il": _adesso()}
+            if dimensione:
+                values["dimensione"] = int(dimensione)
+            self._aggiorna(conn, "letture_oggetti", values,
+                           "tenant_id = ? AND fascicolo_id = ? AND tipo = ? AND oggetto_id = ?", key)
+            if claim and claim.impronta != digest:
+                conn.execute("UPDATE letture_lavori SET sha256=? WHERE " + _prenotazioni.FILTRO + " AND token=?",
+                             (digest, *claim.chiave, claim.token))
+                _pubblicazione.aggiorna_fonte(self, replace(claim, impronta=digest))
 
     # ---- letture -----------------------------------------------------------
 
@@ -589,10 +743,14 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
 
     @staticmethod
     def _lettura(riga: dict[str, Any]) -> Lettura:
+        esito = _carica_json(riga.get("esito_json"), {})
+        stato = str(riga.get("stato") or "")
+        if errore_storico_scadenze_pdf(riga.get("lettore"), stato, esito):
+            stato = "errore"  # Proiezione consultiva; persistenza solo al recupero esplicito.
         return Lettura(
             tipo=str(riga.get("tipo") or ""), oggetto_id=str(riga.get("oggetto_id") or ""), sha256=str(riga.get("sha256") or ""),
             lettore=str(riga.get("lettore") or ""), versione_lettore=str(riga.get("versione_lettore") or ""),
-            stato=str(riga.get("stato") or ""), esito=_carica_json(riga.get("esito_json"), {}),
+            stato=stato, esito=esito,
             durata_ms=int(riga.get("durata_ms") or 0), letto_il=str(riga.get("letto_il") or ""),
         )
 
@@ -608,16 +766,22 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         letti = {
             (lettura.tipo, lettura.oggetto_id, lettura.sha256): lettura for lettura in self.letture(tenant_id, fascicolo_id, lettore=lettore)
         }
+        richiesti = _prenotazioni.richiesti(self, tenant_id, fascicolo_id, lettore)
         mancanti: list[Oggetto] = []
         for oggetto in elenco:
-            if not oggetto.presente or (tipi_ammessi and oggetto.tipo not in tipi_ammessi):
+            if (not oggetto.presente or not applicabile_lettore(lettore, oggetto.origine)
+                    or (tipi_ammessi and oggetto.tipo not in tipi_ammessi)):
                 continue
             lettura = letti.get((oggetto.tipo, oggetto.oggetto_id, oggetto.impronta))
             # «in_corso» non è un esito: è la fonte riaperta (es. testo OCR
             # pronto, `accoda_testo_ocr`) in attesa della lettura nel contesto
             # dello studio. Escluderla la lascerebbe «da leggere» per sempre.
-            if lettura is None or lettura.stato == "in_corso":
+            if lettura is None or lettura.stato == "in_corso" or (
+                    lettura.stato != "letto" and (oggetto.tipo, oggetto.oggetto_id, oggetto.impronta) in richiesti):
                 mancanti.append(oggetto)
+        # Le fonti ritentate dopo un errore vanno dopo il lavoro mai tentato.
+        mancanti.sort(key=lambda item: (richiesti.get((item.tipo, item.oggetto_id, item.impronta), ""),
+                                       item.tipo, item.oggetto_id))
         return mancanti
 
     def superati(self, tenant_id: str, fascicolo_id: str, lettore: str, *, versione: str, tipi: Iterable[str] | None = None) -> list[Oggetto]:
@@ -633,7 +797,8 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         valide = set(versioni_compatibili_lettore(lettore, versione)) | {versione}
         tipi_ammessi = {_tipo(t) for t in tipi} if tipi else None
         presenti = {(o.tipo, o.oggetto_id, o.impronta): o for o in self.oggetti(tenant_id, fascicolo_id)
-                    if o.presente and (not tipi_ammessi or o.tipo in tipi_ammessi)}
+                    if o.presente and applicabile_lettore(lettore, o.origine)
+                    and (not tipi_ammessi or o.tipo in tipi_ammessi)}
         return [
             presenti[(lettura.tipo, lettura.oggetto_id, lettura.sha256)]
             for lettura in self.letture(tenant_id, fascicolo_id, lettore=lettore)
@@ -659,6 +824,32 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         )]
 
     def segna_letto(self, tenant_id: str, fascicolo_id: str, oggetto: Oggetto, lettore: str, *, versione: str | None = None, stato: str = "letto", esito: dict[str, Any] | None = None, durata_ms: int = 0) -> Lettura:
+        claim = _pubblicazione.fonte_corrente(self)
+        key = (_testo(tenant_id), _testo(fascicolo_id), oggetto.tipo, oggetto.oggetto_id,
+               oggetto.impronta, _lettore(lettore))
+        if claim is not None and claim.chiave != key:
+            raise FonteSuperata("La ricevuta non appartiene alla fonte prenotata")
+        context = self.pubblicazione_lettura(claim) if claim else self.pubblicazione_evento()
+        with context as conn:
+            self.verifica_evento_corrente(conn, tenant_id=tenant_id, fascicolo_id=fascicolo_id)
+            if claim is None:
+                from .controller_modello import Prenotazione
+                expected = Prenotazione(*key, token="")
+                _pubblicazione.verifica_fonte(self, conn, expected)
+                active = conn.execute("SELECT token,lease_until FROM letture_lavori WHERE " + _prenotazioni.FILTRO
+                                      + " AND stato='running'", key).fetchone()
+                if active and active["lease_until"] > _adesso():
+                    raise PrenotazionePersa("Fonte prenotata da un altro lavoratore")
+                previous = conn.execute("SELECT * FROM letture WHERE " + _prenotazioni.FILTRO, key).fetchone()
+                if previous and previous["stato"] == "letto":
+                    return self._lettura(dict(previous))
+            result = self._salva_ricevuta(tenant_id, fascicolo_id, oggetto, lettore,
+                                         versione=versione, stato=stato, esito=esito, durata_ms=durata_ms)
+            if claim is not None:
+                _prenotazioni.concludi(conn, self, claim, stato, esito)
+            return result
+
+    def _salva_ricevuta(self, tenant_id: str, fascicolo_id: str, oggetto: Oggetto, lettore: str, *, versione: str | None = None, stato: str = "letto", esito: dict[str, Any] | None = None, durata_ms: int = 0) -> Lettura:
         lettore = _lettore(lettore)
         if stato not in STATI_LETTURA:
             raise RegistroLettureError("Stato di lettura non valido.")
@@ -746,6 +937,8 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         for riga in self._seleziona("letture", filtro, parametri):
             per_fascicolo = esito.setdefault(_testo(riga.get("fascicolo_id")), {})
             stato = _testo(riga.get("stato")) or "letto"
+            if errore_storico_scadenze_pdf(riga.get("lettore"), stato, riga.get("esito_json")):
+                stato = "errore"
             per_fascicolo[stato] = per_fascicolo.get(stato, 0) + 1
         return esito
 
@@ -765,7 +958,8 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
             "versione_lettore": str(versione if versione is not None else versione_lettore(lettore)), "impronta": _testo(impronta),
             "oggetti_totali": int(oggetti_totali), "oggetti_letti": int(oggetti_letti), "stato": stato, "esito_json": _json(esito or {}), "aggiornato_il": _adesso(),
         }
-        with self.connection() as conn:
+        with self.pubblicazione_evento() as conn:
+            self.verifica_evento_corrente(conn, tenant_id=tenant, fascicolo_id=fascicolo)
             esistente = conn.execute(
                 f"SELECT * FROM {self._tabella('letture_fascicoli')} WHERE {self._filtro('tenant_id = ? AND fascicolo_id = ? AND lettore = ?')}", (tenant, fascicolo, lettore)
             ).fetchone()
@@ -783,6 +977,7 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         oggetti = self.oggetti(tenant, fascicolo)
         letture = self.letture(tenant, fascicolo) if letture_salvate is None else letture_salvate
         per_chiave: dict[tuple[str, str, str, str], Lettura] = {(lettura.tipo, lettura.oggetto_id, lettura.sha256, lettura.lettore): lettura for lettura in letture}
+        precedenti = {(lettura.tipo, lettura.oggetto_id, lettura.lettore) for lettura in per_chiave.values()}
         elenco_lettori = [_lettore(nome) for nome in (lettori if lettori is not None else LETTORI)]
         stati: list[StatoLettore] = []
         per_oggetto: list[dict[str, Any]] = []
@@ -794,7 +989,7 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
             letti = errori = mancanti = 0
             ultima = ""
             tipi = set(tipi_lettore(lettore))
-            propri = [o for o in oggetti if o.tipo in tipi]
+            propri = [o for o in oggetti if o.tipo in tipi and applicabile_lettore(lettore, o.origine)]
             su_richiesta = su_richiesta_lettore(lettore)
             if livello_lettore(lettore) == "fascicolo":
                 # Il lettore esamina il fascicolo intero: conta l'impronta dell'ultimo giro completo.
@@ -814,8 +1009,8 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
                 continue
             for oggetto in propri:
                 lettura = per_chiave.get((oggetto.tipo, oggetto.oggetto_id, oggetto.impronta, lettore))
-                if lettura is None and su_richiesta:
-                    continue  # mai richiesto a questo lettore: non è un arretrato
+                if lettura is None and su_richiesta and (oggetto.tipo, oggetto.oggetto_id, lettore) not in precedenti:
+                    continue  # mai richiesto; una revisione cambiata di una fonte già letta resta dovuta
                 if lettura is None:
                     stato = "da_leggere"
                     mancanti += 1
@@ -869,6 +1064,12 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
             "aggiornato_il": adesso,
         }
         with self.connection() as conn:
+            # Le chiavi includono la revisione: quelle scadute non verranno più richieste.
+            conn.execute(
+                f"DELETE FROM {self._tabella('letture_payload_cache')} "
+                "WHERE tenant_id = ? AND fascicolo_id = ? AND expires_at <> '' AND expires_at < ?",
+                (tenant, fascicolo, adesso),
+            )
             esistente = conn.execute(
                 f"SELECT id FROM {self._tabella('letture_payload_cache')} WHERE {self._filtro('tenant_id = ? AND fascicolo_id = ? AND cache_key = ?')}",
                 (tenant, fascicolo, key),
@@ -952,23 +1153,26 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
             return self._accoda_evento_conn(conn, tenant, fascicolo, forza, adesso, presidi=presidi, prioritario=prioritario, solo_se_fermo=solo_se_fermo)
 
     def richiedi_recupero(self, tenant_id: str, fascicolo_id: str, *, generation: int) -> dict[str, Any]:
-        """Ripresa esplicita con generazione osservata: nessun reset da doppioni."""
+        """Nuova richiesta esplicita: bersagli negativi correnti, mai i successi."""
+        from .recuperi import prepara_conn
         tenant, fascicolo = _testo(tenant_id), _testo(fascicolo_id)
         if not tenant or not fascicolo or type(generation) is not int or generation < 0:
             raise RegistroLettureError("Contesto o generazione del recupero non validi.")
         now = _adesso()
-        with self.connection() as conn:
+        with self.transazione_pubblicazione() as conn:
             self._require_event_retry(conn)
             self._prepare_live_write(conn)
-            conn.execute(
+            row = conn.execute(
                 "INSERT INTO letture_eventi(id,tenant_id,fascicolo_id,generation,stato,creato_il,aggiornato_il) "
                 "SELECT ?,?,?,1,'pending',?,? WHERE ?=0 OR EXISTS "
                 "(SELECT 1 FROM letture_eventi WHERE tenant_id=? AND fascicolo_id=?) "
                 "ON CONFLICT(tenant_id,fascicolo_id) DO UPDATE SET generation=letture_eventi.generation+1,"
                 "stato='pending',attempts=0,available_at='',last_error='',last_error_code='',"
                 "worker_id='',lease_until='',claimed_force=0,claimed_presidi=0,aggiornato_il=excluded.aggiornato_il "
-                "WHERE letture_eventi.stato='idle' AND letture_eventi.generation=?",
-                (_nuovo_id('lev'),tenant,fascicolo,now,now,generation,tenant,fascicolo,generation))
+                "WHERE letture_eventi.stato='idle' AND letture_eventi.generation=? RETURNING generation",
+                (_nuovo_id('lev'),tenant,fascicolo,now,now,generation,tenant,fascicolo,generation)).fetchone()
+            if row is not None:
+                prepara_conn(self, conn, tenant, fascicolo, int(row["generation"]))
         return self.esito_evento(tenant, fascicolo)
 
     def presidi_in_corso(self, tenant_id: str, fascicolo_id: str) -> bool:
@@ -1008,6 +1212,9 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
                 'SELECT generation FROM "letture_eventi" WHERE tenant_id = ? AND fascicolo_id = ?',
                 (tenant, fascicolo),
             ).fetchone()
+        if forza and riga:
+            from .recuperi import prepara_conn
+            prepara_conn(self, conn, tenant, fascicolo, int(riga["generation"]))
         return int(riga["generation"] if riga else 0)
 
     def accoda_testo_ocr(self, tenant_id: str, fascicolo_id: str, oggetto: Oggetto) -> int:
@@ -1016,7 +1223,8 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         if not tenant or not fascicolo:
             raise RegistroLettureError("Contesto studio o fascicolo assente per il testo OCR.")
         adesso = _adesso()
-        with self.connection() as conn:
+        with self.transazione_pubblicazione() as conn:
+            self.verifica_evento_corrente(conn, tenant_id=tenant, fascicolo_id=fascicolo)
             row = conn.execute(
                 'SELECT sha256,sha256_archivio,dimensione FROM "letture_oggetti" WHERE tenant_id=? AND fascicolo_id=? '
                 'AND tipo=? AND oggetto_id=? AND presente=1' + (' FOR UPDATE' if self._pg is not None else ''),
@@ -1032,12 +1240,23 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
                 'versione_lettore,stato,esito_json,durata_ms,letto_il,aggiornato_il) '
                 'VALUES (?,?,?,?,?,?,?,?,?,?,0,?,?) '
                 'ON CONFLICT (tenant_id,fascicolo_id,tipo,oggetto_id,sha256,lettore) DO UPDATE SET '
-                'stato=excluded.stato,esito_json=excluded.esito_json,aggiornato_il=excluded.aggiornato_il',
+                'stato=excluded.stato,esito_json=excluded.esito_json,aggiornato_il=excluded.aggiornato_il '
+                "WHERE letture.stato<>'letto'",
                 (_nuovo_id("let"), tenant, fascicolo, oggetto.tipo, oggetto.oggetto_id,
                  oggetto.impronta, "motore_documenti", versione_lettore("motore_documenti"),
                  "in_corso", _json({"origine": "ocr", "motivo": "Testo pronto: verifica nel contesto del fascicolo in attesa."}), adesso, adesso),
             )
-            return self._accoda_evento_conn(conn, tenant, fascicolo, False, adesso)
+            # Nuovo testo OCR verificato: rende riprendibile soltanto il motore
+            # di questa fonte. Non riapre successi né altri documenti.
+            conn.execute("UPDATE letture_lavori SET stato='pending',token='',lease_until='',"
+                         "ultimo_errore='',disponibile_dal='',aggiornato_il=? WHERE "
+                         "tenant_id=? AND fascicolo_id=? AND tipo=? AND oggetto_id=? AND sha256=? "
+                         "AND lettore='motore_documenti' AND stato='failed' AND NOT EXISTS ("
+                         "SELECT 1 FROM letture WHERE tenant_id=? AND fascicolo_id=? AND tipo=? "
+                         "AND oggetto_id=? AND sha256=? AND lettore='motore_documenti' AND stato='letto')",
+                         (adesso, tenant, fascicolo, oggetto.tipo, oggetto.oggetto_id, oggetto.impronta,
+                          tenant, fascicolo, oggetto.tipo, oggetto.oggetto_id, oggetto.impronta))
+            return self._accoda_evento_conn(conn, tenant, fascicolo, False, adesso, presidi=True)
 
     def riapri_lettura(self, tenant_id: str, fascicolo_id: str, oggetto: Oggetto, lettore: str, *, motivo: str) -> bool:
         """Riapre una sola lettura riuscita perché una regola nuova la legge diversamente (rilettura mirata).
@@ -1120,6 +1339,9 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
                 "worker_id=?,lease_until=?,available_at='',aggiornato_il=? WHERE tenant_id=? AND fascicolo_id=? "
                 'RETURNING claimed_generation,claimed_force,claimed_presidi',
                 (attempt,worker,deadline(now,max(60,int(lease_seconds))),now,tenant,fascicolo)).fetchone()
+            if claimed["claimed_force"]:
+                from .recuperi import prepara_conn
+                prepara_conn(self, conn, tenant, fascicolo, int(claimed["claimed_generation"]))
             # Lo storico numera le prenotazioni della generazione: dopo un riavvio
             # o un giro che avanza il budget torna indietro, il numero no.
             progressivo = conn.execute('SELECT COALESCE(MAX(attempt),0) AS n FROM letture_eventi_esiti '
@@ -1131,6 +1353,8 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         result = dict(generation=int(claimed['claimed_generation']),forza=bool(claimed['claimed_force']))
         if claimed['claimed_presidi']:
             result['presidi'] = True
+        if row['last_error_code'] == 'PresidiNonDisponibili':
+            result['solo_presidi'] = True
         return result
 
     def rinnova_evento(self, tenant_id: str, fascicolo_id: str, worker_id: str, generation: int, *,
@@ -1148,8 +1372,8 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
             self._prepare_live_write(conn)
             row = conn.execute("UPDATE letture_eventi SET lease_until=?,attempts=CASE WHEN ?=1 THEN 0 ELSE attempts END,"
                                "aggiornato_il=? WHERE tenant_id=? AND fascicolo_id=? AND worker_id=? AND claimed_generation=? "
-                               "AND stato='running' RETURNING fascicolo_id",
-                               (deadline(now,max(60,int(lease_seconds))),int(bool(progresso)),now,tenant,fascicolo,worker,int(generation))).fetchone()
+                               "AND stato='running' AND lease_until>? RETURNING fascicolo_id",
+                               (deadline(now,max(60,int(lease_seconds))),int(bool(progresso)),now,tenant,fascicolo,worker,int(generation),now)).fetchone()
         return row is not None
 
     def sospendi_evento(self, tenant_id: str, fascicolo_id: str, worker_id: str, generation: int) -> bool:
@@ -1166,8 +1390,8 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
             row = conn.execute("UPDATE letture_eventi SET stato='pending',available_at='',attempts=0,last_error='',last_error_code='',"
                                "pending_presidi=CASE WHEN claimed_presidi=1 OR pending_presidi=1 THEN 1 ELSE 0 END,"
                                "worker_id='',lease_until='',claimed_force=0,claimed_presidi=0,aggiornato_il=? "
-                               "WHERE tenant_id=? AND fascicolo_id=? AND worker_id=? AND claimed_generation=? AND stato='running' "
-                               'RETURNING fascicolo_id', (now,tenant,fascicolo,worker,int(generation))).fetchone()
+                               "WHERE tenant_id=? AND fascicolo_id=? AND worker_id=? AND claimed_generation=? AND stato='running' AND lease_until>? "
+                               'RETURNING fascicolo_id', (now,tenant,fascicolo,worker,int(generation),now)).fetchone()
             if row is None:
                 return False
             conn.execute("UPDATE letture_eventi_esiti SET stato='partial',concluso_il=? "
@@ -1214,18 +1438,23 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         return ripresi
 
     def concludi_evento(self, tenant_id: str, fascicolo_id: str, worker_id: str, generation: int, *,
-                       riuscito: bool = True, errore: str = '', codice_errore: str = '') -> bool:
+                       riuscito: bool = True, errore: str = '', codice_errore: str = '', terminale: bool = False) -> bool:
         tenant,fascicolo,worker = _testo(tenant_id),_testo(fascicolo_id),_testo(worker_id)
         now = _adesso()
         error = '' if riuscito else (_testo(errore)[:1000] or 'Elaborazione non completata.')
         code = '' if riuscito else (_testo(codice_errore)[:100] or 'ReadingEventFailed')
-        with self.connection() as conn:
+        with self.transazione_pubblicazione() as conn:
             self._require_event_retry(conn)
             self._prepare_live_write(conn)
             row = conn.execute('SELECT attempts FROM letture_eventi WHERE tenant_id=? AND fascicolo_id=? '
-                               'AND worker_id=? AND claimed_generation=?', (tenant,fascicolo,worker,int(generation))).fetchone()
+                               "AND worker_id=? AND claimed_generation=? AND stato='running' AND lease_until>?"
+                               + (' FOR UPDATE' if self.backend_kind == 'postgres' else ''),
+                               (tenant,fascicolo,worker,int(generation),now)).fetchone()
             if row is None:
-                return False
+                raise PrenotazionePersa("Evento non più posseduto: conclusione rifiutata")
+            if terminale and not riuscito:
+                conn.execute("UPDATE letture_eventi SET attempts=? WHERE tenant_id=? AND fascicolo_id=?",
+                             (MAX_ATTEMPTS,tenant,fascicolo))
             next_try = retry_deadline(now,int(row['attempts']))
             updated = conn.execute("UPDATE letture_eventi SET "
                 "stato=CASE WHEN generation>claimed_generation THEN 'pending' WHEN ?=1 OR attempts>=? THEN 'idle' ELSE 'pending' END,"
@@ -1240,7 +1469,7 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
                 (int(riuscito),MAX_ATTEMPTS,int(riuscito),MAX_ATTEMPTS,next_try,error,code,int(riuscito),int(riuscito),
                  now,tenant,fascicolo,worker,int(generation))).fetchone()
             if updated is None:
-                return False
+                raise PrenotazionePersa("Evento sostituito durante la conclusione")
             conn.execute('UPDATE letture_eventi_esiti SET stato=?,error_code=?,errore=?,concluso_il=? '
                          "WHERE tenant_id=? AND fascicolo_id=? AND worker_id=? AND generation=? AND stato='running'",
                          ('succeeded' if riuscito else 'failed',code,error,now,tenant,fascicolo,worker,int(generation)))

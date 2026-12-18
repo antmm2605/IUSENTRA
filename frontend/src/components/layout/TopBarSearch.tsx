@@ -117,7 +117,7 @@ export function TopBarSearch() {
     event.preventDefault()
     setOpen(true)
   }, [])
-  const { grouped, results, loading, error, empty } = useGlobalSearch(query, open)
+  const { grouped, results, loading, error, empty, indexingRequired } = useGlobalSearch(query, open)
   const activeResult = results[selectedIndex]
 
   useKeyboardShortcut(shortcutMatcher, shortcutHandler)
@@ -191,6 +191,7 @@ export function TopBarSearch() {
             <div className="iu-command__body" id="iu-command-results" role="listbox" aria-label="Risultati ricerca">
               {query.trim().length < 2 ? <p className="iu-command-state">Inserisci almeno 2 caratteri per cercare nello studio.</p> : null}
               {error ? <p className="iu-command-state is-error">{error}</p> : null}
+              {indexingRequired ? <p className="iu-command-state" role="status">Indice di ricerca da preparare</p> : null}
               {empty ? <p className="iu-command-state">Nessun risultato trovato.</p> : null}
               {!loading && !error && grouped.map((group) => (
                 <section className="iu-command-group" key={group.type}>

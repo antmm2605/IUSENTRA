@@ -232,6 +232,8 @@ export type LegalWorkflowResult = {
   outputPlan: Record<string, unknown>
   message?: string
   notificationId?: string
+  snapshotPlanId?: string
+  snapshotPlanSha256?: string
   requiresLocalPec?: boolean
   localPecMessages?: Record<string, unknown>[]
   presidioId?: string
@@ -841,6 +843,8 @@ function resultFromPayload(payload: unknown): LegalWorkflowResult {
     outputPlan: isRecord(payload.outputPlan) ? payload.outputPlan : {},
     message: text(payload.message),
     notificationId: text(payload.notificationId),
+    snapshotPlanId: text(payload.snapshotPlanId),
+    snapshotPlanSha256: text(payload.snapshotPlanSha256),
     requiresLocalPec: bool(payload.requiresLocalPec),
     localPecMessages: Array.isArray(payload.localPecMessages)
       ? payload.localPecMessages.map((item) => isRecord(item) ? item : {}).filter((item) => Object.keys(item).length)

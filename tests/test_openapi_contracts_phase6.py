@@ -86,6 +86,15 @@ def test_openapi_copre_endpoint_p0_p1_con_sicurezza():
     assert "/api/v1/ui/client-portal/public/invites/{token}" in documented_paths
 
 
+def test_openapi_portale_lex_audio_documenta_formati_permessi_e_csrf():
+    op = _openapi()["paths"]["/api/v1/pubblico/portale/{token}/lex-audio"]["post"]
+    assert op["security"] == [{"clientPortalToken": [], "cookieSession": []}]
+    assert any(p["name"] == "X-CSRF-Token" and p["required"] for p in op["parameters"])
+    assert set(op["requestBody"]["content"]) == {"audio/wav", "text/plain"}
+    assert set(op["responses"]["200"]["content"]) == {"audio/wav", "application/json"}
+    assert {"403", "410", "413", "415", "429", "503"} <= op["responses"].keys()
+
+
 def test_openapi_provider_verification_reale():
     result = subprocess.run(
         [sys.executable, "scripts/verify_openapi_provider.py"],

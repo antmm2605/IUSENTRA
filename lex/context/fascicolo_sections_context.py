@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from web.services.agenda_note_sostitutive import agenda_readings
+
 from typing import Any
 
 from pct.fascicolo_workspace import build_fascicolo_workspace
@@ -119,7 +121,7 @@ def _agenda_fascicolo_rows(target_id: str, fascicolo) -> list[Any]:
     chiavi["testuali"].add(_clean_spaces(target_id).lower())
     # Solo un fascicolo senza ruolo nella scheda ha bisogno di sapere quali ruoli sono di altre cause dello studio.
     ruoli = ruoli_dei_fascicoli(get_fascicoli().tutti()) if not chiavi["ruolo"] else frozenset()
-    return [appuntamento for appuntamento in get_agenda().tutti() if appuntamento_del_fascicolo(appuntamento, chiavi, ruoli_dello_studio=ruoli)]
+    return [appuntamento for appuntamento in agenda_readings(get_agenda().tutti()) if appuntamento_del_fascicolo(appuntamento, chiavi, ruoli_dello_studio=ruoli)]
 
 
 def _scadenze_fascicolo_rows(target_id: str) -> list[Any]:

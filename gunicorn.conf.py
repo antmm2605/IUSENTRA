@@ -6,7 +6,8 @@ import os
 
 bind = os.getenv("GUNICORN_BIND") or f"0.0.0.0:{os.getenv('PORT', '8080')}"
 workers = int(os.getenv("WEB_CONCURRENCY", "1"))
-threads = int(os.getenv("GUNICORN_THREADS", "4"))
+# Le due connessioni di assistenza lasciano spazio a consenso e revoca.
+threads = max(4, int(os.getenv("GUNICORN_THREADS", "4")))
 # I lettori PDF/OCR nativi non cedono al loop gevent: il heartbeat deve
 # restare indipendente dalla richiesta lunga, senza alzare il timeout.
 worker_class = os.getenv("GUNICORN_WORKER_CLASS", "gthread")

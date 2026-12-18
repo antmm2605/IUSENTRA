@@ -423,7 +423,10 @@ class NotificationPresidioMutationMixin:
                 SUM(CASE WHEN required=TRUE AND send_status='sent' THEN 1 ELSE 0 END) AS recipients_sent,
                 SUM(CASE WHEN required=TRUE AND rac_status='received' THEN 1 ELSE 0 END) AS recipients_rac,
                 SUM(CASE WHEN required=TRUE AND delivery_status='delivered' THEN 1 ELSE 0 END) AS recipients_delivered,
-                SUM(CASE WHEN required=TRUE AND delivery_status='failed' THEN 1 ELSE 0 END) AS recipients_failed
+                SUM(CASE WHEN required=TRUE AND delivery_status='failed' THEN 1 ELSE 0 END) AS recipients_failed,
+                SUM(CASE WHEN required=TRUE AND delivery_status='failed' AND
+                    (rdac_message_id<>'' OR SUBSTR(failure_reason, 1, 21)='ricevute_discordanti:')
+                    THEN 1 ELSE 0 END) AS recipients_conflicted
             FROM pec_legal_notification_recipients
             WHERE tenant_id=? AND presidio_id=?
             """,
@@ -432,7 +435,7 @@ class NotificationPresidioMutationMixin:
         values = self._row(row)
         return {key: int(values.get(key) or 0) for key in (
             "recipients_total", "recipients_sent", "recipients_rac",
-            "recipients_delivered", "recipients_failed"
+            "recipients_delivered", "recipients_failed", "recipients_conflicted"
         )}
 
     def recipient_counts(self, presidio_id: str) -> dict[str, int]:

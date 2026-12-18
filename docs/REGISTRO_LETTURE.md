@@ -1,342 +1,337 @@
 # Registro delle letture
 
-## Controllo per eventi — direttiva del 07/10/2026
+## Stato e perimetro di questo documento
 
-Il percorso ordinario parte da `documento_aggiornato`, `documento_rimosso` o
-`pec_collegata`: aggiorna l'inventario del fascicolo interessato e accoda una
-generazione in `letture_eventi`. Il worker reclama quella generazione e i due
-motori leggono gli oggetti nuovi o modificati, identificati dalla loro impronta.
-Le consegne ai presìdi conservano l'esito e il riferimento alla voce scritta.
+Questo è il contratto tecnico della **candidata 2.490.41**: descrive i collegamenti
+presenti nei sorgenti proposti, non certifica una distribuzione o il comportamento
+di uno studio reale. I risultati della suite integrata, del browser e delle
+verifiche dopo il rilascio appartengono ai rispettivi verbali del publisher.
 
-Il tick esistente richiama `riprendi_eventi_lettura`: interroga solo eventi
-pendenti o con lease scaduta, senza enumerare i fascicoli. Una fonte invariata
-non deve ripartire per il semplice trascorrere del tempo. La riconvalida storica
-delle sentenze è una campagna straordinaria distinta, con backup, esiti SQL e
-report riprendibile; non va trasformata in un job periodico globale.
+La mappa seguente deriva dalla lettura dei moduli e dei loro ingressi effettivi.
+Non equivale a un aggiornamento verificato del grafo Graphify, né a una prova
+completa di tutti i pannelli o di tutte le materie. Per i requisiti applicativi
+restano di riferimento il [piano della catena documentale, sezioni 8 e 9](PIANO_CATENA_DOCUMENTALE_2026-10-29.md)
+e il [contratto sintetico del controller](reading-controller-contracts.md).
 
-Verifica del 07/10/2026 in produzione: nella coda SQL dello studio esaminato sono
-stati osservati 27 eventi `idle` e zero eventi recuperabili. Il sorgente del
-worker contiene il richiamo al recupero puntuale. Questa osservazione non prova
-ancora la consegna del nuovo stato «Da archiviare» tramite un evento appena
-arrivato: integrazione del consumer, prova reale e riallineamento locale restano
-aperti.
+Le descrizioni storiche che collegavano automaticamente una nuova versione del
+lettore a una nuova lettura non descrivono il percorso candidato. La versione
+può invalidare una proiezione o un calcolo derivato; da sola non autorizza a
+rileggere una fonte già letta con esito positivo.
 
-Aggiornato: 21/09/2026 (tranche 2.342.0).
+## Le tre responsabilità distinte
 
+1. **Lettura della fonte.** Inventario e ricevuta identificano esattamente studio,
+   fascicolo, tipo, oggetto, impronta e lettore. Un positivo corrente si riusa.
+2. **Pubblicazione dei fatti.** I fatti riportano fonte, revisione, categoria,
+   campo, valore e prove. Le correzioni professionali restano attribuite alla
+   propria fonte; una prova obsoleta non diventa corrente per somiglianza.
+3. **Consegna al consumatore.** Un dato letto può avere ancora una consegna
+   incompleta. Si riprende quel destinatario dai dati SQL salvati senza annullare
+   il successo del lettore e senza ripetere l'estrazione.
 
-## Riconciliazione dei motori e apertura fascicolo (2.342.0)
+Il proprietario è [RegistroLetture](../pct/registro_letture/repository.py).
+L'orchestrazione applicativa è in
+[archivio_letture_runtime](../web/services/archivio_letture_runtime.py), con
+il raccordo delle prenotazioni in
+[archivio_letture_controller](../web/services/archivio_letture_controller.py).
 
-Il registro è la fonte centrale per i consumer delle letture. Per questo motivo
-sono stati sospesi con audit undici job periodici derivativi che duplicavano
-funzioni già alimentate dagli eventi; restano attivi i consumer necessari alla
-consegna Agenda/Scadenziario e PEC, oltre a ricezione, sicurezza e backup. Dodici
-run orfani sono stati riconciliati solo quando esisteva la coppia terminale con
-lo stesso job e orario pianificato: nessun run ancora aperto è stato trasformato
-in completato senza prova.
+## Identità, revisioni e stati
 
-Le GET del fascicolo e del registro leggono lo stato persistito e non avviano
-motori. L'apertura del fascicolo riusa il repository mirato e il controllo
-sentenze economiche non ricarica l'archivio completo. Il GET letture usa il
-loader singolo; il lavoro parte dagli eventi di importazione o modifica e dal
-worker governato. Il tempo isolato del percorso economico è passato da 1,864 a
-1,377 secondi. I vecchi GET da 64 a 121 secondi e i 503 di upstream restano
-aperti come verifica di produzione: questo documento non li dichiara risolti.
+La chiave di lavoro per fonte è
+`tenant_id, fascicolo_id, tipo, oggetto_id, sha256, lettore`.
+L'inventario conserva sia il digest del contenuto sia quello dell'archivio.
+`Oggetto.impronta` usa il contenuto in chiaro quando noto, altrimenti il digest
+del file conservato con prefisso `archivio:`, infine la dimensione come
+ripiego inventariale. Quest'ultimo ripiego non costituisce una prova
+crittografica: i percorsi di verifica delle ricevute e delle acquisizioni
+forensi richiedono il digest effettivo della fonte.
+Fonte: [modello](../pct/registro_letture/modello.py).
 
-Il pilot SQL del catalogo ha coperto 33 fascicoli e 319 embedding dopo la
-riparazione del confine di validità; l'invariante osservato è 6,951 secondi con
-zero letture catalogo/RAG. Due sorgenti PEC sono state migrate al segnale di
-revisione e due EML binari sono stati riacquisiti preservando gli originali.
-Il pilot Docling ha coperto cinque documenti reali con OCR spento; il gate
-MiniCPM resta limitato al pilot, Gemma non è stato modificato e il batch di dieci
-documenti sequenziali non è ancora stato lanciato.
-
-Restano aperti il contaminante legacy RAG globale da 12 GB, 28 orfani OCR e gli
-errori storici non ancora applicati, oltre al riallineamento commit/locale, alla
-campagna visuale e all'accettazione finale della candidata produzione 2.342.0.
-Il flusso deposito/firma/PEC congelato il 09/09/2026 non è stato toccato.
-
-## Che cosa fa
-
-Il gestionale legge i documenti e le PEC del fascicolo con più lettori: il testo
-per la ricerca (OCR), l'indice documentale per Lex e il catalogo dal contenuto,
-l'assistente locale (RAG), il presidio PEC sugli allegati, il presidio economico,
-la proforma automatica, la lettura del fascicolo. Prima ognuno decideva da solo
-se rileggere, e alcuni rileggevano sempre: l'indice documentale decifrava e
-ricalcolava l'impronta di tutti i documenti a ogni apertura del fascicolo, la
-proforma automatica rileggeva i PDF dal disco ogni quindici minuti.
-
-Il registro delle letture (`pct/registro_letture/`) è la memoria comune:
-
-- **inventario** degli oggetti del fascicolo — documenti, PEC collegate, allegati
-  PEC — con impronta SHA-256 del contenuto, nome, dimensione, origine, data e le
-  chiavi di associazione: nome e cognome del cliente, numero e anno di ruolo;
-- **letture**: per ogni oggetto e per ogni lettore, l'impronta letta, la versione
-  del lettore, lo stato (`letto`, `in_corso`, `errore`, `non_leggibile`), l'esito;
-- **impronta del fascicolo** per lettore: se l'inventario è lo stesso dell'ultimo
-  giro completo, il lettore non guarda nemmeno i documenti;
-- **viste** per utente: che cosa è nuovo o cambiato dall'ultima apertura;
-- **anomalie**: i dati letti che i controlli deterministici giudicano dubbi
-  (date in primis), con motivo, gravità, valore proposto, stato
-  (`aperta`, `confermata`, `corretta`, `ignorata`).
-
-Un documento invariato non si rilegge. Cambia l'hash, si rilegge solo quello.
-Il cambio di versione di un lettore **non** riapre da solo gli oggetti
-(`da_leggere` e `fascicolo_invariato` guardano l'impronta, non la versione):
-la rilettura con le regole nuove passa da `superati()`, che esclude le
-versioni dichiarate compatibili in `lettori.py`. I motori dell'archivio
-rileggono prima dai testi già salvati (OCR, indice documentale); solo un
-documento senza alcun testo salvato si rilegge dal PDF, una volta per
-versione, perché la lettura viene poi registrata (verifica del 01/11/2026).
-
-## Dove sta
-
-`REGISTRO_LETTURE_DB` = `/data/tenants/<studio>/intelligence/registro_letture.db`
-(SQLite tenant-aware); PostgreSQL con `IUSENTRA_REGISTRO_LETTURE_DSN` o il
-database del tenant. Schema gemello in `pct/sql/20260915_registro_letture.sql` e
-`_postgres.sql` (tabelle `letture_oggetti`, `letture`, `letture_fascicoli`,
-`letture_viste`, `letture_anomalie`; contratto verificato dal test).
-
-## Chi lo usa
-
-| Lettore | Dove consulta e scrive il registro |
+| Situazione | Esito operativo |
 | --- | --- |
-| Testo e ricerca (OCR) | `web/services/ocr_runtime.py` rifiuta di accodare un documento già letto con la stessa impronta; `pct/ocr_worker.py` segna l'esito, estrae le date e registra le anomalie |
-| Indice documentale | `pct/document_intelligence/sources.py` non decifra i documenti di cui il registro conosce l'impronta in chiaro; `web/services/document_intelligence_runtime.py` salta l'elaborazione se l'impronta del fascicolo è invariata e segna documenti e fascicolo |
-| Catalogo dal contenuto | stato derivato dall'indice (stessa impronta) |
-| Assistente locale (RAG) | `pct/local_ai.py` segna gli esiti (`indexed`, `skipped`, `unsupported`) tramite `service.registro_letture` |
-| Presidio PEC | `pct/pec_pipeline.py` riusa l'OCR di un allegato con la stessa impronta già letto nello studio; dal 03/11/2026 non è più un lettore censito: gli allegati delle PEC collegate li legge il motore PEC dell'archivio |
-| Presidio economico | il marcatore `_presidio_documentale` è specchiato nel registro |
-| Proforma automatica | `_ensure_auto_proforma_for_fascicolo` non rilegge i PDF se l'inventario è invariato |
-| Lettura del fascicolo | cache breve invalidata da documenti e PEC (`web/services/lettura_cache.py`); pannello «Letture e verifiche» |
+| Stessa identità, impronta e lettore; ricevuta positiva | Riuso, anche se cambia la versione del software |
+| Documento nuovo o impronta modificata | Lavoro limitato a quella revisione; le altre ricevute restano valide |
+| Fonte rimossa o sostituita durante il lavoro | Pubblicazione rifiutata; il risultato precedente non viene attribuito alla nuova fonte |
+| Fonte già occupata | Nessuna seconda esecuzione autorizzata dal controller |
+| Ricevuta storica di owner ambiguo | Nessuna rilettura o adozione automatica; stato esplicito, con controllo dell'identità dichiarata nel registro studi |
+| Errore o contenuto non leggibile già registrato | Esito visibile; nessun retry implicito della stessa fonte |
+| Recupero esplicito | Bersagli negativi correnti persistiti, appartenenti alla generazione richiesta |
+| Esito positivo ma destinatario SQL non aggiornato | Recupero della consegna, conservando la lettura positiva |
 
-Eventi che aggiornano l'inventario: caricamento, sostituzione (editor),
-ripristino, rinomina, cestino, eliminazione definitiva di un documento; PEC
-collegata dalla lettura. Ogni evento invalida la lettura del fascicolo in cache.
+`letto` descrive il successo tecnico della lettura, non l'esito favorevole di
+un adempimento. Una mancata consegna PEC verificata può essere letta
+correttamente e produrre un fatto giuridicamente negativo. Un errore tecnico,
+un testo parziale o un OCR non leggibile non diventano una lettura completa.
+Un checkpoint del fascicolo, da solo, non sostituisce le ricevute dei documenti.
 
-## Verifica delle letture
+## Prenotazione, pubblicazione e recupero
 
-`pct/registro_letture/verifica_date.py` giudica ogni data letta: calendario,
-orizzonte del fascicolo (anno di ruolo, apertura), futuro oltre tre anni,
-coerenza con un'altra fonte (data di deposito del portale, data di ricezione
-della PEC), giorno e mese invertiti, lettere lette al posto delle cifre. Le
-confusioni tipiche dell'OCR sono dichiarate una volta sola in
-`legal_ocr/formulario/confusioni.py` e usate da date, cifre, codice fiscale,
-partita IVA, CAP, IBAN, numero di ruolo e parole. Il presidio documentale
-(`pct/fascicolo_document_presidio.py`) legge le date normalizzate e applica le
-correzioni dell'avvocato; il runtime verifica le udienze e i termini letti dalle
-PEC. Le anomalie compaiono nel pannello «Letture e verifiche» del fascicolo con
-«È giusto», «Correggi», «Ignora».
+`prenota_lettura` restituisce `ACQUISITA`, `GIA_LETTO`, `OCCUPATA` o
+`NON_RICHIESTA`. Solo `ACQUISITA` consegna il token che autorizza il lavoro.
+`lettura_in_corso` mantiene il contesto; `pubblicazione_lettura` ricontrolla
+fonte, token, lease e, quando presente, proprietario dell'evento prima di
+confermare fatti e ricevuta nella transazione del registro.
 
-## API
+`PrenotazionePersa` e `FonteSuperata` interrompono la pubblicazione.
+Non vanno convertite in una ricevuta negativa della fonte corrente. La
+prenotazione di un altro worker non si rinnova e non si chiude come successo.
+I produttori che scrivono in altri archivi usano anche il controllo della
+revisione del destinatario e una scrittura ripetibile; il controller non offre
+atomicità distribuita fra database diversi, registro probatorio e filesystem.
 
-- `GET /api/v1/ui/fascicoli/<id>/letture` — stato per lettore e per oggetto,
-  novità dall'ultima apertura (registra la vista), anomalie aperte.
-- `POST /api/v1/ui/fascicoli/<id>/letture/aggiorna` — legge solo ciò che manca.
-- `POST /api/v1/ui/fascicoli/<id>/letture/anomalie/<anomalia_id>` —
-  `{"esito": "confermata|corretta|ignorata", "valore": "gg/mm/aaaa"}`.
+Il recupero è persistito in `letture_lavori.recovery_generation`. Il comando
+esplicito fotografa i negativi correnti, conserva i successi e permette di
+proseguire oltre il primo lotto senza ripetere continuamente i primi guasti.
+Un risultato terminale chiude il proprio bersaglio; una fonte in corso non è
+un risultato terminale. Il retry di un destinatario usa invece le prenotazioni
+delle consegne e non riapre la lettura del documento.
+Fonti: [contratti](../pct/registro_letture/controller_modello.py),
+[prenotazioni](../pct/registro_letture/prenotazioni.py),
+[recuperi](../pct/registro_letture/recuperi.py),
+[pubblicazione](../pct/registro_letture/pubblicazione.py).
 
-## Archivio di alimentazione (2.317.0)
+## Dall'evento al pannello
 
-Due motori leggono, i presìdi consultano. Il **motore documenti**
-(`pct/archivio_letture/motore_documenti.py`) legge il testo di ogni documento
-del fascicolo — nativo dal PDF, OCR dalla cache dell'indice di ricerca, indice
-documentale — ed estrae i *fatti*: date con il loro campo (udienza, termine,
-costituzione, notifica, deposito, accettazione, consegna, comunicazione,
-provvedimento, data dell'atto), numeri di ruolo, prove di notifica (relata,
-ricevuta di accettazione, ricevuta di avvenuta consegna, attestazione di
-conformità, atto notificato, comunicazione di cancelleria, deposito della
-prova). Il **motore PEC** (`motore_pec.py`) traduce ciò che il presidio PEC ha
-già letto (udienze, termini, eventi, ricevute riconosciute dall'oggetto
-certificato dal gestore) e legge gli allegati con il motore documenti.
+Caricamento, modifica, rimozione e collegamento PEC aggiornano il contesto del
+fascicolo e accodano una generazione in `letture_eventi`. Il worker reclama
+quella generazione, prepara soltanto le fonti pendenti e applica i consumatori.
+Le riprese con `solo_presidi` saltano la preindicizzazione: devono consegnare
+dati già salvati, non riaprire i file.
 
-Una data è un fatto solo se è **vera** (formulario stretto: correzione O/l/S/B/Z
-solo se ne esce una data del calendario con almeno metà dei segni già cifre),
-**ancorata** (il testo dice che cos'è: «udienza del», «entro il», «notificato
-il», «ricevuta di avvenuta consegna … ore»; un'ancora vale per la prima data che
-la segue, mai per una tabella; date di nascita, documenti d'identità,
-protocolli, versioni, periodi «dal…al» e date di leggi sono ancore negative) e
-supera il **collaudo** (`collaudo.py`): calendario, forma, ancoraggio,
-orizzonte del fascicolo, doppia lettura (la stessa data in una seconda
-estrazione indipendente dello stesso documento), concordanza con agenda,
-scadenziario, PEC del presidio e portale. Verdetto del software: `verificata`
-(riscontro indipendente o origine non ottica senza correzioni), `plausibile`
-(ben formata e ancorata, nessun riscontro: le sole udienze e termini plausibili
-vengono chiesti in conferma nel pannello), `respinta` (smentita: resta
-nell'archivio con le prove, non si propone). L'avvocato può rendere un fatto
-`corretta` o `ignorata`: la decisione sopravvive alle riletture dello stesso
-contenuto (`POST /api/v1/ui/fascicoli/<id>/letture/fatti/<fatto_id>`).
+Un guasto di catalogo, RAG, proposte, economia o altri destinatari controllati
+deve produrre un esito strutturato di errore e `PresidiNonDisponibili`.
+La coda può quindi riprendere la fase derivata. `feature_disabled` è un esito
+distinto; assenza di schema o indisponibilità SQL non sono risultati vuoti
+validi. I recuperi periodici residui selezionano incompleti, errori o verifiche
+derivate scadute; non autorizzano una lettura positiva per la sola versione.
+Fonte: [esiti delle consegne](../web/services/archivio_consegne_esiti.py).
 
-Tabella `letture_fatti` (stesso database del registro, schema gemello
-SQLite/PostgreSQL; `pct/registro_letture/fatti_repository.py`). I lettori
-`motore_documenti` e `motore_pec` sono censiti nel registro: un oggetto già
-letto con la stessa impronta non si rilegge; cambia il contenuto o la versione
-del motore, si rilegge solo quello.
+### Matrice dei percorsi collegati
 
-**Chi alimenta**: la lettura automatica dello scheduler («Lettura automatica dei
-fascicoli», ogni 10 minuti, `IUSENTRA_ARCHIVIO_LETTURE_LIMITE` oggetti per giro,
-prima i fascicoli aperti; a fascicolo invariato non fa nulla); il caricamento o
-la sostituzione di un documento e il collegamento di una PEC (thread di sfondo,
-mai nella richiesta); il worker OCR a testo pronto; le verifiche automatiche
-all'apertura della Lettura; «Leggi i nuovi». **Chi consuma**: il presidio
-documentale (udienze e termini dall'archivio, senza rileggere i testi), il
-presidio notifiche (relata, ricevute, atto notificato riconosciuti nel
-contenuto e non solo nel nome del file), la Lettura del fascicolo (sezione
-`archivio`), il pannello «Letture e verifiche».
+La tabella è un inventario mirato dei percorsi interessati dalla candidata,
+non un conteggio di copertura dell'intera applicazione.
 
-**Collaudo del lettore** (`legal_ocr/collaudo/`): un corpus di pagine di prova
-(decreto di fissazione, relata con dati anagrafici e documento d'identità,
-comunicazione con tabella di date e protocolli) viene renderizzato e letto con
-l'OCR reale ogni notte (job «Collaudo del lettore», 04:10) e a ogni esecuzione
-dei test; l'esito (`intelligence/collaudo_lettore.json`) compare nel pannello.
-Se il collaudo non passa, il pannello lo dice: non è l'avvocato a dover
-controllare il lettore.
+| Produttore e fonte | Persistenza proprietaria | Consumatore o consegna | API e superficie collegate |
+| --- | --- | --- | --- |
+| Indice documentale, documento della revisione corrente | DocumentAI: record, versioni e testi SQL; ricevuta `indice_documentale` | Catalogo, motore documenti e recupero Lex dai testi salvati | `api_v1_documenti_ai`; Documenti, indice Lex e Catalogazione documentale del fascicolo |
+| `motore_documenti`, testo corrente del documento | `letture_fatti` e ricevuta per fonte | Modello della causa, presìdi, sintesi del fascicolo | Lettura, Letture e verifiche, quadro e dati derivati |
+| `motore_pec`, messaggio e allegati collegati | `letture_fatti`, ricevute per PEC/allegato | Eventi di cancelleria, udienze, termini e riscontri di deposito | Lettura, Comunicazioni e sezioni deposito del fascicolo |
+| Ricevute PEC verificate dal gestore, invio e relata | Registro storico SQL e fatti tipizzati | `spedizioni_fascicolo_salvate`, obblighi e presidio notifiche | Obblighi di notifica del fascicolo e presidio globale notifiche |
+| Fatto corrente di udienza o termine | `letture_consegne` con revisione semantica e riferimento del destinatario | `consegna_presidi_runtime.consegna_fascicolo` | Agenda, Scadenziario e relative viste di calendario |
+| Ricevute di deposito correlate alla busta del fascicolo | Fatti `esito_deposito` e dati di deposito proprietari | `depositi_da_archivio`, `abbina_depositi`, esiti delle udienze | Depositi e attività/scadenze collegate; nessuna equiparazione fra invio e accettazione del deposito |
+| Perfezionamento notificatorio corrente e qualificato | Fatto esatto, decisione professionale e prova SQL corrente | Qualificazione nel pannello → `decorrenze_fascicolo` → schede dei termini → compilazione | Letture e verifiche, anteprima Redazione atti, campi delle schede e completamento scadenze di Lex |
+| Audit economico già estratto | `sentenza_economic_audits`, eventi e ack di pubblicazione | `consegna_audit_salvato` e riconciliazione CU | Controllo economico sentenze e viste economiche che lo consumano |
+| Proposta di definizione e decisione dell'avvocato | Ricevuta `proposta_definizione`; metadati di decisione e ack | `consegna_decisioni`, sintesi e registro probatorio | Proposte/registrazioni nel fascicolo e stato conseguente |
+| Testo DocumentAI completo e corrente | Frammenti RAG e ricevuta `rag_locale` | `index_sql_text`, prenotazione del destinatario RAG | Retrieval di Lex sul fascicolo; preparazione degli embedding distinta dalla lettura |
+| Snapshot Local Signer preparato e confermato | Piani, blob e risultati nel verticale PEC | Elenco/download dello snapshot, scheda PDF separata e retrieval dedicato | Originali notificati nella tab Documenti; originali e scheda dell'invio collegati da Lex |
+| Acquisizione Document Understanding | Archivio forense SQLite, evidenze e registro dei due lettori | OCR forense, analisi della stessa revisione e proiezioni SQL correnti | API esistenti upload/OCR e consultazione Document Understanding |
 
-## Riconvalida e conferme mirate (2.318.0)
+Proprietari aggiuntivi della matrice:
+[DocumentAI](../web/services/document_intelligence_runtime.py),
+[consegna presìdi](../web/services/consegna_presidi_runtime.py),
+[correlazioni deposito](../web/services/correlazioni_ricevute_archivio.py),
+[proposte](../web/services/sentenza_proposte_runtime.py),
+[RAG](../web/services/rag_archivio_runtime.py).
+I cataloghi `pct/catena/mappa.py` e `web/services/pannelli_pronti_catalogo.py`
+dichiarano dipendenze; il solo censimento di una voce non prova che il relativo
+pannello abbia ricevuto un dato nuovo.
 
-**Riconvalida** (`pct/registro_letture/riconvalida.py`). Le regole di lettura si
-stringono nel tempo: quando una regola nuova stabilisce che un testo non è una
-data, le anomalie e i fatti che quella lettura aveva già prodotto restano
-registrati e continuano a chiedere conferme che il software non chiederebbe
-più. A ogni giro di lettura (`web/services/archivio_letture_runtime._riconvalida`)
-le anomalie **aperte** si ripassano con le regole correnti: quelle che oggi non
-nascerebbero si chiudono da sole con il motivo che dichiara la regola superata e
-l'autore «riconvalida automatica»; la riga resta nel registro, perché la
-chiusura è tracciata e non cancellata (art. 20 CAD). I fatti dell'archivio che
-oggi si riconoscono come riferimenti normativi vengono respinti, con la prova
-`riconvalida`. Le decisioni dell'avvocato (`confermata`, `corretta`,
-`ignorata`) non si toccano mai.
+## Notifica, consegna, deposito e date
 
-**Conferme mirate** (`pct/archivio_letture/presidi.da_confermare_ora`). Si chiede
-conferma solo per le date che, confermate, cambiano qualcosa: udienze, termini e
-costituzioni **future**, una volta sola per data. Una data già passata non si
-chiede — l'udienza si è tenuta, il termine è scaduto — e una data d'atto o di
-documento non produce alcuna azione. Le lacune della Lettura del fascicolo dicono
-*quali* date attendono conferma e *quale* oggetto la lettura automatica deve
-ancora leggere, con il motivo.
+Il parser testuale [notifica_atto_l53](../pct/notifica_atto_l53.py) distingue
+la mancata consegna dalla consegna positiva e conserva i motivi di ambiguità.
+La correlazione testuale non viene promossa a verifica crittografica.
+[notifiche_pec_storiche_prova](../pct/notifiche_pec_storiche_prova.py) verifica
+le ancore comuni dell'invio e la ricevuta del singolo destinatario:
+identità del tentativo, Message-ID originale, PEC normalizzata, atto e hash,
+relata e ricevute pertinenti. L'identificativo esterno della ricevuta non
+sostituisce quello del messaggio originale.
 
-**Nessun oggetto resta in attesa per sempre.** Un oggetto dell'inventario che non
-corrisponde più a un documento del fascicolo o a una PEC collegata veniva saltato
-a ogni giro e restava «da leggere» all'infinito. Ora la sua lettura si chiude
-come `non_leggibile` con il motivo («documento non più presente nel fascicolo»,
-«messaggio PEC non più collegato al fascicolo», «allegato non più presente nella
-PEC collegata») e il pannello elenca gli oggetti ancora in attesa
-(`lettura_automatica.in_attesa`) con il motore che li aspetta e il perché.
+Una prova completa per un destinatario non chiude gli altri. Una negativa
+verificata o un conflitto riguarda la sua correlazione; un'ambiguità delle
+ancore comuni impedisce di certificare il tentativo. Invio, consegna e deposito
+della prova restano stati distinti. Nessuna ricevuta o data viene ricostruita
+dalla sola preparazione del messaggio.
 
-Test: `tests/test_registro_letture.py`, `tests/test_registro_letture_runtime.py`,
-`tests/test_archivio_letture.py`, `tests/test_archivio_letture_runtime.py`,
-`tests/test_riconvalida_letture.py`, `tests/test_collaudo_lettore.py`,
-`tests/js/letture_fascicolo.test.mjs`.
+Il loader [notifiche_pec_storiche_fonti](../web/services/notifiche_pec_storiche_fonti.py)
+usa il backend core nativo, studio e fascicolo correnti, inventario completo
+e impronte delle fonti. Il DTO include `revisione_sql`, derivata dal JSON
+salvato, e le dipendenze necessarie al confronto prima di completare una voce.
+Un errore SQL deve propagare; non è una lista vuota di prove.
 
-## Il ciclo e la consegna ai presìdi (2.319.0)
+I [fatti delle ricevute](../web/services/notifiche_pec_storiche_fatti.py)
+separano `accettazione_pec_gestore`, `consegna_pec_gestore`,
+`mancata_consegna_pec_gestore`, gli altri esiti osservati e
+`perfezionamento_notifica_pec_gestore`. Conservano destinatario, tentativo,
+identificativi e impronte delle ricevute, istante osservato e giorno efficace.
+Le sostituzioni generiche dei fatti PEC non cancellano queste prove attribuite.
 
-**Il ciclo** (`pct/archivio_letture/ciclo.py`). La lettura non è un lavoro
-continuo: è un ciclo con tre stati dichiarati.
+Per il calcolo, [decorrenze_notifica](../pct/decorrenze_notifica.py) e il
+[suo loader SQL](../web/services/decorrenze_notifica_runtime.py) richiedono
+la prova corrente e la qualificazione professionale persistita sulla riga
+esatta. La sola prova di trasporto non qualifica automaticamente un termine.
+`da_notifica` non usa RAC o comunicazione; `da_comunicazione` usa la propria
+fonte. Atti, destinatari o tentativi pertinenti con date discordanti richiedono
+una scelta esplicita: non si prende arbitrariamente la prima, la minima o la
+massima. I parametri di richiesta possono selezionare l'identità, non fornire
+flag di fiducia.
 
-| Stato | Quando | Che cosa fa il software |
-|---|---|---|
-| `fermo` | tutto letto, impronta del fascicolo uguale a quella confermata dall'archivio, versione dei motori invariata | nulla: non apre un file, non allinea l'inventario, non tocca il disco |
-| `da_leggere` | un documento nuovo o cambiato, una PEC arrivata, una versione di motore diversa, un fascicolo mai letto | i due motori leggono **solo** gli oggetti nuovi o cambiati e scrivono i fatti nell'archivio |
-| `in_errore` | l'ultimo giro non è riuscito | il fascicolo resta dichiarato con il motivo e il giro successivo riprende |
+La sezione **Decorrenze delle notifiche** di Letture e verifiche presenta
+le prove forti correnti con atto, destinatario e fonte. La decisione passa dal
+POST dei fatti già esistente: il browser trasmette la revisione attesa, mai un
+flag di prova o una dichiarazione di fiducia. Il server ricontrolla permessi,
+fonte e ancore prima del commit. Decisione ed evento per i presìdi sono salvati
+insieme; le modifiche successive richiedono la nuova revisione.
+Fonte: [qualificazione](../web/services/decorrenze_qualificazione_runtime.py).
 
-L'impronta si calcola dal fascicolo vivo (identificativi, hash e dimensioni che
-i documenti già portano), non dal registro: confrontare il registro con se
-stesso direbbe sempre «invariato». Un ricontrollo periodico (`RICONCILIAZIONE_ORE
-= 24`) riesamina anche i fascicoli fermi, perché un evento perso non lasci un
-fascicolo indietro per sempre.
+La stessa fonte alimenta [schede_termini](../pct/schede_termini.py),
+[schede_compilazione_runtime](../web/services/schede_compilazione_runtime.py)
+e [template_atti_lex_deadlines](../pct/template_atti_lex_deadlines.py).
+Il flag `liberi` raggiunge il calcolatore nativo come `free_term`.
+Questo raccordo non aggiunge formule legali e non attesta l'applicabilità
+universale di una scheda a ogni materia o rito.
 
-**La fusione canonica** (`pct/archivio_letture/deduplica.py`). I fatti grezzi
-restano nel registro per audit, ma prima di arrivare ai presìdi vengono fusi:
-se documento e PEC riportano la stessa udienza, lo stesso termine, la stessa
-prova o lo stesso importo, i presìdi ricevono un solo fatto canonico con tutte
-le fonti nelle prove. Questo evita che due letture equivalenti producano due
-righe operative.
+## Ripresa delle consegne senza rilettura
 
-**Fonti normative e procedurali**. Ogni fatto collaudato porta anche una prova
-`base_normativa` e una prova `procedura`: i presìdi non ricevono solo il dato,
-ma anche la base digitale usata per governarlo e il riferimento alla procedura
-interna del registro. Le PEC aggiungono, quando pertinente, la base normativa
-specifica della ricevuta o del termine comunicato.
+- **Agenda e scadenziario:** ack per fatto, destinatario e revisione semantica;
+  una correzione del fatto richiede nuova consegna, il solo timestamp di lettura no.
+- **Economia:** audit già salvato → eventi mancanti e ack SQL. La transazione
+  locale include eventi e ack; un append probatorio precedente a un mancato
+  commit si ritrova tramite chiave idempotente. Conferme e rifiuti manuali
+  degli eventi non vengono sovrascritti.
+- **Proposte:** una decisione aggiorna con CAS i soli metadati della ricevuta,
+  conservando `letto_il`, versione e stato positivo. Sintesi, cache e registro
+  probatorio mancanti vengono ripresi; il checkpoint storico non nasconde
+  una fonte che non ha mai avuto una ricevuta.
+- **RAG:** riprende dal testo SQL completo della versione corrente. Il destinatario
+  ha una propria prenotazione; nessun fallback all'originale quando il repository
+  SQL è guasto. Una nuova estrazione SQL può essere una nuova dipendenza, mentre
+  il semplice cambio della versione del modello non riapre un positivo.
+- **Prove PEC:** una nuova ricevuta verifica i nuovi byte pertinenti e riusa le
+  ancore già salvate della stessa fonte. Dopo il commit si accoda la fase presìdi.
+  Una derivazione legacy mancante resta esplicita e richiede recupero mirato.
 
-**La consegna** (`pct/archivio_letture/distribuzione.py`, tabella
-`letture_consegne`). L'archivio sa quali presìdi usano quali fatti, li offre una
-volta sola e tiene il conto di che cosa il presidio ne ha fatto: `consegnato`
-con il riferimento della riga creata, `non_pertinente`, `rifiutato` con il
-motivo (torna al giro dopo). Un fatto consegnato non viene più riproposto: è
-questa contabilità che impedisce i doppioni.
+Fonti: [consegne e revisioni](../pct/registro_letture/consegne.py),
+[pubblicazione economica](../pct/sentenza_economic_publication.py),
+[consegne delle proposte](../web/services/sentenza_proposte_delivery.py),
+[pubblicazione RAG](../web/services/rag_archivio_controller.py).
 
-Si consegnano solo i fatti `verificata` e `corretta`: un fatto soltanto
-`plausibile` si chiede nel riquadro delle conferme, non si scrive.
+## Originali notificati e ramo forense
 
-| Presidio | Prende | Modo |
-|---|---|---|
-| Scadenziario | date di `termine` e `costituzione` | **scrive** una scadenza da confermare |
-| Agenda | date di `udienza` | **scrive** un appuntamento |
-| Calendario | date di `udienza`, `termine`, `costituzione` | consulta agenda e scadenziario alimentati dall'archivio |
-| Presidio notifiche | `prova_notifica` | consulta |
-| Presidio del fascicolo | date, ruoli, prove di notifica, eventi | consulta |
-| Catalogo documentale fascicolo | date, ruoli, prove di notifica, importi | consulta |
-| Presidio economico | `importo` | consulta |
-| Contesto economico | `importo`, `evento` | consulta |
-| Fatture e proforme | `importo` | consulta |
-| Dati del fascicolo | `ruolo` | consulta |
-| Lettura del fascicolo (cronologia) | `evento` | consulta |
-| Lettura fascicolo | date, ruoli, prove di notifica, importi, eventi | consulta |
-| Presidio documentale | date di udienza, termine, costituzione, provvedimento, notifica | consulta |
+Lo snapshot Local Signer conserva i byte effettivamente preparati per l'invio.
+La conferma è legata a piano, digest, attore e prove del messaggio; una modifica
+successiva del documento sorgente non cambia lo snapshot. La dicitura
+**“(originale notificato)”** è metadato di archiviazione e presentazione:
+non riscrive PDF, P7M o firme e non dichiara da sola conformità giuridica.
 
-Un presidio nuovo si censisce aggiungendo una riga: senza riga non riceve
-nulla, ed è voluto — nessun dato raggiunge una superficie che non lo ha
-dichiarato. All'opposto, **nessuna categoria prodotta dai motori può restare
-senza un presidio che la usa**: `categorie_senza_presidio()` lo misura e un test
-lo impedisce, perché un motore che legge un dato che nessuno mostra lavora per
-niente.
+L'elenco è paginato per piano, mantiene tentativi e destinatari distinti ed
+espone mittente/destinatario PEC, CF quando disponibile, Message-ID e istanti
+con la loro provenienza. L'ora osservata/registrata non viene spacciata per ora
+SMTP certificata. La GET elenco consulta metadati; il download autorizzato
+restituisce il blob immutabile e non la copia corrente modificabile.
+Fonti: [snapshot](../pct/pec_notification_presidio/local_send_snapshots.py),
+[HTTP condiviso UI/Lex](../web/services/local_pec_snapshot_http.py),
+[pannello](../frontend/src/components/OriginaliNotificatiPanel.tsx).
 
-**Autocontrollo sui dati veri**. Sul server, non con dati inventati:
+Il comando **Scheda dell’invio** scarica un PDF separato con dicitura originale
+notificato, impronta, ID della notifica, piano, allegato, Message-ID, PEC, CF
+quando registrato e data/ora con fuso italiano. Il PDF deriva soltanto dai
+metadati congelati e dai destinatari accettati nello specifico invio; non legge
+il BLOB originale. L'osservazione SMTP resta distinta dalle ricevute del gestore
+e dal deposito della prova. La scheda è raggiungibile anche da Lex.
+Fonte: [scheda PDF](../web/services/local_pec_snapshot_pdf.py).
 
-    docker compose exec app python scripts/verifica_catena_letture.py
-    docker compose exec app python scripts/verifica_catena_letture.py --fascicolo <ID>
+Il ramo forense usa la factory
+[legal_document_ingestion_runtime](../web/services/legal_document_ingestion_runtime.py).
+`ocr_forense` e `analisi_forense` sono lettori su richiesta nell'ambito interno
+`acquisizione-forense:<document-id>`, con digest reale; non sostituiscono
+l'inventario di un fascicolo ordinario. Il POST OCR esistente con retry esplicito
+punta la sola fonte negativa. Elaborazione in area temporanea, controllo della
+fonte prima/dopo e risultati attribuiti alla revisione proteggono la pubblicazione.
+Le viste operative escludono le revisioni superate, che restano nello storico.
+L'archivio forense rimane SQLite anche quando il registro letture usa PostgreSQL:
+non si dichiara una transazione unica con i file delle evidenze.
+Fonti: [controller forense](../legal_document_ingestion/reading_controller.py),
+[risultati correnti](../legal_document_ingestion/reading_results.py).
 
-Riporta se il registro si apre, dove sta il ciclo di ogni fascicolo e perché,
-che cosa hanno scritto i motori per categoria e verdetto, quanto ogni presidio
-ha preso e quanto gli resta, quali categorie nessun presidio usa.
+## Archivi SQL e preparazione
 
-## Riga di sintesi per fascicolo ed eventi da ogni via (2.470.0)
+| Proprietario | Tabelle rilevanti | Backend e preparazione |
+| --- | --- | --- |
+| Registro letture | `letture_oggetti`, `letture`, `letture_fatti`, `letture_fascicoli`, `letture_anomalie`, `letture_viste`, `letture_sintesi_fascicolo` | SQLite e PostgreSQL nativi, sempre con ambito studio/fascicolo |
+| Controller fonti/eventi | `letture_eventi`, `letture_lavori`, `letture_controller_versione` | Preparazione versionata prima dei worker; `recovery_generation` appartiene ai lavori |
+| Controller consegne | `letture_consegne`, `letture_consegne_lavori`, `letture_consegne_versioni` | Prenotazione per destinatario e revisione semantica del fatto |
+| Core DocumentAI | `fascicolo_documenti_ai`, `fascicolo_documenti_ai_versioni`, `fascicolo_documenti_ai_testi`, `fascicolo_documenti_ai_audit` | Schemi SQLite/PostgreSQL del proprietario DocumentAI |
+| Core prove notifiche | `notification_historic_checks`, `notification_cases`, `notification_recipients`, `notification_messages`, `notification_receipts`, `notification_relata`, `notification_proof_bundles`, `notification_evidence_links` e tabelle probatorie associate | Backend core dello studio, distinto dal verticale PEC |
+| Verticale PEC / snapshot | `pec_local_send_schema`, `pec_local_send_plans`, `pec_local_send_blobs`, `pec_local_send_results` | SQLite/PostgreSQL del repository PEC; schema snapshot versione 1 |
+| Economia sentenze | `sentenza_economic_audits`, `fascicolo_economic_events`, `contributo_unificato_audits`, `sentenza_economic_audit_events` | SQLite/PostgreSQL; gli ack riusano la tabella eventi esistente |
+| Acquisizioni forensi | `documents`, `document_versions`, `document_ocr_runs`, `document_ocr_tokens`, classificazioni/entità/eventi, `lex_index_jobs`, `lex_document_chunks` ed evidenze | Archivio proprietario SQLite; registro dei lettori separato |
+| Recupero RAG | Frammenti e coda embedding del servizio locale già proprietario | Il controller conserva claim/receipt nel registro; non sposta i vettori nel core |
 
-Direttiva dell'avvocato del 01/11/2026: ogni motore deve sapere a quale fascicolo e a quale cliente
-appartiene ciò che legge, quanti documenti contiene il fascicolo, che cosa ha già letto e quando, e
-leggere solo i documenti aggiunti o modificati.
+I nomi in tabella non sono un elenco di migrazioni da applicare manualmente.
+La preparazione usa i writer proprietari. Su un archivio esistente,
+**backup verificato prima di qualsiasi DDL**: se il backup o la verifica
+falliscono, schema e avvio dei worker restano bloccati.
 
-- **Riga di sintesi** (`letture_sintesi_fascicolo`, `pct/registro_letture/sintesi.py`): una riga per
-  fascicolo con l'identità canonica (`pct/registro_letture/identita.py`: cliente e `id_cliente`, tipo
-  pratica, ufficio, RG, stato, data di apertura, data di definizione, data di archiviazione, prossima
-  udienza solo futura), documenti, PEC e allegati presenti, impronta dell'inventario, quanti oggetti
-  restano da leggere e, per ogni lettore, letti, da leggere, errori, versione e data dell'ultima lettura.
-  La scrive il giro di lettura del fascicolo (`archivio_letture_runtime.leggi_fascicolo`); se il fascicolo è
-  fermo la riscrive solo quando l'identità cambia. Si legge con `registro.sintesi()` e
-  `registro.sintesi_studio()`; nel fascicolo è la scheda «Registro del fascicolo» di «Letture e verifiche».
-- **Eventi da ogni via** (`pct/fascicoli_osservatori.py`, `web/services/registro_letture_osservatore.py`):
-  i metodi dell'archivio dei fascicoli che aggiungono, sostituiscono, rimuovono, ripristinano, eliminano o
-  copiano un documento (anche nella fusione dei doppioni) avvisano il registro. Nella richiesta web le
-  modifiche diventano un solo `documento_aggiornato` per fascicolo alla fine della richiesta, salvo che la
-  rotta l'abbia già inviato; fuori dalla richiesta (import, job, worker) il fascicolo si accoda e lo
-  scheduler lo riprende. Import massivo, editor, firma, CTU, PagoPA e portale non restano più senza evento.
-- **Motore PEC**: scrive la propria riga in `letture_fascicoli` (PEC e allegati presenti e letti); l'impronta
-  del fascicolo si calcola con una sola query sugli allegati, senza leggerne il testo OCR.
+[prepare_core_reading_schemas](../tools/prepare_core_reading_schemas.py) verifica
+prima gli schemi e, quando serve, crea una copia core fresca per DocumentAI e
+prove storiche. Per SQLite verifica anche l'integrità della copia.
+[prepare_reading_runtime](../tools/prepare_reading_runtime.py) coordina la
+preparazione del core, del registro e degli snapshot. Il verticale PEC ha
+il proprio backup: la copia del core non lo sostituisce.
+Il ramo economico/proposte di questa candidata non introduce nuove tabelle.
 
+Le GET e i loader consultivi interessati aprono gli archivi nativi senza
+provisioning. Schema assente, schema non preparato ed errore SQL devono
+rimanere riconoscibili; non è ammesso deviare da PostgreSQL verso un file
+SQLite di ripiego. I digest e le identità del tenant si risolvono dal contesto
+proprietario, non da valori arbitrari del browser. Il risolutore verifica
+anche la configurazione grezza, prima che una property storica possa
+normalizzarla in SQLite. Le ricevute del vecchio owner generico non vengono
+trasferite automaticamente a uno studio canonico; una collisione esplicita
+impedisce il nuovo accesso all'originale. Un'identità dichiarata deve risultare
+dai metadati server, non da un UUID generato durante la deserializzazione.
 
-## Collaudo dei motori (03/11/2026)
+## Superfici e verifica
 
-Il collaudo in produzione (`deploy/hetzner/collaudo_motori.py`, workflow «Collaudo dei motori di lettura»)
-ha portato a queste regole:
+Gli ingressi documentati comprendono lo stato
+`GET /api/v1/ui/fascicoli/<id>/letture`, i comandi POST di aggiornamento e
+decisione dei fatti/anomalie, il catalogo documentale, gli obblighi-notifica,
+le schede economiche e l'anteprima Redazione atti. Il pannello nuovo
+Originali notificati usa
+`GET /api/v1/ui/notifiche-legali/originali-notificati` e il download
+`.../originali-notificati/<plan>/<attachment>?fascicolo_id=<id>`.
+La scheda separata usa
+`.../originali-notificati/<plan>/<attachment>/scheda.pdf?fascicolo_id=<id>`.
+Document Understanding conserva gli ingressi esistenti
+`POST /api/documents/upload` e `POST /api/documents/<id>/ocr`.
 
-- **Un lettore censito legge davvero o non pesa sui «da leggere».** Non sono più censiti «Presidio PEC» e
-  «Sentenza e preparazione archivio»: lo stesso lavoro lo fanno il motore PEC e «Sentenza e definizione».
-  «Scadenze dai PDF» e «Proforma automatica» sono lettori *su richiesta* (`su_richiesta` in `lettori.py`):
-  un oggetto o un fascicolo che non hanno mai toccato non è un arretrato; lo è solo ciò che hanno letto
-  con un'impronta ora cambiata.
-- **Testo e ricerca (OCR) dal registro** (`web/services/ocr_da_archivio.py`): a ogni giro di lettura del
-  fascicolo, senza aprire file, la lettura OCR si chiude dove il motore documenti ha già un testo e i
-  documenti senza testo (anche arrivati da portale o PEC) entrano nella coda OCR una sola volta.
-- **Eventi di fascicoli che non esistono più**: l'evento si chiude e gli oggetti si segnano non presenti,
-  invece di ritentare all'infinito; nei passi finali del giro la prenotazione si proroga prima di ognuno.
-- **Casella nel database dello studio**: l'acquisizione automatica del presidio PEC prende l'impronta
-  dell'archivio dal catalogo SQL della casella, non dalla data di `casella.json`.
+Il catalogo degli endpoint e i componenti dichiarano il collegamento;
+servono ancora risultati riferiti allo stesso insieme di sorgenti per
+affermare il funzionamento integrato. Un aggiornamento della cache o una
+risposta HTTP 200 non dimostrano, da soli, lettura completa, chiusura di un
+adempimento o correttezza del calcolo.
+
+Le regressioni dedicate sono indicate nel
+[contratto dei controlli](reading-controller-contracts.md).
+La prova browser prevista usa dati sintetici, app nativa, API di business reali,
+URL autorizzati e verifica dei byte dello snapshot, anche dopo la modifica
+dell'originale. Non equivale a un collaudo dello studio in produzione.
+
+### Evidenza isolata già acquisita: backup e pulizia
+
+Il [job 148203446036 del run 48275317693](https://github.com/antmm2605/IUSENTRA/actions/runs/48275317693/job/148203446036)
+riporta **203 passed in 16.53s** per i cinque moduli
+`test_hetzner_structured_backup`, `test_hetzner_backup_publication`,
+`test_hetzner_backup_retention`, `test_hetzner_post_deploy_cleanup` e
+`test_hetzner_cleanup_build_cache`. È un'esecuzione isolata effettiva su runner.
+Questo riscontro riguarda quel perimetro e quei sorgenti: non certifica la
+suite del controller candidato, il backup di un archivio reale o il deploy.
+
+## Documentazione storica
+
+Le osservazioni quantitative e i verbali riportati nelle precedenti revisioni
+di questo documento restano consultabili nella
+[versione precedente del registro](https://github.com/antmm2605/IUSENTRA/blob/7df5f307c34fea470edafa44e182c8d2b04c9d8b/docs/REGISTRO_LETTURE.md).
+Non vengono trasferiti come prova della candidata corrente: riguardano le
+versioni, i percorsi e i dati dichiarati in quei verbali.

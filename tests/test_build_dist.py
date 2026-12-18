@@ -1,6 +1,9 @@
 import os
+import shutil
 import subprocess
 from pathlib import Path
+
+import pytest
 
 import tools.build_dist as build_dist
 
@@ -331,3 +334,16 @@ def test_installer_powershell_non_ha_errori_di_parse():
     ]
 
     subprocess.run(comando, cwd=Path(__file__).resolve().parents[1], check=True)
+
+
+@pytest.mark.parametrize("builder", [build_dist.build_macos_command, build_dist.build_linux_run])
+def test_installer_unix_ha_shebang_e_heredoc_validi(builder):
+    script = builder("1.6.141", build_dist.BASE_URL_DEFAULT)
+    assert script.startswith("#!"), "Lo shebang deve iniziare al primo byte dell'eseguibile."
+    bash = shutil.which("bash")
+    if not bash:
+        pytest.skip("Bash non disponibile per verificare gli installer Unix")
+    parsed = subprocess.run([bash, "-n"], input=script, text=True, capture_output=True, timeout=15)
+    assert parsed.returncode == 0, parsed.stderr
+    # Bash segnala gli heredoc non terminati su stderr anche con exit code 0.
+    assert not parsed.stderr.strip(), parsed.stderr

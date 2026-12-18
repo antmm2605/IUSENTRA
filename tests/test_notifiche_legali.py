@@ -2788,6 +2788,7 @@ def test_api_react_notifiche_legali_relata_firmata_non_blocca_impronta_pdf_diver
 
 def test_api_react_notifiche_legali_invio_locale_usa_allegati_reali_message_id_e_presidio(tmp_path: Path):
     app = _app(tmp_path)
+    _prepare_snapshot_test_app(app)
     client = app.test_client()
     headers = {"X-API-Key": "react-test-key"}
     atto_bytes = b"%PDF-1.4\n%IUSENTRA atto da notificare\n"
@@ -2880,13 +2881,20 @@ def test_api_react_notifiche_legali_invio_locale_usa_allegati_reali_message_id_e
     assert attachments[0]["sha256"] == atto.hash_sha256
     assert attachments[1]["sha256"] == relata.hash_sha256
 
+    from local_signer_mod.pec_bridge import send_pec_local
+    from tests.test_local_pec_bridge import _FakeSmtp
+    local_result = send_pec_local({**local_payload, "password": "synthetic-local-only"},
+                                 smtp_factory=_FakeSmtp, smtp_ssl_factory=_FakeSmtp)
+    assert local_result["ok"] is True, local_result
+    result_row = {"localMessageId": message["id"], "messageId": local_result["message_id"],
+                  "sentAt": local_result["sent_at"], "sendEvidence": local_result["send_evidence"]}
+    snapshot_fields = {"fascicoloId": fascicolo.id, "notificationId": prepared["notificationId"],
+                       "snapshotPlanId": prepared["snapshotPlanId"],
+                       "snapshotPlanSha256": prepared["snapshotPlanSha256"]}
+
     missing_message_id_response = client.post(
         "/api/v1/ui/notifiche-legali/invio-pec-locale/conferma",
-        json={
-            "payload": payload,
-            "notificationId": prepared["notificationId"],
-            "results": [{"localMessageId": message["id"], "sentAt": "2026-05-12T14:26:11+02:00"}],
-        },
+        json={**snapshot_fields, "results": [{**result_row, "messageId": ""}]},
         headers=headers,
     )
     assert missing_message_id_response.status_code == 400
@@ -2894,15 +2902,7 @@ def test_api_react_notifiche_legali_invio_locale_usa_allegati_reali_message_id_e
 
     confirm_response = client.post(
         "/api/v1/ui/notifiche-legali/invio-pec-locale/conferma",
-        json={
-            "payload": payload,
-            "notificationId": prepared["notificationId"],
-            "results": [{
-                "localMessageId": message["id"],
-                "messageId": "<iusentra-test-message@pec.local>",
-                "sentAt": "2026-05-12T14:26:11",
-            }],
-        },
+        json={**snapshot_fields, "results": [result_row]},
         headers=headers,
     )
     assert confirm_response.status_code == 200
@@ -2911,9 +2911,9 @@ def test_api_react_notifiche_legali_invio_locale_usa_allegati_reali_message_id_e
     assert confirmed["status"] == "SENT_WAITING_RAC"
     assert confirmed["presidioId"]
     assert "1 destinatario" in confirmed["message"]
-    assert confirmed["sent"][0]["messageId"] == "<iusentra-test-message@pec.local>"
-    assert confirmed["sent"][0]["sentAt"] == "2026-05-12T14:26:11+02:00"
-    assert confirmed["outputPlan"]["deliveryPlan"]["confirmedMessageIds"] == ["<iusentra-test-message@pec.local>"]
+    assert confirmed["sent"][0]["messageId"] == local_result["message_id"]
+    assert confirmed["sent"][0]["sentAt"] == local_result["sent_at"]
+    assert confirmed["outputPlan"]["deliveryPlan"]["confirmedMessageIds"] == [local_result["message_id"]]
 
 
 def test_api_react_notifiche_legali_invio_locale_recupera_relata_firmata_corrente(
@@ -2925,6 +2925,7 @@ def test_api_react_notifiche_legali_invio_locale_recupera_relata_firmata_corrent
         lambda: "2026-05-12T14:26:00",
     )
     app = _app(tmp_path)
+    _prepare_snapshot_test_app(app)
     client = app.test_client()
     headers = {"X-API-Key": "react-test-key"}
     atto_bytes = b"%PDF-1.4\n%IUSENTRA atto da notificare\n"
@@ -3580,8 +3581,8 @@ def test_payload_react_notifiche_legali_precompila_da_dati_iusentra():
     assert destinatario["fontePecSuggerita"] == "ini_pec"
     assert destinatario["parteRappresentata"] == "Alfa S.p.A."
     assert documento_payload["nomeFile"] == "Ordinanza udienza 10 maggio 2026.pdf"
-    assert documento_payload["label"].startswith("Ordinanza udienza 10 maggio 2026.pdf")
-    assert "20260510185021337.PDF" not in documento_payload["label"]
+    assert documento_payload["titoloContenuto"].startswith("Ordinanza udienza 10 maggio 2026.pdf")
+    assert "20260510185021337.PDF" not in documento_payload["titoloContenuto"]
     assert documento_payload["casoNotificaSuggerito"] == "provvedimento_giudice"
     assert documento_payload["modelloRelataSuggerito"] == "relata_provvedimento_giudice"
     assert documento_payload["provvedimentoTipo"] == "Ordinanza"
@@ -3977,8 +3978,9 @@ def test_payload_react_notifiche_legali_deriva_parti_rg_destinatari_e_nomi_impor
     assert "dgosv@postcert.istruzione.it" in recipient_pecs
     assert all(item["pec"] for item in pratica["destinatari"])
     assert documento_payload["nomeFile"] == "Ricorso Lisciotto.pdf"
-    assert documento_payload["label"] == "Ricorso Lisciotto.pdf"
-    assert "QuickOrganizer" not in documento_payload["label"]
+    assert documento_payload["label"] == documento_payload["nomeFile"]
+    assert documento_payload["titoloContenuto"] == "Ricorso Lisciotto.pdf"
+    assert "QuickOrganizer" not in documento_payload["titoloContenuto"]
     serialized_payload = json.dumps(practice_payload, ensure_ascii=False)
     assert "QuickOrganizer" not in serialized_payload
     assert "DatiAtto.xml" not in serialized_payload
@@ -4054,8 +4056,10 @@ def test_payload_documenti_pratica_idrata_nome_timestamp_da_contenuto(monkeypatc
     documento_payload = payload["documenti"][0]
 
     assert payload["ok"] is True
-    assert documento_payload["label"] == "Contratto individuale di lavoro a tempo determinato"
-    assert documento_payload["nomeFile"] == "20260510185021337.PDF"
+    assert documento_payload["label"] == documento_payload["nomeFile"]
+    assert documento_payload["titoloContenuto"] == "Contratto individuale di lavoro a tempo determinato"
+    from web.services.preparazione_udienza_documenti import nomi_documenti
+    assert documento_payload["nomeFile"] == nomi_documenti(fascicolo)[documento.id] == "Documento"
     assert documento_payload["nomeOriginale"] == "20260510185021337.PDF"
 
 
@@ -4092,7 +4096,7 @@ def test_payload_documenti_pratica_rispetta_selezione_esplicita_oltre_primo_bloc
         get_fascicoli=lambda: repo,
     )
 
-    assert len(default_payload["documenti"]) == 40
+    assert len(default_payload["documenti"]) == 55
     assert [item["id"] for item in selected_payload["documenti"]] == ["doc-45", "doc-55"]
 
 
@@ -4261,13 +4265,16 @@ def test_ui_notifiche_legali_invia_pec_firma_relata_e_allega_prima_della_passwor
     assert "relata_firmata_file: signedRelataAttachment.fileName" in send_block
     assert "relata_firmata_sha256: signedRelataAttachment.sha256" in send_block
     assert "relata_firmata_document_id: signedRelataAttachment.documentId" in send_block
-    assert "requestNotificationPecPassword(messages[0])" in send_block
+    assert "if (messages.length !== 1)" in send_block
+    assert "message = messages[0]" in send_block
+    assert "requestNotificationPecPassword(message)" in send_block
+    assert send_block.index("message = messages[0]") < send_block.index("requestNotificationPecPassword(message)")
     assert "ensureAutomaticPecVerification()" not in send_block
     assert "updateLocalPecProgress('preparazione'" not in send_block
     assert "updateLocalPecProgress('signer'" not in send_block
     assert "signedRelata?.fileName" not in send_block
     assert send_block.index("signCurrentRelataWithLocalSigner(signatureOverrides, { refreshControl: false })") < send_block.index("postLegalWorkflow(data.azioni.invioPecLocale, payload)")
-    assert send_block.index("postLegalWorkflow(data.azioni.invioPecLocale, payload)") < send_block.index("requestNotificationPecPassword(messages[0])")
+    assert send_block.index("postLegalWorkflow(data.azioni.invioPecLocale, payload)") < send_block.index("requestNotificationPecPassword(message)")
 
 
 def test_ui_notifiche_legali_non_contiene_flusso_deposito():
@@ -4359,8 +4366,13 @@ def test_ui_notifiche_legali_rende_automatici_i_controlli_non_decisionali():
     page = Path("frontend/src/components/NotificheLegaliPage.tsx").read_text(encoding="utf-8")
 
     assert "Verifica automatica delle PEC" not in page
-    assert "Relata separata predisposta automaticamente" in page
-    assert "Attestazione di conformità prodotta quando richiesta" in page
+    assert "Relata separata e firmata digitalmente." in page
+    assert "Relata firmata allegata automaticamente alla PEC." in page
+    send_block = page[page.index("const sendNotification = async"):page.index("const verifyNotificationPec")]
+    assert "if (notificationNeedsAttestazione)" in send_block
+    assert "const savedFile = await saveAttestationPdfToFascicolo('', { silent: true })" in send_block
+    assert "if (!savedFile) throw new Error(" in send_block
+    assert send_block.index("saveAttestationPdfToFascicolo('', { silent: true })") < send_block.index("postLegalWorkflow(data.azioni.invioPecLocale, payload)")
     assert "Modifica attestazione di conformità" in page
     assert "Salva attestazione per questa notifica" in page
     assert "Precisazione facoltativa dell'avvocato" not in page
@@ -4564,3 +4576,50 @@ def test_avvocatura_distrettuale_senza_denominazione_completa_e_un_difensore():
     )
     assert destinatario["ruolo"] == "difensore"
     assert destinatario["parteRappresentata"] == ""
+
+
+def _prepare_snapshot_test_app(app):
+    """Schema esplicito e identità utente della fixture, senza credenziali reali."""
+    from flask import g
+    from pct.pec_notification_presidio.repository import NotificationPresidioRepository
+    from pct.pec_notification_presidio.local_send_schema import install
+
+    @app.before_request
+    def snapshot_actor():
+        if g.get("utente_corrente") is None:
+            g.utente_corrente = SimpleNamespace(
+                id="snapshot-test-actor", username="snapshot-test-actor",
+                nome="Avvocato", cognome="Sintetico", ha_permesso=lambda _: True)
+
+    with app.app_context():
+        repository = NotificationPresidioRepository(
+            react_api._pec_audit_db_path_for_request(), tenant_id="snapshot-test-owner")
+        try:
+            with repository.connection() as conn:
+                install(conn)
+        finally:
+            repository.close()
+
+
+def test_nome_fascicolo_condiviso_deposito_notifica_attestazione():
+    from pct.notifiche_legali import render_relata
+    from web.services.deposito_route_helpers import nome_documento_deposito
+    from web.services.lex_lettura_atti import nomi_visibili
+    from web.services.preparazione_udienza_documenti import nomi_documenti
+
+    nome = "Ricorso per la fissazione.pdf"
+    doc = SimpleNamespace(id="doc", nome=nome, nome_originale="20260510185021337.PDF",
+                          nome_portale="Nome precedente.pdf", tags=["iusentra:nome-personalizzato"])
+    fascicolo = SimpleNamespace(id="pratica", documenti=[doc])
+    assert nome_documento_deposito(fascicolo, doc.id) == nomi_visibili(fascicolo)[id(doc)] == nome
+    row = react_notifiche_legali_bridge.build_react_notifiche_legali_practice_documents_payload(
+        fascicolo.id, get_fascicoli=lambda: SimpleNamespace(get=lambda _: fascicolo),
+        selected_document_ids=[nome],
+    )["documenti"][0]
+    assert row["nomeFile"] == nomi_documenti(fascicolo)[doc.id] == nome
+    payload = _legal_payload()
+    payload["documenti"] = [{"nome_file": row["nomeFile"], "nome_fascicolo": nome,
+                             "descrizione": "Ricorso", "origine": "copia_fascicolo_informatico",
+                             "hash_sha256": "a" * 64}]
+    assert nome in build_attestazione_conformita_payload(payload)["text"]
+    assert nome in render_relata(payload)

@@ -6,7 +6,10 @@ import logging
 import re
 import secrets
 import time
-from urllib.parse import quote, urlencode
+from urllib.parse import urlencode
+
+from web.services.global_search_access import CATEGORIE_RICERCA as _CATEGORIE
+from web.services.global_search_access import criteri_ricerca_studio
 
 from .conferme_operazioni import TTL, crea_conferma, percorso_conferma
 from .fascicolo_accesso import fascicoli_per_riferimento
@@ -22,25 +25,6 @@ _SUGGERIMENTI = re.compile(
     re.I,
 )
 
-_CATEGORIE = {
-    "fascicolo": ("Fascicolo", "fascicoli.leggi"),
-    "documento": ("Documento", "fascicoli.leggi"),
-    "deposito": ("Deposito", "fascicoli.leggi"),
-    "cliente": ("Cliente", "clienti.leggi"),
-    "soggetto": ("Soggetto", "clienti.leggi"),
-    "scadenza": ("Scadenza", "scadenziario.leggi"),
-    "appuntamento": ("Appuntamento", "agenda.leggi"),
-    "udienza": ("Udienza", "agenda.leggi"),
-    "preventivo": ("Preventivo", "fatturazione.leggi"),
-    "conferimento": ("Conferimento", "fatturazione.leggi"),
-    "fattura": ("Fattura", "fatturazione.leggi"),
-    "pagamento": ("Pagamento", "fatturazione.leggi"),
-    "comunicazione": ("Comunicazione", "messaggi.leggi"),
-    "pec": ("PEC", "messaggi.leggi"),
-    "email": ("Email ordinaria", "messaggi.leggi"),
-    "template_atto": ("Modello di atto", "fascicoli.leggi"),
-    "legal_intelligence": ("Legal Intelligence", "fascicoli.leggi"),
-}
 _PER_PAGINA = 8
 _MAX_RISULTATI = 100
 
@@ -137,8 +121,8 @@ def aggiorna_ricerca_studio_http_payload(question: str) -> dict | None:
         return payload
 
     utente = g.get("utente_corrente")
-    if not utente or not any(utente.ha_permesso(permesso) for _, permesso in _CATEGORIE.values()):
-        return risposta("Il profilo attivo non consente di aggiornare l’indice di Ricerca Studio.")
+    if not utente or not utente.ha_permesso("admin.configura"):
+        return risposta("L’aggiornamento dell’indice richiede il permesso di configurare lo studio.")
     def leggi_voce(tipo: str, identificativo: str) -> tuple[str, str] | None:
         if tipo == "cliente":
             from web.helpers import get_clienti
@@ -230,8 +214,7 @@ def ricerca_studio_http_payload(question: str) -> dict | None:
     from pct.global_search.repository import GlobalSearchRepository
     from pct.global_search.service import GlobalSearchService
     from web.blueprints.global_search import _tenant_id, tipi_ricerca
-    from web.helpers import get_fascicoli, get_soggetti
-    from web.services.clienti_visibilita import accesso_globale_clienti, clienti_condivisi_con_utente
+    from web.helpers import get_fascicoli
     from web.services.global_search_context import percorso_indice_ricerca_studio
 
     def risposta(testo: str, blocchi: list[dict] | None = None) -> dict:
@@ -243,10 +226,7 @@ def ricerca_studio_http_payload(question: str) -> dict | None:
     utente = g.get("utente_corrente")
     if not utente:
         return risposta("Accedi allo studio per consultare i risultati.")
-    tipi = [tipo for tipo, (_, permesso) in _CATEGORIE.items() if utente.ha_permesso(permesso)]
-    condivisi = set() if accesso_globale_clienti() else clienti_condivisi_con_utente()
-    if condivisi and "cliente" not in tipi:
-        tipi.append("cliente")
+    tipi, consultabile = criteri_ricerca_studio(utente)
     if not tipi:
         return risposta("Il profilo attivo non consente di consultare gli archivi di Ricerca Studio.")
 
@@ -284,6 +264,7 @@ def ricerca_studio_http_payload(question: str) -> dict | None:
     fonte = {"type": "actions", "title": "Fonte", "items": [{
         "label": "Apri Cerca nello studio", "href": "/global-search?" + urlencode(parametri),
     }]}
+
     try:
         path = percorso_indice_ricerca_studio()
         if not path.is_file():
@@ -294,40 +275,27 @@ def ricerca_studio_http_payload(question: str) -> dict | None:
             contesto = {"tenant_id": _tenant_id()}
             if not servizio.stats(contesto).get("total"):
                 return risposta("L’indice di Ricerca Studio deve essere aggiornato.", [fonte])
-            esito = servizio.search(contesto, ricerca, entity_types=tipi, limit=_MAX_RISULTATI, user=utente, fascicolo_id=fid_ricerca)
+            esito = servizio.search(
+                contesto, ricerca, entity_types=tipi, limit=_MAX_RISULTATI,
+                user=utente, fascicolo_id=fid_ricerca, result_filter=consultabile,
+            )
         finally:
             repository.close()
     except Exception:
         _LOG.exception("Ricerca Studio non disponibile")
-        return risposta("Ricerca Studio non ha restituito risultati consultabili.", [fonte])
+        avviso = "Non è stato possibile consultare l’indice dello studio. Riprova tra poco."
+        payload = risposta("Ricerca Studio non è disponibile in questo momento.", [
+            {"type": "warning", "title": "Ricerca non disponibile", "items": [avviso]},
+            fonte,
+        ])
+        # Il composer rende il blocco warning; warnings conserva l’avviso anche
+        # quando la conversazione viene riaperta dalla memoria.
+        payload["warnings"] = [avviso]
+        return payload
 
-    globale = accesso_globale_clienti()
-    fascicoli = {}
     risultati = []
     for riga in esito["results"]:
-        if riga["client_id"] and not globale and riga["client_id"] not in condivisi:
-            continue
-        if riga["entity_type"] == "soggetto":
-            soggetto = get_soggetti().get(riga["entity_id"])
-            if not soggetto or (soggetto.id_cliente and not globale and soggetto.id_cliente not in condivisi):
-                continue
         url = riga["source_url"]
-        fid = riga["fascicolo_id"]
-        if fid:
-            if not utente.ha_permesso("fascicoli.leggi"):
-                continue
-            if fid not in fascicoli:
-                fascicoli[fid] = get_fascicoli().get(fid)
-            fascicolo = fascicoli[fid]
-            if not fascicolo or (fascicolo.id_cliente and not globale and fascicolo.id_cliente not in condivisi):
-                continue
-            if riga["entity_type"] == "documento":
-                prefisso, _, id_doc = riga["entity_id"].partition(":")
-                if prefisso != fid or not any(doc.id == id_doc and not doc.eliminato_il for doc in fascicolo.documenti):
-                    continue
-                url = f"/fascicoli/{quote(fid, safe='')}/documenti/{quote(id_doc, safe='')}/visualizza"
-        if not re.match(r"^/(?!/)[^\\\r\n]*$", url):
-            continue
         selezione = f"{riga['entity_type']}-{riga['entity_id']}"
         anteprima = "/global-search?" + urlencode({**parametri, "risultato": selezione, "limite": _MAX_RISULTATI})
         risultati.append({

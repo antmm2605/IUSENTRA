@@ -1932,3 +1932,29 @@ def test_assistente_richiesta_redazione_con_refusi_usa_harness_senza_ollama(monk
     assert '"query_type": "lex_harness"' in body
     assert "decreto_ingiuntivo" in body
     assert "[DONE]" in body
+
+
+def test_controllore_letture_e_originali_notificati_restano_moduli_governabili():
+    budgets = {
+        "web/services/archivio_letture_controller.py": 500,
+        "web/services/archivio_consegne_esiti.py": 500,
+        "web/services/rag_archivio_controller.py": 500,
+        "web/services/consegna_destinatari_sql.py": 500,
+        "web/services/document_intelligence_controller.py": 500,
+        "web/services/document_intelligence_readonly.py": 500,
+        "web/services/obblighi_notifica_prove_sql.py": 500,
+        "web/services/obblighi_notifica_completamento.py": 500,
+        "web/services/notifiche_pec_storiche_fonti.py": 500,
+        "web/services/notifiche_pec_storiche_fatti.py": 500,
+        "web/services/local_pec_snapshot_runtime.py": 500,
+        "web/services/local_pec_snapshot_http.py": 500,
+        "web/services/notification_presidia_saved_proof.py": 500,
+        "web/services/notification_presidia_proof_source.py": 500,
+        "frontend/src/components/OriginaliNotificatiPanel.tsx": 250,
+        "frontend/src/originaliNotificatiData.ts": 250,
+        "frontend/src/localLegalPecSend.ts": 250,
+    }
+    for name, maximum in budgets.items():
+        path = REPO_ROOT / name
+        assert path.is_file(), name
+        assert len(path.read_text(encoding="utf-8").splitlines()) <= maximum, name

@@ -24,6 +24,7 @@ import { ObblighiNotificaSection } from './ObblighiNotificaSection'
 import { ProspettiTabellaSection } from './ProspettiTabellaSection'
 import { ProvenienzaAISection } from './ProvenienzaAISection'
 import { SentenzaProposteSection } from './SentenzaProposteSection'
+import { DecorrenzeNotificaSection } from './DecorrenzeNotificaSection'
 
 const OGGETTI_VISIBILI = 6
 
@@ -200,6 +201,8 @@ export function LettureFascicoloSection({ fascicoloId, active = true, refreshKey
           </ul>
         </div>
       ) : null}
+      <DecorrenzeNotificaSection key={fascicoloId} fascicoloId={fascicoloId} dati={letture?.archivio?.decorrenze_notifica}
+        onAggiornato={async () => { await load(); setDettagliRevision((value) => value + 1); onAggiornato?.() }}/>
       <SentenzaProposteSection fascicoloId={fascicoloId} active={active} refreshKey={refreshKey + dettagliRevision} onAggiornato={onAggiornato}/>
       {letture ? (
         <ul className="iu-fas-letture__lettori">

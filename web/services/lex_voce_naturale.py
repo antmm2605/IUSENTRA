@@ -1,0 +1,490 @@
+"""Versione parlata delle risposte del colloquio con Lex.
+
+La risposta scritta resta quella precisa del colloquio (data completa, titolo della fonte, elenco).
+Al telefono Lex la dice come la direbbe un collaboratore di studio: «oggi», «domani»,
+«giovedì 17 dicembre», «non ha udienze in agenda», senza intestazioni e sezioni tecniche.
+Sigle, articoli e numeri di ruolo li pronuncia poi ``voceGiuridica`` nel browser
+(``web/static/js/lex-colloquio.js``): qui non si toccano.
+
+Fuso orario di riferimento: Europe/Rome (regola del progetto per tutta la logica utente).
+"""
+from __future__ import annotations
+
+import re
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
+
+ROMA = ZoneInfo("Europe/Rome")
+_MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
+_GIORNI = "lunedì martedì mercoledì giovedì venerdì sabato domenica".split()
+_QUANTI = {1: "una", 2: "due", 3: "tre", 4: "quattro", 5: "cinque", 6: "sei", 7: "sette", 8: "otto", 9: "nove", 10: "dieci"}
+_DATA = r"(\d{2})/(\d{2})/(\d{4})"
+
+
+def oggi() -> date:
+    return datetime.now(ROMA).date()
+
+
+_VICINI = {"oggi", "domani", "ieri", "dopodomani"}
+
+
+def _giorno(d: date, rif: date) -> str:
+    """«oggi», «domani», «ieri», «giovedì 18 dicembre» (anno solo se diverso da quello corrente)."""
+    delta = (d - rif).days
+    if delta == 0:
+        return "oggi"
+    if delta == 1:
+        return "domani"
+    if delta == -1:
+        return "ieri"
+    if delta == 2:
+        return "dopodomani"
+    testo = f"{_GIORNI[d.weekday()]} {d.day}{'º' if d.day == 1 else ''} {_MESI[d.month - 1]}"
+    return testo if d.year == rif.year else f"{testo} {d.year}"
+
+
+def _ora(hh: str, mm: str) -> str:
+    h, m = int(hh), int(mm)
+    return f"{h}" if m == 0 else f"{h} e {m}"
+
+
+def _data(match: re.Match, rif: date) -> str:
+    try:
+        return _giorno(date(int(match[3]), int(match[2]), int(match[1])), rif)
+    except ValueError:
+        return match[0]
+
+
+def date_parlate(testo: str, rif: date | None = None) -> str:
+    """Sostituisce date e orari numerici con la forma che si usa a voce."""
+    rif = rif or oggi()
+
+    def con_ora(m: re.Match) -> str:
+        giorno = _data(m, rif)
+        return f"{giorno} alle {_ora(m[4], m[5])}"
+
+    def intervallo(m: re.Match) -> str:
+        try:
+            d1 = date(int(m[3]), int(m[2]), int(m[1]))
+            d2 = date(int(m[6]), int(m[5]), int(m[4]))
+        except ValueError:
+            return m[0]
+        if d1.weekday() == 0 and (d2 - d1).days == 6:
+            lunedi = rif - timedelta(days=rif.weekday())
+            settimana = {0: "questa settimana", 7: "la prossima settimana", -7: "la settimana scorsa"}.get((d1 - lunedi).days)
+            if settimana:
+                return settimana[:1].upper() + settimana[1:] if m[0][0] == "D" else settimana
+        g1, g2 = _giorno(d1, rif), _giorno(d2, rif)
+        if d1.year == d2.year and d1.month == d2.month and g1 not in _VICINI:
+            g1 = g1.rsplit(" ", 2 if d1.year != rif.year else 1)[0]
+        # «Da lunedì…» con la voce di sintesi si sente «dal lune di»: «tra lunedì 14 e domenica 20» si capisce sempre.
+        return f"{'T' if m[0][0] == 'D' else 't'}ra {g1} e {g2}"
+
+    testo = re.sub(r"\b[dD]al " + _DATA + r" al " + _DATA, intervallo, testo)
+    testo = re.sub(r"\bfino al " + _DATA, lambda m: "fino a " + _data(m, rif), testo)
+    testo = re.sub(_DATA + r" alle (\d{1,2}):(\d{2})", con_ora, testo)
+    testo = re.sub(r"\bil " + _DATA, lambda m: (lambda g: g if g in {"oggi", "domani", "ieri", "dopodomani"}
+                                                    else "il " + g)(_data(m, rif)), testo)
+    testo = re.sub(_DATA, lambda m: _data(m, rif), testo)
+    testo = re.sub(r"\balle (\d{1,2}):(\d{2})\b", lambda m: "alle " + _ora(m[1], m[2]), testo)
+    # A voce si dice «è mercoledì 23 dicembre», non «è il mercoledì 23 dicembre».
+    return re.sub(r"\bil (oggi|domani|ieri|dopodomani|lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)\b", r"\1", testo)
+
+
+def _quando(intervallo: str) -> str:
+    """Intervallo già parlato («il giovedì…», «oggi», «dal … al …») come apertura di frase."""
+    intervallo = intervallo.strip()
+    if intervallo.startswith("il "):
+        intervallo = intervallo[3:]
+    return intervallo[:1].upper() + intervallo[1:]
+
+
+def _quanti(numero: int, singolare: str, plurale: str) -> str:
+    if numero == 1:
+        articolo = "un" if singolare.split()[0] in _MASCHILI else ("un’" if singolare[:1] in "aeiouàèéìòù" else "una")
+        return f"{articolo}{'' if articolo.endswith('’') else ' '}{singolare}"
+    return f"{_QUANTI.get(numero, str(numero))} {plurale}"
+
+
+_MASCHILI = {"appuntamento", "deposito", "messaggio"}
+
+
+# Riformulazioni dei modelli del colloquio (web/services/lex_colloquio_studio.events), già con date parlate.
+_INTERVALLO = (r"(oggi|domani|ieri|dopodomani|questa settimana|la prossima settimana|la settimana scorsa|il [^.:,]+?|(?:lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica) [^.:,]+?|"
+               r"tra [^.:]+? e [^.:,]+?|fino a [^.:,]+?)")
+_VUOTI = [
+    (re.compile(r"Non trovo riscontri per questa richiesta\. Udienze in agenda " + _INTERVALLO
+                + r", escluse le trattazioni scritte\."),
+     lambda m: f"{_quando(m[1])} non ha udienze in agenda, esclusi i procedimenti a trattazione scritta."),
+    (re.compile(r"Non trovo riscontri per questa richiesta\. Trattazioni scritte in agenda " + _INTERVALLO + r"\."),
+     lambda m: f"{_quando(m[1])} non ha trattazioni scritte in agenda."),
+    (re.compile(r"Non trovo riscontri per questa richiesta\. Appuntamenti in agenda " + _INTERVALLO + r"\."),
+     lambda m: f"{_quando(m[1])} non ha appuntamenti in agenda."),
+    (re.compile(r"Non trovo riscontri per questa richiesta\. Scadenze aperte fino a [^.]+\."),
+     lambda m: "Non ha scadenze scadute ancora aperte."),
+    (re.compile(r"Non trovo riscontri per questa richiesta\. Scadenze aperte " + _INTERVALLO + r"\."),
+     lambda m: f"{_quando(m[1])} non ha scadenze aperte."),
+    (re.compile(r"Non trovo riscontri per questa richiesta\. PEC non lette(?: " + _INTERVALLO + r")?, dalla più recente\."),
+     lambda m: (f"{_quando(m[1])} non ha" if m[1] else "Non ha") + " messaggi di posta certificata da leggere."),
+    (re.compile(r"Non trovo riscontri per questa richiesta\. PEC ricevute(?: " + _INTERVALLO + r")?, dalla più recente\."),
+     lambda m: (f"{_quando(m[1])} non sono arrivati" if m[1] else "Non risultano") + " messaggi di posta certificata."),
+    (re.compile(r"Non trovo riscontri per questa richiesta\. Depositi registrati, dal più recente\."),
+     lambda m: "Per questa pratica non risultano depositi registrati."),
+    (re.compile(r"Non trovo riscontri per questa richiesta\."), lambda m: "Non ho trovato nulla."),
+]
+_ELENCHI = [
+    (re.compile(r"Udienze in agenda " + _INTERVALLO + r", escluse le trattazioni scritte: (\d+)\. "),
+     lambda m: f"{_quando(m[1])} ha {_quanti(int(m[2]), 'udienza', 'udienze')} in agenda, "
+               "esclusi i procedimenti a trattazione scritta. "),
+    (re.compile(r"Trattazioni scritte in agenda " + _INTERVALLO + r": (\d+)\. "),
+     lambda m: f"{_quando(m[1])} ha {_quanti(int(m[2]), 'trattazione scritta', 'trattazioni scritte')} in agenda. "),
+    (re.compile(r"Appuntamenti in agenda " + _INTERVALLO + r": (\d+)\. "),
+     lambda m: f"{_quando(m[1])} ha {_quanti(int(m[2]), 'appuntamento', 'appuntamenti')}. "),
+    (re.compile(r"Scadenze aperte " + _INTERVALLO + r": (\d+)\. "),
+     lambda m: f"{_quando(m[1])} ha {_quanti(int(m[2]), 'scadenza aperta', 'scadenze aperte')}. "),
+    (re.compile(r"PEC non lette(?: " + _INTERVALLO + r")?, dalla più recente: (\d+)\. "),
+     lambda m: f"Ha {_quanti(int(m[2]), 'messaggio di posta certificata', 'messaggi di posta certificata')} da leggere. "
+               + ("" if m[2] == "1" else "Il più recente: ")),
+    (re.compile(r"PEC ricevute(?: " + _INTERVALLO + r")?, dalla più recente: (\d+)\. "),
+     lambda m: (f"{_quando(m[1])} " if m[1] else "")
+               + ("è arrivato" if m[2] == "1" else ("sono arrivati" if m[1] else "Risultano"))
+               + f" {_quanti(int(m[2]), 'messaggio di posta certificata', 'messaggi di posta certificata')}. "
+               + ("" if m[2] == "1" else "Il più recente: ")),
+    (re.compile(r"Depositi registrati, dal più recente: (\d+)\. "),
+     lambda m: f"Risultano {_quanti(int(m[1]), 'deposito', 'depositi')}. Il più recente: "),
+]
+_RITOCCHI = [
+    (re.compile(r"Di’ “continua” per proseguire\.|Puoi anche dire continua\."), "Se vuole, dica «continua» e proseguo."),
+    (re.compile(r"\bStato registrato: "), "stato "),
+    (re.compile(r"\(data in Agenda\)"), ""),
+    (re.compile(r"La prossima udienza in agenda, escluse le trattazioni scritte, è "),
+     "La prossima udienza, esclusi i procedimenti a trattazione scritta, è "),
+    (re.compile(r"^Posso consultare le pratiche e i dati a cui ha accesso, controllare agenda e posta elettronica "
+                r"certificata o cercare un articolo nell’archivio normativo\. Da dove partiamo\?"),
+     "Posso seguirla su pratiche, clienti, agenda, udienze, scadenze e PEC, leggere gli atti e gli articoli "
+     "di legge, e fare calcoli come contributo unificato, compensi e interessi, oltre a preventivi e fatture. "
+     "Da dove partiamo?"),
+    (re.compile(r"^Posso consultare lo studio in sola lettura\. Indicami una pratica, un cliente o un periodo per agenda e PEC\."),
+     "Mi chieda pure: agenda, udienze, PEC, scadenze, pratiche e clienti, ma anche calcoli, compensi, "
+     "preventivi, fatture e ricerche giuridiche."),
+    (re.compile(r"(, da [^.]+)\. Oggetto: "), r"\1: "),
+    (re.compile(r"^Giudice indicato: (?=dott\.ssa|dottoressa)"), "Il giudice è la "),
+    (re.compile(r"^Giudice indicato: "), "Il giudice è "),
+    (re.compile(r"^Fascicoli: \d+\. (.+?)\. \d+\. (.+?)\. Quale vuoi approfondire\?$"),
+     r"Ho trovato due pratiche: \1; e \2. Quale vuole approfondire?"),
+    (re.compile(r"(?:(?<=^)|(?<=\. ))Controparte registrata: "), "La controparte è "),
+    (re.compile(r"(?:(?<=^)|(?<=\. ))Giudice: (?=dott\.ssa|dottoressa)"), "Il giudice è la "),
+    (re.compile(r"(?:(?<=^)|(?<=\. ))Giudice: (?=dott\.|dottor)"), "Il giudice è il "),
+    (re.compile(r"(?:(?<=^)|(?<=\. ))Giudice: "), "Il giudice è "),
+    (re.compile(r"\bè (Comune|Tribunale|Ministero|Consiglio) "), r"è il \1 "),
+    (re.compile(r"\bè (Regione|Provincia|Agenzia|Procura|Corte) "), r"è la \1 "),
+    (re.compile(r"(?:(?<=^)|(?<=\. ))Oggetto: "), "L’oggetto è: "),
+    (re.compile(r"\bscadenza (?=(?:oggi|domani|dopodomani|lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)\b)"),
+     "che scade "),
+    (re.compile(r"^La PEC (del|della|dell’|di|dal) "), r"Il messaggio \1 "),
+    (re.compile(r"\barrivata (oggi|ieri|il|lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica|\d)"), r"arrivato \1"),
+    (re.compile(r"^Quale PEC le leggo\? (.*)$"), lambda m: "Quale vuole che le legga? " + m[1].replace("quella", "quello").replace("Quella", "Quello")),
+    (re.compile(r"\bPEC\b(?! (?:da|del|della|di) )"), "posta certificata"),
+    (re.compile(r"\s{2,}"), " "),
+]
+
+
+_CIFRE = "zero uno due tre quattro cinque sei sette otto nove".split()
+_PREPOSIZIONI = [(re.compile(r"\b(di|da) (Tribunale|TAR|Giudice|Consiglio|Garante)\b"), {"di": "del", "da": "dal"}),
+                 (re.compile(r"\b(di|da) (Corte|Procura|Cancelleria|Segreteria|Commissione|Agenzia)\b"), {"di": "della", "da": "dalla"}),
+                 (re.compile(r"\b(di|da) (Ufficio|Ordine|INPS|INAIL)\b"), {"di": "dell’", "da": "dall’"})]
+
+
+def _telefono(m: re.Match) -> str:
+    cifre = re.sub(r"\D", "", m[0])
+    return " ".join(_CIFRE[int(c)] for c in cifre)
+
+
+def _indirizzo(m: re.Match) -> str:
+    return m[0].replace("@", " chiocciola ").replace(".", " punto ").replace("-", " trattino ").replace("_", " trattino basso ")
+
+
+# Al telefono con l'avvocato si dà del Lei: forme della seconda persona che compaiono nei testi scritti.
+_LEI = [(r"\bvuoi\b", "vuole"), (r"\bpuoi\b", "può"), (r"\bPuoi\b", "Può"), (r"\bDimmi\b", "Mi dica"),
+        (r"\bdimmi\b", "mi dica"), (r"\bIndicami\b", "Mi indichi"), (r"\bindicami\b", "mi indichi"),
+        (r"\bIndica\b", "Indichi"), (r"\bScegli\b", "Scelga"), (r"\bApri\b", "Apra"), (r"\bapri\b", "apra"),
+        (r"\bRiprova\b", "Riprovi"), (r"\briprova\b", "riprovi"), (r"\bti chiedo\b", "le chiedo"),
+        (r"\bTi chiedo\b", "Le chiedo"), (r"\bti restituisco\b", "le restituisco"), (r"\bper aiutarti\b", "per aiutarla"),
+        (r"\bPer aiutarti\b", "Per aiutarla"), (r"\bassisti\b", "assiste"), (r"\bhai ricevuto\b", "ha ricevuto"),
+        (r"\bAttendi\b", "Attenda"), (r"\bscrivili\b", "li scriva"), (r"\bcompilali\b", "li compili"),
+        (r"\bti serve\b", "le serve"), (r"\bdarti\b", "darle"), (r"\bdirti\b", "dirle"), (r"\bscegli\b", "scelga"), (r"\bti servono\b", "le servono"), (r"\bvuoi\b", "vuole")]
+
+
+def scelta_parlata(testo: str) -> str:
+    """Le scelte numerate scritte («1. … (procedimento civile) 2. … (procedimento penale)») diventano una domanda breve."""
+    m = re.search(r"\s1\.\s", testo)
+    if not m:
+        return testo
+    opzioni = re.findall(r"\((?:strumento: )?([^()]{2,60})\)", testo[m.start():])
+    if not opzioni:
+        return testo
+    premessa = re.split(r"(?<=[.!?])\s+", testo[:m.start()].strip(), maxsplit=1)[0]
+    domanda = " o ".join(dict.fromkeys(opzioni[:3]))
+    return f"{premessa} Intende {domanda}?".strip() if len(opzioni) > 1 else f"{premessa} Intende {domanda}?".strip()
+
+
+def senza_ripetizioni(testo: str) -> str:
+    """Al telefono non si ripete in coda un riferimento già detto («… alle 10. RG 1234/2025, Tribunale di Bari.»)."""
+    frasi = re.split(r"(?<=[.!?])\s+", testo.strip())
+    while len(frasi) > 1 and len(frasi[-1]) < 80 and frasi[-1].rstrip(".") in " ".join(frasi[:-1]):
+        frasi.pop()
+    testo = " ".join(frasi)
+    return re.sub(r"\b([Ii])l (oggi|domani|dopodomani)\b", lambda m: m[2] if m[1] == "i" else m[2].capitalize(), testo)
+
+
+_ROMANI = {"I": "prima", "II": "seconda", "III": "terza", "IV": "quarta", "V": "quinta", "VI": "sesta", "L": "lavoro",
+           "U": "unite", "T": "tributaria"}
+_LESSICO = [
+    (r"\bSez(?:ioni)?\.?\s*Un(?:ite)?\.", "Sezioni Unite"),
+    (r"\bCass(?:azione)?\.\s*(?:civ\.|civile)", "Cassazione civile"), (r"\bCass(?:azione)?\.\s*(?:pen\.|penale)", "Cassazione penale"),
+    (r"\bCass\.", "Cassazione"), (r"\bCorte\s+[Cc]ost\.", "Corte costituzionale"), (r"\bCons\.\s*St(?:ato)?\.", "Consiglio di Stato"),
+    (r"\b[Ss]ez\.\s*(VI|IV|V|III|II|I|L|U|T)\b", lambda m: "sezione " + _ROMANI[m[1]]),
+    (r"\b[Ss]ent\.\s*(?=n\.|\d)", "sentenza "), (r"\b[Oo]rd\.\s*(?=n\.|\d)", "ordinanza "),
+    (r"\b(sentenza|ordinanza|decreto(?: ingiuntivo)?|Sezioni Unite|Cassazione(?: civile| penale)?)\s*(?:n\.\s*)?(\d{1,6})/((?:19|20)\d\d)\b",
+     r"\1 numero \2 del \3"),
+    (r"\blett\.\s*([a-z])\)", r"lettera \1"), (r"\blett\.", "lettera"),
+    (r"\b(?:ss|segg)\.", "e seguenti"), (r"\bc\.d\.", "cosiddetto"), (r"\bcfr\.", "si veda"), (r"\becc\.", "eccetera"),
+    (r"\b[Tt]\.\s?[Uu]\.", "testo unico"), (r"\bG\.?d\.?P\.?(?=\s|$|,)", "giudice di pace"), (r"\bC\.?T\.?P\b\.?", "consulente di parte"),
+    (r"\bc\.u\.", "contributo unificato"), (r"\bCPA(?= e IVA|,? IVA)", "cassa forense"),
+    (r"\b[Ss]\.?\s?[Rr]\.?\s?[Ll]\b\.?", "esse erre elle"), (r"\b[Ss]\.?\s?[Pp]\.?\s?[Aa]\b\.?", "esse pi a"),
+    (r"\bS\.?n\.?c\b\.?", "esse enne ci"), (r"\bS\.?a\.?s\b\.?", "esse a esse"),
+    (r"€\s*", "euro "), (r"(?<=\d) ?(?:GG|gg)\b\.?", " giorni"), (r"\bINAMMISSIBILE\b", "inammissibile"),
+    (r"\bIMPROCEDIBILE\b", "improcedibile"), (r"\bNULLO\b", "nullo"), (r"\bNULLA\b", "nulla"), (r"\bp\.\s?es\.", "per esempio"), (r"\bu\.s\.", "ultimo scorso"), (r"\bc\.m\.", "corrente mese"),
+    (r"\bavv\.", "avvocato"), (r"\bAvv\.", "Avvocato"), (r"\bdott\.(?!ssa)", "dottor"), (r"\bDott\.(?!ssa)", "Dottor"),
+    (r"\bproc\.\s*civ\.", "procedura civile"), (r"\bdisp\.\s*trans\.", "disposizioni transitorie"),
+    (r"\bReg\.\s*(?:UE|CE)\b", "regolamento europeo"), (r"\bGDPR\b", "regolamento europeo sulla protezione dei dati"),
+]
+
+
+# Risposte di sistema di Lex AI che al telefono vanno dette come le direbbe un collaboratore dello studio.
+_FRASI_DI_SISTEMA = [
+    (r"^Non ho trovato dati reali sufficienti", "Su questo nel gestionale non trovo dati registrati. Vuole che glielo annoti per verificarlo?"),
+    (r"^Non risultano presìdi di notifica registrati", "Per questa pratica non risultano notifiche in corso o da completare."),
+    (r"^Cabina operativa dello studio aggiornata",
+     "Su questa domanda non ho una risposta verificata da darle a voce. Le lascio scritto il quadro dello studio; "
+     "se vuole, me la riformuli citando la norma o l’istituto."),
+    (r"^Indice Normattiva non disponibile", "In questo momento l’archivio delle norme non è consultabile. Riprovo tra poco, oppure apra Lex Normativa."),
+    (r"^Il profilo attivo non consente", "Il suo profilo non è abilitato a questa consultazione: serve l’autorizzazione dell’amministratore dello studio."),
+    (r"^Indica un solo fascicolo visibile", "Non ho capito di quale pratica si tratta. Mi dica il cliente o il numero di ruolo."),
+]
+
+
+def _predeposito_parlato(risposta: str) -> str:
+    """Esito dei controlli prima del deposito (D.M. 44/2011 artt. 12 e 14) detto come lo riferirebbe un collaboratore."""
+    m = re.search(r"Blocchi: (\d+); Avvisi: (\d+)", risposta)
+    if not m:
+        return ""
+    blocchi, avvisi = int(m[1]), int(m[2])
+    profilo = "Profilo pratica non determinato" in risposta or "profilo del fascicolo richiede conferma" in risposta
+    parti = []
+    if profilo:
+        parti.append("Prima del deposito va confermato nel gestionale il profilo della pratica: senza quello non posso "
+                     "verificare l’atto, la busta e gli allegati richiesti")
+    if blocchi:
+        parti.append(f"ci sono {blocchi} controlli bloccanti da risolvere" if blocchi > 1 else "c’è un controllo bloccante da risolvere")
+    if avvisi:
+        parti.append(f"e {avvisi} avvisi da guardare" if avvisi > 1 else "e un avviso da guardare")
+    if not parti:
+        return "I controlli prima del deposito sono superati: non ci sono blocchi né avvisi. Può procedere con firma e invio."
+    if not blocchi and not avvisi:
+        parti.append("per il resto non risultano blocchi né avvisi")
+    testo = "; ".join(parti).replace("; e ", " e ")
+    return testo[:1].upper() + testo[1:] + ". Il dettaglio dei controlli glielo lascio scritto."
+
+
+def lessico_forense(testo: str) -> str:
+    testo = re.sub(r"\b(è|sono) (dott\.ssa|dottoressa) ", r"\1 la dottoressa ", testo)
+    testo = re.sub(r"\b(è) (dott\.|dottor) (?=[A-Z])", r"\1 il dottor ", testo)
+    return _lessico(testo)
+
+
+def _lessico(testo: str) -> str:
+    """Abbreviazioni del linguaggio forense dette per intero (la sintesi vocale le leggerebbe lettera per lettera)."""
+    for forma, sostituto in _LESSICO:
+        testo = re.sub(forma, sostituto, testo)
+    return testo
+
+
+def del_lei(testo: str) -> str:
+    for forma, sostituto in _LEI:
+        testo = re.sub(forma, sostituto, testo)
+    return testo
+
+
+def dettagli_parlati(testo: str) -> str:
+    """Titoli, preposizioni con gli uffici, telefoni e indirizzi email come si dicono a voce."""
+    testo = re.sub(r"(?<=\w) c\. (?=[A-ZÀ-Ú])", " contro ", testo)
+    testo = re.sub(r"\bdott\.ssa\b", "dottoressa", testo)
+    testo = re.sub(r"\b[dD]ott\.(?=\s)", "dottor", testo)
+    testo = re.sub(r"\bavv\.(?=\s)", "avvocato", testo)
+    testo = re.sub(r"\b[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}\b", _indirizzo, testo)
+    testo = re.sub(r"(?<![\d/.,])(?:\+39\s?)?(?:0\d{1,3}|3\d{2})[\s.-]?\d{3,4}[\s.-]?\d{3,4}(?![\d/]|[.,]\d)", _telefono, testo)
+    for regola, sostituti in _PREPOSIZIONI:
+        testo = regola.sub(lambda m: sostituti[m[1]] + ("" if sostituti[m[1]].endswith("’") else " ") + m[2], testo)
+    testo = re.sub(r"\s+/\s+", " o ", testo)
+    return senza_ripetizioni(del_lei(lessico_forense(re.sub(r"\s+-\s+", ", ", testo))))
+
+
+_VOCE_PEC = re.compile(r"(\d\d/\d\d/\d{4} alle \d\d:\d\d), da (.+?)\. Oggetto: (.+?)\.(?= \d\d/\d\d/\d{4} alle| Di’|$)")
+
+
+def _elenco_pec_breve(testo: str) -> str:
+    """Al telefono: il messaggio più recente per esteso, degli altri solo il mittente."""
+    voci = list(_VOCE_PEC.finditer(testo))
+    if len(voci) < 2:
+        return testo
+    altri = [f"uno da {v[2]}" for v in voci[1:]]
+    coda = " Poi " + (", ".join(altri[:-1]) + " e " + altri[-1] if len(altri) > 1 else altri[0]) + "."
+    return testo[:voci[0].end()] + coda + testo[voci[-1].end():]
+
+
+def colloquio_parlato(testo: str, rif: date | None = None) -> str:
+    """Versione parlata di una risposta del colloquio: stessi fatti, forma da telefonata."""
+    if testo.startswith("PEC "):
+        testo = _elenco_pec_breve(testo)
+    parlato = importi_parlati(date_parlate(testo, rif))
+    for regola, sostituto in _VUOTI:
+        if regola.search(parlato):
+            parlato = regola.sub(sostituto, parlato, count=1)
+            break
+    for regola, sostituto in _ELENCHI:
+        parlato = regola.sub(sostituto, parlato, count=1)
+    # Un solo impegno: «Domani ha un’udienza… Domani alle 10, …» diventa «…: alle 10, …».
+    parlato = re.sub(r"^(\w+) (ha|è arrivato) (un’|un |una )([^.]+)\. \1 (alle [^,.]+)", r"\1 \2 \3\4: \5", parlato, flags=re.IGNORECASE)
+    # Un solo elemento: «…ha una scadenza aperta. Domenica 20 dicembre, …» diventa «…aperta: domenica 20 dicembre, …».
+    parlato = re.sub(r"^([^.]* ha (?:un|una|un’)[ ’]?[^.]+)\. (?!\1)([^.]+\.)$",
+                     lambda m: f"{m[1]}: {m[2][:1].lower() + m[2][1:]}", parlato)
+    parlato = re.sub(r"^(.+?)\. Telefono: ([^.]+?)\. (?:PEC|Email): (\S+?)\.$", r"\1: il telefono è \2; l’indirizzo di posta certificata è \3.", parlato)
+    parlato = re.sub(r"^([^.:]+?)\. Telefono: ([^.]+?)\.$", r"Il telefono di \1 è \2.", parlato)
+    for regola, sostituto in _RITOCCHI:
+        parlato = regola.sub(sostituto, parlato)
+    return _maiuscole(dettagli_parlati(parlato.strip()))
+
+
+def _maiuscole(testo: str) -> str:
+    """Maiuscola a inizio frase dopo che una data è diventata «oggi» o «martedì 15 dicembre»."""
+    testo = re.sub(r"(^|[.!?]\s+)([a-zàèéìòù])", lambda m: m[1] + m[2].upper(), testo)
+    return testo
+
+
+# Risposte del motore completo di Lex AI (chat): sezioni da lasciare solo scritte.
+_SEZIONI_TECNICHE = re.compile(
+    r"^\s*(?:#+\s*)?\**\s*(?:quadro verificato|dato certo|ragionamento|qualità della risposta|fonti(?: [a-zà]+)?|"
+    r"evidenze(?: [a-zà]+)?|contesto fonte|riferimenti|citazioni|avvertenze|dettaglio tecnico|metadati|"
+    r"livello di affidabilit\w*|attendibilit\w*)\b", re.IGNORECASE | re.MULTILINE)
+_INTESTAZIONI = re.compile(r"^\s*(?:#+\s*)?\**\s*(?:sintesi operativa|in sintesi|risposta|sintesi|serve una precisazione)\s*\**\s*:?\s*$",
+                           re.IGNORECASE | re.MULTILINE)
+
+
+_OCCUPATO = re.compile(r"Hai già altre richieste a Lex in corso|Attendi che finiscano prima di inviarne")
+_SOVRACCARICO = re.compile(r"Il server è sotto carico|La richiesta è stata interrotta per non bloccare")
+_ASTENSIONE = re.compile(r"^(?:Le fonti disponibili non bastano|La richiesta richiede una verifica aggiuntiva)")
+
+
+def importi_parlati(testo: str) -> str:
+    """«€ 118,50» → «118 euro e 50 centesimi»; «€ 10.000,00» → «10.000 euro»."""
+    def euro(m: re.Match) -> str:
+        interi, cent = m[1], (m[2] or "00")
+        return f"{interi} euro" + ("" if cent == "00" else f" e {int(cent)} centesimi")
+
+    testo = re.sub(r"€\s?(\d{1,3}(?:\.\d{3})*|\d+)(?:,(\d{2}))?", euro, testo)
+    testo = re.sub(r"\beuro\s?(\d{1,3}(?:\.\d{3})*|\d+)(?:,(\d{2}))?", euro, testo)
+    return re.sub(r"(\d{1,3}(?:\.\d{3})*|\d+),(\d{2}) euro", lambda m: euro(m), testo)
+
+
+def testo_pulito(risposta: str) -> str:
+    """Risposta di Lex AI senza markdown, per il riquadro scritto del colloquio."""
+    testo = re.sub(r"```.*?```", " ", risposta, flags=re.DOTALL)
+    testo = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", testo)
+    testo = re.sub(r"\*\*|__|`", "", testo)
+    testo = re.sub(r"^\s*#+\s*", "", testo, flags=re.MULTILINE)
+    testo = re.sub(r"^\s*[-*•]\s+", "", testo, flags=re.MULTILINE)
+    return re.sub(r"[ \t]+", " ", testo).strip()
+
+
+_SEZIONE = re.compile(r"^\s*\*\*([^*\n]{3,60})\*\*[^\n]*$", re.MULTILINE)
+
+
+def _sezioni(risposta: str) -> dict[str, str]:
+    """Sezioni della risposta di Lex AI con lo schema dell'avvocato (lex/harness/composizione.py)."""
+    titoli = list(_SEZIONE.finditer(risposta))
+    return {t[1].strip().lower(): risposta[t.end(): (titoli[i + 1].start() if i + 1 < len(titoli) else len(risposta))].strip()
+            for i, t in enumerate(titoli)}
+
+
+def _sezione_per_la_domanda(risposta: str, domanda: str) -> str:
+    """La sezione che risponde alla domanda: Termini per «entro quando», Cosa fare per «cosa devo fare», poi Conclusione."""
+    sezioni = _sezioni(risposta)
+    if not sezioni:
+        return ""
+    d = domanda.lower()
+    ordine = (["termini"] if re.search(r"entro quan|termin|quando (?:si|devo|scade)|scadenz|quanto tempo", d) else []) + \
+             (["cosa fare"] if re.search(r"cosa (?:devo|dovrei|posso) fare|come (?:procedo|faccio|mi muovo)|"
+                                          r"cosa (?:mi )?consigli|prepar", d) else []) + ["conclusione", "cosa fare", "termini"]
+    for nome in ordine:
+        if sezioni.get(nome):
+            righe = [re.sub(r"^\s*(?:[-*•]|\d+\.)\s*", "", r) for r in sezioni[nome].splitlines() if r.strip()]
+            return " ".join(r if r.rstrip().endswith((".", "!", "?")) else r.rstrip() + "." for r in righe)
+    return ""
+
+
+def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, domanda: str = "") -> str:
+    """Parte discorsiva di una risposta di Lex AI, breve e con le date dette a voce."""
+    if controlli := _predeposito_parlato(risposta):
+        return controlli
+    mirata = _sezione_per_la_domanda(risposta, domanda)
+    testo = mirata or risposta
+    sezione = _SEZIONI_TECNICHE.search(testo)
+    tecnica = bool(sezione)
+    if sezione:
+        testo = testo[:sezione.start()]
+    testo = _INTESTAZIONI.sub("", testo)
+    testo = _SEZIONE.sub("", testo)
+    # Note di metodo e di provenienza: restano scritte, al telefono non si dicono.
+    testo = re.sub(r"(?m)^\s*_?Fonte(?: ufficiale)?:.*$", "", testo)
+    testo = re.sub(r"(?m)^\s*>\s*", "", testo)
+    testo = re.sub(r"(?m)^\s*-?\s*Domanda sul fascicolo aperto:[^\n]*?\.\s*$", "", testo)
+    testo = re.sub(r"(?<![*\w])[*_]([^*_\n]{2,60})[*_](?![*\w])", r"\1:", testo)
+    testo = testo_pulito(testo)
+    testo = re.sub(r"https?://\S+", "", testo)
+    testo = re.sub(r"\s*\n+\s*", " ", testo).strip()
+    if not testo:
+        testo = testo_pulito(risposta).split("\n", 1)[0]
+    if _OCCUPATO.search(risposta):
+        return "Sto ancora finendo la ricerca di prima. Mi dia un attimo e me lo richieda."
+    if _SOVRACCARICO.search(risposta):
+        return "In questo momento la ricerca è lenta e l’ho interrotta. Me lo richiede tra un minuto?"
+    if _ASTENSIONE.search(testo):
+        return ("Su questo non ho fonti abbastanza sicure per risponderle a voce. "
+                "Le ho lasciato scritto che cosa manca.")
+    testo = importi_parlati(scelta_parlata(testo))
+    if re.search(r"\bIntende [^?]+\?$", testo):
+        return _maiuscole(dettagli_parlati(testo))
+    frasi = [f for f in re.split(r"(?<![A-Z]\.)(?<=[.!?])\s+(?=[A-ZÀÈÉÌÒÙ«\"(])", testo) if f]
+    parlato, troncato = "", False
+    for frase in frasi:
+        frase = frase.strip()
+        if not frase:
+            continue
+        if parlato and len(parlato) + len(frase) > massimo:
+            troncato = True
+            break
+        parlato = f"{parlato} {frase}".strip()
+    parlato = re.sub(r"\s*\((?:[^)]*(?:IUSENTRA|tabelle|catalogo|fonte interna)[^)]*|\s*/[^)]*)\)", "", parlato)
+    parlato = re.sub(r"\s/[a-z0-9_-]+(?:/[a-z0-9_?=&-]*)*", "", parlato)
+    parlato = re.sub(r"\.\s*(\((?:art|artt)\.[^)]*\))\.", r" \1.", parlato)
+    parlato = re.sub(r"\.{2,}", ".", parlato)
+    parlato = _maiuscole(dettagli_parlati(date_parlate(parlato, rif)))
+    for scritto, detto in _FRASI_DI_SISTEMA:
+        if re.search(scritto, parlato):
+            return detto
+    if m := re.match(r"Fonti operative pertinenti trovate: (\d+)\.?$", parlato):
+        return f"Ho trovato {m[1]} fonti pertinenti: le ho messe per iscritto qui sotto, con i punti principali."
+    if troncato or tecnica or mirata:
+        parlato += " Il dettaglio completo glielo lascio scritto qui sotto."
+    return parlato

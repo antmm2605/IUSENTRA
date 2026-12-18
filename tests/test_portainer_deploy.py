@@ -231,3 +231,99 @@ def test_impostazioni_recupero_notturno_arrivano_al_git_stack(name, value):
     )}
     assert values[name] == "'" + value + "'"
     assert "UNRELATED_PRIVATE_VALUE" not in values
+
+
+def test_unprivileged_web_is_opt_in_for_app_only(monkeypatch):
+    compose = (Path(__file__).parents[1] / deploy.COMPOSE).read_text()
+    assert compose.count("IUSENTRA_WEB_UID_GID") == 1
+    assert 'user: "${IUSENTRA_WEB_UID_GID:-0:0}"' in (
+        compose.split("\n  app:", 1)[1].split("\n  scheduler-worker:", 1)[0])
+    assert deploy.expected_web_user({}) == "0:0"
+    env = {"IUSENTRA_WEB_UID_GID": "100:101"}
+    values = {row["name"]: row["value"] for row in deploy.stack_environment(
+        compose, env, Path("/repo"), "a" * 40)}
+    assert values["IUSENTRA_WEB_UID_GID"] == "'100:101'"
+    with pytest.raises(RuntimeError, match="non supportata"):
+        deploy.stack_environment(compose, {"IUSENTRA_WEB_UID_GID": "0:101"}, Path("/repo"), "a" * 40)
+
+
+@pytest.mark.parametrize(("web_config", "ids", "accepted"), [
+    ("0:0", ("100", "101"), False),
+    ("100:101", ("100", "0"), False),
+    ("100:101", ("100", "101"), True),
+])
+def test_unprivileged_web_readiness_requires_effective_identity(monkeypatch, web_config, ids, accepted):
+    monkeypatch.setenv("IUSENTRA_WEB_UID_GID", "100:101")
+
+    def docker(args, text):
+        if args[1] == "ps":
+            return args[-1].split("=")[-1]
+        if args[1] == "exec":
+            assert args[2:4] == ["app", "id"]
+            return ids[0] if args[-1] == "-u" else ids[1]
+        service = args[-1]
+        return json.dumps([{"Name": "/iusentra-app", "Image": "sha",
+                            "Config": {"User": web_config if service == "app" else "0:0"},
+                            "State": {"Health": {"Status": "healthy"}}}])
+
+    monkeypatch.setattr(deploy.subprocess, "check_output", docker)
+    if accepted:
+        assert deploy.verify_release_containers({"Id": "sha"})
+    else:
+        with pytest.raises(RuntimeError, match="identità|utente applicativo"):
+            deploy.verify_release_containers({"Id": "sha"})
+
+def test_lex_pilot_flags_only_reach_native_web_service():
+    compose = (Path(__file__).parents[1] / deploy.COMPOSE).read_text()
+    prefix, services = compose.split("\n  app:\n", 1)
+    app, suffix = services.split("\n  scheduler-worker:\n", 1)
+    for name in ("IUSENTRA_LEX_PRIVATE_DEMO", "IUSENTRA_LEX_PRIVATE_DEMO_TRANSPORT"):
+        assert name + ":" in app
+        assert name not in prefix + suffix
+    assert 'IUSENTRA_LEX_PRIVATE_DEMO: "${IUSENTRA_WEB_LEX_PRIVATE_DEMO:-0}"' in app
+    assert "IUSENTRA_LEX_PRIVATE_DEMO_GRANT" not in compose
+
+    def values(env):
+        return {p["name"]: p["value"] for p in deploy.stack_environment(compose, env, Path("/repo"), "a" * 40)}
+
+    assert "IUSENTRA_WEB_LEX_PRIVATE_DEMO" not in values({})
+    active = {
+        "IUSENTRA_WEB_UID_GID": "100:101", "IUSENTRA_WEB_LEX_PRIVATE_DEMO": "1",
+        "IUSENTRA_WEB_LEX_PRIVATE_DEMO_TRANSPORT": "portainer-bind",
+        "IUSENTRA_LEX_PRIVATE_DEMO_GRANT": "external-value-not-forwarded",
+    }
+    assert values(active)["IUSENTRA_WEB_LEX_PRIVATE_DEMO"] == "'1'"
+    assert "IUSENTRA_LEX_PRIVATE_DEMO_GRANT" not in values(active)
+    with pytest.raises(ValueError, match="senza privilegi"):
+        values(dict(active, IUSENTRA_WEB_UID_GID="0:0"))
+    for override in (dict(IUSENTRA_WEB_LEX_PRIVATE_DEMO="yes"),
+                     dict(IUSENTRA_WEB_LEX_PRIVATE_DEMO_TRANSPORT="overlay")):
+        with pytest.raises(ValueError, match="non valida"):
+            values(active | override)
+
+
+def test_web_normattiva_paths_do_not_replace_worker_catalogue():
+    compose = (Path(__file__).parents[1] / "deploy/hetzner/docker-compose.hetzner.yml").read_text()
+    web, worker = compose.split("  app:\n", 1)[1].split("  scheduler-worker:\n", 1)
+    assert "IUSENTRA_WEB_NORMATTIVA_DB" in web
+    assert "IUSENTRA_WEB_NORMATTIVA_VETTORI_DIR" in web
+    assert "IUSENTRA_WEB_NORMATTIVA_DB" not in worker
+    assert "IUSENTRA_WEB_NORMATTIVA_VETTORI_DIR" not in worker
+    generation = "/data/normativa/.lex-read-catalogue/gen-" + "c"*20
+    env = {"IUSENTRA_WEB_UID_GID": "100:101",
+           "IUSENTRA_WEB_NORMATTIVA_DB": generation + "/normattiva.sqlite",
+           "IUSENTRA_WEB_NORMATTIVA_VETTORI_DIR": generation + "/vettori_normattiva",
+           "PCT_CODICI_LEGGI_DB": "/data/normativa/biblioteca/codici_leggi.sqlite",
+           "PCT_NORMATTIVA_DB": "/data/normativa/normattiva.sqlite"}
+    values = {x["name"]: x["value"] for x in deploy.stack_environment(compose, env, Path("/repo"), "a"*40)}
+    assert values["IUSENTRA_WEB_NORMATTIVA_DB"] == "'" + generation + "/normattiva.sqlite'"
+    assert values["PCT_NORMATTIVA_DB"] == "'/data/normativa/normattiva.sqlite'"
+    for key, bad in [
+        ("IUSENTRA_WEB_UID_GID", "0:0"),
+        ("IUSENTRA_WEB_NORMATTIVA_DB", "/data/private/normattiva.sqlite"),
+        ("IUSENTRA_WEB_NORMATTIVA_VETTORI_DIR", "/data/normativa/.lex-read-catalogue/gen-"+"e"*20+"/vettori_normattiva"),
+        ("PCT_CODICI_LEGGI_DB", ""),
+        ("PCT_CODICI_LEGGI_DB", "/data/normativa/../codici_leggi.sqlite"),
+    ]:
+        with pytest.raises(ValueError):
+            deploy.stack_environment(compose, {**env, key: bad}, Path("/repo"), "a"*40)

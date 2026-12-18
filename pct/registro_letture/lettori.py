@@ -24,6 +24,18 @@ LETTORE_PERCORSO_CONCLUSO = "percorso_concluso"
 # dell'archivio; nessuno scriveva più il lettore dal 16/09) e «Sentenza e preparazione archivio» (lo stesso
 # lavoro lo fa «Sentenza e definizione», sentenza_proposte_runtime; nessuno lo scriveva dall'08/10).
 LETTORI: dict[str, dict[str, Any]] = {
+    "ocr_forense": {
+        "etichetta": "OCR delle acquisizioni forensi",
+        "descrizione": "Testo e prove tecniche della singola acquisizione, conservati per impronta",
+        "livello": "oggetto", "tipi": ("documento",), "su_richiesta": True,
+        "ambito": "acquisizioni_forensi",
+    },
+    "analisi_forense": {
+        "etichetta": "Analisi delle acquisizioni forensi",
+        "descrizione": "Classificazione e proposte dai testi salvati, senza riaprire gli originali",
+        "livello": "oggetto", "tipi": ("documento",), "su_richiesta": True,
+        "ambito": "acquisizioni_forensi",
+    },
     LETTORE_PERCORSO_CONCLUSO: {
         "etichetta": "Esperienza dei fascicoli conclusi",
         "descrizione": "Fasi documentate e conclusioni giuridiche con le prove del fascicolo",
@@ -104,7 +116,7 @@ LETTORI: dict[str, dict[str, Any]] = {
         "etichetta": "Ricevute PEC delle notifiche",
         "descrizione": "Firma del gestore, dati di certificazione e relata delle notifiche PEC importate, per il registro delle notifiche",
         "livello": "fascicolo",
-        "tipi": ("documento",),
+        "tipi": ("documento", "pec"),
         "su_richiesta": True,
     },
     "motore_pec": {
@@ -176,6 +188,8 @@ def _versione_presidio_economico() -> str:
 
 
 _VERSIONI: dict[str, Callable[[], str]] = {
+    "ocr_forense": lambda: "ocr-forense.v1",
+    "analisi_forense": lambda: "analisi-forense.v1",
     LETTORE_PERCORSO_CONCLUSO: lambda: __import__("pct.ragionamento", fromlist=["VERSIONE"]).VERSIONE,
     "proposta_definizione": lambda: __import__("pct.fascicolo_sentenza_archiviazione", fromlist=["VERSIONE_PROPOSTA"]).VERSIONE_PROPOSTA,
     "ocr": _versione_ocr,
@@ -244,12 +258,26 @@ def tipi_lettore(lettore: str) -> tuple[str, ...]:
     return tuple(voce.get("tipi") or ()) if voce else ()
 
 
+
+def applicabile_lettore(lettore: str, origine: str) -> bool:
+    """Confine del proprietario; i tipi dichiarati dal lettore restano separati.
+
+    Le acquisizioni forensi sono oggetti del medesimo registro, ma non
+    fascicoli ordinari da indicizzare o consegnare ai presìdi del fascicolo.
+    La provenienza è registrata dal produttore nativo, mai dedotta dal nome.
+    """
+    voce = LETTORI.get(lettore)
+    if voce is None:
+        return False
+    ambito_fonte = "acquisizioni_forensi" if str(origine or "") == "legal_document_ingestion" else "fascicolo"
+    return str(voce.get("ambito") or "fascicolo") == ambito_fonte
+
 def etichetta_lettore(lettore: str) -> str:
     voce = LETTORI.get(str(lettore or ""))
     return voce["etichetta"] if voce else str(lettore or "")
 
 
 __all__ = [
-    "LETTORI", "etichetta_lettore", "livello_lettore", "su_richiesta_lettore", "tipi_lettore",
+    "LETTORI", "applicabile_lettore", "etichetta_lettore", "livello_lettore", "su_richiesta_lettore", "tipi_lettore",
     "versione_compatibile_lettore", "versione_lettore", "versioni_compatibili_lettore",
 ]

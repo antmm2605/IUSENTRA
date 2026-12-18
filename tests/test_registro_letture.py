@@ -272,3 +272,17 @@ def test_economic_reader_versions_preserve_released_history_without_mass_rereadi
         assert accepted in versioni_compatibili_lettore(reader)
         unreleased = current.replace(VERSIONE_ESTRAZIONE_IMPORTI, "2026.10.12.importi.v8+nature-distinte-discordanze")
         assert unreleased not in versioni_compatibili_lettore(reader)
+
+
+def test_payload_cache_expired_keys_are_reclaimed_on_publish_only_in_the_same_case(tmp_path):
+    registro = _registro(tmp_path)
+    registro.payload_cache_set(T, "F1", "old-version", '{"old":true}', expires_at="2000-01-01T00:00:00Z")
+    registro.payload_cache_set(T, "F1", "still-valid", '{"valid":true}', expires_at="2099-01-01T00:00:00Z")
+    registro.payload_cache_set(T, "F2", "old-version", '{}', expires_at="2000-01-01T00:00:00Z")
+    registro.payload_cache_set("other-tenant", "F1", "old-version", '{}', expires_at="2000-01-01T00:00:00Z")
+    registro.payload_cache_set(T, "F1", "new-version", '{"new":true}', expires_at="2099-01-01T00:00:00Z")
+    rows = registro._seleziona("letture_payload_cache", "tenant_id = ? AND fascicolo_id = ?", (T, "F1"))
+    assert {row["cache_key"] for row in rows} == {"still-valid", "new-version"}
+    assert registro.payload_cache_get(T, "F1", "still-valid") == '{"valid":true}'
+    for tenant, case in ((T, "F2"), ("other-tenant", "F1")):
+        assert len(registro._seleziona("letture_payload_cache", "tenant_id = ? AND fascicolo_id = ?", (tenant, case))) == 1

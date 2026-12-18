@@ -6562,12 +6562,11 @@ def test_lex_salva_conferimento_nativo_esatto_e_riusa_il_risultato(tmp_path):
         assert "già registrata" in lex(firma)["answer"]
 
 
-def test_lex_presa_visione_discordanze_conserva_revisione_studio_e_fonte(tmp_path, monkeypatch):
+def test_lex_presa_visione_discordanze_conserva_revisione_studio_e_fonte(tmp_path):
     from pct.discordanze_letture_repository import RegistroDiscordanze
     from pct.fascicoli import GestioneFascicoli, TipoFascicolo
     from pct.registro_letture import RegistroLetture
     from pct.tenant import GestioneTenant
-    from web.services import controllo_studio_letture, discordanze_letture_runtime
 
     app, studio, admin = _seed_studio_con_moscato(tmp_path, multi_tenant=True)
     percorsi = GestioneTenant(app.config["TENANTS_REGISTRY"]).percorsi_dati(studio.slug, reconcile_aliases=False)
@@ -6575,10 +6574,8 @@ def test_lex_presa_visione_discordanze_conserva_revisione_studio_e_fonte(tmp_pat
                                  studio_db=StudioDB.get(percorsi["STUDIO_DB"]))
     pratica = fascicoli.nuovo("Pratica con discordanza", TipoFascicolo.CIVILE)
     altra = fascicoli.nuovo("Pratica estranea alla discordanza", TipoFascicolo.CIVILE)
-    registro = RegistroLetture(tmp_path / "letture-collaudo.sqlite")
+    registro = RegistroLetture(percorsi["REGISTRO_LETTURE_DB"])
     repo = RegistroDiscordanze(registro)
-    monkeypatch.setattr(controllo_studio_letture, "registro_corrente", lambda: registro)
-    monkeypatch.setattr(discordanze_letture_runtime, "registro_corrente", lambda: registro)
     url = f"/fascicoli/{pratica.id}/documenti/originale/visualizza"
     estraneo = f"/fascicoli/{altra.id}/documenti/originale/visualizza"
     voce = {

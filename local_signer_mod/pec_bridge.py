@@ -1,13 +1,15 @@
 from __future__ import annotations
 
 import base64
+import hashlib
 import mimetypes
 import re
 import smtplib
 import socket
 import ssl
+from datetime import datetime, timezone
 from email.message import EmailMessage
-from email.utils import formatdate, make_msgid
+from email.utils import formatdate, getaddresses, make_msgid
 from typing import Any
 
 
@@ -349,6 +351,61 @@ def _build_message(payload: dict[str, Any], config: dict[str, Any]) -> tuple[Ema
     return msg, [*to_recipients, *cc_recipients, *bcc_recipients]
 
 
+_EVIDENCE_SHA256 = re.compile(r"^[0-9a-f]{64}$")
+
+
+def _evidence_address(value):
+    raw = str(value or "").strip()
+    parsed = getaddresses([raw])
+    if len(parsed) != 1 or "\r" in raw or "\n" in raw:
+        raise ValueError("Indirizzo del piano PEC non valido.")
+    address = parsed[0][1]
+    if address.count("@") != 1 or any(c.isspace() for c in address):
+        raise ValueError("Indirizzo del piano PEC non valido.")
+    return address.casefold()
+
+
+def _prepare_send_evidence(payload, message, recipients, sender):
+    """Valida prima di SMTP e misura i byte effettivi delle parti MIME."""
+    plan = payload.get("iusentraPlan")
+    if plan is None:
+        return None
+    if not isinstance(plan, dict):
+        raise ValueError("Piano immutabile PEC non valido.")
+    fields = {key: str(plan.get(key) or "").strip()
+              for key in ("id", "sha256", "localMessageId", "notificationId")}
+    if not all(fields.values()) or not _EVIDENCE_SHA256.fullmatch(fields["sha256"]):
+        raise ValueError("Riferimenti del piano immutabile PEC mancanti.")
+    attachments = []
+    for part in message.iter_attachments():
+        content = part.get_payload(decode=True)
+        if not isinstance(content, bytes) or not part.get_filename():
+            raise ValueError("Byte MIME dell'allegato non disponibili.")
+        attachments.append({"filename": part.get_filename(),
+                            "sha256": hashlib.sha256(content).hexdigest(),
+                            "sizeBytes": len(content), "mimeType": part.get_content_type()})
+    if not attachments:
+        raise ValueError("Il piano immutabile PEC richiede gli allegati preparati.")
+    addresses = [_evidence_address(address)
+                 for _, address in getaddresses([", ".join(recipients)])]
+    if len(addresses) != len(set(addresses)):
+        raise ValueError("Destinatari duplicati nel piano immutabile PEC.")
+    return {"schemaVersion": 1, "messageId": str(message["Message-ID"]).strip(),
+            "planId": fields["id"], "planSha256": fields["sha256"],
+            "localMessageId": fields["localMessageId"], "notificationId": fields["notificationId"],
+            "senderPec": _evidence_address(sender), "recipientPecs": addresses, "attachments": attachments,
+            "timestampSource": "local_signer_smtp_ack"}
+
+
+def _smtp_observation(prepared, accepted):
+    observed = datetime.now(timezone.utc).isoformat()
+    if prepared is None or not accepted:
+        return {"sent_at": observed} if accepted else {}
+    return {"sent_at": observed,
+            "send_evidence": {**prepared, "recipientPecs": [_evidence_address(a) for a in accepted],
+                              "observedAt": observed}}
+
+
 def send_pec_local(
     payload: dict[str, Any],
     *,
@@ -361,6 +418,11 @@ def send_pec_local(
     try:
         config = _payload_config(payload)
         message, recipients = _build_message(payload, config)
+        prepared_evidence = _prepare_send_evidence(payload, message, recipients, config["sender"])
+        sender = config["sender"]
+        if prepared_evidence is not None:
+            recipients = prepared_evidence["recipientPecs"]
+            sender = prepared_evidence["senderPec"]
         client = _connect_and_login(
             config,
             smtp_factory=smtp_factory,
@@ -368,23 +430,36 @@ def send_pec_local(
         )
         _set_smtp_send_timeout(client, config)
         submission_started = True
-        refused = client.send_message(message, from_addr=config["sender"], to_addrs=recipients)
-        if payload.get('ordinary_email') is True and refused:
-            return {'ok': False, 'inviato': False, 'canale': 'locale', 'submission_started': True,
-                    'messaggio': 'Il provider ha rifiutato alcuni destinatari. L’invio può essere parziale: verifica la casella prima di riprovare.'}
+        refused = client.send_message(message, from_addr=sender, to_addrs=recipients)
+        refused_addresses = {str(address).strip().casefold() for address in (refused or {})}
+        accepted = [address for address in recipients if address.strip().casefold() not in refused_addresses]
+        observation = _smtp_observation(prepared_evidence, accepted)
+        if refused:
+            return {
+                "ok": False, "inviato": False, "canale": "locale", "submission_started": True,
+                "partial": bool(accepted), "message_id": message["Message-ID"],
+                "destinatari": accepted,
+                "refused_destinatari": [address for address in recipients
+                                       if address.strip().casefold() in refused_addresses],
+                **observation,
+                "messaggio": "Il provider ha rifiutato alcuni destinatari. Non ripetere "
+                             "automaticamente l'invio: acquisire gli invii accettati e verificare le ricevute.",
+            }
         return {
             "ok": True,
             "inviato": True,
+            "submission_started": True,
             "canale": "locale",
             "message_id": message["Message-ID"],
             "destinatari": recipients,
+            **observation,
             "messaggio": "PEC inviata dal PC locale tramite Local Signer.",
         }
     except Exception as exc:
         return {
             "ok": False,
             "inviato": False,
-            **({"submission_started": submission_started} if payload.get("ordinary_email") is True else {}),
+            "submission_started": submission_started,
             "canale": "locale",
             "messaggio": _human_error(
                 exc,

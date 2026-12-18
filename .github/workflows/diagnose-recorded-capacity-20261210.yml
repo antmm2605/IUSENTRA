@@ -1,0 +1,71 @@
+name: Leggi inventario capacita gia acquisito
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/diagnose-recorded-capacity-20261210.yml
+
+permissions:
+  actions: read
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+
+jobs:
+  diagnose:
+    name: Confronta ricevute storiche senza accesso al server
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: 48445928766
+          artifact-ids: 16354201817
+          path: .recorded-capacity
+      - name: Mostra solo inventario tecnico e impronte registrate
+        run: |
+          python3 -I -B - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path(".recorded-capacity").resolve()
+          matches = list(root.rglob("server-capacity.json"))
+          if len(matches) != 1:
+              raise SystemExit("Numero inatteso di ricevute capacita")
+          path = matches[0]
+          if path.is_symlink() or not path.resolve().is_relative_to(root) or path.stat().st_size > 4 * 1024**2:
+              raise SystemExit("Ricevuta capacita fuori perimetro")
+          report = json.loads(path.read_text(encoding="utf-8"))
+          workflow = report.get("workflow", {})
+          if (report.get("schema_version") != 1
+                  or report.get("mode") != "read_only_capacity_inventory"
+                  or report.get("database_content_hashes_recomputed") is not False
+                  or workflow.get("sha") != "3cf55a8070943272626689ac307ef928142fb8c0"
+                  or str(workflow.get("run_id")) != "48445928766"
+                  or str(workflow.get("attempt")) != "1"):
+              raise SystemExit("Provenienza della ricevuta capacita discordante")
+          fields = ("schema_version", "mode", "ok", "started_at", "finished_at",
+                    "elapsed_seconds", "atomic_snapshot", "errors", "workflow",
+                    "filesystem_root", "filesystem_types", "block_device_inventory",
+                    "ext4_block_inventory", "docker", "docker_image_usage_detail",
+                    "selected_technical_trees", "intelligence_usage", "directory_usage")
+          selected = {key: report[key] for key in fields if key in report}
+          inventory_fields = ("complete", "totals", "categories", "manifests", "snapshots",
+                              "backup_files", "symlinks_skipped", "special_files_skipped",
+                              "other_devices_skipped", "oversize_manifests",
+                              "unrecognized_manifests", "hardlinked_files")
+          for name in ("backups_structured", "backups_migration"):
+              inventory = report.get(name, {})
+              selected[name] = {key: inventory[key] for key in inventory_fields if key in inventory}
+          selected["historical_report_only"] = True
+          selected["current_server_state_checked"] = False
+          selected["backup_content_validated"] = False
+          output = json.dumps(selected, ensure_ascii=True, sort_keys=True)
+          if len(output.encode("utf-8")) > 512 * 1024:
+              raise SystemExit("Inventario oltre il budget di visualizzazione")
+          print("CAPACITY_RECORDED " + output)
+          print("Ricevuta storica: nessun accesso al server o verifica dei byte delle copie.")
+          PY

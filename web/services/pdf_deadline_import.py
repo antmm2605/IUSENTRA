@@ -11,7 +11,7 @@ from datetime import date, datetime
 from io import BytesIO
 from pathlib import Path
 from time import monotonic
-from typing import Any, Iterable
+from typing import Any, Callable, Iterable
 
 from pct.document_intelligence.extraction import extract_text_from_document
 from pct.scadenziario import TipoTermine
@@ -245,7 +245,7 @@ def _document_path(gestione_fascicoli: Any, fascicolo: Any, documento: Any) -> P
         return base / str(getattr(documento, "percorso", "") or "")
 
 
-def _is_pdf_document(documento: Any, path: Path) -> bool:
+def _is_pdf_document(documento: Any, path: Path, *, require_available: bool = True) -> bool:
     name = " ".join(
         str(value or "").lower()
         for value in (
@@ -256,7 +256,7 @@ def _is_pdf_document(documento: Any, path: Path) -> bool:
             path.name,
         )
     )
-    return ".pdf" in name and path.exists() and path.is_file()
+    return ".pdf" in name and (not require_available or (path.exists() and path.is_file()))
 
 
 def _candidates_from_document(
@@ -266,27 +266,39 @@ def _candidates_from_document(
     path: Path,
     existing_markers: dict[str, str],
     existing_semantic: dict[str, str],
+    content_bytes: bytes | None = None,
+    strict: bool = False,
+    check_active: Callable[[], None] | None = None,
 ) -> list[PdfDeadlineCandidate]:
-    try:
-        if path.stat().st_size > MAX_PREVIEW_PDF_BYTES:
+    if content_bytes is None:
+        try:
+            if path.stat().st_size > MAX_PREVIEW_PDF_BYTES:
+                return []
+        except OSError:
             return []
-    except OSError:
-        return []
-    try:
-        # I documenti possono essere cifrati su disco (PCT_DOC_KEY): senza
-        # decifrarli la scansione non troverebbe mai testo.
-        from pct.document_crypto import decrypt_doc
+        try:
+            # I documenti possono essere cifrati su disco (PCT_DOC_KEY): senza
+            # decifrarli la scansione non troverebbe mai testo.
+            from pct.document_crypto import decrypt_doc
 
-        content = decrypt_doc(path.read_bytes())
-    except Exception:
-        return []
+            content = decrypt_doc(path.read_bytes())
+        except Exception:
+            return []
+    else:
+        # Il worker ha già prenotato e verificato questi byte: nessuna seconda apertura.
+        content = content_bytes
     filename = str(getattr(documento, "nome", "") or path.name)
-    pages, extraction_warnings = _quick_pdf_text_pages(content, filename)
+    if strict:
+        pages, extraction_warnings = _complete_pdf_text_pages(content, filename, check_active=check_active)
+    else:
+        pages, extraction_warnings = _quick_pdf_text_pages(content, filename)
     if not pages:
         return []
     page_links = _extract_pdf_links_by_page(content)
     rows: list[PdfDeadlineCandidate] = []
     for page_number, text in pages:
+        if check_active:
+            check_active()
         links = _unique([*page_links.get(page_number, []), *URL_RE.findall(text)])
         rg_label = _extract_rg_label(text) or _fascicolo_rg_label(fascicolo)
         for match, due_date in _date_matches(text):
@@ -344,6 +356,94 @@ def _candidates_from_document(
                 )
             )
     return _deduplicate_candidates(rows)
+
+
+def _complete_pdf_text_pages(
+    content: bytes, filename: str, *, check_active: Callable[[], None] | None = None,
+) -> tuple[list[tuple[int, str]], list[str]]:
+    """Lettura del worker: tutte le pagine e nessun successo per testo illeggibile.
+
+    Il testo nativo resta acquisito; soltanto le pagine che richiedono OCR
+    passano al motore esistente, una per volta. Il limite OCR per chiamata non
+    può così lasciare indietro pagine del documento né simulare un successo.
+    """
+    import pdfplumber  # type: ignore
+    import pypdfium2 as pdfium  # type: ignore
+    from pypdf import PdfReader, PdfWriter
+    from pct.document_intelligence.extraction import _extract_scanned_pdf_with_ocr, _unwrap_p7m_payload
+    from pct.document_intelligence.pdf_inspector_engine import _safe_page_scale
+
+    if not content.lstrip().startswith(b"%PDF") and (filename.lower().endswith(".p7m") or content.startswith(b"\x30")):
+        content, filename, _warnings = _unwrap_p7m_payload(content, filename)
+    reader = PdfReader(BytesIO(content))
+    expected = len(reader.pages)
+    if not expected:
+        raise ValueError("Il PDF non contiene pagine leggibili.")
+    document = rendered = None
+    try:
+        document = pdfplumber.open(BytesIO(content))
+        sources = document.pages
+    except Exception:
+        if document is not None:
+            document.close()
+        document, sources = None, [None] * expected
+    if len(sources) != expected:
+        if document is not None:
+            document.close()
+        raise ValueError("Numero di pagine PDF discordante tra i lettori.")
+
+    def bianca(index):
+        nonlocal rendered
+        if rendered is None:
+            rendered = pdfium.PdfDocument(content)
+        page = rendered[index]
+        bitmap = image = None
+        try:
+            bitmap = page.render(scale=_safe_page_scale(page.get_width(), page.get_height(), 1), draw_annots=True)
+            image = bitmap.to_pil().convert("L")
+            return image.getextrema() == (255, 255)
+        finally:
+            for resource in (image, bitmap, page):
+                if resource is not None:
+                    resource.close()
+
+    pages, warnings = [], []
+    try:
+        for index, page in enumerate(sources):
+            if check_active:
+                check_active()
+            try:
+                text = (page.extract_text() or "") if page is not None else ""
+                images = bool(page.images) if page is not None else True
+            except Exception:
+                text, images = "", True
+            if images or not text.strip():
+                if bianca(index):
+                    text = ""
+                else:
+                    writer, stream = PdfWriter(), BytesIO()
+                    writer.add_page(reader.pages[index])
+                    writer.write(stream)
+                    writer.close()
+                    result = _extract_scanned_pdf_with_ocr(
+                        stream.getvalue(), base_warnings=[], base_engine="scadenze-pdf",
+                    )
+                    if check_active:
+                        check_active()
+                    if (result is None or not result.ok or result.error_code
+                            or len(result.pages) != 1 or int(result.pages[0].page_number) != 1
+                            or not str(result.pages[0].text or "").strip()):
+                        raise ValueError(f"Pagina {index + 1} non leggibile: OCR non completato.")
+                    text = str(result.pages[0].text)
+                    warnings.extend(f"Pagina {index + 1}: {warning}" for warning in result.warnings[:2])
+            pages.append((index + 1, text))
+    finally:
+        for resource in (document, rendered):
+            if resource is not None:
+                resource.close()
+    if [number for number, _text in pages] != list(range(1, expected + 1)):
+        raise ValueError("Lettura delle pagine PDF incompleta.")
+    return pages, warnings
 
 
 def _quick_pdf_text_pages(content: bytes, filename: str) -> tuple[list[tuple[int, str]], list[str]]:

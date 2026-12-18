@@ -38,26 +38,32 @@ def indicizza_testi_archivio(fascicolo: Any, repository: Any, rag: Any, registro
     report = {"fascicolo_id": fid, "file_reads": 0, "indexed": 0, "waiting_for_text": 0, "chunks": 0}
     if not pending:
         return report
+    from web.services.rag_archivio_controller import pubblicazione_testo
+
     for obj in pending:
-        record = ready.get(obj.sha256)
-        extracted = repository.get_extracted_text(tenant, fid, record.id, record.current_version_id) if record else None
-        outcome = index_sql_text(rag, tenant=tenant, fid=fid, sid=obj.oggetto_id,
-            title=str(current_ids[obj.oggetto_id].nome), sha256=obj.sha256,
-            record=record, extracted=extracted, backend=repository.backend_kind, force=True)
-        reason = outcome.get("reason")
-        if reason:
-            registro.segna_letto(tenant, fid, obj, "rag_locale", stato="non_leggibile", esito={
-                "motivo": reason, "fonte": "archivio_sql", "document_ai_id": record.id if record else "",
-                "version_id": record.current_version_id if record else "",
-            })
-            report["waiting_for_text"] += 1
-            continue
-        if outcome.get("status") not in {"indexed", "skipped"}:
-            report["waiting_for_text"] += 1
-            continue
-        registro.segna_letto(tenant, fid, obj, "rag_locale", esito={"fonte": "archivio_sql", "document_id": outcome["document_id"], "version_id": record.current_version_id})
-        report["indexed"] += 1
-        report["chunks"] += int(outcome.get("chunk_count") or 0)
+        with pubblicazione_testo(registro, tenant, fid, obj,
+                                 recupero=bool(retry_document_ids and obj.oggetto_id in retry_document_ids)) as allowed:
+            if not allowed:
+                continue
+            record = ready.get(obj.sha256)
+            extracted = repository.get_extracted_text(tenant, fid, record.id, record.current_version_id) if record else None
+            outcome = index_sql_text(rag, tenant=tenant, fid=fid, sid=obj.oggetto_id,
+                title=str(current_ids[obj.oggetto_id].nome), sha256=obj.sha256,
+                record=record, extracted=extracted, backend=repository.backend_kind, force=True)
+            reason = outcome.get("reason")
+            if reason:
+                registro.segna_letto(tenant, fid, obj, "rag_locale", stato="non_leggibile", esito={
+                    "motivo": reason, "fonte": "archivio_sql", "document_ai_id": record.id if record else "",
+                    "version_id": record.current_version_id if record else "",
+                })
+                report["waiting_for_text"] += 1
+                continue
+            if outcome.get("status") not in {"indexed", "skipped"}:
+                report["waiting_for_text"] += 1
+                continue
+            registro.segna_letto(tenant, fid, obj, "rag_locale", esito={"fonte": "archivio_sql", "document_id": outcome["document_id"], "version_id": record.current_version_id})
+            report["indexed"] += 1
+            report["chunks"] += int(outcome.get("chunk_count") or 0)
     return report
 
 
@@ -68,7 +74,7 @@ def aggiorna_rag_da_archivio(fascicolo: Any, registro: Any) -> dict:
     # Stessa istanza e configurazione SQL tenant-aware del retrieval Lex.
     # Non costruire un secondo servizio con impostazioni globali di ripiego.
     rag = get_local_ai_service()
-    repository = build_document_ai_service().repository
+    repository = build_document_ai_service(read_only=True).repository
     if repository.backend_kind not in {"sqlite", "postgresql"}:
         raise ValueError("Il RAG richiede testo corrente da SQL")
     report = indicizza_testi_archivio(fascicolo, repository, rag, registro, tenant)

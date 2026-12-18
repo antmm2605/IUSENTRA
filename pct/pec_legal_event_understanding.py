@@ -547,6 +547,41 @@ def _notification_orders_outside_operative_sources(
     return found
 
 
+def _notification_recipient_policies(parsed, report, attachments, notifications, reference_date):
+    """Qualifica gli obblighi con le regole native, sul testo acquisito della stessa fonte."""
+    from pct.legal_notification_rulepack import _text_sources
+    from pct.notifiche_obblighi.catalogo import OBBLIGHI
+    from pct.provvedimenti import esamina_provvedimento
+
+    orders = [item for item in notifications if item.get("creates_notification_candidate")
+              and item.get("notification_case") == "explicit_order"]
+    if not orders:
+        return
+    try:
+        reference = datetime.fromisoformat(_message_date(reference_date)).date()
+    except ValueError:
+        return
+    sources: dict[tuple[str, str], set[str]] = {}
+    for source in _text_sources(parsed, report, attachments):
+        sources.setdefault((source["source_file"], source["source_type"]), set()).add(source["text"])
+    resolved: dict[tuple[str, str], list[dict[str, Any]]] = {}
+    for candidate in orders:
+        key = (str(candidate.get("source_file") or ""), str(candidate.get("source_locator") or ""))
+        if key not in resolved:
+            resolved[key] = []
+            texts = sources.get(key, set())
+            if len(texts) != 1:
+                continue  # Omonimia della fonte: nessuna policy presa da un altro allegato.
+            outcome = esamina_provvedimento(next(iter(texts)), oggi=reference, comunicata_il=reference)
+            if outcome:
+                resolved[key] = [
+                    {"code": item.codice, "rule_id": item.regola_id,
+                     "source_file": key[0], "source_locator": key[1]}
+                    for item in outcome.voci if item.codice in OBBLIGHI
+                ]
+        candidate["recipient_policies"] = resolved[key]
+
+
 def _evidence(source: str, text: str, *, confidence: float = 0.75) -> dict[str, Any]:
     return {"source": _clean(source, 160), "text": _clean(text, 260), "confidence": confidence}
 
@@ -1487,6 +1522,8 @@ def build_legal_event_understanding(
             already_found=notifications,
         )
     )
+    _notification_recipient_policies(notification_parsed, report, all_attachment_rows,
+                                     notifications, dies_a_quo_date)
     if not _is_receipt_message(parsed, report) and _notifica_l53_ricevuta(headers, casella or _dict(parsed.get("casella"))):
         deadlines.extend(_termini_notifica_ricevuta(text, dies_a_quo_date, attachment_names))
         notifications = [_come_notifica_ricevuta(item) for item in notifications]
@@ -1553,6 +1590,7 @@ def build_legal_event_understanding(
             "registro": first_registry.get("registro_normalizzato") or profile.get("registro") or None,
             "canale": first_registry.get("canale") or None,
             "parti": _list(profile.get("parti_processuali")) or _list(profile.get("soggetti_parti")),
+            "soggetti_parti": _list(profile.get("soggetti_parti")),
         },
         "classification": classification,
         "deadlines": deadlines,

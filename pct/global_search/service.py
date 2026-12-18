@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from collections.abc import Callable
 from pathlib import Path
 from time import perf_counter
 from typing import Any
@@ -36,6 +37,7 @@ class GlobalSearchService:
         limit: int = 20,
         user: Any = None,
         fascicolo_id: str = "",
+        result_filter: Callable[[dict[str, Any]], bool] | None = None,
     ) -> dict[str, Any]:
         started = perf_counter()
         tenant_id = str(context.get("tenant_id") or "default")
@@ -45,6 +47,7 @@ class GlobalSearchService:
             entity_types=entity_types,
             limit=limit,
             user=user, fascicolo_id=fascicolo_id,
+            result_filter=result_filter,
         )
         took_ms = (perf_counter() - started) * 1000
         return {
@@ -56,11 +59,23 @@ class GlobalSearchService:
             "results": [result.to_api() for result in results],
         }
 
-    def suggest(self, context: dict[str, Any], query: str, *, limit: int = 8) -> dict[str, Any]:
+    def suggest(
+        self,
+        context: dict[str, Any],
+        query: str,
+        *,
+        limit: int = 8,
+        user: Any = None,
+        entity_types: list[str] | None = None,
+        result_filter: Callable[[dict[str, Any]], bool] | None = None,
+    ) -> dict[str, Any]:
         tenant_id = str(context.get("tenant_id") or "default")
         return {
             "ok": True,
-            "suggestions": self.repository.suggest(tenant_id=tenant_id, query=query, limit=limit),
+            "suggestions": self.repository.suggest(
+                tenant_id=tenant_id, query=query, limit=limit, user=user,
+                entity_types=entity_types, result_filter=result_filter,
+            ),
         }
 
     def reindex(self, context: dict[str, Any]) -> dict[str, Any]:

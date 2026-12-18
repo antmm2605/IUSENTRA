@@ -337,7 +337,11 @@ def fonti_da_lettura(fascicolo: Any, dati: Any, fatti: list[dict[str, Any]]) -> 
                  "ricevuta_cancelleria": bool(d.get("ricevuta_cancelleria")),
                  "consegne_archivio": list(d.get("consegne_archivio") or [])}
                 for d in dati.depositi]
+    from web.services.decorrenze_notifica_runtime import decorrenze_fascicolo
+
+    decorrenze = decorrenze_fascicolo(fascicolo, fatti=fatti)
     return FontiCausa(
+        decorrenze_notifica=[evento.to_dict() for evento in decorrenze],
         fascicolo=dict(dati.fascicolo), studio=_sicuro(_studio, {}), documenti=documenti,
         fatti=[f for f in fatti if f.get("tipo") != "documento" or f.get("oggetto_id") not in estranei],
         depositi=depositi,
@@ -455,12 +459,16 @@ def raccogli_fonti(fascicolo_id: str, *, oggi: date | None = None) -> FontiCausa
         return None
     parcelle, pagamenti, contributo = _sicuro(lambda: _economia(fascicolo), ([], [], {}))
     bozze = _id_bozze_note(fascicolo)
+    from web.services.decorrenze_notifica_runtime import decorrenze_fascicolo
+
+    fatti = [f for f in _fatti(str(fascicolo.id))
+             if f.get("tipo") != "documento" or f.get("oggetto_id") not in bozze]
+    decorrenze = decorrenze_fascicolo(fascicolo, fatti=fatti)
     return FontiCausa(
         fascicolo=_fascicolo_dict(fascicolo),
         studio=_sicuro(_studio, {}),
         documenti=_documenti(fascicolo),
-        fatti=[f for f in _sicuro(lambda: _fatti(str(fascicolo.id)), [])
-               if f.get("tipo") != "documento" or f.get("oggetto_id") not in bozze],
+        fatti=fatti, decorrenze_notifica=[evento.to_dict() for evento in decorrenze],
         depositi=_sicuro(lambda: _depositi(fascicolo), []),
         parcelle=parcelle, pagamenti=pagamenti,
         contributo=contributo,

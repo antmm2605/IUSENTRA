@@ -10,8 +10,43 @@ from lex.gateway.config import _modello_predefinito
 from scripts.backfill_archivio_batches import _targets, _tenant_context
 
 
+def verify_speech():
+    """Only a synthetic question, never session audio or case data."""
+    import io
+    import wave
+
+    from web.services.lex_colloquio_audio import _client, _pcm16
+
+    client = _client()
+    spoken = client.synthesize("Quali sono le udienze di oggi?")
+    with wave.open(io.BytesIO(spoken), "rb") as source:
+        if source.getnchannels() != 1 or source.getsampwidth() != 2:
+            raise ValueError("unexpected voice format")
+        rate = source.getframerate()
+        count = source.getnframes()
+        samples = memoryview(source.readframes(count)).cast("h")
+    # Match the browser's mono 16 kHz PCM and include a short pause for VAD.
+    import array
+    pcm = array.array("h", (samples[i * rate // 16000] for i in range(len(samples) * 16000 // rate)))
+    buf = io.BytesIO()
+    with wave.open(buf, "wb") as target:
+        target.setparams((1, 2, 16000, 0, "NONE", "NONE"))
+        target.writeframes(bytes(6400) + pcm.tobytes() + bytes(16000))
+    audio = buf.getvalue()
+    if not _pcm16(audio):
+        raise ValueError("invalid test recording")
+    transcript = client.transcribe(audio)
+    return {"synthesis": True, "transcription": bool(transcript.strip()), "topic": "udienz" in transcript.lower()}
+
+
 def main():
     app = create_app()
+    # Keep the independent model and cleanup checks running if audio is unavailable.
+    try:
+        speech = verify_speech()
+    except Exception as exc:
+        speech = {"error": type(exc).__name__}
+    print(json.dumps({"lex_voice_self_test": speech}), flush=True)
     manager, studios = _targets(app, os.getenv("LEX_VERIFY_TENANT", ""))
     checked = set()
     for slug, owner in studios.items():

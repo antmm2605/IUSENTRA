@@ -1,0 +1,1 @@
+import{t as e}from"./ImpostazioniPage-RFC6YTM5.js";import{en as t}from"./lettura-fascicolo-Cl-98EVT.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as BackupPage};

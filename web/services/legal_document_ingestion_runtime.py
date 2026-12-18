@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-from flask import current_app, g, has_app_context, has_request_context, session
+from flask import current_app, g, has_app_context, has_request_context, request, session
 
 from legal_document_ingestion import LegalDocumentIngestionService, LegalDocumentRepository
 from legal_document_ingestion.file_intake import LegalDocumentIngestionConfig
@@ -61,12 +61,17 @@ def legal_documents_paths() -> tuple[Path, Path]:
 
 def build_legal_document_repository() -> LegalDocumentRepository:
     db_path, storage_root = legal_documents_paths()
-    return LegalDocumentRepository(db_path, storage_root)
+    return LegalDocumentRepository(db_path, storage_root,
+                                   read_only=has_request_context() and request.method in {"GET", "HEAD"})
 
 
 def build_legal_document_service() -> LegalDocumentIngestionService:
     config = _config_from_app()
-    return LegalDocumentIngestionService(build_legal_document_repository(), get_fascicoli(), config=config)
+    from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
+    return LegalDocumentIngestionService(
+        build_legal_document_repository(), get_fascicoli(), config=config,
+        reading_registry=registro_corrente(), reading_tenant_id=tenant_corrente(),
+        source_tenant_id=legal_document_tenant_id())
 
 
 def build_legal_ocr_store(tenant_id: str | None = None) -> LegalOcrEvidenceStore:

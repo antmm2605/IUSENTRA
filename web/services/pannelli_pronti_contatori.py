@@ -21,6 +21,8 @@ import time
 from pathlib import Path
 from typing import Any, Iterable
 
+from pct.pannelli_pronti.preparazione import tieni_ultimo_backup
+
 logger = logging.getLogger(__name__)
 INTERVALLO_SECONDI = 600.0
 # Il backup verificato è una copia intera del database (``studio.db`` dello studio supera i 14 GB): si fa solo se
@@ -45,22 +47,6 @@ def spazio_sufficiente(percorso: str, destinazione: Path) -> bool:
         cartella = cartella.parent
     occupato = sum(Path(percorso + suffisso).stat().st_size for suffisso in ("", "-wal") if Path(percorso + suffisso).exists())
     return shutil.disk_usage(cartella).free - occupato >= MARGINE_DISCO_BYTE
-
-
-def tieni_ultimo_backup(destinazione: Path, percorso: str, firma_corrente: str) -> list[str]:
-    """Dopo un backup verificato riuscito, le copie dei piani precedenti dello stesso database si tolgono."""
-    import shutil
-
-    if not destinazione.is_dir():
-        return []
-    radice = Path(percorso).stem
-    tolte = []
-    for voce in destinazione.iterdir():
-        if voce.is_dir() and voce.name.startswith(f"{radice}-") and voce.name != f"{radice}-{firma_corrente[:16]}" \
-                and (destinazione / f"{radice}-{firma_corrente[:16]}" / "manifest.json").is_file():
-            shutil.rmtree(voce, ignore_errors=True)
-            tolte.append(voce.name)
-    return tolte
 
 
 def database_dello_studio(data_paths: dict[str, Any]) -> list[tuple[str, tuple[str, ...], bool]]:
@@ -101,8 +87,6 @@ def prepara_contatori(data_paths: dict[str, Any], *, slug: str = "", forza: bool
                 continue
             esito = prepara_database(percorso, tabelle_senza_fascicolo=tabelle, applica=True,
                                      backup_dir=destinazione, sole_tabelle_condivise=condivise)
-            if esito.get("cambiato") and esito.get("firma"):
-                esito["backup_tolti"] = tieni_ultimo_backup(destinazione, percorso, str(esito["firma"]))
         except Exception as exc:  # il quadro resta calcolato come prima: si riprova al prossimo intervallo
             logger.warning("Contatori dei pannelli non preparati su %s: %s", percorso, exc)
             esito = {"database": percorso, "errore": str(exc)}

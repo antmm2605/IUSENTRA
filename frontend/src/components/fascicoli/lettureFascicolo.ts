@@ -68,7 +68,33 @@ export interface FattoDaConfermare {
   prove: { codice: string; esito: string; dettaglio: string }[]
 }
 
+
+export interface DecorrenzaNotifica {
+  id: string
+  revisione: string
+  stato: 'da_qualificare' | 'qualificata'
+  data: string
+  data_it: string
+  istante_it: string
+  atto_id: string
+  atto: string
+  atto_url: string
+  destinatario_pec: string
+  destinatario_codice_fiscale: string
+  message_id: string
+  fonte: string
+  fonte_url: string
+  motivo: string
+}
+
+export interface QualificazioniDecorrenza {
+  fascicolo_id: string
+  items: DecorrenzaNotifica[]
+  puo_decidere: boolean
+}
+
 export interface ArchivioLetture {
+  decorrenze_notifica?: QualificazioniDecorrenza
   totale: number
   per_verifica: Record<'verificata' | 'plausibile' | 'respinta' | 'corretta' | 'ignorata', number>
   udienze: number

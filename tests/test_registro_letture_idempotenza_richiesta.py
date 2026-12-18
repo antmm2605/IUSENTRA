@@ -62,7 +62,8 @@ def test_dimensione_non_basta_a_confermare_la_lettura(tmp_path):
 def test_migrazione_ricevute_conserva_righe_indici_e_trigger(tmp_path, reverse_columns, explicit_index):
     import sqlite3
 
-    from pct.registro_letture.repository import SCHEMA_SQLITE, _allinea_identita_ricevute
+    from pct.registro_letture.repository import SCHEMA_SQLITE
+    from tools.prepare_reading_runtime import prepare_queue
 
     schema = SCHEMA_SQLITE.read_text(encoding="utf-8")
     legacy = schema.replace(
@@ -83,14 +84,16 @@ def test_migrazione_ricevute_conserva_righe_indici_e_trigger(tmp_path, reverse_c
         conn.commit()
         columns = ",".join(row[1] for row in conn.execute("PRAGMA table_info(letture)"))
         before = conn.execute(f"SELECT {columns} FROM letture").fetchall()
-        _allinea_identita_ricevute(conn, schema)
+        readonly = RegistroLetture(path, read_only=True)
+        assert prepare_queue(readonly, "studio", tmp_path / "backups")
         assert conn.execute(f"SELECT {columns} FROM letture").fetchall() == before
         assert conn.execute("SELECT count(*) FROM sqlite_master WHERE name IN ('prova_indice_ricevute', 'prova_trigger_ricevute')").fetchone()[0] == 2
-        _allinea_identita_ricevute(conn, schema)
+        assert prepare_queue(readonly, "studio", tmp_path / "backups") is False
         assert conn.execute(f"SELECT {columns} FROM letture").fetchall() == before
         assert conn.execute("PRAGMA integrity_check").fetchone()[0] == "ok"
     registro = RegistroLetture(path)
     fonte = Oggetto(tipo="documento", oggetto_id="d1", sha256="a" * 64)
+    registro.registra_inventario("studio", "f2", [fonte])
     registro.segna_letto("studio", "f2", fonte, "ocr")
     assert len(registro.letture("studio", "f1", lettore="ocr")) == 1
     assert len(registro.letture("studio", "f2", lettore="ocr")) == 1
@@ -124,6 +127,8 @@ def test_ricevute_concorrenti_non_duplicano_e_non_mescolano_studi(tmp_path):
     path = tmp_path / "concorrenza.db"
     registro = RegistroLetture(path)
     fonte = Oggetto(tipo="documento", oggetto_id="fonte", sha256="b" * 64)
+    for studio in ("studio-a", "studio-b"):
+        registro.registra_inventario(studio, "fascicolo", [fonte])
 
     def registra(studio):
         RegistroLetture(path).segna_letto(studio, "fascicolo", fonte, "ocr")
@@ -145,6 +150,8 @@ def test_ricevute_da_processi_distinti_non_duplicano(tmp_path):
 
     path = tmp_path / "processi.db"
     registro = RegistroLetture(path)
+    registro.registra_inventario("studio", "fascicolo", [
+        Oggetto(tipo="documento", oggetto_id="fonte", sha256="c" * 64)])
     context = multiprocessing.get_context("spawn")
     start = context.Event()
     processes = [context.Process(target=_scrivi_ricevuta_da_processo, args=(path, start)) for _ in range(2)]

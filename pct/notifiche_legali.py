@@ -2692,6 +2692,7 @@ def _documents(payload: dict[str, Any]) -> list[dict[str, Any]]:
         documents.append({
             "index": index,
             "nome_file": text(item.get("nome_file") or item.get("file")),
+            "nome_fascicolo": text(item.get("nome_fascicolo")),
             "descrizione": description,
             "descrizione_breve_privacy": privacy_description,
             "origine": origin,
@@ -4219,6 +4220,9 @@ def _attestation_document_rows(
     rows: list[dict[str, str]] = []
     for document in documents:
         title, detail = _attestation_document_title_detail(document, context)
+        visible = text(document.get("nome_fascicolo"))
+        if visible and visible not in f"{title} {detail}":
+            detail = f"{detail} — {visible}" if detail else visible
         rows.append(
             {
                 "title": title,

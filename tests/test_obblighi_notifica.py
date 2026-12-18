@@ -402,3 +402,33 @@ def test_riscontro_storico_non_attesta_il_termine_breve():
     seconda = {**estranea, "documento_id": "invio", "data": "2026-04-20"}
     _qualifica_prove_storiche([seconda], [fatto], documenti)
     assert seconda["verificata"] is True
+
+
+
+def test_due_decreti_con_stessa_data_sono_obblighi_distinti_senza_identita():
+    from pct.obblighi_notifica_atto import una_voce_per_atto
+    rows = [{"documentoId": key, "documento": key, "chiave": "decreto:" + key,
+             "regola": "decreto_ingiuntivo_644", "stato": "da_notificare", "dataAtto": "2026-12-01"}
+            for key in ("primo", "secondo")]
+    result = una_voce_per_atto(rows, {})
+    assert {row["documentoId"] for row in result} == {"primo", "secondo"}
+
+
+def test_fase_superata_non_attesta_una_notifica_con_ricevuta_non_correlata():
+    from pct.obblighi_notifica_atto import una_voce_per_atto
+    row = {"documentoId": "ricorso", "documento": "Ricorso", "chiave": "lavoro:ricorso",
+           "regola": "lavoro_415", "stato": "da_notificare"}
+    context = {"sentenze": ["sentenza"], "prove_notifica": [
+        {"documento_id": "relata-separata", "relata": True, "verificata": False, "consegna": False}]}
+    result, = una_voce_per_atto([row], context)
+    assert result["stato"] == "da_verificare"
+
+
+def test_prova_trasporto_non_usa_accettazione_come_decorrenza_della_sentenza():
+    sentenza = DocumentoCatalogato("sentenza", "sentenza.pdf", "Sentenza", data="2026-09-01")
+    proof = {"atto_documento_id": "sentenza", "verificata": True, "destinatari_completi": True,
+             "tipo_verifica": "ricevute_gestore", "idonea_calcolo_termini": False,
+             "data": "2026-09-01", "data_consegna": "2026-09-02", "data_consegna_univoca": True}
+    result, = obblighi_del_fascicolo([sentenza], [], contesto={"prove_notifica": [proof]}, oggi=OGGI)
+    assert result.stato == STATO_NOTIFICATO
+    assert result.calcoli == []

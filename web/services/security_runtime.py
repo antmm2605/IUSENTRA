@@ -31,7 +31,9 @@ _CSRF_PROTECTED_ENDPOINTS = {
     # Pagina React di accesso: stessi controlli CSRF di /login e /login/2fa.
     "api_v1_accesso_pubblico.accesso_login",
     "api_v1_accesso_pubblico.accesso_login_2fa",
-    "logout",
+    # «logout» non è qui: un token scaduto o una shell ripristinata dalla cache (frequente su
+    # mobile) facevano rispondere 400 e l'utente non riusciva a uscire. Il logout resta protetto
+    # dal controllo d'origine generale qui sotto (richieste da altri siti respinte).
     "profilo",
     "nuovo_utente",
     "modifica_utente",
@@ -115,6 +117,9 @@ _CSRF_PROTECTED_ENDPOINTS = {
     "api_v1_client_portal.public_questionnaire_submit",
     "api_v1_client_portal.public_survey_submit",
     "api_v1_portale_token.portale_privacy_consenso",
+    "api_v1_portale_token.portale_lex_audio",
+    "api_topbar.api_studio_lex_audio",
+    "api_topbar.api_studio_lex_colloquio",
     "api_v1_portale_token.portale_documenti_upload",
     "api_v1_portale_token.portale_preventivo_accetta",
     "api_v1_portale_token.portale_conferimento_firma",

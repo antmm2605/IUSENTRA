@@ -721,7 +721,8 @@ def test_ui_notifiche_relata_firma_solo_con_prova_tecnica():
     assert "relataLocalSignerEndpoint('/pec/send')" in source
     assert "data.azioni.invioPecLocale" in source
     assert "data.azioni.confermaInvioPecLocale" in source
-    assert "Piano PEC non coerente: verifica i destinatari prima dell\\'invio." in source
+    assert "if (messages.length !== 1) throw new Error(" in source
+    assert "Piano PEC non coerente: verifica i destinatari prima dell’invio." in source
     assert "Piano PEC non coerente con Studio Telematico" not in source
     assert "Message-ID" in source
     assert "Avanzamento invio PEC" in source
@@ -731,9 +732,10 @@ def test_ui_notifiche_relata_firma_solo_con_prova_tecnica():
     assert "import { csrfToken } from '../formSubmit'" in source
     assert "/impostazioni/pec/local-smtp-payload" in source
     assert "const loadSavedNotificationLocalPecPayload" in source
-    assert "let localSendPayload = await loadSavedNotificationLocalPecPayload(localPayload)" in source
+    assert "localSendPayload = await loadSavedNotificationLocalPecPayload(localPayload)" in source
     assert "body: JSON.stringify(localSendPayload)" in source
-    assert "sendNotificationLocalPecMessage(messages[0], localSendPayload)" in source
+    assert "message = messages[0]" in source
+    assert "sendNotificationLocalPecMessage(message, localSendPayload)" in source
     assert "const password = localPecPassword\n" in source
     assert "const password = localPecPassword.trim()" not in source
     assert "Mittente PEC" in source

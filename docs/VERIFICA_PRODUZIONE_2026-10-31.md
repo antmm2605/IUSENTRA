@@ -13,6 +13,74 @@ distribuite (deploy del 29/10 fermo su un turno CI oltre il tempo).
 
 ## Registro dei punti
 
+### 9 dicembre 2026 — Inventario Docker del deploy, candidata 2.490.37
+
+La 2.490.36, commit `f3600ede360ddf8a3ff5d7aa19fe3fced65f39c4`, ha
+superato i 132 controlli richiesti, il gate finale e i sei workflow di qualità.
+Prove: [CI](https://github.com/antmm2605/IUSENTRA/actions/runs/48192067720)
+e [Required Gates](https://github.com/antmm2605/IUSENTRA/actions/runs/48192067810).
+Copertura critica accettata al 90,67144%, uguale alla 2.490.35, con baseline
+rimisurata del 90,65239% e nessuna riga coperta persa.
+
+Il [deploy](https://github.com/antmm2605/IUSENTRA/actions/runs/48192067819/job/147922202511)
+si è fermato sull'inventario Docker prima del backup: il template di
+`docker inspect` non era compatibile con il formatter della CLI. La ricevuta
+attesta `cleanup_attempted: false`; la pulizia della cache non è stata tentata.
+Il controllo immagini ha rimosso zero immagini e ne ha conservate tre.
+Backup, build e distribuzione sono stati saltati: nessun rilascio della 2.490.36.
+
+La candidata 2.490.37 corregge l'inventario dei container e il template della
+cronologia Buildx. La suite dedicata supera 41 casi senza skip, con CLI
+Docker e motore standard Go reali su dati sintetici; i formati precedenti
+sono stati riprodotti in errore. Restano invariati i controlli preventivi
+della manutenzione e le soglie del backup. L'integrata di manutenzione passa
+126 test; i contratti CI ne passano 21, con i loro 146 statement coperti al
+100%. Un nuovo step CI esegue la prova dei formatter con Docker e Go,
+senza skip se gli strumenti mancano. Stato: correzione verificata localmente;
+nuova CI, distribuzione e verifica sul daemon di produzione ancora da
+riscontrare. Il verbale `VERIFICA_RICERCA_STUDIO_2026-12-08.md` conserva
+ricevute, riferimenti e limiti.
+
+### 9 dicembre 2026 — CI accettata, deploy fermo sullo spazio; candidata 2.490.36
+
+Il commit `299abe14d4d000c6afd6dfd6afe8e19c7d7fd92c` (2.490.35) ha
+superato i 132 controlli richiesti e il gate finale. Copertura critica
+accettata: 90,67144%, baseline 90,65239%, zero righe coperte perse.
+Prove: [CI](https://github.com/antmm2605/IUSENTRA/actions/runs/48180978472)
+e [Required Gates](https://github.com/antmm2605/IUSENTRA/actions/runs/48180978570).
+Il [deploy](https://github.com/antmm2605/IUSENTRA/actions/runs/48180978639/job/147883774693)
+si è fermato prima della build per spazio insufficiente al backup:
+20,455 GB liberi contro 31,675 GB richiesti. La distribuzione della nuova
+release e la manutenzione successiva restano da verificare sul server.
+
+La candidata 2.490.36 predispone il recupero della sola cache di build
+inutilizzata sul daemon IUSENTRA identificato, prima del backup e dopo il
+deploy. Restano invariati i requisiti del backup; archivi, volumi e immagini
+non vengono usati da questa operazione per recuperare spazio. Nessun nuovo
+aggiornamento delle dipendenze. Stato: nuova candidata da validare e
+distribuire; dettagli nel verbale `VERIFICA_RICERCA_STUDIO_2026-12-08.md`.
+
+### 8 dicembre 2026 — Completamento rilascio ricerca e manutenzione, candidata 2.490.35
+
+La correzione di Ricerca Studio 2.490.34 è pubblicata su `main` nel commit
+`753bd0cc5e4a27b9ba64f3f465498fcd2be64426`. Il seguito allinea cinque pin di
+dipendenze segnalati dall'updater automatico e aggiunge una ricevuta della
+manutenzione dopo il controllo reale della release sul server. L'audit
+completo passa da 12 avvisi a zero senza modificare soglie o regole CI.
+Gli esiti CI, deploy e pulizia del nuovo SHA devono essere riscontrati
+separatamente: il codice della procedura non costituisce prova di esecuzione.
+Restano esclusi gli archivi reali e le risorse tecniche non attribuite.
+
+### 8 dicembre 2026 — Ricerca Studio, candidata 2.490.34
+
+Il caso sintetico con 300 risultati privati altrui e un risultato consultabile
+restituiva zero righe in FTS e LIKE. Il limite viene ora applicato ai candidati
+ammessi; Lex anticipa anche i controlli del dominio rispetto alla paginazione.
+Le regressioni sono in `tests/test_global_search.py`; il verbale riproducibile
+è `VERIFICA_RICERCA_STUDIO_2026-12-08.md`. Stato alla preparazione:
+verifiche automatiche positive, non verificato su macchina reale; CI e deploy
+del nuovo commit da riscontrare. Nessun archivio reale usato o modificato.
+
 ### 16 novembre 2026 — Panoramica e Notizie utili, versione 2.489.32
 
 Il profilo del processo web locale mostrava una lettura integrale dei fascicoli per Panoramica, due letture dell'indice dall'archivio per Notizie utili e una richiesta in attesa del calcolo di Panoramica. Le quattro richieste occupavano tutti i thread web durante l'accesso allo studio.
@@ -3002,3 +3070,44 @@ Nel modulo Contratti, Chromium ha esercitato il catalogo, la creazione, l'antepr
 - La chat autenticata ha restituito lo stesso ricorso selezionato dall’API nativa Documenti. Il collegamento di scaricamento ha restituito gli stessi byte del PDF di prova archiviato. Cinque test dell’archivio superati.
 - Dall’archivio documentale nella chat, un profilo abilitato alla scrittura può predisporre spostamento nel cestino, ripristino o eliminazione definitiva. La prova autenticata verifica due conferme distinte per spostamento e ripristino, e il download byte per byte dopo il ripristino.
 - La pagina Documenti e Lex applicano lo stesso filtro di visibilità prima dei conteggi. Lex può aprire l’esportazione con gli originali della pagina già selezionati. Il test di chat autenticata ha confrontato gli identificativi della selezione con quelli restituiti dall’API nativa. Chromium ha scritto due PDF nel filesystem di prova e li ha riletti con impronte SHA-256 uguali agli originali. Resta da provare il selettore di cartella di Windows.
+
+### 9 dicembre 2026 — deploy delle letture e controllo dello spazio
+
+- Il tentativo `48306452051` sul commit `4ef8e302` si è fermato sul controllo CI; tutti i passi SSH, backup, capacità e build sono stati saltati. Non è stato osservato un errore di spazio in quel tentativo. Il 9 dicembre alle 15:36, ora italiana, `/api/pronto` ha risposto HTTP 200 con versione `2.490.40`.
+- La riparazione della candidata `2.490.41` aggiorna la mappa generata degli endpoint, riallinea due fixture ai contratti di storico e contesto studio e protegge l'identità volatile PostgreSQL con una chiave casuale. I controlli locali pertinenti sono passati; PostgreSQL nativo, CodeQL e CI completa restano richiesti sul commit finale. Le prove della preparazione e i limiti sono registrati in `docs/verification/reading-controller-249041.md`.
+- L'ultima ricevuta della produzione `45300886`, alle 12:25 ora italiana, misurava 38.826.622.976 byte liberi e una copia strutturata verificata conservata. La soglia del precedente backup, incluse evidenze tecniche e riserva, era 31.675.481.331 byte. Il nuovo deploy deve acquisire misure fresche e verificare prima backup e poi spazio di build; il dato storico non certifica la capacità attuale.
+- La chiusura rimane subordinata al deploy dello stesso SHA, alla salute di app/static/scheduler/OCR, alle ricevute di manutenzione e al probe del registro reale. Originali, database, ultima copia verificata e immagini effettivamente utilizzate sono preservati. La sola disponibilità HTTPS non attesta che ogni lettura o pannello sia completo.
+
+### 9 dicembre — regressioni estese prima del nuovo tentativo
+
+- Sul commit `b42edc29` sono passati CodeQL, qualità, frontend, supply chain, lint, governance, smoke e i quattro gate nativi delle letture: PostgreSQL 16.16 effettivo, 1.550 esecuzioni, nessuno skip. Gli shard core/E2E/coverage hanno però individuato altri difetti: il rilascio resta subordinato alla CI completa della candidata corretta.
+- Le fixture CRM, udienze, sito, economia e schede Lex riproducevano 20 errori di contesto o contratto. Con proprietari e percorsi nativi corretti, i cinque moduli completi passano: 107 test, una variante PostgreSQL non eseguita localmente. Restano testati permessi, revisione delle conferme, isolamento fra studi e consultazioni senza nuove analisi dei documenti.
+- Il pacchetto del firmatario è stato realmente ricostruito su Windows come 1.6.141: [esecuzione 48339031108](https://github.com/antmm2605/IUSENTRA/actions/runs/48339031108), 80 test passati senza skip. Gli EXE sono stati acquisiti e confrontati con tutti i 22 input; ulteriori 29 controlli integrati Linux passati. La ricevuta è `docs/verification/local-signer-1.6.141-windows.json`. Questa prova non attesta un'installazione sul PC dello studio e non ha inviato PEC reali.
+- La misura aggiornata dello spazio, le ricevute di backup/manutenzione e lo SHA effettivo sul server restano da acquisire nel deploy della candidata finale. Il dettaglio delle correzioni funzionali e delle regressioni è nella verifica 2.490.41; nessun esito solo locale viene qualificato come verifica di produzione.
+
+### 9 dicembre, ore 17:14 — capacità effettiva e correzioni concluse in locale
+
+- La diagnosi SSH in sola lettura [48346440657](https://github.com/antmm2605/IUSENTRA/actions/runs/48346440657) è riuscita: 37.690.580.992 byte liberi sul volume comune a Docker, repository, temporanei e backup; 18.004.708 inode disponibili. Il budget ordinario della build di 25 GiB è inferiore allo spazio osservato. Rimane necessario il preflight con inventario fresco del nuovo backup. Non è stato osservato un disco pieno e il tentativo precedente si era fermato in CI prima dell'SSH.
+- Docker riporta cache di build vuota e 8,1 GB potenzialmente recuperabili dalle immagini; è una stima, non una verifica di eliminabilità. È presente una copia strutturata di quattro database; in questa diagnosi sono state controllate soltanto struttura e dimensioni. Non sono stati letti i documenti o i contenuti dei database, modificati archivi, riavviati servizi o eseguite pulizie. Artefatto `16306880431`, SHA-256 `edf8b7f9f240ddf6233138ca4a624af41bc05adacc65c2e9544c3e788dc816a3`.
+- La migrazione v2 conserva i dati e rifiuta ricostruzioni SQLite con relazioni esterne non gestite; il caso causale di perdita `ON DELETE CASCADE` è stato corretto e rivisto indipendentemente. Il gruppo passa con 43 test e una variante PostgreSQL non disponibile localmente. Il presidio mantiene tutti i destinatari, i recapiti nativi e i conflitti di prova; il gruppo pertinente passa con 78 test e otto varianti PostgreSQL locali non eseguite.
+- I test PDF reali hanno riprodotto e corretto letture incomplete di pagine miste o scansionate. I 17 casi finali passano senza skip con Tesseract reale, compresa la data presente soltanto nell'ultima immagine e il riuso successivo senza aprire l'originale. I negativi rimangono recuperabili singolarmente. La catena notturna, le pubblicazioni e il riuso delle prove PEC passano con 80 test; le nove varianti PostgreSQL deselezionate nel solo comando locale restano nella CI obbligatoria.
+- Questi esiti attestano le correzioni locali, non il rilascio. La CI completa deve essere verde sullo SHA finale; solo dopo si acquisiscono backup, identità e salute dei quattro servizi, probe del registro e ricevute della pulizia selettiva. Il dettaglio riproducibile è in `docs/verification/reading-controller-249041.md`.
+- Un'ulteriore prova causale ha identificato ricevute PDF storiche registrate come lette pur contenendo l'errore esplicito «documento non leggibile». Ora contatori e viste le distinguono senza scritture e il recupero governato corregge soltanto quelle ricevute, preservando ogni positivo valido e le altre proprietà. I tre casi rossi passano; il gruppo conclusivo comprende 34 test passati e 14 varianti PostgreSQL non eseguite localmente, mantenute nel gate nativo.
+
+
+### 10 dicembre 2026 — Crescita degli archivi: cause confermate e correzione 2.490.42
+
+- Misura online: studio principale 14.344.265.728 byte, tabella testi documentali 12.051.542.016 byte; registro letture 4.015.796.224 byte, cache 2.350.256.128 byte. Nessuna duplicazione dello stesso version_id nella tabella testi. Esistono versioni dello stesso originale con motori differenti: non vengono eliminate in base alla sola impronta del blob.
+- Difetti riprodotti prima della correzione: le chiavi scadute della cache rimangono quando cambia la revisione; la riacquisizione identica scrive una nuova versione e un nuovo JSON; la preparazione CLI dei contatori conserva i backup dei piani precedenti, diversamente dal percorso runtime. Correzioni nel repository comune di ciascuna procedura, soltanto nella copia Docker/main.
+- Pulizia online sotto lock di manutenzione: eliminate 17.142 sole voci scadute. Il registro è stato compattato da 4.015.796.224 a 1.365.970.944 byte dopo riscontro SHA-256 del backup e quick_check prima/dopo. Ricevute server: /opt/iusentra/maintenance/expired-reading-cache-20261210.json e compact-reading-registry-20261210.json. Nessuna cancellazione di originali, fatti letti, fonti normative, versioni documentali o modelli attivi.
+- Incidente durante la diagnosi: una query aggregata non sufficientemente limitata ha impegnato circa 10 GB di RAM. Interrotta la sola query diagnostica, sono tornati circa 12 GB disponibili; app, scheduler, OCR e Ollama risultano sani e /api/pronto risponde 2.490.40. Scheduler e Ollama hanno un riavvio: l'accettazione finale richiede una nuova verifica di stabilità. Le interrogazioni successive hanno timeout, cache limitata e temporanei su file.
+- Due raccolte normative da 780.165.120 byte hanno identico SHA-256 1cd5fa4af99f8486df38b5feace5daa71f45830102d9fa023ebe2926d845d548. Il percorso PCT_CODICI_LEGGI_DB è ancora quello storico; nessuna eliminazione prima del controllo di tutti i lettori. I soli modelli Ollama installati sono iusentra-lex-v3:9b ed embeddinggemma:300m.
+- Stato: correzioni locali, test e rilascio in corso; non ancora verificate in produzione. Il rilascio precedente si è fermato al controllo di capacità del backup. Backup generale e deposito preservati.
+
+
+### 10 dicembre 2026 — Pulizia automatica Docker: pilota vocale non riconosciuto
+
+- La candidata 0592d257274016d5cef83f840b15271b4a03eca0 ha superato la CI completa 48580779467, tentativo 2. Il primo tentativo aveva un guasto del runner prima dei test (pacchetti OCR non trovati); nessun controllo escluso. Il rilascio 48580779491/3 ha verificato il backup generale iusentra-structured-20261210_161225_137055, poi si è fermato dopo la build, prima delle preparazioni e dell'avvio: foreign_or_unverified_stack. L'app resta 2.490.40 sana.
+- Causa: iusentra-lex-voice-pilot, del ramo sperimentale, non aveva le etichette Compose riconosciute. Verifica online in sola lettura: immagine sha256:c1bc9c11dc837e81d9ff0556cdc6b020adb747f57c06f491dc89bc9b08ad1d4e; server.py SHA-256 85cbf4cbfa340b2dd171bb040a6e1fc3dac1b6ecd03a353c82988003fdd16f91 concordante con il sorgente del commit IUSENTRA 29bd68f49035236f6bf25c20e273da3d36cf4119. Nessuna modifica o interruzione del pilota.
+- Correzione 8e536475f1 del classificatore condiviso tra preflight e post-deploy: riconoscimento limitato a nome, tag e impronta immutabile osservati, scopo voice-pilot, comando previsto, rete assente e bind scrivibile del socket verificato. Il formatter restituisce soltanto un indicatore, mai comandi o variabili d'ambiente. Ogni difformità continua a bloccare la pulizia; immagini, contenitori e volumi devono restare identici prima/dopo.
+- Regressione riprodotta prima della correzione; dopo passano 133 test Linux, inclusi formatter Docker reale contro endpoint sintetico e negativi di identità; un controllo Go locale non disponibile resta obbligatorio nella CI. La stessa classificazione, provata online in sola lettura con il formatter reale, restituisce zero componenti non riconosciuti. Nuova CI e rilascio ancora da completare.

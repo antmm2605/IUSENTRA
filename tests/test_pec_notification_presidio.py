@@ -382,6 +382,16 @@ def test_uncertain_failure_requires_review_and_late_rdac_does_not_close(tmp_path
             occurred_at="2026-07-20T10:45:00+02:00",
         )
     )
+    failed = repo.get_presidio(presidio_id)
+    assert failed["status"] == PresidioStatus.DELIVERY_FAILED.value
+    assert failed["priority"] == Priority.P0.value
+    assert bool(failed["human_review_required"])
+    [negative] = _recipient_rows(repo, presidio_id)
+    assert negative["failure_message_id"] == "failure-mario"
+    assert negative["rdac_message_id"] == ""
+    assert negative["delivery_status"] == "failed"
+    assert negative["failure_attribution"] == "uncertain"
+
     reconciler.process(
         NotificationReceiptEnvelope(
             kind=ReceiptKind.RDAC,
@@ -393,12 +403,27 @@ def test_uncertain_failure_requires_review_and_late_rdac_does_not_close(tmp_path
     )
 
     presidio = repo.get_presidio(presidio_id)
-    assert presidio["status"] == PresidioStatus.DELIVERY_FAILED.value
+    # Due esiti opposti dello stesso invio richiedono un riesame: la RdAC
+    # tardiva non cancella la prova negativa e non completa la notifica.
+    assert presidio["status"] == PresidioStatus.NEEDS_REVIEW.value
     assert presidio["priority"] == Priority.P0.value
     assert bool(presidio["human_review_required"])
     [row] = _recipient_rows(repo, presidio_id)
     assert row["delivery_status"] == "failed"
     assert row["failure_attribution"] == "uncertain"
+    assert row["failure_message_id"] == "failure-mario"
+    assert row["rdac_message_id"] == "rdac-tardiva"
+    assert row["failure_reason"].startswith("ricevute_discordanti:")
+    assert repo.recipient_counts(presidio_id)["recipients_conflicted"] == 1
+    with repo.connection() as conn:
+        transitions = [record[0] for record in conn.execute(
+            "SELECT next_status FROM pec_legal_notification_transitions "
+            "WHERE tenant_id=? AND presidio_id=? ORDER BY chain_index",
+            (repo.tenant_id, presidio_id),
+        )]
+    assert transitions[-2:] == [PresidioStatus.DELIVERY_FAILED.value, PresidioStatus.NEEDS_REVIEW.value]
+    assert not {PresidioStatus.DELIVERY_COMPLETE.value, PresidioStatus.CLOSED.value}.intersection(transitions)
+    assert repo.verify_transition_chain(presidio_id)["ok"]
 
 
 def test_cutoff_storico_non_chiude_sentenza_pec_operativa_senza_prova() -> None:
@@ -642,7 +667,17 @@ def test_pipeline_importa_accettazione_e_consegna_notifica_in_fascicolo_e_presid
     assert rac_audit_id != rdac_audit_id
 
 
-def test_pipeline_chiude_sentenza_429_se_prova_notifica_gia_presente(tmp_path: Path) -> None:
+@pytest.mark.parametrize("identity", [
+    "pec", "cf", "assente", "pec_diversa", "cf_diverso", "soggetti", "omonimi", "discordante",
+    "tredicesimo_non_notificato", "tredici_completi",
+    "attore_omonimo", "proiezione_duplicata",
+    "profilo_completo",
+    "appello_parziale", "appello_completo", "appellato_senza_regola",
+    "ruolo_ignoto_parziale", "ruolo_ignoto_completo",
+])
+def test_pipeline_chiude_sentenza_429_se_prova_notifica_gia_presente(tmp_path: Path, identity: str) -> None:
+    from pct.pec_pipeline import canonical_json, sha256_json
+
     studio_db = tmp_path / "studio.db"
     with sqlite3.connect(str(studio_db)) as conn:
         conn.execute(
@@ -679,10 +714,80 @@ def test_pipeline_chiude_sentenza_429_se_prova_notifica_gia_presente(tmp_path: P
         "a norma degli artt. 429 e 127ter cpc. Il Giudice, definitivamente decidendo, "
         "condanna il Ministero alle spese con distrazione in favore del procuratore antistatario."
     )
+    if identity in {"appello_parziale", "appello_completo"}:
+        msg.set_content(
+            "Corte d'Appello di Padova - Sezione Lavoro. Decreto ex art. 435 c.p.c. "
+            "Fissa l'udienza per il 10 settembre 2026. Ordina all'appellante di notificare "
+            "il ricorso in appello e il decreto agli appellati."
+        )
 
     ingest = audit.ingest_mime(msg.as_bytes(policy=policy.SMTP), account_email="studio@example.test", folder="INBOX", imap_uid="2")
     audit.parse_and_store(ingest["id"], actor="pytest")
     recipient_pec = "avvocatura.padova@avvocaturastato.it"
+    recipient_cf = "12345678901"
+    recipient = {"nome": "Ministero", "ruolo": "Resistente principale"}
+    if identity in {"pec", "pec_diversa", "cf_diverso"}:
+        recipient["pec"] = "altro-destinatario@example.test" if identity == "pec_diversa" else recipient_pec
+    if identity in {"cf", "cf_diverso"}:
+        recipient["codice_fiscale"] = "12345678902" if identity == "cf_diverso" else recipient_cf
+    structured = []
+    expected_recipients = {(recipient.get("pec", ""), recipient.get("codice_fiscale", ""))}
+    if identity in {"soggetti", "omonimi", "discordante", "tredicesimo_non_notificato", "tredici_completi",
+                    "attore_omonimo", "proiezione_duplicata", "profilo_completo",
+                    "appello_parziale", "appello_completo", "appellato_senza_regola",
+                    "ruolo_ignoto_parziale", "ruolo_ignoto_completo"}:
+        structured = [dict(recipient, pec=recipient_pec, codice_fiscale=recipient_cf)]
+        expected_recipients = {(recipient_pec, recipient_cf)}
+        if identity in {"tredicesimo_non_notificato", "tredici_completi"}:
+            structured.extend(dict(recipient, nome=f"Ministero {index}", pec=f"ente-{index}@example.test", codice_fiscale=str(12345678901 + index))
+                              for index in range(2, 14))
+            expected_recipients = {(item["pec"], item["codice_fiscale"]) for item in structured}
+        elif identity == "omonimi":
+            structured.append(dict(structured[0], codice_fiscale="12345678902"))
+            expected_recipients.add((recipient_pec, "12345678902"))
+            expected_recipients.add(("", ""))
+        elif identity == "discordante":
+            expected_recipients.add(("", ""))
+        elif identity == "attore_omonimo":
+            structured[0]["ruolo"] = "Attore principale"
+            expected_recipients = {("", "")}
+        elif identity == "proiezione_duplicata":
+            expected_recipients.add(("", ""))
+        elif identity == "profilo_completo":
+            structured.append({"nome": "Cliente sintetico", "ruolo": "Ricorrente principale"})
+        elif identity in {"appello_parziale", "appello_completo", "appellato_senza_regola",
+                          "ruolo_ignoto_parziale", "ruolo_ignoto_completo"}:
+            structured[0]["ruolo"] = "Convenuto principale"
+            structured.append({"nome": "Parte distinta", "ruolo": "Consulente" if identity.startswith("ruolo_ignoto") else "Appellato principale",
+                               "pec": "parte-distinta@example.test", "codice_fiscale": "12345678902"})
+            expected_recipients.add(("parte-distinta@example.test", "12345678902"))
+            if identity.startswith("ruolo_ignoto") or identity == "appellato_senza_regola":
+                expected_recipients.add(("", ""))
+    with audit.connect() as conn:
+        previous = audit.latest_parsed_row(conn, ingest["id"])
+        parsed = json.loads(previous["parsed_json"])
+        # Versione acquisita del profilo sintetico: l'identità appartiene
+        # alla parte, mai agli header di trasporto o a una somiglianza del nome.
+        profile = parsed["procedural_profile"]
+        profile["parti_processuali"] = [recipient] if not structured else [
+            "Società diversa" if identity == "discordante" else "Ministero"]
+        if identity == "proiezione_duplicata":
+            profile["parti_processuali"].append("Ministero")
+        elif identity in {"tredicesimo_non_notificato", "tredici_completi"}:
+            profile["parti_processuali"] = [item["nome"] for item in structured]
+        elif identity == "profilo_completo":
+            profile["parti_processuali"] = ["Cliente sintetico", "Ministero"]
+        elif identity in {"appello_parziale", "appello_completo", "appellato_senza_regola",
+                          "ruolo_ignoto_parziale", "ruolo_ignoto_completo"}:
+            profile["parti_processuali"] = structured
+        profile["soggetti_parti"] = structured
+        conn.execute(
+            "INSERT INTO pec_parsed_versions "
+            "(id,message_id,version,parser_version,parsed_json,parsed_sha256,created_at,created_by) "
+            "VALUES (?,?,?,?,?,?,?,?)",
+            ("profilo-identificato", ingest["id"], previous["version"] + 1, previous["parser_version"],
+             canonical_json(parsed), sha256_json(parsed), previous["created_at"], "fixture-acquisizione-atti"),
+        )
     notification_id = "notifica-sentenza-abc"
     sent_message_id = "notifica-sentenza-abc@pec.example.test"
     documents = [
@@ -706,6 +811,7 @@ def test_pipeline_chiude_sentenza_429_se_prova_notifica_gia_presente(tmp_path: P
             "notification_id": notification_id,
             "message_id": sent_message_id,
             "recipient_pec": recipient_pec,
+            "recipient_fiscal_id": recipient_cf,
             "legal_basis": "Legge 53/1994",
         },
         {
@@ -720,8 +826,20 @@ def test_pipeline_chiude_sentenza_429_se_prova_notifica_gia_presente(tmp_path: P
             "notification_id": notification_id,
             "sent_message_id": sent_message_id,
             "recipient_pec": recipient_pec,
+            "recipient_fiscal_id": recipient_cf,
         },
     ]
+    if identity in {"tredicesimo_non_notificato", "tredici_completi", "appello_completo",
+                    "appellato_senza_regola", "ruolo_ignoto_completo"}:
+        # Il tredicesimo è una parte attesa anche quando non è mai stato
+        # notificato: la completezza non può dipendere da un taglio di pagina.
+        notified = structured[1:12] if identity == "tredicesimo_non_notificato" else structured[1:]
+        for index, person in enumerate(notified, start=2):
+            message_id = f"notifica-sentenza-{index}@pec.example.test"
+            for record in list(activities[:3]):
+                item = dict(record, recipient_pec=person["pec"], recipient_fiscal_id=person["codice_fiscale"])
+                item["message_id" if item.get("event_type") else "sent_message_id"] = message_id
+                activities.append(item)
     with sqlite3.connect(str(studio_db)) as conn:
         conn.execute(
             "UPDATE fascicoli SET documenti_json=?, attivita_json=? WHERE id=?",
@@ -738,13 +856,64 @@ def test_pipeline_chiude_sentenza_429_se_prova_notifica_gia_presente(tmp_path: P
 
     with audit.connect() as conn:
         rows = conn.execute(
-            "SELECT status, notification_case, resolution_code FROM pec_legal_notification_presidia WHERE tenant_id=?",
+            "SELECT id, status, notification_case, resolution_code, human_review_required "
+            "FROM pec_legal_notification_presidia WHERE tenant_id=?",
             (audit.tenant_id,),
         ).fetchall()
         assert len(rows) == 1
-        assert rows[0]["status"] == PresidioStatus.CLOSED.value
-        assert rows[0]["notification_case"] == "judgment_to_notify_review"
-        assert rows[0]["resolution_code"] == "proof_already_present"
+        completed = identity in {"pec", "cf", "soggetti", "tredici_completi", "profilo_completo", "appello_completo"}
+        assert rows[0]["status"] == (PresidioStatus.CLOSED if completed else PresidioStatus.DETECTED).value
+        assert rows[0]["notification_case"] == ("explicit_order" if identity.startswith("appello_") else "judgment_to_notify_review")
+        assert rows[0]["resolution_code"] == ("proof_already_present" if completed else "")
+        if not completed:
+            assert bool(rows[0]["human_review_required"])
+        saved = conn.execute(
+            "SELECT pec_address, fiscal_id FROM pec_legal_notification_recipients WHERE tenant_id=? AND presidio_id=?",
+            (audit.tenant_id, rows[0]["id"]),
+        ).fetchall()
+        assert {(item["pec_address"], item["fiscal_id"]) for item in saved} == expected_recipients
+        [event] = conn.execute("SELECT event_json FROM pec_legal_events WHERE tenant_id=? AND message_id=?",
+                               (audit.tenant_id, ingest["id"])).fetchall()
+        event_data = json.loads(event[0])
+        parties = event_data["procedimento"]
+        assert parties["parti"] == profile["parti_processuali"]
+        assert parties["soggetti_parti"] == structured
+        if identity.startswith("appello_"):
+            [candidate] = [item for item in event_data["notifications"] if item.get("creates_notification_candidate")]
+            assert {item["code"] for item in candidate["recipient_policies"]} == {
+                "LAV_435_NOTIFICA_DIECI_GIORNI", "LAV_435_NOTIFICA_VENTICINQUE_GIORNI",
+            }
+
+
+@pytest.mark.parametrize("source_case", ["altro_allegato", "fonti_omonime"])
+def test_policy_destinatari_non_si_trasferisce_da_una_fonte_diversa_o_ambigua(tmp_path, source_case):
+    from pct.pec_legal_event_understanding import build_legal_event_understanding
+
+    generic_order = "Il Giudice ordina di notificare il provvedimento alle parti indicate."
+    appeal_order = ("Corte d'Appello - Sezione Lavoro. Decreto ex art. 435 c.p.c. "
+                    "Fissa l'udienza per il 10 settembre 2026. Ordina all'appellante di notificare "
+                    "il ricorso in appello e il decreto agli appellati.")
+    attachments = [{"filename": "decreto.pdf", "text": appeal_order}]
+    if source_case == "altro_allegato":
+        attachments[0]["source_role"] = "previous_act"
+    else:
+        attachments.append({"filename": "decreto.pdf", "text": generic_order})
+    parties = [
+        {"nome": "Convenuto sintetico", "ruolo": "Convenuto", "pec": "convenuto@example.test"},
+        {"nome": "Appellato sintetico", "ruolo": "Appellato", "pec": "appellato@example.test"},
+    ]
+    understanding = build_legal_event_understanding({
+        "headers": {"date": "2026-07-16T13:00:00+02:00"},
+        "body_text": generic_order if source_case == "altro_allegato" else "",
+        "attachments": attachments, "procedural_profile": {"soggetti_parti": parties},
+    }, {})
+    [candidate] = [item for item in understanding["notifications"] if item.get("creates_notification_candidate")]
+    assert not candidate.get("recipient_policies")
+    audit = PecAuditRepository(tmp_path / "pec.sqlite", tenant_id="tenant-notifiche-test")
+    recipients = audit._notification_candidate_recipients(understanding, candidate)
+    assert {item.get("pec_address", "") for item in recipients} == {
+        "convenuto@example.test", "appellato@example.test", "",
+    }
 
 
 def test_due_notifiche_indipendenti_nello_stesso_fascicolo_non_chiudono_un_terzo_atto(tmp_path: Path) -> None:

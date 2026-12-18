@@ -4218,7 +4218,18 @@ def test_pct_deposit_da_ricondurre_non_crea_deposito_in_corso(tmp_path):
 
 def test_pct_acceptance_updates_fascicolo_rg_and_react_deposit_facts(tmp_path):
     from pct.fascicoli import GestioneFascicoli, TipoFascicolo
+    from tests.test_web_bootstrap import _cfg_web, _write_studio_config
+    from web.app import create_app
     from web.services.react_fascicoli_bridge import _deposits
+    from web.services.registro_letture_runtime import registro_consultivo, registro_corrente, tenant_corrente
+
+    _write_studio_config(tmp_path / "config" / "studio.json")
+    app = create_app({
+        **_cfg_web(tmp_path),
+        "MULTI_TENANT": False,
+        "REGISTRO_LETTURE_DB": str(tmp_path / "intelligence" / "registro_letture.db"),
+        "SENTENZA_ECONOMIC_DB": str(tmp_path / "economico" / "sentenza_economic.db"),
+    })
 
     fixtures = Path("tests/fixtures/pec")
     acceptance_xml = (fixtures / "esito_atto_accettazione_manuale.xml").read_text(encoding="utf-8")
@@ -4230,8 +4241,8 @@ def test_pct_acceptance_updates_fascicolo_rg_and_react_deposit_facts(tmp_path):
     )
     parsed = parse_pec_message(raw_mime)
     report = build_validation_report(parsed, [{"classification": "daticert", "filename": "daticert.xml"}])
-    fascicoli_db = tmp_path / "fascicoli.json"
-    fascicoli_docs = tmp_path / "documenti"
+    fascicoli_db = Path(app.config["FASCICOLI_DB"])
+    fascicoli_docs = Path(app.config["FASCICOLI_DOCS"])
     fascicoli = GestioneFascicoli(str(fascicoli_db), documents_dir=str(fascicoli_docs))
     fascicolo = fascicoli.nuovo(
         "Ricorso Punturiero",
@@ -4244,7 +4255,7 @@ def test_pct_acceptance_updates_fascicolo_rg_and_react_deposit_facts(tmp_path):
     )
     repo = PecAuditRepository(
         tmp_path / "pec_audit.sqlite",
-        tenant_id="default",
+        tenant_id="single-studio",
         fascicoli_db_path=fascicoli_db,
         fascicoli_docs_path=fascicoli_docs,
     )
@@ -4270,7 +4281,16 @@ def test_pct_acceptance_updates_fascicolo_rg_and_react_deposit_facts(tmp_path):
     assert "Message-ID deposito: <jpec1329.20260615160803.99187.407.1.1@pec.aruba.it>" in deposito.ricevuta_cancelleria
     assert "RG fascicolo aggiornato da EsitoAtto.xml: 1733/2026" in deposito.note
 
-    rows = _deposits(saved)
+    # La vista consulta il registro dello stesso studio, già preparato dal writer.
+    with app.app_context():
+        registro = registro_corrente()
+        try:
+            assert tenant_corrente() == repo.tenant_id == "single-studio"
+            assert registro.fatti(tenant_corrente(), saved.id) == []
+        finally:
+            registro.close()
+    with app.test_request_context(), registro_consultivo():
+        rows = _deposits(saved)
     assert rows[0]["roleNumber"] == "1733/2026"
     assert rows[0]["acceptedAt"] == "16/06/2026 07:35"
     assert rows[0]["acceptedBy"] == "cancelleria@giustiziapec.it"

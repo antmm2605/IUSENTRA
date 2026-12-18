@@ -1069,6 +1069,7 @@ def _document_notification_suggestion(
 def _document_from_fascicolo(
     documento: Any,
     *,
+    display_name: str = "",
     office_names: set[str] | None = None,
     office_hashes: set[str] | None = None,
     resolve_content_label: bool = False,
@@ -1121,8 +1122,9 @@ def _document_from_fascicolo(
     )
     return {
         "id": _text(getattr(documento, "id", "")) or name,
-        "label": label,
-        "nomeFile": name,
+        "label": display_name or label,
+        "titoloContenuto": label,
+        "nomeFile": display_name or name,
         "nomeOriginale": original_name,
         "descrizione": _display_text(description),
         "origine": origin,
@@ -1247,11 +1249,14 @@ def _fascicolo_option(fascicolo: Any, *, cliente: Any = None, soggetti_repo: Any
         for item in pec_evidence
         if item.get("acquisito") and _text(item.get("hashSha256"))
     }
-    raw_documents = list(getattr(fascicolo, "documenti", []) or [])[:60]
-    document_texts = _document_ai_texts_for_fascicolo(fascicolo, raw_documents)
+    from web.services.preparazione_udienza_documenti import nomi_documenti
+    display_names = nomi_documenti(fascicolo)
+    raw_documents = [d for d in getattr(fascicolo, "documenti", []) or [] if not getattr(d, "eliminato_il", "")]
+    document_texts = _document_ai_texts_for_fascicolo(fascicolo, raw_documents[:60])
     documents = [
         _document_from_fascicolo(
             documento,
+            display_name=display_names.get(str(getattr(documento, "id", "")), ""),
             office_names=office_names,
             office_hashes=office_hashes,
             extracted_text=document_texts.get(_text(getattr(documento, "id", "")), ""),
@@ -1438,12 +1443,18 @@ def build_react_notifiche_legali_practice_documents_payload(
     fascicolo = _resolve_fascicolo(repo, id_fascicolo) if repo is not None else None
     if fascicolo is None:
         return _sanitize_ui_payload({"ok": False, "message": "Pratica non trovata.", "documenti": []})
-    raw_documents = list(getattr(fascicolo, "documenti", []) or [])
+    from web.services.preparazione_udienza_documenti import nomi_documenti
+    display_names = nomi_documenti(fascicolo)
+    raw_documents = [d for d in getattr(fascicolo, "documenti", []) or [] if not getattr(d, "eliminato_il", "")]
     requested = {_text(item).strip().lower() for item in (selected_document_ids or []) if _text(item).strip()}
     if requested:
+        aliases = requested - {_text(d.id).strip().lower() for d in raw_documents if getattr(d, "id", None)}
+
         def _matches_requested_document(documento: Any) -> bool:
+            if _text(getattr(documento, "id", "")).strip().lower() in requested:
+                return True
             values = {
-                _text(getattr(documento, "id", "")),
+                display_names.get(str(getattr(documento, "id", "")), ""),
                 _text(getattr(documento, "nome", "")),
                 _text(getattr(documento, "titolo", "")),
                 _text(getattr(documento, "nome_portale", "")),
@@ -1453,19 +1464,18 @@ def build_react_notifiche_legali_practice_documents_payload(
                 _text(getattr(documento, "codice_portale", "")),
                 _text(getattr(documento, "riferimento_portale", "")),
             }
-            return any(value.strip().lower() in requested for value in values if value.strip())
+            return any(value.strip().lower() in aliases for value in values if value.strip())
 
         raw_documents = [documento for documento in raw_documents if _matches_requested_document(documento)]
-    else:
-        raw_documents = raw_documents[:40]
-    document_texts = _document_ai_texts_for_fascicolo(fascicolo, raw_documents)
+    document_texts = _document_ai_texts_for_fascicolo(fascicolo, raw_documents[:40])
     documents = [
         _document_from_fascicolo(
             documento,
-            resolve_content_label=True,
+            display_name=display_names.get(str(getattr(documento, "id", "")), ""),
+            resolve_content_label=bool(requested) or index < 40,
             extracted_text=document_texts.get(_text(getattr(documento, "id", "")), ""),
         )
-        for documento in raw_documents
+        for index, documento in enumerate(raw_documents)
     ]
     return _sanitize_ui_payload({
         "ok": True,

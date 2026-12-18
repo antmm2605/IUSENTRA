@@ -116,7 +116,7 @@ export function ExistingWorkWindows() {
   const [nodes, setNodes] = useState<ExistingWindowEntry[]>([])
   useEffect(() => {
     const scan = () => {
-      const next = [...document.querySelectorAll<HTMLElement>('[role="dialog"]:not(.iu-managed-window)')].filter((node) => node.dataset.windowMinimized === 'true' || (node.getBoundingClientRect().width > 0 && node.getBoundingClientRect().height > 0 && getComputedStyle(node).visibility !== 'hidden' && node.getAttribute('aria-hidden') !== 'true')).map(node => {
+      const next = [...document.querySelectorAll<HTMLElement>('[role="dialog"]:not(.iu-managed-window):not([data-iu-finestra-libera])')].filter((node) => node.dataset.windowMinimized === 'true' || (node.getBoundingClientRect().width > 0 && node.getBoundingClientRect().height > 0 && getComputedStyle(node).visibility !== 'hidden' && node.getAttribute('aria-hidden') !== 'true')).map(node => {
         const pane = (node.querySelector(':scope > [class*="__box"], :scope > [class*="-box"], :scope > [class*="__panel"], :scope > section') as HTMLElement | null) || node
         return { node, pane, header: pane.querySelector<HTMLElement>(':scope > header'), title: node.getAttribute('aria-label') || node.querySelector('h1,h2,h3,strong')?.textContent || 'Attività dello studio' }
       })

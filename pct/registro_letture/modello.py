@@ -78,6 +78,19 @@ def impronta_inventario(oggetti: Iterable[Oggetto | dict[str, Any]]) -> str:
     return hashlib.sha256(json.dumps(righe, ensure_ascii=False, separators=(",", ":")).encode("utf-8")).hexdigest()
 
 
+def errore_storico_scadenze_pdf(lettore: str, stato: str, esito: Any) -> bool:
+    """Il vecchio catch PDF dichiarava letto questo preciso errore senza risultati."""
+    if lettore != "scadenze_pdf" or stato != "letto":
+        return False
+    if isinstance(esito, str):
+        try:
+            esito = json.loads(esito)
+        except (TypeError, ValueError):
+            return False
+    return (isinstance(esito, dict) and esito.get("candidati") == []
+            and esito.get("errore") == "documento non leggibile")
+
+
 @dataclass(slots=True)
 class Lettura:
     tipo: str

@@ -191,7 +191,7 @@ def ragiona(fonti: FontiCausa) -> Causa:
         oggi=oggi, fascicolo=dict(fonti.fascicolo), consegne_verificate=fonti.consegne_verificate,
         notifiche_storiche=notifiche_storiche, prove_notifiche_storiche=prove_notifiche_storiche,
         termini_lunghi_prudenziali=termini_lunghi_prudenziali(atti, fonti.documenti, fonti.scadenze),
-        collegati=list(fonti.collegati or []),
+        collegati=list(fonti.collegati or []), decorrenze_notifica=list(fonti.decorrenze_notifica),
     )
     conclusioni = conclusioni_termini(ctx) + conclusioni_lavoro(ctx) + conclusioni_monitorio(ctx) + conclusioni_riti_non_civili(ctx) + conclusioni_sentenza(ctx)
     titolo, collegamenti_titolo = conclusioni_titolo(ctx)

@@ -896,6 +896,9 @@ class Scadenza:
     @staticmethod
     def from_dict(data: Dict[str, Any]) -> "Scadenza":
         payload = dict(data or {})
+        # Una rilettura non è una nuova creazione: la data storica assente
+        # resta ignota e non modifica la revisione in base all’ora del caricamento.
+        payload.setdefault("creata_il", "")
         payload["tipo"] = TipoTermine(payload.get("tipo", TipoTermine.ALTRO.value) if payload.get("tipo") in {e.value for e in TipoTermine} else TipoTermine.ALTRO.value)
         payload["priorita"] = PrioritaTermine(payload.get("priorita", PrioritaTermine.MEDIA.value) if payload.get("priorita") in {e.value for e in PrioritaTermine} else PrioritaTermine.MEDIA.value)
         payload["stato"] = StatoTermine(payload.get("stato", StatoTermine.APERTO.value) if payload.get("stato") in {e.value for e in StatoTermine} else StatoTermine.APERTO.value)
@@ -1256,7 +1259,7 @@ class GestioneScadenziario:
         """Proposte in attesa di conferma professionale, dalla piu' vicina."""
 
         proposte = [s for s in self._scadenze.values() if s.stato == StatoTermine.BOZZA]
-        return sorted(proposte, key=lambda s: (s.data_scadenza or "9999-12-31", s.creata_il))
+        return sorted(proposte, key=lambda s: (s.data_scadenza or "9999-12-31", s.creata_il or ""))
 
     def conferma_bozza(self, id_sc: str, *, attore: str = "") -> Scadenza:
         """Promuove una proposta a scadenza operativa (BOZZA -> APERTO)."""

@@ -4,6 +4,10 @@ from __future__ import annotations
 
 from types import SimpleNamespace
 
+import pytest
+
+from pct.registro_letture.controller_modello import PresidiNonDisponibili
+
 from web.services import archivio_letture_runtime, catalogo_archivio_runtime, rag_archivio_runtime
 
 
@@ -14,8 +18,8 @@ def test_rag_lento_non_fa_fallire_il_catalogo(monkeypatch):
         raise RuntimeError("Indicizzazione semantica del fascicolo non terminata")
 
     monkeypatch.setattr(rag_archivio_runtime, "aggiorna_rag_da_archivio", lento)
-    esito = archivio_letture_runtime._aggiorna_catalogo_sql(SimpleNamespace(id="F-1"), registro=None)
-    assert esito["status"] == "updated" and esito["rag"]["status"] == "rinviato"
+    with pytest.raises(PresidiNonDisponibili, match="Indice di Lex"):
+        archivio_letture_runtime._aggiorna_catalogo_sql(SimpleNamespace(id="F-1"), registro=None)
     monkeypatch.setattr(rag_archivio_runtime, "aggiorna_rag_da_archivio", lambda f, r: {"chunks": 3})
     assert archivio_letture_runtime._aggiorna_catalogo_sql(SimpleNamespace(id="F-1"), registro=None)["rag"] == {"chunks": 3}
 
@@ -34,7 +38,7 @@ def test_la_lettura_consegna_i_frammenti_alla_coda_di_manutenzione(monkeypatch, 
     repo = SimpleNamespace(backend_kind="sqlite")
     monkeypatch.setattr(local_ai_service, "get_local_ai_service", lambda: rag)
     monkeypatch.setattr(document_intelligence_runtime, "document_ai_tenant_id", lambda: "studio")
-    monkeypatch.setattr(document_intelligence_runtime, "build_document_ai_service", lambda: SimpleNamespace(repository=repo))
+    monkeypatch.setattr(document_intelligence_runtime, "build_document_ai_service", lambda **kwargs: SimpleNamespace(repository=repo))
     monkeypatch.setattr(rag_archivio_runtime, "indicizza_testi_archivio",
                         lambda fascicolo, repository, rag, registro, tenant: {"chunks": 3})
     report = rag_archivio_runtime.aggiorna_rag_da_archivio(SimpleNamespace(id="F-1"), registro=None)

@@ -8,12 +8,12 @@ La mappa collega endpoint Flask reali, pagine App V2 e contratti OpenAPI. Gli en
 
 ## Sommario
 
-- Endpoint React API contrattualizzati: 482.
-- Endpoint P0/P1 contrattualizzati: 410.
+- Endpoint React API contrattualizzati: 488.
+- Endpoint P0/P1 contrattualizzati: 416.
 - Endpoint con provider verification 200 rappresentativa: 31.
-- Endpoint con provider verification auth-error: 439.
+- Endpoint con provider verification auth-error: 444.
 - Endpoint pubblici della pagina di accesso (stato 200, scritture in errore sicuro senza credenziali): 3.
-- Endpoint pubblici Portale Cliente verificati con errore sicuro senza token valido: 40.
+- Endpoint pubblici Portale Cliente verificati con errore sicuro senza token valido: 41.
 - Endpoint P2/P3: mappati e completi per autenticazione/errori; success-body da raffinare quando la pagina passa a priorita superiore.
 
 | Area | Endpoint | Metodo | Pagina | Priorita | OpenAPI | Provider Test | RBAC | Flag | Tenant | Stato |
@@ -38,6 +38,7 @@ La mappa collega endpoint Flask reali, pagine App V2 e contratti OpenAPI. Gli en
 | Portale cliente con link personale | `/api/v1/pubblico/portale/{token}/documenti` | `GET` | Portale cliente con link personale | P1 | complete | client-token-error | `token del link valido (410 se scaduto) + permessi della scheda portale` | `n/a` | current_tenant | complete-client-token-error |
 | Portale cliente con link personale | `/api/v1/pubblico/portale/{token}/documenti/upload` | `POST` | Portale cliente con link personale | P1 | complete | client-token-error | `token del link valido (410 se scaduto) + permessi della scheda portale` | `n/a` | current_tenant | complete-client-token-error |
 | Portale cliente con link personale | `/api/v1/pubblico/portale/{token}/economici` | `GET` | Portale cliente con link personale | P1 | complete | client-token-error | `token del link valido (410 se scaduto) + permessi della scheda portale` | `n/a` | current_tenant | complete-client-token-error |
+| Portale cliente con link personale | `/api/v1/pubblico/portale/{token}/lex-audio` | `POST` | Portale cliente con link personale | P1 | complete | client-token-error | `token del link valido (410 se scaduto) + permessi della scheda portale` | `n/a` | current_tenant | complete-client-token-error |
 | Portale cliente con link personale | `/api/v1/pubblico/portale/{token}/preventivi/{id_preventivo}/accetta` | `POST` | Portale cliente con link personale | P1 | complete | client-token-error | `token del link valido (410 se scaduto) + permessi della scheda portale` | `n/a` | current_tenant | complete-client-token-error |
 | Portale cliente con link personale | `/api/v1/pubblico/portale/{token}/privacy` | `GET` | Portale cliente con link personale | P1 | complete | client-token-error | `token del link valido (410 se scaduto) + permessi della scheda portale` | `n/a` | current_tenant | complete-client-token-error |
 | Portale cliente con link personale | `/api/v1/pubblico/portale/{token}/privacy` | `POST` | Portale cliente con link personale | P1 | complete | client-token-error | `token del link valido (410 se scaduto) + permessi della scheda portale` | `n/a` | current_tenant | complete-client-token-error |
@@ -123,6 +124,8 @@ La mappa collega endpoint Flask reali, pagine App V2 e contratti OpenAPI. Gli en
 | Portale Cliente | `/api/v1/ui/client-portal/studio/settings` | `POST` | Portale Cliente | P1 | verified | success+auth-error | `clienti.leggi/scrivi oppure invito cliente valido` | `n/a` | current_tenant | verified |
 | Portale Cliente | `/api/v1/ui/client-portal/studio/signature-requests` | `POST` | Portale Cliente | P1 | complete | auth-error | `clienti.leggi/scrivi oppure invito cliente valido` | `n/a` | current_tenant | complete-auth-error |
 | Portale Cliente | `/api/v1/ui/client-portal/studio/signature-requests/upload` | `POST` | Portale Cliente | P1 | complete | auth-error | `clienti.leggi/scrivi oppure invito cliente valido` | `n/a` | current_tenant | complete-auth-error |
+| Portale Cliente | `/api/v1/ui/client-portal/studio/windows` | `GET` | Portale Cliente | P1 | complete | auth-error | `clienti.leggi/scrivi oppure invito cliente valido` | `n/a` | current_tenant | complete-auth-error |
+| Portale Cliente | `/api/v1/ui/client-portal/studio/windows` | `POST` | Portale Cliente | P1 | complete | auth-error | `clienti.leggi/scrivi oppure invito cliente valido` | `n/a` | current_tenant | complete-auth-error |
 | Clienti | `/api/v1/ui/clienti` | `GET` | Clienti (/app/anagrafiche) | P1 | verified | success+auth-error | `sessione/API tenant-aware` | `routes.appV2.clients.list` | current_tenant | verified |
 | Clienti | `/api/v1/ui/clienti/{id_cliente}/cartella` | `GET` | Clienti | P1 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
 | Clienti | `/api/v1/ui/clienti/{id_cliente}/modifica` | `GET` | Clienti | P1 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
@@ -315,6 +318,9 @@ La mappa collega endpoint Flask reali, pagine App V2 e contratti OpenAPI. Gli en
 | Notifiche legali | `/api/v1/ui/notifiche-legali/modelli-relata` | `POST` | Notifiche legali | P1 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
 | Notifiche legali | `/api/v1/ui/notifiche-legali/non-pec` | `POST` | Notifiche legali | P1 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
 | Notifiche legali | `/api/v1/ui/notifiche-legali/notifica` | `POST` | Notifiche legali | P1 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
+| Notifiche legali | `/api/v1/ui/notifiche-legali/originali-notificati` | `GET` | Notifiche legali | P1 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
+| Notifiche legali | `/api/v1/ui/notifiche-legali/originali-notificati/{plan_id}/{attachment_id}` | `GET` | Notifiche legali | P1 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
+| Notifiche legali | `/api/v1/ui/notifiche-legali/originali-notificati/{plan_id}/{attachment_id}/scheda.pdf` | `GET` | Notifiche legali | P1 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
 | Notifiche legali | `/api/v1/ui/notifiche-legali/pratiche/{id_fascicolo}` | `GET` | Notifiche legali | P1 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
 | Notifiche legali | `/api/v1/ui/notifiche-legali/pratiche/{id_fascicolo}/documenti` | `GET` | Notifiche legali | P1 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |
 | Notifiche legali | `/api/v1/ui/notifiche-legali/reginde` | `GET` | Notifiche legali | P1 | complete | auth-error | `sessione/API tenant-aware` | `n/a` | current_tenant | complete-auth-error |

@@ -30,12 +30,35 @@ def test_date_diverse_non_vengono_scelte_in_ordine():
 
 
 def test_fonti_concordanti_e_qualita_della_data():
+    scheda = {
+        'id': 'SINTETICA_QUALITA_DATA', 'titolo': 'Qualità della fonte',
+        'campi': [{'campo': 'termine', 'etichetta': 'Termine sintetico',
+                   'obbligatorio': True, 'fonte': {'tipo': 'calcolo', 'regola': 'Durata sintetica di quaranta giorni.',
+                   'termine': dict(base='udienza', giorni=40, direzione='avanti', feriale=True)}}],
+        'scrive_lex': [], 'astensione': [], 'base_normativa': [],
+    }
     for stato, atteso in [('plausibile', True), ('verificata', False), ('corretta', False)]:
-        dati = risolvi_scheda(scheda_per_template('MON_011'), {},
-                             fatti=[fatto('2026-07-20', stato, campo='notifica')], oggi=date(2026, 10, 19))
-        voce = next(c for c in dati['campi'] if c['campo'] == 'scadenza_opposizione')
+        dati = risolvi_scheda(scheda, {}, fatti=[fatto('2026-07-20', stato)], oggi=date(2026, 10, 19))
+        voce = next(c for c in dati['campi'] if c['campo'] == 'termine')
         assert voce['valore'] == '29/09/2026' and voce['verifica_avvocato'] is atteso
     assert data_base(TERMINE, [fatto('2027-04-18'), fatto('2027-04-18')]) == date(2027, 4, 18)
+
+
+def test_qualita_della_data_non_sostituisce_la_qualificazione_della_notifica():
+    from tests.test_decorrenze_notifica41 import evento_qualificato
+
+    for stato in ('plausibile', 'verificata', 'corretta'):
+        fatti = [fatto('2026-07-20', stato, campo='notifica')]
+        dati = risolvi_scheda(scheda_per_template('MON_011'), {}, fatti=fatti, oggi=date(2026, 10, 19))
+        voce = next(c for c in dati['campi'] if c['campo'] == 'scadenza_opposizione')
+        assert 'valore' not in voce and voce['verifica_avvocato'] is True
+
+        qualificata = evento_qualificato('2026-07-20')
+        dati = risolvi_scheda(scheda_per_template('MON_011'), {}, fatti=fatti,
+                             oggi=date(2026, 10, 19), decorrenze_notifica=[qualificata])
+        voce = next(c for c in dati['campi'] if c['campo'] == 'scadenza_opposizione')
+        assert voce['valore'] == '29/09/2026' and voce['verifica_avvocato'] is False
+        assert voce['fonti_decorrenza'] and voce['data_base'] == '2026-07-20'
 
 
 def test_notifica_non_prova_comunicazione():

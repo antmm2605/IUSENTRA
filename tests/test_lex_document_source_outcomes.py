@@ -76,6 +76,7 @@ def test_esito_sql_con_nome_pec_e_impronta_cambiata(tmp_path, monkeypatch):
         result = DocumentAIIndexer(service).process(tenant_id="tenant-a", fascicolo_id="fas-1",
             sources=[source], user_context=_context())
         obj = Oggetto(tipo="documento", oggetto_id=source.source_id, nome=source.filename, sha256=source.sha256)
+        registro.registra_inventario("tenant-a", "fas-1", [obj])
         with Flask(__name__).app_context():
             _registra_indice_documentale({"registro": registro, "tenant": "tenant-a", "oggetti": [obj], "impronta": "inventory"},
                 result.summary, [source], service=service, tenant_id="tenant-a", fascicolo_id="fas-1", user_context=_context())

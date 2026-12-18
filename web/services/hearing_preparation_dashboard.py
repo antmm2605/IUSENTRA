@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from web.services.agenda_note_sostitutive import agenda_readings
+
 from datetime import date, datetime
 from typing import Any
 
@@ -288,7 +290,7 @@ def build_hearing_preparation_dashboard(selected_fascicolo_id: str = "") -> dict
     fascicoli_manager = get_fascicoli()
     clienti_manager = get_clienti()
     soggetti_manager = get_soggetti()
-    agenda_items = get_agenda().tutti()
+    agenda_items = agenda_readings(get_agenda().tutti())
     scadenze_tutte = get_scadenziario().tutte(solo_aperte=False)
     wizard_manager = get_wizard_pro()
 

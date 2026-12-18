@@ -35,6 +35,7 @@ class Contesto:
     collegamenti_trovati: list[dict] = field(default_factory=list)
     prove_notifiche_storiche: dict[str, dict] = field(default_factory=dict)
     termini_lunghi_prudenziali: dict[str, str] = field(default_factory=dict)
+    decorrenze_notifica: list[dict] = field(default_factory=list)
 
     def atto(self, oggetto_id: str) -> Atto | None:
         return next((a for a in self.atti if a.id == oggetto_id), None)

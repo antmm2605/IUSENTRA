@@ -112,6 +112,7 @@ def test_rotta_anteprima_applica_sul_documento_e_porta_alla_firma(tmp_path):
         contenuto = get_fascicoli().percorso_documento_lettura(fascicolo.id, documento.id).read_bytes()
     assert [d.nome for d in documenti] == ["Procura.pdf"] and len(aggiornato.versioni) == 1
     assert "ATTESTAZIONE DI CONFORMITA" in " ".join(_testo(contenuto))
+    assert "Procura.pdf" in " ".join(_testo(contenuto))
 
 
 def test_pdfa_registrato_sul_documento_e_pulsante_nascosto():

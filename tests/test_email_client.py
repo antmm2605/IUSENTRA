@@ -3936,3 +3936,27 @@ def test_lex_ricerca_pec_per_testo_cartella_allegati_e_periodo(tmp_path):
         pec = sql_mailbox(cfg["EMAIL_CASELLA_DB"])
         assert pec.get("OK").stato == StatoEmail.LETTA
         assert pec.get("NESSUNO").stato == StatoEmail.NON_LETTA
+
+
+def test_pec_download_nome_mime_su_due_righe(tmp_path):
+    from web.app import create_app
+
+    cfg = _cfg_web(tmp_path)
+    ge = sql_mailbox(cfg["EMAIL_CASELLA_DB"])
+    ge.aggiungi(EmailRicevuta(
+        id="MAIL-FOLD", cartella="INBOX", stato=StatoEmail.LETTA,
+        mittente="tribunale@example.test", oggetto="Allegato PEC", data="2026-12-12T13:38:00",
+        allegati=[{"nome": "Comparsa\r\n\tconclusionale.pdf.p7m.zip",
+                   "mime": "application/zip", "percorso_rel": "MAIL-FOLD/atto.zip",
+                   "nome_file": "atto.zip"}],
+    ))
+    path = Path(cfg["EMAIL_CASELLA_DB"]).parent / "allegati" / "MAIL-FOLD" / "atto.zip"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(b"PK\x03\x04contenuto")
+    app = create_app(cfg)
+    with app.test_client() as client:
+        _autentica_admin_session(app, client, cfg)
+        response = client.get("/email/messaggio/MAIL-FOLD/allegato/0?download=1")
+        assert response.status_code == 200
+        assert response.data == path.read_bytes()
+        assert response.headers["Content-Disposition"] == 'attachment; filename="Comparsa conclusionale.pdf.p7m.zip"'

@@ -99,24 +99,30 @@ class OCRRuntime:
 
 
 def _registro_per_job(id_fasc: str, id_doc: str, hash_sha256: str) -> tuple[str | None, str]:
-    """Studio e percorso del registro per il job; (None, "") se il documento e' gia' letto dall'OCR."""
-    try:
-        from pct.registro_letture import Oggetto
-        from web.services.registro_letture_runtime import percorso_registro, registro_corrente, tenant_corrente
+    """Accoda soltanto una fonte corrente; gli errori richiedono il target esplicito."""
+    if not has_app_context():
+        return "", ""  # Coda programmatica: il worker richiederà il proprietario esplicito.
+    from web.services.registro_letture_runtime import (
+        aggiorna_inventario, percorso_registro, registro_corrente, tenant_corrente,
+    )
+    from pct.document_intelligence.reading_controller import valid_digest
+    from pct.registro_letture.controller_modello import FonteSuperata
 
-        tenant = tenant_corrente()
-        registro = registro_corrente()
-        oggetto = registro.oggetto(tenant, id_fasc, "documento", id_doc)
-        if oggetto is None:
-            oggetto = Oggetto(tipo="documento", oggetto_id=str(id_doc), sha256_archivio=str(hash_sha256 or ""))
-        if str(hash_sha256 or "").strip().lower() == str(oggetto.sha256_archivio or "").strip().lower():
-            if not registro.da_leggere(tenant, id_fasc, "ocr", oggetti=[oggetto]):
-                return None, ""
-        return tenant, percorso_registro()
-    except Exception:
-        if has_app_context():
-            raise
-        return "", ""
+    tenant, registry = tenant_corrente(), registro_corrente()
+    obj = registry.oggetto(tenant, id_fasc, "documento", id_doc)
+    if obj is None:
+        from web.helpers import get_fascicoli
+        case = get_fascicoli().get(id_fasc)
+        if case is None or not any(str(doc.id) == str(id_doc) for doc in case.documenti):
+            raise FonteSuperata("ocr_fonte_non_inventariata")
+        aggiorna_inventario(case, registro=registry, con_pec=False)
+        obj = registry.oggetto(tenant, id_fasc, "documento", id_doc)
+    digest = str(hash_sha256 or "").strip().lower()
+    if obj is None or not valid_digest(digest) or digest not in {obj.sha256, obj.sha256_archivio}:
+        raise FonteSuperata("ocr_impronta_non_corrente")
+    if not registry.da_leggere(tenant, id_fasc, "ocr", oggetti=[obj]):
+        return None, ""
+    return tenant, percorso_registro()
 
 
 class _NullLock:

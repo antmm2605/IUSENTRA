@@ -1,0 +1,253 @@
+"""Operazioni dette a voce nel colloquio con Lex, eseguite solo con la conferma esplicita dell'avvocato.
+
+Le operazioni le esegue Lex AI con i suoi comandi governati (permessi, controlli di sovrapposizione,
+codice di conferma monouso con scadenza: ``lex/conferme_operazioni.py``). Qui si fanno due cose sole:
+
+1. si traduce una richiesta parlata («fissami un appuntamento con Mario Rossi domani alle 16») nel
+   comando scritto che Lex AI riconosce («crea un appuntamento “Incontro con Mario Rossi” il
+   18/12/2026 alle 16:00; cliente <id>»), senza inventare dati: se manca il giorno o l'ora si chiede;
+2. la proposta di Lex AI (scheda e pulsante «Conferma…») diventa una domanda a voce: il comando di
+   conferma resta nel contesto firmato del colloquio e parte solo dopo un «sì» esplicito.
+"""
+from __future__ import annotations
+
+import re
+from datetime import date, datetime
+
+_SI = {"si", "si grazie", "confermo", "conferma", "si confermo", "si conferma", "va bene", "procedi", "si procedi",
+       "certo", "esatto", "ok", "ok confermo", "perfetto", "si va bene", "d accordo", "si d accordo", "fallo", "vai"}
+_NO = {"no", "no grazie", "annulla", "lascia stare", "non confermare", "aspetta", "lascia perdere", "no lascia stare",
+       "non farlo", "fermati", "no annulla"}
+_RICHIESTA = re.compile(
+    r"\b(?:fiss|prenot|cre|mett|programm|segn|inser|aggiung|registr)\w*(?: in agenda)?\s+"
+    r"(?:(?:mi|ci)\s+)?(?:un |una |un['’] ?)?(appuntamento|incontro|riunione|udienza|promemoria|consulenza|telefonata)\b(.*)",
+    re.IGNORECASE)
+_ORA = re.compile(r"\b(?:alle|ore|per le)\s+(\d{1,2})(?:(?:[:.]|\s+e\s+)(\d{1,2}))?\b", re.IGNORECASE)
+_GIORNI = re.compile(r"\b(?:oggi|domani|dopodomani|luned[iì]|marted[iì]|mercoled[iì]|gioved[iì]|venerd[iì]|sabato|domenica|"
+                     r"\d{1,2}(?:/\d{1,2}(?:/\d{2,4})?| (?:gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|"
+                     r"settembre|ottobre|novembre|dicembre)))\b.*", re.IGNORECASE)
+
+
+def risposta_conferma(q: str) -> str:
+    """«si», «no» oppure "" se la frase non risponde alla domanda di conferma."""
+    if q in _SI:
+        return "si"
+    if q in _NO:
+        return "no"
+    return ""
+
+
+def comando_appuntamento(question: str, oggi: date) -> tuple[str, str]:
+    """(comando per Lex AI, domanda di chiarimento). Uno dei due è vuoto; entrambi vuoti se non è un appuntamento."""
+    from web.services.lex_colloquio_studio import Clarify, norm, period
+
+    richiesta = _RICHIESTA.search(question)
+    if not richiesta:
+        return "", ""
+    genere, resto = richiesta[1].lower(), richiesta[2]
+    q = norm(resto)
+    if not _GIORNI.search(resto):
+        return "", "Per quale giorno lo fisso?"
+    ora = _ORA.search(resto)
+    if not ora:
+        return "", "A che ora?"
+    try:
+        giorno, _ = period(q, oggi, "appuntamenti")
+    except Clarify as exc:
+        return "", str(exc)
+    hh, mm = int(ora[1]), int(ora[2] or 0)
+    if not (0 <= hh <= 23 and 0 <= mm <= 59) or giorno < oggi:
+        return "", "Mi ripete giorno e ora? Non riesco a fissarli così."
+    con = re.search(r"\bcon\s+(.+)", resto, re.IGNORECASE)
+    persona = ""
+    if con:
+        persona = _GIORNI.split(con[1])[0]
+        persona = _ORA.split(persona)[0].strip(" ,.;")
+    etichetta = {"appuntamento": "Incontro", "consulenza": "Consulenza", "telefonata": "Telefonata",
+                 "riunione": "Riunione", "incontro": "Incontro", "udienza": "Udienza", "promemoria": "Promemoria"}[genere]
+    titolo = f"{etichetta} con {persona}" if persona else etichetta
+    if len(titolo) < 4:
+        return "", "Che titolo do all’appuntamento?"
+    categoria = {"udienza": "un’udienza", "promemoria": "un promemoria"}.get(genere, "un appuntamento")
+    comando = f"crea {categoria} “{titolo}” il {giorno:%d/%m/%Y} alle {hh:02d}:{mm:02d}"
+    cliente = _cliente_unico(persona)
+    if cliente:
+        comando += f"; cliente {cliente}"
+    return comando, ""
+
+
+def _cliente_unico(persona: str) -> str:
+    """ID del cliente visibile che corrisponde al nome detto, solo se è uno e uno solo."""
+    from web import helpers
+    from web.services import lex_colloquio_fonti as db
+    from web.services.lex_colloquio_studio import matches, norm
+
+    parole = [w for w in norm(persona).split() if len(w) > 2 and w not in {"cliente", "signor", "signora", "dottor", "avvocato"}]
+    if not parole or not db.allowed("clienti.leggi"):
+        return ""
+    candidati = [c for c in helpers.get_clienti().tutti() if matches(parole, c.nome_completo)]
+    return candidati[0].id if len(candidati) == 1 else ""
+
+
+def _valore_parlabile(valore: str) -> str:
+    """Date ISO delle schede di Lex AI nella forma che lo strato voce sa dire («il 18/12/2026 alle 16:00»)."""
+    try:
+        quando = datetime.fromisoformat(valore)
+    except ValueError:
+        return valore
+    return f"il {quando:%d/%m/%Y alle %H:%M}" if "T" in valore else f"il {quando:%d/%m/%Y}"
+
+
+def _iso(valore: str) -> str:
+    """«21/12/2026 10:00» → «2026-12-21T10:00»; i valori già ISO o non data restano come sono."""
+    m = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{4})(?:[ T](\d{1,2}:\d{2}))?", valore.strip())
+    if not m:
+        return valore
+    return f"{m[3]}-{int(m[2]):02d}-{int(m[1]):02d}" + (f"T{m[4]}" if m[4] else "")
+
+
+def proposta(blocchi: list) -> tuple[str, str, str]:
+    """(riepilogo scritto, domanda parlata, comando di conferma) di una proposta di Lex AI, o tre vuoti."""
+    comando, etichetta = "", ""
+    for blocco in blocchi or []:
+        for voce in (blocco.get("items") or []) if isinstance(blocco, dict) and blocco.get("type") == "actions" else []:
+            if isinstance(voce, dict) and voce.get("requires_confirmation") and voce.get("prompt"):
+                comando, etichetta = str(voce["prompt"]), str(voce.get("label") or "")
+    if not comando:
+        return "", "", ""
+    scheda = next((b for b in blocchi if isinstance(b, dict) and b.get("type") == "client_card"), {})
+    titolo = str(scheda.get("title") or "").strip()
+    campi = {str(c.get("label")): str(c.get("value")) for c in scheda.get("fields") or []
+             if isinstance(c, dict) and c.get("value")}
+    righe = [f"{k}: {_valore_parlabile(v) if k.startswith('Data') else v}" for k, v in campi.items()]
+    scritto = (f"Proposta: {titolo}. " if titolo else "Proposta pronta. ") + "; ".join(righe) + \
+        f". Per procedere dica «sì, confermo»."
+    azione = etichetta.lower().replace("conferma ", "")
+    nuova = next((v for k, v in campi.items() if "propost" in k.lower() or k.lower().startswith("nuova data")), "")
+    quando = campi.get("Data e ora") or campi.get("Scadenza") or ""
+    dettagli = []
+    for chiave in ("Cliente", "Fascicolo", "Luogo"):
+        if campi.get(chiave):
+            dettagli.append(("con " if chiave == "Cliente" else ("per " if chiave == "Fascicolo" else "presso ")) + campi[chiave])
+    nome = f"«{titolo}»" if titolo else "l’operazione"
+    if "spostamento" in azione and nuova:
+        parlato = f"Sposto {nome} a {_valore_parlabile(_iso(nuova))}"
+    elif "completamento" in azione:
+        parlato = f"Segno come completata {nome}" + (f", {', '.join(dettagli[1:2] or dettagli[:1])}" if dettagli else "")
+    elif "eliminazione" in azione or "annullamento" in azione:
+        parlato = f"Elimino {nome}"
+    else:
+        parlato = f"Ho preparato {nome}" + (f", {_valore_parlabile(_iso(quando))}" if quando else "") + \
+            (", " + ", ".join(dettagli) if dettagli else "")
+    parlato += ". Confermo?"
+    return scritto, parlato, comando
+
+
+def esito_parlato(testo: str) -> str:
+    """Esito di un'operazione confermata, detto in breve."""
+    if re.search(r"aggiunto all’Agenda|aggiunto all'Agenda", testo):
+        return "Fatto, l’ho inserito in agenda."
+    if m := re.search(r"Ho registrato (?:(\d+) h)?\s*(?:(\d+) min)? in Ore lavorate", testo):
+        ore, minuti = int(m[1] or 0), int(m[2] or 0)
+        durata = " e ".join(x for x in ((f"{ore} {'ora' if ore == 1 else 'ore'}" if ore else ""),
+                                         (f"{minuti} minuti" if minuti else "")) if x)
+        return f"Fatto, ho registrato {durata} nel timesheet."
+    return testo
+
+
+# ---------------------------------------------------------------- compensi forensi (D.M. 55/2014, D.M. 147/2022)
+# Domanda parlata → comando del calcolatore nativo di Lex AI (lex/http_compensi_forensi.py), che applica i parametri.
+_COMPENSI = re.compile(r"\b(?:quanto (?:mi|ci|gli|le) spetta|quanto (?:posso|possiamo|devo) chiedere|quanto (?:chiedo|prendo|fatturo)|"
+                       r"compens\w*|preventiv\w* (?:per|di) (?:una|un) (?:causa|giudizio|ricorso|decreto|procediment\w*|appello|separazione|divorzio)|parcella|notula|onorari\w*|parametri forensi)\b")
+_PROCEDIMENTI = [  # (parole dette, codice del catalogo, area del catalogo) — dal più specifico al più generico
+    (r"opposizione (?:a|al) decreto ingiuntivo.*giudice di pace", "civile_opposizione_monitorio_gdp", "Civile di cognizione"),
+    (r"opposizione (?:a|al) decreto ingiuntivo", "civile_opposizione_monitorio", "Civile di cognizione"),
+    (r"decreto ingiuntivo|monitorio|ingiunzione", "civile_monitorio", "Civile di cognizione"),
+    (r"sfratto|locazion", "civile_convalida_sfratto", "Civile di cognizione"),
+    (r"risarcimento.*giudice di pace", "civile_risarcimento_danni_gdp", "Civile di cognizione"),
+    (r"appello.*giudice di pace", "civile_appello_da_gdp", "Civile di cognizione"),
+    (r"giudice di pace", "civile_gdp", "Civile di cognizione"),
+    (r"licenziament", "lavoro_licenziamento", "Controversie di lavoro"),
+    (r"appello.*lavoro|lavoro.*appello", "lavoro_appello", "Controversie di lavoro"),
+    (r"\blavoro\b|differenze retributive", "lavoro_primo_grado", "Controversie di lavoro"),
+    (r"previdenz|inps|assistenzial", "previdenza_giudiziale", "Previdenza e assistenza"),
+    (r"consiglio di stato", "amministrativo_cds", "Amministrativo / TAR-CdS"),
+    (r"\btar\b|amministrativ", "amministrativo_tar", "Amministrativo / TAR-CdS"),
+    (r"tributar|\bcgt\b|accertamento", "tributario_primo_grado", "Tributario / CGT"),
+    (r"appello penale|penale.*appello", "penale_appello", "Penale"),
+    (r"penal", "penale_primo_grado", "Penale"),
+    (r"precetto", "esecuzione_precetto", "Esecuzione mobiliare"),
+    (r"presso terzi", "esecuzione_presso_terzi", "Esecuzione mobiliare"),
+    (r"esecuzione immobiliare|pignoramento immobiliare", "esecuzione_immobiliare", "Esecuzione immobiliare"),
+    (r"esecuzion|pignorament", "esecuzione_mobiliare", "Esecuzione mobiliare"),
+    (r"mediazion", "mediazione_adr", "Mediazione (D.Lgs. 28/2010)"),
+    (r"negoziazion", "negoziazione_adr", "Negoziazione Assistita (D.L. 132/2014)"),
+    (r"diffida|messa in mora", "stragiud_diffida", "Stragiudiziale / Consulenza"),
+    (r"parere|consulenza", "stragiud_consulenza", "Stragiudiziale / Consulenza"),
+    (r"cassazione", "civile_cassazione", "Civile di cognizione"),
+    (r"appello", "civile_appello", "Civile di cognizione"),
+    (r"risarcimento", "civile_risarcimento_danni", "Civile di cognizione"),
+]
+_NUMERI = {"dieci": 10, "venti": 20, "trenta": 30, "quaranta": 40, "cinquanta": 50, "sessanta": 60, "settanta": 70,
+           "ottanta": 80, "novanta": 90, "cento": 100, "duecento": 200, "trecento": 300, "cinquecento": 500,
+           "due": 2, "tre": 3, "cinque": 5, "un": 1}
+
+
+def _valore(q: str) -> int:
+    """Valore della controversia detto a voce: «50.000 euro», «50 mila», «cinquantamila», «un milione»."""
+    if m := re.search(r"\b(\d{1,3}(?:[. ]\d{3})+|\d+)(?:,\d+)?\s*(mila|milioni|milione|k)?\b", q):
+        numero = int(re.sub(r"[. ]", "", m[1]))
+        moltiplicatore = {"mila": 1000, "k": 1000, "milione": 1_000_000, "milioni": 1_000_000}.get(m[2] or "", 1)
+        return numero * moltiplicatore
+    if m := re.search(r"\b(" + "|".join(sorted(_NUMERI, key=len, reverse=True)) + r")\s?(mila|milioni|milione)\b", q):
+        return _NUMERI[m[1]] * (1000 if m[2] == "mila" else 1_000_000)
+    if re.search(r"\b(?:mille|un milione)\b", q):
+        return 1_000_000 if "milione" in q else 1000
+    return 0
+
+
+def comando_compensi(question: str) -> tuple[str, str]:
+    """(comando per il calcolatore dei compensi, domanda di chiarimento). Entrambi vuoti se non si chiede il compenso."""
+    from web.services.lex_colloquio_studio import norm
+
+    q = norm(question)
+    if not _COMPENSI.search(q):
+        return "", ""
+    valore = _valore(q)
+    if not valore:
+        return "", "Qual è il valore della causa?"
+    codice, area = "civile_cognizione_primo_grado", "Civile di cognizione"
+    for parole, voce, ambito in _PROCEDIMENTI:
+        if re.search(parole, q):
+            codice, area = voce, ambito
+            break
+    comando = f"calcola i compensi forensi; area={area}; procedimento={codice}; valore={valore}"
+    if m := re.search(r"\bcomplessita (molto alta|alta|media|bassa)\b", q):
+        comando += f"; complessità={m[1]}"
+    return comando, ""
+
+
+def risultato(blocchi: list) -> tuple[str, str]:
+    """(dati scritti, sintesi parlata) delle schede di risultato di Lex AI (calcoli, consultazioni)."""
+    schede = [b for b in blocchi or [] if isinstance(b, dict) and b.get("type") == "client_card" and b.get("fields")]
+    if not schede:
+        return "", ""
+    campi = {str(c.get("label")): str(c.get("value")) for c in schede[0]["fields"] if isinstance(c, dict) and c.get("value")}
+    righe = [f"{k}: {v}" for k, v in campi.items()]
+    parlato = ""
+    if "compens" in str(schede[0].get("title", "")).lower() and campi.get("Imponibile complessivo"):
+        regola = campi.get("Regola", "")
+        regola = regola[:1].lower() + regola[1:]
+        grado = campi.get("Grado", "")
+        scaglione = campi.get("Scaglione", "").replace("Da ", "da ").replace(" a ", " a ")
+        complessita = campi.get("Complessità", "").lower()
+        parlato = ("Secondo i parametri forensi" + (f", per {regola}" if regola else "")
+                   + (f" davanti al {grado}" if grado and grado.lower() not in regola else "")
+                   + (f", scaglione {scaglione}" if scaglione else "")
+                   + (f", complessità {complessita}" if complessita else "")
+                   + f", il compenso è di {campi['Imponibile complessivo']}")
+        if campi.get("Totale fattura teorica"):
+            parlato += f"; con CPA e IVA il totale è {campi['Totale fattura teorica']}"
+        parlato += (". Sono i valori medi: posso ricalcolarlo con un’altra complessità." if complessita == "media"
+                    else ". Posso ricalcolarlo con un’altra complessità.")
+    return "; ".join(righe[:14]) + ".", parlato

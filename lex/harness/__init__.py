@@ -138,9 +138,8 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
     if not indicata and c.tipo == "parere":
         # Nessuna importazione di «re» o «piano» qui dentro: renderebbe locali i due nomi in tutta la funzione e chi li usa
         # più sotto senza passare da questo ramo (le bozze) si fermerebbe con UnboundLocalError (collaudo 06/12/2026).
-        from .significato import piano as _piano_significato
-
-        quesito = _piano_significato(domanda)
+        # «piano» è quello di ``norme``, importato in testa al modulo: ``significato.piano`` è lo stesso oggetto.
+        quesito = piano(domanda)
         if re.search(r"\be (?:obbligatori[ao]|necessari[ao]) (?:la )?mediazione\b|"
                      r"\bla mediazione e (?:obbligatoria|necessaria)\b", quesito):
             indicata = "mediazione_obbligatoria"

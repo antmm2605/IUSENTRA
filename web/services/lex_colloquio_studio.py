@@ -1,0 +1,956 @@
+"""Dialogo consultivo in italiano. Le risposte sono composte dai record visibili del turno."""
+from __future__ import annotations
+
+from datetime import date, datetime, timedelta
+import re
+import unicodedata
+
+from flask import current_app, g
+from itsdangerous import BadData, URLSafeTimedSerializer
+
+from pct.cronologia_processuale import estremi
+from web.services.agenda_note_sostitutive import written_hearing
+from web import helpers
+from web.services import lex_colloquio_fonti as db
+from web.services.lex_colloquio_ponte import aggiorna_storia, attivo as ponte_attivo
+from web.services.lex_voce_naturale import colloquio_parlato
+from web.services.lex_colloquio_seguiti import seguito
+from web.services.lex_colloquio_panoramica import panoramica
+
+
+def norm(value):
+    text = unicodedata.normalize("NFKD", str(value or "").lower())
+    return " ".join(re.findall(r"[a-z0-9]+", "".join(c for c in text if not unicodedata.combining(c))))
+
+
+def short(value, length=125):
+    text = " ".join(str(value or "").split())
+    return text if len(text) <= length else text[:length].rsplit(" ", 1)[0] + "…"
+
+
+def rg(value):
+    value = re.sub(r"\b\d{1,2}[/.-]\d{1,2}[/.-]\d{4}\b", "", str(value))
+    value = re.sub(r"\b(?:r\.?\s*g\.?|registro generale)\s+(?:(?:numero|n\.?)\s+)?(\d{1,8})\s+((?:19|20)\d\d)\b", r"RG \1/\2", value, flags=re.IGNORECASE)
+    match = re.search(r"\b(\d{1,8})\s*(?:/|del|barra|-)\s*((?:19|20)\d\d)\b", str(value), re.I)
+    return f"{int(match[1])}/{match[2]}" if match else ""
+
+
+def reference(case):
+    return rg(case.numero_rg) or (rg(case.rg_completo) if case.anno_rg else "")
+
+
+def label(case):
+    number = "RG " + reference(case) if reference(case) else "pratica " + case.numero
+    return ", ".join(filter(None, [short(case.titolo, 85), number, short(case.tribunale, 70)]))
+
+
+class Clarify(Exception):
+    def __init__(self, message, repair=None):
+        super().__init__(message)
+        self.repair = repair
+
+
+def _repair_prompt(kind, attempt, opened):
+    case_access = db.allowed("fascicoli.leggi")
+    agenda_access = db.allowed("agenda.leggi")
+    if kind == "document" and case_access:
+        if attempt == 1:
+            return "Restiamo sul documento. Le interessa cosa chiedeva la parte o cosa ha deciso il giudice?"
+        if attempt == 2:
+            return "Mi aiuti a restringere il punto. Cerca un termine di deposito, una data d’udienza o un altro atto?"
+        return "Mi fermo per non ripetermi. Quando vuole, riprendiamo dal documento o ne scegliamo un altro."
+    if attempt == 1:
+        intro = ("Non avevamo ancora scelto cosa controllare."
+                 if kind == "unbound_reply" else "Mi manca un riferimento per capire la richiesta.")
+        if case_access and agenda_access:
+            return intro + (" Vuole verificare il fascicolo aperto o l’agenda?"
+                            if opened else " Vuole consultare una pratica o l’agenda?")
+        if case_access:
+            return intro + " Vuole consultare una pratica?"
+        if agenda_access:
+            return intro + " Vuole consultare l’agenda?"
+        if db.allowed("messaggi.leggi"):
+            return intro + " Vuole consultare le PEC in arrivo?"
+        return intro + " Mi dica quale dato cerca."
+    if attempt == 2:
+        if opened and case_access:
+            return ("Partiamo da una cosa sola. Per vedere gli atti della pratica aperta "
+                    "dica «Documenti». Altrimenti mi dica il numero di ruolo e l’anno.")
+        if agenda_access:
+            return "Partiamo da una cosa sola. Per esempio, dica «Quali udienze ho oggi?»."
+        if case_access:
+            return "Mi basta il numero di ruolo e l’anno della pratica, senza ripetere tutta la domanda."
+        if db.allowed("messaggi.leggi"):
+            return "Per esempio, può chiedermi «Quali PEC sono in arrivo?»."
+        return "Mi dica soltanto il dato che cerca. Può anche scrivere la domanda."
+    return "Non sono riuscito a capire con certezza. Mi fermo qui: può scrivere la domanda o avviare un nuovo ascolto."
+
+
+def period(q, today, kind):
+    weekdays = "lunedi martedi mercoledi giovedi venerdi sabato domenica".split()
+    if match := re.search(r"\b(\d{1,2}) (\d{1,2}) (\d{4})\b", q):
+        try:
+            start = date(int(match[3]), int(match[2]), int(match[1]))
+        except ValueError:
+            raise Clarify("Puoi precisare la data?") from None
+    elif any(d in q.split() for d in weekdays):
+        day = next(i for i, d in enumerate(weekdays) if d in q.split())
+        delta = (day - today.weekday()) % 7
+        if "scors" in q:
+            delta -= 7
+        elif not delta and "prossim" in q:
+            delta = 7
+        start = today + timedelta(days=delta)
+    elif "dopodomani" in q:
+        start = today + timedelta(days=2)
+    elif "domani" in q:
+        start = today + timedelta(days=1)
+    elif "ieri" in q:
+        start = today - timedelta(days=1)
+    elif "oggi" in q or "stamattina" in q or "stasera" in q:
+        start = today
+    elif "settimana" in q:
+        monday = today - timedelta(days=today.weekday())
+        if "settimana prossima" in q or "prossima settimana" in q or "successiva" in q:
+            monday += timedelta(days=7)
+        elif "scorsa" in q:
+            monday -= timedelta(days=7)
+        return monday, monday + timedelta(days=6)
+    elif match := re.search(r"\b(\d{1,2}) (gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)(?: (\d{4}))?\b", q):
+        month = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split().index(match[2]) + 1
+        try:
+            start = date(int(match[3] or today.year), month, int(match[1]))
+        except ValueError:
+            raise Clarify("La data non è valida. Puoi indicarmi giorno, mese e anno?") from None
+    elif "scadut" in q and kind == "scadenze":
+        return date.min, today - timedelta(days=1)
+    elif kind == "pec":
+        return date.min, today
+    else:
+        return today, today + timedelta(days=365 if kind != "scadenze" else 30)
+    return start, start
+
+
+def topic(q, previous):
+    # Ordine solo se il verbo apre la frase («notifica l'atto»), non quando è un nome («come si fa la notifica?»).
+    if re.search(r"^(?:(?:ok|allora|senti|lex|per favore|puoi|potresti|mi)\s+)*"
+                 r"(invia|manda|cancella|crea|sposta|modifica|elimina|segna|deposita|scrivi|firma|notifica|aggiungi)\b", q):
+        raise Clarify("Posso consultare i dati, ma non eseguire operazioni. Non ho modificato nulla.")
+    if "pec" in q and re.search(r"\b(consegnata|consegna|inviata|inviate|accettazione)\b", q):
+        raise Clarify("Posso consultare le PEC in arrivo. Non posso confermare la consegna da questo elenco.")
+    if re.search(r"\b(telefono|email|numero di telefono|cellulare|recapit\w*|email del cliente|pec del cliente|indirizzo pec|contatt\w*|come lo chiamo)\b", q):
+        return "recapiti"
+    if re.search(r"\b(pec|p e c|posta certificata|posta in arrivo|messaggi certificati|posta elettronica certificata)\b", q):
+        return "pec"
+    if re.search(r"\b(note scritte|note sostitutive|trattazione scritta|cartolare|udienz\w*|in aula|comparire|comparizione|torniamo in tribunale)\b", q):
+        return "udienze"
+    if re.search(r"\b(appuntament\w*|incontr\w*|riunion\w*)\b", q):
+        return "appuntamenti"
+    if re.search(r"\b(scadenz\w*|scad\w*|termini|termine)\b", q):
+        return "scadenze"
+    if re.search(r"\b(depositi|deposito|depositato|depositata)\b", q):
+        return "depositi"
+    if re.search(r"\b(chi e il cliente|cliente del fascicolo|cliente della pratica|chi assistiamo|chi e l assistito)\b", q):
+        return "clienti"
+    if re.search(r"\b(fascicol\w*|pratic\w*|causa|procediment\w*|giudice|magistrato|tribunale|controparte|sezione|oggetto|novita|aggiornamenti|attivita|stato|rg|r g)\b", q):
+        return "fascicoli"
+    if re.search(r"\b(client\w*|assistit\w*|anagrafica)\b", q):
+        return "clienti"
+    if previous and re.search(r"\b(domani|dopodomani|oggi|stamattina|stasera|settimana|prossima|ieri|lunedi|martedi|mercoledi|"
+                              r"giovedi|venerdi|sabato|domenica|intendevo|dove|che ora|quando|non lette|mittente|da chi|quante|orario)\b", q):
+        return previous
+    return ""
+
+
+IGNORED = set("""riassumimi riepilogami spiegami ricordami raccontami aggiornami contro versus confronti nei analizza analisi esamina inquadramento quadro termine termini depositare previsti previste fissati fissate scadono dobbiamo sostituiscono scritte note sostitutive trattazione cartolare sostituzione assistiamo collegata collegati registrato registrata risulta assegnato assegnata risulta indicato indicata notizia darmi suo suoi sua sue trovi aggiornare chi qual sai dici dai puoi potresti dirmi raccontami quante ricevuto arrivato ricevuta
+ci oggi orario ora ore dove fissata sara prossimamente novita mittente posta elettronica certificata messaggi certificati
+magistrato oggetto generalita collegati collegato relative relativi scadute aperte da leggere dopodomani scorsa successiva
+lunedi martedi mercoledi giovedi venerdi sabato domenica gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre
+nei nella nel nelle allo ai alla al sugli sulle sui agli sullo nostre nostro nostri nostra nuovi nuove nuova ultime
+a al alla alle della delle degli dello del da di per sul sulla sui in un uno una i il la le lo gli e o mi puoi potrebbe
+dare dimmi parla parlami cerca trova apri sapere vorrei dammi fammi vedere cosa che come va sono ho quali quale quanto quanti quando
+riguarda su con ha abbiamo ci questo questa quel quella cliente clienti assistito assistita fascicolo fascicoli pratica pratiche
+causa procedimento stato notizie aggiornamenti giudice tribunale sezione controparte udienza udienze prossima prossime prossimo prossimi
+appuntamento appuntamenti scadenza scadenze deposito depositi ultimo ultima ultime ultimamente ultime pec arrivate ricevute arrivo nuove
+nuova arrivata oggi domani ieri settimana corrente numero telefono cellulare email indirizzo recapiti recapito suo sua suoi suoi
+lex avvocato studio mio mia miei mie favore grazie cortesemente puoi consultare informazioni situazione dettaglio dettagli
+mostrami sapere ci sono tutte tutti non lette leggere riassumi riepilogo aggiornami da parte intestato intestata relativo relativa
+signor signora signore sig dottor dottore dottoressa novita attivita punto siamo cosa successo risulta risulta anche dell all l""".split())
+
+
+def search_terms(q):
+    words = [w for w in q.split() if len(w) > 1 and w not in IGNORED and not w.isdigit()]
+    return words[:8]
+
+
+def matches(words, value):
+    return set(words).issubset(norm(value).split())
+
+
+def dated(value):
+    dt = db.instant(value)
+    return dt.strftime("%d/%m/%Y") if dt else "data non indicata"
+
+
+def describe_case(f, q, today=None):
+    if "giudice" in q or "magistrato" in q:
+        return "Giudice indicato: " + (short(f.giudice) or "dato non disponibile") + "."
+    if "controparte" in q:
+        return "Controparte registrata: " + (short(f.controparte) or "dato non disponibile") + "."
+    if "sezione" in q or "tribunale" in q:
+        return f"Ufficio: {short(f.tribunale) or 'non indicato'}. Sezione: {short(f.sezione) or 'non indicata'}."
+    parts = [label(f), "Stato: " + norm(f.stato.value)]
+    if f.oggetto:
+        parts.append("Oggetto: " + short(f.oggetto))
+    if f.giudice:
+        parts.append("Giudice: " + short(f.giudice))
+    past, future = estremi(getattr(f, "attivita", ()), today)
+    if past:
+        parts.append(f"Ultima attività registrata al {past[0]:%d/%m/%Y}: {short(past[1].titolo)}")
+    elif future or "attivita" in q:
+        parts.append("Non trovo attività datate fino a oggi")
+    if future:
+        parts.append(f"Annotazione futura del {future[0]:%d/%m/%Y}, da verificare in agenda: {short(future[1].titolo)}")
+    return ". ".join(parts) + "."
+
+
+def describe_client(c, q, contact):
+    info = [short(c.nome_completo)]
+    fields = [("telefono", "Telefono"), ("cellulare", "Cellulare"), ("email", "Email"), ("pec", "PEC")]
+    if contact:
+        selected = [(k, title) for k, title in fields if k in q]
+        for k, title in selected or fields:
+            value = short(getattr(c.recapiti, k, ""))
+            if value or selected:
+                info.append(f"{title}: {value or 'non registrato'}")
+        if len(info) == 1:
+            info.append("Non trovo recapiti registrati")
+    else:
+        info.append("Stato: " + norm(c.stato.value))
+        info.append("Puoi chiedermi i recapiti o i fascicoli collegati")
+    return ". ".join(info) + "."
+
+
+def context_signer():
+    user = g.utente_corrente
+    tenant = g.get("tenant")
+    return URLSafeTimedSerializer(current_app.secret_key, salt=f"lex-read-v1:{getattr(tenant, 'id', '')}:{getattr(tenant, 'slug', '')}:{user.id}")
+
+
+_RG_RETTIFICA = r"(?:rg|r g|registro generale) (?:n |numero )?\d{1,8} (?:del |barra )?(?:19|20)\d\d"
+_DOMANDA_RETTIFICA = re.compile(
+    r"(?:no )?(?:(?:intendevo|volevo sapere) )?"
+    r"(?:(?:la |l )?(?:prossima )?udienza|(?:a che ora|quando) (?:dobbiamo presentarci|ci presentiamo))"
+    r"(?: (?:(?:del fascicolo|della pratica|per il fascicolo|per la pratica|di|per) )?"
+    rf"(?P<rg>{_RG_RETTIFICA}))?"
+)
+
+
+def _rettifica_udienza(question, interrupted, retry):
+    """Una domanda annullata non è un contesto firmato. Non eseguirla di nuovo."""
+    prompt = "Intende la pratica che ha appena nominato? Mi indica il numero di ruolo e l’anno?"
+    hearing = _DOMANDA_RETTIFICA.fullmatch(norm(question))
+    if not retry and not hearing:
+        return None, ("Ho interrotto la verifica. Mi ripete la domanda indicando anche il numero di ruolo "
+                      "e l’anno?", "", {})
+    # Un RG esplicito nella correzione sostituisce interamente quello
+    # interrotto, anche se non viene trovato o non è più accessibile.
+    explicit = retry or (hearing and hearing["rg"])
+    value = question if explicit else interrupted
+    if explicit or re.fullmatch(
+            r"(?:(?:consulta|apri|controlla|verifica|cerca|mostrami) )?"
+            r"(?:(?:la |il )?(?:pratica|fascicolo|causa) )?"
+            r"(?:(?:rg|r g|registro generale) (?:n |numero )?)?"
+            r"\d{1,8} (?:del |barra )?(?:19|20)\d\d", norm(value)):
+        number = rg(value)
+        if number and db.allowed("fascicoli.leggi") and db.allowed("agenda.leggi"):
+            matches = [case for case in db.cases(number.split("/")[0]) if reference(case) == number]
+            if len(matches) == 1:
+                case = db.case_by_id(matches[0].id)
+                if case and reference(case) == number:
+                    return case.id, None
+    if retry:
+        return None, ("Non riesco a individuare una sola pratica. Può aprire il fascicolo "
+                      "e chiedermi la prossima udienza di questa pratica?", "", {})
+    return None, (prompt, "", {"rettifica_udienza": 1})
+
+
+_OPERAZIONE = "Posso consultare i dati, ma non eseguire operazioni"
+# Materie che il colloquio non tratta e che Lex AI risolve con i suoi strumenti dedicati
+# (calcolatori, tariffe, economia dello studio, ricerca giuridica, redazione).
+_MATERIE_LEX_AI = re.compile(
+    r"\b(?:consigli\w*|suggeri\w*|cosa (?:devo|dovrei|posso) (?:fare|preparare)|come (?:mi )?prepar\w*|strategi\w*|"
+    r"cosa ne pensi|differenza tra|che differenza|entro quan\w*|requisit\w*|qual e la procedura|che procedura|in che modo|cosa serve per|che cosa serve per|come si \w+|come (?:si )?(?:calcol|propon|notific|deposit|nomin|impugn|redig|iscriv|introduc|instaur)\w*|cosa cambia|riforma \w+|cosa prevede|cosa dice (?:la legge|il codice|l art\w*)|"
+    r"quanto (?:mi|ci|gli|le) spetta|quanto (?:posso|possiamo|devo) chiedere|quanto (?:chiedo|prendo|fatturo)|"
+    r"costo della (?:causa|difesa)|contributo unificato|marca da bollo|spese di giustizia|compens\w*|parcell\w*|onorar\w*|parametri forensi|"
+    r"preventiv\w*|fattur\w*|incass\w*|pagament\w*|prima nota|timesheet|ore lavorate|calcol\w*|"
+    r"interessi legali|rivalutazion\w*|quanto costa|quanto si paga|giurisprudenz\w*|cassazione|massim\w*|"
+    r"sentenz\w* (?:della|di) cassazione|redig\w*|bozza|modello di|template|statistich\w*|privacy|antiriciclaggio|"
+    r"impostazion\w*|firma digitale|local signer)\b")
+
+
+_CORTESIA = re.compile(r"(?:(?:grazie|ok|va bene|perfetto|ciao|buongiorno|buonasera|arrivederci|a dopo|a domani|a presto|lex|"
+                       r"mille|tante|molte|gentilissimo|gentile|ottimo|benissimo|d accordo|buona serata|buona giornata|"
+                       r"buon lavoro|avvocato)\s*)+")
+
+
+# Richieste di operazione dette a voce («fissami», «mettimi in agenda»): le esegue solo Lex AI, con le sue conferme.
+_OPERAZIONI_LEX_AI = re.compile(
+    r"^(?:(?:ok|allora|senti|lex|per favore|puoi|potresti|mi)\s+)*(?:crea|fissa\w*|prenota\w*|sposta\w*|rinvia\w*|"
+    r"annulla\w*|modifica\w*|elimina\w*|cancella\w*|invia\w*|manda\w*|registra(?:mi|re)?|segna(?:mi|re)?|aggiungi\w*|"
+    r"inserisci\w*|metti(?:mi)?|programma(?:mi)?|ricordami|deposita\w*|scrivi\w*|prepara\w*|redigi|completa\w*|"
+    r"archivia\w*)\b")
+_DESINENZE_VOCALI = re.compile(r"\b(fissa|prenota|sposta|crea|registra|segna|aggiungi|inserisci|metti|programma|prepara|scrivi|"
+                               r"manda|invia)(?:mi|ci|melo|mela|gli|le)\b")
+
+
+_CONGEDO_FINALE = re.compile(r".*\b(?:a dopo|a domani|a presto|ciao|arrivederci|buona serata|buona giornata|buon lavoro)$")
+
+
+def _cortesia(question):
+    """Ringraziamenti e saluti finali: una risposta da persona, mai una ricerca."""
+    if not ponte_attivo():
+        return None
+    q = norm(question)
+    if not _CORTESIA.fullmatch(q) or q in {"lex", "ok"}:
+        return None
+    if _CONGEDO_FINALE.fullmatch(q):
+        return ("A domani, avvocato." if "domani" in q else "A dopo, avvocato. Buon lavoro."), "", {}
+    if "grazie" in q:
+        return "È un piacere, avvocato. Sono qui se serve altro.", "", {}
+    if re.fullmatch(r"(?:(?:buongiorno|buonasera|ciao|lex)\s*)+", q):
+        return None
+    return "Bene. Mi dica pure.", "", {}
+
+
+def _stato_dopo_lex_ai(state, lex_ai):
+    after = {k: v for k, v in state.items() if k in {"case", "client", "ultimo_compenso"}}
+    after["via_lex"] = True
+    if lex_ai[3]:
+        after["conferma_lex"] = lex_ai[3]
+    return after
+
+
+def _turno_operazione(question, state, storia, opened):
+    """Conferma a voce di un'operazione proposta da Lex AI, oppure nuova richiesta di operazione.
+
+    Restituisce (testo, fonte, stato, risposta di Lex AI) o None se il turno non riguarda un'operazione.
+    """
+    from web.services.lex_colloquio_operazioni import comando_appuntamento, esito_parlato, risposta_conferma
+    from web.services.lex_colloquio_ponte import chiedi_a_lex
+
+    if not ponte_attivo():
+        return None
+    q = norm(question)
+    in_attesa = state.pop("conferma_lex", "")
+    if in_attesa:
+        scelta = risposta_conferma(q)
+        if scelta == "no":
+            return "Va bene, non ho fatto nulla.", "", {}, None
+        if scelta == "si":
+            esito = chiedi_a_lex(in_attesa, dict(state, storia=storia), opened)
+            parlato = esito_parlato(esito[0])
+            return esito[0], esito[2], _stato_dopo_lex_ai(state, esito), (esito[0], parlato, esito[2], esito[3])
+    if risposta_conferma(q) and state.get("via_lex") and not state.get("operazione"):
+        return "Non ho operazioni in sospeso da confermare. Mi dica pure cosa devo fare.", "", {}, None
+    from web.services.lex_colloquio_comandi import comando_parlato, deposito_a_voce
+
+    if deposito := deposito_a_voce(question):
+        return deposito, "", {}, None
+    from web.services.lex_colloquio_comandi import ore_a_voce
+
+    if ore := ore_a_voce(question):
+        domanda, comando = ore
+        return domanda, "Timesheet", ({"conferma_lex": comando} if comando else {}), None
+    sospesa = state.pop("operazione", "")
+    richiesta = f"{sospesa} {question}" if sospesa else question
+    from web.services.lex_colloquio_operazioni import comando_compensi
+
+    if not (_OPERAZIONI_LEX_AI.search(q) or sospesa) or (not sospesa and any(comando_compensi(question))):
+        return None
+    oggi = datetime.now(db.ROME).date()
+    comando, chiarimento = comando_appuntamento(operazione_per_lex_ai(richiesta), oggi)
+    if not (comando or chiarimento):
+        comando, chiarimento = comando_parlato(operazione_per_lex_ai(richiesta), oggi)
+    if chiarimento:
+        return chiarimento, "", {"operazione": richiesta[:240]}, None
+    esito = chiedi_a_lex(comando or operazione_per_lex_ai(richiesta), dict(state, storia=storia), opened)
+    return esito[0], esito[2], _stato_dopo_lex_ai(state, esito), esito
+
+
+def _turno_consultazione(question, state, storia, opened):
+    """Domanda parlata sulla pratica tradotta nel comando deterministico di Lex AI (controlli, notifiche, parti)."""
+    from web.services.lex_colloquio_consultazioni import comando_consultazione
+    from web.services.lex_colloquio_ponte import chiedi_a_lex
+
+    if not ponte_attivo():
+        return None
+    tradotta = comando_consultazione(question, state)
+    if tradotta is None:
+        return None
+    comando, chiarimento = tradotta
+    if chiarimento:
+        return chiarimento, "", {k: v for k, v in state.items() if k in {"ultimo_fascicolo"}}, None
+    esito = chiedi_a_lex(comando, dict(state, storia=storia), opened)
+    return esito[0], esito[2], dict(_stato_dopo_lex_ai(state, esito), case=comando.rsplit(" ", 1)[-1]), esito
+
+
+def _turno_compensi(question, state, storia, opened):
+    """Compenso dell'avvocato chiesto a voce: calcolatore nativo dei compensi (D.M. 55/2014) tramite Lex AI."""
+    from web.services.lex_colloquio_operazioni import comando_compensi
+    from web.services.lex_colloquio_ponte import chiedi_a_lex
+
+    if not ponte_attivo():
+        return None
+    sospesa = state.pop("compensi", "")
+    seguito_calcolo = state.get("via_compensi") and not re.search(r"contribut|spese|bollo|marca", norm(question)) \
+        and re.search(r"\d|mila|milion|decreto|appello|tar|lavoro|penale|"
+                                                              r"precetto|giudice di pace|cassazione|complessita", norm(question))
+    richiesta = f"{sospesa} {question}" if sospesa else (f"compenso {question}" if seguito_calcolo else question)
+    comando, chiarimento = comando_compensi(richiesta)
+    ultimo = state.get("ultimo_compenso", "")
+    complessita = re.search(r"\bcomplessita (molto alta|alta|media|bassa)\b", norm(question))
+    if ultimo and complessita and not re.search(r"\d|mila|milion", norm(question)):
+        comando, chiarimento = re.sub(r"; complessità=[^;]+", "", ultimo) + f"; complessità={complessita[1]}", ""
+    if not (comando or chiarimento):
+        return None
+    if chiarimento:
+        return chiarimento, "", {"compensi": question[:240]}, None
+    esito = chiedi_a_lex(comando, dict(state, storia=storia), opened)
+    return esito[0], esito[2], dict(_stato_dopo_lex_ai(state, esito), via_compensi=True, ultimo_compenso=comando), esito
+
+
+def operazione_per_lex_ai(question):
+    """«fissami un appuntamento…» → «fissa un appuntamento…», la forma che i comandi di Lex AI riconoscono."""
+    return _DESINENZE_VOCALI.sub(r"\1", question.strip())
+
+
+def _materia_per_lex_ai(question, state):
+    """Materia di Lex AI, oppure seguito di un turno a cui ha già risposto Lex AI («e se il valore fosse…»)."""
+    if not ponte_attivo() or state.get("atto"):
+        return False
+    q = norm(question)
+    if _CORTESIA.fullmatch(q):
+        return False
+    if _MATERIE_LEX_AI.search(q):
+        return True
+    if not state.get("via_lex"):
+        return False
+    try:
+        return not topic(q, None) and not rg(question)
+    except Clarify:
+        return True
+
+
+def _con_guida(question, esito):
+    """Se Lex AI non ha una risposta verificata, risponde la scheda pertinente della Guida pratica dello studio."""
+    from web.services.lex_colloquio_guide import risposta_da_guida, senza_risposta
+
+    if not esito or esito[3] or not senza_risposta(esito[1]):
+        return esito
+    try:
+        guida = risposta_da_guida(question)
+    except Exception:  # la guida è un aiuto: un suo errore non deve togliere la risposta di Lex AI
+        guida = None
+    if not guida:
+        return esito
+    return guida[0], guida[1], "Guida pratica", ""
+
+
+def _domanda_per_lex_ai(exc, question, state, opened):
+    """Argomento fuori dal colloquio od operazione richiesta: risponde il motore completo di Lex AI."""
+    from web.services.lex_colloquio_ponte import chiedi_a_lex
+
+    if not ponte_attivo():
+        return None
+    fuori_tema = exc.repair == "topic" and not state.get("atto")
+    if not fuori_tema and not str(exc).startswith(_OPERAZIONE):
+        return None
+    return chiedi_a_lex(question, state, opened)
+
+
+def dialogue(question, token, opened="", interrupted=""):
+    from web.services.lex_dialogo_professionale import colloquio
+
+    signer = context_signer()
+    state = {}
+    if token:
+        try:
+            state = signer.loads(token, max_age=900)
+        except BadData:
+            return {"text": "Il contesto è scaduto. Indica di nuovo il cliente o il fascicolo.", "context": "", "source": ""}
+    repair = state.pop("repair", None)
+    storia = state.pop("storia", None) or []
+    ultimo = state.pop("ultimo_fascicolo", "") or state.get("case", "")
+    pause_voice = False
+    lex_ai = None
+    try:
+        retry = 0 if interrupted else state.pop("rettifica_udienza", 0)
+        if interrupted or retry:
+            opened, state = "", {}
+        operazione = _turno_operazione(question, state, storia, opened)
+        cortesia = _cortesia(question) if not operazione else None
+        if cortesia:
+            text, source, state = cortesia
+        elif operazione:
+            text, source, state, lex_ai = operazione
+        elif retry and norm(question) in {"si", "esatto", "si grazie", "quella", "proprio quella", "confermo"}:
+            text, source = "Per trovare l’udienza mi servono ancora il numero di ruolo e l’anno.", ""
+            if retry == 1:
+                state = {"rettifica_udienza": 2}
+            else:
+                text = "Lasciamo in sospeso l’udienza. Può scrivermi l’RG completo quando lo ha davanti."
+                pause_voice = True
+                state = {"rettifica_udienza": 3}
+        elif interrupted or (retry and re.fullmatch(r"(?:rg |r g |registro generale )?(?:n |numero )?"
+                                                   r"\d{1,8} (?:del |barra )?(?:19|20)\d\d", norm(question))):
+            key, clarification = _rettifica_udienza(question, interrupted, retry)
+            if clarification:
+                text, source, state = clarification
+            else:
+                text, source, state = colloquio("Prossima udienza di questa pratica", {"case": key}, key)
+        elif ponte_attivo() and (risposta_panoramica := panoramica(question, dict(state, ultimo_fascicolo=ultimo))) is not None:
+            text, source, state = risposta_panoramica
+        elif ponte_attivo() and (risposta_seguito := seguito(question, state)) is not None:
+            text, source, state = risposta_seguito
+        elif (consultazione := _turno_consultazione(question, state, storia, opened)) is not None:
+            text, source, state, lex_ai = consultazione
+        elif (compensi := _turno_compensi(question, state, storia, opened)) is not None:
+            text, source, state, lex_ai = compensi
+        elif _materia_per_lex_ai(question, state):
+            from web.services.lex_colloquio_ponte import chiedi_a_lex
+
+            lex_ai = _con_guida(question, chiedi_a_lex(question, dict(state, storia=storia), opened))
+            text, source = lex_ai[0], lex_ai[2]
+            state = _stato_dopo_lex_ai(state, lex_ai)
+        else:
+            text, source, state = colloquio(question, state, opened)
+    except db.TooMany:
+        text, source, state = "Ci sono molti risultati. Puoi precisare il numero di ruolo e l’anno?", "", {}
+    except PermissionError:
+        text, source, state = "Questi dati non sono disponibili con i permessi attuali.", "", {}
+    except Clarify as exc:
+        text, source = str(exc), ""
+        lex_ai = _domanda_per_lex_ai(exc, question, dict(state, storia=storia), opened)
+        lex_ai = _con_guida(question, lex_ai) if lex_ai else lex_ai
+        if lex_ai:
+            text, source = lex_ai[0], lex_ai[2]
+            state = _stato_dopo_lex_ai(state, lex_ai)
+            exc.repair = None
+        if exc.repair in {"topic", "unbound_reply", "document"}:
+            kind = "document" if state.get("atto") else exc.repair
+            last = repair["attempt"] if repair and repair["kind"] == kind else 0
+            attempt = min(3, last + 1)
+            text = _repair_prompt(kind, attempt, opened or state.get("case"))
+            pause_voice = attempt == 3
+            if not pause_voice:
+                state["repair"] = {"kind": kind, "attempt": attempt}
+    voice = lex_ai[1] if lex_ai else colloquio_parlato(text)
+    if ponte_attivo() and not interrupted:
+        state["storia"] = storia
+        # La pratica di cui si sta parlando resta il riferimento dei seguiti («ci sono documenti?»).
+        if state.get("case") or ultimo:
+            state["ultimo_fascicolo"] = state.get("case") or ultimo
+        aggiorna_storia(state, question, voice)
+    result = {"text": text, "voice": voice, "source": source, "context": signer.dumps(state) if state else ""}
+    if pause_voice:
+        result["pause_voice"] = True
+    return result
+
+
+def resolve(question, state, opened):
+    now = datetime.now(db.ROME).replace(tzinfo=None)
+    today = now.date()
+    q = norm(question)
+    if q in {"ricomincia", "cambia argomento", "nuova ricerca", "azzera", "ripartiamo"}:
+        return "Ho chiuso il riferimento precedente. Cosa vuoi consultare?", "", {}
+    if q in {"grazie", "buongiorno", "ciao", "buonasera", "salve", "ciao lex", "aiuto", "cosa puoi fare"}:
+        return "Posso consultare lo studio in sola lettura. Indicami una pratica, un cliente o un periodo per agenda e PEC.", "", state
+    offset = 0
+    choice = re.fullmatch(r"(?:(?:il|la|numero) )?(prim[oa]|second[oa]|terz[oa]|[123])", q)
+    if state.get("hearing_refs") and (choice or re.search(r"\b(?:del|della|sul|sulla|dell|per la|per il) (prim[oa]|second[oa]|terz[oa])\b", q)) and not rg(question):
+        ordinal = choice[1] if choice else re.search(r"\b(prim[oa]|second[oa]|terz[oa])\b", q)[1]
+        idx = "pst".index(ordinal[0]) if ordinal.isalpha() else int(ordinal) - 1
+        refs = state["hearing_refs"]
+        if idx >= len(refs) or not refs[idx]:
+            raise Clarify("Mi indichi il numero di ruolo e l’anno del fascicolo?")
+        question = ("fascicolo" if choice else question) + " RG " + refs[idx]
+        q = norm(question)
+        state = {}
+    if choice and state.get("choices"):
+        index = {"p": 0, "s": 1, "t": 2}.get(choice[1][0], int(choice[1]) - 1 if choice[1].isdigit() else 0)
+        if index >= len(state["choices"]):
+            raise Clarify("Indica uno dei numeri che ho appena elencato.")
+        key = state["choices"][index]
+        state = {state["pick"]: key}
+        q = "cliente" if "client" in state else "fascicolo"
+        question = q
+    elif q in {"continua", "avanti", "gli altri", "le altre"} and state.get("more"):
+        question = state["more"]
+        q = norm(question)
+        offset = state["offset"]
+    if re.search(r"\b(tutto lo studio|in generale|tutti i clienti|tutte le pratiche|tutti i fascicoli)\b", q):
+        state = {}
+        q = q.replace("in generale", "").replace("tutto lo studio", "")
+    kind = topic(q, state.get("topic"))
+    number = rg(question)
+    if number:
+        kind = kind or "fascicoli"
+    if not kind and state.get("pending"):
+        kind = state["pending"]
+    if not kind:
+        raise Clarify("Può precisare che cosa vuole consultare?", repair="topic")
+    permission = {"pec": "messaggi", "recapiti": "clienti", "depositi": "fascicoli",
+                  "udienze": "agenda", "appuntamenti": "agenda", "scadenze": "scadenziario"}.get(kind, kind)
+    if not db.allowed(permission + ".leggi"):
+        raise PermissionError
+    opened_reference = bool(opened and not number and re.search(
+        r"\b(?:quest[oa] (?:fascicolo|pratica|causa)|"
+        r"(?:fascicolo|pratica|causa)(?: che (?:sto|stiamo|abbiamo))? "
+        r"(?:consultando|guardando|esaminando|apert[oa]|qui davanti|in questa schermata))\b", q
+    ))
+    words = [] if opened_reference else (search_terms(q) if not number else [])
+    explicit = bool(number or words and re.search(r"\b(fascicolo|pratica|causa|cliente|assistito|assistita|per|di|del|della)\b", q))
+    case = client = None
+    cid, fid = state.get("client", ""), state.get("case", "")
+    if not explicit and (re.search(r"\b(in studio|dello studio)\b", q) or (kind == "pec" and "in arrivo" in q)):
+        fid = cid = ""
+    if (explicit and words) or number or (words and kind in {"clienti", "recapiti", "fascicoli"}):
+        fid = cid = ""
+    if opened_reference:
+        fid, cid = opened, ""
+    if fid:
+        case = db.case_by_id(fid)
+        if case is None:
+            raise PermissionError
+    if cid:
+        if not db.allowed("clienti.leggi"):
+            raise PermissionError
+        client = helpers.get_clienti().get(cid)
+        if not client:
+            raise PermissionError
+
+    def choose(rows, key, title, display):
+        visible = rows[offset:offset+3]
+        if not visible:
+            return f"Non trovo altre corrispondenze in {title}.", title, {}
+        options = " ".join(f"{i}. {display(row)}." for i, row in enumerate(visible, 1))
+        follow = {"choices": [v.id for v in visible], "pick": key, "topic": kind}
+        if len(rows) > offset+3:
+            follow.update(more=question, offset=offset+3)
+        return f"{title}: {options} Quale vuoi approfondire?" + (" Puoi anche dire continua." if "more" in follow else ""), title, follow
+
+    if kind in {"clienti", "recapiti"} and case and not number:
+        if not case.id_cliente:
+            raise Clarify("Nel fascicolo non risulta un cliente collegato.")
+        client = helpers.get_clienti().get(case.id_cliente)
+        if not client:
+            raise PermissionError
+    elif not number and words and (kind in {"clienti", "recapiti"} or "cliente" in q):
+        candidates = [c for c in helpers.get_clienti().tutti() if matches(words, c.nome_completo)] if db.allowed("clienti.leggi") else []
+        if not candidates:
+            return "Non trovo un cliente con questo nominativo. Puoi precisare nome e cognome?", "Anagrafica", {"pending": "clienti"}
+        if len(candidates) > 1:
+            return choose(candidates, "client", "Clienti", lambda c: short(c.nome_completo))
+        client = candidates[0]
+    if (kind in {"fascicoli", "depositi"} and not case) or number or (explicit and not client and words):
+        if not number and not words and not client:
+            return "Quale fascicolo vuoi consultare? Dimmi il numero di ruolo con l’anno oppure il nome del cliente.", "", {"pending": "fascicoli"}
+        records = db.cases(number.split("/")[0] if number else max(words, key=len, default=""), client.id if client else "")
+        if number:
+            records = [f for f in records if reference(f) == number]
+        elif not client:
+            records = [f for f in records if matches(words, f"{f.titolo} {f.nome_cliente} {f.controparte} {f.numero}")]
+        if not records:
+            return "Non trovo una pratica visibile con questo riferimento. Puoi precisare RG e anno?", "Fascicoli", {"pending": "fascicoli"}
+        if len(records) > 1:
+            return choose(records, "case", "Fascicoli", label)
+        case = records[0]
+    if kind in {"clienti", "recapiti"}:
+        if case and case.id_cliente:
+            client = helpers.get_clienti().get(case.id_cliente)
+        if not client:
+            return "Di quale cliente parliamo? Indicami il nome o la ragione sociale.", "", {"pending": kind}
+        context = {"case": case.id} if case else {"client": client.id}
+        return describe_client(client, q, kind == "recapiti"), "Anagrafica", dict(context, topic=kind)
+    current = {"topic": kind}
+    if case:
+        current["case"] = case.id
+    elif client:
+        current["client"] = client.id
+    if kind == "fascicoli":
+        return describe_case(case, q), "Fascicolo", current
+    return events(kind, q, question, current, now, offset, case, client)
+
+
+def events(kind, q, question, state, now, offset, case, client):
+    start, end = period(q, now.date(), kind)
+    day = start.strftime("%d/%m/%Y")
+    interval = f"il {day}" if start == end else f"dal {day} al {end:%d/%m/%Y}"
+    if start == date.min:
+        interval = f"fino al {end:%d/%m/%Y}"
+    prefix = f"Per {label(case)}. " if case else (f"Per {short(client.nome_completo)}. " if client else "")
+    items = []
+    warning = ""
+    slots = []
+    if kind == "depositi":
+        rows = sorted(case.depositi_pct, key=lambda x: db.instant(x.timestamp) or datetime.min, reverse=True)
+        for row in rows:
+            items.append(f"{dated(row.timestamp)}, {short(row.tipo_atto)}. Stato registrato: {short(row.stato).replace('_', ' ')}")
+        source, title = "Depositi del fascicolo", "Depositi registrati, dal più recente"
+    elif kind in {"udienze", "appuntamenti"}:
+        source, title = "Agenda", f"{kind.capitalize()} in agenda {interval}"
+        if kind == "udienze":
+            title = f"Udienze in agenda {interval}, escluse le trattazioni scritte"
+        written_only = kind == "udienze" and bool(re.search(r"\b(note scritte|note sostitutive|trattazione scritta|cartolare)\b", q))
+        if written_only:
+            title = f"Trattazioni scritte in agenda {interval}"
+        schedule = sorted(db.appointments(start, end, kind == "udienze"), key=lambda e: e.data_ora_dt)
+        notes = []
+        for event in schedule:
+            dt = event.data_ora_dt
+            written = kind == "udienze" and written_hearing(event)
+            # L'ora dello slot non può far risultare scaduta una trattazione scritta.
+            past = dt.date() < now.date() if written else dt < now
+            if past and end >= now.date() and (start != end or "prossim" in q):
+                continue
+            if client and event.id_cliente != client.id:
+                continue
+            extra = ""
+            if case and event.id_fascicolo != case.id:
+                if event.id_fascicolo or not reference(case) or rg(event.procedimento) != reference(case):
+                    continue
+                if event.id_cliente and event.id_cliente != case.id_cliente:
+                    continue
+                extra = "Coincidenza di RG, collegamento da verificare"
+            ref = rg(event.procedimento)
+            if kind == "udienze":
+                if written:
+                    if not written_only:
+                        notes.append((dt.date(), ref))
+                        continue
+                elif written_only:
+                    continue
+                fields = [short(event.procedimento) or short(event.titolo, 90),
+                          short(event.tribunale, 75), extra]
+            else:
+                fields = [short(event.titolo), short(event.luogo), short(event.procedimento), extra]
+            detail = ", ".join(dict.fromkeys(filter(None, fields)))
+            if written_only:
+                items.append(
+                    f"{dt:%d/%m/%Y} (data in Agenda), {detail}. "
+                    "Orario di deposito non verificato: consulta il provvedimento"
+                )
+                continue
+            slots.append((dt.replace(second=0, microsecond=0), detail, ref, event))
+            items.append(f"{dt:%d/%m/%Y alle %H:%M}, {detail}")
+        if notes and not offset:
+            earlier = [n for n in notes if not slots or n[0] <= slots[0][0].date()]
+            if earlier:
+                moment = earlier[0][0]
+                group = [n for n in earlier if n[0] == moment]
+                refs = ", ".join(dict.fromkeys("RG " + n[1] for n in group[:3] if n[1]))
+                prefix += (f"Il {moment:%d/%m/%Y} risultano in Agenda trattazioni scritte "
+                           f"in sostituzione dell’udienza{': ' + refs if refs else ''}. Orario di deposito non verificato. "
+                           "Verifica i provvedimenti prima di organizzare la comparizione. ")
+        if slots and kind == "udienze" and not written_only and re.search(r"\b(prossima|prima)\b", q) \
+                and not re.search(r"\b(?:prossima settimana|settimana prossima)\b", q):
+            return hearing_slot(slots, offset, prefix, state, question)
+        if slots and kind == "udienze":
+            state["hearing_refs"] = [row[2] for row in slots[offset:offset+3]]
+    elif kind == "scadenze":
+        source, title = "Scadenziario", f"Scadenze aperte {interval}"
+        for due, item in db.deadlines(start, end, case.id if case else "", client.id if client else ""):
+            items.append(f"{due:%d/%m/%Y}, {short(item.titolo)}" + (", termine perentorio" if item.perentorio else ""))
+    else:
+        source = "PEC ricevute"
+        rows, partial = db.inbox()
+        unread = bool(re.search(r"non lett|da leggere|ancora (?:da )?leggere|devo (?:ancora )?leggere|non ho (?:ancora )?letto|da aprire", q))
+        title = ("PEC non lette" if unread else "PEC ricevute") + (" " + interval if start != date.min else "") + ", dalla più recente"
+        if partial:
+            warning = " Verifica limitata alle ultime 100 PEC indicizzate con data disponibile."
+        if client:
+            address = str(client.recapiti.pec or "").strip().casefold()
+            if not address:
+                raise Clarify("Non trovo un indirizzo PEC per il cliente. Per la casella completa chiedi le PEC di tutto lo studio.")
+            title += " dal domicilio PEC registrato"
+        if case:
+            deposits = {d.id for d in case.depositi_pct if d.id}
+        pec_refs = []
+        for received, row in rows:
+            if not start <= received.date() <= end or (unread and row.get("stato") != "NON_LETTA"):
+                continue
+            subject = row.get("oggetto", "")
+            if client and str(row.get("mittente") or "").strip().casefold() != address:
+                continue
+            link = ""
+            if case and row.get("id_deposito_pct") not in deposits:
+                if not reference(case) or rg(subject) != reference(case):
+                    continue
+                link = "Possibile corrispondenza per RG. "
+            sender = short(row.get("mittente_nome") or row.get("mittente"), 80) or "mittente non indicato"
+            pec_refs.append([str(row.get("id") or ""), sender])
+            items.append(f"{link}{received:%d/%m/%Y alle %H:%M}, da {sender}. Oggetto: {short(subject) or 'assente'}")
+    if not items and kind == "udienze" and notes:
+        return prefix + f"Non trovo altre udienze {interval}.", source, state
+    if not items:
+        return prefix + "Non trovo riscontri per questa richiesta. " + title + "." + warning, source, state
+    size = 1 if re.search(r"\b(prossima|prossimo|ultima|ultimo|prima|primo)\b", q) else 3
+    if re.search(r"\b(ultima|ultimo)\b", q) and kind in {"udienze", "appuntamenti", "scadenze"}:
+        items.reverse()
+    page = items[offset:offset+size]
+    more = offset + size < len(items)
+    # Contesto minimo per i seguiti («cosa dice quella del tribunale?», «a che ora è?»): lex_colloquio_seguiti.
+    if kind == "pec":
+        state["pec_refs"] = pec_refs[offset:offset+size]
+    elif kind == "udienze" and len(slots) == 1 and len(page) == 1:
+        state["udienza"] = udienza_in_focus(slots[0][3])
+    if more:
+        state.update(more=question, offset=offset+size)
+    return (prefix + title + f": {len(items)}. " + ". ".join(page) + "." + warning
+            + (" Di’ “continua” per proseguire." if more else "")), source, state
+
+def udienza_in_focus(event):
+    """Dati essenziali dell'udienza appena citata, firmati nel contesto del colloquio."""
+    return {"quando": event.data_ora_dt.strftime("%d/%m/%Y alle %H:%M"), "luogo": short(getattr(event, "luogo", ""), 90),
+            "ufficio": short(getattr(event, "tribunale", ""), 75), "rg": rg(getattr(event, "procedimento", "")) or "",
+            "case": str(getattr(event, "id_fascicolo", "") or "")}
+
+
+def _hearing_key(event):
+    """Nel contesto firmato solo il giorno e un'impronta, mai il testo delle note."""
+    from hashlib import sha256
+
+    if not getattr(event, "id", ""):
+        return None
+    identity = (event.id, event.data_ora_dt.isoformat(), getattr(event, "id_fascicolo", ""),
+                getattr(event, "id_cliente", ""), rg(event.procedimento), event.tribunale)
+    return [event.data_ora_dt.date().isoformat(), sha256(repr(identity).encode()).hexdigest()]
+
+
+def _hearing_kind(event):
+    # Una domanda di parte o una fissazione generica non provano il tipo di udienza.
+    when = event.data_ora_dt
+    raw = str(getattr(event, "note", "") or "")
+    # Agenda mostra le righe di arrivo come un'unica frase. Leggere i campi
+    # originali senza troncarli e rifiutare descrizioni o decorrenze discordanti.
+    labels = set()
+    dates = set()
+    for line in raw.splitlines():
+        key, sep, value = line.strip().partition(":")
+        if not sep:
+            continue
+        field = norm(key)
+        if field in {"evento", "descrizione evento"}:
+            labels.add(norm(value))
+        elif field == "decorrenza letta":
+            dates.add(value.strip().rstrip("."))
+        elif field == "termine proposto":
+            return ""
+    if labels or dates:
+        if len(labels) != 1 or len(dates) != 1:
+            return ""
+        if re.search(r"\b(?:revocat\w*|annullat\w*|respint\w*|rettific\w*|istanza|richiest\w*)\b", norm(raw)):
+            return ""
+        stamp = dates.pop()
+        if not re.fullmatch(r"\d{4}-\d\d-\d\d[T ]\d\d:\d\d(?::\d\d(?:\.\d+)?)?(?:Z|[+-]\d\d:\d\d)?", stamp):
+            return ""
+        if db.instant(stamp) != when:
+            return ""
+        label = labels.pop()
+        return {"rinvio d ufficio": "rinvio d’ufficio", "rinvio": "rinvio",
+                "prima fissazione": "prima fissazione"}.get(label, "")
+    note = norm(raw)
+    match = re.fullmatch(
+        r"(rinvio(?: d ufficio)?|prima fissazione)"
+        r"(?: (?:decorrenza|data) (\d{1,2}) (\d{1,2}) (\d{4}) ore (\d{1,2}) (\d{2}))?", note)
+    if not match or (match[2] and tuple(map(int, match.groups()[1:])) != (
+            when.day, when.month, when.year, when.hour, when.minute)):
+        return ""
+    return match[1].replace("d ufficio", "d’ufficio")
+
+
+def hearing_detail(state, *, source=False):
+    if not db.allowed("agenda.leggi"):
+        raise PermissionError
+    case = db.case_by_id(state["case"]) if state.get("case") else None
+    if state.get("case") and not case:
+        raise PermissionError
+    key = state.get("hearing_key")
+    if not key:
+        raise Clarify("Di quale udienza parliamo? Mi indichi il fascicolo e la data.")
+    day = date.fromisoformat(key[0])
+    rows = [e for e in db.appointments(day, day, True) if _hearing_key(e) == key and not written_hearing(e)]
+    if case:
+        ref = reference(case)
+        rows = [e for e in rows if e.id_fascicolo == case.id and
+                (not ref or not rg(e.procedimento) or rg(e.procedimento) == ref)]
+    if len(rows) != 1:
+        return "Non ritrovo la stessa voce. Devo ricontrollare la prossima udienza.", "Agenda", {}
+    event = rows[0]
+    kind = _hearing_kind(event)
+    when = event.data_ora_dt
+    date_time = f"{when:%d/%m/%Y} alle {when:%H:%M}"
+    past = " La data è già trascorsa." if when < datetime.now(db.ROME).replace(tzinfo=None) else ""
+    # Una domanda sulla fonte può interrompere due richieste di conferma.
+    # Contare gli intenti separatamente, senza conservare risposte o annotazioni.
+    counter = "hearing_sources" if source else "hearing_checks"
+    count = state.get(counter, 0)
+    after = dict(state)
+    after[counter] = (count + 1) % 3
+    if count == 2:
+        detail = f" indica «{kind}»" if kind else " riporta solo la data e l’ora"
+        text = f"Per il {date_time} l’agenda{detail}.{past} "
+        if not case:
+            return text + "Per verificare l’atto, mi indica il fascicolo?", "Agenda", after
+        text += "Per verificare il provvedimento, vuole che le elenchi i documenti del fascicolo?"
+        return text, "Agenda", dict(after, hearing_documents=True)
+    if source and count == 1:
+        detail = f" La dicitura è «{kind}»." if kind else ""
+        text = (f"La fonte è l’agenda dello studio, alla voce del {date_time}.{detail} "
+                "Non ho ancora un riscontro sul provvedimento.")
+    elif source:
+        text = f"Ho letto la voce del {date_time} in agenda."
+        if kind:
+            text += f" La nota riporta «{kind}»."
+        text += " Per verificare la decisione del giudice occorre il provvedimento."
+    elif not kind and not count:
+        text = (f"Per il {date_time} l’agenda non distingue tra rinvio e prima fissazione. "
+                "Per chiarirlo serve il provvedimento.")
+    elif not kind:
+        text = "Dall’agenda ricavo solo la data e l’ora. Mi indica quale documento leggere?"
+    elif count:
+        text = f"La nota in agenda riporta «{kind}» per il {date_time}. Per confermarlo serve l’atto."
+    else:
+        text = f"In agenda l’udienza del {date_time} risulta come {kind}. Resta da verificare il provvedimento."
+    return text + past, "Agenda", after
+
+
+def hearing_slot(slots, offset, prefix, state, question):
+    """Mantiene insieme le udienze simultanee quando si chiede la prossima."""
+    if offset >= len(slots):
+        return "Non risultano altre udienze nel periodo richiesto.", "Agenda", state
+    when = slots[offset][0]
+    end = offset + 1
+    while end < len(slots) and slots[end][0] == when:
+        end += 1
+    count = end - offset
+    page = slots[offset:min(end, offset + 3)]
+    date_time = f"il {when:%d/%m/%Y} alle {when:%H:%M}"
+    if count == 1:
+        if not state.get("client"):
+            state["hearing_key"] = _hearing_key(page[0][3])
+        if state.get("case") and norm(question) == "quando e la prossima udienza di questa pratica":
+            text = (f"In agenda risulta {date_time}. {page[0][1]}. "
+                    "Per confermare la presenza in aula serve il provvedimento.")
+        else:
+            text = f"La prossima udienza in agenda, escluse le trattazioni scritte, è {date_time}. {page[0][1]}."
+    else:
+        text = f"Ci sono {count} udienze in contemporanea {date_time}. "
+        text += " ".join(f"{i}. {item[1]}." for i, item in enumerate(page, 1))
+    state["hearing_refs"] = [item[2] for item in page]
+    following = offset + len(page)
+    if following < len(slots):
+        state.update(more=question, offset=following)
+        text += " Di’ “continua” per le altre udienze."
+    return prefix + text, "Agenda", state

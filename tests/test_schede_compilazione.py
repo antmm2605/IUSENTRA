@@ -105,6 +105,11 @@ def test_termine_calcolato_dal_software_con_festivi_e_ferie():
     opposizione = scheda_per_template("MON_011")
     notifica = [Fatto(categoria="data", campo="notifica", valore="2026-07-20", etichetta="Notifica del decreto")]
     r = risolvi_scheda(opposizione, {}, fatti=notifica, oggi=date(2026, 10, 19))
+    non_qualificata = next(c for c in r["campi"] if c["campo"] == "scadenza_opposizione")
+    assert "valore" not in non_qualificata and non_qualificata["verifica_avvocato"]
+    from tests.test_decorrenze_notifica41 import evento_qualificato
+    r = risolvi_scheda(opposizione, {}, fatti=notifica, oggi=date(2026, 10, 19),
+                      decorrenze_notifica=[evento_qualificato("2026-07-20")])
     scadenza = next(c for c in r["campi"] if c["campo"] == "scadenza_opposizione")
     # 40 giorni con agosto sospeso: martedì 29/09/2026, già passato al 19/10/2026
     assert scadenza["valore"] == "29/09/2026" and scadenza["scaduto"]
@@ -235,3 +240,35 @@ def test_lex_mostra_tutti_i_campi_su_ogni_variante_del_catalogo():
                 assert presentato.get("Regola di calcolo") == originale.get("regola")
                 assert presentato.get("Compito redazionale") == originale.get("compito")
             assert blocchi[-1]["items"][0]["href"] == f"/template-atti/catalogo?scheda={codice}"
+
+
+def test_flag_liberi_arriva_al_calcolatore_nativo():
+    from datetime import date
+    from pct.schede_termini import calcola
+
+    for direction, base, expected in (
+        ("avanti", date(2026, 12, 1), "2026-12-04"),
+        ("ritroso", date(2026, 12, 4), "2026-12-01"),
+    ):
+        result = calcola({"base": "evento", "giorni": 2, "direzione": direction,
+                          "feriale": False, "liberi": True}, base)
+        assert result["scadenza"] == expected
+
+
+def test_formula_da_notifica_non_usa_la_comunicazione():
+    from datetime import date
+    from pct.ragionamento.eventi import Comunicazione
+    from pct.ragionamento.modello import Atto, Fonte, Rito, TermineAssegnato
+    from pct.ragionamento.regole.contesto import Contesto
+    from pct.ragionamento.regole.termini_assegnati import _scadenza
+
+    act = Atto("ATTO", "provvedimento.pdf", "provvedimento", "Ordinanza",
+               autore="giudice", data="2026-11-20")
+    deadline = TermineAssegnato("", "Depositare documenti", "parte_attiva", False,
+                               Fonte("ATTO", act.nome), formula="da_notifica:10")
+    ctx = Contesto("F1", "", "", Rito("cognizione", "Civile", "fixture", sospensione_feriale=False),
+                   "attiva", [act], [], [deadline], [], [], [],
+                   [Comunicazione("2026-11-25", "COM", ["provvedimento.pdf"], "")], date(2026, 11, 1))
+    calculated, proof, doubts = _scadenza(ctx, deadline, "deposito_ordinato")
+    assert calculated is None
+    assert proof == {} and doubts

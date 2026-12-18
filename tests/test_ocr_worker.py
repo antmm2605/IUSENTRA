@@ -34,76 +34,29 @@ def test_ocr_runtime_persistente_accoda_job(tmp_path: Path):
 
 
 def test_ocr_worker_processa_job_e_marca_completato(tmp_path: Path, monkeypatch):
-    queue_db = tmp_path / "search" / "ocr_jobs.db"
-    store = OCRJobStore(str(queue_db))
-    index_path = tmp_path / "search" / "index.db"
-    documento = tmp_path / "fascicoli" / "documenti" / "atto.pdf"
-    documento.parent.mkdir(parents=True, exist_ok=True)
-    documento.write_bytes(b"pdf-bytes")
-
-    fascicoli_db = tmp_path / "fascicoli" / "fascicoli.json"
-    gf = GestioneFascicoli(
-        db_path=str(fascicoli_db),
-        documents_dir=str(tmp_path / "fascicoli" / "documenti"),
-        archive_dir=str(tmp_path / "fascicoli" / "archivio"),
-    )
-    fascicolo = gf.nuovo(titolo="RG 1025/2024", tipo=TipoFascicolo.CIVILE)
-    doc = gf.aggiungi_documento(
-        fascicolo.id,
-        "atto.pdf",
-        TipoDocumento.ATTO_GIUDIZIARIO,
-        b"pdf-bytes",
-    )
-
-    store.enqueue(
-        percorso=str(documento),
-        hash_sha256="hash-doc-ocr",
-        id_fasc=fascicolo.id,
-        id_doc=doc.id,
-        nome_doc="atto.pdf",
-        tipo_doc="ATTO",
-        index_path=str(index_path),
-    )
-
+    from tests.test_archivio_letture_runtime import _app, _seed, _fascicolo
+    from pct.ocr_worker import _lavora_un_job
+    from web.services.registro_letture_runtime import aggiorna_inventario, registro_corrente, tenant_corrente
+    app = _app(tmp_path)
+    fid, did, _ = _seed(app)
+    store = OCRJobStore(str(tmp_path / "search" / "ocr_jobs.db"))
+    with app.test_request_context("/__fixture/ocr", method="POST"):
+        case = _fascicolo(app, fid)
+        registry, tenant = registro_corrente(), tenant_corrente()
+        aggiorna_inventario(case, registro=registry, con_pec=False)
+        document = next(doc for doc in case.documenti if doc.id == did)
+        manager = app.extensions["core_runtime"]["get_fascicoli"]()
+        store.enqueue(percorso=str(manager.percorso_documento(fid, did)),
+            hash_sha256=document.hash_sha256, id_fasc=fid, id_doc=did,
+            nome_doc=document.nome, tipo_doc="ATTO", index_path=app.config["SEARCH_INDEX"],
+            tenant_id=tenant, registro_path=str(registry.db_path))
     monkeypatch.setattr("pct.ocr_worker.ocr_estrai_testo", lambda payload, nome: "Testo OCR di prova")
-    os.environ["PCT_OCR_QUEUE_DB"] = str(queue_db)
-    os.environ["PCT_OCR_WORKERS"] = "1"
-    os.environ["PCT_FASCICOLI_DB"] = str(fascicoli_db)
-    os.environ["PCT_FASCICOLI_DOCS"] = str(tmp_path / "fascicoli" / "documenti")
-    os.environ["PCT_FASCICOLI_ARCH"] = str(tmp_path / "fascicoli" / "archivio")
-
-    stop_event = threading.Event()
-    worker_thread = threading.Thread(target=serve_ocr_worker, kwargs={"stop_event": stop_event}, daemon=True)
-    worker_thread.start()
-
-    deadline = time.time() + 10
-    snapshot = {}
-    while time.time() < deadline:
-        snapshot = store.status_snapshot()
-        if snapshot["completati"] >= 1:
-            break
-        time.sleep(0.2)
-
-    stop_event.set()
-    worker_thread.join(timeout=5)
-    os.environ.pop("PCT_OCR_QUEUE_DB", None)
-    os.environ.pop("PCT_OCR_WORKERS", None)
-    os.environ.pop("PCT_FASCICOLI_DB", None)
-    os.environ.pop("PCT_FASCICOLI_DOCS", None)
-    os.environ.pop("PCT_FASCICOLI_ARCH", None)
-
-    assert snapshot["completati"] >= 1
-    assert snapshot["in_coda"] == 0
-    assert snapshot["errori"] == 0
-    gf_reload = GestioneFascicoli(
-        db_path=str(fascicoli_db),
-        documents_dir=str(tmp_path / "fascicoli" / "documenti"),
-        archive_dir=str(tmp_path / "fascicoli" / "archivio"),
-    )
-    fascicolo_reload = gf_reload.get(fascicolo.id)
-    assert fascicolo_reload is not None
-    assert next(item for item in fascicolo_reload.documenti if item.id == doc.id).ocr_estratto is True
-
+    _lavora_un_job(store, "ocr-worker", app=app)
+    assert store.status_snapshot()["completati"] == 1
+    assert store.status_snapshot()["errori"] == 0
+    with app.app_context():
+        assert next(doc for doc in _fascicolo(app, fid).documenti if doc.id == did).ocr_estratto
+        assert registro_corrente().letture(tenant, fid, lettore="ocr")[0].stato == "letto"
 
 def test_ocr_job_store_fallback_su_delete_quando_wal_non_disponibile(monkeypatch, tmp_path: Path):
     commands: list[str] = []

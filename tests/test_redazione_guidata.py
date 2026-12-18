@@ -313,14 +313,35 @@ def test_testo_in_diritto_da_riferimenti(tmp_path, fascicolo_preliminare):
 
 
 def test_anteprima_campi_compilati_da_dati_reali(cliente_mario, fascicolo_preliminare, tmp_path):
-    payload = build_redazione_anteprima_payload(
-        model_code="CIV_CIT_001",
-        fascicolo=fascicolo_preliminare,
-        cliente=cliente_mario,
-        utente=_utente(),
-        config=CONFIG_STUDIO,
-        normativa_db_path=str(tmp_path / "norme.json"),
-    )
+    from flask import g
+
+    from pct.registro_letture import RegistroLetture
+    from tests.test_web_bootstrap import _cfg_web, _write_studio_config
+    from web.app import create_app
+    from web.services.registro_letture_runtime import tenant_corrente
+
+    _write_studio_config(tmp_path / "config" / "studio.json")
+    registro_path = tmp_path / "intelligence" / "registro_letture.db"
+    RegistroLetture(registro_path).close()
+    prima = registro_path.read_bytes()
+    app = create_app({
+        **_cfg_web(tmp_path),
+        "MULTI_TENANT": False,
+        "REGISTRO_LETTURE_DB": str(registro_path),
+        "SENTENZA_ECONOMIC_DB": str(tmp_path / "economico" / "sentenza_economic.db"),
+    })
+    with app.test_request_context():
+        g.utente_corrente = _utente()
+        assert tenant_corrente() == "single-studio"
+        payload = build_redazione_anteprima_payload(
+            model_code="CIV_CIT_001",
+            fascicolo=fascicolo_preliminare,
+            cliente=cliente_mario,
+            utente=g.utente_corrente,
+            config=CONFIG_STUDIO,
+            normativa_db_path=str(tmp_path / "norme.json"),
+        )
+    assert registro_path.read_bytes() == prima
     assert payload["ok"] is True
     trovati = {voce["name"]: voce for voce in payload["campiTrovati"]}
     assert trovati["court_name"]["value"] == "Tribunale di Palmi"

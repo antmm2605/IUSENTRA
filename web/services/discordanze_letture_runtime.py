@@ -13,11 +13,11 @@ class StudioNonIdentificato(RuntimeError):
     """Nessuno studio identificato (studio unico o contesto mancante): le discordanze non si calcolano (V48)."""
 
 
-def repository():
+def repository(*, sola_lettura=False):
     tenant = tenant_corrente()
     if not tenant or tenant in {'single-studio','default'}:
         raise StudioNonIdentificato('Studio non identificato per la verifica delle discordanze')
-    return RegistroDiscordanze(registro_corrente()), tenant
+    return RegistroDiscordanze(registro_corrente(sola_lettura=sola_lettura)), tenant
 
 
 def verifica_discordanze_fascicolo(fascicolo):
@@ -156,14 +156,14 @@ def ancora_discordante(voce):
 
 
 def riepilogo_discordanze(page=1):
-    repo, tenant = repository()
+    repo, tenant = repository(sola_lettura=True)
     result = repo.aperte(tenant,page=page)
     vere = [voce for voce in result['voci'] if ancora_discordante(voce)]
     result['totale'] = max(0, int(result.get('totale') or 0) - (len(result['voci']) - len(vere)))
     result['voci'] = vere
     from web.services.controllo_studio_letture import repository as letture
     from web.services.registro_letture_runtime import utente_corrente_id
-    archivio = letture()
+    archivio = letture(sola_lettura=True)
     viste = archivio.viste(utente_corrente_id())
     result['nonLette'] = int(archivio.non_viste(utente_corrente_id()))
     for voce in result['voci']:

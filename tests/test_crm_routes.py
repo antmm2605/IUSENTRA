@@ -41,7 +41,10 @@ def _app(tmp_path):
     )
     clienti = GestioneClienti(db_path=str(tmp_path / "clienti.json"), studio_db=db)
     app = Flask(__name__)
-    app.config.update(TESTING=True, SECRET_KEY="qa")
+    app.config.update(
+        TESTING=True, SECRET_KEY="qa", STUDIO_DB=str(tmp_path / "studio.db"),
+        REGISTRO_LETTURE_DB=str(tmp_path / "intelligence" / "registro_letture.db"),
+    )
 
     @app.before_request
     def _sessione_qa():

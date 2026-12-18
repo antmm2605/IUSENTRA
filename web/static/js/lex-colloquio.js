@@ -1,0 +1,848 @@
+// Audio elaborato sul dispositivo o dal servizio privato IUSENTRA.
+const root = document.getElementById('lex-colloquio')
+const portal = document.getElementById('portale-token-react-root')
+const account = JSON.parse(document.getElementById('iusentra-react-bootstrap')?.textContent || '{}')
+const dialog = root.querySelector('dialog')
+const voice = root.querySelector('[data-voce]')
+const status = root.querySelector('[role=status]')
+const reply = root.querySelector('[data-risposta]')
+const input = root.querySelector('input')
+const scope = root.querySelector('[data-ambito]')
+let active, last, timer
+let conversation = ''
+const transcript = root.querySelector('[data-domanda]')
+const citation = root.querySelector('[data-fonte]')
+
+function topics(permissions = []) {
+  const result = []
+  if (permissions.includes('agenda.leggi')) result.push('udienze','appuntamenti')
+  if (permissions.includes('scadenziario.leggi')) result.push('scadenze')
+  if (permissions.includes('clienti.leggi')) result.push('clienti')
+  if (permissions.includes('fascicoli.leggi')) result.push('fascicoli')
+  if (permissions.includes('messaggi.leggi')) result.push('PEC')
+  return result
+}
+
+async function summary(signal) {
+  const url = '/api/v1/pubblico/portale/' + encodeURIComponent(portal.dataset.token)
+  const response = await fetch(url,{signal, credentials:'same-origin', cache:'no-store', redirect:'error',
+    headers:{Accept:'application/json'}})
+  if (!response.ok) throw Error()
+  const data = await response.json()
+  if (data.ok !== true) throw Error()
+  const result = {}
+  if (data.sezione !== 'home') throw Error()
+  const p = data.permessi
+  if (p.vedi_fascicoli === true) result.fascicoli = data.fascicoli.map(i=>[i.titolo,i.stato].join(' '))
+  if (p.vedi_scadenze === true) result.scadenze = data.scadenze.map(i=>[i.data,i.titolo].join(' '))
+  if (p.vedi_appuntamenti === true) result.appuntamenti = data.appuntamenti.map(i=>
+    [i.giorno,i.mese,i.ora,i.titolo].join(' '))
+  if (!Object.keys(result).length) throw Error()
+  return result
+}
+
+function describe(keys) {
+  scope.textContent = (portal ? 'Nel tuo portale' : 'Consulta lo studio') + ': ' + keys.join(', ') + '.'
+  root.hidden = !keys.length
+}
+
+function answer(raw, data) {
+  const q = raw.trim().toLocaleLowerCase('it-IT').replace(/[.!?]+$/, '').trim().replace(/\s+/gu, ' ')
+  const keys = Object.keys(data)
+  const next = last?.more && q === 'continua'
+  // Only accept an explicit request for one displayed category, not any
+  // sentence that happens to contain its name. For example, PEC delivery
+  // and a future hearing are not answered by today's rows.
+  const aliases = {udienze:'udienz[ae]', appuntamenti:'appuntament[oi]',
+    scadenze:'scadenz[ae]', fascicoli:'fascicol[oi]'}
+  const topic = next ? last.topic : keys.find(key => aliases[key] && new RegExp(
+    '^(?:(?:quali?|che|mostra(?:mi)?|leggi(?:mi)?|elenca(?:mi)?|dimmi) )?(?:(?:il|i|la|le|gli) )?' +
+    aliases[key] + (portal ? '(?: (?:ho|ci sono))?$' : '(?: (?:ho|ci sono|di oggi|oggi|ho oggi|ci sono oggi))?$'),
+    'u').test(q))
+  const offset = next ? last.offset + 3 : 0
+  last = null
+  if (!topic || !keys.includes(topic)) return 'Posso solo leggere il riepilogo disponibile. Chiedimi di ' + keys.join(', ') + '.'
+  const rows = data[topic]
+  const more = rows.length > offset + 3
+  last = {topic,offset,more}
+  const text = rows.slice(offset,offset+3).join('. ') || 'Nessuna voce nel riepilogo disponibile'
+  return topic + ' nel riepilogo: ' + text + (more ? '. Di’ “continua” per le altre voci.' : '.')
+}
+
+const send = root.querySelector('[data-invia]')
+const android = /Android/i.test(navigator.userAgent)
+const serverAudio = root.dataset.serverAudio === 'enabled'
+let context, moduleReady
+function audioContext() {
+  if (!context || context.state === 'closed') {
+    context = new AudioContext({sampleRate:16000})
+    moduleReady = null
+  }
+  if (context.state === 'suspended') context.resume().catch(()=>{})
+  return context
+}
+
+async function audioRequest(body,type,signal) {
+  const url = portal ? '/api/v1/pubblico/portale/' + encodeURIComponent(portal.dataset.token) + '/lex-audio'
+    : '/api/dashboard/lex-audio'
+  const response = await fetch(url,{
+    method:'POST', credentials:'same-origin', cache:'no-store', redirect:'error', signal, body,
+    headers:{'Content-Type':type, 'X-CSRF-Token':document.querySelector('meta[name="csrf-token"]')?.content || ''}
+  })
+  if (!response.ok) throw new Error([401,403,410].includes(response.status)
+    ? 'Accesso scaduto o permessi modificati. Riapri la pagina.'
+    : 'Servizio vocale temporaneamente non disponibile. Riprova.')
+  return response
+}
+
+function wav(frames) {
+  const length = frames.reduce((n,f)=>n+f.length,0) * 2
+  const buffer = new ArrayBuffer(44 + length)
+  const view = new DataView(buffer)
+  const label = (offset,text)=>[...text].forEach((ch,i)=>view.setUint8(offset+i,ch.charCodeAt(0)))
+  label(0,'RIFF')
+  label(8,'WAVEfmt ')
+  label(36,'data')
+  for (const [pos,value] of [[4,length+36],[16,16],[24,16000],[28,32000],[40,length]]) view.setUint32(pos,value,true)
+  for (const [pos,value] of [[20,1],[22,1],[32,2],[34,16]]) view.setUint16(pos,value,true)
+  let pos = 44
+  for (const frame of frames) for (const sample of frame) {
+    view.setInt16(pos, Math.max(-1,Math.min(1,sample))*32767,true)
+    pos += 2
+  }
+  return buffer
+}
+
+// Apprendimento limitato alle rettifiche confermate durante il colloquio.
+const correct = root.querySelector('[data-correggi]')
+const progress = root.querySelector('[data-turni]')
+const learned = new Map()
+const vocabulary = new Set(('udienze udienza scadenze scadenza fascicolo fascicoli decreto decreti ordinanza ordinanze sentenza sentenze verbale verbali ricorso memoria memorie dispositivo giudice giudiziario cancelleria notifica notifiche relata relate conformità attestazione termine termini perentorio perentori deposito depositi trattazione scritte conclusioni procura ricevuta ricevute consegna').split(' '))
+let lastVoice, editing, completed = 0
+
+function remember(original, fixed) {
+  const tokens = s=>s.toLocaleLowerCase('it-IT').match(/[\p{L}\p{N}]+/gu) || []
+  const a = tokens(original), b = tokens(fixed)
+  if (a.length !== b.length || learned.size >= 24) return
+  const changes = a.map((v,i)=>v===b[i] ? -1 : i).filter(i=>i>=0)
+  if (changes.length !== 1) return
+  const i = changes[0], from = a[i], to = b[i]
+  if (!vocabulary.has(to) || vocabulary.has(from) || !/^[a-zàèéìòù]{5,22}$/u.test(from)) return
+  // Una sola differenza ortografica. Mai apprendere numeri, nomi come destinazioni o frasi.
+  const [shorter,longer] = from.length <= to.length ? [from,to] : [to,from]
+  let j = 0
+  while (j < shorter.length && shorter[j] === longer[j]) j++
+  if (longer.length - shorter.length > 1 ||
+      shorter.slice(j + Number(shorter.length === longer.length)) !== longer.slice(j+1)) return
+  learned.set(from,to)
+}
+
+function proposed(raw) {
+  const text = raw.replace(/[\p{L}\p{N}]+/gu,w=>learned.get(w.toLocaleLowerCase('it-IT')) || w)
+  return text === raw ? '' : text
+}
+
+correct.onclick = ()=>{
+  if (!lastVoice) return
+  stop('Correggi la trascrizione e premi Chiedi. Riparto dal contesto precedente.')
+  editing = lastVoice
+  input.value = editing.raw
+  correct.hidden = true
+  input.focus()
+}
+
+function played(microphoneTurn, pauseVoice, resume = listen) {
+  if (microphoneTurn) completed++
+  progress.textContent = 'Risposte vocali riprodotte dopo una domanda al microfono: '+completed+
+    '. Correzioni apprese in questo colloquio: '+learned.size+'.'
+  if (pauseVoice) return stop('Ascolto in pausa. Può scrivere o avviare di nuovo la voce.')
+  return resume()
+}
+
+function recognized(q,signal) {
+  if (signal.aborted) return
+  if (!q) return stop('Non ho capito. Avvia la voce e ripeti la domanda.')
+  if (/^(stop|basta|termina|chiudi)[.!?]?$/i.test(q)) return close()
+  editing = null
+  if (!portal) {
+    lastVoice = {raw:q, context:conversation, interrupted:interruptedQuestion}
+    correct.hidden = false
+  }
+  ask(q,true)
+}
+
+let echoVerified = false
+let interruptedQuestion = ''
+async function capture(signal, overlap) {
+  let stream, source, tap, finished = false
+  const frames = []
+  let listening = !overlap, waiting = 0, recent = [], consecutive = 0, sawPlayback = false
+  let interrupted = false
+  function ready() {
+    listening = true
+    if (!finished && !signal.aborted) {
+      send.hidden = false
+      send.onclick = submit
+      status.textContent = 'In ascolto. Parla, poi fai una pausa o premi “Invia ora”.'
+    }
+  }
+  function release() {
+    if (finished) return
+    finished = true
+    if (tap) {
+      tap.port.onmessage = null
+      tap.disconnect()
+      tap.port.close()
+    }
+    source?.disconnect()
+    stream?.getTracks().forEach(t=>t.stop())
+    send.hidden = true
+    send.onclick = null
+  }
+  signal.addEventListener('abort',release,{once:true})
+  async function submit() {
+    if (finished || signal.aborted || !listening) return
+    release()
+    if (frames.length < 5) return stop('Domanda troppo breve. Riprova.')
+    status.textContent = 'Trascrivo la domanda…'
+    try {
+      const response = await audioRequest(wav(frames),'audio/wav',signal)
+      recognized((await response.json()).text?.trim(),signal)
+    } catch (e) {
+      if (!signal.aborted) stop(e.message)
+    }
+  }
+  try {
+    if (!overlap) status.textContent = 'Attendo il microfono…'
+    const ctx = audioContext()
+    if (!navigator.mediaDevices?.getUserMedia || !ctx.audioWorklet || ctx.sampleRate !== 16000) throw Error()
+    stream = await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true}})
+    if (signal.aborted) return stream.getTracks().forEach(t=>t.stop())
+    echoVerified = stream.getTracks()[0]?.getSettings?.().echoCancellation === true
+    if (overlap && !echoVerified) {
+      release()
+      return null // Non ascoltare sopra l'altoparlante senza cancellazione eco verificabile.
+    }
+    if (!moduleReady) moduleReady = ctx.audioWorklet.addModule('/static/js/lex-microfono.js?v=1')
+    await moduleReady
+    if (signal.aborted) return
+    source = ctx.createMediaStreamSource(stream)
+    tap = new AudioWorkletNode(ctx,'lex-microfono')
+    let voiced = 0, quiet = 0, fondo = 0, taratura = 0
+    tap.port.onmessage = ({data})=>{
+      if (finished || signal.aborted) return
+      const energy = data.reduce((sum,v)=>sum+v*v,0)/data.length
+      // Soglia della voce adattata al rumore della stanza (traffico, ventola, tribunale): con una soglia
+      // fissa il rumore di fondo sembrava parlato e Lex aspettava molti secondi prima di rispondere.
+      // Il fondo segue subito i minimi e sale piano: il parlato ha pause tra le sillabe, il rumore no.
+      if (listening) {
+        if (taratura < 8) { fondo = taratura++ ? Math.min(fondo, energy) : energy }
+        else fondo = energy < fondo ? energy : fondo*0.99 + energy*0.01
+      }
+      // Il tetto evita che una voce bassa e uniforme venga scambiata per fondo.
+      const voce = Math.min(0.0008, Math.max(0.000144, fondo*3.5))
+      if (!listening) {
+        const playing = overlap.playing()
+        if (playing) sawPlayback = true
+        if (!sawPlayback) return
+        // Disattiva l'interruzione tra due frammenti, ma conserva il breve
+        // pre-roll: una correzione può cominciare proprio tra i frammenti.
+        recent.push(data)
+        if (recent.length > 10) recent.shift()
+        consecutive = energy > 0.0009 ? consecutive + 1 : 0
+        overlap.pending?.(consecutive)
+        // La soglia è prudenziale, non una garanzia contro l'eco acustica.
+        if (playing && consecutive >= 6) {
+          frames.push(...recent)
+          recent = []
+          voiced = consecutive
+          interrupted = true
+          overlap.interrupt()
+          ready()
+        }
+        return
+      }
+      // Ogni blocco dura 40 ms. Il silenzio iniziale non consuma il
+      // limite audio. Conserva l'attacco anche per risposte come “sì”.
+      if (voiced < 3) {
+        if (++waiting > 350 && (!voiced || waiting > 360)) return stop('Non ho sentito la domanda. Riprova.')
+        if (frames.length >= 10) frames.shift()
+        if (energy > voce) { voiced++; quiet=0 }
+        else if (++quiet >= 3) voiced = 0
+        frames.push(data)
+        return
+      }
+      frames.push(data)
+      if (energy > voce) { voiced++; quiet=0 } else quiet++
+      // Fine del turno come in una telefonata: dopo una risposta breve («sì», «domani») basta una pausa di
+      // 0,7 secondi; una domanda articolata può contenere una pausa di un secondo prima di RG e anno, quindi
+      // si attende poco più di un secondo; una rettifica che interrompe Lex per dettare il numero di ruolo può fermarsi fino a 1,4 secondi.
+      const endPause = interrupted && voiced >= 12 ? 36 : voiced >= 35 ? 27 : 18
+      if (quiet >= endPause || frames.length >= 350) {
+        // Lascia 200 ms di coda senza mandare tutto il silenzio al server.
+        frames.length -= Math.max(0, quiet - 5)
+        void submit()
+      }
+    }
+    source.connect(tap)
+    tap.connect(ctx.destination)
+    if (!overlap) ready()
+    return {ready}
+  } catch (e) {
+    if (signal.aborted) return null
+    moduleReady = null
+    release()
+    if (overlap) return null
+    stop(e.name === 'NotAllowedError' ? 'Microfono negato. Consenti il microfono nelle impostazioni del sito e riprova.'
+      : 'Microfono non disponibile. Verifica che sia libero e riprova.')
+  }
+}
+
+function numeroInLettere(value) {
+  const n = Number(value)
+  const unita = ['zero','uno','due','tre','quattro','cinque','sei','sette','otto','nove',
+    'dieci','undici','dodici','tredici','quattordici','quindici','sedici','diciassette','diciotto','diciannove']
+  if (n < 20) return unita[n]
+  if (n < 100) {
+    const decine = ['','','venti','trenta','quaranta','cinquanta','sessanta','settanta','ottanta','novanta']
+    const resto = n % 10
+    const base = decine[Math.floor(n/10)]
+    return (resto === 1 || resto === 8 ? base.slice(0,-1) : base) + (resto ? unita[resto] : '')
+  }
+  if (n < 1000) {
+    const resto = n % 100
+    const base = (n < 200 ? '' : unita[Math.floor(n/100)]) +
+      (resto === 8 || (resto >= 80 && resto < 90) ? 'cent' : 'cento')
+    return base + (resto ? numeroInLettere(resto) : '')
+  }
+  const scala = n < 1000000 ? 1000 : 1000000
+  const parte = Math.floor(n/scala)
+  const base = scala === 1000 ? (parte === 1 ? 'mille' : numeroInLettere(parte)+'mila')
+    : (parte === 1 ? 'un milione' : numeroInLettere(parte)+' milioni')
+  return base + (n % scala ? (scala === 1000 ? '' : ' ') + numeroInLettere(n % scala) : '')
+}
+
+function voceGiuridica(text) {
+  const sigle = {
+    'cpc':'codice di procedura civile', 'cpp':'codice di procedura penale',
+    'cc':'codice civile', 'cp':'codice penale', 'cpa':'codice del processo amministrativo',
+    'dlgs':'decreto legislativo', 'dl':'decreto legge', 'dpr':'decreto del Presidente della Repubblica',
+    'dpcm':'decreto del Presidente del Consiglio dei ministri', 'dm':'decreto ministeriale',
+    'dpm':'di pi emme', 'l':'legge', 'rg':'registro generale'
+  }
+  return text
+    .replace(/\bP\.\s*Q\.\s*M\b\.?/gi,'per questi motivi')
+    .replace(/\bC\.\s*T\.\s*U\b\.?/gi,'ci ti u')
+    .replace(/\bP\.?\s*E\.?\s*C\b\.?/g,'posta elettronica certificata')
+    .replace(/\bdisp\.\s*att\./gi,'disposizioni di attuazione')
+    .replace(/\bR\.?\s*G\.?\s*(?:n\.?\s*)?(\d{1,8})\s*\/\s*((?:19|20)\d\d)\b/gi,
+      (_,numero,anno) => 'registro generale numero '+numeroInLettere(numero)+' dell’anno '+numeroInLettere(anno))
+    .replace(/\b(?:d\.?\s*(?:p\.?\s*c\.?\s*m|p\.?\s*[rm]|lgs|[lm])|l)\.?(?=\s*(?:n\.\s*)?\d)/gi,
+      key => sigle[key.replace(/[\s.]/g,'').toLowerCase()]+' ')
+    .replace(/\b(decreto [a-zà ]+?|legge)\s+(?:n\.\s*)?(\d{1,6})\/((?:19|20)\d\d)\b/gi,
+      '$1 numero $2 del $3')
+    .replace(/\b(?:c\.\s*(?:p\.\s*[cpa]|[pc])|cpc|cpp|cpa|r\.?\s*g)\b\.?/gi,
+      key => sigle[key.replace(/[\s.]/g,'').toLowerCase()])
+    .replace(/\bartt\.\s*(?=\d)/gi,'articoli ')
+    .replace(/\bart\.\s*(?=\d)/gi,'articolo ')
+    .replace(/\bco\.\s*(?=\d)/gi,'comma ')
+    .replace(/\bn\.\s*(?=\d)/gi,'numero ')
+    .replace(/(\d)-(bis|ter|quater|quinquies|sexies)\b/gi,'$1 $2')
+    .replace(/\s+/g,' ').trim()
+}
+
+function speechChunk(remaining, first) {
+  const characters = [...remaining]
+  let end = Math.min(characters.length,300)
+  if (first && characters.length > 155) {
+    // Avvia la voce alla prima pausa naturale, senza spezzare numeri o sigle.
+    const pause = characters.findIndex((c,i)=>i>=60 && i<180 && '.?!;'.includes(c) && characters[i+1]===' ')
+    if (pause >= 0) end = pause+1
+  }
+  if (characters.length > end && end===300) {
+    const boundary = characters.slice(0,end).lastIndexOf(' ')
+    if (boundary > 150) end = boundary
+  }
+  return [characters.slice(0,end).join(''),characters.slice(end).join('').trim()]
+}
+
+async function prepareSpeech(ctx,remaining,signal,first) {
+  const [text,rest] = speechChunk(remaining,first)
+  const response = await audioRequest(text,'text/plain',signal)
+  const audio = await ctx.decodeAudioData(await response.arrayBuffer())
+  return {audio,rest}
+}
+
+// Il telefono (altoparlante, auricolare Bluetooth, passaggio al microfono) impiega qualche decimo di secondo
+// per aprire l'uscita audio: senza un attacco di silenzio la prima frase della risposta andava persa.
+function conAttacco(ctx, audio, secondi = 0.45) {
+  if (!ctx.createBuffer || !audio?.getChannelData) return audio
+  const vuoti = Math.round(secondi * audio.sampleRate)
+  const buffer = ctx.createBuffer(audio.numberOfChannels, audio.length + vuoti, audio.sampleRate)
+  for (let canale = 0; canale < audio.numberOfChannels; canale++)
+    buffer.getChannelData(canale).set(audio.getChannelData(canale), vuoti)
+  return buffer
+}
+
+async function readOnServer(signal, remaining = voceGiuridica(reply.textContent), done, onPlaying = ()=>{}, prepared=null, avvio=true) {
+  if (!serverAudio) return stop('Voce italiana locale non disponibile. Leggi la risposta.')
+  try {
+    const ctx = audioContext()
+    clearTimeout(timer)
+    timer = setTimeout(()=>stop('Lettura interrotta. Tocca Ascolta risposta per riprovare.'),90000)
+    status.textContent = 'Preparo la voce…'
+    const {audio,rest} = await (prepared || prepareSpeech(ctx,remaining,signal,true))
+    if (signal.aborted) return
+    if (ctx.state === 'suspended') await ctx.resume().catch(()=>{})
+    if (ctx.state !== 'running') return stop('Tocca Avvia voce per riattivare l’audio.')
+    const player = ctx.createBufferSource()
+    player.buffer = avvio ? conAttacco(ctx,audio) : audio
+    player.connect(ctx.destination)
+    let next = null
+    const cancel = ()=>player.stop()
+    signal.addEventListener('abort',cancel,{once:true})
+    player.onended = ()=>{
+      signal.removeEventListener('abort',cancel)
+      onPlaying(false)
+      if (signal.aborted) return
+      if (rest) void readOnServer(signal,rest,done,onPlaying,next,false)
+      else void done()
+    }
+    status.textContent = 'Lex sta parlando…'
+    player.start()
+    onPlaying(true)
+    if (rest && !signal.aborted) {
+      // Una sola porzione in anticipo, annullata con la risposta in corso.
+      next = prepareSpeech(ctx,rest,signal,false).catch(()=>null)
+    }
+  } catch {
+    if (!signal.aborted) stop('Lettura vocale non disponibile. Puoi leggere la risposta.')
+  }
+}
+
+const checkVoice = root.querySelector('[data-prova-voce]')
+const replay = root.querySelector('[data-rileggi]')
+const report = root.querySelector('[data-verifica]')
+checkVoice.hidden = portal || !serverAudio
+replay.hidden = !serverAudio
+replay.onclick = ()=>{
+  if (active || !reply.textContent) return
+  const signal = begin('Preparo la lettura…')
+  void readOnServer(signal,voceGiuridica(parlato()),()=>stop('Lettura completata.'))
+}
+
+// Diagnostica esplicita, senza aprire il microfono o modificare la conversazione.
+checkVoice.onclick = async ()=>{
+  if (active || portal || !serverAudio) return
+  const signal = begin('Verifico la voce di IUSENTRA…')
+  report.textContent = ''
+  try {
+    const ctx = audioContext()
+    const question = 'Come puoi aiutarmi?'
+    const response = await audioRequest(question,'text/plain',signal)
+    const decoded = await ctx.decodeAudioData(await response.arrayBuffer())
+    if (signal.aborted) return
+    const samples = decoded.getChannelData(0)
+    if (decoded.sampleRate !== 16000 || decoded.duration > 13 || !samples.some(v=>Math.abs(v)>0.01)) throw Error()
+    const frames = [new Float32Array(6400),samples,new Float32Array(9600)]
+    const result = await audioRequest(wav(frames),'audio/wav',signal)
+    const heard = (await result.json()).text || ''
+    if (signal.aborted) return
+    report.textContent = 'Voce sintetica riconosciuta come «'+heard+'». '
+    if (heard.toLowerCase().replace(/[^a-z]/g,'') !== 'comepuoiaiutarmi') return stop('Trascrizione diversa dalla domanda. Riprova.')
+    const answer = await fetch('/api/dashboard/lex-colloquio',{
+      method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',signal,
+      headers:{'Content-Type':'application/json','X-CSRF-Token':document.querySelector('meta[name="csrf-token"]')?.content || ''},
+      body: JSON.stringify({question:heard,context:'',opened:'',username:account.user.username,tenant:account.tenant?.slug || ''})
+    })
+    if (!answer.ok) throw Error()
+    const data = await answer.json()
+    if (signal.aborted) return
+    if (!data.ok || !data.text?.includes('PEC') || !data.text.includes('agenda')) throw Error()
+    report.textContent += 'Risposta ricevuta. '
+    await readOnServer(signal,data.text,()=>{
+      report.textContent += 'Riproduzione completata. Per provare il microfono usa Avvia voce.'
+      stop()
+    })
+  } catch {
+    if (!signal.aborted) stop('Verifica vocale incompleta. Controlla la connessione e riprova.')
+  }
+}
+
+function stop(message='') {
+  clearTimeout(timer)
+  active?.abort()
+  active = null
+  if (context) { context.close().catch(()=>{}); context = moduleReady = null }
+  replay.disabled = !reply.textContent
+  voice.textContent = 'Avvia voce'
+  status.textContent = message
+}
+
+function close() {
+  stop()
+  last = null
+  report.textContent = ''
+  replay.disabled = true
+  reply.textContent = input.value = ''
+  fraseParlata = ''
+  conversation = transcript.textContent = citation.textContent = ''
+  learned.clear()
+  echoVerified = false
+  interruptedQuestion = ''
+  lastVoice = editing = null
+  completed = 0
+  progress.textContent = ''
+  correct.hidden = true
+  dialog.close()
+}
+
+function begin(message) {
+  clearTimeout(timer)
+  active?.abort()
+  status.textContent = message
+  replay.disabled = true
+  active = new AbortController()
+  voice.textContent = 'Interrompi'
+  timer = setTimeout(()=>stop('Tempo scaduto. Puoi riprovare.'),60000)
+  return active.signal
+}
+
+function waitingForAnswer(raw, spoken, signal, onWait) {
+  const wait = new AbortController()
+  const cancel = ()=>wait.abort()
+  signal.addEventListener('abort',cancel,{once:true})
+  const message = /\b(?:contribut\w*|calcol\w*|compens\w*|onorar\w*|preventiv\w*|interessi|quanto costa|quanto si paga)\b/i.test(raw) ? 'Un attimo, faccio il calcolo.'
+    : /\b(?:articolo|art|norma|codice)\b/i.test(raw) ? 'Un attimo, controllo il riferimento normativo.'
+    : /\b(?:giudice|dispositivo|ordinanza|verbale|provvedimento|documento|sentenza|decreto)\b/i.test(raw) ? 'Un momento, controllo il passaggio nell’atto.'
+    : /\b(?:termine|termini|scadenze|scadenza|deposito)\b/i.test(raw) ? 'Mi dia un momento per controllare le date.'
+    : /\b(?:fascicolo|pratica|causa|rg)\b/i.test(raw) ? 'Un attimo, avvocato, consulto la pratica.'
+    : /\b(?:udienze?|udienza|agenda|appuntamenti|riunioni)\b/i.test(raw) ? 'Un momento, controllo l’agenda.'
+    : /\bpec\b/i.test(raw) ? 'Un attimo, verifico la posta certificata.'
+    : 'Un momento, avvocato, sto controllando.'
+  const show = setTimeout(()=>{
+    if (wait.signal.aborted) return
+    onWait?.()
+    status.textContent = message
+    if (spoken) void waitingVoice(message,wait.signal).catch(()=>{})
+  },1300)
+  const longer = setTimeout(()=>{
+    status.textContent = 'La verifica richiede ancora qualche secondo. Può interromperla in qualsiasi momento.'
+  },8500)
+  wait.signal.addEventListener('abort',()=>{
+    clearTimeout(show)
+    clearTimeout(longer)
+    signal.removeEventListener('abort',cancel)
+  },{once:true})
+  return cancel
+}
+
+async function waitingVoice(message,signal) {
+  const synth = window.speechSynthesis
+  const local = synth?.getVoices().find(v=>v.localService && /^it(-|$)/i.test(v.lang))
+  if (local) {
+    const speech = new SpeechSynthesisUtterance(message)
+    speech.voice = local
+    speech.lang = local.lang
+    const cancel = ()=>synth.cancel()
+    speech.onend = speech.onerror = ()=>signal.removeEventListener('abort',cancel)
+    signal.addEventListener('abort',cancel,{once:true})
+    synth.speak(speech)
+  } else if (serverAudio) {
+    const ctx = audioContext()
+    const response = await audioRequest(message,'text/plain',signal)
+    const audio = await ctx.decodeAudioData(await response.arrayBuffer())
+    if (signal.aborted || ctx.state !== 'running') return
+    const player = ctx.createBufferSource()
+    player.buffer = audio
+    player.connect(ctx.destination)
+    signal.addEventListener('abort',()=>player.stop(),{once:true})
+    player.start()
+  }
+}
+
+// Testo da dire a voce: la versione parlata del server (date «oggi», frasi da telefonata), altrimenti quello scritto.
+let fraseParlata = ''
+function parlato() { return fraseParlata || reply.textContent }
+
+function speakWithInterrupt(signal, onInterrupt) {
+  const playback = new AbortController()
+  const microphone = new AbortController()
+  let mic = null, playing = false, pending = 0
+  const stopPlayback = ()=>playback.abort()
+  const listenTimeout = ()=>{
+    clearTimeout(timer)
+    timer = setTimeout(()=>stop('Tempo scaduto. Puoi riprovare.'),60000)
+  }
+  signal.addEventListener('abort',()=>{
+    stopPlayback()
+    microphone.abort()
+  },{once:true})
+  // Microphone permissions must never stall playback; late streams are released by capture().
+  const microfono = capture(microphone.signal,{
+    playing:()=>playing && !playback.signal.aborted,
+    pending:n=>{pending=n},
+    interrupt:()=>{
+      onInterrupt()
+      stopPlayback()
+      listenTimeout()
+    },
+  })
+  const micAperto = microfono.then(value=>{mic=value})
+  const resume = ()=>{
+    if (!mic) return listen()
+    listenTimeout()
+    mic.ready()
+  }
+  const done = ()=>played(true,false,resume)
+  return {
+    signal:playback.signal,
+    onWait:()=>{playing=true},
+    release:()=>microphone.abort(),
+    async settle() {
+      // Se è già iniziata una parola, lascia arrivare i sei blocchi da 40 ms
+      // prima di sostituire il contesto. Una risposta rapida non attende.
+      if (playing && pending && !playback.signal.aborted)
+        await new Promise(resolve=>setTimeout(resolve,260))
+    },
+    // Il microfono per le interruzioni cambia l'instradamento audio del telefono: la voce parte
+    // dopo che si è aperto (al più 800 ms), così il cambio non copre l'inizio della risposta.
+    speak:async ()=>{
+      await Promise.race([micAperto.catch(()=>{}), new Promise(resolve=>setTimeout(resolve,800))])
+      return readOnServer(playback.signal,voceGiuridica(parlato()),done,value=>{playing=value})
+    },
+  }
+}
+
+function openedCase() {
+  const path = location.pathname.match(/^\/fascicoli\/([^/?#]+)/)
+  if (path) return path[1]
+  if (!/^\/agenda(?:\/|$)/.test(location.pathname)) return ''
+  const link = document.querySelector(
+    '.iu-ag-focus__actions a[href^="/fascicoli/"], .iu-ruolo-scheda__piede a[href^="/fascicoli/"]'
+  )
+  return link?.getAttribute('href')?.match(/^\/fascicoli\/([^/?#]+)/)?.[1] || ''
+}
+
+async function ask(raw,spoken,confirmed=false) {
+  const suggestion = confirmed ? '' : (spoken && proposed(raw)) || suggerimento(raw)
+  if (suggestion) {
+    stop('Verifica la domanda proposta e premi Chiedi per confermare.')
+    transcript.textContent = 'Tu: ' + raw
+    reply.textContent = citation.textContent = ''
+    if (spoken && lastVoice) editing = lastVoice
+    input.value = suggestion
+    input.focus()
+    return
+  }
+  if (!spoken || confirmed) {
+    lastVoice = null
+    correct.hidden = true
+  }
+  const signal = begin('Verifico i permessi…')
+  let awaitingAnswer = true
+  const interrupt = ()=>{
+    // Prima della risposta non abbiamo ancora il nuovo contesto firmato.
+    if (!awaitingAnswer) return
+    conversation = ''
+    interruptedQuestion = raw
+    lastVoice = null
+    correct.hidden = true
+  }
+  const turn = spoken && !portal && android && serverAudio && echoVerified && !confirmed
+    && navigator.mediaDevices?.getUserMedia && !document.hidden ? speakWithInterrupt(signal,interrupt) : null
+  // L'interruzione annulla richiesta e voce, ma il microfono resta attivo
+  // per completare la correzione. Chiudere il dialogo annulla tutto.
+  const request = turn?.signal || signal
+  const finishWaiting = portal ? ()=>{} : waitingForAnswer(raw,spoken,request,turn?.onWait)
+  reply.textContent = input.value = ''
+  fraseParlata = ''
+  transcript.textContent = 'Tu: ' + raw
+  citation.textContent = ''
+  let pauseVoice = false
+  try {
+    if (portal) {
+      const data = await summary(signal)
+      if (signal.aborted) return
+      describe(Object.keys(data))
+      reply.textContent = answer(raw,data)
+      citation.textContent = 'Fonte: portale cliente'
+    } else {
+      const opened = interruptedQuestion ? '' : openedCase()
+      const response = await fetch('/api/dashboard/lex-colloquio',{
+        method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',signal:request,
+        headers:{'Content-Type':'application/json','X-CSRF-Token':document.querySelector('meta[name="csrf-token"]')?.content || ''},
+        body: JSON.stringify({question:raw,context:conversation,opened,interrupted:interruptedQuestion,
+          username:account.user.username,tenant:account.tenant?.slug || ''})
+      })
+      if (!response.ok) throw Error()
+      const result = await response.json()
+      await turn?.settle()
+      if (request.aborted) return
+      if (!result.ok || !result.text) throw Error()
+      awaitingAnswer = false
+      interruptedQuestion = ''
+      conversation = result.context || ''
+      pauseVoice = result.pause_voice === true
+      reply.textContent = result.text
+      fraseParlata = typeof result.voice === 'string' ? result.voice : ''
+      if (reply.dataset) reply.dataset.voce = fraseParlata
+      citation.textContent = result.source ? 'Fonte: ' + result.source : ''
+    }
+  } catch {
+    if (!request.aborted) {
+      last = null
+      conversation = transcript.textContent = citation.textContent = ''
+      scope.textContent = ''
+      stop('Riepilogo non disponibile. Verifica accesso e permessi.')
+      root.querySelector('.lex-apri').hidden = true
+    }
+    return
+  } finally {
+    finishWaiting()
+  }
+  if (!spoken) return stop()
+  const finish = ()=>played(!confirmed, pauseVoice)
+  const read = ()=>readOnServer(signal,voceGiuridica(parlato()),finish)
+  if (turn && !pauseVoice) return turn.speak()
+  turn?.release()
+  if (serverAudio && (android || parlato().length > 240)) return read()
+  const synth = window.speechSynthesis
+  const local = synth?.getVoices().find(v=>v.localService && /^it(-|$)/i.test(v.lang))
+  if (!local) return read()
+  clearTimeout(timer)
+  timer = setTimeout(()=>stop('Lettura interrotta. Riprova.'),Math.max(90000,parlato().length*200))
+  const speech = new SpeechSynthesisUtterance(voceGiuridica(parlato()))
+  speech.voice = local
+  speech.lang = local.lang
+  const cancel = ()=>synth.cancel()
+  signal.addEventListener('abort',cancel,{once:true})
+  speech.onend = ()=>{
+    signal.removeEventListener('abort',cancel)
+    if (!signal.aborted) finish()
+  }
+  speech.onerror = ()=>{ if (!signal.aborted) read() }
+  status.textContent = 'Lex sta parlando…'
+  // Dopo l'annullamento della frase d'attesa la sintesi del telefono scarta l'inizio di una nuova lettura
+  // avviata subito: si lascia una breve pausa, come chi prende fiato prima di rispondere.
+  synth.cancel()
+  setTimeout(()=>{ if (!signal.aborted) synth.speak(speech) },250)
+}
+
+async function listen() {
+  const signal = begin('Verifico il riconoscimento locale…')
+  const Engine = window.SpeechRecognition || window.webkitSpeechRecognition
+  try {
+    if (android && serverAudio && navigator.mediaDevices?.getUserMedia) return capture(signal)
+    window.speechSynthesis?.getVoices()
+    if (!Engine?.available || await Engine.available({langs:['it-IT'],processLocally:true}) !== 'available') throw Error()
+    if (signal.aborted) return
+    const engine = new Engine()
+    if (!('processLocally' in engine)) throw Error()
+    engine.lang = 'it-IT'
+    engine.processLocally = true
+    signal.addEventListener('abort',()=>engine.abort(),{once:true})
+    engine.onresult = e=>{
+      if (signal.aborted) return
+      const q = e.results[0]?.[0]?.transcript.trim()
+      if (!q) return
+      if (/^(stop|basta|termina|chiudi)[.!?]?$/i.test(q)) return close()
+      recognized(q,signal)
+    }
+    engine.onerror = e=>{
+      if (!signal.aborted) stop(e.error === 'not-allowed' ? 'Microfono negato. Abilitalo nel browser e riprova.' : 'Ascolto interrotto. Riprova o scrivi.')
+    }
+    engine.onend = ()=>{if (!signal.aborted) stop()}
+    engine.start()
+    status.textContent = 'In ascolto.'
+  } catch {
+    if (signal.aborted) return
+    if (serverAudio) return capture(signal)
+    stop('Riconoscimento italiano locale non disponibile. Puoi scrivere la domanda.')
+  }
+}
+
+root.querySelector('.lex-apri').onclick = ()=>dialog.showModal()
+root.querySelector('[data-fine]').onclick = close
+dialog.oncancel = close
+voice.onclick = ()=>{
+  if (active) return stop()
+  if (window.AudioContext) { try { audioContext() } catch { /* Sintesi nativa disponibile separatamente. */ } }
+  listen()
+}
+root.querySelector('form').onsubmit = e=>{
+  e.preventDefault()
+  const raw = input.value.trim()
+  if (!raw) return
+  if (editing) {
+    remember(editing.raw,raw)
+    conversation = editing.context
+    interruptedQuestion = editing.interrupted
+    editing = null
+    if (window.AudioContext) { try { audioContext() } catch { /* Sintesi locale */ } }
+    return ask(raw,true,true)
+  }
+  ask(raw,false)
+}
+window.addEventListener('pagehide',close)
+document.addEventListener('visibilitychange',()=>{if (document.hidden) close()})
+if (portal) {
+  summary().then(data=>describe(Object.keys(data))).catch(()=>{root.hidden=true})
+} else if (account.user?.username) describe(topics(account.permissions))
+
+// Solo lessico in memoria. Nessun accesso a Google durante il colloquio.
+const base = new Map([['indienze','udienze']])
+let lessico = base
+function suggerimento(raw) {
+  if (portal || !account.user?.username) return ''
+  const match = /^quali sono le ([a-z]{5,14}) di (oggi|domani|dopodomani)[?.!]?$/i.exec(raw.trim())
+  const term = match && lessico.get(match[1].toLowerCase())
+  return term ? 'Quali sono le ' + term + ' di ' + match[2].toLowerCase() + '?' : ''
+}
+
+const panel = root.querySelector('[data-calibrazione]')
+if (panel && !portal && account.user?.username) {
+  window.lexSuggerimentoLocale = suggerimento
+  panel.hidden = false
+  const result = panel.querySelector('[data-esito]')
+  let revision = 0
+  panel.querySelector('[data-reset]').onclick = ()=>{
+    revision++
+    lessico = base
+    learned.clear()
+    progress.textContent = ''
+    result.textContent = 'Lessico locale attivo.'
+  }
+  panel.querySelector('[data-importa]').onclick = ()=>{
+    const file = document.createElement('input')
+    file.type = 'file'
+    file.accept = '.json'
+    const current = ++revision
+    file.onchange = async ()=>{
+      try {
+        const source = file.files[0]
+        if (!source || source.size > 2048) throw Error()
+        const data = JSON.parse(await source.text())
+        if (current !== revision) return
+        if (data.version !== 1 || !Array.isArray(data.pairs) || data.pairs.length > 12) throw Error()
+        const updated = new Map(base)
+        const terms = ['udienze','scadenze','riunioni']
+        for (const pair of data.pairs) {
+          if (!Array.isArray(pair) || pair.length !== 2) throw Error()
+          const [word,term] = pair
+          if (typeof word !== 'string' || !/^[a-z]{5,14}$/.test(word) ||
+              terms.includes(word) || !terms.includes(term) ||
+              (updated.has(word) && updated.get(word) !== term)) throw Error()
+          updated.set(word,term)
+        }
+        lessico = updated
+        result.textContent = 'Varianti aggiunte in questa scheda: ' + (updated.size - base.size)
+      } catch {
+        if (current !== revision) return
+        lessico = base
+        result.textContent = 'File non valido. Lessico locale attivo.'
+      }
+    }
+    file.click()
+  }
+}

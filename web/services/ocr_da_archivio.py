@@ -56,7 +56,7 @@ def allinea_ocr_fascicolo(registro: Any, tenant: str, fascicolo: Any) -> dict[st
         documento = documenti.get(oggetto.oggetto_id)
         # Senza testo (scansione non riconosciuta, pagine senza testo, file da recuperare): un tentativo di OCR
         # dedicato, uno solo. Se fallisce, il worker lo scrive in errore e la coda non lo riaccetta.
-        if lettura.stato != "non_leggibile" or documento is None or ocr_runtime is None:
+        if lettura.stato not in {"non_leggibile", "errore"} or documento is None or ocr_runtime is None:
             continue
         try:
             from pct.ocr import estensione_supportata
@@ -72,8 +72,11 @@ def allinea_ocr_fascicolo(registro: Any, tenant: str, fascicolo: Any) -> dict[st
                 tipo_doc=str(getattr(getattr(documento, "tipo", None), "value", getattr(documento, "tipo", "")) or ""),
                 index_path=str(current_app.config.get("SEARCH_INDEX", "")))
             esito["accodati"] += int(bool(accodato))
-        except Exception as exc:  # la coda OCR non ferma la lettura del fascicolo
-            logger.warning("OCR non accodato per un documento del fascicolo %s: %s", fascicolo_id, exc)
+        except Exception as exc:
+            from pct.registro_letture.controller_modello import PrenotazionePersa, PresidiNonDisponibili
+            if isinstance(exc, PrenotazionePersa):
+                raise
+            raise PresidiNonDisponibili("Coda OCR non disponibile per la fonte corrente.") from exc
     return esito
 
 

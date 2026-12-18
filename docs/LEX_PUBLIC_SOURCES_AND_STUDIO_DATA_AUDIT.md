@@ -1,5 +1,14 @@
 # LEX — Audit: Fonti Pubbliche e Dati Studio (v2.201.0)
 
+## Ricerca Studio 2.490.34 — 8 dicembre 2026
+
+Riprodotta su SQLite sintetico la perdita di risultati consultabili dopo 300
+privati altrui. Il repository conta la quota dopo i permessi; Lex applica anche
+le verifiche del dominio prima della selezione. Tutte le letture mantengono
+il tenant, incluse quelle per blocco. Nessun archivio reale modificato o
+reindicizzato. Verifiche automatiche e stato del rilascio sono distinti nel
+verbale `VERIFICA_RICERCA_STUDIO_2026-12-08.md`.
+
 Documento di audit tecnico sul comportamento attuale di Lex nella gestione delle fonti pubbliche (sentenze, normativa, giurisprudenza) e dei dati interni dello studio (clienti, fascicoli, anagrafica).
 
 ## Aggiornamento 2.435.0 - 2 ottobre 2026: dati dello studio fuori dalle domande giuridiche

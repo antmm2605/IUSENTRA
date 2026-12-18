@@ -8676,6 +8676,30 @@ class PecAuditRepository:
         understanding: dict[str, Any],
         candidate: dict[str, Any],
     ) -> list[dict[str, Any]]:
+        from collections import Counter
+        from pct.notifiche_obblighi.catalogo import OBBLIGHI
+
+        policies = [OBBLIGHI[item["code"]] for item in list(candidate.get("recipient_policies") or [])
+                    if isinstance(item, dict) and item.get("code") in OBBLIGHI
+                    and item.get("source_file") == candidate.get("source_file")
+                    and item.get("source_locator") == candidate.get("source_locator")]
+        recipient_roles = {item.destinatari.casefold() for item in policies}
+        claimant_roles = {item.a_cura_di.casefold() for item in policies}
+
+        def _role_key(role: str) -> str:
+            value = role.casefold().removesuffix(" principale")
+            return {"resist.": "resistente", "ricorr.": "ricorrente", "attrice": "attore",
+                    "convenuta": "convenuto", "appellata": "appellato"}.get(value, value)
+
+        def _source_name(item: dict[str, Any]) -> str:
+            return clean_text(item.get("name") or item.get("nome") or item.get("denominazione") or item.get("label"))
+
+        def _counterparty_role(role: str) -> bool:
+            return _role_key(role) in {"resistente", "convenuto", "controparte", "debitore", "ingiunto"} | recipient_roles
+
+        def _claimant_role(role: str) -> bool:
+            return _role_key(role) in {"attore", "ricorrente"} | claimant_roles
+
         def _recipient_name(value: Any) -> str:
             name = clean_text(value, 220)
             lowered = name.casefold()
@@ -8696,14 +8720,25 @@ class PecAuditRepository:
                 name = name[: min(cut_points)].strip(" -;,.:")
             return clean_text(name, 180)
 
+        def _recipient_fields(item: dict[str, Any]) -> dict[str, Any]:
+            row = dict(item)
+            row["name"] = _recipient_name(_source_name(item))
+            row["role"] = clean_text(item.get("role") or item.get("ruolo") or item.get("qualifica"), 80)
+            # Solo campi già associati alla parte: nessuna identità dedotta
+            # dal nome, dal mittente della cancelleria o dagli header PEC.
+            row["pec_address"] = clean_text(item.get("pec_address") or item.get("pec")
+                                             or item.get("recipient_pec") or item.get("destinatario_pec"), 320)
+            row["fiscal_id"] = clean_text(item.get("fiscal_id") or item.get("codice_fiscale")
+                                           or item.get("recipient_fiscal_id") or item.get("codice_fiscale_destinatario"), 80)
+            return row
+
         raw_recipients = candidate.get("recipients")
         if isinstance(raw_recipients, list) and raw_recipients:
             cleaned: list[dict[str, Any]] = []
             for item in raw_recipients:
                 if not isinstance(item, dict):
                     continue
-                row = dict(item)
-                row["name"] = _recipient_name(row.get("name") or row.get("nome"))
+                row = _recipient_fields(item)
                 if row["name"]:
                     cleaned.append(row)
             return cleaned or [
@@ -8711,28 +8746,48 @@ class PecAuditRepository:
             ]
         recipients: list[dict[str, Any]] = []
         procedimento = understanding.get("procedimento") if isinstance(understanding.get("procedimento"), dict) else {}
-        for item in list(procedimento.get("parti") or []):
-            name = ""
-            role = ""
+        parties = [item for item in list(procedimento.get("soggetti_parti") or []) if isinstance(item, dict)]
+        projection = list(procedimento.get("parti") or [])
+        named_counts = Counter(clean_text(item).casefold() for item in projection if isinstance(item, str))
+        structured_counts = Counter(_source_name(item).casefold() for item in parties)
+        exact_projection = (bool(named_counts) and named_counts == structured_counts
+                            and all(count == 1 for count in structured_counts.values())
+                            and all(_counterparty_role(_recipient_fields(item)["role"])
+                                    or _claimant_role(_recipient_fields(item)["role"]) for item in parties))
+        projected_names = set(named_counts) if exact_projection else set()
+        structured_records = {canonical_json(item) for item in parties}
+        # Si omette soltanto una proiezione completa, esatta e univoca.
+        # Nomi omonimi, elenchi parziali o ruoli incerti non ereditano identità.
+        for item in projection:
             if isinstance(item, dict):
-                name = clean_text(item.get("name") or item.get("nome") or item.get("denominazione") or item.get("label"), 180)
-                role = clean_text(item.get("role") or item.get("ruolo") or item.get("qualifica"), 80)
+                record_key = canonical_json(item)
+                if record_key not in structured_records:
+                    parties.append(item)
+                    structured_records.add(record_key)
+            elif clean_text(item).casefold() not in projected_names:
+                parties.append(item)
+        unresolved_roles: set[str] = set()
+        for item in parties:
+            if isinstance(item, dict):
+                row = _recipient_fields(item)
             else:
-                text = clean_text(item, 220)
-                role = "parte"
-                name = text
-            name = _recipient_name(name)
-            role_key = role.casefold()
-            name_key = name.casefold()
+                row = {"name": _recipient_name(item), "role": "parte"}
+            name, role = row["name"], row["role"]
             if not name:
                 continue
-            if any(token in role_key for token in ("resistente", "convenuto", "controparte", "debitore", "ingiunto")) or any(
-                token in name_key for token in ("ministero", "m.i.m", "mim", "avvocatura")
-            ):
-                recipients.append({"name": name, "role": role or "controparte", "required": True})
+            if _claimant_role(role) and not _counterparty_role(role):
+                continue
+            recipients.append({**row, "role": role or "parte da verificare", "required": True})
+            if not _counterparty_role(role) and (row.get("pec_address") or row.get("fiscal_id")):
+                unresolved_roles.add(role or "ruolo non indicato")
+        if unresolved_roles:
+            # La verifica resta anche nel registro destinatari e nei replay
+            # delle ricevute; una prova d'invio non risolve il ruolo processuale.
+            recipients.append({"name": "Destinatari con ruolo da verificare: " + ", ".join(sorted(unresolved_roles)),
+                               "role": "verifica destinatari", "required": True})
         if not recipients:
             recipients.append({"name": "Destinatario da verificare", "role": "controparte", "required": True})
-        return recipients[:12]
+        return recipients
 
     def _notification_candidate_case(self, candidate: dict[str, Any]) -> str:
         notification_case = clean_text(candidate.get("notification_case"), 120)
@@ -8750,387 +8805,13 @@ class PecAuditRepository:
         candidate_recipients: Iterable[dict[str, Any]] = (),
         require_deposit: bool = False,
     ) -> dict[str, Any]:
-        if not self.fascicoli_db_path or not fascicolo_id:
-            return {}
-        db_path = Path(self.fascicoli_db_path)
-        if not db_path.exists() or db_path.suffix.lower() != ".db":
-            return {}
-        source_day = clean_text(source_effective_at, 40)[:10]
-        try:
-            with sqlite3.connect(str(db_path), timeout=10) as conn:
-                conn.row_factory = sqlite3.Row
-                row = conn.execute(
-                    "SELECT documenti_json, attivita_json FROM fascicoli WHERE id=?",
-                    (fascicolo_id,),
-                ).fetchone()
-        except sqlite3.Error:
-            return {}
-        if row is None:
-            return {}
-        try:
-            documents = json.loads(str(row["documenti_json"] or "[]"))
-        except Exception:
-            documents = []
-        try:
-            activities = json.loads(str(row["attivita_json"] or "[]"))
-        except Exception:
-            activities = []
+        from pct.pec_notification_presidio.fascicolo_proof import notification_complete_proof
 
-        def _eligible_day(value: Any) -> bool:
-            day = clean_text(value, 40)[:10]
-            return bool(day and source_day and day >= source_day)
-
-        nested_containers = ("notification", "notifica", "correlation", "receipt", "evidence")
-
-        def _marker_payload(item: dict[str, Any]) -> dict[str, Any]:
-            raw = "\n".join(
-                clean_text(item.get(key), 1200)
-                for key in ("note", "descrizione", "titolo", "email_oggetto", "nome", "nome_originale")
-                if item.get(key)
-            )
-            if not raw:
-                return {}
-            payload: dict[str, Any] = {}
-            marker_map = {
-                "notification_id": (
-                    r"\bnotification_id\s*:\s*([^\r\n]+)",
-                    r"\bnotifica_id\s*:\s*([^\r\n]+)",
-                    r"\[Notifica_ID:([^\]]+)\]",
-                ),
-                "sent_message_id": (
-                    r"\bsent_message_id\s*:\s*([^\r\n]+)",
-                    r"\bmessage_id_originario\s*:\s*([^\r\n]+)",
-                    r"\boriginal_message_id\s*:\s*([^\r\n]+)",
-                ),
-                "recipient_pec": (
-                    r"\brecipient_pec\s*:\s*([^\r\n]+)",
-                    r"\bdestinatario_pec\s*:\s*([^\r\n]+)",
-                ),
-                "receipt_kind": (
-                    r"\breceipt_kind\s*:\s*([^\r\n]+)",
-                    r"\btipo_ricevuta\s*:\s*([^\r\n]+)",
-                ),
-            }
-            for key, patterns in marker_map.items():
-                for pattern in patterns:
-                    match = re.search(pattern, raw, flags=re.I)
-                    if match:
-                        payload[key] = clean_text(match.group(1), 240)
-                        break
-            lowered = raw.casefold()
-            if any(
-                token in lowered
-                for token in ("avviso di mancata consegna:", "mancata_consegna", "avviso di non accettazione:",
-                              "non_accettazione", "non-accettazione", "errore-consegna", "errore_consegna")
-            ):
-                payload.setdefault("receipt_kind", "MANCATA_CONSEGNA")
-            elif "consegna:" in lowered or "rdac" in lowered or "ricevuta completa di avvenuta consegna" in lowered:
-                payload.setdefault("receipt_kind", "RdAC")
-            elif "accettazione:" in lowered or "rac" in lowered or "ricevuta di accettazione" in lowered:
-                payload.setdefault("receipt_kind", "RAC")
-            if "legge 53/1994" in lowered or "l. 53/1994" in lowered:
-                payload.setdefault("legal_basis", "Legge 53/1994")
-            return {key: value for key, value in payload.items() if value}
-
-        def _values(item: dict[str, Any], *keys: str) -> list[Any]:
-            containers = [item]
-            containers.extend(
-                nested
-                for key in nested_containers
-                for nested in [item.get(key)]
-                if isinstance(nested, dict)
-            )
-            marker_payload = _marker_payload(item)
-            if marker_payload:
-                containers.append(marker_payload)
-            return [
-                value
-                for container in containers
-                for key in keys
-                for value in [container.get(key)]
-                if value not in (None, "")
-            ]
-
-        def _token(value: Any, *, message_id: bool = False) -> str:
-            token = clean_text(value, 320).casefold()
-            return token.strip("<> ") if message_id else token
-
-        def _first_token(item: dict[str, Any], *keys: str, message_id: bool = False) -> str:
-            return next(
-                (
-                    token
-                    for value in _values(item, *keys)
-                    for token in [_token(value, message_id=message_id)]
-                    if token
-                ),
-                "",
-            )
-
-        def _stage(item: dict[str, Any]) -> str:
-            raw = " ".join(
-                _token(value)
-                for value in _values(
-                    item,
-                    "notification_stage",
-                    "stage",
-                    "evidence_role",
-                    "document_role",
-                    "receipt_kind",
-                    "event_type",
-                    "kind",
-                    "type",
-                    "tipo",
-                    "categoria",
-                )
-            )
-            if any(
-                marker in raw
-                for marker in ("mancata_consegna", "delivery_failure", "negative_delivery", "failed", "non_accettazione",
-                               "non-accettazione", "errore_consegna", "errore-consegna", "rilevazione_virus")
-            ):
-                return "failure"
-            deposit_status = {_token(value) for value in _values(item, "status", "stato", "outcome", "esito")}
-            if "proof_deposit_receipt" in raw or "notification_proof_deposited" in raw or (
-                "deposito_prova" in raw and deposit_status.intersection({"depositato", "accettato", "esito positivo"})
-            ):
-                return "proof_deposit"
-            if any(marker in raw for marker in ("rdac", "avvenuta_consegna", "delivered_receipt", "delivery_receipt")):
-                return "rdac"
-            if any(marker in raw for marker in ("rac", "accettazione", "acceptance_receipt")):
-                return "rac"
-            if any(marker in raw for marker in ("relata", "service_report")):
-                return "relata"
-            if any(marker in raw for marker in ("notified_act", "atto_notificato", "notification_act")):
-                return "act"
-            if any(marker in raw for marker in ("sent_notification", "notification_sent", "pec_inviata", "invio_notifica")):
-                return "sent"
-            return ""
-
-        def _correlation_id(item: dict[str, Any]) -> str:
-            return _first_token(
-                item,
-                "notification_id",
-                "notifica_id",
-                "id_notifica",
-                "notification_instance_id",
-                "notification_instance_key",
-            )
-
-        def _sent_message_id(item: dict[str, Any], stage: str) -> str:
-            linked = _first_token(
-                item,
-                "sent_message_id",
-                "notification_message_id",
-                "original_message_id",
-                "linked_message_id",
-                "source_sent_message_id",
-                message_id=True,
-            )
-            if linked:
-                return linked
-            if stage == "sent":
-                return _first_token(item, "message_id", "pec_message_id", message_id=True)
-            return ""
-
-        def _recipient_identity(item: dict[str, Any]) -> str:
-            explicit = _first_token(item, "recipient_identity_key", "destinatario_identity_key")
-            if explicit:
-                return f"identity:{explicit}"
-            address = _first_token(
-                item,
-                "recipient_pec",
-                "destinatario_pec",
-                "pec_destinatario",
-                "pec_address",
-                "recipient_address",
-                "address",
-            )
-            if "@" in address:
-                return f"pec:{address}"
-            fiscal_id = re.sub(
-                r"[^a-z0-9]",
-                "",
-                _first_token(
-                    item,
-                    "recipient_fiscal_id",
-                    "destinatario_cf",
-                    "codice_fiscale_destinatario",
-                    "fiscal_id",
-                    "codice_fiscale",
-                ),
-            )
-            return f"cf:{fiscal_id}" if fiscal_id else ""
-
-        def _act_bindings(item: dict[str, Any]) -> set[str]:
-            bindings = {
-                f"msg:{token}"
-                for value in _values(
-                    item,
-                    "notified_source_message_id",
-                    "source_act_message_id",
-                    "legal_event_message_id",
-                    "act_source_message_id",
-                )
-                for token in [_token(value, message_id=True)]
-                if token
-            }
-            bindings.update(
-                f"sha256:{token}"
-                for value in _values(
-                    item,
-                    "notified_document_sha256",
-                    "act_sha256",
-                    "document_sha256",
-                    "content_sha256",
-                )
-                for token in [re.sub(r"[^a-f0-9]", "", _token(value))]
-                if len(token) == 64
-            )
-            return bindings
-
-        def _has_l53_basis(item: dict[str, Any]) -> bool:
-            selected = " ".join(
-                _token(value)
-                for value in _values(item, "notification_law", "legal_basis", "norma", "legal_regime")
-            )
-            compact = re.sub(r"\s+", "", selected)
-            return bool("l53" in compact or "53/1994" in compact or "legge53" in compact)
-
-        source_binding = _token(source_message_id, message_id=True)
-        candidate_bindings = {f"msg:{source_binding}"} if source_binding else set()
-        for document in candidate_documents:
-            if isinstance(document, dict):
-                candidate_bindings.update(_act_bindings(document))
-
-        candidate_recipient_rows = [
-            recipient
-            for recipient in candidate_recipients
-            if isinstance(recipient, dict) and recipient.get("required", True) is not False
-        ]
-        expected_recipients = {
-            identity
-            for recipient in candidate_recipient_rows
-            for identity in [_recipient_identity(recipient)]
-            if identity
-        }
-        if len(candidate_recipient_rows) > 1 and any(
-            not _recipient_identity(recipient)
-            for recipient in candidate_recipient_rows
-        ):
-            return {}
-        groups: dict[str, list[tuple[str, dict[str, Any], str]]] = {}
-        for source_kind, items in (("documento", documents), ("attività", activities)):
-            for item in items if isinstance(items, list) else []:
-                if not isinstance(item, dict):
-                    continue
-                day_value = (
-                    item.get("data_documento")
-                    or item.get("data_notifica")
-                    or item.get("data")
-                    or item.get("data_inizio")
-                    or item.get("created_at")
-                    or item.get("creato_il")
-                )
-                if not _eligible_day(day_value):
-                    continue
-                correlation_id = _correlation_id(item)
-                stage = _stage(item)
-                if correlation_id and stage:
-                    groups.setdefault(correlation_id, []).append((stage, item, source_kind))
-
-        required_stages = {"act", "relata", "sent", "rac", "rdac"}
-        for correlation_id, records in groups.items():
-            stages = {stage for stage, _, _ in records}
-            if not required_stages.issubset(stages) or "failure" in stages:
-                continue
-
-            def _sent_ids(stage_name: str) -> set[str]:
-                return {
-                    sent_id
-                    for stage, item, _ in records
-                    if stage == stage_name
-                    for sent_id in [_sent_message_id(item, stage)]
-                    if sent_id
-                }
-
-            sent_pairs = {
-                (sent_id, identity)
-                for stage, item, _ in records
-                if stage == "sent"
-                for sent_id in [_sent_message_id(item, stage)]
-                for identity in [_recipient_identity(item)]
-                if sent_id and identity
-            }
-            lawful_sent_pairs = {
-                (sent_id, identity)
-                for stage, item, _ in records
-                if stage == "sent" and _has_l53_basis(item)
-                for sent_id in [_sent_message_id(item, stage)]
-                for identity in [_recipient_identity(item)]
-                if sent_id and identity
-            }
-            rdac_pairs = {
-                (sent_id, identity)
-                for stage, item, _ in records
-                if stage == "rdac"
-                for sent_id in [_sent_message_id(item, stage)]
-                for identity in [_recipient_identity(item)]
-                if sent_id and identity
-            }
-            rac_sent_ids = _sent_ids("rac")
-            covered_pairs = {
-                pair
-                for pair in lawful_sent_pairs.intersection(rdac_pairs)
-                if pair[0] in rac_sent_ids
-            }
-            sent_recipients = {identity for _, identity in sent_pairs}
-            required_recipients = expected_recipients.union(sent_recipients)
-            covered_recipients = {identity for _, identity in covered_pairs}
-            if not required_recipients or not required_recipients.issubset(covered_recipients):
-                continue
-            covered_sent_ids = {
-                sent_id
-                for sent_id, identity in covered_pairs
-                if identity in required_recipients
-            }
-
-            act_bindings = set().union(
-                *(_act_bindings(item) for stage, item, _ in records if stage == "act")
-            )
-            relata_bindings = set().union(
-                *(_act_bindings(item) for stage, item, _ in records if stage == "relata")
-            )
-            common_act_bindings = act_bindings.intersection(relata_bindings, candidate_bindings)
-            if not common_act_bindings:
-                continue
-            proof_deposit_ids = sorted({
-                str(item["id"]) for stage, item, source in records
-                if stage == "proof_deposit" and source == "documento" and item.get("id")
-            })
-            if require_deposit and not proof_deposit_ids:
-                continue
-            evidence = [
-                f"{source_kind}:{stage}:{correlation_id}"
-                for stage, _, source_kind in records
-                if stage in required_stages
-            ]
-            return {
-                "complete_proof": True,
-                "proof_deposit_ids": proof_deposit_ids,
-                "reason": (
-                    "Prova completa della stessa notifica presente nel fascicolo: "
-                    "atto e relata correlati, invio L. 53/1994, RAC e RdAC dello stesso "
-                    "Message-ID per tutti i destinatari attesi e correlati."
-                ),
-                "notification_id": correlation_id,
-                "sent_message_id": sorted(covered_sent_ids)[0],
-                "sent_message_ids": sorted(covered_sent_ids),
-                "recipient_identity": sorted(required_recipients)[0],
-                "recipient_identities": sorted(required_recipients),
-                "act_binding": sorted(common_act_bindings)[0],
-                "evidence": evidence[:8],
-            }
-        return {}
+        return notification_complete_proof(
+            self, fascicolo_id=fascicolo_id, source_effective_at=source_effective_at,
+            source_message_id=source_message_id, candidate_documents=candidate_documents,
+            candidate_recipients=candidate_recipients, require_deposit=require_deposit,
+        )
 
     def _mark_presidio_not_required_for_existing_proof(
         self,

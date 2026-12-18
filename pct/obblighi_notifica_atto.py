@@ -9,8 +9,8 @@ dimostra.
 Regole:
 
 1. **Una voce per atto.** Le copie delle sentenze sono riunite quando hanno
-   la stessa identità documentale e date compatibili. Per gli altri atti, si
-   usano la regola e le date dell'atto.
+   la stessa identità documentale e date compatibili. Anche per gli altri
+   atti occorre la stessa identità, non basta una data comune.
 2. **Prova dell'atto.** Una prova verificata in una qualunque copia chiude la
    voce («Notificato»). Una relata o una ricevuta lette in una copia ma non
    ancora complete o confermate non lasciano la voce «Da notificare»: diventa
@@ -22,7 +22,7 @@ Regole:
    da fare quando il procedimento è andato oltre: sentenza nel fascicolo
    (art. 132 c.p.c.; art. 429 c.p.c. nel rito del lavoro), udienza già tenuta
    (art. 420 c.p.c.; art. 183 c.p.c.) o fascicolo definito. Con prove di
-   notifica nel fascicolo la voce è «Notificato» con le prove; senza prove la
+   notifica non collegate all'atto la voce è «Da verificare»; senza prove la
    voce non si propone. La fase non tocca le regole facoltative (notifica
    della sentenza, artt. 285, 325, 326 c.p.c.); una loro copia notificata
    però le porta a «Da verificare»: decorre il termine breve.
@@ -67,8 +67,6 @@ def _compatibili(uno: dict[str, Any], altro: dict[str, Any]) -> bool:
     a, b = str(uno.get("dataAtto") or ""), str(altro.get("dataAtto") or "")
     if a and b and a != b:
         return False
-    if uno.get("regola") != "sentenza_notifica_breve":
-        return True
     if uno.get("documentoId") and uno["documentoId"] == altro.get("documentoId"):
         return True
     impronte = {f["impronta_testo"] for f in uno.get("fonti_documentali") or () if f.get("impronta_testo")}
@@ -166,8 +164,8 @@ def una_voce_per_atto(obblighi: list[dict[str, Any]], contesto: dict[str, Any]) 
             if not (dell_atto or altre):
                 continue  # fase superata e nessuna prova: la notifica non si propone come da fare
             prove = dell_atto or altre
-            voce.update(stato=STATO_NOTIFICATO, scadenza="", calcoli=[], dati_mancanti=[],
-                        motivo=f"Notifica eseguita: prove di notifica nel fascicolo ({_nomi(prove, nomi)}). {superata}",
+            voce.update(stato=STATO_DA_VERIFICARE, scadenza="", calcoli=[], dati_mancanti=[],
+                        motivo=f"Fase processuale superata; il collegamento delle prove alla specifica notifica va verificato ({_nomi(prove, nomi)}). {superata}",
                         prove_documenti=[str(p.get("documento_id")) for p in prove])
         elif dell_atto:
             voce.update(stato=STATO_DA_VERIFICARE,

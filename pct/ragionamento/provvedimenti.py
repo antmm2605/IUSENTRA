@@ -284,7 +284,8 @@ def leggi_provvedimento(atto: Atto, rg: str) -> LetturaProvvedimento:
         if relativo:
             lettura.termini.append(TermineAssegnato(
                 scadenza="", adempimento=testo or codice, onerato=onerato or "ignoto", perentorio=perentorio, fonte=fonte,
-                conseguenza="termine a giorni dalla comunicazione del provvedimento", formula=relativo,
+                conseguenza=("termine a giorni dalla notifica del provvedimento" if relativo.startswith("da_notifica:")
+                             else "termine a giorni dalla comunicazione del provvedimento"), formula=relativo,
             ))
         elif codice == "notifica_ordinata" and not scadenze:
             lettura.ordini.append(Ordine(codice, testo, onerato or "ignoto", fonte))

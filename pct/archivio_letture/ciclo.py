@@ -97,8 +97,8 @@ def stato_ciclo(
 ) -> StatoCiclo:
     """Lo stato del ciclo per un motore, dalla riga del registro.
 
-    Nessuna riga significa «mai letto». Una versione diversa del motore riapre
-    il ciclo solo se non è dichiarata compatibile con la lettura già registrata.
+    Nessuna riga significa «mai letto». La versione del motore è provenienza
+    della ricevuta e non rende nuovamente leggibile una fonte invariata.
     Un'impronta diversa significa che il fascicolo è cambiato: documento o PEC
     nuovi/cambiati. A impronta invariata il ciclo resta fermo, senza scansioni
     periodiche massive.
@@ -106,13 +106,9 @@ def stato_ciclo(
     if not riga:
         return StatoCiclo(DA_LEGGERE, "il fascicolo non è mai stato letto dai motori")
     stato_registrato = str(riga.get("stato") or "")
-    versione = str(riga.get("versione_lettore") or "")
     impronta = str(riga.get("impronta") or "")
     aggiornato = str(riga.get("aggiornato_il") or "")
     tentativi = int(riga.get("tentativi") or 0)
-    compatibile = bool(versione_compatibile and versione_compatibile(versione))
-    if versione != versione_attesa and not compatibile:
-        return StatoCiclo(DA_LEGGERE, "le regole del motore sono cambiate: si rilegge", impronta, aggiornato, tentativi)
     if stato_registrato == "errore":
         return StatoCiclo(IN_ERRORE, str((riga.get("esito") or {}).get("motivo") or "l'ultimo giro non è riuscito"), impronta, aggiornato, tentativi)
     if stato_registrato != "completa":

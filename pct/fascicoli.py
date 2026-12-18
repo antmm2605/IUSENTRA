@@ -905,9 +905,10 @@ class Fascicolo:
 
     @property
     def ultima_attivita(self) -> Optional[AttivitaProcessuale]:
-        if not self.attivita:
-            return None
-        return max(self.attivita, key=lambda a: a.data)
+        from pct.cronologia_processuale import estremi
+
+        ultima, _ = estremi(self.attivita)
+        return ultima[1] if ultima else None
 
     @property
     def prossima_scadenza(self) -> Optional[AttivitaProcessuale]:

@@ -105,9 +105,92 @@ def api_global_search():
     )
 
 
+@topbar.post("/api/dashboard/lex-colloquio")
+@_require_auth
+def api_studio_lex_colloquio():
+    import hmac
+    from flask import session
+    from web.services.lex_colloquio_fonti import PERMISSIONS, allowed
+    from web.services.lex_colloquio_studio import dialogue
+
+    csrf = session.get("_csrf_token")
+    supplied = request.headers.get("X-CSRF-Token", "")
+    if (not csrf or not supplied.isascii() or not hmac.compare_digest(csrf, supplied)
+            or request.headers.get("Sec-Fetch-Site", "same-origin") != "same-origin"):
+        return _json_error("Sessione non valida.", 403)
+    if not any(allowed(p) for p in PERMISSIONS):
+        return _json_error("Permesso insufficiente.", 403)
+    if not request.content_length or request.content_length > 8192:
+        return _json_error("Dimensione della domanda non valida.", 413)
+    data = _json_payload()
+    question, token, opened = (data.get(key, "") for key in ("question", "context", "opened"))
+    interrupted = data.get("interrupted", "")
+    if not isinstance(interrupted, str) or len(interrupted) > 300:
+        return _json_error("Rettifica non valida.", 400)
+    if not all(isinstance(v, str) for v in (question, token, opened)) or not 0 < len(question.strip()) <= 300:
+        return _json_error("Domanda non valida.", 400)
+    username = str(getattr(g.utente_corrente, "username", "") or "").strip()
+    tenant = str(getattr(g.get("tenant"), "slug", "") or "").strip()
+    if not username or data.get("username") != username or data.get("tenant") != tenant:
+        return _json_error("Sessione cambiata.", 403)
+    try:
+        answer = dialogue(question, token, opened, interrupted)
+    except Exception as exc:
+        current_app.logger.warning("Fonte del colloquio non disponibile (%s)", type(exc).__name__)
+        answer = {"text": "Non riesco a verificare la fonte in questo momento. Riprova tra poco.",
+                  "context": "", "source": "Verifica non riuscita"}
+    response = jsonify(ok=True, **answer)
+    response.headers["Cache-Control"] = "private, no-store"
+    return response
+
+
+@topbar.post("/api/dashboard/lex-audio")
+@_require_auth
+def api_studio_lex_audio():
+    from web.services.lex_colloquio_audio import audio_response
+
+    from web.services.lex_colloquio_fonti import PERMISSIONS, allowed
+
+    if not any(allowed(p) for p in PERMISSIONS):
+        return _json_error("Permesso insufficiente.", 403)
+    return audio_response()
+
+
 @topbar.get("/api/dashboard/today")
 @_require_auth
 def api_today():
+    if request.args.get("voice") == "1":
+        user = g.utente_corrente
+        check = getattr(user, "ha_permesso", None)
+        allowed = {
+            "hearing": "agenda.leggi",
+            "appointment": "agenda.leggi",
+            "deadline": "scadenziario.leggi",
+        }
+        permissions = sorted({p for p in allowed.values() if callable(check) and check(p)})
+        if not permissions:
+            return _json_error("Permesso insufficiente.", 403)
+
+        def voice_summary():
+            data = core_service.today_payload(user, request.args.get("date"))
+            return {
+                "ok": data["ok"],
+                "date": data["date"],
+                "permissions": permissions,
+                "username": str(getattr(user, "username", "") or "").strip(),
+                "tenant": str(getattr(g.get("tenant"), "slug", "") or "").strip(),
+                "items": [
+                    {k: item.get(k) for k in ("type", "date", "time", "title")}
+                    for item in data["items"]
+                    if allowed.get(item["type"]) in permissions
+                    and str(item["date"])[:10] == data["date"]
+                ],
+            }
+
+        response = current_app.make_response(_handle(voice_summary))
+        response.headers["Cache-Control"] = "private, no-store"
+        return response
+
     cache_key = _topbar_cache_key("today", request.args.get("date") or "oggi")
     return _handle(
         lambda: get_dashboard_payload_cached(

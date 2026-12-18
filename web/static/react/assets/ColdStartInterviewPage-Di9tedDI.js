@@ -1,0 +1,1 @@
+import{t as e}from"./LegalSkillsProfilePage-BXT1sW99.js";import{en as t}from"./lettura-fascicolo-CAvVvyly.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as ColdStartInterviewPage};

@@ -6,6 +6,8 @@ lettura tramite API React, scritture demandate ai servizi Flask già auditati.
 
 from __future__ import annotations
 
+from web.services.agenda_note_sostitutive import agenda_readings
+
 from copy import deepcopy
 
 import logging as _logging
@@ -2009,7 +2011,7 @@ def _agenda_for_fascicolo(get_agenda: Callable[[], Any], fascicolo: Any, *,
                 continue
             seen.add(app_id)
             out.append(app)
-    return sorted(out, key=lambda item: _text(getattr(item, "data_ora", "")))
+    return sorted(agenda_readings(out), key=lambda item: _text(getattr(item, "data_ora", "")))
 
 
 def _time_label(value: Any) -> str:

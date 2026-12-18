@@ -3,6 +3,15 @@
 # Eseguire come root in /opt/iusentra/repo o da qualsiasi path tramite REPO_DIR.
 set -euo pipefail
 
+if [ "$#" -gt 1 ]; then
+  echo "Un solo modo di deploy e consentito." >&2
+  exit 2
+fi
+case "${1:-}" in
+  ""|--check-only|--sync-only) ;;
+  *) echo "Modo di deploy non riconosciuto." >&2; exit 2 ;;
+esac
+
 IUSENTRA_HOME="${IUSENTRA_HOME:-/opt/iusentra}"
 REPO_DIR="${REPO_DIR:-${IUSENTRA_HOME}/repo}"
 REPO_URL="${REPO_URL:-https://github.com/antmm2605/IUSENTRA.git}"
@@ -13,6 +22,17 @@ EXPECTED_SHA="${EXPECTED_SHA:-}"
 if [ -n "$EXPECTED_SHA" ] && ! [[ "$EXPECTED_SHA" =~ ^[0-9a-f]{40}$ ]]; then
   echo "EXPECTED_SHA non valido" >&2
   exit 1
+fi
+if [ "${1:-}" = "--sync-only" ]; then
+  if [ -z "$EXPECTED_SHA" ]; then
+    echo "EXPECTED_SHA obbligatorio per sincronizzare la release verificata." >&2
+    exit 1
+  fi
+  if [ ! -d "$REPO_DIR/.git" ]; then
+    echo "Repository mancante: sincronizzazione senza deploy interrotta." >&2
+    exit 1
+  fi
+  readonly IUSENTRA_SYNC_VERIFIED_SHA="$EXPECTED_SHA"
 fi
 
 # ---------------------------------------------------------------------------
@@ -28,6 +48,10 @@ set -a
 # shellcheck source=/dev/null
 source "$ENV_FILE"
 set +a
+if [ "${1:-}" = "--sync-only" ] && [ "${EXPECTED_SHA:-}" != "$IUSENTRA_SYNC_VERIFIED_SHA" ]; then
+  echo "EXPECTED_SHA modificato dal file ambiente: sincronizzazione interrotta." >&2
+  exit 1
+fi
 
 : "${IUSENTRA_DOMAIN:?Impostare IUSENTRA_DOMAIN in $ENV_FILE}"
 : "${ACME_EMAIL:?Impostare ACME_EMAIL in $ENV_FILE}"
@@ -57,7 +81,7 @@ chmod 750 \
 exec 9>"$IUSENTRA_HOME/deploy.lock"
 flock -n 9 || { echo "Deploy già in corso sul server." >&2; exit 1; }
 if [ ! -d "$REPO_DIR/.git" ]; then
-  if [ "${1:-}" = "--check-only" ]; then
+  if [ "${1:-}" = "--check-only" ] || [ "${1:-}" = "--sync-only" ]; then
     echo "Repository mancante: verificare il primo impianto prima del deploy." >&2
     exit 1
   fi
@@ -127,6 +151,10 @@ cd "$REPO_DIR"
 if [ -n "$EXPECTED_SHA" ] && [ "$(git rev-parse HEAD)" != "$EXPECTED_SHA" ]; then
   echo "Commit diverso da quello verificato dalla CI" >&2
   exit 1
+fi
+if [ "${1:-}" = "--sync-only" ]; then
+  echo "Sorgenti sincronizzati al commit verificato; runtime e migrazioni non avviati."
+  exit 0
 fi
 
 # ---------------------------------------------------------------------------
@@ -293,6 +321,36 @@ adopt_termini_before_start() {
 prepare_client_case_index_before_start() {
   # Catalogo derivato: preparazione esplicita della release, mai nella GET.
   # SQLite conserva un backup coerente; PostgreSQL usa DDL/transazione nativi.
+  # Solo directory di lavoro degli indici, senza modificare il padre o i file di backup.
+  local index_uid
+  index_uid="$(preparation_python -c 'import os; print(os.geteuid())')"
+  [[ "$index_uid" =~ ^[0-9]+$ ]] || return 1
+  docker compose --env-file "$ENV_FILE" -f "$COMPOSE_FILE" "${PROFILE_ARGS[@]}" \
+    run --no-deps --rm --user 0:0 --entrypoint python app -c '
+import os, sys
+uid = int(sys.argv[1])
+flags = os.O_DIRECTORY | os.O_NOFOLLOW | os.O_RDONLY
+base = os.open("/data", flags)
+try:
+    os.mkdir("backup", 0o711, dir_fd=base)
+except FileExistsError:
+    pass
+backup = os.open("backup", flags, dir_fd=base)
+for name in ("fascicoli-list-query-20261016", "receipt-query-index-20261017",
+             "fascicoli-clienti-index-20261014", "reading-runtime-20261020",
+             "operational-query-index-20261016", "pannelli-pronti",
+             "tracking-proposals-sql-20261017"):
+    try:
+        os.mkdir(name, 0o700, dir_fd=backup)
+    except FileExistsError:
+        pass
+    child = os.open(name, flags, dir_fd=backup)
+    if uid and os.fstat(child).st_uid != uid:
+        os.fchown(child, uid, -1)
+    os.close(child)
+os.close(backup)
+os.close(base)
+' "$index_uid"
   preparation_python -m tools.prepare_fascicoli_client_index --tenant-registry "$PREPARATION_REGISTRY" \
     --backup-dir /data/backup/fascicoli-clienti-index-20261014
   preparation_python -m tools.prepare_reading_runtime --tenant-registry "$PREPARATION_REGISTRY" \
@@ -366,6 +424,18 @@ prepare_tracking_proposals_before_start() {
   preparation_python -m tools.migrate_tracking_passivo_sql --tenant-registry "$PREPARATION_REGISTRY" --tenant all --check || result=$?
   [ "$result" = "0" ] && return 0
   [ "$result" = "2" ] || return "$result"
+  # Verifica con lo stesso utente della migrazione prima di fermare i servizi.
+  preparation_python -c '
+import os, tempfile
+directory = "/data/backup/tracking-proposals-sql-20261017"
+if os.path.islink(directory):
+    raise RuntimeError("Directory backup Timesheet non valida")
+with tempfile.TemporaryDirectory(dir=directory, prefix=".preflight-") as work:
+    with tempfile.TemporaryFile(dir=work) as probe:
+        probe.write(b"ok")
+        probe.flush()
+        os.fsync(probe.fileno())
+'
   echo "Preparazione proposte Timesheet: arresto degli scrittori prima del backup e dell'adozione SQL."
   "${compose[@]}" stop app scheduler-worker ocr-worker
   for service in app scheduler-worker ocr-worker; do
@@ -435,6 +505,12 @@ if [ "${IUSENTRA_DEPLOY_DRIVER:-compose}" = "portainer" ]; then
   # Anche un hotfix arrivato durante la build deve fermare il rimpiazzo.
   test -z "$(git status --porcelain)"
   python3 deploy/hetzner/check_runtime_sources.py --repo "$REPO_DIR" --target "$RELEASE_SHA"
+  test "$(git rev-parse HEAD)" = "$RELEASE_SHA"
+  # La build/caricamento e conclusa: libera la sola cache attribuita prima dei
+  # backup di migrazione, mantenendo il runtime sano e il lock del deploy.
+  python3 deploy/hetzner/cleanup_build_cache.py --phase preflight \
+    --expected-sha "$RELEASE_SHA" --repo "$REPO_DIR" --deploy-lock-fd 9 \
+    --report "$IUSENTRA_HOME/build-cache-after-image-${RELEASE_SHA}-$$.json"
   export IUSENTRA_APP_IMAGE="iusentra-app:${RELEASE_SHA}"
   prepare_release_registry
   if [ "${IUSENTRA_DEPLOY_ADOPT_TERMINI:-0}" = "1" ]; then
@@ -447,12 +523,19 @@ if [ "${IUSENTRA_DEPLOY_DRIVER:-compose}" = "portainer" ]; then
   prepare_scadenziario_before_start incassi
   prepare_template_catalog_before_start
   prepare_tracking_proposals_before_start
+  python3 deploy/hetzner/prepare_lex_private_mounts.py
   python3 deploy/hetzner/portainer_deploy.py
 else
+  RELEASE_SHA="$(git rev-parse HEAD)"
   check_build_capacity
   docker compose --env-file "$ENV_FILE" -f "$COMPOSE_FILE" "${PROFILE_ARGS[@]}" build
   test -z "$(git status --porcelain)"
-  python3 deploy/hetzner/check_runtime_sources.py --repo "$REPO_DIR" --target "$(git rev-parse HEAD)"
+  python3 deploy/hetzner/check_runtime_sources.py --repo "$REPO_DIR" --target "$RELEASE_SHA"
+  test "$(git rev-parse HEAD)" = "$RELEASE_SHA"
+  # Libera la cache della build prima dei backup di migrazione con il lock attivo.
+  python3 deploy/hetzner/cleanup_build_cache.py --phase preflight \
+    --expected-sha "$RELEASE_SHA" --repo "$REPO_DIR" --deploy-lock-fd 9 \
+    --report "$IUSENTRA_HOME/build-cache-after-image-${RELEASE_SHA}-$$.json"
   prepare_release_registry
   adopt_termini_before_start
   prepare_scadenziario_before_start agenda
@@ -631,9 +714,10 @@ if [ ! -f "$REPO_DIR/deploy/hetzner/cleanup_docker_images.sh" ]; then
   exit 1
 fi
 bash "$REPO_DIR/deploy/hetzner/cleanup_docker_images.sh"
-if [ -d "$IUSENTRA_HOME/tmp-backup-snapshot" ]; then
-  echo "Pulizia snapshot temporaneo non operativo..."
-  rm -rf -- "$IUSENTRA_HOME/tmp-backup-snapshot" || echo "Attenzione: snapshot temporaneo non rimosso."
+if [ -e "$IUSENTRA_HOME/tmp-backup-snapshot" ] || [ -L "$IUSENTRA_HOME/tmp-backup-snapshot" ]; then
+  # Il nome non prova contenuto, inattivita' o copertura del backup verificato.
+  # post_deploy_cleanup.py segnala il residuo e mantiene cleanup_complete=false.
+  echo "Snapshot temporaneo non verificato conservato: la pulizia resta da completare."
 fi
 
 # ---------------------------------------------------------------------------

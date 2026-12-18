@@ -179,17 +179,26 @@ def test_respingi_lascia_lo_stato_e_la_decisione_sopravvive_alla_regola_nuova(am
     proposta = ambiente.runtime.proposte_sentenza_payload(ambiente.fascicolo)["definizione"][0]
     ambiente.runtime.decidi_definizione(ambiente.fascicolo, proposta["id"], esito="respingi", utente="avv1")
     assert ambiente.fascicolo.stato == StatoFascicolo.IN_CORSO and not ambiente.gestore.chiamate
-    # Riconvalida dello storico: con una regola nuova la fonte si riesamina, la decisione resta.
+    # La versione è metadato: la lettura positiva e la decisione restano immutate.
+    before = ambiente.registro.letture("studio", "F1", lettore="proposta_definizione")
     monkeypatch.setattr(ambiente.runtime, "VERSIONE_PROPOSTA", VERSIONE_PROPOSTA + "+prova")
-    assert ambiente.runtime.aggiorna_proposte_definizione(ambiente.fascicolo, ambiente.registro, "studio")["esaminati"] == 1
+    monkeypatch.setattr(ambiente.runtime, "esamina_oggetto",
+                        lambda **_kw: pytest.fail("Una regola nuova non riapre una fonte positiva"))
+    assert ambiente.runtime.aggiorna_proposte_definizione(ambiente.fascicolo, ambiente.registro, "studio")["esaminati"] == 0
+    assert ambiente.registro.letture("studio", "F1", lettore="proposta_definizione") == before
     assert ambiente.runtime.proposte_sentenza_payload(ambiente.fascicolo)["definizione"] == []
 
 
-def test_storico_letto_prima_della_regola_produce_la_proposta(ambiente):
+def test_storico_positivo_non_si_riapre_per_la_sola_regola_nuova(ambiente, monkeypatch):
     oggetto = ambiente.registro.oggetto("studio", "F1", "documento", "D1")
     ambiente.registro.segna_letto("studio", "F1", oggetto, "proposta_definizione", versione="sentenza-propria-da-archiviare-v2-componenti",
                                   esito={"pertinente": True, "proposta": False, "motivo": "Valore liquidato nel dispositivo non determinato."})
-    assert ambiente.runtime.aggiorna_proposte_definizione(ambiente.fascicolo, ambiente.registro, "studio")["proposte"] == 1
+    before = ambiente.registro.letture("studio", "F1", lettore="proposta_definizione")
+    monkeypatch.setattr(ambiente.runtime, "esamina_oggetto",
+                        lambda **_kw: pytest.fail("Il contenuto invariato è già stato letto"))
+    report = ambiente.runtime.aggiorna_proposte_definizione(ambiente.fascicolo, ambiente.registro, "studio")
+    assert report["proposte"] == report["esaminati"] == 0
+    assert ambiente.registro.letture("studio", "F1", lettore="proposta_definizione") == before
 
 
 def test_testo_non_ancora_disponibile_resta_in_attesa(ambiente):

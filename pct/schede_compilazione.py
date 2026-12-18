@@ -69,15 +69,24 @@ def _fatti_del_campo(campo: dict[str, Any], fatti: list[Any]) -> list[Any]:
     return trovati
 
 
-def _termine_calcolato(termine: dict[str, Any] | None, fatti: Any, oggi: date | None) -> dict[str, Any]:
+def _termine_calcolato(termine: dict[str, Any] | None, fatti: Any, oggi: date | None,
+                       *, decorrenze=(), selezione=None) -> dict[str, Any]:
     """Scadenza calcolata dal software quando la data di partenza è nell'archivio delle letture."""
     if not termine:
         return {}
     from pct.schede_termini import calcola, data_base, fatti_base
 
     fonti = fatti_base(termine, list(fatti))
+    fonti_notifica = []
+    if termine["base"] == "notifica":
+        from pct.decorrenze_notifica import descrivi_motivi, seleziona_notifica
+        selected = seleziona_notifica(decorrenze, **(selezione or {}))
+        if selected.data is None:
+            return {"spiegazione": descrivi_motivi(selected.motivi), "verifica_avvocato": True,
+                    "motivi_decorrenza": list(selected.motivi), "basi_da_confermare": list(selected.osservate)}
+        fonti_notifica = list(selected.fonti)
     try:
-        base = data_base(termine, fonti)
+        base = data_base(termine, fonti, decorrenze=decorrenze, selezione=selezione)
     except ValueError as exc:
         return {"spiegazione": str(exc), "verifica_avvocato": True}
     if base is None:
@@ -87,21 +96,26 @@ def _termine_calcolato(termine: dict[str, Any] | None, fatti: Any, oggi: date | 
     oggi = oggi or datetime.now(ZoneInfo("Europe/Rome")).date()
     legale = r.get("scadenza_di_legge") or ""
     return {"stato": "calcolato", "valore": scadenza.strftime("%d/%m/%Y"), "spiegazione": r["spiegazione"],
+            "data_base": base.isoformat(), "evento_decorrenza": termine["base"],
+            "fonti_decorrenza": fonti_notifica,
             # Termini «almeno N giorni prima»: valore = data prudenziale da rispettare; qui la scadenza di legge.
             "scadenza_di_legge": date.fromisoformat(legale).strftime("%d/%m/%Y") if legale else "",
             "scaduto": scadenza < oggi,
-            "verifica_avvocato": r["verifica_avvocato"] or not any(
-                getattr(fatto, "verifica", "") in {"verificata", "corretta"} for fatto in fonti)}
+            "verifica_avvocato": r["verifica_avvocato"] or not (bool(fonti_notifica) or any(
+                getattr(fatto, "verifica", "") in {"verificata", "corretta"} for fatto in fonti))}
 
 
 def risolvi_scheda(scheda: dict[str, Any], valori: dict[str, Any], *, fatti: list[Any] = (),
-                   documenti: list[str] = (), oggi: date | None = None) -> dict[str, Any]:
+                   documenti: list[str] = (), oggi: date | None = None, decorrenze_notifica=()) -> dict[str, Any]:
     """Stato di ogni campo della scheda e sole domande da fare all'avvocato.
 
     Ordine delle fonti: dato del gestionale (``compilatore``), fatto letto dall'archivio (da confermare),
     documento presente nel fascicolo (da verificare), regola di calcolo, proposta di Lex, domanda.
     Nessun valore viene inventato: un campo senza fonte resta una domanda.
     """
+    from pct.decorrenze_notifica import selettori_decorrenza
+
+    selezione = selettori_decorrenza(valori)
     nomi_documenti = [str(n) for n in documenti]
     campi, domande = [], []
     for campo in scheda["campi"]:
@@ -123,7 +137,8 @@ def risolvi_scheda(scheda: dict[str, Any], valori: dict[str, Any], *, fatti: lis
         elif campo["fonte"]["tipo"] == "calcolo":
             voce.update(stato="calcolo", fonte="calcolo del software", regola=campo["fonte"]["regola"],
                         spiegazione=campo["fonte"]["regola"])
-            voce.update(_termine_calcolato(campo["fonte"].get("termine"), fatti, oggi))
+            voce.update(_termine_calcolato(campo["fonte"].get("termine"), fatti, oggi,
+                                          decorrenze=decorrenze_notifica, selezione=selezione))
         elif campo["fonte"]["tipo"] == "lex":
             voce.update(stato="proposta_lex", fonte="proposta di Lex da confermare", compito=campo["fonte"]["compito"])
         else:

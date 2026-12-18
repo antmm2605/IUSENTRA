@@ -237,6 +237,27 @@ def _seed_persistent_topbar_notifications(app, user_id: str) -> None:
         )
 
 
+
+
+def _seed_search_index(app):
+    """Il worker prepara l'indice: una richiesta GET non deve ricostruirlo."""
+    from contextlib import closing
+
+    from pct.global_search.adapters import ClientiSearchAdapter, FascicoliSearchAdapter
+    from pct.global_search.indexer import GlobalSearchIndexer
+    from pct.global_search.repository import GlobalSearchRepository
+    from web.helpers import get_clienti, get_fascicoli
+    from web.services.global_search_context import percorso_indice_ricerca_studio
+
+    with app.app_context(), closing(GlobalSearchRepository(percorso_indice_ricerca_studio())) as repository:
+        report = GlobalSearchIndexer(
+            repository, adapters=[ClientiSearchAdapter(), FascicoliSearchAdapter()],
+        ).reindex_all({
+            "tenant_id": "default", "clienti": get_clienti(), "fascicoli": get_fascicoli(),
+        })
+    assert report.indexed >= 2
+
+
 def test_topbar_search_valida_query_auth_e_permessi(tmp_path: Path):
     app = create_app(_cfg_web(tmp_path))
     assert app.config['PCT_DATA_ROOT'] == str(tmp_path)
@@ -256,6 +277,7 @@ def test_topbar_search_valida_query_auth_e_permessi(tmp_path: Path):
         ],
     )
     _seed_domain(app)
+    _seed_search_index(app)
 
     with app.test_client() as client:
         assert client.get("/api/search/global?q=Recupero").status_code == 401
@@ -280,10 +302,11 @@ def test_topbar_search_non_riapre_i_repository_con_indice_pronto(tmp_path: Path,
     app = create_app(_cfg_web(tmp_path))
     _create_user(app, "operatore", "Operatore123!")
     _seed_domain(app)
+    _seed_search_index(app)
 
     with app.test_client() as client:
         _login(client)
-        # Il primo accesso mantiene il bootstrap automatico dell'indice vuoto.
+        # L'indice è già pronto prima della prima richiesta.
         assert client.get("/api/search/global?q=Recupero").status_code == 200
 
         def _contesto_completo_non_atteso():
@@ -312,6 +335,17 @@ def test_topbar_today_notifications_deadlines_recent_and_timer(tmp_path: Path):
         assert today["summary"]["hearingsToday"] == 1
         assert today["summary"]["deadlinesToday"] == 1
         assert today["summary"]["unreadCommunications"] == 1
+
+        voice = client.get("/api/dashboard/today?voice=1")
+        assert voice.status_code == 200
+        assert "no-store" in voice.headers["Cache-Control"]
+        payload = voice.get_json()
+        assert payload["date"] == today["date"]
+        assert {"hearing", "deadline"} <= {item["type"] for item in payload["items"]}
+        for item in payload["items"]:
+            assert set(item) == {"type", "date", "time", "title"}
+            assert item["type"] in {"hearing", "appointment", "deadline"}
+            assert item["date"][:10] == today["date"]
 
         deadlines = client.get("/api/deadlines/quick-summary").get_json()
         assert deadlines["summary"]["today"] == 1
@@ -546,3 +580,62 @@ def test_recent_tracking_and_timer_links_setup_a_targeted_case_reader(monkeypatc
         assert client.get("/timer/links").status_code == 204
 
     assert constructed == [False, False]
+
+
+def test_lex_microfono_accesso_audio_e_permessi(tmp_path, monkeypatch):
+    import io
+    import wave
+    from unittest.mock import Mock
+
+    from tests.test_migrazione_react_portale_pagamenti import _cliente_e_fascicolo, _portale
+    from web.services import lex_colloquio_audio
+
+    app = create_app(_cfg_web(tmp_path))
+    _create_user(app, "operatore", "Operatore123!", ruolo=RuoloUtente.AVVOCATO)
+    _create_user(app, "negato", "Negato123!", ruolo=RuoloUtente.AVVOCATO,
+                 permessi_negati=["agenda.leggi", "scadenziario.leggi", "fascicoli.leggi",
+                                  "clienti.leggi", "messaggi.leggi"])
+    mario, _ = _cliente_e_fascicolo(app, "Mario")
+    token, _ = _portale(app, mario.id, vedi_fascicoli=True)
+    altro, _ = _cliente_e_fascicolo(app, "Luigi")
+    denied, _ = _portale(app, altro.id, vedi_fascicoli=False, vedi_appuntamenti=False, vedi_scadenze=False)
+    buffer = io.BytesIO()
+    with wave.open(buffer, "wb") as file:
+        file.setparams((1, 2, 16000, 0, "NONE", "NONE"))
+        file.writeframes(bytes(16000))
+    audio = buffer.getvalue()
+    worker = Mock()
+    worker.transcribe.return_value = "udienze"
+    worker.synthesize.return_value = audio
+    monkeypatch.setattr(lex_colloquio_audio, "_client", lambda: worker)
+    studio = "/api/dashboard/lex-audio"
+    with app.test_client() as client:
+        assert client.post(studio).status_code in (401, 403)
+        _login(client, "negato", "Negato123!")
+        assert client.post(studio).status_code == 403
+    for portal in (False, True):
+        with app.test_client() as client:
+            url = studio
+            if portal:
+                client.get(f"/portale/{token}")
+                url = f"/api/v1/pubblico/portale/{token}/lex-audio"
+            else:
+                _login(client)
+            with client.session_transaction() as state:
+                headers = {"X-CSRF-Token": state["_csrf_token"]}
+            assert client.post(url, data=audio, content_type="audio/wav").status_code == 403
+            assert client.post(url, data=audio, content_type="audio/wav", headers=headers).status_code == 503
+            assert worker.transcribe.call_count == int(portal)
+            app.config["LEX_GENERAL_SERVER_AUDIO_ENABLED"] = True
+            assert client.post(url, data=b"bad", content_type="audio/wav", headers=headers).status_code == 400
+            assert client.post(url, data=bytes(480045), content_type="audio/wav", headers=headers).status_code == 413
+            if portal:
+                assert client.post(url.replace(token, denied), headers=headers).status_code == 403
+                assert client.post(url.replace(token, "expired"), headers=headers).status_code == 410
+            res = client.post(url, data=audio, content_type="audio/wav", headers=headers)
+            assert res.get_json() == {"text": "udienze"}
+            assert "no-store" in res.headers["Cache-Control"]
+            res = client.post(url, data="udienze", content_type="text/plain", headers=headers)
+            assert res.data == audio and res.mimetype == "audio/wav"
+            app.config.pop("LEX_GENERAL_SERVER_AUDIO_ENABLED", None)
+    assert worker.transcribe.call_count == worker.synthesize.call_count == 2

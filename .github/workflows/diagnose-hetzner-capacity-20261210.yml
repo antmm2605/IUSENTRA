@@ -1,0 +1,1124 @@
+name: Diagnosi copie e container Hetzner in sola lettura
+
+# Temporaneo: sola osservazione; nessuna decisione o operazione di cancellazione.
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/diagnose-hetzner-capacity-20261210.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: diagnose-hetzner-capacity-readonly
+  cancel-in-progress: false
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+  HETZNER_HOST: ${{ vars.HETZNER_HOST || '116.203.45.57' }}
+  HETZNER_USER: ${{ vars.HETZNER_USER || 'root' }}
+
+jobs:
+  diagnose:
+    name: Inventario tecnico limitato senza modifiche al server
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - name: Misura copie e container senza leggere dati degli studi
+        env:
+          SSH_KEY: ${{ secrets.HETZNER_SSH_PRIVATE_KEY }}
+          KNOWN_HOSTS: ${{ secrets.HETZNER_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          umask 077
+          test -n "$SSH_KEY"
+          test -n "$KNOWN_HOSTS"
+          mkdir -p "$HOME/.ssh" artifacts/capacity-readonly
+          printf '%s\n' "$SSH_KEY" > "$HOME/.ssh/id_deploy"
+          printf '%s\n' "$KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
+          trap 'rm -f "$HOME/.ssh/id_deploy" "$HOME/.ssh/known_hosts"' EXIT
+          ssh-keygen -y -f "$HOME/.ssh/id_deploy" >/dev/null
+          ssh_status=0
+          # Nessun checkout, SCP, file temporaneo o import applicativo sul server.
+          ssh -i "$HOME/.ssh/id_deploy" -o BatchMode=yes -o IdentitiesOnly=yes \
+            -o ConnectTimeout=15 -o ServerAliveInterval=20 -o ServerAliveCountMax=3 \
+            -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$HOME/.ssh/known_hosts" \
+            -o GlobalKnownHostsFile=/dev/null "$HETZNER_USER@$HETZNER_HOST" \
+            'python3 -I -B -' > artifacts/capacity-readonly/server-capacity.json <<'PY' || ssh_status=$?
+          import hashlib
+          import json
+          import os
+          import re
+          import signal
+          import stat
+          import subprocess
+          import time
+          from datetime import datetime, timezone
+
+          START = time.monotonic()
+          LIMITS = {"seconds": 120, "entries": 20000, "depth": 12,
+                    "manifest_bytes_each": 262144, "manifest_bytes_total": 4194304,
+                    "manifest_rows": 1024, "output_rows": 4000, "docker_objects": 500,
+                    "header_files": 3, "signature_bytes_each": 512,
+                    "tar_headers_total": 3000, "header_seconds": 20}
+          HEADER_ROOT = "99c16a995e99aab2d160bb39695205f9aa676027b6cc4ad4ad8d5fccdd762460"
+          COUNTS = {"entries": 0, "manifest_bytes": 0, "output_rows": 0}
+          ROOTS = {"migration": "/opt/iusentra/data/backup", "structured": "/opt/iusentra/backups"}
+          CATEGORIES = {
+              "termini-sql-20261012", "fascicoli-clienti-index-20261014",
+              "reading-runtime-20261020", "operational-query-index-20261016",
+              "fascicoli-list-query-20261016", "pannelli-pronti",
+              "receipt-query-index-20261017", "template-catalog-20261017",
+              "incassi-sql-20261020", "agenda-sql-20261019", "scadenziario-sql-20261019",
+              "tracking-proposals-sql-20261017",
+          }
+          REPORT = {"schema_version": 1, "mode": "read_only_capacity_inventory", "ok": True,
+                    "started_at": datetime.now(timezone.utc).isoformat(), "limits": LIMITS,
+                    "errors": [], "atomic_snapshot": False, "cleanup_performed": False,
+                    "deletion_authorized_by_report": False, "database_contents_read": False,
+                    "document_contents_read": False, "environment_file_read": False,
+                    "technical_file_headers_read": False, "archive_payloads_read": False,
+                    "server_application_code_executed": False, "deploy_gate_replaced": False,
+                    "database_content_hashes_recomputed": False,
+                    "allocated_bytes_are_not_a_reclaimable_space_estimate": True}
+
+          class BudgetExceeded(Exception):
+              pass
+
+          def alarm(signum, frame):
+              raise BudgetExceeded()
+
+          signal.signal(signal.SIGALRM, alarm)
+          signal.alarm(LIMITS["seconds"])
+
+          def budget():
+              if time.monotonic() - START >= 115:
+                  raise BudgetExceeded()
+
+          def require(condition):
+              if not condition:
+                  raise ValueError("unexpected_technical_metadata")
+
+          def digest(value):
+              return hashlib.sha256(value.encode("utf-8")).hexdigest()
+
+          def timestamp(value):
+              return datetime.fromtimestamp(value, timezone.utc).isoformat()
+
+          def error(section, exc):
+              REPORT["ok"] = False
+              REPORT["errors"].append({"section": section, "kind": type(exc).__name__})
+
+          def capture(section, operation):
+              budget()
+              try:
+                  REPORT[section] = operation()
+              except Exception as exc:
+                  error(section, exc)
+
+          def append(rows, value):
+              budget()
+              if COUNTS["output_rows"] >= LIMITS["output_rows"]:
+                  raise BudgetExceeded()
+              COUNTS["output_rows"] += 1
+              rows.append(value)
+
+          def open_directory(path, *, noatime=False):
+              # Ogni componente e aperto con O_NOFOLLOW, anche in caso di rinomina concorrente.
+              flags = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW
+              if noatime:
+                  flags |= os.O_NOATIME
+              fd = os.open("/", flags)
+              try:
+                  for part in path.strip("/").split("/"):
+                      require(part not in ("", ".", ".."))
+                      new = os.open(part, flags, dir_fd=fd)
+                      os.close(fd)
+                      fd = new
+                  return fd
+              except BaseException:
+                  os.close(fd)
+                  raise
+
+          def filesystem(path):
+              fd = open_directory(path) if path != "/" else os.open("/", os.O_RDONLY | os.O_DIRECTORY)
+              try:
+                  value, info = os.fstatvfs(fd), os.fstat(fd)
+                  return {"path": path, "device": info.st_dev,
+                          "total_bytes": value.f_blocks * value.f_frsize,
+                          "available_bytes": value.f_bavail * value.f_frsize,
+                          "free_bytes_including_reserved": value.f_bfree * value.f_frsize,
+                          "fragment_size_bytes": value.f_frsize,
+                          "available_inodes": value.f_favail, "total_inodes": value.f_files}
+              finally:
+                  os.close(fd)
+
+          def command_error_code(stderr):
+              message = stderr[:8192].lower() if isinstance(stderr, str) else ""
+              for code, patterns in (
+                  ("image_not_found", ("no such image", "no such object", "image not found")),
+                  ("missing_field", ("can't evaluate field", "cannot evaluate field", "map has no entry for key", "missing field", "unknown column")),
+                  ("nil_value", ("nil pointer", "index of untyped nil", "nil value")),
+                  ("template_error", ("template:", "template parsing", "parsing template", "template parse")),
+              ):
+                  if any(pattern in message for pattern in patterns):
+                      return code
+              return "unavailable"
+
+          def command(args, *, stage=None):
+              progress = REPORT.get("docker") if stage is not None else None
+              if isinstance(progress, dict):
+                  progress["stage"] = stage
+              budget()
+              try:
+                  return subprocess.run(args, check=True, capture_output=True, text=True,
+                                        timeout=max(1, min(20, 115 - (time.monotonic() - START)))).stdout.strip()
+              except subprocess.CalledProcessError as exc:
+                  if isinstance(progress, dict):
+                      progress.setdefault("command_failures", []).append({
+                          "stage": stage, "exit_code": exc.returncode, "error_code": command_error_code(exc.stderr)})
+                  raise
+
+          def technical_name(value):
+              value = str(value or "").lstrip("/")
+              pattern = (r"(?:iusentra[-_])?(?:app|static-assets|scheduler-worker|ocr-worker|"
+                         r"postgres|redis|portainer|traefik|nginx|caddy|ollama)(?:[-_][0-9a-f]+)*")
+              return value if re.fullmatch(pattern, value) else None
+
+          def technical_classification(name):
+              words = {"iusentra", "backup", "backups", "archive", "archives", "source", "sources",
+                       "preserved", "venv", "tmp", "temp", "release", "releases", "data", "staging", "old",
+                       "training", "lex", "model", "models", "cache", "downloads", "ollama", "intelligence",
+                       "artifacts", "snapshots", "exports", "packages", "transfers", "incoming", "recovery",
+                       "rollback", "builds", "spool", "diagnostics", "images", "containers", "bundles", "delivery",
+                       "outgoing", "preservation", "hotfixes", "quarantine", "server", "initial", "preflight",
+                       "predeploy", "restore", "migration", "migrations", "copies", "copy", "technical",
+                       "structured", "previous", "staged", "db", "pg", "postgres", "postgresql", "sql",
+                       "docker", "containerd", "snapshot", "export", "container", "image", "artifact", "git",
+                       "bundle", "package", "transfer", "build", "diagnostic"}
+              tokens = re.split(r"[-_.]+", name.lower().strip("."))
+              technical = sorted(set(tokens) & words)
+              safe = bool(technical) and len(name) <= 160 and all(token in words or re.fullmatch(
+                  r"(?:[0-9a-f]{8,64}|[0-9]{1,6}|[12][0-9]{7}|v[0-9]{1,3}|"
+                  r"tar|tgz|zip|gz|zstd|zst|xz|bz2|oci|image|save|dump|pgdump|bak|backup|sqlite3|partial|part(?:[a-z]{2,8}|[0-9]{2}))", token) for token in tokens)
+              embedded = sorted(set(re.findall(
+                  r"\.(?:tar|tgz|dump|db|sqlite|image|bundle|zst|gz)(?=[._-]|$)", name.lower())))
+              return {"technical_category_tokens": technical, "technical_basename": name if safe else None,
+                      "known_embedded_extensions": embedded,
+                      "classification_basis": "name_tokens_only_not_content_or_removal_proof"}
+
+          def suffix_category(name):
+              lower = name.lower()
+              for suffix in (".tar.zstd", ".tar.gz", ".tar", ".tgz", ".zip", ".gz", ".xz", ".bz2", ".zst",
+                             ".oci", ".image", ".save", ".partial", ".dump", ".pgdump", ".pg_dump",
+                             ".sqlite", ".sqlite3", ".db", ".sql", ".bin", ".gguf", ".bak", ".backup"):
+                  if lower.endswith(suffix):
+                      return suffix
+              if re.search(r"\.part[a-z]{2,8}$", lower):
+                  return ".partAA"
+              return ".tar.partNN" if re.search(r"\.tar\.part[0-9]{2}$", lower) else None
+
+          def metadata_kind(name):
+              lower = name.lower()
+              for suffixes, kind in (((".log", ".log.gz", ".log.zst"), "log"),
+                  ((".dump", ".pgdump", ".pg_dump"), "postgres-dump"),
+                  ((".tar", ".tgz", ".tar.zstd", ".zip", ".7z", ".gz", ".zst", ".xz", ".bz2",
+                    ".oci", ".image", ".save", ".partial"), "archive"),
+                  ((".py", ".pyc", ".js", ".ts", ".so", ".whl"), "code-or-package"),
+                  ((".bin", ".gguf", ".safetensors", ".pt"), "model-or-binary"),
+                  ((".pdf", ".eml", ".msg", ".doc", ".docx", ".p7m"), "document-format")):
+                  if lower.endswith(suffixes):
+                      return kind
+              return "archive" if re.search(r"\.part(?:[a-z]{2,8}|[0-9]{2})$", lower) else object_type(name)
+
+          def header_identity(info):
+              return (info.st_dev, info.st_ino, info.st_mode, info.st_nlink, info.st_size,
+                      info.st_atime_ns, info.st_mtime_ns, info.st_ctime_ns)
+
+          def tar_header_valid(block):
+              if len(block) != 512 or block[257:263] not in (b"ustar\0", b"ustar "):
+                  return False
+              value = block[148:156].strip(b"\0 ")
+              return bool(re.fullmatch(b"[0-7]+", value)) and int(value, 8) == sum(block[:148]) + 256 + sum(block[156:])
+
+          def tar_v7_header_valid(block):
+              if len(block) != 512 or block[257:] != b"\0" * 255:
+                  return False
+              if not block[0] or b"\0" not in block[:100] or block[156:157] not in (b"\0", b"0", b"1", b"2"):
+                  return False
+              fields = ((100, 108), (108, 116), (116, 124), (124, 136), (136, 148), (148, 156))
+              if not all(re.fullmatch(b"[0-7]+", block[a:b].strip(b"\0 ")) for a, b in fields):
+                  return False
+              checksum = int(block[148:156].strip(b"\0 "), 8)
+              normalized = block[:148] + b" " * 8 + block[156:]
+              return checksum in (sum(normalized), sum(byte if byte < 128 else byte - 256 for byte in normalized))
+
+          def sqlite_wal_header_valid(block):
+              if len(block) < 32:
+                  return False
+              magic = int.from_bytes(block[:4], "big")
+              page_size = int.from_bytes(block[8:12], "big")
+              if (magic not in (0x377F0682, 0x377F0683) or int.from_bytes(block[4:8], "big") != 3007000
+                      or not 512 <= page_size <= 65536 or page_size & (page_size - 1)):
+                  return False
+              order = "big" if magic == 0x377F0683 else "little"
+              s0 = s1 = 0
+              for offset in range(0, 24, 8):
+                  s0 = (s0 + int.from_bytes(block[offset:offset + 4], order) + s1) & 0xFFFFFFFF
+                  s1 = (s1 + int.from_bytes(block[offset + 4:offset + 8], order) + s0) & 0xFFFFFFFF
+              return (s0, s1) == (int.from_bytes(block[24:28], "big"), int.from_bytes(block[28:32], "big"))
+
+          def first_tar_technical_root(block):
+              if not (tar_header_valid(block) or tar_v7_header_valid(block)):
+                  return None
+              name = block[:100].split(b"\0", 1)[0]
+              prefix = block[345:500].split(b"\0", 1)[0] if block[257:263] == b"ustar\0" else b""
+              member = (prefix + b"/" if prefix else b"") + name
+              while member.startswith(b"./"):
+                  member = member[2:]
+              parts = member.rstrip(b"/").split(b"/")
+              if not member or member.startswith(b"/") or b"\\" in member or any(part in (b"", b".", b"..") for part in parts):
+                  return None
+              allowed = {b"toc.dat", b"PG_VERSION", b"manifest.json", b"repositories", b"index.json",
+                         b"oci-layout", b"blobs", b"app", b"usr", b"etc", b"bin", b"opt", b"var",
+                         b"pct", b"web", b"lex", b"deploy", b".git", b"Dockerfile"}
+              return parts[0].decode("ascii") if parts[0] in allowed else None
+
+          def header_signature(block):
+              for signature, prefix in (("SQLite", b"SQLite format 3\0"), ("PGDMP", b"PGDMP"), ("ELF", b"\x7fELF"),
+                                        ("git_bundle_v2", b"# v2 git bundle\n"), ("git_bundle_v3", b"# v3 git bundle\n")):
+                  if block.startswith(prefix):
+                      return signature
+              if block.startswith((b"\x1f\x8b", b"BZh", b"\xfd7zXZ\0", b"\x28\xb5\x2f\xfd", b"PK\x03\x04", b"7z\xbc\xaf\x27\x1c")):
+                  return "compressed"
+              if tar_header_valid(block):
+                  return "TAR_ustar"
+              if tar_v7_header_valid(block):
+                  return "TAR_v7_header"
+              if sqlite_wal_header_valid(block):
+                  return "SQLite_WAL_header"
+              return "unknown"
+
+          def header_budget(state):
+              budget()
+              if time.monotonic() >= state["deadline"] or state["headers_read"] >= LIMITS["tar_headers_total"]:
+                  raise BudgetExceeded()
+
+          def tar_header_outline(fd, first, size, state, output):
+              # Solo blocchi header. Nessun tarfile, decompressione, payload PAX o configurazione.
+              roots = {b"app", b"usr", b"etc", b"bin", b"sbin", b"lib", b"lib64", b"opt", b"var",
+                       b"run", b"tmp", b"proc", b"sys", b"dev", b"blobs", b"manifest.json", b"index.json",
+                       b"oci-layout", b"repositories", b"toc.dat", b"PG_VERSION", b"base", b"global", b"pg_wal",
+                       b"pct", b"web", b"lex", b"frontend", b"deploy", b"docs", b"tests", b"tools", b"scripts",
+                       b".git", b".github", b"Dockerfile", b"AGENTS.md", b"README.md", b"pyproject.toml",
+                       b"requirements.txt", b"package.json"}
+              offset, block, zeros = 0, first, 0
+              while True:
+                  header_budget(state)
+                  state["headers_read"] += 1
+                  if block == b"\0" * 512:
+                      zeros += 1
+                      if zeros == 2:
+                          output["complete"] = not output["extended_metadata_skipped"]
+                          output["header_walk_reached_end_markers"] = True
+                          output["trailing_bytes_not_inspected"] = size - offset - 512
+                          return
+                      next_offset = offset + 512
+                  else:
+                      require(zeros == 0 and tar_header_valid(block))
+                      amount = block[124:136].strip(b"\0 ")
+                      require(bool(re.fullmatch(b"[0-7]+", amount)))
+                      payload_size = int(amount, 8)
+                      output["entries"] += 1
+                      name = block[:100].split(b"\0", 1)[0]
+                      prefix = block[345:500].split(b"\0", 1)[0] if block[257:263] == b"ustar\0" else b""
+                      member = (prefix + b"/" if prefix else b"") + name
+                      while member.startswith(b"./"):
+                          member = member[2:]
+                      parts = member.rstrip(b"/").split(b"/")
+                      safe = bool(member) and not member.startswith(b"/") and all(part not in (b"", b".", b"..") for part in parts)
+                      root = parts[0] if safe else b""
+                      if root in roots:
+                          key = root.decode("ascii")
+                          output["technical_root_counts"][key] = output["technical_root_counts"].get(key, 0) + 1
+                      else:
+                          output["private_or_unknown_root_entries"] += 1
+                      kind = block[156:157]
+                      if kind == b"S":
+                          output["stop_reason"] = "sparse_payload_not_read"
+                          return
+                      if kind in (b"x", b"g"):
+                          output["stop_reason"] = "pax_size_override_not_decoded"
+                          return
+                      if kind in (b"L", b"K"):
+                          output["extended_metadata_skipped"] = True
+                          output["extended_header_count"] += 1
+                          output["effective_paths_verified"] = False
+                          output["effective_sizes_verified"] = False
+                      require(kind in (b"\0", b"0", b"1", b"2", b"3", b"4", b"5", b"6", b"7", b"L", b"K"))
+                      next_offset = offset + 512 + ((payload_size + 511) // 512) * 512
+                      output["payload_bytes_skipped"] += payload_size
+                  require(next_offset + 512 <= size)
+                  header_budget(state)
+                  os.lseek(fd, next_offset, os.SEEK_SET)
+                  block = os.read(fd, 512)
+                  state["bytes_read"] += len(block)
+                  require(len(block) == 512)
+                  offset = next_offset
+
+          def technical_header_inventory(root_fd, path, candidates):
+              started = time.monotonic()
+              previous = signal.getitimer(signal.ITIMER_REAL)
+              signal.setitimer(signal.ITIMER_REAL, min(LIMITS["header_seconds"], previous[0] or LIMITS["header_seconds"]))
+              try:
+                  return read_technical_header_inventory(root_fd, path, candidates)
+              finally:
+                  remaining = max(0.001, previous[0] - (time.monotonic() - started)) if previous[0] else 0
+                  signal.setitimer(signal.ITIMER_REAL, remaining, previous[1])
+
+          def read_technical_header_inventory(root_fd, path, candidates):
+              require(digest(path) == HEADER_ROOT and len(candidates) <= LIMITS["header_files"])
+              output = {"root_path_sha256": HEADER_ROOT, "complete": False, "files": [],
+                        "selection": "three_largest_other_files_with_iusentra_name_token",
+                        "noatime_required": True, "payloads_read": False, "integrity_verified": False,
+                        "names_and_signatures_are_not_cleanup_authorization": True}
+              REPORT["technical_file_headers"] = output
+              state = {"deadline": time.monotonic() + LIMITS["header_seconds"], "headers_read": 0, "bytes_read": 0}
+              root_before = header_identity(os.fstat(root_fd))
+              for parts, expected in candidates:
+                  row = {"path_sha256": digest(path + "/" + "/".join(parts)), "complete": False,
+                         "signature": None, "metadata_unchanged": False, "payloads_read": False,
+                         "known_embedded_extensions": technical_classification(parts[-1])["known_embedded_extensions"]}
+                  output["files"].append(row)
+                  bindings, opened, current = [], [], root_fd
+                  try:
+                      header_budget(state)
+                      require(expected.st_nlink == 1 and all(part not in ("", ".", "..") and "/" not in part for part in parts))
+                      for part in parts[:-1]:
+                          child = os.open(part, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW | os.O_NOATIME | os.O_NONBLOCK, dir_fd=current)
+                          opened.append(child)
+                          info = os.fstat(child)
+                          require(info.st_dev == expected.st_dev and header_identity(info) == header_identity(os.stat(part, dir_fd=current, follow_symlinks=False)))
+                          bindings.append((current, part, child, header_identity(info)))
+                          current = child
+                      fd = os.open(parts[-1], os.O_RDONLY | os.O_NOFOLLOW | os.O_NOATIME | os.O_NONBLOCK, dir_fd=current)
+                      opened.append(fd)
+                      before = os.fstat(fd)
+                      require(stat.S_ISREG(before.st_mode) and before.st_nlink == 1 and before.st_dev == os.fstat(root_fd).st_dev
+                              and header_identity(before) == header_identity(expected))
+                      first = os.read(fd, LIMITS["signature_bytes_each"])
+                      state["bytes_read"] += len(first)
+                      REPORT["technical_file_headers_read"] = REPORT["technical_file_headers_read"] or bool(first)
+                      row["signature"] = header_signature(first)
+                      row["first_tar_technical_root"] = first_tar_technical_root(first)
+                      row["signature_bytes_read"] = len(first)
+                      if row["signature"] == "TAR_ustar":
+                          outline = {"complete": False, "entries": 0, "technical_root_counts": {},
+                                     "private_or_unknown_root_entries": 0, "payload_bytes_skipped": 0,
+                                     "classification_basis": "header_names_only_not_archive_integrity",
+                                     "offset_basis": "physical_header_size_fields_without_extended_metadata",
+                                     "extended_metadata_skipped": False, "extended_header_count": 0,
+                                     "effective_paths_verified": False, "effective_sizes_verified": False,
+                                     "payloads_read": False}
+                          row["tar_outline"] = outline
+                          tar_header_outline(fd, first, before.st_size, state, outline)
+                      require(header_identity(before) == header_identity(os.fstat(fd)) == header_identity(os.stat(parts[-1], dir_fd=current, follow_symlinks=False)))
+                      for parent, name, child, identity in bindings:
+                          require(identity == header_identity(os.fstat(child)) == header_identity(os.stat(name, dir_fd=parent, follow_symlinks=False)))
+                      row["metadata_unchanged"] = True
+                      row["complete"] = row.get("tar_outline", {}).get("complete", True)
+                      if not row["complete"]:
+                          error("technical_file_headers", ValueError())
+                  except Exception as exc:
+                      row["error_kind"] = type(exc).__name__
+                      error("technical_file_headers", exc)
+                  finally:
+                      for fd in reversed(opened):
+                          os.close(fd)
+                      output["bytes_read"] = state["bytes_read"]
+                      output["tar_header_blocks_read"] = state["headers_read"]
+              budget()
+              if time.monotonic() >= state["deadline"]:
+                  raise BudgetExceeded()
+              check = open_directory(path, noatime=True)
+              try:
+                  require(root_before == header_identity(os.fstat(root_fd)) == header_identity(os.fstat(check)))
+              finally:
+                  os.close(check)
+              output["bytes_read"] = state["bytes_read"]
+              output["tar_header_blocks_read"] = state["headers_read"]
+              output["complete"] = all(row["complete"] for row in output["files"])
+              return output
+
+          def targeted_tree(path):
+              output = {"root_path_sha256": digest(path), **technical_classification(path.rsplit("/", 1)[-1]),
+                        "complete": False, "files": 0, "logical_bytes": 0, "allocated_bytes_sum": 0,
+                        "extension_classes": {}, "largest_files": [], "skipped": 0, "contents_read": False}
+              probe_headers = digest(path) == HEADER_ROOT
+              candidates = []
+              fd = open_directory(path, noatime=probe_headers)
+              device = os.fstat(fd).st_dev
+              def scan(current, relative):
+                  budget()
+                  require(len(relative) <= LIMITS["depth"])
+                  with os.scandir(current) as iterator:
+                      for entry in iterator:
+                          budget()
+                          COUNTS["entries"] += 1
+                          if COUNTS["entries"] > LIMITS["entries"]:
+                              raise BudgetExceeded()
+                          info = entry.stat(follow_symlinks=False)
+                          if info.st_dev != device or stat.S_ISLNK(info.st_mode):
+                              output["skipped"] += 1
+                              continue
+                          parts = relative + [entry.name]
+                          if stat.S_ISDIR(info.st_mode):
+                              flags = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW | (os.O_NOATIME if probe_headers else 0)
+                              child = os.open(entry.name, flags, dir_fd=current)
+                              try:
+                                  require((os.fstat(child).st_dev, os.fstat(child).st_ino) == (info.st_dev, info.st_ino))
+                                  scan(child, parts)
+                              finally:
+                                  os.close(child)
+                          elif stat.S_ISREG(info.st_mode):
+                              kind = metadata_kind(entry.name)
+                              if probe_headers and kind == "other" and "iusentra" in technical_classification(entry.name)["technical_category_tokens"]:
+                                  candidates.append((parts, info))
+                                  candidates.sort(key=lambda value: value[1].st_size, reverse=True)
+                                  del candidates[LIMITS["header_files"]:]
+                              output["files"] += 1
+                              output["logical_bytes"] += info.st_size
+                              output["allocated_bytes_sum"] += info.st_blocks * 512
+                              group = output["extension_classes"].setdefault(kind, {"files": 0, "bytes": 0})
+                              group["files"] += 1
+                              group["bytes"] += info.st_size
+                              output["largest_files"].append({"path_sha256": digest(path + "/" + "/".join(parts)),
+                                  "extension_class": kind, "suffix_cat": suffix_category(entry.name), "bytes": info.st_size, "allocated_bytes": info.st_blocks * 512,
+                                  "mtime": timestamp(info.st_mtime), "hardlinks": info.st_nlink,
+                                  **technical_classification(entry.name)})
+                              output["largest_files"] = sorted(output["largest_files"], key=lambda row: row["bytes"], reverse=True)[:12]
+                          else:
+                              output["skipped"] += 1
+              try:
+                  scan(fd, [])
+                  output["complete"] = output["skipped"] == 0
+                  if probe_headers and output["complete"]:
+                      technical_header_inventory(fd, path, candidates)
+              except Exception as exc:
+                  error("targeted_tree", exc)
+              finally:
+                  os.close(fd)
+              output["max_file_bytes"] = max((row["bytes"] for row in output["largest_files"]), default=0)
+              require(COUNTS["output_rows"] + len(output["largest_files"]) <= LIMITS["output_rows"])
+              COUNTS["output_rows"] += len(output["largest_files"])
+              return output
+
+          def selected_technical_trees():
+              targets = (("/opt/iusentra", "99c16a995e99aab2d160bb39695205f9aa676027b6cc4ad4ad8d5fccdd762460", "path"),
+                         ("/opt/iusentra/backups", "4805c95b157625267e88ae622f0dbfd4a10bb1b0475d6a41a4d492f406b2d426", "category"))
+              rows = []
+              output = {"rows": rows, "selection": "two_previously_observed_directory_hashes", "recursive_other_roots": False}
+              REPORT["selected_technical_trees"] = output
+              for parent, expected, mode in targets:
+                  fd = open_directory(parent)
+                  try:
+                      with os.scandir(fd) as iterator:
+                          for entry in iterator:
+                              budget()
+                              COUNTS["entries"] += 1
+                              if COUNTS["entries"] > LIMITS["entries"]:
+                                  raise BudgetExceeded()
+                              path = parent + "/" + entry.name
+                              observed = digest(path if mode == "path" else "structured:" + entry.name)
+                              if observed != expected:
+                                  continue
+                              info = entry.stat(follow_symlinks=False)
+                              require(stat.S_ISDIR(info.st_mode) and info.st_dev == os.fstat(fd).st_dev)
+                              append(rows, {"selected_id": expected, **targeted_tree(path)})
+                  finally:
+                      os.close(fd)
+              return output
+
+          def directory_usage(technical=False):
+              # Solo byte aggregati: nessun nome privato o contenuto di file entra nel rapporto.
+              roots = (("/opt/iusentra/data/intelligence",) if technical else
+                       ("/var/log", "/var/lib/docker/containers", "/var/cache", "/tmp", "/opt/iusentra"))
+              public_paths = set(roots) | {"/opt/iusentra/" + name for name in
+                  ("repo", "data", "backups", "import", "tmp-backup-snapshot")} | {
+                  "/opt/iusentra/data/backup", "/opt/iusentra/data/tenants",
+                  "/opt/iusentra/data/ollama", "/opt/iusentra/data/intelligence",
+                  "/var/cache/apt"}
+              excluded = "/opt/iusentra/data/tenants"
+              timed_out = False
+              try:
+                  result = subprocess.run(["du", "-x", "--max-depth=" + ("3" if technical else "2"), "--block-size=1", "--null",
+                      "--exclude=" + excluded, *roots], check=False, capture_output=True,
+                      timeout=max(1, min(60, 110 - (time.monotonic() - START))))
+                  raw, exit_code = result.stdout, result.returncode
+              except subprocess.TimeoutExpired as exc:
+                  raw, exit_code, timed_out = exc.stdout or b"", None, True
+              rows = []
+              for record in raw.split(b"\0")[:-1]:
+                  if not record:
+                      continue
+                  size, path = record.split(b"\t", 1)
+                  require(size.isdigit() and any(path == root.encode() or path.startswith(root.encode() + b"/") for root in roots))
+                  require(len(rows) < 1024)
+                  label = path.decode("utf-8", errors="replace")
+                  suffix = label.removeprefix("/opt/iusentra/data/intelligence/").split("/")
+                  public = label in public_paths or (technical and label.startswith("/opt/iusentra/data/intelligence/")
+                      and all(part in {"cache", "downloads", "ollama", "models"} for part in suffix))
+                  append(rows, {"path": label if public else None,
+                      "path_sha256": hashlib.sha256(path).hexdigest(), "allocated_bytes": int(size)})
+              complete = exit_code == 0 and not timed_out
+              if not complete:
+                  REPORT["ok"] = False
+                  REPORT["errors"].append({"section": "directory_usage", "kind": "IncompleteDirectoryScan"})
+              return {"rows": rows, "complete": complete, "exit_code": exit_code, "timed_out": timed_out,
+                      "excluded_paths": [excluded], "totals_exclude_live_tenant_tree": True,
+                      "recursive_metadata_only": True,
+                      "same_filesystem_only": True, "symlinks_followed": False,
+                      "private_paths_hashed": True, "deletion_authorized": False}
+
+          def container_logs(item, docker_root):
+              row = {"container_id": item["id"], "driver": item["log_driver"] if item["log_driver"] in
+                     {"local", "json-file", "journald", "syslog", "none"} else None,
+                     "driver_sha256": digest(str(item["log_driver"] or "")), "contents_read": False,
+                     "files": 0, "logical_bytes": 0, "allocated_bytes_sum": 0, "max_file_bytes": 0,
+                     "rotated_files": 0, "symlinks_skipped": 0}
+              path = item["log_path"]
+              if not path:
+                  return {**row, "status": "driver_has_no_file_path"}
+              require(isinstance(path, str) and len(path) <= 4096 and os.path.normpath(path) == path
+                      and path.startswith(docker_root.rstrip("/") + "/containers/" + item["id"] + "/"))
+              parent, basename = path.rsplit("/", 1)
+              fd = open_directory(parent)
+              try:
+                  device = os.fstat(fd).st_dev
+                  with os.scandir(fd) as iterator:
+                      for entry in iterator:
+                          budget()
+                          COUNTS["entries"] += 1
+                          if COUNTS["entries"] > LIMITS["entries"]:
+                              raise BudgetExceeded()
+                          if entry.name != basename and not entry.name.startswith(basename + "."):
+                              continue
+                          info = entry.stat(follow_symlinks=False)
+                          if not stat.S_ISREG(info.st_mode) or info.st_dev != device:
+                              row["symlinks_skipped"] += 1
+                              continue
+                          row["files"] += 1
+                          row["rotated_files"] += entry.name != basename
+                          row["logical_bytes"] += info.st_size
+                          row["allocated_bytes_sum"] += info.st_blocks * 512
+                          row["max_file_bytes"] = max(row["max_file_bytes"], info.st_size)
+              finally:
+                  os.close(fd)
+              return {**row, "status": "measured", "path_sha256": digest(path)}
+
+          def rollback_metadata():
+              output = {"references": [], "contents_scope": "validated_image_references_only"}
+              parent = open_directory("/opt/iusentra")
+              try:
+                  try:
+                      fd = os.open(".iusentra-rollback-image", os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK, dir_fd=parent)
+                  except FileNotFoundError:
+                      return {**output, "present": False}
+                  try:
+                      info = os.fstat(fd)
+                      require(stat.S_ISREG(info.st_mode) and info.st_size <= 4096)
+                      payload = os.read(fd, 4097)
+                      after = os.fstat(fd)
+                      require(len(payload) == info.st_size and (info.st_dev, info.st_ino, info.st_mtime_ns, info.st_size) ==
+                              (after.st_dev, after.st_ino, after.st_mtime_ns, after.st_size))
+                  finally:
+                      os.close(fd)
+              finally:
+                  os.close(parent)
+              references = payload.decode("ascii").splitlines()
+              require(len(references) <= 32 and all(re.fullmatch(
+                  r"iusentra-(?:app|scheduler-worker|ocr-worker|frontend|presidi-frontend|frontend-audit):[0-9a-f]{10,40}", ref)
+                  for ref in references))
+              return {**output, "present": True, "references": references, "bytes": len(payload),
+                      "sha256": hashlib.sha256(payload).hexdigest(), "mtime": timestamp(info.st_mtime)}
+
+          def filesystem_types():
+              result = {}
+              for path in ("/", "/opt/iusentra/backups"):
+                  fd = open_directory(path) if path != "/" else os.open("/", os.O_RDONLY | os.O_DIRECTORY)
+                  try:
+                      kind = command(["findmnt", "-n", "-o", "FSTYPE", "--target", path])
+                      require(re.fullmatch(r"[A-Za-z0-9_.-]{1,32}", kind))
+                      result[path] = kind
+                  finally:
+                      os.close(fd)
+              return {"types": result, "write_probe_performed": False, "reflink_support_tested": False}
+
+          def block_device_inventory():
+              output = {"complete": False, "devices": [], "root_device": None,
+                        "root_device_verified": False, "start_units": "as_reported_by_lsblk",
+                        "write_probe_performed": False}
+              REPORT["block_device_inventory"] = output
+              kernel = re.compile(r"(?:(?:sd|vd|xvd)[a-z]{1,3}[0-9]{0,4}|nvme[0-9]{1,4}n[0-9]{1,4}(?:p[0-9]{1,4})?|dm-[0-9]{1,6})")
+              output["stage"] = "root_source"
+              source = command(["findmnt", "-n", "-o", "SOURCE", "--target", "/"])
+              require(isinstance(source, str) and 0 < len(source) <= 4096)
+              output["root_source_sha256"] = digest(source)
+              if source.startswith("/dev/") and kernel.fullmatch(source[5:]):
+                  output.update(root_device=source, root_device_verified=True)
+              output["stage"] = "lsblk"
+              try:
+                  value = json.loads(command(["lsblk", "--json", "--bytes", "--output", "KNAME,TYPE,SIZE,START,FSTYPE"]))
+              except subprocess.CalledProcessError as exc:
+                  output["command_error"] = {"stage": "lsblk", "exit_code": exc.returncode,
+                                             "error_code": command_error_code(exc.stderr)}
+                  raise
+              require(isinstance(value, dict) and isinstance(value.get("blockdevices"), list))
+              def number(value, optional=False):
+                  if value is None and optional:
+                      return None
+                  require(type(value) is int or isinstance(value, str) and re.fullmatch(r"[0-9]{1,20}", value))
+                  value = int(value)
+                  require(0 <= value < 2 ** 64)
+                  return value
+              def visit(items, parent=None, depth=0):
+                  require(depth <= LIMITS["depth"] and isinstance(items, list))
+                  for item in items:
+                      budget()
+                      require(isinstance(item, dict) and len(output["devices"]) < LIMITS["docker_objects"])
+                      name, kind, fstype = item.get("kname"), item.get("type"), item.get("fstype")
+                      require(isinstance(name, str) and 0 < len(name) <= 128)
+                      require(isinstance(kind, str) and re.fullmatch(r"[a-z][a-z0-9_+-]{0,31}", kind))
+                      require(fstype is None or isinstance(fstype, str) and re.fullmatch(r"[A-Za-z0-9_+.-]{0,40}", fstype))
+                      identity = digest(name)
+                      append(output["devices"], {"kernel_name": name if kernel.fullmatch(name) else None,
+                          "kernel_name_sha256": identity, "parent_id": parent, "type": kind,
+                          "size_bytes": number(item.get("size")), "start": number(item.get("start"), optional=True),
+                          "filesystem_type": fstype})
+                      visit(item.get("children", []), identity, depth + 1)
+              visit(value["blockdevices"])
+              output.update(complete=True, stage="complete")
+              return output
+
+          def ext4_block_inventory():
+              output = {"complete": False, "performed": False, "read_only": True}
+              REPORT["ext4_block_inventory"] = output
+              device = REPORT.get("block_device_inventory", {}).get("root_device")
+              types = REPORT.get("filesystem_types", {}).get("types", {})
+              if not device or types.get("/") != "ext4":
+                  return {**output, "reason": "technical_root_device_or_ext4_not_verified"}
+              info = os.lstat(device)
+              require(stat.S_ISBLK(info.st_mode) and info.st_rdev == REPORT.get("filesystem_root", {}).get("device"))
+              try:
+                  content = command(["tune2fs", "-l", device])
+              except subprocess.CalledProcessError as exc:
+                  output["command_error"] = {"stage": "ext4_header", "exit_code": exc.returncode,
+                                             "error_code": command_error_code(exc.stderr)}
+                  raise
+              allowed = {"Block count": "block_count", "Reserved block count": "reserved_block_count",
+                         "Free blocks": "free_blocks", "Block size": "block_size"}
+              numbers = {}
+              for line in content.splitlines():
+                  key, separator, value = line.partition(":")
+                  if separator and key.strip() in allowed:
+                      key, value = allowed[key.strip()], value.strip()
+                      require(key not in numbers and re.fullmatch(r"[0-9]{1,20}", value))
+                      numbers[key] = int(value)
+              require(numbers.keys() == set(allowed.values()))
+              output.update(numbers, complete=True, performed=True)
+              return output
+
+          def image_usage_detail(docker):
+              rows, header = [], None
+              output = {"images": rows, "complete": False, "unknown_repository_names_emitted": False,
+                        "sizes_are_cli_estimates": True}
+              REPORT["docker_image_usage_detail"] = output
+              for line in command(docker + ["system", "df", "-v"], stage="image_usage_detail").splitlines():
+                  if line.startswith("REPOSITORY"):
+                      header = re.split(r"\s{2,}", line.strip())
+                      require(all(key in header for key in ("IMAGE ID", "SIZE", "SHARED SIZE", "UNIQUE SIZE", "CONTAINERS")))
+                      continue
+                  if header is None:
+                      continue
+                  if not line.strip():
+                      break
+                  values = re.split(r"\s{2,}", line.strip())
+                  require(len(values) == len(header) and len(rows) < LIMITS["docker_objects"])
+                  fields = dict(zip(header, values))
+                  require(re.fullmatch(r"[0-9a-f]{12,64}", fields["IMAGE ID"]) and fields["CONTAINERS"].isdigit())
+                  sizes = {key.lower().replace(" ", "_"): fields[key] for key in ("SIZE", "SHARED SIZE", "UNIQUE SIZE")}
+                  require(all(re.fullmatch(r"[0-9]+(?:\.[0-9]+)?(?:[kMGTPE]?B)", value) for value in sizes.values()))
+                  append(rows, {"image_id_prefix": fields["IMAGE ID"], "containers": int(fields["CONTAINERS"]), **sizes})
+              require(header is not None)
+              output["complete"] = True
+              return output
+
+          def docker_inventory():
+              errors_before = len(REPORT["errors"])
+              output = {"complete": False, "stage": "context_show", "stopped": [], "images": [], "container_logs": [],
+                        "container_inventory_complete": False, "image_inventory_complete": False,
+                        "image_metadata_complete": False,
+                        "unrecognized_names_and_labels_hashed": True,
+                        "reclaimable_is_not_cleanup_authorization": True}
+              REPORT["docker"] = output
+              context = command(["docker", "context", "show"], stage="context_show")
+              require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,127}", context))
+              endpoint = json.loads(command(["docker", "context", "inspect", context,
+                                              "--format", "{{json .Endpoints.docker.Host}}"], stage="context_inspect"))
+              sockets = {"unix:///var/run/docker.sock", "unix:///run/docker.sock"}
+              require(endpoint in sockets)
+              require(not os.environ.get("DOCKER_HOST") or os.environ.get("DOCKER_CONTEXT")
+                      or os.environ["DOCKER_HOST"] in sockets)
+              docker = ["docker", "--context", context]
+              daemon = json.loads(command(docker + ["info", "--format",
+                                  '{"id":{{json .ID}},"root":{{json .DockerRootDir}}}'], stage="daemon_info"))
+              require(command(["docker", "info", "--format", "{{.ID}}"], stage="default_daemon_info") == daemon["id"])
+              REPORT["filesystem_docker"] = filesystem(daemon["root"])
+              usage = [json.loads(line) for line in command(docker + ["system", "df", "--format",
+                                                                        "{{json .}}"], stage="system_df").splitlines()]
+              usage = [{key: item.get(key) for key in ("Type", "TotalCount", "Active", "Size", "Reclaimable")}
+                       for item in usage]
+              output["system_df"] = usage
+              capture("docker_image_usage_detail", lambda: image_usage_detail(docker))
+              ids = command(docker + ["ps", "-aq", "--no-trunc"], stage="container_list").split()
+              require(len(ids) <= LIMITS["docker_objects"]
+                      and all(re.fullmatch(r"[0-9a-f]{64}", item) for item in ids))
+              form = ('{"id":{{json .Id}},"name":{{json .Name}},"image_id":{{json .Image}},'
+                      '"status":{{json .State.Status}},"running":{{json .State.Running}},'
+                      '"log_path":{{json .LogPath}},"log_driver":{{json .HostConfig.LogConfig.Type}},'
+                      '"project":{{json (index .Config.Labels "com.docker.compose.project")}},'
+                      '"service":{{json (index .Config.Labels "com.docker.compose.service")}}}')
+              containers = []
+              for start in range(0, len(ids), 100):
+                  containers.extend(json.loads(line) for line in command(docker + [
+                      "container", "inspect", *ids[start:start + 100], "--format", form], stage="container_inspect").splitlines())
+              require({item["id"] for item in containers} == set(ids))
+              output.update(containers_total=len(containers), running_count=sum(bool(item["running"]) for item in containers),
+                            container_inventory_complete=True)
+              stopped, references, logs = output["stopped"], {}, output["container_logs"]
+              output["stage"] = "container_log_metadata"
+              for item in containers:
+                  require(re.fullmatch(r"sha256:[0-9a-f]{64}", item["image_id"]))
+                  references.setdefault(item["image_id"], {"running": 0, "stopped": 0})
+                  references[item["image_id"]]["running" if item["running"] else "stopped"] += 1
+                  try:
+                      append(logs, container_logs(item, daemon["root"]))
+                  except Exception as exc:
+                      error("container_log_metadata", exc)
+                  if item["running"]:
+                      continue
+                  require(item["status"] in {"created", "restarting", "paused", "exited", "dead", "removing"})
+                  row = {key: item[key] for key in ("id", "image_id", "status")}
+                  row.update({"name": technical_name(item["name"]), "name_sha256": digest(item["name"]),
+                              "compose_project_sha256": digest(str(item["project"] or "")),
+                              "compose_service": technical_name(item["service"]),
+                              "compose_service_sha256": digest(str(item["service"] or ""))})
+                  project = str(item["project"] or "")
+                  row["compose_project"] = project if re.fullmatch(r"iusentra(?:[-_](?:prod|production|hetzner|local))?", project) else None
+                  append(stopped, row)
+              image_ids = sorted(set(command(docker + ["image", "ls", "-aq", "--no-trunc"], stage="image_list").split()))
+              require(len(image_ids) <= LIMITS["docker_objects"]
+                      and all(re.fullmatch(r"sha256:[0-9a-f]{64}", item) for item in image_ids))
+              images = output["images"]
+              output["stage"] = "rollback_metadata"
+              rollback = rollback_metadata()
+              output["rollback"] = rollback
+              repo_head = command(["git", "-C", "/opt/iusentra/repo", "rev-parse", "HEAD"], stage="repository_head")
+              require(re.fullmatch(r"[0-9a-f]{40}", repo_head))
+              output["repository_head"] = repo_head
+              for start in range(0, len(image_ids), 100):
+                  for line in command(docker + ["image", "inspect", *image_ids[start:start + 100],
+                          "--format", '{"id":{{json .Id}},"tags":{{json .RepoTags}},"bytes":{{json .Size}}}'],
+                          stage="image_inspect").splitlines():
+                      item = json.loads(line)
+                      tags = item.pop("tags") or []
+                      item.update(complete=False, labels_available=False, oci_title_iusentra=None,
+                                  oci_revision=None, oci_version=None)
+                      item["iusentra_tags"] = [tag for tag in tags if re.fullmatch(
+                          r"iusentra-(?:app|scheduler-worker|ocr-worker|frontend|presidi-frontend|frontend-audit):[A-Za-z0-9_.-]+", tag)]
+                      item["other_tag_sha256"] = [digest(tag) for tag in tags if tag not in item["iusentra_tags"]]
+                      item["container_references"] = references.get(item["id"], {"running": 0, "stopped": 0})
+                      item["protected_by_container_reference"] = any(item["container_references"].values())
+                      item["protected_by_rollback_reference"] = bool(set(tags) & set(rollback["references"]))
+                      item["matches_repository_head_tag"] = any(tag.rsplit(":", 1)[-1] == repo_head for tag in item["iusentra_tags"])
+                      append(images, item)
+              require(len(images) == len(image_ids) and {item["id"] for item in images} == set(image_ids))
+              output["image_inventory_complete"] = True
+              # The proven base inventory is retained even if one optional OCI lookup fails.
+              label_format = ('{"id":{{json .Id}},'
+                  '"revision":{{with index . "Config"}}{{with index . "Labels"}}{{json (index . "org.opencontainers.image.revision")}}{{else}}null{{end}}{{else}}null{{end}},'
+                  '"version":{{with index . "Config"}}{{with index . "Labels"}}{{json (index . "org.opencontainers.image.version")}}{{else}}null{{end}}{{else}}null{{end}},'
+                  '"title":{{with index . "Config"}}{{with index . "Labels"}}{{json (index . "org.opencontainers.image.title")}}{{else}}null{{end}}{{else}}null{{end}}}')
+              for item in images:
+                  try:
+                      labels = json.loads(command(docker + ["image", "inspect", item["id"], "--format", label_format],
+                                                  stage="image_label_metadata"))
+                      require(isinstance(labels, dict) and labels.get("id") == item["id"])
+                      revision, version, title = labels["revision"], labels["version"], labels["title"]
+                      item.update(complete=True, labels_available=True, oci_title_iusentra=title == "IUSENTRA",
+                          oci_revision=revision if re.fullmatch(r"[0-9a-f]{40}", str(revision or "")) else None,
+                          oci_version=version if re.fullmatch(r"[0-9]+(?:\.[0-9]+){1,3}", str(version or "")) else None)
+                  except Exception as exc:
+                      item["label_error"] = {"stage": "image_label_metadata", "kind": type(exc).__name__}
+                      if isinstance(exc, subprocess.CalledProcessError):
+                          item["label_error"].update(exit_code=exc.returncode, error_code=command_error_code(exc.stderr))
+                      error("image_label_metadata", exc)
+              output["image_metadata_complete"] = all(item["labels_available"] for item in images)
+              output["complete"] = len(REPORT["errors"]) == errors_before
+              output["stage"] = "complete" if output["complete"] else "incomplete"
+              return output
+
+          def source_metadata(source):
+              require(isinstance(source, str) and len(source) <= 4096)
+              normalized = source.replace("/opt/iusentra/data/", "/data/", 1)
+              parts = normalized.split("/")
+              tenant = parts[parts.index("tenants") + 1] if "tenants" in parts and parts.index("tenants") + 1 < len(parts) else None
+              return {"source_path_sha256": digest(source), "database_group_sha256": digest(normalized),
+                      "tenant_group_sha256": digest("tenant:" + tenant) if tenant else None}
+
+          def integers(value, names):
+              return {key: value[key] for key in names
+                      if isinstance(value.get(key), int) and not isinstance(value[key], bool) and value[key] >= 0}
+
+          def category(role, parts):
+              first = parts[0] if parts else ""
+              known = first if role == "migration" and first in CATEGORIES else None
+              if role == "structured":
+                  known = "structured" if first.startswith("iusentra-structured-") else (
+                      "structured-staging" if first.startswith(".iusentra-structured-") else "other-backup")
+              return {"category": known or "unclassified", "category_id": digest(role + ":" + first)}
+
+          def object_type(name):
+              lower = name.lower()
+              for suffix, kind in ((".pending.db", "sqlite-pending"), (".db", "sqlite"),
+                                   (".sqlite", "sqlite"), (".sqlite3", "sqlite"), (".dump", "postgres-dump"),
+                                   (".tar.zst", "archive"), (".tar.gz", "archive"), (".tgz", "archive"),
+                                   (".json", "json"), (".sha256", "checksum")):
+                  if lower.endswith(suffix):
+                      return kind
+              return "other"
+
+          def versions(parts):
+              return {"version_labels": [part for part in parts if re.fullmatch(
+                  r"(?:letture-controller-[0-9]+|core-letture-prove-[0-9-]+-v[0-9]+)", part)],
+                  "plan_hash_prefixes": [part.rsplit("-", 1)[1] for part in parts
+                                        if re.fullmatch(r".+-[0-9a-f]{16}", part)]}
+
+          def manifest(fd, name, role, parts, output):
+              # Gli indici storici conservati negli objects sono prove, non nuovi indici da espandere.
+              structured_root = (role == "structured" and parts and
+                  parts[0].startswith(("iusentra-structured-", ".iusentra-structured-")))
+              known = (role == "migration" and parts and parts[0] in CATEGORIES) or (
+                  structured_root and ((len(parts) == 1 and name == "manifest.json") or
+                  (len(parts) == 2 and parts[1] == "supplemental-technical" and name == "preservation-index.json")))
+              if not known or name not in {"manifest.json", "preservation-index.json"}:
+                  return False
+              opened = os.open(name, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK, dir_fd=fd)
+              try:
+                  before = os.fstat(opened)
+                  require(stat.S_ISREG(before.st_mode))
+                  if before.st_size > LIMITS["manifest_bytes_each"]:
+                      output["oversize_manifests"] += 1
+                      return False
+                  if COUNTS["manifest_bytes"] + before.st_size > LIMITS["manifest_bytes_total"]:
+                      raise BudgetExceeded()
+                  with os.fdopen(os.dup(opened), "rb") as handle:
+                      payload = handle.read(LIMITS["manifest_bytes_each"] + 1)
+                  COUNTS["manifest_bytes"] += len(payload)
+                  after = os.fstat(opened)
+                  require(len(payload) == before.st_size and
+                          (before.st_dev, before.st_ino, before.st_size, before.st_mtime_ns) ==
+                          (after.st_dev, after.st_ino, after.st_size, after.st_mtime_ns))
+              finally:
+                  os.close(opened)
+              value = json.loads(payload)
+              require(isinstance(value, dict))
+              base = {"snapshot_id": digest(role + ":" + "/".join(parts)),
+                      "manifest_sha256": hashlib.sha256(payload).hexdigest(),
+                      "manifest_mtime": timestamp(before.st_mtime), **category(role, parts), **versions(parts)}
+              if isinstance(value.get("source"), str) and isinstance(value.get("postgres"), bool) and isinstance(value.get("backup"), dict):
+                  backup = value["backup"]
+                  require(re.fullmatch(r"[0-9a-f]{64}", str(backup.get("sha256", ""))))
+                  append(output["manifests"], {**base, "kind": "migration-backup", **source_metadata(value["source"]),
+                         "postgres": value["postgres"], "recorded_sha256": backup["sha256"],
+                         **integers(backup, ("source_bytes", "backup_bytes"))})
+                  return True
+              if value.get("schema_version") == 1 and value.get("scope") == "tenant_studio_databases" and value.get("source_of_truth") == "sqlite":
+                  entries = value.get("entries")
+                  require(isinstance(entries, list) and len(entries) <= LIMITS["manifest_rows"])
+                  row = {**base, "kind": "structured-backup", "schema_version": 1,
+                         **integers(value, ("database_count", "source_bytes", "backup_bytes", "retention_count")),
+                         "entries": []}
+                  for key in ("created_at", "started_at", "completed_at"):
+                      if isinstance(value.get(key), str):
+                          row[key] = datetime.fromisoformat(value[key].replace("Z", "+00:00")).isoformat()
+                  for item in entries:
+                      require(isinstance(item, dict) and re.fullmatch(r"[0-9a-f]{64}", str(item.get("sha256", ""))))
+                      append(row["entries"], {**source_metadata(item["source"]), "recorded_sha256": item["sha256"],
+                             **integers(item, ("source_bytes", "backup_bytes"))})
+                  supplemental = value.get("supplemental_technical")
+                  if isinstance(supplemental, dict):
+                      row["supplemental_technical"] = integers(supplemental, ("files", "bytes"))
+                      if re.fullmatch(r"[0-9a-f]{64}", str(supplemental.get("index_sha256", ""))):
+                          row["supplemental_technical"]["recorded_index_sha256"] = supplemental["index_sha256"]
+                  append(output["manifests"], row)
+                  return True
+              if name == "preservation-index.json" and "supplemental-technical" in parts and value.get("schema_version") == 1:
+                  rows = value.get("files")
+                  require(isinstance(rows, list) and len(rows) <= LIMITS["manifest_rows"])
+                  for item in rows:
+                      require(isinstance(item, dict) and re.fullmatch(r"[0-9a-f]{64}", str(item.get("sha256", ""))))
+                      append(output["technical_provenance"], {
+                          "manifest_sha256": base["manifest_sha256"], "snapshot_id": base["snapshot_id"],
+                          "recorded_sha256": item["sha256"], **integers(item, ("bytes",)),
+                          "source_path_sha256": digest(str(item.get("source", ""))),
+                          "stored_path_sha256": digest(str(item.get("stored", "")))})
+                  return True
+              output["unrecognized_manifests"] += 1
+              return False
+
+          def backup_inventory(role, path):
+              output = {"root": path, "complete": False, "categories": [], "snapshots": [],
+                        "backup_files": [], "manifests": [], "technical_objects": [], "technical_provenance": [],
+                        "symlinks_skipped": 0, "special_files_skipped": 0, "other_devices_skipped": 0,
+                        "oversize_manifests": 0, "unrecognized_manifests": 0, "hardlinked_files": 0}
+              REPORT["backups_" + role] = output
+              fd = open_directory(path)
+              device = os.fstat(fd).st_dev
+              def scan(current, parts):
+                  budget()
+                  if len(parts) > LIMITS["depth"]:
+                      raise BudgetExceeded()
+                  totals = {"files": 0, "logical_bytes": 0, "allocated_bytes_sum": 0}
+                  has_manifest, has_database = False, False
+                  with os.scandir(current) as iterator:
+                      for entry in iterator:
+                          budget()
+                          COUNTS["entries"] += 1
+                          if COUNTS["entries"] > LIMITS["entries"]:
+                              raise BudgetExceeded()
+                          info = entry.stat(follow_symlinks=False)
+                          if stat.S_ISLNK(info.st_mode):
+                              output["symlinks_skipped"] += 1
+                              continue
+                          if info.st_dev != device:
+                              output["other_devices_skipped"] += 1
+                              continue
+                          if stat.S_ISDIR(info.st_mode):
+                              child = os.open(entry.name, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW, dir_fd=current)
+                              try:
+                                  require((os.fstat(child).st_dev, os.fstat(child).st_ino) == (info.st_dev, info.st_ino))
+                                  nested = scan(child, parts + [entry.name])
+                              finally:
+                                  os.close(child)
+                              for key in totals:
+                                  totals[key] += nested[key]
+                              continue
+                          if not stat.S_ISREG(info.st_mode):
+                              output["special_files_skipped"] += 1
+                              continue
+                          totals["files"] += 1
+                          totals["logical_bytes"] += info.st_size
+                          totals["allocated_bytes_sum"] += info.st_blocks * 512
+                          output["hardlinked_files"] += int(info.st_nlink > 1)
+                          kind = object_type(entry.name)
+                          is_database = kind in {"sqlite", "sqlite-pending", "postgres-dump"}
+                          has_database = has_database or is_database
+                          row = {"file_id": digest(role + ":" + "/".join(parts + [entry.name])),
+                                 "snapshot_id": digest(role + ":" + "/".join(parts)), **category(role, parts), **versions(parts),
+                                 "type": kind, "suffix_cat": suffix_category(entry.name), "bytes": info.st_size, "allocated_bytes": info.st_blocks * 512,
+                                 "mtime": timestamp(info.st_mtime), "hardlinks": info.st_nlink}
+                          if "supplemental-technical" in parts:
+                              row["content_address_sha256"] = next((part for part in reversed(parts) if re.fullmatch(r"[0-9a-f]{64}", part)), None)
+                              row["content_address_verified"] = False
+                              append(output["technical_objects"], row)
+                          elif role == "structured" or is_database or kind == "archive":
+                              append(output["backup_files"], row)
+                          if entry.name in {"manifest.json", "preservation-index.json"}:
+                              try:
+                                  has_manifest = manifest(current, entry.name, role, parts, output) or has_manifest
+                              except BudgetExceeded:
+                                  raise
+                              except Exception as exc:
+                                  error("backup_manifest_" + role, exc)
+                  if parts and (has_manifest or has_database or len(parts) == 1):
+                      info = os.fstat(current)
+                      row = {"snapshot_id": digest(role + ":" + "/".join(parts)),
+                             "parent_id": digest(role + ":" + "/".join(parts[:-1])), **category(role, parts), **versions(parts),
+                             "depth": len(parts), "mtime": timestamp(info.st_mtime),
+                             "device": info.st_dev, "inode": info.st_ino, **totals,
+                             "recognized_manifest_present": has_manifest, "database_file_present": has_database,
+                             "totals_include_descendants": True}
+                      append(output["snapshots"], row)
+                      if len(parts) == 1:
+                          append(output["categories"], {**category(role, parts), **totals})
+                  return totals
+              try:
+                  output["totals"] = scan(fd, [])
+                  origins = {}
+                  for row in output["technical_provenance"]:
+                      origins.setdefault(row["recorded_sha256"], set()).add(row["source_path_sha256"])
+                  for row in output["technical_objects"]:
+                      known = sorted(origins.get(row["content_address_sha256"], set()))
+                      row["recorded_source_path_sha256"] = known[:16]
+                      row["recorded_sources_omitted"] = max(0, len(known) - 16)
+                      row["provenance_match_basis"] = "recorded_index_to_object_name_only"
+                  output["complete"] = not (output["symlinks_skipped"] or output["other_devices_skipped"])
+              finally:
+                  os.close(fd)
+              return output
+
+          try:
+              capture("filesystem_root", lambda: filesystem("/"))
+              capture("filesystem_types", filesystem_types)
+              capture("block_device_inventory", block_device_inventory)
+              capture("ext4_block_inventory", ext4_block_inventory)
+              capture("docker", docker_inventory)
+              for role, path in ROOTS.items():
+                  capture("backups_" + role, lambda role=role, path=path: backup_inventory(role, path))
+              capture("selected_technical_trees", selected_technical_trees)
+              capture("intelligence_usage", lambda: directory_usage(technical=True))
+              capture("directory_usage", directory_usage)
+          except Exception as exc:
+              error("observation_budget", exc)
+          finally:
+              signal.alarm(0)
+              REPORT["counters"] = COUNTS
+              REPORT["elapsed_seconds"] = round(time.monotonic() - START, 3)
+              REPORT["finished_at"] = datetime.now(timezone.utc).isoformat()
+              print(json.dumps(REPORT, ensure_ascii=False, indent=2))
+          PY
+          CAPACITY_SSH_STATUS="$ssh_status" python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          path = Path("artifacts/capacity-readonly/server-capacity.json")
+          try:
+              report = json.loads(path.read_text())
+          except (OSError, ValueError):
+              report = {"ok": False, "error": "remote_receipt_unavailable"}
+          report["workflow"] = {"sha": os.environ["GITHUB_SHA"], "run_id": os.environ["GITHUB_RUN_ID"],
+              "attempt": os.environ["GITHUB_RUN_ATTEMPT"], "ssh_exit_code": int(os.environ["CAPACITY_SSH_STATUS"])}
+          path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
+          headers = report.get("technical_file_headers") or {}
+          summary = {"workflow": report["workflow"], "report_ok": report.get("ok"),
+                     "header_observation_complete": headers.get("complete"),
+                     "bytes_read": headers.get("bytes_read"), "integrity_verified": False,
+                     "classification_basis": "header_only_not_full_file",
+                     "files": [{key: row.get(key) for key in ("path_sha256", "signature",
+                                "signature_bytes_read", "known_embedded_extensions", "first_tar_technical_root",
+                                "metadata_unchanged", "complete", "error_kind")}
+                               for row in headers.get("files", [])]}
+          print("TECHNICAL_HEADER_DIAGNOSIS " + json.dumps(summary, ensure_ascii=True, sort_keys=True))
+          print("Ricevuta diagnostica acquisita:", bool(report.get("ok")))
+          raise SystemExit(0 if report.get("ok") and report["workflow"]["ssh_exit_code"] == 0 else 1)
+          PY
+      - name: Conserva ricevuta tecnica senza dati degli studi
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: hetzner-capacity-readonly-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifacts/capacity-readonly/server-capacity.json
+          if-no-files-found: error
+          retention-days: 7
+

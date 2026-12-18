@@ -294,8 +294,11 @@ class Agenda:
                     f"Sovrapposizione con appuntamento/i esistente/i: {titoli}"
                 )
 
+        identifier = str(kwargs.pop("id", "") or uuid.uuid4().hex[:8].upper())
+        if identifier in self._appuntamenti:
+            raise ValueError("Identificativo appuntamento già presente.")
         app = Appuntamento(
-            id=uuid.uuid4().hex[:8].upper(),
+            id=identifier,
             titolo=titolo,
             tipo=tipo,
             data_ora=data_ora,

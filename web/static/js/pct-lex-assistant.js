@@ -3395,6 +3395,17 @@
       return;
     }
 
+    if (typeof window.lexSuggerimentoLocale === 'function') {
+      var suggestion = window.lexSuggerimentoLocale(text);
+      if (suggestion) {
+        input.value = suggestion;
+        autoResize();
+        setStatus('Verifica la domanda proposta e premi invio per confermare.');
+        input.focus();
+        return;
+      }
+    }
+
     input.value = '';
     autoResize();
     if (voiceHelper()) {
@@ -4013,6 +4024,27 @@
     return null;
   }
 
+  function agendaCaseContext(detail) {
+    detail = Object.assign({}, detail || {});
+    if (detail.caseId || window.location.pathname !== '/agenda') {
+      return detail;
+    }
+    var link = document.querySelector(
+      '.iu-ag-focus a[href^="/fascicoli/"], .iu-ruolo-scheda__piede a[href^="/fascicoli/"]'
+    );
+    var match = link && String(link.getAttribute('href') || '').match(/^\/fascicoli\/([^/?#]+)/);
+    var caseId = match && match[1] ? match[1] : '';
+    if (!caseId) {
+      return detail;
+    }
+    detail.context = 'fascicolo';
+    detail.contextType = 'fascicolo';
+    detail.caseId = caseId;
+    detail.linkedCaseId = detail.linkedCaseId || caseId;
+    detail.pagePath = window.location.pathname;
+    return detail;
+  }
+
   function contextDetailFromLegacyLink(trigger, href) {
     var detail = Object.assign({}, readExternalLexContext() || {});
     var dataset = trigger.dataset || {};
@@ -4066,7 +4098,7 @@
         detail.pagePath = window.location.pathname || detail.pagePath || '/';
       }
     }
-    return detail;
+    return agendaCaseContext(detail);
   }
 
   function openFloatingLexFromLegacyLink(event) {
@@ -4108,7 +4140,9 @@
       applyLexPageContext(event && event.detail ? event.detail : {}, { open: false });
     });
     window.addEventListener('iusentra:open-floating-lex', function (event) {
-      applyLexPageContext(event && event.detail ? event.detail : readExternalLexContext() || {}, { open: true });
+      applyLexPageContext(agendaCaseContext(
+        event && event.detail ? event.detail : readExternalLexContext() || {}
+      ), { open: true });
     });
     window.addEventListener('iusentra:lex-voice-status', updateVoiceUi);
     document.addEventListener('click', openFloatingLexFromLegacyLink);
@@ -4343,6 +4377,7 @@
   }
 
   var avviato = false;
+  var osservatoreWidget = null;
 
   function init() {
     // Una sola volta: il widget React (LexWidget) può arrivare dopo il DOMContentLoaded.
@@ -4411,6 +4446,29 @@
     }
   }
 
+  function initQuandoWidgetDisponibile() {
+    init();
+    if (avviato && osservatoreWidget) {
+      osservatoreWidget.disconnect();
+      osservatoreWidget = null;
+      return;
+    }
+    if (avviato || osservatoreWidget || typeof MutationObserver === 'undefined') {
+      return;
+    }
+    // Nelle pagine React il componente può essere montato dopo il caricamento del
+    // controllore. L'osservatore rende l'avvio indipendente dall'ordine fra script,
+    // import dinamico ed effetto React; viene rimosso appena il widget è pronto.
+    osservatoreWidget = new MutationObserver(function () {
+      init();
+      if (avviato && osservatoreWidget) {
+        osservatoreWidget.disconnect();
+        osservatoreWidget = null;
+      }
+    });
+    osservatoreWidget.observe(document.documentElement, { childList: true, subtree: true });
+  }
+
   if (window.__IUSENTRA_LEX_TEST_HOOKS__) {
     window.IusentraLexAssistantTestHooks = {
       renderMarkdown: renderMarkdown,
@@ -4427,6 +4485,7 @@
       normalizeLexActiveContext: normalizeLexActiveContext,
       currentActiveContextPayload: currentActiveContextPayload,
       resolveConversationFocus: resolveConversationFocus,
+      agendaCaseContext: agendaCaseContext,
       setFreeWebEnabled: setFreeWebEnabled,
       sendLocalForTest: sendLocal,
       renderThinkingForTest: function () {
@@ -4475,8 +4534,9 @@
     toggleFullscreen: toggleFullscreen,
   };
 
-  document.addEventListener('DOMContentLoaded', init);
+  document.addEventListener('DOMContentLoaded', initQuandoWidgetDisponibile);
   // Widget montato da React (pagine dello studio): avvio anche dopo il caricamento del documento.
-  window.addEventListener('iusentra:lex-widget-montato', init);
-  if (document.readyState !== 'loading') init();
+  window.addEventListener('iusentra:lex-widget-montato', initQuandoWidgetDisponibile);
+  if (document.readyState !== 'loading') initQuandoWidgetDisponibile();
 })();
+

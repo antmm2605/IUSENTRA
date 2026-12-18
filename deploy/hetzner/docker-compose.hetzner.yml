@@ -236,6 +236,8 @@ services:
     # tini come processo 1: raccoglie i sottoprocessi orfani al posto di gunicorn.
     init: true
     container_name: iusentra-app
+    # Opt-in, web only. The image's normal entrypoint remains the default.
+    user: "${IUSENTRA_WEB_UID_GID:-0:0}"
     image: ${IUSENTRA_APP_IMAGE:-iusentra-app}
     build:
       context: ../..
@@ -246,6 +248,14 @@ services:
       - ${IUSENTRA_ENV_FILE:-/opt/iusentra/.env.hetzner}
     environment:
       <<: *iusentra-env
+      # These opt-ins apply to this web service only, never the shared worker environment.
+      # The web reader may use a sealed SQL/vector generation; updaters keep the shared source.
+      PCT_NORMATTIVA_DB: "${IUSENTRA_WEB_NORMATTIVA_DB:-${PCT_NORMATTIVA_DB:-/data/normativa/normattiva.sqlite}}"
+      LEX_NORMATTIVA_VETTORI_DIR: "${IUSENTRA_WEB_NORMATTIVA_VETTORI_DIR:-${LEX_NORMATTIVA_VETTORI_DIR:-}}"
+      IUSENTRA_LEX_GENERAL_SERVER_AUDIO: "${IUSENTRA_WEB_LEX_GENERAL_SERVER_AUDIO:-1}"
+      IUSENTRA_LEX_PRIVATE_DEMO: "${IUSENTRA_WEB_LEX_PRIVATE_DEMO:-0}"
+      IUSENTRA_LEX_PRIVATE_DEMO_TRANSPORT: "${IUSENTRA_WEB_LEX_PRIVATE_DEMO_TRANSPORT:-portainer-bind}"
+      IUSENTRA_LEX_PRIVATE_DEMO_DEFERRED: "${IUSENTRA_WEB_LEX_PRIVATE_DEMO_DEFERRED:-0}"
     volumes:
       - ${IUSENTRA_DATA_DIR:-/opt/iusentra/data}:/data
       - ${IUSENTRA_PUBLIC_FONTI_DIR:-/opt/iusentra/data/normativa}:/opt/iusentra-fonti-24540:ro

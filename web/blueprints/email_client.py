@@ -17,6 +17,7 @@ Routes:
 from __future__ import annotations
 
 import os
+import re
 from io import BytesIO
 from functools import wraps
 from pathlib import Path
@@ -267,6 +268,13 @@ def dettaglio(id_email: str):
     return render_react_shell_response(f"email/messaggio/{id_email}")
 
 
+def _nome_allegato_http(nome: str) -> str:
+    """Normalizza le pieghe MIME solo per il nome presentato al browser."""
+    nome = str(nome or "").replace("\\", "/").rsplit("/", 1)[-1]
+    nome = re.sub(r"[ \t]*[\x00-\x1f\x7f]+[ \t]*", " ", nome).strip()
+    return nome if nome not in {"", ".", ".."} else "allegato"
+
+
 @email_client.route("/messaggio/<id_email>/allegato/<int:indice_allegato>")
 @_login_required
 def allegato(id_email: str, indice_allegato: int):
@@ -296,6 +304,7 @@ def allegato(id_email: str, indice_allegato: int):
     contenuto_archivio = contenuto_allegato_con_impronta(percorso, contenuto_archivio, impronta)
     info = (em.allegati or [])[indice_allegato]
     nome_download = info.get("nome") or info.get("nome_file") or (percorso.name if percorso else "allegato")
+    nome_download = _nome_allegato_http(nome_download)
     download_requested = request.args.get("download") == "1"
     mime_salvato = str(info.get("mime") or "").strip()
     mimetype = attachment_mimetype(nome_download, mime_salvato)
@@ -318,7 +327,7 @@ def allegato(id_email: str, indice_allegato: int):
         pdf_reader_response = _serve_attachment_pdf_reader(
             preview_data=preview.data,
             preview_mimetype=preview.mimetype,
-            preview_name=preview.download_name or nome_download,
+            preview_name=_nome_allegato_http(preview.download_name or nome_download),
             download_url=scarica_url,
             id_email=id_email,
             indice_allegato=indice_allegato,
@@ -329,7 +338,7 @@ def allegato(id_email: str, indice_allegato: int):
             BytesIO(preview.data),
             mimetype=preview.mimetype,
             as_attachment=False,
-            download_name=preview.download_name,
+            download_name=_nome_allegato_http(preview.download_name or nome_download),
             conditional=False,
         )
     if contenuto_archivio is not None:

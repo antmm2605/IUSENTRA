@@ -1,86 +1,77 @@
-"""Riconcilia gli originali PEC importati durante la lettura in sfondo."""
+"""Proietta nell'archivio i riscontri PEC già verificati dal motore incrementale."""
 
 from __future__ import annotations
 
-import hashlib
-import logging
-import subprocess
-from xml.etree.ElementTree import ParseError
-
-from defusedxml.common import DefusedXmlException
-
-from pct.pec_ricevute_archivio import (
-    riscontra_invio_storico,
-    riscontri_da_ricevute_storiche,
-    tipo_eml_storico,
-    verifica_ricevuta_storica,
-)
 from pct.registro_letture.fatti_repository import Fatto
 
 _CAMPO = "riscontro_notifica_pec_storica"
-logger = logging.getLogger(__name__)
 
 
 def registra_riscontri_notifiche(fascicolo, registro, tenant: str) -> int:
-    from web.services.archivio_letture_runtime import _bytes_documento, _formato_documento
+    from pct.registro_letture.controller_modello import FonteSuperata
+    from pct.registro_letture.pubblicazione import identita
+    from web.services.archivio_letture_runtime import _formato_documento
+    from web.services.notifiche_pec_storiche_fatti import verifica_inventario
+    from web.services.notifiche_pec_storiche_fonti import spedizioni_fascicolo_salvate
+    from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
 
     fascicolo_id = str(fascicolo.id)
     documenti = {str(d.id): d for d in fascicolo.documenti if _formato_documento(d) == ".eml"}
     if not documenti:
         return 0
-    invii, ricevute, impronte = {}, [], {}
-    impronte_ricevute, impronte_invii = set(), set()
-    for oid, documento in sorted(documenti.items()):
-        raw = _bytes_documento(fascicolo_id, documento)
-        try:
-            tipo = tipo_eml_storico(raw)
-            if not tipo:
-                continue
-            impronta = hashlib.sha256(raw).hexdigest()
-            if tipo == "ricevuta":
-                # Una copia dello stesso EML non rende ambigua la consegna.
-                if impronta in impronte_ricevute:
-                    continue
-                ricevute.append((oid, verifica_ricevuta_storica(raw)))
-                impronte_ricevute.add(impronta)
-            elif tipo == "invio":
-                if impronta in impronte_invii:
-                    continue
-                invii[oid] = raw
-                impronte_invii.add(impronta)
-        except (ValueError, ParseError, DefusedXmlException, OSError, subprocess.TimeoutExpired) as exc:
-            logger.debug("Riscontro ricevuta storica indisponibile (%s)", type(exc).__name__)
+    if tenant != tenant_corrente() or identita(registro) != identita(registro_corrente(sola_lettura=True)):
+        raise FonteSuperata("Studio del riscontro PEC discordante con il registro corrente")
+    oggetti = registro.oggetti(tenant, fascicolo_id)
+    correnti = {o.oggetto_id: o for o in oggetti if o.presente and o.tipo == "documento"}
+    riscontri = {}
+    for spedizione in spedizioni_fascicolo_salvate(fascicolo):
+        if not (spedizione.get("corrente") and spedizione.get("provata")
+                and spedizione.get("verifica_crittografica") and spedizione.get("fascicolo_id") == fascicolo_id):
             continue
-        impronte[oid] = impronta
+        invio, rac = spedizione.get("invio") or {}, spedizione.get("accettazione") or {}
+        consegne = spedizione.get("consegne") or []
+        oid = invio.get("riferimento") if invio.get("riferimento") in documenti else rac.get("riferimento")
+        fonti_eml = [rac, *consegne, *([invio] if oid == invio.get("riferimento") else [])]
+        if oid not in documenti or not consegne or not all(
+            voce.get("riferimento") in documenti and voce.get("riferimento") in correnti
+            and voce.get("sha256") == correnti[voce["riferimento"]].sha256
+            for voce in fonti_eml
+        ):
+            continue
+        prova = {
+            "accettazione_id": rac["riferimento"], "accettazione_data": rac["data"],
+            "consegne": [{"documento_id": r["riferimento"], "data": r["data"]} for r in consegne],
+            "impronte_allegati": sorted({a["sha256"] for a in spedizione["atti"]}
+                                         | {spedizione["relata"]["sha256"]}),
+            "impronte_eml": {r["riferimento"]: r["sha256"] for r in fonti_eml},
+            "fonte": "notifiche_pec_gestore_sql",
+        }
+        if oid != invio.get("riferimento"):
+            prova["originale_nella_ricevuta"] = True
+        riscontri[oid] = prova
 
     scritti = 0
-    precedenti = {f.oggetto_id: f for f in registro.fatti(tenant, fascicolo_id, campo=_CAMPO, verifiche=None)}
-    riscontri, accettazioni = {}, set()
-    for oid, raw in invii.items():
-        prova = riscontra_invio_storico(raw, ricevute)
-        if prova and prova["accettazione_id"] not in accettazioni:
-            riscontri[oid] = prova
-            accettazioni.add(prova["accettazione_id"])
-    riscontri.update({oid: prova for oid, prova in riscontri_da_ricevute_storiche(ricevute).items() if oid not in accettazioni})
-    for oid in (precedenti.keys() | riscontri.keys()) & documenti.keys():
-        oggetto = registro.oggetto(tenant, fascicolo_id, "documento", oid)
-        if oggetto is None:
-            continue
-        prova = riscontri.get(oid)
-        fatti = []
-        if prova:
-            ids = [oid, prova["accettazione_id"], *(r["documento_id"] for r in prova["consegne"])]
-            prova["impronte_eml"] = {ref: impronte[ref] for ref in ids}
-            fatti.append(Fatto(
-                categoria="metadato_fascicolo", campo=_CAMPO, valore=impronte[oid],
-                etichetta="Riscontro documentale della notifica PEC",
-                origine="ricevute_pec_originali", verifica="plausibile", prove=[prova],
-            ))
-        precedente = precedenti.get(oid)
-        if precedente and fatti and precedente.sha256 == oggetto.impronta and precedente.prove == fatti[0].prove:
-            continue
-        if precedente is None and not fatti:
-            continue
-        esito = registro.registra_fatti(tenant, fascicolo_id, oggetto, "pec", fatti, versione="notifiche_storiche_v2")
-        scritti += esito["nuovi"] + esito["aggiornati"] + esito["rimossi"]
+    with registro.pubblicazione_evento() as conn:
+        verifica_inventario(registro, conn, tenant, fascicolo_id, oggetti)
+        precedenti = {f.oggetto_id: f for f in registro.fatti(tenant, fascicolo_id, campo=_CAMPO, verifiche=None)}
+        for oid in (precedenti.keys() | riscontri.keys()) & documenti.keys():
+            oggetto = correnti.get(oid)
+            if oggetto is None:
+                continue
+            prova = riscontri.get(oid)
+            fatti = []
+            if prova:
+                fatti.append(Fatto(
+                    categoria="metadato_fascicolo", campo=_CAMPO, valore=oggetto.impronta,
+                    etichetta="Riscontro documentale della notifica PEC",
+                    origine="ricevute_pec_originali", verifica="plausibile", prove=[prova],
+                ))
+            precedente = precedenti.get(oid)
+            if precedente and fatti and precedente.sha256 == oggetto.impronta and precedente.prove == fatti[0].prove:
+                continue
+            if precedente is None and not fatti:
+                continue
+            esito = registro.registra_fatti(tenant, fascicolo_id, oggetto, "pec", fatti,
+                                            versione="notifiche_storiche_v3_sql", campo=_CAMPO)
+            scritti += esito["nuovi"] + esito["aggiornati"] + esito["rimossi"]
     return scritti

@@ -7,6 +7,8 @@ truth frontend.
 
 from __future__ import annotations
 
+from web.services.agenda_note_sostitutive import agenda_readings
+
 
 import base64
 import mimetypes
@@ -1918,7 +1920,7 @@ def _euro(value: float) -> str:
 
 def _count_agenda_oggi() -> int:
     today = oggi_rome()
-    appuntamenti = _safe("agenda", lambda: gestore_panoramica(get_agenda).tutti(), [])
+    appuntamenti = _safe("agenda", lambda: agenda_readings(gestore_panoramica(get_agenda).tutti()), [])
     count = 0
     for item in appuntamenti:
         raw = getattr(item, "data_ora_dt", None) or getattr(item, "data_ora", "")
@@ -2147,7 +2149,7 @@ def _agenda_rows(limit: int = 6) -> list[dict[str, Any]]:
     """
     today = oggi_rome()
     until = today + timedelta(days=14)
-    appuntamenti = _safe("agenda", lambda: gestore_panoramica(get_agenda).tutti(), [])
+    appuntamenti = _safe("agenda", lambda: agenda_readings(gestore_panoramica(get_agenda).tutti()), [])
     datati: list[tuple[datetime, Any]] = []
     for item in appuntamenti:
         parsed = _parse_datetime(getattr(item, "data_ora", ""))
@@ -2882,26 +2884,9 @@ def workflow_agents_metrics():
 @api_v1_react.get("/global-search")
 @_richiedi_auth
 def global_search_react_bootstrap():
-    from web.blueprints.global_search import _service as global_search_service, _tenant_id as global_search_tenant_id
+    from web.services.global_search_bootstrap import risposta_bootstrap_ricerca
 
-    service = global_search_service()
-    try:
-        stats = service.stats({"tenant_id": global_search_tenant_id()})
-        return jsonify(
-            {
-                "ok": True,
-                "source": "repository_reali",
-                "generated_at": _iso_now(),
-                "stats": stats,
-                "actions": {
-                    "search": "/api/global-search",
-                    "stats": "/api/global-search/stats",
-                    "reindex": "/api/global-search/reindex",
-                },
-            }
-        )
-    finally:
-        service.repository.close()
+    return risposta_bootstrap_ricerca()
 
 
 @api_v1_react.get("/clienti")
@@ -4219,6 +4204,8 @@ def _slug_relata_template(value: str) -> str:
 
 
 def _augment_custom_relata_payload(payload: dict[str, Any]) -> dict[str, Any]:
+    from web.services.preparazione_udienza_documenti import nomi_notifica
+    payload = nomi_notifica(payload, _notifiche_fascicolo_id(payload), _notifiche_document_id)
     template_id = str(payload.get("template_id") or payload.get("modello_relata") or "").strip()
     if not template_id:
         return payload
@@ -4325,7 +4312,7 @@ def _notifiche_find_fascicolo_document(fascicolo: Any, document_id: str) -> Any 
     if not clean_id:
         return None
     for doc in getattr(fascicolo, "documenti", []) or []:
-        if _notifiche_text(getattr(doc, "id", "")) == clean_id:
+        if _notifiche_text(getattr(doc, "id", "")) == clean_id and not getattr(doc, "eliminato_il", None):
             return doc
     return None
 
@@ -4376,7 +4363,9 @@ def _notifiche_read_fascicolo_attachment(
             f"File documento non trovato nel fascicolo: {document_id}.",
             blockers=[f"File documento non trovato nel fascicolo: {document_id}."],
         ) from exc
-    filename = _notifiche_document_display_name(doc, fallback=label or "allegato.bin")
+    from web.services.preparazione_udienza_documenti import nome_allegato, nomi_documenti
+    visible = nomi_documenti(fascicolo).get(document_id)
+    filename = _notifiche_safe_filename(nome_allegato(visible, doc) if visible else _notifiche_document_display_name(doc, fallback=label or "allegato.bin"))
     actual_sha256 = hashlib.sha256(content).hexdigest()
     mime_type = mimetypes.guess_type(filename)[0] or "application/octet-stream"
     attachment = {
@@ -4403,7 +4392,7 @@ def _notifiche_read_fascicolo_attachment(
         "content_sha256": actual_sha256,
         "outer_sha256": actual_sha256,
         "original_filename": filename,
-        "document_version": "1",
+        "document_version": "sha256:" + actual_sha256,
         "authoritative": True,
         "studio_telematico_archive_role": "relata_notifica" if role == "relata" else "originale_notificato",
         "studio_telematico_display_name": (
@@ -4874,6 +4863,8 @@ def _notifiche_create_presidio_from_confirmation(
         ReceiptKind,
     )
     from web.services.notifications_runtime import materialize_selected_advanced_notification_presidia_for_paths
+    from pct.pec_notification_presidio.local_send_contract import SnapshotError
+    from pct.pec_notification_presidio.local_send_evidence import observed_at
 
     paths = _notifiche_runtime_paths_for_presidio()
     tenant_notification_id, tenant_presidio_id = _notifiche_tenant_ids_for_presidio()
@@ -4891,9 +4882,16 @@ def _notifiche_create_presidio_from_confirmation(
                 "Destinatari non disponibili per il presidio notifiche.",
                 blockers=["Destinatari non disponibili per il presidio notifiche."],
             )
+
+        if not sent_rows:
+            raise SnapshotError("Mancano le osservazioni SMTP da registrare.")
+        for sent in sent_rows:
+            accepted = sent.get("recipients") or []
+            if not accepted or any(_notifiche_public_recipient(item) not in recipients for item in accepted):
+                raise SnapshotError("Destinatari accettati non coerenti con il piano congelato.")
+            observed_at(sent.get("sentAt"))
         first_message_id = sent_rows[0]["messageId"]
-        now_iso = _notifiche_rome_now_iso()
-        first_sent_at = _notifiche_rome_timestamp(sent_rows[0].get("sentAt") or now_iso)
+        first_sent_at = observed_at(sent_rows[0].get("sentAt"))
         documents = [
             {
                 **dict(item),
@@ -4922,6 +4920,10 @@ def _notifiche_create_presidio_from_confirmation(
             "recipients": recipients,
             "evidence_summary": {
                 "source": "local_signer_pec_send",
+                "timestamp_source": "local_signer_smtp_ack",
+                "snapshot_plan_id": context["resultPayload"]["snapshotPlanId"],
+                "snapshot_plan_sha256": context["resultPayload"]["snapshotPlanSha256"],
+                "snapshot_publication_id": context["snapshotPublicationId"],
                 "notification_id": _notifiche_text(delivery_plan.get("notificationId")),
                 "message_ids": [item["messageId"] for item in sent_rows],
             },
@@ -4929,22 +4931,13 @@ def _notifiche_create_presidio_from_confirmation(
         presidio_id = _notifiche_text(candidate.get("id"))
         reconciler = PecNotificationReconciler(repo)
         reconciliations = []
-        recipient_by_pec = {
-            _notifiche_pec(item.get("pec_address")): item
-            for item in recipients
-            if _notifiche_pec(item.get("pec_address"))
-        }
         for row in sent_rows:
-            row_sent_at = _notifiche_rome_timestamp(row.get("sentAt") or now_iso)
+            row_sent_at = observed_at(row.get("sentAt"))
             row_recipients = [
                 _notifiche_public_recipient(item)
                 for item in (row.get("recipients") or [])
                 if isinstance(item, Mapping)
-            ] or [
-                item
-                for pec, item in recipient_by_pec.items()
-                if pec and pec in _notifiche_text(row.get("to")).casefold()
-            ] or recipients
+            ]
             for recipient in row_recipients:
                 reconciliations.append(reconciler.process(
                     NotificationReceiptEnvelope(
@@ -5765,153 +5758,18 @@ def notifiche_legali_preview():
 
 @api_v1_react.post("/notifiche-legali/invio-pec-locale")
 @_richiedi_auth
+
 def notifiche_legali_invio_pec_locale():
-    payload, error = _json_payload_or_error()
-    if error is not None:
-        return error
-    assert payload is not None
-    try:
-        context = _notifiche_prepare_local_pec_context(payload, include_content=True)
-    except _NotificheLocalPecError as exc:
-        return _notifiche_error_response(exc)
-    result_payload = dict(context["resultPayload"])
-    _audit_event(
-        "notifiche_legali.invio_pec_locale.preparato",
-        "notifica_legale",
-        _notifiche_text(result_payload.get("notificationId")),
-        "Piano PEC L. 53 preparato per invio dal PC locale.",
-    )
-    return jsonify(result_payload), 200
+    from web.services.local_pec_snapshot_http import prepare_response
+    return prepare_response(globals())
 
 
 @api_v1_react.post("/notifiche-legali/invio-pec-locale/conferma")
 @_richiedi_auth
+
 def notifiche_legali_invio_pec_locale_conferma():
-    payload, error = _json_payload_or_error()
-    if error is not None:
-        return error
-    assert payload is not None
-    source_payload = payload.get("payload") if isinstance(payload.get("payload"), Mapping) else payload
-    if not isinstance(source_payload, Mapping):
-        return jsonify({
-            "ok": False,
-            "message": "Payload notifica mancante per la conferma dell'invio PEC.",
-            "blockers": ["Payload notifica mancante per la conferma dell'invio PEC."],
-            "warnings": [],
-        }), 400
-    try:
-        context = _notifiche_prepare_local_pec_context(source_payload, include_content=False)
-    except _NotificheLocalPecError as exc:
-        return _notifiche_error_response(exc)
-
-    delivery_plan = context["deliveryPlan"]
-    expected_notification_id = _notifiche_text(delivery_plan.get("notificationId"))
-    received_notification_id = _notifiche_text(payload.get("notificationId") or payload.get("notification_id"))
-    if received_notification_id and received_notification_id != expected_notification_id:
-        return jsonify({
-            "ok": False,
-            "message": "Notifica_ID non coerente con il piano PEC preparato.",
-            "blockers": ["Notifica_ID non coerente con il piano PEC preparato."],
-            "warnings": [],
-        }), 400
-
-    raw_results = _notifiche_result_rows(payload.get("results") or payload.get("sent") or payload.get("esiti"))
-    if not raw_results:
-        return jsonify({
-            "ok": False,
-            "message": "Nessun esito Local Signer ricevuto: la PEC non viene registrata come inviata.",
-            "blockers": ["Nessun esito Local Signer ricevuto: la PEC non viene registrata come inviata."],
-            "warnings": [],
-        }), 400
-
-    results_by_local_id = {
-        _notifiche_confirmation_local_id(row): row
-        for row in raw_results
-        if _notifiche_confirmation_local_id(row)
-    }
-    sent_rows: list[dict[str, Any]] = []
-    seen_message_ids: set[str] = set()
-    for index, local_message in enumerate(context["localMessages"]):
-        local_id = _notifiche_text(local_message.get("id") or local_message.get("messageId"))
-        row = results_by_local_id.get(local_id)
-        if row is None and index < len(raw_results):
-            row = raw_results[index]
-        if row is None:
-            return jsonify({
-                "ok": False,
-                "message": "Manca la conferma Local Signer per un destinatario PEC.",
-                "blockers": [f"Manca la conferma Local Signer per il messaggio {local_id}."],
-                "warnings": [],
-            }), 400
-        message_id = _notifiche_confirmation_message_id(row)
-        if not message_id:
-            return jsonify({
-                "ok": False,
-                "message": "Message-ID mancante: la PEC non viene registrata come inviata.",
-                "blockers": ["Message-ID mancante: la PEC non viene registrata come inviata."],
-                "warnings": [],
-            }), 400
-        if message_id in seen_message_ids:
-            return jsonify({
-                "ok": False,
-                "message": "Message-ID duplicato nella conferma Local Signer.",
-                "blockers": ["Message-ID duplicato nella conferma Local Signer."],
-                "warnings": [],
-            }), 400
-        seen_message_ids.add(message_id)
-        local_payload = local_message.get("payload") if isinstance(local_message.get("payload"), Mapping) else {}
-        sent_at = _notifiche_rome_timestamp(row.get("sentAt") or row.get("sent_at") or row.get("timestamp"))
-        sent_rows.append({
-            "localMessageId": local_id,
-            "messageId": message_id,
-            "to": _notifiche_pec(local_payload.get("to")),
-            "subject": _notifiche_text(local_payload.get("subject")),
-            "sentAt": sent_at,
-        })
-
-    try:
-        registration = _notifiche_create_presidio_from_confirmation(context, sent_rows)
-    except _NotificheLocalPecError as exc:
-        return _notifiche_error_response(exc)
-    publication = registration.get("publication") if isinstance(registration.get("publication"), Mapping) else {}
-    warnings: list[str] = []
-    if publication and publication.get("ok") is False:
-        warnings.append(
-            "PEC inviata e presidio registrato, ma la pubblicazione su Agenda, Scadenziario, top bar o Web Push non è stata completata."
-        )
-    delivery_recipients = delivery_plan.get("recipients") if isinstance(delivery_plan.get("recipients"), list) else []
-    recipient_count = len(delivery_recipients) or len(sent_rows)
-    _audit_event(
-        "notifiche_legali.invio_pec_locale.confermato",
-        "notifica_legale",
-        expected_notification_id,
-        f"PEC L. 53 confermata dal PC locale con {len(sent_rows)} Message-ID per {recipient_count} destinatari.",
-    )
-    _sync_event("update", "notifiche_legali", expected_notification_id)
-    return jsonify({
-        "ok": True,
-        "message": (
-            f"PEC inviata dal PC locale a {recipient_count} "
-            f"{'destinatario' if recipient_count == 1 else 'destinatari'}. "
-            "Presidio notifiche aggiornato e pubblicato su Agenda, Scadenziario, top bar e Web Push quando attivo."
-        ),
-        "blockers": [],
-        "warnings": warnings,
-        "notificationId": expected_notification_id,
-        "presidioId": registration.get("presidioId"),
-        "status": registration.get("status"),
-        "sent": sent_rows,
-        "publication": publication,
-        "outputPlan": {
-            "deliveryPlan": {
-                **dict(delivery_plan),
-                "confirmedMessageIds": [item["messageId"] for item in sent_rows],
-                "presidioId": registration.get("presidioId"),
-                "presidioStatus": registration.get("status"),
-            },
-            "presidio": registration,
-        },
-    }), 200
+    from web.services.local_pec_snapshot_http import confirmation_response
+    return confirmation_response(globals())
 
 
 @api_v1_react.post("/notifiche-legali/comunicazione-cliente")
@@ -9911,13 +9769,13 @@ def _lettura_cache_key(id_fasc: str) -> tuple:
     # delle fonti del fascicolo, la stessa dei pannelli pronti (documenti, letture, agenda, scadenze, giorno...).
     impronta = impronta_del_pannello("lettura", impronta_fascicolo_corrente(str(id_fasc)))
     if impronta:
-        return _chiave_lettura(f"{_tenant_runtime_label()}@{APP_VERSION}@{VERSIONE_LETTURA}@impronta:{impronta}", str(id_fasc))
+        return _chiave_lettura(f"{tenant_corrente()}@{APP_VERSION}@{VERSIONE_LETTURA}@impronta:{impronta}", str(id_fasc))
     registro = registro_corrente()
     # Il worker OCR e l'app hanno cache distinte: la revisione SQL rende
     # immediatamente visibile il completamento anche fra container diversi.
     ciclo = registro.impronta_fascicolo(tenant_corrente(), str(id_fasc), "motore_documenti")
     revisione = str(ciclo.get("aggiornato_il") or "")
-    tenant_versionato = f"{_tenant_runtime_label()}@{APP_VERSION}@{VERSIONE_LETTURA}@{VERSIONE_RAGIONAMENTO}@{revisione}"
+    tenant_versionato = f"{tenant_corrente()}@{APP_VERSION}@{VERSIONE_LETTURA}@{VERSIONE_RAGIONAMENTO}@{revisione}"
     return _chiave_lettura(tenant_versionato, str(id_fasc))
 
 
@@ -9984,7 +9842,8 @@ def prepara_lettura_in_cache(id_fasc: str) -> bool:
     chiave = _lettura_cache_key(id_fasc)
     in_cache = _LETTURA_CACHE.get(chiave)
     if in_cache is not None:
-        return salva_percorso_concluso(id_fasc, json.loads(in_cache).get("lettura") or {})
+        salva_percorso_concluso(id_fasc, json.loads(in_cache).get("lettura") or {})
+        return True
     lettura = load_fascicolo_lettura_context(fascicolo_id=id_fasc)
     if not lettura or bool((lettura.get("verifiche") or {}).get("in_corso")):
         return False
@@ -10142,7 +10001,9 @@ def fascicolo_react_letture_fatto(id_fasc: str, fatto_id: str):
         esito = str(payload.get("esito") or "").strip().lower()
         valore = str(payload.get("valore") or "").strip()
         try:
-            fatto = decidi_fatto(fatto_id, esito=esito, valore=valore, fascicolo_id=str(id_fasc or "").strip())
+            fatto = decidi_fatto(fatto_id, esito=esito, valore=valore, fascicolo_id=str(id_fasc or "").strip(), qualificazione=payload.get("qualificazione"))
+        except PermissionError as errore:
+            return _jsonify_public_payload({"ok": False, "errore": str(errore)}, 403)
         except ValueError as errore:
             return _jsonify_public_payload({"ok": False, "errore": str(errore)}, 200)
         _LETTURA_CACHE.invalidate(_lettura_cache_key(id_fasc))
@@ -18089,3 +17950,24 @@ def document_reader_web():
         return jsonify({"ok": False, "message": "Non hai il permesso di leggere le fonti dello studio."}), 403
     from web.services.document_web_reader import web_preview
     return web_preview()
+
+
+@api_v1_react.get("/notifiche-legali/originali-notificati")
+@_richiedi_auth
+def notifiche_legali_originali_notificati():
+    from web.services.local_pec_snapshot_http import originals_response
+    return originals_response(globals())
+
+
+@api_v1_react.get("/notifiche-legali/originali-notificati/<plan_id>/<attachment_id>")
+@_richiedi_auth
+def notifiche_legali_originale_notificato(plan_id: str, attachment_id: str):
+    from web.services.local_pec_snapshot_http import original_response
+    return original_response(globals(), plan_id, attachment_id)
+
+
+@api_v1_react.get("/notifiche-legali/originali-notificati/<plan_id>/<attachment_id>/scheda.pdf")
+@_richiedi_auth
+def notifiche_legali_originale_notificato_scheda(plan_id: str, attachment_id: str):
+    from web.services.local_pec_snapshot_pdf import sheet_response
+    return sheet_response(globals(), plan_id, attachment_id)

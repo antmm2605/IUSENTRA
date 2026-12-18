@@ -104,6 +104,10 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
 
     if attachments or _manual_free_web_enabled(data) or not clean_spaces(question):
         return None
+    from .consultazione_pratica import scheda_http_payload
+
+    if scheda := scheda_http_payload(question, data):
+        return scheda
     from .sdi_fatturazione import ricevute_sdi_da_abbinare_http_payload
 
     if ricevute_sdi := ricevute_sdi_da_abbinare_http_payload(question):

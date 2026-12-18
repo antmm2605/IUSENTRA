@@ -1,4 +1,6 @@
 import { beginActivity } from '../../ui/activity'
+import { Phone } from 'lucide-react'
+import { apriColloquioLex } from '../../features/lex/LexColloquioSheet'
 import { Bell, CalendarClock, Clock3, FolderClock, Headphones, PanelLeftOpen, Plus, Settings2, TriangleAlert } from 'lucide-react'
 import { Suspense, lazy, useEffect, useMemo, useRef, useState } from 'react'
 import { TopBarCreateMenu } from './TopBarCreateMenu'
@@ -14,6 +16,8 @@ import { trackRecentItem } from '../../services/topbarApi'
 import type { TopbarCreateContext } from '../../types/topbar'
 import { useStudioToday } from '../../hooks/useStudioToday'
 
+import { voceDemoEnabled } from '../../features/lex/voicePilot'
+
 const StudioVoiceAssistant = lazy(() => import('../StudioVoiceAssistant'))
 const DiscordanzeAccesso = lazy(() => import('./DiscordanzeAccesso'))
 const VOICE_ASSISTANT_IDLE_TIMEOUT_MS = 2500
@@ -25,6 +29,7 @@ type IdleHandleWindow = Window & {
   cancelIdleCallback?: (handle: number) => void
 }
 type SupportBootstrap = {
+  permissions?: string[]
   user?: {
     displayName?: string
     username?: string
@@ -174,13 +179,16 @@ export function TopBar({
         <PanelLeftOpen size={18} />
       </button>
       <TopBarSearch />
-      {voiceAssistantReady ? (
+      {(voceDemoEnabled() && activePath.split(/[?#]/, 1)[0].replace(/\/$/, '') === '/lex-operativo') ? null : voiceAssistantReady ? (
         <Suspense fallback={<div className="iu-voice-assistant__fallback" aria-hidden="true" />}>
           <StudioVoiceAssistant activePath={activePath} />
         </Suspense>
       ) : (
         <div className="iu-voice-assistant__fallback" aria-hidden="true" />
       )}
+      <button className="iu-icon iu-topbar-voce" type="button" onClick={apriColloquioLex} aria-label="Parla con Lex" title="Parla con Lex">
+        <Phone size={18} />
+      </button>
       {supportEnabled ? (
         <div className="iu-support-request-wrap">
           <button
@@ -200,7 +208,7 @@ export function TopBar({
       ) : null}
       <TopBarMobileMenu onSelect={panel => setOpenPanels(current => new Set(current).add(panel))} onSupport={supportEnabled ? () => { void requestSupport() } : undefined} supportOpening={supportOpening} supportError={supportError}/>
       <div className="iu-topbar__actions iu-topbar-op__actions">
-        <Suspense fallback={null}><DiscordanzeAccesso sessionKey={`${bootstrap?.tenant?.slug || ''}:${bootstrap?.user?.username || ''}`} /></Suspense>
+        {['fascicoli.leggi', 'clienti.leggi'].every(permission => bootstrap?.permissions?.includes(permission)) ? <Suspense fallback={null}><DiscordanzeAccesso sessionKey={`${bootstrap?.tenant?.slug || ''}:${bootstrap?.user?.username || ''}`} /></Suspense> : null}
         <TopBarTimeTracker
           open={openPanels.has('timer')}
           onToggle={() => togglePanel('timer')}

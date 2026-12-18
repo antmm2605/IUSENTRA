@@ -26,7 +26,6 @@ def summary_with_registered_outcomes(service, tenant_id, fascicolo_id, sources, 
         (reading.oggetto_id, reading.sha256): reading
         for reading in readings
         if reading.tipo == "documento" and reading.stato == "errore"
-        and reading.versione_lettore == version
     }
     if not errors and not summary.errors:
         return summary
@@ -61,7 +60,7 @@ def summary_with_registered_outcomes(service, tenant_id, fascicolo_id, sources, 
                 da_riclassificare.append({**failure, "causa_precedente": str(outcome.get("message") or ""),
                                           "record_id": record.id if audit else "",
                                           "version_id": record.current_version_id if audit else ""})
-    if da_riclassificare:
+    if da_riclassificare and not getattr(service.repository, "read_only", False):
         from web.services.document_index_riconvalida import riclassifica_buste_cifrate
 
         riclassifica_buste_cifrate(service, tenant_id, fascicolo_id, da_riclassificare,

@@ -79,9 +79,10 @@ const suggestions = ['N.RG 139/2023', 'fattura proforma', 'deposito memoria', 'P
 
 type RicercaStudioPageProps = {
   initialQuery?: string
+  canManageIndex?: boolean
 }
 
-export function RicercaStudioPage({ initialQuery = '' }: RicercaStudioPageProps) {
+export function RicercaStudioPage({ initialQuery = '', canManageIndex = false }: RicercaStudioPageProps) {
   const [query, setQuery] = useState(initialQuery)
   const [initialFilters] = useState(() => new URLSearchParams(window.location.search))
   const initialType = initialFilters.get('type') || 'all'
@@ -93,7 +94,7 @@ export function RicercaStudioPage({ initialQuery = '' }: RicercaStudioPageProps)
   const [activeFilter, setActiveFilter] = useState(initialType)
   const [fascicoloId, setFascicoloId] = useState(initialFilters.get('fascicolo') || '')
   const [payload, setPayload] = useState<StudioSearchPayload>(emptyStudioSearchPayload)
-  const [stats, setStats] = useState<StudioSearchStats>(emptyStudioSearchPayload.stats)
+  const [stats, setStats] = useState<StudioSearchStats | null>(emptyStudioSearchPayload.stats)
   const [selectedId, setSelectedId] = useState<string | null>(null)
   const [loading, setLoading] = useState(false)
   useBusyActivity(loading, 'Ricerca nello studio…')
@@ -111,14 +112,15 @@ export function RicercaStudioPage({ initialQuery = '' }: RicercaStudioPageProps)
   }, [results, selectedId])
 
   useEffect(() => {
+    if (!canManageIndex) { setStats(null); return }
     let alive = true
     loadStudioSearchStats().then((nextStats) => {
       if (alive) setStats(nextStats)
-    })
+    }).catch(() => { if (alive) setStats(null) })
     return () => {
       alive = false
     }
-  }, [])
+  }, [canManageIndex])
 
   useEffect(() => {
     const value = query.trim()
@@ -209,7 +211,7 @@ export function RicercaStudioPage({ initialQuery = '' }: RicercaStudioPageProps)
 
   return (
     <main className="iu-search-page" aria-label="Ricerca Studio" onKeyDown={handleKeyboard}>
-      <Hero indexedCount={stats.total} ftsEnabled={stats.ftsEnabled} lastIndexedAt={stats.lastIndexedAt} />
+      <Hero stats={stats} />
 
       <div className="iu-search-layout">
         <section className="iu-search-card" aria-label="Motore di ricerca dello studio">
@@ -235,6 +237,7 @@ export function RicercaStudioPage({ initialQuery = '' }: RicercaStudioPageProps)
             tookMs={payload.tookMs}
             loading={loading}
             indexing={isIndexing}
+            canReindex={stats !== null}
             onReindex={handleReindex}
             recenti={recenti}
             onRecente={setQuery}
@@ -247,6 +250,8 @@ export function RicercaStudioPage({ initialQuery = '' }: RicercaStudioPageProps)
             activeId={activeResult?.id ?? null}
             loading={loading}
             error={payload.error}
+            indexingRequired={payload.indexingRequired}
+            canReindex={stats !== null}
             onSelect={setSelectedId}
             onSuggestionClick={setQuery}
           />
@@ -263,7 +268,7 @@ export function RicercaStudioPage({ initialQuery = '' }: RicercaStudioPageProps)
   )
 }
 
-function Hero({ indexedCount, ftsEnabled, lastIndexedAt }: { indexedCount: number; ftsEnabled: boolean; lastIndexedAt: string }) {
+function Hero({ stats }: { stats: StudioSearchStats | null }) {
   return (
     <section className="iu-search-hero">
       <div className="iu-search-hero__content">
@@ -275,9 +280,11 @@ function Hero({ indexedCount, ftsEnabled, lastIndexedAt }: { indexedCount: numbe
         <p>Fascicoli, clienti, scadenze, documenti, comunicazioni, economia e dati telematici in un unico punto.</p>
       </div>
       <div className="iu-search-hero__badges" aria-label="Stato ricerca studio">
-        <StatusBadge icon={<DatabaseZap size={14} />} label={`${indexedCount} elementi disponibili`} />
-        <StatusBadge icon={<ShieldCheck size={14} />} label={ftsEnabled ? 'Indice avanzato attivo' : 'Ricerca pronta'} />
-        <StatusBadge icon={<CheckCircle2 size={14} />} label={formatLastIndexed(lastIndexedAt)} muted />
+        {stats ? <>
+          <StatusBadge icon={<DatabaseZap size={14} />} label={`${stats.total} voci nell’indice`} />
+          <StatusBadge icon={<ShieldCheck size={14} />} label={stats.ftsEnabled ? 'Indice avanzato attivo' : 'Ricerca dello studio'} />
+          <StatusBadge icon={<CheckCircle2 size={14} />} label={formatLastIndexed(stats.lastIndexedAt)} muted />
+        </> : <StatusBadge icon={<ShieldCheck size={14} />} label="Risultati consultabili con il tuo profilo" />}
       </div>
     </section>
   )
@@ -350,6 +357,7 @@ function SearchMeta({
   tookMs,
   loading,
   indexing,
+  canReindex,
   onReindex,
   recenti,
   onRecente,
@@ -359,6 +367,7 @@ function SearchMeta({
   tookMs: number
   loading: boolean
   indexing: boolean
+  canReindex: boolean
   onReindex: () => void
   recenti: string[]
   onRecente: (value: string) => void
@@ -393,10 +402,10 @@ function SearchMeta({
             </ul>
           ) : null}
         </div>
-        <button className="iu-search-ghost" type="button" onClick={onReindex} disabled={indexing}>
+        {canReindex ? <button className="iu-search-ghost" type="button" onClick={onReindex} disabled={indexing}>
           <RefreshCw size={15} className={indexing ? 'iu-search-spin' : ''} />
           {indexing ? 'Aggiornamento ricerca...' : 'Aggiorna ricerca'}
-        </button>
+        </button> : null}
       </div>
     </div>
   )
@@ -408,6 +417,8 @@ function ResultsArea({
   activeId,
   loading,
   error,
+  indexingRequired,
+  canReindex,
   onSelect,
   onSuggestionClick,
 }: {
@@ -416,6 +427,8 @@ function ResultsArea({
   activeId: string | null
   loading: boolean
   error?: string
+  indexingRequired: boolean
+  canReindex: boolean
   onSelect: (id: string) => void
   onSuggestionClick: (value: string) => void
 }) {
@@ -463,6 +476,14 @@ function ResultsArea({
         <p>{error}</p>
       </div>
     )
+  }
+
+  if (indexingRequired) {
+    return <div className="iu-search-empty is-compact" role="status">
+      <h2>Indice di ricerca da preparare</h2>
+      <p>{canReindex ? 'Usa «Aggiorna ricerca» per preparare l’indice dello studio.'
+        : 'Chiedi all’amministratore dello studio di preparare l’indice di ricerca.'}</p>
+    </div>
   }
 
   if (!results.length) {

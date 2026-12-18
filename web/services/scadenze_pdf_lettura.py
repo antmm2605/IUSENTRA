@@ -14,13 +14,16 @@ documenti informatici); regola del registro delle letture (CLAUDE.md).
 
 from __future__ import annotations
 
+import hashlib
 import logging
 import threading
 from dataclasses import fields
+from time import monotonic
 from typing import Any, Callable
 
 from flask import current_app, g, has_request_context
 
+from pct.registro_letture.controller_modello import FonteSuperata, PrenotazionePersa, StatoPrenotazione
 from web.services import pdf_deadline_import as pdf
 
 logger = logging.getLogger(__name__)
@@ -39,29 +42,50 @@ def _tenant() -> str:
     return tenant_corrente()
 
 
-def _documenti_pdf(gestione_fascicoli: Any, fascicolo: Any) -> list[tuple[Any, Any, Any]]:
+def _documenti_pdf(gestione_fascicoli: Any, fascicolo: Any, *, oggetti=()) -> list[tuple[Any, Any, Any]]:
     """(documento, percorso, oggetto del registro) dei PDF presenti, senza aprire i file."""
     from pct.registro_letture.inventario import oggetto_da_documento
     from web.services.registro_letture_runtime import cifratura_attiva
 
     cifrati = cifratura_attiva()
+    noti = {oggetto.oggetto_id: oggetto for oggetto in oggetti if oggetto.tipo == "documento"}
     righe = []
     for documento in list(getattr(fascicolo, "documenti", []) or []):
         percorso = pdf._document_path(gestione_fascicoli, fascicolo, documento)
-        if not pdf._is_pdf_document(documento, percorso):
+        if not pdf._is_pdf_document(documento, percorso, require_available=False):
             continue
         oggetto = oggetto_da_documento(documento, fascicolo, cifratura_attiva=cifrati)
         if oggetto is not None:
+            noto = noti.get(oggetto.oggetto_id)
+            if (noto and noto.presente and not oggetto.sha256 and oggetto.sha256_archivio
+                    and noto.sha256_archivio == oggetto.sha256_archivio):
+                oggetto.sha256 = noto.sha256
             righe.append((documento, percorso, oggetto))
     return righe
 
 
-def _candidati_registrati(registro: Any, tenant: str, fascicolo_id: str) -> dict[tuple[str, str], list[dict[str, Any]]]:
-    letti: dict[tuple[str, str], list[dict[str, Any]]] = {}
+def _letture_registrate(registro: Any, tenant: str, fascicolo_id: str, *, oggetti) -> dict[tuple[str, str], Any]:
+    letti = {}
+    correnti = {(oggetto.oggetto_id, oggetto.impronta) for oggetto in oggetti if oggetto.presente}
     for lettura in registro.letture(tenant, fascicolo_id, lettore=LETTORE):
-        if lettura.stato != "letto" or lettura.versione_lettore != VERSIONE:
-            continue
-        letti[(lettura.oggetto_id, lettura.sha256)] = list((lettura.esito or {}).get("candidati") or [])
+        # Una nuova versione del motore non autorizza da sola a riaprire una
+        # fonte invariata. Gli errori restano distinti e richiedono recupero mirato.
+        chiave = (lettura.oggetto_id, lettura.sha256)
+        if chiave in correnti and lettura.stato in {"letto", "errore", "non_leggibile"}:
+            letti[chiave] = lettura
+    if any(lettura.stato != "letto" for lettura in letti.values()):
+        # Il recupero esplicito mantiene la ricevuta negativa finché riesce.
+        # Durante il claim è ancora pendente per la UI, senza riaprire i successi.
+        with registro.connection() as conn:
+            richiesti = conn.execute(
+                "SELECT oggetto_id,sha256 FROM letture_lavori WHERE tenant_id=? AND fascicolo_id=? "
+                "AND lettore=? AND recovery_generation>0 AND stato IN ('pending','running')",
+                (tenant, fascicolo_id, LETTORE),
+            ).fetchall()
+        for richiesto in richiesti:
+            chiave = (richiesto["oggetto_id"], richiesto["sha256"])
+            if chiave in letti and letti[chiave].stato != "letto":
+                letti.pop(chiave)
     return letti
 
 
@@ -74,25 +98,103 @@ def _candidato(dati: dict[str, Any], markers: dict[str, str], semantic: dict[str
     return candidato
 
 
+def _fascicolo_corrente(fascicolo_id):
+    """Il catalogo SQL proprietario, senza riutilizzare copie in memoria del worker."""
+    from pct.fascicoli import GestioneFascicoli
+    from web.services.document_intelligence_runtime import fascicoli_db_path
+    from web.services.studio_readonly import request_studio_reader
+
+    with request_studio_reader(fascicoli_db_path()) as backend:
+        rows = backend.fetchall_readonly("SELECT * FROM fascicoli WHERE id=?", (str(fascicolo_id),))
+    return GestioneFascicoli._row_to_fascicolo(dict(rows[0])) if rows else None
+
+
+def _verifica_catalogo(fascicolo_id, oggetto):
+    from pct.registro_letture.inventario import oggetto_da_documento
+    from web.services.registro_letture_runtime import cifratura_attiva
+
+    corrente = _fascicolo_corrente(fascicolo_id)
+    documento = next((doc for doc in getattr(corrente, "documenti", ()) if str(doc.id) == oggetto.oggetto_id), None)
+    fonte = oggetto_da_documento(documento, corrente, cifratura_attiva=cifratura_attiva()) if documento else None
+    if (fonte is None or fonte.sha256_archivio != oggetto.sha256_archivio
+            or (fonte.sha256 and oggetto.sha256 and fonte.sha256 != oggetto.sha256)):
+        raise FonteSuperata("Il documento delle scadenze è stato sostituito o rimosso.")
+
+
 def leggi_documento(registro: Any, tenant: str, fascicolo: Any, documento: Any, percorso: Any, oggetto: Any) -> int:
-    """Legge un PDF e registra le scadenze trovate (anche nessuna) con l'impronta del documento."""
-    try:
-        candidati = pdf._candidates_from_document(
-            fascicolo=fascicolo, documento=documento, path=percorso, existing_markers={}, existing_semantic={},
-        )
-        stato, esito = "letto", {"candidati": [c.to_dict() for c in candidati]}
-    except Exception as exc:  # un PDF illeggibile non ferma gli altri
-        logger.warning("Scadenze PDF: documento %s non letto: %s", getattr(documento, "id", ""), exc)
-        candidati, stato, esito = [], "letto", {"candidati": [], "errore": "documento non leggibile"}
-    registro.segna_letto(tenant, str(fascicolo.id), oggetto, LETTORE, versione=VERSIONE, stato=stato, esito=esito)
-    return len(candidati)
+    """Prenota la fonte corrente, apre una sola volta e pubblica con CAS."""
+    from pct.document_crypto import decrypt_doc
+    from pct.document_intelligence.security import DEFAULT_MAX_DOCUMENT_AI_BYTES
+    from web.services.archivio_letture_tentativi import SECONDI_PER_TURNO, errore_di_sistema
+
+    if _tenant() != tenant:
+        raise FonteSuperata("Studio delle scadenze diverso dal proprietario corrente.")
+    fascicolo_id = str(fascicolo.id)
+    prenotazione = registro.prenota_lettura(tenant, fascicolo_id, oggetto, LETTORE)
+    if prenotazione.stato != StatoPrenotazione.ACQUISITA:
+        return 0
+    with registro.lettura_in_corso(prenotazione.prenotazione):
+        inizio = ultimo_rinnovo = monotonic()
+
+        def verifica_attiva():
+            nonlocal ultimo_rinnovo
+            adesso = monotonic()
+            if adesso - inizio > SECONDI_PER_TURNO:
+                raise TimeoutError("Tempo di lettura PDF esaurito: occorre recupero mirato.")
+            if adesso - ultimo_rinnovo >= 30:
+                with registro.pubblicazione_lettura(registro.lettura_corrente()):
+                    _verifica_catalogo(fascicolo_id, oggetto)
+                    registro.rinnova_lettura(registro.lettura_corrente())
+                ultimo_rinnovo = adesso
+
+        try:
+            with registro.pubblicazione_lettura(registro.lettura_corrente()):
+                _verifica_catalogo(fascicolo_id, oggetto)
+            if not oggetto.sha256_archivio:
+                raise ValueError("Impronta del PDF conservato non disponibile.")
+            if percorso.stat().st_size > DEFAULT_MAX_DOCUMENT_AI_BYTES:
+                raise ValueError("PDF oltre la dimensione consentita dal motore documentale: occorre recupero mirato.")
+            archivio = percorso.read_bytes()
+            if hashlib.sha256(archivio).hexdigest() != oggetto.sha256_archivio:
+                raise FonteSuperata("Il PDF conservato è cambiato prima della lettura.")
+            contenuto = decrypt_doc(archivio)
+            digest = hashlib.sha256(contenuto).hexdigest()
+            if oggetto.sha256 and digest != oggetto.sha256:
+                raise FonteSuperata("Il contenuto del PDF non coincide con la fonte prenotata.")
+            registro.registra_impronta_contenuto(
+                tenant, fascicolo_id, oggetto.tipo, oggetto.oggetto_id,
+                sha256=digest, sha256_archivio=oggetto.sha256_archivio, dimensione=len(contenuto),
+            )
+            candidati = pdf._candidates_from_document(
+                fascicolo=fascicolo, documento=documento, path=percorso,
+                existing_markers={}, existing_semantic={}, content_bytes=contenuto,
+                strict=True, check_active=verifica_attiva,
+            )
+            verifica_attiva()
+            stato, esito = "letto", {"candidati": [c.to_dict() for c in candidati]}
+        except PrenotazionePersa:
+            raise
+        except Exception as exc:
+            if errore_di_sistema(exc):
+                registro.rilascia_lettura(registro.lettura_corrente())
+                raise
+            logger.warning("Scadenze PDF: documento %s non letto: %s", documento.id, exc)
+            candidati, stato, esito = [], "errore", {"candidati": [], "motivo": str(exc)[:240]}
+        with registro.pubblicazione_lettura(registro.lettura_corrente()):
+            _verifica_catalogo(fascicolo_id, oggetto)
+            corrente = registro.oggetto(tenant, fascicolo_id, oggetto.tipo, oggetto.oggetto_id)
+            registro.segna_letto(tenant, fascicolo_id, corrente, LETTORE, versione=VERSIONE, stato=stato, esito=esito)
+        return len(candidati)
 
 
 def _avvia_in_sfondo(fascicoli_ids: list[str]) -> bool:
     """Una sola lettura per studio alla volta; legge i PDF mancanti dei fascicoli indicati."""
     if not has_request_context():
         return False
+    from web.services.registro_letture_context import risolvi_registro
+
     tenant = _tenant()
+    backend_prenotato = risolvi_registro()
     with _LOCK:
         if _IN_CORSO.get(tenant):
             return True
@@ -100,7 +202,7 @@ def _avvia_in_sfondo(fascicoli_ids: list[str]) -> bool:
     app = current_app._get_current_object()
     percorsi = dict(getattr(g, "data_paths", {}) or {})
     contesto = {
-        "tenant": getattr(g, "tenant", None),
+        "studio_risolto": getattr(g, "tenant", None) is not None,
         "tenant_context_slug": getattr(g, "tenant_context_slug", ""),
         "multi_tenant_enabled": getattr(g, "multi_tenant_enabled", False),
     }
@@ -109,25 +211,38 @@ def _avvia_in_sfondo(fascicoli_ids: list[str]) -> bool:
         try:
             with app.test_request_context("/__scadenze-pdf"):
                 g.data_paths = percorsi
-                g.tenant = contesto["tenant"]
+                g.tenant = None
+                if contesto["studio_risolto"]:
+                    from pct.tenant import GestioneTenant
+
+                    g.tenant = GestioneTenant(app.config["TENANTS_REGISTRY"]).get(tenant)
+                    if g.tenant is None:
+                        raise FonteSuperata("Studio della lettura PDF non più disponibile.")
                 g.tenant_context_slug = contesto["tenant_context_slug"]
                 g.multi_tenant_enabled = contesto["multi_tenant_enabled"]
                 g.tenant_context_required = False
                 g.tenant_context_missing = False
                 from web.helpers import get_fascicoli
-                from web.services.registro_letture_runtime import registro_corrente
+                from web.services.registro_letture_runtime import aggiorna_inventario, registro_corrente
 
+                if _tenant() != tenant or risolvi_registro() != backend_prenotato:
+                    raise FonteSuperata("Proprietario o backend delle scadenze cambiato dopo l'avvio.")
                 gestione = get_fascicoli()
                 registro = registro_corrente()
                 for fascicolo_id in fascicoli_ids:
-                    fascicolo = gestione.get(fascicolo_id)
+                    fascicolo = _fascicolo_corrente(fascicolo_id)
                     if fascicolo is None:
                         continue
-                    letti = _candidati_registrati(registro, tenant, fascicolo_id)
-                    for documento, percorso, oggetto in _documenti_pdf(gestione, fascicolo):
+                    aggiorna_inventario(fascicolo, registro=registro, con_pec=False)
+                    oggetti = registro.oggetti(tenant, fascicolo_id)
+                    letti = _letture_registrate(registro, tenant, fascicolo_id, oggetti=oggetti)
+                    for documento, percorso, oggetto in _documenti_pdf(gestione, fascicolo, oggetti=oggetti):
                         if (oggetto.oggetto_id, oggetto.impronta) in letti:
                             continue
-                        leggi_documento(registro, tenant, fascicolo, documento, percorso, oggetto)
+                        try:
+                            leggi_documento(registro, tenant, fascicolo, documento, percorso, oggetto)
+                        except PrenotazionePersa:
+                            logger.info("Fonte PDF superata o prenotazione persa: risultato non pubblicato (%s).", documento.id)
         except Exception:
             logger.exception("Lettura in sfondo delle scadenze PDF interrotta")
         finally:
@@ -166,17 +281,24 @@ def anteprima(
         fascicoli = [fascicolo for fascicolo in fascicoli if fascicolo_visibile(fascicolo)]
     markers, semantic = pdf._existing_import_markers(gestione_scadenziario)
     candidati: list[pdf.PdfDeadlineCandidate] = []
-    letti = da_leggere = 0
+    letti = da_leggere = errori = 0
+    avvisi = []
     con_mancanti: list[str] = []
     for fascicolo in fascicoli:
         fascicolo_id = str(getattr(fascicolo, "id", "") or "")
-        registrati = _candidati_registrati(registro, tenant, fascicolo_id)
+        oggetti = registro.oggetti(tenant, fascicolo_id)
+        registrati = _letture_registrate(registro, tenant, fascicolo_id, oggetti=oggetti)
         mancanti = 0
-        for _documento, _percorso, oggetto in _documenti_pdf(gestione_fascicoli, fascicolo):
+        for _documento, _percorso, oggetto in _documenti_pdf(gestione_fascicoli, fascicolo, oggetti=oggetti):
             chiave = (oggetto.oggetto_id, oggetto.impronta)
             if chiave in registrati:
-                letti += 1
-                candidati.extend(_candidato(dati, markers, semantic) for dati in registrati[chiave])
+                lettura = registrati[chiave]
+                if lettura.stato == "letto":
+                    letti += 1
+                    candidati.extend(_candidato(dati, markers, semantic) for dati in (lettura.esito or {}).get("candidati", []))
+                else:
+                    errori += 1
+                    avvisi.append(f"{oggetto.nome}: lettura PDF non riuscita; occorre recupero mirato.")
             else:
                 mancanti += 1
         if mancanti:
@@ -185,13 +307,12 @@ def anteprima(
     candidati = pdf._deduplicate_candidates(candidati)
     candidati.sort(key=lambda item: (item.duplicate, item.due_date, item.fascicolo_label, item.document_name))
     avviata = bool(con_mancanti) and avvia_lettura and _avvia_in_sfondo(con_mancanti)
-    avvisi = []
     if da_leggere:
         avvisi.append(
             f"{da_leggere} PDF ancora da leggere: la lettura prosegue in sfondo e l'elenco si aggiorna da solo."
             if avviata else f"{da_leggere} PDF ancora da leggere."
         )
-    risultato = pdf.PdfDeadlinePreview(candidati, len(fascicoli), letti, 0, avvisi).to_dict()
+    risultato = pdf.PdfDeadlinePreview(candidati, len(fascicoli), letti, errori, avvisi).to_dict()
     risultato["summary"]["pending"] = da_leggere
     risultato["summary"]["scanning"] = bool(da_leggere and (avviata or lettura_in_corso()))
     return risultato

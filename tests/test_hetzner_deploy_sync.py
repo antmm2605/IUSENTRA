@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-import subprocess
 import os
+import subprocess
 from pathlib import Path
 
 import pytest
@@ -72,6 +72,7 @@ def repository(tmp_path: Path) -> tuple[Path, Path, str, str]:
 def _sincronizza(copia: Path, commit_atteso: str) -> subprocess.CompletedProcess[str]:
     return subprocess.run(
         [str(Path("C:/Program Files/Git/bin/bash.exe")) if os.name == "nt" else "bash", "-euo", "pipefail", "-c", _blocco_sincronizzazione().replace("python3 ", "python ") if os.name == "nt" else _blocco_sincronizzazione()],
+        check=False,
         cwd=copia.parent,
         capture_output=True,
         text=True,
@@ -208,6 +209,83 @@ def test_una_release_superata_non_parte(repository):
     assert _git("rev-parse", "HEAD", cwd=copia) == primo
 
 
+def _esegui_modo_sync(repository, arguments=("--sync-only",), expected=None, missing_repo=False, env_expected_sha=None):
+    origine, copia, _, secondo = repository
+    marker = copia.parent / "runtime-touched"
+    env_file = copia.parent / "synthetic.env"
+    settings = "\n".join(key + "=synthetic" for key in (
+        "IUSENTRA_DOMAIN", "ACME_EMAIL", "PCT_SECRET_KEY", "SECRET_KEY", "FERNET_PRIMARY_KEY", "AUDIT_HMAC_KEY"))
+    if env_expected_sha is not None:
+        settings += "\nEXPECTED_SHA=" + env_expected_sha + "\n"
+    env_file.write_text(settings)
+    # Solo le operazioni sulle directory di sistema sono sostituite; checkout,
+    # guard candidato e lock sono reali, su repository interamente sintetici.
+    prefix = '''mkdir() { printf 'mkdir\\n' >> "$DIRECTORY_TRACE"; }
+chmod() { :; }
+docker() { printf 'docker\\n' >> "$RUNTIME_MARKER"; return 99; }
+crontab() { printf 'crontab\\n' >> "$RUNTIME_MARKER"; return 99; }
+'''
+    trace = copia.parent / "directory-trace"
+    env = dict(os.environ, IUSENTRA_HOME=str(copia.parent),
+               REPO_DIR=str(copia.parent / "missing-repository" if missing_repo else copia),
+               REPO_URL=str(origine), BRANCH="main", IUSENTRA_ENV_FILE=str(env_file),
+               EXPECTED_SHA=secondo if expected is None else expected,
+               RUNTIME_MARKER=str(marker), DIRECTORY_TRACE=str(trace),
+               GIT_TRACE=str(copia.parent / "sync-git-trace"))
+    result = subprocess.run(["bash", "-c", prefix + SCRIPT.read_text(), "deploy-under-test", *arguments],
+                            cwd=copia.parent, env=env, capture_output=True, text=True, check=False, timeout=20)
+    return result, marker, trace
+
+
+@pytest.mark.skipif(os.name == "nt", reason="modo di preparazione del server Linux")
+@pytest.mark.parametrize("mode,advance", [("--sync-only", True), ("--check-only", False)])
+def test_modo_sync_aggiorna_solo_i_sorgenti_e_check_only_resta_readonly(repository, mode, advance):
+    _, copia, primo, secondo = repository
+    result, marker, _ = _esegui_modo_sync(repository, (mode,))
+    assert result.returncode == 0, result.stderr
+    assert _git("rev-parse", "HEAD", cwd=copia) == (secondo if advance else primo)
+    assert "guard eseguito" in result.stdout and not marker.exists()
+    assert "Deploy completato:" not in result.stdout
+
+
+@pytest.mark.skipif(os.name == "nt", reason="modo di preparazione del server Linux")
+@pytest.mark.parametrize("arguments,expected,missing_repo", [
+    (("--unknown",), None, False), (("--sync-only", "extra"), None, False),
+    (("--sync-only",), "", False), (("--sync-only",), "invalid", False),
+    (("--sync-only",), None, True),
+])
+def test_modo_sync_rifiuta_input_o_repository_mancanti_prima_degli_effetti(repository, arguments, expected, missing_repo):
+    _, copia, primo, _ = repository
+    result, marker, trace = _esegui_modo_sync(repository, arguments, expected, missing_repo)
+    assert result.returncode != 0 and not marker.exists() and not trace.exists()
+    assert _git("rev-parse", "HEAD", cwd=copia) == primo
+    assert not (copia.parent / "missing-repository").exists()
+
+
+@pytest.mark.skipif(os.name == "nt", reason="modo di preparazione del server Linux")
+def test_modo_sync_non_supera_la_protezione_degli_hotfix(repository):
+    _, copia, primo, _ = repository
+    (copia / "app.py").write_text("hotfix non consolidato\n")
+    result, marker, _ = _esegui_modo_sync(repository)
+    assert result.returncode != 0 and "modifiche locali da preservare" in result.stderr
+    assert _git("rev-parse", "HEAD", cwd=copia) == primo
+    assert (copia / "app.py").read_text() == "hotfix non consolidato\n" and not marker.exists()
+
+
+@pytest.mark.skipif(os.name == "nt", reason="modo di preparazione del server Linux")
+@pytest.mark.parametrize("override", ["", "f" * 40])
+def test_modo_sync_blocca_override_sha_ambiente_prima_di_git(repository, override):
+    _, copia, primo, _ = repository
+    fetch_head = copia / ".git/FETCH_HEAD"
+    before = fetch_head.read_bytes() if fetch_head.exists() else None
+    result, marker, trace = _esegui_modo_sync(repository, env_expected_sha=override)
+    assert result.returncode != 0 and "EXPECTED_SHA modificato" in result.stderr
+    assert not trace.exists() and not marker.exists()
+    assert not (copia.parent / "sync-git-trace").exists()
+    assert _git("rev-parse", "HEAD", cwd=copia) == primo
+    assert (fetch_head.read_bytes() if fetch_head.exists() else None) == before
+
+
 def test_caddy_non_segna_l_app_giu_per_un_worker_impegnato():
     """Con un solo upstream il controllo attivo trasformava qualche secondo di
     lavoro in 503 per tutti: Caddy aspetta e riprova invece di arrendersi."""
@@ -253,7 +331,7 @@ def test_commit_remoto_ritenta_solo_connessioni_interrotte(
     sleep = commands / "sleep"
     sleep.write_text("#!/bin/sh\nexit 0\n")
     sleep.chmod(0o755)
-    result = subprocess.run(["bash", "-c", script], cwd=tmp_path, capture_output=True, text=True, env={
+    result = subprocess.run(["bash", "-c", script], cwd=tmp_path, capture_output=True, text=True, check=False, env={
         **os.environ, "PATH": str(commands) + os.pathsep + os.environ["PATH"],
         "COUNTER": str(counter), "FAIL_COUNT": str(fail_count), "ERROR_CODE": str(error_code),
         "REMOTE_SHA": remote_sha, "GITHUB_SHA": "a" * 40, "GITHUB_OUTPUT": str(tmp_path / "outputs"),

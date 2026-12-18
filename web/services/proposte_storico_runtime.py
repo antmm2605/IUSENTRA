@@ -1,11 +1,11 @@
-"""Lo storico delle sentenze già lette, riesaminato a lotti con la regola corrente delle proposte.
+"""Proposte e consegne mancanti dalle sentenze già conservate nel registro.
 
 Il lettore «proposta_definizione» lavora solo sui testi già salvati (nessuna
 decifratura, nessun OCR): non condivide il tetto delle riletture pesanti
 notturne. A ogni giro della coda delle letture esamina fino a `LOTTO_PROPOSTE`
-fascicoli non ancora esaminati con la versione corrente, i mai esaminati per
-primi, entro un budget di tempo. È idempotente: il registro (`superati()` e la
-riga del lettore) dice cosa resta, e un fascicolo completo non si riprende.
+fascicoli non ancora esaminati o con consegne incomplete, i mai esaminati per
+primi, entro un budget di tempo. È idempotente: il registro delle fonti e la
+riga del lettore dice cosa resta, e un fascicolo completo non si riprende.
 Un fascicolo rimasto parziale (testi non ancora disponibili) si riprende solo
 dopo `ORE_ATTESA_PARZIALI` ore, per non ripeterlo a ogni giro.
 Base: art. 132 c.p.c.; art. 88 c.p.a.; artt. 91 e 93 c.p.c. (pct/sentenza_automatica.py).
@@ -33,22 +33,28 @@ def _testo(valore: Any) -> str:
 
 
 def fascicoli_da_esaminare(registro: Any, tenant_id: str, *, limite: int, adesso: datetime | None = None) -> list[str]:
-    """Fascicoli letti dai motori e non ancora esaminati con la regola corrente: i mai esaminati, poi i più vecchi."""
-    from pct.fascicolo_sentenza_archiviazione import VERSIONE_PROPOSTA
+    """Fascicoli con derivazioni o consegne incomplete: i mai esaminati, poi i più vecchi."""
+    from web.services.sentenza_proposte_delivery import (
+        fascicoli_con_consegne_pendenti, fascicoli_con_fonti_da_esaminare,
+    )
     from web.services.archivio_letture_runtime import LETTORE_DOCUMENTI
 
     # Il registro scrive in UTC (`…Z`): stessa base per il confronto.
     soglia = ((adesso or datetime.now(timezone.utc)) - timedelta(hours=ORE_ATTESA_PARZIALI)).isoformat()
     proposte = {_testo(r.get("fascicolo_id")): r for r in registro.righe_fascicoli(tenant_id, lettore=LETTORE)}
+    consegne = set(fascicoli_con_consegne_pendenti(registro, tenant_id, limite=limite))
+    fonti = fascicoli_con_fonti_da_esaminare(registro, tenant_id)
     candidati = []
     for riga in registro.righe_fascicoli(tenant_id, lettore=LETTORE_DOCUMENTI):
         fascicolo_id = _testo(riga.get("fascicolo_id"))
         esame = proposte.get(fascicolo_id) or {}
-        corrente = _testo(esame.get("versione_lettore")) == VERSIONE_PROPOSTA
-        if not fascicolo_id or (corrente and _testo(esame.get("stato")) == "completa"):
+        corrente = bool(esame)
+        if not fascicolo_id or (_testo(esame.get("stato")) == "completa"
+                                 and fascicolo_id not in consegne and fascicolo_id not in fonti):
             continue
         ultimo = _testo(esame.get("aggiornato_il"))
-        if corrente and ultimo and ultimo[:19] > soglia[:19]:
+        if (corrente and _testo(esame.get("stato")) == "parziale" and fascicolo_id not in consegne
+                and ultimo and ultimo[:19] > soglia[:19]):
             continue  # parziale esaminato da poco: attende i testi
         candidati.append((ultimo, _testo(riga.get("aggiornato_il")), fascicolo_id))
     return [fascicolo_id for *_, fascicolo_id in sorted(candidati)[:max(0, limite)]]
@@ -75,6 +81,7 @@ def esamina_proposte_storico(registro: Any, tenant_id: str, carica_fascicolo: Ca
             report["fascicoli"] += 1
             report["automatiche"] += int(esito.get("automatiche") or 0)
             report["proposte"] += int(esito.get("proposte") or 0)
+            report["errori"] += int(esito.get("errori") or 0)
         except Exception as exc:
             report["errori"] += 1
             logger.warning("Storico delle proposte dalla sentenza non esaminato per %s: %s", fascicolo_id, exc)
@@ -88,13 +95,14 @@ def _versione() -> str:
 
 
 def _controllo_economico(fascicolo_id: str) -> None:
-    """Gli eventi economici nascono dai fatti già registrati: servono alla registrazione automatica."""
-    try:
-        from web.services.sentenza_economic_runtime import ensure_fascicolo_sentenza_economic_analysis
+    """La mancata consegna economica resta un errore recuperabile, non un successo."""
+    from pct.registro_letture.controller_modello import PresidiNonDisponibili
+    from web.services.sentenza_economic_runtime import ensure_fascicolo_sentenza_economic_analysis
 
-        ensure_fascicolo_sentenza_economic_analysis(fascicolo_id)
-    except Exception as exc:
-        logger.debug("Controllo economico non aggiornato per %s: %s", fascicolo_id, exc)
+    report = ensure_fascicolo_sentenza_economic_analysis(fascicolo_id)
+    if (report.get("errors") or report.get("errore")
+            or (report.get("ok") is False and report.get("code") != "feature_disabled")):
+        raise PresidiNonDisponibili("Consegna economica delle sentenze non completata.")
 
 
 @contextmanager

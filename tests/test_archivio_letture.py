@@ -336,19 +336,32 @@ def test_l_archivio_conserva_le_decisioni_dell_avvocato_e_rimuove_i_fatti_scompa
     assert registro.riassunto_fatti("t", "F1")["per_verifica"]["corretta"] == 1
 
 
-def test_rilettura_oggetto_rimuove_fatti_di_impronta_precedente(tmp_path: Path):
+def test_nuova_impronta_esclude_i_fatti_precedenti_ma_conserva_lo_storico(tmp_path: Path):
+    import pytest
+    from pct.registro_letture.controller_modello import FonteSuperata
+
     registro = RegistroLetture(tmp_path / "registro.db")
     vecchio = Oggetto(tipo="documento", oggetto_id="d1", sha256_archivio="a" * 64)
     corrente = Oggetto(tipo="documento", oggetto_id="d1", sha256="a" * 64)
-    registro.registra_inventario("t", "F1", [corrente])
+    registro.registra_inventario("t", "F1", [vecchio])
     registro.registra_fatti("t", "F1", vecchio, "documenti", [
         Fatto(categoria="importo", campo="liquidazione_giudice", valore="500.00", valore_letto="€ 500,00", etichetta="Compenso liquidato dal giudice € 500,00", verifica="verificata"),
     ], versione="v1")
+    with registro.connection() as conn:
+        storico = [dict(r) for r in conn.execute(
+            "SELECT * FROM letture_fatti WHERE tenant_id=? AND fascicolo_id=? ORDER BY id", ("t", "F1"))]
+    assert len(storico) == 1 and storico[0]["sha256"] == vecchio.impronta
 
+    registro.registra_inventario("t", "F1", [corrente])
+    with pytest.raises(FonteSuperata):
+        registro.registra_fatti("t", "F1", vecchio, "documenti", [], versione="v2")
     esito = registro.registra_fatti("t", "F1", corrente, "documenti", [], versione="v2")
 
-    assert esito["rimossi"] == 1
+    assert esito == {"nuovi": 0, "aggiornati": 0, "conservati": 1, "rimossi": 0}
     assert registro.fatti("t", "F1", verifiche=None) == []
+    with registro.connection() as conn:
+        assert [dict(r) for r in conn.execute(
+            "SELECT * FROM letture_fatti WHERE tenant_id=? AND fascicolo_id=? ORDER BY id", ("t", "F1"))] == storico
 
 
 def test_collauda_non_tocca_le_decisioni():

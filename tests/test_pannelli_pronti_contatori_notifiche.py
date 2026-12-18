@@ -106,3 +106,90 @@ def test_il_lavoro_dello_scheduler_prepara_i_contatori_prima_di_tutto():
     sorgente = Path("web/services/pannelli_pronti_calcolatore.py").read_text(encoding="utf-8")
     corpo = sorgente[sorgente.index("def avvia_se_serve"):]
     assert corpo.index("prepara_tutti(studi(app))") < corpo.index("if in_esecuzione()")
+
+
+def test_cli_preparation_keeps_only_last_plan_backup(tmp_path):
+    from pct.pannelli_pronti.preparazione import prepara_database
+
+    studio_db = _studio(tmp_path)
+    backup = tmp_path / "backup-cli"
+    first = prepara_database(str(studio_db), backup_dir=backup, applica=True)
+    _schema_notifiche(studio_db)
+    second = prepara_database(str(studio_db), backup_dir=backup, applica=True)
+    assert first["firma"] != second["firma"]
+    assert [p.name for p in backup.iterdir()] == [f"studio-{second['firma'][:16]}"]
+
+
+def test_failed_plan_install_preserves_previous_backup(tmp_path, monkeypatch):
+    import pytest
+    from pct.pannelli_pronti.preparazione import prepara_database
+
+    studio_db = _studio(tmp_path)
+    backup = tmp_path / "backup-cli"
+    first = prepara_database(str(studio_db), backup_dir=backup, applica=True)
+    _schema_notifiche(studio_db)
+    def fail(*args, **kwargs):
+        raise RuntimeError("installazione interrotta")
+    monkeypatch.setattr(revisioni, "installa", fail)
+    with pytest.raises(RuntimeError, match="installazione interrotta"):
+        prepara_database(str(studio_db), backup_dir=backup, applica=True)
+    assert (backup / f"studio-{first['firma'][:16]}" / "studio.db").is_file()
+
+
+def test_retention_rejects_corrupt_current_copy_and_preserves_foreign_database(tmp_path):
+    import json
+    import shutil
+    import pytest
+    from pct.pannelli_pronti.preparazione import prepara_database, tieni_ultimo_backup
+
+    studio_db = _studio(tmp_path)
+    backup = tmp_path / "backup-cli"
+    first = prepara_database(str(studio_db), backup_dir=backup, applica=True)
+    current = backup / f"studio-{first['firma'][:16]}"
+    previous = backup / ("studio-" + "0" * 16)
+    shutil.copytree(current, previous)
+    foreign = backup / ("studio-" + "1" * 16)
+    shutil.copytree(current, foreign)
+    manifest = json.loads((foreign / "manifest.json").read_text())
+    manifest["source"] = str(tmp_path / "other-studio.db")
+    (foreign / "manifest.json").write_text(json.dumps(manifest))
+    (current / "studio.db").write_bytes(b"corrupt")
+    with pytest.raises(RuntimeError, match="non riscontrato"):
+        tieni_ultimo_backup(backup, str(studio_db), first["firma"])
+    assert previous.is_dir() and foreign.is_dir()
+
+
+def test_two_preparations_of_same_database_share_one_verified_backup(tmp_path, monkeypatch):
+    from concurrent.futures import ThreadPoolExecutor
+    from threading import Event
+    from pct.pannelli_pronti.preparazione import prepara_database
+    from scripts import query_index_backup
+
+    studio_db = _studio(tmp_path)
+    entered, release, second_started, duplicate = Event(), Event(), Event(), Event()
+    native = query_index_backup.verified_backup
+    calls = []
+    def backup(*args):
+        calls.append(True)
+        if len(calls) > 1:
+            duplicate.set()
+        entered.set()
+        assert release.wait(5)
+        return native(*args)
+    monkeypatch.setattr(query_index_backup, "verified_backup", backup)
+    def prepare(second=False):
+        if second:
+            second_started.set()
+        return prepara_database(str(studio_db), backup_dir=tmp_path / "backup", applica=True)
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        first = pool.submit(prepare)
+        try:
+            assert entered.wait(5)
+            second = pool.submit(prepare, True)
+            assert second_started.wait(5)
+            assert not duplicate.wait(0.2)
+        finally:
+            release.set()
+        results = [first.result(), second.result()]
+    assert sum(result["cambiato"] for result in results) == 1
+    assert len(calls) == 1

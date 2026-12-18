@@ -92,10 +92,19 @@ def _ensure_lex_unit_stubs() -> None:
     if "web" in sys.modules and hasattr(sys.modules["web"], "app"):
         return
 
-    # Stub per psycopg2 e altre dipendenze C/DB non installate nell'env test isolato
-    for name in ("psycopg2", "psycopg2.extras", "psycopg2.pool"):
-        if name not in sys.modules:
-            _stub(name)
+    # Un driver installato deve restare reale anche nei test Lex: i test SQL
+    # non possono essere raccolti contro moduli fittizi per effetto dell'ordine.
+    postgres_available = True
+    try:
+        for name in ("psycopg2", "psycopg2.extras", "psycopg2.pool"):
+            importlib.import_module(name)
+    except ModuleNotFoundError as exc:
+        if exc.name not in {"psycopg2", "psycopg2.extras", "psycopg2.pool"}:
+            raise
+        postgres_available = False
+        for name in ("psycopg2", "psycopg2.extras", "psycopg2.pool"):
+            if name not in sys.modules:
+                _stub(name)
 
     # Stub per pct sotto-moduli che importano psycopg2 prima che pct.__init__ carichi
     def _make_pct_stub(subname: str, **attrs):
@@ -149,12 +158,16 @@ def _ensure_lex_unit_stubs() -> None:
             return dsn
         return _database_config_to_dsn_stub(config.get("TENANT_DATABASE_CONFIG"))
 
-    _make_pct_stub("storage_postgres", build_postgres_dsn=_build_postgres_dsn_stub, PostgresStudioDB=None)
-    _make_pct_stub(
-        "postgres_runtime_support",
-        database_config_to_dsn=_database_config_to_dsn_stub,
-        resolve_runtime_postgres_dsn=_resolve_runtime_postgres_dsn_stub,
-    )
+    if postgres_available:
+        importlib.import_module("pct.storage_postgres")
+        importlib.import_module("pct.postgres_runtime_support")
+    else:
+        _make_pct_stub("storage_postgres", build_postgres_dsn=_build_postgres_dsn_stub, PostgresStudioDB=None)
+        _make_pct_stub(
+            "postgres_runtime_support",
+            database_config_to_dsn=_database_config_to_dsn_stub,
+            resolve_runtime_postgres_dsn=_resolve_runtime_postgres_dsn_stub,
+        )
 
     try:
         importlib.import_module("pct.legal_intelligence")

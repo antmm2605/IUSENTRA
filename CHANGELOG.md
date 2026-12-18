@@ -1,3 +1,139 @@
+## 2.499.0 — Lex parla: turni di parola come in una telefonata
+
+- Fine del turno più naturale: dopo una risposta breve («sì», «domani») Lex risponde dopo 0,7 secondi di pausa (prima 0,9); una domanda articolata può ancora contenere una pausa di un secondo prima di RG e anno (attesa 1,1 secondi, prima 1,3); invariata la rettifica che interrompe Lex per dettare il numero di ruolo (fino a 1,4 secondi).
+- Soglia della voce adattata al rumore della stanza: il fondo si stima nei primi 320 ms e segue i minimi del segnale. Con la soglia fissa un rumore costante (traffico, ventola, aula) sembrava parlato e Lex aspettava fino a 14 secondi prima di rispondere.
+
+## 2.498.0 — Lex parla: costi della mediazione e Guida pratica solo se davvero pertinente
+
+- «Quanto costa una mediazione da 50.000 euro?»: Lex calcola le spese dell’organismo con `pct/mediazione_dm150.py` (D.M. 150/2023, artt. 28, 30 e 31) e le dice per ciascuna parte: spese di avvio, primo incontro, totale senza accordo e caso più oneroso con l’accordo, oltre IVA; riconosce la mediazione obbligatoria o demandata (importi ridotti di un quinto) e chiede il valore della lite se manca.
+- Guida pratica a voce: la scheda si usa solo se copre almeno due terzi dei concetti della domanda; una domanda sulla prima udienza dopo la riforma Cartabia non riceve più la scheda sull’appello.
+
+## 2.497.0 — Lex parla: la prima frase non si perde più e le procedure dalla Guida pratica
+
+- Voce: la prima porzione della risposta veniva coperta dall’apertura dell’uscita audio del telefono (altoparlante, Bluetooth, cambio di instradamento quando si apre il microfono per le interruzioni). Ora la lettura parte con un attacco di silenzio di 0,45 secondi (`conAttacco`), attende che l’audio sia davvero attivo e, nella conversazione a voce, che il microfono si sia aperto (al più 800 ms). La voce del telefono, dopo la frase d’attesa, riparte con una breve pausa invece di perdere l’inizio.
+- Nuovo `web/services/lex_colloquio_guide.py`: quando Lex AI non ha una risposta verificata su una procedura («come si nomina un CTU?», «come notifico un atto via PEC?», «entro quanto si propone appello civile?»), Lex risponde con la scheda curata più pertinente della Guida pratica dello studio, citando gli articoli su cui si fonda; se nessuna scheda è pertinente con sicurezza non aggiunge nulla.
+- Lessico: «30 GG» diventa «30 giorni»; inammissibile, improcedibile, nullo detti in tono normale.
+
+## 2.496.0 — Lex parla: consultazioni della pratica e linguaggio forense
+
+- Nuovo `web/services/lex_colloquio_consultazioni.py`: le domande parlate sulla pratica diventano i comandi deterministici di Lex AI, con il fascicolo di cui si parla. «Cosa manca per depositare?» legge la checklist di deposito (D.M. 44/2011 artt. 12 e 14), «ci sono notifiche da fare?» il presidio delle notifiche (L. 53/1994), «ricevute del deposito» le ricevute PEC.
+- Panoramica: parti della causa (assistito, controparte e difensore, giudice, consulente d’ufficio) e singoli ruoli («chi è l’avvocato di controparte?», «chi è il CTU?») dal fascicolo; modelli di atto per materia dal catalogo dei modelli; preventivi in attesa e accettati.
+- Linguaggio forense a voce (`lessico_forense`): Cassazione civile/penale e Sezioni Unite, sezioni in numero romano, sentenza/ordinanza «numero … del …», lettera, «e seguenti», cosiddetto, testo unico, giudice di pace, consulente di parte, contributo unificato, cassa forense, forme societarie, avvocato e dottor, «la dottoressa».
+- Esiti tecnici detti come da un collaboratore: controlli prima del deposito (blocchi, avvisi, profilo da confermare), assenza di dati o di notifiche, profilo non abilitato, archivio delle norme non raggiungibile; se Lex AI non ha una risposta verificata lo dice invece di leggere il quadro dello studio.
+- Il colloquio riconosce l’ordine solo quando il verbo apre la frase: «come si fa la notifica?» è una domanda, non un’operazione.
+
+## 2.495.0 — Lex parla: panoramica dello studio e conversazione professionale
+
+- Nuovo `web/services/lex_colloquio_panoramica.py` (sola lettura, stessi permessi del colloquio): numero di clienti, pratiche aperte, pratiche di un cliente con seguito «e Laura Bianchi?», documenti del fascicolo di cui si parla, agenda del giorno e «sono libero martedì pomeriggio?», scadenze perentorie, fatturato del periodo, fatture da incassare, ore lavorate e attività registrate (solo dell'utente che parla), stato dell'ultimo deposito telematico.
+- Ore a voce: «registra due ore di studio sulla pratica Rossi» propone la registrazione e la esegue solo dopo il «sì» dell'avvocato, tramite il comando governato del timesheet di Lex AI.
+- «Prepara un preventivo per una causa da …» va al calcolatore dei compensi (D.M. 55/2014); il seguito sul contributo unificato non viene più scambiato per un compenso.
+- Voce: si dà sempre del Lei, le scelte numerate diventano una domanda breve («Intende procedimento civile o penale?»), niente ripetizioni in coda, «oggi»/«domani» detti per esteso, citazioni e «Fonte ufficiale» non lette; «come notifico…» è posto a Lex AI in forma impersonale.
+- Il deposito a voce scatta solo sull'ordine («deposita la memoria»), non sulle domande («cosa manca per depositare?»).
+
+## 2.494.1 — Di nuovo la schermata di chiamata con il motore originale di Lex
+
+- Sul telefono il colloquio con Lex torna una chiamata a schermo intero (`web/static/js/lex-chiamata.js`): avatar, durata, stato («Ti ascolto…», «Lex sta parlando»), sottotitoli con la frase detta, tasti Muto e Testo e tasto rosso per riagganciare. Il motore resta quello originale (`lex-colloquio.js`, voce e interruzioni comprese): la schermata ne comanda i pulsanti.
+
+## 2.494.0 — Colloquio con Lex: voce verificata all’ascolto, risposte aperte e operazioni a voce
+
+- Voce verificata all’ascolto: banco con la voce di produzione (Piper it_IT-paola-medium) e un riconoscitore indipendente (faster-whisper); comprensibilità media 90% su 32 risposte reali. Correzioni emerse: le PEC si dicono «messaggi di posta certificata», le settimane «questa settimana» / «la prossima settimana», «c.» nei titoli delle pratiche «contro», «la controparte è il Comune di Bari», «che scade lunedì 21 dicembre», recapiti in frase completa, elenchi di PEC brevi (il più recente per esteso, degli altri il mittente).
+- Risposte aperte di Lex AI (provate con il modello di produzione gemma3:1b): a voce la sezione che risponde alla domanda (Termini per «entro quanto», Cosa fare per «cosa devo fare», altrimenti la Conclusione); niente intestazioni, note di metodo, percorsi o doppia punteggiatura; il fascicolo dell’udienza citata o dell’unica udienza del giorno passa a Lex AI.
+- Operazioni a voce (`lex_colloquio_comandi`): crea e sposta scadenze, sposta appuntamenti, registra attività, prepara bozze di PEC, email, SMS e WhatsApp, con date dette a voce («entro il 15 gennaio», «martedì alle 12»), scelta della pratica quando il nome è ambiguo e conferma esplicita; il deposito telematico resta all’avvocato perché richiede la firma digitale.
+- «sì, confermo» senza operazioni in sospeso riceve una risposta chiara; consigli, differenze, termini e «come si calcola» passano a Lex AI.
+
+## 2.493.1 — Bundle React allineato alla versione
+
+- Ricompilato il bundle pubblicato dopo l’aggiornamento della versione in `frontend/package.json` (provenienza del bundle verificata dalla CI).
+
+## 2.493.0 — Colloquio con Lex: conversazione da telefonata, PEC, operazioni confermate a voce e compensi
+
+- Seguiti naturali (`lex_colloquio_seguiti`): dopo un’udienza «a che ora?», «chi è il giudice?», «il cliente come lo chiamo?»; dopo le PEC «cosa dice quella del tribunale di Trani?» (oggetto, testo e allegati, senza segnarla come letta); «la conclusionale è perentoria?».
+- PEC: riconosce «quante PEC devo ancora leggere?»; «la prossima settimana» non è più scambiata per «la prossima udienza»; «no, intendevo dopodomani» e i giorni della settimana restano sull’argomento; «Edilsud contro il Comune» trova la pratica.
+- Operazioni a voce (`lex_colloquio_operazioni`): «fissami un appuntamento con Mario Rossi domani alle 16» diventa il comando governato di Lex AI; Lex riepiloga e chiede «Confermo?», e la conferma monouso parte solo dopo un «sì» esplicito; chiede giorno e ora se mancano.
+- Compensi a voce: calcolatore nativo D.M. 55/2014 con procedimento e valore riconosciuti dalla frase e ricalcolo per complessità.
+- Voce: «un’udienza», «è mercoledì 23 dicembre», un solo impegno senza ripetere il giorno, «dal Tribunale di Bari», «dottoressa», telefoni cifra per cifra, indirizzi PEC leggibili, importi «euro 48.300,00»; congedi e ringraziamenti da persona.
+- Ponte: un rifiuto delle guardie di Lex AI diventa una frase cortese, mai un errore tecnico.
+- Documentazione: `docs/LEX_COLLOQUIO_VOCALE.md`.
+
+## 2.492.0 — Colloquio vocale con Lex: conversazione naturale e accesso a tutto il gestionale
+
+- Voce naturale (`web/services/lex_voce_naturale.py`): accanto alla risposta scritta, precisa, il colloquio restituisce la versione parlata (`voice`) con «oggi», «domani», «giovedì 24 dicembre», orari e importi detti a voce e frasi da telefonata («Oggi non ha udienze in agenda, esclusi i procedimenti a trattazione scritta»).
+- Ponte verso Lex AI (`web/services/lex_colloquio_ponte.py`): le domande che il colloquio non tratta (calcoli, contributo unificato, compensi, preventivi, fatture, giurisprudenza, redazione e ogni altra funzione) passano al motore completo di Lex AI con gli stessi permessi, guardie e limiti della chat; i seguiti restano a Lex AI e la cronologia dei turni viaggia nel contesto firmato.
+- Delle risposte di Lex AI si dice solo la parte discorsiva; dettagli e fonti restano scritti. Frase d’attesa «Un attimo, faccio il calcolo» per i calcoli.
+
+## 2.491.1 — Ripristino del colloquio vocale di Lex
+
+- L'icona telefono della top bar apre il colloquio vocale originale di Lex (motore /api/dashboard/lex-colloquio, sintesi vocale propria, pronuncia giuridica, interruzioni e contesto tra i turni), ripristinato nella shell dello studio dopo la sostituzione della 2.491.0.
+- Senza il pulsante flottante «Parla con Lex · riepilogo»; sul telefono il colloquio si apre a schermo intero come una chiamata.
+
+## 2.491.0 — Esci su mobile e chiamata con Lex
+
+- Esci funziona anche su mobile: il token di sicurezza si legge al momento del tocco e un token scaduto non blocca più l'uscita (resta il controllo d'origine). Nel menu mobile profilo ed Esci stanno subito sotto il marchio.
+- Nuova chiamata con Lex: icona telefono nella top bar (desktop e mobile). Su telefono si apre una schermata di chiamata a schermo intero con durata, muto, interrompi, testo e riaggancia; su desktop un pannello.
+- Dialogo a turni con il vero motore di Lex e la cronologia: Lex saluta, risponde a voce frase per frase, legge solo la parte discorsiva (dettagli e fonti restano scritti), riapre il microfono da solo e chiude quando saluti.
+- Sostituisce nella shell dello studio il vecchio «Parla con Lex · riepilogo», che leggeva solo il riepilogo.
+
+## 2.490.42 — Crescita degli archivi e copie di sicurezza
+
+- Riconosce il pilota vocale verificato durante la manutenzione delle cache Docker e conserva contenitori, immagini e volumi.
+
+- Elimina le chiavi scadute della cache quando pubblica una nuova lettura dello stesso fascicolo, senza toccare altri studi o fascicoli.
+- Riusa la versione documentale corrente quando testo, pagine, provenienza del motore e avvisi non sono cambiati.
+- Applica anche dal rilascio la conservazione del solo ultimo backup dei contatori, dopo il commit e la verifica della copia corrente.
+
+## 2.490.41 — Letture incrementali, prove PEC e originali notificati
+
+- Registra prenotazioni, esiti e revisioni per fonte e motore; riusa le letture positive e limita il recupero alle fonti modificate o agli esiti mancanti.
+- Consegna i dati ai destinatari SQL con ricevute persistenti, controllo di concorrenza e riferimenti alle fonti correnti.
+- Distingue invio, accettazione, consegna e deposito della prova; correla atto, tentativo e destinatario prima di completare una scadenza automatica.
+- Conserva i byte degli originali inviati e i riferimenti PEC; la ripresa di una conferma interrotta non avvia un secondo invio.
+- Lex consulta testi salvati e riferimenti degli originali notificati senza avviare OCR o riaprire gli originali.
+- Mantiene i permessi della ricerca e tutti i gate di isolamento, copertura, CI e deploy. Prove dettagliate nel rapporto di verifica.
+
+## 2.490.40 — Permessi coerenti nella ricerca dello studio
+
+- Applica permessi di dominio, condivisioni correnti, visibilità privata e stato del documento prima della quota in ricerca, suggerimenti, ricerca rapida e recupero dati di Lex.
+- Allinea anche il bootstrap React ai permessi amministrativi e serve localmente gli stessi CSS e font Bootstrap, con impronte verificate sulle release ufficiali. Evita chiamate a statistiche e verifiche documentali prive dei rispettivi permessi.
+- Risolve identità, studio e archivio delle richieste Lex dal contesto autenticato; non accetta un percorso alternativo proposto dalla domanda.
+- Le GET interrogano l'indice in sola lettura; statistiche e ricostruzione dell'indice richiedono il permesso amministrativo. L'interfaccia distingue indice da preparare e ricerca senza corrispondenze.
+- Aggiunge regressioni FTS/LIKE e HTTP con apertura e scaricamento dei documenti sintetici, oltre a un collaudo browser della pagina e della ricerca rapida.
+- Corregge il riferimento passato a Docker Buildx history inspect, con regressione riprodotta e prova sul daemon sintetico del runner. Mantiene i controlli di provenienza prima della pulizia.
+- Conserva tutti i gate di CI, copertura, isolamento e deploy. Le prove sintetiche non costituiscono conferma del contenuto degli archivi di produzione.
+
+## 2.490.39 — Conservazione dei backup temporanei
+
+- Conserva la cartella dei backup temporanei quando il suo contenuto e la copertura di una nuova copia non sono verificati; il deploy non la elimina ricorsivamente.
+- Mantiene distinta la pulizia riuscita dalla pulizia completa e conserva le prove tecniche necessarie al ripristino.
+- Aggiunge regressioni per impedire cancellazioni non attribuite durante il deploy; tutti i controlli di rilascio restano obbligatori.
+
+## 2.490.38 — 09/12/2026
+
+- Corregge la lettura delle dimensioni della cache Buildx, distinguendo byte e rappresentazioni SI arrotondate; mantiene i controlli su identità, risorse in uso e appartenenza al progetto.
+- Condivide il parser tra verifica preventiva e ricevuta successiva; le stime restano esplicite e lo spazio libero è misurato sul filesystem.
+- Il riepilogo attesta backup e HTTPS soltanto quando gli step sono riusciti; il bundle React ricostruito in CI deve coincidere con quello versionato.
+
+## 2.490.37 — 09/12/2026
+
+- Corregge i formati degli inventari dei container e della cronologia build usati dalla manutenzione del deploy, che nella 2.490.36 si interrompeva prima del backup. Mantiene il blocco della pulizia quando non sono verificabili identità del daemon e servizi in esecuzione.
+- Verifica i formatter con la CLI Docker reale, il motore standard dei template Go e dati sintetici. Le risposte della cronologia non valide bloccano la pulizia; restano invariati soglie del backup, archivi, volumi e immagini protette.
+
+## 2.490.36 — 09/12/2026
+
+- Predispone il recupero della sola cache di build Docker inutilizzata prima del backup e dopo il deploy, previa identificazione del daemon IUSENTRA. La verifica dello spazio richiesto per il backup resta invariata.
+- Conserva le protezioni di archivi, volumi, immagini in uso e di ripristino; il recupero dello spazio produce una ricevuta verificabile, distinta dall'esito della distribuzione.
+
+## 2.490.35 — 08/12/2026
+
+- Allinea gli override delle dipendenze frontend alle correzioni di sicurezza di glob, hono, minimatch, ws e cross-spawn, rimuovendo i vincoli che impedivano l'aggiornamento automatico.
+- Il deploy verifica nuovamente commit e servizi prima della manutenzione e produce una ricevuta con inventari, immagini obsolete rimosse, backup conservati, cache e socket verificati. Le risorse non attribuibili restano esplicitamente distinte dalle rimozioni riuscite.
+- Conserva la correzione della Ricerca Studio della 2.490.34 e i relativi controlli di isolamento, visibilità, ordinamento e paginazione.
+
+## 2.490.34 — 08/12/2026
+
+- Ricerca Studio applica il limite dopo i controlli di visibilità: i risultati privati di altri utenti non nascondono più quelli consultabili successivi, sia con FTS sia con LIKE.
+- Lex seleziona e pagina i risultati dopo i controlli correnti su clienti, soggetti, fascicoli, documenti e collegamenti. Lettura a blocchi, ordinamento stabile e cache limitate alla richiesta; nessuna migrazione o reindicizzazione richiesta.
+- Regressioni su isolamento degli studi, proprietà dei risultati, metadati invalidi, paginazione, ranking e carico delle query. Test aggiuntivi coprono i due percorsi della ricerca unificata segnalati dal gate di copertura precedente, senza modificarne soglie o regole.
+
 ## 2.490.33 — 04/12/2026
 
 - In Cerca nello studio, il filtro per categoria funziona anche dopo il riferimento al fascicolo.

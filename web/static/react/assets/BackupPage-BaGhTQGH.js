@@ -1,0 +1,1 @@
+import{t as e}from"./ImpostazioniPage-Bs9pJGnL.js";import{en as t}from"./lettura-fascicolo-CAvVvyly.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as BackupPage};

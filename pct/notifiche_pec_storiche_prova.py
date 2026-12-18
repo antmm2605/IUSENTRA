@@ -82,13 +82,15 @@ class EsitoSpedizione:
     atti: list[dict] = field(default_factory=list)  # {"documento_id", "file", "titolo", "sha256", "copia_attestata"}
     destinatari: list[str] = field(default_factory=list)
     data_consegna: str = ""  # giorno (Europe/Rome) comune a tutte le consegne
+    esiti_destinatari: list[dict] = field(default_factory=list)
+    esiti_negativi: list[dict] = field(default_factory=list)
 
     def come_dizionario(self) -> dict:
         return {k: v for k, v in self.__dict__.items()}
 
 
 def _id(valore: object) -> str:
-    return re.sub(r"[\s<>]+", "", str(valore or "")).casefold()
+    return str(valore or "").strip().strip("<>")
 
 
 def _indirizzi(valori: Iterable[str]) -> frozenset[str]:
@@ -139,6 +141,39 @@ def _blocco_atto(testo: str, nome_file: str) -> str:
     return seguito[:len(nome_file) + fine.start()] if fine else seguito
 
 
+def esamina_invio(invio: Invio, leggi_relata_file: LettoreRelata) -> dict:
+    """Estrae una volta metadati, impronte e lettura firmata della relata dai byte inviati.
+
+    Il risultato deriva soltanto da questi byte e dal verificatore della firma. Il
+    runtime lo conserva nello studio e lo riusa solo con la stessa impronta fonte.
+    Non contiene gli allegati né costituisce, da solo, prova di consegna.
+    """
+    messaggio = _PARSER.parsebytes(invio.raw)
+    allegati = _allegati(messaggio)
+    relate = []
+    for nome, data in allegati:
+        if "relata" not in nome.casefold():
+            continue
+        try:
+            lettura = leggi_relata_file(data, nome)
+            dati = {"testo": lettura.testo, "firma_integra": lettura.firma_integra,
+                    "codice_fiscale_firmatario": lettura.codice_fiscale_firmatario}
+            errore = False
+        except Exception:
+            dati, errore = {}, True
+        relate.append({"file": nome, "sha256": _sha(data), "lettura": dati, "errore": errore})
+    return {
+        "riferimento": invio.riferimento, "fonte": invio.fonte, "sha256": _sha(invio.raw),
+        "message_id": str(messaggio["Message-ID"] or "").strip(),
+        "mittenti": sorted(_indirizzi(messaggio.get_all("From", []))),
+        "destinatari": sorted(_indirizzi(messaggio.get_all("To", []) + messaggio.get_all("Cc", []))),
+        "oggetto": " ".join(str(messaggio["Subject"] or "").split()),
+        "bcc": bool(messaggio.get_all("Bcc")),
+        "allegati": [{"file": nome, "sha256": _sha(data)} for nome, data in allegati],
+        "impronta_allegati": _sha(b"".join(data for _, data in allegati)), "relate": relate,
+    }
+
+
 def prova_spedizioni(
     ricevute: Iterable[EsitoRicevuta],
     invii: Iterable[Invio],
@@ -147,6 +182,7 @@ def prova_spedizioni(
     documenti: Mapping[str, str],
     leggi_relata_file: LettoreRelata,
     originali: Mapping[str, Invio] | None = None,
+    invii_esaminati: Iterable[dict] = (),
 ) -> list[EsitoSpedizione]:
     """Una prova (o un dubbio motivato) per ogni spedizione L. 53/1994 di cui ci sono ricevute verificate.
 
@@ -160,13 +196,15 @@ def prova_spedizioni(
     per_msgid: dict[str, list[EsitoRicevuta]] = {}
     for esito in verificate:
         per_msgid.setdefault(_id(esito.ricevuta.message_id), []).append(esito)
-    invii_per_msgid: dict[str, list[tuple[Invio, EmailMessage]]] = {}
-    for invio in invii:
+    invii_per_msgid: dict[str, list[dict]] = {}
+    preparati = list(invii_esaminati)
+    for invio in [*invii, *(originali or {}).values()]:
         try:
-            messaggio = _PARSER.parsebytes(invio.raw)
+            preparati.append(esamina_invio(invio, leggi_relata_file))
         except Exception:
             continue
-        invii_per_msgid.setdefault(_id(messaggio["Message-ID"]), []).append((invio, messaggio))
+    for invio in preparati:
+        invii_per_msgid.setdefault(_id(invio.get("message_id")), []).append(invio)
     per_impronta: dict[str, list[str]] = {}
     for documento, impronta in documenti.items():
         if impronta:
@@ -175,48 +213,96 @@ def prova_spedizioni(
     for msgid, gruppo in sorted(per_msgid.items()):
         if not msgid or not any(r.ricevuta.notifica_l53 for r in gruppo):
             continue  # una ricevuta senza oggetto di notificazione non è una notifica (art. 3-bis, c. 4)
-        candidati = invii_per_msgid.get(msgid, [])
-        originale = (originali or {}).get(msgid)
-        if originale is not None:
-            try:
-                candidati = candidati + [(originale, _PARSER.parsebytes(originale.raw))]
-            except Exception:
-                pass
-        esiti.append(_prova(msgid, gruppo, candidati, casella, per_impronta, leggi_relata_file))
+        esiti.append(_prova(msgid, gruppo, invii_per_msgid.get(msgid, []), casella, per_impronta))
     return esiti
 
 
-def _prova(msgid, gruppo, candidati, casella, per_impronta, leggi_relata_file) -> EsitoSpedizione:
+def _riscontro_ricevuta(esito: EsitoRicevuta) -> dict:
+    r = esito.ricevuta
+    return {"riferimento": esito.riferimento, "sha256": esito.impronta, "data": r.data.isoformat(),
+            "tipo": r.tipo, "message_id": r.message_id, "identificativo": r.identificativo,
+            "ricevuta_message_id": esito.message_id_ricevuta,
+            "destinatario": r.consegna, "destinatari": sorted(r.destinatari),
+            "errore": r.errore, "descrizione_errore": r.descrizione_errore,
+            "verifica_crittografica": True, "gestore": esito.firmatario.get("soggetto", "")}
+
+
+def _consegna_destinatario(destinatario, gruppo, rac, impronte):
+    """Esiti riferiti allo stesso destinatario: un negativo non si estende agli altri."""
+    proprie = [r for r in gruppo if r.ricevuta.consegna == destinatario
+               and r.ricevuta.tipo in {"avvenuta-consegna", "errore-consegna", "preavviso-errore-consegna"}]
+    proprie = sorted(proprie, key=lambda r: r.riferimento)
+    # Copie della stessa certificazione non sono nuove consegne.
+    distinte = {}
+    for r in proprie:
+        chiave = (r.ricevuta.tipo, r.ricevuta.identificativo, r.ricevuta.data,
+                  r.ricevuta.destinatari, r.ricevuta.impronte, r.ricevuta.errore)
+        distinte.setdefault(chiave, r)
+    proprie = list(distinte.values())
+    esito = {"pec": destinatario, "stato": "mancante", "prova_completa": False,
+             "ancore_verificate": False, "ricevute": [_riscontro_ricevuta(r) for r in proprie],
+             "motivo": f"Manca la ricevuta di avvenuta consegna verificata per {destinatario}."}
+    coerenti = all(r.ricevuta.identificativo == rac.ricevuta.identificativo
+                   and r.ricevuta.data >= rac.ricevuta.data and r.ricevuta.destinatari == rac.ricevuta.destinatari
+                   for r in proprie)
+    positive = [r for r in proprie if r.ricevuta.tipo == "avvenuta-consegna"]
+    negative = [r for r in proprie if r.ricevuta.tipo == "errore-consegna"]
+    preavvisi = [r for r in proprie if r.ricevuta.tipo == "preavviso-errore-consegna"]
+    discordi = not coerenti or len(positive) > 1 or bool(positive and negative)
+    if positive and positive[0].ricevuta.impronte != impronte:
+        discordi = True
+    if discordi:
+        esito.update(stato="discordante", motivo=f"Ricevute discordanti per {destinatario}.")
+    elif negative:
+        esito.update(stato="negativo", motivo=f"Mancata consegna verificata per {destinatario}.")
+    elif positive:
+        esito.update(stato="da_verificare", motivo="")
+        rdac = positive[0]
+        consegna = {**_riscontro_ricevuta(rdac), "destinatario": destinatario,
+                    "data_perfezionamento": _giorno_roma(rdac.ricevuta.data), "prova_completa": False}
+        return esito, consegna
+    elif preavvisi:
+        esito.update(stato="preavviso", motivo=f"Preavviso di ritardo, senza consegna verificata per {destinatario}.")
+    return esito, None
+
+
+def _prova(msgid, gruppo, candidati, casella, per_impronta) -> EsitoSpedizione:
     esito = EsitoSpedizione(msgid=msgid)
+    esito.esiti_negativi = [_riscontro_ricevuta(r) for r in gruppo
+                            if r.ricevuta.tipo in {"non-accettazione", "errore-consegna"}]
 
     def dubbio(motivo: str) -> EsitoSpedizione:
         esito.motivo = motivo
         return esito
 
     # 1. Il messaggio inviato dallo studio.
-    propri = [(i, m) for i, m in candidati if _indirizzi(m.get_all("From", [])) == {casella}]
-    # Prima la copia di Inviati o dei documenti; senza, l'originale certificato dentro la ricevuta completa.
-    distinti = {_sha(i.raw): (i, m) for i, m in propri if i.fonte != "ricevuta_completa"} or \
-        {_sha(i.raw): (i, m) for i, m in propri if i.fonte == "ricevuta_completa"}
+    propri = [i for i in candidati if set(i.get("mittenti") or ()) == {casella}]
+    # Prima la copia di Inviati o dei documenti; senza, l'originale certificato.
+    ordinati = sorted(propri, key=lambda i: (i["fonte"] != "casella", i["riferimento"]), reverse=True)
+    distinti = {i["sha256"]: i for i in ordinati if i["fonte"] != "ricevuta_completa"} or \
+        {i["sha256"]: i for i in ordinati if i["fonte"] == "ricevuta_completa"}
     if not distinti:
         return dubbio("Manca il messaggio inviato dallo studio (cartella Inviati, copia tra i documenti o originale "
                       "nella ricevuta completa del gestore) con lo stesso identificativo delle ricevute.")
-    # Copie identiche della stessa spedizione contano una volta; contenuti diversi non sono univoci.
-    if len({_sha(b"".join(d for _, d in _allegati(m))) for i, m in distinti.values()}) != 1:
+    if len({(i["impronta_allegati"], tuple(i["destinatari"]), i["oggetto"], i["bcc"])
+            for i in distinti.values()}) != 1:
         return dubbio("Il messaggio inviato con questo identificativo non è univoco: allegati diversi.")
-    invio, messaggio = sorted(distinti.values(), key=lambda v: (v[0].fonte != "casella", v[0].riferimento))[0]
-    if not e_notificazione_l53(str(messaggio["Subject"] or "")):
+    invio = sorted(distinti.values(), key=lambda i: (i["fonte"] != "casella", i["riferimento"]))[0]
+    if not e_notificazione_l53(invio["oggetto"]):
         return dubbio("Il messaggio inviato non ha l'oggetto della notificazione ai sensi della L. 53/1994 (art. 3-bis, comma 4).")
-    if messaggio.get_all("Bcc"):
+    if invio["bcc"]:
         return dubbio("Il messaggio inviato ha destinatari in copia nascosta: la notifica non è ricostruibile.")
-    indirizzati = _indirizzi(messaggio.get_all("To", []) + messaggio.get_all("Cc", []))
-    allegati = _allegati(messaggio)
-    impronte = frozenset(_sha(d) for _, d in allegati)
-    esito.invio = {"riferimento": invio.riferimento, "fonte": invio.fonte, "sha256": _sha(invio.raw),
-                   "message_id": str(messaggio["Message-ID"] or "").strip() or f"<{msgid}>", "oggetto": " ".join(str(messaggio["Subject"] or "").split()),
-                   "destinatari": sorted(indirizzati)}
+    indirizzati = frozenset(invio["destinatari"])
+    allegati = invio["allegati"]
+    impronte = frozenset(a["sha256"] for a in allegati)
+    esito.invio = {k: invio[k] for k in ("riferimento", "fonte", "sha256", "message_id", "oggetto", "destinatari")}
     # 2. L'accettazione.
-    accettazioni = {r.ricevuta.identificativo: r for r in gruppo if r.ricevuta.tipo == "accettazione"}
+    if any(r.ricevuta.tipo == "non-accettazione" for r in gruppo):
+        return dubbio("La spedizione contiene un avviso verificato di non accettazione; le ancore comuni non sono complete.")
+    accettazioni = {}
+    for r in sorted(gruppo, key=lambda r: r.riferimento):
+        if r.ricevuta.tipo == "accettazione":
+            accettazioni.setdefault((r.ricevuta.identificativo, r.ricevuta.data, r.ricevuta.destinatari), r)
     if not accettazioni:
         return dubbio("Manca la ricevuta di accettazione verificata del gestore per questa spedizione.")
     if len(accettazioni) != 1:
@@ -229,35 +315,24 @@ def _prova(msgid, gruppo, candidati, casella, per_impronta, leggi_relata_file) -
         return dubbio("I destinatari certificati nell'accettazione non coincidono con quelli del messaggio inviato.")
     esito.invio["destinatari_non_certificati"] = sorted(indirizzati - destinatari)
     esito.identificativo = rac.ricevuta.identificativo
-    esito.accettazione = {"riferimento": rac.riferimento, "sha256": rac.impronta, "data": rac.ricevuta.data.isoformat(),
-                          "identificativo": rac.ricevuta.identificativo, "gestore": rac.firmatario.get("soggetto", "")}
-    # 3. Una consegna completa per ogni destinatario.
+    esito.accettazione = _riscontro_ricevuta(rac)
+    # 3. Ogni destinatario conserva il proprio esito; prima delle ancore comuni non è ancora prova completa.
     consegne = []
     for destinatario in sorted(destinatari):
-        proprie = {r.impronta: r for r in gruppo if r.ricevuta.tipo == "avvenuta-consegna"
-                   and r.ricevuta.consegna == destinatario}
-        valide = [r for r in proprie.values() if r.ricevuta.identificativo == rac.ricevuta.identificativo
-                  and r.ricevuta.data >= rac.ricevuta.data and r.ricevuta.destinatari == destinatari]
-        if not valide:
-            return dubbio(f"Manca la ricevuta di avvenuta consegna verificata per {destinatario}.")
-        if len(valide) != 1:
-            return dubbio(f"Più ricevute di avvenuta consegna diverse per {destinatario}: consegna non univoca.")
-        rdac = valide[0]
-        if rdac.ricevuta.impronte != impronte:
-            return dubbio(f"La ricevuta completa di consegna a {destinatario} non contiene gli stessi allegati inviati.")
-        consegne.append({"destinatario": destinatario, "riferimento": rdac.riferimento, "sha256": rdac.impronta,
-                         "data": rdac.ricevuta.data.isoformat(), "gestore": rdac.firmatario.get("soggetto", "")})
-    giorni = {_giorno_roma(r.ricevuta.data) for r in gruppo if r.ricevuta.tipo == "avvenuta-consegna"
-              and any(c["sha256"] == r.impronta for c in consegne)}
+        stato, consegna = _consegna_destinatario(destinatario, gruppo, rac, impronte)
+        esito.esiti_destinatari.append(stato)
+        if consegna:
+            consegne.append(consegna)
+    giorni = {c["data_perfezionamento"] for c in consegne}
     # 4. La relata, firmata e con gli stessi destinatari.
-    relate = [(nome, data) for nome, data in allegati if "relata" in nome.casefold()]
+    relate = invio["relate"]
     if len(relate) != 1:
         return dubbio("Il messaggio inviato non contiene uno e un solo file di relata di notifica.")
-    nome_relata, dati_relata = relate[0]
-    try:
-        lettura = leggi_relata_file(dati_relata, nome_relata)
-    except Exception:
+    relata = relate[0]
+    nome_relata, sha_relata = relata["file"], relata["sha256"]
+    if relata["errore"]:
         return dubbio("La relata non è leggibile.")
+    lettura = LetturaRelata(**relata["lettura"])
     sottoscritto = _SOTTOSCRITTO.search(lettura.testo or "")
     if not lettura.firma_integra:
         return dubbio("La relata non è firmata digitalmente o la firma non è integra.")
@@ -270,22 +345,38 @@ def _prova(msgid, gruppo, candidati, casella, per_impronta, leggi_relata_file) -
     if not destinatari <= indirizzi_relata or not indirizzi_relata <= indirizzati:
         return dubbio("Gli indirizzi dei destinatari nella relata non coincidono con quelli della consegna.")
     # Il ruolo di ciascun destinatario (Avvocatura, difensore, amministrazione) decide gli effetti verso la P.A.
-    voci = voci_relata(_blocco_destinatari(lettura.testo or ""))
+    blocco = _blocco_destinatari(lettura.testo or "")
+    voci = voci_relata(blocco)
+    per_indirizzo = {}
+    for parte in re.split(r"(?m)^\s*\d+\)\s*-\s*", blocco)[1:]:
+        for indirizzo in {a.strip(".;,").casefold() for a in _INDIRIZZO_RELATA.findall(parte)}:
+            per_indirizzo.setdefault(indirizzo, []).append(" ".join(parte.split()))
+    occorrenze = [a.strip(".;,").casefold() for a in _INDIRIZZO_RELATA.findall(blocco)]
+    identita = {}
+    for indirizzo in sorted(indirizzi_relata):
+        parti = per_indirizzo.get(indirizzo) or [voci.get(indirizzo, "")]
+        codici_voci = [{v.upper() for v in re.findall(
+            r"\b(?:C\.?\s*F\.?|codice\s+fiscale)\s*[:.]?\s*([A-Z0-9]{16}|\d{11})\b", parte, re.I)} for parte in parti]
+        codici = set().union(*codici_voci)
+        univoca = occorrenze.count(indirizzo) == 1 or (len(codici) == 1 and all(len(c) == 1 for c in codici_voci))
+        voce = " ".join(parti)
+        ruoli = {ruolo_destinatario(indirizzo, p) for p in parti}
+        identita[indirizzo] = {"ruolo": next(iter(ruoli)) if len(ruoli) == 1 else "altro",
+                               "voce_relata": voce[:300], "identita_univoca": univoca,
+                               "codice_fiscale": next(iter(codici)) if univoca and len(codici) == 1 else ""}
     for consegna in consegne:
-        voce = voci.get(consegna["destinatario"], "")
-        consegna["ruolo"] = ruolo_destinatario(consegna["destinatario"], voce)
-        consegna["voce_relata"] = voce[:300]
+        consegna.update(identita[consegna["destinatario"]])
     atti_relata, nomi_destinatari = leggi_relata(lettura.testo or "")
-    esito.relata = {"file": nome_relata, "sha256": _sha(dati_relata), "codice_fiscale": sottoscritto.group(1).upper(),
-                    "documento_id": next(iter(per_impronta.get(_sha(dati_relata), [])), ""), "destinatari": nomi_destinatari,
+    esito.relata = {"file": nome_relata, "sha256": sha_relata, "codice_fiscale": sottoscritto.group(1).upper(),
+                    "documento_id": next(iter(per_impronta.get(sha_relata, [])), ""), "destinatari": nomi_destinatari,
                     "destinatari_non_consegnati": sorted(indirizzi_relata - destinatari)}
     # 5. Gli atti della relata, nel fascicolo con la stessa impronta del file consegnato.
     per_nome = {}
-    for nome, data in allegati:
-        per_nome.setdefault(chiave_nome(nome), []).append(data)
+    for allegato in allegati:
+        per_nome.setdefault(chiave_nome(allegato["file"]), set()).add(allegato["sha256"])
     atti = []
     for voce in atti_relata:
-        file_consegnati = {_sha(d) for d in per_nome.get(chiave_nome(voce["file"]), [])}
+        file_consegnati = per_nome.get(chiave_nome(voce["file"]), set())
         if len(file_consegnati) != 1:
             continue
         impronta = next(iter(file_consegnati))
@@ -295,14 +386,26 @@ def _prova(msgid, gruppo, candidati, casella, per_impronta, leggi_relata_file) -
                          "copia_attestata": bool(re.search(r"\bcopia\b", blocco, re.IGNORECASE) and _ATTESTAZIONE_COPIA.search(blocco))})
     if not atti:
         return dubbio("Nessun atto elencato nella relata è nel fascicolo con la stessa impronta del file consegnato.")
-    esito.atti, esito.consegne, esito.destinatari = atti, consegne, sorted(destinatari)
-    if len(giorni) != 1:
-        return dubbio("Le consegne ai destinatari sono avvenute in giorni diversi: la decorrenza non è univoca.")
-    esito.data_consegna = next(iter(giorni))
-    esito.provata = True
+    esito.atti, esito.consegne, esito.destinatari = atti, consegne, sorted(indirizzi_relata)
+    for consegna in consegne:
+        consegna["prova_completa"] = bool(consegna["identita_univoca"])
+    consegnati = {c["destinatario"] for c in consegne if c["prova_completa"]}
+    for voce in esito.esiti_destinatari:
+        voce.update(identita.get(voce["pec"], {}), ancore_verificate=True)
+        if not voce.get("identita_univoca"):
+            voce.update(stato="discordante", motivo="Identità del destinatario non univoca nella relata.")
+        elif voce["pec"] in consegnati:
+            voce.update(stato="consegnato", prova_completa=True)
+    for indirizzo in sorted(indirizzi_relata - destinatari):
+        esito.esiti_destinatari.append({"pec": indirizzo, "stato": "non_certificato", "prova_completa": False,
+            "ancore_verificate": True, "ricevute": [], "motivo": "Destinatario della relata non certificato nell'accettazione.",
+            **identita[indirizzo]})
+    esito.provata = all(v["prova_completa"] for v in esito.esiti_destinatari)
+    esito.data_consegna = next(iter(giorni)) if esito.provata and len(giorni) == 1 else ""
+    esito.motivo = " ".join(v["motivo"] for v in esito.esiti_destinatari if not v["prova_completa"])
     return esito
 
 
 NORMA = f"{NORMA_L53}, commi 3-5; D.P.R. 68/2005, artt. 6 e 9"
 
-__all__ = ["EsitoSpedizione", "Invio", "LetturaRelata", "NORMA", "prova_spedizioni"]
+__all__ = ["EsitoSpedizione", "Invio", "LetturaRelata", "NORMA", "esamina_invio", "prova_spedizioni"]

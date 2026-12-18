@@ -310,28 +310,48 @@ def test_parti_lette_e_confronto_con_il_fascicolo():
 
 
 def test_consegna_parti_crea_soggetti_senza_doppioni(tmp_path, monkeypatch):
+    import hashlib
     from types import SimpleNamespace
 
+    from pct.registro_letture import Oggetto
     from pct.soggetti import GestioneSoggetti
+    from tests.test_web_bootstrap import _cfg_web, _write_studio_config
+    from web.app import create_app
     from web.services import parti_lette_runtime
+    from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
 
+    _write_studio_config(tmp_path / "config" / "studio.json")
+    app = create_app({
+        **_cfg_web(tmp_path),
+        "MULTI_TENANT": False,
+        "REGISTRO_LETTURE_DB": str(tmp_path / "intelligence" / "registro_letture.db"),
+        "SENTENZA_ECONOMIC_DB": str(tmp_path / "economico" / "sentenza_economic.db"),
+    })
     gestione = GestioneSoggetti(str(tmp_path / "soggetti.json"), str(tmp_path / "parti.json"))
     aggiornati: dict = {}
     monkeypatch.setattr(parti_lette_runtime, "_completa_intestazione", lambda fascicolo, voci: aggiornati.update({v.nome: v.ruolo for v in voci}) or {})
     fascicolo = SimpleNamespace(id="F1", nome_cliente="Giulia Verdi", controparte="", avvocato_controparte="")
     fatti = fatti_parti(CITAZIONE, origine="nativo", avvocati_studio=["Carlo Bianchi"])
-    for indice, fatto in enumerate(fatti):
-        fatto.id = f"f{indice}"
-        fatto.oggetto_id = "doc1"
-    certi = [f for f in fatti if f.verifica == "verificata"]
-    esiti = {e["fatto_id"]: e for e in parti_lette_runtime.consegna_parti(fascicolo, certi, gestione=gestione)}
-    verdi = next(f for f in certi if f.valore == "Verdi Giulia")
-    assert esiti[verdi.id]["stato"] == "non_pertinente"  # è il cliente
-    parti = {(p.ruolo.value, s.nome_completo) for p, s in gestione.parti_fascicolo("F1")}
-    assert parti == {("ASSISTITO", "Neri Paolo"), ("CONTROPARTE", "Blu Franco")}
-    blu = next(s for _, s in gestione.parti_fascicolo("F1") if s.codice_fiscale == CF_BLU)
-    assert (blu.cognome, blu.nome) == ("Blu", "Franco")
-    # Seconda consegna: nessun doppione, i fatti risultano già consegnati.
-    di_nuovo = parti_lette_runtime.consegna_parti(fascicolo, certi, gestione=gestione)
-    assert len(gestione.tutti()) == 2
-    assert all(e["stato"] in {"consegnato", "non_pertinente"} for e in di_nuovo)
+    fonte = Oggetto(tipo="documento", oggetto_id="doc1", nome="citazione.txt",
+                    sha256=hashlib.sha256(CITAZIONE.encode("utf-8")).hexdigest())
+    with app.app_context():
+        registro, tenant = registro_corrente(), tenant_corrente()
+        try:
+            assert tenant == "single-studio"
+            registro.registra_inventario(tenant, fascicolo.id, [fonte])
+            registro.registra_fatti(tenant, fascicolo.id, fonte, "documenti", fatti)
+            certi = [f for f in registro.fatti(tenant, fascicolo.id, categoria="parte", verifiche=None)
+                     if f.verifica == "verificata"]
+            esiti = {e["fatto_id"]: e for e in parti_lette_runtime.consegna_parti(fascicolo, certi, gestione=gestione)}
+            verdi = next(f for f in certi if f.valore == "Verdi Giulia")
+            assert esiti[verdi.id]["stato"] == "non_pertinente"  # è il cliente
+            parti = {(p.ruolo.value, s.nome_completo) for p, s in gestione.parti_fascicolo("F1")}
+            assert parti == {("ASSISTITO", "Neri Paolo"), ("CONTROPARTE", "Blu Franco")}
+            blu = next(s for _, s in gestione.parti_fascicolo("F1") if s.codice_fiscale == CF_BLU)
+            assert (blu.cognome, blu.nome) == ("Blu", "Franco")
+            # Seconda consegna: nessun doppione, i fatti risultano già consegnati.
+            di_nuovo = parti_lette_runtime.consegna_parti(fascicolo, certi, gestione=gestione)
+            assert len(gestione.tutti()) == 2
+            assert all(e["stato"] in {"consegnato", "non_pertinente"} for e in di_nuovo)
+        finally:
+            registro.close()

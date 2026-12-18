@@ -656,7 +656,12 @@ class StudioLegale:
                 d["storage_key"] = Path(legacy_directory).name
             else:
                 d["storage_key"] = str(d.get("slug", "") or "")
-        return StudioLegale(**{k: v for k, v in d.items() if k in StudioLegale.__dataclass_fields__})
+        studio = StudioLegale(**{k: v for k, v in d.items() if k in StudioLegale.__dataclass_fields__})
+        # Il risolutore stretto delle letture deve vedere anche un valore che
+        # il modello storico ha normalizzato. Non è un campo serializzato:
+        # se la configurazione viene corretta, il marcatore non la sostituisce.
+        studio._registro_db_config_grezzo = (studio.db_config, dict(studio.db_config), legacy_db)
+        return studio
 
 
 # Slug riservato allo studio di prova creato dall'installazione locale. Decisione dell'avvocato del 19/11/2026:

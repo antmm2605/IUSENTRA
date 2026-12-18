@@ -214,6 +214,16 @@ def _chiudi_su_archivi_distinti(user, timer_id, repo, timesheet, scarta, descriz
     return timer, voce
 
 
+def _data_attivita(ended_at: str) -> str:
+    """Il timer salva in UTC, il riepilogo usa il giorno civile italiano."""
+    if not ended_at:
+        return datetime.now(ROME_TZ).date().isoformat()
+    end = datetime.fromisoformat(ended_at)
+    if end.tzinfo is not None:
+        end = end.astimezone(ROME_TZ)
+    return end.date().isoformat()
+
+
 def _crea_voce_timer(user: Any, timer: Any, timesheet: Any, *, id_voce: str = ""):
     minutes = contesto.minuti_da_secondi(int(timer.elapsed_seconds or 0))
     description = _clean_text(timer.description) or ACTIVITY_LABELS.get(timer.activity_type, "Attività")
@@ -224,7 +234,7 @@ def _crea_voce_timer(user: Any, timer: Any, timesheet: Any, *, id_voce: str = ""
         id_cliente=timer.client_id,
         id_utente=_user_id(user),
         username=_username(user),
-        data_attivita=(getattr(timer, "ended_at", "") or datetime.now(ROME_TZ).isoformat())[:10],
+        data_attivita=_data_attivita(getattr(timer, "ended_at", "")),
         fatturabile=True,
         stato=StatoTimesheet.APERTO,
         origine="timer-topbar",

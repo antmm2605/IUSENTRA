@@ -1,5 +1,15 @@
 # Percorso obbligatorio per arrivare alla risposta di Lex AI
 
+## Ricerca Studio 2.490.34 — 8 dicembre 2026
+
+`ricerca_studio_http_payload` passa i controlli del dominio al servizio prima
+del limite: risultati non condivisi, inesistenti, eliminati o con collegamenti
+non validi non occupano le pagine di Lex. La ricerca rimane sul solo indice
+dello studio corrente, aperto in sola lettura, con ranking e pagine da 8
+elementi. Specifica e prove: `RICERCA_STUDIO.md` e
+`VERIFICA_RICERCA_STUDIO_2026-12-08.md`. Nessuna acquisizione o lettura OCR è
+avviata dalla ricerca.
+
 Data di registrazione: 18 maggio 2026.
 
 Questo documento serve a impedire risposte generiche quando una domanda ha già

@@ -295,6 +295,114 @@ l'inventario, conservare le parti richieste dalle immagini e registrare
 spazio, elementi protetti ed eventuali problemi prima di chiudere il lavoro.
 Volumi, database, dati e progetti estranei restano esclusi.
 
+### Cache del daemon del deploy prima del backup e dopo il rilascio
+
+Dalla 2.490.36 il workflow esegue `cleanup_build_cache.py` dopo il controllo
+della CI, la protezione degli hotfix e la lettura del runtime, prima del
+backup preventivo. Il checkout remoto può ancora essere quello precedente:
+il workflow copia in `/tmp` soltanto l'helper della candidata verificata,
+lo esegue e rimuove quella copia. Il rapporto distingue SHA candidato e
+stato realmente in esecuzione. La stessa verifica viene ripetuta dopo il
+deploy, prima della ricevuta complessiva della manutenzione.
+
+Dalla 2.490.37 il template dei container usa il campo Go `ID` e confronta
+l'entrypoint come lista JSON esatta. Il formato della cronologia Buildx usa
+soltanto funzioni Go standard e trasporta in esadecimale i quattro campi
+tecnici selezionati, poi decodificati e validati dall'helper. Non richiede
+le funzioni aggiuntive disponibili soltanto nel formatter Docker.
+Il gate iniziale della CI esegue il client Docker reale contro un'API HTTP
+locale sintetica e il motore Go `text/template` usato da Buildx. Verifica
+anche campi facoltativi assenti e caratteri speciali; in GitHub Actions
+l'assenza degli strumenti richiesti fa fallire il controllo.
+
+La candidata 2.490.40 corregge anche il riferimento della cronologia:
+`history ls --format=json` restituisce `builder/nodo/id`, mentre
+`history inspect` interroga BuildKit con il solo ID del record. L'helper
+convalida prima tutte e tre le parti e conserva il builder esplicito; un
+errore di lookup resta bloccante. La
+[diagnosi in sola lettura del server](https://github.com/antmm2605/IUSENTRA/actions/runs/48244359804/job/148099029090)
+ha verificato Docker 29.4.1 e Buildx 0.33.0: sullo stesso record il riferimento
+completo fallisce con `no_record_found`, l'ID breve restituisce i campi
+previsti. Sul
+[runner della candidata](https://github.com/antmm2605/IUSENTRA/actions/runs/48248447947/job/148112621532)
+la regressione contro la baseline 39 fallisce per una sola asserzione;
+con la correzione, i tre moduli di manutenzione totalizzano 163 test passati
+in 21,41 secondi, inclusi i casi della registrazione specifica del pilot e un
+builder Docker/Buildx reale, isolato e temporaneo.
+Quel risultato riguarda questi controlli: non attesta un deploy sul server.
+
+Il pilot storico viene registrato in modo specifico, con prove ottenute
+dalla
+[seconda diagnosi in sola lettura](https://github.com/antmm2605/IUSENTRA/actions/runs/48245998643/job/148104504923).
+Sono riconosciuti esclusivamente il progetto `iusentra-offline-pilot`,
+i due container `iusentra-offline-pilot` e `iusentra-offline-pilot-worker`,
+i ruoli `web` e `worker`, e le rispettive impronte Compose registrate
+nell'helper. Devono coincidere anche il tag
+`iusentra-app:offline-pilot-integrated-20261116-r6`,
+l'ID immutabile
+`sha256:c04880779022c733c1f098d7d58ab76e13ad7545c46b72e7fbf6993fa846d70f`
+e i metadati OCI titolo IUSENTRA, versione 2.489.31 e revisione
+`3568b13b1c22ca5329a67e1433aee1ac03bcceb3`.
+Il commit e il Dockerfile di quella revisione sono presenti nel repository.
+Il campo OCI source è assente e la configurazione Compose non è risultata
+una fonte versionata verificabile: la registrazione non afferma il contrario.
+Un terzo servizio, lo stesso tag con un altro ID, un metadato assente o una
+qualunque discordanza lasciano il container non attribuito e bloccano la
+pulizia. Il controllo legge soltanto i metadati selezionati dell'immagine;
+non contatta GitHub dal server e non ferma né modifica il pilot.
+
+Il valore Size di Buildx può essere una stima SI già arrotondata:
+`bytes_estimated` e `reclaimable_bytes_estimated` lo dichiarano.
+Non confondere tali somme con lo spazio effettivamente liberato, che va
+riscontrato confrontando i byte liberi prima e dopo.
+
+L'helper identifica il daemon Unix locale e fissa esplicitamente contesto e
+builder negli inventari. Esamina lo stack e i metadati disponibili della
+build, rifiutando indicatori di progetti estranei, build attive o runtime
+discordanti. Sotto il lock del deploy rimuove soltanto la cache di build
+inutilizzata del daemon verificato. Non richiede una provenienza storica
+per ogni record per riconoscere il perimetro del server IUSENTRA, ma non
+scambia una semplice lista di ID per una prova di tale perimetro.
+
+La ricevuta registra inventari, byte della cache, spazio libero, decisioni,
+errori e confronto del runtime prima e dopo. Il prune non rimuove immagini,
+container, volumi, backup o dati applicativi. I record condivisi con immagini
+possono liberare meno spazio del loro totale nominale; la futura build può
+richiedere di rigenerare la cache eliminata.
+
+La verifica di capacità del backup resta invariata. Se la cache recuperata
+non basta, il backup continua a fermare il rilascio prima della sostituzione
+dei servizi: non si riducono margini, non si saltano le copie preventive e
+non si cancellano backup per ottenere spazio senza una verifica pertinente.
+
+### Ricevuta dopo il deploy
+
+Dalla 2.490.35 il workflow richiama `post_deploy_cleanup.py` dopo i controlli
+di salute della release. Il comando richiede lo SHA atteso e un percorso
+per il rapporto JSON; prima di rimuovere risorse confronta nuovamente il
+commit remoto e i servizi applicativi con la release distribuita.
+
+La ricevuta registra gli inventari tecnici prima e dopo, le immagini
+protette, l'esito della pulizia attribuita, i manifest dei backup strutturati,
+lo spazio disponibile e i socket di prodotto effettivamente verificabili.
+Le copie dei database operativi e gli archivi dei tenant non vengono letti
+o modificati dalla manutenzione. La retention dei backup rimane quella del
+backup preventivo verificato, senza cancellazioni aggiuntive per supposizione.
+
+Il solo inventario finale non autorizza un prune aggiuntivo: la cache è
+governata dal controllo del daemon descritto sopra. Eventuali residui
+reclaimable rimangono espliciti e impediscono di dichiarare completa la
+pulizia. Un socket attivo, un collegamento simbolico o un percorso non
+riconosciuto non viene rimosso. Un errore produce una ricevuta con esito non
+positivo.
+
+GitHub conserva `post-deploy-cleanup-<SHA>-<run>-<tentativo>` per 14 giorni,
+con i rapporti JSON della cache prima/dopo il rilascio, il rapporto complessivo
+e il log della pulizia delle immagini. Ogni tentativo
+usa un percorso remoto distinto, evitando ricevute vecchie nei rerun.
+Per attestare la manutenzione leggere
+le rimozioni e le risorse conservate del rapporto, oltre all'esito del job.
+
 
 ### Immagine verificata dopo il backup preventivo
 

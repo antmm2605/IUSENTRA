@@ -10,6 +10,7 @@ import { OPERATIONAL_REFRESH_RETRY, useOperationalRefresh } from '../hooks/useOp
 import { coversRevisionProof, type OperationalRevisions } from '../operationalRevisionProof'
 import { EconomicVerificationPanel } from './EconomicVerificationPanel'
 import { SourceDocumentModal } from './SourceDocumentModal'
+import { OriginaliNotificatiPanel } from './OriginaliNotificatiPanel'
 import { EconomicSourceWindow } from './EconomicSourceWindow'
 import { OperationalModal } from './OperationalModal'
 import { AvanzamentoCaricamento, caricaDocumentiConAvanzamento, type StatoCaricamento } from './fascicoli/caricaDocumenti'
@@ -10726,6 +10727,7 @@ function DetailPage({ id }:{id:string}) {
               onDone={refreshDetail}
               onError={failDetail}
             />
+            <OriginaliNotificatiPanel key={f.id || id} fascicoloId={f.id || id} active={lazyStatus.documenti === 'loaded'} revision={data.documents}/>
             {/* Prima l'elenco dei documenti; caricamento, scanner e riconoscimento del testo si aprono su richiesta. */}
             <details className="iu-fas-aggiungi-documenti" open={acquisizioneAperta || Boolean(documentoOcr) || !data.quickCounts.documenti}>
               <summary><UploadCloud size={15}/> Aggiungi documenti, scanner e riconoscimento del testo</summary>

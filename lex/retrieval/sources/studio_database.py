@@ -6,6 +6,7 @@ scarta le fonti legali gia' presidiate dagli adapter dedicati.
 
 from __future__ import annotations
 
+from contextlib import closing, contextmanager
 from typing import Any
 
 from lex.contracts import EvidenceItem
@@ -223,6 +224,66 @@ def _to_evidence(row: dict[str, Any], query: str) -> EvidenceItem | None:
     )
 
 
+@contextmanager
+def _search_backend(context: dict[str, Any], request: Any, internal_search):
+    """Nelle richieste usa solo identità e archivio risolti dal server."""
+    try:
+        from flask import g, has_request_context
+    except ImportError:
+        yield internal_search, _search_context(context, request)
+        return
+    if not has_request_context():
+        yield internal_search, _search_context(context, request)
+        return
+
+    try:
+        from pct.global_search.repository import GlobalSearchRepository
+        from pct.global_search.service import GlobalSearchService
+        from web.helpers import tenant_corrente
+        from web.services.global_search_access import criteri_ricerca_studio
+        from web.services.global_search_context import percorso_indice_ricerca_studio
+
+        user = g.get("utente_corrente")
+        user_id = _clean(getattr(user, "id", ""))
+        actor_ids = {user_id, _clean(getattr(user, "username", ""))}
+        actor_ids.discard("")
+        tenant = tenant_corrente()
+        tenant_id = _clean(getattr(tenant, "id", "") or getattr(tenant, "slug", "")) or "default"
+        aliases = {tenant_id, _clean(getattr(tenant, "id", "")), _clean(getattr(tenant, "slug", ""))}
+        aliases.discard("")
+        claimed_tenants = (_clean(context.get("tenant_id")), _clean(getattr(request, "tenant_id", "")))
+        authorized = bool(user_id and _clean(getattr(request, "user_id", "")) in actor_ids)
+        authorized = authorized and all(not claimed or claimed in aliases for claimed in claimed_tenants)
+        if not authorized:
+            raise PermissionError("Contesto di ricerca non autorizzato")
+        path = percorso_indice_ricerca_studio()
+        if not path.is_file():
+            raise FileNotFoundError("Indice di ricerca non disponibile")
+        allowed_types, result_filter = criteri_ricerca_studio(user)
+        allowed_types = [kind for kind in allowed_types if kind in _ALLOWED_ENTITY_TYPES]
+        if not allowed_types:
+            raise PermissionError("Nessun dominio consultabile")
+        repository = GlobalSearchRepository(path, read_only=True)
+    except Exception:
+        # Un errore di identità, tenant, percorso o visibilità non abilita il
+        # percorso programmatico privo del contesto della richiesta.
+        yield None, {}
+        return
+
+    with closing(repository):
+        service = GlobalSearchService(repository)
+        authorized_context = {"tenant_id": tenant_id}
+
+        def search_authorized(_context, query, limit):
+            payload = service.search(
+                authorized_context, query, entity_types=allowed_types, limit=limit,
+                user=user, result_filter=result_filter,
+            )
+            return payload["results"]
+
+        yield search_authorized, authorized_context
+
+
 class StudioDatabaseSource:
     """Retrieval operativo sui dati interni indicizzati da Ricerca Studio."""
 
@@ -247,25 +308,27 @@ class StudioDatabaseSource:
             or ""
         )
         query = _clean((queries or [None])[0] or getattr(request, "query", ""))
-        ctx = _search_context(context or {}, request)
-        seen: set[str] = set()
-        items: list[EvidenceItem] = []
-        for variant in _query_variants(query, workflow):
-            try:
-                rows = list(search_for_lex(ctx, variant, limit=self.limit) or [])
-            except Exception:
-                rows = []
-            for row in rows:
-                if not isinstance(row, dict):
-                    continue
-                evidence = _to_evidence(row, variant)
-                if evidence is None:
-                    continue
-                key = f"{evidence.source_type}:{evidence.source_id}:{evidence.title}"
-                if key in seen:
-                    continue
-                seen.add(key)
-                items.append(evidence)
-                if len(items) >= self.limit:
-                    return items
-        return items
+        with _search_backend(context or {}, request, search_for_lex) as (search, ctx):
+            if search is None:
+                return []
+            seen: set[str] = set()
+            items: list[EvidenceItem] = []
+            for variant in _query_variants(query, workflow):
+                try:
+                    rows = list(search(ctx, variant, limit=self.limit) or [])
+                except Exception:
+                    rows = []
+                for row in rows:
+                    if not isinstance(row, dict):
+                        continue
+                    evidence = _to_evidence(row, variant)
+                    if evidence is None:
+                        continue
+                    key = f"{evidence.source_type}:{evidence.source_id}:{evidence.title}"
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    items.append(evidence)
+                    if len(items) >= self.limit:
+                        return items
+            return items

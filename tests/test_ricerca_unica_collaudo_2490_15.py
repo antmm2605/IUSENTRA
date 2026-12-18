@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import time
 from pathlib import Path
+from threading import Event
 
 import pytest
 
@@ -213,6 +214,23 @@ def test_senza_riscaldamento_pronta_dopo_una_ricerca_intera_entro_il_limite(monk
     assert not ricerca_unica._gia_caldo({}, {})
     monkeypatch.setattr(altre_fonti, "modelli_pronti", lambda: False)
     assert not ricerca_unica._gia_caldo(ok, {"norme": 0.2})  # catalogo dei modelli ancora in preparazione
+
+
+@pytest.mark.parametrize("riscaldamento_avviato", [False, True])
+def test_ricerca_completa_aggiorna_la_prontezza_solo_senza_riscaldamento(monkeypatch, riscaldamento_avviato):
+    pronto = Event()
+    monkeypatch.setattr(ricerca_unica, "_PRONTO", pronto)
+    monkeypatch.setattr(ricerca_unica, "_RISCALDAMENTO_AVVIATO", riscaldamento_avviato)
+    modello = {"codice": "ricorso", "titolo": "Ricorso per decreto ingiuntivo", "materia": "Civile"}
+    monkeypatch.setattr(altre_fonti, "_MODELLI", [(modello, ["ricorso", "decreto", "ingiuntivo"])])
+
+    # La porta pubblica esegue il lavoro, raccoglie i risultati e decide la prontezza:
+    # chiamare soltanto _gia_caldo non prova che il processo esca dallo stato a freddo.
+    esito = ricerca_unica.cerca("decreto ingiuntivo", ["modelli"], config={})
+
+    assert esito["gruppi"]["modelli"]["stato"] == "ok"
+    assert [r["chiave"] for r in esito["gruppi"]["modelli"]["risultati"]] == ["modello:ricorso"]
+    assert pronto.is_set() is not riscaldamento_avviato
 
 
 def test_con_il_riscaldamento_avviato_lo_dichiara_solo_il_riscaldamento(monkeypatch):

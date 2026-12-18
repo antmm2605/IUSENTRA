@@ -231,6 +231,7 @@ class ObbligoNotifica:
     destinatari: list[dict[str, str]] = field(default_factory=list)
     calcoli: list[dict[str, Any]] = field(default_factory=list)
     dati_mancanti: list[dict[str, str]] = field(default_factory=list)
+    prova_esecuzione: dict[str, Any] = field(default_factory=dict)
 
     @property
     def chiave(self) -> str:
@@ -246,6 +247,7 @@ class ObbligoNotifica:
             "facoltativa": self.regola.facoltativa,
             "calcoli": list(self.calcoli),
             "dati_mancanti": list(self.dati_mancanti),
+            "prova_esecuzione": dict(self.prova_esecuzione),
         }
 
 
@@ -383,7 +385,7 @@ def _destinatari_completi(prova: dict[str, Any], destinatari: list[dict[str, str
         return True
     nominati = [_parole_nome(nome) for nome in prova.get("destinatari", ()) if _parole_nome(nome)]
     attesi = [_parole_nome(d.get("nome", "")) for d in destinatari]
-    return bool(attesi) and all(atteso and any(atteso <= nome or nome <= atteso for nome in nominati) for atteso in attesi)
+    return bool(attesi) and all(atteso and atteso in nominati for atteso in attesi)
 
 
 def _notificato(regola: RegolaNotifica, documento: DocumentoCatalogato, contesto: dict[str, Any],
@@ -410,7 +412,16 @@ def _sentenza_notificata(obbligo: "ObbligoNotifica", prova: dict[str, Any], cont
     """Sentenza notificata: termine breve, passaggio in giudicato e, contro la P.A., i 120 giorni (pct.sentenza_notificata)."""
     from pct.sentenza_notificata import termini_dalla_notifica
 
-    data = str(prova.get("data") or prova.get("data_consegna") or "")[:10]
+    data = str(prova.get("data_consegna") or prova.get("data") or "")[:10]
+    if prova.get("tipo_verifica") in {"ricevute_gestore", "correlazione_testuale"}:
+        data = (str(prova.get("data_consegna") or "")[:10]
+                if prova.get("idonea_calcolo_termini") and prova.get("data_consegna_univoca") else "")
+    if not data:
+        obbligo.motivo = (
+            "Invio e consegna risultano dai riscontri archiviati. Le decorrenze processuali "
+            "richiedono la verifica della specifica notifica e delle date dei destinatari."
+        )
+        return
     if contesto.get("termini_sentenza_nei_riscontri") or obbligo.documento.giurisdizione == "amministrativo":
         momento = f" del {_data_it(data)}" if _data_it(data) else ""
         obbligo.motivo = (
@@ -464,6 +475,7 @@ def obblighi_del_fascicolo(documenti: Iterable[DocumentoCatalogato], parti: Iter
             prova = _notificato(regola, documento, contesto, obbligo.destinatari)
             if prova:
                 obbligo.stato, obbligo.motivo = STATO_NOTIFICATO, "Prova verificata per questo atto e per tutti i destinatari."
+                obbligo.prova_esecuzione = dict(prova)
                 if regola.id == "sentenza_notifica_breve":
                     _sentenza_notificata(obbligo, prova, contesto, oggi)
             elif obbligo.stato == STATO_DA_NOTIFICARE and (incompleta := _motivo_prova_incompleta(documento, contesto)):

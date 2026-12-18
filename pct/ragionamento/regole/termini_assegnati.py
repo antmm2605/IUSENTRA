@@ -253,7 +253,30 @@ def _scadenza(ctx: Contesto, termine: TermineAssegnato, codice: str) -> tuple[da
                             evento="udienza fissata dal giudice", norma=norma, prudenziale=dello_studio)
         return giorno(calcolo.scadenza), {"termine": calcolo}, dubbi
     if termine.formula.startswith("da_"):
-        _evento, giorni = termine.formula[3:].split(":")
+        from pct.decorrenze_notifica import descrivi_motivi, seleziona_notifica
+        evento, giorni = termine.formula[3:].split(":", 1)
+        if evento == "notifica":
+            copie = {atto.id, *atto.copie} if atto else set()
+            pertinenti = [e for e in ctx.decorrenze_notifica
+                          if e.get("fascicolo_id") == ctx.fascicolo_id and e.get("atto_documento_id") in copie]
+            selected = seleziona_notifica(pertinenti, fascicolo_id=ctx.fascicolo_id)
+            if selected.data is None:
+                return None, {}, [Dubbio(
+                    "decorrenza_notifica_da_qualificare", descrivi_motivi(selected.motivi),
+                    "la prova corrente riferita all'atto e al destinatario, con la conferma professionale della decorrenza",
+                    termine.fonte)]
+            base = selected.data
+            fonte = selected.fonti[0]
+            calcolo = in_avanti(
+                base, int(giorni), rito=ctx.rito, oggi=ctx.oggi, perentorio=termine.perentorio,
+                evento=f"notifica del provvedimento a {fonte['destinatario_pec']}", norma=norma)
+            calcolo.fonti_trasmissione = sorted({f["fonte_id"] for f in selected.fonti})
+            calcolo.fonti_decorrenza = list(selected.fonti)
+            return giorno(calcolo.scadenza), {"termine": calcolo}, dubbi
+        if evento != "comunicazione":
+            return None, {}, [Dubbio(
+                "evento_decorrenza_non_supportato", "L'evento di partenza del termine non è identificato.",
+                "l'evento indicato dal provvedimento, distinto da notifica e comunicazione", termine.fonte)]
         comunicazione = comunicazione_di(atto, ctx.comunicazioni) if atto else None
         base = giorno(comunicazione.data) if comunicazione else None
         if base is None:

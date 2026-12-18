@@ -20,10 +20,33 @@ RELEASE_COMPOSE = "deploy/hetzner/docker-compose.portainer-release.yml"
 REPOSITORY = "https://github.com/antmm2605/IUSENTRA.git"
 
 
+def expected_web_user(environment):
+    value = environment.get("IUSENTRA_WEB_UID_GID") or "0:0"
+    if value not in {"0:0", "100:101"}:
+        raise RuntimeError("Identità Compose del web non supportata")
+    return value
+
+
 def stack_environment(compose_text, environment, repo, sha):
     """Only forward variables referenced by Compose, never the full shell."""
     names = set(re.findall(r"(?<!\$)\$\{([A-Za-z_][A-Za-z0-9_]*)", compose_text))
     values = {name: environment[name] for name in names if name in environment}
+    web_user = expected_web_user(environment)
+    web_db = environment.get("IUSENTRA_WEB_NORMATTIVA_DB", "")
+    web_index = environment.get("IUSENTRA_WEB_NORMATTIVA_VETTORI_DIR", "")
+    if web_db or web_index:
+        match = re.fullmatch(r"(/data/normativa/\.lex-read-catalogue/gen-[0-9a-f]{20})/normattiva\.sqlite", web_db)
+        if web_user != "100:101" or not match or web_index != match[1] + "/vettori_normattiva":
+            raise ValueError("Il web richiede una coppia Normattiva verificata nella stessa generazione")
+        library = environment.get("PCT_CODICI_LEGGI_DB", "")
+        if not re.fullmatch(r"/data/normativa/(?:[A-Za-z0-9_.-]+/)*(?:codici_leggi|biblioteca-storica)\.sqlite", library) or ".." in Path(library).parts:
+            raise ValueError("Specificare il percorso canonico indipendente della Biblioteca")
+    voice = environment.get("IUSENTRA_WEB_LEX_PRIVATE_DEMO") or "0"
+    transport = environment.get("IUSENTRA_WEB_LEX_PRIVATE_DEMO_TRANSPORT") or "portainer-bind"
+    if voice not in {"0", "1"} or transport != "portainer-bind":
+        raise ValueError("Configurazione della prova vocale non valida")
+    if voice == "1" and web_user != "100:101":
+        raise ValueError("La prova vocale è riservata al servizio web senza privilegi")
     values.update({
         "COMPOSE_PROFILES": environment.get("COMPOSE_PROFILES", ""),
         "IUSENTRA_APP_IMAGE": f"iusentra-app:{sha}",
@@ -73,6 +96,14 @@ def verify_release_containers(expected_image):
             raise RuntimeError(f"Immagine non aggiornata: {service}")
         if service == "app" and container["Name"] != "/iusentra-app":
             raise RuntimeError("Nome container applicativo non canonico")
+        if service == "app" and expected_web_user(os.environ) == "100:101":
+            if container["Config"].get("User") != "100:101":
+                raise RuntimeError("Il servizio web non usa l'identità di release attesa")
+            cmd = ["docker", "exec", ids[0], "id"]
+            effective_uid = subprocess.check_output([*cmd, "-u"], text=True).strip()
+            effective_gid = subprocess.check_output([*cmd, "-g"], text=True).strip()
+            if (effective_uid, effective_gid) != ("100", "101"):
+                raise RuntimeError("Il servizio web non è in esecuzione come utente applicativo")
         healthy = healthy and container.get("State", {}).get("Health", {}).get("Status") == "healthy"
     return healthy
 

@@ -30,31 +30,19 @@ CHIAVE_PERCORSO = "REGISTRO_LETTURE_DB"
 
 
 def percorso_registro(paths: Mapping[str, Any] | None = None) -> str:
-    """Il database del registro dello studio: da `data_paths`, altrimenti accanto ai fascicoli."""
-    mappa = dict(paths or {})
-    if not mappa and has_app_context():
-        mappa = dict(getattr(g, "data_paths", {}) or {})
-        if not mappa:
-            mappa = {CHIAVE_PERCORSO: current_app.config.get(CHIAVE_PERCORSO, ""), "FASCICOLI_DB": current_app.config.get("FASCICOLI_DB", "")}
-    esplicito = str(mappa.get(CHIAVE_PERCORSO) or "").strip()
-    if esplicito:
-        return esplicito
-    fascicoli = str(mappa.get("FASCICOLI_DB") or "./data/fascicoli/fascicoli.json").strip()
-    return str(Path(fascicoli).resolve().parent.parent / "intelligence" / "registro_letture.db")
+    from .registro_letture_context import percorso_registro as resolve
+    return resolve(paths)
 
 
 def _dsn_postgres(paths: Mapping[str, Any] | None = None) -> str:
-    try:
-        from pct.postgres_runtime_support import resolve_runtime_postgres_dsn
-
-        return resolve_runtime_postgres_dsn(env_url_keys=("IUSENTRA_REGISTRO_LETTURE_DSN",))
-    except Exception:
-        return ""
-
+    from .registro_letture_context import postgres_dsn
+    return postgres_dsn(paths)
 
 def registro_per_percorsi(paths: Mapping[str, Any] | None = None, *, sola_lettura: bool = False) -> RegistroLetture:
-    options = {"read_only": True} if sola_lettura else {}
-    return RegistroLetture(percorso_registro(paths), postgres_dsn=_dsn_postgres(paths), **options)
+    from .registro_letture_context import configura_proprieta_legacy, risolvi_registro, sola_lettura_richiesta
+    path, dsn = risolvi_registro(paths)
+    registry = RegistroLetture(path, postgres_dsn=dsn, read_only=sola_lettura_richiesta(sola_lettura))
+    return configura_proprieta_legacy(registry, paths)
 
 
 def registro_corrente(*, sola_lettura: bool = False) -> RegistroLetture:
@@ -70,7 +58,8 @@ def registro_corrente(*, sola_lettura: bool = False) -> RegistroLetture:
             registries = g._registri_letture_richiesta = {}
         if key not in registries:
             options = {'read_only': True} if sola_lettura else {}
-            registries[key] = RegistroLetture(path, postgres_dsn=dsn, **options)
+            from .registro_letture_context import configura_proprieta_legacy
+            registries[key] = configura_proprieta_legacy(RegistroLetture(path, postgres_dsn=dsn, **options))
         return registries[key]
     if sola_lettura:
         return registro_per_percorsi(None, sola_lettura=True)
@@ -113,12 +102,8 @@ def connessione_registro(registry):
 
 def tenant_corrente() -> str:
     """Lo stesso identificativo di studio usato dall'indice documentale."""
-    try:
-        from web.services.document_intelligence_runtime import document_ai_tenant_id
-
-        return document_ai_tenant_id()
-    except Exception:
-        return "single-studio"
+    from .registro_letture_context import tenant_corrente as resolve
+    return resolve()
 
 
 def utente_corrente_id() -> str:
@@ -332,10 +317,7 @@ class ImpronteContenuto:
             return ""
         if archivio in self._cache:
             return self._cache[archivio]
-        try:
-            sha = self._registro.impronta_contenuto(self._tenant, "documento", archivio)
-        except Exception:
-            sha = ""
+        sha = self._registro.impronta_contenuto(self._tenant, "documento", archivio)
         self._cache[archivio] = sha
         return sha
 
@@ -344,14 +326,11 @@ class ImpronteContenuto:
         sha = str(sha256 or "").strip().lower()
         if not archivio or not sha:
             return
+        self._registro.registra_impronta_contenuto(
+            self._tenant, self._fascicolo, "documento", str(getattr(documento, "id", "") or ""),
+            sha256=sha, sha256_archivio=archivio, dimensione=dimensione,
+        )
         self._cache[archivio] = sha
-        try:
-            self._registro.registra_impronta_contenuto(
-                self._tenant, self._fascicolo, "documento", str(getattr(documento, "id", "") or ""),
-                sha256=sha, sha256_archivio=archivio, dimensione=dimensione,
-            )
-        except Exception as exc:
-            logger.debug("Impronta contenuto non registrata: %s", exc)
 
 
 def impronte_contenuto(fascicolo_id: str, *, registro: RegistroLetture | None = None, sola_lettura: bool = False) -> ImpronteContenuto | None:

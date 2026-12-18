@@ -6,8 +6,10 @@ from uuid import uuid4
 from typing import Any, Callable, Mapping
 
 from .identity import normalize_pec, recipient_identity_key
+from .recipient_attempt import TentativoSuperato
 from .models import (
     PresidioStatus,
+    TERMINAL_STATUSES,
     ReceiptKind,
     canonical_json,
     normalize_failure_attribution,
@@ -98,26 +100,21 @@ class PecNotificationReconciler:
         key = envelope.recipient_key()
         with self.repository.connection() as conn:
             row = conn.execute(
-                """
-                SELECT * FROM pec_legal_notification_recipients
-                WHERE tenant_id=? AND presidio_id=? AND recipient_identity_key=?
-                """,
-                (self.repository.tenant_id, envelope.presidio_id, key),
-            ).fetchone()
-            if row is None and envelope.recipient_address:
-                row = conn.execute(
-                    """
-                    SELECT * FROM pec_legal_notification_recipients
-                    WHERE tenant_id=? AND presidio_id=? AND pec_address=?
-                    ORDER BY updated_at DESC, id DESC LIMIT 1
-                    """,
-                    (
-                        self.repository.tenant_id,
-                        envelope.presidio_id,
-                        normalize_pec(envelope.recipient_address),
-                    ),
-                ).fetchone()
-        return dict(row) if row is not None else None
+                "SELECT * FROM pec_legal_notification_recipients "
+                "WHERE tenant_id=? AND presidio_id=? AND recipient_identity_key=?",
+                (self.repository.tenant_id, envelope.presidio_id, key)).fetchone()
+            if row is not None:
+                return dict(row)
+            if not envelope.recipient_address:
+                return None
+            sql = ("SELECT * FROM pec_legal_notification_recipients "
+                   "WHERE tenant_id=? AND presidio_id=? AND pec_address=?")
+            params = [self.repository.tenant_id, envelope.presidio_id, normalize_pec(envelope.recipient_address)]
+            if envelope.recipient_fiscal_id:
+                sql += " AND UPPER(REPLACE(fiscal_id, ' ', ''))=?"
+                params.append("".join(envelope.recipient_fiscal_id.split()).upper())
+            rows = conn.execute(sql + " ORDER BY id LIMIT 2", tuple(params)).fetchall()
+            return dict(rows[0]) if len(rows) == 1 else None
 
     def _unmatched(self, envelope: NotificationReceiptEnvelope, reason: str) -> dict[str, Any]:
         payload = envelope.to_internal_dict()
@@ -164,6 +161,8 @@ class PecNotificationReconciler:
         failed = int(counts.get("recipients_failed") or 0)
         rac = int(counts.get("recipients_rac") or 0)
         sent = int(counts.get("recipients_sent") or 0)
+        if int(counts.get("recipients_conflicted") or 0):
+            return PresidioStatus.NEEDS_REVIEW
         if total > 0 and delivered == total:
             return PresidioStatus.DELIVERY_COMPLETE
         if delivered:
@@ -183,16 +182,31 @@ class PecNotificationReconciler:
         actor: str = "pec-reconciler",
         expected_presidio_id: str | None = None,
     ) -> dict[str, Any]:
+        try:
+            with self.repository.atomic():
+                return self._process(envelope, actor=actor, expected_presidio_id=expected_presidio_id)
+        except TentativoSuperato:
+            return self._unmatched(envelope, "Il tentativo corrente è cambiato: ricevuta conservata per verifica.")
+
+    def _process(self, envelope, *, actor, expected_presidio_id):
         envelope.validate()
         direct_proof = envelope.kind == ReceiptKind.PROOF_DEPOSIT and bool(envelope.presidio_id)
+        acceptance_recipients = []
         if direct_proof:
             recipient = None
         elif envelope.kind == ReceiptKind.SENT:
             recipient = self._recipient_for_sent(envelope)
+        elif envelope.kind == ReceiptKind.RAC and not envelope.recipient_address:
+            acceptance_recipients = self.repository.recipients_for_acceptance(
+                original_message_id=envelope.original_message_id,
+                presidio_id=expected_presidio_id or envelope.presidio_id)
+            recipient = acceptance_recipients[0] if acceptance_recipients else None
         else:
             recipient = self.repository.find_recipient_for_receipt(
                 original_message_id=envelope.original_message_id,
                 pec_address=envelope.recipient_address,
+                fiscal_id=envelope.recipient_fiscal_id,
+                presidio_id=expected_presidio_id or envelope.presidio_id,
             )
         presidio_id = envelope.presidio_id if direct_proof else ""
         if recipient is not None:
@@ -204,18 +218,21 @@ class PecNotificationReconciler:
         if direct_proof:
             self.repository.get_presidio(presidio_id)
 
+        with self.repository.connection() as conn:
+            presidio = self.repository._presidio_row(conn, presidio_id, lock=True)
         recipient_id = "" if direct_proof else str(recipient["id"])
-        self._append_receipt_evidence(presidio_id, recipient_id, envelope)
-        if recipient_id:
-            self.repository.mark_recipient_event(
-                recipient_id,
-                kind=envelope.kind,
-                message_id=envelope.message_id,
-                failure_reason=envelope.failure_reason,
-                failure_attribution=envelope.resolved_failure_attribution(),
-                evidence=envelope.metadata,
-                occurred_at=envelope.occurred_at,
-            )
+        terminal = PresidioStatus(str(presidio["status"])) in TERMINAL_STATUSES
+        affected = acceptance_recipients or ([recipient] if recipient is not None else [None])
+        for item in affected:
+            item_id = str(item["id"]) if item is not None else ""
+            self._append_receipt_evidence(presidio_id, item_id, envelope)
+            if item_id and not (terminal and envelope.kind == ReceiptKind.SENT):
+                self.repository.mark_recipient_event(
+                    item_id, kind=envelope.kind, message_id=envelope.message_id,
+                    original_message_id=envelope.original_message_id,
+                    failure_reason=envelope.failure_reason,
+                    failure_attribution=envelope.resolved_failure_attribution(),
+                    evidence=envelope.metadata, occurred_at=envelope.occurred_at)
 
         if envelope.kind == ReceiptKind.PROOF_DEPOSIT:
             current_status = PresidioStatus(str(self.repository.get_presidio(presidio_id)["status"]))
@@ -238,6 +255,12 @@ class PecNotificationReconciler:
         else:
             target = self._aggregate_target(self.repository.recipient_counts(presidio_id))
             targets = (target,) if target is not None else ()
+            if target == PresidioStatus.DELIVERY_COMPLETE and presidio["status"] in {
+                PresidioStatus.PROOF_TO_DEPOSIT, PresidioStatus.PROOF_DEPOSITED,
+            }:
+                targets = ()
+        if terminal:
+            targets = ()
         transition_id = ""
         for target in targets:
             current = self.repository.get_presidio(presidio_id)

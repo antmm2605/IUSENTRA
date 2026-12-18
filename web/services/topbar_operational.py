@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from web.services.agenda_note_sostitutive import agenda_readings, written_hearing
+
 import re
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
@@ -34,6 +36,7 @@ from web.services.notifications_runtime import (
     current_user_id as _notification_user_id,
 )
 from web.services.global_search_context import costruisci_contesto_ricerca
+from web.services.global_search_access import criteri_ricerca_studio
 from web.helpers import (
     get_agenda,
     get_clienti,
@@ -445,11 +448,7 @@ def _global_search_db_path() -> Path:
 
 
 def _global_search_context() -> dict[str, Any]:
-    """Stesso contesto della pagina Ricerca.
-
-    Quando l'indice risulta vuoto la top bar lo ricostruisce: se qui mancasse
-    una sorgente, la ricostruzione la cancellerebbe dall'indice per tutti.
-    """
+    """Contesto completo per ricostruzioni esplicite, mai aperto dalle GET."""
 
     return costruisci_contesto_ricerca(
         tenant_id=_tenant_id(),
@@ -491,18 +490,23 @@ def global_search_payload(user: Any, query: str, limit: int = 20) -> dict[str, A
     if len(str(query or "")) > SEARCH_MAX_LENGTH:
         raise TopbarApiError("La ricerca supera la lunghezza massima consentita.", 400)
     safe_limit = max(1, min(int(limit or 20), 50))
-    repository = GlobalSearchRepository(_global_search_db_path())
+    tipi, consultabile = criteri_ricerca_studio(user)
+    path = _global_search_db_path()
+    if not path.is_file():
+        return {
+            "ok": True, "query": q, "total": 0, "results": [], "groups": [],
+            "indexing_required": True,
+        }
+    repository = GlobalSearchRepository(path, read_only=True)
     service = GlobalSearchService(repository)
     try:
-        # La ricerca interroga esclusivamente l'indice centrale. Costruire qui
-        # il contesto completo apriva invece tutti i repository dello studio a
-        # ogni battuta nella top bar, anche con un indice gia' popolato.
-        context = {"tenant_id": _tenant_id()}
-        stats = service.stats(context)
-        if stats.get("total", 0) == 0:
-            context = _global_search_context()
-            service.reindex(context)
-        raw = service.search(context, q, limit=safe_limit, user=user)
+        # Indice persistito e risoluzioni puntuali per l'accesso: nessuna
+        # ricostruzione o apertura di tutte le sorgenti durante la richiesta.
+        raw = service.search(
+            {"tenant_id": _tenant_id()}, q, limit=safe_limit, user=user,
+            entity_types=tipi, result_filter=consultabile,
+        ) if tipi else {"results": []}
+        indexing_required = not raw["results"] and not repository.has_documents(_tenant_id())
     finally:
         repository.close()
 
@@ -516,6 +520,7 @@ def global_search_payload(user: Any, query: str, limit: int = 20) -> dict[str, A
         "total": len(results),
         "results": results,
         "groups": [{"type": key, "items": value} for key, value in grouped.items()],
+        "indexing_required": indexing_required,
     }
 
 
@@ -569,14 +574,14 @@ def today_payload(user: Any, date_value: str | None = None) -> dict[str, Any]:
 
     if _has_perm(user, "agenda.leggi"):
         try:
-            for appointment in get_agenda().per_giorno(day):
+            for appointment in agenda_readings(get_agenda().per_giorno(day)):
                 if is_legacy_pec_agenda_item(appointment):
                     continue
                 if _enum_value(getattr(appointment, "tipo", "")) == TipoAppuntamento.UDIENZA.value:
                     summary["hearingsToday"] += 1
                     item_type = "hearing"
                 else:
-                    item_type = "appointment"
+                    item_type = "deadline" if written_hearing(appointment) else "appointment"
                 dt = _parse_iso(getattr(appointment, "data_ora", ""))
                 items.append(
                     {
@@ -941,7 +946,7 @@ def agenda_scadenziario_notification_items(
     upcoming_appointments: list[Any] = []
     if include_agenda:
         try:
-            for appointment in agenda.tutti():
+            for appointment in agenda_readings(agenda.tutti()):
                 if is_legacy_pec_agenda_item(appointment):
                     continue
                 if _enum_value(getattr(appointment, "stato", "")) not in {"PROGRAMMATO", "CONFERMATO"}:

@@ -716,7 +716,7 @@ def main() -> int:
         '"Vercel"',
         '"Deploy su Hetzner CPX42"',
         '"Review dipendenze in ingresso"',
-        '"CodeQL"',
+        '"Analyze (python)"',
     ):
         _check(snippet in required_checks, f"Config required checks incompleta: '{snippet}'.", failures)
 

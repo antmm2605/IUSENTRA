@@ -1494,7 +1494,8 @@ body.iu-agenda-planner-expanded .iu-lex-float{visibility:hidden;pointer-events:n
     display:none;
   }
   .iu-mobile a,
-  .iu-mobile__lex{
+  .iu-mobile__lex,
+  .iu-mobile__voce{
     flex:0 0 72px;
     min-width:72px;
     height:46px;
@@ -1521,6 +1522,10 @@ body.iu-agenda-planner-expanded .iu-lex-float{visibility:hidden;pointer-events:n
     color:var(--iu-navy-900);
     background:rgba(212,160,23,.16);
   }
+  .iu-mobile__voce{
+    color:#6d28d9;
+    background:rgba(168,85,247,.13);
+  }
   .iu-mobile__lex:focus-visible{
     outline:2px solid var(--iu-gold-500);
     outline-offset:2px;
@@ -1543,7 +1548,8 @@ body.iu-agenda-planner-expanded .iu-lex-float{visibility:hidden;pointer-events:n
     overflow-y:hidden;
   }
   .iu-mobile a,
-  .iu-mobile__lex{
+  .iu-mobile__lex,
+  .iu-mobile__voce{
     flex:0 0 66px;
     min-width:66px;
     max-width:66px;
@@ -1551,7 +1557,8 @@ body.iu-agenda-planner-expanded .iu-lex-float{visibility:hidden;pointer-events:n
     overflow-wrap:normal;
   }
   .iu-mobile a span,
-  .iu-mobile__lex span{
+  .iu-mobile__lex span,
+  .iu-mobile__voce span{
     max-width:100%;
     overflow:hidden;
     text-overflow:ellipsis;
@@ -3390,3 +3397,59 @@ span.iu-campo-data.iu-campo-data span.iu-campo-data__errore {
     display: none;
   }
 }
+
+/* Colloquio vocale con Lex */
+.iu-lex-colloquio{display:grid;gap:10px;margin:0 0 16px;padding:14px 16px;border:1px solid var(--iu-border);border-radius:16px;background:var(--iu-bg-card);box-shadow:var(--iu-shadow-soft)}
+.iu-lex-colloquio header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.iu-lex-colloquio header span{color:var(--iu-slate-500);font-size:13px;font-weight:700}
+.iu-lex-colloquio[data-fase="ascolto"] header span{color:var(--iu-success-500)}
+.iu-lex-colloquio[data-fase="parla"] header span{color:var(--iu-purple-500)}
+.iu-lex-colloquio__turni{display:grid;gap:8px;max-height:min(46vh,420px);overflow-y:auto;padding-right:4px}
+.iu-lex-colloquio__turno{margin:0;padding:9px 12px;border-radius:12px;font-size:14px;line-height:1.5;white-space:pre-wrap}
+.iu-lex-colloquio__turno b{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
+.iu-lex-colloquio__turno.is-user{justify-self:end;max-width:88%;background:rgba(37,99,235,.08)}
+.iu-lex-colloquio__turno.is-assistant{justify-self:start;max-width:94%;background:rgba(168,85,247,.08)}
+.iu-lex-colloquio__turno.is-parziale{opacity:.6;font-style:italic}
+.iu-lex-colloquio__azioni{display:flex;flex-wrap:wrap;gap:8px}
+.iu-lex-colloquio__azioni button{display:inline-flex;align-items:center;gap:6px;min-height:44px}
+
+/* Pannello «Parla con Lex» apribile da ogni pagina */
+.iu-lex-voce-sheet{position:fixed;inset:0;z-index:500;display:flex;align-items:flex-end;justify-content:center}
+.iu-lex-voce-sheet__scrim{position:absolute;inset:0;border:0;background:rgba(15,23,42,.55)}
+.iu-lex-voce-sheet__pannello{position:relative;width:min(560px,100vw);max-height:88dvh;overflow-y:auto;padding:18px 16px calc(16px + env(safe-area-inset-bottom));border-radius:22px 22px 0 0;background:#fff;box-shadow:0 -18px 48px rgba(15,23,42,.25)}
+.iu-lex-voce-sheet__pannello .iu-lex-colloquio{margin:0;border:0;box-shadow:none;padding:0}
+.iu-lex-voce-sheet__chiudi{position:absolute;top:12px;right:12px;width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--iu-border);border-radius:12px;background:#fff}
+.iu-lex-voce-sheet__pannello header{padding-right:52px}
+@media(min-width:921px){.iu-lex-voce-sheet{align-items:center}.iu-lex-voce-sheet__pannello{border-radius:22px}}
+.iu-topbar-voce{flex:0 0 auto;display:grid!important;place-items:center;width:42px;height:42px;color:#6d28d9;cursor:pointer}
+.iu-topbar-voce:hover{background:rgba(168,85,247,.1)}
+
+/* Menu mobile: profilo ed Esci subito sotto il marchio, sempre visibili */
+@media(max-width:1180px){
+  .iu-sidebar.iu-sidebar--mobile-open .iu-sidebar__brand{order:-2}
+  .iu-sidebar.iu-sidebar--mobile-open .iu-sidebar__user{order:-1;margin:0 0 12px;padding:10px 0 12px;border-top:0;border-bottom:1px solid rgba(148,163,184,.14)}
+}
+
+/* Chiamata con Lex (telefono) */
+.iu-chiamata{position:fixed;inset:0;z-index:600;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:18px;padding:calc(28px + env(safe-area-inset-top)) 22px calc(28px + env(safe-area-inset-bottom));background:radial-gradient(circle at 50% 22%,rgba(168,85,247,.32),transparent 45%),linear-gradient(180deg,#0b1b35,#050b18);color:#fff;text-align:center;overscroll-behavior:contain}
+.iu-chiamata__testa{display:grid;justify-items:center;gap:10px;margin-top:4vh}
+.iu-chiamata__durata{font-size:15px;font-weight:700;letter-spacing:.08em;color:rgba(226,232,240,.8);font-variant-numeric:tabular-nums}
+.iu-chiamata__avatar{position:relative;width:128px;height:128px;display:grid;place-items:center;border-radius:999px;background:linear-gradient(135deg,#fbbf24,#a855f7);box-shadow:0 0 0 0 rgba(168,85,247,.5)}
+.iu-chiamata__avatar img{width:78px;height:78px;object-fit:contain;border-radius:999px}
+.iu-chiamata[data-fase="parla"] .iu-chiamata__avatar{animation:iu-chiamata-onda 1.2s ease-out infinite}
+.iu-chiamata[data-fase="ascolto"] .iu-chiamata__avatar{box-shadow:0 0 0 6px rgba(16,185,129,.35)}
+.iu-chiamata[data-fase="pensa"] .iu-chiamata__avatar{animation:iu-chiamata-respiro 1.6s ease-in-out infinite}
+@keyframes iu-chiamata-onda{0%{box-shadow:0 0 0 0 rgba(168,85,247,.55)}100%{box-shadow:0 0 0 28px rgba(168,85,247,0)}}
+@keyframes iu-chiamata-respiro{50%{transform:scale(1.05)}}
+.iu-chiamata h2{margin:6px 0 0;font-size:32px;font-weight:600;letter-spacing:.01em}
+.iu-chiamata__stato{margin:0;color:rgba(226,232,240,.85);font-size:16px}
+.iu-chiamata__sottotitolo{flex:1;width:100%;max-width:520px;margin:0;display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1.5;color:rgba(255,255,255,.92);overflow:hidden;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical}
+.iu-chiamata__trascritto{flex:1;width:100%;max-width:520px;overflow-y:auto;display:grid;align-content:start;gap:8px;text-align:left}
+.iu-chiamata__trascritto p{margin:0;padding:9px 12px;border-radius:14px;background:rgba(255,255,255,.08);font-size:15px;line-height:1.45}
+.iu-chiamata__trascritto p.is-user{background:rgba(37,99,235,.28)}
+.iu-chiamata__trascritto b{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
+.iu-chiamata__tasti{display:flex;justify-content:center;gap:22px}
+.iu-chiamata__tasto{width:76px;height:76px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;border:0;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-size:11px;font-weight:700}
+.iu-chiamata__tasto.is-on{background:#fff;color:#0b1b35}
+.iu-chiamata__tasto:disabled{opacity:.4}
+.iu-chiamata__riaggancia{width:76px;height:76px;display:grid;place-items:center;border:0;border-radius:999px;background:#ef4444;color:#fff;box-shadow:0 10px 28px rgba(239,68,68,.45)}

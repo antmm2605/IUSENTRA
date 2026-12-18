@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from web.services.agenda_note_sostitutive import agenda_readings
+
 import re
 from datetime import date, datetime, time, timedelta, timezone
 from typing import Any, Callable, Iterable, Mapping
@@ -19,6 +21,7 @@ from pct.pec_profilo_ufficio import ufficio_generico
 from web.services.pec_source_links import (
     control_tower_source_key,
     extract_pec_attachment_source,
+    is_communication_profile,
     is_generic_pec_source_label,
     latest_control_tower_sources,
     latest_pec_profiles,
@@ -160,6 +163,9 @@ def _extract_pec_attachment_source(notes: str) -> str:
     return extract_pec_attachment_source(notes)
 
 
+_PROVVEDIMENTO_NON_IDENTIFICATO = "Provvedimento da individuare nella PEC"
+
+
 def _source_evidence(
     notes: str,
     *,
@@ -186,12 +192,16 @@ def _source_evidence(
                 f"/fascicoli/{quote(source_fascicolo_id, safe='')}/documenti/"
                 f"{quote(document_id, safe='')}/visualizza"
             ),
-            "sourceLabel": label or "Documento del fascicolo",
+            "sourceLabel": (label or "Documento del fascicolo") + " · confrontare RG e orario con l’originale",
             "sourceKind": "documento",
-            "sourceVerified": True,
+            # A document id in imported notes proves a link, not the contents.
+            "sourceVerified": False,
         }
 
     event_source_name = resolve_pec_source_name(source_name, notes, limit=140)
+    profile_only = is_communication_profile(event_source_name) or (
+        not event_source_name and is_communication_profile(indexed_source_name)
+    )
     if resolved_source_profile and resolved_source_profile.get("_source_multiple"):
         source_name = resolve_pec_source_name(indexed_source_name, limit=140)
     elif event_source_name and not is_generic_pec_source_label(event_source_name):
@@ -202,6 +212,18 @@ def _source_evidence(
     if resolved_source_profile and resolved_source_profile.get("_source_resolution") == "ambiguous":
         return {"sourceHref": "", "sourceLabel": "Più fonti PEC: collegamento da verificare", "sourceKind": "pec", "sourceVerified": False, "sourceCandidates": resolved_source_profile.get("_source_candidates", [])}
     message_id = str((resolved_source_profile or {}).get("_source_message_id") or pec_audit_message_id("\n".join(part for part in (notes, external_uid) if part)))
+    if profile_only:
+        profile = resolved_source_profile or {}
+        candidate = profile.get("_single_indexed_document") if (
+            message_id and profile.get("_source_resolution") == "resolved"
+            and profile.get("_source_message_id") == message_id
+        ) else ""
+        return {
+            "sourceHref": _pec_source_href(message_id, candidate) if candidate else "",
+            "sourceLabel": "Allegato PEC da verificare" if candidate else _PROVVEDIMENTO_NON_IDENTIFICATO,
+            "sourceKind": "pec",
+            "sourceVerified": False,
+        }
     if message_id:
         source_label = _clean_text(source_name, limit=120)
         return {
@@ -943,7 +965,7 @@ def _decorate_event(row: dict[str, Any]) -> dict[str, Any]:
         or remote_candidate
         or row.get("remoteHearingPdfRequired")
     )
-    row["remoteHearingMode"] = remote_mode
+    row["remoteHearingMode"] = "" if label == "Trattazione scritta" else remote_mode
     row["completed"] = status_value in {"COMPLETATO", "COMPLETATA", "ESEGUITO", "ESEGUITA", "FATTO", "CHIUSO", "CHIUSA"}
     return row
 
@@ -1253,6 +1275,7 @@ def _deadline_event(
     if (
         not source_payload.get("sourceHref")
         and not source_payload.get("sourceCandidates")
+        and source_payload.get("sourceLabel") != _PROVVEDIMENTO_NON_IDENTIFICATO
         and control_tower_source
         and control_tower_source.get("sourceHref")
     ):
@@ -1368,6 +1391,48 @@ def _agenda_context_for_deadline(
     return None
 
 
+def _substitution(event, candidates):
+    """Solo stesso minuto e procedimento. Mai associare due impegni per il solo giorno."""
+    if event.get("legalLabel") == "Trattazione scritta":
+        return None
+    if event.get("kind") != "UDIENZA" and event.get("legalLabel") not in {"Udienza", "Fissazione udienza"}:
+        return None
+    moment = str(event.get("start") or "")[:16]
+    if len(moment) != 16 or moment.endswith("T00:00"):
+        return None
+    for other in candidates:
+        if other.get("legalLabel") != "Trattazione scritta" or str(other.get("start") or "")[:16] != moment:
+            continue
+        if other.get("status") in {"BOZZA", "ANNULLATO", "COMPLETATO"}:
+            continue
+        left = [_normal_context_key(event.get(k)) for k in ("matterId", "matterNumber", "matter", "court", "client")]
+        right = [_normal_context_key(other.get(k)) for k in ("matterId", "matterNumber", "matter", "court", "client")]
+        if any(a and b and a != b for a, b in zip(left[:2], right[:2])):
+            continue
+        if left[2] and right[2] and left[2].removeprefix("rg") != right[2].removeprefix("rg"):
+            continue
+        if any(left[i] and left[i] == right[i] for i in (0, 1)) or (
+            all(left[2:]) and left[2:] == right[2:]
+        ):
+            return other
+    return None
+
+
+def _resolve_written_events(events, selected):
+    written = {}
+    for item in events:
+        if item.get("legalLabel") == "Trattazione scritta":
+            written.setdefault(str(item.get("start") or "")[:16], []).append(item)
+    visible = []
+    for item in events:
+        match = _substitution(item, written.get(str(item.get("start") or "")[:16], ()))
+        if not match:
+            visible.append(item)
+        elif item.get("id") == selected:
+            selected = match["id"]
+    return visible, selected
+
+
 def _enrich_deadline_from_agenda(
     event: dict[str, Any],
     agenda_contexts: Iterable[dict[str, Any]],
@@ -1392,7 +1457,7 @@ def build_agenda_display_contexts(items: Iterable[Any]) -> list[dict[str, Any]]:
     """Normalizza una sola volta gli appuntamenti usati come contesto visibile."""
 
     contexts: list[dict[str, Any]] = []
-    for item in items:
+    for item in agenda_readings(items, keep_kind=True):
         event = _agenda_event(item)
         if event:
             contexts.append(event)
@@ -1417,7 +1482,12 @@ def build_deadline_display_event(
     )
     if event is None:
         return None
-    return _enrich_deadline_from_agenda(event, agenda_contexts)
+    contexts = list(agenda_contexts)
+    enriched = _enrich_deadline_from_agenda(event, contexts)
+    written = _substitution(enriched, contexts)
+    if written:
+        return dict(written, agendaContextMatched=True, writtenSubstitution=True, id=event["id"])
+    return enriched
 
 
 def _deadline_context_text(item: Any) -> str:
@@ -1609,6 +1679,14 @@ def build_react_agenda_payload(
         tenant_id=tenant_id,
     )
 
+    if not stato_storico:
+        aliases = {}
+        appointments = agenda_readings(appointments, profiles=pec_profiles, keep_kind=True, aliases=aliases)
+        context_appointments = agenda_readings(context_appointments, profiles=pec_profiles, keep_kind=True)
+        if selected is not None:
+            selected_id = aliases.get(selected_id, selected_id)
+            selected = next((a for a in appointments + context_appointments
+                             if str(getattr(a, "id", "")) == selected_id), selected)
     events: list[dict[str, Any]] = []
     for item in appointments:
         event = prepared_event(item, pec_profile=pec_profile_for_item(item, pec_profiles), includi_storici=bool(stato_storico))
@@ -1677,6 +1755,8 @@ def build_react_agenda_payload(
                 event = _enrich_deadline_from_agenda(event, agenda_contexts)
                 events.append(event)
 
+    if not stato_storico:
+        events, selected_id = _resolve_written_events(events, selected_id)
     events = _dedupe_events(events)
     evento_selezionato = next((event for event in events if selected_id and event["id"] == selected_id), None)
     if evento_selezionato:

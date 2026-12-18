@@ -2,6 +2,8 @@ import json
 from pathlib import Path
 from types import SimpleNamespace
 
+import pytest
+
 from lex.contracts import LexRequest
 from lex.context.builder import LexContextBuilder
 from lex.context.document_context import load_document_context
@@ -181,6 +183,31 @@ def _cfg_web(tmp_path: Path) -> dict:
     }
 
 
+def _app_lex_sql(tmp_path: Path):
+    from pct.document_intelligence.preparation import prepare_document_ai_schema
+    from web.services.storage_runtime import get_request_studio_db
+
+    _write_studio_config(tmp_path / "config" / "studio.json")
+    config_path = tmp_path / "config" / "studio.json"
+    studio = json.loads(config_path.read_text(encoding="utf-8"))
+    studio["ai"].update(enabled=False, auto_bootstrap=False, auto_index_documents=False)
+    config_path.write_text(json.dumps(studio), encoding="utf-8")
+    app = create_app({
+        **_cfg_web(tmp_path),
+        "STORAGE_MODE_DEFAULT": "SQLITE",
+        "SQLITE_MODE": True,
+        "TENANTS_REGISTRY": str(tmp_path / "tenants.json"),
+        "REGISTRO_LETTURE_DB": str(tmp_path / "intelligence" / "registro_letture.db"),
+        "SENTENZA_ECONOMIC_DB": str(tmp_path / "economico" / "sentenza_economic.db"),
+    })
+    with app.app_context():
+        prepare_document_ai_schema(
+            get_request_studio_db(app.config["FASCICOLI_DB"]), app.config["FASCICOLI_DB"],
+            backup_dir=tmp_path / "preparazione_documenti",
+        )
+    return app
+
+
 def test_lex_blueprint_keeps_assistente_endpoints(tmp_path: Path):
     _write_studio_config(tmp_path / "config" / "studio.json")
     app = create_app(_cfg_web(tmp_path))
@@ -240,7 +267,8 @@ def test_lex_context_builder_adds_structured_sections():
     }
 
 
-def test_lex_document_context_marca_p7m_detached_come_ai_readable_se_esiste_originale(tmp_path: Path):
+@pytest.mark.parametrize("estensione", ("p7m", "pm7"))
+def test_lex_document_context_detached_non_letto_non_apre_originale_o_versioni(tmp_path: Path, monkeypatch, estensione):
     from asn1crypto import algos, cms
 
     _write_studio_config(tmp_path / "config" / "studio.json")
@@ -270,114 +298,370 @@ def test_lex_document_context_marca_p7m_detached_come_ai_readable_se_esiste_orig
     gestione_fascicoli.sostituisci_documento(
         fascicolo.id,
         documento.id,
-        nome_file="comparsa.pdf.p7m",
+        nome_file=f"comparsa.pdf.{estensione}",
         contenuto=cms.ContentInfo({"content_type": "signed_data", "content": signed}).dump(),
         caricato_da="admin",
     )
     gestione_fascicoli.segna_firmato(fascicolo.id, documento.id)
 
-    with app.app_context():
-        rows = load_document_context(pratica_id=fascicolo.id, fascicolo_id=fascicolo.id)
+    corrente = gestione_fascicoli.get(fascicolo.id).documenti[0]
+    assert corrente.versioni
+    originali = {gestione_fascicoli.percorso_documento(fascicolo.id, corrente.id).resolve()}
+    originali.update((Path(gestione_fascicoli.documents_dir) / versione.percorso).resolve()
+                     for versione in corrente.versioni)
+    aperture = []
+    read_bytes = Path.read_bytes
 
-    assert rows
-    assert rows[0]["signed_status"]["detached_signature"] is True
-    assert rows[0]["ai_readable"] is True
+    def conta_aperture(path):
+        if path.resolve() in originali:
+            aperture.append(path)
+        return read_bytes(path)
+
+    monkeypatch.setattr(Path, "read_bytes", conta_aperture)
+    # Il solo app context non rappresenta una richiesta autenticata a DocumentAI.
+    # L'esistenza dell'originale detached non autorizza una lettura implicita.
+    with app.app_context():
+        for _ in range(2):
+            [riga] = load_document_context(pratica_id=fascicolo.id, fascicolo_id=fascicolo.id)
+            assert riga["id"] == corrente.id
+            assert not riga.get("lex_read")
+            assert riga["signed_status"] is None
+            assert riga["signed_ui"] is None
+            assert riga["ai_readable"] is False
+    assert aperture == []
+
+
+@pytest.mark.parametrize("estensione", ("p7m", "pm7"))
+def test_lex_document_context_firmati_riusa_solo_testo_corrente_sql(tmp_path: Path, monkeypatch, estensione):
+    from contextlib import closing
+    from hashlib import sha256
+    import sqlite3
+
+    from asn1crypto import algos, cms
+    from flask import g
+
+    from pct.document_crypto import encrypt_doc
+    from web.services import document_intelligence_runtime as runtime
+    from web.services.registro_letture_runtime import aggiorna_inventario, registro_corrente, tenant_corrente
+    from web.services.storage_runtime import get_request_studio_db
+
+    monkeypatch.setenv("PCT_DOC_KEY", "chiave-sintetica-firmati-lex")
+    app = _app_lex_sql(tmp_path)
+    utente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda _: True)
+    prima = "Memoria firmata: conclusioni della prima versione, lette dal motore documentale nativo."
+    seconda = "Memoria firmata: conclusioni aggiornate dopo la modifica del solo documento."
+    nome = f"memoria.txt.{estensione}"
+
+    def busta(testo):
+        signed = cms.SignedData({
+            "version": "v1",
+            "digest_algorithms": [algos.DigestAlgorithm({"algorithm": "sha256"})],
+            "encap_content_info": {"content_type": "data", "content": testo.encode("utf-8")},
+            "signer_infos": [],
+        })
+        return cms.ContentInfo({"content_type": "signed_data", "content": signed}).dump()
+
+    originali = set()
+
+    def registra_percorsi(fascicoli, fascicolo_id, documento_id):
+        corrente = next(doc for doc in fascicoli.get(fascicolo_id).documenti if doc.id == documento_id)
+        assert corrente.versioni
+        originali.add(fascicoli.percorso_documento(fascicolo_id, documento_id).resolve())
+        originali.update((Path(fascicoli.documents_dir) / versione.percorso).resolve()
+                         for versione in corrente.versioni)
+
+    def indicizza(testo_atteso):
+        esito = runtime.build_lex_indexing_summary_payload(
+            fascicolo.id, process=True, apply_automations=False, aggiorna_catalogo=False,
+        )
+        assert esito["ready"] == 1, esito
+        service = runtime.build_document_ai_service(read_only=True)
+        records = service.list_fascicolo_documents(
+            runtime.document_ai_tenant_id(), fascicolo.id, runtime.document_ai_user_context(),
+        )
+        impronta = sha256(busta(testo_atteso)).hexdigest()
+        record = next(item for item in records if item.status == "ready" and item.sha256 == impronta)
+        estratto = service.get_fascicolo_document_text(
+            runtime.document_ai_tenant_id(), fascicolo.id, record.id, runtime.document_ai_user_context(),
+        )
+        assert estratto.text == testo_atteso
+        assert estratto.version_id
+        return estratto.version_id
+
+    # È un comando esplicito al worker nativo: estrazione, SQL e controllore reali.
+    with app.test_request_context("/fascicoli/lettura", method="POST"):
+        g.utente_corrente = utente
+        fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
+        fascicolo = fascicoli.nuovo("Contenuto firmato corrente per Lex", TipoFascicolo.CIVILE)
+        documento = fascicoli.aggiungi_documento(
+            fascicolo.id, "memoria.txt", TipoDocumento.ATTO_GIUDIZIARIO,
+            encrypt_doc(b"Originale precedente conservato fra le versioni."), caricato_da="admin",
+        )
+        fascicoli.sostituisci_documento(
+            fascicolo.id, documento.id, nome, encrypt_doc(busta(prima)), caricato_da="admin",
+        )
+        aggiorna_inventario(fascicoli.get(fascicolo.id), con_pec=False)
+        versione_prima = indicizza(prima)
+        registra_percorsi(fascicoli, fascicolo.id, documento.id)
+        studio_path = get_request_studio_db(app.config["FASCICOLI_DB"]).db_path
+
+    read_bytes = Path.read_bytes
+
+    def consulta_senza_originali():
+        aperture = []
+
+        def conta_aperture(path):
+            if path.resolve() in originali:
+                aperture.append(path)
+            return read_bytes(path)
+
+        with closing(sqlite3.connect(studio_path)) as studio_db, closing(
+            sqlite3.connect(app.config["REGISTRO_LETTURE_DB"])
+        ) as registro_db:
+            connessioni = (studio_db, registro_db)
+            prima_sql = [conn.execute("PRAGMA data_version").fetchone()[0] for conn in connessioni]
+            righe = []
+            with monkeypatch.context() as osservazione:
+                osservazione.setattr(Path, "read_bytes", conta_aperture)
+                for _ in range(2):
+                    # Contesto di richiesta POST: non si simula un GET né una
+                    # risposta HTTP dell'orchestratore. Si compone il suo consumer.
+                    with app.test_request_context("/api/assistente/context", method="POST"):
+                        g.utente_corrente = utente
+                        [riga] = load_document_context(fascicolo_id=fascicolo.id)
+                        assert riga["id"] == documento.id
+                        assert riga["signed_status"] is None
+                        assert riga["signed_ui"] is None
+                        righe.append(riga)
+            dopo_sql = [conn.execute("PRAGMA data_version").fetchone()[0] for conn in connessioni]
+        assert (aperture, dopo_sql) == ([], prima_sql)
+        return righe
+
+    for riga in consulta_senza_originali():
+        assert riga["lex_index_status"] == "ready"
+        assert riga["lex_read"] is True
+        assert riga["ai_readable"] is True
+        assert riga["lex_text_excerpt"] == prima
+        assert riga["lex_version_id"] == versione_prima
+
+    with app.test_request_context("/fascicoli/lettura", method="POST"):
+        g.utente_corrente = utente
+        fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
+        fascicoli.sostituisci_documento(
+            fascicolo.id, documento.id, nome, encrypt_doc(busta(seconda)), caricato_da="admin",
+        )
+        aggiorna_inventario(fascicoli.get(fascicolo.id), con_pec=False)
+        registra_percorsi(fascicoli, fascicolo.id, documento.id)
+
+    for riga in consulta_senza_originali():
+        assert riga["lex_index_status"] == "not_indexed"
+        assert not riga.get("lex_read")
+        assert riga["ai_readable"] is False
+        assert not riga.get("lex_text_excerpt")
+        assert not riga.get("lex_version_id")
+
+    with app.test_request_context("/fascicoli/lettura", method="POST"):
+        g.utente_corrente = utente
+        versione_seconda = indicizza(seconda)
+    assert versione_seconda != versione_prima
+    for riga in consulta_senza_originali():
+        assert riga["lex_index_status"] == "ready"
+        assert riga["lex_read"] is True
+        assert riga["ai_readable"] is True
+        assert riga["lex_text_excerpt"] == seconda
+        assert riga["lex_version_id"] == versione_seconda
+
+    # Archivio di un altro studio: stessi nome e bytes, nessun esito ereditato.
+    altro_app = _app_lex_sql(tmp_path / "altro-studio")
+    with altro_app.test_request_context("/api/assistente/context", method="POST"):
+        g.utente_corrente = utente
+        altro_archivio = altro_app.extensions["core_runtime"]["get_fascicoli"]()
+        altro_fascicolo = altro_archivio.nuovo("Altro studio", TipoFascicolo.CIVILE)
+        altro_documento = altro_archivio.aggiungi_documento(
+            altro_fascicolo.id, nome, TipoDocumento.ATTO_GIUDIZIARIO,
+            encrypt_doc(busta(seconda)), caricato_da="admin",
+        )
+        aggiorna_inventario(altro_archivio.get(altro_fascicolo.id), con_pec=False)
+        assert registro_corrente().oggetto(
+            tenant_corrente(), altro_fascicolo.id, "documento", altro_documento.id,
+        ) is not None
+        assert runtime.build_document_ai_service(read_only=True).list_fascicolo_documents(
+            runtime.document_ai_tenant_id(), altro_fascicolo.id, runtime.document_ai_user_context(),
+        ) == []
+        percorso_altro = altro_archivio.percorso_documento(altro_fascicolo.id, altro_documento.id).resolve()
+    aperture_altro = []
+
+    def conta_altro(path):
+        if path.resolve() in originali or path.resolve() == percorso_altro:
+            aperture_altro.append(path)
+        return read_bytes(path)
+
+    with monkeypatch.context() as osservazione:
+        osservazione.setattr(Path, "read_bytes", conta_altro)
+        with altro_app.test_request_context("/api/assistente/context", method="POST"):
+            g.utente_corrente = utente
+            assert load_document_context(fascicolo_id=fascicolo.id) == []
+            [riga] = load_document_context(fascicolo_id=altro_fascicolo.id)
+            assert riga["id"] == altro_documento.id
+            assert riga["lex_index_status"] == "not_indexed"
+            assert riga["ai_readable"] is False
+            assert not riga.get("lex_read")
+            assert not riga.get("lex_text_excerpt")
+            assert riga["signed_status"] is None
+            assert riga["signed_ui"] is None
+    assert aperture_altro == []
 
 
 def test_lex_document_context_non_indicizza_durante_apertura_fascicolo(tmp_path: Path, monkeypatch):
+    from contextlib import closing
     from hashlib import sha256
+    import sqlite3
+
+    from flask import g
+    from pct.document_crypto import encrypt_doc
 
     from web.services import document_intelligence_runtime as runtime
+    from web.services.registro_letture_runtime import aggiorna_inventario, registro_corrente, tenant_corrente
+    from web.services.storage_runtime import get_request_studio_db
 
-    _write_studio_config(tmp_path / "config" / "studio.json")
-    app = create_app(_cfg_web(tmp_path))
+    monkeypatch.setenv("PCT_DOC_KEY", "chiave-sintetica-del-test-lex")
+    app = _app_lex_sql(tmp_path)
+    utente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda _: True)
     contenuto_corrente = b"Memoria della versione attuale"
-    testo_indicizzato = b"Testo esatto del documento collegato"
-    with app.app_context():
+    testo_indicizzato = (b"Testo esatto del documento collegato. " * 100).rstrip()
+    with app.test_request_context("/fascicoli/lettura", method="POST"):
+        g.utente_corrente = utente
         fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
         fascicolo = fascicoli.nuovo("RG 401/2026", TipoFascicolo.CIVILE)
         cambiato = fascicoli.aggiungi_documento(
             fascicolo.id,
-            "memoria.pdf",
+            "memoria.txt",
             TipoDocumento.ATTO_GIUDIZIARIO,
-            contenuto_corrente,
+            encrypt_doc(b"Versione superata"),
             caricato_da="admin",
         )
         collegato = fascicoli.aggiungi_documento(
-            fascicolo.id, "atto-collegato.pdf", TipoDocumento.ATTO_GIUDIZIARIO, testo_indicizzato, caricato_da="admin",
+            fascicolo.id, "atto-collegato.txt", TipoDocumento.ATTO_GIUDIZIARIO,
+            encrypt_doc(testo_indicizzato), caricato_da="admin",
         )
+        esito = runtime.build_lex_indexing_summary_payload(
+            fascicolo.id, process=True, apply_automations=False, aggiorna_catalogo=False,
+        )
+        assert esito["ready"] == 2, esito
+        service = runtime.build_document_ai_service(read_only=True)
+        assert runtime.document_ai_tenant_id() == tenant_corrente() == "single-studio"
+        record = next(item for item in service.list_fascicolo_documents(
+            tenant_corrente(), fascicolo.id, runtime.document_ai_user_context(),
+        ) if item.sha256 == sha256(testo_indicizzato).hexdigest())
+        estratto_indicizzato = service.get_fascicolo_document_text(
+            tenant_corrente(), fascicolo.id, record.id, runtime.document_ai_user_context(),
+        )
+        assert estratto_indicizzato.text == testo_indicizzato.decode()
+        versione_indicizzata = estratto_indicizzato.version_id
+        assert versione_indicizzata
+        fascicoli.sostituisci_documento(
+            fascicolo.id, cambiato.id, cambiato.nome, encrypt_doc(contenuto_corrente), caricato_da="admin",
+        )
+        corrente = fascicoli.get(fascicolo.id)
+        cambiato = next(documento for documento in corrente.documenti if documento.id == cambiato.id)
+        aggiorna_inventario(corrente, con_pec=False)
+        assert not registro_corrente().oggetto(
+            tenant_corrente(), fascicolo.id, "documento", cambiato.id,
+        ).sha256
+        originali = {fascicoli.percorso_documento(fascicolo.id, documento.id).resolve()
+                     for documento in corrente.documenti}
+        studio_path = get_request_studio_db(app.config["FASCICOLI_DB"]).db_path
 
     chiamate: list[dict[str, object]] = []
+    riepilogo_nativo = runtime.build_lex_indexing_summary_payload
 
     def riepilogo(_fascicolo_id: str, **kwargs):
         chiamate.append(dict(kwargs))
-        return {"total_documents": 2, "ready": 1, "not_indexed": 1, "warnings": []}
+        return riepilogo_nativo(_fascicolo_id, **kwargs)
 
-    class Service:
-        def list_fascicolo_documents(self, *_args, **_kwargs):
-            return [
-                SimpleNamespace(id="vecchio", sha256=sha256(b"Versione superata").hexdigest(),
-                                status="ready", original_filename="memoria.pdf"),
-                SimpleNamespace(id="esatto", sha256=sha256(testo_indicizzato).hexdigest(),
-                                status="ready", original_filename="atto-collegato.pdf"),
-            ]
+    aperture = []
+    read_bytes = Path.read_bytes
 
-        def get_fascicolo_document_text(self, _tenant_id, _fascicolo_id, documento_id, _utente):
-            assert documento_id == "esatto"
-            return SimpleNamespace(text=testo_indicizzato.decode(), version_id="testo-esatto")
+    def conta_aperture(path):
+        if path.resolve() in originali:
+            aperture.append(path)
+        return read_bytes(path)
 
     monkeypatch.setattr(runtime, "build_lex_indexing_summary_payload", riepilogo)
-    monkeypatch.setattr(runtime, "build_document_ai_service", lambda: Service())
-
-    with app.test_request_context("/fascicoli/lettura"):
-        fonti = runtime.collect_document_ai_sources_for_fascicolo(fascicolo.id)
-        assert {fonte.source_id: fonte.sha256 for fonte in fonti} == {
-            cambiato.id: sha256(contenuto_corrente).hexdigest(),
-            collegato.id: sha256(testo_indicizzato).hexdigest(),
-        }
-        rows = load_document_context(fascicolo_id=fascicolo.id)
+    monkeypatch.setattr(Path, "read_bytes", conta_aperture)
+    with closing(sqlite3.connect(studio_path)) as studio_db, closing(
+        sqlite3.connect(app.config["REGISTRO_LETTURE_DB"])
+    ) as registro_db:
+        connessioni = (studio_db, registro_db)
+        prima = [conn.execute("PRAGMA data_version").fetchone()[0] for conn in connessioni]
+        for giro in range(2):
+            with app.test_request_context("/fascicoli/lettura"):
+                g.utente_corrente = utente
+                fonti = runtime.collect_document_ai_sources_for_fascicolo(
+                    fascicolo.id, allow_content_read=False,
+                )
+                if giro == 0:
+                    assert {fonte.source_id: fonte.sha256 for fonte in fonti} == {
+                        cambiato.id: cambiato.hash_sha256,
+                        collegato.id: sha256(testo_indicizzato).hexdigest(),
+                    }
+                rows = load_document_context(fascicolo_id=fascicolo.id)
+                for limite, attesi in ((1, 1), ("1", 1), (0, 2), (-1, 2), ("non-numerico", 2)):
+                    limitate = load_document_context(fascicolo_id=fascicolo.id, limit=limite)
+                    assert limitate == rows[:attesi]
+                assert load_document_context(fascicolo_id="fascicolo-assente") == []
+        dopo = [conn.execute("PRAGMA data_version").fetchone()[0] for conn in connessioni]
+        assert (aperture, dopo) == ([], prima)
 
     per_id = {row["id"]: row for row in rows}
     assert per_id[cambiato.id]["lex_index_status"] == "not_indexed"
+    assert per_id[cambiato.id]["ai_readable"] is True
     assert not per_id[cambiato.id].get("lex_text_excerpt")
     assert per_id[collegato.id]["lex_index_status"] == "ready"
-    assert per_id[collegato.id]["lex_text_excerpt"] == testo_indicizzato.decode()
-    assert per_id[collegato.id]["lex_version_id"] == "testo-esatto"
+    assert per_id[collegato.id]["ai_readable"] is True
+    assert per_id[collegato.id]["lex_text_excerpt"] == testo_indicizzato.decode()[:2400].rstrip() + "..."
+    assert per_id[collegato.id]["lex_text_chars"] == len(testo_indicizzato.decode())
+    assert per_id[collegato.id]["lex_version_id"] == versione_indicizzata
     assert chiamate
-    assert chiamate[0]["process"] is False
-    assert chiamate[0]["retry_errors"] is False
-    assert chiamate[0]["apply_automations"] is False
+    assert all(chiamata["process"] is False for chiamata in chiamate)
+    assert all(chiamata["retry_errors"] is False for chiamata in chiamate)
+    assert all(chiamata["apply_automations"] is False for chiamata in chiamate)
 
 
-def _seed_lex_fascicolo_workspace(tmp_path: Path) -> tuple[object, str]:
+def _seed_lex_fascicolo_workspace(tmp_path: Path, *, sql: bool = False) -> tuple[object, str]:
     from pct.agenda import TipoAppuntamento
     from pct.scadenziario import TipoTermine
     from web.helpers import get_agenda, get_scadenziario
 
-    _write_studio_config(tmp_path / "config" / "studio.json")
-    app = create_app(_cfg_web(tmp_path))
-    gestione_fascicoli = GestioneFascicoli(
-        db_path=str(tmp_path / "fascicoli.json"),
-        documents_dir=str(tmp_path / "docs"),
-        archive_dir=str(tmp_path / "arch"),
-    )
+    if sql:
+        app = _app_lex_sql(tmp_path)
+        with app.app_context():
+            gestione_fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
+    else:
+        _write_studio_config(tmp_path / "config" / "studio.json")
+        app = create_app(_cfg_web(tmp_path))
+        gestione_fascicoli = GestioneFascicoli(
+            db_path=str(tmp_path / "fascicoli.json"),
+            documents_dir=str(tmp_path / "docs"),
+            archive_dir=str(tmp_path / "arch"),
+        )
     fascicolo = gestione_fascicoli.nuovo("RG 250/2026", TipoFascicolo.CIVILE)
     fascicolo.nome_cliente = "Mario Rossi"
     fascicolo.oggetto = "Opposizione a decreto ingiuntivo"
     fascicolo.tribunale = "Tribunale di Milano"
     gestione_fascicoli.aggiungi_documento(
         fascicolo.id,
-        "comparsa.pdf",
+        "comparsa.txt" if sql else "comparsa.pdf",
         TipoDocumento.ATTO_GIUDIZIARIO,
-        b"%PDF-1.4\n%%EOF",
+        b"Comparsa sintetica collegata al fascicolo di prova." if sql else b"%PDF-1.4\n%%EOF",
         caricato_da="admin",
         data_documento="2026-04-01",
     )
     gestione_fascicoli.aggiungi_documento(
         fascicolo.id,
-        "istanza-rinvio.pdf",
+        "istanza-rinvio.txt" if sql else "istanza-rinvio.pdf",
         TipoDocumento.ALLEGATO,
-        b"%PDF-1.4\n%%EOF",
+        b"Istanza sintetica di rinvio collegata al fascicolo di prova." if sql else b"%PDF-1.4\n%%EOF",
         caricato_da="admin",
         data_documento="2026-04-02",
         note="Istanza di rinvio udienza",
@@ -444,6 +728,17 @@ def _seed_lex_fascicolo_workspace(tmp_path: Path) -> tuple[object, str]:
             id_fascicolo=fascicolo.id,
             descrizione="Deposito note autorizzate",
         )
+
+    if sql:
+        from flask import g
+        from web.services.document_intelligence_runtime import build_lex_indexing_summary_payload
+
+        with app.test_request_context("/fascicoli/lettura", method="POST"):
+            g.utente_corrente = SimpleNamespace(id="admin", username="admin", ha_permesso=lambda _: True)
+            esito = build_lex_indexing_summary_payload(
+                fascicolo.id, process=True, apply_automations=False, aggiorna_catalogo=False,
+            )
+            assert esito["ready"] == 2, esito
 
     return app, fascicolo.id
 
@@ -585,11 +880,10 @@ def test_lex_indice_nativo_distingue_il_testo_della_versione_corrente(tmp_path: 
     from web.helpers import get_fascicoli
     from web.services.document_intelligence_runtime import build_lex_indexing_summary_payload
 
-    _write_studio_config(tmp_path / "config" / "studio.json")
-    app = create_app(_cfg_web(tmp_path))
+    app = _app_lex_sql(tmp_path)
     prima = "Prima edizione con argomento sostituito dopo la revisione."
     seconda = "Seconda edizione con conclusioni modificate dopo il riesame."
-    with app.test_request_context("/fascicoli/lettura"):
+    with app.test_request_context("/fascicoli/lettura", method="POST"):
         g.utente_corrente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda _: True)
         fascicoli = get_fascicoli()
         fascicolo = fascicoli.nuovo("Verifica archivio per versione", TipoFascicolo.CIVILE)
@@ -601,7 +895,9 @@ def test_lex_indice_nativo_distingue_il_testo_della_versione_corrente(tmp_path: 
             return riga
 
         def indicizza():
-            esito = build_lex_indexing_summary_payload(fascicolo.id, process=True, apply_automations=False)
+            esito = build_lex_indexing_summary_payload(
+                fascicolo.id, process=True, apply_automations=False, aggiorna_catalogo=False,
+            )
             assert esito["ready"] == 1, esito
 
         indicizza()
@@ -668,17 +964,20 @@ def test_lex_fascicolo_sections_context_censisce_tutte_le_sezioni_del_workspace(
 
 
 def test_lex_retrieval_fascicolo_esporta_sommari_sezioni_e_tutti_i_documenti(tmp_path: Path):
-    app, fascicolo_id = _seed_lex_fascicolo_workspace(tmp_path)
+    from flask import g
+
+    app, fascicolo_id = _seed_lex_fascicolo_workspace(tmp_path, sql=True)
     builder = LexContextBuilder()
     request = LexRequest(
-        tenant_id="tenant-test",
+        tenant_id="single-studio",
         user_id="admin",
         session_id="sess-lex",
         query="mostrami comunicazioni di cancelleria e istanze del fascicolo",
         fascicolo_id=fascicolo_id,
     )
 
-    with app.app_context():
+    with app.test_request_context("/assistente"):
+        g.utente_corrente = SimpleNamespace(id="admin", username="admin", ha_permesso=lambda _: True)
         context = builder.build_request_context(request, "fascicolo")
         document_evidence = search_document_sources(
             fascicolo_id,
@@ -692,7 +991,11 @@ def test_lex_retrieval_fascicolo_esporta_sommari_sezioni_e_tutti_i_documenti(tmp
         )
 
     section_titles = {row.title for row in fascicolo_sources}
-    assert len([row for row in document_evidence if row.source_type == "documento"]) == 2
+    indicizzati = [row for row in document_evidence if row.source_type == "documento_indicizzato"]
+    assert len(indicizzati) == 2
+    assert all(row.metadata["tenant_id"] == "single-studio" for row in indicizzati)
+    assert all(row.metadata["fascicolo_id"] == fascicolo_id for row in indicizzati)
+    assert all(row.metadata["has_text"] and row.metadata["version_id"] for row in indicizzati)
     assert any(row.source_type == "documento_manifesto" for row in document_evidence)
     assert "Comunicazioni di cancelleria" in section_titles
     assert "Istanze" in section_titles
@@ -842,3 +1145,190 @@ def test_lex_compliance_source_e_provider_usano_dati_reali_del_fascicolo(tmp_pat
     assert "Responsabile di conformita'" in draft.text
     assert "Pre-deposito" in draft.text
     assert "procura" in draft.text.lower() or "notifica" in draft.text.lower()
+
+
+def test_lex_errore_testo_non_perde_gli_altri_documenti(
+    tmp_path: Path, monkeypatch,
+):
+    from contextlib import closing
+    from hashlib import sha256
+    import sqlite3
+
+    from flask import g
+
+    from pct.document_crypto import encrypt_doc
+    from pct.document_intelligence.service import DocumentAIService
+    from web.services import document_intelligence_runtime as runtime
+    from web.services.registro_letture_runtime import aggiorna_inventario
+    from web.services.storage_runtime import get_request_studio_db
+
+    monkeypatch.setenv("PCT_DOC_KEY", "chiave-sintetica-guasto-testo-lex")
+    app = _app_lex_sql(tmp_path)
+    utente = SimpleNamespace(id="qa", username="qa", ha_permesso=lambda _: True)
+    testo_guasto = (
+        b"Memoria corrente: domanda di accertamento e conclusioni della parte."
+    )
+    testo_sano = (
+        b"Documento consultabile: termini concordati e richiesta di pagamento."
+    )
+
+    with app.test_request_context("/fascicoli/lettura", method="POST"):
+        g.utente_corrente = utente
+        fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
+        fascicolo = fascicoli.nuovo(
+            "Contesto con errore di lettura isolato", TipoFascicolo.CIVILE,
+        )
+        guasto = fascicoli.aggiungi_documento(
+            fascicolo.id,
+            "memoria.txt",
+            TipoDocumento.ATTO_GIUDIZIARIO,
+            encrypt_doc(b"Versione precedente da non recuperare implicitamente."),
+            caricato_da="admin",
+        )
+        fascicoli.sostituisci_documento(
+            fascicolo.id,
+            guasto.id,
+            guasto.nome,
+            encrypt_doc(testo_guasto),
+            caricato_da="admin",
+        )
+        sano = fascicoli.aggiungi_documento(
+            fascicolo.id,
+            "documento-consultabile.txt",
+            TipoDocumento.ATTO_GIUDIZIARIO,
+            encrypt_doc(testo_sano),
+            caricato_da="admin",
+        )
+        corrente = fascicoli.get(fascicolo.id)
+        assert next(doc for doc in corrente.documenti if doc.id == guasto.id).versioni
+        aggiorna_inventario(corrente, con_pec=False)
+
+        esito = runtime.build_lex_indexing_summary_payload(
+            fascicolo.id,
+            process=True,
+            apply_automations=False,
+            aggiorna_catalogo=False,
+        )
+        assert esito["ready"] == 2, esito
+
+        tenant = runtime.document_ai_tenant_id()
+        contesto_utente = runtime.document_ai_user_context()
+        service = runtime.build_document_ai_service(read_only=True)
+        records = service.list_fascicolo_documents(
+            tenant, fascicolo.id, contesto_utente,
+        )
+        per_sha = {record.sha256: record for record in records}
+        record_guasto = per_sha[sha256(testo_guasto).hexdigest()]
+        record_sano = per_sha[sha256(testo_sano).hexdigest()]
+        assert record_guasto.status == record_sano.status == "ready"
+
+        estratto_guasto = service.get_fascicolo_document_text(
+            tenant, fascicolo.id, record_guasto.id, contesto_utente,
+        )
+        estratto_sano = service.get_fascicolo_document_text(
+            tenant, fascicolo.id, record_sano.id, contesto_utente,
+        )
+        assert estratto_guasto.text == testo_guasto.decode()
+        assert estratto_sano.text == testo_sano.decode()
+        assert estratto_sano.version_id
+
+        corrente = fascicoli.get(fascicolo.id)
+        originali = {
+            fascicoli.percorso_documento(fascicolo.id, doc.id).resolve()
+            for doc in corrente.documenti
+        }
+        originali.update(
+            (Path(fascicoli.documents_dir) / versione.percorso).resolve()
+            for doc in corrente.documenti
+            for versione in doc.versioni
+        )
+        studio_path = Path(
+            get_request_studio_db(app.config["FASCICOLI_DB"]).db_path
+        )
+
+    registro_path = Path(app.config["REGISTRO_LETTURE_DB"])
+    letture = []
+    aperture = []
+    get_text_nativo = DocumentAIService.get_fascicolo_document_text
+    open_nativo = Path.open
+    bersaglio = (tenant, fascicolo.id, record_guasto.id)
+
+    def leggi_con_guasto(
+        self, tenant_id, fascicolo_id, document_id, user_context,
+    ):
+        identita = (tenant_id, fascicolo_id, document_id)
+        letture.append(
+            (*identita, bool(getattr(self.repository, "read_only", False)))
+        )
+        if identita == bersaglio:
+            raise sqlite3.OperationalError("lettura SQL sintetica non disponibile")
+        return get_text_nativo(
+            self, tenant_id, fascicolo_id, document_id, user_context,
+        )
+
+    def osserva_apertura(path, *args, **kwargs):
+        if path.resolve() in originali:
+            aperture.append(path)
+        return open_nativo(path, *args, **kwargs)
+
+    monkeypatch.setattr(
+        DocumentAIService, "get_fascicolo_document_text", leggi_con_guasto,
+    )
+    monkeypatch.setattr(Path, "open", osserva_apertura)
+
+    with closing(
+        sqlite3.connect(studio_path.resolve().as_uri() + "?mode=ro", uri=True)
+    ) as studio_db, closing(
+        sqlite3.connect(registro_path.resolve().as_uri() + "?mode=ro", uri=True)
+    ) as registro_db:
+        connessioni = (studio_db, registro_db)
+        prima = [
+            conn.execute("PRAGMA data_version").fetchone()[0]
+            for conn in connessioni
+        ]
+        for _ in range(2):
+            with app.test_request_context("/api/assistente/context", method="POST"):
+                g.utente_corrente = utente
+                righe = load_document_context(fascicolo_id=fascicolo.id)
+
+            per_id = {riga["id"]: riga for riga in righe}
+            assert set(per_id) == {guasto.id, sano.id}
+
+            errore = per_id[guasto.id]
+            assert errore["lex_index_document_id"] == record_guasto.id
+            assert errore["lex_index_status"] == "error"
+            assert errore["lex_read"] is False
+            assert errore["lex_text_excerpt"] == ""
+            assert errore["lex_text_chars"] == 0
+            assert errore["lex_extraction_engine"] == ""
+            assert errore["lex_version_id"] == ""
+            assert any(
+                "lettura SQL sintetica non disponibile" in avviso
+                for avviso in errore["lex_index_warnings"]
+            )
+
+            consultabile = per_id[sano.id]
+            assert consultabile["lex_index_document_id"] == record_sano.id
+            assert consultabile["lex_index_status"] == "ready"
+            assert consultabile["lex_read"] is True
+            assert consultabile["lex_text_excerpt"] == testo_sano.decode()
+            assert consultabile["lex_text_chars"] == len(testo_sano.decode())
+            assert consultabile["lex_version_id"] == estratto_sano.version_id
+
+        dopo = [
+            conn.execute("PRAGMA data_version").fetchone()[0]
+            for conn in connessioni
+        ]
+
+    assert dopo == prima
+    assert aperture == []
+    assert len(letture) == 4
+    assert all(sola_lettura for *_, sola_lettura in letture)
+    assert [
+        (tenant_id, fascicolo_id, document_id)
+        for tenant_id, fascicolo_id, document_id, _ in letture
+    ].count(bersaglio) == 2
+    assert [
+        (tenant_id, fascicolo_id, document_id)
+        for tenant_id, fascicolo_id, document_id, _ in letture
+    ].count((tenant, fascicolo.id, record_sano.id)) == 2

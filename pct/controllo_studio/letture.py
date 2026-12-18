@@ -2,14 +2,50 @@
 from datetime import datetime, timezone
 from pathlib import Path
 
+SCHEMA_TABELLE = (
+    "controllo_discordanze_viste", "controllo_pec_letture", "controllo_scadenze_viste",
+)
+
+
+class ControlloLettureSchemaNonPreparato(RuntimeError):
+    pass
+
+
+def install_schema(conn, *, postgres=False):
+    """Solo preparazione governata: il chiamante possiede backup e transazione."""
+    suffix = "_postgres" if postgres else ""
+    schema = (Path(__file__).resolve().parent.parent / "sql" /
+              f"20261005_controllo_letture{suffix}.sql").read_text(encoding="utf-8")
+    # Lo schema statico contiene un punto e virgola in un commento SQL.
+    sql = "\n".join(line for line in schema.splitlines() if not line.lstrip().startswith("--"))
+    for statement in sql.split(";"):
+        if statement.strip():
+            conn.execute(statement)
+
+
+def schema_preparato(conn, *, postgres=False):
+    if postgres:
+        row = conn.execute(
+            "SELECT to_regclass(?) IS NOT NULL AND to_regclass(?) IS NOT NULL "
+            "AND to_regclass(?) IS NOT NULL AS prepared", SCHEMA_TABELLE,
+        ).fetchone()
+        return bool(row and row[0])
+    rows = conn.execute(
+        "SELECT name FROM sqlite_master WHERE type='table' AND name IN (?,?,?)", SCHEMA_TABELLE,
+    ).fetchall()
+    return {row[0] for row in rows} == set(SCHEMA_TABELLE)
+
+
 class LettureControllo:
     def __init__(self, registro, tenant):
         if not tenant or tenant in {'default', 'single-studio'}:
             raise ValueError('Studio obbligatorio.')
         self.registro, self.tenant = registro, tenant
-        suffix = '_postgres' if registro.backend_kind == 'postgres' else ''
         with registro.connection() as c:
-            c.executescript((Path(__file__).resolve().parent.parent/'sql'/f'20261005_controllo_letture{suffix}.sql').read_text('utf-8'))
+            if not schema_preparato(c, postgres=registro.backend_kind == 'postgres'):
+                raise ControlloLettureSchemaNonPreparato(
+                    "Presa visione non preparata: eseguire la preparazione del controller letture dopo backup."
+                )
 
     def viste(self, utente):
         if not utente: raise ValueError('Utente obbligatorio.')

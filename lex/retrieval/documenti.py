@@ -1,7 +1,7 @@
-"""Retrieval documentale per Lex.
+"""Retrieval documentale di Lex dai testi e dai metadati già salvati.
 
-Cerca i documenti di un fascicolo, ne estrae il testo (PDF, p7m, DOCX)
-e li converte in EvidenceItem con contenuto leggibile dall'LLM.
+La consultazione non avvia estrazione, OCR o letture degli originali. Le fonti
+non pronte restano dichiarate; il controllore documentale prepara i derivati.
 """
 
 from __future__ import annotations
@@ -308,32 +308,14 @@ def _resolve_index_runtime(context: dict[str, Any]) -> tuple[Any, str, Any] | No
             document_ai_user_context,
         )
 
-        return build_document_ai_service(), document_ai_tenant_id(), document_ai_user_context()
+        return build_document_ai_service(read_only=True), document_ai_tenant_id(), document_ai_user_context()
     except Exception:
         return None
 
 
 def _prepare_index_for_lex(pratica_id: str, context: dict[str, Any]) -> None:
-    if (context or {}).get("document_ai_service") is not None:
-        return
-    try:
-        from flask import has_request_context
-
-        if not has_request_context():
-            return
-        from web.services.document_intelligence_runtime import (
-            build_lex_indexing_summary_payload,
-            document_ai_user_context,
-        )
-
-        build_lex_indexing_summary_payload(
-            pratica_id,
-            process=True,
-            retry_errors=True,
-            user_context=(context or {}).get("document_ai_user_context") or document_ai_user_context(),
-        )
-    except Exception:
-        return
+    """Compatibilità dei chiamanti: una consultazione non autorizza letture."""
+    return None
 
 
 def _indexed_manifest(pratica_id: str, documents: list[Any], not_ready_count: int) -> EvidenceItem | None:
@@ -394,7 +376,6 @@ def _indexed_document_items(pratica_id: str, message: str, context: dict[str, An
     if runtime is None:
         return None
     service, tenant_id, user_context = runtime
-    _prepare_index_for_lex(pratica_id, context)
     try:
         documents = list(service.list_fascicolo_documents(tenant_id, pratica_id, user_context) or [])
     except (DocumentAIPermissionDenied, DocumentAISecurityError, PermissionError):
@@ -408,6 +389,7 @@ def _indexed_document_items(pratica_id: str, message: str, context: dict[str, An
         pending_count = _pending_index_count_from_context(pratica_id, context)
         if pending_count:
             return [_not_ready_index_item(pratica_id, pending_count)]
+        return [_empty_index_item(pratica_id)]
     query = _clean(message).lower()
     tokens = _query_tokens(query)
     generic_query = _is_generic_document_query(tokens)
@@ -476,19 +458,37 @@ def _pending_index_count_from_context(pratica_id: str, context: dict[str, Any]) 
         ready = int(summary.get("ready") or 0)
         if total > ready:
             return total - ready
-    try:
-        from flask import has_request_context
+    return 0
 
-        if not has_request_context():
-            return 0
-        from web.services.document_intelligence_runtime import build_lex_indexing_summary_payload
 
-        payload = build_lex_indexing_summary_payload(pratica_id, process=False)
-        total = int(payload.get("total_documents") or 0)
-        ready = int(payload.get("ready") or 0)
-        return max(0, total - ready)
-    except Exception:
-        return 0
+def _empty_index_item(pratica_id: str) -> EvidenceItem:
+    return EvidenceItem(
+        source_type="documento_indice_stato",
+        source_id=f"{pratica_id}:documenti-ai:empty",
+        title="Nessun testo indicizzato disponibile",
+        content=("L’indice consultato non contiene testi pronti. Questo esito non attesta "
+                 "l’assenza di documenti nel fascicolo; occorre consultare lo stato delle letture."),
+        score=0.72,
+        metadata={"status": "no_saved_text", "read_mode": "sql_only", "file_reads": 0,
+                  "authority": "internal_document_intelligence_index"},
+        authority="internal_document_intelligence_index",
+        trust_class="B", source_level=3, verified_reference=True,
+    )
+
+
+def _unavailable_index_item(pratica_id: str) -> EvidenceItem:
+    return EvidenceItem(
+        source_type="documento_indice_stato",
+        source_id=f"{pratica_id}:documenti-ai:unavailable",
+        title="Archivio dei testi temporaneamente non disponibile",
+        content=("Il servizio dei testi salvati non è disponibile. Il contenuto dei documenti "
+                 "non è stato verificato in questa consultazione; controllare lo stato delle letture."),
+        score=0.72,
+        metadata={"status": "unavailable", "read_mode": "sql_only",
+                  "file_reads": 0, "authority": "internal_document_intelligence_index"},
+        authority="internal_document_intelligence_index",
+        trust_class="B", source_level=3, verified_reference=True,
+    )
 
 
 def search_document_sources(
@@ -496,97 +496,11 @@ def search_document_sources(
     message: str,
     context: dict[str, Any],
 ) -> list[EvidenceItem]:
-    """Cerca documenti nel fascicolo ed estrae il contenuto testuale."""
+    """Consulta contenuti già estratti. Nessuna autorizzazione implicita a rileggere file."""
     if not pratica_id:
         return []
-
-    indexed_items = _indexed_document_items(pratica_id, message, context or {})
-    if indexed_items is not None:
-        return indexed_items
-
-    store = None
-    try:
-        from web.helpers import get_fascicoli
-        store = get_fascicoli()
-    except Exception:
-        return []
-
-    try:
-        fascicolo = store.get(pratica_id)
-    except Exception:
-        fascicolo = None
-    if not fascicolo:
-        return []
-
-    documents_dir: Path = getattr(store, "documents_dir", None)
-    if documents_dir is None:
-        documents_dir = Path("./fascicoli/documenti")
-
-    documenti: list[Any] = list(getattr(fascicolo, "documenti", []) or [])
-    query = _clean(message).lower()
-
-    def _sort_key(d: Any) -> tuple:
-        tipo = _tipo_val(d)
-        prio = 0 if tipo in _HIGH_PRIORITY_TYPES else 1
-        da_portale = 0 if _clean(getattr(d, "id_deposito_pct", "")) else 1
-        data = _clean(getattr(d, "data_documento", "") or getattr(d, "data_caricamento", ""))
-        return (prio, da_portale, data)
-
-    documenti_sorted = sorted(documenti, key=_sort_key)
-    tokens = _query_tokens(query)
-    generic_query = _is_generic_document_query(tokens)
-
-    items: list[EvidenceItem] = []
-    manifest = _document_manifest_item(pratica_id, documenti_sorted)
-    if manifest is not None:
-        items.append(manifest)
-    for doc in documenti_sorted:
-        nome = _clean(getattr(doc, "nome", ""))
-        tipo = _tipo_val(doc)
-        metadata_text = " ".join(
-            [
-                nome,
-                tipo,
-                _clean(getattr(doc, "note", "")),
-                _clean(getattr(doc, "descrizione", "")),
-                _clean(getattr(doc, "id_deposito_pct", "")),
-            ]
-        )
-        metadata_match = _matches_tokens(metadata_text, tokens)
-        docling_result, docling_warning = _extract_docling_result(doc, documents_dir)
-        text = docling_result.markdown if docling_result and docling_result.markdown else _extract_text(doc, documents_dir)
-        text_match = _matches_tokens(text, tokens)
-
-        doc_id = _clean(getattr(doc, "id", ""))
-        score = 0.95 if tipo in _HIGH_PRIORITY_TYPES else 0.65
-        if text:
-            score = min(score + 0.05, 1.0)
-        if metadata_match or text_match:
-            score = min(score + 0.12, 1.0)
-        elif not generic_query and tipo not in _HIGH_PRIORITY_TYPES:
-            score = max(score - 0.18, 0.45)
-
-        metadata = {
-            **private_evidence_metadata(fascicolo_id=pratica_id, document_id=doc_id),
-            "tipo": tipo,
-            "firmato": bool(getattr(doc, "firmato_digitalmente", False)),
-            "data_documento": _clean(getattr(doc, "data_documento", "")),
-            "id_deposito_pct": _clean(getattr(doc, "id_deposito_pct", "")),
-            "has_text": bool(text),
-            "fascicolo_id": pratica_id,
-            "href": _document_href(pratica_id, doc_id),
-        }
-        metadata.update(_docling_metadata(docling_result, docling_warning))
-
-        items.append(
-            EvidenceItem(
-                source_type="documento",
-                source_id=doc_id,
-                title=nome or tipo or "Documento",
-                content=_build_excerpt(doc, text, tipo),
-                score=score,
-                metadata=metadata,
-            )
-        )
-        items.extend(_docling_chunk_items(doc=doc, nome=nome, tipo=tipo, result=docling_result, pratica_id=pratica_id))
-    return items
+    items = _indexed_document_items(pratica_id, message, context or {})
+    if items is None:
+        items = [_unavailable_index_item(pratica_id)]
+    from lex.retrieval.originali_notificati import search_sent_originals
+    return items + search_sent_originals(pratica_id, message)

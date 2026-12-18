@@ -144,6 +144,8 @@ def ufficio_deposito_destinatario(fascicolo: Any) -> dict[str, Any]:
 
 
 def allegati_busta(fascicolo, gestore_fascicoli, id_fascicolo: str, allegati_ids: list[str], allegato_cls):
+    from web.services.preparazione_udienza_documenti import nome_allegato, nomi_documenti
+    names = nomi_documenti(fascicolo)
     allegati = []
     for allegato_id in allegati_ids:
         if not allegato_id:
@@ -154,8 +156,8 @@ def allegati_busta(fascicolo, gestore_fascicoli, id_fascicolo: str, allegati_ids
             allegati.append(
                 allegato_cls(
                     percorso=percorso,
-                    descrizione=documento.nome if documento else allegato_id,
-                    nome_file=documento.nome if documento else "",
+                    descrizione=names.get(str(allegato_id), allegato_id),
+                    nome_file=nome_allegato(names.get(str(allegato_id)), documento) if documento else "",
                 )
             )
         except Exception:
@@ -172,7 +174,8 @@ def nome_documento_deposito(fascicolo: Any, id_documento: str) -> str:
         ),
         None,
     )
-    return str(getattr(documento, "nome", "") or "")
+    from web.services.preparazione_udienza_documenti import nome_allegato, nomi_documenti
+    return nome_allegato(nomi_documenti(fascicolo).get(str(id_documento)), documento)
 
 
 def documenti_selezionati_deposito(fascicolo: Any, atto_id: str, allegati_ids: list[str]) -> list[Any]:
@@ -224,7 +227,7 @@ def validate_busta_document_selection(
         try:
             gestore_fascicoli.percorso_documento(id_fascicolo, doc_id)
         except Exception:
-            nome = str(getattr(documento, "nome", "") or doc_id)
+            nome = nome_documento_deposito(fascicolo, doc_id) or doc_id
             return (
                 f"Documento selezionato non reperibile su disco: {nome}. "
                 "Carica nuovamente il file o correggi la selezione prima di generare la busta."

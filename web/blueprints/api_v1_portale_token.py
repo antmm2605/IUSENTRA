@@ -132,6 +132,18 @@ def _messaggi(esito) -> list[dict[str, str]]:
 
 # ================================================================ PORTALE
 
+@api_v1_portale_token.post("/portale/<token>/lex-audio")
+@_risposta_json
+def portale_lex_audio(token: str):
+    from web.services.lex_colloquio_audio import audio_response
+    from web.services.portale_cliente_legacy_contesto import permesso
+
+    contesto = _contesto(token, "home")
+    if not any(permesso(contesto, p) for p in ("vedi_fascicoli", "vedi_appuntamenti", "vedi_scadenze")):
+        return _errore(403, "accesso_negato", "Permesso insufficiente.")
+    return audio_response()
+
+
 @api_v1_portale_token.get("/portale/<token>")
 @_risposta_json
 def portale_home(token: str):

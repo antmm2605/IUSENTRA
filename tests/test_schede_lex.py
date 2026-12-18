@@ -62,7 +62,7 @@ def test_runtime_date_discordanti_non_produce_scadenza_certa(monkeypatch):
     ])
     answer, result = completa_scadenze("Risposta", "CIV_COM_001", {}, SimpleNamespace(id="caso"))
     assert result["stato"] == "dati_insufficienti" and result["scadenze"] == []
-    assert "manca una data di partenza univoca" in answer
+    assert "manca una data di partenza univoca" in answer.casefold()
 
 
 def test_data_nel_titolo_sql_non_viene_segnalata_come_inventata(monkeypatch):

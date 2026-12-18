@@ -9,7 +9,8 @@ def can_view_result(user: Any, row: dict[str, Any]) -> bool:
     """Controllo difensivo: il filtro tenant avviene gia' in repository."""
     visibility = str(row.get("visibility") or "studio")
     if visibility == "privato":
-        owner = str(row.get("metadata", {}).get("owner_id") or "")
+        metadata = row.get("metadata")
+        owner = str(metadata.get("owner_id") or "") if isinstance(metadata, dict) else ""
         user_id = str(getattr(user, "id", "") or "")
         return bool(owner and user_id and owner == user_id)
     scope = str(row.get("permission_scope") or "studio")

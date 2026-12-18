@@ -116,6 +116,7 @@ class Termine:
     ora_assegnata: str = ""  # Ora espressa nel provvedimento, distinta dall'orario dell'udienza.
     data_grezza: str = ""  # ISO, data prima degli aggiustamenti del computo.
     fonti_trasmissione: list[str] = field(default_factory=list)  # Originali PEC che contengono il provvedimento.
+    fonti_decorrenza: list[dict[str, Any]] = field(default_factory=list)
 
 
 @dataclass

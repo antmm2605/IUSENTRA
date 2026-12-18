@@ -91,15 +91,19 @@ def build_document_ai_repository() -> DocumentAIRepository:
     return DocumentAIRepository.from_fascicoli_db(anchor, structured_db=structured_db, initialize_schema=structured_db is None)
 
 
-def build_document_ai_service() -> DocumentAIService:
+def build_document_ai_service(*, read_only: bool = False) -> DocumentAIService:
     anchor = fascicoli_db_path()
-    structured_db = get_request_studio_db(anchor) if has_app_context() else None
     max_size = 25 * 1024 * 1024
     if has_app_context():
         configured = current_app.config.get("DOCUMENT_AI_MAX_UPLOAD_BYTES")
         max_size = int(configured) if configured is not None else int(current_app.config.get("MAX_UPLOAD_MB", 25)) * 1024 * 1024
         if max_size <= 0:
             raise ValueError("Il limite di acquisizione documentale deve essere positivo.")
+    if read_only:
+        from web.services.document_intelligence_readonly import build_readonly_service
+
+        return build_readonly_service(anchor, max_size_bytes=max_size)
+    structured_db = get_request_studio_db(anchor) if has_app_context() else None
     consultazione = has_request_context() and request.method == "GET" and request.endpoint == "api_v1_react.fascicolo_react_dettaglio"
     key = (document_ai_tenant_id(), anchor, id(structured_db), max_size)
     if consultazione:
@@ -113,6 +117,9 @@ def build_document_ai_service() -> DocumentAIService:
     from web.services.identita_cliente_runtime import identita_del_cliente
 
     service = DocumentAIService(repository, get_fascicoli(), max_size_bytes=max_size, identita_cliente=identita_del_cliente)
+    from web.services.document_intelligence_controller import controller_for_sources
+
+    service._reading_controller_factory = controller_for_sources
     if consultazione:
         g._document_ai_service_consultazione = (key, service)
     return service
@@ -185,7 +192,7 @@ def build_document_catalog_payload(
     fascicolo = get_fascicoli().get(str(fascicolo_id or "").strip())
     if not fascicolo:
         raise DocumentAINotFound("Documento o fascicolo non trovato")
-    sources = collect_document_ai_sources_for_fascicolo(fascicolo_id, tenant_id=tenant_id, allow_content_read=process)
+    sources = collect_document_ai_sources_for_fascicolo(fascicolo_id, tenant_id=tenant_id, allow_content_read=False)
     actor = (
         str((context or {}).get("user_id") or "catalogazione-documentale")
         if isinstance(context, dict)
@@ -517,70 +524,42 @@ def build_lex_indexing_summary_payload(
     registra_se_pronto: bool = False,
     aggiorna_catalogo: bool = True,
 ) -> dict[str, Any]:
-    """Stato dell'indice Lex del fascicolo; con `process` indicizza ciò che manca.
+    """Consulta SQL; il comando autorizza soltanto le fonti correnti ancora dovute.
 
-    Il registro delle letture ferma l'elaborazione se l'inventario e' invariato
-    dall'ultimo giro (anche quando quel giro ha lasciato documenti non
-    leggibili: un errore identico non si ripete da solo); `forza=True` la
-    richiede comunque, ed e' il pulsante «Leggi i nuovi» a usarlo.
+    Le opzioni storiche forza/retry non aggirano i bersagli persistenti del
+    recupero. Una versione nuova dell'estrattore non riapre risultati positivi.
     """
     from web.services.document_index_outcomes import summary_with_registered_outcomes
 
-    assert_document_ai_fascicolo_current_tenant(fascicolo_id)
     tenant_id = document_ai_tenant_id()
     context = user_context if user_context is not None else document_ai_user_context()
-    service = build_document_ai_service()
-    sources = collect_document_ai_sources_for_fascicolo(fascicolo_id, tenant_id=tenant_id, allow_content_read=process)
     if not process:
-        summary = summary_with_registered_outcomes(service, tenant_id, fascicolo_id, sources, context)
-        payload = summary.to_dict()
-        if registra_se_pronto and not any(payload.get(campo) for campo in ("not_indexed", "queued", "stale")):
-            try:
-                registro = _registro_indice_documentale(fascicolo_id, sources)
-                if not registro.get("invariato"):
-                    _registra_indice_documentale(
-                        registro, summary, sources, service=service, tenant_id=tenant_id,
-                        fascicolo_id=fascicolo_id, user_context=context,
-                    )
-            except Exception as exc:
-                logging.getLogger(__name__).warning("Indice documentale non registrato per %s: %s", fascicolo_id, exc)
+        from web.services.document_intelligence_readonly import collect_readonly_sources
+
+        service = build_document_ai_service(read_only=True)
+        sources = collect_readonly_sources(service, tenant_id, fascicolo_id)
+        return summary_with_registered_outcomes(service, tenant_id, fascicolo_id, sources, context).to_dict()
+    assert_document_ai_fascicolo_current_tenant(fascicolo_id)
+    service = build_document_ai_service()
+    sources = collect_document_ai_sources_for_fascicolo(
+        fascicolo_id, tenant_id=tenant_id, allow_content_read=False)
+    result = service.process_lex_indexing_sources(
+        tenant_id, fascicolo_id, sources, context, retry_errors=retry_errors,
+        **({"fine_turno": fine_turno} if fine_turno is not None else {}),
+        **({"aggiorna_catalogo": False} if not aggiorna_catalogo else {}))
+    payload = result.summary.to_dict()
+    if (getattr(result, "rinviato", False) or result.summary.indexing or result.summary.queued
+            or result.summary.stale or result.summary.not_indexed):
+        payload["rinviato"] = True
         return payload
-    registro = _registro_indice_documentale(fascicolo_id, sources)
-    if forza:
-        registro["invariato"] = False
-    if process and registro.get("invariato") and not retry_errors:
-        # Il registro delle letture sa che ogni documento del fascicolo e' gia'
-        # stato indicizzato con questa impronta e questo motore: non si rilegge.
-        process = False
-    if process:
-        result = service.process_lex_indexing_sources(
-            tenant_id,
-            fascicolo_id,
-            sources,
-            context,
-            retry_errors=retry_errors,
-            **({"fine_turno": fine_turno} if fine_turno is not None else {}),
-            **({"aggiorna_catalogo": False} if not aggiorna_catalogo else {}),
-        )
-        payload = result.summary.to_dict()
-        rinviato = bool(getattr(result, "rinviato", False))
-        _registra_indice_documentale(registro, result.summary, sources, service=service, tenant_id=tenant_id, fascicolo_id=fascicolo_id, user_context=context, chiudi_fascicolo=not rinviato)
-        if rinviato:
-            payload["rinviato"] = True
-            return payload
-        if not apply_automations:
-            return payload
-        payload.update(
-            _apply_ready_document_automations(
-                service=service,
-                tenant_id=tenant_id,
-                fascicolo_id=fascicolo_id,
-                sources=sources,
-                user_context=context,
-            )
-        )
-        return payload
-    return summary_with_registered_outcomes(service, tenant_id, fascicolo_id, sources, context).to_dict()
+    from web.services.document_intelligence_controller import record_index_summary
+
+    record_index_summary(fascicolo_id, result.summary)
+    if apply_automations:
+        payload.update(_apply_ready_document_automations(
+            service=service, tenant_id=tenant_id, fascicolo_id=fascicolo_id,
+            sources=sources, user_context=context))
+    return payload
 
 
 def _registra_catalogo(fascicolo_id: str, sources: list[DocumentAISource], by_document: dict[tuple[str, str], Any]) -> None:
@@ -765,22 +744,12 @@ def indicizza_e_registra(
     user_context: object,
     **opzioni: Any,
 ) -> Any:
-    """Indicizza le fonti indicate e ne segna l'esito nel registro delle letture.
+    """L'ingresso applicativo parziale usa lo stesso claim per fonte dell'indice."""
+    from web.services.document_intelligence_controller import controller_for_sources
 
-    Va usata al posto di ``process_lex_indexing_sources`` da chi indicizza pochi documenti (editor,
-    caricamento, ricerca di importi, documento d'identità): senza la registrazione quei documenti
-    restavano «da leggere» per sempre per l'indice documentale (analisi del 01/11/2026).
-    """
-    result = service.process_lex_indexing_sources(tenant_id, fascicolo_id, sources, user_context, **opzioni)
-    try:
-        registro = _registro_indice_documentale(fascicolo_id, list(sources))
-        _registra_indice_documentale(
-            registro, result.summary, list(sources), service=service, tenant_id=tenant_id,
-            fascicolo_id=fascicolo_id, user_context=user_context, chiudi_fascicolo=False,
-        )
-    except Exception as exc:
-        logging.getLogger(__name__).debug("Indice documentale non registrato per %s: %s", fascicolo_id, exc)
-    return result
+    service._reading_controller_factory = controller_for_sources
+    return service.process_lex_indexing_sources(
+        tenant_id, fascicolo_id, sources, user_context, **opzioni)
 
 
 def _lex_summary_needs_automatic_processing(summary: LexIndexingSummary, sources: list[DocumentAISource]) -> bool:

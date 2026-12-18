@@ -205,7 +205,8 @@ jobs:
           scp "${ssh_args[@]}" deploy/hetzner/reconcile_reviewed_sources.py "$target:/tmp/iusentra-reconcile-reviewed-sources.py"
           ssh "${ssh_args[@]}" "$target" "trap 'rm -f /tmp/iusentra-reviewed-sources.tar.gz /tmp/iusentra-reconcile-reviewed-sources.py' EXIT; python3 /tmp/iusentra-reconcile-reviewed-sources.py '${GITHUB_SHA}' '${DEPLOY_BRANCH}' /tmp/iusentra-reviewed-sources.tar.gz"
 
-      - name: Proteggi sorgenti e hotfix prima di ogni percorso di deploy
+      - name: Proteggi e sincronizza i sorgenti verificati prima del backup
+        id: source_sync
         if: ${{ steps.gate.outputs.superato != 'true' }}
         run: |
           set -euo pipefail
@@ -214,7 +215,7 @@ jobs:
             "${HETZNER_USER}@${HETZNER_HOST}:/tmp/iusentra-preflight-${GITHUB_SHA}.sh"
           ssh -i ~/.ssh/id_deploy -o BatchMode=yes -o StrictHostKeyChecking=yes \
             "${HETZNER_USER}@${HETZNER_HOST}" \
-            "trap 'rm -f /tmp/iusentra-preflight-${GITHUB_SHA}.sh' EXIT; EXPECTED_SHA='${GITHUB_SHA}' BRANCH='${DEPLOY_BRANCH}' bash /tmp/iusentra-preflight-${GITHUB_SHA}.sh --check-only"
+            "trap 'rm -f /tmp/iusentra-preflight-${GITHUB_SHA}.sh' EXIT; EXPECTED_SHA='${GITHUB_SHA}' BRANCH='${DEPLOY_BRANCH}' bash /tmp/iusentra-preflight-${GITHUB_SHA}.sh --sync-only"
 
       - name: Controlla commit gia deployato
         id: current
@@ -240,33 +241,84 @@ jobs:
             echo "Commit remoto attuale: ${remote_head:-n/d}; atteso: ${GITHUB_SHA}."
           fi
 
+      - name: Verifica e pulisci cache build prima del backup
+        id: cache_preflight
+        if: ${{ steps.gate.outputs.superato != 'true' && steps.current.outputs.already_deployed != 'true' }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          [[ "$GITHUB_RUN_ID" =~ ^[0-9]+$ && "$GITHUB_RUN_ATTEMPT" =~ ^[1-9][0-9]*$ ]] || exit 1
+          mkdir -p artifacts/deploy
+          ssh_args=(-i ~/.ssh/id_deploy -o BatchMode=yes -o ConnectTimeout=15
+                    -o ServerAliveInterval=30 -o ServerAliveCountMax=20
+                    -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts)
+          target="${HETZNER_USER}@${HETZNER_HOST}"
+          helper="/tmp/iusentra-cache-cleanup-${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.py"
+          report="/opt/iusentra/build-cache-preflight-${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          # I sorgenti sono allineati, il runtime resta quello precedente.
+          # Copiare soltanto l'helper verificato dalla CI.
+          scp "${ssh_args[@]}" deploy/hetzner/cleanup_build_cache.py "${target}:${helper}"
+          cleanup_exit=0
+          ssh "${ssh_args[@]}" "$target" \
+            "trap 'rm -f ${helper}' EXIT; python3 '${helper}' --phase preflight --expected-sha '${GITHUB_SHA}' --repo /opt/iusentra/repo --report '${report}'" \
+            || cleanup_exit=$?
+          scp "${ssh_args[@]}" "${target}:${report}" artifacts/deploy/build-cache-preflight.json
+          exit "$cleanup_exit"
+
+      - name: Conserva runtime e rollback e ritira le immagini superate
+        id: images_preflight
+        if: ${{ steps.gate.outputs.superato != 'true' && steps.current.outputs.already_deployed != 'true' }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          [[ "$GITHUB_RUN_ID" =~ ^[0-9]+$ && "$GITHUB_RUN_ATTEMPT" =~ ^[1-9][0-9]*$ ]] || exit 1
+          mkdir -p artifacts/deploy
+          ssh_args=(-i ~/.ssh/id_deploy -o BatchMode=yes -o ConnectTimeout=15
+                    -o ServerAliveInterval=30 -o ServerAliveCountMax=20
+                    -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts)
+          target="${HETZNER_USER}@${HETZNER_HOST}"
+          report="/opt/iusentra/images-preflight-${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          cleanup_exit=0
+          ssh "${ssh_args[@]}" "$target" \
+            "cd /opt/iusentra/repo && python3 -m deploy.hetzner.cleanup_superseded_images --expected-sha '${GITHUB_SHA}' --repo /opt/iusentra/repo --report '${report}'" \
+            || cleanup_exit=$?
+          scp "${ssh_args[@]}" "${target}:${report}" artifacts/deploy/images-preflight.json
+          exit "$cleanup_exit"
+
       - name: Backup preventivo
+        id: backup
         if: ${{ steps.gate.outputs.superato != 'true' && steps.current.outputs.already_deployed != 'true' && env.NO_BACKUP_REQUESTED != 'true' }}
         run: |
           set -euo pipefail
-          scp -i ~/.ssh/id_deploy \
-              -o BatchMode=yes \
-              -o ConnectTimeout=15 \
-              -o StrictHostKeyChecking=yes \
-              -o UserKnownHostsFile=~/.ssh/known_hosts \
-              deploy/hetzner/backup_structured.py \
-              "${HETZNER_USER}@${HETZNER_HOST}:/tmp/iusentra-backup-structured.py"
-          ssh -i ~/.ssh/id_deploy \
-              -o BatchMode=yes \
-              -o ConnectTimeout=15 \
-              -o ServerAliveInterval=30 \
-              -o ServerAliveCountMax=20 \
-              -o StrictHostKeyChecking=yes \
-              -o UserKnownHostsFile=~/.ssh/known_hosts \
-              "${HETZNER_USER}@${HETZNER_HOST}" \
-              'set -euo pipefail
-               trap "rm -f /tmp/iusentra-backup-structured.py" EXIT
-               timeout 290 python3 /tmp/iusentra-backup-structured.py \
-                 --source-root /opt/iusentra/data/tenants \
-                 --backup-dir /opt/iusentra/backups \
-                 --retention-count 1 \
-                 --min-free-gib 2 \
-                 --prune-legacy-single-db'
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          [[ "$GITHUB_RUN_ID" =~ ^[0-9]+$ && "$GITHUB_RUN_ATTEMPT" =~ ^[1-9][0-9]*$ ]] || exit 1
+          mkdir -p artifacts/deploy
+          runner="$RUNNER_TEMP/iusentra-backup-structured-${GITHUB_SHA}.pyz"
+          # Include deploy/hetzner/backup_structured.py e helper dal solo checkout verificato.
+          python3 deploy/hetzner/build_backup_runner.py "$runner"
+          digest="$(sha256sum "$runner" | cut -d ' ' -f 1)"
+          [[ "$digest" =~ ^[0-9a-f]{64}$ ]] || exit 1
+          ssh_args=(-i "$HOME/.ssh/id_deploy" -o BatchMode=yes -o IdentitiesOnly=yes -o ConnectTimeout=15
+                    -o ServerAliveInterval=30 -o ServerAliveCountMax=20 -o StrictHostKeyChecking=yes
+                    -o UserKnownHostsFile="$HOME/.ssh/known_hosts" -o GlobalKnownHostsFile=/dev/null)
+          target="${HETZNER_USER}@${HETZNER_HOST}"
+          remote_dir="$(ssh "${ssh_args[@]}" "$target" 'umask 077; mktemp -d /tmp/iusentra-backup-runner.XXXXXXXX')"
+          [[ "$remote_dir" =~ ^/tmp/iusentra-backup-runner\.[A-Za-z0-9]{8}$ ]] || exit 1
+          remote="$remote_dir/backup.pyz"
+          cleanup_runner() {
+            ssh "${ssh_args[@]}" "$target" "rm -f '$remote'; rmdir '$remote_dir'" || true
+          }
+          trap cleanup_runner EXIT
+          scp "${ssh_args[@]}" "$runner" "$target:$remote"
+          ssh "${ssh_args[@]}" "$target" \
+            "set -euo pipefail; \
+             printf '%s  %s\n' '$digest' '$remote' | sha256sum -c - >/dev/null; \
+             timeout --kill-after=60 3660 python3 '$remote' \
+               --source-root /opt/iusentra/data/tenants --backup-dir /opt/iusentra/backups \
+               --retention-count 1 --min-free-gib 2 --prune-legacy-single-db \
+               --attempt-id '${GITHUB_RUN_ID}:${GITHUB_RUN_ATTEMPT}' --recover-interrupted" \
+            2> >(tee artifacts/deploy/backup-progress.log >&2) \
+            | tee artifacts/deploy/backup-result.json
 
       - name: Installa e configura il modello Lex (deploy/hetzner/lex_modello.json)
         if: ${{ steps.gate.outputs.superato != 'true' }}
@@ -410,6 +462,39 @@ jobs:
                  exit 1
                fi'
 
+      - name: Riscontro ricerca installata e barriere anonime
+        id: search_runtime
+        if: ${{ steps.gate.outputs.superato != 'true' }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          mkdir -p artifacts/deploy
+          python3 deploy/hetzner/verify_search_runtime.py --build-manifest \
+            --expected-sha "$GITHUB_SHA" > "$RUNNER_TEMP/iusentra-search-manifest.json"
+          ssh -i ~/.ssh/id_deploy -o BatchMode=yes -o ConnectTimeout=15 \
+              -o ServerAliveInterval=30 -o StrictHostKeyChecking=yes \
+              -o UserKnownHostsFile=~/.ssh/known_hosts \
+              "$HETZNER_USER@$HETZNER_HOST" \
+              "cd /opt/iusentra/repo && docker compose --env-file /opt/iusentra/.env.hetzner -f deploy/hetzner/docker-compose.hetzner.yml exec -T app python -m deploy.hetzner.verify_search_runtime --expected-sha '$GITHUB_SHA' --manifest -" \
+              < "$RUNNER_TEMP/iusentra-search-manifest.json" \
+              | tee artifacts/deploy/search-runtime-verification.json
+
+      - name: Riscontro SQL dei registri letture installati
+        id: reading_registries
+        if: ${{ steps.gate.outputs.superato != 'true' }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          mkdir -p artifacts/deploy
+          source_sha="$(sha256sum deploy/hetzner/verify_reading_registries.py | cut -d ' ' -f 1)"
+          [[ "$source_sha" =~ ^[0-9a-f]{64}$ ]] || exit 1
+          ssh_args=(-i "$HOME/.ssh/id_deploy" -o BatchMode=yes -o IdentitiesOnly=yes -o ConnectTimeout=15
+                    -o ServerAliveInterval=30 -o StrictHostKeyChecking=yes
+                    -o UserKnownHostsFile="$HOME/.ssh/known_hosts" -o GlobalKnownHostsFile=/dev/null)
+          ssh "${ssh_args[@]}" "$HETZNER_USER@$HETZNER_HOST" \
+            "cd /opt/iusentra/repo && docker compose --env-file /opt/iusentra/.env.hetzner -f deploy/hetzner/docker-compose.hetzner.yml exec -T app sh -c 'exec timeout --kill-after=15 270 python -m deploy.hetzner.verify_reading_registries --tenant-registry \"\${PCT_TENANTS_REGISTRY:-/data/tenants.json}\" --expected-sha \"\$1\" --expected-source-sha \"\$2\" --page-size 100' _ '$GITHUB_SHA' '$source_sha'" \
+            | tee artifacts/deploy/reading-registries-verification.json
+
       - name: Aggiorna inventario OpenGA preservando indice e modello
         if: ${{ steps.gate.outputs.superato != 'true' }}
         run: |
@@ -425,6 +510,7 @@ jobs:
           fi
 
       - name: Verifiche post-deploy (rotte HTTPS pubbliche)
+        id: https_public
         if: ${{ steps.gate.outputs.superato != 'true' && env.HETZNER_DOMAIN != '' }}
         run: |
           set -euo pipefail
@@ -581,25 +667,85 @@ jobs:
         if: ${{ always() && steps.setup_ssh.outcome == 'success' }}
         run: |
           set -euo pipefail
+          mkdir -p artifacts/deploy
           ssh -i ~/.ssh/id_deploy \
               -o BatchMode=yes \
               -o ConnectTimeout=15 \
               -o StrictHostKeyChecking=yes \
               -o UserKnownHostsFile=~/.ssh/known_hosts \
               "${HETZNER_USER}@${HETZNER_HOST}" \
-              'set -e; cd /opt/iusentra/repo; if [ -f deploy/hetzner/cleanup_docker_images.sh ]; then bash deploy/hetzner/cleanup_docker_images.sh; else echo "Pulizia non eseguita: script attribuito assente; cache e backup conservati."; fi'
+              'set -e; cd /opt/iusentra/repo; if [ -f deploy/hetzner/cleanup_docker_images.sh ]; then bash deploy/hetzner/cleanup_docker_images.sh; else echo "Pulizia non eseguita: script attribuito assente; cache e backup conservati."; fi' \
+              | tee artifacts/deploy/image-cleanup.txt
+
+      - name: Verifica e pulisci cache build dopo deploy
+        id: cache_postdeploy
+        if: ${{ success() && steps.gate.outputs.superato != 'true' }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          [[ "$GITHUB_RUN_ID" =~ ^[0-9]+$ && "$GITHUB_RUN_ATTEMPT" =~ ^[1-9][0-9]*$ ]] || exit 1
+          mkdir -p artifacts/deploy
+          ssh_args=(-i ~/.ssh/id_deploy -o BatchMode=yes -o ConnectTimeout=15
+                    -o ServerAliveInterval=30 -o ServerAliveCountMax=20
+                    -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts)
+          target="${HETZNER_USER}@${HETZNER_HOST}"
+          report="/opt/iusentra/build-cache-postdeploy-${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          cleanup_exit=0
+          ssh "${ssh_args[@]}" "$target" \
+            "cd /opt/iusentra/repo && python3 deploy/hetzner/cleanup_build_cache.py --phase postdeploy --expected-sha '${GITHUB_SHA}' --report '${report}'" \
+            || cleanup_exit=$?
+          scp "${ssh_args[@]}" "${target}:${report}" artifacts/deploy/build-cache-postdeploy.json
+          exit "$cleanup_exit"
+
+      - name: Verifica e ricevuta manutenzione dopo deploy
+        id: cleanup_report
+        if: ${{ success() && steps.gate.outputs.superato != 'true' }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          [[ "$GITHUB_RUN_ID" =~ ^[0-9]+$ && "$GITHUB_RUN_ATTEMPT" =~ ^[1-9][0-9]*$ ]] || exit 1
+          mkdir -p artifacts/deploy
+          ssh_args=(-i ~/.ssh/id_deploy -o BatchMode=yes -o ConnectTimeout=15
+                    -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts)
+          target="${HETZNER_USER}@${HETZNER_HOST}"
+          report="/opt/iusentra/post-deploy-cleanup-${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          cleanup_exit=0
+          ssh "${ssh_args[@]}" "$target" \
+            "cd /opt/iusentra/repo && python3 deploy/hetzner/post_deploy_cleanup.py --expected-sha '${GITHUB_SHA}' --report '${report}'" \
+            || cleanup_exit=$?
+          scp "${ssh_args[@]}" "${target}:${report}" artifacts/deploy/post-deploy-cleanup.json
+          exit "$cleanup_exit"
+
+      - name: Conserva ricevuta manutenzione server
+        if: ${{ always() && hashFiles('artifacts/deploy/*') != '' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: post-deploy-cleanup-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifacts/deploy/
+          retention-days: 14
+          if-no-files-found: error
 
       - name: Summary deploy
         if: always()
         run: |
-          backup_state="eseguito"
-          if [ '${{ steps.gate.outputs.superato }}' = 'true' ]; then
-            backup_state="SALTATO: commit superato da uno piu' recente"
-          elif [ '${{ steps.current.outputs.already_deployed }}' = 'true' ]; then
-            backup_state="SALTATO: commit gia deployato"
-          elif [ "${NO_BACKUP_REQUESTED}" = 'true' ]; then
-            backup_state="SALTATO: richiesta no-backup"
-          fi
+          case '${{ steps.backup.outcome }}' in
+            success) backup_state="eseguito" ;;
+            failure) backup_state="FALLITO: backup non attestato" ;;
+            cancelled) backup_state="ANNULLATO: backup non attestato" ;;
+            skipped)
+              backup_state="SALTATO: step non eseguito"
+              if [ '${{ steps.gate.outputs.superato }}' = 'true' ]; then
+                backup_state="SALTATO: commit superato da uno piu' recente"
+              elif [ '${{ steps.current.outputs.already_deployed }}' = 'true' ]; then
+                backup_state="SALTATO: commit gia deployato"
+              elif [ "${NO_BACKUP_REQUESTED}" = 'true' ]; then
+                backup_state="SALTATO: richiesta no-backup"
+              elif [ '${{ job.status }}' = 'cancelled' ]; then
+                backup_state="SALTATO: workflow annullato prima del backup"
+              fi
+              ;;
+            *) backup_state="NON ATTESTATO: esito dello step backup non disponibile" ;;
+          esac
           {
             echo "## Deploy Hetzner CPX42"
             echo
@@ -615,10 +761,18 @@ jobs:
             echo "| Commit remoto | \`${{ steps.state.outputs.remote_head || 'n/d' }}\` |"
             echo "| Gia deployato | \`${{ steps.current.outputs.already_deployed || 'n/d' }}\` |"
             echo "| Backup preventivo | ${backup_state} |"
+            echo "| Cache prima del backup | ${{ steps.cache_preflight.outcome || 'non eseguita' }} |"
+            echo "| Cache dopo deploy | ${{ steps.cache_postdeploy.outcome || 'non eseguita' }} |"
+            echo "| Ricevuta manutenzione | ${{ steps.cleanup_report.outcome || 'non eseguita' }} |"
+            echo "| Ricerca installata e barriere anonime | ${{ steps.search_runtime.outcome || 'non eseguita' }} |"
+            echo "| Registri letture (riscontro SQL) | ${{ steps.reading_registries.outcome || 'non eseguita' }} |"
             echo "| Esito | ${{ job.status }} |"
             echo
-            if [ -n "${HETZNER_DOMAIN:-}" ]; then
+            if [ '${{ steps.https_public.outcome }}' = 'success' ]; then
               echo "Dominio verificato: https://${HETZNER_DOMAIN}/"
+            elif [ -n "${HETZNER_DOMAIN:-}" ]; then
+              echo "Dominio configurato: https://${HETZNER_DOMAIN}/"
+              echo "Verifiche HTTPS pubbliche: ${{ steps.https_public.outcome || 'esito non disponibile' }}."
             else
               echo "Variabile \`HETZNER_DOMAIN\` non configurata: verifiche HTTPS pubbliche saltate."
             fi

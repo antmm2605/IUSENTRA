@@ -60,6 +60,9 @@ def deadline_from_row(row):
     payload = dict(row)
     encoded = payload.get('dati_json')
     data = json.loads(encoded) if encoded else payload
+    # Il JSON storico può omettere la data già conservata nella colonna SQL.
+    if 'creata_il' not in data and 'creato_il' in payload:
+        data['creata_il'] = payload['creato_il']
     if not encoded:
         data['giorni_preavviso'] = json.loads(payload.get('giorni_preavviso') or '[]')
         data['avvisi_inviati'] = json.loads(payload.get('avvisi_inviati') or '[]')

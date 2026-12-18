@@ -706,6 +706,11 @@ async function ask(raw,spoken,confirmed=false) {
   const read = ()=>readOnServer(signal,voceGiuridica(parlato()),finish)
   if (turn && !pauseVoice) return turn.speak()
   turn?.release()
+  return leggiRisposta(signal,finish,read)
+}
+
+// Dice la risposta corrente con la voce del server o, se c'è, con la voce italiana del dispositivo.
+function leggiRisposta(signal, finish, read = ()=>readOnServer(signal,voceGiuridica(parlato()),finish)) {
   if (serverAudio && (android || parlato().length > 240)) return read()
   const synth = window.speechSynthesis
   const local = synth?.getVoices().find(v=>v.localService && /^it(-|$)/i.test(v.lang))
@@ -727,6 +732,35 @@ async function ask(raw,spoken,confirmed=false) {
   // avviata subito: si lascia una breve pausa, come chi prende fiato prima di rispondere.
   synth.cancel()
   setTimeout(()=>{ if (!signal.aborted) synth.speak(speech) },250)
+}
+
+// Apertura della chiamata: la segretaria saluta secondo l'ora («Buongiorno, Avvocato. Come posso esserle
+// utile?») e poi ascolta. Il testo arriva dal server (ora di Roma, nome del profilo, impegni del giorno).
+async function saluta() {
+  if (portal || !account.user?.username || active || reply.textContent) return
+  if (window.AudioContext) { try { audioContext() } catch { /* Sintesi nativa disponibile separatamente. */ } }
+  window.speechSynthesis?.getVoices()
+  const signal = begin('Chiamata in corso…')
+  try {
+    const response = await fetch('/api/dashboard/lex-colloquio',{
+      method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',signal,
+      headers:{'Content-Type':'application/json','X-CSRF-Token':document.querySelector('meta[name="csrf-token"]')?.content || ''},
+      body: JSON.stringify({question:'Apertura della chiamata',apertura:true,context:'',opened:'',
+        username:account.user.username,tenant:account.tenant?.slug || ''})
+    })
+    if (!response.ok) throw Error()
+    const result = await response.json()
+    if (signal.aborted) return
+    if (!result.ok || !result.text) throw Error()
+    conversation = result.context || ''
+    reply.textContent = result.text
+    fraseParlata = typeof result.voice === 'string' ? result.voice : ''
+    if (reply.dataset) reply.dataset.voce = fraseParlata
+    leggiRisposta(signal,()=>played(false,false))
+  } catch {
+    // Senza saluto la chiamata resta utilizzabile: l'avvocato può parlare o scrivere.
+    if (!signal.aborted) stop()
+  }
 }
 
 async function listen() {
@@ -762,7 +796,10 @@ async function listen() {
   }
 }
 
-root.querySelector('.lex-apri').onclick = ()=>dialog.showModal()
+root.querySelector('.lex-apri').onclick = ()=>{
+  dialog.showModal()
+  void saluta()
+}
 root.querySelector('[data-fine]').onclick = close
 dialog.oncancel = close
 voice.onclick = ()=>{

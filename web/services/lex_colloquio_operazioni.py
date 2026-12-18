@@ -14,10 +14,6 @@ from __future__ import annotations
 import re
 from datetime import date, datetime
 
-_SI = {"si", "si grazie", "confermo", "conferma", "si confermo", "si conferma", "va bene", "procedi", "si procedi",
-       "certo", "esatto", "ok", "ok confermo", "perfetto", "si va bene", "d accordo", "si d accordo", "fallo", "vai"}
-_NO = {"no", "no grazie", "annulla", "lascia stare", "non confermare", "aspetta", "lascia perdere", "no lascia stare",
-       "non farlo", "fermati", "no annulla"}
 _RICHIESTA = re.compile(
     r"\b(?:fiss|prenot|cre|mett|programm|segn|inser|aggiung|registr)\w*(?: in agenda)?\s+"
     r"(?:(?:mi|ci)\s+)?(?:un |una |un['’] ?)?(appuntamento|incontro|riunione|udienza|promemoria|consulenza|telefonata)\b(.*)",
@@ -28,13 +24,14 @@ _GIORNI = re.compile(r"\b(?:oggi|domani|dopodomani|luned[iì]|marted[iì]|mercol
                      r"settembre|ottobre|novembre|dicembre)))\b.*", re.IGNORECASE)
 
 
-def risposta_conferma(q: str) -> str:
-    """«si», «no» oppure "" se la frase non risponde alla domanda di conferma."""
-    if q in _SI:
-        return "si"
-    if q in _NO:
-        return "no"
-    return ""
+def risposta_conferma(q: str, tipo: str = "scrittura") -> str:
+    """«si», «no», «ambigua» (assenso che non basta) oppure "" se la frase non risponde alla domanda di conferma.
+
+    Le regole stanno in ``lex_segretaria_conferme``: invii ed eliminazioni vogliono la frase esplicita.
+    """
+    from web.services.lex_segretaria_conferme import risposta
+
+    return risposta(q, tipo)
 
 
 def comando_appuntamento(question: str, oggi: date) -> tuple[str, str]:
@@ -106,22 +103,45 @@ def _iso(valore: str) -> str:
     return f"{m[3]}-{int(m[2]):02d}-{int(m[1]):02d}" + (f"T{m[4]}" if m[4] else "")
 
 
-def proposta(blocchi: list) -> tuple[str, str, str]:
-    """(riepilogo scritto, domanda parlata, comando di conferma) di una proposta di Lex AI, o tre vuoti."""
-    comando, etichetta = "", ""
+_PROMPT_DI_CONFERMA = re.compile(r"^(?:conferma|esegui decisione)\b.*\b[a-f0-9]{24}\b", re.IGNORECASE)
+
+
+def _voci_di_azione(blocchi: list):
+    """Pulsanti della risposta di Lex AI: quelli del blocco «actions» e quelli dentro le schede."""
     for blocco in blocchi or []:
-        for voce in (blocco.get("items") or []) if isinstance(blocco, dict) and blocco.get("type") == "actions" else []:
-            if isinstance(voce, dict) and voce.get("requires_confirmation") and voce.get("prompt"):
-                comando, etichetta = str(voce["prompt"]), str(voce.get("label") or "")
+        if not isinstance(blocco, dict):
+            continue
+        voci = blocco.get("items") if blocco.get("type") == "actions" else blocco.get("actions")
+        for voce in voci or []:
+            if isinstance(voce, dict) and voce.get("prompt"):
+                yield voce
+
+
+def proposta(blocchi: list) -> tuple[str, str, str]:
+    """(riepilogo scritto, domanda parlata, comando di conferma) di una proposta di Lex AI, o tre vuoti.
+
+    È una conferma ogni pulsante dichiarato ``requires_confirmation`` e ogni pulsante il cui comando porta il
+    codice monouso di ``lex/conferme_operazioni.py`` (invio di messaggi, cestino, versioni, dati del fascicolo):
+    nessuna scrittura proposta da Lex AI può sfuggire alla domanda a voce. Il comando restituito porta il tipo
+    di rischio (invio, eliminazione, scrittura) usato da ``lex_segretaria_conferme``.
+    """
+    from web.services.lex_segretaria_conferme import ComandoDiConferma, frase_richiesta, tipo_di_operazione
+
+    comando, etichetta = "", ""
+    for voce in _voci_di_azione(blocchi):
+        if voce.get("requires_confirmation") or _PROMPT_DI_CONFERMA.search(str(voce["prompt"])):
+            comando, etichetta = str(voce["prompt"]), str(voce.get("label") or "")
     if not comando:
         return "", "", ""
+    tipo = tipo_di_operazione(etichetta, comando)
     scheda = next((b for b in blocchi if isinstance(b, dict) and b.get("type") == "client_card"), {})
     titolo = str(scheda.get("title") or "").strip()
     campi = {str(c.get("label")): str(c.get("value")) for c in scheda.get("fields") or []
              if isinstance(c, dict) and c.get("value")}
     righe = [f"{k}: {_valore_parlabile(v) if k.startswith('Data') else v}" for k, v in campi.items()]
+    richiesta = frase_richiesta(tipo)
     scritto = (f"Proposta: {titolo}. " if titolo else "Proposta pronta. ") + "; ".join(righe) + \
-        f". Per procedere dica «sì, confermo»."
+        (". Per procedere dica «sì, confermo»." if richiesta == "Confermo?" else f". {richiesta}")
     azione = etichetta.lower().replace("conferma ", "")
     nuova = next((v for k, v in campi.items() if "propost" in k.lower() or k.lower().startswith("nuova data")), "")
     quando = campi.get("Data e ora") or campi.get("Scadenza") or ""
@@ -130,7 +150,35 @@ def proposta(blocchi: list) -> tuple[str, str, str]:
         if campi.get(chiave):
             dettagli.append(("con " if chiave == "Cliente" else ("per " if chiave == "Fascicolo" else "presso ")) + campi[chiave])
     nome = f"«{titolo}»" if titolo else "l’operazione"
-    if "spostamento" in azione and nuova:
+    def campo(*inizi: str) -> str:
+        return next((v for k, v in campi.items() if k.lower().startswith(inizi)), "")
+
+    nota, attuale, proposto = campo("nota da aggiungere", "testo da aggiungere"), campo("testo attuale"), campo("testo proposto")
+    if tipo == "invio":
+        # Prima di un invio si ripete tutto: a chi, con quale oggetto e con quale testo.
+        cosa = next((c for c in ("PEC", "email", "SMS", "WhatsApp") if c.lower() in etichetta.lower()), "")
+        cosa = {"PEC": "la PEC", "email": "l’email", "SMS": "l’SMS", "WhatsApp": "il messaggio WhatsApp"}.get(cosa, "il messaggio")
+        destinatario = campo("destinatario", "a:", "cliente", "indirizzo") or titolo
+        parlato = f"Sto per inviare {cosa}" + (f" a {destinatario}" if destinatario else "")
+        for chiave, intro in (("oggetto", "oggetto"), ("testo", "testo"), ("messaggio", "testo")):
+            if (valore := campo(chiave)) and valore not in parlato:
+                parlato += f"; {intro}: {valore}"
+    elif nota:
+        parlato = f"Aggiungo alle note della pratica {titolo}: «{nota}»"
+    elif campo("nuove note"):
+        parlato = f"Sostituisco le note della pratica {titolo} con: «{campo('nuove note')}»"
+    elif attuale and proposto:
+        parlato = (f"Nella bozza {nome} sostituisco «{attuale}» con «{proposto}». "
+                   "La versione precedente resta nello storico del documento")
+    elif "cestino" in azione:
+        parlato = f"Sposto nel cestino {nome}"
+    elif "definitivamente" in azione or "definitiva" in azione:
+        parlato = f"Elimino definitivamente {nome}: non si potrà recuperare"
+    elif "ripristino versione" in azione:
+        parlato = f"Ripristino la versione indicata di {nome}. Il file attuale resta nello storico"
+    elif "salvataggio" in azione or azione.startswith("salva"):
+        parlato = f"Salvo nel fascicolo la bozza {nome}"
+    elif "spostamento" in azione and nuova:
         parlato = f"Sposto {nome} a {_valore_parlabile(_iso(nuova))}"
     elif "completamento" in azione:
         parlato = f"Segno come completata {nome}" + (f", {', '.join(dettagli[1:2] or dettagli[:1])}" if dettagli else "")
@@ -139,8 +187,9 @@ def proposta(blocchi: list) -> tuple[str, str, str]:
     else:
         parlato = f"Ho preparato {nome}" + (f", {_valore_parlabile(_iso(quando))}" if quando else "") + \
             (", " + ", ".join(dettagli) if dettagli else "")
-    parlato += ". Confermo?"
-    return scritto, parlato, comando
+    cosa = parlato
+    parlato += ". " + richiesta
+    return scritto, parlato, ComandoDiConferma(comando, tipo, cosa)
 
 
 def esito_parlato(testo: str) -> str:

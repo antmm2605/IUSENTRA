@@ -28,6 +28,17 @@ RISPOSTA_SCRITTA_MASSIMA = 1400
 _servizio = None
 
 
+class Parlato(str):
+    """Risposta detta a voce con il seguito non ancora letto (``lex_parlato(resto=[])``), da offrire all'avvocato."""
+
+    resto: str = ""
+
+    def __new__(cls, detto: str, resto: str = ""):
+        oggetto = super().__new__(cls, detto)
+        oggetto.resto = resto
+        return oggetto
+
+
 def attivo() -> bool:
     """Il ponte è spento nei test unitari del colloquio, che verificano le sue risposte da sole."""
     if not has_request_context():
@@ -143,11 +154,10 @@ def forma_impersonale(domanda: str) -> str:
                   lambda m: f"{m[1]} {_IMPERSONALE[m[2]]}", domanda)
 
 
-def chiedi_a_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tuple[str, str, str, str]:
-    """Pone la domanda a Lex AI. Restituisce (testo scritto, testo parlato, fonte, comando di conferma in attesa)."""
+def risposta_di_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tuple[str, list] | None:
+    """(testo grezzo, blocchi) della risposta di Lex AI alla domanda; None se il motore non ha risposto."""
     from lex.limite_tempo import con_limite, limita_cronologia_chat
 
-    domanda = forma_impersonale(domanda)
     utente, studio = g.get("utente_corrente"), g.get("studio_corrente")
     aperto = aperto or fascicolo_della_domanda(domanda, stato)
     dati = limita_cronologia_chat({
@@ -165,12 +175,21 @@ def chiedi_a_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tuple
         risposta = con_limite(lambda: _lex().chat(user=utente, studio=studio, data=dati), chiave=chiave, dati=dati)
     except Exception as exc:  # guardie di Lex, permessi o motore non disponibile: mai un errore tecnico a voce
         current_app.logger.warning("Ponte del colloquio verso Lex AI non riuscito (%s)", type(exc).__name__)
+        return None
+    corpo = risposta.get_data(as_text=True) if hasattr(risposta, "get_data") else str(risposta or "")
+    grezzo, blocchi = leggi_risposta_completa(corpo)
+    return grezzo.strip(), blocchi
+
+
+def chiedi_a_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tuple[str, str, str, str]:
+    """Pone la domanda a Lex AI. Restituisce (testo scritto, testo parlato, fonte, comando di conferma in attesa)."""
+    domanda = forma_impersonale(domanda)
+    esito = risposta_di_lex(domanda, stato, aperto)
+    if esito is None:
         testo = ("Su questo non riesco a darle adesso una risposta verificata. "
                  "Può riformularla o aprire Lex AI per vedere i dettagli?")
         return testo, testo, "Lex AI", ""
-    corpo = risposta.get_data(as_text=True) if hasattr(risposta, "get_data") else str(risposta or "")
-    grezzo, blocchi = leggi_risposta_completa(corpo)
-    grezzo = grezzo.strip()
+    grezzo, blocchi = esito
     if not grezzo:
         testo = "Non sono riuscito a ottenere una risposta. Può riformulare la domanda?"
         return testo, testo, "", ""
@@ -193,4 +212,6 @@ def chiedi_a_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tuple
         return scritto, controlli, "Lex AI", ""
     if len(scritto) > RISPOSTA_SCRITTA_MASSIMA:
         scritto = scritto[:RISPOSTA_SCRITTA_MASSIMA].rsplit(" ", 1)[0] + "… (risposta completa in Lex AI)"
-    return scritto, lex_parlato(grezzo, domanda=domanda), "Lex AI", ""
+    resto: list[str] = []
+    parlato = lex_parlato(grezzo, domanda=domanda, resto=resto)
+    return scritto, Parlato(parlato, " ".join(resto)), "Lex AI", ""

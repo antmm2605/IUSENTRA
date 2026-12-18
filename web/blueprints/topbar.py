@@ -134,7 +134,13 @@ def api_studio_lex_colloquio():
     if not username or data.get("username") != username or data.get("tenant") != tenant:
         return _json_error("Sessione cambiata.", 403)
     try:
-        answer = dialogue(question, token, opened, interrupted)
+        if data.get("apertura") is True:
+            # Primo turno della chiamata: la segretaria saluta secondo l'ora di Roma (web/services/lex_segretaria.py).
+            from web.services.lex_segretaria import apertura
+
+            answer = apertura()
+        else:
+            answer = dialogue(question, token, opened, interrupted)
     except Exception as exc:
         current_app.logger.warning("Fonte del colloquio non disponibile (%s)", type(exc).__name__)
         answer = {"text": "Non riesco a verificare la fonte in questo momento. Riprova tra poco.",

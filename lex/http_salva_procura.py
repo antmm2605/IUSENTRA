@@ -34,6 +34,11 @@ def salva_procura_http_payload(question: str, fascicolo_id: str = "") -> dict | 
     conferma = _CONFERMA.fullmatch(testo)
     if not richiesta and not richiesta_modello and not conferma:
         return None
+    if conferma and not percorso_conferma(_AMBITO, conferma[1].casefold()).is_file():
+        # «Conferma salvataggio bozza <codice>» è anche la conferma della bozza dell'atto composta in chat
+        # (lex/bozza_atto_runtime.py, ambito «bozza_atto»): se il codice non è di questo ambito si lascia
+        # proseguire, altrimenti quel salvataggio rispondeva sempre «La conferma non è più valida».
+        return None
 
     def risposta(messaggio: str, blocchi: list[dict] | None = None) -> dict:
         payload = direct_answer_payload(question, messaggio, query_type="salvataggio_procura")

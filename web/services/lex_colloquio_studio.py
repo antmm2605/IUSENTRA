@@ -304,6 +304,10 @@ _DESINENZE_VOCALI = re.compile(r"\b(fissa|prenota|sposta|crea|registra|segna|agg
                                r"manda|invia)(?:mi|ci|melo|mela|gli|le)\b")
 
 
+# Chiavi del contesto che indicano una richiesta lasciata a metà (conferma, dato mancante, offerta).
+_IN_SOSPESO = ("conferma_lex", "operazione", "nota_generale", "atto_in_sospeso", "offer", "offerta", "compensi", "pending")
+
+
 _CONGEDO_FINALE = re.compile(r".*\b(?:a dopo|a domani|a presto|ciao|arrivederci|buona serata|buona giornata|buon lavoro)$")
 
 
@@ -315,9 +319,13 @@ def _cortesia(question):
     if not _CORTESIA.fullmatch(q) or q in {"lex", "ok"}:
         return None
     if _CONGEDO_FINALE.fullmatch(q):
-        return ("A domani, avvocato." if "domani" in q else "A dopo, avvocato. Buon lavoro."), "", {}
+        from web.services.lex_segretaria import titolo
+
+        return (f"A domani{titolo()}." if "domani" in q else f"A dopo{titolo()}. Buon lavoro."), "", {}
     if "grazie" in q:
-        return "È un piacere, avvocato. Sono qui se serve altro.", "", {}
+        from web.services.lex_segretaria import titolo
+
+        return f"È un piacere{titolo()}. Sono qui se serve altro.", "", {}
     if re.fullmatch(r"(?:(?:buongiorno|buonasera|ciao|lex)\s*)+", q):
         return None
     return "Bene. Mi dica pure.", "", {}
@@ -326,8 +334,14 @@ def _cortesia(question):
 def _stato_dopo_lex_ai(state, lex_ai):
     after = {k: v for k, v in state.items() if k in {"case", "client", "ultimo_compenso"}}
     after["via_lex"] = True
+    if getattr(lex_ai[1], "resto", ""):
+        # Parte della risposta non detta perché lunga: si legge se l'avvocato accetta l'offerta («sì», «continua»).
+        after["resto"] = str(lex_ai[1].resto)[:1800]
     if lex_ai[3]:
-        after["conferma_lex"] = lex_ai[3]
+        after["conferma_lex"] = str(lex_ai[3])
+        # Tipo di rischio e descrizione dell'operazione: servono a pretendere la conferma esplicita e a ripeterla.
+        after["conferma_tipo"] = getattr(lex_ai[3], "tipo", "") or "scrittura"
+        after["conferma_cosa"] = str(getattr(lex_ai[3], "cosa", "") or "")[:240]
     return after
 
 
@@ -342,17 +356,31 @@ def _turno_operazione(question, state, storia, opened):
     if not ponte_attivo():
         return None
     q = norm(question)
+    from web.services import lex_segretaria_conferme as conferme
+
+    if re.search(r"\b[a-f0-9]{24}\b", question.lower()):
+        # I codici di conferma non si dettano: partono solo dal contesto firmato, dopo la conferma esplicita.
+        return "Non ho operazioni in sospeso da confermare. Mi dica pure cosa devo fare.", "", {}, None
     in_attesa = state.pop("conferma_lex", "")
+    tipo = state.pop("conferma_tipo", "") or conferme.SCRITTURA
+    cosa = state.pop("conferma_cosa", "")
     if in_attesa:
-        scelta = risposta_conferma(q)
+        scelta = risposta_conferma(q, tipo)
         if scelta == "no":
             return "Va bene, non ho fatto nulla.", "", {}, None
+        if scelta == "ambigua":
+            # Un «ok» o un sì generico non bastano: la proposta resta in sospeso e si chiede la frase esplicita.
+            sospesa = dict(state, conferma_lex=in_attesa, conferma_tipo=tipo, conferma_cosa=cosa)
+            return conferme.richiamo(tipo, cosa), "", sospesa, None
         if scelta == "si":
             esito = chiedi_a_lex(in_attesa, dict(state, storia=storia), opened)
             parlato = esito_parlato(esito[0])
             return esito[0], esito[2], _stato_dopo_lex_ai(state, esito), (esito[0], parlato, esito[2], esito[3])
-    if risposta_conferma(q) and state.get("via_lex") and not state.get("operazione"):
+    if conferme.e_assenso(q) and state.get("via_lex") and not state.get("operazione"):
         return "Non ho operazioni in sospeso da confermare. Mi dica pure cosa devo fare.", "", {}, None
+    if conferme.e_annullamento(q) and not any(state.get(k) for k in _IN_SOSPESO):
+        # «Annulla» senza nulla in sospeso non è una domanda per Lex AI: si rassicura e basta.
+        return "Non c’è nulla in sospeso: non ho fatto nessuna operazione. Mi dica pure.", "", {}, None
     from web.services.lex_colloquio_comandi import comando_parlato, deposito_a_voce
 
     if deposito := deposito_a_voce(question):
@@ -361,19 +389,47 @@ def _turno_operazione(question, state, storia, opened):
 
     if ore := ore_a_voce(question):
         domanda, comando = ore
-        return domanda, "Timesheet", ({"conferma_lex": comando} if comando else {}), None
+        return domanda, "Timesheet", ({"conferma_lex": comando, "conferma_cosa": domanda[:240]} if comando else {}), None
     sospesa = state.pop("operazione", "")
+    if sospesa and (conferme.e_annullamento(q) or q in {"no", "no grazie", "niente", "nessuno", "nessuna"}):
+        # Richiesta lasciata a metà (mancava un dato): «annulla» la chiude, non la ripropone.
+        return "Va bene, lascio stare. Non ho fatto nulla.", "", {}, None
     richiesta = f"{sospesa} {question}" if sospesa else question
+    oggi = datetime.now(db.ROME).date()
+    from web.services.lex_segretaria_comandi import comando_segretaria
+
+    # Note, atti, invio della bozza riletta, correzioni: richieste della segretaria tradotte nei comandi di Lex AI.
+    tradotta = comando_segretaria(richiesta, state, opened, oggi)
+    if tradotta is not None:
+        resta = {k: v for k, v in state.items() if k in {"case", "client", "via_lex"}}
+        if tradotta["chiarimento"]:
+            return tradotta["chiarimento"], "", dict(resta, **tradotta["stato"]), None
+        if tradotta["tipo"] == "atto":
+            from web.services.lex_segretaria_atti import turno_atto
+
+            esito = turno_atto(tradotta["comando"], dict(state, storia=storia), tradotta["aperto"] or opened)
+        else:
+            esito = chiedi_a_lex(tradotta["comando"], dict(state, storia=storia), tradotta["aperto"] or opened)
+        return esito[0], esito[2], dict(_stato_dopo_lex_ai(state, esito), **tradotta["stato"]), esito
     from web.services.lex_colloquio_operazioni import comando_compensi
 
     if not (_OPERAZIONI_LEX_AI.search(q) or sospesa) or (not sospesa and any(comando_compensi(question))):
         return None
-    oggi = datetime.now(db.ROME).date()
     comando, chiarimento = comando_appuntamento(operazione_per_lex_ai(richiesta), oggi)
     if not (comando or chiarimento):
         comando, chiarimento = comando_parlato(operazione_per_lex_ai(richiesta), oggi)
     if chiarimento:
         return chiarimento, "", {"operazione": richiesta[:240]}, None
+    if comando.startswith("prepara una bozza "):
+        from web.services.lex_segretaria_atti import cliente_esatto, turno_messaggio
+
+        comando = cliente_esatto(comando)
+        esito, pronta = turno_messaggio(comando, dict(state, storia=storia), opened)
+        dopo = _stato_dopo_lex_ai(state, esito)
+        if pronta:
+            # La bozza riletta resta nel contesto: «inviala» diventa la proposta di invio, mai un invio diretto.
+            dopo["bozza_messaggio"] = comando[:900]
+        return esito[0], esito[2], dopo, esito
     esito = chiedi_a_lex(comando or operazione_per_lex_ai(richiesta), dict(state, storia=storia), opened)
     return esito[0], esito[2], _stato_dopo_lex_ai(state, esito), esito
 
@@ -393,6 +449,40 @@ def _turno_consultazione(question, state, storia, opened):
         return chiarimento, "", {k: v for k, v in state.items() if k in {"ultimo_fascicolo"}}, None
     esito = chiedi_a_lex(comando, dict(state, storia=storia), opened)
     return esito[0], esito[2], dict(_stato_dopo_lex_ai(state, esito), case=comando.rsplit(" ", 1)[-1]), esito
+
+
+def _aperto_citato(question, opened):
+    """La pratica aperta a schermo, se la domanda dice «questa pratica»: vale come pratica del discorso."""
+    if opened and re.search(r"\bquest[ao] (?:pratica|causa|fascicolo)\b", norm(question)):
+        return opened
+    return ""
+
+
+def _turno_resto(question, state):
+    """Seguito di una risposta lunga di Lex AI, se l'avvocato accetta l'offerta di ascoltarlo."""
+    from web.services.lex_voce_naturale import chiede_il_resto, resto_parlato
+
+    resto = state.pop("resto", "")
+    if not resto or state.get("conferma_lex") or not ponte_attivo() or not chiede_il_resto(question):
+        return None
+    detto, avanzo = resto_parlato(resto)
+    dopo = {k: v for k, v in state.items() if k in {"case", "client", "via_lex", "ultimo_compenso"}}
+    if avanzo:
+        dopo["resto"] = avanzo[:1800]
+    scritto = resto[:len(resto) - len(avanzo)].strip() if avanzo else resto
+    return scritto, "Lex AI", dopo, (scritto, detto, "Lex AI", "")
+
+
+def _turno_norma(question, state, storia, opened):
+    """Lettura a voce di un articolo o di un comma dal testo ufficiale (``lex_segretaria_norme``)."""
+    from web.services.lex_segretaria_norme import turno_norma
+
+    if state.get("atto"):
+        return None
+    if norm(question) in {"continua", "avanti", "prosegui", "vai avanti"} and not any(
+            state.get(k) for k in ("norma", "lettura", "more", "history", "resto", "hearing_refs", "pec_refs", "choices")):
+        return "Non ho una lettura in corso. Mi dica che cosa vuole che le legga.", "", state
+    return turno_norma(question, state, storia, opened)
 
 
 def _turno_compensi(question, state, storia, opened):
@@ -484,13 +574,26 @@ def dialogue(question, token, opened="", interrupted=""):
     ultimo = state.pop("ultimo_fascicolo", "") or state.get("case", "")
     pause_voice = False
     lex_ai = None
+    from web.services import lex_segretaria as segretaria
+
+    # Promemoria offerto all'apertura della chiamata («vuole che gliele legga?»): il sì diventa la domanda.
+    question, rifiuto = segretaria.risposta_all_offerta(question, state.pop("offerta", ""))
     try:
         retry = 0 if interrupted else state.pop("rettifica_udienza", 0)
         if interrupted or retry:
             opened, state = "", {}
-        operazione = _turno_operazione(question, state, storia, opened)
-        cortesia = _cortesia(question) if not operazione else None
-        if cortesia:
+        letto = _turno_resto(question, state) if not rifiuto else None
+        operazione = _turno_operazione(question, state, storia, opened) if not (rifiuto or letto) else None
+        cortesia = _cortesia(question) if not (operazione or letto) else None
+        if letto:
+            text, source, state, lex_ai = letto
+        elif rifiuto:
+            text, source, state = rifiuto, "", {}
+        elif ponte_attivo() and not operazione and (saluto := segretaria.risposta_al_saluto(norm(question))):
+            text, source = saluto, ""
+        elif ponte_attivo() and not operazione and (presentazione := segretaria.presentazione(norm(question))):
+            text, source = presentazione, ""
+        elif cortesia:
             text, source, state = cortesia
         elif operazione:
             text, source, state, lex_ai = operazione
@@ -509,7 +612,7 @@ def dialogue(question, token, opened="", interrupted=""):
                 text, source, state = clarification
             else:
                 text, source, state = colloquio("Prossima udienza di questa pratica", {"case": key}, key)
-        elif ponte_attivo() and (risposta_panoramica := panoramica(question, dict(state, ultimo_fascicolo=ultimo))) is not None:
+        elif ponte_attivo() and (risposta_panoramica := panoramica(question, dict(state, ultimo_fascicolo=ultimo or _aperto_citato(question, opened)))) is not None:
             text, source, state = risposta_panoramica
         elif ponte_attivo() and (risposta_seguito := seguito(question, state)) is not None:
             text, source, state = risposta_seguito
@@ -517,6 +620,8 @@ def dialogue(question, token, opened="", interrupted=""):
             text, source, state, lex_ai = consultazione
         elif (compensi := _turno_compensi(question, state, storia, opened)) is not None:
             text, source, state, lex_ai = compensi
+        elif ponte_attivo() and (norma := _turno_norma(question, state, storia, opened)) is not None:
+            text, source, state = norma
         elif _materia_per_lex_ai(question, state):
             from web.services.lex_colloquio_ponte import chiedi_a_lex
 
@@ -546,6 +651,12 @@ def dialogue(question, token, opened="", interrupted=""):
             if not pause_voice:
                 state["repair"] = {"kind": kind, "attempt": attempt}
     voice = lex_ai[1] if lex_ai else colloquio_parlato(text)
+    if not lex_ai:
+        # Codici fiscali, IBAN e targhe si leggono lettera per lettera solo se la domanda lo chiede.
+        from lex.voce_giuridica import chiede_lettura_per_esteso, codici_riservati
+
+        if chiede_lettura_per_esteso(question):
+            voice = codici_riservati(voice, per_esteso=True)
     if ponte_attivo() and not interrupted:
         state["storia"] = storia
         # La pratica di cui si sta parlando resta il riferimento dei seguiti («ci sono documenti?»).

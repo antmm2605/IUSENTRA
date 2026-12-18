@@ -48,6 +48,12 @@ Unisce alla 2.499.0 in produzione il lavoro fatto sul PC dello studio dal 30/11 
 - Gli indici del riconoscimento (9.669 esempi dei vicini, 1.390 vettori delle schede) viaggiano con la versione in `deploy/hetzner/lex_indici/`, con il manifesto delle impronte. Il deploy li installa in `/opt/iusentra/data/lex` prima dell'avvio con `scripts/installa_indice_vicini.py --rilascio`, eseguito con l'utente dell'applicazione (mai come root; un collegamento simbolico nel percorso ferma l'installazione), e dopo l'avvio verifica che siano integri: se mancano, il deploy fallisce. Prima, in produzione, modalità S, risposta pronta e wiki restavano spente.
 - Lex in chat: il cliente nominato per intero nella domanda entra nel contesto anche senza fascicolo aperto; nessun ripiego sui primi clienti dell'anagrafica, e solo i clienti che l'utente può vedere (permesso o cartella condivisa).
 
+**Lex parla — la segretaria al telefono (18/12)**
+- All'apertura della chiamata Lex saluta secondo l'ora di Roma: «Buongiorno, Avvocato Rossi. Come posso esserle utile?» fino alle 13:00, «Buon pomeriggio» fino alle 18:00, poi «Buonasera». Le fasce si configurano (`LEX_SEGRETARIA_FASCE` o `IUSENTRA_LEX_SEGRETARIA_FASCE`, es. «05:00,13:00,18:00»); il cognome viene dal profilo e, se ci sono udienze o scadenze, offre di leggerle.
+- A voce si possono prendere note su una pratica, preparare un atto con l'anagrafica (letto in sintesi e salvato solo con «sì, salva»), rileggere una bozza di email o PEC e chiederne l'invio, correggere un passaggio di una bozza conservando la versione precedente, leggere un articolo o un comma dal testo ufficiale, calcolare un termine dicendo la data.
+- Conferme più sicure: un «ok» non conferma più nulla; invii ed eliminazioni partono solo con «confermo l'invio» o «confermo l'eliminazione», dopo che Lex ha ripetuto che cosa farà. Ogni pulsante di conferma di Lex AI, anche dentro le schede, diventa una domanda a voce.
+- Corretto il salvataggio della bozza di un atto composta in chat, che rispondeva sempre «La conferma non è più valida»; l'elenco dei documenti detto a voce usa i nomi veri.
+
 **Unione e controlli**
 - Unione con GitHub main senza perdite: bundle React ricompilato, OpenAPI e inventari dei test rigenerati, impronta dello script di Lex ricalcolata.
 

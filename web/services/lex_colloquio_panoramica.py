@@ -167,7 +167,15 @@ def _documenti(q, state):
                 {"case": pratica.id})
     recenti = sorted(documenti, key=lambda d: str(getattr(d, "data_caricamento", "") or getattr(d, "data", "")),
                      reverse=True)[:3]
-    nomi = "; ".join(str(getattr(d, "titolo", "") or getattr(d, "nome_file", "") or "documento senza titolo") for d in recenti)
+    # Gli stessi nomi della sezione Documenti del fascicolo: il documento non ha un campo «titolo».
+    try:
+        from web.services.lex_lettura_atti import nomi_visibili
+
+        visibili = nomi_visibili(pratica)
+    except Exception:  # i nomi sono un aiuto: senza, resta il nome del file
+        visibili = {}
+    nomi = "; ".join(str(visibili.get(id(d)) or getattr(d, "nome", "") or getattr(d, "nome_file", "")
+                         or "documento senza nome") for d in recenti)
     return (f"Nel fascicolo ci sono {_quanti(len(documenti), 'documento', 'documenti')}. I più recenti: {nomi}.",
             "Fascicolo", {"case": pratica.id})
 

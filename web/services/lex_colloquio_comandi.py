@@ -162,7 +162,7 @@ def _messaggio(question: str):
         return None
     canale = {"mail": "email", "e-mail": "email"}.get(m[1].lower(), m[1].lower())
     resto = m[2]
-    cliente = re.match(r"(?:a|al|alla|per)\s+(?:cliente\s+|signor[ae]?\s+)?(.+?)(?=\s+(?:con oggetto|oggetto|per dire|"
+    cliente = re.match(r"(?:ad|all['’]|a|al|alla|per)\s*(?:cliente\s+|signor[ae]?\s+)?(.+?)(?=\s+(?:con oggetto|oggetto|per dire|"
                        r"dicendo|scrivendo|con testo|testo|che)\b|$)", resto, re.IGNORECASE)
     if not cliente:
         return "", "A chi la mando?"

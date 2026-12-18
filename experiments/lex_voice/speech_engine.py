@@ -14,11 +14,28 @@ class Synthesis:
             raise RuntimeError("Provision the local voice before startup.")
         self.tts = PiperVoice.load(tts.resolve())
         self.fixed = SynthesisConfig(noise_scale=0, noise_w_scale=0)
+        # Pausa fra una frase e la successiva: la voce da sola lascia circa 0,2 s, in una telefonata se ne sentono 0,4.
+        self.sentence_pause_ms = max(0, min(800, int(os.environ.get("LEX_VOICE_SENTENCE_PAUSE_MS", "200"))))
 
     def synth(self, text, *, fixture=False):
         output = io.BytesIO()
         with wave.open(output, "wb") as file:
-            self.tts.synthesize_wav(text, file, syn_config=self.fixed if fixture else None)
+            if fixture or not self.sentence_pause_ms:
+                self.tts.synthesize_wav(text, file, syn_config=self.fixed if fixture else None)
+            else:
+                first = True
+                for chunk in self.tts.synthesize(text):
+                    if first:
+                        file.setframerate(chunk.sample_rate)
+                        file.setsampwidth(chunk.sample_width)
+                        file.setnchannels(chunk.sample_channels)
+                        first = False
+                    else:
+                        frames = chunk.sample_rate * self.sentence_pause_ms // 1000
+                        file.writeframes(bytes(frames * chunk.sample_width * chunk.sample_channels))
+                    file.writeframes(chunk.audio_int16_bytes)
+                if first:
+                    raise RuntimeError("No speech produced.")
         return output.getvalue()
 
 
@@ -47,7 +64,10 @@ class Speech(Synthesis):
                                       condition_on_previous_text=False, vad_filter=True, temperature=0,
                                       hotwords=("fascicolo, udienza, PEC, ricevuta di consegna, RG, registro generale, "
                                                 "relata di notifica, attestazione di conformità, decreto ingiuntivo, "
-                                                "ordinanza, dispositivo, termini perentori, note scritte, scadenze"))
+                                                "ordinanza, dispositivo, termini perentori, note scritte, scadenze, "
+                                                "articolo, comma, codice civile, codice di procedura civile, decreto "
+                                                "legislativo, Cassazione, Sezioni Unite, CTU, fumus boni iuris, "
+                                                "periculum in mora, inaudita altera parte, ne bis in idem, de cuius"))
         parts = [p for p in parts if p.text.strip()]
         return (
             " ".join(p.text.strip() for p in parts).strip(),

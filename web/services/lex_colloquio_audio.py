@@ -29,6 +29,36 @@ def _pcm16(data: bytes) -> bool:
     )
 
 
+_VOCE_MASSIMA = 900  # caratteri: oltre, il processo audio supererebbe la durata ammessa per una porzione
+
+
+def testo_per_la_voce(testo: str) -> str:
+    """Testo dato alla sintesi: linguaggio giuridico letto come un avvocato (``lex.voce_giuridica.pronuncia``).
+
+    «art. 2051 c.c.» → «articolo duemilacinquantuno del codice civile». Se la preparazione non riesce o il testo
+    diventa troppo lungo per una porzione audio, si legge il testo com'è: la voce non deve mai mancare.
+    """
+    try:
+        from lex.voce_giuridica import pronuncia
+
+        detto = pronuncia(testo)
+    except Exception:  # la lettura resta disponibile anche se una regola di pronuncia fallisce
+        current_app.logger.warning("Preparazione della pronuncia non riuscita", exc_info=True)
+        return testo
+    return detto if detto and len(detto) <= _VOCE_MASSIMA else testo
+
+
+def domanda_riconosciuta(trascrizione: str) -> str:
+    """Trascrizione riportata alla grafia giuridica che Lex riconosce (``lex.voce_giuridica.domanda_da_parlato``)."""
+    try:
+        from lex.voce_giuridica import domanda_da_parlato
+
+        return domanda_da_parlato(trascrizione) or trascrizione
+    except Exception:  # la domanda detta arriva comunque a Lex
+        current_app.logger.warning("Normalizzazione del parlato giuridico non riuscita", exc_info=True)
+        return trascrizione
+
+
 def audio_response():
     """The calling route must verify the live account or portal grant first."""
     def error(code):
@@ -65,9 +95,9 @@ def audio_response():
     try:
         worker = _client()
         if request.mimetype == "audio/wav":
-            response = jsonify(text=worker.transcribe(raw).strip()[:300])
+            response = jsonify(text=domanda_riconosciuta(worker.transcribe(raw).strip())[:300])
         else:
-            response = Response(worker.synthesize(text), mimetype="audio/wav")
+            response = Response(worker.synthesize(testo_per_la_voce(text)), mimetype="audio/wav")
         response.headers["Cache-Control"] = "private, no-store"
         return response
     except (ImportError, OSError, RuntimeError, ValueError):

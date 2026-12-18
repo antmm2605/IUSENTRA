@@ -37,6 +37,7 @@ setup(
             "harness/dati/*.json",
             "harness/dati/*.jsonl",
             "strumenti/mappa.json",
+            "voce_giuridica/*.json",
             "normativa/integrazioni/biblioteca_20261130/LEGGIMI.md",
             "normativa/integrazioni/biblioteca_20261130/atti/*.jsonl",
             "normativa/integrazioni/biblioteca_20261130/prove/*.xml",

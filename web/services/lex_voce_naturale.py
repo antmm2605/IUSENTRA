@@ -14,6 +14,8 @@ import re
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
+from lex.voce_giuridica.pronuncia import chiede_lettura_per_esteso, codici_riservati
+
 ROMA = ZoneInfo("Europe/Rome")
 _MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
 _GIORNI = "lunedì martedì mercoledì giovedì venerdì sabato domenica".split()
@@ -87,6 +89,8 @@ def date_parlate(testo: str, rif: date | None = None) -> str:
                                                     else "il " + g)(_data(m, rif)), testo)
     testo = re.sub(_DATA, lambda m: _data(m, rif), testo)
     testo = re.sub(r"\balle (\d{1,2}):(\d{2})\b", lambda m: "alle " + _ora(m[1], m[2]), testo)
+    # La risposta scritta può già portare il giorno («lunedì 12/10/2026»): a voce si dice una volta sola.
+    testo = re.sub(r"\b(lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica) \1\b", r"\1", testo)
     # A voce si dice «è mercoledì 23 dicembre», non «è il mercoledì 23 dicembre».
     return re.sub(r"\bil (oggi|domani|ieri|dopodomani|lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)\b", r"\1", testo)
 
@@ -230,7 +234,8 @@ def scelta_parlata(testo: str) -> str:
 
 def senza_ripetizioni(testo: str) -> str:
     """Al telefono non si ripete in coda un riferimento già detto («… alle 10. RG 1234/2025, Tribunale di Bari.»)."""
-    frasi = re.split(r"(?<=[.!?])\s+", testo.strip())
+    # Si divide solo dove comincia davvero una frase: il punto di «d.l.» o «art.» non la chiude.
+    frasi = re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ý«“\"(])", testo.strip())
     while len(frasi) > 1 and len(frasi[-1]) < 80 and frasi[-1].rstrip(".") in " ".join(frasi[:-1]):
         frasi.pop()
     testo = " ".join(frasi)
@@ -429,12 +434,60 @@ def _sezione_per_la_domanda(risposta: str, domanda: str) -> str:
     for nome in ordine:
         if sezioni.get(nome):
             righe = [re.sub(r"^\s*(?:[-*•]|\d+\.)\s*", "", r) for r in sezioni[nome].splitlines() if r.strip()]
+            if ordine[0] == "termini":
+                # La sostanza prima: a «entro quando?» si risponde subito con la data calcolata, poi con la regola.
+                calcolate = [re.sub(r"^\s*(?:[-*•]|\d+\.)\s*", "", r) for sezione in sezioni.values()
+                             for r in sezione.splitlines() if _SCADENZA_CALCOLATA.search(r)]
+                righe = list(dict.fromkeys(calcolate + righe))
             return " ".join(r if r.rstrip().endswith((".", "!", "?")) else r.rstrip() + "." for r in righe)
     return ""
 
 
-def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, domanda: str = "") -> str:
-    """Parte discorsiva di una risposta di Lex AI, breve e con le date dette a voce."""
+_SCADENZA_CALCOLATA = re.compile(r"\bentro (?:il |(?:lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica) )?\d{2}/\d{2}/\d{4}")
+_CHIEDE_IL_RESTO = re.compile(r"^(?:si|sì|certo|certamente|volentieri|va bene|d accordo|prego|ok|okay)?,? ?(?:grazie,? ?)?"
+                              r"(?:(?:leggi(?:mi|melo)?|mi legga|legga|continua|continui|prosegui|prosegua|vai avanti|vada avanti|avanti)"
+                              r"(?: pure)?(?: (?:anche )?(?:il resto|tutto|il seguito|la risposta completa))?|il resto|anche il resto)?[.!]?$")
+OFFERTA_DEL_RESTO = "Se vuole, le leggo anche il resto."
+
+
+def chiede_il_resto(domanda: str) -> bool:
+    """«Sì», «continua», «leggimi il resto»: l'avvocato accetta l'offerta di ascoltare il seguito della risposta."""
+    piano = " ".join((domanda or "").lower().replace("’", " ").replace("'", " ").split())
+    return bool(piano) and bool(_CHIEDE_IL_RESTO.match(piano))
+
+
+def resto_parlato(resto: str, rif: date | None = None, massimo: int = 600) -> tuple[str, str]:
+    """Seguito di una risposta lunga: (porzione da dire adesso, quello che resta ancora da leggere).
+
+    ``resto`` è il testo scritto avanzato da ``lex_parlato(..., resto=[])``. La porzione chiude con l'offerta di
+    proseguire solo se avanza altro. Chi governa il colloquio conserva il resto nel proprio stato e richiama
+    questa funzione quando ``chiede_il_resto(domanda)`` è vero.
+    """
+    frasi = [f.strip() for f in re.split(_CONFINE_DI_FRASE, resto or "") if f.strip()]
+    detto, avanzo = "", []
+    for indice, frase in enumerate(frasi):
+        if detto and len(detto) + len(frase) > massimo:
+            avanzo = frasi[indice:]
+            break
+        detto = f"{detto} {frase}".strip()
+    detto = _maiuscole(dettagli_parlati(date_parlate(importi_parlati(detto), rif)))
+    if avanzo and detto:
+        detto += " " + OFFERTA_DEL_RESTO
+    return detto, " ".join(avanzo)
+
+
+_CONFINE_DI_FRASE = r"(?<![A-Z]\.)(?<=[.!?])\s+(?=[A-ZÀÈÉÌÒÙ«\"(])"
+
+
+def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, domanda: str = "",
+                resto: list[str] | None = None) -> str:
+    """Parte discorsiva di una risposta di Lex AI, breve e con le date dette a voce.
+
+    Se si passa ``resto`` (un elenco vuoto), vi si trovano dopo la chiamata le frasi discorsive non dette perché
+    la risposta era lunga: la risposta parlata chiude allora con l'offerta di leggerle (``OFFERTA_DEL_RESTO``) e
+    il seguito si ottiene con ``resto_parlato``. Senza ``resto`` il comportamento è quello di sempre.
+    Codici fiscali, IBAN e targhe si dicono lettera per lettera solo se la domanda lo chiede.
+    """
     if controlli := _predeposito_parlato(risposta):
         return controlli
     mirata = _sezione_per_la_domanda(risposta, domanda)
@@ -465,14 +518,16 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, doma
     testo = importi_parlati(scelta_parlata(testo))
     if re.search(r"\bIntende [^?]+\?$", testo):
         return _maiuscole(dettagli_parlati(testo))
-    frasi = [f for f in re.split(r"(?<![A-Z]\.)(?<=[.!?])\s+(?=[A-ZÀÈÉÌÒÙ«\"(])", testo) if f]
+    frasi = [f for f in re.split(_CONFINE_DI_FRASE, testo) if f]
     parlato, troncato = "", False
-    for frase in frasi:
+    for indice, frase in enumerate(frasi):
         frase = frase.strip()
         if not frase:
             continue
         if parlato and len(parlato) + len(frase) > massimo:
             troncato = True
+            if resto is not None:
+                resto.extend(f.strip() for f in frasi[indice:] if f.strip())
             break
         parlato = f"{parlato} {frase}".strip()
     parlato = re.sub(r"\s*\((?:[^)]*(?:IUSENTRA|tabelle|catalogo|fonte interna)[^)]*|\s*/[^)]*)\)", "", parlato)
@@ -485,6 +540,10 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, doma
             return detto
     if m := re.match(r"Fonti operative pertinenti trovate: (\d+)\.?$", parlato):
         return f"Ho trovato {m[1]} fonti pertinenti: le ho messe per iscritto qui sotto, con i punti principali."
-    if troncato or tecnica or mirata:
+    if chiede_lettura_per_esteso(domanda):
+        parlato = codici_riservati(parlato, per_esteso=True)
+    if troncato and resto:
+        parlato += " " + OFFERTA_DEL_RESTO
+    elif troncato or tecnica or mirata:
         parlato += " Il dettaglio completo glielo lascio scritto qui sotto."
     return parlato

@@ -1,0 +1,183 @@
+"""Conversazione naturale a voce: sostanza prima, sintesi e resto, pause, e gli agganci della voce giuridica.
+
+Verifica i punti dove la pronuncia (``lex.voce_giuridica``) entra nel percorso reale: la sintesi e la trascrizione
+del processo audio (``web/services/lex_colloquio_audio.py``) e lo stile parlato (``web/services/lex_voce_naturale.py``).
+"""
+from __future__ import annotations
+
+import io
+import struct
+import wave
+from datetime import date
+from types import SimpleNamespace
+from unittest.mock import patch
+
+import pytest
+from flask import Flask
+
+from web.services import lex_colloquio_audio as audio
+from web.services.lex_voce_naturale import (
+    OFFERTA_DEL_RESTO,
+    chiede_il_resto,
+    lex_parlato,
+    resto_parlato,
+    senza_ripetizioni,
+)
+
+OGGI = date(2026, 12, 18)
+CSRF = "token-di-prova"
+RISPOSTA_APPELLO = """**Cosa ho capito**
+- Impugnazione con appello di una sentenza civile di primo grado.
+
+**Conclusione**
+- L'appello si propone alla corte d'appello nella cui circoscrizione ha sede il giudice che ha pronunciato la sentenza. (art. 341 c.p.c.)
+
+**Termini**
+- Termine breve: trenta giorni dalla notificazione della sentenza; senza notificazione, sei mesi dalla pubblicazione. (art. 325 c.p.c.; art. 326 c.p.c.; art. 327 c.p.c.)
+- Termine a comparire in appello: fra il giorno della citazione e la prima udienza di trattazione devono intercorrere termini liberi non minori di novanta giorni. (art. 342 c.p.c.; art. 163-bis c.p.c.)
+- L'appellato si costituisce almeno venti giorni prima dell'udienza indicata nella citazione; nella stessa comparsa propone, a pena di decadenza, l'appello incidentale. (art. 347 c.p.c.; art. 343 c.p.c.)
+- I termini sono sospesi dal 1° al 31 agosto. (art. 1 l. 742/1969)
+- Dal lunedì 12/10/2026: appello (termine lungo) entro lunedì 12/04/2027 (6 mesi, calcolo del motore dei termini di IUSENTRA). (art. 327 c.p.c.)
+
+**Norme applicate** (testo vigente letto dall'archivio normativo di IUSENTRA)
+- art. 325 c.p.c. — Termini per le impugnazioni: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art325
+"""
+
+
+class _Voce:
+    def __init__(self):
+        self.detti, self.ascoltati = [], []
+
+    def synthesize(self, testo):
+        self.detti.append(testo)
+        return b"RIFF-voce"
+
+    def transcribe(self, wav):
+        self.ascoltati.append(wav)
+        return " articolo duemila cinquantuno codice civile "
+
+
+def _wav() -> bytes:
+    dati = bytes(3200)
+    return struct.pack("<4sI4s4sIHHIIHH4sI", b"RIFF", len(dati) + 36, b"WAVE", b"fmt ", 16, 1, 1, 16000, 32000, 2, 16,
+                       b"data", len(dati)) + dati
+
+
+@pytest.fixture()
+def cliente():
+    app = Flask(__name__)
+    app.secret_key = "chiave-di-prova"
+    app.config.update(TESTING=True, LEX_GENERAL_SERVER_AUDIO_ENABLED=True)
+    app.add_url_rule("/audio", view_func=audio.audio_response, methods=["POST"])
+    voce = _Voce()
+    with patch.object(audio, "_client", return_value=voce):
+        client = app.test_client()
+        with client.session_transaction() as sessione:
+            sessione["_csrf_token"] = CSRF
+        yield client, voce
+
+
+def test_la_sintesi_riceve_il_testo_letto_come_un_avvocato(cliente):
+    client, voce = cliente
+    risposta = client.post("/audio", data="Ai sensi dell'art. 2051 c.c. risponde il custode. Cfr. Cass. civ., sez. III, n. 1234/2024.",
+                           content_type="text/plain", headers={"X-CSRF-Token": CSRF})
+    assert risposta.status_code == 200 and risposta.mimetype == "audio/wav"
+    atteso = ("Ai sensi dell'articolo duemilacinquantuno del codice civile risponde il custode. Confronta "
+              "Cassazione civile, sezione terza, numero milleduecentotrentaquattro del duemilaventiquattro.")
+    assert voce.detti == [atteso]
+
+
+def test_la_trascrizione_torna_in_grafia_giuridica(cliente):
+    client, voce = cliente
+    risposta = client.post("/audio", data=_wav(), content_type="audio/wav", headers={"X-CSRF-Token": CSRF})
+    assert risposta.status_code == 200
+    assert risposta.get_json() == {"text": "art. 2051 c.c."}
+    assert len(voce.ascoltati) == 1
+
+
+def test_senza_csrf_la_voce_non_parte(cliente):
+    client, voce = cliente
+    assert client.post("/audio", data="art. 1 c.c.", content_type="text/plain").status_code == 403
+    assert voce.detti == []
+
+
+def test_la_voce_non_manca_se_la_pronuncia_fallisce_o_diventa_troppo_lunga():
+    app = Flask(__name__)
+    with app.app_context():
+        with patch("lex.voce_giuridica.pronuncia", side_effect=RuntimeError("regola rotta")):
+            assert audio.testo_per_la_voce("art. 1 c.c.") == "art. 1 c.c."
+        lungo = "art. 2051 c.c.; " * 25
+        assert len(lungo) <= 400 and audio.testo_per_la_voce(lungo) == lungo
+        assert audio.domanda_riconosciuta("") == ""
+
+
+def test_la_sostanza_prima_alla_domanda_sul_termine_risponde_la_data_calcolata():
+    parlato = lex_parlato(RISPOSTA_APPELLO, OGGI, domanda="Entro quando devo proporre appello?")
+    assert parlato.startswith("Dal lunedì 12 ottobre: appello (termine lungo) entro lunedì 12 aprile 2027")
+    assert "http" not in parlato and "**" not in parlato and "Norme applicate" not in parlato
+
+
+def test_risposta_lunga_sintesi_e_offerta_di_leggere_il_resto():
+    resto: list[str] = []
+    parlato = lex_parlato(RISPOSTA_APPELLO, OGGI, domanda="Entro quando devo proporre appello?", resto=resto)
+    assert parlato.endswith(OFFERTA_DEL_RESTO)
+    assert len(parlato) < 700 and resto, "a voce la sintesi, il seguito resta da leggere"
+    seguito, avanzo = resto_parlato(" ".join(resto), OGGI, massimo=250)
+    assert seguito and seguito not in parlato
+    assert (seguito.endswith(OFFERTA_DEL_RESTO)) == bool(avanzo)
+    tutto, niente = resto_parlato(" ".join(resto), OGGI, massimo=5000)
+    assert niente == "" and not tutto.endswith(OFFERTA_DEL_RESTO)
+    # Senza ``resto`` il comportamento resta quello di prima: il dettaglio è scritto, nessuna offerta.
+    assert lex_parlato(RISPOSTA_APPELLO, OGGI, domanda="Entro quando devo proporre appello?").endswith(
+        "Il dettaglio completo glielo lascio scritto qui sotto.")
+
+
+@pytest.mark.parametrize("frase,atteso", [
+    ("sì", True), ("Sì, grazie", True), ("continua", True), ("leggimi il resto", True), ("vai avanti", True),
+    ("sì leggi pure tutto", True), ("il resto", True), ("no", False), ("no grazie", False),
+    ("quando scade il termine?", False), ("leggimi la PEC del tribunale", False), ("", False),
+])
+def test_l_avvocato_accetta_o_no_di_ascoltare_il_resto(frase, atteso):
+    assert chiede_il_resto(frase) is atteso
+
+
+def test_il_punto_di_una_sigla_non_spezza_la_frase():
+    testo = ("Alle domande precedenti si applica la disciplina previgente (art. 17, comma 4, d.l. 100/2026); "
+             "alle successive il testo vigente (art. 17 d.l. 100/2026).")
+    assert senza_ripetizioni(testo) == testo
+    assert senza_ripetizioni("L'udienza è domani alle 10. RG 1234/2025.") == "L'udienza è domani alle 10. RG 1234/2025."
+    assert senza_ripetizioni("Udienza RG 1234/2025 domani alle 10. RG 1234/2025.") == "Udienza RG 1234/2025 domani alle 10."
+
+
+def test_codici_a_voce_solo_se_la_domanda_li_chiede():
+    risposta = "Il codice fiscale di Mario Rossi è RSSMRA80A01H501Z."
+    assert "RSSMRA80A01H501Z" in lex_parlato(risposta, OGGI, domanda="Chi è il cliente?")
+    detto = lex_parlato(risposta, OGGI, domanda="Qual è il codice fiscale di Mario Rossi?")
+    assert "erre esse esse emme" in detto and "RSSMRA" not in detto
+
+
+def test_pausa_naturale_fra_le_frasi_nel_processo_audio():
+    from experiments.lex_voice.speech_engine import Synthesis
+
+    pezzo = SimpleNamespace(sample_rate=22050, sample_width=2, sample_channels=1, audio_int16_bytes=bytes(22050 * 2))
+
+    class _Motore:
+        def synthesize(self, testo):
+            return [pezzo] * (testo.count(".") or 1)
+
+        def synthesize_wav(self, testo, file, syn_config=None):
+            file.setframerate(22050)
+            file.setsampwidth(2)
+            file.setnchannels(1)
+            file.writeframes(pezzo.audio_int16_bytes * (testo.count(".") or 1))
+
+    voce = Synthesis.__new__(Synthesis)
+    voce.tts, voce.fixed, voce.sentence_pause_ms = _Motore(), None, 200
+
+    def durata(wav: bytes) -> float:
+        with wave.open(io.BytesIO(wav)) as file:
+            return file.getnframes() / file.getframerate()
+
+    assert durata(voce.synth("Prima frase. Seconda frase. Terza frase.")) == pytest.approx(3.4, abs=0.01)
+    assert durata(voce.synth("Una sola frase.")) == pytest.approx(1.0, abs=0.01)
+    assert durata(voce.synth("Prima frase. Seconda frase.", fixture=True)) == pytest.approx(2.0, abs=0.01)

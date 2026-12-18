@@ -47,3 +47,33 @@ lunedì» (che la voce rende «dal lune di») si evita.
 ## Inizio della voce e Guida pratica (2.497.0)
 
 La prima porzione audio parte con 0,45 s di silenzio (`conAttacco` in `lex-colloquio.js`) e solo con l'AudioContext attivo; nella conversazione con interruzioni la voce attende l'apertura del microfono (massimo 800 ms), perché il cambio di instradamento audio del telefono copriva la prima frase. Se Lex AI non ha una risposta verificata, `lex_colloquio_guide.risposta_da_guida` usa la scheda «GUIDA_…» più pertinente della Guida pratica, solo con pertinenza netta.
+
+## Voce giuridica: pronuncia e comprensione del linguaggio legale (18/12/2026)
+
+`lex/voce_giuridica/` è il punto unico della lingua giuridica a voce, con funzioni pubbliche usabili da colloquio,
+chiamata e chat:
+
+- `pronuncia(testo, per_esteso=False)` prepara il testo per la sintesi come lo leggerebbe un avvocato: «art. 2051
+  c.c.» → «articolo duemilacinquantuno del codice civile», «473-bis.30» → «quattrocentosettantatré bis punto
+  trenta», «Cass. civ., sez. III, ord. n. 1234/2024» → «Cassazione civile, sezione terza, ordinanza numero
+  milleduecentotrentaquattro del duemilaventiquattro»; date, ore, importi, percentuali e tassi detti per intero;
+  più citazioni della stessa fonte dette una volta («articoli 325, 326 e 327 del codice di procedura civile»).
+  Codici fiscali, partite IVA, IBAN, targhe ed ECLI a voce sono «riportati per iscritto»; si leggono lettera per
+  lettera solo se la domanda li chiede (`chiede_lettura_per_esteso`, `codici_riservati`).
+- `domanda_da_parlato(testo)` riporta la trascrizione alla grafia che la ricerca di Lex riconosce già
+  (`lex.ricerca_unica.domanda.leggi_domanda`): «articolo duemila cinquantuno codice civile» → «art. 2051 c.c.»,
+  «decreto legislativo centosessantacinque del duemilauno» → «d.lgs. 165/2001», «cassazione sezioni unite» →
+  «Cass. SS.UU.», sigle dette lettera per lettera («ci ti u» → «CTU») e latinismi trascritti male. I numeri comuni
+  («due udienze») non diventano cifre. Una sigla si usa solo se la ricerca di Lex la legge come atto.
+- `dizionario.json` dichiara codici, fonti, organi, provvedimenti, sigle del processo, abbreviazioni, titoli,
+  suffissi, sezioni e circa 190 latinismi con la pronuncia (gli accenti scritti guidano l'accento tonico di Piper).
+  Una voce nuova è una riga del file; `dizionario.controlla()` ne verifica la forma.
+
+Agganci: `web/services/lex_colloquio_audio.py` (`testo_per_la_voce` prima della sintesi, `domanda_riconosciuta`
+dopo la trascrizione; se la preparazione fallisce si legge il testo com'è) e `web/services/lex_voce_naturale.py`
+(a «entro quando?» la data calcolata viene detta per prima; il punto di una sigla non spezza più la frase;
+`lex_parlato(..., resto=[])`, `resto_parlato` e `chiede_il_resto` danno la sintesi, l'offerta «Se vuole, le leggo
+anche il resto» e il seguito: vanno collegati allo stato del colloquio). Il processo audio lascia 0,2 secondi fra
+una frase e l'altra (`LEX_VOICE_SENTENCE_PAUSE_MS`) e conosce il lessico delle norme nel riconoscimento.
+Test: `tests/test_lex_voce_giuridica_pronuncia.py` (226 letture per categoria più ogni voce del dizionario),
+`tests/test_lex_voce_giuridica_ascolto.py`, `tests/test_lex_voce_naturale_stile.py`.

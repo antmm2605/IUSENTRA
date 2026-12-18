@@ -50,7 +50,8 @@ def scheda_pertinente(domanda: str) -> tuple[str, str] | None:
     migliore = punteggi[0]
     necessario = 1 if len(cercate) == 1 else 2
     pari = len(punteggi) > 1 and punteggi[1][0] == migliore[0] and migliore[0] < len(cercate)
-    if migliore[0] < necessario or pari:
+    # Pertinenza netta: la scheda deve coprire almeno due terzi dei concetti della domanda.
+    if migliore[0] < necessario or pari or migliore[0] / len(cercate) < 0.67:
         return None
     return migliore[2], migliore[3]
 

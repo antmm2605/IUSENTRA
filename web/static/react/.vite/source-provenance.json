@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sources": {
     "frontend/index.html": "620b11fb8cdc1ed85fa2c63e97f89d2f83c89bb386ccd114226144ec8f68acc0",
-    "frontend/package.json": "946276a8228eebe35905269154169bd952c18ec82acf8c6735b99f5cdc39ad30",
+    "frontend/package.json": "14f0380158e657a91ccb4f5d37e803c69634c52fb08312b2f59b08643f8da600",
     "frontend/src/App.tsx": "172d09810d43b077dcd28f1521c63bd100c77b75286dc90ebe029d77a369a1ff",
     "frontend/src/accessoData.ts": "f03f0bb0b6bdf1d60e8feb21c6c954b341035b32085edaec23cb6ea2e6062830",
     "frontend/src/adminDatabaseData.ts": "8ea83a56d10c0237228cebc41e2901a5551514bca8c4e66f246acbe4a124b8fc",

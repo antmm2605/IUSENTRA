@@ -435,3 +435,14 @@ def test_guida_pratica_risponde_sulle_procedure(app):
         assert scheda_pertinente("che tempo fa?") is None
     assert senza_risposta("Su questo non ho fonti abbastanza sicure per risponderle a voce.")
     assert not senza_risposta("Il giudice è la dottoressa Neri.")
+
+
+def test_costi_della_mediazione_dm150_a_voce():
+    from web.services.lex_colloquio_panoramica import _mediazione
+    from web.services.lex_colloquio_studio import norm
+
+    testo, fonte, _ = _mediazione(norm("quanto costa una mediazione da 50.000 euro?"), {})
+    assert "75,00 euro di spese di avvio e 120,00 euro per il primo incontro" in testo
+    assert "945,00 euro" in testo and "ridotti di un quinto" in testo and fonte == "Mediazione D.M. 150/2023"
+    assert _mediazione(norm("quanto costa una mediazione?"), {})[0].startswith("Qual è il valore della lite?")
+    assert _mediazione(norm("la mediazione è obbligatoria per una locazione?"), {}) is None

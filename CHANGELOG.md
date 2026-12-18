@@ -1,3 +1,8 @@
+## 2.498.0 — Lex parla: costi della mediazione e Guida pratica solo se davvero pertinente
+
+- «Quanto costa una mediazione da 50.000 euro?»: Lex calcola le spese dell’organismo con `pct/mediazione_dm150.py` (D.M. 150/2023, artt. 28, 30 e 31) e le dice per ciascuna parte: spese di avvio, primo incontro, totale senza accordo e caso più oneroso con l’accordo, oltre IVA; riconosce la mediazione obbligatoria o demandata (importi ridotti di un quinto) e chiede il valore della lite se manca.
+- Guida pratica a voce: la scheda si usa solo se copre almeno due terzi dei concetti della domanda; una domanda sulla prima udienza dopo la riforma Cartabia non riceve più la scheda sull’appello.
+
 ## 2.497.0 — Lex parla: la prima frase non si perde più e le procedure dalla Guida pratica
 
 - Voce: la prima porzione della risposta veniva coperta dall’apertura dell’uscita audio del telefono (altoparlante, Bluetooth, cambio di instradamento quando si apre il microfono per le interruzioni). Ora la lettura parte con un attacco di silenzio di 0,45 secondi (`conAttacco`), attende che l’audio sia davvero attivo e, nella conversazione a voce, che il microfono si sia aperto (al più 800 ms). La voce del telefono, dopo la frase d’attesa, riparte con una breve pausa invece di perdere l’inizio.

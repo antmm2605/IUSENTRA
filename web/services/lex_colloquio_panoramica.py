@@ -443,11 +443,43 @@ def _preventivi(q, state):
     return testo, "Preventivi", {}
 
 
+# ------------------------------------------------------------------ costi della mediazione (D.M. 150/2023, artt. 28, 30, 31)
+def _mediazione(q, state):
+    if not re.search(r"\bmediazion\w*", q) or not re.search(
+            r"\b(?:quanto costa|costo|costi|spese|indennit\w*|quanto si paga|quanto (?:paga|pagano|paghiamo))\b", q):
+        return None
+    from pct.mediazione_dm150 import (ESITO_PRIMO_INCONTRO_SENZA_ACCORDO, ESITO_SUCCESSIVI_CON_ACCORDO,
+                                      REGIME_OBBLIGATORIA, REGIME_VOLONTARIA, calcola_costi_mediazione_dm150)
+    from web.services.lex_colloquio_operazioni import _valore
+
+    valore = _valore(q)
+    indeterminabile = bool(re.search(r"\bindeterminabil\w*", q))
+    if not valore and not indeterminabile:
+        return "Qual è il valore della lite? Le dico subito le spese dell’organismo di mediazione.", "Mediazione", {}
+    obbligatoria = bool(re.search(r"\b(?:obbligatori\w*|demandat\w*|condizione di procedibilita)\b", q))
+    volontaria = bool(re.search(r"\bvolontari\w*\b", q))
+    regime = REGIME_OBBLIGATORIA if obbligatoria and not volontaria else REGIME_VOLONTARIA
+    primo = calcola_costi_mediazione_dm150(valore or 0, regime=regime, esito=ESITO_PRIMO_INCONTRO_SENZA_ACCORDO,
+                                           indeterminabile=indeterminabile)
+    pieno = calcola_costi_mediazione_dm150(valore or 0, regime=regime, esito=ESITO_SUCCESSIVI_CON_ACCORDO,
+                                           indeterminabile=indeterminabile)
+    tipo = "obbligatoria o demandata dal giudice" if regime == REGIME_OBBLIGATORIA else "volontaria"
+    oggetto = "di valore indeterminabile" if indeterminabile else f"da {_euro(valore)}"
+    testo = (f"Per una mediazione {tipo} {oggetto}, nello scaglione {primo.scaglione.replace('€ ', '').lower()} euro, ogni parte versa "
+             f"all’organismo {_euro(primo.spese_avvio)} di spese di avvio e {_euro(primo.spese_mediazione_primo_incontro)} "
+             f"per il primo incontro: {_euro(primo.totale_organismo)} se finisce lì senza accordo. Nel caso più oneroso, con "
+             f"più incontri e l’accordo raggiunto, si arriva a {_euro(pieno.totale_organismo)}. Sono importi oltre IVA, secondo gli "
+             f"articoli 28, 30 e 31 del decreto ministeriale 150 del 2023.")
+    if regime == REGIME_VOLONTARIA and not volontaria:
+        testo += " Se la mediazione è obbligatoria, gli importi sono ridotti di un quinto."
+    return testo, "Mediazione D.M. 150/2023", {}
+
+
 def panoramica(question, state):
     """Risposta a una domanda d'insieme sullo studio, oppure None."""
     q = _norm(question)
     for gestore in (_clienti_conteggio, _pratiche_aperte, lambda q, s: _pratiche_cliente(q, s, question), _documenti,
-                    _parti, lambda q, s: _modelli(q, s, question), _preventivi, _agenda, _perentorie, _depositi, _fatturato, _insoluti, _ore, _attivita):
+                    _parti, _mediazione, lambda q, s: _modelli(q, s, question), _preventivi, _agenda, _perentorie, _depositi, _fatturato, _insoluti, _ore, _attivita):
         risposta = gestore(q, state)
         if risposta is not None:
             return risposta

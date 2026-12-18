@@ -136,3 +136,83 @@ def test_senza_git_l_installazione_prosegue_e_dichiara_il_commit(installa, sorge
     versione = json.loads((dati / "lex" / "indice_vicini" / "versione.json").read_text(encoding="utf-8"))
     assert versione["codice"] == "abc1234"
     assert installa.main(["--dati", str(dati), "--stato"]) == 0
+
+
+# --- Indici distribuiti con la versione e passaggio del deploy di produzione (difetto 32, 18/12/2026) ---
+
+RADICE = Path(__file__).resolve().parents[1]
+
+
+def test_indici_della_versione_hanno_le_impronte_del_manifesto_e_regole_del_catalogo(installa):
+    """Gli indici che il deploy installa sono nel repository, integri e coerenti con il catalogo di questo codice."""
+    manifesto = json.loads((installa.RILASCIO / "manifesto.json").read_text(encoding="utf-8"))
+    installa.controlla_manifesto(installa.RILASCIO)
+    for nome, _predefinita, _destinazione, file in installa.INDICI:
+        dati = installa.controlla_sorgente(nome, installa.RILASCIO / nome, file)
+        assert dati["vettori"] == manifesto["indici"][nome]["vettori"] > 1000
+        assert set(manifesto["indici"][nome]["file"]) == set(file)
+
+
+def test_rilascio_installa_gli_indici_della_versione_e_rifiuta_un_file_alterato(installa, tmp_path, monkeypatch, capsys):
+    dati = tmp_path / "data"
+    dati.mkdir()
+    assert installa.main(["--rilascio", "--dati", str(dati)]) == 0
+    assert installa.main(["--stato", "--tutti", "--dati", str(dati)]) == 0
+    assert installa.main(["--rilascio", "--controlla", "--dati", str(dati)]) == 0
+    # una copia della cartella della versione con un file cambiato: il manifesto ferma l'installazione
+    import shutil
+    copia = tmp_path / "lex_indici"
+    shutil.copytree(installa.RILASCIO, copia)
+    (copia / "schede" / "schede.json").write_text("[]", encoding="utf-8")
+    monkeypatch.setattr(installa, "RILASCIO", copia)
+    altra = tmp_path / "altra"
+    altra.mkdir()
+    capsys.readouterr()
+    assert installa.main(["--rilascio", "--dati", str(altra)]) == 1 and not (altra / "lex").exists()
+    assert "non ha l'impronta dichiarata" in capsys.readouterr().err
+
+
+def test_stato_tutti_fallisce_se_manca_l_indice_delle_schede(installa, sorgenti):
+    _vicini, _schede, dati = sorgenti
+    assert _lancia(installa, sorgenti) == 0
+    import shutil
+    shutil.rmtree(dati / "lex" / "indice_schede")
+    assert installa.main(["--dati", str(dati), "--stato"]) == 0            # il PC: la sola wiki spenta non è un errore
+    assert installa.main(["--dati", str(dati), "--stato", "--tutti"]) == 1  # il deploy: deve fallire in modo visibile
+
+
+def test_proprietario_delle_cartelle_installate(installa, sorgenti, monkeypatch):
+    """Nel deploy lo script gira come root: cartella e file passano all'utente dell'applicazione, mai seguendo collegamenti."""
+    import pwd
+    from types import SimpleNamespace
+
+    _vicini, _schede, dati = sorgenti
+    chiamate = []
+    monkeypatch.setattr(pwd, "getpwnam", lambda nome: SimpleNamespace(pw_uid=4242, pw_gid=4343))
+    monkeypatch.setattr(installa.os, "chown", lambda percorso, uid, gid, follow_symlinks=True: chiamate.append((Path(percorso), uid, gid, follow_symlinks)))
+    assert _lancia(installa, sorgenti, "--proprietario", "iusentra") == 0
+    toccati = {p.relative_to(dati / "lex").as_posix() for p, *_ in chiamate}
+    assert {"indice_vicini", "indice_vicini/vettori.npy", "indice_vicini/etichette.json", "indice_vicini/versione.json",
+            "indice_schede", "indice_schede/schede.json"} <= toccati
+    assert all((uid, gid, segue) == (4242, 4343, False) for _p, uid, gid, segue in chiamate)
+
+
+def test_il_deploy_installa_gli_indici_prima_dell_avvio_e_li_verifica_dopo():
+    testo = (RADICE / "deploy" / "hetzner" / "deploy.sh").read_text(encoding="utf-8")
+    corpo = testo.split("install_lex_indexes_before_start() {", 1)[1].split("\n}\n", 1)[0]
+    assert "--user 0:0" in corpo and "installa_indice_vicini.py --rilascio --dati /data --proprietario iusentra" in corpo
+    assert "installa_indice_vicini.py --stato --tutti --dati /data" in corpo
+    # in entrambi i percorsi del deploy, dopo le preparazioni e prima dell'avvio dei servizi
+    righe = [r.strip() for r in testo.splitlines()]
+    chiamate = [i for i, r in enumerate(righe) if r == "install_lex_indexes_before_start"]
+    assert len(chiamate) == 2
+    assert chiamate[0] < righe.index("python3 deploy/hetzner/portainer_deploy.py")
+    avvio = next(i for i, r in enumerate(righe) if r.startswith('compose_up_with_cleanup -d --no-build --remove-orphans "${CORE_BOOT_SERVICES[@]}"'))
+    assert chiamate[1] < avvio
+    # la verifica dopo l'avvio non è facoltativa: nessun «|| echo» che la renda non bloccante
+    verifica = next(i for i, r in enumerate(righe) if r == "verify_lex_indexes_after_start")
+    assert verifica > avvio and "set -euo pipefail" in testo
+    dopo = testo.split("verify_lex_indexes_after_start() {", 1)[1].split("\n}\n", 1)[0]
+    assert "--stato --tutti --dati /data" in dopo and "--rilascio --controlla --dati /data" in dopo and "return 1" in dopo
+    # gli indici entrano nell'immagine: la cartella non è esclusa dal contesto di build
+    assert "lex_indici" not in (RADICE / ".dockerignore").read_text(encoding="utf-8")

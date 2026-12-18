@@ -234,7 +234,10 @@ def test_assistente_chat_stream_risponde_con_dati_cliente_reali(tmp_path: Path):
         _login(client, studio, admin)
         response = client.post(
             "/api/assistente/chat",
-            json={"message": "mi dati i dati del cliente marco moscato", "context_label": "Contesto clienti"},
+            # La domanda nel formato della chat: con una domanda vuota Lex non mostra più i primi clienti
+            # dell'anagrafica (riservatezza, 09/12/2026), quindi il cliente va nominato davvero.
+            json={"messages": [{"role": "user", "content": "mi dai i dati del cliente marco moscato"}],
+                  "context_label": "Contesto clienti"},
         )
 
         stream = response.get_data(as_text=True)

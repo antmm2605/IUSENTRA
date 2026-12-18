@@ -418,6 +418,31 @@ prepare_scadenziario_before_start() {
     --writers-drained --backup-dir "$backup_dir"
 }
 
+install_lex_indexes_before_start() {
+  # Indici del riconoscimento di Lex (vicini e schede): senza, in produzione la modalità S, la risposta pronta e la
+  # wiki restano spente. Viaggiano con la versione (deploy/hetzner/lex_indici, impronte in manifesto.json) e si
+  # installano in /data/lex con lo stesso installatore dell'8080, dall'immagine nuova e prima dell'avvio: i processi
+  # leggono l'indice alla prima domanda. L'installatore gira come root (deve poter sostituire la cartella) e poi
+  # consegna i file all'utente dell'applicazione. Un errore ferma il deploy.
+  echo "Indici di Lex: installazione in /data/lex dagli indici della versione..."
+  docker compose --env-file "$ENV_FILE" -f "$COMPOSE_FILE" "${PROFILE_ARGS[@]}" \
+    run --no-deps --rm --user 0:0 --entrypoint python -e "IUSENTRA_COMMIT=$(git rev-parse --short HEAD)" app \
+    scripts/installa_indice_vicini.py --rilascio --dati /data --proprietario iusentra
+  # Controllo con l'utente dell'applicazione: gli indici devono essere integri e leggibili da chi li usa.
+  preparation_python scripts/installa_indice_vicini.py --stato --tutti --dati /data
+}
+
+verify_lex_indexes_after_start() {
+  # Dopo l'avvio, dentro il servizio che risponde in chat: indici presenti, integri e uguali a quelli della versione.
+  local compose=(docker compose --env-file "$ENV_FILE" -f "$COMPOSE_FILE" "${PROFILE_ARGS[@]}")
+  if ! "${compose[@]}" exec -T app python scripts/installa_indice_vicini.py --stato --tutti --dati /data \
+     || ! "${compose[@]}" exec -T app python scripts/installa_indice_vicini.py --rilascio --controlla --dati /data; then
+    echo "ERRORE: indici di Lex assenti, rovinati o diversi da quelli della versione in /data/lex: deploy non riuscito." >&2
+    return 1
+  fi
+  echo "Indici di Lex: installati e integri."
+}
+
 prepare_tracking_proposals_before_start() {
   local compose=(docker compose --env-file "$ENV_FILE" -f "$COMPOSE_FILE" "${PROFILE_ARGS[@]}")
   local result=0 container service
@@ -523,6 +548,7 @@ if [ "${IUSENTRA_DEPLOY_DRIVER:-compose}" = "portainer" ]; then
   prepare_scadenziario_before_start incassi
   prepare_template_catalog_before_start
   prepare_tracking_proposals_before_start
+  install_lex_indexes_before_start
   python3 deploy/hetzner/prepare_lex_private_mounts.py
   python3 deploy/hetzner/portainer_deploy.py
 else
@@ -544,6 +570,7 @@ else
   prepare_scadenziario_before_start incassi
   prepare_template_catalog_before_start
   prepare_tracking_proposals_before_start
+  install_lex_indexes_before_start
   cleanup_compose_conflict_containers
   compose_up_with_cleanup -d --no-build --remove-orphans "${CORE_BOOT_SERVICES[@]}"
 
@@ -561,6 +588,9 @@ fi
 docker compose --env-file "$ENV_FILE" -f "$COMPOSE_FILE" "${PROFILE_ARGS[@]}" exec -T -u root scheduler-worker \
   sh -c 'd=/data/intelligence; f=$d/collaudo_lettore.json; [ -L "$d" ] && exit 0; mkdir -p "$d"; if [ -d "$d" ] && [ ! -L "$d" ]; then chown -h iusentra "$d"; fi; if [ -f "$f" ] && [ ! -L "$f" ]; then chown -h iusentra "$f"; fi' \
   || echo "Permessi del file del collaudo non riallineati (non bloccante)."
+
+# Verifica del deploy: senza gli indici di Lex installati e integri il rilascio non è riuscito.
+verify_lex_indexes_after_start
 
 # ---------------------------------------------------------------------------
 # 5b. Caddyfile della release

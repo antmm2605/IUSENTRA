@@ -1,0 +1,25 @@
+{
+  "formato": 1,
+  "descrizione": "Indici del riconoscimento di Lex distribuiti con la versione: il deploy li installa in <dati>/lex con scripts/installa_indice_vicini.py.",
+  "modello_embedding": "embeddinggemma:300m",
+  "indici": {
+    "vicini": {
+      "origine": "completo-aggiunte-collaudo-20261209",
+      "vettori": 9669,
+      "dimensione": 768,
+      "file": {
+        "vettori.npy": "e5c9dcb3a1ddbaacc0a05453e1e8651b178fe4f655e6974c383be4051f2f28d9",
+        "etichette.json": "d3519885f37d5eaa557bcc8e9556739502273d8430756a333c876829955f2c51"
+      }
+    },
+    "schede": {
+      "origine": "indice-20261209b",
+      "vettori": 1390,
+      "dimensione": 768,
+      "file": {
+        "vettori.npy": "b6f0f9638661ba70e490d393f49f6ace723ad834c6caf2ad5164d6c3f29b3c96",
+        "schede.json": "f9e6ddb2eac136f1ce52fac78f8ef84c2e677b0e2ea88088a1d219814fe9fc85"
+      }
+    }
+  }
+}

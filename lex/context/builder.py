@@ -241,7 +241,8 @@ class LexContextBuilder:
                 ),
                 "agenda": self._safe_section(load_agenda_context, fallback=[], pratica_id=pratica_id),
                 "scadenze": self._safe_section(load_scadenze_context, fallback=[], pratica_id=pratica_id),
-                "anagrafica": self._safe_section(load_anagrafica_context, fallback={"clienti": [], "soggetti": []}, pratica_id=pratica_id),
+                "anagrafica": self._safe_section(load_anagrafica_context, fallback={"clienti": [], "soggetti": []}, pratica_id=pratica_id,
+                                                 question=effective_question),
                 "lettura_fascicolo": self._safe_section(
                     load_fascicolo_lettura_context,
                     fallback={},

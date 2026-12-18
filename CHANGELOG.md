@@ -1,3 +1,56 @@
+## 2.500.0 — Versione unica: il lavoro locale su Lex, bozze e letture unito alla 2.499.0
+
+Unisce alla 2.499.0 in produzione il lavoro fatto sul PC dello studio dal 30/11 al 18/12/2026 (55 commit locali). Nessuna funzione di GitHub è stata tolta.
+
+**Lex — risposte pericolose corrette (collaudo in chat del 06-09/12)**
+- Interessi di mora del d.lgs. 231/2002 al loro tasso: il regime si riconosce dai sinonimi e, se è incerto, Lex lo chiede invece di usare il tasso legale.
+- ATP previdenziale con la decadenza giusta (sei mesi, art. 42 d.l. 269/2003, o tre anni, art. 47 d.P.R. 639/1970) e il dissenso dalla consulenza; pignoramento della pensione con il minimo impignorabile (art. 545, settimo comma, c.p.c.).
+- Ricorso dell'art. 263 TFUE, rinvio pregiudiziale (art. 267 TFUE) e ingiunzione di pagamento europea (trenta giorni, art. 16 Reg. CE 1896/2006), con i testi ufficiali dell'Unione.
+- Lato della parte (attore o convenuto, datore, Comune, donatario) riconosciuto in ogni processo, con controllo finale; i calcolatori partono dopo il lato. Rito della famiglia: appello con ricorso (art. 473-bis.30 c.p.c.), reclamo (473-bis.24), memorie (473-bis.17).
+- Ogni termine scritto a mano nelle regole porta la sua norma vigente; un test blocca i termini senza norma.
+- Importi, date e durate si legano a una grandezza solo se c'è un segnale scritto nella domanda.
+- Niente più errore interno sulle richieste di bozza senza strumento.
+
+**Lex — risposta pronta, modalità S e limite**
+- Risposta pronta sulla prima scelta con le alternative a un clic, solo nei pareri, con lato scritto e fonti verificate; mai su domanda vaga.
+- Modalità S: lo strumento scritto nella domanda scioglie il dubbio; gli strumenti della parte opposta restano fuori.
+- Lex risponde sempre: la richiesta attende il posto fino a 20 secondi invece di essere respinta; quella scaduta libera subito il posto.
+- Vicini e schede non tornano alle sole regole quando il servizio di embedding è occupato (nuovo tentativo entro il limite, `LEX_VICINI_TIMEOUT` a 10 s); un solo contesto del modello locale (`LEX_NUM_CTX`).
+- «Spiegami l'istituto» e «cosa prevede il codice» ricevono la risposta; domande fuori ambito e sul software con risposta immediata; «il fascicolo più recente» si trova sempre; ripiego per rubrica su 82 codici e testi unici con soglia di pertinenza.
+- Scadenze dei prossimi giorni: solo quelle aperte e nel periodo chiesto. Limiti del pignoramento di stipendio e pensione senza chiedere il lato.
+
+**Riservatezza**
+- Filtro unico verso i motori di ricerca esterni: nessun dato del cliente esce dallo studio.
+- Sulle domande generiche Lex non mostra più dati di clienti estranei come «fonti interne».
+
+**Giurisprudenza**
+- Giurisprudenza pertinente al tema della domanda (scheda, norme, pronunce), con collegamenti cliccabili e pagina leggibile nel lettore interno.
+- Ricerca nelle sentenze con tempo massimo: oltre 8 secondi si usano i candidati già trovati; un solo tempo massimo per la ricerca dal vivo. Passi delle sentenze più lunghi e a parole intere.
+
+**Schede di istituto (wiki)**
+- Esposte tutte le schede che superano i controlli di qualità: 792, con le materie scoperte dichiarate; schede nuove per difese, rito della famiglia, omicidio stradale e diritto dell'Unione europea.
+
+**Bozze degli atti**
+- Bozza completa dell'atto dal catalogo dei modelli (`lex/bozza_atto.py`, `lex/bozza_atto_runtime.py`): dati presi dal software, nessun dato inventato, nessun salvataggio senza conferma.
+- Parti narrative scritte per blocchi brevi dal modello locale (`lex/bozza_narrativa.py`); citazioni e dati li inserisce il codice.
+- Compilatore: legale rappresentante e foro, codice fiscale degli enti, date italiane, lettera al cliente; nel precetto date e somme solo con il loro titolo.
+- Controparti pubbliche: sede, codice fiscale e PEC dall'Indice delle Pubbliche Amministrazioni, con la fonte; la sigla del fascicolo («MIM») diventa la denominazione completa.
+
+**Fatto delle bozze e fatti di merito (lavoro del 09/12 completato)**
+- Archivio delle letture: fatti di merito dei documenti (contratti, diffide, lettere, risposte dell'amministrazione, provvedimenti, verbali, fatture), con frase intera mai tronca, anni scolastici, pagina del documento e classificazione corretta (un contratto non diventa una lettera, una ricevuta PEC non è una diffida).
+- Il Fatto racconta i fatti in ordine di data con «doc. n, pag. p»; i fatti letti una sola volta dall'OCR compaiono con «da controllare»; esclusi i precedenti giurisprudenziali allegati, le PEC, i doppioni, i termini generici e le date future.
+- Rilettura mirata dei soli documenti di merito (per natura documentale, nome e prima versione della regola), dal testo già salvato.
+
+**Documenti in Lex**
+- Archivio e cestino dello studio consultabili in chat con gli stessi permessi della pagina Documenti; azioni native con conferma; originali preselezionati per l'esportazione.
+
+**Deploy: indici di Lex installati in produzione**
+- Gli indici del riconoscimento (9.669 esempi dei vicini, 1.390 vettori delle schede) viaggiano con la versione in `deploy/hetzner/lex_indici/`, con il manifesto delle impronte. Il deploy li installa in `/opt/iusentra/data/lex` prima dell'avvio con `scripts/installa_indice_vicini.py --rilascio`, consegna i file all'utente dell'applicazione e dopo l'avvio verifica che siano integri: se mancano, il deploy fallisce. Prima, in produzione, modalità S, risposta pronta e wiki restavano spente.
+- Lex in chat: il cliente nominato per intero nella domanda entra nel contesto anche senza fascicolo aperto; nessun ripiego sui primi clienti dell'anagrafica.
+
+**Unione e controlli**
+- Unione con GitHub main senza perdite: bundle React ricompilato, OpenAPI e inventari dei test rigenerati, impronta dello script di Lex ricalcolata.
+
 ## 2.499.0 — Lex parla: turni di parola come in una telefonata
 
 - Fine del turno più naturale: dopo una risposta breve («sì», «domani») Lex risponde dopo 0,7 secondi di pausa (prima 0,9); una domanda articolata può ancora contenere una pausa di un secondo prima di RG e anno (attesa 1,1 secondi, prima 1,3); invariata la rettifica che interrompe Lex per dettare il numero di ruolo (fino a 1,4 secondi).

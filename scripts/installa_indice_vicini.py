@@ -20,6 +20,12 @@ Uso:
                                                                  se manca l'indice dei vicini). Produzione, dopo aver copiato
                                                                  le due cartelle sorgente sul server:
                                                                  --dati /opt/iusentra/data --vicini <cartella> --schede <cartella>
+  python scripts/installa_indice_vicini.py --rilascio            sorgente = gli indici distribuiti con la versione
+                                                                 (deploy/hetzner/lex_indici, con manifesto.json delle
+                                                                 impronte): è il passaggio del deploy di produzione
+  --proprietario iusentra                                        dopo l'installazione le cartelle passano a quell'utente
+                                                                 (nel deploy lo script gira come root nel container)
+  --stato --tutti                                                uscita 1 anche se manca l'indice delle schede
 Uscita 0 = installato o già aggiornato; 1 = sorgente non valida o, con --controlla, indice assente o diverso.
 """
 from __future__ import annotations
@@ -37,6 +43,7 @@ from pathlib import Path
 RADICE = Path(__file__).resolve().parents[1]
 CLASSIFICATORE = Path.home() / "iusentra-controlli" / "lex" / "classificatore"
 DATI = Path.home() / "iusentra-local-2440" / "data"
+RILASCIO = RADICE / "deploy" / "hetzner" / "lex_indici"
 FORMATO = 1
 INDICI = (  # (nome, sorgente predefinita, cartella di destinazione sotto <dati>/lex, file)
     ("vicini", CLASSIFICATORE / "vicini" / "completo", "indice_vicini", ("vettori.npy", "etichette.json")),
@@ -156,8 +163,36 @@ def installa(nome: str, sorgente: Path, destinazione: Path, file: tuple[str, ...
     return True
 
 
-def stato(dati: Path) -> int:
-    """Controllo dopo l'installazione o il rilascio, senza la sorgente: file presenti e impronte uguali a versione.json."""
+def controlla_manifesto(cartella: Path) -> None:
+    """Gli indici distribuiti con la versione devono essere quelli dichiarati in manifesto.json (impronta di ogni file):
+    un file mancante, troncato o sostituito ferma l'installazione. Solleva ValueError con il motivo."""
+    try:
+        manifesto = json.loads((cartella / "manifesto.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        raise ValueError(f"indici della versione: manifesto.json assente o illeggibile in {cartella}") from exc
+    for nome, _predefinita, _destinazione, file in INDICI:
+        dichiarati = (manifesto.get("indici") or {}).get(nome, {}).get("file") or {}
+        for f in file:
+            percorso = cartella / nome / f
+            if not percorso.is_file():
+                raise ValueError(f"indici della versione: manca {percorso}")
+            if impronta(percorso) != dichiarati.get(f):
+                raise ValueError(f"indici della versione: {percorso} non ha l'impronta dichiarata in manifesto.json")
+
+
+def assegna_proprietario(destinazione: Path, utente: str) -> None:
+    """Cartella e file dell'indice all'utente dell'applicazione. Mai seguendo collegamenti simbolici."""
+    import pwd
+
+    voce = pwd.getpwnam(utente)
+    for percorso in (destinazione, *sorted(destinazione.iterdir())):
+        if not percorso.is_symlink():
+            os.chown(percorso, voce.pw_uid, voce.pw_gid, follow_symlinks=False)
+
+
+def stato(dati: Path, *, tutti: bool = False) -> int:
+    """Controllo dopo l'installazione o il rilascio, senza la sorgente: file presenti e impronte uguali a versione.json.
+    Con ``tutti`` (deploy di produzione) anche l'indice delle schede è obbligatorio: senza, la wiki di Lex è spenta."""
     esito = 0
     for nome, _predefinita, cartella, file in INDICI:
         destinazione = dati / "lex" / cartella
@@ -165,7 +200,7 @@ def stato(dati: Path) -> int:
         if versione is None:
             print(f"indice «{nome}»: ASSENTE o rovinato in {destinazione}"
                   + (" — la modalità S di Lex è spenta (sole regole)" if nome == "vicini" else ""))
-            esito = 1 if nome == "vicini" else esito
+            esito = 1 if nome == "vicini" or tutti else esito
         else:
             print(f"indice «{nome}»: integro in {destinazione} ({versione.get('vettori')} vettori, impronta "
                   f"{str(versione.get('impronta'))[:12]}, installato il {versione.get('installato_il', '?')})")
@@ -180,9 +215,20 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--controlla", action="store_true", help="non copia: confronta l'installato con la sorgente")
     p.add_argument("--stato", action="store_true", help="non copia e non serve la sorgente: dice se gli indici installati "
                    "sono integri (uscita 1 se manca l'indice dei vicini: la modalità S è spenta)")
+    p.add_argument("--tutti", action="store_true", help="con --stato: uscita 1 anche se manca l'indice delle schede")
+    p.add_argument("--rilascio", action="store_true", help=f"sorgente = gli indici distribuiti con la versione ({RILASCIO}), "
+                   "controllati con il loro manifesto delle impronte")
+    p.add_argument("--proprietario", default="", help="utente a cui assegnare le cartelle installate (serve root)")
     a = p.parse_args(argv)
     if a.stato:
-        return stato(a.dati)
+        return stato(a.dati, tutti=a.tutti)
+    if a.rilascio:
+        try:
+            controlla_manifesto(RILASCIO)
+        except ValueError as exc:
+            print(f"ERRORE: {exc}", file=sys.stderr)
+            return 1
+        a.vicini, a.schede = RILASCIO / "vicini", RILASCIO / "schede"
     if not a.dati.is_dir():
         print(f"la cartella dati {a.dati} non esiste", file=sys.stderr)
         return 1
@@ -190,7 +236,10 @@ def main(argv: list[str] | None = None) -> int:
     esito = True
     for nome, _predefinita, cartella, file in INDICI:
         try:
-            esito = installa(nome, sorgenti[nome], a.dati / "lex" / cartella, file, solo_controllo=a.controlla) and esito
+            fatto = installa(nome, sorgenti[nome], a.dati / "lex" / cartella, file, solo_controllo=a.controlla)
+            if fatto and a.proprietario and not a.controlla:
+                assegna_proprietario(a.dati / "lex" / cartella, a.proprietario)
+            esito = fatto and esito
         except (ValueError, OSError, KeyError) as exc:
             print(f"ERRORE: {exc}", file=sys.stderr)
             esito = False

@@ -132,7 +132,7 @@ def test_lex_unified_chat_renderer_and_public_api_are_registered():
     widget_js = _widget_js()
     widget_scss = _lex_widget_scss()
 
-    assert "function renderLexMessageRenderer(payload)" in widget_js
+    assert "function renderLexMessageRenderer(payload, placement)" in widget_js
     assert "data-lex-component=\"LexUnifiedChat\"" in widget_js
     assert "window.IusentraLexUnifiedChat" in widget_js
     assert "normalizeLexActiveContext" in widget_js

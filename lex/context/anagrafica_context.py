@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from typing import Any
 
 from web.helpers import get_clienti, get_fascicoli, get_soggetti
@@ -48,7 +49,32 @@ def _serialize_soggetto(row: Any, *, ruolo: str = "", note: str = "") -> dict[st
     }
 
 
-def load_anagrafica_context(*, pratica_id: str = "", limit: int = 5) -> dict[str, list[dict[str, Any]]]:
+_SOCIETARIE = frozenset({"srl", "spa", "snc", "sas", "srls", "societa", "società", "studio", "ditta", "di", "e", "del", "della", "dei"})
+
+
+def _clienti_scritti_nella_domanda(question: str, limit: int) -> list[dict[str, Any]]:
+    """I clienti che la domanda nomina per intero: cognome e nome, ragione sociale, codice fiscale o partita IVA.
+
+    Riservatezza: il solo cognome o una parola comune non bastano; nessun ripiego sui primi dell'anagrafica."""
+    parole = set(re.findall(r"[a-zà-ÿ0-9']+", _clean_spaces(question).lower()))
+    if not parole:
+        return []
+    trovati: list[dict[str, Any]] = []
+    for row in get_clienti().tutti():
+        codici = {str(getattr(row, c, "") or "").lower() for c in ("codice_fiscale", "partita_iva")} - {""}
+        cognome = re.findall(r"[a-zà-ÿ0-9']+", str(getattr(row, "cognome", "") or "").lower())
+        nome = re.findall(r"[a-zà-ÿ0-9']+", str(getattr(row, "nome", "") or "").lower())
+        ragione = [w for w in re.findall(r"[a-zà-ÿ0-9']+", str(getattr(row, "ragione_sociale", "") or "").lower())
+                   if w not in _SOCIETARIE and len(w) >= 3]
+        if (codici & parole or (cognome and nome and all(w in parole for w in cognome + nome))
+                or (not cognome and ragione and all(w in parole for w in ragione))):
+            trovati.append(_serialize_cliente(row))
+            if len(trovati) >= max(int(limit or 0), 1):
+                break
+    return trovati
+
+
+def load_anagrafica_context(*, pratica_id: str = "", limit: int = 5, question: str = "") -> dict[str, list[dict[str, Any]]]:
     target = _clean_spaces(pratica_id).lower()
     clienti_rows: list[dict[str, Any]] = []
     soggetti_rows: list[dict[str, Any]] = []
@@ -84,9 +110,9 @@ def load_anagrafica_context(*, pratica_id: str = "", limit: int = 5) -> dict[str
         }
 
     if not target:
-        # Riservatezza: senza un fascicolo o un cliente indicato non si
-        # caricano anagrafiche. Mai i «primi clienti» come contesto generico.
-        return {"clienti": [], "soggetti": []}
+        # Riservatezza: senza un fascicolo si carica solo il cliente che la
+        # domanda nomina per intero. Mai i «primi clienti» come contesto generico.
+        return {"clienti": _clienti_scritti_nella_domanda(question, limit), "soggetti": []}
 
     for row in get_clienti().tutti()[:100]:
         haystack = " ".join(

@@ -15,12 +15,13 @@ from __future__ import annotations
 
 import json
 import logging
-from datetime import date
 import os
 import re
 import secrets
 import time
+from datetime import datetime
 from typing import Any
+from zoneinfo import ZoneInfo
 
 from .bozza_atto import BozzaAtto, componi_bozza, e_generico, modello_per_frase, scegli_modello
 from .conferme_operazioni import TTL, crea_conferma, percorso_conferma
@@ -204,7 +205,7 @@ def fatti_per_stesura(fascicolo: Any, cliente: Any, payload: dict[str, Any]) -> 
     except Exception:  # noqa: BLE001 - senza archivio restano i dati del fascicolo
         letti = []
     precedenti = documenti_precedenti(letti)
-    oggi = date.today().isoformat()
+    oggi = datetime.now(ZoneInfo("Europe/Rome")).date().isoformat()  # il giorno dell'avvocato, non quello del server
     for f in letti:
         if getattr(f, "verifica", "") not in {"verificata", "corretta"} or str(getattr(f, "oggetto_id", "")) in precedenti:
             continue

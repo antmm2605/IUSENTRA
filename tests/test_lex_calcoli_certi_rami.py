@@ -103,13 +103,18 @@ def test_stima_motivata_presentata_come_tale_con_le_voci_da_completare(monkeypat
 
 
 def test_interessi_con_acconto_non_ignora_il_versamento():
-    domanda = "Calcola gli interessi con acconti su 10.000 euro dal 01/01/2025 al 31/12/2025"
+    domanda = "Calcola gli interessi con acconti al tasso legale su 10.000 euro dal 01/01/2025 al 31/12/2025"
     esito = risposta_calcolatore(
         domanda + ", con acconto di 2.000 euro pagato il 30/06/2025.",
         GestioneStrumentiLegali,
     )
     assert esito is not None and esito.tipo == "calcolatore:interessi_acconti"
     assert "€ 2.000,00" in esito.testo
+    # Senza il regime scritto (legali, di mora, convenzionali) Lex lo chiede: mai la prima opzione del modulo.
+    senza_regime = risposta_calcolatore(domanda.replace(" al tasso legale", "") + ", con acconto di 2.000 euro pagato il 30/06/2025.",
+                                        GestioneStrumentiLegali)
+    assert senza_regime is not None and senza_regime.tipo == "calcolatore_dati_mancanti:interessi_acconti"
+    assert "quale tipo di interessi" in senza_regime.testo
     incompleto = risposta_calcolatore(domanda + ", con acconto di 2.000 euro.", GestioneStrumentiLegali)
     assert incompleto is not None and incompleto.tipo == "calcolatore_dati_mancanti:interessi_acconti"
 

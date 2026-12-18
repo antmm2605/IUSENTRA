@@ -317,3 +317,16 @@ test('Un sì senza interruzione e uno stop breve mantengono la risposta rapida',
     assert.equal(sent.length,1)
   }
 })
+
+test('La prima porzione della risposta parte dopo un attacco di silenzio, le successive no',()=>{
+  const {conAttacco} = runInNewContext(
+    code.slice(code.indexOf('function conAttacco'),code.indexOf('async function readOnServer'))+'\n;({conAttacco})')
+  const canale = new Float32Array([0.5,0.25,-0.5])
+  const audio = {numberOfChannels:1,length:3,sampleRate:10,getChannelData:()=>canale}
+  const creati = []
+  const ctx = {createBuffer(n,len,rate){const dati=new Float32Array(len);const b={len,rate,getChannelData:()=>dati,dati};creati.push(b);return b}}
+  const buffer = conAttacco(ctx,audio,0.4)
+  assert.equal(buffer.len,7)
+  assert.deepEqual([...buffer.dati],[0,0,0,0,0.5,0.25,-0.5])
+  assert.equal(conAttacco({},audio),audio)
+})

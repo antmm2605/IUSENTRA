@@ -419,3 +419,19 @@ def test_consultazioni_tradotte_nei_comandi_di_lex_ai():
         ("mostra lo stato delle notifiche del fascicolo F2", "")
     assert comando_consultazione("cosa manca per depositare?", {})[1].startswith("Di quale pratica parliamo?")
     assert comando_consultazione("che tempo fa?", {}) is None
+
+
+# --- 2.497.0: Guida pratica a voce quando Lex AI non ha una risposta verificata -----------------------------
+
+def test_guida_pratica_risponde_sulle_procedure(app):
+    from web.services.lex_colloquio_guide import risposta_da_guida, scheda_pertinente, senza_risposta
+
+    with app.test_request_context():
+        scritto, parlato = risposta_da_guida("come si nomina un CTU?")
+        assert parlato.startswith("Secondo la nostra guida pratica su CTU")
+        assert "articoli 61, 62 e 63 del codice di procedura civile" in parlato
+        assert scritto.startswith("Guida pratica:")
+        assert "30 giorni" in risposta_da_guida("entro quanto si propone appello civile?")[1]
+        assert scheda_pertinente("che tempo fa?") is None
+    assert senza_risposta("Su questo non ho fonti abbastanza sicure per risponderle a voce.")
+    assert not senza_risposta("Il giudice è la dottoressa Neri.")

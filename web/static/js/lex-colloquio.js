@@ -364,7 +364,18 @@ async function prepareSpeech(ctx,remaining,signal,first) {
   return {audio,rest}
 }
 
-async function readOnServer(signal, remaining = voceGiuridica(reply.textContent), done, onPlaying = ()=>{}, prepared=null) {
+// Il telefono (altoparlante, auricolare Bluetooth, passaggio al microfono) impiega qualche decimo di secondo
+// per aprire l'uscita audio: senza un attacco di silenzio la prima frase della risposta andava persa.
+function conAttacco(ctx, audio, secondi = 0.45) {
+  if (!ctx.createBuffer || !audio?.getChannelData) return audio
+  const vuoti = Math.round(secondi * audio.sampleRate)
+  const buffer = ctx.createBuffer(audio.numberOfChannels, audio.length + vuoti, audio.sampleRate)
+  for (let canale = 0; canale < audio.numberOfChannels; canale++)
+    buffer.getChannelData(canale).set(audio.getChannelData(canale), vuoti)
+  return buffer
+}
+
+async function readOnServer(signal, remaining = voceGiuridica(reply.textContent), done, onPlaying = ()=>{}, prepared=null, avvio=true) {
   if (!serverAudio) return stop('Voce italiana locale non disponibile. Leggi la risposta.')
   try {
     const ctx = audioContext()
@@ -373,9 +384,10 @@ async function readOnServer(signal, remaining = voceGiuridica(reply.textContent)
     status.textContent = 'Preparo la voce…'
     const {audio,rest} = await (prepared || prepareSpeech(ctx,remaining,signal,true))
     if (signal.aborted) return
+    if (ctx.state === 'suspended') await ctx.resume().catch(()=>{})
     if (ctx.state !== 'running') return stop('Tocca Avvia voce per riattivare l’audio.')
     const player = ctx.createBufferSource()
-    player.buffer = audio
+    player.buffer = avvio ? conAttacco(ctx,audio) : audio
     player.connect(ctx.destination)
     let next = null
     const cancel = ()=>player.stop()
@@ -384,7 +396,7 @@ async function readOnServer(signal, remaining = voceGiuridica(reply.textContent)
       signal.removeEventListener('abort',cancel)
       onPlaying(false)
       if (signal.aborted) return
-      if (rest) void readOnServer(signal,rest,done,onPlaying,next)
+      if (rest) void readOnServer(signal,rest,done,onPlaying,next,false)
       else void done()
     }
     status.textContent = 'Lex sta parlando…'
@@ -558,7 +570,7 @@ function speakWithInterrupt(signal, onInterrupt) {
     microphone.abort()
   },{once:true})
   // Microphone permissions must never stall playback; late streams are released by capture().
-  void capture(microphone.signal,{
+  const microfono = capture(microphone.signal,{
     playing:()=>playing && !playback.signal.aborted,
     pending:n=>{pending=n},
     interrupt:()=>{
@@ -566,7 +578,8 @@ function speakWithInterrupt(signal, onInterrupt) {
       stopPlayback()
       listenTimeout()
     },
-  }).then(value=>{mic=value})
+  })
+  const micAperto = microfono.then(value=>{mic=value})
   const resume = ()=>{
     if (!mic) return listen()
     listenTimeout()
@@ -583,7 +596,12 @@ function speakWithInterrupt(signal, onInterrupt) {
       if (playing && pending && !playback.signal.aborted)
         await new Promise(resolve=>setTimeout(resolve,260))
     },
-    speak:()=>readOnServer(playback.signal,voceGiuridica(parlato()),done,value=>{playing=value}),
+    // Il microfono per le interruzioni cambia l'instradamento audio del telefono: la voce parte
+    // dopo che si è aperto (al più 800 ms), così il cambio non copre l'inizio della risposta.
+    speak:async ()=>{
+      await Promise.race([micAperto.catch(()=>{}), new Promise(resolve=>setTimeout(resolve,800))])
+      return readOnServer(playback.signal,voceGiuridica(parlato()),done,value=>{playing=value})
+    },
   }
 }
 
@@ -696,7 +714,10 @@ async function ask(raw,spoken,confirmed=false) {
   }
   speech.onerror = ()=>{ if (!signal.aborted) read() }
   status.textContent = 'Lex sta parlando…'
-  synth.speak(speech)
+  // Dopo l'annullamento della frase d'attesa la sintesi del telefono scarta l'inizio di una nuova lettura
+  // avviata subito: si lascia una breve pausa, come chi prende fiato prima di rispondere.
+  synth.cancel()
+  setTimeout(()=>{ if (!signal.aborted) synth.speak(speech) },250)
 }
 
 async function listen() {

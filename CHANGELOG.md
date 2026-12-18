@@ -1,3 +1,9 @@
+## 2.497.0 — Lex parla: la prima frase non si perde più e le procedure dalla Guida pratica
+
+- Voce: la prima porzione della risposta veniva coperta dall’apertura dell’uscita audio del telefono (altoparlante, Bluetooth, cambio di instradamento quando si apre il microfono per le interruzioni). Ora la lettura parte con un attacco di silenzio di 0,45 secondi (`conAttacco`), attende che l’audio sia davvero attivo e, nella conversazione a voce, che il microfono si sia aperto (al più 800 ms). La voce del telefono, dopo la frase d’attesa, riparte con una breve pausa invece di perdere l’inizio.
+- Nuovo `web/services/lex_colloquio_guide.py`: quando Lex AI non ha una risposta verificata su una procedura («come si nomina un CTU?», «come notifico un atto via PEC?», «entro quanto si propone appello civile?»), Lex risponde con la scheda curata più pertinente della Guida pratica dello studio, citando gli articoli su cui si fonda; se nessuna scheda è pertinente con sicurezza non aggiunge nulla.
+- Lessico: «30 GG» diventa «30 giorni»; inammissibile, improcedibile, nullo detti in tono normale.
+
 ## 2.496.0 — Lex parla: consultazioni della pratica e linguaggio forense
 
 - Nuovo `web/services/lex_colloquio_consultazioni.py`: le domande parlate sulla pratica diventano i comandi deterministici di Lex AI, con il fascicolo di cui si parla. «Cosa manca per depositare?» legge la checklist di deposito (D.M. 44/2011 artt. 12 e 14), «ci sono notifiche da fare?» il presidio delle notifiche (L. 53/1994), «ricevute del deposito» le ricevute PEC.

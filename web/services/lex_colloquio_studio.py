@@ -442,6 +442,21 @@ def _materia_per_lex_ai(question, state):
         return True
 
 
+def _con_guida(question, esito):
+    """Se Lex AI non ha una risposta verificata, risponde la scheda pertinente della Guida pratica dello studio."""
+    from web.services.lex_colloquio_guide import risposta_da_guida, senza_risposta
+
+    if not esito or esito[3] or not senza_risposta(esito[1]):
+        return esito
+    try:
+        guida = risposta_da_guida(question)
+    except Exception:  # la guida è un aiuto: un suo errore non deve togliere la risposta di Lex AI
+        guida = None
+    if not guida:
+        return esito
+    return guida[0], guida[1], "Guida pratica", ""
+
+
 def _domanda_per_lex_ai(exc, question, state, opened):
     """Argomento fuori dal colloquio od operazione richiesta: risponde il motore completo di Lex AI."""
     from web.services.lex_colloquio_ponte import chiedi_a_lex
@@ -505,7 +520,7 @@ def dialogue(question, token, opened="", interrupted=""):
         elif _materia_per_lex_ai(question, state):
             from web.services.lex_colloquio_ponte import chiedi_a_lex
 
-            lex_ai = chiedi_a_lex(question, dict(state, storia=storia), opened)
+            lex_ai = _con_guida(question, chiedi_a_lex(question, dict(state, storia=storia), opened))
             text, source = lex_ai[0], lex_ai[2]
             state = _stato_dopo_lex_ai(state, lex_ai)
         else:
@@ -517,6 +532,7 @@ def dialogue(question, token, opened="", interrupted=""):
     except Clarify as exc:
         text, source = str(exc), ""
         lex_ai = _domanda_per_lex_ai(exc, question, dict(state, storia=storia), opened)
+        lex_ai = _con_guida(question, lex_ai) if lex_ai else lex_ai
         if lex_ai:
             text, source = lex_ai[0], lex_ai[2]
             state = _stato_dopo_lex_ai(state, lex_ai)

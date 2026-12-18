@@ -54,6 +54,14 @@ def test_lex_non_prova_le_connessioni_ai_portali():
     assert "non prova la connessione" in p["answer"] and "SPID, CIE o CNS" in p["answer"]
 
 
+@pytest.mark.parametrize("domanda", ["Verifica la connessione al PAT", "Mostra lo stato della connessione al Formweb",
+                                     "Verifica la connessione al PTT"])
+def test_la_verifica_vera_della_connessione_non_e_sostituita_dalla_guida(domanda):
+    """PAT e PTT hanno il controllo della pagina pubblica di accesso (lex/http_panoramica_pat_ptt): la guida al menu
+    non deve rispondere al suo posto (unione con la 2.499.0, 18/12/2026)."""
+    assert guida_software_http_payload(domanda) is None
+
+
 @pytest.mark.parametrize("domanda", [
     "Dove trovo il termine per il ricorso al TAR?",
     "Entro quando devo proporre appello?",

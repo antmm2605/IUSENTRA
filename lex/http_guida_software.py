@@ -176,6 +176,10 @@ def guida_software_http_payload(question: str) -> dict | None:
         return None
     if _GIURIDICA.search(t) and not _SOFTWARE.search(t):
         return None                      # «dove trovo il termine per il ricorso al TAR?» è una domanda di diritto
+    from .http_panoramica_pat_ptt import _CONNESSIONE
+
+    if _CONNESSIONE.fullmatch(testo):
+        return None                      # «Verifica la connessione al PAT»: risponde il controllo vero della pagina pubblica
     if re.search(r"\bcestino\b", t) and re.search(r"\b(?:cosa c|che cosa c|mostra|elenca|contenuto)", t):
         from .http_cestino_documenti import cestino_documenti_http_payload
 

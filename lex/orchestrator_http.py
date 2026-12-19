@@ -2300,6 +2300,12 @@ def chat_response(
     if not attachments and (fuori := fuori_ambito_http_payload(current_user_message)):
         return _structured_query_stream(fuori)
 
+    from .http_fonte_ufficiale import fonte_ufficiale_http_payload
+
+    # Documento chiesto per estremi che manca negli archivi locali: si legge dal sito ufficiale e si riporta.
+    if not attachments and (fonte_ufficiale := fonte_ufficiale_http_payload(current_user_message)):
+        return _structured_query_stream(fonte_ufficiale)
+
     from .http_giurisprudenza_tema import giurisprudenza_tema_http_payload
 
     if not attachments and (giurisprudenza_tema := giurisprudenza_tema_http_payload(current_user_message)):

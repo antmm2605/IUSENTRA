@@ -44,6 +44,13 @@ def _iusentra_lavori_indipendenti_dall_ora(monkeypatch):
 
 
 @pytest.fixture(autouse=True)
+def _iusentra_ricerca_ufficiale_spenta(monkeypatch):
+    """Nei test Lex non interroga i siti ufficiali (lex/ricerca_ufficiale): la riaccende solo chi la collauda
+    con una rete finta (tests/test_lex_ricerca_ufficiale.py)."""
+    monkeypatch.setenv("LEX_RICERCA_UFFICIALE", "0")
+
+
+@pytest.fixture(autouse=True)
 def _iusentra_no_network_pst_cert(monkeypatch, _iusentra_test_pst_cert):
     """I test unitari generano Atto.enc senza dipendere dal PST esterno."""
 

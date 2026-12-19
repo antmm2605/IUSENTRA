@@ -847,6 +847,38 @@ def _cassazione_listing_fallback(
     return results
 
 
+def _righe_dalla_fonte_ufficiale(query: str) -> list[dict[str, Any]]:
+    """Il documento chiesto per estremi, letto dal sito ufficiale (o dall'archivio in cui è stato riportato)."""
+    try:
+        from lex.ricerca_ufficiale.servizio import cerca_e_riporta
+
+        esito = cerca_e_riporta(query, con_ripiego=False)
+    except Exception:  # noqa: BLE001 - la ricerca diretta non deve togliere il ripiego
+        return []
+    if not esito.con_risposta:
+        return []
+    documento, passo = esito.documento, esito.passo
+    return [{
+        "id": f"fonte-ufficiale:{documento.sha256[:12]}",
+        "title": documento.titolo,
+        "url": documento.url,
+        "official_url": documento.url,
+        "source_home_url": "",
+        "domain": _normalize_domain(urlparse(documento.url).netloc),
+        "source_id": documento.fonte,
+        "source_name": documento.ente,
+        "kind": "html",
+        "excerpt": f"{passo.che_cosa}: «{passo.testo}» — letto il {documento.letto_il[:10]}; {documento.versione}",
+        "source_access_status": "public",
+        "source_access_label": "Fonte ufficiale letta direttamente",
+        "source_category": "",
+        "source_priority": "",
+        "source_requires_credentials": False,
+        "source_restricted": False,
+        "source_supports_web_search": True,
+    }]
+
+
 def search_recognized_official_web(
     question: str,
     *,
@@ -873,6 +905,12 @@ def search_recognized_official_web(
 
     fetch = request_get
     if fetch is None:
+        # Prima il sito ufficiale dell'ente che pubblica il documento chiesto per estremi (ricerca diretta, senza
+        # motori generici: lex/ricerca_ufficiale). I motori restano l'ultimo ripiego.
+        dirette = _righe_dalla_fonte_ufficiale(query)
+        if dirette:
+            _SEARCH_CACHE[cache_key] = (now, [dict(item) for item in dirette])
+            return [dict(item) for item in dirette]
         import requests
 
         fetch = requests.get

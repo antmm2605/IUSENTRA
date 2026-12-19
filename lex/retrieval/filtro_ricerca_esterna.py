@@ -73,6 +73,18 @@ _TIPO_ATTO = (
     r"dpr|decreto\s+del\s+presidente\s+della\s+repubblica|d\.\s*m\.|decreto\s+ministeriale|d\.\s*p\.\s*c\.\s*m\.?|"
     r"dpcm|r\.\s*d\.|regio\s+decreto|reg\.|regolamento|direttiva|dir\.|l\.\s*r\.|legge\s+regionale)"
 )
+# Enti che emanano prassi e ministeri: elenchi chiusi di nomi pubblici (mai un nome libero dopo «circolare» o «decreto»).
+_ENTE_PRASSI = (
+    r"(?:inps|inail|agenzia\s+(?:delle\s+)?entrate|garante(?:\s+(?:per\s+la\s+protezione\s+dei\s+dati\s+personali|"
+    r"(?:della\s+)?privacy))?|anac|agcom|ispettorato\s+nazionale\s+del\s+lavoro)"
+)
+_PAROLA_MINISTERO = (
+    r"(?:giustizia|economia|finanze|lavoro|politiche|sociali|interno|salute|imprese|made|in|italy|infrastrutture|"
+    r"trasporti|ambiente|sicurezza|energetica|istruzione|merito|universita|università|ricerca|cultura|difesa|affari|"
+    r"esteri|cooperazione|internazionale|agricoltura|sovranita|sovranità|alimentare|foreste|turismo|sviluppo|"
+    r"economico|e|ed|del|dello|della|dell'|delle|dei|degli)"
+)
+_MINISTERO = r"(?:" + _PAROLA_MINISTERO + r"\s+){0,8}" + _PAROLA_MINISTERO
 _ESTREMI: tuple[re.Pattern[str], ...] = (
     re.compile(r"\bECLI:[A-Z]{2}:[A-Z0-9]{1,7}:\d{4}:[A-Z0-9.]{1,25}", re.I),
     re.compile(r"(?<![\w-])CELEX:?\s*[1-9CE]\d{4}[A-Z]{1,2}\d{4}(?:\(\d{2}\))?\b", re.I),
@@ -118,6 +130,23 @@ _ESTREMI: tuple[re.Pattern[str], ...] = (
         r"(?:\s*/\s*\d{4}|\s+del\s+(?:\d{1,2}\s+" + _MESI + r"\s+)?\d{4})?(?![\d/])",
         re.I,
     ),
+    # Prassi con l'ente fra il tipo e il numero (19/12/2026): «circolare INPS n. 12 del 2026», «messaggio INPS
+    # n. 4258 del 18 dicembre 2026», «circolare dell'Agenzia delle Entrate n. 15/E del 2026», «circolare INAIL n. 20
+    # del 2026», «provvedimento del Garante n. 243 del 2024». L'ente è un nome pubblico scelto da un elenco chiuso.
+    re.compile(
+        r"(?<![\w])(?:interpello|risposta(?:\s+a\s+interpello)?|risoluzione|circolare|messaggio|provvedimento|"
+        r"principio\s+di\s+diritto)\s+(?:dell[a']\s*|del\s+)?" + _ENTE_PRASSI + r"\s*,?\s*" + _NUMERO + r"\s*\d{1,5}"
+        r"(?:\s*/\s*[A-Z]{1,2}\b)?(?:\s*/\s*\d{4}|\s+del\s+(?:\d{1,2}\s+" + _MESI + r"\s+)?\d{4})?(?![\d/])",
+        re.I,
+    ),
+    # Decreto di un ministero con data e numero: «decreto del Ministero della giustizia 7 agosto 2023, n. 110».
+    re.compile(
+        r"(?<![\w])decreto\s+(?:del\s+)?minist(?:ero|ro)\s+" + _MINISTERO + r"\s*,?\s*(?:del\s+)?"
+        r"(?:\d{1,2}\s+" + _MESI + r"\s+\d{4}\s*,?\s*)?" + _NUMERO + r"\s*\d{1,5}(?:\s*/\s*\d{4}|\s+del\s+\d{4})?(?![\d/])",
+        re.I,
+    ),
+    # Documento del Garante per la protezione dei dati personali: «doc. web n. 9870832».
+    re.compile(r"(?<![\w])doc(?:umento|\.)?\s*web\s*(?:" + _NUMERO + r")?\s*\d{5,9}(?!\d)", re.I),
 )
 
 # ---------------------------------------------------------------------------

@@ -28,9 +28,11 @@ _ELENCHI_ADE = {
     "Risposta": ("/portale/normativa-e-prassi/risposte-agli-interpelli/interpelli",
                  "/portale/normativa-e-prassi/risposte-agli-interpelli/interpelli/archivio-interpelli", "interpelli"),
 }
+_PAROLE_ADE = {parola for *_, parola in _ELENCHI_ADE.values()}
 _VOCE_ADE = re.compile(
     r"(Circolare|Risoluzione|Risposta)\s+n\.?\s*°?\s*([0-9]+)(?:/[A-Z])?\s+del\s+(\d{1,2})/(\d{1,2})/(\d{4})", re.I)
-_PAGINE_ADE = 7
+# Elenco corrente, archivio, pagina dell'anno e i dodici mesi: un documento di dicembre deve restare raggiungibile.
+_PAGINE_ADE = 16
 
 
 def _voci_ade(pagina: str) -> list[dict[str, str]]:
@@ -55,7 +57,10 @@ def _collegamenti_ade(pagina: str, parola: str, anno: str) -> list[str]:
         parti = urlsplit(url)
         if parti.hostname != "www.agenziaentrate.gov.it" or "/documents/" in parti.path or "territorio" in parti.path:
             continue
-        if parola in parti.path and anno in parti.path:
+        if anno not in parti.path or any(altra in parti.path for altra in _PAROLE_ADE - {parola}):
+            continue
+        # Le pagine dei mesi non hanno sempre il tipo nell'indirizzo (luglio 2020: «/portale/luglio-20202»).
+        if parola in parti.path or any(mese in parti.path.lower() for mese in _MESI):
             esito.append(url)
     return list(dict.fromkeys(esito))
 

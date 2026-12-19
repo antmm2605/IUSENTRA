@@ -469,3 +469,38 @@ def test_una_ricerca_senza_esito_non_si_ripete_subito(archivi, monkeypatch):
     monkeypatch.setattr(servizio.time, "time", lambda: vero() + 7 * 3600)
     servizio.cerca_e_riporta("circolare INPS n. 999 del 2026", rete=_rete(sessione), motore=lambda _t: [])
     assert len(sessione.chiamate) > fatte
+
+
+def _sito_ade_mesi():
+    """Archivio delle risoluzioni dell'Agenzia come sul sito il 19/12/2026: la pagina dell'anno elenca i dodici mesi in
+    ordine alfabetico e il mese di luglio 2020 ha l'indirizzo «/portale/luglio-20202», senza la parola «risoluzioni»."""
+    base = "https://www.agenziaentrate.gov.it"
+    mesi = sorted(["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "agosto", "settembre", "ottobre",
+                   "novembre", "dicembre"])
+    collegamenti = "".join(f'<a href="{base}/portale/{m}-2020-risoluzioni">{m}</a>' for m in mesi)
+    collegamenti += f'<a href="{base}/portale/luglio-20202">luglio</a><a href="{base}/portale/luglio-2020-circolari">c</a>'
+    luglio = ('<p>Risoluzione n. 40 del 10/07/2020</p><a href="/documents/20143/ris40.pdf">Trattamento IVA delle '
+              'prestazioni di prova</a>')
+    pagine = {
+        base + "/portale/normativa-e-prassi/risoluzioni/archivio-risoluzioni/risoluzioni-2020":
+            lambda u: _Risposta(u, testo=collegamenti),
+        base + "/portale/normativa-e-prassi/risoluzioni/archivio-risoluzioni": (lambda u: _Risposta(
+            u, testo=f'<a href="/portale/normativa-e-prassi/risoluzioni/archivio-risoluzioni/risoluzioni-2020">2020</a>')),
+        base + "/portale/normativa-e-prassi/risoluzioni": lambda u: _Risposta(u, testo="<p>nessuna</p>"),
+        base + "/portale/luglio-20202": lambda u: _Risposta(u, testo=luglio),
+        base + "/documents/20143/ris40.pdf": lambda u: _Risposta(u, contenuto=b"%PDF finto", tipo="application/pdf"),
+    }
+    pagine.update({f"{base}/portale/{m}-2020-risoluzioni": (lambda u: _Risposta(u, testo="<p>vuota</p>")) for m in mesi})
+    return _Sessione(pagine)
+
+
+def test_agenzia_entrate_legge_tutti_i_mesi_dell_anno_anche_con_indirizzo_irregolare(monkeypatch):
+    # Prova sull'8080 del 19/12/2026: «risoluzione n. 40/E del 2020» data per inesistente; è nella pagina di luglio.
+    from lex.ricerca_ufficiale import connettori_prassi
+
+    monkeypatch.setattr("pct.prassi.fonti.testo_pdf", lambda _c: "Testo della risoluzione. " * 20)
+    sessione = _sito_ade_mesi()
+    richiesta = richiesta_da_domanda("Cosa dice la risoluzione dell'Agenzia delle Entrate n. 40/E del 2020?")[1]
+    documento = connettori_prassi.agenzia_entrate(richiesta, _rete(sessione))
+    assert (documento.numero, documento.data, documento.url) == ("40", "2020-07-10", "https://www.agenziaentrate.gov.it/portale/luglio-20202")
+    assert not any("circolari" in url for url, _ in sessione.chiamate)

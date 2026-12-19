@@ -137,3 +137,48 @@ def test_preparazione_installa_segnali_live_prima_degli_scrittori(tmp_path, migr
     repo.insert([historical()])
     after = read_live_revisions(db, {'timesheet'})
     assert after['timesheet'] > before.get('timesheet', 0)
+
+
+def test_nessuna_copia_senza_niente_da_migrare_e_copia_solo_prima_di_scrivere(tmp_path, monkeypatch, migration_database):
+    """Collaudo del 19/12/2026: la preparazione ricopiava studio.db per intero anche con 0 inserimenti."""
+    import tools.migrate_tracking_passivo_sql as tool
+    db = migration_database
+    copie = []
+    native = tool.verified_backup
+
+    def spia(database, destination):
+        copie.append(str(destination))
+        return native(database, destination)
+
+    monkeypatch.setattr(tool, 'verified_backup', spia)
+    try:
+        # Fonte assente: si registra il solo segno di adozione, senza copiare l'archivio.
+        assente = tmp_path / 'vuoto' / 'tracking_passivo.json'
+        report = tool.migrate(db, assente, tmp_path / 'backup-vuoto')
+        assert report['inserted'] == 0 and report['backup'] is None and copie == []
+        assert not (tmp_path / 'backup-vuoto' / 'sql').exists()
+        assert tool.migration_ready(db, assente) is True
+        # Già pronto (--check vero): nessuna copia e nessuna scrittura, per quante volte si ripeta.
+        for _ in range(3):
+            ripetuto = tool.migrate(db, assente, tmp_path / 'backup-vuoto')
+            assert ripetuto['ready'] is True and ripetuto['backup'] is None
+        assert copie == []
+        assert len(db.fetchall_readonly("SELECT id FROM audit_log WHERE azione='timesheet.proposte_adozione_sql'")) == 1
+    finally:
+        db.chiudi()
+
+
+def test_copia_verificata_quando_ci_sono_proposte_da_inserire(tmp_path, monkeypatch, migration_database):
+    import tools.migrate_tracking_passivo_sql as tool
+    db = migration_database
+    copie = []
+    native = tool.verified_backup
+    monkeypatch.setattr(tool, 'verified_backup', lambda database, destination: (copie.append(str(destination)), native(database, destination))[1])
+    source = tmp_path / 'tracking_passivo.json'
+    source.write_text(json.dumps({'proposal': historical()}))
+    try:
+        report = tool.migrate(db, source, tmp_path / 'backup')
+        assert report['inserted'] == 1 and len(copie) == 1 and Path(report['backup']).is_file()
+        assert tool.migrate(db, source, tmp_path / 'backup')['backup'] is None and len(copie) == 1
+    finally:
+        db.chiudi()

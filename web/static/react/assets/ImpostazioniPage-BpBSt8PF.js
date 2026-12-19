@@ -1,0 +1,1 @@
+export{t as ImpostazioniPage}from"./ImpostazioniPage-Bd3_TWFs.js";

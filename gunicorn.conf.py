@@ -57,6 +57,15 @@ def post_worker_init(worker):
         riscalda_in_sfondo(getattr(worker, "wsgi", None))
     except Exception as exc:  # l'avvio del worker non dipende dalla ricerca
         worker.log.warning("IUSENTRA: riscaldamento della ricerca unica non avviato: %s", exc)
+    # Prima risposta di Lex e prima apertura di un fascicolo non a freddo (collaudo del 19/12/2026: oltre 60 secondi
+    # dopo un riavvio): moduli, intelligenza legale e archivi dello studio aperti in sfondo, un worker alla volta e a
+    # priorità bassa. Parte a qualunque ora; si spegne con IUSENTRA_RISCALDAMENTO_AVVIO=0.
+    try:
+        from web.services.riscaldamento_avvio import riscalda_in_sfondo as riscalda_avvio_in_sfondo
+
+        riscalda_avvio_in_sfondo(getattr(worker, "wsgi", None))
+    except Exception as exc:  # l'avvio del worker non dipende dal riscaldamento
+        worker.log.warning("IUSENTRA: riscaldamento all'avvio non avviato: %s", exc)
 
 
 def pre_request(worker, req):  # noqa: ARG001

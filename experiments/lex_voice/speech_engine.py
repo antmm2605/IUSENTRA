@@ -19,6 +19,81 @@ LENGTH_SCALE = 1.10
 SENTENCE_PAUSE_MS = 450
 
 
+# Lessico del riconoscimento (faster-whisper, «hotwords»): le parole dello studio e quelle giuridiche che il
+# modello piccolo confonde con parole comuni più frequenti. Prova con audio vero del 19/12/2026: «richiedere al
+# cliente le buste paga» veniva capito «al clientele buste paga».
+LESSICO = (
+    "cliente, la cliente, il cliente, al cliente, clienti, controparte, pratica, fascicolo, nota, appunto, "
+    "buste paga, busta paga, contratto, parcella, preventivo, fattura, procura, ricorso, atto di citazione, "
+    "comparsa, memoria, note scritte, udienza, rinvio, termini, termine perentorio, scadenza, deposito, notifica, "
+    "PEC, ricevuta di consegna, RG, registro generale, relata di notifica, attestazione di conformità, "
+    "decreto ingiuntivo, ordinanza, sentenza, dispositivo, giudice, cancelleria, tribunale, Corte d'appello, "
+    "Cassazione, Sezioni Unite, CTU, articolo, comma, codice civile, codice di procedura civile, "
+    "decreto legislativo, fumus boni iuris, periculum in mora, inaudita altera parte, ne bis in idem, de cuius"
+)
+# Contesto del dettato («initial_prompt»): poche frasi nel registro in cui l'avvocato parla a Lex, perché il
+# modello scelga la divisione delle parole giusta («al cliente le», non «al clientele»). Non è una risposta:
+# con «condition_on_previous_text=False» vale solo come avvio di ogni frase dettata.
+CONTESTO_DETTATO = (
+    "Dettato dell'avvocato a Lex, in studio legale. Prendi nota: chiedere al cliente i documenti e le buste paga. "
+    "Ricordami di sentire la cliente prima dell'udienza. Controlla la PEC, il fascicolo e i termini del ricorso."
+)
+# Regolazione senza ricostruire l'immagine: variabile vuota = spento, assente = valore qui sopra.
+LESSICO = os.environ.get("LEX_VOICE_STT_LESSICO", LESSICO).strip()
+CONTESTO_DETTATO = os.environ.get("LEX_VOICE_STT_CONTESTO", CONTESTO_DETTATO).strip()
+
+
+# Riconoscimento sulla scheda video (19/12/2026). «small» in int8_float16 occupa meno di 1 GB di memoria video: con
+# Lex 9B (circa 6 GB) e l'embedding (0,7 GB) restano liberi oltre 4 GB su una scheda da 12 GB.
+CALCOLO_SCHEDA_VIDEO = os.environ.get("LEX_VOICE_STT_COMPUTE", "int8_float16").strip() or "int8_float16"
+_PROVA_SCHEDA_VIDEO = (
+    "import sys, numpy as np\n"
+    "from faster_whisper import WhisperModel\n"
+    "m = WhisperModel(sys.argv[1], device='cuda', compute_type=sys.argv[2], local_files_only=True)\n"
+    "list(m.transcribe(np.zeros(16000, dtype=np.float32), language='it', beam_size=1, vad_filter=False)[0])\n"
+)
+
+
+def dispositivo_riconoscimento(model_dir, *, prova=None):
+    """«cuda» solo se la scheda video riconosce davvero un secondo di audio; altrimenti «cpu».
+
+    ``LEX_VOICE_STT_DEVICE``: ``auto`` (predefinito), ``cuda`` o ``cpu``. La prova gira in un processo separato:
+    se mancano le librerie CUDA (cuDNN, cuBLAS) ctranslate2 chiude il processo invece di sollevare un errore, e il
+    servizio della voce non deve cadere per questo. Senza scheda video (server di produzione) non si prova nulla.
+    """
+    scelta = os.environ.get("LEX_VOICE_STT_DEVICE", "auto").strip().lower() or "auto"
+    if scelta == "cpu":
+        return "cpu"
+    try:
+        import ctranslate2
+
+        if ctranslate2.get_cuda_device_count() < 1:
+            return "cpu"
+    except Exception:
+        return "cpu"
+    if prova is None:
+        import subprocess
+        import sys
+
+        def prova():
+            return subprocess.run([sys.executable, "-c", _PROVA_SCHEDA_VIDEO, str(model_dir), CALCOLO_SCHEDA_VIDEO],
+                                  capture_output=True, timeout=120).returncode == 0
+    try:
+        return "cuda" if prova() else "cpu"
+    except Exception:
+        return "cpu"
+
+
+def _thread_sul_processore(richiesti):
+    """Sul processore il riconoscimento lascia due processori alla sintesi (Piper), che ha la precedenza."""
+    try:
+        quota, periodo = pathlib.Path("/sys/fs/cgroup/cpu.max").read_text().split()
+        disponibili = max(1, int(int(quota) / int(periodo))) if quota != "max" else (os.cpu_count() or 2)
+    except (OSError, ValueError):
+        disponibili = os.cpu_count() or 2
+    return max(1, min(int(richiesti), disponibili - 2 if disponibili > 3 else disponibili))
+
+
 class Synthesis:
     def __init__(self, *, voice_path=None):
         from piper import PiperVoice
@@ -67,11 +142,28 @@ class Speech(Synthesis):
             raise RuntimeError("Provision the local speech model before startup.")
         threads = threads if threads is not None else int(os.environ.get("LEX_VOICE_THREADS", "2"))
         self.beam_size = beam_size if beam_size is not None else (1 if os.environ.get("LEX_VOICE_BEAM_SIZE") == "1" else 3)
-        self.stt = WhisperModel(str(stt.resolve()), device="cpu", compute_type="int8",
-                                cpu_threads=threads, local_files_only=True)
+        self._stt_dir, self._threads, self._whisper = str(stt.resolve()), _thread_sul_processore(threads), WhisperModel
+        # Scheda video se c'è e funziona (PC dello studio: RTX 3060), altrimenti processore: stesso codice ovunque.
+        self.stt_device = dispositivo_riconoscimento(self._stt_dir)
+        self.stt = self._carica(self.stt_device)
+
+    def _carica(self, dispositivo):
+        if dispositivo == "cuda":
+            try:
+                return self._whisper(self._stt_dir, device="cuda", compute_type=CALCOLO_SCHEDA_VIDEO, local_files_only=True)
+            except Exception:  # scheda occupata o librerie mancanti: il riconoscimento resta disponibile sul processore
+                self.stt_device = "cpu"
+        return self._whisper(self._stt_dir, device="cpu", compute_type="int8", cpu_threads=self._threads,
+                             local_files_only=True)
 
     def transcribe(self, audio):
         return self.recognize(audio)[0]
+
+    def _parti(self, pcm):
+        parts, _ = self.stt.transcribe(pcm, language="it", beam_size=self.beam_size,
+                                      condition_on_previous_text=False, vad_filter=True, temperature=0,
+                                      initial_prompt=CONTESTO_DETTATO or None, hotwords=LESSICO or None)
+        return [p for p in parts if p.text.strip()]
 
     def recognize(self, audio):
         import numpy as np
@@ -79,15 +171,16 @@ class Speech(Synthesis):
             if file.getframerate() != 16000:
                 raise ValueError("Expected 16 kHz PCM.")
             pcm = np.frombuffer(file.readframes(file.getnframes()), dtype="<i2").astype(np.float32) / 32768
-        parts, _ = self.stt.transcribe(pcm, language="it", beam_size=self.beam_size,
-                                      condition_on_previous_text=False, vad_filter=True, temperature=0,
-                                      hotwords=("fascicolo, udienza, PEC, ricevuta di consegna, RG, registro generale, "
-                                                "relata di notifica, attestazione di conformità, decreto ingiuntivo, "
-                                                "ordinanza, dispositivo, termini perentori, note scritte, scadenze, "
-                                                "articolo, comma, codice civile, codice di procedura civile, decreto "
-                                                "legislativo, Cassazione, Sezioni Unite, CTU, fumus boni iuris, "
-                                                "periculum in mora, inaudita altera parte, ne bis in idem, de cuius"))
-        parts = [p for p in parts if p.text.strip()]
+        try:
+            parts = self._parti(pcm)
+        except Exception:
+            if self.stt_device != "cuda":
+                raise
+            # Errore della scheda video a metà lavoro (memoria presa da Lex, driver): si passa al processore e la
+            # frase dell'avvocato viene comunque riconosciuta.
+            self.stt_device = "cpu"
+            self.stt = self._carica("cpu")
+            parts = self._parti(pcm)
         return (
             " ".join(p.text.strip() for p in parts).strip(),
             min((p.avg_logprob for p in parts), default=float("-inf")),

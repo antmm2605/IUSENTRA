@@ -370,7 +370,13 @@ class DocumentAIService:
         retry_errors: bool = False,
         fine_turno: float | None = None,
         aggiorna_catalogo: bool = True,
+        catalogo_solo_letti: bool = False,
     ):
+        """``catalogo_solo_letti``: il catalogo riceve soltanto le sorgenti rilette in questo giro.
+
+        È la via di «Riprova errori»: senza documenti riletti il catalogo non parte (prima rieseguiva il
+        resolver su tutto il fascicolo per minuti, con 0 documenti letti — collaudo del 19/12/2026).
+        """
         from .indexer import DocumentAIIndexer
 
         result = DocumentAIIndexer(self).process(
@@ -385,7 +391,13 @@ class DocumentAIService:
         logging.getLogger(__name__).info("Document AI: lettura terminata, indicizzati=%s saltati=%s errori=%s", result.indexed, result.skipped, len(result.errors))
         # Un'unica pipeline: ogni indicizzazione del fascicolo alimenta il
         # catalogo SQL, senza un secondo click e senza una seconda estrazione.
-        if (aggiorna_catalogo and not result.rinviato and self.fascicoli_repository is not None
+        catalog_sources = list(sources or [])
+        if catalogo_solo_letti:
+            letti = set(getattr(result, "indexed_source_ids", ()) or ())
+            catalog_sources = [item for item in catalog_sources
+                               if str(item.source_id or item.metadata.get("documento_id") or "") in letti]
+        if (aggiorna_catalogo and (catalog_sources or not catalogo_solo_letti)
+                and (catalogo_solo_letti or not result.rinviato) and self.fascicoli_repository is not None
                 and self.repository.backend_kind in {"sqlite", "postgresql"}):
             fascicolo = self.fascicoli_repository.get(fascicolo_id)
             logging.getLogger(__name__).info("Document AI: contesto catalogo disponibile=%s", fascicolo is not None)
@@ -398,7 +410,7 @@ class DocumentAIService:
                     client_tax_code=str(identita.get("codice_fiscale") or ""),
                     client_birth_date=str(identita.get("data_nascita") or ""),
                 ).run(
-                    tenant_id=tenant_id, fascicolo=fascicolo, sources=list(sources or []),
+                    tenant_id=tenant_id, fascicolo=fascicolo, sources=catalog_sources,
                     actor=user_id_from_context(user_context), process=True,
                 )
                 if catalog.errors:

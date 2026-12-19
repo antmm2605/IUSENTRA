@@ -29,6 +29,11 @@ def _prova(fonte: Any) -> str:
     return f"{nome}" + (f", del {_it(data)}" if data else "")
 
 
+_POSIZIONI = {"attiva": "parte che agisce", "passiva": "parte convenuta",
+              "attore": "attore", "convenuto": "convenuto", "ricorrente": "ricorrente", "resistente": "resistente",
+              "creditore": "creditore", "debitore": "debitore"}
+
+
 @dataclass
 class FattiCausa:
     fascicolo_id: str
@@ -41,11 +46,23 @@ class FattiCausa:
     termini: list[str] = field(default_factory=list)
     passi: list[str] = field(default_factory=list)
     dubbi: list[str] = field(default_factory=list)
+    cliente: str = ""  # il nome del cliente dall'anagrafica del fascicolo
+
+    def _cliente(self) -> str:
+        """«cliente Spagnolo Sara (parte che agisce)»: il nome dall'anagrafica, la posizione dal modello.
+
+        ``ruolo_cliente`` è la posizione processuale (attiva, passiva, ignota), non il nome: una posizione non
+        determinata non si scrive come «cliente ignota» — resta fra i dubbi del modello.
+        """
+        posizione = _POSIZIONI.get(self.ruolo_cliente, "")
+        if self.cliente:
+            return f"cliente {self.cliente}" + (f" ({posizione})" if posizione else "")
+        return f"cliente: {posizione}" if posizione else ""
 
     def sezione(self) -> str:
         righe = ["**Dal fascicolo** (modello della causa di IUSENTRA, ogni punto con il documento da cui è letto)"]
         testa = ", ".join(x for x in (self.ufficio, f"R.G. {self.rg}" if self.rg else "", self.rito,
-                                      f"cliente {self.ruolo_cliente}" if self.ruolo_cliente and self.ruolo_cliente != "ignoto" else "") if x)
+                                      self._cliente()) if x)
         if testa:
             righe.append(f"- {testa}.")
         for titolo, voci in (("Atti", self.atti), ("Udienze", self.udienze), ("Termini assegnati", self.termini),
@@ -78,6 +95,7 @@ def da_causa(causa: Any, *, limite: int = 8) -> FattiCausa:
         f.passi.append(f"{c.cosa}" + (f": entro il {_it(scad)}" if scad else "") + (f" ({norme})" if norme else "")
                        + (f" — da {_prova(c.letto)}" if c.letto else "") + (" [dubbio]" if c.stato == "dubbio" else ""))
     f.dubbi = [d.testo for d in causa.dubbi[:4]]
+    f.cliente = " ".join(str((getattr(causa, "parti", None) or {}).get("cliente") or "").split())
     return f
 
 
@@ -85,6 +103,7 @@ def fatti_del_fascicolo(fascicolo_id: str, *, costruttore: Callable[[str], Any] 
     """Modello della causa del fascicolo; None se il fascicolo non c'è. Gli errori si registrano, non si nascondono."""
     if not fascicolo_id:
         return None
+    fonti = None
     try:
         if costruttore is None:
             from pct.ragionamento import ragiona
@@ -97,4 +116,10 @@ def fatti_del_fascicolo(fascicolo_id: str, *, costruttore: Callable[[str], Any] 
     except Exception:
         _log.exception("harness: modello della causa non disponibile per il fascicolo %s", fascicolo_id)
         return None
-    return da_causa(causa) if causa is not None else None
+    if causa is None:
+        return None
+    fatti = da_causa(causa)
+    if not fatti.cliente and fonti is not None:
+        dati = getattr(fonti, "fascicolo", None) or {}
+        fatti.cliente = " ".join(str(dati.get("cliente") or dati.get("nome_cliente") or "").split())
+    return fatti

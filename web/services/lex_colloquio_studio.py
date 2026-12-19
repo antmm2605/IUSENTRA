@@ -872,6 +872,14 @@ def already_held(kind, gone, end):
     return text
 
 
+def nessun_riscontro(title):
+    """Elenco vuoto: una sola frase chiara, mai «non trovo riscontri» seguito dal titolo di un elenco."""
+    title = re.sub(r", dal(?:la)? più recente", "", title)
+    if not title.startswith("PEC "):
+        title = title[:1].lower() + title[1:]
+    return ("Non ci sono " if title.startswith("PEC non lette") else "Non risultano ") + title + "."
+
+
 def events(kind, q, question, state, now, offset, case, client):
     start, end = period(q, now.date(), kind)
     day = start.strftime("%d/%m/%Y")
@@ -989,7 +997,7 @@ def events(kind, q, question, state, now, offset, case, client):
     if not items and kind in {"udienze", "appuntamenti"} and gone:
         return prefix + already_held(kind, gone, end), source, state
     if not items:
-        return prefix + "Non trovo riscontri per questa richiesta. " + title + "." + warning, source, state
+        return prefix + nessun_riscontro(title) + warning, source, state
     size = 1 if re.search(r"\b(prossima|prossimo|ultima|ultimo|prima|primo)\b", q) else 3
     if re.search(r"\b(ultima|ultimo)\b", q) and kind in {"udienze", "appuntamenti", "scadenze"}:
         items.reverse()

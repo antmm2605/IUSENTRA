@@ -116,25 +116,32 @@ _MASCHILI = {"appuntamento", "deposito", "messaggio"}
 # Riformulazioni dei modelli del colloquio (web/services/lex_colloquio_studio.events), già con date parlate.
 _INTERVALLO = (r"(oggi|domani|ieri|dopodomani|questa settimana|la prossima settimana|la settimana scorsa|il [^.:,]+?|(?:lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica) [^.:,]+?|"
                r"tra [^.:]+? e [^.:,]+?|fino a [^.:,]+?)")
+# Le frasi scritte degli elenchi vuoti (lex_colloquio_studio.nessun_riscontro); resta riconosciuta anche la
+# forma precedente «Non trovo riscontri per questa richiesta. <titolo>.».
+_VECCHIO = r"Non trovo riscontri per questa richiesta\. "
 _VUOTI = [
-    (re.compile(r"Non trovo riscontri per questa richiesta\. Udienze in agenda " + _INTERVALLO
+    (re.compile(r"(?:" + _VECCHIO + r"U|Non risultano u)dienze in agenda " + _INTERVALLO
                 + r", escluse le trattazioni scritte\."),
      lambda m: f"{_quando(m[1])} non ha udienze in agenda, esclusi i procedimenti a trattazione scritta."),
-    (re.compile(r"Non trovo riscontri per questa richiesta\. Trattazioni scritte in agenda " + _INTERVALLO + r"\."),
+    (re.compile(r"(?:" + _VECCHIO + r"T|Non risultano t)rattazioni scritte in agenda " + _INTERVALLO + r"\."),
      lambda m: f"{_quando(m[1])} non ha trattazioni scritte in agenda."),
-    (re.compile(r"Non trovo riscontri per questa richiesta\. Appuntamenti in agenda " + _INTERVALLO + r"\."),
+    (re.compile(r"(?:" + _VECCHIO + r"A|Non risultano a)ppuntamenti in agenda " + _INTERVALLO + r"\."),
      lambda m: f"{_quando(m[1])} non ha appuntamenti in agenda."),
-    (re.compile(r"Non trovo riscontri per questa richiesta\. Scadenze aperte fino a [^.]+\."),
+    (re.compile(r"(?:" + _VECCHIO + r"S|Non risultano s)cadenze aperte fino a [^.]+\."),
      lambda m: "Non ha scadenze scadute ancora aperte."),
-    (re.compile(r"Non trovo riscontri per questa richiesta\. Scadenze aperte " + _INTERVALLO + r"\."),
+    (re.compile(r"(?:" + _VECCHIO + r"S|Non risultano s)cadenze aperte " + _INTERVALLO + r"\."),
      lambda m: f"{_quando(m[1])} non ha scadenze aperte."),
-    (re.compile(r"Non trovo riscontri per questa richiesta\. PEC non lette(?: " + _INTERVALLO + r")?, dalla più recente\."),
-     lambda m: (f"{_quando(m[1])} non ha" if m[1] else "Non ha") + " messaggi di posta certificata da leggere."),
-    (re.compile(r"Non trovo riscontri per questa richiesta\. PEC ricevute(?: " + _INTERVALLO + r")?, dalla più recente\."),
-     lambda m: (f"{_quando(m[1])} non sono arrivati" if m[1] else "Non risultano") + " messaggi di posta certificata."),
-    (re.compile(r"Non trovo riscontri per questa richiesta\. Depositi registrati, dal più recente\."),
+    (re.compile(r"(?:" + _VECCHIO + r"|Non ci sono )PEC non lette(?: " + _INTERVALLO
+                + r")?(?:, dalla più recente)?( dal domicilio PEC registrato)?\."),
+     lambda m: (f"{_quando(m[1])} non ha" if m[1] else "Non ha") + " messaggi di posta certificata da leggere"
+               + (" dal domicilio registrato del cliente." if m[2] else ".")),
+    (re.compile(r"(?:" + _VECCHIO + r"|Non risultano )PEC ricevute(?: " + _INTERVALLO
+                + r")?(?:, dalla più recente)?( dal domicilio PEC registrato)?\."),
+     lambda m: (f"{_quando(m[1])} non sono arrivati" if m[1] else "Non risultano") + " messaggi di posta certificata"
+               + (" dal domicilio registrato del cliente." if m[2] else ".")),
+    (re.compile(r"(?:" + _VECCHIO + r"D|Non risultano d)epositi registrati(?:, dal più recente)?\."),
      lambda m: "Per questa pratica non risultano depositi registrati."),
-    (re.compile(r"Non trovo riscontri per questa richiesta\."), lambda m: "Non ho trovato nulla."),
+    (re.compile(_VECCHIO[:-1]), lambda m: "Non ho trovato nulla."),
 ]
 _ELENCHI = [
     (re.compile(r"Udienze in agenda " + _INTERVALLO + r", escluse le trattazioni scritte: (\d+)\. "),

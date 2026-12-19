@@ -1,0 +1,1 @@
+import{t as e}from"./ImpostazioniPage-Bd3_TWFs.js";import{en as t}from"./lettura-fascicolo-DG268zAp.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as BackupPage};

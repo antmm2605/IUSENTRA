@@ -83,7 +83,15 @@ Il recupero è persistito in `letture_lavori.recovery_generation`. Il comando
 esplicito fotografa i negativi correnti, conserva i successi e permette di
 proseguire oltre il primo lotto senza ripetere continuamente i primi guasti.
 Un risultato terminale chiude il proprio bersaglio; una fonte in corso non è
-un risultato terminale. Il retry di un destinatario usa invece le prenotazioni
+un risultato terminale. «Riprova errori» dell'indice documentale usa
+`richiedi_recupero_lettore` ([recuperi](../pct/registro_letture/recuperi.py),
+`richiedi_lettore`): registra i bersagli delle sole fonti con ricevuta `errore`
+di quel lettore, anche con l'evento del fascicolo in attesa o in lavoro, senza
+cambiare stato o generazione dell'evento, senza riaprire i successi e senza
+doppioni (una fonte in lavorazione, o già richiesta e non ancora tentata, resta
+com'è). La richiesta legge per pochi secondi
+(`IUSENTRA_RIPROVA_ERRORI_SECONDI`, 25) e cataloga solo i documenti riletti; il
+resto prosegue in sfondo con l'evento accodato con priorità. Il retry di un destinatario usa invece le prenotazioni
 delle consegne e non riapre la lettura del documento.
 Fonti: [contratti](../pct/registro_letture/controller_modello.py),
 [prenotazioni](../pct/registro_letture/prenotazioni.py),

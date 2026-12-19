@@ -466,7 +466,9 @@ with tempfile.TemporaryDirectory(dir=directory, prefix=".preflight-") as work:
         probe.flush()
         os.fsync(probe.fileno())
 '
-  echo "Preparazione proposte Timesheet: arresto degli scrittori prima del backup e dell'adozione SQL."
+  # La copia integrale dell'archivio SQL la decide la migrazione, studio per studio: solo prima di una scrittura
+  # vera (proposte da inserire). Uno studio già pronto, o senza niente da migrare, non viene ricopiato.
+  echo "Preparazione proposte Timesheet: arresto degli scrittori prima dell'adozione SQL (backup solo se si scrive)."
   "${compose[@]}" stop app scheduler-worker ocr-worker
   for service in app scheduler-worker ocr-worker; do
     for container in $(docker ps -q --filter label=com.docker.compose.project=iusentra \

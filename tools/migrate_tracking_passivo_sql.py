@@ -31,7 +31,36 @@ def migration_ready(database, source):
     return True
 
 
+def _gia_adottata(database, source):
+    """Come ``--check``: la fonte è già passata a SQL. Un archivio senza ``_meta`` non è ancora adottato."""
+    try:
+        return migration_ready(database, source)
+    except TimesheetConflict:
+        raise
+    except Exception:
+        return False
+
+
+def _da_inserire(database, raw):
+    """Quante proposte storiche mancano in SQL, in sola lettura (tabella assente: tutte)."""
+    if not raw:
+        return 0
+    try:
+        rows = database.fetchall_readonly('SELECT id,chiave FROM time_tracking_proposals')
+    except Exception:
+        return len(raw)
+    ids, keys = {row['id'] for row in rows}, {row['chiave'] for row in rows}
+    return sum(1 for value in raw.values() if value['id'] not in ids and value['chiave'] not in keys)
+
+
 def migrate(database, source, backup_dir):
+    """Adozione SQL delle proposte storiche.
+
+    La copia integrale dell'archivio SQL si fa soltanto prima di una scrittura vera, cioè quando ci sono
+    proposte da inserire. Se la fonte è già adottata non si copia e non si scrive nulla; se non c'è niente
+    da migrare (fonte assente o proposte già tutte presenti) si registra il solo segno di adozione, senza copia:
+    prima ogni preparazione ricopiava ``studio.db`` per intero anche con 0 inserimenti (collaudo del 19/12/2026).
+    """
     source, backup_dir = Path(source).resolve(), Path(backup_dir).resolve()
     content = source.read_bytes() if source.is_file() else None
     digest = hashlib.sha256(content).hexdigest() if content is not None else 'absent'
@@ -48,8 +77,15 @@ def migrate(database, source, backup_dir):
         if value['stato'] not in {'BOZZA', 'CONFERMATA', 'SCARTATA'} or value['chiave'] in keys:
             raise ValueError('Stato o chiave della proposta storica non validi.')
         keys.add(value['chiave'])
-    snapshot, backup_hash = verified_backup(database, backup_dir / 'sql')
+    identity = dict(source=str(source), sha256=digest)
+    if _gia_adottata(database, source):
+        return dict(inserted=0, already_present=len(raw), source=identity, backup=None, backup_sha256='',
+                    ready=True)
+    snapshot, backup_hash = None, ''
+    if _da_inserire(database, raw):
+        snapshot, backup_hash = verified_backup(database, backup_dir / 'sql')
     if content is not None:
+        backup_dir.mkdir(parents=True, exist_ok=True)
         original = backup_dir / 'tracking_passivo.original.json'
         if original.exists():
             if original.read_bytes() != content:
@@ -59,8 +95,8 @@ def migrate(database, source, backup_dir):
                 handle.write(content)
         if hashlib.sha256(original.read_bytes()).hexdigest() != digest:
             raise RuntimeError('Copia della fonte non verificata: migrazione interrotta.')
-    identity = dict(source=str(source), sha256=digest)
-    report = dict(inserted=0, already_present=0, source=identity, backup=str(snapshot), backup_sha256=backup_hash)
+    report = dict(inserted=0, already_present=0, source=identity,
+                  backup=str(snapshot) if snapshot else None, backup_sha256=backup_hash)
 
     def write(conn, _):
         report.update(inserted=0, already_present=0)

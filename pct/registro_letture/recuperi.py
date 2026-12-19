@@ -93,3 +93,42 @@ def richiedi_fonte(registro, tenant, fascicolo, oggetto, lettore):
                      "recovery_generation=excluded.recovery_generation,aggiornato_il=excluded.aggiornato_il",
                      (*claim.chiave, generation, now))
     return generation
+
+
+def richiedi_lettore(registro, conn, tenant, fascicolo, lettore, tipi=("documento",)):
+    """Azione esplicita («Riprova errori»): bersagli delle sole fonti in errore di un lettore.
+
+    Fotografa le ricevute ``errore`` correnti del lettore indicato e le rende di nuovo prenotabili, senza
+    toccare i successi, gli altri lettori o l'evento del fascicolo: vale anche con un evento in attesa o in
+    lavoro, perché il bersaglio vive in ``letture_lavori.recovery_generation`` e non nella coda degli eventi.
+    Senza doppioni: una fonte in lavorazione, o già richiesta e non ancora tentata, resta com'è.
+    """
+    require_prepared(conn, postgres=registro.backend_kind == "postgres")
+    tipi = tuple(str(tipo) for tipo in tipi)
+    if not tipi:
+        raise ValueError("Tipi di fonte assenti per il recupero")
+    now = registro._adesso()
+    rows = conn.execute(
+        "SELECT l.tipo,l.oggetto_id,l.sha256 AS letta,o.sha256,o.sha256_archivio,o.dimensione,o.origine "
+        "FROM letture l JOIN letture_oggetti o ON o.tenant_id=l.tenant_id AND o.fascicolo_id=l.fascicolo_id "
+        "AND o.tipo=l.tipo AND o.oggetto_id=l.oggetto_id "
+        "WHERE l.tenant_id=? AND l.fascicolo_id=? AND l.lettore=? AND l.stato='errore' AND o.presente=1 "
+        "AND l.tipo IN (" + ",".join("?" for _ in tipi) + ") ORDER BY l.tipo,l.oggetto_id",
+        (str(tenant), str(fascicolo), str(lettore), *tipi)).fetchall()
+    esito = {"in_errore": 0, "richiesti": 0, "gia_richiesti": 0}
+    for row in rows:
+        if row["letta"] != impronta_oggetto(dict(row)) or not applicabile_lettore(lettore, row["origine"]):
+            continue  # ricevuta di una revisione superata: non è l'errore della fonte corrente
+        esito["in_errore"] += 1
+        result = conn.execute(
+            "INSERT INTO letture_lavori (tenant_id,fascicolo_id,tipo,oggetto_id,sha256,lettore,stato,"
+            "recovery_generation,aggiornato_il) VALUES(?,?,?,?,?,?,'pending',1,?) "
+            "ON CONFLICT(tenant_id,fascicolo_id,tipo,oggetto_id,sha256,lettore) DO UPDATE SET "
+            "stato='pending',token='',lease_until='',tentativi=0,disponibile_dal='',ultimo_errore='',"
+            "recovery_generation=letture_lavori.recovery_generation+1,aggiornato_il=excluded.aggiornato_il "
+            "WHERE (letture_lavori.stato<>'running' OR letture_lavori.lease_until<=?) "
+            "AND NOT (letture_lavori.stato='pending' AND letture_lavori.recovery_generation>0 "
+            "AND letture_lavori.tentativi=0) RETURNING oggetto_id",
+            (str(tenant), str(fascicolo), row["tipo"], row["oggetto_id"], row["letta"], str(lettore), now, now)).fetchone()
+        esito["richiesti" if result is not None else "gia_richiesti"] += 1
+    return esito

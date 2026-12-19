@@ -72,6 +72,7 @@ import {
 import { DashboardData, Row, Tone } from './data'
 import { useDashboardData } from './hooks/useDashboardData'
 import { avviaAppInstallabile } from './lib/appInstallabile'
+import { voceMenuAttiva } from './lib/menuAttivo'
 import { Badge, DossierCard, KpiCard, Panel, SourceCard } from './components/dashboard'
 import { FloatingLex } from './components/FloatingLex'
 import { IusAppSidebar, IusentraRoutePresetFrame } from './components/iusentra'
@@ -708,7 +709,16 @@ function isActiveHref(href: string, activePath: string): boolean {
     if (cleanPath === cleanHref) return href.includes('modalita=editor') === (new URLSearchParams(window.location.search).get('modalita') === 'editor')
   }
   if (cleanHref === '/') return cleanPath === '/'
-  return cleanPath === cleanHref || cleanPath.startsWith(`${cleanHref}/`)
+  return voceMenuAttiva(cleanHref, cleanPath, hrefDelMenu())
+}
+
+let hrefDelMenuCache: string[] | null = null
+/** Gli indirizzi di tutte le voci del menu, per accendere solo la voce più specifica della pagina. */
+function hrefDelMenu(): string[] {
+  if (hrefDelMenuCache === null) {
+    hrefDelMenuCache = Array.from(new Set(navSections.flatMap((section) => section.items.map((item) => normaliseRoutePath(item.href).toLowerCase()))))
+  }
+  return hrefDelMenuCache
 }
 
 /** Il PDP non ha API per i gestionali: /pdp è la pagina dei depositi penali preparati in IUSENTRA. */

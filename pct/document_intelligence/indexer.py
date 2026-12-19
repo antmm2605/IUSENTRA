@@ -45,6 +45,8 @@ class DocumentAIIndexingResult:
     skipped: int = 0
     errors: list[str] = field(default_factory=list)
     rinviato: bool = False
+    # Le sorgenti davvero rilette in questo giro: il catalogo mirato lavora solo su queste.
+    indexed_source_ids: list[str] = field(default_factory=list)
 
 
 class DocumentAIIndexer:
@@ -82,6 +84,7 @@ class DocumentAIIndexer:
         attempted_hashes: set[str] = set()
         failed_hashes: dict[str, dict[str, Any]] = {}
         rinviato = False
+        indexed_ids: list[str] = []
         for source in sources:
             if fine_turno is not None and time.monotonic() >= fine_turno:
                 rinviato = True
@@ -155,6 +158,7 @@ class DocumentAIIndexer:
                     if record is None or record.status != _READY:
                         raise DocumentAIValidationError("Lettura non completata: il documento non ha un indice pronto.")
                     indexed += 1
+                    indexed_ids.append(str(source.source_id or source.metadata.get("documento_id") or ""))
                 except PrenotazionePersa:
                     raise
                 except Exception as exc:
@@ -172,7 +176,8 @@ class DocumentAIIndexer:
                         errors.append(f"{source.filename}: {failure['message']}")
         refreshed = self.service.list_fascicolo_documents(tenant_id, fascicolo_id, user_context)
         summary = build_lex_indexing_summary(sources=sources, records=refreshed, extra_warnings=errors, source_errors=source_errors)
-        return DocumentAIIndexingResult(summary=summary, indexed=indexed, skipped=skipped, errors=errors, rinviato=rinviato)
+        return DocumentAIIndexingResult(summary=summary, indexed=indexed, skipped=skipped, errors=errors, rinviato=rinviato,
+                                        indexed_source_ids=indexed_ids)
 
 
 def _ready_source_has_extracted_text(

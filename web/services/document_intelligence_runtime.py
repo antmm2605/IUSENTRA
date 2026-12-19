@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import logging
+import os
+import time
 
 from pathlib import Path
 from typing import Any
@@ -541,13 +543,21 @@ def build_lex_indexing_summary_payload(
         return summary_with_registered_outcomes(service, tenant_id, fascicolo_id, sources, context).to_dict()
     assert_document_ai_fascicolo_current_tenant(fascicolo_id)
     service = build_document_ai_service()
+    recupero: dict[str, int] | None = None
+    if retry_errors:
+        recupero = richiedi_recupero_errori_indice(fascicolo_id, context)
+        if fine_turno is None:
+            fine_turno = time.monotonic() + _secondi_riprova_errori()
     sources = collect_document_ai_sources_for_fascicolo(
         fascicolo_id, tenant_id=tenant_id, allow_content_read=False)
     result = service.process_lex_indexing_sources(
         tenant_id, fascicolo_id, sources, context, retry_errors=retry_errors,
         **({"fine_turno": fine_turno} if fine_turno is not None else {}),
-        **({"aggiorna_catalogo": False} if not aggiorna_catalogo else {}))
+        **({"aggiorna_catalogo": False} if not aggiorna_catalogo else {}),
+        **({"catalogo_solo_letti": True} if recupero is not None else {}))
     payload = result.summary.to_dict()
+    if recupero is not None:
+        _esito_recupero_nel_riepilogo(payload, recupero, result)
     if (getattr(result, "rinviato", False) or result.summary.indexing or result.summary.queued
             or result.summary.stale or result.summary.not_indexed):
         payload["rinviato"] = True
@@ -560,6 +570,46 @@ def build_lex_indexing_summary_payload(
             service=service, tenant_id=tenant_id, fascicolo_id=fascicolo_id,
             sources=sources, user_context=context))
     return payload
+
+
+def _secondi_riprova_errori() -> float:
+    """Quanto «Riprova errori» legge dentro la richiesta; il resto prosegue in sfondo con gli stessi bersagli."""
+    try:
+        return max(0.0, float(os.environ.get("IUSENTRA_RIPROVA_ERRORI_SECONDI", "25")))
+    except ValueError:
+        return 25.0
+
+
+def richiedi_recupero_errori_indice(fascicolo_id: str, user_context: object) -> dict[str, int]:
+    """«Riprova errori»: registra nel registro delle letture il recupero mirato dei soli documenti in errore.
+
+    Con il controller delle letture un documento in errore si rilegge solo se è un bersaglio esplicito del
+    recupero (``letture_lavori.recovery_generation``, docs/REGISTRO_LETTURE.md). Il bersaglio si registra anche
+    con un evento del fascicolo in attesa o in lavoro, non riapre i documenti già letti e non si duplica; lo
+    stesso evento, accodato con priorità, fa proseguire in sfondo quello che la richiesta non riesce a leggere.
+    """
+    from pct.document_intelligence.security import assert_user_can_write
+    from web.services.registro_letture_runtime import _lettura_dopo_evento, registro_corrente, tenant_corrente
+
+    assert_user_can_write(user_context)
+    esito = registro_corrente().richiedi_recupero_lettore(tenant_corrente(), fascicolo_id, "indice_documentale")
+    if esito["richiesti"] or esito["gia_richiesti"]:
+        _lettura_dopo_evento(fascicolo_id)
+    current_app.logger.info(
+        "Riprova errori dell'indice: fascicolo=%s in_errore=%s richiesti=%s gia_richiesti=%s",
+        fascicolo_id, esito["in_errore"], esito["richiesti"], esito["gia_richiesti"])
+    return esito
+
+
+def _esito_recupero_nel_riepilogo(payload: dict[str, Any], recupero: dict[str, int], result: Any) -> None:
+    letti = int(getattr(result, "indexed", 0) or 0)
+    restanti = max(0, int(payload.get("errors") or 0)) if getattr(result, "rinviato", False) else 0
+    payload["recupero"] = {**recupero, "letti_ora": letti, "in_sfondo": bool(getattr(result, "rinviato", False))}
+    if getattr(result, "rinviato", False) and restanti:
+        payload["warnings"] = [
+            f"Rilettura richiesta per {recupero['in_errore']} documenti in errore: {letti} letti ora, "
+            "gli altri proseguono in sfondo. Aggiorna la pagina fra qualche minuto."
+        ] + list(payload.get("warnings") or [])
 
 
 def _registra_catalogo(fascicolo_id: str, sources: list[DocumentAISource], by_document: dict[tuple[str, str], Any]) -> None:

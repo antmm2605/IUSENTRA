@@ -1175,6 +1175,21 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
                 prepara_conn(self, conn, tenant, fascicolo, int(row["generation"]))
         return self.esito_evento(tenant, fascicolo)
 
+    def richiedi_recupero_lettore(self, tenant_id: str, fascicolo_id: str, lettore: str, *,
+                                  tipi: Iterable[str] = ("documento",)) -> dict[str, int]:
+        """«Riprova errori»: bersagli delle sole fonti in errore di un lettore, anche con un evento in attesa.
+
+        Non cambia lo stato né la generazione dell'evento del fascicolo e non riapre i successi: chi legge
+        (richiesta o worker) trova i bersagli in ``letture_lavori`` e prenota soltanto quelli.
+        """
+        from .recuperi import richiedi_lettore
+        tenant, fascicolo = _testo(tenant_id), _testo(fascicolo_id)
+        if not tenant or not fascicolo:
+            raise RegistroLettureError("Contesto del recupero non valido.")
+        with self.transazione_pubblicazione() as conn:
+            self._prepare_live_write(conn)
+            return richiedi_lettore(self, conn, tenant, fascicolo, _lettore(lettore), tuple(_tipo(t) for t in tipi))
+
     def presidi_in_corso(self, tenant_id: str, fascicolo_id: str) -> bool:
         """Il riscontro condiviso dei soli controlli richiesti, senza leggere fonti."""
         with self.connection() as conn:

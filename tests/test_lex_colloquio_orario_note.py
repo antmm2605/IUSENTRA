@@ -68,7 +68,7 @@ def test_settimana_con_udienze_gia_trascorse_non_dice_solo_che_non_trova_nulla(m
     # Settimana davvero vuota: resta la risposta di sempre.
     monkeypatch.setattr(studio.db, "appointments", lambda *_: [])
     output, _, _ = studio.events("udienze", domanda, domanda, {}, now, 0, None, None)
-    assert output.startswith("Non trovo riscontri per questa richiesta.")
+    assert output.startswith("Non risultano udienze in agenda ") and "Non trovo riscontri" not in output
 
 
 def test_udienze_trascorse_dello_stesso_giorno_e_ufficio_si_dicono_insieme(monkeypatch):

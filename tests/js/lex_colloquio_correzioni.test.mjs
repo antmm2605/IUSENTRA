@@ -90,23 +90,44 @@ test('Interruzione durante la risposta conserva l’inizio e rispetta il limite 
   assert.equal(sent[0][0],.05)
 })
 
-function waitingHarness(){
-  const status={}, timers=new Map, spoken=[],cancelled=[]
+// Voci locali come su Chrome per Windows: la prima italiana è maschile (Cosimo), poi Elsa e una voce remota.
+const VOCI_WINDOWS=[
+  {name:'Microsoft Cosimo - Italian (Italy)',localService:true,lang:'it-IT'},
+  {name:'Microsoft Elsa - Italian (Italy)',localService:true,lang:'it-IT'},
+  {name:'Google italiano',localService:false,lang:'it-IT'},
+]
+const flushAll=()=>new Promise(resolve=>setImmediate(resolve))
+
+// Frase d'attesa: `spoken` sono le frasi partite (voce del server o del dispositivo), `cancelled` quelle fermate.
+function waitingHarness({serverAudio=true,serverGuasto=false,voci=VOCI_WINDOWS}={}){
+  const status={}, timers=new Map, spoken=[],cancelled=[],locali=[],richieste=[]
+  const ctx={state:'running',decodeAudioData:async data=>data,createBufferSource:()=>({
+    connect(){},start(){spoken.push(this.buffer)},stop(){cancelled.push(1)}})}
   const api=runInNewContext(code.slice(code.indexOf('function waitingForAnswer'),code.indexOf('function speakWithInterrupt'))+
   '\n;({waitingForAnswer})',{status,AbortController,setTimeout:(f,n)=>{timers.set(n,f);return n},
-  clearTimeout:n=>timers.delete(n),window:{speechSynthesis:{getVoices:()=>[{localService:true,lang:'it-IT'}],
-      speak:s=>spoken.push(s.text),cancel:()=>cancelled.push(1)}},SpeechSynthesisUtterance:class{constructor(m){this.text=m}}})
-  return {status,timers,spoken,cancelled,...api}
+  clearTimeout:n=>timers.delete(n),serverAudio,audioContext:()=>ctx,
+  audioRequest:async(body,type,signal)=>{
+    richieste.push({body,type,signal})
+    if(serverGuasto) throw Error('Servizio vocale temporaneamente non disponibile. Riprova.')
+    return {arrayBuffer:async()=>body}
+  },
+  window:{speechSynthesis:{getVoices:()=>voci,
+      speak:s=>{spoken.push(s.text);locali.push(s.voice)},cancel:()=>cancelled.push(1)}},SpeechSynthesisUtterance:class{constructor(m){this.text=m}}})
+  return {status,timers,spoken,cancelled,locali,richieste,...api}
 }
 for(const [q,token] of [['Consulta la pratica','pratica'],['Leggi il verbale','atto'],['Il termine','date'],['La PEC','posta certificata'],['Leggi la norma','normativo'],['Agenda','agenda']]){
-  test("Attesa per " + q,()=>{
-    const {status,timers,spoken,cancelled,waitingForAnswer}=waitingHarness()
+  test("Attesa per " + q,async()=>{
+    const {status,timers,spoken,cancelled,locali,richieste,waitingForAnswer}=waitingHarness()
     const c=new AbortController()
     const done=waitingForAnswer(q,true,c.signal)
     assert.equal(spoken.length,0)
     timers.get(1300)()
+    await flushAll()
     assert.ok(status.textContent.includes(token))
     assert.deepEqual(spoken,[status.textContent])
+    // Detta dalla voce del server, non da quella del dispositivo.
+    assert.deepEqual(richieste.map(r=>r.type),['text/plain'])
+    assert.equal(locali.length,0)
     timers.get(8500)()
     assert.ok(status.textContent.includes('interromperla'))
     assert.equal(spoken.length,1)
@@ -116,6 +137,45 @@ for(const [q,token] of [['Consulta la pratica','pratica'],['Leggi il verbale','a
     assert.equal(cancelled.length,1)
   })
 }
+
+test('Con la voce del server non si usa nessuna voce del dispositivo, né maschile né femminile',async()=>{
+  const {timers,spoken,locali,richieste,waitingForAnswer}=waitingHarness()
+  const c=new AbortController()
+  waitingForAnswer('Agenda',true,c.signal)
+  timers.get(1300)()
+  await flushAll()
+  assert.equal(spoken.length,1)
+  assert.equal(richieste.length,1)
+  assert.deepEqual(locali,[])
+  c.abort()
+})
+
+for(const [caso,opzioni] of [['server non configurato',{serverAudio:false}],['server che non risponde',{serverGuasto:true}]]){
+  test('Ripiego sul dispositivo ('+caso+'): si sceglie la voce femminile',async()=>{
+    const {timers,spoken,locali,waitingForAnswer}=waitingHarness(opzioni)
+    const c=new AbortController()
+    waitingForAnswer('Agenda',true,c.signal)
+    timers.get(1300)()
+    await flushAll()
+    assert.equal(spoken.length,1)
+    assert.equal(locali.length,1)
+    assert.match(locali[0].name,/Elsa/)
+    c.abort()
+  })
+}
+
+test('Ripiego senza voci femminili note: si evita la voce maschile riconoscibile',async()=>{
+  const voci=[{name:'Microsoft Cosimo - Italian (Italy)',localService:true,lang:'it-IT'},
+    {name:'Italiano Italia',localService:true,lang:'it-IT'}]
+  const {timers,locali,waitingForAnswer}=waitingHarness({serverAudio:false,voci})
+  const c=new AbortController()
+  waitingForAnswer('Agenda',true,c.signal)
+  timers.get(1300)()
+  await flushAll()
+  assert.equal(locali[0].name,'Italiano Italia')
+  c.abort()
+})
+
 test('Annullamento anticipato senza messaggio tardivo',()=>{
   const {timers,spoken,cancelled,waitingForAnswer}=waitingHarness()
   const c=new AbortController()
@@ -126,14 +186,18 @@ test('Annullamento anticipato senza messaggio tardivo',()=>{
 
 async function attesaVocale({eco=true,voce=true,verificato=true,ritardo=false,prima='Consulta la pratica'}={}) {
   const timers=new Map(), status={}, reply={}, port={close(){}}
-  const spoken=[], sent=[], heard=[], played=[], bodies=[]
+  const spoken=[], sent=[], heard=[], played=[], bodies=[], tts=[], locali=[]
   const state={aborts:0, releases:0, captures:0, cancels:0}
   let finish, grant, announcement
   const turn=new AbortController()
   const stream={getTracks:()=>[{getSettings:()=>({echoCancellation:eco}),stop:()=>state.releases++}]}
+  // La frase d'attesa arriva dalla voce del server (Piper paola): `announcement` è quella in riproduzione,
+  // `cancels` conta le riproduzioni fermate. Le voci del dispositivo ci sono ma non vanno usate.
+  const ctx={state:'running',sampleRate:16000,audioWorklet:{},createMediaStreamSource:()=>({connect(){},disconnect(){}}),
+    decodeAudioData:async data=>data,
+    createBufferSource:()=>({connect(){},start(){announcement=this.buffer},stop(){announcement=null;state.cancels++}})}
   const env={
-    window:{speechSynthesis:{getVoices:()=>[{localService:true,lang:'it-IT'}],
-      speak:s=>{announcement=s},cancel:()=>{announcement=null;state.cancels++}}},
+    window:{speechSynthesis:{getVoices:()=>VOCI_WINDOWS,speak:s=>locali.push(s),cancel(){}}},
     SpeechSynthesisUtterance:class{constructor(text){this.text=text}},
     setTimeout:(f,n)=>{timers.set(n,f);return n},clearTimeout:n=>timers.delete(n),AbortController,
     android:true,serverAudio:true,portal:null,account:{user:{username:'test'}},conversation:'prima',
@@ -143,10 +207,14 @@ async function attesaVocale({eco=true,voce=true,verificato=true,ritardo=false,pr
       state.captures++
       return ritardo?new Promise(resolve=>{grant=()=>resolve(stream)}):stream
     }}},
-    audioContext:()=>({sampleRate:16000,audioWorklet:{},createMediaStreamSource:()=>({connect(){},disconnect(){}})}),
+    audioContext:()=>ctx,
     AudioWorkletNode:class {constructor(){this.port=port}connect(){}disconnect(){}},
     begin:()=>turn.signal,proposed:()=>'',suggerimento:()=>'',stop:()=>turn.abort(),
-    wav:frames=>frames.map(x=>x[0]),audioRequest:async data=>{
+    wav:frames=>frames.map(x=>x[0]),audioRequest:async(data,type,signal)=>{
+      if(type==='text/plain'){
+        tts.push({data,signal})
+        return {arrayBuffer:async()=>data}
+      }
       sent.push(data)
       return {json:async()=>({text:'No, intendevo l’udienza'})}
     },
@@ -167,18 +235,21 @@ async function attesaVocale({eco=true,voce=true,verificato=true,ritardo=false,pr
   const pending=api.ask(prima,voce)
   const flush=()=>new Promise(resolve=>setImmediate(resolve))
   await flush()
-  return {status,reply,spoken,sent,heard,played,state,turn,timers,pending,flush,context:api.context,bodies,
+  return {status,reply,spoken,sent,heard,played,state,turn,timers,pending,flush,context:api.context,bodies,tts,locali,
+    announcement:()=>announcement,
     follow:()=>api.ask(heard[0],false),
     wait:()=>timers.get(1300)?.(),finish:()=>finish(),grant:()=>grant?.(),
-    startSound:()=>{if(announcement) spoken.push(announcement.text)},
+    startSound:async()=>{await flush();if(announcement) spoken.push(announcement)},
     feed(n,level=0){for(let i=0;i<n;i++)port.onmessage?.({data:[level]})}}
 }
 
 test('Android simulato, rettifica mentre Lex annuncia la verifica',async()=>{
   const t=await attesaVocale()
   t.wait()
-  t.startSound()
+  await t.startSound()
   assert.equal(t.spoken.length,1)
+  assert.deepEqual(t.tts.map(r=>r.data),t.spoken)
+  assert.deepEqual(t.locali,[])
   t.feed(2,.05);t.feed(8,.06)
   t.finish()
   await t.pending
@@ -244,7 +315,7 @@ for(const rg of ['73/2096','74/2096']) {
     assert.equal(t.spoken.length,0)
     t.feed(8,.05);t.feed(25)
     await t.flush()
-    t.startSound()
+    await t.startSound()
     assert.equal(t.spoken.length,0)
     t.finish()
     await t.pending
@@ -285,10 +356,30 @@ test('Chiusura durante l’attesa, anche con permesso microfono in ritardo',asyn
     await t.pending
     await t.flush()
     assert.equal(t.state.releases,1)
-    assert.equal(t.state.cancels,1)
+    // La frase d'attesa del server, chiesta ma non ancora partita, resta muta e la richiesta è annullata.
+    assert.ok(!t.announcement())
+    assert.equal(t.tts.length,1)
+    assert.ok(t.tts[0].signal.aborted)
+    assert.deepEqual(t.locali,[])
     assert.equal(t.sent.length+t.played.length,0)
     assert.equal(t.context(),'prima')
   }
+})
+
+test('Chiusura mentre suona la frase d’attesa del server: la voce si ferma subito',async()=>{
+  const t=await attesaVocale()
+  t.wait()
+  await t.startSound()
+  assert.equal(t.spoken.length,1)
+  t.turn.abort()
+  t.finish()
+  await t.pending
+  await t.flush()
+  assert.ok(!t.announcement())
+  assert.equal(t.state.cancels,1)
+  assert.equal(t.state.releases,1)
+  assert.equal(t.played.length,0)
+  assert.deepEqual(t.locali,[])
 })
 
 for(const pause of [20,25,33]) {
@@ -373,3 +464,49 @@ test('La pronuncia nel browser usa il dizionario dichiarato sul server, senza el
   const senza = runInNewContext(code.slice(code.indexOf('function voceGiuridica'),code.indexOf('function speechChunk'))+'\n;({voceGiuridica})',{})
   assert.equal(senza.voceGiuridica('  art. 1  c.c. '),'art. 1 c.c.')
 })
+
+// Risposta e saluto: con la voce del server si usa sempre quella, anche con Cosimo ed Elsa sul dispositivo;
+// se il server non risponde, la risposta prosegue con la voce femminile del dispositivo.
+async function letturaRisposta({serverGuasto=false,serverAudio=true}={}){
+  const richieste=[], suonate=[], locali=[], fermate=[], finite=[], status={}
+  const ctx={state:'running',decodeAudioData:async data=>data,createBufferSource:()=>({
+    connect(){},start(){suonate.push(this.buffer)},stop(){}})}
+  const sorgente=code.slice(code.indexOf('function speechChunk'),code.indexOf('const checkVoice ='))+
+    code.slice(code.indexOf('function voceDispositivo'),code.indexOf('async function waitingVoice'))+
+    code.slice(code.indexOf('function leggiRisposta'),code.indexOf('async function saluta'))+
+    '\n;({leggiRisposta})'
+  const {leggiRisposta}=runInNewContext(sorgente,{serverAudio,audioContext:()=>ctx,status,timer:null,
+    reply:{textContent:'Domani alle 9 c’è l’udienza.'},parlato:()=>'Domani alle 9 c’è l’udienza.',voceGiuridica:x=>x,
+    setTimeout:(f,n)=>{if(n===250) f();return n},clearTimeout(){},stop:m=>fermate.push(m),
+    audioRequest:async(body,type)=>{
+      richieste.push(type)
+      if(serverGuasto) throw Error('Servizio vocale temporaneamente non disponibile. Riprova.')
+      return {arrayBuffer:async()=>body}
+    },
+    window:{speechSynthesis:{getVoices:()=>VOCI_WINDOWS,speak:s=>{locali.push(s);s.onend()},cancel(){}}},
+    SpeechSynthesisUtterance:class{constructor(t){this.text=t}}})
+  const signal=new AbortController().signal
+  await leggiRisposta(signal,()=>finite.push(1))
+  await flushAll()
+  return {richieste,suonate,locali,fermate,finite}
+}
+
+test('Risposta con la voce del server anche se il dispositivo ha voci italiane maschili e femminili',async()=>{
+  const r=await letturaRisposta()
+  assert.deepEqual(r.richieste,['text/plain'])
+  assert.deepEqual(r.suonate,['Domani alle 9 c’è l’udienza.'])
+  assert.deepEqual(r.locali,[])
+  assert.deepEqual(r.fermate,[])
+})
+
+for(const [caso,opzioni] of [['server che non risponde',{serverGuasto:true}],['server non configurato',{serverAudio:false}]]){
+  test('Risposta di ripiego ('+caso+') con la voce femminile del dispositivo',async()=>{
+    const r=await letturaRisposta(opzioni)
+    assert.equal(r.suonate.length,0)
+    assert.equal(r.locali.length,1)
+    assert.match(r.locali[0].voice.name,/Elsa/)
+    assert.equal(r.locali[0].text,'Domani alle 9 c’è l’udienza.')
+    assert.deepEqual(r.finite,[1])
+    assert.deepEqual(r.fermate,[])
+  })
+}

@@ -356,7 +356,9 @@ function conAttacco(ctx, audio, secondi = 0.45) {
   return buffer
 }
 
-async function readOnServer(signal, remaining = voceGiuridica(reply.textContent), done, onPlaying = ()=>{}, prepared=null, avvio=true) {
+// `riserva(testo)` è la voce del dispositivo, usata solo se il server non risponde: legge il testo non ancora
+// detto e restituisce false quando sul dispositivo non c'è una voce italiana.
+async function readOnServer(signal, remaining = voceGiuridica(reply.textContent), done, onPlaying = ()=>{}, prepared=null, avvio=true, riserva=null) {
   if (!serverAudio) return stop('Voce italiana locale non disponibile. Leggi la risposta.')
   try {
     const ctx = audioContext()
@@ -377,7 +379,7 @@ async function readOnServer(signal, remaining = voceGiuridica(reply.textContent)
       signal.removeEventListener('abort',cancel)
       onPlaying(false)
       if (signal.aborted) return
-      if (rest) void readOnServer(signal,rest,done,onPlaying,next,false)
+      if (rest) void readOnServer(signal,rest,done,onPlaying,next,false,riserva)
       else void done()
     }
     status.textContent = 'Lex sta parlando…'
@@ -388,7 +390,7 @@ async function readOnServer(signal, remaining = voceGiuridica(reply.textContent)
       next = prepareSpeech(ctx,rest,signal,false).catch(()=>null)
     }
   } catch {
-    if (!signal.aborted) stop('Lettura vocale non disponibile. Puoi leggere la risposta.')
+    if (!signal.aborted && !riserva?.(remaining)) stop('Lettura vocale non disponibile. Puoi leggere la risposta.')
   }
 }
 
@@ -400,7 +402,8 @@ replay.hidden = !serverAudio
 replay.onclick = ()=>{
   if (active || !reply.textContent) return
   const signal = begin('Preparo la lettura…')
-  void readOnServer(signal,voceGiuridica(parlato()),()=>stop('Lettura completata.'))
+  const fine = ()=>stop('Lettura completata.')
+  void readOnServer(signal,voceGiuridica(parlato()),fine,undefined,null,true,testo=>leggiInLocale(signal,testo,fine))
 }
 
 // Diagnostica esplicita, senza aprire il microfono o modificare la conversazione.
@@ -509,29 +512,45 @@ function waitingForAnswer(raw, spoken, signal, onWait) {
   return cancel
 }
 
+// Voce italiana del dispositivo, solo di riserva: prima le voci femminili note (Windows: Elsa, Isabella;
+// Apple: Alice, Federica, Paola), poi una voce non riconosciuta come maschile (Cosimo, Diego, Luca…), infine
+// qualunque voce italiana locale.
+function voceDispositivo(synth) {
+  const italiane = (synth?.getVoices() || []).filter(v=>v.localService && /^it(-|$)/i.test(v.lang))
+  return italiane.find(v=>/\b(?:elsa|isabella|paola|alice|federica|emma|female|donna)\b/i.test(v.name))
+    || italiane.find(v=>!/\b(?:cosimo|diego|luca|giuseppe|benigno|gianni|calimero|lorenzo|male|uomo)\b/i.test(v.name))
+    || italiane[0]
+}
+
+// Frase d'attesa con la stessa voce della risposta: quella del server; il dispositivo solo se il server non risponde.
 async function waitingVoice(message,signal) {
-  const synth = window.speechSynthesis
-  const local = synth?.getVoices().find(v=>v.localService && /^it(-|$)/i.test(v.lang))
-  if (local) {
-    const speech = new SpeechSynthesisUtterance(message)
-    speech.rate = 0.94 // un poco più lento del normale, come la voce del server (scelta dell'avvocato, 19/12/2026)
-    speech.voice = local
-    speech.lang = local.lang
-    const cancel = ()=>synth.cancel()
-    speech.onend = speech.onerror = ()=>signal.removeEventListener('abort',cancel)
-    signal.addEventListener('abort',cancel,{once:true})
-    synth.speak(speech)
-  } else if (serverAudio) {
-    const ctx = audioContext()
-    const response = await audioRequest(message,'text/plain',signal)
-    const audio = await ctx.decodeAudioData(await response.arrayBuffer())
-    if (signal.aborted || ctx.state !== 'running') return
-    const player = ctx.createBufferSource()
-    player.buffer = audio
-    player.connect(ctx.destination)
-    signal.addEventListener('abort',()=>player.stop(),{once:true})
-    player.start()
+  if (serverAudio) {
+    try {
+      const ctx = audioContext()
+      const response = await audioRequest(message,'text/plain',signal)
+      const audio = await ctx.decodeAudioData(await response.arrayBuffer())
+      if (signal.aborted || ctx.state !== 'running') return
+      const player = ctx.createBufferSource()
+      player.buffer = audio
+      player.connect(ctx.destination)
+      signal.addEventListener('abort',()=>player.stop(),{once:true})
+      player.start()
+      return
+    } catch {
+      if (signal.aborted) return
+    }
   }
+  const synth = window.speechSynthesis
+  const local = voceDispositivo(synth)
+  if (!local) return
+  const speech = new SpeechSynthesisUtterance(message)
+  speech.rate = 0.94 // un poco più lento del normale, come la voce del server (scelta dell'avvocato, 19/12/2026)
+  speech.voice = local
+  speech.lang = local.lang
+  const cancel = ()=>synth.cancel()
+  speech.onend = speech.onerror = ()=>signal.removeEventListener('abort',cancel)
+  signal.addEventListener('abort',cancel,{once:true})
+  synth.speak(speech)
 }
 
 // Testo da dire a voce: la versione parlata del server (date «oggi», frasi da telefonata), altrimenti quello scritto.
@@ -582,7 +601,8 @@ function speakWithInterrupt(signal, onInterrupt) {
     // dopo che si è aperto (al più 800 ms), così il cambio non copre l'inizio della risposta.
     speak:async ()=>{
       await Promise.race([micAperto.catch(()=>{}), new Promise(resolve=>setTimeout(resolve,800))])
-      return readOnServer(playback.signal,voceGiuridica(parlato()),done,value=>{playing=value})
+      return readOnServer(playback.signal,voceGiuridica(parlato()),done,value=>{playing=value},null,true,
+        testo=>leggiInLocale(playback.signal,testo,done))
     },
   }
 }
@@ -676,21 +696,29 @@ async function ask(raw,spoken,confirmed=false) {
   }
   if (!spoken) return stop()
   const finish = ()=>played(!confirmed, pauseVoice)
-  const read = ()=>readOnServer(signal,voceGiuridica(parlato()),finish)
   if (turn && !pauseVoice) return turn.speak()
   turn?.release()
-  return leggiRisposta(signal,finish,read)
+  return leggiRisposta(signal,finish)
 }
 
-// Dice la risposta corrente con la voce del server o, se c'è, con la voce italiana del dispositivo.
-function leggiRisposta(signal, finish, read = ()=>readOnServer(signal,voceGiuridica(parlato()),finish)) {
-  if (serverAudio && (android || parlato().length > 240)) return read()
+// Dice la risposta corrente con la voce del server (Piper paola, scelta dall'avvocato il 19/12/2026) quando c'è,
+// anche se il dispositivo ha voci italiane proprie: su Windows la prima è maschile. La voce del dispositivo
+// resta solo di riserva, quando il server non è configurato o non risponde.
+function leggiRisposta(signal, finish) {
+  const testo = voceGiuridica(parlato())
+  const riserva = resto=>leggiInLocale(signal,resto,finish)
+  if (serverAudio) return readOnServer(signal,testo,finish,undefined,null,true,riserva)
+  if (!riserva(testo)) return readOnServer(signal,testo,finish)
+}
+
+// Lettura con la voce italiana del dispositivo (femminile se c'è). Restituisce false se non ce n'è nessuna.
+function leggiInLocale(signal, testo, finish) {
   const synth = window.speechSynthesis
-  const local = synth?.getVoices().find(v=>v.localService && /^it(-|$)/i.test(v.lang))
-  if (!local) return read()
+  const local = voceDispositivo(synth)
+  if (!local) return false
   clearTimeout(timer)
-  timer = setTimeout(()=>stop('Lettura interrotta. Riprova.'),Math.max(90000,parlato().length*200))
-  const speech = new SpeechSynthesisUtterance(voceGiuridica(parlato()))
+  timer = setTimeout(()=>stop('Lettura interrotta. Riprova.'),Math.max(90000,testo.length*200))
+  const speech = new SpeechSynthesisUtterance(testo)
   speech.rate = 0.94 // un poco più lento del normale, come la voce del server (scelta dell'avvocato, 19/12/2026)
   speech.voice = local
   speech.lang = local.lang
@@ -700,12 +728,13 @@ function leggiRisposta(signal, finish, read = ()=>readOnServer(signal,voceGiurid
     signal.removeEventListener('abort',cancel)
     if (!signal.aborted) finish()
   }
-  speech.onerror = ()=>{ if (!signal.aborted) read() }
+  speech.onerror = ()=>{ if (!signal.aborted) stop('Lettura vocale non disponibile. Puoi leggere la risposta.') }
   status.textContent = 'Lex sta parlando…'
   // Dopo l'annullamento della frase d'attesa la sintesi del telefono scarta l'inizio di una nuova lettura
   // avviata subito: si lascia una breve pausa, come chi prende fiato prima di rispondere.
   synth.cancel()
   setTimeout(()=>{ if (!signal.aborted) synth.speak(speech) },250)
+  return true
 }
 
 // Apertura della chiamata: la segretaria saluta secondo l'ora («Buongiorno, Avvocato. Come posso esserle

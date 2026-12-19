@@ -5,8 +5,10 @@ import { csrfHeader } from '../../api/csrf'
  *
  * Voce → testo con il riconoscimento del browser (Web Speech API, it-IT),
  * testo → Lex con il vero endpoint della chat (`/api/assistente/chat`, risposta
- * progressiva SSE) inviando tutta la cronologia del colloquio, testo → voce con
- * la sintesi del browser letta frase per frase mentre la risposta arriva.
+ * progressiva SSE) inviando tutta la cronologia del colloquio, testo → voce frase per
+ * frase mentre la risposta arriva, con la voce del server (`/api/dashboard/lex-audio`, Piper paola scelta
+ * dall'avvocato il 19/12/2026) come nella chiamata di lex-colloquio.js. La sintesi del browser resta solo di
+ * riserva, quando il server non risponde, e fra le voci italiane preferisce una voce femminile.
  * Alla fine di ogni risposta il microfono si riapre da solo: è un dialogo a turni,
  * non una domanda singola. Toccando «Interrompi» Lex smette di parlare e ascolta.
  */
@@ -30,6 +32,7 @@ type Riconoscimento = {
 }
 
 const URL_CHAT = '/api/assistente/chat'
+const URL_VOCE = '/api/dashboard/lex-audio'
 const STORICO_MAX = 12
 /** Oltre questa lunghezza Lex legge l'inizio e lascia il resto scritto, come farebbe una persona. */
 const PAROLATO_MAX = 650
@@ -90,6 +93,42 @@ export function frasiComplete(buffer: string): [string[], string] {
   return [frasi.filter(Boolean), buffer.slice(ultimo)]
 }
 
+/**
+ * Voce italiana del dispositivo, solo di riserva: prima le voci femminili note (Windows: Elsa, Isabella;
+ * Apple: Alice, Federica, Paola; Chrome: Google italiano), poi una voce non riconosciuta come maschile
+ * (su Windows la prima voce italiana è Cosimo), infine qualunque voce italiana.
+ */
+export function voceDiRiserva(voci: readonly SpeechSynthesisVoice[]): SpeechSynthesisVoice | undefined {
+  const italiane = voci.filter(v => v.lang?.toLowerCase().replace('_', '-').startsWith('it'))
+  return italiane.find(v => /\b(?:elsa|isabella|paola|alice|federica|emma|google|female|donna)\b/i.test(v.name))
+    || italiane.find(v => !/\b(?:cosimo|diego|luca|giuseppe|benigno|gianni|calimero|lorenzo|male|uomo)\b/i.test(v.name))
+    || italiane[0]
+}
+
+let contestoAudio: AudioContext | null = null
+
+/** Apre l'uscita audio dentro il tocco dell'utente (richiesto da iOS e Android) per la voce del server. */
+export function sbloccaAudio(): AudioContext | null {
+  if (typeof window === 'undefined' || typeof window.AudioContext !== 'function') return null
+  try {
+    if (!contestoAudio || contestoAudio.state === 'closed') contestoAudio = new window.AudioContext()
+    if (contestoAudio.state === 'suspended') void contestoAudio.resume().catch(() => undefined)
+  } catch { contestoAudio = null }
+  return contestoAudio
+}
+
+/** Audio di una frase con la voce del server; null se il server non risponde (si userà la riserva). */
+async function audioDelServer(testo: string, ctx: AudioContext): Promise<AudioBuffer | null> {
+  try {
+    const res = await fetch(URL_VOCE, {
+      method: 'POST', credentials: 'same-origin', cache: 'no-store', redirect: 'error',
+      headers: { 'Content-Type': 'text/plain', ...csrfHeader() }, body: testo,
+    })
+    if (!res.ok) return null
+    return await ctx.decodeAudioData(await res.arrayBuffer())
+  } catch { return null }
+}
+
 /** Saluto della segretaria secondo l'ora di Roma, con le stesse fasce del server (05:00, 13:00, 18:00). */
 export function salutoDellOra(adesso: Date = new Date()): string {
   const ora = Number(new Intl.DateTimeFormat('it-IT', { timeZone: 'Europe/Rome', hour: 'numeric', hourCycle: 'h23' }).format(adesso))
@@ -109,18 +148,18 @@ export function creaColloquio(eventi: Eventi, contesto: { pagina: string; fascic
   let codaVoce = 0
   let rispostaFinita = true
   let voce: SpeechSynthesisVoice | undefined
+  // Voce del server finché risponde; al primo rifiuto (servizio spento, permessi) si passa alla riserva.
+  let voceServer = true
+  let catena: Promise<void> = Promise.resolve()
+  let generazione = 0
+  let sorgente: AudioBufferSourceNode | null = null
   let caratteriLetti = 0
   let rimandoDetto = false
   let solaScrittura = false
   let attesaTimer: ReturnType<typeof setTimeout> | undefined
 
   function scegliVoce() {
-    const voci = sintesi?.getVoices() || []
-    const italiane = voci.filter(v => v.lang?.toLowerCase().replace('_', '-').startsWith('it'))
-    // Le voci «naturali»/online suonano meno meccaniche delle voci di sistema compatte.
-    voce = italiane.find(v => /natural|neural|enhanced|premium|online/i.test(v.name))
-      || italiane.find(v => /google|alice|federica|elsa|isabella|paola/i.test(v.name))
-      || italiane[0]
+    voce = voceDiRiserva(sintesi?.getVoices() || [])
   }
   scegliVoce()
   sintesi?.addEventListener?.('voiceschanged', scegliVoce)
@@ -187,11 +226,6 @@ export function creaColloquio(eventi: Eventi, contesto: { pagina: string; fascic
       caratteriLetti += testo.length
     }
     if (attesaTimer) { clearTimeout(attesaTimer); attesaTimer = undefined }
-    const u = new SpeechSynthesisUtterance(testo)
-    u.lang = 'it-IT'
-    if (voce) u.voice = voce
-    u.rate = 0.94 // un poco più lento del normale: scelta dell'avvocato all'ascolto (19/12/2026)
-    u.pitch = 1
     codaVoce++
     eventi.fase('parla')
     eventi.stato('Lex sta parlando. Tocca «Interrompi» per parlare tu.')
@@ -199,9 +233,47 @@ export function creaColloquio(eventi: Eventi, contesto: { pagina: string; fascic
       codaVoce = Math.max(0, codaVoce - 1)
       if (codaVoce === 0 && rispostaFinita && attivo) ascolta()
     }
+    const ctx = voceServer ? contestoAudio : null
+    if (!ctx) { diInLocale(testo, fine); return }
+    // La richiesta parte subito, la riproduzione segue l'ordine delle frasi.
+    const gen = generazione
+    const audio = audioDelServer(testo, ctx)
+    catena = catena.then(async () => {
+      const buffer = await audio
+      if (gen !== generazione) return
+      if (!buffer) { voceServer = false; await new Promise<void>(fatto => diInLocale(testo, () => { fatto(); fine() })); return }
+      if (ctx.state === 'suspended') await ctx.resume().catch(() => undefined)
+      await new Promise<void>(fatto => {
+        const s = ctx.createBufferSource()
+        s.buffer = buffer
+        s.connect(ctx.destination)
+        sorgente = s
+        s.onended = () => { if (sorgente === s) sorgente = null; fatto(); if (gen === generazione) fine() }
+        s.start()
+      })
+    })
+  }
+
+  function diInLocale(testo: string, fine: () => void) {
+    if (!sintesi) { fine(); return }
+    const u = new SpeechSynthesisUtterance(testo)
+    u.lang = 'it-IT'
+    if (voce) u.voice = voce
+    u.rate = 0.94 // un poco più lento del normale: scelta dell'avvocato all'ascolto (19/12/2026)
+    u.pitch = 1
     u.onend = fine
     u.onerror = fine
     sintesi.speak(u)
+  }
+
+  /** Ferma la voce in corso e quelle in coda, del server e del dispositivo. */
+  function taci() {
+    generazione++
+    catena = Promise.resolve()
+    const s = sorgente
+    sorgente = null
+    try { s?.stop() } catch { /* già ferma */ }
+    sintesi?.cancel()
   }
 
   async function chiedi(domanda: string) {
@@ -209,9 +281,8 @@ export function creaColloquio(eventi: Eventi, contesto: { pagina: string; fascic
       aggiornaTurni([...turni, { role: 'user', content: domanda }, { role: 'assistant', content: 'Va bene, a dopo.' }])
       rispostaFinita = false
       parla('Va bene, a dopo.', true)
-      const u = sintesi
-      const chiudi = () => { if (!sintesi?.speaking) ferma(); else setTimeout(chiudi, 200) }
-      if (u) setTimeout(chiudi, 400); else ferma()
+      const chiudi = () => { if (codaVoce === 0 && !sintesi?.speaking) ferma(); else setTimeout(chiudi, 200) }
+      setTimeout(chiudi, 400)
       return
     }
     caratteriLetti = 0
@@ -301,7 +372,7 @@ export function creaColloquio(eventi: Eventi, contesto: { pagina: string; fascic
   function interrompi() {
     richiesta?.abort()
     richiesta = null
-    sintesi?.cancel()
+    taci()
     codaVoce = 0
     rispostaFinita = true
     if (attivo) ascolta()
@@ -313,7 +384,8 @@ export function creaColloquio(eventi: Eventi, contesto: { pagina: string; fascic
       return false
     }
     attivo = true
-    // Sblocca la sintesi vocale nel gesto dell'utente (necessario su iOS/Android).
+    // Sblocca l'uscita audio e la sintesi vocale nel gesto dell'utente (necessario su iOS/Android).
+    sbloccaAudio()
     try { sintesi.cancel(); sintesi.speak(new SpeechSynthesisUtterance('')) } catch { /* nessuna sintesi */ }
     rispostaFinita = true
     const saluto = turni.length ? 'Eccomi, continuiamo.' : salutoDellOra()
@@ -330,7 +402,7 @@ export function creaColloquio(eventi: Eventi, contesto: { pagina: string; fascic
     const r = ric
     ric = null
     r?.abort()
-    sintesi?.cancel()
+    taci()
     codaVoce = 0
     eventi.parziale('')
     eventi.fase('spento')

@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { X } from 'lucide-react'
 import { LexColloquio } from './LexColloquio'
 import { LexChiamata } from './LexChiamata'
+import { sbloccaAudio } from './colloquioVocale'
 
 const schermoTelefono = () => window.matchMedia('(max-width: 920px), (pointer: coarse)').matches
 
@@ -19,7 +20,8 @@ export function apriColloquioLex() {
     window.iusentraApriChiamataLex()
     return
   }
-  // Sblocca la sintesi vocale dentro il tocco dell'utente (richiesto da iOS e Android).
+  // Sblocca l'uscita audio (voce del server) e la sintesi di riserva dentro il tocco dell'utente (iOS e Android).
+  sbloccaAudio()
   try { window.speechSynthesis?.speak(new SpeechSynthesisUtterance('')) } catch { /* nessuna sintesi */ }
   window.dispatchEvent(new CustomEvent(EVENTO_APRI_COLLOQUIO))
 }

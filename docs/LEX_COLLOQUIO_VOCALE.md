@@ -105,8 +105,81 @@ lettura a fine frase (poi a punto e virgola, due punti, virgola; allo spazio sol
 ### Chiarezza della voce (18/12/2026)
 
 Misurata con il riascolto automatico locale sui 28 audio di prova
-(`~/iusentra-controlli/misure/voce-20261218/CALIBRAZIONE.md`). Tre interventi: i numeri lunghi arrivano alla voce
+(`~/iusentra-controlli/misure/voce-20261218/CALIBRAZIONE.md`). Interventi: i numeri lunghi arrivano alla voce
 a gruppi staccati (`scandisci`: «seicento trentatré», perché la parola unica ha un solo accento e si confonde); la
-«r» che apre una frase viene data a Piper come vibrante piena (`_clear_initial_r` nel processo audio, spegnibile
-con `LEX_VOICE_STRONG_INITIAL_R=0`); velocità e variabilità della voce si regolano con `LEX_VOICE_LENGTH_SCALE`,
-`LEX_VOICE_NOISE_SCALE` e `LEX_VOICE_NOISE_W` (senza variabili valgono i valori del modello).
+vibrante piena sulla «r» che apre una frase è stata provata nelle misure ma **non è nel codice** del processo audio
+(verifica del 19/12/2026: `experiments/lex_voice/speech_engine.py` non la contiene); velocità e variabilità della voce
+si regolano con `LEX_VOICE_LENGTH_SCALE`, `LEX_VOICE_NOISE_SCALE` e `LEX_VOICE_NOISE_W` (senza variabili valgono i
+valori del modello).
+
+## Apertura unica della chiamata e audio del server sul PC (19/12/2026)
+
+- **Una sola apertura.** `apriChiamata()` in `web/static/js/lex-colloquio.js` (esposta come
+  `window.iusentraApriChiamataLex`) è l'unico modo di aprire la chiamata: la usano il pulsante del riepilogo, il
+  telefono della barra in alto (`apriColloquioLex` in `frontend/src/features/lex/LexColloquioSheet.tsx`) e, di
+  riflesso, la schermata da telefono (`lex-chiamata.js` osserva il dialogo). Apre il dialogo, chiede il saluto al
+  server (`apertura: true`), lo mostra e lo dice, poi passa all'ascolto. A chiamata in corso non ricomincia; a saluto
+  già detto riparte l'ascolto; se il saluto non arriva si ascolta comunque. Prima del 19/12 il telefono della barra
+  apriva il dialogo e avviava la voce senza salutare. Test: `tests/js/lex_colloquio_apertura.test.mjs`.
+- **Motore di riserva.** Quando il colloquio dello studio non è disponibile nella pagina, il motore del browser
+  (`colloquioVocale.ts`) saluta con `salutoDellOra()`: stesse fasce del server, ora di Roma, senza nome.
+- **Sul computer.** Se il browser non ha il riconoscimento italiano locale, `listen()` passa direttamente al
+  microfono elaborato dal processo audio di IUSENTRA (`capture`), senza messaggi di errore; il messaggio
+  «Riconoscimento italiano locale non disponibile» resta solo se l'audio del server è spento.
+- **Processo audio sul PC dello studio.** Stessa immagine di produzione (`experiments/lex_voice/Dockerfile`: Piper
+  `it_IT-paola-medium` e faster-whisper), container `iusentra-lex-voce` senza rete, in sola lettura, senza privilegi,
+  che parla con l'applicazione solo dal socket privato (volume `iusentra-lex-voce-socket`, montato in
+  `/run/iusentra-lex-voice-private/socket`). Variabili dell'applicazione: `IUSENTRA_LEX_GENERAL_SERVER_AUDIO=1` e,
+  solo sul PC dove il container gira come root, `IUSENTRA_LEX_VOICE_LOCAL_ROOT=1` (`private_socket_ready(...,
+  allow_root=True)`: stessi controlli su proprietario e permessi; in produzione la variabile non c'è e root resta
+  rifiutato). Script: `~/iusentra-controlli/rilascio-locale-20261219/crea-iusentra-lex-voce.sh`.
+- **Periodo con impegni già trascorsi.** «Quali udienze ho questa settimana?» a settimana quasi finita: se non ne
+  restano ma nel periodo ce n'erano, la risposta dice «Da oggi fino al … non risultano altre udienze» e nomina
+  quelle già trascorse (`already_held` in `web/services/lex_colloquio_studio.py`), invece di «Non trovo riscontri».
+  Test: `tests/test_lex_colloquio_orario_note.py`.
+
+## Correzioni dalla prova con audio vero (19/12/2026)
+
+Prova: Chromium di prova con microfono simulato da file (domande dette con Piper, voce diversa da quella di Lex),
+processo audio locale, fascicoli reali; trascrizioni e audio in
+`~/iusentra-controlli/misure/chiamata-20261219/prova-audio/`. Difetti trovati e corretti:
+
+- **Comandi storpiati dal riconoscimento** (`lex/voce_giuridica/comandi_detti.py`, applicato da `domanda_da_parlato`):
+  la prima parola della frase torna il comando detto quando dista una lettera da un solo comando dell'elenco
+  («Segnani» → «Segnami», «Fisami» → «Fissami», «Triassumilo» → «Riassumilo»); «annula», «a nulla», «annolla» →
+  «annulla»; «Leggi 1000 articolo» → «Leggimi l'articolo». Parole vere («segnali», «fissati», «termine») e
+  conferme non si toccano. Test: `tests/test_lex_voce_comandi_detti.py`.
+- **Annullare.** «Annulla» non è mai una domanda per Lex AI: chiude il chiarimento rimasto in sospeso o dice che
+  non c'è nulla in sospeso. Con una proposta in attesa, una frase che comincia con «no» o che dice «annulla» la
+  lascia cadere (`rifiuto_di_una_proposta` in `lex_segretaria_conferme.py`).
+- **Date senza anno** (`period` in `lex_colloquio_studio.py`): vale l'occorrenza più vicina a oggi.
+- **Quadro della pratica a voce** (`quadro_parlato` in `lex_voce_naturale.py`): niente nome dell'ultimo file,
+  istruzioni da schermo, stato tecnico del deposito, codice dell'oggetto e ripetizioni della stessa data. Il testo
+  scritto resta completo.
+- **Atti, scadenze, appuntamenti.** «…per il cliente di questa pratica» è il cliente del fascicolo; la scadenza
+  chiesta senza pratica mentre è aperta una pratica si propone per quella; il titolo dell'appuntamento non porta
+  l'articolo della data; i campi «Nessuno» non si dicono.
+- **Documenti.** Per una lettura semplice («leggimi il ricorso») si sceglie l'atto il cui nome comincia con il tipo
+  chiesto; la porzione letta si chiude a fine frase (`lex_lettura_atti.py`).
+- **Presentazione sul computer.** `lex-chiamata.js` applica la schermata della chiamata anche sul computer
+  (`is-scrivania`: scheda al centro). Chiusura a voce: `FINE_CHIAMATA` in `lex-colloquio.js`.
+- **Tempi misurati** (PC dello studio, processo audio con 8 processori): dalla fine della frase al testo riconosciuto
+  2,1-3,5 s (0,7-1,1 s sono la pausa che chiude il turno); risposta del colloquio 0,0-1,2 s (atti e Lex AI fino a
+  9 s, con la frase d'attesa); inizio della voce 0,6-2 s.
+- **Limiti.** Il riconoscitore locale (faster-whisper `small`) sbaglia ancora parole dentro il testo dettato (una
+  nota, un nome): per questo ogni scrittura viene riletta prima della conferma. Il modello `medium` non ha dato
+  risultati migliori sulle stesse frasi ed è tre volte più lento.
+
+## Ritmo della voce scelto dall'avvocato (19/12/2026)
+
+L'avvocato ha ascoltato tre campioni (`length_scale` 1,10, 1,20 e 1,30, pausa fra le frasi 450 ms) e ha scelto il
+primo. Valori predefiniti nel codice del processo audio (`experiments/lex_voice/speech_engine.py`): `LENGTH_SCALE =
+1.10` e `SENTENCE_PAUSE_MS = 450`; `LEX_VOICE_LENGTH_SCALE` e `LEX_VOICE_SENTENCE_PAUSE_MS` li cambiano senza
+ricostruire l'immagine. Nel browser la voce del dispositivo usa `rate = 0.94` (`lex-colloquio.js`,
+`colloquioVocale.ts`). Variabilità della voce (`noise_scale`, `noise_w`): restano i valori del modello, perché il
+riascolto automatico non ha misurato differenze (parole ritrovate su 100, sei risposte vere della chiamata: 89,8 alla
+velocità di prima, 89,3 a 1,10, 89,5 con la dizione più ferma; misure e audio in
+`~/iusentra-controlli/misure/chiamata-20261219/voce-lenta/`). Le pause sulle virgole sono quelle della voce,
+allungate del dieci per cento dalla velocità: non si spezza la frase alle virgole per non alterare l'intonazione.
+L'articolo chiesto in sigla si annuncia «articolo 2043 c.c.», che la voce legge «articolo duemilaquarantatré del
+codice civile».

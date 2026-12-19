@@ -151,6 +151,9 @@ correct.onclick = ()=>{
   input.focus()
 }
 
+// Parole che chiudono la chiamata: «termina», «chiudi la chiamata», «riaggancia», anche con «grazie» o «Lex».
+const FINE_CHIAMATA = /^(?:ok[, ]+|va bene[, ]+|grazie[, ]+)?(?:stop|basta(?: cos[iì])?|termina|chiudi|riaggancia|fine)(?: pure)?(?: (?:la |il )?(?:chiamata|telefonata|colloquio))?(?:[, ]+(?:grazie|lex))*[.!?]?$/i
+
 function played(microphoneTurn, pauseVoice, resume = listen) {
   if (microphoneTurn) completed++
   progress.textContent = 'Risposte vocali riprodotte dopo una domanda al microfono: '+completed+
@@ -162,7 +165,7 @@ function played(microphoneTurn, pauseVoice, resume = listen) {
 function recognized(q,signal) {
   if (signal.aborted) return
   if (!q) return stop('Non ho capito. Avvia la voce e ripeti la domanda.')
-  if (/^(stop|basta|termina|chiudi)[.!?]?$/i.test(q)) return close()
+  if (FINE_CHIAMATA.test(q.trim())) return close()
   editing = null
   if (!portal) {
     lastVoice = {raw:q, context:conversation, interrupted:interruptedQuestion}
@@ -511,6 +514,7 @@ async function waitingVoice(message,signal) {
   const local = synth?.getVoices().find(v=>v.localService && /^it(-|$)/i.test(v.lang))
   if (local) {
     const speech = new SpeechSynthesisUtterance(message)
+    speech.rate = 0.94 // un poco più lento del normale, come la voce del server (scelta dell'avvocato, 19/12/2026)
     speech.voice = local
     speech.lang = local.lang
     const cancel = ()=>synth.cancel()
@@ -687,6 +691,7 @@ function leggiRisposta(signal, finish, read = ()=>readOnServer(signal,voceGiurid
   clearTimeout(timer)
   timer = setTimeout(()=>stop('Lettura interrotta. Riprova.'),Math.max(90000,parlato().length*200))
   const speech = new SpeechSynthesisUtterance(voceGiuridica(parlato()))
+  speech.rate = 0.94 // un poco più lento del normale, come la voce del server (scelta dell'avvocato, 19/12/2026)
   speech.voice = local
   speech.lang = local.lang
   const cancel = ()=>synth.cancel()
@@ -749,7 +754,7 @@ async function listen() {
       if (signal.aborted) return
       const q = e.results[0]?.[0]?.transcript.trim()
       if (!q) return
-      if (/^(stop|basta|termina|chiudi)[.!?]?$/i.test(q)) return close()
+      if (FINE_CHIAMATA.test(q.trim())) return close()
       recognized(q,signal)
     }
     engine.onerror = e=>{

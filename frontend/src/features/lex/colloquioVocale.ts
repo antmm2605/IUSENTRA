@@ -190,7 +190,7 @@ export function creaColloquio(eventi: Eventi, contesto: { pagina: string; fascic
     const u = new SpeechSynthesisUtterance(testo)
     u.lang = 'it-IT'
     if (voce) u.voice = voce
-    u.rate = 1.08
+    u.rate = 0.94 // un poco più lento del normale: scelta dell'avvocato all'ascolto (19/12/2026)
     u.pitch = 1
     codaVoce++
     eventi.fase('parla')

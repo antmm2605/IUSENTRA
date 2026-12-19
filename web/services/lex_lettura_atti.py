@@ -902,6 +902,17 @@ def leggi_atto(question, q, state, opened):
                 and not str(getattr(d, "nome", "")).lower().endswith((".eml", ".msg"))]
         if atti and not cerca_rinvio:
             docs = atti
+        if kind and not cerca_rinvio and len(docs) > 1 and not tema_domanda(q):
+            # Lettura semplice («leggimi il ricorso»): l'atto che si chiama «Ricorso…» viene prima di quello che ha solo la parola nel nome («Autocertificazione
+            # ricorso») e di quello riconosciuto dal testo (un'attestazione di conformità che elenca il ricorso).
+            def rango(d):
+                nome = norm(str(names.get(id(d)) or getattr(d, "nome", "")))
+                if re.match(rf"(?:{pattern})\b", nome, re.IGNORECASE):
+                    return 0
+                return 1 if re.search(pattern, nome, re.IGNORECASE) else 2
+
+            migliore = min(rango(d) for d in docs)
+            docs = [d for d in docs if rango(d) == migliore]
     if cerca_rinvio:
         return _cerca_rinvio(case, docs, names, letture)
     if not docs:
@@ -1241,12 +1252,21 @@ def leggi_atto(question, q, state, opened):
         after["pos"] = len(body)
         return "Ho letto tutto il testo disponibile dello stesso documento.", source, after
     end = min(start + 490, len(body))
+    sospesa = False
     if end < len(body):
-        cut = body.rfind(" ", start, end + 1)
+        # La porzione si chiude a fine frase (poi a punto e virgola o due punti); allo spazio solo in mancanza, e in
+        # quel caso la frase resta sospesa e lo si sente («…»), invece di attaccarla a «Mi dica continua».
+        pause = [body.rfind(segno, start + 240, end + 1) for segno in (". ", "; ", ": ")]
+        cut = max(pause)
         if cut > start:
-            end = cut
+            end = cut + 1
+        else:
+            cut = body.rfind(" ", start, end + 1)
+            if cut > start:
+                end = cut
+            sospesa = True
     after["pos"] = end
-    answer = ("Proseguo. " if start else intro) + body[start:end].strip()
+    answer = ("Proseguo. " if start else intro) + body[start:end].strip() + ("…" if sospesa else "")
     return answer + (" Mi dica continua per il seguito." if end < len(body) else " Fine del testo disponibile."), source, after
 
 

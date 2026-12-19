@@ -119,7 +119,20 @@ def period(q, today, kind):
     elif match := re.search(r"\b(\d{1,2}) (gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)(?: (\d{4}))?\b", q):
         month = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split().index(match[2]) + 1
         try:
-            start = date(int(match[3] or today.year), month, int(match[1]))
+            if match[3]:
+                start = date(int(match[3]), month, int(match[1]))
+            else:
+                # Senza l'anno vale la data più vicina a oggi: «il 12 gennaio» detto a dicembre è il prossimo gennaio,
+                # «il 3 dicembre» detto a metà dicembre è quello appena passato.
+                vicine = []
+                for anno in (today.year - 1, today.year, today.year + 1):
+                    try:
+                        vicine.append(date(anno, month, int(match[1])))
+                    except ValueError:
+                        continue
+                if not vicine:
+                    raise ValueError
+                start = min(vicine, key=lambda d: (abs((d - today).days), d < today))
         except ValueError:
             raise Clarify("La data non è valida. Puoi indicarmi giorno, mese e anno?") from None
     elif "scadut" in q and kind == "scadenze":
@@ -366,8 +379,8 @@ def _turno_operazione(question, state, storia, opened):
     cosa = state.pop("conferma_cosa", "")
     if in_attesa:
         scelta = risposta_conferma(q, tipo)
-        if scelta == "no":
-            return "Va bene, non ho fatto nulla.", "", {}, None
+        if scelta == "no" or (not scelta and conferme.rifiuto_di_una_proposta(q)):
+            return "Va bene, non ho fatto nulla.", "", {k: v for k, v in state.items() if k in {"case", "client"}}, None
         if scelta == "ambigua":
             # Un «ok» o un sì generico non bastano: la proposta resta in sospeso e si chiede la frase esplicita.
             sospesa = dict(state, conferma_lex=in_attesa, conferma_tipo=tipo, conferma_cosa=cosa)
@@ -378,9 +391,14 @@ def _turno_operazione(question, state, storia, opened):
             return esito[0], esito[2], _stato_dopo_lex_ai(state, esito), (esito[0], parlato, esito[2], esito[3])
     if conferme.e_assenso(q) and state.get("via_lex") and not state.get("operazione"):
         return "Non ho operazioni in sospeso da confermare. Mi dica pure cosa devo fare.", "", {}, None
-    if conferme.e_annullamento(q) and not any(state.get(k) for k in _IN_SOSPESO):
-        # «Annulla» senza nulla in sospeso non è una domanda per Lex AI: si rassicura e basta.
-        return "Non c’è nulla in sospeso: non ho fatto nessuna operazione. Mi dica pure.", "", {}, None
+    if conferme.e_annullamento(q):
+        # «Annulla» non è mai una domanda per Lex AI: chiude la richiesta lasciata a metà (un dato che mancava,
+        # una pratica da precisare) oppure, se non c'è nulla in sospeso, si rassicura e basta.
+        resta = {k: v for k, v in state.items() if k in {"case", "client"}}
+        if not any(state.get(k) for k in _IN_SOSPESO):
+            return "Non c’è nulla in sospeso: non ho fatto nessuna operazione. Mi dica pure.", "", resta, None
+        if state.get("pending") and not any(state.get(k) for k in _IN_SOSPESO if k != "pending"):
+            return "Va bene, lascio stare. Non ho fatto nulla.", "", resta, None
     from web.services.lex_colloquio_comandi import comando_parlato, deposito_a_voce
 
     if deposito := deposito_a_voce(question):
@@ -420,6 +438,12 @@ def _turno_operazione(question, state, storia, opened):
         comando, chiarimento = comando_parlato(operazione_per_lex_ai(richiesta), oggi)
     if chiarimento:
         return chiarimento, "", {"operazione": richiesta[:240]}, None
+    if comando.startswith("crea una scadenza ") and "; fascicolo " not in comando:
+        # Scadenza chiesta senza dire la pratica mentre si parla di una pratica (pagina aperta o discorso in corso):
+        # si propone per quella, e la proposta lo dice prima della conferma.
+        pratica = str(opened or state.get("case") or "")
+        if pratica and db.case_by_id(pratica):
+            comando += f"; fascicolo {pratica}"
     if comando.startswith("prepara una bozza "):
         from web.services.lex_segretaria_atti import cliente_esatto, turno_messaggio
 
@@ -463,14 +487,17 @@ def _turno_resto(question, state):
     from web.services.lex_voce_naturale import chiede_il_resto, resto_parlato
 
     resto = state.pop("resto", "")
+    fonte = state.pop("resto_fonte", "") or "Lex AI"
     if not resto or state.get("conferma_lex") or not ponte_attivo() or not chiede_il_resto(question):
         return None
     detto, avanzo = resto_parlato(resto)
-    dopo = {k: v for k, v in state.items() if k in {"case", "client", "via_lex", "ultimo_compenso"}}
+    # Il documento aperto resta aperto: dopo il seguito del riassunto si può ancora dire «leggilo» o «continua».
+    dopo = {k: v for k, v in state.items() if k in {"case", "client", "via_lex", "ultimo_compenso", "atto", "impronta"}}
     if avanzo:
         dopo["resto"] = avanzo[:1800]
+        dopo["resto_fonte"] = fonte
     scritto = resto[:len(resto) - len(avanzo)].strip() if avanzo else resto
-    return scritto, "Lex AI", dopo, (scritto, detto, "Lex AI", "")
+    return scritto, fonte, dopo, (scritto, detto, fonte, "")
 
 
 def _turno_norma(question, state, storia, opened):
@@ -665,6 +692,17 @@ def dialogue(question, token, opened="", interrupted=""):
         from web.services.lex_segretaria_documenti import voce_documenti
 
         voice = voce_documenti(voice)
+        if not lex_ai:
+            from web.services.lex_voce_naturale import quadro_parlato, resto_parlato
+
+            voice = quadro_parlato(voice)
+            if text.startswith("Riassunto di ") and len(voice) > 650 and not state.get("conferma_lex"):
+                # Un riassunto lungo al telefono si dice a porzioni: prima le parti e le richieste, poi, se
+                # l'avvocato lo chiede («sì», «continua»), il seguito. Il testo scritto resta completo.
+                detto, avanzo = resto_parlato(text, massimo=450)
+                if avanzo:
+                    voice = voce_documenti(detto)
+                    state["resto"], state["resto_fonte"] = avanzo[:1800], source[:160]
     if ponte_attivo() and not interrupted:
         state["storia"] = storia
         # La pratica di cui si sta parlando resta il riferimento dei seguiti («ci sono documenti?»).
@@ -736,6 +774,12 @@ def resolve(question, state, opened):
         fid = cid = ""
     if (explicit and words) or number or (words and kind in {"clienti", "recapiti", "fascicoli"}):
         fid = cid = ""
+    if (not explicit and not opened_reference and kind in {"udienze", "appuntamenti", "scadenze"}
+            and re.search(r"\b(?:ho|abbiamo|devo|dobbiamo)\b", q)
+            and re.search(r"\b(?:oggi|domani|dopodomani|settimana|mese|lunedi|martedi|mercoledi|giovedi|venerdi|sabato|domenica)\b", q)
+            and not re.search(r"\b(?:pratica|causa|fascicolo|cliente|procedimento)\b", q)):
+        # «Quali udienze ho questa settimana?» riguarda l'agenda dell'avvocato, non la pratica di cui si parlava.
+        fid = cid = ""
     if opened_reference:
         fid, cid = opened, ""
     if fid:
@@ -803,17 +847,28 @@ def resolve(question, state, opened):
 
 
 def already_held(kind, gone, end):
-    """Periodo senza impegni futuri ma con impegni già trascorsi (es. «questa settimana» chiesto di sabato)."""
-    rows = []
-    for dt, written, detail, office in gone[:3]:
-        what = "trattazione scritta in sostituzione dell’udienza" if written else ""
+    """Periodo senza impegni futuri ma con impegni già trascorsi (es. «questa settimana» chiesto di sabato).
+
+    Gli impegni dello stesso giorno, dello stesso tipo e dello stesso ufficio si dicono insieme, con i numeri di ruolo.
+    """
+    groups = {}
+    for dt, written, detail, office in gone:
         when = f"{dt:%d/%m/%Y}" if written else f"{dt:%d/%m/%Y alle %H:%M}"
-        rows.append(", ".join(filter(None, [when, what, detail, office])))
+        groups.setdefault((when, written, office), []).append(detail)
     hearings = kind == "udienze"
+    rows = []
+    for (when, written, office), details in list(groups.items())[:3]:
+        details = list(dict.fromkeys(filter(None, details)))
+        if written:
+            what = ("trattazione scritta in sostituzione dell’udienza" if len(details) < 2
+                    else f"{len(details)} trattazioni scritte in sostituzione dell’udienza")
+        else:
+            what = "" if len(details) < 2 else f"{len(details)} {'udienze' if hearings else 'appuntamenti'}"
+        rows.append(", ".join(filter(None, [when, what, office, ", ".join(details)])))
     text = (f"Da oggi fino al {end:%d/%m/%Y} non risultano {'altre udienze' if hearings else 'altri appuntamenti'} in Agenda. "
             f"Nel periodo sono già {'trascorse' if hearings else 'trascorsi'}: {'; '.join(rows)}.")
-    if len(gone) > 3:
-        text += f" Oltre a {'queste' if hearings else 'questi'}, {'altre' if hearings else 'altri'} {len(gone) - 3}."
+    if len(groups) > 3:
+        text += " Ce ne sono anche in altri giorni del periodo."
     return text
 
 

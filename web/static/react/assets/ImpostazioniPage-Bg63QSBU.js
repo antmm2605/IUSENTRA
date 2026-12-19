@@ -1,0 +1,1 @@
+export{t as ImpostazioniPage}from"./ImpostazioniPage-D4ayOeQr.js";

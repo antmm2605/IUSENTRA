@@ -188,6 +188,8 @@ _RITOCCHI = [
     (re.compile(r"^La PEC (del|della|dell’|di|dal) "), r"Il messaggio \1 "),
     (re.compile(r"\barrivata (oggi|ieri|il|lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica|\d)"), r"arrivato \1"),
     (re.compile(r"^Quale PEC le leggo\? (.*)$"), lambda m: "Quale vuole che le legga? " + m[1].replace("quella", "quello").replace("Quella", "Quello")),
+    (re.compile(r"Verifica limitata alle ultime (\d+) PEC indicizzate con data disponibile\."),
+     r"Ho controllato gli ultimi \1 messaggi arrivati."),
     (re.compile(r"\bPEC\b(?! (?:da|del|della|di) )"), "posta certificata"),
     (re.compile(r"\s{2,}"), " "),
 ]
@@ -547,3 +549,39 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, doma
     elif troncato or tecnica or mirata:
         parlato += " Il dettaglio completo glielo lascio scritto qui sotto."
     return parlato
+
+
+_GIORNO_DETTO = r"(lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)"
+# Frasi del quadro della pratica che servono a chi legge lo schermo, non a chi ascolta al telefono.
+_SOLO_A_SCHERMO = re.compile(r"^(?:Ultimo file caricato,|Per esaminare il contenuto dica|Lo stato indicato è )")
+
+
+def quadro_parlato(parlato: str) -> str:
+    """Quadro della pratica detto al telefono: gli stessi fatti, senza istruzioni da schermo né ripetizioni.
+
+    Il testo scritto resta completo. A voce non si dicono il nome dell'ultimo file, le istruzioni «dica analizza
+    documento uno», lo stato tecnico del deposito e il codice numerico dell'oggetto; l'annotazione futura e l'ultimo
+    deposito non si ripetono quando la stessa data è già stata detta (prima scadenza aperta, ultima attività).
+    """
+    if not parlato.startswith("Ho consultato il fascicolo "):
+        return parlato
+    frasi = re.split(r"(?<=[.?!]) (?=[A-ZÈL’«])", parlato)
+    scadenza = next((f for f in frasi if f.startswith("La prima scadenza aperta che vedo è ")), "")
+    attivita = next((f for f in frasi if f.startswith("Ultima attività registrata ")), "")
+    dette = []
+    for frase in frasi:
+        if _SOLO_A_SCHERMO.match(frase):
+            continue
+        if frase.startswith("Annotazione futura del ") and scadenza:
+            giorno = re.search(_GIORNO_DETTO + r" \d{1,2} \w+(?: \d{4})?", frase)
+            if giorno and giorno[0] in scadenza:
+                continue
+        if frase.startswith("L’ultimo deposito registrato è del ") and "eposito" in attivita:
+            giorno = re.search(_GIORNO_DETTO + r" \d{1,2} \w+(?: \d{4})?", frase)
+            if giorno and giorno[0] in attivita:
+                continue
+        frase = re.sub(r"^L’oggetto è: \d{4,7}[,\s-]+", "L’oggetto è ", frase)
+        frase = re.sub(r"\bregistrata al " + _GIORNO_DETTO, r"registrata \1", frase)
+        frase = re.sub(r"\b(futura|è) del " + _GIORNO_DETTO, r"\1 di \2", frase)
+        dette.append(frase)
+    return " ".join(dette)

@@ -101,3 +101,18 @@ test('Sul computer senza riconoscimento del browser si usa l’audio del server,
   assert.equal(senza.fermate.length, 1)
   assert.match(senza.fermate[0], /Puoi scrivere la domanda/)
 })
+
+test('La chiamata si chiude con le parole di chiusura, non con una domanda che le contiene', () => {
+  const fine = new Function(code.slice(code.indexOf('const FINE_CHIAMATA'), code.indexOf('function played(')) + '; return FINE_CHIAMATA')()
+  for (const frase of ['Termina', 'termina.', 'Chiudi la chiamata', 'Riaggancia, grazie', 'basta così', 'Va bene, termina la telefonata', 'stop'])
+    assert.ok(fine.test(frase), frase)
+  for (const frase of ['Termine per l’appello', 'Chiudi il fascicolo Rossi', 'Basta il deposito telematico?', 'Fine del termine di impugnazione', 'termina la pratica'])
+    assert.ok(!fine.test(frase), frase)
+})
+
+test('Sul computer la chiamata ha la stessa presentazione del telefono, in una scheda', () => {
+  const chiamata = readFileSync(new URL('../../web/static/js/lex-chiamata.js', import.meta.url), 'utf8')
+  const stile = readFileSync(new URL('../../web/static/lex-colloquio.css', import.meta.url), 'utf8')
+  assert.match(chiamata, /function apri\(\) \{\s*dialog\.classList\.add\('is-chiamata'\)\s*dialog\.classList\.toggle\('is-scrivania', !telefono\(\)\)/)
+  assert.match(stile, /dialog\.is-chiamata\.is-scrivania \{/)
+})

@@ -60,6 +60,8 @@ def comando_appuntamento(question: str, oggi: date) -> tuple[str, str]:
     if con:
         persona = _GIORNI.split(con[1])[0]
         persona = _ORA.split(persona)[0].strip(" ,.;")
+        # «con Sara Spagnolo il 12 gennaio»: l'articolo o la preposizione della data non fanno parte del nome.
+        persona = re.sub(r"(?:\s+(?:il|lo|la|l|per|di|del|nel|al|alle|a|in|entro|giorno))+$", "", persona, flags=re.IGNORECASE).strip(" ,.;")
     etichetta = {"appuntamento": "Incontro", "consulenza": "Consulenza", "telefonata": "Telefonata",
                  "riunione": "Riunione", "incontro": "Incontro", "udienza": "Udienza", "promemoria": "Promemoria"}[genere]
     titolo = f"{etichetta} con {persona}" if persona else etichetta
@@ -144,10 +146,11 @@ def proposta(blocchi: list) -> tuple[str, str, str]:
         (". Per procedere dica «sì, confermo»." if richiesta == "Confermo?" else f". {richiesta}")
     azione = etichetta.lower().replace("conferma ", "")
     nuova = next((v for k, v in campi.items() if "propost" in k.lower() or k.lower().startswith("nuova data")), "")
-    quando = campi.get("Data e ora") or campi.get("Scadenza") or ""
+    quando = campi.get("Data e ora") or campi.get("Scadenza") or campi.get("Data") or ""
     dettagli = []
     for chiave in ("Cliente", "Fascicolo", "Luogo"):
-        if campi.get(chiave):
+        # «Fascicolo: Nessuno» è un campo vuoto della scheda: a voce non si dice «per Nessuno».
+        if campi.get(chiave) and campi[chiave].strip().lower() not in {"nessuno", "nessuna", "-", "n.d.", "non indicato"}:
             dettagli.append(("con " if chiave == "Cliente" else ("per " if chiave == "Fascicolo" else "presso ")) + campi[chiave])
     nome = f"«{titolo}»" if titolo else "l’operazione"
     def campo(*inizi: str) -> str:

@@ -1,0 +1,1 @@
+import{t as e}from"./LegalSkillsProfilePage-zs5cJLJ_.js";import{en as t}from"./lettura-fascicolo-BVYSGzpp.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as PracticeProfilePage};

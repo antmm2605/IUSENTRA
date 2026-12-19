@@ -59,6 +59,21 @@ Unisce alla 2.499.0 in produzione il lavoro fatto sul PC dello studio dal 30/11 
 - Correzione a voce e in chat dei documenti Word e di testo caricati: proposta riletta, applicata solo con «sì, applica», sempre su una nuova versione con l'originale conservato; documenti firmati e PDF non si modificano.
 - Sicurezza: i comandi della segretaria verificano l'accesso al fascicolo prima di leggere, elencare o nominare qualcosa.
 
+**Lex parla — prova della chiamata con audio vero sul PC (19/12)**
+- Una sola apertura della chiamata da ogni punto (telefono della barra in alto, riepilogo, schermata da telefono): la segretaria saluta secondo l'ora e poi ascolta. Prima il telefono della barra apriva il dialogo senza saluto.
+- Sul computer, senza riconoscimento italiano del browser, si usa direttamente l'audio elaborato da IUSENTRA; la chiamata ha la stessa presentazione del telefono (avatar, durata, sottotitoli, muto, testo, riaggancia) in una scheda al centro.
+- Processo audio anche sul PC dello studio (Piper e faster-whisper, senza rete): l'uso del socket privato come root va chiesto con `IUSENTRA_LEX_VOICE_LOCAL_ROOT=1`; in produzione root resta rifiutato.
+- Comandi storpiati dal riconoscimento riportati a quelli detti («Segnani» → «Segnami», «Fisami» → «Fissami», «annula» e «a nulla» → «annulla», «Leggi 1000 articolo» → «Leggimi l'articolo»), senza toccare le parole vere né creare conferme.
+- «Annulla» non arriva più a Lex AI: chiude la richiesta lasciata a metà; con una proposta in attesa, una frase che comincia con «no» la lascia cadere.
+- Data detta senza anno: vale la più vicina a oggi («il 12 gennaio» detto a dicembre è il prossimo gennaio).
+- «Quali udienze ho questa settimana?» a settimana quasi finita dice quali sono già trascorse, raggruppate per giorno e ufficio.
+- Quadro della pratica più breve a voce (senza istruzioni da schermo, codice dell'oggetto e ripetizioni); nota sulle PEC detta in italiano corretto.
+- «Preparami una procura per il cliente di questa pratica» non dà più «Il cliente indicato non coincide»; titolo dell'appuntamento senza l'articolo della data; scadenza chiesta sulla pagina di una pratica proposta per quella pratica; «per Nessuno» non si dice più.
+- «Leggimi il ricorso» sceglie l'atto che si chiama «Ricorso…», non un'attestazione che lo nomina; la lettura di un documento si ferma a fine frase.
+- La chiamata si chiude anche con «chiudi la chiamata», «riaggancia», «basta così».
+- Voce un poco più lenta, scelta dall'avvocato all'ascolto: velocità 1,10 e 0,45 secondi di pausa fra le frasi (predefiniti nel processo audio), ritmo equivalente nel browser.
+- «Quali udienze ho questa settimana?» riguarda l'agenda dell'avvocato anche se prima si parlava di una pratica; il riassunto lungo di un documento si dice a porzioni («Se vuole, le leggo anche il resto»); l'articolo chiesto in sigla si annuncia «articolo 2043 c.c.».
+
 **Unione e controlli**
 - Unione con GitHub main senza perdite: bundle React ricompilato, OpenAPI e inventari dei test rigenerati, impronta dello script di Lex ricalcolata.
 

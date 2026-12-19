@@ -351,9 +351,61 @@ def test_il_deposito_telematico_resta_in_preparazione(chiamata):
     assert "va firmato digitalmente da lei" in risposta["text"] and chiamata.lex.comandi == []
 
 
+def test_atto_per_il_cliente_di_questa_pratica_non_ripete_il_cliente(chiamata):
+    """Prova con audio del 19/12/2026: «…per il cliente di questa pratica» dava «Il cliente indicato non coincide»."""
+    chiamata.dico("Preparami una bozza di procura per il cliente di questa pratica", "F1")
+    assert chiamata.lex.comandi[0] == "Preparami una procura per il cliente di questo fascicolo"
+    chiamata.dico("annulla", "F1")
+    chiamata.nuova()
+    chiamata.lex.comandi.clear()
+    chiamata.dico("Preparami una diffida per il nostro assistito", "F1")
+    assert chiamata.lex.comandi[0] == "Preparami una diffida per il cliente di questo fascicolo"
+
+
+def test_scadenza_senza_pratica_detta_si_propone_per_la_pratica_aperta(chiamata):
+    chiamata.dico("Segnami una scadenza per i deposito delle note il 15 gennaio 2027", "F1")
+    assert chiamata.lex.comandi[0] == "crea una scadenza “Deposito delle note” per il 15/01/2027; fascicolo F1"
+    chiamata.nuova()
+    chiamata.lex.comandi.clear()
+    chiamata.dico("Segnami una scadenza per il deposito delle note il 15 gennaio 2027")
+    assert chiamata.lex.comandi[0] == "crea una scadenza “Deposito delle note” per il 15/01/2027"
+
+
+def test_appuntamento_con_data_senza_anno_non_lascia_l_articolo_nel_titolo(monkeypatch):
+    from datetime import date
+    from web.services import lex_colloquio_operazioni as operazioni
+
+    monkeypatch.setattr(operazioni, "_cliente_unico", lambda persona: "")
+    comando, domanda = operazioni.comando_appuntamento("Fissami un appuntamento con Sara Spagnolo il 12 gennaio alle 16", date(2026, 12, 19))
+    assert domanda == "" and comando.startswith("crea un appuntamento “Incontro con Sara Spagnolo” il 12/01/2027 alle 16:00")
+
+
+def test_articolo_chiesto_in_sigla_si_dice_articolo(chiamata, monkeypatch):
+    """Prova con audio del 19/12/2026: «Le leggo l’art 2043 c.c.» veniva detto «l’art … codice civile»."""
+    from lex.voce_giuridica import pronuncia
+
+    monkeypatch.setattr("lex.retrieval.normativa.search_normativa_sources", lambda *a, **k: [])
+    risposta = chiamata.dico("Leggimi l'art. 2043 c.c.")
+    assert chiamata.lex.comandi == ["Qual è il testo dell'articolo 2043 c.c.?"]
+    assert "dell’articolo 2043 c.c." in risposta["text"] or risposta["text"].startswith("Le leggo l’articolo 2043 c.c.")
+    assert "articolo duemilaquarantatré del codice civile" in pronuncia(risposta["text"])
+
+
 def test_annulla_senza_nulla_in_sospeso_non_interroga_lex(chiamata):
     assert "Non c’è nulla in sospeso" in chiamata.dico("annulla")["text"]
     assert chiamata.lex.comandi == []
+
+
+@pytest.mark.parametrize("rifiuto", ["No, annulla", "no, cambia tutto", "annulla pure", "no aspetta un attimo"])
+def test_con_una_proposta_in_attesa_un_no_la_lascia_cadere_e_non_interroga_lex(chiamata, rifiuto):
+    """Prova con audio del 19/12/2026: «No, a nulla» finiva a Lex AI («Di che cosa si tratta?»)."""
+    chiamata.dico("Prendi nota: comprare le marche da bollo")
+    comandi = list(chiamata.lex.comandi)
+    assert chiamata.dico(rifiuto)["text"] == "Va bene, non ho fatto nulla."
+    assert chiamata.lex.comandi == comandi and chiamata.lex.scritture == []
+    assert "conferma_lex" not in chiamata.stato()
+    chiamata.dico("sì, confermo")
+    assert chiamata.lex.scritture == []
 
 
 # ---------------------------------------------------------------- capacità che leggono

@@ -133,3 +133,12 @@ def richiamo(tipo: str, cosa: str) -> str:
 def e_annullamento(q: str) -> bool:
     """«Annulla», «lascia stare», «non inviare»: un rifiuto che non può essere scambiato per una domanda."""
     return q in _NO - {"no", "no grazie", "aspetta", "niente", "stop"}
+
+
+def rifiuto_di_una_proposta(q: str) -> bool:
+    """Con una proposta in attesa, una frase che comincia con «no» o che dice di annullare è un rifiuto.
+
+    «No, cambia l'ora», «no aspetta un attimo», «annulla pure»: la proposta si lascia cadere e non si scrive nulla;
+    l'avvocato ripete la richiesta come la vuole. Vale solo mentre una conferma è in attesa.
+    """
+    return bool(re.fullmatch(r"(?:no|non)\b.*|.*\b(?:annulla|annullala|annullalo|lascia stare|lascia perdere)\b.*", q.strip()))

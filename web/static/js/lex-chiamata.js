@@ -1,4 +1,5 @@
-// Schermata «chiamata» del colloquio con Lex sul telefono (shell dello studio).
+// Schermata «chiamata» del colloquio con Lex nella shell dello studio: sul telefono a tutto schermo, sul computer
+// come scheda al centro della pagina (stessa presentazione: avatar, durata, stato, sottotitoli, tasti).
 // Il motore resta quello di lex-colloquio.js: questo modulo aggiunge soltanto la presentazione
 // da telefonata (avatar, durata, stato, sottotitoli) e tasti che comandano i pulsanti del motore.
 const root = document.getElementById('lex-colloquio')
@@ -59,8 +60,8 @@ if (root && dialog && document.body.classList.contains('react-shell-page')) {
   }
 
   function apri() {
-    if (!telefono()) return
     dialog.classList.add('is-chiamata')
+    dialog.classList.toggle('is-scrivania', !telefono())
     dialog.classList.remove('is-testo')
     silenziato = false
     muto.setAttribute('aria-pressed', 'false')
@@ -76,7 +77,7 @@ if (root && dialog && document.body.classList.contains('react-shell-page')) {
   }
   function chiudi() {
     clearInterval(timer)
-    dialog.classList.remove('is-chiamata', 'is-testo')
+    dialog.classList.remove('is-chiamata', 'is-testo', 'is-scrivania')
   }
   new MutationObserver(() => (dialog.open ? apri() : chiudi())).observe(dialog, {attributes: true, attributeFilter: ['open']})
 

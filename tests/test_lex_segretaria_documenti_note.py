@@ -439,3 +439,63 @@ def test_leggimi_il_ricorso_sceglie_l_atto_e_non_la_busta_di_deposito_e_lo_riass
     assert "Parti, dal fascicolo: assistiamo Rossi Mario contro Ministero" in riassunto["text"]
     assert "Richieste: «" in riassunto["text"] and "carta del docente" in riassunto["text"]
     assert "Passaggi da verificare" not in riassunto["text"] and chiamata.lex.comandi == []
+
+
+def test_leggimi_il_ricorso_preferisce_l_atto_che_si_chiama_ricorso(chiamata, monkeypatch):
+    """Prova con audio del 19/12/2026 (fascicolo 3B9795CA): veniva letta l'attestazione di conformità, più recente,
+    perché il suo testo nomina il ricorso."""
+    from web.services import lex_lettura_atti as atti
+
+    def doc(chiave, nome, giorno, corpo):
+        return SimpleNamespace(id=chiave, nome=nome, nome_portale="", data_caricamento=giorno, hash_sha256="", dimensione_bytes=10,
+                               eliminato_il="", body=corpo)
+
+    attestazione = doc("T1", "Attestazione di conformita (originale notificato).pdf", "2026-06-02",
+                       "ATTESTAZIONE DI CONFORMITÀ Il sottoscritto attesta che le copie informatiche: -Ricorso Rossi, depositato in data 20/11/2025")
+    autocertificazione = doc("C1", "Autocertificazione ricorso.pdf", "2026-06-01", "Il sottoscritto dichiara il proprio reddito.")
+    ricorso = doc("A1", "Ricorso Rossi.pdf", "2026-05-30", "Ricorso ex art. 414 c.p.c. Il ricorrente chiede la condanna del Ministero.")
+    chiamata.pratica.documenti = [attestazione, autocertificazione, ricorso]
+    for campo, valore in (("nome_cliente", "Rossi Mario"), ("controparte", "Ministero"), ("oggetto", "Carta del docente"),
+                          ("stato", SimpleNamespace(value="aperto")), ("giudice", ""), ("attivita", []), ("depositi_pct", [])):
+        setattr(chiamata.pratica, campo, valore)
+    nomi = {id(d): d.nome for d in chiamata.pratica.documenti}
+    monkeypatch.setattr(atti, "nomi_visibili", lambda pratica: nomi)
+    monkeypatch.setattr(atti, "testo", lambda pratica, documento, nome: ("pdf", documento.body))
+    monkeypatch.setattr("web.services.archivio_letture_runtime.pagine_documento", lambda pratica, documento: [])
+    letto = chiamata.dico("Leggimi il ricorso", "F1")
+    assert "Ricorso Rossi.pdf" in letto["source"], letto
+    assert chiamata.stato().get("atto") == "A1"
+    assert "corrispondenze" not in letto["text"]
+
+
+def test_riassunto_lungo_al_telefono_si_dice_a_porzioni_e_il_seguito_si_chiede(chiamata, monkeypatch):
+    """Prova con audio del 19/12/2026: il riassunto del ricorso durava novanta secondi senza interruzioni."""
+    from web.services import lex_lettura_atti as atti
+
+    corpo = ("Ricorso ex art. 414 c.p.c. " + "Il ricorrente espone di avere prestato servizio come docente a tempo determinato. " * 6
+             + "Il ricorrente chiede la condanna del Ministero al pagamento di euro 2.500 a titolo di carta del docente. "
+             + "In diritto si deduce la violazione della clausola 4 dell'accordo quadro sul lavoro a tempo determinato. " * 5
+             + "P.Q.M. voglia il Tribunale accogliere il ricorso e condannare il Ministero al pagamento delle spese di lite. "
+             + "Si fissa l'udienza di discussione per il giorno 13/01/2027 alle ore 11:00. " * 3)
+    atto = SimpleNamespace(id="A1", nome="Ricorso Rossi.pdf", nome_portale="", data_caricamento="2026-05-30", hash_sha256="",
+                           dimensione_bytes=10, eliminato_il="", body=corpo)
+    chiamata.pratica.documenti = [atto]
+    for campo, valore in (("nome_cliente", "Rossi Mario"), ("controparte", "Ministero"), ("oggetto", "Carta del docente"),
+                          ("stato", SimpleNamespace(value="aperto")), ("giudice", ""), ("attivita", []), ("depositi_pct", [])):
+        setattr(chiamata.pratica, campo, valore)
+    monkeypatch.setattr(atti, "nomi_visibili", lambda pratica: {id(atto): "Ricorso Rossi.pdf"})
+    monkeypatch.setattr(atti, "testo", lambda pratica, documento, nome: ("pdf", documento.body))
+    monkeypatch.setattr("web.services.archivio_letture_runtime.pagine_documento", lambda pratica, documento: [])
+    lungo = ("Riassunto di Ricorso Rossi, caricato il 30/05/2026. Parti, dal fascicolo: assistiamo Rossi Mario contro Ministero. "
+             + " ".join(f"Passaggio numero {n}: «il ricorrente chiede la condanna del Ministero al pagamento della somma dovuta "
+                        f"a titolo di carta del docente per l’annualità {2018 + n}» (pagina {n})." for n in range(1, 8)))
+    monkeypatch.setattr("web.services.lex_segretaria_documenti.riassunto", lambda *a, **k: lungo)
+    chiamata.dico("Leggimi il ricorso", "F1")
+    riassunto = chiamata.dico("Riassumilo", "F1")
+    assert riassunto["text"] == lungo
+    assert len(riassunto["voice"]) < len(riassunto["text"]) and riassunto["voice"].endswith("Se vuole, le leggo anche il resto.")
+    assert riassunto["voice"].startswith("Riassunto di Ricorso Rossi")
+    assert chiamata.stato().get("resto") and chiamata.stato().get("atto") == "A1"
+    seguito = chiamata.dico("sì", "F1")
+    assert seguito["text"] and seguito["text"] in riassunto["text"] and chiamata.lex.comandi == []
+    assert chiamata.stato().get("atto") == "A1"

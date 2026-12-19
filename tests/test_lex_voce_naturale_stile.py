@@ -203,3 +203,46 @@ def test_una_sola_fonte_di_verita_il_dizionario_del_browser_e_generato_da_quello
     for pagina in ("base.html", "react_shell.html", "piattaforma_shell.html", "portale_token_shell.html"):
         testo = (radice / "web/templates" / pagina).read_text(encoding="utf-8")
         assert testo.index("lex-tts/dizionario-giuridico.js") < testo.index("lex-tts/legal-speech-normalizer.js"), pagina
+
+
+def test_quadro_della_pratica_al_telefono_senza_istruzioni_da_schermo():
+    from web.services.lex_voce_naturale import quadro_parlato
+
+    scritto = ("Ho consultato il fascicolo Rossi Mario contro Alfa, RG 10/2026, TRIBUNALE DI ROMA. Lo stato registrato è in corso. "
+               "L’oggetto è: 222050, Retribuzione. Il giudice è BIANCHI ANNA. Ultima attività registrata al mercoledì 3 giugno: "
+               "Deposito da portale — Biglietto della Cancelleria. Annotazione futura del mercoledì 13 gennaio 2027, da verificare "
+               "in agenda: Udienza (importata da PolisWeb). Nel fascicolo risultano 46 documenti. Ultimo file caricato, 20200029s. "
+               "Per esaminare il contenuto dica «analizza documento uno» oppure «leggi il documento chiamato» seguito dal nome "
+               "visualizzato. La controparte indicata è il Ministero. L’ultimo deposito registrato è del mercoledì 3 giugno, "
+               "Biglietto della Cancelleria. Lo stato indicato è IMPORTATO DA PORTALE. La prima scadenza aperta che vedo è "
+               "mercoledì 13 gennaio 2027, Udienza da portale. Vuole che controlli anche le prossime udienze?")
+    detto = quadro_parlato(scritto)
+    for assente in ("Ultimo file caricato", "Per esaminare il contenuto", "IMPORTATO DA PORTALE", "222050",
+                    "Annotazione futura", "L’ultimo deposito registrato", "registrata al mercoledì"):
+        assert assente not in detto
+    for presente in ("Ho consultato il fascicolo Rossi Mario contro Alfa", "L’oggetto è Retribuzione.", "Il giudice è BIANCHI ANNA.",
+                     "Ultima attività registrata mercoledì 3 giugno", "Nel fascicolo risultano 46 documenti.",
+                     "La controparte indicata è il Ministero.", "La prima scadenza aperta che vedo è mercoledì 13 gennaio 2027",
+                     "Vuole che controlli anche le prossime udienze?"):
+        assert presente in detto
+    assert len(detto) < 0.65 * len(scritto)
+    # Le altre risposte restano come sono; date diverse non si considerano ripetizioni.
+    assert quadro_parlato("Domani ha due udienze.") == "Domani ha due udienze."
+    altro = scritto.replace("del mercoledì 13 gennaio 2027, da verificare", "del giovedì 14 gennaio 2027, da verificare")
+    assert "Annotazione futura di giovedì 14 gennaio 2027" in quadro_parlato(altro)
+
+
+def test_ritmo_della_voce_scelto_dall_avvocato_e_predefinito_nel_codice():
+    """19/12/2026: voce un poco più lenta (1,10) e 0,45 s fra le frasi; nel browser un ritmo equivalente."""
+    from pathlib import Path
+
+    from experiments.lex_voice import speech_engine
+
+    assert speech_engine.LENGTH_SCALE == pytest.approx(1.10) and speech_engine.SENTENCE_PAUSE_MS == 450
+    sorgente = Path(speech_engine.__file__).read_text(encoding="utf-8")
+    assert '_env_float("LEX_VOICE_LENGTH_SCALE", 0.8, 1.4) or LENGTH_SCALE' in sorgente
+    assert 'os.environ.get("LEX_VOICE_SENTENCE_PAUSE_MS", str(SENTENCE_PAUSE_MS))' in sorgente
+    radice = Path(__file__).resolve().parents[1]
+    colloquio = (radice / "web/static/js/lex-colloquio.js").read_text(encoding="utf-8")
+    assert colloquio.count("speech.rate = 0.94") == 2
+    assert "u.rate = 0.94" in (radice / "frontend/src/features/lex/colloquioVocale.ts").read_text(encoding="utf-8")

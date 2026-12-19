@@ -67,3 +67,10 @@ body.react-shell-page #lex-colloquio dialog.is-chiamata.is-testo > form { displa
 body.react-shell-page #lex-colloquio dialog.is-chiamata.is-testo > form { display:flex }
 body.react-shell-page #lex-colloquio dialog.is-chiamata.is-testo > [data-risposta] { flex:1; overflow:auto; font-size:1rem }
 body.react-shell-page #lex-colloquio dialog.is-chiamata input { background:rgba(255,255,255,.1); color:#fff; border-color:rgba(255,255,255,.25) }
+/* Sul computer la chiamata è una scheda al centro della pagina, non a tutto schermo. */
+body.react-shell-page #lex-colloquio dialog.is-chiamata.is-scrivania {
+  width:min(30rem,92vw); max-width:92vw; height:min(42rem,92dvh); max-height:92dvh; margin:auto; border-radius:1.6rem;
+  border:0; box-shadow:0 30px 80px rgba(5,11,24,.55)
+}
+body.react-shell-page #lex-colloquio dialog.is-chiamata.is-scrivania > .lex-chiamata__testa { margin-top:1.2rem }
+body.react-shell-page #lex-colloquio dialog.is-chiamata.is-scrivania > .lex-chiamata__sottotitoli { -webkit-line-clamp:6; flex:0 1 auto; font-size:1.02rem; margin-bottom:auto }

@@ -47,6 +47,8 @@ def _richiesta(q: str) -> tuple[str, str, int, str] | None:
         citazione, _chiave, _articolo = reference(q)
     except Clarify:
         return None
+    # «art 2043 c.c.» (sigla detta o scritta) si dice e si scrive «articolo 2043 c.c.»: senza, la voce leggerebbe «art».
+    citazione = re.sub(r"^art\.?(?=\s)", "articolo", citazione)
     return q, citazione, comma, suffisso
 
 

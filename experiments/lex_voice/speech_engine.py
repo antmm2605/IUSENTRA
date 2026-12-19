@@ -14,6 +14,11 @@ def _env_float(name, low, high):
     return value if low <= value <= high else None
 
 
+# Valori predefiniti del parlato: «length_scale» maggiore di 1 rallenta la voce.
+LENGTH_SCALE = 1.10
+SENTENCE_PAUSE_MS = 450
+
+
 class Synthesis:
     def __init__(self, *, voice_path=None):
         from piper import PiperVoice
@@ -23,11 +28,11 @@ class Synthesis:
             raise RuntimeError("Provision the local voice before startup.")
         self.tts = PiperVoice.load(tts.resolve())
         self.fixed = SynthesisConfig(noise_scale=0, noise_w_scale=0)
-        # Pausa fra una frase e la successiva: la voce da sola lascia circa 0,2 s, in una telefonata se ne sentono 0,4.
-        self.sentence_pause_ms = max(0, min(800, int(os.environ.get("LEX_VOICE_SENTENCE_PAUSE_MS", "200"))))
-        # Regolazioni facoltative della voce: senza variabili restano i valori del modello. Il riascolto automatico
-        # del 18/12/2026 non ha misurato vantaggi da velocità o variabilità diverse (CALIBRAZIONE.md della prova).
-        self.spoken = SynthesisConfig(length_scale=_env_float("LEX_VOICE_LENGTH_SCALE", 0.8, 1.4),
+        # Ritmo scelto dall'avvocato all'ascolto il 19/12/2026 (campione «1-lenta-poco»): voce un poco più lenta del
+        # modello (1,10) e 0,45 s di pausa fra una frase e la successiva, come in una telefonata.
+        self.sentence_pause_ms = max(0, min(800, int(os.environ.get("LEX_VOICE_SENTENCE_PAUSE_MS", str(SENTENCE_PAUSE_MS)))))
+        # Velocità regolabile da variabile; variabilità della voce: senza variabili restano i valori del modello.
+        self.spoken = SynthesisConfig(length_scale=_env_float("LEX_VOICE_LENGTH_SCALE", 0.8, 1.4) or LENGTH_SCALE,
                                       noise_scale=_env_float("LEX_VOICE_NOISE_SCALE", 0.0, 1.0),
                                       noise_w_scale=_env_float("LEX_VOICE_NOISE_W", 0.0, 1.0))
 

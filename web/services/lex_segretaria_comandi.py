@@ -204,6 +204,9 @@ def _atto(question: str, state: dict, opened: str, oggi: date) -> dict | None:
                       stato={"atto_in_sospeso": question[:240]})
     dettaglio = " ".join(resto.split()).strip(" ,;:.")
     dettaglio = re.sub(r"\b(?:per favore|grazie)\b", "", dettaglio, flags=re.IGNORECASE).strip(" ,")
+    # «…per il cliente (di questa pratica)», «…per il nostro assistito»: è il cliente del fascicolo, che il comando dice già.
+    dettaglio = re.sub(r"(?:^|\s+)(?:per|del|dal|al)\s+(?:il\s+|la\s+)?(?:(?:mio|nostro|mia|nostra)\s+)?(?:cliente|assistit[oa])"
+                       r"(?:\s+di)?\s*$", "", dettaglio, flags=re.IGNORECASE).strip(" ,")
     comando = f"Preparami {_articolo(atto)} {atto}" + (f" {dettaglio}" if dettaglio else "") + " per il cliente di questo fascicolo"
     return _esito(comando, aperto=chiave, stato={"case": chiave}, tipo="atto")
 

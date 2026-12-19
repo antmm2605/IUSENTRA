@@ -63,7 +63,7 @@ def _ora(testo: str) -> str:
 
 def _titolo(testo: str) -> str:
     testo = testo.strip(" ,.;:")
-    while (nuovo := re.sub(r"^(?:per|di|del|della|dello|il|la|lo|l['’]\s*|che)\s*(?=\S)", "", testo, count=1,
+    while (nuovo := re.sub(r"^(?:per|di|del|della|dello|il|la|lo|i|gli|le|l['’]\s*|che)\s+(?=\S)|^l['’]\s*(?=\S)", "", testo, count=1,
                            flags=re.IGNORECASE)) != testo:
         testo = nuovo
     return testo[:1].upper() + testo[1:]

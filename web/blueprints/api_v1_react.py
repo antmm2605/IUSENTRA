@@ -5863,7 +5863,13 @@ def scadenziario_react_list():
     scadenziario = get_scadenziario()
     fascicoli = get_fascicoli()
     scadenze_cliente = None
-    visibilita_proposta = proposta_scadenza_visibile
+    # L'archivio è già stato letto qui sopra per la pagina: il controllo di accesso usa quello, senza ricaricarlo
+    # a ogni proposta (19/12/2026: 61 ricariche, 60-90 secondi).
+    def archivio_della_richiesta():
+        return fascicoli
+
+    def visibilita_proposta(proposta):
+        return proposta_scadenza_visibile(proposta, archivio_della_richiesta)
     if id_cliente := request.args.get("id_cliente", "").strip():
         from web.services.scadenziario_export_filtri import scadenze_visibili_filtrate
 
@@ -5876,7 +5882,8 @@ def scadenziario_react_list():
                 return False
             fid = proposta.id_fascicolo
             fascicolo = fascicoli.get(fid) if fid else None
-            return bool(fascicolo and fascicolo.id_cliente == id_cliente and proposta_scadenza_visibile(proposta))
+            return bool(fascicolo and fascicolo.id_cliente == id_cliente
+                        and proposta_scadenza_visibile(proposta, archivio_della_richiesta))
 
     return jsonify(build_react_scadenziario_payload(
         gestione_scadenziario=scadenziario,

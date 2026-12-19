@@ -1772,6 +1772,14 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
                 if isinstance(exc, sqlite3.OperationalError) and _archivio_occupato(exc):
                     sospeso = True
                     logger.warning("Lettura del fascicolo %s rinviata: archivio SQL occupato.", fascicolo_id)
+                elif isinstance(exc, LettureIncomplete):
+                    # Esito governato, non un guasto: restano fonti in errore da letture precedenti, che il giro in
+                    # sfondo non ritenta (serve il recupero mirato, «Riprova errori»). L'evento si chiude come
+                    # terminale con il suo codice; nel registro dei log basta un avviso senza traccia
+                    # (19/12/2026: 22 tracce di errore in tre ore per 18 fascicoli già noti).
+                    errore_evento, codice_errore = str(exc), type(exc).__name__
+                    logger.warning("Lettura in sfondo del fascicolo %s conclusa con fonti da recuperare: %s",
+                                   fascicolo_id, exc)
                 else:
                     errore_evento, codice_errore = str(exc), type(exc).__name__
                     logger.exception("Lettura in sfondo del fascicolo %s interrotta", fascicolo_id)

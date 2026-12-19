@@ -235,7 +235,9 @@ def test_prenotazione_scaduta_per_riavvio_non_conta_e_riprende_dal_salvato(lettu
     assert sorted(letti) == sorted(documenti), "il turno dopo il riavvio legge solo i documenti mancanti"
 
 
-def test_documento_sempre_in_errore_si_chiude_e_non_blocca_il_fascicolo(lettura, monkeypatch):
+def test_documento_sempre_in_errore_si_chiude_e_non_blocca_il_fascicolo(lettura, monkeypatch, caplog):
+    import logging
+
     from web.services import archivio_letture_runtime as runtime
 
     app, fid, documenti, letti = lettura
@@ -250,10 +252,15 @@ def test_documento_sempre_in_errore_si_chiude_e_non_blocca_il_fascicolo(lettura,
     monkeypatch.setattr(runtime, "leggi_testo", rotto)
     registro, tenant = _registro(app)
     registro.accoda_evento(tenant, fid)
-    _turno(app, fid)
+    with caplog.at_level(logging.WARNING, logger=runtime.logger.name):
+        _turno(app, fid)
 
     stato = registro.esito_evento(tenant, fid)
     assert stato["stato"] == "failed" and stato["last_error_code"] == "LettureIncomplete", stato
+    # Esito governato (fonti da recuperare), non un guasto: un avviso senza traccia, mai «interrotta» (19/12/2026).
+    finali = [r for r in caplog.records if "Lettura in sfondo del fascicolo" in r.getMessage()]
+    assert [(r.levelno, r.exc_info) for r in finali] == [(logging.WARNING, None)], [r.getMessage() for r in finali]
+    assert "fonti da recuperare" in finali[0].getMessage() and "interrotta" not in finali[0].getMessage()
     letture = {lt.oggetto_id: lt for lt in registro.letture(tenant, fid, lettore=runtime.LETTORE_DOCUMENTI)}
     assert letture[guasto].stato == "non_leggibile"
     assert "3 volte" in letture[guasto].esito["motivo"] and "struttura del testo" in letture[guasto].esito["motivo"]

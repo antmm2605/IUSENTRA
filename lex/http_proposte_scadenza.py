@@ -135,7 +135,7 @@ def decidi_proposta_scadenza_http_payload(question: str, *, scelta: tuple[str, s
     from flask import current_app, g
     from pct.agenda_lavorazione import e_bozza
     from pct.proposte_decorse import AZIONABILE, classifica
-    from web.helpers import get_fascicoli, get_scadenziario
+    from web.helpers import get_scadenziario
     from web.services.registro_letture_runtime import tenant_corrente
     from web.services.scadenza_proposta_accesso import proposta_scadenza_visibile
     from .conferme_operazioni import TTL, crea_conferma, percorso_conferma
@@ -168,7 +168,7 @@ def decidi_proposta_scadenza_http_payload(question: str, *, scelta: tuple[str, s
     else:
         azione, identificativo, motivo = modifica[1].casefold(), modifica[2], (modifica[3] or "").strip()
     scadenza = get_scadenziario().get(identificativo)
-    if not scadenza or not e_bozza(scadenza) or not proposta_scadenza_visibile(scadenza, get_fascicoli):
+    if not scadenza or not e_bozza(scadenza) or not proposta_scadenza_visibile(scadenza):
         return risposta("Nessuna proposta in bozza consultabile con questo riferimento.")
     if azione == "conferma" and classifica(scadenza) != AZIONABILE:
         return risposta(_TERMINE_DECORSO)

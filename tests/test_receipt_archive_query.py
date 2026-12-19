@@ -22,6 +22,14 @@ def put(registry, key, *, day='2026-10-14T09:30', sha='a' * 64, case='case-a'):
     ], versione=versione_lettore('motore_documenti'))
 
 
+def backup_controllato(database, destination):
+    # Stesso percorso che darebbe il backup vero: la ripresa confronta il riferimento con la destinazione.
+    from pathlib import Path
+
+    nome = 'studio.dump' if database.backend_kind == 'postgresql' else 'studio.db'
+    return Path(destination).resolve() / nome, 'a' * 64
+
+
 def prepare(registry):
     with connessione_registro(registry) as conn:
         install(conn, 'study-a', postgres=registry.backend_kind == 'postgres')
@@ -94,7 +102,7 @@ def test_preparazione_conferma_anche_con_piu_lotti_di_consegne(registry, monkeyp
     prepare(registry)
     # Qui si verifica la consegna, non la procedura di backup già collaudata.
     monkeypatch.setattr('scripts.query_index_backup.verified_backup',
-                        lambda *_: (tmp_path / 'controlled-snapshot', 'a' * 64))
+                        backup_controllato)
     with connessione_registro(registry) as conn:
         for number in range(51):
             conn.execute("UPDATE letture_oggetti SET nome=? WHERE tenant_id='study-a'",
@@ -114,7 +122,7 @@ def test_budget_consegne_esaurito_non_dichiara_preparazione_conclusa(registry, m
     put(registry, 'one')
     prepare(registry)
     monkeypatch.setattr('scripts.query_index_backup.verified_backup',
-                        lambda *_: (tmp_path / 'controlled-snapshot', 'a' * 64))
+                        backup_controllato)
     with connessione_registro(registry) as conn:
         for number in range(51):
             conn.execute("UPDATE letture_oggetti SET nome=? WHERE tenant_id='study-a'",
@@ -200,7 +208,7 @@ def test_consegne_fallite_per_blocco_temporaneo_si_riarmano_nella_preparazione(r
     put(registry, 'one')
     prepare(registry)
     monkeypatch.setattr('scripts.query_index_backup.verified_backup',
-                        lambda *_: (tmp_path / 'controlled-snapshot', 'a' * 64))
+                        backup_controllato)
     with connessione_registro(registry) as conn:
         conn.execute("UPDATE letture_oggetti SET nome='Ricevuta aggiornata' WHERE tenant_id='study-a'")
         conn.execute("UPDATE transactional_outbox SET status='FAILED',attempts=5,"
@@ -285,3 +293,111 @@ def test_consegna_non_consuma_tentativi_se_il_registro_sqlite_e_occupato(registr
     with connessione_registro(registry) as conn:
         page = ReceiptArchiveQuery(conn, 'study-a').list_page()
         assert page['rows'][0]['event_at'] == '2026-10-15T07:30:00.000000+00:00'
+
+
+def _studio_creato(tmp_path, slug='studio-nuovo'):
+    """Come pct/tenant.py alla creazione: backup nella cartella dello studio."""
+    from pct.registro_letture import RegistroLetture
+    from web.services.receipt_archive_runtime import prepare_archive_receipts
+
+    base = tmp_path / 'tenants' / slug
+    (base / 'intelligence').mkdir(parents=True)
+    registry = RegistroLetture(base / 'intelligence' / 'registro_letture.db')
+    creazione = base / 'backup' / 'receipt-query-index' / 'letture'
+    prepare_archive_receipts(registry, slug, creazione)
+    return registry, creazione
+
+
+def _riferimento(registry, slug):
+    with connessione_registro(registry) as conn:
+        return conn.execute('SELECT ready,backup_reference FROM receipt_archive_query_owner WHERE tenant_id=?',
+                            (slug,)).fetchone()
+
+
+def test_studio_creato_poi_deploy_conserva_il_riferimento_della_creazione(tmp_path):
+    # Preparazione del 19/12/2026: lo studio creato (studio-prova) fermava il deploy con
+    # «Backup di ripresa delle ricevute discordante» perché creazione e deploy usano cartelle diverse.
+    from web.services.receipt_archive_runtime import prepare_archive_receipts
+
+    registry, creazione = _studio_creato(tmp_path)
+    try:
+        deploy = tmp_path / 'backup' / 'receipt-query-index-20261017' / 'studio-nuovo' / 'letture'
+        prima = (creazione / 'studio.db').read_bytes()
+        for _ in range(2):  # anche il deploy successivo
+            result = prepare_archive_receipts(registry, 'studio-nuovo', deploy)
+            assert result['phase'] == 'COMPLETED' and result['backup'] == str((creazione / 'studio.db').resolve())
+        assert tuple(_riferimento(registry, 'studio-nuovo')) == (1, str((creazione / 'studio.db').resolve()))
+        assert (creazione / 'studio.db').read_bytes() == prima and (creazione / 'manifest.json').is_file()
+        assert not deploy.exists()  # nessun secondo backup inutile
+    finally:
+        registry.close()
+
+
+def test_studio_vecchio_poi_deploy_riusa_il_backup_del_deploy(tmp_path):
+    from pct.registro_letture import RegistroLetture
+    from web.services.receipt_archive_runtime import prepare_archive_receipts
+
+    registry = RegistroLetture(tmp_path / 'readings.db')
+    try:
+        put(registry, 'one')
+        deploy = tmp_path / 'backup' / 'receipt-query-index-20261017' / 'study-a' / 'letture'
+        first = prepare_archive_receipts(registry, 'study-a', deploy)
+        impronta = (deploy / 'manifest.json').read_text()
+        second = prepare_archive_receipts(registry, 'study-a', deploy)
+        assert first['backup'] == second['backup'] == str((deploy / 'studio.db').resolve())
+        assert (deploy / 'manifest.json').read_text() == impronta
+        assert tuple(_riferimento(registry, 'study-a')) == (1, str((deploy / 'studio.db').resolve()))
+    finally:
+        registry.close()
+
+
+@pytest.mark.parametrize('manomissione', ['contenuto', 'manifesto_assente', 'backup_assente', 'altro_archivio', 'collegamento'])
+def test_backup_della_creazione_manomesso_continua_a_bloccare(tmp_path, manomissione):
+    import json
+
+    from web.services.receipt_archive_runtime import prepare_archive_receipts
+
+    registry, creazione = _studio_creato(tmp_path)
+    try:
+        snapshot, manifest = creazione / 'studio.db', creazione / 'manifest.json'
+        registrato = str(snapshot.resolve())
+        if manomissione == 'contenuto':
+            data = bytearray(snapshot.read_bytes())
+            data[-1] ^= 0xFF
+            snapshot.write_bytes(bytes(data))  # stessa dimensione, impronta diversa
+        elif manomissione == 'manifesto_assente':
+            manifest.rename(creazione / 'manifest.tolto')
+        elif manomissione == 'backup_assente':
+            snapshot.rename(creazione / 'studio.tolto')
+        elif manomissione == 'altro_archivio':
+            value = json.loads(manifest.read_text())
+            value['source'] = str(tmp_path / 'altro' / 'registro_letture.db')
+            manifest.write_text(json.dumps(value))
+        else:
+            copia = creazione / 'copia.db'
+            snapshot.rename(copia)
+            snapshot.symlink_to(copia)
+        deploy = tmp_path / 'backup' / 'receipt-query-index-20261017' / 'studio-nuovo' / 'letture'
+        with pytest.raises(ValueError, match='Backup di ripresa delle ricevute discordante'):
+            prepare_archive_receipts(registry, 'studio-nuovo', deploy)
+        # Nulla è stato creato, sostituito o cancellato, e il riferimento resta quello registrato.
+        assert not deploy.exists()
+        assert _riferimento(registry, 'studio-nuovo')[1] == registrato
+    finally:
+        registry.close()
+
+
+def test_catalogo_da_riprendere_con_riferimento_integro_non_resta_bloccato(tmp_path):
+    from web.services.fascicoli_list_events_runtime import registry_outbox_writer
+    from web.services.receipt_archive_runtime import prepare_archive_receipts
+
+    registry, creazione = _studio_creato(tmp_path)
+    try:
+        with registry_outbox_writer(registry) as conn:
+            conn.execute("UPDATE receipt_archive_query_owner SET ready=0,after_case='' WHERE tenant_id='studio-nuovo'")
+            conn.commit()
+        result = prepare_archive_receipts(registry, 'studio-nuovo', tmp_path / 'backup' / 'studio-nuovo' / 'letture')
+        assert result['phase'] == 'COMPLETED'
+        assert tuple(_riferimento(registry, 'studio-nuovo')) == (1, str((creazione / 'studio.db').resolve()))
+    finally:
+        registry.close()

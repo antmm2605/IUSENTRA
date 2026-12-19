@@ -1,4 +1,5 @@
 """Consegna della proiezione delle ricevute tramite la outbox condivisa."""
+from pathlib import Path
 from types import SimpleNamespace
 
 from pct.query_projection_worker import deliver_pending
@@ -40,8 +41,19 @@ def _riarma_consegne(registry, tenant):
         conn.commit()
 
 
+def _riferimento_registrato(conn, registry, tenant):
+    """Riferimento di backup già registrato per lo studio; stringa vuota se non c'è ancora."""
+    postgres = registry.backend_kind == 'postgres'
+    exists = conn.execute("SELECT to_regclass('receipt_archive_query_owner')" if postgres else
+                          "SELECT name FROM sqlite_master WHERE type='table' AND name='receipt_archive_query_owner'").fetchone()
+    if not exists or not exists[0]:
+        return ''
+    row = conn.execute('SELECT backup_reference FROM receipt_archive_query_owner WHERE tenant_id=?', (tenant,)).fetchone()
+    return str(row[0]) if row and row[0] else ''
+
+
 def prepare_archive_receipts(registry, tenant, destination, *, max_batches=100):
-    from scripts.query_index_backup import verified_backup
+    from scripts.query_index_backup import existing_backup_verified, verified_backup
 
     if type(max_batches) is not int or not 1 <= max_batches <= 1000:
         raise ValueError('Budget di preparazione non valido.')
@@ -49,7 +61,20 @@ def prepare_archive_receipts(registry, tenant, destination, *, max_batches=100):
         adapter = SimpleNamespace(conn=conn, db_path=registry.db_path,
             backend_kind='postgresql' if registry.backend_kind == 'postgres' else 'sqlite',
             dsn=registry.postgres_dsn)
-        snapshot, _digest = verified_backup(adapter, destination)
+        # Il riferimento di ripresa vale dove è stato scritto la prima volta: la creazione dello studio lo
+        # registra nella cartella dello studio (pct/tenant.py), il deploy in <backup-dir>/<studio>/letture.
+        # Un riferimento diverso da quello del deploy non è un errore se quel backup esiste ancora ed è
+        # integro (manifesto dello stesso archivio, dimensione, impronta): si conserva quel riferimento e non
+        # si crea un secondo backup. Vale anche per un catalogo da riprendere (per esempio dopo un cambio del
+        # lettore), altrimenti lo studio resterebbe bloccato a ogni deploy. Manomesso o mancante: si blocca.
+        registrato = _riferimento_registrato(conn, registry, tenant)
+        atteso = Path(destination).resolve() / ('studio.dump' if adapter.backend_kind == 'postgresql' else 'studio.db')
+        if registrato and Path(registrato) != atteso:
+            if not existing_backup_verified(adapter, registrato):
+                raise ValueError('Backup di ripresa delle ricevute discordante.')
+            snapshot = Path(registrato)
+        else:
+            snapshot, _digest = verified_backup(adapter, destination)
     with registry_outbox_writer(registry) as conn:
         install(conn, tenant, postgres=registry.backend_kind == 'postgres')
         row = conn.execute('SELECT ready,after_case,backup_reference FROM receipt_archive_query_owner WHERE tenant_id=?', (tenant,)).fetchone()

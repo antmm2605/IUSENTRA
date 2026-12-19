@@ -37,7 +37,7 @@ def lavorazione_agenda_http_payload(question: str) -> dict | None:
     from web.services.scadenza_proposta_accesso import proposta_scadenza_visibile
 
     def scadenza_consultabile(scadenza) -> bool:
-        if not scadenza or not proposta_scadenza_visibile(scadenza, get_fascicoli):
+        if not scadenza or not proposta_scadenza_visibile(scadenza):
             return False
         cliente = getattr(scadenza, "id_cliente", "")
         return not cliente or cliente_visibile(cliente)

@@ -298,72 +298,41 @@ async function capture(signal, overlap) {
   }
 }
 
-function numeroInLettere(value) {
-  const n = Number(value)
-  const unita = ['zero','uno','due','tre','quattro','cinque','sei','sette','otto','nove',
-    'dieci','undici','dodici','tredici','quattordici','quindici','sedici','diciassette','diciotto','diciannove']
-  if (n < 20) return unita[n]
-  if (n < 100) {
-    const decine = ['','','venti','trenta','quaranta','cinquanta','sessanta','settanta','ottanta','novanta']
-    const resto = n % 10
-    const base = decine[Math.floor(n/10)]
-    return (resto === 1 || resto === 8 ? base.slice(0,-1) : base) + (resto ? unita[resto] : '')
-  }
-  if (n < 1000) {
-    const resto = n % 100
-    const base = (n < 200 ? '' : unita[Math.floor(n/100)]) +
-      (resto === 8 || (resto >= 80 && resto < 90) ? 'cent' : 'cento')
-    return base + (resto ? numeroInLettere(resto) : '')
-  }
-  const scala = n < 1000000 ? 1000 : 1000000
-  const parte = Math.floor(n/scala)
-  const base = scala === 1000 ? (parte === 1 ? 'mille' : numeroInLettere(parte)+'mila')
-    : (parte === 1 ? 'un milione' : numeroInLettere(parte)+' milioni')
-  return base + (n % scala ? (scala === 1000 ? '' : ' ') + numeroInLettere(n % scala) : '')
-}
-
+// Sigle, fonti, organi e latino vengono dal dizionario dichiarato sul server (lex/voce_giuridica/dizionario.json),
+// esportato per il browser in lex-tts/dizionario-giuridico.js: qui non c'è nessun elenco scritto a parte.
+// Con la voce del server i numeri li dice per intero il server (lex.voce_giuridica.pronuncia), che è idempotente.
 function voceGiuridica(text) {
-  const sigle = {
-    'cpc':'codice di procedura civile', 'cpp':'codice di procedura penale',
-    'cc':'codice civile', 'cp':'codice penale', 'cpa':'codice del processo amministrativo',
-    'dlgs':'decreto legislativo', 'dl':'decreto legge', 'dpr':'decreto del Presidente della Repubblica',
-    'dpcm':'decreto del Presidente del Consiglio dei ministri', 'dm':'decreto ministeriale',
-    'dpm':'di pi emme', 'l':'legge', 'rg':'registro generale'
-  }
-  return text
-    .replace(/\bP\.\s*Q\.\s*M\b\.?/gi,'per questi motivi')
-    .replace(/\bC\.\s*T\.\s*U\b\.?/gi,'ci ti u')
-    .replace(/\bP\.?\s*E\.?\s*C\b\.?/g,'posta elettronica certificata')
-    .replace(/\bdisp\.\s*att\./gi,'disposizioni di attuazione')
-    .replace(/\bR\.?\s*G\.?\s*(?:n\.?\s*)?(\d{1,8})\s*\/\s*((?:19|20)\d\d)\b/gi,
-      (_,numero,anno) => 'registro generale numero '+numeroInLettere(numero)+' dell’anno '+numeroInLettere(anno))
-    .replace(/\b(?:d\.?\s*(?:p\.?\s*c\.?\s*m|p\.?\s*[rm]|lgs|[lm])|l)\.?(?=\s*(?:n\.\s*)?\d)/gi,
-      key => sigle[key.replace(/[\s.]/g,'').toLowerCase()]+' ')
-    .replace(/\b(decreto [a-zà ]+?|legge)\s+(?:n\.\s*)?(\d{1,6})\/((?:19|20)\d\d)\b/gi,
-      '$1 numero $2 del $3')
-    .replace(/\b(?:c\.\s*(?:p\.\s*[cpa]|[pc])|cpc|cpp|cpa|r\.?\s*g)\b\.?/gi,
-      key => sigle[key.replace(/[\s.]/g,'').toLowerCase()])
-    .replace(/\bartt\.\s*(?=\d)/gi,'articoli ')
-    .replace(/\bart\.\s*(?=\d)/gi,'articolo ')
-    .replace(/\bco\.\s*(?=\d)/gi,'comma ')
-    .replace(/\bn\.\s*(?=\d)/gi,'numero ')
-    .replace(/(\d)-(bis|ter|quater|quinquies|sexies)\b/gi,'$1 $2')
-    .replace(/\s+/g,' ').trim()
+  const pulito = String(text ?? '').replace(/\s+/g,' ').trim()
+  const lettore = globalThis.IusentraLegalSpeechNormalizer
+  return lettore?.expandLegalAbbreviations ? lettore.expandLegalAbbreviations(pulito) : pulito
 }
 
+// Porzioni di lettura: si taglia a fine frase; se la frase è più lunga di una porzione, alla pausa più forte
+// che c'è (punto e virgola o due punti, poi virgola) e solo in mancanza allo spazio. Mai dentro una parola.
 function speechChunk(remaining, first) {
   const characters = [...remaining]
-  let end = Math.min(characters.length,300)
+  const massimo = 300
+  const pausa = (segni,da,a)=>{
+    for (let i=Math.min(a,characters.length-2); i>=da; i--)
+      if (segni.includes(characters[i]) && characters[i+1]===' ') return i+1
+    return -1
+  }
+  let end = characters.length
   if (first && characters.length > 155) {
     // Avvia la voce alla prima pausa naturale, senza spezzare numeri o sigle.
-    const pause = characters.findIndex((c,i)=>i>=60 && i<180 && '.?!;'.includes(c) && characters[i+1]===' ')
-    if (pause >= 0) end = pause+1
+    const prima = characters.findIndex((c,i)=>i>=60 && i<180 && '.?!;'.includes(c) && characters[i+1]===' ')
+    if (prima >= 0) end = prima+1
   }
-  if (characters.length > end && end===300) {
-    const boundary = characters.slice(0,end).lastIndexOf(' ')
-    if (boundary > 150) end = boundary
+  if (end > massimo) {
+    end = pausa('.?!',100,massimo-1)
+    if (end < 0) end = pausa(';:',120,massimo-1)
+    if (end < 0) end = pausa(',',150,massimo-1)
+    if (end < 0) {
+      const spazio = characters.slice(0,massimo).lastIndexOf(' ')
+      end = spazio > 150 ? spazio : massimo
+    }
   }
-  return [characters.slice(0,end).join(''),characters.slice(end).join('').trim()]
+  return [characters.slice(0,end).join('').trim(),characters.slice(end).join('').trim()]
 }
 
 async function prepareSpeech(ctx,remaining,signal,first) {

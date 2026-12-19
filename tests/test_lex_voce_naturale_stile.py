@@ -162,7 +162,8 @@ def test_pausa_naturale_fra_le_frasi_nel_processo_audio():
     pezzo = SimpleNamespace(sample_rate=22050, sample_width=2, sample_channels=1, audio_int16_bytes=bytes(22050 * 2))
 
     class _Motore:
-        def synthesize(self, testo):
+        def synthesize(self, testo, syn_config=None):
+            self.detto = testo
             return [pezzo] * (testo.count(".") or 1)
 
         def synthesize_wav(self, testo, file, syn_config=None):
@@ -173,6 +174,7 @@ def test_pausa_naturale_fra_le_frasi_nel_processo_audio():
 
     voce = Synthesis.__new__(Synthesis)
     voce.tts, voce.fixed, voce.sentence_pause_ms = _Motore(), None, 200
+    voce.spoken = None
 
     def durata(wav: bytes) -> float:
         with wave.open(io.BytesIO(wav)) as file:
@@ -181,3 +183,23 @@ def test_pausa_naturale_fra_le_frasi_nel_processo_audio():
     assert durata(voce.synth("Prima frase. Seconda frase. Terza frase.")) == pytest.approx(3.4, abs=0.01)
     assert durata(voce.synth("Una sola frase.")) == pytest.approx(1.0, abs=0.01)
     assert durata(voce.synth("Prima frase. Seconda frase.", fixture=True)) == pytest.approx(2.0, abs=0.01)
+
+
+def test_una_sola_fonte_di_verita_il_dizionario_del_browser_e_generato_da_quello_del_server():
+    from pathlib import Path
+
+    from lex.voce_giuridica import dizionario, esporta
+
+    assert esporta.allineato(), "rigenerare con: python -m lex.voce_giuridica.esporta"
+    dati = esporta.dati_per_il_browser()
+    assert len(dati["sigle"]) == sum(len(v.scritto) for v in dizionario.voci())
+    assert len(dati["latino"]) == len(dizionario.carica()["latino"])
+    radice = Path(__file__).resolve().parents[1]
+    colloquio = (radice / "web/static/js/lex-colloquio.js").read_text(encoding="utf-8")
+    lettore = (radice / "web/static/js/lex-tts/legal-speech-normalizer.js").read_text(encoding="utf-8")
+    # Nel browser non restano elenchi di sigle scritti a mano.
+    assert "codice di procedura civile" not in colloquio and "codice di procedura civile" not in lettore
+    assert "IusentraDizionarioGiuridico" in lettore and "expandLegalAbbreviations" in colloquio
+    for pagina in ("base.html", "react_shell.html", "piattaforma_shell.html", "portale_token_shell.html"):
+        testo = (radice / "web/templates" / pagina).read_text(encoding="utf-8")
+        assert testo.index("lex-tts/dizionario-giuridico.js") < testo.index("lex-tts/legal-speech-normalizer.js"), pagina

@@ -5,6 +5,15 @@ import pathlib
 import wave
 
 
+def _env_float(name, low, high):
+    """Optional voice setting: unset or invalid keeps the voice model default."""
+    try:
+        value = float(os.environ[name])
+    except (KeyError, ValueError):
+        return None
+    return value if low <= value <= high else None
+
+
 class Synthesis:
     def __init__(self, *, voice_path=None):
         from piper import PiperVoice
@@ -16,6 +25,11 @@ class Synthesis:
         self.fixed = SynthesisConfig(noise_scale=0, noise_w_scale=0)
         # Pausa fra una frase e la successiva: la voce da sola lascia circa 0,2 s, in una telefonata se ne sentono 0,4.
         self.sentence_pause_ms = max(0, min(800, int(os.environ.get("LEX_VOICE_SENTENCE_PAUSE_MS", "200"))))
+        # Regolazioni facoltative della voce: senza variabili restano i valori del modello. Il riascolto automatico
+        # del 18/12/2026 non ha misurato vantaggi da velocità o variabilità diverse (CALIBRAZIONE.md della prova).
+        self.spoken = SynthesisConfig(length_scale=_env_float("LEX_VOICE_LENGTH_SCALE", 0.8, 1.4),
+                                      noise_scale=_env_float("LEX_VOICE_NOISE_SCALE", 0.0, 1.0),
+                                      noise_w_scale=_env_float("LEX_VOICE_NOISE_W", 0.0, 1.0))
 
     def synth(self, text, *, fixture=False):
         output = io.BytesIO()
@@ -24,7 +38,7 @@ class Synthesis:
                 self.tts.synthesize_wav(text, file, syn_config=self.fixed if fixture else None)
             else:
                 first = True
-                for chunk in self.tts.synthesize(text):
+                for chunk in self.tts.synthesize(text, syn_config=self.spoken):
                     if first:
                         file.setframerate(chunk.sample_rate)
                         file.setsampwidth(chunk.sample_width)

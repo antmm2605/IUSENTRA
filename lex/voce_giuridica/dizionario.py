@@ -34,8 +34,12 @@ class Voce:
     fine_frase: bool = False
 
 
-def _regola(forma: str, voce: Voce) -> str:
-    """Espressione regolare di una forma scritta: il punto ammette uno spazio dopo, la forma non sta dentro una parola."""
+def parti_regola(forma: str, voce: Voce) -> tuple[bool, str, str]:
+    """Regola di una forma scritta in tre parti: (va cercata a inizio parola, corpo, condizione su ciò che segue).
+
+    Il punto ammette uno spazio dopo e la forma non sta dentro una parola. Le tre parti servono anche
+    all'esportazione per il browser (``esporta.py``), che scrive il confine di parola senza «lookbehind».
+    """
     pezzi = []
     for carattere in forma:
         if carattere == ".":
@@ -49,13 +53,17 @@ def _regola(forma: str, voce: Voce) -> str:
         corpo = corpo[:-3]
     else:
         corpo += r"(?![\wÀ-ÿ])"
-    prima = r"(?<![\wÀ-ÿ.])" if forma[0].isalnum() else ""
     dopo = ""
     if voce.prima_di_numero:
         dopo = _DATA_DOPO if voce.categoria in {"fonti", "provvedimenti"} else _NUMERO_DOPO
     elif voce.prima_di_maiuscola:
         dopo = r"(?=\s*[A-ZÀ-Ý])"
-    return prima + corpo + dopo
+    return forma[0].isalnum(), corpo, dopo
+
+
+def _regola(forma: str, voce: Voce) -> str:
+    a_inizio_parola, corpo, dopo = parti_regola(forma, voce)
+    return (r"(?<![\wÀ-ÿ.])" if a_inizio_parola else "") + corpo + dopo
 
 
 @lru_cache(maxsize=1)

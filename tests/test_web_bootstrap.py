@@ -1225,6 +1225,7 @@ def test_lex_assistant_usa_componente_esterno_e_posizione_persistente():
     for script_name in (
         "quality-presets",
         "voice-profiles",
+        "dizionario-giuridico",
         "legal-speech-normalizer",
         "browser-speech-engine",
         "supertonic-engine",

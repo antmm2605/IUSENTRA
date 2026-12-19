@@ -78,48 +78,81 @@
     return cleanSpaces(clean);
   }
 
+  // Sigle, fonti, organi, abbreviazioni e latinismi NON sono scritti qui: vengono dal dizionario dichiarato
+  // del server (lex/voce_giuridica/dizionario.json), esportato in lex-tts/dizionario-giuridico.js.
+  // Una sola fonte di verità: per aggiungere una voce si aggiorna quel file e si rigenera l'esportazione.
+  var compiledDictionary = null;
+
+  function escapeForRegExp(value) {
+    return text(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
+  function legalDictionary() {
+    var data = root.IusentraDizionarioGiuridico || null;
+    if (!data) {
+      return null;
+    }
+    if (compiledDictionary && compiledDictionary.versione === data.versione) {
+      return compiledDictionary;
+    }
+    var suffixes = Object.keys(data.suffissi || {}).sort(function (a, b) { return b.length - a.length; });
+    var spokenSuffixes = suffixes.map(function (key) { return escapeForRegExp(data.suffissi[key]); })
+      .sort(function (a, b) { return b.length - a.length; });
+    compiledDictionary = {
+      versione: data.versione,
+      sigle: (data.sigle || []).map(function (voice) {
+        return { rule: new RegExp(voice.r, voice.i ? 'gi' : 'g'), spoken: voice.d, closesSentence: voice.f };
+      }),
+      latino: (data.latino || []).map(function (voice) {
+        return {
+          rule: new RegExp('(^|[^\\wÀ-ÿ])' + escapeForRegExp(voice[0]).replace(/ /g, '\\s+') + '(?![\\wÀ-ÿ])', 'gi'),
+          spoken: voice[1],
+        };
+      }),
+      suffissi: data.suffissi || {},
+      suffixRule: new RegExp('(\\d+)\\s*[-–]?\\s*(' + suffixes.join('|') + ')\\b(?:\\s*\\.\\s*(\\d+))?', 'gi'),
+      preposizioni: data.preposizioni || {},
+      citationRule: new RegExp('\\b(articol[oi]\\s+\\d+(?:\\s+(?:' + spokenSuffixes.join('|') + '))?(?:\\s+punto\\s+\\d+)?'
+        + '(?:(?:\\s*,\\s*|\\s+ed?\\s+)(?:comma\\s+|numero\\s+)?\\d+(?:\\s+(?:' + spokenSuffixes.join('|') + '))?)*)[\\s,]+('
+        + Object.keys(data.preposizioni || {}).join('|') + ')\\b', 'g'),
+    };
+    return compiledDictionary;
+  }
+
   function expandLegalAbbreviations(value) {
     var clean = text(value);
-    var rules = [
-      [/\bdisp\.\s*att\.\s*c\.p\.c\./gi, 'disposizioni di attuazione del codice di procedura civile'],
-      [/\bCass\.\s*civ\./g, 'Cassazione civile'],
-      [/\bCass\.\s*pen\./g, 'Cassazione penale'],
-      [/\bSez\.\s*Un\./g, 'Sezioni Unite'],
-      [/\bCons\.\s*Stato\b/g, 'Consiglio di Stato'],
-      [/\bCorte\s+App\./g, "Corte d'appello"],
-      [/\bD\.Lgs\./g, 'decreto legislativo'],
-      [/\bD\.P\.R\./g, 'decreto del Presidente della Repubblica'],
-      [/\bD\.L\./g, 'decreto legge'],
-      [/\bc\.p\.p\./gi, 'codice di procedura penale'],
-      [/\bc\.p\.c\./gi, 'codice di procedura civile'],
-      [/\bc\.c\./gi, 'codice civile'],
-      [/\bc\.p\./gi, 'codice penale'],
-      [/\bCass\./g, 'Cassazione'],
-      [/\bTrib\./g, 'Tribunale'],
-      [/\bCost\./g, 'Costituzione'],
-      [/\bartt\./gi, 'articoli'],
-      [/\bart\./gi, 'articolo'],
-      [/\bco\./gi, 'comma'],
-      [/\bnn\./gi, 'numeri'],
-      [/\bn\.\s*(\d+)\s*\/\s*(\d{4})/gi, 'numero $1 del $2'],
-      [/\bn\.\s*(\d+)/gi, 'numero $1'],
-      [/\bL\.\s*(\d+)\s*\/\s*(\d{4})/g, 'legge $1 del $2'],
-      [/\bR\.G\.N\.R\./gi, 'registro generale notizie di reato'],
-      [/\bR\.G\./gi, 'ruolo generale'],
-      [/\bRG\b/g, 'ruolo generale'],
-      [/\bPEC\b/g, 'pec'],
-      [/\bPCT\b/g, 'processo civile telematico'],
-      [/\bPST\b/g, 'portale dei servizi telematici'],
-      [/\bPAT\b/g, 'processo amministrativo telematico'],
-      [/\bPTT\b/g, 'processo tributario telematico'],
-      [/\bTAR\b/g, 'Tar'],
-      [/\bCNF\b/g, 'Consiglio Nazionale Forense'],
-      [/\bCEDU\b/g, "Convenzione europea dei diritti dell'uomo"],
-    ];
-    rules.forEach(function (rule) {
-      clean = clean.replace(rule[0], rule[1]);
+    var dictionary = legalDictionary();
+    if (!dictionary) {
+      return cleanSpaces(clean);
+    }
+    dictionary.sigle.forEach(function (voice) {
+      clean = clean.replace(voice.rule, function (match, before, written, offset, whole) {
+        var after = whole.slice(offset + match.length);
+        var closes = voice.closesSentence && /\.$/.test(written) && /^(?:\s+[A-ZÀ-Ý«“"]|\s*$)/.test(after);
+        var spoken = voice.spoken;
+        if (/^[A-ZÀ-Ý]/.test(written) && /(?:^|[.!?]\s+)$/.test(whole.slice(0, offset) + before)) {
+          spoken = spoken.charAt(0).toUpperCase() + spoken.slice(1);
+        }
+        return before + spoken + (closes ? '.' : '');
+      });
     });
-    clean = clean.replace(/\b(articolo|articoli)\s+(\d+)\s+(codice)\b/gi, '$1 $2 del $3');
+    clean = clean.replace(/\b[Tt]rib\.\s+(?:di\s+)?(?=[A-ZÀ-Ý])/g, 'Tribunale di ');
+    clean = clean.replace(dictionary.suffixRule, function (_match, number, suffix, sub) {
+      return number + ' ' + dictionary.suffissi[suffix.toLowerCase()] + (sub ? ' punto ' + sub : '');
+    });
+    dictionary.latino.forEach(function (voice) {
+      clean = clean.replace(voice.rule, function (match, before) {
+        var written = match.slice(before.length);
+        return before + (/^[A-ZÀ-Ý]/.test(written) ? voice.spoken.charAt(0).toUpperCase() + voice.spoken.slice(1) : voice.spoken);
+      });
+    });
+    clean = clean.replace(dictionary.citationRule, function (_match, citation, source) {
+      return citation + ' ' + dictionary.preposizioni[source] + ' ' + source;
+    });
+    clean = clean.replace(/(^|[^\d\/])(\d{1,7})\s?\/\s?((?:19|20)\d\d)(?![\d\/])/g, function (match, before, number, year, offset, whole) {
+      var already = /numer[oi]\s*$/i.test(whole.slice(0, offset) + before);
+      return before + (already ? '' : 'numero ') + number + ' del ' + year;
+    });
     return cleanSpaces(clean);
   }
 

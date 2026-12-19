@@ -40,6 +40,9 @@
   {# Il parametro di versione avvia il modulo (main.tsx) e rinnova la cache a ogni rilascio. #}
   <script type="module" src="{{ js_file }}?v={{ app_version }}"></script>
   {% endfor %}
+  {# Pronuncia giuridica del colloquio: dizionario dichiarato sul server e lettore che lo applica. #}
+  <script src="/static/js/lex-tts/dizionario-giuridico.js?v={{ app_version }}" defer></script>
+  <script src="/static/js/lex-tts/legal-speech-normalizer.js?v={{ app_version }}" defer></script>
   {% if stato != "scaduto" %}{% include "_lex_colloquio.html" %}{% endif %}
 </body>
 </html>

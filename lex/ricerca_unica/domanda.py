@@ -32,6 +32,13 @@ _ESTREMI = re.compile(rf"(?<![a-z0-9])(?:(?P<tipo>{_TIPO})\s+)?(?:n\s+)?(?P<num>
 _ESTREMI_DEL = re.compile(rf"(?<![a-z0-9])(?P<tipo>{_TIPO})\s+(?:n\s+)?(?P<num>\d{{1,5}})\s+del\s+(?:\d{{1,2}}\s+[a-z]+\s+)?(?P<anno>\d{{4}})(?![0-9])")
 # Regolamenti UE per estremi: «regolamento (UE) 2016/679», «reg. CE 1896/2006», «Reg. UE n. 1215/2012».
 _REGOLAMENTO_UE = re.compile(r"(?<![a-z0-9])(?:regolamento|reg)\s+(?:(?:ue|ce|cee)\s+)?(?:n\s+)?(?P<a>\d{1,4})\s*/\s*(?P<b>\d{1,4})(?![0-9])")
+# Direttive europee per estremi: l'anno viene prima del numero («direttiva 2011/83/UE», «dir. 93/13/CEE»,
+# «direttiva (UE) 2019/771»). Senza questa lettura «2011/83» diventava l'atto n. 2011 del 1983.
+_DIRETTIVA_UE = re.compile(r"(?<![a-z0-9])(?:direttiva|dir)\s+(?:(?:ue|ce|cee)\s+)?(?:n\s+)?(?P<anno>(?:19|20)\d\d|\d{2})\s*/\s*"
+                           r"(?P<num>\d{1,4})(?:\s*/\s*(?P<sigla>ue|cee|ce))?(?![0-9])")
+# La Corte costituzionale abbreviata («Corte cost.», «C. cost.») contiene «cost», che da solo è la Costituzione:
+# la corte va riconosciuta prima dei nomi degli atti.
+_CONSULTA = re.compile(r"(?<![a-z0-9])(?:corte costituzionale|corte cost|c cost)(?![a-z0-9])")
 # «TUE» scritto in maiuscolo (sigla del Trattato sull'Unione europea): in minuscolo è il possessivo («le tue spese»).
 _SIGLA_TUE = re.compile(r"(?<![A-Za-z])T\.?U\.?E\.?(?![A-Za-z])")
 _MESI = "gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre"
@@ -151,6 +158,10 @@ def leggi_domanda(testo: str) -> Domanda:
     from lex.testi_ufficiali import riconosci_sentenza
 
     sentenza = riconosci_sentenza(str(testo or ""))
+    m = _CONSULTA.search(resto)
+    if m:
+        d.corte = "consulta"
+        resto = _togli(resto, *m.span())
     nomi = trova_nomi(resto)
     if nomi:
         d.atto = nomi[0][0]
@@ -170,11 +181,29 @@ def leggi_domanda(testo: str) -> Domanda:
         m = re.search(rf"(?<![0-9]){re.escape(sentenza.numero)}\s*/\s*{sentenza.anno}", resto)
         if m:
             resto = _togli(resto, *m.span())
+    if d.corte == "consulta" and not d.sentenza and not d.atto:
+        # «C. cost., ord. n. 207/2018»: accanto alla Corte costituzionale numero e anno sono quelli della pronuncia.
+        m = re.search(r"(?<![0-9/])(\d{1,5})\s*/\s*((?:19|20)\d\d)(?![0-9/])", resto)
+        if m:
+            d.sentenza = (str(int(m.group(1))), m.group(2))
+            resto = _togli(resto, *m.span())
     if not d.atto and not d.sentenza:
         m = _REGOLAMENTO_UE.search(resto)
         noto = atto_per_estremi(m.group("a"), m.group("b")) if m else None
         if noto is not None:
             d.atto = noto
+            resto = _togli(resto, *m.span())
+    if not d.atto and not d.sentenza:
+        m = _DIRETTIVA_UE.search(resto)
+        if m:
+            anno, numero = _anno4(m.group("anno")), str(int(m.group("num")))
+            noto = atto_per_estremi(numero, anno)
+            if noto is not None and noto.tipo.startswith("unione.europea"):
+                d.atto = noto
+            else:
+                sigla = (m.group("sigla") or ("cee" if int(anno) < 1994 else "ce" if int(anno) < 2010 else "ue")).upper()
+                d.estremi = ("direttiva", numero, anno)
+                d.sigla_estremi = f"Direttiva {m.group('anno')}/{numero}/{sigla}"
             resto = _togli(resto, *m.span())
     if not d.atto and _SIGLA_TUE.search(str(testo or "")):
         d.atto = PER_CHIAVE["trattato_ue"]
@@ -183,7 +212,7 @@ def leggi_domanda(testo: str) -> Domanda:
             resto = _togli(resto, *m.span())
     if not d.sentenza:
         m = _ESTREMI_UFFICIALI.search(resto) or _ESTREMI_DEL.search(resto) or _ESTREMI.search(resto)
-        if m and not d.atto:
+        if m and not d.atto and not d.estremi:
             parte, sigla = _tipo_da_scritto(m.group("tipo") or "")
             anno = _anno4(m.group("anno"))
             noto = atto_per_estremi(m.group("num"), anno)

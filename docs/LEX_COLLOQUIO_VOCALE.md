@@ -92,3 +92,21 @@ Test: `tests/test_lex_voce_giuridica_pronuncia.py` (226 letture per categoria pi
 - **Accesso.** Ogni comando che riceve una pratica dalla pagina, dal contesto o dal nome detto verifica prima che l'utente possa accedere al fascicolo; senza accesso la risposta è generica e senza nomi.
 - **Limiti.** Depositi e invii sui portali restano in preparazione. Il riassunto dipende dal testo salvato del documento: per una scansione senza testo o per il messaggio di deposito dice che non trova passaggi certi. La correzione non vale per PDF e atti firmati.
 - **Test.** `tests/test_lex_segretaria_saluto.py`, `tests/test_lex_segretaria_capacita.py` (dall'endpoint reale con un motore di Lex AI finto; due guardie falliscono se un'azione che scrive non chiede conferma).
+
+### Una sola fonte di verità anche nel browser (18/12/2026)
+
+`python -m lex.voce_giuridica.esporta` genera `web/static/js/lex-tts/dizionario-giuridico.js` dal dizionario del
+server (`--check` per verificare l'allineamento; lo controlla anche `tests/test_lex_voce_naturale_stile.py`). Il
+lettore della chat (`lex-tts/legal-speech-normalizer.js`, `expandLegalAbbreviations`) e `voceGiuridica` del
+colloquio leggono solo quel file: nel browser non c'è più nessun elenco di sigle scritto a mano. Dopo ogni modifica
+a `dizionario.json` si rigenera il file e lo si mette nello stesso commit. `speechChunk` chiude le porzioni di
+lettura a fine frase (poi a punto e virgola, due punti, virgola; allo spazio solo in mancanza).
+
+### Chiarezza della voce (18/12/2026)
+
+Misurata con il riascolto automatico locale sui 28 audio di prova
+(`~/iusentra-controlli/misure/voce-20261218/CALIBRAZIONE.md`). Tre interventi: i numeri lunghi arrivano alla voce
+a gruppi staccati (`scandisci`: «seicento trentatré», perché la parola unica ha un solo accento e si confonde); la
+«r» che apre una frase viene data a Piper come vibrante piena (`_clear_initial_r` nel processo audio, spegnibile
+con `LEX_VOICE_STRONG_INITIAL_R=0`); velocità e variabilità della voce si regolano con `LEX_VOICE_LENGTH_SCALE`,
+`LEX_VOICE_NOISE_SCALE` e `LEX_VOICE_NOISE_W` (senza variabili valgono i valori del modello).

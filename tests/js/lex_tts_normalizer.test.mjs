@@ -6,6 +6,8 @@ const source = readFileSync(new URL('../../web/static/js/lex-tts/legal-speech-no
 const context = { globalThis: {}, console }
 context.globalThis = context
 vm.createContext(context)
+// Il dizionario è quello dichiarato sul server, esportato per il browser: il normalizzatore non ha elenchi propri.
+vm.runInContext(readFileSync(new URL('../../web/static/js/lex-tts/dizionario-giuridico.js', import.meta.url), 'utf8'), context)
 vm.runInContext(source, context)
 
 const normalizer = context.IusentraLegalSpeechNormalizer
@@ -43,7 +45,7 @@ const datesAndMoney = normalizer.normalizeLegalSpeechText('Udienza 15/05/2026. I
 })
 assert.match(datesAndMoney, /quindici maggio duemila ventisei/)
 assert.match(datesAndMoney, /mille duecento cinquanta euro e cinquanta centesimi/)
-assert.match(datesAndMoney, /decreto legislativo 231\/2001/)
+assert.match(datesAndMoney, /Decreto legislativo numero duecento trentuno del duemila uno/)
 
 const prosody = normalizer.normalizeLegalSpeechText(
   'Attenzione, verifica i termini: 10 giorni? S\u00ec! Importo \u20ac 1.250,50; interessi 12,5%. Udienza ore 14:30.',
@@ -74,3 +76,15 @@ assert.match(accents, /pi\u00f9 tardi/)
 assert.match(accents, /cos\u00ec va bene\?/)
 
 console.log('lex_tts_normalizer.test.mjs OK')
+
+// Stesse voci del server: codici con preposizione, suffissi, organi, sigle del processo e latino con l'accento.
+const dizionario = normalizer.normalizeLegalSpeechText(
+  'Ex art. 473-bis.30 c.p.c. e art. 24 Cost.: il G.I.P., sentito il P.M., dispone la CTU. Sussistono fumus boni iuris e periculum in mora (Corte cost. n. 75/2019).',
+  { maxAutoReadChars: 2000 }
+)
+assert.match(dizionario, /articolo quattrocento settantatre bis punto trenta del codice di procedura civile/)
+assert.match(dizionario, /articolo ventiquattro della Costituzione/)
+assert.match(dizionario, /giudice per le indagini preliminari, sentito il pubblico ministero, dispone la ci ti u/)
+assert.match(dizionario, /fùmus bòni iùris e perìculum in mòra/)
+assert.match(dizionario, /Corte costituzionale numero settantacinque del duemila diciannove/)
+assert.equal(normalizer.expandLegalAbbreviations('art. 2051 c.c.'), 'articolo 2051 del codice civile.')

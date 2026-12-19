@@ -47,7 +47,7 @@ test('La voce prepara il seguito durante la lettura e si ferma dopo una interruz
 async function microphone(overlap) {
   const sent = [], stopped = [], port = {close(){}}
   const controller = new AbortController(), signal = controller.signal
-  const capture = runInNewContext(code.slice(code.indexOf('let echoVerified'),code.indexOf('function numeroInLettere'))+'\ncapture',{
+  const capture = runInNewContext(code.slice(code.indexOf('let echoVerified'),code.indexOf('function voceGiuridica'))+'\ncapture',{
     send:{},status:{},moduleReady:true,
     audioContext:()=>({sampleRate:16000,audioWorklet:{},createMediaStreamSource:()=>({connect(){},disconnect(){}})}),
     navigator:{mediaDevices:{getUserMedia:async()=>({getTracks:()=>[{getSettings:()=>({echoCancellation:true}),stop(){}}]})}},
@@ -161,7 +161,7 @@ async function attesaVocale({eco=true,voce=true,verificato=true,ritardo=false,pr
       finish=()=>resolve({ok:true,json:async()=>({ok:true,text:'risposta precedente',context:'superato'})})
     }),
   }
-  const api=runInNewContext(code.slice(code.indexOf('let echoVerified'),code.indexOf('function numeroInLettere'))+
+  const api=runInNewContext(code.slice(code.indexOf('let echoVerified'),code.indexOf('function voceGiuridica'))+
     code.slice(code.indexOf('function waitingForAnswer'),code.indexOf('async function listen()'))+
     '\nechoVerified='+verificato+';({ask,context:()=>conversation})',env)
   const pending=api.ask(prima,voce)
@@ -337,4 +337,39 @@ test('Il rumore costante della stanza non trattiene il turno: la pausa si ricono
   feed(30,.06)             // la domanda
   feed(19,.016)            // pausa naturale con lo stesso rumore di fondo
   assert.equal(sent.length,1)
+})
+
+test('Le porzioni di lettura si chiudono a fine frase, non a metà',()=>{
+  const {speechChunk} = runInNewContext(
+    code.slice(code.indexOf('function speechChunk'),code.indexOf('async function prepareSpeech'))+'\n;({speechChunk})')
+  const frase = n=>'Il termine per proporre appello decorre dalla notificazione della sentenza numero '+n+'.'
+  const testo = [1,2,3,4,5,6].map(frase).join(' ')
+  const porzioni = []
+  let resto = testo, prima = true
+  while (resto) { const [detta,avanzo] = speechChunk(resto,prima); porzioni.push(detta); resto = avanzo; prima = false }
+  assert.equal(porzioni.join(' '),testo)
+  assert.ok(porzioni.length >= 2 && porzioni.every(p=>p.length<=300 && p.endsWith('.')))
+  // Una frase più lunga di una porzione si spezza alla pausa più forte, mai dentro una parola.
+  const lunga = 'Premesso che '+'il ricorrente ha depositato la memoria, '.repeat(9)+'si conclude per il rigetto.'
+  const [inizio,seguito] = speechChunk(lunga,false)
+  assert.ok(inizio.length<=300 && inizio.endsWith(',') && (inizio+' '+seguito)===lunga)
+  const senzaPause = 'parola '.repeat(80).trim()
+  const [a,b] = speechChunk(senzaPause,false)
+  assert.ok(a.length<=300 && a.endsWith('parola') && b.startsWith('parola'))
+  assert.deepEqual([...speechChunk('Breve risposta.',true)],['Breve risposta.',''])
+})
+
+test('La pronuncia nel browser usa il dizionario dichiarato sul server, senza elenchi propri',async()=>{
+  const {readFileSync} = await import('node:fs')
+  const tts = n=>readFileSync(new URL('../../web/static/js/lex-tts/'+n,import.meta.url),'utf8')
+  const ambiente = {}
+  ambiente.globalThis = ambiente
+  const {voceGiuridica} = runInNewContext(tts('dizionario-giuridico.js')+'\n'+tts('legal-speech-normalizer.js')+'\n'+
+    code.slice(code.indexOf('function voceGiuridica'),code.indexOf('function speechChunk'))+'\n;({voceGiuridica})',ambiente)
+  assert.equal(voceGiuridica('art. 2051 c.c.'),'articolo 2051 del codice civile.')
+  assert.equal(voceGiuridica('Il G.I.P. ha  sentito il P.M.'),'Il giudice per le indagini preliminari ha sentito il pubblico ministero')
+  assert.match(voceGiuridica('fumus boni iuris'),/fùmus bòni iùris/)
+  assert.doesNotMatch(code,/'cpc':'codice di procedura civile'/)
+  const senza = runInNewContext(code.slice(code.indexOf('function voceGiuridica'),code.indexOf('function speechChunk'))+'\n;({voceGiuridica})',{})
+  assert.equal(senza.voceGiuridica('  art. 1  c.c. '),'art. 1 c.c.')
 })

@@ -297,6 +297,8 @@ def leggi_stato_archivio_legale() -> dict[str, Any]:
 
 
 def leggi_pianificazioni() -> list[dict[str, Any]]:
+    from pct.scheduler_notturno.finestra_diurna import classifica
+
     repo = _repository()
     repo.upsert_default_jobs(current_app.config)
     latest = repo.latest_runs_by_job()
@@ -304,7 +306,9 @@ def leggi_pianificazioni() -> list[dict[str, Any]]:
     for job in repo.list_jobs():
         run = latest.get(job["job_id"])
         ultimo = _surface_run(run) if run is not None else None
-        jobs.append({**job, "latest_run": ultimo, "status": _job_status(job, ultimo)})
+        jobs.append({**job, "latest_run": ultimo, "status": _job_status(job, ultimo),
+                     # Fascia oraria: di giorno (08:00-20:00) partono solo i lavori ammessi (regola del 19/12/2026).
+                     "fascia": classifica(job["job_id"])})
     return jobs
 
 
@@ -362,6 +366,7 @@ def build_scheduler_admin_surface() -> dict[str, Any]:
         ],
         "registry_db": str(repo.db_path),
         "sequenza_notturna": leggi_sequenza_notturna(repo.db_path),
+        "finestra_diurna": leggi_finestra_diurna(),
         "semaforo_motori": leggi_semaforo_motori({str(j.get("job_id")): str(j.get("name") or "") for j in jobs}),
     }
 
@@ -411,6 +416,16 @@ def leggi_semaforo_motori(nomi: dict[str, str] | None = None) -> dict[str, Any]:
         }
     except Exception as exc:
         return {"testo": f"Semaforo dei motori non leggibile: {type(exc).__name__}"}
+
+
+def leggi_finestra_diurna() -> dict[str, Any]:
+    """Finestra diurna dichiarata (08:00-20:00) e fascia dei lavori tecnici che non hanno una pianificazione."""
+    try:
+        from pct.scheduler_notturno.finestra_diurna import stato_per_console
+
+        return stato_per_console()
+    except Exception as exc:  # la console resta leggibile anche se la configurazione non lo è
+        return {"errore": f"Finestra diurna non leggibile: {exc}"}
 
 
 def leggi_sequenza_notturna(db_path: Any = None) -> dict[str, Any]:

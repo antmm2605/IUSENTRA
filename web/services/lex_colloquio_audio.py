@@ -10,7 +10,12 @@ from flask import Response, current_app, jsonify, request, session
 
 from lex.voice_demo_host import WORKER_SOCKET, private_socket_ready
 
-_SLOTS = BoundedSemaphore(2)
+# Due code separate (19/12/2026): prima la sintesi e il riconoscimento dividevano due posti e la terza richiesta
+# riceveva subito 429; la chiamata passava allora alla voce di riserva del dispositivo, diversa da quella del server.
+# La sintesi (Piper) ha posti suoi e aspetta il proprio turno: non aspetta mai un riconoscimento.
+_SLOTS_RICONOSCIMENTO = BoundedSemaphore(2)
+_SLOTS_SINTESI = BoundedSemaphore(6)
+_ATTESA_SINTESI_SECONDI = 10.0
 
 
 def _client():
@@ -93,7 +98,9 @@ def audio_response():
             return error(400)
         if not text or len(text) > 400:
             return error(400)
-    if not _SLOTS.acquire(blocking=False):
+    sintesi = request.mimetype != "audio/wav"
+    slots = _SLOTS_SINTESI if sintesi else _SLOTS_RICONOSCIMENTO
+    if not (slots.acquire(timeout=_ATTESA_SINTESI_SECONDI) if sintesi else slots.acquire(blocking=False)):
         return error(429)
     try:
         worker = _client()
@@ -106,4 +113,4 @@ def audio_response():
     except (ImportError, OSError, RuntimeError, ValueError):
         return error(503)
     finally:
-        _SLOTS.release()
+        slots.release()

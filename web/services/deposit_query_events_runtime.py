@@ -20,6 +20,8 @@ def resume_deposit_query_events(app, *, limit=50):
             else:
                 g.multi_tenant_enabled, g.tenant_context_missing = False, False
             try:
+                from pct.proiezioni_a_evento import osserva
+                osserva(_presidio_db_path())
                 if not _presidio_db_path().is_file():
                     totals['not_migrated'] += 1
                     continue

@@ -143,6 +143,23 @@ def _ultimi_giri_utili(db_path: Any) -> dict[str, dict[str, Any]]:
     return {str(row["job_id"]): dict(row) for row in rows}
 
 
+def _in_pausa_diurna(job_id: str, adesso: datetime, tolleranza_minuti: int) -> bool:
+    """Il presidio non è ammesso di giorno e adesso è giorno, oppure la finestra diurna è finita da poco."""
+    try:
+        from pct.scheduler_notturno import finestra_diurna
+    except Exception:  # l'healthcheck resta leggero e non deve fallire per la configurazione della finestra
+        return False
+    if not finestra_diurna.attiva() or finestra_diurna.ammesso_di_giorno(job_id):
+        return False
+    if adesso.tzinfo is None:
+        adesso = adesso.replace(tzinfo=timezone.utc)
+    if finestra_diurna.in_finestra(adesso):
+        return True
+    fine = finestra_diurna.fine_della_finestra(adesso)
+    # Dopo le 20:00 di un giorno in cui la regola valeva: il presidio ha la propria tolleranza per ripartire.
+    return finestra_diurna.in_finestra(fine - timedelta(minutes=1)) and 0 <= (adesso - fine).total_seconds() / 60 <= tolleranza_minuti
+
+
 def presidio_heartbeat(
     registry_repo: Any,
     *,
@@ -201,12 +218,15 @@ def presidio_heartbeat(
         if not enabled:
             problema = ""
         elif not run:
-            problema = "mai eseguito su questo worker"
+            problema = "" if _in_pausa_diurna(job_id, adesso, tolleranza_minuti) else "mai eseguito su questo worker"
         elif status in {"failed", "missed"}:
             problema = f"ultima esecuzione: {status}"
         elif eta_minuti is None:
             problema = "ultima esecuzione senza data registrata"
-        elif not run.get("sequenza") and eta_minuti > tolleranza_minuti:
+        elif (not run.get("sequenza") and eta_minuti > tolleranza_minuti
+              # Presidio solo notturno (regola del 19/12/2026): dalle 08:00 alle 20:00 non gira per scelta, e dopo le
+              # 20:00 ha il tempo della propria tolleranza per ripartire. Non è un presidio fermo.
+              and not _in_pausa_diurna(job_id, adesso, tolleranza_minuti)):
             problema = f"ultima esecuzione {eta_minuti} minuti fa (tolleranza {tolleranza_minuti})"
         else:
             problema = ""

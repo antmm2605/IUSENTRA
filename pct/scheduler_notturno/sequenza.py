@@ -83,11 +83,13 @@ FASI: tuple[Fase, ...] = (
 )
 
 # Lavori leggeri o diurni che restano anche di giorno con il loro orario (la catena li esegue una volta in più).
+# Sono tutti nell'elenco dei lavori ammessi di giorno della finestra diurna (PEC, relate, avvisi).
 LAVORI_ANCHE_DI_GIORNO = frozenset({
     "mailbox_sync_runtime", "pec_audit_pipeline_workers", "poll_pec_cancelleria", "polling_esiti_deposito",
     "legal_notification_relata_presidio", "agenda_scadenziario_notifications",
 })
-# Lavori frequenti e pesanti: di giorno con il loro orario, di notte solo nella catena.
+# Lavori frequenti e pesanti: fuori dalla sequenza con il loro orario, di notte solo nella catena. Dal 19/12/2026
+# fra le 08:00 e le 20:00 non partono (pct/scheduler_notturno/finestra_diurna.py): restano le ore 20:00-21:30 e 07:30-08:00.
 LAVORI_FREQUENTI_PESANTI = frozenset({
     "pec_fascicolo_documenti_recupero", "archivio_letture_automatico", "fascicoli_document_economic_presidio",
     "workspace_intelligence_snapshot", "local_ai_maintenance",

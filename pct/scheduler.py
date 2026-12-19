@@ -2515,7 +2515,13 @@ def start_scheduler(app):
             try:
                 from web.services.daily_plan_runtime import run_daily_plan_for_all_tenants
 
-                scheduled_runs_enabled = _daily_plan_scheduled_runs_enabled()
+                from pct.scheduler_notturno import finestra_diurna
+
+                # Di giorno (08:00-20:00) il giro prende solo le richieste «Aggiorna» fatte a mano dall'avvocato: il
+                # ricalcolo automatico delle entità cambiate e il recupero dei piani mancanti sono notturni.
+                scheduled_runs_enabled = _daily_plan_scheduled_runs_enabled() and not finestra_diurna.in_finestra(
+                    _scheduler_rome_now(app)
+                )
                 ensure_today_snapshots = (
                     scheduled_runs_enabled
                     and _daily_plan_regular_recovery_due()
@@ -3324,9 +3330,14 @@ def start_scheduler(app):
                 try:
                     from web.services.archivio_letture_runtime import riprendi_eventi_lettura
 
+                    from pct.scheduler_notturno import finestra_diurna
+
                     governo_letture = app.extensions.get("notte_solo_letture_prioritarie")
+                    # Di giorno (08:00-20:00) si riprendono solo le letture nate da una PEC collegata o da un'azione
+                    # dell'avvocato: riletture, verifiche periodiche, storico delle proposte ed esperienza sono notturni.
+                    solo_prioritari = finestra_diurna.in_finestra() or bool(governo_letture and governo_letture())
                     ripresi = riprendi_eventi_lettura(
-                        app, **({"solo_prioritari": True} if governo_letture and governo_letture() else {}),
+                        app, **({"solo_prioritari": True} if solo_prioritari else {}),
                     )
                     if int(ripresi.get("avviati") or 0):
                         logger.info(
@@ -3370,13 +3381,24 @@ def start_scheduler(app):
             coalesce=True,
         )
 
-        def _fascicoli_list_projection_tick():
-            with app.app_context():
-                from web.services.fascicoli_list_events_runtime import resume_fascicoli_list_events
+        # Proiezioni a evento (pct/proiezioni_a_evento.py): il giro resta ogni 3 secondi, ma apre gli archivi degli
+        # studi solo quando uno di essi è cambiato; a studio fermo costa poche stat.
+        from pct.proiezioni_a_evento import Sentinella
 
-                result = resume_fascicoli_list_events(app)
-                if result['failed']:
-                    logger.error('[scheduler] Catalogo fascicoli: %d consegne da recuperare.', result['failed'])
+        sentinella_elenco = Sentinella("fascicoli_list_projection")
+        sentinella_depositi = Sentinella("deposit_query_projection")
+        sentinella_ricevute = Sentinella("receipt_archive_projection")
+
+        def _fascicoli_list_projection_tick():
+            def consegna():
+                with app.app_context():
+                    from web.services.fascicoli_list_events_runtime import resume_fascicoli_list_events
+
+                    return resume_fascicoli_list_events(app)
+
+            result = sentinella_elenco.esegui(consegna)
+            if result['failed']:
+                logger.error('[scheduler] Catalogo fascicoli: %d consegne da recuperare.', result['failed'])
 
         scheduler.add_job(
             _fascicoli_list_projection_tick,
@@ -3389,11 +3411,15 @@ def start_scheduler(app):
             from web.services.deposit_query_events_runtime import resume_deposit_query_events
             from web.services.receipt_archive_runtime import resume_receipt_archive_events
 
-            with app.app_context():
-                for resume in (resume_deposit_query_events, resume_receipt_archive_events):
-                    result = resume(app)
-                    if result['failed']:
-                        logger.error('[scheduler] Ricevute: %d consegne da recuperare.', result['failed'])
+            def consegna(resume):
+                with app.app_context():
+                    return resume(app)
+
+            for sentinella, resume in ((sentinella_depositi, resume_deposit_query_events),
+                                       (sentinella_ricevute, resume_receipt_archive_events)):
+                result = sentinella.esegui(lambda resume=resume: consegna(resume))
+                if result['failed']:
+                    logger.error('[scheduler] Ricevute: %d consegne da recuperare.', result['failed'])
 
         scheduler.add_job(_receipt_query_projection_tick, 'interval', seconds=3,
                           id='receipt_query_projection', replace_existing=True,
@@ -3531,6 +3557,14 @@ def start_scheduler(app):
         logger.error("[scheduler] Sequenza notturna non installata: %s", exc)
 
     try:
+        # Dalle 08:00 alle 20:00 partono solo PEC, avvisi, calendari e richieste a mano (regola del 19/12/2026).
+        from pct.scheduler_notturno.finestra_diurna import installa_finestra_diurna
+
+        app.extensions["finestra_diurna"] = installa_finestra_diurna(scheduler)
+    except Exception as exc:
+        logger.error("[scheduler] Finestra diurna non installata: %s", exc)
+
+    try:
         if registry_repo is not None:
             dispatch_requested_manual_runs(scheduler, app, registry_repo)
         from pct.scheduler_corsie import assegna_corsie
@@ -3541,8 +3575,17 @@ def start_scheduler(app):
     scheduler.start()
     # Salva il riferimento nell'app per consentire il reschedule dinamico
     app.config["PCT_SCHEDULER"] = scheduler
+    from pct.scheduler_notturno import finestra_diurna as _finestra_diurna
+
+    # Il recupero del piano dopo un riavvio è un precalcolo: di giorno parte solo se l'avvocato lo ha ammesso
+    # (IUSENTRA_FINESTRA_DIURNA_AMMESSI_EXTRA=daily_plan_startup_recovery) o lo chiede a mano dalla console.
+    _recupero_piano_consentito = (
+        not _finestra_diurna.in_finestra(_scheduler_rome_now(app))
+        or _finestra_diurna.ammesso_di_giorno("daily_plan_startup_recovery")
+    )
     if (
-        _daily_plan_regular_recovery_due()
+        _recupero_piano_consentito
+        and _daily_plan_regular_recovery_due()
         and _daily_plan_enabled()
         and _daily_plan_scheduled_runs_enabled()
         and _daily_plan_registry_recovery_enabled()

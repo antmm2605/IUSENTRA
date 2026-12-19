@@ -69,10 +69,12 @@ def _riga_job(job: dict[str, Any]) -> dict[str, Any]:
         x for x in (_t(ultimo.get("status_label")), data_ora(ultimo.get("finished_at") or ultimo.get("created_at")), _t(ultimo.get("message"))) if x
     ) if ultimo else "Nessun esito registrato"
     classe = "" if manuale_attiva else _t(stato.get("class"))
+    fascia = job.get("fascia") or {}
     return {
         "job": f"{_t(job.get('name'))} — {_t(job.get('description'))}" if _t(job.get("description")) else _t(job.get("name")),
         "schedule": f"{_t(job.get('schedule_label'))} · {'presidio di sistema' if job.get('built_in') else 'agente delegato'}",
         "state": _t(job.get("availability_label")) if manuale_attiva else _t(stato.get("label")),
+        "fascia": " — ".join(x for x in (_t(fascia.get("etichetta")), _t(fascia.get("motivo"))) if x),
         "last": esito_ultimo,
         "_tone": TONI_BADGE.get(classe, ""),
         "_actions": azioni,
@@ -122,6 +124,28 @@ def adatta(payload: dict[str, Any]) -> dict[str, Any]:
             ]))
         else:
             sezioni.append(notes("Semaforo dei motori", [semaforo["testo"]]))
+    giorno_studio = payload.get("finestra_diurna") or {}
+    if giorno_studio.get("errore"):
+        sezioni.append(notes("Lavori di giorno e di notte", [giorno_studio["errore"]]))
+    elif giorno_studio:
+        if giorno_studio.get("attiva"):
+            sezioni.append(facts("Lavori di giorno e di notte", [
+                ("Orario di studio", f"{giorno_studio['inizio']}–{giorno_studio['fine']} (ora di Roma), {giorno_studio['giorni']}"),
+                ("Adesso", giorno_studio.get("testo")),
+                ("Di giorno lavorano", "Caselle PEC ed email, pipeline delle PEC, avvisi di agenda e scadenze, calendari, elenchi aggiornati alle modifiche dell'avvocato."),
+                ("Di notte lavorano", "Letture e riletture, catalogo, pannelli pronti, fonti ufficiali, precalcoli, backup e manutenzione. I giri saltati di giorno si recuperano dalle " + giorno_studio["fine"] + "."),
+                ("Richieste a mano", "«Esegui», «Riprova errori» e «Aggiorna» partono a qualsiasi ora."),
+                ("Altri lavori ammessi di giorno", ", ".join(giorno_studio.get("ammessi_extra") or []) or "Nessuno"),
+            ]))
+        else:
+            sezioni.append(notes("Lavori di giorno e di notte", [giorno_studio.get("testo")]))
+        sezioni.append(table(
+            "Lavori tecnici senza pianificazione modificabile",
+            [("job", "Lavoro"), ("fascia", "Di giorno o di notte"), ("motivo", "Motivo")],
+            [{"job": t.get("nome"), "fascia": t.get("etichetta"), "motivo": t.get("motivo"),
+              "_tone": "success" if t.get("fascia") == "diurno" else ""} for t in giorno_studio.get("tecnici") or []],
+            subtitle="Giri interni del processo delle pianificazioni: non si modificano dalla console.",
+        ))
     notte = payload.get("sequenza_notturna") or {}
     if notte.get("errore"):
         sezioni.append(notes("Sequenza notturna", [notte["errore"]]))
@@ -186,7 +210,7 @@ def adatta(payload: dict[str, Any]) -> dict[str, Any]:
         lavori = famiglia.get("jobs") or []
         sezioni.append(table(
             f"{_t(famiglia.get('name'))} ({len(lavori)} pianificazioni)",
-            [("job", "Pianificazione"), ("schedule", "Frequenza"), ("state", "Stato"), ("last", "Ultimo esito")],
+            [("job", "Pianificazione"), ("schedule", "Frequenza"), ("fascia", "Di giorno o di notte"), ("state", "Stato"), ("last", "Ultimo esito")],
             [_riga_job(job) for job in lavori],
             subtitle="Modifica orari, metti in pausa o richiedi un'esecuzione senza aprire il server.",
         ))

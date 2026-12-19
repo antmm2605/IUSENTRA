@@ -26,7 +26,8 @@ def test_start_scheduler_worker_registra_job_core(monkeypatch, tmp_path: Path):
     riprese: list[object] = []
     monkeypatch.setattr(
         "web.services.archivio_letture_runtime.riprendi_eventi_lettura",
-        lambda app: riprese.append(app) or {"tenant": 1, "trovati": 0, "avviati": 0},
+        # Di giorno (08:00-20:00) il tick chiede solo le letture prioritarie: il finto accetta l'opzione.
+        lambda app, **_opzioni: riprese.append(app) or {"tenant": 1, "trovati": 0, "avviati": 0},
     )
     app = start_scheduler_worker(_cfg_web(tmp_path))
     scheduler = app.config.get("PCT_SCHEDULER")

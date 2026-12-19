@@ -2317,6 +2317,8 @@ def _allinea_lavoro_integrato(scheduler, existing, job_id: str, trigger) -> None
 
 def apply_scheduler_registry(scheduler, app, repository: SchedulerRegistryRepository | None = None) -> dict[str, int]:
     repo = repository or scheduler_registry_repository(app.config)
+    from pct.scheduler_notturno.finestra_diurna import TOLLERANZA_RECUPERO_SECONDI, orario_per_lavoro
+
     try:
         repo.upsert_default_jobs(app.config)
     except sqlite3.OperationalError as exc:
@@ -2338,7 +2340,9 @@ def apply_scheduler_registry(scheduler, app, repository: SchedulerRegistryReposi
         existing = scheduler.get_job(job_id)
         signature = job_signature(job)
         changed = str(job.get("last_applied_signature") or "") != signature
-        trigger = _job_trigger(job)
+        # Un lavoro non ammesso di giorno conserva il proprio orario senza i giri fra le 08:00 e le 20:00.
+        _job_trigger_grezzo = _job_trigger(job)
+        trigger = orario_per_lavoro(job_id, _job_trigger_grezzo)
         if job.get("built_in"):
             if not existing:
                 continue
@@ -2377,6 +2381,8 @@ def apply_scheduler_registry(scheduler, app, repository: SchedulerRegistryReposi
                 replace_existing=True,
                 max_instances=1,
                 coalesce=True,
+                # Il recupero serale di un lavoro notturno aspetta il turno nella corsia senza essere scartato.
+                **({"misfire_grace_time": TOLLERANZA_RECUPERO_SECONDI} if trigger is not _job_trigger_grezzo else {}),
             )
             if changed:
                 repo.update_applied_signature(job_id, signature)

@@ -45,6 +45,10 @@ def resume_owner_events(database, tenant, anchor, *, limit=50):
     """Il proprietario e i due database sono già risolti dal contesto studio."""
     registry = registro_corrente(sola_lettura=True)
     from pct.fascicoli_list_clock import refresh_clock
+    from pct.proiezioni_a_evento import osserva
+    # Archivi da cui nascono gli eventi dell'elenco: il giro successivo parte solo se cambiano.
+    osserva(None if registry.backend_kind == 'postgres' else registry.db_path)
+    osserva(None if getattr(database, 'backend_kind', '') == 'postgresql' else getattr(database, 'db_path', None))
     clock_target = getattr(database, 'raw_conn', None) or database.conn
     try:
         refresh_clock(database.conn, tenant, postgres=getattr(database, 'backend_kind', '') == 'postgresql', limit=limit)

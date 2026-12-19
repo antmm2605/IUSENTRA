@@ -133,6 +133,8 @@ def resume_receipt_archive_events(app, *, limit=50):
         with _tenant_context(app, manager, owner, slug):
             try:
                 registry = registro_corrente(sola_lettura=True)
+                from pct.proiezioni_a_evento import osserva
+                osserva(None if registry.backend_kind == 'postgres' else registry.db_path)
                 result = resume_archive_owner(registry, tenant_corrente(), limit=limit)
                 for key in totals:
                     totals[key] += result[key]

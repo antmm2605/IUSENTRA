@@ -802,6 +802,21 @@ def resolve(question, state, opened):
     return events(kind, q, question, current, now, offset, case, client)
 
 
+def already_held(kind, gone, end):
+    """Periodo senza impegni futuri ma con impegni già trascorsi (es. «questa settimana» chiesto di sabato)."""
+    rows = []
+    for dt, written, detail, office in gone[:3]:
+        what = "trattazione scritta in sostituzione dell’udienza" if written else ""
+        when = f"{dt:%d/%m/%Y}" if written else f"{dt:%d/%m/%Y alle %H:%M}"
+        rows.append(", ".join(filter(None, [when, what, detail, office])))
+    hearings = kind == "udienze"
+    text = (f"Da oggi fino al {end:%d/%m/%Y} non risultano {'altre udienze' if hearings else 'altri appuntamenti'} in Agenda. "
+            f"Nel periodo sono già {'trascorse' if hearings else 'trascorsi'}: {'; '.join(rows)}.")
+    if len(gone) > 3:
+        text += f" Oltre a {'queste' if hearings else 'questi'}, {'altre' if hearings else 'altri'} {len(gone) - 3}."
+    return text
+
+
 def events(kind, q, question, state, now, offset, case, client):
     start, end = period(q, now.date(), kind)
     day = start.strftime("%d/%m/%Y")
@@ -826,14 +841,18 @@ def events(kind, q, question, state, now, offset, case, client):
             title = f"Trattazioni scritte in agenda {interval}"
         schedule = sorted(db.appointments(start, end, kind == "udienze"), key=lambda e: e.data_ora_dt)
         notes = []
+        gone = []
         for event in schedule:
             dt = event.data_ora_dt
             written = kind == "udienze" and written_hearing(event)
             # L'ora dello slot non può far risultare scaduta una trattazione scritta.
             past = dt.date() < now.date() if written else dt < now
-            if past and end >= now.date() and (start != end or "prossim" in q):
-                continue
             if client and event.id_cliente != client.id:
+                continue
+            if past and end >= now.date() and (start != end or "prossim" in q):
+                # Impegni del periodo chiesto già trascorsi: non si elencano come futuri, ma non si tacciono.
+                if start != end and dt.date() >= start and (not case or event.id_fascicolo == case.id):
+                    gone.append((dt, written, short(event.procedimento) or short(event.titolo, 90), short(event.tribunale, 75)))
                 continue
             extra = ""
             if case and event.id_fascicolo != case.id:
@@ -912,6 +931,8 @@ def events(kind, q, question, state, now, offset, case, client):
             items.append(f"{link}{received:%d/%m/%Y alle %H:%M}, da {sender}. Oggetto: {short(subject) or 'assente'}")
     if not items and kind == "udienze" and notes:
         return prefix + f"Non trovo altre udienze {interval}.", source, state
+    if not items and kind in {"udienze", "appuntamenti"} and gone:
+        return prefix + already_held(kind, gone, end), source, state
     if not items:
         return prefix + "Non trovo riscontri per questa richiesta. " + title + "." + warning, source, state
     size = 1 if re.search(r"\b(prossima|prossimo|ultima|ultimo|prima|primo)\b", q) else 3

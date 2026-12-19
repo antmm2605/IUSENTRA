@@ -72,6 +72,14 @@ class CriticalVoiceTests(unittest.TestCase):
                 with patch.object(Path, "lstat", return_value=SimpleNamespace(st_mode=stat.S_IFSOCK | mode,
                                                                               st_uid=owner)):
                     assert host.private_socket_ready(f, 100) is ready
+        # Root: rifiutato sempre, ammesso solo se chiesto apposta (installazione sul PC) e con gli stessi controlli.
+        for mode, owner, ready in ((0o600, 0, True), (0o660, 0, False), (0o600, 100, False)):
+            with patch.object(host, "_private_directory", return_value=True):
+                with patch.object(Path, "lstat", return_value=SimpleNamespace(st_mode=stat.S_IFSOCK | mode,
+                                                                              st_uid=owner)):
+                    assert host.private_socket_ready(f, 0) is False
+                    assert host.private_socket_ready(f, 0, allow_root=True) is ready
+        assert not host.private_socket_ready(f, -1, allow_root=True)
 
 
     def test_native_registration_environment(self):

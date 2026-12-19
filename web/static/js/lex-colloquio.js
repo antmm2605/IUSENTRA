@@ -727,8 +727,8 @@ async function saluta() {
     if (reply.dataset) reply.dataset.voce = fraseParlata
     leggiRisposta(signal,()=>played(false,false))
   } catch {
-    // Senza saluto la chiamata resta utilizzabile: l'avvocato può parlare o scrivere.
-    if (!signal.aborted) stop()
+    // Senza saluto la chiamata resta utilizzabile: si passa subito all'ascolto, l'avvocato può parlare o scrivere.
+    if (!signal.aborted) listen()
   }
 }
 
@@ -765,10 +765,21 @@ async function listen() {
   }
 }
 
-root.querySelector('.lex-apri').onclick = ()=>{
-  dialog.showModal()
+// Apertura unica della chiamata, da qualunque punto: pulsante del riepilogo, telefono della barra in alto
+// (frontend/src/features/lex/LexColloquioSheet.tsx) e schermata da telefono (lex-chiamata.js, che osserva il dialogo).
+// La segretaria saluta e poi ascolta; a saluto già detto riparte l'ascolto; a chiamata in corso non si fa nulla.
+function apriChiamata() {
+  if (!dialog.open) dialog.showModal()
+  if (active) return
+  if (portal || !account.user?.username) return
+  if (reply.textContent) {
+    if (window.AudioContext) { try { audioContext() } catch { /* Sintesi nativa disponibile separatamente. */ } }
+    return void listen()
+  }
   void saluta()
 }
+window.iusentraApriChiamataLex = apriChiamata
+root.querySelector('.lex-apri').onclick = apriChiamata
 root.querySelector('[data-fine]').onclick = close
 dialog.oncancel = close
 voice.onclick = ()=>{

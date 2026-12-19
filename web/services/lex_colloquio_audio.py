@@ -16,7 +16,10 @@ _SLOTS = BoundedSemaphore(2)
 def _client():
     from experiments.lex_voice.audio_ipc import AudioClient
 
-    if not private_socket_ready(WORKER_SOCKET, os.geteuid()):
+    # Sul PC dello studio il container gira come root: l'uso del socket di root va chiesto apposta
+    # (IUSENTRA_LEX_VOICE_LOCAL_ROOT=1); in produzione la variabile non c'è e root resta rifiutato.
+    locale_root = os.environ.get("IUSENTRA_LEX_VOICE_LOCAL_ROOT") == "1"
+    if not private_socket_ready(WORKER_SOCKET, os.geteuid(), allow_root=locale_root):
         raise OSError("audio unavailable")
     return AudioClient(WORKER_SOCKET)
 

@@ -39,8 +39,15 @@ def read_enrollment(path: Path, uid: int) -> str:
         return ""
 
 
-def private_socket_ready(path: Path, uid: int) -> bool:
-    if uid <= 0:
+def private_socket_ready(path: Path, uid: int, *, allow_root: bool = False) -> bool:
+    """Socket del processo audio: cartella 0700 e socket 0600 dello stesso utente dell'applicazione.
+
+    L'utente root è rifiutato (in produzione l'applicazione non gira mai come root). ``allow_root`` vale solo
+    per l'installazione sul PC dello studio, dove il container gira come root: lo chiede esplicitamente chi
+    chiama (``web/services/lex_colloquio_audio.py`` con ``IUSENTRA_LEX_VOICE_LOCAL_ROOT=1``) e i controlli su
+    proprietario e permessi restano identici. La prova privata non lo usa mai.
+    """
+    if uid < 0 or (uid == 0 and not allow_root):
         return False
     try:
         info = path.lstat()

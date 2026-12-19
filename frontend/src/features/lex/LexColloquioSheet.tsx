@@ -7,14 +7,16 @@ const schermoTelefono = () => window.matchMedia('(max-width: 920px), (pointer: c
 
 export const EVENTO_APRI_COLLOQUIO = 'iusentra:apri-colloquio-lex'
 
+declare global {
+  interface Window { iusentraApriChiamataLex?: () => void }
+}
+
+/** Apre la chiamata con Lex: stessa apertura per ogni punto d'ingresso (saluto della segretaria, poi ascolto). */
 export function apriColloquioLex() {
-  // Colloquio originale di Lex (motore e voce propri): si apre quello e parte subito l'ascolto.
+  // Colloquio originale di Lex (motore e voce propri): l'apertura è una sola, `apriChiamata` di lex-colloquio.js.
   const radice = document.getElementById('lex-colloquio')
-  const dialogo = radice?.querySelector('dialog')
-  if (radice && !radice.hidden && dialogo instanceof HTMLDialogElement) {
-    if (!dialogo.open) dialogo.showModal()
-    const voce = radice.querySelector<HTMLButtonElement>('[data-voce]')
-    if (voce && voce.textContent?.trim() === 'Avvia voce') voce.click()
+  if (radice && !radice.hidden && typeof window.iusentraApriChiamataLex === 'function') {
+    window.iusentraApriChiamataLex()
     return
   }
   // Sblocca la sintesi vocale dentro il tocco dell'utente (richiesto da iOS e Android).

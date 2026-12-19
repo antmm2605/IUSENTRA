@@ -90,6 +90,13 @@ export function frasiComplete(buffer: string): [string[], string] {
   return [frasi.filter(Boolean), buffer.slice(ultimo)]
 }
 
+/** Saluto della segretaria secondo l'ora di Roma, con le stesse fasce del server (05:00, 13:00, 18:00). */
+export function salutoDellOra(adesso: Date = new Date()): string {
+  const ora = Number(new Intl.DateTimeFormat('it-IT', { timeZone: 'Europe/Rome', hour: 'numeric', hourCycle: 'h23' }).format(adesso))
+  const saluto = ora >= 5 && ora < 13 ? 'Buongiorno' : ora >= 13 && ora < 18 ? 'Buon pomeriggio' : 'Buonasera'
+  return `${saluto}. Come posso esserle utile?`
+}
+
 export function creaColloquio(eventi: Eventi, contesto: { pagina: string; fascicoloId?: string } = { pagina: 'lex-operativo' }) {
   const Ctor = costruttoreRiconoscimento()
   const sintesi = typeof window !== 'undefined' ? window.speechSynthesis : undefined
@@ -309,7 +316,7 @@ export function creaColloquio(eventi: Eventi, contesto: { pagina: string; fascic
     // Sblocca la sintesi vocale nel gesto dell'utente (necessario su iOS/Android).
     try { sintesi.cancel(); sintesi.speak(new SpeechSynthesisUtterance('')) } catch { /* nessuna sintesi */ }
     rispostaFinita = true
-    const saluto = turni.length ? 'Eccomi, continuiamo.' : 'Ciao, sono Lex. Dimmi pure.'
+    const saluto = turni.length ? 'Eccomi, continuiamo.' : salutoDellOra()
     if (!turni.length) aggiornaTurni([{ role: 'assistant', content: saluto }])
     parla(saluto, true)
     return true

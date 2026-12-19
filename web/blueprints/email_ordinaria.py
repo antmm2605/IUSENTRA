@@ -57,6 +57,21 @@ def _login_required(func):
     return wrapper
 
 
+_PERMESSI_POSTA = ("messaggi.scrivi", "admin.configura")
+
+
+def _scrittura_negata():
+    """Rifiuto delle azioni che cambiano la casella dello studio (invio, cestino, eliminazione, stato di lettura).
+
+    Stessa regola delle azioni sulla posta dell'interfaccia React (``api_v1_react``):
+    ``messaggi.scrivi`` oppure ``admin.configura``. Base: art. 32 GDPR,
+    art. 2-quaterdecies D.Lgs. 196/2003.
+    """
+    from web.services.permessi_route import uno_dei_permessi_negato
+
+    return uno_dei_permessi_negato(_PERMESSI_POSTA, "Non hai il permesso per modificare la posta dello studio.", url_for("dashboard"))
+
+
 def _wants_json_response() -> bool:
     return (
         request.headers.get("X-Requested-With") == "XMLHttpRequest"
@@ -278,6 +293,8 @@ def casella():
 @_login_required
 def scrivi(*, dati_operazione: dict | None = None):
     """Composizione email ordinaria separata dalla casella PEC."""
+    if request.method != "GET" and (negato := _scrittura_negata()) is not None:
+        return negato
     if request.method == "GET":
         return render_react_shell_response("email-ordinaria/scrivi")
 
@@ -379,6 +396,8 @@ def trasporto():
 @email_ordinaria.route('/scrivi/conferma-locale', methods=['POST'])
 @_login_required
 def conferma_locale():
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     from hashlib import sha256
     from itsdangerous import URLSafeTimedSerializer, BadSignature
     from pct.ordinary_local_smtp import LocalSmtpCommands, LocalSmtpConflict
@@ -493,6 +512,8 @@ def allegato(id_email: str, indice_allegato: int):
 @email_ordinaria.route("/<id_email>/segna-letta", methods=["POST"])
 @_login_required
 def segna_letta(id_email: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     _get_gestore().marca_letta(id_email)
     return _json_or_redirect(request.form.get("cartella", "INBOX"))
 
@@ -500,6 +521,8 @@ def segna_letta(id_email: str):
 @email_ordinaria.route("/<id_email>/segna-non-letta", methods=["POST"])
 @_login_required
 def segna_non_letta(id_email: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     _get_gestore().marca_non_letta(id_email)
     return _json_or_redirect(request.form.get("cartella", "INBOX"))
 
@@ -507,6 +530,8 @@ def segna_non_letta(id_email: str):
 @email_ordinaria.route("/<id_email>/cestino", methods=["POST"])
 @_login_required
 def cestino(id_email: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     _get_gestore().sposta_cestino(id_email)
     return _json_or_redirect(request.form.get("cartella", "INBOX"))
 
@@ -514,6 +539,8 @@ def cestino(id_email: str):
 @email_ordinaria.route("/<id_email>/ripristina", methods=["POST"])
 @_login_required
 def ripristina(id_email: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     _get_gestore().ripristina(id_email)
     return _json_or_redirect("INBOX")
 
@@ -521,6 +548,8 @@ def ripristina(id_email: str):
 @email_ordinaria.route("/<id_email>/elimina", methods=["POST"])
 @_login_required
 def elimina(id_email: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     _get_gestore().elimina_definitivamente(id_email)
     return _json_or_redirect("CESTINO")
 
@@ -528,6 +557,8 @@ def elimina(id_email: str):
 @email_ordinaria.route("/svuota-cestino", methods=["POST"])
 @_login_required
 def svuota_cestino():
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     totale = _get_gestore().svuota_cestino()
     if request.headers.get("X-Requested-With") == "XMLHttpRequest":
         return jsonify({"ok": True, "messaggio": f"Cestino svuotato: {totale} email eliminate."})
@@ -546,6 +577,8 @@ def stats_json():
 @_login_required
 def sincronizza():
     """Sincronizza la casella ordinaria usando i parametri IMAP del tab SMTP."""
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     try:
         return jsonify(
             _public_sync_payload(

@@ -16,6 +16,7 @@ from legal_deposit.penal_rules import (
 from pct.fascicoli import TipoDocumento
 from pct.pdp_penale_workflow import pdp_penale_estrai_password, pdp_penale_estrai_scadenza_download
 from web.bootstrap.fascicoli_pdp_deposit_routes import register_fascicoli_pdp_deposit_routes
+from web.services.permessi_route import scrittura_fascicolo_negata
 
 
 def register_fascicoli_pdp_routes(
@@ -78,6 +79,8 @@ def register_fascicoli_pdp_routes(
 
     @app.route("/fascicoli/<id_fasc>/penale/pdp/case", methods=["POST"])
     def pdp_penale_save_case(id_fasc: str):
+        if (negato := scrittura_fascicolo_negata("fascicoli.scrivi", id_fasc, "Non hai il permesso per modificare i fascicoli.")) is not None:
+            return negato
         try:
             fascicolo = require_pdp_penale_fascicolo(id_fasc)
             cliente = get_clienti().get(fascicolo.id_cliente) if fascicolo.id_cliente else None
@@ -200,6 +203,8 @@ def register_fascicoli_pdp_routes(
 
     @app.route("/fascicoli/<id_fasc>/penale/pdp/case/<case_id>/document-link", methods=["POST"])
     def pdp_penale_link_local_document(id_fasc: str, case_id: str, *, dati_documento=None):
+        if (negato := scrittura_fascicolo_negata("fascicoli.scrivi", id_fasc, "Non hai il permesso per modificare i fascicoli.")) is not None:
+            return negato
         try:
             fascicolo = require_pdp_penale_fascicolo(id_fasc)
             repo = get_pdp_penale()
@@ -275,6 +280,8 @@ def register_fascicoli_pdp_routes(
 
     @app.route("/fascicoli/<id_fasc>/penale/pdp/case/<case_id>/access-request", methods=["POST"])
     def pdp_penale_create_access_request(id_fasc: str, case_id: str, *, dati_richiesta=None):
+        if (negato := scrittura_fascicolo_negata("fascicoli.scrivi", id_fasc, "Non hai il permesso per modificare i fascicoli.")) is not None:
+            return negato
         try:
             fascicolo = require_pdp_penale_fascicolo(id_fasc)
             repo = get_pdp_penale()
@@ -356,6 +363,8 @@ def register_fascicoli_pdp_routes(
 
     @app.route("/fascicoli/<id_fasc>/penale/pdp/case/<case_id>/generate-request", methods=["POST"])
     def pdp_penale_generate_access_request(id_fasc: str, case_id: str, *, restituisci_documento: bool = False):
+        if (negato := scrittura_fascicolo_negata("fascicoli.scrivi", id_fasc, "Non hai il permesso per modificare i fascicoli.")) is not None:
+            return negato
         try:
             fascicolo = require_pdp_penale_fascicolo(id_fasc)
             repo = get_pdp_penale()
@@ -481,6 +490,8 @@ def register_fascicoli_pdp_routes(
 
     @app.route("/fascicoli/<id_fasc>/penale/pdp/case/<case_id>/sync-pec", methods=["POST"])
     def pdp_penale_sync_pec(id_fasc: str, case_id: str):
+        if (negato := scrittura_fascicolo_negata("fascicoli.scrivi", id_fasc, "Non hai il permesso per modificare i fascicoli.")) is not None:
+            return negato
         try:
             fascicolo = require_pdp_penale_fascicolo(id_fasc)
             repo = get_pdp_penale()
@@ -520,6 +531,8 @@ def register_fascicoli_pdp_routes(
 
     @app.route("/fascicoli/<id_fasc>/penale/pdp/case/<case_id>/import-download", methods=["POST"])
     def pdp_penale_import_download(id_fasc: str, case_id: str):
+        if (negato := scrittura_fascicolo_negata("fascicoli.scrivi", id_fasc, "Non hai il permesso per modificare i fascicoli.")) is not None:
+            return negato
         try:
             fascicolo = require_pdp_penale_fascicolo(id_fasc)
             repo = get_pdp_penale()
@@ -589,6 +602,8 @@ def register_fascicoli_pdp_routes(
 
     @app.route("/fascicoli/<id_fasc>/penale/pdp/case/<case_id>/pec", methods=["POST"])
     def pdp_penale_register_pec(id_fasc: str, case_id: str):
+        if (negato := scrittura_fascicolo_negata("fascicoli.scrivi", id_fasc, "Non hai il permesso per modificare i fascicoli.")) is not None:
+            return negato
         try:
             fascicolo = require_pdp_penale_fascicolo(id_fasc)
             repo = get_pdp_penale()
@@ -666,6 +681,8 @@ def register_fascicoli_pdp_routes(
 
     @app.route("/fascicoli/<id_fasc>/penale/pdp/case/<case_id>/task", methods=["POST"])
     def pdp_penale_create_task(id_fasc: str, case_id: str, *, dati_attivita=None):
+        if (negato := scrittura_fascicolo_negata("fascicoli.scrivi", id_fasc, "Non hai il permesso per modificare i fascicoli.")) is not None:
+            return negato
         try:
             fascicolo = require_pdp_penale_fascicolo(id_fasc)
             repo = get_pdp_penale()
@@ -706,6 +723,8 @@ def register_fascicoli_pdp_routes(
 
     @app.route("/fascicoli/<id_fasc>/penale/pdp/task/<task_id>/complete", methods=["POST"])
     def pdp_penale_complete_task(id_fasc: str, task_id: str, *, revisione_attesa: str | None = None):
+        if (negato := scrittura_fascicolo_negata("fascicoli.scrivi", id_fasc, "Non hai il permesso per modificare i fascicoli.")) is not None:
+            return negato
         from pct.deposito_documenti import ClassificazioneDepositoAggiornata
 
         try:

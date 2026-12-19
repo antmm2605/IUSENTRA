@@ -165,6 +165,9 @@ def register_scadenziario_routes(
         if request.method == "GET":
             return render_react_shell_response("scadenziario/nuova")
         if request.method == "POST":
+            utente = g.get("utente_corrente")
+            if not utente or not utente.ha_permesso("scadenziario.scrivi"):
+                return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
             gs = get_scadenziario()
             form = request.form
             from_cliente = form.get("from_cliente", "")
@@ -577,7 +580,20 @@ def register_scadenziario_routes(
             return jsonify([])
     @app.route("/scadenziario/<id_sc>/elimina", methods=["POST"])
     def elimina_scadenza(id_sc):
+        from lex.fascicolo_accesso import fascicolo_accessibile
+
+        # Eliminare una scadenza richiede il permesso di scrittura dell'area (non esiste
+        # un permesso di sola eliminazione) e, se è di un fascicolo, che il fascicolo sia visibile.
+        utente = g.get("utente_corrente")
+        if not utente or not utente.ha_permesso("scadenziario.scrivi"):
+            return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
         gs = get_scadenziario()
+        scadenza = gs.get(id_sc)
+        if scadenza and scadenza.id_fascicolo and (
+            not utente.ha_permesso("fascicoli.leggi")
+            or not fascicolo_accessibile(scadenza.id_fascicolo, carica=lambda fid: get_fascicoli().get(fid))
+        ):
+            return jsonify({"ok": False, "message": "Scadenza non disponibile."}), 404
         try:
             gs.elimina(id_sc)
             audit("scadenziario.elimina", "scadenza", id_sc)

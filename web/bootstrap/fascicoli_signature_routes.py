@@ -11,6 +11,7 @@ from typing import Any
 from flask import Flask, flash, g, jsonify, redirect, request, url_for
 
 from pct.document_signature_state import document_has_real_digital_signature
+from web.services.permessi_route import fascicolo_non_visibile, firma_negata
 from .fascicoli_attestazione_routes import register_fascicoli_attestazione_routes
 from web.services.fascicoli_signature_options import (
     messaggio_firma_pubblico as _messaggio_firma_pubblico,
@@ -106,6 +107,8 @@ def register_fascicoli_signature_routes(
             data = request.get_json(force=True) or {}
             id_fasc = str(data.get("fascicolo_id") or "").strip()
             id_doc = str(data.get("documento_id") or "").strip()
+            if (negato := firma_negata()) is not None:
+                return negato
             pin = data.get("pin", "")
             formato = str(data.get("formato") or "cades").strip().lower()
             cfg_firma = get_config_studio().config.firma
@@ -158,7 +161,7 @@ def register_fascicoli_signature_routes(
             utente = g.utente_corrente
             gestore_fascicoli = get_fascicoli()
             fascicolo = gestore_fascicoli.get(id_fasc)
-            if not fascicolo:
+            if not fascicolo or fascicolo_non_visibile(id_fasc) is not None:
                 return jsonify({"ok": False, "messaggio": "Fascicolo non trovato."}), 404
             documento = next((doc for doc in fascicolo.documenti if doc.id == id_doc), None)
             if not documento:
@@ -271,6 +274,8 @@ def register_fascicoli_signature_routes(
             data = request.get_json(force=True) or {}
             id_fasc = str(data.get("fascicolo_id") or "").strip()
             documento_ids = [str(item).strip() for item in (data.get("documento_ids") or []) if str(item).strip()]
+            if (negato := firma_negata()) is not None:
+                return negato
             pin = data.get("pin", "")
             formato = str(data.get("formato") or "cades").strip().lower()
             cfg_firma = get_config_studio().config.firma
@@ -323,7 +328,7 @@ def register_fascicoli_signature_routes(
             utente = g.utente_corrente
             gestore_fascicoli = get_fascicoli()
             fascicolo = gestore_fascicoli.get(id_fasc)
-            if not fascicolo:
+            if not fascicolo or fascicolo_non_visibile(id_fasc) is not None:
                 return jsonify({"ok": False, "messaggio": "Fascicolo non trovato."}), 404
 
             cfg_firma_runtime = resolve_pkcs11_runtime_config(cfg_firma, data.get("slot_id"))

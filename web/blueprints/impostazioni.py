@@ -368,6 +368,14 @@ def index():
     gs = _get_gestore()
 
     if request.method == "POST":
+        from web.services.permessi_route import permesso_negato
+
+        # Dati dello studio, PEC, posta, SdI e assistente locale: solo chi configura lo studio.
+        negato = permesso_negato(
+            "admin.configura", "Non hai il permesso per modificare le impostazioni dello studio.", url_for("dashboard"),
+        )
+        if negato is not None:
+            return negato
         f = request.form
         tab = f.get("_tab", "studio")
 

@@ -132,9 +132,24 @@ def index():
     return render_react_shell_response("giurisprudenza")
 
 
+def _scrittura_negata():
+    """Rifiuto delle scritture sull'archivio delle sentenze dello studio.
+
+    Le schede sono materiale professionale comune: le crea e le modifica chi può
+    scrivere nei fascicoli (``fascicoli.scrivi``). La consultazione resta quella di prima.
+    """
+    from web.services.permessi_route import permesso_negato
+
+    return permesso_negato(
+        "fascicoli.scrivi", "Non hai il permesso per modificare le schede delle sentenze.", url_for("giurisprudenza.index"),
+    )
+
+
 @giurisprudenza.route("/nuova", methods=["GET", "POST"])
 @_richiedi_login
 def nuova():
+    if request.method == "POST" and (negato := _scrittura_negata()) is not None:
+        return negato
     gestore = get_giurisprudenza()
     if request.method == "POST":
         try:
@@ -455,6 +470,8 @@ def testo_archiviato(judgment_id: str):
 @giurisprudenza.route("/<judgment_id>/modifica", methods=["GET", "POST"])
 @_richiedi_login
 def modifica(judgment_id: str):
+    if request.method == "POST" and (negato := _scrittura_negata()) is not None:
+        return negato
     gestore = get_giurisprudenza()
     current = gestore.get(judgment_id)
     if not current:

@@ -12,6 +12,7 @@ from typing import Any
 from flask import Flask, flash, g, redirect, request, url_for
 
 from legal_deposit.models import DepositDocument, PreflightStatus
+from web.services.permessi_route import scrittura_fascicolo_negata
 from legal_deposit.penal_rules import (
     legacy_pdp_ministry_status,
     normalize_pdp_ministry_status,
@@ -41,6 +42,12 @@ def register_fascicoli_pdp_deposit_routes(
 
     @app.route("/fascicoli/<id_fasc>/penale/pdp/case/<case_id>/deposit", methods=["POST"])
     def pdp_penale_deposit_request(id_fasc: str, case_id: str):
+        # Depositare richiede il permesso di deposito oltre a quello di scrittura sul fascicolo.
+        negato = scrittura_fascicolo_negata("telematico.deposita", id_fasc, "Non hai il permesso per inviare un deposito telematico.")
+        if negato is None:
+            negato = scrittura_fascicolo_negata("fascicoli.scrivi", id_fasc, "Non hai il permesso per modificare i fascicoli.")
+        if negato is not None:
+            return negato
         try:
             fascicolo = require_pdp_penale_fascicolo(id_fasc)
             repo = get_pdp_penale()

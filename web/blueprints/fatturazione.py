@@ -59,6 +59,27 @@ def _richiedi_login(f):
     return wrapper
 
 
+def _scrittura_negata(id_cliente: str = "", id_fascicolo: str = ""):
+    """Rifiuto delle scritture sulle parcelle.
+
+    Creare, cambiare stato ed eliminare richiedono ``fatturazione.scrivi`` (non esiste un
+    permesso di sola eliminazione nell'area); il cliente della parcella deve essere
+    visibile all'utente. Base: art. 32 GDPR, art. 2-quaterdecies D.Lgs. 196/2003.
+    """
+    from web.services.permessi_route import cliente_non_visibile, fascicolo_non_visibile, permesso_negato
+
+    negato = permesso_negato(
+        "fatturazione.scrivi", "Non hai il permesso per creare, modificare o eliminare le parcelle.",
+        url_for("fatturazione.lista"),
+    )
+    if negato is not None:
+        return negato
+    negato = cliente_non_visibile(id_cliente, "Parcella non disponibile.", url_for("fatturazione.lista"))
+    if negato is not None:
+        return negato
+    return fascicolo_non_visibile(id_fascicolo, url_for("fatturazione.lista"))
+
+
 def _float_prefill(value, default=0.0):
     try:
         return float(value or default)
@@ -155,6 +176,8 @@ def nuova(id_cliente: str = ""):
         from pct.fatturazione import VoceParcella
         f = request.form
 
+        if (negato := _scrittura_negata(f.get("id_cliente", "").strip(), f.get("id_fascicolo", "").strip())) is not None:
+            return negato
         id_cliente = f.get("id_cliente", "").strip()
         if not id_cliente:
             flash("Seleziona un cliente.", "danger")
@@ -262,10 +285,14 @@ def dettaglio(id_parcella: str):
 @_richiedi_login
 def cambia_stato(id_parcella: str):
     from pct.fatturazione import StatoParcella
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     gf = _get_gf()
     p = gf.get(id_parcella)
     if not p:
         abort(404)
+    if (negato := _scrittura_negata(p.id_cliente)) is not None:
+        return negato
     stato_str = request.form.get("stato", "")
     try:
         nuovo_stato = StatoParcella(stato_str)
@@ -284,10 +311,14 @@ def cambia_stato(id_parcella: str):
 @fatturazione.route("/<id_parcella>/elimina", methods=["POST"])
 @_richiedi_login
 def elimina(id_parcella: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     gf = _get_gf()
     p = gf.get(id_parcella)
     if not p:
         abort(404)
+    if (negato := _scrittura_negata(p.id_cliente)) is not None:
+        return negato
     gf.elimina(id_parcella)
     flash("Parcella eliminata.", "success")
     return redirect(url_for("fatturazione.lista"))

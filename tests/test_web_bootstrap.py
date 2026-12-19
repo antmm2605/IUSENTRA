@@ -749,6 +749,9 @@ def test_i_moduli_bootstrap_restano_governabili():
         # da scorporare in web/services/ al prossimo intervento sul modulo.
         "fascicoli_management_routes.py": 710,
         "fascicoli_pdp_routes.py": 900,
+        # Permesso di firma e fascicolo visibile sulle due rotte PKCS#11 (difetto n. 37):
+        # il controllo sta in web/services/permessi_route.py, qui restano le sole chiamate.
+        "fascicoli_signature_routes.py": 660,
         "core_surface_wiring.py": 250,
         "fascicoli_surface_wiring.py": 200,
     }

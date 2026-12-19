@@ -327,6 +327,13 @@ def _esegui_rotta(fid: str, endpoint: str, chiave: str, valore: str, **dati: Any
     try:
         risultato = current_app.view_functions[endpoint](id_fasc=fid, **{chiave: valore}, **dati)
         esito = session.pop("_flashes", [])
+        # La rotta classica rifiuta con (risposta, 403/404) se manca il permesso o il fascicolo
+        # non è visibile: qui il rifiuto diventa un errore, non un esito positivo senza scrittura.
+        stato = risultato[1] if isinstance(risultato, tuple) and len(risultato) > 1 else None
+        if stato == 403:
+            raise PermissionError("Operazione non autorizzata.")
+        if stato == 404:
+            raise LookupError("Fascicolo non disponibile.")
     finally:
         if precedenti:
             session["_flashes"] = precedenti

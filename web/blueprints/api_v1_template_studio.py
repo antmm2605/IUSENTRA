@@ -9,10 +9,17 @@ from __future__ import annotations
 
 from flask import Blueprint, current_app, jsonify, request
 
-from web.blueprints.api_v1_react import _audit_event, _request_json_object, _richiedi_auth
+from web.blueprints.api_v1_react import _api_key_valida, _audit_event, _request_json_object, _richiedi_auth, _session_user_can
 from web.services import react_template_studio_bridge as bridge
 
 api_v1_template_studio = Blueprint("api_v1_template_studio", __name__)
+
+
+def _scrittura_negata():
+    """Creare, modificare, clonare ed eliminare i modelli dello studio richiede ``fascicoli.scrivi``."""
+    if _api_key_valida() or _session_user_can("fascicoli.scrivi"):
+        return None
+    return jsonify(ok=False, message="Non hai il permesso per modificare i modelli dello studio.", permesso="fascicoli.scrivi"), 403
 
 
 def _errore_controllato(messaggio: str):
@@ -33,6 +40,8 @@ def modulo_nuovo():
 @api_v1_template_studio.post("/nuovo")
 @_richiedi_auth
 def crea():
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     payload, errore = _request_json_object()
     if errore is not None:
         return errore
@@ -68,6 +77,8 @@ def modulo_modifica(id_template: str):
 @api_v1_template_studio.post("/<id_template>/modifica")
 @_richiedi_auth
 def aggiorna(id_template: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     payload, errore = _request_json_object()
     if errore is not None:
         return errore
@@ -111,6 +122,8 @@ def genera(id_template: str):
 @api_v1_template_studio.post("/<id_template>/clona")
 @_richiedi_auth
 def clona(id_template: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     try:
         risultato, stato = bridge.clona_modello(id_template)
         if risultato.get("ok"):
@@ -123,6 +136,8 @@ def clona(id_template: str):
 @api_v1_template_studio.post("/<id_template>/elimina")
 @_richiedi_auth
 def elimina(id_template: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     try:
         risultato, stato = bridge.elimina_modello(id_template)
         if risultato.get("ok"):

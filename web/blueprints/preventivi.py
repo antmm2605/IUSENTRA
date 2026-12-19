@@ -537,6 +537,36 @@ def _richiedi_login(f):
     return wrapper
 
 
+def _scrittura_negata(id_cliente: str = "", id_fascicolo: str = "", *, permesso: str = "fatturazione.scrivi"):
+    """Rifiuto delle scritture su preventivi e conferimenti di incarico.
+
+    Creare, cambiare stato ed eliminare richiedono ``fatturazione.scrivi`` (l'area non ha un
+    permesso di sola eliminazione); il cliente e il fascicolo collegati devono essere
+    visibili all'utente. Base: art. 32 GDPR, art. 2-quaterdecies D.Lgs. 196/2003.
+    """
+    from web.services.permessi_route import cliente_non_visibile, fascicolo_non_visibile, permesso_negato
+
+    rimando = url_for("preventivi.lista")
+    negato = permesso_negato(permesso, "Non hai il permesso per creare, modificare o eliminare preventivi e conferimenti.", rimando)
+    if negato is not None:
+        return negato
+    negato = cliente_non_visibile(id_cliente, "Documento non disponibile.", rimando)
+    if negato is not None:
+        return negato
+    return fascicolo_non_visibile(id_fascicolo, rimando)
+
+
+def _scrittura_preventivo_negata(id_preventivo: str):
+    """Come ``_scrittura_negata``, sul cliente e sul fascicolo del preventivo indicato."""
+    negato = _scrittura_negata()
+    if negato is not None:
+        return negato
+    preventivo = _get_gp().get_preventivo(id_preventivo)
+    if not preventivo:
+        return None
+    return _scrittura_negata(preventivo.id_cliente, preventivo.id_fascicolo or "")
+
+
 # ================================================================ LISTA
 
 @preventivi.route("/", methods=["GET"])
@@ -562,6 +592,8 @@ def nuovo_preventivo(id_cliente: str = ""):
         from pct.preventivi import VocePreventivo, TipoVoce
         f = request.form
 
+        if (negato := _scrittura_negata(f.get("id_cliente", "").strip(), f.get("id_fascicolo", "").strip())) is not None:
+            return negato
         id_cliente = f.get("id_cliente", "").strip()
         if not id_cliente:
             flash("Seleziona un cliente.", "danger")
@@ -775,6 +807,8 @@ def prossimo_passo_preventivo(id_preventivo: str) -> dict | None:
 @_richiedi_login
 def cambia_stato_preventivo(id_preventivo: str):
     from pct.preventivi import StatoPreventivo
+    if request.method == "POST" and (negato := _scrittura_negata()) is not None:
+        return negato
     gp = _get_gp()
     p = gp.get_preventivo(id_preventivo)
     if not p:
@@ -783,6 +817,8 @@ def cambia_stato_preventivo(id_preventivo: str):
     if request.method == "GET":
         flash("Per aggiornare lo stato usa i pulsanti del dettaglio preventivo.", "info")
         return redirect(url_for("preventivi.dettaglio_preventivo", id_preventivo=id_preventivo))
+    if (negato := _scrittura_negata(p.id_cliente, p.id_fascicolo or "")) is not None:
+        return negato
     stato_str = request.form.get("stato", "")
     try:
         nuovo_stato = StatoPreventivo(stato_str)
@@ -991,12 +1027,16 @@ def _esito_legacy(esito: tuple[list[tuple[str, str]], str] | None):
 @preventivi.route("/p/<id_preventivo>/workflow/invia", methods=["POST"])
 @_richiedi_login
 def workflow_invia_cliente(id_preventivo: str):
+    if (negato := _scrittura_preventivo_negata(id_preventivo)) is not None:
+        return negato
     return _esito_legacy(esegui_invio_cliente(id_preventivo))
 
 
 @preventivi.route("/p/<id_preventivo>/workflow/accetta-studio", methods=["POST"])
 @_richiedi_login
 def workflow_accetta_studio(id_preventivo: str):
+    if (negato := _scrittura_preventivo_negata(id_preventivo)) is not None:
+        return negato
     return _esito_legacy(esegui_accettazione_studio(id_preventivo))
 
 
@@ -1005,6 +1045,8 @@ def workflow_accetta_studio(id_preventivo: str):
 @preventivi.route("/p/<id_preventivo>/elimina", methods=["POST"])
 @_richiedi_login
 def elimina_preventivo(id_preventivo: str):
+    if (negato := _scrittura_preventivo_negata(id_preventivo)) is not None:
+        return negato
     return _esito_legacy(esegui_eliminazione_preventivo(id_preventivo))
 
 
@@ -1060,6 +1102,8 @@ def nuovo_conferimento(id_cliente: str = ""):
 
     if request.method == "POST":
         f = request.form
+        if (negato := _scrittura_negata(f.get("id_cliente", "").strip(), f.get("id_fascicolo", "").strip())) is not None:
+            return negato
         studio_forense = _studio_forense_context()
         id_cliente = f.get("id_cliente", "").strip()
         if not id_cliente:
@@ -1192,10 +1236,14 @@ def dettaglio_conferimento(id_conferimento: str):
 @_richiedi_login
 def cambia_stato_conferimento(id_conferimento: str):
     from pct.preventivi import StatoConferimento
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     gp = _get_gp()
     c = gp.get_conferimento(id_conferimento)
     if not c:
         abort(404)
+    if (negato := _scrittura_negata(c.id_cliente, c.id_fascicolo or "")) is not None:
+        return negato
     stato_str = request.form.get("stato", "")
     try:
         nuovo_stato = StatoConferimento(stato_str)
@@ -1270,10 +1318,14 @@ def esegui_firma_conferimento_studio(id_conferimento: str, *, revisione_attesa: 
 @preventivi.route("/conferimento/<id_conferimento>/elimina", methods=["POST"])
 @_richiedi_login
 def elimina_conferimento(id_conferimento: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     gp = _get_gp()
     c = gp.get_conferimento(id_conferimento)
     if not c:
         abort(404)
+    if (negato := _scrittura_negata(c.id_cliente, c.id_fascicolo or "")) is not None:
+        return negato
     gp.elimina_conferimento(id_conferimento)
     flash("Conferimento incarico eliminato.", "success")
     return redirect(url_for("preventivi.lista", tab="conferimenti"))
@@ -1317,6 +1369,9 @@ def ajax_fascicoli(id_cliente: str):
 @_richiedi_login
 def ajax_cliente_rapido():
     from flask import jsonify
+
+    if (negato := _scrittura_negata(permesso="clienti.scrivi")) is not None:
+        return negato
 
     try:
         id_cliente, msg_cliente = _crea_cliente_rapido_da_wizard(request.form)
@@ -1787,11 +1842,16 @@ def wizard_genera():
     """Genera preventivo (e opzionalmente conferimento) dai dati del wizard."""
     from pct.preventivi import VocePreventivo, TipoVoce
     f = request.form
+    if (negato := _scrittura_negata(f.get("id_cliente", "").strip(), f.get("id_fascicolo", "").strip())) is not None:
+        return negato
     gp = _get_gp()
 
     id_cliente = f.get("id_cliente", "").strip()
     if not id_cliente:
         if _flag_from_form(f, "cliente_rapido_attivo"):
+            # Il cliente rapido crea un'anagrafica: serve anche il permesso sui clienti.
+            if (negato := _scrittura_negata(permesso="clienti.scrivi")) is not None:
+                return negato
             try:
                 id_cliente, msg_cliente = _crea_cliente_rapido_da_wizard(f)
                 flash(msg_cliente, "success")

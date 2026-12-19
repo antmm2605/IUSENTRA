@@ -136,6 +136,13 @@ def test_subject_form_preserves_hidden_contact_and_client_link_and_rejects_stale
     register_soggetti_routes(app, get_soggetti=manager,
         get_clienti=lambda: SimpleNamespace(tutti=lambda: []), get_fascicoli=lambda: None,
         audit=lambda *args, **kwargs: events.append(args))
+    @app.before_request
+    def utente_con_permesso():
+        # La modifica dei soggetti richiede ``clienti.scrivi`` (difetto n. 37).
+        from flask import g
+
+        g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == 'clienti.scrivi')
+
     form = {'nome': 'Uno', 'cognome': 'Collaudo', 'note': 'confermata', 'expected_revision': revision}
     client = app.test_client()
     endpoint = f'/soggetti/{person.id}/modifica'

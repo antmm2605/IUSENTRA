@@ -5086,6 +5086,13 @@ def notifiche_legali_verifica_pec_consultata():
     fascicolo_id = str(payload.get("fascicolo_id") or payload.get("practice_id") or "").strip()
     if not fascicolo_id:
         return jsonify({"ok": False, "message": "Seleziona la pratica prima di verificare l'indirizzo PEC."}), 400
+    if not _api_key_valida():
+        from web.services.permessi_route import scrittura_fascicolo_negata
+
+        # La prova della consultazione del pubblico elenco si salva nel fascicolo: è una scrittura.
+        negato = scrittura_fascicolo_negata("fascicoli.scrivi", fascicolo_id, "Non hai il permesso per modificare i fascicoli.")
+        if negato is not None:
+            return negato
     gestione_fascicoli = get_fascicoli()
     fascicolo = gestione_fascicoli.get(fascicolo_id)
     if fascicolo is None:
@@ -10417,6 +10424,14 @@ def _collega_documento_regia_serializzato(id_fasc: str, ctx: dict, slot_key: str
 @api_v1_react.post("/fascicoli/<id_fasc>/deposito/classifica-documenti")
 @_richiedi_auth
 def fascicolo_deposito_classifica_documenti(id_fasc: str):
+    if not _api_key_valida():
+        from web.services.permessi_route import PERMESSI_PREPARAZIONE_DEPOSITO, scrittura_fascicolo_negata
+
+        negato = scrittura_fascicolo_negata(
+            PERMESSI_PREPARAZIONE_DEPOSITO, id_fasc, "Non hai il permesso per preparare un deposito telematico.",
+        )
+        if negato is not None:
+            return negato
     ctx = _regia_context(id_fasc)
     if "error" in ctx:
         return ctx["error"], ctx["status"]
@@ -16206,6 +16221,9 @@ def giurisprudenza_nuova_salva():
     utente = g.get("utente_corrente")
     if not utente:
         return jsonify({"ok": False, "errors": {"sessione": "Sessione utente richiesta."}, "warnings": []}), 403
+    if not (_api_key_valida() or _session_user_can("fascicoli.scrivi")):
+        return jsonify({"ok": False, "message": "Non hai il permesso per modificare le schede delle sentenze.",
+                        "errors": {"permission": "Operazione non autorizzata."}, "warnings": []}), 403
     payload, error_response = _request_json_object()
     if error_response is not None:
         return error_response
@@ -16242,6 +16260,9 @@ def giurisprudenza_modifica_page(judgment_id: str):
 def giurisprudenza_modifica_salva(judgment_id: str):
     if not g.get("utente_corrente"):
         return jsonify({"ok": False, "errors": {"sessione": "Sessione utente richiesta."}, "warnings": []}), 403
+    if not (_api_key_valida() or _session_user_can("fascicoli.scrivi")):
+        return jsonify({"ok": False, "message": "Non hai il permesso per modificare le schede delle sentenze.",
+                        "errors": {"permission": "Operazione non autorizzata."}, "warnings": []}), 403
     payload, error_response = _request_json_object()
     if error_response is not None:
         return error_response

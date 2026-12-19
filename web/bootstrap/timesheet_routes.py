@@ -44,9 +44,21 @@ def register_timesheet_routes(
 
     @app.route("/timesheet/nuovo", methods=["POST"])
     def timesheet_nuovo():
-        gestore = get_timesheet()
+        from web.services.permessi_route import cliente_non_visibile, fascicolo_non_visibile
+        from web.services.timesheet_accesso import puo_modificare_stato_timesheet
+
         id_fascicolo = str(request.form.get("id_fascicolo", "") or "").strip()
         id_cliente = str(request.form.get("id_cliente", "") or "").strip()
+        # Stessa regola delle altre scritture di Ore lavorate (``agenda.leggi`` con
+        # ``agenda.scrivi`` o ``fatturazione.scrivi``); cliente e fascicolo devono essere visibili.
+        if not puo_modificare_stato_timesheet(g.get("utente_corrente")):
+            return jsonify({"ok": False, "message": "Permesso insufficiente."}), 403
+        negato = cliente_non_visibile(id_cliente, "Cliente non disponibile.", url_for("timesheet_lista"))
+        if negato is None:
+            negato = fascicolo_non_visibile(id_fascicolo, url_for("timesheet_lista"))
+        if negato is not None:
+            return negato
+        gestore = get_timesheet()
         from_page = str(request.form.get("from_page", "") or "").strip()
         focus = str(request.form.get("focus", "") or "").strip()
         utente = g.utente_corrente

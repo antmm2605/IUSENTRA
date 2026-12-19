@@ -19,11 +19,11 @@ from web.services.deposito_route_helpers import (
     guided_transport_completion_response as _guided_transport_completion_response,
     nome_documento_deposito as _nome_documento_deposito,
     ufficio_deposito_destinatario as _ufficio_deposito_destinatario,
-    ufficio_da_nome as _ufficio_da_nome,
     validate_busta_document_selection as _validate_busta_document_selection,
     validation_summary as _validation_summary,
     wants_json_response as _wants_json_response,
 )
+from web.services.permessi_route import invio_deposito_negato, preparazione_deposito_negata
 from web.services.local_pec_runtime import deposito_pec_subject, local_pec_confirmation_result, local_pec_required_response, resolve_deposito_pec_body
 from web.services.deposito_pec_runtime import (
     build_compatibility_report as _build_compatibility_report,
@@ -92,6 +92,8 @@ def register_deposito_routes(
     @app.route("/fascicoli/<id_fasc>/deposito/genera-busta", methods=["POST"])
     def deposito_genera_busta(id_fasc):
         """Genera la busta telematica reale e la restituisce come download."""
+        if (negato := preparazione_deposito_negata(id_fasc)) is not None:
+            return negato
         import tempfile as _tmp
         from pct.busta import Allegato as AllegatoBusta, BustaTelematica, DatiBusta
         gestore_fascicoli = get_fascicoli()
@@ -247,6 +249,8 @@ def register_deposito_routes(
     @app.route("/fascicoli/<id_fasc>/deposito/indice-documenti", methods=["GET", "POST"])
     def deposito_indice_documenti(id_fasc):
         """Genera l'anteprima PDF dell'indice documenti sulla selezione corrente."""
+        if (negato := preparazione_deposito_negata(id_fasc)) is not None:
+            return negato
         from io import BytesIO as _BytesIO
         from pct.busta import Allegato as AllegatoBusta, BustaTelematica, DatiBusta, INDICE_DOCUMENTI_FILENAME
         gestore_fascicoli = get_fascicoli()
@@ -333,6 +337,8 @@ def register_deposito_routes(
     @app.route("/fascicoli/<id_fasc>/deposito/invia-pec", methods=["POST"])
     def deposito_invia_pec(id_fasc):
         """Crea la busta telematica e la invia via PEC all'ufficio giudiziario."""
+        if (negato := invio_deposito_negato(id_fasc)) is not None:
+            return negato
         import json as _json, tempfile as _tmp, uuid as _uuid
         from datetime import datetime as _dt
         from pct.busta import Allegato as AllegatoBusta, BustaTelematica, DatiBusta

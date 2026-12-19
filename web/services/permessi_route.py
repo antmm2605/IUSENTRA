@@ -14,7 +14,7 @@ from __future__ import annotations
 
 from typing import Any
 
-from flask import flash, g, jsonify, redirect, url_for
+from flask import flash, g, jsonify, redirect, request, url_for
 
 from web.services.request_mode import richiede_json
 
@@ -45,6 +45,107 @@ def permesso_fascicolo_negato(permesso: str, id_fasc: str = ""):
     """Rifiuto per le azioni dei fascicoli: rimanda al fascicolo o all'elenco."""
     rimando = url_for("dettaglio_fascicolo", id_fasc=id_fasc) if id_fasc else url_for("lista_fascicoli")
     return permesso_negato(permesso, _MESSAGGI_FASCICOLI[permesso], rimando)
+
+
+def _chiave_api_dello_studio() -> bool:
+    """La richiesta è autenticata con la chiave API dello studio (integrazioni): come nelle rotte React, vale da permesso."""
+    if getattr(g, "utente_corrente", None) is not None:
+        return False
+    try:
+        from web.services.tenant_api_auth import api_key_valid_for_request
+
+        return bool(api_key_valid_for_request())
+    except Exception:
+        return False
+
+
+def _risposta_json() -> bool:
+    """Le chiamate dell'interfaccia e le rotte ``/api/`` ricevono JSON, mai un rimando a una pagina."""
+    return richiede_json() or request.is_json or str(request.path or "").startswith("/api/")
+
+
+def uno_dei_permessi_negato(permessi: tuple[str, ...], messaggio: str, rimando: str):
+    """Risposta 403 se l'utente corrente non ha nessuno dei ``permessi``, altrimenti ``None``."""
+    if any(utente_ha_permesso(permesso) for permesso in permessi) or _chiave_api_dello_studio():
+        return None
+    if _risposta_json():
+        return jsonify({"ok": False, "message": messaggio, "messaggio": messaggio, "permesso": permessi[0]}), 403
+    flash(messaggio, "danger")
+    return redirect(rimando)
+
+
+def risposta_non_disponibile(messaggio: str, rimando: str):
+    """404 per una risorsa che l'utente non può vedere: JSON per l'interfaccia, avviso e rimando per i moduli."""
+    if _risposta_json():
+        return jsonify({"ok": False, "message": messaggio, "messaggio": messaggio}), 404
+    flash(messaggio, "warning")
+    return redirect(rimando)
+
+
+def cliente_non_visibile(id_cliente: str, messaggio: str, rimando: str):
+    """Risposta 404 se il cliente indicato non è visibile all'utente corrente, altrimenti ``None``.
+
+    Il cliente è visibile con ``clienti.leggi`` oppure se la sua cartella è condivisa
+    con l'utente (``clienti_visibilita.cliente_visibile``). Senza cliente non c'è nulla da negare.
+    """
+    from web.services.clienti_visibilita import cliente_visibile
+
+    if not str(id_cliente or "").strip() or cliente_visibile(str(id_cliente).strip()) or _chiave_api_dello_studio():
+        return None
+    return risposta_non_disponibile(messaggio, rimando)
+
+
+def fascicolo_non_visibile(id_fasc: str, rimando: str = ""):
+    """Risposta 404 se il fascicolo indicato non è fra quelli che l'utente può vedere, altrimenti ``None``."""
+    from lex.fascicolo_accesso import fascicolo_accessibile
+
+    if not str(id_fasc or "").strip():
+        return None
+    if (utente_ha_permesso("fascicoli.leggi") and fascicolo_accessibile(id_fasc)) or _chiave_api_dello_studio():
+        return None
+    return risposta_non_disponibile("Fascicolo non disponibile.", rimando or url_for("lista_fascicoli"))
+
+
+def scrittura_fascicolo_negata(permessi: str | tuple[str, ...], id_fasc: str, messaggio: str):
+    """Rifiuto per le azioni che scrivono in un fascicolo o lo depositano.
+
+    403 se manca il permesso dell'azione (uno fra ``permessi``); 404 se il fascicolo non
+    è fra quelli che l'utente può vedere (``fascicoli.leggi`` e cliente visibile, regola di
+    ``lex.fascicolo_accesso.fascicolo_accessibile``). I dati sono già quelli dello studio
+    corrente: i gestori leggono i percorsi del tenant della richiesta.
+    """
+    richiesti = (permessi,) if isinstance(permessi, str) else tuple(permessi)
+    rimando = url_for("dettaglio_fascicolo", id_fasc=id_fasc) if id_fasc else url_for("lista_fascicoli")
+    negato = uno_dei_permessi_negato(richiesti, messaggio, rimando)
+    if negato is not None:
+        return negato
+    return fascicolo_non_visibile(id_fasc)
+
+
+# Preparare la busta (predeposito) è consentito anche a chi può depositare; l'invio
+# all'ufficio giudiziario richiede ``telematico.deposita`` (profili in ``pct/auth.py``).
+PERMESSI_PREPARAZIONE_DEPOSITO = ("telematico.valida", "telematico.deposita")
+
+
+def preparazione_deposito_negata(id_fasc: str):
+    """Rifiuto per chi non può preparare la busta di un deposito (predeposito) in questo fascicolo."""
+    return scrittura_fascicolo_negata(
+        PERMESSI_PREPARAZIONE_DEPOSITO, id_fasc, "Non hai il permesso per preparare un deposito telematico.",
+    )
+
+
+def invio_deposito_negato(id_fasc: str):
+    """Rifiuto per chi non può inviare un deposito all'ufficio giudiziario da questo fascicolo."""
+    return scrittura_fascicolo_negata("telematico.deposita", id_fasc, "Non hai il permesso per inviare un deposito telematico.")
+
+
+def firma_negata():
+    """Rifiuto per chi non può firmare: stessa regola della firma remota (``PERMESSI_FIRMA``)."""
+    from web.services.firma_profilo_runtime import PERMESSI_FIRMA
+
+    return uno_dei_permessi_negato(
+        PERMESSI_FIRMA, "Serve il permesso di lavorare sui fascicoli per firmare.", url_for("lista_fascicoli"),
+    )
 
 
 def descrizione_fascicolo(fascicolo: Any) -> str:

@@ -101,6 +101,14 @@ def impostazioni_pagamenti():
     gp = _get_gp()
 
     if request.method == "POST":
+        from web.services.permessi_route import permesso_negato
+
+        # Chiavi dei circuiti di pagamento e IBAN dello studio: solo chi configura lo studio.
+        negato = permesso_negato(
+            "admin.configura", "Non hai il permesso per modificare le impostazioni dei pagamenti.", "/impostazioni?tab=pagamenti",
+        )
+        if negato is not None:
+            return negato
         f = request.form
         cfg = ConfigPagamenti(
             stripe=StripeConfig(
@@ -150,11 +158,21 @@ def impostazioni_pagamenti():
 @pagamenti.route("/fatturazione/<id_parcella>/link-pagamento", methods=["POST"])
 @_richiedi_login
 def crea_link_pagamento(id_parcella: str):
+    from web.services.permessi_route import cliente_non_visibile, permesso_negato
+
+    # Il link di pagamento impegna la parcella verso il cliente: è una scrittura di fatturazione.
+    negato = permesso_negato(
+        "fatturazione.scrivi", "Non hai il permesso per creare link di pagamento.", url_for("fatturazione.lista"),
+    )
+    if negato is not None:
+        return negato
     gp = _get_gp()
     gf = _shared_get_fatturazione()
     p = gf.get(id_parcella)
     if not p:
         abort(404)
+    if (negato := cliente_non_visibile(p.id_cliente, "Parcella non disponibile.", url_for("fatturazione.lista"))) is not None:
+        return negato
     from web.services.payment_confirmations_runtime import payment_link_amount
     amount = payment_link_amount(gp, p)
     giorni = int(request.form.get("giorni_validita", 30))

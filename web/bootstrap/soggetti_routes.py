@@ -86,6 +86,11 @@ def register_soggetti_routes(
             return render_react_shell_response("soggetti/nuovo")
 
         if request.method == "POST":
+            negato = permesso_negato(
+                "clienti.scrivi", "Non hai il permesso per creare o modificare i soggetti.", url_for("lista_soggetti"),
+            )
+            if negato is not None:
+                return negato
             tipo_val = request.form.get("tipo", "PERSONA_FISICA")
             try:
                 tipo = TipoSoggetto(tipo_val)
@@ -143,6 +148,12 @@ def register_soggetti_routes(
         if request.method == "GET":
             return render_react_shell_response(f"soggetti/{id_soggetto}/modifica")
         if request.method == "POST":
+            negato = permesso_negato(
+                "clienti.scrivi", "Non hai il permesso per creare o modificare i soggetti.",
+                url_for("dettaglio_soggetto", id_soggetto=id_soggetto),
+            )
+            if negato is not None:
+                return negato
             if _richiede_json() and not request.form.get("expected_revision"):
                 return jsonify({"ok": False, "message": "Rileggi la scheda aggiornata prima di salvare. La tua bozza è conservata.",
                                 "code": "soggetto_revision_required"}), 409

@@ -50,6 +50,15 @@ def _collegamenti_validati(payload: dict[str, Any]) -> tuple[str, str]:
         raise TopbarApiError("Fascicolo non trovato.", 404)
     if client_id and not get_clienti().get(client_id):
         raise TopbarApiError("Cliente non trovato.", 404)
+    # Il timer è personale (lo modifica solo chi lo ha avviato), ma il fascicolo e il
+    # cliente a cui lo si collega devono essere fra quelli che l'utente può vedere.
+    from lex.fascicolo_accesso import fascicolo_accessibile
+    from web.services.clienti_visibilita import cliente_visibile
+
+    if case_id and not fascicolo_accessibile(case_id, carica=lambda fid: get_fascicoli().get(fid)):
+        raise TopbarApiError("Fascicolo non trovato.", 404)
+    if client_id and not cliente_visibile(client_id):
+        raise TopbarApiError("Cliente non trovato.", 404)
     if case_id and not client_id:
         fascicolo = get_fascicoli().get(case_id)
         client_id = _clean_text(getattr(fascicolo, "id_cliente", "")) if fascicolo else ""

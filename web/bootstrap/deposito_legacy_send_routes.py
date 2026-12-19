@@ -12,6 +12,7 @@ from typing import Any
 from flask import Flask, flash, g, jsonify, redirect, request, url_for
 
 from pct.deposito_simulazione import simulated_deposit_note
+from web.services.permessi_route import invio_deposito_negato
 from pct.fascicoli import EsitoDepositoPCT
 from pct.pst_cifratura import PSTCifraturaError
 from web.services.deposito_anagrafica_ministeriale import (
@@ -53,6 +54,8 @@ def register_deposito_legacy_send_route(
     @app.route("/fascicoli/<id_fasc>/deposito/invia", methods=["POST"])
     def deposito_invia(id_fasc):
         """Crea la busta telematica e la invia via PEC all'ufficio giudiziario."""
+        if (negato := invio_deposito_negato(id_fasc)) is not None:
+            return negato
         gestore_fascicoli = get_fascicoli()
         utente = g.utente_corrente
         form = request.form

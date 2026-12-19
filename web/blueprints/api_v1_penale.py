@@ -32,6 +32,8 @@ def _risposta(func: Callable[..., Any]) -> Callable[..., Any]:
             return func(*args, **kwargs)
         except LookupError as exc:
             return jsonify(ok=False, message=str(exc).strip("'")), 404
+        except PermissionError:
+            return jsonify(ok=False, message="Operazione non autorizzata."), 403
         except ClassificazioneDepositoAggiornata as exc:
             return jsonify(ok=False, message=str(exc)), 409
         except ValueError as exc:

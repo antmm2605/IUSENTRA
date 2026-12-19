@@ -59,6 +59,28 @@ def _login_required(f):
     return w
 
 
+_PERMESSI_POSTA = ("messaggi.scrivi", "admin.configura")
+
+
+def _scrittura_negata():
+    """Rifiuto delle azioni che cambiano la casella dello studio (invio, cestino, eliminazione, stato di lettura).
+
+    Stessa regola delle azioni sulla posta dell'interfaccia React (``api_v1_react``):
+    ``messaggi.scrivi`` oppure ``admin.configura``. Base: art. 32 GDPR,
+    art. 2-quaterdecies D.Lgs. 196/2003.
+    """
+    from web.services.permessi_route import uno_dei_permessi_negato
+
+    return uno_dei_permessi_negato(_PERMESSI_POSTA, "Non hai il permesso per modificare la posta dello studio.", url_for("dashboard"))
+
+
+def _configurazione_negata():
+    """Rifiuto delle modifiche ai parametri della casella (server, utente, password): serve ``admin.configura``."""
+    from web.services.permessi_route import permesso_negato
+
+    return permesso_negato("admin.configura", "Non hai il permesso per modificare le impostazioni della posta.", url_for("dashboard"))
+
+
 def _wants_json_response() -> bool:
     return (
         request.headers.get("X-Requested-With") == "XMLHttpRequest"
@@ -393,6 +415,8 @@ def _public_sync_payload(raw_payload, *, fallback_message: str, success_message:
 @email_client.route("/<id_email>/segna-letta", methods=["POST"])
 @_login_required
 def segna_letta(id_email: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     ge = _get_gestore()
     ge.marca_letta(id_email)
     return _redirect_email_next(request.form.get("cartella", "INBOX"))
@@ -401,6 +425,8 @@ def segna_letta(id_email: str):
 @email_client.route("/<id_email>/segna-non-letta", methods=["POST"])
 @_login_required
 def segna_non_letta(id_email: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     ge = _get_gestore()
     ge.marca_non_letta(id_email)
     return _redirect_email_next(request.form.get("cartella", "INBOX"))
@@ -410,6 +436,8 @@ def segna_non_letta(id_email: str):
 @_login_required
 def scrivi(*, dati_operazione: dict | None = None):
     """Componi nuova email."""
+    if request.method != "GET" and (negato := _scrittura_negata()) is not None:
+        return negato
     if request.method == "GET":
         # Pre-compila se passato in querystring (es. risposta)
         return render_react_shell_response("email/scrivi")
@@ -478,6 +506,8 @@ def scrivi(*, dati_operazione: dict | None = None):
 @_login_required
 def conferma_invio_locale():
     """Registra l'invio PEC solo dopo conferma positiva del Local Signer."""
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     form = request.form
     destinatario = form.get("a", "").strip()
     oggetto = form.get("oggetto", "").strip()
@@ -539,6 +569,8 @@ def conferma_invio_locale():
 @email_client.route("/<id_email>/cestino", methods=["POST"])
 @_login_required
 def cestino(id_email: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     ge = _get_gestore()
     ge.sposta_cestino(id_email)
     cartella = request.form.get("cartella", "INBOX")
@@ -548,6 +580,8 @@ def cestino(id_email: str):
 @email_client.route("/<id_email>/ripristina", methods=["POST"])
 @_login_required
 def ripristina(id_email: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     ge = _get_gestore()
     ge.ripristina(id_email)
     return redirect(url_for("email_client.casella", cartella="INBOX"))
@@ -556,6 +590,8 @@ def ripristina(id_email: str):
 @email_client.route("/<id_email>/elimina", methods=["POST"])
 @_login_required
 def elimina(id_email: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     ge = _get_gestore()
     ge.elimina_definitivamente(id_email)
     flash("Email eliminata definitivamente.", "success")
@@ -565,6 +601,8 @@ def elimina(id_email: str):
 @email_client.route("/svuota-cestino", methods=["POST"])
 @_login_required
 def svuota_cestino():
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     ge = _get_gestore()
     n = ge.svuota_cestino()
     flash(f"Cestino svuotato ({n} email eliminate).", "success")
@@ -584,6 +622,8 @@ def stats_json():
 @_login_required
 def sincronizza():
     """AJAX — sincronizza la casella IMAP e aggiorna gli esiti PCT."""
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     try:
         return jsonify(
             _public_sync_payload(
@@ -600,6 +640,8 @@ def sincronizza():
 @_login_required
 def auto_esiti():
     """AJAX — aggiorna esiti PCT da email PST già ricevute."""
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     ge   = _get_gestore()
     log  = _auto_esiti(ge)
     auto_summary = _riassunto_auto_esiti_route(ge, log)
@@ -651,6 +693,8 @@ def auto_esiti():
 @_login_required
 def impostazioni():
     """Configurazione account email e IMAP."""
+    if request.method != "GET" and (negato := _configurazione_negata()) is not None:
+        return negato
     from pct.config_studio import GestioneConfigStudio
     cfg_path = _studio_config_path()
     gs = GestioneConfigStudio(config_path=cfg_path)
@@ -706,6 +750,8 @@ def impostazioni():
 @_login_required
 def reset_smtp():
     """Azzera la configurazione SMTP e salva i valori di default."""
+    if (negato := _configurazione_negata()) is not None:
+        return negato
     from pct.config_studio import GestioneConfigStudio, ConfigSMTP
     cfg_path = _studio_config_path()
     gs = GestioneConfigStudio(config_path=cfg_path)

@@ -165,6 +165,11 @@ def register_calendar_routes(
 
     @app.route("/impostazioni/calendario/rigenera", methods=["POST"])
     def rigenera_token_calendario():
+        from web.services.react_impostazioni_calendar import _can
+
+        # I calendari esterni dello studio si configurano con il permesso delle impostazioni.
+        if not _can("admin.configura"):
+            return Response("Permesso impostazioni richiesto.", status=403)
         from pct.cal_token import rigenera_token
 
         rigenera_token(_cal_token_dir())
@@ -176,6 +181,11 @@ def register_calendar_routes(
 
     @app.route("/impostazioni/calendario/profili", methods=["POST"])
     def crea_profilo_calendario():
+        from web.services.react_impostazioni_calendar import _can
+
+        # I calendari esterni dello studio si configurano con il permesso delle impostazioni.
+        if not _can("admin.configura"):
+            return Response("Permesso impostazioni richiesto.", status=403)
         calendar_sync = get_calendar_sync()
         nome = (request.form.get("nome", "") or "").strip() or "Calendario esterno"
         source_url = (request.form.get("source_url", "") or "").strip()
@@ -207,6 +217,11 @@ def register_calendar_routes(
 
     @app.route("/impostazioni/calendario/profili/<profile_id>/sync", methods=["POST"])
     def sync_profilo_calendario(profile_id):
+        from web.services.react_impostazioni_calendar import _can
+
+        # I calendari esterni dello studio si configurano con il permesso delle impostazioni.
+        if not _can("admin.configura"):
+            return Response("Permesso impostazioni richiesto.", status=403)
         calendar_sync = get_calendar_sync()
         try:
             report = calendar_sync.sync_profile(profile_id, agenda=get_agenda())
@@ -241,6 +256,11 @@ def register_calendar_routes(
 
     @app.route("/impostazioni/calendario/profili/<profile_id>/elimina", methods=["POST"])
     def elimina_profilo_calendario(profile_id):
+        from web.services.react_impostazioni_calendar import _can
+
+        # I calendari esterni dello studio si configurano con il permesso delle impostazioni.
+        if not _can("admin.configura"):
+            return Response("Permesso impostazioni richiesto.", status=403)
         calendar_sync = get_calendar_sync()
         try:
             calendar_sync.delete_profile(profile_id)

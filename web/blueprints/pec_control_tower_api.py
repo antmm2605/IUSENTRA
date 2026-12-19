@@ -229,7 +229,10 @@ def pec_control_confirm_deadline(deadline_id: str):
         return _json_error(404, "Scadenza non trovata.")
 
 
-@pec_control_tower_api.get("/agenda")
+# L'agenda della torre PEC risponde su /api/pec/agenda: «/api/agenda» è l'agenda dello studio
+# (web/bootstrap/agenda_api_routes.py, usata da NuovoAppuntamentoPage) e, registrata prima,
+# rendeva questa funzione irraggiungibile (difetto n. 34).
+@pec_control_tower_api.get("/pec/agenda")
 @_richiedi_auth
 def pec_control_agenda():
     try:

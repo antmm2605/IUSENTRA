@@ -190,6 +190,20 @@ def _richiedi_login(f):
     return w
 
 
+def _scrittura_negata():
+    """Rifiuto delle modifiche ai modelli e all'impaginazione dello studio.
+
+    I modelli d'atto sono patrimonio comune dello studio: li crea, modifica, clona ed
+    elimina chi può scrivere gli atti dei fascicoli (``fascicoli.scrivi``, come i modelli
+    personali dell'editor). Base: art. 32 GDPR, art. 2-quaterdecies D.Lgs. 196/2003.
+    """
+    from web.services.permessi_route import permesso_negato
+
+    return permesso_negato(
+        "fascicoli.scrivi", "Non hai il permesso per modificare i modelli dello studio.", url_for("template_atti.lista"),
+    )
+
+
 def _variabili_base(config):
     timbro = _get_studio_timbro()
     return {
@@ -1277,6 +1291,8 @@ def modifica(id_template: str):
 @template_atti.route("/<id_template>/clona", methods=["POST"])
 @_richiedi_login
 def clona(id_template: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     gt = _get_gt()
     t = gt.get(id_template)
     if not t:
@@ -1296,6 +1312,8 @@ def clona(id_template: str):
 @template_atti.route("/<id_template>/elimina", methods=["POST"])
 @_richiedi_login
 def elimina(id_template: str):
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     gt = _get_gt()
     try:
         gt.elimina(id_template)
@@ -1439,6 +1457,8 @@ def compila_guida_pratica_anteprima(model_code: str):
 @template_atti.route("/api/editor-layout", methods=["POST"])
 @_richiedi_login
 def salva_editor_layout():
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     try:
         from pct.template_atti import normalizza_editor_layout
 
@@ -1454,6 +1474,8 @@ def salva_editor_layout():
 @template_atti.route("/api/editor-layout/reset", methods=["POST"])
 @_richiedi_login
 def reset_editor_layout():
+    if (negato := _scrittura_negata()) is not None:
+        return negato
     try:
         ripristinato = _get_gp().reset()
         return jsonify({"ok": True, "layout": ripristinato}), 200

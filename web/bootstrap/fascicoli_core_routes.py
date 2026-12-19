@@ -11,6 +11,7 @@ from flask import Flask, flash, redirect, request, url_for
 from pct.fascicoli import EsitoAttivita, TipoAttivita
 from web.blueprints.react_shell import render_react_shell_response
 from web.bootstrap.fascicoli_create_routes import register_fascicoli_create_routes
+from web.services.permessi_route import scrittura_fascicolo_negata
 
 
 def _attivita_derivata_da_documento(attivita: Any) -> bool:
@@ -78,6 +79,8 @@ def register_fascicoli_core_routes(
 
     @app.route("/fascicoli/<id_fasc>/attivita/aggiungi", methods=["POST"])
     def aggiungi_attivita(id_fasc: str):
+        if (negato := scrittura_fascicolo_negata("fascicoli.scrivi", id_fasc, "Non hai il permesso per modificare i fascicoli.")) is not None:
+            return negato
         form = request.form
         try:
             get_fascicoli().aggiungi_attivita(
@@ -99,6 +102,8 @@ def register_fascicoli_core_routes(
 
     @app.route("/fascicoli/<id_fasc>/attivita/<id_att>/esito", methods=["POST"])
     def aggiorna_esito_attivita(id_fasc: str, id_att: str):
+        if (negato := scrittura_fascicolo_negata("fascicoli.scrivi", id_fasc, "Non hai il permesso per modificare i fascicoli.")) is not None:
+            return negato
         try:
             fascicolo = get_fascicoli().get(id_fasc)
             attivita = next((item for item in getattr(fascicolo, "attivita", []) if item.id == id_att), None)
@@ -117,6 +122,8 @@ def register_fascicoli_core_routes(
 
     @app.route("/fascicoli/<id_fasc>/attivita/<id_att>/elimina", methods=["POST"])
     def elimina_attivita_fascicolo(id_fasc: str, id_att: str):
+        if (negato := scrittura_fascicolo_negata("fascicoli.scrivi", id_fasc, "Non hai il permesso per modificare i fascicoli.")) is not None:
+            return negato
         try:
             fascicolo = get_fascicoli().get(id_fasc)
             attivita = next((item for item in getattr(fascicolo, "attivita", []) if item.id == id_att), None)

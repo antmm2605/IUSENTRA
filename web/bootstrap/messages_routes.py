@@ -10,6 +10,7 @@ from pct.clienti import GestioneClienti
 from pct.messaggi import CanaleMsggio
 from pct.notifiche_wa import safe_wa_link
 from web.blueprints.react_shell import render_react_shell_response
+from web.services.permessi_route import cliente_non_visibile, permesso_negato
 
 
 def _richiede_json() -> bool:
@@ -36,6 +37,13 @@ def register_messages_routes(
         if request.method == "GET":
             return render_react_shell_response("messaggi/nuovo")
 
+        # Inviare un messaggio a nome dello studio richiede ``messaggi.scrivi``; il cliente
+        # indicato deve essere visibile all'utente (art. 32 GDPR, art. 13 L. 247/2012).
+        negato = permesso_negato("messaggi.scrivi", "Non hai il permesso per inviare messaggi.", url_for("lista_messaggi"))
+        if negato is None:
+            negato = cliente_non_visibile(request.form.get("id_cliente", ""), "Cliente non disponibile.", url_for("lista_messaggi"))
+        if negato is not None:
+            return negato
         gm = get_messaggi()
         if request.method == "POST":
             f = request.form
@@ -100,6 +108,17 @@ def register_messages_routes(
 
     @app.route("/messaggi/<id_msg>/elimina", methods=["POST"])
     def elimina_messaggio(id_msg):
+        from web.services.storico_messaggi import leggi_storico_messaggi_visibili
+
+        # L'area non ha un permesso di sola eliminazione: vale ``messaggi.scrivi``.
+        negato = permesso_negato("messaggi.scrivi", "Non hai il permesso per eliminare i messaggi.", url_for("lista_messaggi"))
+        if negato is not None:
+            return negato
+        if not any(msg.id == id_msg for msg in leggi_storico_messaggi_visibili(get_messaggi)):
+            if _richiede_json():
+                return jsonify({"ok": False, "message": "Messaggio non trovato."}), 404
+            flash("Messaggio non trovato.", "warning")
+            return redirect(url_for("lista_messaggi"))
         gm = get_messaggi()
         try:
             gm.elimina(id_msg)

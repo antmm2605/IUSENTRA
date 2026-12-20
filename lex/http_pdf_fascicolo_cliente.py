@@ -65,7 +65,7 @@ def pdf_fascicolo_cliente_http_payload(question: str, fascicolo_id: str = "") ->
     else:
         fascicoli = fascicoli_per_riferimento(get_fascicoli(), riferimento, fascicolo_id)
         if len(fascicoli) != 1:
-            return risposta("Indica un solo fascicolo visibile. Puoi usare l’ID oppure il RG con l’ufficio giudiziario.")
+            return risposta("Indichi un solo fascicolo visibile. Può usare l’ID oppure il RG con l’ufficio giudiziario.")
         fascicolo = fascicoli[0]
         titolo = fascicolo.titolo
         href = url_for("copertina_fascicolo" if copertina else "fascicolo_pdf_export", id_fasc=fascicolo.id)

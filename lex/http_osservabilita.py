@@ -38,7 +38,7 @@ def osservabilita_http_payload(question: str) -> dict | None:
     utente = g.get("utente_corrente")
     if not utente or not utente.is_superadmin:
         if utente and utente.ha_permesso("audit.leggi"):
-            return risposta("Il tuo profilo può consultare il Registro attività dello studio.", [{
+            return risposta("Il Suo profilo può consultare il Registro attività dello studio.", [{
                 "type": "actions", "items": [
                     {"label": "Apri Registro attività", "href": "/registro-attivita"},
                     {"label": "Consulta in Lex", "prompt": "Mostra il Registro attività dello studio"},

@@ -225,7 +225,9 @@ _LEI = [(r"\bvuoi\b", "vuole"), (r"\bpuoi\b", "può"), (r"\bPuoi\b", "Può"), (r
         (r"\bTi chiedo\b", "Le chiedo"), (r"\bti restituisco\b", "le restituisco"), (r"\bper aiutarti\b", "per aiutarla"),
         (r"\bPer aiutarti\b", "Per aiutarla"), (r"\bassisti\b", "assiste"), (r"\bhai ricevuto\b", "ha ricevuto"),
         (r"\bAttendi\b", "Attenda"), (r"\bscrivili\b", "li scriva"), (r"\bcompilali\b", "li compili"),
-        (r"\bti serve\b", "le serve"), (r"\bdarti\b", "darle"), (r"\bdirti\b", "dirle"), (r"\bscegli\b", "scelga"), (r"\bti servono\b", "le servono"), (r"\bvuoi\b", "vuole")]
+        (r"\bti serve\b", "le serve"), (r"\bdarti\b", "darle"), (r"\bdirti\b", "dirle"), (r"\bscegli\b", "scelga"), (r"\bti servono\b", "le servono"), (r"\bvuoi\b", "vuole"),
+        (r"\btuo\b", "Suo"), (r"\btua\b", "Sua"), (r"\btuoi\b", "Suoi"), (r"\btue\b", "Sue"), (r"\bNon hai\b", "Non ha"),
+        (r"\bnon hai\b", "non ha"), (r"\bHai\b", "Ha")]
 
 
 def scelta_parlata(testo: str) -> str:

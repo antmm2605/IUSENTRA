@@ -66,7 +66,7 @@ def metadati_documento_http_payload(question: str, fascicolo_id: str = "") -> di
 
         fascicoli = fascicoli_per_riferimento(get_fascicoli(), (richiesta["fascicolo"] or "").strip(' “”«»"'), fascicolo_id)
         if len(fascicoli) != 1:
-            return risposta("Indica un solo fascicolo visibile. Puoi usare l’ID oppure il RG con l’ufficio giudiziario.")
+            return risposta("Indichi un solo fascicolo visibile. Può usare l’ID oppure il RG con l’ufficio giudiziario.")
         riferimento = richiesta["nome"]
         if riferimento.lower().startswith("id "):
             candidati = [(fascicoli[0], doc) for doc in fascicoli[0].documenti

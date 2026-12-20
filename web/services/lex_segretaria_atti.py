@@ -34,7 +34,29 @@ def _da_completare(grezzo: str) -> list[str]:
     return [v for v in voci if v and not v.lower().startswith("nessuno")]
 
 
-def turno_atto(comando: str, stato: dict, aperto: str) -> tuple[str, str, str, str]:
+_PAROLE_DI_SERVIZIO = {"della", "dello", "delle", "degli", "nella", "nello", "nelle", "sulla", "questa", "questo", "quella",
+                       "quello", "anche", "pure", "dove", "come", "bozza", "atto", "pratica", "fascicolo", "cliente", "avvocato"}
+
+
+def dettaglio_non_inserito(dettaglio: str, grezzo: str, blocchi: list) -> bool:
+    """Il dettaglio detto dall'avvocato («per il giudizio di appello», «con facoltà di transigere») è nella bozza?
+
+    Si confrontano le parole significative (radice di sei lettere) con il testo e il titolo della bozza compilata:
+    se ne manca più della metà, il dettaglio non è entrato e va detto, non taciuto.
+    """
+    from web.services.lex_colloquio_studio import norm
+
+    parole = [w for w in norm(dettaglio).split() if len(w) > 3 and w not in _PAROLE_DI_SERVIZIO]
+    if not parole:
+        return False
+    testi = [grezzo or ""] + [f"{b.get('title') or ''} {b.get('text') or ''}" for b in blocchi or []
+                              if isinstance(b, dict) and b.get("type") == "document_text"]
+    testo = norm(" ".join(testi))
+    mancanti = [w for w in parole if w[:6] not in testo]
+    return len(mancanti) * 2 > len(parole)
+
+
+def turno_atto(comando: str, stato: dict, aperto: str, dettaglio: str = "") -> tuple[str, str, str, str]:
     """(testo scritto, sintesi parlata, fonte, comando di conferma del salvataggio) per la bozza di un atto."""
     from web.services.lex_colloquio_operazioni import proposta
     from web.services.lex_colloquio_ponte import RISPOSTA_SCRITTA_MASSIMA, risposta_di_lex
@@ -66,6 +88,9 @@ def turno_atto(comando: str, stato: dict, aperto: str) -> tuple[str, str, str, s
         sintesi += "Restano da completare: " + "; ".join(mancano[:4]) + (f" e altri {len(mancano) - 4} dati" if len(mancano) > 4 else "") + ". "
     else:
         sintesi += "Tutti i dati dell’atto risultano dal fascicolo. "
+    if dettaglio and dettaglio_non_inserito(dettaglio, grezzo, blocchi):
+        sintesi += (f"Quello che mi ha indicato in più, «{dettaglio}», non l’ho inserito: il modello prende i dati dal "
+                    "fascicolo. Lo aggiunga nell’editor dopo il salvataggio. ")
     _scritto, _parlato, conferma = proposta(blocchi)
     if not conferma and not bloccata:
         richiesta = next((str(v["prompt"]) for v in _voci(blocchi) if _SALVA.search(str(v.get("prompt") or ""))), "")
@@ -106,8 +131,31 @@ def cliente_esatto(comando: str) -> str:
     return comando[:m.start(1)] + str(candidati[0].nome_completo).strip() + comando[m.end(1):]
 
 
-def turno_messaggio(comando: str, stato: dict, aperto: str) -> tuple[tuple[str, str, str, str], bool]:
-    """((scritto, parlato, fonte, conferma), bozza pronta) per la bozza di un'email, di una PEC o di un messaggio."""
+_ALLEGATO = re.compile(r"\b(?:con|allegando|allegandogli|allega(?:ndo)?)\s+(?:in allegato\s+)?(?:la|il|l['’]|lo|copia (?:della|del|dell['’]))\s*"
+                       r"(procura(?: alle liti)?|mandato|atto|ricorso|sentenza|decreto|ordinanza|documento|preventivo|fattura|parcella|"
+                       r"contratto|diffida|comparsa|citazione|verbale)\b", re.IGNORECASE)
+
+
+def allegato_richiesto(richiesta: str) -> str:
+    """«manda una email al cliente con la procura» → «procura»: il documento che l'avvocato vuole allegare."""
+    prima_del_testo = re.split(r"\b(?:con oggetto|oggetto|testo|dicendo|scrivendo|per dire|che)\b", richiesta or "", maxsplit=1)[0]
+    m = _ALLEGATO.search(prima_del_testo)
+    return m[1].lower() if m else ""
+
+
+def _non_allegato(documento: str) -> str:
+    femminile = documento.startswith("procura") or documento.endswith(("a", "ione"))
+    articolo = "L’" if documento[:1] in "aeiou" else ("La " if femminile else "Il ")
+    return (f"{articolo}{documento} non l’ho {'allegata' if femminile else 'allegato'}: da qui non posso aggiungere allegati, "
+            f"{'la' if femminile else 'lo'} alleghi nel compositore prima dell’invio. ")
+
+
+def turno_messaggio(comando: str, stato: dict, aperto: str, richiesta: str = "") -> tuple[tuple[str, str, str, str], bool]:
+    """((scritto, parlato, fonte, conferma), bozza pronta) per la bozza di un'email, di una PEC o di un messaggio.
+
+    Senza un nome («al cliente») il destinatario è il cliente del fascicolo aperto (``lex/http_bozza_messaggio.py``).
+    Il compositore non allega documenti da qui: se l'avvocato ne ha chiesto uno, lo si dice invece di tacerlo.
+    """
     from web.services.lex_colloquio_operazioni import proposta
     from web.services.lex_colloquio_ponte import risposta_di_lex
     from web.services.lex_voce_naturale import lex_parlato, testo_pulito
@@ -125,6 +173,18 @@ def turno_messaggio(comando: str, stato: dict, aperto: str) -> tuple[tuple[str, 
                  for v in (b.get("items") or b.get("actions") or []) if isinstance(v, dict))
     if not pronta:
         scritto = testo_pulito(grezzo)
+        if scritto.startswith("Indica il cliente destinatario o il fascicolo"):
+            scritto = ("Non ho una pratica aperta da cui prendere il cliente. A quale cliente la mando? "
+                       "Mi dica nome e cognome oppure apra il fascicolo. Non ho preparato nulla.")
+            return (scritto, scritto, "Lex AI", ""), False
+        if mancante := re.match(r"Nell’anagrafica di (.+?) manca un (indirizzo|numero) valido per (.+?)\.", scritto):
+            scritto = (f"Non posso prepararla: nella scheda di {mancante[1]} non c’è un {mancante[2]} valido per {mancante[3]}. "
+                       "Lo aggiunga nell’anagrafica del cliente e me lo richieda. Non ho preparato nulla.")
+            return (scritto, scritto, "Lex AI", ""), False
+        if scritto.startswith("Il fascicolo non ha un cliente visibile collegato"):
+            scritto = ("La pratica aperta non ha un cliente collegato in anagrafica, quindi non so a chi mandarla. "
+                       "Mi dica nome e cognome del destinatario. Non ho preparato nulla.")
+            return (scritto, scritto, "Lex AI", ""), False
         if scritto.startswith("Indica il nominativo completo"):
             scritto = ("In anagrafica non trovo un solo cliente con questo nome: possono essercene due uguali o nessuno. "
                        "Mi dice nome e cognome completi oppure il codice fiscale? Non ho preparato nulla.")
@@ -135,10 +195,15 @@ def turno_messaggio(comando: str, stato: dict, aperto: str) -> tuple[tuple[str, 
     destinatario = _DESTINATARIO.search(comando)
     oggetto = re.search(r"oggetto “([^”]+)”", comando)
     testo = re.search(r"testo “([^”]+)”", comando)
+    if not destinatario:
+        nome = re.search(r"bozza per (.+?) con l’indirizzo", grezzo or "")
+        destinatario = ["", nome[1]] if nome else None
     riletta = f"Ho preparato {canale}" + (f" per {destinatario[1]}" if destinatario else "") + ". "
     if oggetto:
         riletta += f"Oggetto: {oggetto[1]}. "
     if testo:
         riletta += f"Testo: {testo[1]}. "
+    if allegato := allegato_richiesto(richiesta):
+        riletta += _non_allegato(allegato)
     riletta += "È una bozza, non l’ho inviata: la trova nel compositore. Se vuole che la invii, dica «inviala»."
     return (riletta, lex_parlato(riletta, massimo=900), "Messaggi", ""), True

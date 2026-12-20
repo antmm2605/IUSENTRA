@@ -49,7 +49,7 @@ def archivio_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> di
     if definisci:
         richiesta_definizione = _DEFINIZIONE.fullmatch(riferimento or "")
         if richiesta_definizione is None:
-            return risposta("Indica l’esito finale tra virgolette. Puoi aggiungere motivo e note, ciascuno tra virgolette.")
+            return risposta("Indichi l’esito finale tra virgolette. Può aggiungere motivo e note, ciascuno tra virgolette.")
         riferimento = richiesta_definizione["riferimento"]
         dati_definizione = {
             chiave: testo[1:-1].strip()

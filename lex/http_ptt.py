@@ -200,7 +200,7 @@ def ptt_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
         ])
         testata["actions"] = [{"label": etichetta, "href": href}]
         testo = ("Usa i riferimenti del fascicolo per la consultazione pubblica." if destinazione == "consultazione pubblica tributaria"
-                 else "Apri il portale e accedi con il tuo profilo per operare sul fascicolo.")
+                 else "Apra il portale e acceda con il Suo profilo per operare sul fascicolo.")
         return risposta(testo, [testata, fonte])
     if controllo or prepara_pacchetto:
         from web.services.deposito_route_helpers import revisione_pacchetto

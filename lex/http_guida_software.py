@@ -201,8 +201,8 @@ def guida_software_http_payload(question: str) -> dict | None:
              f"- Contiene {voce.contenuto}.",
              f"- [Apri {voce.titolo}]({voce.href})"]
     if connessione:
-        righe.insert(1, "- Lex non apre sessioni sui portali ministeriali e non prova la connessione al posto tuo: "
-                        "l'accesso è con le tue credenziali (SPID, CIE o CNS). Lo stato del canale e del Local Signer "
+        righe.insert(1, "- Lex non apre sessioni sui portali ministeriali e non prova la connessione al posto Suo: "
+                        "l'accesso è con le Sue credenziali (SPID, CIE o CNS). Lo stato del canale e del Local Signer "
                         "si vede nella pagina del portale.")
     return _payload(testo, righe, voce)
 

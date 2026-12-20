@@ -168,7 +168,7 @@ def test_lex_ricerca_indice_in_sola_lettura_e_rispetta_cartella_condivisa(tmp_pa
 
     monkeypatch.setattr(GlobalSearchRepository, "_ensure_schema", vietato)
     with Flask(__name__).test_request_context():
-        assert "Accedi allo studio" in ricerca_studio_http_payload("Cerca nello studio Conferma")["answer"]
+        assert "Acceda allo studio" in ricerca_studio_http_payload("Cerca nello studio Conferma")["answer"]
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda permesso: permesso == "fascicoli.leggi")
         risposta = ricerca_studio_http_payload("Cerca nello studio “Conferma” solo in fascicoli")
         suggerimenti = ricerca_studio_http_payload("Mostra i suggerimenti di ricerca nello studio per “Conferma”")
@@ -177,7 +177,7 @@ def test_lex_ricerca_indice_in_sola_lettura_e_rispetta_cartella_condivisa(tmp_pa
         assert "disponibili in 1" in ricerca_studio_http_payload("Cerca nello studio “Conferma” pagina 2")["answer"]
         assert "Non ho trovato risultati visibili" in ricerca_studio_http_payload("Cerca nello studio nessunrisultato")["answer"]
         assert "da 2 a 200 caratteri" in ricerca_studio_http_payload("Cerca nello studio x")["answer"]
-        assert "Indica un solo fascicolo visibile" in ricerca_studio_http_payload(
+        assert "un solo fascicolo visibile" in ricerca_studio_http_payload(
             "Cerca nello studio Conferma nel fascicolo ID F2"
         )["answer"]
         documenti = ricerca_studio_http_payload("Cerca nello studio Sentenza solo in documenti nel fascicolo ID F1")

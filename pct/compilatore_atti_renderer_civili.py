@@ -359,9 +359,15 @@ def render_procura(model: dict[str, Any], payload: dict[str, Any]) -> str:
         conferente += f", in persona del legale rappresentante {rappresentante or da_indicare('nome del legale rappresentante')}"
         if rappresentante and cf_rappresentante:
             conferente += f" (C.F. {cf_rappresentante})"
-    else:
+    # Il genere si accorda solo se è certo (anagrafica o codice fiscale del cliente che firma): altrimenti forma doppia.
+    sesso = "" if societa_registrata or e_ente(mandante) or mandante != _v(payload, "client_or_sender") \
+        else str(payload.get("_client_sex") or "")
+    accordo = {"M": ("Il sottoscritto", "rappresentarlo e difenderlo", "stato informato"),
+               "F": ("La sottoscritta", "rappresentarla e difenderla", "stata informata")}.get(
+        sesso, ("Il/La sottoscritto/a", "rappresentarlo/a e difenderlo/a", "stato/a informato/a"))
+    if not societa_registrata:
         conferente = (
-            f"{'La sottoscritta società' if e_ente(mandante) else 'Il/La sottoscritto/a'} "
+            f"{'La sottoscritta società' if e_ente(mandante) else accordo[0]} "
             f"{blocco_parte(mandante, payload.get('_client_tax_id'), payload.get('_client_address')).rstrip('.')}"
             f"{', in persona del legale rappresentante pro tempore' if e_ente(mandante) else ''}"
         )
@@ -373,7 +379,7 @@ def render_procura(model: dict[str, Any], payload: dict[str, Any]) -> str:
         "",
         (
             f"nomina e costituisce proprio difensore l'{avvocato}{cf_avvocato}, "
-            f"conferendogli procura a rappresentarlo/a e difenderlo/a nel seguente procedimento: {procedimento}, "
+            f"conferendogli procura a {accordo[1]} nel seguente procedimento: {procedimento}, "
             "in ogni sua fase, stato e grado, compresa la fase cautelare, esecutiva e di opposizione"
             f"{', ' + poteri.rstrip('.') if poteri else ', con ogni facoltà di legge'}."
         ),
@@ -388,7 +394,7 @@ def render_procura(model: dict[str, Any], payload: dict[str, Any]) -> str:
         ),
         "",
         (
-            "Dichiara di essere stato/a informato/a, ai sensi dell'art. 4, comma 3, del D.Lgs. 28/2010, della possibilità "
+            f"Dichiara di essere {accordo[2]}, ai sensi dell'art. 4, comma 3, del D.Lgs. 28/2010, della possibilità "
             "di avvalersi del procedimento di mediazione e dei benefici fiscali connessi, nonché, ai sensi dell'art. 2, comma 7, "
             "del D.L. 132/2014, della possibilità di ricorrere alla convenzione di negoziazione assistita."
         ),

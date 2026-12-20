@@ -55,7 +55,9 @@ def comando_appuntamento(question: str, oggi: date) -> tuple[str, str]:
     hh, mm = int(ora[1]), int(ora[2] or 0)
     if not (0 <= hh <= 23 and 0 <= mm <= 59) or giorno < oggi:
         return "", "Mi ripete giorno e ora? Non riesco a fissarli così."
-    con = re.search(r"\bcon\s+(.+)", resto, re.IGNORECASE)
+    detto = _testo_detto(resto)
+    titolo_detto = re.match(r"(?:con\s+)?(?:(?:il|come)\s+)?(?:titolo|oggetto|intitolato)\s*[:,]?\s+(.+)", detto, re.IGNORECASE)
+    con = None if titolo_detto else re.search(r"\bcon\s+(.+)", resto, re.IGNORECASE)
     persona = ""
     if con:
         persona = _GIORNI.split(con[1])[0]
@@ -65,6 +67,9 @@ def comando_appuntamento(question: str, oggi: date) -> tuple[str, str]:
     etichetta = {"appuntamento": "Incontro", "consulenza": "Consulenza", "telefonata": "Telefonata",
                  "riunione": "Riunione", "incontro": "Incontro", "udienza": "Udienza", "promemoria": "Promemoria"}[genere]
     titolo = f"{etichetta} con {persona}" if persona else etichetta
+    if titolo_detto or (detto and not con):
+        # Il titolo è il testo detto dall'avvocato, così com'è: niente «Incontro con titolo …».
+        titolo = (titolo_detto[1] if titolo_detto else detto).strip(" ,.;:«»“”\"")[:200]
     if len(titolo) < 4:
         return "", "Che titolo do all’appuntamento?"
     categoria = {"udienza": "un’udienza", "promemoria": "un promemoria"}.get(genere, "un appuntamento")
@@ -73,6 +78,25 @@ def comando_appuntamento(question: str, oggi: date) -> tuple[str, str]:
     if cliente:
         comando += f"; cliente {cliente}"
     return comando, ""
+
+
+_DATA_DETTA = re.compile(
+    r"(?:\b(?:il|lo|la|l['’]|per|di|del|nel|al|giorno|entro)\s+)*\b(?:oggi|domani|dopodomani|luned[iì]|marted[iì]|mercoled[iì]|"
+    r"gioved[iì]|venerd[iì]|sabato|domenica|\d{1,2}(?:/\d{1,2}(?:/\d{2,4})?| (?:gennaio|febbraio|marzo|aprile|maggio|giugno|"
+    r"luglio|agosto|settembre|ottobre|novembre|dicembre)(?: \d{4})?))\b(?:\s+prossim[oa])?", re.IGNORECASE)
+_RIEMPITIVI = {"di", "del", "la", "il", "in", "mattina", "pomeriggio", "sera", "mattino", "prossimo", "prossima", "agenda", "e", "a"}
+
+
+def _testo_detto(resto: str) -> str:
+    """Ciò che resta della richiesta tolti giorno e ora: «… alle 16 PROVA COLLAUDO LEX» → «PROVA COLLAUDO LEX»."""
+    testo = _ORA.sub(" ", _DATA_DETTA.sub(" ", resto))
+    testo = re.sub(r"\s+", " ", testo).strip(" ,.;:")
+    if not testo or all(p.casefold() in _RIEMPITIVI for p in re.findall(r"\w+", testo)):
+        return ""
+    # «in studio», «presso il tribunale», «per un’ora»: luogo o durata, non il titolo.
+    if re.match(r"(?:in|presso|a|al|allo|alla|nel|nello|nella|per|da|dal|dalla|su|sul|sulla)\b", testo, re.IGNORECASE):
+        return ""
+    return testo
 
 
 def _cliente_unico(persona: str) -> str:
@@ -153,6 +177,10 @@ def proposta(blocchi: list) -> tuple[str, str, str]:
         if campi.get(chiave) and campi[chiave].strip().lower() not in {"nessuno", "nessuna", "-", "n.d.", "non indicato"}:
             dettagli.append(("con " if chiave == "Cliente" else ("per " if chiave == "Fascicolo" else "presso ")) + campi[chiave])
     nome = f"«{titolo}»" if titolo else "l’operazione"
+    if gia := campi.get("Già in Agenda a quell’ora"):
+        # Orario occupato: si dice con quale impegno e si chiede se fissarlo comunque (conferma esplicita come per ogni scrittura).
+        return gia, gia, ComandoDiConferma(comando, tipo, f"Fisso comunque {nome}")
+
     def campo(*inizi: str) -> str:
         return next((v for k, v in campi.items() if k.lower().startswith(inizi)), "")
 
@@ -183,7 +211,12 @@ def proposta(blocchi: list) -> tuple[str, str, str]:
         parlato = (f"Nella bozza {nome} sostituisco «{attuale}» con «{proposto}». "
                    "La versione precedente resta nello storico del documento")
     elif "cestino" in azione:
-        parlato = f"Sposto nel cestino {nome}"
+        documento = campo("documento")
+        if documento:
+            from web.services.lex_segretaria_documenti import nome_umano
+
+            nome = f"il documento «{nome_umano(documento)}»"
+        parlato = f"Sposto nel cestino {nome}; resta recuperabile dal cestino della pratica"
     elif "definitivamente" in azione or "definitiva" in azione:
         parlato = f"Elimino definitivamente {nome}: non si potrà recuperare"
     elif "ripristino versione" in azione:

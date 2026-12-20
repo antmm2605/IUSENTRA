@@ -754,7 +754,7 @@ def test_lex_pacchetto_pat_vincola_lo_zip_alla_selezione_verificata(tmp_path):
             return risposta.get_json()
 
         assert "Indica il titolo" in lex("Prepara il pacchetto PAT del fascicolo")["answer"]
-        assert "Indica un solo fascicolo visibile" in lex("Prepara il pacchetto PAT del fascicolo ID inesistente")["answer"]
+        assert "un solo fascicolo visibile" in lex("Prepara il pacchetto PAT del fascicolo ID inesistente")["answer"]
         with app.app_context():
             fascicoli = app.extensions["core_runtime"]["get_fascicoli"]()
             civile = fascicoli.nuovo("Fascicolo civile estraneo", TipoFascicolo.CIVILE)

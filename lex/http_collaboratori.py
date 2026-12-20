@@ -50,7 +50,7 @@ def collaboratori_http_payload(question: str, fascicolo_id: str = "") -> dict | 
 
     utente = g.get("utente_corrente")
     if not utente:
-        return risposta("Accedi allo studio per consultare le condivisioni.")
+        return risposta("Acceda allo studio per consultare le condivisioni.")
     persona = ruolo = scadenza = ""
     if condivisione:
         categoria, riferimento, persona, ruolo, scadenza = condivisione.groups()
@@ -64,7 +64,7 @@ def collaboratori_http_payload(question: str, fascicolo_id: str = "") -> dict | 
     riferimento = (riferimento or "").strip(' “„”«»"')
     per_fascicolo = categoria.casefold() in {"fascicolo", "pratica"}
     if not riferimento and not (per_fascicolo and fascicolo_id):
-        return risposta("Indica il cliente o il fascicolo di cui vuoi consultare le condivisioni.")
+        return risposta("Indichi il cliente o il fascicolo di cui vuole consultare le condivisioni.")
     runtime = current_app.extensions.get("core_runtime") or {}
     carica_condivisioni = runtime.get("get_condivisioni")
     if not callable(carica_condivisioni):
@@ -80,7 +80,7 @@ def collaboratori_http_payload(question: str, fascicolo_id: str = "") -> dict | 
                 )
             fascicoli = fascicoli_per_riferimento(get_fascicoli(), riferimento, fascicolo_id, visibilita=accessibile)
             if len(fascicoli) != 1:
-                return risposta("Indica un solo fascicolo di cui puoi gestire i collaboratori.")
+                return risposta("Indichi un solo fascicolo di cui può gestire i collaboratori.")
             fascicolo = fascicoli[0]
             dati = build_matter_collaborators_payload(
                 fascicolo=fascicolo, get_condivisioni=lambda: condivisioni, get_utenti=get_utenti, current_user=utente,

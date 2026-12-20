@@ -51,14 +51,14 @@ def note_avvocato_http_payload(question: str, origine: str = "chat") -> dict | N
         if elenco:
             tutte = note.note_dell_utente(limite=500)
             if not tutte:
-                return risposta("Non hai ancora note. Puoi dirmi «aggiungi alle mie note» seguito dal testo.", [apri])
+                return risposta("Non ha ancora note. Può dirmi «aggiungi alle mie note» seguito dal testo.", [apri])
             pagine = (len(tutte) + PER_PAGINA - 1) // PER_PAGINA
             pagina = min(int(elenco[1] or 1), pagine)
             mostrate = tutte[(pagina - 1) * PER_PAGINA:pagina * PER_PAGINA]
             righe = [f"{i}. {n.testo} ({note.data_it(n.creata_il)})" for i, n in enumerate(mostrate, (pagina - 1) * PER_PAGINA + 1)]
             scheda = {"type": "client_card", "title": "Le mie note",
                       "fields": [{"label": note.data_it(n.creata_il), "value": n.testo} for n in mostrate]}
-            return risposta(f"Le tue note: {len(tutte)}. Pagina {pagina} di {pagine}.\n" + "\n".join(righe), [scheda, apri])
+            return risposta(f"Le Sue note: {len(tutte)}. Pagina {pagina} di {pagine}.\n" + "\n".join(righe), [scheda, apri])
 
         if not note.consentito(note.SCRITTURA):
             return risposta("Il profilo attivo non consente di modificare le note.")
@@ -73,10 +73,10 @@ def note_avvocato_http_payload(question: str, origine: str = "chat") -> dict | N
             percorso.unlink()
             if operazione == "nuova nota":
                 nota = note.aggiungi_nota(proposta["testo"], origine=proposta.get("origine", "chat"))
-                return risposta(f"Nota salvata nelle tue note: «{nota.testo}».", [apri])
+                return risposta(f"Nota salvata nelle Sue note: «{nota.testo}».", [apri])
             if not note.elimina_nota(proposta["nota"]):
                 return risposta("La nota non c’è più: non ho eliminato nulla.")
-            return risposta("Nota eliminata dalle tue note.", [apri])
+            return risposta("Nota eliminata dalle Sue note.", [apri])
 
         if aggiunta:
             testo_nota = " ".join(next(t for t in aggiunta.groups() if t is not None).split())
@@ -91,7 +91,7 @@ def note_avvocato_http_payload(question: str, origine: str = "chat") -> dict | N
 
         nota = note.nota_dell_utente(eliminazione[1].lower())
         if nota is None:
-            return risposta("Non trovo questa nota fra le tue.")
+            return risposta("Non trovo questa nota fra le Sue.")
         nonce = secrets.token_hex(12)
         crea_conferma(_AMBITO, nonce, {"creato": time.time(), "identita": identita, "nota": nota.id})
         return risposta("Conferma l’eliminazione della nota.", [

@@ -462,7 +462,7 @@ def test_lex_notifiche_verifica_i_permessi_prima_di_caricare_dati_riservati():
     registro = "Mostra il registro delle notifiche WhatsApp"
     promemoria = "Mostra i promemoria WhatsApp di domani"
     with Flask(__name__).test_request_context():
-        assert "Accedi allo studio" in notifiche_studio_http_payload(registro)["answer"]
+        assert "Acceda allo studio" in notifiche_studio_http_payload(registro)["answer"]
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda scope: scope == "agenda.leggi")
         risposta_registro = notifiche_studio_http_payload(registro)
         risposta_promemoria = notifiche_studio_http_payload(promemoria)

@@ -928,7 +928,7 @@ def sentenza_cliente_http_payload(
         if con_rg and utente.ha_permesso("fascicoli.scrivi") and (
             fascicolo.tribunale or fascicolo.codice_ufficio_portale
         ):
-            verifica += " Puoi chiedere un riscontro aggiornato dal registro del fascicolo."
+            verifica += " Può chiedere un riscontro aggiornato dal registro del fascicolo."
             voci.append({
                 "label": "Apri Aggiorna dal registro",
                 "href": f"/fascicoli/{quote(str(fascicolo.id), safe='')}#telematico",

@@ -55,9 +55,9 @@ def timer_timesheet_http_payload(question: str, fascicolo_id: str = "") -> dict 
             return risposta("Più timer attendono la registrazione. Verifica le voci in Ore lavorate.")
         timer = sospesi[0] if sospesi else None
     if not avvio and not timer:
-        return risposta("Non hai un timer attivo o in pausa.")
+        return risposta("Non ha un timer attivo o in pausa.")
     if avvio and timer:
-        return risposta("Hai già un timer in corso. Fermalo prima di avviarne un altro.")
+        return risposta("Ha già un timer in corso. Lo fermi prima di avviarne un altro.")
 
     if timer and timer.case_id:
         if not utente.ha_permesso("fascicoli.leggi") or not fascicoli_per_riferimento(get_fascicoli(), "", timer.case_id):
@@ -99,7 +99,7 @@ def timer_timesheet_http_payload(question: str, fascicolo_id: str = "") -> dict 
         crea_conferma(_AMBITO, nonce, {
             "utente": str(utente.id), "studio": studio, "creato": time.time(), "timer": revisione,
         })
-        return risposta("Conferma se vuoi fermare il timer senza registrare i minuti.", [
+        return risposta("Confermi se vuole fermare il timer senza registrare i minuti.", [
             {"type": "actions", "title": "Timer", "items": [{
                 "label": "Conferma lo scarto del timer", "kind": "mutation", "requires_confirmation": True,
                 "prompt": f"Conferma scarto timer {nonce}",

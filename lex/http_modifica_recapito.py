@@ -92,7 +92,7 @@ def modifica_recapito_http_payload(question: str, fascicolo_id: str = "") -> dic
 
     utente = g.get("utente_corrente")
     if not utente:
-        return risposta("Accedi allo studio per modificare le anagrafiche.")
+        return risposta("Acceda allo studio per modificare le anagrafiche.")
     runtime = current_app.extensions.get("core_runtime") or {}
     scrivibile = runtime.get("cliente_accessibile")
     tenant = session.get("tenant_slug")

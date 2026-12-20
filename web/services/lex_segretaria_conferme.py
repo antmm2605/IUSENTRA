@@ -26,7 +26,8 @@ _SI = {"si", "si grazie", "si confermo", "si conferma", "confermo", "conferma", 
        "si va bene", "va bene", "va bene confermo", "si d accordo", "d accordo", "si certo", "certo", "si fallo", "fallo",
        "ok confermo", "ok si", "si ok", "si registra", "si fissa", "si fissalo", "si segna", "si applica", "applica",
        "si applicala", "confermo la modifica", "confermo la correzione", "si correggi", "si esatto", "si perfetto",
-       "si inserisci", "si aggiungi", "si crea", "si prepara"}
+       "si inserisci", "si aggiungi", "si crea", "si prepara", "si comunque", "si fissalo comunque", "fissalo comunque",
+       "lo fissi comunque", "si lo fissi comunque", "si fissa comunque", "fissa comunque"}
 _NO = {"no", "no grazie", "annulla", "lascia stare", "non confermare", "aspetta", "lascia perdere", "no lascia stare",
        "non farlo", "fermati", "no annulla", "non confermo", "no aspetta", "annulla tutto", "no non inviare", "non inviare",
        "non inviarla", "non eliminare", "no non eliminare", "ferma", "stop", "niente", "non salvare", "no non salvare"}

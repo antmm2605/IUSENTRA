@@ -71,7 +71,7 @@ def prepara_deposito_regia_http_payload(question: str, fascicolo_id: str = "") -
 
         fascicoli = fascicoli_per_riferimento(get_fascicoli(), (richiesta[1] or "").strip(' “„”«»"'), fascicolo_id)
         if len(fascicoli) != 1:
-            return risposta("Indica un solo fascicolo visibile. Puoi usare l’ID oppure il RG con l’ufficio giudiziario.")
+            return risposta("Indichi un solo fascicolo visibile. Può usare l’ID oppure il RG con l’ufficio giudiziario.")
         fascicolo = fascicoli[0]
         fid = str(fascicolo.id)
         repo = get_practice_engine()

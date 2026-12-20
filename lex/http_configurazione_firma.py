@@ -50,7 +50,7 @@ def configurazione_firma_http_payload(question: str) -> dict | None:
 
     utente = g.get("utente_corrente")
     if not utente:
-        return risposta("Accedi allo studio per consultare le impostazioni di firma.")
+        return risposta("Acceda allo studio per consultare le impostazioni di firma.")
     if guida:
         from web.services.react_telematico_bridge import (
             SURFACE_SPECS, _firma_checklist_groups, _local_signer_release_payload, firma_operation_cards,
@@ -281,7 +281,7 @@ def modifica_firma_personale_http_payload(question: str) -> dict | None:
         ]
         messaggi = {
             "studio": "Conferma per rimuovere il profilo di firma personale e usare le impostazioni dello studio.",
-            "pkcs11": "Conferma per impostare il dispositivo come tuo canale di firma, partendo dalle impostazioni dello studio.",
+            "pkcs11": "Confermi per impostare il dispositivo come Suo canale di firma, partendo dalle impostazioni dello studio.",
             "remota": "Conferma per impostare la firma remota personale con i parametri del prestatore già configurati nello studio.",
         }
         return risposta(messaggi[canale], scheda)

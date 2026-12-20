@@ -334,7 +334,7 @@ def modifica_account_utente_http_payload(question: str) -> dict | None:
         if bool(target.attivo) == attivo:
             return risposta("L’account è già nello stato richiesto.")
         if not attivo and str(target.id) == str(utente.id):
-            return risposta("Non puoi disabilitare la sessione corrente.")
+            return risposta("Non può disabilitare la sessione corrente.")
         payload = {"active": attivo}
         oggetto = "stato account"
         campi = [{"label": "Ruolo attuale", "value": target.ruolo.value},
@@ -392,7 +392,7 @@ def prepara_nuovo_utente_http_payload(question: str) -> dict | None:
             continue
         campo = re.fullmatch(r"\s*(nome completo|email)\s*=\s*([^;\n]{1,250})", riga, re.I)
         if not campo:
-            return risposta("Puoi aggiungere «nome completo = valore» o «email = valore». Inserisci la password nel modulo Utenti.")
+            return risposta("Può aggiungere «nome completo = valore» o «email = valore». Inserisca la password nel modulo Utenti.")
         chiave = etichette[campo[1].casefold()]
         if chiave in parametri:
             return risposta(f"Indica una sola volta il campo {campo[1]}.")

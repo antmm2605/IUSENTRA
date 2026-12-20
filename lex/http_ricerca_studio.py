@@ -225,7 +225,7 @@ def ricerca_studio_http_payload(question: str) -> dict | None:
 
     utente = g.get("utente_corrente")
     if not utente:
-        return risposta("Accedi allo studio per consultare i risultati.")
+        return risposta("Acceda allo studio per consultare i risultati.")
     tipi, consultabile = criteri_ricerca_studio(utente)
     if not tipi:
         return risposta("Il profilo attivo non consente di consultare gli archivi di Ricerca Studio.")

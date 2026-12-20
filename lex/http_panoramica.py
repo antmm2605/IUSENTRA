@@ -282,7 +282,7 @@ def _suggerimenti_panoramica(risposta, utente, carica):
         if azione and all(utente.ha_permesso(permesso) for permesso in azione[0]):
             elementi.append({"label": testo, "prompt": azione[1]})
     if not elementi:
-        return risposta("Nessun suggerimento della Panoramica disponibile per il tuo profilo.")
+        return risposta("Nessun suggerimento della Panoramica disponibile per il Suo profilo.")
     return risposta("Suggerimenti Lex della Panoramica.", [
         {"type": "actions", "title": "Suggerimenti dal cruscotto", "items": elementi},
     ])
@@ -459,7 +459,7 @@ def panoramica_http_payload(question: str) -> dict | None:
         blocchi.append({
             "type": "client_card", "title": etichetta, "fields": [{"label": "Valore", "value": stato}], "url": href,
         })
-    testo = "Indicatori della Panoramica disponibili per il tuo profilo."
+    testo = "Indicatori della Panoramica disponibili per il Suo profilo."
     generato = format_datetime_it(quadro.get("generated_at_rome"))
     if generato:
         testo += f" Aggiornamento del quadro {generato}."

@@ -237,7 +237,7 @@ def prima_nota_http_payload(question: str) -> dict | None:
             azioni.append({"label": "Mostra gli incassi della parcella",
                            "prompt": f"Mostra gli incassi della parcella id {movimento['parcellaId']}"})
             testo = ("Per preparare lo storno da Lex, indica la data dello storno e il motivo insieme all’ID del movimento. "
-                     "Puoi consultare gli incassi della parcella prima di procedere.")
+                     "Può consultare gli incassi della parcella prima di procedere.")
         if motivo and not movimento["incassoCollegato"]:
             nonce = secrets.token_hex(12)
             crea_conferma(_AMBITO_STORNO, nonce, {"movimento": movimento, "motivo": motivo,

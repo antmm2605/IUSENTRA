@@ -26,7 +26,7 @@ def scheda_compilazione_http_payload(question: str) -> dict | None:
         return direct_answer_payload(question, testo, query_type="scheda_compilazione_modello")
 
     if not has_request_context() or not g.get("utente_corrente"):
-        return risposta("Accedi allo studio per consultare le schede di compilazione.")
+        return risposta("Acceda allo studio per consultare le schede di compilazione.")
     codice = match[1].upper()
     scheda = scheda_per_template(codice)
     if scheda is None:
@@ -140,7 +140,7 @@ def template_http_payload(*, user, studio, data: dict[str, Any], question: str, 
         puo = getattr(user, "ha_permesso", None)
         if not callable(puo) or not all(puo(p) for p in ("clienti.leggi", "fascicoli.leggi")):
             return direct_answer_payload(
-                question, "Il tuo profilo non consente di consultare anagrafiche e fascicoli per compilare il modello.",
+                question, "Il Suo profilo non consente di consultare anagrafiche e fascicoli per compilare il modello.",
                 query_type="template_act", sources=[], citations=[], legal_reference_guard_active=True,
             )
     if nel_fascicolo:
@@ -194,8 +194,8 @@ def template_http_payload(*, user, studio, data: dict[str, Any], question: str, 
     # Con più clienti o fascicoli compatibili, con un cliente non trovato o con riferimenti discordanti la scelta resta
     # all'avvocato: nessuna bozza su un'ipotesi. Con più
     # modelli possibili la bozza si compila solo se il catalogo ne indica uno certo (lex/bozza_atto.scegli_modello).
-    rifiuti = ("non scelgo al posto tuo", "Non ho trovato un cliente visibile", "non coincide", "Non posso usare il fascicolo",
-               "Non ho trovato un fascicolo visibile", "Il tuo profilo non consente")
+    rifiuti = ("non scelgo al posto Suo", "Non ho trovato un cliente visibile", "non coincide", "Non posso usare il fascicolo",
+               "Non ho trovato un fascicolo visibile", "Il Suo profilo non consente")
     if not any(frase in risposta for frase in rifiuti):
         from .bozza_atto_runtime import aggiungi_bozza
 

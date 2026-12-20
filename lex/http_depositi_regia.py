@@ -49,7 +49,7 @@ def depositi_regia_http_payload(question: str, fascicolo_id: str = "") -> dict |
         return risposta("Il profilo attivo non consente di consultare le sessioni di deposito.")
     fascicoli = fascicoli_per_riferimento(get_fascicoli(), (match["fascicolo"] or "").strip(' “„”«»"'), fascicolo_id)
     if len(fascicoli) != 1:
-        return risposta("Indica un solo fascicolo visibile. Puoi usare l’ID oppure il RG con l’ufficio giudiziario.")
+        return risposta("Indichi un solo fascicolo visibile. Può usare l’ID oppure il RG con l’ufficio giudiziario.")
     fascicolo = fascicoli[0]
     fid = str(fascicolo.id)
     ambito = match["ambito"].casefold()

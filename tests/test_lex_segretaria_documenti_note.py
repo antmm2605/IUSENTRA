@@ -201,7 +201,7 @@ def test_note_in_chat_aggiunta_lettura_ed_eliminazione_solo_con_conferma(contest
     from web.services import note_avvocato_runtime as note
 
     assert lex("Quali udienze ho domani?") is None
-    assert "Non hai ancora note" in _testo(lex("Mostra le mie note"))
+    assert "Non ha ancora note" in _testo(lex("Mostra le mie note"))
     proposta = lex("Aggiungi alle mie note “Comprare le marche da bollo”", "voce")
     assert note.note_dell_utente() == [], "la proposta non deve scrivere"
     conferma = _conferma(proposta)

@@ -27,7 +27,7 @@ _CAMPO = re.compile(
     re.I,
 )
 _ESEMPIO = (
-    "Indica importo e data. Puoi aggiungere metodo, categoria, causale, controparte e documento tra virgolette. "
+    "Indichi importo e data. Può aggiungere metodo, categoria, causale, controparte e documento tra virgolette. "
     "Per esempio «Prepara un pagamento in Prima nota di 45,50 euro il 21/10/2026 "
     "categoria “spese di studio” metodo “banca” causale “Cancelleria”»."
 )

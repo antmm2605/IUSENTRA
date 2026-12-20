@@ -51,7 +51,7 @@ def _filtri_domanda(question: str, oggi: date) -> tuple[str, str, str, str, dict
         opzioni[chiave] = valore
     opzioni["ordina"] = opzioni["ordina"].casefold()
     if opzioni["ordina"] and opzioni["ordina"] not in {"tempo", "valore"}:
-        return "Puoi ordinare le voci per tempo o valore."
+        return "Può ordinare le voci per tempo o valore."
     fatturabile = opzioni["fatturabile"].casefold()
     if fatturabile and fatturabile not in {"sì", "si", "no", "1", "0"}:
         return "Per il filtro fatturabile indica sì o no."
@@ -169,7 +169,7 @@ def ore_lavorate_http_payload(question: str) -> dict | None:
     else:
         candidate = gestore.tutte()
     if personali and opzioni["utente"] and opzioni["utente"] != utente.username:
-        return risposta("Togli il filtro operatore per consultare le tue ore.")
+        return risposta("Tolga il filtro operatore per consultare le Sue ore.")
     if personali:
         candidate = [voce for voce in candidate if voce.id_utente == utente.id]
     righe = _filter_entries(candidate, opzioni)

@@ -82,7 +82,7 @@ def archivia_pec_http_payload(question: str, *, precedente: str = "") -> dict | 
             return risposta("Per questa PEC, rispondi con «nel fascicolo ID …» oppure con «nel fascicolo RG …» seguito dall’ufficio giudiziario.")
         fascicoli = fascicoli_per_riferimento(get_fascicoli(), riferimento.strip(' “”«»"'))
         if len(fascicoli) != 1:
-            return risposta("Indica un solo fascicolo visibile. Puoi usare l’ID oppure il RG con l’ufficio giudiziario.")
+            return risposta("Indichi un solo fascicolo visibile. Può usare l’ID oppure il RG con l’ufficio giudiziario.")
         fascicolo = fascicoli[0]
         destinazione = _destinazione(fascicolo)
         repo = _repo()

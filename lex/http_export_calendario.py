@@ -84,7 +84,7 @@ def _filtri_calendario(filtri: str, utente, fascicolo_id: str, *, accetta_stato:
                 raise ValueError("Il profilo attivo non consente di consultare i fascicoli.")
             fascicoli = fascicoli_per_riferimento(get_fascicoli(), valore, fascicolo_id)
             if len(fascicoli) != 1:
-                raise ValueError("Indica un solo fascicolo visibile. Puoi usare l’ID oppure il RG con l’ufficio giudiziario.")
+                raise ValueError("Indichi un solo fascicolo visibile. Può usare l’ID oppure il RG con l’ufficio giudiziario.")
             parametro = "id_fascicolo"
             valore_query = fascicoli[0].id
             valore = fascicoli[0].titolo

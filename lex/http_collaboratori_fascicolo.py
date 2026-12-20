@@ -62,7 +62,7 @@ def collaboratori_fascicolo_http_payload(
 
     utente = g.get("utente_corrente")
     if utente is None:
-        return risposta("Accedi allo studio per gestire i collaboratori.")
+        return risposta("Acceda allo studio per gestire i collaboratori.")
     contesto = [str(utente.id), session.get("tenant_slug")]
     try:
         if conferma:

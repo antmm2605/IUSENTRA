@@ -144,7 +144,7 @@ def archivio_fascicolo_confermato_http_payload(question: str) -> dict | None:
                 return risposta("Indica un esito finale e usa al massimo 500 caratteri per campo.")
         pratiche = fascicoli_per_riferimento(get_fascicoli(), riferimento.strip(' “„”«»"'))
         if len(pratiche) != 1:
-            return risposta("Indica un solo fascicolo visibile. Puoi usare l’ID o il numero di RG con anno e ufficio giudiziario.")
+            return risposta("Indichi un solo fascicolo visibile. Può usare l’ID o il numero di RG con anno e ufficio giudiziario.")
         fascicolo = pratiche[0]
         stato = fascicolo.stato
         if azione == "ripristina" and stato != StatoFascicolo.ARCHIVIATO:

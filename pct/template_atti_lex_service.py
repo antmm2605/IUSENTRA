@@ -1780,7 +1780,7 @@ def run_template_act_workflow(request: Any, context: dict[str, Any], evidence: d
     elif act_context.client_options or act_context.case_options:
         alternative = act_context.client_options or act_context.case_options
         choices, pagina, pagine = act_context.pagina_opzioni(alternative)
-        lines = ["Ho trovato più dati compatibili e non scelgo al posto tuo."]
+        lines = ["Ho trovato più dati compatibili e non scelgo al posto Suo."]
         base = f"Genera l’atto modello {template.model_code} per il cliente id"
         scelte = []
         for option in choices:

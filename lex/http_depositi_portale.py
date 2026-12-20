@@ -580,9 +580,9 @@ def depositi_portale_http_payload(question: str, fascicolo_id: str = "") -> dict
 
     richiesta = "depositi" if id_deposito or richiesta.casefold() == "deposito" else richiesta.casefold()
     if pat and richiesta in {"registri", "udienze", "soggetti"}:
-        return risposta("Per il PAT puoi consultare il quadro, i documenti o i depositi registrati.")
+        return risposta("Per il PAT può consultare il quadro, i documenti o i depositi registrati.")
     if richiesta in {"parti", "atto impugnato", "contributo unificato", "versamento"} and not pat:
-        return risposta("Per il PDP puoi consultare il quadro del procedimento o i registri.")
+        return risposta("Per il PDP può consultare il quadro del procedimento o i registri.")
     base = f"/fascicoli/{quote(str(fascicolo.id), safe='')}"
     if pat:
         sezione = {"depositi": "riepilogo", "documenti": "documenti", "parti": "parti", "scheda": "scheda"}.get(richiesta, "procedimento")

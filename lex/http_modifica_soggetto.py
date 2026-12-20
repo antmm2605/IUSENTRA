@@ -74,7 +74,7 @@ def modifica_soggetto_http_payload(question: str) -> dict | None:
         except ValueError:
             return risposta(formato)
         if not campi or campi.keys() - _CAMPI_MODIFICABILI:
-            return risposta(formato + " Puoi modificare dati identificativi, professionali, note o tag.")
+            return risposta(formato + " Può modificare dati identificativi, professionali, note o tag.")
         candidati = clienti_per_riferimento(
             [voce for voce in archivio.tutti() if not voce.id_cliente or cliente_visibile(voce.id_cliente)],
             normalize_text(comando[1]),

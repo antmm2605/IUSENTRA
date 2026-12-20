@@ -59,7 +59,7 @@ def configurazione_posta_http_payload(question: str) -> dict | None:
 
     utente = g.get("utente_corrente")
     if not utente:
-        return risposta("Accedi allo studio per consultare le impostazioni di posta.")
+        return risposta("Acceda allo studio per consultare le impostazioni di posta.")
     if not lettura and not utente.ha_permesso("admin.configura"):
         return risposta("Il profilo attivo non consente di configurare o verificare i canali di posta.")
 
@@ -109,7 +109,7 @@ def configurazione_posta_http_payload(question: str) -> dict | None:
                 dettagli.append(("Esito", "Connessione non riuscita"))
                 testo_risposta = f"Il controllo della connessione non è riuscito. Usa «{prova}» nel modulo per i dettagli."
         else:
-            testo_risposta = f"Per {titolo} puoi chiedere a Lex la verifica di invio SMTP o di ricezione IMAP."
+            testo_risposta = f"Per {titolo} può chiedere a Lex la verifica di invio SMTP o di ricezione IMAP."
     scheda = _scheda(titolo, dettagli)
     scheda["actions"] = [{"label": f"Apri impostazioni {titolo}", "href": f"/impostazioni?tab={canale}"}]
     return risposta(testo_risposta, scheda)

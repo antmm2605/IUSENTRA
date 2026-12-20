@@ -74,7 +74,7 @@ def ripristina_versione_http_payload(question: str, fascicolo_id: str = "") -> d
 
         fascicoli = fascicoli_per_riferimento(gestore, (richiesta["fascicolo"] or "").strip(' “”«»"'), fascicolo_id)
         if len(fascicoli) != 1:
-            return risposta("Indica un solo fascicolo visibile. Puoi usare l’ID oppure il RG con l’ufficio giudiziario.")
+            return risposta("Indichi un solo fascicolo visibile. Può usare l’ID oppure il RG con l’ufficio giudiziario.")
         documenti = _seleziona_documenti(fascicoli, richiesta["nome"].strip(' “”«»"'))
         if len(documenti) != 1:
             return risposta("Indica un solo documento presente nel fascicolo. Se il nome è ambiguo, usa l’ID.")
@@ -92,7 +92,7 @@ def ripristina_versione_http_payload(question: str, fascicolo_id: str = "") -> d
         )
         verifica_sostituzione_allegato(documento, corrente, nome)
         if document_bytes_have_real_digital_signature(precedente, nome):
-            return risposta("La versione storica è firmata. Puoi scaricarla dallo storico.")
+            return risposta("La versione storica è firmata. Può scaricarla dallo storico.")
         impronta = sha256(precedente).hexdigest()
         impronta_corrente = sha256(corrente).hexdigest()
         if impronta == impronta_corrente:

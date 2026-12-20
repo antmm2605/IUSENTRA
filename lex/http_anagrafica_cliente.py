@@ -339,7 +339,7 @@ def elenco_clienti_http_payload(question: str) -> dict | None:
 
     utente = g.get("utente_corrente")
     if not utente:
-        return risposta("Accedi allo studio per consultare i clienti.")
+        return risposta("Acceda allo studio per consultare i clienti.")
 
     ids = set()
     referente = solo_verifica = solo_senza_recapiti = ""

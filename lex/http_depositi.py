@@ -348,7 +348,7 @@ def _risposta_allegato_ricevuta(raw, nome: str, verbo: str, pagina: int, href: s
         return risposta("Allegato della ricevuta verificata disponibile per il download.", [fonte])
     tipo = allegato["mime"]
     if not (tipo.startswith("text/") or tipo.endswith(("xml", "json")) or cercato.endswith((".xml", ".txt", ".csv", ".json"))):
-        return risposta("Puoi scaricare l’allegato originale della ricevuta verificata.", [fonte])
+        return risposta("Può scaricare l’allegato originale della ricevuta verificata.", [fonte])
     dati = allegato["data"]
     if dati.startswith((b"\xff\xfe", b"\xfe\xff")):
         testo = dati.decode("utf-16", errors="replace")

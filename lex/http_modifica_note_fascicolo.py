@@ -64,7 +64,7 @@ def modifica_note_fascicolo_http_payload(question: str, fascicolo_id: str = "") 
         current_app.logger.exception("Lex non ha potuto risolvere il fascicolo per aggiornare le note")
         return risposta("La ricerca del fascicolo non è disponibile in questa richiesta.")
     if len(pratiche) != 1:
-        return risposta("Indica un solo fascicolo visibile. Puoi usare il numero interno o il numero e l’anno di RG con l’ufficio giudiziario.")
+        return risposta("Indichi un solo fascicolo visibile. Può usare il numero interno o il numero e l’anno di RG con l’ufficio giudiziario.")
     fascicolo = pratiche[0]
     campo = "aggiungi_note" if aggiunta else "note"
     valori = json.dumps({campo: nota}, ensure_ascii=False)

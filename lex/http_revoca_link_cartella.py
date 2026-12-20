@@ -41,7 +41,7 @@ def revoca_link_cartella_http_payload(question: str) -> dict | None:
     try:
         utente = g.get("utente_corrente")
         if not utente:
-            return risposta("Accedi allo studio per gestire i link temporanei.")
+            return risposta("Acceda allo studio per gestire i link temporanei.")
         contesto = [str(utente.id), session.get("tenant_slug")]
         if conferma:
             percorso = percorso_conferma(_AMBITO, conferma[1].casefold())

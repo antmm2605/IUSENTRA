@@ -104,7 +104,7 @@ def archivia_allegato_chat_http_payload(question: str, allegati: list, fascicolo
         riferimento = (richiesta["fascicolo"] or "").strip(' “”«»"')
         fascicoli = fascicoli_per_riferimento(get_fascicoli(), riferimento, fascicolo_id)
         if len(fascicoli) != 1:
-            return risposta("Indica un solo fascicolo visibile. Puoi usare l’ID oppure il RG con l’ufficio giudiziario.")
+            return risposta("Indichi un solo fascicolo visibile. Può usare l’ID oppure il RG con l’ufficio giudiziario.")
         nome = (richiesta["nome"] or "").strip(' “”«»"').casefold()
         candidati = [a for a in allegati if isinstance(a, dict) and (not nome or str(a.get("name") or "").casefold() == nome)]
         if len(candidati) != 1:

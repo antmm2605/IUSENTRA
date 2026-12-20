@@ -63,7 +63,7 @@ def quadro_fascicolo_http_payload(question: str, fascicolo_id: str = "") -> dict
     try:
         pratiche = fascicoli_per_riferimento(get_fascicoli(), riferimento, fascicolo_id)
         if len(pratiche) != 1:
-            return risposta("Indica un solo fascicolo visibile. Puoi usare l’ID o aggiungere l’ufficio giudiziario.")
+            return risposta("Indichi un solo fascicolo visibile. Può usare l’ID o aggiungere l’ufficio giudiziario.")
         fascicolo = pratiche[0]
         if dettaglio:
             oggi = oggi_roma()

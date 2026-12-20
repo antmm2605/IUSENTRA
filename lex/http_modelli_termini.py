@@ -277,7 +277,7 @@ def modelli_termini_http_payload(question: str) -> dict | None:
             blocchi.append(scheda)
         if not blocchi:
             return risposta("Nessun calcolo consultabile per questa richiesta.")
-        messaggio = f"I tuoi calcoli dei termini processuali. Pagina {pagina}." if storico else "Calcolo registrato da IUSENTRA."
+        messaggio = f"I Suoi calcoli dei termini processuali. Pagina {pagina}." if storico else "Calcolo registrato da IUSENTRA."
         return risposta(messaggio, blocchi)
 
     vista = current_app.view_functions["api_v1_react.scadenziario_termini_templates"]

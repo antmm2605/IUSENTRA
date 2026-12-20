@@ -299,7 +299,7 @@ def _esegui_importazione(importa, conferma, risposta, fonte):
         })
         testo = "Verifica i contenuti da importare. IUSENTRA può aggiornare anche pratiche già presenti."
         if parziale:
-            testo += " Hai autorizzato l’importazione anche in presenza di file mancanti."
+            testo += " Ha autorizzato l’importazione anche in presenza di file mancanti."
         return risposta(testo, [scheda, fonte])
     except QuickOrganizerImportError as exc:
         return risposta(exc.public_message, [fonte])

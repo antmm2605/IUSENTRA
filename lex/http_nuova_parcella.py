@@ -81,7 +81,7 @@ def nuova_parcella_http_payload(question: str, fascicolo_id: str = "") -> dict |
     while testo_voci:
         voce = VOCE_PARCELLA.match(testo_voci)
         if not voce or len(righe) == 5:
-            return risposta(_ESEMPIO + " Puoi predisporre fino a cinque voci.")
+            return risposta(_ESEMPIO + " Può predisporre fino a cinque voci.")
         riga = dati_voce_parcella(voce)
         if riga is None:
             return risposta("Usa una descrizione da 1 a 160 caratteri, un importo positivo e una quantità positiva.")

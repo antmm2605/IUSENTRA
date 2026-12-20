@@ -208,7 +208,9 @@ def _atto(question: str, state: dict, opened: str, oggi: date) -> dict | None:
     dettaglio = re.sub(r"(?:^|\s+)(?:per|del|dal|al)\s+(?:il\s+|la\s+)?(?:(?:mio|nostro|mia|nostra)\s+)?(?:cliente|assistit[oa])"
                        r"(?:\s+di)?\s*$", "", dettaglio, flags=re.IGNORECASE).strip(" ,")
     comando = f"Preparami {_articolo(atto)} {atto}" + (f" {dettaglio}" if dettaglio else "") + " per il cliente di questo fascicolo"
-    return _esito(comando, aperto=chiave, stato={"case": chiave}, tipo="atto")
+    esito = _esito(comando, aperto=chiave, stato={"case": chiave}, tipo="atto")
+    esito["dettaglio"] = dettaglio  # si verifica dopo se è entrato nella bozza: se no, la segretaria lo dice
+    return esito
 
 
 def atto_in_sospeso(question: str, state: dict, opened: str, oggi: date) -> dict | None:
@@ -316,12 +318,24 @@ def _correzione(question: str, state: dict, opened: str, oggi: date) -> dict | N
         return _esito(chiarimento=f"«{detto}» compare {len(trovati)} volte nella bozza. Mi dica qualche parola in più del "
                                   "passaggio da correggere.", stato={"case": chiave})
     prima = trovati[0]
-    if prima[:1].islower():
-        nuovo = nuovo[:1].lower() + nuovo[1:]
+    nuovo = _accorda_iniziale(prima, nuovo)
     if not nuovo or "»" in prima or "»" in nuovo:
         return _esito(chiarimento="Mi ripete il testo corretto?", stato={"case": chiave})
     return _esito(f"sostituisci nella bozza dei prossimi passi id {bozza['documentoId']} del fascicolo id {chiave} "
                   f"il testo «{prima}» con «{nuovo}»", aperto=chiave, stato={"case": chiave})
+
+
+def _accorda_iniziale(prima: str, nuovo: str) -> str:
+    """A metà frase la maiuscola della dettatura si toglie, ma solo alla prima lettera e mai a sigle o parole in maiuscolo.
+
+    «sostituisci dieci con Quindici» → «quindici»; «sostituisci bozza con PROVA» resta «PROVA», «INPS» resta «INPS».
+    """
+    parola = (nuovo.split() or [""])[0]
+    if not prima[:1].islower() or not parola[:1].isupper():
+        return nuovo
+    if len(parola) > 1 and any(c.isupper() for c in parola[1:]):
+        return nuovo  # sigla, parola tutta maiuscola o con maiuscole interne (PROVA, INPS, McDonald)
+    return nuovo[:1].lower() + nuovo[1:]
 
 
 _PAROLE_VUOTE = {"correggi", "corregga", "correggere", "sostituisci", "sostituire", "modifica", "cambia", "rettifica", "documento",
@@ -403,8 +417,7 @@ def _correzione_documento(question: str, q: str, sostituzione, chiave: str, stat
         return _esito(chiarimento=f"«{detto}» compare {len(trovati)} volte nel documento. Mi dica qualche parola in più del "
                                   "passaggio da correggere.", stato={"case": chiave})
     prima = trovati[0]
-    if prima[:1].islower():
-        nuovo = nuovo[:1].lower() + nuovo[1:]
+    nuovo = _accorda_iniziale(prima, nuovo)
     if not nuovo or "»" in prima or "»" in nuovo:
         return _esito(chiarimento="Mi ripete il testo corretto?", stato={"case": chiave})
     return _esito(f"correggi nel documento id {documento.id} del fascicolo id {chiave} il testo «{prima}» con «{nuovo}»",
@@ -461,10 +474,67 @@ def _termine(question: str, state: dict, opened: str, oggi: date) -> dict | None
     return _esito(f"Calcola il termine di {m[1]} {m[2]} dal {giorno:%d/%m/%Y}")
 
 
+# ---------------------------------------------------------------- eliminazione di un documento (cestino)
+_ELIMINA_DOCUMENTO = re.compile(
+    r"\b(?:elimin\w*|cancell\w*|cestin\w*|butt\w*|rimuov\w*|sposta\w*\s+nel\s+cestino)\s+(?:definitivamente\s+|per sempre\s+)?"
+    r"(?:(?:il|lo|la|l['’]|quel(?:lo)?)\s*)?(?:documento|file|allegato)\b\s*(.*)$", re.IGNORECASE)
+_PAROLE_NOME_VUOTE = {"il", "lo", "la", "le", "di", "del", "della", "dello", "alle", "alla", "allo", "nel", "nella", "dal",
+                      "dalla", "per", "che", "questo", "questa", "pratica", "fascicolo", "documento", "file", "cestino", "favore"}
+
+
+def _eliminazione_documento(question: str, state: dict, opened: str, oggi: date) -> dict | None:
+    """«Elimina il documento procura alle liti 20261220»: proposta di spostamento nel cestino del fascicolo aperto.
+
+    Si usa la stessa via del pulsante «Sposta nel cestino» (``lex/http_cestino_documenti.py``: permessi del
+    fascicolo, codice monouso di ``lex/conferme_operazioni.py``); il documento resta recuperabile dal cestino.
+    A voce l'eliminazione parte solo con «confermo l'eliminazione» (``lex_segretaria_conferme``, tipo ELIMINAZIONE).
+    """
+    m = _ELIMINA_DOCUMENTO.search(question)
+    if not m:
+        return None
+    if re.search(r"\bdefinitiv\w*|\bper sempre\b", question, re.IGNORECASE):
+        return _esito(chiarimento="A voce non elimino documenti in modo definitivo: posso spostarlo nel cestino della pratica, "
+                                  "da cui si può recuperare. L’eliminazione definitiva si fa dal cestino, nella sezione Documenti. "
+                                  "Vuole che lo sposti nel cestino?")
+    chiave, domanda, resto, _detta = _fascicolo(m[1], state, opened)
+    if domanda:
+        return _esito(chiarimento=domanda, stato={"operazione": question[:240]})
+    if not chiave:
+        return _esito(chiarimento="Di quale pratica è il documento da eliminare? Mi dica il cliente o il numero di ruolo.",
+                      stato={"operazione": question[:240]})
+    from web.services import lex_colloquio_fonti as db
+    from web.services.lex_colloquio_studio import norm
+    from web.services.lex_lettura_atti import documenti, nomi_visibili
+    from web.services.lex_segretaria_documenti import nome_umano
+
+    pratica = db.case_by_id(chiave)
+    if pratica is None:
+        return _esito(chiarimento=NON_ACCESSIBILE)
+    nomi = nomi_visibili(pratica)
+
+    def nome(d) -> str:
+        return str(nomi.get(id(d)) or getattr(d, "nome", "") or "")
+
+    parole = [w for w in norm(resto).split() if w not in _PAROLE_NOME_VUOTE]
+    if not parole:
+        return _esito(chiarimento="Quale documento elimino? Me lo dica come compare nella sezione Documenti.",
+                      stato={"operazione": question[:240], "case": chiave})
+    scelti = [d for d in documenti(pratica) if all(w in norm(nome(d)).split() for w in parole)]
+    if not scelti:
+        return _esito(chiarimento=f"Nella pratica non trovo un documento «{resto.strip(' .')}». Me lo dice come compare nella "
+                                  "sezione Documenti? Non ho eliminato nulla.", stato={"case": chiave})
+    if len(scelti) > 1:
+        elenco = "; ".join(f"{i}. {nome_umano(nome(d))}" for i, d in enumerate(scelti[:4], 1))
+        return _esito(chiarimento=f"Ci sono {len(scelti)} documenti con questo nome: {elenco}. Quale elimino? "
+                                  "Non ho eliminato nulla.", stato={"case": chiave})
+    return _esito(f"sposta nel cestino il documento id {scelti[0].id}", aperto=chiave, stato={"case": chiave})
+
+
 def comando_segretaria(question: str, state: dict, opened: str, oggi: date) -> dict | None:
     """Traduce la richiesta; None se non è una di queste. Il risultato ha comando, chiarimento, aperto, stato."""
     for traduttore in (lambda: atto_in_sospeso(question, state, opened, oggi), lambda: invio_della_bozza(question, state),
                        lambda: _note_personali(question, state, opened, oggi),
+                       lambda: _eliminazione_documento(question, state, opened, oggi),
                        lambda: _correzione(question, state, opened, oggi), lambda: _nota(question, state, opened, oggi),
                        lambda: _atto(question, state, opened, oggi), lambda: _consultazione(question, state, opened, oggi),
                        lambda: _termine(question, state, opened, oggi)):

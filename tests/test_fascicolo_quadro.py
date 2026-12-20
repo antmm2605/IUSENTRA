@@ -477,7 +477,7 @@ def test_lex_dettaglio_termini_quadro_distingue_bozze_e_scadenze_attive(monkeypa
         assert "Indica il fascicolo tramite ID" in quadro_fascicolo_http_payload(
             "Mostra i termini del quadro del fascicolo",
         )["answer"]
-        assert "Indica un solo fascicolo visibile" in quadro_fascicolo_http_payload(
+        assert "un solo fascicolo visibile" in quadro_fascicolo_http_payload(
             domanda.replace("F-QUADRO", "ALTRO"),
         )["answer"]
         assert "Il dettaglio dei termini è disponibile" in quadro_fascicolo_http_payload(domanda + " pagina 2")["answer"]

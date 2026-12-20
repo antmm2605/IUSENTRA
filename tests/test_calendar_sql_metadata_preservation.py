@@ -261,8 +261,11 @@ def test_lex_agenda_verifica_cliente_e_fascicolo_prima_di_riassegnare(calendar_d
         assert "anagrafica del cliente è cambiata" in crea(seconda)["answer"]
         terza = conferma_nuovo()
         ostacolo = agenda.aggiungi("Altro impegno", TipoAppuntamento.ALTRO, "2027-01-19T10:45:00")
-        assert "si sovrappone" in crea(terza)["answer"]
-        assert "si sovrappone" in crea(domanda)["answer"]
+        # L'impegno comparso dopo la proposta si nomina e la conferma non crea nulla.
+        assert "ha già «Altro impegno» (dalle 10:45)" in crea(terza)["answer"]
+        assert len(agenda.tutti()) == 2
+        # Una nuova proposta sull'orario occupato dice con quale impegno e chiede se fissarlo comunque.
+        assert "ha già «Altro impegno» (dalle 10:45). Vuole che lo fissi comunque" in crea(domanda)["answer"]
         agenda.elimina(ostacolo.id)
         quarta = conferma_nuovo()
         esito = crea(quarta)

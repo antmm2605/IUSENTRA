@@ -35,7 +35,7 @@ def notifiche_studio_http_payload(question: str) -> dict | None:
 
     utente = g.get("utente_corrente")
     if not utente:
-        return risposta("Accedi allo studio per consultare le notifiche.")
+        return risposta("Acceda allo studio per consultare le notifiche.")
     admin = utente.ha_permesso("admin.configura")
     puo_promemoria = all(utente.ha_permesso(p) for p in ("messaggi.leggi", "agenda.leggi"))
     if registro and not admin:
@@ -297,7 +297,7 @@ def centro_notifiche_http_payload(question: str) -> dict | None:
 
     utente = g.get("utente_corrente")
     if not utente:
-        return risposta("Accedi allo studio per consultare le tue notifiche.")
+        return risposta("Acceda allo studio per consultare le Sue notifiche.")
     fonte = {"type": "actions", "title": "Centro notifiche", "items": [
         {"label": "Apri Impostazioni notifiche", "href": _GUIDA_CENTRO},
     ]}

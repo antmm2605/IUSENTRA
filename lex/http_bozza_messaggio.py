@@ -105,7 +105,7 @@ def bozza_messaggio_http_payload(question: str, fascicolo_id: str = "") -> dict 
         azioni = [{"label": f"Apri il compositore {canale}", "href": f"/messaggi/nuovo?{parametri}#lex-bozza?{frammento}"}]
         if fascicolo:
             azioni.append({"label": "Apri il fascicolo", "href": f"/fascicoli/{quote(str(fascicolo.id), safe='')}"})
-        return risposta(f"Bozza {canale} per {cliente.nome_completo}. Puoi rivederla nel compositore.", [
+        return risposta(f"Bozza {canale} per {cliente.nome_completo}. Può rivederla nel compositore.", [
             {"type": "actions", "title": "Bozza del messaggio", "items": azioni},
         ])
 

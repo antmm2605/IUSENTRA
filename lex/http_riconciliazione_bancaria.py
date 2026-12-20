@@ -47,7 +47,7 @@ def riconciliazione_bancaria_http_payload(question: str) -> dict | None:
     if file or conferma:
         return _analizza_csv_archiviato(question, file, conferma)
     payload = direct_answer_payload(
-        question, "Carica il CSV nel pannello Riconciliazione bancaria. Dopo l’analisi puoi chiedere a Lex le proposte nella stessa pagina.",
+        question, "Carichi il CSV nel pannello Riconciliazione bancaria. Dopo l’analisi può chiedere a Lex le proposte nella stessa pagina.",
         query_type="riconciliazione_bancaria",
     )
     payload["lex_unified_chat"] = {"engine": "Prima nota IUSENTRA", "renderer_blocks": [{

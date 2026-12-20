@@ -309,7 +309,7 @@ def test_lex_guida_firma_digitale_usa_i_passaggi_del_gestionale(monkeypatch):
                         lambda: {"latestVersion": "1.2.3"})
     with Flask(__name__).test_request_context():
         domanda = "Mostra la guida alla firma digitale"
-        assert "Accedi allo studio" in configurazione_firma_http_payload(domanda)["answer"]
+        assert "Acceda allo studio" in configurazione_firma_http_payload(domanda)["answer"]
         g.utente_corrente = object()
         esito = configurazione_firma_http_payload(domanda)
     guida, *passaggi = esito["lex_unified_chat"]["renderer_blocks"]

@@ -233,7 +233,7 @@ def test_lex_classifica_documento_ptt_con_conferma_e_revisione(tmp_path):
         assert "300 caratteri" in lex(richiesta_deposito + "; note: " + "x" * 301)["answer"]
         assert "un solo deposito PTT" in lex(f"Aggiorna il deposito SIGIT ricevuta inesistente come acquisita {fascicolo}")["answer"]
         assert "Indica un termine calcolato" in lex(richiesta_termine.replace("costituzione", "inesistente"))["answer"]
-        assert "Indica un solo fascicolo visibile" in lex("Mostra il quadro PTT del fascicolo ID inesistente")["answer"]
+        assert "un solo fascicolo visibile" in lex("Mostra il quadro PTT del fascicolo ID inesistente")["answer"]
         prima, seconda = proponi_deposito(richiesta_deposito), proponi_deposito(richiesta_deposito)
         assert not client.get(base, headers=H).get_json()["depositi"]
         assert "trasmessa" in lex(prima)["answer"]

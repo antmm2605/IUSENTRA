@@ -91,7 +91,7 @@ def export_elenchi_http_payload(question: str, fascicolo_id: str = "") -> dict |
         elif chiave == "fascicolo" and elenco == "scadenziario" and utente.ha_permesso("fascicoli.leggi"):
             fascicoli = fascicoli_per_riferimento(get_fascicoli(), valore, fascicolo_id)
             if len(fascicoli) != 1:
-                return risposta("Indica un solo fascicolo visibile. Puoi usare l’ID oppure il RG con l’ufficio giudiziario.")
+                return risposta("Indichi un solo fascicolo visibile. Può usare l’ID oppure il RG con l’ufficio giudiziario.")
             api["id_fascicolo"] = fascicoli[0].id
             valore = fascicoli[0].titolo
         else:

@@ -29,6 +29,53 @@ def _identita_cliente(cliente) -> list:
     return [cliente.id, cliente.nome_completo, cliente.codice_fiscale, cliente.partita_iva]
 
 
+def _ora_locale(valore: str) -> datetime:
+    from pct.agenda import _dt_locale
+
+    return _dt_locale(valore)
+
+
+def _primo_orario_libero(agenda, data_ora: str, durata: int) -> str:
+    """Primo inizio libero dopo l'orario chiesto, a passi di 15 minuti, dalle 9 alle 19 dei giorni feriali (14 giorni)."""
+    from datetime import timedelta
+
+    inizio = _ora_locale(data_ora)
+    candidato = inizio + timedelta(minutes=15)
+    limite = inizio + timedelta(days=14)
+    while candidato < limite:
+        fine = candidato + timedelta(minutes=durata)
+        if candidato.weekday() >= 5 or candidato.hour < 9 or (fine.hour, fine.minute) > (19, 0) or fine.date() != candidato.date():
+            giorno = candidato.date() + timedelta(days=0 if candidato.hour < 9 else 1)
+            candidato = datetime.combine(giorno, datetime.min.time()).replace(hour=9)
+            if candidato.weekday() >= 5:
+                continue
+        try:
+            libero = not agenda._controlla_sovrapposizioni(candidato.strftime("%Y-%m-%dT%H:%M:00"), durata)
+        except ValueError:  # ora inesistente al cambio dell'ora legale
+            libero = False
+        if libero:
+            stesso_giorno = candidato.date() == inizio.date()
+            return f"alle {candidato:%H:%M}" + ("" if stesso_giorno else f" del {candidato:%d/%m/%Y}")
+        candidato += timedelta(minutes=15)
+    return ""
+
+
+def _messaggio_sovrapposizione(agenda, sovrapposti, data_ora: str, durata: int) -> str:
+    """«Alle 16:00 del 12/01/2027 ha già «Udienza Rossi». Vuole che lo fissi comunque, o preferisce un altro orario? …»"""
+    quando = _ora_locale(data_ora)
+    impegni = []
+    for voce in sovrapposti:
+        inizio = _ora_locale(voce.data_ora)
+        orario = "" if inizio == quando else f" (dalle {inizio:%H:%M})"
+        impegni.append(f"«{voce.titolo}»{orario}")
+    elenco = impegni[0] if len(impegni) == 1 else ", ".join(impegni[:-1]) + " e " + impegni[-1]
+    testo = (f"Alle {quando:%H:%M} del {quando:%d/%m/%Y} ha già {elenco}. "
+             "Vuole che lo fissi comunque, o preferisce un altro orario?")
+    if libero := _primo_orario_libero(agenda, data_ora, durata):
+        testo += f" Il primo libero è {libero}."
+    return testo
+
+
 def crea_appuntamento_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
     testo = question.strip()
     conferma = _CONFERMA.fullmatch(testo.rstrip(".!?"))
@@ -81,14 +128,18 @@ def crea_appuntamento_http_payload(question: str, fascicolo_id: str = "") -> dic
             cliente = cliente_visibile(dati["id_cliente"])
             if not cliente or _identita_cliente(cliente) != proposta["cliente"]:
                 return risposta("L’anagrafica del cliente è cambiata o non è più accessibile. Riapri la proposta.")
+        # Si accetta la sovrapposizione solo con gli impegni già mostrati nella proposta e confermati dall'avvocato.
+        sovrapposti = agenda._controlla_sovrapposizioni(dati["data_ora"], dati["durata_minuti"])
+        accettati = set(proposta.get("sovrapposti") or [])
+        if sovrapposti and not {v.id for v in sovrapposti} <= accettati:
+            return risposta(_messaggio_sovrapposizione(agenda, sovrapposti, dati["data_ora"], dati["durata_minuti"])
+                            + " Me lo richieda con l’orario che preferisce.")
         try:
             dati["tipo"] = TipoAppuntamento(dati["tipo"])
-            voce = agenda.aggiungi(**dati)
+            voce = agenda.aggiungi(**dati, allow_overlap=bool(sovrapposti))
         except AgendaConflict:
             return risposta("L’Agenda è cambiata. Riapri la proposta.")
         except ValueError as exc:
-            if "sovrapposizion" in str(exc).casefold():
-                return risposta("Il nuovo orario si sovrappone a un altro impegno in Agenda.")
             return risposta(str(exc))
         runtime = current_app.extensions["core_runtime"]
         runtime["audit"]("agenda.crea", "appuntamento", voce.id)
@@ -160,24 +211,30 @@ def crea_appuntamento_http_payload(question: str, fascicolo_id: str = "") -> dic
         "tribunale": getattr(pratica, "tribunale", ""), "id_cliente": getattr(cliente, "id", ""),
         "cliente": getattr(cliente, "nome_completo", ""), "cf_cliente": getattr(cliente, "codice_fiscale", "") or "",
     }
-    if agenda._controlla_sovrapposizioni(data_ora, dati["durata_minuti"]):
-        return risposta("Il nuovo orario si sovrappone a un altro impegno in Agenda.")
+    sovrapposti = agenda._controlla_sovrapposizioni(data_ora, dati["durata_minuti"])
     nonce = secrets.token_hex(12)
     crea_conferma(_AMBITO, nonce, {
         "utente": str(utente.id), "studio": studio, "creato": time.time(),
         "dati": dati, "fascicolo": _identita_fascicolo(pratica) if pratica else [],
         "cliente": _identita_cliente(cliente) if cliente else [],
+        "sovrapposti": [v.id for v in sovrapposti],
     })
     campi = [("Data e ora", data_ora), ("Durata", f"{durata_testo} min"), ("Tipo", tipo.value.capitalize()),
              ("Fascicolo", getattr(pratica, "titolo", "")), ("R.G.", dati["procedimento"]),
              ("Ufficio giudiziario", dati["tribunale"]), ("Cliente", dati["cliente"]),
              ("Luogo", dati["luogo"]), ("Avvocato", dati["avvocato"]),
              ("Promemoria", f"{promemoria} min"), ("Note", dati["note"])]
-    return risposta("Verifica i dati prima di aggiungere l’appuntamento in Agenda.", [
+    messaggio = "Verifichi i dati prima di aggiungere l’appuntamento in Agenda."
+    etichetta = "Conferma creazione appuntamento"
+    if sovrapposti:
+        messaggio = _messaggio_sovrapposizione(agenda, sovrapposti, data_ora, dati["durata_minuti"])
+        campi.insert(0, ("Già in Agenda a quell’ora", messaggio))
+        etichetta = "Conferma creazione appuntamento sovrapposto"
+    return risposta(messaggio, [
         {"type": "client_card", "title": titolo, "fields": [
             {"label": label, "value": valore} for label, valore in campi if valore]},
         {"type": "actions", "title": "Agenda", "items": [{
-            "label": "Conferma creazione appuntamento", "kind": "mutation", "requires_confirmation": True,
+            "label": etichetta, "kind": "mutation", "requires_confirmation": True,
             "prompt": f"Conferma creazione appuntamento {nonce}",
         }]},
     ])

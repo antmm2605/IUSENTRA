@@ -472,7 +472,7 @@ MODELS: list[dict[str, Any]] = [
     _model("CIV_LAVMEM_001", "CIVILE", "Memoria Difensiva Lavoro", "court_name", "proceeding_number", "respondent_party", "defence_on_facts", "exceptions", "evidence_means", "documents_offered"),
     _model("CIV_SFRINT_001", "CIVILE", "Intimazione di Sfratto", "competent_court", "landlord", "tenant", "lease_agreement", "property_address", "grounds_for_eviction", "rent_or_charges_due", "order_to_release_property", "hearing_date"),
     _model("CIV_CONVSFR_001", "CIVILE", "Citazione per Convalida di Sfratto", "competent_court", "landlord", "tenant", "lease_agreement", "property_address", "grounds_for_validation", "unpaid_rents_or_contract_expiry", "hearing_date", "request_for_validation"),
-    _model("CIV_PROCBASE_001", "CIVILE", "Procura / Mandato Difensivo", "granting_party", "appointed_professional", "mandate_subject", "special_powers_requested", "domicile_election_details", "substitute_or_domiciliatary", "revocation_or_renunciation_notes", "supporting_documents"),
+    _model("CIV_PROCBASE_001", "CIVILE", "Procura / Mandato Difensivo", "granting_party", "appointed_professional", "mandate_subject", "special_powers_requested", "domicile_election_details", "substitute_or_domiciliatary", "revocation_or_renunciation_notes"),
     _model("CIV_NOTIFBASE_001", "CIVILE", "Notifica / Adempimento Accessorio", "requesting_party", "notified_act_reference", "notification_recipient", "notification_mode", "notification_request_details", "conformity_attestation_notes", "supporting_documents"),
     _model("CIV_PIGBASE_001", "CIVILE", "Pignoramento Mobiliare / Immobiliare", "proceeding_creditor", "enforced_debtor", "enforcement_title", "precetto_reference", "attached_credits_or_amounts", "request_for_validation", "property_address", "supporting_documents"),
     _model("PEN_NOM_001", "PENALE", "Nomina Difensore", "proceeding_authority", "assisted_person", "criminal_proceeding_reference", "appointed_defender", "defender_bar_association", "defender_pec", "elected_domicile", "assisted_person_signature"),
@@ -1916,6 +1916,28 @@ def opzioni_campo(
     return []
 
 
+_OMOCODIA = str.maketrans("LMNPQRSTUV", "0123456789")
+
+
+def sesso_persona_fisica(cliente: Any) -> str:
+    """«M» o «F» del cliente persona fisica: dal campo sesso dell'anagrafica o dal codice fiscale (giorno di nascita
+    aumentato di 40 per le donne, art. 2 D.M. 23/12/1976; omocodia compresa). Vuoto se non è certo."""
+    if cliente is None or _first_non_empty(getattr(getattr(cliente, "tipo", None), "value", getattr(cliente, "tipo", ""))) == "PERSONA_GIURIDICA":
+        return ""
+    sesso = str(getattr(cliente, "sesso", "") or "").strip().upper()[:1]
+    if sesso in {"M", "F"}:
+        return sesso
+    cf = re.sub(r"\s+", "", str(getattr(cliente, "codice_fiscale", "") or "")).upper()
+    if not re.fullmatch(r"[A-Z]{6}[0-9LMNPQRSTUV]{2}[A-EHLMPRST][0-9LMNPQRSTUV]{2}[A-Z][0-9LMNPQRSTUV]{3}[A-Z]", cf):
+        return ""
+    giorno = int(cf[9:11].translate(_OMOCODIA))
+    if 1 <= giorno <= 31:
+        return "M"
+    if 41 <= giorno <= 71:
+        return "F"
+    return ""
+
+
 def prefill_payload(
     model_code: str,
     *,
@@ -1957,6 +1979,7 @@ def prefill_payload(
         "version": "1.0",
         "status": "BOZZA",
         "_client_tax_id": _resolve_cliente_tax_id(cliente),
+        "_client_sex": sesso_persona_fisica(cliente),
         "_client_address": _resolve_cliente_address(cliente),
         "_counterparty_tax_id": _first_non_empty(_parte_attr(parti, "controparte_principale", "partita_iva", "codice_fiscale", "identificativo"), _resolve_controparte_tax_id(fascicolo)),
         "_counterparty_address": _first_non_empty(_parte_attr(parti, "controparte_principale", "indirizzo"), _resolve_controparte_address(fascicolo)),

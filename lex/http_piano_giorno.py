@@ -270,7 +270,7 @@ def dettaglio_piano_giorno_http_payload(question: str) -> dict | None:
     try:
         item = repository_for_current_request().get_item(match[1])
         if not _attivita_visibile(item, utente):
-            return risposta("L’attività indicata non fa parte del tuo piano visibile.")
+            return risposta("L’attività indicata non fa parte del Suo piano visibile.")
         dettaglio = item_detail_payload(item)
         fonti = daily_plan_item_sources_payload(item.id)
     except Exception:
@@ -438,7 +438,7 @@ def azione_piano_giorno_http_payload(question: str) -> dict | None:
             return risposta("Le proposte applicative dal piano del giorno non sono attive nello studio.")
         item = repository_for_current_request().get_item(item_id)
         if not _attivita_visibile(item, utente):
-            return risposta("L’attività indicata non fa parte del tuo piano visibile.")
+            return risposta("L’attività indicata non fa parte del Suo piano visibile.")
         if "user_id" in params:
             destinatario = get_utenti().get(params["user_id"])
             if not destinatario or not destinatario.attivo:

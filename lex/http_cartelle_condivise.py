@@ -35,7 +35,7 @@ def cartelle_condivise_http_payload(question: str) -> dict | None:
 
     utente = g.get("utente_corrente")
     if not utente:
-        return risposta("Accedi allo studio per consultare le condivisioni.")
+        return risposta("Acceda allo studio per consultare le condivisioni.")
     carica = (current_app.extensions.get("core_runtime") or {}).get("get_condivisioni")
     if not callable(carica):
         return risposta("Il registro delle condivisioni dello studio non è disponibile.")

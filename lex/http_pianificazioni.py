@@ -68,7 +68,7 @@ def pianificazioni_http_payload(question: str) -> dict | None:
             return risposta("Applica il filtro per stato registrato alla cronologia delle pianificazioni.", [fonte])
         if storico:
             if filtro:
-                return risposta("Per lo storico puoi indicare una pianificazione per nome o ID.", [fonte])
+                return risposta("Per lo storico può indicare una pianificazione per nome o ID.", [fonte])
             righe = leggi_esecuzioni_pianificate(
                 job_id=id_riferimento, limite=_LIMITE + 1, offset=inizio, stato_registrato=esito,
             )

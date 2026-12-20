@@ -121,7 +121,7 @@ def _connessione_portale(question: str, portale: str) -> dict:
     tributario = portale in {"ptt", "sigit"}
     query_type = "ptt_connessione" if tributario else "pat_connessione"
     if not g.get("utente_corrente"):
-        return direct_answer_payload(question, "Accedi allo studio per controllare la connessione.", query_type=query_type)
+        return direct_answer_payload(question, "Acceda allo studio per controllare la connessione.", query_type=query_type)
 
     from web.services import pat_formweb_azioni, ptt_sigit_azioni
 

@@ -1468,7 +1468,7 @@ def test_collaboratori_lex_verifica_visibilita_e_gestione_del_fascicolo(monkeypa
         assert {"label": "Accesso", "value": "Lettura"} in blocchi[0]["fields"]
         assert blocchi[-1]["items"][0]["href"] == "/clienti/C1/collaboratori"
         domanda = "Mostrami i collaboratori del fascicolo Pratica Rossi"
-        assert "puoi gestire" in collaboratori_http_payload(domanda)["answer"]
+        assert "può gestire" in collaboratori_http_payload(domanda)["answer"]
         permessi_gestore.add(("U1", "F1"))
         pratica = collaboratori_http_payload(domanda)
         assert pratica["lex_unified_chat"]["renderer_blocks"][-1]["items"][0]["href"] == "/fascicoli/F1#collaboratori-fascicolo"

@@ -162,9 +162,14 @@ def _messaggio(question: str):
         return None
     canale = {"mail": "email", "e-mail": "email"}.get(m[1].lower(), m[1].lower())
     resto = m[2]
-    cliente = re.match(r"(?:ad|all['’]|a|al|alla|per)\s*(?:cliente\s+|signor[ae]?\s+)?(.+?)(?=\s+(?:con oggetto|oggetto|per dire|"
-                       r"dicendo|scrivendo|con testo|testo|che)\b|$)", resto, re.IGNORECASE)
-    if not cliente:
+    # «al cliente», «al nostro cliente», «al cliente della pratica»: è il cliente del fascicolo aperto, non un nome da cercare.
+    del_fascicolo = re.match(r"(?:al|alla|per il|per la|a)\s+(?:nostr[oa]\s+|mi[oa]\s+)?client[ei]"
+                             r"(?:\s+(?:del|della|di questo|di questa|dello)\s+(?:fascicolo|pratica|causa))?"
+                             r"(?=\s+(?:con|oggetto|testo|dicendo|scrivendo|per dire|che|e)\b|\s*[,.]|\s*$)", resto, re.IGNORECASE)
+    cliente = None if del_fascicolo else re.match(
+        r"(?:ad|all['’]|a|al|alla|per)\s*(?:cliente\s+|signor[ae]?\s+)?(.+?)(?=\s+(?:con oggetto|oggetto|per dire|"
+        r"dicendo|scrivendo|con testo|testo|che)\b|$)", resto, re.IGNORECASE)
+    if not (cliente or del_fascicolo):
         return "", "A chi la mando?"
     oggetto = re.search(r"\b(?:con oggetto|oggetto)\s+(.+?)(?=\s+(?:e|con)?\s*(?:testo|dicendo|scrivendo|per dire)\b|$)",
                         resto, re.IGNORECASE)
@@ -173,7 +178,7 @@ def _messaggio(question: str):
         return "", "Che oggetto metto?"
     if not testo and canale in {"sms", "whatsapp"}:
         return "", "Cosa scrivo nel messaggio?"
-    comando = f"prepara una bozza {canale} al cliente {cliente[1].strip()}"
+    comando = f"prepara una bozza {canale}" + (f" al cliente {cliente[1].strip()}" if cliente else "")
     if oggetto:
         comando += f" oggetto “{_titolo(oggetto[1])}”"
     if testo:

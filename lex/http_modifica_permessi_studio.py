@@ -95,7 +95,7 @@ def modifica_permessi_studio_http_payload(question: str) -> dict | None:
         concesso = azione == "concedi" or (azione == "ripristina" and base)
         concede = concesso and not voce.ha_permesso(permesso)
         if concede and not utente.ha_permesso(permesso):
-            return risposta("Puoi concedere soltanto permessi che possiedi.")
+            return risposta("Può concedere soltanto permessi che possiede.")
         if sorted(extra) == prima[1] and sorted(negati) == prima[2]:
             return risposta("Per questo permesso l’utente ha già la configurazione richiesta.")
         dati = {"targetUserId": voce.id, "extraPermissions": sorted(extra), "deniedPermissions": sorted(negati)}

@@ -64,7 +64,7 @@ def dati_studio_http_payload(question: str) -> dict | None:
         return payload
 
     if not g.get("utente_corrente"):
-        return risposta("Accedi allo studio per consultare i suoi dati.")
+        return risposta("Acceda allo studio per consultare i suoi dati.")
 
     if panoramica:
         from web.services.react_impostazioni_bridge import build_react_impostazioni_payload

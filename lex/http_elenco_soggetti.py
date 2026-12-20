@@ -64,7 +64,7 @@ def elenco_soggetti_http_payload(question: str) -> dict | None:
     if "ordina per" in filtri:
         ordine = normalize_text(filtri["ordina per"])
         if ordine not in {"nome", "fascicoli", "completezza"}:
-            return risposta("Puoi ordinare per nome, fascicoli o completezza.")
+            return risposta("Può ordinare per nome, fascicoli o completezza.")
     tipi = {normalize_text(tipo.value): tipo.value for tipo in TipoSoggetto}
     tipo = tipi.get(normalize_text(filtri.get("tipo", "")))
     if "tipo" in filtri and not tipo:

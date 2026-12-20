@@ -44,7 +44,7 @@ def rappresentante_cliente_http_payload(question: str) -> dict | None:
 
     utente = g.get("utente_corrente")
     if not utente:
-        return risposta("Accedi allo studio per aggiornare l’anagrafica.")
+        return risposta("Acceda allo studio per aggiornare l’anagrafica.")
     runtime = current_app.extensions.get("core_runtime") or {}
     accessibile = runtime.get("cliente_accessibile")
     tenant = session.get("tenant_slug")

@@ -2240,7 +2240,7 @@ def test_assistente_filtra_ore_lavorate_per_fascicolo(tmp_path: Path):
             ("Mostra le ore lavorate stato aperto; stato validato", "stato una sola volta"),
             ("Mostra le ore lavorate; fatturabile forse", "indica sì o no"),
             ("Mostra le ore lavorate; ordina per cliente", "ordinare le voci per tempo o valore"),
-            ("Quante ore ho lavorato; operatore altro-operatore", "Togli il filtro operatore"),
+            ("Quante ore ho lavorato; operatore altro-operatore", "Tolga il filtro operatore"),
         ):
             risposta = client.post("/api/assistente/context", json={"question": domanda}).get_json()
             assert messaggio in risposta["answer"]
@@ -2775,7 +2775,7 @@ def test_assistente_registra_movimento_manual_prima_nota(tmp_path: Path):
             (domanda.replace("2026-10-21", "31/02/2026"), "data valida"),
             (domanda.replace('"onorari"', '"categoria inesistente"'), "Valore di categoria assente"),
             (domanda + ' causale "Duplicata"', "ciascun campo una sola volta"),
-            (domanda + ' campo sconosciuto "Valore"', "Indica importo e data"),
+            (domanda + ' campo sconosciuto "Valore"', "importo e data"),
         ):
             assert atteso in chat(non_valida)["answer"]
         assert not client.get("/api/v1/ui/prima-nota").get_json()["movimenti"]
@@ -6699,7 +6699,7 @@ def test_lex_esegue_il_ciclo_del_cestino_del_fascicolo_su_documenti_distinti(tmp
 
         elenco = f"Mostra il cestino del fascicolo ID {fascicolo.id}"
         assert "è vuoto" in lex(elenco)["answer"]
-        assert "Indica un solo fascicolo" in lex("Mostra il cestino del fascicolo ID inesistente")["answer"]
+        assert "un solo fascicolo" in lex("Mostra il cestino del fascicolo ID inesistente")["answer"]
         suffisso = f"nel fascicolo ID {fascicolo.id}"
         assert "il nome è ambiguo" in lex(f'Sposta nel cestino il documento "{primo.nome}" {suffisso}')["answer"]
 
@@ -6709,7 +6709,7 @@ def test_lex_esegue_il_ciclo_del_cestino_del_fascicolo_su_documenti_distinti(tmp
 
         assert "il nome è ambiguo" in lex(metadati("note", '"Nota"', f'"{primo.nome}"'))["answer"]
         assert "data valida" in lex(metadati("data", "2026-02-31"))["answer"]
-        assert "Indica un solo fascicolo" in lex(metadati("data", "2026-02-13").replace(fascicolo.id, "inesistente"))["answer"]
+        assert "un solo fascicolo" in lex(metadati("data", "2026-02-13").replace(fascicolo.id, "inesistente"))["answer"]
         note = metadati("note", '"Nota Lex verificata"')
         superata, _ = prepara(note)
         risposta_nativa = client.post(f"{base}/{primo.id}/metadati", headers={"Accept": "application/json"},
@@ -6915,7 +6915,7 @@ def test_lex_conversione_pdfa_conserva_originale_e_blocca_documenti_firmati(tmp_
             return azione["prompt"]
 
         assert "Indica un solo documento" in lex(comando(documento).replace(documento.id, "inesistente"))["answer"]
-        assert "Indica un solo fascicolo" in lex(comando(documento).replace(fascicolo.id, "inesistente"))["answer"]
+        assert "un solo fascicolo" in lex(comando(documento).replace(fascicolo.id, "inesistente"))["answer"]
         for voce, messaggio in ((telematico, "forma ricevuta"), (firmato, "già firmato"), (testo, "seleziona un PDF"),
                                 (illeggibile, "non è disponibile o non è leggibile"), (gia_pdfa, "già registrato")):
             assert messaggio in lex(comando(voce))["answer"]
@@ -7254,7 +7254,7 @@ def test_lex_firma_archiviata_distingue_busta_firmata_e_certificato_qualificato(
             return esito.get_json()
 
         riferimento = f"nel fascicolo ID {pratica.id}"
-        assert "Indica un solo fascicolo" in lex("Verifica la firma del documento ID inesistente")["answer"]
+        assert "un solo fascicolo" in lex("Verifica la firma del documento ID inesistente")["answer"]
         assert "Indica un solo documento" in lex(f"Verifica la firma del documento ID inesistente {riferimento}")["answer"]
         assert "non ha rilevato firme" in lex(f"Verifica la firma del documento ID {unsigned.id} {riferimento}")["answer"]
         risposta = lex(f"Verifica la firma del documento «atto-firmato.pdf.p7m» {riferimento}")
@@ -7510,7 +7510,7 @@ def test_lex_apre_i_pdf_nativi_di_fascicolo_e_faldone_per_ufficio_e_cliente(tmp_
             with fitz.open(stream=risposta.data, filetype="pdf") as documento:
                 return "\n".join(pagina.get_text() for pagina in documento)
 
-        assert "Indica un solo fascicolo" in chat("Scarica il PDF del fascicolo RG 345/2026")["answer"]
+        assert "un solo fascicolo" in chat("Scarica il PDF del fascicolo RG 345/2026")["answer"]
         copertina = pdf(
             "Apri la copertina PDF del fascicolo RG 345/2026 presso il Tribunale di Palmi",
             f"/fascicoli/{palmi.id}/copertina",

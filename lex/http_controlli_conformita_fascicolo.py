@@ -76,7 +76,7 @@ def controlli_conformita_fascicolo_http_payload(question: str) -> dict | None:
         azione, riferimento = proposta.groups()
         pratiche = fascicoli_per_riferimento(get_fascicoli(), riferimento.strip(' “„”«»"'))
         if len(pratiche) != 1:
-            return risposta("Indica un solo fascicolo visibile. Puoi usare l’ID o il numero di RG con anno e ufficio giudiziario.")
+            return risposta("Indichi un solo fascicolo visibile. Può usare l’ID o il numero di RG con anno e ufficio giudiziario.")
         fascicolo = pratiche[0]
         fid = str(fascicolo.id)
         attivi = bool(fascicolo.compliance_controls_enabled)

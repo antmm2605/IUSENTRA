@@ -61,7 +61,7 @@ def procedimenti_cliente_http_payload(question: str) -> dict | None:
     if not lettura and not utente.ha_permesso("clienti.scrivi"):
         return risposta("Il profilo attivo non consente di aggiornare la scheda cliente.")
     if not (lettura or aggiunta or conferma):
-        return risposta("Indica il cliente, poi gli estremi nel formato “RG 123/2026 presso il Tribunale di Milano” separati da un punto e virgola. Puoi aggiungere la data di apertura e una descrizione.")
+        return risposta("Indichi il cliente, poi gli estremi nel formato “RG 123/2026 presso il Tribunale di Milano” separati da un punto e virgola. Può aggiungere la data di apertura e una descrizione.")
 
     archivio = get_clienti()
     studio = session.get("tenant_slug")

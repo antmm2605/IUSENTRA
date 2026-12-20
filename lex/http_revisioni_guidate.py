@@ -230,7 +230,7 @@ def stato_passo_guidato_http_payload(question: str) -> dict | None:
         "contesto": contesto, "creato": time.time(), "percorso": codice, "passo": passo_id,
         "fascicolo": fascicolo, "completato": completato,
     })
-    return risposta(f"Conferma se vuoi {'completare' if completato else 'riaprire'} «{passo['nome']}» nel fascicolo {fascicolo}.", [{
+    return risposta(f"Confermi se vuole {'completare' if completato else 'riaprire'} «{passo['nome']}» nel fascicolo {fascicolo}.", [{
         "type": "actions", "title": percorso["nome"], "items": [{
             "label": "Conferma aggiornamento", "kind": "mutation", "requires_confirmation": True,
             "prompt": f"Conferma avanzamento percorso {nonce}",

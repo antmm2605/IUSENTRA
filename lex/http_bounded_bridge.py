@@ -873,7 +873,7 @@ def _free_web_answer(question: str, rows: list[dict[str, Any]]) -> str:
         return (
             f"Ho eseguito la ricerca sulle pagine web pubbliche per: {clean_question}.\n\n"
             "Non ho ottenuto risultati pubblici leggibili in questa sessione. "
-            "Puoi riprovare con parole chiave più specifiche oppure indicare un indirizzo web diretto da aprire."
+            "Può riprovare con parole chiave più specifiche oppure indicare un indirizzo web diretto da aprire."
         )
 
     lines = [

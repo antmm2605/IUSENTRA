@@ -19,7 +19,7 @@ _AZIONE = re.compile(
     r"(?:\s+(?:del fascicolo|della pratica)\s+(.+?))?\s*[.!?]?\s*$", re.I,
 )
 _PER_PAGINA = 8
-_TERMINE_DECORSO = "Il termine proposto è già decorso. Puoi riesaminarlo con «Esamina la proposta di scadenza»."
+_TERMINE_DECORSO = "Il termine proposto è già decorso. Può riesaminarlo con «Esamina la proposta di scadenza»."
 
 
 def proposte_scadenza_http_payload(question: str, fascicolo_id: str = "") -> dict | None:

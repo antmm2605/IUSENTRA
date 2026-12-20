@@ -80,7 +80,7 @@ def _prontezza_dettaglio(payload: dict, riferimento: str) -> tuple[str, list[dic
     if not corrispondenze:
         return "Nessuna funzione corrispondente nel registro di prontezza.", []
     if len(corrispondenze) > 1:
-        return "Indica quale funzione vuoi consultare.", [{
+        return "Indichi quale funzione vuole consultare.", [{
             "type": "actions", "title": "Funzioni corrispondenti",
             "items": [
                 {"label": riga["module"], "prompt": f"Mostra la prontezza della funzione {riga['id']}"}

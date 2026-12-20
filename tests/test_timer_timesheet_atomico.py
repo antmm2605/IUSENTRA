@@ -168,11 +168,11 @@ def test_lex_timer_usa_lo_stesso_archivio_di_ore_lavorate(tmp_path, monkeypatch)
             g.utente_corrente = SimpleNamespace(id="op", username="op", ha_permesso=permessi.__contains__)
             avvia = "Avvia il timer per “Esame atti”"
             assert "non consente di modificare" in timer_timesheet_http_payload(avvia)["answer"]
-            assert "Non hai un timer attivo" in timer_timesheet_http_payload("Mostra il timer")["answer"]
+            assert "Non ha un timer attivo" in timer_timesheet_http_payload("Mostra il timer")["answer"]
 
             permessi.add("agenda.scrivi")
             assert "in corso" in timer_timesheet_http_payload(avvia)["answer"]
-            assert "Hai già un timer" in timer_timesheet_http_payload(avvia)["answer"]
+            assert "Ha già un timer" in timer_timesheet_http_payload(avvia)["answer"]
             assert "In pausa" in str(timer_timesheet_http_payload("Pausa il timer")["lex_unified_chat"])
             assert "In corso" in str(timer_timesheet_http_payload("Riprendi il timer")["lex_unified_chat"])
             assert "Indica un tipo tra" in timer_timesheet_http_payload("Modifica il timer tipo sconosciuto")["answer"]

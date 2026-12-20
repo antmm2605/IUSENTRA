@@ -38,7 +38,7 @@ def strumenti_legali_http_payload(question: str, fascicolo_id: str = "") -> dict
         return payload
 
     if not g.get("utente_corrente"):
-        return risposta("Accedi allo studio per utilizzare i calcolatori.")
+        return risposta("Acceda allo studio per utilizzare i calcolatori.")
 
     if catalogo:
         voci = GestioneStrumentiLegali.catalogo_moduli()

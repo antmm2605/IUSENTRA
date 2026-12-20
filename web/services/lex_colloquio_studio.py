@@ -92,7 +92,7 @@ def period(q, today, kind):
         try:
             start = date(int(match[3]), int(match[2]), int(match[1]))
         except ValueError:
-            raise Clarify("Puoi precisare la data?") from None
+            raise Clarify("Può precisare la data?") from None
     elif any(d in q.split() for d in weekdays):
         day = next(i for i, d in enumerate(weekdays) if d in q.split())
         delta = (day - today.weekday()) % 7
@@ -134,7 +134,7 @@ def period(q, today, kind):
                     raise ValueError
                 start = min(vicine, key=lambda d: (abs((d - today).days), d < today))
         except ValueError:
-            raise Clarify("La data non è valida. Puoi indicarmi giorno, mese e anno?") from None
+            raise Clarify("La data non è valida. Può indicarmi giorno, mese e anno?") from None
     elif "scadut" in q and kind == "scadenze":
         return date.min, today - timedelta(days=1)
     elif kind == "pec":
@@ -240,7 +240,7 @@ def describe_client(c, q, contact):
             info.append("Non trovo recapiti registrati")
     else:
         info.append("Stato: " + norm(c.stato.value))
-        info.append("Puoi chiedermi i recapiti o i fascicoli collegati")
+        info.append("Può chiedermi i recapiti o i fascicoli collegati")
     return ". ".join(info) + "."
 
 
@@ -425,7 +425,8 @@ def _turno_operazione(question, state, storia, opened):
         if tradotta["tipo"] == "atto":
             from web.services.lex_segretaria_atti import turno_atto
 
-            esito = turno_atto(tradotta["comando"], dict(state, storia=storia), tradotta["aperto"] or opened)
+            esito = turno_atto(tradotta["comando"], dict(state, storia=storia), tradotta["aperto"] or opened,
+                               dettaglio=tradotta.get("dettaglio", ""))
         else:
             esito = chiedi_a_lex(tradotta["comando"], dict(state, storia=storia), tradotta["aperto"] or opened)
         return esito[0], esito[2], dict(_stato_dopo_lex_ai(state, esito), **tradotta["stato"]), esito
@@ -437,7 +438,9 @@ def _turno_operazione(question, state, storia, opened):
     if not (comando or chiarimento):
         comando, chiarimento = comando_parlato(operazione_per_lex_ai(richiesta), oggi)
     if chiarimento:
-        return chiarimento, "", {"operazione": richiesta[:240]}, None
+        # Alla domanda «Che oggetto metto?» la risposta successiva è l'oggetto, anche se non dice «oggetto».
+        seguito = " con oggetto" if chiarimento == "Che oggetto metto?" else ""
+        return chiarimento, "", {"operazione": richiesta[:240] + seguito}, None
     if comando.startswith("crea una scadenza ") and "; fascicolo " not in comando:
         # Scadenza chiesta senza dire la pratica mentre si parla di una pratica (pagina aperta o discorso in corso):
         # si propone per quella, e la proposta lo dice prima della conferma.
@@ -448,7 +451,7 @@ def _turno_operazione(question, state, storia, opened):
         from web.services.lex_segretaria_atti import cliente_esatto, turno_messaggio
 
         comando = cliente_esatto(comando)
-        esito, pronta = turno_messaggio(comando, dict(state, storia=storia), opened)
+        esito, pronta = turno_messaggio(comando, dict(state, storia=storia), opened, richiesta)
         dopo = _stato_dopo_lex_ai(state, esito)
         if pronta:
             # La bozza riletta resta nel contesto: «inviala» diventa la proposta di invio, mai un invio diretto.
@@ -661,7 +664,7 @@ def dialogue(question, token, opened="", interrupted=""):
         else:
             text, source, state = colloquio(question, state, opened)
     except db.TooMany:
-        text, source, state = "Ci sono molti risultati. Puoi precisare il numero di ruolo e l’anno?", "", {}
+        text, source, state = "Ci sono molti risultati. Può precisare il numero di ruolo e l’anno?", "", {}
     except PermissionError:
         text, source, state = "Questi dati non sono disponibili con i permessi attuali.", "", {}
     except Clarify as exc:
@@ -720,7 +723,7 @@ def resolve(question, state, opened):
     today = now.date()
     q = norm(question)
     if q in {"ricomincia", "cambia argomento", "nuova ricerca", "azzera", "ripartiamo"}:
-        return "Ho chiuso il riferimento precedente. Cosa vuoi consultare?", "", {}
+        return "Ho chiuso il riferimento precedente. Cosa vuole consultare?", "", {}
     if q in {"grazie", "buongiorno", "ciao", "buonasera", "salve", "ciao lex", "aiuto", "cosa puoi fare"}:
         return "Posso consultare lo studio in sola lettura. Indicami una pratica, un cliente o un periodo per agenda e PEC.", "", state
     offset = 0
@@ -801,7 +804,7 @@ def resolve(question, state, opened):
         follow = {"choices": [v.id for v in visible], "pick": key, "topic": kind}
         if len(rows) > offset+3:
             follow.update(more=question, offset=offset+3)
-        return f"{title}: {options} Quale vuoi approfondire?" + (" Puoi anche dire continua." if "more" in follow else ""), title, follow
+        return f"{title}: {options} Quale vuole approfondire?" + (" Può anche dire continua." if "more" in follow else ""), title, follow
 
     if kind in {"clienti", "recapiti"} and case and not number:
         if not case.id_cliente:
@@ -812,20 +815,20 @@ def resolve(question, state, opened):
     elif not number and words and (kind in {"clienti", "recapiti"} or "cliente" in q):
         candidates = [c for c in helpers.get_clienti().tutti() if matches(words, c.nome_completo)] if db.allowed("clienti.leggi") else []
         if not candidates:
-            return "Non trovo un cliente con questo nominativo. Puoi precisare nome e cognome?", "Anagrafica", {"pending": "clienti"}
+            return "Non trovo un cliente con questo nominativo. Può precisare nome e cognome?", "Anagrafica", {"pending": "clienti"}
         if len(candidates) > 1:
             return choose(candidates, "client", "Clienti", lambda c: short(c.nome_completo))
         client = candidates[0]
     if (kind in {"fascicoli", "depositi"} and not case) or number or (explicit and not client and words):
         if not number and not words and not client:
-            return "Quale fascicolo vuoi consultare? Dimmi il numero di ruolo con l’anno oppure il nome del cliente.", "", {"pending": "fascicoli"}
+            return "Quale fascicolo vuole consultare? Mi dica il numero di ruolo con l’anno oppure il nome del cliente.", "", {"pending": "fascicoli"}
         records = db.cases(number.split("/")[0] if number else max(words, key=len, default=""), client.id if client else "")
         if number:
             records = [f for f in records if reference(f) == number]
         elif not client:
             records = [f for f in records if matches(words, f"{f.titolo} {f.nome_cliente} {f.controparte} {f.numero}")]
         if not records:
-            return "Non trovo una pratica visibile con questo riferimento. Puoi precisare RG e anno?", "Fascicoli", {"pending": "fascicoli"}
+            return "Non trovo una pratica visibile con questo riferimento. Può precisare RG e anno?", "Fascicoli", {"pending": "fascicoli"}
         if len(records) > 1:
             return choose(records, "case", "Fascicoli", label)
         case = records[0]

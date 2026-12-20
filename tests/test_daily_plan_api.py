@@ -616,7 +616,7 @@ def test_lex_piano_oggi_elenca_arretrato_e_fonti_dello_stesso_operatore(tmp_path
         non_assegnata = dettaglio_piano_giorno_http_payload(
             f"Mostra le fonti dell’attività di oggi ID {ids['altro-operatore']}"
         )
-        assert "non fa parte del tuo piano visibile" in non_assegnata["answer"]
+        assert "non fa parte del Suo piano visibile" in non_assegnata["answer"]
 
 
 def test_lex_piano_oggi_aggiorna_la_data_richiesta_e_mostra_lo_stato(tmp_path, monkeypatch):
@@ -689,7 +689,7 @@ def test_lex_piano_oggi_apre_pdf_della_fonte_verificata_e_ancora_visibile(tmp_pa
         eliminato = dettaglio_piano_giorno_http_payload(domanda)
         assert not any(b["type"] == "sentenza_pdf" for b in eliminato["lex_unified_chat"]["renderer_blocks"])
         permessi.remove("fascicoli.leggi")
-        assert "non fa parte del tuo piano visibile" in dettaglio_piano_giorno_http_payload(domanda)["answer"]
+        assert "non fa parte del Suo piano visibile" in dettaglio_piano_giorno_http_payload(domanda)["answer"]
 
 
 def test_lex_piano_oggi_propone_scadenza_in_coda_senza_crearla(tmp_path, monkeypatch):

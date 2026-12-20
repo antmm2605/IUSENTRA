@@ -78,7 +78,7 @@ def test_storico_controlla_visibilita_anche_aprendo_un_id(monkeypatch):
         pratica = "Mostra lo storico dei messaggi del fascicolo RG 345/2026"
         assert "non consente di consultare il fascicolo" in storico_messaggi_http_payload(pratica)["answer"]
         g.utente_corrente = SimpleNamespace(ha_permesso=lambda key: key in {"messaggi.leggi", "fascicoli.leggi"})
-        assert "Indica un solo fascicolo" in storico_messaggi_http_payload(pratica)["answer"]
+        assert "un solo fascicolo" in storico_messaggi_http_payload(pratica)["answer"]
         esatto = storico_messaggi_http_payload(pratica + " presso il Tribunale di Palmi")
         assert "Comunicazioni registrate 1" in esatto["answer"]
         assert "/messaggi/msg-visibile" in repr(esatto) and "/messaggi/msg-riservato" not in repr(esatto)

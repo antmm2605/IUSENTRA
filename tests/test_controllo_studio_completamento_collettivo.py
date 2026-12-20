@@ -297,7 +297,7 @@ def test_lex_priorita_conserva_filtri_ordine_e_fonte(monkeypatch, db, tmp_path):
         assert "non consente di consultare il fascicolo" in priorita_studio_http_payload(nel_fascicolo)["answer"]
         assert "Scegli un fascicolo oppure" in priorita_studio_http_payload(nel_fascicolo + "; senza fascicolo")["answer"]
         permessi.add("fascicoli.leggi")
-        assert "Indica un solo fascicolo visibile" in priorita_studio_http_payload(base + " del fascicolo ID F2")["answer"]
+        assert "un solo fascicolo visibile" in priorita_studio_http_payload(base + " del fascicolo ID F2")["answer"]
         collegata = priorita_studio_http_payload(nel_fascicolo)
         assert [b["title"] for b in collegata["lex_unified_chat"]["renderer_blocks"] if b["type"] == "client_card"] == ["Collegata"]
         risultato = priorita_studio_http_payload(base + filtri + "; ordina recenti")

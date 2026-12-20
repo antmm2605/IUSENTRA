@@ -77,7 +77,9 @@ class LexFinto:
                                   "Conferma eliminazione appuntamento", "Conferma eliminazione appuntamento")
         if "cestino" in d or "elimina definitivamente" in d:
             # Come lex/http_cestino_documenti.py: il pulsante sta dentro la scheda.
-            return self._proposta("ricorso.pdf", {}, "Conferma sposta nel cestino", "Conferma operazione cestino", nella_scheda=True)
+            return self._proposta("Sposta nel cestino", {"Fascicolo": "Rossi c. Beta", "Documento": "ricorso.pdf",
+                                                         "ID documento": "D9"},
+                                  "Conferma sposta nel cestino", "Conferma operazione cestino", nella_scheda=True)
         if d.startswith("sostituisci nella bozza dei prossimi passi"):
             prima, dopo = re.search(r"il testo «(.+?)» con «(.+?)»", domanda).groups()
             return self._proposta("Diffida", {"Testo attuale": prima, "Testo proposto": dopo},
@@ -127,7 +129,9 @@ def chiamata(monkeypatch, tmp_path):
 
     lex = LexFinto()
     pratica = SimpleNamespace(id="F1", titolo="Rossi c. Beta", numero_rg="12", anno_rg=2026, rg_completo="12/2026",
-                              numero="001", tribunale="Tribunale di Bari", id_cliente="C1", documenti=[])
+                              numero="001", tribunale="Tribunale di Bari", id_cliente="C1",
+                              documenti=[SimpleNamespace(id="D9", nome="ricorso.pdf", data_caricamento="2026-12-01T10:00:00",
+                                                         eliminato_il="")])
     monkeypatch.setattr(ponte, "risposta_di_lex", lex)
     monkeypatch.setattr(comandi, "fascicolo_unico", lambda nome: ("F1", "") if "rossi" in nome.lower() else
                         ("", f"Non trovo una pratica «{nome}». Mi dice il cliente o il numero di ruolo?"))
@@ -212,7 +216,9 @@ SCRITTURE = [
     ("eliminazione appuntamento", "Elimina l'appuntamento con Rossi di domani", "",
      r"[Ee]limina l'appuntamento con Rossi di domani", "eliminazione", "confermo l'eliminazione", "Elimino «Incontro con Rossi»"),
     ("cestino documenti", "Sposta nel cestino il documento ricorso.pdf del fascicolo Rossi", "",
-     r"[Ss]posta nel cestino il documento ricorso\.pdf del fascicolo Rossi", "eliminazione", "sì, elimina", "Sposto nel cestino «ricorso"),
+     r"sposta nel cestino il documento id D9", "eliminazione", "sì, elimina", "Sposto nel cestino il documento «ricorso"),
+    ("eliminazione documento a voce", "Elimina il documento ricorso", "F1",
+     r"sposta nel cestino il documento id D9", "eliminazione", "confermo l'eliminazione", "Sposto nel cestino il documento «ricorso"),
 ]
 
 
@@ -704,3 +710,52 @@ def test_fascicolo_del_contesto_firmato_riverificato_a_ogni_turno(chiamata, monk
 
         monkeypatch.setattr(fonti, "case_by_id", rotto)
         assert _fascicolo("su questa pratica", {}, "F1")[:2] == ("", NON_ACCESSIBILE)
+
+
+def test_email_al_cliente_del_fascicolo_aperto_con_la_procura(chiamata, monkeypatch):
+    # «al cliente» con il fascicolo aperto è il cliente della pratica, non un nome da cercare (collaudo 20/12/2026).
+    domanda = chiamata.dico("Manda una email al cliente con la procura", "F1")
+    assert domanda["text"] == "Che oggetto metto?" and chiamata.lex.comandi == []
+    bozza = chiamata.dico("Invio della procura alle liti", "F1")
+    assert chiamata.lex.comandi == ["prepara una bozza email oggetto “Invio della procura alle liti”"]
+    assert chiamata.lex.aperti == ["F1"]
+    assert "non trovo un solo cliente" not in bozza["text"]
+    assert "La procura non l’ho allegata" in bozza["text"] and "non l’ho inviata" in bozza["text"]
+
+
+def test_email_al_cliente_senza_recapito_lo_dice(chiamata, monkeypatch):
+    from web.services import lex_colloquio_ponte as ponte
+
+    monkeypatch.setattr(ponte, "risposta_di_lex", lambda domanda, stato, aperto="": (
+        "Nell’anagrafica di Rossi Mario manca un indirizzo valido per email ordinaria.", []))
+    risposta = chiamata.dico("Manda una email al cliente con oggetto aggiornamento pratica", "F1")
+    assert risposta["text"] == ("Non posso prepararla: nella scheda di Rossi Mario non c’è un indirizzo valido per email "
+                                "ordinaria. Lo aggiunga nell’anagrafica del cliente e me lo richieda. Non ho preparato nulla.")
+
+
+def test_procura_con_dettaglio_non_inserito_lo_dice(chiamata):
+    # Collaudo 20/12/2026: il dettaglio dettato veniva scartato in silenzio.
+    bozza = chiamata.dico("Preparami una procura alle liti con facoltà di chiamare in causa la compagnia assicuratrice", "F1")
+    assert chiamata.lex.comandi[0] == ("Preparami una procura alle liti con facoltà di chiamare in causa la compagnia "
+                                       "assicuratrice per il cliente di questo fascicolo")
+    assert ("Quello che mi ha indicato in più, «con facoltà di chiamare in causa la compagnia assicuratrice», "
+            "non l’ho inserito") in bozza["text"]
+    assert chiamata.lex.scritture == []
+
+
+def test_elimina_il_documento_detto_come_nel_collaudo(chiamata):
+    # Collaudo 20/12/2026: «elimina il documento procura alle liti 20261220» finiva in una consulenza fuori tema.
+    chiamata.pratica.documenti.append(SimpleNamespace(id="P20", nome="procura_alle_liti_20261220.docx",
+                                                      data_caricamento="2026-12-20T09:00:00", eliminato_il=""))
+    proposta = chiamata.dico("Elimina il documento procura alle liti 20261220", "F1")
+    assert chiamata.lex.comandi == ["sposta nel cestino il documento id P20"] and chiamata.lex.aperti == ["F1"]
+    assert "dica «confermo l’eliminazione»" in proposta["voice"] and chiamata.lex.scritture == []
+    assert "conferma esplicita" in chiamata.dico("sì", "F1")["text"] and chiamata.lex.scritture == []
+    chiamata.dico("confermo l'eliminazione", "F1")
+    assert chiamata.lex.scritture == [f"Conferma operazione cestino {NONCE}"]
+
+
+def test_elimina_documento_inesistente_o_definitivo_non_propone_nulla(chiamata):
+    assert "non trovo un documento «sentenza appello»" in chiamata.dico("Cancella il documento sentenza appello", "F1")["text"]
+    assert "non elimino documenti in modo definitivo" in chiamata.dico("Elimina definitivamente il documento ricorso", "F1")["text"]
+    assert chiamata.lex.comandi == [] and chiamata.lex.scritture == []

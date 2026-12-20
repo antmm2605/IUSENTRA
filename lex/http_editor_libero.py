@@ -36,7 +36,7 @@ def editor_libero_http_payload(question: str, fascicolo_attivo: str = "") -> dic
 
     utente = g.get("utente_corrente")
     if not utente:
-        return risposta("Accedi allo studio per aprire il foglio bianco.")
+        return risposta("Acceda allo studio per aprire il foglio bianco.")
     href = "/template-atti/editor"
     messaggio = "Apri un foglio bianco nell’editor di IUSENTRA."
     fascicolo_id = (prepara or match)[1]

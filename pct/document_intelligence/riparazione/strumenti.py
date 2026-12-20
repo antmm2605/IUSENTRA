@@ -3,7 +3,10 @@
 Nessuno strumento scrive su disco né tocca l'originale. Ciascuno restituisce ``None`` quando non è il suo caso
 o quando non riesce: decide chi chiama, rileggendo la copia con l'estrattore ordinario (che per i PDF senza
 testo usa già l'OCR dell'unico motore ``legal_ocr/motore/``). Strumenti usati: PyMuPDF e pypdf (già
-dipendenze del software), Ghostscript se presente sul server, Pillow, la libreria standard per i messaggi.
+dipendenze del software), Pillow, la libreria standard per i messaggi.
+
+Ghostscript è escluso di proposito: interpreta PostScript e i documenti arrivano da terzi (PEC, portali),
+quindi non si esegue in automatico su contenuti non fidati.
 """
 from __future__ import annotations
 
@@ -12,14 +15,10 @@ import hashlib
 import io
 import logging
 import re
-import shutil
-import subprocess
-import tempfile
 from dataclasses import dataclass
 from pathlib import Path
 
 logger = logging.getLogger(__name__)
-_TEMPO_GHOSTSCRIPT_S = 120
 _ESTENSIONI_IMMAGINE = {"png", "jpg", "jpeg", "tif", "tiff", "bmp", "gif", "webp"}
 CODICE_PDF_PROTETTO = "pdf_password_protected"
 
@@ -82,22 +81,8 @@ def _pdf_con_pypdf(data: bytes) -> bytes | None:
     return uscita.getvalue()
 
 
-def _pdf_con_ghostscript(data: bytes) -> bytes | None:
-    programma = shutil.which("gs")
-    if not programma:
-        return None
-    with tempfile.TemporaryDirectory(prefix="iusentra-riparazione-") as cartella:
-        ingresso, uscita = Path(cartella) / "originale.pdf", Path(cartella) / "copia.pdf"
-        ingresso.write_bytes(data)
-        subprocess.run([programma, "-q", "-dSAFER", "-dBATCH", "-dNOPAUSE", "-sDEVICE=pdfwrite",
-                        f"-sOutputFile={uscita}", str(ingresso)], check=True, capture_output=True,
-                       timeout=_TEMPO_GHOSTSCRIPT_S)
-        return uscita.read_bytes() if uscita.exists() and uscita.stat().st_size else None
-
-
 _STRUMENTI_PDF = (("pymupdf", "ricostruzione della struttura del PDF con PyMuPDF", _pdf_con_pymupdf),
-                  ("pypdf", "ricostruzione della struttura del PDF con pypdf", _pdf_con_pypdf),
-                  ("ghostscript", "riscrittura del PDF con Ghostscript", _pdf_con_ghostscript))
+                  ("pypdf", "ricostruzione della struttura del PDF con pypdf", _pdf_con_pypdf))
 
 
 def ripara_pdf(data: bytes, nome: str, *, salta: frozenset[str] = frozenset()) -> CopiaLettura | None:

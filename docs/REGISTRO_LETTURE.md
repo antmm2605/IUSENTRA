@@ -155,8 +155,8 @@ La **riparazione automatica** (`pct/document_intelligence/riparazione/`) non
 modifica mai l'originale (art. 20 CAD, art. 3 D.M. 44/2011):
 
 - l'estrattore, quando il contenuto è difettoso, ripara una **copia di lettura**
-  in memoria e la rilegge (`strumenti.py`: struttura del PDF con PyMuPDF, pypdf o
-  Ghostscript; contenuto della busta `.p7m` anche con firma non valida, che resta
+  in memoria e la rilegge (`strumenti.py`: struttura del PDF con PyMuPDF o pypdf
+  (Ghostscript escluso: non si esegue in automatico su documenti di terzi); contenuto della busta `.p7m` anche con firma non valida, che resta
   da verificare a parte; lettura tollerante di `.eml` e `.msg`; immagine troncata
   in PNG; i PDF senza testo passano dall'OCR dell'unico motore). La ricevuta
   `letto` porta `riparazione` con strumento e impronte di originale e copia;

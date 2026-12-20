@@ -121,6 +121,17 @@ def crea_cartella(percorso: str | os.PathLike[str]) -> Path:
     return cartella
 
 
+_AVVISO_DATO = False
+
+
+def _avvisa_gruppo_sconosciuto(destinazione: Path) -> None:
+    global _AVVISO_DATO
+    if not _AVVISO_DATO:
+        _AVVISO_DATO = True
+        logger.warning("IUSENTRA_WEB_UID_GID assente: i file scritti dall'amministratore in cartelle "
+                       "dell'amministratore restano non leggibili dall'app (es. %s).", destinazione)
+
+
 def scrivi_atomico(percorso: str | os.PathLike[str], contenuto: bytes, *, modo: int | None = None) -> Path:
     """Scrive ``contenuto`` in ``percorso`` senza mai lasciare un file a metà; restituisce il percorso."""
     if not isinstance(contenuto, (bytes, bytearray, memoryview)):
@@ -154,7 +165,9 @@ def scrivi_atomico(percorso: str | os.PathLike[str], contenuto: bytes, *, modo: 
                         gruppo = app[1]
                         modo |= 0o640
                     else:
-                        modo |= 0o644
+                        # Gruppo dell'app sconosciuto: mai aprire il file a «tutti» (dati riservati dei clienti).
+                        # Resta il modo prudente; il controllo d'integrità notturno lo segnala come non leggibile.
+                        _avvisa_gruppo_sconosciuto(destinazione)
             if gruppo >= 0:
                 os.fchown(flusso.fileno(), -1, gruppo)
             if hasattr(os, "fchmod"):

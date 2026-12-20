@@ -235,7 +235,10 @@ def test_impostazioni_recupero_notturno_arrivano_al_git_stack(name, value):
 
 def test_unprivileged_web_is_opt_in_for_app_only(monkeypatch):
     compose = (Path(__file__).parents[1] / deploy.COMPOSE).read_text()
-    assert compose.count("IUSENTRA_WEB_UID_GID") == 1
+    # Una volta come utente dell'app, una volta come variabile per i worker (solo informativa, non cambia il loro utente).
+    assert compose.count("IUSENTRA_WEB_UID_GID") == 3
+    assert compose.count("user: \"${IUSENTRA_WEB_UID_GID") == 1
+    assert "  IUSENTRA_WEB_UID_GID: ${IUSENTRA_WEB_UID_GID:-0:0}" in compose.split("\nservices:", 1)[0]
     assert 'user: "${IUSENTRA_WEB_UID_GID:-0:0}"' in (
         compose.split("\n  app:", 1)[1].split("\n  scheduler-worker:", 1)[0])
     assert deploy.expected_web_user({}) == "0:0"

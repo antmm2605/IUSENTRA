@@ -200,11 +200,11 @@ def test_la_maschera_si_legge_una_volta_sola_e_non_si_cambia_durante_le_scrittur
 
 
 @pytest.mark.parametrize("dichiarato, gruppo_atteso, modo_atteso", [
-    ("", None, 0o644),            # gruppo dell'app ignoto: leggibile da tutti
+    ("", None, 0o600),            # gruppo dell'app ignoto: mai leggibile da tutti (dati riservati)
     ("100:101", 101, 0o640),      # gruppo dell'app noto: leggibile dal gruppo
-    ("0:0", None, 0o644),         # app amministratore: nessun gruppo da assegnare
+    ("0:0", None, 0o600),         # app amministratore: legge comunque, nessun allargamento
 ])
-def test_il_file_nuovo_dell_amministratore_in_cartella_sua_non_e_mai_riservato(
+def test_il_file_nuovo_dell_amministratore_in_cartella_sua_si_apre_solo_al_gruppo_dell_app(
         tmp_path, monkeypatch, come_amministratore, dichiarato, gruppo_atteso, modo_atteso):
     _finta_cartella_dello_studio(monkeypatch, uid=0)
     monkeypatch.setattr(scrittura_sicura, "_MASCHERA", 0o077)  # processo con maschera restrittiva

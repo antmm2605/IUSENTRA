@@ -8,6 +8,8 @@ x-iusentra-logging: &iusentra-logging
 
 x-iusentra-env: &iusentra-env
   TZ: ${TZ:-Europe/Rome}
+  # Identità dell'app (uid:gid): i worker la usano per lasciare leggibili all'app i file che scrivono.
+  IUSENTRA_WEB_UID_GID: ${IUSENTRA_WEB_UID_GID:-0:0}
   PCT_HTTPS: "true"
   PCT_DATA_ROOT: /data
   PCT_MULTI_TENANT: "1"

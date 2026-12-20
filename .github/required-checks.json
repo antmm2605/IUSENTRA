@@ -185,9 +185,17 @@
     {
       "template": "Pytest core fase {i}/10",
       "values": [
-        1,
-        10
+        1
       ],
+      "events": [
+        "push",
+        "pull_request"
+      ]
+    },
+    {
+      "template": "Pytest core fase 10/10 parte {i}/2",
+      "start": 1,
+      "end": 2,
       "events": [
         "push",
         "pull_request"

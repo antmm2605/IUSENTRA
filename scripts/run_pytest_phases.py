@@ -40,6 +40,8 @@ CORE_CI_SUBSHARDS: dict[int, int] = {
     7: 16,
     8: 16,
     9: 6,
+    # 20/12/2026: la fase 10 da sola durava 313 s, oltre i 5 minuti per fase.
+    10: 2,
 }
 CORE_CI_ITEM_SPLIT_PHASES = set(CORE_CI_SUBSHARDS)
 

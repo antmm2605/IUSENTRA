@@ -918,9 +918,14 @@ jobs:
             label: "9/10 parte 6/6"
           - phase: 10
             subshard: 1
-            total_subshards: 1
-            subdivide_items: false
-            label: "10/10"
+            total_subshards: 2
+            subdivide_items: true
+            label: "10/10 parte 1/2"
+          - phase: 10
+            subshard: 2
+            total_subshards: 2
+            subdivide_items: true
+            label: "10/10 parte 2/2"
 
     steps:
       - name: Checkout

@@ -6,8 +6,10 @@ import re
 from pathlib import Path
 from uuid import UUID
 
-from pct.prima_nota_transition import prima_nota_source_lock
 from flask import g, jsonify, request
+
+from pct.document_crypto import impronta_contenuto
+from pct.prima_nota_transition import prima_nota_source_lock
 
 
 def register_editor_new_document_routes(app, *, get_fascicoli, audit, encrypt_doc):
@@ -83,7 +85,8 @@ def register_editor_new_document_routes(app, *, get_fascicoli, audit, encrypt_do
                         return jsonify(ok=False, errore="Il termine della bozza è cambiato o non è verificabile. Riapri la guida."), 409
                 preparation_marker = ""
                 if preparation_id:
-                    from web.services.preparazione_udienza_verbale import source, marker as source_marker, validate_content
+                    from web.services.preparazione_udienza_verbale import marker as source_marker
+                    from web.services.preparazione_udienza_verbale import source, validate_content
                     session = source(preparation_id, id_fasc)
                     preparation_marker = source_marker(session.id)
                     linked = [doc for doc in matter.documenti if preparation_marker in (doc.tags or [])]
@@ -103,8 +106,8 @@ def register_editor_new_document_routes(app, *, get_fascicoli, audit, encrypt_do
                         document = repository.aggiorna_documento_metadati(id_fasc, document.id, tags=[*document.tags, preparation_marker])
                 else:
                     from pct.editor_export import esporta_documento_editor
-                    from web.services.editor_template_fonts import template_font_source
                     from pct.fascicoli import TipoDocumento
+                    from web.services.editor_template_fonts import template_font_source
                     raw = esporta_documento_editor(html, formato="docx", titolo=title, fonte_word=template_font_source(html))
                     filename = title.removesuffix(".docx") + " - " + command[:8] + ".docx"
                     document = repository.aggiungi_documento(
@@ -112,7 +115,7 @@ def register_editor_new_document_routes(app, *, get_fascicoli, audit, encrypt_do
                         caricato_da=g.utente_corrente.username, fonte_documento="REDAZIONE_STUDIO",
                         note="Documento creato nell’editor professionale dello studio.",
                         tags=["bozza-editor", marker, fingerprint, *filter(None, (preparation_marker, marker_note))], nome_originale=filename,
-                        hash_contenuto_sha256=hashlib.sha256(raw).hexdigest(), salvataggio_mirato=True,
+                        hash_contenuto_sha256=impronta_contenuto(raw), salvataggio_mirato=True,
                     )
                 audit("fascicoli.documento.editor_nuovo", "fascicolo", id_fasc, dettagli=f"doc {document.id}; comando {command}; ripetizione {bool(previous)}")
             return jsonify(ok=True, document_id=document.id, url=f"/fascicoli/{id_fasc}/documenti/{document.id}/editor"), 201

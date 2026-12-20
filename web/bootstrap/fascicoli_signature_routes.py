@@ -10,18 +10,28 @@ from typing import Any
 
 from flask import Flask, flash, g, jsonify, redirect, request, url_for
 
+from pct.document_crypto import impronta_contenuto
 from pct.document_signature_state import document_has_real_digital_signature
-from web.services.permessi_route import fascicolo_non_visibile, firma_negata
-from .fascicoli_attestazione_routes import register_fascicoli_attestazione_routes
 from web.services.fascicoli_signature_options import (
     messaggio_firma_pubblico as _messaggio_firma_pubblico,
+)
+from web.services.fascicoli_signature_options import (
     metadata_firma_cades as _metadata_firma_cades,
+)
+from web.services.fascicoli_signature_options import (
     metadata_firma_pades as _metadata_firma_pades,
+)
+from web.services.fascicoli_signature_options import (
     normalizza_data_ora_firma_visibile,
     nota_con_firma_visibile,
     resolve_pkcs11_runtime_config,
+)
+from web.services.fascicoli_signature_options import (
     salva_documento_firmato_compat as _salva_documento_firmato_compat,
 )
+from web.services.permessi_route import fascicolo_non_visibile, firma_negata
+
+from .fascicoli_attestazione_routes import register_fascicoli_attestazione_routes
 
 
 def register_fascicoli_signature_routes(
@@ -215,7 +225,7 @@ def register_fascicoli_signature_routes(
                 id_doc=id_doc,
                 nome_file=nome_firmato,
                 contenuto=encrypt_doc(contenuto_firmato),
-                hash_contenuto_sha256=hashlib.sha256(contenuto_firmato).hexdigest(),
+                hash_contenuto_sha256=impronta_contenuto(contenuto_firmato),
                 caricato_da=utente.username if utente else "",
                 note=nota_con_firma_visibile(
                     "Versione firmata per deposito",
@@ -410,7 +420,7 @@ def register_fascicoli_signature_routes(
                         id_doc=id_doc,
                         nome_file=nome_firmato,
                         contenuto=encrypt_doc(contenuto_firmato),
-                        hash_contenuto_sha256=hashlib.sha256(contenuto_firmato).hexdigest(),
+                        hash_contenuto_sha256=impronta_contenuto(contenuto_firmato),
                         caricato_da=utente.username if utente else "",
                         note=nota_con_firma_visibile(
                             "Versione firmata per deposito",
@@ -600,7 +610,7 @@ def register_fascicoli_signature_routes(
                     id_doc=id_doc,
                     nome_file=file.filename,
                     contenuto=encrypt_doc(payload_firmato),
-                    hash_contenuto_sha256=hashlib.sha256(payload_firmato).hexdigest(),
+                    hash_contenuto_sha256=impronta_contenuto(payload_firmato),
                     caricato_da=utente.username if utente else "",
                     note=note,
                 )

@@ -11,12 +11,13 @@ from typing import Any
 
 from flask import Flask, flash, g, jsonify, redirect, request, send_file, url_for
 
+from pct.document_crypto import impronta_contenuto
 from pct.editor_export import ConversioneEditorScaduta
-from web.services.security_redaction import redacted_json_response
+from web.blueprints.react_shell import render_react_shell_response
 from web.services.document_edit_policy import motivo_blocco_editor, pdf_studio_modificabile
 from web.services.document_word_fonts import SourceFontCoverageError
 from web.services.editor_document_indexing import indicizza_salvataggio_editor as _indicizza_salvataggio_editor
-from web.blueprints.react_shell import render_react_shell_response
+from web.services.security_redaction import redacted_json_response
 
 
 def _wants_json_response() -> bool:
@@ -203,7 +204,7 @@ def register_fascicoli_editor_routes(
                         caricato_da=getattr(utente, "username", "") or "conversione PDF/A",
                         note="Convertito in PDF/A-2B",
                         preserve_version_snapshot=True,
-                        hash_contenuto_sha256=hashlib.sha256(contenuto_convertito).hexdigest(),
+                        hash_contenuto_sha256=impronta_contenuto(contenuto_convertito),
                         revisione_attesa=(*revisione_rinomina_documento(documento), impronta),
                         salvataggio_mirato=True,
                     )
@@ -302,7 +303,7 @@ def register_fascicoli_editor_routes(
                 contenuto=encrypt_doc(contenuto_raw),
                 caricato_da=utente.username if utente else "editor",
                 note="Salvato dall'editor" + (" (auto)" if auto else ""),
-                hash_contenuto_sha256=hashlib.sha256(contenuto_raw).hexdigest(),
+                hash_contenuto_sha256=impronta_contenuto(contenuto_raw),
             )
             accoda_ocr(
                 percorso=str(gestore_fascicoli.percorso_documento(id_fasc, doc_salvato.id)),
@@ -352,7 +353,6 @@ def register_fascicoli_editor_routes(
                     download_name=documento.nome,
                 )
             from pct.editor_export import esporta_documento_editor
-
             from web.services.editor_word_source import editor_word_source
             pdf_bytes = esporta_documento_editor(html, formato="pdf", titolo=titolo,
                 fonte_word=editor_word_source(gestore_fascicoli, id_fasc, documento, decrypt_doc, html=html))
@@ -498,7 +498,7 @@ def register_fascicoli_editor_routes(
                     contenuto=encrypt_doc(contenuto_raw),
                     note=f"Copia con {count} interventi dell'editor PDF sicuro.",
                     caricato_da=utente.username if utente else "editor_pdf",
-                    hash_contenuto_sha256=hashlib.sha256(contenuto_raw).hexdigest(),
+                    hash_contenuto_sha256=impronta_contenuto(contenuto_raw),
                 )
             else:
                 doc_salvato = gestore_fascicoli.sostituisci_documento(
@@ -508,7 +508,7 @@ def register_fascicoli_editor_routes(
                     contenuto=encrypt_doc(contenuto_raw),
                     caricato_da=utente.username if utente else "editor_pdf",
                     note=f"Modificato con editor PDF sicuro: {count} interventi overlay.",
-                    hash_contenuto_sha256=hashlib.sha256(contenuto_raw).hexdigest(),
+                    hash_contenuto_sha256=impronta_contenuto(contenuto_raw),
                 )
             accoda_ocr(
                 percorso=str(gestore_fascicoli.percorso_documento(id_fasc, doc_salvato.id)),
@@ -587,7 +587,7 @@ def register_fascicoli_editor_routes(
                 contenuto=encrypt_doc(raw),
                 caricato_da=utente.username if utente else "editor",
                 note="Importato nell'anteprima editor",
-                hash_contenuto_sha256=hashlib.sha256(raw).hexdigest(),
+                hash_contenuto_sha256=impronta_contenuto(raw),
             )
             accoda_ocr(
                 percorso=str(gestore_fascicoli.percorso_documento(id_fasc, doc_salvato.id)),

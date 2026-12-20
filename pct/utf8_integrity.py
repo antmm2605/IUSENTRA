@@ -265,6 +265,30 @@ def _repair_file_text(path: Path, raw: bytes) -> tuple[str, dict[str, Any]]:
     }
 
 
+# Mai riscrivere un originale. Il 09/11/2026 la riparazione notturna (allora con repair=True) ha letto come
+# testo 18 documenti cifrati dei fascicoli (.eml/.xml/.txt, intestazione PCTENC), li ha decodificati con
+# errori e risalvati in UTF-8: dimensione ×1,5, non più decifrabili, impronta dell'inventario diversa. Gli
+# originali (documenti dei fascicoli, PEC ed email, allegati) sono prove: art. 20 CAD, art. 3 D.M. 44/2011.
+# La riparazione resta solo per i dati testuali dell'applicazione (JSON, CSV, testi di configurazione).
+SUFFISSI_ORIGINALI = frozenset({".eml", ".xml", ".p7m", ".msg"})
+CARTELLE_ORIGINALI = frozenset({"documenti", "allegati", "archivio", "ricevute", "backup"})
+
+
+def motivo_protezione(path: Path, raw: bytes, *, errore_di_decodifica: bool) -> str:
+    """Perché il file non si può riscrivere (stringa vuota se la riparazione è ammessa)."""
+    from pct.document_crypto import ENC_MAGIC
+
+    if raw.startswith(ENC_MAGIC):
+        return "protetto_cifrato"
+    if errore_di_decodifica or b"\x00" in raw:
+        return "protetto_non_testo"
+    if path.suffix.lower() in SUFFISSI_ORIGINALI:
+        return "protetto_originale"
+    if any(parte.lower() in CARTELLE_ORIGINALI for parte in path.parts[:-1]):
+        return "protetto_originale"
+    return ""
+
+
 def _is_within_roots(path: Path, roots: Sequence[Path]) -> bool:
     resolved = path.resolve()
     return any(resolved == root.resolve() or root.resolve() in resolved.parents for root in roots)
@@ -445,10 +469,14 @@ def scan_utf8_integrity(
                 artifact_count += 1
             if meta["replacement_chars_after"]:
                 unresolved += 1
-            if changed and repair:
+            protezione = motivo_protezione(path, raw, errore_di_decodifica=bool(meta["had_decode_error"])) if changed else ""
+            if changed and repair and not protezione:
                 path.write_text(repaired_text, encoding="utf-8")
                 repaired_count += 1
-            status = "riparato" if changed and repair else ("da_riparare" if changed else "ok")
+            if protezione:
+                status = protezione
+            else:
+                status = "riparato" if changed and repair else ("da_riparare" if changed else "ok")
             files.append(
                 Utf8FileResult(
                     path=str(path),
@@ -507,7 +535,7 @@ def scan_utf8_integrity(
 def run_utf8_integrity_service(
     config: dict[str, Any] | None = None,
     *,
-    repair: bool = True,
+    repair: bool = False,
     roots: Sequence[str | Path] | None = None,
     max_files: int | None = None,
     max_file_bytes: int | None = None,

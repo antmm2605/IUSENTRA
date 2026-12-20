@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+from pathlib import Path
 
 
 def _chars(*codes: int) -> str:
@@ -128,3 +129,47 @@ def test_giro_notturno_del_servizio_ha_tempo_massimo_e_ripresa(tmp_path, monkeyp
     report = run_utf8_integrity_service({}, repair=False, roots=[root], report_path=tmp_path / "r.json", notturno=True)
     assert report["completed"] is True and report["checked_files"] == 2
     assert (tmp_path / "utf8_integrity_ripresa.json").exists()
+
+
+def test_la_riparazione_non_riscrive_mai_gli_originali(tmp_path):
+    """Caso reale del 09/11/2026: documenti cifrati .eml/.xml/.txt dei fascicoli risalvati come testo."""
+    from pct.document_crypto import ENC_MAGIC
+    from pct.utf8_integrity import scan_utf8_integrity
+
+    root = tmp_path / "data"
+    documenti = root / "tenants" / "studio" / "fascicoli" / "documenti" / "F1"
+    documenti.mkdir(parents=True)
+    cifrato = documenti / "ricevuta.txt"
+    cifrato.write_bytes(ENC_MAGIC + bytes(range(256)) * 4 + "perchÃ©".encode("utf-8"))
+    eml = root / "tenants" / "studio" / "posta.eml"
+    eml.write_bytes("Oggetto: perchÃ© la notifica\n".encode("utf-8"))
+    testo_documento = documenti / "nota.txt"
+    testo_documento.write_bytes("Il perchÃ© della notifica\n".encode("utf-8"))
+    binario = root / "dati.txt"
+    binario.write_bytes(b"\xff\xfe\x00\x81testo")
+    config = root / "config.txt"
+    config.write_bytes("Il perchÃ© della notifica\n".encode("utf-8"))
+    prima = {p: p.read_bytes() for p in (cifrato, eml, testo_documento, binario)}
+
+    report = scan_utf8_integrity([root], repair=True, report_path=tmp_path / "r.json")
+
+    for percorso, contenuto in prima.items():
+        assert percorso.read_bytes() == contenuto, percorso
+    stati = {Path(f["path"]).name: f["status"] for f in report["files"]}
+    assert stati.get("ricevuta.txt", "ok") in {"ok", "protetto_cifrato", "protetto_non_testo"}
+    from pct.utf8_integrity import motivo_protezione
+    assert motivo_protezione(cifrato, prima[cifrato], errore_di_decodifica=False) == "protetto_cifrato"
+    assert stati["posta.eml"] == "protetto_originale"
+    assert stati["nota.txt"] == "protetto_originale"
+    assert stati.get("dati.txt", "ok") in {"ok", "protetto_non_testo"}
+    assert motivo_protezione(binario, prima[binario], errore_di_decodifica=False) == "protetto_non_testo"
+    # I testi dell'applicazione si riparano ancora.
+    assert config.read_text(encoding="utf-8") == "Il perché della notifica\n"
+
+
+def test_il_servizio_per_default_non_ripara():
+    import inspect
+
+    from pct.utf8_integrity import run_utf8_integrity_service
+
+    assert inspect.signature(run_utf8_integrity_service).parameters["repair"].default is False

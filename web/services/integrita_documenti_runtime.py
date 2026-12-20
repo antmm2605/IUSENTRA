@@ -39,6 +39,13 @@ def impronte_inventario(fascicoli: Any) -> dict[str, str]:
     return impronte
 
 
+def _inizia_il_giorno() -> bool:
+    """Vero se è cominciata la finestra diurna (08:00-20:00): di giorno solo PEC, il controllo si ferma."""
+    from pct.scheduler_notturno import finestra_diurna
+
+    return finestra_diurna.in_finestra()
+
+
 def controlla_studio_corrente(*, durata_massima_s: float | None = None) -> dict[str, Any]:
     """Controlla lo studio del contesto corrente (richiede il contesto dello studio già attaccato)."""
     from flask import current_app, g
@@ -53,7 +60,7 @@ def controlla_studio_corrente(*, durata_massima_s: float | None = None) -> dict[
     except Exception as exc:  # senza inventario restano i controlli su leggibilità e cifratura
         logger.warning("Integrità documenti: inventario dei fascicoli non disponibile (%s)", exc)
         impronte = {}
-    esito = controlla_studio(radice, impronte=impronte,
+    esito = controlla_studio(radice, impronte=impronte, fermati=_inizia_il_giorno,
                              durata_massima_s=DURATA_MASSIMA_S if durata_massima_s is None else durata_massima_s)
     return esito
 
@@ -63,6 +70,7 @@ def esegui_controllo_notturno(app: Any) -> dict[str, Any]:
     from web.services.fascicoli_presidi_runtime import _active_tenants, _attach_tenant_context
 
     studi: list[dict[str, Any]] = []
+    rinviati: list[str] = []
     attivi = _active_tenants(app)
     if attivi:
         from pct.tenant import GestioneTenant
@@ -70,6 +78,9 @@ def esegui_controllo_notturno(app: Any) -> dict[str, Any]:
         gestore = GestioneTenant(registry_path=app.config["TENANTS_REGISTRY"])
         for studio in attivi:
             slug = str(getattr(studio, "slug", "") or "").strip().lower()
+            if _inizia_il_giorno():
+                rinviati.append(slug)  # cominciata la finestra diurna: gli studi restanti alla prossima notte
+                continue
             try:
                 with app.app_context(), app.test_request_context(f"/__scheduler/integrita-documenti/{slug}"):
                     _attach_tenant_context(gestore, studio)
@@ -79,6 +90,8 @@ def esegui_controllo_notturno(app: Any) -> dict[str, Any]:
                 studi.append({"studio": slug, "errore": str(exc)})
                 continue
             studi.append({"studio": slug, **{k: v for k, v in esito.items() if k != "difetti"}})
+    elif not app.config.get("MULTI_TENANT") and _inizia_il_giorno():
+        rinviati.append("")
     elif not app.config.get("MULTI_TENANT"):
         with app.app_context(), app.test_request_context("/__scheduler/integrita-documenti"):
             esito = controlla_studio_corrente()
@@ -95,9 +108,12 @@ def esegui_controllo_notturno(app: Any) -> dict[str, Any]:
                            difetto.get("modificato_il"), difetto.get("causa"))
     return {
         "ok": not errori,
-        "status": "parziale" if nuovi or incompleti else "",
+        "status": "parziale" if nuovi or incompleti or rinviati else "",
         "message": (f"File controllati: {controllati}. Nuovi documenti difettosi: {nuovi}. Difetti aperti: {aperti}."
-                    + (" Controllo interrotto allo scadere del tempo: riprende al prossimo giro." if incompleti else "")),
+                    + (" Controllo interrotto (tempo massimo o inizio della giornata): riprende al prossimo giro."
+                       if incompleti else "")
+                    + (f" Studi rinviati alla prossima notte (finestra diurna): {len(rinviati)}." if rinviati else "")),
+        "rinviati": rinviati,
         "totals": {"controllati": controllati, "nuovi_difetti": nuovi, "difetti_aperti": aperti},
         "studi": [{k: v for k, v in s.items() if k != "nuovi_difetti"} for s in studi],
     }

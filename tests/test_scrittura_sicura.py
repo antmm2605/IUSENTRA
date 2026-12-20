@@ -14,15 +14,10 @@ def _provvisori(cartella):
     return [voce.name for voce in cartella.iterdir() if voce.name.endswith(".tmp")]
 
 
-def test_il_file_nuovo_e_leggibile_dagli_altri_utenti_dello_studio(tmp_path):
+def test_il_file_nuovo_e_leggibile_dagli_altri_utenti_dello_studio(tmp_path, monkeypatch):
     """mkstemp crea 0600: senza permessi coerenti l'app non legge ciò che scrive lo scheduler."""
-    precedente = os.umask(0o022)
-    try:
-        scrittura_sicura._MASCHERA = None
-        destinazione = scrivi_atomico(tmp_path / "atto.pdf", b"%PDF-1.7 contenuto")
-    finally:
-        os.umask(precedente)
-        scrittura_sicura._MASCHERA = None
+    monkeypatch.setattr(scrittura_sicura, "_MASCHERA", 0o022)
+    destinazione = scrivi_atomico(tmp_path / "atto.pdf", b"%PDF-1.7 contenuto")
     assert destinazione.read_bytes() == b"%PDF-1.7 contenuto"
     assert stat.S_IMODE(destinazione.stat().st_mode) == 0o644
     assert _provvisori(tmp_path) == []
@@ -190,3 +185,69 @@ def test_il_provvisorio_sostituito_con_un_collegamento_non_viene_letto(tmp_path)
     proprio = tmp_path / "proprio.pdf"
     proprio.write_bytes(b"%PDF")
     assert leggi_file_proprio(proprio) == b"%PDF"
+
+
+# ── Maschera dei permessi, file dell'amministratore in cartella sua, collegamenti come destinazione ─────
+
+
+def test_la_maschera_si_legge_una_volta_sola_e_non_si_cambia_durante_le_scritture(tmp_path, monkeypatch):
+    def umask_vietata(_valore):
+        raise AssertionError("os.umask cambiata durante una scrittura: corsa con gli altri thread")
+
+    monkeypatch.setattr(scrittura_sicura.os, "umask", umask_vietata)
+    scrivi_atomico(tmp_path / "a.pdf", b"%PDF")
+    assert (tmp_path / "a.pdf").read_bytes() == b"%PDF"
+
+
+@pytest.mark.parametrize("dichiarato, gruppo_atteso, modo_atteso", [
+    ("", None, 0o644),            # gruppo dell'app ignoto: leggibile da tutti
+    ("100:101", 101, 0o640),      # gruppo dell'app noto: leggibile dal gruppo
+    ("0:0", None, 0o644),         # app amministratore: nessun gruppo da assegnare
+])
+def test_il_file_nuovo_dell_amministratore_in_cartella_sua_non_e_mai_riservato(
+        tmp_path, monkeypatch, come_amministratore, dichiarato, gruppo_atteso, modo_atteso):
+    _finta_cartella_dello_studio(monkeypatch, uid=0)
+    monkeypatch.setattr(scrittura_sicura, "_MASCHERA", 0o077)  # processo con maschera restrittiva
+    monkeypatch.setenv("IUSENTRA_WEB_UID_GID", dichiarato)
+    gruppi: list[int] = []
+    monkeypatch.setattr(scrittura_sicura.os, "fchown", lambda _fd, uid, gid: gruppi.append((uid, gid)))
+    destinazione = scrivi_atomico(tmp_path / "pec.eml", b"contenuto")
+    assert stat.S_IMODE(os.lstat(destinazione).st_mode) == modo_atteso
+    assert gruppi == ([(-1, gruppo_atteso)] if gruppo_atteso is not None else [])
+
+
+def test_senza_amministratore_la_maschera_del_processo_vale_ancora(tmp_path, monkeypatch):
+    monkeypatch.setattr(scrittura_sicura, "_MASCHERA", 0o077)
+    destinazione = scrivi_atomico(tmp_path / "privato.json", b"{}")
+    assert stat.S_IMODE(os.lstat(destinazione).st_mode) == 0o600  # lo scrive e lo legge l'app stessa
+
+
+def test_una_destinazione_che_e_un_collegamento_simbolico_e_rifiutata(tmp_path):
+    bersaglio = tmp_path / "altrove" / "documento_altrui.pdf"
+    bersaglio.parent.mkdir()
+    bersaglio.write_bytes(b"originale altrui")
+    collegamento = tmp_path / "atto.pdf"
+    os.symlink(bersaglio, collegamento)
+    with pytest.raises(scrittura_sicura.DestinazioneNonAmmessa):
+        scrivi_atomico(collegamento, b"nuovo")
+    assert os.path.islink(collegamento) and os.readlink(collegamento) == str(bersaglio)
+    assert bersaglio.read_bytes() == b"originale altrui"
+    assert _provvisori(tmp_path) == []
+
+
+def test_un_collegamento_comparso_durante_la_scrittura_non_viene_sostituito(tmp_path, monkeypatch):
+    bersaglio = tmp_path / "altrui.pdf"
+    bersaglio.write_bytes(b"altrui")
+    destinazione = tmp_path / "atto.pdf"
+    vero_fsync = os.fsync
+
+    def fsync_e_scambio(descrittore):
+        vero_fsync(descrittore)
+        if not os.path.lexists(destinazione):
+            os.symlink(bersaglio, destinazione)  # l'utente dell'app mette un collegamento al posto del nome
+
+    monkeypatch.setattr(scrittura_sicura.os, "fsync", fsync_e_scambio)
+    with pytest.raises(scrittura_sicura.DestinazioneNonAmmessa):
+        scrivi_atomico(destinazione, b"nuovo")
+    assert os.path.islink(destinazione) and bersaglio.read_bytes() == b"altrui"
+    assert _provvisori(tmp_path) == []

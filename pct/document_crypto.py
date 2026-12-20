@@ -45,7 +45,14 @@ def gia_cifrato(data: bytes) -> bool:
 
 
 def encrypt_doc(data: bytes) -> bytes:
-    """Cifra i byte con AES-256-GCM; senza chiave mantiene il payload invariato."""
+    """Cifra i byte con AES-256-GCM; senza chiave mantiene il payload invariato.
+
+    Un contenuto che è già un cifrato valido con la chiave dello studio (per esempio un documento scaricato
+    dall'archivio e ricaricato) resta com'è. Coerenza delle impronte: ``hash_sha256`` del fascicolo è quella
+    dei byte conservati (quelli restituiti qui), che il controllo notturno di integrità confronta con il file
+    sul disco; l'impronta del **contenuto** (``hash_contenuto_sha256``) è quella dei byte in chiaro e va
+    calcolata con :func:`impronta_contenuto`, non sui byte ricevuti, che in questo caso sono ancora cifrati.
+    """
     key = doc_key()
     if not key:
         return data
@@ -73,3 +80,14 @@ def decrypt_doc(data: bytes) -> bytes:
         raise ValueError("Documento cifrato non valido.")
     nonce, ciphertext = payload[:12], payload[12:]
     return AESGCM(key).decrypt(nonce, ciphertext, None)
+
+
+def impronta_contenuto(data: bytes) -> str:
+    """SHA-256 del contenuto in chiaro: se ``data`` è già un cifrato valido dello studio, del contenuto decifrato.
+
+    È l'impronta da registrare come ``hash_contenuto_sha256``: per un documento ricaricato già cifrato, la
+    SHA-256 dei byte ricevuti coinciderebbe con quella dei byte conservati e non con quella del contenuto.
+    """
+    if gia_cifrato(data):
+        return hashlib.sha256(decrypt_doc(data)).hexdigest()
+    return hashlib.sha256(data).hexdigest()

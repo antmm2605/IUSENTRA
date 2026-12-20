@@ -319,3 +319,192 @@ def _umask() -> int:
     corrente = os.umask(0)
     os.umask(corrente)
     return corrente
+
+
+# ── Revisione 20/12/2026: leggibilità dai permessi, esiti memorizzati, tempo, file grandi ────────────
+
+
+def _stato(uid, gid, modo):
+    from types import SimpleNamespace
+
+    return SimpleNamespace(st_uid=uid, st_gid=gid, st_mode=0o100000 | modo)
+
+
+@pytest.mark.parametrize("stato, leggibile", [
+    (_stato(0, 0, 0o600), False),       # file di root riservato: lo scheduler lo apre, l'app no
+    (_stato(0, 0, 0o640), False),       # gruppo di root, non dell'app
+    (_stato(0, 101, 0o640), True),      # gruppo dell'app con lettura per il gruppo
+    (_stato(0, 0, 0o644), True),        # lettura per tutti
+    (_stato(100, 101, 0o600), True),    # dell'app
+    (_stato(100, 101, 0o044), False),   # dell'app ma senza lettura per il proprietario (vale solo quella)
+])
+def test_la_leggibilita_per_l_app_si_decide_dai_permessi_non_dall_apertura(stato, leggibile):
+    from pct.integrita_documenti import leggibile_dall_app
+
+    assert leggibile_dall_app(stato, (100, 101)) is leggibile
+    assert leggibile_dall_app(stato, (0, 0)) is True  # app amministratore: legge tutto
+
+
+def test_il_file_riservato_e_segnalato_anche_se_il_controllo_gira_come_amministratore(tmp_path, chiave):
+    from pct.integrita_documenti import controlla_studio
+
+    radice, documenti = _studio(tmp_path)
+    (documenti / "riservato.eml").write_bytes(b"From: x")
+    (documenti / "riservato.eml").chmod(0o600)
+    (documenti / "pubblico.eml").write_bytes(b"From: y")
+    (documenti / "pubblico.eml").chmod(0o644)
+    altro = os.getuid() + 4242  # l'app è un altro utente: chi controlla qui riesce ad aprire tutto
+    esito = controlla_studio(radice, salva=False, utente_app=(altro, os.getgid() + 4242))
+    assert [(Path(d["percorso"]).name, d["codice"]) for d in esito["difetti"]] == [("riservato.eml", "non_leggibile")]
+    assert "permessi 600" in esito["difetti"][0]["dettaglio"]
+
+
+def test_l_utente_dell_app_viene_dalla_configurazione_o_dalla_cartella_dello_studio(tmp_path, monkeypatch):
+    from pct.integrita_documenti import utente_dell_app
+
+    monkeypatch.delenv("IUSENTRA_WEB_UID_GID", raising=False)
+    assert utente_dell_app(tmp_path) == (os.stat(tmp_path).st_uid, os.stat(tmp_path).st_gid)
+    monkeypatch.setenv("IUSENTRA_WEB_UID_GID", "100:101")
+    assert utente_dell_app(tmp_path) == (100, 101)
+
+
+def test_l_esito_del_recupero_si_memorizza_per_impronta_e_non_si_ricalcola(tmp_path, chiave, monkeypatch):
+    from pct import recupero_ricodifica
+    from pct.document_crypto import encrypt_doc
+    from pct.integrita_documenti import controlla_studio, leggi_registro
+
+    radice, documenti = _studio(tmp_path)
+    danneggiato = _riscrivi_come_testo(encrypt_doc((EML * 40).encode("utf-8")))
+    (documenti / "pec.eml").write_bytes(danneggiato)
+    primo = controlla_studio(radice)
+    voce = primo["difetti"][0]
+    assert (voce["codice"], voce["recuperabile"]) == ("cifrato_ricodificato", True)
+    assert voce["impronta"] == hashlib.sha256(danneggiato).hexdigest()
+    assert voce["versione_recupero"] == recupero_ricodifica.VERSIONE_RECUPERO
+
+    def vietato(_dati):
+        raise AssertionError("recupero ricalcolato per un difetto già noto")
+
+    monkeypatch.setattr(recupero_ricodifica, "recupera_cifrato_ricodificato", vietato)
+    secondo = controlla_studio(radice, completo=True)
+    assert [(d["codice"], d["recuperabile"]) for d in secondo["difetti"]] == [("cifrato_ricodificato", True)]
+    # Un esito memorizzato con un metodo precedente si ricalcola.
+    registro = leggi_registro(radice)
+    registro["difetti"]["fascicoli/documenti/F1/pec.eml"]["versione_recupero"] = 1
+    (radice / "intelligence" / "integrita_documenti.json").write_text(json.dumps(registro), encoding="utf-8")
+    chiamate: list[int] = []
+    monkeypatch.setattr(recupero_ricodifica, "recupera_cifrato_ricodificato", lambda dati: chiamate.append(1) or object())
+    controlla_studio(radice, salva=False)
+    assert chiamate == [1]
+
+
+def test_il_tempo_massimo_vale_anche_per_i_difetti_gia_noti(tmp_path, chiave):
+    from pct.integrita_documenti import controlla_studio
+
+    radice, documenti = _studio(tmp_path)
+    for indice in range(4):
+        (documenti / f"v{indice}.pdf").write_bytes(b"")
+    controlla_studio(radice)
+    (documenti / "nuovo.pdf").write_bytes(b"")
+    tempo = iter(range(100))
+    esito = controlla_studio(radice, durata_massima_s=2, orologio=lambda: next(tempo), completo=True)
+    # Scade mentre riguarda i difetti noti: nessun file nuovo letto, il giro resta da completare.
+    assert not esito["completo"] and esito["controllati"] == 0
+
+
+def test_all_inizio_della_finestra_diurna_il_controllo_si_ferma(tmp_path, chiave):
+    from pct.integrita_documenti import controlla_studio
+
+    radice, documenti = _studio(tmp_path)
+    (documenti / "a.pdf").write_bytes(b"")
+    esito = controlla_studio(radice, fermati=lambda: True, salva=False)
+    assert not esito["completo"] and esito["controllati"] == 0 and esito["difetti"] == []
+
+
+def test_il_cifrato_grande_si_verifica_a_flusso_senza_tenerlo_in_memoria(tmp_path, chiave, monkeypatch):
+    from pct import integrita_documenti
+    from pct.document_crypto import ENC_MAGIC, encrypt_doc
+
+    monkeypatch.setattr(integrita_documenti, "SOGLIA_IN_MEMORIA", 256)
+    monkeypatch.setattr(integrita_documenti, "_BLOCCO", 100)  # blocchi piccoli: sigillo a cavallo dei blocchi
+
+    def vietato(*_args, **_kwargs):
+        raise AssertionError("file grande tenuto intero in memoria")
+
+    monkeypatch.setattr(integrita_documenti, "diagnosi_cifrato", vietato)
+    chiaro = (EML * 20).encode("utf-8")
+    integro = tmp_path / "integro.eml"
+    integro.write_bytes(encrypt_doc(chiaro))
+    assert integrita_documenti.diagnosi_file(integro, impronta_attesa=hashlib.sha256(integro.read_bytes()).hexdigest()) is None
+    danneggiato = tmp_path / "danneggiato.eml"
+    danneggiato.write_bytes(_riscrivi_come_testo(encrypt_doc(chiaro)))
+    difetto = integrita_documenti.diagnosi_file(danneggiato)
+    assert (difetto.codice, difetto.recuperabile) == ("cifrato_ricodificato", False) and "recupero" in difetto.dettaglio
+    doppio = tmp_path / "doppio.pdf"
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+
+    from pct.document_crypto import doc_key
+    interno = encrypt_doc(chiaro)
+    doppio.write_bytes(ENC_MAGIC + b"n" * 12 + AESGCM(doc_key()).encrypt(b"n" * 12, interno, None))
+    assert integrita_documenti.diagnosi_file(doppio).codice == "doppia_cifratura"
+    alterato = bytearray(encrypt_doc(bytes(range(256)) * 4))
+    alterato[-1] ^= 1
+    (tmp_path / "alterato.pdf").write_bytes(bytes(alterato))
+    assert integrita_documenti.diagnosi_file(tmp_path / "alterato.pdf").codice == "cifrato_non_decifrabile"
+
+
+def test_un_cifrato_di_3_mb_riscritto_come_testo_si_recupera_in_pochi_secondi(chiave):
+    import time
+
+    from pct.document_crypto import encrypt_doc
+    from pct.recupero_ricodifica import recupera_cifrato_ricodificato
+
+    dimensione = 3 * 1024 * 1024
+    chiaro = (EML * (dimensione // len(EML) + 1))[:dimensione].encode("utf-8")
+    cifrato = encrypt_doc(chiaro)
+    danneggiato = _riscrivi_come_testo(cifrato)
+    inizio = time.monotonic()
+    recupero = recupera_cifrato_ricodificato(danneggiato)
+    assert recupero is not None and recupero.cifrato_originale == cifrato
+    assert time.monotonic() - inizio < 30  # 3 s circa sul PC; prima era rifiutato (oltre 2^16 combinazioni)
+
+
+def test_il_controllo_notturno_si_ferma_fra_uno_studio_e_l_altro_quando_inizia_il_giorno(monkeypatch):
+    from types import SimpleNamespace
+
+    from flask import Flask
+
+    import pct.tenant
+    from web.services import fascicoli_presidi_runtime, integrita_documenti_runtime
+
+    app = Flask(__name__)
+    app.config["TENANTS_REGISTRY"] = "registro.json"
+    monkeypatch.setattr(fascicoli_presidi_runtime, "_active_tenants",
+                        lambda _app: [SimpleNamespace(slug="primo"), SimpleNamespace(slug="secondo")])
+    monkeypatch.setattr(fascicoli_presidi_runtime, "_attach_tenant_context", lambda *_a: None)
+    monkeypatch.setattr(pct.tenant, "GestioneTenant", lambda **_k: object())
+    giorno = iter([False, True])
+    monkeypatch.setattr(integrita_documenti_runtime, "_inizia_il_giorno", lambda: next(giorno))
+    controllati: list[str] = []
+    monkeypatch.setattr(integrita_documenti_runtime, "controlla_studio_corrente",
+                        lambda: controllati.append("x") or {"controllati": 3, "completo": True, "difetti": []})
+    esito = integrita_documenti_runtime.esegui_controllo_notturno(app)
+    assert controllati == ["x"] and esito["rinviati"] == ["secondo"]
+    assert esito["status"] == "parziale" and "rinviati" in esito["message"]
+
+
+def test_il_documento_ricaricato_gia_cifrato_ha_impronte_coerenti(tmp_path, chiave):
+    from pct.document_crypto import decrypt_doc, encrypt_doc, impronta_contenuto
+    from pct.integrita_documenti import diagnosi_file
+
+    chiaro = b"%PDF-1.7 atto"
+    gia_cifrato = encrypt_doc(chiaro)
+    conservato = encrypt_doc(gia_cifrato)  # ricaricato: resta com'è, nessuna doppia cifratura
+    assert conservato == gia_cifrato and decrypt_doc(conservato) == chiaro
+    # hash_sha256 (byte conservati) è quella che il controllo notturno confronta con il disco.
+    file = tmp_path / "atto.pdf"
+    file.write_bytes(conservato)
+    assert diagnosi_file(file, impronta_attesa=hashlib.sha256(conservato).hexdigest()) is None
+    # hash_contenuto_sha256 è quella del contenuto in chiaro, non dei byte ricevuti (ancora cifrati).
+    assert impronta_contenuto(gia_cifrato) == hashlib.sha256(chiaro).hexdigest()
+    assert impronta_contenuto(chiaro) == hashlib.sha256(chiaro).hexdigest()

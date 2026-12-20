@@ -9,7 +9,11 @@ Regole (art. 20 CAD, art. 3 D.M. 44/2011: integrità dei documenti informatici):
 3. **Leggibile dall'app**: il file provvisorio nasce riservato (0600); prima di prendere il nome definitivo
    riceve i permessi del file che sostituisce (o quelli ordinari dello studio) e, se scrive un processo
    amministratore (scheduler e OCR sul server girano come root), il proprietario della cartella: l'app, che
-   gira con un altro utente, deve poterlo leggere e sostituire.
+   gira con un altro utente, deve poterlo leggere e sostituire. Se la cartella è dell'amministratore il file
+   resta suo, ma mai riservato: almeno 0640 con il gruppo dell'app (``IUSENTRA_WEB_UID_GID``), altrimenti
+   0644, qualunque sia la maschera dei permessi del processo.
+5. **Nessun collegamento come destinazione**: se il nome definitivo è un collegamento simbolico la scrittura
+   è rifiutata; il collegamento non si sostituisce e il suo bersaglio non si tocca.
 4. **Proprietà solo su ciò che si è appena creato**: il proprietario si cambia soltanto sul descrittore del
    file o della cartella che questo processo ha creato in quel momento. Mai per nome, mai in modo ricorsivo,
    mai su file esistenti: in una cartella scrivibile dall'app un cambio per nome fatto da un amministratore
@@ -23,21 +27,45 @@ import logging
 import os
 import stat
 import tempfile
+import threading
 from pathlib import Path
 
 logger = logging.getLogger(__name__)
 
 MODO_FILE = 0o644
-_MASCHERA = None
+_BLOCCO_MASCHERA = threading.Lock()
+
+
+def _leggi_maschera() -> int:
+    # os.umask si legge solo cambiandola: si fa una volta, all'import, sotto blocco, e la si rimette subito.
+    with _BLOCCO_MASCHERA:
+        corrente = os.umask(0o022)
+        os.umask(corrente)
+    return corrente
+
+
+_MASCHERA = _leggi_maschera()
 
 
 def _maschera() -> int:
-    global _MASCHERA
-    if _MASCHERA is None:
-        corrente = os.umask(0o022)
-        os.umask(corrente)
-        _MASCHERA = corrente
     return _MASCHERA
+
+
+def utente_app_dichiarato() -> tuple[int, int] | None:
+    """``(uid, gid)`` dell'app dalla configurazione del server (``IUSENTRA_WEB_UID_GID``), se c'è."""
+    valore = str(os.getenv("IUSENTRA_WEB_UID_GID") or "").strip()
+    if not valore:
+        return None
+    uid, _, gid = valore.partition(":")
+    try:
+        return int(uid), int(gid or uid)
+    except ValueError:
+        logger.warning("IUSENTRA_WEB_UID_GID non valido: %r", valore)
+        return None
+
+
+class DestinazioneNonAmmessa(PermissionError):
+    """Il nome definitivo è un collegamento simbolico (o non è un file): la scrittura è rifiutata."""
 
 
 def _amministratore() -> bool:
@@ -100,9 +128,11 @@ def scrivi_atomico(percorso: str | os.PathLike[str], contenuto: bytes, *, modo: 
     destinazione = Path(percorso)
     cartella = destinazione.parent
     try:
-        precedente = os.stat(destinazione)
+        precedente = os.lstat(destinazione)  # mai seguire un collegamento: i permessi sarebbero del bersaglio
     except OSError:
         precedente = None
+    if precedente is not None and not stat.S_ISREG(precedente.st_mode):
+        raise DestinazioneNonAmmessa(f"La destinazione non è un file ordinario (collegamento o cartella): {destinazione}")
     if modo is None:
         modo = (precedente.st_mode & 0o777) if precedente is not None else (MODO_FILE & ~_maschera())
     descrittore, provvisorio = tempfile.mkstemp(prefix=f".{destinazione.name[:80]}.", suffix=".tmp", dir=cartella)
@@ -111,12 +141,30 @@ def scrivi_atomico(percorso: str | os.PathLike[str], contenuto: bytes, *, modo: 
             flusso.write(contenuto)
             flusso.flush()
             os.fsync(flusso.fileno())
-            if hasattr(os, "fchmod"):
-                os.fchmod(flusso.fileno(), modo)
+            gruppo = -1
             if _amministratore():
                 riferimento = os.stat(cartella)  # il proprietario è quello della cartella dello studio
                 if riferimento.st_uid != 0:
                     os.fchown(flusso.fileno(), riferimento.st_uid, riferimento.st_gid)
+                    modo |= 0o400
+                else:
+                    # Cartella dell'amministratore: il file resta suo, ma l'app deve poterlo leggere.
+                    app = utente_app_dichiarato()
+                    if app is not None and app[0] != 0:
+                        gruppo = app[1]
+                        modo |= 0o640
+                    else:
+                        modo |= 0o644
+            if gruppo >= 0:
+                os.fchown(flusso.fileno(), -1, gruppo)
+            if hasattr(os, "fchmod"):
+                os.fchmod(flusso.fileno(), modo)
+        try:
+            attuale = os.lstat(destinazione)
+        except OSError:
+            attuale = None
+        if attuale is not None and not stat.S_ISREG(attuale.st_mode):
+            raise DestinazioneNonAmmessa(f"La destinazione è diventata un collegamento: {destinazione}")
         os.replace(provvisorio, destinazione)
     except BaseException:
         try:
@@ -150,4 +198,7 @@ def leggi_file_proprio(percorso: str | os.PathLike[str]) -> bytes:
         return flusso.read()
 
 
-__all__ = ["copia_atomica", "crea_cartella", "leggi_file_proprio", "scrivi_atomico"]
+__all__ = [
+    "DestinazioneNonAmmessa", "copia_atomica", "crea_cartella", "leggi_file_proprio", "scrivi_atomico",
+    "utente_app_dichiarato",
+]

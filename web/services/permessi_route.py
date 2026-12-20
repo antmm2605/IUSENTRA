@@ -187,3 +187,55 @@ def credenziali_caselle_negate():
         "errore": MESSAGGIO_CREDENZIALI_CASELLE,
         "permesso": PERMESSI_CREDENZIALI_CASELLE[0],
     }), 403
+
+
+# Chi deposita o invia notifiche può provare la casella solo con i parametri salvati:
+# cambiare server, porta, utente o sicurezza farebbe usare la password dello studio
+# verso un server scelto nella richiesta. Le sostituzioni spettano a chi configura.
+PERMESSI_CONFIGURA_CASELLE = ("admin.configura", "telematico.configura")
+
+MESSAGGIO_PARAMETRI_CASELLE = (
+    "Per provare la casella con server, porta, utente o sicurezza diversi da quelli salvati "
+    "serve il permesso di configurare lo studio o i canali telematici. Puoi ripetere la "
+    "prova con i parametri salvati."
+)
+
+_VERO = {"1", "true", "on", "si", "sì", "yes"}
+
+
+def _confrontabile(valore: Any, salvato: Any) -> str:
+    if isinstance(salvato, bool):
+        return "true" if (valore if isinstance(valore, bool) else str(valore).strip().lower() in _VERO) else "false"
+    if isinstance(salvato, int):
+        try:
+            return str(int(str(valore).strip()))
+        except (TypeError, ValueError):
+            return str(valore).strip().lower()
+    return str(valore if valore is not None else "").strip().lower()
+
+
+def parametri_connessione_cambiati(richiesta: dict | None, salvati: dict[str, Any]) -> list[str]:
+    """Parametri di connessione della richiesta diversi da quelli salvati (i campi vuoti non contano)."""
+    cambiati = []
+    for chiave, salvato in salvati.items():
+        valore = (richiesta or {}).get(chiave)
+        if valore is None or (isinstance(valore, str) and not valore.strip()):
+            continue
+        if _confrontabile(valore, salvato) != _confrontabile(salvato, salvato):
+            cambiati.append(chiave)
+    return cambiati
+
+
+def parametri_connessione_negati(richiesta: dict | None, salvati: dict[str, Any]):
+    """403 JSON se la richiesta sostituisce parametri salvati senza permesso di configurazione, altrimenti ``None``."""
+    if not parametri_connessione_cambiati(richiesta, salvati):
+        return None
+    if any(utente_ha_permesso(permesso) for permesso in PERMESSI_CONFIGURA_CASELLE):
+        return None
+    return jsonify({
+        "ok": False,
+        "message": MESSAGGIO_PARAMETRI_CASELLE,
+        "messaggio": MESSAGGIO_PARAMETRI_CASELLE,
+        "errore": MESSAGGIO_PARAMETRI_CASELLE,
+        "permesso": PERMESSI_CONFIGURA_CASELLE[0],
+    }), 403

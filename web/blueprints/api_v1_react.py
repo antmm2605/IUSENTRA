@@ -13107,6 +13107,8 @@ def impostazioni_page_test(test_id: str):
     if error_response is not None:
         return error_response
     result = run_react_impostazioni_test(test_id, payload or {})
+    if result.pop("negato", False):
+        return jsonify(result), 403
     status_code = 200 if result.get("ok") or result.get("local_signer_required") else 400
     return _jsonify_redacted(result), status_code
 

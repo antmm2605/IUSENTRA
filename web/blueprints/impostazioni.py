@@ -54,6 +54,13 @@ def _richiedi_credenziali_caselle(f):
     return w
 
 
+def _parametri_salvati_negati(data, salvati):
+    """Chi non configura lo studio prova la casella solo con i parametri salvati."""
+    from web.services.permessi_route import parametri_connessione_negati
+
+    return parametri_connessione_negati(data, salvati)
+
+
 def _cfg_path(key: str, default: str = "", *aliases: str) -> str:
     paths = getattr(g, "data_paths", {}) or {}
     for candidate in (key, *aliases):
@@ -562,6 +569,9 @@ def test_pec_smtp():
     data = request.get_json(force=True) or {}
     gs = _get_gestore()
     cfg_pec = gs.config.pec
+    negato = _parametri_salvati_negati(data, {"indirizzo": cfg_pec.indirizzo, "username": getattr(cfg_pec, "username", ""), "smtp_host": cfg_pec.smtp_host, "smtp_port": cfg_pec.smtp_port, "use_ssl": cfg_pec.use_ssl})
+    if negato is not None:
+        return negato
     pec = ConfigPEC(
         indirizzo=data.get("indirizzo") or cfg_pec.indirizzo,
         username=data.get("username") or getattr(cfg_pec, "username", ""),
@@ -621,6 +631,9 @@ def test_pec_imap():
     data = request.get_json(force=True) or {}
     gs = _get_gestore()
     cfg_pec = gs.config.pec
+    negato = _parametri_salvati_negati(data, {"indirizzo": cfg_pec.indirizzo, "username": getattr(cfg_pec, "username", ""), "imap_host": cfg_pec.imap_host, "imap_port": cfg_pec.imap_port, "use_ssl": cfg_pec.use_ssl})
+    if negato is not None:
+        return negato
     pec = ConfigPEC(
         indirizzo=data.get("indirizzo") or cfg_pec.indirizzo,
         username=data.get("username") or getattr(cfg_pec, "username", ""),
@@ -663,6 +676,9 @@ def test_smtp():
     data = request.get_json(force=True) or {}
     gs = _get_gestore()
     cfg_smtp = gs.config.smtp
+    negato = _parametri_salvati_negati(data, {"host": cfg_smtp.host, "port": cfg_smtp.port, "username": cfg_smtp.username, "use_tls": cfg_smtp.use_tls})
+    if negato is not None:
+        return negato
     smtp = ConfigSMTP(
         host=data.get("host") or cfg_smtp.host,
         port=int(data.get("port") or cfg_smtp.port),
@@ -686,6 +702,9 @@ def test_smtp_imap():
     data = request.get_json(force=True) or {}
     gs = _get_gestore()
     cfg_smtp = gs.config.smtp
+    negato = _parametri_salvati_negati(data, {"imap_host": getattr(cfg_smtp, "imap_host", ""), "imap_port": getattr(cfg_smtp, "imap_port", 993), "imap_use_ssl": getattr(cfg_smtp, "imap_use_ssl", True), "username": cfg_smtp.username})
+    if negato is not None:
+        return negato
     smtp = ConfigSMTP(
         host=cfg_smtp.host,
         port=cfg_smtp.port,
@@ -709,6 +728,9 @@ def test_whatsapp():
     data = request.get_json(force=True) or {}
     gs = _get_gestore()
     cfg_wa = gs.config.whatsapp
+    negato = _parametri_salvati_negati(data, {"twilio_sid": cfg_wa.twilio_sid, "twilio_numero": cfg_wa.twilio_numero})
+    if negato is not None:
+        return negato
     wa = ConfigWhatsApp(
         twilio_sid=data.get("twilio_sid") or cfg_wa.twilio_sid,
         twilio_token=data.get("twilio_token") or cfg_wa.twilio_token,

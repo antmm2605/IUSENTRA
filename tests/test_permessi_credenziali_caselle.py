@@ -115,3 +115,51 @@ def test_profili_predefiniti_deposito_e_scritture_riservate():
     # Il praticante e il contabile non ricevono le credenziali delle caselle.
     assert not praticante & set(PERMESSI_CREDENZIALI_CASELLE)
     assert not set(PERMESSI[RuoloUtente.CONTABILE]) & set(PERMESSI_CREDENZIALI_CASELLE)
+
+
+def _verifiche_imap_finte(monkeypatch) -> list[str]:
+    import pct.config_studio as config_studio
+
+    server = []
+    monkeypatch.setattr(config_studio, "test_pec_imap", lambda pec: server.append(pec.imap_host) or {"ok": True, "messaggio": "IMAP raggiungibile."})
+    return server
+
+
+ROTTE_IMAP = ("/impostazioni/test/pec-imap", "/api/v1/ui/impostazioni/test/pec-imap")
+
+
+def test_deposito_con_server_diverso_non_usa_la_password(studio, monkeypatch):
+    server = _verifiche_imap_finte(monkeypatch)
+    client = studio.test_client()
+    _login(client, "avvocato", "Avvocato123!")
+    for rotta in ROTTE_IMAP:
+        for richiesta in ({"imap_host": "imap.altrove.example"}, {"imap_port": 1993}, {"username": "altro"}, {"use_ssl": False}):
+            risposta = client.post(rotta, json=richiesta, headers=JSON)
+            assert risposta.status_code == 403, (rotta, richiesta)
+            assert "diversi da quelli salvati" in risposta.get_json()["message"]
+    # Anche la verifica SMTP ordinaria del modulo classico rifiuta un server diverso.
+    smtp = client.post("/impostazioni/test/smtp", json={"host": "smtp.altrove.example"}, headers=JSON)
+    assert smtp.status_code == 403
+    assert server == []
+
+
+def test_deposito_con_parametri_salvati_puo_provare(studio, monkeypatch):
+    server = _verifiche_imap_finte(monkeypatch)
+    salvato = GestioneConfigStudio(config_path=studio.config["STUDIO_CONFIG"]).config.pec
+    client = studio.test_client()
+    _login(client, "avvocato", "Avvocato123!")
+    for rotta in ROTTE_IMAP:
+        assert client.post(rotta, json={}, headers=JSON).status_code == 200
+        stessi = {"imap_host": salvato.imap_host, "imap_port": str(salvato.imap_port), "use_ssl": salvato.use_ssl}
+        assert client.post(rotta, json=stessi, headers=JSON).status_code == 200
+    assert server == [salvato.imap_host] * 4
+
+
+def test_chi_configura_puo_provare_un_server_diverso(studio, monkeypatch):
+    server = _verifiche_imap_finte(monkeypatch)
+    client = studio.test_client()
+    _login(client, "admin2", "Admin12345!")
+    for rotta in ROTTE_IMAP:
+        risposta = client.post(rotta, json={"imap_host": "imap.nuovo.example"}, headers=JSON)
+        assert risposta.status_code == 200
+    assert server == ["imap.nuovo.example"] * 2

@@ -1119,11 +1119,33 @@ def apply_react_impostazioni_fatturazione_to_proformas(
     )
 
 
+def _parametri_casella_negati(test_id: str, data: dict[str, Any], cfg: Any) -> dict[str, Any] | None:
+    """Chi deposita o notifica prova la casella solo con server, porta, utente e sicurezza salvati."""
+    from web.services.permessi_route import (
+        MESSAGGIO_PARAMETRI_CASELLE,
+        PERMESSI_CONFIGURA_CASELLE,
+        parametri_connessione_cambiati,
+    )
+
+    salvati = {
+        "pec-smtp": {"indirizzo": cfg.pec.indirizzo, "username": getattr(cfg.pec, "username", ""), "smtp_host": cfg.pec.smtp_host, "smtp_port": cfg.pec.smtp_port, "use_ssl": cfg.pec.use_ssl},
+        "pec-imap": {"indirizzo": cfg.pec.indirizzo, "username": getattr(cfg.pec, "username", ""), "imap_host": cfg.pec.imap_host, "imap_port": cfg.pec.imap_port, "use_ssl": cfg.pec.use_ssl},
+        "smtp": {"host": cfg.smtp.host, "port": cfg.smtp.port, "username": cfg.smtp.username, "use_tls": cfg.smtp.use_tls},
+        "smtp-imap": {"imap_host": cfg.smtp.imap_host, "imap_port": cfg.smtp.imap_port, "imap_use_ssl": cfg.smtp.imap_use_ssl, "username": cfg.smtp.username},
+        "whatsapp": {"twilio_sid": cfg.whatsapp.twilio_sid, "twilio_numero": cfg.whatsapp.twilio_numero},
+    }.get(test_id)
+    if not salvati or not parametri_connessione_cambiati(data, salvati):
+        return None
+    if any(_can(permesso) for permesso in PERMESSI_CONFIGURA_CASELLE):
+        return None
+    return {"ok": False, "negato": True, "message": MESSAGGIO_PARAMETRI_CASELLE}
+
+
 def run_react_impostazioni_test(test_id: str, payload: dict[str, Any]) -> dict[str, Any]:
     from web.services.permessi_route import MESSAGGIO_CREDENZIALI_CASELLE, PERMESSI_CREDENZIALI_CASELLE
 
     if not any(_can(permesso) for permesso in PERMESSI_CREDENZIALI_CASELLE):
-        return {"ok": False, "message": MESSAGGIO_CREDENZIALI_CASELLE}
+        return {"ok": False, "negato": True, "message": MESSAGGIO_CREDENZIALI_CASELLE}
 
     from pct.config_studio import (
         ConfigPEC,
@@ -1138,6 +1160,9 @@ def run_react_impostazioni_test(test_id: str, payload: dict[str, Any]) -> dict[s
     cfg = _gestore_config().config
     data = payload or {}
     test_id = _text(test_id).lower()
+    negato = _parametri_casella_negati(test_id, data, cfg)
+    if negato is not None:
+        return negato
     if test_id == "pec-smtp":
         return {
             "ok": False,

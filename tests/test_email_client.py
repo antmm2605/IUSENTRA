@@ -195,7 +195,7 @@ def test_impostazioni_payload_smtp_locale_usa_password_pec_salvata_del_tenant(tm
             "use_tls": True,
         },
     ):
-        g.utente_corrente = SimpleNamespace(id="u1", ha_permesso=lambda permesso: permesso == "telematico.deposita")
+        g.utente_corrente = SimpleNamespace(id="u1", ha_permesso=lambda permesso: permesso == "messaggi.credenziali_caselle")
         g.data_paths = {"STUDIO_CONFIG": str(tenant_config)}
         response = impostazioni_routes.pec_local_smtp_payload()
 

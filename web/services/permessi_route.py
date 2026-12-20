@@ -155,20 +155,21 @@ def descrizione_fascicolo(fascicolo: Any) -> str:
 
 
 # Le credenziali della casella PEC e della posta ordinaria (password in chiaro, token
-# WhatsApp) servono solo a chi deposita, a chi invia notifiche e comunicazioni dalla
-# casella dello studio e a chi configura lo studio o i canali. Gli altri profili non
-# le ricevono né possono farle usare dal server verso un server di posta scelto da loro.
+# WhatsApp) le riceve solo chi ha il permesso dedicato «Usa la password della PEC e della
+# posta dello studio» (decisione dell'avvocato del 20/12/2026): è nei profili Avvocato,
+# Collaboratore e Segreteria e si può revocare al singolo utente dalla gestione utenti.
+# Chi configura lo studio o i canali le riceve sempre. Gli altri non le ricevono né possono
+# farle usare dal server verso un server di posta scelto da loro.
 PERMESSI_CREDENZIALI_CASELLE = (
-    "telematico.deposita",
-    "messaggi.scrivi",
+    "messaggi.credenziali_caselle",
     "admin.configura",
     "telematico.configura",
 )
 
 MESSAGGIO_CREDENZIALI_CASELLE = (
     "Le credenziali della casella PEC e della posta dello studio sono riservate a chi "
-    "deposita, invia notifiche o configura lo studio. Chiedi all'amministratore dello "
-    "studio di abilitare il tuo profilo."
+    "ha il permesso «Usa la password della PEC e della posta dello studio» o configura "
+    "lo studio. Chiedi all'amministratore dello studio di abilitarlo per il tuo utente."
 )
 
 
@@ -200,12 +201,24 @@ MESSAGGIO_PARAMETRI_CASELLE = (
     "prova con i parametri salvati."
 )
 
-_VERO = {"1", "true", "on", "si", "sì", "yes"}
+# Stessi valori di ``react_impostazioni_bridge._bool``: un valore che le due letture capiscono in modo
+# diverso (per esempio «sì», o un campo vuoto che la prova classica legge come «senza SSL») conta come
+# parametro cambiato, così la password salvata non parte mai con una sicurezza diversa da quella salvata.
+_VERO = {"1", "true", "on", "si", "yes"}
+_FALSO = {"0", "false", "off", "no"}
+_ILLEGGIBILE = "\x00illeggibile"
 
 
 def _confrontabile(valore: Any, salvato: Any) -> str:
     if isinstance(salvato, bool):
-        return "true" if (valore if isinstance(valore, bool) else str(valore).strip().lower() in _VERO) else "false"
+        if isinstance(valore, bool):
+            return "true" if valore else "false"
+        testo = str(valore).strip().lower() if isinstance(valore, str) else ""
+        if testo in _VERO:
+            return "true"
+        if testo in _FALSO:
+            return "false"
+        return _ILLEGGIBILE
     if isinstance(salvato, int):
         try:
             return str(int(str(valore).strip()))
@@ -219,7 +232,11 @@ def parametri_connessione_cambiati(richiesta: dict | None, salvati: dict[str, An
     cambiati = []
     for chiave, salvato in salvati.items():
         valore = (richiesta or {}).get(chiave)
-        if valore is None or (isinstance(valore, str) and not valore.strip()):
+        if valore is None:
+            continue
+        # Un campo vuoto non conta solo per i testi; per la sicurezza (SSL/TLS) la prova classica
+        # lo leggerebbe come «spento», quindi non coincide con un valore salvato acceso.
+        if isinstance(valore, str) and not valore.strip() and not isinstance(salvato, bool):
             continue
         if _confrontabile(valore, salvato) != _confrontabile(salvato, salvato):
             cambiati.append(chiave)

@@ -1,10 +1,10 @@
-"""Credenziali delle caselle PEC ed email: solo a chi deposita, notifica o configura lo studio.
+"""Credenziali delle caselle PEC ed email: solo con il permesso dedicato o a chi configura lo studio.
 
 Le rotte ``/impostazioni/pec/local-smtp-payload`` e ``/impostazioni/smtp/local-smtp-payload``
 restituiscono la password in chiaro per il Local Signer; le verifiche ``/impostazioni/test/*``
-la usano verso un server indicato nella richiesta. Chi non ha ``telematico.deposita``,
-``messaggi.scrivi``, ``admin.configura`` o ``telematico.configura`` riceve 403 con un
-messaggio chiaro. Base: art. 32 GDPR, art. 2-quaterdecies D.Lgs. 196/2003.
+la usano verso un server indicato nella richiesta. Chi non ha ``messaggi.credenziali_caselle``
+(profili Avvocato, Collaboratore e Segreteria, revocabile al singolo utente), ``admin.configura``
+o ``telematico.configura`` riceve 403 con un messaggio chiaro. Base: art. 32 GDPR, art. 2-quaterdecies D.Lgs. 196/2003.
 """
 
 from __future__ import annotations
@@ -49,10 +49,14 @@ def studio(tmp_path):
     _create_user(app, "avvocato", "Avvocato123!", ruolo=RuoloUtente.AVVOCATO)
     _create_user(app, "praticante", "Pratica123!", ruolo=RuoloUtente.PRATICANTE)
     _create_user(app, "contabile", "Contabile123!", ruolo=RuoloUtente.CONTABILE)
+    _create_user(app, "segretaria", "Segreta123!", ruolo=RuoloUtente.SEGRETERIA)
+    _create_user(app, "segretaria_revocata", "Segreta123!", ruolo=RuoloUtente.SEGRETERIA,
+                 permessi_negati=["messaggi.credenziali_caselle"])
     return app
 
 
-@pytest.mark.parametrize("utente,password", [("praticante", "Pratica123!"), ("contabile", "Contabile123!")])
+@pytest.mark.parametrize("utente,password", [("praticante", "Pratica123!"), ("contabile", "Contabile123!"),
+                                             ("segretaria_revocata", "Segreta123!")])
 def test_senza_permesso_le_password_non_escono(studio, utente, password):
     client = studio.test_client()
     _login(client, utente, password)
@@ -61,7 +65,7 @@ def test_senza_permesso_le_password_non_escono(studio, utente, password):
         assert risposta.status_code == 403, rotta
         corpo = risposta.get_json()
         assert corpo["ok"] is False
-        assert "riservate a chi deposita, invia notifiche o configura lo studio" in corpo["messaggio"]
+        assert "«Usa la password della PEC e della posta dello studio»" in corpo["messaggio"]
         assert "segreta" not in risposta.get_data(as_text=True)
 
 
@@ -77,11 +81,12 @@ def test_senza_permesso_le_verifiche_non_usano_le_password(studio, utente, passw
     for rotta in ROTTE_VERIFICA:
         risposta = client.post(rotta, json={"smtp_host": "smtp.altrove.example", "imap_host": "imap.altrove.example"}, headers=JSON)
         assert risposta.status_code == 403, rotta
-        assert "riservate a chi deposita" in risposta.get_json()["messaggio"]
+        assert "«Usa la password della PEC" in risposta.get_json()["messaggio"]
     assert chiamate == []
 
 
-@pytest.mark.parametrize("utente,password", [("avvocato", "Avvocato123!"), ("admin2", "Admin12345!")])
+@pytest.mark.parametrize("utente,password", [("avvocato", "Avvocato123!"), ("admin2", "Admin12345!"),
+                                             ("segretaria", "Segreta123!")])
 def test_con_permesso_la_password_arriva_al_local_signer(studio, utente, password):
     client = studio.test_client()
     _login(client, utente, password)
@@ -163,3 +168,38 @@ def test_chi_configura_puo_provare_un_server_diverso(studio, monkeypatch):
         risposta = client.post(rotta, json={"imap_host": "imap.nuovo.example"}, headers=JSON)
         assert risposta.status_code == 200
     assert server == ["imap.nuovo.example"] * 2
+
+
+def test_sicurezza_ambigua_conta_come_cambiata(studio, monkeypatch):
+    """SSL salvato acceso: «sì», campo vuoto o testi non riconosciuti non devono passare come «uguale»."""
+    server = _verifiche_imap_finte(monkeypatch)
+    client = studio.test_client()
+    _login(client, "avvocato", "Avvocato123!")
+    for rotta in ROTTE_IMAP:
+        for valore in ("sì", "", "  ", "forse", 0, None if False else []):
+            risposta = client.post(rotta, json={"use_ssl": valore}, headers=JSON)
+            assert risposta.status_code == 403, (rotta, valore)
+        assert client.post(rotta, json={"use_ssl": "true"}, headers=JSON).status_code == 200
+    assert len(server) == 2
+
+
+def test_confronto_dei_parametri_di_sicurezza():
+    from web.services.permessi_route import parametri_connessione_cambiati
+
+    salvati = {"use_ssl": True, "smtp_host": "smtp.pec.example.it"}
+    assert parametri_connessione_cambiati({"use_ssl": True, "smtp_host": ""}, salvati) == []
+    assert parametri_connessione_cambiati({"use_ssl": "yes"}, salvati) == []
+    assert parametri_connessione_cambiati({"use_ssl": "sì"}, salvati) == ["use_ssl"]
+    assert parametri_connessione_cambiati({"use_ssl": ""}, salvati) == ["use_ssl"]
+    assert parametri_connessione_cambiati({"use_ssl": "off"}, salvati) == ["use_ssl"]
+
+
+def test_permesso_dedicato_nei_profili_e_revocabile():
+    from pct.auth import TUTTI_PERMESSI
+
+    assert "messaggi.credenziali_caselle" in {chiave for _, chiave, _ in TUTTI_PERMESSI}
+    for ruolo in (RuoloUtente.AVVOCATO, RuoloUtente.COLLABORATORE, RuoloUtente.SEGRETERIA):
+        assert "messaggi.credenziali_caselle" in PERMESSI[ruolo], ruolo
+    # Depositare o scrivere messaggi da soli non bastano più: la revoca del permesso dedicato vale.
+    assert "telematico.deposita" not in PERMESSI_CREDENZIALI_CASELLE
+    assert "messaggi.scrivi" not in PERMESSI_CREDENZIALI_CASELLE

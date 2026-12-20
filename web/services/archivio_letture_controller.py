@@ -18,27 +18,78 @@ def oggetto_letto(registro, tenant, fascicolo, oggetto):
     return corrente
 
 
+def _fonte_saltata(registro, claim, conteggi, *, incolpevole=False):
+    """La sola fonte cambiata durante la lettura: token rilasciato, nessuna ricevuta, il giro prosegue."""
+    registro.rilascia_lettura(claim, incolpevole=incolpevole)
+    conteggi["fonti_cambiate"] = int(conteggi.get("fonti_cambiate") or 0) + 1
+
+
 @contextmanager
 def lettura_prenotata(registro, tenant, fascicolo, oggetto, lettore, versione, conteggi):
-    esito = registro.prenota_lettura(tenant, fascicolo, oggetto, lettore)
+    """Una fonte per volta: il guasto di un documento resta suo e gli altri oggetti del fascicolo proseguono.
+
+    Classificazione unica in ``pct/document_intelligence/guasti.py``. Una fonte cambiata mentre la si legge si
+    salta (la riprende il giro successivo, con l'inventario riallineato); solo la perdita della prenotazione
+    del fascicolo o un guasto di sistema risalgono al giro, sempre dopo aver rilasciato il proprio token.
+    """
+    from pct.document_intelligence.guasti import (
+        CODICE_LETTORE_CADUTO, TENTATIVI_INTERROTTI_MASSIMI, registra_nel_log,
+    )
+    from pct.document_intelligence.motivi_lettura import motivo_per_avvocato
+
+    try:
+        esito = registro.prenota_lettura(tenant, fascicolo, oggetto, lettore)
+    except FonteSuperata:
+        conteggi["fonti_cambiate"] = int(conteggi.get("fonti_cambiate") or 0) + 1
+        yield False
+        return
     if esito.stato != StatoPrenotazione.ACQUISITA:
         yield False
         return
-    with registro.lettura_in_corso(esito.prenotazione):
+    claim = esito.prenotazione
+    with registro.lettura_in_corso(claim):
+        yielded = False
         try:
+            if claim.tentativi > TENTATIVI_INTERROTTI_MASSIMI:
+                # Le letture precedenti di questa revisione non si sono mai concluse (lettore caduto, memoria
+                # esaurita): l'oggetto si chiude senza riaprirlo, il fascicolo prosegue.
+                registro.segna_letto(
+                    tenant, fascicolo, oggetto_letto(registro, tenant, fascicolo, oggetto), lettore,
+                    stato="non_leggibile", versione=versione,
+                    esito={"error_code": CODICE_LETTORE_CADUTO, "motivo": motivo_per_avvocato(CODICE_LETTORE_CADUTO),
+                           "causa": f"{claim.tentativi - 1} letture interrotte senza esito"})
+                conteggi["chiusi_per_errore"] = int(conteggi.get("chiusi_per_errore") or 0) + 1
+                yielded = True
+                yield False
+                return
+            yielded = True
             yield True
+        except FonteSuperata:
+            _fonte_saltata(registro, claim, conteggi)
+            if not yielded:
+                yield False
         except PrenotazionePersa:
-            # Nessuna ricevuta negativa e nessuna cache di un altro lavoratore.
+            # Nessuna ricevuta negativa e nessuna cache di un altro lavoratore; il proprio token si libera.
+            registro.rilascia_lettura(claim)
             raise
         except Exception as exc:
-            claim = registro.lettura_corrente()
-            if errore_di_sistema(exc):
+            guasto = registra_nel_log(exc, fascicolo=str(fascicolo), documento=oggetto.oggetto_id, lettore=lettore)
+            if guasto.sistema:
+                registro.rilascia_lettura(claim, incolpevole=not isinstance(exc, MemoryError))
+                raise
+            try:
+                corrente = oggetto_letto(registro, tenant, fascicolo, oggetto)
+                chiuso = lettura_non_riuscita(registro, tenant, fascicolo, corrente, lettore, versione, exc)
+            except FonteSuperata:
+                _fonte_saltata(registro, claim, conteggi)
+            except PrenotazionePersa:
                 registro.rilascia_lettura(claim)
                 raise
-            corrente = oggetto_letto(registro, tenant, fascicolo, oggetto)
-            chiuso = lettura_non_riuscita(registro, tenant, fascicolo, corrente, lettore, versione, exc)
-            campo = "chiusi_per_errore" if chiuso else "errori_temporanei"
-            conteggi[campo] = int(conteggi.get(campo) or 0) + 1
+            else:
+                campo = "chiusi_per_errore" if chiuso else "errori_temporanei"
+                conteggi[campo] = int(conteggi.get(campo) or 0) + 1
+            if not yielded:
+                yield False
 
 
 @contextmanager

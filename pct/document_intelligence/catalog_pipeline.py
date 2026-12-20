@@ -33,6 +33,8 @@ class CatalogPipelineResult:
     skipped_current: int = 0
     waiting_for_index: int = 0
     errors: list[str] = field(default_factory=list)
+    # Documenti la cui classificazione è fallita: il guasto resta loro, gli altri sono catalogati.
+    failed_document_ids: list[str] = field(default_factory=list)
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -44,6 +46,7 @@ class CatalogPipelineResult:
             "skipped_current": self.skipped_current,
             "waiting_for_index": self.waiting_for_index,
             "errors": list(self.errors),
+            "failed_document_ids": list(self.failed_document_ids),
         }
 
 
@@ -382,10 +385,18 @@ class FascicoloDocumentCatalogPipeline:
             else:
                 result.proposed += 1
         except Exception as exc:
+            # Il guasto resta sul documento: gli altri si catalogano. La causa tecnica va nel log e nel job,
+            # all'avvocato arriva il motivo in italiano (pct/document_intelligence/guasti.py).
+            from .motivi_lettura import MOTIVI
+
+            logging.getLogger(__name__).warning(
+                "Catalogo: documento %s del fascicolo %s non classificato", document_id, fascicolo_id, exc_info=True)
             self.repository.mark_catalog_job(
-                tenant_id=tenant_id, job_id=job_id, status="error", error_code="catalog_pipeline_error", error_message=str(exc)[:500]
+                tenant_id=tenant_id, job_id=job_id, status="error", error_code="catalog_pipeline_error",
+                error_message=f"{type(exc).__name__}: {exc}"[:500]
             )
-            result.errors.append(f"{source.filename}: catalogazione non completata ({exc}).")
+            result.errors.append(f"{source.filename}: {MOTIVI['catalog_pipeline_error']}")
+            result.failed_document_ids.append(document_id)
 
 
 # Una conferma vale per la classificazione che l'avvocato ha visto. Se quella classificazione era una proposta

@@ -88,6 +88,28 @@ def extract_document_text(file_path: str | Path, file_type: str) -> DocumentAITe
 
 
 def extract_text_from_document(content: bytes, filename: str, file_type: str, *, identity_scan: bool = False) -> ExtractionResult:
+    """Legge il documento; se il contenuto è difettoso prova a ripararne una copia di lettura e la rilegge.
+
+    L'originale non cambia mai (art. 20 CAD): la riparazione lavora su una copia in memoria e il risultato
+    dichiara lo strumento usato (``pct/document_intelligence/riparazione``).
+    """
+    result = _extract_text_from_document(content, filename, file_type, identity_scan=identity_scan)
+    # Byte estranei prima dell'intestazione: il file «non sembra un PDF» e si leggerebbero byte, non il testo.
+    pdf_sporco = "pdf-mismatch" in result.extraction_engine and b"%PDF-" in content[:4096]
+    if result.ok and not pdf_sporco:
+        return result
+    from .riparazione.lettura import rileggi_da_copia_riparata
+
+    if pdf_sporco:
+        result = ExtractionResult(ok=False, text="", pages=[], extraction_engine=result.extraction_engine,
+                                  warnings=list(result.warnings), error_code="pdf_header_displaced",
+                                  error_message="Il PDF ha byte estranei prima dell'intestazione.")
+    return rileggi_da_copia_riparata(
+        content, filename, file_type, result,
+        lambda copia, nome, tipo: extract_text_from_document(copia, nome, tipo, identity_scan=identity_scan))
+
+
+def _extract_text_from_document(content: bytes, filename: str, file_type: str, *, identity_scan: bool = False) -> ExtractionResult:
     from pct.document_crypto import ENC_MAGIC, decrypt_doc
 
     if content.startswith(ENC_MAGIC):
@@ -693,19 +715,27 @@ def _xlsx_sheet_rows(
     return rows
 
 
+def _image_failure(code: str, message: str, warning: str) -> ExtractionResult:
+    """I byte di un'immagine non sono testo: senza OCR la lettura è un errore dichiarato, mai un recupero binario."""
+    return ExtractionResult(ok=False, text="", pages=[], extraction_engine="image.ocr", warnings=[warning],
+                            error_code=code, error_message=message)
+
+
 def _extract_image(content: bytes, ext: str) -> ExtractionResult:
     warnings: list[str] = []
     try:
         from PIL import Image  # type: ignore
         import pytesseract  # type: ignore
     except Exception as exc:
-        return _extract_binary_best_effort(
-            content,
-            str(ext or "image"),
-            base_warnings=[f"OCR immagine non disponibile ({exc})."],
-        )
+        return _image_failure("image_ocr_failed", "OCR dell'immagine non disponibile.",
+                              f"OCR immagine non disponibile ({exc}).")
     try:
         image = Image.open(BytesIO(content))
+        image.load()
+    except Exception as exc:
+        return _image_failure("image_unreadable", "L'immagine non si apre: file danneggiato o incompleto.",
+                              f"Immagine non decodificabile ({exc}).")
+    try:
         tess_config = _configure_tesseract_runtime(pytesseract)
         lang = _resolve_tesseract_language(
             pytesseract,
@@ -721,11 +751,9 @@ def _extract_image(content: bytes, ext: str) -> ExtractionResult:
         )
         warnings.extend(ocr_warnings)
     except Exception as exc:
-        return _extract_binary_best_effort(
-            content,
-            str(ext or "image"),
-            base_warnings=[f"OCR immagine non completato ({exc})."],
-        )
+        timeout = "timeout" in str(exc).lower()
+        return _image_failure("reading_timeout" if timeout else "image_ocr_failed",
+                              "OCR dell'immagine non completato.", f"OCR immagine non completato ({exc}).")
     if not text:
         warnings.append("OCR immagine eseguito ma senza testo leggibile.")
     return ExtractionResult(

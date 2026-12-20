@@ -156,7 +156,7 @@ class DocumentAIIndexer:
                     if record is not None:
                         records[:] = [item for item in records if item.id != record.id] + [record]
                     if record is None or record.status != _READY:
-                        raise DocumentAIValidationError("Lettura non completata: il documento non ha un indice pronto.")
+                        raise _LetturaNonPronta(self._causa_registrata(tenant_id, fascicolo_id, record))
                     indexed += 1
                     indexed_ids.append(str(source.source_id or source.metadata.get("documento_id") or ""))
                 except PrenotazionePersa:
@@ -166,7 +166,17 @@ class DocumentAIIndexer:
                         from .publication import system_failure
                         if system_failure(exc):
                             raise
-                    failure = source_error(source, exc)
+                    failure = (_esito_non_pronto(source, exc) if isinstance(exc, _LetturaNonPronta)
+                               else source_error(source, exc))
+                    if not isinstance(exc, _LetturaNonPronta):
+                        import logging
+                        logging.getLogger(__name__).warning(
+                            "Document AI: fonte %s del fascicolo %s non letta (%s)", source.source_id, fascicolo_id,
+                            failure["error_code"], exc_info=True)
+                    # Il controller registra nella ricevuta la causa vera di questa fonte, non un codice generico.
+                    source.metadata["_index_failure"] = {
+                        "error_code": failure["error_code"], "message": failure["message"],
+                        "causa": f"{type(exc).__name__}: {exc}"[:300]}
                     if e_busta_cifrata(source.filename):
                         failure = nota_non_applicabile(failure)
                     source_errors.append(failure)
@@ -178,6 +188,31 @@ class DocumentAIIndexer:
         summary = build_lex_indexing_summary(sources=sources, records=refreshed, extra_warnings=errors, source_errors=source_errors)
         return DocumentAIIndexingResult(summary=summary, indexed=indexed, skipped=skipped, errors=errors, rinviato=rinviato,
                                         indexed_source_ids=indexed_ids)
+
+    def _causa_registrata(self, tenant_id: str, fascicolo_id: str, record: Any) -> dict[str, str]:
+        """Codice e messaggio dell'estrattore per il record non pronto; mai un'eccezione in più."""
+        if record is None:
+            return {}
+        try:
+            return dict(self.service.repository.latest_processing_error(
+                tenant_id, fascicolo_id, record.id, record.current_version_id) or {})
+        except Exception:
+            return {}
+
+
+class _LetturaNonPronta(DocumentAIValidationError):
+    """L'estrazione si è conclusa senza un indice pronto: porta la causa registrata dall'estrattore."""
+
+    def __init__(self, causa: dict[str, str]) -> None:
+        super().__init__("Lettura non completata: il documento non ha un indice pronto.")
+        self.causa = dict(causa or {})
+
+
+def _esito_non_pronto(source: DocumentAISource, exc: _LetturaNonPronta) -> dict[str, Any]:
+    codice = str(exc.causa.get("error_code") or "source_processing_failed")
+    return {**source_identity(source), "document_id": str(source.metadata.get("documento_id") or source.source_id),
+            "filename": source.filename, "error_code": codice,
+            "message": motivo_per_avvocato(codice, exc.causa.get("message"))}
 
 
 def _ready_source_has_extracted_text(

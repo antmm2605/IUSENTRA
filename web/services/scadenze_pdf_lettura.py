@@ -156,7 +156,11 @@ def leggi_documento(registro: Any, tenant: str, fascicolo: Any, documento: Any, 
                 raise ValueError("PDF oltre la dimensione consentita dal motore documentale: occorre recupero mirato.")
             archivio = percorso.read_bytes()
             if hashlib.sha256(archivio).hexdigest() != oggetto.sha256_archivio:
-                raise FonteSuperata("Il PDF conservato è cambiato prima della lettura.")
+                # Il catalogo è appena stato verificato: sono i byte sul disco a non corrispondere più
+                # all'impronta registrata. Errore di quel solo PDF con il suo motivo (art. 20 CAD); senza
+                # ricevuta la lettura veniva ritentata a ogni giro, per sempre.
+                from pct.document_intelligence.reading_controller import OriginaleAlterato
+                raise OriginaleAlterato()
             contenuto = decrypt_doc(archivio)
             digest = hashlib.sha256(contenuto).hexdigest()
             if oggetto.sha256 and digest != oggetto.sha256:
@@ -173,17 +177,29 @@ def leggi_documento(registro: Any, tenant: str, fascicolo: Any, documento: Any, 
             verifica_attiva()
             stato, esito = "letto", {"candidati": [c.to_dict() for c in candidati]}
         except PrenotazionePersa:
+            registro.rilascia_lettura(registro.lettura_corrente())
             raise
         except Exception as exc:
+            from pct.document_intelligence.guasti import CODICE_GENERICO, classifica
+
             if errore_di_sistema(exc):
-                registro.rilascia_lettura(registro.lettura_corrente())
+                registro.rilascia_lettura(registro.lettura_corrente(), incolpevole=not isinstance(exc, MemoryError))
                 raise
-            logger.warning("Scadenze PDF: documento %s non letto: %s", documento.id, exc)
-            candidati, stato, esito = [], "errore", {"candidati": [], "motivo": str(exc)[:240]}
-        with registro.pubblicazione_lettura(registro.lettura_corrente()):
-            _verifica_catalogo(fascicolo_id, oggetto)
-            corrente = registro.oggetto(tenant, fascicolo_id, oggetto.tipo, oggetto.oggetto_id)
-            registro.segna_letto(tenant, fascicolo_id, corrente, LETTORE, versione=VERSIONE, stato=stato, esito=esito)
+            guasto = classifica(exc)
+            logger.warning("Scadenze PDF: documento %s non letto: %s", documento.id, guasto.causa)
+            # I messaggi propri di questo lettore sono già in italiano; per gli altri vale il motivo del codice.
+            motivo = str(exc)[:240] if guasto.codice == CODICE_GENERICO and isinstance(exc, ValueError) else guasto.motivo
+            candidati, stato = [], "errore"
+            esito = {"candidati": [], "motivo": motivo, "error_code": guasto.codice, "causa": guasto.causa}
+        try:
+            with registro.pubblicazione_lettura(registro.lettura_corrente()):
+                _verifica_catalogo(fascicolo_id, oggetto)
+                corrente = registro.oggetto(tenant, fascicolo_id, oggetto.tipo, oggetto.oggetto_id)
+                registro.segna_letto(tenant, fascicolo_id, corrente, LETTORE, versione=VERSIONE, stato=stato, esito=esito)
+        except PrenotazionePersa:
+            # Esito non pubblicabile (fonte sostituita): nessuna prenotazione resta appesa.
+            registro.rilascia_lettura(registro.lettura_corrente())
+            raise
         return len(candidati)
 
 

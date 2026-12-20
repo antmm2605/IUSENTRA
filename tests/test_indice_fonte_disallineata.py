@@ -109,20 +109,39 @@ def test_documento_sostituito_durante_la_lettura_non_ferma_il_giro(indexed, tmp_
     assert _lavori(r)["d1"][0] == "pending"
 
 
-def test_documento_sostituito_dentro_un_evento_resta_prenotazione_persa(indexed, tmp_path):
-    """Nel lavoro in sfondo l'evento va ripreso da capo: il chiamante gestisce ``PrenotazionePersa``."""
+def test_documento_sostituito_dentro_un_evento_non_ferma_gli_altri_documenti(indexed, tmp_path):
+    """Anche nel lavoro in sfondo si salta la sola fonte cambiata: l'evento resta del lavoratore e prosegue."""
+    r, _, _, service = indexed
+    one, first = source(tmp_path)
+    two, second = source(tmp_path, "d2", b"Secondo documento integro.")
+    r.registra_inventario(TENANT, CASE, [one, two])
+    r.accoda_evento(TENANT, CASE)
+    evento = r.reclama_evento(TENANT, CASE, "worker-sintetico")
+
+    def validate_current(obj):
+        if obj.oggetto_id == "d1":
+            raise FonteSuperata("Documento sostituito durante l'indicizzazione.")
+
+    service._reading_controller_factory = lambda tenant, fid, sources: DocumentReadingController(
+        r, tenant, fid, r.oggetti(tenant, fid), validate_current)
+    with r.evento_in_corso(TENANT, CASE, "worker-sintetico", int(evento["generation"])):
+        result = run(service, [first, second])
+    letture = {item.oggetto_id: item.stato for item in r.letture(TENANT, CASE, lettore=READER)}
+    assert letture == {"d2": "letto"} and result.summary.indexing == 1
+    assert first.metadata.get("_controller_superata") is True
+    assert _lavori(r)["d1"][0] == "pending"
+    # L'evento è ancora del lavoratore: si conclude normalmente, niente prenotazione appesa.
+    r.concludi_evento(TENANT, CASE, "worker-sintetico", int(evento["generation"]))
+
+
+def test_evento_perso_dentro_il_giro_resta_prenotazione_persa(indexed, tmp_path):
+    """La prenotazione del fascicolo passata a un altro lavoratore ferma il giro: non è un guasto del documento."""
     r, _, _, service = indexed
     one, first = source(tmp_path)
     r.registra_inventario(TENANT, CASE, [one])
     r.accoda_evento(TENANT, CASE)
     evento = r.reclama_evento(TENANT, CASE, "worker-sintetico")
-
-    def validate_current(obj):
-        raise FonteSuperata("Documento sostituito durante l'indicizzazione.")
-
-    service._reading_controller_factory = lambda tenant, fid, sources: DocumentReadingController(
-        r, tenant, fid, r.oggetti(tenant, fid), validate_current)
-    with r.evento_in_corso(TENANT, CASE, "worker-sintetico", int(evento["generation"])):
+    with r.evento_in_corso(TENANT, CASE, "worker-sintetico", int(evento["generation"]) + 7):
         with pytest.raises(PrenotazionePersa):
             run(service, [first])
     assert r.letture(TENANT, CASE, lettore=READER) == []

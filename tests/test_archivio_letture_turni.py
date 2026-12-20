@@ -263,7 +263,9 @@ def test_documento_sempre_in_errore_si_chiude_e_non_blocca_il_fascicolo(lettura,
     assert "fonti da recuperare" in finali[0].getMessage() and "interrotta" not in finali[0].getMessage()
     letture = {lt.oggetto_id: lt for lt in registro.letture(tenant, fid, lettore=runtime.LETTORE_DOCUMENTI)}
     assert letture[guasto].stato == "non_leggibile"
-    assert "3 volte" in letture[guasto].esito["motivo"] and "struttura del testo" in letture[guasto].esito["motivo"]
+    # All'avvocato il motivo in italiano; l'eccezione del motore resta nel campo «causa» per l'audit.
+    assert "3 volte" in letture[guasto].esito["motivo"] and "ValueError" not in letture[guasto].esito["motivo"]
+    assert "struttura del testo" in letture[guasto].esito["causa"]
     assert all(letture[d].stato == "letto" for d in documenti[1:])
     assert not registro.da_leggere(tenant, fid, runtime.LETTORE_DOCUMENTI, tipi=("documento",))
 

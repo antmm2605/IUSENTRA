@@ -475,8 +475,8 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
     def rinnova_lettura(self, prenotazione):
         return _prenotazioni.rinnova(self, prenotazione)
 
-    def rilascia_lettura(self, prenotazione):
-        return _prenotazioni.chiudi_interrotto(self, prenotazione)
+    def rilascia_lettura(self, prenotazione, *, incolpevole=True):
+        return _prenotazioni.chiudi_interrotto(self, prenotazione, incolpevole=incolpevole)
 
     def prepara_recupero(self, tenant, fascicolo, generazione):
         from .recuperi import prepara_conn
@@ -1176,7 +1176,8 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         return self.esito_evento(tenant, fascicolo)
 
     def richiedi_recupero_lettore(self, tenant_id: str, fascicolo_id: str, lettore: str, *,
-                                  tipi: Iterable[str] = ("documento",), solo_interrotte: bool = False) -> dict[str, int]:
+                                  tipi: Iterable[str] = ("documento",), solo_interrotte: bool = False,
+                                  oggetti: Iterable[str] | None = None) -> dict[str, int]:
         """«Riprova errori»: bersagli delle sole fonti in errore di un lettore, anche con un evento in attesa.
 
         Non cambia lo stato né la generazione dell'evento del fascicolo e non riapre i successi: chi legge
@@ -1189,7 +1190,8 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         with self.transazione_pubblicazione() as conn:
             self._prepare_live_write(conn)
             return richiedi_lettore(self, conn, tenant, fascicolo, _lettore(lettore), tuple(_tipo(t) for t in tipi),
-                                    solo_interrotte=solo_interrotte)
+                                    solo_interrotte=solo_interrotte,
+                                    oggetti=None if oggetti is None else {_testo(o) for o in oggetti})
 
     def fascicoli_con_letture_interrotte(self, tenant_id: str, lettore: str, *, limite: int = 4) -> list[str]:
         """Fascicoli con letture non concluse ancora da riprendere (recupero notturno), senza aprire file."""

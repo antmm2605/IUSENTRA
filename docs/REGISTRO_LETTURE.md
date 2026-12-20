@@ -115,11 +115,66 @@ quel solo documento (l'impronta registrata non si riscrive: art. 20 CAD); una
 `FonteSuperata` di una sola fonte, fuori da un evento del fascicolo, salta
 quella fonte senza ricevuta, rilascia la prenotazione e fa riallineare
 l'inventario con `documento_aggiornato`, mentre gli altri documenti proseguono.
-Dentro un evento resta `PrenotazionePersa`: la coda riprende il giro.
+Anche dentro un evento del fascicolo la fonte cambiata si salta da sola e il giro
+prosegue sugli altri documenti; `PrenotazionePersa` resta soltanto la perdita
+dell'evento o della prenotazione, che ferma il giro senza ricevute.
 Fonti: [contratti](../pct/registro_letture/controller_modello.py),
 [prenotazioni](../pct/registro_letture/prenotazioni.py),
 [recuperi](../pct/registro_letture/recuperi.py),
 [pubblicazione](../pct/registro_letture/pubblicazione.py).
+
+## Isolamento dei guasti e riparazione automatica
+
+Il guasto di un documento non è mai il guasto del fascicolo (regola del
+20/12/2026). La classificazione vive in un solo modulo,
+`pct/document_intelligence/guasti.py`:
+
+- **guasto del documento** (file assente, permessi, cifrato danneggiato, chiave
+  mancante, impronta diversa, PDF corrotto o protetto, immagine illeggibile, OCR
+  caduto o fuori tempo, busta firmata o messaggio malformati, file oltre il
+  limite, eccezione imprevista dell'estrattore o del catalogo): il lettore chiude
+  quel solo documento con ricevuta negativa — codice, motivo in italiano
+  (`motivi_lettura.py`), causa tecnica nel campo `causa` e traccia nel log, mai
+  nel messaggio — rilascia la prenotazione e prosegue. Un'eccezione sconosciuta
+  è del documento (scelta prudente);
+- **guasto di sistema** (`guasto_di_sistema`: registro o database non
+  raggiungibili, `MemoryError`, disco pieno, sola lettura, descrittori
+  esauriti): il giro si ferma, la prenotazione in corso torna prenotabile senza
+  contare il tentativo e l'evento riprende con la sua attesa crescente.
+
+Nessun documento si ritenta all'infinito: dopo la ricevuta negativa il lavoro è
+`failed` e serve un recupero mirato; i motori dell'archivio chiudono come
+`non_leggibile` al terzo tentativo; una lettura che non si conclude mai (lettore
+caduto, memoria esaurita, fonte sempre «cambiata») si chiude al quarto tentativo
+con `reading_crashed_repeatedly` senza riaprire il file
+(`Prenotazione.tentativi`). Il catalogo registra la ricevuta `catalogo` in
+errore del solo documento non classificato e non lo riprova finché non cambiano
+le regole o non lo chiede l'avvocato.
+
+La **riparazione automatica** (`pct/document_intelligence/riparazione/`) non
+modifica mai l'originale (art. 20 CAD, art. 3 D.M. 44/2011):
+
+- l'estrattore, quando il contenuto è difettoso, ripara una **copia di lettura**
+  in memoria e la rilegge (`strumenti.py`: struttura del PDF con PyMuPDF, pypdf o
+  Ghostscript; contenuto della busta `.p7m` anche con firma non valida, che resta
+  da verificare a parte; lettura tollerante di `.eml` e `.msg`; immagine troncata
+  in PNG; i PDF senza testo passano dall'OCR dell'unico motore). La ricevuta
+  `letto` porta `riparazione` con strumento e impronte di originale e copia;
+- di notte `web/services/riparazione_documenti_runtime.py` prende le ricevute in
+  errore dell'indice e, per codice (`piano.py`), chiede la rilettura del solo
+  documento, ricostruisce l'originale cifrato rovinato dalla vecchia riparazione
+  UTF-8 (accettato solo se il sigillo AES-GCM lo conferma; il file danneggiato
+  resta in `riparazioni/danneggiati`), oppure segnala ciò che il software non
+  deve correggere da solo: permessi (con percorso, proprietario e permessi),
+  file assente (con la fonte da cui recuperarlo), chiave dello studio mancante;
+- al più tre tentativi a 1, 2 e 4 giorni (`tentativi.py`, registro
+  `intelligence/riparazione_documenti.json`); poi la ricevuta resta in errore con
+  il motivo, l'esito della riparazione e l'azione per la persona, visibili nel
+  pannello «Letture e verifiche».
+
+Prove: `tests/test_guasti_documento_isolati.py`,
+`tests/test_guasti_catena_intera.py`, `tests/test_riparazione_documenti.py`.
+
 
 ## Dall'evento al pannello
 

@@ -18,10 +18,9 @@ documento informatico: l'esito si lega all'impronta SHA-256 letta).
 from __future__ import annotations
 
 import logging
-import sqlite3
 from typing import Any
 
-from pct.registro_letture import Oggetto, RegistroLetture, RegistroLettureError
+from pct.registro_letture import Oggetto, RegistroLetture
 
 logger = logging.getLogger(__name__)
 
@@ -34,10 +33,10 @@ SECONDI_PER_TURNO = 600
 
 
 def errore_di_sistema(exc: BaseException) -> bool:
-    """Guasti del registro o del database: non si attribuiscono al documento."""
-    if isinstance(exc, (sqlite3.Error, RegistroLettureError, MemoryError)):
-        return True
-    return type(exc).__module__.split(".", 1)[0] in {"psycopg", "psycopg2", "sqlalchemy"}
+    """Guasti del registro o del database: non si attribuiscono al documento (classificazione unica in ``guasti``)."""
+    from pct.document_intelligence.guasti import guasto_di_sistema
+
+    return guasto_di_sistema(exc)
 
 
 def _tentativi_precedenti(registro: RegistroLetture, tenant: str, fascicolo_id: str, oggetto: Oggetto, lettore: str) -> int:
@@ -52,22 +51,30 @@ def _tentativi_precedenti(registro: RegistroLetture, tenant: str, fascicolo_id: 
 
 def lettura_non_riuscita(registro: RegistroLetture, tenant: str, fascicolo_id: str, oggetto: Oggetto, lettore: str,
                          versione: str, exc: BaseException) -> bool:
-    """Registra il tentativo fallito; True se la lettura si chiude ora come non leggibile."""
+    """Registra il tentativo fallito; True se la lettura si chiude ora come non leggibile.
+
+    Il motivo è quello in italiano del codice di guasto (``guasti.classifica``); l'eccezione resta nel campo
+    ``causa`` per l'audit e nel log, mai nel testo mostrato all'avvocato.
+    """
+    from pct.document_intelligence.guasti import classifica
+
+    guasto = classifica(exc)
     tentativi = _tentativi_precedenti(registro, tenant, fascicolo_id, oggetto, lettore) + 1
-    causa = f"{type(exc).__name__}: {exc}"[:240]
+    causa = guasto.causa[:240]
     logger.warning("Lettura di %s/%s non riuscita (tentativo %d di %d): %s",
                    fascicolo_id, oggetto.oggetto_id, tentativi, TENTATIVI_PER_OGGETTO, causa)
+    comuni = {"error_code": guasto.codice, "tentativi_falliti": tentativi, "causa": causa}
     if tentativi >= TENTATIVI_PER_OGGETTO:
         registro.segna_letto(
             tenant, fascicolo_id, oggetto, lettore, stato="non_leggibile", versione=versione,
-            esito={"motivo": f"Lettura non riuscita {tentativi} volte: chiusa come non leggibile ({causa}).",
-                   "tentativi_falliti": tentativi, "causa": causa},
+            esito={"motivo": f"{guasto.motivo} (Lettura non riuscita {tentativi} volte: chiusa come non leggibile.)",
+                   **comuni},
         )
         return True
     registro.segna_letto(
         tenant, fascicolo_id, oggetto, lettore, stato="in_corso", versione=versione,
         esito={"motivo": f"lettura non riuscita (tentativo {tentativi} di {TENTATIVI_PER_OGGETTO}): si riprova al prossimo giro",
-               "tentativi_falliti": tentativi, "causa": causa},
+               **comuni},
     )
     return False
 

@@ -177,9 +177,11 @@ def test_altro_tenant_o_fonte_sostituita_non_legge(indexed, tmp_path, monkeypatc
     obj, item = source(tmp_path)
     r.registra_inventario(TENANT, CASE, [replace(obj, sha256="f" * 64, sha256_archivio="e" * 64)])
     calls = trace_reads(monkeypatch, [item.content_path])
-    with pytest.raises(PrenotazionePersa):
-        run(service, [item])
+    # La fonte non corrente si salta lei sola (pct/document_intelligence/guasti.py): nessuna lettura
+    # dell'originale, nessuna ricevuta sulla revisione sbagliata, il giro degli altri documenti prosegue.
+    result = run(service, [item])
     assert calls == [] and r.letture(TENANT, CASE) == []
+    assert item.metadata.get("_controller_superata") is True and result.summary.ready == 0
 
 
 def test_recupero_supera_dodici_file_guasti_senza_affamare_il_tredicesimo(indexed, tmp_path):

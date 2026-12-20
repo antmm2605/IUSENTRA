@@ -26,7 +26,6 @@ def extraction_complete(extraction):
 
 
 def system_failure(exc):
-    import sqlite3
-    from pct.registro_letture import RegistroLettureError
-    return (isinstance(exc, (sqlite3.Error, RegistroLettureError, MemoryError))
-            or type(exc).__module__.split(".", 1)[0] in {"psycopg", "psycopg2", "sqlalchemy"})
+    """Alias storico: la classificazione vive in ``guasti.py`` (un solo punto per tutti i lettori)."""
+    from .guasti import guasto_di_sistema
+    return guasto_di_sistema(exc)

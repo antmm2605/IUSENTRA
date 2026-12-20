@@ -14,15 +14,9 @@ def source_identity(source: DocumentAISource) -> dict[str, str]:
 
 
 def source_error(source: DocumentAISource, exc: Exception) -> dict[str, Any]:
-    if isinstance(exc, FileNotFoundError):
-        code, message = "source_unavailable", "Fonte originale non disponibile nel percorso registrato."
-    elif isinstance(exc, PermissionError):
-        code, message = "source_access_denied", "Accesso alla fonte originale non consentito."
-    else:
-        from .security import DocumentAIValidationError
-        code = "source_validation_failed" if isinstance(exc, DocumentAIValidationError) else "source_processing_failed"
-        message = str(exc) if isinstance(exc, DocumentAIValidationError) else "Indicizzazione della fonte non completata."
-    from .motivi_lettura import motivo_per_avvocato
+    """L'esito negativo di una fonte: codice e motivo dalla classificazione unica dei guasti."""
+    from .guasti import classifica
 
+    guasto = classifica(exc)
     return {**source_identity(source), "document_id": str(source.metadata.get("documento_id") or source.source_id),
-            "filename": source.filename, "error_code": code, "message": motivo_per_avvocato(code, message)}
+            "filename": source.filename, "error_code": guasto.codice, "message": guasto.motivo}

@@ -133,6 +133,42 @@ def conferma_catalogo_archiviato(registro, tenant: str, fascicolo_id: str, ogget
     ) for versione, gruppo in per_versione.items())
 
 
+def _oggetti_documento(oggetti) -> dict[str, Any]:
+    return {str(o.oggetto_id): o for o in oggetti if o.tipo == 'documento' and o.presente}
+
+
+def _senza_errori_gia_registrati(registro, tenant: str, fascicolo_id: str, oggetti, sources: list, report: dict) -> list:
+    """Un documento già fallito con queste regole e questa impronta non si ritenta a ogni giro.
+
+    Si riprova con il comando esplicito (``retry``) o quando cambiano le regole del catalogo.
+    """
+    correnti = _oggetti_documento(oggetti)
+    falliti = {
+        lettura.oggetto_id for lettura in registro.letture(tenant, fascicolo_id, lettore='catalogo')
+        if lettura.tipo == 'documento' and lettura.stato == 'errore'
+        and (oggetto := correnti.get(lettura.oggetto_id)) is not None and lettura.sha256 == oggetto.impronta
+        and _text((lettura.esito or {}).get('resolver_version')) == RESOLVER_VERSION}
+    report['previous_errors_skipped'] = sum(1 for source in sources if source.source_id in falliti)
+    return [source for source in sources if source.source_id not in falliti]
+
+
+def _registra_errori_catalogo(registro, tenant: str, fascicolo_id: str, oggetti, falliti: set[str]) -> int:
+    """Ricevuta negativa del solo documento non classificato, con il motivo in italiano."""
+    from pct.document_intelligence.motivi_lettura import MOTIVI
+
+    correnti = _oggetti_documento(oggetti)
+    registrati = 0
+    for document_id in sorted(falliti):
+        oggetto = correnti.get(document_id)
+        if oggetto is None:
+            continue
+        registro.segna_letto(tenant, fascicolo_id, oggetto, 'catalogo', stato='errore', esito={
+            'error_code': 'catalog_pipeline_error', 'motivo': MOTIVI['catalog_pipeline_error'],
+            'resolver_version': RESOLVER_VERSION})
+        registrati += 1
+    return registrati
+
+
 def aggiorna_catalogo_da_archivio(fascicolo: Any, registro: Any = None, *, applica: bool = True, document_ids: set[str] | None = None, retry: bool = False, actor: str = "archivio-letture.catalogo") -> dict[str, Any]:
     from web.services.document_intelligence_runtime import build_document_ai_service, document_ai_tenant_id, _registra_catalogo
     from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
@@ -148,6 +184,8 @@ def aggiorna_catalogo_da_archivio(fascicolo: Any, registro: Any = None, *, appli
     report['dry_run'] = not applica
     if not applica:
         return report
+    if not retry:
+        sources = _senza_errori_gia_registrati(registro, tenant_registro, fascicolo.id, oggetti, sources, report)
     if not sources:
         if assegnazioni:
             report['ricevute_registro'] = conferma_catalogo_archiviato(
@@ -168,7 +206,12 @@ def aggiorna_catalogo_da_archivio(fascicolo: Any, registro: Any = None, *, appli
         client_birth_date=identita['data_nascita'])
     run = pipeline.run(tenant_id=tenant, fascicolo=fascicolo, sources=sources, actor=actor, process=True, retry=retry)
     report['run'] = run.to_dict()
-    report['status'] = 'error' if run.errors else ('updated' if run.processed else 'unchanged')
+    # Il guasto di un documento resta suo (ricevuta «catalogo» in errore con il motivo): la consegna del
+    # fascicolo non fallisce e non si ritenta a ogni giro. Un errore senza documento è invece della consegna.
+    falliti = set(run.failed_document_ids)
+    report['documents_in_error'] = _registra_errori_catalogo(registro, tenant_registro, fascicolo.id, oggetti, falliti)
+    errori_consegna = len(run.errors) > len(falliti)
+    report['status'] = 'error' if errori_consegna else ('updated' if run.processed else 'unchanged')
     if run.processed and precedenti:
         from pct.document_intelligence.models import new_id, utc_now
         for document_id, precedente in precedenti.items():

@@ -100,6 +100,15 @@ def _preserve_identity_archive(archived, extraction, recovery_version):
         identity_sources=[dict(item) for page in pages for item in page.identity_sources])
 
 
+class RiacquisizioneNonAdottabile(DocumentAIValidationError):
+    """La rilettura non ha prodotto un testo affidabile: porta il codice e il messaggio dell'estrattore."""
+
+    def __init__(self, extraction: ExtractionResult) -> None:
+        super().__init__("Riacquisizione non adottabile: testo affidabile assente.")
+        self.codice = str(extraction.error_code or "partial_extraction")
+        self.messaggio = str(extraction.error_message or "")
+
+
 @contextmanager
 def _upload_state_guard(repository, record, user_context):
     """Un errore operativo non può lasciare il documento in corso per sempre."""
@@ -457,7 +466,7 @@ class DocumentAIService:
                 raise DocumentAIValidationError("Recupero identità senza lettura archiviata corrente.")
             extraction = _preserve_identity_archive(archived, extraction, RECUPERO_IDENTITA_VERSIONE)
         if not extraction.ok or not extraction_complete(extraction):
-            raise DocumentAIValidationError("Riacquisizione non adottabile: testo affidabile assente.")
+            raise RiacquisizioneNonAdottabile(extraction)
         pages = _pages_with_identity_sources(extraction.pages, extraction.identity_sources)
         archived = self.repository.get_extracted_text(tenant_id, fascicolo_id, document_id, record.current_version_id)
         if (previous is not None and previous.id == record.current_version_id and record.status == "ready"

@@ -51,6 +51,8 @@ class Prenotazione:
     token: str
     evento: EventoLettura | None = None
     recupero_generazione: int = 0
+    # Quante volte questa revisione è stata prenotata senza un esito (compresa questa).
+    tentativi: int = 0
 
     @property
     def chiave(self):

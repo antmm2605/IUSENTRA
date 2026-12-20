@@ -151,7 +151,8 @@ def richiedi_fonte(registro, tenant, fascicolo, oggetto, lettore):
     return generation
 
 
-def richiedi_lettore(registro, conn, tenant, fascicolo, lettore, tipi=("documento",), *, solo_interrotte=False):
+def richiedi_lettore(registro, conn, tenant, fascicolo, lettore, tipi=("documento",), *, solo_interrotte=False,
+                     oggetti=None):
     """Azione esplicita («Riprova errori»): bersagli delle sole fonti in errore di un lettore.
 
     Fotografa le ricevute ``errore`` correnti del lettore indicato e le rende di nuovo prenotabili, senza
@@ -179,6 +180,8 @@ def richiedi_lettore(registro, conn, tenant, fascicolo, lettore, tipi=("document
             continue  # ricevuta di una revisione superata: non è l'errore della fonte corrente
         if solo_interrotte and not lettura_interrotta(row["esito_json"]):
             continue
+        if oggetti is not None and row["oggetto_id"] not in oggetti:
+            continue  # riparazione automatica: solo i documenti indicati, gli altri errori restano com'erano
         esito["in_errore"] += 1
         result = conn.execute(
             "INSERT INTO letture_lavori (tenant_id,fascicolo_id,tipo,oggetto_id,sha256,lettore,stato,"

@@ -13,9 +13,29 @@ _RIPROVA = "Premere «Riprova errori»; se l'errore si ripete, ricaricare il fil
 
 MOTIVI: dict[str, str] = {
     "source_unavailable": "Il file non si trova più nell'archivio del fascicolo. Ricaricare il documento originale.",
-    "source_access_denied": "Il file non è accessibile all'archivio del fascicolo. Ricaricare il documento originale.",
+    "source_access_denied": "Il file esiste ma il servizio non ha il permesso di leggerlo: è un guasto di "
+                            "configurazione del server (permessi del file), non del documento. "
+                            "L'amministratore deve correggere i permessi; poi la lettura riprende da sola.",
     "stored_file_altered": "Il file conservato non corrisponde più all'impronta registrata al caricamento: "
                            "ripristinarlo da una copia di sicurezza o caricare di nuovo il documento originale.",
+    "source_io_error": "Il file non si legge dal disco dell'archivio (errore di lettura). Il software riprova da solo; "
+                       "se l'errore resta, ripristinare il file da una copia di sicurezza.",
+    "document_key_missing": "Il documento è cifrato ma la chiave dei documenti dello studio non è configurata: "
+                            "la lettura riprende da sola appena la chiave è disponibile (configurazione del server).",
+    "encrypted_document_damaged": "Il file cifrato conservato è danneggiato e non si decifra. Il software tenta il "
+                                  "ripristino automatico; se non riesce, ripristinarlo da una copia di sicurezza o "
+                                  "ricaricare il documento originale.",
+    "reading_timeout": "La lettura del documento ha superato il tempo massimo. Il software riprova di notte; "
+                       "se l'errore resta, ricaricare una copia più leggera o in PDF con testo.",
+    "file_too_large": "Il file supera la dimensione massima che si legge automaticamente. "
+                      "Dividerlo in più parti o caricarne una copia più leggera.",
+    "document_too_complex": "Il documento ha una struttura troppo annidata per la lettura automatica. "
+                            "Salvarlo in PDF e ricaricarlo.",
+    "reading_crashed_repeatedly": "La lettura di questo documento si è interrotta più volte senza concludersi: "
+                                  "è stata sospesa per non fermare gli altri documenti del fascicolo. "
+                                  "Ricaricare una copia del documento in PDF con testo.",
+    "source_changed_repeatedly": "Il documento risulta cambiato a ogni tentativo di lettura. "
+                                 "Verificare che il file non sia in modifica e premere «Riprova errori».",
     "source_processing_failed": "La lettura automatica del documento non è riuscita. " + _RIPROVA,
     "upload_interrupted": "Il caricamento del file si è interrotto prima della lettura. Ricaricare il documento.",
     "encrypted_document": "Il documento è cifrato e non si può decifrare con la chiave dello studio. Ricaricare la copia in chiaro.",
@@ -27,6 +47,17 @@ MOTIVI: dict[str, str] = {
                              "Premere «Riprova errori» o ricaricare una copia PDF con testo.",
     "no_recoverable_text": "Il documento non contiene testo leggibile automaticamente (es. scansione illeggibile). "
                            "Ricaricare una copia più nitida o in PDF con testo.",
+    "partial_extraction": "Il testo del documento è stato letto solo in parte. Il software riprova di notte; "
+                          "se l'errore resta, ricaricare il documento originale.",
+    "pdf_inspector_failed": "Il PDF non è stato letto: il file è danneggiato, incompleto o protetto da password. "
+                            "Il software tenta la riparazione automatica; se non riesce, ricaricare il PDF originale.",
+    "pdf_password_protected": "Il PDF è protetto da una password di apertura e non si può leggere. "
+                              "Ricaricare una copia del PDF senza password.",
+    "image_unreadable": "L'immagine è danneggiata o incompleta e non si apre. Ricaricare una foto o scansione integra.",
+    "image_ocr_failed": "Il riconoscimento del testo (OCR) dell'immagine non è riuscito. Il software riprova di notte; "
+                        "se l'errore resta, ricaricare una scansione più nitida.",
+    "image_ocr_empty": "L'immagine non contiene testo riconoscibile. Ricaricare una scansione più nitida, "
+                       "oppure nessuna azione se è una fotografia senza testo.",
     "docx_extraction_failed": "Il file Word non è stato letto (danneggiato o protetto). Ricaricare il file o salvarlo in PDF.",
     "doc_legacy_extraction_unavailable": "Il formato Word .doc storico non si legge automaticamente. Salvare il file in PDF o .docx e ricaricarlo.",
     "office_native_extraction_failed": "Il file Office non è stato letto (danneggiato o protetto). Salvarlo in PDF e ricaricarlo.",

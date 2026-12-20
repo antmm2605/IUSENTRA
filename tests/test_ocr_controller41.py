@@ -113,10 +113,13 @@ def test_ocr_perdita_prenotazione_non_scrive_cache_indice_o_ricevuta(registry, t
 def test_impronta_fisica_discordante_non_arriva_al_motore(registry, tmp_path):
     r, store, (source,) = seeded(registry, tmp_path)
     source.path.write_bytes(b"altro contenuto")
-    with pytest.raises(FonteSuperata):
-        work(store, source, extractor=lambda *args: pytest.fail("OCR su revisione estranea"))
+    # File riscritto fuori dall'archivio con l'inventario corrente: errore di quel solo documento con il
+    # suo motivo (stored_file_altered, art. 20 CAD), come per l'indice documentale; l'OCR non parte.
+    work(store, source, extractor=lambda *args: pytest.fail("OCR su revisione estranea"))
     assert not (tmp_path / "index.db").exists()
-    assert r.letture(TENANT, CASE, lettore="ocr") == []
+    (lettura,) = r.letture(TENANT, CASE, lettore="ocr")
+    assert lettura.stato == "errore" and lettura.esito["error_code"] == "stored_file_altered"
+    assert "impronta" in lettura.esito["motivo"]
 
 
 @pytest.mark.parametrize("warnings", [["text_truncated"], ["partial_extraction"]])

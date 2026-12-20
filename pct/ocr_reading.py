@@ -3,7 +3,7 @@ import hashlib
 from pathlib import Path
 import sqlite3
 
-from pct.document_intelligence.publication import extraction_complete, system_failure
+from pct.document_intelligence.publication import extraction_complete
 from pct.ocr_job_lease import defer, finish, owned
 from pct.registro_letture.controller_modello import FonteSuperata, PrenotazionePersa, StatoPrenotazione
 from pct.search_index import IndiceRicerca
@@ -45,10 +45,12 @@ def _stamp(path):
     return stat.st_dev, stat.st_ino, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns
 
 
-def _receipt(registry, job, text, state, *, error=""):
+def _receipt(registry, job, text, state, *, error="", guasto=None):
     from pct.registro_letture.verifica_date import date_nel_testo
     source = registry.oggetto(job.tenant_id, job.id_fasc, "documento", job.id_doc)
     outcome = {"caratteri": len(text), "causa": error}
+    if guasto is not None:
+        outcome.update(guasto.esito())
     if state == "letto":
         outcome["date"] = date_nel_testo(text)[:40]
     registry.segna_letto(job.tenant_id, job.id_fasc, source, "ocr", stato=state, esito=outcome)
@@ -88,7 +90,10 @@ def process(store, job, source, *, extract, decrypt):
                 raw_digest = hashlib.sha256(raw).hexdigest()
                 expected = obj.sha256_archivio or obj.sha256
                 if raw_digest != expected:
-                    raise FonteSuperata("ocr_file_non_corrisponde_all_impronta")
+                    # L'inventario è corrente (source.validate): sono i byte sul disco a non corrispondere più.
+                    # Errore del solo documento con il suo motivo, non fonte superata (art. 20 CAD).
+                    from pct.document_intelligence.reading_controller import OriginaleAlterato
+                    raise OriginaleAlterato()
                 content = decrypt(raw)
                 digest = hashlib.sha256(content).hexdigest()
                 if obj.sha256 and digest != obj.sha256:
@@ -122,10 +127,18 @@ def process(store, job, source, *, extract, decrypt):
             registry.rilascia_lettura(registry.lettura_corrente())
             raise
         except Exception as exc:
-            if system_failure(exc):
+            from pct.document_intelligence.guasti import registra_nel_log
+
+            guasto = registra_nel_log(exc, fascicolo=job.id_fasc, documento=job.id_doc, lettore="ocr")
+            if guasto.sistema:
+                registry.rilascia_lettura(registry.lettura_corrente(), incolpevole=not isinstance(exc, MemoryError))
+                raise
+            try:
+                with owned(store, job) as queue, registry.pubblicazione_lettura(registry.lettura_corrente()):
+                    source.validate()
+                    _receipt(registry, job, "", "errore", error=type(exc).__name__, guasto=guasto)
+                    finish(queue, job, "failed", guasto.codice)
+            except PrenotazionePersa:
+                # La ricevuta negativa non è pubblicabile (fonte o coda non più nostre): niente token appeso.
                 registry.rilascia_lettura(registry.lettura_corrente())
                 raise
-            with owned(store, job) as queue, registry.pubblicazione_lettura(registry.lettura_corrente()):
-                source.validate()
-                _receipt(registry, job, "", "errore", error=type(exc).__name__)
-                finish(queue, job, "failed", str(exc)[:300])

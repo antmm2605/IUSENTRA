@@ -46,7 +46,8 @@ def prenota(registro, tenant, fascicolo, oggetto, lettore):
         conn.execute("UPDATE letture_lavori SET stato='running',token=?,lease_until=?,"
                      "tentativi=tentativi+1,aggiornato_il=? WHERE " + FILTRO,
                      (claim.token, deadline(now, LEASE_SECONDS), now, *claim.chiave))
-    return EsitoPrenotazione(StatoPrenotazione.ACQUISITA, replace(claim, recupero_generazione=int(row["recovery_generation"])))
+    return EsitoPrenotazione(StatoPrenotazione.ACQUISITA, replace(
+        claim, recupero_generazione=int(row["recovery_generation"]), tentativi=int(row["tentativi"] or 0) + 1))
 
 
 def rinnova(registro, claim):
@@ -78,13 +79,23 @@ def richiesti(registro, tenant, fascicolo, lettore):
     return {(row["tipo"],row["oggetto_id"],row["sha256"]): row["aggiornato_il"] for row in rows}
 
 
-def chiudi_interrotto(registro, claim):
-    """Un errore infrastrutturale rilascia solo il proprio token, senza ricevuta negativa."""
+def chiudi_interrotto(registro, claim, *, incolpevole=True):
+    """Rilascia solo il proprio token, senza ricevuta negativa: nessuna prenotazione resta appesa.
+
+    ``incolpevole`` (guasto del sistema, non del documento): il tentativo non si conta. Se la fonte o
+    l'evento non sono più quelli prenotati la pubblicazione è rifiutata, ma il token è nostro e univoco:
+    la riga del lavoro si libera comunque, senza toccare ricevute né fatti.
+    """
     from .controller_modello import PrenotazionePersa
+    if claim is None:
+        return
+    sql = ("UPDATE letture_lavori SET stato='pending',token='',lease_until='',"
+           + ("tentativi=CASE WHEN tentativi>0 THEN tentativi-1 ELSE 0 END," if incolpevole else "")
+           + "aggiornato_il=? WHERE " + FILTRO + " AND token=?")
+    parametri = (registro._adesso(), *claim.chiave, claim.token)
     try:
         with pubblicazione_lettura(registro, claim) as conn:
-            conn.execute("UPDATE letture_lavori SET stato='pending',token='',lease_until='',"
-                         "aggiornato_il=? WHERE " + FILTRO + " AND token=?",
-                         (registro._adesso(),*claim.chiave,claim.token))
+            conn.execute(sql, parametri)
     except PrenotazionePersa:
-        pass
+        with transazione(registro) as conn:
+            conn.execute(sql, parametri)

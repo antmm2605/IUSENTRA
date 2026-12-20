@@ -7,7 +7,12 @@ from contextlib import contextmanager
 from pct.registro_letture.controller_modello import (
     FonteSuperata, PrenotazionePersa, StatoPrenotazione,
 )
-from .publication import publication, reading_publication, system_failure
+from .guasti import (
+    CODICE_LETTORE_CADUTO, TENTATIVI_INTERROTTI_MASSIMI, Guasto, registra_nel_log,
+)
+from .motivi_lettura import motivo_per_avvocato
+from .publication import publication, reading_publication
+from .riparazione.lettura import riparazioni_del_giro
 
 
 class OriginaleAlterato(ValueError):
@@ -38,26 +43,59 @@ class DocumentReadingController:
         source.metadata["_controller_state"] = "error"
         source.metadata["_controller_error"] = code
 
+    def _superata(self, source, claim=None, *, incolpevole=False):
+        """La sola fonte cambiata si salta: nessuna ricevuta sulla revisione superata, prenotazione rilasciata.
+
+        Gli altri documenti proseguono e chi ha chiesto la lettura riallinea l'inventario. Il tentativo si
+        conta: una fonte che risulta cambiata a ogni giro non tiene occupato il fascicolo per sempre.
+        """
+        if claim is not None:
+            self.registry.rilascia_lettura(claim, incolpevole=incolpevole)
+        source.metadata["_controller_state"] = "indexing"
+        source.metadata["_controller_superata"] = True
+
+    def _chiudi_con_guasto(self, source, obj, guard, guasto: Guasto, claim):
+        """Ricevuta negativa del solo documento. Vero se è stata scritta."""
+        self._failure(source, guasto.codice)
+        try:
+            with reading_publication(guard):
+                self._receipt(source, obj, "errore", guasto=guasto)
+            return True
+        except FonteSuperata:
+            self._superata(source, claim)
+        except PrenotazionePersa:
+            self.registry.rilascia_lettura(claim)
+            if claim.evento is not None:
+                raise
+            source.metadata["_controller_state"] = "indexing"
+        return False
+
     @contextmanager
     def source(self, service, source, records, context):
         from .indexer import _ready_source_has_extracted_text, _state_for_source
 
-        source.metadata.pop("_controller_state", None)
-        source.metadata.pop("_controller_error", None)
-        if (source.tenant_id, source.fascicolo_id) != (self.tenant, self.fascicolo):
-            raise FonteSuperata("Fonte DocumentAI appartenente a un altro studio o fascicolo.")
+        for chiave in ("_controller_state", "_controller_error", "_controller_superata", "_index_failure"):
+            source.metadata.pop(chiave, None)
         key = str(source.metadata.get("documento_id") or source.source_id)
         obj = self.objects.get(key)
-        if obj is None:
-            raise FonteSuperata("Fonte DocumentAI assente dall'inventario corrente.")
         declared = str(source.sha256 or "").lower()
-        if declared and declared not in {obj.sha256, obj.sha256_archivio}:
-            raise FonteSuperata("L'impronta DocumentAI non coincide con il documento corrente.")
+        if ((source.tenant_id, source.fascicolo_id) != (self.tenant, self.fascicolo) or obj is None
+                or (declared and declared not in {obj.sha256, obj.sha256_archivio})):
+            # Fonte di un altro fascicolo, tolta dall'inventario o con un'altra impronta: non è la revisione
+            # corrente. Si salta lei sola, senza ricevuta; l'inventario si riallinea dopo il giro.
+            self._superata(source)
+            yield False
+            return
         source.sha256 = obj.sha256 if valid_digest(obj.sha256) else ""
         usable = _ready_source_has_extracted_text(
             service, tenant_id=self.tenant, fascicolo_id=self.fascicolo,
             source=source, records=records)
-        outcome = self.registry.prenota_lettura(self.tenant, self.fascicolo, obj, "indice_documentale")
+        try:
+            outcome = self.registry.prenota_lettura(self.tenant, self.fascicolo, obj, "indice_documentale")
+        except FonteSuperata:
+            self._superata(source)
+            yield False
+            return
         if outcome.stato == StatoPrenotazione.GIA_LETTO:
             if not usable:
                 self._failure(source, "testo_salvato_incompleto")
@@ -70,15 +108,23 @@ class DocumentReadingController:
                 self._failure(source, "recupero_mirato_necessario")
             yield False
             return
-        with self.registry.lettura_in_corso(outcome.prenotazione):
+        claim = outcome.prenotazione
+        with self.registry.lettura_in_corso(claim):
             @contextmanager
             def guard():
-                claim = self.registry.lettura_corrente()
-                with self.registry.pubblicazione_lettura(claim):
+                with self.registry.pubblicazione_lettura(self.registry.lettura_corrente()):
                     self.validate_current(obj)
                     yield
                     self.validate_current(obj)
 
+            if claim.tentativi > TENTATIVI_INTERROTTI_MASSIMI:
+                # Le letture precedenti di questa stessa revisione non si sono mai concluse (lettore caduto,
+                # memoria esaurita, fonte sempre «cambiata»): il file non si riapre, il fascicolo prosegue.
+                self._chiudi_con_guasto(source, obj, guard, Guasto(
+                    CODICE_LETTORE_CADUTO, motivo_per_avvocato(CODICE_LETTORE_CADUTO),
+                    f"{claim.tentativi - 1} letture interrotte senza esito"), claim)
+                yield False
+                return
             yielded = False
             try:
                 with reading_publication(guard):
@@ -86,7 +132,7 @@ class DocumentReadingController:
                     # Una ricevuta SQL negativa/ready incompleta non autorizza da sola
                     # una nuova lettura: occorre il bersaglio esplicito del recupero.
                     if not usable and native_state in {"error", "ready", "archived", "indexing"}:
-                        if not outcome.prenotazione.recupero_generazione:
+                        if not claim.recupero_generazione:
                             self._failure(source, "testo_salvato_incompleto" if native_state == "ready"
                                           else "recupero_mirato_necessario")
                             self._receipt(source, obj, "errore")
@@ -95,9 +141,12 @@ class DocumentReadingController:
                             return
                     if not usable and source.supported:
                         self._read_current(source, obj)
-                    source.metadata["_controller_retry"] = bool(outcome.prenotazione.recupero_generazione)
+                    source.metadata["_controller_retry"] = bool(claim.recupero_generazione)
                     yielded = True
-                    yield True
+                    with riparazioni_del_giro() as riparazioni:
+                        yield True
+                    if riparazioni:
+                        source.metadata["_riparazioni"] = list(riparazioni)
                     current = records  # aggiornati in-place dall'indicizzatore nativo
                     good = _ready_source_has_extracted_text(
                         service, tenant_id=self.tenant, fascicolo_id=self.fascicolo,
@@ -105,29 +154,34 @@ class DocumentReadingController:
                     if good:
                         self._receipt(source, obj, "letto")
                     else:
-                        self._failure(source, "source_processing_failed")
-                        self._receipt(source, obj, "errore" if source.supported else "non_leggibile")
+                        # La causa vera è quella registrata dall'indicizzatore per questa fonte.
+                        causa = dict(source.metadata.get("_index_failure") or {})
+                        self._failure(source, str(causa.get("error_code") or "source_processing_failed"))
+                        self._receipt(source, obj, "errore" if source.supported else "non_leggibile",
+                                      motivo=str(causa.get("message") or ""), causa=str(causa.get("causa") or ""))
             except FonteSuperata:
-                # Dentro un evento del fascicolo la coda riprende il giro da capo (il chiamante gestisce
-                # ``PrenotazionePersa``). In una richiesta diretta («Riprova errori») la sola fonte cambiata
-                # si salta: nessuna ricevuta sulla revisione superata, prenotazione rilasciata, gli altri
-                # documenti proseguono e chi ha chiesto la lettura riallinea l'inventario.
-                if outcome.prenotazione.evento is not None:
-                    raise
-                self.registry.rilascia_lettura(self.registry.lettura_corrente())
-                source.metadata["_controller_state"] = "indexing"
-                source.metadata["_controller_superata"] = True
+                # La sola fonte cambiata si salta, dentro e fuori da un evento del fascicolo: gli altri
+                # documenti proseguono, l'inventario si riallinea e la lettura riprende (docs/REGISTRO_LETTURE.md).
+                self._superata(source, claim)
                 if not yielded:
                     yield False
             except PrenotazionePersa:
-                raise
-            except Exception as exc:
-                if system_failure(exc):
-                    self.registry.rilascia_lettura(self.registry.lettura_corrente())
+                # Prenotazione del fascicolo o della fonte non più nostra: si libera il proprio token. Dentro
+                # un evento il giro è di un altro lavoratore e ci si ferma; in una richiesta diretta si salta.
+                self.registry.rilascia_lettura(claim)
+                if claim.evento is not None:
                     raise
-                self._failure(source, getattr(exc, "codice", "") or "source_processing_failed")
-                with reading_publication(guard):
-                    self._receipt(source, obj, "errore", motivo=str(exc)[:300])
+                source.metadata["_controller_state"] = "indexing"
+                if not yielded:
+                    yield False
+            except Exception as exc:
+                guasto = registra_nel_log(exc, fascicolo=self.fascicolo, documento=obj.oggetto_id,
+                                          lettore="indice_documentale")
+                if guasto.sistema:
+                    # La memoria esaurita si conta sul documento: alla quarta volta si chiude lui, non il fascicolo.
+                    self.registry.rilascia_lettura(claim, incolpevole=not isinstance(exc, MemoryError))
+                    raise
+                self._chiudi_con_guasto(source, obj, guard, guasto, claim)
                 if not yielded:
                     yield False
             finally:
@@ -162,11 +216,16 @@ class DocumentReadingController:
         source.sha256, source.size_bytes = digest, len(content)
         source.content_bytes, source.content_path, source.decrypt = bytes(content), None, None
 
-    def _receipt(self, source, obj, state, *, motivo=""):
+    def _receipt(self, source, obj, state, *, motivo="", causa="", guasto: Guasto | None = None):
+        codice = guasto.codice if guasto else source.metadata.get("_controller_error", "")
+        esito = {"stato": "ready" if state == "letto" else "error", "error_code": codice,
+                 "motivo": (guasto.motivo if guasto else motivo) or codice}
+        if guasto or causa:
+            esito["causa"] = guasto.causa if guasto else causa
+        if state == "letto" and source.metadata.get("_riparazioni"):
+            # Letto da una copia di lettura riparata: strumento e impronte restano nella ricevuta (art. 20 CAD).
+            esito["riparazione"] = {"esito": "riparato", **source.metadata["_riparazioni"][-1]}
         with publication():
             current = self.registry.oggetto(self.tenant, self.fascicolo, obj.tipo, obj.oggetto_id)
             self.registry.segna_letto(
-                self.tenant, self.fascicolo, current, "indice_documentale", stato=state,
-                esito={"stato": "ready" if state == "letto" else "error",
-                       "error_code": source.metadata.get("_controller_error", ""),
-                       "motivo": motivo or source.metadata.get("_controller_error", "")})
+                self.tenant, self.fascicolo, current, "indice_documentale", stato=state, esito=esito)

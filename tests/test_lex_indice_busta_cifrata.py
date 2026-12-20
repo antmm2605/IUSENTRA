@@ -136,7 +136,13 @@ def test_errore_storico_per_busta_riclassificato_senza_rilettura(tmp_path, monke
             patch.setattr("pct.document_intelligence.service.extract_text_from_document", storico)
             first = DocumentAIIndexer(service).process(tenant_id="tenant-a", fascicolo_id="fas-1",
                                                        sources=[source], user_context=_context())
-        _registra(service, registro, first.summary, [source])
+        # Dal 20/12/2026 l'indice porta nel riepilogo la causa dell'estrattore e la busta è riconosciuta subito;
+        # la ricevuta storica aveva solo l'esito generico: la si ricostruisce com'era per provare la riclassificazione.
+        assert first.summary.ready == 0
+        oggetto = Oggetto(tipo="documento", oggetto_id=source.source_id, nome=source.filename, sha256=source.sha256)
+        registro.registra_inventario("tenant-a", "fas-1", [oggetto])
+        registro.segna_letto("tenant-a", "fas-1", oggetto, "indice_documentale", stato="errore", esito={
+            "stato": "error", "motivo": "Indicizzazione della fonte non completata.", "error_code": "source_validation_failed"})
         assert registro.letture("tenant-a", "fas-1", lettore="indice_documentale")[0].stato == "errore"
         monkeypatch.setattr("pct.document_intelligence.service.extract_text_from_document", storico)
         monkeypatch.setattr(registro_letture_runtime, "registro_corrente",

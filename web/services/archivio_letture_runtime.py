@@ -31,7 +31,7 @@ from flask import current_app, g, has_app_context, has_request_context
 from pct.archivio_letture import VERSIONE_MOTORE_DOCUMENTI, VERSIONE_MOTORE_PEC, fatti_da_allegato, fatti_da_messaggio, leggi_testo, riassunto_archivio
 from pct.archivio_letture.ciclo import StatoCiclo, stato_ciclo
 from pct.archivio_letture.collaudo import Contesto, contesto_da_fascicolo
-from pct.registro_letture.controller_modello import PrenotazionePersa, LettureIncomplete, PresidiNonDisponibili
+from pct.registro_letture.controller_modello import FonteSuperata, PrenotazionePersa, LettureIncomplete, PresidiNonDisponibili
 from web.services.archivio_letture_controller import lettura_prenotata, oggetto_letto, pubblicazione_derivata
 from web.services.archivio_consegne_esiti import consegna_verificata
 from pct.registro_letture import Fatto, Lettura, Oggetto, RegistroLetture, StatoFascicolo
@@ -205,9 +205,18 @@ def _formato_documento(documento: Any) -> str:
     return ""
 
 
-def _bytes_documento(fascicolo_id: str, documento: Any) -> bytes:
+def _bytes_documento(fascicolo_id: str, documento: Any, *, solleva: bool = False) -> bytes:
+    """I byte in chiaro del documento conservato; vuoto se non si possono leggere.
+
+    ``solleva`` (motore dei documenti): il guasto del file risale come eccezione del SOLO documento, così la
+    ricevuta porta il motivo vero (file assente, permessi, cifrato danneggiato, file alterato) e non «senza
+    testo». Un file i cui byte non corrispondono all'impronta registrata è un errore di quel documento
+    (``stored_file_altered``, art. 20 CAD), mai la perdita della prenotazione dell'intero fascicolo.
+    """
     try:
         from pct.document_crypto import decrypt_doc
+        from pct.document_intelligence.reading_controller import OriginaleAlterato
+        from pct.document_intelligence.security import DocumentAIValidationError
         from web.helpers import get_fascicoli
 
         # Non riusare un manager messo in cache in una lettura precedente della
@@ -216,14 +225,16 @@ def _bytes_documento(fascicolo_id: str, documento: Any) -> bytes:
         manager = get_fascicoli()
         percorso = manager.percorso_documento_lettura(fascicolo_id, str(documento.id))
         limit = BYTE_MASSIMI_EMAIL
-        if not percorso.exists() or percorso.stat().st_size > limit:
-            return b""
+        if not percorso.exists():
+            raise FileNotFoundError(str(percorso))
+        if percorso.stat().st_size > limit:
+            raise DocumentAIValidationError("File superiore al limite configurato per la lettura.")
         import hashlib
         raw = percorso.read_bytes()
         archive = hashlib.sha256(raw).hexdigest()
         expected = str(getattr(documento, "hash_sha256", "") or "").lower()
         if expected and archive != expected:
-            raise PrenotazionePersa("Il file conservato è cambiato durante la lettura.")
+            raise OriginaleAlterato()
         data = decrypt_doc(raw)
         registro = registro_corrente()
         if registro.lettura_corrente() is not None:
@@ -234,7 +245,13 @@ def _bytes_documento(fascicolo_id: str, documento: Any) -> bytes:
         return data
     except PrenotazionePersa:
         raise
-    except Exception:
+    except Exception as exc:
+        from pct.document_intelligence.guasti import guasto_di_sistema
+
+        if solleva or guasto_di_sistema(exc):
+            raise
+        logger.info("Documento %s/%s non leggibile dal disco: %s", fascicolo_id,
+                    getattr(documento, "id", ""), type(exc).__name__)
         return b""
 
 
@@ -593,7 +610,7 @@ def _leggi_un_documento(fascicolo: Any, registro: RegistroLetture, tenant: str, 
     letture = testi_documento(fascicolo, documento, preferisci_salvati=True) if rilettura else testi_documento(fascicolo, documento)
     if not letture:
         from web.services.archivio_testo_contenitori import estrai_contenuto
-        data = _bytes_documento(fascicolo_id, documento)
+        data = _bytes_documento(fascicolo_id, documento, solleva=True)
         nome = str(getattr(documento, "percorso", "") or oggetto.nome)
         estratto = estrai_contenuto(data, nome)
         if estratto.testo.strip() and not estratto.errori:
@@ -1756,6 +1773,13 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
                         if not registro.rinnova_evento(tenant_id, fascicolo_id, worker_id, generazione, progresso=True):
                             perso = True
                             break
+            except FonteSuperata as exc:
+                # Una fonte cambiata fuori dai percorsi per documento (che la saltano da soli): la prenotazione
+                # del fascicolo è ancora nostra, quindi l'evento si conclude e torna in coda con attesa
+                # crescente. Lasciarlo «in lavoro» lo bloccava fino alla scadenza della prenotazione (30 minuti).
+                errore_evento = "Una fonte è cambiata durante la lettura: il giro riprende con l'inventario riallineato."
+                codice_errore = "FonteSuperata"
+                logger.warning("Lettura in sfondo del fascicolo %s da riprendere: %s", fascicolo_id, exc)
             except PrenotazionePersa:
                 perso = True
             except _FascicoloInesistente:
@@ -2251,6 +2275,10 @@ def riprendi_eventi_lettura(app: Any, *, limite_per_tenant: int = 20, solo_prior
             ripresi_fermi += se_libero(lambda: riprendi_letture_ferme(registro, tenant_id), 0)
             accodati += se_libero(lambda: accoda_letture_pendenti(registro, tenant_id), 0)
             accodati += se_libero(lambda: riprendi_letture_interrotte(registro, tenant_id), 0)
+            # Ogni documento difettoso prova a ripararsi da solo, di notte, con tentativi limitati (20/12/2026).
+            from web.services.riparazione_documenti_runtime import ripara_studio
+
+            accodati += int(se_libero(lambda: ripara_studio(app, registro, tenant_id, paths), {}).get("riletture_richieste") or 0)
             proposte_storico += int(se_libero(lambda: esamina_proposte_storico_studio(app, registro, tenant_id, paths), {}).get("fascicoli") or 0)
             se_libero(lambda: aggiorna_esperienza_conclusi(app, registro, tenant_id, paths), 0)
         residui += se_libero(lambda: registro.eventi_aperti(tenant_id), 0)

@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import contextlib
+
 import json
 import logging
 import sqlite3
@@ -284,6 +286,22 @@ def _superseded_pec_notification_keys(agenda: Any, scadenziario: Any, items: lis
     return ((inactive_keys - active_keys) | aliases) - active_items
 
 
+@contextlib.contextmanager
+def _contesto_dello_studio(paths: Mapping[str, Any], tenant_slug: str):
+    """Nel job senza richiesta apre il contesto dello studio, come la lettura in sfondo; in richiesta non cambia nulla."""
+    from flask import current_app, has_request_context
+
+    if has_request_context():
+        yield
+        return
+    from web.services.proposte_storico_runtime import _contesto_studio
+
+    # Lo studio si cerca per nome (slug): l'identificativo delle notifiche è l'id interno, non lo slug.
+    slug = str(paths.get("_TENANT_LETTURE_ID") or paths.get("_TENANT_PRESIDIO_ID") or tenant_slug or "").strip()
+    with _contesto_studio(current_app._get_current_object(), dict(paths), slug):
+        yield
+
+
 def materialize_agenda_scadenziario_notifications_for_paths(
     paths: Mapping[str, Any],
     *,
@@ -324,8 +342,13 @@ def materialize_agenda_scadenziario_notifications_for_paths(
     from pct.ora_italiana import oggi_roma
     from web.services.termine_lungo_runtime import completa_termini_lunghi_runtime, riconvalida_termini_lunghi_runtime
 
-    termini_lunghi = completa_termini_lunghi_runtime(_pec_audit_db_path_for_paths(paths), scadenziario, oggi=oggi_roma())
-    termini_lunghi["riconvalida"] = riconvalida_termini_lunghi_runtime(scadenziario)
+    # Il termine lungo legge i fatti e i testi del fascicolo dall'archivio delle letture: nel job dello scheduler
+    # serve il contesto dello studio, altrimenti il registro rifiuta l'accesso (letture cross-studio) e la data
+    # di deposito della sentenza non arriva mai (20/12/2026: oltre 2.000 rifiuti in 48 ore).
+    with _contesto_dello_studio(paths, tenant_label):
+        termini_lunghi = completa_termini_lunghi_runtime(
+            _pec_audit_db_path_for_paths(paths), scadenziario, oggi=oggi_roma())
+        termini_lunghi["riconvalida"] = riconvalida_termini_lunghi_runtime(scadenziario)
     rinnovi_documenti = _proponi_rinnovi_documenti(paths, backend, scadenziario, oggi_roma())
     doppioni_riuniti = _riunisci_doppioni(scadenziario, agenda)
     proposte_decorse = _chiudi_proposte_decorse(scadenziario)

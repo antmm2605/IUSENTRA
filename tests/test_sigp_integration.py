@@ -2,11 +2,9 @@ from __future__ import annotations
 
 import sqlite3
 
-from flask import Flask, g
 
 from integrations.sigp.registry import get_active_sigp_schema
 from integrations.sigp.repository import SigpRepository
-from integrations.sigp.routes import sigp_bp
 from integrations.sigp.service import get_sigp_status, prepara_deposito_sigp
 from integrations.sigp.xml_builder import build_sigp_xml
 
@@ -83,28 +81,6 @@ def test_sigp_repository_crea_schema_sqlite(tmp_path):
     assert "sigp_depositi" in tables
     assert "sigp_validazioni" in tables
 
-
-def test_sigp_blueprint_api_prepara_deposito():
-    app = Flask(__name__)
-    app.secret_key = "test"
-
-    @app.before_request
-    def _login_test_user():
-        g.utente_corrente = object()
-
-    app.register_blueprint(sigp_bp)
-    client = app.test_client()
-
-    status_response = client.get("/sigp/status")
-    assert status_response.status_code == 200
-    assert status_response.get_json()["status"]["module_name"] == "Percorso PST unico"
-
-    response = client.post("/sigp/depositi/prepara", json=_valid_payload())
-    payload = response.get_json()
-
-    assert response.status_code == 400
-    assert payload["fase"] == "validazione_xsd"
-    assert payload["validation_code"] == "SIGP_XSD_MANCANTE"
 
 
 def test_sigp_status_espone_fonti_e_ambienti():

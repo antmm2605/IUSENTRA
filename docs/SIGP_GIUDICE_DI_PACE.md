@@ -17,7 +17,6 @@ La nota ufficiale indica `Professionista.xsd` versione 2.0 e il nuovo atto CTU p
 - `integrations/sigp/xml_builder.py`: builder XML di bozza tecnica.
 - `integrations/sigp/predeposito.py`: controlli minimi di predeposito.
 - `integrations/sigp/service.py`: orchestrazione `dati -> XML -> XSD`.
-- `integrations/sigp/routes.py`: UI `/sigp` e API `/sigp/depositi/prepara`.
 - `integrations/sigp/sync_mapper.py`: normalizzazione di payload reali autorizzati PST/PdA/Local Connector.
 - `integrations/sigp/sync_repository.py`: persistenza SQLite dello snapshot completo del fascicolo SIGP.
 - `integrations/sigp/sync_service.py`: importazione controllata dei dati autorizzati nel repository.
@@ -36,14 +35,7 @@ La sincronizzazione fascicolo SIGP importa solo payload reali ottenuti tramite c
 
 Il gestionale non effettua scraping HTML di pagine come `sigp_infofascicolo.wp`, non salva PIN, non salva credenziali del portale nel cloud e non esegue download massivo non presidiato.
 
-Endpoint applicativi:
-
-```text
-GET  /sigp/sync/status
-POST /sigp/sync/importa-payload
-```
-
-`POST /sigp/sync/importa-payload` accetta un payload JSON reale gia' ottenuto dal canale autorizzato e lo salva come snapshot completo: fascicolo, parti, eventi, udienze, documenti, provvedimenti e comunicazioni. Non usa fixture e non applica limiti fissi sul numero di documenti.
+Le vecchie pagine e API `/sigp` e `/sigp-sync` sono state rimosse (20/12/2026): gli indirizzi rimandano al percorso unico di acquisizione PST (`web/blueprints/sigp_redirects.py`). `import_authorized_sigp_payload` resta disponibile come servizio: salva lo snapshot completo del fascicolo (parti, eventi, udienze, documenti, provvedimenti e comunicazioni) senza fixture e senza limiti fissi sul numero di documenti.
 
 ## Installazione XSD
 

@@ -47,6 +47,18 @@ def test_orario_occupato_dice_con_chi_e_propone_il_primo_libero(agenda_lex):
     assert titoli == ["PROVA COLLAUDO LEX", "Udienza Rossi"]
 
 
+
+def test_orario_occupato_non_rivela_impegni_non_visibili(agenda_lex, monkeypatch):
+    """Un impegno di una pratica che l'utente non vede: si dice solo «un impegno riservato»."""
+    from lex.http_crea_appuntamento import crea_appuntamento_http_payload as crea
+    from pct.agenda import TipoAppuntamento
+
+    agenda_lex.aggiungi("Udienza riservata Verdi", TipoAppuntamento.UDIENZA, "2027-01-12T16:00:00", 60)
+    monkeypatch.setattr("web.services.agenda_accesso.appuntamento_visibile", lambda voce, get_fascicoli=None: False)
+    risposta = crea("crea un appuntamento “PROVA COLLAUDO LEX” il 12/01/2027 alle 16:00")["answer"]
+    assert "Verdi" not in risposta
+    assert risposta.startswith("Alle 16:00 del 12/01/2027 ha già un impegno riservato.")
+
 def test_sovrapposizione_nuova_dopo_la_proposta_non_passa(agenda_lex):
     from lex.http_crea_appuntamento import crea_appuntamento_http_payload as crea
     from pct.agenda import TipoAppuntamento

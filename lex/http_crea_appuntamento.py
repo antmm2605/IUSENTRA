@@ -63,11 +63,20 @@ def _primo_orario_libero(agenda, data_ora: str, durata: int) -> str:
 def _messaggio_sovrapposizione(agenda, sovrapposti, data_ora: str, durata: int) -> str:
     """«Alle 16:00 del 12/01/2027 ha già «Udienza Rossi». Vuole che lo fissi comunque, o preferisce un altro orario? …»"""
     quando = _ora_locale(data_ora)
+    from web.helpers import get_fascicoli
+    from web.services.agenda_accesso import appuntamento_visibile
+
     impegni = []
+    riservati = 0
     for voce in sovrapposti:
+        if not appuntamento_visibile(voce, get_fascicoli):
+            riservati += 1
+            continue
         inizio = _ora_locale(voce.data_ora)
         orario = "" if inizio == quando else f" (dalle {inizio:%H:%M})"
         impegni.append(f"«{voce.titolo}»{orario}")
+    if riservati:
+        impegni.append("un impegno riservato" if riservati == 1 else f"{riservati} impegni riservati")
     elenco = impegni[0] if len(impegni) == 1 else ", ".join(impegni[:-1]) + " e " + impegni[-1]
     testo = (f"Alle {quando:%H:%M} del {quando:%d/%m/%Y} ha già {elenco}. "
              "Vuole che lo fissi comunque, o preferisce un altro orario?")

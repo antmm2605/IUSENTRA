@@ -9,6 +9,7 @@ Ogni fascicolo è legato a un cliente e raccoglie:
 """
 
 import copy
+import logging
 import json
 import uuid
 import zipfile
@@ -3359,6 +3360,46 @@ class GestioneFascicoli:
             f.modificato_il = original_modificato
             salva()
             raise
+        # Le versioni precedenti seguono il documento: i loro file non restano orfani sul disco.
+        for file_versione in self._file_versioni_da_eliminare(f, doc, resolved):
+            try:
+                file_versione.unlink()
+            except OSError:
+                logging.getLogger(__name__).warning(
+                    "Versione precedente non eliminata dal disco (fascicolo %s, documento %s)", id_fasc, id_doc)
+
+    def _file_versioni_da_eliminare(self, f: "Fascicolo", doc: "Documento", principale: Path) -> list[Path]:
+        """File delle versioni precedenti di ``doc`` che si possono cancellare con il documento.
+
+        Solo file dentro la cartella del fascicolo, non link simbolici e non usati da un altro documento del
+        fascicolo (file corrente o versione di un altro documento, in archivio o nel cestino).
+        """
+        cartella = (self.documents_dir / f.id).resolve()
+
+        def risolto(percorso: str) -> Path | None:
+            rel = Path(str(percorso or "").replace("\\", "/"))
+            if not str(percorso or "").strip() or rel.is_absolute() or ".." in rel.parts:
+                return None
+            candidato = self.documents_dir / rel
+            if candidato.is_symlink():
+                return None
+            pieno = candidato.resolve()
+            return pieno if pieno.is_relative_to(cartella) and pieno != cartella else None
+
+        in_uso: set[Path] = set()
+        for altro in [*f.documenti, *f.documenti_cestino]:
+            if altro.id == doc.id:
+                continue
+            for percorso in [altro.percorso, *(v.percorso for v in altro.versioni or [])]:
+                if (pieno := risolto(percorso)) is not None:
+                    in_uso.add(pieno)
+        da_eliminare: list[Path] = []
+        for versione in doc.versioni or []:
+            pieno = risolto(versione.percorso)
+            if pieno is None or pieno == principale or pieno in in_uso or pieno in da_eliminare or not pieno.is_file():
+                continue
+            da_eliminare.append(pieno)
+        return da_eliminare
 
     @serialized_documents
     def aggiorna_documento_metadati(

@@ -1907,3 +1907,40 @@ def test_stesso_cliente_e_rg_in_uffici_diversi_restano_due_fascicoli(gf):
     assert roma.id != milano.id
     assert variante.id == milano.id
     assert not duplicate_practice_groups([roma, milano])
+
+
+def test_eliminazione_definitiva_toglie_anche_i_file_delle_versioni(gf, fascicolo_base):
+    from pct.fascicoli import DocumentoVersione
+
+    # Collaudo 20/12/2026: le versioni precedenti restavano sul disco dopo l'eliminazione definitiva.
+    doc = gf.aggiungi_documento(fascicolo_base.id, "procura.docx", TipoDocumento.ALTRO, b"prima")
+    gf.sostituisci_documento(fascicolo_base.id, doc.id, "procura.docx", b"seconda")
+    gf.sostituisci_documento(fascicolo_base.id, doc.id, "procura.docx", b"terza")
+    altro = gf.aggiungi_documento(fascicolo_base.id, "allegato.pdf", TipoDocumento.ALTRO, b"altro")
+    letto = next(d for d in gf.get(fascicolo_base.id).documenti if d.id == doc.id)
+    versioni = [gf.documents_dir / v.percorso for v in letto.versioni if v.percorso]
+    assert len(versioni) == 2 and all(p.exists() for p in versioni)
+    # Una versione che punta al file di un altro documento non si tocca (file condiviso).
+    letto.versioni.append(DocumentoVersione(hash_sha256="", percorso=altro.percorso, dimensione_bytes=5,
+                                            sostituito_il="2026-12-20T10:00:00", sostituito_da="test"))
+    corrente = gf.percorso_documento(fascicolo_base.id, doc.id)
+    gf.rimuovi_documento(fascicolo_base.id, doc.id)
+    gf.elimina_documento_definitivamente(fascicolo_base.id, doc.id)
+    assert not corrente.exists()
+    assert not any(p.exists() for p in versioni)
+    assert (gf.documents_dir / altro.percorso).exists()
+
+
+def test_eliminazione_definitiva_non_tocca_versioni_fuori_dal_fascicolo(gf, fascicolo_base, tmp_path):
+    from pct.fascicoli import DocumentoVersione
+
+    doc = gf.aggiungi_documento(fascicolo_base.id, "atto.docx", TipoDocumento.ALTRO, b"uno")
+    fuori = gf.documents_dir / "altro_fascicolo" / "atto_vecchio.docx"
+    fuori.parent.mkdir(parents=True, exist_ok=True)
+    fuori.write_bytes(b"vecchio")
+    letto = next(d for d in gf.get(fascicolo_base.id).documenti if d.id == doc.id)
+    letto.versioni.append(DocumentoVersione(hash_sha256="", percorso="altro_fascicolo/atto_vecchio.docx",
+                                            dimensione_bytes=7, sostituito_il="2026-12-20T10:00:00", sostituito_da="test"))
+    gf.rimuovi_documento(fascicolo_base.id, doc.id)
+    gf.elimina_documento_definitivamente(fascicolo_base.id, doc.id)
+    assert fuori.exists()

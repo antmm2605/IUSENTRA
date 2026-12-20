@@ -949,7 +949,12 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
             return False
         return _testo(riga.get("impronta")) == _testo(impronta)
 
-    def segna_fascicolo(self, tenant_id: str, fascicolo_id: str, lettore: str, *, impronta: str, oggetti_totali: int, oggetti_letti: int, stato: str = "completa", versione: str | None = None, esito: dict[str, Any] | None = None) -> None:
+    def segna_fascicolo(self, tenant_id: str, fascicolo_id: str, lettore: str, *, impronta: str, oggetti_totali: int, oggetti_letti: int, stato: str = "completa", versione: str | None = None, esito: dict[str, Any] | None = None, riconferma: bool = False) -> None:
+        """La ricevuta del giro del lettore sul fascicolo.
+
+        Un esito identico non si riscrive, salvo ``riconferma``: il giro forzato (per esempio dopo una
+        decisione del catalogo) deve lasciare la data del ciclo successiva a ciò che lo ha richiesto.
+        """
         lettore = _lettore(lettore)
         if stato not in {"completa", "parziale", "errore"}:
             raise RegistroLettureError("Stato del fascicolo non valido.")
@@ -965,7 +970,7 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
             ).fetchone()
             if esistente:
                 precedente = _riga(esistente)
-                if all(precedente.get(campo) == valore for campo, valore in valori.items() if campo != "aggiornato_il"):
+                if not riconferma and all(precedente.get(campo) == valore for campo, valore in valori.items() if campo != "aggiornato_il"):
                     return  # stesso esito: nessuna scrittura o nuova revisione del fascicolo
                 self._aggiorna(conn, "letture_fascicoli", valori, "tenant_id = ? AND fascicolo_id = ? AND lettore = ?", (tenant, fascicolo, lettore))
             else:

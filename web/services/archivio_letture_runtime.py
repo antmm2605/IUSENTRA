@@ -424,6 +424,10 @@ def testi_documento(fascicolo: Any, documento: Any, *, preferisci_salvati: bool 
 
     Con ``preferisci_salvati`` si consultano soltanto testi già estratti e associati
     all'impronta corrente. Se mancano, il chiamante riceve un elenco vuoto.
+
+    Alla prima lettura il testo nativo del PDF resta la fonte principale anche se l'indice
+    ha già un testo: l'indice può venire dall'OCR e non dà la certezza del testo nativo,
+    quindi un'udienza letta solo da lì resterebbe «plausibile» e non arriverebbe all'agenda.
     """
     fascicolo_id = _testo(getattr(fascicolo, "id", ""))
     salvati: list[tuple[str, str]] = []
@@ -435,7 +439,7 @@ def testi_documento(fascicolo: Any, documento: Any, *, preferisci_salvati: bool 
         indice = ""  # encrypted storage is never readable evidence
     if indice.strip() and indice.strip() != ocr.strip():
         salvati.append(("indice", indice))
-    if preferisci_salvati or salvati:
+    if preferisci_salvati:
         return salvati
     nativo = _testo_nativo(fascicolo_id, documento)
     return ([("nativo", nativo)] if nativo else []) + salvati
@@ -1025,14 +1029,14 @@ def _mancanti_motori(registro: RegistroLetture, tenant: str, fascicolo_id: str) 
     return mancanti, errori
 
 
-def _segna_ciclo(registro: RegistroLetture, tenant: str, fascicolo_id: str, *, impronta: str, totali: int, letti: int, stato: str, motivo: str = "") -> None:
+def _segna_ciclo(registro: RegistroLetture, tenant: str, fascicolo_id: str, *, impronta: str, totali: int, letti: int, stato: str, motivo: str = "", riconferma: bool = False) -> None:
     """La ricevuta del fascicolo è pubblicata solo dal proprietario corrente."""
     with registro.pubblicazione_evento():
         registro.segna_fascicolo(
             tenant, fascicolo_id, LETTORE_DOCUMENTI,
             impronta=impronta, oggetti_totali=totali, oggetti_letti=letti,
             stato=stato, versione=VERSIONE_MOTORE_DOCUMENTI,
-            esito={"motivo": motivo} if motivo else {},
+            esito={"motivo": motivo} if motivo else {}, riconferma=riconferma,
         )
 
 
@@ -1350,7 +1354,7 @@ def leggi_fascicolo(fascicolo: Any, *, forza: bool = False, limite: int = 200, r
         impronta=impronta, totali=len(registro.oggetti(tenant, fascicolo_id)),
         letti=letti_correnti,
         stato="errore" if errori_fonti or errori_consegne or messaggi is None else ("parziale" if restano else "completa"),
-        motivo=motivo,
+        motivo=motivo, riconferma=forza,
     )
     if messaggi is not None:
         _segna_riga_pec(registro, tenant, fascicolo_id, impronta=impronta)

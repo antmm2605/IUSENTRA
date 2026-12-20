@@ -109,15 +109,6 @@ def _cifrato_danneggiato(tmp_path, monkeypatch, service):
     return fonte(tmp_path, "guasto", "atto.txt", b"PCTENC\x01cifrato danneggiato", decifra=decifra)
 
 
-def _chiave_mancante(tmp_path, monkeypatch, service):
-    from pct.document_crypto import ChiaveDocumentiMancante
-
-    def decifra(_dati):
-        raise ChiaveDocumentiMancante()
-
-    return fonte(tmp_path, "guasto", "atto.txt", b"PCTENC\x01cifrato senza chiave", decifra=decifra)
-
-
 def _alterato(tmp_path, monkeypatch, service):
     oggetto, sorgente = fonte(tmp_path, "guasto", "atto.txt", b"Atto originale.")
     sorgente.content_path.write_bytes(b"Byte riscritti fuori dall'archivio.")
@@ -169,7 +160,6 @@ GUASTI = [
     ("permessi", _permessi, {"source_access_denied"}),
     ("file_assente", _assente, {"source_unavailable"}),
     ("cifrato_danneggiato", _cifrato_danneggiato, {"encrypted_document_damaged"}),
-    ("chiave_mancante_un_file", _chiave_mancante, {"document_key_missing"}),
     ("impronta_diversa", _alterato, {"stored_file_altered"}),
     ("pdf_troncato", _file("troncato.pdf", fabbrica.pdf_troncato), {"pdf_inspector_failed", "pdf_extraction_failed"}),
     ("pdf_con_password", _file("protetto.pdf", fabbrica.pdf_con_password),
@@ -334,13 +324,16 @@ def test_classificazione_centrale_dei_guasti():
     from pct.document_crypto import ChiaveDocumentiMancante
     from pct.registro_letture import RegistroLettureError
 
+    # Revisione del 20/12/2026: la chiave mancante e l'errore di I/O del dispositivo sono di sistema
+    # (tests/test_guasti_sistema_e_riavvii.py).
     for eccezione in (sqlite3.OperationalError("locked"), RegistroLettureError("registro"), MemoryError(),
-                      OSError(28, "No space left on device"), OSError(30, "Read-only file system")):
+                      OSError(28, "No space left on device"), OSError(30, "Read-only file system"),
+                      ChiaveDocumentiMancante(), OSError(5, "Input/output error")):
         assert guasti.guasto_di_sistema(eccezione) and guasti.classifica(eccezione).sistema
     attesi = {PermissionError(13, "Permission denied"): "source_access_denied",
               FileNotFoundError(2, "No such file"): "source_unavailable", InvalidTag(): "encrypted_document_damaged",
-              ChiaveDocumentiMancante(): "document_key_missing", TimeoutError(): "reading_timeout",
-              OSError(5, "Input/output error"): "source_io_error", RuntimeError("boh"): "source_processing_failed",
+              TimeoutError(): "reading_timeout",
+              OSError(22, "Invalid argument"): "source_io_error", RuntimeError("boh"): "source_processing_failed",
               KeyError("campo"): "source_processing_failed"}
     for eccezione, codice in attesi.items():
         guasto = guasti.classifica(eccezione)

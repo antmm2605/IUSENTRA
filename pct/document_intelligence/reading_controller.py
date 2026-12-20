@@ -8,11 +8,26 @@ from pct.registro_letture.controller_modello import (
     FonteSuperata, PrenotazionePersa, StatoPrenotazione,
 )
 from .guasti import (
-    CODICE_LETTORE_CADUTO, TENTATIVI_INTERROTTI_MASSIMI, Guasto, registra_nel_log,
+    CODICE_LETTORE_CADUTO, TENTATIVI_INTERROTTI_MASSIMI, GiroDiLettura, Guasto, conta_tentativo, eccezione_del_giro,
+    guasto_di_sistema, registra_nel_log,
 )
 from .motivi_lettura import motivo_per_avvocato
 from .publication import publication, reading_publication
 from .riparazione.lettura import riparazioni_del_giro
+
+
+def _rilascia_senza_contare(registry, claim, *, incolpevole=True):
+    """Token rilasciato (di norma senza contare il tentativo); se neppure questo riesce lo libera la scadenza.
+
+    Non solleva: l'errore che conta è quello che ha fermato la lettura e risale al giro.
+    """
+    import logging
+
+    try:
+        registry.rilascia_lettura(claim, incolpevole=incolpevole)
+    except Exception:
+        logging.getLogger(__name__).warning("Prenotazione non rilasciata (registro non raggiungibile): "
+                                            "si libera alla scadenza", exc_info=True)
 
 
 class OriginaleAlterato(ValueError):
@@ -38,6 +53,8 @@ class DocumentReadingController:
         self.registry, self.tenant, self.fascicolo = registry, str(tenant), str(fascicolo)
         self.objects = {item.oggetto_id: item for item in objects if item.tipo == "documento"}
         self.validate_current = validate_current
+        # Un controller per giro del fascicolo: ricorda i sigilli AES-GCM rifiutati di fila (chiave sbagliata).
+        self.giro = GiroDiLettura()
 
     def _failure(self, source, code):
         source.metadata["_controller_state"] = "error"
@@ -55,7 +72,11 @@ class DocumentReadingController:
         source.metadata["_controller_superata"] = True
 
     def _chiudi_con_guasto(self, source, obj, guard, guasto: Guasto, claim):
-        """Ricevuta negativa del solo documento. Vero se è stata scritta."""
+        """Ricevuta negativa del solo documento. Vero se è stata scritta.
+
+        Se proprio ora il registro non è raggiungibile (database bloccato) la ricevuta non si scrive: il token
+        si rilascia senza contare il tentativo e il guasto di sistema risale al giro, che riprende da solo.
+        """
         self._failure(source, guasto.codice)
         try:
             with reading_publication(guard):
@@ -68,6 +89,11 @@ class DocumentReadingController:
             if claim.evento is not None:
                 raise
             source.metadata["_controller_state"] = "indexing"
+        except Exception as exc:
+            if not guasto_di_sistema(exc):
+                raise
+            _rilascia_senza_contare(self.registry, claim)
+            raise
         return False
 
     @contextmanager
@@ -119,7 +145,9 @@ class DocumentReadingController:
 
             if claim.tentativi > TENTATIVI_INTERROTTI_MASSIMI:
                 # Le letture precedenti di questa stessa revisione non si sono mai concluse (lettore caduto,
-                # memoria esaurita, fonte sempre «cambiata»): il file non si riapre, il fascicolo prosegue.
+                # memoria esaurita, fonte sempre «cambiata», ma anche riavvii del servizio: una prenotazione
+                # scaduta non dice quale dei due). La ricevuta è «errore» riprovabile, mai «non_leggibile»: la
+                # riparazione notturna (via ``RILETTURA``) e «Riprova errori» la riprendono azzerando i tentativi.
                 self._chiudi_con_guasto(source, obj, guard, Guasto(
                     CODICE_LETTORE_CADUTO, motivo_per_avvocato(CODICE_LETTORE_CADUTO),
                     f"{claim.tentativi - 1} letture interrotte senza esito"), claim)
@@ -153,9 +181,11 @@ class DocumentReadingController:
                         source=source, records=current)
                     if good:
                         self._receipt(source, obj, "letto")
+                        self.giro.interrompi_serie()
                     else:
                         # La causa vera è quella registrata dall'indicizzatore per questa fonte.
                         causa = dict(source.metadata.get("_index_failure") or {})
+                        self.giro.interrompi_serie()
                         self._failure(source, str(causa.get("error_code") or "source_processing_failed"))
                         self._receipt(source, obj, "errore" if source.supported else "non_leggibile",
                                       motivo=str(causa.get("message") or ""), causa=str(causa.get("causa") or ""))
@@ -176,11 +206,14 @@ class DocumentReadingController:
                     yield False
             except Exception as exc:
                 guasto = registra_nel_log(exc, fascicolo=self.fascicolo, documento=obj.oggetto_id,
-                                          lettore="indice_documentale")
+                                          lettore="indice_documentale", giro=self.giro)
                 if guasto.sistema:
-                    # La memoria esaurita si conta sul documento: alla quarta volta si chiude lui, non il fascicolo.
-                    self.registry.rilascia_lettura(claim, incolpevole=not isinstance(exc, MemoryError))
-                    raise
+                    # Memoria esaurita ed errore di I/O si contano sul documento: alla quarta volta si chiude lui.
+                    _rilascia_senza_contare(self.registry, claim, incolpevole=not conta_tentativo(exc))
+                    errore = eccezione_del_giro(guasto, exc)
+                    if errore is exc:
+                        raise
+                    raise errore
                 self._chiudi_con_guasto(source, obj, guard, guasto, claim)
                 if not yielded:
                     yield False

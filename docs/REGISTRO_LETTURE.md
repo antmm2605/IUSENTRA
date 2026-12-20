@@ -138,16 +138,29 @@ Il guasto di un documento non è mai il guasto del fascicolo (regola del
   nel messaggio — rilascia la prenotazione e prosegue. Un'eccezione sconosciuta
   è del documento (scelta prudente);
 - **guasto di sistema** (`guasto_di_sistema`: registro o database non
-  raggiungibili, `MemoryError`, disco pieno, sola lettura, descrittori
-  esauriti): il giro si ferma, la prenotazione in corso torna prenotabile senza
-  contare il tentativo e l'evento riprende con la sua attesa crescente.
+  raggiungibili — sqlite3, psycopg, psycopg_pool, psycopg2 — anche se avvolti da
+  un'altra eccezione, perché si risale `__cause__`/`__context__`; connessione
+  rifiutata o interrotta; `MemoryError`; disco pieno, sola lettura, EIO, ESTALE,
+  EAGAIN, descrittori esauriti; chiave dei documenti mancante
+  `ChiaveDocumentiMancante`; sigillo AES-GCM rifiutato da
+  `CHIAVE_RIFIUTATA_CONSECUTIVI` (3) documenti di fila nello stesso giro, che
+  risale come `ChiaveRifiutata`): il giro si ferma, la prenotazione in corso
+  torna prenotabile senza contare il tentativo (memoria esaurita ed EIO si
+  contano, perché possono dipendere dal file) e l'evento riprende con la sua
+  attesa crescente. Anche il database bloccato mentre si scrive la ricevuta
+  negativa rilascia il token senza contare il tentativo. Il codice
+  `reading_timeout` nasce solo dai tipi (`TimeoutError`, timeout dichiarato
+  dall'estrattore), mai dalla parola «timeout» nel messaggio.
 
 Nessun documento si ritenta all'infinito: dopo la ricevuta negativa il lavoro è
 `failed` e serve un recupero mirato; i motori dell'archivio chiudono come
 `non_leggibile` al terzo tentativo; una lettura che non si conclude mai (lettore
-caduto, memoria esaurita, fonte sempre «cambiata») si chiude al quarto tentativo
+caduto, memoria esaurita, fonte sempre «cambiata», ma anche riavvii del
+servizio: la prenotazione scaduta non distingue) si chiude al quarto tentativo
 con `reading_crashed_repeatedly` senza riaprire il file
-(`Prenotazione.tentativi`). Il catalogo registra la ricevuta `catalogo` in
+(`Prenotazione.tentativi`), sempre come **errore riprovabile**, mai come
+`non_leggibile`: «Riprova errori» e, per l'indice, la riparazione notturna la
+riprendono azzerando i tentativi. Il catalogo registra la ricevuta `catalogo` in
 errore del solo documento non classificato e non lo riprova finché non cambiano
 le regole o non lo chiede l'avvocato.
 
@@ -163,16 +176,23 @@ modifica mai l'originale (art. 20 CAD, art. 3 D.M. 44/2011):
 - di notte `web/services/riparazione_documenti_runtime.py` prende le ricevute in
   errore dell'indice e, per codice (`piano.py`), chiede la rilettura del solo
   documento, ricostruisce l'originale cifrato rovinato dalla vecchia riparazione
-  UTF-8 (accettato solo se il sigillo AES-GCM lo conferma; il file danneggiato
-  resta in `riparazioni/danneggiati`), oppure segnala ciò che il software non
+  UTF-8 (accettato solo se il sigillo AES-GCM lo conferma e se il file non è
+  cambiato durante la ricostruzione: inode, data di modifica, dimensione e byte
+  si riconfrontano subito prima del cambio di nome; il file danneggiato resta in
+  `riparazioni/danneggiati`, eliminato con l'eliminazione definitiva del
+  documento e comunque dopo 90 giorni; se l'inventario era stato allineato al
+  file rovinato, `Documento.hash_sha256` torna all'impronta verificata dal
+  sigillo con il motivo nelle note), oppure segnala ciò che il software non
   deve correggere da solo: permessi (con percorso, proprietario e permessi),
   file assente (con la fonte da cui recuperarlo), chiave dello studio mancante;
 - al più tre tentativi a 1, 2 e 4 giorni (`tentativi.py`, registro
   `intelligence/riparazione_documenti.json`); poi la ricevuta resta in errore con
   il motivo, l'esito della riparazione e l'azione per la persona, visibili nel
-  pannello «Letture e verifiche».
+  pannello «Letture e verifiche». Le ricevute definitive non si riscrivono a ogni
+  giro; un giro non riuscito si annota (`ultimo_errore`) e non si ripete prima
+  di un'ora.
 
-Prove: `tests/test_guasti_documento_isolati.py`,
+Prove: `tests/test_guasti_sistema_e_riavvii.py`, `tests/test_guasti_documento_isolati.py`,
 `tests/test_guasti_catena_intera.py`, `tests/test_riparazione_documenti.py`.
 
 

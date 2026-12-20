@@ -32,8 +32,9 @@ MOTIVI: dict[str, str] = {
     "document_too_complex": "Il documento ha una struttura troppo annidata per la lettura automatica. "
                             "Salvarlo in PDF e ricaricarlo.",
     "reading_crashed_repeatedly": "La lettura di questo documento si è interrotta più volte senza concludersi: "
-                                  "è stata sospesa per non fermare gli altri documenti del fascicolo. "
-                                  "Ricaricare una copia del documento in PDF con testo.",
+                                  "è stata sospesa per non fermare gli altri documenti del fascicolo. Il software "
+                                  "la riprova di notte (anche «Riprova errori»); se si ripete, ricaricare una copia "
+                                  "del documento in PDF con testo.",
     "source_changed_repeatedly": "Il documento risulta cambiato a ogni tentativo di lettura. "
                                  "Verificare che il file non sia in modifica e premere «Riprova errori».",
     "source_processing_failed": "La lettura automatica del documento non è riuscita. " + _RIPROVA,

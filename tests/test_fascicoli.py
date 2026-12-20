@@ -1944,3 +1944,110 @@ def test_eliminazione_definitiva_non_tocca_versioni_fuori_dal_fascicolo(gf, fasc
     gf.rimuovi_documento(fascicolo_base.id, doc.id)
     gf.elimina_documento_definitivamente(fascicolo_base.id, doc.id)
     assert fuori.exists()
+
+
+# ── Riparazione automatica: impronta dalla fonte certa, copie dei danneggiati, date dei file copiati ─────────
+
+@pytest.fixture
+def gf_studio(tmp_path):
+    """Archivio con la struttura dello studio: la radice (``riparazioni/``) è due livelli sopra i documenti."""
+    radice = tmp_path / "studio"
+    return GestioneFascicoli(db_path=str(radice / "fascicoli" / "fascicoli.json"),
+                             documents_dir=str(radice / "fascicoli" / "documenti"),
+                             archive_dir=str(radice / "fascicoli" / "archivio")), radice
+
+
+def _documento_ripristinato(gf, fascicolo_id, *, impronta_registrata):
+    originale, danneggiato = b"PCTENC\x01originale verificato", b"PCTENC\x01originale rovinato"
+    doc = gf.aggiungi_documento(fascicolo_id, "atto.eml", TipoDocumento.ALTRO, danneggiato)
+    gf.percorso_documento(fascicolo_id, doc.id).write_bytes(originale)  # il giro ha rimesso l'originale
+    f = gf.get(fascicolo_id)
+    registrato = next(d for d in f.documenti if d.id == doc.id)
+    registrato.hash_sha256 = impronta_registrata(originale, danneggiato)
+    registrato.hash_contenuto_sha256 = hashlib.sha256(originale).hexdigest()  # vecchio riallineamento
+    gf._salva()
+    return doc, hashlib.sha256(originale).hexdigest(), hashlib.sha256(danneggiato).hexdigest(), len(originale)
+
+
+def test_impronta_allineata_al_file_rovinato_torna_quella_verificata_dal_sigillo(gf, fascicolo_base):
+    doc, verificata, rovinata, dimensione = _documento_ripristinato(
+        gf, fascicolo_base.id, impronta_registrata=lambda _o, d: hashlib.sha256(d).hexdigest())
+
+    assert gf.riallinea_impronta_ripristinata(fascicolo_base.id, doc.id, sha256=verificata,
+                                              sha256_danneggiato=rovinata, motivo="verificato dal sigillo AES-GCM")
+
+    aggiornato = next(d for d in gf.get(fascicolo_base.id).documenti if d.id == doc.id)
+    assert (aggiornato.hash_sha256, aggiornato.dimensione_bytes) == (verificata, dimensione)
+    assert aggiornato.hash_contenuto_sha256 == ""  # l'impronta del cifrato non è quella del contenuto
+    assert "riallineata" in aggiornato.note and "sigillo AES-GCM" in aggiornato.note
+    assert "/" in aggiornato.note.split("il ", 1)[1][:10]  # data in formato italiano
+
+
+def test_impronta_diversa_da_originale_e_danneggiato_non_si_tocca(gf, fascicolo_base):
+    doc, verificata, rovinata, _ = _documento_ripristinato(
+        gf, fascicolo_base.id, impronta_registrata=lambda _o, _d: "a" * 64)
+    assert not gf.riallinea_impronta_ripristinata(fascicolo_base.id, doc.id, sha256=verificata,
+                                                  sha256_danneggiato=rovinata)
+    assert next(d for d in gf.get(fascicolo_base.id).documenti if d.id == doc.id).hash_sha256 == "a" * 64
+
+
+def test_impronta_non_si_riallinea_se_il_file_non_e_l_originale_verificato(gf, fascicolo_base):
+    doc, verificata, rovinata, _ = _documento_ripristinato(
+        gf, fascicolo_base.id, impronta_registrata=lambda _o, d: hashlib.sha256(d).hexdigest())
+    gf.percorso_documento(fascicolo_base.id, doc.id).write_bytes(b"ricaricato nel frattempo")
+    assert not gf.riallinea_impronta_ripristinata(fascicolo_base.id, doc.id, sha256=verificata,
+                                                  sha256_danneggiato=rovinata)
+
+
+def test_eliminazione_definitiva_porta_via_le_copie_del_file_danneggiato(gf_studio):
+    from pct.document_intelligence.riparazione.tentativi import copia_del_danneggiato
+
+    gf, radice = gf_studio
+    fascicolo = gf.nuovo(titolo="Pratica", tipo=TipoFascicolo.CIVILE, nome_cliente="Rossi")
+    doc = gf.aggiungi_documento(fascicolo.id, "atto.eml", TipoDocumento.ALTRO, b"contenuto")
+    altro = gf.aggiungi_documento(fascicolo.id, "altro.eml", TipoDocumento.ALTRO, b"altro contenuto")
+    adesso = datetime_rome_now()
+    copie = [copia_del_danneggiato(radice, gf.percorso_documento(fascicolo.id, d.id), adesso) for d in (doc, altro)]
+    for copia in copie:
+        copia.parent.mkdir(parents=True, exist_ok=True)
+        copia.write_bytes(b"danneggiato")
+
+    gf.rimuovi_documento(fascicolo.id, doc.id)
+    assert copie[0].exists()  # nel cestino il documento si può ancora ripristinare: la copia resta
+    gf.elimina_documento_definitivamente(fascicolo.id, doc.id)
+
+    assert not copie[0].exists() and copie[1].exists()
+
+
+def datetime_rome_now():
+    from pct.document_intelligence.riparazione.tentativi import adesso
+
+    return adesso()
+
+
+def test_riconciliazione_dei_doppioni_conserva_la_data_di_modifica_dei_file(gf, fascicolo_base):
+    import os
+
+    principale = fascicolo_base
+    secondario = Fascicolo.from_dict(principale.to_dict())
+    secondario.id, secondario.numero = "DUPLICATO", "2024/999"
+    vecchia = 1_600_000_000_000_000_000  # 13/09/2020
+    for indice, caso in enumerate((principale, secondario)):
+        contenuto = f"%PDF notifica {indice}".encode()
+        percorso = Path(caso.id) / "Notifica.pdf"
+        (gf.documents_dir / caso.id).mkdir(exist_ok=True)
+        (gf.documents_dir / percorso).write_bytes(contenuto)
+        os.utime(gf.documents_dir / percorso, ns=(vecchia, vecchia))
+        caso.documenti.append(Documento(
+            id=f"DOC{indice}", nome="Notifica.pdf", tipo=TipoDocumento.NOTIFICA, percorso=str(percorso),
+            hash_sha256=hashlib.sha256(contenuto).hexdigest(), dimensione_bytes=len(contenuto),
+            id_documento_portale=f"fonte-{indice}"))
+    gf._fascicoli[secondario.id] = secondario
+    gf._salva()
+
+    report = gf.riconcilia_doppioni_cliente_rg()
+
+    risultato = gf.get(report["groups"][0]["primaryId"])
+    assert len(risultato.documenti) == 2
+    for documento in risultato.documenti:
+        assert (gf.documents_dir / documento.percorso).stat().st_mtime_ns == vecchia

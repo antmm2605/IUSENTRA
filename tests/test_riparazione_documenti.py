@@ -307,3 +307,162 @@ def test_un_cifrato_alterato_in_altro_modo_non_si_tocca(tmp_path, monkeypatch):
 
     assert giro.ripristina_cifrato(percorso, tmp_path) is None
     assert percorso.read_bytes() == bytes(alterato) and not (tmp_path / "riparazioni").exists()
+
+
+# ── Revisione del 20/12/2026: ripristino prudente, impronta dalla fonte certa, giri senza ripetizioni ─────────
+
+def _danneggiato_dalla_vecchia_riparazione(cifrato):
+    from pct.document_crypto import ENC_MAGIC
+
+    return ENC_MAGIC + cifrato[len(ENC_MAGIC):].decode("latin-1").encode("utf-8")
+
+
+def _cifrato_di_prova(monkeypatch):
+    pytest.importorskip("pct.recupero_ricodifica")
+    from pct.document_crypto import encrypt_doc
+
+    monkeypatch.setenv("PCT_DOC_KEY", "chiave-di-prova-dello-studio")
+    return encrypt_doc(("Atto cifrato a riposo del procedimento R.G. 123/2026.\n" * 40).encode("utf-8"))
+
+
+def test_il_ripristino_non_scrive_se_il_file_cambia_durante_la_ricostruzione(tmp_path, monkeypatch):
+    import pct.recupero_ricodifica as ricodifica
+
+    cifrato = _cifrato_di_prova(monkeypatch)
+    percorso = tmp_path / "studio" / "fascicoli" / "documenti" / "F1" / "atto.eml"
+    percorso.parent.mkdir(parents=True)
+    percorso.write_bytes(_danneggiato_dalla_vecchia_riparazione(cifrato))
+    originale = ricodifica.recupera_cifrato_ricodificato
+    nuovo = b"Originale ricaricato dall'avvocato proprio ora."
+
+    def ricostruisci_mentre_cambia(dati):
+        risultato = originale(dati)
+        percorso.write_bytes(nuovo)  # nuovo caricamento nel frattempo
+        return risultato
+
+    monkeypatch.setattr(ricodifica, "recupera_cifrato_ricodificato", ricostruisci_mentre_cambia)
+
+    assert giro.ripristina_cifrato(percorso, tmp_path / "studio") is None
+    assert percorso.read_bytes() == nuovo  # il file caricato dall'avvocato non si sovrascrive
+    restanti = [p for p in (tmp_path / "studio").rglob("*") if p.is_file() and p != percorso]
+    assert restanti == []  # né copia inutile del danneggiato né file provvisori
+
+
+def test_il_ripristino_crea_le_cartelle_con_la_scrittura_sicura(tmp_path, monkeypatch):
+    import pct.scrittura_sicura as scrittura
+
+    cifrato = _cifrato_di_prova(monkeypatch)
+    percorso = tmp_path / "studio" / "fascicoli" / "documenti" / "F1" / "atto.eml"
+    percorso.parent.mkdir(parents=True)
+    percorso.write_bytes(_danneggiato_dalla_vecchia_riparazione(cifrato))
+    create = []
+    crea = scrittura.crea_cartella
+    monkeypatch.setattr(scrittura, "crea_cartella", lambda cartella: create.append(Path(cartella)) or crea(cartella))
+
+    esito = giro.ripristina_cifrato(percorso, tmp_path / "studio")
+
+    assert esito is not None and percorso.read_bytes() == cifrato
+    assert Path(esito["copia_del_danneggiato"]).parent in create
+    assert esito["sha256_danneggiato"] == hashlib.sha256(_danneggiato_dalla_vecchia_riparazione(cifrato)).hexdigest()
+
+
+def test_inventario_allineato_al_file_rovinato_si_riallinea_al_sigillo_e_il_documento_risulta_riparato(
+        indexed, tmp_path, monkeypatch):
+    from pct.document_crypto import decrypt_doc
+    from pct.registro_letture import Oggetto
+
+    cifrato = _cifrato_di_prova(monkeypatch)
+    danneggiato = _danneggiato_dalla_vecchia_riparazione(cifrato)
+    r, _, _, service = indexed
+    (sano1, fonte1), (sano2, fonte2) = _sani(tmp_path)
+    # L'inventario era stato allineato al file rovinato: la sua impronta è quella del danneggiato.
+    guasto, fonte_guasta = fonte(tmp_path, "guasto", "comunicazione.txt", danneggiato, decifra=decrypt_doc)
+    percorso = fonte_guasta.content_path
+    r.registra_inventario(TENANT, CASE, [sano1, guasto, sano2])
+    run(service, [fonte1, fonte_guasta, fonte2])
+    assert _letture(r)["guasto"].stato == "errore"
+    chiamate = []
+    impronta = hashlib.sha256(cifrato).hexdigest()
+
+    def riallinea(fascicolo_id, documento_id, **dati):
+        chiamate.append((fascicolo_id, documento_id, dati))
+        return True
+
+    def dopo_ripristino(_fascicolo_id):  # come documento_aggiornato: inventario dal fascicolo riallineato
+        r.registra_inventario(TENANT, CASE, [sano1, Oggetto(tipo="documento", oggetto_id="guasto",
+                                                            nome="comunicazione.txt", sha256="",
+                                                            sha256_archivio=impronta, dimensione=len(cifrato))])
+
+    percorsi = _studio(tmp_path)
+    rapporto = _giro(r, percorsi, {"guasto": (percorso, {})}, riallinea_impronta=riallinea,
+                     dopo_ripristino=dopo_ripristino)
+
+    assert rapporto["ripristinati"] == 1 and percorso.read_bytes() == cifrato
+    ((_f, documento_id, dati),) = chiamate
+    assert documento_id == "guasto" and dati["sha256"] == impronta
+    assert dati["sha256_danneggiato"] == hashlib.sha256(danneggiato).hexdigest() and "sigillo" in dati["motivo"]
+    fonte_guasta.sha256, fonte_guasta.content_bytes, fonte_guasta.content_path = impronta, None, percorso
+    run(service, [fonte1, fonte_guasta, fonte2])
+    assert _letture(r)["guasto"].stato == "letto"
+    # Il giro successivo conta il documento come riparato, anche se la ricevuta della vecchia impronta resta.
+    assert _giro(r, percorsi, {"guasto": (percorso, {})})["riparati"] == 1
+
+
+def test_la_ricevuta_definitiva_non_si_riscrive_a_ogni_giro(indexed, tmp_path, monkeypatch):
+    r, _, _, service = indexed
+    (sano1, fonte1), (sano2, fonte2) = _sani(tmp_path)
+    guasto, fonte_guasta = fonte(tmp_path, "guasto", "atto.pdf", _pdf_con_password(apertura="segreta"))
+    r.registra_inventario(TENANT, CASE, [sano1, guasto, sano2])
+    run(service, [fonte1, fonte_guasta, fonte2])
+    percorsi, documenti = _studio(tmp_path), {"guasto": (fonte_guasta.content_path or tmp_path, {})}
+    _giro(r, percorsi, documenti)
+    scritture = []
+    segna = r.segna_letto
+    monkeypatch.setattr(r, "segna_letto", lambda *a, **k: scritture.append(a) or segna(*a, **k))
+    inizio = tentativi.adesso()
+    for notte in range(1, 4):
+        monkeypatch.setattr(giro, "adesso", lambda notte=notte: inizio + timedelta(days=notte))
+        assert _giro(r, percorsi, documenti)["non_riparabili"] == 1
+    assert scritture == []
+
+
+def test_un_giro_non_riuscito_si_annota_e_non_si_ripete_subito(tmp_path, monkeypatch):
+    from pct.scheduler_notturno import finestra_diurna
+
+    monkeypatch.setattr(finestra_diurna, "in_finestra", lambda *a, **k: False)
+    percorsi = _studio(tmp_path)
+    registro_rotto = SimpleNamespace(connection=lambda: (_ for _ in ()).throw(sqlite3_errore()))
+
+    rapporto = giro.ripara_documenti_difettosi(registro_rotto, TENANT, percorsi, lambda _f: None,
+                                               lambda _f, _d: tmp_path)
+    assert rapporto["errore"] == 1
+    salvati = tentativi.RegistroTentativi(giro.radice_studio(percorsi)).dati
+    assert salvati["ultimo_errore"] and not salvati["ultimo_giro"]
+    # Subito dopo: saltato, senza ritentare né riempire il log.
+    assert giro.ripara_documenti_difettosi(registro_rotto, TENANT, percorsi, lambda _f: None,
+                                           lambda _f, _d: tmp_path)["saltato"] == 1
+    # Il contesto dello studio che non si apre: annotato anche quello.
+    tentativi.RegistroTentativi(giro.radice_studio(percorsi)).percorso.unlink()
+    assert giro.ripara_studio(None, registro_rotto, TENANT, percorsi) == {"errore": 1}
+    assert tentativi.RegistroTentativi(giro.radice_studio(percorsi)).dati["ultimo_errore"]
+
+
+def sqlite3_errore():
+    import sqlite3
+
+    return sqlite3.OperationalError("database is locked")
+
+
+def test_le_copie_dei_danneggiati_scadono_dopo_novanta_giorni(tmp_path):
+    radice = tmp_path / "studio"
+    documento = radice / "fascicoli" / "documenti" / "F1" / "atto.eml"
+    ora = tentativi.adesso()
+    vecchia = tentativi.copia_del_danneggiato(radice, documento, ora - timedelta(days=91))
+    recente = tentativi.copia_del_danneggiato(radice, documento, ora - timedelta(days=10))
+    estraneo = vecchia.parent / "appunti.txt"
+    for file in (vecchia, recente, estraneo):
+        file.parent.mkdir(parents=True, exist_ok=True)
+        file.write_bytes(b"copia")
+
+    assert tentativi.scadi_copie_del_danneggiato(radice, ora=ora) == 1
+    assert not vecchia.exists() and recente.exists() and estraneo.exists()

@@ -18,6 +18,17 @@ def oggetto_letto(registro, tenant, fascicolo, oggetto):
     return corrente
 
 
+def _rilascia(registro, claim, *, incolpevole=True):
+    """Token rilasciato senza mai sollevare: l'errore che conta è quello che ha fermato la lettura."""
+    import logging
+
+    try:
+        registro.rilascia_lettura(claim, incolpevole=incolpevole)
+    except Exception:
+        logging.getLogger(__name__).warning("Prenotazione non rilasciata (registro non raggiungibile): "
+                                            "si libera alla scadenza", exc_info=True)
+
+
 def _fonte_saltata(registro, claim, conteggi, *, incolpevole=False):
     """La sola fonte cambiata durante la lettura: token rilasciato, nessuna ricevuta, il giro prosegue."""
     registro.rilascia_lettura(claim, incolpevole=incolpevole)
@@ -33,7 +44,8 @@ def lettura_prenotata(registro, tenant, fascicolo, oggetto, lettore, versione, c
     del fascicolo o un guasto di sistema risalgono al giro, sempre dopo aver rilasciato il proprio token.
     """
     from pct.document_intelligence.guasti import (
-        CODICE_LETTORE_CADUTO, TENTATIVI_INTERROTTI_MASSIMI, registra_nel_log,
+        CODICE_LETTORE_CADUTO, TENTATIVI_INTERROTTI_MASSIMI, GiroDiLettura, conta_tentativo, eccezione_del_giro,
+        guasto_di_sistema, registra_nel_log,
     )
     from pct.document_intelligence.motivi_lettura import motivo_per_avvocato
 
@@ -47,15 +59,19 @@ def lettura_prenotata(registro, tenant, fascicolo, oggetto, lettore, versione, c
         yield False
         return
     claim = esito.prenotazione
+    # I conteggi sono del giro: lì si ricordano i sigilli AES-GCM rifiutati di fila (chiave sbagliata).
+    giro = GiroDiLettura(conteggi)
     with registro.lettura_in_corso(claim):
         yielded = False
         try:
             if claim.tentativi > TENTATIVI_INTERROTTI_MASSIMI:
-                # Le letture precedenti di questa revisione non si sono mai concluse (lettore caduto, memoria
-                # esaurita): l'oggetto si chiude senza riaprirlo, il fascicolo prosegue.
+                # Le letture precedenti di questa revisione non si sono mai concluse: lettore caduto, memoria
+                # esaurita, ma anche riavvii del servizio (una prenotazione scaduta non dice quale dei due).
+                # L'oggetto si chiude senza riaprirlo e il fascicolo prosegue, ma come «errore» riprovabile, mai
+                # «non_leggibile»: «Riprova errori» (recupero del lettore) lo riprende azzerando i tentativi.
                 registro.segna_letto(
                     tenant, fascicolo, oggetto_letto(registro, tenant, fascicolo, oggetto), lettore,
-                    stato="non_leggibile", versione=versione,
+                    stato="errore", versione=versione,
                     esito={"error_code": CODICE_LETTORE_CADUTO, "motivo": motivo_per_avvocato(CODICE_LETTORE_CADUTO),
                            "causa": f"{claim.tentativi - 1} letture interrotte senza esito"})
                 conteggi["chiusi_per_errore"] = int(conteggi.get("chiusi_per_errore") or 0) + 1
@@ -64,6 +80,7 @@ def lettura_prenotata(registro, tenant, fascicolo, oggetto, lettore, versione, c
                 return
             yielded = True
             yield True
+            giro.interrompi_serie()
         except FonteSuperata:
             _fonte_saltata(registro, claim, conteggi)
             if not yielded:
@@ -73,10 +90,14 @@ def lettura_prenotata(registro, tenant, fascicolo, oggetto, lettore, versione, c
             registro.rilascia_lettura(claim)
             raise
         except Exception as exc:
-            guasto = registra_nel_log(exc, fascicolo=str(fascicolo), documento=oggetto.oggetto_id, lettore=lettore)
+            guasto = registra_nel_log(exc, fascicolo=str(fascicolo), documento=oggetto.oggetto_id, lettore=lettore,
+                                      giro=giro)
             if guasto.sistema:
-                registro.rilascia_lettura(claim, incolpevole=not isinstance(exc, MemoryError))
-                raise
+                _rilascia(registro, claim, incolpevole=not conta_tentativo(exc))
+                errore = eccezione_del_giro(guasto, exc)
+                if errore is exc:
+                    raise
+                raise errore
             try:
                 corrente = oggetto_letto(registro, tenant, fascicolo, oggetto)
                 chiuso = lettura_non_riuscita(registro, tenant, fascicolo, corrente, lettore, versione, exc)
@@ -84,6 +105,13 @@ def lettura_prenotata(registro, tenant, fascicolo, oggetto, lettore, versione, c
                 _fonte_saltata(registro, claim, conteggi)
             except PrenotazionePersa:
                 registro.rilascia_lettura(claim)
+                raise
+            except Exception as scrittura:
+                # Database bloccato proprio mentre si scrive la ricevuta negativa: il tentativo non si conta,
+                # il token si rilascia e il guasto di sistema risale al giro (che riprende da solo).
+                if not guasto_di_sistema(scrittura):
+                    raise
+                _rilascia(registro, claim, incolpevole=True)
                 raise
             else:
                 campo = "chiusi_per_errore" if chiuso else "errori_temporanei"

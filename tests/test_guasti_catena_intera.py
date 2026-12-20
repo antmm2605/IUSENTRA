@@ -33,7 +33,8 @@ DOCUMENTI_GUASTI = {
     "assente.pdf": (fabbrica.pdf_testo(["Atto il cui file non si trova piu' nell'archivio."]), {"source_unavailable"}),
     "alterato.pdf": (fabbrica.pdf_testo(["Atto riscritto fuori dall'archivio del fascicolo."]), {"stored_file_altered"}),
     "cifrato-danneggiato.pdf": (fabbrica.pdf_testo(["Atto il cui cifrato e' danneggiato."]), {"encrypted_document_damaged"}),
-    "senza-chiave.txt": (b"PCTENC\x01" + b"\x07" * 64, {"document_key_missing", "encrypted_document"}),
+    # La chiave dei documenti mancante è un guasto di sistema che ferma il giro (revisione del 20/12/2026):
+    # tests/test_guasti_sistema_e_riavvii.py::test_indice_chiave_mancante_ferma_il_giro_senza_ricevute_negative.
     "troncato.pdf": (fabbrica.pdf_troncato(), {"pdf_inspector_failed", "pdf_extraction_failed"}),
     "protetto.pdf": (fabbrica.pdf_con_password(), {"pdf_inspector_failed", "pdf_extraction_failed", "pdf_password_protected"}),
     "scansione.png": (fabbrica.immagine_valida(), {"image_ocr_failed"}),

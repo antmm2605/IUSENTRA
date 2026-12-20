@@ -140,6 +140,21 @@ def verifica_sostituzione_allegato(documento, originale: bytes, nuovo_nome: str)
         raise ValueError("Per sostituire questo documento scegli un allegato con la stessa estensione.")
 
 
+
+def _conserva_data_di_modifica(origine: Path, destinazione: Path) -> None:
+    """La copia di un documento conserva la data di modifica dell'originale (la copia atomica non la porta).
+
+    Si cambiano solo gli orari, mai i permessi: la copia resta con quelli della cartella dello studio.
+    """
+    import os
+
+    try:
+        dati = os.stat(origine)
+        os.utime(destinazione, ns=(dati.st_atime_ns, dati.st_mtime_ns), follow_symlinks=False)
+    except (OSError, NotImplementedError):
+        logging.getLogger(__name__).warning("Data di modifica non conservata nella copia %s", destinazione)
+
+
 def _normalizza_nome_documento_dedupe(nome: str) -> str:
     value = Path(str(nome or "")).name.strip().casefold()
     value = re.sub(r"\s+", " ", value)
@@ -1938,6 +1953,7 @@ class GestioneFascicoli:
                 suffix = target_path.suffix
                 target_path = target_dir / f"{stem}_{uuid.uuid4().hex[:4]}{suffix}"
             copia_atomica(source_path, target_path)
+            _conserva_data_di_modifica(source_path, target_path)
             cloned.percorso = str(target_path.relative_to(self.documents_dir))
         marker = f"Riconciliato da fascicolo {source_fascicolo.numero or source_fascicolo.id}."
         if marker not in str(cloned.note or ""):
@@ -3360,6 +3376,14 @@ class GestioneFascicoli:
             f.modificato_il = original_modificato
             salva()
             raise
+        # Le copie del file danneggiato sostituito dalla riparazione automatica seguono il documento.
+        try:
+            from pct.document_intelligence.riparazione.tentativi import elimina_copie_del_danneggiato
+
+            elimina_copie_del_danneggiato(root.parent.parent, resolved)
+        except OSError:
+            logging.getLogger(__name__).warning(
+                "Copie del file danneggiato non eliminate (fascicolo %s, documento %s)", id_fasc, id_doc)
         # Le versioni precedenti seguono il documento: i loro file non restano orfani sul disco.
         for file_versione in self._file_versioni_da_eliminare(f, doc, resolved):
             try:
@@ -4187,6 +4211,50 @@ class GestioneFascicoli:
             "physical_size_bytes": physical_size,
             "content_hash_sha256": str(doc.hash_contenuto_sha256 or "").strip().lower(),
         }
+
+    def riallinea_impronta_ripristinata(
+        self, id_fasc: str, id_doc: str, *, sha256: str, sha256_danneggiato: str, motivo: str = "",
+    ) -> bool:
+        """Dopo la ricostruzione dell'originale cifrato, riporta l'impronta all'originale verificato.
+
+        Fonte certa: il sigillo AES-GCM ha confermato che i byte ricostruiti sono quelli scritti in origine
+        (art. 20 CAD). Si aggiorna solo se il file in archivio ha proprio l'impronta ``sha256`` e se l'impronta
+        registrata è quella del file danneggiato (inventario allineato al file rovinato) o manca: un'impronta
+        diversa da entrambe non si tocca. Il motivo resta nelle note del documento e nel log. Vero se aggiornata.
+        """
+        sha256 = str(sha256 or "").strip().lower()
+        danneggiato = str(sha256_danneggiato or "").strip().lower()
+        if not re.fullmatch(r"[0-9a-f]{64}", sha256):
+            raise ValueError("Impronta dell'originale ripristinato non valida.")
+        f = self._get_o_errore(id_fasc)
+        doc = next((item for item in f.documenti if item.id == id_doc), None)
+        if not doc:
+            raise KeyError(f"Documento '{id_doc}' non trovato.")
+        fisico = self.percorso_documento(id_fasc, id_doc).read_bytes()
+        if hashlib.sha256(fisico).hexdigest() != sha256:
+            return False  # il file in archivio non è (più) l'originale verificato
+        precedente = str(doc.hash_sha256 or "").strip().lower()
+        if precedente == sha256:
+            return False
+        if precedente and precedente != danneggiato:
+            logging.getLogger(__name__).warning(
+                "Impronta del documento %s/%s non riallineata: quella registrata (%s) non è né l'originale "
+                "ripristinato né il file danneggiato", id_fasc, id_doc, precedente)
+            return False
+        doc.hash_sha256 = sha256
+        doc.dimensione_bytes = len(fisico)
+        if str(doc.hash_contenuto_sha256 or "").strip().lower() in {sha256, danneggiato}:
+            # Un'impronta del file cifrato salvata come impronta del contenuto: si reimpara alla lettura.
+            doc.hash_contenuto_sha256 = ""
+        nota = (f"Impronta riallineata il {datetime.now():%d/%m/%Y} dalla riparazione automatica: "
+                f"{motivo or 'originale ripristinato e verificato'}.")
+        doc.note = " ".join(part for part in [str(doc.note or "").strip(), nota] if part)
+        f.modificato_il = datetime.now().isoformat()
+        self._salva_fascicoli_parziale([f])
+        logging.getLogger(__name__).warning(
+            "Impronta del documento %s/%s riallineata all'originale verificato: %s -> %s (%s)",
+            id_fasc, id_doc, precedente or "assente", sha256, motivo or "riparazione automatica")
+        return True
 
     def aggiungi_attivita(
         self,

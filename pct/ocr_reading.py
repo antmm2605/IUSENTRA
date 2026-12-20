@@ -1,12 +1,42 @@
 """OCR per fonte corrente: riuso, prenotazione e pubblicazione controllata."""
 import hashlib
+import logging
 from pathlib import Path
 import sqlite3
+import threading
 
 from pct.document_intelligence.publication import extraction_complete
 from pct.ocr_job_lease import defer, finish, owned
 from pct.registro_letture.controller_modello import FonteSuperata, PrenotazionePersa, StatoPrenotazione
 from pct.search_index import IndiceRicerca
+
+
+_GIRI = threading.local()
+# Oltre questa pausa fra due job la serie dei sigilli rifiutati riparte: non è più lo stesso giro.
+_SECONDI_DI_UN_GIRO = 900
+
+
+def _giro():
+    """Memoria dei sigilli AES-GCM rifiutati di fila: ogni lavoratore OCR serve i suoi job uno dopo l'altro."""
+    import time
+
+    from pct.document_intelligence.guasti import GiroDiLettura
+
+    ora = time.monotonic()
+    giro = getattr(_GIRI, "giro", None)
+    if giro is None or ora - getattr(_GIRI, "ultimo", ora) > _SECONDI_DI_UN_GIRO:
+        giro = _GIRI.giro = GiroDiLettura()
+    _GIRI.ultimo = ora
+    return giro
+
+
+def _rilascia(registry, claim, *, incolpevole=True):
+    """Token rilasciato senza mai sollevare: l'errore che conta è quello che ha fermato la lettura."""
+    try:
+        registry.rilascia_lettura(claim, incolpevole=incolpevole)
+    except Exception:
+        logging.getLogger(__name__).warning("Prenotazione OCR non rilasciata (registro non raggiungibile): "
+                                            "si libera alla scadenza", exc_info=True)
 
 
 def extract_complete(content, name):
@@ -123,22 +153,36 @@ def process(store, job, source, *, extract, decrypt):
                     finally:
                         index._conn.close()
                 finish(queue, job, "completed" if text else "failed", "" if text else "ocr_testo_assente")
+            _giro().interrompi_serie()
         except PrenotazionePersa:
             registry.rilascia_lettura(registry.lettura_corrente())
             raise
         except Exception as exc:
-            from pct.document_intelligence.guasti import registra_nel_log
+            from pct.document_intelligence.guasti import (
+                conta_tentativo, eccezione_del_giro, guasto_di_sistema, registra_nel_log,
+            )
 
-            guasto = registra_nel_log(exc, fascicolo=job.id_fasc, documento=job.id_doc, lettore="ocr")
+            guasto = registra_nel_log(exc, fascicolo=job.id_fasc, documento=job.id_doc, lettore="ocr", giro=_giro())
+            claim = registry.lettura_corrente()
             if guasto.sistema:
-                registry.rilascia_lettura(registry.lettura_corrente(), incolpevole=not isinstance(exc, MemoryError))
-                raise
+                _rilascia(registry, claim, incolpevole=not conta_tentativo(exc))
+                errore = eccezione_del_giro(guasto, exc)
+                if errore is exc:
+                    raise
+                raise errore
             try:
-                with owned(store, job) as queue, registry.pubblicazione_lettura(registry.lettura_corrente()):
+                with owned(store, job) as queue, registry.pubblicazione_lettura(claim):
                     source.validate()
                     _receipt(registry, job, "", "errore", error=type(exc).__name__, guasto=guasto)
                     finish(queue, job, "failed", guasto.codice)
             except PrenotazionePersa:
                 # La ricevuta negativa non è pubblicabile (fonte o coda non più nostre): niente token appeso.
-                registry.rilascia_lettura(registry.lettura_corrente())
+                registry.rilascia_lettura(claim)
+                raise
+            except Exception as scrittura:
+                # Database bloccato mentre si scrive la ricevuta negativa: il tentativo non si conta e il token si
+                # rilascia comunque; il guasto di sistema risale al lavoratore, che riprova il job più tardi.
+                if not guasto_di_sistema(scrittura):
+                    raise
+                _rilascia(registry, claim, incolpevole=True)
                 raise

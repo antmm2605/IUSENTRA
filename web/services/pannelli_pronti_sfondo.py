@@ -84,6 +84,13 @@ def studi(app) -> Iterator[tuple[Any, dict]]:
             if owner is not None:
                 _attach_tenant_context(manager, owner)
             data_paths = dict(getattr(g, "data_paths", {}) or {})
+        # Fuori dalla richiesta il registro delle letture vuole il backend dello studio esplicito
+        # (registro_letture_context._paths): senza, ogni giro falliva con «Configurazione del backend
+        # dello studio non disponibile». Stessa regola della posta in pct/scheduler.py.
+        if owner is not None:
+            data_paths.setdefault("_TENANT_DATABASE_CONFIG", owner.database)
+        elif "_TENANT_DATABASE_CONFIG" not in data_paths and app.config.get("TENANT_DATABASE_CONFIG") is not None:
+            data_paths["_TENANT_DATABASE_CONFIG"] = app.config.get("TENANT_DATABASE_CONFIG")
         if data_paths.get("STUDIO_DB"):
             yield owner, data_paths
 

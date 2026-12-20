@@ -1120,8 +1120,10 @@ def apply_react_impostazioni_fatturazione_to_proformas(
 
 
 def run_react_impostazioni_test(test_id: str, payload: dict[str, Any]) -> dict[str, Any]:
-    if not _can("admin.configura"):
-        return {"ok": False, "message": "Permesso admin.configura richiesto."}
+    from web.services.permessi_route import MESSAGGIO_CREDENZIALI_CASELLE, PERMESSI_CREDENZIALI_CASELLE
+
+    if not any(_can(permesso) for permesso in PERMESSI_CREDENZIALI_CASELLE):
+        return {"ok": False, "message": MESSAGGIO_CREDENZIALI_CASELLE}
 
     from pct.config_studio import (
         ConfigPEC,

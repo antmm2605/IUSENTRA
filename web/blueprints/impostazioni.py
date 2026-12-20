@@ -41,6 +41,19 @@ def _richiedi_login(f):
     return w
 
 
+def _richiedi_credenziali_caselle(f):
+    """Rotte che restituiscono o usano le password salvate delle caselle PEC/email."""
+    @wraps(f)
+    def w(*a, **kw):
+        from web.services.permessi_route import credenziali_caselle_negate
+
+        negato = credenziali_caselle_negate()
+        if negato is not None:
+            return negato
+        return f(*a, **kw)
+    return w
+
+
 def _cfg_path(key: str, default: str = "", *aliases: str) -> str:
     paths = getattr(g, "data_paths", {}) or {}
     for candidate in (key, *aliases):
@@ -543,6 +556,7 @@ def index():
 
 @impostazioni.route("/impostazioni/test/pec-smtp", methods=["POST"])
 @_richiedi_login
+@_richiedi_credenziali_caselle
 def test_pec_smtp():
     from pct.config_studio import ConfigPEC, test_pec_smtp as _test
     data = request.get_json(force=True) or {}
@@ -563,6 +577,7 @@ def test_pec_smtp():
 
 @impostazioni.route("/impostazioni/pec/local-smtp-payload", methods=["POST"])
 @_richiedi_login
+@_richiedi_credenziali_caselle
 def pec_local_smtp_payload():
     """Prepara il payload SMTP locale usando la configurazione salvata del tenant."""
     gs = _get_gestore()
@@ -600,6 +615,7 @@ def pec_local_smtp_payload():
 
 @impostazioni.route("/impostazioni/test/pec-imap", methods=["POST"])
 @_richiedi_login
+@_richiedi_credenziali_caselle
 def test_pec_imap():
     from pct.config_studio import ConfigPEC, test_pec_imap as _test
     data = request.get_json(force=True) or {}
@@ -620,6 +636,7 @@ def test_pec_imap():
 
 @impostazioni.route("/impostazioni/smtp/local-smtp-payload", methods=["POST"])
 @_richiedi_login
+@_richiedi_credenziali_caselle
 def ordinary_local_smtp_payload():
     """Credenziali del solo studio corrente per il trasporto locale richiesto."""
     from web.services.ordinary_smtp_transport import ordinary_smtp_tls_options
@@ -640,6 +657,7 @@ def ordinary_local_smtp_payload():
 
 @impostazioni.route("/impostazioni/test/smtp", methods=["POST"])
 @_richiedi_login
+@_richiedi_credenziali_caselle
 def test_smtp():
     from pct.config_studio import ConfigSMTP, test_smtp_email as _test
     data = request.get_json(force=True) or {}
@@ -662,6 +680,7 @@ def test_smtp():
 
 @impostazioni.route("/impostazioni/test/smtp-imap", methods=["POST"])
 @_richiedi_login
+@_richiedi_credenziali_caselle
 def test_smtp_imap():
     from pct.config_studio import ConfigSMTP, test_smtp_imap as _test
     data = request.get_json(force=True) or {}
@@ -684,6 +703,7 @@ def test_smtp_imap():
 
 @impostazioni.route("/impostazioni/test/whatsapp", methods=["POST"])
 @_richiedi_login
+@_richiedi_credenziali_caselle
 def test_whatsapp():
     from pct.config_studio import ConfigWhatsApp, test_whatsapp as _test
     data = request.get_json(force=True) or {}

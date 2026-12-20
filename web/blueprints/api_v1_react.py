@@ -13096,6 +13096,13 @@ def impostazioni_fatturazione_applica_proforme():
 @api_v1_react.post("/impostazioni/test/<test_id>")
 @_richiedi_auth
 def impostazioni_page_test(test_id: str):
+    from web.services.permessi_route import credenziali_caselle_negate
+
+    # Le verifiche usano le password salvate delle caselle: stessa regola della consegna al Local Signer.
+    # La chiave API dello studio vale da permesso come nelle altre rotte React (il ponte la ammette).
+    negato = None if _api_key_valida() else credenziali_caselle_negate()
+    if negato is not None:
+        return negato
     payload, error_response = _request_json_object()
     if error_response is not None:
         return error_response

@@ -152,3 +152,38 @@ def descrizione_fascicolo(fascicolo: Any) -> str:
     """Numero, titolo e cliente del fascicolo per il registro delle attività."""
     parti = (str(getattr(fascicolo, campo, "") or "").strip() for campo in ("numero", "titolo", "nome_cliente"))
     return " - ".join(parte for parte in parti if parte)
+
+
+# Le credenziali della casella PEC e della posta ordinaria (password in chiaro, token
+# WhatsApp) servono solo a chi deposita, a chi invia notifiche e comunicazioni dalla
+# casella dello studio e a chi configura lo studio o i canali. Gli altri profili non
+# le ricevono né possono farle usare dal server verso un server di posta scelto da loro.
+PERMESSI_CREDENZIALI_CASELLE = (
+    "telematico.deposita",
+    "messaggi.scrivi",
+    "admin.configura",
+    "telematico.configura",
+)
+
+MESSAGGIO_CREDENZIALI_CASELLE = (
+    "Le credenziali della casella PEC e della posta dello studio sono riservate a chi "
+    "deposita, invia notifiche o configura lo studio. Chiedi all'amministratore dello "
+    "studio di abilitare il tuo profilo."
+)
+
+
+def credenziali_caselle_negate():
+    """403 JSON se l'utente corrente non può ricevere o usare le credenziali delle caselle, altrimenti ``None``.
+
+    Sempre JSON: queste rotte sono chiamate solo dall'interfaccia. La chiave API dello
+    studio non vale da permesso, perché le credenziali non devono uscire verso le integrazioni.
+    """
+    if any(utente_ha_permesso(permesso) for permesso in PERMESSI_CREDENZIALI_CASELLE):
+        return None
+    return jsonify({
+        "ok": False,
+        "message": MESSAGGIO_CREDENZIALI_CASELLE,
+        "messaggio": MESSAGGIO_CREDENZIALI_CASELLE,
+        "errore": MESSAGGIO_CREDENZIALI_CASELLE,
+        "permesso": PERMESSI_CREDENZIALI_CASELLE[0],
+    }), 403

@@ -12,26 +12,13 @@ from flask import Flask, flash, g, jsonify, redirect, request, url_for
 
 from pct.document_crypto import impronta_contenuto
 from pct.document_signature_state import document_has_real_digital_signature
-from web.services.fascicoli_signature_options import (
-    messaggio_firma_pubblico as _messaggio_firma_pubblico,
-)
-from web.services.fascicoli_signature_options import (
-    metadata_firma_cades as _metadata_firma_cades,
-)
-from web.services.fascicoli_signature_options import (
-    metadata_firma_pades as _metadata_firma_pades,
-)
-from web.services.fascicoli_signature_options import (
-    normalizza_data_ora_firma_visibile,
-    nota_con_firma_visibile,
-    resolve_pkcs11_runtime_config,
-)
-from web.services.fascicoli_signature_options import (
-    salva_documento_firmato_compat as _salva_documento_firmato_compat,
-)
 from web.services.permessi_route import fascicolo_non_visibile, firma_negata
-
 from .fascicoli_attestazione_routes import register_fascicoli_attestazione_routes
+from web.services.fascicoli_signature_options import (
+    messaggio_firma_pubblico as _messaggio_firma_pubblico, metadata_firma_cades as _metadata_firma_cades,
+    metadata_firma_pades as _metadata_firma_pades, normalizza_data_ora_firma_visibile, nota_con_firma_visibile,
+    resolve_pkcs11_runtime_config, salva_documento_firmato_compat as _salva_documento_firmato_compat,
+)
 
 
 def register_fascicoli_signature_routes(
@@ -67,11 +54,8 @@ def register_fascicoli_signature_routes(
 
             cfg_studio = get_config_studio().config
             firma_cfg = cfg_studio.firma if cfg_studio else None
-            lib_path = (
-                getattr(firma_cfg, "pkcs11_library", "") or libreria_disponibile()
-                if firma_cfg
+            lib_path = (getattr(firma_cfg, "pkcs11_library", "") or libreria_disponibile()) if firma_cfg \
                 else libreria_disponibile()
-            )
             if not lib_path:
                 return jsonify(
                     {

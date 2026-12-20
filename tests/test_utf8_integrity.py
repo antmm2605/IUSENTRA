@@ -140,22 +140,22 @@ def test_la_riparazione_non_riscrive_mai_gli_originali(tmp_path):
     documenti = root / "tenants" / "studio" / "fascicoli" / "documenti" / "F1"
     documenti.mkdir(parents=True)
     cifrato = documenti / "ricevuta.txt"
-    cifrato.write_bytes(ENC_MAGIC + bytes(range(256)) * 4 + "perchÃ©".encode("utf-8"))
+    cifrato.write_bytes(ENC_MAGIC + bytes(range(256)) * 4 + "perch\u00c3\u00a9".encode("utf-8"))
     eml = root / "tenants" / "studio" / "posta.eml"
-    eml.write_bytes("Oggetto: perchÃ© la notifica\n".encode("utf-8"))
+    eml.write_bytes("Oggetto: perch\u00c3\u00a9 la notifica\n".encode("utf-8"))
     testo_documento = documenti / "nota.txt"
-    testo_documento.write_bytes("Il perchÃ© della notifica\n".encode("utf-8"))
+    testo_documento.write_bytes("Il perch\u00c3\u00a9 della notifica\n".encode("utf-8"))
     binario = root / "dati.txt"
     binario.write_bytes(b"\xff\xfe\x00\x81testo")
     config = root / "config.json"
-    config.write_bytes('{"nota": "Il perchÃ© della notifica"}'.encode("utf-8"))
+    config.write_bytes('{"nota": "Il perch\u00c3\u00a9 della notifica"}'.encode("utf-8"))
     # Un testo qualsiasi fuori dalle cartelle note può essere un documento: si segnala, non si riscrive.
     testo_libero = root / "tenants" / "studio" / "portale" / "lettera.html"
     testo_libero.parent.mkdir(parents=True)
-    testo_libero.write_bytes("<p>Il perchÃ© della notifica</p>".encode("utf-8"))
+    testo_libero.write_bytes("<p>Il perch\u00c3\u00a9 della notifica</p>".encode("utf-8"))
     copia_ai = root / "tenants" / "studio" / "fascicoli" / "documenti_ai" / "F1" / "nota.json"
     copia_ai.parent.mkdir(parents=True)
-    copia_ai.write_bytes('{"testo": "perchÃ©"}'.encode("utf-8"))
+    copia_ai.write_bytes('{"testo": "perch\u00c3\u00a9"}'.encode("utf-8"))
     prima = {p: p.read_bytes() for p in (cifrato, eml, testo_documento, binario, testo_libero, copia_ai)}
 
     report = scan_utf8_integrity([root], repair=True, report_path=tmp_path / "r.json")

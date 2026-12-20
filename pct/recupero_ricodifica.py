@@ -2,7 +2,7 @@
 
 Fino al 20/11/2026 il giro notturno di ``pct/utf8_integrity.py`` apriva come testo anche i documenti
 cifrati a riposo (``PCTENC``) con estensione testuale (.eml, .xml, .html, .txt…): li decodificava byte per
-byte (latin-1 o cp1252), sostituiva le coppie che sembravano accenti rovinati («Ã¨» → «è») e li risalvava in
+byte (latin-1 o cp1252), sostituiva le coppie che sembravano accenti rovinati (la «è» diventata due caratteri, «A con tilde» più un segno, tornava «è») e li risalvava in
 UTF-8. Il file risultante è ×1,5 circa, ha ancora l'intestazione ``PCTENC`` ma non si decifra più
 (``InvalidTag``).
 

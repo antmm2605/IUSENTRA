@@ -1,3 +1,22 @@
+## 2.501.0 — Documenti difettosi: isolati, riparati e mai più creati dal software; segretaria corretta
+
+Lavoro del 20/12/2026 sul PC dello studio, dopo il collaudo dal vivo della segretaria e la scoperta di documenti cifrati rovinati.
+
+**Documenti difettosi — la causa era il software**
+- La vecchia riparazione UTF-8 notturna (attiva fino al 20/11) leggeva come testo i documenti cifrati e li riscriveva: ora ripara solo i `.json` dell'applicazione, mai originali, cifrati, PEC o caricamenti; da terminale solo con `--ripara`.
+- Recupero dei cifrati riscritti come testo (`pct/recupero_ricodifica.py`): il file si ricostruisce solo se il sigillo AES-GCM conferma i byte identici all'originale (art. 20 CAD); la copia danneggiata resta a parte. Sui 18 casi reali con originale noto: 18 identici.
+- Scrittura sicura dei file dello studio (`pct/scrittura_sicura.py`): atomica, solo byte, nessun collegamento simbolico seguito, proprietario e permessi coerenti con l'utente dell'app anche quando scrivono scheduler e OCR; mai file dei clienti leggibili da tutti. Il compose passa `IUSENTRA_WEB_UID_GID` ai worker.
+- Controllo notturno d'integrità (`integrita_documenti_nightly`, 00:50, sola lettura, incrementale): leggibilità dall'app, cifrato decifrabile, impronta uguale all'inventario; i difetti compaiono nel pannello «Letture e verifiche» con causa probabile e data.
+
+**Rilettura del fascicolo — un documento guasto non la ferma più**
+- Classificazione unica dei guasti (`pct/document_intelligence/guasti.py`): permessi, file assente, cifrato rovinato, PDF troncato o protetto, OCR caduto o fuori tempo, p7m/eml/msg malformati, file enorme, eccezione imprevista chiudono solo quel documento con il motivo in italiano; gli altri si leggono. Solo i guasti di sistema (database, disco, chiave mancante o rifiutata più volte) fermano il giro, con stato coerente e ripresa.
+- Prenotazioni sempre rilasciate, ritentativi limitati con attesa crescente, nessun documento riprovato all'infinito; le letture interrotte da riavvii si chiudono come errore riprovabile.
+- Riparazione automatica: copia di lettura in memoria per PDF rovinati (PyMuPDF, pypdf; Ghostscript escluso per sicurezza), p7m con firma non valida, eml/msg malformati, immagini troncate; di notte ripresa mirata dei documenti in errore, ripristino verificato dei cifrati, indicazione della fonte per i file assenti.
+
+**Segretaria di Lex (collaudo a voce del 20/12)**
+- Del Lei nelle risposte; orario occupato con l'impegno e il primo orario libero, senza rivelare titoli di impegni non visibili all'utente; procura alle liti accordata al genere dal codice fiscale, senza elenco dei file e con avviso se un dettaglio dettato non entra; correzioni senza iniziale minuscola; «al cliente» usa il cliente del fascicolo aperto; eliminazione di un documento a voce nel cestino con «confermo l'eliminazione»; l'eliminazione definitiva toglie anche i file delle versioni.
+- Password della PEC con permesso dedicato revocabile (`messaggi.credenziali_caselle`), anche per la Segreteria.
+
 ## 2.500.0 — Versione unica: il lavoro locale su Lex, bozze e letture unito alla 2.499.0
 
 Unisce alla 2.499.0 in produzione il lavoro fatto sul PC dello studio dal 30/11 al 18/12/2026 (55 commit locali). Nessuna funzione di GitHub è stata tolta.

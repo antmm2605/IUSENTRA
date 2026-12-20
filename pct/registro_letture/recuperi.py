@@ -5,6 +5,62 @@ from .modello import errore_storico_scadenze_pdf, impronta_oggetto
 from .lettori import LETTORI, applicabile_lettore
 
 
+# Una ricevuta negativa senza una causa del documento: la lettura non è arrivata in fondo (arresto del
+# processo, turno scaduto, bersaglio mai registrato). «Lettura precedente non completata.» è il motivo che il
+# vecchio registratore dell'indice scriveva quando non aveva una causa; «recupero_mirato_necessario» è quello del
+# controller. File troppo grande, pagine illeggibili, file alterato hanno il loro codice e restano errori.
+MOTIVI_LETTURA_INTERROTTA = frozenset({"Lettura precedente non completata.", "recupero_mirato_necessario"})
+_CODICI_SENZA_CAUSA = frozenset({"", "source_processing_failed", "recupero_mirato_necessario"})
+
+
+def lettura_interrotta(esito) -> bool:
+    """Vero se l'esito negativo dice solo che la lettura non si è conclusa, non perché il documento non si legge."""
+    if isinstance(esito, str):
+        import json
+        try:
+            esito = json.loads(esito or "{}")
+        except ValueError:
+            return False
+    if not isinstance(esito, dict):
+        return False
+    return (str(esito.get("motivo") or "").strip() in MOTIVI_LETTURA_INTERROTTA
+            and str(esito.get("error_code") or "").strip() in _CODICI_SENZA_CAUSA)
+
+
+def fascicoli_con_letture_interrotte(registro, tenant, lettore, *, limite, tipi=("documento",)):
+    """Fascicoli con letture interrotte della revisione corrente non ancora richieste, i più vecchi per primi.
+
+    Sola consultazione del registro: nessun file aperto. Un fascicolo le cui letture interrotte hanno già un
+    bersaglio in attesa non torna nell'elenco (lo sta già leggendo la coda).
+    """
+    if int(limite) <= 0:
+        return []
+    tipi = tuple(str(tipo) for tipo in tipi)
+    with registro.connection() as conn:
+        require_prepared(conn, postgres=registro.backend_kind == "postgres")
+        rows = conn.execute(
+            "SELECT l.fascicolo_id,l.tipo,l.oggetto_id,l.sha256 AS letta,l.esito_json,l.aggiornato_il,"
+            "o.sha256,o.sha256_archivio,o.dimensione,o.origine "
+            "FROM letture l JOIN letture_oggetti o ON o.tenant_id=l.tenant_id AND o.fascicolo_id=l.fascicolo_id "
+            "AND o.tipo=l.tipo AND o.oggetto_id=l.oggetto_id "
+            "WHERE l.tenant_id=? AND l.lettore=? AND l.stato='errore' AND o.presente=1 "
+            "AND l.tipo IN (" + ",".join("?" for _ in tipi) + ")",
+            (str(tenant), str(lettore), *tipi)).fetchall()
+        richiesti = {(row["fascicolo_id"], row["tipo"], row["oggetto_id"], row["sha256"]) for row in conn.execute(
+            "SELECT fascicolo_id,tipo,oggetto_id,sha256 FROM letture_lavori WHERE tenant_id=? AND lettore=? "
+            "AND recovery_generation>0 AND stato IN ('pending','running')", (str(tenant), str(lettore))).fetchall()}
+    piu_vecchia: dict[str, str] = {}
+    for row in rows:
+        if (row["letta"] != impronta_oggetto(dict(row)) or not applicabile_lettore(lettore, row["origine"])
+                or not lettura_interrotta(row["esito_json"])
+                or (row["fascicolo_id"], row["tipo"], row["oggetto_id"], row["letta"]) in richiesti):
+            continue
+        fascicolo, quando = str(row["fascicolo_id"]), str(row["aggiornato_il"] or "")
+        if fascicolo not in piu_vecchia or quando < piu_vecchia[fascicolo]:
+            piu_vecchia[fascicolo] = quando
+    return [fascicolo for fascicolo, _ in sorted(piu_vecchia.items(), key=lambda item: (item[1], item[0]))][:int(limite)]
+
+
 def _normalizza_errore_storico(registro, conn, chiave, esito_json, adesso):
     """Solo nel recupero: corregge la ricevuta certa insieme alla richiesta, con CAS."""
     from .controller_modello import Prenotazione
@@ -95,13 +151,15 @@ def richiedi_fonte(registro, tenant, fascicolo, oggetto, lettore):
     return generation
 
 
-def richiedi_lettore(registro, conn, tenant, fascicolo, lettore, tipi=("documento",)):
+def richiedi_lettore(registro, conn, tenant, fascicolo, lettore, tipi=("documento",), *, solo_interrotte=False):
     """Azione esplicita («Riprova errori»): bersagli delle sole fonti in errore di un lettore.
 
     Fotografa le ricevute ``errore`` correnti del lettore indicato e le rende di nuovo prenotabili, senza
     toccare i successi, gli altri lettori o l'evento del fascicolo: vale anche con un evento in attesa o in
     lavoro, perché il bersaglio vive in ``letture_lavori.recovery_generation`` e non nella coda degli eventi.
     Senza doppioni: una fonte in lavorazione, o già richiesta e non ancora tentata, resta com'è.
+    ``solo_interrotte`` (recupero notturno): soltanto le letture non concluse; gli errori con una causa del
+    documento restano errori finché l'avvocato non li riprova.
     """
     require_prepared(conn, postgres=registro.backend_kind == "postgres")
     tipi = tuple(str(tipo) for tipo in tipi)
@@ -109,7 +167,7 @@ def richiedi_lettore(registro, conn, tenant, fascicolo, lettore, tipi=("document
         raise ValueError("Tipi di fonte assenti per il recupero")
     now = registro._adesso()
     rows = conn.execute(
-        "SELECT l.tipo,l.oggetto_id,l.sha256 AS letta,o.sha256,o.sha256_archivio,o.dimensione,o.origine "
+        "SELECT l.tipo,l.oggetto_id,l.sha256 AS letta,l.esito_json,o.sha256,o.sha256_archivio,o.dimensione,o.origine "
         "FROM letture l JOIN letture_oggetti o ON o.tenant_id=l.tenant_id AND o.fascicolo_id=l.fascicolo_id "
         "AND o.tipo=l.tipo AND o.oggetto_id=l.oggetto_id "
         "WHERE l.tenant_id=? AND l.fascicolo_id=? AND l.lettore=? AND l.stato='errore' AND o.presente=1 "
@@ -119,6 +177,8 @@ def richiedi_lettore(registro, conn, tenant, fascicolo, lettore, tipi=("document
     for row in rows:
         if row["letta"] != impronta_oggetto(dict(row)) or not applicabile_lettore(lettore, row["origine"]):
             continue  # ricevuta di una revisione superata: non è l'errore della fonte corrente
+        if solo_interrotte and not lettura_interrotta(row["esito_json"]):
+            continue
         esito["in_errore"] += 1
         result = conn.execute(
             "INSERT INTO letture_lavori (tenant_id,fascicolo_id,tipo,oggetto_id,sha256,lettore,stato,"

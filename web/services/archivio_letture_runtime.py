@@ -2097,6 +2097,48 @@ def riprendi_letture_ferme(registro: RegistroLetture, tenant_id: str, *, ora: in
     return ripresi
 
 
+# Fascicoli con letture dell'indice interrotte ripresi a ogni giro notturno della coda: pochi, e solo se la coda
+# non ha già lavoro. Ogni fascicolo riprende tutte le sue letture interrotte; quelle con il testo già salvato si
+# chiudono senza riaprire il file (collaudo del 20/12/2026: 1.563 ricevute «Lettura precedente non completata.»
+# su 92 fascicoli, 1.475 con il testo già pronto).
+INTERROTTE_PER_GIRO = 4
+# Con questa coda già in attesa (in giri da INTERROTTE_PER_GIRO) il recupero aspetta il giro successivo.
+CODA_PIENA_GIRI = 3
+
+
+def riprendi_letture_interrotte(registro: RegistroLetture, tenant_id: str, *, ora: int | None = None,
+                                limite: int = INTERROTTE_PER_GIRO) -> int:
+    """Una lettura interrotta non è un errore del documento: di notte si riprende da sola, poche per giro.
+
+    Registra i bersagli del recupero mirato (``letture_lavori.recovery_generation``) per le sole letture non
+    concluse dell'indice documentale e accoda il fascicolo: lo legge la coda esistente, con i suoi limiti e il
+    semaforo dei motori pesanti. I documenti già letti non si riaprono; gli errori con una causa del documento
+    (file troppo grande, pagine illeggibili, file alterato) restano errori. Mai nella finestra diurna
+    (regola dell'avvocato del 19/12/2026).
+    """
+    from pct.scheduler_notturno import finestra_diurna
+
+    if not tenant_id or limite <= 0 or finestra_diurna.in_finestra():
+        return 0
+    if (datetime.now(ROME).hour if ora is None else ora) not in ORE_RILETTURA:
+        return 0
+    try:
+        if len(registro.eventi_da_riprendere(tenant_id, limite=limite * CODA_PIENA_GIRI)) >= limite * CODA_PIENA_GIRI:
+            return 0  # la coda ha già lavoro per alcuni giri: non la si allunga
+        ripresi = 0
+        for fascicolo_id in registro.fascicoli_con_letture_interrotte(tenant_id, "indice_documentale", limite=limite):
+            esito = registro.richiedi_recupero_lettore(tenant_id, fascicolo_id, "indice_documentale", solo_interrotte=True)
+            if esito["richiesti"]:
+                registro.accoda_evento(tenant_id, fascicolo_id)
+                ripresi += 1
+        if ripresi:
+            logger.info("Letture interrotte dell'indice riprese per %s: %d fascicoli accodati", tenant_id, ripresi)
+        return ripresi
+    except Exception:
+        logger.exception("Letture interrotte non riprese per %s", tenant_id or "studio")
+        return 0
+
+
 # Lettori di base che il giro deve portare a zero: senza testo indicizzato, catalogo e OCR la Lettura non riconosce
 # sentenze e atti (verifica del 05/11/2026: sentenza del 08/10 mai indicizzata, definizione mai proposta).
 LETTORI_DI_BASE = ("ocr", "indice_documentale", "catalogo", "motore_documenti")
@@ -2208,6 +2250,7 @@ def riprendi_eventi_lettura(app: Any, *, limite_per_tenant: int = 20, solo_prior
             accodati += se_libero(lambda: accoda_verifiche_periodiche(registro, tenant_id), 0)
             ripresi_fermi += se_libero(lambda: riprendi_letture_ferme(registro, tenant_id), 0)
             accodati += se_libero(lambda: accoda_letture_pendenti(registro, tenant_id), 0)
+            accodati += se_libero(lambda: riprendi_letture_interrotte(registro, tenant_id), 0)
             proposte_storico += int(se_libero(lambda: esamina_proposte_storico_studio(app, registro, tenant_id, paths), {}).get("fascicoli") or 0)
             se_libero(lambda: aggiorna_esperienza_conclusi(app, registro, tenant_id, paths), 0)
         residui += se_libero(lambda: registro.eventi_aperti(tenant_id), 0)

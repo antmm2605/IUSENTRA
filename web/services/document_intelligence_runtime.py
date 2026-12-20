@@ -558,6 +558,7 @@ def build_lex_indexing_summary_payload(
     payload = result.summary.to_dict()
     if recupero is not None:
         _esito_recupero_nel_riepilogo(payload, recupero, result)
+    _riallinea_fonti_superate(fascicolo_id, sources, payload)
     if (getattr(result, "rinviato", False) or result.summary.indexing or result.summary.queued
             or result.summary.stale or result.summary.not_indexed):
         payload["rinviato"] = True
@@ -610,6 +611,27 @@ def _esito_recupero_nel_riepilogo(payload: dict[str, Any], recupero: dict[str, i
             f"Rilettura richiesta per {recupero['in_errore']} documenti in errore: {letti} letti ora, "
             "gli altri proseguono in sfondo. Aggiorna la pagina fra qualche minuto."
         ] + list(payload.get("warnings") or [])
+
+
+def _riallinea_fonti_superate(fascicolo_id: str, sources: list[DocumentAISource], payload: dict[str, Any]) -> None:
+    """Documenti cambiati mentre si leggevano: inventario riallineato, lettura ripresa in sfondo, riepilogo in italiano.
+
+    Il controller li ha saltati senza ricevuta negativa (docs/REGISTRO_LETTURE.md): l'evento ``documento_aggiornato``
+    allinea l'inventario all'impronta corrente e accoda la lettura del fascicolo, senza fermare gli altri documenti.
+    """
+    superate = [str(source.filename or "") for source in sources
+                if dict(getattr(source, "metadata", {}) or {}).get("_controller_superata")]
+    if not superate:
+        return
+    from web.services.registro_letture_runtime import documento_aggiornato
+
+    documento_aggiornato(fascicolo_id)
+    payload["fonti_riallineate"] = len(superate)
+    payload["warnings"] = [
+        (f"{superate[0]} è cambiato durante la lettura" if len(superate) == 1
+         else f"{len(superate)} documenti sono cambiati durante la lettura")
+        + ": l'inventario è stato riallineato e la lettura riprende in sfondo. Gli altri documenti sono stati letti."
+    ] + list(payload.get("warnings") or [])
 
 
 def _registra_catalogo(fascicolo_id: str, sources: list[DocumentAISource], by_document: dict[tuple[str, str], Any]) -> None:

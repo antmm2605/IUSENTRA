@@ -93,6 +93,29 @@ com'è). La richiesta legge per pochi secondi
 (`IUSENTRA_RIPROVA_ERRORI_SECONDI`, 25) e cataloga solo i documenti riletti; il
 resto prosegue in sfondo con l'evento accodato con priorità. Il retry di un destinatario usa invece le prenotazioni
 delle consegne e non riapre la lettura del documento.
+**Letture interrotte e fonti non allineate (20/12/2026).** Una ricevuta `errore`
+dell'indice documentale che dice soltanto che la lettura non si è conclusa
+(`lettura_interrotta` in [recuperi](../pct/registro_letture/recuperi.py): motivo
+«Lettura precedente non completata.» o `recupero_mirato_necessario`, senza un
+codice proprio del documento) non è un errore del documento. Di notte, fuori
+dalla finestra diurna, `riprendi_letture_interrotte`
+([archivio_letture_runtime](../web/services/archivio_letture_runtime.py)) ne
+registra i bersagli con `richiedi_recupero_lettore(..., solo_interrotte=True)` e
+accoda il fascicolo: quattro fascicoli per giro, mai se la coda ha già lavoro per
+tre giri. La coda li legge con i suoi limiti; un documento con il testo già
+salvato si chiude `letto` senza riaprire il file, un documento che fallisce
+ancora riceve la sua causa e non si ritenta ogni notte. File troppo grande,
+pagine illeggibili e file alterato restano errori finché l'avvocato non li
+riprova. Nella lettura dell'originale
+([reading_controller](../pct/document_intelligence/reading_controller.py)):
+l'impronta del contenuto uguale all'impronta del file conservato vale «contenuto
+non ancora imparato» e si impara alla lettura; un file i cui byte non
+corrispondono più all'impronta registrata è `stored_file_altered`, errore di
+quel solo documento (l'impronta registrata non si riscrive: art. 20 CAD); una
+`FonteSuperata` di una sola fonte, fuori da un evento del fascicolo, salta
+quella fonte senza ricevuta, rilascia la prenotazione e fa riallineare
+l'inventario con `documento_aggiornato`, mentre gli altri documenti proseguono.
+Dentro un evento resta `PrenotazionePersa`: la coda riprende il giro.
 Fonti: [contratti](../pct/registro_letture/controller_modello.py),
 [prenotazioni](../pct/registro_letture/prenotazioni.py),
 [recuperi](../pct/registro_letture/recuperi.py),

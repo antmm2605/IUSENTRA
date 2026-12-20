@@ -1176,7 +1176,7 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         return self.esito_evento(tenant, fascicolo)
 
     def richiedi_recupero_lettore(self, tenant_id: str, fascicolo_id: str, lettore: str, *,
-                                  tipi: Iterable[str] = ("documento",)) -> dict[str, int]:
+                                  tipi: Iterable[str] = ("documento",), solo_interrotte: bool = False) -> dict[str, int]:
         """«Riprova errori»: bersagli delle sole fonti in errore di un lettore, anche con un evento in attesa.
 
         Non cambia lo stato né la generazione dell'evento del fascicolo e non riapre i successi: chi legge
@@ -1188,7 +1188,13 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
             raise RegistroLettureError("Contesto del recupero non valido.")
         with self.transazione_pubblicazione() as conn:
             self._prepare_live_write(conn)
-            return richiedi_lettore(self, conn, tenant, fascicolo, _lettore(lettore), tuple(_tipo(t) for t in tipi))
+            return richiedi_lettore(self, conn, tenant, fascicolo, _lettore(lettore), tuple(_tipo(t) for t in tipi),
+                                    solo_interrotte=solo_interrotte)
+
+    def fascicoli_con_letture_interrotte(self, tenant_id: str, lettore: str, *, limite: int = 4) -> list[str]:
+        """Fascicoli con letture non concluse ancora da riprendere (recupero notturno), senza aprire file."""
+        from .recuperi import fascicoli_con_letture_interrotte
+        return fascicoli_con_letture_interrotte(self, _testo(tenant_id), _lettore(lettore), limite=limite)
 
     def presidi_in_corso(self, tenant_id: str, fascicolo_id: str) -> bool:
         """Il riscontro condiviso dei soli controlli richiesti, senza leggere fonti."""

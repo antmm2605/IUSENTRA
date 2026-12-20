@@ -10,6 +10,19 @@ from pct.registro_letture.controller_modello import (
 from .publication import publication, reading_publication, system_failure
 
 
+class OriginaleAlterato(ValueError):
+    """Il file conservato non ha più l'impronta registrata al caricamento (art. 20 CAD).
+
+    Non è una fonte superata: l'inventario del fascicolo è quello corrente, sono i byte sul disco a non
+    corrispondere. È l'errore di quel solo documento, con il suo motivo; l'impronta registrata non si tocca.
+    """
+
+    codice = "stored_file_altered"
+
+    def __init__(self):
+        super().__init__("Il file conservato non corrisponde più all'impronta registrata al caricamento.")
+
+
 def valid_digest(value):
     value = str(value or "").lower()
     return len(value) == 64 and all(char in "0123456789abcdef" for char in value)
@@ -94,13 +107,25 @@ class DocumentReadingController:
                     else:
                         self._failure(source, "source_processing_failed")
                         self._receipt(source, obj, "errore" if source.supported else "non_leggibile")
+            except FonteSuperata:
+                # Dentro un evento del fascicolo la coda riprende il giro da capo (il chiamante gestisce
+                # ``PrenotazionePersa``). In una richiesta diretta («Riprova errori») la sola fonte cambiata
+                # si salta: nessuna ricevuta sulla revisione superata, prenotazione rilasciata, gli altri
+                # documenti proseguono e chi ha chiesto la lettura riallinea l'inventario.
+                if outcome.prenotazione.evento is not None:
+                    raise
+                self.registry.rilascia_lettura(self.registry.lettura_corrente())
+                source.metadata["_controller_state"] = "indexing"
+                source.metadata["_controller_superata"] = True
+                if not yielded:
+                    yield False
             except PrenotazionePersa:
                 raise
             except Exception as exc:
                 if system_failure(exc):
                     self.registry.rilascia_lettura(self.registry.lettura_corrente())
                     raise
-                self._failure(source, "source_processing_failed")
+                self._failure(source, getattr(exc, "codice", "") or "source_processing_failed")
                 with reading_publication(guard):
                     self._receipt(source, obj, "errore", motivo=str(exc)[:300])
                 if not yielded:
@@ -120,10 +145,15 @@ class DocumentReadingController:
                 raise ValueError("Originale corrente non disponibile.")
             raw = source.content_path.read_bytes()
             if obj.sha256_archivio and hashlib.sha256(raw).hexdigest() != obj.sha256_archivio:
-                raise FonteSuperata("Il file originale è cambiato prima della lettura.")
+                # L'inventario è stato appena allineato al fascicolo: se i byte non corrispondono, il file
+                # è stato riscritto fuori dall'archivio. Errore del documento, non fonte superata.
+                raise OriginaleAlterato()
             content = source.decrypt(raw) if source.decrypt is not None else raw
         digest = hashlib.sha256(content).hexdigest()
-        if obj.sha256 and digest != obj.sha256:
+        # Negli inventari storici l'impronta del file conservato occupa anche il campo del contenuto: per
+        # il registro vale «contenuto non ancora imparato» (impronte_contenuto_per_archivi) e si impara qui.
+        noto = obj.sha256 if obj.sha256 != obj.sha256_archivio else ""
+        if noto and digest != noto:
             raise FonteSuperata("Il contenuto letto non coincide con la fonte corrente.")
         if obj.sha256_archivio:
             self.registry.registra_impronta_contenuto(

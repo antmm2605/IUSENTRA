@@ -14,6 +14,8 @@ _RIPROVA = "Premere «Riprova errori»; se l'errore si ripete, ricaricare il fil
 MOTIVI: dict[str, str] = {
     "source_unavailable": "Il file non si trova più nell'archivio del fascicolo. Ricaricare il documento originale.",
     "source_access_denied": "Il file non è accessibile all'archivio del fascicolo. Ricaricare il documento originale.",
+    "stored_file_altered": "Il file conservato non corrisponde più all'impronta registrata al caricamento: "
+                           "ripristinarlo da una copia di sicurezza o caricare di nuovo il documento originale.",
     "source_processing_failed": "La lettura automatica del documento non è riuscita. " + _RIPROVA,
     "upload_interrupted": "Il caricamento del file si è interrotto prima della lettura. Ricaricare il documento.",
     "encrypted_document": "Il documento è cifrato e non si può decifrare con la chiave dello studio. Ricaricare la copia in chiaro.",

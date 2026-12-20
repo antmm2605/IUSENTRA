@@ -32,6 +32,7 @@ from dataclasses import dataclass, field, asdict
 
 from pct.email_attachments import content_sha256, files_are_same_content
 from pct.formatting import format_datetime_it
+from pct.scrittura_sicura import crea_cartella, scrivi_atomico
 from pct.imap_runtime import (
     describe_imap_connection_error,
     resolve_imap_timeout_seconds,
@@ -256,9 +257,9 @@ class GestioneEmailRicevute:
 
     def __init__(self, db_path: str = "./email/casella.json"):
         self.db_path = Path(db_path)
-        self.db_path.parent.mkdir(parents=True, exist_ok=True)
+        crea_cartella(self.db_path.parent)
         self.attachments_dir = self.db_path.parent / "allegati"
-        self.attachments_dir.mkdir(parents=True, exist_ok=True)
+        crea_cartella(self.attachments_dir)
         self.attachment_archive_path = self.attachments_dir / "archivio-allegati.zip"
         self.archive_storage_enabled = str(
             os.getenv("IUSENTRA_EMAIL_ATTACHMENT_STORAGE", "")
@@ -283,10 +284,10 @@ class GestioneEmailRicevute:
 
     def _salva(self) -> None:
         db = self._carica()
-        self.db_path.write_text(
-            json.dumps({k: v.to_dict() for k, v in db.items()},
-                       ensure_ascii=False, indent=2),
-            encoding="utf-8",
+        # Scrittura atomica: un'interruzione a metà non lascia l'archivio della casella troncato.
+        scrivi_atomico(
+            self.db_path,
+            json.dumps({k: v.to_dict() for k, v in db.items()}, ensure_ascii=False, indent=2).encode("utf-8"),
         )
 
     def _invalida(self) -> None:
@@ -304,7 +305,7 @@ class GestioneEmailRicevute:
             return self._salva_allegato_archivio(nome, contenuto)
 
         cartella_email = self.attachments_dir / email_id
-        cartella_email.mkdir(parents=True, exist_ok=True)
+        crea_cartella(cartella_email)
 
         nome_pulito = self._sanifica_nome_allegato(nome)
         sha256 = content_sha256(contenuto)
@@ -322,7 +323,7 @@ class GestioneEmailRicevute:
             target = cartella_email / f"{stem}_{idx}{suffix}"
             idx += 1
 
-        target.write_bytes(contenuto)
+        scrivi_atomico(target, contenuto)
         return {
             "percorso_rel": str(target.relative_to(self.attachments_dir)).replace("\\", "/"),
             "nome_file": target.name,
@@ -333,13 +334,13 @@ class GestioneEmailRicevute:
         if not contenuto:
             return {}
         folder = self.db_path.parent / "eml"
-        folder.mkdir(parents=True, exist_ok=True)
+        crea_cartella(folder)
         safe_id = self._sanifica_nome_allegato(email_id, fallback=uuid.uuid4().hex)
         safe_id = re.sub(r"\.eml$", "", safe_id, flags=re.IGNORECASE)
         target = folder / f"{safe_id}.eml"
         sha256 = content_sha256(contenuto)
         if not target.exists() or not files_are_same_content(target, contenuto, expected_sha256=sha256):
-            target.write_bytes(contenuto)
+            scrivi_atomico(target, contenuto)
         rel = target.relative_to(self.db_path.parent)
         return {"eml_file": str(rel).replace("\\", "/"), "eml_sha256": sha256}
 

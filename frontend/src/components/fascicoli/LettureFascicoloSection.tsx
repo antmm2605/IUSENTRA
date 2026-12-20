@@ -25,6 +25,7 @@ import { ProspettiTabellaSection } from './ProspettiTabellaSection'
 import { ProvenienzaAISection } from './ProvenienzaAISection'
 import { SentenzaProposteSection } from './SentenzaProposteSection'
 import { DecorrenzeNotificaSection } from './DecorrenzeNotificaSection'
+import { DocumentiDifettosiSection } from './DocumentiDifettosiSection'
 
 const OGGETTI_VISIBILI = 6
 
@@ -162,6 +163,7 @@ export function LettureFascicoloSection({ fascicoloId, active = true, refreshKey
         <strong>Verifiche non concluse</strong>
         <ul>{degradato.map((voce, index) => <li key={`${voce.passo}-${index}`}>{voce.passo}: {voce.motivo.replace(/^[A-Za-z][A-Za-z0-9_.]*:\s*/, '')}</li>)}</ul>
       </div> : null}
+      <DocumentiDifettosiSection integrita={letture?.integritaDocumenti}/>
       {novita ? <p className={`iu-fas-letture__novita${letture?.novita.nuovi.length || letture?.novita.cambiati.length ? ' is-nuove' : ''}`}>{novita}</p> : null}
       {archivio ? (
         <div className="iu-fas-letture__archivio" aria-label="Archivio delle letture">

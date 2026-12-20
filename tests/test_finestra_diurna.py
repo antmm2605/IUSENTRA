@@ -93,7 +93,7 @@ def test_pec_avvisi_calendari_e_battito_sono_ammessi_di_giorno(lavoro):
     "giurisprudenza_alimentazione_continua", "giustizia_amministrativa_testi", "cassazione_sentenzeweb_nightly",
     "bozze_passi_preparazione", "profili_procedurali_riconvalida", "conoscenza_schede_riconvalida",
     "fascicoli_document_economic_presidio", "notifiche_pec_storiche_registro", "backup_giornaliero",
-    "backup_pianificato_studi", "operational_backup_nightly", "utf8_integrity_nightly", "local_ai_maintenance",
+    "backup_pianificato_studi", "operational_backup_nightly", "utf8_integrity_nightly", "integrita_documenti_nightly", "local_ai_maintenance",
     "studio_daily_operational_plan", "legal_source_gazzetta_ufficiale", "legal_source_inps_circolari",
     "agent_fascicoli_documenti", "lavoro_creato_domani_dalla_console",
 ])

@@ -9927,7 +9927,15 @@ def react_letture_panoramica():
             limite = max(int(str(request.args.get("limite") or "0").strip()), 0)
         except ValueError:
             limite = 0
-        return _jsonify_public_payload(panoramica_letture(includi_fermi=not solo_aperti, limite=limite), 200)
+        panoramica = panoramica_letture(includi_fermi=not solo_aperti, limite=limite)
+        try:
+            from web.services.integrita_documenti_runtime import integrita_studio_payload
+
+            if isinstance(panoramica, dict):
+                panoramica["integritaDocumenti"] = integrita_studio_payload()
+        except Exception as exc:
+            current_app.logger.warning("Integrità dei documenti dello studio non disponibile: %s", exc)
+        return _jsonify_public_payload(panoramica, 200)
     except Exception as exc:
         current_app.logger.exception("Panoramica delle letture non disponibile: %s", exc)
         return _jsonify_public_payload({"ok": False, "errore": "Panoramica delle letture non disponibile."}, 200)
@@ -9945,6 +9953,14 @@ def fascicolo_react_letture(id_fasc: str):
             return _jsonify_public_payload({"ok": False, "notFound": True, "errore": "Fascicolo non trovato."}, 404)
         segna = str(request.args.get("visto") or "1").strip().lower() not in {"0", "false", "no"}
         letture = stato_letture_payload(fascicolo, segna_visto=segna)
+        try:
+            # Documenti difettosi trovati dal controllo notturno dell'integrità: si legge solo il suo registro.
+            from web.services.integrita_documenti_runtime import integrita_fascicolo_payload
+
+            if isinstance(letture, dict):
+                letture["integritaDocumenti"] = integrita_fascicolo_payload(str(id_fasc or "").strip())
+        except Exception as exc:
+            current_app.logger.warning("Integrità dei documenti del fascicolo %s non disponibile: %s", id_fasc, exc)
         # Gli eventi e il worker alimentano il registro; questa GET lo consulta soltanto.
         return _jsonify_public_payload({"ok": True, "letture": letture})
     except Exception as exc:

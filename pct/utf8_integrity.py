@@ -271,7 +271,14 @@ def _repair_file_text(path: Path, raw: bytes) -> tuple[str, dict[str, Any]]:
 # originali (documenti dei fascicoli, PEC ed email, allegati) sono prove: art. 20 CAD, art. 3 D.M. 44/2011.
 # La riparazione resta solo per i dati testuali dell'applicazione (JSON, CSV, testi di configurazione).
 SUFFISSI_ORIGINALI = frozenset({".eml", ".xml", ".p7m", ".msg"})
-CARTELLE_ORIGINALI = frozenset({"documenti", "allegati", "archivio", "ricevute", "backup"})
+CARTELLE_ORIGINALI = frozenset({
+    "documenti", "allegati", "archivio", "ricevute", "backup",
+    # Copie e derivati dei documenti: anche qui un file è una prova o la copia di una prova.
+    "documenti_ai", "eml", "versioni", "conservazione", "uploads", "condivisioni", "originali", "backups",
+})
+# La riparazione riguarda solo i dati dell'applicazione: ogni altro testo (HTML, TXT, CSV, MD, ICS) può
+# essere un documento dello studio e si segnala soltanto.
+SUFFISSI_RIPARABILI = frozenset({".json"})
 
 
 def motivo_protezione(path: Path, raw: bytes, *, errore_di_decodifica: bool) -> str:
@@ -282,7 +289,7 @@ def motivo_protezione(path: Path, raw: bytes, *, errore_di_decodifica: bool) -> 
         return "protetto_cifrato"
     if errore_di_decodifica or b"\x00" in raw:
         return "protetto_non_testo"
-    if path.suffix.lower() in SUFFISSI_ORIGINALI:
+    if path.suffix.lower() in SUFFISSI_ORIGINALI or path.suffix.lower() not in SUFFISSI_RIPARABILI:
         return "protetto_originale"
     if any(parte.lower() in CARTELLE_ORIGINALI for parte in path.parts[:-1]):
         return "protetto_originale"
@@ -471,7 +478,10 @@ def scan_utf8_integrity(
                 unresolved += 1
             protezione = motivo_protezione(path, raw, errore_di_decodifica=bool(meta["had_decode_error"])) if changed else ""
             if changed and repair and not protezione:
-                path.write_text(repaired_text, encoding="utf-8")
+                from pct.scrittura_sicura import scrivi_atomico
+
+                # Atomica: un'interruzione non lascia il dato dell'applicazione a metà.
+                scrivi_atomico(path, repaired_text.encode("utf-8"))
                 repaired_count += 1
             if protezione:
                 status = protezione

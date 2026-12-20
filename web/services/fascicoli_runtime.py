@@ -18,6 +18,8 @@ from types import SimpleNamespace
 from typing import Any, Optional
 from urllib.parse import urlencode
 
+from pct.scrittura_sicura import crea_cartella, scrivi_atomico
+
 from flask import Flask, g, request, url_for
 
 from pct.fascicoli import Documento, Fascicolo, GestioneFascicoli, TipoDocumento, TipoFascicolo
@@ -1575,7 +1577,7 @@ def build_fascicoli_runtime(
         return date.today().isoformat()
 
     def _scrivi_file_univoco(destinazione: Path, payload: bytes) -> Path:
-        destinazione.parent.mkdir(parents=True, exist_ok=True)
+        crea_cartella(destinazione.parent)
         candidato = destinazione
         indice = 1
         while candidato.exists():
@@ -1583,7 +1585,7 @@ def build_fascicoli_runtime(
                 f"{destinazione.stem}_{indice}{destinazione.suffix}"
             )
             indice += 1
-        candidato.write_bytes(payload)
+        scrivi_atomico(candidato, payload)
         return candidato
 
     def _salva_albero_originale_documenti_portale(fasc: Fascicolo, items: list[dict]) -> str:

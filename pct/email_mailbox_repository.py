@@ -9,7 +9,6 @@ from __future__ import annotations
 import json
 import logging
 import os
-import tempfile
 import uuid
 from copy import deepcopy
 from datetime import datetime, time, timedelta, timezone
@@ -22,6 +21,7 @@ from pct.email_mailbox_query_index import (
     upsert_projection,
 )
 from pct.formatting import DISPLAY_TIMEZONE
+from pct.scrittura_sicura import scrivi_atomico
 from pct.email_mailbox_query_events import (
     acknowledge_projection, install_query_events, mark_bootstrapped, projection_ready,
 )
@@ -573,12 +573,9 @@ class EmailMailboxRepository:
                     (self.tenant, self.kind),
                 ).fetchall()
             })
-            with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=self.mirror_path.parent, delete=False) as stream:
-                temporary = stream.name
-                json.dump(records, stream, ensure_ascii=False, indent=2)
-                stream.flush()
-                os.fsync(stream.fileno())
-            os.replace(temporary, self.mirror_path)
+            # Il file provvisorio nasce riservato (0600): la copia pubblicata deve restare leggibile dall'app
+            # anche quando la scrive lo scheduler, che sul server gira come amministratore.
+            scrivi_atomico(self.mirror_path, json.dumps(records, ensure_ascii=False, indent=2).encode('utf-8'))
             self._finish(conn)
         except Exception:
             self._finish(conn, rollback=True)

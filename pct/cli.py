@@ -3143,15 +3143,60 @@ def cmd_ai_avanzata(as_json, fail_if_blocked):
         raise click.ClickException("Una o piu' capacita' avanzate abilitate non sono pronte")
 
 
+@cli.command("recupera-ricodificati")
+@click.option("--root", "roots", multiple=True, required=True, help="Cartella (o file) in cui cercare i documenti cifrati riscritti come testo. Ripetibile.")
+@click.option("--applica", is_flag=True, default=False, help="Ripristina i file recuperabili. Senza questa opzione elenca soltanto.")
+def cmd_recupera_ricodificati(roots, applica):
+    """Trova i documenti cifrati riscritti come testo dalla vecchia riparazione UTF-8 e li ripristina.
+
+    Il ripristino avviene solo se il sigillo di autenticità conferma che i byte ricostruiti sono identici
+    all'originale (art. 20 CAD). Senza --applica non modifica nulla.
+    """
+    from pathlib import Path
+
+    from pct.document_crypto import ENC_MAGIC
+    from pct.recupero_ricodifica import (
+        recupera_cifrato_ricodificato,
+        ripristina_file_ricodificato,
+        sembra_ricodificato_come_testo,
+    )
+
+    trovati = recuperabili = ripristinati = 0
+    for root in roots:
+        base = Path(root)
+        for percorso in ([base] if base.is_file() else sorted(p for p in base.rglob("*") if p.is_file() and not p.is_symlink())):
+            try:
+                with percorso.open("rb") as flusso:
+                    if flusso.read(len(ENC_MAGIC)) != ENC_MAGIC:
+                        continue
+                dati = percorso.read_bytes()
+            except OSError as exc:
+                click.echo(f"NON LEGGIBILE  {percorso}: {exc}")
+                continue
+            if not sembra_ricodificato_come_testo(dati):
+                continue
+            trovati += 1
+            if not applica:
+                esito = recupera_cifrato_ricodificato(dati)
+                recuperabili += esito is not None
+                click.echo(f"{'RECUPERABILE ' if esito else 'NON RECUPERABILE'}  {percorso}")
+                continue
+            esito = ripristina_file_ricodificato(percorso)
+            ripristinati += esito is not None
+            click.echo(f"{'RIPRISTINATO ' if esito else 'NON RECUPERABILE'}  {percorso}")
+    click.echo(f"Riscritti come testo: {trovati}. " + (f"Ripristinati: {ripristinati}." if applica else f"Recuperabili: {recuperabili}."))
+
+
 @cli.command("utf8-integrity")
 @click.option("--root", "roots", multiple=True, help="Cartella o file da controllare. Ripetibile; se omesso usa i dati runtime.")
-@click.option("--check-only", is_flag=True, default=False, help="Controlla senza modificare i file.")
+@click.option("--check-only", is_flag=True, default=False, help="Controlla senza modificare i file (comportamento predefinito).")
+@click.option("--ripara", is_flag=True, default=False, help="Ripara i soli dati JSON dell'applicazione; documenti, PEC e file cifrati non vengono mai riscritti.")
 @click.option("--max-files", type=int, default=0, help="Limite file da scansionare.")
 @click.option("--max-file-bytes", type=int, default=0, help="Dimensione massima per file testuale.")
 @click.option("--report", "report_path", default="", help="Percorso report JSON.")
 @click.option("--json", "as_json", is_flag=True, default=False, help="Stampa il payload completo in JSON")
-def cmd_utf8_integrity(roots, check_only, max_files, max_file_bytes, report_path, as_json):
-    """Verifica e ripara UTF-8, accenti italiani e mojibake nei dati testuali."""
+def cmd_utf8_integrity(roots, check_only, ripara, max_files, max_file_bytes, report_path, as_json):
+    """Verifica UTF-8, accenti italiani e mojibake nei dati testuali; ripara solo con --ripara."""
     from pct.utf8_integrity import run_utf8_integrity_service
 
     cfg: dict[str, object] = {}
@@ -3164,7 +3209,7 @@ def cmd_utf8_integrity(roots, check_only, max_files, max_file_bytes, report_path
         cfg = {}
     report = run_utf8_integrity_service(
         cfg,
-        repair=not check_only,
+        repair=bool(ripara) and not check_only,
         roots=list(roots) or None,
         max_files=max_files or None,
         max_file_bytes=max_file_bytes or None,

@@ -314,8 +314,14 @@ def converti_pdfa(
 
     # Rimpiazza il file originale (in-place)
     if overwrite:
-        import os
-        os.replace(out_path, str(path_in))
+        from pct.scrittura_sicura import leggi_file_proprio, scrivi_atomico
+
+        # Il file provvisorio nasce riservato (0600): il PDF convertito prende permessi e proprietario
+        # dell'originale con una scrittura atomica, senza cambi di proprietà per nome.
+        try:
+            scrivi_atomico(path_in, leggi_file_proprio(out_path))
+        finally:
+            Path(out_path).unlink(missing_ok=True)
         out_path = str(path_in)
 
     # Verifica post-conversione

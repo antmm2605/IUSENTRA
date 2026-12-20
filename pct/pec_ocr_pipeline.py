@@ -249,8 +249,11 @@ class PipelineEventStore:
             safe_name = _safe_filename(filename)
             rel = Path("blobs") / "raw" / now[:4] / now[5:7] / digest[:2] / f"{digest}-{safe_name}"
             target = _safe_join(self.raw_root, rel)
-            target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_bytes(data)
+            from pct.scrittura_sicura import crea_cartella, scrivi_atomico
+
+            # Originale della PEC: scrittura atomica, mai un file a metà (art. 20 CAD).
+            crea_cartella(target.parent)
+            scrivi_atomico(target, data)
             conn.execute(
                 """
                 INSERT INTO raw_blobs (

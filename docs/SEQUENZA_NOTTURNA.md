@@ -43,7 +43,7 @@ non partono ai loro vecchi orari; la catena spenta dalla console li restituisce 
 | 5 Scadenze, notifiche, economia | aggiorna_scadute, aggiorna_parcelle_scadute, agenda_scadenziario_notifications, fascicoli_document_economic_presidio, profili_procedurali_riconvalida, patrocinio_adeguamento_bimestrale | 4 | |
 | 6 Indici e Lex (AI locale) | catalogo_seconda_lettura_lex (fino a 45 min), lex_operational_agents_nightly, lex_dataset_nightly, rag_rispezzatura_notturna (fino a 60 min), lex_autonomous_learning_nightly, local_ai_maintenance, workspace_intelligence_snapshot | 4-5 | Ollama caricato solo qui, scaricato a fine fase (keep_alive=0) |
 | 7 Fonti ufficiali | legal_official_archives_daily, legal_updates_batch, cassazione_sentenzeweb_nightly, corte_costituzionale_opendata_weekly (venerdì sera), mediazione_sources_refresh, sync_tabelle_normative_daily, sync_uffici, pst_certificati_cifratura_weekly (sabato sera), legal_monitor_daily, legal_sources_daily_check | — | indipendenti dai fascicoli |
-| 8 Manutenzione e backup | censimento_spazio_notturno, utf8_integrity_nightly, operational_backup_nightly, backup_giornaliero | tutte | backup solo se abilitato |
+| 8 Manutenzione e backup | censimento_spazio_notturno, utf8_integrity_nightly, integrita_documenti_nightly, operational_backup_nightly, backup_giornaliero | tutte | backup solo se abilitato |
 
 Il piano del giorno (`studio_daily_operational_plan`, 05:30) resta al suo orario nella stessa corsia lunga, quindi
 non si sovrappone. Durate: la console mostra la media misurata delle ultime 7 notti per fase

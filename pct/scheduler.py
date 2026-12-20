@@ -3003,6 +3003,26 @@ def start_scheduler(app):
                 logger.error("[scheduler] Integrità UTF-8 fallita: %s", e)
                 return {"ok": False, "error": str(e)}
 
+    # Il software ha creato o lasciato un documento difettoso? Ogni notte, in sola lettura sui documenti:
+    # leggibilità dall'app, cifratura, impronta dell'inventario. I difetti nuovi si vedono il giorno dopo nel
+    # pannello «Letture e verifiche» con data e causa probabile (art. 20 CAD, art. 3 D.M. 44/2011).
+    @scheduler.scheduled_job(
+        CronTrigger(timezone="Europe/Rome", hour=0, minute=50),
+        id="integrita_documenti_nightly",
+        max_instances=1,
+        coalesce=True,
+    )
+    def _integrita_documenti_nightly():
+        from web.services.integrita_documenti_runtime import esegui_controllo_notturno
+
+        try:
+            esito = esegui_controllo_notturno(app)
+            logger.info("[scheduler] Integrità documenti: %s", esito.get("message"))
+            return esito
+        except Exception as e:
+            logger.error("[scheduler] Integrità documenti fallita: %s", e)
+            return {"ok": False, "error": str(e)}
+
     def _operational_resilience_targets():
         if app.config.get("MULTI_TENANT"):
             try:

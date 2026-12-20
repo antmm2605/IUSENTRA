@@ -15,9 +15,9 @@ import uuid
 import zipfile
 import hashlib
 import re
-import shutil
 from pct.fascicoli_osservatori import documenti_cambiati
 from pct.avanzamento_storico import transizione_gia_registrata
+from pct.scrittura_sicura import copia_atomica, crea_cartella, scrivi_atomico
 from datetime import date, datetime
 from pathlib import Path
 from types import SimpleNamespace
@@ -1929,7 +1929,7 @@ class GestioneFascicoli:
             cloned.id = uuid.uuid4().hex[:8].upper()
         source_path = self.documents_dir / Path(str(getattr(doc, "percorso", "") or "").replace("\\", "/"))
         target_dir = self.documents_dir / primary.id
-        target_dir.mkdir(parents=True, exist_ok=True)
+        crea_cartella(target_dir)
         if source_path.exists():
             base_name = Path(cloned.percorso or cloned.nome or f"{cloned.id}.bin").name
             target_path = target_dir / base_name
@@ -1937,7 +1937,7 @@ class GestioneFascicoli:
                 stem = target_path.stem
                 suffix = target_path.suffix
                 target_path = target_dir / f"{stem}_{uuid.uuid4().hex[:4]}{suffix}"
-            shutil.copy2(source_path, target_path)
+            copia_atomica(source_path, target_path)
             cloned.percorso = str(target_path.relative_to(self.documents_dir))
         marker = f"Riconciliato da fascicolo {source_fascicolo.numero or source_fascicolo.id}."
         if marker not in str(cloned.note or ""):
@@ -2467,7 +2467,7 @@ class GestioneFascicoli:
         """
         f = self._get_o_errore(id_fasc)
         fasc_dir = self.documents_dir / id_fasc
-        fasc_dir.mkdir(parents=True, exist_ok=True)
+        crea_cartella(fasc_dir)
         sha256 = hashlib.sha256(contenuto).hexdigest()
         raw_sha256 = str(hash_contenuto_sha256 or "").strip().lower()
         incoming_portal_identity = {
@@ -2630,7 +2630,7 @@ class GestioneFascicoli:
                         nome_safe = f"{stem}_{uuid.uuid4().hex[:4]}{suffix}"
                         dest = fasc_dir / nome_safe
                     created_path = dest
-                    dest.write_bytes(contenuto)
+                    scrivi_atomico(dest, contenuto)
                     percorso_incoming = str(dest.relative_to(self.documents_dir))
                 incoming_doc = Documento(
                     id=existing_doc.id,
@@ -2685,7 +2685,7 @@ class GestioneFascicoli:
             nome_safe = f"{stem}_{uuid.uuid4().hex[:4]}{suffix}"
             dest = fasc_dir / nome_safe
 
-        dest.write_bytes(contenuto)
+        scrivi_atomico(dest, contenuto)
         signature_metadata: dict[str, Any] = dict(firma_portale or {})
         if firmato and firma_portale is None:
             try:
@@ -2821,7 +2821,7 @@ class GestioneFascicoli:
         original_modificato = f.modificato_il
         # Risolve il medesimo percorso previsto dal flusso nativo.
         fasc_dir = self.documents_dir / id_fasc
-        fasc_dir.mkdir(parents=True, exist_ok=True)
+        crea_cartella(fasc_dir)
         if reuse_existing_path and doc.percorso:
             dest = self.documents_dir / doc.percorso
         else:
@@ -2850,7 +2850,7 @@ class GestioneFascicoli:
                               "hash_contenuto_sha256": doc.hash_contenuto_sha256},
                 ))
 
-            dest.write_bytes(contenuto)
+            scrivi_atomico(dest, contenuto)
 
             if not (reuse_existing_path and doc.percorso):
                 doc.percorso = str(dest.relative_to(self.documents_dir))
@@ -2883,7 +2883,7 @@ class GestioneFascicoli:
             f.modificato_il = original_modificato
             try:
                 if existed:
-                    dest.write_bytes(previous_bytes)
+                    scrivi_atomico(dest, previous_bytes)
                 else:
                     dest.unlink(missing_ok=True)
             except OSError as recovery_error:
@@ -3560,7 +3560,7 @@ class GestioneFascicoli:
 
         percorso_corrente = self.documents_dir / doc.percorso
         cartella = percorso_corrente.parent if percorso_corrente.parent.exists() else self.documents_dir / id_fasc
-        cartella.mkdir(parents=True, exist_ok=True)
+        crea_cartella(cartella)
         destinazione = cartella / nuovo_nome
         if destinazione.exists() and destinazione.resolve() != percorso_corrente.resolve():
             suffix = _estensione_documento(nuovo_nome) or Path(nuovo_nome).suffix

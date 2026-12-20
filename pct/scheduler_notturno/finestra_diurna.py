@@ -94,7 +94,7 @@ MOTIVI_NOTTURNI: dict[str, str] = {
     **dict.fromkeys((
         "backup_giornaliero", "backup_pianificato_studi", "operational_backup_nightly", "operational_crash_morning",
         "operational_crash_midday", "operational_crash_evening", "utf8_integrity_nightly",
-        "censimento_spazio_notturno",
+        "censimento_spazio_notturno", "integrita_documenti_nightly",
     ), _MANUTENZIONE),
     **dict.fromkeys((
         "catalogo_seconda_lettura_lex", "embeddinggemma2_initial_normattiva", "rag_rispezzatura_notturna",

@@ -26,6 +26,24 @@ def doc_key() -> bytes | None:
     return hashlib.sha256(raw.encode()).digest()
 
 
+def gia_cifrato(data: bytes) -> bool:
+    """Vero se ``data`` è già un documento cifrato con la chiave corrente (sigillo AES-GCM valido)."""
+    if not data.startswith(ENC_MAGIC) or len(data) < len(ENC_MAGIC) + 12 + 16:
+        return False
+    key = doc_key()
+    if not key:
+        return False
+    from cryptography.exceptions import InvalidTag
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+
+    payload = data[len(ENC_MAGIC):]
+    try:
+        AESGCM(key).decrypt(payload[:12], payload[12:], None)
+    except InvalidTag:
+        return False
+    return True
+
+
 def encrypt_doc(data: bytes) -> bytes:
     """Cifra i byte con AES-256-GCM; senza chiave mantiene il payload invariato."""
     key = doc_key()
@@ -33,6 +51,9 @@ def encrypt_doc(data: bytes) -> bytes:
         return data
     from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
+    if gia_cifrato(data):
+        # Mai cifrare due volte: chi legge toglie un solo strato e vedrebbe ancora byte cifrati.
+        return bytes(data)
     nonce = os.urandom(12)
     ciphertext = AESGCM(key).encrypt(nonce, data, None)
     return ENC_MAGIC + nonce + ciphertext

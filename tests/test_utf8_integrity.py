@@ -147,9 +147,16 @@ def test_la_riparazione_non_riscrive_mai_gli_originali(tmp_path):
     testo_documento.write_bytes("Il perchÃ© della notifica\n".encode("utf-8"))
     binario = root / "dati.txt"
     binario.write_bytes(b"\xff\xfe\x00\x81testo")
-    config = root / "config.txt"
-    config.write_bytes("Il perchÃ© della notifica\n".encode("utf-8"))
-    prima = {p: p.read_bytes() for p in (cifrato, eml, testo_documento, binario)}
+    config = root / "config.json"
+    config.write_bytes('{"nota": "Il perchÃ© della notifica"}'.encode("utf-8"))
+    # Un testo qualsiasi fuori dalle cartelle note può essere un documento: si segnala, non si riscrive.
+    testo_libero = root / "tenants" / "studio" / "portale" / "lettera.html"
+    testo_libero.parent.mkdir(parents=True)
+    testo_libero.write_bytes("<p>Il perchÃ© della notifica</p>".encode("utf-8"))
+    copia_ai = root / "tenants" / "studio" / "fascicoli" / "documenti_ai" / "F1" / "nota.json"
+    copia_ai.parent.mkdir(parents=True)
+    copia_ai.write_bytes('{"testo": "perchÃ©"}'.encode("utf-8"))
+    prima = {p: p.read_bytes() for p in (cifrato, eml, testo_documento, binario, testo_libero, copia_ai)}
 
     report = scan_utf8_integrity([root], repair=True, report_path=tmp_path / "r.json")
 
@@ -163,8 +170,10 @@ def test_la_riparazione_non_riscrive_mai_gli_originali(tmp_path):
     assert stati["nota.txt"] == "protetto_originale"
     assert stati.get("dati.txt", "ok") in {"ok", "protetto_non_testo"}
     assert motivo_protezione(binario, prima[binario], errore_di_decodifica=False) == "protetto_non_testo"
-    # I testi dell'applicazione si riparano ancora.
-    assert config.read_text(encoding="utf-8") == "Il perché della notifica\n"
+    assert stati["lettera.html"] == "protetto_originale"
+    assert stati["nota.json"] == "protetto_originale"
+    # I dati JSON dell'applicazione si riparano ancora.
+    assert json.loads(config.read_text(encoding="utf-8")) == {"nota": "Il perché della notifica"}
 
 
 def test_il_servizio_per_default_non_ripara():

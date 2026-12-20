@@ -78,7 +78,7 @@ FASI: tuple[Fase, ...] = (
           Passo("legal_sources_daily_check"))),
     Fase(8, "Manutenzione e backup",
          "Controlli dello spazio e della codifica, backup per ultimo (se abilitato). Il piano del giorno resta alle 05:30 nella stessa corsia lunga, quindi non si sovrappone.",
-         (Passo("censimento_spazio_notturno"), Passo("utf8_integrity_nightly"),
+         (Passo("censimento_spazio_notturno"), Passo("utf8_integrity_nightly"), Passo("integrita_documenti_nightly"),
           Passo("operational_backup_nightly"), Passo("backup_giornaliero"))),
 )
 

@@ -1,12 +1,13 @@
 from __future__ import annotations
 
 import mimetypes
-import shutil
 import subprocess
 import tempfile
 from dataclasses import asdict, dataclass, replace
 from functools import lru_cache
 from pathlib import Path
+
+from pct.scrittura_sicura import scrivi_atomico
 
 
 OPENSSL_COMMAND_TIMEOUT_SECONDS = 15.0
@@ -654,9 +655,7 @@ def verify_and_extract_p7m(
     target_dir = Path(extracted_dir)
     target_dir.mkdir(parents=True, exist_ok=True)
     target_path = target_dir / str(payload.status.payload_name or payload_name_from_source(source.name))
-    tmp_path = target_dir / f".tmp-{target_path.name}"
-    tmp_path.write_bytes(payload.payload_bytes)
-    shutil.move(str(tmp_path), str(target_path))
+    scrivi_atomico(target_path, payload.payload_bytes)
     return replace(
         payload.status,
         payload_path=str(target_path),

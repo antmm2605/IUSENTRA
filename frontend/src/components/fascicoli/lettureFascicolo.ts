@@ -123,6 +123,7 @@ export interface LettureFascicolo {
   oggetti: number
   tutto_letto: boolean
   degradato?: { passo: string; motivo: string }[]
+  integritaDocumenti?: import('./DocumentiDifettosiSection').IntegritaDocumenti | null
   lettori: LettoreStato[]
   per_oggetto: OggettoLettura[]
   novita: NovitaLetture

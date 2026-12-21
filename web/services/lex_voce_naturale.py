@@ -243,10 +243,62 @@ def scelta_parlata(testo: str) -> str:
     return f"{premessa} Intende {domanda}?".strip() if len(opzioni) > 1 else f"{premessa} Intende {domanda}?".strip()
 
 
+# Aiuti a tempo lineare (CodeQL, 21/12/2026): le espressioni con «\s+» davanti o dietro un segno, o con un gruppo
+# ripetibile all'inizio, rallentavano in modo quadratico su risposte piene di spazi o di cifre.
+def _spazi_semplici(testo: str) -> str:
+    """Ogni sequenza di spazi, tabulazioni e a capo diventa uno spazio; niente spazi ai bordi."""
+    return " ".join(str(testo or "").split())
+
+
+def _segno_tra_spazi(testo: str, segno: str, sostituto: str) -> str:
+    """«a / b» → «a o b»: il segno si sostituisce solo quando ha spazi da entrambe le parti («1/2» resta)."""
+    parti = testo.split(segno)
+    risultato = parti[0]
+    for parte in parti[1:]:
+        if risultato[-1:].isspace() and parte[:1].isspace():
+            risultato = risultato.rstrip() + sostituto + parte.lstrip()
+        else:
+            risultato += segno + parte
+    return risultato
+
+
+def _un_solo_elemento(parlato: str) -> str:
+    """«…ha una scadenza aperta. Domenica 20 dicembre, …» → «…aperta: domenica 20 dicembre, …» (due sole frasi)."""
+    if not parlato.endswith(".") or parlato.count(".") != 2:
+        return parlato
+    prima, separatore, seconda = parlato[:-1].partition(". ")
+    posizione = prima.find(" ha un")
+    if not separatore or not seconda or posizione < 0 or len(prima) <= posizione + len(" ha un"):
+        return parlato
+    if (seconda + ".").startswith(prima):
+        return parlato
+    return f"{prima}: {seconda[:1].lower() + seconda[1:]}."
+
+
+def _importi_prima_di_euro(testo: str) -> str:
+    """«118,50 euro» → «118 euro e 50 centesimi»: si parte dalla virgola dei centesimi e si risale alle cifre."""
+    pezzi, ultimo = [], 0
+    for m in re.finditer(r",(\d{2}) euro", testo):
+        inizio = m.start()
+        while inizio > ultimo and (testo[inizio - 1].isdigit() or testo[inizio - 1] == "."):
+            inizio -= 1
+        interi = testo[inizio:m.start()]
+        while interi and not re.fullmatch(r"\d{1,3}(?:\.\d{3})*|\d+", interi):
+            interi = interi[1:]
+            inizio += 1
+        if not interi:
+            continue
+        pezzi.append(testo[ultimo:inizio])
+        pezzi.append(f"{interi} euro" + ("" if m[1] == "00" else f" e {int(m[1])} centesimi"))
+        ultimo = m.end()
+    pezzi.append(testo[ultimo:])
+    return "".join(pezzi)
+
+
 def senza_ripetizioni(testo: str) -> str:
     """Al telefono non si ripete in coda un riferimento già detto («… alle 10. RG 1234/2025, Tribunale di Bari.»)."""
     # Si divide solo dove comincia davvero una frase: il punto di «d.l.» o «art.» non la chiude.
-    frasi = re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ý«“\"(])", testo.strip())
+    frasi = re.split(r"(?<=[.!?]) (?=[A-ZÀ-Ý«“\"(])", _spazi_semplici(testo))
     while len(frasi) > 1 and len(frasi[-1]) < 80 and frasi[-1].rstrip(".") in " ".join(frasi[:-1]):
         frasi.pop()
     testo = " ".join(frasi)
@@ -342,8 +394,8 @@ def dettagli_parlati(testo: str) -> str:
     testo = re.sub(r"(?<![\d/.,])(?:\+39\s?)?(?:0\d{1,3}|3\d{2})[\s.-]?\d{3,4}[\s.-]?\d{3,4}(?![\d/]|[.,]\d)", _telefono, testo)
     for regola, sostituti in _PREPOSIZIONI:
         testo = regola.sub(lambda m: sostituti[m[1]] + ("" if sostituti[m[1]].endswith("’") else " ") + m[2], testo)
-    testo = re.sub(r"\s+/\s+", " o ", testo)
-    return senza_ripetizioni(del_lei(lessico_forense(re.sub(r"\s+-\s+", ", ", testo))))
+    testo = _segno_tra_spazi(testo, "/", " o ")
+    return senza_ripetizioni(del_lei(lessico_forense(_segno_tra_spazi(testo, "-", ", "))))
 
 
 _VOCE_PEC = re.compile(r"(\d\d/\d\d/\d{4} alle \d\d:\d\d), da (.+?)\. Oggetto: (.+?)\.(?= \d\d/\d\d/\d{4} alle| Di’|$)")
@@ -373,8 +425,7 @@ def colloquio_parlato(testo: str, rif: date | None = None) -> str:
     # Un solo impegno: «Domani ha un’udienza… Domani alle 10, …» diventa «…: alle 10, …».
     parlato = re.sub(r"^(\w+) (ha|è arrivato) (un’|un |una )([^.]+)\. \1 (alle [^,.]+)", r"\1 \2 \3\4: \5", parlato, flags=re.IGNORECASE)
     # Un solo elemento: «…ha una scadenza aperta. Domenica 20 dicembre, …» diventa «…aperta: domenica 20 dicembre, …».
-    parlato = re.sub(r"^([^.]* ha (?:un|una|un’)[ ’]?[^.]+)\. (?!\1)([^.]+\.)$",
-                     lambda m: f"{m[1]}: {m[2][:1].lower() + m[2][1:]}", parlato)
+    parlato = _un_solo_elemento(parlato)
     parlato = re.sub(r"^(.+?)\. Telefono: ([^.]+?)\. (?:PEC|Email): (\S+?)\.$", r"\1: il telefono è \2; l’indirizzo di posta certificata è \3.", parlato)
     parlato = re.sub(r"^([^.:]+?)\. Telefono: ([^.]+?)\.$", r"Il telefono di \1 è \2.", parlato)
     for regola, sostituto in _RITOCCHI:
@@ -410,13 +461,13 @@ def importi_parlati(testo: str) -> str:
 
     testo = re.sub(r"€\s?(\d{1,3}(?:\.\d{3})*|\d+)(?:,(\d{2}))?", euro, testo)
     testo = re.sub(r"\beuro\s?(\d{1,3}(?:\.\d{3})*|\d+)(?:,(\d{2}))?", euro, testo)
-    return re.sub(r"(\d{1,3}(?:\.\d{3})*|\d+),(\d{2}) euro", lambda m: euro(m), testo)
+    return _importi_prima_di_euro(testo)
 
 
 def testo_pulito(risposta: str) -> str:
     """Risposta di Lex AI senza markdown, per il riquadro scritto del colloquio."""
     testo = re.sub(r"```.*?```", " ", risposta, flags=re.DOTALL)
-    testo = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", testo)
+    testo = re.sub(r"!?\[([^\[\]]*)\]\([^()]*\)", r"\1", testo)
     testo = re.sub(r"\*\*|__|`", "", testo)
     testo = re.sub(r"^\s*#+\s*", "", testo, flags=re.MULTILINE)
     testo = re.sub(r"^\s*[-*•]\s+", "", testo, flags=re.MULTILINE)
@@ -474,7 +525,7 @@ def resto_parlato(resto: str, rif: date | None = None, massimo: int = 600) -> tu
     proseguire solo se avanza altro. Chi governa il colloquio conserva il resto nel proprio stato e richiama
     questa funzione quando ``chiede_il_resto(domanda)`` è vero.
     """
-    frasi = [f.strip() for f in re.split(_CONFINE_DI_FRASE, resto or "") if f.strip()]
+    frasi = [f.strip() for f in re.split(_CONFINE_DI_FRASE, _spazi_semplici(resto or "")) if f.strip()]
     detto, avanzo = "", []
     for indice, frase in enumerate(frasi):
         if detto and len(detto) + len(frase) > massimo:
@@ -487,7 +538,7 @@ def resto_parlato(resto: str, rif: date | None = None, massimo: int = 600) -> tu
     return detto, " ".join(avanzo)
 
 
-_CONFINE_DI_FRASE = r"(?<![A-Z]\.)(?<=[.!?])\s+(?=[A-ZÀÈÉÌÒÙ«\"(])"
+_CONFINE_DI_FRASE = r"(?<![A-Z]\.)(?<=[.!?]) (?=[A-ZÀÈÉÌÒÙ«\"(])"
 
 
 def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, domanda: str = "",
@@ -529,7 +580,7 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, doma
     testo = importi_parlati(scelta_parlata(testo))
     if re.search(r"\bIntende [^?]+\?$", testo):
         return _maiuscole(dettagli_parlati(testo))
-    frasi = [f for f in re.split(_CONFINE_DI_FRASE, testo) if f]
+    frasi = [f for f in re.split(_CONFINE_DI_FRASE, _spazi_semplici(testo)) if f]
     parlato, troncato = "", False
     for indice, frase in enumerate(frasi):
         frase = frase.strip()

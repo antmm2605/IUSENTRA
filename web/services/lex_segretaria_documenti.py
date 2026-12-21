@@ -27,7 +27,8 @@ _PREFISSI = [
     (re.compile(r"\bCONSEGNA:\s*"), "ricevuta di consegna, "),
     (re.compile(r"\bPOSTA CERTIFICATA[_:]\s*", re.I), "posta certificata, "),
 ]
-_RUOLO_NEL_NOME = re.compile(r"\s*\bRG:\s*\d{1,8}\s*[-,/]\s*(?:19|20)\d\d\b")
+# Senza «\s*» iniziale (tempo quadratico su molti spazi, CodeQL 21/12/2026): gli spazi rimasti si tolgono in fondo.
+_RUOLO_NEL_NOME = re.compile(r"\bRG:\s*\d{1,8}\s*[-,/]\s*(?:19|20)\d\d\b")
 _PASSAGGI = (("domande", "Richieste"), ("motivazione", "Motivi"), ("decisione", "Decisione"), ("udienza", "Udienza"),
              ("termini", "Termini"), ("importi", "Importi"))
 _RICHIESTA_DI_PARTE = re.compile(r"\b(?:chiede|chiedono|voglia|conclude per|ricorre affinch[eé]|domanda che|insta affinch[eé])\b", re.I)
@@ -48,6 +49,17 @@ def nome_umano(nome: str) -> str:
     return testo or str(nome or "").strip()
 
 
+def _senza_spazi_prima_dei_segni(testo: str) -> str:
+    """«atto , caricato» → «atto, caricato», in un solo passaggio sul testo."""
+    uscita: list[str] = []
+    for carattere in testo:
+        if carattere in ",;.":
+            while uscita and uscita[-1].isspace():
+                uscita.pop()
+        uscita.append(carattere)
+    return "".join(uscita)
+
+
 def voce_documenti(voce: str) -> str:
     """Toglie da una risposta parlata estensioni e codici dei nomi dei documenti e dice «caricato» invece di «caricamento:»."""
     if not voce or not re.search(rf"\.(?:{_ESTENSIONI})\b|\[RefID_|\[Notifica_ID|TELEMATICO:|caricamento:", voce, re.I):
@@ -57,10 +69,10 @@ def voce_documenti(voce: str) -> str:
     detto = re.sub(rf"(?<=[\w)])(?:\.(?:{_ESTENSIONI}))+(?=$|[\s,;:)\]»]|\.(?:\s|$))", "", detto, flags=re.I)
     for regola, sostituto in _PREFISSI:
         detto = regola.sub(sostituto, detto)
-    detto = re.sub(r",?\s*caricamento:\s*", ", caricato ", detto)
+    detto = re.sub(r"(?:,\s*)?caricamento:\s*", ", caricato ", detto)
     detto = re.sub(r"(?<=\w)_(?=\w)", " ", detto)
-    detto = re.sub(r"(?:(?<=\. )|^)([a-zàèéìòù])", lambda m: m[1].upper(), re.sub(r"\s+([,;.])", r"\1", detto))
-    return re.sub(r" {2,}", " ", detto).strip()
+    detto = re.sub(r"(?:(?<=\. )|^)([a-zàèéìòù])", lambda m: m[1].upper(), _senza_spazi_prima_dei_segni(detto))
+    return " ".join(detto.split())
 
 
 def materia_del_fascicolo(pratica) -> str:

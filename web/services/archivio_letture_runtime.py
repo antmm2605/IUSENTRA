@@ -348,6 +348,7 @@ def testi_indice_archivio(fascicolo: Any, *, documento_ids: set[str] | None = No
     chiave_cache = (tenant_corrente(), fid, impronta)
     if chiave_cache in cache:
         return cache[chiave_cache] if documento_ids is None else {oid: testo for oid, testo in cache[chiave_cache].items() if oid in documento_ids}
+    motori_cache = getattr(g, "_archivio_motori_sql", {}) if has_app_context() else {}
     repository = (build_document_ai_service(read_only=True) if has_request_context()
                   else build_document_ai_service()).repository
     tenant = document_ai_tenant_id()
@@ -358,6 +359,7 @@ def testi_indice_archivio(fascicolo: Any, *, documento_ids: set[str] | None = No
             by_sha.setdefault(record.sha256, record)
     hashes = impronte_contenuto(fid)
     text_by_record: dict[str, str] = {}
+    engine_by_record: dict[str, bool] = {}
 
     def _testo(record: Any) -> str:
         if record.id not in text_by_record:
@@ -367,11 +369,13 @@ def testi_indice_archivio(fascicolo: Any, *, documento_ids: set[str] | None = No
                    for w in warnings):
                 raise ValueError("Testo SQL parziale: occorre recuperare la fonte, non confermare la lettura.")
             text = str(getattr(extracted, "text", "") or "")
+            engine_by_record[record.id] = _motore_nativo(extracted)
             # Un record letto dal file ancora cifrato («PCTENC…») non è il testo del documento.
             text_by_record[record.id] = "" if text.lstrip().startswith("PCTENC") else text
         return text_by_record[record.id]
 
     result = {}
+    motori: dict[str, bool] = {}
     for doc in fascicolo.documenti:
         if documento_ids is not None and str(doc.id) not in documento_ids:
             continue
@@ -382,6 +386,8 @@ def testi_indice_archivio(fascicolo: Any, *, documento_ids: set[str] | None = No
                else (hashes.nota(doc) if hashes else "")) or (archive if not cifratura_attiva() else "")
         record = by_sha.get(sha)
         testo = _testo(record) if record is not None else ""
+        if testo.strip():
+            motori[str(doc.id)] = engine_by_record.get(record.id, False)
         if not testo.strip():
             # Scansione: il testo esiste solo nella cache OCR (scritta dal worker). Senza, proposta di definizione e
             # controllo economico non vedevano mai la sentenza scansionata (collaudo della catena del 04/11/2026).
@@ -391,7 +397,46 @@ def testi_indice_archivio(fascicolo: Any, *, documento_ids: set[str] | None = No
     if has_app_context() and documento_ids is None:
         cache[chiave_cache] = result
         g._archivio_testi_sql = cache
+        motori_cache[chiave_cache] = motori
+        g._archivio_motori_sql = motori_cache
     return result
+
+
+# Motori che leggono soltanto il testo scritto nel PDF, senza OCR (come giudice_archivio_recovery).
+_MOTORI_TESTO_NATIVO = frozenset({"pdfplumber", "pypdf", "pymupdf"})
+
+
+def _motore_nativo(estratto: Any) -> bool:
+    """Il testo salvato viene tutto dal livello testuale del PDF.
+
+    PDF Inspector può mescolare pagine native e pagine lette come immagine: ogni pagina passata
+    dall'immagine lascia un avviso («Pagina N: …») o le fonti d'identità; senza alcun avviso e senza
+    fonti d'identità tutte le pagine sono native. Nel dubbio si risponde False e il PDF si rilegge.
+    """
+    motore = str(getattr(estratto, "extraction_engine", "") or "")
+    if motore in _MOTORI_TESTO_NATIVO:
+        return True
+    from pct.document_intelligence import pdf_inspector_engine
+
+    pdf_inspector = motore.startswith("pdf-inspector:") or motore == pdf_inspector_engine.ENGINE_VERSION
+    if not pdf_inspector or list(getattr(estratto, "warnings", None) or []):
+        return False
+    return not any(getattr(pagina, "identity_sources", None) for pagina in (getattr(estratto, "pages", None) or []))
+
+
+def _indice_da_testo_nativo(fascicolo: Any, documento: Any) -> bool:
+    """Il testo dell'indice viene dal testo nativo del PDF (non dall'OCR): vale come lettura nativa.
+
+    Evita di riaprire il file già letto dall'indicizzazione nello stesso giro (21/12/2026). Senza contesto
+    applicativo il motore non è noto e si risponde False: il PDF si rilegge come prima.
+    """
+    if _formato_documento(documento) != ".pdf" or not has_app_context():
+        return False
+    testi_indice_archivio(fascicolo)
+    for motori in (getattr(g, "_archivio_motori_sql", {}) or {}).values():
+        if str(documento.id) in motori:
+            return bool(motori[str(documento.id)])
+    return False
 
 
 def _testo_indice(fascicolo: Any, documento: Any) -> str:
@@ -441,6 +486,11 @@ def testi_documento(fascicolo: Any, documento: Any, *, preferisci_salvati: bool 
         salvati.append(("indice", indice))
     if preferisci_salvati:
         return salvati
+    if indice.strip() and _indice_da_testo_nativo(fascicolo, documento):
+        from legal_ocr.motore.testo import _testo_nativo_affidabile
+
+        if _testo_nativo_affidabile(indice.strip()):
+            return [("nativo", indice)] + [voce for voce in salvati if voce[0] != "indice"]
     nativo = _testo_nativo(fascicolo_id, documento)
     return ([("nativo", nativo)] if nativo else []) + salvati
 

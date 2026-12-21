@@ -1637,7 +1637,7 @@ def avvia_lettura_in_background(app: Any, fascicolo_id: str, *, paths: dict[str,
             tenant_del_giro = None
             fascicolo = None
             try:
-                with app.test_request_context("/__archivio-letture/" + fascicolo_id), \
+                with app.app_context(), app.test_request_context("/__archivio-letture/" + fascicolo_id), \
                         registro.evento_in_corso(tenant_id, fascicolo_id, worker_id, generazione):
                     g.data_paths = dict(paths or {})
                     g.tenant = None
@@ -2225,7 +2225,7 @@ def aggiorna_esperienza_conclusi(app: Any, registro: RegistroLetture, tenant_id:
                  if _testo(r.get("stato")).upper() in STATI_PERCORSO_CONCLUSO and r["fascicolo_id"] not in pronti]
     fatti = 0
     for fascicolo_id in candidati[:max(0, limite)]:
-        with app.test_request_context("/__esperienza-fascicoli/" + fascicolo_id):
+        with app.app_context(), app.test_request_context("/__esperienza-fascicoli/" + fascicolo_id):
             g.data_paths = dict(paths)
             g.tenant_context_slug = tenant_id
             g.tenant_context_required = False

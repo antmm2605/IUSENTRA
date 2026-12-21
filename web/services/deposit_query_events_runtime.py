@@ -14,7 +14,7 @@ def resume_deposit_query_events(app, *, limit=50):
     owners = [owner for owner in manager.lista() if owner.stato != StatoTenant.SOSPESO] if manager else [None]
     totals = dict(delivered=0, failed=0, not_migrated=0)
     for owner in owners:
-        with app.test_request_context('/__scheduler/deposit-query-events'):
+        with app.app_context(), app.test_request_context('/__scheduler/deposit-query-events'):
             if owner:
                 _attach_tenant_context(manager, owner)
             else:

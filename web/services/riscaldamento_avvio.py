@@ -178,14 +178,14 @@ def riscalda(app: Any = None, *, passi_studio: Iterable[tuple[str, Callable[[], 
             for manager, studio in studi:
                 slug = str(getattr(studio, "slug", "") or "studio")
                 # Un contesto per studio, chiuso a fine studio: archivi e connessioni non restano aperti.
-                with app.test_request_context("/__riscaldamento"):
+                with app.app_context(), app.test_request_context("/__riscaldamento"):
                     _attach_tenant_context(manager, studio)
                     for nome, lavoro in passi:
                         completo = passo(f"{slug}:{nome}", lavoro) and completo
                 if not completo:
                     break
         else:
-            with app.test_request_context("/__riscaldamento"):
+            with app.app_context(), app.test_request_context("/__riscaldamento"):
                 for nome, lavoro in passi:
                     completo = passo(nome, lavoro) and completo
     tempi["totale"] = round(orologio() - inizio, 3)

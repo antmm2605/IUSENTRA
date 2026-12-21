@@ -225,7 +225,7 @@ def _avvia_in_sfondo(fascicoli_ids: list[str]) -> bool:
 
     def corsa() -> None:
         try:
-            with app.test_request_context("/__scadenze-pdf"):
+            with app.app_context(), app.test_request_context("/__scadenze-pdf"):
                 g.data_paths = percorsi
                 g.tenant = None
                 if contesto["studio_risolto"]:

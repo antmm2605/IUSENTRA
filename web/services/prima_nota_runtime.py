@@ -157,7 +157,7 @@ def riprendi_audit_prima_nota(app, *, limit=50):
     totals = {'delivered':0,'failed':0}
     for studio in targets:
         slug = studio.slug if studio is not None else 'studio'
-        with app.test_request_context('/__scheduler/prima-nota-audit'):
+        with app.app_context(), app.test_request_context('/__scheduler/prima-nota-audit'):
             if studio is not None:
                 _attach_tenant_context(manager,studio)
             else:

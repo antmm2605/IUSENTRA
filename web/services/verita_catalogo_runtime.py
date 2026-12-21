@@ -76,12 +76,12 @@ def censimento_studi(app: Flask, *, minimo_per_voce: int = 30) -> dict[str, Any]
         manager = GestioneTenant(registry_path=app.config["TENANTS_REGISTRY"])
         for numero, studio in enumerate(studi, start=1):
             slug = str(getattr(studio, "slug", "") or "").lower()
-            with app.test_request_context(f"/__censimento/catalogo/{slug}"):
+            with app.app_context(), app.test_request_context(f"/__censimento/catalogo/{slug}"):
                 _attach_tenant_context(manager, studio)
                 # Gli studi si identificano con un numero: il riepilogo non porta nomi.
                 esito["studi"][f"studio_{numero}"] = riepilogo(censimento_studio_corrente(), minimo_per_voce=minimo_per_voce)
     elif not app.config.get("MULTI_TENANT"):
-        with app.test_request_context("/__censimento/catalogo/default"):
+        with app.app_context(), app.test_request_context("/__censimento/catalogo/default"):
             g.multi_tenant_enabled = False
             esito["studi"]["studio_1"] = riepilogo(censimento_studio_corrente(), minimo_per_voce=minimo_per_voce)
     return esito

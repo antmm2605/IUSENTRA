@@ -134,11 +134,11 @@ def classificatore_studi(app: Flask, *, minimo_per_voce: int = 30) -> dict[str, 
         manager = GestioneTenant(registry_path=app.config["TENANTS_REGISTRY"])
         for numero, studio in enumerate(studi, start=1):
             slug = str(getattr(studio, "slug", "") or "").lower()
-            with app.test_request_context(f"/__classificatore/catalogo/{slug}"):
+            with app.app_context(), app.test_request_context(f"/__classificatore/catalogo/{slug}"):
                 _attach_tenant_context(manager, studio)
                 risultato["studi"][f"studio_{numero}"] = uno()
     elif not app.config.get("MULTI_TENANT"):
-        with app.test_request_context("/__classificatore/catalogo/default"):
+        with app.app_context(), app.test_request_context("/__classificatore/catalogo/default"):
             g.multi_tenant_enabled = False
             risultato["studi"]["studio_1"] = uno()
     return risultato
@@ -201,11 +201,11 @@ def esportazione_studi(app: Flask) -> dict[str, Any]:
         manager = GestioneTenant(registry_path=app.config["TENANTS_REGISTRY"])
         for numero, studio in enumerate(studi, start=1):
             slug = str(getattr(studio, "slug", "") or "").lower()
-            with app.test_request_context(f"/__classificatore/esportazione/{slug}"):
+            with app.app_context(), app.test_request_context(f"/__classificatore/esportazione/{slug}"):
                 _attach_tenant_context(manager, studio)
                 risultato["studi"][f"studio_{numero}"] = esporta_studio_corrente()
     elif not app.config.get("MULTI_TENANT"):
-        with app.test_request_context("/__classificatore/esportazione/default"):
+        with app.app_context(), app.test_request_context("/__classificatore/esportazione/default"):
             g.multi_tenant_enabled = False
             risultato["studi"]["studio_1"] = esporta_studio_corrente()
     return risultato

@@ -355,7 +355,7 @@ def _contesto_studio(app, owner) -> Iterator[None]:
     from pct.tenant import GestioneTenant
     from web.services.fascicoli_presidi_runtime import _attach_tenant_context
 
-    with app.test_request_context("/__scheduler/guardiano-catena"):
+    with app.app_context(), app.test_request_context("/__scheduler/guardiano-catena"):
         if owner is not None:
             _attach_tenant_context(GestioneTenant(registry_path=app.config["TENANTS_REGISTRY"]), owner)
         yield
@@ -368,7 +368,7 @@ def _studi(app) -> list[tuple[Any, dict[str, Any]]]:
     elenco = list(studi(app))
     if elenco or app.config.get("MULTI_TENANT"):
         return elenco
-    with app.test_request_context("/__scheduler/guardiano-catena"):
+    with app.app_context(), app.test_request_context("/__scheduler/guardiano-catena"):
         registro = registro_corrente()
     return [(None, {"STUDIO_DB": str(registro.file.parent.parent / "studio.db")})] if registro else []
 

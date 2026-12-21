@@ -110,7 +110,7 @@ def _contesto_studio(app: Any, paths: dict[str, Any], tenant_slug: str) -> Itera
     """Lo stesso contesto di studio della lettura in sfondo (archivio_letture_runtime.avvia_lettura_in_background)."""
     from flask import g
 
-    with app.test_request_context("/__archivio-letture/proposte-storico"):
+    with app.app_context(), app.test_request_context("/__archivio-letture/proposte-storico"):
         g.data_paths = dict(paths or {})
         g.tenant = None
         g.tenant_context_slug = tenant_slug

@@ -609,7 +609,7 @@ def _contesto_studio(app, owner):
 
     @contextmanager
     def contesto():
-        with app.test_request_context("/__scheduler/bozze-passi"):
+        with app.app_context(), app.test_request_context("/__scheduler/bozze-passi"):
             if owner is not None:
                 _attach_tenant_context(GestioneTenant(registry_path=app.config["TENANTS_REGISTRY"]), owner)
             yield

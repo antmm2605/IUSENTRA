@@ -80,7 +80,7 @@ def studi(app) -> Iterator[tuple[Any, dict]]:
     manager = GestioneTenant(registry_path=app.config["TENANTS_REGISTRY"]) if app.config.get("MULTI_TENANT") else None
     owners = [o for o in manager.lista() if o.stato != StatoTenant.SOSPESO] if manager else [None]
     for owner in owners:
-        with app.test_request_context("/__scheduler/pannelli-pronti"):
+        with app.app_context(), app.test_request_context("/__scheduler/pannelli-pronti"):
             if owner is not None:
                 _attach_tenant_context(manager, owner)
             data_paths = dict(getattr(g, "data_paths", {}) or {})

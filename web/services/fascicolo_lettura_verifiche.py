@@ -439,7 +439,7 @@ def esegui_verifiche(app: Any, fascicolo_id: str, *, paths: dict[str, Any] | Non
     fascicolo_id = _clean(fascicolo_id)
     paths = dict(paths or {})
     record: dict[str, Any] = {"eseguita_il": _adesso(), "esiti": {}, "errori": {}}
-    with app.test_request_context("/"):
+    with app.app_context(), app.test_request_context("/"):
         g.data_paths = paths
         g.tenant = None
         g.tenant_context_slug = tenant_slug

@@ -56,7 +56,7 @@ def esamina_tutti(app: Any, *, ricollegare: bool = False, limite: int = 0) -> di
         slug = str(getattr(studio, "slug", "") or "").strip().lower()
         if not slug:
             continue
-        with app.test_request_context(f"/__manutenzione/collegamenti-pec/{slug}"):
+        with app.app_context(), app.test_request_context(f"/__manutenzione/collegamenti-pec/{slug}"):
             try:
                 repo = _repository_per_studio(manager, studio, slug)
                 esiti.append(lavoro(repo, studio=slug, limite=limite))

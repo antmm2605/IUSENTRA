@@ -51,7 +51,7 @@ def indicizza_documento_lex(
 
         def _process() -> None:
             try:
-                with app_obj.test_request_context("/__internal/lex-index-document"):
+                with app_obj.app_context(), app_obj.test_request_context("/__internal/lex-index-document"):
                     for key, value in request_context.items():
                         setattr(g, key, value)
                     g.data_paths = dict(paths)

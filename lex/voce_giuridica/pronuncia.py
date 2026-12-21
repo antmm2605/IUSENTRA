@@ -369,7 +369,19 @@ def _euro(m: re.Match) -> str:
 # Numeri: ogni serie di cifre, punti e virgole si prende intera una volta sola e si decide guardando
 # che cosa contiene e che cosa la segue. Le espressioni con «(?<![\d.,])» erano quadratiche (CodeQL 21/12/2026).
 _SERIE_NUMERICA = re.compile(r"[\d.,]+")
-_PERCENTUALE_DECIMALE = re.compile(r"(\d{1,3}(?:\.\d{3})+|\d+),(\d+)")
+
+
+def _decimale_con_migliaia(serie: str) -> tuple[str, str] | None:
+    """«1.234,5» o «12,5» → (parte intera, decimali); come «(\\d{1,3}(?:\\.\\d{3})+|\\d+),(\\d+)» ma senza espressione."""
+    interi, virgola, decimali = serie.partition(",")
+    if not virgola or not decimali.isdigit() or not decimali.isascii():
+        return None
+    gruppi = interi.split(".")
+    if len(gruppi) == 1:
+        return (interi, decimali) if interi.isdigit() and interi.isascii() else None
+    primo_ok = 1 <= len(gruppi[0]) <= 3 and gruppi[0].isdigit()
+    resto_ok = all(len(gruppo) == 3 and gruppo.isdigit() for gruppo in gruppi[1:])
+    return (interi, decimali) if primo_ok and resto_ok and interi.isascii() else None
 _SOLO_CIFRE = re.compile(r"\d+")
 
 
@@ -393,8 +405,8 @@ def _con_segno(testo: str, serie: re.Match, segno: str, parole: str):
         fine += 1  # «\s?»: al più un solo spazio fra il numero e il segno
     if not testo.startswith(segno, fine):
         return None
-    if decimale := _PERCENTUALE_DECIMALE.fullmatch(serie[0]):
-        return _decimale(decimale[1], decimale[2]) + parole, fine + len(segno)
+    if decimale := _decimale_con_migliaia(serie[0]):
+        return _decimale(decimale[0], decimale[1]) + parole, fine + len(segno)
     if _SOLO_CIFRE.fullmatch(serie[0]):
         return _numero_detto(serie[0]) + parole, fine + len(segno)
     return None

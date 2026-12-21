@@ -153,21 +153,27 @@ def test_partial_in_place_write_failure_restores_original_before_returning_error
     document = owner.aggiungi_documento(case.id, 'originale.pdf', TipoDocumento.ALLEGATO, b'original controlled PDF')
     before = document.to_dict()
     path = owner.documents_dir / document.percorso
-    write = Path.write_bytes
+    # Dal 20/12/2026 i documenti si scrivono in modo atomico (pct/scrittura_sicura.scrivi_atomico): il nuovo
+    # contenuto va in un provvisorio e sostituisce l'originale solo a scrittura completa. Il guasto si simula
+    # quindi nel passaggio che pubblica il provvisorio: l'originale non deve mai restare scritto a metà.
+    import os
+    import pct.scrittura_sicura as scrittura_sicura
+    sostituisci = os.replace
     attempts = []
 
-    def fail_once(target, content):
-        if target == path and not attempts:
+    def fail_once(origine, destinazione, *args, **kwargs):
+        if Path(destinazione) == path and not attempts:
             attempts.append(True)
-            write(target, content[:3])
             raise OSError('Scrittura interrotta nella prova controllata')
-        return write(target, content)
+        return sostituisci(origine, destinazione, *args, **kwargs)
 
-    monkeypatch.setattr(Path, 'write_bytes', fail_once)
+    monkeypatch.setattr(scrittura_sicura.os, 'replace', fail_once)
     with pytest.raises(OSError, match='Scrittura interrotta'):
         owner.sostituisci_documento(case.id, document.id, document.nome, b'new controlled PDF',
                                    preserve_version_snapshot=False, reuse_existing_path=True)
+    assert attempts
     assert path.read_bytes() == b'original controlled PDF'
+    assert not [p for p in path.parent.iterdir() if p.name.endswith('.tmp')]
     assert document.to_dict() == before
     assert GestioneFascicoli(db_path=str(tmp_path / 'fascicoli.json'), studio_db=db).get(case.id).documenti[0].to_dict() == before
 

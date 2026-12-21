@@ -34,7 +34,7 @@ _LINK = re.compile(r"(?:https?://|www\.)\S+")
 # Indirizzo email: si parte da ogni «@» e la parte locale si cerca all'indietro a mano; l'espressione unica
 # «\b[a-zA-Z0-9._%+-]+@…» era quadratica su lunghe serie senza «@» (CodeQL 21/12/2026).
 _EMAIL_LOCALE = frozenset("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789._%+-")
-_EMAIL_DOMINIO = re.compile(r"[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}\b")
+_EMAIL_DOMINIO = frozenset("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.-")
 _TELEFONO = re.compile(r"(?<![\d/.,])(?:\+39\s?)?(?:0\d{1,3}|3\d{2})[\s.-]?\d{3,4}[\s.-]?\d{3,4}(?![\d/]|[.,]\d)")
 _RICHIESTA_PER_ESTESO = re.compile(
     r"lettera per lettera|cifra per cifra|compita|dett(?:ami|i|are|amelo|amela)|scandisc|per esteso|"
@@ -108,6 +108,26 @@ def _email_detta(indirizzo) -> str:
             .replace("_", " trattino basso "))
 
 
+def _fine_dominio(testo: str, inizio: int) -> int:
+    """Fine del dominio come «[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}\\b» dal punto ``inizio`` (0 se non c'è), in tempo lineare.
+
+    Il dominio finisce dopo una serie di almeno due lettere preceduta da un punto (non in prima posizione)
+    e seguita da un confine di parola; vale la fine più lontana, come nell'espressione golosa.
+    """
+    fine = inizio
+    while fine < len(testo) and testo[fine] in _EMAIL_DOMINIO:
+        fine += 1
+    migliore, lettere = 0, 0
+    for k in range(inizio, fine):
+        lettere = lettere + 1 if testo[k].isascii() and testo[k].isalpha() else 0
+        dopo = testo[k + 1] if k + 1 < len(testo) else ""
+        confine = not dopo or not _di_parola(dopo)
+        partenza = k - lettere  # posizione del punto prima delle lettere
+        if lettere >= 2 and confine and partenza > inizio and testo[partenza] == ".":
+            migliore = k + 1
+    return migliore
+
+
 def sostituisci_email(testo: str, sostituto) -> str:
     """Come ``re.sub(r"\\b[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}\\b", sostituto, testo)``, in tempo lineare.
 
@@ -125,11 +145,11 @@ def sostituisci_email(testo: str, sostituto) -> str:
         # Come «\b»: la parte locale comincia dove cambia fra carattere di parola e non di parola.
         while inizio < at and (inizio > 0 and _di_parola(testo[inizio - 1])) == _di_parola(testo[inizio]):
             inizio += 1
-        dominio = _EMAIL_DOMINIO.match(testo, at + 1)
-        if inizio == at or not dominio:
+        fine_dominio = _fine_dominio(testo, at + 1)
+        if inizio == at or not fine_dominio:
             continue
-        parti += [testo[pos:inizio], sostituto((testo[inizio:dominio.end()],))]
-        pos = dominio.end()
+        parti += [testo[pos:inizio], sostituto((testo[inizio:fine_dominio],))]
+        pos = fine_dominio
     parti.append(testo[pos:])
     return "".join(parti)
 
@@ -346,6 +366,71 @@ def _euro(m: re.Match) -> str:
     return detto
 
 
+# Numeri: ogni serie di cifre, punti e virgole si prende intera una volta sola e si decide guardando
+# che cosa contiene e che cosa la segue. Le espressioni con «(?<![\d.,])» erano quadratiche (CodeQL 21/12/2026).
+_SERIE_NUMERICA = re.compile(r"[\d.,]+")
+_PERCENTUALE_DECIMALE = re.compile(r"(\d{1,3}(?:\.\d{3})+|\d+),(\d+)")
+_SOLO_CIFRE = re.compile(r"\d+")
+
+
+def _per_numeri(testo: str, trasforma) -> str:
+    """``trasforma(testo, serie)`` rende ``(detto, fine)`` per sostituire la serie fino a ``fine``, o None."""
+    parti: list[str] = []
+    pos = 0
+    for serie in _SERIE_NUMERICA.finditer(testo):
+        esito = trasforma(testo, serie)
+        if esito is not None:
+            parti += [testo[pos:serie.start()], esito[0]]
+            pos = esito[1]
+    parti.append(testo[pos:])
+    return "".join(parti)
+
+
+def _con_segno(testo: str, serie: re.Match, segno: str, parole: str):
+    """«12,5 %» e «12%»: la serie intera è il numero e il segno segue subito o dopo un solo spazio."""
+    fine = serie.end()
+    if fine < len(testo) and testo[fine].isspace() and testo.startswith(segno, fine + 1):
+        fine += 1  # «\s?»: al più un solo spazio fra il numero e il segno
+    if not testo.startswith(segno, fine):
+        return None
+    if decimale := _PERCENTUALE_DECIMALE.fullmatch(serie[0]):
+        return _decimale(decimale[1], decimale[2]) + parole, fine + len(segno)
+    if _SOLO_CIFRE.fullmatch(serie[0]):
+        return _numero_detto(serie[0]) + parole, fine + len(segno)
+    return None
+
+
+def _cifre_iniziali(serie: str) -> int:
+    fine = 0
+    while fine < len(serie) and serie[fine].isdigit():
+        fine += 1
+    return fine
+
+
+def _decimale_con_virgola(_testo: str, serie: re.Match):
+    """«12,5» → «dodici virgola cinque», se dopo i decimali non viene un altro segno seguito da cifra."""
+    testo = serie[0]
+    interi = _cifre_iniziali(testo)
+    if not interi or interi >= len(testo) or testo[interi] != ",":
+        return None
+    decimali = interi + 1 + _cifre_iniziali(testo[interi + 1:])
+    if decimali == interi + 1 or (decimali + 1 < len(testo) and testo[decimali] in ".," and testo[decimali + 1].isdigit()):
+        return None
+    return _decimale(testo[:interi], testo[interi + 1:decimali]) + testo[decimali:], serie.end()
+
+
+def _decimale_con_punto(_testo: str, serie: re.Match):
+    """«3.5» → «3 punto 5»: una o due cifre dopo il punto e nessun altro punto subito dopo."""
+    testo = serie[0]
+    interi = _cifre_iniziali(testo)
+    if not interi or interi >= len(testo) or testo[interi] != ".":
+        return None
+    decimali = interi + 1 + _cifre_iniziali(testo[interi + 1:])
+    if not 1 <= decimali - interi - 1 <= 2 or (decimali < len(testo) and testo[decimali] == "."):
+        return None
+    return f"{testo[:interi]} punto {testo[interi + 1:decimali]}" + testo[decimali:], serie.end()
+
+
 def _numero_detto(numero: str) -> str:
     return in_lettere(numero) if _intero(numero) <= MASSIMO else cifre(numero)
 
@@ -360,10 +445,8 @@ def _importi_e_tassi(testo: str) -> str:
     testo = re.sub(r"(?:€|\b(?i:euro|eur))\s?" + _IMPORTO + r"(?![\d/])", _euro, testo)
     testo = re.sub(r"(?<![\d/.,])" + _IMPORTO + r"\s?(?:€|(?i:euro|eur)\b)", _euro, testo)
     testo = testo.replace("€", " euro ")
-    testo = re.sub(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+|\d+),(\d+)\s?%", lambda m: _decimale(m[1], m[2]) + " per cento", testo)
-    testo = re.sub(r"(?<![\d.,])(\d+)\s?%", lambda m: _numero_detto(m[1]) + " per cento", testo)
-    testo = re.sub(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+|\d+),(\d+)\s?‰", lambda m: _decimale(m[1], m[2]) + " per mille", testo)
-    testo = re.sub(r"(?<![\d.,])(\d+)\s?‰", lambda m: _numero_detto(m[1]) + " per mille", testo)
+    testo = _per_numeri(testo, lambda t, n: _con_segno(t, n, "%", " per cento"))
+    testo = _per_numeri(testo, lambda t, n: _con_segno(t, n, "‰", " per mille"))
     testo = re.sub(r"\s?\+\s?(?=\d|[a-zà-ù])", " più ", testo)
     testo = re.sub(r"(?<=\d)\s?(?:GG|gg)\b\.?", " giorni", testo)
     testo = re.sub(r"(?<![\d.,/])1\s+(?=(?:giorno|mese|anno|milione|miliardo|termine)\b)", "un ", testo)
@@ -400,8 +483,8 @@ def _estremi(testo: str) -> str:
 def _numeri(testo: str) -> str:
     """Ogni numero rimasto detto per intero; le sequenze troppo lunghe una cifra alla volta."""
     testo = re.sub(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+)(?![\d])", lambda m: m[1].replace(".", ""), testo)
-    testo = re.sub(r"(?<![\d.,])(\d+),(\d+)(?![\d,.]\d)", lambda m: _decimale(m[1], m[2]), testo)
-    testo = re.sub(r"(?<![\d.,])(\d+)\.(\d{1,2})(?![\d.])", r"\1 punto \2", testo)
+    testo = _per_numeri(testo, _decimale_con_virgola)
+    testo = _per_numeri(testo, _decimale_con_punto)
 
     def numero(m: re.Match) -> str:
         valore = m[0]

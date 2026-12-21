@@ -67,9 +67,9 @@ def _scrittura_negata():
     ``messaggi.scrivi`` oppure ``admin.configura``. Base: art. 32 GDPR,
     art. 2-quaterdecies D.Lgs. 196/2003.
     """
-    from web.services.permessi_route import uno_dei_permessi_negato
+    from web.services.permessi_route import rimando_home, uno_dei_permessi_negato
 
-    return uno_dei_permessi_negato(_PERMESSI_POSTA, "Non hai il permesso per modificare la posta dello studio.", url_for("dashboard"))
+    return uno_dei_permessi_negato(_PERMESSI_POSTA, "Non hai il permesso per modificare la posta dello studio.", rimando_home)
 
 
 def _wants_json_response() -> bool:

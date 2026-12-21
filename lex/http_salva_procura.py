@@ -25,7 +25,7 @@ _SALVA_MODELLO = re.compile(
     r"salva (?:la )?bozza (?:del )?modello (?P<modello>[a-z0-9_]{1,60})"
     r" (?:nel|in questo) fascicolo(?: id (?P<fascicolo>[a-z0-9_-]+))?" + _RIFERIMENTO_CLIENTE, re.I,
 )
-_CONFERMA = re.compile(r"conferma salvataggio (?:procura|bozza) ([a-f0-9]{24})", re.I)
+_CONFERMA = re.compile(r"conferma salvataggio (procura|bozza) ([a-f0-9]{24})", re.I)
 
 def salva_procura_http_payload(question: str, fascicolo_id: str = "") -> dict | None:
     testo = question.strip().rstrip(".?!")
@@ -34,10 +34,12 @@ def salva_procura_http_payload(question: str, fascicolo_id: str = "") -> dict | 
     conferma = _CONFERMA.fullmatch(testo)
     if not richiesta and not richiesta_modello and not conferma:
         return None
-    if conferma and not percorso_conferma(_AMBITO, conferma[1].casefold()).is_file():
+    conferma_assente = bool(conferma) and not percorso_conferma(_AMBITO, conferma[2].casefold()).is_file()
+    if conferma_assente and conferma[1].casefold() == "bozza":
         # «Conferma salvataggio bozza <codice>» è anche la conferma della bozza dell'atto composta in chat
         # (lex/bozza_atto_runtime.py, ambito «bozza_atto»): se il codice non è di questo ambito si lascia
         # proseguire, altrimenti quel salvataggio rispondeva sempre «La conferma non è più valida».
+        # «Conferma salvataggio procura» invece è solo di questo modulo: già usata o scaduta, lo si dice.
         return None
 
     def risposta(messaggio: str, blocchi: list[dict] | None = None) -> dict:
@@ -46,6 +48,8 @@ def salva_procura_http_payload(question: str, fascicolo_id: str = "") -> dict | 
             payload["lex_unified_chat"] = {"engine": "Compilatore IUSENTRA", "renderer_blocks": blocchi}
         return payload
 
+    if conferma_assente:
+        return risposta("La conferma non è più valida. Riapri la proposta.")
     utente = g.get("utente_corrente")
     if not utente or not all(utente.ha_permesso(p) for p in ("clienti.leggi", "fascicoli.leggi", "fascicoli.scrivi")):
         return risposta("Il profilo attivo non consente di salvare la bozza nel fascicolo.")
@@ -62,7 +66,7 @@ def salva_procura_http_payload(question: str, fascicolo_id: str = "") -> dict | 
 
     try:
         if conferma:
-            percorso = percorso_conferma(_AMBITO, conferma[1].casefold())
+            percorso = percorso_conferma(_AMBITO, conferma[2].casefold())
             proposta = json.loads(percorso.read_text(encoding="utf-8"))
             if (proposta["utente"] != str(utente.id) or proposta["studio"] != _tenant_runtime_label()
                     or time.time() - proposta["creato"] > TTL):

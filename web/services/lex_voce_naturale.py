@@ -14,7 +14,7 @@ import re
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from lex.voce_giuridica.pronuncia import chiede_lettura_per_esteso, codici_riservati
+from lex.voce_giuridica.pronuncia import chiede_lettura_per_esteso, codici_riservati, sostituisci_email
 
 ROMA = ZoneInfo("Europe/Rome")
 _MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
@@ -295,6 +295,14 @@ def _importi_prima_di_euro(testo: str) -> str:
     return "".join(pezzi)
 
 
+def _senza_parentesi_interne(m: re.Match) -> str:
+    """Toglie le parentesi di provenienza interna («(tabelle IUSENTRA)», «( /percorso)»); le altre restano."""
+    contenuto = m[1]
+    if contenuto.lstrip().startswith("/") or re.search(r"IUSENTRA|tabelle|catalogo|fonte interna", contenuto):
+        return ""
+    return m[0]
+
+
 def senza_ripetizioni(testo: str) -> str:
     """Al telefono non si ripete in coda un riferimento già detto («… alle 10. RG 1234/2025, Tribunale di Bari.»)."""
     # Si divide solo dove comincia davvero una frase: il punto di «d.l.» o «art.» non la chiude.
@@ -390,7 +398,7 @@ def dettagli_parlati(testo: str) -> str:
     testo = re.sub(r"\bdott\.ssa\b", "dottoressa", testo)
     testo = re.sub(r"\b[dD]ott\.(?=\s)", "dottor", testo)
     testo = re.sub(r"\bavv\.(?=\s)", "avvocato", testo)
-    testo = re.sub(r"\b[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}\b", _indirizzo, testo)
+    testo = sostituisci_email(testo, _indirizzo)
     testo = re.sub(r"(?<![\d/.,])(?:\+39\s?)?(?:0\d{1,3}|3\d{2})[\s.-]?\d{3,4}[\s.-]?\d{3,4}(?![\d/]|[.,]\d)", _telefono, testo)
     for regola, sostituti in _PREPOSIZIONI:
         testo = regola.sub(lambda m: sostituti[m[1]] + ("" if sostituti[m[1]].endswith("’") else " ") + m[2], testo)
@@ -441,10 +449,12 @@ def _maiuscole(testo: str) -> str:
 
 # Risposte del motore completo di Lex AI (chat): sezioni da lasciare solo scritte.
 _SEZIONI_TECNICHE = re.compile(
-    r"^\s*(?:#+\s*)?\**\s*(?:quadro verificato|dato certo|ragionamento|qualità della risposta|fonti(?: [a-zà]+)?|"
+    r"^[^\S\n]*(?:#+[^\S\n]*)?(?:\*+[^\S\n]*)?(?:quadro verificato|dato certo|ragionamento|qualità della risposta|fonti(?: [a-zà]+)?|"
     r"evidenze(?: [a-zà]+)?|contesto fonte|riferimenti|citazioni|avvertenze|dettaglio tecnico|metadati|"
     r"livello di affidabilit\w*|attendibilit\w*)\b", re.IGNORECASE | re.MULTILINE)
-_INTESTAZIONI = re.compile(r"^\s*(?:#+\s*)?\**\s*(?:sintesi operativa|in sintesi|risposta|sintesi|serve una precisazione)\s*\**\s*:?\s*$",
+# Spazi «[^\S\n]» (mai l'a capo) e parti facoltative che iniziano con un segno: niente tempo quadratico (CodeQL 21/12/2026).
+_INTESTAZIONI = re.compile(r"^[^\S\n]*(?:#+[^\S\n]*)?(?:\*+[^\S\n]*)?(?:sintesi operativa|in sintesi|risposta|sintesi|serve una precisazione)"
+                           r"[^\S\n]*(?:\*+[^\S\n]*)?(?::[^\S\n]*)?$",
                            re.IGNORECASE | re.MULTILINE)
 
 
@@ -469,12 +479,12 @@ def testo_pulito(risposta: str) -> str:
     testo = re.sub(r"```.*?```", " ", risposta, flags=re.DOTALL)
     testo = re.sub(r"!?\[([^\[\]]*)\]\([^()]*\)", r"\1", testo)
     testo = re.sub(r"\*\*|__|`", "", testo)
-    testo = re.sub(r"^\s*#+\s*", "", testo, flags=re.MULTILINE)
-    testo = re.sub(r"^\s*[-*•]\s+", "", testo, flags=re.MULTILINE)
+    testo = re.sub(r"^[^\S\n]*#+\s*", "", testo, flags=re.MULTILINE)
+    testo = re.sub(r"^[^\S\n]*[-*•]\s+", "", testo, flags=re.MULTILINE)
     return re.sub(r"[ \t]+", " ", testo).strip()
 
 
-_SEZIONE = re.compile(r"^\s*\*\*([^*\n]{3,60})\*\*[^\n]*$", re.MULTILINE)
+_SEZIONE = re.compile(r"^[^\S\n]*\*\*([^*\n]{3,60})\*\*[^\n]*$", re.MULTILINE)
 
 
 def _sezioni(risposta: str) -> dict[str, str]:
@@ -561,13 +571,13 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, doma
     testo = _INTESTAZIONI.sub("", testo)
     testo = _SEZIONE.sub("", testo)
     # Note di metodo e di provenienza: restano scritte, al telefono non si dicono.
-    testo = re.sub(r"(?m)^\s*_?Fonte(?: ufficiale)?:.*$", "", testo)
-    testo = re.sub(r"(?m)^\s*>\s*", "", testo)
-    testo = re.sub(r"(?m)^\s*-?\s*Domanda sul fascicolo aperto:[^\n]*?\.\s*$", "", testo)
+    testo = re.sub(r"(?m)^[^\S\n]*_?Fonte(?: ufficiale)?:.*$", "", testo)
+    testo = re.sub(r"(?m)^[^\S\n]*>[^\S\n]*", "", testo)
+    testo = re.sub(r"(?m)^[^\S\n]*(?:-[^\S\n]*)?Domanda sul fascicolo aperto:[^\n]*?\.[^\S\n]*$", "", testo)
     testo = re.sub(r"(?<![*\w])[*_]([^*_\n]{2,60})[*_](?![*\w])", r"\1:", testo)
     testo = testo_pulito(testo)
     testo = re.sub(r"https?://\S+", "", testo)
-    testo = re.sub(r"\s*\n+\s*", " ", testo).strip()
+    testo = " ".join(riga.strip() for riga in testo.split("\n") if riga.strip())
     if not testo:
         testo = testo_pulito(risposta).split("\n", 1)[0]
     if _OCCUPATO.search(risposta):
@@ -592,9 +602,9 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, doma
                 resto.extend(f.strip() for f in frasi[indice:] if f.strip())
             break
         parlato = f"{parlato} {frase}".strip()
-    parlato = re.sub(r"\s*\((?:[^)]*(?:IUSENTRA|tabelle|catalogo|fonte interna)[^)]*|\s*/[^)]*)\)", "", parlato)
+    parlato = re.sub(r"[^\S\n]?\(([^()]*)\)", _senza_parentesi_interne, parlato)
     parlato = re.sub(r"\s/[a-z0-9_-]+(?:/[a-z0-9_?=&-]*)*", "", parlato)
-    parlato = re.sub(r"\.\s*(\((?:art|artt)\.[^)]*\))\.", r" \1.", parlato)
+    parlato = re.sub(r"\.\s*(\((?:art|artt)\.[^()]*\))\.", r" \1.", parlato)
     parlato = re.sub(r"\.{2,}", ".", parlato)
     parlato = _maiuscole(dettagli_parlati(date_parlate(parlato, rif)))
     for scritto, detto in _FRASI_DI_SISTEMA:

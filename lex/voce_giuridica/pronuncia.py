@@ -23,14 +23,18 @@ MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre otto
 _ROMANO = "XVIII|XVII|XIII|VIII|XVI|XIV|XIX|XII|VII|III|XV|XX|XI|IX|IV|VI|II|X|V|I"
 _IMPORTO = r"(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d{1,2}))?"
 _CF = r"[A-Z]{6}\d{2}[A-EHLMPRST]\d{2}[A-Z]\d{3}[A-Z]"
-_CODICE_FISCALE = re.compile(r"(?:(?i:c\.?\s?f\.?|codice fiscale|cod\. fisc\.)\s*:?\s*)?\b(" + _CF + r")\b")
-_PARTITA_IVA = re.compile(r"(?i:p\.?\s?iva|partita iva|p\.i\.)\s*:?\s*((?:IT)?\d{11})\b")
-_IBAN = re.compile(r"(?:(?i:iban)\s*:?\s*)?\b(IT\s?\d{2}\s?[A-Z]\s?(?:\d\s?){10}(?:[0-9A-Z]\s?){11}[0-9A-Z])\b")
-_TARGA = re.compile(r"\b(?i:(targa|targat[oaie]))\s*:?\s*([A-Z]{2}\s?\d{3}\s?[A-Z]{2})\b")
+# «\s*(?::\s*)?» e non «\s*:?\s*»: due spazi ripetibili accostati rallentavano in modo quadratico (CodeQL 21/12/2026).
+_CODICE_FISCALE = re.compile(r"(?:(?i:c\.?\s?f\.?|codice fiscale|cod\. fisc\.)\s*(?::\s*)?)?\b(" + _CF + r")\b")
+_PARTITA_IVA = re.compile(r"(?i:p\.?\s?iva|partita iva|p\.i\.)\s*(?::\s*)?((?:IT)?\d{11})\b")
+_IBAN = re.compile(r"(?:(?i:iban)\s*(?::\s*)?)?\b(IT\s?\d{2}\s?[A-Z]\s?(?:\d\s?){10}(?:[0-9A-Z]\s?){11}[0-9A-Z])\b")
+_TARGA = re.compile(r"\b(?i:(targa|targat[oaie]))\s*(?::\s*)?([A-Z]{2}\s?\d{3}\s?[A-Z]{2})\b")
 _ECLI = re.compile(r"\bECLI:[A-Z]{2}:[A-Z0-9]+:\d{4}:[A-Z0-9.]+")
 _UUID = re.compile(r"\b[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\b|\b[0-9a-f]{32,64}\b")
 _LINK = re.compile(r"(?:https?://|www\.)\S+")
-_EMAIL = re.compile(r"\b[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}\b")
+# Indirizzo email: si parte da ogni «@» e la parte locale si cerca all'indietro a mano; l'espressione unica
+# «\b[a-zA-Z0-9._%+-]+@…» era quadratica su lunghe serie senza «@» (CodeQL 21/12/2026).
+_EMAIL_LOCALE = frozenset("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789._%+-")
+_EMAIL_DOMINIO = re.compile(r"[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}\b")
 _TELEFONO = re.compile(r"(?<![\d/.,])(?:\+39\s?)?(?:0\d{1,3}|3\d{2})[\s.-]?\d{3,4}[\s.-]?\d{3,4}(?![\d/]|[.,]\d)")
 _RICHIESTA_PER_ESTESO = re.compile(
     r"lettera per lettera|cifra per cifra|compita|dett(?:ami|i|are|amelo|amela)|scandisc|per esteso|"
@@ -91,8 +95,43 @@ def _recapiti_e_identificativi(testo: str) -> str:
     testo = _ECLI.sub(frasi["ecli"], testo)
     testo = _LINK.sub(frasi["link"], testo)
     testo = _UUID.sub(frasi["identificativo"], testo)
-    return _EMAIL.sub(lambda m: m[0].replace("@", " chiocciola ").replace(".", " punto ").replace("-", " trattino ")
-                      .replace("_", " trattino basso "), testo)
+    return sostituisci_email(testo, _email_detta)
+
+
+def _di_parola(carattere: str) -> bool:
+    return carattere.isalnum() or carattere == "_"
+
+
+def _email_detta(indirizzo) -> str:
+    indirizzo = indirizzo[0]
+    return (indirizzo.replace("@", " chiocciola ").replace(".", " punto ").replace("-", " trattino ")
+            .replace("_", " trattino basso "))
+
+
+def sostituisci_email(testo: str, sostituto) -> str:
+    """Come ``re.sub(r"\\b[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}\\b", sostituto, testo)``, in tempo lineare.
+
+    ``sostituto`` riceve un oggetto con l'indirizzo in ``[0]`` (come una corrispondenza).
+    """
+    parti: list[str] = []
+    pos = 0
+    for chiocciola in re.finditer("@", testo):
+        at = chiocciola.start()
+        if at < pos:
+            continue
+        inizio = at
+        while inizio > pos and testo[inizio - 1] in _EMAIL_LOCALE:
+            inizio -= 1
+        # Come «\b»: la parte locale comincia dove cambia fra carattere di parola e non di parola.
+        while inizio < at and (inizio > 0 and _di_parola(testo[inizio - 1])) == _di_parola(testo[inizio]):
+            inizio += 1
+        dominio = _EMAIL_DOMINIO.match(testo, at + 1)
+        if inizio == at or not dominio:
+            continue
+        parti += [testo[pos:inizio], sostituto((testo[inizio:dominio.end()],))]
+        pos = dominio.end()
+    parti.append(testo[pos:])
+    return "".join(parti)
 
 
 _CITAZIONE = re.compile(r"^(artt?\.)\s+([^\s,;]+(?:,\s*(?:co\.|comma|commi|c\.)\s*[\w-]+)?)\s+(\S.*)$")
@@ -130,7 +169,59 @@ def _latino(testo: str) -> str:
     return testo
 
 
-_FINE_FRASE = re.compile(r"\s+[A-ZÀ-Ý«“\"]|\s*$")
+_INIZIO_DI_FRASE = frozenset("ABCDEFGHIJKLMNOPQRSTUVWXYZ" + "".join(chr(c) for c in range(ord("À"), ord("Ý") + 1)) + "«“\"")
+
+
+def _spazi_prima(testo: str, posizione: int) -> int:
+    """Indice del primo spazio della serie che finisce in ``posizione`` (scansione all'indietro, lineare)."""
+    while posizione > 0 and testo[posizione - 1].isspace():
+        posizione -= 1
+    return posizione
+
+
+def _spazi_dopo(testo: str, posizione: int) -> int:
+    while posizione < len(testo) and testo[posizione].isspace():
+        posizione += 1
+    return posizione
+
+
+def _chiude_la_frase(testo: str, fine: int) -> bool:
+    """Dopo la sigla finisce il testo o, dopo almeno uno spazio, inizia una frase nuova."""
+    dopo = _spazi_dopo(testo, fine)
+    return dopo == len(testo) or (dopo > fine and testo[dopo] in _INIZIO_DI_FRASE)
+
+
+def _inizio_di_frase(testo: str, inizio: int) -> bool:
+    """Prima della sigla c'è l'inizio del testo o un punto fermo seguito da spazi."""
+    if inizio == 0:
+        return True
+    prima = _spazi_prima(testo, inizio)
+    return 0 < prima < inizio and testo[prima - 1] in ".!?"
+
+
+def _con_spazi_attorno(testo: str, segno: str, sostituto, *, spazi_prima: int = 0, spazi_dopo: int | None = 0,
+                       seguito: str = "") -> str:
+    """Come ``re.sub(r"\\s*SEGNO\\s*", ...)`` ma in tempo lineare (CodeQL, 21/12/2026).
+
+    Il segno si cerca da solo; gli spazi intorno si aggiungono con una scansione a mano.
+    ``spazi_prima``/``spazi_dopo``: quanti spazi servono almeno (``spazi_dopo=None``: quelli dopo restano);
+    ``seguito``: caratteri che devono venire dopo gli spazi finali (come un lookahead).
+    """
+    parti: list[str] = []
+    pos = 0
+    for m in re.finditer(segno, testo):
+        if m.start() < pos:
+            continue
+        inizio = max(_spazi_prima(testo, m.start()), pos)
+        fine = m.end() if spazi_dopo is None else _spazi_dopo(testo, m.end())
+        if m.start() - inizio < spazi_prima or (spazi_dopo and fine - m.end() < spazi_dopo):
+            continue
+        if seguito and (fine >= len(testo) or testo[fine] not in seguito):
+            continue
+        parti += [testo[pos:inizio], sostituto(m) if callable(sostituto) else sostituto]
+        pos = fine
+    parti.append(testo[pos:])
+    return "".join(parti)
 
 
 def _sigle(testo: str) -> str:
@@ -138,9 +229,9 @@ def _sigle(testo: str) -> str:
     for regola, voce in dizionario.regole_scritte():
         def sostituto(m: re.Match, voce=voce) -> str:
             detto = voce.detto
-            if m[0][:1].isupper() and re.search(r"(?:^|[.!?]\s+)$", m.string[:m.start()]):
+            if m[0][:1].isupper() and _inizio_di_frase(m.string, m.start()):
                 detto = detto[:1].upper() + detto[1:]
-            chiude = m[0].endswith(".") and voce.fine_frase and _FINE_FRASE.match(m.string, m.end())
+            chiude = m[0].endswith(".") and voce.fine_frase and _chiude_la_frase(m.string, m.end())
             return detto + ("." if chiude else "")
         testo = regola.sub(sostituto, testo)
     testo = re.sub(r"\b[Tt]rib\.\s+(?:di\s+)?(?=[A-ZÀ-Ý])", "Tribunale di ", testo)
@@ -180,8 +271,15 @@ def _articoli(testo: str) -> str:
     """Suffissi («473-bis.30»), lettere («lett. a)») e preposizione fra articolo e fonte."""
     suffissi = dizionario.suffissi()
     alternative = "|".join(sorted(suffissi, key=len, reverse=True))
-    testo = re.sub(r"(\d+)\s*[-–]?\s*(" + alternative + r")\b(?:\s*\.\s*(\d+))?",
-                   lambda m: f"{m[1]} {suffissi[m[2].lower()]}" + (f" punto {m[3]}" if m[3] else ""), testo, flags=re.IGNORECASE)
+    # Il numero si cerca da solo e il suffisso si prova subito dopo: «(\d+)\s*[-–]?\s*(bis…)» era quadratico.
+    dopo_numero = re.compile(r"(?:[-–]\s*)?(" + alternative + r")\b(?:\s*\.\s*(\d+))?", re.IGNORECASE)
+    parti, pos = [], 0
+    for numero in re.finditer(r"\d+", testo):
+        m = dopo_numero.match(testo, _spazi_dopo(testo, numero.end()))
+        if m:
+            parti += [testo[pos:numero.start()], f"{numero[0]} {suffissi[m[1].lower()]}" + (f" punto {m[2]}" if m[2] else "")]
+            pos = m.end()
+    testo = "".join(parti) + testo[pos:]
     testo = re.sub(r"(?<=[\wÀ-ÿ])-(" + alternative + r")\b", lambda m: " " + suffissi[m[1].lower()], testo, flags=re.IGNORECASE)
     nomi = dizionario.lettere()
     testo = re.sub(r"\b(lettera|lettere)\s+([a-z])\)?(?![\wÀ-ÿ])", lambda m: f"{m[1]} {nomi[m[2]]}", testo)
@@ -225,7 +323,9 @@ def _date_e_ore(testo: str) -> str:
 
 
 def _intero(testo: str) -> int:
-    return int(testo.replace(".", ""))
+    cifre_intere = testo.replace(".", "")
+    # Oltre le 13 cifre il numero non si pronuncia (MASSIMO) e int() rifiuta i testi lunghissimi.
+    return MASSIMO + 1 if len(cifre_intere.lstrip("0")) > 13 else int(cifre_intere)
 
 
 def _euro(m: re.Match) -> str:
@@ -246,19 +346,24 @@ def _euro(m: re.Match) -> str:
     return detto
 
 
+def _numero_detto(numero: str) -> str:
+    return in_lettere(numero) if _intero(numero) <= MASSIMO else cifre(numero)
+
+
 def _decimale(interi: str, decimali: str) -> str:
-    parte = cifre(decimali) if decimali.startswith("0") else in_lettere(decimali)
-    return f"{in_lettere(_intero(interi))} virgola {parte}"
+    parte = cifre(decimali) if decimali.startswith("0") or _intero(decimali) > MASSIMO else in_lettere(decimali)
+    intero = _intero(interi)
+    return f"{in_lettere(intero) if intero <= MASSIMO else cifre(interi.replace('.', ''))} virgola {parte}"
 
 
 def _importi_e_tassi(testo: str) -> str:
     testo = re.sub(r"(?:€|\b(?i:euro|eur))\s?" + _IMPORTO + r"(?![\d/])", _euro, testo)
     testo = re.sub(r"(?<![\d/.,])" + _IMPORTO + r"\s?(?:€|(?i:euro|eur)\b)", _euro, testo)
     testo = testo.replace("€", " euro ")
-    testo = re.sub(r"(\d{1,3}(?:\.\d{3})+|\d+),(\d+)\s?%", lambda m: _decimale(m[1], m[2]) + " per cento", testo)
-    testo = re.sub(r"(\d+)\s?%", lambda m: in_lettere(m[1]) + " per cento", testo)
-    testo = re.sub(r"(\d{1,3}(?:\.\d{3})+|\d+),(\d+)\s?‰", lambda m: _decimale(m[1], m[2]) + " per mille", testo)
-    testo = re.sub(r"(\d+)\s?‰", lambda m: in_lettere(m[1]) + " per mille", testo)
+    testo = re.sub(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+|\d+),(\d+)\s?%", lambda m: _decimale(m[1], m[2]) + " per cento", testo)
+    testo = re.sub(r"(?<![\d.,])(\d+)\s?%", lambda m: _numero_detto(m[1]) + " per cento", testo)
+    testo = re.sub(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+|\d+),(\d+)\s?‰", lambda m: _decimale(m[1], m[2]) + " per mille", testo)
+    testo = re.sub(r"(?<![\d.,])(\d+)\s?‰", lambda m: _numero_detto(m[1]) + " per mille", testo)
     testo = re.sub(r"\s?\+\s?(?=\d|[a-zà-ù])", " più ", testo)
     testo = re.sub(r"(?<=\d)\s?(?:GG|gg)\b\.?", " giorni", testo)
     testo = re.sub(r"(?<![\d.,/])1\s+(?=(?:giorno|mese|anno|milione|miliardo|termine)\b)", "un ", testo)
@@ -309,26 +414,28 @@ def _numeri(testo: str) -> str:
 
 def _segni_e_pause(testo: str) -> str:
     """Simboli che la voce leggerebbe male e punteggiatura che dà le pause naturali fra le frasi."""
-    testo = re.sub(r"[*_#|`~<>\[\]{}]|^\s*[-•·▪◦]\s+", " ", testo, flags=re.MULTILINE)
+    testo = re.sub(r"[*_#|`~<>\[\]{}]|^[^\S\n]*[-•·▪◦]\s+", " ", testo, flags=re.MULTILINE)
     testo = re.sub(r"[«»“”\"]", "", testo)
-    testo = re.sub(r"\s*(?:→|=>|->|➜)\s*", ", ", testo)
-    testo = re.sub(r"\s*\n+\s*", ". ", testo)
-    testo = re.sub(r"\s+[-–—]\s+", ", ", testo)
-    testo = re.sub(r"\s*\(\s*", ", ", testo)
-    testo = re.sub(r"\s*\)\s*(?=[.,;:!?])", "", testo)
-    testo = re.sub(r"\s*\)\s*", ", ", testo)
+    testo = _con_spazi_attorno(testo, r"→|=>|->|➜", ", ")
+    testo = re.sub(r"\s+", lambda m: ". " if "\n" in m[0] else m[0], testo)
+    testo = _con_spazi_attorno(testo, r"[-–—]", ", ", spazi_prima=1, spazi_dopo=1)
+    testo = _con_spazi_attorno(testo, r"\(", ", ")
+    testo = _con_spazi_attorno(testo, r"\)", "", seguito=".,;:!?")
+    testo = _con_spazi_attorno(testo, r"\)", ", ")
     testo = re.sub(r"\be/o\b", "e o", testo)
     testo = re.sub(r"(?<=[a-zà-ù])/(?=[a-zà-ù])", " o ", testo)
-    testo = re.sub(r"\s*/\s*", " barra ", testo)
+    testo = _con_spazi_attorno(testo, r"/", " barra ")
     testo = testo.replace("&", " e ").replace("…", ".").replace("=", " uguale a ").replace("°", "").replace("º", "")
     testo = re.sub(r"\b[A-ZÀ-Ý]{6,}\b", lambda m: m[0].lower(), testo)
-    testo = re.sub(r"\s+([.,;:!?])", r"\1", testo)
+    testo = _con_spazi_attorno(testo, r"[.,;:!?]", lambda m: m[0], spazi_prima=1, spazi_dopo=None)
     testo = re.sub(r"([.,;:!?])(?=[^\s.,;:!?’'])", r"\1 ", testo)
-    testo = re.sub(r"[,;:]+\s*([.!?])", r"\1", testo)
-    testo = re.sub(r"([.!?])(?:\s*[.,;:])+", r"\1", testo)
+    # Corrispondenze che non possono fallire (parte finale facoltativa): nessun ritorno indietro.
+    testo = re.sub(r"[,;:]+\s*[.!?]?", lambda m: m[0][-1] if m[0][-1] in ".!?" else m[0], testo)
+    testo = re.sub(r"([.!?])(?:\s*[.,;:])*", r"\1", testo)
     testo = re.sub(r",(?:\s*,)+", ",", testo)
     testo = re.sub(r"^[\s,;:.]+", "", testo)
-    testo = re.sub(r"[\s,;:]+$", ".", testo) if re.search(r"[,;:]\s*$", testo) else testo
+    if testo.rstrip()[-1:] in {",", ";", ":"} and testo.rstrip():
+        testo = testo.rstrip(" \t\n\r\f\v,;:") + "."
     return re.sub(r"\s{2,}", " ", testo).strip()
 
 

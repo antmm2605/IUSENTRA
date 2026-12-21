@@ -24,14 +24,30 @@ def utente_ha_permesso(permesso: str) -> bool:
     return bool(utente is not None and utente.ha_permesso(permesso))
 
 
-def permesso_negato(permesso: str, messaggio: str, rimando: str):
+def rimando_home() -> str:
+    """Pagina iniziale dello studio; «/» se l'applicazione non la registra (app ridotte, servizi)."""
+    from werkzeug.routing import BuildError
+
+    try:
+        return url_for("dashboard")
+    except BuildError:
+        return "/"
+
+
+def _indirizzo_rimando(rimando) -> str:
+    # Il rimando si calcola solo quando l'accesso è negato: prima ogni chiamata costruiva
+    # url_for("dashboard") anche per chi aveva il permesso, e fuori dall'app completa falliva.
+    return rimando() if callable(rimando) else rimando
+
+
+def permesso_negato(permesso: str, messaggio: str, rimando):
     """Risposta 403 se l'utente corrente non ha ``permesso``, altrimenti ``None``."""
     if utente_ha_permesso(permesso):
         return None
     if richiede_json():
         return jsonify({"ok": False, "message": messaggio, "messaggio": messaggio, "permesso": permesso}), 403
     flash(messaggio, "danger")
-    return redirect(rimando)
+    return redirect(_indirizzo_rimando(rimando))
 
 
 _MESSAGGI_FASCICOLI = {
@@ -64,14 +80,14 @@ def _risposta_json() -> bool:
     return richiede_json() or request.is_json or str(request.path or "").startswith("/api/")
 
 
-def uno_dei_permessi_negato(permessi: tuple[str, ...], messaggio: str, rimando: str):
+def uno_dei_permessi_negato(permessi: tuple[str, ...], messaggio: str, rimando):
     """Risposta 403 se l'utente corrente non ha nessuno dei ``permessi``, altrimenti ``None``."""
     if any(utente_ha_permesso(permesso) for permesso in permessi) or _chiave_api_dello_studio():
         return None
     if _risposta_json():
         return jsonify({"ok": False, "message": messaggio, "messaggio": messaggio, "permesso": permessi[0]}), 403
     flash(messaggio, "danger")
-    return redirect(rimando)
+    return redirect(_indirizzo_rimando(rimando))
 
 
 def risposta_non_disponibile(messaggio: str, rimando: str):

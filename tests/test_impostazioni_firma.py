@@ -29,17 +29,17 @@ def _cfg_web(tmp_path: Path) -> dict:
     }
 
 
-def _crea_avvocato(cfg: dict) -> None:
+def _crea_avvocato(cfg: dict, *, username: str = "avvocato", ruolo: RuoloUtente = RuoloUtente.AVVOCATO) -> None:
     utenti = GestioneUtenti(
         db_path=cfg["AUTH_DB"],
         audit_path=cfg["AUDIT_DB"],
         secret_key="test",
     )
     utenti.crea(
-        username="avvocato",
+        username=username,
         password="Avv12345!",
-        ruolo=RuoloUtente.AVVOCATO,
-        email="avvocato@example.com",
+        ruolo=ruolo,
+        email=f"{username}@example.com",
     )
 
 
@@ -79,18 +79,10 @@ def test_impostazioni_firma_pkcs11_non_mostra_falso_errore_server(tmp_path: Path
     assert payload["local_signer"]["downloads"]["windows"]
 
 
-def test_impostazioni_firma_salva_posizione_firma_visibile(tmp_path: Path):
-    cfg = _cfg_web(tmp_path)
-    _crea_avvocato(cfg)
-
-    app = create_app(cfg)
+def _salva_firma(app, username: str):
     with app.test_client() as client:
-        client.post(
-            "/login",
-            data={"username": "avvocato", "password": "Avv12345!"},
-            follow_redirects=True,
-        )
-        response = client.post(
+        client.post("/login", data={"username": username, "password": "Avv12345!"}, follow_redirects=True)
+        return client.post(
             "/impostazioni",
             data={
                 "_tab": "firma",
@@ -98,10 +90,22 @@ def test_impostazioni_firma_salva_posizione_firma_visibile(tmp_path: Path):
                 "firma_cf_avvocato": "MNTRRT64L01063H",
                 "firma_visible_signature_mode": "basso_sinistra",
             },
-            follow_redirects=True,
         )
 
-    assert response.status_code == 200
+
+def test_impostazioni_firma_salva_posizione_firma_visibile(tmp_path: Path):
+    # La firma dello studio è una configurazione dello studio: la salva chi ha «Configura studio»
+    # (admin.configura, difetto 37 del 19/12/2026); ogni avvocato regola la propria da «Firma personale».
+    cfg = _cfg_web(tmp_path)
+    _crea_avvocato(cfg)
+    _crea_avvocato(cfg, username="titolare", ruolo=RuoloUtente.AMMINISTRATORE)
+    app = create_app(cfg)
+
+    _salva_firma(app, "avvocato")
+    assert GestioneConfigStudio(cfg["STUDIO_CONFIG"]).config.firma.visible_signature_mode == "laterale"
+
+    response = _salva_firma(app, "titolare")
+    assert response.status_code == 302 and "/impostazioni" in response.headers["Location"]
     salvata = GestioneConfigStudio(cfg["STUDIO_CONFIG"]).config
     assert salvata.firma.visible_signature_mode == "basso_sinistra"
 

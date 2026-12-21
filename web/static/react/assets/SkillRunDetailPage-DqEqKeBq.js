@@ -1,0 +1,1 @@
+import{t as e}from"./LegalSkillsReviewPage-BELLvNMA.js";import{en as t}from"./lettura-fascicolo-B3kmZOIO.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as SkillRunDetailPage};

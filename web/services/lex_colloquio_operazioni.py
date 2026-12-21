@@ -18,6 +18,7 @@ _RICHIESTA = re.compile(
     r"\b(?:fiss|prenot|cre|mett|programm|segn|inser|aggiung|registr)\w*(?: in agenda)?\s+"
     r"(?:(?:mi|ci)\s+)?(?:un |una |un['’] ?)?(appuntamento|incontro|riunione|udienza|promemoria|consulenza|telefonata)\b(.*)",
     re.IGNORECASE)
+_CODA_DEL_NOME = frozenset({"il", "lo", "la", "l", "per", "di", "del", "nel", "al", "alle", "a", "in", "entro", "giorno"})
 _ORA = re.compile(r"\b(?:alle|ore|per le)\s+(\d{1,2})(?:(?:[:.]|\s+e\s+)(\d{1,2}))?\b", re.IGNORECASE)
 _GIORNI = re.compile(r"\b(?:oggi|domani|dopodomani|luned[iì]|marted[iì]|mercoled[iì]|gioved[iì]|venerd[iì]|sabato|domenica|"
                      r"\d{1,2}(?:/\d{1,2}(?:/\d{2,4})?| (?:gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|"
@@ -63,7 +64,11 @@ def comando_appuntamento(question: str, oggi: date) -> tuple[str, str]:
         persona = _GIORNI.split(con[1])[0]
         persona = _ORA.split(persona)[0].strip(" ,.;")
         # «con Sara Spagnolo il 12 gennaio»: l'articolo o la preposizione della data non fanno parte del nome.
-        persona = re.sub(r"(?:\s+(?:il|lo|la|l|per|di|del|nel|al|alle|a|in|entro|giorno))+$", "", persona, flags=re.IGNORECASE).strip(" ,.;")
+        # Parola per parola, non con un'espressione «(\s+parola)+$» che rallenta su molti spazi (CodeQL, 21/12/2026).
+        parti = persona.split()
+        while len(parti) > 1 and parti[-1].lower() in _CODA_DEL_NOME:
+            parti.pop()
+        persona = " ".join(parti).strip(" ,.;")
     etichetta = {"appuntamento": "Incontro", "consulenza": "Consulenza", "telefonata": "Telefonata",
                  "riunione": "Riunione", "incontro": "Incontro", "udienza": "Udienza", "promemoria": "Promemoria"}[genere]
     titolo = f"{etichetta} con {persona}" if persona else etichetta

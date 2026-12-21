@@ -20,6 +20,7 @@ try {
     const expected = portal ? 'Caso A' : 'Udienza A'
     let denied = false
     const requests = []
+    let aperture = 0
     const spoken = []
     const samples = []
     const dialogue = []
@@ -33,6 +34,9 @@ try {
       if (path === '/favicon.ico') return route.fulfill({status:404})
       if (path === summaryPath) {
         assert.equal(req.method(),portal?'GET':'POST')
+        // Apertura della chiamata (saluto della segretaria, 18/12/2026): qui il server non saluta e la
+        // chiamata deve passare subito all'ascolto, come prevede lex-colloquio.js; i turni restano quelli del collaudo.
+        if (!portal && req.postDataJSON().apertura) { aperture++; return route.fulfill({json:{ok:false}}) }
         if (!portal) dialogue.push(req.postDataJSON())
         return route.fulfill({json:portal
           ? {ok:true,sezione:'home',permessi:{vedi_fascicoli:true},fascicoli:[{titolo:expected,stato:'aperto'}]}
@@ -92,7 +96,8 @@ try {
     },echo)
     await page.goto('https://lex.test/')
     await page.getByRole('button',{name:'Parla con Lex · riepilogo',exact:true}).click()
-    await page.getByRole('button',{name:'Avvia voce',exact:true}).click()
+    // Nello studio aprire la chiamata avvia da solo saluto e ascolto; nel portale si tocca «Avvia voce».
+    if (portal) await page.getByRole('button',{name:'Avvia voce',exact:true}).click()
     if (!enabled) {
       await page.getByText(/Riconoscimento italiano locale non disponibile/).waitFor()
       assert.equal(await page.evaluate(()=>window.audioCaptures),0)
@@ -124,6 +129,7 @@ try {
     await turn(3)
     await page.getByText(/Accesso scaduto o permessi modificati/).waitFor()
     assert.equal(requests.length,3)
+    assert.equal(aperture,portal?0:1)
     assert.equal(spoken.length,2)
     assert.equal(await page.evaluate(()=>window.audioReleases),3)
     await page.getByRole('button',{name:'Termina colloquio'}).click()
@@ -148,7 +154,6 @@ try {
         }
       })
       await page.getByRole('button',{name:'Parla con Lex · riepilogo',exact:true}).click()
-      await page.getByRole('button',{name:'Avvia voce',exact:true}).click()
       await turn(4)
       await page.getByText(/Un attimo, avvocato, consulto la pratica/).waitFor()
       await page.waitForFunction(()=>window.sampleTap?.onmessage && window.audioCaptures===5)
@@ -170,7 +175,6 @@ try {
       console.log('OK rettifica durante attesa, risposta superata annullata e microfono rilasciato')
       questions.push('Consulta la pratica', 'No, intendevo la prossima udienza del fascicolo RG 73/2096')
       await page.getByRole('button',{name:'Parla con Lex · riepilogo',exact:true}).click()
-      await page.getByRole('button',{name:'Avvia voce',exact:true}).click()
       await turn(7)
       await page.getByText(/Un attimo, avvocato, consulto la pratica/).waitFor()
       await page.waitForFunction(()=>window.sampleTap?.onmessage && window.audioCaptures===8)

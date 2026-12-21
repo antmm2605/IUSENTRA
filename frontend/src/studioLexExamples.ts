@@ -312,6 +312,12 @@ const esempi: Readonly<Record<string, readonly Esempio[]>> = {
     { testo: 'Mostra l’ultimo backup automatico dello studio', permessi: ['backup.leggi'] },
     { testo: 'Abilita il backup automatico alle 05:47', permessi: ['admin.configura'] },
   ],
+  // Le frasi sono quelle che riconosce lex/http_note_avvocato.py.
+  '/agenda/note': [
+    { testo: 'Mostrami le mie note', permessi: agenda },
+    { testo: 'Aggiungi alle mie note “{testo}”', permessi: scriveAgenda },
+    { testo: 'Elimina la mia nota id {id nota}', permessi: scriveAgenda },
+  ],
   '/agenda': [
     { testo: 'Stampa l’agenda settimanale del {AAAA-MM-GG}', permessi: agenda },
     { testo: 'Esporta l’agenda in ICS dal {AAAA-MM-GG} al {AAAA-MM-GG}', permessi: agenda },

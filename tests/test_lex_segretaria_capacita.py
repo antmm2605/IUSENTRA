@@ -759,3 +759,17 @@ def test_elimina_documento_inesistente_o_definitivo_non_propone_nulla(chiamata):
     assert "non trovo un documento «sentenza appello»" in chiamata.dico("Cancella il documento sentenza appello", "F1")["text"]
     assert "non elimino documenti in modo definitivo" in chiamata.dico("Elimina definitivamente il documento ricorso", "F1")["text"]
     assert chiamata.lex.comandi == [] and chiamata.lex.scritture == []
+
+
+def test_il_destinatario_si_legge_anche_con_molti_spazi_senza_rallentare():
+    """CodeQL 21/12/2026: frasi con migliaia di spazi non devono far rallentare la lettura del comando."""
+    import time
+
+    from web.services.lex_segretaria_atti import _destinatario
+
+    assert _destinatario("prepara una bozza pec al cliente Sara Spagnolo con oggetto “udienza”")[0] == "Sara Spagnolo"
+    assert _destinatario("bozza email per la cliente  Mario Rossi   nel fascicolo 12")[0] == "Mario Rossi"
+    assert _destinatario("bozza email al cliente") is None
+    inizio = time.monotonic()
+    assert _destinatario("al cliente x" + "\t" * 20000 + "y") is not None
+    assert time.monotonic() - inizio < 0.5

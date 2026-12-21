@@ -9,6 +9,11 @@ export type StudioNavGroup = typeof STUDIO_NAV_GROUPS[number]['key']
 
 export type StudioNavEntry = { label: string; href: string; group?: string; keywords?: string }
 
+// «Cosa posso fare in Le mie note»: la domanda perde l'articolo, quindi lo perde anche il nome della voce.
+function senzaArticolo(value: string): string {
+  return value.replace(/^(?:il|la|lo|i|gli|le|l) /, '')
+}
+
 function normalized(value: string): string {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('it').replace(/[^a-z0-9]+/g, ' ').trim()
 }
@@ -99,7 +104,8 @@ export function rispondiDalMenu(
   if (descrizione) {
     const chiave = descrizione[1]
     const voci = percorsi.filter(({ voce, percorso }) =>
-      normalized(voce.label) === chiave || percorso.some(parte => normalized(parte) === chiave),
+      [normalized(voce.label), senzaArticolo(normalized(voce.label))].includes(chiave)
+        || percorso.some(parte => normalized(parte) === chiave),
     )
     if (!voci.length) return null
     return ['Nel menu IUSENTRA:', ...voci.flatMap(voce => {
@@ -120,7 +126,8 @@ export function rispondiDalMenu(
   if (!ricerca) return null
   const chiave = ricerca[2].replace(/\s+(?:nel menu|in iusentra)$/, '')
   const esatti = percorsi.filter(({ voce, percorso }) =>
-    normalized(voce.label) === chiave || percorso.some(parte => normalized(parte) === chiave),
+    [normalized(voce.label), senzaArticolo(normalized(voce.label))].includes(chiave)
+      || percorso.some(parte => normalized(parte) === chiave),
   )
   const esiti = esatti.length || ricerca[1] === 'apri'
     ? esatti

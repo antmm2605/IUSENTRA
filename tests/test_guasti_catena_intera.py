@@ -36,7 +36,7 @@ DOCUMENTI_GUASTI = {
     # La chiave dei documenti mancante è un guasto di sistema che ferma il giro (revisione del 20/12/2026):
     # tests/test_guasti_sistema_e_riavvii.py::test_indice_chiave_mancante_ferma_il_giro_senza_ricevute_negative.
     "troncato.pdf": (fabbrica.pdf_troncato(), {"pdf_inspector_failed", "pdf_extraction_failed"}),
-    "protetto.pdf": (fabbrica.pdf_con_password(), {"pdf_inspector_failed", "pdf_extraction_failed", "pdf_password_protected"}),
+    "protetto.pdf": (fabbrica.pdf_protetto(), {"pdf_inspector_failed", "pdf_extraction_failed", "pdf_password_protected"}),
     "scansione.png": (fabbrica.immagine_valida(), {"image_ocr_failed"}),
     "busta-rotta.pdf.p7m": (fabbrica.p7m_malformato(), {"pdf_payload_unavailable", "invalid_cms"}),
     "estrattore.txt": (b"Documento che fa cadere l'estrattore con un errore imprevisto.", {"source_processing_failed"}),

@@ -16,8 +16,27 @@ from __future__ import annotations
 import re
 
 _SALVA = re.compile(r"^salva (?:la )?bozza .*(?:nel|in questo) fascicolo", re.IGNORECASE)
-_DESTINATARIO = re.compile(r"\b(?:al|per il|per la) cliente\s+(.+?)(?=\s+(?:nel|del|per il) fascicolo\b|\s+(?:con\s+)?oggetto\b|\s+(?:con\s+)?testo\b|$)",
-                           re.IGNORECASE)
+# Il nome del destinatario si cerca in due passi lineari (inizio, poi la prima parola che lo chiude): un'unica
+# espressione con «.+?» seguito da «\s+» rallentava in modo quadratico su frasi con molti spazi (CodeQL, 21/12/2026).
+_INIZIO_DESTINATARIO = re.compile(r"\b(?:al|per il|per la) cliente\s", re.IGNORECASE)
+_FINE_DESTINATARIO = re.compile(r"\s(?:(?:nel|del|per il) fascicolo\b|(?:con\s+)?oggetto\b|(?:con\s+)?testo\b)", re.IGNORECASE)
+
+
+def _destinatario(comando: str) -> tuple[str, int, int] | None:
+    """«al cliente Sara Spagnolo con oggetto …» → («Sara Spagnolo», inizio, fine) nel comando; None se manca."""
+    inizio = _INIZIO_DESTINATARIO.search(comando)
+    if not inizio:
+        return None
+    da = inizio.end()
+    while da < len(comando) and comando[da].isspace() and comando[da] != "\n":
+        da += 1
+    riga = comando.find("\n", da)
+    limite = len(comando) if riga < 0 else riga
+    fine = _FINE_DESTINATARIO.search(comando, da, limite)
+    a = fine.start() if fine else limite
+    while a > da and comando[a - 1].isspace():
+        a -= 1
+    return (comando[da:a], da, a) if a > da else None
 
 
 def _voci(blocchi: list):
@@ -116,10 +135,10 @@ def cliente_esatto(comando: str) -> str:
     from web.services import lex_colloquio_fonti as db
     from web.services.lex_colloquio_studio import matches, norm
 
-    m = _DESTINATARIO.search(comando)
+    m = _destinatario(comando)
     if not m or not db.allowed("clienti.leggi"):
         return comando
-    parole = [w for w in norm(m[1]).split() if len(w) > 2 and w not in {"cliente", "signor", "signora", "dottor", "avvocato"}]
+    parole = [w for w in norm(m[0]).split() if len(w) > 2 and w not in {"cliente", "signor", "signora", "dottor", "avvocato"}]
     if not parole:
         return comando
     try:
@@ -128,7 +147,7 @@ def cliente_esatto(comando: str) -> str:
         return comando
     if len(candidati) != 1:
         return comando
-    return comando[:m.start(1)] + str(candidati[0].nome_completo).strip() + comando[m.end(1):]
+    return comando[:m[1]] + str(candidati[0].nome_completo).strip() + comando[m[2]:]
 
 
 _ALLEGATO = re.compile(r"\b(?:con|allegando|allegandogli|allega(?:ndo)?)\s+(?:in allegato\s+)?(?:la|il|l['’]|lo|copia (?:della|del|dell['’]))\s*"
@@ -192,7 +211,8 @@ def turno_messaggio(comando: str, stato: dict, aperto: str, richiesta: str = "")
         return (scritto, lex_parlato(grezzo, domanda=comando), "Lex AI", ""), False
     canale = re.search(r"bozza (pec|email|sms|whatsapp)", comando, re.IGNORECASE)
     canale = {"pec": "la PEC", "email": "l’email", "sms": "l’SMS", "whatsapp": "il messaggio WhatsApp"}[canale[1].lower()] if canale else "il messaggio"
-    destinatario = _DESTINATARIO.search(comando)
+    trovato = _destinatario(comando)
+    destinatario = ["", trovato[0]] if trovato else None
     oggetto = re.search(r"oggetto “([^”]+)”", comando)
     testo = re.search(r"testo “([^”]+)”", comando)
     if not destinatario:

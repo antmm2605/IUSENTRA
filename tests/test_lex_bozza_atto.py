@@ -499,9 +499,12 @@ def test_f23_cosa_ho_capito_nomina_il_creditore():
 
 def test_controparte_pubblica_completata_dall_indice_pa():
     """Il Ministero senza sede in anagrafica: sede, CF e PEC dall'IndicePA; difesa ex lege dell'Avvocatura."""
+    from urllib.parse import urlsplit
+
     from pct.indice_pa import fonte, trova_ente
 
-    assert fonte()["url"].startswith("https://indicepa.gov.it")
+    indirizzo = urlsplit(fonte()["url"])
+    assert (indirizzo.scheme, indirizzo.hostname) == ("https", "indicepa.gov.it")
     ministero = trova_ente("Ministero dell'Istruzione e del Merito")
     assert ministero and ministero["cf"] == "80185250588"
     assert trova_ente("MIM") == ministero

@@ -162,7 +162,7 @@ GUASTI = [
     ("cifrato_danneggiato", _cifrato_danneggiato, {"encrypted_document_damaged"}),
     ("impronta_diversa", _alterato, {"stored_file_altered"}),
     ("pdf_troncato", _file("troncato.pdf", fabbrica.pdf_troncato), {"pdf_inspector_failed", "pdf_extraction_failed"}),
-    ("pdf_con_password", _file("protetto.pdf", fabbrica.pdf_con_password),
+    ("pdf_protetto", _file("protetto.pdf", fabbrica.pdf_protetto),
      {"pdf_inspector_failed", "pdf_extraction_failed", "pdf_password_protected"}),
     ("p7m_malformato", _file("atto.pdf.p7m", fabbrica.p7m_malformato), {"pdf_payload_unavailable", "invalid_cms"}),
     ("ocr_eccezione", _ocr(RuntimeError("Tesseract si e' interrotto")), None),

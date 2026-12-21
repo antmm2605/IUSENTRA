@@ -25,18 +25,90 @@ from web.services import riparazione_documenti_runtime as giro
 TESTO_ATTESO = "TRIBUNALE DI TORINO"
 
 
-def _pdf_con_password(*, apertura: str) -> bytes:
-    import fitz
+# PDF_SANO cifrato AES-256, generato una volta con PyMuPDF e salvato così com'è: la cifratura costruita nel
+# test faceva scambiare a CodeQL i byte del documento per una password (21/12/2026).
+_PDF_SOLO_MODIFICA_B64 = (
+    "JVBERi0xLjMKJcK1wrYKJSBXcml0dGVuIGJ5IE11UERGIDEuMjguMgoKMSAwIG9iago8PC9GMSAyIDAgUj4+CmVuZG9iagoKMiAw"
+    "IG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2EvRW5jb2RpbmcvV2luQW5zaUVuY29kaW5n"
+    "L05hbWUvRjE+PgplbmRvYmoKCjMgMCBvYmoKPDwvVHlwZS9QYWdlL0NvbnRlbnRzIDcgMCBSL01lZGlhQm94WzAgMCA1OTUuMjc1"
+    "NiA4NDEuODg5OF0vUGFyZW50IDYgMCBSL1Jlc291cmNlczw8L0ZvbnQgMSAwIFIvUHJvY1NldFsvUERGL1RleHQvSW1hZ2VCL0lt"
+    "YWdlQy9JbWFnZUldPj4vUm90YXRlIDAvVHJhbnM8PD4+Pj4KZW5kb2JqCgo0IDAgb2JqCjw8L1R5cGUvQ2F0YWxvZy9QYWdlTW9k"
+    "ZS9Vc2VOb25lL1BhZ2VzIDYgMCBSPj4KZW5kb2JqCgo1IDAgb2JqCjw8L0F1dGhvcjxFM0EwRDYwNjVDRTk3M0JFOUU3M0MyMzc5"
+    "NDEzRDlGQ0ZFQkQ4REEzN0IxNjhERjM5NUVFNDdCQzQ2Q0M4NDk4Pi9DcmVhdGlvbkRhdGU8OUIwNkUxOEQzMjUyRDU5MDNENEJE"
+    "ODI1RjYzMTMzNTc1N0I4Qjg3NTQxOURGRjNDRUU1RkNGRDg2MUExNEZFMjc4NzNBODI0NEUxRDhGRjU3RDUwQjYwNTlDMjAzRjBE"
+    "Pi9DcmVhdG9yPDcxRjdFQkFFQzkxRkZCRTFFQ0MwMzNBODAwQTlBREIwNzNFMzlGMzQ0REY5Q0M4MUVDODY2NEYyRThCNkM3MTE+"
+    "L0tleXdvcmRzPD4vTW9kRGF0ZTw3MUEwRTdBODk5QzM4Mjc4MEExMDk2OTI3QjAwQjA2MDlEQjNGNUQwMjE5NUNGODcxMTg3RDQ3"
+    "RDMzODI0MjVBMTQ0NDc3Qzk2RkFFMDRENjExNTczQTgzRjVFMzM2REM+L1Byb2R1Y2VyPDRDNEQ2OUREQjdENUE0NDA5NTk3NjNE"
+    "MkNBREE0NkUxRkE5NDkyRTE3N0U4NTY1NDQyNzNGQUY0Qzc4MUNEOENFQ0I1MjQ0NjA1NEJBMUEzNjBBQzgyMTAzNUQ3NEM4MjQ5"
+    "RURFNTdENUU2QjdGNDI5MzQxQzREQjE4MUVDMjlCPi9TdWJqZWN0PDRGNkNBMkNEREEwODNBM0YyQ0QxOUQ3QUY3RkIxQ0M5MkIy"
+    "NUQ4OEYxQzI3NjM4MUJDN0E2QzlBRDQwNjA4QkY+L1RpdGxlPDY5ODk2NTE4NTkzMEMwOUYwRDVCRTZCOUE2NDg3OUQzMTg1REJF"
+    "NDhEOEFFOTQ3QkIwNTZGOUUwRTgxOEIzODY+L1RyYXBwZWQvRmFsc2U+PgplbmRvYmoKCjYgMCBvYmoKPDwvVHlwZS9QYWdlcy9D"
+    "b3VudCAxL0tpZHNbMyAwIFJdPj4KZW5kb2JqCgo3IDAgb2JqCjw8L0ZpbHRlclsvQVNDSUk4NURlY29kZS9GbGF0ZURlY29kZV0v"
+    "TGVuZ3RoIDMyMD4+CnN0cmVhbQopTyV/KkNRqBfxgeAexkvWBttbzWpJCiTKdPG9x4gU6w3tiyhKDL5XoKrx8R/Rf9PwNa8knbhZ"
+    "z8Tq8WQbxbFvuIDKbs9wL30eIEahIeFs4RuDNPjDj/xnrqvoANNKeV3jTG8+XXDN3/KYN7b7nlsh5d2UfOelR9arxuT17O9pH3Ho"
+    "2XdLSI0h9L7nXW2pKyXmCPbc0k72FNA6zyEVB5ymhfPJ6bb3NOPPlmPHSXsc1MNn+p3bCOoWvXrBYZsb/uZzqfwd0O5EV0Pf5U+X"
+    "XNbVZ26MWNquVeiYTtdERFdoTEu29C8myRh83NXXSWgOGtYicDBGXBKOD9NsRoRPq0XclpZwWbv/e+WPtMl7eqsar4cE/Tcc2Qgj"
+    "ZXQoJ8URSo9WzVfkgN7dZ6bhl5s3b4dZlYtNnbcDdo+yGt3tOLaHEgplbmRzdHJlYW0KZW5kb2JqCgp4cmVmCjAgOAowMDAwMDAw"
+    "MDAwIDY1NTM1IGYgCjAwMDAwMDAwNDIgMDAwMDAgbiAKMDAwMDAwMDA3MiAwMDAwMCBuIAowMDAwMDAwMTY5IDAwMDAwIG4gCjAw"
+    "MDAwMDAzNDQgMDAwMDAgbiAKMDAwMDAwMDQwNyAwMDAwMCBuIAowMDAwMDAxMTAyIDAwMDAwIG4gCjAwMDAwMDExNTQgMDAwMDAg"
+    "biAKCnRyYWlsZXIKPDwvU2l6ZSA4L0luZm8gNSAwIFIvUm9vdCA0IDAgUi9JRFs8OENCQjQwRkFBMEY1MzdDOTY2OEMxNjM3RTEx"
+    "MjgxRDg+PDc0ODVCNTI5QkY3RjNDNEYxMTg4QzI2NDRBRjg4Qzk2Pl0vRW5jcnlwdDw8L0ZpbHRlci9TdGFuZGFyZC9SIDYvViA1"
+    "L0xlbmd0aCAyNTYvUCAtNC9FbmNyeXB0TWV0YWRhdGEgdHJ1ZS9TdG1GL1N0ZENGL1N0ckYvU3RkQ0YvQ0Y8PC9TdGRDRjw8L0F1"
+    "dGhFdmVudC9Eb2NPcGVuL0NGTS9BRVNWMy9MZW5ndGggMzI+Pj4+L088RjJGMEY0OTkyNTU5NjUwMkQ3OUFFRjEwQkUwODJEN0U2"
+    "MjlGRTBGOEJBNkZFQkEyQzY4NjVFMjg2N0Y3OERBQUQwNzNGNjgyRDlCQTdBRjg3MTkwRERDMjUxMURDRjJFPi9VPDVEQkJGOTk4"
+    "RUY3RkFFMjc4RjE1OUZDMkJDODI0NDhGRDhGMDE2NDQ2NDY4NERFMUNGRUU4REQ4OEQwQ0E4QTEwMTg4Qjk1MUFGNjcxODYyM0Ex"
+    "MUI4MTMzNjRDN0M3Qj4vT0U8RTA2RDdFNjExQTBFQTRCM0ZFQ0FDNEY5MzgyNEIyNkYzQTFBN0E3NDUzM0JFMEU4QkMxMDlFMkZD"
+    "RDQ0RDgyQz4vVUU8NjY1RkMyODg0N0I3QkY0QzMyMDBCMTQ3RjlBNjZBMTNGOTc0QTNDQTU4MkIxN0JENTk1RkYwMDlGOTNBNjI0"
+    "ND4vUGVybXM8MUNBODEzNTlCNDIzMzU3MkRDQ0Q2NEE3NTcyNEFEQ0M+Pj4+PgpzdGFydHhyZWYKMTU1OQolJUVPRgo="
+)
 
-    with fitz.open(stream=fabbrica.PDF_SANO, filetype="pdf") as documento:
-        return documento.tobytes(encryption=fitz.PDF_ENCRYPT_AES_256, owner_pw="proprietario", user_pw=apertura)
+_PDF_CON_APERTURA_B64 = (
+    "JVBERi0xLjMKJcK1wrYKJSBXcml0dGVuIGJ5IE11UERGIDEuMjguMgoKMSAwIG9iago8PC9GMSAyIDAgUj4+CmVuZG9iagoKMiAw"
+    "IG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2EvRW5jb2RpbmcvV2luQW5zaUVuY29kaW5n"
+    "L05hbWUvRjE+PgplbmRvYmoKCjMgMCBvYmoKPDwvVHlwZS9QYWdlL0NvbnRlbnRzIDcgMCBSL01lZGlhQm94WzAgMCA1OTUuMjc1"
+    "NiA4NDEuODg5OF0vUGFyZW50IDYgMCBSL1Jlc291cmNlczw8L0ZvbnQgMSAwIFIvUHJvY1NldFsvUERGL1RleHQvSW1hZ2VCL0lt"
+    "YWdlQy9JbWFnZUldPj4vUm90YXRlIDAvVHJhbnM8PD4+Pj4KZW5kb2JqCgo0IDAgb2JqCjw8L1R5cGUvQ2F0YWxvZy9QYWdlTW9k"
+    "ZS9Vc2VOb25lL1BhZ2VzIDYgMCBSPj4KZW5kb2JqCgo1IDAgb2JqCjw8L0F1dGhvcjw3NTI3MTM1OTEyNzcyMTM1OUU2RUI1NzY3"
+    "RTMzRDFDQkJBRkJGRENDRTA3QTM3MDVFMTRDNDNDNTA5MTc4OTY3Pi9DcmVhdGlvbkRhdGU8RkJFMDUwNzAwRTgyQkUwNENFM0RE"
+    "Mzc4NzM4RDhFMjQ3RjEwRUFGMjRGNzk1MzRDNEIyMTAxRTI1RUUyMzhGQ0ZDMUYyMDUzNkVBOUE0NTUwOEI2NEE3MTM2RTVGN0JG"
+    "Pi9DcmVhdG9yPDA2QTdFQkY0QTdGRTQwQkY3QUUxM0FCODJGNDE2RUZEOThGNTA1NTE2OTUzODMwN0UyRTQ0MkYxNUNDNEM1NjQ+"
+    "L0tleXdvcmRzPD4vTW9kRGF0ZTwyRDkxOUU0RDVCQzY4QkQ3OEI3RTcyMkQ4MzNEMjQ1N0M3NkY4MTRCMzI4MTNDMkZFOEE5NDQy"
+    "MzhGMEVCREU5OUY0QzFGMEUxMEZGNjI4QTE3NDBGRUE2RTU4N0NCMTQ+L1Byb2R1Y2VyPEE4RDJDNTA0NDlEODIxREM4NTU4QTZG"
+    "MERCOEMwMjUzRjREOTA1QUEzOThBMjc0NjY5NzJDODlGMTA3MTZFM0M3OUY4Mzc5RTJCRkQ2QkRCNEU3QjY1N0QwQjNEOUVGMDQx"
+    "MTM0QjU0ODI2NEU1M0U3QzdDOTRCQTkxMDBCQkQzPi9TdWJqZWN0PDRDQkU1QUMyMkY0RjIzN0U5MUQ0QTEzQjQ2NUJGQTMwNkM4"
+    "NkRENDI0OTVENEE2MkYwMzNFNEU5Rjg3QzkwODY+L1RpdGxlPDkwQ0JGNjRGNkI2OTU2OEY3Mzc3Q0Q2NDczRjc5RjUxNjIyNTVD"
+    "QUIzNjFFNDNGNDA4OTQxMTc3NDQ1MzY5NEQ+L1RyYXBwZWQvRmFsc2U+PgplbmRvYmoKCjYgMCBvYmoKPDwvVHlwZS9QYWdlcy9D"
+    "b3VudCAxL0tpZHNbMyAwIFJdPj4KZW5kb2JqCgo3IDAgb2JqCjw8L0ZpbHRlclsvQVNDSUk4NURlY29kZS9GbGF0ZURlY29kZV0v"
+    "TGVuZ3RoIDMyMD4+CnN0cmVhbQqLjdWT/YIa/pTlNuaxzCQ0DhYKi1BAXRsaxnl+TM/oObJxV3S136nVUKVsV24d8wG44f11k+Yu"
+    "rrdo+GAKiAbrsmxWyw329HOCKAWoG9CDKLkOJ+rfE15hn/XqM5wu2lVSrzfKiQQ5VoLSL/Fqf7UpVPD+xIylgmOU2kx14wSXewDy"
+    "nKraBM79GlCCIgmqh9Y59DyuYQ1n1gBiZ8tACHDpB3zuhcqdgyPo/18rEq3ReJYXZ16448fWoUuwAR65+ercTmqkwLc9GuOFV5RI"
+    "WXEKcPItVnz1SBxgi51LMhKOVMAG9IyZDjT5zFLFaBNr6jAmqpu7TOsvEWzvd7YqVf4xnuleDFmv3dDTc24/H8m9Qx2QPskx2tq/"
+    "pjycQ27Cv0J3dxLA50g4LKfdDSb+soMxr7B8XAsUH1Cld6M4u2tBGwplbmRzdHJlYW0KZW5kb2JqCgp4cmVmCjAgOAowMDAwMDAw"
+    "MDAwIDY1NTM1IGYgCjAwMDAwMDAwNDIgMDAwMDAgbiAKMDAwMDAwMDA3MiAwMDAwMCBuIAowMDAwMDAwMTY5IDAwMDAwIG4gCjAw"
+    "MDAwMDAzNDQgMDAwMDAgbiAKMDAwMDAwMDQwNyAwMDAwMCBuIAowMDAwMDAxMTAyIDAwMDAwIG4gCjAwMDAwMDExNTQgMDAwMDAg"
+    "biAKCnRyYWlsZXIKPDwvU2l6ZSA4L0luZm8gNSAwIFIvUm9vdCA0IDAgUi9JRFs8OENCQjQwRkFBMEY1MzdDOTY2OEMxNjM3RTEx"
+    "MjgxRDg+PEJDOERGM0UzRTM1NUE2QzNDNzcwNTA2MTQ2OTgxQUNBPl0vRW5jcnlwdDw8L0ZpbHRlci9TdGFuZGFyZC9SIDYvViA1"
+    "L0xlbmd0aCAyNTYvUCAtNC9FbmNyeXB0TWV0YWRhdGEgdHJ1ZS9TdG1GL1N0ZENGL1N0ckYvU3RkQ0YvQ0Y8PC9TdGRDRjw8L0F1"
+    "dGhFdmVudC9Eb2NPcGVuL0NGTS9BRVNWMy9MZW5ndGggMzI+Pj4+L088MEJDNDk4QjEwMTEwMDVDNUZCMzM1MEYwODk2ODM1NUNE"
+    "ODk5REQ5MkY5NzQwRkZCQzI2MjY5MDUzQjg5MTdENUQyN0UxNTM4ODA4OTE5NjdENDIwMjgwMkE2NkZGM0Q5Pi9VPDA3MUY5OTY4"
+    "MTlFMjlCNDQ5MUIyQzEzQUEyRjEwQjI4NzUwRDI4QzY3RDY3NTZFNUUxNjY5RDNEQ0JDRDhBNTI5RUU5RDI5RUMzMkZFOTcxMTVF"
+    "MDJGM0EzRTVCNDNFOD4vT0U8MzJGNzNFMjQxNTkwODU0NkU5QzYzRjYwQkRFRTk4QUYyMjIwQkU0QTA4ODNFRUY1REZERTAzMDNC"
+    "MDVDMzZCOT4vVUU8OTVGNDk4MzAyODg0RDVFQkI0RTEyQUExQjUyMTY0NDRBOUVCQjZFQkUzNjgxQkY3QjBGQTY4RkYxMjQ2Q0Yz"
+    "Nz4vUGVybXM8RENFODY0RDdGMjI4MTZGQUE2MUFFNTVCNTA2NDc4Njc+Pj4+PgpzdGFydHhyZWYKMTU1OQolJUVPRgo="
+)
+
+
+def _pdf_cifrato(*, con_apertura: bool) -> bytes:
+    import base64
+
+    return base64.b64decode(_PDF_CON_APERTURA_B64 if con_apertura else _PDF_SOLO_MODIFICA_B64)
 
 
 PDF_DIFETTOSI = {
     "tabella_degli_oggetti_rovinata": lambda: fabbrica.PDF_SANO.replace(b"startxref", b"startxxxx"),
     "coda_troncata": lambda: fabbrica.PDF_SANO[:-40],
     "byte_estranei_prima_dell_intestazione": lambda: b"intestazione di posta\r\n\r\n" + fabbrica.PDF_SANO,
-    "solo_password_di_modifica": lambda: _pdf_con_password(apertura=""),
+    "solo_password_di_modifica": lambda: _pdf_cifrato(con_apertura=False),
 }
 
 
@@ -54,7 +126,7 @@ def test_il_pdf_difettoso_si_legge_da_una_copia_riparata_e_l_originale_non_cambi
 
 
 def test_il_pdf_con_password_di_apertura_dichiara_il_motivo_certo():
-    esito = extract_text_from_document(_pdf_con_password(apertura="segreta"), "atto.pdf", "pdf")
+    esito = extract_text_from_document(_pdf_cifrato(con_apertura=True), "atto.pdf", "pdf")
     assert not esito.ok and esito.error_code == "pdf_password_protected"
 
 
@@ -215,7 +287,7 @@ def test_il_file_assente_indica_la_fonte_da_cui_recuperarlo(indexed, tmp_path):
 def test_la_password_di_apertura_non_si_riprova(indexed, tmp_path):
     r, _, _, service = indexed
     (sano1, fonte1), (sano2, fonte2) = _sani(tmp_path)
-    guasto, fonte_guasta = fonte(tmp_path, "guasto", "atto.pdf", _pdf_con_password(apertura="segreta"))
+    guasto, fonte_guasta = fonte(tmp_path, "guasto", "atto.pdf", _pdf_cifrato(con_apertura=True))
     r.registra_inventario(TENANT, CASE, [sano1, guasto, sano2])
     run(service, [fonte1, fonte_guasta, fonte2])
     assert _letture(r)["guasto"].esito["error_code"] == "pdf_password_protected"
@@ -411,7 +483,7 @@ def test_inventario_allineato_al_file_rovinato_si_riallinea_al_sigillo_e_il_docu
 def test_la_ricevuta_definitiva_non_si_riscrive_a_ogni_giro(indexed, tmp_path, monkeypatch):
     r, _, _, service = indexed
     (sano1, fonte1), (sano2, fonte2) = _sani(tmp_path)
-    guasto, fonte_guasta = fonte(tmp_path, "guasto", "atto.pdf", _pdf_con_password(apertura="segreta"))
+    guasto, fonte_guasta = fonte(tmp_path, "guasto", "atto.pdf", _pdf_cifrato(con_apertura=True))
     r.registra_inventario(TENANT, CASE, [sano1, guasto, sano2])
     run(service, [fonte1, fonte_guasta, fonte2])
     percorsi, documenti = _studio(tmp_path), {"guasto": (fonte_guasta.content_path or tmp_path, {})}

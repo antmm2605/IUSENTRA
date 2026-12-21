@@ -4,6 +4,10 @@ import pytest
 from pct.clienti import Cliente, TipoCliente
 from pct.fascicoli import Fascicolo, StatoFascicolo, TipoFascicolo
 from web.services.react_clienti_bridge import build_react_cliente_cartella_payload
+# Caricato prima di ogni sostituzione: se lo importasse per la prima volta un test, il modulo terrebbe per sempre i
+# registri finti (``from web.helpers import get_fascicoli``) e i test successivi leggerebbero quelli.
+import web.blueprints.api_v1_react  # noqa: E402,F401
+import web.services.document_intelligence_runtime  # noqa: E402,F401
 
 
 def test_cartella_distingue_preparazione_archivio_e_archiviazione_confermata(monkeypatch):

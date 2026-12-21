@@ -301,6 +301,11 @@ _RUOLI_PROCESSO: dict[str, tuple[str, str]] = {
     "previdenza": (r"assicurat|pensionat|invalid|lavorat", r"\binps\b|\binail\b|ente previdenziale"),
     "tributario": (r"contribuent", r"agenzia delle entrate|ufficio|ente impositore|comune"),
 }
+# «Parte assistita Mario Rossi (ricorrente)» e «Controparte Comune di X (amministrazione resistente)» nell'intestazione.
+_RUOLO_INTESTAZIONE = re.compile(r"\bparte assistita:? [^()]{1,120}?\(([^()]{1,160})\)")
+_CONTROPARTE_INTESTAZIONE = re.compile(r"\bcontroparte:? [^()]{1,120}?\([^()]{0,160}\)")
+_AGISCE_DICHIARATO = r"ricorrent|attor[ei]\b|attric|appellant|istant"
+_SUBISCE_DICHIARATO = r"convenut|resistent|intimat|appellat|controricorrent|controinteressat"
 # L'amministrazione o l'ente assistito e detto resistente: «rappresento il Comune resistente», «difendo l'imputato».
 _RUOLO_ASSISTITO = re.compile(_ASSISTE + r" " + _ART + r"((?:[a-z]+ ?){1,5})")
 
@@ -317,7 +322,15 @@ def lato_nel_processo(testo: str, fam: str) -> str | None:
         return lato_della_parte(testo, fam)
     t = piano(testo)
     ruoli = _RUOLI_PROCESSO.get(fam, (r"$^", r"$^"))
-    dichiarati = {x for m in _RUOLO_ASSISTITO.finditer(t) if (x := _ruolo(m.group(1), *ruoli)) is not None}
+    # Intestazione strutturata della richiesta: il ruolo scritto fra parentesi accanto alla parte assistita decide; quello
+    # della controparte («Comune di Gravina (amministrazione resistente)») descrive l'altra parte e non va letto come nostro.
+    intestata = _RUOLO_INTESTAZIONE.search(t)
+    if intestata:
+        lato = _ruolo(intestata.group(1), ruoli[0] + "|" + _AGISCE_DICHIARATO, ruoli[1] + "|" + _SUBISCE_DICHIARATO)
+        if lato is not None:
+            return lato
+    t = _CONTROPARTE_INTESTAZIONE.sub(" ", t)
+    dichiarati ={x for m in _RUOLO_ASSISTITO.finditer(t) if (x := _ruolo(m.group(1), *ruoli)) is not None}
     if len(dichiarati) == 1:
         return next(iter(dichiarati))
     attivo = re.search(_AGISCE_NEL_PROCESSO, t) is not None or re.search(ruoli[0], t) is not None and fam == "famiglia"

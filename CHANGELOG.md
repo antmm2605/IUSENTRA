@@ -1,3 +1,19 @@
+## 2.502.0 — Lex riconosce la parte assistita dall'intestazione; Storybook 11 e prova della grafica Astryx
+
+Lavoro del 21-23/12/2026 sul PC dello studio.
+
+**Lex**
+- Il ruolo scritto fra parentesi accanto a «Parte assistita» (attore, convenuto, ricorrente, resistente…) decide da che parte sta lo studio; la parentesi della controparte non confonde più il lato (`lex/harness/lato.py`).
+
+**Test e controlli**
+- Copertura critica estesa ai moduli nuovi di Lex (bozze degli atti, ricerca ufficiale, voce giuridica, filtro delle ricerche esterne), dichiarata in `config/critical-coverage-scope-addition.json`.
+- Nessun test lascia più ai successivi i registri finti caricati da un modulo importato per la prima volta durante una sostituzione.
+- Audit delle dipendenze Python: esclusa la sola falla GHSA-rr9w-vmjp-9cg9 di Pillow 13.0.0 (ImageMath, nessuna versione corretta pubblicata), con un test che blocca qualunque uso di ImageMath nel software.
+
+**Grafica**
+- Storybook aggiornato alla 11.1.0.
+- Prova di Astryx (Meta, licenza MIT) solo in Storybook, «Prova Astryx → Elenco fascicoli», con dati inventati: riepilogo cliccabile, ricerca e filtri, tabella ordinabile, udienze vicine evidenziate, modulo «Nuovo fascicolo» con controlli dei campi, date gg/mm/aaaa e settimana dal lunedì. Le pagine dell'app non cambiano; lo script d'installazione di Astryx, che scriverebbe in `AGENTS.md`/`CLAUDE.md`, è bloccato.
+
 ## 2.501.0 — Documenti difettosi: isolati, riparati e mai più creati dal software; segretaria corretta
 
 Lavoro del 20/12/2026 sul PC dello studio, dopo il collaudo dal vivo della segretaria e la scoperta di documenti cifrati rovinati.

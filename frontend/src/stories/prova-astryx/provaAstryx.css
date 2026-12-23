@@ -1,0 +1,87 @@
+/* Prova di Astryx sull'elenco fascicoli (Storybook): solo impaginazione, i colori vengono dal tema Astryx. */
+.prova-astryx-pagina {
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 24px 40px;
+}
+
+.prova-astryx-intestazione {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.prova-astryx-titoli {
+  display: grid;
+  gap: 4px;
+  min-width: 260px;
+}
+
+.prova-astryx-azioni {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.prova-astryx-sintesi {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.prova-astryx-riquadro {
+  display: grid;
+  gap: 2px;
+  padding: 4px 2px;
+}
+
+.prova-astryx-filtri {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 12px;
+}
+
+.prova-astryx-cella-titolo {
+  display: grid;
+  gap: 2px;
+}
+
+.prova-astryx-udienza {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.prova-astryx-modulo {
+  display: grid;
+  gap: 14px;
+  padding: 24px;
+}
+
+.prova-astryx-modulo-due {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+}
+
+.prova-astryx-modulo-azioni {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+@media (width < 900px) {
+  .prova-astryx-sintesi {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .prova-astryx-filtri,
+  .prova-astryx-modulo-due {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

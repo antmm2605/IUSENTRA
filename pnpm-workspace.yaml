@@ -28,7 +28,16 @@ overrides:
   "minimatch@<11.0.1": 11.0.10
   "@babel/core": 7.29.7
 allowBuilds:
+  '@astryxdesign/core': false
   esbuild: true
   msw: true
 patchedDependencies:
   braces@3.0.3: patches/braces@3.0.3.patch
+minimumReleaseAgeExclude:
+  - '@storybook/addon-a11y@11.1.0'
+  - '@storybook/addon-docs@11.1.0'
+  - '@storybook/addon-vitest@11.1.0'
+  - '@storybook/builder-vite@11.1.0'
+  - '@storybook/react-vite@11.1.0'
+  - '@storybook/react@11.1.0'
+  - storybook@11.1.0

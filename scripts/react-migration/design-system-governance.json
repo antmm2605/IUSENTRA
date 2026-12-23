@@ -231,7 +231,8 @@
     "frontend/src/components/fascicoli/QuadroFascicolo.css",
     "frontend/src/features/passaggi/passaggi.css",
     "frontend/src/components/fascicoli/controlloCatena.css",
-    "frontend/src/components/legalIntelligence/PrassiETestiAmministrativi.css"
+    "frontend/src/components/legalIntelligence/PrassiETestiAmministrativi.css",
+    "frontend/src/stories/prova-astryx/provaAstryx.css"
   ],
   "allowedInlineStyles": [
     {

@@ -43,7 +43,11 @@ jobs:
 
       - name: Run pip-audit
         run: |
-          pip-audit -r requirements.txt --format json --output pip-audit.json
+          # GHSA-rr9w-vmjp-9cg9 (CVE-2026-137940, Pillow 13.0.0): divisione e modulo di ImageMath su immagini
+          # di tipo I. Nessuna versione corretta pubblicata al 23/12/2026; IUSENTRA e le sue librerie non usano
+          # ImageMath, e tests/test_pillow_imagemath_non_usato.py blocca chi lo introducesse. Togliere
+          # l'esclusione appena esce la versione corretta di Pillow.
+          pip-audit -r requirements.txt --format json --output pip-audit.json --ignore-vuln GHSA-rr9w-vmjp-9cg9
 
       - name: Upload pip-audit report
         if: always()

@@ -50,8 +50,11 @@ test('both workspace importers resolve patched and compatible Storybook package 
     if (visited.has(source)) continue;
     visited.add(source);
     const metadata = resolve(`${name}/package.json`);
-    const version = /^10\.(\d+)\.(\d+)$/.exec(metadata.version);
-    assert.ok(version && (+version[1] > 6 || (+version[1] === 6 && +version[2] >= 2)),
+    // Linea 10 dalla 10.6.2 con la correzione; linea 11 dalla 11.1.0 (23/12/2026), verificata dal probe delle origini sopra.
+    const version = /^(10|11)\.(\d+)\.(\d+)$/.exec(metadata.version);
+    const minore = version ? [+version[2], +version[3]] : null;
+    const corretta = version?.[1] === '11' ? minore[0] >= 1 : minore && (minore[0] > 6 || (minore[0] === 6 && minore[1] >= 2));
+    assert.ok(corretta,
       `${name}@${metadata.version}: verify the advisory before changing the supported release line`);
     const nested = createRequire(source);
     for (const dependency of Object.keys({ ...metadata.dependencies, ...metadata.peerDependencies })) {

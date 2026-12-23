@@ -128,6 +128,9 @@ def test_security_supply_chain_blocks_critical_dependency_regressions() -> None:
 
     assert "push:" in workflow
     assert "pip-audit -r requirements.txt --format json --output pip-audit.json" in workflow
+    # Una sola esclusione ammessa, la falla di ImageMath di Pillow non raggiungibile (test_pillow_imagemath_non_usato.py).
+    assert workflow.count("--ignore-vuln") == 1
+    assert "--ignore-vuln GHSA-rr9w-vmjp-9cg9" in workflow
     assert "pnpm/action-setup@v4" in workflow
     assert "pnpm --filter @iusentra/studio audit --audit-level=critical --prod --json" in workflow
     assert "pip-audit-report" in workflow

@@ -102,6 +102,22 @@
 		reverse_proxy static-assets:8090
 	}
 
+	# Consultazione delle sole fonti normative pubbliche, separata dai dati degli studi.
+	handle /api/windows/normativa/v1 {
+		request_body {
+			max_size 2KB
+		}
+		reverse_proxy normativa-windows:8097 {
+			header_up -Authorization
+			header_up -Cookie
+			header_up X-Real-IP {remote_host}
+			transport http {
+				dial_timeout 2s
+				response_header_timeout 6s
+			}
+		}
+	}
+
 	# SSE — timeout lungo, nessun buffering
 	@sse path /api/eventi
 	reverse_proxy @sse app:8080 {

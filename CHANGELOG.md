@@ -1,3 +1,7 @@
+## 2.502.3 — Il Caddyfile del repository comprende la rotta della normativa per Windows già attiva sul server
+
+- Il 21/12/2026 sul server è stato installato il servizio separato `normativa-windows` (repertorio delle sole fonti normative pubbliche) con la sua rotta `/api/windows/normativa/v1` scritta a mano nel Caddyfile. Il deploy si fermava, giustamente, per non cancellarla: ora la rotta è nel repository, identica byte per byte (impronta 94900239c).
+
 ## 2.502.2 — La voce di Lex e le bozze non rallentano più sui testi con lunghe serie di spazi
 
 - Causa della «Coverage moduli critici» rossa su GitHub (parte 7 e poi 5): `voce_documenti` era quadratica per il codice tra parentesi quadre preceduto da spazi (`\s*\[` ripartiva da ogni spazio): 30.000 spazi 0,82 s sul PC, oltre il limite di 1 s su GitHub. Ora parte solo dal primo spazio della serie: 0,008 s, stesso risultato.

@@ -386,6 +386,15 @@ prepare_template_catalog_before_start() {
     --backup-dir /data/backup/template-catalog-20261017
 }
 
+prepare_backup_dir_before_start() {
+  # 23/12/2026: le migrazioni del deploy girano con l'utente dell'applicazione e creano qui la copia di sicurezza;
+  # una /data/backup di root le faceva fallire con l'app già ferma. Come root si assegna soltanto la cartella:
+  # nessun file interno cambia proprietario e un collegamento simbolico al suo posto ferma il deploy.
+  docker compose --env-file "$ENV_FILE" -f "$COMPOSE_FILE" "${PROFILE_ARGS[@]}" \
+    run --no-deps --rm --user 0:0 --entrypoint sh app -c \
+    'd=/data/backup; if [ -L "$d" ]; then echo "ERRORE: $d è un collegamento simbolico" >&2; exit 1; fi; mkdir -p "$d"; chown -h iusentra:iusentra "$d"'
+}
+
 prepare_scadenziario_before_start() {
   local domain="${1:-scadenziario}" module backup_dir
   local check_args=()
@@ -549,6 +558,7 @@ if [ "${IUSENTRA_DEPLOY_DRIVER:-compose}" = "portainer" ]; then
     export IUSENTRA_APP_IMAGE="iusentra-app:${RELEASE_SHA}"
     adopt_termini_before_start
   fi
+  prepare_backup_dir_before_start
   prepare_scadenziario_before_start agenda
   prepare_scadenziario_before_start
   prepare_client_case_index_before_start
@@ -571,6 +581,7 @@ else
     --report "$IUSENTRA_HOME/build-cache-after-image-${RELEASE_SHA}-$$.json"
   prepare_release_registry
   adopt_termini_before_start
+  prepare_backup_dir_before_start
   prepare_scadenziario_before_start agenda
   prepare_scadenziario_before_start
   prepare_client_case_index_before_start

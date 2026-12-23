@@ -1,3 +1,8 @@
+## 2.502.7 — Le migrazioni del deploy possono creare la copia di sicurezza
+
+- Il deploy della 2.502.6 (23/12/2026) ha fermato l'app per la migrazione una tantum degli incassi dello studio di prova `qa-portale-753`. La migrazione non è riuscita a creare la copia di sicurezza, perché `/data/backup` era di root e le migrazioni girano con l'utente dell'applicazione. Il sito è rimasto spento circa 5 minuti, poi è stato riavviato alla versione precedente. Ora, prima delle preparazioni, il deploy assegna all'applicazione la sola cartella `/data/backup`: nessun file interno cambia proprietario e un collegamento simbolico ferma il deploy. Sul server la cartella è già stata corretta.
+- Aggiornati tre controlli del deploy rimasti indietro rispetto allo script: il registro di preflight per la migrazione dei termini e la riga di avvio della costruzione nel percorso compose.
+
 ## 2.502.6 — Il deploy riconosce il repertorio della normativa per Windows
 
 - La pulizia della cache di costruzione si fermava, prima e dopo la costruzione dell'immagine, perché il servizio `iusentra-normativa-repertorio-1` (installato il 21/12/2026, sole fonti normative pubbliche) non era fra i servizi conosciuti: per prudenza la pulizia non procede se sul server gira qualcosa che non riconosce. Ora è riconosciuto solo con la sua forma esatta (progetto, servizio, nome, immagine IUSENTRA, file compose in `/opt/iusentra/normativa-windows`, nessun accesso a `/data`); con qualunque altra forma resta un servizio non verificato e la pulizia continua a fermarsi.

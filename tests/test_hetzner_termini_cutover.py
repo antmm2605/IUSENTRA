@@ -12,7 +12,9 @@ BASH = "C:/Program Files/Git/bin/bash.exe" if os.name == "nt" else "bash"
 
 def _run(tmp_path, *, enabled="1", running="false", failure=""):
     source = SCRIPT.read_text(encoding="utf-8")
-    function = source[source.index("adopt_termini_before_start() {"):source.index("\nCORE_BOOT_SERVICES=")]
+    # La migrazione passa da preparation_python (registro di preflight esplicito): la funzione viaggia con il test.
+    function = (source[source.index("preparation_python() {"):source.index("\nprepare_release_registry()")]
+                + source[source.index("adopt_termini_before_start() {"):source.index("\nprepare_client_case_index_before_start()")])
     trace = tmp_path / "trace.txt"
     stub = r'''
 docker() {
@@ -30,6 +32,7 @@ docker() {
 ENV_FILE=/controlled/environment
 COMPOSE_FILE=deploy/hetzner/docker-compose.hetzner.yml
 PROFILE_ARGS=()
+PREPARATION_REGISTRY=/data/.tenants-preflight-controlled.json
 '''
     result = subprocess.run([BASH, "-euo", "pipefail", "-c", stub + function +
                              '\nadopt_termini_before_start\nprintf "release-start\\n" >> "$CUTOVER_TRACE"\n'],
@@ -52,7 +55,8 @@ def test_adoption_runs_only_after_all_producers_are_stopped(tmp_path):
     assert "stop app scheduler-worker ocr-worker" in trace[0]
     migration = next(i for i, line in enumerate(trace) if " run " in line)
     assert sum(line.startswith("inspect ") for line in trace[:migration]) == 3
-    assert "--no-deps --rm --entrypoint python app -m scripts.migra_termini_sql --tenant all" in trace[migration]
+    assert "--no-deps --rm --entrypoint python" in trace[migration]
+    assert " app -m scripts.migra_termini_sql --tenant all" in trace[migration]
     assert "--apply --writers-drained --initialize-missing" in trace[migration]
     assert trace[-1] == "release-start"
 

@@ -480,6 +480,7 @@ check_build_capacity() { printf 'capacity\n' >> "$TRACE"; }
 prepare_release_registry() { printf 'registry\n' >> "$TRACE"; }
 adopt_termini_before_start() { printf 'writer-preparation\n' >> "$TRACE"; }
 prepare_scadenziario_before_start() { printf 'writer-preparation\n' >> "$TRACE"; }
+prepare_backup_dir_before_start() { printf 'backup-dir\n' >> "$TRACE"; }
 prepare_client_case_index_before_start() { printf 'indexes\n' >> "$TRACE"; }
 prepare_template_catalog_before_start() { printf 'templates\n' >> "$TRACE"; }
 prepare_tracking_proposals_before_start() { printf 'tracking\n' >> "$TRACE"; }

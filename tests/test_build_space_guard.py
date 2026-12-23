@@ -64,7 +64,7 @@ def test_deploy_preflight_precedes_both_build_paths():
     assert preflight < script.index('docker build --label')
     assert preflight < script.index('"${PROFILE_ARGS[@]}" build')
     assert 'check_build_capacity\n      docker build' in script
-    assert 'else\n  check_build_capacity\n  docker compose' in script
+    assert 'else\n  RELEASE_SHA="$(git rev-parse HEAD)"\n  check_build_capacity\n  docker compose' in script
 
 @pytest.mark.parametrize("configured,loader_exit,expected_exit,expected_build", [
     (True, 1, 1, False), (True, 0, 0, False), (False, 1, 0, True),

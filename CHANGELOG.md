@@ -1,3 +1,7 @@
+## 2.502.4 — Il controllo di velocità della voce di Lex misura la proporzione, non i secondi della macchina
+
+- `tests/test_lex_voce_tempo_lineare.py` falliva su GitHub a seconda della parte in cui capitava: `pronuncia` è lineare ma impiega circa 0,6 s su 40.000 caratteri sul PC e superava il limite fisso di 1 s sotto la misura della copertura. Ora ogni caso gira su un testo e su uno quattro volte più lungo: il tempo può crescere al più di otto volte (più 0,1 s di rumore). Una crescita quadratica, come il difetto corretto nella 2.502.2, fallisce su qualunque macchina: verificato rimettendo il codice vecchio.
+
 ## 2.502.3 — Il Caddyfile del repository comprende la rotta della normativa per Windows già attiva sul server
 
 - Il 21/12/2026 sul server è stato installato il servizio separato `normativa-windows` (repertorio delle sole fonti normative pubbliche) con la sua rotta `/api/windows/normativa/v1` scritta a mano nel Caddyfile. Il deploy si fermava, giustamente, per non cancellarla: ora la rotta è nel repository, identica byte per byte (impronta 94900239c).

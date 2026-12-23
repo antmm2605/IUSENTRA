@@ -1,3 +1,7 @@
+## 2.502.5 — Il deploy che si ferma dice il motivo
+
+- Il passo «Esegui deploy» ora riporta le ultime righe del server come note del controllo su GitHub, leggibili senza accesso ai registri (escluse le righe con chiavi, password o token). Il 23/12/2026 il deploy della 2.502.4 si era fermato dopo 5 minuti senza causa visibile e con il sito rimasto, integro, alla 2.499.0.
+
 ## 2.502.4 — Il controllo di velocità della voce di Lex misura la proporzione, non i secondi della macchina
 
 - `tests/test_lex_voce_tempo_lineare.py` falliva su GitHub a seconda della parte in cui capitava: `pronuncia` è lineare ma impiega circa 0,6 s su 40.000 caratteri sul PC e superava il limite fisso di 1 s sotto la misura della copertura. Ora ogni caso gira su un testo e su uno quattro volte più lungo: il tempo può crescere al più di otto volte (più 0,1 s di rumore). Una crescita quadratica, come il difetto corretto nella 2.502.2, fallisce su qualunque macchina: verificato rimettendo il codice vecchio.

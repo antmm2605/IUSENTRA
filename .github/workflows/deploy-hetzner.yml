@@ -379,7 +379,16 @@ jobs:
               -o StrictHostKeyChecking=yes \
               -o UserKnownHostsFile=~/.ssh/known_hosts \
               "${HETZNER_USER}@${HETZNER_HOST}" \
-              "trap 'rm -f /tmp/iusentra-deploy-${GITHUB_SHA}.sh' EXIT; EXPECTED_SHA='${GITHUB_SHA}' BRANCH='${DEPLOY_BRANCH}' ${deploy_prefix}bash /tmp/iusentra-deploy-${GITHUB_SHA}.sh"
+              "trap 'rm -f /tmp/iusentra-deploy-${GITHUB_SHA}.sh' EXIT; EXPECTED_SHA='${GITHUB_SHA}' BRANCH='${DEPLOY_BRANCH}' ${deploy_prefix}bash /tmp/iusentra-deploy-${GITHUB_SHA}.sh" \
+              2>&1 | tee deploy-remoto.log || esito=$?
+          if [ "${esito:-0}" -ne 0 ]; then
+            # Le ultime righe diventano note del controllo, leggibili senza accesso ai log (23/12/2026: deploy fermo
+            # dopo 5 minuti senza causa visibile). Le righe con chiavi, password o token non si pubblicano mai.
+            grep -v -i -E 'key|secret|password|passwd|token|fernet|hmac|authorization|cookie' deploy-remoto.log \
+              | grep -v -E '^\s*$' | tail -12 \
+              | while IFS= read -r riga; do echo "::error title=Deploy::${riga:0:400}"; done
+            exit "$esito"
+          fi
 
       - name: Recupera commit deployato
         id: state

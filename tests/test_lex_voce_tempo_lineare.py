@@ -8,6 +8,9 @@ from web.services.lex_segretaria_documenti import voce_documenti
 
 
 def _veloce(funzione, testo: str) -> str:
+    # Prima un testo breve: la preparazione delle espressioni alla prima chiamata è un costo fisso, non un rallentamento
+    # dovuto al testo (sotto la misura della copertura su GitHub pesava da sola centinaia di millisecondi).
+    funzione("x")
     inizio = time.monotonic()
     risultato = funzione(testo)
     assert time.monotonic() - inizio < 1.0, funzione.__name__
@@ -58,3 +61,22 @@ def test_numeri_lunghissimi_email_e_serie_senza_spazi():
     for unita in ("1-", "c.", "1.", "p.i.", "aaaaa@"):
         _veloce(pronuncia_parlata, "Il " + unita * (40000 // len(unita)))
         _veloce(voce.lex_parlato, "Il " + unita * (40000 // len(unita)))
+
+
+def test_codici_dopo_molti_spazi_restano_lineari():
+    # 23/12/2026: «\s*\[» ripartiva da ogni spazio di una lunga serie (30.000 spazi: 0,8 s sul PC, oltre 1 s su GitHub;
+    # 120.000: 13 s). Con l'inizio solo sul primo spazio della serie il tempo cresce in modo lineare.
+    _veloce(voce_documenti, "atto.pdf" + "\t" * 120000 + "caricamento:")
+    _veloce(voce_documenti, "Ricorso" + " " * 120000 + "[RefID_12]")
+    assert voce_documenti("Ricorso.pdf   [RefID_ab12] e Atto [Notifica_ID:9]") == "Ricorso e Atto"
+
+
+
+def test_riferimenti_finali_della_bozza_dopo_molti_spazi_restano_lineari():
+    from lex.harness.scrittura_segnaposto import _RIF_FINALI
+
+    # 23/12/2026: con «.search» il vecchio «\s*\(» ripartiva da ogni spazio (40.000 spazi: 1,4 s).
+    inizio = time.monotonic()
+    assert _RIF_FINALI.search("Testo" + " " * 120000 + "x") is None
+    assert time.monotonic() - inizio < 1.0
+    assert _RIF_FINALI.search("Il danno va risarcito (art. 2043 c.c.).").start() == len("Il danno va risarcito")

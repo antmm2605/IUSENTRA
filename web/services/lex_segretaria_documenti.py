@@ -19,7 +19,7 @@ from __future__ import annotations
 import re
 
 _ESTENSIONI = r"pdf|p7m|eml|msg|docx?|xlsx?|odt|rtf|txt|xml|zip|tsd|jpe?g|png|tiff?|html?"
-_CODICI = re.compile(r"\s*\[(?:[A-Z]{2}\d{2,4}-[A-Z]\d{2}|RefID_[^\]\s]+|Notifica_ID:[^\]\s]+|[A-Za-z]+_?ID[_:][^\]\s]+)\]")
+_CODICI = re.compile(r"(?<!\s)\s*\[(?:[A-Z]{2}\d{2,4}-[A-Z]\d{2}|RefID_[^\]\s]+|Notifica_ID:[^\]\s]+|[A-Za-z]+_?ID[_:][^\]\s]+)\]")
 _PREFISSI = [
     (re.compile(r"\bCOPIA NON CRITTOGRAFATA DEPOSITO TELEMATICO:\s*", re.I), "copia del deposito telematico, "),
     (re.compile(r"\bDEPOSITO TELEMATICO:\s*", re.I), "deposito telematico, "),

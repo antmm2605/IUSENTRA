@@ -137,7 +137,7 @@ def scrivi_con_segnaposto(testo_deterministico: str, scrittore: str, timeout: fl
 
 
 # ---------------------------------------------------------------- scrittura per punto (modalità finale con segnaposto)
-_RIF_FINALI = re.compile(r"\s*\((?:artt?\.|art\.)[^()]*(?:\([^()]*\)[^()]*)*\)\s*\.?\s*$")
+_RIF_FINALI = re.compile(r"(?<!\s)\s*\((?:artt?\.|art\.)[^()]*(?:\([^()]*\)[^()]*)*\)\s*\.?\s*$")
 _ETICHETTA = re.compile(r"^([^:.;]{3,70}):\s+")
 _RIGA_NUMERATA = re.compile(r"(?m)^\s*\[(\d+)\]\s*(.+)$")
 

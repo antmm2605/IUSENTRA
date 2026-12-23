@@ -1,3 +1,9 @@
+## 2.502.2 — La voce di Lex e le bozze non rallentano più sui testi con lunghe serie di spazi
+
+- Causa della «Coverage moduli critici» rossa su GitHub (parte 7 e poi 5): `voce_documenti` era quadratica per il codice tra parentesi quadre preceduto da spazi (`\s*\[` ripartiva da ogni spazio): 30.000 spazi 0,82 s sul PC, oltre il limite di 1 s su GitHub. Ora parte solo dal primo spazio della serie: 0,008 s, stesso risultato.
+- Stesso difetto corretto nei riferimenti finali delle bozze (`lex/harness/scrittura_segnaposto.py`, da 1,4 s a 0,001 s su 40.000 spazi).
+- Il test di velocità scalda la funzione prima di misurare e prova testi da 120.000 segni: con il codice vecchio fallisce anche sul PC.
+
 ## 2.502.1 — La CI scrive nelle note del controllo quali test della copertura critica falliscono
 
 - Il passo «Run critical coverage shard» pubblica come note (`::error`) i test falliti, il tempo scaduto, il file di copertura mancante e l'errore dei metadati: si leggono anche senza accesso ai log. Serve a chiudere la parte 7/12, rossa solo su GitHub e mai riprodotta sul PC (stesse librerie, copia pulita, UTC, notte, dizionario italiano).

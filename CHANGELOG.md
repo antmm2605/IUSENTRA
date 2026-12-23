@@ -1,3 +1,7 @@
+## 2.502.1 — La CI scrive nelle note del controllo quali test della copertura critica falliscono
+
+- Il passo «Run critical coverage shard» pubblica come note (`::error`) i test falliti, il tempo scaduto, il file di copertura mancante e l'errore dei metadati: si leggono anche senza accesso ai log. Serve a chiudere la parte 7/12, rossa solo su GitHub e mai riprodotta sul PC (stesse librerie, copia pulita, UTC, notte, dizionario italiano).
+
 ## 2.502.0 — Lex riconosce la parte assistita dall'intestazione; Storybook 11 e prova della grafica Astryx
 
 Lavoro del 21-23/12/2026 sul PC dello studio.

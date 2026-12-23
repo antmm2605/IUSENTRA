@@ -1108,7 +1108,9 @@ jobs:
           # Target storici coverage-critical inclusi dal runner:
           # tests/test_lex_docling_parser.py
           # tests/test_storage_strategy.py
-          COVERAGE_FILE=".coverage.critical.${{ matrix.shard }}" \
+          # I nomi dei test falliti diventano note del controllo (::error), leggibili anche senza accesso ai log
+          # (23/12/2026: parte 7/12 rossa solo su GitHub, mai riprodotta sul PC).
+          if ! COVERAGE_FILE=".coverage.critical.${{ matrix.shard }}" \
           python scripts/run_pytest_phases.py \
             --suite coverage-critical \
             --suite-shard ${{ matrix.shard }} \
@@ -1123,14 +1125,24 @@ jobs:
             --cov=pct.telematico_repository \
             --cov=pct.telematico_workflow \
             --cov-config=config/coverage-critical.ini \
-            --cov-report=
+            --cov-report= 2>&1 | tee coverage-critical-shard.log; then
+            grep -E '^(FAILED|ERROR) |timeout dopo|esito [1-9]' coverage-critical-shard.log | head -10 \
+              | while IFS= read -r riga; do echo "::error title=Copertura parte ${{ matrix.shard }}::${riga}"; done
+            exit 1
+          fi
           if [ -f .coverage ]; then
             mv .coverage ".coverage.critical.${{ matrix.shard }}"
           fi
-          test -f ".coverage.critical.${{ matrix.shard }}"
-          python tools/check_critical_coverage_regression.py \
+          if [ ! -f ".coverage.critical.${{ matrix.shard }}" ]; then
+            echo "::error title=Copertura parte ${{ matrix.shard }}::file .coverage.critical.${{ matrix.shard }} non prodotto dai test"
+            exit 1
+          fi
+          if ! python tools/check_critical_coverage_regression.py \
             --record-metadata ".coverage.critical.${{ matrix.shard }}.metadata.json" \
-            --shard ${{ matrix.shard }} --environment-lock .ci-critical-env/critical-env-freeze.txt
+            --shard ${{ matrix.shard }} --environment-lock .ci-critical-env/critical-env-freeze.txt 2> metadati.err; then
+            tail -3 metadati.err | while IFS= read -r riga; do echo "::error title=Metadati parte ${{ matrix.shard }}::${riga}"; done
+            exit 1
+          fi
 
       - name: Upload coverage shard
         uses: actions/upload-artifact@v7

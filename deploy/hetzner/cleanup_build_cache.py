@@ -21,6 +21,7 @@ NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,63}")
 SHA = re.compile(r"[0-9a-f]{40}")
 SOCKETS = {"unix:///var/run/docker.sock", "unix:///run/docker.sock"}
 PROJECTS = {"iusentra", "iusentra-management"}
+NORMATIVA_COMPOSE = "/opt/iusentra/normativa-windows/compose.yaml"
 # Legacy pilot observed read-only in Actions run 48245998643 / job 148104504923.
 # Its image revision belongs to this repository; the external compose is not assumed tracked.
 OFFLINE_PILOT_IMAGE_ID = "sha256:c04880779022c733c1f098d7d58ab76e13ad7545c46b72e7fbf6993fa846d70f"
@@ -67,6 +68,7 @@ CONTAINER_FORMAT = ('{{$data := ""}}{{$socket := ""}}{{$voice := ""}}{{$isolated
                     '"service":{{json (index .Config.Labels "com.docker.compose.service")}},'
                     '"component":{{json (index .Config.Labels "io.iusentra.component")}},'
                     '"compose_hash":{{json (index .Config.Labels "com.docker.compose.config-hash")}},'
+                    '"compose_file":{{json (index .Config.Labels "com.docker.compose.project.config_files")}},'
                     '"translation":{{json (eq (json .Config.Entrypoint) `["python","/app/deploy/translation/run_verified_worker.py"]`)}},'
                     '"voice_pilot":{{json (and $isolated (eq (json .Config.Cmd) `["python","server.py"]`) '
                     '(eq (json .Config.Entrypoint) `null`) '
@@ -343,6 +345,12 @@ def stack_scope(items):
         if not category and project in (None, "", "translation") and service == "translation" and item.get("translation") is True and any(
                 root and item.get("socket_dir") == str(Path(root) / "runtime/traduzione") for root in data_roots):
             category = "translation"
+        # Repertorio delle sole fonti normative pubbliche (21/12/2026): compose fuori dallo stack, immagine IUSENTRA,
+        # nessun accesso ai dati degli studi (/data).
+        if (not category and project == "iusentra-normativa" and service == "repertorio"
+                and name == "iusentra-normativa-repertorio-1" and image == "iusentra-app" and not item.get("data")
+                and item.get("compose_file") == NORMATIVA_COMPOSE):
+            category = "iusentra-normativa"
         if not category and not project and name == "iusentra-portainer" and image == "portainer/portainer-ce":
             category = "iusentra-management"
         if not category and not project and name.startswith("buildx_buildkit_") and image in ("moby/buildkit", "docker.io/moby/buildkit"):

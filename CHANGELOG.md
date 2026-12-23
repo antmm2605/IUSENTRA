@@ -1,3 +1,8 @@
+## 2.502.6 — Il deploy riconosce il repertorio della normativa per Windows
+
+- La pulizia della cache di costruzione si fermava, prima e dopo la costruzione dell'immagine, perché il servizio `iusentra-normativa-repertorio-1` (installato il 21/12/2026, sole fonti normative pubbliche) non era fra i servizi conosciuti: per prudenza la pulizia non procede se sul server gira qualcosa che non riconosce. Ora è riconosciuto solo con la sua forma esatta (progetto, servizio, nome, immagine IUSENTRA, file compose in `/opt/iusentra/normativa-windows`, nessun accesso a `/data`); con qualunque altra forma resta un servizio non verificato e la pulizia continua a fermarsi.
+- Le note del passo «Esegui deploy» riportano solo i messaggi d'errore dichiarati dallo script (elenco chiuso di prefissi, nessuna riga con percorsi dei dati, studi, fascicoli o clienti) e l'esito numerico.
+
 ## 2.502.5 — Il deploy che si ferma dice il motivo
 
 - Il passo «Esegui deploy» ora riporta le ultime righe del server come note del controllo su GitHub, leggibili senza accesso ai registri (escluse le righe con chiavi, password o token). Il 23/12/2026 il deploy della 2.502.4 si era fermato dopo 5 minuti senza causa visibile e con il sito rimasto, integro, alla 2.499.0.

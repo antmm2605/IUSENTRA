@@ -382,11 +382,13 @@ jobs:
               "trap 'rm -f /tmp/iusentra-deploy-${GITHUB_SHA}.sh' EXIT; EXPECTED_SHA='${GITHUB_SHA}' BRANCH='${DEPLOY_BRANCH}' ${deploy_prefix}bash /tmp/iusentra-deploy-${GITHUB_SHA}.sh" \
               2>&1 | tee deploy-remoto.log || esito=$?
           if [ "${esito:-0}" -ne 0 ]; then
-            # Le ultime righe diventano note del controllo, leggibili senza accesso ai log (23/12/2026: deploy fermo
-            # dopo 5 minuti senza causa visibile). Le righe con chiavi, password o token non si pubblicano mai.
-            grep -v -i -E 'key|secret|password|passwd|token|fernet|hmac|authorization|cookie' deploy-remoto.log \
-              | grep -v -E '^\s*$' | tail -12 \
-              | while IFS= read -r riga; do echo "::error title=Deploy::${riga:0:400}"; done
+            # Solo i messaggi d'errore dichiarati da deploy.sh diventano note del controllo (leggibili senza accesso ai
+            # log): elenco chiuso di prefissi, nessuna riga con indirizzi, percorsi dei dati, studi, fascicoli o clienti.
+            # Il registro completo resta nell'output del passo (23/12/2026).
+            grep -E '^(ERRORE|Errore|Deploy bloccato|Deploy già in corso|Verifica fallita|Timeout)[^@]{0,200}$' deploy-remoto.log \
+              | grep -v -i -E '/data|tenant|studio|fascicol|client|key|secret|password|token|cookie' | tail -6 \
+              | while IFS= read -r riga; do echo "::error title=Deploy::${riga}"; done || true
+            echo "::error title=Deploy::deploy.sh terminato con esito ${esito}"
             exit "$esito"
           fi
 

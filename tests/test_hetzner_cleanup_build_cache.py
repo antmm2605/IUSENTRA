@@ -181,6 +181,33 @@ def test_governed_management_openga_translation_and_builder_infrastructure(engin
     assert set(report["stack"]["categories"]) == {"iusentra", "iusentra-management", "openga", "translation", "buildkit_infrastructure"}
 
 
+NORMATIVA = {"project": "iusentra-normativa", "service": "repertorio", "name": "/iusentra-normativa-repertorio-1",
+             "image": "iusentra-app:" + CURRENT, "data": "",
+             "compose_file": "/opt/iusentra/normativa-windows/compose.yaml"}
+
+
+def test_normativa_windows_is_governed_only_with_its_exact_shape(engine):
+    # 23/12/2026: il repertorio delle sole fonti normative pubbliche (21/12) bloccava la pulizia e il deploy.
+    engine.items.append({**engine.items[0], "id": "7" * 64, **NORMATIVA})
+    report = perform(engine)
+    assert report["ok"] and report["stack"]["foreign_or_unverified_count"] == 0
+    assert report["stack"]["categories"]["iusentra-normativa"] == 1
+
+
+@pytest.mark.parametrize("override", [
+    {"data": "/opt/iusentra/data"},
+    {"compose_file": "/tmp/compose.yaml"},
+    {"image": "altra-immagine:1"},
+    {"service": "app"},
+    {"name": "/altro-nome"},
+])
+def test_normativa_windows_with_other_shape_stays_unverified(engine, override):
+    engine.items.append({**engine.items[0], "id": "7" * 64, **NORMATIVA, **override})
+    report = perform(engine)
+    assert not report["ok"] and not engine.pruned
+    assert report["stack"]["foreign_or_unverified_count"] == 1
+
+
 @pytest.mark.parametrize("where", ["ls", "inspect"])
 @pytest.mark.parametrize("unsupported", [True, False])
 def test_history_unsupported_is_explicit_but_real_errors_block(engine, where, unsupported):

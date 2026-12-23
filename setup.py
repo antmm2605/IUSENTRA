@@ -1,4 +1,4 @@
-# version: 2.502.7
+# version: 2.502.8
 from pathlib import Path
 import sys
 

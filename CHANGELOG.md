@@ -1,3 +1,7 @@
+## 2.502.8 — Di notte un fascicolo concluso non ancora pronto non ferma più la coda delle letture
+
+- Dopo il deploy della 2.502.7 (24/12/2026) lo scheduler segnalava ogni minuto «Ripresa coda letture non riuscita: La scheda Lettura è ancora da preparare». Nelle ore notturne, la preparazione dell'esperienza dei fascicoli conclusi trovava un fascicolo con la scheda Lettura non ancora pronta, e l'eccezione interrompeva la ripresa della coda per tutti gli studi. Ora quel solo fascicolo si rinvia al giro successivo e gli altri proseguono.
+
 ## 2.502.7 — Le migrazioni del deploy possono creare la copia di sicurezza
 
 - Il deploy della 2.502.6 (23/12/2026) ha fermato l'app per la migrazione una tantum degli incassi dello studio di prova `qa-portale-753`. La migrazione non è riuscita a creare la copia di sicurezza, perché `/data/backup` era di root e le migrazioni girano con l'utente dell'applicazione. Il sito è rimasto spento circa 5 minuti, poi è stato riavviato alla versione precedente. Ora, prima delle preparazioni, il deploy assegna all'applicazione la sola cartella `/data/backup`: nessun file interno cambia proprietario e un collegamento simbolico ferma il deploy. Sul server la cartella è già stata corretta.

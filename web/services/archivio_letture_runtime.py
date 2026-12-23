@@ -2283,7 +2283,12 @@ def aggiorna_esperienza_conclusi(app: Any, registro: RegistroLetture, tenant_id:
                 from pct.tenant import GestioneTenant
 
                 g.tenant = GestioneTenant(registry_path=app.config["TENANTS_REGISTRY"]).get(tenant_id)
-            fatti += int(_prepara_lettura(fascicolo_id))
+            try:
+                fatti += int(_prepara_lettura(fascicolo_id))
+            except PresidiNonDisponibili as exc:
+                # Un fascicolo con la scheda non ancora pronta si rinvia al giro successivo: non ferma la ripresa
+                # della coda letture degli altri fascicoli e degli altri studi (24/12/2026).
+                logger.info("Esperienza del fascicolo concluso %s rinviata: %s", fascicolo_id, exc)
     return fatti
 
 

@@ -228,6 +228,21 @@ def _fedele(voce: str, dati: str, domanda: str) -> bool:
     return len(voce) <= max(len(dati) * 1.6, len(dati) + 200)
 
 
+def dichiara_testi_liberi(testi) -> None:
+    """Chi costruisce una risposta riformulabile dichiara i testi liberi che contiene (anche nessuno)."""
+    from flask import g, has_app_context
+
+    if has_app_context():
+        g.lex_testi_liberi = [str(t) for t in testi or () if str(t).strip()]
+
+
+def testi_liberi_dichiarati() -> list[str] | None:
+    """I testi liberi dichiarati in questa richiesta, una volta sola; None se nessuno li ha dichiarati."""
+    from flask import g, has_app_context
+
+    return g.pop("lex_testi_liberi", None) if has_app_context() else None
+
+
 def _coperti(dati: str, liberi) -> tuple[str, dict[str, str]]:
     """Titoli, luoghi e pratiche (testi liberi, anche scritti da chi manda una PEC) diventano segnaposto."""
     segnaposto = {}
@@ -251,6 +266,8 @@ def parla(domanda: str, dati: str, storia: list, liberi=()) -> str | None:
     """La risposta dei dati detta come in una telefonata, o None per lasciare quella dei dati."""
     if not attivo() or not str(dati or "").strip() or len(dati) > RISPOSTA_MASSIMA:
         return None
+    if any(t and t not in dati for t in liberi or ()):
+        return None  # un testo libero dichiarato che non si ritrova: nel dubbio la voce resta quella dei dati
     coperti, segnaposto = _coperti(dati, liberi)
     avviso = ("\n\nI segnaposto come [T1] sono il nome di una scadenza o di un appuntamento: ripetili identici, ciascuno "
               "una volta, al posto giusto (per esempio «lunedì 28 scade [T1]»)."

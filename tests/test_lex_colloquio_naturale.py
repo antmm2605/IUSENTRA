@@ -247,11 +247,29 @@ def test_si_riformulano_solo_i_dati_strutturati(chiamata, modello, monkeypatch, 
     chiesti = []
     monkeypatch.setattr(naturale, "parla", lambda *a: chiesti.append(a) or None)
     from web.services import lex_dialogo_professionale as professionale
-    monkeypatch.setattr(professionale, "colloquio", lambda q, s, o: ("Testo.", fonte, {}))
+    monkeypatch.setattr(professionale, "colloquio", lambda q, s, o: (naturale.dichiara_testi_liberi(()), ("Testo.", fonte, {}))[1])
+    monkeypatch.setattr(studio, "panoramica", lambda *a: None)
+    monkeypatch.setattr(studio, "seguito", lambda *a: None)
+    esito = studio.dialogue("leggimi le pec di oggi", "")
+    assert bool(chiesti) is riformula and esito["text"] == "Testo."
+
+
+def test_senza_dichiarazione_dei_testi_liberi_la_voce_resta_quella_dei_dati(chiamata, modello, monkeypatch):
+    chiesti = []
+    monkeypatch.setattr(naturale, "parla", lambda *a: chiesti.append(a) or None)
+    from web.services import lex_dialogo_professionale as professionale
+    monkeypatch.setattr(professionale, "colloquio", lambda q, s, o: ("Domani, udienza X.", "Agenda", {}))
     monkeypatch.setattr(studio, "panoramica", lambda *a: None)
     monkeypatch.setattr(studio, "seguito", lambda *a: None)
     studio.dialogue("leggimi le pec di oggi", "")
-    assert bool(chiesti) is riformula
+    assert chiesti == []
+
+
+def test_testo_libero_dichiarato_ma_non_trovato_scarta_la_voce(modello):
+    risposte, chiamate = modello
+    risposte.append("voce")
+    assert naturale.parla("domani?", "Domani, scade deposito memoria.", [], ["deposito memoria", "altro titolo"]) is None
+    assert chiamate == []
 
 
 @pytest.mark.parametrize("voce", [

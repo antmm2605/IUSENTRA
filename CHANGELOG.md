@@ -1,3 +1,8 @@
+## 2.502.21 — Lex a voce: si riformula solo ciò che dichiara i propri testi liberi
+
+- Quarta revisione di sicurezza: la voce si riformula solo se chi ha costruito la risposta (impegni, anagrafica) ha dichiarato, in questa stessa richiesta, i testi liberi che contiene; senza dichiarazione resta la frase dei dati. Si dichiarano esattamente i testi detti nelle cinque voci lette: titoli e luoghi di appuntamenti e scadenze, procedimento e ufficio delle udienze. Un testo dichiarato che non si ritrova nella risposta scarta la voce.
+- Nomi e numeri di ruolo della pratica restano visibili al modello, perché la guardia dei fatti li verifica uno per uno e i segnaposto rendevano la frase sgrammaticata. Prova con l'audio vero ripetuta: risposte giuste e naturali in 1-2 secondi.
+
 ## 2.502.20 — Lex a voce: titoli di scadenze e appuntamenti nascosti al modello
 
 - Terza revisione di sicurezza: i titoli e i luoghi di scadenze e appuntamenti sono testi liberi, a volte creati dalle PEC in arrivo. Il modello che riformula la risposta non li legge più: vede segnaposto ([T1], [T2]…) che il software rimette identici dopo; se il modello ne toglie o ne inventa uno, la voce si scarta e resta la frase dei dati. L'articolo davanti a vocale si corregge («l’appello»).

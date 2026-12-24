@@ -133,6 +133,11 @@ def test_cosa_devo_fare_per_un_atto_resta_una_domanda_per_lex_ai(monkeypatch):
     assert not studio._materia_per_lex_ai("cosa devo fare la settimana dopo", {})
 
 
-def test_impegni_passa_titoli_e_pratiche_come_testi_liberi(agenda):
-    testo, _, stato = studio.resolve("che impegni ho la prossima settimana", {}, "")
-    assert stato["_testi_liberi"] and all(t in testo for t in stato["_testi_liberi"])
+def test_impegni_passa_titoli_e_pratiche_come_testi_liberi(agenda, monkeypatch):
+    from web.services import lex_colloquio_naturale as naturale
+
+    dichiarati = []
+    monkeypatch.setattr(naturale, "dichiara_testi_liberi", lambda testi: dichiarati.extend(testi))
+    testo, _, _ = studio.resolve("che impegni ho la prossima settimana", {}, "")
+    assert dichiarati and all(t in testo for t in dichiarati)
+    assert "Tribunale di Prova" in dichiarati and "RG 101/2026" in dichiarati

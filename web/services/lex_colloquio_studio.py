@@ -662,6 +662,7 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
     from web.services.lex_dialogo_professionale import colloquio
 
     signer = context_signer()
+    naturale.testi_liberi_dichiarati()  # una dichiarazione rimasta da un turno precedente non vale per questo
     state = {}
     if token:
         try:
@@ -769,11 +770,13 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
             if not pause_voice:
                 state["repair"] = {"kind": kind, "attempt": attempt}
     # La risposta dei dati detta come in una telefonata; resta quella dei dati se la guardia dei fatti la scarta.
-    liberi = state.pop("_testi_liberi", None) or []
+    # Si riformula solo una risposta che ha dichiarato i suoi testi liberi (anche nessuno): altrimenti resta com'è.
+    liberi = naturale.testi_liberi_dichiarati()
     # Si riformulano solo le risposte costruite dai dati strutturati dello studio; PEC, documenti e atti li scrive
     # qualcun altro e si leggono come sono (revisione di sicurezza del 24/12/2026).
     naturale_detto = None if (lex_ai or pause_voice or state.get("conferma_lex") or text.startswith("Riassunto di ")
-                              or state.get("atto") or (source or "") not in naturale.FONTI_RIFORMULABILI) \
+                              or state.get("atto") or (source or "") not in naturale.FONTI_RIFORMULABILI
+                              or liberi is None) \
         else naturale.parla(question, text, storia, liberi)
     voice = lex_ai[1] if lex_ai else colloquio_parlato(naturale_detto or text)
     if not lex_ai:
@@ -932,6 +935,10 @@ def resolve(question, state, opened):
         if not client:
             return "Di quale cliente parliamo? Indicami il nome o la ragione sociale.", "", {"pending": kind}
         context = {"case": case.id} if case else {"client": client.id}
+        # L'anagrafica è fatta di campi strutturati inseriti dallo studio: nessun testo libero da nascondere.
+        from web.services import lex_colloquio_naturale as naturale
+
+        naturale.dichiara_testi_liberi(())
         return describe_client(client, q, kind == "recapiti"), "Anagrafica", dict(context, topic=kind)
     current = {"topic": kind}
     if case:
@@ -1150,6 +1157,8 @@ def impegni(q, question, state, now, case, client):
 
     Senza un periodo detto valgono i prossimi sette giorni: «che impegni ho?» non è l'anno intero.
     """
+    from web.services import lex_colloquio_naturale as naturale
+
     oggi = now.date()
     start, end = period(q, oggi, "impegni")
     if (start, end) == (oggi, oggi + timedelta(days=365)):
@@ -1161,7 +1170,7 @@ def impegni(q, question, state, now, case, client):
                   else "la settimana scorsa" if "scors" in q else "questa settimana")
     else:
         quando = f"dal {start:%d/%m/%Y} al {end:%d/%m/%Y}"
-    voci, liberi = [], []
+    voci = []
     for udienze in ((True, False) if db.allowed("agenda.leggi") else ()):
         for e in db.appointments(start, end, udienze):
             if udienze and written_hearing(e):
@@ -1171,25 +1180,27 @@ def impegni(q, question, state, now, case, client):
             if client and e.id_cliente != client.id:
                 continue
             if udienze:
-                cosa = "udienza " + ", ".join(filter(None, (short(e.procedimento), short(e.tribunale, 60))))
+                liberi = (short(e.procedimento), short(e.tribunale, 60))
+                cosa = "udienza " + ", ".join(filter(None, liberi))
             else:
-                cosa = short(e.titolo) + (f" in {short(getattr(e, 'luogo', ''))}" if getattr(e, "luogo", "") else "")
-                liberi += [short(e.titolo), short(getattr(e, "luogo", "") or "")]
-            voci.append((e.data_ora_dt.date(), e.data_ora_dt.strftime("%H:%M"), cosa.strip(", ")))
+                liberi = (short(e.titolo), short(getattr(e, "luogo", "") or ""))
+                cosa = liberi[0] + (f" in {liberi[1]}" if liberi[1] else "")
+            voci.append((e.data_ora_dt.date(), e.data_ora_dt.strftime("%H:%M"), cosa.strip(", "),
+                         tuple(t.strip(", ") for t in liberi if t.strip(", "))))
     if db.allowed("scadenziario.leggi"):
         for due, item in db.deadlines(start, end, case.id if case else "", client.id if client else ""):
             titolo = short(str(item.titolo).split(" — ")[0])
             # La pratica («per Mario Rossi, RG 166/2026») resta visibile: nomi e numeri li verifica la guardia dei fatti.
-            liberi.append(titolo[:1].lower() + titolo[1:])
-            voci.append((due, "", "scade " + titolo[:1].lower() + titolo[1:] + ("" if case else _di_quale_pratica(item))
-                         + (", termine perentorio" if item.perentorio else "")))
-    # Titoli e luoghi sono testi liberi, a volte scritti da chi ha mandato la PEC: il modello non li legge mai.
-    stato = dict(state, topic="impegni", _testi_liberi=[t for t in dict.fromkeys(liberi) if t][:20])
+            nome = titolo[:1].lower() + titolo[1:]
+            voci.append((due, "", "scade " + nome + ("" if case else _di_quale_pratica(item))
+                         + (", termine perentorio" if item.perentorio else ""), (nome,) if nome else ()))
+    stato = dict(state, topic="impegni")
     agenda, scadenze = db.allowed("agenda.leggi"), db.allowed("scadenziario.leggi")
     fonte = "Agenda e scadenziario" if agenda and scadenze else "Agenda" if agenda else "Scadenziario"
     if not voci:
         cosa = ("nessuna udienza, nessun appuntamento e nessuna scadenza" if agenda and scadenze
                 else "nessuna udienza e nessun appuntamento" if agenda else "nessuna scadenza")
+        naturale.dichiara_testi_liberi(())
         return f"{quando[:1].upper() + quando[1:]} è libero: {cosa}.", fonte, stato
     # La stessa scadenza registrata più volte (per esempio da due PEC dello stesso evento) si dice una volta sola.
     voci = sorted(dict.fromkeys(voci), key=lambda v: (v[0], v[1] or "99"))
@@ -1200,8 +1211,11 @@ def impegni(q, question, state, now, case, client):
              ((n_u, "udienza", "udienze"), (n_a, "appuntamento", "appuntamenti"), (n_s, "scadenza", "scadenze")) if n]
     riepilogo = ", ".join(conti[:-1]) + (" e " if len(conti) > 1 else "") + conti[-1]
     righe = []
-    for giorno, ora, cosa in voci[:5]:
+    for giorno, ora, cosa, _ in voci[:5]:
         righe.append(f"{_giorno_parlato(giorno, oggi)}{' alle ' + ora if ora else ''}, {cosa}")
+    # Titoli, luoghi, uffici e procedimenti sono testi liberi, a volte scritti da chi ha mandato la PEC: il modello
+    # non li legge mai. Si dichiarano esattamente quelli detti, e solo con questa dichiarazione la voce si riformula.
+    naturale.dichiara_testi_liberi(dict.fromkeys(t for voce in voci[:5] for t in voce[3]))
     testo = f"{quando[:1].upper() + quando[1:]} ha {riepilogo}. " + " ".join(r[:1].upper() + r[1:] + "." for r in righe)
     if len(voci) > 5:
         testo += f" Ce ne sono altri {len(voci) - 5}: vuole che continui?"

@@ -10,28 +10,31 @@ from web.services.lex_colloquio_studio import (
 
 
 def giornata(day):
-    """Report only the sections the current user can consult."""
-    sections = []
-    sources = []
-    for permission, kind in (("agenda.leggi", "udienze"), ("agenda.leggi", "appuntamenti"),
-                             ("scadenziario.leggi", "scadenze"), ("messaggi.leggi", "pec")):
-        if kind == "pec" and day not in {"oggi", "questa settimana"}:
-            continue
-        if not db.allowed(permission):
-            continue
+    """Il punto della giornata o della settimana: gli impegni detti insieme, poi le PEC (24/12/2026).
+
+    Prima erano quattro elenchi uno dopo l'altro («Non risultano udienze… Non risultano appuntamenti…»): in una
+    conversazione si dice prima il quadro, poi il dettaglio. Ogni parte resta soggetta al permesso di chi chiede.
+    """
+    sections, sources = [], []
+    if db.allowed("agenda.leggi") or db.allowed("scadenziario.leggi"):
         try:
-            answer, source, follow = resolve(f"{kind} {day}", {}, "")
-        except (Clarify, PermissionError, db.TooMany, OSError, RuntimeError):
-            sections.append(f"Non ho potuto verificare {kind}.")
-            continue
-        if follow.get("more"):
-            answer = answer.replace("Di’ “continua” per proseguire.", f"Per approfondire chieda {kind} {day}.")
-        sections.append(answer)
-        if source and source not in sources:
+            answer, source, _ = resolve(f"impegni {day}", {}, "")
+            sections.append(answer)
             sources.append(source)
+        except (Clarify, PermissionError, db.TooMany, OSError, RuntimeError):
+            sections.append("Non sono riuscita a leggere l’agenda.")
+    if day in {"oggi", "questa settimana"} and db.allowed("messaggi.leggi"):
+        try:
+            answer, source, follow = resolve(f"pec {day}", {}, "")
+            if follow.get("more"):
+                answer = answer.replace("Di’ “continua” per proseguire.", f"Per approfondire chieda le PEC di {day}.")
+            sections.append(answer)
+            sources.append(source)
+        except (Clarify, PermissionError, db.TooMany, OSError, RuntimeError):
+            sections.append("Non sono riuscita a leggere le PEC.")
     if not sections:
         raise PermissionError
-    return " ".join(sections), " · ".join(sources), {}
+    return " ".join(sections), " · ".join(dict.fromkeys(filter(None, sources))), {}
 
 
 _ELENCO_DOCUMENTI = re.compile(

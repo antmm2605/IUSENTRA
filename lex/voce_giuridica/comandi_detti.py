@@ -33,6 +33,10 @@ _COMANDI = (
 _PAROLE_VERE = re.compile(r"(?:ati|ali|avi|ano|are|ato|ata|ate|ici|iti|ivi|ili|imo|ino|ire|iamo)$")
 _ANNULLA = re.compile(r"(?:(no|allora|niente)[,.]? )?(?:annula|anulla|annolla|anolla|a nulla|a nullo|annullo|annullare|"
                       r"annullala|annullalo|annulla tutto|annula tutto)[.!]?", re.I)
+# Parole sentite male nella prova della chiamata con audio vero (24/12/2026): il riconoscimento divide «l'anagrafica»
+# in «la grafica» e perde l'acca di «ho» in fine di domanda («cosa o?»).
+_ANAGRAFICA_SENTITA = re.compile(r"\b(?:la|l'|l’) ?(?:grafica|agrafica|anagrafe)\b(?= (?:di|del|della|dello|dei|delle)\b)", re.I)
+_HO_SENTITO = re.compile(r"\b((?:cosa|che cosa|che|quanto|quali) )o(?=[?.!]?$)", re.I)
 _LEGGI_MILLE = re.compile(r"^legg[io] (?:mille|1000|mila|mi le|mi l) (articol[oi]|art\b)", re.I)
 
 
@@ -66,6 +70,7 @@ def comandi_da_parlato(testo: str) -> str:
         return ""
     if m := _ANNULLA.fullmatch(testo):
         return ("No, annulla" if (m[1] or "").lower() == "no" else "Annulla")
+    testo = _HO_SENTITO.sub(r"\1ho", _ANAGRAFICA_SENTITA.sub("l'anagrafica", testo))
     testo = _LEGGI_MILLE.sub(lambda m: "Leggimi l'" + ("articolo" if m[1].lower() == "art" else m[1].lower()), testo)
     prima, _, resto = testo.partition(" ")
     nucleo = prima.rstrip(",.;:!?")

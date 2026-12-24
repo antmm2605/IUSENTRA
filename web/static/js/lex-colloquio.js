@@ -642,7 +642,9 @@ async function ask(raw,spoken,confirmed=false) {
     lastVoice = null
     correct.hidden = true
   }
-  const turn = spoken && !portal && android && serverAudio && echoVerified && !confirmed
+  // Interruzione mentre Lex parla, sul telefono e sul computer: basta che il browser confermi la cancellazione
+  // dell'eco (prova con audio vero del 24/12/2026; prima valeva solo su Android).
+  const turn = spoken && !portal && serverAudio && echoVerified && !confirmed
     && navigator.mediaDevices?.getUserMedia && !document.hidden ? speakWithInterrupt(signal,interrupt) : null
   // L'interruzione annulla richiesta e voce, ma il microfono resta attivo
   // per completare la correzione. Chiudere il dialogo annulla tutto.

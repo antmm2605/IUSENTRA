@@ -65,7 +65,10 @@ body.react-shell-page #lex-colloquio dialog.is-chiamata.is-testo > [data-rispost
 body.react-shell-page #lex-colloquio dialog.is-chiamata.is-testo > small[data-fonte],
 body.react-shell-page #lex-colloquio dialog.is-chiamata.is-testo > form { display:block; width:100%; max-width:32rem; text-align:left }
 body.react-shell-page #lex-colloquio dialog.is-chiamata.is-testo > form { display:flex }
-body.react-shell-page #lex-colloquio dialog.is-chiamata.is-testo > [data-risposta] { flex:1; overflow:auto; font-size:1rem }
+/* 24/12/2026: con flex:1 e senza minimo la risposta si riduceva a zero nella scheda della scrivania (testo invisibile). */
+body.react-shell-page #lex-colloquio dialog.is-chiamata.is-testo > [data-risposta] { flex:1 1 auto; min-height:6rem; overflow:auto; font-size:1rem; line-height:1.45 }
+body.react-shell-page #lex-colloquio dialog.is-chiamata.is-testo > .lex-chiamata__testa { margin-top:.4rem; gap:.3rem }
+body.react-shell-page #lex-colloquio dialog.is-chiamata.is-testo .lex-chiamata__avatar { width:4.5rem; height:4.5rem }
 body.react-shell-page #lex-colloquio dialog.is-chiamata input { background:rgba(255,255,255,.1); color:#fff; border-color:rgba(255,255,255,.25) }
 /* Sul computer la chiamata è una scheda al centro della pagina, non a tutto schermo. */
 body.react-shell-page #lex-colloquio dialog.is-chiamata.is-scrivania {

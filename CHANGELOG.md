@@ -1,3 +1,7 @@
+## 2.502.13 — Il deploy si può ripetere anche quando OpenGA ha rinviato l'aggiornamento
+
+- Il 24/12/2026 «Re-run failed jobs» si è fermato su «Aggiorna inventario OpenGA». Al primo giro l'aggiornamento era stato rinviato e il contenitore candidato era rimasto fermo con il nome della revisione, così il secondo `docker run --name` trovava il nome occupato. Ora `deploy/openga/update_worker.py` rimuove quel candidato prima di ricrearlo, solo se è fermo, del componente OpenGA e della stessa revisione. In ogni altro caso si ferma senza rimuovere nulla.
+
 ## 2.502.12 — Più tempo alle parti della copertura critica
 
 - Le prove sono ripartite fra le 12 parti per numero, non per durata. Con il test della voce aggiunto, due prove lente della ricerca globale (74 e 47 secondi già sul PC) sono finite nella parte 6, che su GitHub ha superato i 16 minuti ed è stata annullata. Ogni parte, sia della candidata sia della baseline, ha ora 20 minuti, e pytest al suo interno 15.

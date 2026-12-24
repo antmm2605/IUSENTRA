@@ -29,6 +29,23 @@ def inspect(name):
     return json.loads(command("docker", "inspect", name))[0]
 
 
+def remove_stale_candidate(name, sha):
+    """Toglie il candidato fermo lasciato da un giro precedente della stessa revisione (24/12/2026).
+
+    Il rinvio per robots ferma il candidato senza rimuoverlo: ripetendo il deploy, ``docker run --name`` falliva
+    per il nome già occupato. Si rimuove solo un contenitore fermo, del componente OpenGA e della stessa revisione.
+    """
+    try:
+        found = inspect(name)
+    except subprocess.CalledProcessError:
+        return
+    labels = (found.get("Config") or {}).get("Labels") or {}
+    if (found.get("State", {}).get("Status") == "running" or labels.get("io.iusentra.component") != "openga"
+            or labels.get("org.opencontainers.image.revision") != sha):
+        raise ValueError("Contenitore omonimo attivo o non governato: nessuna rimozione")
+    command("docker", "rm", name)
+
+
 def request(container, url, payload=None):
     code = ("import json,urllib.request;"
             "url,payload=json.loads(__import__('sys').argv[1]);"
@@ -219,6 +236,7 @@ def run(sha):
                   "COPY pct/__init__.py /app/pct/__init__.py\n"
                   "COPY deploy/openga/server.py /app/server.py\n")
     image = "iusentra-openga:" + sha
+    remove_stale_candidate(name, sha)
     with tempfile.NamedTemporaryFile(mode="w", suffix=".Dockerfile") as handle:
         handle.write(dockerfile)
         handle.flush()

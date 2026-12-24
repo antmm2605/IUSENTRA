@@ -108,3 +108,39 @@ def test_reading_failure_preserves_inner_error_and_stops(tmp_path, monkeypatch):
         update_worker.verify_reading(tmp_path, "candidato")
     assert selected[0]["relazione_id"] in str(error.value)
     assert len(calls) == 1
+
+
+def _candidato(stato="exited", componente="openga", revisione="a" * 40):
+    return {"Name": "/iusentra-openga-" + "a" * 12, "State": {"Status": stato},
+            "Config": {"Labels": {"io.iusentra.component": componente,
+                                  "org.opencontainers.image.revision": revisione}}}
+
+
+def test_candidato_fermo_della_stessa_revisione_si_rimuove_per_ripetere_il_deploy(monkeypatch):
+    """24/12/2026: «Re-run failed jobs» falliva: il candidato fermato dal rinvio del primo giro occupava il nome."""
+    import subprocess
+    comandi = []
+    monkeypatch.setattr(update_worker, "inspect", lambda name: _candidato())
+    monkeypatch.setattr(update_worker, "command", lambda *args: comandi.append(args) or "")
+    update_worker.remove_stale_candidate("iusentra-openga-" + "a" * 12, "a" * 40)
+    assert comandi == [("docker", "rm", "iusentra-openga-" + "a" * 12)]
+
+
+def test_nessun_candidato_precedente_nessuna_rimozione(monkeypatch):
+    import subprocess
+
+    def assente(name):
+        raise subprocess.CalledProcessError(1, ["docker", "inspect", name])
+    monkeypatch.setattr(update_worker, "inspect", assente)
+    monkeypatch.setattr(update_worker, "command", lambda *args: pytest.fail("nessuna rimozione attesa"))
+    update_worker.remove_stale_candidate("iusentra-openga-" + "a" * 12, "a" * 40)
+
+
+@pytest.mark.parametrize("candidato", [
+    _candidato(stato="running"), _candidato(componente="altro"), _candidato(revisione="b" * 40),
+])
+def test_omonimo_attivo_o_non_governato_blocca_senza_rimuovere(monkeypatch, candidato):
+    monkeypatch.setattr(update_worker, "inspect", lambda name: candidato)
+    monkeypatch.setattr(update_worker, "command", lambda *args: pytest.fail("rimozione non consentita"))
+    with pytest.raises(ValueError, match="omonimo"):
+        update_worker.remove_stale_candidate("iusentra-openga-" + "a" * 12, "a" * 40)

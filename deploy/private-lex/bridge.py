@@ -14,6 +14,14 @@ from urllib.request import Request, urlopen
 MAX_BODY = 2 * 1024 * 1024
 MAX_RESPONSE = 16 * 1024 * 1024
 SLOTS = threading.BoundedSemaphore(2)
+LLAMA = "http://127.0.0.1:8090"
+OLLAMA = "http://127.0.0.1:11434"
+LLAMA_ROUTES = {("GET", "/v1/models"), ("POST", "/v1/chat/completions"), ("GET", "/props"),
+                ("POST", "/apply-template"), ("POST", "/tokenize")}
+# Voce e Lex AI del server sulla scheda grafica del PC (24/12/2026): solo lettura dello stato, chat e generazione,
+# mai scaricare, creare, copiare o cancellare modelli.
+OLLAMA_ROUTES = {("GET", "/api/version"), ("GET", "/api/ps"), ("POST", "/api/chat"), ("POST", "/api/generate")}
+OLLAMA_MODELS = "gemma3:4b,iusentra-lex-v3:9b"
 
 
 def configuration():
@@ -25,7 +33,8 @@ def configuration():
     secret = Path(os.environ["LEX_BRIDGE_KEY_FILE"]).read_text().strip()
     if len(secret) < 32:
         raise ValueError("Private API key is missing or too short")
-    return host, allowed, secret
+    models = {m.strip() for m in os.environ.get("LEX_BRIDGE_OLLAMA_MODELS", OLLAMA_MODELS).split(",") if m.strip()}
+    return host, allowed, secret, models
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -58,11 +67,11 @@ class Handler(BaseHTTPRequestHandler):
         if not hmac.compare_digest(supplied, "Bearer " + self.server.secret):
             self.answer(401, b'{"error":"authentication required"}')
             return
-        if (self.command, self.path) not in {("GET", "/v1/models"), ("POST", "/v1/chat/completions"),
-                                            ("GET", "/props"), ("POST", "/apply-template"),
-                                            ("POST", "/tokenize")}:
+        route = (self.command, self.path)
+        if route not in LLAMA_ROUTES | OLLAMA_ROUTES:
             self.answer(404, b'{"error":"unsupported endpoint"}')
             return
+        upstream_base = OLLAMA if route in OLLAMA_ROUTES else LLAMA
         if self.headers.get("Transfer-Encoding"):
             self.answer(400, b'{"error":"transfer encoding unsupported"}')
             return
@@ -80,14 +89,20 @@ class Handler(BaseHTTPRequestHandler):
                 payload = json.loads(body or b"")
                 if not isinstance(payload, dict) or payload.get("stream"):
                     raise ValueError()
+                # Ollama risponde a pezzi se «stream» manca: va chiesto esplicitamente false.
+                if upstream_base == OLLAMA and payload.get("stream") is not False:
+                    raise ValueError()
             except (ValueError, TypeError):
                 self.answer(400, b'{"error":"non-streaming JSON object required"}')
+                return
+            if upstream_base == OLLAMA and payload.get("model") not in self.server.ollama_models:
+                self.answer(403, b'{"error":"model not allowed"}')
                 return
         if not SLOTS.acquire(blocking=False):
             self.answer(429, b'{"error":"local model busy"}')
             return
         try:
-            request = Request("http://127.0.0.1:8090" + self.path, data=body,
+            request = Request(upstream_base + self.path, data=body,
                               headers={"Content-Type": "application/json"}, method=self.command)
             with urlopen(request, timeout=600) as upstream:
                 result = upstream.read(MAX_RESPONSE + 1)
@@ -104,10 +119,10 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main():
-    host, allowed, secret = configuration()
+    host, allowed, secret, models = configuration()
     server = ThreadingHTTPServer((host, 8091), Handler)
     server.daemon_threads = True
-    server.allowed, server.secret = allowed, secret
+    server.allowed, server.secret, server.ollama_models = allowed, secret, models
     server.serve_forever()
 
 

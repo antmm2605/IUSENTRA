@@ -20,6 +20,7 @@ def test_authentication_and_limits():
     server = bridge.ThreadingHTTPServer(("127.0.0.1", 0), bridge.Handler)
     server.allowed = {"127.0.0.1"}
     server.secret = "test-secret-only-" * 4
+    server.ollama_models = set()
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
     base = "http://127.0.0.1:" + str(server.server_port)
@@ -70,3 +71,55 @@ def test_configurazione_server_atomica_senza_perdere_impostazioni(tmp_path, monk
     backups=list(tmp_path.glob(".env.hetzner.before-private-lex-*"))
     assert len(backups)==1 and backups[0].read_text()=="OTHER_VALUE=preserved\nLLAMACPP_ENABLED=0\n"
     assert key not in capsys.readouterr().out
+
+
+def test_ollama_del_pc_solo_modelli_e_indirizzi_ammessi(monkeypatch):
+    """Voce e Lex AI del server usano la scheda grafica del PC (24/12/2026): solo chat e generazione non streaming,
+    solo i modelli ammessi, mai scaricare, cancellare o creare modelli."""
+    inoltrate = []
+
+    class Risposta:
+        status = 200
+
+        def __init__(self, request, timeout):
+            inoltrate.append(request.full_url)
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def read(self, n):
+            return b'{"ok":true}'
+
+    monkeypatch.setattr(bridge, "urlopen", Risposta)
+    server = bridge.ThreadingHTTPServer(("127.0.0.1", 0), bridge.Handler)
+    server.allowed = {"127.0.0.1"}
+    server.secret = "test-secret-only-" * 4
+    server.ollama_models = {"gemma3:4b"}
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    base = "http://127.0.0.1:" + str(server.server_port)
+    auth = {"Authorization": "Bearer " + server.secret}
+
+    def status(path, body=None, headers=auth):
+        try:
+            with urlopen(Request(base + path, data=body, headers=headers), timeout=3) as response:
+                return response.status
+        except HTTPError as error:
+            return error.code
+    try:
+        assert status("/api/chat", b'{"model":"gemma3:4b","stream":false}') == 200
+        assert status("/api/generate", b'{"model":"gemma3:4b","stream":false}') == 200
+        assert status("/api/ps") == 200
+        assert inoltrate[0] == "http://127.0.0.1:11434/api/chat"
+        assert status("/api/chat", b'{"model":"gemma3:4b","stream":false}', headers={}) == 401
+        assert status("/api/chat", b'{"model":"altro:70b","stream":false}') == 403
+        assert status("/api/generate", b'{"model":"gemma3:4b"}') == 400       # Ollama altrimenti risponde a pezzi
+        for vietato in ("/api/pull", "/api/delete", "/api/create", "/api/push", "/api/copy"):
+            assert status(vietato, b'{"model":"gemma3:4b","stream":false}') == 404
+    finally:
+        server.shutdown()
+        server.server_close()
+        thread.join(3)

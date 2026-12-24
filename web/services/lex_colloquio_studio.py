@@ -663,6 +663,7 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
 
     signer = context_signer()
     naturale.testi_liberi_dichiarati()  # una dichiarazione rimasta da un turno precedente non vale per questo
+    naturale.prepara()
     state = {}
     if token:
         try:
@@ -678,6 +679,15 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
     if interrupted and not _e_correzione(question):
         # Una domanda nuova detta sopra la voce di Lex («aspetta, e domani?») è una domanda nuova, con la stessa
         # conversazione; solo «no, intendevo…» o un numero di ruolo correggono la verifica interrotta (24/12/2026).
+        # Se Lex non aveva ancora risposto, il browser non ha il contesto nuovo: un seguito («e domani?») prende
+        # l'argomento dalla domanda interrotta.
+        if not state.get("topic"):
+            try:
+                argomento = topic(norm(interrupted), None)
+            except Clarify:
+                argomento = ""
+            if argomento:
+                state["topic"] = argomento
         interrupted = ""
     from web.services import lex_segretaria as segretaria
 

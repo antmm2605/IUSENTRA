@@ -1,3 +1,9 @@
+## 2.502.22 — Lex a voce sulla scheda grafica del PC, con ritorno automatico sul server
+
+- Lex parla: il modello della voce si carica in sottofondo a ogni turno; se era scarico non si sospende la voce naturale per 15 minuti ma si riprova dopo un minuto. La pausa lunga vale solo se il modello è caricato e non risponde in tempo.
+- Lex parla: una domanda di seguito detta prima che Lex abbia risposto («aspetta, e domani?») prende l'argomento dalla domanda interrotta.
+- Lex parla sul server: la voce naturale usa la scheda grafica del PC dello studio attraverso il ponte privato Tailscale già autorizzato (solo il server, con chiave, solo chat e generazione non streaming di modelli ammessi); se il PC è spento torna da sola sul motore del server.
+
 ## 2.502.21 — Lex a voce: si riformula solo ciò che dichiara i propri testi liberi
 
 - Quarta revisione di sicurezza: la voce si riformula solo se chi ha costruito la risposta (impegni, anagrafica) ha dichiarato, in questa stessa richiesta, i testi liberi che contiene; senza dichiarazione resta la frase dei dati. Si dichiarano esattamente i testi detti nelle cinque voci lette: titoli e luoghi di appuntamenti e scadenze, procedimento e ufficio delle udienze. Un testo dichiarato che non si ritrova nella risposta scarta la voce.

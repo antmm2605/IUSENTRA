@@ -19,6 +19,7 @@ from __future__ import annotations
 import logging
 import os
 import re
+import time
 import unicodedata
 
 import requests
@@ -101,6 +102,15 @@ def _indirizzo() -> str:
     return str(_resolve_runtime().get("base_url") or "http://127.0.0.1:11434").rstrip("/")
 
 
+def _destinazione() -> tuple[str, dict[str, str], bool]:
+    """Il PC dello studio (scheda grafica) se raggiungibile, altrimenti il motore del server: indirizzo,
+    intestazioni e se è il PC."""
+    from web.services.lex_pc_privato import disponibile
+
+    pc = disponibile()
+    return (pc[0], pc[1], True) if pc else (_indirizzo(), {}, False)
+
+
 def _attesa() -> float:
     try:
         return float(os.getenv("PCT_LEX_VOCE_NATURALE_ATTESA", "") or ATTESA_PREDEFINITA)
@@ -108,16 +118,87 @@ def _attesa() -> float:
         return ATTESA_PREDEFINITA
 
 
+# Riformulare una risposta intera richiede un modello veloce (scheda grafica). Sul server senza scheda grafica il modello
+# scrive circa 7 parole al secondo e una risposta richiede 10-20 s (prova a voce in produzione del 24/12/2026): se non
+# arriva entro pochi secondi, per un quarto d'ora Lex legge subito la frase dei dati, senza far aspettare l'avvocato.
+ATTESA_VOCE_PREDEFINITA = 4.0
+PAUSA_SE_LENTO = 900.0
+_lento_fino = 0.0
+
+
+def _attesa_voce() -> float:
+    try:
+        return float(os.getenv("PCT_LEX_VOCE_PARLA_ATTESA", "") or ATTESA_VOCE_PREDEFINITA)
+    except ValueError:
+        return ATTESA_VOCE_PREDEFINITA
+
+
+class _Lento(Exception):
+    """Il modello non ha risposto in tempo."""
+
+
+PAUSA_CARICAMENTO = 60.0
+_preparato_alle = 0.0
+
+
+def _caricato() -> bool | None:
+    """Il modello della voce è già in memoria? None se Ollama non risponde subito."""
+    try:
+        base, intestazioni, _ = _destinazione()
+        modelli = requests.get(f"{base}/api/ps", headers=intestazioni, timeout=1.5).json().get("models") or []
+    except (requests.RequestException, ValueError):
+        return None
+    return any(str(m.get("name") or m.get("model")) == _modello() for m in modelli)
+
+
+def _carica_in_sottofondo() -> None:
+    """Carica il modello senza far aspettare l'avvocato: chi interrompe la richiesta annullerebbe il caricamento."""
+    import threading
+
+    def carica():
+        try:
+            base, intestazioni, _ = _destinazione()
+            requests.post(f"{base}/api/generate", headers=intestazioni, timeout=180, json={
+                "model": _modello(), "stream": False, "keep_alive": os.getenv("PCT_LEX_VOCE_KEEP_ALIVE", "").strip() or "30m"})
+        except requests.RequestException as exc:
+            _log.warning("Modello della voce non caricato (%s)", type(exc).__name__)
+
+    threading.Thread(target=carica, name="lex-voce-carica", daemon=True).start()
+
+
+def prepara() -> None:
+    """All'inizio di ogni turno: se il modello della voce è scarico lo carica in sottofondo (al più ogni 30 s)."""
+    global _preparato_alle
+    adesso = time.monotonic()
+    if not attivo() or adesso < _lento_fino or adesso - _preparato_alle < 30:
+        return
+    _preparato_alle = adesso
+    # Sul server senza scheda grafica caricare il modello della voce toglierebbe dalla memoria quello di Lex AI.
+    if _destinazione()[2] and _caricato() is False:
+        _carica_in_sottofondo()
+
+
 def _chiama(messaggi: list[dict[str, str]], *, massimo: int, attesa: float) -> str | None:
     """Una risposta del modello locale, o None se non arriva in tempo: la conversazione non si blocca mai."""
     try:
-        risposta = requests.post(f"{_indirizzo()}/api/chat", timeout=attesa, json={
+        base, intestazioni, sul_pc = _destinazione()
+        risposta = requests.post(f"{base}/api/chat", headers=intestazioni, timeout=(1.5, attesa), json={
             "model": _modello(), "messages": messaggi, "stream": False,
             "keep_alive": os.getenv("PCT_LEX_VOCE_KEEP_ALIVE", "").strip() or "30m",
             "options": {"temperature": 0.3, "num_predict": massimo},
         })
         risposta.raise_for_status()
         return str((risposta.json().get("message") or {}).get("content") or "").strip() or None
+    except requests.ConnectionError as exc:  # anche ConnectTimeout: il PC non risponde, non è lento
+        _log.warning("Voce naturale di Lex non disponibile (%s)", type(exc).__name__)
+        if sul_pc:
+            from web.services.lex_pc_privato import segna_non_raggiungibile
+
+            segna_non_raggiungibile()
+        return None
+    except requests.Timeout as exc:
+        _log.warning("Voce naturale di Lex non disponibile (%s)", type(exc).__name__)
+        raise _Lento from exc
     except (requests.RequestException, ValueError) as exc:
         _log.warning("Voce naturale di Lex non disponibile (%s)", type(exc).__name__)
         return None
@@ -156,7 +237,10 @@ def capisci(domanda: str, storia: list) -> str | None:
     if not attivo() or not str(domanda or "").strip():
         return None
     messaggi = [{"role": "system", "content": _CAPISCI}, *_conversazione(storia), {"role": "user", "content": domanda}]
-    uscita = (_chiama(messaggi, massimo=40, attesa=_attesa()) or "").strip().strip("\"«»'.").splitlines()
+    try:
+        uscita = (_chiama(messaggi, massimo=40, attesa=_attesa()) or "").strip().strip("\"«»'.").splitlines()
+    except _Lento:
+        return None
     richiesta = uscita[0].strip() if uscita else ""
     if not richiesta or len(richiesta) > 120 or "NESSUNA" in richiesta.upper() or _ORDINI.search(richiesta):
         return None
@@ -264,7 +348,10 @@ def _scoperti(voce: str, segnaposto: dict[str, str]) -> str | None:
 
 def parla(domanda: str, dati: str, storia: list, liberi=()) -> str | None:
     """La risposta dei dati detta come in una telefonata, o None per lasciare quella dei dati."""
+    global _lento_fino
     if not attivo() or not str(dati or "").strip() or len(dati) > RISPOSTA_MASSIMA:
+        return None
+    if time.monotonic() < _lento_fino:
         return None
     if any(t and t not in dati for t in liberi or ()):
         return None  # un testo libero dichiarato che non si ritrova: nel dubbio la voce resta quella dei dati
@@ -274,7 +361,17 @@ def parla(domanda: str, dati: str, storia: list, liberi=()) -> str | None:
               if segnaposto else "")
     messaggi = [{"role": "system", "content": _PARLA + avviso}, *_conversazione(storia),
                 {"role": "user", "content": f"Domanda dell'avvocato: {domanda}\n\nDATI: {coperti}"}]
-    voce = _chiama(messaggi, massimo=220, attesa=_attesa())
+    try:
+        voce = _chiama(messaggi, massimo=220, attesa=_attesa_voce())
+    except _Lento:
+        if _caricato() is False:
+            # Era scarico: si carica in sottofondo e si riprova fra un minuto, senza far aspettare l'avvocato.
+            _lento_fino = time.monotonic() + PAUSA_CARICAMENTO
+            _carica_in_sottofondo()
+        else:
+            _lento_fino = time.monotonic() + PAUSA_SE_LENTO
+            _log.info("Voce naturale di Lex sospesa per %d minuti: il modello è troppo lento", PAUSA_SE_LENTO // 60)
+        return None
     if not voce:
         return None
     voce = _scoperti(re.sub(r"\s+", " ", voce.replace("*", "")).strip(), segnaposto)

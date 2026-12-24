@@ -312,3 +312,70 @@ def test_la_negazione_detta_su_un_udienza_deve_stare_nella_sua_frase():
 
 def test_articolo_davanti_a_vocale_dopo_il_segnaposto():
     assert naturale._scoperti("Lunedì scade il [T1].", {"[T1]": "appello"}) == "Lunedì scade l’appello."
+
+
+def test_modello_lento_fa_leggere_subito_la_frase_dei_dati(monkeypatch):
+    chiamate = []
+
+    def lento(messaggi, *, massimo, attesa):
+        chiamate.append(attesa)
+        raise naturale._Lento
+
+    monkeypatch.setattr(naturale, "attivo", lambda: True)
+    monkeypatch.setattr(naturale, "_chiama", lento)
+    monkeypatch.setattr(naturale, "_lento_fino", 0.0)
+    monkeypatch.setattr(naturale, "_caricato", lambda: True)
+    assert naturale.parla("domani?", DATI, []) is None
+    assert chiamate == [naturale.ATTESA_VOCE_PREDEFINITA]
+    # Nei turni seguenti il modello non si interpella: nessuna attesa per l'avvocato.
+    assert naturale.parla("e lunedì?", DATI, []) is None and len(chiamate) == 1
+    monkeypatch.setattr(naturale, "_lento_fino", 0.0)
+    assert naturale.parla("e lunedì?", DATI, []) is None and len(chiamate) == 2
+
+
+def test_capisci_lento_lascia_la_frase_alle_regole(monkeypatch):
+    monkeypatch.setattr(naturale, "attivo", lambda: True)
+    monkeypatch.setattr(naturale, "_chiama", lambda *a, **k: (_ for _ in ()).throw(naturale._Lento()))
+    assert naturale.capisci("mi dici come sono messo", []) is None
+
+
+def test_timeout_vero_diventa_lento(monkeypatch):
+    import requests
+
+    def scaduto(*a, **k):
+        raise requests.ReadTimeout()
+
+    monkeypatch.setattr(naturale.requests, "post", scaduto)
+    monkeypatch.setattr(naturale, "_indirizzo", lambda: "http://ollama:11434")
+    with pytest.raises(naturale._Lento):
+        naturale._chiama([], massimo=10, attesa=0.1)
+
+
+def test_modello_scarico_si_carica_in_sottofondo_e_si_riprova_presto(monkeypatch):
+    caricamenti = []
+    monkeypatch.setattr(naturale, "attivo", lambda: True)
+    monkeypatch.setattr(naturale, "_chiama", lambda *a, **k: (_ for _ in ()).throw(naturale._Lento()))
+    monkeypatch.setattr(naturale, "_caricato", lambda: False)
+    monkeypatch.setattr(naturale, "_carica_in_sottofondo", lambda: caricamenti.append(1))
+    monkeypatch.setattr(naturale, "_lento_fino", 0.0)
+    assert naturale.parla("domani?", DATI, []) is None
+    assert caricamenti == [1]
+    assert naturale._lento_fino - naturale.time.monotonic() <= naturale.PAUSA_CARICAMENTO
+
+
+def test_prepara_carica_il_modello_scarico_una_volta_ogni_30_secondi(monkeypatch):
+    caricamenti = []
+    monkeypatch.setattr(naturale, "attivo", lambda: True)
+    monkeypatch.setattr(naturale, "_caricato", lambda: False)
+    monkeypatch.setattr(naturale, "_carica_in_sottofondo", lambda: caricamenti.append(1))
+    monkeypatch.setattr(naturale, "_lento_fino", 0.0)
+    monkeypatch.setattr(naturale, "_preparato_alle", 0.0)
+    monkeypatch.setattr(naturale, "_destinazione", lambda: ("http://100.69.184.43:8091", {}, True))
+    naturale.prepara()
+    naturale.prepara()
+    assert caricamenti == [1]
+
+
+def test_seguito_detto_prima_della_risposta_eredita_l_argomento_interrotto(chiamata, modello):
+    esito = studio.dialogue("E domani invece?", "", interrupted="Che impegno la prossima settimana?")
+    assert esito["source"] == "Agenda e scadenziario" and esito["text"].startswith("Domani è libero")

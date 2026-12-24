@@ -1,3 +1,7 @@
+## 2.502.14 — Una riga di Lex non dipende più dal caso nella misura della copertura
+
+- La 2.502.13 è stata fermata dal confronto della copertura critica per una sola riga, `lex/bozza_atto.py` 247: lo scarto dei nomi di parte troppo corti, provato prima solo per caso da altre prove. Nel complesso la copertura era salita (91,0306% → 91,0315%). Una prova diretta (`creditore Al, debitore Beta srl`) ora la copre sempre.
+
 ## 2.502.13 — Il deploy si può ripetere anche quando OpenGA ha rinviato l'aggiornamento
 
 - Il 24/12/2026 «Re-run failed jobs» si è fermato su «Aggiorna inventario OpenGA». Al primo giro l'aggiornamento era stato rinviato e il contenitore candidato era rimasto fermo con il nome della revisione, così il secondo `docker run --name` trovava il nome occupato. Ora `deploy/openga/update_worker.py` rimuove quel candidato prima di ricrearlo, solo se è fermo, del componente OpenGA e della stessa revisione. In ogni altro caso si ferma senza rimuovere nulla.

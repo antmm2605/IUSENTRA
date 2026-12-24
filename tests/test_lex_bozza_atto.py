@@ -616,3 +616,12 @@ def test_fatto_con_i_fatti_di_merito_e_i_documenti_numerati():
     assert righe[:2] == ["1. Contratto di lavoro a tempo determinato dal 12/09/2024 al 30/06/2025 (doc. 1).",
                          "2. Diffida e messa in mora del 17/03/2026 (doc. 2, pag. 1)."]
     assert esito.documenti[:2] == ["Contratto 24-25.PDF", "Diffida.pdf"] and "Fattura n. 12/2026" in esito.documenti
+
+
+def test_nome_di_parte_troppo_corto_si_scarta():
+    """24/12/2026: la riga dei nomi troppo corti era provata solo per caso; il confronto di copertura la perdeva."""
+    from lex.bozza_atto import dati_dalla_domanda
+
+    dati = dati_dalla_domanda("creditore Al, debitore Beta srl, euro 1.000")
+    assert "Al" not in json.dumps(vars(dati), default=lambda o: getattr(o, "__dict__", str(o))).split('"')
+    assert "Beta srl" in json.dumps(vars(dati), default=lambda o: getattr(o, "__dict__", str(o)))

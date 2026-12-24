@@ -22,6 +22,25 @@ LLAMA_ROUTES = {("GET", "/v1/models"), ("POST", "/v1/chat/completions"), ("GET",
 # mai scaricare, creare, copiare o cancellare modelli.
 OLLAMA_ROUTES = {("GET", "/api/version"), ("GET", "/api/ps"), ("POST", "/api/chat"), ("POST", "/api/generate")}
 OLLAMA_MODELS = "gemma3:4b,iusentra-lex-v3:9b"
+# Il corpo verso Ollama si ricostruisce solo da questi campi: chiavi doppie o scritte diversamente («Model»)
+# non possono far leggere a Ollama un modello diverso da quello controllato.
+OLLAMA_FIELDS = {"model", "messages", "prompt", "system", "stream", "keep_alive", "options", "format", "think"}
+
+
+def ollama_body(raw, allowed_models):
+    """Corpo ricostruito per Ollama, oppure None se la richiesta non è ammessa."""
+    pairs = json.loads(raw or b"", object_pairs_hook=list)
+    if not isinstance(pairs, list):
+        return None
+    keys = [key for key, _value in pairs]
+    if len(set(keys)) != len(keys) or not set(keys) <= OLLAMA_FIELDS:
+        return None
+    payload = dict(pairs)
+    if payload.get("stream") is not False or not isinstance(payload.get("model"), str):
+        return None
+    if payload["model"] not in allowed_models:
+        return False
+    return json.dumps(payload).encode()
 
 
 def configuration():
@@ -84,19 +103,25 @@ class Handler(BaseHTTPRequestHandler):
             return
         self.connection.settimeout(15)
         body = self.rfile.read(size) if size else None
-        if self.command == "POST":
+        if self.command == "POST" and upstream_base == OLLAMA:
+            try:
+                rebuilt = ollama_body(body, self.server.ollama_models)
+            except (ValueError, TypeError):
+                rebuilt = None
+            if rebuilt is None:
+                self.answer(400, b'{"error":"non-streaming JSON object required"}')
+                return
+            if rebuilt is False:
+                self.answer(403, b'{"error":"model not allowed"}')
+                return
+            body = rebuilt
+        elif self.command == "POST":
             try:
                 payload = json.loads(body or b"")
                 if not isinstance(payload, dict) or payload.get("stream"):
                     raise ValueError()
-                # Ollama risponde a pezzi se «stream» manca: va chiesto esplicitamente false.
-                if upstream_base == OLLAMA and payload.get("stream") is not False:
-                    raise ValueError()
             except (ValueError, TypeError):
                 self.answer(400, b'{"error":"non-streaming JSON object required"}')
-                return
-            if upstream_base == OLLAMA and payload.get("model") not in self.server.ollama_models:
-                self.answer(403, b'{"error":"model not allowed"}')
                 return
         if not SLOTS.acquire(blocking=False):
             self.answer(429, b'{"error":"local model busy"}')

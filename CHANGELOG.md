@@ -1,3 +1,7 @@
+## 2.502.23 — Ponte privato del PC: a Ollama arriva solo la richiesta ricostruita
+
+- Il ponte Tailscale del PC non inoltra più i byte ricevuti per le richieste a Ollama: ricostruisce il corpo dai soli campi ammessi (modello, messaggi, testo, opzioni, durata in memoria). Chiavi doppie, chiavi scritte diversamente («Model») o campi non previsti si rifiutano, così il modello controllato è sempre quello che Ollama esegue.
+
 ## 2.502.22 — Lex a voce sulla scheda grafica del PC, con ritorno automatico sul server
 
 - Lex parla: il modello della voce si carica in sottofondo a ogni turno; se era scarico non si sospende la voce naturale per 15 minuti ma si riprova dopo un minuto. La pausa lunga vale solo se il modello è caricato e non risponde in tempo.

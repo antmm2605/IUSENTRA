@@ -123,3 +123,51 @@ def test_ollama_del_pc_solo_modelli_e_indirizzi_ammessi(monkeypatch):
         server.shutdown()
         server.server_close()
         thread.join(3)
+
+
+def test_ollama_del_pc_inoltra_solo_campi_ammessi_ricostruiti(monkeypatch):
+    """Chiavi doppie o in maiuscolo («Model») non devono far arrivare a Ollama un modello diverso da quello
+    controllato: il corpo si ricostruisce dai soli campi ammessi."""
+    import json as _json
+    corpi = []
+
+    class Risposta:
+        status = 200
+
+        def __init__(self, request, timeout):
+            corpi.append(request.data)
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def read(self, n):
+            return b"{}"
+
+    monkeypatch.setattr(bridge, "urlopen", Risposta)
+    server = bridge.ThreadingHTTPServer(("127.0.0.1", 0), bridge.Handler)
+    server.allowed, server.secret, server.ollama_models = {"127.0.0.1"}, "test-secret-only-" * 4, {"gemma3:4b"}
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    base = "http://127.0.0.1:" + str(server.server_port)
+    auth = {"Authorization": "Bearer " + server.secret}
+
+    def status(body):
+        try:
+            with urlopen(Request(base + "/api/chat", data=body, headers=auth), timeout=3) as response:
+                return response.status
+        except HTTPError as error:
+            return error.code
+    try:
+        assert status(b'{"model":"gemma3:4b","Model":"altro:70b","stream":false}') == 400
+        assert status(b'{"model":"altro:70b","model":"gemma3:4b","stream":false}') == 400   # chiave doppia
+        assert status(b'{"model":["gemma3:4b"],"stream":false}') == 400
+        assert status(b'{"model":"gemma3:4b","stream":false,"raw":true}') == 400
+        assert status(b'{"model":"gemma3:4b","stream":false,"messages":[],"keep_alive":"30m"}') == 200
+        assert _json.loads(corpi[-1]) == {"model": "gemma3:4b", "stream": False, "messages": [], "keep_alive": "30m"}
+    finally:
+        server.shutdown()
+        server.server_close()
+        thread.join(3)

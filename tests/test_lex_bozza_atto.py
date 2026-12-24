@@ -625,3 +625,12 @@ def test_nome_di_parte_troppo_corto_si_scarta():
     dati = dati_dalla_domanda("creditore Al, debitore Beta srl, euro 1.000")
     assert "Al" not in json.dumps(vars(dati), default=lambda o: getattr(o, "__dict__", str(o))).split('"')
     assert "Beta srl" in json.dumps(vars(dati), default=lambda o: getattr(o, "__dict__", str(o)))
+
+
+def test_assistito_diverso_dal_cliente_del_fascicolo_vale_l_anagrafica():
+    """24/12/2026: l'avviso del cliente diverso era provato solo per caso; il confronto di copertura lo perdeva."""
+    bozza = componi_bozza("Preparami una procura alle liti per il cliente Giulia Neri", "CIV_PROC_001",
+                          fascicolo=_fascicolo(nome_cliente="Alfa Costruzioni S.r.l."), cliente=_cliente(),
+                          config=CONFIG, oggi=OGGI)
+    assert any("La domanda indica «Giulia Neri», ma il cliente del fascicolo è" in a for a in bozza.avvertenze)
+    assert "Giulia Neri" not in bozza.testo

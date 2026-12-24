@@ -1,3 +1,7 @@
+## 2.502.15 — Anche l'avviso del cliente diverso ha la sua prova diretta
+
+- Confrontando le misure di due giri sulla stessa versione, solo due righe di `lex/bozza_atto.py` cambiavano da un giro all'altro: la 247 (nomi di parte troppo corti, coperta nella 2.502.14) e la 554 (la domanda indica un assistito diverso dal cliente del fascicolo). Ora ha anche la 554 una prova diretta. Il giro della 2.502.14 non è partito per un secondo motivo, esterno: Docker Hub ha rifiutato lo scaricamento di PostgreSQL per un limite di traffico.
+
 ## 2.502.14 — Una riga di Lex non dipende più dal caso nella misura della copertura
 
 - La 2.502.13 è stata fermata dal confronto della copertura critica per una sola riga, `lex/bozza_atto.py` 247: lo scarto dei nomi di parte troppo corti, provato prima solo per caso da altre prove. Nel complesso la copertura era salita (91,0306% → 91,0315%). Una prova diretta (`creditore Al, debitore Beta srl`) ora la copre sempre.

@@ -1,3 +1,7 @@
+## 2.502.12 — Più tempo alle parti della copertura critica
+
+- Le prove sono ripartite fra le 12 parti per numero, non per durata. Con il test della voce aggiunto, due prove lente della ricerca globale (74 e 47 secondi già sul PC) sono finite nella parte 6, che su GitHub ha superato i 16 minuti ed è stata annullata. Ogni parte, sia della candidata sia della baseline, ha ora 20 minuti, e pytest al suo interno 15.
+
 ## 2.502.11 — Il test del modello della voce entra nella misura della copertura critica
 
 - La 2.502.10 non era stata pubblicata: le righe nuove sul modello della voce risultavano non provate nella misura della copertura critica, perché il loro test non era nell'elenco. Ora `tests/test_lex_modello_voce.py` fa parte della suite `coverage-critical`.

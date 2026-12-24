@@ -1049,7 +1049,8 @@ jobs:
       - quality
       - governance
       - critical-coverage-environment
-    timeout-minutes: 16
+    # 24/12/2026: la ripartizione è per numero di prove; due prove lente della ricerca globale nella stessa parte la portavano oltre i 16 minuti.
+    timeout-minutes: 20
     strategy:
       fail-fast: false
       matrix:
@@ -1116,7 +1117,7 @@ jobs:
             --suite-shard ${{ matrix.shard }} \
             --suite-total-shards 12 \
             --suite-subdivide-items \
-            --timeout-minutes 12 \
+            --timeout-minutes 15 \
             -- \
             --cov=lex \
             --cov=pct.auth \
@@ -1156,7 +1157,7 @@ jobs:
     name: Baseline copertura critica parte ${{ matrix.shard }}/12
     runs-on: ubuntu-26.04
     needs: critical-coverage-environment
-    timeout-minutes: 18
+    timeout-minutes: 20
     strategy:
       fail-fast: false
       matrix:
@@ -1214,7 +1215,7 @@ jobs:
           # Stesso limite di 12 minuti per entrambe le misure, senza cambiare i test o il confronto.
           PYTHONPATH="$PWD" python scripts/run_pytest_phases.py \
             --suite coverage-critical --suite-shard ${{ matrix.shard }} --suite-total-shards 12 \
-            --suite-subdivide-items --timeout-minutes 12 -- \
+            --suite-subdivide-items --timeout-minutes 15 -- \
             --cov=lex --cov=pct.auth --cov=pct.storage --cov=pct.storage_postgres \
             --cov=pct.telematico_repository --cov=pct.telematico_workflow \
             --cov-config=config/coverage-critical.ini --cov-report=

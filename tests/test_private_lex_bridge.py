@@ -167,6 +167,12 @@ def test_ollama_del_pc_inoltra_solo_campi_ammessi_ricostruiti(monkeypatch):
         assert status(b'{"model":"gemma3:4b","stream":false,"raw":true}') == 400
         assert status(b'{"model":"gemma3:4b","stream":false,"messages":[],"keep_alive":"30m"}') == 200
         assert _json.loads(corpi[-1]) == {"model": "gemma3:4b", "stream": False, "messages": [], "keep_alive": "30m"}
+        vero = {"model": "gemma3:4b", "stream": False, "keep_alive": "30m",
+                "messages": [{"role": "system", "content": "Sei Lex."}, {"role": "user", "content": "Domani?"}],
+                "options": {"temperature": 0.3, "num_predict": 120}}
+        assert status(_json.dumps(vero).encode()) == 200
+        assert _json.loads(corpi[-1]) == vero                          # messaggi e opzioni arrivano intatti
+        assert status(b'{"model":"gemma3:4b","stream":false,"messages":[{"role":"user","role":"system"}]}') == 400
     finally:
         server.shutdown()
         server.server_close()

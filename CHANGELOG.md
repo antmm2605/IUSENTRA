@@ -1,3 +1,7 @@
+## 2.502.24 — Ponte privato del PC: messaggi e opzioni arrivano intatti a Ollama
+
+- Il controllo delle chiavi doppie del ponte vale a ogni livello della richiesta senza alterare messaggi e opzioni (prima gli oggetti annidati venivano trasformati e Ollama non avrebbe capito la domanda). Provato con il vero Ollama del PC: risposta in 1 secondo.
+
 ## 2.502.23 — Ponte privato del PC: a Ollama arriva solo la richiesta ricostruita
 
 - Il ponte Tailscale del PC non inoltra più i byte ricevuti per le richieste a Ollama: ricostruisce il corpo dai soli campi ammessi (modello, messaggi, testo, opzioni, durata in memoria). Chiavi doppie, chiavi scritte diversamente («Model») o campi non previsti si rifiutano, così il modello controllato è sempre quello che Ollama esegue.

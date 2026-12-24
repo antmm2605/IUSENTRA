@@ -27,15 +27,19 @@ OLLAMA_MODELS = "gemma3:4b,iusentra-lex-v3:9b"
 OLLAMA_FIELDS = {"model", "messages", "prompt", "system", "stream", "keep_alive", "options", "format", "think"}
 
 
+def unique_keys(pairs):
+    """Oggetto JSON senza chiavi doppie, a ogni livello."""
+    result = dict(pairs)
+    if len(result) != len(pairs):
+        raise ValueError("duplicate key")
+    return result
+
+
 def ollama_body(raw, allowed_models):
     """Corpo ricostruito per Ollama, oppure None se la richiesta non è ammessa."""
-    pairs = json.loads(raw or b"", object_pairs_hook=list)
-    if not isinstance(pairs, list):
+    payload = json.loads(raw or b"", object_pairs_hook=unique_keys)
+    if not isinstance(payload, dict) or not set(payload) <= OLLAMA_FIELDS:
         return None
-    keys = [key for key, _value in pairs]
-    if len(set(keys)) != len(keys) or not set(keys) <= OLLAMA_FIELDS:
-        return None
-    payload = dict(pairs)
     if payload.get("stream") is not False or not isinstance(payload.get("model"), str):
         return None
     if payload["model"] not in allowed_models:

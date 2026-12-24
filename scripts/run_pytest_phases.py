@@ -269,6 +269,7 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
     ),
     "coverage-critical": (
         REPO_ROOT / "tests" / "test_voice_demo_critical.py",
+        REPO_ROOT / "tests" / "test_lex_modello_voce.py",
         REPO_ROOT / "tests" / "test_voice_demo_identity.py",
         REPO_ROOT / "tests" / "test_voice_demo_release.py",
         REPO_ROOT / "tests" / "test_voice_demo_turn.py",

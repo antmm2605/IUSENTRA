@@ -1,3 +1,7 @@
+## 2.502.11 — Il test del modello della voce entra nella misura della copertura critica
+
+- La 2.502.10 non era stata pubblicata: le righe nuove sul modello della voce risultavano non provate nella misura della copertura critica, perché il loro test non era nell'elenco. Ora `tests/test_lex_modello_voce.py` fa parte della suite `coverage-critical`.
+
 ## 2.502.10 — Lex a voce usa un modello più piccolo, tenuto in memoria
 
 - Sul server, che non ha scheda video, il modello principale `iusentra-lex-v3:9b` impiegava circa 20 secondi a caricarsi e oltre 60 secondi per una domanda a voce, per cui «Lex parla» rispondeva sempre «tempo scaduto» (misura del 24/12/2026). A voce, sia con la chiamata dalla chat sia con il colloquio della scrivania, Lex usa ora `gemma3:4b`, tenuto in memoria per 30 minuti (`PCT_LEX_VOCE_MODELLO`, `PCT_LEX_VOCE_KEEP_ALIVE`). La chat scritta resta sul modello principale.

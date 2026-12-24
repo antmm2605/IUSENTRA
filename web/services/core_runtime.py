@@ -65,7 +65,8 @@ def build_core_runtime(app: Flask, cfg: dict[str, Any]) -> dict[str, Any]:
         else legacy_sqlite_text in ("1", "true", "yes")
     )
     app.config["PCT_DATA_ROOT"] = data_root
-    app.config["DATA_DIR"] = str(cfg.get("DATA_DIR") or os.getenv("IUSENTRA_DATA_DIR") or data_root).strip()
+    # IUSENTRA_DATA_DIR è il percorso sul server per i volumi: nel contenitore vale PCT_DATA_ROOT (24/12/2026).
+    app.config["DATA_DIR"] = str(cfg.get("DATA_DIR") or data_root).strip()
     app.config["AGENDA_DB"] = cfg.get(
         "AGENDA_DB", os.getenv("PCT_AGENDA_DB", "./agenda/appuntamenti.json")
     )

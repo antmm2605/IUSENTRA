@@ -96,14 +96,14 @@ def verify_release_containers(expected_image):
             raise RuntimeError(f"Immagine non aggiornata: {service}")
         if service == "app" and container["Name"] != "/iusentra-app":
             raise RuntimeError("Nome container applicativo non canonico")
-        if service == "app" and expected_web_user(os.environ) == "100:101":
+        if service in ("app", "scheduler-worker", "ocr-worker") and expected_web_user(os.environ) == "100:101":
             if container["Config"].get("User") != "100:101":
-                raise RuntimeError("Il servizio web non usa l'identità di release attesa")
+                raise RuntimeError(f"Il servizio {service} non usa l'identità di release attesa")
             cmd = ["docker", "exec", ids[0], "id"]
             effective_uid = subprocess.check_output([*cmd, "-u"], text=True).strip()
             effective_gid = subprocess.check_output([*cmd, "-g"], text=True).strip()
             if (effective_uid, effective_gid) != ("100", "101"):
-                raise RuntimeError("Il servizio web non è in esecuzione come utente applicativo")
+                raise RuntimeError(f"Il servizio {service} non è in esecuzione come utente applicativo")
         healthy = healthy and container.get("State", {}).get("Health", {}).get("Status") == "healthy"
     return healthy
 

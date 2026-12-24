@@ -8,7 +8,7 @@ x-iusentra-logging: &iusentra-logging
 
 x-iusentra-env: &iusentra-env
   TZ: ${TZ:-Europe/Rome}
-  # Identità dell'app (uid:gid): i worker la usano per lasciare leggibili all'app i file che scrivono.
+  # Identità dell'app (uid:gid), usata anche come utente di scheduler e OCR.
   IUSENTRA_WEB_UID_GID: ${IUSENTRA_WEB_UID_GID:-0:0}
   # Lex a voce: modello più piccolo tenuto in memoria (24/12/2026; il 9B solo su processore superava i 60 s).
   PCT_LEX_VOCE_MODELLO: ${PCT_LEX_VOCE_MODELLO:-gemma3:4b}
@@ -288,6 +288,8 @@ services:
   scheduler-worker:
     # Il worker non è il processo 1: il guardiano (pct/scheduler_guardiano.py) può chiuderlo se il battito si ferma.
     init: true
+    # Stessa identità dell'app (24/12/2026): da root il worker ricreava file che l'app non poteva leggere.
+    user: "${IUSENTRA_WEB_UID_GID:-0:0}"
     image: ${IUSENTRA_APP_IMAGE:-iusentra-scheduler-worker}
     build:
       context: ../..
@@ -323,6 +325,8 @@ services:
 
   # ── Core: Worker OCR ─────────────────────────────────────────────────────────
   ocr-worker:
+    # Stessa identità dell'app (24/12/2026), come lo scheduler.
+    user: "${IUSENTRA_WEB_UID_GID:-0:0}"
     image: ${IUSENTRA_APP_IMAGE:-iusentra-ocr-worker}
     build:
       context: ../..

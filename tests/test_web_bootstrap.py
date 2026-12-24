@@ -1962,3 +1962,21 @@ def test_controllore_letture_e_originali_notificati_restano_moduli_governabili()
         path = REPO_ROOT / name
         assert path.is_file(), name
         assert len(path.read_text(encoding="utf-8").splitlines()) <= maximum, name
+
+
+def test_cartella_dati_nel_contenitore_e_quella_della_radice_dati(tmp_path: Path, monkeypatch):
+    """24/12/2026: IUSENTRA_DATA_DIR è il percorso sul server (/opt/iusentra/data), usato solo per i volumi del compose.
+
+    Arriva anche nel contenitore con l'env_file: DATA_DIR non deve preferirlo a PCT_DATA_ROOT (/data), altrimenti il
+    catalogo CeRDEF cercava /opt/iusentra/data/search, che nel contenitore non esiste.
+    """
+    _write_studio_config(tmp_path / "config" / "studio.json")
+    cfg = _cfg_web(tmp_path)
+    cfg.pop("DATA_DIR", None)
+    cfg.pop("PCT_DATA_ROOT", None)
+    monkeypatch.setenv("PCT_DATA_ROOT", str(tmp_path))
+    monkeypatch.setenv("IUSENTRA_DATA_DIR", "/opt/iusentra/data-del-server")
+
+    app = create_app(cfg)
+
+    assert app.config["DATA_DIR"] == str(tmp_path)

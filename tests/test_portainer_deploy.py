@@ -233,11 +233,14 @@ def test_impostazioni_recupero_notturno_arrivano_al_git_stack(name, value):
     assert "UNRELATED_PRIVATE_VALUE" not in values
 
 
-def test_unprivileged_web_is_opt_in_for_app_only(monkeypatch):
+def test_unprivileged_web_is_opt_in_for_app_and_workers(monkeypatch):
     compose = (Path(__file__).parents[1] / deploy.COMPOSE).read_text()
-    # Una volta come utente dell'app, una volta come variabile per i worker (solo informativa, non cambia il loro utente).
-    assert compose.count("IUSENTRA_WEB_UID_GID") == 3
-    assert compose.count("user: \"${IUSENTRA_WEB_UID_GID") == 1
+    # 24/12/2026: app, scheduler e OCR con la stessa identità (i worker da root ricreavano file non leggibili all'app).
+    assert compose.count("user: \"${IUSENTRA_WEB_UID_GID:-0:0}\"") == 3
+    for servizio, successivo in (("scheduler-worker", "ocr-worker"), ("ocr-worker", None)):
+        blocco = compose.split(f"\n  {servizio}:", 1)[1]
+        blocco = blocco.split(f"\n  {successivo}:", 1)[0] if successivo else blocco.split("\n  # ", 1)[0]
+        assert 'user: "${IUSENTRA_WEB_UID_GID:-0:0}"' in blocco
     assert "  IUSENTRA_WEB_UID_GID: ${IUSENTRA_WEB_UID_GID:-0:0}" in compose.split("\nservices:", 1)[0]
     assert 'user: "${IUSENTRA_WEB_UID_GID:-0:0}"' in (
         compose.split("\n  app:", 1)[1].split("\n  scheduler-worker:", 1)[0])
@@ -262,11 +265,11 @@ def test_unprivileged_web_readiness_requires_effective_identity(monkeypatch, web
         if args[1] == "ps":
             return args[-1].split("=")[-1]
         if args[1] == "exec":
-            assert args[2:4] == ["app", "id"]
+            assert args[2] in {"app", "scheduler-worker", "ocr-worker"} and args[3] == "id"
             return ids[0] if args[-1] == "-u" else ids[1]
         service = args[-1]
         return json.dumps([{"Name": "/iusentra-app", "Image": "sha",
-                            "Config": {"User": web_config if service == "app" else "0:0"},
+                            "Config": {"User": web_config if service != "static-assets" else "iusentra"},
                             "State": {"Health": {"Status": "healthy"}}}])
 
     monkeypatch.setattr(deploy.subprocess, "check_output", docker)

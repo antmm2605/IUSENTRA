@@ -1,3 +1,8 @@
+## 2.502.17 — Scheduler e OCR con l'utente dell'app; cartella dati giusta nel contenitore
+
+- Scheduler e lettore OCR giravano come root: prima di lasciare root, l'avvio prova a scrivere nelle prime cartelle di `/data`, fra cui quelle di PostgreSQL, Redis, MinIO e Ollama, che sono di altri servizi, e la prova falliva sempre. Ricreavano così file che l'app non poteva modificare (24/12/2026: `fascicoli.json`). Ora il compose li avvia con la stessa identità dell'app (`IUSENTRA_WEB_UID_GID`), e il deploy verifica l'utente effettivo di tutti e tre i servizi.
+- Nel contenitore `DATA_DIR` preferiva `IUSENTRA_DATA_DIR`, che è il percorso sul server per i volumi (`/opt/iusentra/data`), a `PCT_DATA_ROOT` (`/data`). Per questo l'aggiornamento del catalogo storico CeRDEF falliva con «No such file or directory: '/opt/iusentra/data/search'».
+
 ## 2.502.16 — Storybook aspetta che il gestore dei pacchetti sia libero
 
 - Nella CI del frontend il primo tentativo di installare le librerie di Chromium aveva superato i 150 secondi ed era stato interrotto. L'apt-get partito come root restava però al lavoro con il blocco di dpkg, e il secondo tentativo falliva subito («Could not get lock /var/lib/dpkg/lock-frontend»). Ora prima di ogni tentativo si aspetta che il blocco sia libero (fino a 5 minuti). I tentativi sono 3, da 300 secondi ciascuno, e il job ha 30 minuti.

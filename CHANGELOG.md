@@ -1,3 +1,9 @@
+## 2.502.20 — Lex a voce: titoli di scadenze e appuntamenti nascosti al modello
+
+- Terza revisione di sicurezza: i titoli e i luoghi di scadenze e appuntamenti sono testi liberi, a volte creati dalle PEC in arrivo. Il modello che riformula la risposta non li legge più: vede segnaposto ([T1], [T2]…) che il software rimette identici dopo; se il modello ne toglie o ne inventa uno, la voce si scarta e resta la frase dei dati. L'articolo davanti a vocale si corregge («l’appello»).
+- La guardia dei fatti controlla negazioni, annullamenti e rinvii frase per frase: detti su un'udienza (numero di ruolo, orario), devono stare nella frase dei dati della stessa udienza. Radici in più: annullamento, rinvio, posticipo, anticipo.
+- Prova con l'audio vero (24/12/2026): impegni, interruzione «e domani?», anagrafica, frase libera e congedo hanno tutti la risposta giusta e naturale, ciascuna in 1-3 secondi.
+
 ## 2.502.19 — Lex a voce: il modello propone solo letture e non riceve i testi delle PEC
 
 - Revisione di sicurezza della 2.502.18. La frase riformulata dal modello locale si usa solo se è una delle richieste di lettura previste (impegni, udienze, appuntamenti, scadenze, PEC, anagrafica, recapiti, fascicoli, depositi, «continua»): un «sì», una conferma o un ordine non diventano mai la domanda dell'avvocato. Con una conferma o un'operazione in sospeso il modello non viene interpellato, e per ogni frase lo si interpella una volta sola.

@@ -131,3 +131,8 @@ def test_cosa_devo_fare_per_un_atto_resta_una_domanda_per_lex_ai(monkeypatch):
     monkeypatch.setattr(studio, "ponte_attivo", lambda: True)
     assert studio._materia_per_lex_ai("cosa devo fare per impugnare la sentenza", {})
     assert not studio._materia_per_lex_ai("cosa devo fare la settimana dopo", {})
+
+
+def test_impegni_passa_titoli_e_pratiche_come_testi_liberi(agenda):
+    testo, _, stato = studio.resolve("che impegni ho la prossima settimana", {}, "")
+    assert stato["_testi_liberi"] and all(t in testo for t in stato["_testi_liberi"])

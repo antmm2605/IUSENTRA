@@ -769,11 +769,12 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
             if not pause_voice:
                 state["repair"] = {"kind": kind, "attempt": attempt}
     # La risposta dei dati detta come in una telefonata; resta quella dei dati se la guardia dei fatti la scarta.
+    liberi = state.pop("_testi_liberi", None) or []
     # Si riformulano solo le risposte costruite dai dati strutturati dello studio; PEC, documenti e atti li scrive
     # qualcun altro e si leggono come sono (revisione di sicurezza del 24/12/2026).
     naturale_detto = None if (lex_ai or pause_voice or state.get("conferma_lex") or text.startswith("Riassunto di ")
                               or state.get("atto") or (source or "") not in naturale.FONTI_RIFORMULABILI) \
-        else naturale.parla(question, text, storia)
+        else naturale.parla(question, text, storia, liberi)
     voice = lex_ai[1] if lex_ai else colloquio_parlato(naturale_detto or text)
     if not lex_ai:
         # Codici fiscali, IBAN e targhe si leggono lettera per lettera solo se la domanda lo chiede.
@@ -1160,7 +1161,7 @@ def impegni(q, question, state, now, case, client):
                   else "la settimana scorsa" if "scors" in q else "questa settimana")
     else:
         quando = f"dal {start:%d/%m/%Y} al {end:%d/%m/%Y}"
-    voci = []
+    voci, liberi = [], []
     for udienze in ((True, False) if db.allowed("agenda.leggi") else ()):
         for e in db.appointments(start, end, udienze):
             if udienze and written_hearing(e):
@@ -1173,13 +1174,17 @@ def impegni(q, question, state, now, case, client):
                 cosa = "udienza " + ", ".join(filter(None, (short(e.procedimento), short(e.tribunale, 60))))
             else:
                 cosa = short(e.titolo) + (f" in {short(getattr(e, 'luogo', ''))}" if getattr(e, "luogo", "") else "")
+                liberi += [short(e.titolo), short(getattr(e, "luogo", "") or "")]
             voci.append((e.data_ora_dt.date(), e.data_ora_dt.strftime("%H:%M"), cosa.strip(", ")))
     if db.allowed("scadenziario.leggi"):
         for due, item in db.deadlines(start, end, case.id if case else "", client.id if client else ""):
             titolo = short(str(item.titolo).split(" — ")[0])
+            # La pratica («per Mario Rossi, RG 166/2026») resta visibile: nomi e numeri li verifica la guardia dei fatti.
+            liberi.append(titolo[:1].lower() + titolo[1:])
             voci.append((due, "", "scade " + titolo[:1].lower() + titolo[1:] + ("" if case else _di_quale_pratica(item))
                          + (", termine perentorio" if item.perentorio else "")))
-    stato = dict(state, topic="impegni")
+    # Titoli e luoghi sono testi liberi, a volte scritti da chi ha mandato la PEC: il modello non li legge mai.
+    stato = dict(state, topic="impegni", _testi_liberi=[t for t in dict.fromkeys(liberi) if t][:20])
     agenda, scadenze = db.allowed("agenda.leggi"), db.allowed("scadenziario.leggi")
     fonte = "Agenda e scadenziario" if agenda and scadenze else "Agenda" if agenda else "Scadenziario"
     if not voci:

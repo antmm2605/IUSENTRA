@@ -40,7 +40,8 @@ _FORME_DI_LETTURA = re.compile(
 # Fonti costruite dai dati strutturati dello studio: solo le loro risposte si riformulano.
 FONTI_RIFORMULABILI = ("Agenda e scadenziario", "Agenda", "Scadenziario", "Anagrafica")
 _NEGAZIONI = re.compile(r"\b(?:non|nessun\w*|niente|liber\w*)\b")
-_ESITI = ("annullat", "rinviat", "revocat", "soppress", "cancellat", "saltat", "sospes", "differit", "spostat")
+_ESITI = ("annull", "rinvi", "revoc", "soppress", "cancellat", "saltat", "sospes", "differi", "spostat", "posticip",
+          "anticip")
 
 _INIZI_COMUNI = set("""allora poi infine inoltre ecco si sì no certo bene ok vuole desidera le la il lo gli ha c'è ci
 per in nella nel non mi ma e quindi oggi domani dopodomani lunedì martedì mercoledì giovedì venerdì sabato domenica
@@ -171,6 +172,23 @@ def capisci(domanda: str, storia: list) -> str | None:
     return richiesta
 
 
+def _esiti_per_frase(voce: str, dati: str) -> bool:
+    """Una negazione o un annullamento detto su un'udienza (RG, orario) deve stare nella frase dei dati della stessa."""
+    frasi_dati = [_piano(f) for f in re.split(r"(?<=[.;:?!])\s+", dati)]
+    for frase in re.split(r"(?<=[.;:?!])\s+", voce):
+        piana = _piano(frase)
+        esiti = [r for r in _ESITI if re.search(rf"\b{r}\w*", piana)] + (["nega"] if _NEGAZIONI.search(piana) else [])
+        if not esiti:
+            continue
+        for token in re.findall(r"\d{1,7}/\d{4}|\d{1,2}:\d{2}", frase):
+            stesse = [f for f in frasi_dati if _piano(token) in f]
+            for esito in esiti:
+                prova = _NEGAZIONI if esito == "nega" else re.compile(rf"\b{esito}\w*")
+                if stesse and not any(prova.search(f) for f in stesse):
+                    return False
+    return True
+
+
 def _fedele(voce: str, dati: str, domanda: str) -> bool:
     """La voce dice solo ciò che i dati dicono: numeri, nomi, «perentorio» e negazioni."""
     fonte = f"{dati} {domanda}"
@@ -202,23 +220,48 @@ def _fedele(voce: str, dati: str, domanda: str) -> bool:
         return False
     if _NEGAZIONI.search(piano_voce) and not _NEGAZIONI.search(piano_dati):
         return False
+    if not _esiti_per_frase(voce, dati):
+        return False
     # Annullamenti e rinvii: ogni radice detta deve stare nei dati, e una negazione non la giustifica.
     if any(re.search(rf"\b{radice}\w*", piano_voce) and not re.search(rf"\b{radice}\w*", piano_dati) for radice in _ESITI):
         return False
     return len(voce) <= max(len(dati) * 1.6, len(dati) + 200)
 
 
-def parla(domanda: str, dati: str, storia: list) -> str | None:
+def _coperti(dati: str, liberi) -> tuple[str, dict[str, str]]:
+    """Titoli, luoghi e pratiche (testi liberi, anche scritti da chi manda una PEC) diventano segnaposto."""
+    segnaposto = {}
+    for testo in sorted({t.strip() for t in liberi or () if t and t.strip() and t.strip() in dati}, key=len, reverse=True):
+        chiave = f"[T{len(segnaposto) + 1}]"
+        dati, segnaposto[chiave] = dati.replace(testo, chiave), testo
+    return dati, segnaposto
+
+
+def _scoperti(voce: str, segnaposto: dict[str, str]) -> str | None:
+    """Rimette i testi originali; None se il modello ha inventato, tolto o alterato un segnaposto."""
+    if set(re.findall(r"\[T\d+\]", voce)) != set(segnaposto):
+        return None
+    for chiave, testo in segnaposto.items():
+        voce = voce.replace(chiave, testo)
+    # Il modello non vede il nome dietro il segnaposto e può sbagliare l'articolo: «il appello» diventa «l’appello».
+    return re.sub(r"\b([Ii]l|[Ll]o) (?=[aeiouàèéìòùAEIOU])", lambda m: ("L" if m.group(1)[0].isupper() else "l") + "’", voce)
+
+
+def parla(domanda: str, dati: str, storia: list, liberi=()) -> str | None:
     """La risposta dei dati detta come in una telefonata, o None per lasciare quella dei dati."""
     if not attivo() or not str(dati or "").strip() or len(dati) > RISPOSTA_MASSIMA:
         return None
-    messaggi = [{"role": "system", "content": _PARLA}, *_conversazione(storia),
-                {"role": "user", "content": f"Domanda dell'avvocato: {domanda}\n\nDATI: {dati}"}]
+    coperti, segnaposto = _coperti(dati, liberi)
+    avviso = ("\n\nI segnaposto come [T1] sono il nome di una scadenza o di un appuntamento: ripetili identici, ciascuno "
+              "una volta, al posto giusto (per esempio «lunedì 28 scade [T1]»)."
+              if segnaposto else "")
+    messaggi = [{"role": "system", "content": _PARLA + avviso}, *_conversazione(storia),
+                {"role": "user", "content": f"Domanda dell'avvocato: {domanda}\n\nDATI: {coperti}"}]
     voce = _chiama(messaggi, massimo=220, attesa=_attesa())
     if not voce:
         return None
-    voce = re.sub(r"\s+", " ", voce.replace("*", "")).strip()
-    if not _fedele(voce, dati, domanda):
+    voce = _scoperti(re.sub(r"\s+", " ", voce.replace("*", "")).strip(), segnaposto)
+    if not voce or not _fedele(voce, dati, domanda):
         _log.info("Voce naturale di Lex scartata dalla guardia dei fatti")
         return None
     return voce

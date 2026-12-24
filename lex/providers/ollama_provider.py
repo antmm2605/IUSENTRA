@@ -142,6 +142,24 @@ def _format_evidence(evidence: Any, limit: int | None = None) -> str:
     return "\n\n".join(rows)
 
 
+def _runtime_della_richiesta() -> dict[str, Any]:
+    """Il runtime per questa richiesta: a voce, se dichiarato, il modello della voce (24/12/2026).
+
+    Sul server senza scheda video il modello principale superava i 60 secondi del colloquio: la voce usa il modello
+    di ``PCT_LEX_VOCE_MODELLO`` tenuto in memoria per ``PCT_LEX_VOCE_KEEP_ALIVE``; la chat scritta non cambia.
+    """
+    import os
+
+    from flask import g, has_app_context
+
+    runtime = _resolve_runtime()
+    modello_voce = os.getenv("PCT_LEX_VOCE_MODELLO", "").strip()
+    if modello_voce and has_app_context() and bool(g.get("lex_voce")):
+        runtime = {**runtime, "chat_model": modello_voce,
+                   "keep_alive": os.getenv("PCT_LEX_VOCE_KEEP_ALIVE", "").strip() or "30m"}
+    return runtime
+
+
 def _resolve_runtime() -> dict[str, Any]:
     try:
         from lex.providers.ollama_runtime import resolved_ollama_runtime
@@ -313,7 +331,7 @@ class OllamaProvider(BaseProvider):
                     "sono contesto della citazione, non ulteriori domande: non svilupparne regole o termini."
                 )
         evidence_items = _evidence_items(evidence)
-        runtime = _resolve_runtime()
+        runtime = _runtime_della_richiesta()
         model = str(runtime.get("chat_model") or "mistral").strip() or "mistral"
         api_base_url = str(runtime.get("api_base_url") or "http://127.0.0.1:11434/api").strip()
         keep_alive = str(runtime.get("keep_alive") or "10m").strip() or "10m"

@@ -171,6 +171,7 @@ def risposta_di_lex(domanda: str, stato: dict[str, Any], aperto: str = "") -> tu
         "page_section": "colloquio vocale",
     })
     chiave = str(getattr(utente, "id", "") or "colloquio")
+    g.lex_voce = True  # colloquio vocale: modello della voce, se configurato (24/12/2026)
     try:
         risposta = con_limite(lambda: _lex().chat(user=utente, studio=studio, data=dati), chiave=chiave, dati=dati)
     except Exception as exc:  # guardie di Lex, permessi o motore non disponibile: mai un errore tecnico a voce

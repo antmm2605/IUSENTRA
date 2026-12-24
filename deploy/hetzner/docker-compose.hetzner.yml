@@ -10,6 +10,9 @@ x-iusentra-env: &iusentra-env
   TZ: ${TZ:-Europe/Rome}
   # Identità dell'app (uid:gid): i worker la usano per lasciare leggibili all'app i file che scrivono.
   IUSENTRA_WEB_UID_GID: ${IUSENTRA_WEB_UID_GID:-0:0}
+  # Lex a voce: modello più piccolo tenuto in memoria (24/12/2026; il 9B solo su processore superava i 60 s).
+  PCT_LEX_VOCE_MODELLO: ${PCT_LEX_VOCE_MODELLO:-gemma3:4b}
+  PCT_LEX_VOCE_KEEP_ALIVE: ${PCT_LEX_VOCE_KEEP_ALIVE:-30m}
   PCT_HTTPS: "true"
   PCT_DATA_ROOT: /data
   PCT_MULTI_TENANT: "1"

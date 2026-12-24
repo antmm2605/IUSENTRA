@@ -1,3 +1,7 @@
+## 2.502.10 — Lex a voce usa un modello più piccolo, tenuto in memoria
+
+- Sul server, che non ha scheda video, il modello principale `iusentra-lex-v3:9b` impiegava circa 20 secondi a caricarsi e oltre 60 secondi per una domanda a voce, per cui «Lex parla» rispondeva sempre «tempo scaduto» (misura del 24/12/2026). A voce, sia con la chiamata dalla chat sia con il colloquio della scrivania, Lex usa ora `gemma3:4b`, tenuto in memoria per 30 minuti (`PCT_LEX_VOCE_MODELLO`, `PCT_LEX_VOCE_KEEP_ALIVE`). La chat scritta resta sul modello principale.
+
 ## 2.502.9 — I pannelli non si ricalcolano più all'infinito quando cambia il profilo dell'avvocato
 
 - Dopo un cambio dei permessi (nuove versioni), l'impronta del profilo dell'avvocato cambia. Il calcolo in sfondo, con la sessione salvata, salvava i pannelli sotto il profilo nuovo e lasciava «superate» per sempre le voci del profilo vecchio: nello studio reale 316 voci di 13 fascicoli si ricalcolavano ogni 10 secondi e il controllo della catena restava «in aggiornamento». Ora, se la sessione vale un profilo diverso, voci e sessione del profilo vecchio (copie rigenerabili) si tolgono e il ricalcolo si ferma.

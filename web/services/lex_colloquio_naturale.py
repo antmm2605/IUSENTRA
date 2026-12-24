@@ -32,6 +32,16 @@ RISPOSTA_MASSIMA = 1500
 _ORDINI = re.compile(r"\b(?:elimina|cancella|crea|invia|manda|sposta|modifica|deposita|firma|notifica|aggiungi|"
                      r"segna|scrivi|annulla|paga|registra)\w*\b", re.IGNORECASE)
 
+# Le sole richieste di lettura che il modello può proporre (revisione di sicurezza del 24/12/2026): un «sì», una
+# conferma o un ordine non diventano mai la domanda dell'avvocato.
+_FORME_DI_LETTURA = re.compile(
+    r"(?:impegni|udienz[ae]|prossima udienza|appuntamenti|scadenze|pec(?: non lette| ricevute)?|anagrafica|recapiti|"
+    r"fascicoli|depositi)(?: [\w'’/àèéìòù]+){0,8}|continua", re.IGNORECASE)
+# Fonti costruite dai dati strutturati dello studio: solo le loro risposte si riformulano.
+FONTI_RIFORMULABILI = ("Agenda e scadenziario", "Agenda", "Scadenziario", "Anagrafica")
+_NEGAZIONI = re.compile(r"\b(?:non|nessun\w*|niente|liber\w*)\b")
+_ESITI = ("annullat", "rinviat", "revocat", "soppress", "cancellat", "saltat", "sospes", "differit", "spostat")
+
 _INIZI_COMUNI = set("""allora poi infine inoltre ecco si sì no certo bene ok vuole desidera le la il lo gli ha c'è ci
 per in nella nel non mi ma e quindi oggi domani dopodomani lunedì martedì mercoledì giovedì venerdì sabato domenica
 prima dopo questa questo nessun nessuna tutto avvocato buongiorno buonasera purtroppo attenzione infatti alle al dal
@@ -134,7 +144,9 @@ def _conversazione(storia: list) -> list[dict[str, str]]:
     messaggi = []
     for turno in (storia or [])[-3:]:
         if isinstance(turno, (list, tuple)) and len(turno) == 2:
-            messaggi += [{"role": "user", "content": str(turno[0])}, {"role": "assistant", "content": str(turno[1])}]
+            # Al modello va solo ciò che ha detto l'avvocato: le risposte possono riportare testi scritti da altri
+            # (oggetti di PEC, documenti), che non devono mai diventare istruzioni (revisione del 24/12/2026).
+            messaggi += [{"role": "user", "content": str(turno[0])}, {"role": "assistant", "content": "(Ho risposto.)"}]
     return messaggi
 
 
@@ -146,6 +158,8 @@ def capisci(domanda: str, storia: list) -> str | None:
     uscita = (_chiama(messaggi, massimo=40, attesa=_attesa()) or "").strip().strip("\"«»'.").splitlines()
     richiesta = uscita[0].strip() if uscita else ""
     if not richiesta or len(richiesta) > 120 or "NESSUNA" in richiesta.upper() or _ORDINI.search(richiesta):
+        return None
+    if not _FORME_DI_LETTURA.fullmatch(richiesta):
         return None
     detto = _piano(" ".join([domanda] + [str(t[0]) for t in storia or [] if isinstance(t, (list, tuple)) and t]))
     richiesta = richiesta[:1].lower() + richiesta[1:]
@@ -185,6 +199,11 @@ def _fedele(voce: str, dati: str, domanda: str) -> bool:
     if "perentori" in piano_dati and "perentori" not in piano_voce:
         return False
     if re.search(r"\b(?:non|nessun\w*)\b", piano_dati) and not re.search(r"\b(?:non|nessun\w*|liber\w*|niente)\b", piano_voce):
+        return False
+    if _NEGAZIONI.search(piano_voce) and not _NEGAZIONI.search(piano_dati):
+        return False
+    # Annullamenti e rinvii: ogni radice detta deve stare nei dati, e una negazione non la giustifica.
+    if any(re.search(rf"\b{radice}\w*", piano_voce) and not re.search(rf"\b{radice}\w*", piano_dati) for radice in _ESITI):
         return False
     return len(voce) <= max(len(dati) * 1.6, len(dati) + 200)
 

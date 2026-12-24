@@ -1,3 +1,8 @@
+## 2.502.19 — Lex a voce: il modello propone solo letture e non riceve i testi delle PEC
+
+- Revisione di sicurezza della 2.502.18. La frase riformulata dal modello locale si usa solo se è una delle richieste di lettura previste (impegni, udienze, appuntamenti, scadenze, PEC, anagrafica, recapiti, fascicoli, depositi, «continua»): un «sì», una conferma o un ordine non diventano mai la domanda dell'avvocato. Con una conferma o un'operazione in sospeso il modello non viene interpellato, e per ogni frase lo si interpella una volta sola.
+- Si riformulano solo le risposte costruite dai dati strutturati dello studio (agenda, scadenziario, anagrafica). PEC, documenti e atti li scrive qualcun altro: si leggono come sono, e al modello della conversazione passano solo le parole dell'avvocato, mai le risposte. La voce riformulata si scarta se aggiunge una negazione che i dati non hanno, o una parola di annullamento o rinvio (annullata, rinviata, revocata, sospesa, spostata…) che non sta nei dati.
+
 ## 2.502.18 — Lex parla come una persona: capisce le frasi libere, legge tutto il dettaglio, si può interrompere
 
 - Prova dell'avvocato del 24/12/2026: «gli impegni della prossima settimana» e «l'anagrafica di un cliente» non venivano capiti, e la conversazione non era naturale. Il colloquio ora riconosce «impegni», «agenda», «calendario» e «cosa devo fare la settimana dopo», e risponde con udienze, appuntamenti e scadenze del periodo, giorno per giorno, con la pratica (anche dalla descrizione, se la scadenza non è collegata a un fascicolo). Le scadenze registrate più volte uguali si dicono una volta sola. «Anagrafica», «dati» e «scheda» non sono più cercati come parte del nome, e la scheda legge codice fiscale o partita IVA, nascita, residenza o sede e recapiti.

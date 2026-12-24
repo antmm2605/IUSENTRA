@@ -673,6 +673,7 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
     ultimo = state.pop("ultimo_fascicolo", "") or state.get("case", "")
     pause_voice = False
     lex_ai = None
+    tentata = False  # il modello ha già provato a capire questa frase: non si richiama
     if interrupted and not _e_correzione(question):
         # Una domanda nuova detta sopra la voce di Lex («aspetta, e domani?») è una domanda nuova, con la stessa
         # conversazione; solo «no, intendevo…» o un numero di ruolo correggono la verifica interrotta (24/12/2026).
@@ -692,7 +693,8 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
                 and _da_capire(question, state, segretaria):
             # Frase detta liberamente («mi ricordi cosa devo fare la settimana dopo?»): il modello locale la riporta
             # a una richiesta che il colloquio sa leggere; i dati restano quelli del colloquio (24/12/2026).
-            if (richiesta := naturale.capisci(question, storia)) is not None:
+            richiesta, tentata = naturale.capisci(question, storia), True
+            if richiesta is not None:
                 question, _riformulata = richiesta, True
         if letto:
             text, source, state, lex_ai = letto
@@ -749,8 +751,8 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
         text, source = str(exc), ""
         # Frase detta liberamente che le regole non riconoscono: il modello locale la riporta a una richiesta
         # che il colloquio sa leggere, una volta sola, e i dati li legge di nuovo il colloquio (24/12/2026).
-        if not _riformulata and not interrupted and (exc.repair == "topic" or text.startswith("Non trovo un cliente")):
-            if (richiesta := naturale.capisci(question, storia)) is not None:
+        if not (_riformulata or tentata) and not interrupted and (exc.repair == "topic" or text.startswith("Non trovo un cliente")):
+            if not any(k in state for k in _IN_SOSPESO) and (richiesta := naturale.capisci(question, storia)) is not None:
                 return dialogue(richiesta, token, opened, interrupted, _riformulata=True)
         lex_ai = _domanda_per_lex_ai(exc, question, dict(state, storia=storia), opened)
         lex_ai = _con_guida(question, lex_ai) if lex_ai else lex_ai
@@ -767,7 +769,10 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
             if not pause_voice:
                 state["repair"] = {"kind": kind, "attempt": attempt}
     # La risposta dei dati detta come in una telefonata; resta quella dei dati se la guardia dei fatti la scarta.
-    naturale_detto = None if (lex_ai or pause_voice or state.get("conferma_lex") or text.startswith("Riassunto di ")) \
+    # Si riformulano solo le risposte costruite dai dati strutturati dello studio; PEC, documenti e atti li scrive
+    # qualcun altro e si leggono come sono (revisione di sicurezza del 24/12/2026).
+    naturale_detto = None if (lex_ai or pause_voice or state.get("conferma_lex") or text.startswith("Riassunto di ")
+                              or state.get("atto") or (source or "") not in naturale.FONTI_RIFORMULABILI) \
         else naturale.parla(question, text, storia)
     voice = lex_ai[1] if lex_ai else colloquio_parlato(naturale_detto or text)
     if not lex_ai:

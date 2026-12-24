@@ -69,7 +69,7 @@ jobs:
   storybook-checks:
     name: "Storybook: pagine e accessibilità"
     runs-on: ubuntu-26.04
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
       - name: Set up pnpm
@@ -91,8 +91,18 @@ jobs:
       - name: Install Chromium system dependencies for Storybook
         shell: bash
         run: |
-          for attempt in 1 2; do
-            if timeout 150s pnpm --filter @iusentra/studio exec playwright install-deps chromium; then
+          # 24/12/2026: un tentativo interrotto dal timeout lasciava apt-get (root) al lavoro con il blocco di dpkg,
+          # e il tentativo successivo falliva subito: prima di ogni tentativo si attende che il blocco sia libero.
+          attendi_dpkg() {
+            for _ in $(seq 1 60); do
+              sudo fuser /var/lib/dpkg/lock-frontend /var/lib/dpkg/lock >/dev/null 2>&1 || return 0
+              sleep 5
+            done
+            echo "Gestore dei pacchetti ancora occupato dopo 5 minuti."
+          }
+          for attempt in 1 2 3; do
+            attendi_dpkg
+            if timeout 300s pnpm --filter @iusentra/studio exec playwright install-deps chromium; then
               exit 0
             fi
             echo "Installazione delle dipendenze Chromium non riuscita (tentativo $attempt)."

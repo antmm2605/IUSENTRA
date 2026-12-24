@@ -1,3 +1,7 @@
+## 2.502.16 — Storybook aspetta che il gestore dei pacchetti sia libero
+
+- Nella CI del frontend il primo tentativo di installare le librerie di Chromium aveva superato i 150 secondi ed era stato interrotto. L'apt-get partito come root restava però al lavoro con il blocco di dpkg, e il secondo tentativo falliva subito («Could not get lock /var/lib/dpkg/lock-frontend»). Ora prima di ogni tentativo si aspetta che il blocco sia libero (fino a 5 minuti). I tentativi sono 3, da 300 secondi ciascuno, e il job ha 30 minuti.
+
 ## 2.502.15 — Anche l'avviso del cliente diverso ha la sua prova diretta
 
 - Confrontando le misure di due giri sulla stessa versione, solo due righe di `lex/bozza_atto.py` cambiavano da un giro all'altro: la 247 (nomi di parte troppo corti, coperta nella 2.502.14) e la 554 (la domanda indica un assistito diverso dal cliente del fascicolo). Ora ha anche la 554 una prova diretta. Il giro della 2.502.14 non è partito per un secondo motivo, esterno: Docker Hub ha rifiutato lo scaricamento di PostgreSQL per un limite di traffico.

@@ -1,3 +1,7 @@
+## 2.502.9 — I pannelli non si ricalcolano più all'infinito quando cambia il profilo dell'avvocato
+
+- Dopo un cambio dei permessi (nuove versioni), l'impronta del profilo dell'avvocato cambia. Il calcolo in sfondo, con la sessione salvata, salvava i pannelli sotto il profilo nuovo e lasciava «superate» per sempre le voci del profilo vecchio: nello studio reale 316 voci di 13 fascicoli si ricalcolavano ogni 10 secondi e il controllo della catena restava «in aggiornamento». Ora, se la sessione vale un profilo diverso, voci e sessione del profilo vecchio (copie rigenerabili) si tolgono e il ricalcolo si ferma.
+
 ## 2.502.8 — Di notte un fascicolo concluso non ancora pronto non ferma più la coda delle letture
 
 - Dopo il deploy della 2.502.7 (24/12/2026) lo scheduler segnalava ogni minuto «Ripresa coda letture non riuscita: La scheda Lettura è ancora da preparare». Nelle ore notturne, la preparazione dell'esperienza dei fascicoli conclusi trovava un fascicolo con la scheda Lettura non ancora pronta, e l'eccezione interrompeva la ripresa della coda per tutti gli studi. Ora quel solo fascicolo si rinvia al giro successivo e gli altri proseguono.

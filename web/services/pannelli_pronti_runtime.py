@@ -36,6 +36,8 @@ from web.services.pannelli_pronti_catalogo import (
 
 logger = logging.getLogger(__name__)
 INTESTAZIONE = "X-Iusentra-Pannello"
+# Solo nel ricalcolo in sfondo: il profilo con cui la vista ha salvato (24/12/2026, profilo cambiato con i permessi).
+INTESTAZIONE_PROFILO = "X-Iusentra-Profilo"
 SECONDI_TRA_RICHIESTE = 30
 # Su cache mancante l'inventario legge subito i documenti già registrati.
 _PANNELLI_IN_SFONDO = frozenset({"quadro", "lettura", "obblighi-notifica",
@@ -600,6 +602,8 @@ def servi(pannello: Pannello, vista: Callable[..., Any], args: tuple, kwargs: di
                                 timeout=10 if ricalcolo else 0, dipendenti=DIPENDENTI.get(pannello.nome, ()))
         if salvato:
             risposta.headers[INTESTAZIONE] = "calcolato"
+            if ricalcolo:
+                risposta.headers[INTESTAZIONE_PROFILO] = contesto.profilo
         elif ricalcolo:
             contesto.archivio.segna_tentativo(chiave_voce=chiave, fascicolo_id=fascicolo_id, pannello=pannello.nome,
                                               percorso=percorso, profilo=contesto.profilo, impronta=impronta,

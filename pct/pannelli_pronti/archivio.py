@@ -302,6 +302,13 @@ class ArchivioPannelli:
                 " errore=excluded.errore, richiesto_il=excluded.richiesto_il",
                 (chiave_voce, str(fascicolo_id), pannello, percorso, profilo, adesso, impronta, str(motivo)[:500]))
 
+    def dimentica_profilo(self, profilo: str) -> int:
+        """Toglie voci e sessione di un profilo che non può più tornare (permessi cambiati): sono copie rigenerabili."""
+        with self._conn() as conn:
+            voci = conn.execute("DELETE FROM pannelli WHERE profilo=?", (str(profilo),)).rowcount
+            conn.execute("DELETE FROM profili WHERE profilo=?", (str(profilo),))
+        return int(voci)
+
     def segnala_fonti_aggiornate(self, fascicolo_id: str) -> bool:
         """Rimette in lavorazione i pannelli di un fascicolo con profilo noto."""
         fid = str(fascicolo_id)

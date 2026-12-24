@@ -240,14 +240,17 @@ def ricalcola(app, archivio: ArchivioPannelli, voci: list[DaRicalcolare], *,
     ``interrompi`` (copertura in sfondo) si consulta prima di ogni pannello: una consultazione dell'avvocato in attesa
     ferma il lotto, il resto si riprende al giro successivo.
     """
-    from web.services.pannelli_pronti_runtime import AMBIENTE_RICALCOLO
+    from web.services.pannelli_pronti_runtime import AMBIENTE_RICALCOLO, INTESTAZIONE_PROFILO
 
     esiti = {"calcolati": 0, "non_salvati": 0, "errori": 0}
     client = app.test_client()
     sessione_corrente = None
+    dimenticati: set[str] = set()
     for voce in voci:
         if interrompi is not None and interrompi():
             break
+        if voce.profilo in dimenticati:
+            continue
         sessione = archivio.sessione(voce.profilo)
         if not sessione:
             esiti["errori"] += 1
@@ -266,6 +269,13 @@ def ricalcola(app, archivio: ArchivioPannelli, voci: list[DaRicalcolare], *,
             continue
         if risposta.headers.get("X-Iusentra-Pannello") == "calcolato":
             esiti["calcolati"] += 1
+            profilo_salvato = risposta.headers.get(INTESTAZIONE_PROFILO, "")
+            if profilo_salvato and profilo_salvato != voce.profilo:
+                # La stessa sessione ora vale un profilo diverso (permessi cambiati): le voci del vecchio non
+                # tornerebbero mai pronte e si ricalcolerebbero all'infinito (24/12/2026).
+                tolte = archivio.dimentica_profilo(voce.profilo)
+                dimenticati.add(voce.profilo)
+                logger.info("Profilo dei pannelli superato dai permessi: %d voci tolte, ora %s", tolte, profilo_salvato[:8])
         else:
             esiti["non_salvati"] += 1
     return esiti

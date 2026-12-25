@@ -257,8 +257,13 @@ def _domande_dei_dati(voce: str, dati: str) -> str:
     tenute = [f for f in frasi if not f.endswith("?")]
     if not tenute:
         return voce
-    if dati.rstrip().endswith("?"):
-        domanda = re.findall(r"[^.?!]*\?", dati)[-1].strip()
+    testo = dati.rstrip()
+    if testo.endswith("?"):
+        # L'ultima frase dei dati, dal segno di fine frase precedente: ricerca lineare. Con «[^.?!]*\?» il tempo
+        # cresceva col quadrato della lunghezza su testo dell'utente (CodeQL py/polynomial-redos, 25/12/2026).
+        fine = len(testo) - 1
+        inizio = max(testo.rfind(segno, 0, fine) for segno in ".?!")
+        domanda = testo[inizio + 1:].strip()
         return " ".join(tenute + [domanda[:1].upper() + domanda[1:]])
     return " ".join(tenute) if "?" not in dati else voce
 

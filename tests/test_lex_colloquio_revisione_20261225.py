@@ -406,6 +406,19 @@ def test_offerta_dei_dati_tolta_dalla_voce_si_rimette():
     assert naturale._domande_dei_dati(voce, dati) == voce + " Ce ne sono altri 5: vuole che continui?"
 
 
+def test_ultima_domanda_dei_dati_in_tempo_lineare():
+    """CodeQL py/polynomial-redos (CI del 25/12/2026): cercare l'ultima domanda con «[^.?!]*\\?» su dati che
+    contengono testo dell'utente impiegava un tempo quadratico (molti spazi prima di un punto). Ora è lineare."""
+    import time
+
+    dati = "Nota: " + " " * 60000 + ". Vuole che continui?"
+    voce = "Ecco la nota."
+    inizio = time.perf_counter()
+    assert naturale._domande_dei_dati(voce, dati) == "Ecco la nota. Vuole che continui?"
+    assert time.perf_counter() - inizio < 0.5
+    assert naturale._domande_dei_dati("Va bene.", "A? B?") == "Va bene. B?"
+
+
 # ------------------------------------------------------------------ «vuole che continui?» → «sì»
 @pytest.fixture
 def otto_scadenze(monkeypatch):

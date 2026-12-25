@@ -293,6 +293,11 @@ def test_timeout_pdf_chiude_il_gruppo_del_convertitore_e_risponde_503(tmp_path: 
     processo.communicate.side_effect = subprocess.TimeoutExpired("libreoffice", 45)
     lancio = MagicMock(return_value=processo)
     termina = MagicMock()
+    # Il convertitore è simulato: anche la sua presenza, perché la CI non installa LibreOffice
+    # (CI del 25/12/2026, parte 3/12: senza questa riga la richiesta finiva in 500 prima del lancio).
+    cerca = editor_export.shutil.which
+    monkeypatch.setattr(editor_export.shutil, "which",
+                        lambda nome, *a, **k: "/usr/bin/soffice" if nome in {"libreoffice", "soffice"} else cerca(nome, *a, **k))
     monkeypatch.setattr(editor_export.subprocess, "Popen", lancio)
     monkeypatch.setattr(editor_export.os, "killpg", termina, raising=False)
 
@@ -656,3 +661,20 @@ def test_editor_lingua_e_rtf_richiedono_conferma_csrf(tmp_path: Path, monkeypatc
             assert client.post(url, json=payload).status_code == 400
             response = client.post(url, json=payload, headers={"X-CSRF-Token": "token-editor-controllato"})
             assert response.status_code == 200
+
+
+def test_conferma_del_salvataggio_pdf_resta_a_video():
+    """Prova a vista del 25/12/2026 sul fascicolo di collaudo dell'editor: dopo «Salva versione PDF» il messaggio del
+    server («PDF salvato come nuova versione…») veniva sostituito subito da «PDF pronto per modifiche sicure a overlay.»
+    ricaricando le pagine del PDF, e l'avvocato non vedeva la conferma. Il ricaricamento ora mostra l'esito ricevuto.
+    I testi sono in italiano: niente «overlay» a video (regola «UI italiana» di CLAUDE.md)."""
+    sorgente = Path("frontend/src/components/DocumentEditorPage.tsx").read_text(encoding="utf-8")
+
+    assert "const loadPdfMeta = useCallback(async (esito?: string) =>" in sorgente
+    assert "esito || 'PDF pronto per le modifiche.'" in sorgente
+    assert "if (destinazione !== 'copia') await loadPdfMeta(salvato)" in sorgente
+    assert "come overlay" not in sorgente and "a overlay." not in sorgente
+    assert "il riquadro è quello che disegni" in sorgente
+    rotte = Path("web/bootstrap/fascicoli_editor_routes.py").read_text(encoding="utf-8")
+    assert "la precedente resta tra le versioni del documento" in rotte
+    assert "interventi overlay" not in rotte and "a overlay." not in rotte

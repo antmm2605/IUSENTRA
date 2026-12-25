@@ -1571,7 +1571,9 @@ export function DocumentEditorPage() {
     setStatus({ tone: 'warning', label: 'Contenuto importato, da salvare' })
   }
 
-  const loadPdfMeta = useCallback(async () => {
+  // esito: il messaggio da lasciare a video a pagine ricaricate (es. la conferma del salvataggio):
+  // senza, il ricaricamento lo sostituiva subito con «PDF pronto…» (prova a vista del 25/12/2026).
+  const loadPdfMeta = useCallback(async (esito?: string) => {
     if (!data.endpoints.pdfMeta) return
     setPdfStatus('Carico pagine PDF...')
     try {
@@ -1585,7 +1587,7 @@ export function DocumentEditorPage() {
       const meta = normalizePdfMeta(payload)
       setPdfMeta(meta)
       setPdfPage((current) => Math.min(Math.max(1, current), Math.max(1, meta.pageCount || 1)))
-      setPdfStatus(meta.pageCount ? 'PDF pronto per modifiche sicure a overlay.' : 'PDF senza pagine renderizzabili.')
+      setPdfStatus(meta.pageCount ? (esito || 'PDF pronto per le modifiche.') : 'PDF senza pagine renderizzabili.')
     } catch (error) {
       setPdfStatus(error instanceof Error ? error.message : 'Metadati PDF non disponibili.')
     }
@@ -1734,9 +1736,10 @@ export function DocumentEditorPage() {
       if (!response.ok || payload.ok === false) throw new Error(text(payload.errore || payload.message, 'PDF non salvato.'))
       setPdfAnnotations([])
       setPdfRevision(Date.now())
-      setPdfStatus(text(payload.message, 'PDF salvato come nuova versione.'))
+      const salvato = text(payload.message, 'PDF salvato come nuova versione.')
+      setPdfStatus(salvato)
       setStatus({ tone: 'success', label: destinazione === 'copia' ? 'Copia creata' : 'PDF salvato' })
-      if (destinazione !== 'copia') await loadPdfMeta()
+      if (destinazione !== 'copia') await loadPdfMeta(salvato)
     } catch (error) {
       setPdfStatus(error instanceof Error ? error.message : 'PDF non salvato.')
       setStatus({ tone: 'danger', label: 'Modifica PDF non salvata' })
@@ -2535,7 +2538,7 @@ export function DocumentEditorPage() {
                 <div>
                   <h2>Modifica PDF sicura</h2>
                   {doc.pdfSoloCopia ? <p><strong>Documento di prova: l’originale resta intatto.</strong> Il risultato va in una copia PDF del fascicolo o si scarica.</p> : null}
-                  <p>Gli interventi vengono applicati come overlay sul PDF originale. Per coprire o evidenziare tieni premuto dove comincia e trascina fin dove finisce: il riquadro e' quello che disegni. Poi scegli dove va il risultato — una nuova versione di questo documento, una copia nel fascicolo che lascia intatto l'originale, o una copia scaricata sul computer.</p>
+                  <p>Gli interventi si aggiungono sopra le pagine del PDF originale. Per coprire o evidenziare tieni premuto dove comincia e trascina fin dove finisce: il riquadro è quello che disegni. Poi scegli dove va il risultato — una nuova versione di questo documento, una copia nel fascicolo che lascia intatto l'originale, o una copia scaricata sul computer.</p>
                 </div>
                 <div className="iu-de-pdf-editor__actions">
                   <button type="button" onClick={() => setPdfAnnotations((current) => current.slice(0, -1))} disabled={!pdfAnnotations.length || pdfSaving}><Undo2 size={15}/> Annulla ultimo</button>

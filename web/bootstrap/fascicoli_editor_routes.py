@@ -509,7 +509,7 @@ def register_fascicoli_editor_routes(
                     nome_file=documento.nome,
                     contenuto=encrypt_doc(contenuto_raw),
                     caricato_da=utente.username if utente else "editor_pdf",
-                    note=f"Modificato con editor PDF sicuro: {count} interventi overlay.",
+                    note=f"Modificato con l'editor PDF sicuro: {count} interventi.",
                     hash_contenuto_sha256=impronta_contenuto(contenuto_raw),
                 )
             # Prima il registro delle letture con la nuova impronta: l'OCR accoda solo una fonte corrente
@@ -538,7 +538,7 @@ def register_fascicoli_editor_routes(
                     "message": (
                         f"Copia creata nel fascicolo: {doc_salvato.nome}."
                         if destinazione == "copia"
-                        else "PDF salvato come nuova versione con modifiche native a overlay."
+                        else "PDF salvato come nuova versione; la precedente resta tra le versioni del documento."
                     ),
                     "destinazione": destinazione,
                     "documento": {

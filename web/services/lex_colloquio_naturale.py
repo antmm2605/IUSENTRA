@@ -19,14 +19,15 @@ from __future__ import annotations
 import logging
 import os
 import re
-import time
 import unicodedata
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 
-import requests
 from flask import current_app, has_request_context
 
+from web.services import lex_voce_motore as motori
+
 _log = logging.getLogger(__name__)
-MODELLO_PREDEFINITO = "gemma3:4b"
 ATTESA_PREDEFINITA = 12.0
 RISPOSTA_MASSIMA = 1500
 
@@ -62,12 +63,16 @@ Trasforma la sua ultima frase in UNA richiesta breve, scelta tra queste forme (s
 Usa la conversazione precedente per capire i seguiti («e domani?»). Usa solo nomi detti dall'avvocato.
 «La settimana dopo», «la settimana che viene», «la settimana successiva» sono la prossima settimana; «questa
 settimana» è solo quella in corso; «cosa devo fare», «cosa ho», «come sono messo» chiedono gli impegni.
+Se la frase non ha senso compiuto (parole storpiate dal riconoscimento vocale, come «Fori P3, per favore»),
+rispondi solo: NON CAPITO.
 Se la frase non corrisponde a nessuna forma o chiede di modificare dati, rispondi solo: NESSUNA.
 Rispondi con la sola richiesta, senza altre parole."""
 
 _PARLA = """Sei Lex, la segretaria di uno studio legale italiano, al telefono con l'avvocato.
 Ti do la domanda dell'avvocato e i DATI letti dal gestionale. Rispondi come una persona vera: frasi brevi e
 naturali, tono cordiale e professionale, dai del lei. Prima il quadro, poi i dettagli più importanti.
+Comincia subito dalla risposta, come chi risponde al telefono: niente «Certo», «Ok», «Perfetto», «Allora» o «Ecco»
+in apertura.
 Regole ferme: usa solo i fatti dei DATI; non aggiungere date, orari, numeri, nomi o fatti che non ci sono;
 mantieni ogni «termine perentorio» e ogni negazione; non dire «secondo i dati» e non usare elenchi puntati.
 Leggi a voce TUTTI gli elementi dei DATI, uno per uno, con giorno, orario, numero di ruolo e nome: l'avvocato
@@ -92,23 +97,10 @@ def attivo() -> bool:
     return os.getenv("PCT_LEX_VOCE_NATURALE", "1").strip() not in {"0", "false", "no"}
 
 
-def _modello() -> str:
-    return (os.getenv("PCT_LEX_VOCE_MODELLO", "").strip() or MODELLO_PREDEFINITO)
-
-
-def _indirizzo() -> str:
-    from lex.providers.ollama_provider import _resolve_runtime
-
-    return str(_resolve_runtime().get("base_url") or "http://127.0.0.1:11434").rstrip("/")
-
-
-def _destinazione() -> tuple[str, dict[str, str], bool]:
-    """Il PC dello studio (scheda grafica) se raggiungibile, altrimenti il motore del server: indirizzo,
-    intestazioni e se è il PC."""
-    from web.services.lex_pc_privato import disponibile
-
-    pc = disponibile()
-    return (pc[0], pc[1], True) if pc else (_indirizzo(), {}, False)
+def prepara() -> None:
+    """All'inizio del turno: carica in sottofondo il modello della voce se serve (vedi ``lex_voce_motore``)."""
+    if attivo():
+        motori.prepara()
 
 
 def _attesa() -> float:
@@ -116,92 +108,6 @@ def _attesa() -> float:
         return float(os.getenv("PCT_LEX_VOCE_NATURALE_ATTESA", "") or ATTESA_PREDEFINITA)
     except ValueError:
         return ATTESA_PREDEFINITA
-
-
-# Riformulare una risposta intera richiede un modello veloce (scheda grafica). Sul server senza scheda grafica il modello
-# scrive circa 7 parole al secondo e una risposta richiede 10-20 s (prova a voce in produzione del 24/12/2026): se non
-# arriva entro pochi secondi, per un quarto d'ora Lex legge subito la frase dei dati, senza far aspettare l'avvocato.
-ATTESA_VOCE_PREDEFINITA = 4.0
-PAUSA_SE_LENTO = 900.0
-_lento_fino = 0.0
-
-
-def _attesa_voce() -> float:
-    try:
-        return float(os.getenv("PCT_LEX_VOCE_PARLA_ATTESA", "") or ATTESA_VOCE_PREDEFINITA)
-    except ValueError:
-        return ATTESA_VOCE_PREDEFINITA
-
-
-class _Lento(Exception):
-    """Il modello non ha risposto in tempo."""
-
-
-PAUSA_CARICAMENTO = 60.0
-_preparato_alle = 0.0
-
-
-def _caricato() -> bool | None:
-    """Il modello della voce è già in memoria? None se Ollama non risponde subito."""
-    try:
-        base, intestazioni, _ = _destinazione()
-        modelli = requests.get(f"{base}/api/ps", headers=intestazioni, timeout=1.5).json().get("models") or []
-    except (requests.RequestException, ValueError):
-        return None
-    return any(str(m.get("name") or m.get("model")) == _modello() for m in modelli)
-
-
-def _carica_in_sottofondo() -> None:
-    """Carica il modello senza far aspettare l'avvocato: chi interrompe la richiesta annullerebbe il caricamento."""
-    import threading
-
-    def carica():
-        try:
-            base, intestazioni, _ = _destinazione()
-            requests.post(f"{base}/api/generate", headers=intestazioni, timeout=180, json={
-                "model": _modello(), "stream": False, "keep_alive": os.getenv("PCT_LEX_VOCE_KEEP_ALIVE", "").strip() or "30m"})
-        except requests.RequestException as exc:
-            _log.warning("Modello della voce non caricato (%s)", type(exc).__name__)
-
-    threading.Thread(target=carica, name="lex-voce-carica", daemon=True).start()
-
-
-def prepara() -> None:
-    """All'inizio di ogni turno: se il modello della voce è scarico lo carica in sottofondo (al più ogni 30 s)."""
-    global _preparato_alle
-    adesso = time.monotonic()
-    if not attivo() or adesso < _lento_fino or adesso - _preparato_alle < 30:
-        return
-    _preparato_alle = adesso
-    # Sul server senza scheda grafica caricare il modello della voce toglierebbe dalla memoria quello di Lex AI.
-    if _destinazione()[2] and _caricato() is False:
-        _carica_in_sottofondo()
-
-
-def _chiama(messaggi: list[dict[str, str]], *, massimo: int, attesa: float) -> str | None:
-    """Una risposta del modello locale, o None se non arriva in tempo: la conversazione non si blocca mai."""
-    try:
-        base, intestazioni, sul_pc = _destinazione()
-        risposta = requests.post(f"{base}/api/chat", headers=intestazioni, timeout=(1.5, attesa), json={
-            "model": _modello(), "messages": messaggi, "stream": False,
-            "keep_alive": os.getenv("PCT_LEX_VOCE_KEEP_ALIVE", "").strip() or "30m",
-            "options": {"temperature": 0.3, "num_predict": massimo},
-        })
-        risposta.raise_for_status()
-        return str((risposta.json().get("message") or {}).get("content") or "").strip() or None
-    except requests.ConnectionError as exc:  # anche ConnectTimeout: il PC non risponde, non è lento
-        _log.warning("Voce naturale di Lex non disponibile (%s)", type(exc).__name__)
-        if sul_pc:
-            from web.services.lex_pc_privato import segna_non_raggiungibile
-
-            segna_non_raggiungibile()
-        return None
-    except requests.Timeout as exc:
-        _log.warning("Voce naturale di Lex non disponibile (%s)", type(exc).__name__)
-        raise _Lento from exc
-    except (requests.RequestException, ValueError) as exc:
-        _log.warning("Voce naturale di Lex non disponibile (%s)", type(exc).__name__)
-        return None
 
 
 def _piano(testo: str) -> str:
@@ -232,16 +138,25 @@ def _conversazione(storia: list) -> list[dict[str, str]]:
     return messaggi
 
 
+# Frase senza senso compiuto, di solito storpiata dal riconoscimento vocale: si chiede di ripeterla invece di cercarla
+# (prova a voce del 25/12/2026: «Fori P3, per favore.» finiva a Lex AI e la risposta arrivava dopo 28 s).
+NON_CAPITA = "NON CAPITO"
+
+
 def capisci(domanda: str, storia: list) -> str | None:
-    """La richiesta che il colloquio sa leggere, o None se il modello non l'ha capita con certezza."""
-    if not attivo() or not str(domanda or "").strip():
+    """La richiesta che il colloquio sa leggere, ``NON_CAPITA`` se la frase non ha senso compiuto, o None se il
+    modello non l'ha capita con certezza."""
+    if not attivo() or not str(domanda or "").strip() or (motore := motori.scegli()) is None:
         return None
     messaggi = [{"role": "system", "content": _CAPISCI}, *_conversazione(storia), {"role": "user", "content": domanda}]
     try:
-        uscita = (_chiama(messaggi, massimo=40, attesa=_attesa()) or "").strip().strip("\"«»'.").splitlines()
-    except _Lento:
+        uscita = (motori.chiama(messaggi, massimo=40, attesa=_attesa(), motore=motore) or "").strip().strip("\"«»'.").splitlines()
+    except motori.Lento:
+        motori.rallentato(motore)
         return None
     richiesta = uscita[0].strip() if uscita else ""
+    if richiesta.upper() == NON_CAPITA:
+        return NON_CAPITA
     if not richiesta or len(richiesta) > 120 or "NESSUNA" in richiesta.upper() or _ORDINI.search(richiesta):
         return None
     if not _FORME_DI_LETTURA.fullmatch(richiesta):
@@ -273,6 +188,58 @@ def _esiti_per_frase(voce: str, dati: str) -> bool:
     return True
 
 
+_SETTIMANA = ("lunedi", "martedi", "mercoledi", "giovedi", "venerdi", "sabato", "domenica")
+_RELATIVI = {"ieri": -1, "oggi": 0, "stamattina": 0, "stasera": 0, "stanotte": 0, "domani": 1, "dopodomani": 2}
+_GIORNI_DETTI = re.compile(rf"\b(?:{'|'.join(_RELATIVI)}|{'|'.join(_SETTIMANA)})\b")
+_GIORNO_E_NUMERO = re.compile(rf"\b({'|'.join(_SETTIMANA)}),? (\d{{1,2}})\b")
+
+
+def _oggi() -> date:
+    return datetime.now(ZoneInfo("Europe/Rome")).date()
+
+
+def _date_in_cifre(dati: str) -> list[date]:
+    date_lette = []
+    for g, m, a in re.findall(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b", dati):
+        try:
+            date_lette.append(date(int(a), int(m), int(g)))
+        except ValueError:
+            continue
+    return date_lette
+
+
+def _giorni_ammessi(dati: str) -> tuple[set[str], set[tuple[str, int]]]:
+    """Giorni che la voce può dire: quelli scritti nei dati e quelli delle date in cifre («28/12/2026» è un lunedì, ed è
+    «domani» se oggi è il 27). Mai quelli della sola domanda: «ho qualcosa domani?» non rende vero «domani scade…»."""
+    piano = _piano(dati)
+    giorni = set(_GIORNI_DETTI.findall(piano))
+    coppie = {(g, int(n)) for g, n in _GIORNO_E_NUMERO.findall(piano)}
+    oggi = _oggi()
+    for giorno in _date_in_cifre(dati):
+        giorni.add(_SETTIMANA[giorno.weekday()])
+        coppie.add((_SETTIMANA[giorno.weekday()], giorno.day))
+        giorni.update(parola for parola, scarto in _RELATIVI.items() if giorno == oggi + timedelta(days=scarto))
+    return giorni, coppie
+
+
+def _giorni_fedeli(voce: str, dati: str) -> bool:
+    giorni, coppie = _giorni_ammessi(dati)
+    piano = _piano(voce)
+    detti = {(g, int(n)) for g, n in _GIORNO_E_NUMERO.findall(piano)}
+    return set(_GIORNI_DETTI.findall(piano)) <= giorni and detti <= coppie
+
+
+_ATTACCO = re.compile(r"^(?:(?:ok|okay|certo|certamente|allora|ecco|dunque|bene|benissimo|perfetto|d[’']accordo|"
+                     r"va bene)\s*[,.:;!]\s*|avvocato\s*[.!]\s*)+", re.IGNORECASE)
+
+
+def _senza_attacco(voce: str) -> str:
+    """Senza «Ok, perfetto.», «Certo.», «Allora, ecco:» in apertura: chi risponde al telefono comincia dalla risposta
+    (prova a voce del 25/12/2026). «Sì» e «No» restano: sono la risposta."""
+    resto = _ATTACCO.sub("", voce).strip()
+    return resto[:1].upper() + resto[1:] if resto else voce
+
+
 def _fedele(voce: str, dati: str, domanda: str) -> bool:
     """La voce dice solo ciò che i dati dicono: numeri, nomi, «perentorio» e negazioni."""
     fonte = f"{dati} {domanda}"
@@ -293,11 +260,13 @@ def _fedele(voce: str, dati: str, domanda: str) -> bool:
             return False
     # Il dettaglio va letto tutto: ogni numero di ruolo e ogni orario dei dati deve esserci anche a voce.
     essenziali = set()
-    for token in re.findall(r"\b\d{1,7}/\d{4}\b|\b\d{1,2}:\d{2}\b", dati):
+    for token in re.findall(r"\b(?<!/)\d{1,7}/\d{4}\b|\b\d{1,2}:\d{2}\b", dati):  # «12/2026» dentro una data non è un RG
         essenziali |= _numeri(token)
     if not essenziali <= _numeri(voce):
         return False
     piano_dati, piano_voce = _piano(dati), _piano(voce)
+    if not _giorni_fedeli(voce, dati):
+        return False  # «domani, lunedì 28» con lunedì fra tre giorni (prova a voce del 25/12/2026)
     if "perentori" in piano_dati and "perentori" not in piano_voce:
         return False
     if re.search(r"\b(?:non|nessun\w*)\b", piano_dati) and not re.search(r"\b(?:non|nessun\w*|liber\w*|niente)\b", piano_voce):
@@ -348,13 +317,12 @@ def _scoperti(voce: str, segnaposto: dict[str, str]) -> str | None:
 
 def parla(domanda: str, dati: str, storia: list, liberi=()) -> str | None:
     """La risposta dei dati detta come in una telefonata, o None per lasciare quella dei dati."""
-    global _lento_fino
-    if not attivo() or not str(dati or "").strip() or len(dati) > RISPOSTA_MASSIMA:
-        return None
-    if time.monotonic() < _lento_fino:
+    if not str(dati or "").strip() or len(dati) > RISPOSTA_MASSIMA:
         return None
     if any(t and t not in dati for t in liberi or ()):
         return None  # un testo libero dichiarato che non si ritrova: nel dubbio la voce resta quella dei dati
+    if not attivo() or (motore := motori.scegli()) is None:
+        return None
     coperti, segnaposto = _coperti(dati, liberi)
     avviso = ("\n\nI segnaposto come [T1] sono il nome di una scadenza o di un appuntamento: ripetili identici, ciascuno "
               "una volta, al posto giusto (per esempio «lunedì 28 scade [T1]»)."
@@ -362,19 +330,13 @@ def parla(domanda: str, dati: str, storia: list, liberi=()) -> str | None:
     messaggi = [{"role": "system", "content": _PARLA + avviso}, *_conversazione(storia),
                 {"role": "user", "content": f"Domanda dell'avvocato: {domanda}\n\nDATI: {coperti}"}]
     try:
-        voce = _chiama(messaggi, massimo=220, attesa=_attesa_voce())
-    except _Lento:
-        if _caricato() is False:
-            # Era scarico: si carica in sottofondo e si riprova fra un minuto, senza far aspettare l'avvocato.
-            _lento_fino = time.monotonic() + PAUSA_CARICAMENTO
-            _carica_in_sottofondo()
-        else:
-            _lento_fino = time.monotonic() + PAUSA_SE_LENTO
-            _log.info("Voce naturale di Lex sospesa per %d minuti: il modello è troppo lento", PAUSA_SE_LENTO // 60)
+        voce = motori.chiama(messaggi, massimo=220, attesa=motori.attesa_voce(), motore=motore)
+    except motori.Lento:
+        motori.rallentato(motore)
         return None
     if not voce:
         return None
-    voce = _scoperti(re.sub(r"\s+", " ", voce.replace("*", "")).strip(), segnaposto)
+    voce = _senza_attacco(_scoperti(re.sub(r"\s+", " ", voce.replace("*", "")).strip(), segnaposto) or "")
     if not voce or not _fedele(voce, dati, domanda):
         _log.info("Voce naturale di Lex scartata dalla guardia dei fatti")
         return None

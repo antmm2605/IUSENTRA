@@ -23,3 +23,12 @@ Quando il preflight conferma che il processo applicativo non è root e che l’o
 - Avviare il worker come utente privo di privilegi, con il solo bind della directory `socket`, senza rete né altri volumi. Nel worker la destinazione rimane `/run/iusentra-lex-voice`; l'app vede il medesimo socket dal bind in sola lettura dedicato al web. Non dare al worker accesso a `control`, archivi o credenziali.
 - Consegnare l'app solo con il normale deploy Portainer e la versione verificata. Non ricreare manualmente il servizio `app` fuori da Portainer.
 - Per chiudere l'accesso, togliere il file di enrollment: le richieste successive e i risultati ancora in lavorazione si bloccano senza riavviare il gestionale. Fermare quindi soltanto il worker Lex. Il ripristino del flag o l'enrollment di un altro account richiede una nuova attivazione verificata, non la sostituzione a caldo del file.
+
+## Aggiornare il processo audio (25/12/2026)
+
+Il processo audio non si aggiorna con il deploy: l'immagine si ricostruisce a parte, con il consenso dell'avvocato,
+da `experiments/lex_voice/` (velocità, pause, lessico del riconoscimento). Dal 25/12/2026 il processo, fermato con
+`docker stop`, toglie il proprio socket (`arresto_ordinato` in `audio_ipc.py`); un processo più vecchio lo lascia, e
+il nuovo non parte («Address already in use»): prima di avviarlo si toglie soltanto `speech.sock` rimasto nella
+directory `socket`, dopo aver verificato che è un socket e che nessun processo audio è in esecuzione. Il contenitore
+precedente si conserva fermo per tornare indietro.

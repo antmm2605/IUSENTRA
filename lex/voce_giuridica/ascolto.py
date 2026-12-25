@@ -99,6 +99,8 @@ def _sigle_dette() -> tuple[tuple[re.Pattern[str], str], ...]:
         for forma in voce.parlato:
             if _solo_lettere(forma):
                 regole.append((len(forma), re.compile(r"(?<![\wÀ-ÿ])" + _forma(forma) + r"(?![\wÀ-ÿ])", re.IGNORECASE), voce.canonico))
+        for forma in voce.ascolto:  # trascrizioni sbagliate dichiarate nel dizionario: valgono ovunque, parola intera
+            regole.append((len(forma), re.compile(r"(?<![\wÀ-ÿ-])" + _forma(forma) + r"(?![\wÀ-ÿ-])", re.IGNORECASE), voce.canonico))
     regole.sort(key=lambda r: -r[0])
     return tuple((regola, canonico) for _, regola, canonico in regole)
 

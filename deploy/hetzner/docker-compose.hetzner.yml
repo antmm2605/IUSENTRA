@@ -13,6 +13,10 @@ x-iusentra-env: &iusentra-env
   # Lex a voce: modello più piccolo tenuto in memoria (24/12/2026; il 9B solo su processore superava i 60 s).
   PCT_LEX_VOCE_MODELLO: ${PCT_LEX_VOCE_MODELLO:-gemma3:4b}
   PCT_LEX_VOCE_KEEP_ALIVE: ${PCT_LEX_VOCE_KEEP_ALIVE:-30m}
+  # Voce di Lex sulla scheda grafica del PC dello studio (deploy/private-lex/README.md): solo per lo studio già
+  # replicato sul PC; se il PC è spento si legge la frase dei dati, senza il modello lento del server.
+  PCT_LEX_PC_PRIVATO_STUDI: ${PCT_LEX_PC_PRIVATO_STUDI:-studio-legale-giuseppe-montagnese}
+  PCT_LEX_VOCE_SOLO_PC: ${PCT_LEX_VOCE_SOLO_PC:-1}
   PCT_HTTPS: "true"
   PCT_DATA_ROOT: /data
   PCT_MULTI_TENANT: "1"

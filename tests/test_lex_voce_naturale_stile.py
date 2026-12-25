@@ -233,12 +233,13 @@ def test_quadro_della_pratica_al_telefono_senza_istruzioni_da_schermo():
 
 
 def test_ritmo_della_voce_scelto_dall_avvocato_e_predefinito_nel_codice():
-    """19/12/2026: voce un poco più lenta (1,10) e 0,45 s fra le frasi; nel browser un ritmo equivalente."""
+    """19/12/2026: voce un poco più lenta (1,10); 24/12/2026: passo di una persona calma al telefono (1,25) e 0,6 s
+    fra le frasi; nel browser un ritmo equivalente."""
     from pathlib import Path
 
     from experiments.lex_voice import speech_engine
 
-    assert speech_engine.LENGTH_SCALE == pytest.approx(1.10) and speech_engine.SENTENCE_PAUSE_MS == 450
+    assert speech_engine.LENGTH_SCALE == pytest.approx(1.25) and speech_engine.SENTENCE_PAUSE_MS == 600
     sorgente = Path(speech_engine.__file__).read_text(encoding="utf-8")
     assert '_env_float("LEX_VOICE_LENGTH_SCALE", 0.8, 1.4) or LENGTH_SCALE' in sorgente
     assert 'os.environ.get("LEX_VOICE_SENTENCE_PAUSE_MS", str(SENTENCE_PAUSE_MS))' in sorgente
@@ -246,3 +247,15 @@ def test_ritmo_della_voce_scelto_dall_avvocato_e_predefinito_nel_codice():
     colloquio = (radice / "web/static/js/lex-colloquio.js").read_text(encoding="utf-8")
     assert colloquio.count("speech.rate = 0.94") == 2
     assert "u.rate = 0.94" in (radice / "frontend/src/features/lex/colloquioVocale.ts").read_text(encoding="utf-8")
+
+
+def test_il_riconoscimento_conosce_i_giorni_e_la_pec():
+    """«E lunedì ho tempo?» era sentito «E l'one dio tempo», «PEC» era sentito «peggi» (prova a voce del 25/12/2026)."""
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("motore_voce", "experiments/lex_voice/speech_engine.py")
+    motore = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(motore)
+    for parola in ("lunedì", "martedì", "domani", "agenda", "PEC"):
+        assert parola in motore.LESSICO
+    assert "Lunedì ho tempo?" in motore.CONTESTO_DETTATO and "PEC nuove oggi" in motore.CONTESTO_DETTATO

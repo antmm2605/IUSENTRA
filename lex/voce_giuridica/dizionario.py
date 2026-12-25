@@ -28,6 +28,8 @@ class Voce:
     detto: str
     parlato: tuple[str, ...] = ()
     canonico: str = ""
+    # Come la trascrive il riconoscimento vocale quando la sente male («pieci» per PEC, prova a voce del 24/12/2026).
+    ascolto: tuple[str, ...] = ()
     prima_di_numero: bool = False
     maiuscole_esatte: bool = False
     prima_di_maiuscola: bool = False
@@ -81,6 +83,7 @@ def voci() -> tuple[Voce, ...]:
         for riga in dati[categoria]:
             elenco.append(Voce(categoria=categoria, scritto=tuple(riga["scritto"]), detto=riga["detto"],
                                parlato=tuple(riga.get("parlato", ())), canonico=riga.get("canonico", ""),
+                               ascolto=tuple(riga.get("ascolto", ())),
                                prima_di_numero=bool(riga.get("prima_di_numero")),
                                maiuscole_esatte=bool(riga.get("maiuscole_esatte")),
                                prima_di_maiuscola=bool(riga.get("prima_di_maiuscola")),

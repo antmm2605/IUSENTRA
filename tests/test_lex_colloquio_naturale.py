@@ -5,9 +5,30 @@ Le guardie impediscono che la voce dica numeri, date o nomi che i dati non conte
 """
 from __future__ import annotations
 
+from types import SimpleNamespace
+
 import pytest
+from flask import Flask, g
 
 from web.services import lex_colloquio_naturale as naturale
+from web.services import lex_colloquio_studio as studio
+from web.services import lex_voce_motore as motori
+
+PC = motori.Motore("http://100.69.184.43:8091", {"Authorization": "Bearer prova"}, True, True)
+SERVER = motori.Motore("http://ollama:11434", {}, False)
+
+
+@pytest.fixture(autouse=True)
+def _stato_pulito(monkeypatch, tmp_path):
+    """Ogni prova parte senza pause, senza caricamenti recenti e senza ponte verso il PC."""
+    monkeypatch.setattr(motori, "_FILE_SCHEDA", tmp_path / "scheda.json")
+    monkeypatch.setattr(motori, "_lento", {})
+    monkeypatch.setattr(motori, "_scheda_vista", {})
+    monkeypatch.setattr(motori, "_preparato_alle", {})
+    monkeypatch.setattr(motori, "_in_corso", set())
+    monkeypatch.setenv("PCT_LEX_PC_PRIVATO", "0")
+    monkeypatch.delenv("PCT_LEX_VOCE_SOLO_PC", raising=False)
+    monkeypatch.delenv("PCT_LEX_VOCE_SCHEDA_GRAFICA", raising=False)
 
 
 @pytest.fixture
@@ -15,12 +36,13 @@ def modello(monkeypatch):
     risposte = []
     chiamate = []
 
-    def finto(messaggi, *, massimo, attesa):
+    def finto(messaggi, *, massimo, attesa, **_):
         chiamate.append(messaggi)
         return risposte.pop(0) if risposte else None
 
     monkeypatch.setattr(naturale, "attivo", lambda: True)
-    monkeypatch.setattr(naturale, "_chiama", finto)
+    monkeypatch.setattr(motori, "_destinazione", lambda: PC)
+    monkeypatch.setattr(motori, "chiama", finto)
     return risposte, chiamate
 
 
@@ -34,7 +56,7 @@ def test_la_voce_riformulata_si_usa_se_dice_solo_i_dati(modello):
                     "Poi giovedì 31 scade la memoria nella causa Rossi contro Bianchi: è un termine perentorio. "
                     "Vuole che gliela apra?")
     voce = naturale.parla("che impegni ho la prossima settimana", DATI, [])
-    assert voce.startswith("Allora, la prossima settimana")
+    assert voce.startswith("La prossima settimana")   # «Allora,» in apertura si toglie (25/12/2026)
     assert "Rossi contro Bianchi" in voce
     sistema = chiamate[0][0]["content"]
     assert "non aggiungere" in sistema.lower() and "segretaria" in sistema.lower()
@@ -101,11 +123,6 @@ def test_la_riformulazione_usa_la_conversazione_per_i_seguiti(modello):
 
 
 # ------------------------------------------------------------------ nel colloquio completo
-from types import SimpleNamespace  # noqa: E402
-
-from flask import Flask, g  # noqa: E402
-
-from web.services import lex_colloquio_studio as studio  # noqa: E402
 
 
 @pytest.fixture
@@ -309,34 +326,62 @@ def test_la_negazione_detta_su_un_udienza_deve_stare_nella_sua_frase():
     assert not naturale._fedele("Domani alle 09:30 c'è l'udienza RG 12/2026, e nessun appuntamento.", dati, "")
 
 
-
 def test_articolo_davanti_a_vocale_dopo_il_segnaposto():
     assert naturale._scoperti("Lunedì scade il [T1].", {"[T1]": "appello"}) == "Lunedì scade l’appello."
 
 
-def test_modello_lento_fa_leggere_subito_la_frase_dei_dati(monkeypatch):
-    chiamate = []
+def _lento(registro):
+    def chiama(messaggi, *, massimo, attesa, motore):
+        registro.append((attesa, motore.base))
+        raise motori.Lento
+    return chiama
 
-    def lento(messaggi, *, massimo, attesa):
-        chiamate.append(attesa)
-        raise naturale._Lento
 
+@pytest.fixture
+def sincrono(monkeypatch):
+    """I lavori in sottofondo girano subito, per controllarli."""
+    monkeypatch.setattr(motori, "_in_sottofondo", lambda funzione, base, *argomenti: funzione(*argomenti))
+
+
+def test_server_lento_sospende_solo_il_server_e_non_carica(monkeypatch, sincrono):
+    chiamate, caricamenti = [], []
+    destinazione = {"motore": SERVER}
     monkeypatch.setattr(naturale, "attivo", lambda: True)
-    monkeypatch.setattr(naturale, "_chiama", lento)
-    monkeypatch.setattr(naturale, "_lento_fino", 0.0)
-    monkeypatch.setattr(naturale, "_caricato", lambda: True)
+    monkeypatch.setattr(motori, "_destinazione", lambda: destinazione["motore"])
+    monkeypatch.setattr(motori, "chiama", _lento(chiamate))
+    monkeypatch.setattr(motori, "_in_memoria", lambda motore: [])
+    monkeypatch.setattr(motori, "_carica", caricamenti.append)
     assert naturale.parla("domani?", DATI, []) is None
-    assert chiamate == [naturale.ATTESA_VOCE_PREDEFINITA]
-    # Nei turni seguenti il modello non si interpella: nessuna attesa per l'avvocato.
+    assert chiamate == [(motori.ATTESA_VOCE_PREDEFINITA, SERVER.base)]
+    assert caricamenti == []  # sul server il modello della voce toglierebbe dalla memoria Lex AI
+    assert motori._lento[SERVER.base] - motori.time.monotonic() > motori.PAUSA_SE_LENTO_PC
+    # Nei turni seguenti il server non si interpella: nessuna attesa per l'avvocato.
     assert naturale.parla("e lunedì?", DATI, []) is None and len(chiamate) == 1
-    monkeypatch.setattr(naturale, "_lento_fino", 0.0)
-    assert naturale.parla("e lunedì?", DATI, []) is None and len(chiamate) == 2
+    assert naturale.capisci("mi dici come sono messo", []) is None and len(chiamate) == 1
+    # Il PC che torna disponibile si usa subito: la pausa del server non vale per lui.
+    destinazione["motore"] = PC
+    assert naturale.parla("e lunedì?", DATI, []) is None and chiamate[-1][1] == PC.base
 
 
-def test_capisci_lento_lascia_la_frase_alle_regole(monkeypatch):
+def test_pc_lento_pausa_di_un_minuto_e_carica_se_scarico(monkeypatch, sincrono):
+    chiamate, caricamenti = [], []
     monkeypatch.setattr(naturale, "attivo", lambda: True)
-    monkeypatch.setattr(naturale, "_chiama", lambda *a, **k: (_ for _ in ()).throw(naturale._Lento()))
+    monkeypatch.setattr(motori, "_destinazione", lambda: PC)
+    monkeypatch.setattr(motori, "chiama", _lento(chiamate))
+    monkeypatch.setattr(motori, "_in_memoria", lambda motore: [{"name": "altro:1b", "size_vram": 1}])
+    monkeypatch.setattr(motori, "_carica", lambda motore: caricamenti.append(motore) and False)
+    assert naturale.parla("domani?", DATI, []) is None
+    assert caricamenti == [PC]
+    assert 0 < motori._lento[PC.base] - motori.time.monotonic() <= motori.PAUSA_SE_LENTO_PC
+
+
+def test_capisci_lento_lascia_la_frase_alle_regole(monkeypatch, sincrono):
+    monkeypatch.setattr(naturale, "attivo", lambda: True)
+    monkeypatch.setattr(motori, "_destinazione", lambda: PC)
+    monkeypatch.setattr(motori, "chiama", _lento([]))
+    monkeypatch.setattr(motori, "_in_memoria", lambda motore: [{"name": motori.modello(), "size_vram": 1}])
     assert naturale.capisci("mi dici come sono messo", []) is None
+    assert motori._lento[PC.base] > motori.time.monotonic()
 
 
 def test_timeout_vero_diventa_lento(monkeypatch):
@@ -345,37 +390,259 @@ def test_timeout_vero_diventa_lento(monkeypatch):
     def scaduto(*a, **k):
         raise requests.ReadTimeout()
 
-    monkeypatch.setattr(naturale.requests, "post", scaduto)
-    monkeypatch.setattr(naturale, "_indirizzo", lambda: "http://ollama:11434")
-    with pytest.raises(naturale._Lento):
-        naturale._chiama([], massimo=10, attesa=0.1)
+    monkeypatch.setattr(motori.requests, "post", scaduto)
+    with pytest.raises(motori.Lento):
+        motori.chiama([], massimo=10, attesa=0.1, motore=SERVER)
 
 
-def test_modello_scarico_si_carica_in_sottofondo_e_si_riprova_presto(monkeypatch):
-    caricamenti = []
+def test_solo_pc_senza_pc_non_chiama_il_server(monkeypatch):
+    """In produzione (``PCT_LEX_VOCE_SOLO_PC=1``) con il PC spento Lex legge subito la frase dei dati."""
+    from web.services import lex_pc_privato
+
+    monkeypatch.setenv("PCT_LEX_VOCE_SOLO_PC", "1")
     monkeypatch.setattr(naturale, "attivo", lambda: True)
-    monkeypatch.setattr(naturale, "_chiama", lambda *a, **k: (_ for _ in ()).throw(naturale._Lento()))
-    monkeypatch.setattr(naturale, "_caricato", lambda: False)
-    monkeypatch.setattr(naturale, "_carica_in_sottofondo", lambda: caricamenti.append(1))
-    monkeypatch.setattr(naturale, "_lento_fino", 0.0)
+    monkeypatch.setattr(lex_pc_privato, "disponibile", lambda: None)
+    monkeypatch.setattr(motori.requests, "post", lambda *a, **k: pytest.fail("il server non va interpellato"))
+    assert motori._destinazione() is None
     assert naturale.parla("domani?", DATI, []) is None
-    assert caricamenti == [1]
-    assert naturale._lento_fino - naturale.time.monotonic() <= naturale.PAUSA_CARICAMENTO
+    assert naturale.capisci("mi dici come sono messo", []) is None
 
 
-def test_prepara_carica_il_modello_scarico_una_volta_ogni_30_secondi(monkeypatch):
-    caricamenti = []
+def test_scheda_grafica_dello_stesso_host_si_dichiara(monkeypatch):
+    from web.services import lex_pc_privato
+
+    monkeypatch.setattr(lex_pc_privato, "disponibile", lambda: None)
+    monkeypatch.setattr(motori, "_indirizzo", lambda: "http://host.docker.internal:11434")
+    assert motori._destinazione() == motori.Motore("http://host.docker.internal:11434", {}, None)
+    monkeypatch.setenv("PCT_LEX_VOCE_SCHEDA_GRAFICA", "1")
+    assert motori._destinazione().veloce is True
+    monkeypatch.setenv("PCT_LEX_VOCE_SCHEDA_GRAFICA", "0")
+    assert motori._destinazione().veloce is False
+
+
+def test_prepara_non_fa_rete_nel_turno_e_parte_una_volta_ogni_30_secondi(monkeypatch):
+    from web.services import lex_pc_privato
+
+    lavori = []
     monkeypatch.setattr(naturale, "attivo", lambda: True)
-    monkeypatch.setattr(naturale, "_caricato", lambda: False)
-    monkeypatch.setattr(naturale, "_carica_in_sottofondo", lambda: caricamenti.append(1))
-    monkeypatch.setattr(naturale, "_lento_fino", 0.0)
-    monkeypatch.setattr(naturale, "_preparato_alle", 0.0)
-    monkeypatch.setattr(naturale, "_destinazione", lambda: ("http://100.69.184.43:8091", {}, True))
+    monkeypatch.setattr(lex_pc_privato, "ponte", lambda: (PC.base, PC.intestazioni))
+    monkeypatch.setattr(motori.requests, "get", lambda *a, **k: pytest.fail("nessuna rete dentro il turno"))
+    monkeypatch.setattr(motori, "_in_sottofondo", lambda funzione, base, *argomenti: lavori.append((funzione, base, argomenti)))
     naturale.prepara()
     naturale.prepara()
-    assert caricamenti == [1]
+    assert lavori == [(motori._prepara_pc, PC.base, ((PC.base, PC.intestazioni),))]
+
+
+@pytest.mark.parametrize("ambiente", [{"PCT_LEX_VOCE_SOLO_PC": "1"}, {"PCT_LEX_VOCE_SCHEDA_GRAFICA": "0"}])
+def test_prepara_sul_server_senza_scheda_grafica_non_carica(monkeypatch, ambiente):
+    from web.services import lex_pc_privato
+
+    lavori = []
+    for nome, valore in ambiente.items():
+        monkeypatch.setenv(nome, valore)
+    monkeypatch.setattr(naturale, "attivo", lambda: True)
+    monkeypatch.setattr(lex_pc_privato, "ponte", lambda: None)
+    monkeypatch.setattr(motori, "_in_sottofondo", lambda *a: lavori.append(a))
+    naturale.prepara()
+    assert lavori == []
+
+
+@pytest.mark.parametrize("in_memoria, carica", [
+    ([], False),                                                     # memoria vuota: non si sa, non si carica
+    ([{"name": "iusentra-lex:9b", "size_vram": 0}], False),          # Lex AI sul processore: lo si toglierebbe
+    ([{"name": "iusentra-lex:9b", "size_vram": 6_000_000_000}], True),  # scheda grafica: si carica la voce
+    ([{"name": "gemma3:4b", "size_vram": 3_000_000_000}], False),    # già caricata
+    (None, False),                                                   # Ollama non risponde
+])
+def test_prepara_sullo_stesso_host_carica_solo_con_scheda_grafica_certa(monkeypatch, in_memoria, carica):
+    caricamenti = []
+    monkeypatch.setenv("PCT_LEX_VOCE_MODELLO", "gemma3:4b")
+    monkeypatch.setattr(motori, "_in_memoria", lambda motore: in_memoria)
+    monkeypatch.setattr(motori, "_carica", caricamenti.append)
+    motori._prepara_motore(motori.Motore("http://host.docker.internal:11434", {}, None))
+    assert bool(caricamenti) is carica
+
+
+@pytest.mark.parametrize("in_memoria, pausa_lunga, carica", [
+    ([{"name": "iusentra-lex:9b", "size_vram": 0}], True, False),   # processore: quarto d'ora, Lex AI resta
+    ([{"name": "iusentra-lex:9b", "size_vram": 6_000_000_000}], False, True),
+    ([], False, True),                                               # memoria vuota: si carica, poi si saprà
+])
+def test_dopo_il_ritardo_decide_dalla_memoria_di_ollama(monkeypatch, sincrono, in_memoria, pausa_lunga, carica):
+    caricamenti = []
+    motore = motori.Motore("http://host.docker.internal:11434", {}, None)
+    monkeypatch.setenv("PCT_LEX_VOCE_MODELLO", "gemma3:4b")
+    monkeypatch.setattr(motori, "_in_memoria", lambda m: in_memoria)
+    monkeypatch.setattr(motori, "_carica", lambda m: caricamenti.append(m) or False)
+    motori.rallentato(motore)
+    attesa = motori._lento[motore.base] - motori.time.monotonic()
+    assert (attesa > motori.PAUSA_SE_LENTO_PC) is pausa_lunga
+    assert bool(caricamenti) is carica
+
+
+def test_appena_caricato_il_modello_la_voce_riprende_subito(monkeypatch, sincrono):
+    monkeypatch.setattr(motori, "_in_memoria", lambda m: [])
+    monkeypatch.setattr(motori, "_carica", lambda m: True)
+    motori.rallentato(PC)
+    assert not motori._in_pausa(PC)
+
+
+def test_prepara_pc_carica_solo_se_raggiungibile_e_scarico(monkeypatch):
+    from web.services import lex_pc_privato
+
+    caricamenti = []
+    monkeypatch.setenv("PCT_LEX_VOCE_MODELLO", "gemma3:4b")
+    monkeypatch.setattr(motori, "_carica", caricamenti.append)
+    monkeypatch.setattr(lex_pc_privato, "raggiungibile", lambda dati: False)
+    motori._prepara_pc((PC.base, PC.intestazioni))
+    monkeypatch.setattr(lex_pc_privato, "raggiungibile", lambda dati: True)
+    monkeypatch.setattr(motori, "_in_memoria", lambda m: [{"name": "gemma3:4b", "size_vram": 1}])
+    motori._prepara_pc((PC.base, PC.intestazioni))
+    monkeypatch.setattr(motori, "_in_memoria", lambda m: [])
+    motori._prepara_pc((PC.base, PC.intestazioni))
+    assert caricamenti == [PC]
+
+
+class _Risposta:
+    def __init__(self, codice, dati):
+        self.status_code, self._dati = codice, dati
+
+    def raise_for_status(self):
+        import requests
+
+        if self.status_code >= 400:
+            raise requests.HTTPError(str(self.status_code))
+
+    def json(self):
+        return self._dati
+
+
+@pytest.mark.parametrize("risposta, atteso", [
+    (_Risposta(429, {"error": "local model busy"}), None),     # occupato: non vuol dire «scarico»
+    (_Risposta(401, {"error": "authentication required"}), None),
+    (_Risposta(200, ["non", "un", "dizionario"]), None),
+    (_Risposta(200, {"models": [{"name": "altro:1b"}]}), False),
+    (_Risposta(200, {"models": [{"name": "gemma3:4b"}]}), True),
+])
+def test_caricato_distingue_errori_e_modello_scarico(monkeypatch, risposta, atteso):
+    monkeypatch.setattr(motori.requests, "get", lambda *a, **k: risposta)
+    monkeypatch.setenv("PCT_LEX_VOCE_MODELLO", "gemma3:4b")
+    assert motori._caricato(PC) is atteso
+
+
+def test_caricamento_usa_il_motore_deciso(monkeypatch):
+    inviate = []
+    monkeypatch.setattr(motori.requests, "post",
+                        lambda url, headers, timeout, json: inviate.append((url, headers, json)) or _Risposta(200, {}))
+    motori._carica(PC)
+    assert inviate == [(PC.base + "/api/generate", PC.intestazioni,
+                        {"model": motori.modello(), "stream": False, "keep_alive": motori._keep_alive()})]
 
 
 def test_seguito_detto_prima_della_risposta_eredita_l_argomento_interrotto(chiamata, modello):
     esito = studio.dialogue("E domani invece?", "", interrupted="Che impegno la prossima settimana?")
     assert esito["source"] == "Agenda e scadenziario" and esito["text"].startswith("Domani è libero")
+
+
+def test_seguito_detto_sopra_la_voce_prende_l_argomento_interrotto_anche_con_un_contesto(chiamata, modello):
+    """Contesto sulle PEC, poi «che udienze ho la prossima settimana?» interrotta da «e domani invece?» prima della
+    risposta: si parla di udienze, non di PEC (revisione del 24/12/2026)."""
+    contesto = studio.context_signer().dumps({"topic": "pec"})
+    esito = studio.dialogue("E domani invece?", contesto, interrupted="Che udienze ho la prossima settimana?")
+    assert esito["source"] != "PEC ricevute" and "udienz" in esito["text"].lower()
+
+
+def test_la_scheda_grafica_vista_una_volta_si_ricorda_a_memoria_vuota(monkeypatch):
+    """Dopo mezz'ora senza chiamate Ollama scarica i modelli: la scheda grafica vista prima resta nota, e all'inizio
+    della chiamata seguente il modello della voce si carica subito."""
+    caricamenti = []
+    motore = motori.Motore("http://host.docker.internal:11434", {}, None)
+    monkeypatch.setenv("PCT_LEX_VOCE_MODELLO", "gemma3:4b")
+    monkeypatch.setattr(motori, "_carica", caricamenti.append)
+    monkeypatch.setattr(motori, "_in_memoria", lambda m: [{"name": "gemma3:4b", "size_vram": 3_000_000_000}])
+    motori._prepara_motore(motore)
+    monkeypatch.setattr(motori, "_in_memoria", lambda m: [])
+    motori._prepara_motore(motore)
+    assert caricamenti == [motore]
+
+
+@pytest.mark.parametrize("voce, fedele", [
+    ("Domani, lunedì 28, scade l'appello, ed è un termine perentorio.", False),   # giro g5 del 25/12/2026
+    ("Lunedì 28 scade l'appello, ed è un termine perentorio.", True),
+    ("Martedì 28 scade l'appello, ed è un termine perentorio.", False),
+    ("Oggi scade l'appello, ed è un termine perentorio.", False),
+])
+def test_giorni_detti_solo_se_nei_dati(voce, fedele):
+    dati = "La prossima settimana ha 1 scadenza. Lunedì 28, scade appello, termine perentorio."
+    assert naturale._fedele(voce, dati, "È per la prossima settimana.") is fedele
+
+
+def test_giorno_della_settimana_ricavato_dalla_data_in_cifre():
+    dati = "Appello (termine breve): scade il 28/12/2026, termine perentorio."
+    assert naturale._fedele("L'appello scade lunedì 28 dicembre, termine perentorio.", dati, "quando scade?")
+    assert not naturale._fedele("L'appello scade martedì 28 dicembre, termine perentorio.", dati, "quando scade?")
+
+
+def test_preparazione_di_uno_studio_non_toglie_quella_di_un_altro(monkeypatch):
+    """La pausa di 30 s vale per motore: il turno di uno studio senza PC non salta la preparazione del PC."""
+    from web.services import lex_pc_privato
+
+    lavori = []
+    monkeypatch.setattr(naturale, "attivo", lambda: True)
+    monkeypatch.setattr(motori, "_indirizzo", lambda: SERVER.base)
+    monkeypatch.setenv("PCT_LEX_VOCE_SCHEDA_GRAFICA", "1")
+    monkeypatch.setattr(motori, "_in_sottofondo", lambda funzione, base, *argomenti: lavori.append(base))
+    monkeypatch.setattr(lex_pc_privato, "ponte", lambda: None)
+    naturale.prepara()
+    monkeypatch.setattr(lex_pc_privato, "ponte", lambda: (PC.base, PC.intestazioni))
+    naturale.prepara()
+    assert lavori == [SERVER.base, PC.base]
+
+
+def test_un_solo_lavoro_in_sottofondo_per_motore(monkeypatch):
+    import threading
+
+    via, fine, eseguiti = threading.Event(), threading.Event(), []
+
+    def lungo(nome):
+        eseguiti.append(nome)
+        via.set()
+        fine.wait(5)
+
+    motori._in_sottofondo(lungo, PC.base, "primo")
+    assert via.wait(5)
+    motori._in_sottofondo(lungo, PC.base, "doppione")      # stesso motore, ancora al lavoro: non parte
+    fine.set()
+    for _ in range(100):
+        if not motori._in_corso:
+            break
+        motori.time.sleep(0.01)
+    via.clear()
+    fine.clear()
+    motori._in_sottofondo(lungo, PC.base, "dopo")          # finito il primo, si può ripartire
+    assert via.wait(5)
+    fine.set()
+    assert eseguiti == ["primo", "dopo"]
+
+
+@pytest.mark.parametrize("detta, attesa", [
+    ("Ok, perfetto. Domani non ha impegni.", "Domani non ha impegni."),          # prova a voce h1 del 25/12/2026
+    ("Certo. Lunedì 28 scade l'appello.", "Lunedì 28 scade l'appello."),
+    ("Allora, ecco: domani non ha impegni.", "Domani non ha impegni."),
+    ("Sì, domani è libero.", "Sì, domani è libero."),                            # il sì è la risposta: resta
+    ("Perfettamente in regola.", "Perfettamente in regola."),
+])
+def test_la_voce_non_comincia_con_un_intercalare(detta, attesa):
+    assert naturale._senza_attacco(detta) == attesa
+
+
+def test_scheda_grafica_vista_ricordata_dopo_un_riavvio(monkeypatch):
+    """Dopo il riavvio dell'app la memoria era vuota: con Ollama scarico non si sapeva più della scheda grafica e il
+    modello non si precaricava (prova a voce del 25/12/2026: 12,8 s per il primo seguito)."""
+    stesso_host = motori.Motore("http://ollama:11434", {}, None)
+    motori._con_scheda(stesso_host, [{"name": "gemma3:4b", "size_vram": 3_000_000_000}], nel_dubbio=False)
+    monkeypatch.setattr(motori, "_scheda_vista", {})                     # riavvio: memoria del processo vuota
+    assert motori._con_scheda(stesso_host, [], nel_dubbio=False) is True
+    motori._con_scheda(stesso_host, [{"name": "iusentra-lex:9b", "size_vram": 0}], nel_dubbio=True)
+    monkeypatch.setattr(motori, "_scheda_vista", {})
+    assert motori._con_scheda(stesso_host, [], nel_dubbio=True) is False

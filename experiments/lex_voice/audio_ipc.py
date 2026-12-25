@@ -4,9 +4,11 @@ from __future__ import annotations
 import io
 import os
 from pathlib import Path
+import signal
 import socket
 import socketserver
 import struct
+import threading
 from threading import BoundedSemaphore, Event, Lock
 import wave
 
@@ -182,8 +184,18 @@ class AudioServer(socketserver.ThreadingUnixStreamServer):
                 pass
 
 
+def arresto_ordinato(daemon) -> None:
+    """SIGTERM («docker stop»): il servizio smette di accettare richieste ed esce dal ``with``, che toglie il proprio
+    collegamento. Prima il processo moriva lasciandolo e il servizio nuovo non partiva («Address already in use»)."""
+    def ferma(*_):
+        threading.Thread(target=daemon.shutdown, daemon=True).start()  # shutdown non può girare nel thread che serve
+
+    signal.signal(signal.SIGTERM, ferma)
+
+
 if __name__ == "__main__":
     from speech_engine import Speech
 
     with AudioServer(os.environ["LEX_VOICE_AUDIO_SOCKET"], Speech()) as daemon:
+        arresto_ordinato(daemon)
         daemon.serve_forever()

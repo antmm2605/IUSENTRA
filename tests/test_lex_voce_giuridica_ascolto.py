@@ -168,3 +168,18 @@ def test_lex_riconosce_corte_e_sentenza_dalla_domanda_parlata(detto, corte, sent
 def test_i_numeri_comuni_non_diventano_cifre():
     for frase in ("ho due udienze domani", "tre clienti hanno chiamato", "fissa alle sedici e trenta", "fra venti giorni"):
         assert domanda_da_parlato(frase) == frase
+
+
+@pytest.mark.parametrize("sentito, domanda", [
+    ("Ci sono pieci nuove oggi?", "Ci sono PEC nuove oggi?"),          # prova a voce del 24/12/2026
+    ("Ci sono pi e ci nuove?", "Ci sono PEC nuove?"),
+    ("le piecì di oggi", "le PEC di oggi"),
+    ("Mi leggi la pieci del tribunale?", "Mi leggi la PEC del tribunale?"),
+])
+def test_pec_sentita_male_dal_riconoscimento(sentito, domanda):
+    assert domanda_da_parlato(sentito) == domanda
+
+
+@pytest.mark.parametrize("frase", ["la pace è fatta", "una specie di accordo", "pieceworker"])
+def test_parole_vicine_a_pec_restano(frase):
+    assert domanda_da_parlato(frase) == frase

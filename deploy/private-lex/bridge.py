@@ -5,6 +5,7 @@ import hmac
 import ipaddress
 import json
 import os
+import re
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -13,18 +14,50 @@ from urllib.request import Request, urlopen
 
 MAX_BODY = 2 * 1024 * 1024
 MAX_RESPONSE = 16 * 1024 * 1024
-SLOTS = threading.BoundedSemaphore(2)
 LLAMA = "http://127.0.0.1:8090"
 OLLAMA = "http://127.0.0.1:11434"
+# Posti separati: una stesura lunga sul modello grande non toglie il posto alla voce, e viceversa.
+SLOTS = {LLAMA: threading.BoundedSemaphore(2), OLLAMA: threading.BoundedSemaphore(2)}
+# Le letture di stato (una al minuto dal server) non occupano posti e non aspettano la generazione.
+STATUS_ROUTES = {("GET", "/api/version"), ("GET", "/api/ps")}
+STATUS_TIMEOUT = 5
 LLAMA_ROUTES = {("GET", "/v1/models"), ("POST", "/v1/chat/completions"), ("GET", "/props"),
                 ("POST", "/apply-template"), ("POST", "/tokenize")}
 # Voce e Lex AI del server sulla scheda grafica del PC (24/12/2026): solo lettura dello stato, chat e generazione,
 # mai scaricare, creare, copiare o cancellare modelli.
 OLLAMA_ROUTES = {("GET", "/api/version"), ("GET", "/api/ps"), ("POST", "/api/chat"), ("POST", "/api/generate")}
-OLLAMA_MODELS = "gemma3:4b,iusentra-lex-v3:9b"
+OLLAMA_MODELS = "gemma3:4b"
 # Il corpo verso Ollama si ricostruisce solo da questi campi: chiavi doppie o scritte diversamente («Model»)
 # non possono far leggere a Ollama un modello diverso da quello controllato.
 OLLAMA_FIELDS = {"model", "messages", "prompt", "system", "stream", "keep_alive", "options", "format", "think"}
+# Opzioni di generazione ammesse, con i loro limiti: niente generazioni infinite, contesti enormi o modello tolto
+# dalla scheda grafica; il modello resta in memoria al più un'ora.
+OLLAMA_OPTIONS = {"temperature": (0, 2), "top_p": (0, 1), "top_k": (0, 200), "repeat_penalty": (0, 3),
+                  "num_predict": (1, 1024), "seed": (0, 2**31 - 1)}
+KEEP_ALIVE_MAX = 3600
+
+
+def keep_alive_ok(value):
+    if isinstance(value, bool):
+        return False
+    if isinstance(value, int):
+        return 0 <= value <= KEEP_ALIVE_MAX
+    match = re.fullmatch(r"(\d{1,4})([sm])", value) if isinstance(value, str) else None
+    return bool(match) and int(match[1]) * (60 if match[2] == "m" else 1) <= KEEP_ALIVE_MAX
+
+
+def options_ok(options):
+    if not isinstance(options, dict):
+        return False
+    return all(option_ok(key, value) for key, value in options.items())
+
+
+def option_ok(key, value):
+    if key == "stop":
+        return isinstance(value, list) and len(value) <= 4 and all(isinstance(v, str) and len(v) <= 32 for v in value)
+    if key not in OLLAMA_OPTIONS or isinstance(value, bool) or not isinstance(value, (int, float)):
+        return False
+    return OLLAMA_OPTIONS[key][0] <= value <= OLLAMA_OPTIONS[key][1]
 
 
 def unique_keys(pairs):
@@ -42,8 +75,16 @@ def ollama_body(raw, allowed_models):
         return None
     if payload.get("stream") is not False or not isinstance(payload.get("model"), str):
         return None
+    if "options" in payload and not options_ok(payload["options"]):
+        return None
+    if "keep_alive" in payload and not keep_alive_ok(payload["keep_alive"]):
+        return None
+    if "think" in payload and not isinstance(payload["think"], bool):
+        return None
     if payload["model"] not in allowed_models:
         return False
+    # Senza «num_predict» Ollama genererebbe senza limite fino al timeout: il tetto vale sempre.
+    payload["options"] = {**payload.get("options", {}), "num_predict": payload.get("options", {}).get("num_predict", 1024)}
     return json.dumps(payload).encode()
 
 
@@ -127,24 +168,33 @@ class Handler(BaseHTTPRequestHandler):
             except (ValueError, TypeError):
                 self.answer(400, b'{"error":"non-streaming JSON object required"}')
                 return
-        if not SLOTS.acquire(blocking=False):
+        if route in STATUS_ROUTES:
+            self.answer(*forward(upstream_base, self.command, self.path, body, STATUS_TIMEOUT))
+            return
+        slots = SLOTS[upstream_base]
+        if not slots.acquire(blocking=False):
             self.answer(429, b'{"error":"local model busy"}')
             return
         try:
-            request = Request(upstream_base + self.path, data=body,
-                              headers={"Content-Type": "application/json"}, method=self.command)
-            with urlopen(request, timeout=600) as upstream:
-                result = upstream.read(MAX_RESPONSE + 1)
-                if len(result) > MAX_RESPONSE:
-                    self.answer(502, b'{"error":"response limit exceeded"}')
-                else:
-                    self.answer(upstream.status, result)
-        except HTTPError:
-            self.answer(502, b'{"error":"local model rejected request"}')
-        except (URLError, TimeoutError, OSError):
-            self.answer(503, b'{"error":"local model unavailable"}')
+            result = forward(upstream_base, self.command, self.path, body, 600)
         finally:
-            SLOTS.release()
+            slots.release()  # il posto si libera prima di rispondere: la richiesta seguente lo trova libero
+        self.answer(*result)
+
+
+def forward(upstream_base, method, path, body, timeout):
+    """Stato e corpo della risposta del modello locale, senza scrivere nulla nei log."""
+    try:
+        request = Request(upstream_base + path, data=body, headers={"Content-Type": "application/json"}, method=method)
+        with urlopen(request, timeout=timeout) as upstream:
+            result = upstream.read(MAX_RESPONSE + 1)
+            if len(result) > MAX_RESPONSE:
+                return 502, b'{"error":"response limit exceeded"}'
+            return upstream.status, result
+    except HTTPError:
+        return 502, b'{"error":"local model rejected request"}'
+    except (URLError, TimeoutError, OSError):
+        return 503, b'{"error":"local model unavailable"}'
 
 
 def main():

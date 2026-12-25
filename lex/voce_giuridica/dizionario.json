@@ -131,7 +131,7 @@
     {"scritto": ["P.A.T.", "PAT"], "detto": "processo amministrativo telematico", "parlato": ["processo amministrativo telematico"], "canonico": "PAT", "maiuscole_esatte": true},
     {"scritto": ["P.T.T.", "PTT"], "detto": "processo tributario telematico", "parlato": ["processo tributario telematico"], "canonico": "PTT", "maiuscole_esatte": true},
     {"scritto": ["P.S.T.", "PST"], "detto": "portale dei servizi telematici", "parlato": ["portale dei servizi telematici", "portale servizi telematici"], "canonico": "PST", "maiuscole_esatte": true},
-    {"scritto": ["P.E.C.", "PEC"], "detto": "posta elettronica certificata", "parlato": ["posta elettronica certificata", "posta certificata", "pec"], "canonico": "PEC", "maiuscole_esatte": true},
+    {"scritto": ["P.E.C.", "PEC"], "detto": "posta elettronica certificata", "parlato": ["posta elettronica certificata", "posta certificata", "pec", "pi e ci"], "ascolto": ["pieci", "piecì", "pi-e-ci"], "canonico": "PEC", "maiuscole_esatte": true},
     {"scritto": ["R.d.A.C.", "RdAC"], "detto": "ricevuta di avvenuta consegna", "parlato": ["ricevuta di avvenuta consegna"], "canonico": "RdAC", "maiuscole_esatte": true},
     {"scritto": ["c.u."], "detto": "contributo unificato", "parlato": ["contributo unificato"], "canonico": "c.u."},
     {"scritto": ["C.C.N.L.", "CCNL", "c.c.n.l."], "detto": "contratto collettivo nazionale di lavoro", "parlato": ["contratto collettivo nazionale di lavoro", "contratto collettivo nazionale", "ci ci enne elle"], "canonico": "CCNL"},

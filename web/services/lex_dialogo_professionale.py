@@ -381,14 +381,17 @@ def _turno(question, state, opened):
     prefix = ""
     greeting = re.match(r"^(?:(?:ehi )?lex )?(buon giorno|buongiorno|buonasera|buona sera|salve|ciao)(?: lex)?\b", q)
     if greeting:
-        prefix = greeting[1].capitalize() + ", avvocato! "
+        parola = {"buon giorno": "Buongiorno", "buona sera": "Buonasera"}.get(greeting[1], greeting[1].capitalize())
+        prefix = parola + ", avvocato. "
         q = q[greeting.end():].strip()
         if not q:
             return prefix + ("Riprendiamo dalla pratica di cui parlavamo?" if state.get("case")
                              else "Da dove cominciamo oggi?"), "", state
-    if q in {"come stai", "come va", "ci sei", "sei li", "mi senti", "lex", "pronto"}:
+    if q in {"come stai", "come va", "tutto bene", "tutto bene lex"}:
+        return (prefix + "Bene, grazie. " if prefix else "Bene, grazie, avvocato. ") + "Mi dica pure.", "", state
+    if q in {"ci sei", "sei li", "mi senti", "lex", "pronto"}:
         return (prefix or "Sono qui, avvocato. ") + "Mi dica pure.", "", state
-    if q in {"come stai oggi", "tutto bene", "tutto bene lex"}:
+    if q in {"come stai oggi"}:
         return prefix + "Sono pronto, grazie. Su cosa lavoriamo oggi?", "", state
     if q in {"aiuto", "cosa puoi fare", "come puoi aiutarmi"}:
         return ("Posso consultare le pratiche e i dati a cui ha accesso, controllare agenda e PEC "
@@ -456,7 +459,9 @@ def _turno(question, state, opened):
          "mi ricordi la controparte": "controparte", "abbiamo ricevuto nuove pec": "pec in arrivo",
          "ci sono pec da leggere": "pec non lette", "quali sono i prossimi impegni": "appuntamenti"
          }.get(q, q)
-    if q in {"si", "si grazie", "certamente", "va bene", "procedi", "controlla pure", "no", "no grazie"} and not state.get("offer"):
+    # «Sì» dopo «Intende Rossi Mario?» sceglie l'unico cliente proposto: lo decide il colloquio.
+    if (q in {"si", "si grazie", "certamente", "va bene", "procedi", "controlla pure", "no", "no grazie"}
+            and not state.get("offer") and len(state.get("choices") or []) != 1):
         raise Clarify("Mi precisa che cosa vuole controllare?", repair="unbound_reply")
     if q in {"come siamo messi", "a che punto siamo", "facciamo il punto", "come procede"} and not (opened or state.get("case")):
         return "Di quale pratica parliamo, avvocato? Mi basta il nome del cliente o il numero di ruolo con l’anno.", "", {"pending": "fascicoli"}
@@ -470,7 +475,8 @@ def _turno(question, state, opened):
             q = "situazione fascicolo" if state.get("case") else "situazione di questo fascicolo"
     q = re.sub(r"^(?:lex |per favore |mi puo dire |mi puoi dire |puoi controllare |mi dici |"
                r"mi fai il punto |facciamo il punto |mi aggiorni |vorrei sapere )+", "", q)
-    if q in {"si", "si grazie", "certamente", "va bene", "procedi", "controlla pure", "no", "no grazie"}:
+    if q in {"si", "si grazie", "certamente", "va bene", "procedi", "controlla pure", "no", "no grazie"} \
+            and len(state.get("choices") or []) != 1:
         state = dict(state)
         state.pop("offer", None)
         if q.startswith("no"):

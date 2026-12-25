@@ -14,9 +14,12 @@ def _env_float(name, low, high):
     return value if low <= value <= high else None
 
 
-# Valori predefiniti del parlato: «length_scale» maggiore di 1 rallenta la voce.
-LENGTH_SCALE = 1.10
-SENTENCE_PAUSE_MS = 450
+# Valori predefiniti del parlato: «length_scale» maggiore di 1 rallenta la voce. 24/12/2026, richiesta dell'avvocato
+# («parla un poco più veloce di una persona, tarala come una persona reale»): misurati su quattro risposte tipiche di
+# Lex, 1,10 dava 7,7 sillabe al secondo mentre parla; 1,25 ne dà 7,0, il passo di una persona calma al telefono, e
+# 0,6 s fra le frasi lasciano il tempo di seguire date e nomi.
+LENGTH_SCALE = 1.25
+SENTENCE_PAUSE_MS = 600
 
 
 # Lessico del riconoscimento (faster-whisper, «hotwords»): le parole dello studio e quelle giuridiche che il
@@ -29,14 +32,18 @@ LESSICO = (
     "PEC, ricevuta di consegna, RG, registro generale, relata di notifica, attestazione di conformità, "
     "decreto ingiuntivo, ordinanza, sentenza, dispositivo, giudice, cancelleria, tribunale, Corte d'appello, "
     "Cassazione, Sezioni Unite, CTU, articolo, comma, codice civile, codice di procedura civile, "
-    "decreto legislativo, fumus boni iuris, periculum in mora, inaudita altera parte, ne bis in idem, de cuius"
+    "decreto legislativo, fumus boni iuris, periculum in mora, inaudita altera parte, ne bis in idem, de cuius, "
+    # Agenda al telefono (prova a voce del 25/12/2026: «E lunedì ho tempo?» sentito «E l'one dio tempo»).
+    "agenda, impegni, appuntamento, oggi, domani, dopodomani, lunedì, martedì, mercoledì, giovedì, venerdì, sabato, "
+    "domenica, prossima settimana"
 )
 # Contesto del dettato («initial_prompt»): poche frasi nel registro in cui l'avvocato parla a Lex, perché il
 # modello scelga la divisione delle parole giusta («al cliente le», non «al clientele»). Non è una risposta:
 # con «condition_on_previous_text=False» vale solo come avvio di ogni frase dettata.
 CONTESTO_DETTATO = (
     "Dettato dell'avvocato a Lex, in studio legale. Prendi nota: chiedere al cliente i documenti e le buste paga. "
-    "Ricordami di sentire la cliente prima dell'udienza. Controlla la PEC, il fascicolo e i termini del ricorso."
+    "Ricordami di sentire la cliente prima dell'udienza. Controlla la PEC, il fascicolo e i termini del ricorso. "
+    "Lunedì ho tempo? Ci sono PEC nuove oggi?"
 )
 # Regolazione senza ricostruire l'immagine: variabile vuota = spento, assente = valore qui sopra.
 LESSICO = os.environ.get("LEX_VOICE_STT_LESSICO", LESSICO).strip()
@@ -103,8 +110,8 @@ class Synthesis:
             raise RuntimeError("Provision the local voice before startup.")
         self.tts = PiperVoice.load(tts.resolve())
         self.fixed = SynthesisConfig(noise_scale=0, noise_w_scale=0)
-        # Ritmo scelto dall'avvocato all'ascolto il 19/12/2026 (campione «1-lenta-poco»): voce un poco più lenta del
-        # modello (1,10) e 0,45 s di pausa fra una frase e la successiva, come in una telefonata.
+        # Ritmo: 19/12/2026 voce un poco più lenta del modello (1,10, scelta all'ascolto); 24/12/2026 passo di una
+        # persona calma al telefono (LENGTH_SCALE 1,25) e 0,6 s di pausa fra una frase e la successiva.
         self.sentence_pause_ms = max(0, min(800, int(os.environ.get("LEX_VOICE_SENTENCE_PAUSE_MS", str(SENTENCE_PAUSE_MS)))))
         # Velocità regolabile da variabile; variabilità della voce: senza variabili restano i valori del modello.
         self.spoken = SynthesisConfig(length_scale=_env_float("LEX_VOICE_LENGTH_SCALE", 0.8, 1.4) or LENGTH_SCALE,

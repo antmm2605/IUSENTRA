@@ -25,6 +25,10 @@ _LEGGI_PEC = re.compile(r"\b(?:cosa dice|che dice|cosa scrive|cosa vuole|cosa ch
                         r"di cosa (?:parla|si tratta)|contenuto|aprila|cosa c e scritto|cosa contiene|allegati)\b")
 _ORDINALI = {"prima": 0, "primo": 0, "ultima": 0, "piu recente": 0, "seconda": 1, "secondo": 1, "terza": 2, "terzo": 2}
 _SCADENZA = re.compile(r"\b(?:perentori\w*|scade|scadenza|scadenze|termine|entro quando|quando (?:devo|dobbiamo) depositare)\b")
+# Domande sul diritto («come si calcola il termine per l'appello?»): risponde la norma, non una scadenza della pratica.
+_DIRITTO = re.compile(r"\b(?:come si (?:calcola|calcolano|computa|computano|conta|contano)|quanto dura|quanti giorni|"
+                      r"cosa prevede|che cosa prevede|secondo la legge|secondo il codice|la legge|il codice|articol\w*|"
+                      r"art|norma|norme|in generale)\b")
 _GENERICHE = set("""perentorio perentoria perentori scadenza scadenze termine termini quando entro scade deposito depositare
 depositata atto ancora sempre questa questo quella quello settimana domani prossima prossimo dobbiamo devo
 cliente clienti pratica pratiche fascicolo fascicoli aperte aperti scadute scaduti mese mesi giorni studio""".split())
@@ -135,19 +139,43 @@ def _seguito_pec(q: str, state: dict):
     return testo, "PEC ricevute", state
 
 
+def _scadenza_indicata(trovate, oggi, state: dict):
+    """La scadenza di cui si parla: quella che Lex ha appena nominato («quella dell'appello»), altrimenti la prossima
+    ancora da venire, altrimenti l'ultima già passata (prova a voce del 24/12/2026: prima si prendeva la più vecchia)."""
+    from web.services.lex_colloquio_studio import MESI, _GIORNI
+
+    storia = state.get("storia") or []
+    detto = _norm(storia[-1][1]) if storia and isinstance(storia[-1], (list, tuple)) and len(storia[-1]) == 2 else ""
+
+    def nominata(due):
+        forme = (f"{due:%d/%m/%Y}", f"{_GIORNI[due.weekday()]} {due.day}", f"{due.day} {MESI[due.month - 1]}")
+        # Confronto a cifre intere: «2 gennaio» non è dentro «12 gennaio», «venerdì 2» non è «venerdì 23».
+        return bool(detto) and any(re.search(rf"(?<!\d){re.escape(_norm(f))}(?!\d)", detto) for f in forme)
+
+    ordinate = sorted(trovate, key=lambda pair: pair[0])
+    future = [pair for pair in ordinate if pair[0] >= oggi]
+    for gruppo in ([p for p in future if nominata(p[0])], [p for p in ordinate if nominata(p[0])], future):
+        if gruppo:
+            return gruppo[0]
+    return ordinate[-1]
+
+
 def _seguito_scadenza(q: str, state: dict):
-    if not _SCADENZA.search(q) or not db.allowed("scadenziario.leggi"):
+    if not _SCADENZA.search(q) or _DIRITTO.search(q) or not db.allowed("scadenziario.leggi"):
         return None
     parole = _parole(q)
     if not parole:
         return None
+    from web.services.lex_colloquio_studio import _di_quale_pratica
+
     oggi = datetime.now(db.ROME).date()
     trovate = [(due, item) for due, item in db.deadlines(oggi - timedelta(days=30), oggi + timedelta(days=365), "", "")
                if any(w in _norm(item.titolo).split() for w in parole)]
     if not trovate:
         return None
-    due, item = sorted(trovate, key=lambda pair: pair[0])[0]
-    titolo = item.titolo.strip()
+    due, item = _scadenza_indicata(trovate, oggi, state)
+    # Il titolo come lo direbbe una persona: senza la coda tecnica («— notifica ricevuta: sentenza») e con la pratica.
+    titolo = (str(item.titolo).split(" — ")[0].strip() or str(item.titolo).strip()) + _di_quale_pratica(item)
     scaduta = " ed è già scaduta" if due < oggi else ""
     if re.search(r"\bperentori", q):
         if item.perentorio:
@@ -157,9 +185,17 @@ def _seguito_scadenza(q: str, state: dict):
                      f"scadenza il {due:%d/%m/%Y}{scaduta}.")
     else:
         tipo = ", termine perentorio" if item.perentorio else ""
-        testo = f"{titolo}: scadenza il {due:%d/%m/%Y}{tipo}{scaduta}."
-    if len(trovate) > 1:
-        testo += f" Nello scadenziario ci sono altre {len(trovate) - 1} scadenze con lo stesso nome."
+        testo = f"{titolo}: scade il {due:%d/%m/%Y}{tipo}{scaduta}."
+    scelta = (due, getattr(item, "id_fascicolo", ""))
+    altre = {(d, getattr(i, "id_fascicolo", "")) for d, i in trovate if d >= oggi} - {scelta}
+    if altre:
+        # La pratica si nomina solo se è nota per tutte: senza fascicolo collegato non si sa se è la stessa.
+        nota = bool(scelta[1]) and all(f for _, f in altre)
+        stessa = all(f == scelta[1] for _, f in altre)
+        dove = ("" if not nota else ", per la stessa pratica" if stessa
+                else ", in un’altra pratica" if len(altre) == 1 else ", in altre pratiche")
+        testo += (f" Con lo stesso titolo ce n’è un’altra{dove}." if len(altre) == 1
+                  else f" Con lo stesso titolo ce ne sono altre {len(altre)}{dove}.")
     return testo, "Scadenziario", {"topic": "scadenze"}
 
 

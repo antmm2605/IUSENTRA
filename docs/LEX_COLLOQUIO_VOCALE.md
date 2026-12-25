@@ -170,6 +170,64 @@ processo audio locale, fascicoli reali; trascrizioni e audio in
   nota, un nome): per questo ogni scrittura viene riletta prima della conferma. Il modello `medium` non ha dato
   risultati migliori sulle stesse frasi ed è tre volte più lento.
 
+## Passo di una persona al telefono (24/12/2026)
+
+L'avvocato: «mi sembra che rispetto a una persona parli un poco più veloce, tarala come una persona reale». Misura
+sul processo audio (Piper `it_IT-paola-medium`, quattro risposte tipiche di Lex, sillabe contate sul testo detto):
+
+| `length_scale` | sillabe al secondo, in tutto | mentre parla |
+|---|---|---|
+| 1,10 | 5,62 | 7,68 |
+| 1,20 | 5,26 | 7,22 |
+| 1,25 | 5,12 | 6,99 |
+| 1,30 | 5,01 | 6,84 |
+
+Una persona calma al telefono parla intorno alle 6,5-7 sillabe al secondo: nuovi valori predefiniti
+`LENGTH_SCALE = 1.25` e `SENTENCE_PAUSE_MS = 600`. Il processo audio di produzione (`lex-voice-private`) non si
+aggiorna con il deploy ordinario: va ricostruito dall'immagine di `experiments/lex_voice/Dockerfile`.
+
+## Conversazione come con una persona (24/12/2026)
+
+Prova a voce con frasi dette liberamente (scenario `g` in `~/iusentra-controlli/misure/chiamata-20261219/prova-audio/`).
+Difetti trovati e corretti (test: `tests/test_lex_colloquio_come_persona.py`):
+
+- **Saluto con «come va?»**: «Buonasera Lex, come va?» → «Buonasera, Avvocato …. Bene, grazie. Mi dica pure.»;
+  senza saluto «Bene, grazie, Avvocato. Mi dica pure.» (`risposta_al_saluto` in `lex_segretaria.py`).
+- **«Domani ho qualcosa di importante?»**, «sono libero domani?», «domani cosa ho?»: con un giorno detto,
+  «qualcosa» sono udienze, appuntamenti e scadenze insieme (`_AGENDA_DETTA` in `lex_colloquio_studio.py`); prima
+  si leggeva solo l'agenda e si taceva un appello in scadenza.
+- **«Me lo ripeti?»**, «come hai detto?», «non ho sentito»: Lex ridice l'ultima risposta («Certo, le ripeto. …»),
+  con la stessa fonte; nella lettura di un atto resta la ripetizione propria della lettura.
+- **Recapito mancante**: «Non ho un numero di telefono registrato», non «il telefono è non registrato».
+- **«Quella dell'appello quando scade esattamente?»**: la scadenza è quella appena nominata (o la prossima), il
+  titolo senza la coda tecnica e con la pratica, e le omonime si contano solo fra quelle ancora da venire
+  (`_seguito_scadenza` in `lex_colloquio_seguiti.py`).
+
+Revisione indipendente e telefonate `g` e `h` del 25/12/2026 (test: `tests/test_lex_colloquio_revisione_20261225.py`):
+
+- **Disponibilità**: «sono libero/disponibile/impegnato», «ho tempo» con un giorno detto riguardano tutto lo studio
+  anche mentre si parla di una pratica, e la risposta comincia con sì o no («No, lunedì 28 ha 1 scadenza. Scade…»).
+  Le forme sono una sola (`LIBERO_DETTO`), usata anche da `lex_colloquio_panoramica._agenda`.
+- **Ripetere**: solo se la frase chiede soltanto di ripetere (`_SOLO_RIPETERE`); una risposta conservata tagliata si
+  ripete dall'inizio dicendolo.
+- **Nome ridotto**: se per trovare il cliente si toglie una parola detta accanto al nome, Lex chiede «Intende …?» e
+  il «sì» sceglie l'unico cliente proposto (`cliente_detto`).
+- **Frase storpiata**: il modello piccolo risponde `NON CAPITO` e Lex dice «Scusi, non ho capito bene. Può
+  ripetere?» senza perdere il contesto; le domande di diritto sul termine vanno a Lex AI.
+- **Guardia dei giorni**: «oggi», «domani» e i giorni della settimana solo se nei dati o calcolati da una data in
+  cifre; ogni «lunedì 28» deve corrispondere ai dati. Gli intercalari in apertura («Ok, perfetto.») si tolgono.
+- **Riconoscimento**: giorni della settimana, agenda e «PEC nuove oggi» nel lessico e nel contesto del dettato.
+
+## Modello della voce sulla scheda grafica del PC (24/12/2026)
+
+Il motore del modello della voce (`web/services/lex_voce_motore.py`) è il PC dello studio attraverso il ponte privato
+(`web/services/lex_pc_privato.py`, `deploy/private-lex/README.md`) per i soli studi di `PCT_LEX_PC_PRIVATO_STUDI`;
+in produzione, se il PC è spento, Lex legge la frase dei dati (`PCT_LEX_VOCE_SOLO_PC=1`). Le pause dopo una
+risposta lenta valgono per il solo motore lento; la scheda grafica dell'Ollama dello stesso host si legge dai modelli
+in memoria (`size_vram`) o si dichiara con `PCT_LEX_VOCE_SCHEDA_GRAFICA`; quanto visto resta ricordato anche dopo
+un riavvio dell'app (file `iusentra-lex-voce-scheda.json` nella cartella temporanea), così il modello si precarica
+all'inizio della chiamata. La verifica del PC gira sempre in sottofondo e un solo caricamento per motore.
+
 ## Ritmo della voce scelto dall'avvocato (19/12/2026)
 
 L'avvocato ha ascoltato tre campioni (`length_scale` 1,10, 1,20 e 1,30, pausa fra le frasi 450 ms) e ha scelto il

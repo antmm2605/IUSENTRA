@@ -223,8 +223,16 @@ def _parti(q, state):
 _GIORNO = r"(?:oggi|domani|dopodomani|lunedi|martedi|mercoledi|giovedi|venerdi|sabato|domenica|\d{1,2} \w+)"
 
 
+def _scadenze_nel_periodo(inizio, fine) -> bool:
+    if not db.allowed("scadenziario.leggi"):
+        return False
+    return any(True for _ in db.deadlines(inizio, fine, "", ""))
+
+
 def _agenda(q, state):
-    libero = re.search(r"\b(?:sono libero|sono libera|ho tempo|sono disponibile|ho qualcosa|ho impegni)\b", q)
+    from web.services.lex_colloquio_studio import LIBERO_DETTO
+
+    libero = re.search(rf"\b(?:{LIBERO_DETTO}|ho qualcosa)\b", q)
     agenda = re.search(r"\b(?:cosa|che cosa|che) (?:ho|c e|abbiamo) (?:in agenda|da fare|oggi|domani|dopodomani|"
                        r"lunedi|martedi|mercoledi|giovedi|venerdi|sabato|domenica)\b|\bin agenda\b|\bimpegni\b", q)
     if not (libero or agenda) or re.search(r"\b(?:udienz\w*|scadenz\w*|appuntament\w*)\b", q):
@@ -252,14 +260,22 @@ def _agenda(q, state):
               else "il " + inizio.strftime("%d/%m/%Y")) if inizio == fine else f"dal {inizio:%d/%m/%Y} al {fine:%d/%m/%Y}"
     momento = f" {fascia}" if fascia else ""
     if libero:
+        if not fascia and _scadenze_nel_periodo(inizio, fine):
+            # Una persona non dice «è libero» se quel giorno scade un termine: con scadenze nel periodo risponde il
+            # colloquio, con udienze, appuntamenti e scadenze insieme (prova a voce del 24/12/2026).
+            return None
         # «Sono libero?» e «ho impegni?» chiedono la stessa cosa con il sì e il no rovesciati.
-        chiede_impegni = re.search(r"\b(?:ho qualcosa|ho impegni)\b", q)
+        chiede_impegni = re.search(r"\b(?:ho qualcosa|ho impegni|abbiamo impegni|sono impegnat[oa]|siamo impegnati)\b", q)
         if not eventi:
-            return f"{'No' if chiede_impegni else 'Sì'}, {quando}{momento} non ha impegni in agenda.", "Agenda", {"topic": "appuntamenti"}
+            # L'argomento resta «impegni»: «e la prossima settimana?» legge di nuovo agenda e scadenziario insieme.
+            # «Né scadenze» solo a chi può leggere lo scadenziario: per gli altri non è stato guardato.
+            fonti = "né scadenze" if not fascia and db.allowed("scadenziario.leggi") else ""
+            return (f"{'No' if chiede_impegni else 'Sì'}, {quando}{momento} non ha impegni in agenda{' ' + fonti if fonti else ''}.",
+                    "Agenda e scadenziario" if fonti else "Agenda", {"topic": "impegni"})
         primo = eventi[0]
         return (f"{'Sì' if chiede_impegni else 'No'}, {quando}{momento} ha {_quanti(len(eventi), 'impegno', 'impegni')}: "
                 f"{_voce_evento(primo, inizio != fine)}" + (" e altri." if len(eventi) > 1 else "."), "Agenda",
-                {"topic": "appuntamenti"})
+                {"topic": "impegni"})
     if not eventi:
         return f"{quando[:1].upper() + quando[1:]}{momento} non ha impegni in agenda.", "Agenda", {"topic": "appuntamenti"}
     righe = "; ".join(_voce_evento(e, inizio != fine) for e in eventi[:4])

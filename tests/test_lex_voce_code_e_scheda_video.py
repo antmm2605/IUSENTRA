@@ -287,3 +287,29 @@ def test_immagine_della_voce_con_scheda_video_solo_su_richiesta():
     dockerfile = (RADICE / "experiments" / "lex_voice" / "Dockerfile").read_text(encoding="utf-8")
     assert "ARG LEX_VOICE_CUDA=0" in dockerfile and "nvidia-cudnn-cu12==9.*" in dockerfile
     assert "site-packages/nvidia/cudnn/lib" in dockerfile
+
+
+def test_fermato_dal_sistema_toglie_il_proprio_collegamento(tmp_path):
+    """«docker stop» manda SIGTERM: prima il processo moriva lasciando il file del collegamento e la voce nuova non
+    partiva più («Address already in use», aggiornamento locale del 25/12/2026)."""
+    import signal
+
+    cartella = tmp_path / "s"
+    cartella.mkdir(mode=0o700)
+    server = AudioServer(str(cartella / "v.sock"), VoceFinta(riconoscimento=0, sintesi=0))
+    def servi():
+        with server:
+            server.serve_forever(poll_interval=0.02)
+
+    servito = threading.Thread(target=servi, daemon=True)
+    precedente = signal.getsignal(signal.SIGTERM)
+    try:
+        audio_ipc.arresto_ordinato(server)
+        servito.start()
+        time.sleep(0.2)
+        signal.getsignal(signal.SIGTERM)(signal.SIGTERM, None)       # quello che fa «docker stop»
+        servito.join(5)
+        assert not servito.is_alive()
+        assert not (cartella / "v.sock").exists()
+    finally:
+        signal.signal(signal.SIGTERM, precedente)

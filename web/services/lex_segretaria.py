@@ -163,13 +163,24 @@ def apertura(quando: datetime | None = None) -> dict:
             "apertura": True}
 
 
+_SALUTI = (r"(?:(?:buongiorno|buon giorno|buonasera|buona sera|buon pomeriggio|ciao|salve|pronto|lex|segretaria|"
+           r"signorina|mi sente|mi senti|c e nessuno)\s*)")
+# «Come va?» detto al telefono (prova con audio vero del 24/12/2026): una persona risponde «bene, grazie».
+_COME_VA = r"(?:come va|come stai|come sta|come andiamo|tutto bene|tutto a posto|come ti va)(?: lex| oggi)*"
+
+
 def risposta_al_saluto(domanda_normalizzata: str, quando: datetime | None = None) -> str:
-    """«Buongiorno», «pronto», «ciao Lex» detti dall'avvocato durante la chiamata: si risponde come al telefono."""
-    if not re.fullmatch(r"(?:(?:buongiorno|buon giorno|buonasera|buona sera|buon pomeriggio|ciao|salve|pronto|lex|"
-                        r"segretaria|signorina|mi sente|mi senti|c e nessuno)\s*)+", domanda_normalizzata):
+    """«Buongiorno», «pronto», «ciao Lex», «come va?» detti dall'avvocato durante la chiamata: si risponde come al
+    telefono."""
+    q = domanda_normalizzata
+    saluti = re.fullmatch(rf"{_SALUTI}+(?:\s*{_COME_VA})?", q)
+    if not saluti and re.fullmatch(rf"(?:{_SALUTI})*{_COME_VA}", q):
+        return f"Bene, grazie{titolo()}. Mi dica pure."
+    if not saluti:
         return ""
     chi = appellativo()
-    return f"{saluto(quando)}{', ' + chi if chi else ''}. Mi dica pure."
+    bene = " Bene, grazie." if re.search(_COME_VA, q) else ""
+    return f"{saluto(quando)}{', ' + chi if chi else ''}.{bene} Mi dica pure."
 
 
 _SI_OFFERTA = re.compile(r"(?:si|certo|volentieri|va bene|d accordo|ok|prego)?(?: (?:grazie|certo|volentieri|per favore))*"

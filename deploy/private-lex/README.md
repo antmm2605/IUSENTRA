@@ -12,6 +12,44 @@ Le risposte vanno collaudate con casi inventati e marcate come bozze da revision
 
 Il collaudo `verify_questions.py` richiede singoli frammenti (fatti o conclusioni), non atti completi: controlla importi, dato mancante e rimedio. Il checker originale dei 300 caratteri resta attivo; un frammento corretto può essere classificato bozza incompleta. Il report conserva tale stato ed esclude soltanto questo rilievo di lunghezza dal giudizio funzionale del frammento. Tutti gli altri errori della revisione restano bloccanti. Questo collaudo non è una misura indipendente della qualità giuridica e conserva prima stesura e correzione.
 
+## Voce di Lex sulla scheda grafica del PC (24/12/2026)
+
+Il server non ha scheda grafica: il modello della voce (`PCT_LEX_VOCE_MODELLO`, oggi `gemma3:4b`) vi scrive circa
+7 parole al secondo. Il ponte 8091 inoltra quindi anche a Ollama del PC (loopback 11434) le sole rotte
+`GET /api/version`, `GET /api/ps`, `POST /api/chat` e `POST /api/generate`, con la stessa chiave e lo stesso peer
+autorizzato. Il corpo non si inoltra così com'è: si ricostruisce dai soli campi ammessi (`OLLAMA_FIELDS`), con
+`stream` obbligatoriamente `false`, senza chiavi doppie a nessun livello e solo per i modelli di
+`LEX_BRIDGE_OLLAMA_MODELS` (predefinito `gemma3:4b`, l'unico presente sul PC). Le opzioni di generazione sono
+limitate (`OLLAMA_OPTIONS`: al più 1024 parole generate, tetto messo anche quando la richiesta non ne indica uno;
+niente contesti o scheda grafica scelti da fuori) e il
+modello resta in memoria al più un'ora (`keep_alive`). Non esistono rotte per scaricare, creare, copiare o
+cancellare modelli.
+
+Posti separati: la stesura sul modello grande (llama-server 8090) e la voce (Ollama) hanno due posti ciascuna, così
+una stesura lunga non toglie il posto alla voce. Le letture di stato (`/api/version`, `/api/ps`) non occupano posti
+e attendono al più 5 secondi.
+
+Sul server `web/services/lex_pc_privato.py` ricava indirizzo e chiave da `LLAMACPP_BASE_URL` e `LLAMACPP_API_KEY`
+(solo indirizzi 100.64.0.0/10, chiave di almeno 32 caratteri; vale anche con `LLAMACPP_ENABLED=0`, che riguarda
+solo la stesura) e passa dal PC **solo per gli studi elencati** in `PCT_LEX_PC_PRIVATO_STUDI` (in produzione lo
+studio già replicato sul PC): per la voce gli altri studi ospitati sul server non mandano mai dati al PC (la stesura
+con llama.cpp segue invece `LLAMACPP_ENABLED` e `LEX_STESURA_PROVIDER`). Il PC si controlla al più una volta al
+minuto con `/api/version`, sempre in sottofondo: il turno usa l'esito dell'ultima verifica e non aspetta la rete;
+«occupato» (429) non vuol dire spento. Un solo caricamento del modello per volta per ciascun motore.
+`PCT_LEX_PC_PRIVATO=0` spegne il passaggio dal PC.
+
+Se il PC è spento, con `PCT_LEX_VOCE_SOLO_PC=1` (produzione) Lex legge subito la frase dei dati, senza interpellare
+il modello lento del server e senza togliergli dalla memoria Lex AI. Le pause dopo una risposta lenta valgono per il
+solo motore lento: un minuto sul PC (intanto il modello si carica se era scarico), un quarto d'ora su un motore
+senza scheda grafica. L'app sul PC dichiara la propria scheda grafica con `PCT_LEX_VOCE_SCHEDA_GRAFICA=1`.
+
+Aggiornare il ponte installato sul PC (richiede la password dell'utente):
+
+```bash
+sudo install -m 644 deploy/private-lex/bridge.py /opt/iusentra-lex/bridge.py
+sudo systemctl restart iusentra-lex-bridge
+```
+
 ## Embedding e modello 35B sulla stessa GPU
 
 Il file `ollama-cpu-with-35b.conf`, installato come

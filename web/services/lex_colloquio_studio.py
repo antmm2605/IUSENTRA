@@ -146,10 +146,21 @@ def period(q, today, kind):
 
 # «Cosa devo fare la settimana dopo?», «che ho domani?»: detto con un giorno o una settimana chiede l'agenda, non un
 # consiglio professionale (prova a voce del 24/12/2026).
+_QUANDO_DETTO = (r"(?:oggi|domani|dopodomani|stamattina|stasera|pomeriggio|settimana|lunedi|martedi|mercoledi|giovedi|"
+                 r"venerdi|sabato|domenica|prossimi giorni|weekend|fine settimana)")
+# Chi chiede se è libero o disponibile chiede di udienze, appuntamenti e scadenze insieme; la stessa forma vale per il
+# gestore dell'agenda (``lex_colloquio_panoramica._agenda``), che altrimenti passerebbe la domanda a un argomento vecchio.
+LIBERO_DETTO = (r"sono liber[oa]|siamo liberi|sono impegnat[oa]|siamo impegnati|ho tempo|abbiamo tempo|"
+                r"sono disponibil[ei]|siamo disponibili|ho impegni|abbiamo impegni")
 _AGENDA_DETTA = re.compile(
     r"\b(?:cosa|che cosa|che) (?:devo|dobbiamo|ho|abbiamo|c e) (?:da )?(?:fare )?(?:in programma )?"
-    r"(?:\w+ ){0,3}(?:oggi|domani|dopodomani|stamattina|stasera|settimana|lunedi|martedi|mercoledi|giovedi|venerdi|"
-    r"sabato|domenica)\b")
+    rf"(?:\w+ ){{0,3}}{_QUANDO_DETTO}\b"
+    # «Domani ho qualcosa di importante?», «sono libero domani?», «domani cosa ho?» (prova a voce del 24/12/2026):
+    # con un giorno detto, «qualcosa» vuol dire udienze, appuntamenti e scadenze insieme.
+    # Le novità di una pratica («c'è niente di nuovo sulla pratica Rossi oggi?») non sono l'agenda.
+    rf"|(?=.*\b{_QUANDO_DETTO}\b)(?!.*\b(?:di nuovo|novita|aggiornament\w*|notizie)\b)(?=.*\b(?:{LIBERO_DETTO}|"
+    r"ho qualcosa|c e qualcosa|abbiamo qualcosa|qualcosa di (?:importante|urgente)|qualcosa da fare|ho da fare|cosa ho|"
+    r"che ho|ho niente|c e niente|ho nulla|c e nulla)\b)")
 
 
 def topic(q, previous):
@@ -186,7 +197,9 @@ def topic(q, previous):
     return ""
 
 
-IGNORED = set("""riassumimi riepilogami spiegami ricordami raccontami aggiornami contro versus confronti nei analizza analisi esamina inquadramento quadro termine termini depositare previsti previste fissati fissate scadono dobbiamo sostituiscono scritte note sostitutive trattazione cartolare sostituzione assistiamo collegata collegati registrato registrata risulta assegnato assegnata risulta indicato indicata notizia darmi suo suoi sua sue trovi aggiornare chi qual sai dici dai puoi potresti dirmi raccontami quante ricevuto arrivato ricevuta
+IGNORED = set("""senti ascolta allora qualcosa importante importanti urgente urgenti liberi impegnato impegnata
+niente nulla fare esattamente
+riassumimi riepilogami spiegami ricordami raccontami aggiornami contro versus confronti nei analizza analisi esamina inquadramento quadro termine termini depositare previsti previste fissati fissate scadono dobbiamo sostituiscono scritte note sostitutive trattazione cartolare sostituzione assistiamo collegata collegati registrato registrata risulta assegnato assegnata risulta indicato indicata notizia darmi suo suoi sua sue trovi aggiornare chi qual sai dici dai puoi potresti dirmi raccontami quante ricevuto arrivato ricevuta
 ci oggi orario ora ore dove fissata sara prossimamente novita mittente posta elettronica certificata messaggi certificati
 magistrato oggetto generalita collegati collegato relative relativi scadute aperte da leggere dopodomani scorsa successiva
 lunedi martedi mercoledi giovedi venerdi sabato domenica gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre
@@ -211,6 +224,37 @@ def search_terms(q):
 
 def matches(words, value):
     return set(words).issubset(norm(value).split())
+
+
+def clienti_nominati(words, clienti):
+    """Clienti il cui nome contiene tutte le parole dette. Se nessuno, si toglie una parola sola, purché restino
+    almeno nome e cognome: il riconoscimento vocale aggiunge parole storpiate («Comitne il numero di…», «Mi dè il
+    numero di…», prove a voce del 24/12/2026), anche uguali all'inizio di un cognome («de»)."""
+    clienti = list(clienti)
+    trovati = [c for c in clienti if matches(words, c.nome_completo)]
+    if trovati or len(words) < 3:
+        return trovati
+    for i in range(len(words)):
+        resto = words[:i] + words[i + 1:]
+        trovati += [c for c in clienti if matches(resto, c.nome_completo) and c not in trovati]
+    return trovati
+
+
+def cliente_detto(words, clienti, frase):
+    """I clienti nominati e se chiedere conferma: quando per trovarli si è tolta una parola detta accanto al nome
+    («telefono di Gian Mario Rossi» → Rossi Mario) potrebbe essere un'altra persona, e una persona chiederebbe
+    «Intende Rossi Mario?». La parola storpiata lontana dal nome («Comitne il numero di…») non lo richiede."""
+    clienti = list(clienti)
+    if [c for c in clienti if matches(words, c.nome_completo)]:
+        return clienti_nominati(words, clienti), False
+    trovati = clienti_nominati(words, clienti)
+    parole = frase.split()
+    vicine = set()
+    for i, parola in enumerate(parole):
+        if parola in words and any(c for c in trovati if not matches([parola], c.nome_completo)):
+            vicine |= {parole[j] for j in (i - 1, i + 1) if 0 <= j < len(parole)}
+    nome = {w for c in trovati for w in norm(c.nome_completo).split()}
+    return trovati, bool(trovati and vicine & nome)
 
 
 def dated(value):
@@ -240,6 +284,10 @@ def describe_case(f, q, today=None):
     return ". ".join(parts) + "."
 
 
+_RECAPITO_MANCANTE = {"telefono": "un numero di telefono", "cellulare": "un numero di cellulare",
+                      "email": "un indirizzo email", "pec": "un indirizzo PEC"}
+
+
 def describe_client(c, q, contact):
     info = [short(c.nome_completo)]
     fields = [("telefono", "Telefono"), ("cellulare", "Cellulare"), ("email", "Email"), ("pec", "PEC")]
@@ -247,8 +295,11 @@ def describe_client(c, q, contact):
         selected = [(k, title) for k, title in fields if k in q]
         for k, title in selected or fields:
             value = short(getattr(c.recapiti, k, ""))
-            if value or selected:
-                info.append(f"{title}: {value or 'non registrato'}")
+            if value:
+                info.append(f"{title}: {value}")
+            elif selected:
+                # «Il telefono è non registrato» non si dice: si dice che il dato manca (prova a voce del 24/12/2026).
+                info.append("Non ho " + _RECAPITO_MANCANTE[k] + " registrato")
         if len(info) == 1:
             info.append("Non trovo recapiti registrati")
     elif re.search(r"\b(anagrafic\w*|dati|scheda|codice fiscale|partita iva|indirizzo|residenza|sede|nato|nata|nascita)\b", q):
@@ -300,8 +351,12 @@ _DOMANDA_RETTIFICA = re.compile(
 
 def _e_correzione(question):
     """Chi interrompe Lex per correggerla («no, intendevo…», un numero di ruolo) e non per fare una domanda nuova."""
-    q = norm(question)
-    return bool(re.match(r"(?:no|non quella|non questa|sbagliato|scusa|scusi)\b", q)
+    # «Scusa, aspetta, quella dell'appello quando scade?» è una domanda nuova detta con garbo, non una correzione:
+    # «scusa» corregge solo da solo o seguito da una correzione (prova a voce del 24/12/2026).
+    detta = norm(question)
+    q = re.sub(r"^(?:scusa|scusi|scusami|mi scusi)(?: (?:aspetta|aspetti|un attimo|un momento))?(?: |$)", "", detta)
+    return bool(detta and not q
+                or re.match(r"(?:no|non quella|non questa|sbagliato)\b", q)
                 or re.search(r"\b(?:intendevo|volevo dire|volevo sapere|mi riferivo)\b", q)
                 or _DOMANDA_RETTIFICA.fullmatch(q)
                 or re.fullmatch(r"(?:(?:la |il )?(?:pratica|fascicolo|causa) )?(?:(?:rg|r g|registro generale) (?:n |numero )?)?"
@@ -342,7 +397,7 @@ _OPERAZIONE = "Posso consultare i dati, ma non eseguire operazioni"
 # (calcolatori, tariffe, economia dello studio, ricerca giuridica, redazione).
 _MATERIE_LEX_AI = re.compile(
     r"\b(?:consigli\w*|suggeri\w*|cosa (?:devo|dovrei|posso) (?:fare|preparare)|come (?:mi )?prepar\w*|strategi\w*|"
-    r"cosa ne pensi|differenza tra|che differenza|entro quan\w*|requisit\w*|qual e la procedura|che procedura|in che modo|cosa serve per|che cosa serve per|come si \w+|come (?:si )?(?:calcol|propon|notific|deposit|nomin|impugn|redig|iscriv|introduc|instaur)\w*|cosa cambia|riforma \w+|cosa prevede|cosa dice (?:la legge|il codice|l art\w*)|"
+    r"cosa ne pensi|differenza tra|che differenza|entro quan\w*|quanti giorni ha|quanto dura|secondo la legge|requisit\w*|qual e la procedura|che procedura|in che modo|cosa serve per|che cosa serve per|come si \w+|come (?:si )?(?:calcol|propon|notific|deposit|nomin|impugn|redig|iscriv|introduc|instaur)\w*|cosa cambia|riforma \w+|cosa prevede|cosa dice (?:la legge|il codice|l art\w*)|"
     r"quanto (?:mi|ci|gli|le) spetta|quanto (?:posso|possiamo|devo) chiedere|quanto (?:chiedo|prendo|fatturo)|"
     r"costo della (?:causa|difesa)|contributo unificato|marca da bollo|spese di giustizia|compens\w*|parcell\w*|onorar\w*|parametri forensi|"
     r"preventiv\w*|fattur\w*|incass\w*|pagament\w*|prima nota|timesheet|ore lavorate|calcol\w*|"
@@ -380,7 +435,8 @@ def _cortesia(question):
     """Ringraziamenti e saluti finali: una risposta da persona, mai una ricerca."""
     if not ponte_attivo():
         return None
-    q = norm(question)
+    # «Grazie, ad dopo»: il riconoscimento a volte aggiunge la «d» (prova a voce del 25/12/2026).
+    q = re.sub(r"\bad (dopo|domani|presto)\b", r"a \1", norm(question))
     if not _CORTESIA.fullmatch(q) or q in {"lex", "ok"}:
         return None
     if _CONGEDO_FINALE.fullmatch(q):
@@ -644,6 +700,13 @@ def _domanda_per_lex_ai(exc, question, state, opened):
     return chiedi_a_lex(question, state, opened)
 
 
+def _non_capita(token):
+    """Come una persona al telefono: «Scusi, non ho capito bene», senza cercare nulla e senza perdere il filo (il
+    contesto resta quello di prima, così «me lo ripeti?» ridice ancora l'ultima risposta)."""
+    testo = "Scusi, non ho capito bene. Può ripetere?"
+    return {"text": testo, "voice": testo, "source": "", "context": token}
+
+
 def _da_capire(question, state, segretaria):
     """La frase non nomina un argomento che le regole conoscono: è il caso in cui il modello aiuta a capire."""
     q = norm(question)
@@ -655,6 +718,44 @@ def _da_capire(question, state, segretaria):
         return topic(q, None) == ""
     except Clarify:
         return False
+
+
+ULTIMA_CARATTERI = 1500
+
+
+def _taglio(testo: str) -> str:
+    """Al più ``ULTIMA_CARATTERI``, tagliando a fine frase quando si può."""
+    if len(testo) <= ULTIMA_CARATTERI:
+        return testo
+    pezzo = testo[:ULTIMA_CARATTERI]
+    fine = pezzo.rfind(". ")
+    return pezzo[:fine + 1] if fine > ULTIMA_CARATTERI // 2 else pezzo
+
+
+def _ultima_risposta(testo: str, voce: str, fonte: str) -> dict:
+    """L'ultima risposta da ridire se l'avvocato chiede di ripetere; il contesto firmato ha un limite, quindi una
+    risposta lunga si conserva tagliata e lo si dice («le ripeto l'inizio»)."""
+    ultima = {"testo": _taglio(testo), "voce": _taglio(voce), "fonte": fonte[:160]}
+    if ultima["testo"] != testo or ultima["voce"] != voce:
+        ultima["tagliata"] = True
+        ultima["testo"] += " … Il resto è nella risposta precedente."
+    return ultima
+_RIPETERE = re.compile(r"\b(?:ripet\w*|ridic\w*|ridimmi|come hai detto|cosa hai detto|che hai detto|non ho sentito|"
+                       r"non ho capito|non ho sentito bene|non ti ho sentito|non l ho sentito)\b")
+
+
+# Parole di chi chiede soltanto di ridire: se resta qualunque altra parola («il numero di telefono di Rossi», «chi è
+# il giudice») la frase è una domanda vera e si risponde (revisione del 25/12/2026).
+_SOLO_RIPETERE = set("""scusa scusi scusami mi me ce te lo la li le l puoi potresti puo potrebbe ripeti ripetere ripetimi ripeta
+ripetermelo ripetermi ripetilo ripetila ridici ridimmi ridica ridirmi dire per favore cortesia bene non ho ti capito sentito
+cosa come che hai ha detto lex avvocato eh prego ancora di nuovo un una attimo momento piu piano lentamente forte ultima
+ultimo risposta quello quella quanto appena altra volta ok allora aspetta senti""".split())
+
+
+def _chiede_di_ripetere(question):
+    """Frase con cui l'avvocato chiede soltanto di ridire l'ultima risposta (ripetere, non avere sentito o capito)."""
+    q = norm(question)
+    return bool(q and _RIPETERE.search(q) and set(q.split()) <= _SOLO_RIPETERE)
 
 
 def dialogue(question, token, opened="", interrupted="", _riformulata=False):
@@ -670,6 +771,13 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
             state = signer.loads(token, max_age=900)
         except BadData:
             return {"text": "Il contesto è scaduto. Indica di nuovo il cliente o il fascicolo.", "context": "", "source": ""}
+    ultima = state.get("ultima") or {}
+    if ultima.get("voce") and not state.get("atto") and _chiede_di_ripetere(question):
+        # Chiesto di ripetere: una persona ridice quello che ha appena detto, non cerca altro (prova a voce del
+        # 24/12/2026). Nella lettura di un atto resta la ripetizione propria della lettura.
+        inizio = "Certo, le ripeto l’inizio. " if ultima.get("tagliata") else "Certo, le ripeto. "
+        return {"text": ultima.get("testo") or ultima["voce"], "voice": inizio + ultima["voce"],
+                "source": ultima.get("fonte", ""), "context": signer.dumps(state)}
     repair = state.pop("repair", None)
     storia = state.pop("storia", None) or []
     ultimo = state.pop("ultimo_fascicolo", "") or state.get("case", "")
@@ -680,14 +788,13 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
         # Una domanda nuova detta sopra la voce di Lex («aspetta, e domani?») è una domanda nuova, con la stessa
         # conversazione; solo «no, intendevo…» o un numero di ruolo correggono la verifica interrotta (24/12/2026).
         # Se Lex non aveva ancora risposto, il browser non ha il contesto nuovo: un seguito («e domani?») prende
-        # l'argomento dalla domanda interrotta.
-        if not state.get("topic"):
-            try:
-                argomento = topic(norm(interrupted), None)
-            except Clarify:
-                argomento = ""
-            if argomento:
-                state["topic"] = argomento
+        # l'argomento dalla domanda interrotta, che è sempre più recente del contesto.
+        try:
+            argomento = topic(norm(interrupted), None)
+        except Clarify:
+            argomento = ""
+        if argomento:
+            state["topic"] = argomento
         interrupted = ""
     from web.services import lex_segretaria as segretaria
 
@@ -705,6 +812,8 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
             # Frase detta liberamente («mi ricordi cosa devo fare la settimana dopo?»): il modello locale la riporta
             # a una richiesta che il colloquio sa leggere; i dati restano quelli del colloquio (24/12/2026).
             richiesta, tentata = naturale.capisci(question, storia), True
+            if richiesta == naturale.NON_CAPITA:
+                return _non_capita(token)
             if richiesta is not None:
                 question, _riformulata = richiesta, True
         if letto:
@@ -718,7 +827,7 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
         elif cortesia:
             text, source, state = cortesia
             # «Grazie, per ora è tutto»: Lex saluta e smette di ascoltare, come chi chiude una telefonata.
-            pause_voice = bool(_CONGEDO_FINALE.fullmatch(norm(question)))
+            pause_voice = bool(_CONGEDO_FINALE.fullmatch(re.sub(r"\bad (dopo|domani|presto)\b", r"a \1", norm(question))))
         elif operazione:
             text, source, state, lex_ai = operazione
         elif retry and norm(question) in {"si", "esatto", "si grazie", "quella", "proprio quella", "confermo"}:
@@ -738,7 +847,7 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
                 text, source, state = colloquio("Prossima udienza di questa pratica", {"case": key}, key)
         elif ponte_attivo() and (risposta_panoramica := panoramica(question, dict(state, ultimo_fascicolo=ultimo or _aperto_citato(question, opened)))) is not None:
             text, source, state = risposta_panoramica
-        elif ponte_attivo() and (risposta_seguito := seguito(question, state)) is not None:
+        elif ponte_attivo() and (risposta_seguito := seguito(question, dict(state, storia=storia))) is not None:
             text, source, state = risposta_seguito
         elif (consultazione := _turno_consultazione(question, state, storia, opened)) is not None:
             text, source, state, lex_ai = consultazione
@@ -764,6 +873,8 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
         # che il colloquio sa leggere, una volta sola, e i dati li legge di nuovo il colloquio (24/12/2026).
         if not (_riformulata or tentata) and not interrupted and (exc.repair == "topic" or text.startswith("Non trovo un cliente")):
             if not any(k in state for k in _IN_SOSPESO) and (richiesta := naturale.capisci(question, storia)) is not None:
+                if richiesta == naturale.NON_CAPITA:
+                    return _non_capita(token)
                 return dialogue(richiesta, token, opened, interrupted, _riformulata=True)
         lex_ai = _domanda_per_lex_ai(exc, question, dict(state, storia=storia), opened)
         lex_ai = _con_guida(question, lex_ai) if lex_ai else lex_ai
@@ -817,6 +928,7 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
         if state.get("case") or ultimo:
             state["ultimo_fascicolo"] = state.get("case") or ultimo
         aggiorna_storia(state, question, voice)
+        state["ultima"] = _ultima_risposta(text, voice, source)
     result = {"text": text, "voice": voice, "source": source, "context": signer.dumps(state) if state else ""}
     if pause_voice:
         result["pause_voice"] = True
@@ -833,6 +945,9 @@ def resolve(question, state, opened):
         return "Posso consultare lo studio in sola lettura. Indicami una pratica, un cliente o un periodo per agenda e PEC.", "", state
     offset = 0
     choice = re.fullmatch(r"(?:(?:il|la|numero) )?(prim[oa]|second[oa]|terz[oa]|[123])", q)
+    if not choice and len(state.get("choices") or []) == 1 and re.fullmatch(
+            r"(?:si|sì|esatto|esattamente|certo|confermo|proprio (?:lui|lei)|si (?:lui|lei|esatto|proprio (?:lui|lei)))", q):
+        choice = re.fullmatch(r"(1)", "1")  # «Intende Rossi Mario?» «Sì.»: l'unica scelta proposta
     if state.get("hearing_refs") and (choice or re.search(r"\b(?:del|della|sul|sulla|dell|per la|per il) (prim[oa]|second[oa]|terz[oa])\b", q)) and not rg(question):
         ordinal = choice[1] if choice else re.search(r"\b(prim[oa]|second[oa]|terz[oa])\b", q)[1]
         idx = "pst".index(ordinal[0]) if ordinal.isalpha() else int(ordinal) - 1
@@ -885,10 +1000,17 @@ def resolve(question, state, opened):
     if (explicit and words) or number or (words and kind in {"clienti", "recapiti", "fascicoli"}):
         fid = cid = ""
     if (not explicit and not opened_reference and kind in {"udienze", "appuntamenti", "scadenze", "impegni"}
-            and re.search(r"\b(?:ho|abbiamo|devo|dobbiamo)\b", q)
+            and (re.search(r"\b(?:ho|abbiamo|devo|dobbiamo)\b", q) or _AGENDA_DETTA.search(q))
             and re.search(r"\b(?:oggi|domani|dopodomani|settimana|mese|lunedi|martedi|mercoledi|giovedi|venerdi|sabato|domenica)\b", q)
             and not re.search(r"\b(?:pratica|causa|fascicolo|cliente|procedimento)\b", q)):
-        # «Quali udienze ho questa settimana?» riguarda l'agenda dell'avvocato, non la pratica di cui si parlava.
+        # «Quali udienze ho questa settimana?» e «sono libero domani?» riguardano l'agenda dell'avvocato, non la pratica
+        # di cui si parlava (revisione del 25/12/2026: dentro una pratica si rispondeva «libero» con un termine altrove).
+        fid = cid = ""
+    if (not explicit and not opened_reference and kind == "pec"
+            and re.search(r"\b(?:ci sono|sono arrivat\w*|e arrivat\w*|nuov[ae]|oggi|stamattina|ieri)\b", q)
+            and not re.search(r"\b(?:pratica|causa|fascicolo|cliente|quest[oa]|su[oaei]|suoi|lui|lei|stess[oa])\b", q)):
+        # «Ci sono PEC nuove oggi?» riguarda la casella dello studio, non il cliente di cui si parlava (prova a voce
+        # del 25/12/2026: dopo il telefono di un cliente si cercava il suo domicilio PEC).
         fid = cid = ""
     if opened_reference:
         fid, cid = opened, ""
@@ -920,9 +1042,13 @@ def resolve(question, state, opened):
         if not client:
             raise PermissionError
     elif not number and words and (kind in {"clienti", "recapiti"} or "cliente" in q):
-        candidates = [c for c in helpers.get_clienti().tutti() if matches(words, c.nome_completo)] if db.allowed("clienti.leggi") else []
+        candidates, confermare = (cliente_detto(words, helpers.get_clienti().tutti(), q) if db.allowed("clienti.leggi")
+                                  else ([], False))
         if not candidates:
             return "Non trovo un cliente con questo nominativo. Può precisare nome e cognome?", "Anagrafica", {"pending": "clienti"}
+        if confermare and len(candidates) == 1:
+            return (f"Intende {short(candidates[0].nome_completo)}? Mi dica sì, oppure nome e cognome.", "Anagrafica",
+                    {"choices": [candidates[0].id], "pick": "client", "topic": kind})
         if len(candidates) > 1:
             return choose(candidates, "client", "Clienti", lambda c: short(c.nome_completo))
         client = candidates[0]
@@ -1089,7 +1215,7 @@ def events(kind, q, question, state, now, offset, case, client, periodo=None):
         if client:
             address = str(client.recapiti.pec or "").strip().casefold()
             if not address:
-                raise Clarify("Non trovo un indirizzo PEC per il cliente. Per la casella completa chiedi le PEC di tutto lo studio.")
+                raise Clarify("Non trovo un indirizzo PEC per il cliente. Per la casella completa chieda le PEC di tutto lo studio.")
             title += " dal domicilio PEC registrato"
         if case:
             deposits = {d.id for d in case.depositi_pct if d.id}
@@ -1207,11 +1333,21 @@ def impegni(q, question, state, now, case, client):
     stato = dict(state, topic="impegni")
     agenda, scadenze = db.allowed("agenda.leggi"), db.allowed("scadenziario.leggi")
     fonte = "Agenda e scadenziario" if agenda and scadenze else "Agenda" if agenda else "Scadenziario"
+    # «Ho tempo lunedì?», «sono impegnato lunedì?»: una persona risponde prima sì o no (prova a voce del 25/12/2026).
+    chiede_libero = re.search(r"\b(?:sono liber[oa]|siamo liberi|ho tempo|abbiamo tempo|sono disponibil[ei]|"
+                              r"siamo disponibili)\b", q)
+    chiede_impegni = re.search(r"\b(?:sono impegnat[oa]|siamo impegnati|ho impegni|abbiamo impegni|ho qualcosa)\b", q)
+
+    def apertura(occupato):
+        risposta = ("No, " if occupato else "Sì, ") if chiede_libero else ("Sì, " if occupato else "No, ") \
+            if chiede_impegni else ""
+        return risposta + quando if risposta else quando[:1].upper() + quando[1:]
+
     if not voci:
         cosa = ("nessuna udienza, nessun appuntamento e nessuna scadenza" if agenda and scadenze
                 else "nessuna udienza e nessun appuntamento" if agenda else "nessuna scadenza")
         naturale.dichiara_testi_liberi(())
-        return f"{quando[:1].upper() + quando[1:]} è libero: {cosa}.", fonte, stato
+        return f"{apertura(False)} è libero: {cosa}.", fonte, stato
     # La stessa scadenza registrata più volte (per esempio da due PEC dello stesso evento) si dice una volta sola.
     voci = sorted(dict.fromkeys(voci), key=lambda v: (v[0], v[1] or "99"))
     n_u = sum(v[2].startswith("udienza") for v in voci)
@@ -1222,11 +1358,13 @@ def impegni(q, question, state, now, case, client):
     riepilogo = ", ".join(conti[:-1]) + (" e " if len(conti) > 1 else "") + conti[-1]
     righe = []
     for giorno, ora, cosa, _ in voci[:5]:
-        righe.append(f"{_giorno_parlato(giorno, oggi)}{' alle ' + ora if ora else ''}, {cosa}")
+        # Un giorno solo è già detto nel riepilogo: non si ripete a ogni voce («Lunedì 28 ha… Lunedì 28, scade…»).
+        quando_voce = "" if start == end else _giorno_parlato(giorno, oggi)
+        righe.append(", ".join(filter(None, [" ".join(filter(None, [quando_voce, "alle " + ora if ora else ""])), cosa])))
     # Titoli, luoghi, uffici e procedimenti sono testi liberi, a volte scritti da chi ha mandato la PEC: il modello
     # non li legge mai. Si dichiarano esattamente quelli detti, e solo con questa dichiarazione la voce si riformula.
     naturale.dichiara_testi_liberi(dict.fromkeys(t for voce in voci[:5] for t in voce[3]))
-    testo = f"{quando[:1].upper() + quando[1:]} ha {riepilogo}. " + " ".join(r[:1].upper() + r[1:] + "." for r in righe)
+    testo = f"{apertura(True)} ha {riepilogo}. " + " ".join(r[:1].upper() + r[1:] + "." for r in righe)
     if len(voci) > 5:
         testo += f" Ce ne sono altri {len(voci) - 5}: vuole che continui?"
     elif n_s and not n_u:

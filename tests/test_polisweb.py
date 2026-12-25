@@ -9,7 +9,6 @@ import re
 import shutil
 import subprocess
 import sys
-import tempfile
 from datetime import date, timedelta
 from pathlib import Path
 from types import SimpleNamespace
@@ -1508,17 +1507,31 @@ def test_route_documenti_polisweb_consente_vista_completa_delle_buste(tmp_path):
             follow_redirects=True,
         )
         response = client.get(
-            "/polisWeb/documenti?codice_ufficio=0580010&numero_rg=1025&anno_rg=2026&_legacy=1",
+            "/polisWeb/documenti?codice_ufficio=0580010&numero_rg=1025&anno_rg=2026",
             follow_redirects=True,
         )
+        # La pagina Jinja delle buste non esiste più: la consultazione passa dall'acquisizione guidata React,
+        # che riceve i documenti dalla sessione ufficiale (Local Signer) e li fa raggruppare dall'anteprima.
+        import dataclasses
 
-    body = response.data.decode("utf-8")
-    assert response.status_code == 200
-    assert "Espandi tutto" in body
-    assert "Riduci" in body
-    assert 'data-bs-parent="#accordionDepositi"' not in body
-    assert "BUSTA-DI-001" in body
-    assert "BUSTA-MEM-004" in body
+        from pct.polisWeb import crea_client
+
+        documenti = [dataclasses.asdict(doc) for doc in crea_client(demo=True).consulta_documenti("0580010", "1025", 2026)]
+        anteprima = client.post(
+            "/api/portali/pst/acquisizione/preview",
+            json={"selection": {"ufficio_codice": "0580010", "numero": "1025", "anno": "2026"}, "documenti": documenti},
+        )
+
+    _assert_react_shell(response)
+    destinazione = urlsplit(response.history[0].headers["Location"])
+    assert destinazione.path == "/portali/pst/acquisizione"
+    assert parse_qs(destinazione.query) == {"ufficio_codice": ["0580010"], "numero": ["1025"], "anno": ["2026"]}
+    preview = anteprima.get_json()["preview"]
+    buste = {busta["id_deposito"]: len(busta["documenti"]) for busta in preview["depositi"]}
+    # Vista a buste del Portale Servizi Telematici: ogni busta tiene tutti i suoi file, la più recente in testa.
+    assert buste["BUSTA-DI-001"] == 5 and buste["BUSTA-MEM-004"] == 2
+    assert preview["depositi"][0]["id_deposito"] == "BUSTA-MEM-004"
+    assert sum(buste.values()) == len(documenti) == preview["counts"]["documenti"]
 
 
 def test_route_documenti_pdp_raggruppa_buste_e_fallback_senza_id(tmp_path, monkeypatch):
@@ -1577,7 +1590,13 @@ def test_route_documenti_pdp_raggruppa_buste_e_fallback_senza_id(tmp_path, monke
                 ),
             ]
 
-    monkeypatch.setattr("pct.pdp.crea_client_pdp", lambda demo=False: _FakePDPClient())
+    import dataclasses
+
+    # Il PDP non espone servizi ai gestionali (art. 111-bis c.p.p., D.M. 217/2023): i documenti arrivano dalla
+    # sessione dell'avvocato e l'anteprima li raggruppa con la stessa regola delle buste PST.
+    documenti = [
+        dataclasses.asdict(doc) for doc in _FakePDPClient().consulta_documenti("0580010", "4521", 2026)
+    ]
 
     app = create_app(cfg)
     with app.test_client() as client:
@@ -1587,21 +1606,24 @@ def test_route_documenti_pdp_raggruppa_buste_e_fallback_senza_id(tmp_path, monke
             follow_redirects=True,
         )
         response = client.get(
-            "/pdp/documenti?codice_ufficio=0580010&numero_rg=4521&anno_rg=2026&demo_mode=1&_legacy=1",
+            "/pdp/documenti?codice_ufficio=0580010&numero_rg=4521&anno_rg=2026&demo_mode=1",
             follow_redirects=True,
         )
+        anteprima = client.post(
+            "/api/portali/pdp/acquisizione/preview",
+            json={"selection": {"ufficio_codice": "0580010", "numero": "4521", "anno": "2026"}, "documenti": documenti},
+        )
 
-    body = response.data.decode("utf-8")
-    assert response.status_code == 200
-    assert "Espandi tutto" in body
-    assert "Riduci" in body
-    assert 'data-bs-parent="#accordionDepositi"' not in body
-    assert "2 atti" in body
-    assert "3 file totali" in body
-    assert "richiesta_rinvio_giudizio.pdf.p7m" in body
-    assert "allegato_richiesta.pdf.p7m" in body
-    assert "decreto_che_dispone_giudizio.pdf.p7m" in body
-    assert "BUSTA-PDP-002" in body
+    _assert_react_shell(response)
+    destinazione = urlsplit(response.history[0].headers["Location"])
+    assert destinazione.path == "/portali/pdp/acquisizione"
+    assert parse_qs(destinazione.query) == {"ufficio_codice": ["0580010"], "numero": ["4521"], "anno": ["2026"]}
+    preview = anteprima.get_json()["preview"]
+    buste = {busta["id_deposito"]: [doc["nome"] for doc in busta["documenti"]] for busta in preview["depositi"]}
+    # Due atti, tre file: senza identificativo di deposito la chiave è data e mittente.
+    assert preview["counts"] == {**preview["counts"], "depositi": 2, "documenti": 3}
+    assert buste["BUSTA-PDP-002"] == ["decreto_che_dispone_giudizio.pdf.p7m"]
+    assert sorted(buste["__2026-03-10__pm.demo@pec.it"]) == ["allegato_richiesta.pdf.p7m", "richiesta_rinvio_giudizio.pdf.p7m"]
 
 
 def test_route_documenti_pat_reindirizza_a_home_con_portale_ufficiale(tmp_path):
@@ -1686,13 +1708,24 @@ def test_dettaglio_fascicolo_mostra_cartella_import_portale(tmp_path):
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        response = client.get(f"/fascicoli/{fascicolo.id}?_legacy=1")
+        # La pagina Jinja che mostrava il percorso della cartella non esiste più: resta la inbox tecnica
+        # del fascicolo (PST_IMPORT_DIR/<id>), da cui l'import porta i file ufficiali nel fascicolo.
+        inbox = Path(cfg["PST_IMPORT_DIR"]) / fascicolo.id
+        inbox.mkdir(parents=True)
+        (inbox / "Sentenza_1025_2024.pdf").write_bytes(b"%PDF-1.4\nsentenza 1025/2024\n%%EOF")
+        response = client.post(
+            f"/fascicoli/{fascicolo.id}/documenti/importa-portale",
+            headers={"Accept": "application/json"},
+        )
+        documenti = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/documenti").get_json()["documents"]
 
-    body = response.data.decode("utf-8")
-    assert response.status_code == 200
-    assert "Cartella tecnica locale del fascicolo" in body
-    assert "pst_import" in body
-    assert fascicolo.id in body
+    esito = response.get_json()
+    assert response.status_code == 200 and esito["ok"] is True
+    assert esito["documenti_importati"] == 1
+    assert esito["redirect_url"].endswith(f"/fascicoli/{fascicolo.id}#documenti")
+    importato = [doc for doc in documenti if doc["fromPortal"]]
+    assert [doc["portalName"] or doc["name"] for doc in importato] == ["Sentenza_1025_2024.pdf"]
+    assert not any(path.is_file() for path in inbox.rglob("*"))
 
 
 def test_dettaglio_fascicolo_mostra_download_ufficiale_portale(tmp_path):
@@ -1755,27 +1788,27 @@ def test_dettaglio_fascicolo_mostra_download_ufficiale_portale(tmp_path):
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        response = client.get(f"/fascicoli/{fascicolo.id}?_legacy=1", follow_redirects=True)
+        response = client.get(f"/fascicoli/{fascicolo.id}", follow_redirects=True)
         react_response = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/depositi")
 
-    body = response.data.decode("utf-8")
-    assert response.status_code == 200
+    _assert_react_shell(response)
     assert react_response.status_code == 200
     react_payload = react_response.get_json()
     assert react_payload["deposits"][0]["externalId"] == "BUSTA-PST-1025"
     assert react_payload["deposits"][0]["portalDocuments"][0]["name"] == "SentenzaDefinitiva_33581101.pdf"
     assert react_payload["deposits"][0]["portalDocuments"][0]["imported"] is False
-    assert "Naviga fascicolo PST" in body
-    assert "Scarica + importa selezionati" in body
-    assert "Acquisisci intero fascicolo" in body
-    assert "Conserva anche l'albero tecnico originale del portale" in body
-    assert "Scarica duplicato/originale senza coccarda ministeriale" in body
-    assert "Acquisisci fascicolo" not in body
-    assert "_PST_NAV_ITEMS" in body
-    assert "/pst/download-documenti-batch" in body
-    assert "copia di consultazione del portale con annotazioni ministeriali visibili" in body
-    assert "original: scaricaDuplicatoOriginale()" in body
-    assert "scarica_originale_portale: scaricaDuplicatoOriginale()" in body
+    # Lo scaricamento ufficiale è il pannello «Documenti d'ufficio» del fascicolo React: il Local Signer
+    # scarica in un lotto unico la copia o l'originale scelto per ogni atto, l'import conserva l'albero tecnico.
+    componenti = Path(__file__).resolve().parents[1] / "frontend" / "src" / "components"
+    pagina = (componenti / "FascicoliPage.tsx").read_text(encoding="utf-8")
+    pannello = (componenti / "OfficeDocumentsPanel.tsx").read_text(encoding="utf-8")
+    assert "<OfficeDocumentsPanel data={data} onDone={refreshDocuments}" in pagina
+    assert "localSignerJson('/pst/download-documenti-batch-job', {" in pannello
+    assert "downloadableDocument(doc.raw, modes[doc.key] || 'copia')" in pannello
+    assert "original_documento_portale: original," in pannello
+    assert "mantieni_albero_originale: true," in pannello
+    assert "serverJson('/api/portali/pst/acquisizione/import', {" in pannello
+    assert "<option value=\"originale\">Originale</option>" in pannello
 
 
 def test_dettaglio_fascicolo_segna_documento_portale_gia_importato(tmp_path):
@@ -1847,58 +1880,40 @@ def test_dettaglio_fascicolo_segna_documento_portale_gia_importato(tmp_path):
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        response = client.get(f"/fascicoli/{fascicolo.id}?_legacy=1", follow_redirects=True)
+        scheda = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}").get_json()["fascicolo"]
+        depositi = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/depositi").get_json()["deposits"]
 
-    body = response.data.decode("utf-8")
-    assert response.status_code == 200
-    assert '"gia_importato": true' in body
-    assert "RG 606/2025" in body
-    assert f"Rif. interno {fascicolo.numero}" in body
+    # Stessa busta, stesso nome: è lo stesso file (nomi univoci nella busta, D.M. 44/2011 art. 14).
+    atto = depositi[0]["portalDocuments"][0]
+    assert atto["imported"] is True and atto["localDocumentId"] == doc.id
+    assert scheda["rg"] == "RG 606/2025"
+    assert scheda["internalRef"] == fascicolo.numero
 
 
 def test_lista_fascicoli_mostra_rg_come_riferimento_principale(tmp_path):
-    from pct.auth import GestioneUtenti, RuoloUtente
-    from web.app import create_app
+    from tests.fascicoli_list_test_support import prepare_list_catalog
+    from tests.test_react_shell import _app
 
-    cfg = _cfg_web(tmp_path)
-    gu = GestioneUtenti(
-        db_path=cfg["AUTH_DB"],
-        audit_path=cfg["AUDIT_DB"],
-        secret_key="test",
-    )
-    gu.crea(
-        username="avvocato",
-        password="Avv12345!",
-        ruolo=RuoloUtente.AVVOCATO,
-        email="avvocato@example.com",
-    )
-
-    gestione_fascicoli = GestioneFascicoli(
-        db_path=cfg["FASCICOLI_DB"],
-        documents_dir=cfg["FASCICOLI_DOCS"],
-        archive_dir=cfg["FASCICOLI_ARCH"],
-    )
-    fascicolo = gestione_fascicoli.nuovo(
-        titolo="RG 909/2026",
-        tipo=TipoFascicolo.CIVILE,
-        tribunale="Tribunale di Palmi",
-        numero_rg="909",
-        anno_rg=2026,
-    )
-
-    app = create_app(cfg)
-    with app.test_client() as client:
-        client.post(
-            "/login",
-            data={"username": "avvocato", "password": "Avv12345!"},
-            follow_redirects=True,
+    app = _app(tmp_path, sql_fascicoli_list=True)
+    with app.app_context():
+        fascicolo = app.extensions["core_runtime"]["get_fascicoli"]().nuovo(
+            titolo="RG 909/2026",
+            tipo=TipoFascicolo.CIVILE,
+            tribunale="Tribunale di Palmi",
+            numero_rg="909",
+            anno_rg=2026,
         )
-        response = client.get("/fascicoli?_legacy=1", follow_redirects=True)
+    prepare_list_catalog(app)
+    with app.test_client() as client:
+        response = client.get("/api/v1/ui/fascicoli", headers={"X-API-Key": "react-test-key"})
 
-    body = response.data.decode("utf-8")
+    # L'elenco React (catalogo SQL) mostra il ruolo generale come riferimento e il numero interno a parte;
+    # un titolo senza parti non diventa il nome del cliente.
     assert response.status_code == 200
-    assert "RG 909/2026" in body
-    assert f"Interno {fascicolo.numero}" in body
+    riga = next(item for item in response.get_json()["items"] if item["id"] == fascicolo.id)
+    assert (riga["ref"], riga["rg"], riga["rgNumber"], riga["rgYear"]) == ("RG 909/2026", "RG 909/2026", 909, 2026)
+    assert riga["internalRef"] == fascicolo.numero
+    assert riga["client"] == "Cliente da collegare"
 
 
 def test_dettaglio_fascicolo_non_mescola_documenti_portale_con_comunicazioni(tmp_path):
@@ -1961,18 +1976,17 @@ def test_dettaglio_fascicolo_non_mescola_documenti_portale_con_comunicazioni(tmp
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        response = client.get(f"/fascicoli/{fascicolo.id}?_legacy=1", follow_redirects=True)
+        documenti = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/documenti").get_json()["documents"]
+        depositi = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/depositi").get_json()["deposits"]
+        attivita = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/attivita").get_json()["activities"]
 
-    body = response.data.decode("utf-8")
-    assert response.status_code == 200
-    assert "documenti ufficiali" in body
-    assert "Documenti fascicolo" in body
-    assert re.search(r"Documenti fascicolo\s*<span[^>]*>\s*0\s*</span>", body)
-    assert "Catalogo portale 1" in body
-    assert "memoria conclusionale.pdf.p7m" in body
-    assert re.search(r"Attivit.{1,8}processuali\s*<span[^>]*>\s*0\s*</span>", body)
-    assert "nella sezione <strong>Comunicazioni di cancelleria</strong>" not in body
-    assert "Nessuna comunicazione di cancelleria" in body
+    # L'atto censito dal portale resta «da acquisire»: non è un documento del fascicolo, non è
+    # un'attività processuale e non è una comunicazione di cancelleria.
+    assert [(doc["name"], doc["statusLabel"], doc["fromPortal"]) for doc in documenti] == [
+        ("memoria conclusionale.pdf.p7m", "Da acquisire", False),
+    ]
+    assert [atto["name"] for deposito in depositi for atto in deposito["portalDocuments"]] == ["memoria conclusionale.pdf.p7m"]
+    assert attivita == []
 
 
 def test_dettaglio_fascicolo_sezioni_collassabili(tmp_path):
@@ -2035,24 +2049,24 @@ def test_dettaglio_fascicolo_sezioni_collassabili(tmp_path):
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        response = client.get(f"/fascicoli/{fascicolo.id}?_legacy=1", follow_redirects=True)
+        response = client.get(f"/fascicoli/{fascicolo.id}", follow_redirects=True)
 
-    body = response.data.decode("utf-8")
-    assert response.status_code == 200
-    assert 'data-bs-target="#collapse-sezione-profilo"' in body
-    assert 'data-bs-target="#collapse-documenti-portale-telematico"' in body
-    assert 'data-bs-target="#collapse-sezione-documenti-fascicolo"' in body
-    assert 'data-bs-target="#collapse-sezione-attivita-processuali"' in body
-    assert 'data-bs-target="#collapse-sezione-udienze-scadenze"' in body
-    assert 'data-bs-target="#collapse-sezione-comunicazioni-cancelleria"' in body
-    assert 'data-bs-target="#collapse-sezione-istanze"' in body
-    assert 'class="collapse" id="collapse-sezione-profilo"' in body
-    assert 'class="collapse" id="collapse-documenti-portale-telematico"' in body
-    assert 'class="collapse" id="collapse-sezione-documenti-fascicolo"' in body
-    assert 'class="collapse" id="collapse-sezione-attivita-processuali"' in body
-    assert 'class="collapse" id="collapse-sezione-udienze-scadenze"' in body
-    assert 'class="collapse" id="collapse-sezione-comunicazioni-cancelleria"' in body
-    assert 'class="collapse" id="collapse-sezione-istanze"' in body
+    # Le sezioni del dettaglio React sono <details> chiusi: si aprono al clic o quando il link porta lì (#sezione).
+    _assert_react_shell(response)
+    pagina = (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "FascicoliPage.tsx").read_text(encoding="utf-8")
+    assert "  defaultOpen = false,\n" in pagina
+    assert "<details ref={detailsRef} id={id} open={actualOpen} className=\"iu-fas-detail-section\"" in pagina
+    for sezione, apertura in (
+        ("profilo", ""),
+        ("documenti", "defaultOpen={activeHashSection === 'documenti'}"),
+        ("attivita", "defaultOpen={activeHashSection === 'attivita' || activeHashSection === 'avanzamento'}"),
+        ("udienze", "defaultOpen={activeHashSection === 'udienze'}"),
+        ("comunicazioni-notifica", "defaultOpen={shouldAutoOpenCommunications}"),
+        ("ricevute-cancelleria-depositi", "defaultOpen={activeHashSection === 'sezione-deposito'}"),
+        ("telematico", ""),
+    ):
+        riga = next(line for line in pagina.splitlines() if f'<DetailSection id="{sezione}"' in line)
+        assert ("defaultOpen" not in riga) if not apertura else (apertura in riga), sezione
 
 
 def test_dettaglio_fascicolo_mostra_ricevute_pec_in_cancelleria(tmp_path):
@@ -2104,21 +2118,20 @@ def test_dettaglio_fascicolo_mostra_ricevute_pec_in_cancelleria(tmp_path):
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        response = client.get(f"/fascicoli/{fascicolo.id}?_legacy=1", follow_redirects=True)
+        depositi = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/depositi").get_json()["deposits"]
 
-    body = response.data.decode("utf-8")
-    assert response.status_code == 200
-    assert "Visualizza ricevute e comunicazioni PEC" in body
-    assert "Ricevuta di accettazione PEC" in body
-    assert "Ricevuta di avvenuta consegna" in body
-    assert "Esito controlli automatici" in body
-    assert "Esito cancelleria" in body
-    assert "ACC MSG 001" in body
-    assert "CONS MSG 002" in body
-    assert "CTRL OK 003" in body
-    assert "CANC OK 004" in body
-    sezione_cancelleria = body.split('id="sezione-comunicazioni-cancelleria"', 1)[1][:2500]
-    assert "Prepara atto" not in sezione_cancelleria
+    # Nel fascicolo React le quattro ricevute del deposito (D.M. 44/2011 art. 13; Specifiche DGSIA) sono i
+    # passaggi della sezione «Accettazioni della cancelleria», senza azioni di redazione.
+    deposito = depositi[0]
+    assert deposito["status"] == "ACCETTATO CANCELLERIA" and deposito["tone"] == "success"
+    assert deposito["actType"] == "Comparsa conclusionale"
+    assert [(passo["label"], passo["done"]) for passo in deposito["receiptSteps"]] == [
+        ("Accettazione PEC", True),
+        ("Avvenuta consegna", True),
+        ("Controlli automatici", True),
+        ("Conferma deposito", True),
+    ]
+    assert "Prepara atto" not in json.dumps(deposito, ensure_ascii=False)
 
 
 def test_dettaglio_fascicolo_mostra_email_comunicazione_cancelleria(tmp_path):
@@ -2170,15 +2183,15 @@ def test_dettaglio_fascicolo_mostra_email_comunicazione_cancelleria(tmp_path):
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        response = client.get(f"/fascicoli/{fascicolo.id}?_legacy=1", follow_redirects=True)
+        depositi = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/depositi").get_json()
 
-    body = response.data.decode("utf-8")
-    assert response.status_code == 200
-    assert "Apri email ricevuta" in body
-    assert "ACCETTAZIONE DEPOSITO RG 808/2025" in body
-    assert "posta-certificata@legalmail.it" in body
-    assert "IMAP-808" in body
-    assert "Questo è il corpo completo della PEC di ricevuta." in body
+    # La PEC di cancelleria letta dalla casella compare nel pannello «Comunicazioni» con oggetto, mittente,
+    # identificativo IMAP e testo completo (web/services/fascicolo_pec_cancelleria.py).
+    [pec] = depositi["cancelleriaMessages"]
+    assert (pec["date"], pec["subject"], pec["sender"], pec["uid"]) == (
+        "09/04/2026", "ACCETTAZIONE DEPOSITO RG 808/2025", "posta-certificata@legalmail.it", "IMAP-808",
+    )
+    assert pec["text"] == "Questo è il corpo completo della PEC di ricevuta."
 
 
 def test_dettaglio_fascicolo_firma_usa_conversione_base64_sicura(tmp_path):
@@ -2224,13 +2237,16 @@ def test_dettaglio_fascicolo_firma_usa_conversione_base64_sicura(tmp_path):
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        response = client.get(f"/fascicoli/{fascicolo.id}?_legacy=1", follow_redirects=True)
+        response = client.get(f"/fascicoli/{fascicolo.id}", follow_redirects=True)
 
-    body = response.get_data(as_text=True)
-    assert response.status_code == 200
-    assert "_detFArrayBufferToBase64Safe" in body
-    assert "_detFBase64ToUint8ArraySafe" in body
-    assert "String.fromCharCode(...new Uint8Array(buf))" not in body
+    # La firma dal dettaglio React converte il file a blocchi da 32 KB: con lo spread dell'intero buffer
+    # un PDF di qualche MB supera la pila del browser.
+    _assert_react_shell(response)
+    pagina = (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "FascicoliPage.tsx").read_text(encoding="utf-8")
+    assert "binary += String.fromCharCode(...bytes.subarray(index, index + chunkSize))" in pagina
+    assert "documento: arrayBufferToBase64(sourceBuffer)," in pagina
+    assert "const signedBytes = base64ToUint8Array(String(signedPayload.firmato_b64 || ''))" in pagina
+    assert "String.fromCharCode(...new Uint8Array(buf))" not in pagina
 
 
 def test_route_importa_polisweb_sincronizza_fascicolo_esistente(tmp_path):
@@ -2794,13 +2810,15 @@ def test_dettaglio_fascicolo_mostra_metadati_documentali_importati_da_polisweb(t
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        response = client.get(f"/fascicoli/{fascicolo.id}?_legacy=1")
+        documenti = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/documenti").get_json()["documents"]
+        depositi = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/depositi").get_json()["deposits"]
 
-    body = response.data.decode("utf-8")
-    assert response.status_code == 200
-    assert "memoria_conclusionale.pdf.p7m" in body
-    assert "documenti ufficiali" in body
-    assert "Nessuna comunicazione di cancelleria" in body
+    # I metadati del portale (classe, data, mittente, busta) accompagnano l'atto da acquisire.
+    atto = next(doc for doc in documenti if doc["name"] == "memoria_conclusionale.pdf.p7m")
+    assert (atto["statusLabel"], atto["portalClass"], atto["portalDate"], atto["portalSender"], atto["portalDepositId"]) == (
+        "Da acquisire", "Memoria conclusionale", "29/03/2026", "avv.demo@pec.it", "BUSTA-PST-001",
+    )
+    assert depositi[0]["externalId"] == "BUSTA-PST-001" and depositi[0]["mainFile"] == "memoria_conclusionale.pdf.p7m"
 
 
 def test_dettaglio_fascicolo_backfilla_metadati_documentali_dal_core_telematico(tmp_path):
@@ -2885,13 +2903,18 @@ def test_dettaglio_fascicolo_backfilla_metadati_documentali_dal_core_telematico(
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        response = client.get(f"/fascicoli/{fascicolo.id}?focus=documenti&_legacy=1")
+        # La vecchia pagina riallineava il catalogo del core telematico a ogni apertura; nessun flusso attuale
+        # scrive cataloghi solo nel core, la funzione resta per i dati storici e il React mostra il risultato.
+        from web.services.telematico_document_catalog import sync_official_catalog_on_fascicolo
 
-    body = response.data.decode("utf-8")
-    assert response.status_code == 200
-    assert "Metadati portale 1" in body
-    assert "Da riallineare" not in body
-    assert "Classificazione: SentenzaDefinitiva" in body
+        esito = sync_official_catalog_on_fascicolo(gestore_fascicoli=gestione_fascicoli, repo_telematico=repo, id_fasc=fascicolo.id)
+        documenti = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/documenti").get_json()["documents"]
+
+    assert esito == {"depositi_allineati": 1, "documenti_catalogati": 1}
+    sentenza = next(item for item in documenti if item["id"] == doc.id)
+    assert sentenza["portalClass"] == "SentenzaDefinitiva"
+    assert sentenza["portalDocumentId"] == "DOC-001" and sentenza["fromPortal"] is True
+    assert not any(item["id"].startswith("portale-") for item in documenti)
 
     gestione_fascicoli_reload = GestioneFascicoli(
         db_path=cfg["FASCICOLI_DB"],
@@ -3068,14 +3091,21 @@ def test_dettaglio_fascicolo_mostra_azioni_per_documento_ufficiale_acquisito(tmp
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        response = client.get(f"/fascicoli/{fascicolo.id}?_legacy=1", follow_redirects=True)
+        depositi = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/depositi").get_json()["deposits"]
+        documenti = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/documenti").get_json()["documents"]
+        editor = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/documenti/{doc.id}/editor").get_json()
 
-    body = response.data.decode("utf-8")
-    assert response.status_code == 200
-    assert "Acquisito nel fascicolo" in body
-    assert f"/fascicoli/{fascicolo.id}/documenti/{doc.id}/scarica" in body
-    assert f"/fascicoli/{fascicolo.id}/documenti/{doc.id}/visualizza" in body
-    assert f"/fascicoli/{fascicolo.id}/documenti/{doc.id}/editor" not in body
+    # L'atto della busta è acquisito: una sola riga, con lettura e scaricamento. «Modifica» lavora su una
+    # copia PDF: l'atto firmato resta intatto (web/services/react_document_editor_bridge.py).
+    atto = depositi[0]["portalDocuments"][0]
+    assert atto["imported"] is True and atto["localDocumentId"] == doc.id
+    assert [item["id"] for item in documenti] == [doc.id]
+    azioni = documenti[0]["actions"]
+    assert azioni["download"] == f"/fascicoli/{fascicolo.id}/documenti/{doc.id}/scarica"
+    assert azioni["preview"] == f"/fascicoli/{fascicolo.id}/documenti/{doc.id}/visualizza"
+    assert azioni["edit"] == f"/fascicoli/{fascicolo.id}/documenti/{doc.id}/editor"
+    assert editor["document"]["editable"] is False
+    assert editor["document"]["lockedReason"]
 
 
 def test_dettaglio_fascicolo_visualizzatore_prefetch_blob_per_pdf(tmp_path):
@@ -3119,13 +3149,20 @@ def test_dettaglio_fascicolo_visualizzatore_prefetch_blob_per_pdf(tmp_path):
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        response = client.get(f"/fascicoli/{fascicolo.id}?_legacy=1", follow_redirects=True)
+        documenti = client.get(f"/api/v1/ui/fascicoli/{fascicolo.id}/documenti").get_json()["documents"]
+        anteprima = documenti[0]["actions"]["preview"]
+        lettore = client.get(f"{anteprima}?viewer=mobile")
 
-    body = response.data.decode("utf-8")
-    assert response.status_code == 200
-    assert "response.blob()" in body
-    assert "URL.createObjectURL" in body
-    assert "Impossibile caricare l\\'anteprima" in body
+    # Il dettaglio React apre il PDF nel lettore interno (iframe su ?viewer=mobile); se il file non si legge
+    # l'avvocato vede il motivo in italiano e può scaricarlo.
+    assert anteprima == f"/fascicoli/{fascicolo.id}/documenti/{documenti[0]['id']}/visualizza"
+    pagina = (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "FascicoliPage.tsx").read_text(encoding="utf-8")
+    assert "parsed.searchParams.set('viewer', 'mobile')" in pagina
+    assert "<PdfPreviewModal preview={previewDoc}" in pagina
+    html = lettore.get_data(as_text=True)
+    assert lettore.status_code == 200 and lettore.mimetype == "text/html"
+    assert "Impossibile visualizzare il documento" in html
+    assert "Scarica documento" in html
 
 
 def test_editor_documento_firmato_si_apre_in_modifica_su_copia(tmp_path):
@@ -3603,6 +3640,8 @@ def test_visualizza_documento_p7m_mostra_timbro_firma_visibile(tmp_path, monkeyp
         ("basso_destra", "In basso a destra"),
     ],
 )
+
+
 def test_visualizza_documento_p7m_usa_posizione_firma_visibile_salvata_nel_pdf(tmp_path, monkeypatch, mode, label):
     fitz = pytest.importorskip("fitz")
     from asn1crypto import algos, cms
@@ -3819,17 +3858,20 @@ def test_route_home_sigit_mostra_hub_ptt_guidato(tmp_path):
             follow_redirects=True,
         )
         response = client.get("/sigit", follow_redirects=True)
-        legacy_response = client.get("/sigit?_legacy=1", follow_redirects=True)
+        superficie = client.get("/api/v1/ui/telematico/surface/sigit").get_json()
 
+    # La pagina tributaria React apre il portale ufficiale SIGIT e importa nel fascicolo tributario interno;
+    # nessuna ricerca diretta nel SIGIT (il portale non ha servizi per i gestionali).
     _assert_react_shell(response)
-    legacy_body = legacy_response.data.decode("utf-8")
-    assert legacy_response.status_code == 200
-    assert "Portale ufficiale PTT / SIGIT - Telecontenzioso" in legacy_body
-    assert "Apri PTT / SIGIT" in legacy_body
-    assert "Apri Telecontenzioso" in legacy_body
-    assert "Accesso temporaneo al fascicolo" in legacy_body
-    assert "Fascicolo Tributario Interno" in legacy_body
-    assert "Cerca nel SIGIT" not in legacy_body
+    from web.blueprints.react_shell import _ROUTE_COMPONENTS
+
+    assert dict(_ROUTE_COMPONENTS)["/sigit"] == "src/components/TelematicoSurfacePage.tsx"
+    assert superficie["surface"]["officialHref"] == "https://sigit.giustiziatributaria.gov.it/Sigit/index.do"
+    collegamenti = {link["label"]: link["href"] for link in superficie["links"]}
+    assert collegamenti["Importa pratica da PTT"] == "/portali/ptt/acquisizione"
+    assert "Cerca nel SIGIT" not in json.dumps(superficie, ensure_ascii=False)
+    pagina = (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "TelematicoSurfacePage.tsx").read_text(encoding="utf-8")
+    assert '<a href={data.surface.officialHref} target="_blank" rel="noreferrer"><ExternalLink size={15}/> Portale ufficiale</a>' in pagina
 
 
 def test_route_documenti_sigit_reindirizza_al_wizard_guidato(tmp_path):
@@ -3901,38 +3943,33 @@ def test_route_wizard_acquisizione_portali_renderizza_step_guida(tmp_path):
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        for portale, titolo in [
-            ("pst", "Importa pratica da PST"),
-            ("pdp", "Fascicolo penale interno da PDP"),
-            ("pat", "Fascicolo amministrativo interno da PAT"),
-            ("ptt", "Fascicolo tributario interno da PTT / SIGIT"),
-        ]:
-            shell_response = client.get(f"/portali/{portale}/acquisizione", follow_redirects=True)
-            shell_body = shell_response.data.decode("utf-8")
-            assert shell_response.status_code == 200
-            assert '<html lang="it" class="react-shell-document">' in shell_body
-            assert 'id="root"' in shell_body
+        for portale in ("pst", "pdp", "pat", "ptt"):
+            _assert_react_shell(client.get(f"/portali/{portale}/acquisizione", follow_redirects=True))
 
-            response = client.get(f"/portali/{portale}/acquisizione?_legacy=1", follow_redirects=True)
-            body = response.data.decode("utf-8")
-            assert response.status_code == 200
-            assert titolo in body
-            assert "Step 1" in body
-            assert "Step 7" in body
-            assert "Riepilogo sempre visibile" in body
-            assert "Importa ZIP, file o cartella gia scaricati" in body
-            assert "awManualUploadFiles" in body
-            assert "awManualUploadFolder" in body
-            if portale == "pst":
-                assert "scarica_originale_portale: awSelectionValue('scarica_originale_portale', AW_BOOT.portale === 'pst' ? false : true)" in body
-                assert 'id="scarica_originale_portale" checked' not in body
-                assert "Scarica duplicato/originale senza coccarda ministeriale" in body
-                assert "Default PST: copia di consultazione/copia informatica con annotazioni ministeriali" in body
-        manual_response = client.get("/portali/pat/acquisizione?_legacy=1&focus=manual-upload", follow_redirects=True)
-        manual_body = manual_response.data.decode("utf-8")
-        assert manual_response.status_code == 200
-        assert "Importazione dei file gia scaricati" in manual_body
-        assert "Step 7 - Importazione finale" in manual_body
+    from web.blueprints.react_shell import _ROUTE_COMPONENTS
+
+    componenti = dict(_ROUTE_COMPONENTS)
+    assert componenti["/portali/pdp/acquisizione"] == "src/components/penalePdp/PdpPenalePage.tsx"
+    for portale in ("pst", "pat", "ptt"):
+        assert componenti[f"/portali/{portale}/acquisizione"] == "src/components/TelematicoSurfacePage.tsx"
+    pagina = (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "TelematicoSurfacePage.tsx").read_text(encoding="utf-8")
+    # Sette passi, dall'accesso al portale all'importazione nel fascicolo, con il riepilogo sempre visibile.
+    for passo in (
+        "{ id: 1, label: 'Accesso', help: 'Sorgente e connessione' }",
+        "{ id: 4, label: 'Scarico', help: 'Documenti e dati' }",
+        "{ id: 7, label: 'Registra', help: 'Import nel fascicolo' }",
+    ):
+        assert passo in pagina
+    assert 'title="Riepilogo sempre visibile"' in pagina
+    assert "`Importa pratica da ${portalLabel(portal)}`" in pagina
+    # File già scaricati: singoli file o l'intera cartella, con gli stessi formati.
+    assert "<input type=\"file\" multiple accept={ESTENSIONI_FILE_PORTALE} onChange={onFiles}/>" in pagina
+    assert "<input type=\"file\" multiple {...{ webkitdirectory: '' }} onChange={onFiles}/>" in pagina
+    assert "separaFileCartella(Array.from(event.currentTarget.files || [])" in pagina
+    # PST: per impostazione la copia di consultazione con le annotazioni ministeriali; il duplicato si sceglie.
+    assert "scarica_originale_portale: portal !== 'pst' || targetDocument.singleDocument," in pagina
+    assert "Default PST: copia di consultazione con annotazioni ministeriali." in pagina
+    assert '<option value="originale">Duplicato informatico</option>' in pagina
 
 
 def test_route_wizard_acquisizione_portali_espone_fallback_manuale(tmp_path):
@@ -3959,14 +3996,18 @@ def test_route_wizard_acquisizione_portali_espone_fallback_manuale(tmp_path):
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        response = client.get("/portali/pdp/acquisizione?_legacy=1", follow_redirects=True)
+        response = client.get("/portali/pdp/acquisizione", follow_redirects=True)
 
-    body = response.data.decode("utf-8")
-    assert response.status_code == 200
-    assert "Prosegui con inserimento manuale" in body
-    assert "Acquisizione assistita via browser ufficiale" in body
-    assert "Consultazione via browser ufficiale" in body
-    assert "Servizio remoto non disponibile" not in body
+    # Il PDP non ha servizi per i gestionali (art. 111-bis c.p.p., D.M. 217/2023): si apre dal browser
+    # dell'avvocato con CNS o CIE e nel fascicolo si importano gli elenchi esportati dal PDP.
+    _assert_react_shell(response)
+    cartella = Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "penalePdp"
+    pagina = (cartella / "PdpPenalePage.tsx").read_text(encoding="utf-8")
+    importa = (cartella / "ImportaPdp.tsx").read_text(encoding="utf-8")
+    assert "href={dati?.link.pdp || 'https://servizipst.giustizia.it/PST/PAVVP/'} target=\"_blank\"" in pagina
+    assert "Apri il PDP" in pagina
+    assert '<input type="file" accept=".xlsx,.csv"' in importa
+    assert "Servizio remoto non disponibile" not in pagina + importa
 
 
 def test_api_acquisizione_status_pst_p12_non_forza_browser_only(tmp_path):
@@ -4212,79 +4253,27 @@ def test_api_acquisizione_preview_pst_accetta_documenti_da_browser_locale(tmp_pa
 
 
 def test_acquisizione_wizard_pst_preview_error_usa_fallback_assistito():
-    template = (Path(__file__).resolve().parents[1] / "web" / "templates" / "portale" / "acquisizione_wizard.html").read_text(encoding="utf-8")
-
-    assert "function awPstRecoverablePreviewError" in template
-    assert "temporaneamente sospeso" in template
-    assert "awPortaleBrowserOnlyError(err) || awPstRecoverablePreviewError(err)" in template
-    assert "awBuildManualSelection(query, reason, portaleUrl)" in template
-    assert "PST/PolisWeb" in template
+    # Se l'anteprima PST non riesce (portale sospeso, Local Signer non raggiungibile) l'avvocato legge il motivo
+    # e la strada che resta aperta; con la sessione scaduta basta rientrare nel portale.
+    pagina = (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "TelematicoSurfacePage.tsx").read_text(encoding="utf-8")
+    assert "const sessioneScaduta = portal === 'pst' && isPstSessionExpiredError(error)" in pagina
+    assert "setMessage(portal === 'pst' && !sessioneScaduta ? `${errorMessage} ${PST_ANTEPRIMA_ALTERNATIVA}` : errorMessage)" in pagina
+    assert "apri il fascicolo in IUSENTRA e carica nella sezione Documenti i file già scaricati." in pagina
+    rotte = (Path(__file__).resolve().parents[1] / "web" / "bootstrap" / "portali_acquisizione_routes.py").read_text(encoding="utf-8")
+    assert "Anteprima non completata tramite Local Signer del browser. Verifica selezione e sessione ufficiale." in rotte
 
 
 def test_acquisizione_wizard_pst_carica_documenti_local_signer_anche_in_modalita_assistita():
-    template = (Path(__file__).resolve().parents[1] / "web" / "templates" / "portale" / "acquisizione_wizard.html").read_text(encoding="utf-8")
-
-    assert 'id="awLoadDocuments"' in template
-    assert "Carica documenti dal Local Signer" in template
-    assert "function awCanPreviewPstViaBrowser" in template
-    assert "function awShouldLoadPreviewViaLocalSigner" in template
-    assert "if (awCanPreviewPstViaBrowser(selection)) return true;" in template
-    assert "return !selection?.manual_mode && awShouldUseLocalSigner();" in template
-    assert "payload.documenti = await awPreviewViaLocalSigner(selection)" in template
-    assert "document.getElementById('awLoadDocuments').addEventListener('click', awLoadDocumentsFromLocalSigner)" in template
-    assert "function awEnsurePstPreviewDocumentCatalog" in template
-    assert "await awEnsurePstPreviewDocumentCatalog()" in template
-    assert "/pst/ricerca-snapshot" in template
-    assert "function awCanUsePstSearchSnapshot" in template
-    assert "localMatchesUrl" in template
-    assert "async function awEnrichResultsWithLocalMatches" in template
-    assert "Pratica già presente" in template
-    assert "Aggiorna pratica" in template
-    assert "await awSelectResult(autoIndex, true, { documenti: [] });" in template
-    assert "anteprima aperta automaticamente" not in template
-    assert "async function awNormalizeInitialOfficeCode" in template
-    assert "item?.codice_ministero" in template
-    assert "officeValue.value = codice" in template
-    assert "await awApplyInitialQueryFromNotification()" in template
-    assert "/pst/download-documenti-batch" in template
-    assert "`${AW_PST_LS_BASE}/pst/preflight-auth`" not in template
-    assert "function awEnsurePstPortalSession" not in template
-    assert "function awGetActivePstSession" in template
-    assert "preflight_auth: false" in template
-    assert "purpose: 'view'" in template
-    assert "purpose: 'import'" not in template
-    assert "const exactByRg = !!(String(query.numero || '').trim() && String(query.anno || '').trim());" in template
-    assert "nome_parte: exactByRg ? '' : (query.assistito || query.controparte || '')" in template
-    assert "cf_parte: exactByRg ? '' : (query.cf || '')" in template
-    assert "function awIsPstYearOnlyQuery(query = awCurrentQuery())" in template
-    assert "btn.textContent = annualSearch ? 'Cerca fascicoli' : 'Cerca';" in template
-    assert "if (awIsPstYearOnlyQuery(query)) return -1;" in template
-    assert 'data-aw-result-open="${index}"' in template
-    assert "${annualSearch ? 'Apri fascicolo' : 'Anteprima'}" in template
-    assert "awSelectResult(Number(row.dataset.awResultOpen), true)" in template
-    assert "function awPstAttorneyCf()" in template
-    assert "codice_fiscale: data.codice_fiscale || data.codiceFiscale || data.codice_fiscale_avvocato || ''" in template
-    assert "cf_avvocato: awPstAttorneyCf()" in template
-    assert "cf_avvocato: exactByRg ? ''" not in template
-    assert "import_session_id: AW_PST_SESSION?.session_id || ''" in template
-    assert "awPstSearchViaLocalSigner(query, false)" not in template
-    assert "awPstPreviewViaLocalSigner(selection, false)" not in template
-    assert "awPstDownloadSelectionViaLocalSigner(false)" not in template
-    assert "AW_PST_SEARCH_OPERATION_PROMISE" in template
-    assert "AW_PST_DOWNLOAD_OPERATION_PROMISE" in template
-    assert "operation_id: operationId" in template
-    assert "Importazione interrotta: non salvo il fascicolo solo come metadati" in template
-    assert "function awCanProceedWithPartialPstDownload" in template
-    assert "Aggiorno la pratica locale selezionata con i file ricevuti" in template
-    assert "Usa pratica esistente" in template
-    assert "Destinazione pratica" in template
-    assert "Collega a pratica esistente" not in template
-    assert "Aggiorna pratica esistente" not in template
-    assert "Array.isArray(data.value) ? data.value : []" in template
-    assert "window.location.href = autoOpenUrl" in template
-    assert "Importa tutto" in template
-    assert "awFormatDate(identity.data_iscrizione)" in template
-    assert "awEscape(dep.data_deposito || 'n.d.')" not in template
+    # Il PST si legge dal browser dell'avvocato con il Local Signer: catalogo dei documenti dalla ricerca,
+    # scarico a lotti con avanzamento, pratica già presente nello studio e dati iniziali dalla notifica.
+    pagina = (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "TelematicoSurfacePage.tsx").read_text(encoding="utf-8")
+    assert "localSignerJson('/pst/ricerca-snapshot', {" in pagina
+    assert "localSignerJson('/pst/download-documenti-batch-job', body, LOCAL_SIGNER_PST_STATUS_TIMEOUT_MS)" in pagina
+    assert "portalJson('pst', 'local-matches', {" in pagina
+    assert "Fascicolo già presente: <strong>" in pagina
+    assert "ufficioCodice: asText(params.get('ufficio_codice'))," in pagina
+    assert "numero: asText(params.get('numero'))," in pagina
+    assert '@app.route("/api/portali/<portale>/acquisizione/local-matches", methods=["POST"])' in (Path(__file__).resolve().parents[1] / "web" / "bootstrap" / "portali_acquisizione_routes.py").read_text(encoding="utf-8")
 
 
 def test_runtime_pst_react_non_usa_client_demo_per_ricerca_import_e_preview():
@@ -4298,17 +4287,14 @@ def test_runtime_pst_react_non_usa_client_demo_per_ricerca_import_e_preview():
 
 
 def test_polisweb_classico_non_chiede_preflight_pin_prima_delle_operazioni_reali():
-    root = Path(__file__).resolve().parents[1]
-    for template_path in (root / "web" / "templates" / "polisWeb.html", root / "web" / "polisWeb.html"):
-        source = template_path.read_text(encoding="utf-8")
-        assert "/pst/preflight-auth" not in source
-        assert "_lsPreflightAuthPst" not in source
-        assert "Apri PIN Windows" not in source
-        assert "Richiesta PIN" not in source
-        assert "_lsGetKnownPstSessionId" in source
-        assert "_lsRememberPstSession" in source
-        assert "/pst/ricerca" in source
-        assert "/pst/documenti" in source
+    # Il PIN della smart card lo chiede il Local Signer solo quando serve davvero: nessuna verifica preliminare,
+    # e la sessione PST già aperta si riusa nella stessa scheda del browser.
+    pagina = (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "TelematicoSurfacePage.tsx").read_text(encoding="utf-8")
+    assert "preflight_auth: false," in pagina
+    for vietato in ("/pst/preflight-auth", "Apri PIN Windows", "Richiesta PIN"):
+        assert vietato not in pagina
+    assert "function loadPstSession(): PstSession | null {" in pagina
+    assert "function storePstSession(session: PstSession | null) {" in pagina
 
 
 def test_api_acquisizione_status_pat_forza_browser_ufficiale(tmp_path):
@@ -4463,61 +4449,30 @@ def test_route_home_portali_mostra_link_acquisizione_guidata(tmp_path):
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        checks = [
-            ("/polisWeb?_legacy=1", "/portali/pst/acquisizione"),
-            ("/pdp?_legacy=1", "/portali/pdp/acquisizione"),
-            ("/pat?_legacy=1", "/portali/pat/acquisizione"),
-            ("/sigit?_legacy=1", "/portali/ptt/acquisizione"),
-        ]
-        for route, expected in checks:
-            response = client.get(route, follow_redirects=True)
-            body = response.data.decode("utf-8")
-            assert response.status_code == 200
-            assert expected in body
-        pat_response = client.get("/pat?_legacy=1", follow_redirects=True)
-        ptt_response = client.get("/sigit?_legacy=1", follow_redirects=True)
-        pdp_response = client.get("/pdp?_legacy=1", follow_redirects=True)
+        for route in ("/polisWeb", "/pdp", "/pat", "/sigit"):
+            _assert_react_shell(client.get(route, follow_redirects=True))
+        superfici = {nome: client.get(f"/api/v1/ui/telematico/surface/{nome}").get_json() for nome in ("polisweb", "pat", "sigit")}
 
-    pat_body = pat_response.data.decode("utf-8")
-    ptt_body = ptt_response.data.decode("utf-8")
-    assert "Apri Portale Avvocato" in pat_body
-    assert "Nuovo deposito Form Web" in pat_body
-    assert "Consulta fascicolo sul portale" in pat_body
-    assert "Acquisizione guidata e import file" in pat_body
-    assert "Importa file già scaricati" in pat_body
-    assert "focus=manual-upload" in pat_body
-    assert "Fascicolo PAT interno" in pat_body
-    assert "Cerca nel SIGA" not in pat_body
-    assert "portal-hub-pane" in pat_body
-    assert "portal-hub-note" in pat_body
-    assert "MODALITA DEMO" not in pat_body
-    assert "modalita demo (offline)" not in pat_body
-    assert "Apri PTT / SIGIT" in ptt_body
-    assert "Apri Telecontenzioso" in ptt_body
-    assert "Accesso temporaneo al fascicolo" in ptt_body
-    assert "Acquisizione guidata e import file" in ptt_body
-    assert "Importa file già scaricati" in ptt_body
-    assert "focus=manual-upload" in ptt_body
-    assert "Fascicolo Tributario Interno" in ptt_body
-    assert "Cerca nel SIGIT" not in ptt_body
-    assert "portal-hub-pane" in ptt_body
-    assert "portal-hub-note" in ptt_body
-    assert "MODALITA DEMO" not in ptt_body
-    assert "modalita demo (offline)" not in ptt_body
-    assert 'href="https://sigit.giustiziatributaria.gov.it/Sigit/index.do"' in ptt_body
-    pdp_body = pdp_response.data.decode("utf-8")
-    assert "Apri PDP Penale" in pdp_body
-    assert "Acquisizione guidata e import file" in pdp_body
-    assert "Fascicolo Penale Interno" in pdp_body
-    assert "workflow PDP" in pdp_body
-    assert "portal-hub-pane" in pdp_body
-    assert "portal-hub-note" in pdp_body
-    assert "MODALITA DEMO" not in pdp_body
-    assert "modalita demo (offline)" not in pdp_body
-    assert "Importa file già scaricati" in pdp_body
-    assert "focus=manual-upload" in pdp_body
-    assert 'href="https://sigit.giustiziatributaria.gov.it/FascicoloProcessuale/login.jsp"' in ptt_body
-    assert 'href="https://sigit.giustiziatributaria.gov.it/Sigit/"' not in ptt_body
+    # Ogni cabina porta all'acquisizione guidata del suo portale; il penale si lavora nella pagina PDP,
+    # perché il PDP non ha servizi per i gestionali.
+    for nome, attesa in (("polisweb", "/portali/pst/acquisizione"), ("pat", "/portali/pat/acquisizione"), ("sigit", "/portali/ptt/acquisizione")):
+        assert attesa in {link["href"] for link in superfici[nome]["links"]}
+    from web.blueprints.react_shell import _ROUTE_COMPONENTS
+
+    componenti = dict(_ROUTE_COMPONENTS)
+    assert componenti["/pdp"] == componenti["/portali/pdp/acquisizione"] == "src/components/penalePdp/PdpPenalePage.tsx"
+    assert superfici["polisweb"]["surface"]["officialHref"] == "https://pst.giustizia.it/PST/it/services.page"
+    assert {"Prepara deposito Formweb", "Moduli e allegati PAT"} <= {card["title"] for card in superfici["pat"]["operationCards"]}
+    # Senza firma o Local Signer configurati la cabina PST lo dice in italiano, senza etichette tecniche.
+    stati = {nome: superficie["channel"]["statusText"] for nome, superficie in superfici.items()}
+    assert stati["polisweb"] == "Modalità dimostrativa: nessun accesso PST configurato"
+    assert not any("fallback" in stato.lower() or "MODALITA DEMO" in stato for stato in stati.values())
+    sorgenti = Path(__file__).resolve().parents[1] / "frontend" / "src" / "components"
+    pat = (sorgenti / "patFormweb" / "PatPagina.tsx").read_text(encoding="utf-8")
+    ptt = (sorgenti / "pttSigit" / "PttPagina.tsx").read_text(encoding="utf-8")
+    assert "Portale dell’Avvocato</a>" in pat
+    for voce in ("Area riservata PTT</a>", "Nuovo fascicolo tributario</a>", "Telecontenzioso</a>", "Consultazione pubblica e udienze</a>"):
+        assert voce in ptt
 
 
 def test_portale_acquisizione_wizard_renderizza_javascript_valido(tmp_path):
@@ -4541,52 +4496,45 @@ def test_portale_acquisizione_wizard_renderizza_javascript_valido(tmp_path):
     )
 
     app = create_app(cfg)
+    radice = Path(__file__).resolve().parents[1] / "web" / "static" / "react"
+    manifest = json.loads((radice / ".vite" / "manifest.json").read_text(encoding="utf-8"))
     with app.test_client() as client:
         client.post(
             "/login",
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        for route in (
-            "/portali/pst/acquisizione",
-            "/portali/pdp/acquisizione",
-            "/portali/pat/acquisizione",
-            "/portali/ptt/acquisizione",
-        ):
-            response = client.get(f"{route}?_legacy=1", follow_redirects=True)
-            body = response.data.decode("utf-8")
-            match = re.search(r"<script[^>]*>\s*(const AW_BOOT = .*?)</script>", body, re.S)
-            assert match, f"Script wizard non trovato per {route}"
-            with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as handle:
-                handle.write(match.group(1))
-                script_path = handle.name
-            try:
-                result = subprocess.run(
-                    ["node", "--check", script_path],
-                    capture_output=True,
-                    text=True,
-                    check=False,
-                )
-                assert result.returncode == 0, f"JavaScript wizard non valido per {route}: {result.stderr}"
-            finally:
-                try:
-                    os.unlink(script_path)
-                except OSError:
-                    pass
+        pagine = [
+            client.get(route, follow_redirects=True).data.decode("utf-8")
+            for route in (
+                "/portali/pst/acquisizione",
+                "/portali/pdp/acquisizione",
+                "/portali/pat/acquisizione",
+                "/portali/ptt/acquisizione",
+            )
+        ]
+
+    # Ogni pagina carica l'applicazione pubblicata e i pacchetti delle procedure sono JavaScript valido.
+    pacchetti = {manifest["index.html"]["file"]}
+    for body in pagine:
+        trovato = re.search(r'data-iusentra-react-entry="/static/react/(assets/app-[^"?]+\.js)', body)
+        assert trovato and trovato.group(1) == manifest["index.html"]["file"]
+    for componente in ("src/components/TelematicoSurfacePage.tsx", "src/components/penalePdp/PdpPenalePage.tsx"):
+        pacchetti.add(manifest[componente]["file"])
+    for pacchetto in sorted(pacchetti):
+        result = subprocess.run(["node", "--check", str(radice / pacchetto)], capture_output=True, text=True, timeout=60)
+        assert result.returncode == 0, f"{pacchetto}: {result.stderr[:300]}"
 
 
 def test_portale_wizard_mappa_fallback_sigp_come_manuale_assistita():
-    template = (Path(__file__).resolve().parents[1] / "web" / "templates" / "portale" / "acquisizione_wizard.html").read_text(
-        encoding="utf-8"
-    )
-
-    assert "row.verifica_browser_ufficiale" in template
-    assert "row.portale_url" in template
-    assert "row.controparti" in template
-    assert "parti_dettaglio" in template
-    assert "awSplitPeople(query.assistito)" in template
-    assert "awSplitPeople(query.controparte)" in template
-    assert "awMarkSelectionManual(mapped" in template
+    # Giudice di Pace: il React cerca nel SIGP attraverso il PST (servizio JPW_SIGP) e dai risultati ricava parti
+    # e controparti secondo il ruolo; se il registro non le indica restano quelle scritte dall'avvocato.
+    pagina = (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "TelematicoSurfacePage.tsx").read_text(encoding="utf-8")
+    assert "tabella_ministeriale: 'SIGP_GIUDICE_DI_PACE'," in pagina
+    assert "servizio_pst_preferito: 'JPW_SIGP'," in pagina
+    assert "const partiDettaglio = asList(row.parti_dettaglio).map(asRecord)" in pagina
+    assert ".filter((item) => /convenuto|resistente|controparte/i.test(asText(item.tipo)))" in pagina
+    assert "controparti: controparti.length ? controparti : (contropartiDaRuolo.length ? contropartiDaRuolo : query.controparte.split(/[;,]/)" in pagina
 
 
 def test_route_pat_ricerca_reindirizza_al_wizard_guidato(tmp_path):
@@ -6905,7 +6853,6 @@ def test_api_portale_acquisizione_import_pst_arricchisce_file_locali_con_metadat
     assert documento_ui["source"] == "Portale Servizi"
     assert documento_ui["portalDocumentId"] == "DOC-CITAZIONE-1"
     assert documento_ui["portalIdCat"] == "CAT-CIT-001"
-
 
 
 def test_api_portale_acquisizione_import_pst_salva_lotto_sette_documenti_nel_fascicolo(tmp_path):

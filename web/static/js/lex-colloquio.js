@@ -66,7 +66,7 @@ function answer(raw, data) {
   const more = rows.length > offset + 3
   last = {topic,offset,more}
   const text = rows.slice(offset,offset+3).join('. ') || 'Nessuna voce nel riepilogo disponibile'
-  return topic + ' nel riepilogo: ' + text + (more ? '. Di’ “continua” per le altre voci.' : '.')
+  return topic + ' nel riepilogo: ' + text + (more ? '. Dica “continua” per le altre voci.' : '.')
 }
 
 const send = root.querySelector('[data-invia]')

@@ -91,6 +91,11 @@ export default defineConfig({
           if (normalizedId.includes('/node_modules/lucide-react/')) {
             return 'vendor-icons'
           }
+          if (normalizedId.endsWith('/src/ui/activity.ts') || normalizedId.endsWith('/src/ui/activity.css')) {
+            // Stato delle attività condiviso con il lettore PDF del telefono: senza un pacchetto proprio
+            // finisce nella Lettura del fascicolo e il lettore scarica 229 KB che non usa (25/12/2026).
+            return 'activity'
+          }
           if (normalizedId.endsWith('/src/components/fascicoli/LetturaFascicoloPanel.tsx')) {
             // Dipendenza statica della pagina: Vite la precarica con il fascicolo.
             return 'lettura-fascicolo'

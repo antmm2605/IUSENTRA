@@ -29,6 +29,7 @@ import { Badge, Panel } from './dashboard'
 import { FloatingLex } from './FloatingLex'
 import { PatPagina } from './patFormweb/PatPagina'
 import { PttPagina } from './pttSigit/PttPagina'
+import { ESTENSIONI_FILE_PORTALE, separaFileCartella } from './telematico/fileCartellaPortale'
 import {
   emptyTelematicoSurface,
   getTelematicoSurfacePage,
@@ -3940,8 +3941,9 @@ function readFileAsText(file: File): Promise<string> {
   })
 }
 
-async function collectAcquisitionFiles(files: FileList | null, originalMode: boolean): Promise<AcquisitionFile[]> {
-  const rows = Array.from(files || []).filter((file) => file.name)
+const PST_ANTEPRIMA_ALTERNATIVA = 'Se il portale resta non disponibile, apri il fascicolo in IUSENTRA e carica nella sezione Documenti i file già scaricati.'
+
+async function collectAcquisitionFiles(rows: readonly File[], originalMode: boolean): Promise<AcquisitionFile[]> {
   const collected: AcquisitionFile[] = []
   for (const file of rows) {
     const dataUrl = await readFileAsDataUrl(file)
@@ -5122,7 +5124,6 @@ function AcquisitionWizard({
     })
   }
 
-  const officeLooksLikeSigp = () => /giudice\s+di\s+pace|\bgdp\b/i.test(`${query.ufficio} ${query.ufficioNome} ${resolvedOfficeCode()}`)
   const pstHasPartySearch = () => Boolean(
     asText(query.assistito)
     || asText(query.controparte)
@@ -5799,9 +5800,11 @@ function AcquisitionWizard({
         }))
       }
     } catch (error: unknown) {
-      if (portal === 'pst' && isPstSessionExpiredError(error)) clearPstSession()
+      const sessioneScaduta = portal === 'pst' && isPstSessionExpiredError(error)
+      if (sessioneScaduta) clearPstSession()
       const errorMessage = asText(error instanceof Error ? error.message : error, 'Anteprima non disponibile.')
-      setMessage(errorMessage)
+      // Senza anteprima il PST non dà ufficio, ruolo e parti: si indica la strada che resta aperta.
+      setMessage(portal === 'pst' && !sessioneScaduta ? `${errorMessage} ${PST_ANTEPRIMA_ALTERNATIVA}` : errorMessage)
       if (portal === 'pst') {
         setImportProgress((current) => ({
           ...current,
@@ -5895,9 +5898,11 @@ function AcquisitionWizard({
     setBusy('files')
     setMessage('Preparazione dei file selezionati...')
     try {
-      const collected = await collectAcquisitionFiles(event.currentTarget.files, options.scarica_originale_portale)
+      const { ammessi, esclusi } = separaFileCartella(Array.from(event.currentTarget.files || []).filter((file) => file.name))
+      const collected = await collectAcquisitionFiles(ammessi, options.scarica_originale_portale)
       setFiles(collected)
-      setMessage(collected.length ? `${collected.length} file pronti per l'importazione manuale.` : 'Nessun file selezionato.')
+      const avvisoEsclusi = esclusi ? ` ${esclusi === 1 ? 'Escluso 1 file' : `Esclusi ${esclusi} file`} della cartella che non ${esclusi === 1 ? 'è un atto' : 'sono atti'} del portale.` : ''
+      setMessage(collected.length ? `${collected.length} file pronti per l'importazione manuale.${avvisoEsclusi}` : `Nessun file selezionato.${avvisoEsclusi}`)
     } catch (error: unknown) {
       setFiles([])
       setMessage(asText(error instanceof Error ? error.message : error, 'File non leggibile.'))
@@ -7339,7 +7344,12 @@ function AcquisitionWizard({
                 </header>
                 <label className="iu-tel-acq-file">
                   <span>{isPatAcquisition ? 'Ricevute, PDF, allegati, ZIP o dati autorizzati' : 'File, ZIP o dati autorizzati'}</span>
-                  <input type="file" multiple accept=".zip,.pdf,.p7m,.eml,.msg,.xml,.json,.html,.htm,.txt" onChange={onFiles}/>
+                  <input type="file" multiple accept={ESTENSIONI_FILE_PORTALE} onChange={onFiles}/>
+                </label>
+                <label className="iu-tel-acq-file">
+                  <span>Oppure l’intera cartella già scaricata dal portale</span>
+                  {/* webkitdirectory non è nei tipi di React: lo passa così al browser, che apre la scelta della cartella. */}
+                  <input type="file" multiple {...{ webkitdirectory: '' }} onChange={onFiles}/>
                 </label>
                 <div className="iu-tel-acq-results iu-tel-acq-results--compact">
                   {files.map((file) => <span key={`${file.nome}-${file.contenuto_b64.length}`}>{file.nome}{file.payload_json ? ' - dati autorizzati' : ''}</span>)}

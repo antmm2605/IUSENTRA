@@ -1,6 +1,7 @@
 """Preparazione esplicita con backup nativi, prova delle fonti e lotti finiti."""
 import hashlib
 import json
+import time
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -11,6 +12,51 @@ from web.services.fascicoli_list_runtime import catalog_exists, native_list_repo
 from web.services.fascicoli_list_events_runtime import registry_outbox_writer, resume_owner_events
 from web.services.fascicoli_list_writer import FascicoliListWriter
 from web.services.registro_letture_runtime import registro_corrente, connessione_registro
+
+
+TENTATIVI_SE_OCCUPATO = 8
+
+
+def consegna_aggiornamenti(database, tenant, anchor, *, limit, max_batches, attesa=time.sleep):
+    """Consegna gli aggiornamenti dell'elenco in attesa, a lotti, entro il budget.
+
+    Il rilascio prepara l'elenco con app e scheduler ancora accesi: una loro scrittura può trovare SQLite
+    occupato e la consegna del lotto si ferma con zero consegne e un errore di occupazione
+    (`pct/query_projection_worker.deliver_pending`). Non vuol dire coda vuota: si attende (2, 4, 8 … fino a
+    30 secondi) e si riprova, al più `TENTATIVI_SE_OCCUPATO` volte di fila. Il 25/12/2026, sul PC, il ricalcolo
+    di tutte le righe si fermava così a 69 aggiornamenti su 348 e la preparazione falliva.
+    """
+    occupato = 0
+    for _ in range(max_batches):
+        result = resume_owner_events(database, tenant, anchor, limit=limit)
+        if result['delivered']:
+            occupato = 0
+            continue
+        if not result.get('failed') or occupato >= TENTATIVI_SE_OCCUPATO:
+            return
+        occupato += 1
+        attesa(min(2 ** occupato, 30))
+
+
+def riproiezione_necessaria(database):
+    """Sola lettura: il catalogo già preparato deve ricalcolare tutte le righe (regole o fonti cambiate).
+
+    Il rilascio lo chiede prima di applicare e, se serve, ferma app, scheduler e OCR: lo scheduler della versione
+    in uso consumerebbe gli stessi aggiornamenti con le regole vecchie (25/12/2026: sul PC 3 delle 4 righe da
+    correggere sono rimaste col titolo al posto del cliente). Un catalogo mai preparato si costruisce a lotti
+    con il codice nuovo e non richiede la fermata.
+    """
+    from pct.fascicoli_list_query import missing_source_events
+    from pct.fascicoli_list_rules import RULES_VERSION, rules_version_letta
+    postgres = getattr(database, 'backend_kind', '') == 'postgresql'
+    conn = database.conn
+    if not catalog_exists(conn, 'fascicoli_list_owner', postgres=postgres):
+        return False
+    owner = conn.execute('SELECT tenant_key,version FROM fascicoli_list_owner WHERE singleton=1').fetchone()
+    if owner is None or owner[1] != 1:
+        return False
+    return bool(missing_source_events(conn, postgres=postgres)) or (
+        rules_version_letta(conn, owner[0], postgres=postgres) < RULES_VERSION)
 
 
 def _digest(rows):
@@ -98,10 +144,7 @@ def prepare_catalog(database, *, tenant, anchor, destination, limit=100, max_bat
                 install_source_events(conn, postgres=postgres)
                 reproject_for_rules(conn, tenant)
                 target.commit()
-            for _ in range(max_batches):
-                result = resume_owner_events(database, tenant, anchor, limit=limit)
-                if not result['delivered']:
-                    break
+            consegna_aggiornamenti(database, tenant, anchor, limit=limit, max_batches=max_batches)
             from web.services.fascicoli_list_runtime import registry_ready
             from pct.fascicoli_list_query import FascicoliListQuery
             FascicoliListQuery(database, tenant)._ready()
@@ -120,10 +163,7 @@ def prepare_catalog(database, *, tenant, anchor, destination, limit=100, max_bat
         if state['phase'] == 'ROWS':
             # Una ripresa deve applicare anche cancellazioni o inserimenti
             # avvenuti dopo il cursore, prima del controllo finale delle chiavi.
-            for _ in range(max_batches):
-                delivered = resume_owner_events(database, tenant, anchor, limit=limit)
-                if not delivered['delivered']:
-                    break
+            consegna_aggiornamenti(database, tenant, anchor, limit=limit, max_batches=max_batches)
         from pct.fascicoli_list_rules import RULES_VERSION, install_rules_schema
         install_rules_schema(conn)
         conn.execute('INSERT INTO fascicoli_list_rules(tenant_key,rules_version) VALUES (?,?) '
@@ -138,10 +178,7 @@ def prepare_catalog(database, *, tenant, anchor, destination, limit=100, max_bat
             target.commit()
             processed += state['processed']
         if state['phase'] == 'COMPLETED':
-            for _ in range(max_batches):
-                result = resume_owner_events(database, tenant, anchor, limit=limit)
-                if not result['delivered']:
-                    break
+            consegna_aggiornamenti(database, tenant, anchor, limit=limit, max_batches=max_batches)
             writer.repository._ready()
             from web.services.fascicoli_list_runtime import registry_ready
             registry_ready(tenant, in_corso_ammessi=True)

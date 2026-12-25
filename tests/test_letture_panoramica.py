@@ -100,7 +100,11 @@ def test_un_fascicolo_letto_con_regole_superate_non_e_fermo():
     assert stato_lettura_fascicolo({}, {}) == "mai_letto"
     assert stato_lettura_fascicolo(attuale, {}) == "fermo"
     assert stato_lettura_fascicolo(attuale, {"stato": "completa"}) == "fermo"
-    assert stato_lettura_fascicolo({"stato": "completa", "versione_lettore": "2026.09.16.motore-documenti.v7"}, {}) == "da_aggiornare"
+    # Dal 09/12/2026 la versione del motore è solo provenienza: un fascicolo letto con regole superate non è
+    # fermo quando una rilettura mirata lo riguarda (stesso contratto di tests/test_riletture_graduali.py).
+    superato = {"stato": "completa", "versione_lettore": "2026.09.16.motore-documenti.v7"}
+    assert stato_lettura_fascicolo(superato, {}, rilettura_mirata=True) == "da_aggiornare"
+    assert stato_lettura_fascicolo(superato, {}) == "fermo"
     assert stato_lettura_fascicolo({"stato": "errore"}, {}) == "in_errore"
     assert stato_lettura_fascicolo(attuale, {"stato": "parziale"}) == "da_leggere"
     assert stato_lettura_fascicolo({}, {"stato": "completa"}) == "fermo"

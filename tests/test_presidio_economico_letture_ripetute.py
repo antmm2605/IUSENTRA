@@ -20,6 +20,9 @@ from __future__ import annotations
 
 from types import SimpleNamespace
 
+import pytest
+from flask import Flask, g
+
 from pct.presidio_documentale_state import (
     READ_DOCUMENTS_KEY,
     READ_DOCUMENTS_VERSION_KEY,
@@ -32,6 +35,26 @@ from pct.presidio_documentale_state import (
 from web.services import react_fascicoli_bridge
 
 VERSIONE = react_fascicoli_bridge.ECONOMIC_DOCUMENT_ANALYSIS_VERSION
+
+
+@pytest.fixture(autouse=True)
+def _archivio_delle_letture(tmp_path, monkeypatch):
+    """Gli importi e gli eventi economici letti entrano nell'impronta dall'archivio delle letture.
+
+    Un archivio irraggiungibile non vale come «nessun fatto» (fail-closed): qui il registro è reale e
+    vuoto, come per un fascicolo i cui documenti non hanno ancora importi letti. Ogni chiamata della
+    prova è un giro distinto del presidio, e la memoria dell'impronta vale dentro un solo giro: qui non
+    si conserva da una chiamata all'altra.
+    """
+    memoria = react_fascicoli_bridge._request_cache
+    monkeypatch.setattr(
+        react_fascicoli_bridge, "_request_cache",
+        lambda nome: None if nome == "_react_fascicoli_document_analysis_fingerprint" else memoria(nome),
+    )
+    app = Flask("prova-presidio-economico")
+    with app.app_context():
+        g.data_paths = {"REGISTRO_LETTURE_DB": str(tmp_path / "registro_letture.db")}
+        yield
 
 
 def _documento_indicizzato(*, document_id: str, sha256: str, aggiornato_il: str, size: int = 1024):
@@ -416,32 +439,45 @@ def test_l_inventario_di_una_versione_diversa_non_viene_letto():
 
 
 def test_documenti_visibili_non_ripetono_il_portale_gia_acquisito_per_nome():
-    doc = _documento_indicizzato(
-        document_id="DOC-LOCALE",
-        sha256="b" * 64,
-        aggiornato_il="2026-09-11T09:00:00Z",
-    )
-    doc.nome = "ordinanza_da_notificare.pdf"
-    doc.nome_originale = "ordinanza_da_notificare.pdf.p7m"
-    fascicolo = _fascicolo([doc])
-    fascicolo.depositi_pct = [
-        SimpleNamespace(
-            id="dep-1",
-            id_deposito_esterno="dep-ext",
-            fonte_portale="PST",
-            documenti_ids=[],
-            documenti_portale=[
-                {
-                    "id_documento": "PST-DOC-1",
-                    "nome": "ordinanza_da_notificare.pdf",
-                    "tipo": "Ordinanza",
-                    "data_deposito": "2026-09-11",
-                    "sha256": "",
-                }
-            ],
+    """Regola del 03/12/2026 (web/services/portale_documenti_acquisiti.py, art. 14 D.M. 44/2011).
+
+    Il nome basta nella stessa busta, dove i nomi dei file sono univoci, o nei cataloghi storici senza
+    identificativi. Un atto identificato fuori dalla busta può essere un altro atto con lo stesso nome
+    e resta da acquisire: nasconderlo farebbe perdere un atto all'avvocato.
+    """
+
+    def righe(riga_portale: dict, *, busta_del_documento: str = "") -> list[str]:
+        doc = _documento_indicizzato(
+            document_id="DOC-LOCALE",
+            sha256="b" * 64,
+            aggiornato_il="2026-09-11T09:00:00Z",
         )
-    ]
+        doc.nome = "ordinanza_da_notificare.pdf"
+        doc.nome_originale = "ordinanza_da_notificare.pdf.p7m"
+        doc.id_deposito_pct = busta_del_documento
+        fascicolo = _fascicolo([doc])
+        fascicolo.depositi_pct = [
+            SimpleNamespace(
+                id="dep-1",
+                id_deposito_esterno="dep-ext",
+                fonte_portale="PST",
+                documenti_ids=[],
+                documenti_portale=[
+                    {
+                        "nome": "ordinanza_da_notificare.pdf",
+                        "tipo": "Ordinanza",
+                        "data_deposito": "2026-09-11",
+                        "sha256": "",
+                        **riga_portale,
+                    }
+                ],
+            )
+        ]
+        return [row["id"] for row in react_fascicoli_bridge._documents(fascicolo)]
 
-    rows = react_fascicoli_bridge._documents(fascicolo)
-
-    assert [row["id"] for row in rows] == ["DOC-LOCALE"]
+    # Catalogo storico senza identificativi: lo stesso nome indica l'atto già acquisito.
+    assert righe({}) == ["DOC-LOCALE"]
+    # Atto identificato nella stessa busta del documento: è lo stesso file.
+    assert righe({"id_documento": "PST-DOC-1"}, busta_del_documento="dep-1") == ["DOC-LOCALE"]
+    # Atto identificato, documento fuori da quella busta: resta da acquisire.
+    assert righe({"id_documento": "PST-DOC-1"}) == ["DOC-LOCALE", "portale-dep-1-0"]

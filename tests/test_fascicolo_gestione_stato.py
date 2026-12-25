@@ -7,7 +7,9 @@ PAGINA = Path(__file__).resolve().parents[1] / "frontend" / "src" / "components"
 
 def test_select_di_gestione_mappa_da_archiviare_su_definito():
     sorgente = PAGINA.read_text(encoding="utf-8")
-    assert "defaultValue={statoSelezionabile(f.status)}" in sorgente
+    # Lo stato attuale passa sempre da statoSelezionabile; la proposta di Lex, se c'è, lo precede.
+    assert "const statoAttuale = statoSelezionabile(f.status)" in sorgente
+    assert "defaultValue={propostaStato || statoAttuale}" in sorgente
     assert "valore === 'DA_ARCHIVIARE' ? 'DEFINITO' : valore" in sorgente
     assert "defaultValue={f.status.toUpperCase()}" not in sorgente
 

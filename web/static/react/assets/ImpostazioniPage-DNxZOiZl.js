@@ -1,0 +1,1 @@
+export{t as ImpostazioniPage}from"./ImpostazioniPage-B_ucjklB.js";

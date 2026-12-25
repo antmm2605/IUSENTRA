@@ -344,8 +344,10 @@ def test_storico_di_settanta_fascicoli_si_completa_in_pochi_giri(tmp_path, monke
     monkeypatch.setattr("web.services.proposte_storico_runtime._controllo_economico", lambda _fid: None)
 
     giri = []
+    # Ogni giro ha anche un tetto di tempo (BUDGET_SECONDI, 20 s): qui si prova il lotto, non la velocità del PC
+    # che esegue le prove (sotto carico 50 fascicoli superano i 20 s e il giro si chiude prima).
     while fascicoli_da_esaminare(registro, "studio", limite=100) and len(giri) < 5:
-        giri.append(esamina_proposte_storico(registro, "studio", fascicoli.get))
+        giri.append(esamina_proposte_storico(registro, "studio", fascicoli.get, budget_secondi=600))
     assert [g["fascicoli"] for g in giri] == [50, 20]
     assert sum(g["automatiche"] for g in giri) == 70 and not any(g["errori"] for g in giri)
     assert all(f.stato == StatoFascicolo.DEFINITO for f in fascicoli.values())

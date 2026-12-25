@@ -22,5 +22,8 @@ def test_library_dct_filter_restricts_parser_selection(image_format, array_filte
         with Image.open(BytesIO(extracted.data), formats=('JPEG',)) as image:
             assert image.size == (160, 100)
     else:
+        # pypdf 6 rifiutava già all'elenco delle immagini; pypdf 7 (25/12/2026) decodifica solo all'apertura
+        # (.image) e lì rifiuta ancora i parser diversi da JPEG. Il lettore del software apre comunque da sé
+        # i byte DCT con il solo parser JPEG (tests/test_identity_native_source.py).
         with pytest.raises((UnidentifiedImageError, PdfReadError)):
-            _ = page.images[0]
+            _ = page.images[0].image

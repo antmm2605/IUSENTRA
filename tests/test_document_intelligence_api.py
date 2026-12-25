@@ -10,24 +10,34 @@ from pct.document_intelligence.sources import source_from_uploaded_document
 from pct.document_intelligence.security import DocumentAIPermissionDenied
 from pct.fascicoli import GestioneFascicoli, TipoDocumento, TipoFascicolo
 from tests.test_applicazioni import _cfg_web, _crea_operatore, _login
+from tests.test_react_shell import _prepara_schema_documentale
 from web.app import create_app
 
 
 def _app(tmp_path: Path):
     cfg = _cfg_web(tmp_path)
-    cfg["STORAGE_MODE_DEFAULT"] = "JSON"
     app = create_app(cfg)
     _crea_operatore(app)
+    # La consultazione dei documenti legge il catalogo SQL dello studio, preparato prima in modo governato
+    # (web/services/studio_readonly.py): l'archivio solo JSON non basta più.
+    _prepara_schema_documentale(app)
     return app
 
 
 def _crea_fascicolo(app) -> str:
-    fascicoli = GestioneFascicoli(
-        db_path=app.config["FASCICOLI_DB"],
-        documents_dir=app.config["FASCICOLI_DOCS"],
-        archive_dir=app.config["FASCICOLI_ARCH"],
-    )
-    return fascicoli.nuovo("Fascicolo Documenti AI", TipoFascicolo.CIVILE, nome_cliente="Cliente Test").id
+    # Si crea con l'archivio dello studio configurato nell'app (catalogo SQL), lo stesso che la consultazione legge.
+    from web.helpers import get_fascicoli
+
+    with app.app_context():
+        return get_fascicoli().nuovo("Fascicolo Documenti AI", TipoFascicolo.CIVILE, nome_cliente="Cliente Test").id
+
+
+def _aggiungi_documento(app, fascicolo_id: str, nome: str, tipo, dati: bytes):
+    # Il documento entra dall'archivio dello studio dell'app, come in produzione.
+    from web.helpers import get_fascicoli
+
+    with app.app_context():
+        return get_fascicoli().aggiungi_documento(fascicolo_id, nome, tipo, dati)
 
 
 def _patch_extraction(monkeypatch, text: str = "Il documento contiene una clausola importante."):
@@ -149,12 +159,15 @@ def test_catalogazione_documentale_sql_api_esegue_pipeline_e_revisione(tmp_path:
     #  risultato: qui si controlla che l'atto risulti davvero catalogato e in
     #  attesa di conferma, che e' cio' che vede lo studio.
     assert updated_payload["summary"]["source_documents"] == 1
-    assert updated_payload["summary"]["proposed"] == 1
+    # Direttiva del 10/11/2026 (pct/document_intelligence/certezza_lettura.py): riconosciuto dal contenuto con
+    # affidabilità pari o superiore alla soglia, l'atto è catalogato in automatico, senza conferma chiesta.
+    assert updated_payload["summary"]["catalogued"] == 1
+    assert updated_payload["summary"]["proposed"] == 0
     assert updated_payload["summary"]["waiting_for_index"] == 0
     assert updated_payload["summary"]["errors"] == 0
     assignment = updated_payload["documents"][0]["assignment"]
     assert assignment["profile_id"] == "CIV-PCT"
-    assert assignment["status"] == "proposed"
+    assert assignment["status"] == "catalogued"
     assert assignment["document_id"] == document.id
     assert reviewed.status_code == 200
     assert reviewed.get_json()["assignment"]["status"] == "confirmed"
@@ -171,12 +184,8 @@ def test_catalogazione_documentale_sql_api_esegue_pipeline_e_revisione(tmp_path:
 def test_document_ai_api_indicizza_file_anomalo_gia_acquisito_con_best_effort(tmp_path: Path):
     app = _app(tmp_path)
     fascicolo_id = _crea_fascicolo(app)
-    fascicoli = GestioneFascicoli(
-        db_path=app.config["FASCICOLI_DB"],
-        documents_dir=app.config["FASCICOLI_DOCS"],
-        archive_dir=app.config["FASCICOLI_ARCH"],
-    )
-    fascicoli.aggiungi_documento(
+    _aggiungi_documento(
+        app,
         fascicolo_id,
         "allegato.exe",
         TipoDocumento.ALTRO,
@@ -199,12 +208,7 @@ def test_document_ai_api_indicizza_pdf_p7m_automaticamente_e_una_sola_volta(tmp_
     _patch_extraction(monkeypatch, "Provvedimento leggibile da PDF firmato.")
     app = _app(tmp_path)
     fascicolo_id = _crea_fascicolo(app)
-    fascicoli = GestioneFascicoli(
-        db_path=app.config["FASCICOLI_DB"],
-        documents_dir=app.config["FASCICOLI_DOCS"],
-        archive_dir=app.config["FASCICOLI_ARCH"],
-    )
-    fascicoli.aggiungi_documento(fascicolo_id, "Documento_33584995.pdf.p7m", TipoDocumento.ALTRO, b"%PDF-1.4\nprovvedimento")
+    _aggiungi_documento(app, fascicolo_id, "Documento_33584995.pdf.p7m", TipoDocumento.ALTRO, b"%PDF-1.4\nprovvedimento")
 
     with app.test_client() as client:
         _login(client)

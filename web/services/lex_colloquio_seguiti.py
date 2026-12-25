@@ -31,7 +31,16 @@ _DIRITTO = re.compile(r"\b(?:come si (?:calcola|calcolano|computa|computano|cont
                       r"art|norma|norme|in generale)\b")
 _GENERICHE = set("""perentorio perentoria perentori scadenza scadenze termine termini quando entro scade deposito depositare
 depositata atto ancora sempre questa questo quella quello settimana domani prossima prossimo dobbiamo devo
-cliente clienti pratica pratiche fascicolo fascicoli aperte aperti scadute scaduti mese mesi giorni studio""".split())
+cliente clienti pratica pratiche fascicolo fascicoli aperte aperti scadute scaduti mese mesi giorni studio
+della delle dello degli nella nelle nello negli sulla sulle sullo sugli dalla dalle dallo dagli quale quali quanto
+quanta quante quanti sono hanno abbiamo avete essere stato stata stati state ancora anche oppure ovvero quindi
+invece tutte tutti tutto tutta altra altre altri altro prime primi primo prima ultima ultimo ultime ultimi questi
+queste quelli quelle domani dopodomani stamattina stasera lunedi martedi mercoledi giovedi venerdi sabato domenica
+gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre settimane prossime
+prossimi successiva successivo successive successivi seguente dimmi dammi ricordi ricordami vorrei voglio sapere
+dirmi scadono scaduta scaduto scadenziario esattamente""".split())
+# «Scadenze della prossima settimana» chiedeva un periodo, ma «della» (5 lettere) sceglieva l'«Impugnazione della
+# sentenza» fra sei mesi (prova scritta del 25/12/2026): le parole che non sono un titolo non scelgono una scadenza.
 
 
 def _parole(q: str) -> list[str]:
@@ -160,6 +169,13 @@ def _scadenza_indicata(trovate, oggi, state: dict):
     return ordinate[-1]
 
 
+def _chiave_scadenza(due, item):
+    """Giorno, titolo senza la coda tecnica e pratica: due scadenze con la stessa chiave sono la stessa scadenza."""
+    from web.services.lex_colloquio_studio import _di_quale_pratica
+
+    return due, _norm(str(item.titolo).split(" — ")[0]), _di_quale_pratica(item)
+
+
 def _seguito_scadenza(q: str, state: dict):
     if not _SCADENZA.search(q) or _DIRITTO.search(q) or not db.allowed("scadenziario.leggi"):
         return None
@@ -186,12 +202,14 @@ def _seguito_scadenza(q: str, state: dict):
     else:
         tipo = ", termine perentorio" if item.perentorio else ""
         testo = f"{titolo}: scade il {due:%d/%m/%Y}{tipo}{scaduta}."
-    scelta = (due, getattr(item, "id_fascicolo", ""))
-    altre = {(d, getattr(i, "id_fascicolo", "")) for d, i in trovate if d >= oggi} - {scelta}
+    # La stessa scadenza registrata da più ricevute PEC dello stesso evento (una per destinatario) è una sola; «con lo
+    # stesso titolo» conta solo i titoli uguali, nella stessa pratica o in altre (25/12/2026).
+    scelta = _chiave_scadenza(due, item)
+    altre = {k for k in (_chiave_scadenza(d, i) for d, i in trovate if d >= oggi) if k[1] == scelta[1]} - {scelta}
     if altre:
-        # La pratica si nomina solo se è nota per tutte: senza fascicolo collegato non si sa se è la stessa.
-        nota = bool(scelta[1]) and all(f for _, f in altre)
-        stessa = all(f == scelta[1] for _, f in altre)
+        # La pratica si nomina solo se è nota per tutte: senza pratica nota non si sa se è la stessa.
+        nota = bool(scelta[2]) and all(k[2] for k in altre)
+        stessa = all(k[2] == scelta[2] for k in altre)
         dove = ("" if not nota else ", per la stessa pratica" if stessa
                 else ", in un’altra pratica" if len(altre) == 1 else ", in altre pratiche")
         testo += (f" Con lo stesso titolo ce n’è un’altra{dove}." if len(altre) == 1

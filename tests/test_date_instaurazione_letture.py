@@ -197,9 +197,13 @@ def _registro_con(tmp_path, fatti_per_oggetto):
     from pct.registro_letture import Oggetto, RegistroLetture
 
     registro = RegistroLetture(tmp_path / "letture.sqlite")
+    sorgenti = {oggetto_id: Oggetto(tipo="documento", oggetto_id=oggetto_id, sha256=oggetto_id[0] * 64)
+                for oggetto_id in fatti_per_oggetto}
+    # I fatti si pubblicano solo per una fonte censita nell'inventario con la stessa impronta (verifica_fonte).
+    registro.registra_inventario("studio", "F1", sorgenti.values())
     oggetti = []
     for oggetto_id, fatti in fatti_per_oggetto.items():
-        oggetto = Oggetto(tipo="documento", oggetto_id=oggetto_id, sha256=oggetto_id[0] * 64)
+        oggetto = sorgenti[oggetto_id]
         registro.registra_fatti("studio", "F1", oggetto, "documenti", fatti, versione="v1")
         oggetti.append(("documento", oggetto_id, oggetto.impronta))
     return registro, oggetti
@@ -282,8 +286,10 @@ def test_new_rule_keeps_previous_readings_compatible():
     from pct.registro_letture.lettori import _versioni_compatibili_motore_pec
     from pct.archivio_letture.motore_pec import VERSIONE_MOTORE_PEC_PRE_ATTO_INTRODUTTIVO
 
-    assert VERSIONE_MOTORE_DOCUMENTI.endswith("+" + REGOLA_ATTO_INTRODUTTIVO)
-    assert VERSIONE_MOTORE_DOCUMENTI.removesuffix("+" + REGOLA_ATTO_INTRODUTTIVO) in VERSIONI_MOTORE_DOCUMENTI_COMPATIBILI
+    # Dopo la regola dell'atto introduttivo se ne sono aggiunte altre (ricevuta XML, merito): la regola resta nella
+    # versione e la versione che la precedeva resta compatibile, così le letture di allora non si rifanno da capo.
+    assert "+" + REGOLA_ATTO_INTRODUTTIVO in VERSIONE_MOTORE_DOCUMENTI
+    assert VERSIONE_MOTORE_DOCUMENTI.split("+" + REGOLA_ATTO_INTRODUTTIVO)[0] in VERSIONI_MOTORE_DOCUMENTI_COMPATIBILI
     assert VERSIONE_MOTORE_PEC_PRE_ATTO_INTRODUTTIVO in _versioni_compatibili_motore_pec()
 
 

@@ -109,12 +109,16 @@ def test_workspace_pdp_penale_renderizza_link_nel_dettaglio(tmp_path: Path):
         )
         assert login.status_code == 200
 
-        detail = client.get(f"/fascicoli/{fasc_id}?_legacy=1", follow_redirects=True)
-        html = detail.get_data(as_text=True)
+        # La pagina Jinja del dettaglio non esiste più (regola «solo React»): il flusso PDP è la sezione
+        # «Deposito penale (PDP)» del fascicolo React, raggiunta dai servizi telematici e alimentata da questa API.
+        detail = client.get(f"/api/v1/ui/fascicoli/{fasc_id}")
+        quadro = client.get(f"/api/v1/ui/penale/fascicoli/{fasc_id}")
 
-    assert detail.status_code == 200
-    assert "Workflow PDP" in html
-    assert "Workflow PDP Penale" in html
+    assert detail.status_code == 200 and quadro.status_code == 200
+    servizi = {item["label"]: item["href"] for item in detail.get_json()["telematic"]}
+    assert servizi["Deposito telematico"].endswith(f"/fascicoli/{fasc_id}#penale-pdp")
+    pagina = (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "FascicoliPage.tsx").read_text(encoding="utf-8")
+    assert '<DetailSection id="penale-pdp" title="Deposito penale (PDP)"' in pagina
 
 
 def test_dettaglio_penale_importato_nasconde_navigazioni_portale_non_coerenti(tmp_path: Path):
@@ -136,14 +140,14 @@ def test_dettaglio_penale_importato_nasconde_navigazioni_portale_non_coerenti(tm
         )
         assert login.status_code == 200
 
-        detail = client.get(f"/fascicoli/{fasc_id}?_legacy=1", follow_redirects=True)
-        html = detail.get_data(as_text=True)
+        detail = client.get(f"/api/v1/ui/fascicoli/{fasc_id}")
 
+    # Fascicolo penale importato dal PDP: solo i servizi del penale, nessuna navigazione PST/polisWeb del civile.
     assert detail.status_code == 200
-    assert "Workflow PDP" in html
-    assert "Consulta su PDP" not in html
-    assert 'data-bs-target="#modalNavigaPst"' not in html
-    assert "Acquisisci fascicolo" not in html
+    servizi = detail.get_json()["telematic"]
+    assert any(item["href"].endswith("#penale-pdp") for item in servizi)
+    testo = " ".join(f"{item['label']} {item['href']}" for item in servizi).lower()
+    assert "pst" not in testo and "polisweb" not in testo and "acquisisci fascicolo" not in testo
 
 
 def test_workflow_pdp_apre_acquisizione_guidata_nel_contesto_del_fascicolo(tmp_path: Path):
@@ -159,13 +163,14 @@ def test_workflow_pdp_apre_acquisizione_guidata_nel_contesto_del_fascicolo(tmp_p
         )
         assert login.status_code == 200
 
-        page = client.get(f"/fascicoli/{fasc_id}/penale/pdp?_legacy=1", follow_redirects=True)
-        html = page.get_data(as_text=True)
+        page = client.get(f"/fascicoli/{fasc_id}/penale/pdp")
 
-    assert page.status_code == 200
-    assert f"/portali/pdp/acquisizione?id_fasc={fasc_id}" in html
-    assert "Apri PDP ufficiale" not in html
-    assert "Acquisizione guidata" in html
+    # Il flusso PDP del fascicolo porta alla sezione React del fascicolo stesso, dove l'acquisizione guidata
+    # («Importa dal PDP») lavora nel contesto di quel fascicolo.
+    assert page.status_code in (301, 302)
+    assert page.headers["Location"].endswith(f"/fascicoli/{fasc_id}#penale-pdp")
+    sezione = (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "penalePdp" / "PenalePdpSezione.tsx").read_text(encoding="utf-8")
+    assert "<ImportaPdp fascicoloId={fascicoloId}" in sezione
 
 
 def test_acquisizione_guidata_pdp_con_fascicolo_collegato_mostra_workflow(tmp_path: Path):
@@ -213,9 +218,9 @@ def test_workspace_pdp_penale_registra_case_documenti_accesso_pec_e_task(tmp_pat
         )
         assert login.status_code == 200
 
-        page = client.get(f"/fascicoli/{fasc_id}/penale/pdp?_legacy=1", follow_redirects=True)
-        assert page.status_code == 200
-        assert "Workflow PDP Penale" in page.get_data(as_text=True)
+        page = client.get(f"/fascicoli/{fasc_id}/penale/pdp")
+        assert page.status_code in (301, 302)
+        assert page.headers["Location"].endswith(f"/fascicoli/{fasc_id}#penale-pdp")
 
         response = client.post(
             f"/fascicoli/{fasc_id}/penale/pdp/case",

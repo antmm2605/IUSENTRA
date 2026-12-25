@@ -186,10 +186,15 @@ def _scambio_breve(q, state):
     if chiede_parola or _PAUSA_PROPOSTA.fullmatch(q):
         if state.get("in_pausa"):
             return "Prenda pure il tempo che le serve.", "", {k: v for k, v in state.items() if k != "in_pausa"}
-        if chiede_parola:
+        if chiede_parola or re.search(r"\b(?:ti spiego|te lo spiego|lasciami spiegare)\b", q):
             risposta = "Prego, la ascolto."
         elif state.get("hearing_documents"):
             risposta = "Certo, faccia con calma. Quando vuole, riprendiamo dai documenti."
+        elif re.search(r"\b(?:aspetta|attendi|attimo|momento|secondo|torno subito)\b", q):
+            # «Un attimo» chiede di aspettare, non di ascoltare (telefonata del 25/12/2026).
+            risposta = "Certo, faccia con calma."
+        elif re.search(r"\b(?:non ora|non adesso|ne parliamo dopo)\b", q):
+            risposta = "Va bene, ne parliamo quando vuole."
         else:
             risposta = "Certo, la ascolto."
         return risposta, "", dict(state, in_pausa=True)

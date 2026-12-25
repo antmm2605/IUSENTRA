@@ -1,0 +1,1 @@
+import{t as e}from"./ImpostazioniPage-B_ucjklB.js";import{Yt as t}from"./lettura-fascicolo-DZJ3wK-7.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as BackupPage};

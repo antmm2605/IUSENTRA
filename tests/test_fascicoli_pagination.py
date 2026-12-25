@@ -11,7 +11,7 @@ from pct.fatturazione import Parcella, VoceParcella
 from pct.pec_pipeline import PecAuditRepository
 from pct.scadenziario import TipoTermine
 from tests.test_applicazioni import _crea_operatore, _login
-from tests.test_react_shell import _app
+from tests.test_react_shell import _app, _prepara_schema_documentale
 from web.blueprints import api_v1_react
 from web.helpers import get_agenda, get_fascicoli, get_fatturazione, get_scadenziario
 from web.services import react_fascicoli_bridge
@@ -327,13 +327,15 @@ def test_presidio_economico_consolida_cu_poi_lista_legge_solo_db(tmp_path, monke
         )
         saved = get_fascicoli().get(fascicolo.id)
         marker = saved.pagamenti["_presidio_documentale"]
+        # L'impronta comprende i fatti dell'archivio delle letture: si calcola nel contesto dello studio.
+        impronta_attesa = react_fascicoli_bridge._document_analysis_fingerprint(saved)
 
     assert result["contributiUpdatedCount"] == 1
     assert result["documentAnalysisUpdatedCount"] == 1
     assert saved.pagamenti["contributo_unificato"]["status"] == "pagato"
     assert saved.pagamenti["contributo_unificato"]["importo"] == 49.0
     assert marker["status"] == "aggiornato"
-    assert marker["fingerprint"] == react_fascicoli_bridge._document_analysis_fingerprint(saved)
+    assert marker["fingerprint"] == impronta_attesa
     assert marker["analysisVersion"] == react_fascicoli_bridge.ECONOMIC_DOCUMENT_ANALYSIS_VERSION
 
     with app.app_context():
@@ -622,6 +624,8 @@ def test_presidio_economico_con_batch_piccolo_prioritizza_documenti_nuovi(tmp_pa
 
 def test_documenti_nuovi_alimentano_in_autonomia_contributo_e_liquidazione(tmp_path, monkeypatch):
     app = _app(tmp_path)
+    # Le letture consultano gli archivi SQL già preparati (DocumentAI e prove PEC), come in produzione.
+    _prepara_schema_documentale(app)
     with app.app_context():
         fascicoli = get_fascicoli()
         fascicolo = fascicoli.nuovo(
@@ -1278,9 +1282,14 @@ def test_fascicoli_frontend_contratto_query_params_e_lazy_tab():
     assert "loadLazySection('regia')" in page_source
     assert "loadLazySection('relata')" in page_source
     assert "loadLazySection('audit')" in page_source
-    assert "for (const section of initialIncludes) loadLazySection(section, () => active)" in page_source
-    assert "...(section === 'documenti' ? { lex: 'loaded' as LazySectionStatus } : {})" in page_source
-    assert "lexIndexing: section === 'lex' || section === 'documenti'" in page_source
+    assert "for (const section of initialIncludes) loadLazySection(section)" in page_source
+    # Una risposta arrivata dopo il cambio di fascicolo (o dopo un nuovo giro di caricamento) si scarta.
+    assert "const valida = () => lazyPendingSections.current === pending && refreshWorkspaceId.current === id" in page_source
+    assert "if (!valida()) return" in page_source
+    # Dal 14/11/2026 la sezione Lex si carica da sé: i documenti non la segnano più come caricata
+    # (stesso contratto di tests/test_react_shell.py).
+    assert "...(section === 'documenti' ? { lex: 'loaded' as LazySectionStatus } : {})" not in page_source
+    assert "lexIndexing: section === 'lex' ? payload.lexIndexing : current.lexIndexing" in page_source
     assert "getFascicoloDetail(id, { confirmRevision: true }).then" in page_source
     assert "getFascicoloDetail(id, { include: 'all' })" in page_source
     assert "fascicoliListCacheKey" in page_source
@@ -1413,7 +1422,10 @@ def test_fascicolo_dettaglio_principale_include_quadro_operativo_e_tab_lazy(tmp_
 
     assert main["documents"] == []
     assert main["activities"] == []
-    assert main["deadlines"] == []
+    # Dal 14/11/2026 l'apertura iniziale carica anche l'agenda del fascicolo per il Quadro operativo
+    # (stesso contratto di tests/test_react_shell.py: agendaLoaded vero alla prima apertura).
+    assert main["agendaLoaded"] is True
+    assert [voce["title"] for voce in main["deadlines"]] == ["Termine lazy"]
     assert main["deposits"] == []
     assert main["regia"]["page_state"] == "lazy_non_caricata"
     assert main["auditTrail"]["status"] == "lazy_non_caricato"

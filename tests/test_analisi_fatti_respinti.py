@@ -27,6 +27,8 @@ def test_conta_esiti_e_prove_senza_valori_ne_contesti(tmp_path):
         Fatto(categoria="data", campo="termine", valore="2026-11-12", valore_letto="12/11/2026", contesto="entro il",
               verifica="plausibile", prove=[{"codice": "orizzonte", "esito": "attenzione", "dettaglio": "lontana"}]),
     ]
+    # I fatti si pubblicano solo per una fonte censita nell'inventario (verifica_fonte del registro).
+    registro.registra_inventario("studio-x", "F-RISERVATO", [oggetto])
     registro.registra_fatti("studio-x", "F-RISERVATO", oggetto, "documenti", fatti, versione="v1")
     modulo = _script()
     with mock.patch("web.services.archivio_letture_runtime.registro_corrente", return_value=registro), \

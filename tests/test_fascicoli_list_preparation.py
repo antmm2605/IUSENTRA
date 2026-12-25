@@ -99,3 +99,42 @@ def test_preparazione_backup_persistenza_e_pagina_primaria(tmp_path, monkeypatch
             headers={'X-API-Key': 'react-test-key'})
         assert refreshed.status_code == 200, refreshed.get_json()
         assert refreshed.get_json()['pagination']['total'] == 1
+
+
+def test_consegna_riprova_quando_il_database_e_occupato(monkeypatch):
+    """Il rilascio prepara l'elenco con app e scheduler accesi: SQLite può essere occupato (25/12/2026).
+
+    Un lotto con zero consegne e un errore di occupazione non vuol dire coda vuota: si attende e si riprova,
+    con un numero finito di tentativi. Sul PC il ricalcolo si fermava a 69 aggiornamenti su 348.
+    """
+    from web.services import fascicoli_list_preparation as preparazione
+
+    esiti = iter([dict(delivered=5, failed=0), dict(delivered=0, failed=1), dict(delivered=0, failed=1),
+                  dict(delivered=3, failed=0), dict(delivered=0, failed=0)])
+    chiamate, attese = [], []
+
+    def consegna(*_args, **_kwargs):
+        chiamate.append(1)
+        return {**next(esiti), 'not_migrated': 0}
+
+    monkeypatch.setattr(preparazione, 'resume_owner_events', consegna)
+    preparazione.consegna_aggiornamenti(None, 't', 'a', limit=100, max_batches=100, attesa=attese.append)
+
+    assert len(chiamate) == 5
+    assert attese == [2, 4]
+
+
+def test_consegna_occupata_a_lungo_si_ferma_entro_i_tentativi(monkeypatch):
+    from web.services import fascicoli_list_preparation as preparazione
+
+    chiamate, attese = [], []
+
+    def occupato(*_args, **_kwargs):
+        chiamate.append(1)
+        return dict(delivered=0, failed=1, not_migrated=0)
+
+    monkeypatch.setattr(preparazione, 'resume_owner_events', occupato)
+    preparazione.consegna_aggiornamenti(None, 't', 'a', limit=100, max_batches=100, attesa=attese.append)
+
+    assert len(chiamate) == preparazione.TENTATIVI_SE_OCCUPATO + 1
+    assert max(attese) <= 30

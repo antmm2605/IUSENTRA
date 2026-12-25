@@ -55,7 +55,8 @@ def test_deposito_aperto_solo_con_un_deposito_da_preparare():
     pagina = _pagina()
     assert "loadLazySection('regia')" in pagina
     assert "faseDeposito === 'preparazione'" in pagina
-    assert "avviso: data.regia.page_state === 'profilo_da_confermare' ? 'Nessun deposito da preparare · profilo della procedura da confermare' : 'Nessun deposito da preparare'" in pagina
+    # Sezione chiusa: prima le accettazioni della cancelleria già arrivate (14/11/2026), poi lo stato del deposito.
+    assert "avviso: ricevuteCancelleria.items.length ? 'Accettazioni della cancelleria disponibili' : data.regia.page_state === 'profilo_da_confermare' ? 'Nessun deposito da preparare · profilo della procedura da confermare' : 'Nessun deposito da preparare'" in pagina
     assert 'apriQuando={depositoSezione.apri} evidenza={depositoSezione.evidenza} avviso={depositoSezione.avviso}' in pagina
 
 

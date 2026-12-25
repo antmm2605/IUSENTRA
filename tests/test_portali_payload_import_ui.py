@@ -287,19 +287,25 @@ def test_wizard_portali_espone_upload_payload_json_e_portali_ufficiali(tmp_path:
             data={"username": "admin-portali", "password": "Admin1234!"},
             follow_redirects=True,
         )
+        # Pagine Jinja eliminate (regola «solo React»): la pagina è la shell React e il portale ufficiale arriva
+        # dall'API della superficie telematica. Indirizzo del PDP dal manuale utente ufficiale (pct/penale_pdp/regole_atti.py).
         for portale, expected in (
-            ("pdp", "https://servizipst.giustizia.it/PST/authentication/it/pst_ar.wp"),
+            ("pdp", "https://servizipst.giustizia.it/PST/PAVVP/"),
             ("pat", "https://pe.prod.cloud.giustizia-amministrativa.it"),
             ("ptt", "https://sigit.giustiziatributaria.gov.it/Sigit/index.do"),
         ):
-            page = client.get(f"/portali/{portale}/acquisizione?_legacy=1", follow_redirects=True)
-            html = page.get_data(as_text=True)
+            page = client.get(f"/portali/{portale}/acquisizione", follow_redirects=True)
+            superficie = client.get(f"/api/v1/ui/telematico/surface/{portale}")
 
             assert page.status_code == 200
-            assert expected in html
-            assert ".json" in html
-            assert "payload JSON autorizzato" in html
-            assert "/acquisizione/importa-payload" in html
+            assert "react-shell-document" in page.get_data(as_text=True)
+            assert superficie.status_code == 200
+            assert expected in json.dumps(superficie.get_json(), ensure_ascii=False)
+
+    # Il payload JSON autorizzato si carica come file .json e va all'API del portale.
+    sorgente = (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "TelematicoSurfacePage.tsx").read_text(encoding="utf-8")
+    assert "if (/\\.json$/i.test(file.name)) {" in sorgente
+    assert "payload = await portalJson(portal, 'importa-payload', {" in sorgente
 
 
 def test_pst_e_direct_internal():
@@ -629,18 +635,22 @@ def test_wizard_ptt_mostra_portale_ufficiale_assistito(tmp_path: Path):
 
     with app.test_client() as client:
         client.post("/login", data={"username": "admin-portali", "password": "Admin1234!"})
-        page = client.get("/portali/ptt/acquisizione?_legacy=1", follow_redirects=True)
+        page = client.get("/portali/ptt/acquisizione", follow_redirects=True)
 
-    html = page.get_data(as_text=True)
-    assert page.status_code == 200
-    assert "Portale ufficiale assistito" in html
-    assert "Fascicolo tributario interno con PTT / SIGIT assistito" in html
-    assert "Avvia sessione assistita" in html
-    assert "Apri portale ufficiale assistito" in html
-    assert "Raccogli file scaricati" in html
-    assert "Importa nel fascicolo interno" in html
-    assert "Chiudi sessione assistita" in html
-    assert "Apri link esterno" not in html
+    # Pagina Jinja eliminata (regola «solo React»): il PTT/SIGIT resta un portale ufficiale assistito, con la
+    # sessione IUSENTRA che apre il portale, raccoglie i file scaricati, li importa e si chiude.
+    from web.blueprints.react_shell import _ROUTE_COMPONENTS
+
+    assert page.status_code == 200 and "react-shell-document" in page.get_data(as_text=True)
+    assert dict(_ROUTE_COMPONENTS)["/portali/ptt/acquisizione"] == "src/components/TelematicoSurfacePage.tsx"
+    assert get_portal_integration_policy("ptt").mode == MODE_OFFICIAL_PORTAL_ASSISTED
+    regole = {rule.rule for rule in app.url_map.iter_rules()}
+    for passo in ("start", "<session_id>/open", "<session_id>/collect", "<session_id>/close"):
+        assert f"/api/portali/<portale>/assistant/{passo}" in regole
+    sorgente = (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "TelematicoSurfacePage.tsx").read_text(encoding="utf-8")
+    assert "fetch(`/api/portali/${encodeURIComponent(portal)}/assistant${path}`" in sorgente
+    assert "'Sessione assistita portale'" in sorgente and "'Nessun file ufficiale ancora raccolto'" in sorgente
+    assert "Apri link esterno" not in sorgente
 
 
 def test_wizard_pst_non_mostra_portale_ufficiale_assistito_come_flusso_principale(tmp_path: Path):

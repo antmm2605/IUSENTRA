@@ -151,7 +151,9 @@ def test_la_voce_naturale_sostituisce_solo_il_parlato(chiamata, modello):
     risposte.append("Ottime notizie: la prossima settimana è libero, nessuna udienza né scadenza. Le serve altro?")
     esito = studio.dialogue("che impegni ho la prossima settimana", "")
     assert esito["text"].startswith("La prossima settimana è libero")
-    assert "Le serve altro?" in esito["voice"]
+    assert esito["voice"].startswith("Ottime notizie: la prossima settimana è libero")
+    # Dal 25/12/2026 una domanda che non è nei dati si toglie: al «sì» il colloquio non avrebbe seguito.
+    assert "?" not in esito["voice"]
 
 
 def test_riformulazione_che_non_porta_a_nulla_non_gira_in_tondo(chiamata, modello):
@@ -646,3 +648,25 @@ def test_scheda_grafica_vista_ricordata_dopo_un_riavvio(monkeypatch):
     motori._con_scheda(stesso_host, [{"name": "iusentra-lex:9b", "size_vram": 0}], nel_dubbio=True)
     monkeypatch.setattr(motori, "_scheda_vista", {})
     assert motori._con_scheda(stesso_host, [], nel_dubbio=True) is False
+
+
+@pytest.mark.parametrize(("dati", "detta", "attesa"), [
+    ("No, lunedì 28 ha 1 scadenza. Scade appello (termine breve) per Rossi Mario, RG 166/2026, termine perentorio.",
+     "Lunedì 28 scade appello (termine breve) per Rossi Mario, RG 166/2026, ed è un termine perentorio.",
+     "No, lunedì 28 scade appello (termine breve) per Rossi Mario, RG 166/2026, ed è un termine perentorio."),
+    ("Sì, domani è libero: nessuna udienza, nessun appuntamento e nessuna scadenza.",
+     "Domani non ha udienze, appuntamenti o scadenze.",
+     "Sì, domani non ha udienze, appuntamenti o scadenze."),
+    ("No, lunedì 28 ha 1 scadenza. Scade appello per Rossi Mario, RG 166/2026.",
+     "Rossi Mario ha l'appello in scadenza lunedì 28, RG 166/2026.",
+     "No. Rossi Mario ha l'appello in scadenza lunedì 28, RG 166/2026."),
+    ("No, lunedì 28 ha 1 scadenza. Scade appello per Rossi Mario, RG 166/2026.",
+     "No, lunedì 28 scade l'appello per Rossi Mario, RG 166/2026.",
+     "No, lunedì 28 scade l'appello per Rossi Mario, RG 166/2026."),
+])
+def test_la_voce_tiene_il_si_o_il_no_della_risposta(modello, dati, detta, attesa):
+    """«E lunedì ho tempo?»: il testo diceva «No, lunedì 28…», la voce riformulata perdeva il «No» (prova a voce h3
+    del 25/12/2026). Una persona risponde prima sì o no; un nome proprio in apertura resta maiuscolo."""
+    risposte, _ = modello
+    risposte.append(detta)
+    assert naturale.parla("e lunedì ho tempo?", dati, []) == attesa

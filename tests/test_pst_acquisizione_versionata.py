@@ -107,3 +107,39 @@ def test_runtime_checks_physical_file_and_repeat_is_idempotent(storage, historic
     assert len(case.documenti) == 1
     assert len(old.versioni) == 1
     assert manager.percorso_documento(case.id, old.id).read_bytes() == b"ENC" + payload
+
+
+def test_atto_riscaricato_aggiorna_il_registro_prima_di_accodare_l_ocr(storage, monkeypatch):
+    """L'OCR accoda solo la fonte corrente (09/12/2026, web/services/ocr_runtime.py).
+
+    Il registro delle letture deve conoscere la nuova impronta dell'atto riscaricato prima
+    dell'accodamento: con l'impronta vecchia l'accodamento rifiuta il documento e l'acquisizione
+    si interrompe dopo aver già sostituito il file.
+    """
+    from web.services import registro_letture_runtime
+
+    manager, case = storage
+    add(manager, case, b"%PDF-1.4\nprima versione\n%%EOF")
+    passi = []
+    monkeypatch.setattr(
+        registro_letture_runtime, "documento_aggiornato",
+        lambda _fid, doc=None, **_k: passi.append(("registro", doc.hash_sha256)),
+    )
+    app = Flask(__name__)
+    app.config["SEARCH_INDEX"] = "unused"
+    noop = lambda *args, **kwargs: None
+    runtime = build_fascicoli_runtime(
+        app, get_deposito_guidato=noop, get_config_studio=noop,
+        get_clienti=noop, get_soggetti=noop, get_utenti=noop,
+        audit=noop, sync_pubblica=noop,
+        accoda_ocr=lambda **kwargs: passi.append(("ocr", kwargs["hash_sha256"])),
+        encrypt_doc=lambda value: b"ENC" + value,
+        decrypt_doc=lambda value: value[3:] if value.startswith(b"ENC") else value,
+    )
+    item = {"nome": "Documento.pdf", "contenuto": b"%PDF-1.4\nnuova versione ufficiale\n%%EOF", "id_documento": "33584995"}
+    with app.test_request_context():
+        g.utente_corrente = SimpleNamespace(username="test")
+        esito = runtime["importa_documenti_portale_items"](gf=manager, fasc=case, items=[item])
+    assert esito["documenti_aggiornati"] == 1
+    assert [passo for passo, _impronta in passi] == ["registro", "ocr"]
+    assert passi[0][1] == passi[1][1]

@@ -11,6 +11,7 @@ from pathlib import Path
 import sqlite3
 import sys
 from tempfile import TemporaryDirectory
+import time
 
 from pct.gazzetta.acquisizione import esegui_giro
 from pct.gazzetta.archivio import ArchivioGazzetta
@@ -71,11 +72,56 @@ def acquisisci(checkpoint: dict, destinazione: Path) -> bool:
     return True
 
 
+# Attese fra i tentativi quando l'archivio del server risulta per poco in sola lettura (secondi).
+ATTESE_SOLA_LETTURA = (15, 30, 45)
+
+
+def _file_dell_archivio(percorso: Path) -> str:
+    """Proprietario e permessi del database e dei suoi file WAL: dicono chi lo ha reso non scrivibile."""
+    parti = []
+    for suffisso in ("", "-wal", "-shm"):
+        file = Path(f"{percorso}{suffisso}")
+        try:
+            info = file.stat()
+        except FileNotFoundError:
+            parti.append(f"{file.name} assente")
+            continue
+        parti.append(f"{file.name} {info.st_uid}:{info.st_gid} {info.st_mode & 0o777:o}")
+    return f"File: {', '.join(parti)}; processo {os.getuid()}:{os.getgid()}."
+
+
+def _con_ripresa(percorso: Path, scrivi) -> None:
+    """Esegue ``scrivi`` e lo ripete se SQLite risponde «readonly database» (esecuzioni del 18-23/12/2026).
+
+    Le scritture dell'importazione sono idempotenti (fascicoli solo se nuovi, esiti con il più recente), quindi
+    ripeterle non duplica nulla. Gli altri errori del database non si ripetono.
+    """
+    for attesa in (*ATTESE_SOLA_LETTURA, None):
+        try:
+            scrivi()
+            return
+        except sqlite3.OperationalError as errore:
+            if "readonly" not in str(errore).lower():
+                raise
+            codice = getattr(errore, "sqlite_errorname", "SQLITE_READONLY")
+            if attesa is None:
+                raise RuntimeError(
+                    f"L'archivio della Gazzetta sul server è rimasto in sola lettura ({codice}): importazione non "
+                    f"riuscita, si ripete al prossimo giro. {_file_dell_archivio(percorso)}") from errore
+            print(f"Archivio della Gazzetta in sola lettura ({codice}): nuovo tentativo fra {attesa} s. "
+                  f"{_file_dell_archivio(percorso)}", file=sys.stderr)
+            time.sleep(attesa)
+
+
 def importa(percorso: Path, dati: dict) -> None:
     quando = dati["acquisito_il"]
     istante = datetime.fromisoformat(quando.replace("Z", "+00:00"))
     if abs(datetime.now(timezone.utc) - istante) > timedelta(minutes=30):
         raise ValueError("Acquisizione di riserva fuori dalla finestra di importazione.")
+    _con_ripresa(percorso, lambda: _scrivi(percorso, dati, quando))
+
+
+def _scrivi(percorso: Path, dati: dict, quando: str) -> None:
     archivio = ArchivioGazzetta(percorso)
     serie = {voce.codice: voce for voce in SERIE}
     atti: dict[tuple[str, str, str], list[dict]] = {}

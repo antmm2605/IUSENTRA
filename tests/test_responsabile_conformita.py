@@ -1,3 +1,4 @@
+import json
 from types import SimpleNamespace
 
 from pct.auth import GestioneUtenti, RuoloUtente
@@ -285,12 +286,19 @@ def test_dettaglio_fascicolo_separa_istanze_e_scadenze(tmp_path):
             data={"username": "avvocato", "password": "Avv12345!"},
             follow_redirects=True,
         )
-        response = client.get(f"/fascicoli/{fasc.id}?_legacy=1")
+        # Le pagine Jinja dello studio sono state eliminate (10/11/2026): il dettaglio React legge
+        # documenti e scadenze dalle rispettive sezioni.
+        documenti = client.get(f"/api/v1/ui/fascicoli/{fasc.id}/documenti", headers={"Accept": "application/json"})
+        scadenze = client.get(f"/api/v1/ui/fascicoli/{fasc.id}/scadenze", headers={"Accept": "application/json"})
 
-    assert response.status_code == 200
-    html = response.get_data(as_text=True)
-    assert "Deposita memoria 171-ter" in html
-    assert "istanza_fissazione_udienza.pdf" in html
+    assert documenti.status_code == 200 and scadenze.status_code == 200
+    testo_documenti = json.dumps(documenti.get_json(), ensure_ascii=False)
+    testo_scadenze = json.dumps(scadenze.get_json(), ensure_ascii=False)
+    # L'istanza resta un documento, il termine istruttorio resta una scadenza: nessuno dei due migra nell'altra sezione.
+    assert "istanza_fissazione_udienza.pdf" in testo_documenti
+    assert "Deposita memoria 171-ter" in testo_scadenze
+    assert "Deposita memoria 171-ter" not in testo_documenti
+    assert "istanza_fissazione_udienza.pdf" not in testo_scadenze
 
 
 def test_responsabile_conformita_non_blocca_data_notifica_se_strutturata(tmp_path):

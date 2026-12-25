@@ -192,8 +192,16 @@ def test_testo_del_p7m_dalla_lettura_decifrata_se_l_indice_ha_letto_il_file_cifr
     monkeypatch.setattr(di_runtime, "build_document_ai_service", lambda: SimpleNamespace(repository=repository))
     monkeypatch.setattr(di_runtime, "document_ai_tenant_id", lambda: "t")
     monkeypatch.setattr(registro_runtime, "impronte_contenuto", lambda fid: None)
-    documento = SimpleNamespace(id="D1", nome="Ricorso.pdf.p7m", nome_originale="", hash_sha256="sha-cifrato", hash_contenuto_sha256="")
+    monkeypatch.setattr(runtime, "_testo_ocr", lambda doc: "")
+    # Dal 09/12/2026 il testo si abbina solo per impronta del contenuto, mai per nome: la lettura decifrata
+    # si riconosce dall'impronta del contenuto in chiaro, e il record letto dal file cifrato («PCTENC…») è scartato.
+    documento = SimpleNamespace(id="D1", nome="Ricorso.pdf.p7m", nome_originale="", hash_sha256="sha-cifrato",
+                                hash_contenuto_sha256="sha-chiaro")
     assert runtime.testi_indice_archivio(SimpleNamespace(id="F1", documenti=[documento])) == {"D1": "RICORSO EX ART. 414 C.P.C."}
+    # Senza l'impronta del contenuto il solo nome uguale non basta: nessun testo, mai quello cifrato.
+    senza_impronta = SimpleNamespace(id="D1", nome="Ricorso.pdf.p7m", nome_originale="", hash_sha256="sha-cifrato",
+                                     hash_contenuto_sha256="")
+    assert runtime.testi_indice_archivio(SimpleNamespace(id="F1", documenti=[senza_impronta])) == {}
 
 
 def test_editor_lavora_sul_pdf_di_busta_firmata_ed_email_solo_in_copia():

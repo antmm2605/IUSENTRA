@@ -86,8 +86,75 @@ def _repair_prompt(kind, attempt, opened):
     return "Non sono riuscito a capire con certezza. Mi fermo qui: può scrivere la domanda o avviare un nuovo ascolto."
 
 
+_MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
+_DATA_DETTA = re.compile(rf"\b(\d{{1,2}}) (?:(\d{{1,2}}) (\d{{4}})|({'|'.join(_MESI)})(?: (\d{{4}}))?)\b")
+
+
+def _data_detta(match, today, dopo=None):
+    """Data di ``_DATA_DETTA``. Senza l'anno: la prima non prima di ``dopo`` se indicato, altrimenti la più vicina a oggi."""
+    try:
+        if match[2]:
+            return date(int(match[3]), int(match[2]), int(match[1]))
+        mese = _MESI.index(match[4]) + 1
+        if match[5]:
+            return date(int(match[5]), mese, int(match[1]))
+        vicine = []
+        for anno in (today.year - 1, today.year, today.year + 1, today.year + 2):
+            try:
+                vicine.append(date(anno, mese, int(match[1])))
+            except ValueError:
+                continue
+        if dopo is not None:
+            return min(d for d in vicine if d >= dopo)
+        return min(vicine, key=lambda d: (abs((d - today).days), d < today))
+    except ValueError:
+        raise Clarify("La data non è valida. Può indicarmi giorno, mese e anno?") from None
+
+
+def _periodo_detto(q, today):
+    """«Dal 04/01/2027 al 10/01/2027», «dal 4 al 10 gennaio», «fra il … e il …», «fino al …»; None se non è un periodo.
+
+    Prima si prendeva solo la prima data: «che impegni ho dal 4 al 10 gennaio?» diventava il solo 4 gennaio (25/12/2026).
+    """
+    if stesso_mese := re.search(rf"\bdal (\d{{1,2}}) al (\d{{1,2}}) ({'|'.join(_MESI)})(?: (\d{{4}}))?\b", q):
+        anno = f" {stesso_mese[4]}" if stesso_mese[4] else ""
+        q = q.replace(stesso_mese[0], f"dal {stesso_mese[1]} {stesso_mese[3]}{anno} al {stesso_mese[2]} {stesso_mese[3]}{anno}")
+    dette = list(_DATA_DETTA.finditer(q))
+    if len(dette) >= 2 and re.search(r"\b(?:dal|da|fra|tra)\b", q):
+        inizio = _data_detta(dette[0], today)
+        fine = _data_detta(dette[1], today, dopo=inizio if not (dette[1][3] or dette[1][5]) else None)
+        if fine < inizio:
+            raise Clarify("La seconda data viene prima della prima. Può ripetermi il periodo?")
+        return inizio, fine
+    if len(dette) == 1 and re.search(r"\b(?:fino a|fino al|fino all|entro il|entro)\b", q):
+        fine = _data_detta(dette[0], today, dopo=today if not (dette[0][3] or dette[0][5]) else None)
+        if fine >= today:
+            return today, fine
+    if giorni := re.search(r"\b(?:prossimi|prossime) (\d{1,3}) giorni\b", q):
+        return today, today + timedelta(days=int(giorni[1]))
+    if dette:
+        return None
+    if "questo mese" in q:
+        return today, _fine_mese(today)
+    if re.search(r"\b(?:mese prossimo|prossimo mese|mese successivo|mese che viene)\b", q):
+        inizio = _fine_mese(today) + timedelta(days=1)
+        return inizio, _fine_mese(inizio)
+    if mese := re.search(rf"\b({'|'.join(_MESI)})(?: (\d{{4}}))?\b", q):
+        numero = _MESI.index(mese[1]) + 1
+        anno = int(mese[2]) if mese[2] else today.year + (numero < today.month)
+        inizio = date(anno, numero, 1)
+        return inizio, _fine_mese(inizio)
+    return None
+
+
+def _fine_mese(giorno):
+    return (giorno.replace(day=28) + timedelta(days=4)).replace(day=1) - timedelta(days=1)
+
+
 def period(q, today, kind):
     weekdays = "lunedi martedi mercoledi giovedi venerdi sabato domenica".split()
+    if detto := _periodo_detto(q, today):
+        return detto
     if match := re.search(r"\b(\d{1,2}) (\d{1,2}) (\d{4})\b", q):
         try:
             start = date(int(match[3]), int(match[2]), int(match[1]))
@@ -709,8 +776,13 @@ def _non_capita(token):
 
 def _da_capire(question, state, segretaria):
     """La frase non nomina un argomento che le regole conoscono: è il caso in cui il modello aiuta a capire."""
+    from web.services.lex_filo_dialogo import _PAUSA_PROPOSTA
+
     q = norm(question)
     if len(q.split()) < 3 or state.get("pending") or segretaria.risposta_al_saluto(q) or segretaria.presentazione(q):
+        return False
+    if _PAUSA_PROPOSTA.fullmatch(q):
+        # «Ne parliamo dopo», «aspetta un momento»: pause che il filo del dialogo gestisce (25/12/2026).
         return False
     try:
         # Senza l'argomento precedente: «e domani?» o «mi ricordi cosa devo fare dopo?» non nominano un argomento,
@@ -758,6 +830,28 @@ def _chiede_di_ripetere(question):
     return bool(q and _RIPETERE.search(q) and set(q.split()) <= _SOLO_RIPETERE)
 
 
+# Parole che da sole non chiedono nulla: chi le sente al telefono risponde «Mi dica» e aspetta (telefonate del
+# 25/12/2026: «Allora.», rimasto da un'interruzione, finiva a Lex AI e la risposta arrivava dopo 17-60 secondi).
+# Le pause («un attimo», «aspetta») e la ripresa («eccomi») restano a ``lex_filo_dialogo``.
+_INTERCALARI = frozenset("""allora ecco dunque ehm eh ehi em mmm mm mh mhm uhm uh beh be mah boh vediamo cioe
+diciamo insomma praticamente lex""".split())
+_RICHIAMI = frozenset("senti senta ascolta ascolti".split())
+
+
+def _solo_intercalare(question, state=None) -> str:
+    """«Mi dica.» per un intercalare detto da solo, «Certo, la ascolto.» per «senti», altrimenti "".
+
+    Con una conferma, una scelta o una lettura in corso la frase resta ai loro gestori («mh» non conferma nulla).
+    """
+    state = state or {}
+    if state.get("atto") or any(k in state for k in _IN_SOSPESO):
+        return ""
+    parole = norm(question).split()
+    if not parole or len(parole) > 4 or not set(parole) <= _INTERCALARI | _RICHIAMI or set(parole) == {"lex"}:
+        return ""
+    return "Certo, la ascolto." if set(parole) & _RICHIAMI else "Mi dica."
+
+
 def dialogue(question, token, opened="", interrupted="", _riformulata=False):
     from web.services import lex_colloquio_naturale as naturale
     from web.services.lex_dialogo_professionale import colloquio
@@ -778,6 +872,9 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
         inizio = "Certo, le ripeto l’inizio. " if ultima.get("tagliata") else "Certo, le ripeto. "
         return {"text": ultima.get("testo") or ultima["voce"], "voice": inizio + ultima["voce"],
                 "source": ultima.get("fonte", ""), "context": signer.dumps(state)}
+    if attesa := _solo_intercalare(question, state):
+        # Il contesto resta lo stesso: l'offerta in sospeso e «me lo ripeti?» valgono ancora.
+        return {"text": attesa, "voice": attesa, "source": "", "context": token}
     repair = state.pop("repair", None)
     storia = state.pop("storia", None) or []
     ultimo = state.pop("ultimo_fascicolo", "") or state.get("case", "")
@@ -820,7 +917,8 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
             text, source, state, lex_ai = letto
         elif rifiuto:
             text, source, state = rifiuto, "", {}
-        elif ponte_attivo() and not operazione and (saluto := segretaria.risposta_al_saluto(norm(question))):
+        elif ponte_attivo() and not operazione and (
+                saluto := segretaria.risposta_al_saluto(norm(question), in_corso=bool(storia))):
             text, source = saluto, ""
         elif ponte_attivo() and not operazione and (presentazione := segretaria.presentazione(norm(question))):
             text, source = presentazione, ""
@@ -1084,7 +1182,7 @@ def resolve(question, state, opened):
     if kind == "fascicoli":
         return describe_case(case, q), "Fascicolo", current
     if kind == "impegni":
-        return impegni(q, question, current, now, case, client)
+        return impegni(q, question, current, now, case, client, offset)
     return events(kind, q, question, current, now, offset, case, client)
 
 
@@ -1204,7 +1302,13 @@ def events(kind, q, question, state, now, offset, case, client, periodo=None):
     elif kind == "scadenze":
         source, title = "Scadenziario", f"Scadenze aperte {interval}"
         for due, item in db.deadlines(start, end, case.id if case else "", client.id if client else ""):
-            items.append(f"{due:%d/%m/%Y}, {short(item.titolo)}" + (", termine perentorio" if item.perentorio else ""))
+            # Titolo senza la coda tecnica, con la pratica; la stessa scadenza registrata da più ricevute PEC dello
+            # stesso evento si dice una volta sola, come negli impegni (25/12/2026).
+            titolo = str(item.titolo).split(" — ")[0].strip() or str(item.titolo)
+            voce = (f"{due:%d/%m/%Y}, {short(titolo)}" + ("" if case else _di_quale_pratica(item))
+                    + (", termine perentorio" if item.perentorio else ""))
+            if voce not in items:
+                items.append(voce)
     else:
         source = "PEC ricevute"
         rows, partial = db.inbox()
@@ -1253,9 +1357,9 @@ def events(kind, q, question, state, now, offset, case, client, periodo=None):
     if more:
         state.update(more=question, offset=offset+size)
     return (prefix + title + f": {len(items)}. " + ". ".join(page) + "." + warning
-            + (" Di’ “continua” per proseguire." if more else "")), source, state
+            + (" Dica “continua” per proseguire." if more else "")), source, state
 
-_CONTINUA = " Di’ “continua” per proseguire."
+_CONTINUA = " Dica “continua” per proseguire."
 
 
 _GIORNI = "lunedì martedì mercoledì giovedì venerdì sabato domenica".split()
@@ -1288,7 +1392,7 @@ def _di_quale_pratica(item):
     return f" per la causa RG {ruolo[1]}" if ruolo else ""
 
 
-def impegni(q, question, state, now, case, client):
+def impegni(q, question, state, now, case, client, offset=0):
     """Udienze, appuntamenti e scadenze dello stesso periodo, detti come in una conversazione (24/12/2026).
 
     Senza un periodo detto valgono i prossimi sette giorni: «che impegni ho?» non è l'anno intero.
@@ -1344,9 +1448,13 @@ def impegni(q, question, state, now, case, client):
         return risposta + quando if risposta else quando[:1].upper() + quando[1:]
 
     if not voci:
-        cosa = ("nessuna udienza, nessun appuntamento e nessuna scadenza" if agenda and scadenze
-                else "nessuna udienza e nessun appuntamento" if agenda else "nessuna scadenza")
         naturale.dichiara_testi_liberi(())
+        if not (agenda and scadenze):
+            # Con una sola delle due fonti non si può dire «libero» (revisione di sicurezza del 25/12/2026).
+            letto = "non ha udienze né appuntamenti" if agenda else "non ha scadenze"
+            manca = "Lo scadenziario non è consultabile" if agenda else "L’agenda non è consultabile"
+            return f"{quando[:1].upper() + quando[1:]} {letto}. {manca} con i permessi attuali.", fonte, stato
+        cosa = "nessuna udienza, nessun appuntamento e nessuna scadenza"
         return f"{apertura(False)} è libero: {cosa}.", fonte, stato
     # La stessa scadenza registrata più volte (per esempio da due PEC dello stesso evento) si dice una volta sola.
     voci = sorted(dict.fromkeys(voci), key=lambda v: (v[0], v[1] or "99"))
@@ -1356,19 +1464,23 @@ def impegni(q, question, state, now, case, client):
     conti = [f"{n} {sing if n == 1 else plur}" for n, sing, plur in
              ((n_u, "udienza", "udienze"), (n_a, "appuntamento", "appuntamenti"), (n_s, "scadenza", "scadenze")) if n]
     riepilogo = ", ".join(conti[:-1]) + (" e " if len(conti) > 1 else "") + conti[-1]
+    pagina = voci[offset:offset + 5]
     righe = []
-    for giorno, ora, cosa, _ in voci[:5]:
+    for giorno, ora, cosa, _ in pagina:
         # Un giorno solo è già detto nel riepilogo: non si ripete a ogni voce («Lunedì 28 ha… Lunedì 28, scade…»).
         quando_voce = "" if start == end else _giorno_parlato(giorno, oggi)
         righe.append(", ".join(filter(None, [" ".join(filter(None, [quando_voce, "alle " + ora if ora else ""])), cosa])))
     # Titoli, luoghi, uffici e procedimenti sono testi liberi, a volte scritti da chi ha mandato la PEC: il modello
     # non li legge mai. Si dichiarano esattamente quelli detti, e solo con questa dichiarazione la voce si riformula.
-    naturale.dichiara_testi_liberi(dict.fromkeys(t for voce in voci[:5] for t in voce[3]))
-    testo = f"{apertura(True)} ha {riepilogo}. " + " ".join(r[:1].upper() + r[1:] + "." for r in righe)
-    if len(voci) > 5:
-        testo += f" Ce ne sono altri {len(voci) - 5}: vuole che continui?"
-    elif n_s and not n_u:
-        testo += " Vuole che le apra le scadenze nel dettaglio?"
+    naturale.dichiara_testi_liberi(dict.fromkeys(t for voce in pagina for t in voce[3]))
+    # Il seguito («sì», «continua») riprende da dove si era arrivati, senza ripetere il riepilogo (25/12/2026).
+    testo = ("Proseguo. " if offset else f"{apertura(True)} ha {riepilogo}. ") + \
+        " ".join(r[:1].upper() + r[1:] + "." for r in righe)
+    if len(voci) > offset + 5:
+        testo += f" Ce ne sono altri {len(voci) - offset - 5}: vuole che continui?"
+        stato.update(more=question, offset=offset + 5)
+    # Niente «vuole che le apra le scadenze nel dettaglio?»: il dettaglio è già detto e al «sì» non c'era seguito
+    # («Non avevamo ancora scelto cosa controllare», prova scritta del 25/12/2026).
     return testo, fonte, stato
 
 
@@ -1514,5 +1626,5 @@ def hearing_slot(slots, offset, prefix, state, question):
     following = offset + len(page)
     if following < len(slots):
         state.update(more=question, offset=following)
-        text += " Di’ “continua” per le altre udienze."
+        text += " Dica “continua” per le altre udienze."
     return prefix + text, "Agenda", state

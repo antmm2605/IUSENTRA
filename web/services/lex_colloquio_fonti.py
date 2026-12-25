@@ -63,6 +63,8 @@ class TooMany(Exception):
 
 
 def appointments(start, end, hearing):
+    if not allowed("agenda.leggi"):
+        raise PermissionError
     g.fascicoli_sql_puntuali = True
     visible = []
     for row in helpers.get_agenda().cerca(da=start, a=end):
@@ -74,6 +76,8 @@ def appointments(start, end, hearing):
 
 
 def deadlines(start, end, case_id, client_id):
+    if not allowed("scadenziario.leggi"):
+        raise PermissionError
     for item in helpers.get_scadenziario().tutte(id_fascicolo=case_id):
         day = _deadline_date(item)
         if not day or not start <= day <= end or is_legacy_pec_deadline(item):
@@ -116,6 +120,8 @@ def pec_ricevuta(key):
 
 
 def inbox():
+    if not allowed("messaggi.leggi"):
+        raise PermissionError
     path = tenant_data_path("EMAIL_CASELLA_DB", "./email/casella.json", require_tenant=True)
     tenant = getattr(g.get("tenant"), "slug", "") or "single-tenant"
     with dashboard_mailbox_reader(path, expected_tenant=tenant) as reader:

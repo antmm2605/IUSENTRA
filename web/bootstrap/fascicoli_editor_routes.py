@@ -305,6 +305,9 @@ def register_fascicoli_editor_routes(
                 note="Salvato dall'editor" + (" (auto)" if auto else ""),
                 hash_contenuto_sha256=impronta_contenuto(contenuto_raw),
             )
+            # Prima il registro delle letture con la nuova impronta: l'OCR accoda solo una fonte corrente
+            # (web/services/ocr_runtime.py, 09/12/2026) e con l'impronta vecchia rifiutava il documento.
+            _registra_documento_aggiornato(id_fasc, doc_salvato)
             accoda_ocr(
                 percorso=str(gestore_fascicoli.percorso_documento(id_fasc, doc_salvato.id)),
                 hash_sha256=doc_salvato.hash_sha256,
@@ -314,7 +317,6 @@ def register_fascicoli_editor_routes(
                 tipo_doc=doc_salvato.tipo.value,
                 index_path=_cfg_data_path("SEARCH_INDEX"),
             )
-            _registra_documento_aggiornato(id_fasc, doc_salvato)
             _indicizza_salvataggio_editor(
                 id_fasc=id_fasc,
                 document_id=doc_salvato.id,
@@ -510,6 +512,9 @@ def register_fascicoli_editor_routes(
                     note=f"Modificato con editor PDF sicuro: {count} interventi overlay.",
                     hash_contenuto_sha256=impronta_contenuto(contenuto_raw),
                 )
+            # Prima il registro delle letture con la nuova impronta: l'OCR accoda solo una fonte corrente
+            # (web/services/ocr_runtime.py, 09/12/2026) e con l'impronta vecchia rifiutava il documento.
+            _registra_documento_aggiornato(id_fasc, doc_salvato)
             accoda_ocr(
                 percorso=str(gestore_fascicoli.percorso_documento(id_fasc, doc_salvato.id)),
                 hash_sha256=doc_salvato.hash_sha256,
@@ -519,7 +524,6 @@ def register_fascicoli_editor_routes(
                 tipo_doc=doc_salvato.tipo.value,
                 index_path=_cfg_data_path("SEARCH_INDEX"),
             )
-            _registra_documento_aggiornato(id_fasc, doc_salvato)
             _indicizza_salvataggio_editor(
                 id_fasc=id_fasc,
                 document_id=doc_salvato.id,
@@ -589,6 +593,9 @@ def register_fascicoli_editor_routes(
                 note="Importato nell'anteprima editor",
                 hash_contenuto_sha256=impronta_contenuto(raw),
             )
+            # Prima il registro delle letture con la nuova impronta: l'OCR accoda solo una fonte corrente
+            # (web/services/ocr_runtime.py, 09/12/2026) e con l'impronta vecchia rifiutava il documento.
+            _registra_documento_aggiornato(id_fasc, doc_salvato)
             accoda_ocr(
                 percorso=str(gestore_fascicoli.percorso_documento(id_fasc, doc_salvato.id)),
                 hash_sha256=doc_salvato.hash_sha256,
@@ -598,7 +605,6 @@ def register_fascicoli_editor_routes(
                 tipo_doc=doc_salvato.tipo.value,
                 index_path=_cfg_data_path("SEARCH_INDEX"),
             )
-            _registra_documento_aggiornato(id_fasc, doc_salvato)
             _indicizza_salvataggio_editor(
                 id_fasc=id_fasc,
                 document_id=doc_salvato.id,

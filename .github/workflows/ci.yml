@@ -228,19 +228,6 @@ jobs:
       fail-fast: false
       matrix:
         shard: [1, 2, 3, 4]
-    services:
-      postgres:
-        # Stessa immagine ufficiale verificata su main, indipendente dal login Docker Hub del runner.
-        image: public.ecr.aws/docker/library/postgres:16@sha256:a58e0deb74f7f4e9241cabc21dc18b9ba9d1e6d311fe099edbfd52fc8692c811
-        env:
-          POSTGRES_USER: iusentra_test
-          POSTGRES_PASSWORD: synthetic-test-only
-          POSTGRES_DB: iusentra_reading
-        ports:
-          - 5432:5432
-        options: >-
-          --health-cmd "pg_isready -U iusentra_test -d iusentra_reading"
-          --health-interval 5s --health-timeout 5s --health-retries 12
     env:
       IUSENTRA_TEST_PG_DSN: "postgresql://iusentra_test:synthetic-test-only@127.0.0.1:5432/iusentra_reading"
       CONDIVISIONI_TEST_PG_HOST: "127.0.0.1"
@@ -255,6 +242,10 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+      # Stessa immagine ufficiale PostgreSQL 16 (impronta fissa) da più registri con più tentativi: il 25/12/2026
+      # il solo registro AWS ha risposto «Data limit exceeded» e il servizio del job non partiva.
+      - name: PostgreSQL 16 di prova
+        run: bash scripts/ci_avvia_postgres.sh
       - name: Dipendenze native e client della stessa versione PostgreSQL
         run: |
           python -m pip install --upgrade pip wheel setuptools

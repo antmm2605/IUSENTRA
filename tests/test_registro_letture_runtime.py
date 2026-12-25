@@ -188,8 +188,10 @@ def test_la_coda_ocr_rifiuta_i_documenti_gia_letti(tmp_path: Path):
         registro.segna_letto(tenant, fascicolo_id, oggetto, "ocr", esito={"caratteri": 10})
         ocr_runtime.enqueue(percorso=str(fascicoli.percorso_documento(fascicolo_id, documento_id)), hash_sha256=documento.hash_sha256, id_fasc=fascicolo_id, id_doc=documento_id, nome_doc="decreto.pdf", tipo_doc="ALTRO", index_path=app.config["SEARCH_INDEX"])
         assert ocr_runtime.store.status_snapshot()["totale"] == prima  # gia' letto: nessun job nuovo
-        registro.registra_inventario(tenant, fascicolo_id, [Oggetto(tipo="documento", oggetto_id=documento_id, nome="decreto.pdf", sha256="b" * 64, sha256_archivio="nuovo")])
-        ocr_runtime.enqueue(percorso="x", hash_sha256="nuovo", id_fasc=fascicolo_id, id_doc=documento_id, nome_doc="decreto.pdf", tipo_doc="ALTRO", index_path=app.config["SEARCH_INDEX"])
+        # La coda accetta solo un'impronta SHA-256 valida e corrente nell'inventario (ocr_runtime._registro_per_job).
+        nuova = "c" * 64
+        registro.registra_inventario(tenant, fascicolo_id, [Oggetto(tipo="documento", oggetto_id=documento_id, nome="decreto.pdf", sha256="b" * 64, sha256_archivio=nuova)])
+        ocr_runtime.enqueue(percorso="x", hash_sha256=nuova, id_fasc=fascicolo_id, id_doc=documento_id, nome_doc="decreto.pdf", tipo_doc="ALTRO", index_path=app.config["SEARCH_INDEX"])
         assert ocr_runtime.store.status_snapshot()["totale"] == prima + 1  # contenuto cambiato: si rilegge
 
 

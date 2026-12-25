@@ -4,12 +4,15 @@ Quando cambia una regola della riga (per esempio la «prossima scadenza», unica
 operativa ed economica, o il riepilogo economico che considera i doppioni) le righe già salvate vanno
 riproiettate: la preparazione governata accoda un aggiornamento puntuale per ogni fascicolo nella stessa
 outbox degli altri eventi e registra la versione. Nessuna richiesta web lo fa.
+
+Versione 4 (25/12/2026): la colonna «Cliente» ricava il nome dal titolo solo nella forma delle parti
+(«Rossi c. Bianchi»); prima un titolo con ufficio o ruolo compariva come nome del cliente.
 """
 import uuid
 
 from pct.transactional_outbox import OutboxEvent, enqueue
 
-RULES_VERSION = 3
+RULES_VERSION = 4
 
 
 def install_rules_schema(conn):
@@ -19,6 +22,15 @@ def install_rules_schema(conn):
 
 def rules_version(conn, tenant):
     install_rules_schema(conn)
+    row = conn.execute('SELECT rules_version FROM fascicoli_list_rules WHERE tenant_key=?', (tenant,)).fetchone()
+    return int(row[0]) if row else 1
+
+
+def rules_version_letta(conn, tenant, *, postgres=False):
+    """Come `rules_version`, in sola lettura: senza tabella valgono le regole iniziali (versione 1)."""
+    from pct.fascicoli_list_query import _table_exists
+    if not _table_exists(conn, 'fascicoli_list_rules', postgres=postgres):
+        return 1
     row = conn.execute('SELECT rules_version FROM fascicoli_list_rules WHERE tenant_key=?', (tenant,)).fetchone()
     return int(row[0]) if row else 1
 

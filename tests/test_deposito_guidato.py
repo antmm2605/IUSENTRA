@@ -749,7 +749,9 @@ def test_pagina_deposito_prepara_renderizza_anche_senza_correction_query(tmp_pat
             follow_redirects=True,
         )
         response = client.get(f"/fascicoli/{fasc.id}/deposito/prepara")
-        legacy_response = client.get(f"/fascicoli/{fasc.id}/deposito/prepara?_legacy=1")
+        # La pagina Jinja di riserva («?_legacy=1») non esiste più (regola «solo React»): la pagina React del
+        # deposito legge RG e numero interno dal dettaglio del fascicolo.
+        dettaglio = client.get(f"/api/v1/ui/fascicoli/{fasc.id}")
 
     assert response.status_code == 200
     html = response.get_data(as_text=True)
@@ -757,15 +759,15 @@ def test_pagina_deposito_prepara_renderizza_anche_senza_correction_query(tmp_pat
     assert 'id="root"' in html
     assert "Prepara deposito" not in html
 
-    assert legacy_response.status_code == 200
-    legacy_html = legacy_response.get_data(as_text=True)
-    assert "Deposito" in legacy_html
-    assert "RG 1025/2024" in legacy_html
-    assert f"Interno {fasc.numero}" in legacy_html
-    assert 'const correctionContext = {"active": false' in legacy_html
-    assert "_arrayBufferToBase64Safe" in legacy_html
-    assert "_base64ToUint8ArraySafe" in legacy_html
-    assert "String.fromCharCode(...new Uint8Array(buf))" not in legacy_html
+    assert dettaglio.status_code == 200
+    scheda = dettaglio.get_json()["fascicolo"]
+    assert scheda["rg"] == "RG 1025/2024"
+    assert scheda["internalRef"] == fasc.numero
+    # Conversioni base64 sicure anche per file grandi: a blocchi, mai l'intero buffer in un solo spread.
+    pagina = (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "FascicoloDepositoPage.tsx").read_text(encoding="utf-8")
+    assert "<FascicoloDepositoPage id={route.id}/>" in (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "FascicoliPage.tsx").read_text(encoding="utf-8")
+    assert "binary += String.fromCharCode(...bytes.subarray(index, index + chunkSize))" in pagina
+    assert "String.fromCharCode(...new Uint8Array(buf))" not in pagina
 
 
 def test_deposito_prova_genera_ricevuta_accettazione_senza_invio_reale(tmp_path):

@@ -1386,15 +1386,16 @@ def test_wizard_tributario_renderizza_prededeposito_sigit_demo(tmp_path):
         )
         # Vista React: a percorso completo porta al pre-deposito PTT del fascicolo.
         percorso = client.get(f"/api/v1/ui/checklist/percorso/{fascicolo.id}/ricorso_tributario").get_json()
+        # La sezione «Deposito tributario (PTT)» della pagina React legge il quadro SIGIT da questa API
+        # (la vecchia pagina Jinja del pre-deposito non esiste più: regola «solo React»).
+        quadro = client.get(f"/api/v1/ui/tributario/fascicoli/{fascicolo.id}",
+                            headers={"X-Requested-With": "XMLHttpRequest"})
 
-    body = response.data.decode("utf-8")
     assert percorso["matter"]["depositHref"].endswith(f"/fascicoli/{fascicolo.id}#ptt-sigit")
     assert response.status_code == 200
-    assert "Pre-deposito PTT Tributario" in body
-    assert "Verifica pre-deposito SIGIT" in body
-    assert "Simula invio SIGIT" in body
-    assert 'name="canale_deposito" value="PTT_TRIBUTARIO"' in body
-    assert "PTT_RICORSI" in body
+    assert quadro.status_code == 200 and quadro.get_json()["ok"] is True
+    pagina = (Path(__file__).resolve().parents[1] / "frontend" / "src" / "components" / "FascicoliPage.tsx").read_text(encoding="utf-8")
+    assert '<DetailSection id="ptt-sigit" title="Deposito tributario (PTT)"' in pagina
 
 
 def test_deposito_invia_pec_tributario_demo_registra_esito(tmp_path):
@@ -1589,10 +1590,6 @@ def test_deposito_invia_pec_civile_usa_local_signer_se_server_send_disabilitato(
 def test_deposito_invia_pec_simula_invio_senza_spedire_quando_busta_conforme(tmp_path, monkeypatch):
     monkeypatch.delenv("PEC_SEND_ENABLED", raising=False)
     monkeypatch.delenv("PCT_PEC_SERVER_SEND_ENABLED", raising=False)
-    monkeypatch.setattr(
-        "web.bootstrap.deposito_routes._ufficio_da_nome",
-        lambda nome: {"codice": "TEST001", "pec": "tribunale.test@civile.ptel.giustiziacert.it", "nome": nome},
-    )
     monkeypatch.setattr(
         "web.bootstrap.deposito_routes._ufficio_deposito_destinatario",
         lambda fascicolo: {

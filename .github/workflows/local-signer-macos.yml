@@ -14,15 +14,14 @@ concurrency:
   group: local-signer-macos
   cancel-in-progress: false
 
+# Un solo job con le quattro parti in sequenza (circa 8 minuti): i runner Mac arm64 di GitHub hanno poca capacità
+# e il 22, 23 e 24/12/2026 due job su quattro sono stati annullati perché nessun runner li ha presi in carico
+# («The job was not acquired by Runner of type hosted even after multiple attempts»).
 jobs:
   signer-macos:
-    name: Local Signer e PKCS#11 (macOS notturno) parte ${{ matrix.shard }}/4
+    name: Local Signer e PKCS#11 (macOS notturno)
     runs-on: macos-latest
-    timeout-minutes: 45
-    strategy:
-      fail-fast: false
-      matrix:
-        shard: [1, 2, 3, 4]
+    timeout-minutes: 60
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -37,6 +36,12 @@ jobs:
           pip install -c requirements/constraints.txt -r requirements.txt
           pip install -c requirements/constraints.txt -r requirements-dev.txt
           pip install -c requirements/constraints.txt -r tools/requirements_local_signer.txt
-      - name: Run signer shard
+      - name: Run signer suite (quattro parti in sequenza)
         run: |
-          python scripts/run_pytest_phases.py --suite signer --suite-shard ${{ matrix.shard }} --suite-total-shards 4 --suite-subdivide-items --timeout-minutes 5
+          esito=0
+          for parte in 1 2 3 4; do
+            echo "::group::Parte ${parte}/4"
+            python scripts/run_pytest_phases.py --suite signer --suite-shard "$parte" --suite-total-shards 4 --suite-subdivide-items --timeout-minutes 5 || esito=1
+            echo "::endgroup::"
+          done
+          exit "$esito"

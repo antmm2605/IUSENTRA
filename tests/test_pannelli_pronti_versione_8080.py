@@ -939,17 +939,33 @@ def test_obblighi_gia_materializzati_passano_dalla_vista_autenticata(app_prova, 
 
 
 def test_riferimento_obblighi_usa_solo_le_revisioni_del_fascicolo(studio, app_prova):
+    from pct.registro_notifiche_storiche import assicura_schema
     from web.services.obblighi_notifica_fonti import riferimento_corrente
 
+    # Dal 09/12/2026 le prove si leggono dall'archivio SQL del profilo della richiesta, come in produzione
+    # (SQLite): il database dello studio si ricava dal percorso dei fascicoli, accanto a studio.db, e
+    # contiene il registro delle prove PEC storiche.
+    conn = sqlite3.connect(studio.studio_db)
+    assicura_schema(conn)
+    conn.close()
+    app_prova.app.config["SQLITE_MODE"] = True
+    prova = ("INSERT INTO notification_historic_checks (tenant_id, fascicolo_id, ambito, riferimento, esito, "
+             "verificato_il) VALUES ('studio-prova', ?, 'spedizione', ?, 'verificata', '2026-12-09T10:00:00+01:00')")
     with app_prova.app.test_request_context():
-        g.data_paths = {"STUDIO_DB": studio.studio_db, "REGISTRO_LETTURE_DB": studio.registro_db}
+        g.data_paths = {"STUDIO_DB": studio.studio_db, "REGISTRO_LETTURE_DB": studio.registro_db,
+                        "FASCICOLI_DB": str(studio.base / "fascicoli.json")}
+        g.tenant_context_slug = "studio-prova"
         prima = riferimento_corrente("F1")
         assert prima is not None
         _esegui(studio.studio_db, "UPDATE fascicoli SET dati_json=? WHERE id='F2'", (json.dumps({"esito": "F2"}),))
         _esegui(studio.studio_db, "INSERT INTO clienti VALUES ('C1', '{}')")
+        _esegui(studio.studio_db, prova, ("F2", "M-F2"))
         assert riferimento_corrente("F1") == prima
+        _esegui(studio.studio_db, prova, ("F1", "M-F1"))
+        con_prova = riferimento_corrente("F1")
+        assert con_prova != prima
         _esegui(studio.registro_db, "INSERT INTO letture_fatti VALUES ('L1','studio-prova','F1','notifica','2026-11-01','verificata')")
-        assert riferimento_corrente("F1") != prima
+        assert riferimento_corrente("F1") not in {prima, con_prova}
 
 
 def test_cambio_regola_obblighi_invalida_solo_la_chiave_del_pannello(monkeypatch):

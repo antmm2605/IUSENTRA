@@ -218,6 +218,29 @@ Revisione indipendente e telefonate `g` e `h` del 25/12/2026 (test: `tests/test_
   cifre; ogni «lunedì 28» deve corrispondere ai dati. Gli intercalari in apertura («Ok, perfetto.») si tolgono.
 - **Riconoscimento**: giorni della settimana, agenda e «PEC nuove oggi» nel lessico e nel contesto del dettato.
 
+Secondo giro del 25/12/2026 («deve essere tutto perfetto», stesso file di test):
+
+- **Permessi**: senza `agenda.leggi` la panoramica non legge l'agenda e le letture del colloquio (agenda, scadenze,
+  casella PEC) rifiutano da sole; con una sola fonte consultabile Lex non dice «libero» ma «Domani non ha scadenze.
+  L’agenda non è consultabile con i permessi attuali.».
+- **Intercalari**: «Allora.», «Ehm», «Ecco» detti da soli (anche il frammento rimasto parlando sopra Lex) ricevono
+  «Mi dica.» in pochi centesimi di secondo; «Senti» riceve «Certo, la ascolto.». Con una conferma, una scelta o una
+  lettura in corso la frase resta ai loro gestori (`_solo_intercalare`, `_IN_SOSPESO`).
+- **Pause**: «Un attimo», «aspetta un momento» → «Certo, faccia con calma.»; «ti spiego» → «Prego, la ascolto.»;
+  «ne parliamo dopo» → «Va bene, ne parliamo quando vuole.» (`_scambio_breve` in `lex_filo_dialogo.py`).
+- **A chiamata avviata** «Pronto?», «Mi senti?», «Ci sei?», «Lex?» non risalutano: «Sì, la sento, Avvocato. Mi dica
+  pure.» (`risposta_al_saluto(..., in_corso=True)` quando la storia della chiamata non è vuota).
+- **Periodi detti per intero**: «dal 4 al 10 gennaio», «dal 04/01/2027 al 10/01/2027», «fra il … e il …», «fino al
+  10 gennaio», «nei prossimi 15 giorni», «questo mese», «il mese prossimo», «a gennaio» (`_periodo_detto`); un periodo
+  rovesciato chiede di ripeterlo.
+- **Offerte mantenute**: al «sì» dopo «Ce ne sono altri N: vuole che continui?» Lex prosegue («Proseguo. …»,
+  `more`/`offset` nello stato degli impegni), al «no» chiude con garbo; tolte le offerte senza seguito. La voce
+  riformulata non aggiunge domande che non stanno nei dati e chiude con la domanda dei dati se c'è
+  (`_domande_dei_dati`), e tiene il «Sì»/«No» iniziale della risposta (`_con_risposta`).
+- **Scadenze**: la stessa scadenza registrata da più ricevute PEC si dice una volta, con la pratica; le parole vuote
+  («della», «prossima», i mesi) non scelgono una scadenza per titolo.
+- **Lei, non tu**: gli elenchi chiedono «Dica “continua”».
+
 ## Modello della voce sulla scheda grafica del PC (24/12/2026)
 
 Il motore del modello della voce (`web/services/lex_voce_motore.py`) è il PC dello studio attraverso il ponte privato

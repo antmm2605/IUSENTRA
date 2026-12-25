@@ -526,6 +526,26 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         REPO_ROOT / "tests" / "test_document_ocr_documento.py",
         REPO_ROOT / "tests" / "test_email_mailbox_sql_repository.py",
         REPO_ROOT / "tests" / "test_strumenti_legali.py",
+        # 25/12/2026 (2.502.26): prove del rilascio e prove che stavano solo nella «complementare», che nessun
+        # workflow esegue. Lì si erano rotte senza avvisi: l'editor PDF rispondeva «Modifica PDF non salvata»
+        # dopo aver già sostituito il file (OCR accodato prima del registro delle letture), e diverse prove
+        # descrivevano ancora pagine Jinja eliminate il 10/11 o regole superate il 03/12 e il 09/12.
+        REPO_ROOT / "tests" / "test_app_v2_frontend_phase7.py",
+        REPO_ROOT / "tests" / "test_catalogo_portale_acquisiti.py",
+        REPO_ROOT / "tests" / "test_fascicolo_catalogo_depositi_leggero.py",
+        REPO_ROOT / "tests" / "test_fascicolo_cliente_da_collegare.py",
+        REPO_ROOT / "tests" / "test_fascicolo_pagina_sezioni.py",
+        REPO_ROOT / "tests" / "test_fascicolo_pec_cancelleria.py",
+        REPO_ROOT / "tests" / "test_gazzetta_riserva_sola_lettura.py",
+        REPO_ROOT / "tests" / "test_hetzner_scadenziario_cutover.py",
+        REPO_ROOT / "tests" / "test_pannelli_pronti.py",
+        REPO_ROOT / "tests" / "test_pannelli_pronti_versione_8080.py",
+        REPO_ROOT / "tests" / "test_polisweb.py",
+        REPO_ROOT / "tests" / "test_presidio_economico_letture_ripetute.py",
+        REPO_ROOT / "tests" / "test_pst_acquisizione_versionata.py",
+        REPO_ROOT / "tests" / "test_react_document_editor.py",
+        REPO_ROOT / "tests" / "test_react_preventivo_wizard_console.py",
+        REPO_ROOT / "tests" / "test_responsabile_conformita.py",
     ),
     "e2e-smoke": (
         REPO_ROOT / "tests" / "e2e" / "test_studio_reale_flow.py",

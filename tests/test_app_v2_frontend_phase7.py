@@ -96,7 +96,8 @@ def test_phase7_docs_track_complete_partial_and_pending_frontend_states():
     assert "| Area | Pagina | App V2 URL | Legacy URL | Component | Flag | API | OpenAPI | RBAC UI | Stati UI | Test | Stato |" in frontend
     assert "| comunicazioni | /notifiche-legali | /app/notifiche-legali | /notifiche-legali | frontend/src/components/NotificheLegaliPage.tsx |" in frontend
     assert "| telematico | /deposito/checklist | /app/telematico | /deposito/checklist | frontend/src/components/TelematicoSurfacePage.tsx |" in frontend
-    assert "| documenti | /checklist | /app | /checklist | frontend/src/components/ChecklistPage.tsx |" in frontend
+    # La checklist degli atti è servita da ChecklistAttiPage (web/blueprints/react_shell.py).
+    assert "| documenti | /checklist | /app | /checklist | frontend/src/components/ChecklistAttiPage.tsx |" in frontend
     assert "complete_tested" in frontend
     assert "partial" in frontend
     assert "pending" in frontend

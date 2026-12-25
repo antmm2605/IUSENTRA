@@ -357,6 +357,24 @@ os.close(base)
     --backup-dir /data/backup/reading-runtime-20261020
   preparation_python -m tools.prepare_operational_query_indexes --tenant-registry "$PREPARATION_REGISTRY" \
     --backup-dir /data/backup/operational-query-index-20261016
+  local list_check=0 service container
+  preparation_python -m scripts.fascicoli_list_query_index --tenant all --check \
+    --report /data/backup/fascicoli-list-query-20261016/deploy-check.jsonl || list_check=$?
+  if [ "$list_check" = "2" ]; then
+    # Righe dell'elenco da ricalcolare tutte (regole o fonti cambiate): lo scheduler della versione in uso
+    # consumerebbe gli stessi aggiornamenti con le regole vecchie. Si ricalcola a produttori fermi (25/12/2026).
+    echo "Elenco dei fascicoli: arresto dei produttori prima del ricalcolo delle righe."
+    docker compose --env-file "$ENV_FILE" -f "$COMPOSE_FILE" "${PROFILE_ARGS[@]}" stop app scheduler-worker ocr-worker
+    for service in app scheduler-worker ocr-worker; do
+      for container in $(docker ps -q --filter label=com.docker.compose.project=iusentra \
+        --filter "label=com.docker.compose.service=$service"); do
+        echo "Produttore ancora attivo: $container" >&2
+        return 1
+      done
+    done
+  elif [ "$list_check" != "0" ]; then
+    return "$list_check"
+  fi
   preparation_python -m scripts.fascicoli_list_query_index --tenant all --apply \
     --backup-dir /data/backup/fascicoli-list-query-20261016 \
     --report /data/backup/fascicoli-list-query-20261016/deploy-report.jsonl

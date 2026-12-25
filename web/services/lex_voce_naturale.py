@@ -165,7 +165,7 @@ _ELENCHI = [
      lambda m: f"Risultano {_quanti(int(m[1]), 'deposito', 'depositi')}. Il più recente: "),
 ]
 _RITOCCHI = [
-    (re.compile(r"Di’ “continua” per proseguire\.|Puoi anche dire continua\."), "Se vuole, dica «continua» e proseguo."),
+    (re.compile(r"(?:Di’|Dica) “continua” per proseguire\.|Puoi anche dire continua\."), "Se vuole, dica «continua» e proseguo."),
     (re.compile(r"\bStato registrato: "), "stato "),
     (re.compile(r"\(data in Agenda\)"), ""),
     (re.compile(r"La prossima udienza in agenda, escluse le trattazioni scritte, è "),
@@ -339,7 +339,7 @@ _LESSICO = [
 
 # Risposte di sistema di Lex AI che al telefono vanno dette come le direbbe un collaboratore dello studio.
 _FRASI_DI_SISTEMA = [
-    (r"^Non ho trovato dati reali sufficienti", "Su questo nel gestionale non trovo dati registrati. Vuole che glielo annoti per verificarlo?"),
+    (r"^Non ho trovato dati reali sufficienti", "Su questo nel gestionale non trovo dati registrati."),
     (r"^Non risultano presìdi di notifica registrati", "Per questa pratica non risultano notifiche in corso o da completare."),
     (r"^Cabina operativa dello studio aggiornata",
      "Su questa domanda non ho una risposta verificata da darle a voce. Le lascio scritto il quadro dello studio; "

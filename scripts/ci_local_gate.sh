@@ -197,7 +197,7 @@ step "Governance repo"           python3 tools/check_repo_governance.py
 # test`: copre rilevamento del foglio, acquisizione, OCR ed elenco documenti.
 # Lezione del 13/09/2026: il gate locale non la eseguiva e una regressione del
 # rilevamento su sfondo chiaro e' arrivata fino alla CI.
-step "Test JS acquisizione"      node --test tests/js/document_capture.test.mjs tests/js/fascicolo_document_list.test.mjs tests/js/document_acquisition.test.mjs tests/js/lettura_fascicolo.test.mjs tests/js/letture_fascicolo.test.mjs tests/js/ocr_blocks.test.mjs tests/js/salvataggio_cliente.test.mjs tests/js/conversazione_portale.test.mjs
+step "Test JS acquisizione"      node --test tests/js/document_capture.test.mjs tests/js/fascicolo_document_list.test.mjs tests/js/document_acquisition.test.mjs tests/js/acquisizione_cartella_portale.test.mjs tests/js/lettura_fascicolo.test.mjs tests/js/letture_fascicolo.test.mjs tests/js/ocr_blocks.test.mjs tests/js/salvataggio_cliente.test.mjs tests/js/conversazione_portale.test.mjs
 # Lezione del 21/12/2026: la sola suite qui sopra non bastava; la CI esegue l'intero
 # `pnpm --filter @iusentra/studio test` (job «Lint + syntax» e «Frontend React contratti») e i collaudi
 # di Lex nel browser e su Android simulato (job «Storybook»): una voce di menu senza esempi e il test

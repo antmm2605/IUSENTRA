@@ -234,3 +234,267 @@ def test_domanda_di_diritto_sul_termine_non_e_una_scadenza_della_pratica(chiamat
     assert studio._MATERIE_LEX_AI.search(studio.norm(frase))   # la risposta è di Lex AI, con le fonti
     if frase.startswith("come"):
         assert chiamata.dico(frase)["source"] == "Lex AI"
+
+
+# ------------------------------------------------------------------ permesso dell'agenda (revisione di sicurezza)
+def test_libero_senza_permesso_agenda_non_legge_l_agenda(chiamata, senza_modello, monkeypatch):
+    """«Sono libero domani?» senza il permesso «agenda.leggi» non deve leggere né riassumere l'agenda."""
+    from web.services import lex_colloquio_fonti as fonti
+    from web.services import lex_colloquio_panoramica as panoramica
+
+    lettura_vera = fonti.appointments
+    monkeypatch.setattr(fonti, "allowed", lambda permesso: permesso != "agenda.leggi")
+    with pytest.raises(PermissionError):                      # seconda difesa: la lettura stessa rifiuta
+        list(lettura_vera(date.today(), date.today(), True))
+    monkeypatch.setattr(panoramica.db, "allowed", lambda permesso: permesso != "agenda.leggi")
+    monkeypatch.setattr(panoramica.db, "appointments",
+                        lambda *_: pytest.fail("agenda letta senza il permesso «agenda.leggi»"))
+    monkeypatch.setattr(studio.db, "deadlines", lambda *_: [])
+    assert panoramica._agenda(studio.norm("sono libero domani?"), {}) is None
+    risposta = chiamata.dico("sono libero domani?")
+    # Senza l'agenda non si può dire «libero»: si dice quello che si è letto e che l'agenda non è consultabile.
+    assert risposta["text"] == "Domani non ha scadenze. L’agenda non è consultabile con i permessi attuali."
+
+
+@pytest.mark.parametrize(("permesso", "lettura"), [
+    ("scadenziario.leggi", lambda f: list(f.deadlines(date.today(), date.today(), "", ""))),
+    ("messaggi.leggi", lambda f: f.inbox()),
+])
+def test_letture_del_colloquio_rifiutano_senza_permesso(monkeypatch, permesso, lettura):
+    """Seconda difesa: anche una via nuova che dimentica il controllo non legge dati non consentiti."""
+    from web.services import lex_colloquio_fonti as fonti
+
+    monkeypatch.setattr(fonti, "allowed", lambda p: p != permesso)
+    with pytest.raises(PermissionError):
+        lettura(fonti)
+
+
+# ------------------------------------------------------------------ intercalare isolato (telefonate h4-h6 e prova scritta)
+@pytest.mark.parametrize(("frase", "attesa"), [
+    ("Allora.", "Mi dica."), ("Ehm...", "Mi dica."), ("Senti", "Certo, la ascolto."), ("Dunque", "Mi dica."),
+    ("Ecco", "Mi dica."), ("Allora, vediamo...", "Mi dica."), ("Senta, Lex", "Certo, la ascolto."),
+])
+def test_intercalare_isolato_riceve_mi_dica_subito(chiamata, monkeypatch, lunedi_scade, frase, attesa):
+    """«Allora.» detto da solo (o rimasto dall'interruzione: l'eco attenua l'inizio della frase) andava a Lex AI:
+    17-60 s e un testo fuori luogo. Una persona risponde «Mi dica» e non perde il filo."""
+    from web.services import lex_colloquio_ponte as ponte
+
+    monkeypatch.setattr(naturale, "attivo", lambda: True)
+    monkeypatch.setattr(naturale, "parla", lambda *a, **k: None)
+    monkeypatch.setattr(naturale.motori, "chiama", lambda *a, **k: pytest.fail("un intercalare non va al modello"))
+    monkeypatch.setattr(ponte, "risposta_di_lex", lambda *a, **k: pytest.fail("un intercalare non va a Lex AI"))
+    monkeypatch.setattr(naturale, "capisci", lambda *a, **k: None)
+    prima = chiamata.dico("e lunedì ho tempo?")
+    risposta = chiamata.dico(frase)
+    assert risposta["text"] == attesa and risposta.get("voice", attesa) == attesa
+    assert risposta["context"] == prima["context"]
+    assert chiamata.dico("me lo ripeti?")["text"] == prima["text"]
+
+
+@pytest.mark.parametrize("frase", ["Allora domani ho udienze?", "Senti, e domani?", "Sì", "Lex, che impegni ho domani?",
+                                   "Ecco, mi dica le scadenze di lunedì"])
+def test_frase_con_contenuto_non_e_un_intercalare(frase):
+    assert not studio._solo_intercalare(frase)
+
+
+@pytest.mark.parametrize("stato", [{"conferma_lex": "x"}, {"atto": {"id": "d1"}}, {"pending": "fascicoli"}])
+def test_intercalare_con_conferma_o_lettura_in_corso_resta_ai_suoi_gestori(stato):
+    """«mh» davanti a una scrittura da confermare deve ricevere il richiamo alla conferma esplicita."""
+    assert studio._solo_intercalare("mh", stato) == ""
+
+
+# ------------------------------------------------------------------ scadenze: parole vuote e copie da più ricevute PEC
+@pytest.fixture
+def appello_da_tre_ricevute(monkeypatch):
+    """La notifica della sentenza a tre destinatari genera tre ricevute PEC e tre scadenze identiche (dati del PC dello
+    studio, 25/12/2026), più un appello di un'altra pratica e un'impugnazione «della sentenza» fra sei mesi."""
+    oggi = datetime.now(studio.db.ROME).date()
+    lunedi = oggi + timedelta(days=7 - oggi.weekday())
+    copia = dict(titolo="Appello (termine breve) — notifica ricevuta: sentenza", perentorio=True, id_fascicolo="",
+                 descrizione="Cliente: ROSSI MARIO Evento: sentenza RG: 166/2026")
+    voci = [(lunedi, SimpleNamespace(**copia)) for _ in range(3)]
+    voci.append((lunedi + timedelta(days=7), SimpleNamespace(**dict(copia, descrizione="Cliente: VERDI ANNA RG: 12/2025"))))
+    voci.append((oggi + timedelta(days=160), SimpleNamespace(titolo="Impugnazione della sentenza", perentorio=True,
+                                                           id_fascicolo="", descrizione="RG: 519/2025")))
+    monkeypatch.setattr(studio.db, "allowed", lambda *_: True)
+    monkeypatch.setattr(studio.db, "appointments", lambda *_: [])
+    monkeypatch.setattr(studio.db, "deadlines", lambda start, end, *_: [(d, i) for d, i in voci if start <= d <= end])
+    return lunedi
+
+
+@pytest.mark.parametrize("frase", ["scadenze della prossima settimana", "le scadenze della settimana prossima",
+                                   "quali scadenze ci sono nella prossima settimana?"])
+def test_parole_vuote_non_scelgono_una_scadenza_per_titolo(appello_da_tre_ricevute, frase):
+    """«Scadenze della prossima settimana» rispondeva con l'impugnazione «della sentenza» fra sei mesi."""
+    assert seguiti._seguito_scadenza(studio.norm(frase), {}) is None
+    testo, _, _ = studio.resolve(frase, {}, "")
+    assert "519/2025" not in testo
+
+
+def test_la_stessa_scadenza_da_tre_ricevute_si_dice_una_volta(appello_da_tre_ricevute):
+    testo, _, _ = seguiti._seguito_scadenza(studio.norm("quella dell'appello quando scade?"), {})
+    assert testo.count("Appello (termine breve)") == 1
+    # Le tre copie sono una scadenza sola: resta solo l'appello dell'altra pratica, la settimana dopo.
+    assert "Con lo stesso titolo ce n’è un’altra, in un’altra pratica." in testo, testo
+
+
+def test_elenco_delle_scadenze_senza_copie_e_con_la_pratica(appello_da_tre_ricevute):
+    testo, _, _ = studio.resolve(f"scadenze del {appello_da_tre_ricevute:%d/%m/%Y}", {}, "")
+    assert testo.count("Appello (termine breve)") == 1, testo
+    assert "per Rossi Mario, RG 166/2026" in testo
+    assert "notifica ricevuta" not in testo
+
+
+# ------------------------------------------------------------------ periodi detti con due date
+OGGI_25 = date(2026, 12, 25)
+
+
+@pytest.mark.parametrize(("frase", "attesa"), [
+    ("che impegni ho dal 04/01/2027 al 10/01/2027?", (date(2027, 1, 4), date(2027, 1, 10))),
+    ("scadenze dal 28/12/2026 al 3/1/2027", (date(2026, 12, 28), date(2027, 1, 3))),
+    ("udienze dal 4 gennaio al 10 gennaio", (date(2027, 1, 4), date(2027, 1, 10))),
+    ("udienze dal 28 dicembre al 6 gennaio", (date(2026, 12, 28), date(2027, 1, 6))),
+    ("scadenze fra il 4 gennaio 2027 e il 15 gennaio 2027", (date(2027, 1, 4), date(2027, 1, 15))),
+    ("scadenze fino al 10 gennaio", (OGGI_25, date(2027, 1, 10))),
+    ("udienze del 04/01/2027", (date(2027, 1, 4), date(2027, 1, 4))),
+])
+def test_periodo_con_due_date(frase, attesa):
+    """«Dal 04/01/2027 al 10/01/2027» era letto come il solo 4 gennaio (prova scritta del 25/12/2026)."""
+    assert studio.period(studio.norm(frase), OGGI_25, "impegni") == attesa
+
+
+def test_periodo_rovesciato_chiede_di_ripetere():
+    with pytest.raises(studio.Clarify):
+        studio.period(studio.norm("udienze dal 10/01/2027 al 04/01/2027"), OGGI_25, "udienze")
+
+
+# ------------------------------------------------------------------ nessuna offerta che non si possa mantenere
+def test_impegni_con_sole_scadenze_non_offrono_un_dettaglio_inesistente(lunedi_scade):
+    """«Vuole che le apra le scadenze nel dettaglio?» non aveva seguito: al «sì» Lex rispondeva «Non avevamo ancora
+    scelto cosa controllare» (prova scritta del 25/12/2026)."""
+    testo, _, _ = studio.resolve("che impegni ho la prossima settimana?", {}, "")
+    assert "?" not in testo, testo
+
+
+@pytest.mark.parametrize(("dati", "detta", "attesa"), [
+    ("Domani ha 1 udienza. Domani alle 09:30, udienza RG 12/2026, Tribunale di Bari.",
+     "Domani ha un'udienza alle 09:30 al Tribunale di Bari, RG 12/2026. Vuole che le prepari il riepilogo della pratica?",
+     "Domani ha un'udienza alle 09:30 al Tribunale di Bari, RG 12/2026."),
+    ("Domani ha 6 udienze. Domani alle 09:30, udienza RG 12/2026, Tribunale di Bari. Ce ne sono altri 5: vuole che continui?",
+     "Domani ha sei udienze: la prima alle 09:30 al Tribunale di Bari, RG 12/2026. Ce ne sono altre cinque, continuo?",
+     "Domani ha sei udienze: la prima alle 09:30 al Tribunale di Bari, RG 12/2026. Ce ne sono altri 5: vuole che continui?"),
+])
+def test_la_voce_non_aggiunge_offerte_che_non_sono_nei_dati(chiamata, monkeypatch, dati, detta, attesa):
+    """Il modello imitava l'esempio («Vuole che le prepari il riepilogo della pratica?»): un'offerta che il colloquio non
+    sa mantenere. Restano solo le domande dei dati, dette come nei dati."""
+    monkeypatch.setattr(naturale, "attivo", lambda: True)
+    monkeypatch.setattr(naturale.motori, "scegli", lambda: naturale.motori.Motore("http://ollama:11434", {}, True))
+    monkeypatch.setattr(naturale.motori, "chiama", lambda *a, **k: detta)
+    assert naturale.parla("che impegni ho domani?", dati, []) == attesa
+    assert "riepilogo della pratica" not in naturale._PARLA
+
+
+def test_domanda_a_meta_dei_dati_lascia_la_voce_com_e():
+    dati = "Quale PEC le leggo? Quella del 12/12/2026 o quella del 13/12/2026."
+    voce = "Quale vuole che le legga? Quella del 12 dicembre o quella del 13 dicembre."
+    assert naturale._domande_dei_dati(voce, dati) == voce
+
+
+def test_offerta_dei_dati_tolta_dalla_voce_si_rimette():
+    dati = "Domani ha 6 udienze. Domani alle 09:30, udienza RG 12/2026. Ce ne sono altri 5: vuole che continui?"
+    voce = "Domani ha sei udienze: la prima alle 09:30, RG 12/2026."
+    assert naturale._domande_dei_dati(voce, dati) == voce + " Ce ne sono altri 5: vuole che continui?"
+
+
+# ------------------------------------------------------------------ «vuole che continui?» → «sì»
+@pytest.fixture
+def otto_scadenze(monkeypatch):
+    oggi = datetime.now(studio.db.ROME).date()
+    voci = [(oggi + timedelta(days=2 + n), SimpleNamespace(titolo=f"Deposito memoria {n + 1}", perentorio=False,
+                                                           id_fascicolo="", descrizione=f"RG: {100 + n}/2026"))
+            for n in range(8)]
+    monkeypatch.setattr(studio.db, "allowed", lambda *_: True)
+    monkeypatch.setattr(studio.db, "appointments", lambda *_: [])
+    monkeypatch.setattr(studio.db, "deadlines", lambda start, end, *_: [(d, i) for d, i in voci if start <= d <= end])
+    return voci
+
+
+@pytest.mark.parametrize("si", ["sì", "sì grazie", "continua", "vai avanti", "certo"])
+def test_si_dopo_vuole_che_continui_prosegue_gli_impegni(chiamata, senza_modello, otto_scadenze, si):
+    """«Ce ne sono altri 13: vuole che continui?» → «sì» rispondeva «Non avevamo ancora scelto cosa controllare»."""
+    prima = chiamata.dico("che impegni ho nei prossimi 15 giorni?")
+    assert prima["text"].endswith("Ce ne sono altri 3: vuole che continui?"), prima["text"]
+    assert "deposito memoria 5" in prima["text"] and "deposito memoria 6" not in prima["text"]
+    seguito = chiamata.dico(si)
+    assert seguito["text"].startswith("Proseguo."), seguito["text"]
+    assert all(f"deposito memoria {n}" in seguito["text"] for n in (6, 7, 8))
+    assert "deposito memoria 5" not in seguito["text"] and "?" not in seguito["text"]
+
+
+def test_no_dopo_vuole_che_continui_chiude_con_garbo(chiamata, senza_modello, otto_scadenze):
+    chiamata.dico("che impegni ho nei prossimi 15 giorni?")
+    assert chiamata.dico("no grazie")["text"] == "Va bene. Mi dica pure se le serve altro."
+
+
+@pytest.mark.parametrize(("frase", "attesa"), [
+    ("che impegni ho nei prossimi 15 giorni?", (OGGI_25, date(2027, 1, 9))),
+    ("scadenze dei prossimi 30 giorni", (OGGI_25, date(2027, 1, 24))),
+    ("udienze di questo mese", (OGGI_25, date(2026, 12, 31))),
+    ("che udienze ho il mese prossimo?", (date(2027, 1, 1), date(2027, 1, 31))),
+    ("che scadenze ho a gennaio?", (date(2027, 1, 1), date(2027, 1, 31))),
+    ("udienze di febbraio 2027", (date(2027, 2, 1), date(2027, 2, 28))),
+])
+def test_periodi_detti_al_telefono(frase, attesa):
+    assert studio.period(studio.norm(frase), OGGI_25, "impegni") == attesa
+
+
+def test_nessuna_offerta_di_annotare_senza_seguito():
+    """«Vuole che glielo annoti per verificarlo?» non aveva seguito al «sì»: la voce dice solo che il dato manca."""
+    from web.services.lex_voce_naturale import lex_parlato
+
+    detta = lex_parlato("Non ho trovato dati reali sufficienti per rispondere.", OGGI_25)
+    assert detta == "Su questo nel gestionale non trovo dati registrati."
+
+
+# ------------------------------------------------------------------ «Pronto?» a metà telefonata, «Un attimo», «Dica»
+@pytest.mark.parametrize(("frase", "attesa"), [
+    ("pronto", "Sì, la sento, Avvocato. Mi dica pure."), ("mi senti", "Sì, la sento, Avvocato. Mi dica pure."),
+    ("pronto mi sente", "Sì, la sento, Avvocato. Mi dica pure."), ("ci sei", "Sì, sono qui, Avvocato. Mi dica pure."),
+    ("lex", "Sì, Avvocato, mi dica."),
+])
+def test_a_meta_telefonata_pronto_non_risaluta(frase, attesa):
+    """Dopo le prime risposte «Pronto?» o «Mi senti?» non ricevono un nuovo «Buongiorno» (telefonata del 25/12/2026)."""
+    from flask import Flask, g
+    from web.services import lex_segretaria as segretaria
+
+    with Flask(__name__).test_request_context("/"):
+        g.utente_corrente = SimpleNamespace(id="u1", username="avv", nome_completo="Mario Rossi", ruolo="AVVOCATO",
+                                            ha_permesso=lambda p: True)
+        assert segretaria.risposta_al_saluto(frase, in_corso=True) == attesa
+        assert segretaria.risposta_al_saluto("buongiorno", in_corso=True).startswith(("Buongiorno", "Buon pomeriggio", "Buonasera"))
+
+
+@pytest.mark.parametrize(("frase", "attesa"), [
+    ("un attimo", "Certo, faccia con calma."), ("aspetta un momento", "Certo, faccia con calma."),
+    ("senti", "Certo, la ascolto."), ("ti spiego meglio", "Prego, la ascolto."),
+])
+def test_pausa_detta_come_una_persona(frase, attesa):
+    from web.services.lex_filo_dialogo import _scambio_breve
+
+    assert _scambio_breve(studio.norm(frase), {})[0] == attesa
+
+
+def test_elenchi_chiedono_continua_dando_del_lei():
+    import inspect
+
+    assert "Di’ “continua”" not in inspect.getsource(studio)
+    assert studio._CONTINUA == " Dica “continua” per proseguire."
+
+
+@pytest.mark.parametrize("frase", ["ne parliamo dopo", "aspetta un momento per favore", "non adesso ne parliamo dopo",
+                                   "lasciami spiegare", "torno subito"])
+def test_pause_non_vanno_al_modello(frase):
+    """«Ne parliamo dopo» detto al telefono finiva al modello, che lo leggeva come «la giornata di oggi» (25/12/2026)."""
+    from web.services import lex_segretaria as segretaria
+
+    assert studio._da_capire(frase, {}, segretaria) is False

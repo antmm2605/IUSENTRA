@@ -27,7 +27,7 @@ def giornata(day):
         try:
             answer, source, follow = resolve(f"pec {day}", {}, "")
             if follow.get("more"):
-                answer = answer.replace("Di’ “continua” per proseguire.", f"Per approfondire chieda le PEC di {day}.")
+                answer = answer.replace("Dica “continua” per proseguire.", f"Per approfondire chieda le PEC di {day}.")
             sections.append(answer)
             sources.append(source)
         except (Clarify, PermissionError, db.TooMany, OSError, RuntimeError):
@@ -263,6 +263,11 @@ def _colloquio(question, state, opened):
     return text, source, after
 
 
+_SI_CONTINUA = frozenset({"si", "si grazie", "si si", "si prego", "certo", "certamente", "va bene", "prosegui",
+                          "prosegua", "continui", "vai avanti", "vada avanti", "si continua", "si continui",
+                          "si prosegui", "si vai avanti", "avanti", "gli altri", "le altre"})
+
+
 def _turno(question, state, opened):
     q = norm(question)
     if state.get("atto_non_trovato") and not rg(question):
@@ -459,6 +464,12 @@ def _turno(question, state, opened):
          "mi ricordi la controparte": "controparte", "abbiamo ricevuto nuove pec": "pec in arrivo",
          "ci sono pec da leggere": "pec non lette", "quali sono i prossimi impegni": "appuntamenti"
          }.get(q, q)
+    # «Sì» dopo «Ce ne sono altri 13: vuole che continui?» prosegue l'elenco; «no» lo chiude (25/12/2026: il sì
+    # riceveva «Non avevamo ancora scelto cosa controllare»).
+    if state.get("more") and q in _SI_CONTINUA:
+        q = "continua"
+    elif state.get("more") and q in {"no", "no grazie", "basta cosi", "basta", "va bene cosi"}:
+        return "Va bene. Mi dica pure se le serve altro.", "", {k: v for k, v in state.items() if k not in {"more", "offset"}}
     # «Sì» dopo «Intende Rossi Mario?» sceglie l'unico cliente proposto: lo decide il colloquio.
     if (q in {"si", "si grazie", "certamente", "va bene", "procedi", "controlla pure", "no", "no grazie"}
             and not state.get("offer") and len(state.get("choices") or []) != 1):

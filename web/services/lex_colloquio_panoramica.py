@@ -243,6 +243,9 @@ def _agenda(q, state):
         # «Che impegni ho…», «cosa ho in agenda…»: risponde il colloquio con udienze, appuntamenti e scadenze insieme
         # (24/12/2026: qui si contavano solo udienze e appuntamenti e tre scadenze perentorie diventavano «nessun impegno»).
         return None
+    if not db.allowed("agenda.leggi"):
+        # Senza il permesso dell'agenda risponde il colloquio, che dice cosa si può leggere (revisione 25/12/2026).
+        return None
     from web.services.lex_colloquio_studio import Clarify, period
 
     try:

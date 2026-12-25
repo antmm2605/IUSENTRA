@@ -23,7 +23,8 @@ function Dato({ etichetta, valore }: { etichetta: string; valore: string }) {
   return <><dt>{etichetta}</dt><dd>{valore}</dd></>
 }
 
-function TestoMessaggio({ corpo }: { corpo: string }) {
+/** Il testo del messaggio PEC, chiuso: consegna, campi della comunicazione, avvertenze e testo integrale. */
+export function TestoMessaggioPec({ corpo }: { corpo: string }) {
   const { consegna, campi, avvertenze } = formattaTestoPec(corpo)
   return (
     <details className="iu-pec-canc__testo">
@@ -95,7 +96,7 @@ export function PecCancelleriaDettaglio({ profilo, allegati, testo: corpo, onLeg
         </details>
       ) : null}
 
-      {corpo ? <TestoMessaggio corpo={corpo}/> : null}
+      {corpo ? <TestoMessaggioPec corpo={corpo}/> : null}
     </div>
   )
 }

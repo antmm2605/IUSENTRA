@@ -3800,8 +3800,8 @@ def build_telematico_runtime(
             status_text = "Canale diretto verificato"
             environment_label = "Produzione verificata"
         elif demo_mode:
-            status_text = "Modalita demo / fallback"
-            environment_label = "Simulazione / compatibilita"
+            status_text = "Modalità dimostrativa: nessun accesso PST configurato"
+            environment_label = "Simulazione"
         elif pkcs11_mode:
             status_text = "Accesso via Local Signer / Aruba Key"
             environment_label = "Produzione guidata via browser locale"

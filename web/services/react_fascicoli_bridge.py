@@ -7,6 +7,8 @@ lettura tramite API React, scritture demandate ai servizi Flask già auditati.
 from __future__ import annotations
 
 from web.services.agenda_note_sostitutive import agenda_readings
+from web.services.portale_documenti_acquisiti import DocumentiAcquisiti, chiave_nome, documento_dal_portale
+from web.services.fascicolo_pec_cancelleria import messaggi_cancelleria
 
 from copy import deepcopy
 
@@ -1765,7 +1767,9 @@ def _fascicolo_party_from_title(fascicolo: Any) -> str:
     title = practice or _text(getattr(fascicolo, "titolo", ""))
     match = re.split(r"\s+c(?:\.|ontro)?\s+", title, maxsplit=1, flags=re.IGNORECASE)
     candidate = match[0].strip(" -:") if match else title.strip(" -:")
-    return candidate if candidate and candidate.casefold() != title.casefold() else candidate
+    # Solo un titolo nella forma delle parti («Rossi c. Bianchi») indica il cliente: un titolo con ufficio,
+    # ruolo o descrizione della pratica non è un nome (25/12/2026).
+    return candidate if len(match) > 1 and candidate else ""
 
 
 def _fascicolo_client_label(fascicolo: Any) -> str:
@@ -8087,12 +8091,7 @@ def _notifica_portal_acquisition_href(fascicolo: Any, release: dict[str, Any] | 
 
 
 def _normalise_office_document_name(value: Any) -> str:
-    raw = _text(value).lower()
-    if raw.endswith(".pdf.p7m"):
-        raw = raw[:-4]
-    elif raw.endswith(".p7m") and ".pdf" not in raw:
-        raw = raw[:-4]
-    return re.sub(r"[^a-z0-9]+", "", raw)
+    return chiave_nome(value)
 
 
 def _office_pec_messages() -> list[Any]:
@@ -8641,10 +8640,11 @@ def _document_catalog_from_saved_type(doc: Any) -> DocumentCatalogClassification
 def _documents(fascicolo: Any, *, gestore_fascicoli: Any | None = None, solo_inventario: bool = False) -> list[dict[str, Any]]:
     fid = _text(getattr(fascicolo, "id", ""))
     out = []
-    local_portal_refs: set[tuple[str, str]] = set()
-    local_document_hashes: set[str] = set()
-    local_document_name_keys: set[str] = set()
     depositi = getattr(fascicolo, "depositi_pct", []) or []
+    depositi_del_portale = {
+        _text(getattr(deposito, "id", "")) for deposito in depositi
+        if _text(getattr(deposito, "id", "")) and getattr(deposito, "documenti_portale", None)
+    }
     id_depositi_portale = {
         _text(getattr(deposito, "id", "")): _text(getattr(deposito, "id_deposito_esterno", ""))
         for deposito in depositi if _text(getattr(deposito, "id", ""))
@@ -8707,10 +8707,6 @@ def _documents(fascicolo: Any, *, gestore_fascicoli: Any | None = None, solo_inv
                 params.extend([("single_document", "1"), ("non_duplicare_documenti", "1")])
         query = "&".join(f"{quote(key)}={quote(value)}" for key, value in params if value)
         return f"{base}?{query}#acquisizione-portale" if query else f"{base}#acquisizione-portale"
-
-    def _portal_ref(field: str, value: Any) -> tuple[str, str] | None:
-        text = _text(value)
-        return (field, text) if text else None
 
     def _signature_state(doc: Any, *display_names: Any) -> dict[str, Any]:
         fallback_signed = document_has_real_digital_signature(doc) and not document_has_signed_container(
@@ -8872,27 +8868,6 @@ def _documents(fascicolo: Any, *, gestore_fascicoli: Any | None = None, solo_inv
             _text(tag).casefold() for tag in (getattr(doc, "tags", []) or [])
         }:
             display_type = "Comunicazione / ricevuta"
-        for value in (
-            getattr(doc, "nome", ""),
-            getattr(doc, "nome_originale", ""),
-            getattr(doc, "nome_portale", ""),
-            getattr(doc, "percorso", ""),
-        ):
-            name_key = _normalise_office_document_name(value)
-            if name_key:
-                local_document_name_keys.add(name_key)
-        for attr in ("hash_contenuto_sha256", "hash_sha256"):
-            digest = _text(getattr(doc, attr, "")).lower()
-            if digest:
-                local_document_hashes.add(digest)
-        for ref in (
-            _portal_ref("id_documento", getattr(doc, "id_documento_portale", "")),
-            _portal_ref("id_cat", getattr(doc, "id_cat_portale", "")),
-            _portal_ref("id_repeatto", getattr(doc, "id_repeatto_portale", "")),
-            _portal_ref("msg_id", getattr(doc, "msg_id_portale", "")),
-        ):
-            if ref:
-                local_portal_refs.add(ref)
         out.append(
             {
                 "_sortAt": _parse_datetime(
@@ -8926,6 +8901,7 @@ def _documents(fascicolo: Any, *, gestore_fascicoli: Any | None = None, solo_inv
                 "statusTone": "warning" if signature_state["needs_refresh"] else ("success" if signed else "warning"),
                 "source": _source_label_for_document(doc),
                 "portalName": _clean_document_filename(getattr(doc, "nome_portale", "")) or (_clean_document_filename(getattr(doc, "nome_originale", "")) if not _technical_filename(getattr(doc, "nome_originale", "")) else ""),
+                "fromPortal": documento_dal_portale(doc, depositi_del_portale),
                 "portalClass": _portal_class_for_document(doc),
                 "portalSender": _text(getattr(doc, "mittente_portale", "")),
                 "portalDate": _date_label_optional(getattr(doc, "data_deposito_portale", "")),
@@ -8966,27 +8942,15 @@ def _documents(fascicolo: Any, *, gestore_fascicoli: Any | None = None, solo_inv
         )
 
     seen_portal_docs: set[tuple[str, str, str]] = set()
+    acquisiti = DocumentiAcquisiti(local_documents)
     for dep in depositi:
         dep_id = _text(getattr(dep, "id", ""))
         for index, row in enumerate(getattr(dep, "documenti_portale", []) or []):
             if not isinstance(row, dict):
                 continue
-            ref_candidates = [
-                _portal_ref("id_documento", row.get("id_documento") or row.get("id_documento_portale")),
-                _portal_ref("id_cat", row.get("id_cat")),
-                _portal_ref("id_repeatto", row.get("id_repeatto")),
-                _portal_ref("msg_id", row.get("msg_id")),
-            ]
-            refs = {ref for ref in ref_candidates if ref}
-            if refs & local_portal_refs:
-                continue
-            row_name_key = _normalise_office_document_name(row.get("nome"))
-            row_hash = _text(row.get("sha256") or row.get("hash_sha256") or row.get("hash")).lower()
-            if row_hash and row_hash in local_document_hashes:
-                continue
-            # Il nome è un ripiego per i cataloghi storici senza identificativi.
-            # Un atto identificato può avere lo stesso nome di un altro già acquisito.
-            if not refs and row_name_key and row_name_key in local_document_name_keys:
+            # Già nel fascicolo: identificativo, impronta, stesso nome nella stessa busta o, per i soli
+            # cataloghi storici senza identificativi, stesso nome (web/services/portale_documenti_acquisiti.py).
+            if acquisiti.documento_di(row, dep_id):
                 continue
             name = _text(row.get("nome"), "Documento ufficiale")
             portal_identifier = _text(row.get("id_documento") or row.get("id_cat") or row.get("id_repeatto") or row.get("msg_id"))
@@ -9018,6 +8982,7 @@ def _documents(fascicolo: Any, *, gestore_fascicoli: Any | None = None, solo_inv
                     "statusTone": "info",
                     "source": source,
                     "portalName": name,
+                    "fromPortal": False,
                     "portalClass": _text(row.get("tipo_atto") or row.get("tipo")),
                     "portalSender": _text(row.get("mittente")),
                     "portalDate": _date_label_optional(row.get("data_deposito") or row.get("data_documento")),
@@ -9557,6 +9522,7 @@ def _deposits(fascicolo: Any) -> list[dict[str, Any]]:
     out = []
     seen: set[tuple[str, ...]] = set()
     fid = quote(_text(getattr(fascicolo, "id", "")), safe="")
+    acquisiti = DocumentiAcquisiti(getattr(fascicolo, "documenti", []) or [])
     for dep in depositi_da_archivio(fascicolo):
         did = _text(getattr(dep, "id", ""), f"deposito-{len(out)}")
         encoded_did = quote(did, safe="")
@@ -9565,6 +9531,7 @@ def _deposits(fascicolo: Any) -> list[dict[str, Any]]:
         for doc in getattr(dep, "documenti_portale", []) or []:
             if not isinstance(doc, dict):
                 continue
+            locale = acquisiti.documento_di(doc, getattr(dep, "id", ""))
             portal_docs.append(
                 {
                     "_sortAt": _parse_datetime(doc.get("data_deposito") or doc.get("data_documento")),
@@ -9572,7 +9539,8 @@ def _deposits(fascicolo: Any) -> list[dict[str, Any]]:
                     "type": _text(doc.get("tipo"), "Documento"),
                     "date": _date_label(doc.get("data_deposito") or doc.get("data_documento")),
                     "sender": _text(doc.get("mittente")),
-                    "imported": bool(doc.get("gia_importato") or doc.get("local_doc_id")),
+                    "imported": bool(doc.get("gia_importato") or locale),
+                    "localDocumentId": locale,
                     "available": bool(doc.get("disponibile", True)),
                 }
             )
@@ -10190,13 +10158,14 @@ def build_react_fascicolo_detail_payload(
     from pct.practice_engine.fase_deposito import fase_deposito
 
     fase_deposito_corrente = fase_deposito(fascicolo)
+    cancelleria_messages = messaggi_cancelleria(fascicolo)
     quick_counts = {
         "profilo": len(_profile(fascicolo, apps=apps, studio_avvocato_titolare=studio_avvocato_titolare)),
         "documenti": len(getattr(fascicolo, "documenti", []) or []),
         "attivita": len(visible_activity_records),
         "eventi_tecnici": len(technical_activity_records),
         "udienze_scadenze": len(scadenze) + len(apps),
-        "comunicazioni": len(visible_deposits) + len(notification_communication_ids),
+        "comunicazioni": len(visible_deposits) + len(notification_communication_ids) + len(cancelleria_messages),
         "istanze": len(visible_requests),
         "relata_notifica": relata_count,
     }
@@ -10465,6 +10434,7 @@ def build_react_fascicolo_detail_payload(
         "documentPresidio": document_presidio,
         "operationalPresidio": operational_presidio,
         "deposits": visible_deposits if load_deposits else [],
+        "cancelleriaMessages": cancelleria_messages if load_deposits else [],
         "requests": requests,
         "participantCorrections": participant_correction_sources(parti, fid) if load_deposits else [],
         "parties": parties,

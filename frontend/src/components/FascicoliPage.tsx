@@ -93,6 +93,8 @@ import {
 import { Badge, Button, Panel } from './dashboard'
 import { ContropartiRegistriField, type ControparteCandidata } from '../features/fascicoli/ContropartiRegistriField'
 import { DocumentoOriginePec } from '../features/fascicoli/DocumentoOriginePec'
+import { TestoMessaggioPec } from '../features/comunicazioni/PecCancelleriaDettaglio'
+import { fraseDelRegistro } from '../features/comunicazioni/testoPec'
 import { FloatingLex } from './FloatingLex'
 import { SyncedTopScrollbar } from './SyncedTopScrollbar'
 import { PagoPaAvvisiPanel } from './PagoPaAvvisiPanel'
@@ -5754,7 +5756,7 @@ function conservaSezioniCaricate(payload: FascicoloDetailData, current: Fascicol
   if (loaded.has('attivita')) { next.activities = current.activities; next.technicalEvents = current.technicalEvents; next.requests = current.requests }
   if (loaded.has('scadenze')) { next.deadlines = current.deadlines; next.appointments = current.appointments; next.documentPresidio = current.documentPresidio }
   if (loaded.has('scadenze') || loaded.has('depositi') || loaded.has('relata')) next.operationalPresidio = current.operationalPresidio
-  if (loaded.has('depositi')) next.deposits = current.deposits
+  if (loaded.has('depositi')) { next.deposits = current.deposits; next.cancelleriaMessages = current.cancelleriaMessages }
   if (loaded.has('depositi') || loaded.has('regia')) next.depositCatalog = current.depositCatalog
   if (loaded.has('regia')) next.regia = current.regia
   if (loaded.has('relata')) next.notificationRelata = current.notificationRelata
@@ -10269,7 +10271,7 @@ function DetailPage({ id }:{id:string}) {
     : unaVoltaPerContenuto(data.documents.filter(isNotificationCommunicationDocument))
   const comunicazioniRows = data.deposits.filter((dep) => !isCancelleriaCommunication(dep))
   const cancelleriaRows = data.deposits.filter(isCancelleriaCommunication)
-  const communicationTotal = notificationCommunicationDocuments.length + comunicazioniRows.length + cancelleriaRows.length
+  const communicationTotal = notificationCommunicationDocuments.length + comunicazioniRows.length + cancelleriaRows.length + data.cancelleriaMessages.length
   const displayedCommunicationTotal = lazyStatus.depositi === 'loaded' && lazyStatus.documenti === 'loaded'
     ? communicationTotal
     : data.quickCounts.comunicazioni ?? communicationTotal
@@ -10306,6 +10308,7 @@ function DetailPage({ id }:{id:string}) {
           documentPresidio: section === 'scadenze' ? payload.documentPresidio : current.documentPresidio,
           operationalPresidio: section === 'scadenze' || section === 'depositi' || section === 'relata' ? payload.operationalPresidio : current.operationalPresidio,
           deposits: section === 'depositi' ? payload.deposits : current.deposits,
+          cancelleriaMessages: section === 'depositi' ? payload.cancelleriaMessages : current.cancelleriaMessages,
           depositCatalog: section === 'depositi' || section === 'regia' ? payload.depositCatalog : current.depositCatalog,
           regia: section === 'regia' ? payload.regia : current.regia,
           notificationRelata: section === 'relata' ? payload.notificationRelata : current.notificationRelata,
@@ -10760,7 +10763,7 @@ function DetailPage({ id }:{id:string}) {
             ) : <p className="iu-empty" role="status">Apertura del presidio notifica…</p>}
             <div className="iu-fas-comm-dep-grid">
               <div className="iu-fas-comm-column">
-                <Panel title="Comunicazioni" icon={<Mail size={17}/>} count={notificationCommunicationDocuments.length + comunicazioniRows.length}>
+                <Panel title="Comunicazioni" icon={<Mail size={17}/>} count={notificationCommunicationDocuments.length + comunicazioniRows.length + data.cancelleriaMessages.length}>
                   <div className="iu-fas-comm-list">
                     {lazyStatus.depositi === 'loading' || lazyStatus.documenti === 'loading' ? <p className="iu-empty">Caricamento comunicazioni...</p> : null}
                     {notificationCommunicationDocuments.map((doc) => (
@@ -10770,6 +10773,14 @@ function DetailPage({ id }:{id:string}) {
                         <span>{[doc.portalDate || doc.documentDate || doc.uploadedAt, doc.source, doc.size].filter(Boolean).join(' - ')}</span>
                         <small>{notificationCommunicationDetail(doc, data.notificationRelata.status === 'riscontri_storici')}</small>
                         {doc.actions.preview ? <a className="iu-fas-inline-link" href={doc.actions.preview} onClick={(event) => { event.preventDefault(); setPreviewDoc({ name: doc.name, url: doc.actions.preview, downloadUrl: doc.actions.download }) }}><Eye size={14}/> Visualizza</a> : null}
+                      </article>
+                    ))}
+                    {data.cancelleriaMessages.map((pec) => (
+                      <article className="iu-fas-comm-row" key={`pec-canc-${pec.id}`}>
+                        <Badge tone="info">PEC di cancelleria</Badge>
+                        <strong>{fraseDelRegistro(pec.subject) || 'Comunicazione di cancelleria'}</strong>
+                        <span>{[pec.date, pec.sender].filter(Boolean).join(' - ')}</span>
+                        {pec.text ? <TestoMessaggioPec corpo={pec.text}/> : pec.description ? <small>{pec.description}</small> : null}
                       </article>
                     ))}
                     {comunicazioniRows.map((dep) => (
@@ -10783,7 +10794,7 @@ function DetailPage({ id }:{id:string}) {
                         <DepositReceiptActions dep={dep} onDone={refreshDetail} onError={failDetail}/>
                       </article>
                     ))}
-                    {lazyStatus.depositi === 'loaded' && lazyStatus.documenti === 'loaded' && !notificationCommunicationDocuments.length && !comunicazioniRows.length ? <p className="iu-empty">Nessuna comunicazione PEC collegata al fascicolo.</p> : null}
+                    {lazyStatus.depositi === 'loaded' && lazyStatus.documenti === 'loaded' && !notificationCommunicationDocuments.length && !comunicazioniRows.length && !data.cancelleriaMessages.length ? <p className="iu-empty">Nessuna comunicazione PEC collegata al fascicolo.</p> : null}
                     {lazyStatus.depositi === 'idle' && lazyStatus.documenti === 'idle' ? <p className="iu-empty">Apri la sezione per caricare comunicazioni PEC e prove notifica del fascicolo.</p> : null}
                   </div>
                 </Panel>

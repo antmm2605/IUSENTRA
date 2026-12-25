@@ -1435,6 +1435,14 @@ def build_fascicoli_runtime(
             deduplica_per_nome=deduplica_per_nome,
         )
         percorso_doc = str(gf.percorso_documento(id_fasc, doc.id))
+        # Prima il registro delle letture: un documento già presente con contenuto aggiornato (atto del
+        # portale riscaricato) ha una nuova impronta, e l'OCR accoda solo la fonte corrente.
+        try:
+            from web.services.registro_letture_runtime import documento_aggiornato
+
+            documento_aggiornato(id_fasc, doc)
+        except Exception as exc:  # il registro non deve mai bloccare il caricamento
+            app.logger.debug("Registro letture non aggiornato per %s: %s", id_fasc, exc)
         _accoda_ocr(
             percorso=percorso_doc,
             hash_sha256=doc.hash_sha256,
@@ -1444,12 +1452,6 @@ def build_fascicoli_runtime(
             tipo_doc=tipo_doc.value,
             index_path=app.config["SEARCH_INDEX"],
         )
-        try:
-            from web.services.registro_letture_runtime import documento_aggiornato
-
-            documento_aggiornato(id_fasc, doc)
-        except Exception as exc:  # il registro non deve mai bloccare il caricamento
-            app.logger.debug("Registro letture non aggiornato per %s: %s", id_fasc, exc)
         return doc
 
     def _leggi_staging_documenti_portale(fasc: Fascicolo) -> tuple[list[dict], Path]:

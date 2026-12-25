@@ -192,20 +192,16 @@ def test_preventivo_wizard_react_layout_operativo_e_fullscreen_governati():
     assert ".iu-pwiz-money-grid > div" in styles
     assert "grid-template-columns: minmax(0, 1fr);" in styles
 
-def test_preventivo_wizard_react_e_fallback_legacy_smoke(tmp_path: Path):
+def test_preventivo_wizard_solo_react_anche_con_il_vecchio_parametro_legacy(tmp_path: Path):
+    """Pagine Jinja dello studio eliminate (decisione del 10/11/2026): ?_legacy=1 non apre una vista classica."""
     _app_obj, client = _logged_client(tmp_path)
 
-    react_response = client.get("/preventivi/wizard")
-    legacy_response = client.get("/preventivi/wizard?_legacy=1")
-
-    assert react_response.status_code == 200
-    react_html = react_response.get_data(as_text=True)
-    assert '<html lang="it" class="react-shell-document">' in react_html
-    assert 'id="root"' in react_html
-    assert legacy_response.status_code == 200
-    legacy_html = legacy_response.get_data(as_text=True)
-    assert "Preventivo guidato" in legacy_html
-    assert 'id="root"' not in legacy_html
+    for indirizzo in ("/preventivi/wizard", "/preventivi/wizard?_legacy=1"):
+        risposta = client.get(indirizzo)
+        assert risposta.status_code == 200, indirizzo
+        html = risposta.get_data(as_text=True)
+        assert '<html lang="it" class="react-shell-document">' in html, indirizzo
+        assert 'id="root"' in html, indirizzo
 
 
 def test_preventivo_wizard_react_calcola_ads_con_voci_manuali_e_accessori(tmp_path: Path):

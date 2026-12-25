@@ -77,14 +77,14 @@ Regole ferme: usa solo i fatti dei DATI; non aggiungere date, orari, numeri, nom
 mantieni ogni «termine perentorio» e ogni negazione; non dire «secondo i dati» e non usare elenchi puntati.
 Leggi a voce TUTTI gli elementi dei DATI, uno per uno, con giorno, orario, numero di ruolo e nome: l'avvocato
 vuole ascoltare il dettaglio completo, non solo il riassunto.
-Chiudi con una breve domanda solo se offre un passo utile (aprire, leggere, continuare); non chiedere mai di confermare
-ciò che hai detto e, se non c'è nulla da approfondire, chiudi senza domanda.  Scrivi in italiano corretto.
+Non fare domande né offerte che non sono nei DATI: se i DATI finiscono con una domanda, chiudi con quella domanda;
+altrimenti chiudi senza domanda. Scrivi in italiano corretto.
 
 Esempio.
 DATI: Domani ha 1 udienza e 1 scadenza. Domani alle 09:30, udienza RG 12/2026, Tribunale di Bari. Domani, scade
 memoria per Anna Neri, RG 12/2026, termine perentorio.
 Risposta: Domani ha un'udienza alle 09:30 al Tribunale di Bari, RG 12/2026. Nella stessa causa scade anche la memoria
-di Anna Neri, ed è un termine perentorio. Vuole che le prepari il riepilogo della pratica?"""
+di Anna Neri, ed è un termine perentorio."""
 
 
 def attivo() -> bool:
@@ -240,6 +240,41 @@ def _senza_attacco(voce: str) -> str:
     return resto[:1].upper() + resto[1:] if resto else voce
 
 
+# Prime parole che si possono scrivere minuscole dopo «Sì,» o «No,»; un nome proprio resta maiuscolo dopo «No.».
+_MINUSCOLA_SICURA = frozenset("""lunedì martedì mercoledì giovedì venerdì sabato domenica oggi domani dopodomani
+stamattina stasera questa questo la il lo le gli un una uno ha non c'è ci scade scadono alle nella nel per in è
+risulta risultano""".split())
+
+
+def _domande_dei_dati(voce: str, dati: str) -> str:
+    """Solo le domande dei dati, dette come nei dati: un'offerta inventata dal modello («vuole che le prepari il
+    riepilogo?») il colloquio non la saprebbe mantenere al «sì» (25/12/2026).
+
+    Dati che finiscono con una domanda: la voce chiude con quella domanda. Dati senza domande: la voce non ne fa.
+    Una domanda a metà dei dati (una scelta fra più voci) lascia la voce com'è.
+    """
+    frasi = [f for f in re.split(r"(?<=[.!?])\s+", voce.strip()) if f]
+    tenute = [f for f in frasi if not f.endswith("?")]
+    if not tenute:
+        return voce
+    if dati.rstrip().endswith("?"):
+        domanda = re.findall(r"[^.?!]*\?", dati)[-1].strip()
+        return " ".join(tenute + [domanda[:1].upper() + domanda[1:]])
+    return " ".join(tenute) if "?" not in dati else voce
+
+
+def _con_risposta(voce: str, dati: str) -> str:
+    """Il «Sì» o il «No» con cui comincia la risposta scritta resta anche nella voce: una persona risponde prima sì o no
+    («E lunedì ho tempo?» → «No, lunedì 28 scade…»; prova a voce h3 del 25/12/2026). Viene dai dati, non dal modello."""
+    risposta = re.match(r"(Sì|No),\s", dati)
+    if not risposta or re.match(r"(?:sì|si|no)\b", voce, re.IGNORECASE):
+        return voce
+    prima = voce.split(maxsplit=1)[0].strip(",.:;").lower() if voce.split() else ""
+    if prima in _MINUSCOLA_SICURA:
+        return f"{risposta.group(1)}, {voce[:1].lower()}{voce[1:]}"
+    return f"{risposta.group(1)}. {voce}"
+
+
 def _fedele(voce: str, dati: str, domanda: str) -> bool:
     """La voce dice solo ciò che i dati dicono: numeri, nomi, «perentorio» e negazioni."""
     fonte = f"{dati} {domanda}"
@@ -340,5 +375,5 @@ def parla(domanda: str, dati: str, storia: list, liberi=()) -> str | None:
     if not voce or not _fedele(voce, dati, domanda):
         _log.info("Voce naturale di Lex scartata dalla guardia dei fatti")
         return None
-    return voce
+    return _con_risposta(_domande_dei_dati(voce, dati), dati)
 

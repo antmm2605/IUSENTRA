@@ -169,10 +169,24 @@ _SALUTI = (r"(?:(?:buongiorno|buon giorno|buonasera|buona sera|buon pomeriggio|c
 _COME_VA = r"(?:come va|come stai|come sta|come andiamo|tutto bene|tutto a posto|come ti va)(?: lex| oggi)*"
 
 
-def risposta_al_saluto(domanda_normalizzata: str, quando: datetime | None = None) -> str:
+_PRESENZA = re.compile(r"(?:(?:pronto|mi sente|mi senti|mi sente bene|mi senti bene|c e nessuno|ci sei|ci sei ancora|"
+                       r"sei li|sei ancora li|lex)\s*)+")
+
+
+def risposta_al_saluto(domanda_normalizzata: str, quando: datetime | None = None, in_corso: bool = False) -> str:
     """«Buongiorno», «pronto», «ciao Lex», «come va?» detti dall'avvocato durante la chiamata: si risponde come al
-    telefono."""
+    telefono.
+
+    A telefonata avviata (``in_corso``) «Pronto?», «Mi senti?», «Ci sei?» o «Lex?» chiedono se Lex c'è ancora: una
+    persona risponde «Sì, la sento» e non saluta di nuovo (telefonata del 25/12/2026).
+    """
     q = domanda_normalizzata
+    if in_corso and _PRESENZA.fullmatch(q):
+        if re.fullmatch(r"(?:lex\s*)+", q):
+            return f"Sì{titolo()}, mi dica."
+        if re.search(r"\b(?:ci sei|sei (?:ancora )?li)\b", q):
+            return f"Sì, sono qui{titolo()}. Mi dica pure."
+        return f"Sì, la sento{titolo()}. Mi dica pure."
     saluti = re.fullmatch(rf"{_SALUTI}+(?:\s*{_COME_VA})?", q)
     if not saluti and re.fullmatch(rf"(?:{_SALUTI})*{_COME_VA}", q):
         return f"Bene, grazie{titolo()}. Mi dica pure."

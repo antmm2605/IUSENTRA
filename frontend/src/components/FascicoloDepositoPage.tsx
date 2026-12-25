@@ -5729,8 +5729,12 @@ function buildPortalCatalogRows(data: FascicoloDetailData): PortalCatalogRow[] {
     if (!id || rows.some((item) => item.id === id)) return
     rows.push({ ...row, id, role: role.label, tone: role.tone })
   }
+  // Ogni atto compare una volta: quello già acquisito resta nella riga della sua busta; i documenti
+  // scaricati dal portale senza riga nel catalogo si aggiungono dopo (25/12/2026).
+  const acquisiti = new Set<string>()
   for (const dep of data.deposits) {
     for (const doc of dep.portalDocuments) {
+      if (doc.localDocumentId) acquisiti.add(doc.localDocumentId)
       add({
         name: doc.name || 'Documento ufficiale',
         type: doc.type || dep.actType || 'Documento',
@@ -5742,7 +5746,7 @@ function buildPortalCatalogRows(data: FascicoloDetailData): PortalCatalogRow[] {
       }, `deposito-${dep.id}`)
     }
   }
-  for (const doc of data.documents.filter(isPortalAcquiredDocument)) {
+  for (const doc of data.documents.filter((doc) => doc.fromPortal && !acquisiti.has(doc.id))) {
     add({
       name: doc.portalName || doc.name || 'Documento ufficiale',
       type: doc.portalClass || doc.type || 'Documento',

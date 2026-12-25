@@ -34,7 +34,7 @@ def test_risposte_del_colloquio_dette_come_al_telefono(scritto, parlato):
 def test_elenco_udienze_parlato_con_conteggio_e_orari():
     scritto = ("Udienze in agenda dal 14/12/2026 al 20/12/2026, escluse le trattazioni scritte: 2. "
                "15/12/2026 alle 09:30, RG 123/2024, Tribunale di Bari. 17/12/2026 alle 11:00, Rossi c. Bianchi. "
-               "Di’ “continua” per proseguire.")
+               "Dica “continua” per proseguire.")
     assert colloquio_parlato(scritto, OGGI) == (
         "Questa settimana ha due udienze in agenda, esclusi i procedimenti a trattazione scritta. "
         "Martedì 15 dicembre alle 9 e 30, RG 123/2024, Tribunale di Bari. Oggi alle 11, Rossi contro Bianchi. "

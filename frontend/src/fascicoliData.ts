@@ -426,6 +426,8 @@ export type FascicoloDocument = {
   portalMessageId: string
   portalDepositId: string
   portalParentId: string
+  /** Documento del fascicolo scaricato da un portale telematico (non la riga «da acquisire» del catalogo). */
+  fromPortal: boolean
   catalogRole: string
   catalogLabel: string
   catalogSection: string
@@ -525,6 +527,17 @@ export type FascicoloDepositReceiptStep = {
   tone: Tone
 }
 
+/** PEC della cancelleria registrata nel fascicolo (attività COMUNICAZIONE_CANCELLERIA). */
+export type FascicoloCancelleriaMessage = {
+  id: string
+  date: string
+  subject: string
+  sender: string
+  text: string
+  description: string
+  uid: string
+}
+
 export type FascicoloDeposit = {
   id: string
   timestamp: string
@@ -545,7 +558,7 @@ export type FascicoloDeposit = {
   externalId: string
   mainFile: string
   documentsCount: number
-  portalDocuments: Array<{ name: string; type: string; date: string; sender: string; imported: boolean; available: boolean }>
+  portalDocuments: Array<{ name: string; type: string; date: string; sender: string; imported: boolean; localDocumentId: string; available: boolean }>
   simulated: boolean
   receiptSteps: FascicoloDepositReceiptStep[]
   checkReceiptsAction: string
@@ -1113,6 +1126,7 @@ export type FascicoloDetailData = {
   documentPresidio: FascicoloDocumentPresidio
   operationalPresidio: FascicoloOperationalPresidio
   deposits: FascicoloDeposit[]
+  cancelleriaMessages: FascicoloCancelleriaMessage[]
   requests: FascicoloActivity[]
   participantCorrections: Array<{linkId: string; subjectId: string; name: string; role: string; taxCode: string; editHref: string; unlinkAction: string; revision: string}>
   parties: FascicoloParty[]
@@ -1610,7 +1624,7 @@ export const emptyFascicoloDetail: FascicoloDetailData = {
     hasConflicts: false, documentSyncEnabled: false,
     eventsSyncEnabled: false, complianceControlsEnabled: true, archiveReady: false,
   },
-  quickCounts: {}, lexIndexing: { total_documents: 0, ready: 0, queued: 0, indexing: 0, errors: 0, stale: 0, not_indexed: 0, archived: 0, last_indexed_at: null, status: 'ready', warnings: [] }, profile: [], documents: [], activities: [], technicalEvents: [], deadlines: [], appointments: [], documentPresidio: emptyDocumentPresidio, operationalPresidio: emptyOperationalPresidio, deposits: [], requests: [], participantCorrections: [], parties: [], history: [],
+  quickCounts: {}, lexIndexing: { total_documents: 0, ready: 0, queued: 0, indexing: 0, errors: 0, stale: 0, not_indexed: 0, archived: 0, last_indexed_at: null, status: 'ready', warnings: [] }, profile: [], documents: [], activities: [], technicalEvents: [], deadlines: [], appointments: [], documentPresidio: emptyDocumentPresidio, operationalPresidio: emptyOperationalPresidio, deposits: [], cancelleriaMessages: [], requests: [], participantCorrections: [], parties: [], history: [],
   economics: [], sentenzeEconomiche: null, workflow: [], notificationRelata: emptyNotificationRelata, telematic: [], quality: [],
   depositOffice: emptyDepositOffice,
   depositCatalog: emptyDepositCatalog,
@@ -1732,6 +1746,19 @@ function paymentStatusOrEmpty(value: unknown): FascicoloPaymentStatus | '' {
   const raw = text(value)
   if (!raw) return ''
   return normalizePaymentStatus(raw)
+}
+
+function normalizeCancelleriaMessage(value: unknown): FascicoloCancelleriaMessage {
+  const row = isRecord(value) ? value : {}
+  return {
+    id: text(row.id),
+    date: text(row.date),
+    subject: text(row.subject),
+    sender: text(row.sender),
+    text: text(row.text),
+    description: text(row.description),
+    uid: text(row.uid),
+  }
 }
 
 function normalizePaymentHistory(value: unknown): FascicoloPaymentHistoryItem[] {
@@ -2649,6 +2676,7 @@ function normalizeDetailPayload(payload: unknown): FascicoloDetailData {
         portalMessageId: text(row.portalMessageId ?? row.msg_id_portale ?? row.msg_id),
         portalDepositId: text(row.portalDepositId ?? row.id_deposito_portale ?? row.id_deposito_esterno ?? row.id_deposito),
         portalParentId: text(row.portalParentId ?? row.id_documento_padre_portale ?? row.id_documento_padre ?? row.parent_id_documento),
+        fromPortal: bool(row.fromPortal),
         catalogRole: text(row.catalogRole ?? row.catalog_role),
         catalogLabel: text(row.catalogLabel ?? row.catalog_label),
         catalogSection: text(row.catalogSection ?? row.catalog_section),
@@ -2700,7 +2728,7 @@ function normalizeDetailPayload(payload: unknown): FascicoloDetailData {
         documentsCount: number(row.documentsCount ?? row.documenti_count),
         portalDocuments: asArray(row.portalDocuments ?? row.documenti_portale).map((doc) => {
           const d = isRecord(doc) ? doc : {}
-          return { name: text(d.name ?? d.nome, 'Documento'), type: text(d.type ?? d.tipo), date: text(d.date ?? d.data), sender: text(d.sender ?? d.mittente), imported: bool(d.imported ?? d.gia_importato), available: d.available === undefined ? true : bool(d.available ?? d.disponibile) }
+          return { name: text(d.name ?? d.nome, 'Documento'), type: text(d.type ?? d.tipo), date: text(d.date ?? d.data), sender: text(d.sender ?? d.mittente), imported: bool(d.imported ?? d.gia_importato), localDocumentId: text(d.localDocumentId ?? d.local_doc_id), available: d.available === undefined ? true : bool(d.available ?? d.disponibile) }
         }),
         simulated: bool(row.simulated ?? row.simulazione),
         receiptSteps: asArray(row.receiptSteps ?? row.receipt_steps).map((step, stepIndex) => {
@@ -2712,6 +2740,7 @@ function normalizeDetailPayload(payload: unknown): FascicoloDetailData {
         tone: text(row.tone, 'primary') as Tone,
       }
     }),
+    cancelleriaMessages: asArray(payload.cancelleriaMessages).map(normalizeCancelleriaMessage),
     requests: asArray(payload.requests).map(normalizeActivity),
     participantCorrections: asArray(payload.participantCorrections).map(entry => { const row = isRecord(entry) ? entry : {}; return {linkId: text(row.linkId), subjectId: text(row.subjectId), name: text(row.name), role: text(row.role), taxCode: text(row.taxCode), editHref: text(row.editHref), unlinkAction: text(row.unlinkAction), revision: text(row.revision)} }),
     parties: asArray(payload.parties).map((entry, index) => { const row = isRecord(entry) ? entry : {}; return { id: text(row.id, `party-${index}`), name: text(row.name ?? row.nome, 'Soggetto'), role: text(row.role ?? row.ruolo), taxCode: text(row.taxCode ?? row.codice_fiscale), email: text(row.email), pec: text(row.pec), phone: text(row.phone ?? row.telefono), href: text(row.href, '/soggetti') } }),

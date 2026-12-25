@@ -105,10 +105,20 @@ def test_fonte_estranea_annullata_mostra_il_motivo_senza_termine_del_fascicolo(m
 
 
 def test_la_lettura_del_fascicolo_si_prepara_in_sfondo_senza_fermare_la_lettura(monkeypatch):
-    """V21: la scheda «Lettura» (16-25 s alla prima apertura) si prepara alla fine della lettura in sfondo."""
+    """V21: la scheda «Lettura» (16-25 s alla prima apertura) si prepara alla fine della lettura in sfondo.
+
+    Se non si prepara, i presìdi restano da concludere (PresidiNonDisponibili) e il giro successivo riprova:
+    stesso contratto di tests/test_catena_notturna_fascicolo_completo.py.
+    """
+    import pytest
+
     import web.blueprints.api_v1_react as api
+    from pct.registro_letture.controller_modello import PresidiNonDisponibili
+    from web.services import obblighi_notifica_sintesi
     from web.services.archivio_letture_runtime import _prepara_lettura
 
+    # La sintesi degli obblighi di notifica è già pronta: qui si prova solo la scheda Lettura.
+    monkeypatch.setattr(obblighi_notifica_sintesi, "leggi_completi", lambda fid: [])
     chiesti = []
     monkeypatch.setattr(api, "prepara_lettura_in_cache", lambda fid: chiesti.append(fid) or True)
     assert _prepara_lettura("F1") is True and chiesti == ["F1"]
@@ -117,4 +127,5 @@ def test_la_lettura_del_fascicolo_si_prepara_in_sfondo_senza_fermare_la_lettura(
         raise RuntimeError("archivio non disponibile")
 
     monkeypatch.setattr(api, "prepara_lettura_in_cache", _guasto)
-    assert _prepara_lettura("F1") is False
+    with pytest.raises(PresidiNonDisponibili, match="Scheda Lettura non preparata"):
+        _prepara_lettura("F1")

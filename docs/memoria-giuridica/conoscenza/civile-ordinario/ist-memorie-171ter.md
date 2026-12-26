@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-memorie-171ter` · materia: civile ordinario · revisione 16 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-memorie-171ter` · materia: civile ordinario · revisione 17 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** deposito delle memorie integrative a quaranta, venti e dieci giorni prima dell'udienza di prima comparizione.
@@ -27,9 +27,6 @@
 
 ## Termini
 - I termini sono sospesi dal 1° al 31 agosto. — _art. 1 l. 742/1969_ (ancora letterale trovata nel testo vigente)
-- Prima memoria entro 40 giorni, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 171-ter c.p.c._ (ancora letterale trovata nel testo vigente)
-- Seconda memoria entro 20 giorni, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 171-ter c.p.c._ (ancora letterale trovata nel testo vigente)
-- Terza memoria entro 10 giorni, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 171-ter c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Le parti, a pena di decadenza, possono: almeno quaranta giorni prima dell'udienza precisare o modificare domande ed eccezioni e proporre quelle conseguenti alle difese avversarie; almeno venti giorni prima replicare e indicare i mezzi di prova e le produzioni; almeno dieci giorni prima replicare alle eccezioni nuove e indicare la prova contraria. — _art. 171-ter c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -81,3 +78,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r14 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
 - r16 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r17 · 25/12/2026 23:27 · contenuto delle regole cambiato con le stesse fonti

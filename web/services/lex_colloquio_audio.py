@@ -2,13 +2,17 @@
 from __future__ import annotations
 
 import hmac
+import logging
 import os
 import struct
+import time
 from threading import BoundedSemaphore
 
 from flask import Response, current_app, jsonify, request, session
 
 from lex.voice_demo_host import WORKER_SOCKET, private_socket_ready
+
+_log = logging.getLogger(__name__)
 
 # Due code separate (19/12/2026): prima la sintesi e il riconoscimento dividevano due posti e la terza richiesta
 # riceveva subito 429; la chiamata passava allora alla voce di riserva del dispositivo, diversa da quella del server.
@@ -102,6 +106,7 @@ def audio_response():
     slots = _SLOTS_SINTESI if sintesi else _SLOTS_RICONOSCIMENTO
     if not (slots.acquire(timeout=_ATTESA_SINTESI_SECONDI) if sintesi else slots.acquire(blocking=False)):
         return error(429)
+    inizio = time.monotonic()
     try:
         worker = _client()
         if request.mimetype == "audio/wav":
@@ -110,7 +115,12 @@ def audio_response():
             response = Response(worker.synthesize(testo_per_la_voce(text)), mimetype="audio/wav")
         response.headers["Cache-Control"] = "private, no-store"
         return response
-    except (ImportError, OSError, RuntimeError, ValueError):
+    except (ImportError, OSError, RuntimeError, ValueError) as exc:
+        # Solo operazione, tipo d'errore, causa e durata: il testo detto o sentito contiene dati dei clienti.
+        # Prima il 503 non lasciava traccia (prova a voce del 25/12/2026: voce del PC finita nello swap).
+        causa = f" <- {type(exc.__cause__).__name__}" if exc.__cause__ is not None else ""
+        _log.warning("Voce del server non disponibile (%s): %s%s dopo %.1f s",
+                     "sintesi" if sintesi else "riconoscimento", type(exc).__name__, causa, time.monotonic() - inizio)
         return error(503)
     finally:
         slots.release()

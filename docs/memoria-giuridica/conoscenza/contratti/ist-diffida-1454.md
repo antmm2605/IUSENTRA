@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-diffida-1454` · materia: contratti · revisione 20 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-diffida-1454` · materia: contratti · revisione 20 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida ad adempiere per iscritto con termine non inferiore a quindici giorni e dichiarazione che, decorso inutilmente, il contratto si intenderà risolto.

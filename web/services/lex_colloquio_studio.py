@@ -6,7 +6,7 @@ import re
 import unicodedata
 
 from flask import current_app, g
-from itsdangerous import BadData, URLSafeTimedSerializer
+from itsdangerous import BadData, SignatureExpired, URLSafeTimedSerializer
 
 from pct.cronologia_processuale import estremi
 from web.services.agenda_note_sostitutive import written_hearing
@@ -767,6 +767,46 @@ def _domanda_per_lex_ai(exc, question, state, opened):
     return chiedi_a_lex(question, state, opened)
 
 
+_NESSUN_CLIENTE = "Non trovo un cliente con questo nominativo."
+_SOSPESO_SCADUTO = "È passato troppo tempo e ho annullato quello che era in sospeso. Mi ripete la richiesta?"
+
+
+def _dopo_la_pausa(signer, token, exc):
+    """Contesto scaduto (più di un quarto d'ora) o non valido: la chiamata riprende da capo e la domanda ha risposta.
+
+    Il browser smette di ascoltare dopo un minuto ma la chiamata resta aperta: prima la domanda riceveva «Il contesto è
+    scaduto», senza risposta (25/12/2026). None solo se era in sospeso una conferma, una scelta o una lettura: dopo
+    tanto tempo non vale più e si dice."""
+    if isinstance(exc, SignatureExpired):
+        try:
+            vecchio = signer.loads(token)  # la firma è valida, è solo vecchia: si guarda che cosa era in sospeso
+        except BadData:
+            vecchio = {}
+        if isinstance(vecchio, dict) and (vecchio.get("atto") or vecchio.get("choices")
+                                          or any(k in vecchio for k in _IN_SOSPESO)):
+            return None
+    return {"salutato": True}
+
+
+def _nome_detto(question):
+    """Una parola con l'iniziale maiuscola dentro la frase («il telefono di Bianchi»): è un nome, non vita quotidiana."""
+    from web.services.lex_colloquio_naturale import _nomi
+
+    return any(not a_inizio_frase for _, a_inizio_frase in _nomi(question))
+
+
+def _vita_quotidiana(question, token, opened):
+    """Vita quotidiana che nomina un giorno: l'agenda di quel giorno, letta dal colloquio, dopo la frase onesta.
+
+    None se la frase non nomina un giorno o l'agenda non si può leggere: resta la sola frase onesta."""
+    from web.services import lex_colloquio_vita as vita
+
+    giorno = vita.giorno_detto(question)
+    if not giorno or not db.allowed("agenda.leggi"):
+        return None
+    return dialogue(f"impegni di {giorno}", token, opened, "", _riformulata=True, _premessa=vita.premessa())
+
+
 def _non_capita(token):
     """Come una persona al telefono: «Scusi, non ho capito bene», senza cercare nulla e senza perdere il filo (il
     contesto resta quello di prima, così «me lo ripeti?» ridice ancora l'ultima risposta)."""
@@ -819,6 +859,7 @@ _RIPETERE = re.compile(r"\b(?:ripet\w*|ridic\w*|ridimmi|come hai detto|cosa hai 
 # Parole di chi chiede soltanto di ridire: se resta qualunque altra parola («il numero di telefono di Rossi», «chi è
 # il giudice») la frase è una domanda vera e si risponde (revisione del 25/12/2026).
 _SOLO_RIPETERE = set("""scusa scusi scusami mi me ce te lo la li le l puoi potresti puo potrebbe ripeti ripetere ripetimi ripeta
+ripeto
 ripetermelo ripetermi ripetilo ripetila ridici ridimmi ridica ridirmi dire per favore cortesia bene non ho ti capito sentito
 cosa come che hai ha detto lex avvocato eh prego ancora di nuovo un una attimo momento piu piano lentamente forte ultima
 ultimo risposta quello quella quanto appena altra volta ok allora aspetta senti""".split())
@@ -852,8 +893,10 @@ def _solo_intercalare(question, state=None) -> str:
     return "Certo, la ascolto." if set(parole) & _RICHIAMI else "Mi dica."
 
 
-def dialogue(question, token, opened="", interrupted="", _riformulata=False):
+def dialogue(question, token, opened="", interrupted="", _riformulata=False, _premessa=""):
+    from lex.ambito_domande import estranea_allo_studio, questione_giuridica
     from web.services import lex_colloquio_naturale as naturale
+    from web.services import lex_colloquio_vita as vita
     from web.services.lex_dialogo_professionale import colloquio
 
     signer = context_signer()
@@ -863,8 +906,10 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
     if token:
         try:
             state = signer.loads(token, max_age=900)
-        except BadData:
-            return {"text": "Il contesto è scaduto. Indica di nuovo il cliente o il fascicolo.", "context": "", "source": ""}
+        except BadData as exc:
+            state = _dopo_la_pausa(signer, token, exc)
+            if state is None:
+                return {"text": _SOSPESO_SCADUTO, "voice": _SOSPESO_SCADUTO, "context": "", "source": ""}
     ultima = state.get("ultima") or {}
     if ultima.get("voce") and not state.get("atto") and _chiede_di_ripetere(question):
         # Chiesto di ripetere: una persona ridice quello che ha appena detto, non cerca altro (prova a voce del
@@ -881,6 +926,7 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
     pause_voice = False
     lex_ai = None
     tentata = False  # il modello ha già provato a capire questa frase: non si richiama
+    fuori = False  # vita quotidiana (lex_colloquio_vita): al posto di Lex AI risponde la frase onesta
     if interrupted and not _e_correzione(question):
         # Una domanda nuova detta sopra la voce di Lex («aspetta, e domani?») è una domanda nuova, con la stessa
         # conversazione; solo «no, intendevo…» o un numero di ruolo correggono la verifica interrotta (24/12/2026).
@@ -908,17 +954,25 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
                 and _da_capire(question, state, segretaria):
             # Frase detta liberamente («mi ricordi cosa devo fare la settimana dopo?»): il modello locale la riporta
             # a una richiesta che il colloquio sa leggere; i dati restano quelli del colloquio (24/12/2026).
-            richiesta, tentata = naturale.capisci(question, storia), True
-            if richiesta == naturale.NON_CAPITA:
-                return _non_capita(token)
-            if richiesta is not None:
-                question, _riformulata = richiesta, True
+            if estranea_allo_studio(question):
+                # Vita di tutti i giorni detta con parole sue («a piedi o in macchina?»): il modello non serve.
+                fuori = True
+            else:
+                richiesta, tentata = naturale.capisci(question, storia), True
+                if richiesta == naturale.NON_CAPITA:
+                    return _non_capita(token)
+                if richiesta == naturale.FUORI_AMBITO:
+                    fuori = True
+                elif richiesta is not None:
+                    question, _riformulata = richiesta, True
         if letto:
             text, source, state, lex_ai = letto
         elif rifiuto:
             text, source, state = rifiuto, "", {}
         elif ponte_attivo() and not operazione and (
-                saluto := segretaria.risposta_al_saluto(norm(question), in_corso=bool(storia))):
+                # Dopo il saluto d'apertura («Buonasera, Avvocato Rossi») il cognome non si ripete: al primo turno la
+                # storia è ancora vuota e lo dice lo stato dell'apertura (prova a voce h11 del 25/12/2026).
+                saluto := segretaria.risposta_al_saluto(norm(question), in_corso=bool(storia or state.get("salutato")))):
             text, source = saluto, ""
         elif ponte_attivo() and not operazione and (presentazione := segretaria.presentazione(norm(question))):
             text, source = presentazione, ""
@@ -953,6 +1007,12 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
             text, source, state, lex_ai = compensi
         elif ponte_attivo() and (norma := _turno_norma(question, state, storia, opened)) is not None:
             text, source, state = norma
+        elif fuori:
+            # Nessun gestore dello studio ha riconosciuto la frase ed è vita quotidiana: una persona risponde subito,
+            # non dopo un minuto di ricerche di Lex AI (prova a voce del 25/12/2026, «lavaggio: a piedi o in macchina?»).
+            if (agenda := _vita_quotidiana(question, token, opened)) is not None:
+                return agenda
+            text, source = vita.risposta(), ""
         elif _materia_per_lex_ai(question, state):
             from web.services.lex_colloquio_ponte import chiedi_a_lex
 
@@ -960,7 +1020,36 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
             text, source = lex_ai[0], lex_ai[2]
             state = _stato_dopo_lex_ai(state, lex_ai)
         else:
+            prima = dict(state)
             text, source, state = colloquio(question, state, opened)
+            if (not (_riformulata or tentata) and not interrupted and text.startswith(_NESSUN_CLIENTE)
+                    and not _nome_detto(question)):
+                if ponte_attivo() and questione_giuridica(question):
+                    # «Il mio cliente ha avuto un incidente, a chi chiede i danni?»: una domanda di diritto detta in
+                    # generale, non la ricerca di un cliente; va a Lex AI senza riformularla (prova del 25/12/2026).
+                    from web.services.lex_colloquio_ponte import chiedi_a_lex
+
+                    lex_ai = _con_guida(question, chiedi_a_lex(question, dict(prima, storia=storia), opened))
+                    text, source = lex_ai[0], lex_ai[2]
+                    state = _stato_dopo_lex_ai(prima, lex_ai)
+                elif estranea_allo_studio(question):
+                    # «Dove compro un caricabatterie per il telefono?» è vita quotidiana anche senza il modello della
+                    # voce, che di notte Lex AI può aver tolto dalla scheda video (prova a voce del 26/12/2026).
+                    if (agenda := _vita_quotidiana(question, token, opened)) is not None:
+                        return agenda
+                    text, source, state = vita.risposta(), "", {}
+                else:
+                    # «Dove compro un caricabatterie per il telefono?»: «telefono» fa cercare i recapiti di un cliente
+                    # che la frase non nomina. Il modello locale la rilegge una volta, come le frasi senza argomento.
+                    richiesta, tentata = naturale.capisci(question, storia), True
+                    if richiesta == naturale.NON_CAPITA:
+                        return _non_capita(token)
+                    if richiesta == naturale.FUORI_AMBITO:
+                        if (agenda := _vita_quotidiana(question, token, opened)) is not None:
+                            return agenda
+                        text, source, state = vita.risposta(), "", {}
+                    elif richiesta is not None:
+                        return dialogue(richiesta, token, opened, interrupted, _riformulata=True)
     except db.TooMany:
         text, source, state = "Ci sono molti risultati. Può precisare il numero di ruolo e l’anno?", "", {}
     except PermissionError:
@@ -973,9 +1062,17 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
             if not any(k in state for k in _IN_SOSPESO) and (richiesta := naturale.capisci(question, storia)) is not None:
                 if richiesta == naturale.NON_CAPITA:
                     return _non_capita(token)
-                return dialogue(richiesta, token, opened, interrupted, _riformulata=True)
-        lex_ai = _domanda_per_lex_ai(exc, question, dict(state, storia=storia), opened)
-        lex_ai = _con_guida(question, lex_ai) if lex_ai else lex_ai
+                if richiesta != naturale.FUORI_AMBITO:
+                    return dialogue(richiesta, token, opened, interrupted, _riformulata=True)
+                fuori = True
+        if not interrupted and not state.get("atto") and (
+                fuori or (exc.repair == "topic" and estranea_allo_studio(question))):
+            if (agenda := _vita_quotidiana(question, token, opened)) is not None:
+                return agenda
+            text, source, exc.repair = vita.risposta(), "", None
+        else:
+            lex_ai = _domanda_per_lex_ai(exc, question, dict(state, storia=storia), opened)
+            lex_ai = _con_guida(question, lex_ai) if lex_ai else lex_ai
         if lex_ai:
             text, source = lex_ai[0], lex_ai[2]
             state = _stato_dopo_lex_ai(state, lex_ai)
@@ -1020,6 +1117,9 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False):
                 if avanzo:
                     voice = voce_documenti(detto)
                     state["resto"], state["resto_fonte"] = avanzo[:1800], source[:160]
+    if _premessa:
+        # Domanda di vita quotidiana con un giorno: prima la frase onesta, poi ciò che dice l'agenda di quel giorno.
+        text, voice = vita.con_agenda(_premessa, text, source), vita.con_agenda(_premessa, voice, source)
     if ponte_attivo() and not interrupted:
         state["storia"] = storia
         # La pratica di cui si sta parlando resta il riferimento dei seguiti («ci sono documenti?»).

@@ -2,10 +2,10 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-opposizione-di` · materia: monitorio · revisione 24 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-opposizione-di` · materia: monitorio · revisione 25 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
-**Sintesi.** opposizione a decreto ingiuntivo con l'atto introduttivo del rito applicabile: citazione nel rito ordinario, ricorso nel rito del lavoro e delle locazioni (artt. 641 e 645 c.p.c.).
+**Sintesi.** opposizione davanti all'ufficio che ha emesso il decreto, nel termine indicato nel decreto, con l'atto introduttivo del rito applicabile (citazione nel rito ordinario, ricorso nel rito del lavoro e delle locazioni).
 
 ## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
 - Si dice anche: opposizione a decreto ingiuntivo · opposizione al monitorio · giudizio di opposizione
@@ -14,7 +14,7 @@
 - «Mi chiedono di pagare una fattura che avevo già saldato.»
 
 ## Presupposti
-- L'opposizione si propone entro quaranta giorni dalla notificazione davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto, con l'atto introduttivo del rito che regola la causa: citazione nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e in quello delle locazioni. — _art. 641 c.p.c.; art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
+- L'opposizione si propone nel termine indicato nel decreto davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto, con l'atto introduttivo del rito che regola la causa: citazione nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e in quello delle locazioni. — _art. 641 c.p.c.; art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
 - La negoziazione assistita non si applica ai procedimenti per ingiunzione, inclusa l'opposizione; la mediazione, se la materia la richiede, non si applica fino alla pronuncia sulle istanze di provvisoria esecuzione. — _art. 3 d.l. 132/2014; art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
@@ -22,7 +22,8 @@
 - art. 641 c.p.c., terzo comma: Corte cost. n. 303/1986 ha dichiarato «l'illegittimità costituzionale dell'art. 2 della L. 10 maggio 1976, n. 358 (che ha modificato il comma 3 del presente articolo)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 641 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- Opposizione entro 40 giorni, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Quando si svolge nelle forme del rito ordinario, l'anticipazione di cui all'articolo 163-bis, secondo comma, deve essere disposta fissando l'udienza per la comparizione delle parti non oltre trenta giorni dalla scadenza del termine minimo a comparire. — _art. 645 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se esistono le condizioni previste nell'articolo 633, il giudice, con decreto motivato da emettere entro trenta giorni dal deposito del ricorso , ingiunge all'altra parte di pagare la somma o di consegnare la cosa o la quantità di cose chieste o invece di queste la somma di cui all'articolo 639 nel termine di quaranta giorni, con l'espresso avvertimento che nello stesso termine può essere fatta opposizione a norma degli articoli seguenti e che, in mancanza di opposizione, si procederà a esecuzione forzata. Quando concorrono giusti motivi, il termine può essere ridotto sino a dieci giorni oppure aumentato a sessanta. Se l'intimato risiede in uno degli altri Stati dell'Unione europea, il termine è di cinquanta giorni e può essere ridotto fino a venti giorni. — _art. 641 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - L'opposizione si propone davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto, nel termine indicato nel decreto, con l'atto introduttivo del rito che regola la causa: citazione notificata al ricorrente nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e in quello delle locazioni. — _art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -40,6 +41,8 @@
 - Il giudice valuta le prove secondo prudente apprezzamento e può desumere argomenti di prova dal contegno delle parti nel processo. — _art. 116 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Documenti e dati da verificare
+- data univoca di perfezionamento della notificazione del decreto per il destinatario (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- importo risultante dal decreto e documentazione dei singoli crediti contestati (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - codici fiscali e PEC delle parti (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - data dell'udienza nel rispetto dei termini a comparire (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - decreto e relata di notifica (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
@@ -57,13 +60,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Atto di opposizione a decreto ingiuntivo — `/template-atti?scheda=MON_011`
 - Regola di Lex «mon_opposizione_di»
 - Procedura guidata: Opposizione a decreto ingiuntivo — `/legal-skills/percorsi?percorso=opposizione_decreto_ingiuntivo`
-- Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
 - 28 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29404/2026, Corte di Cassazione — civile, sez. 3, n. 29281/2026, Corte di Cassazione — civile, sez. 1, n. 29098/2026, Corte costituzionale, n. 92/2014, Corte costituzionale, n. 131/2013, Corte costituzionale, n. 35/2013.
 - Voci tolte da «eccezioni» dopo la revisione giuridica (revisione n. 73): non pertinenti o errate.
-- Voci di «rimedi» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
 - art. 645 c.p.c. (Opposizione) — testo vigente, aggiornamento archivio 05/03/2026, versione `7ef93b76460dece9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art645
@@ -82,7 +83,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 1, n. 29293/2026 (testo integrale) — versione `a20bf30e8d3b35b5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129293O&rows=1&wt=json
 
 ## Cronologia delle revisioni
-- r5 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116
 - r7 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
@@ -102,3 +102,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r22 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
 - r23 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
 - r24 · 26/11/2026 15:59 · contenuto delle regole cambiato con le stesse fonti
+- r25 · 25/12/2026 23:27 · contenuto delle regole cambiato con le stesse fonti

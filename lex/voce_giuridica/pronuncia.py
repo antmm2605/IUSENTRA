@@ -461,8 +461,11 @@ def _importi_e_tassi(testo: str) -> str:
     testo = _per_numeri(testo, lambda t, n: _con_segno(t, n, "‰", " per mille"))
     testo = re.sub(r"\s?\+\s?(?=\d|[a-zà-ù])", " più ", testo)
     testo = re.sub(r"(?<=\d)\s?(?:GG|gg)\b\.?", " giorni", testo)
-    testo = re.sub(r"(?<![\d.,/])1\s+(?=(?:giorno|mese|anno|milione|miliardo|termine)\b)", "un ", testo)
-    return re.sub(r"(?<![\d.,/])1\s+(?=(?:settimana|volta|udienza|scadenza|copia|sola)\b)", "una ", testo)
+    testo = re.sub(r"(?<![\d.,/])1\s+(?=(?:giorno|mese|anno|milione|miliardo|termine|appuntamento)\b)", "un ", testo)
+    # Davanti a vocale il femminile si elide, come al telefono: «un'udienza», non «una udienza» (prova a voce del
+    # 25/12/2026).
+    testo = re.sub(r"(?<![\d.,/])1\s+(?=udienza\b)", "un'", testo)
+    return re.sub(r"(?<![\d.,/])1\s+(?=(?:settimana|volta|scadenza|copia|sola)\b)", "una ", testo)
 
 
 def _anno_breve(aa: str) -> int:

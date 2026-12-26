@@ -154,13 +154,13 @@ def apertura(quando: datetime | None = None) -> dict:
     from web.services.lex_colloquio_studio import context_signer
 
     testo = frase_di_apertura(quando)
-    stato = {}
+    # Il saluto è detto: al «Buonasera» dell'avvocato Lex non ripete il cognome (prova a voce h11 del 25/12/2026).
+    stato = {"salutato": True}
     frase, domanda = promemoria(quando)
     if frase:
         testo += " " + frase
-        stato = {"offerta": domanda}
-    return {"text": testo, "voice": testo, "source": "", "context": context_signer().dumps(stato) if stato else "",
-            "apertura": True}
+        stato["offerta"] = domanda
+    return {"text": testo, "voice": testo, "source": "", "context": context_signer().dumps(stato), "apertura": True}
 
 
 _SALUTI = (r"(?:(?:buongiorno|buon giorno|buonasera|buona sera|buon pomeriggio|ciao|salve|pronto|lex|segretaria|"
@@ -192,8 +192,12 @@ def risposta_al_saluto(domanda_normalizzata: str, quando: datetime | None = None
         return f"Bene, grazie{titolo()}. Mi dica pure."
     if not saluti:
         return ""
-    chi = appellativo()
     bene = " Bene, grazie." if re.search(_COME_VA, q) else ""
+    if in_corso:
+        # Il cognome si è detto nel primo saluto: dopo pochi secondi una persona non lo ripete (prova a voce del
+        # 25/12/2026, giro h10: «Buonasera, Avvocato Rossi» due volte di seguito).
+        return f"{saluto(quando)}{titolo()}.{bene} Mi dica pure."
+    chi = appellativo()
     return f"{saluto(quando)}{', ' + chi if chi else ''}.{bene} Mi dica pure."
 
 

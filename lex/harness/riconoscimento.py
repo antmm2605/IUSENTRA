@@ -835,6 +835,11 @@ def _sicura_vicini(c: Comprensione, f: Fatti, punteggi):
         return Scelta(dalle_regole, (), "vicini+regole", conf)
     if r_nome:
         # 3. Regole e primo vicino diversi.
+        if not vicini.conosce(r_nome) and regole_sicure(punteggi, dalle_regole) and not esclusa_dal_testo(r_nome, f.testo):
+            # 3-bis. Lo strumento delle regole non ha esempi nell'indice (regola aggiunta dopo la sua costruzione): i
+            # vicini non possono smentirlo. Con il segnale sicuro delle regole decide la regola, come senza indice
+            # (prova a voce del 25/12/2026: animali in condominio, art. 1138 c.c.).
+            return Scelta(dalle_regole, (), "regole: strumento non presente nell'indice dei vicini", conf)
         confermata = (CONFERMA_FRA_I_VICINI and not sempre and not esito.alta and any(equivalenti(r_nome, x) for x in primi)
                       and regole_sicure(punteggi, dalle_regole) and p.get(primo, 0) == 0
                       and not gemelli_aperti(r_nome, [primo, *primi], stretto=True))

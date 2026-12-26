@@ -2475,6 +2475,46 @@
    ]
   },
   {
+   "id": "animali_condominio",
+   "materia": "diritti reali e condominio",
+   "nome": "Animali domestici in condominio",
+   "regole": [
+    "dr_animali_condominio"
+   ],
+   "norme": [
+    {
+     "chiave": "cc:1138",
+     "citazione": "art. 1138 c.c.",
+     "rubrica": "",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "cc:1137",
+     "citazione": "art. 1137 c.c.",
+     "rubrica": "",
+     "stato_biblioteca": "vigente"
+    },
+    {
+     "chiave": "dlgs28:5",
+     "citazione": "art. 5 d.lgs. 28/2010",
+     "rubrica": "",
+     "stato_biblioteca": "vigente"
+    }
+   ],
+   "frase_esempio": "Il condominio può vietarmi di tenere il cane in appartamento?",
+   "sinonimi": [
+    "animali in condominio",
+    "divieto di tenere animali domestici",
+    "cane in condominio",
+    "regolamento condominiale e animali"
+   ],
+   "situazioni": [
+    "Il regolamento di condominio vieta di tenere cani e gatti.",
+    "L'assemblea ha deliberato il divieto di animali nel palazzo.",
+    "L'amministratore scrive che non si possono tenere animali in casa."
+   ]
+  },
+  {
    "id": "lite_condominio",
    "materia": "diritti reali e condominio",
    "nome": "Danni da parti comuni e liti condominiali",

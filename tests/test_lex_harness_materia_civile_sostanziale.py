@@ -86,9 +86,34 @@ CASI = [
     ("Prepara la citazione per regolamento di confini.", "dr_regolamento_confini"),
     ("Nel regolamento di confini valgono le mappe catastali?", "dr_regolamento_confini"),
     ("Apposizione di termini tra fondi contigui: chi paga?", "dr_regolamento_confini"),
+    # Prova a voce del 25/12/2026: Lex chiedeva di scegliere fra difesa del condominio e impugnazione della delibera.
+    ("Il condominio può vietarmi di tenere il cane?", "dr_animali_condominio"),
+    ("Il regolamento condominiale vieta di tenere gatti negli appartamenti: è valido?", "dr_animali_condominio"),
+    ("L'amministratore mi ha scritto che nel condominio non si possono tenere cani: può farlo?", "dr_animali_condominio"),
+    ("Posso tenere il mio cane in appartamento se il regolamento di condominio lo vieta?", "dr_animali_condominio"),
+    ("Nel palazzo il regolamento proibisce gli animali domestici: la clausola vale ancora?", "dr_animali_condominio"),
 ]
 
 
 @pytest.mark.parametrize("frase,regola", CASI)
 def test_regole_civile_sostanziale(frase, regola):
     controlla(frase, regola)
+
+
+def test_animali_in_condominio_risposta_con_l_articolo_1138():
+    from tests.lex_materie_casi import risposta
+
+    r = risposta("Il condominio può vietarmi di tenere il cane?")
+    assert "art. 1138 c.c." in r.testo and "animali domestici" in r.testo, r.testo[:600]
+    assert "cc:1138" in r.norme_verificate
+
+
+@pytest.mark.parametrize("frase", [
+    "Il cane del vicino di casa abbaia tutta la notte: cosa possiamo fare?",
+    "L'inquilino tiene tre cani ma il contratto di locazione lo vieta: posso sfrattarlo?",
+])
+def test_altre_questioni_sugli_animali_non_sono_il_divieto_del_regolamento(frase):
+    from tests.lex_materie_casi import risposta
+
+    r = risposta(frase)
+    assert r is None or r.regola != "dr_animali_condominio", r.regola

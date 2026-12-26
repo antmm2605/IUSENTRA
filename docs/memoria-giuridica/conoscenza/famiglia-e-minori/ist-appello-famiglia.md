@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-appello-famiglia` · materia: famiglia e minori · revisione 1 · ultimo controllo 09/12/2026 16:02
+- ID: `ist-appello-famiglia` · materia: famiglia e minori · revisione 1 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso in appello alla corte d'appello, con i motivi specifici dell'art. 342 c.p.c.; non l'atto di citazione.

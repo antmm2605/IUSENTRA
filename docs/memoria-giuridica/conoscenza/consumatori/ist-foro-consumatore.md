@@ -2,8 +2,8 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-foro-consumatore` · materia: consumatori · revisione 16 · ultimo controllo 28/11/2026 19:00
-- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-foro-consumatore` · materia: consumatori · revisione 17 · ultimo controllo 25/12/2026 23:27
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Il consumatore agisce o è convenuto davanti al giudice del luogo della sua residenza o del suo domicilio (foro inderogabile); il giudice è il giudice di pace o il tribunale secondo il valore e la materia. Se la causa è proposta altrove: eccezione di incompetenza per territorio.
 
@@ -14,9 +14,8 @@
 - «Voglio fare causa al venditore online: a quale giudice mi rivolgo?»
 
 ## Presupposti
-- Negoziazione assistita: non è obbligatoria, perché l'art. 3, comma 1, d.l. 132/2014 non si applica alle controversie su obbligazioni contrattuali derivanti da contratti fra professionisti e consumatori. — _art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
-- Esclusioni: non si applica alle controversie su obbligazioni contrattuali da contratti fra professionisti e consumatori, ai procedimenti per ingiunzione inclusa l'opposizione, alla consulenza tecnica preventiva, alle opposizioni nell'esecuzione forzata, ai procedimenti in camera di consiglio e all'azione civile nel processo penale; né quando la parte può stare in giudizio personalmente; né nei casi di mediazione obbligatoria. — _art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
-- Se la condizione di procedibilità manca, l'improcedibilità deve essere eccepita dal convenuto o rilevata d'ufficio non oltre la prima udienza e il giudice assegna il termine per esperirla: non è una decadenza, ma ritarda la causa. — _art. 5 d.lgs. 28/2010; art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
+- Nel contratto concluso tra il consumatore ed il professionista si considerano vessatorie le clausole che, malgrado la buona fede, determinano a carico del consumatore un significativo squilibrio dei diritti e degli obblighi derivanti dal contratto. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Per le controversie civili inerenti all'applicazione delle Sezioni da I a IV del presente capo la competenza territoriale inderogabile è del giudice del luogo di residenza o di domicilio del consumatore, se ubicati nel territorio dello Stato. — _art. 66-bis d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - È fatto salvo il disposto dell' articolo 1355 del codice civile. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -29,7 +28,6 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - Si presume vessatoria la clausola che fissa un foro diverso dalla residenza o dal domicilio elettivo del consumatore; per i contratti a distanza e fuori dei locali il foro è inderogabilmente quello del consumatore. — _art. 33 d.lgs. 206/2005 (codice del consumo); art. 66-bis d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Foro del consumatore: nei contratti fra professionista e consumatore è vessatoria la clausola che fissa un foro diverso da quello di residenza o domicilio elettivo del consumatore, che resta quindi il foro della causa (per le controversie sulle Sezioni I-IV del capo sui diritti dei consumatori nei contratti lo dice espressamente l'art. 66-bis). — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 - Il foro del consumatore fissa solo il luogo (residenza o domicilio del consumatore); il giudice si sceglie per valore e materia: giudice di pace fino a diecimila euro per le cause sui beni mobili, altrimenti il tribunale. — _art. 66-bis d.lgs. 206/2005 (codice del consumo); art. 7 c.p.c.; art. 9 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
@@ -47,23 +45,17 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
-- Regola di Lex «consumatore»
-- Regola di Lex «negoziazione_obbligatoria»
 - Regola di Lex «cons_foro»
-- Contributo unificato e spese — `/strumenti-legali/`
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Termini, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29616/2026, Corte di Cassazione — civile, sez. 3, n. 29671/2026, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte costituzionale, n. 104/2020, Corte costituzionale, n. 78/2016, Corte costituzionale, n. 164/2010.
-- Voci tolte da «rimedi» dopo la revisione giuridica (revisione n. 27): non pertinenti o errate.
-- Voci tolte da «giudice_rito» dopo la revisione giuridica (revisione n. 27): non pertinenti o errate.
+- la regola «consumatore» richiede fatti concreti (ValueError)
+- la regola «negoziazione_obbligatoria» richiede fatti concreti (ValueError)
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27880/2026, Corte di Cassazione — civile, sez. 3, n. 27601/2026, Corte di Cassazione — civile, sez. 1, n. 27040/2026, Corte di Cassazione — civile, sez. 1, n. 28023/2026, Corte di Cassazione — civile, sez. 1, n. 27718/2026, Corte di Cassazione — civile, sez. 2, n. 21164/2026.
 
 ## Fonti con versione
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio n.d., versione `e874a59c9d01b386` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - art. 66-bis d.lgs. 206/2005 (codice del consumo) (((Foro competente))) — testo vigente, aggiornamento archivio n.d., versione `2c3b990f5d42b733` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66bis
-- art. 3 d.l. 132/2014 (Improcedibilità) — testo vigente, aggiornamento archivio n.d., versione `71186d080e513109` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art3
-- art. 5 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c12928637f95f443` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5!vig=2022-10-17
-- art. 5 d.lgs. 28/2010 (Condizione di procedibilità e rapporti con il processo) — testo vigente, aggiornamento archivio 19/06/2025, versione `0316e6a116391430` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5
 - art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
@@ -85,3 +77,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r14 · 26/11/2026 10:50 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2957, norma:dlgs206:134
 - r16 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti
+- r17 · 25/12/2026 23:27 · fonti cambiate: norma:dl132:3, norma:dlgs28:5

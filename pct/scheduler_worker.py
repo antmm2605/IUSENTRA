@@ -78,6 +78,9 @@ def serve_scheduler_worker(
     # tutti i lavori automatici (08/11/2026); il worker viene chiuso e Docker lo riavvia.
     scheduler.add_job(scrivi_battito, "interval", seconds=INTERVALLO_BATTITO, id="battito_scheduler",
                       max_instances=1, coalesce=True, replace_existing=True, executor=CORSIA_INFRASTRUTTURA)
+    from pct.scheduler_memoria import installa as sorveglia_memoria
+
+    sorveglia_memoria(scheduler)  # la memoria liberata dai lavori torna al sistema (26/12/2026)
     from pct.preriscaldamento_archivi import avvia_in_sfondo
 
     avvia_in_sfondo(shutdown_event)  # la prima ricerca normativa non attende il disco (solo con IUSENTRA_PRERISCALDA_ARCHIVI=1)

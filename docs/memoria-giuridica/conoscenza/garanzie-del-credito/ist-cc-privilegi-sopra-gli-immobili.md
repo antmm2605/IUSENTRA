@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-cc-privilegi-sopra-gli-immobili` · materia: garanzie del credito · revisione 10 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-cc-privilegi-sopra-gli-immobili` · materia: garanzie del credito · revisione 10 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2770 c.c., art. 2772 c.c., art. 2774 c.c., art. 2775 c.c..

@@ -106,7 +106,7 @@ def test_apertura_con_promemoria_solo_se_ci_sono_impegni(app, monkeypatch):
         assert esito["text"] == ("Buongiorno, Avvocato Montagnese. Come posso esserle utile? "
                                  "Oggi ha due udienze e una scadenza: vuole che gliele legga?")
         assert esito["voice"] == esito["text"] and giorni == [date(2026, 12, 18)]
-        assert context_signer().loads(esito["context"]) == {"offerta": "Che impegni ho oggi?"}
+        assert context_signer().loads(esito["context"]) == {"salutato": True, "offerta": "Che impegni ho oggi?"}
         _fonti(monkeypatch, 1, 0, giorni)
         assert segretaria.apertura(datetime(2026, 12, 18, 15, 0, tzinfo=ROMA))["text"] == (
             "Buon pomeriggio, Avvocato Montagnese. Come posso esserle utile? Oggi ha un’udienza: vuole che gliela legga?")
@@ -114,10 +114,12 @@ def test_apertura_con_promemoria_solo_se_ci_sono_impegni(app, monkeypatch):
         giorni.clear()
         esito = segretaria.apertura(datetime(2026, 12, 18, 19, 0, tzinfo=ROMA))
         assert "Domani ha un’udienza" in esito["text"] and giorni == [date(2026, 12, 19)]
-        # Nessun impegno: solo il saluto, nessun contesto.
+        # Nessun impegno: solo il saluto. Il contesto ricorda che il saluto è stato detto, così al «Buonasera»
+        # dell'avvocato il cognome non si ripete (prova a voce h11 del 25/12/2026).
         _fonti(monkeypatch, 0, 0, giorni)
         esito = segretaria.apertura(datetime(2026, 12, 18, 9, 0, tzinfo=ROMA))
-        assert esito["text"] == "Buongiorno, Avvocato Montagnese. Come posso esserle utile?" and esito["context"] == ""
+        assert esito["text"] == "Buongiorno, Avvocato Montagnese. Come posso esserle utile?"
+        assert context_signer().loads(esito["context"]) == {"salutato": True}
 
 
 def test_promemoria_rispetta_i_permessi_e_non_blocca_il_saluto(app, monkeypatch):

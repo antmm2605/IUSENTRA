@@ -65337,3 +65337,122 @@ status: completato
 revision: 1 -> 2
 motivo: istituto del catalogo cambiato (regole o norme collegate)
 fonti_aggiunte: norma:cp:157, norma:cp:590quater, norma:cpp:380, norma:dlgs285:222
+
+## [2026-12-25T23:27:32+01:00] aggiornamento | Memorie integrative art. 171-ter c.p.c.
+event_id: 35d21036cf1515ccb53a
+scheda: ist-memorie-171ter
+status: completato
+revision: 16 -> 17
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-12-25T23:27:32+01:00] aggiornamento | Atto di appello civile
+event_id: 6a619bd63f7282ee86e8
+scheda: ist-appello-civile
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:cpc:163bis, norma:cpc:343, norma:cpc:347, norma:cpc:473bis30
+fonti_aggiunte: norma:cpc:163bis, norma:cpc:343, norma:cpc:347, norma:cpc:473bis30
+
+## [2026-12-25T23:27:32+01:00] aggiornamento | Ricorso per decreto ingiuntivo
+event_id: e88dace5dd53e9d7755f
+scheda: ist-decreto-ingiuntivo
+status: completato
+revision: 23 -> 24
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-12-25T23:27:32+01:00] aggiornamento | Provvisoria esecuzione del decreto (artt. 642 e 648)
+event_id: 52ed72f0afdafd8f4789
+scheda: ist-provvisoria-esecuzione
+status: completato
+revision: 24 -> 25
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-12-25T23:27:32+01:00] aggiornamento | Opposizione a decreto ingiuntivo
+event_id: 4872dc68acb04d21da9e
+scheda: ist-opposizione-di
+status: completato
+revision: 24 -> 25
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-12-25T23:27:32+01:00] aggiornamento | Opposizione tardiva a decreto ingiuntivo (art. 650)
+event_id: ab23c2607748788d3716
+scheda: ist-opposizione-tardiva-di
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:cpc:491, pronuncia:Corte costituzionale|37/1973
+fonti_aggiunte: norma:cpc:491, pronuncia:Corte costituzionale|37/1973
+
+## [2026-12-25T23:27:32+01:00] generazione | Animali domestici in condominio
+event_id: 19ecb491bddf118e7453
+scheda: ist-animali-condominio
+status: completato
+revision: 1
+fonti: 5
+
+## [2026-12-25T23:27:32+01:00] aggiornamento | TFR (trattamento di fine rapporto)
+event_id: 294a3064abc15b732985
+scheda: ist-tfr
+status: completato
+revision: 29 -> 30
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-12-25T23:27:32+01:00] aggiornamento | Decreto ingiuntivo per retribuzioni
+event_id: 36bff0d75aa39ca17f1e
+scheda: ist-di-retribuzioni
+status: completato
+revision: 27 -> 28
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-12-25T23:27:32+01:00] aggiornamento | Accertamento tecnico preventivo obbligatorio (art. 445-bis)
+event_id: 45e7cd2155dc635495dd
+scheda: ist-atpo-445bis
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:dpr639:47
+fonti_aggiunte: norma:dpr639:47
+
+## [2026-12-25T23:27:32+01:00] aggiornamento | Foro del consumatore e competenza
+event_id: 4a112c409338f548ee50
+scheda: ist-foro-consumatore
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:dl132:3, norma:dlgs28:5
+fonti_tolte: norma:dl132:3, norma:dlgs28:5
+
+## [2026-12-25T23:27:32+01:00] aggiornamento | Ricorso al TAR (art. 29 c.p.a.)
+event_id: 10be11c8b9f6c5f77c8f
+scheda: ist-ricorso-tar
+status: completato
+revision: 19 -> 20
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-12-25T23:27:32+01:00] aggiornamento | Sospensiva e misure cautelari al TAR
+event_id: 591515519e979834dc08
+scheda: ist-sospensiva
+status: completato
+revision: 16 -> 17
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-12-25T23:27:32+01:00] aggiornamento | Competenza per territorio nelle cause di pagamento
+event_id: 4650adf13507998ecefc
+scheda: ist-competenza-pagamento
+status: completato
+revision: 17 -> 18
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-12-25T23:27:32+01:00] aggiornamento | Chiusura delle indagini preliminari
+event_id: 780be1a841dd2792b2af
+scheda: ist-cpp-chiusura-delle-indagini-preliminari
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-12-25T23:27:32+01:00] controllo | passaggio di controllo
+event_id: 4193790d3f32e4a044cb
+status: completato
+generate: 1
+aggiornate: 14
+rinominate: 0
+invariate: 778
+ritirate: 0
+schede: 793

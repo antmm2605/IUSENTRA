@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum` · materia: consumatori · revisione 6 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum` · materia: consumatori · revisione 6 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 59-bis d.lgs. 206/2005 (codice del consumo), art. 59-ter d.lgs. 206/2005 (codice del consumo), art. 59-quater d.lgs. 206/2005 (codice del consumo), art. 59-quinquies d.lgs. 206/2005 (codice del consumo).

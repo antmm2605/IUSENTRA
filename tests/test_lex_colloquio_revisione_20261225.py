@@ -71,7 +71,10 @@ def test_domanda_vera_con_ripeti_non_ridice_la_risposta_precedente(frase):
 
 @pytest.mark.parametrize("frase", ["Non ho capito bene, me lo ripeti?", "puoi ripetere?", "come hai detto?",
                                    "scusa, non ho sentito", "ripeti l'ultima risposta", "me lo puoi ripetere per favore",
-                                   "può ripetere più lentamente?", "cosa hai detto?"])
+                                   "può ripetere più lentamente?", "cosa hai detto?",
+                                   # Prova a voce del 26/12/2026: il riconoscimento ha scritto «ripeto» per «ripeti» e
+                                   # la frase finiva a Lex AI, con la risposta dopo 60 secondi.
+                                   "Me lo ripeto.", "me lo ripeto per favore"])
 def test_richiesta_di_ripetere_riconosciuta(frase):
     assert studio._chiede_di_ripetere(frase)
 
@@ -487,6 +490,29 @@ def test_a_meta_telefonata_pronto_non_risaluta(frase, attesa):
         assert segretaria.risposta_al_saluto("buongiorno", in_corso=True).startswith(("Buongiorno", "Buon pomeriggio", "Buonasera"))
 
 
+def test_a_chiamata_avviata_il_saluto_non_ripete_il_cognome():
+    """Prova a voce del 25/12/2026, giro h10: all'apertura «Buonasera, Avvocato Rossi. Come posso esserle utile?», poi
+    al «Buongiorno Lex» dell'avvocato di nuovo «Buonasera, Avvocato Rossi. Mi dica pure.»: al telefono una persona
+    non ripete il cognome dopo pochi secondi. Il cognome resta nel primo saluto e nella risposta fuori chiamata."""
+    from datetime import datetime as dt
+    from zoneinfo import ZoneInfo
+
+    from flask import Flask, g
+    from web.services import lex_segretaria as segretaria
+
+    sera = dt(2026, 12, 25, 21, 40, tzinfo=ZoneInfo("Europe/Rome"))
+    with Flask(__name__).test_request_context("/"):
+        g.utente_corrente = SimpleNamespace(id="u1", username="avv", nome_completo="Mario Rossi", ruolo="AVVOCATO",
+                                            ha_permesso=lambda p: True)
+        assert segretaria.risposta_al_saluto("buongiorno lex", sera, in_corso=True) == "Buonasera, Avvocato. Mi dica pure."
+        assert segretaria.risposta_al_saluto("buonasera come va", sera, in_corso=True) == \
+            "Buonasera, Avvocato. Bene, grazie. Mi dica pure."
+        assert segretaria.risposta_al_saluto("buongiorno lex", sera) == "Buonasera, Avvocato Rossi. Mi dica pure."
+        g.utente_corrente = SimpleNamespace(id="u2", username="seg", nome_completo="Anna Bianchi", ruolo="SEGRETERIA",
+                                            ha_permesso=lambda p: True)
+        assert segretaria.risposta_al_saluto("buongiorno lex", sera, in_corso=True) == "Buonasera. Mi dica pure."
+
+
 @pytest.mark.parametrize(("frase", "attesa"), [
     ("un attimo", "Certo, faccia con calma."), ("aspetta un momento", "Certo, faccia con calma."),
     ("senti", "Certo, la ascolto."), ("ti spiego meglio", "Prego, la ascolto."),
@@ -511,3 +537,15 @@ def test_pause_non_vanno_al_modello(frase):
     from web.services import lex_segretaria as segretaria
 
     assert studio._da_capire(frase, {}, segretaria) is False
+
+
+# ------------------------------------------------------------------ si dà del lei (prova del 25/12/2026, sera)
+@pytest.mark.parametrize("voce", ["La prossima settimana avete una scadenza.", "Lunedì 28 hai una scadenza.",
+                                  "Nella vostra agenda lunedì 28 c'è una scadenza."])
+def test_la_riformulazione_che_non_da_del_lei_si_scarta(voce):
+    """«Mi ricordi cosa devo fare la settimana dopo?» → «La prossima settimana avete una scadenza»: la segretaria dà
+    del lei; con «voi» o «tu» resta la frase dei dati."""
+    dati = "La prossima settimana ha 1 scadenza. Lunedì 28, scade appello."
+    assert not naturale._fedele(voce, dati, "Mi ricordi cosa devo fare la settimana dopo?")
+    assert naturale._fedele("La prossima settimana ha una scadenza: lunedì 28 scade l'appello.", dati,
+                            "Mi ricordi cosa devo fare la settimana dopo?")

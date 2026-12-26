@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-di-retribuzioni` · materia: lavoro · revisione 27 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-di-retribuzioni` · materia: lavoro · revisione 28 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per decreto ingiuntivo al tribunale in funzione di giudice del lavoro, con le buste paga; Tribunale in funzione di giudice del lavoro.
@@ -31,13 +31,14 @@
 
 ## Termini
 - Il decreto va notificato entro sessanta giorni dalla pronuncia (novanta se all'estero), altrimenti diventa inefficace. — _art. 644 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Il debitore può proporre opposizione entro quaranta giorni dalla notificazione. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
+- L'intimato può proporre opposizione entro il termine fissato nel decreto, che decorre dalla notificazione. Per l’intimato residente in Italia il termine ordinario è di quaranta giorni, salvo diversa durata fissata nei limiti dell’art. 641 c.p.c. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Le retribuzioni si prescrivono in cinque anni. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 - La sospensione feriale non si applica alle controversie di lavoro. — _art. 3 l. 742/1969_ (ancora letterale trovata nel testo vigente)
 - L'opposizione al decreto ingiuntivo per crediti di lavoro segue il rito del lavoro: si propone con ricorso, che va depositato in cancelleria entro i quaranta giorni dalla notificazione del decreto. Notificare l'atto nel termine e depositarlo dopo non basta: il decreto diventa definitivo. — _art. 641 c.p.c.; art. 645 c.p.c.; art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Retribuzioni: nel lavoro privato la prescrizione non decorre durante il rapporto di lavoro; i cinque anni decorrono dalla cessazione del rapporto (Corte cost. n. 63/1966, che ha dichiarato illegittimi gli artt. 2948 n. 4, 2955 n. 2 e 2956 n. 1 c.c. nella parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto). Nel pubblico impiego contrattualizzato la prescrizione decorre invece in costanza di rapporto, da quando ciascun credito sorge (Cass. S.U. n. 36197/2023). — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
+- Ricorso per decreto ingiuntivo al Tribunale in funzione di giudice del lavoro, oltre interessi e spese; richiesta di provvisoria esecuzione solo se ne ricorrono i presupposti. — _art. 633 c.p.c.; art. 637 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Ricorso al Tribunale in funzione di giudice del lavoro nel rito del lavoro per la condanna del datore al pagamento delle differenze retributive, oltre interessi legali e rivalutazione monetaria. — _art. 414 c.p.c.; art. 429 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Con il decreto il giudice autorizza l'esecuzione provvisoria se il credito è fondato su cambiale, assegno o atto notarile, se vi è pericolo di grave pregiudizio nel ritardo o se il ricorrente produce documentazione sottoscritta dal debitore comprovante il diritto. — _art. 642 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Nel giudizio di opposizione il giudice può concederla in prima udienza se l'opposizione non è fondata su prova scritta o di pronta soluzione e deve concederla per le somme non contestate. — _art. 648 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -47,6 +48,7 @@
 - Il decreto si notifica e il datore ha quaranta giorni per opporsi; può essere chiesta l'esecuzione provvisoria se c'è pericolo nel ritardo o documentazione sottoscritta dal debitore. — _art. 641 c.p.c.; art. 642 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
+- Credito di lavoro o di previdenza: in via ordinaria è competente il tribunale in funzione di giudice del lavoro, a qualunque valore; il giudice di pace non lo è mai. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Giudice: il tribunale in funzione di giudice del lavoro, per le controversie relative a rapporti di lavoro subordinato privato. — _art. 409 c.p.c.; art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: la domanda si propone con ricorso depositato nella cancelleria del giudice competente. — _art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -87,7 +89,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 137/1975: disponibile solo la massima; fatti e motivazione non letti.
 - 69 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29102/2026, Corte costituzionale, n. 96/2008, Corte costituzionale, n. 299/2003, Corte costituzionale, n. 65/1996, Corte di Cassazione — civile, sez. 3, n. 19040/2026, Corte di Cassazione — civile, sez. 2, n. 12660/2026.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — civile, sez. L, n. 28745/2026.
-- Voci tolte da «rimedi» dopo la revisione giuridica (seconda revisione, punto 3): non pertinenti o errate.
 - Voci tolte da «giudice_rito» dopo la revisione giuridica (seconda revisione, punto 3): non pertinenti o errate.
 - Voci tolte da «presupposti» dopo la revisione giuridica (seconda revisione, punto 3): non pertinenti o errate.
 - Voci tolte da «documenti» dopo la revisione giuridica (seconda revisione, punto 3): non pertinenti o errate.
@@ -113,11 +114,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
 - art. 645 c.p.c. (Opposizione) — testo vigente, aggiornamento archivio 05/03/2026, versione `7ef93b76460dece9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art645
 - art. 414 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `0e10ab5081c2b964` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art414
+- art. 637 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `3798af16206abf88` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art637
 - art. 649 c.p.c. (Sospensione dell'esecuzione provvisoria) — testo vigente, aggiornamento archivio n.d., versione `b030b5e8f30a3e16` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art649
 - art. 634 c.p.c. (Prova scritta) — testo vigente, aggiornamento archivio 05/03/2026, versione `1c95e3d4a35eafef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art634
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- art. 637 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `3798af16206abf88` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art637
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 1218 c.c. (Responsabilità del debitore) — testo vigente, aggiornamento archivio n.d., versione `c49340df4521815e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1218
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
@@ -127,7 +128,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Agenzia delle Entrate, circolare n. 2 del 14/03/2025 (documento di prassi) — versione `7a85dcc103416b24` — https://www.agenziaentrate.gov.it/portale/marzo-2025-circolari
 
 ## Cronologia delle revisioni
-- r8 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116
 - r10 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
@@ -147,3 +147,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r25 · 26/11/2026 15:09 · contenuto delle regole cambiato con le stesse fonti
 - r26 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r27 · 26/11/2026 15:59 · contenuto delle regole cambiato con le stesse fonti
+- r28 · 25/12/2026 23:27 · contenuto delle regole cambiato con le stesse fonti

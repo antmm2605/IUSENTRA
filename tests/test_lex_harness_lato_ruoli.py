@@ -122,3 +122,22 @@ def test_ruolo_dichiarato_da_legale_prevale_sui_fatti_della_controparte():
     assert lato_della_parte(
         "Non difendo il debitore. Difendo il creditore.", "monitorio"
     ) == ATTIVO
+
+
+@pytest.mark.parametrize("testo", [
+    "Il mio cliente ha avuto un incidente con la macchina, a chi chiede i danni?",
+    "Ho avuto un incidente in moto: a chi devo chiedere il risarcimento?",
+    "Incidente stradale ieri sera, chi mi paga i danni della macchina?",
+    "Mia figlia ha avuto un incidente con lo scooter: come chiediamo i danni?",
+])
+def test_chi_chiede_i_danni_del_sinistro_e_il_danneggiato(testo):
+    """Prova a voce del 25/12/2026: «a chi chiede i danni?» faceva scegliere fra danneggiato e responsabile."""
+    assert lato_della_parte(testo, "sinistro") == ATTIVO
+
+
+@pytest.mark.parametrize("testo", [
+    "Ho avuto un incidente e l'altro conducente mi chiede i danni: a chi mi rivolgo?",
+    "Ho tamponato un'auto al semaforo: chi paga i danni dell'altro?",
+])
+def test_chi_riceve_la_richiesta_di_danni_resta_dall_altro_lato(testo):
+    assert lato_della_parte(testo, "sinistro") != ATTIVO

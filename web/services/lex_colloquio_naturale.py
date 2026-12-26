@@ -25,6 +25,7 @@ from zoneinfo import ZoneInfo
 
 from flask import current_app, has_request_context
 
+from lex.ambito_domande import tocca_diritto_o_studio
 from web.services import lex_voce_motore as motori
 
 _log = logging.getLogger(__name__)
@@ -65,6 +66,10 @@ Usa la conversazione precedente per capire i seguiti («e domani?»). Usa solo n
 settimana» è solo quella in corso; «cosa devo fare», «cosa ho», «come sono messo» chiedono gli impegni.
 Se la frase non ha senso compiuto (parole storpiate dal riconoscimento vocale, come «Fori P3, per favore»),
 rispondi solo: NON CAPITO.
+Se la frase non riguarda lo studio, i clienti, le pratiche, l'agenda o il diritto, ma la vita di tutti i giorni
+(meteo, traffico, auto, spesa, cucina, sport, viaggi, salute, regali, cultura generale), rispondi solo: FUORI.
+Non è FUORI se chiede se l'avvocato ha tempo o è libero (è l'agenda), né se una persona potrebbe chiederla a un
+avvocato (danni, incidenti, contratti, multe, lavoro, famiglia, casa, vicini, condominio, tasse, termini).
 Se la frase non corrisponde a nessuna forma o chiede di modificare dati, rispondi solo: NESSUNA.
 Rispondi con la sola richiesta, senza altre parole."""
 
@@ -141,6 +146,14 @@ def _conversazione(storia: list) -> list[dict[str, str]]:
 # Frase senza senso compiuto, di solito storpiata dal riconoscimento vocale: si chiede di ripeterla invece di cercarla
 # (prova a voce del 25/12/2026: «Fori P3, per favore.» finiva a Lex AI e la risposta arrivava dopo 28 s).
 NON_CAPITA = "NON CAPITO"
+# Domanda di vita quotidiana («dove compro un caricabatterie?»): la chiamata risponde onestamente che su questo non sa
+# aiutare, invece di cercare negli archivi (scelta dell'avvocato del 25/12/2026, vedi ``lex_colloquio_vita``).
+FUORI_AMBITO = "FUORI"
+# Una richiesta della posta deve avere un appiglio in ciò che l'avvocato ha detto: a «incidente… chi paga i danni?» e
+# «multa… posso fare ricorso?» il modello proponeva «pec non lette di oggi» (prova del 25/12/2026).
+_POSTA_PROPOSTA = re.compile(r"pec\b", re.IGNORECASE)
+_POSTA_DETTA = re.compile(r"\b(?:pec|posta|messagg\w*|mail|email|comunicazion\w*|notific\w*|cancelleri\w*|"
+                          r"arrivat\w*|ricevut\w*|letter\w*)\b")
 
 
 def capisci(domanda: str, storia: list) -> str | None:
@@ -157,11 +170,16 @@ def capisci(domanda: str, storia: list) -> str | None:
     richiesta = uscita[0].strip() if uscita else ""
     if richiesta.upper() == NON_CAPITA:
         return NON_CAPITA
+    if richiesta.upper() == FUORI_AMBITO:
+        # Il modello piccolo può sbagliare: una parola del diritto o dello studio basta a lasciare la domanda a Lex.
+        return None if tocca_diritto_o_studio(domanda) else FUORI_AMBITO
     if not richiesta or len(richiesta) > 120 or "NESSUNA" in richiesta.upper() or _ORDINI.search(richiesta):
         return None
     if not _FORME_DI_LETTURA.fullmatch(richiesta):
         return None
     detto = _piano(" ".join([domanda] + [str(t[0]) for t in storia or [] if isinstance(t, (list, tuple)) and t]))
+    if _POSTA_PROPOSTA.match(richiesta) and not _POSTA_DETTA.search(detto):
+        return None
     richiesta = richiesta[:1].lower() + richiesta[1:]
     for parola, _ in _nomi(richiesta):
         if _piano(parola) not in detto.split():
@@ -280,6 +298,11 @@ def _con_risposta(voce: str, dati: str) -> str:
     return f"{risposta.group(1)}. {voce}"
 
 
+# La segretaria dà del lei: «avete», «vostro», «hai», «puoi» non sono il suo registro (prova del 25/12/2026, sera:
+# «La prossima settimana avete una scadenza»). Con queste forme resta la frase dei dati.
+_ALTRO_REGISTRO = re.compile(r"\b(?:avete|siete|potete|dovete|volete|vostr[oaie]|hai|puoi|devi|vuoi|tuo|tua|tuoi|tue)\b")
+
+
 def _fedele(voce: str, dati: str, domanda: str) -> bool:
     """La voce dice solo ciò che i dati dicono: numeri, nomi, «perentorio» e negazioni."""
     fonte = f"{dati} {domanda}"
@@ -305,6 +328,8 @@ def _fedele(voce: str, dati: str, domanda: str) -> bool:
     if not essenziali <= _numeri(voce):
         return False
     piano_dati, piano_voce = _piano(dati), _piano(voce)
+    if _ALTRO_REGISTRO.search(piano_voce) and not _ALTRO_REGISTRO.search(piano_dati):
+        return False
     if not _giorni_fedeli(voce, dati):
         return False  # «domani, lunedì 28» con lunedì fra tre giorni (prova a voce del 25/12/2026)
     if "perentori" in piano_dati and "perentori" not in piano_voce:

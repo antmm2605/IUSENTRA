@@ -159,7 +159,9 @@ def test_la_voce_naturale_sostituisce_solo_il_parlato(chiamata, modello):
 def test_riformulazione_che_non_porta_a_nulla_non_gira_in_tondo(chiamata, modello):
     risposte, chiamate = modello
     risposte += ["argomento sconosciuto"]
-    studio.dialogue("raccontami una barzelletta", "")
+    # «Raccontami una barzelletta» non va più al modello: è vita quotidiana per le regole comuni alla chat
+    # (lex/ambito_domande.py, 25/12/2026). Per provare il giro del modello serve una frase che le regole non conoscono.
+    studio.dialogue("raccontami qualcosa di interessante", "")
     assert len([c for c in chiamate if "Trasforma" in c[0]["content"]]) == 1
 
 

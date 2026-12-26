@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-competenza-pagamento` · materia: civile ordinario · revisione 17 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-competenza-pagamento` · materia: civile ordinario · revisione 18 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Tribunale.
@@ -52,7 +52,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Presupposti, Termini, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29616/2026, Corte di Cassazione — civile, sez. 3, n. 29671/2026, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte costituzionale, n. 104/2020, Corte costituzionale, n. 78/2016, Corte costituzionale, n. 164/2010.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28754/2026, Corte costituzionale, n. 219/2025, Corte costituzionale, n. 79/2022, Corte costituzionale, n. 303/2006, Corte costituzionale, n. 322/2002, Corte di Cassazione — civile, sez. 3, n. 28758/2026.
 - art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 - Voci di «presupposti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 - Voci di «rimedi» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
@@ -88,3 +88,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r15 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti
 - r16 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2957, norma:ccii:17
 - r17 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 25/12/2026 23:27 · contenuto delle regole cambiato con le stesse fonti

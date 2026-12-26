@@ -300,3 +300,7 @@
 {"testo": "Il Tribunale di Lecce ha pubblicato la sentenza sul risarcimento il 06/10/2026 e la controparte non l'ha notificata: entro quale data propongo appello?", "regola": "civ_appello"}
 {"testo": "Sentenza del giudice di pace notificata il 20/10/2026 in una causa di pagamento: termine per l'appello?", "regola": "civ_appello"}
 {"testo": "Entro quando si appella una sentenza civile del tribunale mai notificata, pubblicata il 14/09/2026?", "regola": "civ_appello"}
+{"testo": "Il condominio può vietarmi di tenere il cane nel mio appartamento?", "regola": "dr_animali_condominio"}
+{"testo": "Il regolamento condominiale dice che nel palazzo non si possono tenere gatti: questa clausola è valida?", "regola": "dr_animali_condominio"}
+{"testo": "L'assemblea ha votato il divieto di tenere animali domestici negli appartamenti: possiamo contestarlo?", "regola": "dr_animali_condominio"}
+{"testo": "L'amministratore mi ha scritto che devo allontanare il mio cagnolino perché il regolamento lo vieta: ha ragione?", "regola": "dr_animali_condominio"}

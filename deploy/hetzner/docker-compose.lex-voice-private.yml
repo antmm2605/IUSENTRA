@@ -21,6 +21,10 @@ services:
     restart: "no"
     cpus: 2
     mem_limit: 2g
+    # Niente swap: la voce deve rispondere subito. Con lo swap (Docker ne concede quanto mem_limit) i modelli,
+    # fermi fra una chiamata e l'altra, finivano sul disco e la prima frase superava il tempo massimo
+    # (prova a voce del 25/12/2026 sul PC: 730 MB nello swap, riconoscimento oltre 14 s, risposta 503).
+    memswap_limit: 2g
     pids_limit: 192
     environment:
       HOME: /tmp

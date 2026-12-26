@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-dlgs546-le-impugnazioni-in-generale` · materia: tributario · revisione 6 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-dlgs546-le-impugnazioni-in-generale` · materia: tributario · revisione 6 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 49 d.lgs. 546/1992, art. 50 d.lgs. 546/1992, art. 51 d.lgs. 546/1992.

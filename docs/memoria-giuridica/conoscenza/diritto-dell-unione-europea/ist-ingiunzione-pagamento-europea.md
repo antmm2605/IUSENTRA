@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-ingiunzione-pagamento-europea` · materia: diritto dell'Unione europea · revisione 2 · ultimo controllo 09/12/2026 11:58
+- ID: `ist-ingiunzione-pagamento-europea` · materia: diritto dell'Unione europea · revisione 2 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione con il modulo standard F inviata al giudice d'origine che ha emesso l'ingiunzione.

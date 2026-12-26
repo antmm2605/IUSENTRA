@@ -235,23 +235,14 @@ def _payload(testo: str, righe: list[str], voce: Voce) -> dict:
     return payload
 
 
-# Domande chiaramente estranee allo studio (cucina, meteo, sport, svago): risposta immediata, nessuna ricerca negli
-# archivi e nessun dato dello studio (collaudo in chat 07/12/2026, Q125: 55 secondi e nomi di clienti come «fonti»).
-_FUORI_AMBITO = re.compile(
-    r"\b(?:ricett\w*|cucin\w*|carbonara|lasagn\w*|pizza|torta|dolce al|meteo|previsioni del tempo|che tempo fa|"
-    r"oroscopo|barzellett\w*|partita|campionato|calcio|formula 1|serie tv|film da vedere|canzone|poesia su|"
-    r"vacanz\w*|itinerario|dieta|allenament\w*)\b")
-_DIRITTO_O_STUDIO = re.compile(
-    r"\b(?:contratt\w*|risarc\w*|danni|responsabil\w*|causa|giudice|tribunale|sentenz\w*|norma\w*|legge|articolo|"
-    r"art|fascicol\w*|client\w*|pratic\w*|scadenz\w*|termine|ricors\w*|denunc\w*|querel\w*|sinistro|"
-    r"intossica\w*|ristorante|locale|fornitor\w*|dipendent\w*|lavor\w*|diritti|privacy|marchio|copyright|"
-    r"autore|sponsor\w*|biglietto|agenzia|tour operator|pacchetto turistico)\b")
-
-
 def fuori_ambito_http_payload(question: str) -> dict | None:
+    # Domande chiaramente estranee allo studio (cucina, meteo, sport, svago): risposta immediata, nessuna ricerca negli
+    # archivi e nessun dato dello studio (collaudo in chat 07/12/2026, Q125: 55 secondi e nomi di clienti come «fonti»).
+    # Le regole sono le stesse della chiamata a voce (lex/ambito_domande.py).
+    from lex.ambito_domande import estranea_allo_studio
+
     testo = str(question or "").strip()
-    t = piano(testo)
-    if not t or not _FUORI_AMBITO.search(t) or _DIRITTO_O_STUDIO.search(t):
+    if not estranea_allo_studio(testo):
         return None
     from lex.formatting.ui_payloads import direct_answer_payload
 

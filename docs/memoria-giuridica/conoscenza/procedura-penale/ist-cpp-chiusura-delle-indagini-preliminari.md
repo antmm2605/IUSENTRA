@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-cpp-chiusura-delle-indagini-preliminari` · materia: procedura penale · revisione 9 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-cpp-chiusura-delle-indagini-preliminari` · materia: procedura penale · revisione 10 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 405 c.p.p., art. 406 c.p.p., art. 407 c.p.p., art. 407-bis c.p.p..
@@ -83,7 +83,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 413 c.p.p. (Richiesta della persona sottoposta alle indagini o della persona offesa dal reato) — testo vigente, aggiornamento archivio n.d., versione `f8f55560aae9cf20` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art413
 - art. 414 c.p.p. (Riapertura delle indagini) — testo vigente, aggiornamento archivio n.d., versione `d768b3cb53a52c4b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art414
 - art. 415 c.p.p. (Reato commesso da persone ignote) — testo vigente, aggiornamento archivio n.d., versione `a2d6261dfcaa71fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art415
-- art. 415-bis c.p.p. (Avviso all'indagato della conclusione delle indagini preliminari) — testo vigente, aggiornamento archivio n.d., versione `8a1eb8f70593d9b3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art415bis
+- art. 415-bis c.p.p. (Avviso all'indagato della conclusione delle indagini) — testo vigente, aggiornamento archivio n.d., versione `8a1eb8f70593d9b3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art415bis
 - art. 415-ter c.p.p. (Scadenza dei termini per l'assunzione delle determinazioni inerenti all'esercizio dell'azione penale. Diritti e facoltà dell'indagato e della persona offesa) — testo vigente, aggiornamento archivio n.d., versione `1ab0ac075fa65712` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art415ter
 - Corte di Cassazione — penale, sez. 2, n. 29095/2026 (testo integrale) — versione `97886bd18ed21ebc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026229095S&rows=1&wt=json
 - Corte costituzionale, n. 116/2023 (testo integrale) — versione `cc1:9bee451ca9b9` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/116
@@ -100,3 +100,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|16/2013, pronuncia:Corte costituzionale|184/2015, pronuncia:Corte costituzionale|270/2019, pronuncia:Corte di Cassazione — civile|28870/2026, pronuncia:Corte di Cassazione — penale|15129/2026, pronuncia:Corte di Cassazione — penale|33008/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|116/2023, pronuncia:Corte costituzionale|59/2026, pronuncia:Corte di Cassazione — penale|34289/2026, pronuncia:Corte di Cassazione — penale|9578/2025
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/12/2026 23:27 · contenuto delle regole cambiato con le stesse fonti

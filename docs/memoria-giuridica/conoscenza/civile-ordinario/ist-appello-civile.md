@@ -2,8 +2,8 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-appello-civile` · materia: civile ordinario · revisione 16 · ultimo controllo 28/11/2026 19:00
-- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-appello-civile` · materia: civile ordinario · revisione 17 · ultimo controllo 25/12/2026 23:27
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in appello con motivi specifici per capo.
 
@@ -18,7 +18,8 @@
 - L'appello si propone con citazione contenente le indicazioni prescritte nell'articolo 163 e deve essere motivato in modo chiaro, sintetico e specifico. — _art. 342 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- Nel rito del lavoro l'appello si propone con ricorso entro trenta giorni senza sospensione feriale (art. 434 c.p.c.). — _art. 434 c.p.c._ (norme citate esistenti nel testo vigente; affermazione non ancorata parola per parola)
+- Nel rito del lavoro l'appello si propone con ricorso, da depositare entro trenta giorni dalla notificazione della sentenza. — _art. 434 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Nel rito delle persone, dei minorenni e delle famiglie (separazione, divorzio, figli) l'appello si propone con ricorso. — _art. 473-bis.30 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Appello civile: le domande nuove sono inammissibili, rilevabili d'ufficio; non si propongono nuove eccezioni che non siano rilevabili anche d'ufficio. — _art. 345 c.p.c._ (ancora letterale trovata nel testo vigente)
 - art. 1 l. 742/1969: Corte cost. n. 40/1985 ha dichiarato «l'illegittimità costituzionale dell'art. 1 l. 7 ottobre 1969, n. 742 (Sospensione dei termini processuali nel periodo feriale) nella parte in cui non dispone che la sospensione ivi prevista si applica anche al termine di cui all'art. 51, commi primo e secondo, l. 25 giugno 1865, n. 2359». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1 l. 742/1969_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 1 l. 742/1969: Corte cost. n. 255/1987 ha dichiarato «l'illegittimità costituzionale dell'art. 1 della legge 7 ottobre 1969, n. 742 ("Sospensione dei termini processuali in periodo feriale") nella parte in cui non dispone che la sospensione ivi prevista si applichi anche al termine di cui all'art. 19, comma primo, della legge 22 ottobre 1971, n. 865 ("Programmi e coordinamento dell'edilizia residenziale pubblica; norme sull'espropriazione per pubblica utilità; modifiche ed integrazioni alle leggi 17 agosto 1942, n. 1150; 18 aprile 1962, n. 167; 29 settembre 1964, n. 847; ed autorizzazione di spesa per interventi straordinari nel settore dell'edilizia residenziale, agevolata e convenzionata") nel testo sostituito dall'art. 14 della legge 28 gennaio 1977, n. 10 ("Norme per la edificabilità dei suoli")». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1 l. 742/1969_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
@@ -28,6 +29,8 @@
 
 ## Termini
 - Termine breve: trenta giorni dalla notificazione della sentenza; senza notificazione, sei mesi dalla pubblicazione. — _art. 325 c.p.c.; art. 326 c.p.c.; art. 327 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Termine a comparire in appello: fra il giorno della citazione e la prima udienza di trattazione devono intercorrere termini liberi non minori di novanta giorni (centocinquanta se la notificazione è all'estero); non valgono i centoventi giorni del primo grado. — _art. 342 c.p.c.; art. 163-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+- L'appellato si costituisce almeno venti giorni prima dell'udienza indicata nella citazione; nella stessa comparsa propone, a pena di decadenza, l'appello incidentale. — _art. 347 c.p.c.; art. 343 c.p.c._ (ancora letterale trovata nel testo vigente)
 - I termini sono sospesi dal 1° al 31 agosto. — _art. 1 l. 742/1969_ (ancora letterale trovata nel testo vigente)
 - Appello entro 30 giorni, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 325 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Appello (termine lungo) entro 6 mesi, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 327 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -73,10 +76,17 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 348-bis c.p.c. (Inammissibilità e manifesta infondatezza dell'appello) — testo vigente, aggiornamento archivio n.d., versione `cd06750c2ddea34f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art348bis
 - art. 434 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `fda001614907cf6a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art434!vig=2022-10-17
 - art. 434 c.p.c. (Deposito del ricorso in appello) — testo vigente, aggiornamento archivio 05/03/2026, versione `db27e1a9dede2312` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art434
+- art. 473-bis.30 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
+- art. 473-bis.30 c.p.c. (Forma dell'appello) — testo vigente, aggiornamento archivio n.d., versione `2217c6917cde6cc8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis30
 - art. 345 c.p.c. (Domande ed eccezioni nuove) — testo vigente, aggiornamento archivio n.d., versione `7ccb87194880d055` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art345
 - art. 1 l. 742/1969 (Sospensione dei termini nel periodo feriale) — testo vigente, aggiornamento archivio n.d., versione `d2f33fde36c6cab2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art1
 - art. 326 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `9a730eb1317f53ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art326!vig=2022-10-17
 - art. 326 c.p.c. (Decorrenza dei termini) — testo vigente, aggiornamento archivio n.d., versione `358eb8a805aa88ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art326
+- art. 163-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `e868f276a2f80bea` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163bis!vig=2022-10-17
+- art. 163-bis c.p.c. (Termini per comparire) — testo vigente, aggiornamento archivio 05/03/2026, versione `42b1f1d56a39cf97` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163bis
+- art. 347 c.p.c. (Forme e termini della costituzione in appello) — testo vigente, aggiornamento archivio n.d., versione `edcf59ba44f81f37` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art347
+- art. 343 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `b7cf9ddbc90f117c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art343!vig=2022-10-17
+- art. 343 c.p.c. (Modo e termine dell'appello incidentale) — testo vigente, aggiornamento archivio n.d., versione `0b31a61104566ff6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art343
 - art. 341 c.p.c. (Giudice dell'appello) — testo vigente, aggiornamento archivio n.d., versione `d3a70ba21106f7a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art341
 - Corte di Cassazione — civile, sez. 2, n. 28409/2026 (testo integrale) — versione `c090ef102e7f2a47` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228409O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 29351/2026 (testo integrale) — versione `dbe2cd2b5ced5ba8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529351O&rows=1&wt=json
@@ -98,3 +108,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r16 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
+- r17 · 25/12/2026 23:27 · fonti cambiate: norma:cpc:163bis, norma:cpc:343, norma:cpc:347, norma:cpc:473bis30

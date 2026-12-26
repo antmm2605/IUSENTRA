@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-data-breach` · materia: privacy · revisione 8 · ultimo controllo 03/12/2026 18:53
+- ID: `ist-data-breach` · materia: privacy · revisione 8 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 4 Reg. UE 2016/679, art. 33 Reg. UE 2016/679, art. 34 Reg. UE 2016/679.

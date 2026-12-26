@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-tfr` · materia: lavoro · revisione 29 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-tfr` · materia: lavoro · revisione 30 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida, poi decreto ingiuntivo o ricorso al giudice del lavoro; con datore insolvente domanda al Fondo di garanzia INPS; Tribunale in funzione di giudice del lavoro.
@@ -35,13 +35,14 @@
 
 ## Termini
 - Il decreto va notificato entro sessanta giorni dalla pronuncia (novanta se all'estero), altrimenti diventa inefficace. — _art. 644 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Il debitore può proporre opposizione entro quaranta giorni dalla notificazione. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
+- L'intimato può proporre opposizione entro il termine fissato nel decreto, che decorre dalla notificazione. Per l’intimato residente in Italia il termine ordinario è di quaranta giorni, salvo diversa durata fissata nei limiti dell’art. 641 c.p.c. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
 - La sospensione feriale non si applica alle controversie di lavoro e di previdenza. — _art. 3 l. 742/1969_ (ancora letterale trovata nel testo vigente)
 - L'opposizione al decreto ingiuntivo per crediti di lavoro segue il rito del lavoro: si propone con ricorso, che va depositato in cancelleria entro i quaranta giorni dalla notificazione del decreto. Notificare l'atto nel termine e depositarlo dopo non basta: il decreto diventa definitivo. — _art. 641 c.p.c.; art. 645 c.p.c.; art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Retribuzioni: nel lavoro privato la prescrizione non decorre durante il rapporto di lavoro; i cinque anni decorrono dalla cessazione del rapporto (Corte cost. n. 63/1966, che ha dichiarato illegittimi gli artt. 2948 n. 4, 2955 n. 2 e 2956 n. 1 c.c. nella parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto). Nel pubblico impiego contrattualizzato la prescrizione decorre invece in costanza di rapporto, da quando ciascun credito sorge (Cass. S.U. n. 36197/2023). — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ricorso al Tribunale in funzione di giudice del lavoro nel rito del lavoro per la condanna del datore al pagamento delle differenze retributive, oltre interessi legali e rivalutazione monetaria. — _art. 414 c.p.c.; art. 429 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Ricorso per decreto ingiuntivo al Tribunale in funzione di giudice del lavoro, oltre interessi e spese; richiesta di provvisoria esecuzione solo se ne ricorrono i presupposti. — _art. 633 c.p.c.; art. 637 c.p.c._ (ancora letterale trovata nel testo vigente)
 - In ogni caso di cessazione del rapporto di lavoro subordinato spetta il TFR: per ogni anno una quota pari alla retribuzione annua divisa per 13,5, rivalutata. — _art. 2120 c.c._ (ancora letterale trovata nel testo vigente)
 - Il diritto si prescrive in cinque anni dalla cessazione. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 
@@ -49,6 +50,7 @@
 - Giudice: il tribunale in funzione di giudice del lavoro, per le controversie relative a rapporti di lavoro subordinato privato. — _art. 409 c.p.c.; art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: la domanda si propone con ricorso depositato nella cancelleria del giudice competente. — _art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Credito di lavoro o di previdenza: in via ordinaria è competente il tribunale in funzione di giudice del lavoro, a qualunque valore; il giudice di pace non lo è mai. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Per i crediti di lavoro il ricorso per decreto ingiuntivo va sempre al tribunale in funzione di giudice del lavoro, qualunque sia l'importo: per l'ingiunzione è competente il giudice che lo sarebbe per la domanda ordinaria, e le controversie di lavoro sono di competenza del tribunale in funzione di giudice del lavoro. Il valore non conta e il giudice di pace non è mai competente. — _art. 637 c.p.c.; art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
@@ -82,7 +84,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Sezioni senza fonte: Giurisprudenza che cita le norme (orientamenti da valutare).
 - 56 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29446/2026, Corte di Cassazione — civile, sez. 5, n. 29147/2026, Corte di Cassazione — civile, sez. L, n. 29047/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1211/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 810/2025, Corte costituzionale, n. 200/2023.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 137/1975.
-- Voci tolte da «rimedi» dopo la revisione giuridica (seconda revisione, n. 141): non pertinenti o errate.
 - Voci tolte da «giudice_rito» dopo la revisione giuridica (seconda revisione, n. 141): non pertinenti o errate.
 - Voci tolte da «presupposti» dopo la revisione giuridica (seconda revisione, n. 141): non pertinenti o errate.
 - Voci tolte da «documenti» dopo la revisione giuridica (seconda revisione, n. 141): non pertinenti o errate.
@@ -111,9 +112,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
 - art. 645 c.p.c. (Opposizione) — testo vigente, aggiornamento archivio 05/03/2026, versione `7ef93b76460dece9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art645
 - art. 414 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `0e10ab5081c2b964` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art414
+- art. 637 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `3798af16206abf88` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art637
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
-- art. 637 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `3798af16206abf88` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art637
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -126,7 +127,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - INPS, circolare n. 70 del 26/07/2023 (documento di prassi) — versione `fa1b6efe16d11a4c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.07.circolare-numero-70-del-26-07-2023_14230.html
 
 ## Cronologia delle revisioni
-- r10 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116, norma:cpc:416, norma:cpc:420, norma:cpc:421
 - r11 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
@@ -146,3 +146,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r27 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r28 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
 - r29 · 26/11/2026 15:59 · contenuto delle regole cambiato con le stesse fonti
+- r30 · 25/12/2026 23:27 · contenuto delle regole cambiato con le stesse fonti

@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-ricorso-tar` · materia: amministrativo · revisione 19 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-ricorso-tar` · materia: amministrativo · revisione 20 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 29 c.p.a., art. 41 c.p.a., art. 40 c.p.a..
@@ -33,7 +33,7 @@
 - La sospensione feriale (1°-31 agosto) non si applica al procedimento cautelare: i termini della fase cautelare corrono anche in agosto, compreso l'appello cautelare al Consiglio di Stato (trenta giorni dalla notificazione dell'ordinanza o sessanta dalla pubblicazione). — _art. 54 c.p.a.; art. 62 c.p.a._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- L'azione di annullamento davanti al TAR si propone nel termine di decadenza di sessanta giorni, che decorre dalla notificazione, comunicazione o piena conoscenza del provvedimento. — _art. 29 c.p.a.; art. 41 c.p.a._ (ancora letterale trovata nel testo vigente)
+- Nel rito amministrativo ordinario l'azione di annullamento si propone nel termine di decadenza di sessanta giorni, che decorre dalla notificazione, comunicazione o piena conoscenza del provvedimento. — _art. 29 c.p.a.; art. 41 c.p.a._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
 - Le domande si introducono con ricorso al tribunale amministrativo regionale competente. — _art. 41 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -94,3 +94,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r17 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
 - r18 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
 - r19 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r20 · 25/12/2026 23:27 · contenuto delle regole cambiato con le stesse fonti

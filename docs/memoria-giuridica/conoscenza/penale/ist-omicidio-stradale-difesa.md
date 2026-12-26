@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-omicidio-stradale-difesa` · materia: penale · revisione 2 · ultimo controllo 09/12/2026 16:02
+- ID: `ist-omicidio-stradale-difesa` · materia: penale · revisione 2 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** difesa sul nesso causale e sul concorso di colpa, con richiesta della diminuzione prevista dall'art. 589-bis c.p. quando l'evento non è conseguenza esclusiva della condotta dell'imputato.

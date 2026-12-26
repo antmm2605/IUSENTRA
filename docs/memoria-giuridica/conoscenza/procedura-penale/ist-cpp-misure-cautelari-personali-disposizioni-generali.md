@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-cpp-misure-cautelari-personali-disposizioni-generali` · materia: procedura penale · revisione 9 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-cpp-misure-cautelari-personali-disposizioni-generali` · materia: procedura penale · revisione 9 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 272 c.p.p., art. 273 c.p.p., art. 274 c.p.p., art. 275 c.p.p..

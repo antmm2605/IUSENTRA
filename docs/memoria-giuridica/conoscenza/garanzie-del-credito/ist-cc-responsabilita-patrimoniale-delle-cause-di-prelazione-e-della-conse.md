@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-cc-responsabilita-patrimoniale-delle-cause-di-prelazione-e-della-conse` · materia: garanzie del credito · revisione 8 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-cc-responsabilita-patrimoniale-delle-cause-di-prelazione-e-della-conse` · materia: garanzie del credito · revisione 8 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2740 c.c., art. 2741 c.c., art. 2742 c.c., art. 2743 c.c..

@@ -551,6 +551,16 @@ def resto_parlato(resto: str, rif: date | None = None, massimo: int = 600) -> tu
 _CONFINE_DI_FRASE = r"(?<![A-Z]\.)(?<=[.!?]) (?=[A-ZÀÈÉÌÒÙ«\"(])"
 
 
+def _righe_come_frasi(testo: str) -> str:
+    """Le righe si uniscono in un solo discorso: una riga senza segno finale seguita da una che comincia con la
+    maiuscola è un titolo o una frase a sé, e prende il punto («Termine per l'appello. Il termine breve…»)."""
+    righe = [riga.strip() for riga in testo.split("\n") if riga.strip()]
+    for indice, riga in enumerate(righe[:-1]):
+        if riga[-1] not in ".?!:;…»\"')" and righe[indice + 1][:1].isupper():
+            righe[indice] = riga + "."
+    return " ".join(righe)
+
+
 def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, domanda: str = "",
                 resto: list[str] | None = None) -> str:
     """Parte discorsiva di una risposta di Lex AI, breve e con le date dette a voce.
@@ -574,10 +584,15 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, doma
     testo = re.sub(r"(?m)^[^\S\n]*_?Fonte(?: ufficiale)?:.*$", "", testo)
     testo = re.sub(r"(?m)^[^\S\n]*>[^\S\n]*", "", testo)
     testo = re.sub(r"(?m)^[^\S\n]*(?:-[^\S\n]*)?Domanda sul fascicolo aperto:[^\n]*?\.[^\S\n]*$", "", testo)
+    # Riferimenti scritti e titoli condizionali: restano nella risposta scritta, a voce non hanno senso («…codice
+    # della strada Questi riferimenti sono pertinenti all'ipotesi. Normattiva — art. 201…:», prova del 25/12/2026).
+    testo = re.sub(r"(?m)^[^\S\n]*[-•][^\n]*https?://[^\n]*$", "", testo)
+    testo = re.sub(r"(?m)^[^\S\n]*\*\*Se il caso riguarda [^\n]*\*\*[^\S\n]*$", "", testo)
+    testo = testo.replace("Questi riferimenti sono pertinenti all'ipotesi. ", "")
     testo = re.sub(r"(?<![*\w])[*_]([^*_\n]{2,60})[*_](?![*\w])", r"\1:", testo)
     testo = testo_pulito(testo)
     testo = re.sub(r"https?://\S+", "", testo)
-    testo = " ".join(riga.strip() for riga in testo.split("\n") if riga.strip())
+    testo = _righe_come_frasi(testo)
     if not testo:
         testo = testo_pulito(risposta).split("\n", 1)[0]
     if _OCCUPATO.search(risposta):

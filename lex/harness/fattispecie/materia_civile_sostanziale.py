@@ -2,7 +2,7 @@
 
 Base normativa (testo vigente): artt. 1218, 1223, 1226, 1227, 1418, 1421, 1422, 1427, 1441, 1442, 1447, 1448, 1449,
 1453, 1455, 1458, 2043, 2051, 2059, 2947 c.c.; artt. 7, 8, 12 l. 24/2017; art. 696-bis c.p.c.; artt. 533, 534, 553,
-554, 557, 564, 713, 718 c.c.; art. 784 c.p.c.; artt. 949, 950, 951, 1079, 1129, 1158, 1159 c.c.; art. 64 disp. att.
+554, 557, 564, 713, 718 c.c.; art. 784 c.p.c.; artt. 949, 950, 951, 1079, 1129, 1137, 1138, 1158, 1159 c.c.; art. 64 disp. att.
 c.c.; art. 5 d.lgs. 28/2010.
 """
 from __future__ import annotations
@@ -332,6 +332,41 @@ CONFINI = Scheda(
     dati=["titoli e mappe catastali", "stato dei luoghi", "eventuale CTU topografica"],
 )
 
+# Animali domestici in condominio (art. 1138, ultimo comma, c.c.): domanda frequente detta con parole comuni («il condominio
+# può vietarmi di tenere il cane?»). Prima mancava la regola e Lex proponeva rimedi estranei (prova a voce del 25/12/2026).
+ANIMALI_CONDOMINIO = Scheda(
+    regola="dr_animali_condominio", materia="diritti reali e condominio", nome="animali domestici in condominio",
+    segnali=(r"condomin|regolamento (?:di|del) (?:condominio|palazzo|stabile)|\bpalazzo\b|\bstabile\b",
+             r"\banimal\w*|\bcan[ei]\b|\bcagnolin\w*|\bgatt[oaie]\b|\bgattin\w*|\bcuccioli?\b|\bpappagall\w*|"
+             r"\bconigli\w*|\bcriceti?\b"),
+    alcuni=(r"\bviet\w*|divieto|proib\w*|non (?:si )?(?:puo|possono|posso|possiamo) tenere|\btener\w*|detener\w*|"
+            r"possieder\w*|possedere|clausol\w*",),
+    esclusi=(r"locazion|locator|conduttor|inquilin|affitt|padron\w* di casa|rumor|abbai|immission|\bmors\w*|aggredit|"
+             r"escrement|deiezion|ferit[oa]\b|maltratt",),
+    punteggio=8,
+    capito="Condòmino a cui il regolamento o una decisione del condominio vieta di tenere animali domestici.",
+    rimedio="il divieto di tenere animali domestici posto dal regolamento non vale; la delibera che lo impone si impugna",
+    conclusione=[
+        p("No: il regolamento di condominio non può vietare di possedere o detenere animali domestici.",
+          R("cc:1138", "le norme del regolamento non possono vietare di possedere o detenere animali domestici")),
+        p("Se il divieto è stato deciso dall'assemblea, il condòmino assente, dissenziente o astenuto può impugnare la "
+          "delibera contraria alla legge o al regolamento; per chiederne l'annullamento il termine è di trenta giorni.",
+          R("cc:1137", "contro le deliberazioni contrarie alla legge o al regolamento di condominio ogni condomino assente, "
+                       "dissenziente o astenuto"),
+          R("cc:1137", "nel termine perentorio di trenta giorni")),
+    ],
+    procedibilita=[p("Prima della causa in materia di condominio serve il tentativo di mediazione.",
+                     R("dlgs28:5", "condominio"), R("dlgs28:5", "condizione di procedibilita"))],
+    dati=["testo della clausola o della delibera che pone il divieto", "regolamento assembleare o contrattuale (richiamato "
+          "negli atti di acquisto)", "data della delibera e della sua comunicazione", "contestazioni ricevute"],
+    dubbi=["Se il divieto sta in un regolamento contrattuale accettato negli atti di acquisto, verificare la giurisprudenza "
+           "sulla sua efficacia dopo la riforma del condominio del 2012."],
+    lato="attivo",
+    sinonimi=("animali in condominio", "cane in condominio", "divieto di tenere animali"),
+    situazioni=("il condominio vuole vietarmi il cane", "il regolamento vieta i gatti", "l'amministratore dice che non posso "
+                "tenere animali in casa"),
+)
+
 SCHEDE = (RESCISSIONE, ANNULLAMENTO, NULLITA, RISOLUZIONE, RISARCIMENTO_CONTRATTUALE, RESPONSABILITA_SANITARIA,
           COSE_IN_CUSTODIA, DIFFAMAZIONE_CIVILE, PETIZIONE, RIDUZIONE, DIVISIONE, REVOCA_AMMINISTRATORE, NEGATORIA,
-          CONFESSORIA, USUCAPIONE, CONFINI)
+          CONFESSORIA, USUCAPIONE, CONFINI, ANIMALI_CONDOMINIO)

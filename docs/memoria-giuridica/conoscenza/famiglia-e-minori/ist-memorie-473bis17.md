@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-memorie-473bis17` · materia: famiglia e minori · revisione 1 · ultimo controllo 09/12/2026 16:02
+- ID: `ist-memorie-473bis17` · materia: famiglia e minori · revisione 1 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** memorie dell'attore e del convenuto a venti, dieci e cinque giorni prima dell'udienza (art. 473-bis.17 c.p.c.).

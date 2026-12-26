@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-sospensiva` · materia: amministrativo · revisione 16 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-sospensiva` · materia: amministrativo · revisione 17 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda cautelare collegiale nel ricorso o con atto separato; in estrema urgenza istanza di decreto monocratico.
@@ -34,7 +34,7 @@
 - La sospensione feriale non si applica però al procedimento cautelare: i termini della fase cautelare corrono anche in agosto, compreso l'appello cautelare (trenta giorni dalla notificazione dell'ordinanza o sessanta dalla pubblicazione). — _art. 54 c.p.a.; art. 62 c.p.a._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- L'azione di annullamento davanti al TAR si propone nel termine di decadenza di sessanta giorni, che decorre dalla notificazione, comunicazione o piena conoscenza del provvedimento. — _art. 29 c.p.a.; art. 41 c.p.a._ (ancora letterale trovata nel testo vigente)
+- Nel rito amministrativo ordinario l'azione di annullamento si propone nel termine di decadenza di sessanta giorni, che decorre dalla notificazione, comunicazione o piena conoscenza del provvedimento. — _art. 29 c.p.a.; art. 41 c.p.a._ (ancora letterale trovata nel testo vigente)
 - Chi allega un pregiudizio grave e irreparabile nel tempo necessario alla decisione può chiedere misure cautelari; il collegio decide con ordinanza in camera di consiglio. — _art. 55 c.p.a._ (ancora letterale trovata nel testo vigente)
 - In caso di estrema gravità e urgenza che non consente di attendere la camera di consiglio si chiedono al presidente misure cautelari provvisorie con decreto. — _art. 56 c.p.a._ (ancora letterale trovata nel testo vigente)
 
@@ -97,3 +97,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r14 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
 - r16 · 28/11/2026 13:09 · fonti cambiate: norma:cpa:54, norma:cpa:62
+- r17 · 25/12/2026 23:27 · contenuto delle regole cambiato con le stesse fonti

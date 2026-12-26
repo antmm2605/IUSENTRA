@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-decreto-ingiuntivo` · materia: monitorio · revisione 23 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-decreto-ingiuntivo` · materia: monitorio · revisione 24 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per decreto ingiuntivo al giudice competente per valore.
@@ -29,7 +29,7 @@
 
 ## Termini
 - Il decreto va notificato entro sessanta giorni dalla pronuncia (novanta se all'estero), altrimenti diventa inefficace. — _art. 644 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Il debitore può proporre opposizione entro quaranta giorni dalla notificazione. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
+- L'intimato può proporre opposizione entro il termine fissato nel decreto, che decorre dalla notificazione. Per l’intimato residente in Italia il termine ordinario è di quaranta giorni, salvo diversa durata fissata nei limiti dell’art. 641 c.p.c. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ricorso per decreto ingiuntivo al giudice competente per valore, oltre interessi e spese; richiesta di provvisoria esecuzione solo se ne ricorrono i presupposti. — _art. 633 c.p.c.; art. 637 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -89,7 +89,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Agenzia delle Entrate, circolare n. 2 del 14/03/2025 (documento di prassi) — versione `7a85dcc103416b24` — https://www.agenziaentrate.gov.it/portale/marzo-2025-circolari
 
 ## Cronologia delle revisioni
-- r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:1218, norma:cc:2935, norma:cc:2943, norma:cc:2946, pronuncia:Corte costituzionale|78/2012, pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|410/2005, pronuncia:Corte costituzionale|50/2010
 - r5 · 24/11/2026 04:13 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r6 · 24/11/2026 04:14 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r7 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
@@ -109,3 +108,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r21 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r22 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r23 · 26/11/2026 15:59 · contenuto delle regole cambiato con le stesse fonti
+- r24 · 25/12/2026 23:27 · contenuto delle regole cambiato con le stesse fonti

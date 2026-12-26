@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali` · materia: circolazione stradale · revisione 12 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali` · materia: circolazione stradale · revisione 12 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 115 d.lgs. 285/1992 (codice della strada), art. 116 d.lgs. 285/1992 (codice della strada), art. 116-bis d.lgs. 285/1992 (codice della strada), art. 117 d.lgs. 285/1992 (codice della strada).

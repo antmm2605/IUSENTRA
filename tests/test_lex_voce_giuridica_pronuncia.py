@@ -345,3 +345,15 @@ def test_ogni_sigla_del_dizionario_si_scioglie(voce):
     for forma in voce.scritto:
         detto = pronuncia(f"Secondo {forma} vale.")
         assert voce.detto.lower() in detto.lower(), (forma, detto)
+
+
+@pytest.mark.parametrize("scritto,detto", [
+    ("Domani ha 1 udienza e 2 scadenze.", "Domani ha un'udienza e due scadenze."),
+    ("La prossima settimana ha 1 udienza, 1 appuntamento e 1 scadenza.",
+     "La prossima settimana ha un'udienza, un appuntamento e una scadenza."),
+    ("Lunedì 28 ha 1 scadenza.", "Lunedì ventotto ha una scadenza."),
+])
+def test_uno_davanti_al_nome_detto_come_al_telefono(scritto, detto):
+    """Prova a voce del 25/12/2026: «ha 1 udienza» si diceva «una udienza»; al telefono si dice «un'udienza»,
+    e «1 appuntamento» è «un appuntamento»."""
+    assert pronuncia(scritto) == detto

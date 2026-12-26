@@ -1484,6 +1484,22 @@
    ]
   },
   {
+   "regola": "dr_animali_condominio",
+   "materia": "diritti reali e condominio",
+   "nome": "animali domestici in condominio",
+   "lato": "attivo",
+   "sinonimi": [
+    "animali in condominio",
+    "cane in condominio",
+    "divieto di tenere animali"
+   ],
+   "situazioni": [
+    "il condominio vuole vietarmi il cane",
+    "il regolamento vieta i gatti",
+    "l'amministratore dice che non posso tenere animali in casa"
+   ]
+  },
+  {
    "regola": "fam_affidamento_figli",
    "materia": "famiglia e minori",
    "nome": "affidamento e collocamento dei figli (anche nati fuori dal matrimonio)",

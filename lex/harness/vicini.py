@@ -129,6 +129,24 @@ def attivo() -> bool:
     return bool(cartella_indice())
 
 
+@lru_cache(maxsize=2)
+def _regole_note(cartella: str) -> frozenset[str]:
+    return frozenset(r for r in _indice(cartella)[1] if r)
+
+
+def conosce(regola: str) -> bool:
+    """L'indice ha esempi etichettati con questa regola? Una regola aggiunta al catalogo dopo la costruzione dell'indice
+    non ne ha: i vicini non possono votarla né smentirla. Senza indice o con l'indice illeggibile non si può dire che
+    manchi: True (nel dubbio i vicini restano un segnale)."""
+    cartella = cartella_indice()
+    if not cartella:
+        return True
+    try:
+        return regola in _regole_note(cartella)
+    except (OSError, ValueError, KeyError):
+        return True
+
+
 def vota(vettore, vettori, regole, lati, validi: frozenset[str] | None = None) -> EsitoVicini:
     import numpy as np
 

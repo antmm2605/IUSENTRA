@@ -95,7 +95,12 @@ RUOLI: dict[str, tuple[str, str]] = {
     "sinistro": (
         r"(?:sono|e) stat[oa] (?:tamponat|investit|urtat)|mi (?:hanno|ha) (?:tamponat|investit|urtat)|" + _CLIENTE +
         r" (?:e stat[oa] (?:tamponat|investit|urtat)|ha subito)|ho subito (?:un|il) (?:sinistro|incidente|tamponamento|danno)|"
-        r"assisto il danneggiat|(?:voglio|vogliamo|vuole) (?:chiedere|ottenere) (?:il )?risarciment",
+        r"assisto il danneggiat|(?:voglio|vogliamo|vuole) (?:chiedere|ottenere) (?:il )?risarciment|"
+        # «A chi chiede i danni?», «chi mi paga i danni?», «come chiediamo i danni?»: chi chiede è il danneggiato
+        # (prova a voce del 25/12/2026).
+        r"a chi (?:chied\w*|domand\w*|(?:devo|deve|dobbiamo|possiamo|posso|puo) chiedere)[^.?]{0,20}"
+        r"(?:i danni|danni|il risarciment|risarciment)|chi (?:mi|ci|gli|le) (?:paga|pagher\w*|risarcisc\w*|rimbors\w*)|"
+        r"come (?:chied\w*|ottien\w*|otteng\w*|otteniamo|ottenere) (?:i |il )?(?:danni|risarciment)",
         r"\b(?:ho|abbiamo) (?:tamponat|investit|urtat)|(?:mio|mia) (?:padre|madre|figli\w*|marito|moglie|fratello|sorella) ha "
         r"(?:tamponat|investit|urtat|causato)|assisto (?:il|la) conducente che ha (?:causato|tamponat|investit|urtat)|"
         r"(?:chiede|chiedono|vuole|vogliono|pretende)[^.]{0,40}(?:danni|risarciment|soldi)[^.]{0,20}(?:a mio|a mia|al mio|"

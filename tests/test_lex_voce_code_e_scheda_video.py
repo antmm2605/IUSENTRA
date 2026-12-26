@@ -313,3 +313,41 @@ def test_fermato_dal_sistema_toglie_il_proprio_collegamento(tmp_path):
         assert not (cartella / "v.sock").exists()
     finally:
         signal.signal(signal.SIGTERM, precedente)
+
+
+# ---------------------------------------------------------------- 503 della voce con la causa nel registro
+
+
+@pytest.mark.parametrize("sintesi", [True, False])
+def test_voce_non_disponibile_lascia_la_causa_nel_registro_senza_il_testo(sintesi, monkeypatch, caplog):
+    """Prova a voce del 25/12/2026: la voce del PC, finita nello swap, rispondeva oltre il tempo massimo e il servizio
+    web dava 503 senza lasciare traccia; la causa si è trovata solo misurando a mano. Ora il registro dice operazione,
+    tipo d'errore, causa e durata, mai il testo detto o sentito (contiene dati dei clienti)."""
+    from flask import Flask, session
+
+    from web.services import lex_colloquio_audio as audio
+
+    class Guasto:
+        def synthesize(self, _testo):
+            raise AudioWorkerError("Audio processing unavailable") from TimeoutError("timed out")
+
+        transcribe = synthesize
+
+    monkeypatch.setattr(audio, "_client", lambda: Guasto())
+    app = Flask(__name__)
+    app.secret_key = "prova"
+    app.config["LEX_GENERAL_SERVER_AUDIO_ENABLED"] = True
+    riservato = "Il cliente Mario Rossi deve pagare entro venerdì"
+    corpo, tipo = (riservato.encode("utf-8"), "text/plain") if sintesi else (_wav(1.0), "audio/wav")
+    with app.test_request_context("/api/dashboard/lex-audio", method="POST", data=corpo, content_type=tipo,
+                                  headers={"X-CSRF-Token": "t"}):
+        session["_csrf_token"] = "t"
+        with caplog.at_level("WARNING", logger=audio.__name__):
+            risposta = audio.audio_response()
+
+    assert risposta.status_code == 503
+    righe = [r.getMessage() for r in caplog.records if r.name == audio.__name__]
+    assert len(righe) == 1
+    assert ("sintesi" if sintesi else "riconoscimento") in righe[0]
+    assert "AudioWorkerError" in righe[0] and "TimeoutError" in righe[0]
+    assert "Rossi" not in righe[0] and "venerdì" not in righe[0]

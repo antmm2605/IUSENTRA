@@ -2,10 +2,10 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 24 · ultimo controllo 28/11/2026 19:00
+- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 25 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
-**Sintesi.** opposizione a decreto ingiuntivo con l'atto introduttivo del rito applicabile: citazione nel rito ordinario, ricorso nel rito del lavoro e delle locazioni (artt. 641 e 645 c.p.c.).
+**Sintesi.** Norme di riferimento: art. 642 c.p.c., art. 648 c.p.c..
 
 ## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
 - Si dice anche: provvisoria esecuzione · decreto ingiuntivo provvisoriamente esecutivo · esecutorietà del decreto · esecuzione provvisoria in pendenza di opposizione
@@ -18,7 +18,7 @@
 - Per i crediti di imprenditori relativi a somministrazioni di merci e di danaro o a prestazioni di servizi sono prova scritta anche gli estratti autentici delle scritture contabili. — _art. 634 c.p.c._ (ancora letterale trovata nel testo vigente)
 - L'esecuzione provvisoria si può chiedere, fra l'altro, se il credito è fondato su cambiale, assegno o atto ricevuto da notaio, o se c'è pericolo di grave pregiudizio nel ritardo. — _art. 642 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Né mediazione né negoziazione assistita sono condizioni di procedibilità del ricorso per decreto ingiuntivo: entrambe le discipline escludono i procedimenti per ingiunzione. — _art. 3 d.l. 132/2014; art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
-- L'opposizione si propone entro quaranta giorni dalla notificazione davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto, con l'atto introduttivo del rito che regola la causa: citazione nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e in quello delle locazioni. — _art. 641 c.p.c.; art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
+- L'opposizione si propone nel termine indicato nel decreto davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto, con l'atto introduttivo del rito che regola la causa: citazione nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e in quello delle locazioni. — _art. 641 c.p.c.; art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
 - La negoziazione assistita non si applica ai procedimenti per ingiunzione, inclusa l'opposizione; la mediazione, se la materia la richiede, non si applica fino alla pronuncia sulle istanze di provvisoria esecuzione. — _art. 3 d.l. 132/2014; art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
@@ -27,7 +27,7 @@
 
 ## Termini
 - Il decreto va notificato entro sessanta giorni dalla pronuncia (novanta se all'estero), altrimenti diventa inefficace. — _art. 644 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Il debitore può proporre opposizione entro quaranta giorni dalla notificazione. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
+- L'intimato può proporre opposizione entro il termine fissato nel decreto, che decorre dalla notificazione. Per l’intimato residente in Italia il termine ordinario è di quaranta giorni, salvo diversa durata fissata nei limiti dell’art. 641 c.p.c. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ricorso per decreto ingiuntivo al giudice competente per valore, oltre interessi e spese; richiesta di provvisoria esecuzione solo se ne ricorrono i presupposti. — _art. 633 c.p.c.; art. 637 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -43,6 +43,8 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 
 ## Documenti e dati da verificare
 - importo del credito (fatture e somme già pagate) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- data univoca di perfezionamento della notificazione del decreto per il destinatario (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
+- importo risultante dal decreto e documentazione dei singoli crediti contestati (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - codici fiscali e PEC delle parti (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - data dell'udienza nel rispetto dei termini a comparire (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - documenti a fondamento del credito (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
@@ -67,7 +69,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative.
 - 46 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29102/2026, Corte costituzionale, n. 96/2008, Corte costituzionale, n. 299/2003, Corte costituzionale, n. 65/1996, Corte di Cassazione — civile, sez. 3, n. 19040/2026, Corte di Cassazione — civile, sez. 2, n. 12660/2026.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 137/1975.
-- Voci di «rimedi» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
 - art. 642 c.p.c. (Esecuzione provvisoria) — testo vigente, aggiornamento archivio 05/03/2026, versione `736050f30d4d71ef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art642
@@ -85,7 +86,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. U, n. 24031/2026 (testo integrale) — versione `c814fd6235ccf4a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U24031O&rows=1&wt=json
 
 ## Cronologia delle revisioni
-- r5 · 24/11/2026 04:14 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r6 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 24/11/2026 04:21 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r8 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
@@ -105,3 +105,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r22 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
 - r23 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
 - r24 · 26/11/2026 15:59 · contenuto delle regole cambiato con le stesse fonti
+- r25 · 25/12/2026 23:27 · contenuto delle regole cambiato con le stesse fonti

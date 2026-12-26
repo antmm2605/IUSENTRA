@@ -264,3 +264,109 @@ velocità di prima, 89,3 a 1,10, 89,5 con la dizione più ferma; misure e audio 
 allungate del dieci per cento dalla velocità: non si spezza la frase alle virgole per non alterare l'intonazione.
 L'articolo chiesto in sigla si annuncia «articolo 2043 c.c.», che la voce legge «articolo duemilaquarantatré del
 codice civile».
+
+## Voce sempre pronta: niente swap per il processo audio (25/12/2026)
+
+Prova a voce di sera sul PC: il saluto non si sentiva («Lettura vocale non disponibile») e poi il riconoscimento della
+prima domanda superava i 14 secondi ammessi, con risposta 503. Causa: il container `iusentra-lex-voce` era stato
+creato con `--memory 3g` senza `--memory-swap`, e Docker in quel caso concede altrettanto swap. Fra una chiamata e
+l'altra i modelli (Piper e faster-whisper) finivano sul disco (730 MB) e la prima frase li ricaricava a pochi MB al
+secondo. Regole:
+
+- **Memoria senza swap** per il processo audio: sul PC `--memory 3g --memory-swap 3g` (applicato anche al container in
+  uso con `docker update` e riavvio), in produzione `memswap_limit` uguale a `mem_limit` in
+  `deploy/hetzner/docker-compose.lex-voice-private.yml`. Gli script di creazione del PC lo riportano.
+- **Causa nel registro**: un 503 della voce scrive operazione, tipo d'errore, causa e durata
+  (`web/services/lex_colloquio_audio.py`, «Voce del server non disponibile (sintesi): AudioWorkerError <- TimeoutError
+  dopo 32.0 s»), mai il testo detto o sentito. Test: `tests/test_lex_voce_code_e_scheda_video.py`.
+- Dopo la correzione (giro `giro-h10` in `~/iusentra-controlli/misure/chiamata-20261219/prova-audio/`): 7 turni su 7
+  capiti, riconoscimento in 1,9-2,7 s, voce pronta 0,5-3 s dopo la risposta. Nella stessa prova: a chiamata avviata il
+  saluto non ripete il cognome («Buonasera, Avvocato. Mi dica pure.», `web/services/lex_segretaria.risposta_al_saluto`)
+  e «1 udienza» si dice «un'udienza», «1 appuntamento» «un appuntamento» (`lex/voce_giuridica/pronuncia.py`).
+
+## Domande di vita quotidiana: risposta onesta (25/12/2026)
+
+L'avvocato ha chiesto a Lex parla «Domani vado al lavaggio a lavare la macchina, come mi conviene andare, a piedi o
+in macchina?». La domanda finiva a Lex AI: con «domani» leggeva un resoconto tecnico dell'agenda, senza «domani»
+dopo 60 secondi diceva di non aver finito. Il modello locale del PC (gemma3:4b), provato su domande di questo tipo,
+sbaglia circa metà delle risposte di buon senso; l'avvocato ha scelto la **risposta onesta**:
+
+- Lex risponde subito «Su questo non saprei aiutarla, Avvocato: io seguo l'agenda, le pratiche e la posta dello
+  studio.» Se la domanda nomina un giorno (oggi, domani, dopodomani, un giorno della settimana) aggiunge che cosa dice
+  l'agenda di quel giorno, letta dal colloquio come «impegni di domani»: «Su questo non saprei aiutarla, Avvocato. Le
+  posso dire però che domani non ha impegni.» Le frasi sono fisse (`web/services/lex_colloquio_vita.py`): il modello
+  non scrive niente di ciò che Lex dice qui.
+- **Chi riconosce la domanda**: le regole senza modello di `lex/ambito_domande.py` (le stesse della chat, che dà la
+  risposta «fuori ambito» immediata) oppure il modello locale, che fra le forme del colloquio può rispondere «FUORI»
+  (`lex_colloquio_naturale.capisci`). Basta una parola del diritto, dello studio o del software (danni, multa,
+  condominio, termini, udienza, PEC, cliente…) perché la domanda resti a Lex.
+- **Quando**: solo dove la domanda finirebbe a Lex AI, cioè quando nessun gestore dello studio l'ha riconosciuta.
+  «Domani ho tempo per andare dal meccanico?» resta una domanda di agenda («Sì, domani non ha impegni…»).
+- **Posta solo se nominata**: il modello proponeva «pec non lette di oggi» a domande di diritto («incidente… a chi
+  chiede i danni?»); una richiesta della posta vale solo se l'avvocato ha nominato posta, PEC, messaggi, notifiche o
+  cancelleria, nella frase o nella precedente.
+- **Saluto e pause**: l'apertura scrive nel contesto che il saluto è stato detto (il primo «Buonasera»
+  dell'avvocato riceve «Buonasera, Avvocato. Mi dica pure.»). Dopo più di un quarto d'ora di silenzio a chiamata aperta
+  il contesto scade: la chiamata riprende da capo e risponde, e solo una conferma, una scelta o una lettura in sospeso
+  si annullano con «È passato troppo tempo e ho annullato quello che era in sospeso. Mi ripete la richiesta?».
+- Test: `tests/test_lex_colloquio_vita_quotidiana.py`.
+
+## Domande di diritto dette in generale (25/12/2026)
+
+Nella stessa prova serale tre domande di diritto, dette come le direbbe un cliente, non ricevevano una risposta da
+avvocato:
+
+- «Il mio cliente ha avuto un incidente con la macchina, a chi chiede i danni?»: «il cliente» faceva cercare un
+  nominativo («Non trovo un cliente con questo nominativo»). Una domanda di diritto che nomina il cliente senza dire chi
+  è (`lex/ambito_domande.questione_giuridica`: danni, incidenti, multe, contratti, famiglia, casa, lavoro) va ora
+  subito a Lex AI, senza passare dal modello locale. In Lex AI «a chi chiede i danni?», «chi mi paga i danni?», «come
+  chiediamo i danni?» indicano il danneggiato (`lex/harness/lato.py`): la risposta è quella del sinistro stradale
+  (art. 2054 c.c., procedura verso l'assicurazione), non più la scelta fra danneggiato e responsabile.
+- «Il condominio può vietarmi di tenere il cane?»: nel catalogo di Lex AI mancava la regola e l'indice dei vicini
+  proponeva «difesa del condominio» e «impugnazione della delibera». Nuova regola `dr_animali_condominio`
+  (`lex/harness/fattispecie/materia_civile_sostanziale.py`): art. 1138, ultimo comma, c.c., art. 1137 c.c. e art. 5
+  d.lgs. 28/2010, con il testo vigente dell'archivio Normattiva. A voce: «No: il regolamento di condominio non può
+  vietare di possedere o detenere animali domestici…».
+- Una regola aggiunta dopo la costruzione dell'indice dei vicini non ha esempi nell'indice: nella variante S i vicini
+  la «smentivano» sempre. Ora i vicini non possono smentire una regola che non conoscono (`lex/harness/vicini.conosce`):
+  con il segnale sicuro delle regole decide la regola, come quando l'indice non c'è. Non serve ricostruire l'indice
+  sul server per ogni regola nuova.
+- «Ho preso una multa per eccesso di velocità, posso fare ricorso?» resta una domanda fra due strade (ricorso al
+  Prefetto o al Giudice di pace, termini e giudici diversi): è la regola dei rimedi gemelli voluta dall'avvocato.
+- Voce delle risposte di Lex AI: titoli condizionali («Se il caso riguarda…»), «Questi riferimenti sono pertinenti
+  all'ipotesi» e righe dei riferimenti con l'indirizzo Normattiva restano scritti e non si dicono; una riga senza
+  punto si dice come frase a sé (`web/services/lex_voce_naturale.lex_parlato`).
+- Test: `tests/test_lex_colloquio_vita_quotidiana.py`, `tests/test_lex_harness_lato_ruoli.py`,
+  `tests/test_lex_harness_materia_civile_sostanziale.py`, `tests/test_lex_harness_riconoscimento_s.py`.
+
+## Chiamata senza il modello della voce (26/12/2026)
+
+Sul PC dello studio la scheda video (12 GB) non contiene insieme il modello della voce (`gemma3:4b`, 3 GB), il modello
+di Lex AI (`iusentra-lex:9b`, 7,2 GB con il suo contesto), quello delle ricerche (`embeddinggemma`) e il riconoscimento
+della voce. Quando Lex AI carica il suo modello, Ollama toglie quello della voce; ricaricarlo di notte, con la memoria
+del PC quasi piena, ha richiesto oltre 30 secondi (prova del 26/12/2026). Nel frattempo la voce naturale va oltre i 4
+secondi di attesa e si sospende per un minuto, e la chiamata prosegue con le sole regole. Le regole devono quindi bastare
+da sole per le frasi comuni:
+
+- gli acquisti di tutti i giorni («dove posso comprare un caricabatterie per il telefono?») ricevono la risposta onesta
+  prima della ricerca di un cliente che la frase non nomina; con una parola del consumatore (garanzia, difetto,
+  restituzione) la domanda resta dello studio;
+- «me lo ripeto», come il riconoscimento scrive talvolta «me lo ripeti», ridice l'ultima risposta.
+
+Il riconoscimento della voce sul PC usa la scheda video anche senza `nvidia-container-toolkit`: il container riceve
+`/dev/dxg` e le librerie di `/usr/lib/wsl/lib` (frase di 4,6 s: 0,3-0,4 s invece di 2,2-2,8 s sul processore). Sul
+server di produzione non c'è scheda video: riconoscimento e sintesi restano sul suo processore.
+
+### I modelli insieme sulla scheda video (misura del 26/12/2026)
+
+| Modello | Uso | Memoria della scheda |
+|---|---|---|
+| `gemma3:4b`, contesto 4096 | voce | 4,2 GB |
+| `iusentra-lex:9b`, contesto 8192 | Lex AI | 5,4 GB |
+| `iusentra-lex:9b`, contesto 16384 | Lex AI | 5,7 GB (Ollama ne prevede 7,2 e toglie gli altri) |
+| `embeddinggemma:300m` | ricerche | 0,6 GB |
+
+Con `LEX_NUM_CTX=16384` Ollama toglie il modello della voce a ogni domanda per Lex AI; con 8192, il valore predefinito
+del software e quello della produzione, restano insieme e la voce risponde in 0,1 s. Sul PC servono quindi
+`LEX_NUM_CTX=8192` nel container e `OLLAMA_MAX_LOADED_MODELS=3` nel servizio Ollama: con 2 le ricerche tolgono uno
+degli altri due modelli.

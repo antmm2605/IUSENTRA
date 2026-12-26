@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda generata dalle fonti vigenti, che ha superato i controlli automatici di qualità; non ancora riletta da un giurista; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-difesa-inadempimento` · materia: contratti · revisione 1 · ultimo controllo 09/12/2026 16:02
+- ID: `ist-difesa-inadempimento` · materia: contratti · revisione 1 · ultimo controllo 25/12/2026 23:27
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** comparsa di costituzione e risposta con eccezione di inadempimento (art. 1460 c.c.) e, se ne ricorrono i presupposti, contestazione della gravità dell'inadempimento (art. 1455 c.c.).

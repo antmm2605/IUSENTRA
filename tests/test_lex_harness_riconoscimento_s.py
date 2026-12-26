@@ -319,3 +319,35 @@ def test_impugnazione_senza_tipo_di_decisione_chiede_gli_estremi(vicini_finti):
     assert risposta.regola == "chiarimento_impugnazione"
     assert "chi l'ha emessa" in risposta.testo
     assert "licenziamento" not in risposta.testo
+
+
+# ------------------------------------------------------------------ regola che l'indice dei vicini non conosce (25/12/2026)
+def test_regola_assente_dall_indice_dei_vicini_decide_con_segnale_sicuro(vicini_finti, monkeypatch):
+    """Prova a voce del 25/12/2026: la regola sugli animali in condominio, aggiunta dopo la costruzione dell'indice, era
+    «smentita» dai vicini (difesa del condominio, impugnazione della delibera) e Lex chiedeva di scegliere fra tre rimedi."""
+    vicini_finti("difesa_condominio", 0.317, [("impugnazione_delibera", 0.3)])
+    monkeypatch.setattr(vicini, "conosce", lambda regola: regola != "dr_animali_condominio")
+    s = _scelta("Il condominio può vietarmi di tenere il cane?")
+    assert s.regola and s.regola[0] == "dr_animali_condominio" and not s.precisazione, s
+
+
+def test_regola_nota_ai_vicini_in_disaccordo_resta_una_domanda(vicini_finti, monkeypatch):
+    vicini_finti("difesa_condominio", 0.317, [("impugnazione_delibera", 0.3)])
+    monkeypatch.setattr(vicini, "conosce", lambda regola: True)
+    s = _scelta("Il condominio può vietarmi di tenere il cane?")
+    assert not s.regola and "dr_animali_condominio" in s.precisazione, s
+
+
+def test_conosce_legge_le_regole_dell_indice(tmp_path, monkeypatch):
+    import json
+
+    import numpy as np
+
+    np.save(tmp_path / "vettori.npy", np.zeros((2, 3), dtype=np.float32))
+    (tmp_path / "etichette.json").write_text(json.dumps({"regole": ["caparra_confirmatoria", None], "lati": {}}),
+                                             encoding="utf-8")
+    monkeypatch.setenv("LEX_VICINI_INDICE", str(tmp_path))
+    vicini._regole_note.cache_clear()
+    assert vicini.conosce("caparra_confirmatoria") and not vicini.conosce("dr_animali_condominio")
+    monkeypatch.setenv("LEX_VICINI_INDICE", "")
+    assert vicini.conosce("dr_animali_condominio")      # senza indice non si può dire che manchi
